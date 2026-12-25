@@ -111,7 +111,8 @@ groupes d'étudiants socialistes de Lille, Lyon, Montpellier, Toulouse,
 Rennes, Bruxelles, Liège, Genève, Zurich, Berlin, Vienne, Prague, etc.
 et s'associe à toutes les manifestations de l'action socialiste nationale
 et internationale.
-Il portait au verso le tableau de l'emploi du temps
+Il portait au verso le tableau de l'emploi du temps ANNÉE SCOLAIRE 1899-1900
+
 Conférences publiques à l'Hôtel des Sociétés Savantes
 anglo-saxon
 la concentration capitaliste
@@ -126,7 +127,47 @@ Pontoise, près le square Monge
 N. — Chaque Causerie est suivie d'une discussion générale sur
 la question traitée par le Conférencier.
 — DOCTRINE
-professeur au Collège des Malthus et dans Marx
+professeur au Collège des
+
+Sciences Sociales
+
+JOSEPH SARRAUTE membre du Groupe
+
+6. SOREL
+
+professeur d l'École de
+
+Morale
+
+LOUIS DE BROUCKÈRE
+
+professeur d l'Université nouvelle de Bruxelles
+
+HUBERT LAGARDELLE
+
+directeur
+
+du Mouvement Socialiste,
+
+membre du Groupe
+
+BERNARD LAZARE
+
+JEAN LONGUET
+
+membre du Groupe
+
+RENÉ AROT
+
+membre du Groupe
+
+MARCEL LANDRIEU
+
+membre du Groupe
+
+EMILE BURÉ membre du Groupe
+
+La théorie de la population clans Malthus et dans Marx
 membre du Groupe
 G. SOREL Les nouvelles conceptions sociaprofesseur à l'École de listes.
 LOUIS DE BROUCKÈRE La foule au point de vue socialiste
@@ -146,6 +187,9 @@ Docteur FAUQUET L'inspection du travail en France
 [p. 6] membre du Groupe
 
 agrégé de philosophie
+
+JEAN LONGUET
+
 PHILIPPE LANDRIEU Les projets de législation contre
 licencié es sciences les grands magasins
 membre du Groupe
@@ -183,7 +227,23 @@ rédacteur organisations
 à la Petite République
 ALBERT RICHARD Organisation politique et organidu Parti ouvrier socialiste sation syndicale
 révolutionnaire
-PAUL FAUCONNET Le parti démocrate socialiste alleagrégé de philosophie mand
+PAUL FAUCONNET
+
+agrégé de philosophie
+
+SZMÉRÉ
+
+membre du Groupe
+
+G. PINAROI
+
+correspondant de l'Avanti
+
+G. SERGE
+
+membre du Groupe
+
+Le parti démocrate socialiste alleagrégé de philosophie mand
 SZMÉRÉ Le parti socialiste autrichien
 membre du Groupe
 G. PINARDI Le parti socialiste italien
@@ -211,8 +271,7 @@ annoncée ainsi dans la Petite République: Bernstein et
 l'évolution de la doctrine socialiste, fut donnée le vendredi 16 février (1); nous l'avons lue dans le Mouvement, numéros 29 du 1° et 30 du 15 mars, intitulée ainsi
 Bernstein et l'Évolution de la Méthode Socialiste. La
 conférence de Enrico Ferri, professeur à l'Université de
-Rome et au Collège des Sciences sociales, député socialiste au Parlement italien, Évolution économique et Évolution sociale, avait été avancée et fut donnée le lundi
-janvier, sous la présidence du citoyen Jean Allemane.
+Rome et au Collège des Sciences sociales, député socialiste au Parlement italien, Évolution économique et Évolution sociale, avait été avancée et fut donnée le lundi 15 janvier, sous la présidence du citoyen Jean Allemane.
 La conférence de Gaston Moch, sur la suppression des
 armées permanentes et la création des milices nationales, a été donnée tout récemment, le vendredi 6 avril,
 sous la présidence du citoyen Gérault-Richard. Je crois
@@ -226,7 +285,7 @@ plus fréquentes, de plus en plus fréquentées, de mieux
 en mieux réussies, ont lieu selon un cérémonial traditionnel de mieux en mieux établi, que tu connais bien,
 et qui est annoncé presque invariablement sur l'affiche,
 
-Et non pas le 10, comme l'indique le Mouvement par une erreur
+(1) Et non pas le 10, comme l'indique le Mouvement par une erreur
 typographique,
 
 [p. 9] dans les bulletins et dans les journaux. Voici le schème
@@ -236,7 +295,9 @@ rue Serpente
 par le citoyen
 Professeur au Collège des Sciences sociales, député socialiste
 au Parlement français
-sous la présidence du citoyen
+sous la présidence du citoyen PRÉSIDENT
+
+SOCIALISME ET BOURGEOISIE
 
 Entrée: cinquante centimes; places réservées: un franc.
 
@@ -395,8 +456,7 @@ Le nouveau groupe envoyait à la presse les bons communiqués. Je crois me rappe
 après le manifeste, l'ancien groupe envoya aux mêmes
 journaux le communiqué de distinction.
 Au commencement de l'année scolaire, le groupe
-d', ainsi que le groupe des, distribua un programme. Je lai
-l'ai mis. Je crois que je l'ai rendu à qui me l'avait prêté.
+d', ainsi que le groupe des, distribua un programme. Je lai eu en mains. Je voulais te l'envoyer. Je ne sais où je l'ai mis. Je crois que je l'ai rendu à qui me l'avait prêté.
 Il convient d'ailleurs que ce document figure parmi les
 documents et les renseignements que je réunirai sans
 doute sur le Parti Ouvrier Français, car le Groupe
@@ -430,8 +490,10 @@ même adresses. En particulier la librairie Giard et
 Brière, 16, rue Soufflot, remplaçait la Société nouvelle
 de librairie et d'édition. Un passant rapide et non
 averti pouvait n'en pas voir et n'en pas faire la différence. Le Groupe des redouta sans doute, cette fois
-encore, la confusion, car je lis dans l'Aurore du jeudi
-mars, au Bulletin social, cet avertissement
+encore, la confusion, car je lis dans l'Aurore du jeudi 22 mars, au Bulletin social, cet avertissement
+
+ÉTUDIANTS COLLECTIVISTES
+
 Le groupe des étudiants collectivistes de Paris nous informe que la conférence de vendredi soir, à l'hôtel des
 Sociétés savantes, n'est point organisée par lui.
 
@@ -485,8 +547,7 @@ avons, nous, à présenter une image de tout cela.
 
 Si tu étais à Paris, tu serais allé à la grande fête organisée pour le vendredi 13 avril, avant-veille de Pâques,
 par la Petite République.
-Dès le numéro daté du samedi 7, le journal avait annoncé cette fête. Les lundi 9, mardi 10, mercredi
-jeudi 12, vendredi 13, une grande annonce occupait tout
+Dès le numéro daté du samedi 7, le journal avait annoncé cette fête. Les lundi 9, mardi 10, mercredi 11, jeudi 12, vendredi 13, une grande annonce occupait tout
 le nord-est, presque jusqu'au milieu en hauteur, de la
 première page.
 L'annonce du jeudi 12 portait en outre l'avis suivant:
@@ -511,19 +572,27 @@ Air de Fidelio (Beethoven)
 M. RENAUD (de l'Opéra)
 La Romance de l'Étoile (Richard Wagner), accompagnée par M. LÉON MOREAU;
 Les seuls Pleurs (Camille Erlanger), accompagnés par l'auteur,
+Madame SEGONO-WEBER
 Poèmes d'Alfred de Vigny
 Mesdemoiselles RIOTTON et MARIÉ DE L'ILE (de l'Opéra-Comique) M. ISNARDON (de l''Opéra-Comique)
+
+Mademoiselle YAHNE
+
 Poèmes d'Alfred de Musset
 M. DE MAX
 Jeunes soldats (Lamennais;
 Mademoiselle BLANCHE DUFRÊNE
 Poèmes de Pottier
 
+M. GÈMIER
+
 Un apologue d'Anatole France
+
+LA RONDE DES COMPAGNONS
+
 (avec chœurs)
 De GUSTAVE CHARPENTIER, dirigée par l'auteur
-On loue, dès maintenant, des places dans les bureaux de la Petite République,
-rue Réaumur.
+On loue, dès maintenant, des places dans les bureaux de la Petite République, 111, rue Réaumur.
 Pour les avant-scènes, baignoires, loges de première, on traite de gré à gré.
 S'adresser à la direction du journal.
 Fauteuils d'orchestre, fauteuils de balcon, 5 francs: deuxième balcon, 3 francs;
@@ -676,8 +745,7 @@ d'un officier tout à fait très bien, comme il y en
 a, quand il y en a. Il fait d'une voix pleine la lecture de
 son allocution, comme les gens qui lisent au lieu de parler. On regrette qu'il ne parle pas.
 Jaurès fut très beau. Sa parole ne sera pas perdue
-pour toi, puisque la Petite République du lundi
-annonçait que « nos camarades du Mouvement Socialiste ont fait sténographier le superbe discours de
+pour toi, puisque la Petite République du lundi 16 annonçait que « nos camarades du Mouvement Socialiste ont fait sténographier le superbe discours de
 Jaurès sur l'Artet le Socialisme. Ils le publieront dans
 le numéro qui paraîtra le premier mai. Adresser les
 demandes au Mouvement Socialiste, 17, rue Cujas. » Quand Jaurès eut parlé, des messieurs d'en bas admiraient disant: Les théories sont fausses; mais comme
@@ -963,11 +1031,8 @@ Salut fraternel.
 [p. 35] DOCTEUR BORIS KRITCHEWSKI
 
 Membre de la Rédaction de la revue Rabotcheïe Délo {la Cause
-Ouvrière), organe de l'Union des Socialistes-Démocrates-Russes
-l'étranger, et collaborateur des revues et journaux socialistes allemands.
-A pris part au mouvement révolutionnaire russe, en
-
-Arrêté en décembre 1884, il a subi près de deux années de prison!
+Ouvrière), organe de l'Union des Socialistes-Démocrates-Russes à l'étranger, et collaborateur des revues et journaux socialistes allemands.
+A pris part au mouvement révolutionnaire russe, en 1883-1884. Arrêté en décembre 1884, il a subi près de deux années de prison!
 « préventive », et fut ensuite, par ordre administratif, mis, pour
 trois ans, sous la surveillance de la police. S'est ‘réfugié, fin 1887, à
 
@@ -1251,7 +1316,8 @@ Boris KRITCHEWSKI
 
 [p. 44] Reims fit asseoir Zachée pendant qu'on emplissait
 sa besace.
-Le vieux s'informa de Clément
+Le vieux s'informa de Clément Il n'est pas là?
+
 Reims lui exprima son inquiétude
 — Zachée, cet enfant devient un païen, Majorel
 lui a inspiré l'orgueil de sa raison: il ne croit plus

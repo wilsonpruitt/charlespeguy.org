@@ -13,9 +13,17 @@ nos nouveaux abonnés éventuels qui n'avaient pas
 accepté nos reçus, André Bourgeois a fait depuis les
 envois suivants
 
+Paris
+
+Seine
+
+Seine-et-Oise
+
+Départements
+
 Belgique et autres pays.
 
-La baisse brusque de la Belgique et autres pays pour
+En tout La baisse brusque de la Belgique et autres pays pour
 le sixième cahier vient de ce que nos reçus ne nous
 sont revenus de ces pays qu'après l'envoi du cinquième
 
@@ -298,7 +306,7 @@ portée à quatre volumes
 I. — L'Orme du Mail.
 IL — Le Mannequin d'Osier.
 III. — L'Anneau d'Améthyste.
-— Monsieur Bergeret à Paris.
+— IV. Monsieur Bergeret à Paris.
 Les quatre volumes, dans nos bureaux ou franco
 
 à domicile, 12 francs. [p. 61] Vient de paraître chez Fasquelle, éditeur, dans la
@@ -316,8 +324,7 @@ pour lui de mettre sous les yeux du public l'ensemble
 de son rôle, les documents authentiques, sur lesquels il
 sera permis seulement de le juger. Et, si justice ne lui
 est pas rendue aujourd'hui, il pourra dès lors attendre
-en paix, demain aura tout le dossier qui devra suflire
-faire la vérité un jour.
+en paix, demain aura tout le dossier qui devra suflire à faire la vérité un jour.
 
 Cependant, je ne me suis pas hâté de publier ce
 volume. D'abord, je voulais que le dossier fût complet,
@@ -382,12 +389,11 @@ Dreyfus, les quelques documents de mon action personnelle, dont j'ai tenu à lai
 
 Paris, le premier février 1901
 
-M. Scheurer-Kestner, article paru dans le Figaro du
-novembre 1897;
+M. Scheurer-Kestner, article paru dans le Figaro du 25 novembre 1897;
 
 Le Syndicat, dans le Figaro du premier décembre
 
-Procès-Verbal, dans le Figaro du 5 décembre 1897;
+189: Procès-Verbal, dans le Figaro du 5 décembre 1897;
 
 Lettre à la jeunesse, brochure publiée le 14 décembre
 
@@ -410,7 +416,7 @@ Lettre au Sénat, publiée dans Aurore du 29 mai 1900;
 Lettre à M. Émile Loubet, président de la République, publiée dans l'Aurore du 22 décembre 1900;
 
 Mon père, François Zola, quatre articles publiés
-dans l'Aurore du 28 mai 1898, des 23, 24 et 31 janvier
+dans l'Aurore du 28 mai 1898, des 23, 24 et 31 janvier 1900.
 
 La préface du volume a été publiée dans l'Aurore
 du samedi 16 février 1901.

@@ -28,7 +28,7 @@ administrateur des cahiers, 8, rue de la Sorbonne, rez-
 recevra en retour le catalogue analytique sommaire,;
 1900-1904, de nos cinq premières séries. ù à
 Ce catalogue a été justement établi pour donner,
-autant qu'il se pouvait, une image en bref, un raccourci, une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; louty
+autant qu'il se pouvait, une image en bref, un raccourci, une idée, abrégée, mais complète, de nos [p. III] éditions antérieures et de nos cinq premières séries; louty
 est classé dans l'ordre; il suffit de le lire pour trouver, De
 à leur place, les références demandées.
 Ce catalogue forme un cahier très épais de
@@ -40,12 +40,12 @@ fait même en tête de la série; nous l'envoyons contre
 un mandat de cinq francs à toute personne qui nousen
 fait la demande.
 
-; [p. VI] Mes vieux Médecins: Le Corps et l'Esprit,
-(vient de paraître en octobre 1904).
+; [p. VI] Chez STORCK
+
+Mes vieux Médecins: Le Corps et l'Esprit, in-12 (vient de paraître en octobre 1904).
 Chez ALCAN
 (Bibliothèque de philosophie contemporaine)
-L'Aperception du corps humain par la conscience,;
-(épuisé).
+L'Aperception du corps humain par la conscience,; in-8° (épuisé).
 La Psychologie de l'Effort et les doctrines contemporaines,
 Les Études dans la Démocratie, in-8&.
 Le Pessimisme: Histoire et Critique, traduit de l'anglais de James Sully,
@@ -58,6 +58,9 @@ Principes de Philosophie scientifique et de Philosophie
 morale,
 
 [p. VII] Librairie de l'ART François Rude, in-#4°, avec gravures.
+
+Chez E. BELIN
+
 L'Éducation intellectuelle, morale, physique, traduit
 
 de l'anglais de Herbert Spencer, in-12. à
@@ -272,6 +275,8 @@ Dijon; et de deux Universités, Dijon, Lyon.
 compte de tous les examens: baccalauréats, licence,
 doctorat, que j'ai fait passer; plus brevets simples et
 
+xviii
+
 [p. XIX] complets, même certificat d'études primaires comme
 délégué cantonal.
 «
@@ -349,7 +354,7 @@ homme comme le père Édet travaillait plus et réfléchissait plus en lui-même
 pour savoir si un solécisme était bien un solécisme, et
 s'il manquait bien au paragraphe 1245 du Riemann,
 plutôt qu'au paragraphe 2171, ou si ce n'était pas à la
-deuxième division du paragraphe 2316, il savait par
+deuxième division du paragraphe 2316, 16, il savait par
 cœur tous ces numéros de paragraphe, et à quelle
 hauteur ils siégeaient dans la page, il se travaillait
 plus pour démêler l'exacte pensée de l'auteur dans une
@@ -411,6 +416,8 @@ corps de travail, les compagnies de compagnons, les
 congrégations industrielles et les agrégations universitaires; le mal était localisé; aujourd'hui;
 
 Dans les tristesses du temps présent, et particulièrement dans les tristesses de mon métier, c'est une des
+
+XXII
 
 [p. XXIII] plus grandes consolations que j'aie conservées que la
 consolation et l'encouragement que je reçois de la:
@@ -550,6 +557,8 @@ prétendue insuffisance qui garantit la science au regard
 
 du véritable savant, comme si cette impuissance impolitique de la science n'était pas, aux yeux du véritable
 
+XXVI
+
 ; [p. XXVII] savant, sa marque même, la cause de sa grandeur éminente, la condition de sa dignité.
 Quand un démagogue met une grande S à Science et
 
@@ -613,7 +622,7 @@ mouvement démocratique, si plein de promesses, formulées, trahi par son État-
 l'immense mouvement socialiste, si plein de promesses,
 presque réalisées, trahi par son État-Major politique
 parlementaire, vendu au capitalisme, retourné en
-à que nous n'avons pas à renier, au moment même qu'il
+usurpations capitalistes; et le violent mouvement dreyfusiste, que nous n'avons pas à renier, au moment même qu'il
 ouvrait une ère de révolution pour la justice, envahi
 de la corruption politique, trahi par son État-Major
 politique parlementaire, vendu, retourné au point de
@@ -642,6 +651,8 @@ fabrication d'un aussi énorme cahier, quatre cent vingt
 pages, presque toutes de sept, très denses, tiré à dix
 mille, représente pour nous un effort considérable; nous
 sommes assurés qu'à cet effort considérable de fabrication nos amis, nos abonnés répondront par un effort,
+
+xxix b.
 
 [p. XXX] au moins égal, de propagande; je dis au moins égal,
 
@@ -718,6 +729,8 @@ grande ville.
 Je ne veux point leur en faire un reproche, et je ne
 veux point commencer incidemment ici d'étudier le
 gouvernement des intellectuels, plus envahissant tous
+
+XXXI
 
 [p. XXXII] les jours; je veux noter seulement que ce manque est
 particulièrement grave pour ceux de nos camarades qui
@@ -807,8 +820,7 @@ précisément, me dit-il en confidence, l'objet de mon
 premier discours à la Chambre. Vous allez voir combien c'est simple: j'affecte à ma réforme la totalité du
 
 (1) Discours prononcé devant la Commission d'enseignement du
-Congrès des républicains radicaux et radicaux-socialistes, le
-octobre 1902.
+Congrès des républicains radicaux et radicaux-socialistes, le Il octobre 1902.
 
 [p. 8] budget des cultes, les trois quarts du budget de la
 guerre et les deux tiers du budget de la marine. Par ce
@@ -928,8 +940,7 @@ demandez au proviseur quel est le professeur principal
 de la classe de votre fils, il consulte un tableau, compte
 les heures de service et finalement finit par vous avouer
 qu'il n'en sait rien, qu'il le demandera l'un de ces jours
-au recteur, qui lui-même consultera le ministre, attendu
-l'année scolaire, sont en lutte ouverte, à couteau tiré,
+au recteur, qui lui-même consultera le ministre, attendu que M. X... ou M. Z... depuis le commencement de l'année scolaire, sont en lutte ouverte, à couteau tiré,
 prétendant l'un et l'autre être le professeur principal
 authentique. L'unité dans la diversité, c'était l'ancienne
 définition du beau, mais nous avons changé tout cela.
@@ -1099,7 +1110,9 @@ félicité; l'apprentissage serait la démonstration théorique et pratique du p
 plus compliquées. Et Proudhon se demande pourquoi
 le travail de l'ouvrier, compagnon du maître, ne serait
 pas « une réjouissance perpétuelle, une procession
-: Et voici la réalité: un homme exténué, pâle et hâve
+: triomphale ».
+
+Et voici la réalité: un homme exténué, pâle et hâve
 de privations et de souffrances, suant et peinant douze
 heures par jour afin d'enrichir le capitaliste, le maître,
 oppresseur de l'ouvrier, parce qu'il est propriétaire de
@@ -1190,7 +1203,9 @@ canot du sauvage et le redoutable torpilleur, la simple
 poulie et le chronomètre compliqué. On peut esquisser
 une sorte d'alphabet du travailleur:
 
-BARRE OU LEVIER (Pieu, tige, colonne, pal, piquet).
+a) BARRE OU LEVIER (Pieu, tige, colonne, pal, piquet).
+
+b) Croc (crochet, agrafe, clef, sergent, valet, ancre, tenon, harpon, etc.).
 
 Chacun lachèvera à sa guise. L'idée neuve et
 féconde c'est que le travail manuel, vraiment éducatif
@@ -1387,7 +1402,7 @@ en dépit même de la langue française et de
 l'Académie qui définissait le Collège « un établissement où
 l'on enseigne les lettres, les sciences, les langues et
 
-[p. 29] où demeurent d'ordinaire plusieurs professeurs ou
+[p. 29] où demeurent d'ordinaire plusieurs professeurs ou régents ».
 
 Conséquence bizarre du mauvais choix d'un nom;
 
@@ -1565,6 +1580,8 @@ abattit quelques arbres, les assembla en radeau, se fit,
 dit-on, une voile de la chemise de Gribouille et, traversant le bras de mer, arriva promptement au terme
 de son voyage. A vouloir persuader son compagnon,
 Minerve avait perdu son grec.
+
+III
 
 Voici donc à quelle conclusion aboutit toute cette
 suite d'arguments à la fois pédagogiques et politiques.
@@ -1949,8 +1966,7 @@ félicitations; Grant, flegmatiquement: « Oh! très bien,
 mais l'hypothèse? — Comment, l'hypothèse; que voulez-vous dire? — Eh oui, dans quels cas, à la guerre,
 exécuteriez-vous ces mouvements? » Les manœuvres
 continuèrent ; formations irréprochables en colonnes
-serrées, à allure vive, et toujours Grant de demander:
-à pas d'hypothèse. » On nous assure que dans notre
+serrées, à allure vive, et toujours Grant de demander: Et l'hypothèse? » Et Forey de répondre: « Il n'y à pas d'hypothèse. » On nous assure que dans notre
 armée on a renoncé à la manœuvre pour la manœuvre,
 à l'école pour l'école, qu'on a cessé de prendre le moyen
 pour la fin et reconnu définitivement que la manœuvre
@@ -2799,17 +2815,16 @@ se désigne elle-même. Si le fils d'une famille riche ou
 simplement aisée fait des études secondaires, ce ne
 sont pas les promesses de son intelligence, c'est simplement la situation de sa famille qui en décide. Je ne
 
-[p. 83] réclame pas contre ce « privilège », mais je voudrais à
+[p. 83] réclame pas contre ce « privilège », mais je voudrais qu'on étendît le champ de la sélection.
 
-Autrefois il y avait un baccalauréat très démocratique; c'était le baccalauréat sciences; si les études
+Autrefois il y avait un baccalauréat très démocratique; c'était le baccalauréat es sciences; si les études
 avaient été instituées comme elles le sont aujourd'hui,
 tel qui est arrivé aux plus hauts grades universitaires
 ne serait pas même bachelier. Je connais d'éminents
 professeurs qui ne sont entrés dans l'Université que
 par cette petite porte, aujourd'hui fermée.
 
-Je ne demande pas le rétablissement du baccalauréat
-sciences; ce que je demande, et j'y insiste, c'est une
+Je ne demande pas le rétablissement du baccalauréat es sciences; ce que je demande, et j'y insiste, c'est une
 organisation qui permette à un bon élève de l'enseignement primaire d'entrer de plain-pied dans l'enseignement secondaire et de ne pas s'attarder nécessairement aux éléments du grec et du latin, regardés bien à
 tort comme la caractéristique de cet enseignement.
 C'est le bon côté de l'enseignement classique moderne;
@@ -2978,8 +2993,7 @@ courte brochure, intitulée Le Lycée de quatre ans. Cette
 brochure fut écrite sous la forme d'un article de la
 
 [p. 89] Revue Occidentale. Je devais bien ce témoignage de
-reconnaissance aux positivistes, puisque
-à leur maître Auguste Comte le principe et les dispositifs
+reconnaissance aux positivistes, puisque j'empruntais à leur maître Auguste Comte le principe et les dispositifs
 
 de la classification des sciences. Toutefois, je dois aussi
 
@@ -3018,7 +3032,7 @@ moi sur la simple considération des intérêts pratiques,
 
 nous sommes arrivés à peu près aux mêmes conclusions.
 Qu'on lise sa brochure: Le Lycée de quatre ans, et
-surtout son livre: L'Enseignement intégral, et l'on
+surtout son livre: & L'Enseignement intégral, et l'on
 verra que nos critiques et nos déductions se sont bien
 souvent rencontrées. » Ainsi parle M. Gabriel Hanotaux
 dans son livre: Du choix d'une carrière. Si je n'ai pas
@@ -3454,7 +3468,7 @@ opérations de l'arithmétique et des problèmes élémentaires, connaissance pr
 
 [p. 106] rudiments (mais cette dernière condition n'est pas absolument obligatoire) d'une langue étrangère.
 
-À physique, de biologie, de sociologie, devenant respectivement pour chaque année d'enseignement les professeurs principaux des classes successives, il est
+VI. Les quatre professeurs de mathématique, de physique, de biologie, de sociologie, devenant respectivement pour chaque année d'enseignement les professeurs principaux des classes successives, il est
 d'autant plus important que leur enseignement soit
 coordonné rigoureusement en vue du but à atteindre,
 en d'autres termes, qu'il fasse un tout vivant où les parties ne se conçoivent nettement qu'en vue du tout dont
@@ -3855,6 +3869,9 @@ méthode et s'exprimer avec clarté. Il y en a. Si par
 hasard, dans une grande ville d'Université comme
 Lyon, vous n'aviez pas le bonheur de les rencontrer, il
 vaudrait mieux renoncer à l'entreprise: elle échouerait.
+
+III
+
 Puisqu'elle a pleinement réussi, c'est donc qu'il n'y a
 aucune difficulté invincible, ni du côté des sciences à
 enseigner, ni du côté des professeurs qui les enseignent: en ce qui concerne le public, il a dépassé les
@@ -4128,6 +4145,9 @@ notions positives. Justement, la nature a voulu que le
 vieillard fût aussi avide de se raconter que le jeune
 homme est ardent à s'épancher. « Dans une société
 supérieure à la nôtre et telle qu'elle sera un jour, l'en133!
+
+133
+
 VIII
 
 seignement intermittent sera, je n'en fais pas doute, un
@@ -4251,13 +4271,15 @@ l'enseignement du Congrès des républicains
 radicaux et radicaux-socialistes, le 11 octobre
 
 deuxième cahier de la sixième série
-L'Enseignement intégral et les Humanités
-Deuxième partie. — L'Enseignement intégral et
+L'Enseignement intégral et les Humanités scientifiques Deuxième partie. — L'Enseignement intégral et
 : GRR Déposition devant la Commission d'enquête
 parlementaire sur l'Enseignement secondaire,
 compte rendu sténographique officiel, séance
 du 22 mars 1899; où inclus un tableau des?
 fi? quatre années; classes; conférences;
+
+III 88
+
 où inclus, à la fin, les dix-huit propositions;
 L'organisation rationnelle des Universités
 En populaires: :
@@ -4265,7 +4287,15 @@ Troisième partie. — L'organisation rationnelle
 des Universités populaires........117 Communication au congrès de la Ligue fran-
 S'AR çaise de l'Enseignement, vingt-deuxième conAU 72; »
 Es grès national, tenu à Lyon du 25 au 28 septembre 1902;
-1 où inclus un tableau de la correspondance
+I 118
+
+II 121
+
+III 124
+
+IV 129
+
+Annexes 137 où inclus un tableau de la correspondance
 partielle entre l'enseignement des Lycées et
 celui des Ecoles primaires supérieures.
 

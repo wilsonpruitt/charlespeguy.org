@@ -84,7 +84,8 @@ Le ET DE NOS SEPT.
 
 Le présent petit index alphabétique donne automatiquement : .
 a) pour tout nom d'auteur le nom du cahier;
-pour le nom du cahier réciproquement le nom de
+
+b) pour le nom du cahier réciproquement le nom de
 l'auteur toutes les fois que le nom du cahier forme un
 titre assez caractérisé ;
 c) pour tout nom d'auteur ou de cahier, c'est-à-dire
@@ -94,7 +95,7 @@ général de nos collections complètes, le numéro d'ordre
 de la série étant naturellement composé en grandes
 capitales de romain et le numéro d'ordre du cahier
 lui-méme, dans la série ainsi déterminée, en chiffres
-arabes, de sorte que par exemple doit évidemment
+arabes, de sorte que V-17 par exemple doit évidemment
 se lire dix-septième cahier de la cinquième série;
 II) la date du bon à tirer, ou, à son défaut, la date du
 fini d'imprimer, ou, à son défaut, la date du cahier
@@ -108,13 +109,16 @@ et de nos sept premières séries
 
 14 4 chaque jour, — poèmes, — de François Porché (V-17,
 vers l'action, — de René Salomé 17 décembre 1900, un
-cahier en voie d'épuisement.......... douze francs
+cahier en voie d'épuisement.......... douze francs 23
+
 Action Socialiste, par Jean Jaurès, — première série; Le
 … Socialisme et l'Enseignement; le Socialisme et les Peuples,
-trois francs cinquante
+trois francs cinquante 3
+
 Aërt, — trois actes, — de Romain Rolland, — premier
 août 1898, — un volume en voie d'épuisement............
-RUE sept francs:
+RUE sept francs: 2
+
 courrier d'Algérie, — par François Dagen, — cahier de courriers, — considérations sur les causes de la grandeur À
 “et de la décadence de l'antisémitisme en Algérie
 ourrier d'Algérie, —cinq brèves rectifications de Bernard-
@@ -125,10 +129,11 @@ LA ENNEMIS trois francs cinquante
 — — la séparation des Églises et de L'État (NI-14,
 — — — — édition du Siècle, en vente à la librairie
 des cahiers six francs — — la Séparation des Églises et de l'État, — la sépa-
-Cahier d'annonces jeudi 4 avril 1901, un cahier en
+Cahier d'annonces (II-io, jeudi 4 avril 1901, un cahier en
 la politique anticléricale et le socialisme, — par Édouard
 Jeanne d'Arc, — drame en trois pièces, — de Marcel et
-Pierre Baudouin, décembre 1897, — Domremy, les batailles,
+Pierre Baudouin, décembre 1897, — Domremy, les batailles, Rouen dix francs i
+
 Joseph d'Arimathée, — trois actes de Gabriel Trarieux,
 première pièce des Vaincus (IV-16, mardi 7 avril 1903.....
 ; Pour l'Arménie, — par Pierre Quillard, — mémoire et
@@ -137,17 +142,19 @@ cahier d'annonces (I-10, jeudi 4 avril 1901, un cahier en
 Moines de l'Athos, — par Henri Lebeau, Jérôme et Jean
 à l'aube fraternelle, par Émile Moselly; l'arrivée, au camp,
 au fort (IV-2, jeudi 23 octobre 1902, un cahier épuisé, n'est
-plus mis en vente que dans les collections complètes de la
+plus mis en vente que dans les collections complètes de la quatrième série 176
+
 Aulard, — Histoire politique de la Révolution française,
 — extrait de l'avertissement (I-10, jeudi 4 avril 19071, un
 Étienne Avenard, — le 22 Janvier nouveau style (NI,
 
 : [p. 9] Bacchus, — drame en trois actes, — de Lionel Landry (8,
 jeudi 28 février 19071, un cahier en voie d'épuisement....…..
-a Marcel et Pierre Baudouin, — Jeanne d'Arc, — drame en
+huit francs 30 Marcel et Pierre Baudouin, — Jeanne d'Arc, — drame en
 trois pièces, — Domremy, les batailles, Rouen, — décembre
 À È Pierre Baudouin, — Marcel, — premier dialogue de la cité
-. — — La chanson du roi Dagobert, première chansonFe née (IV-15, mardi 24 mars 1903............. un france
+. — — La chanson du roi Dagobert, première chansonFe née (IV-15, mardi 24 mars 1903............. un france 281
+
 Joseph Bédier, — sur l'œuvre de Gaston Paris (V-14,
 :4 — — Cahiers de la Quinzaine, — note sur Le roman de
 Tristan et Iseut (VI-15, mardi 18 avril r905..... six francs
@@ -164,7 +171,7 @@ en citation dans l'affaire Dreyfus), — clôture! (IV-18, mardi
 (IV-12, mardi i y février igo3 un franc 217 Bernard-Lazare, — l'oppression des Juifs dans l'Europe
 orientale, — les Juifs en Roumanie (US, jeudi 13 février
 
-ù [p. 10] Bernard-Lazare, — une lettre adressée à monsieur Th.
+1902 deux francs 114 [p. 10] Bernard-Lazare, — une lettre adressée à monsieur Th.
 Delcassé, ministre des affaires étrangères, — de Budapest, Le
 — — la loi et les congrégations, — consultation (HE-21,:
 ne: samedi 16 août 1902........... trois francs cinquante 17%
@@ -204,29 +211,42 @@ un franc
 
 P. Birukov, — introduit l'Église et l'État, de Tolstoi (VI-13,
 
-Le Bloc de Clemenceau, indications de librairie complètes,
-
-et collections mardi 8 décembre 1903, deux francs
+Le Bloc de Clemenceau, indications de librairie complètes, relevé numérique, catalogue analytique sommaire, numéros et collections mardi 8 décembre 1903, deux francs
 
 [p. 11] Boecklin chez les Français, — par Léon Deshairs; '.
 aurice Bouchor, — une lettre sur ce que l'on peut jouer
 dans une représentation populaire (II-6, samedi 28 dé-
 BAL 0 Célestin Bouglé, — tout un dossier dans le cahier la délation aux Droits de l'Homme, textes formant dossier (VI-9, À
 19 mars 1901, un cahier en voie d'épuisement............:
-Émile Boutroux, président du Conseil de direction, — discours pour l'inauguration des locaux et pour l'ouverture
-des cours à l'École des Hautes Études Sociales jeudi
+
+huit francs 30
+
+Émile Boutroux, président du Conseil de direction, — discours lu pour l'inauguration des locaux et pour l'ouverture
+des cours à l'École des Hautes Études Sociales (II-i, jeudi
 29 novembre 1900, un cahier en voie d'épuisement.......
+
+douze francs 22
+
 Pierre Savorgnan de Brazza, les derniers jours de M. de
 ‘Brazza, par Félicien Challaye (VII-12, mardi 20 février 1906,
 deux francs
 Jean des Brebis ou le livre de la misère, — par Emile Moselly; Jean des Brebis, à la belle étoile, le revenant, la
 mort du Bouif, le Trompion, Cri-Cri (V-15, mardi 26 avril
 enn, — Yves Madec professeur de collège (VI-10, mardi
-4 de Bretagne, — par Edmond Lebret (IV-11, mardi
+y février 1900 trois francs cinquante
+
+courrier de Bretagne, — par Edmond Lebret (IV-11, mardi 3 février 1903 un franc 215
+
 Henri Brisson, — préface au cahier de Raoul Allier, — la
 séparation des Églises et de l'État (VI-14, mardi 4 avril 1905,
-— édition du Siècle, en vente à la librairie des cahiers,
-… M. Brunetière historien, — par Daniel Delafarge (1-15,
+—
+
+six francs
+
+édition du Siècle, en vente à la librairie des cahiers,
+… six francs
+
+M. Brunetière historien, — par Daniel Delafarge (1-15,
 mardi 23 juillet 1901, un cahier en voie d'épuisement,
 
 En duction et notes de L. Lévi: première partie, Maximilien
@@ -258,9 +278,14 @@ EX, 16 janvier 1902, un cahier en voie d'épuisement..…........
 ; — — la réorganisation du Congo français (VII-16,
 1. Chaumié, ministre de l'Instruction publique et des BeauxMN Arts, — Discours prononcé aux funérailles d'Emile Zola
 (IV-5, jeudi 4 décembre 1902 deux francs 181 — — Discours prononcé à l'inauguration du monument
-; Courrier de Chine, du temps de l'expédition de Chine, par
+; Renan (V-3, mardi 10 novembre 1903 deux francs 278
+
+Courrier de Chine, du temps de l'expédition de Chine, par
 Lionel Landry (1-5, lundi 28 janvier 1901, un cahier en
-voie d'épuisement huit francs 28 — — même temps, du même (Il-14,samedi 6 juillet 1907,
+voie d'épuisement huit francs 28 — — même temps, du même (11-14, (Il-14,samedi 6 juillet 1907,
+
+un franc 36
+
 premier dialogue de la cité harmonieuse, — Marcel, —
 par Pierre Baudouin, juin 1898......... deux francs
 1 de la Cité Socialiste, — par Pierre Deloire, août 1897...
@@ -275,10 +300,11 @@ les deux Congo devant la Belgique et devant la France,
 à par Pierre Mille et Félicien Challaye (VII-16, mardi 13 avril
 É Pour et contre les congrégations, — dossier (I-21, samedi -
 La préparation du congrès socialiste national (1-2, 20 janvier 1900, un cahier en voie d''épuisement, douze francs
-Le — — (13, 5 février 1900, un cahier en voie d'épuisement........ douze francs 10 — — 20 février 1900, un cahier en voie d'épuise-
+Le — — (13, 5 février 1900, un cahier en voie d'épuisement........ douze francs 10 — — (1-4, 20 février 1900, un cahier en voie d'épuise-
 à La dernière préparation et la tenue du congrès socialiste
 national (1-7, 5 avril 1900, un cahier en voie d'épuisement,:
-1! Compte rendu sténographique non officiel de la version
+
+neuf francs 1! Compte rendu sténographique non officiel de la version
 française du cinquième congrès socialiste international tenu
 à Paris du 23 au 27 septembre 1900 (Il-16, mardi 13 août
 he: le congrès de Dresde, — textes et documents, — septembre
@@ -302,7 +328,8 @@ Ne Lavergne (III-8, jeudi 13 février 1902, deux francs 117 D Henri Dagan, — l
 14 la chanson du roi Dagobert, — première chansonnée, —
 . Danton, — trois actes, — de Romain Rolland (1-6, jeudi
 10 février 1907, un cahier épuisé, n'est plus mis en vente que
-dans les collections complètes de la deuxième série
+dans les collections complètes de la deuxième série 29
+
 Jean Deck, — cahier de courriers, — courrier de Finlande, — en particulier sur les troubles des 17 et 18 avril
 1902 (III-17, mardi 3 juin igos un franc 149 — — Pour la Finlande, mémoire et documents (Il-21,
 “23 juillet 19071, un cahier en voie d'épuisement............
@@ -317,7 +344,8 @@ d'un profane sur l'affaire Loisy (VI-17, mardi 23 mai 1905,
 à la librairie des cahiers deux francs
 Pour et contre Diderot, — confrontation (II-7, samedi
 2 mars 1901, un cahier épuisé, n'est plus mis en vente que
-dans les collections complètes de la deuxième série....
+dans les collections complètes de la deuxième série.... 29
+
 Dingley, l'illustre écrivain, — par Jérôme et Jean Tharaud
 le congrès de Dresde, — textes et documents, — septembre
 1903, — une édition de Gaston Raphaël (V-16, mardi
@@ -325,13 +353,17 @@ le congrès de Dresde, — textes et documents, — septembre
 L'Afjaire Dreyfus, — textes et documents (1-1, 5 janvier
 1900, un cahier en voie d'épuisement.... dix francs
 1901, un Cahier en voie d'épuisement... huit francs
-— — docteur Oyon, — précis de l'affaire Dreyfus,
+— — 28
+
+docteur Oyon, — précis de l'affaire Dreyfus,
 lettre à un ami qui ne sait pas, préface d'Anatole France,
 éditions de Pages libres, annonce (IV-13, mardi 24 février
 
 Jaurès; docteur Oyon, — précis de l'Affaire Dreyfus,
 — deuxième annonce (IV-17, mardi 28 avril 1908 trois francs cinquante 235 et
-— — Charles Péguy, — Affaire Dreyfus, — Cahiers de
+— — 237
+
+Charles Péguy, — Affaire Dreyfus, — Cahiers de
 la Quinzaine, — Débats parlementaires; dossier: demande
 d'enquête, lettre adressée au ministre de la guerre par
 
@@ -362,19 +394,21 @@ cours à l'École des Hautes Études Sociales (U-r, jeudi:
 
 cahier Les Universités Populaires, 1900-1901, — I. — Paris
 
-et banlieue (Ul-10, jeudi a j février 1002 un franc i38 Paul Dupuy, — la vie d'Évariste Galois mardi
+et banlieue (Ul-10, jeudi a j février 1002 un franc i38 Paul Dupuy, — la vie d'Évariste Galois (V-2, mardi
 Élie Eberlin, — juifs russes, — le bund et le sionisme, les
 partis juifs en Russie; Vladimir Korolenko, traduction de
 la maison numéro 13 (VI-6, mardi 6 décembre 1904......:.. à
 Lie École des Hautes Études Sociales, — école de morale, école
 
-sociale, école de journalisme, 1900-1907 (1-1, jeudi 29 novembre 1900, un cahier en voie d'épuisement douze francs École socialiste, — une annonce (U-r0, jeudi avril 19017,
+sociale, école de journalisme, 1900-1907 (1-1, jeudi 29 novembre 1900, un cahier en voie d'épuisement douze francs 22
+
+École socialiste, — une annonce (U-r0, jeudi avril 19017,
 un cahier en voie d'épuisement.......... douze francs
 31 de l'Église et de l'État, — par Georges Sorel, — fragments:
 l'Église et l'État, — de Tolstoi, — traduction J.-W. Bienstock, — introduit par P. Birukov(VI-13, mardi 21 mars 1905
 un franc
 
-la tragédie d''Elektre et Oreste, — trois actes, — de Suarès à
+la tragédie d''Elektre et Oreste, — trois actes, — de Suarès (VI-ii, mardi 21 février 190 5 trois francs cinquante
 Travail des enfants, — discussion à la Chambre de la proposition de loi portant nouvelle réglementation du travail
 
 des enfants, des filles mineures et des femmes dans les établissements industriels (1-2, 20 janvier 1900, un cahier en;
@@ -396,6 +430,9 @@ mis en vente que dans les collections complètes de la troisième série........
 — — édition Ollendorff, en vente à la librairie des cahiers
 … Pierre Félix, — une contribution aux Preuves (1-5, lundi
 28 janvier 1901, un cahier en voie d'épuisement...........
+
+huit francs 28
+
 courrier de Finlande, — cahier de courriers, — par Jean
 Deck, — en particulier sur les troubles des 17 et 18 avril 1902
 Pour la Finlande, mémoire et documents, — par Jean Deck
@@ -408,14 +445,18 @@ d'épuisement douze francs 9 — — Prolétariat et science (1-6, 20 mars 1900,
 — — Diderot, ami du peuple (II-7, samedi 2 mars 19017,
 un cahier épuisé, n'est plus mis en vente que dans les
 collections complètes de la deuxième série...........
-— — Cahiers de la Quinzaine; la liberté par l'étude;
+— — 29
+
+Cahiers de la Quinzaine; la liberté par l'étude;
 histoire contemporaine: la loi est morte, mais le juge est
 vivant; vol domestique; les juges intègres; pensées de
 Riquet; discours pour la liberté (I-15, mardi 29 avril 1902,
 — — L'affaire Crainquebille, — édition complète (IV-7,!
 mardi 7 octobre 1902, un cahier retiré du commerce, n'est
 plus mis en vente que dans les collections complètes de la
-— — Discours prononcé aux funérailles d'Émile Zola (IV-5, jeudi 4 décembre 1 go2 deux francs 181 — —
+— — quatrième série 174
+
+Discours prononcé aux funérailles d'Émile Zola (IV-5, jeudi 4 décembre 1 go2 deux francs 181 — —
 préface au docteur Oyon, précis de l'affaire
 Dreyfus, lettre à un ami qui ne sait pas, éditions de Pages
 libres, annonce (IV-13, mardi 24 février 1903, un franc
@@ -423,15 +464,19 @@ d''Anatole France; l'affaire Crainquebille, administration
 (IV-i5, mardi 24 mars igo3 un franc 233 — — Discours prononcé à l'inauguration du monument:
 — — Éditions d'art. — Voir Édouard Pelletan;
 courrier de France, grève générale des mineurs, du
-Bulletin de l'Office du travail mardi 13 janvier 1903,
+Bulletin de l'Office du travail (IV-9, mardi 13 janvier 1903,
 la France vue de Laval, — par Félicien Challaye (W-r2,
 
 [p. 21] Gallouédee, une lettre portant témoignage dans la polémique Téry jeudi 16 janvier 1902, un cahier en voie
 (53 La vie d'Évariste Galois, — par Paul Dupuy, — avec un
-très beau portrait de Galois mardi 27 octobre 1903...
+très beau portrait de Galois (V-2, mardi 27 octobre 1903...
 Louis Gillet, — La tour d'Armor, — gwerz de Cornouailles,
 — dans le premier Cahier de Noël (IV-7, samedi 20 décembre 1902, un cahier en voie d'épuisement.............
-— — Nos maîtres d'autrefois, — les Primitifs français,
+— —
+
+huit francs 200
+
+Nos maîtres d'autrefois, — les Primitifs français,
 — dans le cahier de Noël de la sixième série (VI-7, mardi
 6 la vie et les prophéties du comte de Gobineau, — de Robert
 Dreyfus (VI-16, mardi 9 mai 1905, un cahier retiré du:
@@ -443,16 +488,22 @@ Jean Grave et Urbain Gohier, — un dossier, — par Ludovic
 Urbain Gohier, — une lettre de rectification au dossier
 Jean Grave et Urbain Gohier (U-15, mardi 23 juillet 1907,
 un cahier en voie d'épuisement........... huit francs
-; — — dossier comment il a quitté l'Aurore (Il-18, mardi
-— — une rectification, dans le cahier Émile Zola (IV-5,
+; — — 37
+
+dossier comment il a quitté l'Aurore (Il-18, mardi
+— — 10 juin 1902 un franc 151
+
+une rectification, dans le cahier Émile Zola (IV-5,
 à — — annonce du Vieux Cordelier ({V-11, mardi 3 fé-
 — — Spartacus, — cinq actes (VI-12, mardi 7 mars;
 
 [p. 22] Gorki, — une photographie de Tolstoi et Gorki se promenant ensemble à Iasnaïa Poliana.... deux francs
 m Jean Grave et Urbain Gohier, — un dossier, — par Ludovie La
 la Grève, — trois actes, — de Jean Hugues (II-6, samedi
-28 décembre igoi un franc m grève générale des mineurs, courrier de France, du Bulletin de l'Office du travail mardi 13 janvier 1903...
-grèves d'Armentières, du même Bulletin mardi 5 jan-
+28 décembre igoi un franc m grève générale des mineurs, courrier de France, du Bulletin de l'Office du travail mardi 13 janvier 1703. . . .
+
+un franc 204
+grèves d'Armentières, du même Bulletin (V-7, mardi 5 jan-
 Charles Guieysse, — Intellectuels et socialisme, — contribution (1-9, mardi 19 mars 1901, un cahier en voie d'épuisement........ huit francs 30
 — — Les Universités Populaires et le mouvement ouvrier à
 — — édition du cahier les Universités Populaires, 1900-
@@ -460,7 +511,7 @@ Charles Guieysse, — Intellectuels et socialisme, — contribution (1-9, mardi 
 Paul Guieysse, député du Morbihan, — discours pour la
 remise du monument de Renan au maire de Tréguier
 (V-3, mardi 10 novembre 1903........ deux francs 272 Guillerm, maire de Tréguier, — réponse à M. Paul Guieysse:
-pour l'inauguration du monument Renan mardi 10 novembre 1903........ deux francs 273 H les haleurs, — d'Émile Moselly (VII-r9, mardi 24 juillet 1906 a
+pour l'inauguration du monument Renan (V-3, mardi 10 novembre 1903........ deux francs 273 H les haleurs, — d'Émile Moselly (VII-r9, mardi 24 juillet 1906 a
 Daniel Halévy, — Michelet et Quinet; — et dans le même;
 cahier présentation des quelques textes (IV-21, mardi 21 [p. 23] juil-
 
@@ -500,14 +551,15 @@ petit index alphabétique du catalogue analytique sommaire (VII-1, mardi 26 sept
 n'est plus mis en vente que dans les collections complètes
 courrier d'Indo-Chine, — par Félicien Challaye jeudi EEE,
 Second courrier d''Indo-Chine, — par Félicien Challaye
-(IV-9, mardi 1 3 janvier igo3 un franc 2o5 les Intellectuels devant le socialisme; l'amnistie et les socialistes, — par Hubert Lagardelle (II-4, vendredi 18 janvier 1901, un cahier en voie d'épuisement, huit francs
+(IV-9, mardi 1 3 janvier igo3 un franc 2o5 les Intellectuels devant le socialisme; l'amnistie et les socialistes, — par Hubert Lagardelle (II-4, vendredi 18 janvier 1901, un cahier en voie d'épuisement, huit francs 25
+
 Intellectuels et socialisme, — par Charles Guieysse, —une
 contribution (II-9, mardi 19 mars 1901, un cahier en voie
 Intellectuels et socialisme, — par Paul Mantoux, — une
 contribution (Îl-9, mardi 19 mars un cahier en voie
 Pour et contre les libertés internationales, — dossier:
 Clemenceau-de Pressensé, Clemenceau-Jaurès, débat pour
-et contre les libertés internationales mardi 8 décembre KE.
+et contre les libertés internationales (V-5, mardi 8 décembre KE.
 Dee eee de cnne ere ces ess geo cece OGC EAP TA
 le 22 janvier nouveau style, par Étienne Avenard (NIE-5, à
 impressions sur la vie japonaise, — par Félicien Challaye;
@@ -522,9 +574,15 @@ un cahier en voie d'épuisement........... huit francs
 ) — — Études Socialistes jeudi 5 décembre 1901,un
 cahier non mis dans le commerce, n'est plus mis en vente
 que dans les collections complètes de la troisième série
-— — Études Socialistes, — édition Ollendorff, en vente
+— — 99
+
+Études Socialistes, — édition Ollendorff, en vente
 à la librairie des cahiers........ trois francs cinquante
-— — Affaire Dreyfus, — Débats parlementaires, — In-
+— — 104
+
+Affaire Dreyfus, — Débats parlementaires, — Intervention Jaurès (IV-17, m.ardi 28 avril 1703
+
+trois francs cinquante 235
 — — le comité catholique pour la défense du Droit, une
 lettre à Jaurès, à laquelle Jaurès n'a point répondu (1V-20,
 — — dossier Clemenceau-Jaurès pour et contre les
@@ -539,7 +597,9 @@ congrès et débats;
 
 impressions sur Java, — de Félicien Challaye, — fragments
 de journal (IV-13, mardi 24 février 1903.... un franc
-; Jean-Christophe, — de Romain Rolland, — I. — l'aube
+; 226
+
+Jean-Christophe, — de Romain Rolland, — I. — l'aube
 la librairie des cahiers.............. trois francs cinquante
 
 LEO Jean-Christophe, — de Romain Rolland, — II. — le matin; …
@@ -563,22 +623,25 @@ Maurice Kahn, — cahiers de courriers, — courriers
 3 des U. P. mai 1904; causerie sur Liberté (V-20, mardi 13 sep"
 
 [p. 27] l'Oppression des juifs dans l'Europe orientale, — les massacres de Kichinef et la situation des prolétaires juifs en
-Russie, — par Henri Dagan mardi 13 octobre 1903,:
+Russie, — par Henri Dagan (V-i, mardi 13 octobre 1903,:
 Vladimir Korolenko, — la maison numéro 13, — traduit
 par Elle Eberlin; — une note d'Elie Eberlin (VI-6, mardi
-… Paul Lafargue (en citation, et non point à titre de collaborateur), — le Socialisme et les intellectuels, — conférence
-mardi 8 et jeudi 10 mai 1900, un cahier en voie d'épuisement Hubert Lagardelle, — les Intellectuels devant le socialisme;
+… Paul Lafargue (en citation, et non point à titre de collaborateur), — le Socialisme et les intellectuels, — conférence (1-9, mardi 8 et jeudi 10 mai 1900, un cahier en voie d'épuisement douze francs 18
+
+Hubert Lagardelle, — les Intellectuels devant le socialisme;
 …l'amnistie et les socialistes (1-4, vendredi 18 janvier 1901, un "21
-Louis Lamaud, — librairie et bibliographie du Bloc, A
+Louis Lamaud, — librairie et bibliographie du Bloc, relevé numérique, catalogue analytique sommaire, numéros
 et collections mardi 8 décembre 1903, deux francs 99 RAC
 Adolphe Landry, — annonce d'un article, La superstition
 es principes (IV-12, mardi 17 février 1903... un france
-… Lionel Landry, — courrier de Chine, du temps de l'expédition de Chine lundi 28 janvier 1901, un cahier en
+… 219
+
+Lionel Landry, — courrier de Chine, du temps de l'expédition de Chine (11-5, lundi 28 janvier 1901, un cahier en
 … février 1901, un cahier en voie d'épuisement, huit francs
 — courrier de Chine, même temps (I-14, samedi 6 juil-. A
 de Lanessan, — résultats de cette enquête, — conclu- CURE
 sions, — dans le cahier de Raoul Allier, la séparation des Églises et de l'État (VI-14, mardi avril 1905.. six francs
-— — édition du Siècle, en vente à la librairie des AU
+— — édition du Siècle, en vente à la librairie des cahiers six francs
 Laval, — dans Petites garnisons (V-12, mardi 15 mars 1904 on.
 
 : [p. 28] La France vue de Laval, — par Félicien Challaye (V-r2,
@@ -598,6 +661,8 @@ les libertés du personnel enseignant en France (II-15, mardi
 
 23 juillet 1901, un cahier en voie d'épuisement............
 
+huit francs 36
+
 A. Lavy, — l'œuvre de Millerand, table (Hi-12, samedi.
 Henri Lebeau, Jérôme et Jean Tharaud, — Moines de
 Edmond Lebret, — courrier de Bretagne ({V-11, mardi
@@ -606,14 +671,16 @@ grève générale des mineurs, du Bulletin de l'Office du tra:
 — — du même Bulletin, présentation de: grèves d'Ar-
 la lettre de convocation, — par Antonin Lavergne (IV-4,
 jeudi 20 novembre igo-2 un franc 180 Louise Lévi, — Congrès de Lyon, — compte-rendu analytique non ofliciel (-14, samedi 6 juillet 1901, un france
-— — Maximilien Robespierre, — un livre du Dr. Karl: y
+— — 35
+
+Maximilien Robespierre, — un livre du Dr. Karl: y
 Brunnemann, — traduction et notes de L. Lévi; première à
 partie: Maximilien Robespierre jusqu'à son entrée dans
-l'Assemblée nationale, 1758-1789 mardi 19 janvier 1904,.
-L'affaire Liebknecht (1-1, 5 janvier 1900, un cahier en voie à
+l'Assemblée nationale, 1758-1789 (V-8, mardi 19 janvier 1904,.
+L'affaire Liebknecht (1-1, 5 janvier 1900, un cahier en voie d'épuisement dix francs 6
 
 [p. 29] René Litalien, — professeur au lycée de Brest, — la crise
-religieuse de Renan, une étude mardi 10 novembre CE
+religieuse de Renan, une étude (V-3, mardi 10 novembre CE
 Le Livre pour tous, — une circulaire, — un commentaire
 réflexions d'un profane sur l'affaire Loisy, — de Paul
 Desjardins, — catholicisme et critique (VI-17, mardi 23 mai
@@ -622,7 +689,8 @@ Desjardins, — catholicisme et critique (VI-17, mardi 23 mai
 — de la situation faite à l'enseignement supérieur en
 “3 les Loups, — trois actes, — de Romain Rolland, — octobre
 …. la Lumière, — de Jérôme et Jean Tharaud, — le navire, le
-me cien, Timor, les ténèbres, juin 1900..... un franc
+me cien, Timor, les ténèbres, juin 1900..... un franc 2
+
 Congrès de Lyon, — compte rendu analytique non ofliciel,. à
 . —par Louise Lévi(I-14, samedi 6 juillet 1907,un franc
 … courriers de Macédoine, — par Maurice Kahn, — cahiers
@@ -643,7 +711,8 @@ mis dans le commerce, n'est mis en vente que dans les collections complètes de 
 Society Chicago, — le Monde sans Dieu, — a new catechism, — traduit avec l'autorisation de l'auteur par Le Clerc et
 feu de Pulligny, préface par Émile Vandervelde, député au
 Parlement belge, édition Cornély, en vente à la librairie des
-cahiers....! un franc cinquante 334 Paul Mantoux, — Intellectuels et socialisme, — une Conpi" tribution (Il-9, mardi 19 mars 1901, un cahier en voie
+cahiers....! un franc cinquante 334 Paul Mantoux, — Intellectuels et socialisme, — une Conpi" tribution (Il-9, mardi 19 mars 1901, un cahier en voie d'épuisement huit francs 30
+
 Marcel, — par Pierre Baudouin, — premier dialogue de la
 cité harmonieuse, juin 1898.............. deux francs
 à Ludovic Marchand, — Jean Grave et Urbain Gohier, dos- ne
@@ -672,7 +741,7 @@ Holyoake, — traduction Jean le Clerc de Pulligny (V-r1, rue
 mardi premier mars 190, un cahier non mis dans le com-
 ( ni merce, n'est plus mis en vente que dans les collections
 Le monde sans Dieu, de M. M. Mangasarian, — introduction de George Jacob Holyoake, — traduction Jean le Clerc
-de Pulligny, — préface par Émile Vandervelde, député au Parlement belge, — édition Cornély, en vente à la librairie des cahiers un franc cinquante … …
+de Pulligny, — préface par Émile Vandervelde, député au Parlement belge, — édition Cornély, en vente à la librairie des cahiers un franc cinquante … … 334
 
 quatre jours à Montceau, — par André Bourgeois
 . mardi 19 Mars 1901, un cahier en voie d'épuisement...... (LT
@@ -681,11 +750,13 @@ E. D. Morel, — préface, et post-scriptum au cahier de Le.
 Émile Moselly, — l'aube fraternelle, l'arrivée, au camp, au?:.2
 … fort (IV, jeudi 23 octobre 1902, un cahier épuisé, n'est
 
-[p. 32] plus mis en vente que dans les collections complètes de la
+[p. 32] plus mis en vente que dans les collections complètes de la quatrième série 176
+
 Émile Moselly, — Jean des Brebis ou le livre de la misère
 — — les retours, — les haleurs, le soldat (VII-19, mardi Du
 Le Mouvement Socialiste, — une annonce dans le cahier
-d'annonces (U-10, jeudi 4 avril 1001, un cahier en voie
+d'annonces (U-10, jeudi 4 avril 1001, un cahier en voie d'épuisement douze francs 31
+
 une citation du Mouvement Socialiste, incident Vliegen “02
 4 du Mouvement Socialiste; au Mouvement Socialiste (HI-18, ne
 le Mouvement Socialiste, annonces (IV-4, jeudi 20 no-
@@ -696,7 +767,7 @@ Bulletin de l'Office du travail, — courrier de France,
 grève générale des mineurs ([IV-9, mardi 13 janvier 1903, à
 
 ; — — grèves d'Armentières; couverture, sommaire d'un
-numéro mardi 5 janvier 1904, deux francs 309 et
+numéro (V-7, mardi 5 janvier 1904, deux francs 309 et
 
 [p. 33] Orléans, — dans Petites garnisons (V-19, mardi 15 mars
 Ostrogorski, — La Démocratie et l'organisation des
@@ -722,7 +793,9 @@ Charles Péguy, — Lettre du Provincial; réponse au Provincial; le « Triomphe
 cahier en voie d'épuisement............. dix francs
 a — — du second Provincial; réponse provisoire; la préparation du congrès socialiste national; travail des enfants; quinzaine (I-2, 20 janvier igoo, un cahier en voie d'épuisement douze francs 7, 8 et 9 — — la préparation du congrès socialiste national; travail des enfants;
 quinzaine 20 janvier 1900, un cahier en voie d'épuise-
-— — de la grippe; la préparation du congrès socialiste national; tra- “4
+— — douze francs 10 et Il
+
+de la grippe; la préparation du congrès socialiste national; tra- “4
 vail des enfants (1-3, 5 février 1900, un cahier en voie d'épuiA Semen::11130000. ARR douzefrancs Mo/s
 A — — dela grippe; la préparation du congrès socialiste. MM)
 national; travail des enfants (1-4, 20 février 1900, un cahier
@@ -750,7 +823,7 @@ Intellectuels, documents; comparaison; la Consultation
 “internationale ouverte à la Petite République sur l'affaire
 Dreyfus et le cas Millerand (1-11, mardi 3 et mercredi.
 4 juillet 1900, un cahier épuisé, n'est plus mis en vente
-que dans les collections complètes de la première série, Ne:
+que dans les collections complètes de la première série, quand il y en a 20 et 21
 — — Deuxième série au Provincial; administration;
 Lantier (12, vendredi 16 novembre 1900, un cahier en voie
 d'épuisement huit francs 21 — — Ajournement; nouvelles communications; nos
@@ -758,19 +831,24 @@ annonces, nos comptes rendus, École des Hautes Études
 ociales (I-x, jeudi 29 novembre 1900, un cahier en voie
 
 : — Pour ma maison; administration; Pages libres; rectifications; le théâtre social, matinée-conférence de
-“Jaurès; couverture (II-3, vendredi 21 décembre 1900, un
-_nistration; pour moi; contribution aux Preuves; Lionel
-Landry, courrier de Chine; couverture (1-5, lundi 28 janni. huit francs 27, 28 et
-tration; casse-cou; librairie des cahiers, annonces de - À
+“Jaurès; couverture (II-3, vendredi 21 décembre 1900, un cahier en voie d'épuisement huit francs 24
+
+— — où il y a des renseignements et des avis de _nistration; pour moi; contribution aux Preuves; Lionel
+Landry, courrier de Chine; couverture (1-5, lundi 28 janni. huit francs 27, 28 et 29
+
+— — on il y a un recensement et un appel de tration; casse-cou; librairie des cahiers, annonces de - À
 librairie; pour et contre Diderot; librairie des cahiers (1-7,
 « samedi 2 mars 1901, un cahier épuisé, n'est plus mis en
 “vente que dans les collections complètes de la deuxième
-4 ‘es — cahier d'annonces; procès-verbaux; pour les étudiants russes; Aulard, Histoire politique de la Révolution française; nos annonces; les Journaux pour tous; la Propa-
+série 29 et 30 — cahier d'annonces; procès-verbaux; pour les étudiants russes; Aulard, Histoire politique de la Révolution française; nos annonces; les Journaux pour tous; la Propa-
 
 [p. 36] « gande socialiste; Société des Visiteurs; le Mouvement
 Socialiste; la Revue d'Art dramatique; Société nouvelle de
 librairie et d'édition; école socialiste; annonces des cahiers
 (-10, jeudi 4 avril 1901, un cahier en voie d'épuisement...
+
+douze francs 31
+
 Charles Péguy, — Compte rendu de mandat; librairie des
 cahiers; Collège libre des Sciences sociales; la révolution
 sociale sera morale ou elle ne sera pas (Il-r1, jeudi 25 avril
@@ -784,27 +862,30 @@ n'est plus mis en vente que dans les collections complètes;
 une rectification au dossier Jean Grave et Urbain Gohier;.
 sanglante bataille socialiste (1-15, mardi 23 juillet 1901, un
 cahier en voie d'épuisement.......... huit francs 36 et
-— — compte rendu sténographique non officiel de la.
+— — 87
+
+compte rendu sténographique non officiel de la.
 version française du cinquième congrès socialiste international tenu à Paris du 23 au 27 septembre 1900; présen-
 — — Compte rendu de Congrès; bilan; attentats dans
-Yonne; Cahiers nivernais; librairie des cahiers (1,
+Yonne; Cahiers nivernais; librairie des cahiers (III-i, mardi premier octobre 1901 un franc 87
 — — Vraiment vrai; Pages libres; Jaurès (Il-2, jeudi
 — — de la raison, avertissement au cahier Jaurès,
 Etudes Socialistes (-4, jeudi 5 décembre 1901, un cahier
 
 [p. 37] non mis dans le commerce, n'est mis en vente que dans les
-collections complètes de la troisième série.............
+collections complètes de la troisième série............. 102
+
 Charles Péguy, introduction du gérant au cahier: Georges
 Delahache, Juifs; l'affaire Hervé; lettre à M. Charles Guieysse;
 
 . (W, jeudi 19 décembre 1901......... un franc 104 et 105 « — — introduction du gérant au cahier: Jean Hugues,
 la Grève; Racine; une lettre de Maurice Bouchor; l'affaire
 
-Téry; une lettre à M. Gustave Téry samedi 28 dé-
+Téry; une lettre à M. Gustave Téry (III-6, samedi 28 dé-
 — — M. Gustave Téry, — polémiques et dossiers; une
 réponse de Gustave Téry; réponses particulières à M. Gustave Téry; Gustave Hervé; bilan bref; la Grève (UI-7, jeudi
 16 janvier 1902, un cahier en voie d'épuisement............
-4 — — Jean Coste, étude brève jeudi 13 février à
+huit francs 113 et 114 — — Jean Coste, étude brève jeudi 13 février à
 a — — un avertissement à une lettre inédite de Tolstoi,
 adressée à Romain Rolland (Il-9, samedi 22 février 1902..
 — — Monographies, — Personnalités (l-12, samedi
@@ -818,7 +899,7 @@ pour la défense des Droits de l'Homme et du Citoyen; élection Beauregard, doss
 
 — élections dans l'Yonne, dossier préparé par M. Fradet; du
 
-— … Salomé, courrier de Belgique; éditions d'art Édouard Pelletan; reliures des cahiers ([III-18, mardi 10 juin 1902.........
+— … Mouvement Socialiste; au Mouvement Socialiste; René Salomé, courrier de Belgique; éditions d'art Édouard Pelletan; reliures des cahiers ([III-18, mardi 10 juin 1902.........
 
 ù [p. 38] Charles Péguy, — Annonces de librairie (I-20, mardi:
 :.. — — Annonce de librairie; le Livre pour tous; pour et
@@ -830,12 +911,14 @@ A — — de Jean Coste (IV-3, mardi 4 novembre 1902...
 ta — — Cahiers de la Quinzaine; subventionné; M. Henry
 Bérenger; le Mouvement Socialiste; M. André Morizet; A
 PA. M. Buré; M. Émile Terquem; M. Georges Colomb; désabonnements (IV-4, jeudi 20 novembre 1902...... un franc
-— — Textes et commentaires, — Émile Zola; les récentes
+— — 180
+
+Textes et commentaires, — Émile Zola; les récentes
 œuvres de Zola; édition critique de la Lettre au Président
 de la République; bibliographie et librairie; éditions d'art Edouard Pelletan; une rectification de M. Urbain Gohier
 ï — — Cahier de Courrier, courrier de: Paris, — inventaire des cahiers, — en forme de catalogue (IV-6, jeudi
 1 8 décembre 1902 un franc 198 — — présentation des trois lettres de Tolstoi; présentation de la légende de la Vierge dans le premier Cahier de
-Noël samedi 20 décembre 1902, un cahier en voie
+Noël (IV-7, samedi 20 décembre 1902, un cahier en voie
 A — — Almanach des Cahiers pour l'an 1903; courrier de
 Montfaucon; courrier de France; courrier de barbarie
 ne — — une page devant Édouard Berth, la politique anti. cléricale et le socialisme; une page devant Edmond Lebret,
@@ -854,7 +937,7 @@ qui ne sait pas, préface d'Anatole France, éditions de Pages ira
 tervention Jaurès, — invalidation Syveton; — textes et
 documents; — deuxième annonce de: docteur Oyon, précis
 ! trois francs cinquante 235 et
-A — Affaire Dreyfus, — Cahiers de la Quinzaine, — du
+A — Affaire Dreyfus, — Cahiers de la Quinzaine, — Débats parlementaires; — dossier, demande d'enquête, lettre
 ‘adressée au ministre de la guerre par M. Alfred Dreyfus;
 brefs commentaires; un article de M. Henry Bérenger, PAS
 — — Affaire Dreyfus, — Cahiers de la Quinzaine, — ‘AS
@@ -896,7 +979,7 @@ k. [p. 41] Charles Péguy, — pour la rentrée; catalogue analytique
 À sommaire; avis important de l'administration, portant sur
 — les frais d'envoi de notre catalogue analytique sommaire
 Z. — — un essai de monopole; — une annonce du Siècle;
-à — — Testament politique de Waldeck-Rousseau; —
+Journal d'Agriculture tropicale (VI-4, mardi 8 novembre IQ04 trois francs cinquante — — Testament politique de Waldeck-Rousseau; —
 Cahiers de la Quinzaine, — le cours de notre collaborateur
 M. Romain Rolland à la Faculté des Lettres de l'Université
 — — Cahiers de la Quinzaine; Raoul Allier, l'enseignement primaire des indigènes à Madagascar; le cours de
@@ -933,7 +1016,7 @@ répertoires (VII-1, mardi 26 septembre 1905, un cahier
 épuisé, n'est plus mis en vente que dans les collections
 complètes de la septième série........:..........."t
 
-— — l'étude que l'on lire; la Revue philosophique;
+— — l'étude que l'on va lire; la Revue philosophique;
 
 nous devons remercier (VII-2, mardi 3 octobre 1905, un franc
 — — notre patrie (VIl-3, mardi 1 octobre 1905, un franc
@@ -994,14 +1077,14 @@ François Porché, — à chaque jour, — poèmes (V-17, -
 à — — à ma grand mère, poème, dans le cahier de Noël
 — — les suppliants (Vil-7, mardi 12 décembre 1905...
 ù Francis de Pressensé, — dossier Clemenceau-Pressensé
-pour et contre les libertés internationales mardi 8 dé-;
+pour et contre les libertés internationales (V-5, mardi 8 dé-;
 les primitifs français, cahier de Noël de la sixième série;
 Louis Gillet; avec trente reproductions d'œuvres des pri-
 Prologue d'une Révolution, — par Louis Ménard, — une
 
-[p. 45] La Propagande socialiste, — dans le cahier d'annonces (II-10, jeudi 4 avril 1901, un cahier en voie d'épuisement... À
-a. quelques mots sur Proudhon, — par Georges Sorel, —
-références (I-13, samedi 22 juin 1901...... un franc
+[p. 45] La Propagande socialiste, — dans le cahier d'annonces (II-10, jeudi 4 avril 1901, un cahier en voie d'épuisement... douze francs 31 quelques mots sur Proudhon, — par Georges Sorel, —
+références (I-13, samedi 22 juin 1901...... un franc 34
+
 Jean Psichari, gendre d''Ernest Renan, parle au nom de la,
 à famille à l'inauguration du monument de Renan
 É Jean le Clerc de Pulligny, — traduction de: M. M. Mangasarian, a new catechism, en: le monde sans Dieu; note
@@ -1038,9 +1121,13 @@ Robespierre jusqu'à son entrée dans l'Assemblée nationale,
 1898, un volume en voie d'épuisement.. sept francs 2
 — — le Triomphe de la Raison, — trois actes, — 20 octobre 1899, un volume en voie d'épuisement......:....." à
 sept francs
-— — les Loups, — trois actes, — octobre 1898
+— — 2
+
+les Loups, — trois actes, — octobre 1898
 un cahier épuisé, n'est plus mis en vente que dans les collections complètes de la deuxième série...............
-— — une introduction à une lettre inédite de Tolstoi,
+— — 29
+
+une introduction à une lettre inédite de Tolstoi,
 adressée à Romain Rolland (Il-9, samedi 22 février 1902.
 
 Frs a Rolland, — Le 14 juillet, action populaire, — trois
@@ -1073,8 +1160,10 @@ Pour les étudiants russes (I-10, jeudi 4 avril 1901, un
 cahier en voie d'épuisement douze francs 3i la Russie vue de Vladivostock, journal d'un expulsé, — de
 Félicien Challaye (-14, mardi 22 avril 1902, un franc
 1 la Russie vue de la Vistule, — histoire de 1895, — par
-Edmond Bernus (in-17, mardi 3 juin 1902.. un franc l'Oppression des juifs dans l'Europe orientale, — les massacres de Kichinef et la situation des prolétaires juifs en
-Russie, — par Henri Dagan mardi 13 octobre 1903... +5
+Edmond Bernus (in-17, mardi 3 juin 1902.. un franc 148
+
+l'Oppression des juifs dans l'Europe orientale, — les massacres de Kichinef et la situation des prolétaires juifs en
+Russie, — par Henri Dagan (V-i, mardi 13 octobre 1903... +5
 les événements actuels en Russie, — par Tolstoi, — traduction J.-W. Bienstock (VI-13, mardi 21 mars 1905, un franc
 René Salomé, — Vers l'action (Il-2, 1 7 décembre 1900, un
 cahier en voie d'épuisement douze francs 23 — — courrier de Belgique (Ul-18, mardi 10 juin 1902,
@@ -1091,8 +1180,7 @@ mardi 29 mai 1906 deux francs
 Gabriel Séailles, — introduction au cahier Les Universités,
 - Populaires, 1900-1901, 1. — Paris et banlieue (U-10, jeudi
 JE séparation des Églises et de l'État, — une campagne du
-Siècle; Raoul Allier; Henri Brisson, J.-L. de Lanessan
-4 — — édition du Siècle, en vente à la librairie des cahiers;
+Siècle; Raoul Allier; Henri Brisson, J.-L. de Lanessan (VI-14, mardi 4 — — édition du Siècle, en vente à la librairie des cahiers;
 a — — la Séparation au Sénat, de Raoul Allier (VII-4,
 à une campagne du Siècle, — Raoul Allier, — la séparation
 … des Eglises et de l'État; Henri Brisson; J.-L. de Lanessan
@@ -1106,15 +1194,20 @@ Le Socialisme et les intellectuels, une conférence du citoyen
 Lafargue (9, mardi 8 et jeudi 10 mai 1900, un cahier en y
 “0 — — documents (I-11, mardi 3 et mercredi juillet 1900,
 un cahier épuisé, n'est plus mis en vente que dans les
-collections complètes de la première série, quand il y en a, Socialismes nationaux, — par Georges Sorel (III-14, mardi #4
+collections complètes de la première série, quand il y en a,
+
+20
+
+Socialismes nationaux, — par Georges Sorel (III-14, mardi #4
 Société nouvelle de librairie et d'édition, une annonce dans
 le cahier d'annonces (U-10, jeudi 4 avril 1901, un cahier en
 À Société des Visiteurs, une annonce dans le ‘cahier d'annonces (1-10, jeudi avril 19071, un cahier en voie d'épuise- À
 A le soldat, — d'Émile Moselly (VII-19, mardi 24 juillet 1966
 
 [p. 50] Georges Sorel, — quelques mots sur Proudhon; références;
-— — de l'Église et de l'État, — fragments samedi
-26 octobre 1901 un franc 98 — — Jean Caste, — étude brève (TUS, jeudi i3 février 1902 deux francs 115 — — Socialismes nationaux (III-14, mardi 22 avril 1902, un franc 142 Spartacus, — cinq actes, — d'Urbain Gohier (VI-12, mardi p m.ars igoô trois francs cinquante André Spire, — et vous riez (VII-8, mardi 26 décembre
+— — de l'Église et de l'État, — fragments (III-3, samedi
+26 octobre 1901 un franc 98 — — Jean Caste, — étude brève (TUS, jeudi i3 février 1902 deux francs 115 — — Socialismes nationaux (III-14, mardi 22 avril 1902, un franc 142 Spartacus, — cinq actes, — d'Urbain Gohier (VI-12, mardi p m.ars igoô trois francs cinquante André Spire, — et vous riez (VII-8, mardi 26 décembre 1905 deux francs
+
 Suarès, — la tragédie d'Elektre et Oreste, — trois actes
 (NI-x1, mardi 21 février 1905....... trois francs cinquante.
 table analytique très sommaire de la sixième série (VII-1,
@@ -1134,7 +1227,7 @@ M. Charles Péguy (Il-7, jeudi 16 janvier 1902, un cahier
 1118 en vente que dans les collections complètes de la … »
 
 Jérôme et Jean Tharaud, — le Coltineur débile: lÉchafaudage, la Merveille, sur les routes, la Détresse, août 1898 deux francs
-1 — la Lumière: le navire, le magicien, Timor, les È É Nr:
+1 — la Lumière: le navire, le magicien, Timor, les ténèbres, juin 1900 un fi-anc 2
 — — Dingley, l'illustre écrivain (Il-13, samedi 12 avril 1902 ........ un franc 140 — — la légende de la Vierge, dans le premier Cahier
 de Noël; cinq contes: du moine qui voulut voir Notre: 1 RIEUR
 Dame; l'image; les trois roses de Notre Dame Sainte Marie;
@@ -1151,18 +1244,19 @@ Vierge aux oiseaux; celui qui fit pleurer la rose; la jongleresse qui fut en dan
 (VI-7, mardi 20 décembre 1904 vingt francs — — les frères ennemis (VIl-10, mardi 23 janvier 1906,
 deux francs sa
 4 — — Editions d'art. — Voir Edouard Pelletan
-le Théâtre du Peuple, — de Romain Rolland mardi
+le Théâtre du Peuple, — de Romain Rolland (V-4, mardi
 24 novembre 1903, un cahier épuisé, n'est plus mis en vente
 que dans les collections complètes de la cinquième série..…
 
 [p. 52] le Théâtre du Peuple, — de Romain Rolland, sous couverture Fischbacher, quelques exemplaires................
 le théâtre social, — par Jean Jaurès, — matinée-conférence si
-(1-3, vendredi 21 décembre 1900, un cahier en voie d'épuisement
+(1-3, vendredi 21 décembre 1900, un cahier en voie d'épuisement huit francs 24
+
 Tolstoi, — une photographie de Tolstoi et Gorki se pro-
 — — une lettre inédite, adressée à Romain Rolland
 — — trois lettres, traduction établie pour les cahiers
 par les soins de Romain Rolland, dans le premier Cahier
-de Noël samedi 20 décembre 1902, un cahier en voie à
+de Noël (IV-7, samedi 20 décembre 1902, un cahier en voie à
 — l'Église et l'État: les événements actuels en Russie,
 — traduction J.-W. Bienstock, — le premier introduit par
 P. Birukov; les œuvres de Tolstoi (VI-13, mardi 21 mars
@@ -1224,7 +1318,7 @@ le testament politique de Waldeck-Rousseau (VI-5, mardi.
 À Attentats dans l'Yonne, affaire Hervé, affaire du Pioupiou
 de l'Yonne (-15, mardi 23 juillet 1901, un cahier en voie si
 
-[p. 55] Attentats dans l'Yonne, — suite mardi premier
+[p. 55] Attentats dans l'Yonne, — suite (III-i, mardi premier
 
 octobre igoi un franc 87 — — plusieurs articles de Hervé (II-5, jeudi 19 dé-
 
@@ -1240,7 +1334,11 @@ troisième série ii3 élections dans l'Yonne, — par Fradet, — dossier (ILI-
 
 “par Mathilde Salomon (VI-3, mardi 25 octobre 1904......
 
-; Émile Zola, — textes et commentaires; discours prononcés
+;
+
+deux francs
+
+Émile Zola, — textes et commentaires; discours prononcés
 
 aux funérailles; études; édition critique de la Lettre au
 
@@ -1279,7 +1377,7 @@ d'épuisement.
 
 Premier cahier de la septième série, un cahier jaune
 
-de XII +60 pages, grand jésus, bon à tirer du
+de XII +60 pages, grand jésus, bon à tirer du mardi 26 septembre 1905
 
 Charles Péguy. — petit index alphabétique du
 catalogue analytique sommaire et table analytique
@@ -1308,7 +1406,8 @@ Nos Cahiers sont édités;
 épuisé, ce cahier n'est plus mis en vente que dans les
 collections complètes de la septième série;
 Deuxième cahier de la septième série, un cahier jaune
-de IV 68 pages, grand jésus, bon à tirer du
+de IV 68 pages, grand jésus, bon à tirer du mardi 3 octobre 1900 un franc
+
 CnarLes Ricuer. — La paix et la guerre;
 Charles Péguy, — l'étude que l'on va lire; la Revue
 philosophique; nous devons remercier;
@@ -1396,7 +1495,7 @@ de XVI 180 pages, grand jésus, bon à tirer du
 
 [p. 63] Il ne faut pas que le Congo français: Lu,
 
-Charles Péguy, — le cahier que l'on lire;
+Charles Péguy, — le cahier que l'on va lire;
 
 LENS E. D. More. — Préface; post-scriptum;
 Pierre Mur. — L'enfer du Congo léopoldien; RU:
@@ -1439,11 +1538,16 @@ Privat-Dozentisme ;
 Dixième cahier de la septième série, un cahier blanc
 de 104 pages, grand jésus, bon à tirer du mardi 33,. LE
 fini d'imprimer du jeudi 25 janvier 1906... deux francs
+
+à madame Sonia Darbell;
+
+JÉRÔME ET Jean Tharaud. — les frères ennemis;
+
 Éditions d'art Édouard Pelletan, 125, boulevard Saint- ne:
 Germain, Paris, l'ami de l'ordre, Almanach du Bibliophile, Bibliothèque sociale et philosophique
 
 [p. 65] es Péguy, — Cahiers de la Quinzaine, — l'une
-ait à l'autre; l'annonce de l'Union pour la vérité,
+ait tort à l'autre; l'annonce de l'Union pour la vérité,
 
 M. Paul Desjardins, l'ancienne Union pour l'action
 morale, échange d'abonnements; Romain Rolland, à
@@ -1473,14 +1577,15 @@ table analytique très sommaire COTES
 quelques remarques psychologiques et sociologiques;
 le commerce et l'agriculture au Congo Français, les Compagnies concessionnaires et la situation des indigènes; es
 tableau des Compagnies concessionnaires accordées en
-1899-1900; l'administration et la politique indigène au
+1899-1900; l'administration et la politique indigène au Congo Français;
+
 Treisième cahier de la septième série, un cahier jaune
 de XII+96 pages, grand jésus, bon à tirer du
 mardi 6 mars 1906.., deux francs où il y a tout ce qu'il; et cahier pour la discussion;
 Charles Péguy, — Tout ce qu'il faut;
 GEoRGEs PicquaRT, lieutenant-colonel en réforme.
 de la situation faite à la défense militaire de la
-France; Deux armées, 1. — Armée française; II. — L'armée “2
+France; Deux armées, 1. — Armée française; II. — L'armée allemande; à la frontière de l'Est; la neutralité belge;
 la défense de la Belgique; l'armée anglaise; la puissance
 de l'armement moderne; Recrutement régional; les
 Grandes Manœuvres; les forces morales et la guerre;

@@ -786,7 +786,7 @@ vie intime, l'élan du cœur ne suffit pas à le produire.
 des actes et des pensées. C'est un fruit lentement mûri
 que ne cueillent pas les agités et les inconstants; ou
 c'est mieux encore, un arôme profond de la vie pareil à
-celui que les vins les plus généreux ne prennent qu'en
+celui que les vins les plus généreux ne prennent qu'en vieillissant.
 
 Les choses elles-mêmes ne résistent pas à cette
 patiente conquête. Dans la maison d'intimité, voyez
@@ -1031,7 +1031,7 @@ ne suffisait pas à compenser les réductions opérées
 d'autre part. En septembre, se produisirent à Armentières trois grèves partielles, intéressant 820 ouvriers; deux de ces conflits aboutirent à la consolidation du
 tarif de 1889 avec maintien des prix consentis pour les
 articles nouveaux; la troisième grève, commencée le
-21 septembre, durait encore au moment où le conflit se
+21 septembre, durait encore au moment où le conflit se généralisa.
 
 Le 30 septembre, dans un établissement, les ouvriers
 de la « préparation » (dont les salaires, ainsi que ceux
@@ -1301,7 +1301,7 @@ ouvriers comprendront certainement que, l'existence de
 notre place se trouvant par là compromise, il deviendrait
 nécessaire, dans l'intérêt commun, de rétablir une certaine
 
-uniformité dans les tarifs. Commission mixte aura à prévoir les moyens propres à parer à cette éventualité.
+uniformité dans les tarifs. hi. Commission mixte aura à prévoir les moyens propres à parer à cette éventualité.
 
 4. — La proposition du payement d'une semaine de travail le samedi qui suivra la cessation de la grève a été mal
 interprétée. Certains y ont vu l'offre d'une aumône, alors
@@ -1329,31 +1329,50 @@ Pages
 Revue du travail en octobre 876
 Situation générale 876
 Grèves en octobre 883
-Conciliation et arbitrage en octobre........
+Conciliation et arbitrage en octobre........ 886
+
 Bordereaux de salaire et de durée du travail en 1902
-; La grève des tisseurs d'Armentières et de la région.
-Application, en 1902, de la loi du 2 novembre 1892, sur
+; 888
+La grève des tisseurs d'Armentières et de la région. 892 Application, en 1902, de la loi du 2 novembre 1892, sur
 le travail des femmes et des enfants. (Deuxième
-Louage de service à durée déterminée; défaut de renouvellement. — Louage de service à durée indéterminée; preuve de la légitimité de la résiliation..
+
+article) 896
+
+Jurisprudence
+
+Louage de service à durée déterminée; défaut de renouvellement. — Louage de service à durée indéterminée; preuve de la légitimité de la résiliation.. 907
+
 Mouvement social à l'étranger
 Allemagne: Revue du travail. — Placement. — Grèves.
-— Les unions locales de syndicats en 1902. — Les
+— Les unions locales de syndicats en 1902. — Les secrétariats ouvriers en 1902 909
+
 Autriche: Placement. — Grèves. — L'inspection du
 Belgique: Revue du travail. — Placement. — Grèves.
 
 [p. 109] Pages À
 
 Chine: Salaire et conditions du travail des ouvriers
-indigènes à Shanghaï et Hong-Kong........
+indigènes à Shanghaï et Hong-Kong........ 922
+
 Grande-Bretagne: Revue du travail. — Grèves. — La
 participation aux bénéfices en 1902 923
 Actes et documents officiels
-Circulaire du 23 octobre 1903 relative aux déclarations
+Circulaire du 23 octobre 1903 relative aux déclarations d'accidents 924
+
 Chronique législative: Bureaux de placement. — Le
-budget du commerce. — L'interpellation sur la grève
+budget du commerce. — L'interpellation sur la grève d'Armentières 925
+
+État des travaux législatifs 929
+
+Renseignements divers
+
 Analyse, par département, des renseignements fournis: 1° par les associations patronales, etc.; 2° par
+
+les correspondants 980
+
 Analyse, par département, des renseignements fourmis par les associations ouvrières.:..... 1.5.0
-Adjudications ; prix courants divers, commerce extérieur; transports; faillites; autorisations de bâtir.
+Adjudications ; prix courants divers, commerce extérieur; transports; faillites; autorisations de bâtir. 947
+
 Placement gratuit (troisième trimestre 1903).
 des A DEN ST
 5, rue des Beaux-Arts (6° arr‘) 5, rue de Mézières (6° arr')
@@ -1649,7 +1668,7 @@ placement, de rapport, il vous entend, car il a les
 mêmes préoccupations; sur une autre échelle sans
 doute, mais disposées de même; car il y a des conditions sociales du travail, générales, universelles, qui
 sont les mêmes pour les plus grosses compagnies de
-chemins de fer que pour les plus petits restaurants
+chemins de fer que pour les plus petits restaurants coopératifs.
 
 Les raisons pour lesquelles ces politiques parlementaires, ces radicaux et ces radicaux-socialistes, ces
 demi-bourgeois demi-capitalistes ne souscrivirent pas à
@@ -1809,8 +1828,7 @@ vigoureusement participé à des actions publiques,
 ayant publié, signé des livres, au moins des articles.
 
 [p. 129] Quand nous nous interdirions de les prononcer, respectueusement, des journalistes les publient, sans
-ménagement. On me communique un article du
-Blas, numéro du 6 décembre 1903, intitulé la presse
+ménagement. On me communique un article du Gil Blas, numéro du 6 décembre 1903, intitulé la presse
 d'aujourd'hui, la Dépêche de Toulouse, signé Louis
 Vauxcelles, Paul Pottier, où je lis cette fin de phrase:
 un socialiste de l'espèce dite universitaire, collectivisme
@@ -1888,7 +1906,7 @@ mettre Jaurès?
 
 Que si l'effrayant danger d'une usurpation, d'un
 envahissement de la vie vivante par la vie scolaire a
-été constamment dénoncé quelque part, c'est assurément dans Pages libres et dans ces Cahiers de la
+été constamment dénoncé quelque part, c'est assurément dans Pages libres et dans ces Cahiers de la Quinzaine.
 
 Sur le collectivisme normalien, je sais parfaitement
 ce que c'est, mais on sait parfaitement aussi que je
@@ -1933,7 +1951,7 @@ n'ont rien à perdre; c'est que les riches n'ont à perdre
 que des biens temporels, des trésors, et des situations
 économiques; et les gueux ont à perdre ce bien: l'amour
 
-de patrie; des traités, conclus à temps, peuvent
+de la patrie; des traités, conclus à temps, peuvent
 assurer la mutation des biens temporels; aucun
 
 traité ne peut assurer la mutation de l'âme et de

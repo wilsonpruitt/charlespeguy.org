@@ -13,10 +13,12 @@ Dimanche 21 mai. Les Versaillais sont, depuis quelques heures, dans Paris. Je d�
 (1) Pour ce dîner chez Rachel, voir Cahier III, page
 (2) De ces lettres de Vermersch, toujours passionnées, quelques-unes forcenées, j'ai dû retrancher divers passages, qui mettaient en cause, de façon injuste, des camarades, des amis, que l'exil —
 
+Londres, mercredi 13 septembre 31.
+
 Mon cher ami, je suis arrivé à Londres il y a aujourd'hui huit jours, après un séjour de sept semaines en Belgique, où j'espérais faire quelque chose et où je n'ai réussi qu'à manger bien inutilement une grande partie des faibles ressources dont je disposais. C'est le plus grand pays de jésuites qu'il y ait sur la terre, où pourtant nous n'en manquons pas. Je suis ici en relations avec un éditeur à qui j'ai proposé une histoire de la Commune et qui a l'air de mordre à l'hameçon. Je lui ai aujourd'hui envoyé mon prix qui est assez élevé, il faut bien l'avouer, et j'attends sa réponse. La vie est ici fort cher et je crois fort difficile d'y trouver quelque chose, ce qu'il me faudrait pourtant, car j'ai eu la veine de perdre deux mille francs dans la bagarre, (1) de sorte que je suis resté pour tout
 
 le terrible exil — avait séparés, changeant les amitiés les plus éprouvées en haines féroces. On met le pied sur le sol étranger, la tête et le cœur encore brûlants, tout meurtris de la lutte ardente dont on est à peine sorti. Bientôt les discussions s'élèvent, la discorde s'installe au camp. Les attaques les plus violentes, les calomnies les plus abominables, surgissent. La proscription de Londres fut, aux premières années, un enfer. Les meilleurs se virent cloués au pilori. Voleur, mouchard: accusations de tous les jours. Trop souvent, les lettres que m'écrivait Vermersch m'apportaient, sans fard, les échos de ces choses misérables. Supprimer tout ce qui s'y rattachait, c'était renoncer à publier les lettres, qui valent d'être mises au jour. J'ai biffé les attaques personnelles, laissant subsister les appréciations d'ordre général, qui appartiennent, malgré tout, à l'histoire de la proscription communaliste de 1871.
-(1) Voir Cahier III, page 361. Les 2.000 francs qui restaient à Vermersch constituaient le reliquat de sa part des bénéfices du *Père Duchêne.*
+(1) Voir Cahier III, page 361. Les a. 2.000 francs qui restaient à Vermersch constituaient le reliquat de sa part des bénéfices du *Père Duchêne.*
 
 potage avec sept cents ou huit cents francs. Heureusement que des gens chez lesquels j'ai été caché six semaines à Paris n'ont pas voulu recevoir un sou. (1)
 J'ai rencontré par hasard ton ami avant-hier près de chez moi, il était avec Ranvier et deux de nos amis. Il m'a bien remis ta lettre, que j'ai lue en sa présence, mais il ne m'a donné aucun des détails pour lesquels tu comptais probablement sur lui. Nous sommes ici toute une bande, mais la division est au camp; il est question d'un manifeste aux travailleurs de France, manifeste dirigé contre l'Internationale, qu'on accuse de se transformer en aristocratie allemande. Quand je dis contre l'Internationale, c'est contre le Comité Central de Londres que je veux dire. J'ai Sornet (2) avec moi; il te serre les mains. Je ne sais trop, si mon affaire rate, ce que nous allons devenir. Nous allons voir. C'est une singulière situation que de se trouver presque sans le sou dans une ville dont on ne sait ni la langue, ni les mœurs, ni même la topographie. Enfin nous verrons bien. Il paraît qu'Humbert s'est livré à Versailles. (3) Je n'attendais pas moins de son tempérament révolutionnaire. Sornet m'a raconté que tu avais été pris et que tu avais corrompu le sergent du détachement qui te conduisait au Luxembourg, au moyen de 25 louis. Est-ce vrai? Dans tous
@@ -35,6 +37,12 @@ O Théodore, il fait tressaillir ton café!
 les cas, je te fais mon compliment d'avoir échappé aux roussins. (1)
 A bientôt. Je te la serre.
 Voici mon adresse:
+
+M. William Green, 35, Houland Street — Fitzroy Square W. London.
+
+II
+
+Londres, mardi la décembre 71.
 
 Mon cher Vuillaume, j'ai reçu tes deux lettres, et je réponds aux deux en même temps; je suis si occupé et, tu sais, je suis plus paresseux encore qu'occupé. J'ai reçu ta brochure, (2) et je l'ai publiée dans les numéros de jeudi et de vendredi. Bellenger, l'administrateur (tais-toi) ne m'a envoyé de douzaine d'aucune des trois brochures que j'ai annoncées plusieurs fois, mais que je n'eusse pu mettre en vente au *Qui vive!* (3) pour l'excellente raison que je n'en avais aucune. A propos, le *Qui vive!* est mort, mais rassure-toi, je reparais samedi. J'ai ici une bande d'ennemis qui me reprochent de ne m'être point battu — ce qu'ils ne savent que par moi. Il est en effet fort désagréable pour eux que
 
@@ -81,10 +89,10 @@ matériel d'imprimerie, mais tu penses que nous travaillons comme des nègres, e
 Je n'ai plus reçu de copie de la *Bataille de Mai* et tout ce que j'avais est passé. Je serais fort heureux que tu m'envoyasses la copie régulièrement, et cela paraîtrait sans aucune interruption. Quand l'ouvrage paraîtra, je pourrai certainement t'en vendre un certain nombre, car je n'ai pas besoin de te dire que le journal est à tes ordres pour telle espèce de réclame et d'annonce qu'il te plaira. Si tu veux que je te fasse une préface ou une introduction, je me mets à ta disposition: mon nom n'est pas mauvais en librairie pour le quart d'heure et tu pourrais en profiter; enfin, tu verras ce que tu as à faire.
 Je ne t'ai pas encore expédié le volume de Lissagaray (1) parce qu'il est assez difficile à trouver, ayant été tiré à petit nombre et comme essai pour provoquer l'enquête, dit la préface. Je n'ai pu m'en procurer un ici que dimanche par Lonclas. (2) Je suis en train de le lire. Il y a des passages très
 
-(1) *Les Huit Journées de Mai derrière les Barricades,* par Lissagaray. Bruxelles, 1871. L'*Histoire de la Commune,* du même auteur, première édition ne parut qu'en 1876.
+(1) *Les Huit Journées de Mai derrière les Barricades,* par Lissagaray. Bruxelles, 1871. L'*Histoire de la Commune,* du même auteur, première édition in-8, ne parut qu'en 1876.
 (2) Lonclas (Alphonse), membre de la Commune, élu par le douzième arrondissement. (Voir plus loin le chapitre où il est parlé de lui).
 
-réactionnaires: condamnation des exécutions des otages, insultes à plusieurs qui ne les méritent pas, panégyrique d'autres qui ne sont que grotesques, et dont il parle avec exaltation. En somme, œuvre peu sue, empreinte d'une éloquence de rhéteur, et d'une phraséologie formaliste. Une seconde édition revue et fort augmentée doit en paraître prochainement: peut-être ferais-tu mieux de l'attendre; dis-moi et je dois t'envoyer celle-ci.
+réactionnaires: condamnation des exécutions des otages, insultes à plusieurs qui ne les méritent pas, panégyrique d'autres qui ne sont que grotesques, et dont il parle avec exaltation. En somme, œuvre peu sue, empreinte d'une éloquence de rhéteur, et d'une phraséologie formaliste. Une seconde édition revue et fort augmentée doit en paraître prochainement: peut-être ferais-tu mieux de l'attendre; dis-moi en attendant si je dois t'envoyer celle-ci.
 Je t'ai fait expédier 100 exemplaires des *Incendiaires,* et je fais envoyer le journal à Macé. (1)
 Je viens de lire en grande partie le *Coin du Voile.* (2) Je ne partage point sur ce livre ton avis. L'accusation portée contre Clément J.-B. est absurde, mais elle n'est, je pense, que le résultat d'une erreur et ne peut tromper personne. Quant à son appréciation du rôle de la Commune vis-à-vis de la Fédération, je la trouve assez juste. Ou la Commune devait proclamer et affirmer la dictature, ou elle ne devait pas confisquer au profit de quelques-unes de ses créatures l'action fédérative de la garde nationale. Méfie-toi de ton entourage. Les Lefrançais, les Malon, les Arthur Arnould peuvent avoir profité de nos sympathies connues pour Jaclard (3) pour t'attirer dans un parti qui est la queue de la minorité de la Commune. J'ai pris des renseignements sur Vergès: on ne m'en a donné que de fort bons. Fais de ton côté des recherches à ce sujet.
 Il y a ici un tas de membres de la Commune: Avrial, Theisz (qu'on voit fort peu), Longuet, Oudet, Johannard, Sicard (tu t'en doutes Ranvier, Vaillant, Eudes, Cournet, Chalain, Dupont et son beau-frère Gérardin, qui vient d'arriver il y a huit jours de Paris, où il était caché depuis l'affaire Rossel; J.-B. Clément, Ant. Arnaud, Vallès, etc. Les
@@ -93,8 +101,8 @@ Il y a ici un tas de membres de la Commune: Avrial, Theisz (qu'on voit fort peu)
 (2) Le *Coin du Voile, Trahison et Défection au sein de la Commune,* par Vergès d'Esbœufs, Genève, 1872 (fin 1871). Bibliothèque Nationale. 1695.
 (3) Jaclard (Victor), chef de la légion, adjoint avec Dereure au maire de Montmartre, Clemenceau, pendant le Siège.
 
-blanquistes sont tous ici. Mais grande division dans le camp depuis quelques jours. On accuse Eudes de viser à la dictature. Tout cela ne vaut pas les quatre fers d'un chien. J'ai l'horreur des imbéciles et je te déclare franchement que si à la prochaine je vois, à la tête, des niais comme cette fois-ci, je ne m'en mêlerai pas: je veux plus revenir en exil et je n'y retournerai pas: si je m'engage dans la mêlée encore une fois, je serai tué ou nous réussirons. Merci, j'ai de l'Angleterre par-dessus la tête et je n'y ferai pas un second voyage forcé.
-Tâche de réussir là-bas. Il faut sortir de cette moutarde: nous y sommes bougrement, et quand j'entends dire à ce tas de sots à cause desquels nous y sommes enfoncés: quand nous reviendrons..., ou la prochaine fois nous ferons, ou nous ne ferons pas ceci..., j'entre dans des accès de rage à en crever. Si le peuple est assez bête pour nommer encore ces gaillards-là, on le mitraillera jamais assez. Il y a des infamies intellectuelles pour lesquelles on n'est jamais trop châtié.
+blanquistes sont tous ici. Mais grande division dans le camp depuis quelques jours. On accuse Eudes de viser à la dictature. Tout cela ne vaut pas les quatre fers d'un chien. J'ai l'horreur des imbéciles et je te déclare franchement que si à la prochaine je vois, à la tête, des niais comme cette fois-ci, je ne m'en mêlerai pas: je ne veux plus revenir en exil et je n'y retournerai pas: si je m'engage dans la mêlée encore une fois, je serai tué ou nous réussirons. Merci, j'ai de l'Angleterre par-dessus la tête et je n'y ferai pas un second voyage forcé.
+Tâche de réussir là-bas. Il faut sortir de cette moutarde: nous y sommes bougrement, et quand j'entends dire à ce tas de sots à cause desquels nous y sommes enfoncés: quand nous reviendrons..., ou la prochaine fois nous ferons, ou nous ne ferons pas ceci..., j'entre dans des accès de rage à en crever. Si le peuple est assez bête pour nommer encore ces gaillards-là, on ne le mitraillera jamais assez. Il y a des infamies intellectuelles pour lesquelles on n'est jamais trop châtié.
 Inutile de te dire que je suis toujours ici l'objet de la réprobation quasi-universelle. J'ai une trentaine d'individus avec moi: le reste m'exècre, j'en suis enchanté. Un des plus acharnés contre moi était le sieur X., un ancien sous-officier de notre bataillon de francs-tireurs: ce monsieur est en fuite; on l'avait employé dans une maison de Glasgow, il y a crocheté une commode et, de même que le bonapartiste des *Châtiments,*
 
 Nul mortel n'a jamais, de façon plus cynique,
@@ -105,7 +113,7 @@ Adieu, ma vieille. Serre la main à ton père et fais mes amitiés à la femme. 
 
 Londres (sans date). (1)
 
-Mon cher Vuillaume, je vais t'envoyer sur l'autre page quelques vers pour ton journal; tu signeras E. V.; c'est inédit et ça fera partie d'un livre qui sera intitulé: *La Symphonie Pastorale.* Je n'ai jamais publié de vers sous des pseudonymes, mais si tu crois que mon nom effraie, publie ceux-là sous mes seules initiales: je ne veux plus m'appeler Almaviva ou le chevalier de La Morlière. (2) J'ai été bien longtemps à te répondre et j'ai été cependant bien des fois sur le point de t'écrire, mais il survenait toujours quelqu'un qui m'entraînait, et la lettre était toujours reculée de quelques jours, jusqu'à aujourd'hui; je n'ai pas de journal demain et j'ai quelques minutes à moi. Je te remercie de ton volume des *Hommes et Choses.* Je ne puis prendre d'un coup un paquet de cette force, mais si tu m'en envoyais une trentaine, je suppose, il serait possible que je trouvasse à les placer ici à 1 sh. 6 ou à 2 shillings, et je t'en enverrai l'argent. Je crois qu'un envoi par chemin de fer te coûterait moins cher que par la poste: enfin, tu verras. J'ai reçu les cinq premiers fascicules de ton troisième chapitre (de la *Bataille de Mai*), mais je ne veux rien publier avant d'avoir la valeur de vingt feuilletons, de quinze au moins. Ces coupures et ces interruptions lassent l'attention du public qui ne veut pas se reporter à trois semaines en arrière pour relire ce qu'il a déjà lu et dont il ne se souvient plus que vaguement. J'ai quitté mon titre, je m'appelle l'*Union Démocratique* et je ne fais plus un mot de politique, à part le bulletin qui est un résumé où je ne me donne
+Mon cher Vuillaume, je vais t'envoyer sur l'autre page quelques vers pour ton journal; tu signeras ça E. V.; c'est inédit et ça fera partie d'un livre qui sera intitulé: *La Symphonie Pastorale.* Je n'ai jamais publié de vers sous des pseudonymes, mais si tu crois que mon nom effraie, publie ceux-là sous mes seules initiales: je ne veux plus m'appeler Almaviva ou le chevalier de La Morlière. (2) J'ai été bien longtemps à te répondre et j'ai été cependant bien des fois sur le point de t'écrire, mais il survenait toujours quelqu'un qui m'entraînait, et la lettre était toujours reculée de quelques jours, jusqu'à aujourd'hui; je n'ai pas de journal demain et j'ai quelques minutes à moi. Je te remercie de ton volume des *Hommes et Choses.* Je ne puis prendre d'un coup un paquet de cette force, mais si tu m'en envoyais une trentaine, je suppose, il serait possible que je trouvasse à les placer ici à 1 sh. 6 ou à 2 shillings, et je t'en enverrai l'argent. Je crois qu'un envoi par chemin de fer te coûterait moins cher que par la poste: enfin, tu verras. J'ai reçu les cinq premiers fascicules de ton troisième chapitre (de la *Bataille de Mai*), mais je ne veux rien publier avant d'avoir la valeur de vingt feuilletons, de quinze au moins. Ces coupures et ces interruptions lassent l'attention du public qui ne veut pas se reporter à trois semaines en arrière pour relire ce qu'il a déjà lu et dont il ne se souvient plus que vaguement. J'ai quitté mon titre, je m'appelle l'*Union Démocratique* et je ne fais plus un mot de politique, à part le bulletin qui est un résumé où je ne me donne
 
 (1) Cette lettre, non datée, est de mars 1872.
 (2) Pseudonymes dont Vermersch avait signé certains de ses articles, de 1866 à 1870. Vermersch publia dans le *Figaro,* sous la signature La Palférine, une série de portraits, dont l'un, celui du duc de Brunswick, fut suivi de poursuites.
@@ -133,7 +141,7 @@ Je ne sais si on t'envoie toujours le journal, que j'ai quitté il y a deux mois
 
 [p. 36] celui-ci exclut celui-là qui fulmine contre cet autre qui appelle ce quatrième mouchard qui traite le cinquième de traître qui demande des comptes à ce sixième qui ayant emporté la caisse boit, mange, rigole et se fout des cinq autres comme de l'an quarante. Te rappelles-tu que je te disais déjà sous la Commune: « Si jamais nous devenions réactionnaires, quel joli charivari nous ferions, rien qu'en disant la vérité! » Mais nous ne savions rien alors, et ce n'est qu'aujourd'hui que nous pouvons juger des gens sans nous tromper sur leur valeur véritable. A présent, l'opinion a beaucoup changé à mon égard. Tu sais qu'il y a six mois je n'étais pas bon à pendre; aujourd'hui, on revient; de plusieurs côtés ils m'ont fait beaucoup d'avances pour me faire entrer dans leurs cercles, leurs loges, leurs tralala. Merci, grand merci! Ma bonne étoile m'a permis de m'en retirer avant d'en avoir pris les ridicules, et je n'aurai garde d'y remettre jamais un pied. J'entends faire la révolution d'une tout autre façon que ces messieurs qui s'imaginent qu'en rentrant en France ils vont trouver sur les routes des monuments triomphaux au fronton desquels seront écrits ces mots:
 
-*Au citoyen qui ne lui a fait tuer que 30.000 hommes,
+*Au citoyen X, qui ne lui a fait tuer que 30.000 hommes,
 Le peuple parisien reconnaissant.*
 
 Il faut en vérité être bête à manger en un jour toute la paille qu'un âne mange dans un an! Et tu crois qu'ils étudient, qu'ils apprennent quelque chose! Vas-y voir! S'ils revenaient, ils seraient encore plus imbéciles que la première fois, si c'est possible. Ah! tout cela est triste, et si on n'avait pas l'espérance que le peuple les démasquera, on ne saurait pas même en rire, comme Figaro, de peur d'être obligé d'en pleurer.
@@ -149,18 +157,18 @@ Mon cher ami, j'ai beaucoup tardé à te répondre, et du reste cela ne doit pas
 
 [p. 38] qu'aucun journal français ne peut vivre à Londres, quelles que soient les conditions de bon marché dans lesquelles il est fait. La seule façon de gagner les Anglais serait peut-être d'être bonapartiste. France, je crois, n'avait pas plus que moi l'intention de se mettre cette corde au cou. Donc, insuccès certain. D'ailleurs son journal, en affectant le ton de la libre discussion, avait d'un côté bien des points qui s'écartaient de la voie révolutionnaire, — je veux dire des moyens actifs, et d'autre part se rapprochait des errements parlementaires avec lesquels nous n'avons rien à faire que je sache: de sorte que ni les farouches ni les modérés n'étaient satisfaits et que la vente n'allait pas. Le journal devait tomber: c'est ce qu'il a fait: il a bien fait.
 
-décembre.
+15 décembre.
 
-Tu vois, je t'écris à petites journées: aussi bien ce que tu m'as demandé, je ne puis te l'envoyer. Les gazettes trop soucieuses de ma gloire ont en effet annoncé que j'avais publié une histoire de la Commune, et j'ai reçu même, à ce sujet, il y a quinze jours, une lettre d'Italie qui me demande d'en faire la traduction. Mais le fait est que je n'ai publié jusqu'à présent aucune histoire de la Commune. J'en prépare une, mais elle est loin d'être finie, et depuis près de cinq mois, je n'y ai pas touché. J'avais même pris des engagements avec un libraire de Paris, mais l'état de siège, le gouvernement Vinoy, et la douceur de la police thiériste lui ont suscité des craintes qu'il m'a été d'autant plus impossible de lever que ma mort civile m'empêche d'ester en justice et de lui faire un procès dans les règles. J'en suis à la sortie du 3 avril. Si tu as des renseignements à m'envoyer, envoie hardiment. Cela sera fait en manière de mémoires familiers et je laisse à penser s'il y aura des éreintements, car, en somme, il faut bien que je te l'avoue, je ne vois que nous qui ayons toujours eu raison dans cette insurrection déplorable. Le peuple lui-même n'est pas exempt de reproches: pour la première fois en révolution il a manqué absolument de sens politique: il n'a eu aucun de ces grands mouvements dont je crois que c'est faire
+Tu vois, je t'écris à petites journées: aussi bien ce que tu m'as demandé, je ne puis te l'envoyer. Les gazettes trop soucieuses de ma gloire ont en effet annoncé que j'avais publié une histoire de la Commune, et j'ai reçu même, à ce sujet, il y a quinze jours, une lettre d'Italie qui me demande d'en faire la traduction. Mais le fait est que je n'ai publié jusqu'à présent aucune histoire de la Commune. J'en prépare une, mais elle est loin d'être finie, et depuis près de cinq mois, je n'y ai pas touché. J'avais même pris des engagements avec un libraire de Paris, mais l'état de siège, le gouvernement Vinoy, et la douceur de la police thiériste lui ont suscité des craintes qu'il m'a été d'autant plus impossible de lever que ma mort civile m'empêche d'ester en justice et de lui faire un procès dans les règles. J'en suis à la sortie du 3 avril. Si tu as des renseignements à m'envoyer, envoie hardiment. Cela sera fait en manière de mémoires familiers et je te laisse à penser s'il y aura des éreintements, car, en somme, il faut bien que je te l'avoue, je ne vois que nous qui ayons toujours eu raison dans cette insurrection déplorable. Le peuple lui-même n'est pas exempt de reproches: pour la première fois en révolution il a manqué absolument de sens politique: il n'a eu aucun de ces grands mouvements dont je crois que c'est faire
 
 [p. 39] trop d'honneur à Marat que de les lui rapporter entièrement. Il n'a même pas eu la présence d'esprit de faire un 6 octobre 89; non pas il est vrai cette fois pour ramener le Roi, qui était l'Assemblée de 71, mais pour étouffer à Versailles même toutes les possibilités de trahison. Quant aux journées de Mai, je crois qu'il faut beaucoup rabattre de l'enthousiasme qu'elles ont provoqué. Quand je leur compare les journées de Juin où le peuple lutta cinq grands jours sans un seul canon, avec des armes féodales, avec quelques cartouches, mangeant à peine et ne buvant que du vin très mouillé d'eau, je trouve que la gloire des fédérés est loin d'être comparable à celle de ces pauvres diables qui étaient bien l'armée de la misère, « attaquée, provoquée, et mise à l'état de légitime défense ». Non, je ne puis me rappeler ces forces énormes dont nous disposions, et penser que le peuple, par sa bêtise, c'est le vrai mot, les a laissées se perdre sans aucun profit: tant d'ineptie révolte celui qui médite un peu sur le passé et qui lui demande le mot de l'avenir. Au fond, il n'avait qu'une chose à faire, comme nous le lui avons conseillé dans le *Père Duchêne,* jeter bas la Commune et reprendre lui-même la direction de la Révolution qui n'était plus qu'un cheval de selle pour le grotesque bourgeoisisme des Arnould, des Lefrançais, des Malon et consorts. Il ne l'a pas fait, et c'est justice qu'il ait été vaincu. Plus je réfléchis à tout cela, et plus je me convaincs qu'il n'y a jamais de malheurs immérités. Le monde est aux idées: peu importe après cela le moyen qu'elles emploient pour triompher. Moi, tu sais, je suis pour la force. Je la trouve légitime, et je dis que Thiers est le seul bonhomme qui ait compris la situation: Thiers et le *Père Duchêne* avaient exactement au fond la même politique: la force. Le Président royal de la république impériale sentait, lui, bourgeois, que l'insurrection du 18 Mars, si elle triomphait, arriverait forcément à poser des questions d'où dépendrait la vie de la bourgeoisie. C'était véritablement la théorie de Darwin mise en pratique: la concurrence vitale et le combat pour l'existence. Ou la bourgeoisie devait faire place au prolétariat de plus en plus envahissant, ou le prolétariat devait
 
-[p. 40] être émondé pour qu'il n'étouffât point la bourgeoisie: ça, ce n'est pas de la politique, c'est de l'histoire naturelle: ou l'ivraie tue la moisson, ou le laboureur arrache l'ivraie: le plus simple paysan sait cela, et Thiers fut ce paysan-là. C'est pour cela qu'il remporta la victoire, c'est pour cela qu'il eut le sens commun, et qu'à son point de vue je l'approuve, et dis qu'il était de son devoir, à lui bourgeois, d'agir ainsi. Le *Père Duchêne* avait bien compris cela aussi, et quand nous demandions des têtes, nous étions dans les simples indications du bon sens politique, car le dilemme était bien nettement posé: ou vous, — ou nous. Le peuple, aussi bien que la bourgeoisie, était dans le cas de légitime défense; et dans ce cas la loi elle-même reconnaît le droit de tuer son adversaire. Je travaille en ce moment-ci à quelques petites brochures que je ferai paraître sans doute dans deux mois et que je t'enverrai: cela s'appellera: *la Dictature, la Force, le Droit au vol.* J'expliquerai un peu plus longuement ce que je ne fais que t'indiquer ici. Je déduirai toutes les conséquences du droit indiscutable de la force, et nous verrons bien. On me chassera peut-être d'Angleterre, mais alors j'irai ailleurs et nous aviserons à ce qu'il y a à faire. Tu sais que je n'ai pas beaucoup l'habitude de me laisser déconcerter, mais je suis curieux de voir ce que diront les aristos anglais qui sont bien les plus terribles des propriétaires et les plus attachés au mien, quand je proclamerai hardiment le droit du pauvre à s'emparer de tout ce qui lui est nécessaire pour vivre, fût-ce à main armée, fût-ce par l'assassinat. Je crois que nous rirons bien. Dans cette histoire de la Commune, je développerai également toutes ces idées. Je montrerai là, aussi bien que dans mes brochures, l'unanimité des auteurs à affirmer le droit à la force: c'est le grand cheval de bataille de tous les théoriciens de la politique transcendantale, et je montrerai un accord qu'on n'a pas encore soupçonné jusqu'ici entre Hobbes, J. de Maistre, Marat et Proudhon. Ce sera curieux. Et avec cela, oui, je t'en réponds qu'il y aura des jugements sévères: au fond, je te vois qui m'épargnent. Tous ont péché ou par lâcheté ou par imbécillité, et ça a la prétention de revenir, ça se met dans l'idée que [p. 41] remontera au pouvoir. Tas de peigne-culs! C'est bon à être gardeurs de dindons, et ça veut conduire le peuple. Je vais te faire des peintures de tous ces gaillards-là, au fur et à mesure que leurs noms se présenteront sous ma plume, je te le dis que ça. Car ce sont eux qui sont coupables de tout, et s'il n'avait pas eu l'exemple des grands, comme dit Massillon, si impudemment étalé sous les yeux, il est probable que le peuple eût pris lui-même une autre attitude. Mais il y avait une douce réciprocité de sentiments médiocres entre les gouvernants et les gouvernés, de sorte que la moindre volonté entière et certaine devait bientôt l'emporter sur les uns et les autres. Maintenant encore, je me demande ceci: s'il y avait eu pendant la révolution de 1871 un homme assez ferme et assez résolu pour s'emparer du pouvoir, mais dans le but seulement de servir la révolution, et qu'il eût fait dresser dans Paris quelques guillotines où il eût fait faucher par milliers les têtes de la bourgeoisie, est-ce que Versailles n'aurait pas tremblé et ne serait pas, pour tout de bon, entré dans les voies de conciliation? Pour moi, je le crois, et je pense que lorsque nous étions perdus c'était le seul moyen d'éviter le grand massacre. Quelque égoïsme qu'eût d'ailleurs le gouvernement versaillais, il eût reculé, et nous fussions sortis de Paris par une capitulation avec les honneurs de la guerre, ou un armistice rendu certain par des garanties. Virgile a raison: le seul salut qui reste aux vaincus, c'est de n'en espérer aucun. Nous n'en serions pas où nous en sommes si nous avions désespérer à temps.
+[p. 40] être émondé pour qu'il n'étouffât point la bourgeoisie: ça, ce n'est pas de la politique, c'est de l'histoire naturelle: ou l'ivraie tue la moisson, ou le laboureur arrache l'ivraie: le plus simple paysan sait cela, et Thiers fut ce paysan-là. C'est pour cela qu'il remporta la victoire, c'est pour cela qu'il eut le sens commun, et qu'à son point de vue je l'approuve, et dis qu'il était de son devoir, à lui bourgeois, d'agir ainsi. Le *Père Duchêne* avait bien compris cela aussi, et quand nous demandions des têtes, nous étions dans les simples indications du bon sens politique, car le dilemme était bien nettement posé: ou vous, — ou nous. Le peuple, aussi bien que la bourgeoisie, était dans le cas de légitime défense; et dans ce cas la loi elle-même reconnaît le droit de tuer son adversaire. Je travaille en ce moment-ci à quelques petites brochures que je ferai paraître sans doute dans deux mois et que je t'enverrai: cela s'appellera: *la Dictature, la Force, le Droit au vol.* J'expliquerai un peu plus longuement ce que je ne fais que t'indiquer ici. Je déduirai toutes les conséquences du droit indiscutable de la force, et nous verrons bien. On me chassera peut-être d'Angleterre, mais alors j'irai ailleurs et nous aviserons à ce qu'il y a à faire. Tu sais que je n'ai pas beaucoup l'habitude de me laisser déconcerter, mais je suis curieux de voir ce que diront les aristos anglais qui sont bien les plus terribles des propriétaires et les plus attachés au mien, quand je proclamerai hardiment le droit du pauvre à s'emparer de tout ce qui lui est nécessaire pour vivre, fût-ce à main armée, fût-ce par l'assassinat. Je crois que nous rirons bien. Dans cette histoire de la Commune, je développerai également toutes ces idées. Je montrerai là, aussi bien que dans mes brochures, l'unanimité des auteurs à affirmer le droit à la force: c'est le grand cheval de bataille de tous les théoriciens de la politique transcendantale, et je montrerai un accord qu'on n'a pas encore soupçonné jusqu'ici entre Hobbes, J. de Maistre, Marat et Proudhon. Ce sera curieux. Et avec cela, oui, je t'en réponds qu'il y aura des jugements sévères: au fond, je te vois qui m'épargnent. Tous ont péché ou par lâcheté ou par imbécillité, et ça a la prétention de revenir, ça se met dans l'idée que [p. 41] remontera au pouvoir. Tas de peigne-culs! C'est bon à être gardeurs de dindons, et ça veut conduire le peuple. Je vais te faire des peintures de tous ces gaillards-là, au fur et à mesure que leurs noms se présenteront sous ma plume, je ne te le dis que ça. Car ce sont eux qui sont coupables de tout, et s'il n'avait pas eu l'exemple des grands, comme dit Massillon, si impudemment étalé sous les yeux, il est probable que le peuple eût pris lui-même une autre attitude. Mais il y avait une douce réciprocité de sentiments médiocres entre les gouvernants et les gouvernés, de sorte que la moindre volonté entière et certaine devait bientôt l'emporter sur les uns et les autres. Maintenant encore, je me demande ceci: s'il y avait eu pendant la révolution de 1871 un homme assez ferme et assez résolu pour s'emparer du pouvoir, mais dans le but seulement de servir la révolution, et qu'il eût fait dresser dans Paris quelques guillotines où il eût fait faucher par milliers les têtes de la bourgeoisie, est-ce que Versailles n'aurait pas tremblé et ne serait pas, pour tout de bon, entré dans les voies de conciliation? Pour moi, je le crois, et je pense que lorsque nous étions perdus c'était le seul moyen d'éviter le grand massacre. Quelque égoïsme qu'eût d'ailleurs le gouvernement versaillais, il eût reculé, et nous fussions sortis de Paris par une capitulation avec les honneurs de la guerre, ou un armistice rendu certain par des garanties. Virgile a raison: le seul salut qui reste aux vaincus, c'est de n'en espérer aucun. Nous n'en serions pas où nous en sommes si nous avions désespérer à temps.
 Le journal *La Fédération* (1) est mort de sa belle mort. C'était l'œuvre du beau Landeck, du gracieux Vésinier et du profond politique Oudet. Cela a duré six numéros, et tu as pu juger dans quelle langue et avec quelle adresse tout cela était écrit. Décidément pour faire un civet il faut un lièvre et pour faire un journal, un journaliste. Si tu me demandes ce que j'en pense, il ne me sera pas fort difficile
 
 (1) La collection de la *Fédération* est à la Bibliothèque Nationale, sous la cote 2558.
 
-[p. 42] de te répondre: j'estime qu'il y a une campagne formidable à faire contre les hommes de la Commune, mais qu'il y a manière et manière de la faire: il faut que l'enquête, puisque c'était une manière d'enquête que voulait faire la *Fédération,* soit faite sérieusement et ne prenne pas le caractère d'une simple engueulade. Si ces messieurs avaient le bon sens de rester tranquilles et de tâcher de faire la seule chose qui soit désormais dans leur rôle: se taire, le mieux serait de les oublier et de les laisser oublier. Mais puisqu'ils ont la prétention d'occuper encore l'opinion de leurs intéressantes personnes, il faudrait que quelqu'un leur mît une bonne fois le nez dans leur imbécillité ou leur malhonnêteté, — car c'est triste à dire, il y a des voleurs, et pas mal, — afin qu'on ne se souvienne plus d'eux que pour les envoyer au bagne, ou au mur, à la prochaine. Certes, je n'ai aucun scrupule; je n'eusse pas demandé mieux qu'on mît aux mains du peuple la banque et les études d'avoués et de notaires, car alors la liquidation sociale était inévitable; mais de là à mettre des couverts et de la vaisselle plate dans son gilet, tandis que les bougres allaient se faire casser la gueule aux remparts, je trouve qu'il y a une rude distance. Aussi, quand on me demandait ce que je pensais de la *Fédération,* je disais: « Mais il faut voir, il faut attendre; ça ne commence pas trop mal! » et qu'on me disait comme à toi: « retombe sur nous tous, ça fait les affaires de la réaction! je te déclare que j'ai répondu: « Permettez! Chacun comprend la révolution à sa façon et je crois l'entendre autant que qui que ce soit; mais je le confesse hautement: j'accepte la solidarité des incendies de Paris, de l'exécution des otages, etc., mais je n'accepte aucune solidarité avec la bande des grinches qui occupaient les hautes dignités de la Commune. » Voilà ma pensée tout net.
+[p. 42] de te répondre: j'estime qu'il y a une campagne formidable à faire contre les hommes de la Commune, mais qu'il y a manière et manière de la faire: il faut que l'enquête, puisque c'était une manière d'enquête que voulait faire la *Fédération,* soit faite sérieusement et ne prenne pas le caractère d'une simple engueulade. Si ces messieurs avaient le bon sens de rester tranquilles et de tâcher de faire la seule chose qui soit désormais dans leur rôle: se taire, le mieux serait de les oublier et de les laisser oublier. Mais puisqu'ils ont la prétention d'occuper encore l'opinion de leurs intéressantes personnes, il faudrait que quelqu'un leur mît une bonne fois le nez dans leur imbécillité ou leur malhonnêteté, — car c'est triste à dire, il y a des voleurs, et pas mal, — afin qu'on ne se souvienne plus d'eux que pour les envoyer au bagne, ou au mur, à la prochaine. Certes, je n'ai aucun scrupule; je n'eusse pas demandé mieux qu'on mît aux mains du peuple la banque et les études d'avoués et de notaires, car alors la liquidation sociale était inévitable; mais de là à mettre des couverts et de la vaisselle plate dans son gilet, tandis que les bougres allaient se faire casser la gueule aux remparts, je trouve qu'il y a une rude distance. Aussi, quand on me demandait ce que je pensais de la *Fédération,* je disais: « Mais il faut voir, il faut attendre; ça ne commence pas trop mal! » et qu'on me disait comme à toi: « Ça retombe sur nous tous, ça fait les affaires de la réaction! je te déclare que j'ai répondu: « Permettez! Chacun comprend la révolution à sa façon et je crois l'entendre autant que qui que ce soit; mais je le confesse hautement: j'accepte la solidarité des incendies de Paris, de l'exécution des otages, etc., mais je n'accepte aucune solidarité avec la bande des grinches qui occupaient les hautes dignités de la Commune. » Voilà ma pensée tout net.
 
 Voilà bien du temps que cette lettre est commencée: de temps en temps j'y ajoute un bout comme tu vois, et j'attends pour te l'envoyer que ces quatre pages soient pleines. Il faut du temps.
 
@@ -171,7 +179,7 @@ Il est rare que je voie du monde, car je ne suis plus amoureux: je suis marié. 
 (1) Ici, Vermersch est injuste, comme souvent. Vallès avait hérité d'un inconnu, admirateur de son œuvre, nommé Caillebotte.
 (2) Le *Grelot,* journal illustré. Voir Cahier IV, page
 
-[p. 44] suis-je bien heureux de l'avoir. Je vis très solitairement, dans mon coin. Je travaille un peu; le British Museum est la grande ressource. Sans lui, l'Angleterre ne serait pas habitable. Je tripote beaucoup l'histoire de la Révolution; j'ai fait ces derniers temps quelques conférences qui m'ont rapporté un peu d'argent, pas énormément, mais enfin vingt et quelques francs chacune, et j'en ai fait quatre: Th. Gautier, Blanqui, A. de Vigny et les journées de Juin 48. Actuellement, j'en prépare six autres que je commencerai vers le milieu ou la fin de janvier ou un peu plus tard. Je traiterai Danton, M. de Robespierre, Marat, Hébert, le général Hoche, le général Bonaparte; et peut-être ce travail me conduira-t-il à une étude plus approfondie de la Révolution, dont l'histoire, je m'en convaincs de jour en jour, est encore loin d'avoir été écrite. J'aurai déjà quelques bases, car j'en parle pas mes conférences, je les lis.
+[p. 44] suis-je bien heureux de l'avoir. Je vis très solitairement, dans mon coin. Je travaille un peu; le British Museum est la grande ressource. Sans lui, l'Angleterre ne serait pas habitable. Je tripote beaucoup l'histoire de la Révolution; j'ai fait ces derniers temps quelques conférences qui m'ont rapporté un peu d'argent, pas énormément, mais enfin vingt et quelques francs chacune, et j'en ai fait quatre: Th. Gautier, Blanqui, A. de Vigny et les journées de Juin 48. Actuellement, j'en prépare six autres que je commencerai vers le milieu ou la fin de janvier ou un peu plus tard. Je traiterai Danton, M. de Robespierre, Marat, Hébert, le général Hoche, le général Bonaparte; et peut-être ce travail me conduira-t-il à une étude plus approfondie de la Révolution, dont l'histoire, je m'en convaincs de jour en jour, est encore loin d'avoir été écrite. J'aurai déjà quelques bases, car j'en ne parle pas mes conférences, je les lis.
 A l'heure où je t'écris, tout Londres est en révolution pour la Christmas, et moi-même je suis en train de surveiller la cuisson d'un plum-pudding que j'ai confectionné ce matin. Car il faut te dire que je suis devenu depuis mon séjour à Londres un cuisinier émérite. (1) Tu verras cela si tu passes un jour le détroit, — ou mieux qu'avant cela nous ne nous retrouvions à Paris, ce qui vaudrait mieux encore.
 Je t'envoie par cette lettre un exemplaire des *Incendiaires c'est le dernier qui me reste: quant à l'Histoire, ce sera pour plus tard.
 Adieu ma vieille, je te serre les mains, et à bientôt, espérons-le.
@@ -182,14 +190,14 @@ Mon cher ami, je t'envoie dans cette lettre les deux premières de mes brochures
 
 (1) Voir Cahier IV. Vermersch à Altorf, page
 
-[p. 45] t'avais déjà envoyé *la Force* à Lausanne à l'ancienne adresse, et je te priais dans la lettre qui l'accompagnait de me faire connaître à quel libraire de Genève je pourrais m'adresser pour faire un dépôt général en Suisse. Il est urgent de veiller un peu à la propagande, parce que les journaux français, habituellement si prompts à s'occuper de tout ce qui me concerne, ne donnent cette fois pas signe de vie, bien que les brochures leur aient été expédiées, et ils semblent avoir compris que le parti le plus avantageux pour eux est d'organiser la conspiration du silence. Vois si à Genève tu connais quelqu'un de sérieux avec lequel mon éditeur pourrait entrer en relations, — quelqu'un qui paie, bien entendu. Ça se vend un peu ici, et ça se vendra mieux par la suite quand un plus grand nombre aura paru: pour tout ce qui se publie en séries, il y a toujours des collectionneurs. La troisième paraîtra dans une quinzaine, et je te l'enverrai aussitôt.
+[p. 45] t'avais déjà envoyé *la Force* à Lausanne à l'ancienne adresse, et je te priais dans la lettre qui l'accompagnait de me faire connaître à quel libraire de Genève je pourrais m'adresser pour faire un dépôt général en Suisse. Il est urgent de veiller un peu à la propagande, parce que les journaux français, habituellement si prompts à s'occuper de tout ce qui me concerne, ne donnent cette fois pas signe de vie, bien que les brochures leur aient été expédiées, et ils semblent avoir enfin compris que le parti le plus avantageux pour eux est d'organiser la conspiration du silence. Vois si à Genève tu connais quelqu'un de sérieux avec lequel mon éditeur pourrait entrer en relations, — quelqu'un qui paie, bien entendu. Ça se vend un peu ici, et ça se vendra mieux par la suite quand un plus grand nombre aura paru: pour tout ce qui se publie en séries, il y a toujours des collectionneurs. La troisième paraîtra dans une quinzaine, et je te l'enverrai aussitôt.
 Je suis fort heureux que tu aies enfin réussi à te caser — loin du bruit surtout. (1) C'est ce qui vaut le mieux. Il faut absolument se mettre à l'écart des potins, des bavardages, des tripotages, — s'isoler. Il y a longtemps que j'ai pris ce parti, bien que la solitude soit difficile à accepter dans cet insupportable pays de fumée de charbon et de brouillard. Heureusement, il y a ici la meilleure bibliothèque du monde, et cela console. Je me suis convaincu en lisant récemment les différentes histoires de la Révolution que tous ceux, — sans exception — qui ont touché à cette période de notre histoire nationale, n'y ont absolument rien compris. Les uns sont fous de Danton, les autres de Robespierre, de Saint-Just, de Camille Desmoulins, et ils n'ont pas vu que la vraie Révolution n'a pas été le fait de quelques personnages plus ou moins célèbres, mais bien la manifestation du peuple insurgé, des soixante districts d'abord, des quarante-huit sections ensuite, de la Commune de Paris,
 
 (1) Depuis février, j'étais à Altorf, à la direction de l'Entreprise du percement du tunnel du Gothard. J'y restai jusqu'en juillet 1878, où je partis pour Gênes.
 
 [p. 46] d'Hébert, de Cloots, de Chaumette, de Marat, du Club de l'Évêché, avec Dobsent, Varlet, Gusman et les autres qui émanaient directement des petites gens, du petit peuple, de la vile multitude, de la « canaille ». Tous ces historiens, bourgeois comme ils étaient tous, ne pouvaient s'éprendre que de bourgeois, et comme dit Mᵐᵉ de Staël: « Ils ont pris les acteurs pour la pièce. » C'est pourquoi je voudrais faire une histoire de la Révolution, moi aussi, une histoire considérable — une vingtaine de volumes — qui racontât le peuple révolutionnant. On y verrait les faits sous un jour complètement différent de celui sous lequel on les a vus jusqu'ici, et je crois que ce serait une œuvre fort utile. Je montrerais que la Révolution, dans ce qu'elle eut de meilleur, ne pouvait rien avoir à faire avec la tradition individualiste et autoritaire tout ensemble de Rousseau; mais qu'elle fut l'expression de la philosophie humaine de Diderot et de d'Holbach. Nous remettrons l'Être suprême dans sa boite, et camperons la Raison à Notre-Dame. Quand je lis tous les documents de cette époque — il y en a ici par dizaines de mille au British Museum — je vois combien il était utile à la réaction de confier la rédaction de l'histoire à des faussaires, de façon à lui faire ignorer ou à lui faire maudire le nom de ceux qui étaient véritablement dans le mouvement. Si je puis mener à bien ce travail-là, j'ai idée que ce sera curieux.
 J'accepte de grand cœur ta proposition de venir passer quelque temps en Suisse, mais je ne le pourrai prendre en juin, attendu que je crois que ce sera à peu près à cette époque que ma femme accouchera; mais vers le mois de septembre, si je parviens à faire une affaire avec un bonhomme de Paris à qui on va bientôt porter un volume de poésies. Je prends mes chemises et mes chaussettes et je prends le bateau avec enthousiasme, parce que voilà trop longtemps que nous ne nous sommes vus.
-Je ne vais plus rester deux semaines à peu près dans mon domicile actuel: en t'envoyant d'ici quinze jours ma troisième brochure, je te ferai savoir ma nouvelle adresse que j'ignore encore moi-même.
+Je ne vais plus rester que deux semaines à peu près dans mon domicile actuel: en t'envoyant d'ici quinze jours ma troisième brochure, je te ferai savoir ma nouvelle adresse que j'ignore encore moi-même.
 Adieu, mon vieux. Je te serre bien cordialement la main
 
 [p. 47] ainsi qu'à ta femme, et rappelle-moi au bon souvenir de ton père s'il a effectué son voyage au moment de la réception de cette lettre.
@@ -218,12 +226,16 @@ Adieu, ma vieille, je te serre bien cordialement les mains ainsi qu'à ta femme 
 
 *P.-S.* — Garde-moi, pour m'écrire, mon nom de Madame H. Stewart, parce qu'il est inutile de donner mon adresse à n'importe quelle administration — des postes ou de police.
 
+XI
+
+Londres, 13 juin 18;3.
+
 Mon cher Vuillaume, j'ai reçu tes deux lettres avant-hier soir. Car j'ai appris seulement l'arrivée de la première en lisant la seconde, et je n'ai été la chercher que le soir à Belveder Crescent où elle était arrivée depuis longtemps, mais où on n'avait eu l'intelligence que de la conserver. Je t'ai fait expédier par Barjau qui est mon éditeur les cinquante brochures.
 Je n'ai pas encore vu ton article de la *Liberté* que tu devais m'envoyer et que j'attends toujours. (1) Je ne t'envoie pas l'*Histoire de la Commune* de Vésinier pour plusieurs
 
 (1) La *Liberté* de Bruxelles, où je publiais le récit de mon passage à la Cour martiale, sous le titre *Six heures à la Cour martiale du Luxembourg.* La collection de la *Liberté* de Bruxelles est à la bibliothèque du Musée social.
 
-[p. 51] raisons, la première c'est qu'elle est en anglais, la seconde c'est que je ne l'ai pas, la troisième, c'est que ce n'est qu'une compilation des décrets de la Commune, commentés de quelques notes très écourtées, et que les journaux anglais, les rares qui en ont rendu compte, l'ont jugée en des termes tels qu'on peut résumer à peu près ainsi leur appréciation: « Faut-il être assez bossu de corps et d'âme pour oser passer sous le nez du public des productions littéraires de ce calibre. » Donc tu vois que ce serait une œuvre de misanthropie que de propager des ouvrages ainsi bâtis. — A propos, le jeune et gracieux Vésinier a complètement disparu de l'horizon. Ne sais quand reviendra. Comme Malborough. C'est dommage. L'hiver passé, les proscrits allaient beaucoup dans une société fondée par les réfugiés de 1851, où l'on donnait des conférences — moi-même j'en ai fait une sur la *Décadence de la Bourgeoisie.* On y fumait beaucoup de pipes, ou y buvait un peu moins qu'on y fumait, non que l'envie en manquât, mais y répondait au conférencier, quand le conférencier, d'humeur douce, et bonne âme, voulait bien s'y prêter. Vésinier y venait régulièrement — pour discuter. Vésinier a toujours aimé discuter. C'est son plus beau titre de gloire. Il venait donc au *Spread Eagle* (c'était la taverne où la Société siégeait), et il venait toujours escorté d'une femme pas trop laide, surtout pour la femme d'un bossu, et qui eût fait en 93 une jolie « furie de la guillotine comme disaient les Thermidoriens. L'heure de fièvre venue, le gracieux Vésinier se levait — pour discuter. Malheureusement, il arrivait quelquefois que la discussion devenait violente, et qu'on se montrait les dents, et à presque aussi longues que les bras. On s'avançait sur l'ex-rédacteur de l'*Officiel* d'un air menaçant: alors commençait le rôle de la petite « furie ». Ses yeux étincelaient, et d'un geste énergique repoussant le malheureux Vésinier sur sa banquette, elle se jetait bravement en avant, comme pour le combat. On cédait poliment à l'héroïne, tandis que Vésinier, indigné, mais anéanti, reprenait haleine, — pour rediscuter encore. — Hélas! que j'en ai vu tomber de conférences! — Après quoi le président levait la séance.
+[p. 51] raisons, la première c'est qu'elle est en anglais, la seconde c'est que je ne l'ai pas, la troisième, c'est que ce n'est qu'une compilation des décrets de la Commune, commentés de quelques notes très écourtées, et que les journaux anglais, les rares qui en ont rendu compte, l'ont jugée en des termes tels qu'on peut résumer à peu près ainsi leur appréciation: « Faut-il être assez bossu de corps et d'âme pour oser passer sous le nez du public des productions littéraires de ce calibre. » Donc tu vois que ce serait une œuvre de misanthropie que de propager des ouvrages ainsi bâtis. — A propos, le jeune et gracieux Vésinier a complètement disparu de l'horizon. Ne sais quand reviendra. Comme Malborough. C'est dommage. L'hiver passé, les proscrits allaient beaucoup dans une société fondée par les réfugiés de 1851, où l'on donnait des conférences — moi-même j'en ai fait une sur la *Décadence de la Bourgeoisie.* On y fumait beaucoup de pipes, ou y buvait un peu moins qu'on y fumait, non que l'envie en manquât, mais y répondait au conférencier, quand le conférencier, d'humeur douce, et bonne âme, voulait bien s'y prêter. Vésinier y venait régulièrement — pour discuter. Vésinier a toujours aimé discuter. C'est son plus beau titre de gloire. Il venait donc au *Spread Eagle* (c'était la taverne où la Société siégeait), et il venait toujours escorté d'une femme pas trop laide, surtout pour la femme d'un bossu, et qui eût fait en 93 une jolie « furie de la guillotine comme disaient les Thermidoriens. L'heure de fièvre venue, le gracieux Vésinier se levait — pour discuter. Malheureusement, il arrivait quelquefois que la discussion devenait violente, et qu'on se montrait les dents, et Vésinier les à presque aussi longues que les bras. On s'avançait sur l'ex-rédacteur de l'*Officiel* d'un air menaçant: alors commençait le rôle de la petite « furie ». Ses yeux étincelaient, et d'un geste énergique repoussant le malheureux Vésinier sur sa banquette, elle se jetait bravement en avant, comme pour le combat. On cédait poliment à l'héroïne, tandis que Vésinier, indigné, mais anéanti, reprenait haleine, — pour rediscuter encore. — Hélas! que j'en ai vu tomber de conférences! — Après quoi le président levait la séance.
 
 [p. 52] Ce que tu me dis du complot génevois (1) ne m'étonne nullement. C'est prévu, et il faut être bête comme on ne devrait pas l'être pour donner encore dans des panneaux semblables. J'en dirai carrément mon avis dans ma brochure sur la *Société Secrète* qui sera la sixième. Je suis en train de travailler à la cinquième qui traite de la *Propagande Révolutionnaire.* C'est, comme tu le penses bien, une guerre à cette propagande qu'on a voulu nous faire faire jadis, et qu'on voudrait encore faire faire à d'autres: la Révolution par l'idée. Pour moi, il n'y a qu'une propagande raisonnable, celle que voulait Cloots: la propagande armée, c'est-à-dire: Vous allez penser comme moi, ou des coups. C'est celle-là qu'on nous a toujours faite, et je ne vois pas pourquoi nous ne nous en servirions pas à notre tour, puisqu'elle a toujours si bien profité à nos ennemis. Je dis donc que la propagande ne doit plus rouler sur les doctrines et que le peuple connaît maintenant suffisamment ses droits, qu'elle doit avoir pour but de lui apprendre la politique et la guerre, les moyens de combattre, de vaincre et de ne pas se laisser escamoter sa victoire. Le reste est de la fariboule. Tu verras, j'arriverai bien à formuler un corps de doctrine, qui se tiendra et qui en vaudra bien une autre, et je veux être le théoricien, et même le praticien, de la chose. Tu me parles de faire une brochure qui s'appellera *la Guerre.* Je croyais t'avoir expliqué la façon dont j'entendais établir la série de ces opuscules révolutionnaires. Je veux d'abord faire douze brochures qui seront plus tard réunies en un volume, cela s'appellera *les Principes.* Outre les brochures que tu connais, *la Propagande Révolutionnaire* et la *Société Secrète,* il y aura *l'Insurrection, la Politique, l'Homme, la Constitution, les Doctrines Moralistes* (deux brochures): *Doctrines politiques *Doctrines sociales.* Cela posé, et ayant comme on dit fixé le terrain, supposant la révolution faite, je passe à l'organisation de la Commune révolutionnaire et en même temps à la mise en activité des services
 
@@ -236,7 +248,7 @@ Tu sais que j'ai bien l'intention de venir en Suisse, en septembre comme je vien
 Je n'ai pas encore envoyé à Rogeard; mais j'enverrai ces jours-ci.
 La *Fédération* ne paraît plus. Du reste, ce qui en a paru suffit, et au delà.
 *La Commune de 93* est un poème, — annoncé, mais non encore commencé. Ce sera l'éloge des Hébertistes et des Sections bien entendu; car, comme disait Hébert: « Tout ce qui a été fait de bon dans la Révolution l'a été par les sans-culottes. »
-Adieu, mon vieux, je te serre bien cordialement les mains ainsi qu'à ta femme du plaisir de revoir. Quant à ta fille, quoique je sois un peu son parrain, je ne la connais pas encore, mais je pense que bon sang ne peut mentir et que ce sera une gaillarde qui n'aura pas froid
+Adieu, mon vieux, je te serre bien cordialement les mains ainsi qu'à ta femme que j'aurai bien du plaisir de revoir. Quant à ta fille, quoique je sois un peu son parrain, je ne la connais pas encore, mais je pense que bon sang ne peut mentir et que ce sera une gaillarde qui n'aura pas froid
 
 (1) Vermersch avait violemment — et injustement, comme pour beaucoup d'autres — attaqué Razoua dans le *Qui Vive!*
 
@@ -258,6 +270,8 @@ Que devient Protot?
 *Vale et me ama.*
 
 XII
+
+Londres, 7 juillet 1873.
 
 Mon cher Vuillaume, je ne t'écris pas, je t'envoie seulement à la hâte la cinquième brochure dont je te fais mettre
 à la poste 25 exemplaires. Je t'écrirai ces jours-ci pour
@@ -284,7 +298,11 @@ pas aujourd'hui. Ce sera pour la prochaine fois.
 Adieu, ma vieille, je te serre bien cordialement les mains,
 et me recommande au bon souvenir de ta femme.
 
+Eue. V.
+
 XIII
+
+Londres, 4 septembre 18;3.
 
 Mon cher Vuillaume, tu as raison, je suis un grand
 paresseux. J'ai jusqu'ici remis de jour en jour le soin de
@@ -329,7 +347,7 @@ conduisit chez Karl Marx. Je n'étais pas fâché de connaître
 le Dieu. Il me reçut de façon très affable, — comme on
 reçoit un homme dont le journal se vend sans réclames à
 soixante mille exemplaires, et qui peut être un instrument
-utile. Il s'assit à côté de moi, bien qu'il y eût quatre ou cinq autres personnes dans le salon. Je me tenais sur mes gardes, parce
+utile. Il s'assit à côté de moi, et causa avec moi presque exclusivement, bien qu'il y eût quatre ou cinq autres personnes dans le salon. Je me tenais sur mes gardes, parce
 que je connais la tactique des chefs de secte, qui font comme
 Blanqui, et vous interrogent pendant six heures s'ils restent
 six heures avec vous. Je n'aime pas qu'on me vide comme
@@ -545,7 +563,7 @@ savon quand il voulait faire face à l'ennemi du dehors,
 il se sentait au dos la conspiration des ennemis du dedans,
 et il ne fit même pas des journées de Septembre; quand
 nous nous efforçâmes de lui souffler dans la langue d'Hébert
-la pensée de Marat, il nous comprit pas, il vit que
+la pensée de Marat, il ne nous comprit pas, il ne vit que
 notre forme comique et n'entendit rien à nos conseils
 sérieux, il ne brisa pas l'os qu'on lui jetait pour en sucer
 la moelle... Qu'y a-t-il d'étonnant à ce que nous ayons été
@@ -570,9 +588,11 @@ Garde,* à ce qui m'en est revenu. Des 12.000 collections,
 7.000 seulement étaient vendues. Voici donc ce dont il est
 débiteur vis-à-vis de l'association:
 
+52 rames à 29 francs Fr. 1.508
+
 Sous restés en caisse.....................
 non réglé estimé (au bas mot)......
-Total.
+Total. Fr. 5.058
 
 Mettons qu'il ait perdu sur le papier, que le 68 ait
 même été inférieur à 1.300 francs, mettons tout ce que tu
@@ -594,8 +614,7 @@ l'*Éclipse* en venant me voir au *Père Duchêne* dont les
 bureaux étaient en face de l'imprimerie Vallée, comme tu
 te rappelles. Protot vint, me demanda mon sentiment sur
 l'arrestation de Polo; je lui dis que je le croyais oiseuse,
-attendu qu'il y avait bien d'autres gens à arrêter, et qu'il
-valait mieux s'assurer des gens manifestement hostiles que
+attendu qu'il y avait bien d'autres gens à arrêter, et qu'il A valait mieux s'assurer des gens manifestement hostiles que
 des indifférents, comme je croyais que l'était Polo... J'en
 touchai également un mot à Vermorel, et le lendemain, je
 crois, Polo était relâché... Un peu après, il quitta subrepticement Paris, confirmant ainsi les soupçons que la préfecture avait eus sur lui; mais en somme sa fuite n'avait pas
@@ -667,7 +686,7 @@ si une tante — dont j'ai à attendre un héritage très important — est mort
 est actuellement chez moi à mon égard. Tu conçois, mon
 fils, que je commence à prendre de l'âge, et que je suis un
 peu trop sur la branche pour que je sois fort rassuré sur
-ma position: il faut que cela change. Il faut absolument.
+ma position: il faut que cela change. Il le faut absolument.
 Je suis d'auprès de Lille, mon beau-frère a sa campagne
 près d'Ypres, et une fois en Belgique, je m'arrangerai bien
 pour aller savoir où j'en suis. Mais encore faut-il que j'y
@@ -677,7 +696,7 @@ Adieu, vieux, je compte te lire bientôt. Une fois là-bas,
 nous recommencerons une correspondance plus suivie, —
 car nous avons un peu négligé de nous écrire depuis
 quelque temps, moi surtout, — mais tu as dû t'apercevoir
-que cela tenait à mon état moral et à mon grand
+que cela tenait un peu à mon état moral et à mon grand
 découragement, à ma grande lassitude plutôt, qu'il m'était
 impossible de dissimuler.
 Je te serre bien cordialement les mains et me rappelle au
@@ -711,7 +730,7 @@ le diable pour que je retourne à Londres, jusqu'à
 Regnard, (1) avec lequel je suis en fort bons termes, qui
 m'écrit que je suis une des espérances de la Révolution et
 que ma présence à Londres est nécessaire. Tu penses si je
-coupe dans ces ponts, une fois ma résolution prise,
+coupe dans ces ponts, et si, une fois ma résolution prise,
 je suis homme à me laisser harponner par qui que ce soit.
 Néanmoins, je ne dis rien, je fais semblant de rien, et je
 laisse pisser le mouton, comme on dit. Mais je suis bien
@@ -854,7 +873,7 @@ m'inquiète pas pour si peu. Je retournai chez mon commissaire, et je le sondai 
 [p. 73] cette note devait être transmise à la France, je préférais
 quitter la Belgique, et je vis à la note fût considérée comme
 non avenue. Il me répondit qu'il ne pensait pas que je tinsse
-à m'inquiéter, que cette note lui était demandée par le
+à m'inquiéter, que cette note lui était été demandée par le
 chef de la Sûreté Générale dont l'attention avait été éveillée
 par mon nom, mais qu'il avait l'usage de faire en Belgique
 un dossier à tous les étrangers, pour le cas où ils viendraient à contrevenir aux lois du pays, et qu'il ne croyait
@@ -868,14 +887,14 @@ tenir tranquille, on ne cherchera pas à vous inquiéter. »
 car de cette façon je n'ai qu'à dépenser mon argent chez
 eux, et n'ai à publier ici rien qui puisse les inquiéter, ni
 même à écrire dans les journaux belges. Du reste, je crois
-que la police française n'ignore pas que je suis ici et je
-travaille; quantité de gens savaient à Londres que je collaborais au *Grelot,* et je crois, malheureusement, qu'il est
+que la police française n'ignore pas que je suis ici et où je
+travaille; quantité de gens savaient à Londres que je collaborais au *Grelot,* et il eût, je crois, malheureusement, qu'il est
 inévitable, par suite de personnes le sussent, pour que le consulat en fût informé. Je pense
 donc que je n'ai pas trop à m'inquiéter de ce côté; quel
 intérêt auraient à cette dénonciation les autorités belges; tant
 que je me tiens coi en Belgique? Néanmoins, demain m'en
 ton avis.
-Cette ville me plaît fort; et très bien, et la vie est
+Cette ville me plaît fort; on y et très bien, et la vie est
 assez bon marché. Pour vivre, il faudrait tout à la fois
 faire des économies, et augmenter ses ressources. C'est à
 quoi je vais travailler, et je publierai dans la première
@@ -1139,7 +1158,7 @@ rentra à l'amnistie.
 *membres de la Commune*
 
 [p. 84] active aux mouvements populaires dans Paris depuis le
-début de la guerre, etc. » Au bas de la page, un renvoi, de la main de
+début de la guerre, Il me répondit par des renseignements précis, etc. » Au bas de la page, un renvoi, de la main de
 Martine: « Allusion flatteuse à notre correspondance. Signé:
 Où Martine avait-il connu Rossel? A Colmar, où il avait
 été professeur? A la sortie de l'École normale? A Metz,
@@ -1276,7 +1295,7 @@ le meilleur de mes efforts à la défense.
 Peu de jours après, les relations de Rossel et Dombrovski
 devaient se refroidir. Dombrovski reprochait à Rossel de
 ne pas lui envoyer les hommes et les munitions qu'il réclamait. L'acquittement, par le conseil de guerre de Versailles,
-du directeur du Comité d'artillerie, depuis, suffisamment
+du directeur du Comité d'artillerie, a, depuis, suffisamment
 expliqué les raisons secrètes de l'inexécution des ordres.
 Deux jours avant l'arrestation de Rossel, le 8 mai, j'arrivai
 au Ministère de la Guerre juste au moment où Dombrovski
@@ -1289,7 +1308,9 @@ J'intervins pour renouer les sympathies. Il fut décidé que
 Bergeret et Eudes seraient chargés de l'organisation d'un
 certain nombre de régiments, qui seraient casernés et
 tenus à la disposition de Dombrovski. Mais les événements
-devaient bientôt se précipiter. Le lendemain 9, Rossel
+devaient bientôt se précipiter. Le lendemain 9, Rossel démissionnait.
+
+L'évasion
 
 Le 10 mai, la Commune, après avoir voté, la veille, l'arrestation de Rossel, décide qu'il sera livré à la Cour martiale,
 et, en attendant, enfermé à Mazas. Rossel est venu à l'Hôtel
@@ -1359,7 +1380,9 @@ Lautard, — notre « badinguet » d'Altorf, — mort... Les
 autres, morts aussi, disparus, vieux, terrés dans
 quelque coin.
 La Commune... Les amis... Voilà une heure que nous
-— Au fait, — dis-je au vieux camarade, — comment
+— bavardons.
+
+Au fait, — dis-je au vieux camarade, — comment
 as-tu été nommé à la Commune? Quel coup d'éclat t'a
 valu ce suprême honneur?
 — Je t'enverrai cela.
@@ -1442,7 +1465,8 @@ vague de la rue Crozatier, qui avait été choisi par nous
 comme parc d'artillerie provisoire.
 Le programme fut mis à exécution.
 Je me présentai seul à la barrière de bois servant de clôture aux ateliers.
-Arrêté par le concierge, je signifiai à ce dernier que je
+Arrêté par le concierge, je signifiai à ce dernier que je désirais parler d'urgence à M. X. ingénieur.
+
 On prévint l'ingénieur qui était à table.
 Je le vois encore, sortant, tête nue, la serviette à la main,
 dans la vaste cour, à l'extrémité de laquelle était son
@@ -1518,7 +1542,7 @@ C'est à eux aussi, — car ils m'avaient rendu populaire dans mon arrondissemen
 
 *membres de la Commune*
 
-[p. 100] Victor Clément déclare qu'il a combattu le décret des otages et la formation d'une cour martiale. La pièce suivante est toute entière de la main de Victor Clément. Elle doit avoir été rédigée par lui au cours de sa détention à Versailles, et remise à Gatineau, pour les besoins de sa défense.
+[p. 100] Victor Clément déclare qu'il a combattu le décret des otages et la formation d'une cour martiale. La pièce suivante est toute entière de la main de Victor Clément. Elle doit avoir été rédigée par lui au cours de sa détention à Versailles, et remise à M«  Gatineau, pour les besoins de sa défense.
 
 *Composition de la Commune*
 
@@ -1541,7 +1565,7 @@ La minorité voulait sincèrement le triomphe de l'autonomie communale, mais ses
 (1) Les mots « suivre son exemple » sont rayés sur le manuscrit de Victor Clément.
 
 [p. 103] Une semblable agression ne reposait sur aucun motif légitime et compromettait avec la Commune le principe fédératif. Mais il a été démontré plus tard que la majorité jacobine n'entendait pas du tout restreindre son action à Paris, qu'elle voulait le pouvoir fort, très fort, imposant à la France son programme et le faisant prévaloir par tous les moyens que la centralisation mettait à sa disposition.
-La majorité a blâmé énergiquement la tentative sur Versailles, mais non point comme contraire à ses principes et à sa manière de voir, non pas comme illégale ou injuste, mais comme ayant été mal conçue, mal dirigée, en un mot à cause de sa non réussite. Dès ce jour, les tendances autoritaires et dictatoriales de la majorité ne se dissimulèrent plus. Vinrent immédiatement après, une recrudescence d'arrestations, la loi sur les otages, et enfin tous les actes arbitraires combattus par la minorité et qui devaient aboutir à la scission. Je dois dire à l'honneur de Lefrançais qu'il a combattu la loi sur les otages avec chaleur, éloquence, beaucoup de logique et de bon sens politique, mais la majorité incapable d'écouter dix minutes un orateur qui n'abondait pas dans son sens.
+La majorité a blâmé énergiquement la tentative sur Versailles, mais non point comme contraire à ses principes et à sa manière de voir, non pas comme illégale ou injuste, mais comme ayant été mal conçue, mal dirigée, en un mot à cause de sa non réussite. Dès ce jour, les tendances autoritaires et dictatoriales de la majorité ne se dissimulèrent plus. Vinrent immédiatement après, une recrudescence d'arrestations, la loi sur les otages, et enfin tous les actes arbitraires combattus par la minorité et qui devaient aboutir à la scission. Je dois dire à l'honneur de Lefrançais qu'il a combattu la loi sur les otages avec chaleur, éloquence, beaucoup de logique et de bon sens politique, mais la majorité était incapable d'écouter dix minutes un orateur qui n'abondait pas dans son sens.
 Minorité 20 à 25 membres, presque tous socialistes, parmi lesquels une quinzaine communistes très modérés et très pacifiques, puis 4 à 5 socialistes mutualistes de l'école de Proudhon et 3 ou 4 néo-socialistes, parmi lesquels il faut compter Jourde. La minorité avait franchement arboré le drapeau communal et voulait faire triompher ce principe par des mesures de large tolérance politique et quelques réformes économiques que la lutte armée les a empêchés de produire, attendu que la production industrielle et les transactions commerciales en dehors des sommes faites par la Commune étaient complètement suspendues, et puis elles ne pouvaient être réalisables qu'après la victoire.
 En résumé, la Commune presque tout entière était essentiellement gouvernementaliste et très éloignée du programme anonyme sorti du sein des masses le 18 Mars (Paris libre).
 Cela ne surprend pas celui qui connaît la valeur politique du *suffrage universel*.
@@ -1641,7 +1665,7 @@ Les gardes voulaient conserver la position et y passer la nuit, comptant, en fai
 
 *dans la bataille*
 
-[p. 114] La nuit était venue. Le plateau était presque désert. Ceux qui restaient s'étaient groupés autour de la maison occupée par Duval et son état-major.
+[p. 114] La nuit était venue. Le plateau était presque désert. Ceux qui restaient s'étaient groupés autour de la maison occupée par Du Duval et son état-major.
 Là étaient réunis: Chardon, Schneider, Henri Menet, Lucien Henry; Lebourgue, Collier, de la légion; Lecœur, Mézirard, Ledrux, chefs des et Pas un membre du Comité Central n'était là. Duval, assis près d'une table, semblait désemparé. A peine répondait-il aux quelques questions qui lui étaient posées, en vue des mesures à prendre pour la nuit. Il ne s'était pas reposé depuis quarante-huit heures. Il paraissait exténué. Il refusa de quitter le plateau pour se mettre à l'abri sous le feu des forts. Il avait certainement déjà pris la résolution de ne pas rentrer vivant à Paris.
 Duval ne pouvait plus avoir le moindre espoir de sortir vainqueur de la lutte qu'il avait entamée. Il ne pouvait même plus se défendre. Dès leur retour au plateau, les bataillons qui avaient tenu tête aux Versaillais à Villacoublay, exténués, n'ayant rien pris depuis la veille, s'étaient hâtés, pour se ravitailler, vers Paris. Cette rentrée en masse avait encore été précipitée par l'arrivée sur le plateau d'une longue troupe de femmes et d'enfants qui, aux premiers coups de canon, sentant que la bataille grondait pour de bon, étaient accourus aux nouvelles, franchissant, sans qu'il leur fût opposé d'obstacle, les portes de Montrouge, Vanves et Châtillon.
 Ainsi se termina,
@@ -1684,7 +1708,7 @@ Trois heures après m'avoir fait ce poignant récit, Raoul Rigault tombait, le c
 
 [p. 117] Aux Archives de la Seine. Il y a là de nombreux cartons, pleins de pièces de 1871, retrouvées dans les mairies. (1) Ordres, bons de réquisitions signés pendant la bataille, lettres, documents de tous ordres. Quelques-uns fort intéressants. Certains, maculés, piétinés, ramassés on ne sait où, sous les tables, derrière les pavés peut-être. Involontairement, en maniant ces vieux papiers, mes mains tremblent. Ce bon de réquisition, signé du chef de la barricade de la rue Saint-Maur, aux tout derniers jours de la lutte suprême, n'est-ce pas du sang qui a laissé sa tache noirâtre...
 
-la mairie du onzième*
+A la mairie du onzième*
 
 Voici une curieuse communication datée du 23 mai, le mardi de la Semaine. La Commune est encore à l'Hôtel de Ville. Ce n'est que le lendemain, mercredi, dans la matinée que, chassée par l'incendie, allumé par
 
@@ -1717,13 +1741,16 @@ Voici maintenant, sur des feuilles volantes, des reçus de munitions, des réqui
 Reçu 6 tonneaux de cartouches Chassepot.
 *Le délégué à l'armement*,
 Timbre. Mairie du XIᵉ
-Commune de Paris
+
+République Française Commune de Paris
 
 Du jeudi 25, quand, du Château d'Eau, les troupes tirent sur le boulevard Voltaire:
 
 ORDRE
 
 A tous les chefs de barricades, de faire créneler les maisons, à trente mètres en avancée des barricades, de faire ouvrir des passages à travers les maisons et de les faire occuper.
+
+Paris, le 25 mai 1871.
 
 Cette pièce est revêtue de quatre timbres. Un timbre noir: *Le général commandant la Place. P. O. le colonel chef d'état-major*. Un timbre rouge: *Le colonel commandant l'Hôtel de Ville, membre de la Commune*. Un deuxième timbre rouge: *République Française. Commandant militaire de l'Hôtel de Ville*. Pas de signature.
 
@@ -1736,19 +1763,27 @@ Un paquet de bons à demi déchirés, étoilés de taches de boue. Bons pour des
 Autre paquet de bons. L'un d'eux, émanant du bataillon.
 
 Bon pour quarante rations pour la barricade de la rue Saint-Maur, au coin de la rue Saint-Ambroise.
-Le sergent-major
+
+35 mai 18; I. Le sergent-major C. Mercier
 
 Ce bon porte le timbre de la XIᵉ Légion. En travers, cette mention: *Vu et approuvé, le délégué à la Sûreté générale*: TH. FERRÉ.
 
 Voici un bon pour les volontaires fédérés:
 
-DES VOLONTAIRES FÉDÉRÉS
+1" BATAILLON DES VOLONTAIRES FÉDÉRÉS
 
 Bon pour trente litres de vin.
 *Le commandant par intérim*,
 Un cachet: *Commission de la Guerre*.
 
-Bon pour 1/4 de litre de vin, pour quatre-vingts rations, soit vingt litres, pour le service de la barricade du boulevard Richard-Lenoir et Voltaire.
+Autre bon:
+
+21!I' BATAILLON, ù' COMPAGNIE
+
+24 mai 1871 Bon pour 1/4 de litre de vin, pour quatre-vingts rations, soit vingt litres, pour le service de la barricade du boulevard Richard-Lenoir et Voltaire.
+
+Le capitaine,
+
 SIMON
 
 Deux timbres rouges: *Comité de Salut Public* et *Commission des Subsistances*.
@@ -1757,6 +1792,9 @@ Deux timbres rouges: *Comité de Salut Public* et *Commission des Subsistances*.
 
 Ordre au citoyen Corelet de s'entendre avec les ambulances et hospices afin d'organiser, pour demain six, l'enterrement solennel des hommes morts pour la Patrie et la République, dans les glorieuses journées du 3, du 4 et du
 *Pour la Commission exécutive*:
+
+G. Tridon. — Félix Pyat. — Ch. Delescluze
+
 Un timbre rouge: *République Française. Commune de Paris. Commission exécutive*.
 
 *Églises et Réfractaires*
@@ -1797,7 +1835,13 @@ Cachet: *Fédération Républicaine de la Garde nationale. Conseil de Légion. a
 COMMISSION EXÉCUTIVE
 
 Ordre de conduire le citoyen Pigeon à la Légion, pour l'incorporer dans le premier bataillon de marche à partir.
+
+Incorporé au 33°'.
+
 Le commissaire civil
+
+E. De la Chapelle
+
 Cachet rouge: *Commune de Paris. Hôtel de Ville. Commissaire civil*.
 
 Le citoyen réfractaire fut donc dirigé, avec le aux avant-postes.
@@ -1866,7 +1910,7 @@ Voilà ce que me dit Humbert. Pendant qu'il se battait au boulevard Voltaire, j'
 
 *Au Père-Lachaise et à Belleville*
 
-me dit Girault, —
+Le samedi 27 mai, me dit Girault, —
 on ne rencontrait plus, dans Belleville, que de très rares officiers fédérés en uniforme. Les plus jaloux de leurs galons avaient endossé la jaquette ou un vêtement quelconque. Je descendis, la soirée déjà commencée, vers le Père-Lachaise, où j'entrai par la petite porte qui donnait sur les jardinets et les bosquets, du côté de la rue des Gâtines. Je me trouvai en
 
 (1) Voir plus loin, en tête des *Notes et Rectifications*, la lettre que m'adresse Girault, à propos des récits du Cahier II (Jecker et rue Haxo). Girault fut député de Paris en 1896.
@@ -1874,7 +1918,7 @@ on ne rencontrait plus, dans Belleville, que de très rares officiers fédérés
 *dans la bataille*
 
 [p. 130] face des chasseurs qui avaient envahi le cimetière par la rue des Rondeaux. Quelques fédérés purent s'échapper par cette porte, peu après que je l'eus franchie. Quant à moi, je me vis forcé, pour échapper aux soldats qui tiraillaient, de me diriger vers le bas du cimetière. Je fus bientôt acculé, avec une poignée de combattants, à la terrasse qui surplombe le boulevard Ménilmontant, du côté de la rue des Amandiers. La perspective n'était pas sans péril. Heureusement j'étais jeune et agile. Je sautai sur le boulevard, et je m'enfuis par la rue des Amandiers, dont les barricades étaient absolument désertes. Les hommes à brassards tricolores commençaient à se montrer. J'avais, dans ma fuite, gardé mon fusil armé de sa baïonnette. J'eus la joie de piquer fortement les côtes d'un de ces messieurs qui faisait mine de me barrer la route. Il ne demanda pas son reste.
-Je remontai à Belleville, où, rue Haxo, je retrouvai Clavier, Liberton, Mercier et Roussel (des bombes). (1) Je leur racontai mon excursion au Père-Lachaise. Nous essayâmes alors, dans le désarroi général, d'entraîner les fédérés vers les barricades du bas du vingtième et vers celles du onzième, qui, disait-on, tenaient encore du côté du Château-d'Eau. Clavier et Roussel avaient mis leur écharpe bleu et rouge de commissaires de police. Nous conduisîmes les combattants que nous pûmes réunir jusqu'à la rue de Puébla, où était une batterie d'artillerie, puis nous revînmes rue de Bellevue, où une poignée d'hommes tenaient tête héroïquement aux troupes qui étaient déjà aux Buttes-Chaumont. Je rencontrai Rouillon, (2) qui faisait le coup de feu.
+Je remontai à Belleville, où, rue Haxo, je retrouvai Clavier, Liberton, Mercier et Roussel (des bombes). (1) Je leur racontai mon excursion au Père-Lachaise. Nous essayâmes alors, dans le désarroi général, d'entraîner les fédérés vers les barricades du bas du vingtième et vers celles du onzième, qui, disait-on, tenaient encore du côté du Château-d'Eau. Clavier et Roussel avaient mis leur écharpe bleu et rouge de commissaires de police. Nous conduisîmes les combattants que nous pûmes réunir jusqu'à la rue de Puébla, où était une batterie d'artillerie, puis nous revînmes rue de Bellevue, où une poignée d'hommes tenaient tête héroïquement aux troupes qui étaient déjà aux Buttes-Chaumont. Je rencontrai là Rouillon, (2) qui faisait le coup de feu.
 Il était tard. Tout semblait irrémédiablement perdu. Les Prussiens s'étaient, disait-on, rapprochés de l'enceinte. Le cercle formé par l'armée de Versailles se rétrécissait de plus en plus. Les troupes étaient au boulevard de Belle-
 
 (1) Clavier, commissaire de police de Picpus-Bel-Air. Liberton, commandant des francs-tireurs du douzième, Mercier, attaché au commissariat. (Voir Cahier II, récits Jecker et rue Haxo). Roussel, arrêté en mai 1870, pour l'affaire des bombes.
@@ -1914,7 +1958,7 @@ Le 7 juin, je quittai Paris avec un ami. Mon objectif était Trappes, où je con
 *dans la bataille*
 
 [p. 134] près de Buc, quand nous entendîmes des tambours et des clairons. Nous rentrâmes sous bois. Enfin, nous arrivâmes à Trappes, où mon ami me quitta.
-Un mois se passa. J'étais retourné à Paris, d'où, non sans difficultés, j'étais reparti pour Redon où j'avais un parent. C'est là que, le 10 juillet, je fus arrêté. A trois heures du matin, j'entendis frapper à ma porte. A peine avais-je le temps de songer à me dissimuler dans la ruelle de l'alcôve, qu'une main arrachait violemment les draps et me présentait le canon d'un revolver d'ordonnance. C'était Varin, le secrétaire de l'officier de paix que j'avais arrêté sous la Commune. J'avais aussi mon revolver. Mais je pensai qu'en m'en servant, j'allais compromettre bien inutilement ceux qui m'avaient donné asile. Je n'avais plus qu'à me vêtir.
+Un mois se passa. J'étais retourné à Paris, d'où, non sans difficultés, j'étais reparti pour Redon où j'avais un parent. C'est là que, le 10 juillet, je fus arrêté. A trois heures du matin, j'entendis frapper à ma porte. A peine avais-je eu le temps de songer à me dissimuler dans la ruelle de l'alcôve, qu'une main arrachait violemment les draps et me présentait le canon d'un revolver d'ordonnance. C'était Varin, le secrétaire de l'officier de paix que j'avais arrêté sous la Commune. J'avais aussi mon revolver. Mais je pensai qu'en m'en servant, j'allais compromettre bien inutilement ceux qui m'avaient donné asile. Je n'avais plus qu'à me vêtir.
 — Pour vous arrêter, dis-je à Varin, je n'ai eu besoin ni de cinq personnes, ni de revolver. J'étais seul et sans arme.
 On me conduisit à Versailles, et de là à Paris, où je fus conduit au bureau du commissaire de police Gützviller, place du Trône, le même bureau que nous avions occupé pendant la Commune. J'y revis, dans un coin, la caisse dans laquelle j'avais empilé moi-même les objets du culte et les pièces d'orfèvrerie trouvés au couvent de Picpus, et que Clavier, dont la négligence était extrême, avait oublié d'expédier à la Monnaie.
 Le commissaire Gützviller m'envoya, sous escorte d'une vingtaine de chasseurs à pied, à Mazas. Le 9 septembre, j'étais à Versailles, où je comparus devant le capitaine instructeur, un gros homme, rouge, apoplectique.
@@ -1931,7 +1975,7 @@ Michot et quelques autres chanteurs amateurs avaient organisé des concerts — 
 
 Au bagne !
 
-Enfin, le 13 novembre, je comparus devant le troisième conseil de guerre, présidé par le colonel De la Porte. Laviolette était mon défenseur. Laviolette ne cachait pas ses sympathies pour les prisonniers. C'est à lui que le capitaine Charrière, qui représentait le ministère public, dit que sa place était plutôt au banc des accusés qu'à celui de la défense.
+Enfin, le 13 novembre, je comparus devant le troisième conseil de guerre, présidé par le colonel De la Porte. M' Laviolette était mon défenseur. Laviolette ne cachait pas ses sympathies pour les prisonniers. C'est à lui que le capitaine Charrière, qui représentait le ministère public, dit que sa place était plutôt au banc des accusés qu'à celui de la défense.
 Je fus condamné aux travaux forcés à perpétuité, les circonstances atténuantes m'ayant été accordées, grâce à la voix du président. En entendant prononcer cette condamnation, à laquelle j'eusse préféré la mort, mes yeux s'emplirent de larmes. Le bagne! à perpétuité! C'était bien pis que la fusillade à Satory.
 Deux jours après j'étais transféré à la maison de correction de Versailles, où j'attendis mon départ pour la Nouvelle-Calédonie.
 
@@ -2090,6 +2134,8 @@ De Nancy, je devais partir pour Vic, aujourd'hui prussien, à midi. J'allai rete
 
 [p. 156] Nous étions arrivés à peu de distance de la nouvelle frontière. — Est-ce? là demandai-je à mon voisin. — Oui. Avez-vous des bagages? — Seulement une petite valise. — Moi je n'ai rien. Si vous m'en croyez, nous descendrons, un peu plus loin, avant d'arriver à la douane prussienne, où l'on est obligé d'attendre que les malles aient été ouvertes. Nous descendîmes et passâmes, sans que personne y prît garde, la frontière à pied. J'étais libre. Je ne pus m'empêcher de crier, sur ce sol prussien: Vive la France! — C'est bien imprudent! me dit mon compagnon, qui jetait autour de nous des regards apeurés. — Vous ne savez pas, lui dis-je, eh bien, le commissaire avait raison; il aurait dû m'arrêter. Et je contai à mon nouvel ami — il avait dix-huit ou vingt ans et une bonne figure — toute la vérité. — Comme je suis heureux! me dit-il, permettez-moi de vous conduire jusqu'à la maison des personnes si honorables auxquelles vous êtes recommandé. Je fus reçu par ces dernières comme le fils de la maison. On m'engagea toutefois à ne pas séjourner trop longtemps à Vic, et à me diriger sur la Suisse, où je serais en sûreté. Je dus prendre le train à Avricourt, où il me fallut éviter le côté de la gare qui était resté français. J'arrivai à Strasbourg, puis à Bâle, et à Genève, où me voilà... Sais-tu qui j'ai embrassé le premier? Le général... Le petit Ducrocq. (1) Il lui a fallu prendre son élan et faire un saut pour se pendre à mon cou.
 
+Genève
+
 Tous les jours, désormais, je vois Pilotell. Au café du Nord. Au café d'Orient. Au café de la Poste. On passe sa vie au café, condamnés à l'inaction, discutant, disputant, ressassant les mêmes histoires... Est-ce la majorité ou la minorité qui perdit la Commune? Un tel était-il à telle barricade ou n'y était-il pas? Si un tel
 
 (1) Jules Ducrocq, que nous appelions « le Général ». Voir Cahier page 223 et Cahier VII, page
@@ -2136,7 +2182,11 @@ il y avait déjà cinq ans que j'étais à Paris. C'est en 1864 qu'envoyé à Pa
 
 [p. 160] la *Caricature* — la première — qui me vaut, le 8 décembre 1869, deux mois de prison, pour un dessin, montrant la République endormie, avec cette légende: « A quand le Réveil? » Autre condamnation, le 8 avril 1870, à un mois de prison, pour un dessin sur feuille volante: une tête de guillotiné, avec cette légende: « La Peine de Mort est un crime. » J'avais déjà été condamné, en 1868, à quinze jours de prison, pour cris séditieux: « Vive la République! » Avec une condamnation à mort du 9 janvier 1874, par le 3e conseil de guerre, cela fait quatre condamnations. J'avais, en 1866, fait un frontispice pour *Notre-Dame de Paris*, qui me valut une lettre de Victor Hugo. Quand je fis, en 1866, mon *Panthéon des Grands Hommes*, la grande lithographie qui est dans l'escalier du Musée Victor-Hugo de la place des Vosges, Victor Hugo m'écrivit encore. Je possédais une dizaine de lettres de lui, qui m'ont été dérobées dans les perquisitions que l'on fit, après la défaite, dans mon logis de la rue Saint-André-des-Arts, 47. Victor Hugo m'envoya, en même temps qu'à Maroteau, dès leur apparition, ses *Travailleurs de la Mer*. Un jour de dèche, nous vendîmes les six volumes sous l'Odéon. Tu connais ma deuxième *Caricature* de 1871, puisque tu y fis l'article du numéro 3. Vallès avait fait celui du premier numéro, et J.-B. Clément celui du numéro 2. Tout cela est à Carnavalet.
 
-— Et quand je fus parti de Genève?
+—
+
+Londres
+
+Et quand je fus parti de Genève?
 — Je quittai, moi aussi, la Suisse. J'allai à Milan, où je dessinai dans les journaux italiens: *il Trovatore, il Mondo artistico*. Je fondai le *Milan-Caprice*. Je fis des couvertures pour les grands éditeurs de musique Ricordi. Je travaillai chez un lithographe. De Milan, j'allai à Gênes, à Florence. Je revins à Milan. On m'expulsa du territoire italien. Je dus fuir par le Luxembourg, la Hollande. A La Haye, je fus jeté dans le canal par la police du prince d'Orange. Je vais à Bruxelles, puis à Rotterdam, où, en septembre 1874,
 
 [p. 161] je m'embarquai pour l'Angleterre. (1) Je débarquai à la Tour de Londres, à six heures du matin, par un épais brouillard, avec 3 shellings en poche. Je n'ai jamais eu le cœur si serré de ma vie. La peur d'une misère profonde m'envahit. Fort heureusement, mes pressentiments me trompaient. C'était le succès qui m'attendait.
@@ -2192,10 +2242,13 @@ Le train avait disparu depuis longtemps déjà, que nous regardions toujours du 
 
 Mai 1873. Je suis à Altorf depuis trois mois. Je reçois un mot de Puissant:
 
+Paris, 17 mai 1873.
+
 Fais-moi le plaisir de me renseigner sérieusement sur les histoires de conspiration, d'arrestations, de bombes, de complots, de je ne sais quoi encore, que tous les journaux colportent à l'envi et vous flanquent sur le dos.
 Prompte réponse, n'est-ce pas, et écris-moi de temps à autre. N'oublie pas de me donner ton adresse. Si vous devez avoir un Congrès international quelque part, avisez-moi un peu à l'avant: je me ferai envoyer par quelque journal et j'irai vous serrer la main.
 A toi
-77, rue de la Butte-Chaumont.
+
+G. Puissant 77, rue de la Butte-Chaumont.
 
 Ai-je répondu à Puissant? Que lui ai-je répondu? Je n'en sais rien. J'ai dû me renseigner tout d'abord près des amis de Genève. Je retrouve une lettre, datée du 21 mai — quatre jours après la lettre de Puissant —
 
@@ -2206,6 +2259,8 @@ Ai-je répondu à Puissant? Que lui ai-je répondu? Je n'en sais rien. J'ai dû 
 Des arrestations — m'écrit Fesneau — ont été faites ici, se rattachant à une conspiration policière, créée et poussée par de soi-disant proscrits, attachés à l'administration de la rue de Jérusalem. Des imbéciles se sont laissé prendre au piège de drôles que nous avons chassés comme malpropres. Bien entendu aucun de nos amis, aucun proscrit honnête et sérieux n'a pris part à cette canaillerie imbécile. Il s'en est suivi l'expulsion de quelques-uns et la mise en liberté des autres, tant était ridicule l'affaire, tant sur le rapport du personnel que sur l'objet de la conspiration même.
 Cœurderoy et Cyrille ont été aussi expulsés, mais ils n'ont en rien coopéré à l'œuvre des mouchards et des niais, comme bien vous pensez. Le gouvernement de Genève a appuyé leur expulsion sur des plaintes de citoyens genevois à la police.
 De Razoua et de moi la meilleure poignée de main fraternelle.
+
+Fesneau
 
 Je retrouve une autre lettre de Puissant, datée du 29 juin 1873. Je lui ai écrit pour le prier de demander de ma part, à Polo, directeur de l'*Éclipse*, où dessine Gill, un exemplaire de la réimpression de notre *Père Duchêne* de la Commune. Polo peut bien me faire ce cadeau. Les exemplaires, — qu'il vend à bon prix, — ont été tirés pour lui sur les clichés à nous appartenant, restés à notre imprimerie de la rue du Croissant.
 
@@ -2262,6 +2317,9 @@ Muni de la lettre de recommandation ci-jointe, que m'avait remise pour vous Andr
 
 [p. 172] moment. Voyez si vous avez à votre disposition une de ces places et soyez assez obligeant pour m'aviser en cas d'affirmative.
 A vous cordialement:
+
+G. Puissant,
+
 Ex-rédacteur de la *Marseillaise*
 2, rue de l'Arrivée,
 près la gare de l'Ouest.
@@ -2282,7 +2340,7 @@ J'emprunte mon voyage. Ma garde-robe est assez râpée. Je n'ai, pour toutes coi
 
 *Lucerne*. Le lac des Quatre-Cantons. Il neige. Le compartiment de troisième classe du bateau — c'est tout ce que j'ai pu me payer — est empesté de fumée âcre. Les paysans fument et font un tapage d'enfer. Je monte sur le pont. J'aime encore mieux la neige... Je suis tout blanc. Mon chapeau est un bloc de glace. (1) Le timonier me considère avec stupeur. Quel est donc ce passager, en haut de forme, — coiffure d'une rareté extrême dans ces parages, — qui n'a même pas de quoi se payer des secondes!... Brunnen. La chapelle de
 
-(1) Ces souvenirs de la traversée du lac des Quatre-Cantons me rappellent le voyage, autrement angoissant, que fit, de Londres à Anvers, mon vieil ami Aristide Barré, l'artiste ciseleur, ami de Rogeard, avec qui il avait été expulsé de Vienne en 1873. (Voir *Lettres de Rogeard*, Cahier IX, pages 27 et suivantes) Barré était retourné à Londres. On lui avait fait espérer qu'à Bruxelles, il trouverait des travaux rémunérateurs. Mais comme il l'écrit dans les très intéressants souvenirs manuscrits qu'il m'a communiqués, « le jour des vaches maigres était venu ». Bref, il n'avait plus d'argent. Ici, je copie ses souvenirs: « Puisque vos finances sont à sec, me dit un ami, allez donc aux docks, vous y trouverez un navire qui fait le service de Londres à Anvers, il vous transportera pour un prix dérisoire. » En effet, il m'a demandé, pour le voyage, dix shillings (12 fr. 50), pour ma femme et moi. C'était donc une faveur inestimable. Hélas, il l'écrit rempli de bois et d'essences qui exhalaient des odeurs déconcertantes. Albert Leduc nous assistait à notre départ, qu'il appelait un suicide. Sur ce navire, jamais aucun voyageur ne s'était aventuré. Il était long et étroit et peu sûr, et dès l'assaut des lames qui, lorsque nous eûmes dépassé Woolich, devinrent violentes et dures et faisaient danser le vieux bateau comme s'il eût été atteint de délire et de folie. Ce fut un voyage atroce. Ma femme et moi étions seuls dans une
+(1) Ces souvenirs de la traversée du lac des Quatre-Cantons me rappellent le voyage, autrement angoissant, que fit, de Londres à Anvers, mon vieil ami Aristide Barré, l'artiste ciseleur, ami de Rogeard, avec qui il avait été expulsé de Vienne en 1873. (Voir *Lettres de Rogeard*, Cahier IX, pages 27 et suivantes) Barré était retourné à Londres. On lui avait fait espérer qu'à Bruxelles, il trouverait des travaux rémunérateurs. Mais comme il l'écrit dans les très intéressants souvenirs manuscrits qu'il m'a communiqués, « le jour des vaches maigres était venu ». Bref, il n'avait plus d'argent. Ici, je copie ses souvenirs: « Puisque vos finances sont à sec, me dit un ami, allez donc aux docks, vous y trouverez un navire qui fait le service de Londres à Anvers, il vous transportera pour un prix dérisoire. » En effet, il me fut demandé, pour le voyage, dix shillings (12 fr. 50), pour ma femme et moi. C'était donc une faveur inestimable. Hélas, il l'écrit rempli de bois et d'essences qui exhalaient des odeurs déconcertantes. Albert Leduc nous assistait à notre départ, qu'il appelait un suicide. Sur ce navire, jamais aucun voyageur ne s'était aventuré. Il était long et étroit et peu sûr, et dès l'assaut des lames qui, lorsque nous eûmes dépassé Woolich, devinrent violentes et dures et faisaient danser le vieux bateau comme s'il eût été atteint de délire et de folie. Ce fut un voyage atroce. Ma femme et moi étions seuls dans une
 
 [p. 175] Guillaume Tell. Le Grütli. Toute l'histoire du héros légendaire défile à mes yeux. Fluelen. Altorf. L'hôtel de la *Clef d'Or*. Des mains se tendent. D'avance, cet excellent Favre m'a annoncé. Je me sèche. Je quitte mon haut de forme glacé et je coiffe ma toque de fourrure... Ah! le bon repos, après tant d'orages.
 
@@ -2303,8 +2361,8 @@ petite salle étroite, ballottés par un tangage que l'état de la mer rendait d
 [p. 177] pas éloignée. C'est ce que je crois du moins. Le docteur Forel, (1) qui m'a invité au Congrès, me rassure.
 Le lendemain, déjeuner chez le docteur Forel, à Morges. L'éminent professeur me montre la belle collection d'armes de bronze qu'il a recueillies dans les deux stations lacustres voisines, en face de sa propriété.
 
-*Genève*. 1876. Visite à Daniel Colladon, le vieux savant — il n'avait pas loin de soixante-quinze ans — qui fit, avec Sturm, en 1827, les fameuses expériences sur la propagation du son dans l'eau, sur le lac de Genève. Daniel Colladon, qui a dirigé l'installation des compresseurs d'air du Gothard, est l'ingénieur conseil de l'entreprise. La maison est pleine de livres, d'appareils de toute sorte. Il y a là plus d'un demi-siècle d'études sur les points les plus divers des sciences physiques et mathématiques. J'avais formé le projet de me mettre au travail, de passer mon doctorat sciences. Colladon m'y encourageait. Hélas, je n'en fis rien.
-Déjeuné avec Razoua chez Rochefort. Nous allons, je ne sais plus pourquoi, à la Bibliothèque. Pendant que je cherche les renseignements qui me sont utiles, Rochefort feuillette un dictionnaire de la Noblesse. Désignant du doigt le dernier des Rochefort dont le dictionnaire fasse mention: « commence à se gâter dit-il en riant.
+*Genève*. 1876. Visite à Daniel Colladon, le vieux savant — il n'avait pas loin de soixante-quinze ans — qui fit, avec Sturm, en 1827, les fameuses expériences sur la propagation du son dans l'eau, sur le lac de Genève. Daniel Colladon, qui a dirigé l'installation des compresseurs d'air du Gothard, est l'ingénieur conseil de l'entreprise. La maison est pleine de livres, d'appareils de toute sorte. Il y a là plus d'un demi-siècle d'études sur les points les plus divers des sciences physiques et mathématiques. J'avais formé le projet de me mettre au travail, de passer mon doctorat es sciences. Colladon m'y encourageait. Hélas, je n'en fis rien.
+Déjeuné avec Razoua chez Rochefort. Nous allons, je ne sais plus pourquoi, à la Bibliothèque. Pendant que je cherche les renseignements qui me sont utiles, Rochefort feuillette un dictionnaire de la Noblesse. Désignant du doigt le dernier des Rochefort dont le dictionnaire fasse mention: « Ça commence à se gâter dit-il en riant.
 Serré la main de Perrier, (2) à son magasin de la
 
 (1) Docteur F.-A. Forel, savant naturaliste suisse, né à Morges en 1841, mort dans cette ville en 1912. Historiographe du lac Léman.
@@ -2333,7 +2391,8 @@ Paris, 1er décembre 1913.
 
 J'ai relu, comme vous me l'avez demandé, votre *Un peu de vérité sur la mort des otages*. Cela m'a ramené à une douzaine d'années en arrière, quand, à la Roquette, disparue, nous refaisions, pas à pas, Fortin, vous et moi, le chemin suivi par l'archevêque et ses cinq compagnons, des cellules où ils étaient enfermés, au mur de ronde au pied duquel ils tombèrent.
 A ce drame du mercredi 24 mai, je n'ai point assisté.
-Mais j'ai assisté, le vendredi, à la fusillade de Jecker, que nous étions allés chercher, avec Clavier, Liberton, Boufflers et Mercier, à la Roquette. Boufflers, ou de Boufflers, était bijoutier; Mercier, mécanicien; attachés, tous deux, comme moi, au commissariat de Picpus. Vous ne les aviez désignés que sous leurs initiales B. et
+Mais j'ai assisté, le vendredi, à la fusillade de Jecker, que nous étions allés chercher, avec Clavier, Liberton, Boufflers et Mercier, à la Roquette. Boufflers, ou de Boufflers, était bijoutier; Mercier, mécanicien; attachés, tous deux, comme moi, au commissariat de Picpus. Vous ne les aviez désignés que sous leurs initiales B. et M.
+
 J'ai assisté à l'affaire de la rue Haxo. J'ai suivi le cortège des otages, sans le quitter une seule minute, de la prison au mur.
 Pas un des incidents de cette journée tragique ne m'a échappé. Ils sont encore vivants dans ma mémoire comme au premier jour.
 Toutes nos conversations, je les retrouve dans vos récits. Celles que nous eûmes rue de la Chine, où tomba Jecker. Celles que nous eûmes rue Haxo, en face du mur où furent fusillés les cinquante otages.
@@ -2358,7 +2417,7 @@ Il ne m'a pas vu, dit-il, à la mairie du onzième, ni le mercredi ni le jeudi; 
 J'expliquais à Delescluze et aux membres présents les raisons qui m'avaient amené à quitter mon poste, lorsque arriva Ferré venant de la Préfecture; il me blâma vivement d'avoir allumé trop tôt l'Hôtel de Ville et d'avoir ainsi risqué de lui couper la retraite.
 Je répliquai que le Comité de Salut public n'aurait pas dû donner le mauvais exemple en abandonnant le premier la Maison du Peuple, dont je n'avais accepté le commandement qu'à condition que nous y serions tous le jour de la
 
-[p. 184] défaite: c'est alors que Delescluze prononça ces paroles que j'ai déjà citées: « Pindy a raison, c'est là que nous aurions tous mourir. »
+[p. 184] défaite: c'est alors que Delescluze prononça ces paroles que j'ai déjà citées: « Pindy a raison, c'est là que nous aurions dû tous mourir. »
 
 Où donc était Vaillant à ce moment?
 
@@ -2404,9 +2463,11 @@ C'est en toute sincérité que je vous écris ces lignes, et je serai heureux si
 
 JUSTIN BELLANGER
 
-I. 83, ligne 21, au lieu de débiteur, lire *créancier*. — II. 138. Pour Beaufort, voir les cahiers VIII et IX. — II. 171. Les noms désignés seulement par les initiales G. B. et M. (note) sont rétablis dans la lettre ci-dessus d'Alexandre Girault. — II. 179. Le mur de Jecker a disparu. — IV. 82 Dernière ligne. Au lieu de proscription: *prescription*. — IV. 135, ligne 1. Au lieu d'octobre, lire *décembre*. — VII. 101, ligne 4. Au lieu de neuf heures soir, lire *matin*. — VII. 127 (note). Au lieu de Alfort, lire *Altorf*. — VII. 31 (note). Au lieu de Villiaumé, frère, lire *père*. — VIII. 57 (note). Au lieu de Laverdays, *Leverdays*. — VIII. 197. Table alphabétique. Rectifier: Guillaume. 64. 66. 67; Guillaume (James) 69. — IX. 115, ligne 6 du renvoi (1), au lieu de comptoir de
+Cahiers I. 83, ligne 21, au lieu de débiteur, lire *créancier*. — II. 138. Pour Beaufort, voir les cahiers VIII et IX. — II. 171. Les noms désignés seulement par les initiales G. B. et M. (note) sont rétablis dans la lettre ci-dessus d'Alexandre Girault. — II. 179. Le mur de Jecker a disparu. — IV. 82 Dernière ligne. Au lieu de proscription: *prescription*. — IV. 135, ligne 1. Au lieu d'octobre, lire *décembre*. — VII. 101, ligne 4. Au lieu de neuf heures soir, lire *matin*. — VII. 127 (note). Au lieu de Alfort, lire *Altorf*. — VII. 31 (note). Au lieu de Villiaumé, frère, lire *père*. — VIII. 57 (note). Au lieu de Laverdays, *Leverdays*. — VIII. 197. Table alphabétique. Rectifier: Guillaume. 64. 66. 67; Guillaume (James) 69. — IX. 115, ligne 6 du renvoi (1), au lieu de comptoir de
 
 [p. 188] zinc, *comptoir*. — 131. 133 et table alphabétique, au lieu de Boularon: *Bonlaron*. — 134, ligne 7. Au lieu de député, *déporté*.
+
+Réponse
 
 Le journal *la Petite Presse* du 3 mars 1872 publiait la note suivante:
 
@@ -2416,7 +2477,7 @@ Deux individus qui avaient réussi à entrer dans Saint-Paul, ont eu une si sing
 
 Comme ils se débattaient, on les a conduits chez le magistrat, et, là, il a été constaté qu'on avait affaire à deux Français, dont l'un était Maxime Vuillaume, l'ex-rédacteur du *Père Duchesne*.
 
-Je ne relèverais pas cette note imbécile, si l'abbé Vidieu (page 282 de l'édition de son *Histoire de la Commune*) ne l'avait reprise, sans me nommer, mais en me désignant clairement.
+Je ne relèverais pas cette note imbécile, si l'abbé Vidieu (page 282 de l'édition in-8° de son *Histoire de la Commune*) ne l'avait reprise, sans me nommer, mais en me désignant clairement.
 
 Je n'ai qu'un mot à répondre. Je n'ai jamais mis les pieds dans la cathédrale Saint-Paul. Je ne suis jamais allé à Londres. (1)
 
@@ -2459,7 +2520,14 @@ Cahier II. — Un peu de vérité sur la mort des otages......
 
 *neuvième cahier* *de la quinzième série*
 
-INDEX *alphabétique général* des notices biographiques individuelles........................................
+INDEX *alphabétique général* des notices biographiques individuelles........................................ 195
+
+Index alphabétique général des noms propres
+
+cités 19:)
+
+la table 207
+
 TABLE DE CE CAHIER
 
 *Nous avons donné le bon à tirer après corrections pour seize cents exemplaires de ce neuvième cahier et pour trente exemplaires sur whatman le mardi 9 juin 1914.*
@@ -2474,9 +2542,13 @@ Dans les seize cahiers de leur huitième série, année 1906-1907, nos cahiers o
 VIII-1. — CHARLES PÉGUY, — petit index alphabétique de nos éditions antérieures et de nos sept premières séries (1900-1906), — table analytique très sommaire de notre septième série (1905-1906)........... 2 »
 VIII-2. — ROMAIN ROLLAND, — *Vies des hommes illustres*. — la vie de Michel-Ange, — *I.* — l'adolescence 3 »
 VIII-3. — CHARLES PÉGUY, — *de la situation faite à l'histoire et à la sociologie dans les temps modernes* (extrait) 2 »
-VIII-5. — CHARLES PÉGUY, — *de la situation faite au parti intellectuel dans le monde moderne* — devant les accidents de la gloire temporelle.............................. 2 »
+VIII-5. — CHARLES PÉGUY, — *de la situation faite au parti intellectuel dans le monde moderne* — devant les accidents de la gloire temporelle.............................. 2 » l'enlisement épuisé
+
 VIII-7. — CHARLES-MARIE GARNIER, — les sonnets de Shakespeare, — *essai d'une interprétation en vers française.* —............................................ 2 »
 VIII-10. — CHARLES BERNUS, — *Polonais et Prussiens, ou de la résistance du peuple polonais aux exactions de la germanisation prussienne.* — 2 »
+
+VIII-ii. — Jérôme et Jean Tharaud. — Bar-Goohebas, — notre honneur. — Charles Péguy'. — Cahiers de la Quinzaine 2 »
+
 VIII-12. — CHARLES BERNUS, — *Polonais et Prussiens, ou de la résistance du peuple polonais aux exactions de la germanisation prussienne.* — 2 »
 VIII-14. — CHARLES BERNUS, — *Polonais et Prussiens, ou de la résistance du peuple polonais aux exactions de la germanisation prussienne.* — III 2 »
 VIII-15. — CHARLES-MARIE GARNIER, — les sonnets de Shakespeare, — *essai d'une interprétation en vers française.* II —............................................ 2 »

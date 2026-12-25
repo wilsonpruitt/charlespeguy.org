@@ -249,8 +249,7 @@ Dingley se mit à sourire: — Voici bien une idée de femme! Vous excuseriez ce
 riches, moins laids et moins vieux?
 
 La femme de Dingley avait hérité de ses aïeux
-français émigrés au dix-septième siècle en
-un sentiment juste des caractères. Sa très grande
+français émigrés au dix-septième siècle en Louisiane un sentiment juste des caractères. Sa très grande
 admiration pour son mari ne l'avait pas aveuglée
 sur les limites de son génie: il était né pour
 enchanter l'imagination des hommes, non pour
@@ -328,7 +327,7 @@ Dans la salle du War-Office où étaient affichés
 chaque jour, sur plusieurs colonnes, les noms des
 blessés et des morts, Dingley vécut des minutes
 inoubliables. Un chapitre de son roman devait
-porter ce nom si tragiquement banal: salle
+porter ce nom si tragiquement banal: la salle
 d'attente. En vérité le sombre royaume de l'Attente,
 cette salle ordinairement vide et nue! Dingley ne se
 rappelait avoir vu nulle part de pareilles expressions
@@ -456,7 +455,7 @@ embarquements de troupes à Portsmouth. Mais il
 n'avait jamais visité de transport, en cours de
 route. Il en était réduit à imaginer cette partie de
 son roman et cela lui était désagréable: il était
-consciencieux et aimait le document pris sur le
+consciencieux et aimait le document pris sur le vif.
 
 Il décida de partir avec sa femme et son enfant
 pour le Sud de l'Afrique.
@@ -532,7 +531,7 @@ terres, sur toutes les mers, n'avait pas affaibli chez
 les convives les différences de race. Mais une
 grande courtoisie dissimulait les haines sous un vernis de politesse. Quand Dingley entra dans la
 salle, Cox disait à Thibert, qu'il avait connu en
-— Le métier de reporter est gâté par les coquins
+— Egypte Le métier de reporter est gâté par les coquins
 et les imbéciles!
 
 — C'est dommage, répondit Mrs. Dingley en
@@ -576,7 +575,9 @@ pas pour les autres, maïs j'y crois pour moi...
 Ainsi, je suis absolument sûr de mourir en France,
 en Beauce, dans mon lit.
 — Et moi en Angleterre, dans le comté
-—.… Et voyez, disait à l'autre bout de la table
+—.… d'Essex... interrompit Ted Cox.
+
+Et voyez, disait à l'autre bout de la table
 un jeune lieutenant, sir George Harvey, blessé à
 Colenso, et qui revenait prendre du service en
 Afrique, ces Boers sont si simples qu'ils sont incapables de se servir de la hausse de leurs mauser!
@@ -617,7 +618,7 @@ des hypocrites ou des imbéciles.
 [p. 32] — Pourvu que nous n'arrivions pas trop tard!
 quand le bal sera fini! dit Ted Cox.
 
-de plaques Lumière sans emploi.
+— Diable! répartit Thibert. Cinquante douzaines de plaques Lumière sans emploi.
 — Et une occasion perdue, ajouta Cox, de voir
 autre chose que des mitraillades de nègres, des
 jaunes ou des cuivrés: enfin on va voir des Blancs
@@ -809,7 +810,7 @@ elle présidait aux rêves de quelques brutes.
 
 — Bah! répondit Dingley, ce temps est loin!
 
-— Tu te souviens de Chamba, près d'Amiritzir?
+— L'Hindoue commença Tu te souviens de Chamba, près d'Amiritzir?
 Dingley revit aussitôt la plaine ardente sous le
 soleil, au pied des hauts Himalayas.!
 
@@ -1006,8 +1007,7 @@ Thibert était désolé de ne photographier que des
 Anglais. Les Boers ne se laissaient pas approcher.
 Et il regrettait de ne pas avoir encore assisté à une
 de ces déroutes si riches pour les amateurs de ces
-mouvements tragiques, imprévus,
-auxquels se livre une humanité affolée.
+mouvements tragiques, imprévus, inimaginables, auxquels se livre une humanité affolée.
 
 Cox, lui, employait toute l'ingéniosité de son
 esprit à déguiser par des phrases habiles les échecs.
@@ -1144,7 +1144,7 @@ Dingley des lettres où elle le pressait de revenir.
 Mais lui, passionné par sa nouvelle vie, les
 poches bourrées de notes, la mémoire pleine d'attitudes, de mots, de récits, de spectacles de guerre ne
 songeait pas au retour. Il envoyait à la côte des
-.… Barr bien. Il lutte de hardiesse et de ruse
+.… lettres délicieusement gaies Barr bien. Il lutte de hardiesse et de ruse
 avec les Boers. Il dynamite les fermes: c'est une
 mesure nécessaire. Il est paternel pour les enfants
 et les femmes... La guerre simplifie les êtres et les
@@ -1180,7 +1180,9 @@ ses insomnies, des histoires.
 [p. 54] Le soir tombait: Dingley, au milieu d'un cercle
 d'officiers à qui un soldat faisait le récit d'un engagement auquel il venait d'assister, fut abordé par
 
-— Une dépêche pour vous, Dingley, dit le journaliste en lui tendant un bout de papier qu'un exprès
+— Ted Cox:
+
+Une dépêche pour vous, Dingley, dit le journaliste en lui tendant un bout de papier qu'un exprès
 lui avait apporté.
 
 La dépêche dépliée, entre ses doigts, Dingley continuait d'écouter le récit du soldat, attentif à toutes
@@ -1597,7 +1599,7 @@ Non. A Pretoria. Je viens de recevoir l'ordre
 de rejoindre French. J'aime mieux ça que de rester
 ici dans la crotte.
 
-— Sans doute, sans doute, répondit distraitement
+— Sans doute, sans doute, répondit distraitement Dingley.
 
 Le major avait fait réserver pour Dingley un coin
 d'un wagon à bœufs, où étaient entassées des munitions destinées aux postes échelonnés le long de la
@@ -1793,7 +1795,7 @@ noir: elle semblait déserte.
 Dingley escalada le perron. Sa femme avait
 entendu grincer la voiture sur le sable de l'allée.
 Elle demanda penchée sur la rampe de l'escalier
-— Qui est là?
+— obscur Qui est là?
 Il répondit : —
 (est moi!
 Déjà il était près d'elle, sur un large palier où
@@ -1837,7 +1839,7 @@ descendit de sa chambre vêtue d'un peignoir blanc,
 pieds nus. L'escalier était désert, la porte entrebâillée. Sur le perron, elle entendit une voix chantante: la voix de l'Hindoue qui continuait l'histoire
 commencée à bord du bateau, au commencement
 de leur voyage, l'histoire de la belle Harribakti:
-Sa voix était monotone et douce, comme un ruissellement de source. Elle disait
+Sa voix était monotone et douce, comme un missel ruissellement de source. Elle disait
 .… La princesse sortit du palais, toute nue: Ses
 longs cheveux noirs retombaient sur son visage:
 sur sa nuque, COMME les fines branches du saule.

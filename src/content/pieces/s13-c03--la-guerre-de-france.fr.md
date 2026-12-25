@@ -294,7 +294,7 @@ Tous les soirs cette statue est illuminée, couronnée de lauriers, elle tient �
 
 Tout ce qui rappelle l'empire est brisé; on coupe la tête aux aigles de nos monuments, on efface les N et le mot *impérial* sur tous les théâtres. Les boutiquiers enlèvent leurs médailles et leurs titres de fournisseurs. Dimanche, dans les églises, on n'a pas chanté le *Domine salvum*.
 
-(1) Les appartements de l'impératrice Eugénie livraient le secret des extravagances et des contradictions de son intelligence. Dans sa bibliothèque, les œuvres de Proudhon coudoyaient les petits romans badins tirés de la bibliothèque de Marie-Antoinette ou des ouvrages mystiques. Des os de saints, des reliques s'étalaient sur les murailles, au-dessous des plafonds, où voltigeaient des amours, dans le goût de Boucher. (CLARETIE, page 254)
+(1) Les appartements de l'impératrice Eugénie livraient le secret des extravagances et des contradictions de son intelligence. Dans sa bibliothèque, les œuvres de Proudhon qu'elle ne comprenait certes point, coudoyaient les petits romans badins tirés de la bibliothèque de Marie-Antoinette ou des ouvrages mystiques. Des os de saints, des reliques s'étalaient sur les murailles, au-dessous des plafonds, où voltigeaient des amours, dans le goût de Boucher. (CLARETIE, page 254)
 
 [p. 31] On dit que les Prussiens vont arriver dans Paris à marches forcées. Mais la France ne peut accepter une paix honteuse, elle ne traitera pas. Espérons encore. Paris n'est pas pris, et avec l'aide de notre chère République, nous triompherons.
 
@@ -346,7 +346,7 @@ Les socialistes lancèrent alors cet appel au peuple allemand : (1)
 
 *Tu ne fais la guerre qu'à l'empereur, et point à la nation française, a dit et répété ton gouvernement.*
 
-*L'homme qui a déchaîné cette lutte fratricide, qui n'a su mourir et que tu tiens entre tes mains, n'existe plus pour nous.*
+*L'homme qui a déchaîné cette lutte fratricide, qui n'a pas su mourir et que tu tiens entre tes mains, n'existe plus pour nous.*
 
 *La France républicaine t'invite, au nom de la justice, à retirer tes armées. Repasse le Rhin.*
 
@@ -664,6 +664,12 @@ Soudain, voici que, sur la place de l'Hôtel-de-Ville, la grande porte s'entr'ou
 
 A ce moment, le capitaine Delbrouck, (1) seul, les bras étendus, s'avance au-devant des soldats : « Arrêtez, s'écrie-t-il, qu'allez-vous faire ? » Et de la [p. 62] main, par un geste presque aussi beau que celui de Winkelried, il relève les canons des fusils.
 
+(1) Le lieutenant de Vesly, Léon C. et moi nous accompagnions notre capitaine, sa fille était auprès de lui.
+
+61
+
+guerre.
+
 Saisi au collet, le commandant Dauvergne a été traîné sous la voûte ; ses soldats tombent sur les émeutiers à coups de crosse et le délivrent. Trochu donne aux mobiles l'ordre de rentrer dans l'Hôtel de Ville. (1)
 
 Bientôt quelques coups de revolver ayant été tirés par des mobiles, la foule revient exaspérée, se rue contre la porte ; on ouvre de l'intérieur, ce sont les soldats de Tibaldi qui ont grimpé par une fenêtre ; la Maison communale est envahie.
@@ -681,6 +687,8 @@ Le fougueux Flourens est entré et, à la tête de ses tirailleurs de Belleville
 « Jamais ! » répond encore une fois Jules Favre.
 
 Le tumulte est indescriptible. S'il faut en croire [p. 63] Flourens, (1) Jules Ferry, debout, parlait d'union et de concorde, Jules Favre, assis, tenait une plume pour se donner une contenance, Jules Simon cherchait dans sa philosophie des remèdes à cette aventure et n'en trouvait pas. Trochu, recommandant son âme à Dieu, mettait sa décoration dans sa poche. Le vieux Garnier-Pagès se démenait comme un possédé. Tamisier, tout hébété, ne comprenait rien.
+
+(1) Un peu plus tard, ils se frayèrent un passage à la baïonnette jusqu'à la caserne Napoléon.
 
 Cependant les soldats du 106e bataillon ont aperçu un petit vieillard d'apparence frêle, mais à regard éner­gique et à cheveux blancs vénérables : « Voilà Blanqui ! » s'écria l'un d'eux. Aussitôt tous se précipitent lâchement sur ce vieillard désarmé, l'accablent de coups, lui arrachent les cheveux. Flourens averti envoie des tirailleurs qui le dégagent ; il arrive, boit un verre d'eau et se met immédiatement au travail. Blanqui, qu'on a appelé le théoricien de l'émeute, « homme de volonté ardente et de conscience pure », envoie des ordres à la préfecture de police, au ministère des Finances, aux commandants des forts. Puis les chefs de l'insurrection s'entendent avec Dorian. Tous se rallient à l'idée de faire des élections dès le lendemain.
 
@@ -817,7 +825,7 @@ Si Bazaine avait retenu quelques jours de plus l'armée allemande devant Metz, l
 
 Napoléon Ier savait choisir son champ de bataille et trouvait moyen d'imposer sa volonté à l'ennemi. Nos
 
-(1) Ducrot (page 111) s'exprime ainsi au sujet du plan de d'Aurelle : « Tout d'abord, Orléans nous était-il nécessaire ? Cette ville était située tout entière sur la rive droite de la Loire, sans aucune fortification. En cas de retraite, notre armée, obligée sous le feu de repasser ce large fleuve, courait le risque d'être prise ou détruite. Enfin l'occupation d'Orléans entraînait presque forcément nos armées à marcher directement sur Paris par le plateau de la Beauce... N'y avait-il pas témérité à pousser nos bataillons improvisés dans ces immenses champs nus, découverts, où les solides et nombreuses armées allemandes pouvaient déployer leurs formidables moyens d'action ? »
+(1) Ducrot (page 111) s'exprime ainsi au sujet du plan de d'Aurelle : « Tout d'abord, Orléans nous était-il nécessaire ? Cette ville était située tout entière sur la rive droite de la Loire, sans aucune fortification. En cas de retraite, notre armée, obligée sous le feu de l'ennemi de repasser ce large fleuve, courait le risque d'être prise ou détruite. Enfin l'occupation d'Orléans entraînait presque forcément nos armées à marcher directement sur Paris par le plateau de la Beauce... N'y avait-il pas témérité à pousser nos bataillons improvisés dans ces immenses champs nus, découverts, où les solides et nombreuses armées allemandes pouvaient déployer leurs formidables moyens d'action ? »
 
 (2) Je ne fais guère que résumer les récits des généraux d'Aurelle et Chanzy.
 
@@ -886,6 +894,10 @@ Gambetta lui fit observer qu'on pouvait bien préparer des opérations ayant Par
 Le simple et vulgaire bon sens est parfois plus voisin de la vérité pratique que les combinaisons savantes. On s'est beaucoup moqué des Parisiens qui demandaient à grands cris la sortie en masse. Les Parisiens avaient
 
 (1) Le 15 novembre, la ration de viande fut réduite à cent grammes.
+
+81
+
+guerre. — ;i.
 
 [p. 82] raison. Une armée assiégée beaucoup trop nombreuse se trouvait en présence d'un mince cordon d'investissement. Les Allemands se gardaient bien de risquer l'assaut de nos forts, et ils ne pouvaient résister à une sortie qu'en concentrant leurs troupes sur un point déterminé. Nous devions empêcher cette concentration, et profiter de notre supériorité numérique pour immobiliser l'ennemi sur tous les points du cercle à la fois.
 
@@ -1823,7 +1835,7 @@ Rentrés à notre premier cantonnement à trois heures du matin, nous nous somme
 
 Le 20, repos. — Le 21 nous partions pour Neuilly, où nous sommes aujourd'hui.
 
-(1) Le musicien Vincent d'Indy, âgé de 19 ans, assista comme nous à ce spectacle horrible, le défilé des blessés qu'on ramenait, les uns entassés dans des voitures d'ambulance, d'autres dans des cacolets, ou des civières : « C'était vraiment navrant de voir ces hommes tout couverts de sang; les uns inertes et comme morts, les autres poussant des cris déchirants, à chaque mouvement du cacolet, laissaient couler un ruisseau de sang, comme d'une fontaine intermittente... De temps à autre une civière couverte passait, portée par deux hommes; c'était le corps d'un officier supérieur... Et tout cela parce qu'un homme a voulu « consolider sa dynastie » et qu'un autre veut voler deux provinces! » (Histoire du 105e bataillon de la garde nationale. Téqui, éditeur)
+(1) Le musicien Vincent d'Indy, âgé de 19 ans, assista comme nous à ce spectacle horrible, le défilé des blessés qu'on ramenait, les uns entassés dans des voitures d'ambulance, d'autres dans des cacolets, ou des civières : « C'était vraiment navrant de voir ces hommes tout couverts de sang; les uns inertes et comme morts, les autres poussant des cris déchirants, à la moindre secousse des voitures... Des blessures horribles, des bras ne tenant plus à l'épaule que par un tendon; des plaies béantes qui, à chaque mouvement du cacolet, laissaient couler un ruisseau de sang, comme d'une fontaine intermittente... De temps à autre une civière couverte passait, portée par deux hommes; c'était le corps d'un officier supérieur... Et tout cela parce qu'un homme a voulu « consolider sa dynastie » et qu'un autre veut voler deux provinces! » (Histoire du 105e bataillon de la garde nationale. Téqui, éditeur)
 
 [p. 146] Je suis très fatigué, et tout cela pour rien, pour une action manquée qui pouvait si bien réussir, car les gardes nationaux ont très bien marché. La compagnie de M. Delbrouck a eu cinq blessés par des balles. Chez nous, personne de blessé, mais tous exténués.
 

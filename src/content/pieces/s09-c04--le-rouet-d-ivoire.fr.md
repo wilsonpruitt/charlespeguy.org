@@ -27,9 +27,9 @@ sommaire, 1900-1904, de nos cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une imag'e en bref, un raccourci,
 
-une idée abrégée, mais complète, de nos éditions antérieures et de nos cinq premières tout y est classé
+une idée abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries tout y est classé
 dans l'ordre; il suffit de le lire pour trouver, à leur
-As références demandées.
+place, les références demandées.
 Ce catalogue, grand jésus, forme un cahier
 très épais de XII+408 pages très denses, marqué cinq
 francs; ce cahier comptait comme premier cahier de la
@@ -74,7 +74,7 @@ vente que dans les collections complètes de la cinquième
 
 24 juillet 1906 deux francs Note du gérant. — De ce petit index il résulte que le
 Jean des Brebis ou le livre de la misère est sensiblement épuisé dans les éditions des Cahiers; les quelques
-exemplaires quien restent sont incorporés aux quelques
+exemplaires qui en restent sont incorporés aux quelques
 collections complètes qui nous restent de la cinquième
 série et ne sont plus mis en vente que dans ces collections complètes. De l'annonce qui suit il résulte que le Jean des Brebis
 vient de paraître pour sa deuxième édition chez Plon-
@@ -262,6 +262,8 @@ de l'ombre infinie, serrez-vous contre moi pour écouter
 
 les récits du vieux temps, sous la cheminée lorraine
 
+première désillusion
+
 Quand l'automne ramène son cortège de bises hurlantes, quand les chânettes des toits fouettent le pavé
 de leurs trombes, quand des souffles froids rôdent
 dans la maison, comme si les bêtes de la nuit collaient!
@@ -397,8 +399,7 @@ plein de leur glissement agile: les unes se laissent tomber, s'arrêtent, et dan
 pas; d'autres, immobiles au centre de leurs toiles,
 DE: les pattes étendues, semblent projeter autour d'elles le
 merveilleux rayonnement de leurs fils, dont le réseau
-ténu s'irise, s'argente, et tremble doucement, quand un
-passe.
+ténu s'irise, s'argente, et tremble doucement, quand un moucheron passe.
 Et ce travail, effrayant dans tout ce silence, devient
 plus effrayant encore, quand je vois de près une des
 ouvrières, avec ses doigts crochus, ses yeux noirs, les
@@ -453,7 +454,8 @@ Il continue, entrecoupant sa rêvasserie de longues pauses. Émouvante contradic
 du dans les ceps de verdunois qu'il pro vigne. Le voilà qui
 prépare les broches enveloppées de linges, la mèche à
 soufrer les tonneaux, les feuilles sèches du güya, le
-roseau des étangs, qui sert à calfater les joints des
+roseau des étangs, qui sert à calfater les joints des douves...
+
 Il travaille, ragaillardi par la pensée d'une bonne
 récolte.
 Puis on sort dans le petit jardin.
@@ -512,7 +514,9 @@ un vieux, tombé en enfance, qu'avait vu les cosaques.
 Je l'avais surpris un jour dans la bougerie, en train
 d'affiler sa serpe, pour couper la gorge aux Prussiens.
 « L'ancien mourut de saisissement, à la vue des
-« Peu à peu les gens revinrent et s'enhardirent. Rien
+« premiers uhlans.
+
+Peu à peu les gens revinrent et s'enhardirent. Rien
 m'était changé. Seulement des bandes de Saxons et de
 Poméraniens étaient campés dans les granges.
 « Ils faisaient la soupe dans la marmite du cochon,
@@ -710,7 +714,7 @@ ciel, où passent des vols d'oiseaux, où s'agitent doucement les feuilles de tr
 
 d'un jour verdâtre, sortent des odeurs de fraise, des
 
-souflles vivifiants qui courent sur mes tempes et les
+souflles vivifiants qui courent sur mes tempes et les rafraîchissent.
 
 Autour de moi, comme une mer, le chuchotement
 
@@ -745,7 +749,9 @@ les sorbes rouges, les bonnes sorbes qu'il s'était réservées, et qu'un autre 
 Notre récolte terminée, le sac plein est enfoui sous la
 blouse de grand-père. À
 
-[p. 37] Quelqu'un vient.
+[p. 37] Alerte...
+
+Quelqu'un vient.
 Justement, le garde débouche d'une tranchée, le nez;
 au vent, comme un bon chien de chasse. Il est grand,
 rougeaud, avec des mèches de cheveux blancs ébouriffés autour de son képi. La plaque de cuivre, insigne
@@ -867,7 +873,9 @@ envahit, il me raconte une histoire effrayante, qui s'est
 
 passée dans une. bougerie où l'on cuisait le marc de
 
-. « Le Tisse, que tu n'as pas connu, aimait bien la
+. « raisin.
+
+Le Tisse, que tu n'as pas connu, aimait bien la
 
 goutte. Il en buvait une chopine, le matin, en râclant
 
@@ -876,10 +884,12 @@ le rouet d'ivoire
 ses bêtes. Ses mains tremblaient, ses yeux pleuraient,
 et si la Babette, sa femme, lui faisait des reproches,
 il emplissait son verre et le vidait d'un trait, avec un air
-« On lui aurait mis une mèche de chanvre dans la
+« de défi.
+
+a On lui aurait mis une mèche de chanvre dans la
 bouche, que ça aurait flambé comme un brûlot.
 « Il répétait : « —
-Femme, pour boire goutte, je reviendrais de
+Femme, pour boire lia goutte, je reviendrais de
 cent pieds sous la terre. »
 « Un jour, la Babette le trouva mort au fond de la
 grange, une bouteille d'eau-de-vie à demi entamée à
@@ -1065,13 +1075,13 @@ nous annonce ironiquement que nous ne verrons pas ces
 splendeurs, et que la messe sera célébrée pour nous
 dans la chapelle blanche, au creux des draps. Une
 somnolence appesantit nos paupières, mais nous luttons, tandis que des carillons éparpillent dans l'air leurs
-ï.; On teille le chanvre, on raconte les fiaues de la veillée. Un vieux dit une histoire qui commence ainsi:
+robes bondissantes. On teille le chanvre, on raconte les fiaues de la veillée. Un vieux dit une histoire qui commence ainsi:
 « Y avait une fois un roi et une reine, qui filaient des
 étoupes.…. » Les enfants promènent dans la chambre des
 croix faites d'un entrelacement de chanvres-nus, frêle
 construction qu'un choc vient détruire.
 Grand-père fabrique un balai de bouleau. Mais grand-mère a ouvert l'armoire aux arabesques de cuivre. Elle
-H. Il manque quelque chose à la fête, ce soir-là. Elle
+se rappelle d'autres noëls bruyants, vivants, tumultueux. Il manque quelque chose à la fête, ce soir-là. Elle
 fouille les piles de linge amoncelé, les tiroirs. Un souffle
 
 [p. 44] s'exhale du vieux meuble, un souffle mêlé. à l'arôme
@@ -1194,6 +1204,9 @@ le croyais, comme on croit à cinq ans, de toutes les
 forces de mon être. Maintenant encore, quand je revois
 ces ruisseaux lavant les pierres blanches, il me semble
 que cette eau est une eau merveilleuse.;
+
+quelques visiteurs
+
 Grand-père reçoit ses amis du voisinage.
 Il les accueille cérémonieusement, avec une politesse
 -qui ne varie pas ses formes, qui fait partie des vieux
@@ -1367,7 +1380,8 @@ d'une chose nécessaire, attendue, et qui le laisse tout
 gel ne lui arrachent plus un cri de révolte. Il a accepté
 tout passivement; il a changé; c'est presque avec un
 accent d'égoïsme qu'il répète::
-— Les jeunes se
+— Les jeunes se débrouilleront.
+
 Et toujours ce refrain désolé, qui revient comme une à
 obsession: ne
 1 — Je ne recommencerais pas l'existence pour une pipe
@@ -1492,8 +1506,8 @@ court au ras du sol, et la souffrance vient à mesure qu'il
 se détache de la terre.
 Tout le secret du bonheur conservé dans l'enfance
 réside dans cette entente harmonieuse avec les choses.
-Quand je songe à ces premières années, un flot de Fr:
-à aussi sur le sort des enfants qui marchent dans les rues
+Quand je songe à ces premières années, un flot de joie me monte au cœur, et je me prends
+à m'apitoyer aussi sur le sort des enfants qui marchent dans les rues
 des villes, escortés d'une domestique, avec des airs
 raisonnables de petits hommes.
 Il était doux d'avoir autour de soi, avec la liberté, la
@@ -1610,7 +1624,7 @@ son profil se détachait sur le carreau verdi par l'humidité montant des terres
 Elle ne parlait pas, toute à sa besogne, prolongeant
 mon anxiété.
 Enfin elle dit d'une voix blanche, sans que sa lèvre:
-— Vous avez embrassé Simone!
+— remuât Vous avez embrassé Simone!
 Je protestai : —
 
 possible, ma chère sœur? c'est elle qui a commencé. —
@@ -2213,7 +2227,9 @@ D'où viennent-ils, où vont-ils, ceux qui passent derrière la porte?..
 Depuis ce moment, jamais je n'ai pu la regarder sans
 un mouvement de pitié et d'effroi, tremblant qu'elle ne
 s'ouvrît sur une de ces apparitions, surgies du fond de
-…. O vous qui avez le souper, la nappe blanche, les rires. À
+…. l'invisible.
+
+O vous qui avez le souper, la nappe blanche, les rires. À
 d'enfants, pensez-vous aux vieux, aux pauvres, aux
 
 [p. 78] infirmes qui se traînent dans la boue d'automne, rôdent
@@ -2238,7 +2254,7 @@ un air très doux: c'est un de ces vieux qui sont campés
 dans la vie, solidement, comme une borne à l'extrémité
 d'un champ. Il me raconte une histoire de son jeune!
 ! temps: A la pâture, il a tué un loup, qui attaquait ses
-— Alors le loup se jeta sur moi, la gueule. ouverte,
+— poulains Alors le loup se jeta sur moi, la gueule. ouverte,
 mais j'enfonçai mon poing dans son ventre. J'ai attrapé
 sa queue, crac, je l'ai retourné, comme une vieille
 moule, !
@@ -2282,6 +2298,9 @@ je sais combien il est difficile d'enfoncer une seule
 pointe.
 
 Mais une voix bourrue secoue le silence.
+
+La menuisière rentre.
+
 Petite, toute ronde, elle a le visage plissé de rides, si
 
 fines qu'on serait tenté de les regarder à la loupe. Bougonne, colère, elle récrimine à propos de tout, et forme
@@ -2406,7 +2425,8 @@ L'apothicaire toussa, réfléchit. On l'entendit qui maniait dans l'ombre des fi
 Cadet, et dit: « C'est cinq francs. »
 Cadet posa sur le comptoir la roue de derrière.
 
-[p. 84] Il glissa dans sa poche la bouteille, soigneusement
+[p. 84] Il glissa dans sa poche la bouteille, soigneusement empaquetée.
+
 Comme il revenait par la rue Saint-Jean, il aperçut, à
 l'étal d'un fruitier, une courge qui trônait, énorme, jaune
 et ronde comme une pleine lune. Stupéfait, il s'arrêta:
@@ -2436,7 +2456,7 @@ Et Cadet, navré, criait: Chouri, chouri, comme on:
 crie à Crépey, quand on secoue une corbeille d'avoine:
 nu pour appeler les poulains.
 
-[p. 85] Dans sa déconvenue, un espoir lui restait: beau
+[p. 85] Dans sa déconvenue, un espoir lui restait: le beau
 temps. Il prit la précieuse fiole, et la déboucha. Une
 grosse mouche bleue en sortit, qui prit son vol dans
 un bourdonnement.:
@@ -2817,7 +2837,8 @@ le rouet d'ivoire DR.
 LA [p. 96] La voix de, Catherine coupait ce recueillement.
 — Des rengaines. Tout ça ne donne pas du pain à
 manger.
-Pauvre Bonne dame. Elle nous congédiait, un peu
+Pauvre Bonne dame. Elle nous congédiait, un peu lassée.
+
 Dehors la nuit venait, marchant à pas de velours.
 Nous nous enfoncions dans le parc, dont les avenues à
 s'allongeaient! Sur nos têtes s'ouvraient les arceaux
@@ -2895,7 +2916,7 @@ dans Fair de mourantes vibrations. Bonne dame eut un
 geste d'une résignation infinie, et jetant sur ses épaules
 
 un fichu de laine, elle prit le bras d'Annette, et dit en
-— Allons, ma fille. Il faut dire adieu à notre pauvre
+— soupirant Allons, ma fille. Il faut dire adieu à notre pauvre
 jardin.
 Parmi des amoncellements de nuées grises, le soleil
 
@@ -2923,9 +2944,7 @@ rives vaseuses, les déesses de marbre gisaient, comme
 
 des cadavres mutilés.
 
-Devant la charmille #dévastée, devant les grands
-
-dans l'air froid, pareils à des géants vaincus, son cœur
+Devant la charmille #dévastée, devant les grands arbres abattus, étendant leurs branches fracassées dans l'air froid, pareils à des géants vaincus, son cœur
 saigna, et sa douleur creva dans un sanglot:
 
 — Ma pauvre allée!
@@ -3194,7 +3213,8 @@ au moindre choc, prenant au milieu des objets inanimés une apparence de vie.
 — Babette, donne-moi l'oiseau.:
 
 [p. 107] Elle disait non, jusqu'au moment où lassée, elle consentit.
-Mon émotion était telle que je laissai tomber le
+Mon émotion était telle que je laissai tomber le bibelot.
+
 Alors Babette pleura, ramassant les morceaux de
 verre dans son tablier.
 Le Tourment lui avait rapporté ce cadeau, dans son
@@ -3277,7 +3297,7 @@ poignée rembourrée de chiffons, boitant d'une façon trop
 demandait l'aumône à sa façon, brutalement, tambourinant les cloisons des corridors du gourdin noueux qu'il
 109 le rouet d'ivoire. — 7
 [p. 110] serrait dans sa main. Quand on tardait à lui ouvrir, il
-criait d'une voix rauque: ta
+criait d'une voix rauque: Hé là, y a-t'y du monde dans la bagnole?
 Il n'était jamais content, quoi qu'on lui donnât. Il réclamait un sou, des pommes de terre, un morceau
 de lard. Le fermier grand Charles qui l'avait secoué,
 l'avait entendu marmoter des menaces; il parlait de
@@ -3323,7 +3343,8 @@ la main du vagabond, humblement, avec une hésita_ tion:
 — Voilà pour du tabac, fit-elle.
 . L'homme prit les sous et partit, haussant les épaules.
 On entendit la béquille marteler le sol de terre battue
-du corridor, puis la porte se referma, et des chiens
+du corridor, puis la porte se referma, et des chiens aboyèrent.
+
 Et comme je restais là, bouche bée, la Babette se
 moucha, renifla bruyamment, et me dit tout bas en
 manière d'explication : —
@@ -3554,7 +3575,7 @@ sonnaillaient des gros sous.
 — Voilà, dit-elle, d'un ton résolu. Je viens acheter
 votre petit garçon.
 Colin Michelot leva sa faulx en l'air et déclara …
-— Les curés, n'en faut plus.
+— solennellement Les curés, n'en faut plus.
 Puis il prit la rafilote et la promena sur la lame
 d'acier qui doucement susurrait, comme une couleuvre
 fuyant dans les pierrailles.
@@ -3564,7 +3585,9 @@ tandis que sa soutane retroussée et claquant au vent
 laissait voir sa cheville forte, son jarret musclé d'homme
 bien nourri.
 
-[p. 119] Sa voix sonnait dans le silence des campagnes: un
+[p. 119] Couac! cria Colin Michelot.
+
+Sa voix sonnait dans le silence des campagnes: un
 
 vrai crâ, criant de misère, sur la haute branche d'un
 peuplier.
@@ -3893,6 +3916,8 @@ davantage que de me rappeler le son de votre voix aux
 
 rudes inflexions lorraines.
 
+petit brinquin
+
 Il faut avoir entendu les mères de chez nous adresser
 
 ‘ce vocable à leurs enfants, pour savoir ce qu'il contient
@@ -3931,6 +3956,8 @@ sourires pour consoler nos pleurs! Soyons comme des
 
 enfants aux mains de la Vie.;
 
+Emile Moselly
+
 . [p. 131] Je sais que je ferai un gros plaisir à notre collaborateur Emile Moselly en annonçant ici même, en fin
 d'un cahier qui est sien, une revue où il a mis beaucoup
 de son cœur et où il met beaucoup de son travail, une
@@ -3964,13 +3991,14 @@ René Joffroy, M. Knecht, fitte, M. Pottecher, H. Poulet,
 Emile Krantz, H. de La Re- B. Puton, Jean de Raon, Adr.
 nommière, C. Lalance, L. Lé- Recouvreur, Charles Sadoul,
 vêque, E. de l'Escale-Dar- H. Schefller, Simpol, E. Stof-
-Remy Marin, Alcide Marot, Thiaucourt, L. Thirion, Léon:
+Remy Marin, Alcide Marot, Thiaucourt, L. Thirion, Léon: Tonnelier, Jacques Turbin, Gaston Varenne, D' J. Voinot, Lucien Wiener, R. Xardel, etc.
 
-V. de Bouillé, E. Chepfer, Charles Peccatte, Victor
+Collaborateurs artistiques
+
+Léon Barotte, Henri Berge, V. de Bouillé, E. Chepfer, Charles Peccatte, Victor
 O. Fischer, E. Friant, Ca- E. des Robert, Ch. Spindler,
 Jacques Gruber, L. Hestaux, ner, etc.
-paraît en fascicules trimestriels de 40 à 48 pages grand
-raisin, avec 5 planches hors texte (eaux-fortes, héliogravures, planches en couleurs, phototypies, etc.). Cette revue
+paraît en fascicules trimestriels de 40 à 48 pages grand in-4° raisin, avec 5 planches hors texte (eaux-fortes, héliogravures, planches en couleurs, phototypies, etc.). Cette revue
 de grand luxe malgré le prix minime de son abonnement,;
 imprimée sur papier fabriqué spécialement, forme un beau
 
@@ -3984,7 +4012,9 @@ abonnements, sans frais, à M. Charles Sadoul à Nancy.
 // [p. 135] a été tiré de ce cahier douze exemplaires sur
 whatman ainsi distribués:,
 premier exemplaire de souche, exemplaire du gérant;
-deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de l'imprimeur;
+deuxième exemplaire de souche, exemplaire de l'administrateur;
+
+l'adtroisième exemplaire de souche, exemplaire de l'imprimeur;
 neuf exemplaires d'abonnement, numérotés de à
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
@@ -4091,3 +4121,5 @@ d'une série, le prix de cette série est porté au moins
 au total des prix marqués: ainsi à dater du premier
 janvier 1908 la huitième série complète, s'il en reste
 encore à cette date, se vendra trente-six francs.
+
+Adresser à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement, toute la correspondance sans aucune exception. N'oublier pas d'indiquer dans la correspondance le numéro de l'abonnement, comme il est inscrit sur l'étiquette, avant le nom. Nous ne répondons pas des manuscrits qui nous sont envoyés; nous n'accordons aucun tour de faveur pour la lecture des manuscrits; nous ne lisons les manuscrits qu'à mesure que nous en avons besoin; les œuvres que nous pubUons appartiennent aux cahiers, du seul fait de cette pubUcation, en toute propriété littéraire, sans aucune réserve, et sans autre signification ni contrat; les manuscrits non insérés ne sont pas rendus.

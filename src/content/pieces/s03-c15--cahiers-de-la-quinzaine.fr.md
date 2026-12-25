@@ -17,7 +17,8 @@ FETES vendons un franc
 eh ne LEE ONE =".
 
 Du même auteur, Calmann-Lévy éditeur, volumes à
-trois francs cinquante, en vente à la librairie des
+trois francs cinquante, en vente à la librairie des cahiers:
+Balthasar.
 Le Crime de Sylvestre Bonnard.
 L'Étui de nacre.
 Le Jardin d'Épicure.
@@ -464,7 +465,7 @@ ensuite, étaient installés dans de grandes salles
 blanchies à la chaux, et qui ne gardaient plus de
 leur antique splendeur que des cheminées monumentales de pierre grise et de marbre noir surmontées de pompeuses Vertus en ronde bosse. Une
 Justice, sculptée vers 1600 par quelque artiste flamand italianisé, la gorge libre et la cuisse hors de
-sa tunique fendue, tenait d'un bras grasses balances
+sa tunique fendue, tenait d'un bras gras ses balances
 affolées dont les plateaux se choquaient comme des
 cymbales. Cette déesse tournait la pointe de son
 glaive contre une petite malade couchée dans un
@@ -542,7 +543,9 @@ qu'il n'y a que des malheureux. »
 [p. 37] Il nous fit entrer dans son cabinet et donna à un
 surveillant l'ordre de lui amener la détenue
 
-— Je vais, nous dit-il, vous donner un spectacle
+— 503.
+
+Je vais, nous dit-il, vous donner un spectacle
 que je n'ai point préparé, je vous prie de le croire,
 et qui vous inspirera sans doute des réflexions
 neuves sur les délits et les peines. Ce que vous allez
@@ -621,8 +624,7 @@ du scribe est lente et l'esprit des hommes est agile
 et leur destinée mouvante.
 
 Et ces deux bons vieillards poursuivirent leur
-entretien
-PREMIER JUGE. — La loi est stable.
+entretien sentencieux PREMIER JUGE. — La loi est stable.
 
 [p. 43] SECOND JUGE. — En aucun moment la loi n'est
 fixée.
@@ -734,8 +736,7 @@ quand nous serons libres d'agir à nos guises, nous
 vivrons sous des lois comme des hommes, et nous
 nous donnerons le plaisir d'emprisonner, de pendre
 et de rouer nos semblables. Nous serons des êtres
-moraux. Cela se connaîtra aux prisons, aux
-et aux estrapades qui se dresseront dans nos villes.
+moraux. Cela se connaîtra aux prisons, aux gibets et aux estrapades qui se dresseront dans nos villes.
 Il y aura des chevaux législateurs. Qu'en penses-tu,
 
 Roussin, qui était la monture du second juge,
@@ -802,7 +803,11 @@ II Quand le maître me tend sous la table sa nourriture, qu'il va mettre dans sa
 tenter et me punir si je succombe à la tentation.
 Car je ne puis croire qu'il se prive pour moi.
 
+III
+
 L'odeur des chiens est délicieuse.
+
+IV
 
 Mon maître me tient chaud quand je suis couché
 derrière lui dans son fauteuil. Et cela vient de ce
@@ -816,13 +821,20 @@ j'exprime par les sons de ma voix. Dans ma bouche
 tout a un sens. Dans celle du maître il y a beaucoup de vains bruits. Il est difficile et nécessaire de
 deviner la pensée du maître.
 
+VI
+
 Manger est bon. Avoir mangé est meilleur. Car
 l'ennemi qui vous épie pour prendre votre nourriture est prompt et subtil.
+
+VII
+
 Tout passe et se succède. Moi seul je demeure.
 VIII
 Je suis toujours au milieu de tout, et les hommes,
 les animaux et les choses sont rangés, hostiles ou
 favorables, autour de moi.
+
+IX
 
 On voit dans le sommeil des hommes, des chiens,
 des maisons, des arbres, des formes aimables et des?
@@ -830,16 +842,24 @@ des maisons, des arbres, des formes aimables et des?
 [p. 55] formes terribles. Et quand on s'éveille, ces formes
 ont disparu.
 
+X
+
 Méditation. J'aime mon maître Bergeret parce
 qu'il est puissant et terrible.
+
+XI
 
 Une action pour laquelle on a été frappé est une
 mauvaise action. Une action pour laquelle on a
 reçu des caresses ou de la nourriture est une bonne
 action.
 
+XII
+
 A la tombée de la nuit des puissances malfaisantes rôdent autour de la maison. J'aboie pour que
 le maître averti les chasse.
+
+XIII
 
 Prière. O mon maître Bergeret, dieu du carnage,
 je t'adore. Terrible sois loué! Sois loué favorable!
@@ -852,16 +872,25 @@ Garde-moi dans ta maison à l'exclusion de tout
 autre chien. Et toi Angélique la cuisinière, divinité
 
 [p. 56] très bonne et très grande, je te crains et je te vénère afin que tu me donnes beaucoup à manger.
+
+XIV
+
 Un chien qui n'a pas de piété envers les hommes
 et qui méprise les fétiches assemblés dans la maison
 du maître mène une vie errante et misérable.!
 
+XV
+
 Un jour, un broc percé, rempli d'eau, qui traversait le salon, mouilla le parquet ciré. Je pense que
 ce broc malpropre fut fessé.
+
+XVI
 
 Les hommes exercent cette puissance divine
 d'ouvrir toutes les portes. Je n'en puis ouvrir seul
 qu'un petit nombre. Les portes sont de grands fétiches qui n'obéissent pas volontiers aux chiens.
+
+XVII
 
 La vie d'un chien est pleine de dangers. Et pour
 éviter la souffrance, il faut veiller à toute heure,
@@ -871,11 +900,15 @@ On ne sait jamais si l'on a bien agi envers les
 
 [p. 57] hommes. Il faut les adorer sans chercher à les comprendre. Leur sagesse est mystérieuse.
 
+XIX
+
 Invocation. O Peur, Peur auguste et maternelle,
 Peur sainte et salutaire, pénètre en moi, emplis-moi
 dans le danger, afin que j'évite ce qui pourrait me
 nuire, et de crainte que, me jetant sur un ennemi,
 j'aie à souffrir de mon imprudence.
+
+XX
 
 Il y a des voitures que des chevaux traînent par
 les rues. Elles sont terribles. Il y a des voitures qui
@@ -1074,7 +1107,7 @@ l'Académie Française, Louis Havet, membre de
 l'Institut, Lefort, président de la section de Rouen,
 et Jean Lépine, secrétaire adjoint de la section de
 
-« Acclame les principes de justice et de droit
+« Lyon Acclame les principes de justice et de droit
 proclamés par la Révolution
 « Réprouve les entreprises contre-révolutionnaires des partis coalisés sous l'inspiration et
 la direction de l'esprit jésuitique

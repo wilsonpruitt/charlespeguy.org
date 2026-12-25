@@ -369,8 +369,7 @@ M. Duclaux. —
 Considérons seulement comme une probabilité
 qu'il n'avait pas imaginé cette malheureuse affaire. Je
 ne lui en fais pas un reproche, mais je lui ferais
-volontiers un reproche, ayant oublié d'imaginer cette
-somptueusement prophétisé, d'avoir annoncé les temps
+volontiers un reproche, ayant oublié d'imaginer cette imminente affaire, d'avoir assurément généralisé, somptueusement prophétisé, d'avoir annoncé les temps
 éternels, d'avoir escompté l'espace infini. C'est un peu
 de l'astrologie qui avait oublié un puits très terrestre.
 Il y a beaucoup de puits. Et je lui reproche, ayant fait
@@ -505,7 +504,7 @@ ont imposées. Les dépendances naturelles qui résultent
 de la constitution de la planète et des fonctions de nos
 organes sont assez étroites et pressantes pour que nous
 prenions garde de ne pas subir encore des dépendances
-arbitraires. Avertis par la science, nous nous soumettons à la nature des choses et cette soumission auguste
+arbitraires. Avertis par la science, nous nous soumettons Ions à la nature des choses et cette soumission auguste
 est notre seule soumission.
 L'ignorance n'est si détestable que parce qu'elle nourrit les préjugés qui nous empêchent d'accomplir nos
 vraies fonctions, en nous en imposant de fausses qui
@@ -650,7 +649,8 @@ presque avec les manies scolastiques. Ils réconcilient
 avec tous les échafaudages de Kant. Ils font aimer plus
 que jamais les bonnes habitudes scolaires des honnêtes professeurs de philosophie. Et même ils feraient
 aimer les gens qui ont eu souci de baralipton. Et ils
-feraient pardonner aux jésuites leurs —
+feraient pardonner aux jésuites leurs — distinguo.
+
 Vous parlez de Kant, mon ami: quelle ignorance
 — voulue — ou quelle méconnaissance des frontières
 kantiennes, frontières non revisées pourtant, et frontières sans doute inrevisables. Tout comme l'auteur,
@@ -818,7 +818,8 @@ sa vie ordinaire et patiente.
 — Cette admirable soumission patiente, cette admirable conformation consciente ne serait pas sans doute
 aussi rare parmi nous si l'invasion des sentiments
 chrétiens ne lui avait rapidement substitué la soumission fidèle. Comparez la Prière pour demander à Dieu
-le bon usage des maladies avec la résonance de certaines —
+le bon usage des maladies avec la résonance de certaines — résignations stoïciennes.
+
 Je ne sais pas d'histoire, docteur. Je ne connais
 pas l'histoire de l'invasion chrétienne au cœur du monde
 ancien. —
@@ -948,7 +949,7 @@ crurent que pour se rétablir entièrement il fallait qu'il
 
 [p. 33] quittât toute sorte d'application d'esprit, et qu'il cherchât, autant qu'il pourrait, les occasions de se divertir.
 Mon frère eut de la peine à se rendre à ce conseil, parce
-qu'il y voyait du danger: mais, enfin, ille suivit, —
+qu'il y voyait du danger: mais, enfin, il le suivit, —
 écoutez bien: — croyant être obligé de faire tout ce qui
 lui serait possible pour remettre sa santé, et il s'imagina
 que les divertissement honnêtes ne pourraient pas lui
@@ -994,7 +995,7 @@ laquelle il avait fondé tout le règlement de sa vie. »
 Cela semblerait donner quelque apparence à vos
 généralités. Mais nous distinguerons.
 
-« Voilà comme il a passé cinq ans de sa vie, depuis
+« Plus loin Voilà comme il a passé cinq ans de sa vie, depuis
 trente ans jusqu'à trente-cinq, — ici M. Ernest Havet rectifie que: il fallait dire seulement quatre ans de sa
 vie, depuis trente et un ans jusqu'à trente-cinq — travaillant sans cesse pour Dieu, pour le prochain, et
 pour lui-même, en tâchant de se perfectionner de plus
@@ -1014,7 +1015,9 @@ qu'il ne pouvait les satisfaire, quoiqu'il en eût un grand
 désir. » Ce renouvellement de ses maux commença par
 un mal de dents qui lui ôta absolument le sommeil. »
 
-« Cependant ses infirmités continuant toujours, sans
+«
+
+Plus loin Cependant ses infirmités continuant toujours, sans
 lui donner un seul moment de relâche, le réduisirent,
 comme j'ai dit, à ne pouvoir plus travailler, et à ne )
 voir quasi personne. Mais si elles l'empêchèrent de

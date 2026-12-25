@@ -51,6 +51,8 @@ Nous adressons nos respectueux remerciements à
 madame la comtesse de la Tour, qui a bien voulu nous
 autoriser à reproduire ce portrait, exposé par elle, —
 
+AU LECTEUR
+
 Je publie ces causeries telles (ou à peu près) qu'elles
 furent données à l'École des hautes études sociales,
 pendant l'hiver 1904-1905. Pourtant je n'ignore pas
@@ -58,6 +60,8 @@ qu'un volume de paroles imprimées est à peine un livre.
 Mais cette forme didactique a l'avantage d'être commode
 
 et favorable à la clarté.
+
+R. D.
 
 La conversation du comte de
 Gobineau est vraiment fatigante;
@@ -67,6 +71,8 @@ Un jeune diplomate. — Salons
 de Rome.
 
 La morale aristocratique du comte de Gobineau
+
+9 novembre 1904 1 Mesdames et Messieurs,
 
 Au mois de juillet 1902, le hasard me fit ouvrir un
 numéro de la Gazette de Francfort. Ce journal
@@ -150,7 +156,7 @@ Lapouge, auteur de l'Aryen (2) et des Sélections
 sociales (3); le comte de Leusse, auteur des Études
 d'histoire ethnique depuis les temps préhistoriques jusqu'au commencement de la Renaissance (4); M. Jean Finot, directeur de la Repue;
 
-. M. Cheramy, le spirituel avoué parisien, dont le
+. ; M. Gabriel Monod, M. Bougie, M. Gabriel Trarieux M. Cheramy, le spirituel avoué parisien, dont le
 dilettantisme, si j'en crois Leurs Figures, de Maurice Barrès, se partage entre M. de Stendhal et le
 comte de Gobineau. Il y a le comte Joseph Primoli.
 
@@ -164,7 +170,7 @@ bien voulu me communiquer madame Jules Comte.
 Il y a ceux aussi, — du moins, c'est une conjecture dont je demande la permission d'ajourner les
 preuves, — qui, selon toute apparence, ne peuvent
 
-{4) Strasbourg, F. Staat, 1899. Deux volumes — En sous-titre: La Démocratie voilà l'Ennemi.
+{4) Strasbourg, F. Staat, 1899. Deux volumes — in-8. En sous-titre: La Démocratie voilà l'Ennemi.
 
 [p. 7] ignorer entièrement ce Gobineau, dont ils sont
 comme imprégnés; ceux qui paraissent avoir accommodé sa pensée à leur usage et contribuent à
@@ -223,7 +229,7 @@ M. Seillière sur La Religion de l'Impérialisme (Revue des Deux-Mondes, 1* et 1
 Morland (Editions du Mercure de France, 1905).
 
 [p. 9] neau était promptement vouées, dans notre pays, à
-un culte, une mode, ou, si vous préférez, un snobisme, assez comparables à ceux dont bénéficièrent tour à tour, parmi nous, Stendhal, Ibsen et
+un culte, une mode, ou, si vous préférez, un snobisme, assez comparables à ceux dont bénéficièrent tour à tour, parmi nous, Stendhal, Ibsen et Nietzsche.
 
 Travaillons-y !
 
@@ -565,8 +571,7 @@ ne sont pas des œuvres d'imagination, — tels que
 l'Asie centrale, — il paraît sacrifier graduellement
 la noblesse de race à la noblesse spirituelle. Il paraît
 prendre son parti de la disparition des noblesses de
-race. Mais il veut que subsiste une noblesse d'aspirations, de devoir, de croyances, de vertus, d'énergie,
-d'honneur. Et dans le roman des Pléiades, lorsqu'il
+race. Mais il veut que subsiste une noblesse d'aspirations, de devoir, de croyances, de vertus, d'énergie, à' d'honneur. Et dans le roman des Pléiades, lorsqu'il
 s'agit pour lui de définir par des mots les catégories
 de valeurs humaines où il distribue de nos jours les
 êtres individuels, il ne trouve rien de mieux que
@@ -738,7 +743,7 @@ tristesse: Oui, mais il n'est plus, et il y a peu
 d'hommes tels que lui! »
 
 De cette parole, il résulte assez clairement, ce
-semble, que Nietzsche n'aurait pas seulement Gobineau: il l'aurait connu en personne. — M. Kretzer
+semble, que Nietzsche n'aurait pas seulement lu Gobineau: il l'aurait connu en personne. — M. Kretzer
 
 [p. 30] a tenu à contrôler encore les souvenirs de madame
 Fôrster. Il s'est adressé à M. le professeur Overbeck, qui fut jadis l'intime ami de Nietzsche à Bâle.
@@ -751,9 +756,7 @@ se référaient à ses lectures, à des relations personnelles et suivies avec G
 M. Kretzer objecte avec raison que Wagner fut
 précédé par Nietzsche dans la connaissance de
 Gobineau, dont Wagner n'a étudié l'œuvre qu'à
-dater de 1880, c'est-à-dire après sa rupture avec
-
-Si vous songez à présent que les affinités entre la
+dater de 1880, c'est-à-dire après sa rupture avec Nietzsche. Si vous songez à présent que les affinités entre la
 pensée de Gobineau et la pensée de Nietzsche s'accusent dans les ouvrages postérieurs à 1880, où le
 prodigieux génie de Nietzsche a renouvelé ou du
 moins métamorphosé et transmué sa propre philosophie, — savoir dans Frühliche Wissenschaft,
@@ -808,7 +811,7 @@ de Bray, en Normandie, et de sa descendance,
 ouvrage où il est dit: Le livre actuel continue
 l'Essai sur l'inégalité des races et l'Histoire des
 
-(1) Ottar Jarl, 5.— Pour faciliter le contrôle dans les diverses
+(1) Ottar Jarl, III, 5.— Pour faciliter le contrôle dans les diverses
 éditions des ouvrages de Gobineau, je prends pour règle de
 citer, non la pagination qui change, mais le livre et le chapitre,
 qui demeurent.
@@ -820,8 +823,12 @@ préface... »
 de ce cours, nous étudierons à loisir l'achèvement
 et le sens final de l'aristocratisme du comte de Gobineau. C'est là que nous rencontrerons l'expression la plus hardie et la plus complète de sa morale, qui est une morale de l'honneur.
 
+(1) Ottar Jarl, III, 5.
+
 [p. 37] Années de jeunesse (1816-1855)
 L' « Essai sur l'inégalité »
+
+16 novembre 1904 Mesdames et Messieurs,
 
 Un savant allemand, à qui M. le professeur Kretzer, de Francfort-sur-le-Mein, (1) vantait le génie de
 feu le comte de Gobineau, doucha ainsi son interlocuteur:
@@ -859,7 +866,13 @@ dieu, héros ou peuple? M. de Gobineau n'en décidait pas. Mais il tenait pour c
 surnaturel » (3) eût présidé à la naissance et aux
 destinées de sa famille.
 Vers la fin de sa vie, il écrivit à ce sujet un petit
-livre déconcertant, mais fort instructif. C'est son
+livre déconcertant, mais fort instructif. C'est son Histoire d'Ottar Jarl, pirate norçégien, conquérant
+
+(1) Ottar Jarl, I, i.
+
+(2) Ottar Jarl, I, i.
+
+(3) Ottar Jarl, I, i.
 
 [p. 39] du pays de Bray, en Normandie, et de sa descendance. (x) On y voit comment ce pirate, héros aryen,
 soucieux comme tel de vivre en homme libre et sans
@@ -870,7 +883,7 @@ puis, s'étant fixé au pays de Bray, fit souche de la
 famille de Gournay, dont les Gobineau se détachèrent au XV: siècle et formèrent une branche.
 M. de Gobineau accordait sur le tard à cette fantaisie une estime extrême. Ses ouvrages fondamentaux (tels que l'Essai sur l'inégalité des races
 humaines et l' Histoire des Perses) n'étaient destinés,
-à l'en croire, qu'à servir de « préface » et de commentaire à cette imaginaire histoire. C'est qu'en
+à l'en croire, qu'à servir de « préface » et de com commentaire à cette imaginaire histoire. C'est qu'en
 c roman orgueilleux, mais philosophique, il était satisfait d'avoir donné leur achèvement, leur forme
 imagée et vivante, à ses plus chères théories sur la
 persistance, — à travers les âges, — des caractères
@@ -941,7 +954,7 @@ Joseph-Arthur, comte de Gobineau, vint au monde
 à Ville-d'Avray, le 14 juillet 1816, et grandit dans
 un entourage entièrement royaliste et dévot, peut-être assez libre d'esprit. N'a-t-il pas conté que son
 père croyait à Voltaire comme au diable, tenait
-Charles pour un saint, — et les admirait également? (1)
+Charles X pour un saint, — et les admirait également? (1)
 
 On lui donna comme précepteur un étudiant de
 l'Université d'Iéna, qui lui fit aimer les Mille et une
@@ -969,7 +982,7 @@ siens, dans l'attente inerte des réparations politiques qui ne viennent jamais.
 fond de la Bretagne, le destine à l'école Saint-Cyr.
 Mais la vie de garnison ne le tente guère. A peine s'il
 entend les mathématiques. Déjà, il ne songe qu'aux
-pays d'Orient, n'aspire qu'à l'étude du persan et du
+pays d'Orient, n'aspire qu'à l'étude du persan et du sanscrit.
 
 Le jeune homme obtient de son père la permisla vie et les prophéties du comte de Gobineau
 [p. 44] sion de travailler à devenir un savant orientaliste
@@ -1072,7 +1085,7 @@ Chouan et de ses compagnons (Paris et Leipsig, Franck, 1846), et Les
 Adieux de Don Juan, drame romantique en un prologue et trois actes
 (Paris, Jules Labitte, 1844) sont aussi de cette époque.
 
-(2) On doit au Gobineau- Verein une édition française d'Alexandre
+(2) On doit au Gobineau- Verein une édition française à.'' d'Alexandre
 le Macédonien (Strasbourg, Trübner, 1901); réédition en 1904. —
 De plus, M. Schemann a traduit cette tragédie de jeunesse en
 allemand. Elle a eu un très vif succès en Allemagne, et il en
@@ -1159,6 +1172,8 @@ ministre et chef bienveillant, lui fait part de ses inquiétudes:
 
 — Un livre scientifique de cette portée ne vous
 sera pas utile pour votre carrière; il peut, au contraire, vous faire beaucoup d'ennemis. (1)
+
+(1) Préface d'Amadis.
 
 [p. 51] Mais que lui importait sa carrière? — L'année
 suivante, tous ses désirs sont exaucés: il est nommé
@@ -1322,7 +1337,7 @@ cet élément n'exercera plus désormais d'action suflisante,
 Elle ne disparaîtra pas, sans doute, d'une manière absolue;
 mais, dans la pratique, elle sera tellement combattue, tellement affaiblie, que sa force deviendra de moins en moins
 sensible, et c'est à ce moment que la dégénération pourra
-être considérée comme complète, et que tous ses effets
+être considérée comme complète, et que tous ses effets apparaîtront.
 
 Si je parviens à démontrer ce théorème, j'ai donné un sens
 au mot de dégénération. En montrant comment l'essence
@@ -1417,6 +1432,8 @@ se trouve bien pressée et ne peut se soustraire à reconnaître que, du moment 
 héréditaires, si constants, si permanents, en un mot, malgré
 les climats et les temps, l'humanité n'est pas moins complètement et inébranlablement partagée que si les distinctions
 spécifiques prenaient leur source dans une diversité primitive d'origine. (1)
+
+(1) lissai, I, II.
 
 [p. 61] Cette permanence est, selon Gobineau, un fait
 d'expérience, une loi de la nature: elle se constate
@@ -1560,6 +1577,8 @@ ne peut remédier. (1)
 Je suis loin de méconnaître ce que ces explications brillantes ont d'ingénieux et même de
 fort. Cependant, je ne puis les tenir pour victorieuses. Et je crois permis de penser que l'aventure
 
+(1) Essai, I, 16,
+
 [p. 66] la vie et les prophéties du comte de Gobineau;
 intellectuelle de M. de Gobineau fut peut-être ici la
 suivante...
@@ -1618,7 +1637,7 @@ ce monarque.
 Cette Dédicace ne laisse point d'être fort caractéristique. L'auteur de l'Essai dévoile hardiment son
 but, qui est d'être un prophète.
 
-L'Essai sur l'inégalité a eu jusqu'ici deux éditions en France.
+(1) L'Essai sur l'inégalité a eu jusqu'ici deux éditions en France.
 L'une et l'autre ont été publiées chez Firmin-Didot. L'édition originale est en 4 tomes in-octavo: les deux premiers de 1853; les deux
 derniers, de 1855. La seconde édition (1884) est en deux volumes.
 Elle contient un Avant-Propos écrit par M. de Gobineau peu de
@@ -1700,6 +1719,8 @@ Le Livre Premier est proprement une introduction consacrée à la recherche de l
 cinq livres suivants contiennent la matière de l'histoire universelle. La Conclusion générale est un
 couronnement, une philosophie.
 
+(1) Essai, Dédicace. (3) Essai, Dédicace.
+
 [p. 75] Voici la table de ces six livres:
 
 LIVRE PREMIER. — Considérations préliminaires; définitions; recherche et exposition des lois naturelles qui
@@ -1714,6 +1735,8 @@ l'Asie centrale vers le sud et le sud-ouest.
 LIVRE QUATRIÈME. — Civilisations sémitisées du sud-ouest.
 
 Livre SsIIÈME. — La Civilisation occidentale.
+
+Conclusion générale.
 
 Bien entendu, il ne saurait être question pour
 nous de suivre dans tous leurs recoins les quatre
@@ -1861,6 +1884,8 @@ grave.
 
 Selon Gobineau, les institutions et les lois ne
 
+(1) Essai, I, 2.
+
 [p. 81] portent pas en elles-mêmes leur vertu. Là où elles
 sont une création arbitraire de l'esprit, non modelée
 aux réalités qu'elles prétendent régir, elles sont
@@ -1875,8 +1900,7 @@ de la promulguer directement, mais parce que, pour être
 bonne, il faut qu'elle soit modelée sur ses vues, et telle que,
 bien informé, il l'aurait imaginée lui-même. Si quelque. très
 sage législateur semble, au premier abord, l'unique source
-de la loi, qu'on y regarde de bien près, et l'on se
-aussitôt que, par l'effet de sa sagesse même, le vénérable
+de la loi, qu'on y regarde de bien près, et l'on se convaincra aussitôt que, par l'effet de sa sagesse même, le vénérable
 maître se borne à rendre ses oracles sous la dictée de sa
 nation. Judicieux comme Lycurgue, il n'ordonnera rien que
 le Dorien de Sparte ne puisse admettre, et, théoricien
@@ -1981,7 +2005,9 @@ Et voici comment il esquisse, à ce propos, l'histoire des Juifs:
 
 Les Juifs se trouvaient entourés de tribus parlant des
 dialectes d'une langue parente de la leur, et dont la plupart
-leur tenait d'assez près par le sang; ils devancèrent pourtant tous ces groupes. On les vit guerriers, agriculteurs,
+leur tenait d'assez près par le sang; ils devancèrent pom-- pourtant tous ces groupes. On les vit guerriers, agriculteurs,
+
+(1) Essai, I, 5.
 
 [p. 85] commerçants; on les vit, sous ce gouvernement singulièrement compliqué, où la monarchie, la théocratie, le pouvoir
 patriarcal des chefs de famille et la puissance démocratique
@@ -2013,6 +2039,8 @@ combien nos antisémites modernes dénaturent, —
 
 lorsqu'ils s'en servent, — les théories d'un Gobineau.
 
+(1) Essai, I, 6.
+
 [p. 86] la vie et les prophéties du comte de Gobineau
 Revenons à notre sujet, et ne forçons point son
 dogmatisme. M. de Gobineau ne rejette pas
@@ -2040,6 +2068,8 @@ Mais la philosophie? La religion?
 L'auteur de l'Essai tient les croyances philosophiques ou religieuses pour expressives des groupes
 humains qui les adoptent. Mais, elles aussi, il les
 prive de « puissance déterminante ». Et partout,
+
+(1) Essai, I, 6.
 
 ,
 [p. 87] comme en Haïti, M. de Gobineau nous montre les
@@ -2094,9 +2124,13 @@ dire, aux champions les plus réputés de l'histoire.
 Marquons ici un temps d'arrêt. Dans cette recherche
 de la méthode, la tâche critique est terminée. La
 
-: Pour fixer clairement les idées, je ne saurais
+: tâche constructive commence.
+
+Pour fixer clairement les idées, je ne saurais
 mieux faire que de vous lire ce court passage où
 M. de Gobineau, se reposant à une fin de chapitre,
+
+(1) Essai, I, 7.
 
 [p. 89] fait lui-même un retour sur le chemin parcouru et
 annonce le chemin à parcourir:
@@ -2119,10 +2153,16 @@ races. La logique exige donc que je précise immédiatement
 ce que j'entends par le mot race, et c'est ce qui fera l'objet
 du chapitre suivant. (1)
 
-C'est aussi ce qui fera l'objet de notre réunion
+C'est aussi ce qui fera l'objet de notre réunion prochaine.
+
+(1) Essai, I, 9.
 
 [p. 93] Théorie des races
 Gobinisme et Antisémitisme
+
+30 novembre 1904
+
+Mesdames et Messieurs,
 
 Nous savons en vertu de quels raisonnements
 M. de Gobineau rejette de sa philosophie de l'histoire
@@ -2203,8 +2243,7 @@ ou encore une race germanique, une race juive, une
 race slave, une race gauloise. Mais il accorde,
 avec la plupart des anthropologistes de ce temps,
 
-que l'humanité, — en dépit de son unité d'ensemble,
-dont la science ignore le mode de formation, mais
+que l'humanité, — en dépit de son unité d'ensemble, se diversifie en plusieurs « types généraux », dont la science ignore le mode de formation, mais
 dont elle constate à la fois l'existence et la perpétuité
 
 Ces types généraux, — quels sont-ils?
@@ -2267,6 +2306,8 @@ pas: il nomme les Aryens, il nomme les Sémites; À
 il en fait les agents permanents, efficaces, civilisateurs, — les moteurs de l'histoire du monde. Mais
 quelle notion se fait-il au juste de l'Aryen et du
 
+(1) Essai, I, 12.
+
 [p. 99] Sémite purs? À quel endroit les fait-il apparaître
 dans sa différenciation ethnologique des familles
 humaines ?
@@ -2319,7 +2360,7 @@ garantie de la prudence et du sérieux de la théorie
 gobinienne des races, dans cette concordance entre
 le point de départ de cette théorie construite, en
 
-1853, [p. 101] par un écrivain à tendances légèrement antisémites, et le point d'arrivée d'un savant juif, en
+1853, [p. 101] par un écrivain à tendances légèrement antisémites, et le point d'arrivée d'un savant juif, en 1903.
 
 Cependant, il reste vrai que la théorie gobinienne
 des races, dans la mesure où elle est connue, a été
@@ -2347,7 +2388,7 @@ d'expansion. Mais je serais bien surpris si, depuis
 
 Gobineau... Voyez comme la tâche leur était facile!
 
-leur suffisait d'introduire un anachronisme
+Il leur suffisait d'introduire un anachronisme
 dans les théories d'abord si nuancées et si mesurées de Y Essai. M. de Gobineau relègue dans la
 préhistoire l''Aryen et le Sémite purs. Il les tient
 pour deux personnages blancs de l'époque héroïque,
@@ -2453,6 +2494,8 @@ de préparer le piédestal majestueux, mais très finement ouvragé, de sa moral
 
 M. de Gobineau ne reconnaît ni les vingt-six variétés de l'espèce humaine discernées par Blumenbach,
 
+(1) Graf Gobineau, page 69.
+
 [p. 107] ni les sept variétés cataloguées par Prichard. (1) Refusant de s'intéresser à l'individu adamite (ou de
 formation originelle), il rencontre les « races bien
 caractérisées » (2) au nombre de trois seulement,
@@ -2478,6 +2521,12 @@ J'appelle noirs, les Chamites, et jaunes, le rameau altaïque,
 mongol, finnois, tatare. Tels sont les trois éléments purs
 et primitifs de l'humanité. (3)
 
+(1) Essai, I, 12.
+
+(2) Essai, I, 12.
+
+(3) Essai, I, 12.
+
 [p. 108] la vie et les prophéties du comte de Gobineau
 Ainsi, l'espèce humaine se partage naturellement
 en trois grandes catégories, où variétés principales:
@@ -2486,8 +2535,7 @@ consent même que ces « variétés » et ces « genres »
 aient pu se différencier sous l'action des grandes
 causes cosmogoniques, contemporaines de la formation du globe et de la naissance de l'homme, car
 limmensité de ces causes ne permet point qu'on les:
-assimile à la mesquine influence des ambiances
-Il n'y eut pas besoin de croisements ethniques pour
+assimile à la mesquine influence des ambiances actuelles Il n'y eut pas besoin de croisements ethniques pour
 amener ces modifications spéciales; elles préexistèrent à
 tous les alliages. C'est vainement qu'on chercherait aujourd'hui
 à les constater dans l'agglomération métisse qui constitue Ce
@@ -2500,6 +2548,8 @@ s'arrête plus.
 C'est à cette série de métissages qu'il convient
 de rapporter les prétendues races contemporaines. Elles sont simplement les branches « d'une
 ou plusieurs souches primitives perdues, que les
+
+(1) Essai, I, 12.
 
 [p. 109] temps historiques n'ont jamais connues, dont nous
 ne sommes nullement en état de nous figurer les
@@ -2550,6 +2600,12 @@ approche des conclusions acceptées par les savants
 contemporains les moins suspects de « gobinisme ».
 En faisons-nous, par exemple, application à la®
 
+(1) Essai, I, 12.
+
+(2) Essai, I, 12.
+
+(3) Essai, I, 12.
+
 [p. 111] « prétendue race juive »? M. Salomon Reinach a raison, ce n'est pas une race. Mais M. de Gobineau
 n'a pas tort: tant que les juifs n'auront pas réussi à
 se fondre avec les masses ambiantes, par des unions
@@ -2573,7 +2629,7 @@ fil ne reste plus qu'à peindre en couleur la multitude de ses échelons. Au res
 quence, un crédit provisoire aux assertions de
 Gobineau: Quand l'histoire,
 
-établit si nettement cet irréconciliable
+dit-il, établit si nettement cet irréconciliable
 
 antagonisme entre les races et leur mode de culture, il est
 bien évident que la dissemblance et l'inégalité résident au
@@ -2583,7 +2639,7 @@ de grandes divisions humaines et de construire une
 morale historique, M. de Gobineau n'envisage nullement les individus, mais les masses:
 
 Je me refuse absolument à cette façon d'argumenter
-qui consiste à dire: Tout nègre est inepte, ma principale
+qui consiste à dire: Tout nègre est inepte, fet ma principale
 raison pour men abstenir, c'est que je serais forcé de
 reconnaître, par compensation, que tout Européen est intelligent, et je me tiens à cent lieues d'un pareil paradoxe.
 Je n'attendrai pas que les amis de l'égalité des races
@@ -2647,7 +2703,8 @@ par M. de Gobineau lui-même ce mot de « hiérarchie », que je vous ai donné 
 La hiérarchie des langues correspond rigoureusement à
 
 la hiérarchie des races. (2)
-sérier les races et de résoudre son problème, — le.
+
+Désormais, il appartient à M. de Gobineau de sérier les races et de résoudre son problème, — le.
 problème de la dégénération, — en appliquant la
 théorie des mélanges ethniques à la matière de.
 l'histoire, — c'est-à-dire aux grandes civilisations
@@ -2680,7 +2737,9 @@ les hommes.
 [p. 119] Les grandes civilisations humaines. — Théorie
 de la démocratie. — Pessimisme
 
-décembre Mesdames et Messieurs,
+7 décembre 1904
+
+Mesdames et Messieurs,
 
 Avant d'accompagner M. de Gobineau dans sa
 tentative de synthèse historique universelle, j'ai une
@@ -2799,7 +2858,7 @@ C'est d'abord une page de M. Paul Adam que je
 veux vous lire. Cet observateur magistral, qui
 semble créer tout ce qu'il voit, envoyait cette année
 au Temps d'admirables correspondances sur l'Exposition de Saint-Louis. L'une d'elles contrôle pour
-nous sur place les assertions Gobineau:
+nous sur place les assertions de Gobineau:
 
 Quels que soient les défauts propres à la descendance de
 
@@ -2896,7 +2955,13 @@ moyen-âge ». Ensuite, il esquisse un portrait des blancs, des noirs
 et des jaunes, des Aryens et des Sémites, copié dans l'Essai à ce
 point que, seul avec M. de Gobineau peut-être, il orthographie
 partout « Aryans », et non pas « Aryens ». — En chemin, cette
-phrase donne à rêver: « La philologie, écrit Viollet-le-Duc, a démontré que les Sémites ne sont pas des Aryans…. »
+phrase donne à rêver: « La philologie, écrit Viollet-le-Duc, a démontré que les Sémites ne sont pas des Aryans….
+
+(1) Essai, I, 16.
+
+(2) Essai, I, 16.
+
+ »
 
 [p. 127] attribuent plus de prix, ils la ménagent davantage, en
 eux-mêmes et dans les autres. Leur cruauté, quand
@@ -2920,6 +2985,10 @@ M. de Gobineau n'hésite que sur la couleur des
 yeux. La raison de ce doute ne serait-elle point que
 lui-même, bien qu'il se tint pour un Aryen, il
 n'avait pas les yeux bleus? (3)
+
+(1) Essai, I, i(j.
+
+(a) Essai, III, i.
 
 (3) Explication proposée par M. Ernest Seillière, Le Comte de
 Gobineau et l''Aryanisme historique, page 46. — M. de Gobineau
@@ -2963,8 +3032,9 @@ une servilité sans égale, c'était aux pieds de la patrie. (1)
 
 L'aryaniste Gobineau m'apparaît ici, sans conteste, comme un anarchiste et un sans-patrie.
 
-La seconde invention despotique du génie de
-ce fut la Loi : :
+La seconde invention despotique du génie de Sem, ce fut la Loi : :
+
+Autant d'hommes, autant d'esclaves!
 
 C'est ainsi que les Sémites, unis à la postérité de Cham,
 avaient compris et pratiquaient la science du gouvernement. J'insiste d'autant plus sur cette sévère conception,
@@ -2976,7 +3046,7 @@ plus saines de la race germanique. (2)
 
 Les traditions aryennes font meilleur accueil aux
 libres et expansives énergies de l'individu. Dès
-‘que l'Aryen paraît, le Sémite se ravale, et forme le
+‘que l'Aryen paraît, le Sémite se ravale, et forme le fond corrupteur ». (3)
 
 Tels qu'ils sont, Aryens et Sémites ont civilisé
 
@@ -3112,6 +3182,8 @@ n'en fut pas le moins du monde changé...
 Malgré l'issue inespérée de la guerre persique, la Grèce
 était contrainte par la puissance sémitique de son sang de
 
+(1) Essai, IV, 3.
+
 [p. 135] se rallier tôt ou tard aux destinées de l'Asie, elle qui avait
 subi si longtemps l'influence de cette contrée. (1)
 
@@ -3160,7 +3232,7 @@ raison que le contenu ne saurait embrasser le contenant, le
 peuple grec ne se mettait pas en dehors de lui-même, et ne
 se haussait pas jusqu'à comprendre que la source du mal
 était dans l'absolutisme hébétant du principe gouvernemental. Il en cherchait vainement le remède dans les moyens
-secondaires. A la plus belle époque, entre la bataille de Marathon la guerre du Péloponèse, tous les hommes
+secondaires. A la plus belle époque, entre la bataille de Marathon et la guerre du Péloponèse, tous les hommes
 éminents inclinaient vers l'opinion vague que nous appellerions aujourd'hui conservatrice. Ils n'étaient pas aristocrates,!
 dans le vrai sens du mot. (1)
 Un seul homme fit exception, — Socrate: A
@@ -3220,7 +3292,13 @@ religion même, se dépouillant peu à peu de costumes et d'insignes usés, alla
 d'autres, bien autrement sacrés... (1)
 Là où l'élément germanique n'a pas pénétré, il n'y a pas
 de civilisation à notre manière. (2)
-Dans cette Rome sémitisée de l'époque impériale, (
+Dans cette Rome sémitisée de l'époque impériale,
+
+(1) Essai, VI, 3.
+
+(2) Essai, I, 9.
+
+ (
 
 [p. 139] seule, l'armée commande encore l'admiration. Et
 voici pourquoi :
@@ -3387,6 +3465,8 @@ que, chemin faisant, il ne confesse l'extrême embarras de ce dosage. Si avant q
 les documents ethnologiques de l'humanité, il n'isole
 guère d'éléments purs. Trop de mélanges réalisés à
 
+(1) Essai, I, 16.
+
 [p. 145] l'infini, depuis combien de siècles! opposent leur
 trame indéchiffrable aux curiosités de la science.
 Notre langage manque des symboles délicats et précis
@@ -3434,6 +3514,8 @@ tant qu'on les fonde sur les prérogatives de la naissance,
 n'ont pas d'autre origine; et le droit d'aînesse, en supposant la préexcellence du fils premier-né et de ses descendants, n'en est aussi qu'un dérivé. Avec cette doctrine concordent la répulsion pour l'étranger et la Supériorité que
 chaque nation s'adjuge à l'égard de ses voisines. Ce n'est
 qu'à mesure que les groupes se mêlent et se fusionnent,
+
+(1) Essai, I, 5.
 
 [p. 147] que, désormais agrandis, civilisés et se considérant sous un
 jour plus bienveillant par suite de l'utilité dont ils se sont
@@ -3485,6 +3567,14 @@ offert par les grandes nations civilisées, et on l'observe surtout dans leurs p
 facilité. À Paris, à Londres, à Cadix, à Constantinople, on
 trouvera, sans sortir de l'enceinte des murs, et en se bornant à l'observation de la population qui se dit indigène,
 des caractères appartenant à toutes les branches de lhumanité. Dans les basses classes, depuis la tête prognathe du
+
+(1) Essai, I, 7.
+
+(2) Essai, Conclusion générale.
+
+(3) Essai, Conclusion g-éncrale.
+
+(4) Essai, I, 12.
 
 [p. 149] nègre jusqu'à la face triangulaire et aux yeux bridés du
 Chinois, on verra tout; car, depuis la domination des Romains principalement, les races les plus lointaines et les
@@ -3566,6 +3656,10 @@ a ne Wait
 
 [p. 155] Gobinisme et Nationalisme
 Tableau des valeurs gobiniennes
+
+14 décembre 1904
+
+Mesdames et Messieurs,
 
 Aucune philosophie de l'histoire ne pouvait se
 montrer si contraire au courant d'idées, de tendances et d'espérances, répandues dans le monde
@@ -3700,7 +3794,7 @@ Sur ce point de fait, nous ne pouvons attendre
 une entière clarté que de leur propre témoignage.
 
 Et un enquêteur littéraire semblerait fort avisé,
-qui irait trouver ces messieurs, et leur dire: (Avez-vous Gobineau? Si vous l'avez lu (et même
+qui irait trouver ces messieurs, et leur dire: (Avez-vous lu Gobineau? Si vous l'avez lu (et même
 si vous ne l'avez pas lu), que pensez-vous de
 
 [p. 161] lui? Acceptez-vous de le classer parmi vos ancêtres? »
@@ -3762,7 +3856,9 @@ cet article.
 
 (3) Lettre au comte Aymer de la Chevalerie, président de la
 
-6) Éditions de la Gazette de France.
+Société bibliographique. — Vérité Française, 15 juin 1904.
+
+(3) Éditions de la Gazette de France.
 
 [p. 163] c'est qu'ils m'auront échappé. Seul, un des plus distingués collaborateurs de M. Charles Maurras à
 l'Action Française, — M. Jacques Baïnville, — fit,
@@ -4010,6 +4106,8 @@ la Force; la Haute Culture; l'Énergie; la Dignité.
 La réunion de ces caractères qualifie l'être de
 choix, le noble privilégié.
 
+La Beauté...
+
 Cette noble harmonie des traits et des formes est,
 selon M. de Gobineau,'une réalité absolue, non soula vie et les prophéties du.comte de Gobineau
 [p. 172] mise à la subjectivité des goûts. Et là-dessus, il s'en
@@ -4044,6 +4142,8 @@ point de vue de la beauté, sont ceux qui sont formés par
 lhymen des blancs et des noirs. On n'a qu'à mettre en parallèle le charme souvent puissant des mulâtresses, des
 capresses, des quarteronnes avec les produits des jaunes et
 des blancs, comme les femmes russes et hongroises. La
+
+(1) Essai, III, 2.
 
 ,
 
@@ -4099,6 +4199,8 @@ Mais ailleurs, comme s'il avait honte de cet hommage consenti à la force brute,
 à l'Aryen magnifique, Gobineau raffine: il spiritualise la force, tend à la confondre avec l'énergie,
 subordonne son goût de la vigueur corporelle, et
 
+(1) Essai, V, -j.
+
 [p. 175] même de la beauté plastique, à son culte des puissances de l'âme...
 À la force musculaire, qui se déploie, puis s'évanouit, il préfère soudain les prodiges durables de la
 force de résistance, où excellent les plus faibles
@@ -4139,7 +4241,15 @@ Et cette noblesse spirituelle, quelle sera sa consistance? Elle résidera dans l
 La haute culture, qui n'est pas accessible à tous
 les hommes, embrasse l'univers d'un regard indulgent et compréhensif: seule, elle autorise une générosité tolérante, consciente de sa propre supériorité. (2) L'énergie réfléchie, fille de la raison,
 s'exerce aussi naturellement dans les « arts de la
-paix » que dans les « fatigues d'une existence belliqueuse ». (3) Enfin, ce vif sentiment de dignité [p. 177] personnelle, qui a nom honneur, engendre le « goût
+paix » que dans les « fatigues d'une existence belliqueuse ». (3) Enfin, ce vif sentiment de dignité per-
+
+(1) Essai, II, 6.
+
+(2) Voir Essai, VI, 3.
+
+(3) Essai, VI, i.
+
+ [p. 177] personnelle, qui a nom honneur, engendre le « goût
 d'isolement (1) rehausse le besoin d'indépendance,
 et commande à l'homme qui en est pourvu d'exiger
 le rang qui lui revient de droit dans la hiérarchie de
@@ -4210,6 +4320,8 @@ lui reste un refuge: l'auteur de Essai saura transformer ses instruments d'inves
 s'attacher à découvrir, — ou à créer, — la véritable
 aristocratie contemporaine, caractérisée par son
 aptitude à la noblesse spirituelle.
+
+(1) Essai, I, 2.
 
 [p. 183] Gobineau, Renan et Taine
 
@@ -4407,7 +4519,7 @@ aux ressemblances, elles se rapportent à des problèmes qui préoccupaient alor
 Et on trouve la trace manifeste de ces communes
 
 préoccupations dans l'Avenir de la science, de
-Renan, dont le manuscrit remonte, lui aussi, à
+Renan, dont le manuscrit remonte, lui aussi, à 1848. (1)
 
 En réalité, l'influence de la doctrine de l'Essai ne
 
@@ -4417,8 +4529,7 @@ depuis vingt-cinq ans.
 (1) Lire notamment tout le Chapitre IX de l'Avenir de La science.
 — Renan écrit: « Je suis convaincu qu'il y a une science des origines de l'humanité qui sera construite un jour, non par la spéculation abstraite, mais par la recherche scientifique. Quelle est la
 vie humaine qui, dans l'état actuel de la science, suffirait à explorer tous les côtés de cet unique problème! Pourtant, comment le
-résoudre sans l'étude scientifique des données positives? Et sion
-ne l'a pas résolu, comment dire qu'on sait l'homme et l'humanité?
+résoudre sans l'étude scientifique des données positives? Et si on ne l'a pas résolu, comment dire qu'on sait l'homme et l'humanité?
 Celui qui, par un essai même très imparfait, contribuerait à la
 solution de ce problème, ferait plus pour la philosophie que par
 cinquante années de méditations métaphysiques. » — Ces lignes
@@ -4485,6 +4596,8 @@ mauvaise, que je ne devais plus revoir. J'avouerai que,
 bien que j'allasse retrouver tant d'affections, tant de choses
 qui me manquaient, j'avais le cœur un peu gros. Je ne puis
 pas nier que j'étais attaché à ce monde. (1)
+
+Et ceci encore
 
 Je ne comprends pas que l'on se dise heureux de quitter
 l'Asie, à moins de ne l'avoir pas regardée.
@@ -4567,13 +4680,12 @@ L'autre était un petit volume intitulé Voyage à
 (n) Voir Eugen Kretzer, Graf Gobineau, page 22. — A la vérité, ce
 fut le hasard qui se chargea de ramener ainsi M. de Gobineau
 vers le pays d'Ottar Jarl. Le château de Trie (ou de Trye, orthographe préférée par M. de Gobineau) appartenait au comte de
-; Ferronnays. Au moment de sa mise en vente, M. de Gobineau se
+; la Ferronnays. Au moment de sa mise en vente, M. de Gobineau se
 trouvait en Perse, Mais, par lettre, il avait confié à sa femme le
 soin de chercher une propriété, recommandant surtout que ce ne
 fût pas « une maison à contre-vents verts ». Le château de Trie
 est proche de Gisors, et fut signalé à la comtesse de Gobineau par
-une amie qu'elle avait dans cette ville. Ce domaine lui plut. Elle
-en 1857. (Renseignements inédits)
+une amie qu'elle avait dans cette ville. Ce domaine lui plut. Elle l'acheta en 1857. (Renseignements inédits)
 (2) Voir la lettre du 24 août 1878 au prince d'Eulenburg. — Bayreuther Blätter, IX,
 
 la vie et les prophéties du comte de Gobineau
@@ -4623,8 +4735,7 @@ définitif de chimérique, (1)
 Chimérique! tel est bien le reproche que M. de
 Gobineau était destiné à rencontrer sur tous les
 domaines. — En 1859, il avait eu des démêlés avec
-le Journal asiatique, à propos de ses premières
-avait servi de conciliateur. Et parlant de M. de Gobineau, l'érudit M. de Mohl avait dit à Mérimée:
+le Journal asiatique, à propos de ses premières lectures d'inscriptions assyriennes. Prosper Mérimée avait servi de conciliateur. Et parlant de M. de Gobineau, l'érudit M. de Mohl avait dit à Mérimée:
 
 Je désire bien ardemment qu'il prouve [son dire] et nous
 délivre du scythique, mais qu'il le prouve en donnant sa
@@ -4667,6 +4778,8 @@ Rappelé d'Athènes en 1868, M. de Gobineau fut
 
 envoyé à Rio-de-Janeiro, et quitta fort à regret la
 
+(1) Lettre du 16 mai 1864.
+
 [p. 199] Grèce. En voyage, il aimait l'émotion qui surgit du
 passé accumulé dans les paysages. Ce goût de l'histoire, de son mystère, avait fait pour lui, des terres
 d'Orient, « une région qu'on ne saurait, dit-il, comparer à aucune autre ». Au début de Trois ans en
@@ -4694,7 +4807,9 @@ au Brésil, et, par suite, il s'y déplut. Sa sensibilité
 se refusait à sympathiser avec les beautés vierges
 et vides du Nouveau-Monde. (2) Ces paysages sans
 
-— (Malte. — Alexandrie).
+—
+
+(1) I, I. (Malte. — Alexandrie).
 
 (2) Plus tard, il écrira dans la Vie de voyage: « On a comparé
 l'aspect de Constantinople à celui de Naples. Quel rapport entre
@@ -4723,7 +4838,8 @@ domaine du passé le plus grand, que peuplent à jamais les souvenirs, les subli
 achevé des paysages anonymes et muets en face d'un spectacle si parlant? »
 
 (1) Biographie de la seconde édition de l'Essai.
-Lettre d'avril 1870.
+
+(2) Lettre d'avril 1870.
 
 [p. 201] cher les nations modernes aux races d'autrefois,
 peut-être ne voyait-il point de possibilité que le sang
@@ -4823,6 +4939,8 @@ l'écrire, des ressources variées que lui avaient procurées les contrées d'Or
 La vision qu'il avait eue des paysages de l'Iran
 lui assurait, tout d'abord, un enviable privilège: elle
 l'autorisait à situer, en voyageur attentif et artiste,
+
+(1) Deux volumes in-octavo, Pion, 1869.
 
 2) Voir la Préface d'Amadis. — Toutefois, le début de l'ouvrage
 a dû être composé lors du second séjour de M. de Gobineau en
@@ -5021,7 +5139,7 @@ De là son goût pour Hérodote. On a cruellement
 reproché à ce vieil écrivain sa curiosité accueillante
 à tant de fables étranges ou saugrenues:
 
-au ciel,
+Plût au ciel,
 
 s'écrie M. de Gobineau;
 qu'il eût été plus crédule et plus superstitieux
@@ -5179,7 +5297,7 @@ Il nous reste à parcourir ce « travail supérieur »
 de son esprit.
 
 L'histoire de l'Iran présente, au dire de M. de
-Gobineau, un tableau bien « propre à nous intéresser, car elle montre pour ainsi dire l'image de nos
+Gobineau, un tableau bien « propre à nous intéresser, car elle montre pour ainsi dire l'image de nos propres destinées ». (1)
 
 Tout d'abord, elle fait apparaître un « développement illimité de la liberté individuelle », comparable à l'esprit d'indépendance qui plus tard
 animera les Goths, les Franks, les Lombards, ancêtres aryens de notre civilisation européenne:
@@ -5190,9 +5308,9 @@ dans des limites assez restreintes.
 Quand l'invasion assyrienne renversa cette organisation
 libre de l'Iran, la doctrine de la raison d'Etat, le besoin de
 l'ordre, l'apothéose de l'administration envahirent les Pays
-purs.
+purs. (2)
 
-VI, 5. — (Fin de l'histoire des Iraniens).
+(1) VI, 5. — (Fin de l'histoire des Iraniens).
 
 (2) VI, 5. — (Fin de l'histoire des Iraniens).
 
@@ -5269,7 +5387,7 @@ action, donnent le goût de la trahison à ceux qui
 servent et exercent par habitude toutes les perfidies.
 Les grands accueillent, sollicitent l'ambition légitime d'Alexandre, et tout s'écroule. »(4) Ce dernier
 
-6. — (Traditions sur la mort de Cyrus).
+(1) III, 6. — (Traditions sur la mort de Cyrus).
 
 (2) IL, 6. — (Traditions sur la mort de Cyrus).
 
@@ -5315,9 +5433,9 @@ entre nous et les dominateurs de l'Iran. (4)
 Tel est le « schéma » de Y Histoire des Perses. Il
 
 vous appartient de corriger, en la lisant, les simpli-
-(i) 6. — (Traditions sur la mort de Cyrus).
+(i) III, 6. — (Traditions sur la mort de Cyrus).
 
-(2) 6. — (Traditions sur la mort de Cyrus).
+(2) III, 6. — (Traditions sur la mort de Cyrus).
 
 (3) VI, 5. — (Fin de l'histoire des Iraniens).
 
@@ -5366,6 +5484,8 @@ Les livres de notre premier groupe vont nous
 montrer un Gobineau en train de se renouveler et d'apprendre. Grâce à eux, nous prendrons sur le fait sa curiosité instinctive, et nous
 la verrons lui ouvrir des portes inconnues sur
 l'immensité…
+
+(1) Préface A''Amadis.
 
 [p. 227] Nous le verrons ainsi devenir un homme, prendre
 de la maturité.
@@ -5423,7 +5543,11 @@ naître, avait besoin de l'âge et se trouve jeune dans la
 vieillesse.
 
 Lorsqu'il écrivit sur le tard cette page si sereine
-et si haute, je suis tenté de croire que M. de [p. 229] Gobineau n'était pas sans songer quelque peu à lui-même. Lui aussi, dans les tourments d'une vie
+et si haute, je suis tenté de croire que M. de Gobi-
+
+(1) Renaissance, V, scène finale.
+
+ [p. 229] Gobineau n'était pas sans songer quelque peu à lui-même. Lui aussi, dans les tourments d'une vie
 moins bien récompensée, il avait constamment
 essayé de se prendre à toutes les anfractuosités de
 la nature. Lui aussi, dans un âge avancé, il sut
@@ -5471,7 +5595,9 @@ de son tempérament qu'il va nous montrer ne sont
 plus les mêmes qui, dans l'Æssai, avaient forcé notre
 regard.
 
-— (La Nation).
+—
+
+(I) II, I. (La Nation).
 
 [p. 231] Je viens de vous dire ses dispositions à l'égard
 des peuples qu'il observe. D'autre part, nous savons
@@ -5494,7 +5620,7 @@ un scrupule le prend, — il ajoute:
 
 Encore une fois, ce n'est pas beau. Mais est-ce laid? Est-il
 rien de laid dans la nature? Tout y a un sens, partant une
-beauté.
+beauté. (3)
 
 Telle sera sa double attitude à l'égard des hommes et de la nature, en voyage: découvrir, admirer,
 comprendre. Rien n'est insignifiant, rien n'est laid
@@ -5504,7 +5630,9 @@ dans le monde. C'est au penseur, à l'artiste, de
 
 (2) Hachette, 1861.
 
-— (La Traversée).
+—
+
+(3) I, I. (La Traversée).
 
 [p. 232] révéler le sens et la beauté qui se cachent dans tous
 les fragments de l'univers.
@@ -5675,7 +5803,7 @@ tomber les voûtes, et souvent aussi elles ne résistent pas.
 Car, bâties en briques crues en beaucoup d'endroits et
 cimentées à la grosse, elles s'écroulent avec fracas, surtout
 aux approches du printemps, et on ne peut nier qu'elles
-n'écrasent et là quelques causeurs. Mais c'est un accident considéré avec beaucoup de philosophie, et on ne voit
+n'écrasent çà et là quelques causeurs. Mais c'est un accident considéré avec beaucoup de philosophie, et on ne voit
 pas que personne en soit contrarié ni préoccupé.
 
 Voici comment la journée d'un Persan se passe: une
@@ -5734,7 +5862,8 @@ textes cunéiformes, chaque fois d'une façon toute différente,
 mais toujours avec un succès égal, et lut le même texte de
 sept manières différentes, de droite à gauche, de gauche à
 droite, de haut en bas, de bas en haut, diagonalement de
-droite à gauche, diagonalement de gauche à droite, et enfin
+droite à gauche, diagonalement de gauche à droite, et enfin symboliquement... (1)
+
 Ceci demande une explication brève.
 (1) Grande Encyclopédie. — (Article Cunéiformes).
 
@@ -5806,7 +5935,7 @@ faciles, mais de moindre profit. Et on comprendrait, dès lors, cette variabilit
 lecture qui scandalise M. Oppert.….
 En s'engageant dans ces études proprement cabalistiques, où l'avait peut-être encouragé et aidé son
 savant ami le rabbin Mulla-Lalazar, M. de Gobineau ne méconnaît pas qu'il « tient la main d'une
-science décriée « tout-à-fait propre à effrayer
+science décriée « (1) et tout-à-fait propre à effrayer
 (1) IV, 1. — « Il n'est pas jusqu'à Spinoza qui n'en ait médit,
 et Spinoza pourtant en a vécu. »
 
@@ -6224,7 +6353,7 @@ extrême qu'il prit à approfondir la doctrine du Bäb,
 — où il rencontrait une mixture de traditions asiatiques et d'innovations occidentales, — et à la ramener en Europe, où il ne lui était pas démontré qu'elle
 ne saurait pas un jour faire son chemin... Réciproquement il lui plut, — dans le même esprit, — de
 traduire en persan le Discours sur la méthode et de
-procurer à ses hôtes asiatiques le « chef-d'œuvre de
+procurer à ses hôtes asiatiques le « chef-d'œuvre de Descartes »...
 
 M. de Gobineau aurait pu tout aussi bien leur
 
@@ -6248,8 +6377,7 @@ que rapprochant les mots hyy, vivre, et wehy, « exprimer
 prononcé que vivre ou parler supposait la pensée, mais la
 conséquence qu'ils en tirent est celle-ci: que Dieu étant
 l'existence par excellence, l'existence unique, il est, en même
-(1) Cette traduction du Discours sur la Méthode figure au petit
-(Imprimés): « DESCARTES, Le livre de la Méthode.— Traduction persane. — In-4°, maroquin rouge. »
+(1) Cette traduction du Discours sur la Méthode figure au petit catalogue de la Collection de M. de Gobineau, sous le n » 26 (Imprimés): « DESCARTES, Le livre de la Méthode.— Traduction persane. — In-4°, maroquin rouge. »
 
 [p. 259] temps, l'unique pensée et l'unique parole, ce qui ne va pas
 au résultat cherché par Descartes. Aussi, ne fût-ce que pour
@@ -6309,7 +6437,7 @@ leur sympathie, non pas suivant la mesure de l'élan quon
 y remarquera vers l'exactitude, mais suivant la minutie de:
 
 [p. 261] la recherche attachée à quelque point négligé jusqu'alors, et
-que sa subtilité permet de faire, sinon même entrevoir, au
+que sa subtilité permet de faire, sinon même entrevoir, au moins rêver, (1)
 
 Je vous ai montré aujourd'hui M. de Gobineau en
 train d' « apprendre », puis de « rêver ». — Dans
@@ -6349,7 +6477,9 @@ historique, page 295. — Il avait paru à M. Ernest Seillière que les
 théories de ce roman historique étaient la marque de son antériorité par rapport à l'Essai. M. Seillière ne se trompait point, et
 veut bien m'informer que M. Schemann, consulté par lui, a entièrement confirmé sa conjecture.
 
-(3) Mérimée, lettre de Cannes, 13 janvier 1869: « Jai Aphroëssa.
+(2) Paris, Maillet, 1869.
+
+(3) Mérimée, lettre de Cannes, 13 janvier 1869: « Jai lu Aphroëssa.
 Vous savez que je ne suis pas juge en matière de poésie, ainsi ne
 faites aucun cas de mes critiques, ou plutôt de ma critique,
 car je n'en ai qu'une. Vos petits poèmes sont bien composés,
@@ -6406,9 +6536,11 @@ voyageur.
 Souvenirs de voyage; Céphalonie, Naxie et Terre-Neuve... (1) Tel est le titre négligent de son premier
 recueil de nouvelles. — Et c'est seulement en sous-titre qu'il donne leurs noms aux trois récits situés
 dans les pays qu'il venait de voir: Le Mouchoir
-rouge; Akrivie Phrangopoulo; et la Chasse au
+rouge; Akrivie Phrangopoulo; et la Chasse au caribou.
 
 De l'avis unanime des « gobiniens », la plus
+
+(1) Paris, Maillet, 1872.
 
 [p. 269] accomplie de ces trois nouvelles est Akrivie
 Phrangopoulo (1).
@@ -6438,9 +6570,9 @@ ce sont toujours de grandes dames, et du passé, il leur
 (1) Cette nouvelle est datée de Pâtissia, août 1867.
 
 la vie et les prophéties du comte de Gobineau
-[p. 270] demeure comme le suprême raffinement interdit aux parvenues, une sérénité charmante et un sourire adorable.
+[p. 270] demeure comme le suprême raffinement interdit aux par- parvenues, une sérénité charmante et un sourire adorable.
 
-En vue de ces îles désertées, voici venir une corvette anglaise. Elle s'arrête à Naxie, pour une avarie:
+En vue de ces îles désertées, voici venir une corvette anglaise. Elle s'arrête à Naxie, pour une a avarie:
 à réparer. Le commandant, Henry Norton, est un
 joli Anglais de trente-trois ans, « parlant peu, songeant beaucoup, rêvant assez », et présentant « ce
 mélange, si commun chez ses compatriotes, d'esprit
@@ -6561,8 +6693,7 @@ de Silva à Buenos-Ayres, lacinta à Santiago, Marianne
 
 [p. 274] Ackerbaum dans un des ports de la Baltique; en vérité, en
 vérité, il avait aimé tout cela, plus ou moins, mais il avait
-aimé; il avait espéré, il avait cru, il s'était agité, il avait eu
-réelle; tout cela n'était plus que cendres, mais il avait aimé,
+aimé; il avait espéré, il avait cru, il s'était agité, il avait eu plaisir, peine, peur, ennui, douleur, joie intense, tristesse réelle; tout cela n'était plus que cendres, mais il avait aimé,
 et ces cendres se réunissant dans un nouveau foyer servaient maintenant à le rendre plus chaud, et au milieu,
 dessus, d'un nouveau bois, d'une nouvelle flamme et plus
 haute de beaucoup que toutes celles qui lavaient jadis
@@ -6632,7 +6763,7 @@ cette belle fille n'est qu'une magnifique créature
 âme, bien digne d'être son initiatrice à une vie
 meilleure et plus libre », — Norton décide de la soumettre et de se soumettre lui-même à l'épreuve
 d'une partie en mer: il propose à ses hôtes d'aller
-voir sur sa corvette le volcan nouvellement apparu
+voir sur sa corvette le volcan nouvellement apparu à Santorin.
 
 Cette épreuve, comme vous allez voir, tourne
 entièrement à l'avantage d'Akrivie Phrangopoulo.
@@ -6651,7 +6782,7 @@ d'Akrivie, et ce fut en riant du meilleur cœur qu'elle accepta
 l'empressement joyeux des officiers à la conduire dans l'embarcation.….
 
 Après la visite de l'île, on repart, et, en route, la
-nuit venue, on voit poindre à l'horizon une clarté
+nuit venue, on a voit poindre à l'horizon une clarté
 rouge : —
 
 Voilà le volcan de Santorin! dit Norton en étendant le
@@ -6931,6 +7062,8 @@ discours qu'il doit avoir lu l'Essai sur l'inégalité:
 fils de roi, c'est tout autre chose que d'être un roi. Un roi!
 mon Dieu, un roi, la plupart du temps c'est un souvenir, un
 
+(1) Les Pléiades, I, 2.
+
 [p. 287] idéal; rarement peut-on reconnaître dans une personne
 humaine revêtue de ce titre la réalité du fait, au sens du
 moins que les anciens assumaient sur ce mot suprême;
@@ -6987,8 +7120,7 @@ cents cerveaux bien faits et cœurs bien battants?
 — Votre calcul me paraît fortement exagéré, objecta
 Conrad Lanze. —
 
-Peste! s'écria Laudon, et tous les millions qui restent,
-qu'en faites-vous?
+Peste! s'écria Laudon, et tous les millions qui restent, qui' qu'en faites-vous?
 
 — Ce que j'en fais? répliqua Wilfrid, et sa voix prit le
 mordant de l'invective; ce que j'en fais? Mais regardez
@@ -7070,6 +7202,8 @@ Découvrir et caractériser l'élite, — je vous le disais au
 premier jour, — voilà la clef de toutes ses investigations et de tous ses travaux. Mais la nouveauté
 que je tiens pour incontestable, c'est que l'auteur
 de l'Essai accepte désormais de glorifier, non
+
+(1) Les Pléiades, I, a.
 
 [p. 291] plus les mérites nécessaires et collectifs de certains
 groupes ethniques privilégiés, — mais les mérites
@@ -7213,13 +7347,12 @@ Tôt ou tard, — chez Gobineau ou chez Nietzsche,
 Et, dans cette Renaissance qui suit les Pléiades
 de Gobineau, nous attendions presque cette page
 dont l'accent nietzschéen a frappé tous ceux qui ont
-su la lire, et qui pourrait être signée par l'auteur
-d'Au delà du bien et du mal.
+su la lire, et qui pourrait être signée par l'auteur à' d'Au delà du bien et du mal.
 
 (C'est le pape Alexandre VI, s'adressant à Lucrèce Borgia, veuve par le crime de son propre frère, et
 la relevant de sa détresse.)
 
-ALEXANDRE
+ALEXANDRE VI
 
 Les affaires m'obligent à quitter Rome pour quelque
 temps. Vous y resterez; vous y tiendrez ma place. La conduite du gouvernement sera remise à vos mains; vous seule
@@ -7334,7 +7467,7 @@ J'ai aussi isolé pour vous certain dialogue entre
 Raphaël et une dame, dans un jardin, qui me
 paraît incomparable. Mais avant de vous le lire, je
 dois prendre soin de vous avertir que.je me suis
-permis d'y faire et là des coupures, de le réduire et
+permis d'y faire çà et là des coupures, de le réduire et
 d'en élaguer tout ce qui m'a paru un peu boursouflé
 ou traînant, afin de vous montrer comme en un raccourci les beautés propres à ce livre:
 
@@ -7342,11 +7475,18 @@ ou traînant, afin de vous montrer comme en un raccourci les beautés propres à
 décerner des éloges outrés, qu'il ramène à leur vraie
 mesure.)
 
+RAPHAËL
+
 Tu te trompes. Je n'ai jamais, par moi seul, reconnu ce
-qu'il fallait trouver. Quelqu'un m'a toujours montré ma
+qu'il fallait trouver. Quelqu'un m'a toujours montré ma route...
+
+(1) Renaissance, V. — (Venise).
 [p. 301] roule...
 
 Que voulez-vous dire?
+
+RAPHAËL
+
 Si je n'étais sorti un jour, pour n'y plus rentrer, de l'atelier du Pérugin, de ma vie je n'aurais compris que ce qu'il
 me montrait. Quand je fus à Florence, la vue du Masaccio
 me révéla ce que je n'aurais jamais deviné sans ce maître;
@@ -7359,6 +7499,9 @@ t'a remis entre les mains y a fructifié; tu sais plus que le
 Pérugin, plus que le Masaccio, plus que Léonard, plus que
 tous les autres ensemble, et tu commences la vie. L'univers
 apprendra de toi, et tu n'apprendras plus rien de personne.
+
+RAPHAËL
+
 Tu te trompes encore. J'apprendrai toujours, et de tout
 le monde. Veux-tu que je te confesse en quoi je me considère
 peut-être comme plus heureux que mes devanciers? C'est
@@ -7382,10 +7525,18 @@ suis, si tu veux, la sagesse et le goût éclairé; mais je ne
 suis pas la profondeur, et surtout je ne suis pas le sublime.
 LA DAME
 Qui donc est l'un et l'autre?:
+
+RAPHAËL
+
+Michel-Ange.
+
 Michel-Ange? Cette âme sombre, triste, étroite, obscure,
 tourmentée?.. Vous n'y pensez pas, Raphaël! Un tel homme
 vous être comparé!.… Quelle fantaisie de modestie vous
 prend à cette heure?.….
+
+RAPHAËL
+
 Si je n'avais copié comme son élève, comme le plus
 attentif et le plus humble des élèves, l'inimitable carton de
 Pise; si mon oncle Bramante, en me faisant pénétrer secrètement dans la Sixtine, ne m'eût donné ce bonheur inappréciable de contempler les créations de cet homme tout-puissant, je ne serais pas ce que je suis, je ne pourrais seulement
@@ -7404,7 +7555,12 @@ pas, je ne me fais pas plus petit, et j'ai, par-dessus Michel-Ange et bien d'aut
 pas et qui vaut mieux, à elle seule, que tout ce qu'ils possèdent.
 LA DAME
 Je la connais, je la vois, je la respire !
+
+RAPHAËL
+
 Et laquelle, donc, je te prie? Est-elle si apparente?
+
+LA DAME
 
 Oh! comme elle l'est! Comme elle éclate dans tes regards,
 comme on la reconnaît dans ta contenance, dans cette grâce
@@ -7414,7 +7570,11 @@ mon Raphaël, c'est d'être heureux. (1)
 Ce qui a surtout manqué peut-être à l'auteur de
 la Renaissance, ce furent les dons de Raphaël: il lui
 a manqué d'être un « ordonnateur il lui a manqué
-aussi d' « être heureux ».
+aussi d' « être heureux
+
+(1) Renaissance, III. — (Rome).
+
+ ».
 
 L'Histoire d'Ottar Jarl, pirate norvégien, conquérant du pays de Bray, en Normandie, et de sa
 descendance, — dont je vais aujourd'hui vous entretenir, — est le dernier livre de M. de Gobineau qui aït
@@ -7465,7 +7625,7 @@ inconséquences. »
 fâche, comme si on l'avait trompé. Les comtes de
 Gobineau ne descendent point du pirate Ottar Jarl,
 
-(1) Ottar Jarl, 8. — (Mathieu de Gournay: suite).
+(1) Ottar Jarl, II, 8. — (Mathieu de Gournay: suite).
 
 la vie et les prophéties du comte de Gobineau
 [p. 310] il le jure! Et sur cette belle découverte, il jette le
@@ -7558,7 +7718,7 @@ Sur ces premiers temps de leur intimité, il nous:
 transmet ce souvenir:
 
 Gobineau venait de terminer la Valkyrie, un de ses plus
-beaux bustes. Les regards enflammés de la Valkyrie [p. 313] plongent autour du Walhalla. Peut-être appelle-t-elle Ottar
+beaux bustes. Les regards enflammés de la Valkyrie [p. 313] plongent autour du Walhalla. Peut-être appelle-t-elle Ottar Jarl!...
 
 L'histoire de ce héros du Nord, qu'il honorait comme le
 chef de ses ancêtres, absorbait alors Gobineau.
@@ -7576,7 +7736,7 @@ les îles rocheuses.
 Je le questionnai du regard.
 
 — Oui, reprit-il avec une conviction absolue et grave,
-c'est d'ici que je sors, — je le sens!(1)
+c'est d'ici que je sors, — je le sens!(1) ! (1)
 
 Quel était le sens de cette conviction « absolue et
 grave », que sut discerner le prince d'Eulenburg?
@@ -7613,6 +7773,8 @@ désigner Ottar Jarl comme « le plus précieux de ses
 précieux ancêtres ». Car, en ce pirate, tel du moins
 qu'il reconstituait sa figure, — il imaginait découvrir les trois dominantes préférées de sa propre
 
+(1) Les Pléiades, I, 2.
+
 [p. 315] nature: savoir, l'activité d'esprit, la patience
 obstinée, et la passion de l'indépendance. (1)
 
@@ -7639,7 +7801,7 @@ une valeur dont on n'avait jamais eu idée.
 
 L'écusson d'armes devint pour chaque gentilhomme une
 
-1. (LX° siècle.) — « Dans la personnalité d'Ottar on relève
+(1) I, I. (IX' siècle.) — « Dans la personnalité d'Ottar on relève
 facilement trois traits bien prononcés, et il importe de les graver
 ici dès le début, car on les reconnaîtra l'un ou l'autre, sinon tous les
 trois, dans la plupart de ses descendants, etc. »
@@ -7748,7 +7910,7 @@ progrès de « cet étranger », — je veux dire le roi,
 passent à l'état, fort inférieur, de « vassaux riches
 
 Ce qui chez Ottar n'avait été que l'exercice pur et simple
-du droit, et qui était devenu pour Hugues non seulement
+du droit, et qui était devenu pour Hugues III non seulement
 le droit, mais le devoir d'honneur, ne constituait plus
 chez le dernier maître de Gournay et chez son fils qu'une
 prétention, et la plus malheureuse des prétentions, puisque
@@ -7939,7 +8101,7 @@ terre, possèdent leurs biens sans tenure, reconstituent ainsi en France une ari
 M. le marquis de La Tour du Pin-Chambly, auteur de cette étude fort curieuse, définit ainsi la
 noblesse véritable :
 
-Cest,
+Cest, dit-il,
 
 l'ensemble des familles qui, s'étant élevées à une
 situation considérée, s'y sont maintenues et s'y perpétuent.
@@ -8003,6 +8165,10 @@ libertés. Le titre de syndic ou grand-syndic d'Izon vint aux
 
 la vie et les prophéties du comte de Gobineau
 
+(1)
+
+(1) Ottar Jarl, III, lo. — (Etienne). 327
+
 [p. 328] C'est ainsi que les Gobineau devinrent comtes.
 
 Leur noblesse résultait donc, non d'un parchemin,
@@ -8018,7 +8184,7 @@ qu'il compose cette généalogie si étrange.
 
 Le ministre de France n'habitait point les rues
 élégantes de cette ville. Ce qu'il avait eu de fortune
-était en train de s'évanouir. Il demeurait modestement au second étage d'une maison voisine du
+était en train de s'évanouir. Il demeurait modestement au second étage d'une maison voisine du port.
 
 Cest que le prince d'Eulenburg lui fit sa première visite. (1) Des souvenirs rapportés de Perse et
 de Grèce ornaient cet appartement. Des divans très
@@ -8087,7 +8253,7 @@ Wagner. — J'éprouve en poésie, disait-il, ce que
 Wagner a traduit en musique... Comme lui, je veux
 unifier le sens et la forme! (x)
 
-C'est à Rome, en 1876, que M. de Gobineau entrevit pour la première fois Wagner, comme il terminait ce grand voyage où le Gouvernement français lui avait permis d'accompagner l'empereur
+C'est à Rome, en 1876, que M. de Gobineau entrevit pour la première fois Wagner, comme il terminait ce grand voyage où le Gouvernement français lui avait permis d'accompagner l'empereur dom Pedro. (2)
 
 Au retour, il s'arrêta à Paris, où il apprit sa disgrâce. On lui demanda sa démission, et on osa
 même lui enjoindre de regagner son poste sans s'arrêter en route, sous peine de perdre ses frais de
@@ -8357,13 +8523,10 @@ quelques semaines en Auvergne. au château de Chaméane, chez madame la comtesse
 il quitta Chaméane pour se rendre à Pise; son ami
 
 la vie et les prophéties du comte de Gobineau
-[p. 340] le comte Sanvitale l'y attendait. Le 12 octobre
-il s'arrêtait à Turin, et descendit à l'hôtel Liguria.
+[p. 340] le comte Sanvitale l'y attendait. Le 12 octobre 1882, il s'arrêtait à Turin, et descendit à l'hôtel Liguria.
 
 Voici le récit de la journée du 13 octobre, où il
-mourut, tel que je le copie dans une lettre de la
-
-Pensez-vous que le pauvre Gobineau est mort à Turin,
+mourut, tel que je le copie dans une lettre de la princesse Wittgenstein Pensez-vous que le pauvre Gobineau est mort à Turin,
 dans une chambre d'hôtel... Le matin, il se sentit malade et
 prit du café. Il ne pouvait partir avant le soir à cause d'une
 combinaison de trains. Toute la journée, il ne put rien
@@ -8394,7 +8557,7 @@ douce! La mort délivre. La mort nous fait naître. La mort
 nous amène de la nuit au jour, du malheur et des peines au!
 bonheur et aux délices éternelles. Mais cette façon de mou-.
 rir n'est point belle et je suis chagrine de ce manque de:
-beauté...
+beauté... (1) 1
 
 Cet automne, j'étais à Turin et je suis allé au
 cimetière. Sous le portique circulaire qui est au

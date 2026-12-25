@@ -242,7 +242,7 @@ il faut habituer les enfants à faire les choses dont
 ils sentiraient la privation si elles n'étaient pas
 faites. Par exemple si les habits et les souliers pour
 sortir n'ont pas été nettoyés, on ne doit pas sortir
-sion n'a pas été chercher de l'eau et si on n'a pas
+si on n'a pas été chercher de l'eau et si on n'a pas
 lavé la vaisselle, on n'aura rien à boire. Surtout
 dans cette affaire, ne craignez pas le ridicule. Les
 neuf dixièmes de toutes les choses mauvaises dans
@@ -508,7 +508,7 @@ douce mère de Dieu.
 
 [p. 33] — Ma dame, répondit le clerc, la mort seule
 pourra m'empêcher de repasser par ici et de me
-souvenir de la prière que vous me faites si
+souvenir de la prière que vous me faites si bellement.
 
 Le lendemain, quand il partit, son hôtesse lui
 rappela sa promesse:
@@ -803,7 +803,9 @@ sommeillait l'ombre immense des hautes murailles
 [p. 46] d'un couvent bâti sur la falaise d'une île de granit.
 Beowulfe s'arrêta à la limite des arbres sur la lisière
 du pré: il entendit la voix légère de la nonnain qui
-appelait le passeur:
+appelait le passeur: Ohé... ho...
+
+L'écho répéta: Ohé... ho...
 
 Trois fois elle fit le même cri: personne dans
 l'ile n'y répondit. Le passeur était sans doute
@@ -993,7 +995,7 @@ champ, d'exhumer le chevalier. Le corps était lisse
 et coloré comme s'il eût été vivant: une telle paix
 était sur le visage du mort qu'il semblait seulement
 endormi; de sa bouche sortaient trois roses et
-chaque pétale était marqué du sceau de Marie:
+chaque pétale était marqué du sceau de Marie: A. M.
 
 Le chevalier fut enterré en terre bénie.
 
@@ -1196,7 +1198,7 @@ matin d'avril, quand les hirondelles montent en
 [p. 62] chantant vers le soleil. Le ménestrel disait de sa
 voix jeune et sonore:
 
-— Marie, étoile de la mer, joie des cieux, espérance du monde, clarté de l'aube, nef de salut,
+— Marie, étoile de la mer, joie des ci cieux, espérance du monde, clarté de l'aube, nef de salut,
 colombe de l'arche, rose mystique, lumière de la
 vie.
 
@@ -1220,7 +1222,9 @@ que sa musique monte à Dieu. Et pour la troisième
 fois, flamboyant comme l'épée de l'ange Gabriel, le
 cierge descend et se pose sur la viole de Pierre de Syglar. — Alléluia! de Pierre de
 
-[p. 65] Il y avait à Rome un jeune clerc patricien, de à
+[p. 65] Florence
+
+Il y avait à Rome un jeune clerc patricien, de à
 famille sénatoriale, nommé Césaire, dont l'âme fort
 pieuse était aux prises avec un tempérament très
 charnel: une dure lutte où le malin finissait toujours
@@ -1482,7 +1486,7 @@ Il fallait demander au pape Léon pourquoi il refusait de célébrer l'office di
 
 Depuis que notre Seigneur avait choisi Pierre
 pour être le chef de son Église, jamais scandale
-pareil ne s'était vu. Tout bas on murmurait le mot:
+pareil ne s'était vu. Tout bas on murmurait le mot: hérésie ».
 
 Les nobles de Rome se décidèrent à se réunir.
 L'un d'eux se leva et dit:
@@ -1648,8 +1652,7 @@ Mais la chienne ardente après eux:
 — C'est œuvre pie, une vipère!
 De l'écraser avec ses œufs.
 Hohé! souffleurs, ho! de l'haleine!
-Hohé! soufflons, ho! des poumons.
-bons gars, à bouche pleine.
+Hohé! soufflons, ho! des poumons. Soufflez, bons gars, à bouche pleine.
 Soufflions ce feu comme démons.
 J'ai beau souffler, j'y perds ma peine.
 Soufllez, soufflez. Qu'a-t-il ce feu?
@@ -1670,7 +1673,7 @@ Suspendu, comme une colombe
 Au bord d'une conque de mer.
 Écoutez! elle chante. Etrange
 Sur la mer sa voix retentit
-— Dors, mon amour! dors, pauvre ange!
+— Dors, mon amour! va dors, pauvre ange!
 Fais dodo, mon pauvre petit.
 Que ton père te vit si frêle!.…
 Mais ton père est perdu, chétif.

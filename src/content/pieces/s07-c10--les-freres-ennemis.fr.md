@@ -24,23 +24,31 @@ philologie byzantine...............:...
 
 Deuxième section. — Les Facultés des Sciences
 françaises et les Philosophische Fakultaeten d'Alle- TÉREATE
-— Remarques préliminaires...............
+— Remarques préliminaires............... 55
 
-français et enseignement
+I' Facultés et Écoles techniques 55
+
+2" P. C. N. français et enseignement
 
 Landwirthschaft et Économie agraire........ 56
 Doubles emplois à Paris, et assimilations............ 56, 20%
 Allemagne 1904. — Tableau statistique. — Facultés
 
 de philosophie; section des sciences mathématiques,
-physiques et naturelles; personnel enseignant. . 58 et 59 France 190%. — Tableau statistique. — Facultés des
+physiques et naturelles; personnel enseignant. . 58 et 59 France 190%. — 4. Tableau statistique. — Facultés des
 Sciences et Écoles spéciales; personnel enseignant. 6oet6r #0
-et » Mathématiques et astronomie.................
-Physique générale et appliquée........
+et » 61
+
+n. — Examen particulier 62
+
+1° et 2' Mathématiques et astronomie................. 62
+
+3° Physique générale et appliquée........
 63 4° Chimie........ 64 5° Minéralogie, géologie, paléontologie................
 Zoologie, anatomie comparée, physiologie com; ;
-Botanique et biologie végétale......................
-Anthropologie et ethnographie.....................
+Botanique et biologie végétale...................... 67
+
+8' Anthropologie et ethnographie.....................
 
 ni TABLE toi
 
@@ -157,7 +165,9 @@ A de ce cahier index.
 a en vente à la librairie des cahiers Me:
 Jérôme et Jean Tharaud, — Le Coltineur débile: l'Échafaudage, la Merveille, sur les routes, la Détresse........ deux francs
 ne — — la Lumière : le navire, le magicien, Timor, les ténèbres........ un franc 2 — — Dingley, l'illustre écrivain... un franc
-— — La légende de la Vierge, dans le
+— — 140
+
+La légende de la Vierge, dans le
 premier Cahier de Noël; cinq contes: du moine
 qui voulut voir Notre Dame; l'image; les trois
 roses de Notre Dame Sainte Marie; du cierge qui
@@ -293,7 +303,7 @@ A ce moment la porte s'ouvrit et Jean-Baptiste
 parut. —
 Voici votre fils, dit messer Guido.
 Elle se jeta sur l'enfant, le dévora de baisers.
-Comment n'avait-elle pas vu que Jean-Baptiste était
+Comment n'avait-elle lie pas vu que Jean-Baptiste était
 sa vivante image? N'avait-il pas ses dédains, ses
 colères muettes, cet amour natif des prières, des
 méditations et des choses de l'âme? Ami était le fils
@@ -570,7 +580,7 @@ les ruelles de la Fusterie. Ils se rallièrent, revinrent
 à l'assaut; les filles n'étaient déjà plus sur la place;
 les hallebardiers les poussaient vers la porte Baudet.
 Ami courut après sa maîtresse. Quand il arriva au
-rempart, la herse s'était levée sur la dernière
+rempart, la herse s'était levée sur la dernière ribaude.
 
 Pour voir encore une fois Marion, il monta dans
 
@@ -650,8 +660,7 @@ dans Saint-Pierre. Calvin, les joues creusées de
 rides, la bouche amère, le front et les tempes serrés
 dans sa calotte noire, lisait, de sa voix toujours
 puissante, les nouvelles qui lui étaient parvenues de
-ses églises: énumération monotone de martyres, —
-bûchers, femmes enterrées vives. Puis il se tut.
+ses églises: énumération monotone de martyres, — langues arrachées, pendaisons, membres roués, bûchers, femmes enterrées vives. Puis il se tut.
 On crut qu'il avait épuisé le martyrologe; un
 soupir sortit de toutes les poitrines; mais après un
 long accès de toux il reprit sa lecture et il raconta le
@@ -735,7 +744,7 @@ Auguste Comte. — Discours sur l'Esprit Positif.
 
 D' Paul Dubuisson. — La Morale théorique.
 
-— Herbert Spencer.
+— Frédéric Harrison. Herbert Spencer.
 
 Chaque volume, net 0 franc 60
 
@@ -1278,7 +1287,7 @@ cher que les autres, ou payer plus tard, beaucoup plus
 tard, si tard que ce dût finir par être dans l'autre
 monde. Les militants surtout se dépassaient dans cette
 émulation de zèle. Une conversation avec un militant
-commençait généralement ainsi: bien, mon pauvre
+commençait généralement ainsi: Eh bien, mon pauvre
 Péguy, comment que ça va marcher, ces cahiers. Un
 temps, puis: Alors tu penses vraiment que ça va marcher. Un temps, puis: Tu crois vraiment que tu as les
 qualités d'un bon administrateur. Un temps bref, puis:
@@ -1562,9 +1571,7 @@ aux mains du Comité central de la Ligue française
 pour la défense des Droits de l'Homme et du Citoyen,
 contre lequel il fallait s'inscrire, — une lettre, — personnelle? — de M. Gabriel Monod à M. Bouglé, je
 publiai, sans aucune hésitation, cette lettre, à sa place
-non concertée dans un dossier que l'on m'avait apporté
-
-Vrac.
+non concertée dans un dossier que l'on m'avait apporté en Vrac.
 
 Préalablement je pourrais opposer ici à M. Gabriel
 Monod, je pouvais lui répondre que pendant une affaire
@@ -1919,7 +1926,7 @@ entre l'officiel et le non-officiel; — et a vaut 3, puisque
 nous n'avons voulu considérer pour aujourd'hui et retenir que trois de ces groupes, trois de ces paires.
 
 Faisant donc jouer cette formule, que l'on eût dite
-autrefois de logique formelle, mais qu'aujourd'hui nous
+autrefois de logique formelle, mais cpi' qu'aujourd'hui nous
 dirons péremptoirement de logique mathématique, —
 
 on voit que je suis fou d'orgueil aujourd'hui, et que je
@@ -1938,7 +1945,9 @@ a) [p. 82] ou première combinaison élémentaire: opération
 personnelle publique officielle; exemples: quand
 “2 chef de gouvernement, qui est une personne, accomplit,
 en son office, un acte de son gouvernement, ou simplement quand un électeur qui n'est pas une bête va voter;
-: ou deuxième combinaison élémentaire: opération
+:
+
+b) ou deuxième combinaison élémentaire: opération
 personnelle publique non-officielle: quand un chef de
 gouvernement, qui est une personne, accomplit, en
 matière publique, une opération qui n'est pas officielle,

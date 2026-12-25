@@ -17,7 +17,9 @@ Dans les vingt et un cahiers de leur troisième série,
 année 1901-1902, nos cahiers ont publié: MEN ET
 — Charles PÉGUY. — compte rendu de congrès.
 — CHarLes PÉGUY.— vraiment vrai. — CHARLES AU
-Guizysse. — Les Universités Populaires et le ne
+Guizysse. — Les Universités Populaires et le mouvement ouvrier 1 »
+
+III-3.
 — Georges Sorel. — De l'Eglise et de l'Etat,
 ILI-6. — Jean HuGues. — la Grève. — trois actes... 1 »
 III-8. — Bernard-Lazare. — les Juifs en Roumanie. 2 »
@@ -26,8 +28,14 @@ UI-10. — les Universités Populaires 1900-1901.Paris à
 Jl-11. — Romain Rolland. — le 14 Juillet, — action
 populaire, — trois actes..............,.. »..........: ÉPUISÉ ;
 — CHar£es Pécuy. — Monographies.
-— Georges Sorel. — Socialismes nationaux...
-— ANATOLE FRANCE. — Gahiers de la Quin- À
+— Personnalités 1 »
+
+III-13. — JÉRÔME et Jean Tharaud. — Dingley,
+
+l'illustre écrivain 1 »
+
+III-14. Georges Sorel. — Socialismes nationaux...
+— 1 » III-15. ANATOLE FRANCE. — Gahiers de la Quin- À
 — Charles Péguy. — Les élections.............
 Ill-17. — cahier de courriers. — Félicien Challaye. —
 impressions sur la vie japonaise. — Edmond Bernus. —
@@ -222,8 +230,7 @@ seule fois à notre présente défense; et nous l'avertissons
 qu'en contrevenant à la disposition insérée au présent
 Article, il tombe dès le même instant dans un Cas réservé
 dans ce Diocèse, dont voici la teneur:
-Extrait du Rituel du Diocèse d'Orléans, page 93, Cas
-des Cas réservés.
+Extrait du Rituel du Diocèse d'Orléans, page 93, Cas 22 des Cas réservés.
 Un Maître ne doit tenir École que pour les Garçons, et
 une Maîtresse que pour les Filles. Lors donc qu'un Maître
 _enseigne des Filles, une Maîtresse des Garçons dans leurs
@@ -382,7 +389,7 @@ rédigés à l'approche et à l'occasion de la réunion des
 États-Généraux.
 
 La première École normale, créée sous l'inspiration et
-(30 octobre 1794), s'ouvrit à Paris le 1° pluviôse an III
+à la suite du rapport de Lakanal, le 9 brumaire an III (30 octobre 1794), s'ouvrit à Paris le 1° pluviôse an III
 (20 janvier 1795); elle fut fermée quatre mois à peine
 après son ouverture solennelle (26 floréal-15 mai 1795).
 D'autres écoles normales, appelées dans le Décret
@@ -431,14 +438,18 @@ par un jury d'instruction composé de trois membres;
 son sein par les pères de famille (Décret du 27 brumaire
 an III); d) Ils sont nommés:par les administrateurs du département sur la présentation des administrations municipales (Loi du 3 brumaire an III); e)
 Ils sont choisis par les maires et les conseils municipaux (Loi du 11 floréal an X).
-Jusqu'en 1808, la loi du 11 floréal an reste en:
+Jusqu'en 1808, la loi du 11 floréal an X reste en:
 . vigueur. Maïs, à partir de la promulgation du décret
 impérial du 17 mars 1808, portant organisation de
 l'Université, les instituteurs doivent être munis de
 
 [p. 20] l'autorisation d'exercer délivrée par le Grand-Maître de
 l'Université sur la présentation du recteur de l'Académie. L'autorisation peut toujours leur être retirée.
-— Sous LA RESTAURATION
+—
+
+IV.
+
+Sous LA RESTAURATION
 
 Pour les écoles fondées ou entretenues par les communes, les instituteurs sont présentés par le maire et le
 curé ou desservant. Si le maire et le curé ou desservant
@@ -447,8 +458,7 @@ examine les candidats présentés par chacun d'eux et
 donne son avis au recteur. Dans tous les cas, toute
 présentation d'instituteur doit être adressée au comité
 cantonal qui la transmet avec son avis au recteur,
-lequel donne l'autorisation d'enseigner (Ordonnance du
-février 1816).
+lequel donne l'autorisation d'enseigner (Ordonnance du 29 février 1816).
 
 S'il s'agit d'écoles fondées ou entretenues par des
 fondateurs ou par des associations, ces derniers présentent les instituteurs au comité cantonal. Après avis du
@@ -472,7 +482,7 @@ l'ordonnance du 16 juillet 1833 restent en vigueur
 jusqu'en 1858.
 
 Puis les instituteurs sont nommés par le comité
-d'arrondissement, les conseils municipaux consultés
+d'arrondissement, les conseils municipaux consultés (Loi du II janvier 1850).
 
 Ensuite, les instituteurs sont nommés par le conseil
 
@@ -608,7 +618,7 @@ a présidé à sa réalisation; mais, comme toute œuvre
 faite, si je puis dire, de pièces et de morceaux, d'éléments juxtaposés à des époques diverses et souvent
 assez éloignées les unes des autres, elle manque d'unité,
 
-de cohésion, d'harmonie, même et là de logique. Et
+de cohésion, d'harmonie, même çà et là de logique. Et
 puis, le temps a fait son lent travail de décomposition.
 Rien ne vieillit aussi vite qu'une institution scolaire;
 sans cesse, périodiquement, elle doit se transformer,
@@ -744,8 +754,7 @@ de prouver qu'il peut être l'égal, souvent aussi le supérieur de ceux qui, ju
 [p. 30] banquet, l'ont obligé à se tenir confiné dans les rangs
 et dans les occupations secondaires. Il ne veut pas être
 tout, non, mais il veut être l'égal de tous. Que l'on y
-prenne garde, aucun obstacle ne le rebutera, aucun
-ne le découragera; il a eu assez de force et de
+prenne garde, aucun obstacle ne le rebutera, aucun déboire ne le découragera; il a eu assez de force et de
 volonté pour résister aux mauvais conseils de révolte
 que lui ont parfois, et souvent même, donnés les partis
 politiques intéressés à sa perte; mais enfin il trouve que
@@ -912,8 +921,7 @@ on a vu, on voit toujours, des inspecteurs primaires,
 de leur autorité propre, sans ordre ni autorisation
 préalables, prescrire dans leur circonscription des
 mesures dont ils exigent l'application rigoureuse. Peut-être leurs instructions sont-elles très justes, très pratiques, peut-être même sont-elles de beaucoup supérieures
-à ce qui se faisait, à ce qui leur était ordonné parles
-règlements ou par leur chef direct? mais là n'est pas la
+à ce qui se faisait, à ce qui leur était ordonné par les règlements ou par leur chef direct? mais là n'est pas la
 question.
 
 Que n'ont-ils fait triompher leurs idées auprès de ce;
@@ -1193,7 +1201,10 @@ se mesurent sur ceux de ces établissements. »
 
 avons en elles « l'outil nécessaire pour faire face aux
 besoins et pour préparer l'avenir.. c'est l'adaptation,
-c'est l'aménagement intérieur dont il faut maintenant
+c'est l'aménagement intérieur dont il faut maintenant s'occuper. »
+
+Une incise l'enseignement privé
+
 S'il est nécessaire, dans l'intérêt de l'enseignement
 comme dans l'intérêt des enfants, que tous les instituteurs et que toutes les institutrices destinés à enseigner
 dans les écoles publiques reçoivent la même éducation
@@ -1283,7 +1294,8 @@ fonds les idées pédagogiques qu'il a développées et
 appliquées avec le succès que l'on sait? Ce m'était
 assurément pas dans les écoles publiques d'alors,
 toutes ou presque toutes dirigées par des congréganistes, qu'il avait trouvé en germe, ni même enveloppé
-dans sa gangue, le grain qu'il devait trier, choisir et
+dans sa gangue, le grain qu'il devait trier, choisir et ensemencer.
+
 Ce n'était pas davantage dans les écoles publiques;
 d'alors, que les dévoués et habiles collaborateurs dont
 il avait su s'entourer et s'inspirer à propos, avaient
@@ -1407,7 +1419,7 @@ Non, vraiment, le monopole est une arme trop dange5x;
 [p. 52] reuse, une arme à deux tranchants, avec laquelle peut
 se blesser et se tuer celui qui veut s'en servir. Ale
 4 réflexion, les vrais hommes de liberté, les vrais républicains, les vrais prévoyants ne peuvent-en vouloir.
-4 nouveau rôle, ce rôle si louable, les écoles privées
+D'ailleurs, il va de soi qu'en jouant à l'avenir ce nouveau rôle, ce rôle si louable, les écoles privées
 devraient être soumises à un contrôle plus fréquent à
 
 une surveillance plus attentive. L'inspection s'en fera: À
@@ -1477,7 +1489,8 @@ Les écoles normales qui, jusqu'à ce jour, ont menti à
 leur définition classique et à leur véritable destination,
 qui sont demeurées et qui demeurent toujours, surtout
 des « établissements d'instruction proprement dite
-», peuvent désormais devenir « des maisons d'éducation
+», peuvent désormais devenir « des maisons d'éducation professionnelle ».
+
 Elles seraient, à l'avenir, des écoles de pédagogie
 appliquée, de méthodologie comparée, dans lesquelles
 serait attribuée une très large place à la haute culture
@@ -1918,8 +1931,7 @@ De là, aussi, des tiraillements, des difficultés dans
 le service, des comparaisons parfois pénibles et toujours:
 regrettables pour le bon renom des écoles, parce
 
-[p. 69] qu'elles peuvent parvenir jusqu'aux élèves et même
-au dehors.
+[p. 69] qu'elles peuvent parvenir jusqu'aux élèves et même transpirer au dehors.
 Les deux écoles normales supérieures d'enseignement primaire, sont des créations de la Troisième
 République, des créations de Jules Ferry. Elles ont
 rendu de très grands services, en ce qu'elles ont permis
@@ -1990,7 +2002,7 @@ des établissements qui feraient double emploi et qui les
 priveraient, et qui les privent déjà, d'une partie de
 leur clientèle, peut-être la plus intéressante.
 
-[p. 71] sa Les professeurs qui enseigneraient dans les futures
+[p. 71] LES PROGRAMMES D ENSEIGNEMENT Les professeurs qui enseigneraient dans les futures
 
 écoles normales, devenues des Facultés primaires,
 
@@ -2436,7 +2448,8 @@ soit, cet essai n'en constitue pas moins une tentative;
 nouvelle. Elle a été suivie avec beaucoup d'intérêt;
 elle a donné lieu à de très vives polémiques, et ce ne
 fut pas toujours dans le camp féminin, même féministe,
-qu'elle a rencontré les plus ardents défenseurs, les plus
+qu'elle a rencontré les plus ardents défenseurs, les plus convaincus approbateurs.
+
 Je n'ai pas l'intention de discuter ici cette innovation,
 non que je redoute de prendre position et de dire toute
 ma pensée, mais parce que, vraiment, les éléments
@@ -2484,6 +2497,9 @@ s'il est difficile d'en demander l'application générale
 soit étendue à tous les grands centres.
 
 [p. 86] le grand État-Major de l'enseignement primaire
+
+Le Ministre
+
 A titre de simple observation, faisons remarquer
 combien est inexacte et injurieusement limitative la
 dénomination de Ministère de l'Instruction publique
@@ -2829,7 +2845,8 @@ autorisés pour la bien remplir, et par ses aptitudes
 professionnelles, et par sa haute valeur morale reconnue, et par la nature et la durée de ses services.
 Ces fonctionnaires seraient, naturellement, toujours
 
-choisis dans le personnel en activité de service, Directeurs départementaux de l'enseignement primaire,
+choisis dans le personnel en activité de service, Directeurs départementaux de l'enseignement primaire, Professeurs d'école normale. Inspecteurs primaires.
+
 Des indemnités spéciales seraient accordées pour ces
 
 missions temporaires; elles pourraient être calculées
@@ -2937,9 +2954,7 @@ lui toujours essentielles, d'où nouvel examen, nouvelle
 rédaction et finalement temps perdu, sans que, le plus
 souvent, le texte définitivement arrêté vaille mieux que
 le projet primitif, que la rédaction de premier jet.;
-Mais, voilà, il faut bien légitimer la hiérarchie des:
-
-titulaires et de diverses classes, rédacteurs, rédacteurs
+Mais, voilà, il faut bien légitimer la hiérarchie des: cadres: expéditionnaires stagiaires, expéditionnaires titulaires et de diverses classes, rédacteurs, rédacteurs
 principaux, sous-chefs, chefs... et j'en passe certainement.
 Et, comme toujours, dans notre chère Administration,
 chaque affaire parvenue au ministère, est d'abord
@@ -3228,8 +3243,7 @@ aborder franchement quelque jour. Et ce serait
 RENE aussi, un rapprochement significatif entre les trois ordres d'enseignement, en attendant l'époque qui
 A leur pénétration complète, dont la nécessité devient de
 jour en jour plus manifeste et que désirent de plus en
-plus tous les esprits sages et libéraux. FRE
-“20 nouveau Conseil, il sera aisé de les fixer.
+plus tous les esprits sages et libéraux. Quant aux attributions et à la composition de ce nouveau Conseil, il sera aisé de les fixer.
 Le Conseil Supérieur de l'Instruction Publique
 que je voudrais voir s'appeler désormais
 ait Le Conseil Supérieur de l'Éducation nationale
@@ -3362,6 +3376,9 @@ plus féconde, auront un plus grand souci de leur responsabilité, et deviendron
 les collaborateurs les plus précieux de leur chef.
 C'est la vie intense qui se manifestera dans toutes les
 écoles.
+
+2. — Avantages administratifs
+
 La nouvelle administration départementale de l''enseignement primaire, placée sous la direction d'un chef
 
 [p. 117] AVANTAGES SOCIAUX
@@ -3375,6 +3392,8 @@ ci-dessus, s'ajoutera donc l'unité d'action.
 
 Il nous semble difficile de souhaiter une organisation qui réponde plus complètement à l'intérêt de
 l'enseignement.
+
+3. — Avantages sociaux
 
 Ces avantages découleront de la tentative de décentralisation que marqueront ces réformes, tentative qui
 s'accentuera nécessairement lorsque seront modifiés les

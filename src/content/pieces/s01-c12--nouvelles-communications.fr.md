@@ -12,7 +12,7 @@ sont parvenues avant les vacances.
 
 Figurez-vous qu'après leur victoire de Paris les nationalistes veulent prêcher la croisade dans toute la province: deux d'entre eux, Gaston Méry et Barillier,
 
-ma-t-on dit, ont projeté de venir ici le dimanche r2août
+ma-t-on dit, ont projeté de venir ici le dimanche 12 r2août
 pour donner une conférence publique au théâtre. Le
 premier mouvement des camarades a été de s'écrier
 « Nous les conspuerons et ils ne parleront pas. » Mouvement qui partait évidemment d'un bon naturel, mais
@@ -58,7 +58,8 @@ l'Aurore avaient insérée en faveur du panorama Marchand; mais il y a des faits
 qui vous révolteront sans doute autant que je l'aiété. ni.
 En voici un: a Petite République a l'habitude d'annoncer tout au long les peines encourues par les grévistes …
 arrêtés; or elle s'est dispensée de le faire pour ceux de
-Chalon, bien que le total des peines distribuées ait dépassé vingt-sept mois de prison. Je lis dans les Temps
+Chalon, bien que le total des peines distribuées ait dépassé vingt-sept mois de prison. Je lis dans les Temps Nouveaux du 16 au 22 juin:
+
 Pozicr. — À Chalon-sur-Saône, les gendarmes chargeant
 brutalement la foule, un d'eux reçut une pierre. Immédias
 
@@ -120,8 +121,7 @@ et comme une des œuvres capitales de la littérature universelle. Le voilà enf
 présenté au public français; mais, depuis 1895, date de son
 De nparuion, il avait déjà été traduit en une vingtaine de
 langues ou dialectes; et sa vente, dès la première année,
-s'est chiffrée par un million d'exemplaires aux États-Unis,
-en Italie, 150.000 en Allemagne. Un tel engouement
+s'est chiffrée par un million d'exemplaires aux États-Unis, 40.000 en Italie, 150.000 en Allemagne. Un tel engouement
 dans des pays si divers doit avoir des causes profondes.
 Et, de fait, il se justifie par l'importance des questions en
 jeu, par une application singulièrement neuve des procédés
@@ -140,7 +140,7 @@ telles parties feront songer à l'éclat descriptif d'un Flaubert (festin au Pal
 à la rudesse d'un Kipling (mort de Néron), à la simplicité
 persuasive d'un Tolstoi (supplice de Pierre), au scepticisme supérieur d'un France (conversations de Pétrone): infinie fai
 var été de tons dont les contrastes s'unifient dans l'harmonieuse coulée du style de Sienkiewicz; variété infinie
-d'épisodes, qui fait de ce livre de 650 pages un livre trop FNHES
+d'épisodes, qui fait de ce livre de 650 pages un livre trop court à la curiosité captée du lecteur.
 Au courant de la plume j'ai corrigé une faute d'orthographe et plusieurs fautes de typographie. Je n'ai pas
 corrigé les fautes de français, parce que dans les classes
 [p. 22] de lettres je n'enseigne rien que les mathématiques. Je
@@ -182,10 +182,12 @@ que les superbes toiles du peintre Castellani qui constituent
 mystérieuses régions de l'Afrique dans toute sa saisissante
 réalité, c'est également une œuvre d'un haut intérêt artistique et le public ne se lasse pas de l'admirer.
 a lis dans la Petite République du vendredi 8 juin
-Le … La société de cette attraction nous communique la note
+Le … panorama Marchand
+
+La société de cette attraction nous communique la note
 suivante :
 Le très retentissant et très légitime succès du Panorama
-- … dehors de l'enceinte de l'Exposition, des imitations de la
+- … Marchand, au Trocadéro, devait inévitablement amener, en dehors de l'enceinte de l'Exposition, des imitations de la
 » Saisissante reproduction des étapes de la mission Congo-Nil.
 Le « Panorama Marchand » est le seul qui ait été officiellement admis par le commissariat général à l'Exposition
 et dont les curieuses toiles sont dues à M. Castellani, le
@@ -212,6 +214,9 @@ et soldats, qui demanderont à se rendre à Paris isolément
 et entièrement à leurs frais, pour visiter l'Exposition, pourront également obtenir les permissions nécessaires dans les
 conditions réglementaires.
 Je lis dans la Petite République du dimanche 10 juin
+
+A Madagascar
+
 Tous les jours, de neuf heures à onze heures du soir, sauf
 dimanche et jours fériés, les sous-officiers, caporaux et soldats des armées de terre et de mer, en uniforme, seront
 admis au Panorama de Madagascar, place du Trocadéro.
@@ -225,7 +230,7 @@ Je m'étais imaginé que c'étaient les bourgeois qui
 avaient de ces élégantes. Je m'étais imaginé aussi que
 nous n'étions pas du monde qui s'amuse,mais du monde
 qui s'ennuie et qui s'impatiente en attendant la révolution sociale.
-Je lis dans l'Aurore du dimanche juin:
+Je lis dans l'Aurore du dimanche 17 juin:
 C'est un spectacle vraiment impressionnant et d'un réel
 caractère artistique que celui du Panorama Marchand, où
 le peintre Castellani a représenté de si saisissante façon les
@@ -265,13 +270,14 @@ dagascar, place du Trocadéro, où sont reproduites avec une
 
 vérité frappante des scènes de vie africaine réellement sa
 
-Je lis dans La Petite République du mercredi 4 juillet: Diorama de la mission Marchand dit
-Bien qu'un public considérable ne cesse de défiler,
-avenue de Suffren (gare du Champ-de-Mars), devant les dix.
+Je lis dans La Petite République du mercredi 4 juillet: Diorama de la mission Marchand dit Fachoda
+
+Bien qu'un public considérable ne cesse de défiler, 16, avenue de Suffren (gare du Champ-de-Mars), devant les dix.
 toiles très intéressantes, l'administration désireuse de per
 mettre à tous de visiter le Diorama a fixé les prix d'entrée
 pour dimanche et jours fériés à o fr. 50. Les enfants et
-soldats ne paient que o fr.
+soldats ne paient que o fr. 25.
+
 Je lis dans la Petite République du jeudi 5 juillet:
 Pavillon du Champagne Mercier.
 Le nombre des personnes qui ont assisté aux séances
@@ -283,14 +289,14 @@ panorama représentant les célèbres caves de la maison
 Mercier, à Épernay.
 
 Je croyais que nous ne combattions pas moins l'alcoolisme des riches que l'alcoolisme des pauvres. Je lis
-dans la Petite République du même jeudi 5 juillet: ASE
+dans la Petite République du même jeudi 5 juillet: Le Diorama Fachoda
 Toutes les personnes qui descendent à la gare du Champ
 de Mars, avant d'entrer à l'Exposition, vont voir Fachoda,
 
 diorama de la mission Marchand, qui se trouve tout à côté,
 
 au numéro 16 de l'avenue de Suffren.: ont
-a C'est un spectacle fort instructif que tous les amateurs de A
+a C'est un spectacle fort instructif que tous les amateurs de toiles artistiques et de scènes de la vie sauvage ne peuvent manquer d'aller visiter.
 
 [p. 27] Je lis dans la Petite République du lendemain vendredi 6:
 Comme il fallait s'y attendre, le très retentissant et très
@@ -302,7 +308,11 @@ par le commissariat général. Chaque jour d'ailleurs, un
 public de plus en plus nombreux se presse devant les toiles
 de M. Castellani, le peintre de la mission Marchand.
 Je relis dans La Petite République du dimanche
-juillet
+
+8 juillet
+
+Un curieux panorama
+
 La Compagnie des grands vins de Champagne est la plus
 importante de toute la région champenoise; située au
 centre même des vignobles, elle possède les caves les plus
@@ -315,14 +325,16 @@ Mercier, on peut, tout en dégustant un excellent verre de
 champagne admirer le magnifique « Panorama des caves
 de la maison Mercier, à Epernay ».
 Je lis dans la Petite République du lendemain lundi
-juillet
+
+9 juillet
 Le diorama de la Mission Marchand dit Fachoda ne se
 trouve pas dans l'intérieur de l'Exposition, mais au 16 de
 l'avenue de Suffren, tout à côté de la gare du Champ de.
 Mars.
 Ce qui explique l'immense succès qu'il remporte, c'est l'exacdouzième et dernier cahier de la première série
 [p. 28] titude absolue avec laquelle sont reproduites les scènes
-sauvages et les paysages des rives de l'Oubanghi et du
+sauvages et les paysages des rives de l'Oubanghi et du Haut-Nil.
+
 ‘Je lis dans la Petite République du lendemain mardi - “4
 
 Le succès de l'Exposition est toujours pour le Panorama
@@ -352,8 +364,7 @@ livre de cochonneries, on a au moins le courage de dire
 See du moins on ne fait pas ou on ne laisse pas imprimer
 que c'est un roman social. Pourquoi pas de la sociologie? Toutes les tartufferies me dégoûtent. Au moins
 Vacher ne disait pas qu'il avait fait de la gynécologie.
-Je finis. Je lis dans la Petite République du jeudi
-juillet :
+Je finis. Je lis dans la Petite République du jeudi 26 juillet :
 FAN Au flot toujours montant des visiteurs au Diorama de
 Fachoda, 16, avenue de Suffren, on peut mesurer l'intérêt de
 cette attraction. Les dix immenses toiles qui racontent les
@@ -362,7 +373,8 @@ des premiers plans nature qui imposent la parfaite illusion
 de la chose vécue.
 ne” Den ai oublié. Je ne suis pas infatigable.
 JEAN TERRIER
-Mon cher ami, tu sais ma profonde et déjà vieille admiration pour Jaurès, dont les beaux articles m'ont ou- ni
+
+Dimanche matin 20 juillet 1900 Mon cher ami, tu sais ma profonde et déjà vieille admiration pour Jaurès, dont les beaux articles m'ont ou- ni
 “RES vert autrefois à la vie socialiste, à la vie. Plus que personne j'ai applaudi à sa belle campagne dans l'affaire.
 Depuis six mois environ ses articles non seulement ne
 me causent plus la même satisfaction, mais parfois me
@@ -401,7 +413,8 @@ des Fossés-Saint-Jacques. VER me
 très conscient, ancien notaire, M. André Thouvet, nous
 écrit une longue lettre. Nous la reproduisons parce que
 sans doute elle nous servira de base quand nous répondrons aux principaux arguments bourgeois
-Monsieur et cher concitoyen,
+Monsieur et cher concitoyen, en.
+
 J'ai lu vos cahiers avec intérêt, sans croire en aucune
 façon à leur action sur le public.
 Le milieu où nous vivons est ainsi bâti que je ne
@@ -468,10 +481,11 @@ dans un cadre parfait que la logique peut tracer, déter-
 
 [p. 33] — et préciser rigoureusement, mais que les faits
 feront éclater du premier coup.
-et la liberté — et je maintiens que la liberté est nécessaire
+
+Il y a incompatibilité absolue entre le collectivisme et la liberté — et je maintiens que la liberté est nécessaire
 à l'humanité.
 Je ne veux pas dire qu'il n'y ait rien à faire, loin
-de là. En 1869 nous fondions à Orléans une société coopérative n'a péri que devant l'indifférence absolue des
+de là. En 1869 nous fondions à Orléans une société coopérative qui n'a péri que devant l'indifférence absolue des
 ouvriers, plutôt hostiles même qu'indifférents.
 Il semble que depuis lors les idées — mettons sociétaires — ont progressé, quoique certaines écoles socia-,
 SANT listes les proscrivent comme n'étant propres qu'à énerver l'action socialiste.
@@ -584,10 +598,12 @@ envoyé dans un autre département pour y renouveler
 ses exploits. Et j'en conclus que l'idée a fait peu de
 
 [p. 37] chemin, car elle s'est heurtée dès ses premiers pas à un
-terrible obstacle: c'est l'horrible amoncellement de rancunes, de haines, d'amours-propres, d'intérêts personnels, de petitesses et de bêtises qu'on nomme la politi-
-si Mon cher ami,
-'Tn trouveras ci-inclus un mandat de cinq francs, qui,
-ai peur, ne pourra l'être payé qu'à la Poste centrale.
+terrible obstacle: c'est l'horrible amoncellement de rancunes, de haines, d'amours-propres, d'intérêts personnels, de petitesses et de bêtises qu'on nomme la politique locale.
+
+Paul et Lebel
+
+37, Albert street, Regent's Park, Londres, 24 juillet 1900 Mon cher ami,
+'Tn trouveras ci-inclus un mandat de cinq francs, qui, J'en ai peur, ne pourra l'être payé qu'à la Poste centrale.
 Tu te demanderas pom-quoi je n'envoie pas huit francs.
 
 C'est que je préfère envoyer deux fois cinq francs au
@@ -623,13 +639,14 @@ vous. Mais j'aime tes cahiers, parce que je suis encore
 plus provincial que les provinciaux.
 Très cordialement à toi,
 Perrusquier, par Vesoul (Haute-Saône)
-! Nous nous demandons ici à quoi peuvent bien servir
+!
+
+Mon cher Péguy, Nous nous demandons ici à quoi peuvent bien servir
 tes cahiers. Ils sont déjà passablement rasants. Toutes
 les petites histoires que tu te complais à nous conter
 me sont personnellement fort égales. Nous avions espéré
 au commencement qu'au moins ils serviraient à dire la
-vérité. Il n'en est rien. Tu fais comme les autres. Tune »
-dis que les vérités que tu veux bien dire. Voilà plus de
+vérité. Il n'en est rien. Tu fais comme les autres. Tune » ne dis que les vérités que tu veux bien dire. Voilà plus de
 six mois que Mirbeau a commencé dans la revue
 blanche à publier son immonde Journal d'une Femme
 de chambre, et tu n'as pas encore publié que C'était
@@ -696,7 +713,7 @@ une conférence organisée par les cléricaux — et où
 Marpaux a pris la parole — a été pour eux un effondrement. Cinq cents auditeurs sur cinq cent cinquante
 ont fait une ovation à Marpaux. Ce fut extraordinaire.
 Au revoir — bien à toi
-Thermes les Bourgues, jeudi 28 juin 1900 (r)
+Thermes les Bourgues, jeudi 28 juin 1900 (1) Mon cher Péguy
 J'ai le plaisir de t''annoncer la fondation d'une
 Bourgues sous le nom de Cercle Edgar Quinet —
 Quinet était Bourguessan. Tu enverras les cahiers au
@@ -757,8 +774,7 @@ linge blanc péniblement rincé. J'avais des nausées de
 colère. Je leur enlevai brutalement le livre des mains.
 Ils me regardèrent vagues, parce qu'ils ne savaient pas
 
-Mr) que j'étais rageur. Pourquoi lisez-vous? ça — Parce que
-connaissez pas M. Mirbeau. — Si monsieur. Même qu'il
+Mr) que j'étais rageur. Pourquoi lisez-vous? ça — Parce que c'est de M. Mirbeau. — Vous mentez. D'abord vous ne connaissez pas M. Mirbeau. — Si monsieur. Même qu'il
 est avec nous, puisqu'il est venu l'année dernière à la
 Tourbe-la-Grande avec le citoyen Pressensé faire une 1 VAN
 
@@ -985,7 +1001,8 @@ bien s'habituer tout de suite à ce que nous disions souvent
 la même chose, parce que c'est toujours la même chose, (Re
 
 [p. 51] On me dit que depuis ces commencements ceux des
-souverains qui étaient de bonne foi sont devenus
+souverains qui étaient de bonne foi sont devenus modestes.
+
 Pour, cause de difficultés le Comité général a été
 transféré en face, au 18, une boutique sur la rue. La
 séance du 35 juillet commença comme d'habitude. Le
@@ -1135,8 +1152,7 @@ général compliqué d'énervement, d'impatience et de
 capitulation. C'était l'heure où tous les soirs de Comité
 Jaurès, un peu fatigué d'avoir tant donné son âme et son me
 4 corps à l'action révolutionnaire depuis plus de dix ans,
-particulièrement épuisé des deux formidables efforts des grèves de Carmaux et de l'affaire Dreyfus, enfin;
-dans cette séance — enfin c'est l'heure où Jaurès,
+particulièrement épuisé des deux formidables efforts des grèves de Carmaux et de l'affaire Dreyfus, enfin; brisé à chaque séance de l'effort qu'il a donné à fond dans cette séance — enfin c'est l'heure où Jaurès,
 envahi de fatigue et inondé d'un renforcement de la *OSERS
 endresse habituelle qu'il a pour ses ennemis, — c'est
 donc l'heure où Jaurès commence à renoncer aux propositions qu'il a formulées lui-même au commencement
@@ -1430,9 +1446,8 @@ fait ou n'aura pas fait l'adhésion explicite? Et comput. ment distinguerons-nou
 une attestation ainsi conçue
 Se Je, soussigné,.… Jules Simon Weill,….. né à Paris le
 à. du Temple, déclare que je fais une adhésion explicite
-au programme commun à toutes les fractions du Parti
-Entente et action internationales des travailleurs;
-“el - ici le citoyen Dumanoir eut l'élégance, la suprême
+au programme commun à toutes les fractions du Parti Socialiste français Entente et action internationales des travailleurs;
+organisation politique - ici le citoyen Dumanoir eut l'élégance, la suprême
 élégance de réciter à haute et intelligible voix sans
 consulter son texte, comme l'écolier qui sait admirablement sa leçon: et économique du prolétariat pour la conquéte du
 pouvoir et la socialisation des moyens de production et
@@ -1474,7 +1489,7 @@ tous les ans pendant plusieurs jours.
 supprimer cet appel. Jamais les congrès nationaux n'au-
 LACS A. o;, [p. 67] « vont le temps d'examiner les cas individuels. C'est
 a peine s'ils peuvent effleurer les questions générales.
-. —Nous sommes l''émanation du Congrès. Nous n'avons
+. Isambert intervint —Nous sommes l''émanation du Congrès. Nous n'avons
 pas à diminuer son autorité souveraine. S'il n'a pas le
 temps de juger les cas individuels, ce sera de sa faute.
 Nous devons accepter qu'on les lui soumette en
@@ -1487,7 +1502,7 @@ douze mois, dit étourdiment le citoyen Lafargue.
 suspensif, c'est-à-dire que pendant tout le temps de
 l'instance le Juif bénéficiaire n'ait pas le bout de
 papier. — Parfaitement, répondit Dumanoir.
-A — Il serait préférable que cette attestation fût scellée
+Isambert intervint — Il serait préférable que cette attestation fût scellée
 d'un sceau officiel. Mais nous n'avons aucun sceau off-
 … — C'est vrai, dirent les assistants, effarés à la pensée
 soudaine qu'ils n'avaient aucun sceau officiel.
@@ -1506,7 +1521,9 @@ d'un grain nouveau, d'un aspect mystérieux, et nous
 ferons filigraner dans ce papier le sceau du Comité général du Parti socialiste français. Nous exigerons que
 les attestations soient données sur ce papier. —Pas
 d'opposition? C'est entendu.
-— Attendez, dit le citoyen Dumanoir. Il ne suffit pas
+— On partait.
+
+Attendez, dit le citoyen Dumanoir. Il ne suffit pas
 d'avoir décidé. Il faut nommer. Comment nommeronsnous dans nos procès-verbaux les citoyens qui auront
 obtenu l'attestation?
 — Nous les avons nommés les citoyens bénéficiaires,
@@ -1523,10 +1540,12 @@ citoyen Dumanoir. Et le citoyen Dumanoir, ner; Du
 réussite, écoutant sa propre parole, hâté de la hâte en-
 marchait infatigable.
 — Les citoyens parrains, bien. Le citoyen membre du
-te — Quand il y aura une citoyenne, recommença froidement le citoyen Jacob Isaac, nous aurons le citoyen
+Comité général… — Quand il y aura une citoyenne, recommença froidement le citoyen Jacob Isaac, nous aurons le citoyen
 
 [p. 69] — La citoyenne marraine. Entendu. Le citoyen membre du Comité général...
-— Il vaut mieux que ce soit toujours le même membre
+—
+
+Isambert intervint Il vaut mieux que ce soit toujours le même membre
 du Comité général qui soit préposé à la signature des,
 attestations. —
 Bien entendu. Comment nommerons-nous le citoyen membre du Comité général qui sera préposé
@@ -1563,8 +1582,7 @@ quelques mots. Le citoyen président y consentit. à
 
 Au moment que le citoyen Loyal commençait à parler,
 plusieurs assistants, moins fatigués que leurs voisins,
-s'aperçurent que le citoyen Isaac leur avait jouéunmau …
-vais tour. Ils en furent très profondément vexés. Ils furent
+s'aperçurent que le citoyen Isaac leur avait jouéunmau … un vais tour. Ils en furent très profondément vexés. Ils furent
 aussi très profondément vexés, et sincèrement surpris,
 de ce que, pour désigner une action bourgeoise et cléricale, on avait été naturellement conduit à des expressions cléricales et bourgeoises.
 Le citoyen Loyal aimait les affaires bien faites.
@@ -1629,7 +1647,7 @@ doivent enfin nous payer l'efficacité de la protection
 que nous leur accordons. Messieurs, continua-t-il,
 entraîné par une vieille habitude, messieurs, il faut une
 feuille de soixante centimes.
-Ainsi fut institué le papier timbré socialiste. nee
+Ainsi fut institué le papier timbré socialiste. Le Gérant: Charles Péguy
 . Ce cahier a été composé par des ouvriers syndiqués
 en non donnant les noms et adresses des personnes
 ‘qui nous-servirions utilement des abonnements éventuels

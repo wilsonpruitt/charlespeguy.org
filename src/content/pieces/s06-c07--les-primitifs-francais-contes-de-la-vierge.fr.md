@@ -37,7 +37,9 @@ reçoit, par le fait même de son abonnement, en tête de la série;
 nous l'envoyons contre un mandat de cinq francs à toute personne
 qui nous en fait la demande.
 
-OMPRENDS-MOI, j'ai rêvé qu'en hiver je frappais,
+A IVIA GRAND MÈRE
+
+COMPRENDS-MOI, j'ai rêvé qu'en hiver je frappais,
 
 A l'heure où va finir ta veillée, à ta porte.
 
@@ -244,7 +246,7 @@ comme une effusion, un mouvement du cœur. Quoi! semble-t-on
 se dire, tant de beautés si longtemps méconnues! On demande
 pardon, on rétracte, on regrette. On voudrait tout réparer,
 ingratitude, les ignorances, les ruines. Et ce nom insolent de
-Renaissance, consacré aux siècles classiques, on s'en fait un
+Renaissance, consacré aux siècles classiques, on s'en fait il un
 
 [p. 20] reproche et l'on est prêt à le proscrire, comme un outrage de
 la langue aux maîtres d'autrefois.
@@ -408,7 +410,7 @@ se donne au roi de France. Déjà s'ébauche le mouvement qui
 nous emportera, à l'extrême fin du siècle, aux aventures italiennes:
 sans la guerre anglaise, elles seraient déjà entreprises: on ne les
 évitera pas. Ajoutons que les Papes résident en Avignon; le
-grand rival de Giotto, Simone Martino, y meurt en 1344. On
+grand rival de Giotto, Simone di Martino, y meurt en 1344. On
 reconnaît son style dans plusieurs petits panneaux de l'Exposition. C'est le temps de Pétrarque à Vaucluse. Le grand poète
 goûte le séjour de Paris. Boccace fait mieux: il y est né. Son père
 
@@ -599,7 +601,7 @@ du Louvre; une Piété, de Troyes; une Adoration des Mages, et
 une Mort de la Vierge, de la collection Lippmann. L'artiste est
 tout proche encore de l'artisan, et la plupart du temps cherche
 peu à se distinguer. C'est encore le peintre-sellier. A l'exception
-de qui travaille pour la cour et a titre de « paintre et varlet de
+de qui travaille pour la cour et a titre de « paintre et a varlet de
 chambre » du roi, de Monseigneur, il n'y a que des ouvriers. Le
 12 août 1391 est à cet égard une date mémorable. Trois peintres,
 Jean d'Orléans, Colart de Laon et Étienne Lannelier, réunis avec
@@ -1012,7 +1014,7 @@ une crête de montagnes avec leurs contreforts, des citadelles sur
 leurs pics, des glaciers et des neiges éternelles, avec les échancrures bleuâtres des abimes: et, comme si ce n'était assez, un
 déclin de soleil qui couche les ombres sur la vallée, glace de ses
 jours froids la surface des eaux, effleure l'épaule des moyennes
-collines, et par-dessus leurs têtes roser la blancheur des plus
+collines, et par-dessus leurs têtes va roser la blancheur des plus
 hauts sommets. C'est le monde entier embrassé d'une seule
 étreinte. Elle est sublime en son premier élan. Mais n'est-il pas à
 craindre qu'à vouloir tout dire à la fois, exprimer à tout coup une
@@ -1050,7 +1052,7 @@ d'Étienne Chevalier et d'Agnès Sorel. Je ne fais pas allusion à la
 niaise histoire d'une passion du conseiller de Charles VIT pour la
 favorite de son maître. La vérité est assez touchante sans celte
 invention, Sa femme étant morte, Chevalier, selon la coutume,
-disposa le tombeau où il devait s'étendre près d'elle. fit graver
+disposa le tombeau où il devait s'étendre près d'elle. Il fit graver
 la dalle de cuivre qui, sous les pas des fidèles, devait les dessiner
 à jamais humblement dans l'attitude d'époux endormis. Son fils
 fut gravé en petit à ses pieds, ses trois filles aux pieds de sa
@@ -1407,7 +1409,7 @@ qui voulut voir Notre Dame; l'image; les trois roses de Notre
 Dame Sainte Marie; du cierge qui vint se poser sur la viole de
 Pierre de Syglar; du clerc qui priait Notre Dame pour sa luxure:
 et ces contes étaient si beaux que je ne pus m'empêcher d'en
-mettre un tout au long, le premier, dans ce catalogue analytique
+mettre un tout au long, le premier, dans ce catalogue analytique sommaire.
 
 Aujourd'hui nous publions huit nouveaux contes de la
 Vierge; on verra ci-après ce qu'ils sont; je ne puis que redire
@@ -1419,8 +1421,9 @@ ont légué la légende l'avaient faite, la faisaient et la refaisaient
 sans cesse; les Tharaud sont deux conteurs de plus, après et
 parmi tant de conteurs.
 
-[p. 133] RENAUD de Penhoat, seigneur de la terre d'Outre-Jourdain
-par la volonté de Godefroi de Bouillon, premier roi de
+Charles Péguy
+
+[p. 133] RENAUD de Penhoat, seigneur de la terre d'Outre-Jourdain XV par la volonté de Godefroi de Bouillon, premier roi de
 Jérusalem, tua son frère et sa femme qu'il avait surpris, seuls
 dans une chambre et se parlant d'amour.
 
@@ -1976,5 +1979,9 @@ l'administration et pour la librairie tous les jours de la semaine,
 le dimanche excepté, — de huit heures à onze heures et de une
 heure à sept heures.
 
-M. Charles Péguj'', gérant des cahiers, reçoit pour la rédaction le premier mercredi du mois de trois heures à quatre heures. Adresser à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement, toute la correspondance d'administration et de librairie: abonnements et réabonnements, rectifications et changements d'adresse, cahiers manquants, mandats, indication de nouveaux abonnés. N'oublier pas d'indiquer dans la correspondance le numéro de l'abonnement, comme il est inscrit sur l'étiquette, avant le nom. Adresser à M. Charles Péguy, gérant des cahiers, reçoit pour la
+M. Charles Péguj'', gérant des cahiers, reçoit pour la rédaction le premier mercredi du mois de trois heures à quatre heures. Adresser à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement, toute la correspondance d'administration et de librairie: abonnements et réabonnements, rectifications et changements d'adresse, cahiers manquants, mandats, indication de nouveaux abonnés. N'oublier pas d'indiquer dans la correspondance le numéro de l'abonnement, comme il est inscrit sur l'étiquette, avant le nom. Adresser à M. Charles Péguy, gérant des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement, la correspondance de rédaction et d'institution; toute correspondance d'administration adressée à M. Péguy peut entraîner pour la répon'ie un retard considérable; nous ne répondons pas des manuscrits qui nous sont envoyés; nous n'accordons aucun tour de faveur pour la lecture des manuscrits; nous ne lisons les manuscrits qu'à mesure que nous en avons besoin; les œuvres que nous publions appartiennent aux cahiers, du seul fait de cette publication, en toute propriété littéraire, sans aucune réserve, et sans autre signification ni contrat; les manuscrits non insérés ne sont pas rendus.
+
+h y
+
+ reçoit pour la
 rédaction le premier mercredi du mois de trois heures à quatre

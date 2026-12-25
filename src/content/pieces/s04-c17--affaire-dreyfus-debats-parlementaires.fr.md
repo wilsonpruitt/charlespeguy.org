@@ -17,7 +17,9 @@ les travaux et les œuvres concernant l'affaire Dreyfus
 
 publiés dans les trois premières séries des cahiers, se
 
-: Sixième cahier de la quatrième série, cahier de courrier, courrier de Paris, invéntaire des cahiers, en forme
+: référer au
+
+Sixième cahier de la quatrième série, cahier de courrier, courrier de Paris, invéntaire des cahiers, en forme
 
 de catalogue, un cahier de 72 pages, un franc
 
@@ -27,7 +29,7 @@ Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement, le trente-et-uniè
 
 lettre à un ami qui ne sait pas, préface d'ANATOLE
 
-À France, une piqûre de 72 pages, trente centimes
+À France, une piqûre in-36 de 72 pages, trente centimes
 
 Nous reviendrons sur cette brochure. — Adresser LE
 
@@ -48,10 +50,11 @@ Syveton, Massabuau, Paul Beauregard, rapporteur.
 Renvoi, au scrutin, de la suite de la discussion au y
 M. LE PRÉSIDENT. — L'ordre du jour appelle la discussion des conclusions du rapport de la commission
 chargée de procéder à une enquête sur les opérations électorales du deuxième arrondissement de Paris.
-La commission conclut à la validation des opérations
+La commission conclut à la validation des opérations électorales.
+
 La parole est à M. Jaurès.
 M. Jaurès. — Messieurs, c'est contre les conclusions
-; rapport, c'est plus encore contre la façon dont la
+; du rapport, c'est plus encore contre la façon dont la
 
 commission a conduit l'enquête, que j'ai demandé la
 parole.
@@ -83,8 +86,7 @@ par ses témoins, MM. Lemaître, Judet et Cochin, il à à
 apportée devant la commission.
 Messieurs, je ne conteste en aucune manière l'authen-…
 
-ticité de la phrase attribuée à M. le général de Galliffet;
-faut bien que de temps à autre on se serve contre
+ticité de la phrase attribuée à M. le général de Galliffet; ; il faut bien que de temps à autre on se serve contre
 nous de pièces authentiques. (Applaudissements et:
 rires à l'extrême gauche et à gauche) Celle-là est du
 nombre. On pourrait se demander, même si toute la
@@ -140,12 +142,17 @@ veton et ses témoins ensuite — celui de qualifier tout le
 parti républicain de parti qui subit la direction de
 
 es l'étran ger. (Applaudissements à gauche.— Dénégations )
-Je de Galliffet est assurément armé. Son trésor intact de
+au centre)
+
+Voilà la flétrissure; et à la flétrissure, on ajoute la menace:
+
+M. de Galliffet est assurément armé. Son trésor intact de
 constatations, de notes et de pièces précieuses n'est pas de ù LE
 À ceux qui se vident en quelques conversations improvisées. Je rends hommage à la prudence avec laquelle il défend sa
 responsabilité; je souhaite qu'il en recueille les fruits, qu'il
 ait enfin le droit de parler à cœur ouvert devant la seule juridiction qui lui convienne, qu'il appelle de tous ses vœux,
-devant la Haute Cour, pour laquelle il a la sagesse et le courage de faire patienter les secrets redoutables dont il est le
+devant la Haute Cour, pour laquelle il a la sagesse et le courage de faire patienter les secrets redoutables dont il est le détenteur.
+
 M. Syveton, à son tour, a pris la responsabilité de
 ces conclusions; il a dit que la démonstration faite à
 dE A contre le ministère de l'étranger lui donnait le droit de,
@@ -175,8 +182,7 @@ qu'il suffit d'effacer par un regret. (Très bien! très bien!
 
 à gauche et à l'extrême gauche)
 
-Messieurs, la question qui se pose est celle-ci:
-s'agit de savoir si la Chambre ne jugera pas utile de
+Messieurs, la question qui se pose est celle-ci: Il s'agit de savoir si la Chambre ne jugera pas utile de
 faire la réponse que n'a pas faite sa commission; il
 s'agit de savoir si nous accepterons indéfiniment ce système de calomnies, et, lorsque nous élevons ici la parole
 pour répondre et pour protester, il y a des hommes,
@@ -224,8 +230,7 @@ Il est extraordinaire et sans précédent que l'arrêt qui
 attribuait à Esterhazy le bordereau sur lequel en 1894. à
 Dreyfus avait été condamné n'ait pas trouvé dans
 l'organe du ministère public à Rennes le défenseur qui
-était dû à la cour de cassation. (Applaudissements
-l'extrême gauche et à gauche)
+était dû à la cour de cassation. (Applaudissements à V l'extrême gauche et à gauche)
 Je ne veux pas m'attarder aux détails de la procédure et je ne veux pas toucher au fonctionnement du:
 mécanisme judiciaire, mais je veux dire ici, nettement,
 jusqu'au bout, à ceux qui nous ont accusés d'être le
@@ -257,8 +262,9 @@ interruptions et je prie mes adversaires eux-mêmes de
 ne pas se hâter; car s'ils protestaient trop vite ce n'est
 pas contre moi, ce n'est pas contre mes affirmations,
 c'est contre les affirmations multipliées et prolongées
-‘PE “où leurs amis politiques ont engagé leur responsabilité et leur honneur qu'ils se trouveraient avoir
-le texte de la note prétendue de l'empereur d'Allemagne est en allemand, mais la traduction
+‘PE “où leurs amis politiques ont engagé leur responsabilité et leur honneur qu'ils se trouveraient avoir protesté.
+
+Messieurs, le texte de la note prétendue de l'empereur d'Allemagne est en allemand, mais la traduction
 en a été donnée et certifiée par des garants que nos
 “adversaires ne récuseront pas, et vous verrez qu'à travers de très légères variantes dans la traduction, le
 texte est identique. M. Millevoye, dans une réunion
@@ -315,7 +321,8 @@ Il y a eu dans la presse antisémite, dès le mois de
 décembre 1894, des notes obscures et ambiguës. La.
 ; France du 10 décembre 1894 affirme que les deux pièces
 principales.
-Le MARQUIS DE DioN. — On pourrait parler de
+
+M. Le MARQUIS DE DioN. — On pourrait parler de
 l'élection Syveton! Ce que vous dites n'a rien à voir
 avec l'élection. (Réclamations à l'extrême gauche)
 M. LE PRÉSIDENT. — Pardon, c'est la discussion du rapport.
@@ -429,7 +436,8 @@ relatives à une lettre de l'empereur d'Allemagne à son
 ambassadeur en France dans laquelle il serait question de
 Dreyfus, comme ayant été en relations avec le gouvernement allemand, et à un certain nombre de lettres que
 Dreyfus aurait adressées à ce gouvernement?
-À ma connaissance, il n'y a jamais eu aucun document
+
+Et M. Paléologue répond À ma connaissance, il n'y a jamais eu aucun document
 de cette sorte. La première et seule fois que j'ai entendu
 parler d'un document de ce genre, c'est le 2 ou le 3 novembre
 1897, par le colonel Henry, qui d'ailleurs ne fit qu'allusion à
@@ -463,6 +471,8 @@ Comment le chef du service des renseignements pouvait-il se risquer, en 1897, à
 prodigieux? Car j'ai à peine besoin de démontrer à la
 Chambre en quelques paroles rapides que ce ne peut Tel
 « être qu'une pièce fausse.
+M. Lasies. — Qui l'a découvert?
+
 M. JAuURÈS. — M. Drumont nous a dit que nous étions
 étranges de contester a priori l'authenticité d'une pièce
 écrite ainsi par un souverain étranger; il nous a rappelé
@@ -492,7 +502,7 @@ Le bordereau n'est pas signé par celui qui l'a écrit.
 Les correspondants, les attachés militaires étrangers
 Panizzardi et Schwarzkoppen, dont on a cité dans toute
 cette affaire de si nombreuses dépêches et de si nombreuses lettres, quand ils s'écrivaient, le faisaient sous
-dr: oublie ces précautions élémentaires, il n'y a qu'un
+de faux noms. Et voici qu'il n'y a qu'un homme qui oublie ces précautions élémentaires, il n'y a qu'un
 homme qui prenne la peine d'inscrire, sur un bordereau
 — compromettant qu'il renvoie à Paris, tout à la fois le
 nom du traître et le nom de l'empereur, c'est 19 il
@@ -648,7 +658,9 @@ un choc en retour vraiment extraordinaire, le [p. 25] lende-
 main 5 novembre, qu'Esterhazy écrit à M. le Président
 de la République Félix Faure:;
 La femme qui m'a mis au courant de l'horrible machination ourdie contre moi m'a remis une pièce qui est une protection pour moi, puisqu'elle prouve la canaillerie de
-… Vous reconnaissez là une partie même du texte de LA
+… Dreyfus…
+
+Vous reconnaissez là une partie même du texte de LA
 nie de Guillaume II.
 puisqu'elle prouve la canaillerie de Dreyfus et un
 danger pour mon pays, parce que la publication avec le
@@ -673,8 +685,7 @@ songea à s'assurer non plus seulement le concours de
 la Groix et de la Libre Parole, maïs le concours de
 l'Intransigeant. Et c'est alors que le commandant
 Pauffin de Saint-Morel, chef de cabinet du général de
-Boisdeftre, fut envoyé chez M. Rochefort lui-même:
-Patrie du 18 novembre publiait sous ce titre: La vérité
+Boisdeftre, fut envoyé chez M. Rochefort lui-même: La Patrie du 18 novembre publiait sous ce titre: La vérité
 sur l'affaire Dreyfus, une interview de M. Rochefort
 
 Je ne vois aucun inconvénient à vous répéter les paroles
@@ -717,7 +728,8 @@ La nature des révélations de notre confrère oblige le Gouvernement à un dém
 Dreyfus, un démenti analogue avait été donné. Mais les
 faits restent les faits.
 La France dit:
-tue M. Rochefort est bien et sûrement renseigné.
+
+On sait tue M. Rochefort est bien et sûrement renseigné.
 Ce ne sont pas des hypothèses, ce sont des faits et le
 
 [p. 28] démenti embarrassé, et en quelque sorte nécessaire, de
@@ -756,7 +768,9 @@ ne “en Russie, un officier qui est le chef de cabinet de votre
 chef d'état-major: il va porter dans les journaux la
 légende qui, peu à peu, se répand, se communique,
 ébranle toute la presse, et, en même temps, ébranle
-- Vous demandez compte à la presse irresponsable et
+- le pays.
+
+Vous demandez compte à la presse irresponsable et
 dispersée que vous ne pouvez pas saisir, mais cet oflicier que vous avez là, sous vos ordres, que vous pourriez sommer de vous dire quelle communication il est
 allé porter chez M. Rochefort, vous ne l'interrogez pas,
 vous ne le questionnez pas, et pourquoi? parce que
@@ -780,8 +794,7 @@ Cuignet a demandé à être questionné; avez-vous demandé, vous,
 qu'on lui posât des questions? Vous vous en êtes
 bien gardé.
 M. Jaurès. — Ainsi couverte par la complaisance
-du Gouvernement de M. Méline, l'intrigue continue;
-légende se développe et la pièce fausse circule. Et, au 20)
+du Gouvernement de M. Méline, l'intrigue continue; la légende se développe et la pièce fausse circule. Et, au 20)
 procès Zola, le lieutenant-colonel Henry a l'audace de
 faire publiquement allusion à l'existence de la fausse.
 lettre de Guillaume
@@ -795,9 +808,7 @@ dont il ait fait mention devant les jurés de la cour d'assises. Voici, en effet
 heure où il était acculé par ses contradictions au sujet
 de la communication du dossier secret :
 Eh bien! allons-y! Il faut vous dire que, lorsque le colonel Sandherr m'a remis ce dossier le 16 décembre 1894, je
-lui ai dit: « Mais comment se fait-il que vous n'ayez Le
-
-4 [p. 31] important, et je vais vous montrer une lettre de ce dossier. » Il m'a fait voir une lettre, en me faisant jurer de n'en
+lui ai dit: « Mais comment se fait-il que vous n'ayez plus besoin de ce dossier? » Il m'a répondu: « J'en ai un lilus [p. 31] important, et je vais vous montrer une lettre de ce dossier. » Il m'a fait voir une lettre, en me faisant jurer de n'en
 jamais parler. J'ai juré; il m'a montré une lettre plus
 importante encore que celle du dossier. IL m'a dit: « J'ai
 avec cela quelques documents, mais je les garde par devers
@@ -855,9 +866,7 @@ M. Jaurès. — M. Millevoye demande une enquête.
 (Rires à gauche)
 Je reconnais que M. Millevoye l'avait demandée déjà,
 par voie d'interruption, d'une façon formelle lorsqu'en;
-effet mon ami M. Breton porta pour la première fois une je
-
-300 [p. 33] permette de le lui dire, nous ne sommes pas ici dans
+effet mon ami M. Breton porta pour la première fois une parlie de ce débat à la tribune. Que M. Millevoye me [p. 33] permette de le lui dire, nous ne sommes pas ici dans
 
 des affaires d'ordre civil et privé; il s'agit de responsabilités politiques (Très bien! très bien! à l'extrême
 gauche et à gauche), et nous avons le droit de deman-!
@@ -875,8 +884,7 @@ emprunterai une des formules que vous avez appliquées
 si vous ne répondez pas, je dirai, selon votre propre
 formule, que votre silence est éloquent. (Sourires à
 gauche) Mais je veux lire le compte rendu du Temps,
-sauf à vous à le rectifier ou à ne pas le rectifier.
--pas été rectifié à cette époque.
+sauf à vous à le rectifier ou à ne pas le rectifier. Il n'a -pas été rectifié à cette époque.
 M. Millevoye, faisant l'historique ‘de l'affaire Dreyfus,
 arrive à la pièce secrète. — Elle existe? crie-t-on de toutes
 paris. — Eh bien, oui! citoyens, elle existe, a dit l'orateur..
@@ -1036,7 +1044,9 @@ une enquête nécessaire. Cette lettre, des personnes qui
 ont vécu dans l'entourage du général de Pellieux et qui
 [ner ses confidences désespérées m'en ont
 
-? onné le texte que je communique à la Chambre: Le général de brigade adjoint au général de division ne
+? onné le texte que je communique à la Chambre: Le général de brigade adjoint au général de division commandant Paris, à M. le ministre de la guerre
+
+Paris, le 31 août 1898
 
 Dupe de gens sans honneur, ne pouvant plus espérer
 compter sur la confiance des subordonnés sans laquelle le
@@ -1049,12 +1059,14 @@ l'assentiment de M. Jaurès.
 
 CRETE : : …
 
-Henri Brisson. — Monsieur Jaurès, pardonnez » mon émotion de vous interrompre. (Rumeurs à droite.
+Henri Brisson. — Monsieur Jaurès, pardonnez » à mon émotion de vous interrompre. (Rumeurs à droite.
 — Applaudissements à gauche et à l'extrême gauche)
 Vous avez dit, si je vous ai bien entendu — et je vous
 ; prè le, vous pouvez le croire, toute mon attention — que
 
 cette lettre du général de Pellieux était datée du
+M. Jaurès. — Oui.
+
 M. Henri Brisson. — Président du conseil d'alors, je déclare que le gouvernement dont je faisais partie n'en
 a pas eu connaissance. (Nouveaux applaudissements à
 gauche et à l'extrême gauche)
@@ -1089,7 +1101,7 @@ Cuignet — convaincu que ce que lon a appelé « le faux
 Henry » était un faux. Or, il n'en a averti le président
 du conseil que le 30 août, et j'apprends maintenant que
 
-[p. 41] le août, le jour où le colonel Henry mourait sous vos
+[p. 41] le 31 août, le jour où le colonel Henry mourait sous vos
 verroux, vous aviez cette lettre du général de Pellieux!
 M. Georges Berthoulat. — Elle a été publiée dans
 tous les journaux.
@@ -1140,7 +1152,7 @@ mises comme pour exprimer que ce paladin.de la République donnait à sa cause e
 demande s'il ne va pas se dresser devant vous et Vous
 crier: « Vous n'êtes plus dans la République; vous n'êtes
 plus de notre lignée! » (Vifs applaudissements à gauche «
-et à l'extrême gauche. — Bruit sur divers bancs au centre et à droite) DR.
+et à l'extrême gauche. — Bruit sur divers bancs au centre et à droite) M. Godefroy Cavaignac. — J'ai trois choses à répondre à M. Henri Brisson… (Interruptions)
 A droite. — Des Bouches-du-Rhône. (Exclamations à gauche) M. [p. 43] Krauss. — Paris vous a répondu hier!:
 : dire que sur la question du faux Henry ma conviction
 était faite le 14 août; cela n'est pas vrai.
@@ -1168,7 +1180,9 @@ vérité. (Applaudissements sur divers bancs au centre
 et à droite. — Exclamations à l'extrême gauche)
 M. ARISTIDE BRIAND.— Vous avez préféré lui envoyer
 un rasoir. (Bruit)
-. GODEFROY CAvAIGNAC. — Peut-être aussi, monj* Henri Brisson, à quelqu'une de ces enquêtes parvu NE IOERERRNSE
+.
+
+M. GODEFROY CAvAIGNAC. — Peut-être aussi, monj* Henri Brisson, à quelqu'une de ces enquêtes parvu NE IOERERRNSE
 
 [p. 44] lementaires dont on nous parle aujourd'hui, dont vous
 avez dirigé l'une et où vous savez si bien combien la
@@ -1218,7 +1232,9 @@ je crois savoir qu'il l'a regrettée aussitôt après l'avoir
 écrite — je demande en quoi cette lettre de M. le général de Pellieux constituait une pièce du dossier? (Interruptions à gauche)
 Je répète que tout le dossier a été mis à la disposition de M. Henri Brisson, qui l'a reconnu lui-même à
 —. cette tribune, dans la séance du 18 décembre.,
-… Henri Brisson a terminé en mêlant à cette affaire
+…
+
+M. Henri Brisson a terminé en mêlant à cette affaire
 la politique et les excommunications de parti. (Exclamations ironiques sur les mêmes bancs) Il a prononcé
 des jugements au nom de la conscience universelle, (
 comme si notre conscience, à nous, ne valait pas au
@@ -1257,7 +1273,9 @@ Je n'ai jamais dit que M. Cavaignac ait eu connaissance de la lettre de Guillaum
 
 [p. 47] de sa déclaration relativement à la lettre du général de
 - Pellieux: il l'a reconnue authentique et il reconnaît
-714 que cette lettre a de grave, monsieur Cavaignac,
+l'avoir reçue.
+
+Ce que cette lettre a de grave, monsieur Cavaignac,
 et ce qui est vraiment étrange, c'est que vous n'ayez
 pas remarqué...
 M. Gopsrroy CAVAIGNAG. — Voulez-vous me perA mettre un mot? (Exclamations à gauche)
@@ -1267,14 +1285,15 @@ peuvent soutenir la contradiction, et je n'ai qu'un regret,
 c'est qu'on n'ait pas soumis à la même épreuve ceux
 que M. Cavaignac apportait jadis à cette tribune. (Très
 … bien! à l'extrême gauche et à gauche):
-Gopgrroy CAVAIGNAC. — J'ai pris, et je prends,
+
+M. Gopgrroy CAVAIGNAC. — J'ai pris, et je prends,
 je le répète, la responsabilité de tout ce qui a pu être
 fait au sujet de la lettre du général de Pellieux.
 Cependant, comme il s'agit de souvenirs qui remontent à cinq années, je ne puis pas dire si elle est arrivée au ministère ou si elle y est arrivée avant ou après
 mon départ.
 Le sens de mes paroles est celui-ci: je déclare que,
 même si cette lettre fût parvenue au ministère alors que
-? étais, je n'en aurais tenu aucun compte. (Très bien! très bien! à droite et sur divers bancs. — Bruit à gauche
+? j'y étais, je n'en aurais tenu aucun compte. (Très bien! très bien! à droite et sur divers bancs. — Bruit à gauche
 et à l'extrême gauche)
 M. Jaurès. — Voilà un fait qu'il vaudra vraiment la
 peine de tirer au clair.
@@ -1295,7 +1314,7 @@ Lorsqu'il dit: « Dupe de gens sans honneur », et lorsqu'il ajoute qu' « il ne
 de ses chefs qui l'ont fait travailler sur des faux
 », c'est l'accusation directe de complicité morale avec
 Henry que porte le général de Pellieux. (Applaudisse
-ments à gauche et à l'extrême gauche. — Exclamations Fr)
+ments à gauche et à l'extrême gauche. — Exclamations au centre et à droite)
 Et notez qu'il dit qu'on l'a « fait travailler sur des
 faux » c'est-à-dire qu'on a égaré sur des pièces fausses
 l'enquête d'où devait résulter pour ce pays la lumière et
@@ -1328,7 +1347,9 @@ de recommencer autour d'un autre faux, la lettre de
 Guillaume Il, la même campagne plus audacieuse
 encore et plus cynique. (Applaudissements à l'extrême
 
-È … de Pellieux n'a pas manqué à Dreyfus, puisqu'il a été
+gauche)
+
+M. Georges Grosjean. — Le témoignage du général … de Pellieux n'a pas manqué à Dreyfus, puisqu'il a été
 recueilli dans l'enquête de la chambre criminelle.
 
 M. Jaurès. — Je demande à la Chambre, étant fatigué aujourd'hui, la permission de remettre à demain,
@@ -1355,7 +1376,7 @@ universel, qui, après tout, m'a envoyé ici. (Bruit à À
 M. MassaBuau. — Je demande la parole. (Exclamations à gauche)
 M. LE PRÉSIDENT. — Il est d'usage que la Chambre
 accorde à l'orateur qui le demande la remise au lendemain. (Très bien! très bien!)
-M. Boury. — Pas toujours! On a forcé jadis
+M. DE Boury. — Pas toujours! On a forcé jadis
 M. Prache à continuer son discours.
 MassaBuau. — Je ne fais pas d'opposition à la
 remise à demain de la suite du discours de M. Jaurès,
@@ -1387,7 +1408,13 @@ Le scrutin est ouvert.
 (Les votes sont recueillis. — MM. les secrétaires en
 font le dépouillement.)
 M. LE PRÉSIDENT. — Voici le résultat du dépouillement du scrutin:
-È La Chambre des députés a adopté.
+Nombre des votants 029
+
+Majorité absolue 265
+
+Pour radoption 827
+
+Contre 202 La Chambre des députés a adopté.
 En conséquence, la suite de la discussion est ren-
 
 Invalidation Syveton ne
@@ -1444,14 +1471,17 @@ Un (de) Cavaignac (Godefroy). Chambrun (marquis de).;
 « Charles Benoist (Seine). Cibiel. Cochin (Henry) (Nord).
 
 Cornudet (vicomte). Corrart des Essarts. Coutant (Paul)
-» Dansette (Jules). Darblay. Daudé. Dèche. Delafosse
+» (Marne).
+
+Dansette (Jules). Darblay. Daudé. Dèche. Delafosse
 (marquis de). Drake (Jacques). Dubuisson. Duquesnel.
 
 ne: Elva (comte d'). Engerand (Fernand). Ermant.
 
 Estourbeillon (marquis de l').
 Fabien Cesbron. Failliot. Faure (Firmin). Ferrette.:
-Flandin (Ernest) (Calvados). Fontaines (de). Fouché.
+Flandin (Ernest) (Calvados). Fontaines (de). Fouché. Fouquet (Camille).
+
 Gailhard-Bancel (de). Gaillard (Jules). Galot (Jules).
 Galpin (Gaston). Gauthier (de Clagny). Gautier (Léon)
 (Vosges). Gayraud. Gérard (baron Maurice) (Calvados). Gérard (Edmond) (Vosges). Gervaize (Meurthe-et-Moselle).
@@ -1502,7 +1532,8 @@ Lachièze. Laurens-Castelet (marquis de). Léglise. Lozé.
 Mahy (de). Maruéjouls. Massabuau. Méline. Motte.
 "Un 10 (Camille). Périer de Larsan (comte du). VERS
 Thierry. Trannoy. Trouillot (Georges). Trouin. Turigny.
-tes députés dont l'élection est soumise à l'enquête
+
+n'ont pas pris part au vote tes députés dont l'élection est soumise à l'enquête
 (Antide).
 Caillaux. Castellane (comte Boni de). Castillard. Cauvin dE » (nest). Chabert (Justin) (Rhône). Chamerlat. Chanoz.
 Chevalier. Cochin (Denys) (Seine). Couyba. David (Henri) (Loir-et-Cher). Decrais. Derveloy. Des-
@@ -1529,7 +1560,7 @@ y FOR
 officiel du mercredi 8 avril 1903: » Présidence de M. ÉTIENNE, vice-président. (ire
 A commission chargée de procéder à une enquéte sur
 les opérations électorales du deuxième arrondissement
-de Paris et tendant à la validation de ces SA
+de Paris et tendant à la validation de ces opérations: MM. Jaurès, Syveton, Georges Grosjean,
 le ministre de la guerre, Camille Krantz, Godefroy
 Cavaignac, Henri Brisson, Lasies, de Pressensé,
 Paul Beauregard, rapporteur. Scrutin. Pointage.
@@ -1547,8 +1578,7 @@ président du conseil, Ribot, Chapuis, Vazeille. Retrait,
 — Rejet, au scrutin, de la priorité en faveur du
 projet de résolution de M. Jaurès et plusieurs de ses
 collègues. — Sur la priorité en faveur du projet de
-résolution de M. Chapuis et plusieurs de ses collègues:
-Magniaudé, Massabuau. Adoption, au scrutin. —
+résolution de M. Chapuis et plusieurs de ses collègues: MM. Magniaudé, Massabuau. Adoption, au scrutin. —
 Adoption, au scrutin, au fond, de la première
 partie de ce projet de résolution. — Adoption, au
 scrutin, de la seconde partie. — Adoption, au scrutin,
@@ -1572,9 +1602,9 @@ une lettre authentique, officielle, signée par un homme
 gauche) En second lieu, entre les termes de l'interview et » ceux de la lettre, il y a de notables différences. Les
 expressions les plus fortes de la lettre ne se retrouvent.
 pas dans l'interview, et enfin on cherche inutilement
-comment une interview publiée le 3 septembre pouvait
-vernement responsable. (Applaudissements à gauche)
-FERNAND ENGERAND. — L'a-t-il reçue?
+comment une interview publiée le 3 septembre pouvait dispenser le ministre de la guerre, s'il a reçu la lettre, de la communiquer au président du conseil et au vernement responsable. (Applaudissements à gauche)
+
+M. FERNAND ENGERAND. — L'a-t-il reçue?
 A l'extrême gauche. — Il l'a reconnu!
 M. Gabriel Syveton. — Permettez-moi de fixer ce
 point du débat.
@@ -1598,18 +1628,18 @@ général, une des phrases principales étaient connus dès
 
 [p. 62] le 2 septembre 1898. (Très bien! très bien! à droite et
 sur divers bancs au centre. — Bruit à gauche)
-M. Jaurès. — Mon observation demeure tout entière. ES.
+M. Jaurès. — Mon observation demeure tout entière. Je maintiens de la façon la plus nette qu'il y a un
 abime.. (Bruit à droite)
 M. LE MARQUIS DE Diox. — Il est mort! M. LE PRÉSIDENT. — Tout le monde le sait, mais
 laissez, je vous prie, l'orateur s'expliquer.
-M. marquis DE Dion. — Si M. Jaurès juge que
+M. LE marquis DE Dion. — Si M. Jaurès juge que
 l'affaire Dreyfus est, comme la triple alliance,
 un contrepoids nécessaire au chauvinisme français, cela le
 regarde; mais nous ne pouvons pas laisser passer de
 telles paroles sans protester.
 M. LE PRÉSIDENT. — Monsieur de Dion, si vous persistez à interrompre, je serai obligé de vous appliquer
 les peines du règlement.
-M. marquis DE Dion. — J'ai le droit de donner
+M. LE marquis DE Dion. — J'ai le droit de donner
 mon sentiment.
 M. LE PRÉSIDENT. — Je vous rappelle à l'ordre et je
 vous prie encore une fois de garder le silence.; à
@@ -1631,12 +1661,14 @@ prendre, entre une interview où même il serait fait siR
 DATE à rue :
 allusion à la lettre du général de Pellieux et Le texte si:
 vigoureux de cette lettre.
-2. Jaurès. — Oh! monsieur Syveton! je vous en
+M. Gabriel Syveton. — Pardon, monsieur Jaurès!…
+
+M. Jaurès. — Oh! monsieur Syveton! je vous en
 prie. M. marQuIS DE Dion. — C'est une manœuvre pour
 Paralyser et détruire notre pays.
 M. Pracne. — Enfin, est-ce qu'il s'agit de l'élection
 de Dreyfus?
-dise tout ce qu'il voudra. Tout cela n'a aucune importance. M. marquis DE Dion. — C'est un défi porté au
+dise tout ce qu'il voudra. Tout cela n'a aucune importance. M. LE marquis DE Dion. — C'est un défi porté au
 pays! M. Jaurès. — Laissez-moi vous dire que ces manifestations concertées, tapageuses et injurieuses viennent
 un peu tard... (Bruit à droite)
 Hier, vous m'avez écouté en silence, parce que vous
@@ -1663,7 +1695,7 @@ M. LE PRÉSIDENT. — Cette attitude est intolérable!
 
 M. Lasies. — Monsieur Jaurès, voulez-vous me permettre une observation?.…
 
-Jaurès. — Volontiers.
+M. Jaurès. — Volontiers.
 
 M. Lasres. — Aujourd'hui, M. Jaurès veut bien faire
 échange de bons procédés avec moi, et je en remercie.
@@ -1725,7 +1757,8 @@ cour a écarté, comme fait nouveau, le faux, les aveux
 et la mort d'Henry.
 M. Jaurès. —Vous ne contestez pas vous être trompé
 matériellement hier ?
-GEORGES GROSJEAN. — Je le reconnais.
+
+M. GEORGES GROSJEAN. — Je le reconnais.
 M. Jaurès. — Nous discuterons ensuite sur les conséquences de votre erreur. (Bruit à droite)
 M. LE MARQUIS DE Dion. — Alors, la Chambre est
 transformée en cour de cassation! Qu'on nous donne la:
@@ -1801,7 +1834,9 @@ M. le marquis DE Dion. — Il n'y a que les morts qui
 parlent!
 M. Jaurès. — C'est pour cela que vous parlez! (Rires
 à l'extrême gauche. — Interruptions à droite)
-; marquis DE Dion. — Ce n'est pas très spirituel! M. Jaurès. — Le 3 septembre, dans le Petit Journal,
+;
+
+M. LE marquis DE Dion. — Ce n'est pas très spirituel! M. Jaurès. — Le 3 septembre, dans le Petit Journal,
 « M. Judet qui est venu dans l'enquête formuler le système de défense de M. Syveton, dit:
 L'explication du faux qu'il a commis, qui brise si lugubrement toute une carrière de devoir et de vaillance, se
 — tire du sentiment exagéré des responsabilités personnelles
@@ -1810,9 +1845,9 @@ Dreyfus renfermait des documents capables, par leur divulgation, d'entraîner de
 guerre. Voilà pourquoi il voulait mettre en circulation des
 pièces qui dispensent de recourir aux autres, aux plus
 graves, sortes de billets de banque dont la valeur fiduciaire reposait à ses yeux sur l'existence de pièces authentiques maintenues prudemment dans l'ombre.
-ne … ne Boury. — C'est l'Argus de la presse! (Rires
+ne … ne Boury. — C'est l'Argus de la presse! (Rires à droite)
 
-JAURÈS. — La Libre Parole du 3 septembre reproduit l'article de M. Judet, et ajoute:
+M. JAURÈS. — La Libre Parole du 3 septembre reproduit l'article de M. Judet, et ajoute:
 Je ne crois pas qu'on ait encore formulé aussi heureusement, aussi exactement l'explication du faux.
 Et la Patrie du 3 annonce que, pour faire valoir ce
 système, pour faire accepter au pays l'idée d'une pièce
@@ -2002,7 +2037,8 @@ cette presse, je ne connais pas la Croix! Je n'ai jamais
 ouvert un numéro de la Croix.
 M. LE PRÉSIDENT. — Monsieur Galpin, M. Jaurès ne s'adresse pas à vous personnellement, ni à vous, monST Bite...
 6 sieur Pugliesi-Conti. Veuillez garder le silence!
-connais pas la Croix; quel est ce journal? Où paraît-il?
+
+M. Jaurès. — Non! non, me dit M. Galpin, je ne connais pas la Croix; quel est ce journal? Où paraît-il?
 Peut-être est-il publié en Allemagne! (Applaudissements
 à l'extrême gauche) Non, me dit aussi M. Pugliesi-Conti. En vérité, messieurs, laissez-moi.. (Vives interruptions et bruits à droite):;
 M. Puezæsr-Conri. — Parlez-nous donc de M. Urbain
@@ -2044,8 +2080,9 @@ que vous avez tiré de cette presse, de ses affirmations,
 de ses inventions, de ses systèmes, de ses mensonges,
 tout le parti électoral et politique... (Interruptions à
 droite et sur divers bancs)
-M. Anraime-MÉNARD. — Mais c'est vous qui en avez
-s'adressant à la droite.
+M. Anraime-MÉNARD. — Mais c'est vous qui en avez tiré parti.
+
+M. Charles Dumont s'adressant à la droite.
 — Il fallait désavouer dans la période électorale. Vous êtes
 les élus de ces faux. (Bruit. — Exclamations à droite)
 M. JAURÈS. — … tout le parti électoral et politique que
@@ -2075,7 +2112,8 @@ M.
 LE BARON Xavier Reille. — Nous ne renions rien !
 Savary DE BEAUREGARD. — Nous protestons
 contre vos paroles.
-FERNAND DE RAMEL. — Il n'est pas possible de
+
+M. FERNAND DE RAMEL. — Il n'est pas possible de
 prêter à un parti de la Chambre une telle attitude.
 Divers membres à droite.—Renégat! (Bruit à gauche)
 M. GEorGEs BERRY. — C'est une inexactitude de plus
@@ -2088,13 +2126,19 @@ M. Jaurès. — Vous l'aurez: pour le moment, je l'ai.
 [p. 79] Quel triomphe, pour moi, de vous faire hurler en
 vous citant votre presse! (Vives réclamations à droite
 et au centre. — Applaudissements à gauche)
-M. Cachet. — Il est naturel que nous nous révoltions
+M. Prache. — Qui payait la vôtre?
+
+M, Cachet. — Il est naturel que nous nous révoltions
 en vous entendant parler contre les intérêts de la
 patrie.
 M. Jaurès. — Cest le désaveu public et collectif de
 toute la presse de l'opposition par toute l'opposition.
 (Applaudissements à gauche et à l'extréme gauche)
-» M. LE PRÉSIDENT. — Vous avez protesté. C'est entendu.
+»
+
+A droite. — Il n'y a aucun désaveu.
+
+M. LE PRÉSIDENT. — Vous avez protesté. C'est entendu.
 Maintenant gardez le silence.
 M. Jaurès. — … contre toutes les inventions...
 M. Georges Berry. — Vous parlez de désaveu:
@@ -2102,7 +2146,8 @@ M. Georges Berry. — Vous parlez de désaveu:
 - (Très bien! très bien! à droite)
 M. LE PRÉSIDENT. — Monsieur Berry, vous n'avez pas
 la parole.
-M. GeorGEs BERRY. — Je dis que nous n'avons rien
+M. GeorGEs BERRY. — Je dis que nous n'avons rien à désavouer.
+
 M. LE PRÉSIDENT. — Monsieur Berry, je vous rappelle
 à l'ordre. (Réclamations à droite)
 M. Savary DE BEAUREGARD. — Nous ne sommes pas
@@ -2124,10 +2169,14 @@ M. Gabriel Syveton. — L'orateur invente des
 interruptions. Personne n'a dit cela.:
 M. Jaurès. — C'est M. Drumont, c'est la Libre
 Parole. Tout cela n'est rien?
-— Qui a dit cela ?
+—
+
+M. Lasies. Qui a dit cela ?
 M. Jaurès. — Expliquons-nous bien alors!
 A droite. — Oui! oui!
-— Oui, expliquons-nous !
+—
+
+M. Jaurès. Oui, expliquons-nous !
 Je me suis efforcé de démontrer, hier et aujourd'hui,
 que votre presse, toute votre presse, dès 189% a affirmé
 l'existence d'une prétendue lettre de l'empereur d'Allemagne annexée à un bordereau sur papier épais. J'ai
@@ -2136,6 +2185,8 @@ orateurs, que c'est avec ce système que vous prétendiez
 maintenir votre opinion dans l'affaire Dreyfus. Tout à
 l'heure, M. Millevoye me disait: non, nous ne désavouons
 rien !
+M. Lucien Millevoye. — Rien!
+
 M. JAuRÈSs. — Eh bien! j'en prends acte. Il est
 entendu par conséquent, que vous maintenez aujourd'hui... M. [p. 81] Lucien Millevoye. — J'attends le résultat de
 — votre enquête. D'ailleurs, je vais vous répondre.
@@ -2156,7 +2207,7 @@ affirmations collectives et permanentes. (Applaudissements à gauche)
 
 À droite. — Ce n'est pas la question!
 
-LE COMTE DE LA RoCHETHULON. — Prenez-vous la
+M. LE COMTE DE LA RoCHETHULON. — Prenez-vous la
 
 responsabilité des affirmations de M. Gohier?
 
@@ -2165,7 +2216,7 @@ parti quel qu'il soit, de produire tout un système d'accusations par sa presse,
 s'il lui sera permis pendant quatre ans... (Interruptions à droite)
 M. Puezxæsi-Conri. — Nous répondons de l'enquête
 de nos juges militaires, voilà de quoi nous répondons.
-M. Marquis DE Dion. — Mais quel rapport cela
+M. LE Marquis DE Dion. — Mais quel rapport cela
 , at-il avec l'élection de M. Syveton?
 
 M. [p. 82] président. — Monsieur de Dion, laissez-moi
@@ -2223,6 +2274,8 @@ M. Scheurer-Kestner écrit dans une page de ses mémoires que, dès novembre 189
 
 ce système de bordereau annoté:
 
+L'état-major
+
 écrit-il,
 inventait tous les jours une nouvelle histoire.
 
@@ -2243,7 +2296,8 @@ Esterhazy. Et le général de Sancy ajoutait: « On s'amuse
 beaucoup de cela à l'état-major. »
 Cette photographie du bordereau annoté, le général
 Mercier, avec ses amis, l'ont pendant deux ans colportée; et, ici encore, nous allons voir si vous désavouerez
-les affirmations de votre presse. (Interruptions à (
+les affirmations de votre presse. (Interruptions à ( droite)
+
 Mais il y a mieux ici que les affirmations des journaux…
 
 M. de l'Estourbeillon. — Il y a l'élection de M. Syveton qui est en discussion.;
@@ -2459,7 +2513,7 @@ au procès de Rennes. M. Ferlet de Bourbonne déclare,
 — je m'empresse d'ajouter que je n'ai pu, sur ce point,
 contrôler son affirmation, — que c'est notre collègue, il
 l'a déclaré dans un article récent de l'Européen,
-. Firmin Faure qui est allé au Petit Caporal, au nom
+. M. Firmin Faure qui est allé au Petit Caporal, au nom
 du général Mercier, demander qu'on ne publiât pas le
 système qui devait servir de règle à l'accusation, au
 général Mercier devant le procès de Rennes.
@@ -2524,7 +2578,7 @@ distribuer aux juges, on lit:
 : Je persiste donc à croire que le bordereau a été écrit par
 le capitaine Dreyfus! mais je n'attache pas grande importance à cette question parce que même si le bordereau a
 été écrit par un autre, son examen cryptographique
-..… démontrer qu'il n'a pu l'être que sous l'inspiration du
+..… va démontrer qu'il n'a pu l'être que sous l'inspiration du
 capitaine Dreyfus.
 
 M. Maurice Viozcerre. — C'est un joli misérable!
@@ -2551,7 +2605,7 @@ suggérait aux juges... (Réclamations à droite.
 
 [p. 94] plaudissements à l'extrême gauche)... par toutes les
 indications de son témoignage, le système qu'on n'osait
-pas produire directement. C'est toujours le même procédé, le procédé occulte, le procédé insinuant, le procédé À
+pas produire directement. C'est toujours le même procédé, le procédé occulte, le procédé insinuant, le procédé d'hypothèses corruptrices. (Applaudissements À
 et à l'extrême gauche): a ”.
 
 Il faut bien que dès lors l'esprit des juges soit hanté
@@ -2572,7 +2626,7 @@ copie, un décalque du bordereau original, le général.
 Mercier aurait assumé en 1894 la lourde responsabilité
 de faire juger un homme sur un document dont il n'aurait pas révélé aux juges le véritable caractère. (Très
 : bien! très bien! à gauche)
-Le général Mercier protester? Écoutez: (10
+Le général Mercier va protester? Écoutez: (10
 J'ai vu — dit le général Mercier d'un air détaché — j'ai
 vu cette hypothèse dans les journaux, mais elle n'a jamais
 
@@ -2709,7 +2763,7 @@ déposer devant.les juges de Rennes, écoutez les questions d'abord déconcertan
 que le soir où le bordereau accusateur avait été remis
 à son mari, le jour où il l'avait trouvé parmi les papiers
 débrouillés et reconstitués par lui, il lui avait dit:
-« J'ai bien peur qu'un officier français ne soit compromis à
+« tristement J'ai bien peur qu'un officier français ne soit compromis à
 dans une aventure de trahison, » et il était, dit-elle, resté à
 veiller préoccupé et anxieux jusque vers minuit. LEUR
 Ce papier que votre mari dépouillait, le soir, tard, vous
@@ -2741,9 +2795,12 @@ vous y étiez, vers onze heures du soir, et que le colonel
 table?
 Madame veuve Henry. — Sur la table, tous les papiers
 étaient épars; il y avait une toile cirée qui couvrait toute
-. — N'y avait-il pas une partie de la table qui était dégarnie
+. — la table.
+
+N'y avait-il pas une partie de la table qui était dégarnie
 de la toile? A droite. — Singulière question! ….
-JAURÈS. — Oui, messieurs, la question est bizarre,
+
+M. JAURÈS. — Oui, messieurs, la question est bizarre,
 déconcertante, si on ne se rappelle pas pour avoir ai
 à consulté les hommes qui font du décalcage, que pour
 faire les travaux de décalque il faut le point d'appui
@@ -2775,7 +2832,8 @@ bonnes raisons de croire des plus sérieuses.
 Le vrai bordereau. — Mais si le bordereau qu'on nous
 présentait jusqu'à ce jour n'est pas le vrai bordereau,
 quel était donc le bordereau inconnu, et qu'est-il devenu?
-L'Allemagne, dit la Libre Parole, voulut bien passer
+
+Et après avoir raconté l'interview de M. Casimir-Perier et de M. de Munster L'Allemagne, dit la Libre Parole, voulut bien passer
 léponge, mais à la condition qu'il ne serait jamais question du vrai bordereau. D'un commun accord il fut convenu
 que ce document serait dorénavant considéré non seulement comme n'existant plus mais comme n'ayant
 jamais existé. Les deux gouvernements s'engagèrent à n'en
@@ -2809,9 +2867,9 @@ ces suggestions ont-elles pu produire sur l'esprit des
 sous l'action immédiate des grands chefs, qui résumaient pour eux tout le prestige de la vie, et il n'est
 
 pas douteux que dans le milieu même qui les enveloppait on essayait de les diriger vers une solution particulière.
-Je n'ai pas besoin de rappeler à M. Syveton.. (Ah!
+Je n'ai pas besoin de rappeler à M. Syveton.. (Ah! I ah! à droite)
 
-M. puc De Roax. — Enfin! on va parler de l'élection. C'est la première fois depuis l'ouverture de la
+M. LE puc De Roax. — Enfin! on va parler de l'élection. C'est la première fois depuis l'ouverture de la
 discussion.
 
 M. Jaurès. — Je n'ai pas besoin de rappeler à
@@ -2859,13 +2917,16 @@ Mareuil et où j'étais descendu moi-même.:
 M. de Villebois-Mareuil n'avait pas entrepris une
 campagne de catéchisation sur M. de Bréon, mais il
 m'a dit: « C'est étonnant comme mon cousin de Bréon
-est orienté vers le dreyfusisme par son propre confesseur, et nous discutons là-dessus ensemble. » (Mouve-
+est orienté vers le dreyfusisme par son propre confesseur, et nous discutons là-dessus ensemble. » (Mouve- divers. — Bruit)
+
 M. Jaurès. — C'est entendu, et je suis heureux de
 prendre acte des précisions de M. Syveton.
-quoi!
+
+M. LE comte de la Rochethulon. — Il n'y a pas de quoi!
 M. Jaurès. — Ainsi lorsqu'on croit remarquer que
 sous l'inspiration, dit-on, de son confesseur….
-comte DE LA ROCHETHULON, ironiquement. …
+
+M. LE comte DE LA ROCHETHULON, ironiquement. …
 À bas la calotte! (On rit.)
 M. JauRÈs. — … Un des juges du procès de Rennes
 semblait incliner vers l'acquittement de l'accusé, un
@@ -2877,7 +2938,8 @@ conteste pas que ce fût son droit — mais un autre
 officier, non muni de documents spéciaux, essayait de
 faire dériver dans un autre sens la conviction du
 juge.
-LE COMTE DE LA RoCHETHULON. — Ce n'est pas
+
+M. LE COMTE DE LA RoCHETHULON. — Ce n'est pas
 digne de vous, monsieur Jaurès.
 M. Jaurès. — Messieurs, presque tout le clergé régulier ou séculier avait pris parti dans l'affaire... (Vives;
 réclamations au centre et à droite)
@@ -2897,7 +2959,7 @@ trouve confident, à cette heure de crise, d'un des juges
 qui doivent juger, et lorsqu'on apprend qu'au lieu de
 s'abandonner au vertige de l'esprit d'autorité et de
 caste, cet homme, par hasard, rappelle son devoir à
-celui qui demain sera juge et quine doit en effet être
+celui qui demain sera juge et qui ne doit en effet être
 qu'un juge cherchant la vérité, on s'inquiète, on s'émeut:
 
 [p. 105] (Applaudissements à l'extrême gauche et à gauche) et
@@ -2921,7 +2983,7 @@ M.
 
 Zadoc-Kahn! (Bruit à gauche) M. Gayraud. — Je demande la parole.
 
-JAuRèS. — Et lorsque cet officier éprouvait ainsi
+M. JAuRèS. — Et lorsque cet officier éprouvait ainsi
 le besoin de se défendre, contre combien de sollicitations avaient à lutter les autres juges, enveloppés partout de l'influence militaire elle-même et de la légende
 créée et alimentée pendant quatre ans!
 
@@ -2961,7 +3023,8 @@ serment, l'exactitude de son récit. Vous allez voir qu'il
 
 [p. 107] ne convient pas d'en forcer le sens. Ce n'est qu'une: » indication, mais je crois de mon devoir de la donner à
 la Chambre dans sa teneur littérale. MA À
-re. première conversation à ce sujet date du und
+re. première conversation à ce sujet date du und 13 octobre.
+
 Je me trouvais avec lui à Avignon en excursion.
 Comme je lui demandais s'il avait été souvent juge dans
 les conseils de guerre: FAR
@@ -3037,7 +3100,9 @@ En causant seul avec le commandant, je lui ai demandé:
 — À propos de quoi?
 — À propos du bordereau annoté communiqué à Rennes
 et pour établir votre bonne foi. La mort de Zola a pu retarD der la demande d'enquête, mais d'un moment à l'autre, elle
-à — Écoutez, docteur, m'a-t-il dit, vous croyez bien que
+à — être faite.
+
+Écoutez, docteur, m'a-t-il dit, vous croyez bien que
 tout le monde peut être trompé? (A Avignon, j'avais tâché
 de lui démontrer nettement la fausseté de la pièce en
 question.)
@@ -3129,7 +3194,8 @@ dans cette affaire, la dupe fondamentale. (Rires. à
 gauche) Messieurs, je n'espère pas que M. Rochefort s'explique, tout en ayant déclaré que le patriotisme faisait
 maintenant une loi de s'expliquer; c'est un patriotisme
 aux obligations variables !
-FiRMIN FAURE. — Il n'a jamais varié comme
+
+M. FiRMIN FAURE. — Il n'a jamais varié comme
 vous!
 M. JaAuURÈSs. — Et maintenant, j'imagine que la prudence viendra corriger les élans de ce patriotisme. Non!
 ils ne parleront pas; non! ils ne s'expliqueront pas,
@@ -3182,8 +3248,7 @@ d'iiier. (Vifs applaudissements à gauche. — Interruptions à droite) M. Fin F
 
 M. Jaurès. — Si vous ne le faisiez pas, vous consacreriez vous-mêmes une jurisprudence électorale, poli
 tique, de calomnie meurtrière allant jusqu'aux racines.
-mêmes de la vie nationale de ce pays. Que le parti qui.
-depuis cinq ans, la responsabilité de tant de
+mêmes de la vie nationale de ce pays. Que le parti qui. a, depuis cinq ans, la responsabilité de tant de
 fautes commises, de tant de faux accumulés, que ce
 parti ait osé contre nous, contre la République, se
 dresser en accusateur; si vous le tolériez, ce serait la
@@ -3202,7 +3267,7 @@ de la vérité dans l'affaire dont il s'agit aujourd'hui.
 
 M. Fabien-Cesbron. — Mais les juges ont parlé!
 
-LE MINISTRE DE LA GUERRE. — Pour mon compte,
+M, LE MINISTRE DE LA GUERRE. — Pour mon compte,
 
 _je tiens à affirmer que l'honneur de l'armée n'est à
 
@@ -3254,14 +3319,16 @@ Mon général,
 J'ai l'honneur de vous prier de vouloir bien transmettre
 à M. le ministre de la guerre la demande ci-jointe que je
 lui adresse,
-et transmis::Ui
+
+DE Pellieux Paris, 31 août
+
+Vu et transmis::Ui
 « Le général commandant la place de Paris, À
 Il n'y a rien avec cette pièce. Pourquoi n'y a-t-il rien?
 Mais voici une note:
 J'ai l'honneur de retourner cette demande au général
 commandant la place de Paris. Le général de Pellieux a bien
-voulu consentir à la retirer.
-septembre 1898
+voulu consentir à la retirer. 2 septembre 1898
 Le gouverneur militaire de Paris, er,
 
 [p. 117] Donc une pièce est arrivée au ministre.
@@ -3275,17 +3342,20 @@ Le 4 juin 1899, le général Zurlinden, gouverneur de
 Paris, écrit au ministre de la guerre:
 Monsieur le ministre,
 J'ai l'honneur de vous adresser ci-joint une lettre du
-général de Pellieux du 31 août 1898, dont je vous ai parlé
-Gette lettre est écrite Le 4 juin 1890.
+général de Pellieux du 31 août 1898, dont je vous ai parlé hier.
+
+(Mouvements divers) Gette lettre est écrite Le 4 juin 1890.
 Je crois que, pour fixer complètement votre opinion sur
 cet officier général, il serait utile que vous le fissiez venir
 dans votre cabinet. En quelques minutes de conversation
 vous verriez certainement plus clair dans son intervention
 et son rôle qu'à la suite de longues recherches.
-We: C'est à la suite d'un entretien avec
+Générai Zurlinden Post-Scriptum. C'est à la suite d'un entretien avec
 M. Cavaignac, alors ministre de la guerre, que le général
 de Pellieux a retiré sa demande du 31 août 1898.
-à … (M. Godefroy Cavaignac fait un signe de dénégation.)
+à … gauche)
+
+(M. Godefroy Cavaignac fait un signe de dénégation.)
 M. LE PRÉSIDENT. — Le silence convient dans la circonstance.
 M. LE MINISTRE DE LA GUERRE. — C'est là une lettre
 d'envoi adressée au ministre de la guerre; elle est du
@@ -3297,8 +3367,7 @@ première.
 C'est la voie hiérarchique.
 Monsieur le gouverneur,
 Conformément au désir que vous m'exprimez dans votre
-lettre du 3 juin, j'ai l'honneur de vous adresser la demande -
-guerre en date du 31 août dernier.
+lettre du 3 juin, j'ai l'honneur de vous adresser la demande - que je vous priais de transmettre à M. le ministre de la guerre en date du 31 août dernier.
 Voici la lettre que le général de Pellieux a conservée
 pendant dix mois et qu'il renvoie au ministre de la.
 guerre. Elle arrive avec sa date du 31 août 1898:
@@ -3325,10 +3394,10 @@ ainsi décidé, de me faire assister par un certain nombre
 de magistrats dans le dépouillement des pièces auquel
 il sera procédé. (Applaudissements répétés sur les
 à M. Lasies. M. Lasies. — Je cède mon tour de parole à Ca-
-M. Camille Krantz. — Je demande la parole pour!
-personnel.
+M. Camille Krantz. — Je demande la parole pour! un fait personnel.
 Sur plusieurs bancs. — Parlez!
-pour un fait personnel.
+
+M. le président. — Je donne la parole à M. Krantz pour un fait personnel.
 M. Camille Krantz. — J'ai demandé la parole pour
 confirmer ce que M. le ministre de la guerre vient de
 dire et pour expliquer dans quelles circonstances le
@@ -3394,7 +3463,7 @@ ceci confirme et explique notamment les pièces mêmes
 apportées tout à l'heure par M. le ministre de la
 guerre. Sur plusieurs bancs à gauche. — Mais non!
 
-Ni M. Goperroy CAvAIGNAc. — Je vous demande
+A droite. — Mais si! M. Goperroy CAvAIGNAc. — Je vous demande
 pardon! ;
 
 Ceci concorde absolument avec les deux pièces qu'a
@@ -3498,7 +3567,7 @@ Voilà une déclaration positive et nette. (Applaudissequ'a citée M. le ministr
 [p. 125] dans laquelle M. le général Zurlinden explique que
 c'est à la suite d'un entretien avec moi que M. le gé-
 « néral de Pellieux aurait retiré sa lettre. M. le général
-Zarlinden commet sur ce point une erreur. (Exclamations à l'extrême gauche et à gauche) Je n'ai pas vu le
+Zarlinden commet sur ce point une erreur. (Exclamations lions à l'extrême gauche et à gauche) Je n'ai pas vu le
 général de Pellieux et je ne l'ai pas déterminé à retirer
 sa lettre. Mais j'ajoute, pour vous mettre tout à fait à
 à l'aise que ce point n'a aucune importance. (Exclamations ironiques sur les mémes bancs)
@@ -3519,7 +3588,8 @@ portée, (Applaudissements à droite et sur plusieurs
 bancs au centre. — Interruptions et bruit à gauche) et
 je lui aurais demandé de la retirer.
 M. Viollette. — Vous avez dit le contraire hier.
-Goperroy CAvVAIGNAC. — Je prends donc nettement aujourd'hui, comme je l'ai prise hier, la responsabilité de tout ce qui a été fait dans cette affaire. (Très
+
+M. Goperroy CAvVAIGNAC. — Je prends donc nettement aujourd'hui, comme je l'ai prise hier, la responsabilité de tout ce qui a été fait dans cette affaire. (Très
 … bien! très bien! à droite)
 
 [p. 126] Et maintenant, messieurs, je réponds à
@@ -3601,7 +3671,8 @@ A l'extrême gauche. — Est-ce un faux?
 M. Godefroy Cavaignac. — Messieurs, j'entends une
 interruption que je relève.
 Vous voulez, vous, un débat personnel...
-Cavaignac…
+
+M. LE PRÉSDDEXT. — Je ne le tolérerai pas, monsieur Cavaignac…
 M. Godefroy Cavaignac. — Vous n'en avez pas
 l'air. (Exclamations et bruit à l'extrême gauche)
 M. LE PRÉSIDENT. — Je laisse à la Chambre le soin de
@@ -3617,13 +3688,14 @@ très bien! à l'extrême gauche)
 
 [p. 129] Laissez-moi dire que je n'ai pas été, que je ne suis
 pas et que je ne serai pas dupe de la diversion grossière
-de. Cavaignac. Cette provocation préméditée et personnelle que rien dans mes paroles n'avait justifiée,
+de. M. Cavaignac. Cette provocation préméditée et personnelle que rien dans mes paroles n'avait justifiée,
 (Applaudissements à gauche. — Exclamations à droite) et qui est simplement la convulsion désespérée d'un
 homme aux abois, ne relève que de mon dédain. (Vifs
 applaudissements à l'extrême gauche et sur divers bancs
 à gauche. — Rumeurs à droite et sur divers bancs au
 centre) —._
-je crois que le règlement n'a plus à intervenir. (Marques d'assentiment)
+
+M. LE PRÉSIDENT. — Après la réponse de M. Jaurès, je crois que le règlement n'a plus à intervenir. (Marques d'assentiment)
 La parole est à M. Cavaignac.
 
 M. Jaurès. — La parole est à M. Cavaignac. (Applaudissements à l'extrême gauche. — Exclamations et rires
@@ -3647,7 +3719,7 @@ briser entre les mains de la France l'instrument qui est
 
 la garantie de sa grandeur et de sa sécurité, je vous
 
-[p. 130] réponds parles paroles mêmes que vous avez prononcées à cette tribune. (Bruit à gauche. — Applaudissements à droite)
+[p. 130] réponds par les paroles mêmes que vous avez prononcées à cette tribune. (Bruit à gauche. — Applaudissements à droite)
 Vous avez dit, il y a quelques jours:
 Et lorsque le pays tout entier, lorsque les honnêtes gens
 du pays tout entier ont vu la profondeur de corruption,
@@ -3705,14 +3777,13 @@ cours de la séance... (Applaudissements à droite. —
 Réclamations à gauche) que vous appreniez que javais
 gardé une pièce qui ne vous avait pas été communiquée et que cette pièce était la lettre du général de Pellieux. (Mouvements divers); ne.
 
-M. Henri Brisson. — Donc il reste acquis que Cavaignac n'a pas communiqué au Gouvernement dont il
+M. Henri Brisson. — Donc il reste acquis que M. Cavaignac n'a pas communiqué au Gouvernement dont il
 faisait partie la lettre de M. le général de Pellieux.
 (Applaudissements à l'extrême gauche et à gauche.
 
 — Bruit à droite) A droite. — Puisqu'il ne l'a pas eue!
 
-M. Henri Brisson. — Il reste acquis de plus parla
-parole écrite de M. le général Zurlinden, que c'est après
+M. Henri Brisson. — Il reste acquis de plus par la parole écrite de M. le général Zurlinden, que c'est après
 une conversation entre M. le général de Pellieux et”:
 M. Cavaignac que M. le général de Pellieux a retiré
 cette lettre. (Vifs applaudissements à gauche et à l'ex- à
@@ -3740,12 +3811,13 @@ l'extrême gauche)
 M. LE PRÉSLDENT. — La parole est à M. le ministre de la guerre.
 — Je donne de nouveau lecture à la Chambre… (Non, non! à droite. — Applaudissements à gauche)
 M. LE PRÉSIDENT. — Messieurs, vous l'avez voulu!
-LE MINISTRE DE LA GUERRE. — sans en tirer
+
+M. LE MINISTRE DE LA GUERRE. — sans en tirer
 aucune conclusion de moi-même, de la version de la lettre
 à général Zurlinden, gouverneur militaire de Paris,
 lettre qui est datée du 4 juin 1899: Post-scriptum. — C'est à la suite d'un entretien avec
 M. Cavaignac, alors ministre de la guerre, que le général de
-Le Pellieux a retiré sa demande du août 1898.
+Le Pellieux a retiré sa demande du 31 août 1898.
 nur applaudissements à l'extréme gauche et à gauche)
 par préciser bien exactement ce que j'ai dit hier, parce
 que j'ai cru comprendre par les interruptions de quelques-uns de mes collègues qu'il était dans la pensée de
@@ -3799,14 +3871,15 @@ défie de trouver une parole de moi par laquelle je
 déclare avoir reçu la lettre. (Bruit à gauche)
 A l'extrême gauche. — Si, vous l'avez dit!
 M. Gopgrroy CAvaIGnac. — C'est un peu fort!
-Maurice Viollette. — Vous avez dit à peu près
+
+M. Maurice Viollette. — Vous avez dit à peu près
 textuellement que vous l'aviez reçue et que vous n'en
 aviez tenu aucun compte, et c'est pour cela que je vous
 ai répondu dans une interruption.
 M. GopErRoY CAVAIGNAC. — Vous aurez beau faire
 “pour introduire dans ce débat la déloyauté de vos interruptions. (Exclamations à l'extrême gauche)
 M. Maurice Viollette. — C'est vous qui...
-— M. PRÉSIDENT. — Monsieur Viollette, vous n'avez
+— M. le PRÉSIDENT. — Monsieur Viollette, vous n'avez
 pas la parole! M. Godefroy Cavaignac. — Je répète donc ici quel
 à été hier le sens de mes déclarations et pour répondre
 à ce que vient de dire M. le général André, qui essaie
@@ -3814,8 +3887,7 @@ de tirer une conclusion d'une note de M. le général
 “Zurlinden et qui a reproduit cette note après la déclaration que j'avais apportée, je vais vous lire la lettre
 ton ème que m'a adressée le général Zurlinden:.
 Monsieur le député.
-M. Charles Bos. — La signature est-elle légalisée?
-A l'extrême gauche. — Quelle estla date de cette lettre?
+M. Charles Bos. — La signature est-elle légalisée? (Exclamations au centre) A l'extrême gauche. — Quelle estla date de cette lettre?
 
 M. [p. 136] Godefroy Cavaignac. — Elle est du 7 avril 1903.
 M. Aristide Briand, — C'est une lettre de complaisance. (Bruit)
@@ -3828,6 +3900,9 @@ immédiat du général de Pellieux, est venu me trouver
 dans mon cabinet, aux Invalides, pour m'apporter cette
 lettre du général de Pellieux et appeler mon attention sur
 sa gravité.
+
+(Ah! ah! à V extrême gauche)
+
 Je fis venir immédiatement le général de Pellieux. Il était
 très surexcité, très énervé à l'idée qu'on pourrait l'accuser
 d'avoir cité trop légèrement une pièce fausse au procès
@@ -3901,12 +3976,16 @@ J'ai cru hier vous en avoir parlé à vous-même, mon
 ancien ministre; mais j'ai fait une confusion; c'est pour
 une autre affaire, concernant aussi le général de Pellieux...
 
+(Interruptions à gauche)
+
 Mais enfin, messieurs, vous êtes véritablement bien
 extraordinaires! Vous êtes véritablement bien assurés
 
 [p. 139] de votre mémoire, si vous essayez de tirer argument,
 
 cinq ans après, de ce qu'un homme... (Nouvelles interruptions sur les mêmes bancs).
+
+M. Gustave Rouanet. — Dix mois après.
 
 M. Godefroy Cavaignac. — De quelle date est la
 
@@ -4031,7 +4110,8 @@ M. Lasres. — Je ne comprends pas la portée de votre
 interruption.
 Écoutez cet article du Reichswehr, de Vienne, 1834,
 en date du 14 mars 1899. Je ne sais si c'est une correspondance de Paris; c'est l'écho de l'étranger que j'apporte ici pour qu'il reste dans votre conscience et que
-vous preniez vos responsabilités. (Très bien! très bien!:
+vous preniez vos responsabilités. (Très bien! très bien!: à droite)
+
 Le rempart de la patrie élevé par un patriotisme ardent
 et grâce à d'immenses sacrifices pécuniaires s'effondre
 lamentablement.
@@ -4166,7 +4246,8 @@ faux a été dénoncé. Par qui l'a-t-ii été? Est-ce par le
 
 — premier venu? Non. Qui avait découvert le faux Henry?
 C'est le commandant Cuignet.
-ENGERAND. — Un vaillant soldat et un
+
+M. Fernand ENGERAND. — Un vaillant soldat et un
 grand honnête homme! (Très bien! très bien!)
 M. Lasies. — Lorsque le commandant Cuignet a
 
@@ -4185,7 +4266,7 @@ bouche et vous l'avez jeté aux oubliettes au Mont-
 
 Valérien. (Applaudissements au centre et à droite)
 
-EnGerAnD. — C'est l'exacte vérité! …
+M. Fernand EnGerAnD. — C'est l'exacte vérité! …
 
 M. Lasies. — Oui, M. Jaurès aurait pu consulter les
 
@@ -4214,7 +4295,8 @@ Ce document, il faut que ce ministre l'entende; ce )
 ministre qui a dit à la tribune, pour vous flatter, qu'il
 voulait favoriser la découverte de la lumière, (Applaudissements sur les mêmes bancs) ce ministre qui songe,
 bien plus à son rôle de politicien qu'à son devoir de
-soldat. (Nouveaux applaudissements sur les mêmes
+soldat. (Nouveaux applaudissements sur les mêmes bancs. — Vives réclamations à gauche)
+
 M. LE PRÉSIDENT. — Monsieur Lasies, je vous invite
 à surveiller vos paroles.
 M. Marcel Sembat. — C'est un système de provocations calculées et que vous ne pouvez pas laisser continuer, monsieur le président.
@@ -4269,6 +4351,9 @@ vos journaux écrivaient tous les jours: L'affaire Panizzardi et l'affaire Cuign
 Rien dans l'affaire Cuignet? Écoutez, messieurs:
 Le 24 décembre 1902, je recevais du Mont-Valérien
 cette lettre
+
+Mon cher ami.
+
 Je lis dans la presse de ce matin que des efforts sont
 faits en vue de faire croire qu'il n'y a rien dans l'affaire
 Cuignet.
@@ -4284,7 +4369,8 @@ de trahison commis par des Français contre la France.
 
 [p. 151] Mais on s'est efforcé de me faire revenir sur mon témoignage et on a employé successivement à cet effet la tentative de subornation, la menace sous condition et enfin le
 faux.
-FERNAND ENGERAND. — Il est indispensable que -
+
+M. FERNAND ENGERAND. — Il est indispensable que -
 commandant Cuignet soit entendu; un gouvernement
 ne peut rester sous le coup d'aussi graves accusations. M. Lasies. — Vous me direz: Mais le conseil de
 guerre de Rennes a eu lieu, la cour de cassation, toutes
@@ -4408,6 +4494,8 @@ Signé : Général
 
 [p. 155] Mais lorsqu'on a communiqué aux deux premiers
 signataires de ce procès-verbal, ce décalque...
+M. Francis de Pressensé. — En chiffres!
+
 M. LaAsres. — Mais monsieur de Pressensé, l'adresse
 n'était pas en chiffres; on n'envoie pas de télégrammes
 avec une adresse en chiffres. (Très bien! très bien! sur
@@ -4450,9 +4538,9 @@ Cuignet a découvert le faux Panizzardi? (Applaudissements répétés à droite)
 Lorsque le commandant Cuignet a dit au ministre de
 la guerre d'alors: La pièce que vous avez lue à la tribune est un faux, le ministre de la guerre qui, prévoyant
 cependant tous les tracas que cette découverte provoquerait, sans hésiter un seul instant.
-Jures-Louis BRETON. — Quinze jours après.
-M. Lasres. — … A puni le coupable, tandis que lorsque le commandant Cuignet a découvert le faux Panizzardi, qu'a fait le ministre de la guerre, général André?
-fait enfermer au Mont-Valérien. La voilà, votre
+
+M. Jures-Louis BRETON. — Quinze jours après.
+M. Lasres. — … A puni le coupable, tandis que lorsque le commandant Cuignet a découvert le faux Panizzardi, qu'a fait le ministre de la guerre, général André? Il l'a fait enfermer au Mont-Valérien. La voilà, votre
 justice! Le voilà, votre amour de la vérité! (Applaudissements prolongés à droite et sur divers bancs)
 M. Maujan.— Le ministre de la guerre d'alors n'était
 pas le général André.
@@ -4470,7 +4558,9 @@ guerre: lorsque le commandant Cuignet est sorti du
 aviez infligée parce qu'il voulait dire la vérité dont vous
 prétendez être le partisan, il vous a renouvelé ses accusations par lettre, vous ne me démentirez pas! (Très
 bien! très bien! à droite)
-“….… vous a dit: Monsieur le ministre de la guerre, j'ai » découvert un crime; je le dénoncerai; je veux poursuivre ceux qui l'ont commis. Vous avez dit: Vous vous
+“….…
+
+Il vous a dit: Monsieur le ministre de la guerre, j'ai » découvert un crime; je le dénoncerai; je veux poursuivre ceux qui l'ont commis. Vous avez dit: Vous vous
 18 tairez: si vous ne vous taisez pas, je trouverai bien le
 moyen de vous empêcher de parler.
 Voilà ce que vous avez dit au commandant Cuignet!
@@ -4527,8 +4617,7 @@ caserne, M. Ribot, accomplissant le devoir que vous
 auriez dû accomplir, s'est tourné vers M. Jaurès et lui a
 demandé s'il reniait ces écrits, très bravement, M. Jaurès a refusé de les renier. Voilà vos amis, général
 André. (Applaudissements à droite et sur divers bancs
-au centre) C'est avec eux que vous voulez recommencer
-bataille; c'est vous qui nous avez déclaré la guerre.
+au centre) C'est avec eux que vous voulez recommencer la bataille; c'est vous qui nous avez déclaré la guerre.
 Eh bien! nous l'acceptons, nous aussi. Mais nous dirons
 au pays que c'est vous qui êtes responsable de cette discorde que vous allez de nouveau déchaîner. (Interruptions et bruit à gauche) Messieurs, si je voulais aller au
 fond de votre pensée, je découvrirais peut-être le table mobile qui vous pousse. Irais-je jusqu'à dire que
@@ -4557,7 +4646,8 @@ le revenu, mais votre Gouvernement vous a dit qu&
 n'en voulait pas et alors pour faire diversion, comme il
 n'y a plus de moines et qu'il n'y aura bientôt plus de
 curés, vous avez tenté de ressusciter l'affaire Dreyfus;
-voilà la vérité. (Exclamations à gauche et à l'extrême À
+voilà la vérité. (Exclamations à gauche et à l'extrême À droite)
+
 Et je dis à M. Jaurès: Vous et vos amis, de complicité avec le Gouvernement actuel, vous trompez les
 masses ouvrières; vous ne voulez pas exécuter le pro:
 gramme économique à l'aide duquel vous avez capté
@@ -4584,7 +4674,9 @@ A des faux parmi nous, nous les avons punis, nous les
 avons condamnés. C'est vous qui restez le parti des
 faussaires que vous couvrez. (Vives protestations à
 gauche et à l'extréme gauche. — Applaudissements
-» Si réellement vous voulez la vérité, si vous voulez un:
+» à droite)
+
+Si réellement vous voulez la vérité, si vous voulez un:
 grand débat, usez donc de votre influence sur le ministre de la guerre, et dites-lui de faire comparaître le
 commandant Cuignet, de le nommer commissaire du
 Gouvernement. Nous verrons alors si vous osez reprendre ce débat. Vous ne l'oserez pas. (Exclamations à
@@ -4652,12 +4744,12 @@ M. Francis DE Pressensé. — Messieurs, M. Lasies a
 
 [p. 163] déclaré que le parti des faussaires n'était pas le parti
 
-qui avait compté dans ses rangs l'auteur du faux
+qui avait compté dans ses rangs l'auteur du faux Henry…
 
 A droite. — À demain!
 
 vous me prétendez pas la lui enlever, j'imagine.
-à M. Francis PRESSENSÉ. — … mais que c'était notre
+à M. Francis de PRESSENSÉ. — … mais que c'était notre
 parti parce que d'après notre collègue, la dépêche
 _Panizzardi est un faux.
 
@@ -4713,7 +4805,9 @@ débat; seulement on nous a convoqués à la bataille;
 [p. 165] je vous ai répondu que nous serions présents. Vous
 voulez que nous nous battions, battons-nous! Vous
 verrez qui remportera la victoire. (Applaudissements à
-Ê - avait entendu parler de la dépêche Panizzardi; je sais
+droite et au centre)
+
+M. de Pressensé vient de nous dire qu'en 1894 on - avait entendu parler de la dépêche Panizzardi; je sais
 bien qu'il circulait des versions multiples. C'est pour
 cela que M. le ministre de la guerre aurait dû écouter
 le commandant Cuignet lorsqu'il voulait faire la lumière!
@@ -4834,7 +4928,8 @@ bancs à gauche)
 M. Georges Grosjean. — Le chiffre du colonel Panizzardi lui était particulier; il n'était pas celui de:
 l'ambassade.
 A gauche. — Comment le savez-vous?
-GEORGES GROSJEAN. — Par les documents.
+
+M. GEORGES GROSJEAN. — Par les documents.
 Je pourrais relater à cette occasion un incident fort grave
 dont je n'abstiendrai de me faire l'écho ici; mais j'affirme l'exactitude de mes renseignements.
 M. Francis de Pressensé. — Le chiffre de l'attaché
@@ -4842,14 +4937,15 @@ militaire est toujours particulier à l'attaché militaire et
 c'est le chiffreur de l'ambassade qui est chargé de chiffrer avec le chiffre de l'attaché comme avec le chiffre de
 « l'ambassadeur. Voilà la vérité. (Très bien! très bien!
 sur divers bancs à gauche)
-GEORGES GROSJEAN. — Jamais en un cas pareil et …
+
+M. GEORGES GROSJEAN. — Jamais en un cas pareil et …
 J'attaché étant présent à l'ambassade. Ne n'obligez pas
 à préciser davantage.
 M. LAsrEs. — Je vous ai indiqué à quelle source vous.
 pourriez trouver la vérité et la lumière. Il s'agit de
 savoir si vous voulez aller jusqu'à cette source, si
 
-[p. 170] vous voulez faire comparaître le commandant
+[p. 170] vous voulez faire comparaître le commandant Cuignet.
 
 Mais dans votre parti, on s'est servi non pas seulement de pièces fausses, mais encore vous dénaturez
 jusqu'aux sentiments des morts, qui ne sont pas là pour
@@ -4871,6 +4967,8 @@ considéré comme un ramassis de faussaires. (Mouvements divers)
 Eh bien! moi, je veux vous lire une lettre du général
 de Pellieux; la vôtre est de 1898, celle-ci est du 11 février
 
+1899-
+
 Cette lettre est écrite à celle qui était sa confidente,à
 sa mère.
 
@@ -4888,7 +4986,9 @@ Où en sommes-nous en France et qu'avons-nous fait pour
 mériter une magistrature pareille? Et ce qu'on a appris
 n'est rien encore.
 M. Vazeille. — Ce déballage est joli!
-.. auprès de ce que nous savons et
+..
+
+M. Lasies. auprès de ce que nous savons et
 - dirons: Certains des membres de cette Chambre doivent
 être et seront — s'il y a encore une justice au monde —
 ‘traduits devant les tribunaux pour forfaiture. Enfin! À
@@ -4901,7 +5001,8 @@ L'aveu de Dreyfus, nous l'avons eu! Il a accepté sa
 grâce qu'il traîne aujourd'hui comme un boulet, dont
 - ilvoudrait se débarrasser. (Applaudissements sur divers bancs à droite et au centre) -
 Voix diverses. — À demain! La clôture!
-LE PRÉSIDENT. — J'entends demander le renvoi de
+
+M. LE PRÉSIDENT. — J'entends demander le renvoi de
 la discussion à demain. (Oui! — Non!)
 Insiste-t-on pour le renvoi? (Non! non!)
 La parole est à M. le rapporteur.
@@ -4927,8 +5028,7 @@ une situation qui n'est pas équitable. (Interruptions à
 l'extrême gauche) Oui, c'est pour lui se trouver placé
 dans une situation injuste que de voir les conditions de
 son élection réglées au milieu des passions que développe fatalement parmi nous tout débat sur l'affaire "#4
-M. Gustave Rouanet. — Il fallait tenir ce langage à
-Judet!
+M. Gustave Rouanet. — Il fallait tenir ce langage à M. Judet!
 M. LE RAPPORTEUR. — Je vais précisément répondre
 sur ce point.;
 M. LAMENDIN. — Si vous parliez de l'élection Syveton!
@@ -5045,8 +5145,9 @@ la commission.
 Je le répète, que ceux qui ont par trop le désir d'invalider s'abstiennent et laissent faire aux autres. Ces
 autres feront un acte de justice. Comme rapporteur de
 la commission, messieurs, je termine en vous disant:
-au nom de la loyauté, au nom de la justice, la validation s'impose. (Très bien! très bien! au centre et sur.
-parole? (Non! non!)
+au nom de la loyauté, au nom de la justice, la validation s'impose. (Très bien! très bien! au centre et sur. divers bancs)
+
+M. LE PRÉSIDENT. — Pcrsonue ne demande plus la parole? (Non! non!)
 Je mets aux voix les conclusions de la commission
 qui tendent à la validation des opérations électorales
 dû deuxième arrondissement de Paris.
@@ -5099,7 +5200,7 @@ Thivrier et Walter, et est ainsi conçu:; à
 
 La Chambre, applaudissant en toute occasion à
 
-. révélation de tout scandale et de tout crime qui déconsidère le militarisme et en accélère la ruine au profit.
+. la révélation de tout scandale et de tout crime qui déconsidère le militarisme et en accélère la ruine au profit.
 du socialisme, décide une enquête sur tous les méfaits
 du militarisme et sur les réclamations contre les jugements des conseils de guerre.
 Le troisième est ainsi conçu: À
@@ -5151,8 +5252,7 @@ pas lhonneur d'appartenir, qui est plus près de
 M. Jaurès que je ne le suis, n'a pas caché sa pensée.
 — Je demande la parole.
 M. Rmor. — J'ai le droit assurément de m'emparer
-de manifestations publiques. Ce groupe a dit — je …
-rends hommage, c'était la vérité qui sortait de sa délibération — que si une motion, quelle qu'elle soit,
+de manifestations publiques. Ce groupe a dit — je … lui rends hommage, c'était la vérité qui sortait de sa délibération — que si une motion, quelle qu'elle soit,
 était faite, quoi que chacun pût penser du fond de
 l'affaire, on serait d'accord pour dire nous n'avons pas
 le droit de la discuter, c'était la vérité, je n'entends,
@@ -5351,9 +5451,9 @@ Mais j'aurais en même temps, moi qui avais déclaré ne
 vouloir accepter la revision que si je croyais l'homme
 innocent, j'aurais en même temps apporté mon témoignage à une cause que, dans ma conscience, je ne
 croyais pas juste. Voilà pourquoi je n'ai pas voulu
-engager la revision. (Applaudissements au centre et à
+engager la revision. (Applaudissements au centre et à droite)
 
-JAuRÈS. — Seul juge!
+M. JAuRÈS. — Seul juge!
 
 M. Ribot. — L''honorable M. Cavaignac a agi sans
 aucun doute dans la sincérité de sa conscience; je
@@ -5371,7 +5471,7 @@ aflicher une déclaration dont la fausseté matérielle a.
 
 (M. Cavaignac fait un signe d'assentiment)
 Qu'est-ce que cela prouve? Cela prouve qu'il ne faut
-pas que la politique entre dans la justice. (Applaudissements au centre et à droite) Cela prouve que jamais,
+pas que la politique entre dans la justice. (Applaudissements semants au centre et à droite) Cela prouve que jamais,
 sous aucun prétexte, il ne faut que vous vous instituiez
 ici des juges, comme vous venez de le faire, écoutant
 les échos...
@@ -5396,11 +5496,11 @@ sommes à la merci des surprises d'une éloquence enflammée où des passions s'
 sommes pas des juges; nous ne pouvons pas l'être.
 (Applaudissements au centre et à droite)
 
-M. Francis de Pressensé. — Nous demandons des
+M. Francis de Pressensé. — Nous demandons des juges!
 
 M. Risor. — Ce n'est pas ici qu'il faut les demander!
 
-Jaurès. — Si! (Exclamations au centre)
+M. Jaurès. — Si! (Exclamations au centre)
 
 Rwor. — Et voilà pourquoi, en 1900, nous avons
 émis ce vote si considérable par le nombre de suffrages
@@ -5448,7 +5548,7 @@ M. RiBoT. — Quand vous voudrez faire une enquête
 
 [p. 189] sur la guerre de Chine, nous sérons prêts à le faire.
 (Très bien! très bien! au centre)
-M. Francs PRESsENsÉ. — Pourquoi sur la guerre
+M. Francs de PRESsENsÉ. — Pourquoi sur la guerre
 de la Chine et pas sur autre chose?
 M. Ribot. — Il ne s'agit pas de cela, il s'agit de la
 procédure de revision (Dénégations à l'extrême gauche) que vous introduisez en ce moment contrairement
@@ -5525,7 +5625,7 @@ gauche) M.
 Simyan. — Le ministre de la guerre n'a pas dit
 autre chose!
 à M. Risor. — J'accueille très volontiers l'explication
-4 dire qu'elle me surprend un peu. Je ne crois pas que
+de M. le président du conseil. Il me permettra de lui dire qu'elle me surprend un peu. Je ne crois pas que
 dans un pays comme le nôtre le ministre de la guerre,
 détenteur de ce dossier, ait besoin de se défendre contre
 les soupçons. (Applaudissements au centre. — Exclamations à l'extrême gauche et à gauche) Soit!
@@ -5547,7 +5647,8 @@ simplement à garantir qu'aucune pièce n'avait été
 détournée. (Interruptions à l'extrême gauche) Non, ce
 n'est pas pour cela que sont faits les magistrats. Car
 enfin, quel rôle leur ferez-vous jouer? Je voudrais que
-M. le ministre de la justice fût à son banc, je lui demanderais ce qu'il pense de ce rôle qu'on destine aux magismagistrat qui acceptera une pareille besogne, une fonction aussi humiliée! (Applaudissements au centre et sur
+M. le ministre de la justice fût à son banc, je lui demanderais ce qu'il pense de ce rôle qu'on destine aux magismagistrat de la République! Je lui demanderais s'il y a un magistrat qui acceptera une pareille besogne, une fonction aussi humiliée! (Applaudissements au centre et sur divers bancs)
+
 Soit! vous le voulez, vous ferez comme vous voudrez,
 mais vous entamez là une procédure illégale dans son
 principe, étrange dans ses procédés, qui ouvre de nouveau l'ère des agitations.
@@ -5592,7 +5693,8 @@ M. Jaurès. — Depuis que j'ai annoncé que j'avais
 l'intention à propos de l'affaire Syveton de répondre au
 rapport de la commission, je vous affirme que je mai
 . jamais vu M. le ministre de la guerre. (Mouvements di-
-M. PAUL BEAUREGARD. — Ceci est une hypocrisie.
+M. PAUL BEAUREGARD. — Ceci est une hypocrisie. (Bruit)
+
 Je constate que vous n'avez nullement attaqué mon
 rapport. M.
 Ribot.
@@ -5601,7 +5703,9 @@ qu'une chose, c'est que M. le ministre de la guerre a
 pris les devants, qu'il s'est précipité vers cette demande
 d'enquête que son devoir strict aurait été d'arrêter.
 (Vifs applaudissements au centre et à droite. — Interruptions à l'extrême gauche)
-— Comment !
+—
+
+M. Levraud. Comment !
 M. Le PRÉSIDENT. — Messieurs, laissez parler M. Ribot!
 M. Ribot. — Et sur quoi allez-vous enquêter, monsieur
 le ministre de la guerre, assisté de M. Jaurès?,
@@ -5629,7 +5733,8 @@ il à dit: Oui, dans mon parti, il y avait les politiques
 près des élections et parce qu'ils ne voulaient pas compromettre leur siège électoral. Moi, je me suis jeté en
 avant; mais nous n'avons pas perdu notre temps parce
 qu'en accumulant ainsi les attaques contre l'armée... (Interruptions a gauche et à l'extrême gauche)
-FRANCIS DE PRESSENSÉ. — Il n'a pas dit cela !
+
+M. FRANCIS DE PRESSENSÉ. — Il n'a pas dit cela !
 A droite. — Lisez le texte!
 M. Risot. — Oh! je vais lire. (Applaudissements au
 centre et à droite)
@@ -5683,7 +5788,7 @@ M. DE PRESSENSÉ. — Pas de l'armée, du militarisme !
 M. Ribot. — Eh bien! je plains le Gouvernement
 obligé de vous suivre comme il l'a fait.
 
-(M. Walter interrompt violemment au milieu du (
+(M. Walter interrompt violemment au milieu du ( bruit.)
 
 (Vives protestations au centre et à droite. —
 
@@ -5915,8 +6020,7 @@ tribune. (Mouvements divers) J'explique maintenant le vote qu'un certain nombre
 de mes amis et moi-même allons rendre; il nous est
 impossible après les révélations qu'a apportées
 M. Jaurès... (Rires à droite. — Applaudissements à l'extrême gauche et sur divers bancs à gauche) de clôturer ce débat par l'ordre du jour pur et simple.
-Nous voterons donc l'ordre du jour proposé parles
-gauches et qui prend acte des déclarations du Gouvernement, ordre du jour que le Gouvernement a accepté
+Nous voterons donc l'ordre du jour proposé par les gauches et qui prend acte des déclarations du Gouvernement, ordre du jour que le Gouvernement a accepté
 et par lequel nous lui demandons d'accomplir simplement des actes politiques.
 M. LE PRÉSIDENT. — La parole est à M. Émile Chautemps.
 M. Éuize CnauremPs. — Je veux faire une simple.
@@ -6049,7 +6153,9 @@ retiré.
 [p. 209] ho: a ambre est appelée à se prononcer sur la priorité:
 à accorder à l'un des cinq projets de résolution dont
 elle est saisie.
-— Je demande la parole.
+—
+
+M. Chapuis. Je demande la parole.
 Cuapuis. — Après les déclarations qui ont été
 faites par le Gouvernement; nous disant qu'il n'avait
 pas l'intention, en consultant le dossier, de rouvrir l'affaire (Rumeurs au centre et à droite) et de recommencer ici des discussions qui divisent le pays, j'ai déposé AU
@@ -6076,14 +6182,16 @@ droit,
 On a bien fait d'y mettre ordre; on a eu raison de
 frapper les coupables et on devra, dans l'avenir, procéder
 à toutes les épurations nécessaires pour faire de
-cette armée une armée soumise à la République.
-voter sur la priorité.
+cette armée une armée soumise à la République. (Ap' plaudissements à gauche)
+
+M. LE PRÉSIDENT. — Je vais appeler la Chambre à voter sur la priorité.
 Il y a cinq ordres du jour.
-La priorité a d'abord été demandée pour celui de 4}
+La priorité a d'abord été demandée pour celui de MM. Jaurès, Maujan, Charles Bos, Henri Brisson,
 Gouzy et Jean Codet, qui est ainsi conçu: OUR
 La Chambre, prenant acte des déclarations du Gouvernement, passe à l'ordre du jour. À
-du conseil.
-du conseil.
+du conseil. Je demande la parole.
+
+M. LE PRÉSIDENT. — La parolo est à M. le président du conseil.
 et des cultes. — Je ne pense pas que lorsque M. Ribot
 parlait de prolonger de quelques semaines l'existence
 du cabinet, il pût croire que personnellement j'attachais
@@ -6101,10 +6209,15 @@ La Chambre me permettra dès lors, quelque jugement
 qu'on puisse porter de ce côté, (la droite) de ne pas
 prendre parti pour l'un ou pour l'autre de ces ordres du
 jour. (Applaudissements à gauche. — Rires et applaudissements ironiques à droite)
+M. LE PRÉSIDENT. — La parole est à M. Vazeille.
+
 M. Vazeuze. — Messieurs, l'heure à laquelle nous
-sommes arrivés m'interdit de longues explications.
-“vous voulez hâter la fin de cette discussion, il faut
-; M. Boury. — Nous pourrions tous expliquer notre
+sommes arrivés m'interdit de longues explications. (Interruptions à droite)
+
+M. LE PRÉSIDENT. — Mcssicurs, je vous en prie, si “vous voulez hâter la fin de cette discussion, il faut
+; écouter.
+
+M. DE Boury. — Nous pourrions tous expliquer notre
 vote; on n'en finirait pas.
 M. Vazeille. — Il ne s'agit pas d'explication de vote;
 j'étais inscrit dans la discussion...
@@ -6133,12 +6246,15 @@ un boulet. Et voilà pourquoi je m'étais proposé de déposer
 au cours de cette discussion, une demande d'enquête
 parlementaire, dans des conditions qui permettraient;
 d'arriver à la vérité entière.
-vernement d'une enquête administrative.
+
+J'y ai renoncé à la suite de l'acceptation par le vernement d'une enquête administrative.
 La façon dont s'est déroulé ce débat ne m'a pas permis de donner les explications que j'avais à fournir. Je
 suis convaincu que l'occasion se représentera pour moi:
-de les exposer intégralement à cette tribune. (Mouve-:
+de les exposer intégralement à cette tribune. (Mouve-: divers)
+
 Sur un grand nombre de bancs. — Aux voix!
-priorité du projet de résolution de MM. Jaurès, Maujan, Henri Brisson, Charles Bos, Gouzy, Jean Codet,
+
+M. LE PRÉSIDENT. — Je cousulte la Chambre sur la priorité du projet de résolution de MM. Jaurès, Maujan, Henri Brisson, Charles Bos, Gouzy, Jean Codet,
 ainsi conçu:
 La Chambre, prenant acte des déclarations du Gouvernement, passe à l'ordre du jour.
 Il y à une demande de scrutin, signée de MM. Lassalle, Féron, Raymond Leygue, Basly, Lucien Cornet,
@@ -6162,7 +6278,7 @@ priorité à M. Chapuis, me ralliant à son texte.
 M. LE PRÉSIDENT. — C'est exact. Je vais appeler la
 “Chambre à se prononcer sur la priorité du projet de
 résolution de MM. Chapuis et Péret, dont je rappelle
-W. La Chambre, confiante dans le Gouvernement, et
+les termes La Chambre, confiante dans le Gouvernement, et
 résolue à ne pas laisser sortir l'affaire Dreyfus du
 domaine judiciaire, passe à l'ordre du Jour. M. Massabuau. — Je demande la parole pour expli_quer mon vote.
 PAR je ET
@@ -6237,7 +6353,8 @@ font le dépouillement.)
 ment du scrutin:
 Nombre des votants! 325 )
 La Chambre des députés a adopté.;
-Chambre 55 voix pour la politique de M. Jaurès et la.
+
+M. LE Hérissé. — Je constate qu'il y a dans la Chambre 55 voix pour la politique de M. Jaurès et la.
 réouverture de l'affaire Dreyfus. Il importe que le pays « le sache.
 
 à À TEEN
@@ -6245,7 +6362,7 @@ réouverture de l'affaire Dreyfus. Il importe que le pays « le sache.
 [p. 217] Annexe au procés-verbal de la séance
 du mardi 7 avril eut
 4 les conclusions de la commission d'enquête tendant à
-, validation des opérations électorales du deuxième arrondissement de Paris. (Résultat du pointage)
+, la validation des opérations électorales du deuxième arrondissement de Paris. (Résultat du pointage)
 Nombre des votants........+ 509 JE RUN
 SEE Pour l'adoption.....
 La Chambre des députés n'a pas adopté. ARE
@@ -6562,14 +6679,26 @@ Maret (Henry). Marot (Félix). Maruéjouls. Mougeot.
 Pams. Pelletan (Camille). Peureux. Pierre Poisson. Puech.
 Rouby.
 Saint-Martin (de). Sarraut (Albert). Sireyjol.
-Caillaux. Castellane (comte Boni de). Castillard. Gauvin
+Caillaux. Castellane (comte Boni de). Castillard. Gauvin (Ernest).
+Chabert (Justin) (Rhône).
+Chamerlat.
+Chanoz.
+Coache,
+Cochin (Denys).
+Couyba.
 David (Henri) (Loir-et-Cher). Derveloy. Deschanel (Paul).
 
 Le Bail. Le Mare. Le Moigne. Leroy (Modeste). Leygues
 (Georges) (Lot-et-Garonne).
 Millerand. Mollard. Monjou (de). [p. 235] Les nombres annoncés en séance avaient été de:
 
-absolue.
+Nombre des votants 545
+
+Majorité absolue. 278
+
+Pour l'adoption 867
+
+Contre 178
 
 Mais, après vérification, ces nombres ont été rectifiés conformément à la liste de scrutin ci-dessus.
 
@@ -6660,9 +6789,8 @@ Saint-Martin (de). Saint-Pol (de). Savary de Beauregard.
 Roue (Eugène) (Saône-et-Loire). Sibille. A
 Allard.
 Bénézech. Bérard (Alexandre). Bichon. Bignon (Paul).
-Chauvière. Constans (Paul) (Allier). Coutant
-Dejeante. Delarbre. Delarue. Delcassé. Delory.
-(Gaston). Dubuisson. Dufour (Jacques).
+Chauvière. Constans (Paul) (Allier). Coutant (Jules) (Seine).
+Dejeante. Delarbre. Delarue. Delcassé. Delory. Doumergue (Gaston). Dubuisson. Dufour (Jacques).
 
 Mot [p. 240] Laurençon. Lechevallier. Le Hérissé. Limon.
 Maruéjouls. Maure. Meslier. Mirman. Mougeot. .
@@ -6833,7 +6961,11 @@ Basly. Bepmale. Berteaux. Bouhey-Allex. Bourrat. Breton
 (Jules-Louis).
 - Dasque. Debaune (Louis). Devèze. Dubief.
 
-[p. 350] Labussière. Lafferre. Lamendin. Lassalle. Lesage, Leygue
+[p. 350] Jaurès.
+
+Krauss.
+
+Labussière. Lafferre. Lamendin. Lassalle. Lesage, Leygue
 (Honoré) (Haute-Garonne). Leygue (Raymond) (Haute- Garonne). Loup.
 
 Pajot. Pastre. Pressensé (Francis de).
@@ -6843,13 +6975,15 @@ n'oxt pas pris part au vote: MM. Abel-Bernard. Adam (Achille). Allard. Alsace
 - Édouard).
 Ballande. Bansard des Bois. Baron (Jules) (Maiïne-et-Lo re): DE
 Baudry d'Asson (de). Beauregard (Paul) (Seine). Beauregard
-(de) (Indre). Begey. Bénézech. Benoist (de) (Meuse). Bérard à
+(de) (Indre). Begey. Bénézech. Benoist (de) (Meuse). Bérard (Alexandre). Berger (Georges). Bertrand (Lucien) ( Drôme).
 Bertrand (Paul) (Marne). Bizot. Boissieu (baron. de).
 Bonvalot. Bony-Cisternes. Borgnet. Bouctot. ;
 Bourgeois (Paul) (Vendée). Boury (de). Bouveri. Brice.
 (Jules) (Meurthe-et-Moselle). Brice (René) (Ille-et-Vilaine). …
 Brindeau. Brisson (Joseph) (Gironde). Broglie (due de).
-( Cachet. Cadenat. Cardet. Carpot. Castelnau (de).
+( Buisson (Ferdinand) (Seine). Buyat.
+
+Cachet. Cadenat. Cardet. Carpot. Castelnau (de).
 Cavaignac (Godefroy). Cère (Emile). Chambige. Chambrun
 (marquis de). Chanal. Charles Benoist (Seine). Charles
 
@@ -6951,7 +7085,9 @@ pour.
 M. Isnard déclare qu'il a été porté par erreur comme
 vant voté contre, et qu'en réalité il avait voté pour.
 Dans le scrutin du 7 avril, sur la seconde partie de l'ordre du jour de M. Chapuis:
-… Louis Debaune déclare qu'il a été porté par erreur
+…
+
+M. Louis Debaune déclare qu'il a été porté par erreur
 comme ayant voté contre, et qu'en réalité il avait voté
 pour. Dans le scrutin du 7 avril, sur l'ensemble de l'ordre du jour de M. Chapuis:
 M. Vacherie déclare qu'il a été porté par erreur comme
@@ -6967,8 +7103,7 @@ Fer SE Pierre Poisson déclare qu'il a été porté par erreur
 : “M. Che puis et qu'en réalité il s'est abstenu.:
 SERRE
 
-[p. 356] Rectifications portées au Journal officiel du vendredi
-avril :
+[p. 356] Rectifications portées au Journal officiel du vendredi 10 avril :
 Dans le scrutin du 7 avril sur la deuxième partie de
 l'ordre du jour de M. Chapuis: AL,
 M. Lafferre déclare qu'il a été porté par erreur comme
@@ -6993,7 +7128,7 @@ M. Cloarec, empêché d'assister à la séance du 7 avril,
 déclare que, s'il avait été présent, contrairement à ce qui dis me.
 été porté par erreur, il aurait voté: 1° contre la priorité en
 faveur de l'ordre du jour de MM. Jaurès, Henri Brisson,
-Jean Codet et Maujan: » pour la priorité en faveur de l'ordre du jour Chapuis; 3° pour la seconde partie du même
+Jean Codet et Maujan: » 2° pour la priorité en faveur de l'ordre du jour Chapuis; 3° pour la seconde partie du même
 ordre du jour.
 M. Carpot déclare qu'il a été porté par erreur, dans les
 scrutins du 7 avril, comme ayant voté pour la priorité en
@@ -7006,8 +7141,7 @@ faveur de l'ordre du jour Chapuis, et comme s'étant abstenu
 il s'était abstenu dans les deux premiers scrutins et avait
 voté pour dans le dernier.
 Dans le scrutin du même jour sur la priorité en faveur de
-l'ordre du jour de MM. Jaurès, Henri Brisson, Jean Codet
-Maujan, M. François Arago déclare qu'il a été porté par,
+l'ordre du jour de MM. Jaurès, Henri Brisson, Jean Codet et Maujan, M. François Arago déclare qu'il a été porté par,
 ni erreur comme n'ayant pas pris part au vote et qu'en réalité;
 
 il avait voté contre. Rectifications portées au Journal officiel du samedi
@@ -7015,12 +7149,12 @@ il avait voté contre. Rectifications portées au Journal officiel du samedi
 Dans le scrutin du 7 avril sur la seconde partie de l'ordre,
 du jour de M. Chapuis:
 
-. Emmanuel Arène déclare qu'il a été porté par erreur
+.
+
+M. Emmanuel Arène déclare qu'il a été porté par erreur
 comme ayant voté pour, et qu'en réalité il s'était abstenu.
 Dans le scrutin du 7 avril sur la priorité en faveur de
-l'ordre du jour de MM. Jaurès, Henri Brisson, Jean Codet et
-
-M. Gervais (Seine) déclare qu'il a été porté par erreur
+l'ordre du jour de MM. Jaurès, Henri Brisson, Jean Codet et Maujan M. Gervais (Seine) déclare qu'il a été porté par erreur
 comme ayant voté contre, et qu'en réalité il avait voté
 
 pour. M. Buyat déclare qu'il a été porté, dans les scrutins du
@@ -7031,7 +7165,7 @@ Maujan; comme n'ayant pas pris part au vote sur la seconde
 partie de l'ordre du jour de M. Chapuis; comme ayant voté
 CDI vire la priorité en faveur de l'ordre du jour de M. Chapuis;.
 
-comm en'ayant pas pris part au vote sur l'ensemble de l'orPa jour de M. Chapuis, et qu'en réalité il avait eu l'intention de s'abstenir dans le premier et le deuxième scrutin et de voter pour dans les trois autres.
+comm en'ayant pas pris part au vote sur l'ensemble de l'ordre du jour de M. Chapuis, et qu'en réalité il avait eu l'intention de s'abstenir dans le premier et le deuxième scrutin et de voter pour dans les trois autres.
 
 [p. 358] Rectifications portées au Journal officiel du dimanche m avril:
 Dans le scrutin du 7 avril sur la priorité en faveur de
@@ -7052,8 +7186,7 @@ même ordre du jour; comme ayant voté pour l'ensemble.
 du même ordre du jour, et que s'il avait été présent,
 il aurait voté contre dans les deux premiers scrutins et se
 serait abstenu dans le troisième.
-Rectifications portées au Journal officiel du mercredi.
-avril :
+Rectifications portées au Journal officiel du mercredi. 15 avril :
 C'est par suite d'une erreur matérielle que M. d'Estournelles a été porté comme absent par congé dans les sCrutins de la séance du 7 avril. En réalité, l'honorable membre
 avait voté pour la priorité de l'ordre du jour de MM. Jaurès,
 Henri Brisson, Jean Codet et Maujan. Il s'était abstenu sur à
@@ -7077,6 +7210,6 @@ abstenu dans le scrutin sur la validation des opérations électorales du deuxi�
 « L'honorable membre déclare également qu'il aurait voté
 contre la priorité de l'ordre du jour de M. Jaurès et pour la
 priorité de l'ordre du jour de M. Chapuis.
-: on donné le bon à tirer après corrections:
+: Nous avons donné le bon à tirer après corrections:
 ; pour deux mille exemplaires de ce dix-septième cahier
 le mardi 28 avril 1903.

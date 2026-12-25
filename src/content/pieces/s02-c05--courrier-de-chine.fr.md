@@ -20,6 +20,8 @@ je pourrai d'histoire.
 
 Nous publions aujourd'hui les deux premiers courriers
 
+Mon cher Péguy
+
 Voici des notes, faites-en ce que vous voudrez. Elles
 sont exactes autant que je l'ai pu. J'ai supprimé les
 accusations personnelles que nous ne pouvons peut-être
@@ -63,7 +65,7 @@ Les autres concessions ont été épargnées.
 [p. 69] Les ruines s'entassent dans les faubourgs de
 Tien-Tsin, où le colonel de Pélacot livra les engagements sévères des 11 et 12 juillet.
 
-Yang-Tsoun, qui avait entre et 60.000 habitants, est peuplée maintenant de 3 ou 4.000 Chinois
+Yang-Tsoun, qui avait entre 4© et 60.000 habitants, est peuplée maintenant de 3 ou 4.000 Chinois
 faméliques et pillards. Les maisons n'ont plus ni
 portes ni fenêtres.
 
@@ -110,7 +112,7 @@ devoir.
 Après Tien-Tsin on ne se battit plus; une armée
 de pillards ne peut plus se battre. Ce sont les soldats de Dupont entre Cordoue et Baylen. Il n'y eut
 pas de résistance sur la route; Pékin, défendu, eût
-été
+été imprenable.
 
 Le pillage de Pékin fut complet et l'exemple vint
 de haut. Ce ne sont pas des accusations que j'apporte ici: car je n'ai pas de preuve absolue, mais
@@ -368,8 +370,7 @@ Lucien Herr: la Révolution sociale;
 Charles Andler: traduction nouvelle du Manifeste
 communiste, préface et notes.
 Lagardelle commence le lundi 28 janvier, à cinq
-heures et demie, au Collège libre des Sciences sociales,
-rue Serpente, le cours qu'il avait dès longtemps
+heures et demie, au Collège libre des Sciences sociales, 28, rue Serpente, le cours qu'il avait dès longtemps
 promis d'y faire sur le mouvement ouvrier en France.
 Le Gérant : CHARLES PÉGUY
 Ce cahier a été composé par des ouvriers syndiqués

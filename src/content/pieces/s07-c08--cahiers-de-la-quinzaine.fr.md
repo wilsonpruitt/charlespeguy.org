@@ -134,3 +134,5 @@ Je n'insisterais point tant sur cette analyse du travail industriel et sur cette
 Au demeurant, il faut avouer que le cas du prêtre Gapone est très singulier. Mais qu'est-ce qui n'est pas singulier, pour nous Occidentaux, pour nous Français, dans tout ce qui vient non seulement du mouvement russe, de ce mouvement russe, mais généralement de tout le caractère et de toute la vie de ce peuple.
 
 Charles Péguy
+
+W'i

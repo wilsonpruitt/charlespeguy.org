@@ -94,8 +94,12 @@ No translation has run since v2. `translate-batch.ts` is not built.
      (16 of 26 in corrected pieces, 7 of 14 in pieces left alone as clean); 17 are sound apart from stray marks or punctuation. Mostly MISSING text: short or last lines, footnotes (s05-c04 p. 86, ~200 words),
      speakers' names (s06-c11 p. 97, nearly all), figures and article numbers (s09-c05), short verse lines (s15-c10 p. 95), abbreviations in s07-c15 (*ms*, *ns*, &). Also wrong real words (*reconduire* for *l'éconduire*, s05-c13 p. 108),
      raw OCR in s06-c06, and *Jean-Christophe* (Wikisource) follows a later edition than the cahiers (Reinhart / Kœchert).
-     **~30 of 40 of these errors are already right in archive.org's own text** (`pages()[...]['lines']`), so: ⬜ free pass that inserts missing runs from archive.org, incl. the "left alone" pieces;
-     ⬜ re-measure on 40 NEW random pages; only then price a whole-page image transcription (rough guess $350-450 for all pages, Opus batch). Full EN run waits for this.
+     **~30 of 40 of these errors are already right in archive.org's own text** (`pages()[...]['lines']`), so: ✅ free pass done 2026-12-25 (`scripts/restore_missing.py --apply`, one-off: do NOT re-run; undo log `raw/ia/restored-log.json`): 10,592 additions, ~31,800 words, in 235 pieces;
+     *Jean-Christophe* skipped (other edition). Checked on scans before applying: 33 of 36, then 24 of 24 right in the words, but archive.org misreads FIGURES: the 2,668 additions holding one are in `raw/ia/restored-figures.json`.
+     ✅ re-measured on 40 new pages (seed 5151, `raw/fullpage-test2`): **16 of 40** still lose or change content (4 of them other-edition pages), was 23.
+     ⛔ **INVENTED WORDING FOUND.** The French of 55 pieces (5,350 pages) is a May 2026 machine "vision OCR" that in places wrote plausible words that are not on the page
+     (s13-c11 p. 37 *ne se mêle pas* for *continue … de se mêler*; s09-c03 p. 44; s12-c10 p. 37: all confirmed on scans). `scripts/wrong_words.py` finds them -> `raw/ia/wrong-words.json`.
+     Worst 27 pieces, 2,810 pages: s01-c01 s01-c01 s01-c05 s02-c05 s02-c11 s03-c01 s03-c12 s05-c12 s05-c16 s06-c04 s06-c04 s06-c09 s07-c08 s07-c12 s08-c05 s09-c03 s11-c03 s11-c13 s11-c14 s12-c07 s12-c10 s12-c10 s13-c07 s13-c09 s13-c11 s15-c03 s15-c09. ⬜ Re-transcribe these from the page images before any translation; check their existing English.
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →

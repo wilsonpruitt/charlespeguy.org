@@ -9,25 +9,45 @@ wordCount: 22513
 ---
 Dans les vingt cahiers de leur cinquième série, année
 scolaire 1903-1904, nos cahiers ont publié
-— HENRI DAGAN. — les massacres de Kichinef. 2 »
+—
+
+V-i. HENRI DAGAN. — les massacres de Kichinef. 2 »
 V-o. — Paul Dupuy. — la vie d'Évariste Galois.. 2
 — le monument de Renan...................
 — Romain Rolland. — Le Théâtre du Peuple.
 — GEORGES CLEMENCEAU. — Discours pour la liberté 2 »
 —
-DANIEL HALÉvy. — Histoire de quatre ans,
+
+V-6. DANIEL HALÉvy. — Histoire de quatre ans,
 ; — Henri Michel.— Notes sur la Hollande et sur
 l'intimité. — Henri Lebeau, Jérôme et Jean Tharaud.—
-Romain Rolland. — Jean-Christophe. — CRT
+
+Moines de l'Athos 2 »
+
+V-8. — Dr. Karl Brunnemann. — Maximilien Robespierre 2 »
+
+V-9. Romain Rolland. — Jean-Christophe. — CRT
 — RomaIN RoLLAND. — Jean-Christophe.
 la seule édition complète. — II. — le matin.........
 — M. M, Mangasarian. — Le monde sans Dieu 2 » V-12.
 — petites garnisonS.....
 — GABRIEL TRARIEUX. — Hypatie............. —
 Émile Moselly. — Jean des Brebis ou le
-— le congrès de Dresde, — édition GASTON.
-RAPHAËL. —
-Louis Ménard. — Prologue d'une Révolution
+—
+
+livre de la misère épuisé
+
+V-16. le congrès de Dresde, — édition GASTON.
+RAPHAËL. — 4 »
+
+V-17. — François Porche. — à chaque jour 2 »
+
+V-18. Louis Ménard. — Prologue d'une Révolution 4 »
+
+V-19. — Jérôme et Jean Tharaud. — les hobereaux 1 »
+
+V-20. — congrès des U. P. mai 1904 2 »
+
 Voir à l'intérieur en fin de ce cahier les conditions
 et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
@@ -191,7 +211,7 @@ convaincre de cette nécessité. Tel autre pour des raisons pédagogiques ou soc
 l'armée ou des arts. Souvent même le seul souvenir
 d'années d'enfance pénibles suffit à expliquer la haine
 inspiratrice d'un pamphlet ou d'un roman.
-Il de soi aussi que dans la plupart des cas les critiques adressées à l'école s'accompagnent de proposi- hi.
+II va de soi aussi que dans la plupart des cas les critiques adressées à l'école s'accompagnent de proposi- hi.
 
 LACS RHONE à :
 
@@ -228,8 +248,7 @@ effort moindre : musique, chant, gymnastique, etc.
 Souvent elle est entièrement libre. Le travail essentiel
 est donc fait dans la matinée. Cela ne va point sans in_ convénients: « Que des profanes ou même des médecins affirment mille fois, que l'enseignement de l'après-midi reste sans valeur et sans résultats, il était en tout
 cas, surtout pour de jeunes élèves, beaucoup moins
-antinaturel que cette file bien trop longue des heures de
-matinée; qui se termine souvent par des maux de
+antinaturel que cette file bien trop longue des heures de la matinée; qui se termine souvent par des maux de
 
 [p. 22] tête, des maux de cœur et autres symptômes analogues. » (1)
 
@@ -254,7 +273,7 @@ travail véritable éveille de l'intérêt, ne lâche plus son
 homme, l'enchaîne. N'est-ce pas enseigner à la jeunesse
 l'amour du superficiel, et le dégoût du travail, que de
 l'empêcher par la diversité et l'abondance des travaux
-de se consacrer à fond à aucun? » »
+de se consacrer à fond à aucun? » » (2)
 
 À ce travail de la classe s'ajoute celui de la maison.
 Il n'est guère possible que tant d'heures de classe ne
@@ -263,7 +282,7 @@ représentent pas trois ou quatre heures de travail à
 (2) L. Gurlitt: Der Deutsche und seine Schule. Page 166.!?
 
 [p. 23] effectuer pour faire les devoirs et apprendre les leçons.
-» qui implique une journée de travail de dix à douze heures. Est-il nécessaire d'insister sur les effets funestes;
+» Ce qui implique une journée de travail de dix à douze heures. Est-il nécessaire d'insister sur les effets funestes;
 d'une telle journée sur la santé des enfants? Les médecins allemands sont unanimes à s'en plaindre et rendent
 l'école responsable pour une grande part des maladies;
 qu'ils soignent. Ils se lamentent en particulier sur la:
@@ -532,7 +551,7 @@ libres, donner au talent les moyens de s'exercer librement, en toute sécurité,
 
 principal de ceux qui ont pour charge d'imprimer une
 direction à l'école. » (2) Ce vœu est encore resté trop
-platonique et les professeurs estiment en grande majorité que les règlements demeurent trop nombreux et
+platonique et les professeurs estiment en grande majorité que les règlements demeurent trop nombreux et mesquins.
 
 Les supérieurs ne leur semblent pas non plus user
 toujours de leur autorité dans un bon sens. Ils pourraient en guidant les professeurs, en les soutenant
@@ -713,8 +732,7 @@ Page 236. M. Paulsen, professeur d'histoire de l'enseignement à
 l'Université de Berlin, cherche également à réfuter les critiques
 exagérées et à proposer les réformes possibles et indispensables.
 
-(2) Cf. sur ce dernier point H. Güring: Die neue Schule. Pages
-et suivantes.
+(2) Cf. sur ce dernier point H. Güring: Die neue Schule. Pages 4? et suivantes.
 
 [p. 39] croissant et pèsent comme un lourd cauchemar sur toute
 notre éducation, L'État a peur de chasser l'Église de
@@ -771,9 +789,7 @@ représente ces vieux types de professeurs se promenant
 avec leurs bottines à tirants en caoutchouc et leurs
 gros parapluies dans les jardins de la Grèce antique.
 On en montre d'autres: « qui parlant allemand s'élèvent
-à peine au-dessus de leur patois, ne distinguent pas les
-
-pas de tendre leurs cordes vocales, de remuer les
+à peine au-dessus de leur patois, ne distinguent pas les P et les T des B et D, ni eu de ei ni « de i, qui n'essaient pas de tendre leurs cordes vocales, de remuer les
 
 lèvres et la langue, et qui dans leur gosier englué par la
 
@@ -921,8 +937,7 @@ heures par semaine. L'année passée il était chargé
 d'enseigner l'allemand en 5°, 4° et 3°. La 5° comptait
 pendant le premier semestre 48 élèves et 49 pendant le
 second; la 4° 52 et la 3° 43. En 3° il eut pendant une
-année à corriger: 10 43 — 430 rédactions; en
-948 dictées et 52 10 — 520 devoirs (moins 5 absents);
+année à corriger: 10 43 — 430 rédactions; en 4' 948 dictées et 52 10 — 520 devoirs (moins 5 absents);
 en 5° 25 dictées et 7 rédactions soit 1.164 dictées et
 389 devoirs. Au total il dut venir à bout de 2.112 dictées
 et 1.352 devoirs, soit 3.464 copies. Pour chacune des à
@@ -1108,8 +1123,7 @@ aux élèves. Rien de tout cela ne leur fait défaut en Allemagne. Aussi sont-el
 sortent sont bien préparés au travail qu'ils devront
 fournir à l'usine, au laboratoire ou au magasin. (3)
 
-Mais leur objet, par définition même, est limité.
-sont les autres, les écoles de culture générale, qui façonnent les jeunes gens appelés un jour à gouverner ou
+Mais leur objet, par définition même, est limité. Ce sont les autres, les écoles de culture générale, qui façonnent les jeunes gens appelés un jour à gouverner ou
 tout au moins à administrer le peuple allemand, à
 s'adonner aux arts, aux lettres ou bien aux sciences. Au
 point de vue de la civilisation celles-ci passent donc, à
@@ -1225,7 +1239,8 @@ chinoiseries grammaticales et d'apprendre par cœur
 toutes ces règles avec d'innombrables exceptions, tandis que l'activité observatrice, qui chez les enfants,
 cherche tellement à se satisfaire, a disparu sous l'amas
 des matières enseignées, qui ne peuvent avoir que peu
-d'intérêt pour la jeunesse et ne reposent pas sur l'enseignement
+d'intérêt pour la jeunesse et ne reposent pas sur l'enseignement visuel. »
+
 Donc trop de choses sont enseignées au gymnase. Et
 pourtant d'autres gens surviennent qui lui adressent le
 reproche tout justement contraire. Comment, voilà des
@@ -1284,7 +1299,8 @@ on se facilitera sans doute sa tâche — car il est infiniment plus aisé de cu
 une grave erreur. « Savoir n'est pas sagesse » prophétisait déjà Lichtenberg. Le développement de l'intellect
 seul ne suflit pas. Car: « le savoir en soi a un effet à
 peu près nul sur la formation du caractère, et à peu:
-près insignifiant sur l'activité qu'on déploiera dans la
+près insignifiant sur l'activité qu'on déploiera dans la vie ». (3)
+
 Au fond cet enseignement a été inventé par les professeurs pour former de futurs professeurs. Jamais il ne
 (1) L. Gurlitt: Der Deutsche und seine Schule. Page
 
@@ -1337,7 +1353,7 @@ d'y fouiner à la recherche de pensées fondamentales,
 de vers hypermètres, d'hiatus, de temps, de licences
 poétiques, et de prouver qu'ils n'ont encore rien flairé
 du véritable tragique en donnant comme devoir. « la
-faute tragique et l'expiation dans la Pucelle d'Orléans
+faute tragique et l'expiation dans la Pucelle d'Orléans de Schiller ». (1)
 
 On pratique trop l'analyse. On donne trop de commentaires. Les élèves ont toutes les peines à parvenir
 jusqu'à l'œuvre elle-même, sans parler de la comprendre
@@ -1392,7 +1408,9 @@ les détails philologiques, ou bien le poussant vers le
 rêve et la métaphysique, sans deviner la beauté pleine
 de force et de vie des grandes œuvres antiques, aient
 réussi à le faire contribuer au développement d'un romantisme maladif. Peu importe. Ce fut pour l'Alle-
-; L. Gurlitt: Der Deutsche-und seine Schule. Page
+;
+
+(1) L. Gurlitt: Der Deutsche-und seine Schule. Page
 
 [p. 63] magne une erreur funeste, « Pendant des siècles notre
 enseignement secondaire a été anti-allemand. Nos ancêtres faisaient de leurs garçons des jeunes gens vigoureux, des hommes sains, des caractères à la volonté de
@@ -1445,7 +1463,7 @@ les esprits des élèves.
 Au cours de ces diverses opérations le maître use
 par moments de lexposition dogmatique. Mais il doit
 revenir tout de suite au système des questions et réponses, et procédera toujours ainsi non seulement pour
-expliquer un texte littéraire, mais encore pour enseigner la géographie comme les langues, comme les mathématiques, comme les sciences naturelles. Un livre
+expliquer un texte littéraire, mais encore pour enseigner la géographie comme les langues, comme les ma- mathématiques, comme les sciences naturelles. Un livre
 ou un tableau mis entre les mains des élèves deviendra:
 - en quelque sorte le texte sur lequel élèves et professeurs
 se livreront au même exercice dialogué.
@@ -1709,8 +1727,7 @@ ne pourront que gagner en s'efforçant de se rapprocher
 de ce type d'élève moyen et d'exécuter les travaux prescrits pour lui. Mais les autres qui sont doués d'aptitudes
 spéciales, intellectuelles ou artistiques? A ceux-là
 l'école n'offre point de nourriture particulière. Ils doï-?
-vent se contenter des mêmes aliments prudemment
-Ils souffrent.
+vent se contenter des mêmes aliments prudemment mâchés. Ils souffrent.
 
 Leurs facultés s'anémient, meurent et sont perdues
 pour la nation. Ou s'ils ne succombent pas, ils puisent
@@ -1733,8 +1750,7 @@ absolus de l'individu, a été provoquée en partie par cette suprématie de la 
 [p. 75] individualités spirituelles. » (1) Et son commentateur en
 méme temps qu'adversaire ajoute: « Le principe d'égalisation universelle en matière d'instruction, que l'époque actuelle prône avec un zèle littéralement fébrile et;
 troublant, peut être considéré comme une funeste fatalité. » (2)
-Ainsi l'école en arrive à être ce qu'elle n'aurait jamais;
-devenir: une manière d'usine fabriquant en. masse
+Ainsi l'école en arrive à être ce qu'elle n'aurait jamais; dû devenir: une manière d'usine fabriquant en. masse
 des objets identiques, « des esprits et des caractères
 dressés uniformément ». (3) Et ce résultat doit satisfaire peut-être le désir secret des gouvernants allemands, mais il est tait pour inquiéter les esprits clairs
 et clairvoyants. Car ces hommes ainsi dressés fourniront Sans doute ponctuellement, avec une obéissance
@@ -1876,7 +1892,9 @@ moral
 
 ». Et cela suffit sans doute aussi à expliquer le mécon-
 
-(2) Paragraphe premier du projet de loi pour l'instruction primaire en Prusse. Stôtzner. Page
+(1) Instructions. Page 48.
+
+(2) Paragraphe premier du projet de loi pour l'instruction primaire en Prusse. Stôtzner. Page 9.
 
 (3) Oblert. Cité par Costa: L'enseignement secondaire en
 Allemagne. Revue Bleue, 1903, premier semestre. Cette étude nous
@@ -2044,7 +2062,7 @@ voient que des histoires mensongères analogues à
 celles que leurs professeurs leur racontèrent sur d'autres points. Est-ce là le but que vous poursuiviez? Ne
 sentez-vous pas que leur religion sera superficielle,
 toute dans les gestes et que votre enseignement de la
-religion détruit en eux le sentiment religieux? (Que cet
+religion détruit en eux le sentiment religieux? a (Que cet
 enseignement dogmatique de la religion ait fait faillite,!
 cela n'est plus mis en doute nulle part. » (3)
 Et cet enseignement tendancieux est responsable,
@@ -2229,7 +2247,7 @@ SOMMAIRE BIBLIOGRAPHIQUE
 A. A. [p. 93] — Ouvrages généraux et documents
 F. Paulsen. — Geschichte des gelehrten Unterrichts. Leipzig, 1885. W. Lexis. — Das Unterrichtswesen im Deutschen Reich.
 
-Berlin. Asher. (6 volumes formant un total de plus
+Berlin. Asher. (6 volumes in-8° formant un total de plus
 
 Eine Denkschrift herausgegeben vom sächsischen Lehrervereine. Dresden, 1900.
 

@@ -17,7 +17,15 @@ sourceProvenance: "Wikisource (La_Tapisserie_de_sainte_Geneviève_et_de_Jeanne_d
 
 ‌
 
-***et de Jeanne d’Arc***
+***et de Jeanne d’Arc
+
+CAHIERS DE LA QUINZAINE périodique paraissant tous les deux dimanches
+
+PARIS
+
+8, rue de la Sorbonne, au rez-de-ohaussée
+
+ d’Arc***
 
 ‌
 
@@ -1512,7 +1520,9 @@ La honte, la terreur, la rage militaire ;
   
 Les armes de Jésus c’est la guerre et la paix,  
 Les peuples respectés et les derniers harnais  
-De guerre suspendus aux frontons des palais ;
+De guerre suspendus aux frontons des palais
+109 Geneviève,
+ ;
 
   
 [p. 110] Les armes de Satan c’est l’horreur de la guerre,  

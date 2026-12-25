@@ -28,7 +28,7 @@ remplissant les conditions de la loi sur la presse, paraissant
 au moins une fois par mois et dont la fin ne peut être prévue
 d'avance.
 Nos séries commenceront désormais le premier;
-. septembre de chaque année et finiront le août de
+. septembre de chaque année et finiront le 31 août de
 l'année suivante. C'est d'ailleurs à ces deux dates que
 commençaient et finissaient déjà nos exercices [p. 6] budgé-
 
@@ -91,8 +91,7 @@ pente?
 
 Qu'ils se détrompent. Et qu'ils se détrompent doublement. Qu'ils se détrompent en fait. Si en fait en ce
 temps de sabotage universel nous avons maintenu la
-décence et la propreté de la fabrication, de toutes les
-de la fabrication intellectuelle et de la
+décence et la propreté de la fabrication, de toutes les fabrications, de la fabrication intellectuelle et de la
 fabrication industrielle, de la plume et de l'encre, de la
 
 typographie et de la copie, du papier et de l'œuvre, ce
@@ -505,7 +504,7 @@ Le désir secret, la tentation, la convoitise était cer- » tainement du silenc
 absolue. Tu ne convoiteras pas la retraite et le silence
 de ton voisin. Tu ne convoiteras pas la charnelle solitude. C'était assurément ensemble et dedans la tentation
 
-du travail. La philosophie est le plus beau des métiers. » faut toujours croire que le métier que l'on exerce est
+du travail. La philosophie est le plus beau des métiers. » Il faut toujours croire que le métier que l'on exerce est
 
 le plus beau de tous les métiers. Et d'abord c'est un
 
@@ -521,8 +520,7 @@ grand épuisement d'espérance, de la force la première
 de toutes, la plus forte de toutes, peut-être la seule
 forte, de la force de l'espérance. Ce n'est pas impunément qu'une génération comme la nôtre subit tant de
 déceptions. Non pas même tant de déceptions. Fragmentaires. Discontinues. Discriminées. Distinguées. Et dont
-on peut dire l'une après l'autre que ce sont des déceptions, telle et telle déception. Mais une seule déception.
-Indistinguée intérieurement. Étalée sur dix et quinze
+on peut dire l'une après l'autre que ce sont des déceptions, telle et telle déception. Mais une seule déception. continue, perpétuée. Presque amorphe. Gélatineuse. Indistinguée intérieurement. Étalée sur dix et quinze
 ans. Un désabusement perpétuel, commencé il y a dix
 ans par un coup d'éclat, continué incessamment depuis!
 par une accélération, par une aggravation perpétuelle.
@@ -862,7 +860,7 @@ formidables et irréguliers alignements; ces centaines;
 et ces milliers d'hommes, et ces centaines de milliers
 d'hommes penchés de la même pente, le corps tendu en:
 avant, penché de la même pente, incliné en avant de la
-même inclinaison, innombrables corps obliques parallèse mouvant et mus, innombrables corps mortels, impérissables pour moi, innombrables corps obliques
+même inclinaison, innombrables corps obliques parallèse promenés, parallèlement avancés, parallèlement se mouvant et mus, innombrables corps mortels, impérissables pour moi, innombrables corps obliques
 parallèles, parallèlement conduits, parallèlement destinés vers le destin de l'assaut. Où sont vos Marseillaises? Et les clameurs innombrables dans les plaines?
 Les clameurs immenses, les montées des clameurs, les
 clameurs grandissantes, les clameurs assourdissantes;;
@@ -911,8 +909,7 @@ Vous comprenez, voilà ce qu'il faut me dire, à moi.
 Alors je vous entends. Mais vous vous n'entrez ni dans
 l'histoire militaire ni dans j'histoire économique. Vous
 n'entrez pas dans l'histoire militaire, la seule qui m'intéresse au fond. Et d'autre part vous n'entrez pas davantage dans les statistiques, vous savez, dans les histoires
-économiques, la seule à laquelle je suis forcée parles
-pouvoirs publics, depuis les nouveaux programmes, de
+économiques, la seule à laquelle je suis forcée par les pouvoirs publics, depuis les nouveaux programmes, de
 faire semblant de m'intéresser uniquement; aussi je
 l'aime, dites-le bien, comme ma fille unique. N'oubliez pas surtout de bien le répéter à ces messieurs
 les inspecteurs. Vous me parlez de maladie et de
@@ -1013,8 +1010,7 @@ renier quand son genou et son jarret se furent trouvés
 sur la trajectoire de ce boulet de faible calibre. Car il
 commençait de devenir ainsi suspect de vouloir devenir
 
-[p. 36] candidat à devenir de la matière d'hôpital. était parle
-chemin de ce village allemand. Il avait eu cette affaire avec
+[p. 36] candidat à devenir de la matière d'hôpital. était par le chemin de ce village allemand. Il avait eu cette affaire avec
 le maréchal Bessières, ou plutôt sur le maréchal Bessières. Une route vers Essling, une route vers Aspern. Ces
 journées du Danube et de Vienne qui tiraient déjà, qui
 montraient déjà la corde, qui sentaient, quiannonçaient
@@ -1043,7 +1039,8 @@ bord d'un autre fossé. Quelques sombres réflexions au
 bord d'un fossé, la main sur les yeux, et les jambes
 croisées l'une sur l'autre... lorsqu'un petit boulet de
 
-[p. 37] trois, lancé par le canon d'Enzersdorf, arrive en
+[p. 37] trois, lancé par le canon d'Enzersdorf, arrive en ricochant.
+
 Ce fut alors qu'il commença de sortir de mon domaine.
 Il faisait très chaud pour une amputation. Il mourut dans
 une des meilleures maisons d'Ebersdorf. 11 y avait eu
@@ -1202,7 +1199,7 @@ essayer de contempler d'un tout autre regard.
 
 — De quel éclat brillaient dans la bataille.
 « Qui nous rendra, dit cet homme héroïque,
-Aux bords du Rhin, à Jemmape, à Fleurus, À
+Aux bords du Rhin, à Jemmape, à Fleurus, Ces paysans, fils de la République,
 Sur la frontière à sa voix accourus?
 Pieds nus, sans pain, sourds aux lâches alarmes,
 Tous à la gloire allaient du même pas.
@@ -1247,7 +1244,7 @@ Et ton rire, 6 Kléber!
 Et l'on voyait marcher ces va-nu-pieds superbes
 Sur le monde ébloui!
 La tristesse et la peur leur étaient inconnues.
-Je sais bien que c'est le même sujet. Mais il y tout:
+Je sais bien que c'est le même sujet. Mais il y a tout:
 de même des rencontres singulières entre tous ces deux
 textes, et ça ressemble encore à des suppliants parallèles. J'adore ces problèmes, vous le savez. Ce sont eux,
 qu'on nomme des problèmes d'histoire, des problèmes
@@ -1498,7 +1495,7 @@ n'avait rien vu de comparable. Je ne crois pas que
 l'égoïsme notamment et les préoccupations de l'intérêt
 soient jamais tombés à ce degré de bassesse. Cette
 grande décomposition historique, cette grande dissolution, ce grand précédent que nous nommons littérairement la pourriture de la décadence romaine, la dissolution de l'empire romain, et qu'il suffit de nommer
-avec vous, cher monsieur Sorel, ruine du monde
+avec vous, cher monsieur Sorel, la ruine du monde
 antique, n'était rien en comparaison de la dissolution
 de la société présente, en comparaison de la dissolution
 et de la déchéance de cette société, de la présente
@@ -1758,7 +1755,7 @@ image, (cette fois), et sans délégation. Sans députation,
 circulaires descendantes. Ce n'est pas seulement la
 communication extérieure qui est coupée à un peuple
 
-vaincu, demeuré vaincu; ce n'est pas seulement conversation extérieure qui lui demeure interdite: c'est, nos
+vaincu, demeuré vaincu; ce n'est pas seulement la conversation extérieure qui lui demeure interdite: c'est, nos
 révolutionnaires l'éprouveront,la communication même
 intérieure, la conversation même entre soi, même avec
 
@@ -1946,8 +1943,7 @@ où l'on a de bonnes raisons pour ne pas se mouvoir.
 
 [p. 68] Pour chaque homme et pour chaque événement, pour
 tout événement élémentaire, pour tout élément, pour
-toute molécule d'événement il vient une minute,.
-heure, il tombe une heure où il devient historique, il
+toute molécule d'événement il vient une minute,. une heure, il tombe une heure où il devient historique, il
 sonne un certain coup de minuit, à une certaine horloge
 
 du village, où l'événement, de réel, tombe historique.

@@ -75,8 +75,8 @@ philosophies dans l'Asie centrale.:
 IX. — Littérature. — Souvenirs de voyage. — Nouvelles
 asiatiques. — Les Pléiades. — La Renaissance.
 
-— « Ottar Jarl, pirate norvégien » — Dernières
-années
+— « X. Ottar Jarl, pirate norvégien » — Dernières
+années (1877-1882).
 
 un cahier blanc de xii+360 pages, marqué............
 On sait que ce cahier est complètement épuisé; la:
@@ -102,17 +102,35 @@ II. — précis historique de la loi Falloux.
 — Où M. de Falloux devient ministre;
 IL. — Le parti catholique français et la liberté
 de l'enseignement;
-V. — Les « catholiques avant tout
+in. — La tactique de M. de Falloux; IV. — La philosophie de M. l'hiers;
+
+Y, — Les « catholiques avant tout
 III. — l'expédition de Rome (1848-18/9).
 IL. — L'assassinat du comte Rossi;
-Il. — L'élection présidentielle ;
-— Le corps expéditionnaire ;
+II. — Pie IX à Gaëte;
+
+III. — L'élection présidentielle ;
+—
+
+IV.
+
+Le corps expéditionnaire ;
 V. — Les Français devant Rome;
-— La mission Lesseps ;
+—
+
+VI.
+
+La mission Lesseps ;
 à VII. — La prise de Rome ;
 NIIL. — Le retour de Gaëte.
 IV. — les deux presses.
 I. — De Napoléon à M. Garnier-Pagès;
+
+II. — La presse riche; ni. — La presse pauvre; IV. — Le choc.
+
+un cahier blanc de 196 pages, marque
+
+trois francs cinquante
 
 rule et
 
@@ -199,7 +217,9 @@ manière, c'est-à-dire de mille manières: en français et
 en allemand; en prose et en vers, — en très mauvais
 vers; par des envolées, des fureurs et des boutades, —
 avec une fertilité de petit journaliste et une majesté de
-; S'il est parmi vous des personnes qui aient connu
+; prophète...
+
+S'il est parmi vous des personnes qui aient connu
 Alexandre Weill, elles ont pu garder sur lui une opinion:
 faite de leurs sentiments et de leurs souvenirs. Pour
 moi, je ne l'ai jamais vu. Mais j'ai tant vécu dans l'intimité de sa parole écrite que j'ai, moi aussi, une sorte
@@ -299,6 +319,8 @@ réformateur dans le judaïsme, mais ces genres de réformateurs m'ont fait l'ef
 d'une jambe gangrenée. Sauf l'idée de Dieu de Moïse, tous
 les attributs de la Bible et du Talmud m'ont paru contraires
 
+(1) Ma Jeunesse, préface.
+
 [p. 29] à la vérité, dès que j'eus l'âge de vingt-deux ans. On verra
 que, fort de ma volonté, j'ai vécu, tant bien que mal, plutôt
 mal que bien, sans avoir eu recours à ce pain de mystère,
@@ -361,6 +383,8 @@ Au village, les enfants chrétiens jouaient à l'écart des
 enfants juifs. Certes, le petit Weill n'eût pas mieux
 demandé que de vivre en bonne amitié avec tous les
 
+(1) Ma Jeunesse, page 23.
+
 [p. 31] petits garçons et surtout avec toutes les petites filles
 qui n'étaient pas de sa race. Mais cela ne dépendait pas
 de lui seul. Et il eut violemment à souffrir des premiers
@@ -400,6 +424,8 @@ sagesse: ;
 Cela fait une injure, et de l'injure à la voie de fait, il n'y
 a qu'un mouvement.
 
+(1) Ma Jeunesse, page 63.
+
 [p. 32] Le juif a toujours été habitué à ne pas répondre aux
 injures; il est un contre cent mille. Il sait que devant la
 justice chrétienne, je parle toujours de cette époque, dès
@@ -432,7 +458,8 @@ coups de règle, ou bien par de sinistres prédictions sur mon
 avenir.
 Parfois je m'adressais à M. Michel Heiser, qui, tout
 versé qu'il était dans l'Ancien Testament, ne sut me satis-
-(2) C'est le maître d'école.
+
+(1) Ma Jeunesse, page 64. (2) C'est le maître d'école.
 
 [p. 33] faire. « Guidèle, disait-il à ma mère, veille bien sur ton garçon, c'est une vieille âme; il a vécu du temps de Moïse, » (1)
 ; Or, le petit Alexandre avait lu un récit hébraïque, où
@@ -517,7 +544,9 @@ parlait l'allemand ou le français, il maudissait sa vilaine
 prononciation gutturale; mais, pour chanter, il était
 doué d'une jolie voix de ténor. Ce don lui valut d'être
 admis comme chantre à l'oratoire de la famille Rothschild, puis à la synagogue de l'hospice israélite. (2) Il
-(2) « Pendant mon séjour à l'hospice, je fus employé comme officiant à la synagogue du Hekdesch. Ces fonctions, je les remplis
+(1) Ma Jeunesse, page 87.
+
+(a) « Pendant mon séjour à l'hospice, je fus employé comme officiant à la synagogue du Hekdesch. Ces fonctions, je les remplis
 d'abord gratuitement pour la gloire du Seigneur, mais bientôt je
 
 [p. 36] donnait aussi quelques leçons d'hébreu et de français,
@@ -637,8 +666,7 @@ de rechercher les traces de la collaboration d'Alexandre Weill à
 la sévère Gazette de France.
 
 [p. 39] saisissent les relations intérieures, qui lient l'idée d'un Dieu
-immuable comme idéal de justice, avec la Révolution de
-Révolution, qui, quoi qu'en disent les ignares, les cafards
+immuable comme idéal de justice, avec la Révolution de 89; Révolution, qui, quoi qu'en disent les ignares, les cafards
 et les cuistres, devait logiquement aboutir à l'Étre suprême
 de Robespierre, et qui, sans ce fondement céleste, devait
 nécessairement s'effondrer, non seulement dans sa cause,
@@ -651,13 +679,13 @@ les rues de Francfort, ivres d'orgueil et de bonheur, chantant, criant, gesticul
 de larmes de joie j'ai vu couler! Pendant trois jours, nous
 ne sentions pas le besoin de nourriture. Et quand enfin le
 Constitutionnel arriva avec des détails, ce fut une fièvre,
-une liesse perpétuelle, quelque chose qui, d'après un proverbe allemand, n'a pas encore été! Une cohue hurlante,
+une liesse perpétuelle, quelque chose qui, d'après un proverbe allemand, n'a pas encore été! Une cohue hurlante, buvante, dansante, prophétisante.
 
 La race juive est toujours la même! Telle elle est dans la
 rue des Juifs de Francfort, telle elle fut dans le parvis du
 temple de Jérusalem; telle elle sera toujours! Une mer,
 
-4 plate, à peine ridée, dévorant ses fureurs dans l'abîme.
+tantôt tourbillonnante, mugissante, engloutissante, tantôt plate, à peine ridée, dévorant ses fureurs dans l'abîme.
 
 Le soir, nous dansions comme des forcenés dans nos
 
@@ -669,6 +697,8 @@ de se donner une culture universelle. Avec une préférence marquée pour les é
 brusquement et éperdument, les génies de tous les pays
 et de tous les temps: Homère, Sophocle, Thucydide,
 Shakespeare, Rollin, La Fontaine, Le Sage, Florian,
+
+(1) Ma Jeunesse, pages 266-267.
 
 [p. 40] Racine, Jean-Jacques, — plus tard Descartes et Spinoza.. Par le désordre de cette liste, je cherche à imiter
 ici le désordre de ses lectures. Elles paraissent avoir été
@@ -691,9 +721,12 @@ révélation personnelle de Moïse, encore moins au
 Talmud. Je passais mes nuits à chercher les preuves de
 l'existence de Dieu. » (1) Et vous entendez bien que ces
 preuves, s'il les cherchait, c'est qu'il ne les trouvait plus
-ent:
+ent: lui...
+
 Ailleurs, il nous conte les étranges soirées qu'il passait en compagnie de deux jeunes filles, couturières de
 leur état, dont l'une, — Réginèle, — fut, dit-il, « son
+
+(1) Ma Jeunesse, page 352.
 
 [p. 41] premier amour ». (1) (Même, cet amour l'attira dans
 certaines aventures scabreuses..….) Il leur lisait, leur
@@ -863,7 +896,7 @@ une bonne petite maladie de peau, me livra à un tas de
 médecins allemands, plus ignorants, plus empiriques l'un
 que l'autre, et le théâtre et le chant furent, non sans luttes,
 écartés pour toujours, malgré une nouvelle tentative de mon
-ami
+ami Meyerbeer.
 
 Le même sénateur — il s'appelait Coester — qui avait
 souscrit pour faire de moi un chanteur, après avoir vu mon
@@ -961,7 +994,7 @@ il était né, demeuré juif et Alsacien. Tout de suite, à
 (r) Préface de Mes Romans. — Paris, Cohen frères, 1886.
 
 (a) Paris, Dentu, 1871. [p. 49] Paris, il avait rejoint son grand coreligionnaire Henri
-Heine, dont il devint vite commensal et, si j'ose dire,
+Heine, dont il devint vite le commensal et, si j'ose dire,
 la doublure... Henri Heine, voilà à qui il faut toujours
 songer pour comprendre et hiérarchiser Alexandre;
 Weill. C'est un Henri Heine, moins le sourire diabolique
@@ -1043,7 +1076,8 @@ Propheten (Paris, 1885, chez l'auteur):
 es aus den
 Traduits en français par lui-même (Rimes alsaciennes, Paris,
 ces vers ont moins de force, mais non moins de saveur:
-n'est plus de prophètes,
+
+Il n'est plus de prophètes,
 Entend-on dire partout.
 Les maisons de Dieu sont vides,
 Les prêtres sont abandonnés!
@@ -1183,7 +1217,7 @@ le mariage, depuis 1847 jusqu'à 1878, où Alexandre Weill a imprimé, sans la m
 — Prophète, dit Littré, celui qui, chez les Hébreux,
 inspiré de Dieu, prédisait l'avenir. »
 Si tels sont les dons auxquels se reconnaît le « prophète », Alexandre Weill fut véritablement le dernier
-prophète d'Israël: chez les Hébreux, il se tenait
+prophète d'Israël: né chez les Hébreux, il se tenait
 pour inspiré de Dieu (1) et il se flattait de savoir
 l'avenir. Depuis cette nuit mystique où une figure étincelante
 était apparue au petit pâtre de Schirhof, et lui avait
@@ -1273,7 +1307,11 @@ pour détruire ses propres lois par le pardon et le
 miracle, c'est-à-dire par l'arbitraire.
 Il y a intérêt à considérer comment Alexandre Weill
 relie à cette philosophie sa théorie du prophétisme:
-dit-il,
+
+Un prophète,
+
+dit-il, (I)
+
 n'est pas un prêtre ignorant qui,
 après avoir pendant des années avalé des erreurs religieuses
 et pris de nausées, vomit des prophéties miraculeuses sur
@@ -1328,9 +1366,9 @@ puisque dans ce même laps de temps le Dieu, au nom duquel
 parle le prophète, peut avoir changé de volonté et de loi?
 Et voilà la raison pourquoi il n'y a plus eu de prophètes,
 ni sous le second temple, ni dans l'exil, ni pendant les
-siècles chrétiens.
+siècles chrétiens. (1)
 
-Le Centenaire de l'émancipation des Juifs, pages 87-88.
+(1) Le Centenaire de l'émancipation des Juifs, pages 87-88.
 
 [p. 63] Mais Alexandre Weill est venu... Il connaît Dieu:
 « Dieu, c'est la Justice incorruptible, rien que la Justice,
@@ -1396,8 +1434,9 @@ dû à l'auteur du Partage et de Décadence : je le découpe
 dans une lettre signée de M. Albert Guinon.
 Puis, je recopie cette lettre charmante qu'a bien voulu,
 - Jui aussi, m'écrire l'érudit et spirituel philosophe qu'est
-M. Jacques de Boisjoslin:
-Cher monsieur
+M. Jacques de Boisjoslin: :
+
+Paris-Passy, samedi 3 août 1907 Cher monsieur
 Je vous suis bien reconnaissant de votre Alexandre
 Weill. Il me rappelle un temps bien curieux, où on n'était
 pas scientifique comme aujourd'hui, ni mystique non plus,
@@ -1591,7 +1630,7 @@ Noirs, qui êtes-vous? (1830). — Fleurs d'esprit et de sagesse
 des rabbins (1885). — L'Esprit de l'esprit (1888). — Qu'est-ce
 que le rêve? (1872). — Lettres de vengeance d'un Alsacien
 (871). — Paris-Mensonge (1887). — Épitres cinglantes à
-! Jésus-Christ du père Didon (1898).
+! M. Drumont (1888). — Mes Contemporains (1890). — Le faux Jésus-Christ du père Didon (1898).
 Cette bibliographie est très imparfaite.
 
 Il a été tiré de ce cahier vingt exemplaires sur

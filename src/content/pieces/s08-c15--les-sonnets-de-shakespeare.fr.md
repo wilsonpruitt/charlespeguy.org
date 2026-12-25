@@ -154,10 +154,10 @@ en caractères fin dix-huitième siècle (Didot) de la fon-
 derie Mayeur (Allainguillaume et compagnie successeurs) 21, rue du Montparnasse, à Paris, sixième
 
 Portrait de Shakespeare gravé
-par Martin Droeshout, figurant en à
-À image du poète pour laquelle nous
-contemporain. (1) Fac simile du
-N::; courtoisie et à l'extrême obligeance pote
+par Martin Droeshout, figurant en tête du folio de 1623, la seule image du poète pour laquelle nous ayons la garantie d'un témoignage contemporain. (1) Fac simile du
+frontispice.
+
+(1) Nous devons ce cliché à la courtoisie et à l'extrême obligeance pote
 MM. Smith Elder et Compagnie,
 ses éditeurs, 15, Waterloo Place,
 Londres. Le portrait donné dans
@@ -196,7 +196,7 @@ Cest que l'amour et vous, vous êtes mes deux muses;
 ‘C'est que, mon doux ami, je m'inspire de vous;
 Je rhabille des mots que jamais le Temps n'use,
 
-À Jeune et vieux, à chaque aube, émerge le soleil: —
+Et ce que j'ai cousu toujours je le recouds. Jeune et vieux, à chaque aube, émerge le soleil: —
 En chaque vers l'Amour rechante un chant pareil.
 
 TON miroir te dira que ta beauté s'effrite,
@@ -259,7 +259,7 @@ Lui, garde son haut bord et l'orgueil de son front.
 S'il entre sauf au port, si je cède à l'orage,
 Le grand mal c'est qu'Amour a causé le naufrage! TER
 
-Ou, vivant, j'écrirai l'épitaphe à ta gloire, à
+Ou, vivant, j'écrirai l'épitaphe à ta gloire, Ou tu me survivras, en la terre aboli;
 La mort ne pourra même entamer ta mémoire,
 Quand tout de moi sera retombé dans l'oubli.
 Dans la mort ton nom puise une vie immortelle;
@@ -374,7 +374,7 @@ J'enrôlerai pour toi mon amour aguerri,
 Mieux informé que lui de mes propres défauts, RAS
 À mon accusateur je confierai l'histoire
 De ces vices cachés dont je subis l'assaut: à;;
-à. Tu gagneras, en me perdant, beaucoup gloire.:
+à. Tu gagneras, en me perdant, beaucoup de gloire.:
 ; Et moi, dans ce combat, je suis aussi vainqueur.
 Car je penche vers toi mon amitié fervente,
 Je me porte des coups dont triomphe ton cœur
@@ -422,8 +422,7 @@ Aucun d'eux à ma lèvre offre la moindre épice:
 Je sais charme excellent qui les excelle tous. “iv
 ï Ton amour m'est plus cher que naissance royale, AU
 Plus préci l'or, plus le satin,
-précieux que l'or, plus beau que le satin,
-m'a rendu plus fier que faucons et cavales, LE
+précieux que l'or, plus beau que le satin, Il m'a rendu plus fier que faucons et cavales, LE
 ; J'ai par lui savouré tous triomphes humains:
 à Mon unique misère est que tu peux te plaire
 À te reprendre, à me laisser à ma misère !
@@ -571,10 +570,10 @@ Et livre à l'univers qui rit le Temps livide!
 Sème plus de lauriers qu'il n'épand de fléaux
 ue: Sur eux s''émoussera le tranchant de sa faulx! RENE,
 
-[p. 139] Tu négligeas le vrai qu'empourpre la beauté: À ne
+O [p. 139] Muse buissonnière, accours demander grâce. Tu négligeas le vrai qu'empourpre la beauté: À ne
 Du vrai comme du beau mon amour est la châsse;
 Avec eux il t''enferme, et c'est ta dignité, ‘is
-Peut-être réponds-tu: « Quel besoin de peinture A le vrai, qui s'exprime en ses seules couleurs?
+Peut-être réponds-tu: « ce Quel besoin de peinture A le vrai, qui s'exprime en ses seules couleurs?
 Et le beau, dont le vrai peint toute la nature?
 Au parfait, le respect peut seul garder sa fleur. »
 — S'il peut se passer de louange, est-ce une excuse
@@ -603,7 +602,7 @@ PENSE
 Elle eut, pour étaler l'orgueil de ses couleurs,
 Un modèle parfait; et lui, tout nu, sans ruse,
 De mes éloges peints surpasse la splendeur!
-Regarde en ton miroir: il en émerge un front
+Oh! ne me blâme point si je ne puis écrire! Regarde en ton miroir: il en émerge un front
 Majestueux et qui, glaçant mon vain délire,
 Emousse les pensers de mes vers inféconds.
 Mais, n'est-ce pas pécher que d'oser des retouches
@@ -617,7 +616,7 @@ Au prix du vrai vivant que tu vois en ta glace.
 La beauté qu'en tes yeux mes yeux avaient surprise
 Autrefois, reste entière; et je vis assaillir
 L'orgueil feuillu de trois étés par l'âpre brise;
-Ont mué; Juin brûlant trois fois a fondu l'âme
+Trois superbes printemps en automnes jaunis Ont mué; Juin brûlant trois fois a fondu l'âme
 Et les parfums d'Avril, sans que ton front béni, De
 LA Vert encore, ait perdu sa fraîcheur de dictame. Gomme l'angle mouvant et sombre d'un cadran,
 La beauté se déplace, insensible et furtive,;
@@ -795,7 +794,7 @@ Souillent la beauté pure, émoussent la malice,
 Entraînent les plus forts en leurs torrents sournois. AU
 Hélas! ayant l'horreur de cette tyrannie,
 
-Que m'ai-je alors chanté: « Tu vois en moi fleurir - #10
+Que m'ai-je alors chanté: « ce Tu vois en moi fleurir - #10
 Un immuable amour sauvé des ag'onies, »
 Couronnant le présent et voilant l'avenir!
 Je ne pouvais, Ami, — car l'amour c'est l'aurore —
@@ -1286,7 +1285,7 @@ Pourquoi loyer si fort pour un bail aussi court?
 En Pourquoi se ruiner pour un palais qui croule?
 Héritier de ce luxe, il arrive, il accourt!
 Le ver rongeur! Est-ce donc là que ton corps roule?
-O mon âme, vis donc des affres de ma chair, Qui gémira pour enrichir ton intime; à.
+O mon âme, vis donc des affres de ma chair, Qui gémira pour enrichir ton or intime; à.
 ne Acquiers siècles divins au prix d'heures d'enfer: À
 Au dehors, misérable; au dedans richissime !
 “14 Repais-toi de la Mort qui se repaît de nous:

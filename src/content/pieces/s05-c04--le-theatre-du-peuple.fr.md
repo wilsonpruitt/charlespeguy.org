@@ -150,7 +150,7 @@ C’est une thèse à la mode, — mise en circulation, je crois, par M. Jules L
 
 * * *
 
-[p. 39] Notre siècle a vu le développement d’un autre genre dramatique, qui eut une immense fortune dans le monde entier : le Drame bourgeois. Issu de la Comédie larmoyante du dix-huitième siècle, ce genre répondait à une transformation profonde de la société : l’élévation d’une classe au pouvoir. Il a dû son succès légitime, — toutes antipathies personnelles mises à part, — à ce qu’il représentait la vie intime de cette classe victorieuse, ses problèmes et ses inquiétudes. Il était bien que l’art se fit l’interprète de la vie contemporaine. — Par malheur, la bourgeoisie du dix-neuvième siècle, bien différente en cela de celles du seizième et du dix-septième, est beaucoup plus occupée de questions pratiques que de questions désintéressées, et surtout artistiques : on le sent désagréablement dans le théâtre qui la reflète. Ses porte-parole, Augier et Dumas fils, ne se sont guère appliqués à peindre des caractères, comme Molière, ou des conditions, comme le voulait Diderot, à représenter les tragédies privées et les douleurs domestiques ; et quand ils l’ont fait, ç’a été sans éclat. Ce qui prime tout chez eux, c’est quelques problèmes de morale domestique et sociale, posés et non résolus par la société nouvelle. Il est naturel que de telles œuvres aient passionné leur époque ; [p. 40] mais il est naturel aussi que ces œuvres passent avec leur époque, si elles valent par la thèse et non par la vie ; car il suffit d’une réforme sociale pour rendre le sujet indifférent. Ce genre de théâtre est utile à la société, au perfectionnement de laquelle il contribue ; il peut même être utile au public, qu’il fait penser. Mais il faut qu’il se renouvelle constamment. Puisqu’il est l’interprète d’un monde mouvant et en continuelle évolution, puisqu’il se fait l’auxiliaire et le conseiller des jurisconsultes et des législateurs, puisqu’il s’attaque à des plaies causées par les vices de l’organisation actuelle, et qu’un pansement peut apaiser, — presque tous ses sujets se démodent tous les vingt ou trente ans ; il en est peu qui aient un fond éternel ; et s’il en est un ou deux, je ne vois pas qu’un génie les ait traités de façon éternelle. C’est un art essentiellement de transition ; sa force d’aujourd’hui fait sa faiblesse de demain ; et si notre théâtre du peuple s’ouvrait à lui maintenant, il lui faudrait un répertoire nouveau. Car qu’est-ce que le peuple a à faire de problèmes bourgeois, restreints au monde bourgeois ? Il faudrait, en conservant le genre, le renouveler aussitôt, l’adapter aux conditions nouvelles.
+[p. 39] Notre siècle a vu le développement d’un autre genre dramatique, qui eut une immense fortune dans le monde entier : le Drame bourgeois. Issu de la Comédie larmoyante du dix-huitième siècle, ce genre répondait à une transformation profonde de la société : l’élévation d’une classe au pouvoir. Il a dû son succès légitime, — toutes antipathies personnelles mises à part, — à ce qu’il représentait la vie intime de cette classe victorieuse, ses problèmes et ses inquiétudes. Il était bien que l’art se fit l’interprète de la vie contemporaine. — Par malheur, la bourgeoisie du dix-neuvième siècle, bien différente en cela de celles du seizième et du dix-septième, est beaucoup plus occupée de questions pratiques que de questions désintéressées, et surtout artistiques : on le sent désagréablement dans le théâtre qui la reflète. Ses porte-parole, Augier et Dumas fils, ne se sont guère appliqués à peindre des caractères, comme Molière, ou des conditions, ons, comme le voulait Diderot, à représenter les tragédies privées et les douleurs domestiques ; et quand ils l’ont fait, ç’a été sans éclat. Ce qui prime tout chez eux, c’est quelques problèmes de morale domestique et sociale, posés et non résolus par la société nouvelle. Il est naturel que de telles œuvres aient passionné leur époque ; [p. 40] mais il est naturel aussi que ces œuvres passent avec leur époque, si elles valent par la thèse et non par la vie ; car il suffit d’une réforme sociale pour rendre le sujet indifférent. Ce genre de théâtre est utile à la société, au perfectionnement de laquelle il contribue ; il peut même être utile au public, qu’il fait penser. Mais il faut qu’il se renouvelle constamment. Puisqu’il est l’interprète d’un monde mouvant et en continuelle évolution, puisqu’il se fait l’auxiliaire et le conseiller des jurisconsultes et des législateurs, puisqu’il s’attaque à des plaies causées par les vices de l’organisation actuelle, et qu’un pansement peut apaiser, — presque tous ses sujets se démodent tous les vingt ou trente ans ; il en est peu qui aient un fond éternel ; et s’il en est un ou deux, je ne vois pas qu’un génie les ait traités de façon éternelle. C’est un art essentiellement de transition ; sa force d’aujourd’hui fait sa faiblesse de demain ; et si notre théâtre du peuple s’ouvrait à lui maintenant, il lui faudrait un répertoire nouveau. Car qu’est-ce que le peuple a à faire de problèmes bourgeois, restreints au monde bourgeois ? Il faudrait, en conservant le genre, le renouveler aussitôt, l’adapter aux conditions nouvelles.
 
 J’ajoute que si le genre précédent : le drame poétique, manquait de bon sens et de vérité, celui-ci est par trop dénué de poésie. Il est borné, terre à terre, et pas plus que la comédie, n’offre un aliment assez généreux, — si substantiel soit-il, — à une nation qui doit fournir une étape dure et dangereuse, et qui a besoin que toutes ses puissances soient exaltées. — Dans ces dernières années, quelques grandes tentatives ont été faites chez nous, — sans parler de l’étranger, — pour ouvrir [p. 41] le théâtre bourgeois au peuple et à la poésie à la fois. Mais bien qu’on y voie poindre les problèmes et les âmes populaires, elles portent pour la plupart la marque de l’esprit le moins populaire et le plus aristocratique qui soit. *Le Repas du Lion* en est le plus illustre exemple.
 
@@ -210,7 +210,7 @@ Voyons comment. Nous avons déjà dit ce qu’il fallait penser des représentat
 
 Le tarif des places était le suivant :
 
-Orchestre  3 » Balcon  2 50 Première galerie  2 » Banquettes  1 »
+Orchestre Francs 3 » Balcon  2 50 Première galerie  2 » Banquettes  1 »
 
 Et je ne prétends pas que ces prix soient exagérés ; mais je rappelle, en passant, que les dernières places, au Théâtre Français, sont à 1 franc, et qu’à l’Odéon, elles sont à 0 franc 50, au tarif ordinaire. Que si l’on prend pour terme de comparaison le tarif des prix réduits à l’Odéon, on trouve même qu’il est moins élevé, l’orchestre étant à 2 francs 50, — le balcon, — deuxième
 
@@ -220,8 +220,7 @@ approfondi de cette idée lui en démontra d'ailleurs l'insuffisance,
 et il chercha, depuis, à réaliser un projet plus complètement
 présentait au ministre Fallières un projet de théâtre populaire, où il à
 aux troupes et aux répertoires des quatre théâtres subventionnés, délégués plusieurs jours par semaine, et des deux grands
-théâtre. — Cette idée fut développée en 1902, à la Chambre, par ;
-Couyba, rapporteur des Beaux-Arts.
+théâtre. — Cette idée fut développée en 1902, à la Chambre, par ; M. Couyba, rapporteur des Beaux-Arts.
 
 [p. 57] et troisième rangs, — à 2 francs, et les galeries à 1 franc 50, 1 franc 25, 0 franc 70 et 0 franc 50.
 
@@ -543,7 +542,7 @@ Il n’y a, en somme, qu’une condition nécessaire, à mon sens, pour le thé�
 
 « Pourquoi, au sortir des spectacles, entend-on dire si souvent : « Ah ! comme je me suis ennuyé ! » Ce n’est pas toujours parce que la pièce est ennuyeuse, ni parce que les acteurs sont mauvais, quoique ce soit toujours à ces agents qu’on attribue son ennui ; c’est surtout parce qu’il y a rarement une unité entre les parties constituantes des spectacles, c’est-à-dire, entre le local, les drames qu’on y représente, et les moyens d’exécution… Ayez, j’y consens, une vaste salle de spectacle ; mais que la symphonie soit formidable ; qu’elle ne s’amuse pas à exécuter des morceaux doux. S’il faut que je devine souvent, je m’ennuierai bientôt. Il ne faut ici que de grands traits, de grosses masses ; tout ce qui est fait pour être vu et entendu de près doit en être exclu… Dès qu’il s’agit d’intrigues amoureuses, de pièces d’intrigues proprement dites, de sujets champêtres ou familiers, ce n’est que par mille détails, par les *a parte*, par mille jeux de physionomie, que les acteurs peuvent présenter des vérités de ce genre ; ce n’est que par mille nuances entre le fort et le doux, par mille [p. 112] agréments, petites notes, trilles, batteries, *pizzicato, arpeggio,* que le musicien compositeur peut rendre la vérité des détails moraux qui constituent une action non exagérée ; et tous ces petits moyens, si précieux dans un cadre ordinaire, sont nuls dans une grande salle. — Pouvons-nous avoir de grandes salles pour nos tragédies en musique ? Oui ; mais voici ce qu’il faut observer : 1o que le poète ne traite que des sujets historiques déjà connus ; alors la plus courte exposition suffira ; 2o qu’il ne présente que des masses, de grands tableaux ornés de pompe, marches, sacrifices, combats, danses, pantomimes, toujours rapides lorsque ces objets ne sont qu’accessoires de l’action principale ; 3o que tous les morceaux de poésie destinés au chant mesuré soient simples, et ne renferment qu’un sentiment… De là naîtra l’énergie, la rapidité, la variété que demande un tel spectacle. Le musicien ne travaillera qu’*en grosses notes* sur un poème ainsi préparé ; son harmonie, sa mélodie seront larges ; tous les détails des genres *finis* seront exclus de son orchestre. Peu de basses travaillées, à moins que ce ne soit avec de grosses notes ; point de roulades dans le chant ; presque toujours note et parole, c’est-à-dire un chant syllabique. Ici tout doit être volumineux ; c’est un tableau fait pour être vu à une grande distance ; c’est alors qu’il faut en quelque sorte *peindre avec un balai*. Les paroles destinées au chant ne renfermant qu’un sentiment, le musicien n’ayant qu’une unité à conserver dans chaque morceau, et n’étant point astreint d’en créer une avec plusieurs affections, prendra souvent un mètre ou un rythme, qu’il conservera sans interruption dans chaque morceau de musique. Gluck l’a senti, et n’a été [p. 113] vraiment grand que lorsqu’il a *contraint* son orchestre ou le chant par un même trait. »
 
-À quelques réserves près, qui tiennent à ce que Grétry assigne volontiers au drame musical les limites de sa propre nature, toutes ces réflexions sont justes, même profondes, et s’appliquent aussi bien à la littérature qu’à la musique : il ne s’agit que de les « transposer ». — Oui, il faut exclure du théâtre populaire « tout ce qui est fait pour être vu et entendu de près », « Il faut de grands traits, de grosses masses. » *« Il faut travailler en grosses notes. » « Il faut peindre avec un balai. »* — Adieu, les psychologies compliquées, les subtiles rosseries, les obscurs symbolismes, tout cet art de salons ou d’alcôves ! Qu’il continue, s’il peut, de traîner sa vie vieillotte dans les théâtres de l’ancien temps. Il serait dépaysé, ennuyeux, ridicule chez nous. Notre théâtre populaire est ramené par la force des choses à l’optique du théâtre grec. De larges actions, des figures aux grandes lignes, vigoureusement tracées, des passions élémentaires, au rythme simple et puissant ; des fresques, et non des tableaux de chevalet ; des symphonies, et non de la musique de chambre. Un art monumental, fait pour un peuple, par un peuple.
+À quelques réserves près, qui tiennent à ce que Grétry assigne volontiers au drame musical les limites de sa propre nature, toutes ces réflexions sont justes, même profondes, et s’appliquent aussi bien à la littérature qu’à la musique : il ne s’agit que de les « transposer ». — Oui, il faut exclure du théâtre populaire « tout ce qui est fait pour être vu et entendu de près », « Il faut de grands traits, de grosses masses. » *« ce II faut travailler en grosses notes. » « Il faut peindre avec un balai. »* — Adieu, les psychologies compliquées, les subtiles rosseries, les obscurs symbolismes, tout cet art de salons ou d’alcôves ! Qu’il continue, s’il peut, de traîner sa vie vieillotte dans les théâtres de l’ancien temps. Il serait dépaysé, ennuyeux, ridicule chez nous. Notre théâtre populaire est ramené par la force des choses à l’optique du théâtre grec. De larges actions, des figures aux grandes lignes, vigoureusement tracées, des passions élémentaires, au rythme simple et puissant ; des fresques, et non des tableaux de chevalet ; des symphonies, et non de la musique de chambre. Un art monumental, fait pour un peuple, par un peuple.
 
 Par un peuple ! — Oui, car il n’est de grande œuvre populaire, que celle où l’âme du poète collabore avec l’âme de la nation, celle qui s’alimente aux passions populaires. Les critiques bourgeois prétendent souvent que rien ne saurait intéresser davantage le peuple, que les romans et les pièces dont les héros sont d’une classe supérieure à la sienne, et la peinture d’une société plus riche, qui lui fasse oublier l’ennui de sa propre misère. Il se peut qu’il en soit ainsi, tant que le peuple est réduit à la demi-domesticité ; mais si le sentiment de sa personnalité s’éveille, s’il prend conscience de sa dignité morale, il rougira de cet art de laquais ; et le devoir de ceux qui l’estiment est de l’arracher à ces amusements indignes. Il ne s’agit pas de donner au peuple, pour unique spectacle, le peuple. Mais il faut le relever de la position humiliante qu’on lui assigne au théâtre depuis des siècles : domestique caché derrière la porte, épiant par le trou de la serrure les gestes de ses maîtres, avec une mauvaise curiosité, narquoise et craintive. Qu’il assiste, en citoyen de l’univers, au spectacle de l’univers. Que toutes les classes aient place sur la scène, comme sur les gradins du théâtre, mais en qualité d’hommes égaux et fraternels, et non d’ordres rivaux et hiérarchisés. Et qu’on offre aussi au peuple la vue des grands du monde, des rois, des ministres, des conquérants, — non parce qu’ils furent ses maîtres, mais parce qu’ils furent les représentants et les dépositaires de l’État, de la Chose publique, dont il est aujourd’hui l’héritier. En un mot, que tout lui soit offert en spectacle, mais à condition qu’il se retrouve dans tout, et qu’à travers le présent et le passé, il se solidarise avec l’univers, — afin que toutes les énergies humaines viennent confluer en lui.
 
@@ -767,7 +766,7 @@ Toutes ces fêtes auront pour objet direct,
 
 dit-il, Toutes ces fêtes auront pour objet direct, des événements anciens ou nouveaux, publics ou privés, les plus chers à un peuple libre ; pour accessoires tous les symboles qui parlent de la liberté, et rappellent avec plus de force à cette égalité précieuse, dont l’oubli a produit tous les maux [p. 140] des sociétés ; et pour moyens ce que les beaux-arts, la musique, les spectacles, les combats, les prix réservés pour ce jour brillant, offriront dans chaque lieu de plus propre à rendre heureux et meilleurs les vieillards par des souvenirs, les jeunes gens par des triomphes, les enfants par des espérances !
 
-Le 11 juillet 1793, le peintre David, député du Louvre, chercha le premier à réaliser ces projets dans son *Rapport et décret sur la fête de la réunion républicaine du 10 août*, présentés à la Convention, au nom du comité d’Instruction publique. — Puis il présenta d’autres projets de fêtes : le 5 nivôse an II, — 25 décembre 93, — *pour la reprise de Toulon ;* — le 19 prairial an II, — 7 juin 94, — *pour la Fête de l’Être suprême ;* — le 23 messidor an II, — 11 juillet 94, — *pour la Fête de Bara et Viala*, qui était fixée, comme on sait, au 10 thermidor, et que la chute de Robespierre empêcha. — Tous ces plans, exprimés dans un langage d’une emphase absurde, et dont la rhétorique ridicule a fourni aux historiens de mauvaise foi, comme Taine, le prétexte de faciles et grossières caricatures, en assimilant faussement la pensée de David à celle des grands Conventionnels, — ces plans, malgré le cabotinisme odieux de leur auteur, sont du plus haut intérêt. Ils montrent un effort, souvent grotesque, mais vigoureux, pour puiser dans la vie même l’inspiration des fêtes et de l’art ; et peut-être y a-t-il en elles une originalité plus féconde que dans tout le théâtre français du dix-huitième siècle. — J’en cite des fragments dans les *Documents* de la fin.
+Le 11 juillet 1793, le peintre David, député du Louvre, chercha le premier à réaliser ces projets dans son *Rapport et décret sur la fête de la réunion républicaine du 10 août*, présentés à la Convention, au nom du comité d’Instruction publique. — Puis il présenta d’autres projets de fêtes : le 5 nivôse an II, — 25 décembre 93, — *pour la reprise de Toulon ;* — le 19 prairial an II, — 7 juin 94, — *pour la Fête de l’Être suprême ;* — le 23 messidor an II, — 11 juillet 94, — *pour la Fête de Bara a et Viala*, qui était fixée, comme on sait, au 10 thermidor, et que la chute de Robespierre empêcha. — Tous ces plans, exprimés dans un langage d’une emphase absurde, et dont la rhétorique ridicule a fourni aux historiens de mauvaise foi, comme Taine, le prétexte de faciles et grossières caricatures, en assimilant faussement la pensée de David à celle des grands Conventionnels, — ces plans, malgré le cabotinisme odieux de leur auteur, sont du plus haut intérêt. Ils montrent un effort, souvent grotesque, mais vigoureux, pour puiser dans la vie même l’inspiration des fêtes et de l’art ; et peut-être y a-t-il en elles une originalité plus féconde que dans tout le théâtre français du dix-huitième siècle. — J’en cite des fragments dans les *Documents* de la fin.
 
 [p. 141] Marie-Joseph Chénier, qui ne cessa de s’opposer aux projets de David, par bon sens et peut-être aussi par jalousie, contribua plus que quiconque à l’établissement des fêtes nationales. Le 15 brumaire an II, — 5 novembre 93, — il prononça un discours sur ce sujet dans la Convention :
 
@@ -799,7 +798,11 @@ Bonheur singulier, trop grand pour un homme ! j’ai tenu un moment dans mes ma
 
 ⁂
 
-Cette heure inoubliable, nous voulons qu’elle revive. Nous voulons que le peuple puisse encore une fois goûter cette ivresse fraternelle, ce réveil de la liberté. C’est l’espoir de cette heure qui m’avait fait rêver pour le peuple de spectacles dramatiques, ayant pour conclusion des fêtes populaires, non pas jouées sur la scène, et réservées aux acteurs, mais où le public entier eût pris part : « C’est ici, écrivais-je à la fin du *14 juillet*, la fête du Peuple d’hier et d’aujourd’hui, du Peuple éternel. Pour qu’elle prît tout son sens, il faudrait que le public lui-même y participât, qu’il se donnât à lui-même le spectacle de son triomphe, qu’il se mêlât aux chants et aux danses de la fin, que le Peuple devint acteur lui-même dans la fête du Peuple. » — Mais ceci est encore du théâtre ; et si le grand mouvement social qui nous emporte s’achève, si le peuple atteint enfin à la souveraineté, il y a mieux à faire pour lui que des théâtres. [p. 146] Embellissons sa vie publique, donnons-lui par des fêtes conscience de sa personnalité, glorifions la Vie.
+Cette heure inoubliable, nous voulons qu’elle revive. Nous voulons que le peuple puisse encore une fois goûter cette ivresse fraternelle, ce réveil de la liberté. C’est l’espoir de cette heure qui m’avait fait rêver pour le peuple de spectacles dramatiques, ayant pour conclusion des fêtes populaires, non pas jouées sur la scène, et réservées aux acteurs, mais où le public entier eût pris part : « C’est ici, écrivais-je à la fin du *14 juillet*, la fête du Peuple d’hier et d’aujourd’hui, du Peuple éternel. Pour qu’elle prît tout son sens, il faudrait que le public lui-même y participât, qu’il se donnât à lui-même le spectacle de son triomphe, qu’il se mêlât aux chants et aux danses de la fin, que le Peuple devint acteur lui-même dans la fête du Peuple. » — Mais ceci est encore du théâtre ; et si le grand mouvement social qui nous emporte s’achève, si le peuple atteint enfin à la souveraineté, il y a mieux à faire pour lui que des théâtres. Embellis-
+
+(1) Le l’t Juillet. — Scène Finale (Fêle du Peuple’.
+
+ [p. 146] Embellissons sa vie publique, donnons-lui par des fêtes conscience de sa personnalité, glorifions la Vie.
 
 Je ne parle pas seulement de ces solennités triomphales, où la Révolution voulait transfigurer ses propres actions, et dont la Belgique et la Suisse ont encore conservé, ou repris la tradition : la première, par ses puissantes manifestations politiques, d’où le souci de l’art n’est point absent, — l’autre surtout, par ses fêtes dramatiques en plein air, où des milliers d’hommes prennent part, soutenus par l’orgueil et l’amour de la petite patrie : — représentations vraiment monumentales, qui sont peut-être à l’heure actuelle ce qui donne le mieux l’idée des spectacles antiques.
 
@@ -1555,9 +1558,9 @@ d'art dramatique. Janvier 1901.
 GEORGES Bourbon. — Le Théâtre du Peuple. (Enquête de
 la Revue Bleue. 25 janvier, 15 et 22 février, 5 et 12 avril,
 
-Mante-Josepn CHÉNIER. — Discours de La liberté du
+Mante-Josepn CHÉNIER. — Discours de La liberté du théâtre. 1789.
 
-CLouzor. — Le Théâtre populaire de Doué en
+Henri CLouzor. — Le Théâtre populaire de Doué en
 Anjou, aux seizième et dix-septième siècles. Revue d'art
 dramatique. Juin 1902.
 
@@ -1587,6 +1590,8 @@ septembre 1903.
 
 J.-L. Jures Davin. — Le peintre Louis David. Souvenirs;
 et documents inédits. 1880. Havard. 2 volumes in-folio.
+
+Deherme. — Universités populaires.
 
 Eucène Despois. — Le vandalisme révolutionnaire. 1885.
 Alcan.
@@ -1641,7 +1646,9 @@ Eucène Morez. — Projet de Théâtres populaires. Couronné au concours instit
 
 Eucèxe MoreL.— Discours pour l'ouverture d'un théâtre
 
-H. Parry.— Le Théâtre populaire protestant en Guyenne
+populaire. Revue d’art dramatique. 15 octobre 1903.
+
+II. Patry. Le Théâtre populaire protestant en Guyenne
 au seizième siècle, Revue d'art dramatique. Juin 1902.
 
 Maurice PorTrEcuEr. — Renaissance et destinée du
@@ -1662,14 +1669,13 @@ Résurrection du Théâtre populaire en France. Revue d'art
 dramatique. Octobre 1898.
 
 RomaAIN RoLLanp. — Les origines du théâtre lyrique
-moderne. {Histoire de l'Opéra en Europe avant Lulli et
+moderne. {Histoire de l'Opéra en Europe avant Lulli et Scarlatti) Chapitre YI. 1895. Fontemoing.
 
-du Peuple. Revue d'art dramatique. Décembre 1900.
+Romain Rolland. — Le Théâtre du Peuple et le Drame du Peuple. Revue d'art dramatique. Décembre 1900.
 
 RoMaIN RoLLanp. — Les Précurseurs du Théâtre du
 
-Romaix RozLanp. — L'Œuvre des Trente ans de Théâtre
-les galas populaires. Revue d'art dramatique. Juillet 1903.
+Romaix RozLanp. — L'Œuvre des Trente ans de Théâtre et les galas populaires. Revue d'art dramatique. Juillet 1903.
 
 J.-J. Rousseau. — Lettre à M. d'Alembert {sur les specLacles). 1758.
 
@@ -1678,8 +1684,7 @@ ALPHONSE Sécr. — À propos du Théâtre populaire.
 Théâtres en plein air (les). L'Art du théâtre. Octobre 1903:
 
 JuLrEN Trersor. — Les Fêtes de la Révolution française.
-Ménestrel.
-
+Ménestrel. 1898-94.
 GABRIEL TRARIEUx. — La lanterne de Diogène {notes sur
 
 Le théâtre). 1902. Librairie Molière.
@@ -1698,8 +1703,7 @@ d'art dramatique. Octobre 1899.
 
 Maurice Wozrr. — Les doctrines de l'éducation révolutionnaire Œuvre sociale de la Révolution française).
 
-Voir aussi les chroniques de MM. HENRY BAUER, LUCIEN
-JuLLIEN, OcTAVE MIRBEAU, CAMILLE DE SAINTE-CRoIx, — etc.
+Voir aussi les chroniques de MM. HENRY BAUER, LUCIEN Descaves, Eugène Fournière, Gustave Geffroy, Jean JuLLIEN, OcTAVE MIRBEAU, CAMILLE DE SAINTE-CRoIx, — etc.
 
 GEORGES HanTz. — La légende d'Anniviers à Vissoye
 (une fête populaire). Revue d'art dramatique. 15 novembre
@@ -1734,10 +1738,9 @@ Shakespeariens allemands de la Siurm und
 adolescent; Louis-Sébastien Mercier, nouvel
 essai sur l'Art dramatique, nouvel examen de;
 la Tragédie française; Bernardin de Saint- +4
-Pierre, treisième Étude de la Nature; Marie-
-La Révolution française: le théâtre du peuple
+Pierre, treisième Étude de la Nature; Marie- Joseph-Chénier, Charles IX; Schiller La Révolution française: le théâtre du peuple
 préconisé par tous les partis; rapport de David,
-11 juillet 1793, pour fête du 10 août; 2 août 3%
+11 juillet 1793, pour la fête du 10 août; 2 août 3%
 1793, proposition du comité de Salut public;
 adoptée par la Convention, après un discours;
 de Couthon; décret de la Convention; novembre “4
@@ -1799,14 +1802,23 @@ la scène, les décors; les acteurs; Grétry,essai sur
 la musique; le théâtre du peuple pour et par le
 peuple. Ebauche d'un art dramatique nouveau.
 III. — Quelques genres de théâtre populaire. —
+
+Le mélodrame 117
+
 Souci d'émotions variées; souci de réalisme
 “vrai;-souci de moralité simple; souci de pro-
 commerciale.
-— L'épopée historique.
+— L'épopée historique. 123
+
 Shakespeare. — Épopées françaises vécues;
 Vitet; histoire nationale et histoireuniverselle.:
 V. — De quelques autres genres. — Drame
-social. — Drame rustique. — Cirque.
+social. — Drame rustique. — Cirque. 130
+
+TROISIEME PARTIE
+
+Au delà du théâtre 130
+
 Les fêtes du peuple. — Conclusion.......
 Rousseau; Mirabeau, discours de l'organisa Me
 tion des fêtes nationales; un rapport de Talleyrand; 11 juillet 1593, David, rapport et TE

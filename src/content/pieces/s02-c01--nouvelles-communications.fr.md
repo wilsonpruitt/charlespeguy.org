@@ -71,6 +71,9 @@ se vanter d'y avoir contribué pour une somme considérable. JEAN TERRIER.
 Je ne puis me tenir de t'envoyer cet article que je lis
 dans l'Aurore de ce matin, et qui est exactement de
 méthode dreyfusiste
+
+A QUI LE PROFIT?
+
 Nous croyons volontiers les nationalistes capables de
 tout. Nous nous refusons, jusqu'à preuve de leur responsabilité, à les proclamer coupables de tout, et nous
 regrettons la hâte de certains de nos confrères à chercher parmi les membres de la Ligue de Coppée et
@@ -185,6 +188,11 @@ Dans Le Matin de ce matin, ou, comme on dit, dans ce
 
 [p. 11] Matin, je lis sous la rubrique On réclame cette lettre,
 qui ne reproduit ni l'opinion du Matin ni la mienne
+
+Opinion anglaise
+
+Paris, 20 août 1900
+
 Monsieur le directeur,
 
 Votre article de ce matin intitulé « La tactique de Dewet »
@@ -202,11 +210,18 @@ qui n'ont pas d'intérêt immédiat pour votre pays — n'y
 fera rien.
 
 Si vous désirez tant la liberté des races opprimées, commencez donc par donner l'exemple vous-même et évacuez
-Madagascar,
+
+1° L'Algérie;
+
+2° Le Tonkin;
+
+3" Madagascar,
 trois possessions où vous n'avez réussi qu'à implanter des
 douaniers, des fonctionnaires et des dévoyés, lie de votre
 population.
 Je vous salue bien.
+
+B. Wells
 
 Le Matin a commencé à donner souvent, en particulier sous cette rubrique, des consultations interindividuelles où le pour et le contre étaient honnêtement
 
@@ -242,6 +257,9 @@ tout, ils conservent à l'égard de Jaurès une certaine
 défiance, à cause de ses origines bourgeoises, et son
 évolution actuelle vers le socialisme opportuniste et
 ministériel va réveiller chez eux le préjugé qui s'affaiblissait depuis quelque temps.
+
+Gustave Leblond
+
 Ouzouer-le-Plateau, mardi 26 juin 1900
 
 Accours à mon aide à Péguy le Subtil. Je tai déjà
@@ -358,7 +376,7 @@ Faudra-t-il que je fasse mon discours moi-même”? Aidemoi de ta subtilité. Fa
 (1) Notre ami Anselme Legourd a dû faire et prononcer lui-même
 son discours, qui fut excellent, sur le souci de la vérité dans l'histoire de la littérature française.
 
-[p. 17] Cher camarade,
+[p. 17] Vendredi 13 juillet 1900 Cher camarade,
 
 En jetant les yeux sur le Socialiste que reçoit un de
 mes amis, je viens de m'apercevoir qu'il contient une
@@ -433,7 +451,7 @@ sociaux, en particulier les grèves, que certainement elle
 interpréterait de tout autre façon si le ministère n'était
 pas le même. (2) LOUAON
 
-Je lis dans l'Aurore de ce matin, memento bibliographique
+Bellegarde, lundi 13 août 1900 Je lis dans l'Aurore de ce matin, memento bibliographique
 Le succès du Journal d'une Femme de Chambre, le chef-d'œuvre de notre collaborateur et ami Octave Mirbeau,
 abonnés de vouloir bien écrire très lisiblement, d'un seul côté de la
 page, et de nous donner toujours des références exactes complètes.
@@ -446,7 +464,8 @@ camarade Dubois-Desaulle, pour son affiche sur les Crimes militaires
 aux cocos de Madagascar. Pour le juger, on a choisi Nancy, ville
 ultra-militariste. Un nommé Legros, capitaine commandant la
 deuxième compagnie des disciplinaires coloniaux à Diégo-Suarez, se
-prétend diffamé. Il paraît que ces gens-là sont diffamables.
+prétend diffamé. Il paraît que ces gens-là sont diffamables. R. Ch.
+
 (2) Nous donnerons les documents et les renseignements que nous
 aurons et que nous pourrons donner sur ces interprétations dans la
 deuxième série de ces cahiers, sous le titre courant: du premier
@@ -465,8 +484,7 @@ sont toujours bien vendus. Ce Journal n'est ni un chef-d'œuvre ni une œuvre. M
 collaboré à l'Aurore en lui fournissant un nombre assez
 considérable de points de suspension. Je ne sais si
 M. Octave Mirbeau est ami de l'Aurore.Je me demande
-en quoi ce roman, qui n'est pas un livre, est courageux:
-Mirbeau ne risque là ni sa fortune bourgeoise, ni
+en quoi ce roman, qui n'est pas un livre, est courageux: M. Mirbeau ne risque là ni sa fortune bourgeoise, ni
 aucune situation, ni aucune estime, — car il y a longtemps que le Jardin des Supplices lui avait enlevé
 l'estime des honnêtes gens. 11 y gagne sans doute assez
 d'argent et beaucoup d'une certaine gloire bourgeoise
@@ -496,6 +514,8 @@ de Panurge. C'est entendu. Laissons les pourceaux dévorer
 emportera toujours assez de grains dans la bonne terre qui
 borde le chemin et la moisson d'idées sera féconde.
 
+A. B.
+
 Cela est menti, comme disent les bonnes gens de la
 campagne. Je ne suis ni Tartufe ni Basile et je trouve
 tout de même que ce roman est dégoûtant, rien que dégoûtant. La littérature critique de ce M. A. B. est encore
@@ -505,7 +525,7 @@ nommer d'avance Tartufe et Basile toutes les bonnes
 gens qui, dégoûtées de ce roman, diront tout uniment
 qu'elles en sont dégoûtées. Quelle démagogie écœurante!
 
-qui empoisonnerait le plus grand nombre serait une
+Même en admettant la thèse de ce M. A. B. un roman qui empoisonnerait le plus grand nombre serait une
 action mauvaise, comme d'empoisonner un abreuvoir
 public pour faire une recherche de toxicologie.
 
@@ -567,7 +587,7 @@ personne n'a pu lire jusqu'au bout.
 
 Il est assez amusant que le monsieur journaliste se
 soit obstiné à nommer ce roman les Mémoires d'une
-femme de chambre. Dès repue blanche le roman se
+femme de chambre. Dès la repue blanche le roman se
 nommait le Journal d'une Femme de chambre. Le jourpremier cahier de la deuxième série
 [p. 24] naliste aura pensé obscurément que Mémoires était plus
 grand, plus historique. M. Gaston Méry n'a:t-il pas, autant
@@ -712,8 +732,7 @@ quotidiennement certains académiciens rédacteurs des maisons Tellier de Paris.
 atroce mais réel; et il a mis tout son génie à nous faire
 partager le dégoût qu'il lui inspire. Son livre aura une
 grande portée sociale. C'est le terrible constat de la faillite,
-de la banqueroute morale de la haute bourgeoisie contemporaine. Mirbeau inventorie tout un monde qui s'en va...
-l'égout; et nous fait penser aux temps nouveaux qui se préparent. Il a donc fait une œuvre hautement moralisatrice.
+de la banqueroute morale de la haute bourgeoisie contemporaine. Mirbeau inventorie tout un monde qui s'en va... à l'égout; et nous fait penser aux temps nouveaux qui se préparent. Il a donc fait une œuvre hautement moralisatrice.
 Ce qui rendrait presque amusante la tartufferie de
 cette conclusion, c'est que la revue blanche continue
 à publier une grande annonce du Journal, — pas celui
@@ -725,8 +744,14 @@ parmi les rédacteurs du Journal, en seconde-place,
 avant M. Gustave Geffroy, accompagné de MM. Henry
 Bauer, Clovis Hugues, Lucien Descaves, et de madame
 Séverine, pour ne citer que ceux qui nous intéressent.
+
+Louis Robert
+
 J'oubliais: si j'étais candidat à la dictature, ou
 simple soldat de l'antisémitisme, je ferais aussi distribuer sur les boulevards des bouteilles d'absinthe
-à deux sous. DANIEL DE LA
+à deux sous. DANIEL DE LA Targe
+
+Bertrand Lesourd
+
 L'abondance des matières nous force à remettre à un
 prochain cahier les communications qui nous sont parvenues pendant et depuis les vacances.

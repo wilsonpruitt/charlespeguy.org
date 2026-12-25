@@ -126,9 +126,11 @@ Rois ou dieux, que je ne suive jamais les exemples
 de mes ancêtres! AS
 Quel est le dieu à qui tu dois le jour?
 PERSÉE
-Le plus puissant et le plus criminel de tous, j'ai
+Le plus puissant et le plus criminel de tous, j'ai nommé Zens.
+PENTHÉE
 Et comment partagea-t-il le lit de ta mère?
-PERSÉE ne
+PERSÉE Ma mère céda à l'appât de l'or.
+PENTHÉE
 Et pour cacher sa honte, ton aïeul l'enferma dans
 une tour? a.
 PERSÉE
@@ -161,7 +163,7 @@ PERSÉE
 Non, mais bien loin vers l'Ourse, où vivent les
 rennes et les aurochs. MOUNRE
 
-‘Bien que tu sois sous le ciel bleu d'Argos où
+‘Bien que tu sois né sous le ciel bleu d'Argos où
 
 de Sicyone, ta chevelure blonde est celle d'un [p. 13] Cim-
 
@@ -185,8 +187,7 @@ mais par la puissance d'un vieux conte, et cela, que
 nul n'osait regarder son visage, capable, disait-on,
 de pétrifier le plus audacieux — et, superstitieuse
 influence, une grande Méduse enchaînait les hommes, qui préféraient se laisser opprimer par leurs
-maîtres, et terrifier par le vol sinistre d'un oiseau
-moules cris rauques d'une pythonisse. Et comme je
+maîtres, et terrifier par le vol sinistre d'un oiseau ou moules cris rauques d'une pythonisse. Et comme je
 ne craignais point, je suis venu, et j'ai tué Méduse.
 
 [p. 14] C'est donc à cause de toi que maintenant On ne
@@ -313,13 +314,19 @@ Tu m'as dit sous quel nom te connaissent les
 peuples de l'Ourse; dis-moi quel est ton nom dans
 le pays akhaien.
 
-[p. 19] Je suis le fils de Danaé, Persée! Au revoir, Pen-
+[p. 19] Je suis le fils de Danaé, Persée! Au revoir, Pen- Il sort.
+
+PENTHÉE seul
+
 Dieux ingrats, pourquoi cherchez-vous à égarer
 mon esprit! Zeus, roi des holocaustes, comblé de
 victimes, réponds à ma supplication; protège-moi
 contre l'imposteur Iacchus, qui veut renverser tes
 autels, et dont tu foudroyas la mère, lorsqu'elle se
 vanta faussement d'avoir partagé ta couche.
+
+GLAUCOS entrant
+
 Salut, roi Penthée.
 PENTHÉE
 C'est toi, Glaucos! As-tu, d'après mes ordres,
@@ -354,8 +361,7 @@ comment lui-même était né d'une jeune fille issue
 de la race royale pour régénérer le culte des dieux.
 Il nous aflirma que son destin était de mourir et de
 ressusciter, et qu'il prenait pour cette raison le
-surnom de dithyrambe; il nous prédit quil
-aux enfers »
+surnom de dithyrambe; il nous prédit quil descendrait aux enfers »
 
 [p. 21] Voilà qui est bien intéressant! il prêche ainsi
 souvent sur la Montagne?
@@ -377,7 +383,7 @@ Mais c'est une doctrine ridicule. Quand ses
 disciples n'auront plus la ressource de mendier
 chez ceux qui travaillent encore, que feront-ils?
 
-[p. 22] a dit aussi: jugez pas les autres et vous ne
+[p. 22] a dit aussi: Ne jugez pas les autres et vous ne
 serez pas jugés. J'ai tout noté sur mes tablettes.
 PENTHÉE
 Mais c'est une doctrine d'assassin qui recherche
@@ -393,7 +399,8 @@ paix dans Thèbes; je suis venu apporter, non la
 paix, mais la lance, et en disant cela il agitait son
 thyrse qui cachait un fer de lance. — Je suis venu
 mettre la division entre le fils et le père, entre la
-belle-mère et la bru, et on aura pour ennemis ses
+belle-mère et la bru, et on aura pour ennemis ses propres esclaves
+
 PENTHÉE
 Jamais Zeus ne lui aurait inspiré une doctrine
 pareille.
@@ -535,7 +542,7 @@ volent de toutes parts et restent suspendus aux
 
 arbres voisins dont les rameaux dégouttent de sang; » les taureaux, cornes en avant, sont enveloppés de
 
-la nuée des jeunes filles qui les saisissent et les déchirent. Telle gypaète qui fend les airs d'un vol
+la nuée des jeunes filles qui les saisissent et les déchirent. Tel le gypaète qui fend les airs d'un vol
 
 rapide — et la victime qu'il a choisie du haut du
 
@@ -708,7 +715,11 @@ Grand-Prêtre du dieu —
 — et un collège de Bacchantes auquel ne seraient
 admises que des femmes de mœurs irréprochables,
 choisies avec soin, passant des examens sévères —
-) Penses-tu, par de telles propositions, émouvoir
+)
+
+DIOMÉDON
+
+Penses-tu, par de telles propositions, émouvoir
 l'âme fière de Penthée, Tirésias? Écoute-moi, Pen- » thée; as-tu peur de ce qui a lieu après la mort?
 À PENTHÉE
 
@@ -773,7 +784,7 @@ miracles! Tes liens ne sont pas encore brisés! Tu
 as su tirer l'eau des rochers et la changer en vin;
 ne viendras-tu pas à bout d'une simple corde?
 
-tire son épée et s'approche de Bacchus. Ne crains rien, fils de
+Il tire son épée et s'approche de Bacchus. Ne crains rien, fils de
 Sémélé; cette épée, au contact de ta gorge, se
 brisera comme du verre. Si par hasard je te tuais,
 tu reprendrais tout naturellement ta forme divine.
@@ -788,6 +799,8 @@ PENTHÉE, tendant le bras vers la porte: O Zeus, dis-moi par un.
 signe manifeste que vraiment je combats pour toi,
 et que je remporterai la victoire.
 Un éclair illumine la scène, un coup de tonnerre retentit; Penthée sort.
+
+Rideau
 
 [p. 40] SYMAION
 
@@ -806,6 +819,9 @@ Une foi nouvelle sollicitait mon cœur encore
 jeune.
 PENTHÉE
 Et tu vis Bromius —
+
+SYMAION
+
 Sur le Cithéron, parmi les divines Bacchanales.
 PENTHÉE
 Et que dis-tu? Remercias-tu Zeus d'avoir prolongé
@@ -918,7 +934,10 @@ transmit l'enfant de sa mère à sa nourrice.
 TONNERRE
 
 [p. 46] Que signifie le culte du vin?
-juste — le sang de Bacchus, de même que dans les
+
+DAMIS
+
+Le vin symbolise ou contient — je ne sais au juste — le sang de Bacchus, de même que dans les
 mystères de Démêter et Coré infernales, le froment
 représente son corps, ou plutôt son corps représente;
 le froment. Ce que tu ne soupçonnes peut-être pas,
@@ -976,6 +995,9 @@ J'aime mieux, s'il le faut, mourir voilée et inconnue.
 PENTHÉE
 Ta voix n'est pas nouvelle à mon oreille, bien que
 tu cherches à la déguiser. aux esclaves: Enlevez ce voile.
+
+AUTONOÉ, se dévoilant
+
 Connais maintenant qui je suis.
 
 PENTHÉE
@@ -1040,7 +1062,8 @@ dans l'obscure hypogée où Iacchus enseignait en
 secret — Il y avait là maint disciple, mais je ne vis
 que lui — PENTHÉE Quelles conjurations néfastes, quelles paroles atroces prononçait cet homme pervers?
 AUTONOÉ
-Jidisait: Aimez-vous les uns les autres; comme
+
+Il Jidisait: Aimez-vous les uns les autres; comme
 je vous ai aimés, aimez-vous les uns les autres.
 Je vous laisse ma paix, je vous donne ma paix; je
 ne vous la donne pas comme le monde la donne
@@ -1074,6 +1097,10 @@ PENTHÉE, en lui-même.
 Je ne suis pas venu apporter la paix — le..
 
 père aura son fils pour ennemi — —
+
+AUTONOÉ
+
+O
 
 combien je fus triste, lorsque je me crus abandonnée du dieu! mon âme me sembla mourir en
 moi-même — — quelle nuit tombait sur moi, quelle
@@ -1114,7 +1141,7 @@ perdu Iacchus, mon maître et mon dieu — et, sant que c'était un serviteur du
 Mais il m'appela de mon nom: Autonoé! Je le
 
 [p. 54] reconnus, alors, et je dis: O divin Bacchus! —
-Mais il dit: me touche pas, mais va vers mes
+Mais il dit: Ne me touche pas, mais va vers mes
 frères et dis-leur que je vais régner au nom de mon
 père Zeus.
 PENTHÉE
@@ -1145,7 +1172,11 @@ veux que la cité assiste au jugement de cet homme!
 Les esclaves sortent; peu à peu, toute la gauche de la scène se remplit
 d'assistants. Penthée, après avoir fait quelques pas, s'arrête soudain
 devant Bacchus, et l'interpellant brusquement avec ironie
-. En effet, étranger, tes traits sont faits pour plaire
+.
+
+PENTHÉE
+
+En effet, étranger, tes traits sont faits pour plaire
 aux femmes que tu veux séduire. Ta chevelure
 longue et flottante respire la mollesse et la grâce;
 ta peau blanche et délicate n'a point perdu son
@@ -1251,7 +1282,8 @@ espoir de bien-être ni de progrès, tel qu'il était
 avant que survinssent le très sage ravisseur du feu,
 et le fils révéré d'Agénor et de Téléphassa, inventeur des signes qui parlent à l'esprit, et fondateur
 de cette cité.
-ces paroles, tous s'inclinent, excepté Bacchus.
+
+A ces paroles, tous s'inclinent, excepté Bacchus. TIRÉSIAS
 
 J'ai deux âges d'homme de plus que toi, 6 Penthée,
 j'ai vu naître et mourir bien des cultes et je crois
@@ -1285,8 +1317,8 @@ Si je cède sur un point, on m'arrachera tout.
 Il faut présenter à toute espèce de revendications un
 mur inattaquable.
 TIRÉSIAS
-Tues encore jeune et entier; je suis vieux et plein
-d'expérience, et si Bacchus comprend bien les [p. 62] né-
+Tu es encore jeune et entier; je suis vieux et plein
+d'expérience, et si Bacchus comprend bien les [p. 62] BACCHUS, véhémentement
 
 Vieillard aveugle, qui as un glaçon à la place du
 cœur, oublies-tu que je suis un dieu, que ma vérité
@@ -1333,6 +1365,9 @@ Si ton esprit n'était pas enivré d'orgueil, ils t'auraient depuis longtemps je
 PENTHÉE
 
 [p. 64] Que diras-tu de ta visite chez Icarios?
+
+BACCHUS
+
 Tu vas abuser d'un déplorable accident.
 PENTHÉE
 Oui ou non, entraînas-tu dans l'orgie les bergers
@@ -1341,11 +1376,20 @@ fossé.
 PENTHÉE
 L'errante Érigone porta contre toi une accusation
 formelle.
+
+BACCHUS
+
 Elle était folle; elle a mis fin à ses jours. Der
 Il n'est pas toujours bon d'être ton hôte.
+
+BACCHUS
+
 Il est toujours mauvais d'être mon ennemi.
 PENTHÉE
 Tu séduisis et rendis folles les filles de Mnyas.
+
+BACCHUS
+
 Juste châtiment de leur impiété!
 PENTHÉE
 [p. 65] Quant à l'histoire de Prosymnos, je ne saurais la
@@ -1372,7 +1416,7 @@ l'homme la suive! et toi-même incapable de lui montrer ces chemins de rêve ét
 
 [p. 66] fils! Malheur à toi! Ton fils est stérile, et mourra
 un jour, et t'entraînera dans la mort! Malheur à toi!
-Le dernier divin mourra à son tour! L'altier
+Le dernier né divin mourra à son tour! L'altier
 Olympos où tu habites s'enflammera aux rayons ardents du désir de savoir allumé par Prometheus au
 cœur de l'homme! Il s'écroulera, ton fier Olympos,
 il s'écroulera avec toi, et avec tous les grands dieux
@@ -1383,20 +1427,29 @@ père de la cité. Il jette ses armes. Frappez-moi, si vous
 l'osez! Tous hésitent. Qui donnera le coup de la Mort au
 dernier des grands rois Thébains?
 
+AUTONOÉ
+
+Moi!
+
 Elle se jette sur Penthée un couteau à la main et le frappe. Tous alors
 se ruent sur lui; il tombe accablé de coups. Les uns sortent alors,
 
-traînant son cadavre, les autres se prosternent, tout sanglants, devant
+traînant son cadavre, les autres se prosternent, tout sanglants, devant Bacchus.
+
 GLAUCOS, se prosternant aussi
 Maître, au fond de mon cœur je t'ai toujours
 
 adoré.
+
+BACCHUS
 
 Relève-toi! tu es l'ouvrier de la onzième heure, et?
 ton salaire ne sera pas moindre. ) 4\
 
 Tous restent devant Bacchus, un genou en terre ou inclinés, excepté
 Autonoé, qui est couchée à ses pieds.
+
+Rideau
 
 [p. 67] RAT
 
@@ -1479,7 +1532,9 @@ temps.
 Après un silence, entre Tirésias. +70
 ANTENOR, bas
 Tirésias vient ici! il est perdu.
-: [p. 71] Bacchus sera impitoyable!
+: [p. 71] GLAUCOS, bas
+
+Bacchus sera impitoyable!
 Bacchus pardonnerait peut-être, mais Damis ne
 pardonnera pas.
 La scène se remplit peu à peu de nouveaux arrivants.
@@ -1494,6 +1549,8 @@ DIOMÉDON, bas
 C'est au nom de la religion que ces hommes
 accomplissent leurs bassesses et leurs crimes! Interroge-les: c'est l'erreur de Tirésias qu'ils diront
 haïr, et non sa déchéance!
+
+UN HÉRAUT, de la porte
 
 Le dieu va manifester sa présence.
 DIOMÉDON
@@ -1549,9 +1606,17 @@ temps et la succession ne sont que de vains mots.
 DIOTIMOS
 
 C'est clair!
-Silence !
+Silence
 
-[p. 74] Maintenant que vous possédez la Voie, la Vie et
+DIOTIMOS
+
+DAMIS
+
+ !
+
+[p. 74] BACCHUS
+
+Maintenant que vous possédez la Voie, la Vie et
 la Vérité, il faut arracher d'entre vous l'arbre qui
 ne porte pas de bons fruits, il faut couper le membre gangrené: j'ai nommé de vieillard Tirésias, qui
 répandait parmi vous de pernicieuses doctrines,
@@ -1560,6 +1625,9 @@ mon père, et tombant dans les plus lamentables
 hérésies. Or il faut que le scandale arrive, mais
 malheur à celui par qui le scandale arrive! Donc
 Tirésias sera puni en avertissement aux obstinés.
+
+TIRÉSIAS
+
 J'ai vu les Hellènes se faire des guerres sanglantes
 pour des intérêts parfois légers; j'ai vu le Locrien
 détester l'Étolien, le Thessalien menacer le Béotien,
@@ -1570,6 +1638,9 @@ contre l'autre. Mais jamais jusqu'à ce jour la Hellas
 n'avait vu les citoyens d'une ville condamner
 à mort d'autres citoyens de la même ville parce qu'ils
 pensaient différemment sur un point d'interprétation de dogme.
+
+BACCHUS
+
 La raison de mon pouvoir est l'établissement de
 l'unité. Je veux régner sur des sujets de la même
 
@@ -1579,6 +1650,9 @@ et vendre comme esclaves des métèques asiatiques
 riches, industrieux, intelligents, mais d'une autre
 race et d'une autre religion, et je poursuivrai la
 même politique d'isolement et de conformisme.
+
+CYNÈS,
+
 bas, à Antenôr
 Le plus curieux, c'est que Bacchus n'a pas une
 goutte de sang thébain dans les veines! Sa mère
@@ -1586,25 +1660,30 @@ goutte de sang thébain dans les veines! Sa mère
 effrayé d'Antenôr.
 TIRÉSIAS
 Est-ce là l'application de ces doctrines de fraternité et d'amour que tu as prêchées jadis? N'est-ce
-pas toi qui disais: Aimez vos ennemis; quel mérite
-at-il à aimer ses amis? Un péager le ferait!
-Oui, mais le Maître a dit aussi: main te
+pas toi qui disais: Aimez vos ennemis; quel mérite y at-il à aimer ses amis? Un péager le ferait!
+Oui, mais le Maître a dit aussi: Si ta main te
 fait tomber en faute, coupe-là; il vaut mieux entrer
 dans la vie avec une main que dans la mort avec
 deux.
 TIRÉSIAS
-N'as-tu pas dit: jugez point et vous ne serez
+N'as-tu pas dit: Ne jugez point et vous ne serez
 point jugés.
 
 [p. 76] Oui, mais le Maître a dit aussi: Les hommes
 rendront compte au jour du jugement de toutes
 les vaines paroles qu'ils auront dites. rires
+
+TIRÉSIAS
+
 Sont-ce de vaines paroles, celles par lesquelles je
 défends ma vie?
 Le mauvais sera jeté dans la fournaise ardente.
 TIRÉSIAS
 Bacchus! Laisseras-tu ce valet me railler plus
 longtemps ?
+
+BACCHUS
+
 N'insulte pas Damis, sûr dépositaire de ma doc
 trine! Tu le hais parce que tu souhaitas d'être
 Grand-Prêtre et que tu ne pus l'obtenir. Mais ta
@@ -1690,13 +1769,14 @@ DAMIS
 Fleur sacrée!
 LES PRÊTRES
 Protège-nous!
-Protège-nous!,
+Rose mystique! Protège-nous!,
 Ami de la joie!
 Protège-nous!
 A la belle chevelure!
 Protège-nous!
 
-[p. 81] EE. Protège-nous!
+[p. 81] Étoile d'espérance!
+LES PRÊTRES Protège-nous!
 « Protège-nous!
 
 Rédempteur du Monde!
@@ -1726,7 +1806,11 @@ Protège-nous!.
 È Bacchus, ami des Ménades!
 Protège-nous!
 
-[p. 82] PERSÉE
+81 V.
+
+[p. 82] Bacchus —
+
+PERSÉE
 
 Parle donc! Explique-moi ce que tu désires!
 Quel est le mortel qui ose parler en présence du
@@ -1772,7 +1856,7 @@ Pourquoi n'as-tu pas dit: mon épouse?
 PERSÉE
 Parce que l'épouse est esclave et que celle-ci est
 véritablement une autre moi-même.
-Sieds-toi, étranger, et sois monhôte.
+Sieds-toi, étranger, et sois mou monhôte.
 Persée et Andromède vont s'asseoir à droite, Sur ‘un signe de Bacchus,
 les Prêtres sortent par la porte du fond, les femmes par la porte de
 gauche. Bacchus se lève et fait signe à Damis, qui vient le rejoindre
@@ -1825,10 +1909,15 @@ BACCHUS, bas
 Tu m'as dit, Autonoé, que tu m''aimais par-dessus
 toutes les affections terrestres?
 AUTONOÉ
+J'essayai de te le prouver.
+BACCHUS
 M'aimes-tu plus que toi-même?!
 AUTONOÉ
 Je t'aime vraiment plus que moi-même.
 [p. 87] M'aimes-tu plus que ton amour pour moi?
+
+AUTONOÉ
+
 Que veux-tu dire?
 M'aimes-tu assez pour sacrifier ton amour, s'il le
 faut ?
@@ -1948,8 +2037,7 @@ Chez l'enfant, à onze ou douze ans. Et, vers la
 même époque, nous faisons subir à l'enfant une initiation au mariage: c'est notre principale cérémonie
 religieuse.
 me paraît sage, en effet, d'enseigner à l'enfant
-ce que c'est que l'amour avant qu'il ne s'y laisse
-attirer.
+ce que c'est que l'amour avant qu'il ne s'y laisse précocement attirer.
 AUTONOÉ
 Bien au contraire, nous lui en laissons ignorer la
 nature exacte: nous lui en faisons pressentir les
@@ -1957,6 +2045,9 @@ impressions.
 ANDROMÈDE
 Cependant vivant les uns à côté des autres, les
 enfants
+
+AUTONOÉ
+
 Nous prenons soin de séparer les sexes, afin de
 laisser à l'amour l'attrait de l'inconnu..
 
@@ -2075,7 +2166,10 @@ Je ne resterai pas un moment de plus dans ce palais.
 Il fait un signe à Andromède qui se lève, et la précède vers la porte; Bacchus se »
 précipite au devant de lui et lui barre le chemin. Tu veux me forcer
 à la violence? Je ne combattrai pas mon hôte.
-Il va passer par la porte de droite; Bacchus décroche une épée pendue au mur et se jette sur lui; Persée, sentant son mouvement,
+Il va passer par la porte de droite; Bacchus décroche une épée pendue au mur et se jette sur lui; Persée, sentant son mouvement, dégaine et se retourne.
+
+BACCHUS
+
 C'est un dieu que tu combats!
 
 PERSÉE
@@ -2115,7 +2209,8 @@ se réunissent au premier plan à gauche.
 CLÉONYMOS, bas
 L'occasion est superbe.
 DÉMÉAS, bas
-faut le nommer roi.
+
+Il faut le nommer roi.
 
 CLÉONYMOS, bas
 
@@ -2135,6 +2230,9 @@ Ma tâche est accomplie; partons!
 Andromède fait un geste d'assentiment; Persée va, écartant la'foule,
 sortir par la grand porte, quand Diotimos et Rhamphias s'avancent
 vers lui.
+
+DIOTIMOS, véhément
+
 Persée, tu nous as délivrés du Tyran oppresseur,
 mais borneras-tu là tes services? Ne faut-il pas
 aussi réprimer dans cette ville l'hydre de l'anarchie
@@ -2154,16 +2252,20 @@ vigoureuse politique de résistance contre ces blâmables innovations, qui —
 [p. 101] En un mot, Persée, il faut abolir ce titre de grand-prêtre, qui rappelle la déplorable époque d'une
 théocratie obscurantiste, et revenir aux saines traditions des âges
 
+PERSÉE, étonné
+
 Mais vous n'y êtes pas du tout —
 F. Vive le roi Persée!
 
 Vive le Grand-Prêtre Persée!
 se Les deux cris sont répétés; Diotimos et Cléonymos s'empoignent au
 premier plan,
+
+PERSÉE
+
 Bande d'idolâtres! Je viens de vous le dire,
 passez-vous de rois et de prêtres!
-Silence. Persée fait une tentative pour sortir.
-ironiquement, à
+Silence. Persée fait une tentative pour sortir. CYNES, ironiquement, à
 Nommez-le donc dieu pendant que vous y êtes.
 à part
 C'est vrai! haut Celui qui vainquit un dieu ne
@@ -2184,7 +2286,13 @@ Il a disparu !
 Tous se relèvent; de nouveaux arrivants surviennent, entre autres
 Diomédon et Antenôr, Diomédon examine les caractères empreints
 sur le mur.
+
+CLÉONYMOS
+
 J'ai VU une flamme sortir de l'épée.
+
+CYNÈS
+
 Que signifient ces lettres?
 DIOTIMOS
 Persée! Persée! Aie pitié de nous!
@@ -2218,6 +2326,8 @@ Un devin, voulant récompenser son hôte, lui
 révéla qu'un trésor était contenu dans $on champ.
 L'hôte joyeux bêcha et fouilla son champ avec plus
 d'ardeur
+DAMIS
+
 Thébains! Maintenant les volontés du ciel se manifestent clairement à mon esprit. Le descendant
 de nos rois, Polydore Cadméide, est ici! Soumettons-nous à son sceptre
 Gloire à la soumission! Gloire à l'obéissance

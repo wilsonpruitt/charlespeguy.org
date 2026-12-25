@@ -113,7 +113,7 @@ Et jusque dans le serpent.
 Dans la fourmi ma servante, mon infime servante, qui  
 amasse péniblement, la parcimonieuse.  
 Qui travaille comme une malheureuse et qui n’a point  
-de cesse et n’a point de repos.  
+de cesse et qui n’a point de repos.  
 [p. 22] Que la mort et que le long sommeil d’hiver
 
 haussant les épaules de tant d’évidence.  
@@ -151,7 +151,7 @@ de bien.
 
 Et jusque dans la tentation du péché.  
 Même.  
-Et dans ce qui est arrivé à mon fils.
+Et dans tout ce qui est arrivé à mon fils.
 
 À cause de l’homme.  
 Ma créature.  
@@ -797,7 +797,7 @@ Il regarde autour de lui sans avoir l’air de regarder si on ne le regarde pas.
 
 Si on ne l’a pas vu.  
 Des fois.  
-[p. 47] Riant en lui-même et dans sa barbe à la dérobée.
+[p. 47] Riant en lui-même et dans sa barbe et à la dérobée.
 
 Il se dépêche d’essuyer ces deux larmes sur sa joue.  
 Et de les effacer.  
@@ -4219,7 +4219,7 @@ Et les deux retiennent
 Le cœur inconstant.  
 Quand le pécheur s’éloigne de Dieu, mon enfant,  
 
-À mesure qu’il s’éloigne, à mesure qu’il s’enfonce dans les pays, à mesure qu’il se perd  
+À mesure qu’il s’éloigne, à mesure qu’il s’enfonce dans les pays, perdus, à mesure qu’il se perd  
 
 Il jette au bord du chemin, dans la ronce et dans les pierres  
 
@@ -4412,7 +4412,7 @@ Une eau pure et qui jaillit et qui coule en ces prés
 Aux rives de Meuse.  
 
 Une belle eau lorraine, une âme d’une belle eau et la source même de l’espérance.  
-Que ce soit juste avec cette matière, avec ces innombrables jours mauvais qui pleuvent et qui pleuvent  
+Que ce soit juste avec cette matière, avec ces innombrables jours mauvais qui pieu pleuvent et qui pleuvent  
 Qu’ils fassent, qu’ils jaillissent, qu’ils fassent sortir, qu’ils fassent jaillir cette source même de l’espérance.  
 
 Cette innombrable source et ce fleuve innombrable.  
@@ -6057,3 +6057,9 @@ Et mon peuple d’Israël et les pécheurs et ensemble celui qui mourait, qui é
 Et les hommes de Joseph d’Arimathée qui déjà s’approchaient  
   
 Portant le linceul blanc.
+
+Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce quatrième cahier, pour quatorze exemplaires sur whatman et pour quatre exemplaires sur Hollande le mardi ij octobre igii.
+
+Le gérant : Chajiles Péguy
+
+Ce cahier a été composé et tiré par des ouvriers syndiqués Julien Crémieu, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 6100

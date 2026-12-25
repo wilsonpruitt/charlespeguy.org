@@ -59,7 +59,9 @@ Il écrivit l’observation sur un ample registre, puis tendit les mains à Clau
 
 — Par Besançon. Nous avons rendez-vous avec [p. 12] trois camarades qui feront avec nous un stage à Bellevue.
 
-— Besançon ce matin ! dit le chimiste avec une voix soudain attristée. Ce sera un hideux spectacle. Quelle saleté, ces jours d’élections générales ! Ici nous ferons passer Lombard : c’est à peu près sûr. Mais ailleurs ? Quand l’aurons-nous maîtrisé, ce damné suffrage universel ? Pauvre France ! toujours menée par les alcooliques, les inconscients !
+— vue.
+
+Besançon ce matin ! dit le chimiste avec une voix soudain attristée. Ce sera un hideux spectacle. Quelle saleté, ces jours d’élections générales ! Ici nous ferons passer Lombard : c’est à peu près sûr. Mais ailleurs ? Quand l’aurons-nous maîtrisé, ce damné suffrage universel ? Pauvre France ! toujours menée par les alcooliques, les inconscients !
 
 Jean et Claude écoutaient avec une déférence polie. Trop jeunes pour entretenir deux pensées à la fois, et tout à la joie de partir, ils ne s’inquiétaient guère de ces élections générales qui pourtant menaçaient le pays. Le chimiste s’en aperçut; il interrompit ses plaintes :
 
@@ -174,7 +176,9 @@ Le gérant de la maison, debout sur le seuil de la porte, les interpella d’une
 
 — Vous allez bien, à Besançon ! dit Claude Touron.
 
-— Ils criaient je ne sais quoi, des vraies paroles de fou. Il paraît qu’il est mort hier pas mal de monde à l’hôpital. Tous les jours, d’ailleurs, il en meurt des flottes : ces alcooliques, ces dégénérés, [p. 32] c’est moins qu’une mouche. Mais enfin, il paraîtrait qu’hier ils mouraient encore plus vite que de coutume ; et les vieilles femmes ont imaginé de dire que c’était la faute aux médecins, qui, pour en finir plus vite, veulent empoisonner les pauvres gens. Des folies, je vous dis ; mais les folies, ça prend avec les fous, et vous voyez le résultat.
+— on.
+
+Ils criaient je ne sais quoi, des vraies paroles de fou. Il paraît qu’il est mort hier pas mal de monde à l’hôpital. Tous les jours, d’ailleurs, il en meurt des flottes : ces alcooliques, ces dégénérés, [p. 32] c’est moins qu’une mouche. Mais enfin, il paraîtrait qu’hier ils mouraient encore plus vite que de coutume ; et les vieilles femmes ont imaginé de dire que c’était la faute aux médecins, qui, pour en finir plus vite, veulent empoisonner les pauvres gens. Des folies, je vous dis ; mais les folies, ça prend avec les fous, et vous voyez le résultat.
 
 — Empoisonner les gens ! c’est une histoire du Moyen-Age.
 
@@ -260,7 +264,7 @@ Le wagon croisait des voies spacieuses, solitaires et tristes malgré que ce fû
 
 Dès qu'ils eurent dîné, ils se dirigèrent vers le centre. La curiosité les animait tous six, et, sans même le savoir, ils marchaient un peu vite, émus de connaître enfin cette ville extraordinaire qui avait donné au monde ses pensées les plus hautes et ses corruptions les plus fines.
 
-L'aspect des boulevards était grandiose. Les branches entre-croisées des arbres s'unissaient en forme d'ogive par dessus la chaussée, et au lieu des maisons nues et pressées d'autrefois, s'élevaient d'immenses hôtels, entourés de jardins spacieux, où les riches étrangers du monde entier affluaient vers le plaisir. De Paris, ils aimaient l'art, les manières, et surtout les merveilleuses pratiques de la volupté. Paris, à cet égard, était demeuré la ville unique. L'instinct de sensualité, diminué en d'autres pays par l'usage des poisons orientaux, n'y avait pas fléchi. La femme y avait gardé tout son charme animal.
+L'aspect des boulevards était grandiose. Les branches entre-croisées des arbres s'unissaient en forme d'ogive par dessus la chaussée, et au lieu des maisons nues et pressées d'autrefois, s'élevaient d'immenses hôtels, entourés de jardins spacieux, où les riches étrangers des cinq parties du monde entier affluaient vers le plaisir. De Paris, ils aimaient l'art, les manières, et surtout les merveilleuses pratiques de la volupté. Paris, à cet égard, était demeuré la ville unique. L'instinct de sensualité, diminué en d'autres pays par l'usage des poisons orientaux, n'y avait pas fléchi. La femme y avait gardé tout son charme animal.
 
 Les six jeunes puritains avançaient dans une foule étrange qui les bousculait et parfois les [p. 41] séparait : ils se rejoignaient aussitôt avec une hâte inquiète. Ils ouvraient grands leurs yeux troublés et regardaient sans comprendre. Ils ne savaient pas respirer cet air subtil, chargé de senteurs amoureuses et d'émanations intellectuelles. Huit heures avaient sonné ; la majestueuse après-midi de juillet expirait dans une lumière équivoque, faite d'électricité, de gaz et de soleil.
 
@@ -296,7 +300,7 @@ On y échangeait à mi-voix des observations banales : — La canaille triomphe 
 
 Pendant une heure, les jeunes gens écoutèrent ces propos et les cris. La scène leur semblait horrible et attachante. Cette masse noire qui s'agitait confusément, fluant et refluant comme de la boue qu'on pousse ; ces yeux vides, ces physionomies stupides et furieuses, les impressionnaient ainsi qu'une chose immonde. Pourtant ils restaient là. Touron dit enfin :
 
-— Il faut partir, ou nous arriverons trop tard à Bellevue.
+— Il faut partir, ou nous arriverons trop tard à Bellevue. vue.
 
 Claire Vuillemot, qui semblait plus frappée que les autres, considéra longuement cette foule.
 
@@ -617,7 +621,7 @@ Les autres colonies suivirent l’exemple donné par Vic-sur-Cère, et des milli
 
 * * *
 
-Bientôt Tillier se trouva presque seul à Bellevue. La plupart des élèves avaient rejoint leurs colonies. Bezoukoff était mystérieusement parti, laissant à deviner qu’il avait découvert dans les forces occultes un remède au fléau. Herdey organisait une station hygiénique dans la vallée de Port-Royal. Vittoria Vivanti, Jean Schrader et Claire Vuillemot, qui seuls étaient demeurés, vivaient étroitement unis, comme serrés les uns contre les autres par l’horreur qui les entourait.
+Bientôt Tillier se trouva presque seul à Bellevue. vue. La plupart des élèves avaient rejoint leurs colonies. Bezoukoff était mystérieusement parti, laissant à deviner qu’il avait découvert dans les forces occultes un remède au fléau. Herdey organisait une station hygiénique dans la vallée de Port-Royal. Vittoria Vivanti, Jean Schrader et Claire Vuillemot, qui seuls étaient demeurés, vivaient étroitement unis, comme serrés les uns contre les autres par l’horreur qui les entourait.
 
 Depuis le départ de Herdey, Vittoria travaillait constamment avec Tillier, et celui-ci, qui d’abord avait redouté cette rupture d’habitudes, s’aperçut bientôt qu’il gagnait au change. Il fut charmé par [p. 77] la finesse toute féminine que la jeune fille mettait au service d’un savoir déjà vaste, et peut-être fut-il inconsciemment séduit par la promptitude toute féminine aussi de son attention et de son obéissance.
 
@@ -667,7 +671,7 @@ Vittoria le reprit avec vivacité.
 
 — Voilà donc où vous en vouliez venir ! Vous devenez trop pessimiste ; depuis quelques semaines, vous tendez à désespérer. Il ne faut pas.
 
-— Désespérer ? un gros mot. Mais j’espère peu.
+— Désespérer ? est un gros mot. Mais j’espère peu.
 
 — Pourquoi, pourquoi ? Tenez, je voudrais que vous connaissiez la Bible. Moi qui suis un peu [p. 82] protestante par ma mère, je l’ai lue enfant, et je ne l’ai pas oublié. Il y a dans la Bible plusieurs histoires qui ressemblent à celle d’aujourd’hui : le Déluge, Babel, Gomorrhe ; souvenez-vous ! Les gens meurent par milliers et puis il y a un juste, qui sauve tout. Eh bien, il y a des justes aujourd’hui : ils survivront.
 
@@ -754,7 +758,9 @@ Elle se portait bien, et la fraîcheur de son teint fut une joie pour les malade
 
 — Rien, hors de notre cercle. On y vit affaissé, comme vous dites, on y vit enfermé. L’empoisonnement nous mine ; et dans la basse ville on meurt de faim, de gangrène, on se tue… D’ici nous entendons crier les fous. Il y a beaucoup de fous à Vic-sur-Cère ?
 
-— Oui, c’est le pire. L’autre mois, nous avons dû en fusiller une centaine. Nous n’étions pas [p. 90] assez nombreux pour les surveiller et ils entravaient le travail. Ça été affreux. J’entends leurs clameurs.
+— Gère ?
+
+Oui, c’est le pire. L’autre mois, nous avons dû en fusiller une centaine. Nous n’étions pas [p. 90] assez nombreux pour les surveiller et ils entravaient le travail. Ça été affreux. J’entends leurs clameurs.
 
 — Horrible chose ! Combien êtes-vous là-bas ? vous rendez-vous compte du nombre des morts, des vivants ?
 
@@ -1000,7 +1006,7 @@ On avait oublié les horreurs de la crise, on en parlait avec une sorte de lég�
 
 Une tristesse, une seule, vint traverser les semaines de Bâle. Un jour, on apprit que les Fédérations socialistes et tempérantes de Varsovie, enhardies par les succès de leurs sœurs occidentales, avaient demandé une entrevue au prince Kouropatkine, gouverneur de Pologne, pour présenter certaines revendications. Le prince Kouropatkine avait accepté l’entrevue : la nouvelle était bonne ; on se réjouit. Quarante-huit heures après, on apprit que les délégués, à peine entrés au palais du prince, avaient été saisis, pendus, et que dix mille cavaliers kurdes, nuitamment introduits, terrorisaient la classe ouvrière. Ce fut un bruit, ni confirmé, ni infirmé. Les dépêches, les lettres même furent interceptées. Aucune indiscrétion ne troubla ce redoutable silence qui succède aux cruautés russes.
 
-Quand Tillier revint à Bellevue avec Marie, après avoir parcouru la France et séjourné huit jours [p. 112] à Bâle, l’automne avait rougi les bois. Tous deux s’assirent sur un banc, près du perron, et regardèrent longtemps la vue.
+Quand Tillier revint à Belle vue avec Marie, après avoir parcouru la France et séjourné huit jours [p. 112] à Bâle, l’automne avait rougi les bois. Tous deux s’assirent sur un banc, près du perron, et regardèrent longtemps la vue.
 
 Un clairon sonna tout à coup, et ce tintamarre militaire offusqua la sereine journée. Marie interrogea :
 
@@ -1200,7 +1206,7 @@ Le 16 avril, terme de l’ultimatum, dès neuf heures du matin, tous les délég
 
 Les membres des bureaux avaient passé la nuit au travail, préparant des rédactions transactionnelles. Il y eut unanimité sur les sept articles qui restaient à voter, unanimité sur l’ensemble. Aussitôt la séance fut levée, et les délégués communiquèrent avec leurs pays respectifs.
 
-[p. 132] Le temps était magnifique et une multitude cosmopolite roulait sur les Champs-Élysées, sur l’avenue entre les deux palais et jusqu’au loin vers les jardins des Invalides. Des trains de nuit avaient amené ces foules de fort loin, d’Écosse, d’Allemagne et de Lombardie. Des musiciens, répartis dans les kiosques, jouaient et chantaient toutes les musiques d’Europe, les rythmes de Séville et de Scandinavie. Des camelots vendaient la constitution et la carte des frontières russo-européennes. On achetait, on examinait, on commentait.
+[p. 132] Le temps était magnifique et une multitude cosmopolite roulait sur les Champs-Élysées, sur l’avenue entre les deux palais et jusqu’au loin vers les jardins des Invalides. Des trains de nuit avaient amené ces foules de fort loin, d’Écosse, d’Allemagne et de Lombardie. Des musiciens, répartis dans les kiosques, jouaient et chantaient toutes les musiques d’Europe, les rythmes de Se Séville et de Scandinavie. Des camelots vendaient la constitution et la carte des frontières russo-européennes. On achetait, on examinait, on commentait.
 
 A midi seize exactement, le canon des Invalides tonna, et un immense drapeau de la République Italienne, doucement élevé, déroula ses longs replis sur la façade du Grand Palais. Le public, un peu diminué par l’heure du repas, murmurait interrogativement, quand dix, vingt délégués, courant sous la colonnade, crièrent :
 
@@ -1256,7 +1262,7 @@ Les éditions incessantes des journaux publiaient les dépêches des villes euro
 
 Le soleil s’abaissait, prolongeant les ombres. A cinq heures, toutes les adhésions étaient acquises, sauf une. La Hollande n’avait pas répondu. La foule, un peu lasse, roulait, et attendait avec des [p. 136] plaisanteries l’heure où cet honnête petit peuple aurait achevé ses réflexions. A cinq heures et demie le premier coup d’une salve fit pousser un grand « ah ! ». La journée était donc finie. Les fanfares jouèrent l’hymne national hollandais.
 
-Mais la foule n’écouta, ni ne chanta. Elle s’agita, murmurante, émue, avec un brouhaha de paroles échangées : l’Europe existait donc ! Et chacun répétait ces mots avec un étonnement qui ne s’atténuait pas. Elle existait, qu’un être familier ; elle était sentie et créée par l’amour, cette patrie depuis si longtemps divisée des grands hommes ; dès lors, une même volonté associerait les pâles enfants du soleil scandinave et les enfants brûlés du soleil de Sicile ; dès lors, les quatre langues immortelles, l’italien, le français, l’anglais et l’allemand allaient s’unir pour une même tâche, pour harmoniser la nature aveugle et conquise. C’était l’union ; c’était aussi la guerre. Les cœurs s’animaient à l’idée des périls. Que réservait l’avenir prochain ? De l’héroïsme et de la souffrance, peut-être une catastrophe. Mais rien n’abolirait cette minute d’histoire où l’Europe s’était connue.
+Mais la foule n’écouta, ni ne chanta. Elle s’agita, murmurante, émue, avec un brouhaha de paroles échangées : l’Europe existait donc ! Et chacun répétait ces mots avec un étonnement qui ne s’atténuait pas. Elle existait, ainsi qu’un être familier ; elle était sentie et créée par l’amour, cette patrie depuis si longtemps divisée des grands hommes ; dès lors, une même volonté associerait les pâles enfants du soleil scandinave et les enfants brûlés du soleil de Sicile ; dès lors, les quatre langues immortelles, l’italien, le français, l’anglais et l’allemand allaient s’unir pour une même tâche, pour harmoniser la nature aveugle et conquise. C’était l’union ; c’était aussi la guerre. Les cœurs s’animaient à l’idée des périls. Que réservait l’avenir prochain ? De l’héroïsme et de la souffrance, peut-être une catastrophe. Mais rien n’abolirait cette minute d’histoire où l’Europe s’était connue.
 
 — Vive l’Europe ! fit une voix.
 
@@ -1274,6 +1280,8 @@ Alors, le hasard fit qu’un groupe de Parisiens chanta la mélodie finale de la
 > Après avoir tant lutté,
 > Sachons enfin que nous sommes
 > Une même humanité…
+
+137 vm.
 
 [p. 138] Les Germains, enthousiasmés, soutinrent le chant avec toute leur vigueur, entraînant avec eux quelques Italiens, quelques Anglais. L’hymne se répandit à travers les Champs-Élysées et, comme une vague immense, couvrit la place de la Concorde. Les fanfares soutenaient de leurs cuivres le rythme formidable :
 
@@ -1318,7 +1326,7 @@ Herdey ne répondit pas.
 
 Puis il se tut. Jean et Claire, assis côte à côte, restaient silencieux aussi. Ils se tenaient par la main, et ils étaient émus comme si toutes les émotions de cette grande journée étaient venues accroître leur tendresse.
 
-La clarté devenait crépusculaire, et l’automobile roulait sur l’allée montante de Bellevue.
+La clarté devenait crépusculaire, et l’automobile roulait sur l’allée montante de Bellevue. vue.
 
 Quand Tillier rentra chez lui, l’étudiant de service l’aborda, et lui dit en présentant une carte :
 

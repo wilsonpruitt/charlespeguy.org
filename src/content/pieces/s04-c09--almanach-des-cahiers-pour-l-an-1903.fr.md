@@ -131,8 +131,7 @@ Jour solaire dure 16 heures 7, et la nuit solaire
 7 heures 53; le jour civil dure 17 heures 35, et la
 nuit civile 6 heures
 
-[p. 18] Dimanche 29 mars. — Invisible à Paris, partielle ou
-milieu à 2 heures 15, finit à 2 heures 45 du matin.
+[p. 18] Dimanche 29 mars. — Invisible à Paris, partielle ou annulaire en Asie; commence à o heure 43 minutes, milieu à 2 heures 15, finit à 2 heures 45 du matin.
 Lundi 21 septembre. — Invisible à Paris; commence à 2 heures 37, milieu à 5 heures 20, finit à 7 heures 1 du
 matin.
 Lune Dimanche 12 avril. — Visible à Paris, partielle; commence le samedi 11 avril à 10 heures 44 du soir,
@@ -227,6 +226,8 @@ ce qui me concerne, je n'en suis pas fâché, car il édifiera, n'en doutez pas,
 du procès, ou plutôt du différend survenu entre nous. Ils
 vont être satisfaits, puisque mon rapport ne se compose
 guère que d'une succession de documents dont je possède et conserve précieusement les originaux.
+
+(1) Du comité.
 
 [p. 23] Voici ce rapport, ou tout au moins la première partie
 de ce rapport:
@@ -353,6 +354,8 @@ Je ne puis convoquer nos amis — selon l'ordre que
 vous avez reçu de Mascart (1) — sans savoir exactement
 le motif de cette réunion. Ils ont tous, vous le savez, un
 temps trop précieux;..... etc.
+
+Signé: Boivin
 
 (1) Ces mots ne sont pas soulignés dans la lettre de Boivin.
 
@@ -483,10 +486,14 @@ adhérents; un certain nombre d'entre eux ont en effet
 manifesté leur désir exprès que leurs noms ne sortent pas
 de nos bureaux.
 Veuillez croire, mon cher Péguy, à mes meilleurs sentiments.
+
+Georges Colomb
+
 On ne dira pas, je pense, que cette lettre n'était pas
 conçue en termes modérés.
 La réponse m''arrivait le 9 juin. La voici:
-Je ne sais pas, monsieur, Pourquoi vous m'écrivez
+
+Lundi 9 juin 1902 Je ne sais pas, monsieur, Pourquoi vous m'écrivez
 celte lettre: de relations personnelles entre nous il ne
 peut être question et les relations administratives que
 Vous pouvez avoir avec les Cahiers ne se traitent pas
@@ -555,6 +562,10 @@ ne pas me donner.
 
 Réponse de M. Boivin:
 
+18 juin 1902
+
+Mon cher président,
+
 Je n'ai rien à vous répondre; vous savez que je nai
 pas discuté (et pas songé un instant à le faire) la décision relative au déménagement: je me suis mis aussi
 vite que possible à votre disposition pour le transport
@@ -579,8 +590,7 @@ en passant combien les assertions de M. Péguy sont
 erronées. Il prétend dans le numéro où il me traite
 gentiment « d'escroc vulgaire » et de « mouchard » que
 M. Boivin dut, pendant trois mois, défendre son œuvre
-pied à pied contre les gens qui « la voulaient dérober ».:
-la lettre précédente prouve que le 18 juin les rapports n'étaient pas précisément tendus entre Les
+pied à pied contre les gens qui « la voulaient dérober ».: Or la lettre précédente prouve que le 18 juin les rapports n'étaient pas précisément tendus entre Les
 ouvriers, c'est-à-dire M. Boivin, et ses patrons, comme
 dit élégamment M. Péguy.
 
@@ -617,6 +627,8 @@ notre dette contre quittance.
 Veuillez, je vous prie, m'accuser réception de ce congé
 et agréer l'assurance de mes sentiments distingués.
 
+Georges Colomb
+
 Réponse de monsieur Bourgeois adressée au 16 de la
 
 rue de la Sorbonne (École des Hautes Études sociales)
@@ -629,6 +641,8 @@ contractée avec nous, 8, rue de la Sorbonne.
 Ainsi nous vous prions de vouloir bien nous faire
 savoir quelle est, selon vous, votre situation juridique
 envers nous.
+
+André Bourgeois
 
 Je vous prie, messieurs, de remarquer l'absence totale
 de formule de politesse à la fin de cette lettre, la première que monsieur Bourgeois ait daigné m'écrire.
@@ -709,7 +723,7 @@ C'est clair, net et précis.
 
 Ci-joint un timbre pour la réponse.
 
-22, avenue de l'Observatoire
+Georges Colomb 22, avenue de l'Observatoire
 
 P.S.— Voudriez-vous, par la même occasion, nous dire
 quel est notre propriétaire? Est-ce monsieur Péguy, est-ce
@@ -721,6 +735,8 @@ bail ?
 
 Enfin monsieur Bourgeois daignait utiliser les quinze
 centimes que je lui envoyais et m'écrire:
+
+2 juillet 1902 Monsieur,
 
 Nous ne demandons qu'à entrer en pourparlers avec
 vous. Voici quelle est, selonnous, votre situation juridique
@@ -739,8 +755,7 @@ plus où reposer notre tête chenue et sans même avoir
 le moindre petit million dans notre caisse. Pauvres de
 nous!
 
-Vous comprenez bien qu'il n'y a pas à discuter. La
-nous a donné l'hospitalité ! Elle
+Vous comprenez bien qu'il n'y a pas à discuter. La S. N. D. L. E. D. E. nous a donné l'hospitalité ! Elle
 nous la retire, que son saint nom soit béni! Il me
 semble que nous n'avons pas à juger les motifs qui font
 prendre cette décision à la Société. Elle a besoin de
@@ -792,6 +807,8 @@ J'ajoute que je suis personnellement ravi d'être conjoint à de bons b....f....
 
 Cordialement,
 
+Georges Colomb
+
 Villa Maurice à Saint-Malo ou hôtel Duguay-Trouin à Paramé..
 
 Cette lettre nous faisait une obligation de contracter
@@ -809,7 +826,7 @@ pour le faire cesser au premier octobre prochain. De
 même il faudra le dénoncer avant le premier avril 1904
 pour le faire cesser le premier octobre de la même
 année.
-ANDRÉ
+ANDRÉ Bourgeois
 
 Le surlendemain vendredi, 4 juillet, vers quatre
 heures du soir, je me trouvais à l'École des Hautes
@@ -895,7 +912,7 @@ renseigné, j'ai constaté être erronées.
 Tous les obstacles de ce côté étant levés, nous nous en
 allons donc de chez vous, mais dans un désir de conciliation, cédant à des conseils amicaux, le Comité a décidé
 aujourd'hui même que je tiendrais à votre disposition,
-jusqu'en octobre 1904, sauf en cas de disparition des Journaux pour Tous, la somme de 150 francs par an, payable
+jusqu'en octobre 1904, sauf en cas de disparition des Joui-- Journaux pour Tous, la somme de 150 francs par an, payable
 par trimestre et d'avance. Je dis cent cinquante francs
 parce que c'est le chiffre primitivement consenti par moi
 dans ma lettre à Boivin. Je pense donc que vous ne vous
@@ -932,8 +949,7 @@ méditent un coup de force contre leurs ouvriers. Nous
 tiendrons le public au fait de cet incident.
 
 Le « coup de force », c'était le déménagement. Les
-« patrons » c'était nous et nos ouvriers (au pluriel),
-Émile Boivin.
+« patrons » c'était nous et nos ouvriers (au pluriel), M. Émile Boivin.
 
 Je reprends mon historique.
 
@@ -952,6 +968,8 @@ vous parce que nous espérions, malgré de nombreux
 [p. 43] précédents, que ces pourparlers seraient sérieux. Nous
 avons reçu hier de vous une lettre de plaisanteries
 (sic) et de grossièretés (resic), nous ne pouvons continuer la conversation.
+
+André Bourgeois
 
 C'était une rupture sans phrases.
 
@@ -993,7 +1011,7 @@ M. Charles Péguy, lettre qui eut le don d'égayer fortement M. le Greflier.
 
 Il est certain qu'il y avait de quoi.
 
-Monsieur le Juge de Paix,
+Lundi 521 juillet 1902 Monsieur le Juge de Paix,
 
 M. André Bourgeois, administrateur des Cahiers, est
 parti samedi soir à Dax, établissement thermal des
@@ -1024,7 +1042,7 @@ ferme, la quittance du terme d'octobre et notre libération.
 
 Je crois, Messieurs, que la modération et la patience
 ont été de notre côté comme y était le bon droit, puisque pour ménager d'anciens amis, nous avons mis plus
-de deux mois et demi, du mai au 25 juillet, pour
+de deux mois et demi, du 9 mai au 25 juillet, pour
 obtenir une autorisation que moralement et légalement
 on ne pouvait nous refuser puisque nous consentions
 à, en effet, payer les termes échus et le terme courant.
@@ -1071,6 +1089,8 @@ vous avez changé de camp.
 Et c'est pourquoi je vous prie d'agréer toutes mes
 condoléances.
 
+Georges Colomb
+
 [p. 47] Lui déclarant que faute de satisfaire à la présente
 sommation, le requérant se pourvoira ainsi que de
 droit pour l'y contraindre. Sous toutes réserves;
@@ -1098,6 +1118,8 @@ Colomb, président des nouveaux Journaux pour tous,
 Cujas, Paris, proposé de constituer des arbitres; — et
 que j'ai demandé à être entendu en témoignage par
 ces arbitres sur toutes les parties du débat.
+
+Charles Péguy
 
 4 [p. 50] décembre 1902 Mon cher Péguy
 
@@ -1135,7 +1157,7 @@ l'arbitrage survenus pendant l'année 1900, page 590 et suivantes.
 Bulletin de l'Office du trapail
 [p. 52] d'août par le congrès d'Alais, avait été reculée au 24 septembre, les syndicats du Nord et du Pas-de-Calais résolurent d'attendre ce terme.
 
-Le juillet 1902, la Compagnie des mines de la Loire,
+Le 31 juillet 1902, la Compagnie des mines de la Loire,
 bientôt suivie par toutes les compagnies minières du
 bassin, fit placarder aux abords des puits un avis notifiant aux ouvriers qu'en présence de la baisse du prix
 de vente du charbon, la prime de 9 sur les salaires,
@@ -1189,7 +1211,7 @@ congrès, adressa le 36 septembre, une lettre au président du Conseil et une à
 s'employer à faire aboutir les propositions ou projets
 de lois répondant aux revendications de la corporation
 (réduction de la journée de travail à 8 heures; retraite
-de 2 francs par jour à ans d'âge, après 50 années de
+de 2 francs par jour à 50 ans d'âge, après 50 années de
 service; minimum de salaires; modification des lois de
 1890 [sur les délégués à la sécurité des mineurs] et de
 1898 [sur les accidents du travail]; création de
@@ -1248,14 +1270,13 @@ préfets acceptèrent la mission et écrivirent le 13 et le
 
 -
 Bulletin de l'Ofice du travail
-[p. 56] pagnies minières du Pas-de-Calais et du Nord. Ceux-ci
-délai pour consulter leurs conseils d'administration.
+[p. 56] pagnies minières du Pas-de-Calais et du Nord. Ceux-ci rc'pondirent le 17 et le 18 octobre, en demandant un délai pour consulter leurs conseils d'administration.
 
 Le 19 octobre, la grève atteignit son maximum d'intensité. Elle était générale dans 11 départements; on
 comptait 111.266 grévistes, appartenant à 51 compagnies. Après le Nord et le Pas-de-Calais, la Loire et le
 bassin du Cantal, du Puy-de-Dôme et de la Haute-Loire, où les ouvriers n'avaient pas attendu la décision
 du comité national, les Bouches-du-Rhône, le Gard, le
-Tarn, avaient cessé le travail le 9 octobre, l'Allier, le
+Tarn, avaient cessé le travail le 9 octobre, l'Allier, le 10, l'Aveyron, le 13.
 
 Devant les retards apportés par les Compagnies à
 répondre aux invitations des préfets du Nord et du
@@ -1351,14 +1372,22 @@ publiait la suite et fin de cet article:
 (Ministère du Commerce, de l'Industrie, des Postes et des Télégraphes)
 Mouvement social en France
 Pages Revue du travail en novembre.. 41853
-Situation générale :.
-Conciliation et arbitrage en novembre......
-La grève générale des mineurs. (Suite et fin.)....
+Situation générale :. 854
+
+Grèves en novembre 861
+
+Conciliation et arbitrage en novembre...... 864
+
+La grève générale des mineurs. (Suite et fin.).... 865
+
 Expériences comparatives de peintures au blanc de
-céruse et au blanc de zinc.
+céruse et au blanc de zinc. 867
+
 Le congrès à Cologne de l'Association internationale
 pour la protection légale des travailleurs.....
-Cinquième congrès de l'Alliance coopérative internationale Jurisprudence Syndicats; droit d'ester en justice. — Loi du 2 novembre:892; cumul des contraventions identiques en
+Cinquième congrès de l'Alliance coopérative internationale 876
+
+Jurisprudence Syndicats; droit d'ester en justice. — Loi du 2 novembre:892; cumul des contraventions identiques en
 matière d'inspection du travail. — Loi du 9 avril 1898;
 accidents du travail, COINS
 Mouvement social à l'étranger à
@@ -1367,16 +1396,22 @@ Allemagne: Revue du travail. — Placement. — Grèves.
 sans magasins de vente publics, — La Bourse du
 travail de Berlin. — L'ivresse et les accidents du
 travail 883
-Autriche : Placement. — Grèves.
-Canada : Revue du travail. — Grèves.
+Autriche : Placement. — Grèves. 889
+
+Canada : Revue du travail. — Grèves. 890
+
 États-Unis: Grève générale des mineurs de Pensylvanie. — L'assurance-accidents dans le Maryland.
 . . 890 Grande-Bretagne: Revue du travail. — Grèves. — Le
 congrès des Trades-Unions. — Réparation des [p. 61] acci-
 
 À dents du travail (1901). — Les sociétés coopératives
-de consommation et de production..,......
+de consommation et de production..,...... 890
+
+Italie: Les grèves en 1900 902
+
 Nouvelle-Zélande: L'inspection des fabriques (1901-1902) 904 Suisse: Application de la loi fédérale sur les fabriques.
-— Loi du 26 juin 1902 sur le paiement des salaires et
+— Loi du 26 juin 1902 sur le paiement des salaires et amendes 906
+
 Actes et documents officiels
 Décret du 21 novembre 1902 interdisant le « pompage »
 dans la poterie d'étain. — Arrêté du ministre du
@@ -1387,12 +1422,18 @@ Postes et Télégraphes, en date du 11 août 1902, sur
 Etat des travaux législatifs (novembre-décembre 1902). 909
 Analyse, par département, des renseignements fournis:
 1° par les associations patronales, etc.; 2' par les
+
+correspondants 915
+
 Analyse, par département, des renseignements fournis
-par les associations ouvrières.
-Prix au détail de certaines denrées (4° trimestre 1901)
-Prix courants divers ; commerce extérieur ; transports,
+par les associations ouvrières. 920
+
+Prix au détail de certaines denrées (4° trimestre 1901) 934 Prix courants divers ; commerce extérieur ; transports,
 faillites; autorisations de bâtir; adjudications..,
 PARIS
+
+BER6ER-LEVRAULT et Créditeurs LIBRAIRIE ARMAND COLIN
+
 5, rue des Beaux-Arts (6° arr') 5, rue de Mézières (6° arr')
 Le Bulletin de l'Office du travail paraît tous les mois. On
 le trouve chez tous les libraires. On s'abonne également
@@ -1425,20 +1466,19 @@ firent appel au tiers-arbitre. Celui-ci, après avoir procédé, conformément �
 l'industrie minière », rendit, le 28 novembre, une sentence
 comportant les trois clauses suivantes:
 
-1° La prime des salaires, réduite de 9 à 3 depuis le
+1° La prime des salaires, réduite de 9 à 3 70 depuis le
 16 août 1902, sera, jusqu'au 3o juin 1908, portée à 5 % du salaire de chaque ouvrier, sans pouvoir être, ni inférieure
 
 à 20 [p. 63] centimes, ni supérieure à 35 centimes par journée de
 travail ; :
 
-Elle sera de 4 pour le deuxième semestre de 1903
+2° Elle sera de 4 pour le deuxième semestre de 1903
 
 avec un minimum de 15 centimes et un maximum de
 centimes ;
 
-Elle sera de 3 pour le premier semestre de 1904
-avec un minimum de 10 centimes et un maximum de
-centimes.
+3° Elle sera de 3 pour le premier semestre de 1904
+avec un minimum de 10 centimes et un maximum de 20 centimes.
 
 Cette sentence fut acceptée par les deux parties, Le
 travail avait été repris, dans tout le bassin, le jour
@@ -1491,7 +1531,7 @@ réduite et après discussion contradictoire entre elle et les
 ouvriers sous forme d'un arbitrage qui ne portera que sur
 cette unique question;
 
-La Compagnie fera tous ses efforts pour hâter le
+4° La Compagnie fera tous ses efforts pour hâter le
 fonçage des puits de la Gare pour la mettre en exploitation
 et accélérer la descente et la remonte des ouvriers;
 
@@ -1506,8 +1546,7 @@ décidait :
 
 ARTICLE PREMIER. — a) Les ouvriers renoncent, en l'état,
 
-aux revendications présentées dans leurs lettres des 6 et
-octobre 1902 précitées ;
+aux revendications présentées dans leurs lettres des 6 et 27 octobre 1902 précitées ;
 
 [p. 65] La Compagnie renonce à se prévaloir du cas de rupture
 
@@ -1552,9 +1591,7 @@ traitent les indigènes. D'un paquet de journaux tonkinois récemment reçus, je
 Le premier découvre assez bien quels sentiments ont
 pour les Annamites les colons français.
 
-Indépendance Tonkinoise du 10 août 1902: Chronique
-
-Vendredi soir, vers deux heures, des cris de douleur, des
+Indépendance Tonkinoise du 10 août 1902: Chronique locale (Hanoï) Vendredi soir, vers deux heures, des cris de douleur, des
 hurlements déchirants partaient d'une maison sise à l'angle
 de l'avenue Henri d'Orléans et d'une petite impasse voisine.
 Un Européen, qui demeure non loin de là, voulant se
@@ -1668,3 +1705,11 @@ annamite, si pacifique pourtant, si tolérante et si douce.
 Appelons de nos vœux, et, si possible, provoquons
 par nos efforts l'énergique action morale et politique
 qui délivrera nos sujets annamites des brutalités françaises et de la tyrannie catholique.
+
+Félicien Challaye
+
+Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce neuvième cahier le m.ardi 1 3 janvier igo3.
+
+Le Gérant: Charles Péguy
+
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Sdeesnes (E. Païen, administrateur), 9, rue du Pont. — 6999

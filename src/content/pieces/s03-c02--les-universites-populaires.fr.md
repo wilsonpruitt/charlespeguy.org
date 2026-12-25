@@ -13,15 +13,17 @@ translationNotes: "GAP in the source scan: pp.18–23 (~6 pages) are missing fro
 
 *On lira donc
 
-**La Coopération des Idées; une tentative d'éducation et d'organisation populaire**, par Georges Deherme, édité à l'Union pour l'Action morale. — 0 franc
+**La Coopération des Idées; une tentative d'éducation et d'organisation populaire**, par Georges Deherme, édité à l'Union pour l'Action morale. — 0 franc 50.
 
-**La Fondation universitaire de Belleville**, par Jacques Bardoux, chez F. Alcan. — 1 franc
+**La Fondation universitaire de Belleville**, par Jacques Bardoux, chez F. Alcan. — 1 franc 50.
 
 **Quelques réflexions sur les Universités Populaires**, par Dick May, dans *la Revue Socialiste*, numéros de janvier et de février 1901.
 
 **Les Annales de l'Université Populaire lyonnaise**, trois brochures parues chez Storck et C^ie, à Lyon.
 
 *On se préoccupera aussi des idées de Gabriel Séailles, Buisson, Duclaux…*
+
+Ch. g.
 
 [p. 13] L'Université Populaire est un produit du mouvement ouvrier.
 
@@ -53,7 +55,7 @@ Jusqu'à présent, elle n'apparaît guère ainsi ni à la bourgeoisie propriéta
 
 La lutte de classe se fait, dit-on constamment et justement, dans le but de conquérir « les pouvoirs publics ». Il faut définir ce terme.
 
-On entend généralement par les pouvoirs gouvernementaux de l'État actuel, le Parlement, les Ministères. Cela est un entendement naïf et incomplet. Les pouvoirs publics existent indépendamment de la forme sous laquelle ils apparaissent à une époque déterminée; et quand on parle de « classe dirigeante c'est bien ce que l'on affirme. Actuellement la classe dirigeante, c'est l'ensemble des propriétaires; la lutte de classe a pour but de lui substituer la classe ouvrière, ou plus exactement de
+On entend généralement par là les pouvoirs gouvernementaux de l'État actuel, le Parlement, les Ministères. Cela est un entendement naïf et incomplet. Les pouvoirs publics existent indépendamment de la forme sous laquelle ils apparaissent à une époque déterminée; et quand on parle de « classe dirigeante c'est bien ce que l'on affirme. Actuellement la classe dirigeante, c'est l'ensemble des propriétaires; la lutte de classe a pour but de lui substituer la classe ouvrière, ou plus exactement de
 
 [p. 17] donner à la classe des travailleurs, des producteurs la direction générale de la société. (1)
 
@@ -61,7 +63,7 @@ Et, ainsi présentée, la lutte de classe semble bien une nécessité historique
 
 Comme ce dont toujours les hommes ont besoin, c'est des produits du travail, l'histoire des travailleurs améliorant successivement leur condition vers plus de liberté constitue comme la structure de l'histoire politique. Et il est justement permis de supposer que les travailleurs arrivant à la liberté, c'est-à-dire devenant classe dirigeante, — car la liberté positive se manifeste par la juste part qu'on prend à la gestion des intérêts généraux — ce serait l'établissement de la liberté comme principe même de la Politique. (2)
 
-(1) En réunion publique, sur les affiches, dans les brochures de propagande, on emploie constamment l'un pour l'autre les mots « prolétaire » et « travailleur ». Il y a une confusion fâcheuse. Les prolétaires, les pauvres, les miséreux ne peuvent pas s'unir pour prendre la direction de la société, car ils ne remplissent pas de fonction sociale! ils sont seulement les produits d'une organisation sociale condamnable; ayant conscience de leur état, ils constituent une force de révolte *contre* l'état actuel, mais non point une force révolutionnaire dirigée *vers* une autre organisation sociale. Les travailleurs, au contraire, les producteurs, remplissent une fonction sociale qui ne saurait jamais cesser, et ils constituent une force révolutionnaire qui se donne comme but que leurs fonctions seront remplies dans la liberté et non pas dans la servitude du salariat actuel. Que le paupérisme disparaisse quand les travailleurs — généralement prolétaires — seront devenus la « classe dirigeante cela est possible, probable même si l'on veut. Mais la lutte de classe implique l'union des travailleurs et non point des prolétaires, l'union des producteurs et non des pauvres.
+(1) En réunion publique, sur les affiches, dans les brochures de propagande, on emploie constamment l'un pour l'autre les mots « prolétaire » et « travailleur ». Il y a là une confusion fâcheuse. Les prolétaires, les pauvres, les miséreux ne peuvent pas s'unir pour prendre la direction de la société, car ils ne remplissent pas de fonction sociale! ils sont seulement les produits d'une organisation sociale condamnable; ayant conscience de leur état, ils constituent une force de révolte *contre* l'état actuel, mais non point une force révolutionnaire dirigée *vers* une autre organisation sociale. Les travailleurs, au contraire, les producteurs, remplissent une fonction sociale qui ne saurait jamais cesser, et ils constituent une force révolutionnaire qui se donne comme but que leurs fonctions seront remplies dans la liberté et non pas dans la servitude du salariat actuel. Que le paupérisme disparaisse quand les travailleurs — généralement prolétaires — seront devenus la « classe dirigeante cela est possible, probable même si l'on veut. Mais la lutte de classe implique l'union des travailleurs et non point des prolétaires, l'union des producteurs et non des pauvres.
 
 (2) On conçoit généralement que le *but* du mouvement ouvrier est l'expropriation de la propriété capitaliste, et la formation d'une pro-
 
@@ -103,9 +105,9 @@ Qu'Urbain Gohier dans *l'Aurore*, et que l'Universitaire de *la Petite Républiq
 
 (1) La Coopération des Idées (157, faubourg Saint-Antoine), première U. P. véritablement constituée, fut fondée par quelques centaines de personnalités de la bourgeoisie libérale (Société des U. P.) qui se groupèrent autour de Deherme, et lui conférèrent la direction absolue de l'institution.
 
-[p. 26] constitué, ayant été constitué éducateur sans contrôle de l'auditoire du faubourg, il a employé la méthode qui lui a semblé bonne; c'était son devoir de directeur absolu. Que Maurice Bouchor se soit élevé au nom de la raison contre la présence de l'abbé Denis, il a fortement répété ce qu'il répétant partout en éduquant ceux qui l'écoutent, mais de lui, pas plus que de Deherme, ne dépend la solution. Que Séailles, Buisson, Wagner, Le Foyer (1)..... aient plaidé la cause de la liberté, cela ne nous apprend rien sur le régime des U. P., car ils sont restés dans l'abstraction, ils ont parlé pour la gloire de la liberté abstraite.
+[p. 26] constitué, ayant été constitué éducateur sans contrôle de l'auditoire du faubourg, il a employé la méthode qui lui a semblé bonne; c'était son devoir de directeur absolu. Que Maurice Bouchor se soit élevé au nom de la raison contre la présence de l'abbé Denis, il a fortement répété ce qu'il va répétant partout en éduquant ceux qui l'écoutent, mais de lui, pas plus que de Deherme, ne dépend la solution. Que Séailles, Buisson, Wagner, Le Foyer (1)..... aient plaidé la cause de la liberté, cela ne nous apprend rien sur le régime des U. P., car ils sont restés dans l'abstraction, ils ont parlé pour la gloire de la liberté abstraite.
 
-Ayant ainsi éliminé tous ceux dont le nom a été mêlé au débat, que reste-t-il pour trancher la question? Il reste ceux que personne ne s'est avisé de consulter publiquement, les auditeurs eux-mêmes des
+Ayant ainsi éliminé tous ceux dont le nom a été mêlé au débat, que reste-t-il pour trancher la question? Il reste ceux que personne ne s'est avisé de consulter publiquement, les auditeurs eux-mêmes des U. P.
 
 Ceux-là, il est bien évident que la robe d'un prêtre les effraie, comme tous les symboles de la servitude qu'ils veulent vaincre. Mais quand ils ont manifesté brutalement contre l'abbé, ne croyez pas que leurs protestations ne s'adressaient rien qu'à lui, elles s'adressaient aussi à Deherme qui leur avait imposé cette présence, et ils ont, dans cette
 
@@ -135,7 +137,7 @@ Par l'U. P. — et aussi par la coopérative d'une certaine manière — les ouv
 
 De ce qui précède nous déduisons deux conséquences prouvées par l'expérience et l'observation:
 
-1° Les U. P. ne se forment point, où n'existe pas un mouvement propre de la classe ouvrière vers son émancipation;
+1° Les U. P. ne se forment point, là où n'existe pas un mouvement propre de la classe ouvrière vers son émancipation;
 
 2° Dans les U. P., à leur naissance, il se commet des erreurs considérables, des attentats à la raison, des attaques réitérées de mysticisme.
 
@@ -191,7 +193,7 @@ Presque toujours on a cherché comment des professeurs bénévoles pourraient dr
 
 [p. 37] Cette idée que la direction de l'enseignement dans l'U. P. appartient aux administrateurs ouvriers, peu de gens se décident à l'adopter délibérément. L'on a généralement peur des usages de la liberté qui correspond à une responsabilité nouvellement reconnue.
 
-Les faits sont pour répondre; dans les U. P. où elle est reconnue, et c'est la très grande majorité, les programmes vont en s'améliorant, ils tendent vers quelque chose de défini; et ce quelque chose de défini, de stable, est fort différent de ce qui est partout où la direction de l'enseignement est restée entre les mains des professeurs. Il y a véritablement commencement de conquête, et par conséquent preuve d'un usage convenable de la liberté.
+Les faits sont là pour répondre; dans les U. P. où elle est reconnue, et c'est la très grande majorité, les programmes vont en s'améliorant, ils tendent vers quelque chose de défini; et ce quelque chose de défini, de stable, est fort différent de ce qui est partout où la direction de l'enseignement est restée entre les mains des professeurs. Il y a véritablement commencement de conquête, et par conséquent preuve d'un usage convenable de la liberté.
 
 Ce qui nous mettra sur la voie pour déterminer le programme qui tend à se dégager dans les U. P., c'est l'examen du mysticisme révolutionnaire que j'ai signalé et dont j'ai dit qu'il pouvait se transformer en une force créatrice.
 
@@ -205,7 +207,7 @@ Les intellectuels vrais n'aiment pas se prêter à ce jeu un peu ridicule. S'ils
 
 Ce dont ils doivent se convaincre, c'est qu'on les appelle pour leur poser des questions, et qu'à ces questions, quelque déraisonnables qu'elles soient, il faut répondre, quitte à se faire presque huer parfois s'ils ont la franchise trop brutale, quitte à n'être pas compris d'autres fois s'ils sont timides dans leurs réponses. L'important c'est qu'à toute question, il soit directement répondu.
 
-Il y a dans les U. P. parisiennes des heures
+Il y a eu dans les U. P. parisiennes des heures
 
 [p. 39] mémorables; la moindre conférence se terminait par un appel à la révolution sociale, l'auditoire exigeant toujours une conclusion s'accordant avec son idéal mystique. Les intellectuels ont tenu bon; maintenant l'on y discute convenablement, la liberté de l'esprit apparaît.
 
@@ -237,7 +239,7 @@ La politique, l'économie, l'histoire des institutions sociales, l'Université n
 
 [p. 42] sera l'Université qui s'inspirera de ce qui se fait dans l'U. P., qui souscrira aux volontés de la classe des travailleurs.
 
-Il y aura alors conquête d'un pouvoir public par la lutte de classe.
+Il y aura eu alors conquête d'un pouvoir public par la lutte de classe.
 
 Par réaction contre le désordre ordinaire des programmes, dans une U. P. l'on a voulu dès le premier jour adopter une méthode rationnelle d'enseignement. Naturellement les administrateurs ouvriers n'ont point fixer cette méthode, n'ayant aucune expérience des choses de l'enseignement. Ce sont des professeurs choisis avec soin et bonheur qui l'ont déterminée. Ils ont alors approprié au milieu ouvrier les programmes universitaires, ils ont organisé des cours réguliers s'étendant du commencement à la fin de l'année scolaire.
 
@@ -251,7 +253,7 @@ Mais ne semble-t-il pas qu'à agir ainsi, le but atteint sera de séparer de la 
 
 Dans les U. P. où l'enseignement n'est point donné sous la forme de cours, et où le programme est toujours varié avec le souci de satisfaire des auditeurs possibles, il y a mouvement continuel dans un auditoire constamment renouvelé; chacun emporte de l'U. P. quelque idée qu'il s'est assimilée sans difficulté aucune, et cette idée, il peut la faire circuler parmi ses camarades. Il y a ainsi une très lente éducation de la classe ouvrière, et la formation insensible chez elle d'une intellectualité supérieure. Cette intellectualité ne se manifestera que chez des individus il est vrai, mais ceux-ci n'auront point un seul instant perdu contact avec leurs camarades, et c'est cela qui importe. Dans les U. P. au contraire où l'enseignement se donne au moyen de cours réguliers, l'auditoire se fixe d'une manière immuable; ceux qui écoutent s'assimilent avec une
 
-[p. 44] telle rapidité les idées nouvelles qu'ils se différencient tout de suite d'avec leurs camarades, lesquels tomberont dans le mépris où l'on tient les ignorants quand on est en passe de se croire savant; les « étudiants » d'U. P. ne pourront que sentir se développer en eux un désir de commandement, au nom de la raison qu'ils commenceront à posséder sans avoir le temps de la répandre autour d'eux; ils formeront bien l'échelon intermédiaire entre les intellectuels et la foule, selon la hiérarchie rationaliste.
+[p. 44] telle rapidité les idées nouvelles qu'ils se différencient tout de suite d'avec leurs camarades, lesquels tomberont dans le mépris où l'on tient les ignorants quand on est en passe de se croire savant; les « étudiants » d'U. P. ne pourront que sentir se développer en eux un désir de commandement, au nom de la raison qu'ils commenceront à posséder sans avoir eu le temps de la répandre autour d'eux; ils formeront bien l'échelon intermédiaire entre les intellectuels et la foule, selon la hiérarchie rationaliste.
 
 Dans les U. P. sans programme a priori, *les* travailleurs s'élèvent lentement vers la liberté avec l'aide des intellectuels; dans celles où les professeurs ont formulé eux-mêmes un programme, il y a seulement *des* travailleurs qui sont, par les intellectuels, rapidement élevés vers la liberté.
 
@@ -265,11 +267,11 @@ On peut envisager aussi les intellectuels au point de vue de la spécialité de 
 
 On devine sans peine l'importance de la catégorie « professeurs surtout en province. Il est absolument inutile de nous occuper d'eux spécialement; il suffit de dire qu'on s'adresse toujours à eux partout, et rarement en vain.
 
-Mais parmi les intellectuels des carrières libérales, les U. P. demandent-elles tous les concours qu'on est prêt à leur donner? Non. Et il y a une observation à noter.
+Mais parmi les intellectuels des carrières libérales, les U. P. demandent-elles tous les concours qu'on est prêt à leur donner? Non. Et il y a là une observation à noter.
 
 Les médecins, eux, sont demandés; ils parlent de l'hygiène et sont écoutés avec intérêt. Pour deux raisons: d'abord ils apportent, ainsi que les professeurs de sciences naturelles, des certitudes scientifiques, et l'homme qui poursuit son affranchissement aime rencontrer une autorité absolue qui lui permet de mieux saisir la relativité de l'autorité
 
-[p. 46] qu'il est en train de briser; puis comme les règles de l'hygiène sont fort difficiles à suivre dans la population ouvrière, il y par les conférences sur l'alcoolisme, la tuberculose, les soins à donner aux enfants, démonstration indirecte que tout n'est pas pour le mieux dans la meilleure des sociétés.
+[p. 46] qu'il est en train de briser; puis comme les règles de l'hygiène sont fort difficiles à suivre dans la population ouvrière, il y a, par les conférences sur l'alcoolisme, la tuberculose, les soins à donner aux enfants, démonstration indirecte que tout n'est pas pour le mieux dans la meilleure des sociétés.
 
 On n'écoute volontiers ni les avocats, parlant des lois, surtout des lois dites ouvrières, ni les ingénieurs, parlant de la technique industrielle. Cela étonne souvent; je trouve cela absolument naturel. Tous ces travailleurs qui viennent dans les U. P. n'ont aucun goût pour connaître les lois d'une société où ils se voient en servitude, et ils aiment encore mieux étudier l'esprit des lois que dans le code civil la classe dirigeante a écrites pour établir ses libertés, qu'étudier celles qui leur semblent concédées pour maintenir la servitude en l'adoucissant. Quant à la technique industrielle, ils s'en moquent absolument, pour cette bonne raison, que se constituer classe dirigeante, cela ne signifie nullement se transformer tous en directeurs d'entreprise.
 
@@ -281,7 +283,7 @@ Les intellectuels agissent dans les U. P. autrement que comme professeurs enseig
 
 Ils agissent aussi comme intellectuels d'art, pour éduquer les sensations, pour donner le sens de la beauté.
 
-Ils ont un rôle important, nécessaire, en symétrie de celui du conférencier enseignant qui éduque la raison.
+Ils ont là un rôle important, nécessaire, en symétrie de celui du conférencier enseignant qui éduque la raison.
 
 Comment se formera le programme qu'il faut suivre? de la même manière que le programme d'enseignement, c'est-à-dire en considérant l'état de la classe ouvrière à ce point de vue spécial, et non point en le déterminant a priori. Le mysticisme révolutionnaire contient une part considérable d'émotion, de sensation; il faut savoir profiter de cet état émotif et sensible pour le transformer, l'épurer, le rapprocher de la réalité de ce qui est beau. Cette manière de faire est tellement naturelle qu'elle paraît avoir été suivie partout.
 
@@ -304,7 +306,7 @@ Ici est l'endroit où il faut signaler une tendance dans les U. P., tendance int
 (1) Consulter les ouvrages de Maurice Bouchor sur les lectures populaires.
 (2) On pourrait développer ceci que les lectures et auditions de poèmes et de musique ont une influence réelle pour transformer l'anticléricalisme négatif en positif; c'est-à-dire pour montrer, avec l'inspiration religieuse et catholique de la poésie et de la musique d'autrefois, comment l'Église est détestable principalement parce qu'elle est contraire à l'état social qu'on veut réaliser aujourd'hui.
 
-[p. 50] Les auditeurs d'U. P. ont par exemple manifesté le désir que les grandes fêtes aient lieu par les seules ressources qu'on trouve en eux, comme cela se fait pour les soirées qu'ils s'offrent dans l'intimité de leurs salles respectives, périodiquement. il est certainement excellent que des gens qui se réunissent constamment trouvent en eux-mêmes le moyen de satisfaire leurs désirs, et plus les U. P. mettront en évidence d'individus capables d'amener de la joie saine parmi leurs camarades, mieux cela sera. Mais de à conclure qu'une fête doit avoir lieu sans le secours de véritables artistes, il y a une grande différence.
+[p. 50] Les auditeurs d'U. P. ont par exemple manifesté le désir que les grandes fêtes aient lieu par les seules ressources qu'on trouve en eux, comme cela se fait pour les soirées qu'ils s'offrent dans l'intimité de leurs salles respectives, périodiquement. Or il est certainement excellent que des gens qui se réunissent constamment trouvent en eux-mêmes le moyen de satisfaire leurs désirs, et plus les U. P. mettront en évidence d'individus capables d'amener de la joie saine parmi leurs camarades, mieux cela sera. Mais de là à conclure qu'une fête doit avoir lieu sans le secours de véritables artistes, il y a une grande différence.
 
 La vérité, on ne saurait trop le redire, c'est que l'artiste, qui est intellectuel s'il est artiste véritable, est indépendant de sa situation économique, qu'on le trouve dans les milieux prolétariens, et qu'il est naturel de favoriser celui qu'on y trouve, mais que le caractère prolétarien d'un artiste ne donne aucunement une valeur particulière à la présentation d'une œuvre quelconque.
 
@@ -362,7 +364,7 @@ Voici comment les choses se passent dans les U. P. dont la conduite me semble la
 
 Ce sont les auditeurs dont l'assiduité est réelle (1) qui nomment seuls un conseil d'administration dont les membres sont choisis parmi eux, et nullement parmi les intellectuels. La direction de l'U. P. est donc ainsi uniquement entre des mains d'auditeurs. On comprend alors comment les programmes passent peu à peu de l'incohérence à la méthode, sans se formuler d'une manière absolue, en restant continuellement à l'état d'esprit de l'auditoire. Mais en même temps que les pouvoirs sont ainsi entre les mains d'auditeurs, quelques intellectuels, deux,
 
-(1) Généralement dans une U. P. il y a deux sortes de membres: les *adhérents* qui sont tous les auditeurs qui se présentent, les *actifs* qui, choisis selon certaines formalités, ont seuls droit à une part de direction, à l'électorat des administrateurs.
+(1) Généralement dans une U. P. il y a deux sortes de membres: les *adhérents* qui sont tous les auditeurs qui se présentent, et les *actifs* qui, choisis selon certaines formalités, ont seuls droit à une part de direction, à l'électorat des administrateurs.
 
 [p. 59] trois, quatre au plus, viennent régulièrement, se tiennent au courant de ce qui se passe, sont consultés, et généralement exactement écoutés.
 
@@ -370,11 +372,13 @@ Le rôle consultatif des intellectuels, voilà qui semble la vérité.
 
 Le nombre des administrateurs est fort variable. S'il est faible, la besogne se répartit librement, et les formalités administratives n'apparaissent pas. S'il est considérable, le conseil nomme des fonctionnaires, en particulier un secrétaire entre les mains duquel tous les pouvoirs se centralisent vite, et dont la valeur individuelle importe extrêmement; c'est du choix du secrétaire que dépend le sort de l'U. P. Il convient de remarquer que jusqu'à présent les secrétaires d'U. P. ont toujours été désignés d'après la capacité, et que leur élection se fait au second degré.
 
+LE CERCLE ET L'U. P.
+
 Arrivons à la question qui pour les U. P. est peut-être la plus actuelle de toutes: les finances, le budget.
 
-En commençant j'ai dit que les U. P. sont nées d'un rapprochement entre la bourgeoisie et la classe ouvrière. C'est l'origine de bien des mécomptes pour elles, c'est-à-dire pour ceux qui les
+En commençant j'ai dit que les U. P. sont nées d'un rapprochement entre la bourgeoisie et la classe ouvrière. C'est là l'origine de bien des mécomptes pour elles, c'est-à-dire pour ceux qui les
 
-[p. 60] dirigent par délégation de la classe ouvrière. Car la bourgeoisie, s'étant retirée assez brusquement, a retiré ses ressources financières; celles-ci sont nécessaires, du moins avec le type premier de l'U.
+[p. 60] dirigent par délégation de la classe ouvrière. Car la bourgeoisie, s'étant retirée assez brusquement, a retiré ses ressources financières; or celles-ci sont nécessaires, du moins avec le type premier de l'U.
 
 Nous avions en effet défini ainsi l'U. P. il y a deux ans:
 
@@ -408,7 +412,7 @@ Il existe des Cercles d'ouvriers: l'un par exemple dans le département de la Lo
 
 [p. 63] entre ouvriers des articles de revues et de journaux, et bien d'autres évidemment.
 
-A Saint-Claude, au siège de cette si intéressante Fédération du Jura, il existe un Cercle du Travail d'une part, et d'autre part une U. P., c'est-à-dire un organisme spécial chargé d'organiser des conférences d'instruction générale. Il y a un dédoublement parfaitement rationnel, qui prouve que ce n'est pas par un simple effort d'analyse qu'on peut distinguer l'U. P. du Cercle.
+A Saint-Claude, au siège de cette si intéressante Fédération du Jura, il existe un Cercle du Travail d'une part, et d'autre part une U. P., c'est-à-dire un organisme spécial chargé d'organiser des conférences d'instruction générale. Il y a là un dédoublement parfaitement rationnel, qui prouve que ce n'est pas par un simple effort d'analyse qu'on peut distinguer l'U. P. du Cercle.
 
 Et alors pour satisfaire ceux qui ne peuvent concevoir qu'on installe une U. P. ailleurs que dans un Cercle, qui par conséquent assimilent l'institution d'enseignement au local où il est préférable et naturel qu'elle fonctionne, qui gardent la définition première de l'U. P. en l'interprétant seulement avec l'esprit convenable, j'en arrive à me demander comment peut vivre normalement un cercle quand une cotisation fixe ne suffit pas, ce qui est le cas général.
 
@@ -419,8 +423,9 @@ Dans toute association, il y a cotisation. Dans les U. P. la cotisation est en g
 Si donc elles veulent payer un loyer, elles doivent chercher des ressources complémentaires. C'est alors que peuvent intervenir, soit des personnes convenablement riches aimant la liberté pour elle-même et ne craignant point d'aider financièrement la classe ouvrière sans prétendre la diriger, soit des associations ouvrières telles que les coopératives de consommation qui peuvent faire le sacrifice nécessaire et le font par compréhension des intérêts généraux de la classe ouvrière. (2)
 
 (1) Certaines U. P.-Cercles de Paris vivent de leur cotisation, péniblement il est vrai, mais elles vivent. Seulement elles dépensent un travail gratuit considérable de leurs administrateurs, qui n'hésitent pas par exemple à poursuivre les membres chez eux pour recouvrer les cotisations en retard, et elles invitent avec succès à majorer la cotisation ceux qui peuvent le faire.
-(2) Jusqu'à présent ce sont des personnes convenablement riches qui interviennent, qui sont intervenues. Il y a des U. P. autour desquelles se sont formés comme des cercles de protection véritablement libérale, plusieurs personnes donnant leur garantie financière; dans une grande ville de l'Est, dans une grande ville normande, c'est trouvé deux hommes qui ont fait construire ou aménager les locaux convenables, et ne perçoivent un modique loyer que parce que l'U. P. l'a exigé.
-Je ne connais qu'une coopérative qui loge une
+(2) Jusqu'à présent ce sont des personnes convenablement riches qui interviennent, qui sont intervenues. Il y a des U. P. autour desquelles se sont formés comme des cercles de protection véritablement libérale, plusieurs personnes donnant leur garantie financière; dans une grande ville de l'Est, dans une grande ville normande, il c'est trouvé deux hommes qui ont fait construire ou aménager les locaux convenables, et ne perçoivent un modique loyer que parce que l'U. P. l'a exigé.
+Je ne connais qu'une coopérative qui loge une U. P.
+
 Combien il y aurait à dire sur les coopératives ouvrières, ou plutôt contre elles, quelle rigueur pourrait-on montrer en signalant les tendances tristement égoïstes ou vilainement politiciennes qui seules y existent! Deux U. P. parisiennes ont été conduites, pour boucler leur budget, à fonder elles-mêmes des coopératives.
 Beaucoup d'U. P. se logent avec les syndicats. Quelques-unes s'entendent avec d'autres sociétés locales pour avoir un local en commun.
 
@@ -441,7 +446,7 @@ Et maintenant que les U. P. ont pris place parmi les organisations ouvrières, a
 
 [p. 67] Ainsi que toutes les institutions coopératives, le Cercle, buvette ou restaurant, apparaît comme une institution de patronage de la classe ouvrière par la classe ouvrière elle-même; et ce genre de patronage paraît absolument bon; il sauvegarde la liberté des travailleurs, facilite la lutte de classe en rapprochant les ouvriers dans des conditions excellentes au point de vue économique, hygiénique et moral, et, fondé sur l'égalité réelle et positive, donne un ferme soutien aux institutions qui, comme l'U. P., veulent poursuivre la lutte pour la liberté.
 
-[p. 68] Il est fort délicat de parler de l'avenir des
+[p. 68] Il est fort délicat de parler de l'avenir des U. P.
 
 Que vont devenir les U. P. qui existent aujourd'hui tant à Paris que dans les départements? Un bon nombre mourront, c'est certain, soit parce que les ressources financières leur manquent et qu'elles ne peuvent payer le loyer du Cercle jugé nécessaire, soit parce que l'influence raisonnable des intellectuels ne se fait pas sentir. Cela n'a qu'une importance médiocre ici pour nous; examinant la formation d'une institution nouvelle dont on commence seulement à entrevoir le but et les destinées, nous ne pouvons nous étonner qu'il y ait eu des erreurs commises dans les organisations locales, et nous arrêter à les déplorer.
 
@@ -449,7 +454,7 @@ Car nous sommes en droit d'affirmer que l'institution même durera, parce qu'ell
 
 L'U. P. évoluera; elle achèvera de perdre les caractères que lui a donnés la bourgeoisie; elle s'adaptera mieux qu'aujourd'hui au mode de la vie ouvrière. Comment? l'expérience seule nous le montrera, et pour cette évolution interviendront un grand nombre de facteurs dont quelques-uns seulement
 
-[p. 69] ont été cités ici. On sait l'état lamentable du Parti socialiste aujourd'hui, sa poursuite d'une unité étroite, pour laquelle les individus les meilleurs comme les pires dépensent leurs forces, l'immoralité flagrante de la presse que lit la classe ouvrière; on sait aussi les tendances fédéralistes qui commencent à faire leur apparition, l'idée qui vient d'unir les institutions ouvrières d'une même ville, d'une même région, et la fondation de journaux ouvriers locaux. On comprend que la lutte qui se manifeste là entre la centralisation et le fédéralisme, les vilenies des centralisateurs et les gaucheries et maladresses des fédéralistes, auront une influence considérable sur le développement et l'évolution des
+[p. 69] ont été cités ici. On sait l'état lamentable du Parti socialiste aujourd'hui, sa poursuite d'une unité étroite, pour laquelle les individus les meilleurs comme les pires dépensent leurs forces, l'immoralité flagrante de la presse que lit la classe ouvrière; on sait aussi les tendances fédéralistes qui commencent à faire leur apparition, l'idée qui vient d'unir les institutions ouvrières d'une même ville, d'une même région, et la fondation de journaux ouvriers locaux. On comprend que la lutte qui se manifeste là entre la centralisation et le fédéralisme, les vilenies des centralisateurs et les gaucheries et maladresses des fédéralistes, auront une influence considérable sur le développement et l'évolution des U. P.
 
 Vouloir en effet soustraire les U. P. aux influences diverses qui se manifestent dans le mouvement ouvrier, ce serait folie. Ce serait aussi une erreur grave, une faute lourde. Il faut que, au risque d'y périr, les diverses U. P. jouent leur rôle; que, au risque de se corrompre, elles cherchent à influer sur le développement des autres institutions ouvrières, politiques ou économiques. L'on a dit qu'au moment où il a fallu maintenir les principes de justice et de liberté individuelle, les intellectuels sont sortis de leur « tour d'ivoire et l'on a conçu de grandes espérances de leur participation
 
@@ -475,7 +480,7 @@ Que la Société des U. P., sans prétendre à aucune direction précise et imm�
 
 et doit faire, sans réunir autour d'elle, étroitement, organiquement, les U. P. institutions ouvrières.
 
-Quant aux liens qui pourront et devront exister entre une U. P. et les autres institutions ouvrières de la même localité, il est prématuré d'en parler, car nous ne possédons que peu de données expérimentales; il ne nous suffit pas de savoir que plusieurs Bourses du Travail ont fondé des U. P., et qu'*une* Coopérative loge une
+Quant aux liens qui pourront et devront exister entre une U. P. et les autres institutions ouvrières de la même localité, il est prématuré d'en parler, car nous ne possédons que peu de données expérimentales; il ne nous suffit pas de savoir que plusieurs Bourses du Travail ont fondé des U. P., et qu'*une* Coopérative loge une U. P.
 
 Et sur quoi il importe avant tout d'insister aujourd'hui, c'est sur ceci que parce que l'U. P. est l'institution la plus récente et la plus faible aujourd'hui, il n'y a aucune raison cependant pour qu'elle se soumette aux autres institutions politiques et économiques. Elle a comme but essentiel de maintenir le principe de liberté au milieu des événements divers qui marquent la lutte de classe; et travaillant pour sa part à développer la conscience ouvrière, son besoin paraît être de rappeler que l'union de toutes les forces peut et doit se faire sans servitudes nouvelles, que l'ordre et la méthode peuvent et doivent s'établir sans créer de nouvelles hiérarchies sociales, et que si dans le grand mouvement d'émancipation de la classe ouvrière, celle-ci perd un seul instant le souci de la liberté, le mouvement n'aboutira pas.
 
@@ -500,8 +505,7 @@ Enlin je m'inscris pour ceci: J'admire plus que personne l''ardeur de M. Gohier.
 talent presque unique. J'ajoute qu'il a eu très souvent
 
 À raison. Il peut redevenir un des soutiens de la Répue
-blique. Mais s'il se met sur le pied de nous mener dans”
-marche pas.
+blique. Mais s'il se met sur le pied de nous mener dans” la démence par la terreur de la dénonciation, je ne marche pas.
 Je ne veux pas engager les cahiers dansune aussi grave
 déclaration personnelle. Mais on admettra qu'ayant
 sauvegardé ici autant que j'ai pu toutes les libertés,
@@ -516,7 +520,7 @@ Pages libres, 8, rue de la Sorbonne, au rez-dechaussée, paraît tous les;samedi
 2/% pages, souvent sur 32 Pages, quelquefois plus.
 Pages libres a des illustrations.
 Pages libres a un format double de celui des cahiers.
-Pages libres publie des numéros composés en‘unr tout
+Pages libres publie des numéros composés en un tout
 complet: ainsi ses numéros sur la Grève de Montceau,
 4 contre la guerre de Chine, sur la Russie en révolte,
 avant le congrès de Lyon.

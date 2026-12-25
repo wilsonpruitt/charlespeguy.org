@@ -145,7 +145,8 @@ NE [p. 22] Avoue, ingrat, que c'est n avoir aucun amour
 Que de montrer pour soi si mince prévoyance; a
 On t'adore à la ville, on t'adore à la cour,
 
-Mais il est clair que toi, tu n'es qu'indifférence. Si À
+Mais il est clair que toi, tu n'es qu'indifférence.
+Tu es Si possédé de ton courroux haineux »
 Que tu tournes sur toi l'effort de ta folie
 Pour abattre ce phare illustre et lumineux
 ) (1 Que devrait étayer ta suprême énergie.; RARE
@@ -542,7 +543,7 @@ Et, furtive, en l'ouest enfouir cet affront.
 Un matin, tout ainsi, le soleil de mon âme Eee.
 Triomphant et splendide illumina mes cieux;
 Hélas, une heure après se mourait cette flamme
-Sous poids étouffant d'un masque nébuleux.
+Sous le poids étouffant d'un masque nébuleux.
 J'aime et suis sans dédain: oui, mon soleil se cache,: LYS
 Mais le soleil du ciel n'est pas non plus sans tache.
 
@@ -560,7 +561,7 @@ Oui; mais tes pleurs d'amour sont perles précieuses,
 Richissime rançon des heures douloureuses.
 
 [p. 47] Ne pleure plus, Ami, sur ta faute passée:
-‘OR La fontaine a sa boue et la rose a son
+‘OR La fontaine a sa boue et la rose a son dard,
 Comme le fier soleil, la lune est éclipsée
 Et le chancre hideux mord le bourgeon mignard.
 Tout homme est criminel et je le suis moi-même,
@@ -749,7 +750,8 @@ Et de l'œil lumineux et du cœur attendri.
 Et mon œil eut pour part ta forme et ta couleur, An.
 Et mon cœur eut l'intime amitié de ton cœur.
 
-[p. 59] Une ligue entre l'œil et le cœur est formée, 3 hi:
+[p. 59] XL VII
+Une ligue entre l'œil et le cœur est formée, 3 hi:
 . Pour échanger en paix des bienfaits mutuels: Ge: »
 La vue est-elle en pleurs, d'un regard affamée”?
 Le cœur étouffe-t-il de ses soupirs cruels?
@@ -808,7 +810,7 @@ L'éperon que ma rage enfonce dans ses flancs
 De son sang les rougit sans presser son allure;
 Et le pauvre y répond de sourds gémissements
 Plus déchirants pour moi que pour lui sa blessure;
-.Qu'en avant est ma peine et ma joie en arrière!
+Car ce gémissement rappelle à ma misère .Qu'en avant est ma peine et ma joie en arrière!
 
 [p. 63] Voici comment l'amour peut pardonner l'offense
 De ce pas lent et languissant, quand je m'en vais
@@ -1045,7 +1047,7 @@ A Et le juste du monde injustement rayé,
 Et d'un boiteux décret l'âme forte tuée;
 Et les arts bâillonnés de par l'autorité,
 Et les sots, en docteurs, régentant le génie,
-, 4 Le Bien, soldat captif du chef Ignominie: its
+, Et Le simple et le vrai nommés simplicité, Le Bien, soldat captif du chef Ignominie: its
 Lassé de tous ces deuils, je voudrais m'y soustraire;
 Mais mourir — c'est laisser mon amour solitaire!
 

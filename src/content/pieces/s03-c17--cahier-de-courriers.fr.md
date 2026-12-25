@@ -300,7 +300,7 @@ d'étranges taches de lumière, comme en un tableau
 d'impressionniste. Les femmes tâtent des étoffes aux
 devantures, marchandent des objets, pour rire. Dans
 des jardins illuminés, on va prendre des ice-creams
-japonaises, faites de glace râpée, de sucre fin et de
+japonaises, faites de glace râpée, de sucre fin et de soda...
 
 Beaucoup de ces promeneurs reviennent des théâtres.
 Le théâtre est une distraction très appréciée des Japonais, et, par son bas prix, accessible à tous. L'installation est fort simple. C'est une grande maison de bois,
@@ -523,7 +523,7 @@ même par les arts décoratifs; ce qui a indirectement
 contribué à former le goût du peuple: un motif que
 nous admirons sur une boîte de laque ou une étoffe
 moderne peut venir d'un grand artiste classique, comme
-Tanyou ou Okio, comme tel autre du grand artiste
+Tanyou ou Okio, comme tel autre du grand artiste réaliste Hokousaï.
 
 Ce qu'il faut indiquer encore, c'est que, si le bon
 marché des gravures de l'école réaliste a rendu possible
@@ -860,7 +860,7 @@ hôte de la veille y avait reposé.
 Le lendemain, je voulus faire le tour du lac de Goplo. Le fils de mon hôte, garçon d'environ quatorze ans,
 s'offrit pour me servir de guide. Comme il parlait couramment le polonais, j'acceptai avec plaisir, et nous
 nous mîmes en route. Par un beau soleil de printemps,
-cette contrée plate ne manque pas de charme. et là,
+cette contrée plate ne manque pas de charme. Çà et là,
 le long de la nappe bleue du lac, des grèves de sable
 ou bien des roseaux frémissants; parfois même un
 groupe de bouleaux ou de pins. Les alouettes chantaient partout. Trois ou quatre fois des lièvres partirent
@@ -1148,8 +1148,7 @@ sa sœur était malade. Le juge refusa. Alors le pauvre
 
 [p. 44] homme s'agenouilla devant lui, lui baisa les jambes et
 le supplia en pleurant de le laisser aller. Le juge à la
-figure distinguée lui dit simplement et sans colère
-feuilleter des papiers.
+figure distinguée lui dit simplement et sans colère Va-t-en, chien! » et il continua tranquillement à feuilleter des papiers.
 
 On nous ramena dans la prison, où nous restâmes en
 tout neuf jours. Sauf la vermine et la saleté, nous
@@ -1499,7 +1498,7 @@ l'église Saint-Nicolas, celle-ci surélevée sur un grand
 escalier avec de nombreuses marches. Neuf rues aboutissent à la place. — Vers deux heures de l'après-midi,
 le coup d'œil était le suivant. Sur les marches de
 l'église, des bandes de gamins criant et sifflant; sur la
-place, des groupes de curieux. La police aurait se:
+place, des groupes de curieux. La police aurait dû se:
 tenir tranquille et laisser les gamins s'égosiller. Au lieu
 de cela, le maître de police, le lieutenant-colonel Carlstedt, crut trouver une belle occasion de déployer ses.
 
@@ -1548,7 +1547,7 @@ enfantine. Il y a là quelque soixante cavaliers: barrer
 par des postes de dix hommes les quatre issues, laisser
 sortir, mais empêcher d'entrer, et occuper la terrasse
 de l'église, en passant par une des rues latérales, où il
-, moins de marches à monter. Tout cela peut se faire
+, y a moins de marches à monter. Tout cela peut se faire
 en un quart d'heure, sans coup férir.
 
 Mais c'est sans doute trop simple, ou d'un effet trop
@@ -1602,7 +1601,7 @@ temps à autre.
 Un de mes amis les a vus tomber à cinq sur un bon
 habitant qui traversait la place en voiture. La place elle-même est toujours à peu près vide; des promeneurs
 la traversent, isolés ou par groupes. Quelques agents
-de police sont dispersés et là, mais on ne fait aucune
+de police sont dispersés çà et là, mais on ne fait aucune
 tentative pour empêcher le public de pénétrer, ni même
 pour le prévenir du danger qu'il peut courir. À mon
 grand étonnement, j'aperçois une compagnie d'infanterie russe; vers sept heures il en va arriver une seconde.
@@ -1635,7 +1634,8 @@ brutale. J'ai emporté de ces scènes l'impression très
 nette que la responsabilité de l'attitude des soldats
 retombait sur leurs chefs. J'ai vu plusieurs fois des
 officiers et même des sous-officiers retenir leurs hommes.
-Il n'y avait guère qu'un officier, un lieutenant, qui les
+Il n'y avait guère qu'un officier, un lieutenant, qui les excitât.
+
 A un seul moment, du reste, la situation devint menaçante. Il était environ six heures un quart. Je vis arriver sur la place des ouvriers, sans doute des maçons
 ayant fini leur travail. Il y en avait une trentaine ou
 une quarantaine, qui se portèrent vers l'église. La police
@@ -1783,7 +1783,9 @@ doctrines barbares qu'ils représentent, manqué au
 devoir de l'hospitalité, je ne m'adresserais pas à
 vous, monsieur le ministre. Je me bornerais à en
 
-[p. 70] appeler à l'opinion européenne en demandant si un
+[p. 70] Bernard Lazare
+
+appeler à l'opinion européenne en demandant si un
 pays où on ne sait pas respecter un hôte est digne
 id'être rangé parmi les pays civilisés. Mais ce ne
 sont pas uniquement des agitateurs irresponsables
@@ -1817,6 +1819,8 @@ toute liberté en France, un Français, me semble-t-il,
 doit à son tour jouir de toute liberté en Roumanie.
 
 Veuillez agréer, etc.
+
+Bernard Lazare
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions

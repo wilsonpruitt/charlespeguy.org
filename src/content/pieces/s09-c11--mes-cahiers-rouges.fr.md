@@ -244,6 +244,8 @@ L'influence qu'exerçait sur les hommes du 66^ la cantinière Lachaise est expli
 
 (i) Sur l'emplacement de ce chantier se trouve un café-concert
 
+(1899).
+
 (2) Vallès (Jules), membre de la Commune, rédacteur en chef du Cri du, Peuple.
 
 [p. 145] Tout d'abord une note, parue dans le Cri du 8 avril 1871, après la désastreuse affaire du plateau de Chàtillon, où fut fait prisonnier Duval : (i)
@@ -600,7 +602,7 @@ mort. Fusillé à Satory le 18 septembre 1872.
 avait donné Ferré l'avant-veille. Il le tendit à Sicard,
 qui, sans lever l'arme — les exécuteurs étaient tellement
 pressés les uns contre les autres qu'il eût pu blesser
-quelqu'un d'eux — cria:
+quelqu'un d'eux — cria: Feu!
 
 Le peloton tira.
 
@@ -609,7 +611,7 @@ Tous tombèrent, excepté l'archevêque.
 — Mais il est donc blindé, celui-là! cria Lolive, en
 rechargeant rapidement son chassepot. (1) )
 
-Il ajusta le prélat, qui porta la main à sa poitrine, en
+Il ajusta le prélat, qui porta la main à sa poitrine, en s'affaissant.
 
 Quelques coups isolés éclatèrent encore.
 
@@ -643,7 +645,7 @@ de feu, vous avez rechargé votre arme pour tirer de nouveau.
 arrondissement); blessé boulevard Voltaire le 25 mai, mort à l'hôpital de Versailles le 20 juin 1871.
 
 un peu de vérité sur la mort des otages
-[p. 162] devait être grièvement blessé le lendemain, Jourde, (1)
+[p. 162] devait être grièvement blessé le lendemain, Jourde, (1) Theisz, (2) Avrial.
 
 — Eh bien! c'est fait, leur dit Genton, en s'approchant. Nous venons de fusiller l'archevêque!
 
@@ -692,7 +694,7 @@ s'approche de Jourde.
 vient de lui en foutre dans la peau, à l'archevêque!
 — Taisez-vous, riposta Jourde. Vous feriez mieux
 d'aller au feu.
-Le nain pâlit. Ses yeux s'allumèrent, fit mine d'épauler son arme.
+Le nain pâlit. Ses yeux s'allumèrent, Il fit mine d'épauler son arme.
 — Ah! c'est comme ça! Ça vous déplaît, à vous
 autres, qu'on fusille les curés!
 Et, plus menaçant encore, pendant que le groupe se
@@ -744,7 +746,9 @@ mari
 
 ». Le commissaire du gouvernement, le commandant Rustant, crut
 
-[p. 165] On a lu plus haut lincident du sabre avec lequel
+[p. 165] Poignante confrontation
+
+On a lu plus haut lincident du sabre avec lequel
 Sicard commanda le feu, sabre remis par Fortin à
 Sicard, à l'instant même où ce dernier devait faire le
 geste suprême.
@@ -766,6 +770,9 @@ de son devoir de protester et le dialogue suivant s'engagea entre
 le commandant et la « compagne » de François:
 Le commandant. — Votre mari?
 Zélie Grandel. — Oui. Mon mari!
+
+Le commandant. — A la mode de la Commune.
+
 Zélie Grandel. — Oui, monsieur. Mais mon mari!
 L'acte d'accusation portait: Fille Grandel, concubine de François.
 
@@ -934,7 +941,8 @@ Arrivés à la place Voltaire, Liberton et Géresme
 montèrent seuls à la mairie, où se tenaient encore quelques membres de la Commune.
 Clavier resta sur la place avec les trois autres. (2)
 Jusqu'ici, soit à la barricade du Trône, soit au commissariat, soit pendant le trajet vers la mairie, il n'a
-pas été question une seule fois de Jecker, ni d'aucun
+pas été question une seule fois de Jecker, ni d'aucun autre otage.
+
 (1) Pour suivre ce récit, il est indispensable de se reporter à une
 carte du Paris de 1871. Ici, par exemple, le lecteur ne comprendrait pas, sans consulter une carte, pourquoi, pour atteindre les
 hauteurs de Ménilmontant, on passe par la rue des Partants. Cette
@@ -1029,6 +1037,9 @@ dit-il à demi-voix. Hier encore, il me proposait un million pour s'évader. (1)
 La porte de l'escalier qui conduisait au corridor du
 premier étage du pavillon Ouest, où était Jecker, s'ouvrit.
 Le condamné parut.
+
+Interrogatoire
+
 La redingote serrée à la taille, boutonnée jusqu'au
 menton, les cheveux coupés ras, la barbe grisonnante
 soigneusement taillée, correct, Jecker avait le visage
@@ -1199,7 +1210,7 @@ s'abattit sur le cadavre. (1)
 
 courroucé, chassant du geste la horde des gamins.
 
-(x) Maxime du Camp (Conoulsions, édition, page 277) dit que
+(x) Maxime du Camp (Conoulsions, I, 8 » édition, page 277) dit que
 François « fouilla le cadavre, prit le portefeuille et le porte-
 « monnaie ». Or, François n'était pas là.
 
@@ -1238,8 +1249,7 @@ un peu de vérité sur la mort des otages
 [p. 184] Puis brusquement : —
 Mais, si nous allions en chercher d'autres, à la
 Roquette!… Des curés... Des gendarmes... (1)
-Personne ne répondit.
-poursuivit : —
+Personne ne répondit. Gois poursuivit : —
 Nous prendrions avec nous une compagnie d'Enfants Perdus... Ça y est-il? Et puis, j'ai aussi mon
 peloton d'exécution.
 Ce que Gois appelait son peloton d'exécution, était
@@ -1296,7 +1306,7 @@ accompagné de cette escorte, une trentaine d'hommes
 (1) L'enceinte de Paris avait été, au commencement du siège,
 divisée en neuf secteurs. Le 2° secteur (Belleville), comprenant
 les bastions 12 à 24, de la route de Montreuil à la route de Metz,
-et les portes de Montreuil, Bagnolet, Ménilmontant, Romainville, Saint-Gervais et Pantin, d'un développement de 40 kilomètres, était commandé par le général Callier. Le quartier général était rue Haxo,
+et les portes de Montreuil, Bagnolet, Ménilmontant, Romainville, Saint-Gervais et Pantin, d'un développement de 40 kilomètres, était commandé par le général Callier. Le quartier général était rue Haxo, 79.
 
 (2) C'était ce qu'on appelait la Cité de Vincennes. Aujourd'hui
 une Société civile a acquis le terrain, et, au-dessus de la porte
@@ -1772,8 +1782,7 @@ Ranvier (2) était sur le seuil, le fusil sur l'épaule.
 Il vit venir de loin le cortège.
 — Où les conduisez-vous? dit-il à ceux qui marchaient en tête, dès qu'ils furent arrivés près de lui.
 — Au secteur !
-Le cortège s' arrêta quelques minutes à peine.
-la place et s'engagea dans la rue de Paris, aujourd'hui
+Le cortège s' arrêta quelques minutes à peine. Il traversa la place et s'engagea dans la rue de Paris, aujourd'hui
 la rue de Belleville.:
 Rue de Paris
 J'ai retrouvé, dans cette rue de Paris qui vit passer
@@ -1826,7 +1835,9 @@ piétinement comme si un régiment avait passé en courant.….
 
 « Nous entendions, tremblantes, collées derrière nos
 
-« Et les clairons sonnaient, sonnaient à casser les
+« volets.
+
+Et les clairons sonnaient, sonnaient à casser les
 vitres. «
 
 Je hasardai un regard en dérangeant les volets. Je
@@ -2097,7 +2108,9 @@ La fusillade est si désordonnée que les tireurs sont
 eux-mêmes blessés. Près de G., un homme a l'oreille
 entamée, un autre-le pouce emporté.
 Un otage, blessé seulement, se relève. Une fusillade
-— On les tirait comme des lapins! me disait, en face
+— l'abat.
+
+On les tirait comme des lapins! me disait, en face
 du mur, en me désignant le coin sinistre d'où défilaient
 les otages, l'un des exécuteurs.
 Les prêtres tombèrent après les militaires.
@@ -2286,8 +2299,7 @@ restent ignorés !
 François fut fusillé à Satory, le' 24 juillet 1872, en
 même temps que Dalivous, Aubry et Saint-Omer. Bénot
 
-devait attendre encore six mois avant de s'adosser, le
-janvier 1873, au poteau d'exécution.
+devait attendre encore six mois avant de s'adosser, le 23 janvier 1873, au poteau d'exécution.
 
 Trouvé et Racine, plus heureux que leur camarade
 Aubry, virent la peine de mort, à laquelle les avait condamnés le conseil de guerre, commuée en celle des travaux forcés à perpétuité. Un de nos amis les connut au
@@ -2428,7 +2440,7 @@ mur. Nous les vîmes s'agenouiller.
 Nous nous dissimulâmes, attendant, pour poursuivre
 notre visite, qu'ils se fussent éloignés.
 
-Quand les trois prêtres furent partis, nous nous
+Quand les trois prêtres furent partis, nous nous approchâmes.
 
 A un mètre du mur, l'ouverture d'une fosse entourée
 d'une grille, autour de laquelle court un lierre, et que
@@ -2470,7 +2482,9 @@ Saint-Jacques, ceux de Satory, qui marchaient en:
 longues files, venant par centaines, par milliers, se coucher au pied du mur, emplir le jardin, former une terrifiante montagne dont j'avais peine à voir le faîte, et sous
 laquelle disparaissaient les cinquante victimes du 26 mai
 
-[p. 221] Page 125. — L'Histoire qui. se trompe)
+[p. 221] NOTE I
+
+Page 125. — L'Histoire qui. se trompe)
 
 M. Maxime du Camp n'est pas le seul qui, volontairement ou non, ait travesti les faits. Certains membres
 de la Commune eux-mêmes, dans les ouvrages qu'ils
@@ -2507,7 +2521,8 @@ apprit l'exécution, qui, d'après lui, aurait donc eu lieu
 entre quatre et cinq. Or, les otages, nous l'avons
 montré, furent exécutés un peu avant huit heures.
 Malon n'est pas plus exact dans sa Troisième
-défaite du Prolétariat Français (Neuchâtel, 1831),:
+défaite du Prolétariat Français (Neuchâtel, 1831),: page 464.
+
 Dans cette journée du 26 (vendredi), écrit-il, furent exécutés de nouveaux otages à la Roquette.
 Aucun otage ne fut fusillé le 26 à la Roquette. Jecker
 fut fusillé rue de la Chine. Les cinquante otages de
@@ -2552,6 +2567,9 @@ D'après Lefrançais, Beaufort aurait été fusillé vers
 midi. Il était certainement plus tard, deux heures très
 probablement. Les hommes qui le fusillèrent faisaient
 partie du 66° bataillon, et non du 166°.
+
+NOTE III
+
 (Page 147. — Sur la prise du Panthéon)
 Voici l'épisode des journées de juin 1848 auquel je fais
 allusion à propos de la lutte autour du Panthéon. Il est
@@ -2577,7 +2595,7 @@ du cinquième arrondissement.
 pensée de méconnaître les efforts et la bravoure de
 ceux qui en défendirent les approches. Pendant toute la
 matinée et l'après-midi du mercredi 24 mai, la bataille
-fut acharnée rue Vavin, à la Croix-Rouge, place SaïintSulpice, place Maubert, place Saint-Michel, partout.
+fut acharnée rue Vavin, à la Croix-Rouge, place Saint- SaïintSulpice, place Maubert, place Saint-Michel, partout.
 
 Je le sais d'autant mieux, que notre bataillon des
 Enfants du Père Duchène, si bravement commandé par
@@ -2592,6 +2610,8 @@ qu'on put. Il faut bien constater cependant, tout en glorifiant l'héroïsme des
 le drapeau tricolore flottait au faîte du dôme.
 
 Je n'ai pas voulu dire autre chose.
+
+NOTE IV
 
 (Page 154. — Sur l'archevêque)
 
@@ -2613,9 +2633,7 @@ bien. »
 M. Hyacinthe Loyson a confirmé ce grave propos
 dans un article, paru dans le Siècle du 22 janvier 1906,
 
-sous le titre « De Pie IX à Pie X ». Il rapporte comme suit sa conversation avec Pie
-
-Ce fut dans de telles conjonctures qu'eut lieu l'un de mes
+sous le titre « De Pie IX à Pie X ». Il rapporte comme suit sa conversation avec Pie IX Ce fut dans de telles conjonctures qu'eut lieu l'un de mes
 principaux entretiens avec Pie IX.
 
 « Vous retournez à Paris, me dit-il, vous verrez votre archevêque, vous verrez votre empereur. Dites-leur que le
@@ -2672,8 +2690,7 @@ un peu de vérité sur la mort des otages
 [p. 228] heures, nous bondîmes sous la détonation d'un feu de
 peloton qui sortait du chemin de ronde. » Le même
 abbé, qui, ne l'oublions pas, était enfermé à la Roquette,
-parlant de l'arrivée du peloton d'exécution, écrit:
-sept heures du soir, agitation inaccoutumée, apparition
+parlant de l'arrivée du peloton d'exécution, écrit: A sept heures du soir, agitation inaccoutumée, apparition
 d'un fédéré dans la cour. » De sept heures à sept heures
 et demie, les otages ont été appelés, ils sont descendus
 au chemin de ronde. A huit heures, ils sont exécutés.

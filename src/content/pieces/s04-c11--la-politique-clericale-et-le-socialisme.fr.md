@@ -479,7 +479,7 @@ pas plus qu'il ne saurait supporter une justice catholique, une justice protesta
 au subjectivisme des croyances individuelles. Son
 
 [p. 22] rôle est de défendre la liberté de penser, de dire le
-Vrai impersonnel, comme il dit le Droit. serait
+Vrai impersonnel, comme il dit le Droit. Il serait
 assurément incapable de remplir ce rôle, s'il était la
 chose d'une secte ou d'une classe: mais, encore une
 fois, peut-on sérieusement ne voir dans l'État démocratique moderne qu'un État de classe? Après tout
@@ -599,7 +599,7 @@ Le général André et Pelletan n'ont-ils pas prononcé dernièrement d'assez é
 chefs du radical-socialisme, dans la lettre que la
 Dépêche a publiée, (x) ne voit qu'un moyen de
 
-août 1902.
+(1) 19 août 1902.
 
 [p. 27] lutter contre le nationalisme, c'est d'être plus nationaliste que lui.
 
@@ -794,8 +794,7 @@ plus donc il y aura d'écoles diverses, avec des
 plus il y aura de chances pour que les esprits soient
 libres. Le malheur, en France, c'est qu'il n'y a
 guère, pour distribuer l'enseignement, que deux
-grandes corporations, deux lourdes
-qui d'ailleurs se copient l'une l'autre: l'Église et
+grandes corporations, deux lourdes machineries, qui d'ailleurs se copient l'une l'autre: l'Église et
 l'Université. Prise ainsi entre ces deux énormes
 marteaux-pilons, qui brisent tous les cerveaux,
 la Liberté a peine à grandir; elle végète, elle s'étiole.
@@ -1351,7 +1350,7 @@ de ces instituteurs que l'on a introduits du dehors pour
 
 mater la Bretagne, la franciser et la républicaniser;
 
-mais un instituteur breton, breton, aimant et sachant
+mais un instituteur breton, né breton, aimant et sachant
 
 la Bretagne.
 
@@ -1672,7 +1671,11 @@ reçu du premier numéro.
 
 Le Vieux Cordeiier ne peut espérer aucun secours des
 journaux; il ne peut faire les frais d'un aflichage; sa résurrection ou sa mort définitive dépend uniquement de la
-réponse qu'il recevoir.
+réponse qu'il va recevoir.
+
+URBAIN GOHIER, (W, rue Claude-Bernard, Paris, V.
+
+ recevoir.
 
 suelles ‘régulières et par des souscriptions extraordinaires; La souscription ne confère aucune autorité sur
 . la rédaction ni sur l'administration: ces fonctions;

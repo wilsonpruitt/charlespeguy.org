@@ -307,14 +307,14 @@ M.
 à TES NA
 
 M. Waldeck-Rousseau, président du Conseil, avait écrit
-la lettre suivante au garde des sceaux pour fixer l'interprétation de la loi de sur les associations. Cette lettre,
+la lettre suivante au garde des sceaux pour fixer l'interprétation de la loi de 1901 sur les associations. Cette lettre,
 écrite tout entière de la main de l'auteur de la loi, offre un
 intérêt politique et juridique qui justifie sa publication:
 
-L'exécution de la loi du premier juillet 1901 étant
+L'exécution de la loi du premier juillet 1901 01 étant
 confiée à l'autorité judiciaire, il m'a paru bon d'appeler,
 dès à présent, votre attention sur certaines difficultés
-qui peuvent s'élever à propos de l'application prochaine de l'article
+qui peuvent s'élever à propos de l'application prochaine de l'article 18,
 
 Il est à prévoir que la plupart des congrégations qui
 se refusent à solliciter l'autorisation se seront dispersées à la date du premier octobre. Quelques-unes
@@ -378,7 +378,7 @@ n'accomplir aucun acte matériel qui, en faisant obstacle
 à l'exercice de leur droit apparent, pourrait déterminer
 une responsabilité.
 
-La loi du premier juillet 1901 a considéré la congrégation comme étant une personne morale unique, de
+La loi du premier juillet 1901 01 a considéré la congrégation comme étant une personne morale unique, de
 laquelle dépendent ses différents établissements. S'il
 
 [p. 10] existe une maison mère, un siège principal de la congrégation, pas de difficulté. C'est le tribunal du lieu de
@@ -411,7 +411,7 @@ les espèces, mais ce qu'il importe de déterminer, c'est
 [p. 11] une règle de conduite générale. Convient-il de décider
 d'appliquer, partout où s'opérera cette transformation,
 les dispositions de l'article 14 et de considérer les
-ex-religieux devenus séculiers comme des personnes
+ex-religieux devenus séculiers comme des personnes interposées?
 
 Telles sont les questions qui se sont présentées à mon
 esprit et qu'il m'a paru nécessaire de soumettre à une
@@ -425,7 +425,8 @@ str gtx le
 ; [p. 13] Cette lettre a été écrite à M. Delcassé par M. Waldeck4 Rousseau au retour du premier voyage qu'il fit à sa sortie
 du ministère en août 1902. En raison de son importance,
 M. Waldeck-Rousseau en avait, contrairement à ses habitudes, gardé copie :
-août.
+
+6 août.
 Mon cher ami,
 J'ai vivement regretté de ne pas vous voir hier, et si
 tout n'eût pas été préparé pour mon départ, je vous
@@ -480,9 +481,7 @@ illégalement ouvert ou à se mettre immédiatement en
 
 instance devant le Conseil d'État, faute de quoi, la congrégation serait dissoute par décret, et, si elle persistait à exister, elle serait renvoyée devant les tribunaux.
 
-A la suite de cette délibération, j'ai télégraphié les
-
-7 et 8 février, à un certain nombre de préfets, dans le
+A la suite de cette délibération, j'ai télégraphié les 6, 7 et 8 février, à un certain nombre de préfets, dans le
 
 département desquels se trouvait le siège principal des
 congrégations visées. Les dépêches spécifient qu'il
@@ -674,7 +673,7 @@ conséquences inconciliables avec les considérations qui
 [p. 23] Le récit, daté et écrit de la main de M. Waldeck-Rousseau,
 de sa conversation avec M. Combes, ainsi que le télégramme qu'il adressa, deux jours plus tard, à M. Georges
 Leygues, contiennent l'expression réitérée de son opinion
-très ferme sur la procédure que commandait la loi de 1901.
+très ferme sur la procédure que commandait la loi de 1901. oi.
 
 35, rue de l'Université, 8 mars.
 Reçu la visite de Combes à onze heures.
@@ -751,7 +750,7 @@ le jour où je me suis expliqué au Sénat, sur la procédure à suivre, le text
 
 [p. 29] Résumé d'une allocution prononcée par M. Waldeck-Rousseau au groupe de l'Union républicaine du Sénat,
 quelques jours avant son premier discours du 27 juin 1903.
-J'ai pris l'initiative de la loi de 1901. Je la jugeais
+J'ai pris l'initiative de la loi de 1901. 01. Je la jugeais
 nécessaire. Mon appréciation n'a pas varié. Je resterai,
 dans l'application, fidèle à son esprit et à ses dispositions. Mais je n'exprime pas une opinion nouvelle, en
 disant qu'elle demeurera dans notre droit publie un
@@ -942,8 +941,7 @@ l'introduction dans les bulles d'institution canonique
 d'une formule empruntée — sans qu'elle puisse rien
 modifier dans la nature des choses — au dictionnaire
 de ces formules diplomatiques destinées à sauvegarder
-les amours-propres et à donner une certaine parure aux
-inévitables.
+les amours-propres et à donner une certaine parure aux soumissions inévitables.
 
 Nobis nominavit!... Quand j'ai pris la direction des
 cultes, l'État avait coutume de ne pas prendre au [p. 38] tragique cet exécrable latin. Il ne lui apparaissait ni assez
@@ -1030,12 +1028,24 @@ il n'en est pas qui atteste moins de changements.
 Sans remonter au delà de dix ou quinze ans, [p. 40] interrogez l'histoire des législatures qui se sont succédé et qui
 ont vu, après des ministères modérés, des ministères
 radicaux — des cabinets Floquet, Goblet, Brisson après
-des cabinets Ribot, Dupuy, Tirard, Méline.
+des cabinets Ribot, Dupuy, Tirard, Méline. La stparation recueille:
+
+En 1887: Ministère Goblet 178 voix
+
+1888 — Tirard 180 —
+
+1890 — Tirard 191 —
+
+1896 — Bourgeois 152 —
+
+1897 — Méline 181 —
+
 Chiffres instructifs: le nombre des suffrages moindre
 avec les ministères radicaux — pourquoi? sinon parce
 que la séparation ne recueille pas seulement les voix
 des partisans de la séparation, mais des suffrages d'opposition.
-Avee ce maximum, elle a sept voix de moins qu'en
+Avee ce maximum, elle a sept voix de moins qu'en 1890!
+
 De ces constatations conclure:
 Qu'un État, une République surtout, qui a le libre
 examen pour affirmation, le Droit divin, c'est-à-dire
@@ -1129,8 +1139,7 @@ dans l'épargne, de la timidité; dans l'esprit d'entreprise, un temps d'arrêt,
 plaisir, soulevé plus de difficultés qu'il n'est permis d'en
 surmonter dans un laps de temps mesuré.
 
-Les procédés que je combats, cette politique hâtive,
-fertile seulement en équivoques, peu
+Les procédés que je combats, cette politique hâtive, imprévoyante, fertile seulement en équivoques, peu
 favorable à l'action d'un parti républicain désireux de
 rester.uni et non de se diviser et de se subdiviser, n'a
 jamais été la politique du Sénat. Je lui demande, en ne
@@ -1278,19 +1287,19 @@ frappé :
 il était mort, où il avait vécu, où il habitait, s'il avait
 une terre, un château, une chaumière.
 
-Dans une plaidoirie, il était dit que les époux
+2° Dans une plaidoirie, il était dit que les époux
 Humbert avaient été envoyés en possession: nul n'avait
 jamais demandé ou dit quel Tribunal avait ordonné cet
 envoi en possession.
 
-Il y avait eu un testament. Nul ne l'avait vu ni
+3° Il y avait eu un testament. Nul ne l'avait vu ni
 
 demandé à le voir. S'il était authentique, personne n'en
 avait demandé une expédition; s'il était olographe, nul
 n'avait su quel président du Tribunal en avait ordonné
 le dépôt au greffe.
 
-Il existait deux frères Crawford qui attaquaient le
+4" Il existait deux frères Crawford qui attaquaient le
 testament: où demeuraient-ils?.. Ils avaient été assignés tour à tour chez les époux Humbert, 170, rue de
 Rivoli, dans un hôtel, — au Havre dans un hôtel. Pour
 
@@ -1607,8 +1616,7 @@ capitaine Mollin, venait confesser à M. Waldeck-Rousseau l'indignité des proc�
 Voici le résumé de cet entretien: il est tout entier de la
 main de M. Waldeck-Rousseau:
 
-35, rue de l'Université,
-décembre 1902.
+35, rue de l'Université, 24 décembre 1902.
 Reçu la visite du général Percin. Au mois de
 septembre, le capitaine Humbert, venu à Corbeil pour
 m'entretenir de la situation difficile qui lui était faite,
@@ -1660,10 +1668,12 @@ lauthenticité de ce témoignage posthume si accablant:
 
 [Suivait dans le Figaro une épreuve du cliché de cette
 
-Le Journal officiel du dimanche 28 juin 1903 publiait
+[p. 68] Le Journal officiel du dimanche 28 juin 1903 publiait
 le compte rendu suivant:
 
-[p. 69] Session ordinaire de 1903
+[p. 69] SENAT
+
+Session ordinaire de 1903
 Séance du samedi 27 juin
 Suite de la discussion du projet de loi, adopté par la
 Chambre des députés, modifiant la procédure instituée par l'article de la loi du 20 mars 1883 et
@@ -1894,7 +1904,7 @@ Chambres, la Chambre des députés, pourra être saisie? »
 Je répondais par une dénégation; et, sur les bancs de
 cette Assemblée, le Journal officiel en a conservé la
 trace, c'étaient nos collègues qui répondaient: « Non!
-non! puisqu'il faut une loi. » (Applaudissements au
+non! puisqu'il faut une loi. » (Applaudissements au centre)
 
 À coup sûr, messieurs, ce rapide commentaire n'impose une interprétation à personne.
 
@@ -2212,7 +2222,7 @@ le monopole de l'idéal, avec le monopole de l'éducation,
 et survivant aux grands mouvements intellectuels ou
 du seizième ou du dix-huitième siècle, sinon comme
 une loi religieuse fidèlement observée par tous, au
-moins comme un statut social dont bien peu se sont
+moins comme un statut social dont bien peu se sont départis. (Nouvelles marques d'approbation)
 
 J'admire l'assurance avec laquelle on prend texte de
 ce qui se passe dans d'autres pays. Nous n'avons pas
@@ -2307,7 +2317,9 @@ Le Journal oficiel du samedi 27 notenbre
 
 publiait le compte rendu suivant: TROIE
 
-; [p. 91] Session extraordinaire de 1903
+; [p. 91] SENAT
+
+Session extraordinaire de 1903
 
 Séance du vendredi 20 novembre
 
@@ -2325,9 +2337,7 @@ M. le président.— Paragraphe c de l'article premier
 
 du projet du gouvernement, devenu l'article 2 du
 
-projet de loi. — Amendement de M. Delpech:
-
-Thézard, rapporteur; Dominique Delahaye,
+projet de loi. — Amendement de M. Delpech: MM. Thézard, rapporteur; Dominique Delahaye,
 
 Maxime Lecomte, Combes, président du conseil, ministre de l'intérieur et des cultes; Waldeck-Rousseau,
 Clemenceau. — Adoption de la première partie du
@@ -2620,7 +2630,7 @@ par se cristalliser en une formule; celle qui se rencontre aujourd'hui dans les 
 qui n'appartiennent pas au même groupe que moi, mais
 qui ont la même foi républicaine, c'est: il faut [p. 101] cependant faire quelque chose. Alors est survenu l'amendement de l'honorable M. Girard, retiré bientôt par
 M. Girard, mais aujourd'hui représenté pour la plus
-grande partie tout au moins par l'amendement de
+grande partie tout au moins par l'amendement de M. Delpech.
 
 Que proposait M. Alfred Girard? De supprimer l'enseignement de toutes les congrégations autorisées. Et
 alors, messieurs, quand je tiens compte des résultats de
@@ -2760,7 +2770,7 @@ Ce n'est pas en vain que, pour si peu que ce soit, on
 rentre dans le monde, que l'on participe à ses mouvements, à son agitation, à ses passions, et l'homme ne
 se mêle pas longtemps à la vie sociale sans lui demander bientôt toute sa part d'humanité.
 
-La loi de 1901 n'est donc pas une loi impuissante;
+La loi de 1901 01 n'est donc pas une loi impuissante;
 
 [p. 106] elle l'est si peu qu'elle vous fournit toutes les armes que
 vous pouvez exiger.
@@ -2779,7 +2789,7 @@ par un phénomène singulier, en état d'opposition imprévue, aucune explicatio
 cette constatation que c'est cependant à la déclaration
 ministérielle lue, il y a huit jours, à cette tribune, que
 reste empruntée la solution que nous demandons au
-1 et sur divers bancs à gauche) à gauche)
+Sénat d'adopter. (Applaudissements répétés au centre et sur divers bancs à gauche) à gauche)
 
 : MCE [p. 110] Ci-après la note communiquée à la presse et résumant la déclaration faite par M. Waldeck-Rousseau le
 29 janvier 1903 devant le premier bureau lors de
@@ -2802,7 +2812,7 @@ que d'opposer à une demande d'autorisation une sorte
 de question préalable.
 
 Ce serait la méconnaître aussi que d'admettre l'autorisation sans examiner, comme on n'a jamais manqué
-de le faire sous le régime antérieur à 1901, quel est le
+de le faire sous le régime antérieur à 1901, 01, quel est le
 véritable caractère de la congrégation et si elle est en
 mesure de réaliser son objet.
 
@@ -2830,9 +2840,7 @@ sans déchaîner l'orage.
 
 Je sens l'opinion troublée. Tandis que la
 crainte de paraître faire des concessions à
-l'esprit clérical réunit à la dernière heure une
-
-Louvt dont les uns trouvent le mouvement actuel trop
+l'esprit clérical réunit à la dernière heure une majorité (2) composée d'hommes politiques Louvt dont les uns trouvent le mouvement actuel trop
 
 lent, dont les autres le trouvent trop rapide —
 dans le pays deux tendances contraires s'accentuent: les uns se portent plus à gauche;
@@ -2897,7 +2905,7 @@ te [p. 120] Je n'ai pas cédé seul' à une lassitude qui se conciliait
 mal avec la constante application et le labeur continu
 qu'impose la responsabilité du gouv'. Il m'a paru nécessaire dans l'intérêt supérieur du régime de montrer
 qu'il n'est point d'homme polit. qui ne puisse être remplacé — me serais-je trompé?.…. et s'il en était ainsi n'y
-; milité à me le faire sentir
+; aurait-il pas de la part de M"" le P. du C un excès milité à me le faire sentir
 — « Si des modifications incessantes sont proposées
 c'est que la loi ne se suffisait pas à elle-même. » La
 vérité c'est qu'elle n'était pas faite pour l'œuvre que
@@ -2977,7 +2985,7 @@ au moins dans son esprit.
 
 Une loi avait été jugée nécessaire et pour qu'une
 congrégation future se formât et p°" qu'une congrégation
-déjà fondée pût subsister — art. 13. art.
+déjà fondée pût subsister — art. 13. art. 18.
 
 Le 19 juin Bérenger à la tribune —
 en cas de projet de refus? Sera-ce devant la Chambre
@@ -3010,7 +3018,7 @@ d'examiner le fonds même des demandes et créé une
 fin de non recevoir par catégorie, on a pu penser et
 M"" Goblet a dit loi nouvelle destructrice de la première —
 Aucune solution ne paraissait plus imprévue
-— en 1901 deux solutions en présence,
+— en 1901 01 deux solutions en présence,
 l'une absolue et sommaire
 l'autre inspirée par la tradition du droit
 public.
@@ -3057,7 +3065,8 @@ Res eme ES au crayon bleu; STE
 
 [p. 127] — Aujourd'hui — opinions et propositions.
 — Se conformer à l'esprit de la loi — à sa pensée
-Une autorisation jugée nécessaire
+
+politique Une autorisation jugée nécessaire
 demander.
 Chacune d'elles doit être
 ) examinée en elle-même.
@@ -3067,7 +3076,8 @@ Deux raisons d'accepter
 1° La Ch. avait repoussé le système de l'autorisation
 sans personnalité
 donc
-Les objections mêmes qu'on a fait valoir tirées de
+
+2° Les objections mêmes qu'on a fait valoir tirées de
 ce que cette procédure serait peu expéditive —
 demanderait beaucoup de temps.
 
@@ -3115,7 +3125,8 @@ a repoussé.
 
 [p. 131] Cette opinion parut d'abord unanimement
 2. 1902. Dépôt d'autant de projets de loi.
-. Ainsi dans l'application on
+. Ainsi dans l'application on recherchera
+
 Rien de plus juste.
 Mais il tombe sous le sens qu'une
 telle appréciation
@@ -3192,8 +3203,9 @@ Mais il tombe sous le sens qu'une telle appréciation,
 un débat aussi approfondi et aussi conscieux, (1)
 emporte de toute nécessité, l'examen de chaque demande,
 puisque les raisons d'opportunité et de lieu doivent
-conduire à supprimer ici et à maintenir là une congrég du même ordre et (2) un établissement de même
-consciencieux.
+conduire à supprimer ici et à maintenir là une congrég du même ordre et (2) un établissement de même nature.
+
+(1) consciencieux.
 (2) du même ordre et en surcharge.
 
 : LE FAR l'encre, sur feuille de papier ministre formant cote:
@@ -3266,6 +3278,8 @@ animées d'un parti pris absolu et diront: C'est une
 congrégation nous refusons l'autorisation.
 [sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 
+3
+
 Cette doctrine simple et sûre n'a pas satisfait un certain nombre de républicains.
 
 Deux solutions avaient été proposées en 1901.
@@ -3311,7 +3325,8 @@ En voici bien assez pour fixer la pensée, la portée la
 volonté de la loi.
 Une loi d'autor. nécessaire —
 sera donnée à bon escient
-Rayé : La loi.
+
+(1) Importance en surcharge. Rayé: utilité. (2) Rayé : La loi.
 
 [p. 143] statuts seront examinés —
 la sincérité du but poursuivi contrôlée
@@ -3344,8 +3359,7 @@ projets de loi tend! soit à accorder soit à
 refuser l'aut®,.
 
 Cette interprétation proposée par le gouvt.
-Commandée par le respect d'un
-implicite.
+Commandée par le respect d'un engage implicite.
 
 Séance du 19 juin 1907
 
@@ -3385,7 +3399,7 @@ devait être associé à son œuvre législative.
 
 (1) Tout ce paragraphe est barré.!
 
-[p. 148] L'art.
+[p. 148] L'art. 13.
 
 Le sens pas douteux. Les débats ne fournissent qu'une
 brève indication, mais elle atteste combien peu la question paraissait douteuse.
@@ -3489,7 +3503,11 @@ faut passez-moi cette expression risquée que la loi soit
 honnête homme, c. à d. qu'elle tienne scrupuleust ses
 engagem! et ne puisse pas être accusée [d'avoir surpris
 le consent d'un seul par] (3) de subtiles promesses. (4)
-(1) maintenant, en surcharge. Rayé: cette fois.
+(1) maintenant, en surcharge. Rayé: cette fois. (a) autrefois, en surcharge.
+
+(3) en surcharge.
+
+(4) Ce paragraphe, barré.
 
 ni Dune l'encre, sur feuille ME ET
 LEE! de papier ministre formar
@@ -3498,7 +3516,7 @@ LEE! de papier ministre formar
 par le Gouv‘
 Concession.
 trois sacs : ici enseignants
-là commerçants. :
+là prédicants là commerçants. :
 Il se trouva que les enseign“ hospitaliers —
 l'art. 13 prévoyait le cas.
 Mais comme on était sorti de la loi on est
@@ -3560,8 +3578,7 @@ tactique du tout au pire
 que s'est-il passé?
 au mois d'août, fermeture d'écoles
 [au crayon bleu]
-fondées sous le régime de la loi de
-et lesquelles aucune autor. demandée
+fondées sous le régime de la loi de 86. et lesquelles aucune autor. demandée
 depuis le 1° juillet 1901. Recours possible —
 les intéressés ont suivi d'autres
 inspirations…
@@ -3670,7 +3687,9 @@ n'allons pas au delà de ce que ns avons mûrement résolu.
 Nous avons voulu.
 Cette constante préoccupation dictée
 par l'esprit de prévoyance — de politique autant que de mesure —
-Paul Bert par cette considération empruntée en1883 core à la discussion de r9o17.
+Paul Bert par cette considération empruntée en-
+
+en1883 core à la discussion de r9o17.
 Beaucoup sourient lorsqu'on envisage
 comme un des grands facteurs de la politique
 le problème religieux.
@@ -3704,7 +3723,7 @@ en surcharge.
 
 (3) souligné rouge.
 
-l'œuvre en surcharge. Rayé: La cause.
+(4) l'œuvre en surcharge. Rayé: La cause.
 
 [p. 172] sur feuillet jaune, à l'encre, à l'intérieur de la cote précédente]
 Cette constante préoccupation (1) nous était inspirée, (2) non par une pusillanimité qui n'était pas la caractéristique de nos actes, mais par un certain esprit
@@ -3761,9 +3780,7 @@ courants d'opinion. «
 Il ne s'agit pas ici d'une religion de minorité mais
 d'une religion qui inscrit au registre de ses baptêmes
 
-( des esprits libres en surcharge.
-
-o Le sectarisme en surcharge.
+( des esprits libres en surcharge. (2) o Le sectarisme en surcharge.
 
 [p. 174] les 97 centièmes des enfants de ce pays. …. qui depuis
 son triomphe sur l'Arianisme a dominé en souveraine
@@ -3990,7 +4007,7 @@ s'étend rapidt à l'organisme tout entier. (3)
 
 (2) La cause en surcharge. Rayé: Les intérêts.
 
-Rayé: « que certains sentiments vagues s'y cristallisent
+(3) Rayé: « que certains sentiments vagues s'y cristallisent
 soudain sous » — « fibres (surajouté, puis rayé: « cordes inactives
 
 [[p. 187] à l'encre, sur demi-feuillet jaune, à l'intérieur de la cote précédente]
@@ -4057,8 +4074,7 @@ la vigueur de la forme.
 Le débat s'est considérable élargi. Rien de plus naturel puisque c'est pour la 1'° fois que le Sénat est saisi
 (1) chacun d'eux... — un autre, en surcharge.
 
-[p. 189] d'une proposition qui touche à l'appl. de la loi de 1901.
-Dans les discours prononcés j'ai retrouvé l'écho des
+[p. 189] d'une proposition qui touche à l'appl. de la loi de 1901. oi. Dans les discours prononcés j'ai retrouvé l'écho des
 polémiques que cette application a fait naître et dans
 lesquelles plus d'une fois comme auteur de la loi, j'ai
 été mis en cause — les mêmes questions, — (1) les
@@ -4161,11 +4177,12 @@ non moins considérable
 Il fallait préparer l'ouverture de 1.500 écoles de
 garçons — de 3.600 écoles de filles — l'acquisition de
 plus de 5.000 mobiliers scolaires — instituer et doter
-— programme de 60.000. dépense
+— 6.000 instituteurs nouveaux programme de 60.000. dépense
 10 millions de trait.
 2550 écoles à laïciser soit plus de
-100 millions de dépenses de matériel
-si on souscrivait une lettre de change à court
+100 millions de dépenses de matériel 14 millions
+
+Or si on souscrivait une lettre de change à court
 terme pour de pareils engag! il fallait pour longtemps
 renoncer à toute [verso] autre entreprise.
 Il fallait donc à q.q. point de vue qu'on se plaçât que
@@ -4176,7 +4193,7 @@ l'exécution fût continuée sans défaillance, mais progres-
 école laïque.
 l'encre, sur feuille de papier ministre]
 
-qui réservent au Parlement le soin d'accorder ou de refuser les autorisations demandées par les congrégations
+Les art 13 § i" et 18 § i" de la loi du i" juillet 19 oi qui réservent au Parlement le soin d'accorder ou de refuser les autorisations demandées par les congrégations
 religieuses ne laissaient pas prévoir de graves difficultés d'application.
 
 La décision réservée aux chambres constituait un acte
@@ -4363,7 +4380,7 @@ L'école paroissiale, dirigée au Pré-Saint-Gervais par les
 
 Filles du Saint-Esprit, vient d'être fermée par mesure
 administrative, sous prétexte qu'elle n'était pas en règle
-avec la loi du 1° juillet 1907. En effet, nous en rapportant
+avec la loi du 1° juillet 1907. 01. En effet, nous en rapportant
 au texte de la loi, qui dans son article 13, ne paraît statuer
 que pour l'avenir et surtout nous appuyant sur vos propres
 déclarations, nous n'avons pas sollicité l'autorisation.
@@ -4438,7 +4455,8 @@ Veuillez agréer, M"" Le C. l'expression de ma considération la plus distingué
 (4) rentre dans l en surcharge. revient à l'emploi rayé. y
 [d'une autre encre)
 
-[p. 205] Notre catalogue analytique sommaire.......
+[p. 205] Notre catalogue analytique sommaire....... ii
+
 la plaquette de Vernon, avant la...........
 CHARLES PÉGuy. — Testament politique de
 le testament politique
@@ -4446,14 +4464,19 @@ de Waldeck-Rousseau
 Documents du Figaro et de la Revue politique et parlementaire..:....,......
 numéro du mercredi 12 octobre 1904 et Revue
 politique et parlementaire du lendemain;
-1.— L'interprétation et l'exécution de la loi de 1901.
+Titre dans le Figaro 3
+
+Introduction du Figaro 5
+
+I L'interprétation et l'exécution de la loi de 1901.
 Lettre écrite par M. Waldeck-Rousseau, président du Conseil, au garde des sceaux pour fixer
-l'interprétation de la loi de 1901 sur les associations;
+l'interprétation de la loi de 1901 01 sur les associations;
 Lettre écrite à M. Delcassé par M. Waldeck-Rousseau au retour du premier voyage qu'il-fit
 à sa sortie du ministère en août 1902; commentaire;
 
 le testament politique de Waldeck-Rousseau
-[p. 206] Premier bureau pour la commission sénatoriale
+[p. 206] Premier bureau pour la commission sénatoriale 19
+
 Le Sénat se réunit le 29 janvier 1903 dans ses
 bureaux, pour nommer une Commission chargée d'examiner les demandes d'autorisation de.
 congrégations que le gouvernement lui avait
@@ -4466,11 +4489,15 @@ aux journaux, qui la publièrent; texte de la
 
 première analyse;
 
-Conversation avec M. Combes.........
+Conversation avec M. Combes......... 23
+
 Récit, daté et écrit de la main de M. Waldeck-Rousseau, de sa conversation avec M. Combes;
 opinion très ferme sur la procédure que commandait la loi de 1901; 35, rue de l'Université,
 8 mars; Autre lettre 27 Télégramme à M. Georges Leygues; même
 de Rabier;
+
+Une allocution 29
+
 Résumé d'une allocution prononcée par
 M. Waldeck-Rousseau au groupe de l'Union
 républicaine du Sénat, quelques jours avant
@@ -4497,6 +4524,9 @@ du préfet de police et de la chancellerie; note
 remise le 18 mai; résumé complet de l'affaire;
 Documents du Figaro 204.4
 numéro du jeudi 3 novembre 1904;
+
+Contre les délateurs 63
+
 Introduction du Figaro; fragment de journal;
 35, rue de l'Université, 24 décembre 1902; reçu
 la visite du général Percin; 30 décembre;
@@ -4510,7 +4540,7 @@ rendu extenso; soixantième séance; suite de
 la discussion du projet de loi, adopté par la
 Chambre des députés, modifiant la procédure
 instituée par l'article 10 de la loi du 20 mars 1883
-et par les articles 41 à du décret du 7 avril
+et par les articles 41 à 50 du décret du 7 avril
 1887 pour la construction d'office des maisons
 d'école; présidence de M. Fallières;
 Journal officiel du samedi 21 novembre 1903; ‘#4
@@ -4519,14 +4549,14 @@ Sénat. — Session extraordinaire de 1903
 de la première délibération: 1° sur la proposition de loi de M.Béraud et plusieurs de ses collègues, tendant à l'abrogation du chapitre premier du titre II de la loi du 15 mars 1850 sur
 l'enseignement; 2° sur le projet de loi sur l'enseignement secondaire libre; paragraphe de:
 l'article premier du projet du gouvernement,
-devenu l'article 2 du projet de loi; amendement
+devenu l'article 2 du proj et de loi; amendement
 de M. Delpech; présidence de M. Fallières; Autre document 109 Note communiquée à la presse. 1. METEO
 Note communiquée à la presse et résumant la
 déclaration faite par M. Waldeck-Rousseau le
 29 janvier 1903 devant le premier bureau lors de
 l'élection de la commission chargée de l'examen Li)
 des démarches d'autorisation déposées sur le
-bureau du Sénat; ne
+bureau du Sénat; Notes inédites 115
 
 Collège de France. — Premier semestre 190-190
 Man: — MM. les lecteurs et professeurs ouvriront leurs cours le lundi 5 décembre 1904.

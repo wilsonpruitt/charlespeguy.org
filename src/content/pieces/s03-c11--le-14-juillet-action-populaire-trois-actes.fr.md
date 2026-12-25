@@ -136,7 +136,7 @@ Ouvriers, Gueux, Femmes du peuple, enfants
 
 toutes les classes ; tous les âges.
 
-*La scène à Paris, du 12 au 14 juillet 1789*
+*La scène à Paris, y du 12 au 14 juillet 1789*
 
 Le premier acte. — Au Palais-Royal, dimanche matin, 12 juillet.
 
@@ -182,7 +182,7 @@ MARIE-LOUISE BOUJU, marchande de légumes. Passé la soixantaine.
 
 ## [p. 15] ACTE PREMIER
 
-Dimanche 12 juillet 1789, vers dix heures du matin. — Le jardin du Palais-Royal, vu du café de Foy. — Au fond, le « Cirque ». (1) A droite, un bassin aux eaux jaillissantes. Entre le Cirque et les galeries du Palais, une allée d’arbres. — Les marchands sont embusqués à la porte de leurs boutiques, décorées d’enseignes patriotiques : *Au Grand Necker ; A l’Assemblée Nationale.* — Des filles, poitrine nue, épaules nues, et bras nus, empanachées d’énormes bouquets de fleurs, se promènent au milieu de la foule d’un air provocant. — Des colporteurs crient des journaux. — Des teneurs de tripots (parmi eux, *Gonchon*) circulent en robe de chambre, escortés d’hommes armés de gourdins. — Des « banquiers » en plein vent se glissent parmi les groupes, avec des tabourets-pliants sous le bras, s’installent un instant, déploient un jeu qui se plie comme une carte, sortent des sacs d’argent brusquement, et passent. — Foule remuante et inquiète, incertaine de ses mouvements, qui s’assied devant les cafés, se lève, court au moindre bruit, monte sur les chaises et sur les tables, va, revient sur ses pas, augmente peu à peu, jusqu’à la fin de l’acte, où les galeries et le jardin regorgent de telle sorte, que beaucoup montent aux arbres, se suspendent aux branches. Toutes les classes mêlées : — gueux faméliques et déguenillés, travailleurs, bourgeois, aristocrates, soldats, prêtres, femmes, enfants, dont quelques-uns continuent leurs jeux entre les jambes des promeneurs.
+Dimanche 12 juillet 1789, vers dix heures du matin. — Le jardin du Palais-Royal, vu du café de Foy. — Au fond, le « Cirque ». (1) A droite, un bassin aux eaux jaillissantes. Entre le Cirque et les galeries du Palais, une allée d’arbres. — Les marchands sont embusqués à la porte de leurs boutiques, décorées d’enseignes patriotiques : *Au Grand Necker ; A l’Assemblée Nationale.* — Des filles, poitrine nue, épaules nues, et bras nus, empanachées d’énormes bouquets de fleurs, se promènent au milieu de la foule d’un air provocant. — Des colporteurs crient des journaux. — Des teneurs de tripots (et, (parmi eux, *Gonchon*) circulent en robe de chambre, escortés d’hommes armés de gourdins. — Des « banquiers » en plein vent se glissent parmi les groupes, avec des tabourets-pliants sous le bras, s’installent un instant, déploient un jeu qui se plie comme une carte, sortent des sacs d’argent s’esquivent brusquement, et passent. — Foule remuante et inquiète, incertaine de ses mouvements, qui s’assied devant les cafés, se lève, court au moindre bruit, monte sur les chaises et sur les tables, va, revient sur ses pas, augmente peu à peu, jusqu’à la fin de l’acte, où les galeries et le jardin regorgent de telle sorte, que beaucoup montent aux arbres, se suspendent aux branches. Toutes les classes mêlées : — gueux faméliques et déguenillés, travailleurs, bourgeois, aristocrates, soldats, prêtres, femmes, enfants, dont quelques-uns continuent leurs jeux entre les jambes des promeneurs.
 
 (1) C’était une enceinte couronnée d’une terrasse, et revêtue de treillages, qui s’élevait alors comme un bosquet fleuri, au milieu du jardin.
 
@@ -242,9 +242,15 @@ On n’en peut rien faire aujourd’hui. Ils sont fous. Ils ne pensent qu’à V
 
 — Ah ça ! est-ce que c’est vrai que cette garce d’Autrichienne a foutu nos députés en prison ?
 
+4
+
 LES BANQUIERS, *faisant tinter mystérieusement leurs sacs d’argent sous le nez des gens*
 
-Creps, passe dix, trente et un, biribi. — La fortune, messieurs, caressons la fortune !
+Creps, passe dix, trente et un, biribi. — La fortune, messieurs, caressons la fortune
+
+i : I.
+
+ !
 
 [p. 18] LES MARCHANDS
 
@@ -2571,7 +2577,7 @@ Mais ce n’est pas celle de Dieu, à ce que j’entends?
 
 CLOOTS
 
-Excusez-moi, je ne puis souffrir ce coquin-là ; et c’est ce que je disais, un peu vivement peut-être, à l’abbé, qui est un honnête homme, et que j’estime. Je m’indigne qu’il y ait encore des gens, — et il y en a dans votre Assemblée, — qui pensent faire précéder le préambule de votre Constitution de cette niaiserie gothique : « En présence de l’Être Suprême », ou : « Après avoir invoqué l’assistance du Suprême Législateur de l’Univers. » Bel exorde
+Excusez-moi, je ne puis souffrir ce coquin-là ; et c’est ce que je disais, un peu vivement peut-être, à l’abbé, qui est un honnête homme, et que j’estime. Je m’indigne qu’il y ait encore des gens, — et il y en a dans votre Assemblée, — qui pensent faire précéder le préambule de votre Constitution de cette niaiserie gothique : « En présence de l’Être Suprême », ou : « ce Après avoir invoqué l’assistance du Suprême Législateur de l’Univers. » Bel exorde
 
 [p. 107] à l’émancipation de l’homme ! Alors, appelez tout de suite votre déclaration de liberté, une déclaration d’esclavage !
 
@@ -3389,6 +3395,8 @@ LUCILE
 Les lumières s’éteignent. L’aube vient.
 
 *Bruit de la foule au dehors.*
+141
+VIÎI
 
 [p. 142] CAMILLE, *après un moment*
 
@@ -3857,6 +3865,10 @@ Où donc ?
 JULIE
 
 Dans la prison.
+
+JULIE
+BEQUART
+JULIE
 
 BÉQUART
 
@@ -4456,7 +4468,11 @@ Ah ! canailles d’Allemands !
 
 LES SUISSES
 
-Jette-le par terre ! — Ces moitiés d’hommes, ces vieux restes ! — Cela croit nous faire peur !
+Jette-le par terre ! — Ces moitiés d’hommes, ces vieux restes ! — Cela croit nous faire peur
+
+181 X.
+
+ !
 
 [p. 182] BÉQUART
 
@@ -5253,7 +5269,7 @@ Il sort avec ses hommes.
 
 L’HOMME EN FACTION
 
-Regardez-moi ces empotés, ces crapauds bleus, ces Jocrisses qui mènent les poules pisser ! Parce que ça s’est donné des titres, ça prétend faire la loi à un homme libre ! Bourgeois ! Dès qu’ils sont quatre [p. 210] ensemble, ils forment des comités, ils noircissent du papier, ils veulent tout réglementer. — Montre tes papiers, qu’il dit ! — Comme si on avait besoin de leur permission, de leurs signatures, et autres simagrées, pour se défendre, quand on vous attaque ! Que chacun se garde soi-même. Est-ce pas honteux, quand on est un homme, de s’en remettre à d’autres du soin de vous défendre ! Au fond, ils voudraient bien nous faire rendre nos fusils, nous remettre sous le licou. — C’est le ventre de ma mère ! j’en retourne plus. — Et ces autres naïfs, qui crient qu’on les trahit, et qui, à la première injonction, plantent là leur barricade, par respect pour les autorités constituées, et pour ceux qui ont des quibus ! L’habitude du collier : ça ne se perd pas en un jour. C’est heureux qu’il y ait comme moi des chiens errants qui n’ont pas de gîte, et qui ne respectent rien. C’est bon : on reste là, en veille à leur place. Tonnerre ! On ne laissera pas prendre notre Paris. On a beau n’avoir rien : c’est à moi, comme à eux ; on y tient maintenant. Hier, je ne m’en souciais guère. Que me faisait cette ville, où je ne retourne pas même une niche pour m’abriter quand il pleut, et trouver ma pâtée quand j’ai faim ? Que me faisait leur bonheur ou leur malheur à tous ? — Tout est changé maintenant. J’ai ma part dans tout ce qui se fait ici ; tout est un peu à moi : leurs maisons, leur argent, leur cerveau. Il faut que je veille dessus. Ils travaillent pour moi. On est égaux, qu’ils disent, égaux et libres. Bon Dieu ! je sentais ça, mais je ne pouvais pas le dire. — Libre ! — On est gueux, on a faim, on a le ventre vide, ça ne fait rien ; on est libre. Libre ! Ça dilate la poitrine. On respire. On est un roi. On marcherait sur le monde. — Il s’exalte en parlant, et marche à grands pas. Hé là ! Je suis comme [p. 211] ivre, la tête me tourne ; je n’ai pourtant pas bu. Qu’est-ce donc ? — C’est la gloire !
+Regardez-moi ces empotés, ces crapauds bleus, ces Jocrisses qui mènent les poules pisser ! Parce que ça s’est donné des titres, ça prétend faire la loi à un homme libre ! Bourgeois ! Dès qu’ils sont quatre [p. 210] ensemble, ils forment des comités, ils noircissent du papier, ils veulent tout réglementer. — Montre tes papiers, qu’il dit ! — Comme si on avait besoin de leur permission, de leurs signatures, et autres simagrées, pour se défendre, quand on vous attaque ! Que chacun se garde soi-même. Est-ce pas honteux, quand on est un homme, de s’en remettre à d’autres du soin de vous défendre ! Au fond, ils voudraient bien nous faire rendre nos fusils, nous remettre sous le licou. — C’est le ventre de ma mère ! j’en retourne plus. — Et ces autres naïfs, qui crient qu’on les trahit, et qui, à la première injonction, plantent là leur barricade, par respect pour les autorités constituées, et pour ceux qui ont des quibus ! L’habitude du collier : ça ne se perd pas en un jour. C’est heureux qu’il y ait comme moi des chiens errants qui n’ont pas de gîte, et qui ne respectent rien. C’est bon : on reste là, et on veille à leur place. Tonnerre ! On ne laissera pas prendre notre Paris. On a beau n’avoir rien : c’est à moi, comme à eux ; on y tient maintenant. Hier, je ne m’en souciais guère. Que me faisait cette ville, où je ne retourne pas même une niche pour m’abriter quand il pleut, et trouver ma pâtée quand j’ai faim ? Que me faisait leur bonheur ou leur malheur à tous ? — Tout est changé maintenant. J’ai ma part dans tout ce qui se fait ici ; tout est un peu à moi : leurs maisons, leur argent, leur cerveau. Il faut que je veille dessus. Ils travaillent pour moi. On est égaux, qu’ils disent, égaux et libres. Bon Dieu ! je sentais ça, mais je ne pouvais pas le dire. — Libre ! — On est gueux, on a faim, on a le ventre vide, ça ne fait rien ; on est libre. Libre ! Ça dilate la poitrine. On respire. On est un roi. On marcherait sur le monde. — Il s’exalte en parlant, et marche à grands pas. Hé là ! Je suis comme [p. 211] ivre, la tête me tourne ; je n’ai pourtant pas bu. Qu’est-ce donc ? — C’est la gloire !
 
 HULIN, *sortant de la maison*
 

@@ -77,7 +77,7 @@ antisémites et des principaux nationalistes ne peuvent
 nous masquer le danger antisémite et nationaliste. Au
 contraire si les partis nationalistes, aussi mal conduits
 par des chefs rivaux, ont obtenu pourtant les résultats!
-que nous connaissons, quine voit qu'il faut que ces partis
+que nous connaissons, qui ne voit qu'il faut que ces partis
 aient à leur service des passions compactes dans des
 masses compactes. On ne fabrique pas par stratagème,
 artifice, des mouvements aussi étendus, aussi profonds,
@@ -112,7 +112,7 @@ nous avons tous entendu ou fait la leçon sur les États
 Généraux. C'était la dernière invention du genre. On
 prend successivement les États Généraux successifs
 1302, Philippe le Bel, Tours 1308, 1313, 1317, Paris 1355,
-Henri III 1588, la Ligue Paris 1593, Paris Louis XIII
+Henri III 10;6, Blois Henri III 1588, la Ligue Paris 1593, Paris Louis XIII
 1614, Robert Miron, Jean Savaron, Henri de Mesme,
 ) Louis XVI Versailles 5 mai 1789; on étudie sur pièces,
 naturellement, et l'on s'aperçoit que tous ces États Généraux avaient la même institution, les mêmes événements,
@@ -233,7 +233,7 @@ si quatre cents candidats dreyfusards, honnêtement,
 franchement, proprement, brutalement dreyfusards avaient sans relâche continué la campagne de [p. 8] démonstration que nous avons commencée, mais qu'ils ont
 abandonnée, sinon reniée, il y aurait quatre cents
 dreyfusards élus. Et la République ne se porterait
-pas aussi mal. C'est un fait que les purs dreyfusards,
+pas aussi mal. C'est un fait que les purs dreyfusards, Jaurès, Pressensé, Paul Guieysse, Vazeille, dreyfusards,
 impénitents et insolents, ont passé bien ou très bien.
 Le triomphe ne va pas aux incertains et aux faibles.
 On a fait l'amnistie; et il y avait de bonnes raisons
@@ -1166,7 +1166,7 @@ politique, un homme de parti, et ainsi même au travers des égarements la force
 
 Car telle était la force de l'Aurore, tel était le
 secret de sa persistance. Elle était pour nous le seul
-journal quine fût pas un journal de parti. Ce n'était pas
+journal qui ne fût pas un journal de parti. Ce n'était pas
 seulement le souvenir de l'affaire qui attachait à /'Aurore tant d'obscurs et de tenaces dévouements, c'était
 
 [p. 41] la continuation de l'affaire, non seulement dans l'espèce, mais de l'esprit de l'affaire, au sens profond,
@@ -1983,8 +1983,7 @@ entreprise qui frotte.
 
 Pour assurer la bonne et prompte administration de
 l'emprunt, je serai en permanence aux cahiers le mercredi et le jeudi, de huit heures à onze heures et de une
-heure à sept heures, toutes les semaines, jusqu'au
-juin.
+heure à sept heures, toutes les semaines, jusqu'au 28 juin.
 Au moment où nous mettons sous presse, nous lisons
 dans le compte rendu officiel du banquet Pressensé
 que Pressensé et Vaughan font un appel de fonds pour

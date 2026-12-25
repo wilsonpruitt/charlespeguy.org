@@ -96,7 +96,8 @@ USM TIRER du ministère
 Tout ce qu'il faut savoir de la conférence d'Algésiras,
 effet, c'est exactement quelle est la tenue civique et
 contenance militaire de la France en face du danger
-n'a point cessé de nous menacer.
+
+li n'a point cessé de nous menacer.
 Jentends dire quelquefois, — et l'on me dit que c'est
 des langages de Jaurès, — aux jeudis des cahiers
 me j'entends dire, — mais on sait de reste que les
@@ -104,7 +105,8 @@ dis des cahiers n'exercent aucune autorité de commandement ni d'entraînement s
 institution, — que les affaires du Maroc sont des affaires
 ancières. C'est ce que l'on nomme aujourd'hui un peu
 mmodément le matérialisme de l'histoire.
-l'on veut dire qu'il y a des affaires financières dans
+
+S31 l'on veut dire qu'il y a des affaires financières dans
 affaires du Maroc, cela est possible, cela est proble, cela est même sûr. Cela était sûr et acquis a
 priori, car il y a partout, aujourd'hui, des affaires financières. Mais quand on a dit cela, on n'a rien dit, justement parce qu'il y a partout, aujourd'hui, des affaires
 Justement pour cela cette proposition n'apporte plus,
@@ -156,7 +158,7 @@ quelqu'un, — nos abonnés sans aucune exception
 Nous les reproduisons exactement telles qu'elles parurent, à leur date, avec leur date. Le colonel Picquart a
 bien voulu relire ses épreuves. Nous avons très fidèlement à
 ‘reproduit la date en tête de chaque article. Quelle que soit la valeur propre de ces articles, une part capitale
-de leur valeur -de leur importance vient de la date
+de leur valeur et -de leur importance vient de la date
 “exacte où ils furent pour la première fois publiés.
 Le premier de ces articles est daté du mardi 13 juin 1905,
 ce ‘est-à-dire du moment même où venait d'apparaître la
@@ -465,7 +467,8 @@ un système de chemins de fer permettant une concentration offensive. À ces 400
 pour mobiliser notre armée de seconde ligne. Enfin,
 dans les régiments de l'Est nos effectifs sont de 90 à )
 95 hommes par compagnie, alors que les régiments
-allemands ont tous sur le pied de paix des compagnies À
+allemands ont tous sur le pied de paix des compagnies de 170 À 180 hommes. »
+
 Voilà un tableau bien sombre. Dans quelle mesure
 
 [p. 13] correspond-il à la réalité? C'est ce qu'il peut être intéressant de rechercher.
@@ -678,11 +681,13 @@ pays ardennais. Mais cette région est généralement!
 pauvre, d'un accès difficile. Les moyens de communication y sont précaires. De plus, les colonnes qui prendraient ce chemin seraient obligées de défiler à une ou
 deux journées de marche de la ligne Liége-Namur, en
 ayant leur flanc droit constamment exposé aux attaques
-des forces actives belges débouchant de ces positions
-ces forces sont loin d'être négligeables. Indépendamment des garnisons des places fortes (y compris
+des forces actives belges débouchant de ces positions retranchées.
+
+Or ces forces sont loin d'être négligeables. Indépendamment des garnisons des places fortes (y compris
 Anvers), la Belgique dispose, en effet, d'une armée
 d'opérations composée de quatre divisions d'armée dont
-l'effectif total s'élèverait, sur le pied de guerre, à
+l'effectif total s'élèverait, sur le pied de guerre, à 60 ou 80.000 hommes.
+
 Au point de vue stratégique, une armée se placerait
 dans la situation la plus délicate si elle laissait intact,
 
@@ -923,8 +928,7 @@ monture. L'effectif des yeomen est d'environ 28.000
 hommes.
 
 un Georges Picquart FENTE
-[p. 28] Enfin les volontaires, composés d'infanterie, d'artillerie à pied et de troupes spéciales (du génie, des chemins de fer, etc.) sont au nombre de 250.000, dont!
-seulement pourraient rendre quelques services.
+[p. 28] Enfin les volontaires, composés d'infanterie, d'artillerie à pied et de troupes spéciales (du génie, des chemins de fer, etc.) sont au nombre de 250.000, dont! 200.000 seulement pourraient rendre quelques services.
 C'est en somme une espèce de garde nationale au sujet
 de laquelle la commission de lord Norfolk n'est pas
 moins sévère qu'à l'égard de la milice, puisqu'elle l'a
@@ -981,7 +985,7 @@ Sans doute en cas de guerre européenne la portion
 ou pour des opérations spéciales telles qu'une expédition
 
 [p. 30] dirigée de concert avec la marine contre un port de
-fi. Elle apporterait dans de semblables actions de guerre
+guerre ennemi. Elle apporterait dans de semblables actions de guerre
 les qualités et les défauts inhérents aux armées de
 métier et, en plus, la froide obstination propre aux
 troupes britanniques.
@@ -1108,7 +1112,7 @@ pu produire l'entrain japonais et la ténacité russe
 opposés l'un à l'autre dans des combats d'une longueur
 de a Comment expliquer cette anomalie entre l'effet terrible des armes modernes et le résultat pratique obtenu ?
 FER Quand les fusils portaient efficacement à 2 ou 300 mètres; quand les canons ne commençaient à cracher la
-mitraille qu'à 4 ou mètres, les troupes marchaient
+mitraille qu'à 4 ou 500 mètres, les troupes marchaient
 à la bataille en lignes serrées ou en colonnes profondes.
 Les gens des premiers rangs voyaient distinctement
 leurs adversaires bien avant que l'on en vint aux mains.
@@ -1172,7 +1176,8 @@ enfants, ils font de droit leur service militaire dans le
 régiment qui tient garnison au lieu de leur résidence,
 
 [p. 37] ou, à défaut, dans le régiment le plus voisin. C'est une
-prime au mariage qui réjouira certainement le cœur de
+prime au mariage qui réjouira certainement le cœur de M. Piot.
+
 Quelle différence avec ce qui se passait autrefois,
 sous le second Empire, par exemple! Bien loin de favoriser le recrutement régional, on cherchait alors à
 dépayser le conscrit par tous les moyens possibles pour
@@ -1315,8 +1320,7 @@ bataille qui intéressent la galerie, mais qui donnent à
 tout le monde des idées! fausses, il vaudrait mieux se
 borner à esquisser les exercices de combat pour reporter
 toute son attention sur les épisodes qui précèdent ou
-suivent les chocs décisifs: marches, cantonnements,
-établissement d'avant-postes,
+suivent les chocs décisifs: marches, cantonnements, bivouacs, ravitaillements, établissement d'avant-postes,
 déploiements en vue du combat, etc., etc., en un mot
 
 [p. 42] toutes les opérations qui peuvent être exécutées dans «
@@ -1727,7 +1731,7 @@ Les troupes employées normalement à la couverture
 allemande comptent 50.000 fantassins, 9.000 cavaliers, et
 318 pièces d'artillerie. Pour atteindre le total fixé par
 M. de Lanessan, il faudrait donc enlever brusquement à
-leurs garnisons des troupes des 18° et 14° corps allemands, et une partie du 2° corps bavarois, qu'il serait
+leurs garnisons des troupes des 8e, 18° et 14° corps allemands, et une partie du 2° corps bavarois, qu'il serait
 fort difficile de mettre plus tard sur le pied de guerre,
 à une pareille distance de leurs centres normaux de mobilisation.
 Que ferait cette masse de 130.000 combattants sans
@@ -1833,8 +1837,7 @@ la région, tandis que les territoriaux de Verdun, de Toul,
 l'autre, à la défense de leur ville natale, les Allemands
 sont obligés de prévoir des mesures spéciales à l'égard
 des réservistes et landwehriens d'Alsace-Lorraine. Ils en
-envoient un bon nombre dans l'intérieur, tandis que de
-©Vieux Allemands » font le chassé-croisé et viennent
+envoient un bon nombre dans l'intérieur, tandis que de a ©Vieux Allemands » font le chassé-croisé et viennent
 renforcer les corps et les places de première ligne.
 C'est une raison de plus pour repousser avec énergie
 cette double affirmation, si nettement énoncée par M. de
@@ -1883,7 +1886,8 @@ Nous n'avons nul besoin d'améliorer des ouvrages
 fortifiés qui sont très suffisants; je sais bien que nous
 employons moins de cuirassements que les Allemands:
 mais la cuirasse est d'une efficacité discutable et discutée. Ses avantages les plus clairs sont ceux qu'elle
-procure, sous forme d'espèces sonnantes, à la grande
+procure, sous forme d'espèces sonnantes, à la grande industrie métallurgique.
+
 Il n'y a, d'autre part, aucune urgence à construire des
 lignes nouvelles en vue d'augmenter les facilités de la
 concentration. La situation est bonne. Il faudrait d'ailleurs peu de chose pour la rendre excellente.
@@ -1928,7 +1932,8 @@ sortir d'une ville bombardée les femmes, les enfants,
 les vieillards, les malades, puisque les souffrances
 éprouvées par ces catégories d'individus sont précisé-
 
-: [p. 62] ment une des causes qui peuvent amener une reddition.
+: [p. 62] ment une des causes qui peuvent amener une reddition. plus prompte de la place.
+
 En voici un autre:
 
 à L'emploi d'otages pris dans la population civile est parfois fort utile. En 1870-1871, le commandement allemand
@@ -2296,7 +2301,9 @@ jour. Chaque officier connaît ses notes et sait quel rang
 
 ses chefs lui assignent sur la liste des candidats au
 
-grade supérieur. Il était évident, dès lors, qu'il ne [p. 74] pourexercés dans les corps de troupe, milieux nombreux, où
+grade supérieur. Il était évident, dès lors, qu'il ne pourrait y avoir grand chose à redire aux divers choix
+
+ [p. 74] pourexercés dans les corps de troupe, milieux nombreux, où
 l'on se connaît, où les passe-droits donnent facilement
 prétexte à récriminations et à commentaires, sinon à
 réclamations. Mais si un chef dépourvu de jugement ou
@@ -2445,6 +2452,9 @@ autres la pratique des rigoureux devoirs qui forment
 l'essence du métier militaire!
 Il serait temps d'aviser.
 L'application de la nouvelle loi militaire
+
+Lundi 5 février 1906
+
 Nos anciennes PAR de métier, recrutées dans un
 milieu spécial, constituaient un monde fermé, s'organisant avec ses propres ressources. Pour compléter leurs
 effectifs, au moment d'une mobilisation, elles ne recouraient pas à l'ensemble de la nation, comme cela
@@ -2494,9 +2504,7 @@ devraient consacrer à devenir des soldats.
 
 D'après les calculs faits par des personnalités compétentes, c'est à plus de cent mille hommes que s'élève le
 
-chiffre des ordonnances, garçons de cantines et de
-
-Plus de cent mille hommes, c'est-à-dire, au bas mot, la
+chiffre des ordonnances, garçons de cantines et de mess, tailleurs, cordonniers, manutentionnaires, etc. Plus de cent mille hommes, c'est-à-dire, au bas mot, la
 moitié d'un contingent annuel, le quart de leffectif
 fourni par le service de deux ans! à
 
@@ -2625,8 +2633,7 @@ dans nos grandes écoles militaires?
 [p. 85] On eût été, d'ailleurs, plus près de la vérité en disant
 que, dans ces conditions, l'épaulette attirerait moins
 d'amateurs du genre de ce réfractaire titré dont je viens
-de citer l'exemple, et il n'y a rien là qui doive nous;
-au contraire!
+de citer l'exemple, et il n'y a rien là qui doive nous; chagriner, au contraire!
 Quoi qu'il en soit, aucun candidat au grade d'officier
 ne pourra se dispenser désormais d'aller faire ses premières armes au régiment. Mais on connaîtrait mal la
 ténacité de l'homme attaché à ses privilèges si l'on

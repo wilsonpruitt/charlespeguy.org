@@ -98,7 +98,9 @@ ce qui fut dit et fait après le départ de la commission;
 renouvellement du règne de l'oppression, des outrages
 et des massacres; le système des otages; lois et faits.
 On trouvera notamment en tête de ce cahier:
-un simple extrait de ce premier petit index alphabéet un simple extrait de cette première table analytique très sommaire.
+un simple extrait de ce premier petit index alphabétique;
+
+et un simple extrait de cette première table analytique très sommaire.
 
 CREER
 
@@ -318,7 +320,7 @@ Une société crée à Brazzaville une usine pour broyer
 des racines contenant du caoutchouc. On force les
 
 indigènes à aller chercher ces racines et à les porter
-à l'usine. Est-ce, oui ou non, la même chose qu'au;
+à l'usine. Est-ce, oui ou non, la même chose qu'au; Congo Léopoldien?
 
 Le 19 mars 1903, M. Gentil envoie à ses administrateurs une circulaire qui contient ces mots: « Je me
 baserai, pour vous noter, surtout sur les résultats que
@@ -566,7 +568,8 @@ De): à RAA
 toute préoccupation de justice et d'humanité à l'égard
 — des indigènes. Il reste responsable d'avoir projeté
 l'établissement d'une forme d'impôt qui aurait soumis
-définitivement les populations à la tyrannie rapace des
+définitivement les populations à la tyrannie rapace des Compagnies concessionnaires, (1)
+
 C'est pour ces raisons d'ordre administratif qu'il
 eût été sage de symboliser un changement de régime
 par un changement de personne. — Sauvé par les puissants concessionnaires, dont l'influence s'est exercée
@@ -624,7 +627,7 @@ Trois nouvelles justices de paix à compétence étendue
 seront créées à Fort-de-Possel (la capitale de La nou- 5,00
 . velle colonie de l'Oubangui-Chari-Tchad), à Ouesso et
 5. Le Ministre annonce un emprunt de 75 millions affecté
-. ration des voies fluviales. La métropole garantira cet Le
+. à la création de routes et de chemins de fer, à ration des voies fluviales. La métropole garantira cet Le
 
 . emprunt et aidera la colonie à en payer les annuités!
 intérêt et de remboursement. Le budget de l'État disposera en faveur de la colonie d'une somme de
@@ -737,13 +740,14 @@ indigènes apportant du caoutchouc pour l'impôt à l'administration, recevront 
 11. somme d'argent; les prix, tout à fait insuflisants, payés
 jusqu'ici à l'Etat par les Compagnies concessionnaires
 pour le caoutchouc rétrocédé, seront majorés d'une
-somme de centimes franc partout où le prix de
+somme de 50 centimes à i franc partout où le prix de
 revente du caoutchouc n'atteint pas 3 francs le kilo- nie
 — gramme; le produit de cette majoration sera intégralement versé au contribuable au moment où il apporte du )
 …. caoutchouc à l'administration. Un double résultat sera:
 … atteint: « cette rémunération constituera aux yeux de
 l'indigène une sorte de prime pour le paiement de
-l'impôt et sera de nature à faciliter la diffusion du
+l'impôt et sera de nature à faciliter la diffusion du numéraire ». (1)
+
 Le Ministre décide enfin la suppression du portage;
 obligatoire, auquel, dit-il, les indigènes « préfèrent la;
 auquel,
@@ -753,8 +757,7 @@ Niger-Bénoué-Toubouri, plus rapide, plus économique,
 et ne nécessitant pas l'emploi de porteurs humains.
 Pour le reste, l'administration aura recours à des porteurs
 « volontaires recrutés entre l'Oubangui et le Chari, aux-
-(1) Instructions Ministérielles du 11 février 1906, et discours de )
-Clémentel à la Chambre des députés (Journal officiel du #1
+(1) Instructions Ministérielles du 11 février 1906, et discours de ) M. Clémentel à la Chambre des députés (Journal officiel du #1
 approuvé cette réforme de l'impôt. Interrompant M. Clémentel, il a
 dit: « Cest le désaveu de la politique de M. Gentil. Je vous en
 félicite. » (Journal officiel du 22 février 1906, page 993):
@@ -839,11 +842,13 @@ abus monstrueux qui consistent à payer des gens avec
 des produits industriels dont ils ne peuvent faire aucune
 espèce d'usage » et que les Compagnies leur rachètent
 ensuite à vil prix. (5) Citant, à titre d'exemple, la révolte
-(1) Journal officiel du 22 février 1906, page
+(1) Journal officiel du 22 février 1906, page 916.
+
 (2) Journal officiel du 22 février 1906, page 924. — Le Ministre s'est
 borné à répondre que toutes les Compagnies prétendent avoir fait
 des plantations! Le
-(3) Journal officiel du 22 février 1906, page
+(3) Journal officiel du 22 février 1906, page 9:3.
+
 (4) Journal officiel du 22 février 1906, page 915. « C'était là, ajoute
 M. Le Hérissé, une conception absolument fausse du rôle qui:
 incombe à nos administrateurs. » (/d. page 915) et ailleurs: « Nos
@@ -857,7 +862,8 @@ colonies par M. Gentil, dans laquelle celui-ci constate
 que « les centres hostiles encore existants se trouvent!
 dans le voisinage immédiat des factoreries », ce qui
 démontre le « rôle néfaste joué par les agents commerciaux dans cette région où l'absence de tout contrôle et
-de toute autorité leur a permis de se livrer aux pires
+de toute autorité leur a permis de se livrer aux pires excès ». (1)
+
 M. Caillaux surtout, découvrant les causes profondes.!
 du mal, a montré qu' « il y a une connexité indissoluble entre le régime économique adopté dans tout le
 bassin conventionnel du Congo et le traitement des
@@ -887,8 +893,7 @@ allusion aux « graves embarras diplomatiques » et aux
 « fâcheuses surprises » qui peuvent résulter du régime
 des grandes concessions. (2)
 Ainsi, au Parlement, tous les orateurs ont signaler.
-1 les dangers du régime des grandes concessions sans
-d'appliquer le Ministre à de si grands maux unanimement constatés? M. Caillaux répond: « des demi-mesures ». (3)
+1 les dangers du régime des grandes concessions sans qu'aucune protestation s'élevât. Quels remèdes propose d'appliquer le Ministre à de si grands maux unanimement constatés? M. Caillaux répond: « des demi-mesures ». (3)
 D'abord M. Clémentel a promis de ne donner aucune
 nouvelle concession. (4) S'il était resté ministre, aurait
 Re: il tenu cette promesse? Ses successeurs se considéreront-ils comme engagés par cette parole? L'expérience
@@ -912,7 +917,8 @@ qui concerne la replantation du caoutchouc. (G) —
 réforme, l'insuflisance de cette solution:
 de Lorsque M. Lebon, Ministre des colonies, qui avait pour
 chef de cabinet M. du Vivier de Streel, aujourd'hui administrateur de six compagnies concessionnaires.
-Maurice Violette. — Parfait!
+
+M. Maurice Violette. — Parfait!
 M. Gustave Rouanet. — …..le Ministre des colonies
 d'alors n'avait-il pas prévu les nécessités du contrôle 2...;
 dE Etes-vous le premier, monsieur le Ministre, à instituer ce
@@ -987,14 +993,16 @@ M. Clémentel ne s'est pas engagé, comme il aurait dû et
 pu le faire, à modifier les Instructions Ministérielles de
 M. Guillain qui interdisent aux non-concessionnaires
 (en dépit de toute justice et en violation des traités):
-À (1) Cahier des Charges. Article
+À (1) Cahier des Charges. Article 31.
+
 (2) Voir Douzième cahier de la septième série, pages 30-72.
 (3) M. Le Hérissé lui-même et M. Hubert l'ont demandé. (Journal
 officiel du 22 février 1906, page 914, page 916,page 921) M. Le Hérissé
 a demandé à juste titre (sans obtenir aucune promesse du Ministre),
 Ne que le décret réglant les conditions du travail soit modifié: « Les
 
-garanties données aux colons furent singulièrement exagérées. »
+garanties données aux colons furent singulièrement exagérées. » (Id. page 916)
+
 (4) Cf. Félicien Caitier. Etude sur la situation de l'État Indépendant du Congo, pages 96-97.
 
 [p. 42] d'établir des factoreries sur les terrains concédés et
@@ -1016,7 +1024,8 @@ pour employer le terme le plus doux, qui est au-dessous
 de la vérité... la politique du travail forcé..., la politique
 de la mise en coupe réglée du sol d'autre part « la
 politique commerciale, la politique de liberté », poli- 4 »
-Journal officiel du 22 février 1906, page
+Journal officiel du 22 février 1906, page 916.
+
 (2) La Société du Sud-Cameroun, par une convention passée avec
 le gouvernement à la date du 19 août 1905, renonce à une concession de 81.000 kilomètres carrés, pour recevoir une propriété de
 15.000 kilomètres carrés (soit la sixième partie du territoire concédé).
@@ -1117,7 +1126,7 @@ qu'en tous cas il l'a écouté comme délégué-élu de la
 
 colonie; enfin qu'il est revenu depuis sur sa détermination, et que maintenant « l'usine est ruinée ». (2)
 
-(x) Journal officiel du 22 février 1906, page
+(x) Journal officiel du 22 février 1906, page 926.
 
 (2) Journal officiel du 22 février 1906, page 926. M. Guynet a
 
@@ -1172,17 +1181,26 @@ NE EURE Rene
 [p. 48] en vente à la librairie des cahiers
 Autour du monde, par les Boursiers de voyage de
 l'Université de Paris (Fondation Albert Kahn). —
-Pages 109-145: L'Indo-Chine Française, par FÉLICIEN
+Pages 109-145: L'Indo-Chine Française, par FÉLICIEN Challaye. — Paris, Alcan, 1904 dix francs
+
 Au Japon et en Extrême-Orient, par FÉLICIEN
 CHALLAYE. — Paris, Armand Colin, 1905..............
 Et du même auteur aux Cahiers de la Quinzaine: » Pages
 Félicien Challaye, — Courrier d'Indo-Chine, — épuisé,
 n'est plus mis en vente que dans les collections complètes de la troisième série........ 113
 — — la Russie vue de Vladivostock, journal
-— — impressions sur la vie jJaponaise.........
-— — Second courrier d'Indo-Chine, un france
+— — d'un expulsé un franc 143
+
+impressions sur la vie jJaponaise.........
+— —
+
+un franc 14?
+
+Second courrier d'Indo-Chine, un france
 — — impressions sur Java, — fragments de:
-— la France vue de Laval..... deux francs
+— journal un franc 226
+
+la France vue de Laval..... deux francs
 
 [p. 50] en vente à la librairie des cahiers Pierre Mille. — De Thessalie en Crète, — impressions de campagne avril-mai 1897, — avec 16 gravures
 hors texte, Berger-Levrault, 1898......................
@@ -1232,8 +1250,7 @@ trouvé, — jusqu'en Amérique, — quelques évêques ou
 même un cardinal, pour vanter « son œuvre de civilisation ». Car la rivalité confessionnelle portait l'élément
 catholique, au Congo, à contrecarrer les efforts des
 protestants; et ils espéraient de plus obtenir de la sorte
-un traitement de faveur, des concessions privilégiées,
-échange de leur alliance, ou de leur silence. Mais les:
+un traitement de faveur, des concessions privilégiées, eux aussi, comme l'A. B. I. R. ou la Mongalla, en échange de leur alliance, ou de leur silence. Mais les:
 missions catholiques ont été déçues. Les lecteurs de ces
 
 [p. 53] Cahiers sont, je suppose, trop indépendants pour ne pas
@@ -1294,7 +1311,8 @@ Le rapport nous édifie pleinement à cet égard et nous y
 renvoyons nos lecteurs (pages 150 à 154) pour qu'ils se fassent une idée exacte du régime établi là-bas en 1891, régime
 qui en arrive progressivement à supprimer toute liberté
 individuelle (page 152), à étouffer toute évolution et tout
-progrès économique (page 152), à instaurer les plus criants
+progrès économique (page 152), à instaurer les plus criants abus (page 153).
+
 Cette situation, la Commission ne s'en cache pas, n'a que
 trop duré, elle ne peut se continuer davantage.
 
@@ -1387,7 +1405,8 @@ a Quant à MM. de Hemptinne, Mois et Davignon, c'est sans
 doute leur grande compétence des affaires coloniales qui les
 a désignés pour collaborer à la grande œuvre régénératrice.;
 En réalité, les deux premiers y représentent les intérêts de
-1 nous assure, n'y représente que le vif désir de devenir
+la Société du Kasaï et de l'ABIR, le troisième, à ce qu'on nous assure, n'y représente que le vif désir de devenir baron.
+
 J'ignore si M. Davignon a de ces ambitions nobiliaires.
 Mais il y a un fait que je puis aflirmer: c'est que, dans
 une conversation que j'eus avec lui, M. Mois reconnut
@@ -1469,7 +1488,7 @@ Rapport de la Commission d'enquête, page
 
 [p. 60] sont obligés de vivre dans la forêt par trop petits
 
-groupes ou isolément: ils deviennent la proie des
+groupes ou isolément: ils deviennent la proie des fauves; (1)
 
 3° Pour cette récolte, on ne tient pas lieu des saisons: (
 
@@ -1506,6 +1525,8 @@ grand nombre de meurtres. (5) Les missionnaires protestants entendus ont dressé
 d'accusation, et fait comparaître devant la commission
 
 Rapport, passim.
+
+(3) Rapport, page 198.
 
 [p. 61] une multitude de témoins noirs, qui sont venus dire que
 ces agents de l'État ou des Sociétés réclament des
@@ -1649,9 +1670,9 @@ ROUE affaires étrangères, un rapport singulièrement intéressant!
 Tous les fruits appartiennent au domaine: ceux qui
 
 vendent du caoutchouc sont des voleurs; ceux qui en
-achètent sont des receleurs!
+achètent sont des receleurs! !
 
-y a plus fort: On a imposé le travail forcé aux nègres,
+Il y a plus fort: On a imposé le travail forcé aux nègres,
 auxquels on impose quarante heures de travail par mois!
 
 : Jusqu'à ma dernière interpellation, l'arbitraire le plus
@@ -1761,7 +1782,9 @@ d'engagement fixée comme suit:
 « 90 francs par homme sain et vigoureux et jugé [p. 68] immé-
 
 diatement apte au service militaire, la taille dépassant
-« 65 francs par jeune homme ayant au moins 1"35;
+« i"55;
+
+65 francs par jeune homme ayant au moins 1"35;
 15 francs par enfant mâle. Ces enfants, qui devront
 avoir une taille minimum de 1"20, devront être suffisamment
 forts pour supporter les fatigues de la route.
@@ -1839,7 +1862,8 @@ M. Van den Heuvel, ministre de la justice. — Vous vous
 dérobez de nouveau! /Bruit)
 M. Loranp. — C'est vous qui vous dérobez. {Le bruit
 continue.)
-VANDERVELDE. — L'institution de ce Domaine a permis la résurrection d'un pouvoir personnel qui fausse notre
+
+M. VANDERVELDE. — L'institution de ce Domaine a permis la résurrection d'un pouvoir personnel qui fausse notre
 organisme parlementaire.
 On allègue que l'argent du roi profite à la Belgique et que
 ses biens nous reviendront. Mais, à côté de ces cadeaux, il
@@ -2135,7 +2159,7 @@ Pierre Mille ne
 [p. 78] étaient réprimés avec la plus grande rigueur. Or, maintenant,
 il est avéré que ces abus étaient dus non pas à des
 défaillances individuelles, mais avaient pour cause le système d'exploitation intensive appliqué au Congo.
-En vain avons-nous demandé à maintes reprises la communication des jugements du tribunal de Boma; nous
+En vain avons-nous demandé à maintes reprises la communication des jugements du tribunal de Boma; on nous
 les refusait systématiquement et cela se conçoit, alors que;
 nous savons aujourd'hui que ce tribunal avait proclamé
 l'illégalité patente du système d'impôts qui sévissait au
@@ -2209,8 +2233,7 @@ M. Loranp. — Les agents touchaient des primes d'après
 le rendement des impôts. L'État Indépendant d'abord a nié;
 mais il mentait! Ces primes ont existé; elles ont été bientôt
 transformées en bons points, puis en pensions de retraite.
-J'ai parfois pu consulter des dossiers à ce sujet, maison
-ne me les laisse malheureusement pas longtemps. Cependant
+J'ai parfois pu consulter des dossiers à ce sujet, mais on ne me les laisse malheureusement pas longtemps. Cependant
 j'en ai encore un ici à la main et j'en parlerai tantôt. L'État
 Indépendant a imaginé également d'accorder à ses agents
 des points, à la fin de leur service, des « bons points
@@ -2250,7 +2273,8 @@ La politique coloniale a eu le plus souvent pour conséquence de faire la solitu
 n'a été aussi frappant qu'au Congo.
 É Il'y a les autres formes secondaires de l'impôt, mais la
 récolte du caoutchouc est le principal impôt.,
-VANDERVELDE. — L'ivoire, le caoutchouc et le copal
+
+M. VANDERVELDE. — L'ivoire, le caoutchouc et le copal
 représentent 85 o/o des exportations.
 M. Loranp. — La corvée du caoutchouc représente au
 Congo 53 o/o de l'impôt, tandis qu'elle ne représente que
@@ -2266,7 +2290,7 @@ et les innocents.;
 M. LorAnD. — Trop souvent, ces expéditions « amarrent »
 — quel abominable mot! — les femmes et les enfants et
 parfois les laissent mourir de faim, comme cela s'est
-… dans la Mongala!
+… vu dans la Mongala!
 La Commission d'enquête déclare que ces expéditions
 punitives « dégénèrent le plus souvent en massacres accompagnés de pillages et d'incendies; qu'elles dépassent donc
 toujours le but et confondent dans une même répression
@@ -2338,8 +2362,7 @@ Commission d'enquête avait proclamé hautement:
 les forêts et les terres de ses domaines
 NA, pu: À Rue,
 
-3° [p. 84] La légitimité et la nécessité d'établir l'impôt en travail;
-La légitimité et la nécessité d'appliquer la contrainte.
+3° [p. 84] La légitimité et la nécessité d'établir l'impôt en travail; 4° La légitimité et la nécessité d'appliquer la contrainte.
 Il ajouta que la Commission fondait toutes ses appréciations sur cette constatation initiale: « Toute production, tout commerce, toute vie au Congo n'est actuellement possible et ne le sera pendant longtemps encore
 qu'avec le concours de la main-d'œuvre indigène. »
 Enfin, que le rapport justifiait la contrainte au travail
@@ -2367,7 +2390,7 @@ Voici une lettre du commandant Sarrazin qui va répondre à
 A l'honorable membre:
 « Le chef Ngulu de Wangata est envoyé dans la Maringa
 pour m'y acheter des esclaves. /Nouvelles exclamations)
-; signaler les méfaits que celui-ci pourrait commettre en
+; Prière à MM. les agents de l'A. B. I. R. de bien vouloir me signaler les méfaits que celui-ci pourrait commettre en
 route. »
 Je le demande. Pouvons-nous prêter des ofliciers belges
 au Congo pour acheter des esclaves et lancer des menaces

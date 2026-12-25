@@ -26,8 +26,10 @@ la vie d'Épariste Galois »
 VII. — Arrêté d'expulsion de Galois, relevé sur les
 registres du Conseil royal de l'Instruction
 VIIL — Dernier écrou de Galois à Sainte-Pélagie..
-— Acte de décès de Galois. -/."..- COTES;
-X. — Procès-verbal de l'autopsie de Galois...,
+— 98
+
+IX. Acte de décès de Galois. -/."..- COTES;
+X. — Procès-verbal de l'autopsie de Galois..., 100
 
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce deuxième cahier le mardi 12 y octobre igo3. Le Gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Sureskes (E. Païen, administrateur), 9, rue du Pont. — 8078
@@ -433,6 +435,8 @@ M. Guillerm, maire de Tréguier, a répondu ainsi:
 [p. 15] Monsieur le ministre,
 Mesdames, :
 
+Messieurs,
+
 Je veux d'abord remercier M. Paul Guieysse du grand
 acte de générosité qu'il vient de faire en offrant, au nom
 de l'Association des « Bleus de Bretagne », le monument
@@ -455,7 +459,9 @@ abandonnée au fanatisme et à l'ignorance, et que l'esprit
 de la Révolution, l'esprit de justice et de vérité pouvait
 encore y être publiquement glorifié dans ses plus hautes
 
-. Quels exemples salutaires, quelles éloquentes leçons que
+. personnifications.
+
+Quels exemples salutaires, quelles éloquentes leçons que
 les inaugurations des statues de Hoche, à Quiberon, de
 Renan, à Tréguier!
 
@@ -572,8 +578,7 @@ forme parfaite les récits d'histoire ou les sévères études
 philosophiques, toujours pure, toujours sincère, toujours
 claire.
 
-D'autres aussi diront sa science profonde, sa surprenante érudition, la rigueur et la sûreté de sa méthode,
-encore, il est le maître, et sa place est au premier rang.
+D'autres aussi diront sa science profonde, sa surprenante érudition, la rigueur et la sûreté de sa méthode, Là encore, il est le maître, et sa place est au premier rang.
 Mais si grand que fût son génie, quelle que soit la place que
 ce génie lui a assurée parmi les gloires littéraires où
 scientifiques de ce temps, c'est par ailleurs qu'il a exercé
@@ -737,9 +742,7 @@ de ses yeux pers était franc et modeste, la tête grosse
 et ronde; le visage rasé ne manquait ni de finesse, ni
 d'expression. Il suivait à la Sorbonne les cours de littérature et de philosophie de MM. Le Clerc et Garnier;
 au Collège de France, les cours de sanscrit et d'hébreu
-de MM. Eugène Burnouf et de Quatremère. Nous nous
-pendant quelques jours,
-pas à nous lier d'une affection de plus en plus étroite.”
+de MM. Eugène Burnouf et de Quatremère. Nous nous observâmes pendant quelques jours, et nous ne tardâmes pas à nous lier d'une affection de plus en plus étroite.”
 Tous deux travailleurs acharnés, curieux de connaissances précises et de philosophie, et ouverts aux quatre
 vents de l'esprit, quoique poursuivant des directions
 ‘bien différentes: Renan, l'érudition historique et philologique, et moi-même, les sciences mathématiques et
@@ -802,6 +805,9 @@ L'expression la plus haute qu'il ait donnée à ce nouvel
 ordre de sentiments est assurément « l'Hymne de l'Acropole à Pallas Athêné rappelé dans la composition
 qui immortalise à la fois Renan et sa ville natale, sur
 la place publique de Tréguier.
+
+IV
+
 Au cours de la période actuelle de sa carrière, Renan
 ne s'abandonnait pas à la fougue indisciplinée des
 conceptions purement artistiques. Dès sa jeunesse il
@@ -1345,7 +1351,7 @@ sentiment exact du devoir que je vous ai montré comme
 le principe et le fondement de sa vie.
 
 [p. 46] « Si je venais à mourir demain, l'ouvrage, avec l'aide
-d'un bon correcteur, pourrait paraître. L'arche dupont
+d'un bon correcteur, pourrait paraître. L'arche du dupont
 qui me restait à jeter entre le judaïsme et le christianisme est établie. Dans la Vie de Jésus, j'ai essayé de
 montrer la majestueuse croissance de l'arbre galiléen
 depuis le col de ses racines, jusqu'à son sommet où
@@ -1511,7 +1517,7 @@ besoin, dans l'intérêt de leurs croyances, que je sois un
 ignorant, un esprit faux, ou un homme de mauvaise
 foi, je n'ai pas la prétention de modifier leur avis. Si
 
-cette opinion est nécessaire au repos de quelques personnes pieuses, je me ferai un véritable scrupule de les
+cette opinion est nécessaire au repos de quelques personnes pieuses, je me ferai un véritable scrupule de les désabuser. »
 
 Il s'attendait à ce que sa mort fût contée dans
 des légendes pieuses avec une grande abondance de
@@ -1639,9 +1645,7 @@ Samos. «
 O savants modernes, vous m'avez fait voir au delà
 du neigeux Olympe l'infini des univers, et dans chacune
 des poussières que foulait ma sandale, l'infini des
-atomes, astres eux-mêmes soumis aux lois
-
-les astres. Mes regards n'embrassaient que l'Attique et
+atomes, astres eux-mêmes soumis aux lois qui régissent les astres. Mes regards n'embrassaient que l'Attique et
 ses montagnes violettes où croît l'olivier. Je ne connaissais de Barbares que les Scythes. Les navires phéniciens
 mouillés au Pirée renfermaient pour moi tout le commerce du monde. J'étais législatrice. Du haut de ma
 roche sacrée, je gouvernais quelques milliers d'hommes
@@ -1789,8 +1793,7 @@ entendre à la fin de la cérémonie.
 commémoration l'étude suivante, que nous avons reçue
 de M. René Litalien, professeur au lycée de Brest; nos
 anciens abonnés, qui ont lu le vingtième cahier de la
-troisième série, Universités Populaires
-partements, se rappellent que la notice afférente à
+troisième série, Universités Populaires 1900-190 1, partements, se rappellent que la notice afférente à
 l'U. P. brestoise avait été rédigée par notre camarade,
 secrétaire de cette U. P.:
 
@@ -1942,9 +1945,7 @@ un long respect des dogmes, l'exemple de ses maîtres,
 
 le retenaient; l'incertitude des systèmes tournait à la
 
-(1) Lettres intimes, 23 mars 1842, page 86. Cf. Lettres du séminaire,
-
-février 1842.
+(1) Lettres intimes, 23 mars 1842, page 86. Cf. Lettres du séminaire, 26 février 1842.
 
 page 97. (3) Ibid., page 98. (4) Ibid.. 15 septembre 1842, page %. [p. 70] glorification de la vérité révélée; (1) si ce qu'il saisissait de la philosophie allemande le « fascinait étrangement » (2) et risquait de l'éloigner de l'Eglise, il en
 saisissait encore peu de chose, et, suivant les conseils
@@ -1965,7 +1966,11 @@ n'êtes pas chrétien! » (6) Cependant, d'après les Lettres
 comme d'après les Souvenirs, tant qu'il resta à Issy,
 c'est-à-dire tant qu'il n'aborda pas l'étude des textes.
 
-« J'aime beaucoup la manière de tes penseurs allemands, quoique: à
+«
+
+(1) Souvenirs, page 258.
+
+(2) Ibid. page 246; cf. Lettres intimes, 15 septembre 1842 J'aime beaucoup la manière de tes penseurs allemands, quoique: à
 un peu sceptiques et panthéistes. Si tu vas jamais à Koenigsbersg, je
 te charge d'un pèlerinage au tombeau de Kant. » Cf. Cognat, Cor-—
 juillet 1882.
@@ -1988,7 +1993,11 @@ choix, il jette sur le monde le regard hautain du sermonnaire; il se débarrasse
 des « occupations ordinaires des hommes (3) il
 dénonce, sans doute sur la foi de Bossuet, qu'il lit beaucoup à cette époque, le vide de la vie « des cercles et
 des salons (4) il ne saurait s'arrêter à une vie tout
-: (2) Cf. Théorie et pratique des sacrements, Paris, 1736, tome III,
+:
+
+(1) Lettres intimes, 15 septembre 1842, page 98; cf. page 116.
+
+(2) Cf. Théorie et pratique des sacrements, Paris, 1736, tome III,
 
 page 34. (3) Lettres intimes, page 117. (4) Ibid., page 99. [p. 72] extérieure, où l'homme reste « étranger à soi
 même
@@ -2019,7 +2028,7 @@ puisés à vos côtés qui m'ont conduit vers le sacerdoce. »
 [p. 73] de répandre parmi les hommes les grâces de Dieu; il
 est le serviteur de Dieu, le serviteur du « prochain ».
 Renan sent déjà qu'il n'est pas fait pour l'action, mais
-pour pensée; il est tout entier au plaisir, à la « passion », à la « fureur » (1) de la recherche et de la spéculation; il est déjà « le pur chercheur de vérité ». (2)
+pour la pensée; il est tout entier au plaisir, à la « passion », à la « fureur » (1) de la recherche et de la spéculation; il est déjà « le pur chercheur de vérité ». (2)
 C'est une anomalie singulière que le séminaire prépare
 à l'action par l'isolement; la réflexion solitaire n'a pas
 développé chez Renan le zèle de l'action sociale; la
@@ -2062,7 +2071,19 @@ lui aussi?
 Cependant, déjà, il s'inquiète. L'Église reconnaît
 comme une des marques de la vocation ecclésiastique
 
-4 [p. 75] la défiance de soi-même, la docilité d'esprit. Or Renan a
+(1) Souvenirs, page 262.
+
+(2) Lettres intimes, page 117.
+
+(3) Ibid.. page 101.
+
+4 Ibid. page 118.
+
+(5) Ibid. page 169.
+
+(6) Souvenirs, page 247.
+
+ [p. 75] la défiance de soi-même, la docilité d'esprit. Or Renan a
 au plus haut degré le sentiment des devoirs délicats
 qu'entraîne l'exercice de la raison, mais toute docilité
 lui répugne; pour l'Église, préoccupée de hiérarchie,:
@@ -2081,7 +2102,8 @@ soumission éternelle. Il vient d'éprouver, en commençant ses études philosop
 idées; il sait, puisqu'il a été tenté, qu' « on n'est pas;
 - sûr de ne pas changer de croyance à l'avenir, quelque
 certitude qu'on ait du présent et du passé comment
-pourrait-il, « sans hésiter, jurer de l'avenir de sa
+pourrait-il, « sans hésiter, jurer de l'avenir de sa pensée ». (2)
+
 Il est vrai que l'autorité à laquelle il lui faudra se
 soumettre est exercée par les représentants de Dieu
 sur la terre; sans doute il doit se remettre aveuglément entre leurs mains; mais ils méritent que sa confiance en eux soit entière; le chrétien qui se sent
@@ -2192,7 +2214,17 @@ vont les questions, renvoyant à Renan un écho plus
 précis et plus fort de ses doutes, de ses hésitations. Et
 elle ne dit pas toute sa pensée; si elle ne prévoyait
 pas beaucoup d'objections, « son langage serait probablement plus explicite encore ». (6) Elle excelle à
-(1) Retraite pour les ordinans, Paris, 1709, tome II, page
+(1) Retraite pour les ordinans, Paris, 1709, tome II, page 323.
+
+(2) Lettres intimes, page 183.
+
+(3) Ibid. pages 108-109.
+
+(4) Ibid. pages 106-107.
+
+(5) Ibid. page 99.
+
+(6) Ibid. page 127.
 
 [p. 79] ‘entrer dans les idées de son frère pour les pousser où
 peut-être elles ne seraient pas allées toutes seules. Elle
@@ -2362,7 +2394,15 @@ scientifique. Et cependant il reçoit la tonsure. C'est
 qu'il a trouvé un directeur plus agissant que le doux
 M. Gosselin. Dès son entrée à Saint-Sulpice, on l'avait
 invité à faire ce premier pas. Ses doutes, un moment
-exorcisés, étaient revenus le tourmenter. Mais si la (4) Lettres du séminaire, 6 novembre 1843.
+exorcisés, étaient revenus le tourmenter. Mais si la
+
+(1) Lettres du séminaire, 6 novembre 1843.
+
+(2) Lettres intimes, 27 novembre 1843.
+
+(3) Souvenirs, page 286.
+
+(4) Lettres du séminaire, 6 novembre 1843.
 
 [p. 85] voie était douloureuse, on lui persuadait qu'elle le
 menait vers la croyance de ses maîtres; de ces « peines
@@ -2378,7 +2418,7 @@ l'obéissance; il se décida la veille du jour de la cérémonie, et, une fois d
 qui dura peu, qu'il n'obéissait à aucune détermination
 étrangère, « suivit passivement la ligne qu'une force
 supérieure traçait devant » lui. (3) Mais, dès le jour
-4 donnait une interprétation singulièrement hardie, qu'il
+où il prenait ce premier engagement sérieux, il en donnait une interprétation singulièrement hardie, qu'il
 a attribuée plus tard à son directeur. (4) En récitant les
 paroles du psaume: Dominus pars hereditatis meae,.…
 il prenait pour son partage « cette vérité qui est le Dieu
@@ -2492,7 +2532,9 @@ quand, un peu plus tard, ses maîtres lui offriront une,
 
 offre lui paraîtra faite au futur sulpicien, il s'en défendra
 
-(1) Lettres intimes, page 176. eu de à
+(1) Lettres intimes, page 176. (2) Souvenirs, page 284.
+
+(3) Lettres intimes, page 187.
 
 [p. 89] De let exigera une réduction qui le laissera plus libre. (1)
 Mais l'Église catholique ne tend-elle pas à devenir de
@@ -2552,9 +2594,19 @@ Le moment approchait où il se croirait obligé de
 choisir, car on allait lui proposer de prendre le sous
 diaconat, le premier des ordres irrévocables. Déjà,
 a an auparavant, il y pensait avec angoisse: « O mon Dieu!
-mon Dieu! s'écriait-il, éloignez de moi ce calice (6)
+mon Dieu! s'écriait-il, éloignez de moi ce calice (5)
 
-3 [p. 91] et il prévoyait déjà que, pour le sous-diaconat comme
+(1) Lettres intimes, pages 195-196.
+
+(2) Ibid, page 197,
+
+3 Ibid. pages 204-205.
+
+(4) Ibid. page 212.
+
+(5) Ibid. page 186.
+
+ [p. 91] et il prévoyait déjà que, pour le sous-diaconat comme
 
 pour la cérémonie de la tonsure, il demanderait
 
@@ -2562,7 +2614,7 @@ un délai. Or, ses angoisses, ses doutes n'ont pas
 
 cessé; et pourtant voilà qu'il lui faut « insérer son
 
-À ‘veut se déterminer cette fois que par une « certitude
+action dans la décision de sa destinée »; (1) il ne ‘veut se déterminer cette fois que par une « certitude
 absolue, résultat non d'influences étrangères ou des
 
 circonstances, mais d'une conviction intime, d'une
@@ -2584,7 +2636,21 @@ prudence lui défendrait de choquer, quand même la
 
 probité ne lui commanderait pas envers eux la reconnaissance ». (6) Comme au temps d'Issy, l'espoir renaît
 
-chez Henriette; à ce retour d'indécision, à cette [p. 92] hypo-
+chez Henriette; à ce retour d'indécision, à cette hj-po-
+
+(1) Lettres intimes, 13 février i&io, page 207.
+
+(2) Ihid. pages 208-209.
+
+(3) Cognât. Correspondant, 25 décembre 1882.
+
+(4) Lettres intimes, page 209.
+
+(5) Ibid. premier décembre 1844, page 205.
+
+(6) Ibid. 13 février 1815, pages 211, 213.
+
+ [p. 92] hypo-
 
 thèse d'un recul possible, elle comprend que son frère
 se dégage enfin, elle va l'y aider de toute son autorité.
@@ -2611,7 +2677,14 @@ Il a mis les affirmations du catholicisme à l'épreuve de
 la critique « psychologique et historique ». (5) Histori- » quement, l'Église a constitué le christianisme en tirant
 . desÉcritures ses mystères, ses dogmes, ses sacrements.:
 et (1) Lettres intimes, page 217. « «
-11: (5) Souvenirs, page 407, lettre à l'abbé Cognat, 11 septembre 1846.
+
+(2) Ibid. pages 219-220.
+
+(3) Ibid. page 221.
+
+(4) Ibid. 11: avril 1845, page 226.
+
+(5) Souvenirs, page 407, lettre à l'abbé Cognat, 11 septembre 1846.
 
 [p. 93] Ni … Pourelle, l'histoire de ses dogmes, depuis le concile de
 Jérusalem jusqu'à celui du Vatican, c'est celle d' « un
@@ -2637,27 +2710,28 @@ renouvelé, vit sur les raisonnements naïfs des premiers
 (2) Vincent de Lérins, Commonitorium peregrini,
 (3) Jangey, Dictionnaire apologétique de la foi catholique, article
 Dogme catholique.
-(4) R. P. de la Barre, S. J., La vie du dogme catholique (Étude [p. 94] chrétiens ou des anciens juifs. Pour Renan au contraire, les mystères et les dogmes ne sont qu'une
+(4) R. P. de la Barre, S. J., La vie du dogme catholique (Étude religieuses. S. J. 5 mai 1899).
+
+ [p. 94] chrétiens ou des anciens juifs. Pour Renan au contraire, les mystères et les dogmes ne sont qu'une
 « mythologie » (x) qui tombe devant la critique, une
 construction élevée par des âmes obscures ou mystiques; les sacrements et le culte ne dérivent des Évangiles que par une série de « suppositions gratuites (2). Lies
 3 et forment un singulier travestissement « d'une institution qui ne devait avoir aucune forme extérieure ». (3)
 Telles sont les certitudes qui s'imposent maintenant à
 l'esprit libéré de Renan; et, quel que fût pour lui le
 charme du passé, « tout a dû céder à la perception de
-la vérité ». (4) Jésus seul est resté debout, le « Jésus de
-si beau, si pur, si calme …
-sa souffrance ». (6) Les paraboles prêchées sur les chemins de Galilée ou sur le lac de Tibériade, le sermon
+la vérité ». (4) Jésus seul est resté debout, le « Jésus de l'Évangile, si beau, si pur, si calme … (5) « si idéal en sa souffrance ». (6) Les paraboles prêchées sur les chemins de Galilée ou sur le lac de Tibériade, le sermon
 sur la Montagne, la nuit douloureuse de Gethsémani,
 tels sont, tels seront toujours les articles du Credo de Life
 Renan. C'était bien celui qu'il retrouvait chez les philosophes allemands, en particulier chez celui qui lui était
-le plus familier, Herder. (7) Dans cet « homme _.
-peuple » qui prêcha « le royaume de Dieu », Herder
+le plus familier, Herder. (7) Dans cet « homme _. du peuple » qui prêcha « le royaume de Dieu », Herder
 admire « l'humanité la plus touchante il oppose
 comme Renan la religion de Jésus, c'est-à-dire « sa charité vivante », « son amour des hommes » au « culte
 irréfléchi de sa personne et de sa croix il montre
 dans la formation et l'organisation de l'Église la corsa (2) Souvenirs, page 284. Do:
 PEN (3) Herder, Philosophie de l'histoire, XVII, 1. 2 AFAUESS
-yes (4) Lettres intimes, page 228. NE
+yes (4) Lettres intimes, page 228. (5) Ibid. page 225.
+
+(6) Souvenirs, page 309.
 (7) Herder, Philosophie de l'histoire, livre XVII.
 
 [p. 95] ruption de tous les enseignements du Christ, « impur
@@ -2683,7 +2757,23 @@ doute; et, torturé, il s'écrie: « Et pourtant ils vous
 disent qu'il faut admettre tout cela, qu'on n'est pas
 catholique sens cela. O mon Dieu, mon Dieu, que faut-il être donc?.. » (10)
 (1) Lettres in limes, page 228. (2) 1862, leçon d'ouverture au Collège de France.
-- (6) Souvenirs, page 309, lettre à Liart, du 22 mars 1845.
+-
+
+(3) Lettres intimes, page 228.
+
+(4) Souvenirs, page 311.
+
+(5) Lettres intimes, page 22,').
+
+(6) Souvenirs, page 309, lettre à Liart, du 22 mars 1845.
+
+(7) Lettres intimes, page 214.
+
+(8) Ibid. page 22.').
+
+(9) Ihiit. page 21.').
+
+(10) Ibid. page 229.
 
 [p. 96] A cette question, sa sœur va répondre. Maintenant
 que le problème et sa solution sont nettement posés, le
@@ -2710,6 +2800,16 @@ enseignement; maintenant que le devoir lui commande
 de renoncer à l'Église, il ne lui reste plus que l'enseignement laïque. Qu'il poursuive ses études dans les »
 langues orientales, qu'il entre à l'École Normale,
 comme le lui conseille un de ses maîtres, (5) ou qu'il
+
+(1) Lettres intimes, page 235.
+
+(2) Ibid. page 261.
+
+(3) Ibid. page 239; cf. page 277.
+
+(4) Ibid. page 239.
+
+(5) Ibid. page 240.
 
 [p. 97] enseigne au petit séminaire Saint-Nicolas, sa vie ne
 reprendra jamais le caractère ecclésiastique. Il a mis
@@ -2765,7 +2865,11 @@ la mienne, du seul bonheur que la terre puisse me #7)
 donner. » (4) Et presque au même moment Renan lui
 écrivait un billet désolé: sa mère avait été très affectée
 (1) Souvenirs, pages 318-319, lettre du 6 septembre 1845.
-(2) Ibid., pages 320-321, même lettre; cf. Lettres intimes, page
+(2) Ibid., pages 320-321, même lettre; cf. Lettres intimes, page 303.
+
+(3) Lettres intimes, pages 257-258.
+
+(4) Ibid. page 289.
 
 [p. 99] LE peu qu'il lui avait laissé entrevoir; « Mon Dieu!
 dans quel filet tu m'as conduit! » s'écriait-il en se sou- A
@@ -2826,7 +2930,7 @@ expliquent son évasion définitive de l'Église romaine.
 tempérament d'audacieux « chercheur de vérité sont.
 les tendances essentielles qui se font jour très tôt, dès
 que sa personnalité se dégage de l'autorité de ses premiers maîtres. Mais la critique proprement philosophique, qui s'éveilla la première, ne joua qu'un rôle ce
-Heu secondaire et passager dans cette lutte; l'opposition de se
+Heu secondaire et passager dans cette lutte; l'opposition de (1) Souvenirs, page 321.
 (2) Lettres intimes, page 317.: CES l'esprit libéral et de l'Église autoritaire n'a eu elle-même qu'un temps le premier rang ; la victoire finale est bien celle de la critique historique des livres sacrés, et non de la critique métaphysique des dogmes ; si, dans ses lettres à sa sœur, Renan n'a pu que l'indiquer, (i) il l'a indiqué nettement; il n'a pas considéré le christianisme comme un système de doctrines, mais comme a un point liistorique important » ; (2) et ce n'est pas quarante ans après qu'il l'a écrit, pour se composer une attitude devant la postérité; c'est au moment même où la crise venait de se dénouer. ('3) Son « éloignement de l'orthodoxie » (4) n'est pas le dernier acte de son éducation théologique, mais le premier, et le plus décisif, de sa carrière d'historien.
 
 René Litalien

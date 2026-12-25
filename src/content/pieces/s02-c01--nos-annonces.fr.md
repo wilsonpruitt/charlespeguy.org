@@ -55,6 +55,15 @@ difficulté.
 École de Morale, École sociale, École de Journalisme
 
 rue de la Sorbonne, à Paris
+
+LES COURS ONT OUVERT LE 13 NOVEMBRE 1900
+
+ADMINISTRATEURS
+
+FÉLIX Algan. — Charles Guieysse. — Georges Sorel
+
+CONSEIL DE DIRECTION
+
 Président: Émile Boutroux, de l'Institut
 MM. FÉLIX Alcan, éditeur. — Aulard, professeur à la Faculté des lettres de l'Université de Paris. — G. Belot, membre
 du Conseil supérieur de l'instruction publique, professeur
@@ -76,8 +85,7 @@ premier cahier de la deuxième série
 [p. 32] de Paris. — DARLU, maître de conférences à l'École normale de Sèvres. — Dauriac, professeur honoraire à la
 Faculté des lettres de l'Université de Montpellier. —
 Deherme, directeur de la Coopération des Idées. — Éme
-Ducraux, directeur de l'Institut Pasteur. — Dumay, administrateur de la Bourse du Travail. — Espinas, professeur à la Faculté des lettres de l'Université de Paris. —
-Fouillée, de l'Institut. — Henry Fouquier, journaliste.
+Ducraux, directeur de l'Institut Pasteur. — Dumay, administrateur de la Bourse du Travail. — Espinas, professeur à la Faculté des lettres de l'Université de Paris. — Arthur Fontaine, directeur du Travail. — Alfred Fouillée, de l'Institut. — Henry Fouquier, journaliste.
 — EUGÈNE FoURNIÈRE, député. — Charles Gide, professeur à l'Université de Montpellier, chargé de cours à la
 Faculté de droit de Paris. — Edmond Goudchaux, membre
 du Conseil de surveillance de l'Assistance publique
@@ -126,15 +134,15 @@ géographie.
 
 [p. 34] premier cahier de la deuxième série
 
-1. Éducation morale: traditions et tendances de l'Univer-
+1. Éducation morale: traditions et tendances de l'Univer- : M. (1), professeur.
 
 2, Conditions et moyens de l'éducation morale: M. DarLu,
 maître de conférences à l'École normale de Sèvres.
 
 3. Les agents de l'éducation morale: M. BERNÈS, professeur de lycée.
 
-4. L'éducation morale par les classes: Classes élémentaires et primaires. Rôle de la femme dans les classes
-M. Kortz, proviseur du lycée Montaigne. — En grammaire: M. Clairin, professeur de lycée. — c) En lettres
+4. L'éducation morale par les classes: a) Classes élémentaires et primaires. Rôle de la femme dans les classes
+M. Kortz, proviseur du lycée Montaigne. — b) En grammaire: M. Clairin, professeur de lycée. — c) En lettres
 sciences: M. Bioche, professeur de lycée. —f) En philosophie: M. MArAPERT, professeur de lycée.
 
 5. Y a-t-il lieu de faire des conférences spéciales de
@@ -158,7 +166,7 @@ LA VIE DE FICHTE
 M. Xavier Léon, directeur de la Revue de métaphysique
 et de morale
 
-l'éducation de famille. — A Meissen: l'instruction primaire chez
+l'éducation de famille. — b) A Meissen: l'instruction primaire chez
 le pasteur Krebel. — c) A Schulpforta: la vie et les années de
 collège. — d) A Iéna: l'étudiant en théologie.
 
@@ -168,34 +176,34 @@ présenté au public, à la première leçon du jeudi 15 novembre, par
 M. le président Croiset. — Ce suppléant était M. Lévy-Bruhl.
 
 [p. 35] II. Le premier séjour en Suisse, 1788-1790. — a) Le préceptorat
-dans la famille Ott. — La vie et les amis de Fichte à Zurich. —
+dans la famille Ott. — b) La vie et les amis de Fichte à Zurich. —
 c) Le roman d'amour de Fichte avec Jeanne Rahn.
 
-II. recherche d'une carrière, 1790-1791. — a) Le départ de
-Zurich; le séjour à Leipzig. — La révélation de la philosophie de
+II. La recherche d'une carrière, 1790-1791. — a) Le départ de
+Zurich; le séjour à Leipzig. — b) La révélation de la philosophie de
 Kant: conversion de Fichte au Kantisme. — c) Les projets de retour
 et de mariage; une cruelle déception.
 
-IV. La vocation philosophique, 1191-1193. — a) Le voyage en Pologne. — Le séjour à Kænigsberg; les premières relations avec
+IV. La vocation philosophique, 1191-1193. — a) Le voyage en Pologne. — b) Le séjour à Kænigsberg; les premières relations avec
 Kant; le premier écrit philosophique: la critique de toute révélation. — c) Le préceptorat chez le comte de Cracow, à Dantzig.
 
 V. Le retour en Suisse, 1793. — a) Mariage de Fichte et voyage de
-noces. — Les écrits sur la liberté de penser et sur la Révolution
+noces. — b) Les écrits sur la liberté de penser et sur la Révolution
 française.
 
 VI. La chaire d''Iéna, 1794-1795. — a) Appel de Fichte à la succession de Reinhold, à Iéna; les relations de Fichte; ses premiers
-succès. — Le cours sur la théorie de la science et les conférences
+succès. — b) Le cours sur la théorie de la science et les conférences
 morales. — c) L'opposition du parti clérical aux conférences du
 dimanche. — d) La dissolution des associations, des « ordres »
 d'étudiants et la retraite de Fichte à Osmanstadt.
 
-VII. chaire d'Iéna (suite), 1795-1798. — a) Le retour à Iéna; la
+VII. La chaire d'Iéna (suite), 1795-1798. — a) Le retour à Iéna; la
 période de la grande production philosophique (les théories de la
 science, du droit, de la morale). — b Les principes de la religion de Fichte et l'accusation d'athéisme.
 
-VIII. Le premier séjour à Berlin, 1799-1807. — L'exil: départ
+VIII. Le premier séjour à Berlin, 1799-1807. — a) L'exil: départ
 d'Iéna; visite à Berlin; le cercle des amis de Fichte; la brouille
-avec Kant. — Le voyage à Iéna et l'installation définitive
+avec Kant. — b) Le voyage à Iéna et l'installation définitive
 - Berlin; les travaux de Fichte; ses projets; sa brouille avec Reinhold
 et Schelling. — c) Nomination de Fichte à l'Université d'Erlangen.
 
@@ -204,7 +212,7 @@ et Schelling. — c) Nomination de Fichte à l'Université d'Erlangen.
 IX. Les discours à la nation allemande, 1807-1808.
 
 X. Le deuxième séjour à Berlin, 1808-1814. — Le plan de l'Université idéale; le rectorat de Fichte à l'Université nouvelle de Berlin;
-professorat. — La guerre de 1812. Les derniers actes du penseur.
+professorat. — b) La guerre de 1812. Les derniers actes du penseur.
 Sa maladie et sa mort.
 
 LES DOCTRINES DE HAINE
@@ -213,6 +221,9 @@ M. Anatole Leroy-Beaulieu, de l'Institut
 Introduction. — L'antisémitisme. — L'antiprotestantisme. — L'anticléricalisme, — Conclusion.
 L'OBLIGATION MORALE ET LA COUTUME
 M. L. Marillier, maître de conférences à l'École des
+
+Hautes Etudes
+
 I. L'habitude et la tradition. — II. La loi et la contrainte sociale.
 — II. La suggestion et l'imitation sociales. — IV. La morale obligatoire et la morale idéale.
 
@@ -416,8 +427,11 @@ La succession intestat et les testamentaires. — Vues et sentiments qui, dans l
 idées du législateur? — Réformes à proposer pour mettre la loi sur
 les successions en accord avec les tendances de notre époque, avec
 la logique et avec le principe fondamental de la responsabilité individuelle. — Concordance à établir entre la réforme du droit successoral et la réforme de l'éducation.
-DOCTRINES SOCIALES CATHOLIQUES
-ancien capitaine d'artillerie
+DOCTRINES SOCIALES CATHOLIQUES Le R. P. Maumus
+
+L'ÉVOLUTION VERS LA PAIX
+
+M. Gaston Mocii, ancien capitaine d'artillerie
 1. La guerre à travers les âges. Sa prétendue nécessité (point de
 vue moral et point de vue politique). — 2. Première phase de l'évolution: la pacification par extension de l'aire de sécurité (formation
 des nations actuelles). Aboutissant: la paix armée (ou anarchie internationale). — 3. Situation actuelle. — Coût de la paix armée et d'une
@@ -477,7 +491,11 @@ l'année.
 
 teur au Temps.
 
-1. [p. 43] — L'évolution de la presse anglaise. — M. PrErRRE Mure,
+1. [p. 43] — II. — HISTOIRE DE LA PRESSE
+
+1. —
+
+L'évolution de la presse anglaise. — M. PrErRRE Mure,
 rédacteur au Temps.
 
 2. — La Presse sous la Restauration. — M. Lucien Maury,
@@ -491,7 +509,7 @@ leurs conséquences. — Le journal à bon marché; le roman-feuilleton.
 — La presse politique sous les ministères Thiers et Guizot. — La
 presse religieuse. — La presse socialiste.
 
-4. — Histoire de la Presse sous le Second Empire (sept
+4. — Histoire de la Presse sous le Second Empire (sept leçons). — M. Félix Léveillé, publiciste.
 
 Situation de la presse, lors de l'élection du prince Louis-Napoléon
 à la présidence de la République. — Lois restrictives de 1849 et 1850. — Coup d'Etat du 2 décembre 1851: ses conséquences. — Journaux
@@ -510,8 +528,7 @@ Il. — LES PRESSES ÉTRANGÈRES
 1. — La Presse russe. —M. André Tridon, attaché à l'agence
 Havas.
 
-1. Caractères généraux et législation de la presse russe. — 2 et
-Ses principaux journaux.
+1. Caractères généraux et législation de la presse russe. — 2 et 3. Ses principaux journaux.
 
 2. — La Presse américaine. — M. Louis Vigouroux, député.
 Leçon d'ouverture: Interview du professeur John French
@@ -520,6 +537,10 @@ Johnson.
 
 [p. 44] Comment se rédige un journal américain. — L'information à outrance. — Reportage et coup de télégraphe. — Une conséquence de
 la guerre hispano-américaine.
+
+IV. — LÉGISLATION DE LA PRESSE
+
+M.
 
 ANTONIN BERGOUGNAN, avocat à la Cour d'appel de
 
@@ -582,16 +603,14 @@ toutes les personnes qui en font la demande, sous les
 conditions suivantes
 Inscription au secrétariat;
 
-Versement d'un droit d'inscription général de
-francs, et d'un droit d'inscription spécial de 10 francs
+2° Versement d'un droit d'inscription général de 20 francs, et d'un droit d'inscription spécial de 10 francs
 par section. Ce droit est réduit de moitié pour les étudiants, les professeurs et les maîtres de toute catégorie. (1)
 
 ARTICLE 11. — Recevront le titre de membres fondateurs
 1° Les professeurs qui auront enseigné pendant les
 deux premières années de la fondation de l'École;
 
-Toute personne ayant fait à l'École un don de
-francs au moins. Les membres fondateurs ont droit
+2° Toute personne ayant fait à l'École un don de 500 francs au moins. Les membres fondateurs ont droit
 
 (1) Cette inscription donne droit à l'usage gratuit de la bibliothèque
 et de la salle de lecture (journaux, revues, etc.).
@@ -763,8 +782,7 @@ diffusion, à travers les intelligences, des principes
 les plus sûrs et les plus efficaces. C'est là une
 troisième tâche impliquée, comme les deux premières, dans l'objet que nous avons défini.
 
-Pour satisfaire à ce triple besoin, l'École des
-distinctes: École de Morale, École sociale proprement dite, École de Journalisme.
+Pour satisfaire à ce triple besoin, l'École des Hautes Etudes sociales comprend trois écoles distinctes: École de Morale, École sociale proprement dite, École de Journalisme.
 
 L'École de Morale étudie, par rapport au temps
 et aux conditions présentes, ces questions fondamentales du juste et de l'injuste, de l'honnête et du
@@ -895,8 +913,7 @@ sociales le sont, en outre, par la croyance à la nécessité et à l'eflicacit�
 
 Quelle est aujourd'hui l'autorité qui peut s'imposer
 
-[p. 58] au nom du fait, de la tradition ou du sentiment?
-problèmes qui nous pressent seront insolubles si l'on
+[p. 58] au nom du fait, de la tradition ou du sentiment? Les problèmes qui nous pressent seront insolubles si l'on
 ne consent à en demander la solution qu'à la force
 ou à l'autorité. Pourtant on ne peut se désintéresser
 de ces questions. Il est incontestable que, par suite
@@ -923,8 +940,7 @@ comme vrai.
 
 A ce double caractère, enseignement surtout pratique, recherche absolument libre mais scrupuleusement scientifique, l'École, si le vœu de ses
 professeurs est entendu, en joindra un troisième
-la participation sérieuse et suivie de l'auditoire
-l'étude des questions traitées. Cette école ne s'appelle pas École des sciences sociales, mais bien
+la participation sérieuse et suivie de l'auditoire à l'étude des questions traitées. Cette école ne s'appelle pas École des sciences sociales, mais bien
 École des études sociales, parce qu'en ces matières
 peu de principes sont assez établis pour pouvoir
 être enseignés professo. Il est nécessaire que
@@ -1457,7 +1473,7 @@ journalisme actuel, de la presse contemporaine, montrera
 ce qu'est le classement des partis. Tous ceux qui connaissent
 M. Seignobos savent ceci: c'est que s'il y a quelqu'un qui
 peut jouer, dans le monde politique actuel, le rôle que Le
-Sage a donné dans le Diable boiteux à Asmodée, c'est certainement
+Sage a donné dans le Diable boiteux à Asmodée, c'est certainement M. Seignobos.
 
 L'histoire des presses étrangères sera partagée entre
 M. Pierre Mille, qui a fait ses preuves sur ce point, et qui

@@ -23,7 +23,11 @@ ocrSource: "Archive.org s12cahiersdelaqui01pg leaves 283-363, vision re-OCR (Son
 
 Ma grand mère, Marie, Philippe, Aimée, Huë de Montaigu (1) était la dernière venue d'une famille de vingt et un enfants. Lourde charge pour un petit hobereau de province! Il semble que ses frères aient été comme elle très remarquables par l'énergie et l'activité. Les aînés s'en allèrent chercher fortune à Saint-Domingue et réussirent à souhait dans leurs entreprises. L'un d'eux avait gagné, dit-on, soixante mille livres de rentes. Mais tous furent massacrés dans la révolte des noirs.
 
-Je n'ai pas connu mon grand père Louis de Tucé, mais à en juger d'après son portrait, c'est lui qui légua [p. 16] à ma mère et à mon frère Fernand les belles proportions du corps, la grâce du visage et l'élégance de la tournure, qualités précieuses, surtout lorsqu'elles sont unies à la bienveillance, à la loyauté et à la bravoure.
+Je n'ai pas connu mon grand père Louis de Tucé, mais à en juger d'après son portrait, c'est lui qui légua
+
+(I) Née en 1:96.
+
+ [p. 16] à ma mère et à mon frère Fernand les belles proportions du corps, la grâce du visage et l'élégance de la tournure, qualités précieuses, surtout lorsqu'elles sont unies à la bienveillance, à la loyauté et à la bravoure.
 
 Louis aurait pu aspirer à la main des plus riches héritières du Vendômois, mais il leur préféra mademoiselle Aimée de Montaigu, et il eut raison. Celle-ci, à défaut d'une grosse dot, avait de l'intelligence et du cœur. La suite de ce récit en donnera la preuve.
 
@@ -98,7 +102,7 @@ Mademoiselle Mélite de Tucé me prie de vous répondre pour elle, et j'accepte 
 
 [p. 21] Votre tante est à peu près telle que vous l'avez laissée. Sa santé n'est ni forte ni florissante. Il y a de temps en temps quelques indispositions légères, mais aucune ne l'a forcée à garder le lit ou la chambre, même un seul jour. Mais mademoiselle de Tucé est devenue très sensible, très impressionnable. Elle l'a toujours été, mais moins qu'elle ne l'est maintenant, quoique je ne m'aperçoive pas qu'il y ait de changement depuis votre départ. La moindre contrariété lui fait beaucoup de peine. Elle pleure, elle se décourage, elle se rend ainsi malade. Malheureusement, il y a de petites contrariétés domestiques dont je ne puis pas toujours la préserver. Elle a deux filles qui ne sont pas ce qu'il faudrait (l'abbé voulait remplacer ces fidèles servantes). Adèle surtout l'exerce beaucoup avec sa mauvaise tête. Quand sa mauvaise humeur la prend, c'est tout une tempête d'insolences, tempête qui, comme la révolution de Juillet, dure trois jours, ou à peu près; et cela revient plus souvent que tous les mois. Déjà plusieurs fois, je me suis proposé pour mettre le holà : mais alors, mademoiselle de Tucé se laisse attendrir de compassion et, dans la crainte que cette pauvre fille ne devienne tout à fait malheureuse, elle ne peut consentir à me laisser faire ou dire ce qui serait nécessaire pour faire entendre raison. Je suis donc réduit à faire des représentations, qui ne suffisent point, quelque justes qu'elles soient, vis-à-vis d'une personne qui, déraisonnant parfois complètement, ne peut être bien conduite que par autorité. Voilà, madame, ce qui fait le plus de mal à votre tante, dans ce moment-ci.
 
-Tout ce mois, nous allons avoir nombreuse compagnie; c'est vendredi prochain que nous arrivent madame d'Augustin et madame de Villedieu, avec son fils et avec deux de ses demoiselles... Il en résultera bien quelques embarras pour votre tante. Néanmoins, il est possible que cela ne lui fasse pas de mal. Mais il est regrettable pour elle que vous ne soyez pas au Mans. Vous lui eussiez été dans cette circonstance d'un grand secours. Elle se serait souvent adressée à vous, avec amitié et confiance, pour occuper et distraire sa société. Car elle ne cesse de me répéter : « Louise était devenue pour moi
+Tout ce mois, nous allons avoir nombreuse compagnie; c'est vendredi prochain que nous arrivent madame d'Augustin et madame de Villedieu, avec son fils et avec deux de ses demoiselles... Il en résultera bien quelques embarras pour votre tante. Néanmoins, il est possible que cela ne lui fasse pas de mal. Mais il est regrettable pour elle que vous ne soyez pas au Mans. Vous lui eussiez été dans cette circonstance d'un grand secours. Elle se serait souvent adressée à vous, avec amitié et confiance, pour occuper et distraire sa société. Car elle ne cesse de me répéter : « M Louise était devenue pour moi une véritable amie. C'est
 
 [p. 22] « un malheur pour moi, qu'elle soit si loin (1) et pour si « longtemps. »
 
@@ -229,7 +233,7 @@ Madame Milliet n'en voulut aucunement à sa tante, qui n'était pour rien dans c
 
 [p. 29] conseil de famille que je lui avais envoyé, prit l'engagement de faire sortir l'abbé, ce qui s'exécuta peu de jours après. M. Lottin était alors Secrétaire général de l'Évêché et Grand Vicaire. Monseigneur le cassa de ces charges. (1)
 
-Mais l'abbé trouva moyen de nous jouer un autre tour, il prit chez lui mademoiselle de Tucé, et lorsque l'Évêque eut enjoint l'ordre de la reconduire chez elle, il la cacha dans un couvent. »
+Mais l'abbé trouva moyen de nous jouer un autre tour, il prit chez lui mademoiselle de Tucé, et lorsque l'Évêque lui eut enjoint l'ordre de la reconduire chez elle, il la cacha dans un couvent. »
 
 A la fin de 1847, madame de Tucé écrivait à sa fille :
 
@@ -546,7 +550,7 @@ Mon cher Paulo,
 
 ## la maison m'appartient, je le ferai connaître
 
-[p. 50] le jeudi à Bélème, mais en nous faisant dire qu'il était inutile de venir la retrouver. Cependant le vendredi, nous retournions dans les fermes de la Ferté et Noémi continua sa route jusqu'au Mans pour voir comment elle était. Elle la trouva fort malade et me l'écrivit de suite, mais l'adresse était mal mise et la lettre ne me parvint point. Ce ne fut qu'hier à la Ferté que je trouvai une seconde lettre qui m'apprit l'état dans lequel se trouvait maman. Je pris immédiatement le chemin de fer et arrivai ici. Il faut maintenant que la maladie suive son cours. Heureusement maman est forte et j'espère qu'elle s'en tirera. M. Vallée trouve un peu d'amélioration dans son état. Vous voyez, mes pauvres enfants, que j'ai des tourments de toute nature : il en est toujours ainsi quand je vous quitte.
+[p. 50] le jeudi à Bélème, mais en nous faisant dire qu'il était inutile de venir la retrouver. Cependant le vendredi, nous retournions dans les fermes de la Ferté et Noémi continua sa route jusqu'au Mans pour voir comment elle était. Elle la trouva fort malade et me l'écrivit de suite, mais l'adresse était mal mise et la lettre ne me parvint point. Ce ne fut qu'hier à la Ferté que je trouvai une seconde lettre qui m'apprit l'état dans lequel se trouvait maman. Je pris immédiatement le chemin de fer et arrivai ai ici. Il faut maintenant que la maladie suive son cours. Heureusement maman est forte et j'espère qu'elle s'en tirera. M. Vallée trouve un peu d'amélioration dans son état. Vous voyez, mes pauvres enfants, que j'ai des tourments de toute nature : il en est toujours ainsi quand je vous quitte.
 
 Mais il faut que je garde une petite place pour causer avec ton père :
 

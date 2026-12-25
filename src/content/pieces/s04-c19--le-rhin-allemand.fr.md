@@ -134,7 +134,7 @@ s'empêcher de protester. Dans la préface (2) de
 1815-18/0 il disait aux Allemands: « IL n'est personne de ce côté du Rhin qui désire plus sincèrement
 votre amitié; mais si pour l'obtenir il s'agit de laisser
 éternellement à vos princes, à vos rois absolus le pied
-sur notre gorge, et de leur abandonner pour jamais À
+sur notre gorge, et de leur abandonner pour jamais (1) Edgar Quinet. — Œuvres complètes en 30 volumes (Hachette) tome XIV, page 205.
 (2) Datée du 15 novembre 1840.
 
 [p. 8] dans Landau, dans Luxembourg, dans Mayence les
@@ -165,7 +165,8 @@ Le Journal des Débats écrivait: « La France, s'il le
 (1) Edgar Quinet. — Œuvres, tome XIV, page
 6 (2) En 1830, le ministère de Polignac avait secrètement prié la
 Russie de l'aider à rentrer en possession des provinces rhénanes.
-juillet 1840.
+
+(3) 28 juillet 1840.
 
 [p. 9] faut, défendra seule l'indépendance de l'Europe; pour
 cette cause qui est celle de la civilisation contre la barbarie, de la liberté contre le despotisme, nous épuiserons
@@ -192,7 +193,8 @@ par une majorité, il se trouvait bien de détourner, de
 distraire l'attention publique. Il méconnut ses talents.
 À fréquenter Bonaparte il se crut prèt pour l'imiter.
 Jugeant la guerre inévitable il prépara des plans de
-juillet 1840.
+
+(1) 31 juillet 1840.
 (2) Debidour. — Histoire diplomatique de l'Europe, tome page
 
 [p. 10] campagne. On le trouvait couché à plat ventre sur des
@@ -207,7 +209,8 @@ crée 12 nouveaux régiments d'infanterie et 5 de cavalerie. Le 21 septembre il 
 pour le matériel et l'effectif. Enfin il ordonnance un
 autre crédit supérieur à 100 millions pour commencer
 immédiatement à construire les fortifications autour de
-Paris. La Chambre légitima plus tard cette dépense par
+Paris. La Chambre légitima plus tard cette dépense par 237 voix contre 182.
+
 Dans le public personne ne douta que la guerre ne fût
 proche. A la Bourse, « le Temple de la peur », comme l'apte pelle Henri Heine, le 3 pour 100 tomba de 86.50 (18 juillet) à 78.75 (6 août) et à 70.10 (10 août). Les actions de
 la Banque de France baissèrent de 3.770 à 3.000 francs.
@@ -236,9 +239,12 @@ diverses nations s'observaient. La moindre imprudence
 pouvait déchaîner la guerre. La paix, disait M. Guizot,
 était à la merci des subalternes.
 Lorsqu'ils connurent ces manifestations les Allemands furent stupéfaits. Leur pays n'était que fort;
-Lettre de M. de Lavergne à Guizot, ambassadeur à Londres.
+
+(1) Lettre de M. de Lavergne à Guizot, ambassadeur à Londres.
 Guizot, Mémoires, tome page 250.
-(2) Thureau-Dangin. — Histoire de la monarchie de Juillet, tomeIV, LE
+(2) Thureau-Dangin. — Histoire de la monarchie de Juillet, tome IV, page 282.
+
+(8)
 Henri Heine. — Lutèce, page 127.
 
 [p. 12] indirectement intéressé au conflit oriental. Ils ignoraient les négociations de Londres. Ils n'avaient pas
@@ -291,7 +297,7 @@ que la paix triompherait. D'ailleurs le parti libéral
 demeurait assez sympathique à la France. Sympathie
 beaucoup moins efficace que ne l'imaginaient les révolutionnaires français, mais réelle. En novembre 1840 on alla dans certaines villes allemandes comme Karls-
 
-(1) Cité par Treitschke dans: Geschichte Deutschlands XIX.
+(1) Cité par Treitschke dans: Geschichte Deutschlands un XIX.
 2) Protocole secret du 14 août 1840. Treitschke, tome page
 
 [p. 14] ruhe, Mannheim, Heidelberg jusqu'à ouvrir des souscriptions en faveur des victimes des inondations du
@@ -340,7 +346,7 @@ ses beaux-frères, greffier de justice de paix au village
 de Geilenkirchen et prend un logement au village voisin, Hünshoven. Il a besoin de rétablir sa santé. Il
 travaille peu. Il écrit de petites poésies et fréquente
 quelques poètes. En 1840 son Rhin allemand fait de lui!
-un homme populaire. En il est nommé greflier de
+un homme populaire. En 1841 il est nommé greflier de
 justice de paix à Cologne. Le 27 août 1845 il mourut
 phtisique, âgé de trente-six ans. La lettre de faire part
 porte qu'il fut muni des sacrements de l'Église catholique. Le 29 août 1845 la Gazette de Francfort dit de lui
@@ -798,7 +804,7 @@ Charlotte von Hagen dut être engagée à Francfort, les
 
 : Berlinois chantèrent: « Ils ne l'auront pas, la fée mer-
 
-TES 1 veilleuse! » A Breslau on parla d'introduire le tutoiement dans un « séminaire » de professeurs. Ils répondirent: « Nous ne voulons pas le « tu » dans notre
+TES 1 veilleuse! » A Breslau on parla d'introduire le tutoiement dans un « séminaire » de professeurs. Ils répondirent: « Nous ne a voulons pas le « tu » dans notre
 séminaire. » À Hambourg on ne voulut pas d'un comité
 de tempérance. Dans les maisons de commerce, les
 mots soll (doit) et haben (avoir) fournirent la matière
@@ -853,7 +859,7 @@ les affaires intérieures de l'Allemagne même en 1841.
 
 Accordez, dit-il aux princes, la liberté de La presse. Le
 peuple est mûr pour elle. Le véritable esprit allemand
-de. 2 C'est ainsi que le but sera atteint! Et si dans les jours futurs—
+le pénétrera, le conduira à la victoire. C'est ainsi que le but sera atteint! Et si dans les jours futurs—
 La France orgueilleuse désire notre Rhin,
 Nous supporterons cela en souriant, —
 Sans chansons, mais la main à l'épée, —
@@ -952,7 +958,7 @@ du Sultan. » (3) On se souciait peu de revivre pour cette
 
 (1) Cité par Debidour dans l'Histoire diplomatique de l'Europe,
 
-À (2) Edgar Quinet dans une lettre à sa mère du 14 octobre 1840 prétend savoir: « que tout le plan de campagne consistait à s'enfermer dans les ports de la Provence et à tenter de conserver nos
+tome I, page 382. (2) Edgar Quinet dans une lettre à sa mère du 14 octobre 1840 prétend savoir: « que tout le plan de campagne consistait à s'enfermer dans les ports de la Provence et à tenter de conserver nos
 communications avec Alger ».
 
 (3) Lettre de Guizot au duc de Broglie, 23 septembre 1840. Mémoires
@@ -1039,7 +1045,7 @@ Correspondance de Lamartine, publiée par madame Valentine de
 
 Lamartine, tome page 534. » (3) Discours sur La question d'Orient du 11 janvier 1840. L. Ulbach.
 
-La France parlementaire (discours et écrits politiques de Lamar- PRET.
+La France parlementaire (discours et écrits politiques de Lamartine) tome II, page 302.
 
 [p. 40] toute l'Europe. (1) IL vote contre le projet de fortifications pour Paris. Il prévoit le danger de l'apothéose de
 Napoléon. « Je ne suis pas de cette religion napoléonienne, de ce culte de la force que l'on veut depuis
@@ -1050,8 +1056,7 @@ ces bouillonnements déjà trop impétueux du sang français qu'on nous représe
 après une trêve de vingt-cinq ans, comme si la paix qui
 est le bonheur et la gloire de notre monde pouvait être
 la honte des nations. » (2) Il affirme la supériorité de la
-paix sur la guerre: « S'il y a plus d'éloquence, je suis:
-ment, de popularité, de révolution dans la guerre, permettez-moi de le dire, il y a cent fois plus de vrai
+paix sur la guerre: « S'il y a plus d'éloquence, je suis: forcé de le reconnaître, s'il y a plus d'action, de ment, de popularité, de révolution dans la guerre, permettez-moi de le dire, il y a cent fois plus de vrai
 patriotisme dans la paix. » (3) Il se proclame cosmopolite car la religion nous enseigne la fraternité: « Je
 suis homme avant d'être Français, Anglais ou Russe,
 et s'il y avait opposition entre l'intérêt étroit du
@@ -1087,7 +1092,7 @@ D'autre part Lamartine était compétent sur le conflit
 
 oriental. Parmi les députés qui traitaient la question” il
 (1) La question d'Orient, la guerre, le ministère, deuxième article.
-Journal de Saône-et-Loire, 29 août 1840. Ulbach, II,
+Journal de Saône-et-Loire, 29 août 1840. Ulbach, II, 382.
 
 (2) Discours prononcé le 10 février 1840 au banquet donné par la
 Société française d''émancipation de l'esclavage aux délégués des
@@ -1143,8 +1148,10 @@ terre féconde et déserte de l'Asie, et vous préparerez à
 votre mémoire les bénédictions de deux continents. » (1)
 C'est en partisan de la paix, et en partisan du partage de l'Orient que Lamartine répondit à Becker. (2)
 Dans son numéro du premier juin 1841 la Revue des
-red) Discours du 4 janvier 1834. Ulbach, 7. Dans la suite, Lamartine apprécie cette politique ainsi: « On agitait la question extérieure, Je venais de parcourir pendant deux ans le monde orien- à
-; je devais être attendu, écouté, prépondérant dans une discussion me
+Deux Mondes publiait:
+
+(1) Discours du 4 janvier 1834. Ulbach, 7. Dans la suite, Lamartine apprécie cette politique ainsi: « On agitait la question extérieure, Je venais de parcourir pendant deux ans le monde orien- à
+; je devais être attendu, écouté, prépondérant dans une discussion de ce genre. Je fis le sacrifice de ma conscience à ma popularité
 je songeai à paraître hardi et neuf, plus qu'à rester sincère et honnête, Je proclamai je ne sais quel prétendu droit de civilisation
 comme un droit absolu d'attenter aux nationalités établies, sans en
 rendre compte ni à Dieu, ni aux hommes, en sorte qu'il suffirait à
@@ -1157,7 +1164,7 @@ par lui-même. À. Lemerre, Paris, 1892, pages 340-341.
 avait dédié à Lamartine.
 
 [p. 44] Le poète allemand Becker vient de publier et de dédier
-(ne national qui a eu cet hiver un si grand retentissement sur
+à Lamartine un recueil de poésies (2) où il a inséré le chant national qui a eu cet hiver un si grand retentissement sur
 les bords du Rhin, et qu'on a appelé la Marseillaise de
 (EL l'Allemagne. « Non! les Français ne l'auront pas le libre
 Rhin allemand! » M. de Lamartine vient d'y répondre par
@@ -1382,7 +1389,7 @@ indignement traité la Marseillaise de la Paix? » (3) La
 (1) Paix et travail. Progrès et conservation. MM. Alphonse de
 Lamartine, Victor Hugo, Michel Chevalier, Paris. Se distribue
 gratis chez M. Vimard, directeur de la Ruche Populaire, passage
-Saucède, 28. 27 pages. — On lisait dans la préface: « Des
+Saucède, 28. In-8, 27 pages. — On lisait dans la préface: « Des
 ouvriers parisiens qui appellent de leurs vœux et de leurs efforts
 . le règne de la paix et du travail, ont voulu faire imprimer ensemble
 pour les distribuer gratuitement: la Marseillaise de la Paix, par
@@ -1392,13 +1399,14 @@ fragment où il parle du rôle social du poète] et les lignes éloquentes
 et prophétiques sorties de la plume de M. Michel Chevalier [professeur d'économie politique au collège de France] le lendemain de #4
 ; Révolution de juillet, alors que bourgeois et prolétaires, au signal
 du prince lui-même, entonnaient à l'unisson le chant français d'un
-autre âge, la Marseillaise avec son refrain d'anathème contre le
-(2) Gazette de Cologne, du 22 juin 1841. Se trouve dans Ferdinand À
+autre âge, la Marseillaise avec son refrain d'anathème contre le sang impur. »
+
+(2) Gazette de Cologne, du 22 juin 1841. Se trouve dans Ferdinand À 209,
+
 (3) Septembre 1841. Edgar Quinet, Lettres à sa mère, tome II,
 
 [p. 57] Gazette de Cologne en disait: « A côté de la petite:
-poésie de Becker, elle a l'apparence d'une dame de la )
-côté d'une petite paysanne simple et saine. » (1) En
+poésie de Becker, elle a l'apparence d'une dame de la ) cour, fardée, poudrée, en robe à panier, gonflée, à côté d'une petite paysanne simple et saine. » (1) En
 France on fut plus violent. Le comte Le Noble Aubert;
 du Bayet, capitaine de l'Empire et poète en temps de
 paix, écrivait: « Le chant allemand de M. Becker,
@@ -1425,7 +1433,7 @@ le sentiment de la langue. »
 (1) Gitée par Waeles, page 75. )
 (2) Le Rhin français (réponse au chant de Becker) par le comte Le
 Noble Aubert du Bayet, chez Delaunay, Paris. En vers, 0 france 30.
-Juin 1841. Préface. Nous donnons cette pièce, page 67. “1
+Juin 1841. Préface. Nous donnons cette pièce, page 67. (3) National du Il juin 1841.
 
 [p. 58] Lamartine, qu'il surnommait M. de Latartine. Il imprimait le 4 juin: « Il y a par l'Allemagne un certain
 M. Becker qui a éprouvé le besoin de déclarer que
@@ -1567,7 +1575,7 @@ Gardant pour ta couvée à peine un grain de mil,
 Des roseaux paternels tu cèdes l'héritage; à
 à Et sur l'aile de l'hymne agrandi dans l'orage,
 
-1 8 [p. 62] Ah! qu'ils vont triompher de ta blanche élégie!
+Du Rhin tu fuis jusques au Nil! [p. 62] Ah! qu'ils vont triompher de ta blanche élégie!
 Que l'écho de Leipsig rira de notre peur!
 Déjà l'or de ton chant transformé par l'orgie,
 Dans l'air m'est renvoyé comme une balle au cœur.
@@ -1665,7 +1673,7 @@ Quand ce peuple aura soif, où l'abreuverons-nous?
 Au pays des palmiers tu penses le conduire! À
 : Notre Dieu ne veut pas qu'on nous mène en exil.
 Pendant que tu chantais, tout près de nous séduire,
-Sur son flanc irrité j'ai vu son glaive luire.
+Sur son flanc irrité j'ai vu son glaive luire. La France en aiguisait le fil.
 Tu pars, dis-tu? — Marchons, au vent de tes bannières,
 Non pas, comme Joseph, en sa captivité,
 Au joug du Pharaon liant ses onze frères;
@@ -1731,7 +1739,7 @@ le monde. Monsieur Victor Hugo s'adressera à monsieur
 Villemain, lequel se fera un plaisir de la lui refuser. Les
 petits refus entretiennent l'amitié.
 — Vous allez recevoir un grand nombre de réponses;
-13 se croire obligé de vous réduire en poudre, ô Becker!
+tout ce qu'il y a de poètes en France, et il y en a beaucoup, va se croire obligé de vous réduire en poudre, ô Becker!
 Un seul pourrait le faire, c'est Béranger; et celui-là ne
 prendra pas cette peine, car il sait que la meilleure réponse
 à vous faire, c'est de chanter encore une fois la Marseillaise, notre Marseillaise à nous, l'hymne de la République. «
@@ -2021,11 +2029,12 @@ qu'aucun des vers politiques que j'aie écrits, pâlirent complètement devant l
 Musset. Je fus déclaré un rêveur et lui un poète national: la Marseillaise ne se releva qu'après la chute de la coalition parlementaire. On voulait un refrain de caserne, on bafoua la note de la Le
 24 paix. » Cours familier de littérature, XIX,
 (1) Revue de Paris du premier juillet 1841. Chronique, tome XXX,
-4 (2) Voici les noms de quelques compositeurs: Mademoiselle
+page 144. (2) Voici les noms de quelques compositeurs: Mademoiselle
 Loïsa Puget, MM. Meccati, un anonyme pour la guitare, de Borce,
 Faure,
 (3) Georges Renard. — Les opinions politiques d'Alfred de Musset."
-Revue politique et parlementaire du 10 novembre 1902, page
+Revue politique et parlementaire du 10 novembre 1902, page 339.
+
 (4) Revue de Paris du 15 juillet 1841. Chronique, tome XXX, page 219,"
 
 reçut d'Allemagne des provocations émanant d'officiers
@@ -2071,7 +2080,9 @@ Et le prince de Metternich écrivait dans ses Mémoires
 parfaite et la palme appartient même à M. Thiers. Il
 lui a suffi d'un court espace de temps pour conduire ce pays là où dix années d'oppression l'avait conduit sous
 
-; De là le sens et la portée des poèmes de Becker,
+; l'Empereur. » (2)
+
+De là le sens et la portée des poèmes de Becker,
 
 de Lamartine et de Musset. Becker écrivit sa poésie au
 moment aigu de la crise. Poète médiocre et ignoré, les
@@ -2107,6 +2118,8 @@ Orphéon de Barmen. Paroles prises par Louis Waeles pour
 épigraphe.
 (2) Chronique de la Revue de Paris du premier juillet 1841.
 
+Ouvrages généraux
+
 Debidour. — Histoire diplomatique de l'Europe. Paris,
 Charles Seignobos. — Histoire politique de l'Europe con-”
 Paris, 1897.
@@ -2139,7 +2152,7 @@ Bonn, 1896.
 neuesten Ereignisse und zunächst durch das Becker'sche
 Rheinlied. Erlangen, 1841.
 Leipzig, 1841.
-K. Goedeke. — Deutschlands Dichter von 1813 bis 1843. ni
+K. Goedeke. — Deutschlands Dichter von 1813 3 bis 1843. ni
 Nombreuses brochures sur la question rhénane.
 Lamartine et Musset
 Emile Deschanel. — Lamartine, 1 volumes. Paris, 1898.
@@ -2154,4 +2167,12 @@ complètes. Tomes IV et V. Paris, 1860. Georges Renard. — Les opinions politiq
 LATE de Musset. Revue politique et parlementaire du 10 novembre 1902. -
 Revue Bleue du 20 mai 1899. Frédéric Passy. — Lamartine et la Paix. Conférence faite
 le 15 juillet 1900 à la mairie de Passy pour l'assemblée
-annuelle du Salon Lamartine. Revue Bleue du 28 juillet 1900. …
+annuelle du Salon Lamartine. Revue Bleue du 28 juillet 1900.
+
+Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce dix-neuvième cahier le mardi 26 mai igo3.
+
+Le Gérant: Charles Péguy
+
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Suresnes (E. Païen, administrateur), 9, rue du Pont. — 7663
+
+ 1900. …

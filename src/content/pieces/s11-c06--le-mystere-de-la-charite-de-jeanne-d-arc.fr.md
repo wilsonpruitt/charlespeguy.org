@@ -550,7 +550,7 @@ Hauviette
 
 Jeannette
 
-— Alors tu y tiens ? à ce que nous fassions, ensemble, des digues et des levées en terre, avec la terre et la boue du fleuve, avec le sable, devant ce fleuve de perdition ?
+— Alors tu y tiens ? à ce que nous en fassions, ensemble, des digues et des levées en terre, avec la terre et la boue du fleuve, avec le sable, devant ce fleuve de perdition ?
 
 [p. 55] Hauviette
 
@@ -858,7 +858,7 @@ Jeannette
 
 Madame Gervaise
 
-— Je sais, moi, que tout cela ne suffit pas. J’ai pensé que tu étais malheureuse, toi aussi, et c’est pour cela que je suis venue de suite.
+— Je sais, moi, que tout cela ne suffit pas. J’ai pensé que tu étais malheureuse, toi aussi, et c’est pour cela que je suis venue tout de suite.
 
 Un silence.
 
@@ -983,7 +983,7 @@ Jeannette
 
 Madame Gervaise
 
-— Il y a une autre Église que toutes les églises (les montrant) de la Meuse et de la Lorraine, que Domremy et Maxey, que Vaucouleurs et Nancy, que Reims et que Rouen, que Paris et que Rome. Il y a une Rome céleste. Il y a une Jérusalem céleste. Il y a une autre église que toutes les églises de la terre. Il y a une autre Église que toutes les églises de la chrétienté même. Il y a une Église que les [p. 92] mains pécheresses ne démoliront, ne souilleront éternellement jamais. Il y a une autre Église que toutes les églises de la terre de chrétienté.
+— Il y a une autre Église que toutes les églises (les montrant) de la Meuse et de la Lorraine, que Domremy et Maxey, que Vaucouleurs et Nancy, que Reims et que Rouen, que Paris et que Rome. Il y a une Rome céleste. Il y a une Jérusalem céleste. Il y a une autre église que toutes les églises de la terre. Il y a une autre Église que toutes les églises de la chrétienté même. Il y a une Église que les [p. 92] mains pécheresses ne démoliront, ne souilleront éternellement jamais. Il y a une autre Église que toutes les églises de la terre de la chrétienté.
 
 Jeannette
 
@@ -1304,7 +1304,7 @@ C’est insensé. C’est une imagination absurde. C’est inconcevable.
 
 Toutes trois sont des Églises vivantes ; il n’y a pas, il ne peut pas y avoir une Église morte.
 
-L’Église est essentiellement, substantiellement vivante. Elle reçoit de Dieu perpétuellement une vie, Jésus lui a promis une vie éternelle. Elle est naturellement, surnaturellement vivante. Il n’y a pas, il ne peut y avoir une Église morte.
+L’Église est essentiellement, substantiellement vivante. Elle reçoit de Dieu perpétuellement une vie, Jésus lui a promis une vie éternelle. Elle est naturellement, surnaturellement vivante. Il n’y a pas, il ne peut pas y avoir une Église morte.
 
 Si leur souffrance pouvait servir, servait, ils seraient une Église, ils seraient dans l’Église.
 
@@ -2916,8 +2916,8 @@ Ce vieux sage homme.
 Un homme de bien.  
 Prudent comme sont les vieillards.
 
-Ménager.  
-Précautionneux.  
+Ménager.
+Pré Précautionneux.  
 Attentif.  
 Attentionné. Attentionneux.  
 Ménager.  
@@ -3111,7 +3111,7 @@ C’est qu’ils ne l’avaient pas défendu.
 D’abord il se faisait trop d’ennemis.  
 Ça n’est pas prudent.  
 Les ennemis se retrouvent toujours.  
-Les ennemis qu’on fait se retrouvent toujours.  
+Les ennemis qu’on se fait se retrouvent toujours.  
 Il dérangeait trop de monde.  
 Aussi.  
 Le monde n’aime pas être dérangé.  
@@ -3453,7 +3453,7 @@ Une crampe de tout le corps.
 Et tout le poids de son corps portait sur ses quatre  
 Plaies.  
 Il avait des crampes.  
-Elle savait combien il souffrait.  
+Elle savait bien combien il souffrait.  
 Elle sentait combien il avait mal.  
 Elle avait mal à sa tête et à son flanc et à ses Quatre  
 Plaies.
@@ -4636,7 +4636,7 @@ La race des coqs n’est pas perdue.
 
 Seulement nous ne les entendons pas, ceux-là, nous ne voulons pas les entendre.
 
-Hélas, hélas, il doit commencera y être habitué. Nous lui en avons donné l’habitude ; une habitude à lui-même ; nous l’y avons habitué. Nous lui avons donné cette singulière habitude : d’être renié.
+Hélas, hélas, il doit commencera à y être habitué. Nous lui en avons donné l’habitude ; une habitude à lui-même ; nous l’y avons habitué. Nous lui avons donné cette singulière habitude : d’être renié.
 
 Nous lui avons fait prendre cette habitude.
 

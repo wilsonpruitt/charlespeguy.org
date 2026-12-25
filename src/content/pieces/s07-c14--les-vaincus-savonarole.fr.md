@@ -102,7 +102,7 @@ Les cahiers de Pâques des séries précédentes ont "4
 Deere :
 les deux précédents cahiers de M. Gabriel Trarieux; et Quinzième cahier, cahier pour le dimanche des
 Rameaux de la sixième série et cahier pour le dimanche
-de Pâques, un cahier vert de XVI--176 pages, octavo
+de Pâques, un cahier vert de XVI--176 1;6 pages, octavo
 grand jésus, bon à tirer du mardi 18, fini d'imprimer
 Enny Marx. — La tragédie de Tristan et Iseut;
 cinq actes: une salle dans le palais de Weisefort, en
@@ -131,12 +131,26 @@ sur whatman en dehors de l'abonnement: l'abonnement
 sur shatman à cette septième série est de cent francs
 pour tous pays.
 
-RU. en vente à la librairie des cahiers Sur
+RU. en vente à la librairie des cahiers
+
+THEATRE
+
+Joseph d'Arimathée un volume
+
+Hypatie un volume
+
+Savonarole un volume
+
+Sur
 la foi des Étoiles un volume
 La Guerre au Village.................... un volume
 La chanson du Prodigue................. un volume
 La Coupe de Thulé........ un volume La Lanterne de Diogène (Notes sur le;
-… Les Petites Provinciales (Sites et portraits) un volume
+…
+
+théâtre) un volume
+
+Les Petites Provinciales (Sites et portraits) un volume
 La Robe Blanche (drame
 
 MAL aux Cahiers de la Quinzaine STE
@@ -153,9 +167,10 @@ ne trois francs
 Dur GABRIEL TRARIEUX. — Les Vaincus, — Joseph d'Arimathée, — trois actes; à monsieur Édouard Schuré;
 Treizième cahier, cahier de Pâques de la cinquième
 série, un cahier blanc de 152 pages, bon à tirer du
-. quatre actes; — avant-propos de M. Georges Clemenceau; — à madame Segond-Weber; — la fin dun
-monde, la montée au temple; Athêné Polias, le Caesareum; Hypatie et Krysès; les moines de Nitria, la mort
-et le présent cahier.
+. mardi 29 mars 1904 trois francs
+
+Gabriel Trarieux. — Les Vaincus. — Hypatie; quatre actes; — avant-propos de M. Georges Clemenceau; — à madame Segond-Weber; — la fin dun
+monde, la montée au temple; Athêné Polias, le Caesareum; Hypatie et Krysès; les moines de Nitria, la mort d'Hypatie et le présent cahier.
 tee
 
 JÉROME SAVONAROLE, moine dominicain, prieur du
@@ -207,7 +222,8 @@ Allez, que Dieu vous soit en aide! Je vais
 retourner à Saint-Marc.
 Il sort par le fond à droite. Les enfants se dispersent de
 tous côtés.
-FRANÇOISE, sortant du palais Ridolfi et se retournant sur le seuil.
+
+l'K FRANÇOISE, sortant du palais Ridolfi et se retournant sur le seuil.
 Nourrice! Descendras-tu, Nourrice?
 Me voici, ma fille, me voici...
 
@@ -227,6 +243,8 @@ main, un bréviaire?.. Une fillette en quête d'aventure? Hé! c'est madonna Rid
 “4 FRANÇOISE, essayant de passer;
 Messire Dolfo Spini, bonjour. Excusez-moi, je vais à l'église.
 
+DOLFO SPINI, se dandinant devant elle
+
 Moi, je viens de souper chez Ruccellaï, avec
 
 Pescaire et Vitellozo.. Bonne chère et bons vins,
@@ -235,6 +253,8 @@ ma foi!.… Cela fait voir le soleil triple!.… Tu as une
 
 jolie bouche, Françoise. Elle me donne soif d'un
 baiser.
+
+FRANÇOISE, reculant d'un pas
 
 Fi, messire!. Vous n'avez pas honte? Je
 
@@ -249,8 +269,17 @@ patenôtres… Une Piagnone, à ce que je vois, éprise
 du maudit prophète?.. Tant pis pour Bernardo!
 Je goûterai ta bouche... C'est le carnaval, aujour-
 (liés d'hui, malgré tous les frocs d'Italie.
+
+LA NOURRICE
+
 Jésus! Jésus!... rentrons!.…
+
+DOLFO SPIXI, saisissant le bras de Françoise
+
 Trop tard!
+
+FRANÇOISE
+
 Lâche-moi, Dolfo!.. lâche-moi!.… mi.
 
 UNE VOIX, au dehors
@@ -260,6 +289,8 @@ UNE VOIX, au dehors
 « Cueille le bonheur sous ta main,
 
 « Tu n'es pas sûr du lendemain! »
+
+FRANÇOISE
 
 A l'aide!.. à l'aide!
 SANDRO BOTTICELLI, survenant par la droite
@@ -284,8 +315,7 @@ Dee: N'ayez point de peur, madonna. (li fait sauter l'épée
 deDoilfo) Tiens... ramasse un peu ta flamberge.
 Mais.
 
-[p. 6] DOLFO SPINI, ramassant son épée avec des efforts inouïs Tu me paieras cela, Sandro!... SANDRO Quand tu voudras.…. Va faire un somme.
-Pescaire et Vitellozo.) Prenez-le par le bras, vous
+[p. 6] DOLFO SPINI, ramassant son épée avec des efforts inouïs Tu me paieras cela, Sandro!... SANDRO Quand tu voudras.…. Va faire un somme. (A Pescaire et Vitellozo.) Prenez-le par le bras, vous
 
 autres... Il va tomber au premier tournant... nes
 
@@ -293,21 +323,25 @@ BE, Comment vous nommez-vous, messire?
 
 Sandro Botticelli, madonna.
 
+FRANÇOISE
+
 Vous êtes ?.…
+
+SANDRO
 
 Peintre, s'il vous plaît, et Florentin né à Florence,
 mais revenu de Rome ces derniers jours... FRANÇOISE Je suis Françoise Ridolfi; voici le vieux palais où j'habite. Les artistes y trouvent bon accueil. Au
 
 : 201 revoir, messire, et merci! 4 à
 
-Au revoir et merci, madonna! la salue et la suit
+Au revoir et merci, madonna! (il la salue et la suit
 
 des yeux tandis qu'elle entre dans l'église. Après un instant de
 
-[p. 7] silence Françoise Ridolfi… J'étais
+[p. 7] silence Françoise Ridolfi… sa demeure!... J'étais
 étranger dans ces rues... Voici que le jour s'est
 levé!
-À À sen par le fond à gauche. Paraissent Antonio et
+À À sen va par le fond à gauche. Paraissent Antonio et
 Manzi qui ouvrent les volets de leurs boutiques.
 É Avez-vous entendu, père Antonio?
 ANTONIO
@@ -315,7 +349,13 @@ Entendu quoi, père Manzi?
 Un duel! un chant carnavalesque.. Toute une
 ferraille d'Arrabiati... comme au temps de Laurent
 le Magnifique
+
+ANTONIO
+
 Vous regrettez ce temps-là, vous, voisin?
+
+MANZI
+
 Dieu m'en garde! J'aime la République. Cependant le duc Lorenzo...
 ANTONIO, lui parlant sous le nez
 Le frère Jérôme lui a dit son fait, au duc Lorenzo,
@@ -337,6 +377,9 @@ A qui la faute, je vous prie, si le monde entier
 nous cherche noise, sinon à votre Médicis damné, le
 digne fils du Lorenzo, qui ameute contre nous tous
 ces chiens, Venise, Sforza, le duc d'Este!.…
+
+MANZI
+
 Là... là... comme vous prenez feu!.…
 ANTONIO, du haut de sa tête
 N'empêche que s'il revient à nos portes, ce Pierre
@@ -366,7 +409,11 @@ ANTONIO le
 [p. 10] plus entendre sa grande voix!... Maïs Dieu gardera
 son prophète!..
 
-; Ainsi soit-il! (Ns se signent tous deux) Voici Pagolo,
+;
+
+MANZI
+
+Ainsi soit-il! (Ns se signent tous deux) Voici Pagolo,
 avec des papiers blancs et rouges... Que mets-tu sur
 
 les murs, Pagolo?
@@ -394,9 +441,13 @@ Nous l'entendrons!.… Il prêchera encore! Vivent
 nos magnifiques Seigneurs!.. Ah! Valori est un
 citoyen !
 
+MANZI
+
 Laisse-moi lire le papier rouge...
 
-[p. 11] Tiens. pour toi, c'est deux quattrini... (A Antonio.) à
+[p. 11] PAGOLO
+
+Tiens. pour toi, c'est deux quattrini... (A Antonio.) à
 BU" A toi, un blanc?
 
 ANTONIO
@@ -404,7 +455,7 @@ ANTONIO
 Ni l'un ni l'autre! Je n'aime pas cette invention
 allemande qui met cent trompettes à toutes les
 bouches. Au milieu d'un pareil concert, va entendre
-; PAGOLO, secouant son escarcelle
+; la vérité! PAGOLO, secouant son escarcelle
 Tu as beau dire du mal de l'imprimerie, elle fait
 rouler les quattrini!.…
 : Jacopo et Michele se joignent au groupe.:
@@ -413,17 +464,31 @@ JACOPO
 
 Est-ce vrai que le Frate doit sortir? Sortir de
 Saint-Marc aujourd'hui?.…
+
+PAGOLO
+
 On le dit... Pour prier au Duomo... et pour se
 montrer au bon peuple.
 ANTONIO
 Il a raison! Qu'il vienne et qu'il parle! Qu'il ne se laisse pas étrangler!
+
+JACOPO
+
 Certainement, il a raison... Mais il faut que ses
 prophéties s'accomplissent.…
 
 [p. 12] DS. Elles se sont toujours accomplies!
+
+MICHELE
+
+Il y
+
 aura du nouveau avant longtemps... Depuis:
 la mort du Médicis, on n'avait pas vu autant de
 FER Signes...
+
+JACOPO
+
 La cloche de Sainte-Marie-des-Fleurs a sonné
 l'autre nuit toute seule...
 MICHELE
@@ -434,19 +499,33 @@ Le La foudre est tombée sur le Dôme...
 ut: Que veut dire tout cela pour le Frate?.…
 ANTONIO
 C'est bon!
+
+MANZI
+
 Mauvais!
+
+PAGOLO
+
 Nous verrons bien. Il nous a promis un miracle...
 
-[p. 13] Un miracle, oui!... mais pour quand?... PAGOLO
+[p. 13] JACOPO
+
+Un miracle, oui!... mais pour quand?... PAGOLO
 Pour cette année! lisez plutôt. ‘RUE
 Il leur montre l'affiche blanche, qu'ils lisent et se passent
-entre eux. Entrent Machiavel et Bautista qui traversent ne
+entre eux. Entrent Machiavel et Bautista qui traversent la scène en causant.
+BAUTISTA
 Seigneur Machiavel, allons-nous-en. Nous n'avons
 rien de bon à faire ici.
 MACHIAVEL
 Nous n'avons rien de bon à faire ailleurs. Tu (10
 aimes mieux gratter des grimoires?.. Je m'instruis
 ici, Bautista.…
+
+BAUTISTA
+
+Vous plaisantez...
+
 MACHIAVEL
 Du tout... Ces placards blancs et rouges, ces têtes (AR
 1 d'artisans, ce bûcher flanqué d'un mannequin
@@ -455,12 +534,20 @@ pièces d'un jeu dedés qui est l'histoire de Florence. a
 BAUTISTA, regardant autour de lui
 Je ne vois... que de la canaille… .
 
-[p. 14] Ils sont mal vêtus, c'est vrai... Canailles, ni plus
+[p. 14] MACHIAVEL
+
+Ils sont mal vêtus, c'est vrai... Canailles, ni plus
 ni moins que d'autres, par exemple que toi et moi... BAUTISTA
 Je vous rends grâces... Ce bûcher m'importune.
 ai Je n'aime pas cette sorte de jeu...
+
+MACHIAVEL
+
 Pourquoi? C'est un joli bûcher, tout petit, un bûcher pour rire... Ton long corps de Platonicien
 n'y rôtirait pas tout entier.
+
+BAUTISTA. frissonnant
+
 Il n'y a pas là de quoi rire... Quand on allume
 un feu de paille, un feu de sapins peut s'ensuivre. "4
 On ne sait jamais qui sera brûlé.
@@ -468,7 +555,7 @@ MACHIAVEL, lui frappant sur l'épaule.
 Tu viens d'être profond, Bautista…
 à Miséricorde! Qu'est-ce encore?.…:
 
-s'arrêtent sur le devant de la place à droite et regardent A
+Ils s'arrêtent sur le devant de la place à droite et regardent A
 le les scènes suivantes. Les enfants arrivent de toutes parts,
 avec des rires et des cris de joie, en se montrant divers
 objets.
@@ -494,6 +581,8 @@ une belle rafle!.… à
 LES ENFANTS, se passant à mesure les objets qu'ils nomment
 et les jetant sur le bûcher
 — Des voiles de soie!
+— Une tapisserie!
+
 — Une barrette de velours!
 — Des bijoux !
 — Une ceinture dorée!
@@ -518,7 +607,7 @@ UN ENFANT à à
 Dos Tiens, voilà Renzo, les yeux rouges, les mains
 vides... Et ta couronne?: Los
 
-“Lite [p. 17] DEUXIÈME ENFANT, au groupe d'artisans qui les regarde DYARTE:
+“Lite [p. 17] DEUXIÈME ENFANT, au groupe d'artisans qui les regarde bouches bées
 Messire Antonio, Dieu vous bénisse! n'avez-vous
 rien à nous donner”? Aucun objet de luxe impie,
 ! contraire, à la règle chrétienne?
@@ -528,6 +617,9 @@ ne ANTONIO, avec bonne humeur CES
 blancs. Je suis un honnête armurier.
 l'enfant C'est vrai, et un bon Piagnone!.. Et vous donc,
 messire Manzi ?
+
+MANZI, la mine renfrognée
+
 Eh! misère, que pourrais-je avoir? Un pauvre
 artisan, mon petit frère, songe donc! Un pauvre
 artisan!
@@ -535,6 +627,9 @@ artisan!
 Votre femme n'a pas l'air si pauvre... Elle porte,:
 À piquées dans ses coiffes, de très belles épingles
 4.. Rire général autour de Manzi. Il se met en travers de sa porte pour que l'enfant n'entre pas chez lui.
+
+MANZI
+
 Ma femme est une folle, c'est possible. Je le lui
 ai dit assez souvent... Elle nous mettra sur la
 
@@ -553,6 +648,9 @@ Ficin me l'avait donnée, et je ne serai jamais fixé
 sur ses vertus astrologales.. Mais, si cela te fait:
 grand plaisir. Et puis Jésus me le rendra...
 Il donne sa bague à l'enfant qui s'éloigne joyeux.
+
+BAUTISTA, soupirant
+
 Seigneur Machiavel, c'est une honte!
 MACHIAVEL
 Bautista, mon ami, reste calme! IL faut sourire
@@ -569,13 +667,14 @@ l'agrément de ce que je vois.
 — Ma sœur, ces fleurs dans tes cheveux sont indignes d'une chrétienne... Ton bon ange en est
 triste.
 — Donne! Donne!
-LES DEUX JEUNES FILLES,
-obéissant à leurs demandes —
+LES DEUX JEUNES FILLES, effrayées, obéissant à leurs demandes —
 Qu'est-ce qu'ils veulent dire?
 — Oh! j'ai peur! —
 Donne-leur ton collier, Nella!
 — Ah! Silvio me l'avait acheté!.…
-— Nous ne sortirons plus au carnaval.
+— Que va-t-on dire à la maison?...
+
+Nous ne sortirons plus au carnaval.
 Elles se sauvent dans l'église. Les enfants assaillent une
 matrone prétentieusement parée. LES ENFANTS Monna Felicia! Monna Felicia !
 MONNA FELICIA
@@ -615,7 +714,9 @@ curieux. Pendant ce tumulte un jeune homme à la physionomie difforme s'assoit p
 Machiavel et Bautista et se prépare à dessiner.
 
 [p. 21] AN Frate! Le Frate! Viva Gesu! TES
-NL) jee sur leurs sièges 1 ta
+NL) jee sur leurs sièges Viva Gesu! Viva Gesu!
+
+BAUTISTA
 Allons-nous-en, Seigneur Machiavel...
 Voici le monstre qui approche... C'est tout de
 même une grande force, cette fièvre qui soulève un
@@ -779,7 +880,8 @@ que ce peuple ouvre les yeux!... (Il demeure un instant
 dans ses mains; il sanglote tout à coup avec force. Les sanglots de
 l'auditoire lui répondent. Il se relève ensuite et bénit la foule, en
 parlant d'une voix entrecoupée.) Vous avez oui la Parole.
-donc, donnez! donnez! donnez! A
+
+Or donc, donnez! donnez! donnez! A
 Il rentre rapidement dans léglise, dont les portes se
 referment sur lui. Un délire s'empare alors de la foule.
 Tumulte, clameurs qui se croisent. Les hommes lacèrent;
@@ -787,7 +889,10 @@ Tumulte, clameurs qui se croisent. Les hommes lacèrent;
 leurs tabliers, de leurs menues parures et les déposent
 sur le bûcher. Des pédants apportent des livres, des
 artistes apportent des toiles que les enfants leur prennent;
-des mains. Le frère Dominique les dirige et fait disposer
+des mains. Le frère Dominique les dirige et fait disposer l'autodafé.
+
+VOIX DANS LA FOULE
+
 Miracle! Miracle ! - —
 Un rayon de soleil s'est posé sur lui!
 — Apporte du bois! une torche!
@@ -796,6 +901,9 @@ TE [p. 28] — Tiens! déchire celle-là encore!
 — Allons piller le palais Strozzi! LAURENT
 “4 C'est plus beau qu'un tournoi de vingt lances!
 N'avoir rien à donner, quel ennui!
+
+PAGOLO
+
 Oh! poverello, mes affiches! Elles dansent en l'air
 comme des cerfs volants!
 de Ma femme vient de jeter sa coiffe! Si elle pouvait
@@ -826,21 +934,23 @@ Cest le Prophète lui-même, à genoux et les bras ni
 Ce n'est pas le Frate, c'est Moïse.
 Es s'en va son carton sous le bras. Un homme, en courant,
 traverse la place, menacé par dix poings qui se tendent.
-LA FOULE et
-4 à tes lagunes! te
-(on LE VÉNITIEN, s'arrêtant au coin de la place pu
+LA FOULE Pourceau! brocanteur! usurier! à Venise! retourne à tes lagunes! te
+(on LE VÉNITIEN, s'arrêtant au coin de la place Tas de Florentins imbéciles!
 Il reprend sa course et disparaît au milieu des cris.:'4
 MACHIAVEL A .
 Cest un point de vue... Rien de si bête qu'un
 peuple trop spirituel... (A un passant) Quel est le
-crime de ce Vénitien, mon ami? Ni
+crime de ce Vénitien, mon ami? LE PASSANT, montrant le bûcher
 Il voulait acheter ces défroques, tout enlever d'un A
 
 [p. 30] coup de filet. Il en a offert, dit-on, mille ducats
 à la Seigneurie!
 MACHIAVEL
-En vérité? C'est un franc coquin! part) — Venise,
+En vérité? C'est un franc coquin! (A part) — Venise,
 race de gens pratiques!
+
+BAUTISTA
+
 Mille ducats!... et nous manquons de blé!
 Nouveau tumulte au fond de la scène. On entend la voix
 de Sandro.
@@ -849,7 +959,8 @@ tiens
 Bruits de soufflets et de taloches. Un enfant vient tomber
 à quatre pattes à quelques pas de Machiavel. Il se relève
 en se frottant les côtes.
-Il m'a fait mal !... Oh! là... »
+
+l'enfant Aïe!... Aïe!... Il m'a fait mal !... Oh! là... »
 VOIX DANS LA FOULE
 — Oh! Oh ! —
 Un beau jeune gaillard!
@@ -863,10 +974,22 @@ La foule s'ouvre prudemment et forme un cercle.
 atelier, le brigand!.. Je rentre... je le vois‘qui se
 sauve, en sautant par une fenêtre. Je lui ai couru
 à sus. Voyez!
-montre de la main gauche une toile où l'on voitune pein- Je
+
+Il montre de la main gauche une toile où l'on voit une peinture ébauchée.
+
+LA FOULE
+
+— Scandale!
 — Une femme nue!
 de. — Dans une conque!
 — C'est la Morella!... la Morella!..
+
+FRÈRE DOMINIQUE, scandalisé
+
+Oses-tu bien?...
+
+SANDRO
+
 Quoi? C'est Vénus qui sort de l'eau, toute
 fraîche, et qui tord ses cheveux... Son costume vous
 épouvante?.. Les déesses se baignaient sans
@@ -880,35 +1003,54 @@ DANSE A
 
 [p. 32] Vois, chacun a donné son offrande, tes aînés avant
 toi. Imite-les.. Brûle cette œuvre de Satan!.…
+
+SANDRO
+
 Ah! le corps de la femme est une vanité? C'est ce
 qu'on enseigne à Florence?.. Brûlez donc la chair » toute vive, ce n'est pas assez de la toile! Brûlez
 toutes les belles filles de la terre, si leur image vous
 fait honte... Satan, comme tu l'appelles, moine,
 régnera tant que l'homme sera jeune et verra passer
 la beauté
+
+MACHIAVEL
+
 Ce jeune homme ne manque pas de logique.
 Tu seras damné, Botticelli! SANDRO
 En ta compagnie, Lorenzo!.. Mais je n'aurai pas
-peint de madones en sucre, ni d'apôtres en bois À
+peint de madones en sucre, ni d'apôtres en bois noirci!...
+
+LORENZO DI CREDI
 Insolent!…
 DIVERS
-— Bonne langue! —
+— Bonne langue! — Saisissons-le!...
+
 Prends garde à sa dague!.…
 LASER à: ANS
 
 [p. 33] Sacrilège!.. Te rebelleras-tu contre le vœu du
 frère Jérôme?
+
+SANDRO
+
 Je ne connais pas votre Frate!... Nous n'avons
 rien à faire ensemble... Je ne suis pas novice à Saint-
 Va, que Dieu te confonde!.….
 LA FOULE, menaçante, mais tenue en respect
 par l'attitude de Sandro
+
+Impie!... Païen!...
+
+Sandro
 Brutes! laissez-moi m'en aller!.…
 Il cherche à s'ouvrir un passage. Les portes de l'église
 s'ouvrent et Savonarole paraît.
 Mon père, je vous dénonce cet homme! Il a frappé! A
 un de ses jeunes frères, et refuse de brûler l'image
 d'une femme de mauvaise vie!...
+
+SAVONAROLE, à Sandro
+
 Est-ce vrai, mon fils? a
 À SANDRO, d'un ton de défi
 
@@ -944,7 +1086,7 @@ Viva Gesu!
 
 [p. 35] ACTE II
 
-LE PORTRAIT DE
+LE PORTRAIT DE FRANÇOISE
 
 Une salle du palais Ridolfi. Luxe sévère, boiseries sombres.
 A droite et à gauche portes closes. Au fond une fenêtre
@@ -965,7 +1107,9 @@ Alighieri!.…. Ces lettres ont la vigueur de frappe de
 la pensée qu'elles expriment, et ce fermoir d'argent
 massif est un noble et parfait joyau.
 
-Je suis assez fier du volume. Il vient de la BibliothèqueLaurentienne.Lechancelier du roide France,
+BERNARDO
+
+Je suis assez fier du volume. Il vient de la BibliothèqueLaurentienne.Lechancelier du roi de France,
 Philippe de Commines, un connaisseur, voulait
 (3100 l'enlever à tout prix.
 21 tu MACHIAVEL, se penchant sur la page ouverte,
@@ -998,10 +1142,16 @@ Sa famille est très encombrante, de, la Vanozza à la;
 Lucrèce, sans compter le beau duc César. D'in- 1708
 sultes il ne lui chaut guère, pourvu que rentrent les
 impôts.
+
+BERNARDO
+
 Nous ferons donc nos affaires nous-mêmes. La
 prochaine Seigneurie sera nôtre, à une forte majorité.
 MACHIAVEL A
 Ah! bon, cela! Vous en êtes sûr?
+
+BERNARDO
+
 Autant qu'on peut l'être par là...
 Il fait mine de compter de l'argent.
 
@@ -1023,6 +1173,8 @@ MACHIAVEL
 à Difficile. Il est fin comme un diable, avec toutes
 
 ses oraisons... Il évitera les surprises.
+
+BERXARDO
 
 Bon! nous le ferons tuer en public, dans une rixe,
 
@@ -1058,7 +1210,10 @@ Tu en connais un dans ce goût?
 MACHIAVEL
 Oui, un Franciscain de la Pouille.. Ceccone a mis
 la main sur lui...
-Qué pourra-t-il contre Jérôme?.. Souviens-toi de
+Qué pourra-t-il contre Jérôme?.. Souviens-toi de Fra Mariano...
+
+MACHIAVEL
+
 Fra Mariano n'était qu'une oie, et Jérôme alors
 était jeune, dans l'éclat de sa nouveauté. On
 n'attendait pas tout de lui... Que croyez-vous qui
@@ -1084,7 +1239,9 @@ paix avec le Pape et les autres maisons d'Italie, et
 nous nommons duc un des nôtres. Je me fais
 
 gouverneur de Pise, l'ambassade de Rome est pour
-À Merci, et comptez sur mon zèle. La partie m'intéresse en elle-même. Je regretterai la victoire, peut-être: ce Frate a voulu de grandes choses. S'il
+toi!
+
+MACHIAVEL, froidement Merci, et comptez sur mon zèle. La partie m'intéresse en elle-même. Je regretterai la victoire, peut-être: ce Frate a voulu de grandes choses. S'il
 
 échoue, ce sera manque d'équilibre et d'un peu de
 
@@ -1108,13 +1265,19 @@ serres tenaces, dur et hardi comme un faucon! Non
 pas un joueur de quilles ivrogne, comme ce Pierre
 
 [p. 42] de Médicis! Le prince dont je rêve existe, et sa. Le
-proie, c'est toute l'Italie. ME
+proie, c'est toute l'Italie. BERXARDO
+
+Il s'appelle?...
+
+MACHIAVEL
 César Borgia. (Un silence) Voulez-vous venir voir
 notre homme”? Il sera chez moi tout à l'heure.
 A Va, je te rejoins aussitôt.
 MACHIAVEL
 Je vais prévenir Ruccellaï.….. (1 fait quelques pas pour
-sortir et s'arrête devant le chevalet.) Le portrait de madonna Ridolfi!.. mes compliments, il est merveilleux... Quel est l'artiste?
+sortir et s'arrête devant le chevalet.) Le portrait de ma-
+
+madonna Ridolfi!.. mes compliments, il est merveilleux... Quel est l'artiste?
 ï Un jeune homme, Sandro Botticelli.
 MACHIAVEL
 Ah! je l'ai rencontré, je me rappelle... Il sait
@@ -1126,8 +1289,9 @@ Il s'incline légèrement et sort,
 [p. 43] RUN tue l'heure!.… Te
 Il reprend son volume qu'il ouvre, mais reste sans lire, à ART
 FRANÇOISE, entrant par la porte de gauche s'approche de lui
-sans qu'il l'entende, et met les mains sur son fauteuil. Vous êtes lose parliez-vous? AEUT:
-« 18 FRANÇOISE, avec une moue légère:
+sans qu'il l'entende, et met les mains sur son fauteuil. Vous êtes lose parliez-vous? BERNARDO
+
+Toi, Francesca?... A Machiavel... FRANÇOISE, avec une moue légère:
 Ah! tant mieux, je ne suis pas entrée...
 Machiavel est de mes amis... A
 Il n'aime pas les femmes, elles le lui rendent...
@@ -1139,10 +1303,16 @@ Vraiment? Il a le goût très fin... Qu'en a-t-il dit?...
 
 [p. 44] Il a dit: fort beau... Je crois qu'il connaît
 Botticelli.
+
+FRANÇOISE
+
 Messire Sandro vient, ce soir. Il doit terminer,
 c'est le dernier jour... Restez-vous ici?.…
 BERNARDO, se levant
 Non, je m'en vais... Machiavel m'attend.
+
+FRANÇOISE
+
 Oh! pourquoi ce soir?.…. J'aime vous voir lire, ou:
 vous entendre disserter avec messire Botticelli.… Je
 veux que vous restiez.…
@@ -1170,7 +1340,8 @@ Donne-moi tes mains... Je vais me mettre à tes
 genoux, comme autrefois, tu sais. Voici... C'est
 cela, n'est-ce pas?
 LA NOURRICE, souriant
-idée!
+
+Quelle idée!
 4 “4 Dis-moi, Nourrice, suis-je belle, ce soir? Je:
 veux dire, aussi belle qu'autrefois. quand je
 \n'étais qu'une petite fille?..
@@ -1178,6 +1349,9 @@ Savonarole.
 
 [p. 46] Tu es plus belle chaque jour, ma fille... et plus
 belle ce soir que chaque jour...
+
+FRANÇOISE
+
 Tu es bel!e aussi, Nourrice. Cette coiffe jaune te
 va bien... Tu as dû être une belle jeune femme!
 Ecoute, te rappelles-tu l'histoire que tu m'as
@@ -1185,16 +1359,26 @@ contée?.. Cette histoire. quand tu étais jeune
 comme moi?.….,
 LA NOURRICE, secouant la tête :
 C'est bien loin, c'est bien vieux...
+
+FRANÇOISE
+
 Mais non! une histoire d'amour n'est jamais
 vieille!.. C'était au printemps, n'est-ce pas? comme
 aujourd'hui? au mois de mars?.…
 Au mois de juin...
+
+FRANÇOISE
+
 C'est vrai, en juin!.. l'herbe est verte, il y a une
 grande ombre dans les bois... Et c'était aux portes
 de Florence? sous un cytise.. un beau gentilhomme... Il t'a embrassée sur les yeux?...
 
 [p. 47] Françoise! laisse donc ces folies!..
-. J'aime mieux le printemps que l'été... les premiers
+.
+
+FRANÇOISE
+
+J'aime mieux le printemps que l'été... les premiers
 jours du printemps, surtout... C'est comme un roi
 qui va venir dans une ville... Il arrive d'abord de
 beaux messagers, des enfants blonds tout vêtus
@@ -1231,19 +1415,25 @@ par la gauche. Françoise reste debout près de la fenêtre,
 mais tournée vers l'intérieur de la pièce, les yeux fixés
 devant elle dans le vague.
 SANDRO, entrant par la porte de droite
-Bonjour, madonna... vous êtes seule? à
+Bonjour, madonna... vous êtes seule? FRANÇOISE, tressaillant
 Oui. Bernardo vient de sortir avec Nicolas
 Machiavel. (Un silence. Changeant de ton) Vite à votre
 
 ROSE NES ; a :
 
-[p. 49] portrait, messire!.…. Vous ne l'achèverez pas aujour-
+[p. 49] portrait, messire!.…. Vous ne l'achèverez pas aujour- (Elle s'assied.)
 SANDRO, prenant place devant la toile
 Serait-ce donc un si grand mal?
+
+FRANÇOISE
+
 Messire Machiavel l'a trouvé fort beau.
 À Il n'y connaît rien, ni personne... Ce portrait
 n'est pas beau, il est manqué... Il n'est pas vous... me
 4 et ne peut pas l'être..
+
+FRANÇOISE
+
 Il ne peut pas l'être. pourquoi? A
 Parce que vous n'êtes pas vous-même... Je vous Ai
 4 vois chaque jour différente... J'ai de vous dans les
@@ -1257,9 +1447,15 @@ véridique image apparaît à une heure de la vie,
 dans une grande douleur ou une grande joie. Alors
 s'effacent toutes les autres... Quelquefois elle ne
 vient jamais...
+
+FRANÇOISE
+
 Ah!... et pour moi elle n'est pas venue... Comment le savez-vous?.…
 Vous êtes incrédule... Je le sais par ces yeux et
 cette bouche. Mais vous allez rire de moi...
+
+FRANÇOISE
+
 Sourire seulement. Je vous écoute...
 ï Voilà... Vos yeux cherchent la vie, cherchent la
 lumière et la joie. Ils s'élancent comme deux éperviers dans le ciel... Votre bouche est pensive, prisonnière... On dirait qu'elle ne s'est ouverte que;
@@ -1357,6 +1553,9 @@ envie de partir?..
 [p. 55] D'autres cités sont hospitalières.
 On ne quitte pas volontiers Florence, croyez-en
 Dante à défaut de moi.
+
+FRANÇOISE, songeuse
+
 Vous lisez Dante”? et Pétrarque?.….
 Certes! mais ce dernier ne me touche guère.
 . Mon livre est la Vita Nuova... J'ai mis des dessins
@@ -1378,7 +1577,7 @@ J'ai connu l'amertume et le pain du banni.
 O Florence, j'ai fui ton beau fleuve et tes portes,
 Et mon corps est errant comme les ombres mortes!.…
 Un silence.
-FRANÇOISE, songeuse, à
+FRANÇOISE, songeuse, à mi-voix
 On ne quitte pas volontiers Florence. quand on
 a connu Béatrice.
 Tout le monde a connu Béatrice.
@@ -1421,8 +1620,7 @@ Belle, oh! Madonna, vous êtes belle de votre
 7. Alors... fixez vite l'image. ILE OURS
 NE Non... elle m'a pris tout entier.,
 Un silence. Il est tout près d'elle. Ils s'inclinent l'un vers l'autre et leurs bouches s'effleurent.
-Qu'avez-vous?.… sun
-A » : J'ai honte! j'ai péché... j'ai péché. Non!
+Qu'avez-vous?.… FRANÇOISE, se voilant le visage » : J'ai honte! j'ai péché... j'ai péché. Non!
 PAS
 1200 non !...
 "MAIRES
@@ -1481,7 +1679,9 @@ léger de la nuit... Mais vous ne m'aimez pas!
 
 Je vous aime!... une force horrible me contraint
 
-de crier: Je vous aime... et je ne peux pas vous
+de crier: Je vous aime... et je ne peux pas vous aimer! . . .
+
+SANDRO
 
 Vous souffrez!... vous souffrez pour moi... je ne
 
@@ -1496,20 +1696,30 @@ TANT
 [p. 61] Ce que j'aurais voulu! une chose céleste... le
 bonheur innocent... il est trop tard! Sandro... le
 Ah! vous m'aimez, pourtant!
-veut létreindre. Elle l'évite et se recule avec épouvante.
+
+Il veut létreindre. Elle l'évite et se recule avec épouvante.
 À Non... ne m'approchez pas!... ne me touchez pas!... Sauvez-moi!... sauvez-moi!... Ecoutez...
 Clameurs au dehors. Ils écoutent immobiles.
 VOIX DE LA FOULE .
 Viva Gesu!... Viva Gesu!... FRANÇOISE Le Frate!.…. il sort de l'église! Une voix d'en
 haut m'avertit.…..
-SANDRO, avec angoisse à
+SANDRO, avec angoisse Françoise!...
+
+FRANÇOISE
 Partez, oh! partez, je vous prie! il est tard,
 voyez... le jour s'en va... Oubliez les paroles défendues... Il est temps encore. Partez!.….
-. Non! non! non! Vous êtes à moi!.…
+.
+
+SAXDRO
+
+Non! non! non! Vous êtes à moi!.…
 
 NE ï [p. 62] FRANÇOISE, d'une voix plus ferme
 Je ne suis pas à vous... je suis la tunes an
 Le autre... Je ne dois pas... je ne veux.pas le trahir!
+
+SANDRO
+
 Oui, oui... vous n'êtes plus à moi... Vos yeux se
 voilent, votre bouche est dure, votre âme ancienne
 ressuscite.… C'est lui, lui qui vous a reprise, l'infermi ù «. 1". Le
@@ -1526,17 +1736,23 @@ Je n'ai plus de force. pitié!..
 Mie - SANDRO À
 LA Pardon... pardon... je viens d'être lâche.. Je ne
 
-[p. 63] vous... je ne vous ferai pas de mal... (il va pour sortir à
+[p. 63] vous... je ne vous ferai pas de mal... (il va pour sortir Du seuil de la porte) Au revoir?...
 FRANÇOISE, lui envoyant des deux mains un violent baiser ES
 Adieu! Adieu! Adieu! (Sandro disparaît. Elle
 fait en chancelant quelques pas vers l'autre porte.) Nourrice!
 A LA NOURRICE, entrant
-Comme tues pâle! Tu trembles!... Tu es toute LES
+Comme tu es pâle! Tu trembles!... Tu es toute LES
 tremblante !.… Qu'as-tu
 FRANÇOISE, lui faisant signe de se taire, se laisse tomber Le
 vai sur un siège
 Va chercher... mon voile de laine... LA NOURRICE
 Où veux-tu aller?.. Il fait presque nuit.
+
+i
+
+FRANÇOISE
+
+A Saint-Marc!... A Saint-Marc!... Va, Nourrice!
 
 : tic ses
 
@@ -1605,7 +1821,7 @@ je n'aurai pas dormi sous tes ombres!.… (Nouveau
 silence, il se relève.) Non!... Non!... n'écoute pas mes
 blasphèmes!.. Use de moi jusqu'à la corde! Je:
 sucerai l'éponge d'agonie.. Flagelle-moi comme ton
-agneau!... ( se tient debout, immobile, absorbé dans une
+agneau!... ( (Il se tient debout, immobile, absorbé dans une
 prière muette. Frère Dominique paraît sous les arcades et s'arrête
 à quelque distance. Savonarole l'aperçoit.) C'est toi, mon
 . Dominique? Non, reste... Mon cœur se rafraîchit
@@ -1726,7 +1942,11 @@ Hélas! c'est un soupir qui monte entre les
 murailles d'un cloître, et nous ne sommes que deux
 pauvres moines qui mourront demain, comme
 tant d'autres, pleins d'un songe qu'ils n'auront point
-è Mon Père, deux visiteurs demandent audience.
+vu!...
+
+Ils se promènent en silence. Par le couloir du fond, à gauche, arrive Fra Benedetto.
+
+FRA BENEDETTO Mon Père, deux visiteurs demandent audience.
 L'un est Valori, gonfalonnier. L'autre se dit messager du Pape...:
 Du Pape! Fais-le... Non, qu'il attende... Fais
 venir d'abord Valori..
@@ -1765,7 +1985,7 @@ Tu veux parler de l'amnistie, que j'ai fait voter ANUS
 que les hommes de la même cité ne se déchirent pas
 les uns les autres, qu'ils s'unissent dans un même
 Ur, effort. Soit! je ne regrette pas ma clémence, si
-mes amis restent fidèles. Et parmi les nôtres, quels
+mes amis restent fidèles. Et parmi les nôtres, quels bruits?...
 
 VALORI, avec embarras
 
@@ -1791,13 +2011,15 @@ NL: Achève, achève ta pensée.
 à VALORI
 
 Il faudrait autre chose que la foudre... que ces
-perpétuels fléaux... Les cœurs ont besoin [p. 75] d'allégeance… croyaient que la République serait
+perpétuels fléaux... Les cœurs ont besoin [p. 75] d'allégeance… Ils croyaient que la République serait
 la fin de leurs misères.. Ils sont comme las d''es-
 Ah! il leur faudrait autre chose... une victoire,
 
 n'est-ce pas? un prodige... (Un silence. A part, à mi-voix)
 IL est temps que je parle! (Allant vivement à Valori): NE
-Est-ce que la déposition du Pape serait un prodige A
+Est-ce que la déposition du Pape serait un prodige suffisant?...
+
+VALORI
 La déposition.. du Pape?.… ‘VER
 SAVONAROLE, lui montrant un pli qu'il tire de sa robe
 Vois ces lettres.
@@ -1837,7 +2059,7 @@ Toi mort, c'est fait de la République... Tout pour
 
 [p. 77] toi et notre Florence!... Nous ne céderons point
 sans combat...
-Il sort. Fra Benedetto reparaît.
+Il sort. Fra Benedetto reparaît. SAVONAROLE
 A l'autre, maintenant... Qu'il vienne! À ne
 Fra Benedetto s'éloigne et revient avec Romolino. Savonarole,
 cependant, regarde sa lettre d'un œil fixe, puis la
@@ -1845,6 +2067,9 @@ dissimule avec soin. LAURE
 ROMOLINO, s'inclinant très bas
 Je parle au révérend frère Jérôme, prieur de
 Saint-Marc?..
+
+SAVONAROLE
+
 A lui-même.
 Grandement occupé, paraît-il, même à une heure
 aussi tardive?..
@@ -1862,6 +2087,12 @@ plus tôt fait.
 parole. Sache donc qu'heureusement éclairé le
 Saint-Père est revenu sur ton compte de l'humeur
 qu'il avait conçue. Il te comble de louanges bienveillantes…
+
+SAVONAROLE
+
+Lui, Borgia?...
+
+ROMOLINO
 
 Tu peux bien m'en croire... J'ai assisté à toute la
 scène... Il se passe du nouveau à Rome! Voici...
@@ -1907,7 +2138,11 @@ Tu seras moins fier sous l'estrapade, quand nous
 te tiendrons.…
 SAVONAROLE, le bras levé
 Arrière de moi!.
-! A sort. Savonarole chancelle comme frappé d'un choc. Il
+! ROMOLIXO
+
+Tu sais où je vais... Au revoir!...
+
+Il sort. Savonarole chancelle comme frappé d'un choc. Il
 à 2124 s'assied. Un long silence. Il relève la tête. «
 
 ‘RE [p. 81] Le scandale dépasse les bornes. Il faut frapper
@@ -1916,12 +2151,16 @@ un coup suprême... Il faut que cette lettre parte. à
 jusqu'au bout!... (Un nouveau silence. Il se lève; les deux
 poings tendus.) Papauté, chimère monstrueuse
 pie dans ton antre de Rome, Idole des Idoles, Antéchrist! Je démolirai ta superbe et tu seras renouvelée, ou je me briserai contre toi! O s'il était
-possible encore de rompre un jour ces grandes
+possible encore de rompre un jour ces grandes ailes!
+
 Un silence. Il fait quelques pas.
 FRA BENEDETTO, rentrant
 Mon Père, une femme...
 SAVONAROLE nue. .
 Plus personne! je veux maintenant être seul...
+
+FRA BENEDETTO
+
 C'est, je crois, madonna Ridolfi... Elle semble
 vivement émue.….
 Françoise Ridolfi, à cette heure?.. C'est bien, je Où
@@ -2034,12 +2273,18 @@ Envoyez-le-moi…
 IL vous haït, mon Père!.… il ne viendra point...
 
 Il viendra, si vous lui redites que je le défie de ne
-pas Venir... Fra Benedetto qui se montre) Qu'est-ce
+pas Venir... (A Fra Benedetto qui se montre) Qu'est-ce
 encore ?...
+
+FRA BEXEDETTO
+
 Un jeune homme qui menace... Il veut entrer à
 toute force, et prétend que vous l'entendrez…. es
 
 Son nom?
+
+FRA BEXEDETTO
+
 Sandro Botticelli…
 
 ne Le à a de PEN
@@ -2174,8 +2419,10 @@ vôtres !
 s'élève plus forte en toi-même... Tu crois me haïr
 parce que tu souffres. Courage, c'est une heure
 féconde!. Parle, crie tout haut ta douleur!:
-Je souffre, comme vous le dites.
-quoi triompher.…. Est-ce ma faute si, sans cet amour,
+
+SAXDRO
+
+Je souffre, comme vous le dites. Il n'y a pas de quoi triompher.…. Est-ce ma faute si, sans cet amour,
 ma vie n'est qu'un désert stérile? Si toute la
 beauté de la terre s'évanouit comme une ombre
 vaine, quand je ne vois plus sa beauté?... Si je suis
@@ -2183,6 +2430,8 @@ sans force pour l'œuvre qui est ma seule raison
 d'être
 
 Quelle œuvre ?
+
+SAXDRO
 
 Celle que vous chargez d'anathèmes.…. l'art
 
@@ -2393,13 +2642,18 @@ SAVONAROLE, tirant le pli qu'il a montré à Valori
 
 8. Vois-tu ces lettres? elles sont destinées au roi
 
-de France... Le sort de Florence en dépend peut-être. Il me faut un prompt messager. De.
-NE C'est un grand message. c'est aussi un très grand Le
+de France... Le sort de Florence en dépend peut-être. Il me faut un prompt messager. SANDRO
+
+Donnez-les-moi!...
+
+SAVOXAROLE C'est un grand message. c'est aussi un très grand Le
 mA, Donnez!
 TA SAVONAROLE, lui tendant les lettres
 Ne Avant de partir. ne pourrais-je pas la revoir?..
 
-de. celle, louvre, et fait un signe à Françoise, qui revient avec lui
+SAYOXAROLE
+
+Françoise!... je vais l'avertir... (il va à la porte de. la celle, louvre, et fait un signe à Françoise, qui revient avec lui
 dans la cour. Son visage est comme extatique et rigide d'avoir
 D. pleuré. Un court silence) Ma fille, la grâce a fait son
 œuvre... il nous quitte pour un long voyage.
@@ -2417,7 +2671,8 @@ Je vous quitte, mais je vous aime...
 FRANÇOISE Taisez-vous!... taisez-vous!... Adieu...
 SANDRO, mettant un genou en terre Et :
 Adieu. ;
-lui prend la main et la porte à ses lèvres; elle se penche
+
+Il lui prend la main et la porte à ses lèvres; elle se penche
 vers lui et lui baise le front. nue
 Adieu.
 Elle s'enfuit légèrement. Il se relève et fait quelques pas en de
@@ -2449,8 +2704,11 @@ des soupirs en hochant la tête. Quatre autres, dont Machiavel, sont debout deva
 du dehors. Dans un coin, sur un escabeau, le greffier Ceccone, bossu, compulse un dossier de paperasses.
 RUCCELLAÏ
 Quelle cohue!.. La place est comble! aux portes, aux fenêtres, dans les boutiques, sous la ringhiera, sur les marches de l'église, jusque sur les
-toits, ma parole! rien que des têtes florentines!.. On
+toits, ma parole! rien que des te têtes florentines!.. On
 dirait un tableau du jugement dernier!
+
+POPOLESCHI
+
 Voyez ce compagnon contre le mur, à cheval sur
 
 . _. [p. 108] une gargouille!... le drôle a une place de choix,
@@ -2462,9 +2720,15 @@ Jour de fête pour Dolfo Spini!... A-t-il une assez
 belle cuirasse!.… Il se pavane en flairant les coups.
 va à Il prend la taille d'une paysanne... Celui-là ne perd
 jamais son temps. )
+
+MORGAXTE
+
 Voici quatre heures que tout ce monde ne s'est pas
 mis sous la dent une olive... Ils vont avoir le ventre
 creux comme des tambours suisses.
+
+RUCCELLAÏ
+
 Tant mieux, ils n'auront pas d'oreilles. Le Frate
 aura beau sermonner!...
 à On va leur servir tout à l'heure un beau rôti de
@@ -2477,6 +2741,9 @@ Là, sous tes yeux... Ne vois-tu pas cette double
 espace d'au moins vingt pieds?.. Un homme peut
 y passer tout juste... Quand ils flamberont, il aura
 chaud!
+
+POPOLESCHI
+
 Je m'étonne que le Frate ait accepté une pareille
 gageure.…. Je le croyais moins fou.
 MACHIAVEL
@@ -2493,8 +2760,13 @@ Machiavel!
 MORGANTE ET POPOLESCHI
 Bravo, Machiavel!
 
-[p. 110] Pas une intrigue de Florence sous laquelle on ne
+[p. 110] MORGAXTE
+
+Pas une intrigue de Florence sous laquelle on ne
 le trouve embusqué!
+
+POPOLESCHI
+
 Il est plus fort que les gens d'Église!
 MACHIAVEL
 C'est trop d'honneur que vous me faites.
@@ -2677,7 +2949,7 @@ frère Francesco. Nous avons intérêt à l'entendre.
 RIDOLFI
 C'est juste. Fais-le venir, Ceccone.
 Ceccone sort par la porte de gauche et revient au bout d'un
-instant suivi de Francesco Puglia. C'est un gros
+instant suivi de Francesco di Puglia. C'est un gros
 moine à face rubiconde, vêtu de la robe grise des Franciscains. Deux frères de l'ordre l'accompagnent. Il
 salue obséquieusement et regarde autour de lui avec
 inquiétude.
@@ -2689,21 +2961,30 @@ joie. Je suis votre serviteur très humble...
 
 C'est toi qui as défié Jérôme de subir l'épreuve du
 feu ?
+
+FRANCESCO DI PUGLIA
+
 C'est. sans doute, votre Seigneurie. c'est moi...
 Je l'ai fait... dans mon zèle...
 RIDOLFI
 Es-tu prêt, en ce qui te concerne, à tenir le
 défi ?
+
+FRANCESCO DI PUGLIA, balbutiant
+
 A... tenir
+
+RIDOLFI
+
 Sans doute! à tenir le défi que tu as porté?
-FRANCESCO PUGLIA, avec épouvante
+FRANCESCO DI PUGLIA, avec épouvante
 A entrer... en chair et en os... moi, le fils de ma pauvre mère. vêtu de cette souquenille… à entrer.
 dans le feu dévorant?.. à marcher pieds nus... sur
 la braise?.. Mais je serai brûlé tout vif!... brûlé
 comme un poulet qu'on plume! Votre haute Seigneurie. plaisante?..
 RIDOLFI
 N'est-ce pas ce que tu as proposé?;
-FRANCESCO PUGLIA, avec désespoir
+FRANCESCO DI PUGLIA, avec désespoir
 Je ne l'ai pas proposé. pour mon compte!.….
 C'était pour faire pièce à Jérôme... Je ne croyais
 
@@ -2719,7 +3000,8 @@ pas même au petit chien d'une dévote.. J'aime trop
 la bouteille, peut-être, surtout au moment des vendanges…. c'est mon seul péché... Grâce! grâce!.….
 Seigneur Machiavel, vous me connaissez... Ne me
 mettez pas une pierre au cou!... Grâce, mon cher
-Seigneur!.… Miséricorde!..… J'embrasse vos nobles
+Seigneur!.… Miséricorde!..… J'embrasse vos nobles chaussures!...
+
 Il se jette à genoux en larmoyant aux pieds de Machiavel
 qu'il baise avec ferveur.
 MACHIAVEL
@@ -2752,7 +3034,7 @@ compte, et la soldatesque, au besoin, est là pour
 nous prêter main-forte.. Tout le monde est content
 de cette façon.
 
-[p. 121] FRANCESCO PUGLIA, qui a écouté bouche béante
+[p. 121] FRANCESCO DI PUGLIA, qui a écouté bouche béante
 et s'est relevé peu à peu, maintenant debout
 Ainsi... l'affaire est toute différente... Je suis
 votre homme pour ce métier-là.…:
@@ -2762,12 +3044,19 @@ MACHIAVEL
 Il serait même juste, il me semble, de témoigner
 à saint François notre gratitude envers son ordre.
 Les dons terrestres ne le touchent guère, maïs les
-pauvres ont besoin d'argent. Je propose de promettre à ces dignes Frères une somme de mille
+pauvres ont besoin d'argent. Je propose de promettre à ces dignes Frères une somme de mille écus...
+
 Signes d'assentiment des Seigneurs.
+
+FRANCESCO DI PUGLIA
+
 Ah! divin Seigneur!.. Salomon lui-même!.…
 MACHIAVEL
 Tais-toi, pleutre!... et tâche d'être plus brillant
 tout à l'heure...
+
+FRANCESCO DI PUGLIA, se rengorgeant
+
 Vous allez voir!.…
 On entend au dehors le chant d'un Te Deum et une grande
 clameur: le Frate!.. Les Seigneurs se la répètent à voix:
@@ -2807,11 +3096,20 @@ témoigner au lieu de son maître. Je ne l'en détourne
 point. Il a prié.
 DOMINIQUE
 Je suis prêt à entrer dans le feu!
+
+FRANCESCO DI PUGLIA
+
 Non content de trembler pour son corps d'infirme,
 il pousse en avant un novice!. Qu'à cela ne
 tienne!.… Rondinelli peut bien faire face à Dominique!... (Il montre un de ses acolytes) Moi, c'est à
 Jérôme que j'en veux!
+
+MACHIAVEL
+
 Bien, hominem!... Coup pour coup!.….
+
+FRANCESCO DI PUGLIA
+
 Et je demande à vos Seigneuries, pour mettre à
 nu toute l'imposture, des armes contre le sorcier!.…
 
@@ -2895,6 +3193,9 @@ RIDOLFI
 SAVONAROLE, avec angoisse
 Eh bien, si la mort me réclame, laissez-moi donc
 aller vers elle! J'accepte l'épreuve du feu!.…
+
+RIDOLFI, triomphant
+
 Trop tard! nous avons mieux à faire. Le
 peuple vient de se prononcer... Tu mourras, mais
 lentement et sans gloire, et tu gémiras sous la roue
@@ -2917,9 +3218,10 @@ Ras — Donne maintenant un tour de clef!
 — Tu seras brûlé, toi qui brûles!...
 — Voilà le siège de ses prophéties
 
-À Venez-vous, messires?.…
-le suivent et sortent ensemble.
-FRANCESCO PUGLIA, avec emphase, montrant le poing
+RIDOLFI, du seuil de la porte Venez-vous, messires?.…
+
+Ils le suivent et sortent ensemble.
+FRANCESCO DI PUGLIA, avec emphase, montrant le poing
 Judas!... éclate de rire.) Tu vas sauter dans la poêle.
 à frire, mon petit frère, tu vas sauter!... (S'inclinant
 très bas) Salut, Frate!.. (11 le soufflette.);
@@ -2931,6 +3233,9 @@ Frappe sur l'autre!... (Déconcerté, Francesco ricane et
 sort avec les Franciscains. Des hommes d'armes gardent les
 portes.) O Dieu, tu t'es détourné de moi! Abrège,
 mon Dieu, l'agonie
+
+DOMINIQUE ET LES AUTRES MOINES, l'entourant
+
 Nous voulons mourir avec toi!..
 Au dehors clameurs redoublées, qui ne cessent plus jusqu'à la fin de Pacte. Des cris forcenés s'entrecroisent:
 Tue! Tue! Palle!… Palle!… A mort le Frate!… Viva
@@ -2985,10 +3290,16 @@ Feu sur Ruccellaï!…
 FRANÇOISE, entrant par la porte de droite, avec un cri de joie
 SANDRO, se retournant vers elle
 Françoise! vous! fuyez!.. fuyez!.…
+
+FRANÇOISE
+
 Je suis veuve... où fuirais-je au monde? je
 reste... je reste avec vous!
 
 [p. 132] dort Je me dois au Frate... la mort nous entoure!
+
+FRANÇOISE
+
 La mort?.… elle nous réunira! À
 SAVONAROLE, venant à eux, le bras levé
 Je vous le défends!... Fuyez tous deux! Vous
@@ -3017,7 +3328,11 @@ VALORI, la main sur son cœur, laissant tomber son arquebuse te
 ; Perdus!.… nous sommes perdus, Frate!...
 Il roule aux pieds de Savonarole.
 
-[p. 135] Tour du Palais de la prison, dite l'Alberghettino. Pièce
+[p. 135] ACTE V
+
+LA PASSION DU FRATE
+
+Tour du Palais de la prison, dite l'Alberghettino. Pièce
 obscure, close de toutes parts, éclairée d'en haut. Au fond,
 large porte massive avec des ornements d'acier. À droite
 et à gauche, couloirs sombres. Portes des cellules. Aucun
@@ -3027,6 +3342,8 @@ MACHIAVEL
 
 Alors, c'est pour ce soir?
 
+ROMOLINO
+
 Pour ce soir. J'ai donné mes ordres. Convenez
 qu'il est temps d'en finir. ne
 
@@ -3034,6 +3351,9 @@ Sans doute, sans doute, depuis un mois de questionnaires, de tortures superflues
 lui surtout il est grand temps... En ce qui nous
 
 [p. 136] concerne, par exemple, le résultat n'est pas merveilleux.
+
+ROMOLINO
+
 Que voulez-vous faire d'un pareil homme? IL
 avoue bien dans la souffrance... mais il s'évanouit
 quand on le presse, et il se rétracte aussitôt remis.
@@ -3048,6 +3368,9 @@ près disloqué... j'ai craint de le voir passer sur
 l'heure. à
 Bref, vous avez fouillé son corps sans pouvoir en
 tirer grand chose... moins encore de Buonvincini…
+
+ROMOLINO
+
 Celui-là est un frénétique.… il tombe en extase et
 ne sent plus rien. C'est de la folie pure. À
 
@@ -3060,6 +3383,9 @@ Qu'importe, si le peuple y croit?..
 MACHIAVEL
 Le peuple fait semblant d'y croire... Ce n'est pas
 tout à fait la même chose...
+
+ROMOLINO
+
 Quoi?.… Expliquez-vous, que voulez-vous dire?.…
 Courons-nous là quelque danger?.…
 MACHIAVEL
@@ -3071,13 +3397,18 @@ chanter... La terreur règne sur la ville... tout le
 monde attend un supplice.. Je songeais à plus
 tard...
 
-[p. 138] Vous m'avez fait peur. Sitôt ma mission terminée, je retourne à Rome... il me suffit... Vous
+[p. 138] ROMOLINO
+
+Vous m'avez fait peur. Sitôt ma mission terminée, je retourne à Rome... il me suffit... Vous
 savez que le nouveau roi de France vient d'écrire
 ces jours-ci au Saint-Père une missive en faveur du
 Frate?.…
 MACHIAVEL
 Oui. Ces Français ont la passion de se mêler des
 affaires des autres sans qu'on le leur ait demandé...
+
+ROMOLINO
+
 Vous voyez bien... Pas de temps à perdre.,
 à MACHIAVEL
 Bah! Paris est loin de Florence... Pour moi, s'il
@@ -3086,6 +3417,9 @@ que l'ombre de Savonarole achevât une vie défaillante en cette tour d'Alberghe
 pour notre âme, écrit quelques traités de morale,
 et nous n'aurions pas, vous et moi, un double
 meurtre à nous imputer..
+
+ROMOLINO
+
 Un double meurtre! un double meurtre!
 deux religieux de plus ou de moins, en vérité, la
 belle affaire! Vous n'y songez point?
@@ -3094,16 +3428,28 @@ Le ASUS A Es
 
 [p. 139] Maïs si, quelquefois, quand je n'ai pas autre
 chose en tête.
+
+ROMOLIXO
+
 Un ennemi mort ne peut plus nuire... je m'en
 tiens à cette maxime...
 MACHIAVEL
 Les maximes sont dangereuses; le contraire souvent arrive... Un ennemi mort devient plus grand.,
+
+ROMOLIXO
+
 Messire Machiavel, brisons là... J'ai en poche un
 ordre du Pape m'enjoignant de sévir sans retard;
-quand ce moine, que Dieu confonde, serait Jean-Baptiste en personne. je ne discute jamais un
+quand ce moine, que Dieu confonde, serait Jean-Baptiste en personne. je ne discute jamais un ordre reçu.
+
+MACHIAVEL
+
 Vous avez raison, messire Cardinal. C'est un
 point de vue indiscutable. Vous ne restez jamais
 sans réponse.
+
+ROMOLIXO
+
 Excusez-moi de vous quitter. j'ai à régler plusieurs détails. je tiens à lui faire ôter le froc par
 l'évêque de Vasona, qui a pris sourdement sa défense…
 
@@ -3113,6 +3459,9 @@ MACHIAVEL
 ; je reste ici quelques secondes... j'ai un mot à dire
 au geôlier.
 Ils se saluent.
+
+ROMOLINO
+
 Nous nous reverrons tout à l'heure. Late
 a Il sort.
 Ce bonhomme et ses mines papelardes ont le don:
@@ -3185,6 +3534,11 @@ BRATTI
 Non, ce n'est pas ce que vous croyez... Il va
 venir
 DOMINIQUE, avec élan
+
+Savonarole?...
+
+BRATTI
+
 Oui, il veut vous voir. Tenez, je l'entends..
 Hâtez-vous de causer ensemble. Moi, je m'en
 vais. ( sort par la droite.)
@@ -3210,8 +3564,7 @@ donner une robe neuve! On souffre atrocement,
 n'est-ce pas?.. Maïs je sais... je sais ta constance.
 : Bratti m'a redit tes réponses. Parfois aussi, de ma
 cellule, je t'ai entendu crier d'angoisse. Ce n'étaient
-pas des cris de plainte... Tu rugissais comme un:
-DOMINIQUE
+pas des cris de plainte... Tu rugissais comme un: lion! DOMINIQUE
 Je vous ai entendu aussi, mon père... Qu'ont:ils
 fait de vous? Qu'ont-ils fait? Vous êtes vieilli
 de quarante années!..
@@ -3302,7 +3655,8 @@ gauche et s'arrêtent sur le seuil, interdits.
 [p. 148] Qui est là 2... je n'entends plus rien... On vient
 d'entrer dans cette salle... Que voulez-vous de nous
 encore?.… Qui êtes-vous?.. Qui êtes-vous 2...
-SANDRO ET FRANÇOISE, à
+SANDRO ET FRANÇOISE, à mi-voix
+
 Sandro... Françoise.
 SAVO
 Vous... Vous... ma joie et ma couronne je ne
@@ -3312,6 +3666,9 @@ fils Dominique... Nous nous retrouverons bientôt.
 je comprends... je vous fais peur... Ne me regardez
 point... Ne parlons pas de moi... Dites-moi d'abord
 quel prodige... Comment êtes-vous venus ici?..
+
+SAXDRO
+
 Par Machiavel... Il nous protège... Il m'a sauvé
 de la mort et de la prison...
 C'est bien. c'est bien... et toi, Françoise?.…
@@ -3348,6 +3705,9 @@ n'avions pas cru que vous pouviez mourir... et
 nous, survivre. et qu'il faudrait recommencer,
 dans le crépuscule qui s'ouvre, ah! quelle existence
 décolorée!... Vous parti, qui nous restera?.…
+
+FRANÇOISE
+
 Qui nous restera?.…
 Vous... vous seuls... c'est assez pour vaincre... je
 n'ai plus rien à vous donner... Osez vivre, et vous
@@ -3387,6 +3747,9 @@ jadis, la tête sur les genoux de ma mère, sangloter
 d'un désir d'enfant! Vous... vous pour qui le
 jour se lève à peine... hâtez-vous de vivre! hâtez-vous!
 Un silence.
+
+FRANÇOISE,
+
 à voix basse
 Si vous restiez avec nous, mon Père, oh! qu'ensemble nous serions heureux!;
 Si j'étais demeuré parmi vous, je ne vous dirais
@@ -3399,8 +3762,13 @@ ranime avec vos paroles, se ranime et se transfigure. Elle se déroule à l'infi
 donc... va vers le nouveau monde, selon ton
 cœur! C'est là... mon vœu!
 
-[p. 153] Ah! vous ressuscitez la vie!... vous illuminez tout
+[p. 153] SANDRO
+
+Ah! vous ressuscitez la vie!... vous illuminez tout
 en moi!
+
+SAVONAROLE
+
 La Vie! oui, je vous rends à elle... je vous
 donne à elle tous deux... Approchez-vous, que je
 touche vos têtes... que je vous réunisse enfin... (ils
@@ -3429,16 +3797,25 @@ attendant que l'âge des lys éclose de cet âge
 Les bras de Savonarole retombent. Il reste la tête levée,
 comme ravi de béatitude. Sandro et Françoise se relèvent
 en silence et demeurent appuyés lun sur l'autre.
-à Mon Père, le moment est proche... On peut tout
+DOMINIQUE, rentrant brusquement Mon Père, le moment est proche... On peut tout
 voir de ma cellule... La place, au dehors, est déjà
 comble. Ils ont élevé l'échafaud..
+
+SAVONAROLE
+
 Maintenant, je suis prêt à te suivre.
+
+SANDRO
+
 Malheureux!.. malheureux que nous sommes!.…
 nous ne pensions plus à la mort!
 FRANÇOISE, avec un grand frisson
 Pas encore... Non... pas encore. Allez-vous pour;
 jamais. disparaître?.. Ne reviendrez-vous pas près
 de nous ?.…
+
+SAVONAROLE
+
 Je ne puis dire cela, ma Françoise... Je vais où
 vous viendrez vous-même... comme ceux-ci... comme
 nous tous... je m'en vais où les pleurs s'apaisent..?
@@ -3464,10 +3841,15 @@ pourtant se détachent une potence et un bûcher.) N'est-ce
 pas... la grande porte qui s'ouvre?..
 DOMINIQUE
 Oui... oui.
+
+SAVONAROLE
+
 Que vois-tu.. devant nous?..
 
 [p. 156] La foule qui se tait... elle attend... la route est
-::S Soutiens-moi... Viens... Allons. ne
+libre...
+
+SAVONAROLE Soutiens-moi... Viens... Allons. ne
 Prenez garde aux marches...
 Ils s'avancent lentement vers le seuil.
 FRANÇOISE, les yeux dilatés, se détournant
@@ -3475,6 +3857,9 @@ du hideux spectacle Sandro... Sandro... n'entendez-vous pas?... il me
 semble que l'air résonne d'un son de Iyres invisibles…
 RATE à
 SANDRO, se traînant sur le sol, baise la robe de Savonarole
+
+Adieu, Frate!...
+
 Savonarole se retourne, très calme, le doigt sur ses lèvres.
 Il lève la main vers le ciel. Il reprend le bras de Dominique. Tous deux descendent vers la place, où l'ombre
 et le silence semblent s'accroître et suspendre le cours du temps.

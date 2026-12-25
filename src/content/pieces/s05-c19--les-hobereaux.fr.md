@@ -207,7 +207,9 @@ triomphe et la certitude de la victoire.
 Des Borgnes, Montcharmin, du Landier, d'autres
 hobereaux accourus dans le bourg à la nouvelle, le
 
-— Oui, oui! dit Jean de Vivans, nos paysans
+— félicitèrent.
+
+Oui, oui! dit Jean de Vivans, nos paysans
 sont lents à s'émouvoir, mais quand ils sont
 
 partis. —
@@ -842,7 +844,8 @@ les nuits de Noël à son imagination d'enfant. Sa
 mère égrenait un chapelet entre ses doigts, aussi
 secs que les grains d'olive. Jean se sentait prisonnier de cette chambre, de ce silence, de cette robe,
 de ce balbutiement, de ces yeux baissés.
-s'assit à son bureau, commença les comptes de
+
+Il s'assit à son bureau, commença les comptes de
 ses journaliers. Au lieu de faire les additions, il se
 mit à dessiner une carte fantaisiste des Vosges et de
 la vallée du Rhin. Il s'ingénia par des barres à
@@ -893,7 +896,7 @@ ensommeillées s'enfuirent caquetant et battant des
 ailes à travers la chambre.
 
 — Nom de Dieu! cria du Landier, se jetant à
-quatre pattes aux pieds de Jean. si
+quatre pattes aux pieds de Jean. Eh bien, qu'y a-t-il?
 — Ils sont foutus! dit du Landier, montrant dans
 ses mains deux jeunes perdreaux que Vivans avait
 écrasés par mégarde.
@@ -904,7 +907,7 @@ oui ou non?
 Ses doigts s'engluaient dans une bouillie de sang
 et de plumes.
 — Quel dommage.
-Vivans, sûr de la victoire, partit d'un éclat de rire. RE:
+Vivans, sûr de la victoire, partit d'un éclat de rire. Des Borgnes entrait.
 — Te voilà! cria Jean. Impossible de rien tirer
 de ce hibou! Enfin, nous sommes vainqueurs.
 — Sûr? demanda des Borgnes.
@@ -1184,7 +1187,7 @@ restait, jusqu'au dîner, au bord de la rivière
 bruyante, dans le ravin qu'emplissait lentement la
 nuit.
 
-Un soir, Léonard l'appela:
+Un soir, Léonard l'appela: Monsieur Jean, monsieur Jean!
 
 Vivans escalada le ravin.
 
@@ -1245,7 +1248,8 @@ Il voulait paraître supérieur à son infortune et
 depuis le matin courait chez ses amis, tâchant de
 mettre les rieurs de son côté. Mais Jean le sentait
 
-[p. 54] humilié, furieux. Il lui servit une tranche de galantine —
+[p. 54] humilié, furieux. Il lui servit une tranche de galantine — truffée.
+
 Fameux!... je mourais de faim... A propos, ça
 ne marche pas là-bas!
 — Qu'y a-til encore qui ne marche pas? demanda
@@ -1273,7 +1277,7 @@ aurait dû être à l'armée, parler de la guerre, s'informa de des Borgnes.
 l'échelle a glissé.
 
 La perspective d'une après-midi entière en tête à
-tête avec Montcharmin décida Jean à lui proposer
+tê te avec Montcharmin décida Jean à lui proposer
 une visite à des Borgnes.
 
 Ils trouvèrent leur ami la jambe étendue sur un
@@ -1365,7 +1369,9 @@ toi-même... Au revoir.
 — Donne, donne, dit Montcharmin, je passe aux
 Ages; c'est ma route. On te verra à la foire du
 
-— Peut-être, répondit Jean, qui partit au trot
+— 6?
+
+Peut-être, répondit Jean, qui partit au trot
 allongé de sa jument.
 
 [p. 58] A la côte des Herses, Myrtho prit le pas. Jean
@@ -1390,7 +1396,7 @@ battaisons dans ses métairies. Il s'endormait au.
 
 à bord d'une aire, dans la paille, au bruit rythmé
 
-; fléau. Une sourde inquiétude le réveillait; il
+; du fléau. Une sourde inquiétude le réveillait; il
 
 regardait autour de lui, s'irritait de la lenteur du
 travail, repartait dans une autre ferme et ainsi

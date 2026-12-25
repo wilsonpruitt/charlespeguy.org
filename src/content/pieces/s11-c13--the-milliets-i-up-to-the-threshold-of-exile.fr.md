@@ -20,9 +20,10 @@ Eugène Sue eut autrefois l'idée de génie, qu'il a réalisée d'une façon imp
 
 De nos jours, chaque famille conserve en un album les photographies de tous ses membres à différents âges; cet usage est excellent. Si, pour compléter ces images fidèles, chaque portrait était accompagné d'une biographie indiquant le tempérament de celui qu'il représente, son caractère, ses goûts, ses maladies, les événements dont il fut le témoin ou l'acteur, ces archives familiales pourraient être consultées avec profit. Le médecin et le philosophe y découvriraient peut-être quelques lueurs pour éclairer les mystérieux problèmes de l'hérédité, l'historien y trouverait un utile complément à son récit des grandes batailles et des traités. C'est un chapitre de cette histoire anecdotique que j'essaie de tracer ici.
 
-A une époque fertile en révolutions, mes parents se sont trouvés en relation avec des hommes très divers, les uns célèbres, les autres obscurs, et ces derniers ne sont pas les moins intéressants. C'est ainsi qu'il y a dans nos musées d'excellents portraits de gens inconnus. Les hommes de génie eux-mêmes ne font parfois que traduire les sentiments qui règnent à leur époque, mais cette traduction, fortement imprégnée de leur personnalité exceptionnelle, est moins exacte que celle de témoins plus modestes et par plus rapprochés du niveau moyen. Ceux-ci vibrent mieux à l'unisson avec leurs contemporains et, s'ils n'ont pas joué un grand rôle dans les événements historiques, ils nous font [p. 7] connaître du moins le retentissement des faits dans les âmes. Parfois aussi ils nous montrent quelques traits de ce fonds commun et éternel que l'humanité tout entière transmet aux générations nouvelles.
+A une époque fertile en révolutions, mes parents se sont trouvés en relation avec des hommes très divers, les uns célèbres, les autres obscurs, et ces derniers ne sont pas les moins intéressants. C'est ainsi qu'il y a dans nos musées d'excellents portraits de gens inconnus. Les hommes de génie eux-mêmes ne font parfois que traduire les sentiments qui règnent à leur époque, mais cette traduction, fortement imprégnée de leur personnalité exceptionnelle, est moins exacte que celle de témoins plus modestes et par là plus rapprochés du niveau moyen. Ceux-ci vibrent mieux à l'unisson avec leurs contemporains et, s'ils n'ont pas joué un grand rôle dans les événements historiques, ils nous font [p. 7] connaître du moins le retentissement des faits dans les âmes. Parfois aussi ils nous montrent quelques traits de ce fonds commun et éternel que l'humanité tout entière transmet aux générations nouvelles.
 
-« Bien plus que les vivants, les morts mènent la terre,
+«
+ce Bien plus que les vivants, les morts mènent la terre,
 Dans le moi que je sais et que j'ai reçu d'eux,
 La part que j'ai fournie est un grain de poussière,
 Cet atome est à moi, le reste est aux aïeux.
@@ -67,11 +68,11 @@ La poésie de Félix Milliet est toute simple, elle ne pose pas; ce qu'elle dit,
 
 Le fantastique n'a pas de place dans son imagination. Ici, rien n'est arrangé à plaisir, rien n'est enjolivé, rien n'est fardé. C'est la vérité toute simple et toute nue, le portrait fidèle d'une âme.
 
-[p. 17] Jean-Joseph-Félix Milliet naquit à Valence (Drôme) le 19 juillet 1811. Orphelin dès l'âge de neuf ans, il fut élevé par des amis de sa famille, ainsi que sa sœur Celle, âgée de quatorze ans. M. et madame de la Croix entourèrent les deux enfants de soins et de tendresse. Leur oncle, M. Vialet, colonel d'artillerie, puis Directeur de la manufacture d'armes de Saint-Étienne, s'était retiré dans sa propriété de Saint-Flour, sur la rive droite du Rhône.
+[p. 17] Jean-Joseph-Félix Milliet naquit à Valence (Dr (Drôme) le 19 juillet 1811. Orphelin dès l'âge de neuf ans, il fut élevé par des amis de sa famille, ainsi que sa sœur Celle, âgée de quatorze ans. M. et madame de la Croix entourèrent les deux enfants de soins et de tendresse. Leur oncle, M. Vialet, colonel d'artillerie, puis Directeur de la manufacture d'armes de Saint-Étienne, s'était retiré dans sa propriété de Saint-Flour, sur la rive droite du Rhône.
 
-Au collège de Valence, puis à Lyon, Félix ne semble pas avoir été un écolier bien studieux ni bien attentif. Sur ses livres de classe, il inscrivait lui-même sans vergogne son surnom: Milliet l'étourdi. Il fit pourtant d'assez bonnes études et obtint le diplôme de bachelier lettres. (1) Il avait l'esprit prompt et ouvert, de la facilité pour s'assimiler les connaissances qui lui plaisaient, une excellente mémoire; mais il aimait à passer capricieusement d'une étude à l'autre, se laissant entraîner par cette passion, à laquelle Charles Fourier a donné le joli nom de papillonne.
+Au collège de Valence, puis à Lyon, Félix ne semble pas avoir été un écolier bien studieux ni bien attentif. Sur ses livres de classe, il inscrivait lui-même sans vergogne son surnom: Milliet l'étourdi. Il fit pourtant d'assez bonnes études et obtint le diplôme de bachelier es lettres. (1) Il avait l'esprit prompt et ouvert, de la facilité pour s'assimiler les connaissances qui lui plaisaient, une excellente mémoire; mais il aimait à passer capricieusement d'une étude à l'autre, se laissant entraîner par cette passion, à laquelle Charles Fourier a donné le joli nom de papillonne.
 
-Il était à Paris en 1830 et se préparait aux examens de l'École de Droit, avec son ami M. de Montal, quand éclata la Révolution de juillet. Déjà républicain, il accompagna le peuple, lors de la fuite de Charles dans la pittoresque expédition de Rambouillet.
+Il était à Paris en 1830 et se préparait aux examens de l'École de Droit, avec son ami M. de Montal, quand éclata la Révolution de juillet. Déjà républicain, il accompagna le peuple, lors de la fuite de Charles X, dans la pittoresque expédition de Rambouillet.
 
 Des idées généreuses faisaient alors battre tous les cœurs; ce fut un moment d'espoir, de rénovation sociale et artistique, de vie intellectuelle intense.
 
@@ -100,8 +101,7 @@ Ceux qui ont observé les tableaux et les gravures de cette époque, se souvienn
 Félix Milliet a fidèlement retracé d'après nature le portrait de Louise de Tucé:
 
 J'aime la chevelure
-Dont la noire parure
-Puis doucement s'arrange
+Dont la noire parure Se sépare en bandeaux, Puis doucement s'arrange
 Autour de ton front d'ange
 
 [p. 20] De tes seize ans parée
@@ -118,6 +118,8 @@ Le jeune officier raconte une joute sur l'eau à laquelle il avait pris part. Se
 Oh! c'est qu'elle était là, la jeune demoiselle,
 Assise au bord du Loir,
 Son album à la main, dessinant la tourelle
+
+Du gothique manoir.
 
 Madame de Marescot était une de ces aimables personnes qui, lorsqu'elles ont passé l'âge des plaisirs, aiment encore assister aux gais divertissements de la jeunesse.
 
@@ -164,7 +166,7 @@ Votre joli bouquet de bal.
 Moi, je l'ai recueilli. D'une main attentive
 Je l'ai mis rafraîchir dans une eau pure et vive,
 Après l'avoir couvert d'un long baiser brûlant.
-Et j'ai chaque fleur, sur sa tige flétrie,
+Et j'ai vu chaque fleur, sur sa tige flétrie,
 Reprendre son éclat et renaître à la vie
 Comme par un enchantement.
 
@@ -193,11 +195,11 @@ Jeudi 12 juillet 1838. — Visite à madame de Marescot, confidence proposée et
 
 Dimanche 15 juillet. — Cet après-midi, de une heure à deux, madame de Marescot a rendu visite à madame de Tucé. Moment décisif! A quatre heures visite à madame de Marescot. On colore le refus en disant qu'elle est trop jeune pour qu'on songe à la marier. Elle n'a que seize ans et demi.
 
-Mercredi. Revue. — Le soir, promenade avec M. de Launay. Nous avons parlé d'elle. (1) Il savait à peu près tout. Hélas, il en convient, la naissance est un obstacle insurmontable. Je n'obtiendrai jamais sa main! — Lorsque les fortunes sont assez inégales, on peut lutter; on peut lutter, se faire une position sociale qui satisfasse l'amour-propre ou même l'ambition. Si pour l'obtenir il ne fallait que de l'or, j'en aurais. Je placerais tout ce que je possède dans une de ces opérations hasardeuses dans lesquelles, si on court le risque de perdre sa fortune, on peut aussi avoir la chance de la décupler. S'il ne fallait qu'une position brillante, je pourrais espérer encore; avec du temps et une puissance de volonté comme celle que j'aurais, rien ne me serait impossible.
+Mercredi. Revue. — Le soir, promenade avec M. de Launay. Nous avons parlé d'elle. (1) Il savait à peu près tout. Hélas, il en convient, la naissance est un obstacle insurmontable. Je n'obtiendrai jamais sa main! — Lorsque les fortunes seules sont assez inégales, on peut lutter; on peut lutter, se faire une position sociale qui satisfasse l'amour-propre ou même l'ambition. Si pour l'obtenir il ne fallait que de l'or, j'en aurais. Je placerais tout ce que je possède dans une de ces opérations hasardeuses dans lesquelles, si on court le risque de perdre sa fortune, on peut aussi avoir la chance de la décupler. S'il ne fallait qu'une position brillante, je pourrais espérer encore; avec du temps et une puissance de volonté comme celle que j'aurais, rien ne me serait impossible.
 
 (1) Mademoiselle Louise de Tucé prenait des leçons de M. de Launay, professeur de dessin au collège de Vendôme. Félix s'empressa de lier connaissance avec cet aimable et habile artiste, auquel il demanda des conseils.
 
-[p. 24] Mais il ne dépend pas de moi d'être noble; toute puissance humaine se brise contre un pareil obstacle. Préjugé ou non, c'est une de ces barrières qu'on ne peut espérer de franchir ni de rompre.
+[p. 24] Mais il ne dépend pas de moi d'être né noble; toute puissance humaine se brise contre un pareil obstacle. Préjugé ou non, c'est une de ces barrières qu'on ne peut espérer de franchir ni de rompre.
 
 Jeudi 8 août. — J'ai laissé mes amis à table et je suis sorti. Un heureux hasard m'a fait rencontrer madame de Tucé et mademoiselle Louise au coin de la place. Rien ne pouvait me faire présumer que je la rencontrerais à cette heure. Comme elle était blanche et rose! Comme son grand chapeau de paille lui allait bien! Oh, que je l'aime! Elle a un air aimable, un charme que je ne puis définir! Elle est entrée dans un appartement. Elle était souvent à la fenêtre et regardait sur la place. Ses yeux se sont tournés un instant vers le café. J'y étais, caché par les volets qui ne laissaient qu'une étroite ouverture. J'ai été bien heureux pendant ces quelques minutes. Il me serait impossible de rendre une seule des pensées qui me traversaient l'esprit; ou plutôt je ne pensais pas, j'étais absorbé dans ma contemplation... (1)
 
@@ -208,13 +210,13 @@ Vers six heures et demie, elles sont allées à la promenade. J'étais à cheval
 
 [p. 25] sa taille et gracieuse. M. de Clinchant n'était pas chez lui; elles sont revenues sur leurs pas. Mais j'étais déjà un peu loin, et je n'osais pas tourner la tête. J'ai pris le trot et j'étais déjà à Montoire pour les voir encore une fois, lors qu'elles sont rentrées.
 
-Vendredi. — Je viens du spectacle de marionnettes. Sa servante, j'ai sa lumière à sa fenêtre, et j'ai souhaité à l'ange qui s'endormir un sommeil calme et pur comme son cœur, des songes tout roses comme son frais visage, et suaves comme son âme.
+Vendredi. — Je viens du spectacle de marionnettes. Sa servante, j'ai vu une lumière à sa fenêtre, et j'ai souhaité à l'ange qui va s'endormir un sommeil calme et pur comme son cœur, des songes tout roses comme son frais visage, et suaves comme son âme.
 
-Samedi 6, dix heures et demie du soir. — Les marionnettes jouaient tous les soirs. Je me suis mis en bourgeois et j'y suis retourné; j'avais deviné que ces dames s'y rendraient. Elles étaient déjà dans la salle. Madame de Tucé a la bonté de me faire placer à sa droite.
+Samedi 6, dix heures et demie du soir. — Les marionnettes jouaient tous les soirs. Je me suis mis en bourgeois et j'y suis retourné; j'avais deviné que ces dames s'y rendraient. Elles étaient déjà dans la salle. Madame de Tucé a eu la bonté de me faire placer à sa droite.
 
 Dimanche. — Oh, l'agréable journée! Je venais du dressage de cheval, il était environ huit heures, lorsque madame de Tucé et mademoiselle Louise sont allées chez madame de M... Puis, je les ai suivies au restaurant à la grand messe. De deux heures à quatre heures, M. de Launay a dessiné la maison de madame de Tucé, et mademoiselle Louise avec lui. Je me suis habillé à la hâte pour me rendre chez madame de Marescot. Sept ou huit demoiselles et deux petites jeunes gens étaient autour d'une table, jouant à de petits jeux de cartes. J'ai partie de dessins avec mademoiselle Louise. J'étais un peu éloigné de la table et je pouvais sans affectation la regarder de temps en temps. J'ai admirer ses yeux d'un beau sombre, si doux et si veloutés. Oh, bonheur! trois ou quatre fois, en lui donnant les cartes, j'ai effleuré le bout de ses doigts!
 
-Non, quel que soit le sort qui m'est réservé, je n'oserai jamais me plaindre. Car j'ai des jours si vives et si douces, si inespérées, qu'elles dépassent tout ce que j'étais rêvé! Quoi qu'il m'arrive, je ne puis que bénir le sort, je ne puis que la bénir, elle, source de toutes mes joies si pures et de mon ineffable bonheur!
+Non, quel que soit le sort qui m'est réservé, je n'oserai jamais me plaindre. Car j'ai eu des jours si vives et si douces, si inespérées, qu'elles dépassent tout ce que j'étais rêvé! Quoi qu'il m'arrive, je ne puis que bénir le sort, je ne puis que la bénir, elle, source de toutes mes joies si pures et de mon ineffable bonheur!
 
 Mardi, sept heures un quart. — Je suis au quartier. Je porte souvent mes regards à travers les rideaux de
 [p. 26] sa fenêtre fermée. Elle se regarde le miroir. Elle peigne ses cheveux qui tombent des deux côtés le long de ses joues. Mon cœur bat violemment dans ma poitrine. Je me reproche presque de la regarder ainsi. — Elle n'est pas seule. Est-ce madame de Tucé qui est avec elle? Non. C'est mademoiselle Louise Mousseron. Les deux jolies cousines lissent leurs cheveux. Elles rient, les heureuses filles!
@@ -245,17 +247,17 @@ Un seul mot de pitié... qui n'est venu jamais!
 
 Ai-je malgré moi mériter votre blâme?
 Un feu d'amour divin illuminait mon âme;
-Tout s'éteindre; adieu!... Comme je vous aimais!
+Tout va s'éteindre; adieu!... Comme je vous aimais!
 
 Vendôme. Dimanche. Revue d'ensemble. — Je n'ai fait que penser à elle pendant toute la journée.
 
-Depuis que j'ai quitté Montoire, mes idées sont plus tristes et plus sombres. Là-bas, le bonheur de la voir souvent m'empêchait de considérer combien mes espérances étaient peu fondées; je jouissais du présent sans trop songer à l'avenir. Maintenant mon esprit ressemble à la flamme vacillante d'une lampe qui s'éteindre.
+Depuis que j'ai quitté Montoire, mes idées sont plus tristes et plus sombres. Là-bas, le bonheur de la voir souvent m'empêchait de considérer combien mes espérances étaient peu fondées; je jouissais du présent sans trop songer à l'avenir. Maintenant mon esprit ressemble à la flamme vacillante d'une lampe qui va s'éteindre.
 
 Mardi. — Elles viendront demain à la distribution des prix du collège. — Je suis allé chez le colonel Bignon; nous avons beaucoup parlé d'elle. Monsieur et madame ne tarissent pas d'éloges sur son compte.
 
 [p. 28] Mercredi 29. — J'ai accompagné madame Bignon à la distribution des prix, gardé des places pour madame de Tucé. Quand elles sont arrivées, j'étais placé derrière elles. Obligé de donner ma place à des dames! Je ne voyais plus que son chapeau de paille.
 
-Au sortir j'ai accompagné mademoiselle Louise pendant sa visite à l'exposition des dessins; il y avait des mines de plomb et des aquarelles fort bien.
+Au sortir j'ai accompagné mademoiselle Louise pendant sa visite à l'exposition des dessins; il y avait là des mines de plomb et des aquarelles fort bien.
 
 Pendant le concert, madame Bignon m'avait invité à passer la soirée chez elle. Madame de Tucé et mademoiselle Louise sont venues. Je lui ai donné le bras pour descendre dans la salle à manger. A dîner j'étais près d'elle! On a fait un tour dans le jardin. Rentrée de suite à cause du froid.
 
@@ -292,13 +294,13 @@ Mardi 4. — C'est aujourd'hui ou demain que mon sort se décider. Dois-je crain
 
 Samedi 8. — Madame de Marescot m'envoie la réponse que lui a faite madame de Tucé:
 
-«... J'ai besoin, madame, de parler à cœur ouvert avec vous qui avez toujours témoigné tant d'intérêt à ma fille. Je n'ai parlé ni à Louise, ni à son tuteur de la proposition [p. 30] que vous m'aviez faite car elle, étant bien décidée à ne pas marier ma fille avant ses dix-huit ans accomplis. Car telle était l'intention de M. de Tucé... Vous savez aussi, madame, que ma fille appartient à une des plus anciennes familles du Maine, qui trouverait peu convenable que je fisse faire à Louise une alliance, où elle ne trouverait ni naissance ni titre. Je ne puis vous donner une réponse positive avant d'avoir de nouveaux renseignements. Mais je vous prie, madame, de dire à M. Milliet que je n'en demande ni n'en prends aucun, s'il ne consent premièrement à attendre jusqu'au mois de septembre ou octobre 1839, et s'il ne consent encore à prendre un titre en se mariant, car je crois qu'il n'est pas gentilhomme. Je crains bien qu'il n'y ait élève encore des difficultés relativement à l'éloignement des propriétés que peut avoir M. Milliet. J'ai entendu dire qu'il était de Valence. Je ne pourrais consentir à voir Louise s'éloigner à une aussi grande distance.
+«... J'ai besoin, madame, de parler à cœur ouvert avec vous qui avez toujours témoigné tant d'intérêt à ma fille. Je n'ai parlé ni à Louise, ni à son tuteur de la proposition [p. 30] que vous m'aviez faite car elle, étant bien décidée à ne pas marier ma fille avant ses dix-huit ans accomplis. Car telle était l'intention de M. de Tucé... Vous savez aussi, madame, que ma fille appartient à une des plus anciennes familles du Maine, qui trouverait peu convenable que je fisse faire à Louise une alliance, où elle ne trouverait ni naissance ni titre. Je ne puis vous donner une réponse positive avant d'avoir de nouveaux renseignements. Mais je vous prie, madame, de dire à M. Milliet que je n'en demande ni n'en prends aucun, s'il ne consent premièrement à attendre jusqu'au mois de septembre ou octobre 1839, et s'il ne consent encore à prendre un titre en se mariant, car je crois qu'il n'est pas né gentilhomme. Je crains bien qu'il n'y ait élève encore des difficultés relativement à l'éloignement des propriétés que peut avoir M. Milliet. J'ai entendu dire qu'il était de Valence. Je ne pourrais consentir à voir Louise s'éloigner à une aussi grande distance.
 
 Je vous renouvelle, madame, mes remerciements pour l'intérêt que vous témoignez à Louise, et vous prie d'agréer l'assurance de ma respectueuse attachement.
 
 Félix Milliet à son ami, M. de Montal:
 
-«... Dans le cas où madame de Tucé consentirait à mon mariage, on m'assure qu'elle mettrait pour condition que j'ajoutasse à mon nom celui d'une de mes propriétés, de Saint-Flour par exemple. Si l'on m'eût demandé de prendre un titre, je n'aurais pas besoin de te consulter pour répondre non; mais s'il ne s'agit que de l'addition d'un nom de terre... Je crains d'être inférieur à mon insu par le vif désir que j'ai de cette union. Conseille-moi, toi qui es calme et raisonnable; dis-moi ce que tu en penses. Puis-je promettre cela sans me rendre ridicule? Ceux qui me connaissent savent bien que je ne m'attribuerai jamais un titre qui ne m'appartient pas.
+«... Dans le cas où madame de Tucé consentirait à mon mariage, on m'assure qu'elle mettrait pour condition que j'ajoutasse à mon nom celui d'une de mes propriétés, de Saint-Flour par exemple. Si l'on m'eût demandé de prendre un titre, je n'aurais pas eu besoin de te consulter pour répondre non; mais s'il ne s'agit que de l'addition d'un nom de terre... Je crains d'être inférieur à mon insu par le vif désir que j'ai de cette union. Conseille-moi, toi qui es calme et raisonnable; dis-moi ce que tu en penses. Puis-je promettre cela sans me rendre ridicule? Ceux qui me connaissent savent bien que je ne m'attribuerai jamais un titre qui ne m'appartient pas.
 
 [p. 31] La droiture et la probité de Félix Milliet séduisirent mademoiselle Louise de Tucé; et la sincérité de son amour triompha des absurdes préjugés nobiliaires, plus puissants alors qu'aujourd'hui. Bientôt l'affection des deux jeunes gens d'état devenue réciproque, madame de Tucé eut la sagesse de ne pas s'opposer à l'inclination de sa fille. Elle écrivit à madame de Marescot:
 
@@ -314,7 +316,7 @@ Le Dimanche à midi, quand, quittant la semaine,
 On s'élance à cheval tout à travers la plaine,
 Au galop, plein d'espoir, ivre d'amour. Souvent
 Lorsque tombe la pluie et que souffle le vent,
-Pour passer, ruisselant, un ouvrier qui fume
+Pour passer, ruisselant, sur un ouvrier qui fume
 Et qui mâche en courbant son mors blanchi d'écume,
 Devant une fenêtre, où l'on verre soudain
 Un rideau, soulevé par une blanche main,
@@ -324,6 +326,7 @@ Inquiète, attendait le moment désiré
 Peut-être hélas trop lent à venir à son gré.
 
 [p. 32] Tu ne comprendras pas l'ivresse, le délire,
+La volupté qu'on a de penser, de se dire
 Que votre ange adoré, en vous voyant ainsi,
 Vous plaindra, puis tout bas murmurera: merci.
 Car elle saura bien que c'est à cause d'elle
@@ -372,8 +375,7 @@ Je voudrais être, en mon ivresse,
 Le sylphe heureux qui te caresse.
 
 Mais hélas, je suis peu de chose,
-Ni grand peintre, ni sylphe rose,
-Qu'importe, si tu veux me prendre
+Ni grand peintre, ni sylphe rose, Ni poète à la lyre d'or. Qu'importe, si tu veux me prendre
 Tel que je suis, rêveur bien tendre,
 Avec mon cœur pour tout trésor.
 Mais hélas, je suis peu de chose,
@@ -407,7 +409,7 @@ Et mes jours sans repos et mes nuits sans sommeil,
 Et les vœux insensés que j'adressais au ciel.
 Enfin tu m'entendras dire que je t'adore,
 Te le dire cent fois, puis te le dire encore.
-
+Avril 1839.
 Félix Milliet avait 27 ans au [p. 37] moment de son mariage, Louise de Tucé en avait
 
 1840-1851
@@ -416,7 +418,7 @@ Mon père, dont la famille était originaire de Savoie, rappelait par ses traits
 
 Le visage de ma mère respirait à la fois la douceur et la fermeté. Ses yeux étaient d'un bleu foncé, ses cheveux bruns, presque noirs, ses jones d'une fraîcheur éblouissante; des bandeaux plats encadraient l'ovale très pur de son visage. Ses belles mains ressemblaient à celles de la Joconde, dont elles avaient souvent la pose. La noblesse naturelle de ses manières, le charme de son sourire et la finesse de ses traits justifiaient pleinement sa réputation de beauté. Mon père en était très fier, mais elle ne semblait pas s'en douter. Elle attachait plus de prix au renom que lui méritaient son intelligence, sa droiture et son inépuisable bonté.
 
-Je me souviens pas de l'avoir jamais vue en colère, ni même maussade. Cette constante sérénité d'humeur témoignait du rapport harmonieux qui unit la santé morale à la santé physique dans une nature bien équilibrée.
+Je ne me souviens pas de l'avoir jamais vue en colère, ni même maussade. Cette constante sérénité d'humeur témoignait du rapport harmonieux qui unit la santé morale à la santé physique dans une nature bien équilibrée.
 
 Habituée dès son plus jeune âge à soigner les malades, ma mère avait l'instinct de la médecine. Combien de fois nous a-t-elle guéris! Et son dévouement ne se limitait pas à l'égoïsme familial. Dans une épidémie de choléra, elle fit preuve d'un grand courage, n'hésitant pas à porter secours à ceux qui étaient frappés autour d'elle.
 
@@ -517,7 +519,7 @@ Alors d'un bonheur pur mon triste front s'éclaire,
 Comme un sombre horizon aux rayons du soleil;
 Et je baise mon fils et je bénis sa mère,
 Et j'adresse pour eux une prière au ciel.
-
+A LA MÈRE DE MON ENFANT
 Mère, petite mère!... oh, comme à ton oreille
 Ce mot harmonieux paraîtra bien plus doux,
 Lorsqu'il s'échappera de la bouche vermeille
@@ -548,10 +550,11 @@ Oh, dis-moi tout cela, je saurai te comprendre,
 Dis-moi tout ton bonheur, je t'en prie à genoux,
 Car je te porte envie et, si j'étais moins tendre,
 Et si je t'aimais moins, j'en deviendrais jaloux.
-
+Pontivy, octobre 1840.
+2
 Ma sœur Alix naquit le 18 mai 1842. Elle était toute fluette, et l'ordonnance de M. Milliet, un colosse, la portait à bras tendu dans le creux de sa main.
 
-M. Milliet, atteint d'une maladie du larynx, qui l'empêchait de bien faire entendre les commandements militaires, se décida un peu étourdiment à donner sa [p. 43] démission. Les connaissances spéciales qu'il possédait auraient lui procurer, dans les haras, une place qui lui eût permis d'attendre sa retraite. Il préféra s'installer au Mans. C'est que je vins au monde, le 6 mars 1844. (1)
+M. Milliet, atteint d'une maladie du larynx, qui l'empêchait de bien faire entendre les commandements militaires, se décida un peu étourdiment à donner sa [p. 43] démission. Les connaissances spéciales qu'il possédait auraient lui procurer, dans les haras, une place qui lui eût permis d'attendre sa retraite. Il préféra s'installer au Mans. C'est là que je vins au monde, le 6 mars 1844. (1)
 
 J'étais un gros blondin paisible, facile à élever, comme tous les enfants bien portants. On me confia aux soins affectueux d'une jolie et excellente petite bonne de quinze ans, Émilie, que nous appelions Mélotte. Je ne crois pas que celle-là ait oublié une seule fois sa tâche de gardienne, même lorsque, à la promenade, elle rencontrait — oh, bien par hasard! — un beau gars de vingt ans, Charles Delaporte, habile ouvrier décorateur, qu'elle ne tarda pas à épouser. J'ai conservé un vague mais charmant souvenir de cette idylle, à laquelle j'assistais sans la comprendre.
 
@@ -619,7 +622,7 @@ Au printemps, j'avais été très étonné de voir de petites boules jaunes sort
 
 Ma grand mère avait donné à Alix une génisse nommée Néra, à Fernand une petite voiture et un âne. Notre bonheur était de nous berlauder dans des sentiers tout creusés d'ornières, et surtout de nous verser tout exprès dans les fossés, ce qui est, comme chacun sait, très amusant.
 
-Comme beaucoup de petites filles, Alix aimait à imiter la tournure et les manières des vieilles personnes. Elle savait retrousser sa robe d'un geste particulier, à la façon de sa grand mère, elle se redressait et s'avançait comme elle d'une démarche décidée, en frappant un peu du talon. Il était divertissant de reconnaître dans cette gamine la caricature de madame de Tucé. Celle-ci était la première à s'en amuser, se souvenant qu'elle aussi, dans son jeune âge, avait ce même talent. Il dénote à la fois le goût de l'observation critique et ce don précieux: deviner ce qui peut faire [p. 52] rire les autres. Quand elle est exempte de méchanceté, la gaieté est une si bonne chose!
+Comme beaucoup de petites filles, Alix aimait à imiter la tournure et les manières des vieilles personnes. Elle savait retrousser sa robe d'un geste particulier, à la façon de sa grand mère, elle se redressait et s'avançait comme elle d'une démarche décidée, en frappant un peu du talon. Il était divertissant de reconnaître dans cette gamine la caricature de madame de Tucé. Celle-ci était la première à s'en amuser, se souvenant qu'elle aussi, dans son jeune âge, avait eu ce même talent. Il dénote à la fois le goût de l'observation critique et ce don précieux: deviner ce qui peut faire [p. 52] rire les autres. Quand elle est exempte de méchanceté, la gaieté est une si bonne chose!
 
 Nos jours s'écoulaient doucement, et il me semble que nous avions conscience de notre bonheur.
 
@@ -642,9 +645,9 @@ Nous croyions le voisin absent. Mais soudain éclate une voix irritée. Nous fuy
 
 A notre grand étonnement, Émile, au lieu de se
 
-(1) Il faut lire dans le Nouveau-Monde de Fourier (1829) les chapitres sur la gourmandise. Que de progrès sociaux ne réaliserait-elle pas en Harmonie? Par elle, la jeunesse reprendrait intérêt aux travaux agricoles; le consommateur n'absorverait en quel terrain et selon quelle méthode on la cultive et les falsifications, ces « fourberies de l'esprit commercial seraient impossibles; les ouvriers recevraient des aliments sains et suffisants pour réparer leurs fatigues; l'intempérance disparaîtrait, car une gastronomie raisonnée est le meilleur préservatif contre les abus de la table. « C'est la nature qui donne aux enfants de tous pays un goût si général pour les couleurs fines, crèmes sucrées, limonades, etc. » Eugène Sue s'est servi de ces mêmes raisons pour montrer les heureux effets de la gourmandise. D'ailleurs les idées de Fourier se trouvées dès à en partie réalisées par les coopératives de production, les lignes sociales d'hôtellerie, les restaurants coopératifs, les cantines scolaires et, dans certaines écoles maternelles, l'enseignement de la théorie des fractions ne se fait-il pas avec des fruits et des gâteaux?
+(1) Il faut lire dans le Nouveau-Monde de Fourier (1829) les chapitres sur la gourmandise. Que de progrès sociaux ne réaliserait-elle pas en Harmonie? Par elle, la jeunesse reprendrait intérêt aux travaux agricoles; le consommateur n'absorverait en quel terrain et selon quelle méthode un légume a été cultive et les falsifications, ces « fourberies de l'esprit commercial seraient impossibles; les ouvriers recevraient des aliments sains et suffisants pour réparer leurs fatigues; l'intempérance disparaîtrait, car une gastronomie raisonnée est le meilleur préservatif contre les abus de la table. « C'est la nature qui donne aux enfants de tous pays un goût si général pour les couleurs fines, crèmes sucrées, limonades, etc. » Eugène Sue s'est servi de ces mêmes raisons pour montrer les heureux effets de la gourmandise. D'ailleurs les idées de Fourier se trouvées dès à en partie réalisées par les coopératives de production, les lignes sociales d'hôtellerie, les restaurants coopératifs, les cantines scolaires et, dans certaines écoles maternelles, l'enseignement de la théorie des fractions ne se fait-il pas avec des fruits et des gâteaux?
 
-[p. 54] cacher, tout droit à sa mère. — Madame Laure Magnin, excellente musicienne, était une jeune veuve, qui cherchait une consolation à son chagrin dans la lecture des poèmes les plus romantiques et des romans les plus romanesques. Vivant ainsi dans un monde imaginaire, qui surexcitait sa sensibilité d'artiste, elle ne voyait plus très sainement les choses réelles. Aveuglée de plus par l'amour maternel, son fils lui apparaissait comme le plus beau, le plus intelligent et le meilleur des êtres, ses sottises étaient des traits de génie, et elle avait communiqué à Émile son exaltation. Notre héros de venir donc se jeter en pleurant aux pieds de sa mère, lui baiser les mains avec transport, et s'écrier: « O ma mère, nous sommes perdus! M. X... nous donner des gifles; protégez-nous, sauvez-nous! » Et la mère de lui répondre, en couvrant sa tête de baisers: « O mon fils bien-aimé, calme-toi, ne crains rien! Je suis pour te défendre. Qu'il vienne donc, ton ennemi! Bien hardi qui oserait lever la main sur mon enfant! »
+[p. 54] cacher, va tout droit à sa mère. — Madame Laure Magnin, excellente musicienne, était une jeune veuve, qui cherchait une consolation à son chagrin dans la lecture des poèmes les plus romantiques et des romans les plus romanesques. Vivant ainsi dans un monde imaginaire, qui surexcitait sa sensibilité d'artiste, elle ne voyait plus très sainement les choses réelles. Aveuglée de plus par l'amour maternel, son fils lui apparaissait comme le plus beau, le plus intelligent et le meilleur des êtres, ses sottises étaient des traits de génie, et elle avait communiqué à Émile son exaltation. Notre héros de venir donc se jeter en pleurant aux pieds de sa mère, lui baiser les mains avec transport, et s'écrier: « O ma mère, nous sommes perdus! M. X... va nous donner des gifles; protégez-nous, sauvez-nous! » Et la mère de lui répondre, en couvrant sa tête de baisers: « O mon fils bien-aimé, calme-toi, ne crains rien! Je suis là pour te défendre. Qu'il vienne donc, ton ennemi! Bien hardi qui oserait lever la main sur mon enfant! »
 
 Elle était superbe comme une grande tragédienne. Nous autres, simples petits bourgeois, habitués au calme bon sens de notre mère, nous restions abasourdis. Très penauds, nous nous attendions à être sévèrement punis. — Point du tout! C'était le voisin qui avait tort. Il entre enfin, rouge de colère, bégayant. Il se plaint des méfaits de ce gamin, de ce polisson...
 
@@ -708,7 +711,7 @@ Plus tard, j'ai appris et essayé de pratiquer un principe généralement admis,
 
 Les pianistes, dira-t-on, nous condamnent aussi au supplice d'entendre leurs gammes. Cela est vrai; ils peuvent du moins faire plaisir aux autres, s'ils parviennent (chose rare) à avoir du talent. Mais si vous remarquez que les fumeurs crachent salement partout, que leur gosier desséché réclame des rafraîchissements qui sont le plus souvent des boissons alcooliques, que le cigare mène à l'estaminet, que les connaissances faites dans ce lieu ne sont pas toujours très recommandables, vous avouerez comme moi que les fumeurs sont des gens bien désagréables et qu'il ne s'en soucient guère.
 
-Il en est qui jettent à terre des allumettes mal éteintes, au risque d'incendier une forêt. J'ai près de Rambouillet de vastes espaces, autrefois couverts de magnifiques ombrages, ravagés en quelques heures par le feu; j'ai aussi d'horribles brûlures causer la mort d'une jeune fille, dont les vêtements avaient été mis en flammes par l'imprudence d'un fumeur.
+Il en est qui jettent à terre des allumettes mal éteintes, au risque d'incendier une forêt. J'ai vu près de Rambouillet de vastes espaces, autrefois couverts de magnifiques ombrages, ravagés en quelques heures par le feu; j'ai vu aussi d'horribles brûlures causer la mort d'une jeune fille, dont les vêtements avaient été mis en flammes par l'imprudence d'un fumeur.
 
 Plus tolérante que moi, ma mère ne se plaignait jamais de cette odeur de tabac, qui pourtant l'incommodait.
 
@@ -720,7 +723,7 @@ Si, de loin, elle nous eut ordonné de fuir, le chien se fût précipité sur no
 
 Bientôt la rage se manifesta par des signes évidents. Mon père prit son fusil et tira un premier coup. Blessé seulement, le chien lança sur son maître un regard de reproches si suppliant que la main de mon père tremblait. Il lui fallut un violent effort pour se décider à achever la malheureuse bête.
 
-Nous étions si jeunes alors que l'action héroïque (1) de notre mère nous sembla toute naturelle, mais c'était un de ces exemples de courage qui restent gravés dans la mémoire. Les plus beaux sermons sont moins efficaces pour élever les cœurs.
+Nous étions si jeunes alors que l'action héroïque (1) de notre mère nous sembla toute naturelle, mais c'était là un de ces exemples de courage qui restent gravés dans la mémoire. Les plus beaux sermons sont moins efficaces pour élever les cœurs.
 
 (1) Il faut songer qu'à cette époque le virus antirabique était encore inconnu.
 
@@ -740,9 +743,9 @@ Le docteur Barbier était un homme d'une haute valeur intellectuelle et morale. 
 
 Son jugement droit et la finesse de son sens littéraire en faisaient un critique à la fois sévère et bienveillant. Mon père, très modeste, tenait grand compte de ses avis. Tous deux s'étaient affiliés à la franc-maçonnerie, où leur avancement fut rapide; tous deux collaboraient avec zèle à un vaillant journal républicain, le Bonhomme manceau et au Jacques Bonhomme, auquel Joigneaux donna d'intéressants articles sur l'agriculture.
 
-[p. 67] C'est que parurent d'abord les chansons que F. Milliet improvisait au jour le jour. Lorsqu'elles furent réunies en un petit recueil, Napoléon Gallois leur fit une charmante préface qui mérite d'être rappelée ici:
+[p. 67] C'est là que parurent d'abord les chansons que F. Milliet improvisait au jour le jour. Lorsqu'elles furent réunies en un petit recueil, Napoléon Gallois leur fit une charmante préface qui mérite d'être rappelée ici:
 
-Que fait le peuple, demandait Mazarin? — Il chante. — Il chante! Alors il paiera. Mazarin avait raison, Mazarin avait tort: Il avait raison, car le pauvre peuple payait, en effet; il avait tort, car la chanson n'est pas toujours l'indice de la résignation. Ce proverbe en France: Tout finit par des chansons, a cessé d'être une vérité, depuis 1789.
+Que fait le peuple, demandait Mazarin? — Il chante. — Il chante! Alors il paiera. Mazarin avait raison, Mazarin avait tort: Il avait raison, car le pauvre peuple payait, en effet; il avait tort, car la chanson n'est pas toujours l'indice de la résignation. Ce proverbe né en France: Tout finit par des chansons, a cessé d'être une vérité, depuis 1789.
 
 La chanson, c'est, dans les temps où nous vivons, aussi bien que sous Mazarin affamé d'impôts, la gaîté dans la souffrance, la richesse de l'esprit dans la misère physique, le rayon de soleil au milieu des frimas; que d'espérances elle a bercées, que de douleurs elle console!
 
@@ -750,7 +753,7 @@ Aussi, voyez-la se glissant partout où règne la franchise du cœur: à l'ateli
 
 Enorgueillissons-nous de ce que la chanson est éminemment française.
 
-Elle se glisse partout, disais-je? Hélas! non; elle s'arrête au seuil du palais, des aristocratiques hôtels; elle sait que n'est pas sa place, qu'elle n'y découvert, inaperçue, elle si humble, si simple, si bonne fille, à côté de sa sœur adultérine la romance, minaudière, parée, guindée, fardée, coquette, comme les grandes dames que les beaux du monde préfèrent à l'aimante et modeste grisette. Repoussée du salon, elle entre au cabaret, et trempe sa croûte de pain
+Elle se glisse partout, disais-je? Hélas! non; elle s'arrête au seuil du palais, des aristocratiques hôtels; elle sait que là n'est pas sa place, qu'elle n'y découvert, inaperçue, elle si humble, si simple, si bonne fille, à côté de sa sœur adultérine la romance, minaudière, parée, guindée, fardée, coquette, comme les grandes dames que les beaux du monde préfèrent à l'aimante et modeste grisette. Repoussée du salon, elle entre au cabaret, et trempe sa croûte de pain
 [p. 68] dans un doigt de vin, et y trouve le peuple qui la comprend et qui l'aime. La conspiration ne doit-elle pas la rendre fière? Voilà pourquoi la chanson est populaire en France; voilà pourquoi les chansonniers qui savent chanter aux masses leur langage, leurs souffrances, leurs aspirations, leur vider un peu de joie et d'oubli dans le calice d'amertume, permettent leur légitime part de cette popularité.
 
 Les chansons que voici font l'œuvre d'un nouveau venu, après Désaugiers, après Émile Debraux, après Béranger, après le prolétaire P. Dupont. Trouvera-t-il à son tour une petite place au banquet? Il a chanté d'abord pour lui, avec son cœur, et quand on chante ainsi, l'on chante pour tout le monde. Mon amitié indiscrète lui adressera un jour au juge suprême en matière de goût, à celui dont les vers sont les odes de la rue, à Béranger, une des productions de Félix Milliet, ayant, je crois, pour refrain: « Plus de chansons! » Béranger répondit ainsi à cet envoi:
@@ -759,11 +762,13 @@ Les chansons que voici font l'œuvre d'un nouveau venu, après Désaugiers, apr�
 
 Cet encouragement du maître a porté ses fruits; Félix Milliet a oublié son refrain; il a chanté et voici ses œuvres. Populaires au fond de la province qu'il habite, elles le deviendront à Paris aussi, car un seul sentiment les a dictées: l'amour de la République, la foi dans notre immortelle devise: Liberté, Égalité, Fraternité.
 
+Napoléon Gallois
+
 Ces chansons eurent au Mans un vrai succès. Un jeune ouvrier mécanicien, Charles Delaporte, qui avait une très belle voix, les chantait dans les réunions populaires, et la foule, charmée d'entendre exprimer ses propres pensées, reprenait en chœur les refrains. (1) Le
 
 (1) Ch. Delaporte devint ingénieur, construisit un chemin de fer en Roumanie, puis de retour au Mans, fut élu conseiller municipal.
 
-[p. 69] progrès marche lentement; depuis cette époque lointaine les aspirations du peuple et les promesses du parti républicain n'ont pas beaucoup changé. Il faut croire que ce programme n'est pas inutile à rappeler, puisqu'il soulève encore l'opposition violente de nombreux aveugles, restés les défenseurs attardés du passé qui mourir.
+[p. 69] progrès marche lentement; depuis cette époque lointaine les aspirations du peuple et les promesses du parti républicain n'ont pas beaucoup changé. Il faut croire que ce programme n'est pas inutile à rappeler, puisqu'il soulève encore l'opposition violente de nombreux aveugles, restés les défenseurs attardés du passé qui va mourir.
 
 Béranger était alors le plus populaire des poètes. F. Milliet lui dédia une de ses chansons:
 
@@ -798,11 +803,18 @@ De devenir un jour l'écho léger,
 Vague et lointain de votre grande lyre.
 Chantez encore, ô Béranger.
 
-« Je vous remercie, monsieur, de la charmante chanson que vous m'adressez. Je vous ai dit chantes, et ce mot vous le répétez de la façon la plus flatteuse pour moi.
+«
+15 avril li
+Le poète répondit:
+ce Je vous remercie, monsieur, de la charmante chanson que vous m'adressez. Je vous ai dit chantes, et ce mot vous le répétez de la façon la plus flatteuse pour moi.
 
 « J'ai une réponse bien simple à faire à vos couplets, double inspiration du cœur et de l'esprit. J'ai soixante-neuf ans, monsieur, et quand vous serez arrivé à cet âge, la raison qu'on a alors de se taire ne vous apparaîtra que trop clairement.
 
 « Heureusement pour vous et pour vos amis, vous avez longtemps à chanter encore. Profitez-en, monsieur, et conservez bon souvenir au vieux chansonnier qui vous prie de croire à sa considération bien cordiale.
+
+a BÉRANGER
+
+« Passy, 18 avril 1849 »
 
 Nous ne donnons ici que quelques spécimens des nombreuses chansons composées par Félix Milliet. D'un bout à l'autre de ce recueil, ce sont les mêmes sentiments qui animent le poète: la haine de la tyrannie, la pitié pour ceux qui souffrent, l'aspiration vers une [p. 71] organisation plus équitable de la société, la foi dans un avenir de paix et d'harmonie mondiale.
 
@@ -844,7 +856,7 @@ N'espérez pas le réduire aux abois.
 D'effroi bientôt il vous fera pâlir,
 En rugissant son antique devise:
 Vivre libre ou mourir!
-
+Avril 1849.
 La Commission exécutive était alors composée de Lamartine, Arago, Ledru-Rollin, Marie et Garnier-Pagès, « républicains timides, dont la politique ne répondait plus aux aspirations des démocrates et des socialistes. La misère était grande. On avait essayé d'y remédier par la création d'ateliers nationaux, où cent mille ouvriers presque inoccupés faisaient semblant de travailler. C'était une dangereuse armée de mécontents.
 
 Le 15 mai, une première émeute fut aisément réprimée; on emprisonna Blanqui, Barbès et Raspail. Mais lorsque le Gouvernement licencia brusquement les ateliers nationaux, les ouvriers abandonnés sans ressources, s'insurgèrent. Ce mouvement dura trois jours (du 23 au 26 juin). Les ouvriers ne furent vaincus qu'après une lutte sanglante. La dure répression qui suivit cette émeute arracha à Félix Milliet ce cri de pitié:
@@ -893,7 +905,8 @@ Gloire aux martyrs, honte aux bourreaux!
 Voilà le cri du peuple en France.
 
 Bien avant que Zola eût écrit son beau roman intitulé Travail, F. Milliet voulut attirer l'attention sur une des plus criantes injustices sociales. Un capitaliste, dont la fortune n'a pas toujours une source très pure, achète, par exemple, quelques actions de [p. 74] charbonnages. De ce fait, ses descendants seront à jamais exemptés de tout travail, tandis qu'une famille d'honnêtes ouvriers n'aura aucune part dans la plus-value que son travail seul aura produite. Elle verra ses enfants, affaiblis par la misère, s'étioler par la prolongation de travaux excessifs et insalubres.
-
+LE MINEUR
+Complainte inédite
 Enfant conçu dans le délire
 D'un mutuel et saint amour,
 Pour lui commence le martyre
@@ -915,8 +928,7 @@ Elle songeait à l'avenir.
 A son premier cri dans ce monde,
 Il n'eut, pour apaiser sa faim,
 Rien qu'une mamelle inféconde
-Où sa bouche s'attache en vain.
-
+Où sa bouche s'attache en vain. Travaille, etc..
 Le père, au retour de l'ouvrage,
 Prend l'enfant dans ses bras nerveux,
 Et dit à sa femme: Courage!
@@ -925,8 +937,7 @@ Je travaillerai comme deux.
 [p. 75] La pauvre mère que déchire
 La maladie et les douleurs,
 A répondu par un sourire
-Encore plus triste que ses pleurs.
-
+Encore plus triste que ses pleurs. Travaille, etc..
 O puissance de la nature!
 L'enfant croît dans ce triste lieu,
 Comme une plante sans culture
@@ -934,8 +945,7 @@ Qui pousse à la grâce de Dieu.
 Sa faible main soulève à peine
 La pioche et la pince de fer.
 Que le père avec lui l'emmène:
-Ils se plongent dans leur enfer.
-
+Ils se plongent dans leur enfer. Travaille, etc..
 Dans les entrailles d'une mine,
 Séjour à la tombe pareil,
 La travaille l'homme-machine,
@@ -943,8 +953,7 @@ Manquant d'air pur et de soleil.
 Enseveli dans sa retraite,
 Il fouille du matin au soir
 Et, de temps à autre, l'on jette
-A sa faim un peu de pain noir.
-
+A sa faim un peu de pain noir. Travaille, etc..
 Il grandit, nouveau sacrifice!
 Il entend l'appel du tambour;
 L'État le prend pour le service.
@@ -952,18 +961,16 @@ Sors de ces lieux, affreux séjour,
 Où ton corps chétif se déforme,
 Allons, conscrit, redresse-toi!
 Tu vas revêtir l'uniforme
-Et devenir soldat du Roi.
-
+Et devenir soldat du Roi. Travaille, etc..
 Embrasse ton père et ta mère,
 Puis sous les drapeaux prends ton rang;
-donc, enfant du prolétaire,
+Va donc, enfant du prolétaire,
 Tu n'as pas d'or, donne ton sang!
 
 [p. 76] Car, vois-tu bien, l'or seul exempte
 D'avoir du courage et du cœur.
 Celui qui possède une rente
-N'a pas besoin d'autre valeur.
-
+N'a pas besoin d'autre valeur. Travaille, etc...
 Du riche ayant payé la dette,
 Tu reviens, las de guerroyer;
 Mais la mort, hideuse muette,
@@ -971,8 +978,7 @@ S'est assise au pauvre foyer.
 Ta mère n'est plus et ton père
 Gît sur une paille en fumier;
 Bientôt il meurt. Pour qu'on l'enterre,
-Tu donnes ton drap dernier.
-
+Tu donnes ton drap dernier. Travaille, etc..
 Doux miracle de la jeunesse!
 L'amour a fait battre ton cœur,
 Et, même au sein de la détresse,
@@ -986,12 +992,12 @@ Travaille, travaille, travaille!
 Loin du soleil qui luit si beau,
 Travaille, travaille, travaille!
 Dans la mine, sombre tombeau.
-
+Mars 1851.
 L'atténuation de la misère, tel est le grave et urgent problème auquel s'attachent avec passion tous les socialistes. Évidemment, l'inégalité actuelle dans la répartition des richesses et des joies de la vie est excessive et intolérable. Une société dans laquelle on voit, à côté de nombreux fainéants qui s'amusent, de
 [p. 77] courageux travailleurs réduits à mourir de faim, n'est pas une société bien organisée.
 
-Félix Milliet se fait l'écho des revendications ouvrières:
-
+Félix Milliet se fait l'écho des revendications ouvrières: ;
+LA FAIM
 Du pain, du pain!
 Voilà le refrain
 Que chante la faim.
@@ -1007,8 +1013,7 @@ Chefs de sectes et d'écoles,
 Ce travers vous est commun
 De n'avoir que des paroles
 Pour les estomacs à jeun.
-
-N'excite pas nos désirs,
+La jalousie inféconde N'excite pas nos désirs,
 Gardez, ô puissants du monde,
 Votre luxe et vos plaisirs.
 
@@ -1017,8 +1022,7 @@ Vous enivre de ses bruits,
 Sur l'aile de la tempête
 La faim entre en nos réduits.
 
-Quand vos filles et vos femmes
-Les nôtres, les pauvres âmes,
+Quand vos filles et vos femmes S'épanouissent au bal. Les nôtres, les pauvres âmes,
 Tremblent d'un frisson fatal.
 
 O [p. 78] vous qui dansez, légères,
@@ -1059,20 +1063,19 @@ Et mets ton petit chapeau;
 Viens sur la pelouse verte
 Où tourbillonne le bal;
 De l'orchestre bruyant entends-tu le signal?
-C'est la danse
-Pour mieux suivre la cadence,
-
-Que fais-tu dans la rue,
+C'est la danse Qui commence Ses joyeux festons; Pour mieux suivre la cadence, Chantons, chantons,
+Ma charmante, chantons.
+Que fais-tu là dans la rue,
 Jeune femme au teint fardé,
 Montrant ton épaule nue
 A ce passant attardé?
-Ah! c'est la faim qui te presse,
-Tous les trésors à l'encan;
+Ah! c'est la faim qui te presse, Et tu mets de ta jeunesse- Tous les trésors à l'encan;
 La prostitution te rive à son carcan!
-
-Il a des pardons.
+Vierge folle,
+Dieu console, Il a des pardons.
 Souffrance est une auréole,
 Pauvre femme, chantons. (1)
+Le parti démocratique
 
 Pleure de vaillants soldats;
 Héros qu'un destin inique
@@ -1083,12 +1086,13 @@ L'espoir, baume souverain;
 
 (1) Le docteur Barbier critiquait, avec raison, ce refrain, qui paraît célébrer l'insouciance. Cependant les grands musiciens et les grands artistes ont aussi chanté leur douleur.
 
-[p. 80] Amis, chantons comme eux ce consolant refrain:
-Que nous combattons,
+[p. 80] Amis, chantons comme eux ce consolant refrain: Prolétaire, La misère Que nous combattons,
 Disparaîtra de la terre;
-
+Chantons, chantons,
+Prolétaires, chantons.
+Septembre 1849-
 Il n'eût pas fallu chanter, mais veiller, et frapper vigoureusement les conspirateurs et les traîtres.
-
+A NOS ENFANTS
 Air nouveau de madame Laure Magnin
 
 Le monde ancien tombe en décrépitude,
@@ -1118,15 +1122,16 @@ Dont nos labeurs creusèrent les sillons;
 Nous, vos aînés, nous succomberons tous;
 Nous remplissons le rôle de Moïse,
 Enfants chéris, nous travaillons pour vous.
-
+Novembre 1849.
 Socialiste convaincu, F. Milliet n'était pas partisan de la « guerre des classes ». Pour lui, le peuple est composé de tous les citoyens, riches et pauvres, Français et étrangers. Déjà les haines de races tendent à disparaître; l'internationalisme et l'antimilitarisme rendront de plus en plus rares les guerres de conquêtes, mais non la guerre sociale entre patrons et ouvriers. Une répartition plus équitable des richesses entre le capital, le travail et le talent peut seule arrêter cette lutte fratricide, aussi folle et aussi condamnable que le chauvinisme d'autrefois. (1)
+MARCHONS EN FRÈRES
 
 Air nouveau de P. Garraud
 
 Trop longtemps attisant les haines,
 Divisant pour mieux asservir,
 Des maîtres ont rivé nos chaînes;
-L'union nous affranchir.
+L'union va nous affranchir.
 Dans les campagnes, dans les villes,
 Sous le chaume, dans les palais,
 Le tocsin des guerres civiles
@@ -1134,7 +1139,7 @@ N'aura plus d'échos désormais.
 
 [p. 82] Bourgeois, soldats et prolétaires
 Se sont enfin serré la main;
-Sous l'étendard républicain.
+Marchons en frères Sous l'étendard républicain.
 
 Nous sommes faits pour vivre ensemble,
 L'harmonie est l'état normal;
@@ -1213,8 +1218,7 @@ Versa l'huile et le vin
 A ma muse gisante
 Au revers du chemin;
 Vous dont la voix est pleine
-De charme et de douceur,
-Merci du fond du cœur.
+De charme et de douceur, Bonne Samaritaine, Merci du fond du cœur.
 
 Qu'il inonde notre âme,
 Nos sens et notre cœur,
@@ -1227,11 +1231,10 @@ Démasquons bien le Jésuite,
 Car il se glisse partout,
 Ce gueux à face maudite
 Chez nous est encor debout;
-Pour en purger à jamais
-Nommons des Républicains,
-Mais de vrais Républicains.
-
-Comme un vrai caméléon,
+Pour en purger à jamais Le territoire français,
+Citoyens, citoyens, Nommons des Républicains,
+Citoyens, citoyens, Mais de vrais Républicains.
+Le Jésuite se transforme Comme un vrai caméléon,
 Il endosse l'uniforme
 Quand cela lui semble bon,
 Mais, soldat ou général,
@@ -1281,17 +1284,18 @@ Monsieur Crédit est bon enfant.
 Monsieur Crédit serait content
 D'être choisi pour Président.
 Mais hélas! qu'on le lui pardonne,
-C'est en attendant la couronne. (1)
+C'est en attendant la couronne. (1) Ah! ah! ah! oui vraiment
 Monsieur Crédit est bon enfant.
 
 Monsieur Crédit nous a promis
 Que l'on serait de ses amis,
 Pourvu que l'on aille à la messe,
-Et que surtout l'on se confesse.
-Monsieur Crédit est bon enfant.
+Et que surtout l'on se confesse. Ah! ah! ah! oui vraiment, Monsieur Crédit est bon enfant.
 
 On dit que de ces lieux divins
 Les nobles seront chérubins,
+
+(1) Poète, prophète.
 
 [p. 91] Les jésuites seront archanges,
 Et tous les Blancs de petits anges.
@@ -1310,13 +1314,11 @@ N'es-tu qu'un rêve, ô liberté!
 
 De tout républicain sincère
 Faisant un vil conspirateur,
-Chaque journal du ministère
-Déjà commencent les poursuites...
+Chaque journal du ministère Se transforme en accusateur. Déjà commencent les poursuites...
 Puis, on met l'Université
 Sous l'éteignoir des bons Jésuites,
 N'es-tu qu'un rêve, ô liberté!
-
-On remet le bât sur le dos,
+Au travailleur, au prolétaire. On remet le bât sur le dos,
 Loin de soulager la misère,
 On forge de nouveaux impôts.
 Et le peuple, qui sert d'enclume,
@@ -1364,18 +1366,15 @@ Ces lâches, sans péril,
 Nous ont livré bataille!
 Ah, pour la représaille!
 Armons-nous du fusil.
-Et que, de toutes parts,
-Contre leurs cavalcades
+Et que, de toutes parts, Les grandes barricades Contre leurs cavalcades
 Nous servent de remparts!
 
 Alors l'arbre géant
 Succombe sous la hache,
-Ce pavé qu'on arrache
-Mais sur le boulevard
-Nous accourons en hâte,
+Ce pavé qu'on arrache Se dresse triomphant. Mais sur le boulevard La fusillade éclate Nous accourons en hâte,
 Hélas, c'était trop tard!
 
-Aux marches du palais
+Aux marches du palais Où Guizot se prélasse,
 
 Promenons aux flambeaux
 Cette horrible hécatombe;
@@ -1415,7 +1414,7 @@ L'introduction est une parodie des prétentieuses synthèses historiques alors �
 
 « Mossieu Réac vint au monde en retard, sa mère l'ayant porté onze mois. — Comme première éducation, sa bonne lui donne les renseignements les plus complets sur tous les Croquemitaines passés, présents et à venir. — Ses études historiques se bornent à apprendre que l'Inquisition était une institution philanthropique et modérée... — Puis, jaloux d'obtenir quelque palme, M. Réac achète la composition d'un camarade. — Ce stratagème réussit. Il est le premier et dîne avec M. Peteloup, homme sévère mais juste. — Ses parents, enchantés, le font habiller de neuf, avec une redingote de toute beauté... —... Le temps des chemins de fer étant venu, un usurier de ses amis le lance sur le baron de Vaumorée de Courteuve, gentilhomme angevin. —
 
-[p. 99] Celui-ci réalise sa fortune placée en mauvaises rentes 5 0/0 et verse le montant dans la caisse du Chemin de fer de Cracovie à Monaco, avec embranchement sur Madagascar. — Les jolis petits actionnaires arrivent en foule. Les actions montent rapidement. — Cependant M. Réac, dans un rapport fort remarquable, annonce qu'une montagne à percer occasionne quelques retards. Les ingénieurs ont rencontré la mer Atlantique, qu'ils avaient oubliée dans les premiers devis; mais on surmontera aisément la difficulté au moyen de rails dits marins, posés sur des consoles en liège. — Cependant les actions commencent à baisser. — Révolté d'tant d'ingratitude, M. Réac se retire avec indignation... et le sac.
+[p. 99] Celui-ci réalise sa fortune placée en mauvaises rentes 5 0/0 et verse le montant dans la caisse du Chemin de fer de Cracovie à Monaco, avec embranchement sur Madagascar. — Les jolis petits actionnaires arrivent en foule. Les actions montent rapidement. — Cependant M. Réac, dans un rapport fort remarquable, annonce qu'une montagne à percer occasionne quelques retards. Les ingénieurs ont rencontré la mer Atlantique, qu'ils avaient oubliée dans les premiers devis; mais on surmontera aisément la difficulté au moyen de rails dits marins, posés sur des consoles en liège. — Cependant les actions commencent à baisser. — Révolté de d'tant d'ingratitude, M. Réac se retire avec indignation... et le sac.
 
 Pour utiliser ses loisirs, M. Réac invente le bousepain, et jette les bases de la grande Société philanthropique pour l'exploitation de la farine de crottin de cheval. — Une commission de savants est nommée par le ministre: Attendu que le bousepain renferme moins de parties nutritives que le pain ordinaire; attendu qu'en raison des difficultés d'extraction, le prix de revient est plus élevé, elle décide qu'il y a lieu d'adopter le bousepain pour le service des hôpitaux...
 
@@ -1423,7 +1422,7 @@ Précurseur des opportunistes et des modernes pragmatistes, M. Réac passe par t
 
 [p. 100] Pour tout homme clairvoyant, les projets de cet autre M. Réac, qui avait nom Louis Napoléon, étaient faciles à deviner: Aux paysans, il promettait de diminuer les impôts; aux ouvriers, il rappelait habilement les tendances socialistes qu'il avait manifestées dans sa jeunesse; mais combien les actes étaient loin des paroles! M. de Falloux venait de livrer les instituteurs à l'autorité des préfets et la direction de l'instruction publique aux Jésuites. Toute réunion politique était sévèrement interdite. Soutenu déjà par les tendances rétrogrades du clergé et d'une bourgeoisie pusillanime, Napoléon gagnait à sa cause quelques-uns des chefs de l'armée. Il se peut que des naïfs se soient laissé tromper par ses belles promesses, mais la véritable force du parti bonapartiste, ce fut le triomphe des âmes vénales.
 
-Par un serment solennel, le Prince Président avjuré fidélité à la République; mais un parjure ne pèse guère à un ambitieux. Criblé de dettes, comme la plupart de ses complices, il ne pouvait plus reculer. Victor Hugo, dans l'Histoire d'un crime, a raconté la lutte suprême des républicains contre l'usurpateur. Le droit fut vaincu par la force.
+Par un serment solennel, le Prince Président avait avjuré fidélité à la République; mais un parjure ne pèse guère à un ambitieux. Criblé de dettes, comme la plupart de ses complices, il ne pouvait plus reculer. Victor Hugo, dans l'Histoire d'un crime, a raconté la lutte suprême des républicains contre l'usurpateur. Le droit fut vaincu par la force.
 
 Napoléon avait trois complices principaux: M. de Saint-Arnaud, ministre de la guerre; M. de Morny, député, et M. Maupas, préfet de police. — Les conspirateurs combinèrent leur plan avec habileté. Trois opérations devaient être exécutées simultanément: arrestation des chefs du parti républicain, investissement de la Chambre des Députés, distribution de troupes dans Paris.
 
@@ -1480,13 +1479,13 @@ Les rouges, en prenant les armes, en tuant les soldats, en pillant les caisses p
 
 Puis il encourage à la délation:
 
-Tout le monde se connaît à trois ou quatre lieues de rayon, dans le département. On donc rechercher, poursuivre, traquer, arrêter un à un, partout où ils se réfugiaient, ces malfaiteurs.
+Tout le monde se connaît à trois ou quatre lieues de rayon, dans le département. On va donc rechercher, poursuivre, traquer, arrêter un à un, partout où ils se réfugiaient, ces malfaiteurs.
 
 Ainsi toutes les lois étaient suspendues. Le militarisme et le cléricalisme s'étaient donné la main.
 
 La lâcheté du peuple acheva l'œuvre néfaste qui allait livrer la France pendant vingt ans à une bande de gens tarés, âpres à la curée. — Cependant pour donner à l'iniquité une apparence de justice, on nomma des tribunaux d'exception, composés chacun d'un [p. 105] général, d'un évêque et d'un préfet. Leur œuvre est comparable à la révocation de l'Édit de Nantes. La portion la plus éclairée et la plus honnête de la population fut chassée de notre pays.
 
-L'exil, dit Victor Hugo, le bannissement, la déportation, la ruine, la nostalgie, la mort, le désespoir de quarante mille familles, c'est ce que l'histoire appelle les commissions mixtes.
+L'exil, dit Victor Hugo, le bannissement, la déportation, la ruine, la nostalgie, la mort, le désespoir de quarante mille familles, c'est là ce que l'histoire appelle les commissions mixtes.
 
 Ce fut un grand désastre. Quelques républicains, ne pouvant supposer que leurs juges fussent avilis à ce point, s'étaient constitués prisonniers. Ils furent jugés sommairement et expédiés à Cayenne. On comptait sur le climat meurtrier pour débarrasser promptement l'usurpateur de ces hommes intègres, en qui s'incarnait la conscience de la Patrie.
 
@@ -1508,6 +1507,8 @@ Nous serons bien heureux de te voir, cependant nous voudrions bien que tu ne soi
 
 Adieu, cher petit père. Ton petit Paulo qui t'embrasse de tout son cœur.
 
+Janvier 1852.
+
 Un désir intense de revoir ses enfants fit oublier à mon père toute prudence. N'y tenant plus, il se rasa la
 [p. 107] moustache et, affublé d'une fausse barbe, se dirigea de grand matin vers son logis. Un excellent ami, M. Morancé, menuisier, fit preuve d'un rare dévouement dans ces circonstances critiques. Il avait apporté à mon père des vêtements d'ouvrier et les deux menuisiers cheminaient en portant sur leurs épaules une longue planche.
 
@@ -1519,7 +1520,7 @@ Des voisins, étonnés de voir deux menuisiers travailler de si bon matin, s'ét
 
 — Allez ouvrir, dit ma mère avec calme. Les agents entrèrent précipitamment, tout joyeux, et croyant tenir déjà la récompense promise pour une telle capture. Bien vite remise de son émotion, Mélotte conduisit obligeamment ces importuns à travers toute la maison, de la cave au grenier, sur les toits, sous l'escalier, elle ne leur fit pas grâce du moindre cabinet. Cependant un mère marchandait à M. Morancé le prix d'une facture.
 
-— Les agents devinaient bien qu'on se moquait d'eux; ils avaient les deux tasses de café inachevées, ils avaient senti l'odeur du tabac. M. Milliet était là, ils en [p. 108] étaient sûrs. Aussi s'obstinaient-ils à fureter partout, et ne se décidaient-ils pas à se retirer.
+— Les agents devinaient bien qu'on se moquait d'eux; ils avaient vu les deux tasses de café inachevées, ils avaient senti l'odeur du tabac. M. Milliet était là, ils en [p. 108] étaient sûrs. Aussi s'obstinaient-ils à fureter partout, et ne se décidaient-ils pas à se retirer.
 
 Toujours calme, madame Milliet leur avait ouvert l'un après l'autre tous les placards, y compris celui au fond duquel s'ouvrait la cachette. Son sang-froid et son assurance étaient tels que les agents finirent par supposer que l'oiseau s'était envolé.
 
@@ -1535,7 +1536,7 @@ Avant notre départ, nous fîmes une visite d'adieu au professeur: « Je sais o�
 
 Je fus très étonné et très confus de mon indiscrétion involontaire, mais frappé aussi d'apprendre qu'il existe plus d'un langage. J'ai retenu cette leçon, et bien souvent j'ai essayé de deviner ce que pense, derrière ce qu'on dit. Pourtant l'interprétation des gestes et de la physionomie reste imprécise et conjecturale. Sans doute, c'est à l'intuition que l'on doit de belles découvertes, mais cette méthode est trop séduisante pour n'être pas dangereuse.
 
-La tâche qui restait à ma mère était lourde: Il fallait s'occuper du déménagement de notre cher logis, vendre ce que nous ne pouvions pas emporter en exil, louer la maison, etc... Et tous ces embarras venaient l'accabler au moment où elle allait donner le jour à un quatrième enfant. Heureusement ma grand mère était pour lui venir en aide. On verra plus loin qu'elle aussi était une vaillante.
+La tâche qui restait à ma mère était lourde: Il fallait s'occuper du déménagement de notre cher logis, vendre ce que nous ne pouvions pas emporter en exil, louer la maison, etc... Et tous ces embarras venaient l'accabler au moment où elle allait donner le jour à un quatrième enfant. Heureusement ma grand mère était là pour lui venir en aide. On verra plus loin qu'elle aussi était une vaillante.
 
 Ce fut un grand chagrin pour madame Milliet de ne pas allaiter sa petite Jeanne, comme elle avait fait pour ses trois premiers enfants. Les émotions l'avaient épuisée. Jeanne fut mise en nourrice près de Fleurigny.
 

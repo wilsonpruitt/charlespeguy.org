@@ -10,23 +10,35 @@ wordCount: 22643
 Dans les vingt-et-un cahiers de leur troisième série,
 année Scolaire 1901-1902, nos cahiers ont publié:
 
-— Charles Péguy. — compte rendu de congrès. 1
+—
+
+Ill-i. Charles Péguy. — compte rendu de congrès. 1
 
 — CHARLES GuiEysse. — Les Universités Populaires et le mouvement ouvrier.................
 
-— JEAN Jaurès. — Études Socialistes.......
+— i »
+
+III-3. — Georges Sorel. — De l'Église et de l'État,
+
+fragments 1 »
+
+III-4. JEAN Jaurès. — Études Socialistes.......
 — GEORGES DELAHACHE. — Juifs.............. »
 
 —
 
 JEAN HuGues. — la Grève. — trois actes... 1 »
 IlI-8. — BERNARD-LAZARE.— les Juifs en Roumanie. 2
-— Tolstoï. — une lettre inédite............... »
+—
+
+III-9. Tolstoï. — une lettre inédite............... »
 III-10. — les Universités Populaires 1900-1901 Paris
 
 — Monographies. — Personnalités..........
 
-Il-14. — Georges Sorel. — Socialismes nationaux... 1
+Il-14. — Georges Sorel. — Socialismes nationaux... i » III-15. — Anatole France. — Cahiers de la Quinzaine 1 »
+
+III-16.
 
 — Charles Péguy. — les élections............. »
 
@@ -39,7 +51,9 @@ de' Finlande. EUR Le Ne RSS RER DEEE
 
 Il-19. — PIERRE QuiLLaARD. — Pour l'Arménie... 3
 
-— Les Universités Populaires
+—
+
+III-20. Les Universités Populaires
 Départements.
 
 — JEAN Deck. — Pour la Finlande.......... »
@@ -209,8 +223,7 @@ A la Bastille!
 Allons à la Bastille.
 
 (1) André Gill, dessinateur et caricaturiste à l'Éclipse, la Lune, etc.
-Administrateur du musée du Luxembourg sous la Commune.
-à Paris (1840). Mort à Paris (1885).
+Administrateur du musée du Luxembourg sous la Commune. Né à Paris (1840). Mort à Paris (1885).
 
 [p. 261] Sur le parcours, tout le long de la rue de Rivoli, ce ne
 
@@ -416,10 +429,12 @@ Latin, la rue du Jardinet, proche de la rue Larrey, où
 
 Quand, à une demi-douzaine, toujours les mêmes
 
+Maroteau, (2) Vermersch, Humbert, Francis Enne, (3) Gustave Puissant, (4) Pilotell, (5) Passedouet, (6)
+
 (1) La Marmite, restaurant coopératif, installé rue Larrey (aujourd'hei disparue), sous les auspices de Varlin, et où se retrouvaient le soir les militants révolutionnaires, dans les dernières
 années du Second Empire.
 
-(2) Maroteau (Gustave), condamné à mort, puis commué aux travaux forcés à perpétuité pour un article de son journal Montagne:
+(2) Maroteau (Gustave), condamné à mort, puis commué aux travaux forcés à perpétuité pour un article de son journal la Montagne:
 « Ah! j'ai bien peur pour Monseigneur lArchevêque de Paris!
 Né » à Chartres (1843). Mort au bagne de l'île Nou (Calédonie), en 1875.
 Un déporté sculpta, sur la pierre de son tombeau, (depuis longtemps
@@ -478,6 +493,8 @@ retourne près de mon gnaf.
 — Mais, on se bat là-dedans. On se dispute tout au
 moins. —
 
+Le gnaf a souri.
+
 Mais non, entrez donc. C'est toujours comme ça.
 Ces messieurs causent.
 
@@ -516,8 +533,7 @@ Vallès, Longuet, Sornet, (1) — qui devait être notre
 gérant, — Paget-Lupicin, (2) Edouard Rouiller, Teulière. (3) D'autres. Désormais, je suis enrôlé. On nous verra côte à côte,
 tous ceux que je viens de nommer, pendant les quinze
 mois qui nous séparent de la Commune, aux manifestations, aux réunions, aux échauffourées, — à l'enterrement de Victor Noir, au 4 septembre, au 31 octobre, au
-22 janvier, — jusqu'à ce qu'enfin, le 16 ventôse an
-(6 mars 1871), douze jours avant le 18 mars, le Père
+22 janvier, — jusqu'à ce qu'enfin, le 16 ventôse an 79 (6 mars 1871), douze jours avant le 18 mars, le Père
 Duchéne hurle dans Paris, grondant et affolé, sa première Grande Colère.
 
 l'argent
@@ -640,6 +656,12 @@ sont constellés de « papillons » rouges (1) devant
 lesquels les groupes s'arrêtent.
 Demain, à 6 heures du matin, cest
 
+LE PÈRE DUCHÈNE
+
+QUI SERA EIS COLÈRE!!!
+
+IL Y A DE QUOI!
+
 Et le lendemain, 6 mars — douze jours avant la victoire
 
 — une armée de camelots s'éparpillait dans les rues,
@@ -669,7 +691,9 @@ Nous ne les paierons pas!
 
 Les marchands d'argent auront beau faire: c'est en vain
 que les huissiers travailleront nuit et jour, que les tribunaux condamneront depuis le lever de l'aurore jusqu'à la
-nuit close, que les conseils de guerre méditeront leurs lugubres arrêts, que les Bretons de Trochu et les soldats de
+nuit close, que les conseils de guerre méditeront leurs lugubres arrêts, que les Bretons de Trochu et les soldats de Chanzy chargeront leurs fusils;
+
+Nous NE PAYERONS PAS!!
 
 On ne tire pas de l'huile d'un mur, on ne fera point sortir
 des caisses vides de la France ruinée les quatre milliards
@@ -715,8 +739,7 @@ l'Hôtel de Ville!
 Que faut-il donc avoir fait de plus que d'avoir enterré
 cinquante ou soixante mille hommes autour de Paris, à
 Châtillon, à Champigny, au Bourget, à Buzenval? Que
-faut-il avoir fait de plus que de trahir pendant six mois de
-les bons citoyens qui voulaient sauver la Patrie et s'opposer à son démembrement?
+faut-il avoir fait de plus que de trahir pendant six mois de suite, emprisonnant au 31 octobre, fusillant au 22 janvier les bons citoyens qui voulaient sauver la Patrie et s'opposer à son démembrement?
 
 Si on ne les met pas en accusation, c'est à soulever les
 réclamations de Jean Hiroux! Combien faudra-t-il tuer de
@@ -828,7 +851,7 @@ cinq ou six de ses hommes saluer, dans son échoppe
 de la rue du Croissant, ce Père Duchéne qui fait la joie
 des terribles soirées aux avant-postes.
 
-— Tiens! nous le croyions plus vieux que cela, le
+— Tiens! nous le croyions plus vieux que cela, le Père Duchêne!
 
 Et les braves gens serraient nos mains. Parfois, on
 allait trinquer au comptoir ou au café voisins.
@@ -1003,7 +1026,7 @@ allait être fusillé pour l'affaire de la Villette, si nous
 n'avions pas fait le Quatre-Septembre. Le voilà qui
 cause avec Raoul Rigault, celui à la barbe, qui a un
 
-(1) Clément (J.-B.), journaliste et poète chansonnier, membre de
+(1) Clément (J.-B.), journaliste et poète chansonnier, membre de la Commune (dix-huitième arrondissement). Né à Boulogne-sur-Seine (183;).
 
 [p. 287] lorgnon. Le grand pâle, aux pommettes saillantes, c'est
 Vermorel. Ce beau vieillard, à la longue barbe blanche,
@@ -1025,7 +1048,7 @@ lèvres minces. Comme il a souffert! Toute sa vie en
 prison. Je te ferai lire cela. Sa femme est morte pendant
 (1) Miot (Jules), membre de la Commune (dix-neuvième arrondissement), membre du Comité de Salut Public. Représentant du
 peuple à la Législative. Transporté à Lambessa (1851).
-(2) Malon (Benoist), membre de Commune (dix-septième arrondissement). Adjoint à la mairie du dix-septième sous le siège. Un
+(2) Malon (Benoist), membre de la Commune (dix-septième arrondissement). Adjoint à la mairie du dix-septième sous le siège. Un
 des fondateurs de l'Internationale.
 (3) Flourens (Gustave), membre de la Commune (vingtième arrondissement). Suppléa son père, Pierre Flourens, dans sa chaire du
 Collège de France. Mêlé activement au 31 octobre. Tué à Chatou,
@@ -1067,7 +1090,7 @@ s''illuminèrent. La Commune était installée.
 Je repris le chemin de la rue du Croissant. A la porte
 de l'imprimerie, je croisai un groupe de fédérés au
 milieu duquel parlait un lieutenant du 248°, mon [p. 289] bataillon du siège, le bataillon de Longuet. Il racontait ce
-qu'il avait vu sur la place de l'Hôtel-de-Viile. Il était
+qu'il avait vu sur la place de l'Hôtel-de-Viile. Ville. Il était
 tout au bas de l'estrade. Il avait pu, plus heureux que
 moi, entendre les discours.
 
@@ -1087,8 +1110,7 @@ Oui, jusqu'à la mort!
 Je remontai à notre bureau du Père Duchéne.
 
 Une lettre était arrivée à mon adresse. Je l'ouvris.
-C'était — ironie du sort — l'annonce des funérailles du
-le matin du 78 mars, lors de la prise des Buttes.
+C'était — ironie du sort — l'annonce des funérailles du garde Turpin, (1) blessé mortellement à Montmartre, le matin du 78 mars, lors de la prise des Buttes.
 
 L'humble citoyen qui agonisait depuis ce jour à Lariboisière mourait au même moment où Paris acclamait
 le drapeau qu'il avait rougi de son sang.
@@ -1132,8 +1154,7 @@ de la Commune qui furent autant d'obscurs héros, nous
 vous attendons demain. Pas à la Porte Maillot, à celle
 des Ternes, où nous avons couché aujourd'hui sur le
 bastion une pièce toute neuve. Nous l'avons baptisée.
-Elle s'appelle le Père Duchéne, et je vous jure qu'elle
-ferme !
+Elle s'appelle le Père Duchéne, et je vous jure qu'elle gueulera ferme !
 En route donc le lendemain matin pour la Porte des
 Ternes !
 A mi-chemin de la place de la Concorde et de l'Arc de Triomphe, nous croisons le 85°, qui vient du Champde-Mars. Il va remplacer aux barricades de Neuilly le
@@ -1196,8 +1217,7 @@ clos, les rues désertes. Deux ou trois boutiques éventrées.;
 [p. 293] passants, un obus est tombé dans la boutique du boulanger. Le garçon a été tué raide. La femme a eu la
 jambe arrachée. Le patron est grièvement atteint. Ils
 sont tous deux, mari et femme, à Beaujon... Boulevard
-Pereire, au bureau de tabac, le gamin du buraliste
-Et après un silence, en nous serrant la main:
+Pereire, au bureau de tabac, le gamin du buraliste a été écharpé... Et après un silence, en nous serrant la main:
 — Oh! la canaille! la canaille! qui nous bombarde
 comme les Prussiens. Et pourtant, nous, nous ne nous
 battons pas. Qu'est-ce que ça peut me foutre, à moi, la
@@ -1339,7 +1359,7 @@ par la Commune.
 — Citoyens! disait l'affiche, la Commune de Paris
 vous convie à l'enterrement de nos frères assassinés
 par les ennemis de la République. Rendez-vous à deux
-heures, à l'hôpital Beaujon. L'inhumation aura lieu au:
+heures, à l'hôpital Beaujon. L'inhumation aura lieu au: Père-Lachaise.
 
 Il n'était pas encore midi. Je rendis à Henriette sa
 liberté et lui donnai rendez-vous à l'hôpital.
@@ -1369,6 +1389,9 @@ les filles de la Place d'Armes.
 On lassommait à coups d'ombrelle, on lui crachait
 à la figure. La pauvrette n'avait souvent plus forme humaine, lorsqu'elle arrivait à l'antre de salut, au noir et
 puant souterrain de l''Orangerie, vers lequel on la poussait à coups de crosse.
+
+à Beaujon
+
 Avant deux heures, j'étais devant le grand portail de
 l'hôpital Beaujon.
 Quand vous serez devant ce portail, regardez-le. Sur
@@ -1485,12 +1508,14 @@ découvrent.
 De cette foule silencieuse, dominant le sourd roulement des tambours ou les notes lugubres des marches
 funèbres, sort comme un long sanglot.
 
-Beaucoup versent des larmes. D'autres, qui veulent
+Beaucoup versent des larmes. D'autres, qui veulent résister, essuient furtivement leurs paupières.
 
 Je regarde ma petite cantinière. Elle marche très fière,
 en tête de sa compagnie. La pauvrette! Ses yeux, gonflés, humides de pleurs, brillent comme une source vive.
 
-[p. 305] Vingt-cinq mars, le matin.
+[p. 305] Félix Pyat
+
+Vingt-cinq mars, le matin.
 
 Que fait Pyat? (1) Où est Pyat? Pourquoi n'a-t-il pas
 encore paru?
@@ -1541,7 +1566,7 @@ appel de Pyat aux électeurs.
 
 il faut vraiment que cela soit pour le Père Duchéne...
 Autrement, notre « grand ami » ne veut voir personne.
-Il observe. Il attend. Venez après déjeuner. Je vais
+Il observe. Il attend. Venez après déjeuner. Je vais l'avertir.
 
 Je suis là à deux heures. Lachâtre m'attend. Il m'indique un escalier étroit, obscur — une vraie échelle de
 conspirateur. Une porte s'ouvre sans bruit. Je suis en
@@ -1729,7 +1754,8 @@ Vous, sur qui le Peuple compte?
 Voir le numéro 39 du Père Duchéne floréal 79/23 avril).
 
 … [p. 313] Citoyens, les Patriotes n'ont plus qu'une chose à faire:
-Vous oublier, s'ils triomphent, vous maudire, s'ils sont
+Vous oublier, s'ils triomphent, vous maudire, s'ils sont vaincus!
+
 Nous poussons la porte de la crèmerie de la rue
 Madame. Rogeard, qui, d'habitude, est là, lisant ses
 journaux, dans un angle à lui réservé, devant une petite
@@ -1776,7 +1802,9 @@ nous nous serrâmes les mains, longuement, silencieuse-
 
 Piment.
 
-[p. 315] L'un des premiers amis du Père Duchéne.
+[p. 315] Rossel
+
+L'un des premiers amis du Père Duchéne.
 
 Il était chef d'état-major de Cluseret quand je le
 rencontrai, dans les premiers jours d'avril, à la délégation à la guerre.
@@ -1794,7 +1822,7 @@ Ce fut Rossel (1) qui me reçut. Il n'était que depuis
 peu de jours en fonctions, ayant commandé, après son
 arrivée à Paris, la 17° légion.
 
-Quelques jours plus tard, je l''amenais au Père;
+Quelques jours plus tard, je l''amenais au Père; Duchêne.
 
 De taille moyenne, veston et chapeau mou, la barbe
 
@@ -1983,11 +2011,8 @@ Quand je consulte, à la Bibliothèque nationale, l'exemplaire du journal d'Héb
 songer à cette adoration hébertiste de Rigault. Ces
 feuillets usés, c'est certainement Rigault qui les a tournés et retournés cent fois.
 
-11 fallait l'entendre réciter d'un trait une de ses pages
-
-La Grande Joie du Père Duchesne de voir que la
-Convention va faire essayer la cravate de Samson au
-Capet. —
+11 fallait l'entendre réciter d'un trait une de ses pages favorites La Grande Joie du Père Duchesne de voir que la
+Convention va faire essayer la cravate de Samson au cornard Capet. —
 
 Hein, nom de Dieu! quand vous me foutrez un
 titre comme ça!
@@ -1998,9 +2023,7 @@ quand nous faisions le Père Duchêne
 [p. 322] est mort. Samson est dans l'autre monde, s'il y en a
 
 un. Et il n'est pour le moment question de guillotiner
-personne.
-
-sérieux.
+personne. Hélas! soupirait Rigault, moitié ironique, moitié sérieux.
 
 La guillotine lui manquait-elle, dans ce rêve qu'il
 bâtissait depuis des années de revoir les grands jours?
@@ -2140,8 +2163,7 @@ Que diable peut-il me vouloir? Je suis dans la rue.
 Un grand gaillard, en jaquette marron, est là, accoudé
 sur la table du vendeur.
 
-— Voilà le citoyen curé, me dit, avec son rire de bon
-Aubouin.
+— Voilà le citoyen curé, me dit, avec son rire de bon Quasimodo, Aubouin.
 
 Je considère le curé — puisqu'on me dit qu'il est curé.
 De taille élancée, la chevelure brune frisée, le visage
@@ -2267,7 +2289,9 @@ parler de lui.
 ( Voir Gazette des Tribunaux, le procès de l'abbé Perrin, devant
 le conseil de guerre (7 avril 1872).
 
-[p. 332] Vingt-sept mars. Lendemain des élections à la Commune. On en est toujours aux heures de joie. Le
+[p. 332] Gaietés
+
+Vingt-sept mars. Lendemain des élections à la Commune. On en est toujours aux heures de joie. Le
 Père Duchéne exulte. Sa plume se trempe dans le
 lyrisme le plus éclatant:
 
@@ -2317,6 +2341,8 @@ A Jouanne, marchand de tripes,
 Le Père Duchéne, marchand de fourneaux.
 
 Voilà un exemplaire intéressant — s'il a été conservé.
+
+Autre historiette.
 
 Fin avril. En pleine bataille. Le Père Duchéne du
 jour raconte qu'on a découvert dans les caves des Tuileries, une formidable réserve de vins fins.
@@ -2540,7 +2566,7 @@ la place des Victoires.
 Mais il se tait. Il ne connaît pas l'officier qui m'accompagne.
 
 Maître est en uniforme de chef du 205° bataillon.
-Tunique râpée, constellée et là de plaques grises,
+Tunique râpée, constellée çà et là de plaques grises,
 la boue, mal brossée, des glorieuses tranchées de là-bas. La face ouverte, le regard bleu clair d'un fils des
 Vosges, la moustache blonde hérissée — une moustache
 de chat en colère.
@@ -2592,7 +2618,7 @@ après avoir fait afficher sa retentissante dépêche: « Le drapeau tricolore f
 
 [p. 343] était occupée, avant le 18 mars, par la garde de Paris.
 Les nouveaux venus ont vidé les chambres, jeté par les
-fenêtres les casques et les shakos, qui gisent, et là,
+fenêtres les casques et les shakos, qui gisent, çà et là,
 dans la cour.
 Je suis venu avec Vermersch. Maître nous attend.;
 Un officier l'accompagne. Cet officier porte, épinglées à
@@ -3081,9 +3107,7 @@ Sans rancune pour ces tapeurs, disparus du reste, de
 glissé dans la presse versaillaise, quand nous étions
 encore cachés dans Paris, des notes perfides, des notes
 dénonciatrices et par cela même déshonorantes pour
-leurs
-
-Paix à leurs cendres !
+leurs inspirateurs. Paix à leurs cendres !
 
 Gollectionneurs, ouvrez l'œil.
 
@@ -3171,6 +3195,33 @@ lon trouvera l'ensemble des deux. Ainsi
 Gonstant Martin se trouve à sa place à
 
 [p. 366] mes cahiers rouges
+
+Humbert. — 203.
+
+Jecker. — ij4- Jouannin. — 168. Jourde. — 162.
+
+Lachaise. — 138. Lachâtre. — 306. Lambert (G.). — 91. Lissagaray. — 203. - Lolive. — 160. Longuet. — ^i. Lucipia. — 316.
+
+Malon. — 287,
+
+Maroteau. — 266.
+
+Miot. — 287.
+
+Moreau (Edouard). — 139.
+
+Mourot. — 267.
+
+Paget-Lupicin. — 269. Passedouet. — 266. Pigerre. — 166. Pilotell. — 266. Privé. — 92.
+
+Protot. — igi. Puissant. — 266. Pyat — 305.
+
+Ranvier. — 198. Régamey. — 265. Régère. — 296. Regnard. — 194. Regnault (H.). — 91. Rigault. — 70. Rogeard. — 41. Rossel. — 315. Roullier. — 203.
+
+Sapia. — 73. Sibour. — 152. Sicard. — 155. Sornet. — 269.
+
+Vaillant. — 73. Vallès. — 39. Varlin. — 204. Vermersch. — 58. Vermorel. — 161.
+
 Notes et corrections. — Dans la notice page 37 Delescluse a été
 porté membre de la Commune pour le 19° arrondissement; dans
 la notice page 143 il a été porté membre de la Commune pour le
@@ -3178,6 +3229,9 @@ onzième arrondissement. Il avait en effet été élu dans ces deux
 arrondissements, par 20.264 voix dans le onzième et 5.846 dans
 le 19'. Geresme. Pages 172. 173. 174. Il faut partout écrire Geresme.;
 Treillard. Pages 10. 88. 358. Il faut partout écrire Treillard.
+
+Page 95, ligne 10. Lire: en 1898.
+
 Page 214, ligne 15. Au moment où il fut question de l'échange
 des otages, Blanqui, arrêté le 17 mars à Figeac (Lot), était enfermé
 à la prison de Cahors. Transféré le 22 mai au fort du Taureau, il

@@ -109,7 +109,10 @@ la ribambelle criarde des petits intérêts et des mesquines passions orthodoxes
 mensonge universels.
 
 De maître Napoléon Houlet,
-Mademoiselle,
+
+notaire à Saint-Sauge, Nièvre, à mademoiselle Aurélia Collins
+
+16 août 1883 Mademoiselle,
 M. Maurice Dubreuil, votre fiancé, vient d'être,
 à la suite d'un accès de fièvre chaude, interné, conformément à l'avis des médecins, dans une maison
 de santé sise près Nancy (Meurthe-et-Moselle), où
@@ -134,10 +137,8 @@ Extrait du journal
 Je l'ai revu; Ô ces traits relâchés, ce corps aveuli,
 cette physionomie lourde et stagnante, ce mâchonnement de mots incohérents, ces yeux vitrifiés, cette
 absorbante animalité! Plus rien de l'être nerveux,
-inquiet, travaillé d'intuitions soudaines,
-aux impressions les plus diverses, plus rien de l'âme
-que sans cesse l'enthousiasme faisait fermenter et
-en discours généreux, en paroles tendres, en
+inquiet, travaillé d'intuitions soudaines, perméable aux impressions les plus diverses, plus rien de l'âme
+que sans cesse l'enthousiasme faisait fermenter et jaillir en discours généreux, en paroles tendres, en
 
 «, caresses, en démarches.
 
@@ -287,7 +288,7 @@ terribles. Et moi je lui ai parlé, dans cet anglais
 que je sais par elle, et dont les sons, peut-être, lui
 ont rappelé quelques images des prairies d'outremer, fragments d'une enfance lointaine.
 
-Des clartés molles trempaient et là les cuivres.
+Des clartés molles trempaient çà et là les cuivres.
 Couché en sphinx, le chat regardait fixement la
 flamme de la cheminée. Ces lueurs et cette forme de
 
@@ -542,7 +543,7 @@ volontaires, plutôt que de languir sur un souvenir
 dolent, s'évertuent en travaux héroïques. Soyez
 sincère envers vous-même.
 
-[p. 28] Lières, nuit du 31 décembre 1883
+[p. 28] Lières, nuit du 31 décembre 1883 ail premier janvier 1884
 
 Minuit va sonner, et ce sera la première fois que
 je n'aurai ici personne à embrasser en murmurant
@@ -674,7 +675,8 @@ M. Valentin Latour nous a fait visiter, à Nicole
 et à moi, l'usine paternelle. M. et madame Suréda
 étaient restés avec M. Latour père qui leur disait
 son chagrin de voir son fils unique égaré dans des
-recherches peu
+recherches peu lucratives.
+
 Cependant la monstruosité des machines indolentes et méthodiques m'intimida; je défaillis auprès des fours; je me sentis choir sous des marteaux
 pilons; ma tête oscilla au rythme des balanciers; il
 me sembla que j'étais mâchée par des dents métalliques, broyée sous les roues aux ronflements de
@@ -695,7 +697,7 @@ ne devrait servir aux femmes que d'ornement frivole: les Grecs, gens sensés, ne
 chez la femme de luxe.
 
 Le retour: un long ruban de route qui serpente
-entre des tourbières. et là un squelette d'arbre,
+entre des tourbières. Çà et là un squelette d'arbre,
 tordu sur l'eau gelée. De temps en temps au loin les
 feux d'une usine. Puis des prairies, des alignements
 de peupliers, des bois. Notre véhicule ancien muni
@@ -727,6 +729,9 @@ Je le serais peut-être encore, car mon enthousiasme n'est pas tombé. Dans ma p
 actes doux et fraternels, et là-bas, à Givreux, ils
 cessent peu à peu d'être les dominateurs solitaires
 et méfiants, pour devenir des égaux vénérés.
+
+Lières, 30 janvier 1884
+
 Les prunelles émeraude de M. Chat sont énigmatiques. Get animal impassible se plaît à contempler les jeux de lumière sur les murs. Un blanc
 soleil de gelée crible les tentures, baigne la cheminée, les meubles lourds, la tristesse des vieux portraits et des eaux-fortes. Rien qui ne soit bien sage
 et bien à sa place. Je me sens encline à tout discipliner.
@@ -821,6 +826,9 @@ Retrouvé une lettre que je croyais perdue. Elle
 date de deux ans. Pourquoi tant d'émoi?
 Nous transcrivons ci-dessous la lettre dont parle
 Aurélia :
+
+Paris, 2 juin 1882
+
 J'ai reçu votre lettre, mon Aurélia aimée. Elle fait
 durer en moi les moments de cette promenade à
 deux que nous avons faite au jardin, la veille de
@@ -844,6 +852,8 @@ Car vous avez trouvé là une minute d'inquiétude
 ‘étrange, que je n'attendais pas. Votre affection sûre
 de soi me semblait ignorer les implorations délicates. Et vous qui motivez tout, ne sauriez me dire
 pourquoi cet acte d'oubli. Je vous aime.
+
+Maurice
 
 [p. 44] Extrait du journal
 
@@ -923,7 +933,9 @@ Telle est l'esquisse qu'on m'a faite. Prenez garde
 votre âme revoit et corrige tout ce qui s'y reflète.
 Redevenez, de grâce, plus réaliste.
 
-8.— Quand venez-vous me demander l'hospitalité ?
+Amédée Violet
+
+P. S. Quand venez-vous me demander l'hospitalité ?
 
 [p. 48] Extrait du journal
 Celui-là connut mon père, que si peu connurent.
@@ -1107,8 +1119,7 @@ empâtées d'un badigeon de caserne; le bleu fade et
 le rose niais des vitraux: tous les excès du goût
 sacerdotal qui prétend imposer des formes repoussantes à l'adoration des fidèles.
 Le cortège nuptial, les invités et les curieux s'entassaient dans ce décor ambigu: figures vagues,
-dont l'ensemble avait des allures de troupeau. Je
-madame Suréda, en soie noire, piquant
+dont l'ensemble avait des allures de troupeau. Je distinguais madame Suréda, en soie noire, piquant
 des têtes méthodiquement pour être plus humble en
 ses prières, aux risques et périls de son chapeau,
 lequel était une sorte de tiare emperlée. J'entrevoyais aussi M. Valentin Latour, dont l'habit était
@@ -1361,7 +1372,7 @@ dans le respect des lois de son pays? — Nous nous
 sommes livrés à une minutieuse enquête, et maintenant, nous ne pouvons plus douter de votre [p. 68] culpabilité. Vous avez abusé de notre confiance; telle un
 serpent, vous avez empoisonné notre fille de votre
 venin. Puisse la tristesse de deux vieillards en cheveux blancs ne pas vous porter bonheur.
-CHRISTOPHE SURÉDA,
+CHRISTOPHE SURÉDA, Ancien juge d'instruction
 
 Cette lettre de fantoche assombrit Aurélia. Elle
 devint taciturne; elle ne fit plus chanter et frissonner
@@ -1624,8 +1635,7 @@ vu d'arbres qu'au Parc-Monceau: les choses du
 plein air l'ont stupéfié. Annette l'a promené au jardin et dans la maison, pendant que j'écoutais les
 doléances suprèmes de la bonne femme. Elle partie,
 j'ai, du jardin, vu Jacques à la fenêtre de sa chambre: il s'extasiait devant la vallée du fleuve, large
-ouverte sous lui, cernée.à gauche d'une ligne raide
-et violette, embruinée au fond sur les mamelons
+ouverte sous lui, cernée.à gauche d'une ligne rai de et violette, embruinée au fond sur les mamelons
 chauves d'Argenteuil, brusquement coupée à droite par la colline que surmonte l'aqueduc.
 Jacques avait l'air d'un petit roi trop jeune pour!
 l'ampleur de son domaine, attristé soudain devant
@@ -1664,7 +1674,7 @@ de lui, je lutinais des doigts ses cheveux de fille et
 
 [p. 80] lui montrais des images, les Illustrations de l'Arioste
 par Doré: tout un moyen-âge effilé, aérien, baigné
-d'argent lunaire, avec, et là, des ventripotences
+d'argent lunaire, avec, çà et là, des ventripotences
 drôlatiques. Mais bientôt sa jolie tête vint choir sur
 ma poitrine, et je lui vis alors les paupières closes,
 j'entendis le bruissement d'un souffle bien rythmé,
@@ -1755,7 +1765,7 @@ est paresseux. Tu le gâtes beaucoup, dis, grande
 sœur? — Je fermai la fenêtre, appréhendant les
 bouffées humides du soir. Jacques bientôt somnola,
 et je restai à genoux sur le linoléum, accoudée au
-bord du divan, parce que je me sentais tutélaire et protégée.
+bord du divan, parce que je me sentais là tutélaire et protégée.
 S'il pouvait comprendre, je lui demanderais pardon d'avoir brisé ses membres, alourdi sa cervelle
 menue; Car je me suis précipitée sur cette œuvre
 pédagogique avec une sorte de voracité. Ne sais-je
@@ -1776,7 +1786,7 @@ tourment: c'est plutôt la chair qui pâtit. Je souffre
 surtout que cet enfant ne soit point mon enfant. Je
 hais celle dont l'amour divin ferait fleurir pour son
 bonheur des roses sans épines. La plus sotte des.
-mères a des intuitions profondes, des délicatesses
+mères a des intuitions profondes, des délicatesses de fée.
 
 Malgré tout, Jacques, à la douceur de ta présence,
 je perds la force de m''accuser, et mon angoisse
@@ -1850,7 +1860,7 @@ de m'envoler comme elle. Je ne réponds pas de ce
 que je ferai demain.
 [p. 89] Extrait du journal
 
-Des rideaux de ouate tombent et là sur les arbres
+Des rideaux de ouate tombent çà et là sur les arbres
 déteints, tachés de rouille et d'ocre, qui s'éplorent
 là-bas sur la pente des collines et dans la spacieuse
 vallée. Je viens de répondre à Nicole, et toutes mes
@@ -1940,7 +1950,7 @@ Oserais-je; le cas échéant, lui imposer une discipline? Hélas! laquelle et co
 plus confiance en moi, et tout autant que cet enfant,
 j'aurais besoin d'un guide.
 
-Des rafales sur les bois. Au jardin le grésillement
+Minuit Des rafales sur les bois. Au jardin le grésillement
 des feuilles sèches. Et dans les recoins du grenier,
 les miaulements de la bise. L'âme rythmée encore
 au rythme d'une fugue ancienne, je rêve, mon chat
@@ -2172,8 +2182,7 @@ les cheminées ou crier les girouettes. J'observais
 tour à tour les langues de flamme découpées sur
 les bûches de l'âtre, la silhouette de l'aïeule qui
 lisait près d'une lampe en vieux cloisonné, et les
-gravures anglaises, d'après Lawrence ou Gaïnsborough, sur lesquelles le hasard d'une lueur faisait
-et là frémir les robes en mousseline et les grands
+gravures anglaises, d'après Lawrence ou Gaïnsborough, sur lesquelles le hasard d'une lueur faisait çà et là frémir les robes en mousseline et les grands
 
 [p. 103] fichus de soie. Cependant, assourdies et mutilées,
 des modulations, des accords, des phrases mélodiques venaient de la pièce où mon père travaillait,
@@ -2240,7 +2249,7 @@ commençait à s'exprimer avec une drôlerie gracieuse. Il disait à Annette: To
 déesse des maisons; ma grande sœur est Minerve,
 qui aime les fables et le calcul. Et Annette, qui ne
 
-[p. 106] connaît point ces gens là, levait au ciel des bras
+[p. 106] connaît point ces gens là, levait au ciel des bras éplorés.
 
 À Christmas, vinrent chez moi des cousins d'Angleterre, le respectable M. Kimble, industriel du
 comté de Glamorgan, et ses filles, deux petites
@@ -2361,7 +2370,7 @@ sonore fusa dans la maison.
 
 Dans le petit hall, Nicole embrassa Jacques, lequel
 fut très digne et demanda: Est-ce que vous connaissez ma tante? Elle s'habille comme vous. Nicole,
-amusée, lança des sottises et mangea comme une
+amusée, lança des sottises et mangea comme une jeune louve.
 
 Vers la fin du repas, Jacques s'en fut courir au
 jardin. — Où donc est passée votre belle assurance,
@@ -2382,7 +2391,7 @@ fouille pas dans l'avenir. On ne fait jamais que ce
 qui nous plaît à faire ou ce qui nous est imposé:
 double contrainte, celle de la fantaisie et celle de la
 fatalité, qui pousse nos calculs à des solutions inattendues, sans consulter nos plans d'existence. Ça
-vous semble énorme, cette théorie; heurte en
+vous semble énorme, cette théorie; ça heurte en
 vous des convictions profondes. Mais vous n'êtes
 pas au-dessus de la loi. L'adoption de ce petit, qui
 d'ailleurs est un amour, ce n'est ni la conclusion

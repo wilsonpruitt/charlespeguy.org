@@ -191,8 +191,7 @@ la tête des nations?
 Mais lui, il se battait la tête contre le déconcertant
 mystère de la vie. La science, quel secours lui a-t-elle
 apporté? Elle classifie tout et n'explique rien. Les
-choses sont. Expliquer les choses, c'est énoncer A en
-l'explication? Peut-être seulement par l'extase arrive-t-on
+choses sont. Expliquer les choses, c'est énoncer A en fonction de B et B en fonction de A. Qui expliquera l'explication? Peut-être seulement par l'extase arrive-t-on
 
 à comprendre ce qu'il y a derrière les phénomènes,
 
@@ -218,8 +217,7 @@ qui avec l'Ecclésiaste a crié: « Vanité des vanités, tout
 est vanité », c'est elle qui a lancé dans le monde cette
 illusion de Dieu sans laquelle la vie n'est qu'inutile
 angoisse; ce Dieu dont il a de soudaines intuitions à
-l'odeur d'une rose, au rire d'un enfant, à la vue d'une
-croyances et tant que vous n'aurez pas tué la race vous
+l'odeur d'une rose, au rire d'un enfant, à la vue d'une ville endormie. Certaines races sécrètent certaines croyances et tant que vous n'aurez pas tué la race vous
 n'aurez pas tué la croyance.
 Cela seul serait satisfaisant: Dieu! Dieu! Il avait
 soif de Dieu. Il était ivre de Dieu, sans le calme de Spinoza, sans la certitude de Spinoza. Il appelait un Dieu
@@ -268,7 +266,7 @@ dans quel pays il habite; ce qu'il a écrit?
 Péguy, dans l'article de quatre-vingt-neuf pages qu'il a
 placé en tête de Chad Gadya, cite Taine, Renan, La
 
-: Séailles et l'historien Pierre Deloire, mais ne nous
+: Fontaine, Hugo, nomme Pascal, Kant, Michelet, Gabriel Séailles et l'historien Pierre Deloire, mais ne nous
 apprend rien de Zangwill.
 — C'est la manière de Péguy, il déteste la dogmatique.
 
@@ -299,7 +297,8 @@ causerie que j'allais passer avec Sittenheim. Tel
 C'est au Ministère, au milieu de l'après-midi, que: À
 j'avais le plus de chances de le trouver seul et libre.
 — M. Martin est chez le Ministre. Maïs entrez dans
-son cabinet, il va revenir, me dit le vieil huissier pâle et
+son cabinet, il va revenir, me dit le vieil huissier pâle et glabre.
+
 Dans l'immense pièce toute rouge de tapis épais et
 de tentures cerise, j'attendis longtemps. Enfin, Sittenheim arriva suivi d'un attaché qui portait sous le
 bras une énorme chemise de maroquin pleine de dossiers. —
@@ -350,7 +349,9 @@ Et c'est moi qui suis obligé de lui écrire, pour lui
 rappeler cette heure de fièvre où il se souvint qu'il
 était Juif.
 
-[p. 16] Il y a toujours eu à Paris un certain nombre de Juifs
+[p. 16] Le Ghetto
+
+Il y a toujours eu à Paris un certain nombre de Juifs
 pauvres, des ouvriers et des artisans juifs. Ils habitent
 de préférence le quatrième et le onzième arrondissements, mais ils sont noyés dans une importante population française. Depuis les pogromes, leur nombre
 
@@ -502,8 +503,7 @@ d'être impartial, n'a réussi à faire de Salomon Crémieux-
 
 Dax qu'une sorte de pancarte en papier mince où sont
 
-inscrits les vertus et les vices attribués aux Juifs;
-l'opinion courante: intérêt, fermeté, logique, ardeur au;
+inscrits les vertus et les vices attribués aux Juifs; par l'opinion courante: intérêt, fermeté, logique, ardeur au;
 travail, perspicacité, prudence, tyrannie intellectuelle,
 
 esprit d'inquisition, de calcul, et non pas un être formé
@@ -872,7 +872,7 @@ examinait les affiches et les devantures des magasins et
 
 attrapait les mèmes bribes de bavardages en passant devant
 
-la boutique du boucher. Tout lui semblait le même qu'autrefois. et là cependant la main du temps avait tracé de
+la boutique du boucher. Tout lui semblait le même qu'autrefois. Çà et là cependant la main du temps avait tracé de
 nouvelles inscriptions. Pour Baruch Emmanuel elle avait
 
 rédigé une nouvelle enseigne. C'était une mixture d'allemand,
@@ -1031,7 +1031,7 @@ Et le docteur Ebenezer, disait-il, qu'en pensez-vous? — C'est un très honnêt
 Mais..., connaissez-vous l'histoire de ce Polak à qui
 
 [p. 37] l'on demandait des nouvelles de sa fille? Ma fille, dit-il,
-a épousé un homme quine sait pas jouer aux cartes. —
+a épousé un homme qui ne sait pas jouer aux cartes. —
 Quelle chance vous avez! — C'est ce qui vous trompe;
 car il ne peut s'empêcher d'y jouer.
 
@@ -1040,7 +1040,7 @@ sièges bas, je me demandais si j'étais dans le sitting-room d'un modeste hôte
 Hyacinthe, ou dans une de ces académies orientales où
 les sages talmudistes enseignaient selon la méthode
 hagadique, par questions et par réponses, par maximes,
-sentences,
+sentences, apologues.
 
 Des éclats de rire, ou des images, voilà ce que le Juif
 a toujours préféré au mur blanc des idées générales.
@@ -1050,7 +1050,7 @@ l'exemple. Son esprit n'aime pas la pression continue
 du raisonnement logique. Il lui faut de petits chocs successifs séparés par des temps. Ainsi parlait Jésus, et
 les foules juives se grisaient de ses paraboles. Ainsi
 parlèrent les Rabbis, car la Loi est une corbeille pleine
-de fruits délicieux, mais lourde, ronde et lisse; « l'apologue est l'anse par laquelle il est possible de saisir la
+de fruits délicieux, mais lourde, ronde et lisse; « l'apologue est l'anse par laquelle il est possible de saisir la corbeille ». (1)
 
 Aussi le peuple juif possède-t-il un immense folk-lore: historiettes,
 
@@ -1104,7 +1104,7 @@ puisse la comparer à une pomme, à une grenade, à une
 orange, à la face elle-même de la lune. Une race vaincue
 ou trop longtemps bafouée finit par se mépriser elle-même. » Elle n'admire plus que le type de ses vainqueurs, et leur
 âme. IL y a certes des Juifs qui, pour des raisons désintéressées et de foi, cessent d'être Juifs, bien qu'ils enragent de n'avoir pu changer de tête en changeant de
-Dieu. « Ihr Antesemitismus war mir bekannt, Ihr Antisemitismus ist mir neu (1) fut obligé de dire à l'un
+Dieu. « ce Ihr Antesemitismus war mir bekannt, Ihr Antisemitismus ist mir neu (1) fut obligé de dire à l'un
 d'eux un chrétien effaré du zèle de son nouveau
 coreligionnaire. D'autres, sans se convertir, sont flattés
 « quand on leur dit qu'ils n'ont pas le nez juif, les
@@ -1125,8 +1125,7 @@ Auvergnat, et qui troqueraient leur âme souple contre
 l'âme désintéressée sans doute, non mercantile et
 brave, de la bourgeoisie qui les entoure, que sont fabriquées un certain nombre de blagues sur la forme de
 notre nez ou la roublardise de notre esprit. Aussi dans
-cette masse énorme, où il y a de tout, de l'excellent et
-sonnerie, est-il parfois malaisé de distinguer de l''admiration agaçante de soi-même les traits de la satire la
+cette masse énorme, où il y a de tout, de l'excellent et du pire, de la quintessence de sensibilité et de la sonnerie, est-il parfois malaisé de distinguer de l''admiration agaçante de soi-même les traits de la satire la
 plus malveillante.
 
 Voici une historiette où l'intention du conteur est
@@ -1181,7 +1180,8 @@ Beaucoup de blagues juives sont construites sur ce type
 et ne sont pas sévères pour la ruse. Les antisémites en
 font sans cesse le reproche aux Juifs. Avec leur mauvaise foi. Car ils connaissent plus d'une farce chrétienne,
 dont les héros chrétiens, en fait de ruse, rendraient des
-points à des Juifs. Mais la défense des Juifs est maladroite: avec le renard, renarde, (1) ont enseigné les:
+points à des Juifs. Mais la défense des Juifs est maladroite: avec le renard, renarde, (1) ont enseigné les: rabbis.
+
 La psychologie d'une race persécutée justifie, en effet,:
 les récits où les Juifs mettent dedans les Chrétiens.
 ou les Infidèles. Mais ceux-là, et ils sont nombreux, où
@@ -1202,7 +1202,8 @@ ne vous en sera que plus fidèle. — Elle n'a pas beaucoup d'argent. — Qui vo
 l'argent que vous épousez”? Vous demandez une femme.
 
 — Mais elle à aussi une bosse. — Vous êtes bien difficile. Est-ce que vous voudriez qu'elle n'ait aucun
-défaut?
+défaut? (I)
+
 Quant au marchand il a besoin de tout le monde.
 Il ne veut se brouiller avec personne; mais en même
 
@@ -1225,6 +1226,8 @@ certains vizirs juifs, grands et petits, se sont montrés de
 l'esprit de repartie sur la place du marché. L'un d'eux,
 marchand de chevaux, examinait un cheval de selle.
 IL est si rapide, lui dit le propriétaire de la bête, que si
+
+(1) Freud, op. cit. 4;
 
 [p. 44] vous montez dessus à quatre heures du matin vous
 serez à six heures et demie à Strasbourg. — Qu'est-ce
@@ -1435,6 +1438,9 @@ Vous savez, ils sont tous déjà jaloux de moi; je n'ose pas en
 rayer un.
 — Ah non! ne dites pas ça! plaida Pinchas en posant
 l'index sur l'aile de son nez.
+
+(1) Ghetto Comédies, 259.
+
 (2) Ch. the Gh., 179. Je n'essaye pas de traduire l'accent judéoanglais qui augmente encore le comique du personnage.
 
 [p. 51] — Il le faut bien!
@@ -1493,7 +1499,9 @@ Le poète s'élança et baisa l'ourlet du veston de Wolf.
 — Oh! vous êtes un grand homme, dit-il! puis il sortit
 fermant la porte doucement.
 
-[p. 52] L'impossibilité d'être satisfaits, voilà la caractéristique de la plupart des héros de Zangwill. Des natures
+[p. 52] Les Pogromes
+
+L'impossibilité d'être satisfaits, voilà la caractéristique de la plupart des héros de Zangwill. Des natures
 si fines que le monde, dont la main est parfois un peu
 rude, les met sans cesse à vif; des rêveurs certes, mais
 si lucides qu'ils n'espèrent presque rien des hommes.
@@ -1577,7 +1585,8 @@ leur jeta ce poème:
 Mais nous, peuple de Jéhovah, sommes doubles et si défaits.
 Esclaves d'éternelles Égyptes, faisant cuire nos briques sans paille,
 A l'aise dans des Sions successives, bavardant sur leurs politiques;
-Conduisant au Parc, au Bois, au Prater, pendus à la queue du chic.
+
+Pourrissant au soleil roumain, bauges en Territoire russe, Conduisant au Parc, au Bois, au Prater, pendus à la queue du chic.
 Tremblant devant les brutes, blessés de mille pointes,
 Habillés de pourpre, de lin, choyés à la cour des Rois;
 
@@ -1664,7 +1673,7 @@ sauverons Milovka. — Hélas! murmura Ezéchiel, je
 viens de tirer un mauvais numéro. Je pars combattre
 pour la Russie.:
 
-avocats, aux médecins, aux intellectuels, aux ouvriers.
+David rend successivement visite aux banquiers, aux avocats, aux médecins, aux intellectuels, aux ouvriers.
 
 Chacun appartient à un parti: Octobriste, Cadet, Polonais, Progressiste, Social-démocrate, Socialiste-révolu-:
 ne veut s'entendre avec les autres. Chacun trouve des
@@ -1738,22 +1747,37 @@ sera mon peuple et ton Dieu sera mon Dieu. »
 
 Ne m'approchez pas. Il y a une rivière de sang entre nous.
 
+VERA
+
 S'il y avait les sept océans, notre amour les franchirait.
+
+DAVID
 
 Facile à dire pour vous. Vous n'avez jamais vu le ruisseau
 rouge charriant des seins mutilés de femmes ou des cerveaux
 écrasés de petits enfants.:
 
+VERA
+
 O mon Dieu! Laissez Vera vous consoler. Elle s'agenouille
 
 contre la chaise de David et essaye de jeter ses bras autour de lui...
+
+DAVID
+
 Otez vos bras. Ne sentez-vous pas la froide mort qui se
 glisse entre nous.
+
+VERA
+
 Sans se troubler attire la face de David vers ses lèvres.
 Embrassez-moi, David.
 
 [p. 61] Je sentirais le sang sur vos lèvres.
 Mon amour l'effacera.
+
+DAVID
+
 Amour, amour chrétien. Pour cela, j'ai quitté les miens,
 assombri le foyer qui m'avait recueilli, Il y avait pourtant
 dans mon cœur une petite voix qui ne cessait de me dire:
@@ -1834,7 +1858,9 @@ ait toutes les audaces des esprits les plus avancés. Il
 
 n'a pas plus imité Ibsen qu'il n'a singé Shakespeare.
 
-[p. 64] Une œuvre d'art, des mots, des sons, enseigner les
+[p. 64] L'Ito
+
+Une œuvre d'art, des mots, des sons, enseigner les
 hommes, émouvoir les hommes, chose vaine! Quelques
 êtres d'élite sont atteints dans la profondeur de leur
 sensibilité; mais ils n'avaient pas besoin de notre voix.
@@ -1858,8 +1884,7 @@ que désirait Israël.
 Lorsque le docteur Herzl vint à Londres avec son
 plan d'État juif, ce fut Zangwill et ses amis les Macchabéens qui le reçurent et l'aidèrent à rendre publics
 ses projets. Zangwill assista à presque tous les congrès
-sionistes et fut l'ami fidèle et le collaborateur du doc-:
-des systèmes, n'ignorait aucune des objections que l'on
+sionistes et fut l'ami fidèle et le collaborateur du doc-: Herzl. Cependant Zangwill, esprit divers, ennemi des systèmes, n'ignorait aucune des objections que l'on
 peut faire contre la reconstitution d'un État juif.
 
 On reconstruirait le Temple. Et après? L'architecte enverrait sa note. Les gens dineraient en ville et se taperaient
@@ -2088,13 +2113,12 @@ défaut. L'occasion est propice pour les Juifs de passer
 avec la Turquie un contrat, et de lui fournir les capitaux,
 
 [p. 73] le travail et la population nécessaires. Ahmed Riza Bey,
-président de la Chambre des Députés Ottomane les:
-invités. (1) Il ne reste plus ‘qu'à déterminer à quelles
+président de la Chambre des Députés Ottomane les: y a invités. (1) Il ne reste plus ‘qu'à déterminer à quelles
 conditions et sous quelles garanties les Juifs accepteront; quelle sera celle des trois grandes organisations
 juives: le Jewish Colonial Trust (Sioniste), l'Ica ou
 l'Ito à qui sera confié l'honneur de mener à bien cette
 œuvre gigantesque et d'apporter à la question juive le
-remède
+remède guérisseur.
 
 Mais en attendant que le contrat ait été passé, que le
 territoire puisse être mis en culture, que des marchés
@@ -2268,6 +2292,9 @@ plus indispensables. — A.
 
 [p. 80] Est-ce bien vrai? Ce n'est pas quelque stupide farce de
 Vrai et sacré comme le lever du soleil.
+
+MENDEL
+
 Mais tu es Juif.
 Oui, et pensez un peu? Elle est née pour mépriser les
 Juifs, son père est un baron russe.
@@ -2280,7 +2307,13 @@ Ce n'est pas tant la Synagogue que l'appel de notre sang
 Vous dites ça, vous, vous qui êtes venu ici au cœur du
 Creuset où la fournaise de Dieu fond notre race avec toutes
 les autres.
+
+MENDEL
+
 Non pas, notre race à nous; non pas ta race et la mienne.
+
+DAVID
+
 Quelle immunité a notre race? L'orgueil et les préjugés,
 les rêves et les sacrifices, les traditions et les superstitions,
 les jeûnes et les fêtes, les choses nobles et les choses
@@ -2288,7 +2321,13 @@ sordides, tout cela doit aller au Creuset.
 
 [p. 81] Le Juif a passé mille fois par l'épreuve du feu, il s'y est
 seulement trempé et recuit.
+
+DAVID
+
 Feux de haine, non feux d'amour. C'est cela qui fond tout.
+
+MENDEL
+
 C'est ce que je vois.
 Raillez! Vous tombez à côté. L'amour qui m'a fondu,
 moi, n'est pas celui de Vera, mais l'amour que l'Amérique
@@ -2303,7 +2342,11 @@ Ce n'était pas des pays en formation, c'était de vieilles
 civilisations marquées du sceau d'une croyance. Ici, dans
 cette jeune République laïque, il faut regarder en avant.
 
+MENDEL
+
 Il faut aussi regarder en arrière.
+
+DAVID
 
 Vers quoi, vers Kishineff? comme si sa vision se dressait devant
 lui. Vers cette face de boucher dirigeant le massacre; vers
@@ -2321,11 +2364,24 @@ Tu les déjà. Tes rêves sont fous. Le Juif est détesté ici
 comme partout. Tu es infidèle à ta race.
 C'est à l'Amérique que je réserve ma foi. J'ai foi que
 l'Amérique nous gardera sa foi.
+
+MENDEL
+
 Va-t-en, et épouse ta Chrétienne; et sois heureux!
+
+DAVID
+
+Vous me renvoyez?
+
+MENDEL
+
 Voudrais-tu rester ici et briser le cœur de ma mère. Tu
 sais bien qu'elle prendrait le deuil à cause de toi comme si
 tu étais son propre fils. Va, tu as rejeté le Dieu de nos
 pères!
+
+DAVID
+
 Et le Dieu de nos enfants est-ce que nous n'avons pas de
 devoirs envers lui? Vous avez raison, il me faut un monde
 plus vaste. Il faut que je m'en aille.
@@ -2339,7 +2395,13 @@ précipite en scène tenant le violon et l'archet de David. Kathleen regarde
 ébahie par la porte entrebâillée.
 FRAU QUIXANO, riant aux éclats
 Joue encore! Joue!
+
+MENDEL
+
 Non, non, David, je ne pourrais supporter! ça
+
+DAVID
+
 Mais je le dois. Vous m'avez dit qu'il faut qu'elle ne se
 doute de rien. Il la regarde avec amour en disant à haute voix ces mots
 qu'elle ne peut comprendre: Il se peut que ce soit la dernière fois
@@ -2373,7 +2435,9 @@ Romans — Nouvelles — Essais — Poèmes
 
 The Premier and the Painter /en collaboration avec Louis
 Children the Ghetto, 1892.
-Blind Children (Poèmes), 1903.
+Blind Children (Poèmes), 1903. Ghetto Comédies, 1907.
+
+Théâtre
 Six Persons. — Children the Ghetto {en anglais et en
 The Melting Pot /Drame).
 A part les pièces de théâtre, dont la plupart ne se trouvent pas

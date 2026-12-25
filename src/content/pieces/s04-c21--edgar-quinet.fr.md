@@ -125,8 +125,7 @@ _tout de suite, au premier éveil de la passion, s'attache
 pour lui à ce nom de France. Et cette magie ne s'est
 jamais dissipée. Le fond de l'être, chez Quinet, c'est
 le sentiment national. Non pas un amour vague, un sen- «
-timent en quelque sorte réfléchi, mais un sentiment
-des plus lointaines et des plus obscures émotions, un
+timent en quelque sorte réfléchi, mais un sentiment né des plus lointaines et des plus obscures émotions, un
 amour qui se prend à des images très nettes, à des
 choses concrètes. La patrie, c'ést pour lui la terre bressanne, ce sont les verchères de Certines, où il a gardé
 les bœufs avec les gamins du village, ce sont les
@@ -154,7 +153,7 @@ de Louis-Philippe, Quinet prodigue les avertissements
 sévères, les méprisantes exhortations à oser. Et cela, »
 au péril de son intérêt personnel. En 18/0, il est professeur à la faculté des lettres de Lyon, et ses amis
 travaillent à faire créer pour lui une chaire au Collège
-de France. Il écrit l'Avertissement au pays, 1815 et
+de France. Il écrit l'Avertissement au pays, 1815 15 et
 4 18/0, pamphlets redoutables, qui ne le cèdent en rien
 à ceux de 1831 (l'Allemagne et la Révolution, Avertissement à la monarchie de 1830). Dans la seconde partie
 de sa vie, après le coup d'État, pendant l'exil, on peut
@@ -273,7 +272,7 @@ travers la forêt de Seillon, et là, « sur le bord des
 », il réfléchit. Il discerne deux directions, entre lesquelles
 il faut choisir. D'un côté, la voie ouverte par Chateaubriand; de' l'autre, la voie ouverte par madame ce
 ! de Staël. Chateaubriand, dont le style lui plaît davantage, c'est le passé, c'est le Moyen-Age. Madame de
-Ne couleur, c'est l'avenir, l'avenir par la liberté. Et le
+Staël, qui n'a ni l'envolée superbe de la phrase, ni la couleur, c'est l'avenir, l'avenir par la liberté. Et le
 jeune solitaire, anxieux, frémissant, se dit à lui-même: à
 « C'est là qu'il faut aller, là est le siècle, là est la vie. » (x)
 ë. A dater de ce jour, Quinet, dépassant, et de fortloin,
@@ -323,7 +322,7 @@ analyse vient de retracer.
 A la date de 1843, — où commencent les plus fameux
 de ces cours — la fusion est achevée. Elle ne subira
 désormais aucune atteinte. Elle a produit ce que
-Quinet appelle quelque part « la religion du Collège de
+Quinet appelle quelque part « ce la religion du Collège de
 France ». (1) Voici très exactement en quoi consiste
 cette religion. La France n'est pas une nation vulgaire.
 Elle a une « mission » à remplir. Les secousses qui
@@ -360,7 +359,7 @@ de son œuvre. Si Quinet n'avait été qu'un libre penseur,
 il eût paru infiniment moins redoutable à l'Église.
 L'Église ne lui a jamais pardonné, elle ne lui pardonnera jamais d'avoir été un libre penseur religieux.
 
-l'Ultramontanisme (cours de 1844), le Christianisme et la
+(1) Cf. l'Ultramontanisme (cours de 1844), le Christianisme et la
 
 Révolution française (cours de 1845), tomes II et III des Œuvres +498)
 complètes.
@@ -386,8 +385,9 @@ pour la jeunesse, au sortir de l'école, un Jules Ferry,
 actifs ou les plus grands d'entre les morts. Il y a aussi
 des vivants, dont les noms sont dans toutes les;
 bouches. Nous avons raison d'honorer ces morts et « #4 d'aimer ces vivants, mais il ne faut pas oublier celui
-en particulier, Examen de la Vie de Jésus (de Strauss), 1838. tome VIII des Œuvres complètes.:
-À (2) La Révolution, tomes XVIII, XIX et des Œuvres complètes.
+
+(1) Cf. en particulier, Examen de la Vie de Jésus (de Strauss), 1838. tome VIII des Œuvres complètes.:
+À (2) La Révolution, tomes XVIII, XIX et XX des Œuvres complètes.
 
 [p. 21] qui a été leur maître à tous, le véritable initiateur du DANS
 mouvement qu'ils ont continué.:
@@ -470,7 +470,7 @@ relatif à l'instruction publique, projet qui est devenu la
 loi Falloux. L'article 21 de ce projet stipule que le premier degré de l'instruction primaire comprend, entre
 autres matières, « l'instruction morale et religieuse ».
 Quinet a déposé un amendement, pour ajouter ces
-mots: sans acception de dogmes particuliers aux
+mots: ce sans acception de dogmes particuliers aux
 diverses communions ». Il monte à la tribune pour
 
 [p. 24] défendre cet amendement. Voici, en bref, son argumentation. :.
@@ -510,7 +510,8 @@ comme la Hollande, qu'elle sécularise l'école publique
 et la morale. L'école est le lieu où l'enfant fait ses premières expériences; qu'il y trouve un spectacle de à (
 paix! Qu'il ne naisse pas à la vie de l'âme « dans la
 discorde religieuse, prélude de la discorde civile ».
-compris. Il nous dit lui-même que pas un journal ne
+
+En 1850, ni l'acte, ni le langage de Quinet ne furent compris. Il nous dit lui-même que pas un journal ne
 mentionna son amendement. Quelques mains se
 levèrent à l'Assemblée, pour l'appuyer, et ce fut tout.
 Mais la loi du 28 mars 1882 a réalisé la pensée de
@@ -662,11 +663,16 @@ supérieur à la gratitude de la démocratie, qui a besoin
 d'entendre ce mot, et de le méditer. N'est-elle pas le
 seul régime où chaque membre de la cité soit réputé
 
+30 I
+
 [p. 31] d'avance, et par définition, — en attendant qu'il le
 devienne en fait, — une conscience vivante? N'est-elle
 pas le régime qui se sera pleinement réalisé, le jour où
 la conscience aura ordonné elle-même et sanctionné
 toutes les relations établies entre les citoyens, les relations économiques, autant que les relations spirituelles ?
+
+III
+
 Edgar Quinet a droit à une consécration solennelle.
 Il y a droit de par son œuvre, et de par sa vie.
 Il y a droit aussi à titre de réparation nationale. Quinet est
@@ -818,7 +824,8 @@ Quoique très avare de son temps, il avait pris en main
 l'administration financière de ses publications et tenait »
 ! sa comptabilité avec le soin minutieux qu'il mettait à
 toutes choses. Les caractères de Michelet et de Quinet
-divergeaient en mûrissant, et leur amitié n'en était pas diminuée: au contraire, ils semblaient prendre plaisir …
+divergeaient en mûrissant, et leur amitié n'en était pas diminuée: au contraire, ils semblaient prendre plaisir … l'un et l'autre à se sentir si divers et si liés.
+
 Enfin, en 1838, le gouvernement alors plus favorable
 au libéralisme offrit à Quinet une chaire à Lyon.:
 DAURE « Acceptez, lui dit Michelet. Lyon est le chemin de
@@ -839,8 +846,7 @@ Le public ne fut pas déçu par sa leçon d'ouverture, et
 [p. 39] elles qui suivirent maintinrent l'excitation. On applaulit, on dénigra. Michelet, professeur très pacifique
 lepuis 1838, reçut, par contre-coup, quelques attaques..
 1 s'anima; l'année suivante, les deux amis firent pacte À
-traitèrent le même sujet: Les Jésuites, l'éducation
-l'Église. Ils ouvraient cette controverse sur la liberté
+traitèrent le même sujet: Les Jésuites, l'éducation )ar l'Église. Ils ouvraient cette controverse sur la liberté
 le l'enseignement qui, aujourd'hui encore, est pendante.
 Les deux maîtres avaient le prestige de leur talent,
 le leur audace et le prestige aussi de leur amitié, qui
@@ -967,13 +973,11 @@ tristesse. L'entente y était parfaite sur les questions
 essentielles. Mais sur la tactique les opinions différaient et la situation était si douloureuse que le moindre
 désaccord gênait la conversation. Cependant on avait
 un tel plaisir à se voir, à causer avec liberté, que cet
-automne de Veytaux fut doux. -"4
+automne de Veytaux fut doux. D'autres mois, d'autres saisons passèrent. En vain
 Quinet faisait retentir son perpétuel Dies iræ; en vain
 il annonçait les catastrophes inévitables. Michelet, qui blâmait sa retraite obstinée, prit l'initiative d'une
 adresse que trente personnalités signèrent. Au nom
-des intérêts mêmes du parti républicain, on priait Quinet! ma Le
-
-du [p. 44] comme élargie autour de lui. « Chaque année, écrivait-il, augmente la différence d'accent et de langage entre
+des intérêts mêmes du parti républicain, on priait Quinet! de revenir en France. Il refusa, et sentit la solitude [p. 44] comme élargie autour de lui. « Chaque année, écrivait-il, augmente la différence d'accent et de langage entre
 les Français du dedans et nous autres exilés. A
 la longue nous formerions deux idiomes séparés dont la
 langue-mère serait morte. »
@@ -1053,7 +1057,7 @@ quarante années. L'effet produit fut considérable et
 la manière enthousiaste d'alors, éprouva de l'agacement. Bientôt, il ressentit comme une infidélité le désaccord intellectuel survenu entre Quinet et lui. Il écrivit à
 son vieil ami que plusieurs de ses thèses lui étaient
 « pénibles » et « inacceptables ».
-“38 difficultés de famille l'attristaient; il était tout à fait
+En mai 1807, Michelet reparut à Veytaux. Certaines difficultés de famille l'attristaient; il était tout à fait
 brouillé avec ses petits-enfants, qu'une vive affection
 unissait aux Quinet. Des discussions politiques s'élevèrent entre les deux hommes. Quinet abhorrait les leurres
 de l'empire libéral qui faisait illusion alors.
@@ -1242,7 +1246,7 @@ pensée jaillit devant nous. On s'étonne de sa vertu
 fraîche, de sa puissance régénératrice. Après trente ans
 de vie orageuse, mais soutenue d'un salubre espoir, la
 France républicaine, en Quinet, se plaît à saluer son
-prophète, annonciateur dans le passé et messager pour
+prophète, annonciateur dans le passé et messager pour l'avenir.
 
 Approchons-nous de cette rare figure et voyons
 
@@ -1356,7 +1360,7 @@ long séjour parmi les morts, cette érudition poussiéreuse n'ont pour but que 
 modernes. Avec plus de force impérieuse, plus de décisive
 clarté qu'aucun de ses rivaux en histoire, Taine,
 Renan ou Michelet, l'auteur du Génie des Religions, de
-la Révolution française, des Jésuites et de [p. 58] l'Ultramontanisme, de la Création et de l'Esprit nouveau s'est
+la Révolution française, y des Jésuites et de [p. 58] l'Ultramontanisme, de la Création et de l'Esprit nouveau s'est
 attaqué au problème vital qui déchire en effet notre:
 temps. De là sa fortune paradoxale. Sans influence de
 son temps, voici qu'il grandit chaque jour. Depuis 1870,
@@ -1391,13 +1395,15 @@ languissons aujourd'hui, peut-être sentirons-nous quelque honte réchauffer nos
 lhommage intérieur qui siérait le mieux à la mémoire
 du véridique Edgar Quinet. DE
 
-: MESSE M. [p. 62] Daniel Halévy a bien voulu choisir pour a
+: MESSE M. [p. 62] Daniel Halévy a bien voulu choisir pour nous et
 présenter les textes suivants: FAT ÉRENNS
 
 [p. 63] Ce passage est extrait de l'Enseignement du peuple,
-petit ouvrage publié en 1850 ; Edgar Quinet y détermine l'idée d'un service public d'éducation laïque. — “5
+petit ouvrage publié en 1850 ; Edgar Quinet y détermine l'idée d'un service public d'éducation laïque. — Œuvres complètes, tome XI, page 118.
 
 Quelle est la raison d'être de l'enseignement
+
+laïque
 
 Répondez donc une fois clairement à ceci: Sur quelle
 base repose l'enseignement laïque en France? Vous ne
@@ -1439,7 +1445,7 @@ donc faudrait-il que cette tradition de la société civile,
 parfaitement indépendante du dogme, ne pût être
 donnée que sous l'œil et l'inspection du dogme? ni
 D. La science a sa certitude, son évidence, qui
-; besoin du sceau d'aucun clergé pour faire un tout complet. Elle subsiste par elle-même, indépendante et libre.
+; n'a besoin du sceau d'aucun clergé pour faire un tout complet. Elle subsiste par elle-même, indépendante et libre.
 Elle est la religion générale, universelle, absolue. Le”
 à dogme particulier, c'est l'esprit de secte. Pourquoi faut- à
 44 il que la religion absolue soit placée sous la dépendance de l'esprit de secte? Est-ce juste? est-ce possible
@@ -1624,7 +1630,7 @@ principes philosophiques dans le recueillement de la
 solitude ont vu leurs maximes démenties par les choses
 dès qu'ils ont approché des affaires, et l'expérience les
 a contraints d'en changer. Pour moi, j'ai du moins le
-ne faibleettriste avantage que surpris au milieu de la spéculation philosophique par une révolution, et contraint
+faible et triste avantage que surpris au milieu de la spéculation philosophique par une révolution, et contraint
 par des événements subits, d'être mêlé de près aux
 affaires publiques, il ne s'est pas accompli sous mes
 yeux un fait qui ne n'ait confirmé la vérité de tout ce
@@ -1662,14 +1668,14 @@ mais d'une égalité matérielle, servile, dégradée, et cette.
 progression, si elle continuait, aurait pour dernier
 ierme un troupeau, un maître.
 Voilà sur ce point ce que les événements ont montré:
-ARTE publierai très haut. Mais si telle est ma confession, il
+Je le reconnais, je l'avoue et, non content de cela, je le publierai très haut. Mais si telle est ma confession, il
 me semble que beaucoup d'autres ont à faire des aveux.
 TE. de ce genre et même beaucoup plus graves. Vous avez
 À la bonne fortune et le bon esprit de ne pas porter de
 système dans l'Histoire de France et par là vous avez
 
 [p. 73] moins de péchés sur la conscience qu'aucun autre.
-D'ailleurs, si vous aviez péché, et là, vous avez tant
+D'ailleurs, si vous aviez péché, çà et là, vous avez tant
 de loyauté et de vitalité dans l'esprit, que vous trouveriez dans vos propres erreurs une source de progrès
 nouveaux vers la vérité. “1
 Cela dit du plus profond de mon cœur, voici un point
@@ -1677,7 +1683,7 @@ sur lequel je vous supplie d'attacher impartialement
 votre attention, car il n'en est pas de plus grave pour
 nous. Je pense aux différents systèmes dans lesquels
 on a résumé de nos jours l'Histoire de France; tous ces
-systèmes se ressemblent parle fond, ils sont plus ou
+systèmes se ressemblent par le fond, ils sont plus ou
 moins représentés par celui de M. Augustin Thierry.
 Eh bien, je vous l'avoue, en les examinant très sérieusement avec ce que nos expériences nouvelles nous
 ont appris, ces systèmes, selon moi, croulent à vue
@@ -1726,7 +1732,8 @@ superficielle et fausse de la liberté. Partout où ils ont
 [p. 75] vu le progrès dans l'ordre matériel ou même dans
 légalité, ils se sont dit: la Révolution est! là D'abord l'aplanissement du sol, la servitude de tous sous un
 maître, l'extirpation de toutes les anciennes franchises;
-un pouvoir absolu qui prépare le terrain; plus tard la
+un pouvoir absolu qui prépare le terrain; plus tard la liberté viendra.
+
 C'est là qu'est l'erreur profonde; et c'est à la fois une
 erreur philosophique, historique et politique. Dans tous
 nos systèmes, on a considéré la liberté comme une
@@ -2028,8 +2035,7 @@ vie de madame Edgar Quinet, revu en manuscrit ou en
 Quinet que madame Quinet éditait, — les deux derniers volumes des Lettres d'Exil, — soit les propres
 
 ouvrages de madame Edgar Quinet. C'est à M. Valès que madame Edgar Quinet a laissé le soin de
-ses papiers et des papiers de Quinet qui ne sont pas à la
-volume: Edgar Quinet, extraits de ses œuvres, publiés
+ses papiers et des papiers de Quinet qui ne sont pas à la Bibliothèque nationale. M. Valès a collaboré au volume: Edgar Quinet, extraits de ses œuvres, publiés
 à l'occasion du centenaire, 17 février 1903, par la
 Société Edgar Quinet, propriétaire des œuvres, dont
 
@@ -2058,18 +2064,22 @@ et qui ne sont pas encore entièrement recensés.
 
 Tome I. — Le Génie des Religions; l'Origine des Dieux.
 Tome IL. — Les Jésuites; l'Ultramontanisme. ARE.
-Tome HI. — Le Christianisme et la Révolution française. se
+Tome HI. — Le Christianisme et la Révolution française. Tomes IV et V. — Les Révolutions d'Italie.
 Tome VI. — Marnix de Sainte-Aldegonde; Philosophie
 de l'Histoire de France.
 Tome VII. — Les Roumains; Allemagne et Italie.:
 Tome VIII. — Premiers Travaux; Introduction à la Philosophie de l'Histoire de l'Humanité; Essai sur Herder; 1100
 Examen de la vie de Jésus.
 Tome IX. — La Grèce moderne; Histoire de la Poésie.
-Tome X. — Mes vacances en Espagne. PE:
-. Tome XII. — Prométhée; les Esclaves. 1-3
+Tome X. — Mes vacances en Espagne. Tome XI. — Ahasvérus.
+. Tome XII. — Prométhée; les Esclaves. Tome XIII. — Napoléon (épuisé).
 Tome XIV. — Enseignement du peuple; Œuvres politiques
 avant l'Exil.
-Tome XV.— Histoire de mes Idées. 5 “3
+Tome XV.— Histoire de mes Idées. Tomes XVI et XVU. — Merlin l'Enchanteur.
+
+Tomes XVIU à XX. — La Révolution.
+
+Tome XXI. — Histoire de la campagne de 1815.
 Tomes XXII et XXII. — La Création.
 
 [p. 90] Tome XXIV. — Le livre de l''Exilé. — La Révolution
@@ -2090,9 +2100,9 @@ Edgar Quinet, extraits de ses œuvres, publiés à l'occasion du centenaire. —
 nous devons les renseignements suivants “1
 Ceux des papiers de Quinet que madame Quinet considérait comme les plus importants ont été remis à la Bibliothèque nationale, où ils ne pourront être consultés qu'à
 partir de 1910. Ces papiers ont été répartis en 96 numéros
-à Les plus intéressants doivent être les numéros 92-93: Correspondance d'Edgar Quinet et de Minna Moré, et
-œuvres inédites ;
-Il existe une ou deux malles de papiers Quinet, qui
+à Les plus intéressants doivent être les numéros 92-93: Correspondance d'Edgar Quinet et de Minna Moré, et 96, œuvres inédites ;
+
+b) Il existe une ou deux malles de papiers Quinet, qui
 renferment peut-être des œuvres de jeunesse inédites, mais
 dans un tel désordre que madame Quinet elle-même n'a
 
@@ -2104,7 +2114,7 @@ On trouve des renseignements précieux dans les œuvres
 personnelles de madame Quinet: 3 RC:
 Paris; journal du siège; +54
 Sentiers de France;
-Edgar Quinet avant l'exil, 1 volume;
+d) Edgar Quinet avant l'exil, 1 volume;
 Edgar Quinet depuis l'exil, 1 volume;
 Cinquante ans d'amitié; .
 Mémorial d'Exil, inédit, (1860-1875) moins la période du
@@ -2128,16 +2138,17 @@ Alexandre Vinet. — Études sur la littérature fran çaise au dix-neuvième si
 premier décembre 1833).
 CHarLes MAGnIN. — Prométhée {Revue des Deux Mondes,
 excellentes études.
-si pathique article dans la Revue des Deux Mondes du 15 juil-;
+d) Saint-René Taillandier. — Un fort éloquent et sympathique article dans la Revue des Deux Mondes du 15 juil-;
 let 1858.
 FAGuET. — Edgar Quinet {Revue des Deux Mondes,
 +5 article tendancieux, perfide, d'ailleurs fait à la hâte.
 5) Henry Michel. — Leçon d'ouverture de 1902. Elle est
 reproduite en tête de ce cahier..
-Les meilleurs articles de dictionnaire sont ceux de la
-Grande Encyclopédie, de FERDINAND Buisson, et du Dictionnaire pédagogique, par JULES STEEG. ke.
 
-4 biographie de vulgarisation, mais faite d'après les
+g) Albert Valès. — Quinet éducateur. Revue Pédagogique, mars 1908.
+
+c) Les meilleurs articles de dictionnaire sont ceux de la
+Grande Encyclopédie, de FERDINAND Buisson, et du Dictionnaire pédagogique, par JULES STEEG. d) Albert Valès. — - Edgar Quinet biographie de vulgarisation, mais faite d'après les
 sources, qui paraîtra très prochainement.
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce vingt-et-unième

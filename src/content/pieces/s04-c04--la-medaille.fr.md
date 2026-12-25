@@ -354,7 +354,7 @@ pendant ces corrections, son sourire s'était aiguisé,
 avait pris quelque chose d'équivoque, de troublant, de
 gouailleur, qui, à la longue, nous donnait froid au dos.
 Le vague et étrange malaise! A maintes reprises, on
-l'entendit marmonner:
+l'entendit marmonner: Patience, patience, ça va finir, Iroquois!
 
 Nos cœurs avaient, toute la matinée, joui d'une parfaite et si douce quiétude, mais quel sombre réveil!
 
@@ -398,8 +398,7 @@ tout chargé de menaces, hé! hé! ça ne vous dit rien,
 cette « médaille
 
 C'est, en effet, par ce mot que nous avions l'habitude
-de désigner tous ces vieux sous avec lesquels nous
-au bouchon. —
+de désigner tous ces vieux sous avec lesquels nous jouions au bouchon. —
 
 Hé!hé! avec ça, je vous tiens, mes amis... Ah!
 ah! on s'obstine à parler cet odieux patois. Eh bien!
@@ -533,6 +532,8 @@ leurs maisons.
 Au bout d'un mois, cela devint intolérable. Ne plus
 avoir la liberté de communiquer entre nous, dans notre
 cher patois, c'était trop vraiment!
+
+On rusa.
 
 Bientôt on se réunit par groupe de quatre ou cinq et,
 après s'être juré solennellement qu'aucun n'avait la
@@ -912,6 +913,8 @@ liberté au grand air pour revenir à Aniane et, derechef,
 et glacial du maître, le visage méfiant et anxieux de
 mes condisciples!
 
+III
+
 Cependant, après environ un an de ce régime, on en
 eut assez. Aux craintes veules, à la soumission lâche et
 sans réplique du début, succéda une telle surexcitation,
@@ -1071,7 +1074,8 @@ tous « les grands », après avoir descendu une large
 allée, se trouvèrent réunis dans une prairie, en contrebas, qu'entourent des massifs d'arbres élevés. Là, au
 chant d'une ronde patoise, nous célébrâmes notre victoire et nos libertés reconquises, après plusieurs années
 ; de dure servitude. Il fut décidé cependant qu'on userait exclusivement du français à l'école et aux environs,
-de peur que M. Lassalle ne fût de nouveau mis en
+de peur que M. Lassalle ne fût de nouveau mis en éveil...
+
 De ce jour, la confiance, la cordialité et l'entrain reparurent dans nos rapports et dans nos jeux, et de plus
 belle, entre soi, on parla avec délice cette chère langue
 d'oc proscrite, car on n'aime que davantage les êtres et
@@ -1109,8 +1113,7 @@ De la vie s'éveille partout, à mesure que les clartés
 s'épandent. Dans les chênes-verts du mont au flanc
 duquel est collé Sallèles, parmi les buissons et les bouquets d'arbres du ruisseau qui coule, en-dessous, dans
 un val, rouge aussi, vibrent les cris, battent les ailes du
-père et de la mère voletant près de chaque nid où des
-tendent leurs becs largement ouverts
+père et de la mère voletant près de chaque nid où des oisillons goulus tendent leurs becs largement ouverts
 par la faim du réveil.
 
 De son jardin, M. Bastoul pouvait apercevoir, là-bas,
@@ -1172,7 +1175,7 @@ Actives et bourdonnantes, les abeilles allaient et
 venaient de la ruche aux collines et à la vallée où s'ouvraient mille fleurettes, riches de sucs et de parfums.
 Loin de s'effaroucher à l'approche de l'instituteur, elles
 voletèrent autour de lui et d'aucunes se posèrent, presque caressantes et reconnaissantes, sur l'ami qui prenait d'elles tant de soin. Et lui, doucement, leur chantait ce mot qui charme, dit-on, les abeilles, sensibles
-comme les femmes à toute louange:
+comme les femmes à toute louange: Bêlas! hélas! hélas!... (Belles! belles! belles!...)
 
 Après quoi, M. Bastoul remonta lentement vers la
 cour de l'école, où piaillaient des voix aiguës d'enfants.
@@ -1219,8 +1222,7 @@ geste de surprise..
 — Fichtre! — s'écria-t-il, — neuf heures moins
 vingt! Je me suis oublié... Comme le temps passe
 vite! Zou! va dire à tes camarades de rentrer en
-classe et de commencer la page d'écriture dont le [p. 44] modèle est au tableau noir... Et surtout pas de bruit,
-surveilleras. Le temps d'avaler mon bol de lait et je
+classe et de commencer la page d'écriture dont le [p. 44] modèle est au tableau noir... Et surtout pas de bruit, tu surveilleras. Le temps d'avaler mon bol de lait et je
 suis à vous.
 
 Et, sans trop se presser néanmoins, il continua de
@@ -1266,6 +1268,8 @@ onze heures, dans le cabinet de M. l'Inspecteur d'Académie, pour une communicat
 
 Et, au-dessous de la même signature illisible, flanquée d'un timbre à l'encre bleue, cette adresse:
 
+A M. Bastoul, instituteur à Sallèles.
+
 C'est tout. Pas d'erreur. C'est bien lui que l'on convoque pour le lendemain. Et cette interrogation se pose
 soudain: que lui veut-on? qu'a donc à lui communiquer
 l'inspecteur d'académie?
@@ -1284,7 +1288,7 @@ d'autre indication. La foudre tombant à son côté lui
 aurait produit moins d'effet. L'esprit à la torture, il se
 répète :
 
-— Que me veut-on?.…
+— Que me veut-on?.… Que se passe-t-U?...
 
 En vain les abeilles, ses abeilles tant aimées vont et
 
@@ -1592,8 +1596,7 @@ servante, et cela pendant la classe?
 — Non, ce n'est pas bien d'agir ainsi, — se répète
 M. Bastoul, suant à grosses gouttes. De même, quand
 les enfants sont trop turbulents et que la main lui
-démange, a-t-il raison de s'impatienter, de distribuer
-et là une taloche, ce qui, il le sait bien, est défendu
+démange, a-t-il raison de s'impatienter, de distribuer çà et là une taloche, ce qui, il le sait bien, est défendu
 aujourd'hui? Peut-être quelque nigaud de père, n'ayant
 pas pardonné les calottes reçues jadis par lui-même, se
 sera plaint, sans rien dire, histoire de se venger?
@@ -1676,7 +1679,7 @@ M. Bastoul se tournait et se retournait si bien dans
 son lit que sa femme agacée, car elle avait pris, elle,
 son parti de la chose, se mit à le rabrouer de belle
 
-façon. — Ah! tu m'ennuies, — lui fit-elle. — Il ne te
+façon. — Ah! ça! tu m'ennuies, — lui fit-elle. — Il ne te
 mangera pas tout cru, à la fin des fins, ton inspecteur.
 Si tu lui déplais, il n'a qu'à le dire: nous avons du bien
 assez pour vivre à l'aise... Ne bouge donc plus, car il
@@ -1831,7 +1834,8 @@ le plaisir de déjeuner avec moi...
 [p. 63] Fini d'imprimer deux mille exemplaires de ce
 quatrième cahier le jeudi 20 novembre 1902
 à l''Imprimerie de Suresnes
-9, rue du Pont
+
+(E. Payen, administrateur) 9, rue du Pont
 
 [p. 65] Un certain nombre de nos abonnés nous ont demandé
 comment ils pouvaient se procurer notre édition du
@@ -1951,7 +1955,7 @@ Ils crient: « Vive la Liberté », et tendent le col aux
 tyrans. Ils lèvent les bras vers les étoiles, et mettent leurs
 pieds dans le trou des puits. Ils résolvent la question reliquatrième cahier de la quatrième série
 [p. 70] gieuse en un binôme et la question sociale en un syllogisme,
-mais leurs données sont incomplètes et leurs prémisses
+mais leurs données sont incomplètes et leurs prémisses irréelles.
 
 Qu'on les nomme seulement instituteurs adjoints au fond
 de la Bretagne pendant dix-huit mois, ou inspecteurs du
@@ -2037,8 +2041,7 @@ socialisme soient aussi inconnus qu'à M. Henry Bé-
 
 Subventionné. Tout peut passer par là. Toute servitude passera par là si les hommes libres n'y prennent
 garde. Si M. Bouglé est un rémunéré, il est un homme
-libre, il travaille librement, il enseigne librement;
-apporte aux élèves les résultats sincères de ses
+libre, il travaille librement, il enseigne librement; il apporte aux élèves les résultats sincères de ses
 
 [p. 73] recherches libres. Si M. Bouglé est un subventionné,
 il n'est plus libre; je te subventionne, il faut que tu
@@ -2292,7 +2295,13 @@ intellectuelle et sociale.
 Je désire vivement que vous insériez cette lettre, que je
 crois nécessaire, dans votre prochain Cahier. Je vous
 connais assez pour être sûr que vous le ferez de grand
-Il de soi que je n'accepte pas une syllabe de cette
+cœur.
+
+A vous.
+
+Emile Terquem
+
+Il va de soi que je n'accepte pas une syllabe de cette
 rectification.
 M. Terquem est le seul de nos 1.395 abonnés fermes
 qui n'ait pas su lire le commentaire que j'ai ajouté à la
@@ -2323,7 +2332,7 @@ apporté huit grandes pages de personnalités électorales contre M. Paul Beaure
 seizième arrondissement? Pourquoi m'a-t-il tant pressé
 de publier ces personnalités, qui étaient intéressantes,
 et qui ont passé dans le dix-huitième cahier de
-la troisième série? Pourquoi m'a-t-il demandé alors de
+la troisième série? Pourquoi ni m'a-t-il demandé alors de
 mettre au point sa lettre, qui n'était pas même rédigée?
 comme j'eus la faiblesse de.le faire. M. Paul Beauregard ne m'a pas assommé de rectifications. C'est que,
 n'étant pas de mes amis, sans doute il n'éprouve pas le
@@ -2462,8 +2471,7 @@ consignés les comptes rendus des séances et les délibérations? — J'offre d
 
 [p. 87] les cahiers aux frais de M. Terquem. 1! peut ainsi laver
 la mémoire de M. Colomb.
-N. — Quand M. Terquem avait à travailler aux Journaux pour tous, à qui s'adressait-il; à Boivin ou à
-Colomb?
+N. — Quand M. Terquem avait à travailler aux Journaux pour tous, à qui s'adressait-il; à Boivin ou à M. Colomb?
 O.— M. Terquem, qui faisait partie du comité, fut-il
 convoqué régulièrement aux dernières séances, qui précédèrent la rupture, et que je nomme les séances de
 conspiration ?
@@ -2543,7 +2551,9 @@ de bon cœur, où il est heureux de trouver les moyens
 [p. 90] d'utiliser au maximum une activité indéniable, et que À
 
 - Je n'ai pas cessé de respecter.
-©. — D'une manière générale puisqu'il parle des services vraiment très considérables qu'il a rendus aux
+©. —
+
+0. D'une manière générale puisqu'il parle des services vraiment très considérables qu'il a rendus aux
 cahiers, si l'on se place au point de vue bourgeois et si
 l'on parle de services, M. Terquem pense-t-il que ce
 soient les hommes qui rendent service aux œuvres, ou
@@ -2602,7 +2612,7 @@ sérieux tout de même et résolument édifiant; au milieu
 de cet article une grande image d'apparat, au Vatican,
 réception par Sa Sainteté Léon XIII d'un pèlerinage
 des Filles de Marie, conduit par madame la comtesse
-Mazé de la Roche, d'après un croquis A. Bianchini
+Mazé de la Roche, d'après un croquis d'i A. Bianchini
 cette image est si évidemment étalée en belle place que
 ce journal-ci est un journal catholique; du Lavedan;
 
@@ -2743,7 +2753,7 @@ révolutionnaires, communistes, collectivistes, anarchistes, républicains hors 
 monde passait, tout le monde excepté M. Colomb. Par
 une singulière coïncidence, M. Colomb appartient justement à l'un des journaux que les Journaux s'interdisaient formellement d'envoyer; M. Colomb ne pouvait
 pas envoyer par les Journaux, qu'il usurpa, le journal;
-dont est; si M. Colomb avait apporté à Boivin,
+dont il est; si M. Colomb avait apporté à Boivin,
 fondateur, gérant et secrétaire des Journaux, un de
 ses propres articles pour le faire envoyer, Boivin
 devait le mettre poliment à la porte, lui, son article
@@ -2798,8 +2808,7 @@ peuvent se superposer; ils peuvent s'accorder; mais
 l''amusement ne commande pas l'enseignement. Si l'on
 parle de présenter aux élèves les résultats'sérieux d'un
 travail honnête, on court la chance que ce travail et
-que ces résultats, par surcroît, paraissent et deviennent
-on parle d'amusements, le moyen de rivaliser avec les
+que ces résultats, par surcroît, paraissent et deviennent amusants, intéressants, passionnants. Si au contraire on parle d'amusements, le moyen de rivaliser avec les
 nombreux établissements de plaisir, comme on les
 nomme. Si l'on parle enseignement, on court la chance
 de déborder la promesse. Mais si on parle amusement,
@@ -2994,7 +3003,8 @@ quelque sorte publiques comme celle de Téry. Mais je vois
 aujourd'hui qu'un grave conflit s'est élevé entre toi et
 F. Simiand. Ce conflit, tu en accentues toi-même la gravité
 en soulignant ce nom de Simiand. )
-grave conflit s'est élevé entre M. Simiand et moi. Un
+
+Où M. Weulersse, professeur d'histoire, a-t-il vu qu'un grave conflit s'est élevé entre M. Simiand et moi. Un
 coup de couteau n'est pas un conflit. Quand dans le
 vingt-et-unième cahier de la troisième série j'ai poussé
 un cri d'alarme qui n'a pas été mal entendu, j'ignorais
@@ -3066,7 +3076,7 @@ on parle de facteurs communs on entend un facteur qui
 tient au moins à deux parties d'une somme ou aux
 deux termes d'une différence, qui tient à deux facteurs dont il est le facteur commun; quand on parle
 de dénominateurs communs on veut dire un dénominateur qui fonctionne comme dénominateur au moins
-pour deux numérateurs, dont il est dénominateur,
+pour deux numérateurs, dont il est le dénominateur,
 commun. Qu'est-ce donc que des amis communs qui
 ne sont communs que d'un côté, qui ne fonctionnent
 que d'un côté. Je le demande à ces amis communs:,
@@ -3106,7 +3116,7 @@ Mon cher Péguy,
 Je crois qu'un quart d'heure de conservation suflira à
 nous mettre d'accord sur la difficulté qui a frappé ton:
 attention. Peux-tu repasser à la librairie jeudi à la même
-heure que jeudi dernier (cinq heures et demie): serai à
+heure que jeudi dernier (cinq heures et demie): j'y serai à
 la même heure, à quelques minutes près. (1)
 François Simiand
 (1) Notre scrupuleux correcteur, M. Mahlmann, exige que je mette
@@ -3136,7 +3146,7 @@ enfin Simiand a pris les engagements que j'ai tenus, a-t-il ou n'a-t-il pas tenu
 n'a-t-il pas continué comme devant; un seul de ceux
 qui ne s'étaient pas abonnés, par entente, s'est-il abonné à
 depuis; un seul de ceux qui s'étaient désabonnés, par
-entente, s'est-il réabonné depuis; seul des calomniateurs s'est-il reposé de calomnier; la Société Nouvelle
+entente, s'est-il réabonné depuis; un seul des calomniateurs s'est-il reposé de calomnier; la Société Nouvelle
 a-t-elle cessé un seul instant d'être l'asile des calomniateurs et le réduit d'hostilités; la lettre de Weulersse
 : répond éloquemment à cette interrogation: malgré ce
 que Simiand, — et d'autres, — ont pu lui dire, il était

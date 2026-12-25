@@ -186,9 +186,7 @@ pères pleurant leurs fils; les femmes, leurs époux.
 peste, choléra, dysenterie, qui font plus de victimes que
 les mitrailles et les bombardements. Villes prises
 d''assaut, ou subissant de longs sièges, prisonniers
-traînés sur les routes, ou languissant dans des case-;
-
-ponts détruits; gaspillage en quelques heures de forces
+traînés sur les routes, ou languissant dans des case-; infectes; villages incendiés, moissons ravagées, ponts détruits; gaspillage en quelques heures de forces
 à grands frais accumulées, pillage, maraude, vols et
 viols; souffrances indicibles par la faim, le froid, la
 chaleur, la fatigue. Angoisses des combattants, râles
@@ -261,8 +259,7 @@ apporte, elles sont bienfaits de faible prix, à côté des?
 souffrances que subissent les vaincus. La France a dû
 payer en 1871 cinq milliards à l'Allemagne. La joie que
 les Allemands ont eue à la récolte de ce butin compense-t-elle la somme de travail, de misères, de souffrances que la France a dû s'imposer, — pour de longues
-générations, — afin de payer cette dette de guerre?
-serait pas difficile de prouver que la charge des contribuables allemands n'a pas été diminuée d'un demipfennig à la suite de cette trompeuse pluie d'or. Et nous
+générations, — afin de payer cette dette de guerre? Il ne serait pas difficile de prouver que la charge des contribuables allemands n'a pas été diminuée d'un demipfennig à la suite de cette trompeuse pluie d'or. Et nous
 savons combien ce sacrifice a pesé et pèse encore sur la
 France.
 Donc, — point de doute à cet égard, — au point de vue
@@ -285,6 +282,8 @@ passe-temps d'humoriste.
 
 Laissons cela. Il est des objections moins ridicules,
 auxquelles il convient de répondre.
+
+IV
 
 La guerre, dit-on parfois, comporte assurément un
 mal immédiat; mais ce mal immédiat, si grand qu'il
@@ -373,6 +372,9 @@ Une armée est une machine organisée pour la guerre.
 Autrement, c'est un non-sens, et personne ne songe
 à défendre la cause d'une armée qui n'aurait jamais à se
 battre.
+
+VI
+
 Reste alors la période de guerre. Est-il vrai que la
 guerre exalte les plus hautes vertus de l'homme?
 Très résolument je ne le crois pas. En ce moment
@@ -498,7 +500,7 @@ vu comment vivent et pensent les hommes en temps de
 
 grandes manœuvres, en pleine paix cependant. Chacun
 
-pour soi: voilà la première règle; et si, et là, quelques faits de solidarité apparaissent, ils sont noyés
+pour soi: voilà la première règle; et si, çà et là, quelques faits de solidarité apparaissent, ils sont noyés
 
 dans l'immense courant d'impitoyable égoïsme qui submerge tout.
 
@@ -844,7 +846,8 @@ vaincre sur terre ou sur mer. La Suisse, en dépit de son
 organisation toute pacifique, résisterait fièrement à un
 envahisseur. On a vu comment deux cent mille paysans
 boers ont pu, pendant plus de deux ans, tenir en échec
-toute la puissance anglaise. La très pacifique Hollande
+toute la puissance anglaise. La très pacifique Hollande a triomphé successivement de Philippe II et de Louis XIV.
+
 Plus un peuple est attaché à la paix, plus il montre
 d'énergie à défendre ses libertés. Il regarde la guerre
 comme un mal; mais il n'en est que plus résolu à combattre, quand il est attaqué. On n'a donc pas droit de
@@ -990,6 +993,9 @@ ce qui est évident par soi; mais le plus fort à la
 guerre, ce n'est pas le meilleur; c'est le plus nombreux,;
 le mieux armé, le mieux préparé, le mieux favorisé par
 le hasard.
+
+X
+
 A un autre point de vue la discussion de la théorie
 de Darwin, la survivance du plus apte, est intéressante.
 Dans la nature, quand deux animaux luttent entre
@@ -1162,7 +1168,7 @@ anciens, et d'arrêter les vérités naissantes, de sorte que,
 sous peine d'être écrasée, l'idée nouvelle doit, elle aussi,
 s'armer et se défendre. Mais est-ce là la justification de
 la guerre? N'est-ce pas plutôt sa condamnation? Le
-progrès ne résulte pas de la guerre; maïs il lui a fallu En
+progrès ne résulte pas de la guerre; maïs il lui a fallu résister à la guerre, et il n'a pu le faire que par la
 guerre elle-même.
 Du reste le plus souvent il ne s'est pas agi, dans ces
 guerres, de savoir qui triompherait, la vérité ou l'erreur,
@@ -1181,9 +1187,12 @@ Telles sont les grandes choses de l'histoire qu'a faites
 la guerre. Le progrès a évolué sans elle, et c'est miracle
 que les armées des dévastateurs et des conquérants né
 4 l'aient pas davantage entravé.
+
+XII
+
 Au point de vue économique, le bilan de la guerre
 n'est pas long à établir. Elle coûte annuellement 10 liards. Pour seul avantage économique elle entretient
-Ne d'explosifs, constructions de cuirassés, confection d'équipements et d'uniformes. Tout cela vit de la guerre,
+certaines industries: manufactures d'armes, fabriques d'explosifs, constructions de cuirassés, confection d'équipements et d'uniformes. Tout cela vit de la guerre,
 comme vivent de l'armée et de la guerre les petites
 villes qui ont l'unique avantage de posséder une importante garnison. Mais cette richesse n'est qu'une apparence; car c'est l'État, — la communauté des citoyens,
 — qui paye ces dépenses.
@@ -1215,7 +1224,8 @@ Mais cette dépense nécessitée par la guerre est trop
 faiblement évaluée; car il ne faut pas oublier que,
 dans l'Europe, il y a 1.500.000 hommes sous les armes.
 Leur travail, qui représente annuellement bien près de
-cinq milliards, se trouve
+cinq milliards, se trouve annihilé.
+
 Voilà donc à quels résultats notre civilisation actuelle
 a abouti: dépenser tous les ans 15 milliards pour empêcher 1.500.000 jeunes gens de travailler, et leur faire
 perdre le goût du travail.
@@ -1301,7 +1311,8 @@ choléra. La tâche se trouve ainsi simplifiée. En [p. 44] prouvant qu'il vaudr
 efforts doivent converger vers ce noble but. Or est-il
 possible à l'humanité de réaliser la suppression de la
 guerre? La seule raison qu'on puisse donner pour soutenir la
-négative, c'est que jusqu'ici il y a toujours eu des
+négative, c'est que jusqu'ici il y a toujours eu des guerres.
+
 Raisonnement très ingénu, qui est à la portée des
 plus simples esprits. On a toujours fait la guerre;
 donc on la fera toujours.
@@ -1421,6 +1432,8 @@ plus contraire à la nature de l'homme que l'organisation
 de ces immenses machines policées, qui n'ont rien
 d'analogue dans les sociétés animales.
 
+XIV
+
 Je ne réfuterai pas par le détail cette étonnante affirmation que, puisque toujours il y a eu des guerres, il y
 en aura toujours; car c'est là une de ces propositions
 qui se réfutent d'elles-mêmes, quoiqu'elles soient accueillies avec faveur par les simples d'esprit.
@@ -1482,6 +1495,9 @@ l'avenir, est telle, chez le commun des hommes, qu'ils
 subissent la domination tyrannique de l'état présent, et
 ne conçoivent pas autre chose que ce qui est, persuadés
 dans leur naïveté que les choses ont été et seront toujours telles qu'ils les voient, à l'heure actuelle.
+
+XV
+
 D'ailleurs même les plus timorés et les plus routiniers
 sont prêts à reconnaître qu'un jour viendra où la folie
 de la guerre aura disparu de terre. Mais ils rejettent ce
@@ -1565,7 +1581,8 @@ seule force morale, le tribunal imposera son opinion.
 imaginer un moyen simple et efficace, par exemple,
 pour garantir la bonne foi des parties contractantes, le
 dépôt préalable d'une somme d'argent importante.
-On doit supposer la constitution, qui est d'une
+
+4° On doit supposer la constitution, qui est d'une
 réalisation facile, d'une force armée internationale,
 chargée de faire respecter les arrêts rendus par la cour
 arbitrale. On sait qu'il y a déjà eu, en Crète d'abord,
@@ -1575,14 +1592,15 @@ suprême cour de justice internationale pourra, pour
 sanction de ses arrêts, disposer d'une force imposante,
 ( constituée par une armée internationale, qui remplacera
 les armées actuelles.
-La seconde objection est plus grave. C'est que,
+
+b) La seconde objection est plus grave. C'est que,
 si les différends internationaux étaient soumis à l'arbitrage, bien des litiges internationaux, qui sommeillent
 plus ou moins, viendraient à être réveillés, et que ces
 disputes provoqueraient de nouvelles guerres, de sorte
 que cette grande machine de paix aurait pour effet de
 provoquer de terribles conflits. Quel serait le sort
 de l'Alsace-Lorraine, et du Schleswig, et de la Pologne,
-et de Trieste, et de la Finlande? Faudrait-il maintenir les États dans
+et de Trieste, et de la Transylvanie, et de l'Arménie, et de la Finlande? Faudrait-il maintenir les États dans
 leurs possessions actuelles (Beati possidentes, comme
 
 [p. 54] disait Bismark), même quand ces possessions consacrent
@@ -1748,7 +1766,7 @@ vont en pâtir. Un Italien imagine la télégraphie sans
 fil; c'est un malheur pour les autres pays. Que Pasteur
 découvre la vaccination contre la rage, et ce sera tant
 pis pour nos ennemis. Que Rôntgen fasse la découverte
-des rayons il y a de quoi indigner les bons Français.
+des rayons X, il y a de quoi indigner les bons Français.
 … Ilest inutile d'insister pour démontrer la pauvreté de
 ce raisonnement. Tout progrès scientifique et industriel
 s'étend du pays d'origine aux autres pays; et fatalement
@@ -1891,9 +1909,15 @@ accéléré. Nous pouvons, en luttant pour la paix, préserver de la guerre une 
 C'est une très noble tâche, et il me semble que le
 moraliste et le philosophe ne puissent guère s'en proposer de plus belle.
 
-Notre catalogue analytique sommaire, notre petit index alphabétique provisoire du catalogue analytique sommaire; notre petite table analytique provisoire très sommaire de notre sixième série......... il
-L'étude que l'on lire; la Revue philosophique.......
-Nous degons remercier... 4220600.
+Notre catalogue analytique sommaire, notre petit index alphabétique provisoire du catalogue analytique sommaire; notre petite table analytique provisoire très sommaire de notre sixième série......... ii
+
+Charles Riciiet. — La paix et la guerre i
+L'étude que l'on lire; la Revue philosophique....... iv
+Nous degons remercier... 2
+
+Table de ce cahier 65
+
+Nos Cahiers sont édités 67
 
 Nous avons donné le bon à tirer après corrections
 pour trois mille exemplaires de ce deuxième cahier le mardi 3 octobre igoo. Le gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Suresnes. — Imprimei-ie Ernest Payen, i3, rue Pierre-Dupont. — 417

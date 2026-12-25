@@ -535,7 +535,7 @@ demande à passer en conseil de guerre. Zola est encore
 [p. 30] ce qu'il était, un romancier, et un citoyen libre. Mais la
 grande majorité ne pouvait renoncer à la tentation singulière d'exercer une influence énorme, intense, concentrée, condensée, un alcool d'influence, ayant un effet
 considérable sous un petit volume et pour un petit effort
-initial, l'ancienne action politique était justement un
+initial, Or l'ancienne action politique était justement un
 jeu imaginé à seule fin de satisfaire à ces anciennes
 ambitions. L'ancienne action politique est un jeu d'illusions, combiné pour faire croire que l'on peut exercer
 beaucoup d'action sans se donner beaucoup de peine
@@ -667,7 +667,7 @@ que ce prix est particulièrement approprié aux mœurs
 et habitudes bourgeoises, et que nous voulons des abonnés
 bourgeois; nous ferons leur éducation, ils en ont besoin.
 
-Mais nous prévenons nos abonnés à 10, 20, francs
+Mais nous prévenons nos abonnés à 10, 20, 00 francs
 que nous ne les remercions pas autrement que nous ne
 remercions Jean Prolète et leurs camarades de leurs trente-neuf sous trimestriels.
 
@@ -718,7 +718,8 @@ libres, comment nous avions reçu des noms et adresses de
 camarades, comment nous avions aussi dépouillé des annuaires; — à tous ceux dont nous avons les noms et
 adresses, nous allons envoyer gratuitement plusieurs numéros, et ils verront alors eux-mêmes s'ils doivent
 s'abonner. —
-Et tu penses, Charles Gé, que ceux qui recevront plusieurs
+Et tu penses, Charles Gé, que ceux qui recevront plusieurs numéros gratuits s'abonneront ensuite?
+
 Moi, je crois qu'ils liront ce que tu leur enverras, mais
 qu'après ils ne s'abonneront pas. Je suis très sceptique.
 — Moi je crois que si nous pouvons leur envoyer assez
@@ -787,6 +788,9 @@ croire à mon dévouement.
 [p. 39] J'ai chez moi pour faire ces cahiers plusieurs collections de journaux complètes, en particulier celle de la
 Petite République. Je me reportai à la Petite République
 datée du lundi 11 juin
+
+LE CRIME MILITAIRE DE CHALON
+
 En correctionnelle. — Condamnations des manifestants
 {De notre correspondant)
 Chalon-sur-Saône, 9 juin
@@ -836,6 +840,9 @@ sans preuves. — Vous trouverez bon que je me réserve la
 faculté de publier notre correspondance si M. Louzon ne
 me donne pas satisfaction.
 Bien à vous.
+
+Gérault-Richard
+
 Voici ce qui s'était passé.
 La Petite République n'est pas parfaite. Quand
 M. Waldeck-Rousseau eut appelé M. Millerand au ministère du commerce, elle pouvait adopter envers le
@@ -963,7 +970,7 @@ mal spécifié. Nous avons tant lu et connu de crimes
 militaires qu'un tel titre attirait peu l'attention publique sur le crime de Chalon. Dans la Petite République du mercredi 6 juin ce titre couvre les sous-titres
 suivants: Le mouvement gréviste de Chalon-sur-Saône.
 — La journée d'hier. — Obsèques des victimes. Dans
-le numéro du jeudi le titre couvre ces sous-titres:
+le numéro du jeudi 7 le titre couvre ces sous-titres:
 RECTIFICATIONS
 
 [p. 45] A Chalon-sur-Saône. — Nouveau mort. — Les obsèques
@@ -1131,7 +1138,8 @@ au fond comme leurs meilleurs amis.
 
 [p. 50] Il y a une autre lettre de Louzon publiée où d'autres
 faits sont allégués. Je prie qu'on attende les cahiers du
-premier congrès au deuxième, où tous ces faits seront
+premier congrès au deuxième, où tous ces faits seront rapidement recensés.
+
 Au moment où nous mettons sous presse, il me vient
 un second désabonnement d'un second ancien camarade, motivé par quatre moyens numérotés. L'un de
 ces moyens est encore ici que j'ai attaqué M. Herr.
@@ -1182,7 +1190,7 @@ conférence à l'auteur, en particulier parce que nous
 pensons qu'elle a été bien prise, et parce que nous préférons, autant que nous le pouvons et sauf erreur,
 donner l'image, l'écho de la parole même.
 
-y aurait à redire à ce qu'a dit Jaurès. Nous le ferons si nous le pouvons après que nous aurons donné
+Il y aurait à redire à ce qu'a dit Jaurès. Nous le ferons si nous le pouvons après que nous aurons donné
 pleine réponse à la conférence antérieure sur l'art et le
 socialisme.
 La Revue d'Art dramatique a eu l'heureuse idée de

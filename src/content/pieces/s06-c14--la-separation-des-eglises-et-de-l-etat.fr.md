@@ -34,7 +34,7 @@ une idée, abrégée, mais complète, de nos éditions antérieures et de nos ci
 dans l'ordre; il suffit de le lire pour trouver, à leur
 place, les références demandées.
 
-Ce catalogue, grand jésus, forme un cahier
+Ce catalogue, in-18 grand jésus, forme un cahier
 très épais de XII+408 pages très denses, marqué cinq
 francs; ce cahier comptait comme premier cahier de la
 sixième série et nos abonnés l'ont reçu à sa date, le
@@ -46,14 +46,14 @@ la série; nous l'envoyons contre un mandat de cinq francs
 
 Notre bon collaborateur M. Jean le Clerc de Pulligny
 sera, sans aucun doute, le premier à proclamer honnétement, c'est-à-dire pour se conformer à la vérité,
-qu' « il est impossible de suivre honnêtement », c'est-àdire avec un peu de compétence, et un peu de.connaissance de cause, le débat qui se poursuit pour et contre
+qu' « ce il est impossible de suivre honnêtement », c'est-àdire avec un peu de compétence, et un peu de.connaissance de cause, le débat qui se poursuit pour et contre
 le désétablissement des Églises, ou, comme on le dit,
 pour et contre la séparation des Églises et de l'État, si
 lon n'a pas lu, et si l'on n'a pas en mains le dossier
 que nous avons constitué ici.
 
 Le cahier que l'on va lire nous vient tout entier du
-Siècle; avant tout propos nous devons remercier
+Siècle; et avant tout propos nous devons remercier
 notre confrère de la bonne grâce vraiment confraternelle
 avec laquelle il a bien voulu mettre à la disposition de
 nos abonnés la matière du dossier qu'il avait amassé
@@ -234,6 +234,8 @@ du culte comme une indemnité qui serait éternellement due
 
 Ce serait une erreur en effet de croire que la Constituante ait, en cette matière, rompu en visière avec les
 idées de la vieille monarchie française. Elle les a appliquées au contraire, et ç'a été là sa faute; elle a envisagé la
+
+ix a.
 
 [p. X] religion comme un service public; elle n'a fait que transformer la dotation de ce service. La motion de Mirabeau,
 votée le 5 novembre 1789 par l'assemblée, était ainsi conçue «
@@ -553,8 +555,7 @@ pays républicain, ont revu, comme ramassée en un raccourci puissant, toute la 
 a entraîné la France depuis plus de cinquante ans:
 ; l'expédition de Rome et ses conséquences, — notre isolement de 1870, — la démence des évêques français pétitionnant en 1871, quand l'ennemi campait encore sur
 notre territoire, en faveur du rétablissement du pouvoir
-temporel par les armes françaises; — les pèlerinages provoquants conduits à Rome par nos jésuites; — la Triple-Alliance nouée par Victor-Emmanuel à Vienne et à Berlin, au lendemain d'une de ces provocations; — le
-mai; — le 16 mai; — le Sacré-Cœur; — la Boulange;
+temporel par les armes françaises; — les pèlerinages provoquants conduits à Rome par nos jésuites; — la Triple-Alliance nouée par Victor-Emmanuel à Vienne et à Berlin, au lendemain d'une de ces provocations; — le 24 mai; — le 16 mai; — le Sacré-Cœur; — la Boulange;
 
 [p. XX] —le Nationalisme; — les scènes de Reuilly et d'Auteuil,
 etc., etc.
@@ -592,7 +593,7 @@ siècle est l'histoire de la réaction catholique. Déjà Macaulay pouvait écri
 qu'au moment où paraissait l'Encyclopédie. Qu'aurait-il
 dit, au moins de la France, s'il avait vu l'expédition de
 Rome, la loi de 1850, les pèlerinages de Lourdes, l'érection du Sacré-Cœur et, pour couronner le tout, une
-fraction du parti républicain abjurer comme Henri?
+fraction du parti républicain abjurer comme Henri? IV?
 
 La papauté s'est-elle crue la maîtresse au point
 d'avoir volontairement provoqué la crise nouvelle? Il
@@ -726,7 +727,7 @@ une preuve dans la lettre qui a paru, dans ce journal,
 mardi dernier, sous ce titre: « Les protestants et le
 projet du gouvernement ». (1) Il n'est que trop vrai que,
 chez tous les protestants, et en particulier chez ceux
-qui tiennent le plus à la séparation, un sursaut de surprise douloureuse a été provoqué par cet article
+qui tiennent le plus à la séparation, un sursaut de surprise douloureuse a été provoqué par cet article 8.
 
 Il ne faut pas s'en étonner. En interdisant aux associations formées pour l'exercice du culte de s'unir en
 
@@ -760,7 +761,8 @@ contre les empiétements d'une Église la liberté de conscience et les droits d
 bien extirper cette Église et convertir les âmes par la
 contrainte. Tout ce qui rappelle sa politique sur ce
 point est mauvais. Or, son premier acte contre l'édit de
-Nantes a été la suppression du synode national des
+Nantes a été la suppression du synode national des Églises réformées.
+
 Il sentait si bien-ce que ce synode était pour ces
 Églises organisées démocratiquement qu'il n'a pas osé,
 lui, le potentat, le faire disparaître brutalement et d'un
@@ -793,7 +795,7 @@ Le « bon plaisir de Sa Majesté » fut que ce synode ne
 se réunit pas. L'année 1660 marqua le début des mesures restrictives qui devaient anéantir peu à peu, et
 dans le détail, l'édit de Nantes avant que le roi ne le”
 déclarât révoqué en 1685. Puis vint la grande débâcle.
-En 1715, il semblait que l'hérésie fût anéantie. Or, à ce
+En 1715, 15, il semblait que l'hérésie fût anéantie. Or, à ce
 (1) Je complète la citation: « Nous avouons que nous ne pouvons
 pas assembler nos synodes nationaux sans beaucoup de peine et
 sans qu'il en coûte extrêmement, mais la tenue de ces synodes
@@ -823,7 +825,7 @@ de secours, la confédération des Églises réformées du
 
 Vivarais, du Languedoc et du Dauphiné.:
 
-Les années se passent. La loi de germinal an reconnaît officiellement l'existence des Églises réformées.
+Les années se passent. La loi de germinal an X reconnaît officiellement l'existence des Églises réformées.
 Elle énumère les attributions des synodes d'arrondissement. Elle passe sous silence le synode général. Le
 premier consul n'aimait pas ce qui rappelait la démocratie et ressemblait trop au régime parlementaire. On
 comprend qu'il ait essayé de supprimer par prétérition
@@ -896,7 +898,9 @@ la seule qui se soit produite pendant la durée du régime impérial;!
 et dès lors nos assemblées synodales se sont tenues au grand jour
 d'année en année, sans difficulté ni opposition. »
 
-; Le traité de Francfort portait que les communautés de la confession d'Augsbourg restées sur le territoire français cesseraient
+;
+
+(1) Le traité de Francfort portait que les communautés de la confession d'Augsbourg restées sur le territoire français cesseraient
 de relever du Consistoire supérieur et du Directoire siégeant à
 Strasbourg. Les liens administratifs des groupements luthériens
 étaient brisés. Aucune nomination pastorale ne pouvait être légalement faite. Le ministre des Cultes, par un arrêté du 12 juin 1871,
@@ -993,7 +997,7 @@ Nancy (Meurthe-et-Moselle, Meuse), Mantes (Loire-Inférieure,
 Maine-et-Loire, Mayenne, Sarthe), Négrepelisse (Tarn-et-Garonne,
 Lot), Orléans (Loiret, Loir-et-Cher, Indre-et-Loire, Yonne),
 pierre (Hautes et Basses-Alpes), Orthez (Basses-Pyrénées, Hautes-Pyrénées, Landes), Rouen (Seine-Inférieure, Eure), Saint-Étienne
-(Loire, Puy-de-Dôme, Creuse, Corrèze, Cantal), Saint-Quentin à
+(Loire, Puy-de-Dôme, Creuse, Corrèze, Cantal), Saint-Quentin (Aisne, Somme, Nord), Sedan (Ardennes, Marne), Toulouse (Haute-
 Garonne, Tarn, Aude, Gers), Versailles (Seine-et-Oise, Oise,
 Eure-et-Loir).
 
@@ -1016,7 +1020,7 @@ associations anti-religieuses ont parfaitement le droit
 de se former, de constituer des œuvres pour faire concurrence aux assemblées de culte, d'être des Églises à
 leur façon. On ne leur contestera pas le droit de s'entendre et de se fédérer. Si on le leur contestait, je serais
 le premier à le revendiquer pour elles.
-Pourquoi ce droit serait-il reconnu à et à Y parce
+Pourquoi ce droit serait-il reconnu à X et à Y parce
 (1) Précisons. L'assemblée synodale de septembre 1848 n'a pas
 été convoquée par le gouvernement d'alors. C'était une réunion
 purement officieuse. Mais elle discuta un projet d'organisation
@@ -1077,7 +1081,7 @@ une triste ironie.
 La lettre publiée par le Siècle, dans son numéro
 du 31 octobre, donne là-dessus une indication topique:
 « Tel département, comme celui du Jura, du Doubs,.
-du Finistère, de l'Ille-et-Vilaine, de la Nièvre, de
+du Finistère, de l'HIe-et- l'Ille-et-Vilaine, de la Nièvre, de
 l'Allier, ne compte qu'une seule paroisse officielle (réformée); tel autre, comme lOrne, la Manche, n'en
 compte que deux. » Voilà des associations de culte;
 
@@ -1103,7 +1107,7 @@ dans 2, quatre; dans 4, cinq. Sauf quelques rares exceptions,
 comme Lyon, Marseille, Nancy, Reims, Saint-Étienne, Toulouse,
 Versailles, toutes ces paroisses sont parmi les moins populeuses.
 Le chiffre des fidèles y varie de 200 à 1.800, et, dans le plus grand
-nombre de cas, n'y dépasse pas
+nombre de cas, n'y dépasse pas 500.
 
 (2) D'une façon générale, ce recensement de 1872 paraît être un peu
 au-dessous des chiffres réels. IL évalue à 580.757 le nombre des
@@ -1224,7 +1228,7 @@ pour chefs-lieux Paris, Nancy, Nimes, Bordeaux et La Rochelle.:
 celui que nous connaissons aujourd'hui? Qui nous
 prouve que la séparation n'aura pas, dans ce grand organisme religieux, des conséquences inattendues? Qui
 nous prouve que les « infiltrations » si souvent dénoncées par les fanatiques d'ultramontanisme ne produiront pas quelques effets visibles? Qui nous prouve que
-le pape Pie par ses projets de répression spirituelle
+le pape Pie X, par ses projets de répression spirituelle
 à outrance, n'aura pas l'art de provoquer des révoltes?
 Je ne prétends rien savoir de ce qui éclatera demain.
 Mais je prétends que personne n'est en droit de dire à
@@ -1271,14 +1275,11 @@ etc. On heurterait une sorte de patriotisme en les forçant à être autre chose
 fondamental en les contraignant à se diviser en tron- …
 
 (1) Voici la répartition des groupements des Églises libres, qui
-sont au nombre de 61: Paris, 5; Ardèche, 5; Gard, 8; Hérault,
-Bouches-du-Rhône, 1; Alpes-Maritimes, 1; Lozère, 2; Puy-de-Dôme,
+sont au nombre de 61: Paris, 5; Ardèche, 5; Gard, 8; Hérault, 2; Bouches-du-Rhône, 1; Alpes-Maritimes, 1; Lozère, 2; Puy-de-Dôme,
 
-1; Haute-Loire, 1; Tarn, 7; Aveyron, 2; Tarn-et-Garonne, 1; Basses-Pyrénées, 1; Gironde, 3; Dordogne, 2; Charente, 3; Charente-Inférieure, 2; Deux-Sèvres, 1; Vienne, 1; Haute-Vienne, 1; Maine-et-Loire, 1; Eure-et-Loir, 1; Loire, 2; Saône-et-Loire, 3; Rhône,
-Doubs,
+1; Haute-Loire, 1; Tarn, 7; Aveyron, 2; Tarn-et-Garonne, 1; Basses-Pyrénées, 1; Gironde, 3; Dordogne, 2; Charente, 3; Charente-Inférieure, 2; Deux-Sèvres, 1; Vienne, 1; Haute-Vienne, 1; Maine-et-Loire, 1; Eure-et-Loir, 1; Loire, 2; Saône-et-Loire, 3; Rhône, 2; Doubs,
 
-Voici la répartition des groupements méthodistes: Gard,
-Hérault, 1; Drôme, Puy-de-Dôme, 1; Ille-et-Vilaine, 1; Côtes-du-Nord, 1; Manche, 1; Calvados, 2; Seine-Inférieure, 2; Seine, 3;,
+Voici la répartition des groupements méthodistes: Gard, 8; Hérault, 1; Drôme, 4; Puy-de-Dôme, 1; Ille-et-Vilaine, 1; Côtes-du-Nord, 1; Manche, 1; Calvados, 2; Seine-Inférieure, 2; Seine, 3;,
 Meurthe-et-Moselle, 1; Pas-de-Calais, 2; Algérie,
 
 [p. 25] çons ‘informes et à régler leur vie sur un arbitraire
@@ -1495,8 +1496,7 @@ quotidien. C'est par notre intermédiaire oflicieux et
 secret que la solidarité catholique, interdite par les
 persécuteurs, sera possible malgré eux et par dessus
 les limites des départements. » Cette supplique déliera
-les cordons de bien des bourses. Sur les fonds ainsi
-quelles sommes iront aux comités purement
+les cordons de bien des bourses. Sur les fonds ainsi collectés, quelles sommes iront aux comités purement
 électoraux et quelles sommes aux curés et aux vicaires
 dans le besoin? Ce n'est certes pas le gouvernement
 qui le saura.
@@ -1512,14 +1512,15 @@ clergé catholique. Il y a un véritable intérêt public à ce
 que leurs caisses soient suffisamment garnies. Ce qui
 leur sera versé diminuera d'autant le trésor de guerre:
 du parti clérical, celui dont les comités militants se
-préoccupent avant tout. La suppression de l'article
-nenlèvera pas seulement aux hommes politiques une
+préoccupent avant tout. La suppression de l'article 8 nenlèvera pas seulement aux hommes politiques une
 argumentation facile à exploiter; elle leur ôtera de
 l'argent.
 
 La prudence est cette fois d'accord avec la justice.
 
-[p. 34] Il faut bien croire que l'article 8 du projet Combes
+[p. 34] ii décembre 1904
+
+Il faut bien croire que l'article 8 du projet Combes
 m'était pas irréprochable. La preuve en est que son auteur a consenti sans trop de résistance à le corriger de
 façon assez profonde. On sait comment les choses se
 sont passées. La majorité de la commission, pour permettre à la discussion de s'engager devant la Chambre
@@ -1538,9 +1539,7 @@ La note communiquée à la presse indique que le président du conseil et le rap
 sont mis d'accord pour « autoriser les unions d'associations, en tant qu'elles correspondront aux [p. 35] circonscriptions ecclésiastiques des différents cultes, telles
 qu'elles existent actuellement ». C'est ce que la commission a formulé de la façon suivante: « Ces associations
 
-pourront, dans les formes déterminées par l'article
-
-du décret du 16 août 1901, constituer des unions dans
+pourront, dans les formes déterminées par l'article 7 du décret du 16 août 1901, constituer des unions dans
 
 les limites actuelles des circonscriptions ecclésiastiques
 
@@ -1625,7 +1624,8 @@ texte voté par la commission.
 Ce qu'il ne faut pas, en effet, ce qu'il faut rendre absolument impossible, c'est qu'un gouvernement réactionnaire et mal intentionné puisse ôter à la formule.
 son sens abstrait, — le vrai, — et ne lui attribuer qu'un
 sens strictement géographique. On-verrait alors apparaître une interprétation de la loi qui rappellerait
-un peu trop les sophismes chers aux magistrats de
+un peu trop les sophismes chers aux magistrats de Louis XIV.
+
 L'édit de Nantes portait que le culte « prétendu
 réformé » pourrait être célébré partout où il avait été
 « établi et fait publiquement par plusieurs et diverses
@@ -1658,8 +1658,7 @@ aurait vite fait de tourner la formule de M. Combes et
 de la commission contre les dissidents détestés, même
 contre la franc-maçonnerie qu'il traiterait comme une
 Église. Il leur dirait: « Aviez-vous dans tel endroit une
-circonscription organisée en 1904 ou en 1905 ?
-bien, vous n'y aurez pas non plus une union d'associations, »
+circonscription organisée en 1904 ou en 1905 ? Non? Eh bien, vous n'y aurez pas non plus une union d'associations, »
 
 Il y a, dans un détail du projet concerté entre
 M. Combes et le rapporteur de la commission, une
@@ -1701,8 +1700,7 @@ suivants de la loi du 1* juillet 1901; elles seront soumises aux autres prescrip
 réserve des dispositions ci-après. » La différence est que
 les restrictions annoncées par la commission sont développées dans les articles suivants et se rapportent toutes
 aux ressources de ces associations; M. Combes les
-complique d'autres qui prennent place dans l'article
-lui-même et qui visent surtout les personnes. (1)
+complique d'autres qui prennent place dans l'article 6 lui-même et qui visent surtout les personnes. (1)
 
 On commence par déclarer que ces associations
 « devront avoir exclusivement pour objet l'exercice
@@ -1741,7 +1739,7 @@ pas désarmé contre lui. Ce qui doit donner du souci à
 société laïque, c'est la prétention du pape à diriger
 les catholiques, non seulement par les évêques, mais
 surtout par des missi dominici, par des « visiteurs
-par des « enquêteurs », qui agiront au nom du Saint-Siège, le mettront courant de ce qui se passera dans
+par des « enquêteurs », qui agiront au nom du Saint-Siège, le mettront au courant de ce qui se passera dans
 les diocèses et mèneront à la baguette les évêques suspects d'indépendance. (1) Ces personnages ne seront
 
 (1) Dans le Siècle du 10 août dernier, j'ai publié des indications
@@ -1776,7 +1774,7 @@ auxquels sera confiée la plus délicate des missions. Ces envoyés,
 désignés par le pape sur les conseils du capucin français, recevront le titre de visitatores apostolici, qui leur conférera, ipso facto,
 les pouvoirs les plus étendus. Ils auront toute liberté d'action, de
 vêtement, etc. » Quelques modifications peuvent avoir été apportées, dans ces derniers mois, à ce projet. Mais ce n'est un mystère
-pour personne que Pie vit avec la pensée de « purifier » l'épiscopat français, c'est-à-dire de le « romaniser » un peu plus. Il y a
+pour personne que Pie X vit avec la pensée de « purifier » l'épiscopat français, c'est-à-dire de le « romaniser » un peu plus. Il y a
 
 plusieurs évêques qui passeront de mauvais moments après la
 dénonciation du Concordat.
@@ -1807,8 +1805,7 @@ qu'ils soient autorisés à établir leur domicile en France. Pourquoi
 tolérance dans un cas, interdiction dans l'autre? On serait bien
 embarrassé pour le dire.
 
-[p. 45] bes d'avoir voulu surtout imiter Louis XIV. L'article
-rappelait déjà d'une façon fâcheuse une mesure par
+[p. 45] bes d'avoir voulu surtout imiter Louis XIV. L'article 8 rappelait déjà d'une façon fâcheuse une mesure par
 laquelle Sa Majesté Très Chrétienne a préparé la révocation de l'édit de Nantes. On pourrait trouver dans
 l'article 6 quelque chose de semblable. L'édit de Nantes
 (article 6 des Généraux et 1* des Particuliers) autorisait les étrangers à remplir dans le royaume les fonctions de pasteur et de pédagogue. Cédant aux réclamations du clergé catholique, le conseil du roi, par un
@@ -1861,7 +1858,7 @@ d'étrangers, celles ayant des administrateurs étrangers ou leur siège
 [p. 47] portance. Pourquoi les administrateurs et les directeurs
 des associations sont-ils contraints d'habiter « dans le
 canton où se trouvent les édifices consacrés à l'exercice
-du culte où la population rattachée à une certaine religion est compacte, cela ne soulève peut-être
+du culte Là où la population rattachée à une certaine religion est compacte, cela ne soulève peut-être
 aucune difficulté sérieuse. Mais là où elle ne l'est pas,
 les choses n'iront pas aussi facilement. Pour remplir les
 fonctions visées par la loi, il faut des capacités particulières. Si l'on n'est pas rompu aux opérations d'une
@@ -2096,8 +2093,7 @@ leur œuvre, d'autres principes essentiels sont, de toute
 évidence, mis en péril.
 
 L'article 3 est ainsi conçu: « Les biens mobiliers et
-immobiliers appartenant aux menses, fabriques, consistoires, conseils presbytéraux et autres établissements
-seront concédés à titre gratuit aux associations qui se
+immobiliers appartenant aux menses, fabriques, consistoires, conseils presbytéraux et autres établissements publics préposés aux cultes antérieurement reconnus seront concédés à titre gratuit aux associations qui se
 formeront pour l'exercice d'un culte dans les anciennes
 circonscriptions où se trouvent ces biens. Ces concessions. seront faites, dans les limites des besoins de
 
@@ -2152,7 +2148,7 @@ seul propriétaire de certains biens et s'en confère à lui-même la gérance u
 Il ne s'agit pas ici d'une propriété contestable, mais
 d'une propriété aussi certaine que celle de n'importe
 quel particulier. La loi du 2 janvier 1817, qui nous
-régit, dit en termes explicites: « Article premier: Tout
+régit, dit en termes explicites: « ce Article premier: Tout
 établissement ecclésiastique reconnu par la loi pourra
 accepter, avec l'autorisation du gouvernement, tous les
 biens meubles, immeubles ou rentes, qui lui seront
@@ -2245,7 +2241,7 @@ prescriptions de nos codes, aux fabriques, aux consistoires et aux conseils pres
 destination charitable.
 
 Pour voir clairement ce que peuvent être ces biens,
-prenons un exemple concret. Dans la ville de un ou
+prenons un exemple concret. Dans la ville de X, un ou
 plusieurs particuliers ont décidé un jour de fonder une
 maison de retraite pour des vieillards indigents. Ils
 appartenaient à une confession déterminée. Ils ont
@@ -2348,7 +2344,7 @@ des motifs bien graves pour qu'il en vienne là. Comme
 le remarque le mémoire du Conseil central des Églises
 réformées, le summum jus pourrait devenir ici summa
 injuria. Depuis qu'ils ont été reconstitués par la loi de
-Germinal an les consistoires et les conseils presbytéraux n'ont fourni à l'État aucun motif d'agir ainsi à
+Germinal an X, les consistoires et les conseils presbytéraux n'ont fourni à l'État aucun motif d'agir ainsi à
 leur égard. Dans les statuts d'établissements d'utilité
 publique, il y a toujours un article qui prévoit leur dissolution et qui porte que, dans ce cas, ils auront la
 faculté de répartir leurs biens entre les établissements
@@ -2367,7 +2363,7 @@ beaucoup plus justes que la commission avait arrêtées
 après des débats approfondis. (1)
 
 Les injustices ne sont bonnes qu'à provoquer des
-rancunes. La ville de que je citais plus haut, n'est
+rancunes. La ville de X, que je citais plus haut, n'est
 pas une abstraction imaginée pour les besoins de la
 cause. Elle existe, et, si je ne la nomme pas en ce moment, c'est que je n'ai pas reçu mandat de parler au
 nom d'autres hommes que moi-même. Là, des citoyens,
@@ -2412,8 +2408,7 @@ Biffons de la loi tout ce qui risque de fortifier l'opposition à la République
 
 L'Etat entrepreneur de messes
 
-[p. 69] Je demande pardon de revenir encore sur l'article
-du projet Combes. Ce n'est vraiment pas ma faute si
+[p. 69] Je demande pardon de revenir encore sur l'article 3 du projet Combes. Ce n'est vraiment pas ma faute si
 ces quelques lignes destinées à figurer un jour dans la
 loi française sont bourrées de difficultés juridiques,
 violent les principes les mieux établis et semblent, en
@@ -2423,8 +2418,7 @@ vaut mieux s'en apercevoir et le dire quand il est
 encore temps d'éviter les pires fautes.
 
 Il faut que j'en fasse l'aveu: ce qui m'a empêché de
-voir jusqu'à ce jour toutes les beautés de cet article
-ce sont mes préjugés de parpaillot. Expliquons-nous.
+voir jusqu'à ce jour toutes les beautés de cet article 3, ce sont mes préjugés de parpaillot. Expliquons-nous.
 Cet article, on s'en souvient, porte sur « les biens mobiliers ou immobiliers ayant postérieurement au Concordat appartenu aux menses, fabriques, consistoires,
 conseils presbytéraux et autres établissements' publics
 
@@ -2549,7 +2543,9 @@ Cet article 3 est à refondre d'un bout à l'autre.
 
 Autres questions de propriété
 
-[p. 74] La commission a fait sien le projet de M. Combes.
+[p. 74] i" janvier 1905
+
+La commission a fait sien le projet de M. Combes.
 Pourtant, malgré toute la complaisance qu'elle y a mise,
 
 et bien que l'adoption de ce projet ne soit pour elle
@@ -2628,7 +2624,7 @@ s'il l'obtient, qu'à titre onéreux?
 
 Je prends des exemples. En voici, tout d'abord, deux
 que j'emprunte au culte israélite et que l'enquête du
-Siècle nous révélait récemment décembre). Le consistoire israélite de Paris a construit, de compte à demi
+Siècle nous révélait récemment (3 décembre). Le consistoire israélite de Paris a construit, de compte à demi
 avec la Ville, les deux grands temples de la rue de la
 Victoire et de la rue des Tournelles. Les fidèles ont
 fourni une contribution de trois ou quatre millions.
@@ -2646,9 +2642,7 @@ l'immeuble qui lui sert aujourd'hui de temple et l'a
 aménagé de ses deniers personnels. Cette première
 dépense a été de 14.341 francs 76. Plus tard, à deux reprises, le conseil presbytéral a fait exécuter des travaux
 d'agrandissement, d'assainissement et de grosses réparations pour une somme totale, fournie par l'Église, de
-7.932 francs 50. Depuis, le conseil général a voté trois
-
-450 francs en 1894; et, à cette dernière date, l'État a
+7.932 francs 50. Depuis, le conseil général a voté trois subventions: 600 francs en 1880, 225 francs en 1887, 450 francs en 1894; et, à cette dernière date, l'État a
 fourni un subside de 1.800 francs. Mais les frais d'achat
 et de construction du temple ont été soldés uniquement
 avec l'argent des fidèles, sans aucune participation ni
@@ -2665,7 +2659,7 @@ Et que l'on ne s'y méprenne pas. Il ne s'agit pas d'édi-
 (1) A Sainte-Croix-Vallée-Française (Lozère), les fidèles ont contribué à la construction de leur temple pour 20.164 francs, somme
 colossale pour ces pauvres paysans; ni la commune ni l'Etat
 n'avaient rien donné. Un jour, une tourmente enlève le toit; les
-fidèles redonnent 800 francs L'Etat cette fois 400 francs en tout.
+fidèles redonnent 800 francs et L'Etat cette fois 400 francs en tout.
 Ces 400 francs constituent-ils un titre de propriété?
 
 [p. 78] fices religieux dont la construction remonte à des temps
@@ -2699,8 +2693,7 @@ d'un terrain est réputé avoir élevé à ses frais et, par
 
 [p. 79] conséquent, posséder à titre de propriétaire, les constructions édifiées sur son propre terrain. Ce principe est
 formellement admis par l'administration. Il est visé,
-par exemple, dans la circulaire ministérielle du
-octobre 1884, qui porte ce qui suit: « A défaut de titres
+par exemple, dans la circulaire ministérielle du 15 octobre 1884, qui porte ce qui suit: « A défaut de titres
 ou de documents certains, la question de propriété doit
 se résoudre à l'aide de la présomption établie par Farticle 553 du Code civil, abstraction faite de Forigine
 souvent multiple des ressources qui ont permis d'élever les constructions ou d'en assurer l'entretien. »
@@ -2962,10 +2955,9 @@ savoir si le Concordat à opéré une véritable restitution.
 L'article 12 de la convention de Messidor porte ceci:
 « Toutes les églises métropolitaines, cathédrales,
 paroissiales et autres non aliénées, nécessaires au culte,
-seront mises à la disposition des évêques. » L'article
-des Organiques est ainsi conçu: « Les édifices anciennement destinés au culte catholique, actuellement entre
+seront mises à la disposition des évêques. » L'article ?5 des Organiques est ainsi conçu: « Les édifices anciennement destinés au culte catholique, actuellement entre
 les mains de la nation, à raison d'un édifice par cure
-et par succursale, seront mis à la disposition des évéques par arrêtés du préfet du département. Une expédition de ces arrêtés sera adressée au ministre des
+et par succursale, seront mis à la disposition des évéques par arrêtés du préfet du département. Une expédition de ces arrêtés sera adressée au ministre des affaires ecclésiastiques. »
 
 Les mots que je viens de souligner me paraissent
 avoir une importance capitale. Quand on fait une « restitution on la fait dans la mesure de ce qu'on doit et
@@ -3049,7 +3041,7 @@ pourraient fournir les renseignements les plus curieux
 sur les spoliations opérées à la suite de la Révocation
 de l'Édit de Nantes. (1) Aurait-il quelque chance d'être
 
-y a là un argument en faveur de l'usage gratuit des lieux
+(1) Il y a là un argument en faveur de l'usage gratuit des lieux
 de culte. M. le doyen Jalabert s'est exprimé de la façon suivante
 devant la commission de la séparation: Si vous pouviez compter le nombre de temples, presbytères, bâtiments académiques
 confisqués, vous seriez effrayés. En 1872, j'ai prié le conservateur
@@ -3068,8 +3060,7 @@ que l'on répliquerait justement à cette réponse.
 
 Je conclus donc sur ce premier point. Quelle que soit
 notre pensée sur ce que nous aurions approuvé ou
-blâmé en 1789 ou en 1795, nous vivons en 1905.
-1905, l'Etat ne consentira pas à déclarer qu'il n'est pas
+blâmé en 1789 ou en 1795, nous vivons en 1905. Or, en 1905, l'Etat ne consentira pas à déclarer qu'il n'est pas
 propriétaire des édifices ecclésiastiques antérieurs au
 Concordat. Il faut partir de ce fait pour chercher ensuite la fin la plus apaisante des difficultés qui persistent et que pourtant il est nécessaire de résoudre.
 Nous la chercherons sans parti pris.
@@ -3324,11 +3315,10 @@ au-devant de terribles mécomptes.
 le pape se prépare à envoyer sous peu aux évêques de France, en
 vue de la séparation annoncée, des instructions pratiques tendant
 à amener l'unité d'action dans la conduite des catholiques, mais
-basées sur un système net, précis, afin que la tactique soit uniforme. Dans ces derniers temps, recevant les évêques français, Pie
-se bornait à leur donner des consolations en disant qu'il fallait
+basées sur un système net, précis, afin que la tactique soit uniforme. Dans ces derniers temps, recevant les évêques français, Pie X se bornait à leur donner des consolations en disant qu'il fallait
 avoir confiance en la Providence, et il ne leur donnait aucune
 direction spéciale. Mais le Saint-Père avait déjà mûri son plan. Les
-instructions que Pie a préparées uniront l'énergie à la clarté.
+instructions que Pie X a préparées uniront l'énergie à la clarté.
 
 « Le gouvernement de la République veut la séparation des Eglises et de l'Etat. Le pape l'accepte sans lavoir en rien provoquée,
 mais non pas selon le programme de M. Combes. Le pape veut que
@@ -3338,7 +3328,7 @@ Si les évêques et les curés sont obligés, pour la location des Eglises, pour
 de recourir encore au gouvernement, cela, selon lui, devient une
 servitude pire encore que la première.
 
-« Pie veut la libre disposition des édifices nécessaires au culte;
+« Pie X veut la libre disposition des édifices nécessaires au culte;
 sinon, qu'on les abandonne, car il trouve odieux que les catholiques doivent payer à l'Etat la location d'édifices construits pour
 la plus grande partie avec leurs propres deniers.
 
@@ -3352,7 +3342,7 @@ suivante de La Petite République:
 
 « Dans la prévision que la séparation des Eglises et de l'Etat
 serait vite un fait accompli, le pape a enjoint expressément et secrètement aux prêtres français: 1° De n'accepter aucune pension,
-aucun avantage pécuniaire du gouvernement; De ne payer en
+aucun avantage pécuniaire du gouvernement; 2° De ne payer en
 aucun cas le loyer des églises mises par l'Etat à leur disposition
 
 pour la célébration du culte, »
@@ -3446,8 +3436,7 @@ supporteraient pas un instant l'idée que Notre-Dame ne
 fût pas déclarée propriété nationale et ils verraient une
 (1) M. Noblemaire (Concordat et Séparation, page 195) s'adresse en
 ces termes aux conservateurs: « Un premier point est nécessaire
-à admettre et les catholiques intransigeants auront peine à
-résoudre: il faudra absolument cesser de contester sojt à lEtat,
+à admettre et les catholiques intransigeants auront peine à s'y résoudre: il faudra absolument cesser de contester sojt à lEtat,
 soit aux départements, soit aux communes, la « légitimité » de
 leurs titres de propriété sur les édifices consacrés au culte. »
 
@@ -3609,7 +3598,7 @@ thèse fanatique.
 [p. 108] Je me permettrai d'ajouter que le pape tomberait
 peut-être en une faute lourde, — ce qui le regarde, d'ailleurs, — en ne se rendant pas compte des dispositions
 des multitudes. Ces questions d'argent sont graves pour
-des paysans. Supposons que Pie lance ce mot d'ordre:
+des paysans. Supposons que Pie X lance ce mot d'ordre:
 « Ne louez pas les églises! » Qui lui garantit que des
 paysans, voyant que l'église est offerte pour un prix
 dérisoire, ne se grouperaient pas autour d'un prêtre
@@ -3652,7 +3641,7 @@ par l'État, les départements ou les communes ». « Cette
 pension, dit l'article 9, basée sur le traitement et proportionnelle au nombre des années rétribuées.…, ne
 pourra être supérieure à 1.200 francs. » Comparée à celle d'un évêque ou d'un archevêque, qui atteindra sans
 doute ce maximum, que sera la pension d'un desservant de village? Le projet Combes est un peu plus généreux. Il réduit à quarante ans d'âge et quinze ans de
-services les conditions d'une modeste pension de francs; et il ajoute que « les curés et desservants
+services les conditions d'une modeste pension de 600 francs; et il ajoute que « les curés et desservants
 âgés de moins de quarante ans recevront pendant
 quatre ans une allocation de 400 francs ». Une démarche
 
@@ -3803,7 +3792,9 @@ aisément vexatoire.
 
 Le projet de M. Bienvenu-Martin
 
-M. [p. 116] Bienvenu-Martin, ministre des cultes, a déposé
+M. 12 [p. 116] février 1905
+
+M. Bienvenu-Martin, ministre des cultes, a déposé
 jeudi, sur le bureau de la Chambre des députés, au nom
 du gouvernement, un projet de loi sur la séparation des
 Églises et de l'État. Le Siècle en a publié le texte vendredi matin. Interpellé sur les intentions du cabinet,
@@ -3860,7 +3851,7 @@ J'a dicté. Pour faire une œuvre très bonne, la commission et le gouvernement 
 avec eux-mêmes. J'aime à croire que cela ne leur sera
 pas difficile.
 
-Le titre proclame les principes. L'article 2 déclare:
+Le titre Ier proclame les principes. L'article 2 déclare:
 « L'exercice des cultes est libre, sous les seules restrictions édictées ci-après dans l'intérêt de l'ordre public. »
 Une formule de ce genre'était déjà dans le projet de la
 commission. Elle n'avait pas été conservée dans celui
@@ -3935,7 +3926,7 @@ Sur le chapitre des pensions, la libéralité du gouvernement est médiocre. Les
 « une pension viagère annuelle qui sera égale à la moitié ou aux deux tiers de leur traitement, suivant qu'ils
 compteront au moins vingt ou trente ans de services
 rétribués par l'État, sans toutefois que cette pension
-puisse être inférieure à francs ni supérieure à
+puisse être inférieure à 400 francs ni supérieure à
 1.200 francs ». Ceux qui compteront moins de vingt années de services rétribués par l'État « recevront une
 allocation annuelle de 400 francs pendant un temps égal
 
@@ -4156,8 +4147,7 @@ firent si bien pour échapper aux taxes que l'administration de l'enregistrement
 plus étendu possible aux mots « association religieuse
 elle soutint qu'il n'y avait lieu de considérer ni la qualité
 des personnes ni la nature de leurs rapports et qu'il
-suffisait, pour être astreinte à ces droits, qu'une association poursuivit un but religieux. Par ses arrêts du
-février 1903, rendus après deux longs délibérés, et
+suffisait, pour être astreinte à ces droits, qu'une association poursuivit un but religieux. Par ses arrêts du 4 février 1903, rendus après deux longs délibérés, et
 contrairement aux conclusions de M. l'avocat général
 Sarrut, la Cour de cassation a sanctionné cette doctrine.
 
@@ -4284,7 +4274,7 @@ visent à un but analogue. Celui de M. Vigouroux tend
 fonctionnement d'une caisse de secours et d'assurances
 pour venir en aide aux victimes des calamités et des
 sinistres agricoles. Celui de M. Codet demande que,
-pour leur plus grande partie, on les verse aux communes à titre de dotation afin d'être employés par elles
+pour leur plus grande partie, on les verse aux communes à titre de dotation afin d'être employés par elles en dégrèvements d'impôts.
 
 Ces préoccupations sont naturelles. Elles doivent
 
@@ -4491,7 +4481,7 @@ nouvel article 14 permettra, dit-on, de créer. C'est
 absurde.
 
 Toutes les ligues de combat sont possibles, en vertu
-de la loi de Elles sont en droit de centraliser,
+de la loi de 1901. Elles sont en droit de centraliser,
 comme il leur plaît, leur direction et leurs capitaux, et
 elles échappent forcément à toute surveillance. Au [p. 142] contraire, les fédérations que l'on autorise seront soumises
 aux mêmes règlements que les associations elles-mêmes. Leur richesse sera limitée. L'emploi de leurs
@@ -4660,7 +4650,7 @@ contre la liberté de conscience. Or il ne faut pas que
 civile.
 
 Que l'on veuille bien remarquer ceci. Le titre du
-projet de M. Bienvenu-Martin est sans doute ainsi désigné: Police des cultes ». Mais certaines dispositions
+projet de M. Bienvenu-Martin est sans doute ainsi désigné: a Police des cultes ». Mais certaines dispositions
 (par exemple, l'article 24) pourraient aussi bien être
 qualifiées: « garanties du libre exercice des cultes ».
 Deux intolérances sont également possibles. Il y
@@ -4770,7 +4760,7 @@ mœurs, n'est pas encore dans les codes.
 
 [p. 154] Un coup d'œil rapide sur le siècle écoulé ne sera pas
 inutile. La Charte de 1814 disait dans ses articles 5 et
-« Chacun professe sa religion avec une égale liberté et
+« 6 Chacun professe sa religion avec une égale liberté et
 obtient pour son culte la méme protection. Cependant
 la religion catholique, apostolique et romaine est la religion de l'État. » Il y avait dans les termes une contradiction réelle; il était impossible qu'elle n'éclatât pas
 dans les faits. Pour annuler la promesse de la Charte,
@@ -4781,8 +4771,7 @@ s'occuper d'objets religieux, littéraires, politiques ou
 autres, ne pourra se former qu'avec l'agrément du gouvernement, et sous les conditions qu'il plaira à l'autorité publique d'imposer à la société. » L'article 292 portait que « toute association de la nature ci-dessus
 exprimée, qui se sera formée sans autorisation, ou qui,
 après l'avoir obtenue, aura enfreint les conditions à
-elle imposées, sera dissoute ». Enfin l'article
-corsait le tout par cette interdiction et cette menace:
+elle imposées, sera dissoute ». Enfin l'article 294 corsait le tout par cette interdiction et cette menace:
 « Tout individu qui, sans la permission de l'autorité
 municipale, aurait accordé ou consenti l'usage de sa
 maison où de son appartement, en tout ou en partie,
@@ -4886,7 +4875,7 @@ M. Bardoux le 23 janvier 1877, et par M. Seignobos le
 1880, elle fut transmise au Sénat.
 
 Eugène Pelletan, nommé rapporteur, conclut à l'adoption de la proposition. Il disait notamment dans son
-rapport: qui distingue la religion de la philosophie, c'est qu'il lui faut un culte, c'est-à-dire un rendez-vous spirituel où les hommes séparés par leur genre de
+rapport: Ce qui distingue la religion de la philosophie, c'est qu'il lui faut un culte, c'est-à-dire un rendez-vous spirituel où les hommes séparés par leur genre de
 vie, mais réunis par leur croyance, viennent publiquement, solennellement, à certaines heures prescrites et
 dans des lieux consacrés, témoigner ensemble de leur
 foi et renouveler leur pacte avec l'idée de divinité... La
@@ -5019,8 +5008,7 @@ suffisantes pour vivre? C'est alors que l'on verrait entrer en ligne tous les ho
 
 La pensée de ces schismes possibles, on n'ose pas
 dire probables, poursuit visiblement la commission.
-Celle-ci a voulu prévoir le cas pour la dévolution des
-actuels et pour l'attribution des édifices appartenant à
+Celle-ci a voulu prévoir le cas pour la dévolution des biens appartenant aux établissements ecclésiastiques actuels et pour l'attribution des édifices appartenant à
 l'État où aux communes. C'est fort bien, à condition que
 l'on ne tienne compte que des groupements sérieux, et
 telle est certainement l'idée de la commission. Mais
@@ -5467,6 +5455,8 @@ réserve ?
 
 Ce questionnaire était introduit par la lettre circulaire suivante:
 
+Monsieur,
+
 Le projet élaboré par la commission de la Chambre des
 députés en vue de la séparation des Eglises et de l'Etat,
 aussi bien que le texte déposé par M. le président du Conseil, soulève les plus graves problèmes.
@@ -5493,9 +5483,7 @@ les plus distingués.
 
 Louis JUTTET
 
-Adresser les réponses à M. Louis Juitet, rédacteur au
-
-Paris, le 30 octobre 1904
+Adresser les réponses à M. Louis Juitet, rédacteur au Siècle, 12, rue Grange-Batelière, Paris, le 30 octobre 1904
 Monsieur le directeur,
 
 Le projet de loi que M. le président du Conseil a soumis
@@ -5560,7 +5548,9 @@ de France, à laquelle j'appartiens, il l'atteint en plein cœur.
 La loi qui réglera la séparation, pour être libérale, moins
 que cela, pour être juste, ne doit modifier en aucune manière l'organisation ecclésiastique que les diverses Églises
 
-[p. 189] se sont librement donnée et qui dérive de leurs principes
+[p. 189] UN « PASTEUR »
+
+se sont librement donnée et qui dérive de leurs principes
 essentiels. Vous connaissez la nôtre, dont on pourrait dire
 qu'elle a servi de modèle aux Constitutions de nos républiques modernes. Les fondateurs de l'Église réformée de
 France, avec leurs convictions hardiment démocratiques,
@@ -5611,8 +5601,7 @@ l'Empire; ils l'ont toujours été d'instinct. Le gouvernement
 a rencontré chez eux ses meilleurs appuis, et parfois, en
 face d'une population cléricale et réactionnaire.
 
-Il suffit de signaler ces graves conséquences de l'article
-du projet gouvernemental pour avertir, il me semble, les
+Il suffit de signaler ces graves conséquences de l'article 8 du projet gouvernemental pour avertir, il me semble, les
 esprits justes et clairvoyants du déplorable effet qu'il
 aurait pour l'avenir de notre Église et pour la République.
 
@@ -5651,7 +5640,7 @@ liberté de conscience n'existe pas.
 II. — Notre organisation, à nous, protestants réformés
 français, à été, dès le seizième siècle, et n'a cessé d'être, à
 travers les persécutions, l'organisation presbytériennesynodale. Si nos synodes ont été parfois interrompus, et si
-la loi du 18 germinal an n'a pas mentionné le synode
+la loi du 18 germinal an X n'a pas mentionné le synode
 général ou national, nous n'avons jamais cessé de le
 réclamer; il nous a été accordé en 1872, mais pas depuis 1873.
 Nous ne pouvons concevoir pour nos Églises une organisation qui supprimerait ou contredirait cette organisation
@@ -5732,7 +5721,11 @@ X. — Les dispositions de l'article 3 consacrent une véritable confiscation. L
 enlève toute garantie aux associations cultuelles. L'Etat
 pourrait, en accordant ou refusant ces concessions, s'immiscer indirectement dans les affaires intérieures et religieuses de l'Eglise.
 
-— Tandis que l'article 19 de la commission accordait
+—
+
+XI.
+
+Tandis que l'article 19 de la commission accordait
 aux associations le droit de s'unir, de se fédérer, l'article 8 du
 projet du gouvernement brise notre organisation et nous
 disperse en tronçons séparés.
@@ -5757,7 +5750,7 @@ sur les projets de loi relatifs à la séparation des Eglises
 et de l'Etat, en tant qu'ils intéressent les Eglises protestantes.
 
 Les idées que j'aurais à exprimer sur ce sujet ont été développées avec beaucoup de force et de logique dans vos
-colonnes mêmes, par M. le professeur Raoul Allier et par
+colonnes mêmes, par M. le professeur Raoul Allier et par un Pasteur ».
 
 Je ne pourrai guère que répéter une partie de ce qu'ils
 ont si bien dit. Cependant les questions dont il s'agit sont
@@ -5842,8 +5835,7 @@ Comparé au projet Combes, il est presque libéral, quoique
 plusieurs de ses dispositions soient difficilement acceptables. Parmi celles-ci, je citerai: 1° la suppression des
 traitements (article 5) et de l'usage gratuit des édifices religieux (article 6) dès le premier janvier qui suivra la promulgation de la loi; 2° l'article 9, qui fixe un maximum
 déjà presque dérisoire, — mais non un minimum, — de la
-pension qui sera allouée aux ecclésiastiques; 3° l'article
-imposant aux associations tous les frais de réparations
+pension qui sera allouée aux ecclésiastiques; 3° l'article 14, imposant aux associations tous les frais de réparations
 d'édifices qui ne leur appartiennent pas et qui peuvent leur
 être prochainement retirés.
 
@@ -5905,7 +5897,7 @@ sans phrases pour nos Églises, si la vie ou la mort de cellesci dépendait, en 
 ont toujours leur centre à Rome. Pour nous, on nous fait
 expier durement deux choses qui devraient être des mérites
 aux yeux de la France républicaine: 1° nous sommes une
-république, et non une monarchie; nous ne dépendons
+république, et non une monarchie; 2° nous ne dépendons
 pas d'un pouvoir étranger. À cause de cela, nos Églises
 n'auraient plus d'unité, plus de représentation commune,
 plus de lien entre elles! cela n'est pas possible. L'amendement de M. Georges Berger, qui admet une organisation
@@ -6113,7 +6105,7 @@ qu'il advienne, demeureront irréductibles.
 11° Que pensez-vous de l'article 9 concernant les fonds de
 réserve ?
 
-suffit de constater que le fonds de réserve tel que cet article l'autorise permettrait aux Églises, en cas de besoin,
+Il suffit de constater que le fonds de réserve tel que cet article l'autorise permettrait aux Églises, en cas de besoin,
 de vivre pendant... un trimestre, pour montrer dans quel
 esprit de libéralisme et d'équité le projet déposé par le
 
@@ -6132,6 +6124,8 @@ Veuillez agréer, monsieur, l'assurance de ma considération distinguée.
 M. Donnedieu de Vabre, avocat à la Cour d'appel de
 Nîmes, secrétaire de la commission permanente du
 Synode oflicieux des Eglises réformées:
+
+Nîmes, 15 novembre Monsieur,
 
 J'ai bien reçu la lettre et le questionnaire que vous m'avez
 fait l'honneur de m'adresser; il me serait difficile de répondre
@@ -6259,8 +6253,7 @@ avec le projet de la commission!
 
 [p. 208] Je voudrais signaler, en terminant, une disposition de
 l'article 20 du projet du gouvernement, qui porte que les
-directeurs et administrateurs des associations seront civilement et solidairement responsables avec l'association des
-19 du projet. N'y a-t-il pas là une entrave sérieuse mise à la
+directeurs et administrateurs des associations seront civilement et solidairement responsables avec l'association des poursuites exercées conformément aux articles 12, 13, 17, 18, 19 du projet. N'y a-t-il pas là une entrave sérieuse mise à la
 constitution des associations cultuelles?
 
 Sera-t-il facile de trouver des administrateurs et directeurs qui voudront s'exposer à être poursuivis civilement
@@ -6312,8 +6305,7 @@ appartiennent aux établissements publics religieux actuels ou bien à l'État, 
 au profit du Trésor, à telle ou telle association cultuelle que
 cet établissement choisira parmi celles créées dans sa circonscription religieuse; 2° Pour les seconds (ceux qui d'après
 la législation actuelle appartiennent à l'État, aux départements ou aux communes), il semble équitable que, pendant
-un certain temps, (10 ans?) et moyennant loyer (voir article
-de la commission 2) l'usage en soit concédé par qui de
+un certain temps, (10 ans?) et moyennant loyer (voir article 14 de la commission 2) l'usage en soit concédé par qui de
 droit, et sur l'avis de l'établissement religieux qui en a
 
 ‘actuellement la jouissance, à l'association cultuelle intéressée.
@@ -6437,9 +6429,17 @@ roulement.
 t Néfaste pour les Églises, le vote du projet du gouvernement le serait plus encore pour la France qu'il achèverait de
 diviser en deux camps irréconciliables.
 
+E. Fauche
+
+5 décembre 190$
+
 M. Matthieu Lelièvre, pasteur de l'Église méthodiste
 
 de Paris, archiviste des Églises méthodistes de France:
+
+Courbevoie, 26 novembre 1904
+
+Monsieur,
 
 Que je vous remercie tout d'abord pour l'enquête que Le
 Siècle vient d'ouvrir et pour la part qu'il veut bien me
@@ -6500,7 +6500,7 @@ de traiter ses amis en ennemis. Il serait lamentable que les
 protestants dussent en venir à réclamer la liberté comme
 sous l'Empire et sous la Restauration. Si la séparation
 ne signifie pas la liberté, elle est une duperie, et nous ne reconnaissons plus, sous son masque grimaçant, cette liberté
-nécessaire que tous les esprits libéraux réclamaient avant
+nécessaire que tous les esprits libéraux réclamaient avant 1870.
 
 Nous approuvons que l'on se montre large dans la question
 des pensions et indemnités aux ecclésiastiques dépouillés de
@@ -6529,7 +6529,7 @@ l'Église qui a fourni tout le reste se laisse dépouiller du
 tout! Ce qui serait un acte de malhonnêteté insigne de la
 part d'un particulier ne saurait être équitable et légitime de
 la part de l'État. Que l'État, s'il veut pratiquer le summum jus, demande à être remboursé (par annuités, par exemple)
-de sa contribution, mais qu'il ne se livre pas à des confiscations qui rappelleraient trop aux protestants celles de
+de sa contribution, mais qu'il ne se livre pas à des confiscations qui rappelleraient trop aux protestants celles de Louis XIV.
 
 Quant à nous, Églises indépendantes, qui n'avons jamais
 reçu un sou de l'État, ni pour le traitement de nos pasteurs,
@@ -6556,6 +6556,8 @@ Pasteur à Paris
 M. Charles Gide, professeur à la Faculté de droit de
 Paris, vice-président de l'Association protestante pour
 l'étude des questions sociales:
+
+Paris, 29 novembre 1904 Monsieur,
 
 A votre première question: « Quels sont les droits et
 libertés que tout projet de loi doit garantir aux Églises en
@@ -6601,8 +6603,7 @@ que les Églises dissidentes et peut-être même, un jour ou
 l'autre, les associations de la libre-pensée, car ce sont
 aussi des Églises.
 
-Je citerai surtout: l'article 8 qui resserre le droit de fédération des Églises aux limites d'un département; l'article
-qui interdit le ministère d'un étranger (Que l'on exige la
+Je citerai surtout: l'article 8 qui resserre le droit de fédération des Églises aux limites d'un département; l'article 6 qui interdit le ministère d'un étranger (Que l'on exige la
 nationalité française des administrateurs de l'association,
 daccord; mais, de ceux qui prêchent ou prient ou administrent les sacrements, pourquoi? Pourquoi un étranger
 n'aurait-il pas le droit de parler ou de confesser ou de dire
@@ -6666,8 +6667,7 @@ l'intérêt fût suffisant pour couvrir les dépenses moyennes
 d'une année, me paraît acceptable. Soit une Église qui
 dépense 10.000 francs par an: dans le projet de la commission,
 elle pourra se constituer un capital de 250.000 à 300.000 francs,
-suivant qu'il produira 3 ou 4 0/0; dans le projet du [p. 219] gouvernement, elle ne pourra se constituer qu'un capital de
-francs, presque cent fois moins!
+suivant qu'il produira 3 ou 4 0/0; dans le projet du [p. 219] gouvernement, elle ne pourra se constituer qu'un capital de 3.333 francs, presque cent fois moins!
 
 Enfin, en ce qui concerne les indemnités aux ministres
 des cultes, l'État devra penser qu'à raison de la modicité de
@@ -6750,8 +6750,7 @@ rapportent à l'usage gratuit des édifices religieux, à la répartition des bi
 mois qui suivent la promulgation de la loi. Quel inconvénient y aurait-il à ménager davantage la transition?
 
 Serait-il équitable, serait-il conforme à notre droit civil
-que l'État ou les communes, ainsi que le veut l'article
-fussent déclarés propriétaires d'immeubles acquis avec les
+que l'État ou les communes, ainsi que le veut l'article 11, fussent déclarés propriétaires d'immeubles acquis avec les
 deniers des fidèles par cela seul que les communes ou l'État
 auraient fourni une subvention quelconque? Tout au plus
 comprendrait-on que les Églises fussent dans l'obligation
@@ -6760,7 +6759,7 @@ de restituer la somme allouée.
 Nous ne réclamons ni faveur ni privilège. Mais il serait
 contraire au droit commun, après avoir concédé aux associations cultuelles seulement la location des édifices, de
 laisser à la charge des locataires toutes les réparations locatives, d'entretien et de grosses réparations, comme le
-veut l'article
+veut l'article 14.
 
 L'article 10 devrait être maintenu. « Les associations cultuelles pourront, dans les formes déterminées par l'article
 y du décret du 16 août 1901, constituer des unions avec administration ou direction centrale. »
@@ -6819,6 +6818,8 @@ M. le pasteur L. Trial, de Nîmes, membre de la
 Délégation libérale des Églises réformées, secrétaire de
 la commission d'action protestante évangélique:
 
+Nîmes, 28 novembre 1904 Monsieur,
+
 La réponse de mon collègue et ami M. le pasteur Babut
 au questionnaire que vous nous avez fait l'honneur de
 nous adresser m'a paru si complète, si bien pensée, si bien
@@ -6832,9 +6833,7 @@ m'exécute donc.
 
 Mais alors, permettez-moi de ne pas suivre rigoureusement l'ordre du questionnaire. Inutile de répéter ce que
 MM. Couve et Babut ont dit à propos des articles
-11, 14, 20, 34 du projet Briand et à propos des articles
-7, 8, 9, 10, 20, 24 du projet du gouvernement. Sans distinction d'Eglise ou de couleur dogmatique, tous les protestants
-certainement leurs observations. En conséquence, je m'en tiendrai à quelques réflexions plus générales.
+11, 14, 20, 34 du projet Briand et à propos des articles 3, 6, 7, 8, 9, 10, 20, 24 du projet du gouvernement. Sans distinction d'Eglise ou de couleur dogmatique, tous les protestants approuveront certainement leurs observations. En conséquence, je m'en tiendrai à quelques réflexions plus générales.
 
 J'ai toujours été partisan de la séparation des Eglises et
 de l'Etat. A mes yeux, c'est le seul régime rationnel, équitable, normal. J'en suis même si partisan que j'aurais voulu
@@ -6950,6 +6949,8 @@ M. [p. 227] Ph. Jalabert, doyen honoraire de la Faculté de
 droit de Nancy, professeur honoraire à celle de Paris,
 membre du conseil central des Eglises réformées de
 France, secrétaire de la Délégation libérale:
+
+Versailles, 6 décembre Monsieur,
 
 Vous avez bien voulu me demander mon sentiment sur la
 séparation de l'Église réformée et de l'Etat telle qu'elle résultait des délibérations de la commission de la Chambre
@@ -7116,12 +7117,11 @@ Cela étant, des associations pour l'établissement et l'exercice d'un culte non
 sauf à obtenir pour l'ouverture du lieu de leur culte les
 
 [p. 232] autorisations requises. Il leur est loisible par suite d'avoir
-des ministres et des administrateurs et directeurs de nationalité étrangère, ainsi que de créer des unions, avec administration centrale, conformément à l'article 7 du décret du
-août 1901.
+des ministres et des administrateurs et directeurs de nationalité étrangère, ainsi que de créer des unions, avec administration centrale, conformément à l'article 7 du décret du 16 août 1901.
 
 Les articles 6 et 8 du projet du gouvernement leur enlèvent ces droits ainsi qu'ils les refusent aux associations
 nouvelles qui se formeront pour le maintien des cultes
-actuellement reconnus par l'État sous le régime de la loi de
+actuellement reconnus par l'État sous le régime de la loi de l'an X.
 
 D'après l'article 6, les ministres du culte, administrateurs
 et directeurs des associations, doivent être Français.
@@ -7150,7 +7150,7 @@ d'étrangers, celles ayant des administrateurs étrangers ou
 [p. 233] leur siège à l'étranger, et dont les agissements seraient de
 nature, soit à fausser les conditions normales du marché des
 valeurs ou des marchandises, soit à menacer la sûreté intérieure ou extérieure de l'État dans les conditions prévues par
-les articles 75 à du Code pénal, pourront être dissoutes
+les articles 75 à 101 du Code pénal, pourront être dissoutes
 par décret du président de la République rendu en conseil
 des ministres.
 
@@ -7158,8 +7158,7 @@ Par là, sous l'empire de la loi de 1907 sur les associations,
 rien ne s'oppose à ce que les associations religieuses aient
 des administrateurs et directeurs de nationalité étrangère.
 
-Au surplus, il faut dire que la prohibition de l'article
-du projet du gouvernement, en ce qui concerne l'emploi de
+Au surplus, il faut dire que la prohibition de l'article 6 du projet du gouvernement, en ce qui concerne l'emploi de
 pasteurs, administrateurs ou directeurs de nationalité étrangère, n'intéresse que fort peu pratiquement les Églises du
 culte réformé actuellement reconnues par l'État.
 
@@ -7196,7 +7195,7 @@ Les Églises presbytériennes, dotées ou non par l'État,
 vivent librement sous ce régime dans tous les pays démocratiques ou monarchiques qui nous entourent, Grande-Bretagne, Pays-Bas, Belgique, cantons suisses. Et même ces
 Églises réformées d'Alsace-Lorraine, dont nous avons été
 séparés par le traité de Francfort, et que régit toujours la
-loi du 18 germinal an maintenue par le gouvernement
+loi du 18 germinal an X, maintenue par le gouvernement
 des provinces annexées, ont établi à leur tête un synode
 avec la pleine approbation de ce gouvernement.
 
@@ -7247,7 +7246,7 @@ il est naturel d'appliquer à cette situation les règles suivantes de droit com
 1° Ce qui a été donné sous forme de subvention, donation, quêtes ou collectes, par l'État, les départements, les
 communes, les établissements ecclésiastiques et les particuliers, pour la construction, reconstruction ou l'embellissement des édifices dont s'agit, est considéré comme irrévocablement donné et non sujet à répétition, tant que l'affectation au culte sera maintenue;
 
-Le propriétaire du sol est propriétaire de la construction ;
+2" Le propriétaire du sol est propriétaire de la construction ;
 
 3° Dans le cas où l'affectation au culte prendrait fin, les
 
@@ -7261,8 +7260,7 @@ aux associations cultuelles, suflirait-il de laisser les droits
 et obligations des propriétaires et locataires sous l'empire
 du droit commun, ce qui exonérerait ces associations des
 frais de grosses réparations et du paiement des primes
-d'assurance de l'immeuble, mis à sa charge par l'article
-du projet de la commission et l'article 5 du projet du gouvernement.
+d'assurance de l'immeuble, mis à sa charge par l'article 14 du projet de la commission et l'article 5 du projet du gouvernement.
 
 Il y a lieu de rendre justice au projet de la commission,
 en ce qu'il permet aux associations de posséder un fonds
@@ -7302,8 +7300,7 @@ porte atteinte à l'honneur ou à la considération de la personne ou du corps a
 la loi du 10 juillet 1881).
 
 Le surplus de l'article 17 ci-dessus transcrit est la formule
-d'un ancien cas d'abus, textuellement empruntée à l'article
-de la loi du 18 germinal an existant déjà sous l'ancien
+d'un ancien cas d'abus, textuellement empruntée à l'article 6 de la loi du 18 germinal an X, existant déjà sous l'ancien
 régime et permettant de connaître des refus de sacrements.
 Toutes les fois que les actes énoncés dans l'article 17 ne
 constitueront ni une injure ni une diffamation d'après le
@@ -7634,10 +7631,14 @@ du culte, par exemple, sera un jour de révolte et d'émeute.
 
 Rome espère, attend et prépare de son mieux cette insurrection générale. Le gouvernement de la République favorisera-t-il ces projets ténébreux?
 
-n'y a de salut pour la République que dans la liberté,
+Il n'y a de salut pour la République que dans la liberté,
 La séparation des Eglises et de l'État est une réforme
 nécessaire et urgente, Mais pour qu'elle aboutisse, il faut
 que cette réforme se fasse dans la justice.
+
+Louis Lafon
+
+2 7 décembre 1904
 
 M. E. de Védrines, membre de la commission permanente du Synode oflicieux des Eglises réformées:
 Francescas (Lot-et-Garonne), 14 décembre 1904
@@ -7681,7 +7682,9 @@ facto, fraction du territoire total?
 Et si cet article 8 ainsi refondu prête encore le flanc à des
 critiques fondées, que dire de l'article
 
-. Qu'est-ce que cette confiscation préalable des biens des
+. 3?
+
+Qu'est-ce que cette confiscation préalable des biens des
 Eglises, suivie, d'une attribution conditionnelle et temporaire
 dans la mesure des besoins des sociétés cultuelles?
 
@@ -8095,7 +8098,7 @@ pas de peine à montrer combien cette disposition était défavorable aux minori
 présage le vote de la Chambre. Nous nous en réjouissons
 sincèrement, car le respect de notre organisation traditionnelle et légale est la condition sine qua non de notre adhésion à la loi de séparation. Je l'ai déjà dit, mais je ne cesserai de le répéter. Sans l'union nationale des associations,
 les Églises protestantes, qui ont en France leur centre et
-leur tête, ne seraient pas seulement mutilées, elles seraient
+leur tête, ne seraient pas seulement mutilées, elles seraient décapitées.
 
 Pour les autres dispositions qui intéressent nos Églises,
 je renvoie aux délibérations du conseil central et du consistoire de Paris et aux différentes notes que nous avons remises
@@ -8178,7 +8181,9 @@ La communauté israélite de Paris a construit de compte à
 demi avec la Ville les deux grands temples de la rue de la
 Victoire et de la rue des Tournelles. Malgré les trois ou
 
-[p. 263] quatre millions de contribution fournis par les israélites,
+[p. 263] LES ISRAELITES
+
+quatre millions de contribution fournis par les israélites,
 c'est la Ville qui, après deux ans, devient propriétaire de
 ces édifices. Supposons un Conseil municipal antisémite,
 il peut enlever aux israélites parisiens la jouissance des
@@ -8192,6 +8197,8 @@ un terrain estimé à 17.000 francs. Elle fournit en outre
 6.000 francs en argent. L'État, de son côté, donna 6.000 francs
 en espèces. Les israélites eux-mêmes ont donc fourni
 73.000 francs sur 102.000. Il est par trop abusif de leur enlever toute part de propriété dans cette synagogue.
+
+ARTICLE III
 
 Moins libéral que l'article correspondant du projet Briand
 cet article fait des biens appartenant aux consistoires une
@@ -8246,6 +8253,8 @@ du centre plus éclairé et soient dirigés dans le sens de certaines idées lar
 
 On peut prévoir à coup sûr que l'application de la loi en
 projet serait le triomphe des orthodoxies fanatiques et outrancières.
+
+ARTICLE IX
 
 La réserve totale ne peut pas excéder le tiers des revenus
 annuels. Comment, dans ces conditions, pourra-t-on fonder
@@ -8405,7 +8414,9 @@ se suflire à elles-mêmes et... laisser le temps accomplir
 son œuvre. Le gouvernement de la République aura ainsi
 accompli loyalement ses engagements et ceux des gouvernements dont il est le légitime héritier.
 
-[p. 269] - III. — Un philosophe
+[p. 269] - LES RÉPONSES
+
+III. — Un philosophe
 
 M. F. Pillon, directeur de l'Année philosophique:
 . Monsieur le directeur,
@@ -8560,7 +8571,9 @@ démesurément ce dossier déjà si considérable, nous avons
 
 que les déclarations proprement dites.
 
-I. [p. 277] — A l'évêché de Troyes (1)
+I. — 2f) [p. 277] novembre 1904
+
+I. — A l'évêché de Troyes (1)
 
 — Monsieur, je n'aime pas beaucoup les interviews,
 cependant, puisque vous êtes là, je consens à vous répondre.
@@ -8694,7 +8707,9 @@ plus saints, déplu à nos maîtres tout-puissants?
 « Et les concessions faites pour un temps, mais laissées
 à l'arbitraire de l'État, les retards apportés à l'exécution
 
-[p. 281] complète de l'iniquité, que sont-ils, sinon des moyens de
+A L [p. 281] EVECHE DE BEAUVAIS
+
+complète de l'iniquité, que sont-ils, sinon des moyens de
 tromper le peuple et de le conduire peu à peu à tout
 accepter dans son perpétuel aveuglement. »
 
@@ -9106,6 +9121,8 @@ oser dire que les phrases de Bossuet ne signifient rien et
 ne sont pas utiles à lire, est peut-être excessif dans la
 bouche d'un homme ayant la prétention de jouer au vingtième siècle les grands personnages.
 
+i y janvier 1900
+
 VIII. — À l'évêché d'Évreux (1)
 Évreux, le 14 janvier 1905
 
@@ -9204,7 +9221,7 @@ vols de la Révolution, avait consenti à apposer son sceau au
 bas d'un acte, en vertu duquel, en échange de ce qu'on
 avait volé, on accordait certaines compensations. Tenez,
 cela est tellement exact, que, par exemple, à Évreux, l''hôpital est installé dans l'ancien couvent des Ursulines; la
-caserne, c'est le couvent des Dominicains; le palais de justice, c'était le couvent des Franciscains; cathédrale, elle
+caserne, c'est le couvent des Dominicains; le palais de justice, c'était le couvent des Franciscains; la cathédrale, elle
 a été construite avec des subsides provenant des dons des
 diocésains et non pas avec les deniers de l'État. A la Révolution, l'État a pris tous ces immeubles. De quel droit? Et
 si l'on rompt le Concordat, l'État va-t-il rendre partout,
@@ -9224,7 +9241,7 @@ restera-t-il pour vivre? De toutes façons, que ce soit le
 projet Briand ou un autre qui soit adopté, nous serons dans
 la nécessité absolue de quitter nos domiciles actuels. Pour
 moi, je quitterai sans regret ce palais et les richesses qui
-peuvent être; tout cela est assurément bien peu de chose
+peuvent y être; tout cela est assurément bien peu de chose
 dans la vie.
 
 [p. 296] l'enquête du Siècle
@@ -9242,7 +9259,7 @@ On annonce le dessein arrêté de rompre le traité de paix conclu, il y a un si
 « Pour justifier cette rupture, on ose dire que l'Église la
 provoquée et a la première violé le pacte concordataire.
 « Il y a quelques semaines, notre Très Saint Père, le Pape
-Pie élevait la voix, et, avec une force et une clarté victorieuses, il repoussait cette accusation. Ses paroles l'ont
+Pie X, élevait la voix, et, avec une force et une clarté victorieuses, il repoussait cette accusation. Ses paroles l'ont
 démontré, l'Église est restée fidèle à ses engagements. Elle
 a laissé à l'État le libre usage des prérogatives qu'Elle lui
 avait concédées; Elle lui a prêté en toute occasion le bienveillant appui qu'Elle avait promis. Si, parfois, Elle n'a pu
@@ -9349,6 +9366,11 @@ un sénateur, pas un député qui n'ait protesté contre la séparation de l'Ég
 léseront pas les fabriques au moyen de cette loi sur les
 inhumations. Cependant, je le répète, c'est un nouveau
 moyen de spolier. l'Église.
+
+30 janvier 1900
+
+X. — L'archevêque d'Aix (1)
+
 Neuilly, le 29 janvier 1905
 
 — Je pense, monsieur, que la séparation des Églises et
@@ -9388,11 +9410,13 @@ résolu; nous verrons après!..
 
 XI. — A l'évêché du Mans (1)
 
+Le Mans, 5 février 1905
+
 — Le grand malheur, c'est qu'il y ait des républicains
 qui s'imaginent qu'on ne peut être chrétien si l'on est républicain, et des chrétiens qui sont persuadés qu'étant chrétien
 on ne peut pas être républicain. Je vous avoue, cependant,
 que ce désir de l'union de l'Église et de la République, je
-lai très sincèrement, je l'ai même encore, à la condition,
+lai eu très sincèrement, je l'ai même encore, à la condition,
 bien entendu, qu'on respecte nos libertés religieuses.
 Lorsque j'ai été promu évêque, c'était sous la présidence de
 M. Félix Faure, qui n'a paru être un homme très loyal, le
@@ -9475,7 +9499,9 @@ Mais je ne puis m'empêcher de regretter amèrement qu'on
 n'ait pas Suivi loyalement la ligne de conduite indiquée par
 le pape Léon XIII, et à ceux qui viennent me dire: « Voyez
 
-[p. 303] les résultats qu'ont amenés les concessions et l'essai de
+A L [p. 303] ARCHEVECHE DE RENNES
+
+les résultats qu'ont amenés les concessions et l'essai de
 ralliement que voulait le pape Léon XIII », je réponds: « Je
 ne peux rien voir puisqu'on n'a rien fait et qu'un homme,
 M. Combes, a surgi qui a tout gâté. »
@@ -9617,7 +9643,7 @@ dans le langage de l'Institut, aux vieux Bretons, c'est leur
 parler chinois ou javanais, ils en comprendraient autant.
 Mes prêtres ont résisté. À quoi bon parler pour n'être ni
 entendu ni compris? Je ne peux pas les désapprouver. Mais
-de ce fait, nous avons eu au moins suspensions de traitement; ajoutez à cela une trentaine pour la résistance ou
+de ce fait, nous avons eu au moins 90 suspensions de traitement; ajoutez à cela une trentaine pour la résistance ou
 l'attitude pendant les expulsions, et vous arrivez au joli
 total de 120 traitements suspendus dans mon diocèse. Heureusement que, pour réparer le mal, nous avons un comité
 catholique qui parvient à donner à mes malheureux prêtres
@@ -9670,7 +9696,9 @@ bois, nous ferons payer les places à ceux qui pourront. Les
 gens riches payent bien leurs places pour aller au théâtre,
 ils payeront pour assister à la messe.
 
-[p. 313] Premier et 3 janvier 1905
+I. [p. 313] — Les catholiques
+
+Premier et 3 janvier 1905
 
 Mémoire préparé, sur la demande de l'archevêque de
 Cambrai, par maître G. Théry, avocat, ancien bâtonnier du barreau de Lille:
@@ -9700,6 +9728,8 @@ bienveillance ait présidé à l'élaboration du projet.
 Mais, si on l'étudie plus attentivement, on ne tarde pas à
 
 (1) Le ministère Combes. — Note des éditeurs.
+
+313 18
 [p. 314] se convaincre que ces apparences masquent des dispositions combinées avec une astuce incroyable pour détruire
 en France l'Église catholique.
 
@@ -9720,7 +9750,11 @@ L'État ne connaît que des groupements de citoyens associés pour exercer un cu
 
 qu'avec ces associations. Pour YÉtat, il n'y a pas de hiérarchie catholique. L'évêque descend au rang d'employé des
 
-associations de son diocèse: le curé est l'employé de Fassosupposons, néanmoins, ces associations organisées et
+associations de son diocèse: le curé est l'employé de 1 asso ciation paroissiale.
+
+RAPPORTS DES ASSOCIATIONS AVEC L'ÉGLISE
+
+Fassosupposons, néanmoins, ces associations organisées et
 
 fonctionnant.
 
@@ -9856,15 +9890,14 @@ d'un département (article 8).
 
 Ces associations tiennent état de leurs dépenses; elles
 dressent chaque année le compte financier de l'année écoulée
-et l'inventaire de leurs biens meubles et immeubles (article
-paragraphe premier).
+et l'inventaire de leurs biens meubles et immeubles (article 9, paragraphe premier).
 
 Leur fonds de réserve ne peut dépasser le tiers de leurs
 
 recettes annuelles (paragraphe 2). Ce fonds de réserve est placé soit à la Caisse des dépôts
 et consignations, soit en titres nominatifs de rentes françaises ou de valeurs garanties par l'État (paragraphe 3).
 
-Le fonds de réserve peut être employé, par un arrêté préfectoral, pour réparer les immeubles concédés à l'association (paragraphe /).
+Le fonds de réserve peut être employé, par un arrêté préfectoral, pour réparer les immeubles concédés à l'association (paragraphe /). 4)-
 
 Les associations peuvent verser d'autres fonds à la caisse
 des dépôts et consignations, mais seulement en vue de la
@@ -9922,8 +9955,7 @@ mot annuelles le ferait croire. Est-ce le tiers des recettes
 réunies des années successives? Le mot ensemble permet
 de le soutenir.
 
-Au moins cet argent sera-t-il en sécurité? L'article
-paragraphe 3, oblige à le déposer à la Caisse des dépôts et
+Au moins cet argent sera-t-il en sécurité? L'article 9, paragraphe 3, oblige à le déposer à la Caisse des dépôts et
 consignations ou à l''employer en titres nominatifs de rentes
 françaises ou de valeurs garanties par l'État, c'est-à-dire de
 le confier aux spoliateurs ou de le porter à leur connaissance.
@@ -9978,6 +10010,8 @@ Régime honteux, car il s'agit pour l'Église de France de
 louer ce qui est à elle, ou de jouir, à titre de prêt, de ce
 qui lui appartient, car les églises, pour la plupart, et le
 mobilier qui les garnit, sont sa propriété.:
+
+PROPRIÉTÉ DES ÉGLISES ET DU MOBILIER
 
 La plupart des églises actuelles sont de construction antérieure à 1789: celles qui ont été construites ou reconstruites
 depuis lors l'ont été généralement avec l'argent des catholiques.!
@@ -10052,7 +10086,7 @@ du culte appelés à exercer leur ministère dans le lieu objet
 de la déclaration (paragraphe o).
 
 Un prédicateur extraordinaire ne pourra donc prêcher, un
-prêtre de passage dire la messe sans une nouvelle déclaration; toute modification dans le choix du local ou des ministres du culte, toute réunion non comprise dans la déclaration doit faire l'objet d'une nouvelle déclaration (paragraphe /).
+prêtre de passage dire la messe sans une nouvelle déclaration; toute modification dans le choix du local ou des ministres du culte, toute réunion non comprise dans la déclaration doit faire l'objet d'une nouvelle déclaration (paragraphe /). 4).
 
 Enfin, les représentants et les délégués des représentants
 de l'autorité ont toujours accès dans les lieux de réunion
@@ -10081,8 +10115,7 @@ veillance.
 
 Voilà le régime auquel le gouvernement se propose de
 soumettre l'Église catholique en France. Cela rappelle à s'y
-méprendre le décret de la Convention du 9 vendémiaire an
-(29 septembre 1596) sur l'exercice et la police extérieure
+méprendre le décret de la Convention du 9 vendémiaire an IV (29 septembre 1596) sur l'exercice et la police extérieure
 des cultes.
 
 Il ne n'appartient pas, Monseigneur, de proposer ni de
@@ -10125,7 +10158,7 @@ entre les personnes qui adhéreront aux présents statuts
 une association devant satisfaire aux conditions et jouir
 des droits prévus par la loi du 1” juillet 1901.
 
-Cette association a pour but d'assurer l'entretien du
+2° Cette association a pour but d'assurer l'entretien du
 culte catholique, l'existence et le développement des
 œuvres paroissiales de toute sorte, cultuelles et sociales,
 d'assistance et d'enseignement de toute nature, sur le territoire de la paroisse de Saint-Salvy d'Albi.
@@ -10323,9 +10356,7 @@ La loi nouvelle va créer un schisme.
 difficultés très grandes que va rencontrer la formation de
 ces sociétés?
 
-Extrait de la Semaine religieuse du Diocèse de
-
-L'utilité, nous dirions même la nécessité, de la création
+Extrait de la Semaine religieuse du Diocèse de Mende (1) L'utilité, nous dirions même la nécessité, de la création
 d'associations paroissiales pour le fonctionnement régulier
 et l'entretien assuré des écoles libres n'échappe à personne,
 
@@ -10372,7 +10403,9 @@ administrer le produit des cotisations, louer ou acheter les
 immeubles nécessaires, tant à la réunion de leurs membres
 qu'à l'accomplissement du but qu'elles se proposent (loi du
 
-.…. Des associations ont été organisées déjà dans plusieurs
+.…. premier juillet 1901, article 6).
+
+Des associations ont été organisées déjà dans plusieurs
 paroisses du diocèse. Pourquoi ne pas imiter ce bon
 exemple? L'association paroissiale réalise une idée juste,
 celle de faire contribuer, dans la mesure de leurs ressources
@@ -10434,7 +10467,7 @@ Les papes qui se sont succédé depuis 1802 se sont
 regardés comme tenus; ils ont vu dans l'acte de 1802 un
 contrat synallagmatique contenant des obligations réciproques. Donc, en justice, le pape ne peut être mis systématiquement à l'écart de la séparation. Il faut l'entente pour la
 préparer et la réaliser. Il est indispensable que le pape
-Pie y donne son assentiment, de même que la signature
+Pie X y donne son assentiment, de même que la signature
 du pape Pie VII fut indispensable pour rendre valable Pacte
 de 1802. Puisqu'il s'agit du culte et des biens de l'Église,
 c'est sa signature qui donna au contrat une valeur obligatoire devant la conscience catholique. Si aujourd'hui nous
@@ -10466,7 +10499,7 @@ ce qui n'est pas démontré, la paix religieuse ne pourra être
 M'autorisant de mes relations, me souvenant de ce que
 j'ai vu et me rappelant ce que j'ai entendu à Rome même,
 ce mois de janvier passé, je crois pouvoir aflirmer que le
-pape Pie sincèrement partisan de la liberté, très ami de
+pape Pie X, sincèrement partisan de la liberté, très ami de
 la France dont il veut passionnément le bien, résolu aussi
 à soutenir le gouvernement qui est l'autorité et l'ordre, est
 disposé à se montrer conciliant, pacifique et même large.
@@ -10530,7 +10563,7 @@ auquel il est rendu. Passer outre à ces intentions sacrées,
 faire acheter aux fidèles la permission d'entrer dans les
 sanctuaires qu'ils ont bâtis de leur argent et de leurs mains,
 
-[p. 335] c'est montrer que la justice rigoureuse peut faire injure:
+[p. 335] c'est montrer que la justice rigoureuse peut faire injure: Summum jus, summa injuria.
 
 Payer le droit de visiter Dieu, de pleurer près de lui dans
 vos douleurs, de vous appuyer sur lui dans vos détresses,
@@ -10789,6 +10822,8 @@ Nous en serons réduits à ne plus faire visiter ces paroisses que de loin en lo
 lon fait dans les pays hérétiques ou sauvages dont vous
 parlent les Annales de la propagation de la foi.
 
+Il mars 1905
+
 Extrait d'une circulaire pastorale des vicaires capitulaires du diocèse de Versailles:
 
 L'Église a prouvé au monde qu'elle pouvait vivre et se
@@ -10944,7 +10979,9 @@ France. Ce que le projet propose, sous ce titre de « séparation
 », ne ressemble en rien à la réciproque indépendance de
 l'Église et de l'État.
 
-Si le Concordat de qui règle les relations de l'Église
+1. — RUPTURE DU CONCORDAT
+
+Si le Concordat de 1801, qui règle les relations de l'Église
 et de l'Etat en France, offre des difficultés, pourquoi ne pas
 discuter et régler ces difficultés par une entente entre les
 deux pouvoirs ?
@@ -11009,6 +11046,8 @@ municipalités à accorder ce mobilier, sous certaines conditions, et aussi les 
 chaque instant, de la volonté des agents du gouvernement
 ou de ses tribunaux.
 
+III. — TRAITEMENT DU CLERGÉ
+
 Les traitements, payés jusqu'à présent au clergé, sont une
 
 dette de justice, d'abord parce qu'ils représentent les biens
@@ -11050,6 +11089,8 @@ Toutes les processions et les manifestations extérieures
 du culte seront supprimées, et la sonnerie des cloches sera
 réglée par les municipalités.
 
+IV. — LES ASSOCIATIONS DITES « CULTUELLES ))
+
 Le projet admet des associations qu'il appelle cultuelles
 destinées à recueillir les fonds nécessaires au culte: mais
 ces associations sont soumises à une ingérence perpétuelle
@@ -11059,6 +11100,8 @@ et soumises à sa surveillance. Si une erreur ou une négligence se glisse dans 
 
 formalités, des peines seront infligées et les associations
 peuvent être supprimées.
+
+V. — CONSÉQUENCES INEVITABLES
 
 Encouragement à la division catholique et au schisme
 asservissement de la religion pour aboutir à sa destruction.:
@@ -11094,7 +11137,7 @@ gratuitement à leur disposition pendant deux ans, puis que,
 pendant dix ans, les conseils municipaux « devront, sur la
 demande des catholiques, dit la dernière rédaction du
 projet (auparavant à la place de devront était le mot
-pourront auquel on reviendra peut-être), louer les églises
+pourront auquel on reviendra peut-être), louer les églises aux catholiques ».
 
 Il faut prévoir qu'un bon nombre de conseils municipaux
 créeront à cette location bien des difficultés. Il faut prévoir
@@ -11129,6 +11172,8 @@ quelques principes de justice, de liberté, et qui n'admettent
 pas que les promesses si solennelles d'égalité et de fraternité ne soient que d'hypocrites formules, ne peuvent
 accepter ces conséquences évidentes et inévitables.
 
+VI. — CONCLUSIONS
+
 Les intérêts, l'existence même de la religion, en France,
 la liberté des consciences, les droits les plus élevés des
 âmes, les principes de la justice éternelle et lhonneur imposent aux catholiques et aux libéraux sincères de faire
@@ -11142,6 +11187,8 @@ Ils déclarent que, si ces protestations ne sont pas entendues, ils laisseront a
 proposé le projet de séparation et qui le voteront, la responsabilité des résistances inévitables, des divisions funestes, des luttes civiles et religieuses qui désoleront notre
 pays et compromettront sa prospérité, sa grandeur et sa
 sécurité.
+
+Charles-François
 
 [p. 352] IL — Les protestants
 
@@ -11199,7 +11246,7 @@ l'Église réformée était presbytérienne-synodale;
 « Que le synode général était un des organes essentiels de
 sa constitution;
 
-« Considérant que les lois de l'an n'ont pas fait table
+« Considérant que les lois de l'an X n'ont pas fait table
 rase des institutions intérieures et traditionnelles des divers
 
 cultes dont elles rouvraient les temples;
@@ -11634,7 +11681,9 @@ Dernièrement, l'un d'eux, M. G. Théry, ancien bâtonnier,
 
 [p. 365] concluait ainsi un très important mémoire sur la séparation, rédigé à la demande de l'archevêque de Cambrai:
 
-« On est loin de l'idée que poursuivaient il y a cinquante ans
+«
+
+ce On est loin de l'idée que poursuivaient il y a cinquante ans
 et tout récemment encore les catholiques libéraux, réclamant
 l'Eglise libre dans l'Etat libre et l'égalité de tous les cultes.
 
@@ -11662,6 +11711,8 @@ mais M. Waldeck-Rousseau a fait écarter son amendement
 en disant qu'il était en contradiction avec un des articles
 organiques /XLIVJ. Cette raison a sufli.
 
+Il novembre 1904
+
 Eglise de la confession d'Augsbourg. — Synode particulier de Paris. Ordre du jour (8 novembre 1904):
 
 Le Synode particulier de Paris,
@@ -11677,7 +11728,7 @@ aurait pour résultat d'empêcher les Églises de la confession
 
 d'Augsbourg de se réorganiser, conformément à leurs origines historiques respectées par la loi du premier août
 
-Considérant qu'un groupement par départements isolerait
+1879 Considérant qu'un groupement par départements isolerait
 les Églises les unes des autres, séparerait l'une de l'autre
 les deux inspections de Paris et de Montbéliard, détacherait
 de la première les Églises de Lyon, de Nice et de l'Algérie
@@ -11706,12 +11757,10 @@ dépouillerait les Églises des biens qui sont indispensables
 garanti la propriété par des décrets autorisant l'acceptation
 
 de dons et de legs ou l'acquisition d'immeubles ou de
-valeurs mobilières ;
-
-Tout en maintenant l'ordre du jour voté par lui à l'unanimité le 4 novembre 1903, et dans lequel il réclamait le
+valeurs mobilières ; Le Synode Tout en maintenant l'ordre du jour voté par lui à l'unanimité le 4 novembre 1903, et dans lequel il réclamait le
 
 maintien du régime établi par les articles organiques de
-Van et par la loi du premier août 1879, et tout en constatant que d'autres dispositions du contre-projet du gouvernement sont de nature à inspirer de justes réserves, mais
+Van X et par la loi du premier août 1879, et tout en constatant que d'autres dispositions du contre-projet du gouvernement sont de nature à inspirer de justes réserves, mais
 
 [p. 367] résolu à ne viser dans la présente délibération que les
 articles qui menacent l'Église de la confession d'Augsbourg
@@ -11725,12 +11774,10 @@ commission de la séparation:
 1° les unions d'associations soient autorisées en dehors
 des limites d'un département et sans limitation de territoire;
 
-et que la propriété des biens qui constituent actuellement le patrimoine des conseils presbytéraux et des consistoires soit maintenue, pour être dévolue par ces corps
+et 2° que la propriété des biens qui constituent actuellement le patrimoine des conseils presbytéraux et des consistoires soit maintenue, pour être dévolue par ces corps
 ecclésiastiques aux associations déclarées appelées à remplacer ces établissements.
 
-Église de la confession d'Augsbourg. — Synode particulier de Montbéliard. Ordre du jour (8 novembre
-
-Le Synode de Montbéliard
+Église de la confession d'Augsbourg. — Synode particulier de Montbéliard. Ordre du jour (8 novembre 1904) Le Synode de Montbéliard
 
 .… Charge sa Commission synodale d'organiser un vaste
 pétitionnement dans les paroisses, demandant instamment
@@ -11752,7 +11799,7 @@ d'administrer, sans restrictions et sans autres impôts que
 ceux de droit commun, les ressources nécessaires à leur
 existence ;
 
-Qu'elles conservent la propriété des temples et presbytères qui leur appartiennent, et l'usage exclusif et gratuit
+4° Qu'elles conservent la propriété des temples et presbytères qui leur appartiennent, et l'usage exclusif et gratuit
 de ceux dont elles ont actuellement la jouissance.
 
 Église de la confession d'Augsbourg. — Commission
@@ -11843,8 +11890,7 @@ propriété respecté, et que l'Eglise luthérienne, au lendemain
 de la promulgation de la loi nouvelle, puisse se réorganiser
 conformément à ses origines historiques et à ses traditions
 séculaires.
-Églises indépendantes de l'État. — Note remise, le
-décembre 1904, à la Commission de la séparation par
+Églises indépendantes de l'État. — Note remise, le 20 décembre 1904, à la Commission de la séparation par
 M. Grüner, ingénieur des mines, au nom de l'Union des
 Églises évangéliques libres de France, des Églises;
 évangéliques méthodistes de France et des Eglises
@@ -11914,7 +11960,8 @@ des cultes en reconnaissant à tout groupe de fidèles, quelles
 qu'en soient l'importance et la dénomination:
 1° Le droit d'ouvrir, en tout temps, et en tout lieu, une
 chapelle après une déclaration unique faite à la municipalité;
-Le droit de recevoir les souscriptions et, avec l'autorisation du Conseil d'État, les dons et legs, et de posséder
+
+2° Le droit de recevoir les souscriptions et, avec l'autorisation du Conseil d'État, les dons et legs, et de posséder
 une réserve pouvant s'élever à un capital dont le revenu
 serait égal à la moyenne des dépenses des cinq dernières
 années;
@@ -12009,8 +12056,7 @@ Les minorités religieuses ne demandent aucun privilège,
 mais elles ne veulent pas, non plus, subir un traitement de
 défaveur.
 
-Nous avons donc le ferme espoir que la fin de l'article
-sera supprimée ou profondément modifiée dans le sens des
+Nous avons donc le ferme espoir que la fin de l'article 14 sera supprimée ou profondément modifiée dans le sens des
 observations ci-dessus. ;
 
 S'il subsistait tel quel, la loi de séparation s'en trouverait
@@ -12047,7 +12093,7 @@ suivantes :
 
 1° La jouissance gratuite de tous leurs lieux de culte;
 
-Le droit de former entre elles une association qui aurait
+2° Le droit de former entre elles une association qui aurait
 son organisation propre et sa caisse centrale pour l'entretien
 de son culte;
 
@@ -12140,8 +12186,7 @@ immobiliers qui sont actuellement la propriété des établissements publics du 
 [p. 379] contraire respecté cette propriété en autorisant les consistoires à opérer eux-mêmes la dévolution de ces biens aux
 associations destinées à les remplacer. N'y a-t-il pas là une
 inadmissible dérogation aux principes du droit, pour ne pas
-dire une véritable spoliation? D'autre part, l'article
-après avoir prescrit aux associations religieuses de tenir un
+dire une véritable spoliation? D'autre part, l'article 9, après avoir prescrit aux associations religieuses de tenir un
 état de leurs recettes et de leurs dépenses ainsi que de
 dresser chaque année un compte financier et un inventaire,
 leur fait défense de constituer un fonds de réserve supérieur au tiers de leurs dépenses annuelles, lequel fonds de
@@ -12184,7 +12229,8 @@ les écrits distribués dans tous les lieux où un culte s'exercerait (article 1
 [p. 381] déguisé et même aggravé, en ce sens qu'il créerait un enchevêtrement plus étroit que jamais des Églises et de l'État, au
 
 lieu de rompre les liens qui les unissent encore.;
-En ce qui concerne la condition faite aux fidèles et aux
+
+2" En ce qui concerne la condition faite aux fidèles et aux
 
 associations des diverses religions, le projet semble inspiré
 
@@ -12240,8 +12286,7 @@ la propriété est mixte ou douteuse, ne doit pas s'appliquer
 
 ou à la commune.
 
-4° Au point de vue financier, le paragraphe de l'article
-disant que « des subventions pour grosses réparations pourront être accordées aux départements et aux communes »
+4° Au point de vue financier, le paragraphe de l'article 5 disant que « des subventions pour grosses réparations pourront être accordées aux départements et aux communes »
 est une inquiétante menace pour le budget; il est d'ailleurs
 en pleine contradiction avec le paragraphe du même article
 qui met à la charge des associations concessionnaires les
@@ -12312,7 +12357,7 @@ ministres du culte vieux et indigents, ne s'étendent point
 aux jeunes et ne servent pas d'appoint aux traitements que
 ceux-ci pourront recevoir des associations religieuses destinées à prendre la place des Eglises aujourd'hui reconnues.
 
-GEORGES RENARD
+Le rapporteur GEORGES RENARD
 
 (1) Le Bulletin officiel de l'Association Nationale des Libres-Penseurs de France fait suivre la publication de ce rapport de la
 note suivante :
@@ -12378,7 +12423,7 @@ sont, par là même, la négation de la constitution de
 l'Église et une tentative formellement schismatique. Le vice
 essentiel des associations cultuelles est de créer une institution purement laïque pour l'imposer à l'Église catholique.
 
-Les catholiques ne peuvent pas admettre que leurs
+4° Les catholiques ne peuvent pas admettre que leurs
 églises leur soient enlevées, De même qu'en 1789, les biens
 
 du clergé avaient été « mis à la disposition de la nation »
@@ -12418,15 +12463,14 @@ Le projet de séparation conduit nécessairement à la persécution religieuse e
 
 nationale. Évêques français, nous avons, en parlant aujourd'hui,,
 dégagé notre responsabilité envers le pays. Nous ne voulons pas désespérer de le voir reconnaître la vérité et la
-sincérité de nos conseils; si nous devions souffrir les
+sincérité de nos conseils; et si nous devions souffrir les
 douloureuses hostilités des sectes antichrétiennes, nous ne
 cesserions pas d'aimer la France et de prier pour elle.
 
 Veuillez agréer, Monsieur le Président de la République,
 lhommage de notre profond respect.
 
-François, cardinal Richard, archevêque de Paris;
-d'Autun; PIERRE, cardinal Coullié, archevêque de
+François, cardinal Richard, archevêque de Paris; Adolphe-Louis-Albert, cardinal Perrault, évèque d'Autun; PIERRE, cardinal Coullié, archevêque de
 Lyon; V.-L., cardinal Lecot, archevêque de Bordeaux; J., cardinal Labouré, archevêque de Rennes. Paris, le 28 mars 1906. Lapouré, archevèque de Rennes.
 
 [p. 391] Le Siècle a toujours été, depuis sa fondation en 1836,
@@ -12505,6 +12549,10 @@ aflirmé que rien ne serait changé à la législation sortie
 de la Révolution, le Siècle prenait acte de cet engagement dans des termes où se trouvait rappelé son
 programme de séparation:
 
+Le gouvernement,
+
+disait M. Havin,
+
 prend aujourd'hui,
 
 vis-à-vis des prétentions cléricales, une attitude ferme et
@@ -12554,8 +12602,7 @@ publique avaient été transformées par l'Église romaine
 en autant de manifestations ultramontaines, le Siècle
 
 [p. 395] du 16 juin 1855 rappelait le gouvernement impérial à
-l'application de l'article 45 de la loi de Germinal an
-l'invitait « à faire respecter la vraie loi de liberté, qui
+l'application de l'article 45 de la loi de Germinal an X, et l'invitait « à faire respecter la vraie loi de liberté, qui
 défend à un culte quelconque de s'emparer du temporel
 et du moral au détriment de tous les autres ».
 
@@ -12657,7 +12704,7 @@ On sait que, pour comprendre exactement le sens des propositions
 du Syllabus, il faut ajouter devant chacune d'elles les mots: à y
 a erreur à dire que:
 
-XIX. L'Église pas une vraie et parfaite société pleinement
+XIX. L'Église n'est pas une vraie et parfaite société pleinement
 libre, elle ne jouit pas de ses droits propres et constants que lui a
 conférés son divin fondateur; mais il appartient au pouvoir civil
 de définir quels sont les droits romains de l'Église et les limites
@@ -12747,7 +12794,7 @@ LIT. On doit abroger les lois qui protègent l'existence des
 familles religieuses, leurs droits et leurs fonctions, bien plus, la
 puissance civile peut donner son appui à tous ceux qui voudraient
 quitter l'état religieux qu'ils avaient embrassé et enfreindre leurs
-vœux solennels; de même, elle peut Supprimer complètement ces
+vœux solennels; de même, elle peut Supprimer complètement on ces
 mêmes communautés religieuses, aussi bien que les églises collégiales et bénéfices simples, même de droit de patronage, attribuer
 [p. 400] clame de nouveau la souveraineté temporelle de l'Église au-dessus de toutes les souverainetés, aussi bien celle des chefs
 d'État et des peuples que celle du père de famille.
@@ -12820,7 +12867,9 @@ et propagent plus facilement la peste de l'indifférentisme.
 
 LXXX. Le Pontife Romain peut et doit se réconcilier et transiger avec le progrès, le libéralisme et la civilisation moderne.
 
-( Voici le texte du décret par lequel le Concile du Vatican
+(
+
+(1) Voici le texte du décret par lequel le Concile du Vatican
 signifia aux catholiques le dogme de l'infaillibilité: « Le Pontife
 romain, lorsqu'il parle cathedra, c'est-à-dire lorsque, remplissant
 la charge de pasteur et de docteur de tous les chrétiens, en vertu
@@ -12871,7 +12920,7 @@ linfaillibilité, sont des gallicans: erreur profonde. Le gallicanisme n'existe 
 notre part, car il n'a rendu aucun service à la liberté.
 
 La lutte n'est donc plus possible désormais qu'entre les
-partisans et les adversaires de la séparation de l'Église et de
+partisans et les adversaires de la séparation de l'Église et de l'État.
 
 À partir de 1870, le Siècle ne cessa jamais de préconiser la Séparation comme la seule solution des rapports de l'Etat avec les Eglises qui fût conforme aux
 
@@ -12908,7 +12957,7 @@ ultramontains et le pape, faisait encore une opposition violente
 à l'évacuation de Rome. Dix jours après, les troupes impériales
 étaient battues. Rome avait perdu la France.
 
-[p. 404] tale et double réforme contenue dans la loi du juillet 1901 sur les associations.
+[p. 404] tale et double réforme contenue dans la loi du Ier juillet 1901 sur les associations.
 
 Par cette loi, le droit absolu d'association était définitivement inscrit dans notre législation et introduit
 dans nos mœurs, en même temps que des mesures
@@ -13210,7 +13259,7 @@ qui s'était passé, à la Chambre, dans la séance du
 sur les radicaux connus comme partisans de la Séparation pour les empêcher de voter une motion visant
 l'abrogation du Concordat. Les effets de cette pression
 avaient été si considérables que le nombre des bulletins favorables à la Séparation était tombé à 146, au
-lieu de 240 qu'il avait été dans une séance du 19 mai
+lieu de 240 qu'il avait été dans une séance du 19 mai 1903.
 
 L'attitude prise par le gouvernement en mai et juillet
 1903 aurait pu faire craindre que l'heure de la Séparation ne fût beaucoup reculée; mais les événements sont
@@ -13328,7 +13377,7 @@ parlementaires qui suivront le budget. » Il insistait sur
 la nécessité de discuter la Séparation « dans le courant
 de la session présente », par conséquent avant les
 vacances de Pâques. Il disait de cette réforme qu'elle
-« doit étre un fait accompli depuis plusieurs mois quand
+« ce doit étre un fait accompli depuis plusieurs mois quand
 arrivera la période du renouvellement législatif », et il
 ajoutait: « Les autres réformes peuvent s'ouvrir et se
 développer sans inconvénient jusqu'à la dernière minute
@@ -13589,7 +13638,7 @@ Le projet du gouvernement et de la commission tient
 suffisamment compte de ces obligations pour que la
 Chambre ne doive pas hésiter à lui donner la consécration de ses votes.
 
-Une autre question très importante est celle des associations cultuelles. Elle a été traitée, dans les interviews du Siècle, surtout par l'évêque de Quimper,
+Une autre question très importante est celle des associations cultuelles. Elle a été traitée, dans les interviews du Siècle, surtout par l'évêque de Quimper, M. Dubillard.
 
 Hostile, comme tous ses collègues, à l'abrogation du
 Concordat, dont il connaît tous les avantages, il redoute la Séparation à cause des divisions qui lui paraissent devoir se produire à sa suite parmi les catholiques.
@@ -14023,7 +14072,7 @@ Il voit dans le Concordat un « contrat synallagmatique, contenant des obligatio
 nature telle que, « en justice, le pape ne peut être mis
 systématiquement à l'écart de la Séparation ». D'après
 lui, « il faut l'entente pour la préparer et la réaliser. Il
-est indispensable que le pape Pie y donne son assentiment, de même que la signature du pape Pie VII fut
+est indispensable que le pape Pie X y donne son assentiment, de même que la signature du pape Pie VII fut
 indispensable pour rendre valable l'acte de 1802 ».
 
 D'après cette théorie, l'État serait indéfiniment lié à
@@ -14065,7 +14114,7 @@ liquidation engendrera chaque jour les plus vifs dissentiments. Nous la subirons
 
 [p. 439] On peut répondre que l'Église n'a jamais « accepté »
 non plus les Articles organiques annexés au Concordat,
-quoiqu'ils fassent partie intégrante de la loi du 18 germinal an; et que ce refus d'acceptation n'a mis aucun
+quoiqu'ils fassent partie intégrante de la loi du 18 germinal an; X et que ce refus d'acceptation n'a mis aucun
 obstacle à l'exécution desdits Articles chaque fois que
 le gouvernement de la France a jugé nécessaire de les
 appliquer. Il en sera de même pour la loi qui prononcera l'abrogation des Articles organiques et du Concordat, et ordonnera la séparation des Églises d'avec
@@ -14238,8 +14287,7 @@ L'évêque de Séez ne s'est jamais vanté de libéralisme,
 comme son collègue de Tarentaise. Il fut l'initiateur de
 la protestation que 74 évêques adressèrent à la Chambre
 des députés contre la loi qui refusait l'autorisation
-d'exister aux congrégations enseignantes,
-et contemplatives.
+d'exister aux congrégations enseignantes, commerçantes et contemplatives.
 
 Ses observations sont intéressantes, parce qu'elles
 contiennent un exposé aussi net que loyal de la doctrine historique de l'Église catholique. S'il ne veut pas
@@ -14827,7 +14875,7 @@ second, il n'est pas douteux que son existence soit gravement compromise. Son so
 
 de Pie X, ne serait-ce qu'à ce seul point de vue. Il en est d'autres non moins importants. La Séparation est née des fautes politiques commises, depuis la
 fondation de la République, par l'Église de France. Elle
-est devenue inévitable le jour où Pie s'est mêlé de
+est devenue inévitable le jour où Pie X s'est mêlé de
 notre politique extérieure et où il a pris parti, en France
 même, pour les évêques rebelles contre le gouvernement
 
@@ -14848,7 +14896,7 @@ lequel se trouve, aujourd'hui, le problème de l'instruction primaire. Elle devr
 s'emparer de l'enseignement libre, il se produira fatalement dans le parti républicain des résistances contre
 ses prétentions. Déjà, les évêques et les curés ont commis une faute grave en s'emparant de la direction des
 sociétés civiles qui se sont formées en vue de la reconstitution des écoles congréganistes. Leur faute apparaîtra plus grave après la Séparation, car on ne manquera
-pas devoir dans leur conduite un témoignage d'hostilité
+pas de. devoir dans leur conduite un témoignage d'hostilité
 à l'égard de la neutralité scolaire, devenue, depuis
 vingt-quatre ans, l'un des principes essentiels du régime
 républicain.
@@ -15009,8 +15057,7 @@ interdites. Article 18. — Le prêtre nommé par le premier Consul fera
 les diligences
 ou métropolitains Il ne pourra exercer aucune
 Article 15. — Les archevêques ion es la Dune
-et installeront tes LE ‘en
-part, ils seront suppléés par le
+et installeront tes LE ‘en cas d'empêchement ou de refus de leur part, ils seront suppléés par le
 plus ancien évêque de l'arrondissement métropolitain. ment français et le Saint-Siège.
 Ce serment sera prêté au
 Article 14. — Ils veilleront au premier Consul; il en sera
@@ -15180,7 +15227,9 @@ distribués en deux classes. convenable.
 Le traitement des curés de la
 première classe sera porté à Article 72. — Les presbytères
 1.500 francs; celui des curés de et les jardins attenants, non
-la seconde classe à 1.000 francs. Article 67. — Les pensions dont ils jouissent, en exécution des lois de l'Assemblée constituante, seront précomptées sur leur traitement. Les conseils généraux des grandes communes pourront, sur leurs biens ruraux ou sur leurs octrois, leur accorder une augmentation de traitement, si les circonstances l'exigent. Article 68. — Les vicaires et desservants seront choisis parmi les ecclésiastiques pensionnés en exécution des lois de l'Assemblée constituante. Le montant de ces pensions et le produit des oblations formeront leur traitement. Article 69. — Les évêques rédigeront les projets de règlement relatifs aux oblations que les minisires du culte sont autorisés à recevoir pour l'administration des sacrements. Les projets de règlement rédigés par les évêques ne pourront être publiés ni autrement mis à exécution qu'après avoir été approuvés par le Gouvernement. Article 70. — Tout ecclésiastique pensionnaire de l'Etat sera privé de sa pension s'il refuse, sans cause légitime, les fonctions qui pourront lui être confiées. Article 31. — Les conseils généraux de département sont autorisés à procurer aux archevêques et évêques un logement convenable. Article 32. — Les presbytères et les jardins attenants, non aliénés, seront rendus aux curés et aux desservants des succursales. A défaut de ces presbytères, les conseils généraux des
+la seconde classe à 1.000 francs. Article 67. — Les pensions dont ils jouissent, en exécution des lois de l'Assemblée constituante, seront précomptées sur leur traitement. Les conseils généraux des grandes communes pourront, sur leurs biens ruraux ou sur leurs octrois, leur accorder une augmentation de traitement, si les circonstances l'exigent. Article 68. — Les vicaires et desservants seront choisis parmi les ecclésiastiques pensionnés en exécution des lois de l'Assemblée constituante. Le montant de ces pensions et le produit des oblations formeront leur traitement. Article 69. — Les évêques rédigeront les projets de règlement relatifs aux oblations que les minisires du culte sont au-
+
+autorisés à recevoir pour l'administration des sacrements. Les projets de règlement rédigés par les évêques ne pourront être publiés ni autrement mis à exécution qu'après avoir été approuvés par le Gouvernement. Article 70. — Tout ecclésiastique pensionnaire de l'Etat sera privé de sa pension s'il refuse, sans cause légitime, les fonctions qui pourront lui être confiées. Article 31. — Les conseils généraux de département sont autorisés à procurer aux archevêques et évêques un logement convenable. Article 32. — Les presbytères et les jardins attenants, non aliénés, seront rendus aux curés et aux desservants des succursales. A défaut de ces presbytères, les conseils généraux des
 des lois de l'Assemblée consti- communes sont autorisés à leur
 
 tuante, seront précomptées sur procurer un logement et un
@@ -15216,8 +15265,9 @@ sus 5 ce tea Le d'édifice disponible pour le
 position des évêques par arrêté le préfet pour la désignation d'un édifice convenable.
 expédition de ces arrêtés sera
 adressée au conseiller d'Etat (Suit le tableau de la circonscription des nouveaux archevêchés et évêchés de la France.)
-Articles organiques des cultes protestants;
-TITRE PREMIER DISPOSITIONS GÉNÉRALES POUK TOUTES LES COMMUNIONS PROTESTANTES. Article premier. — Nul ne pourra exercer les fonctions du culte s'il n'est Français. Article 2. — Les Eglises protestantes, ni leurs ministres, ne pourront avoir des relations avec aucune puissance ni autorité étrangère. Article 3. — Les pasteurs et ministres des diverses communions protestantes prieront et feront prier, dans la récitation de leurs offices, pour la prospérité de la République française et pour les consuls. Article 4. — Aucune décision doctrinale ou dogmatique, aucun formulaire, sous le titre de confession ou sous tout autre titre, ne pourront être publiés ou devenir la matière de l'enseignement, avant que le Gou-!
+
+Loi du 18 germinal an X Articles organiques des cultes protestants;
+TITRE PREMIER DISPOSITIONS GÉNÉRALES POUK TOUTES LES COMMUNIONS PRO- PROTESTANTES. Article premier. — Nul ne pourra exercer les fonctions du culte s'il n'est Français. Article 2. — Les Eglises protestantes, ni leurs ministres, ne pourront avoir des relations avec aucune puissance ni autorité étrangère. Article 3. — Les pasteurs et ministres des diverses communions protestantes prieront et feront prier, dans la récitation de leurs offices, pour la prospérité de la République française et pour les consuls. Article 4. — Aucune décision doctrinale ou dogmatique, aucun formulaire, sous le titre de confession ou sous tout autre titre, ne pourront être publiés ou devenir la matière de l'enseignement, avant que le Gou-!
 DISPOSITIONS GÉNÉRALES pour vernement en ait autorisé la
 TOUTES LES COMMUNIONS pro- publication ou promulgation. !
 TESTANTES. Article 5. — Aucun changeAge tan Nul ment dans la discipline n'aura
@@ -15239,7 +15289,9 @@ doctrinale ou dogmatique, au- portées par les articles organiques du culte cath
 confession où sous tout autre la liberté des fondations, et sur
 titre, ne pourront être publiés la nature des biens qui peuvent
 
-[p. 479] en être l'objet, seront communes d'étude, de bonne conduite et
+[p. 479] ARTICLES ORGANIQUES DES CULTES PROTESTANTS
+
+en être l'objet, seront communes d'étude, de bonne conduite et
 … aux Eglises protestantes. de capacité, seront approuvés
 À par le Gouvernement.
 Article 9. — Il y aura deux
@@ -15269,7 +15321,7 @@ fesseurs, sur la manière d'ensei- POUTTA que MARGE sans l'autorisation du Gouve
 nement, ainsi que sur la forme Article 20. — Les consistoires
 des certificats ou attestations veilleront au maintien de la
 (1) A dE où fut promulguée cette loi, Genève faisait partie de la
-France plus CRE de théologie protestante fut établie à Montauban, une autre à Paris.
+France plus tard, une faculté île théologie protestante fut établie à Montauban, une autre à Paris.
 
 [p. 480] discipline, à l'administration des ment, qui les approuvera ou
 biens de lEglise et à celle des les rejettera.
@@ -15328,8 +15380,7 @@ DISPOSITIONS COMMUNES AUX consistoire, et chaque conseil
 
 Article premier. — Chaque légué laïque. ;
 
-Paroisse ou section d'Eglise:
-bytéral composé de quatre membres laïques au moins, de sept à
+Paroisse ou section d'Eglise: consistoriale a un conseil bytéral composé de quatre membres laïques au moins, de sept à
 
 ARE Après chaque renouvellement,
 
@@ -15432,7 +15483,7 @@ reconnue par le Gouvernement aussi bien que par [p. 484] l'universalité des mem
 la révocation de l'Édit de Nantes, les synodes généraux se
 sont réunis au désert;
 
-Considérant que les lois de l'an n'ont pas fait table
+Considérant que les lois de l'an X n'ont pas fait table
 rase des institutions antérieures et traditionnelles des
 divers cultes dont elles rouvraient les temples;
 
@@ -15447,7 +15498,7 @@ on admet par voie de conséquence les principes et les règles
 par lesquels elle se gouverne
 
 Considérant que ces paroles et l'esprit général des lois de
-Van ne permettent pas de supposer que le législateur eût, à
+Van X ne permettent pas de supposer que le législateur eût, à
 par simple prétérition et sans accord préalable avec les
 représentants du culte intéressé, transformé une Église
 
@@ -15457,13 +15508,9 @@ pensée de le supprimer;
 
 Qu'en soumettant à l'autorisation de l'État tout changement
 dans la discipline, l'article 5 de la loi de germinal
-a, par cela même, reconnu l'existence légale de ladite discipline, qui n'est autre que la constitution synodale des
+a, par cela même, reconnu l'existence légale de ladite discipline, qui n'est autre que la constitution synodale des Églises réformées Considérant que, si la loi eût supprime le synode général,
 
-Considérant que, si la loi eût supprime le synode général,
-
-tout au moins l'eùt-elle remplacé; — que les articles
-
-et 30 ne donnent aux consistoires et aux synodes d'arrondissement que des pouvoirs d'administration et de surveillance, et ne leur transfèrent aucune des attributions des
+tout au moins l'eùt-elle remplacé; — que les articles 20 et 30 ne donnent aux consistoires et aux synodes d'arrondissement que des pouvoirs d'administration et de surveillance, et ne leur transfèrent aucune des attributions des
 synodes généraux ;
 
 Que l'Église réformée ne possède aucune autorité autre
@@ -15486,17 +15533,17 @@ qu'il ne peut être considéré comme ayant remplacé le synode
 général ;
 Considérant que de tout ce qui précède, il résulte que la
 légalité du synode général de 1872 est certaine;
-Loi sur l'organisation de l'Eglise de la Confession
+Loi sur l'organisation de l'Eglise de la Confession d'Augsbourg
+
 Dispositions générales Article premier. — L'Eglise évangélique de la confession d'Augsbourg a des pasteurs, des inspecteurs ecclésiastiques, des conseils presbytéraux, des consistoires, des synodes particuliers et un synode général. Elle a aussi une faculté de théologie. TITRE PREMIER DKS PASTEURS ET INSPECTEURS ECCLÉSIASTIQUES Article 2. — Chaque circonscription paroissiale a un ou plusieurs pasteurs. Article 3. — Pour être nommé
 Article premier. — L'Eglise Pasteur, il faut remplir les conévangélique de la confession ditions suivantes:
 d'Augsbourg a des pasteurs, 1° Etre Français ou d'origine
 des inspecteurs ecclésiastiques, française;
 des conseils presbytéraux, des 2 Etre âgé de vingt-cinq ans;
 consistoires, des synodes parti- 3 Etre
-Elle à aussi une faculté de théologie. par une faculté française, et
+Elle à aussi une faculté de théologie. délivré par une faculté française, et
 d'un acte de consécration.
-ECCLÉSIASTIQUES oire sur a
-conseil presbytéral.
+ECCLÉSIASTIQUES oire sur a présentation du conseil presbytéral.
 Article 2. — Chaque circon- La nomination est soumise à
 scription paroissiale a un ou l'agrément du gouvernement.
 plusieurs pasteurs. Dans le cas où le choix du
@@ -15574,7 +15621,15 @@ teurs faites par les consistoires, lorsque, dans les dix jours de ment religieux
 la nomination, il n'est survenu Il nomme une commission
 aucune réclamation. exécutive qui communique avec
 En cas de réclamation, la com- le Gouvernement. Cette commission synodale en apprécie mission présente, de concert
-le bien ou mal fondé et la soumet, s'il y a lieu, au synode par- gie de la confession d'Augsbourg, les candidats aux chaires
+le bien ou mal fondé et la soumet, s'il y a lieu, au synode particulier, qui décide.
+
+TITRE V
+
+DU SYNODE GÉNÉRAL
+
+Article 22. — Le synode général est l'autorité supérieure de l'Eglise de la Confession d'Augsbourg. Il se compose:
+
+I-De pasteurs et d'un nombre de laïques double de celui des pasteurs, élus par- gie de la confession d'Augsbourg, les candidats aux chaires
 vacantes et aux places de maître de conférences.
 TITRE Il juge en dernier ressort les
 difficultés auxquelles peut donner lieu l'application des règlements concernant le régime intérieur de Eglise. (
@@ -15612,7 +15667,8 @@ décret du 30 mai 1806, après avoir entendu le rapport de la comL mission des n
 leurs coreligionnaires de l'empire français et du royaume d'Italie,
 relativement à l'exercice de leur culte et de sa police intérieure,
 ont adopté unanimement le projet suivant:
-(Suit le règlement qui a été remplacé, depuis, par l'ordonnance
+
+Article premier. (Suit le règlement qui a été remplacé, depuis, par l'ordonnance
 Qui met à la charge de l'Etat le traitement des
 ministres du culte israélite
 Article unique. — À compter du 1°* janvier 1831, les ministres
@@ -15659,7 +15715,9 @@ S'il ne se trouve pas 2.000 Sa nomination est soumise à
 israélites dans le même dépar- notre approbation.
 
 fonctions des membres laïques
-en proche sur autant de dépar- A ÉRniene
+en proche sur autant de départements qu'il en faut pour que ce nombre soit atteint.
+
+Dans aucun cas, il ne peut y
 avoir plus d'un consistoire par Les membres sortants sont
 département. rééligibles.
 
@@ -15727,7 +15785,8 @@ le pu des certificats énoncés dans l'article 12. Il
 représente en justice les décisions doctrinales par le
 synagogues de son ressort, et grand sanhédrin; » à ce qu'ilne
 exerce en leur nom les droits qui leur appartiennent, sous la &une assemblée de prières.;
-réserve portée à l'article
+réserve portée à l'article 64.
+
 Il nomme les commissions Article 21. — Le consistoire
 destinées à procéder à l'élection institue, par délégation, auprès
 des rabbins communaux et des de chaque temple, et selon les
@@ -16266,7 +16325,7 @@ En conséquence, nous accordons, par la teneur des présentes Lettres, en vertu 
 tous et à chaque fidèle de l'un et l'autre sexe de l'univers
 catholique, une Indulgence plénière en forme de Jubilé, à
 gagner dans l'espace d'un mois seulement, durant toute
-l'année prochaine de 1865, non au delà: ce mois sera
+l'année prochaine de 1865, et non au delà: ce mois sera
 désigné par vous, vénérables Frères, et par les autres Ordinaires légitimes. L'Indulgence sera gagnée de la même
 manière que nous avons indiquée, au commencement de
 notre pontificat, par nos Lettres Apostoliques en forme de
@@ -16346,7 +16405,7 @@ Elle ne fournit, à titre gratuit, aucun local pour l'exercice d'un culte ou le 
 ABROGATION DES LOIS ET DÉCRETS SUR LES CULTES
 
 DÉNONCIATION DU CONCORDAT. — LIQUIDATION Article 3. — A dater de la promulgation de la présente
-loi, la loi du 18 germinal an est abrogée; la convention
+loi, la loi du 18 germinal an X est abrogée; la convention
 passée à Paris, le 26 messidor an IX, entre le gouvernement
 français et le pape Pie VII est dénoncée.
 
@@ -16371,7 +16430,7 @@ détaxe de la contribution foncière des propriétés non bâties
 Seront appelées à bénéficier de la remise les cotes, uniques
 ‘ou totalisées, qui ne sont pas supérieures à 40 francs, à la;
 condition que la part revenant à l'État sur la contribution
-personnelle-mobilière à laquelle sont assujettis les contribuables dans leurs diverses résidences ne dépasse pas;
+personnelle-mobilière à laquelle sont assujettis les contribuables dans leurs diverses résidences ne dépasse pas; 25 francs.
 
 Article 6.— A partir de la même date, cessera de plein
 
@@ -16435,6 +16494,11 @@ privation de la pension. Les pensions et leurs arrérages
 sont incessibles et insaisissables, si ce n'est jusqu'à concurrence d'un cinquième pour dettes envers le Trésor public
 et d'un tiers pour les causes exprimées aux articles 203, 205 À
 et 21/4 du Code civil.
+
+TITRE UI
+
+PROPRIÉTÉ ET LOCATION DES ÉDIFICES DU CULTE
+
 Article 11. — Les édifices antérieurs au Concordat qui ont
 été affectés à l'exercice des cultes ou au logement de leurs
 ministres, cathédrales, églises paroissiales, temples,
@@ -16484,6 +16548,10 @@ Article 15. — Les lois, décrets et règlements relatifs à la
 conservation et à l'entretien des monuments ou objets historiques continueront à être appliqués à tous les immeubles
 et meubles servant au culte rentrant ou pouvant rentrer dans
 cette catégorie.
+
+TITRE IV
+
+ASSOCIATIONS POUR L'EXERCICE DU CULTE
 
 Article 16. — Les associations formées pour subvenir aux
 frais et à l'entretien des cultes sont soumises aux prescriptions de la loi du premier juillet 1901, sous la réserve des
@@ -16535,8 +16603,7 @@ d'un emprisonnement de quinze jours à trois mois ou de
 lune de ces deux peines en la personne des auteurs
 responsables.
 
-Article 23. — Seront punis d'une amende de 50 à
-francs et d'un emprisonnement de quinze jours à trois
+Article 23. — Seront punis d'une amende de 50 à 500 francs et d'un emprisonnement de quinze jours à trois
 mois ou de l'une de ces deux peines, ceux qui, par injures,
 menaces, violences ou voies de fait, tenteront de contraindre une ou plusieurs personnes à contribuer aux frais d'un
 culte ou à célébrer certaines fêtes religieuses ou bien de les
@@ -16606,7 +16673,9 @@ punis par la présente loi, le contrat de location de l'édifice
 propriété de la commune ou de l'État où le délit aura été
 commis par un ministre du culte-pourra être résilié.
 
-TITRE
+TITRE VI
+
+§ I. — MANIFESTATIONS ET SIGNES EXTÉRIEURS DU CULTE
 
 Article 32. — Les processions et autres cérémonies ou
 manifestations extérieures du culte ne peuvent avoir lieu
@@ -16657,8 +16726,7 @@ Article 38. — Tout concessionnaire ou membre de la?
 famille enlevant, détruisant ou faisant enlever ou détruire
 un emblème philosophique ou religieux déposé en vertu de
 la volonté du défunt, même par un étranger, sera puni des
-peines portées contre la violation de sépulture à l'article
-du Code pénal.
+peines portées contre la violation de sépulture à l'article 360 du Code pénal.
 
 Article 39. — Il est interdit aux autorités publiques d'assigner des heures spéciales ou des modes particuliers pour
 la célébration des obsèques sous quelque prétexte philosophique ou religieux que ce puisse être;
@@ -16739,9 +16807,11 @@ Les vicaires remplissant les mêmes conditions
 
 chanoines âgés de plus de 40 ans et comptant
 
-Au MOINS Eee...
+Au MOINS francs 600 »
 
 Les vicaires remplissant les mêmes conditions
+
+francs 260 »
 
 4° Les curés et desservants âgés de moins de
 
@@ -16800,6 +16870,10 @@ Les conseils municipaux et les conseils généraux seront
 appelés à donner leur avis pour la concession des biens
 communaux ou départementaux.
 
+TITRE II
+
+ASSOCIATIONS POUR L'EXERCICE D'UN CULTE
+
 Article 6. — Les associations formées pour subvenir aux
 frais et à l'entretien d'un culte devront être constituées
 conformément aux articles 5 et suivants de la loi du À
@@ -16812,8 +16886,7 @@ Elles ne pourront employer aucun étranger dans les fonctions de ministre du cul
 Leurs administrateurs ou directeurs devront être Français, jouir de leurs droits civils, et avoir leur domicile dans
 le canton où se trouvent les immeubles consacrés à l'exercice du culte.
 
-Article 7. — Outre les cotisations prévues par l'article
-de la loi du 1° juillet 1907, elles pourront recevoir le produit
+Article 7. — Outre les cotisations prévues par l'article 6 de la loi du 1° juillet 1907, elles pourront recevoir le produit
 des quêtes et collectes faites pour les frais et l'entretien
 
 [p. 523] d'un culte, dans les édifices consacrés à l'exercice public de
@@ -16954,7 +17027,11 @@ faite.
 
 La fermeture du local peut être immédiatement ordonnée
 par l'autorité judiciaire qui prononce une condamnation
-pour infraction aux articles 13, 17, 18 et
+pour infraction aux articles 13, 17, 18 et 19.
+
+TITRE IV
+
+DISPOSITIONS GÉNÉRALES ET TRANSITOIRES
 
 Article 21. — Un règlement d'administration publique
 déterminera les mesures propres à assurer l'application de
@@ -16965,14 +17042,13 @@ Article 22. — L'article 463 du Code pénal est applicable à
 tous les cas dans lesquels la présente loi édicte des pénalités.
 
 Article 23. — Les congrégations religieuses demeurent
-soumises aux lois du 1° juillet 1901, du 4 décembre 1902 et
+soumises aux lois du 1° juillet 1901, du 4 décembre 1902 et du 7 juillet 1904.
 
 Article 24. — La direction des cultes continuera à fonctionner pour assurer l'exécution de la présente loi.
 
-[p. 527] Article 25. — Sont abrogées toutes dispositions législatives
-ou réglementaires contraires à la présente loi et notamment:
+[p. 527] Article 25. — Sont abrogées toutes dispositions législatives res ou réglementaires contraires à la présente loi et notamment:
 
-1° La loi du 18 Germinal an qui a déclaré que la convention du 26 Messidor an IX, entre le Gouvernement français et le pape, ensemble les articles organiques de ladite
+1° La loi du 18 Germinal an X, qui a déclaré que la convention du 26 Messidor an IX, entre le Gouvernement français et le pape, ensemble les articles organiques de ladite
 convention seraient promulgués et exécutés comme lois de
 la République;
 
@@ -16981,6 +17057,8 @@ les cultes protestants;,
 
 3° Le décret du 17 mars 1808 et la loi du 8 février 1831 sur
 le culte israélite;
+
+4° Les articles 201 à 208, 260 à 264, 294 du Code pénal;
 
 5° Les articles 100 et 101, les paragraphes 11 et 12 de l'article 136 de la loi du 5 avril 1884.
 
@@ -17106,6 +17184,12 @@ modifications à l'article 4 touchant les pensions ou allocations aux membres du
 XIII. — Le texte du projet soumis à la Chambre (1)
 Projet de M. Bienvenu-Martin amendé par la Commission
 
+TITRE
+
+I (2)
+
+PRINCIPES
+
 Article premier. — La République assure la liberté de
 conscience. Elle garantit le libre exercice des cultes sous les;
 seules restrictions édictées ci-après dans l'intérêt de l'ordre
@@ -17135,7 +17219,11 @@ et des communes toutes dépenses relatives à l'exercice des
 cultes.
 
 Les établissements publics du culte sont supprimés sous
-réserve des dispositions énoncées à l'article
+réserve des dispositions énoncées à l'article 3.
+
+TITRE II
+
+DÉVOLUTION DES BIENS — PENSIONS
 
 Article 3. — Les établissements dont la suppression est
 
@@ -17235,7 +17323,7 @@ A défaut de toute association apte à recueillir les biens
 de l'association dissoute, ceux de ces biens qui ne sont pas
 grevés d'une fondation pieuse pourront être réclamés par
 la commune dans les conditions fixées au paragraphe 3 de
-l'article
+l'article 4.
 
 Article 8. — Les attributions prévues par les articles précédents ne donnent lieu à aucune perception au profit du
 Trésor.
@@ -17290,7 +17378,7 @@ Ces pensions et allocations seront incessibles et insaisissables dans les mêmes
 Elles cesseront de plein droit, en cas de condamnation à une
 peine afflictive ou infamante et elles pourront être suspendues pendant un délai de deux à cinq ans en cas de
 condamnation pour l'un des délits prévus aux articles
-sion puisse être inférieure à francs ni supérieure à 1.200
+sion puisse être inférieure à 4°° francs ni supérieure à 1.200
 
 francs. « Les ministres des cultes, qui compteront moins de vingt
 années de services rétribués par l'Etat, recevront une allocation
@@ -17303,7 +17391,9 @@ ou infamante. Elles seront suspendues pendant un délai de deux
 ans en cas de condamnation pour un des délits prévus aux articles,
 26 et 27 de la présente loi ».
 
-[p. 535] Article 10. — Les édifices antérieurs au Concordat servant à l'exercice des cultes ou au logement de leurs ministres, cathédrales, églises, chapelles de secours, temples,
+[p. 535] DES ÉDIFICES DES CULTES
+
+Article 10. — Les édifices antérieurs au Concordat servant à l'exercice des cultes ou au logement de leurs ministres, cathédrales, églises, chapelles de secours, temples,
 synagogues, archevêchés, évêchés, presbytères, séminaires,
 ainsi que leurs dépendances immobilières et les objets mobiliers qui les garnissaient au moment où lesdits édifices
 
@@ -17433,8 +17523,7 @@ des édifices du culte loués par eux aux associations.;
 
 Article 18. — Ces associations peuvent, dans les formes
 déterminées par l'article 7 du décret du 16 août 1901, constituer des unions ayant une administration ou une direction
-centrale; ces unions seront réglées par les articles 16 et
-de la présente loi. (16)
+centrale; ces unions seront réglées par les articles 16 et 17 de la présente loi. (16)
 
 Article 19. — Les associations et les unions tiennent un
 état de leurs recettes et de leurs dépenses; elles dressent
@@ -17467,16 +17556,15 @@ affectés, y compris les intérêts, à l'achat, à la construction,
 à la décoration ou à la réparation d'immeubles ou meubles
 destinés aux besoins de l'association ou de l'union.
 
-Article 21. — Seront passibles d'une amende de
-à 100 francs et d'un emprisonnement de six jours à trois
+Article 21. — Seront passibles d'une amende de 16 à 100 francs et d'un emprisonnement de six jours à trois
 mois ou de l'une de ces deux peines seulement les directeurs
 
 ou administrateurs d'une association ou d'une union qui
-auront contrevenu aux articles 16, 17, 18, 19 et
+auront contrevenu aux articles 16, 17, 18, 19 et 20.
 
 Les tribunaux pourront, dans le cas d'infraction au paragraphe premier de l'article 20, condamner l'association ou
 union à verser à l'État l'excédent constaté par le contrôle
-financier.
+financier. (19)
 
 Ils pourront, en outre, dans tous les cas prévus au paragraphe premier du présent article, prononcer la dissolution
 de l'association ou de l'union.
@@ -17499,13 +17587,14 @@ au lieu de « montant global ».
 
 [p. 540] culte. Il est transformé en une taxe de statistique de un
 centime pour cent perçu sur le revenu des titres et valeurs
-mobilières desdites associations.
+mobilières desdites associations. (20)
+
 TITRE
 Article 23. — Les réunions pour la célébration d'un culte
 tenues dans les locaux appartenant à une association cultuelle ou mis à sa disposition sont publiques. Elles sont
 dispensées des formalités de larticle 8 de la loi du
 30 juin 1881, mais restent placées sous la surveillance des
-autorités dans l'intérêt de l'ordre public. Elles ne peuvent
+autorités dans l'intérêt de l'ordre public. (21) Elles ne peuvent
 avoir lieu qu'après une déclaration faite dans les formes de
 l'article 2 de la même loi et indiquant le local dans lequel
 elles seront tenues.
@@ -17533,8 +17622,7 @@ sépulture privée, ainsi que des musées ou expositions.
 Article 27. — Les contraventions aux articles précédents
 sont punies des peines de simple police.
 
-Sont passibles de ces peines, dans le cas des articles
-24 et 25, ceux qui ont organisé la réunion ou manifestation,
+Sont passibles de ces peines, dans le cas des articles 23, 24 et 25, ceux qui ont organisé la réunion ou manifestation,
 ceux qui y ont participé en qualité de ministres du culte et,
 dans le cas des articles 23 et 24, ceux qui ont fourni le
 local.
@@ -17547,7 +17635,7 @@ faisant craindre de perdre son emploi ou d'exposer à un
 dommage sa personne, sa famille ou sa fortune, l'auront
 déterminé à exercer ou à s'abstenir d'exercer un culte, à
 contribuer ou à s'abstenir de contribuer aux frais d'un
-culte.
+culte. (23)
 
 Article 29. — Seront punis des mêmes peines ceux qui
 auront empêché, retardé ou interrompu les exercices d'un
@@ -17556,7 +17644,7 @@ servant à ces exercices.
 
 Article 30. — Les dispositions des deux articles précédents ne s'appliquent qu'aux troubles, outrages ou voies
 de fait dont la nature ou les circonstances ne donneront
-pas lieu à de plus fortes peines d'après les dispositions du
+pas lieu à de plus fortes peines d'après les dispositions du Code pénal.
 
 Article 31. — Tout ministre d'un culte qui, dans les lieux
 où s'exerce ce culte, aura publiquement par des discours
@@ -17569,8 +17657,7 @@ Cahiers de la Quinzaine
 
 [p. 542] prononcés, des lectures faites, des écrits distribués ou des
 affiches apposées, outragé ou diffamé un citoyen chargé
-d'un service public sera puni d'une amende de 500 francs à
-francs et d'un emprisonnement d'un mois à un an ou
+d'un service public sera puni d'une amende de 500 francs à 3.000 francs et d'un emprisonnement d'un mois à un an ou
 de l'une de ces deux peines seulement.
 
 Article 32. — Si un discours prononcé ou un écrit affiché
@@ -17606,7 +17693,7 @@ articles 18 et 19, 26 et 27, lassociation constituée pour l'exercice du
 culte dans l'immeuble où l'infraction a été commise et ses directeurs et administrateurs sont civilement et solidairement responsables. »
 
 [p. 543] Article 35. — Les congrégations religieuses demeurent
-soumises aux lois des premier juillet 1901, 4 décembre 1902
+soumises aux lois des premier juillet 1901, 4 décembre 1902 et 7 juillet 1904.
 
 Article 36. — Un règlement d'administration publique
 
@@ -17616,7 +17703,7 @@ son application.
 
 Article 37. — Sont et demeurent abrogées toutes les dispositions relatives à l'organisation publique des cultes antérieurement reconnus par l'Etat ainsi que toutes dispositions contraires à la présente loi et notamment:
 
-1° La loi du 18 germinal an portant que la convention
+1° La loi du 18 germinal an X portant que la convention
 passée le 26 messidor an IX entre le pape et le gouvernement français, ensemble les articles organiques de ladite
 convention et des cultes protestants, seront exécutés comme
 des lois de la République;

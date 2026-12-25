@@ -74,12 +74,12 @@ développer librement. De grandes espérances s'éveillèrent: dans les écoles 
 toute une génération se forma qui rêvait d'un sort
 meilleur, tandis qu'en Allemagne, en France, en Angleterre, comme au temps des hétairies grecques, des étudiants et des commerçants s'initiaient à la culture occidentale.
 Le rève dura peu. En guise de réformes, le sultan
-Abd-ul-Hamid prépara et exécuta de 1893 à 1896 les
+Abd-ul-Hamid II prépara et exécuta de 1893 à 1896 les
 plus épouvantables massacres qu'ait enregistrés lhistoire des souverains illustres: en temps de paix, avec
 
 la complicité des Puissances signataires du traité de
 À lin, il fit pendre, écarteler, brûler vifs trois cent
-"4 Bien qu'il ait négligé de notifier aux Puissances ces
+mille Arméniens. Bien qu'il ait négligé de notifier aux Puissances ces
 mesures de définitif apaisement, les tueries furent connues en Europe et dénoncées, mais vainement, aux
 ministres des divers États. Il dut renoncer cependant,
 par pudeur provisoire, aux égorgements en masse à
@@ -95,7 +95,8 @@ Toutefois, de l'aveu même du ministre des affaires
 faits apportés à la tribune par M. Gustave Rouanet, ces
 “documents, qui ont été publiés dans Pro Armenia depuis » le mois de novembre 1901, sont exacts.
 Ils sont de deux ordres:
-Documents de caractère officiel (rapport des
+
+a) Documents de caractère officiel (rapport des
 vicaires patriarcaux Papghen, de Bitlis, et X., de R. —
 Communications émanant d'un très haut notable arménien). Toutes ces pièces sont connues des chancelleries européennes, auxquelles elles ont été transmises.
 b) Documents de caractère privé (correspondances
@@ -129,12 +130,11 @@ Les divers procédés administratifs et militaires
 employés pour détruire sûrement les Arméniens peu
 À SALUT rangés sous les rubriques suivantes: à
 1° Interdiction de circuler; te
-es des impôts; te
-1108,
+es des impôts; 3° Police et
 prisons;
 4° Installation d'émigrés sur les terres arméniennes;
 
-Évictions brutales; assassinats et brigandages; »
+5° Évictions brutales; assassinats et brigandages; »
 ‘complicité des beys kurdes et des autorités ottomanes;
 6° Massacres proprement dits: Zeïtoun et Sassoun.
 
@@ -173,7 +173,7 @@ ceux dont ils se disent les ag'has ou maîtres, qu'ils sont
 « censés protéger et qu'ils protègent en effet quelquefois
 “avec une certaine loyauté contre les incursions et pillages des autres tribus.
 au SE gouvernement de son côté a établi de lourds
-impôts, aggravés pas le mode de perception.
+impôts, aggravés encore pas le mode de perception.
 Voici en effet quelles étaient, avant les massacres, en
 temps normal, les charges pesant sur une famille arménienne, évaluées en piastres: la piastre vaut un peu
 moins de 25 centimes et la livre turque vaut 100 piastres
@@ -192,9 +192,7 @@ Eu. a chaque famille, moyennant une somme de 100 piastres
 pour « graisser la patte » de l'agent du fisc.
 Les Kurdes, en outre, se font donner chaque année
 
-Pierre Quillard [p. 12] au moins deux moutons, un matelas d'une valeur de
-
-piastres, du beurre, de la nourriture, en tout
+Pierre Quillard [p. 12] au moins deux moutons, un matelas d'une valeur de 50 piastres, du beurre, de la nourriture, en tout
 150 piastres par famille. Mais en sus des tribus soidisant suzeraines, il en vient d'autres, et quand tout a
 été ainsi emporté, la quatrième ou cinquième en date ne trouve plus rien et se venge de sa déconvenue en pillant, brûlant, violant et massacrant.
 
@@ -229,8 +227,7 @@ LE Après l'impôt, l'usure, le « séleffe » pratiqué par les
 percepteurs eux-mêmes ou par des gens à leur suite
 Pour piller le laboureur, le « séleffe » est employé sous
 forme de trafic. Par exemple, on convient avec le laboureur
-qu'en lui donnant 20 piastres, il rendra un kilé de blé pendant la moisson, mais à cette époque, le kilé de blé vaut de
-à 120 piastres. Les percepteurs sont eux-mêmes des
+qu'en lui donnant 20 piastres, il rendra un kilé de blé pendant la moisson, mais à cette époque, le kilé de blé vaut de 60 à 120 piastres. Les percepteurs sont eux-mêmes des
 325 que sélefdjis » ou au besoin ils amènent des « sélefdjis » avec
 eux dans les campagnes, tous Turcs, et si les paysans n'on
 eux dans pagnes, tous si les pay ‘ont
@@ -356,11 +353,13 @@ moyen d'alcool; mais chaque fois la noix était davantage
 -enfoncée dans sa tête
 3' Que pendant une nuit on l'avait pendu par la tête et
 les jambes entre deux chaînes suspendues;
-Que pendant toute une autre nuit on l'avait pendu par
-le cou, les pieds touchant à peine terre; 5° Que des anneaux de fer rouge avaient été appliqués
-£. ses chevilles et l'avaient grièvement brûlé. /Blue Book,
 
-Turkey, numéro 6, pièce annexe au numéro i3) [p. 18] Installation d'émigrés sur les terres
+4' Que pendant toute une autre nuit on l'avait pendu par
+le cou, les pieds touchant à peine terre; 5° Que des anneaux de fer rouge avaient été appliqués
+£. à ses chevilles et l'avaient grièvement brûlé. /Blue Book,
+
+Turkey, numéro 6, pièce annexe au numéro i3) [p. 18] Installation d'émigrés sur les terres arméniennes
+
 Dans les régions où l'élément arménien, malgré
 toutes les vexations, est capable de se défendre, de
 résister et de survivre, le gouvernement turc installe des
@@ -371,8 +370,7 @@ plus volontiers sur le raïa des déceptions qu'ils
 éprouvent.
 Des Lezghis furent ainsi établis dans le vilayet
 de Sivas, après avoir erré en divers endroits; pendant le voyage, ils avaient été gravement maltraités.
-Le kaïmakam de Tchassa leur donna la forêt et le
-appartenant au village arménien
+Le kaïmakam de Tchassa leur donna la forêt et le pâturage appartenant au village arménien
 et quand les habitants spoliés vinrent réclamer leur
 droit, il leur répondit qu' « ils n'avaient qu'à s'en aller et
 à prendre à leur tour les terres laissées vacantes parles
@@ -400,7 +398,7 @@ villages de la plaine de Moush: une partie de ces
 villages ont été détruits, l'été dernier; le reste disparaîtra de même, sauf intervention immédiate. Le
 ministre a promis d'envoyer à Moush un agent consulaire.
 
-[p. 20] Évictions brutales, assassinats et brigandages; complicité des beys kurdes et des
+[p. 20] Évictions brutales, assassinats et brigandages; complicité des beys kurdes et des autorités ottomanes.
 
 Les aghas turcs et kurdes procèdent volontiers par
 l'éviction pure et simple. Le rapport Papghen énumère,
@@ -459,7 +457,7 @@ quinze soldats qui pourraient lui imposer le respect de la loi.
 Le foin du village est enlevé de vive force sous les yeux
 des soldats.
 Sont enlevés également dix-sept bœufs au nommé
-; guirditch Guiragossian. Celui-ci veut aller accompagné des
+; Mi guirditch Guiragossian. Celui-ci veut aller accompagné des
 soldats chez le kaïmakam; mais Riza l'enlève des mains des
 soldats, il le tient chez lui pendant dix jours, le fait fouetter
 … ettorturer, il ne le laisse aller que moyennant les sommes
@@ -507,7 +505,8 @@ chefs de la tribu des Hayderanli. Il a acquis une triste
 [p. 23] renommée par la ruine et les désastres qu'il a causés pendant les massacres de 1895-1896 et jusqu'aujourd'hui. Emin
 pacha est âgé de cinquante ans, habitant dans la province
 de Van, vers le nord-ouest, dans le district d'Ardjèche.
-a Mets détruit les campagnes et les couvents suivants habités par des Arméniens
+
+Il a Mets détruit les campagnes et les couvents suivants habités par des Arméniens
 
 D. La campagne de Hassbsénak, quatre-vingts maisons.
 2. La campagne de Haroutine, trente maisons.
@@ -534,7 +533,8 @@ D. La campagne de Hassbsénak, quatre-vingts maisons.
 Il a détruit de fond en comble : À
 3. Le couvent de Kiantzgou.
 4. Le couvent de Matgla.
-Le couvent
+
+5. Le couvent
 Il a détruit également Ardjèche, où se trouvaient cinq
 cents maisons d'Arméniens; on a pillé et massacré; une
 partie des habitants embrassèrent l'islamisme; très peu
@@ -556,8 +556,7 @@ agha, le bourreau, a quatre-vingts ans.
 Emin pacha, toujours encouragé par le sultan et par —
 Zekhi pacha, continue sans relâche ses atrocités; il ruine de
 fond en comble une série de campagnes; non content de
-cela il entreprend de nouveaux pillages dans des campagnes lointaines arméniennes qui sont maintenant inhabitées; un nombre minime de gens qui se sont sauvés, errent
-et là. Emin pacha, non rassasié de ses proies, c'est-à-dire
+cela il entreprend de nouveaux pillages dans des campagnes lointaines arméniennes qui sont maintenant inhabitées; un nombre minime de gens qui se sont sauvés, errent çà et là. Emin pacha, non rassasié de ses proies, c'est-à-dire
 des femmes et des jeunes filles arméniennes enlevées,
 recommença en automne à en enlever quelques-unes de
 ci de là. Voici leurs noms
@@ -578,8 +577,7 @@ me ‘pour L'ARMÉNIE
 suivantes pendant les massacres; en voici les noms:
 1. Shivakhar, des trente maisons, il reste aujourd'hui
 4 2. Tirhachen, des soixante maisons, il reste aujourd'hui
-vingt maisons ; 3. Sourp Thadéos Vank, soixante maisons, toutes sont
-4. Kissababik, des soixante-dix maisons, il en reste une
+vingt maisons ; 3. Sourp Thadéos Vank, soixante maisons, toutes sont en ruines 4. Kissababik, des soixante-dix maisons, il en reste une
 seule
 5. Diramar Asstvatzatzine, des cent cinquante maisons,
 il en reste trois
@@ -608,8 +606,7 @@ F. 24. Marmed, des cent vingt maisons, il en reste huit;
 27. [p. 26] Lisske, cent trente maisons, toutes en ruines
 28. Aviraghi, des trois cents maisons, il en reste vingt;
 30. Ghiltcha, des quarante maisons, il en reste trois;.
-31. Kussnentz, des cent quarante maisons, il en reste
-32. Pioghan, des cent maisons, il en reste quatre
+31. Kussnentz, des cent quarante maisons, il en reste soixante 32. Pioghan, des cent maisons, il en reste quatre
 ; 33. Keucligh, quatre-vingts maisons, aujourd'hui appartenant aux Kurdes; 34. Tchermagh, trente maisons, aujourd'hui appartenant aux Kurdes; 35. Hachpichad, des vingt maisons, il en reste dix-huit
 36. Aïentz, seize maisons, toutes en ruines.
 Les campagnes sus-mentionnées qui composent le district
@@ -1013,8 +1010,7 @@ leur firent, d'ailleurs, un accueil amical; elles leur distribuèrent des fruits
 Ce fut une journée de gloire et d'allégresse pour le peuple de Zeïtoun.
 {Zeïtoun, par Aghassi)
 Le gouvernement turc feignit d'abord de traiter la
-révolte des Zeïtouniotes comme peu importante. Le
-novembre, le général de division d'Alep déclarait au
+révolte des Zeïtouniotes comme peu importante. Le 16 novembre, le général de division d'Alep déclarait au
 consul anglais qu'en dix jours tout serait rentré dans
 l'ordre. En réalité, une véritable armée se mettait en
 campagne, 50.000 hommes, dont 20.000 réguliers et
@@ -1086,7 +1082,7 @@ l'heure et le moment.
 
 Même tactique et même méthode au Sassoun: c'est un
 pays fort rude, d'une altitude moyenne de 2.270 mètres,'
-: tions égales d'Arméniens et de Kurdes; les Sassouniotes, qui restèrent indépendants même des rois
+: divisé en 118 villages peuplés à peu près en tions égales d'Arméniens et de Kurdes; les Sassouniotes, qui restèrent indépendants même des rois
 d'Arménie jusqu'au milieu du quatorzième siècle, ont
 toujours tenu tête aux envahisseurs successifs. En
 
@@ -1134,7 +1130,7 @@ anglais et russes permit d'établir nominativement,
 avec les circonstances de la mort, une liste de neuf
 cents victimes, environ le quart du chiffre total: on y
 lit les noms d'enfants de quatre mois.
-Pendant la période des grands massacres, en 18951896, le Sassoun fut comme oublié: on tuait ailleurs.
+Pendant la période des grands massacres, en 1890- 18951896, le Sassoun fut comme oublié: on tuait ailleurs.
 Depuis, selon une tactique ancienne, le gouvernement
 turc essaie d'attirer dans la plaine, par promesses et
 par menaces, les montagnards toujours méfiants; il
@@ -1354,12 +1350,12 @@ Au reste les Arméniens se laissent égorger comme
 des moutons et sont incapables d'énergie;
 ; 54 Enfin une intervention en leur faveur est impossible et amènerait la guerre européenne.
 
-[p. 52] Dans une curieuse brochure, publiée à Genève en
-MonTAGxE, et où l'apologie du gouvernement hamidien
+[p. 52] Dans une curieuse brochure, publiée à Genève en 1896, Arméniens et Arménophiles par le Vieux de la MonTAGxE, et où l'apologie du gouvernement hamidien
 est conçue de manière à flatter les préjugés courants,
 les Arméniens sont représentés comme des rois de
 l'argent, des princes de la spéculation. Sur les sommes
-dépensées par $. M. I. « les quatre cinquièmes se perdent en route et au profit de qui? des fonctionnaires
+dépensées par $. M. I. « les quatre cinquièmes se perdent en route et au profit de qui? des fonctionnaires arméniens ».
+
 Dans ces conditions, n'est-il pas tout naturel, d'une part,
 que les Arméniens gavés de richesses aient pensé profiter
 de la latitude qui leur était laissée pour escalader le trône,
@@ -1458,11 +1454,71 @@ au numéro 456), on trouve une répartition intéressante
 
 des différents métiers et professions; il faut remarquer que la plupart des personnes énumérées ci-dessous
 étaient originaires du vilayet de Bitlis ou bien avaient
-été arrêtées à Constantinople. DE
+été arrêtées à Constantinople. Agriculteurs
+
+18
+
+Petits boutiquiers
+
+II
+
+Cordonniers
+
+7
+
+Professeurs
+
+6
+
+Tailleurs
+
+5
+
+Prêtres
+
+5
+
+Propriétaires
+
+2
+
+Négociants
+
+2
+
+Changeurs
+
+2
+
+Bouchers
+
+2
+
+Avocat
+
+Journaliste
+
+Peintre
+
+Etudiant
+
+Secrétaire
 - Marchand de couleurs
 
-OR”: Employé des postes:
-, Marchand de tabac
+Pêcheur
+
+Maçon
+
+Matelassier
+
+Employé de la régie
+
+Horloger Employé des postes:
+,
+
+Antiquaire
+
+Marchand de tabac
 443 14 Marchand de
 
 [p. 56] Il n'est pas jusqu'aux noms de famille arméniens qui
@@ -1584,8 +1640,9 @@ Turquie d'Asie la majerité absolue.
 
 1° Chiffre total de la population
 
-Les sources statistiques sont à peu près nulles. Ce Le Salnameh, almanach officiel turc, incomplet et
-Les registres du Noufouz idaressi (bureau de
+Les sources statistiques sont à peu près nulles. Ce Le Salnameh, almanach officiel turc, incomplet et inexact;
+
+b) Les registres du Noufouz idaressi (bureau de
 dénombrement): recensement par sexe, sans tenir
 compte de la confession religieuse qui tient lieu de
 nationalité en Turquie; c) Les registres des églises et paroisses qui servent
@@ -1624,11 +1681,16 @@ dans l'œuvre relativement bien documentée de Vital
 Cuinet, la Turquie d'Asie, il s'est glissé de graves
 inexactitudes comme celle-ci: pour tout le caza de
 Kiahda, l'auteur donne
+
+Population totale 13.000
+
+Arméniens 29
+
 tandis qu'en réalité un seul village du caza, Albiche,
 renferme soixante-douze familles arméniennes, soit une
 population de quatre cent cinquante à cinq cents personnes au moins.
 
-[p. 62] Répartition géographique et sectionnements
+[p. 62] Répartition géographique et sectionnements arbitraires
 
 Dans les pays correspondant à l'ancien eyalet
 d'Erzeroum et aux anciens vilayets d''Erzeroum, Van,
@@ -1643,7 +1705,11 @@ arbitraires, il formerait la majorité absolue. Par
 exemple les statistiques officielles donnent pour le
 vilayet de Van
 
-sur ces 79.998 Arméniens, 64.998 sont groupés.
+Musulmans 241.000 (dont 210.000 Kurdes)
+
+Arméniens C/9-998
+
+Or sur ces 79.998 Arméniens, 64.998 sont groupés.
 dans le seul sandjak de Van, qui ne contient que
 61.000 Musulmans; mais ils ont été noyés dans la
 masse musulmane de l'ancien vilayet de Hekkiari,
@@ -1662,6 +1728,12 @@ en majorité que les massacres et vexations s'exercent
 avec le plus de méthode. Il en est ainsi dans la plaine
 de Moush
 
+Arméniens 35.000
+
+Musulmans 21.200
+
+I
+
 La population arménienne s'y était sensiblement
 accrue depuis le commencement du dix-neuvième siècle;
 aussi le gouvernement hamidien a-t-il jugé opportun de
@@ -1670,7 +1742,7 @@ briser ce noyau; d'où les massacres de l'an dernier.
 En dehors de la grande Arménie, le groupement le
 plus considérable réside en Cilicie, dans le vilayet
 d'Adana, autour de Sis et d'Hadijin, et dans le vilayet
-d'Alep, au Zeïtoun, à Orfa et à Marash. atteint à un
+d'Alep, au Zeïtoun, à Orfa et à Marash. Il atteint à un
 total de 230.000 âmes, et à Hadjin et au Zeïtoun les Arméniens sont en majorité absolue. Enfin dans le
 pays montagneux et forestier de Dersim, ils sont en
 nombre à peu près égal à celui de leurs terribles
@@ -1690,7 +1762,7 @@ du nombre des vilayets, c'est-à-dire un retour aux diviPierre Quillard
 leyalet d'Erzeroum une terre arménienne.
 
 Mais inexacte aujourd'hui encore, malgré l'effroyable
-saignée des années dernières, la thèse du gouvernement turc, trop aisément acceptée parles diplomates
+saignée des années dernières, la thèse du gouvernement turc, trop aisément acceptée par les diplomates
 européens, qui veulent « éviter les affaires deviendra
 vraie avant peu, si le Sultan est laissé libre de poursuivre son œuvre par les diverses méthodes qu'il
 emploie, selon les heures et les lieux. Il y aura encore,
@@ -1940,7 +2012,9 @@ Les prisonniers furent conduits, par étapes, à Kars,
 où ils devaient être jugés. Sur leur passage le peuple
 les acclamait. Le procès fut retardé jusqu'au mois de
 mai 1892. Les accusés firent la déclaration suivante
-« Nous étions allés en Turquie pour venger le sang
+«
+
+ce Nous étions allés en Turquie pour venger le sang
 de nos pères versé par les Turcs et les Kurdes sanguinaires, l'honneur de nos sœurs outragées par eux. Nous
 sommes étonnés que le gouvernement russe prenne
 contre nous des mesures insensées pour nous punir d'un
@@ -1994,7 +2068,7 @@ donner des leçons, qu'ils sont en un mot l'objet de
 toutes sortes de vexations.
 LISTE DE CONDAMNÉS POLITIQUES
 
-1. Ter Markossian Ohannès, arrêté à Tiflis, (un mois
+1. Ter Markossian Ohannès, arrêté à Tiflis, 1892 (un mois
 de prison).
 2. Mirzoyantz Gabriel, arrêté à Tiflis, 1892 (un mois de
 prison).
@@ -2002,7 +2076,7 @@ prison).
 prison).
 4. Edigarian Archak, arrêté à Nakitchevan et après exilé
 à Novotcherkask pour deux ans.
-5. Mikaélian Christaphor: emprisonné à Tiflis et après
+5. Mikaélian Christaphor: : a) emprisonné à Tiflis et après
 exilé en Bessarabie pour un an; à Bakou, 1895 (cinq mois
 de prison).
 
@@ -2028,12 +2102,13 @@ Rostow (sur le Don) pour un délai indéterminé.
 LES ÉCRIVAINS
 4 17. Ward Patrikoff, arrêté à Constantinople, transporté à
 Tiflis et exilé pour trois ans en Russie du Nord (Wiatka). 18. Maloumian Khatchatour, arrêté à Tiflis, 1892 (un
-mois de prison), à Bakou, 1895.
+mois de prison), b) à Bakou, 1895.
 19. Agayan Gazaross, 1895, emprisonné à Tiflis et exilé à
 Nakitchevan pour deux ans.
 20. Chirvanzadé arrêté en 1895, emprisonné à Tiflis et exilé
 à Odessa pour un an.
-Issaakian Aretik, arrêté en 1896, emprisonné à Erivan
+
+21. Issaakian Aretik, arrêté en 1896, emprisonné à Erivan
 pendant un an et exilé à Odessa pour deux ans.
 arrêté en 1896, à Tiflis.
 
@@ -2051,9 +2126,9 @@ arrêté en 1899, à Moscou.
 30. Wartanian Tirdat, notaire, arrêté à Erivan en 1889 et
 exilé en Bessarabie pour trois ans.
 31. Madatian Haïk, fonctionnaire du palais de justice,
-arrêté à Erivan en 1889 et exilé en Bessarabie pour deux
+arrêté à Erivan en 1889 et exilé en Bessarabie pour deux ans.
 
-32.Ter Zakharian, fonctionnaire du palais de justice, arrêté
+32. 32.Ter Zakharian, fonctionnaire du palais de justice, arrêté
 à Erivan en 1889 et exilé à Odessa pour deux ans.
 33. Gnouni, fonctionnaire du palais de justice, arrêté à
 Tiflis 1892 (un mois de prison).
@@ -2079,10 +2154,10 @@ comptable, arrêté à Bakou, 1895,
 
 arrêté à Bakou, 1895.
 
-Ohannissian Ohannès, arrêté à Bakou, 1895, emprisonnement de six mois, et exilé au Caucase du Nord pour
+40. Ohannissian Ohannès, arrêté à Bakou, 1895, emprisonnement de six mois, et exilé au Caucase du Nord pour
 deux ans.
 
-comptable, arrêté à Bakou, 1895, -
+41. Zakharian, comptable, arrêté à Bakou, 1895, -
 
 nement de sept mois, et exilé à Nakhitchevan pour deux ans.
 
@@ -2106,10 +2181,12 @@ exilé à Cdessa pour un an.
 51. Dastakian Abraam, arrêté à Tiflis, 1892, (1 mois de prison). » 52. Matinian Nicola, drogman au consulat de France,
 arrêté à Tiflis, 1891 (deux mois et demi de prison).
 
+VI
+
 CLERGÉ
 
 Caucase du Nord pour trois ans.
-4 de Koutaïs (Géorgie).
+4 Ter Grigor, arrêté à Erivan, 1898, exilé au district de Koutaïs (Géorgie).
 … Caucase du Nord pour trois ans.
 
 [p. 78] Ter Ohannessian, arrêté à Tiflis,
@@ -2148,8 +2225,7 @@ Malgré les rigueurs et poursuites de tous genres
 exercées contre les révolutionnaires arméniens par le
 gouvernement russe, l'Arménisant allemand, Waldemar Belck, a cru pouvoir établir par des allégations précises que la formation, l'équipement et le
 passage des bandes arméniennes, fortes de cinquante à
-cent hommes, de Transcaucasie en Turquie, étaient
-favorisés même, par les autorités russes. Son
+cent hommes, de Transcaucasie en Turquie, étaient tolérés, favorisés même, par les autorités russes. Son
 net porte sur deux points: 1° A la frontière
 russe, dans la région d'Igdir, qu'il a parcourue plusieurs
 fois, les postes militaires sont éloignés les uns des
@@ -2222,7 +2298,7 @@ L'État on prépare d'abord à la machine les diverses
 parties du fusil; celles-ci, non finies, sont soumises à l'examen des experts spécialistes, qui retiennent les mieux fabriquées, avec lesquelles on construit ensuite
 
 les fusils de l'armée. Les autres pièces sont éliminées
-… marquées de l'estampille (Brakovanni, éliminé)
+… et marquées de l'estampille (Brakovanni, éliminé)
 elles sont employées ou vendues comme ferraille.
 
 Ce sont ces pièces de rebut que les révolutionnaires se procurent à grand prix, auprès de certains employés
@@ -2232,8 +2308,7 @@ des usines qui les vendent à leur profit, sans qu'il reste trace de l'opératio
 Des ouvriers arméniens réexaminent les pièces, les
 achèvent et les assemblent. Il est facile de constater
 que les fusils des fédaïs portent tous la marque; ceux
-des soldats russes ne la portent jamais: ils sont
-ou de la marque de l'État ou de la marque
+des soldats russes ne la portent jamais: ils sont estampillés ou de la marque de l'État ou de la marque
 
 U. T. Z. (usines impériales de Toula).
 
@@ -2261,8 +2336,7 @@ troupes régulières, de policiers et de hamidiés, ou de
 simples assassins non officiels, munis d'armes excellentes, et il faut n'avoir jamais vu une foule parisienne
 détaler devant quelques sergents de ville pour reprocher » àces malheureux d'avoir subi la loi du plus fort.
 Partout au contraire où ils ont des armes, les Arméniens, aussi bien que les palikares et armatoles hellènes
-et les heïduks serbes ou bulgares, savent se défendre.
-luttèrent pendant trois mois contre 50.000 Turcs, réguliers et bachi-bouzoucks; et selon l'expression de M. de
+et les heïduks serbes ou bulgares, savent se défendre. Lors de la dernière insurrection de Zeïtoun, 1.500 hommes luttèrent pendant trois mois contre 50.000 Turcs, réguliers et bachi-bouzoucks; et selon l'expression de M. de
 la Boulinière, chargé d'affaires de France, « les Puissances rendirent au Sultan le grand service de le tirer
 d'une situation difficile et inquiétante » en négociant
 un arrangement entre lui et les rebelles.
@@ -2378,8 +2452,7 @@ dans ceux du Sassoun;
 4 5° Qu'ils reconnaissaient l'autorité du Sultan; mais qu'un
 seul Sultan suffisait et qu'ils n'en voulaient point avoir
 d'autres dans la personne des chefs kurdes, disposant
-comme autant de sultans de la vie et des biens des Arméniens, levant l'impôt pour leur compte et faisant la loi à
-6° Qu'ils se rendraient si on leur garantissait la sécurité
+comme autant de sultans de la vie et des biens des Arméniens, levant l'impôt pour leur compte et faisant la loi à leur gré 6° Qu'ils se rendraient si on leur garantissait la sécurité
 pour eux-mêmes et pour les Arméniens du pays.
 
 L'évêque Berighian quitta alors le couvent et, rentré à
@@ -2404,7 +2477,7 @@ pas leur action à l'Arménie seule et que même en Europe ils collaboraient vol
 en lutte contre le régime hamidien. C'est ainsi qu'en
 plusieurs circonstances les Arméniens se sont associés
 aux bandes macédoniennes: une preuve directe de
-cette entente fut donnée, lors de la quadruple pend'Andrinople.
+cette entente fut donnée, lors de la quadruple pendaison pend'Andrinople.
 
 [p. 89] Pendaison d'Andrinople
 
@@ -2711,7 +2784,7 @@ Récit d'un témoin
 Lettre circulaire du comité droschakiste aux ambassadeurs européens;
 Manifeste du comité droschakiste
 Déclaration des droschakistes enfermés dans la
-Manifeste de Tigrane Yergate
+Banque Manifeste de Tigrane Yergate
 Note collective des Ambassades;
 Deuxième note collective des Ambassades.
 
@@ -2749,8 +2822,7 @@ prisonniers
 7° La nomination d'un haut commissaire de surveillance
 
 [p. 102] pour la mise en application des réformes dans les pro-
-8° La création d'une Commission permanente de contrôle
-9° La réparation des dommages subis par les Arméniens
+8° La création d'une Commission permanente de contrôle à Constantinople 9° La réparation des dommages subis par les Arméniens
 victimes des événements du Sassoun, de Talori, etc…..;
 10° La régularisation des affaires de conversions religieuses
 11° Le maintien et la stricte application des droits et
@@ -2795,7 +2867,7 @@ fâcheux, voulût bien tenir officieusement les représentants
 
 des Puissances au courant des choix qu'il aurait l'intention
 de faire.
-à S. M. I. le Sultan accordera une large amnistie aux Arméniens accusés ou condamnés pour des faits politiques, et À
+III. — Amnistie S. M. I. le Sultan accordera une large amnistie aux Arméniens accusés ou condamnés pour des faits politiques, et À
 A ne seraient pas convaincus de participation directe à
 
 des crimes de droit commun.
@@ -2853,8 +2925,7 @@ territoriale des nahiés dans chaque caza; ils feront dresser
 nahiés ainsi qu'à celle des mudirs. À
 Ils veilleront à ce que les collecteurs d'impôts soient élus. À
 . sans retard et à ce que le budget de la province et la répartition des charges entre les différentes subdivisions administratives soient établis dans le plus bref délai possible.
-; Un haut commissaire, délégué spécialement par
-le Sultan, sera chargé de surveiller l'exécution prompte et
+; Un haut commissaire, délégué spécialement par S. M. I. le Sultan, sera chargé de surveiller l'exécution prompte et
 exacte de ces réformes. Pendant la durée de sa mission, il,
 aura pleine et entière autorité sur les valis, qui le tiendront
 au courant de toutes mesures qu'ils prendraient pour l'application des nouveaux règlements.
@@ -2937,8 +3008,7 @@ population arménienne et les fera connaître au vali, qui
 leur donnera, d'accord avec lui, la suite qu'elles comportent.
 
 Ce fonctionnaire adressera en outre, régulièrement, des
-rapports à la Commission permanente de contrôle, à
-Constantinople.
+rapports à la Commission permanente de contrôle, à Con Constantinople.
 
 Dans ces vilayets, où il se trouve certaines localités telles
 que Hadjin (vilayet d'Adana) ou Zeïtoun (vilayet d'Alep), etc.,
@@ -2973,8 +3043,7 @@ Ils seront nommés pour cinq ans et leurs pouvoirs pourront être renouvelés.
 Article 3. — Les valis seront assistés par des adjoints
 (moavins) qui seront chrétiens, lorsque le vali sera musulman, et musulmans lorsque le vali sera chrétien.
 
-Les moavins seront, comme les valis, nommés par
-le Sultan.
+Les moavins seront, comme les valis, nommés par S. M. I. le Sultan.
 
 Ceux-ci seront spécialement délégués par le vali pour la
 réception des pétitions des habitants du vilayet, pour la
@@ -3001,8 +3070,7 @@ Le mutessarif sera assisté d'un moavin qui sera chrétien
 si le mutessarif est musulman et vice versa. Le moavin sera
 chargé de l'intérim du sandjak en l'absence du mutessarif.
 CHAPITRE
-Article 5. — Les kaïmakams seront nommés par
-le Sultan, sur la désignation du vali. Ils seront choisis par
+Article 5. — Les kaïmakams seront nommés par S. M. I. le Sultan, sur la désignation du vali. Ils seront choisis par
 ce dernier parmi les personnes jouissant de la confiance de
 la population et remplissant les conditions requises par les
 règlements en vigueur.
@@ -3123,7 +3191,10 @@ sécurité sur le territoire et les routes du nahié, Ils doivent,
 lescorte de la poste et prêter main-forte au mudir pour
 l'exécution des sentences judiciaires et la mise en vigueur
 des prescriptions de la loi.
-CHAPITRE
+CHAPITRE VI
+
+GENDARMERIE
+
 Article 21. — Il sera organisé dans chaque province en
 vertu d'un règlement spécial un corps de gendarmerie provinciale, dont les ofliciers et soldats seront choisis parmi
 toutes les classes des sujets de l'Empire.
@@ -3191,7 +3262,10 @@ sédentaires.
 Le droit d'élection et d'éligibilité aux conseils de nahiés
 n'appartient pas aux individus faisant partie des populations non sédentaires ou qui ne sont pas établies à titre
 définitif et permanent sur le territoire d'un nahié.
-CHAPITRE
+CHAPITRE X
+
+CAVALERIE HAMIDIÉ
+
 Article 25. — Dans le cas où il serait nécessaire de se
 servir des régiments de la cavalerie hamidié en dehors des
 périodes d'instruction prescrites par les règlements en
@@ -3210,6 +3284,8 @@ propriété et de redresser les irrégularités qu'elles pourront
 constater. Une commission spéciale élaborera le mode de
 recrutement le plus propre à garantir dans l'avenir les
 droits de propriété..
+
+CHAPITRE XII
 
 LA PERCEPTION DES DÎMES
 
@@ -3257,11 +3333,11 @@ peines de simple police et, à charge d'appel, des délits
 nentraînant pas une peine de plus de 500 piastres
 d'amende et de trois mois de prison;
 
-En matière civile, sans appel, de toute action personnelle, civile et commerciale jusqu'à concurrence de
+2° En matière civile, sans appel, de toute action personnelle, civile et commerciale jusqu'à concurrence de
 1.000 piastres et, à charge d'appel, des mêmes actions jusqu'à concurrence de 5.000 piastres.
 
 Article 32. — Le juge de paix tiendra aussi son tribunal
-en conciliation. Il pourra, sur la demande des parties, désigner des arbitres pour décider des contestations dont l'objet
+en conciliation. Il pourra, sur la demande des parties, désigner des arbitres pour décider des contestations dont l'objet dépasserait 5.000 piastres.
 
 Dans le cas de sentence arbitrale, les parties renonceront
 à tout appel.
@@ -3324,8 +3400,7 @@ turque. Le texte turc sera, suivant les localités et les parties en cause, acco
 Le sens et la portée de l'article VII du mémorandum
 (nomination d'un haut commissaire) ont été précisés par
 les dépêches échangées entre les gouvernements
-anglais, français et russe, touchant l'addition indiquée
-Un haut commissaire délégué spécialement par S. M. I. le
+anglais, français et russe, touchant l'addition indiquée en italique Un haut commissaire délégué spécialement par S. M. I. le
 Sultan et dont le choix serait approuvé par les Puissances.
 C'est sur la proposition du gouvernement anglais que
 fut introduite la clause: dont le choix serait approuvé
@@ -3333,6 +3408,11 @@ par les Puissances. Cette adjonction avait d'abord été
 repoussée par les gouvernements français et russe.
 Elle fut acceptée ensuite par l'un et l'autre, ainsi qu'il
 ressort de la dépêche suivante
+
+SIR PHILIPP CURRIK AU COMTE DE KIMBERLEY
+
+Constantinople, 9 mai 1896
+
 Me reportant au télégramme de Votre Seigneurie en
 date du 6 courant, j'ai l'honneur de vous informer que les
 [p. 120] gouvernements français et russe ont donné à leurs ambassadeurs des instructions les autorisant à insérer dans le
@@ -3350,9 +3430,7 @@ relativement à l'approbation par les Puissances du choix
 du haut commissaire.
 
 [p. 121] Projet minimum de réformes pour l'Arménie
-turque, sur la base du mémorandum du
-
-mai 1895.
+turque, sur la base du mémorandum du Il mai 1895.
 
 Le projet de réformes suivant, élaboré par le parti
 droschakiste, a été remis, le 13 septembre 1901, par
@@ -3499,8 +3577,7 @@ la presse.
 ambassades et à la police. — Ils furent réprimés avec
 une extrême violence.
 Lettre circulaire du comité hentchakiste
-aux ambassadeurs européens Constantinople, le 16/28 septembre 1895
-Les Arméniens de Constantinople ayant décidé de faire
+aux ambassadeurs européens Constantinople, le 16/28 septembre 1895 Excellence Les Arméniens de Constantinople ayant décidé de faire
 prochainement une manifestation tout à fait pacifique pour
 exprimer leurs désidérata concernant les réformes à introduire dans les provinces arméniennes, et cette manifestation ne devant avoir aucun caractère agressif, l'intervention
 de la police et de la force armée pour l'empêcher pourrait
@@ -3646,7 +3723,7 @@ reçu des nouvelles certaines, en partie par des témoins
 oculaires, des faits qui se sont passés à Stamboul hier et
 avant-hier, à savoir
 1. Que des particuliers ont frappé et assommé des prisonniers conduits par des agents de police sans que ces
-derniers s'y
+derniers s'y opposassent.
 
 2. Que des attaques des particuliers contre des gens absolument inoffensifs se sont produits.
 
@@ -3658,6 +3735,8 @@ pas permettre aux particuliers de prendre part à la répression des troubles ni
 de prendre les mesures nécessaires pour le plus prompt.
 rétablissement de l'ordre, en évitant une effusion de sang.
 inutile.
+
+Bine Book, pièce annexe numéro 3 au numéro 50.
 
 [p. 131] Récit d'un témoin
 
@@ -3727,7 +3806,7 @@ La panique s'était répandue comme un éclair par toute
 la ville. Les rues se désertent, les magasins se ferment.
 C'était un sauve-qui-peut éperdu. Tout le monde se réfugie
 dans les endroits sûrs. Peu après les soldats réguliers
-arrivent par compagnies et prennent position autour de la
+arrivent par compagnies et prennent position autour de la Banque.
 
 A l'intérieur, le personnel de la Banque, saisi de frayeur,
 
@@ -3739,8 +3818,7 @@ bâtiments. Trois braves jeunes hommes, armés de bombes,
 furent choisis pour monter la garde sur la terrasse. Sur
 ces entrefaites, un camarade attendait sur la terrasse d'une
 maison voisine le signal qui devait annoncer la prise de
-possession de la Banque. Dès qu'il l'a reçu, il se :
-d'aller remettre aux ambassadeurs la proclamation adressée par le comité arménien. Il s'acquitta fort bien de la
+possession de la Banque. Dès qu'il l'a reçu, il se : dépêcha d'aller remettre aux ambassadeurs la proclamation adressée par le comité arménien. Il s'acquitta fort bien de la
 mission qu'on lui avait confiée, et en même temps, malgré
 les mille difficultés de circulation, il alla informer le comité
 central de la bonne nouvelle.
@@ -4027,8 +4105,9 @@ misérable Abd-ul-Hamid. Mais qui peut dire que cette tentative manquée sera la
 les heures inévitables, n'aura pas son tour:
 
 [p. 141] Lettre circulaire du comité droschakiste
-aux ambassadeurs européens Constantinople, le août 1896
-ne suflit plus au Gouvernement Turc de faire massacrer
+aux ambassadeurs européens Constantinople, le août 1896 Excellences
+
+Il ne suflit plus au Gouvernement Turc de faire massacrer
 nos frères en Arménie. Il vient encore en pleine capitale de
 porter brutalement atteinte à nos droits politiques.
 L'élection de nos Patriarches en vertu de la Constitution
@@ -4108,7 +4187,7 @@ besoins locaux.
 8. Exemption d'impôts pendant cinq ans et destination,
 pendant les cinq ans suivants, de l'impôt payable au Gouvernement du Sultan au dédommagement de la perte causée par les derniers troubles.
 
-9. Rétrocession immédiate des possessions immeubles
+9. Rétrocession immédiate des possessions immeubles usurpées.
 
 10. Retour libre des émigrés arméniens.
 
@@ -4340,9 +4419,14 @@ soin de soumettre à une investigation spéciale.
 Menez 9, rue du Pont
 
 [p. 153] Comité de Rédaction
+
+Georges Clemenceau, Anatole France Jean Jaurès, Francis de Pressensé, E. de Robert y
+
+Rédacteur en chef: Pierre Quillard Secrétaire de la Rédaction: Jean Longuet
+
 Paraît le 140 et le 25 de chaque mois
 ADMINISTRATION: 10, rue Monsieur-le-Prince
-Ù Pro Armenia est destiné à faire connaître par des
+RÉDACTION: 10, rue Nollet Pro Armenia est destiné à faire connaître par des
 documents officiels et de nombreuses correspondances
 locales la misérable situation des Arméniens de Turquie, et à demander infatigablement aux gouvernements
 européens l'exécution des traités et actes diplomatiques
@@ -4352,17 +4436,17 @@ Sous La rubrique « Nouvelles d'Orient », Pro Armenia donne, chaque quinzaine, 
 une revue générale des événements les plus importants
 qui se produisent dans tout l'empire turc. Les mouvements jeune-turc, macédonien et albanais y font l'objet
 
-d'informations précises et particulières, aussi bien que
-trouve un relevé complet des condamnations politiques
+d'informations précises et particulières, aussi bien que les affaires de l'Yemen et de la Tripolitaine; et on y trouve un relevé complet des condamnations politiques
 prononcées par les tribunaux ottomans.
 
 [p. 154] Pro Armenia a publié et publiera des articles ou
 communications de
+
+MM. Georges Clemenceau, Anatole France, Jean Jaurès, Francis de Pressensé, E. de Robert y et de
 MM. d'Estournelles de Constant, député, délégué
 français au tribunal d'arbitrage de la Haye; Paul Viollet, membre de l'Institut; BERNARD LAZARE; ÉMILE
 VANDERVELDE, député au parlement belge;
-député aux États généraux
-auteur de l'Arménie avant les massacres; Age Meyer
+député aux États généraux néerlandais; E. J. Dillon, auteur de l'Arménie avant les massacres; Age Meyer
 Benedictsen, professeur à l'Université libre de « Granly » (Charlottenlund,
 Danemark) etc., ete. ».
 Sommaire du numéro du 10 juin 1902
@@ -4453,6 +4537,9 @@ parce que c'est, pour une race entre toutes intelligente
 et apte à recevoir la civilisation occidentale, une question de vie ou de mort immédiate;
 parce que, pratiquement, l'Europe est armée, par le
 traité de Berlin, pour mettre fin à ces horreurs et préparer ainsi la régénération de la Turquie tout entière..
+
+La Rédaction
+
 Nous lisons dans Pro Armenia, première année,
 numéro 2, 10 décembre igoo: Nous remercions nos confrères français et étrangers
 du bon accueil qui a été fait au premier numéro de
@@ -4491,9 +4578,7 @@ Qu''enfin nous espérons ainsi atteindre le but que nous
 nous proposons d'abord: exécution de l'article 61 du
 
 traité de Berlin et des réformes demandées dans le
-mémorandum du 11 mai 1895, que nous reproduisons
-
-ARTICLE 61. — La Sublime Porte s'engage à réaliser
+mémorandum du 11 mai 1895, que nous reproduisons ci-dessous ARTICLE 61. — La Sublime Porte s'engage à réaliser
 sans plus de retard les améliorations et les réformes
 qu'exigent les besoins locaux dans les provinces habitées
 par les Arméniens et à garantir leur sécurité contre les
@@ -4510,6 +4595,8 @@ sur les valis pendant la durée de sa mission.
 3° Institution d'une commission permanente de [p. 162] contrôle siégeant à la Sublime Porte et où les ambassades
 « feraient parvenir directement par l'intermédiaire de
 leurs drogmans tous les renseignements et communications qu'elles jugeraient nécessaires ».
+
+La Rédaction
 
 Nous lisons dans Pro Armenia, première année,
 
@@ -4542,8 +4629,7 @@ Mart et Nor-Guiank. — M. L. Frank, 32, Chesterton Road Londres
 Archalouin. — Habbanieh. Le Caire (Égypte).
 Athènes.
 Anahit. — Revue politique et littéraire, M. Archag Tchobanian, 17, rue La Bruyère, Paris.
-à L'Arménie. — (En français), M. Minas Tcheras,
-boulevard Montparnasse, Paris.
+à L'Arménie. — (En français), M. Minas Tcheras, 161, boulevard Montparnasse, Paris.
 (1) Paraissent dans le numéro 13 de Pro Armenia, premiére année,
 
 Berlin.
@@ -4590,12 +4676,12 @@ Archag Tchobanian. — L'Arménie: Son histoire, sa littérature, son rôle en O
 introduction, par ANATOLE FRANCE, de l'Académie
 Française. Paris, Mercure de France, 1895.
 
-Prerre Quicrarp Louis MARGERY. — La
+Prerre Quicrarp et Louis MARGERY. — La
 question d'Orient et la politique personnelle de
 
 M. Hanotaux. Paris, P.-V. Stock, 1897. Malcolm Mac Coll. — Le Sultan et les Grandes
 Puissances, traduit de l'anglais, par Jean Longuet,
-préface d'Urbain Gohier. Paris, Alcan, 1899.
+préface à' d'Urbain Gohier. Paris, Alcan, 1899.
 
 dans la Contemporary Review. Août 1805.
 

@@ -113,7 +113,8 @@ des idées, de qui suis-je l'ennemi?
 Ils furent dérivés par le mauvais temps et les courants très loin de la côte. Quand une accalmie arriva
 Braine et Majorel se mirent à la rame. Vers le matin
 ils aperçurent des falaises.
-Reims attendait au —
+Reims attendait au — sémaphore.
+
 Vous tentez Dieu.
 Debout dans le bateau Majorel lui tendit Clément
 à bout de bras.
@@ -232,8 +233,7 @@ des machines?
 — En plein travail. L'industrie moderne des
 hommes ne trouble pas le silence des monts.
 
-Le froid devint très vif. Ils ne perçurent plus de
-épars. —
+Le froid devint très vif. Ils ne perçurent plus de ruissellements épars. —
 
 La montagne s'élève à plus de mille mètres
 dans la nuit. La neige qui la couvre est encore
@@ -508,7 +508,7 @@ reproché, en toi-même, de t'avoir abandonné?
 
 [p. 68] — Mère, n'évoquez pas les anciens souvenirs.
 — Évoquons-les, au contraire, pour relier par eux (
-le bateau, tu aurais pleuré si tu avais connu ma détresse. J'avais peur de-ne retrouver en toi qu'un
+le présent et le passé. Il n'y a qu'un instant, dans le bateau, tu aurais pleuré si tu avais connu ma détresse. J'avais peur de-ne retrouver en toi qu'un
 étranger. Je ne pouvais chasser cette pensée qui
 battait mon esprit, régulière et irrésistible comme
 les coups de la marée, et qui devenait plus douloureuse à chaque tour de l'hélice. Comprends-tu, Clément? Si tu n'avais pas pleuré en m'embrassant! si

@@ -117,7 +117,7 @@ XVIII
 
 Le triomphe de l’idée punique est sans doute le triomphe de la raison : à tout le moins, celui de la pensée antique.
 
-On peut toujours ramener les espèces [p. 39] de la raison à des valeurs en quantité. Plus que jamais, ici, Napoléon est le fléau de la Révolution, battant le blé du monde. Car la Révolution est un essai à fonder le genre humain sur la raison et les valeurs de la raison. La raison souveraine ne considère que des nombres ; maîtresse absolue, elle est une table des valeurs toujours au courant. Elle n’omet, précisément, que la vie, les sentiments et les passions.
+On peut toujours ramener les espèces [p. 39] de la raison à des valeurs en quantité. Plus que jamais, y ici, Napoléon est le fléau de la Révolution, battant le blé du monde. Car la Révolution est un essai à fonder le genre humain sur la raison et les valeurs de la raison. La raison souveraine ne considère que des nombres ; maîtresse absolue, elle est une table des valeurs toujours au courant. Elle n’omet, précisément, que la vie, les sentiments et les passions.
 
 XIX
 
@@ -195,7 +195,7 @@ XXXIII
 
 Il est sans pitié pour tout ce qui trouble la valeur, pour tout ce qui altère l’étalon d’or, tel qu’il le fixe en tous les ordres. Il [p. 57] chasse l’homme qui ne veut pas servir l’État ; et s’il n’y est pas apte, il le proscrit : à quoi est-il bon ? La lâcheté aux armées, le manque à servir dans les cadres de l’Empire, deux crimes que Napoléon ne pardonne pas.
 
-Il a donc horreur de la femme qui fait l’homme. Il tourne le dos à madame de Staël ; il ne met point l’aigrette à ce turban de prétentions infinies. Et comme ce grenadier turc, pour piper un compliment, demande au Premier Consul quelle est la femme qu’il préfère, il répond : « Celle qui fait le plus d’enfants. » Mot brutal, qui n’est pas à la française, mais à l’antique, et moins de Scipion que d’Annibal.
+Il a donc horreur de la femme qui fait l’homme. Il tourne le dos à madame de Staël ; il ne met point l’aigrette à ce turban de prétentions infinies. Et comme ce grenadier turc, pour piper un compliment, demande au Premier Consul quelle est la femme qu’il préfère, il répond : « Celle qui fait le plus d’enfants. » Mot brutal, qui n’est pas à la française, mais à l’antique, et moins de Se i Scipion que d’Annibal.
 
 [p. 58] Faire l’homme, en effet, c’est le plus sûr moyen, pour la femme, de ne plus faire d’enfants. Les femmes à plumes n’ont pas encore trouvé la recette de muer leurs ridicules époux en nourrices.
 

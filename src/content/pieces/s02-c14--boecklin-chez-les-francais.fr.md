@@ -85,7 +85,7 @@ ne fut pas entendue. A l'exposition de 1900, enfin,
 j'éprouvai personnellement une grande surprise, que
 j'exprimai dans le Mouvement Socialiste (premier
 octobre) de ne voir de toiles de Boecklin, qui appartenait
-par sa vie et parle caractère de son œuvre autant
+par sa vie et par le caractère de son œuvre autant
 à l'Allemagne qu'à la Suisse, ni à la section suisse ni
 à la section allemande. A qui la faute? Aux organisateurs
 de ces sections ou à Boecklin lui-même? Pas à nous,

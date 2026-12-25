@@ -165,6 +165,10 @@ hommes à peau brune, sous des arbres immenses, en
 un paysage nocturne qu'illumine l'étincelante lune des
 tropiques.
 
+Buitenzorg
+
+Lundi, 3 décembre
+
 Une heure de chemin de fer entre Batavia et Buitenzorg (Sans-Souci), résidence du gouverneur-général des
 Indes Néerlandaises, célèbre surtout par son Jardin
 botanique. — Toute la matinée je me promène avec
@@ -252,7 +256,7 @@ tendre au rouge ardent, s'étendent, au hasard, des
 taches jaunes et des taches noires, formées sans doute
 
 [p. 10] par les nuages; on dirait qu'après avoir tenté d'ordonner avec soin des couleurs sur la toile, le peintre
-mécontent y a ensuite essuyé et là ses pinceaux...
+mécontent y a ensuite essuyé çà et là ses pinceaux...
 Jamais sans doute je ne reverrai un ciel semblable; je
 le contemple longuement; je l'aime pour sa rareté, pour
 la fragilité de son apparition. Je tâche de sauver, en le
@@ -262,6 +266,8 @@ l'homme envers les choses, c'est de s'intéresser à elles,
 d'apprécier leur charme original, de goûter toutes les
 nuances fugitives de leur beauté.
 Garoet et le Papandayan
+
+Mardi, 4 décembre
 
 Garoet, d'où se fait l'ascension du volcan le Papandayan, est à sept heures de Buitenzorg en chemin de
 fer. On quitte Buitenzorg le matin vers huit heures. Au
@@ -317,6 +323,8 @@ Quand je reviens à l'hôtel, la nuit commence à tomber. Mais voici que de brè
 pays d'Orient, les lucioles. Étrange fantasmagorie. On
 croit rêver: les étoiles, qui commencent à briller, semblent n'être que d'immenses lucioles piquées à la voûte
 du ciel.
+
+Mercredi, 5 décembre
 
 A cette époque de l'année, il faut partir en excursion
 de très bonne heure; car c'est la saison des pluies: les
@@ -456,7 +464,9 @@ laprès-midi, pendant qu'au dehors l'orage éclate, et
 que de véritables torrents tombent du ciel noir de
 nuages.
 
-[p. 17] Ce matin, avant de quitter Garoet, je fais en voiture
+[p. 17] Jeudi, 6 décembre
+
+Ce matin, avant de quitter Garoet, je fais en voiture
 une délicieuse excursion, par des chemins ombragés,
 jusqu'à Sitoe Bagendit. C'est un minuscule village de
 pêcheurs, situé au bord d'un petit lac. Je prends un
@@ -590,7 +600,7 @@ admirablement exprimée. C'est plus que de la sculpture
 habile, c'est de la sculpture inspirée. On devine les
 belles émotions dont le Bouddhisme a enrichi les
 consciences de ses fidèles. J'en ai eu déjà le sentiment,
-au Musée de Calcutta, en présence d'admirables basreliefs bouddhiques, provenant, entre autres, de la topée
+au Musée de Calcutta, en présence d'admirables sa basreliefs bouddhiques, provenant, entre autres, de la topée
 de Sarnath près Bénarès: je me rappelle surtout un
 émouvant petit bas-relief montrant Çaky a Mouni laissant venir à lui les petits enfants...
 
@@ -889,6 +899,8 @@ français. Nous échangeons ainsi quelques phrases sans.
 comique de la situation et nous amusant à nous découvrir si éloignés les uns des autres, nous nous mettons à
 rire ensemble.
 
+Jeudi, 13 décembre
+
 Parti à cinq heures du matin, pour le Bromo, sur un
 excellent petit poney. Mon guide est un charmant jeune
 Javanais, à l'air doux et innocent d'un berger d'idylle.
@@ -1076,7 +1088,7 @@ de s'en tenir au système du protectorat, de résister à la
 tentation de l'administration directe: tout fonctionnaire
 hollandais est doublé d'un fonctionnaire indigène de
 rang égal: l'Européen, qui a la réalité du pouvoir, s'attache à conserver l'apparence du gouvernement du
-Javanais parle Javanais. Les ordres donnés par l'intermédiaire du fonctionnaire indigène sont mieux compris et
+Javanais par le Javanais. Les ordres donnés par l'intermédiaire du fonctionnaire indigène sont mieux compris et
 plus facilement exécutés. Enfin, la justice est toujours
 rendue aux indigènes par des juges de leur race, présidés
 par un Européen connaissant la langue et les usages du
@@ -1194,7 +1206,7 @@ circonscription, que lui abandonnait le député sortant,
 M. Forcioli; et il ne réussissait à passer que grâce au
 prestige de M. Dominique Bertagna, maire de Bône.
 Quant aux quatre autres candidats républicains, ils
-étaient blackboulés par les candidats antijuifs. A Constantine, M. Morinaud battait M. Cuttoli, qui avait
+étaient blackboulés par les candidats antijuifs. A C.on- Constantine, M. Morinaud battait M. Cuttoli, qui avait
 essayé de prendre la succession de M. Thomson; à
 Oran, M. Firmin Faure l'emportait sur M. Saint-Germain, député sortant; à Alger (deuxième [p. 44] circonsceription), M. Marchal triomphait de M. Mauguin, ancien
 sénateur, qui se présentait à la place de M. Bourlier,
@@ -1324,8 +1336,7 @@ Or ces députés disposaient d'une influence énorme, qui
 leur permettait de dédaigner le gouverneur général et
 parfois d'entamer la lutte avec lui. On sait d'ailleurs
 que le gouverneur général n'avait alors qu'une autorité
-très restreinte, qui ne devait augmenter qu'à la venue
-désobligeant dans ses fonctions, et afin de miner l'influence des députés, il résolut de s'appuyer sur le parti
+très restreinte, qui ne devait augmenter qu'à la venue de M. Laferrière. M. Tirman comprit ce qu'il y avait de désobligeant dans ses fonctions, et afin de miner l'influence des députés, il résolut de s'appuyer sur le parti
 radical. Mais pour rendre la force à ce parti qui périclitait, il fallait trouver un programme qui entraînât
 des adhésions, inventer ce qu'en matière d'élections on
 nomme une « plate-forme », créer ou ressusciter une
@@ -1420,7 +1431,7 @@ Le voici qui déballe ses pièces de drap, et vous prie de
 palper et tâter ses étoiles. Laissez-vous échapper un
 geste d'impatience? Il vous offre une tasse de cahoua
 (café maure), afin de pouvoir vous étaler à son aise ce
-qui remplit sa boutique et son arrière-boutique. Lui
+qui remplit sa boutique et son ai arrière-boutique. Lui
 manque-t-il d'aventure l'objet que vous désirez? Vite, il
 court vous le chercher chez son collègue du coin. Il
 ressemble à ces Orientaux, à ces Hindous, que l'on
@@ -1539,7 +1550,7 @@ simples.
 
 LES NATURALISÉS. — La presque totalité des naturalisés comprend des gens de race latine: des Italiens, des
 Maltais, des Espagnols. Très sobres, ils sont aussi très
-laborieux; et leur activité s'exerce dans les métiers les
+laborieux; et leur activité Eté s'i s'exerce dans les métiers les
 plus divers: ouvriers dans les manufactures, ouvriers
 
 ; agricoles, pêcheurs, charretiers, garçons de café,
@@ -1722,7 +1733,7 @@ dans certaines villes, par suite de circonstances spéciales, quelques naturalis
 Jusqu'alors les Juifs avaient été divisés. Ils se partageaient en deux « çofs », dont l'un votait avec les
 opportunistes, l'autre avec les radicaux. Mais, à l'approche du danger, ils écoutèrent les conseils des [p. 62] Consistoires, qui prêchaient l'apaisement, et ils s'unirent
 contre le danger commun. Sans doute il y eut quelques
-trahisons, et l'on vit par exemple à Alger un Moïse Chaloum signer des articles à l'Antijuif. Mais ces désertions restèrent isolées, et les suffrages israélites allèrent
+trahisons, et l'on vit par exemple à Alger un Moïse Chaloum signer des articles à C l'Antijuif. Mais ces désertions restèrent isolées, et les suffrages israélites allèrent
 aux candidats judaïsants: le « bloc » juif ne fut pas
 entamé.
 
@@ -1744,7 +1755,7 @@ partout où ils ont subi l'ascendant d'une personnalité
 judaïsante. A Blida, les Espagnols ont longtemps voté
 pour M. Mauguin; et à Bône, les Italiens ont toujours
 soutenu M. Dominique Bertagna et ses amis. La politique générale des naturalisés fut antijuive; mais leur
-politique locale a parfois été
+politique locale a parfois été judaïsante.
 
 Le dénombrement des forces en présence est suffisamment suggestif, La victoire était assurée aux antijuifs.
 En 1898, aux élections législatives, ils remportent un
@@ -1897,7 +1908,7 @@ des uns, hypocrite des autres, blesse les républicains,
 et ceux-ci, écœurés de s'être laissé prendre aux programmes fallacieux et aux paroles poudrederizées
 de leurs députés, ne songent plus qu'à préparer la
 revanche et à mobiliser leurs forces. Dès lors les journaux bataillent de plus belle; Les Nouvelles attaquent
-de front l'ennemi; la Vigie le poursuit de ses épigrammes; Dépêche, le journal le plus lu d'Alger,
+de front l'ennemi; la Vigie le poursuit de ses épigrammes; la Dépêche, le journal le plus lu d'Alger,
 secouant enfin sa torpeur, publie contre les antijuifs
 des articles d'autant plus redoutables que la forme en
 est plus modérée. La puissance de la presse s'accroît en
@@ -1987,8 +1998,7 @@ que les optimistes se complaisent à le croire. La « nouvelle France » commenc
 étonnerait? L'immigration étrangère devient formidable. Laissez Oran, qui est à quelques heures seulement de l'Espagne, et prenez Alger. Descendez au port
 chaque mois, le jour où un vapeur des « Sitgès hermanos » arrive de Carthagène. Il en sort en foule des
 hommes secs et nerveux, à la face glabre, à l'accoutrement pittoresque: un large sombrero leur couvre la
-tête; en guise de veston ils portent une blouse qui
-descend à peine jusqu'aux reins; leur pantalon, trop
+tête; en guise de veston ils portent une blouse qui le-, descend à peine jusqu'aux reins; leur pantalon, trop
 court, n'atteint pas la cheville: et ils marchent, chaussés de ces « alpargates » qui laissent à découvert le
 -cou-de-pied et les orteils. Quelques-uns ont un châle
 sur les épaules. Ce sont des « pataouètes » ou Espagnols
@@ -2141,8 +2151,7 @@ garder de méconnaître que, pour être une cause de
 péril, les Juifs et les étrangers sont cependant utiles,
 indispensables même à l'Algérie. Les premiers y ont
 créé le commerce et constitué un capital; les seconds y
-ont apporté les bienfaits d'une main-d'œuvre habile aux
-Chasser les uns et les autres, ce serait refaire, pour
+ont apporté les bienfaits d'une main-d'œuvre habile aux terrassements, aux lourds travaux, aux défrichements... Chasser les uns et les autres, ce serait refaire, pour
 l'agriculture et le commerce algériens, ce que fit la
 Révocation de l'Édit de Nantes pour l'industrie et le
 commerce français. Ce serait arrêter et compromettre

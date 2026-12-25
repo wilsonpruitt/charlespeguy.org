@@ -15,7 +15,7 @@ paraissant seize fois par an
 
 Nous avons publié dans nos éditions antérieures et
 dans nos cinq premières séries, 1900-1904, un Si
-grand nombre de documents, de textes formant dossi grand nombre de cahiers de lettres, — nouvelles, «
+grand nombre de documents, de textes formant dossi de renseignements et de commentaires; — un si grand nombre de cahiers de lettres, — nouvelles, «
 romans, drames, dialogues, poèmes et contes: — un
 si grand nombre de cahiers d'histoire et de philosophie; et ces documents, renseignements, textes,
 dossiers et commentaires, ces cahiers de lettres,
@@ -110,6 +110,10 @@ de toutes parts le public ordinaire de nos cahiers.
 
 le fondateur et le gérant
 
+Charles Péguy
+
+ le gérant
+
 décennale des cahiers
 
 Lara Ai Cahiers de la Quinzaine, 8, rue de la Sorbonne
@@ -146,7 +150,7 @@ les cinq actes de la tragédie, en romaines.
 Sauf les indications inévitables du titre et
 de l'impression, il aura naturellement
 pas une ligne dans le livre, pas un mot du
-livre, pas une virgule qui ne soit de Corneille, du texte de Corneille; on n'attend
+livre, pas une virgule qui ne soit de Cor. Corneille, du texte de Corneille; on n'attend
 pas de nous que-nous soyons assez barbares
 pour aller alourdir, altérer un texte, — surtout et infiniment moins un tel texte, — le
 « déshonorer de nos misérables commentaires.
@@ -268,8 +272,7 @@ intérieur, comme la rareté des exemplaires
 dans l'édition, ne sera pas non plus maxima
 seulement. Elle ne sera pas moins également TOTALE. Car il ne sera pas mis dans
 le commerce un seul exemplaire. Mis dans
-le commerce, c'est-à-dire vendu à tout venant après la fabrication achevée. IL;
-aura, il n'existera jamais que des exem-?
+le commerce, c'est-à-dire vendu à tout venant après la fabrication achevée. IL; n'y aura, il n'existera jamais que des exem-?
 plaires souscrits et régulièrement inscrits
 avant le commencement de la fabrication.
 En dehors des deux exemplaires du dépôt
@@ -284,8 +287,7 @@ commencement de la fabrication.
 L'administration et la garantie de cette
 rareté se fera avec le sérieux ordinaire de:
 notre maison. Cette rareté sera contrôlée
-automatiquement par deux moyens qui se
-Premièrement et sans aucune exception
+automatiquement par deux moyens qui se recouperont perpendiculairement Premièrement et sans aucune exception
 les exemplaires seront NuMÉRoTÉés à la
 
 Deuxièmement et d'ensemble le lendemain
@@ -384,10 +386,13 @@ capitales de romain et le numéro d'ordre
 du ‘cahier lui-même, dans la série ainsi
 “déterminée, en chiffres arabes, de sorte
 que per exemple doit évidemment se
-lire dix-septième cahier de la cinquième
-la date du bon à tirer, ou, à son
+lire dix-septième cahier de la cinquième série;
+
+b) la date du bon à tirer, ou, à son
 faut, la date du fini d'imprimer, ou, à son
-défaut, la date du cahier même; DE
+défaut, la date du cahier même; c) le prix actuel;
+
+d)
 quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
 catalogué.
@@ -439,7 +444,10 @@ réserves, à l'histoire de Galilée; jeux de page; littérature policière; rom
 de 216 pages; grand jésus.. trois francs cinquante,
 
 l'enfant et la reine morte
-[p. 49] La reine Isabelle d'Espagne est
+[p. 49] La reine Isabelle d'Espagne est morte...
+
+Avril 1904
+
 C'était un de ces derniers soirs. On me prévint que
 Sa Toute-Puissance « monsieur Pierre » me faisait la
 grâce de me mander à son petit coucher. J'avais dîné
@@ -539,8 +547,7 @@ deux générations d'ancêtres, presque à 1789, un vigoureux sentiment monarchi
 qu'on tient à table, et surtout à l'heure du thé, alors
 que, recevant des personnes qu'on connaît mal, il est de
 bon ton d'accentuer l'attitude bien pensante, ce sentiment pénètre aisément la jeunesse.
-.… Donc, monsieur Pierre, me tenant toujours prisonnier dans ses bras, répéta
-voir la reine.
+.… Donc, monsieur Pierre, me tenant toujours prisonnier dans ses bras, répéta Tu ne sais pas où tu me mèneras? Tu me mèneras voir la reine.
 , — Quelle reine? fis-je.
 — La reine qui est morte. Je veux la voir.
 C'était de la reine Isabelle d'Espagne qu'il voulait
@@ -717,7 +724,7 @@ même défaut que sur le buste qu'a fait de moi le
 sculpteur Houdon. Naturellement! Je ne pouvais pas
 me changer pour lui faire plaisir. Après quoi il tira un
 mètre de sa poche, me mesura comme un stère de bois,
-— Il à 1 mètre 71, et il ne devrait avoir que 1 mètre
+— et dit Il à 1 mètre 71, et il ne devrait avoir que 1 mètre
 “ee C'est peut-être un usurpateur!
 
 [p. 59] Je n'ai jamais été patient. Si j'avais pu ramasser un
@@ -784,7 +791,7 @@ allé droit à lui, la main tendue, et je lui ai dit:
 
 — Delighted, sir! Les colonies m'intéressent infiniment et nous devons avoir des relations communes
 : j'ai été négrier.
-Mon ami l'ambassadeur a paru très scandalisé. A
+Mon ami l'ambassadeur a paru très scandalisé. Il A
 expliqué que les ministres des colonies ne s'occupent
 
 pas du tout de la traite des nègres. J'ai été bien étonné:;
@@ -953,13 +960,14 @@ La France cherche à excuser sa conduite en disant
 qu'Alfred de Musset exigea qu'on nous fit subir ce douloureux traitement: est-ce que cest une raison? Et Si
 l'amiral Bruix, qui est aussi au Père-Lachaise, avait
 
-[p. 67] demandé à être enterré sous des goémons verts, comment est-ce qu'on aurait fait? Et Dumont d'Urvile
+[p. 67] demandé à être enterré sous des goémons verts, comment est-ce qu'on aurait fait? Et Dumont d'Urvile sous un arbre à pain?
+
 S'il existe encore des hommes justes sur la terre, ils
 penseront que nous avons droit à une réparation. Il y a trop longtemps que nous prêtons, jusqu'à en mourir,
 notre ombre à l'effigie d'Alfred de Musset, sans recevoir un mot d'éloge ou même de pitié. C'est notre tour:
 MERS à.
 qu'on mette maintenant un buste d'Alfred de Musset
-auprès de tous les saules pleureurs qui sont déjà morts. ‘en
+auprès de tous les saules pleureurs qui sont déjà morts. Et subsidiairement, qu'on me laisse tranquille!
 
 [p. 68] le langage de la Nature
 
@@ -1016,7 +1024,7 @@ Mais je n'osais plus rien regarder. Je pressentais trop!
 ce qui m'arriverait. Cependant quelqu'un me cria —
 
 [p. 70] c'était quelque part, du côté des Andelys — d'une voix
-y — Voici les ruines de Château-Gaillard. Admirez les
+fort impérieuse — Voici les ruines de Château-Gaillard. Admirez les
 grandes ruines, les ruines sublimes de Château-Gaillard!
 ; J'évoquais la majesté de mes souvenirs, l'histoire de « la forteresse, faite pour des géants, que Richard Cœurde-Lion, il y a sept siècles, bâtit en quelques mois sur
 une falaise de craie, presque inaccessible. Il l'aimait,
@@ -1073,12 +1081,11 @@ Pierre; Mile"
 [p. 72] pneumatiques antidérapants. Mais j'ai encore une place
 à louer: c'est entre Véga de la Lyre, les Trois Mages,
 et le Chasseur Orion: la voulez-vous, pour réclamer un
-bon roman pornographique, ou bien le à travers
+bon roman pornographique, ou bien le Nu à travers
 Paris, photographies d'après nature? Bon titre, monsieur, bon titre! DE
 ajouta : —
 Je suis directeur du trust mondial de la publicité
-par affiches. Il n'y a plus un pouce Sur la terre quine
-soit à nous. Et dans huit jours, vous verrez le ciel! Ou
+par affiches. Il n'y a plus un pouce Sur la terre qui ne soit à nous. Et dans huit jours, vous verrez le ciel! Ou
 plutôt vous ne le verrez plus jamais. Gest décourageant
 pour les hommes, de voir le ciel. Aussi sommes-nous
 des moralisateurs: le ciel conquis, nous allons annexer
@@ -1097,7 +1104,7 @@ qu'on voudra bien s'adresser à nous! Oui, plus il y aura
 de chars empanachés, d'ordonnateurs, de couronnes,
 plus à l'avenir les funérailles seront gratuites! Nous n'y
 mettrons qu'une condition: le droit pour nous d'inscrire
-sur ces chars, ces couronnes, le chapeau de ces ordonnaleurs, cette simple notice: mort est mort parce
+sur ces chars, ces couronnes, le chapeau de ces ordonnaleurs, cette simple notice: Ce mort est mort parce
 qu'il ne prenait pas la Tisane thibétaine des bluffers!
 
 AS AN ORNE EN à »
@@ -1139,7 +1146,8 @@ la publicité. Si vous voule
 
 [p. 74] les jardins de la Veuve
 ) - la Roquette étant démolie, découvert dans Paris une autre place
-publique, sur laquelle désormais
+publique, sur laquelle désormais auront lieu les exécutions capitales.
+
 les journaux, 1900 à
 ù.… 1 est certain qu'on ne peut pas guillotiner les
 condamnés à mort rue de la Santé, où ils logent pour
@@ -1245,7 +1253,7 @@ pas une statue: le monument de la Télégraphie sans
 fil, par exemple, ou un Triomphe de la République, ce
 qui serait bien pénible, monsieur! Car vous remarquerez
 que nous avons déjà la Minerve-au-Robinet. Cela
-devrait —
+devrait — suffire.
 
 Mais enfin, continuai-je, vous n'avez pas été ofliciellement prévenus?
 
@@ -1340,7 +1348,9 @@ perd la foi. J'ouvris, hélas, le dictionnaire de l'Académie, et quelle ne fut 
 mot oie. L'édition de 1878, la dernière, indique que l'oie
 est un oiseau. Mais elle indique aussi que ce mot sert
 également à désigner « les personnes fort sottes et fort
-— Il y a là, songeai-je, une exception probablement:
+— niaises ».
+
+Il y a là, songeai-je, une exception probablement:
 unique, mais en vérité bien déraisonnable!
 Afin de m'en assurer, je rouvris le volume à l'article
 grue et j'appris que la grue pouvait être, soit un oiseau,
@@ -1434,7 +1444,9 @@ politesse est un impôt que le sage acquitte avec plaisir,
 pour que les ombres qui passent sur sa vie intérieure
 ne lui fassent point de gestes hostiles et troublants.
 
-— Je ne saurais vous dire, cependant, que j'approuve,
+—
+
+Il continua Je ne saurais vous dire, cependant, que j'approuve,
 lostracisme de M. Octave Feuillet. Vous connaissez
 toute l'horreur que j'ai pour les façons de parler violentes et grossières. J'évite de les employer, parce
 qu'elles affaiblissent la pensée. Mais, malgré mes répugnances personnelles, j'aurais été, je crois, obligé de
@@ -1458,8 +1470,7 @@ inculpé devant un tribunal, le fauteur de cette injure
 pourrait répondre: « Ce que j'ai dit ne signifie rien.
 Consultez l'Académie; elle est muette. » Et vous
 avouerez, monsieur, qu'il serait naturel que le dictionnaire rédigé par l'Académie, corps officiellement
-reconnu, fit seul autorité devant les délégués officiels du
-de Littré? A celui de Larousse? Ces deux philologues
+reconnu, fit seul autorité devant les délégués officiels du gouvernement. Sinon, à quel glossaire recourir? A celui de Littré? A celui de Larousse? Ces deux philologues
 et polygraphes ont eu des opinions politiques et religieuses bien dangereusement avancées!
 J'avoue que le raisonnement de M. Bergeret m'avait
 paru fort. Cependant, au lieu de m'en tenir là, je décidai
@@ -1655,7 +1666,7 @@ de l'affaire Dreyfus, ou celles de laffaire Cuignet.
 Soyons sages et ne nous engageons qu'avec prudence. »
 La Locomotive, essayant de rassembler ses membres
 épars, fit entendre des bruits discordants. Elle finit par:
-— Et moi aussi, j'incarne à la fois la Chimère et le
+— prononcer Et moi aussi, j'incarne à la fois la Chimère et le
 Sphinx. de suis la preuve qu'il arrive toujours ce qui ne
 devait pas arriver. On avait toujours affirmé que je ne
 pouvais pas éclater, Alors j'ai été me mettre en plein
@@ -1702,7 +1713,7 @@ Arthur, les torpilleurs n'y arrivent pas. Cette machine-là est plus impertinent
 
 [p. 95] Quant au Concordat, il continuait à gémir que sa
 situation n'était pas tenable, et qu'il voulait s'en aller.
-— Je n'y comprends rien. Il n'y a pas de sphinx qui
+— Il disait Je n'y comprends rien. Il n'y a pas de sphinx qui
 ait jamais posé des énigmes plus ridicules que celles
 que j'ai à résoudre. Il n'y a pas de Chimère plus folle
 que celle qui me tourne autour des oreilles. Je n'ai
@@ -1785,7 +1796,9 @@ tombant dessus, à la vivacité habituelle de mon caractère; et je le regrette.
 tigres ne sont pas méchants! Ils sont très méchants, ils
 mangent des hommes, et même des buffles. J'en suis
 Ney sûr: j'ai vu des images où des tigres mangeaient des
-— Pendant le jour? fit le taureau, plein d'une impertinente ironie.
+— buffles!
+
+Pendant le jour? fit le taureau, plein d'une impertinente ironie.
 Je ne comprenais pas le sens de cette question. Le
 taureau daigna s'expliquer. — Sites congénères, continua-t-il, et ce sont les hommes
 que je veux dire, avaient la plus petite notion des lois
@@ -2021,8 +2034,10 @@ plus touchants:
 à À Séverine rendons les armes,
 Admirons ses moindres mots,
 Chérissons surtout ses larmes;
-: ï Ont des charmes,
+: Ses alarmes Ont des charmes,
 Y a pas mieux dans les journaux!
+
+Concours administratifs
 
 C'est un usage, consacré par le temps, et surtout la
 nécessité d'évincer des places les plus modestes les candidats qui ne pensent pas comme le gouvernement,
@@ -2518,7 +2533,11 @@ se rendre. Le général, homme expérimenté et plein de
 ressources, réfléchit un instant aux opportunités de la
 situation. Une inspiration subite Lui vint.:
 — Êtes-vous Colombiens? demanda-t-il à ses adversaires invisibles.
-— Alors, répondit le général, pourquoi diable nous
+—
+
+— Non, Vénézuéliens.
+
+Alors, répondit le général, pourquoi diable nous
 tirez-vous dessus, puisque vous n'êtes pas du pays?:
 Nous ne sommes qu'en guerre civile: il y a erreur!"
 Cinq hommes sortirent des feuilles vertes. C'était
@@ -2572,8 +2591,7 @@ Mais don Francisco Carvajal dit tout à coup:
 dont Lassouche et six actrices.
 — Lisez, au nom du ciel, lisez! s'écria le général
 Alvaro.
-Le colonel commença : — …
-y avait sur la scène un praticable haut de
+Le colonel commença : — … Il y avait sur la scène un praticable haut de
 trois mètres cinquante, représentant le grand escalier
 de l'Opéra. —
 Le grand escalier de l'Opéra! répéta le révolutionnaire Ostrapolski d'un ton rêveur. Et à ce nom
@@ -2645,8 +2663,7 @@ les yeux avec tristesse. Subitement, il sauta sur ses « deux pieds, et les yeux
 émotion était telle qu'il fut quelques minutes sans pouvoir parler.
 — Il y a encore, dit-il enfin, il y a encore une
 nouvelle française. Elle est grande! Cest une grande
-nouvelle ! ; —
-M. Labori a lâché M. Joseph Reinach, ou M. Joseph
+nouvelle ! ; — Et il lut M. Labori a lâché M. Joseph Reinach, ou M. Joseph
 Reinach a lâché M. Labori: on ne sait pas encore lequel
 des deux a lâché l'autre. Mais on croit que l'affaire
 Dreyfus va recommencer.
@@ -2811,8 +2828,7 @@ féminines.
 les journaux, 1904
 M. Paulin Costepierre, de l'Académie des inscriptions
 et belles-lettres, professeur au Collège de France, était
-un homme simple et bon. Le matin du 1° janvier, passant devant la loge de son concierge, il en ouvrit discrètement la porte et déposa un louis d'or tout neuf sue
-petite crédence qui se trouvait, juste à portée de sa
+un homme simple et bon. Le matin du 1° janvier, passant devant la loge de son concierge, il en ouvrit discrètement la porte et déposa un louis d'or tout neuf sue la petite crédence qui se trouvait, juste à portée de sa
 main, au-dessous des casiers destinés à recevoir les
 lettres des locataires. Il exprima en même temps quelques vœux courtois. Mais il les exprima en bredouillant ARTE
 . et les yeux baissés: timide et sincère, il ne savait pas
@@ -2899,8 +2915,7 @@ rouge! Courez à l'avertisseur, l'avertisseur des pompiers ! —
 pierre effaré. —
 Eh bien, j'y vais moi-même. Gardez la loge!
 Il partit en courant. M. Paulin Costepierre, de l'Académie des inscriptions et belles-lettres, professeur au
-Collège de France, était un homme simple et bon.
-garda la loge. 7550
+Collège de France, était un homme simple et bon. Il garda la loge. 7550
 Quelques minutes, par respect humain, il demeura
 sous le porche, montant la garde. Puis il eut froid. La
 bise cinglait, un courant d'air pernicieux le fit tousser.
@@ -2953,7 +2968,7 @@ L'unité de sa vie est rompue: c'est un grand malheur
 pour un homme de cinquante-trois ans.
 
 [p. 140] Cette situation, pleine d'angoisses et de délices, prit
-12088 0 per l'arrivée des pompiers. Le et
+12088 0 per l'arrivée des pompiers. Le véritable concierge
 les accompagnait. M. Paulin Costepierre était trop
 complètement hors de lui-même pour ne pas lui faire
 connaître, en quelques phrases hachées, les singuliers
@@ -2963,7 +2978,7 @@ vous? — Tout le temps, depuis trois semaines, répondit le
 concierge en soupirant. La publicité qu'on a donnée à
 certaines aventures a produit l'effet le plus imprévu:
 nous avons remplacé les tziganes. Je n'y tiens plus. Et
-TER Cest pourquoi, à mon grand regret, j'ai envoye MA
+TER Cest pourquoi, à mon grand regret, j'ai dû envoye MA
 
 [p. 141] la vérité sur l'Agrach et l'Agrachien
 La police a arrêté, aux environs; de
@@ -3117,7 +3132,7 @@ Personne ne le sait plus.
 (1) « Le Temps distille son noir venin contre la splendeur de la
 
 [p. 146] tot fous m'épouvantez! ige. Qui en eflet sait
-LA — Le concierge de l'École normale, peut-être, suggéra le greffier. On manda ce fonctionnaire. Il accourut.
+le grec! — Le concierge de l'École normale, peut-être, suggéra le greffier. On manda ce fonctionnaire. Il accourut.
 A la vue du prisonnier, il fit un geste de surprise; mais se contenant
 par un effort de volonté, il se pencha vers le juge d'instruction et lui dit à voix basse: - LEE
 Les — Pourquoi avez-vous arrêté M. Jaurès?
@@ -3154,8 +3169,7 @@ conseillers écoutés du peuple, entreprirent la réalisation
 [p. 148] d'un large programme de communisme libertaire. Dans
 la mémoire des Slaves, cette étonnante et brusque floraison de nouveautés prit un nom. Elle fut appelée « le
 grand printemps russe ». Aux Pâques, les hommes restés
-chrétiens disaient d'un air étrange: « Christ est ressuscité! » Et ceux qui ne croyaient point répondaient.
-souriant: « Oui, oui, il est né, enfin! Il est né! »
+chrétiens disaient d'un air étrange: « Christ est ressuscité! » Et ceux qui ne croyaient point répondaient. en souriant: « Oui, oui, il est né, enfin! Il est né! »
 Les mirs devinrent des syndicats agricoles. Les
 industries furent groupées également en vastes syndicats, miroirs démocratiques et démesurés des trusts de.
 ; l'Amérique du Nord. D'autres syndicats se formèrent
@@ -3359,8 +3373,7 @@ cœurs, monsieur, battraient plus fort.:
 — Ne m'appelez pas « monsieur », dit le voyageur;
 très modestement. Appelez-moi « camarade ».
 — Je n'oserai jamais, répliqua M. Léger, rendu:
-presque stupide par cette invitation inattendue. Et
-pensa: « Quelle imagination! Il se croit déjà dans un
+presque stupide par cette invitation inattendue. Et il pensa: « Quelle imagination! Il se croit déjà dans un
 bataillon de marche, à mes côtés, courant à la frontière.
 Cette ardeur est presque dangereuse. Nous n'en sommes
 pas encore là, et dans mon for intérieur, je suis d'avis
@@ -3379,7 +3392,8 @@ chouans et de vos chauffeurs. Et quand le peuple a
 écrivit au Temps.
 
 [p. 156] triomphé, on les retrouve, essayant de fuir, déguis ésen
-femmes, et cachant sur leur peau sale les bijoux qu'ils
+femmes, et cachant sur leur peau sale les bijoux qu'ils ont volés.
+
 Ce dernier fait, protesta M. Léger, malgré son.
 ï ÉVAArEL respect mêlé à cette heure d'un peu d'épouvante, me
 parait inventé. Je mai jamais entendu dire qu'un tel
@@ -3551,8 +3565,7 @@ la petite paroisse de Chatenay,
 près d'Étampes, a disparu depuis
 quinze jours. On pense qu'il à été
 assassiné, mais le cadavre reste à
-introuvable. Le Matin a lancé
-travers la campagne, entre Chatenay et Étampes, un dompteur
+introuvable. Le Matin a lancé à travers la campagne, entre Chatenay et Étampes, un dompteur
 qui tient une hyène en laisse. On
 compte sur le flair de cet animal « pour retrouver le cadavre.
 les journaux, 1906 &.
@@ -3571,7 +3584,7 @@ d'engager comme collaborateur, de ne la quitter ni jour
 ni nuit, et de tenir un registre exact et complet de ses
 
 exploits. Je vais maintenant publier heure par heure les
-dépêches de cet envoyé spécial: PCR
+dépêches de cet envoyé spécial: 20 août, 9 h. 10 du soir.
 « L'hyène ne travaille que la nuit. Elle vient de
 partir, entourée d'un immense concours de peuple. En
 laisse elle conduit un dompteur. »
@@ -3627,6 +3640,9 @@ plusieurs milliers de mètres au-dessus de la surface du
 sol, ne manqueront pas de se laisser tomber à terre
 comme une masse de plomb, s'ils aperçoivent quelque
 chose d'anormal. » «
+
+21 août, 2 h. 57 du matin.
+
 J'étais allé me coucher, accablé de fatigue. On vient"
 de me réveiller pour m'annoncer une grande nouvelle.
 Il est certain, me dit-on, que l'hyène a trouvé une piste.
@@ -3678,7 +3694,11 @@ d'un mage esquimau, et de Papus.
 « Le boa du sorcier dahoméen a déjà découvert une
 foule de choses: dix-neuf poules, plusieurs dindons,
 oies et canards, quelques lapins. Il gonfle à vue d'œil. »
-« Horrible malheur: le professeur Pickmann a été
+«
+
+II h. 23.
+
+Horrible malheur: le professeur Pickmann a été
 entièrement dévoré par l'hyène. »
 Ici s'arrêtent les dépêches de notre correspondant. La
 dernière nous inspira quelques doutes. L'hyène, animal
@@ -3794,7 +3814,7 @@ ARTICLE PREMIER. — Promulgation est faite, pour
 toute l'étendue de l'empire du Touât, de la Déclaration
 des Droits de l'Homme. Il y en a une de 1789, une. à
 
-de et une de 93, mais ça ne fait rien. Prenez celles
+de 91 et une de 93, mais ça ne fait rien. Prenez celles
 que vous voudrez. Nul ne pourra être poursuivi à
 raison de ses opinions politiques ou religieuses. En
 conséquence, toute allusion à l'existence de Dieu sera
@@ -4017,9 +4037,10 @@ Ces-gens-sont-très-i-gno-rants!
 
 Mais le roi Sisowath prenait goût aux honneurs.
 
-Et il ne comprit pas la sagesse du disciple de
+Et il ne comprit pas la sagesse du disciple de Confucius.
+
 Quelques mois plus tard, le résident supérieur du
-« Monsieur le gouverneur général,
+« Cambodge écrivait au gouverneur général d'Indo-Chine Monsieur le gouverneur général,
 
 « J'ai l'honneur de porter à votre connaissance que
 
@@ -4100,7 +4121,7 @@ des cahiers antérieurs.
 Dans les neuf volumes et brochure de nos cahiers
 antérieurs, nos cahiers ont publié:
 
-Domremy; les batailles; Rouen............. 10 »
+Marcel et Pierre Baudouin. — Jeanne d'Arc. Domremy; les batailles; Rouen............. 10 »
 
 Pierre DELOIRE. — de la cité socialiste....... »
 lo Pierre Baudouin. — Marcel, — premier dialogue de
@@ -4117,7 +4138,9 @@ Pour tous renseignements les plus complets sur ces
 
 Dans les douze cahiers de leur première série, année
 scolaire 1900, nos cahiers ont publié:
-— Charles Péguy. — Lettre du Provincial; Réponse au Provincial; le « Triomphe de la République ». — L'affaire Liebknecht. — Avant la première quinzaine prix actuel lo »
+—
+
+I-i. Charles Péguy. — Lettre du Provincial; Réponse au Provincial; le « Triomphe de la République ». — L'affaire Liebknecht. — Avant la première quinzaine prix actuel lo »
 1-2. — Du second Provincial. — Réponse provisoire.
 — La ne un du congrès socialiste national. —
 Travail des enfants. — Quinzaine....... prix actuel 12 »
@@ -4132,7 +4155,9 @@ Petite République sur l'affaire Dreyfus et le cas Millerand........ prix actuel
 Toujours de la grippe. — La dernière pose
 et la tenue du congres socialiste national. — Jérôme
 ET JEAN THARAUD. — la lumière......... prix actuel 9
-— Première annonce; Deuxième annonce. »
+—
+
+1-8. Première annonce; Deuxième annonce. »
 La même Consultation internationale. — JÉRÔME ET
 Jean Tharaud. — la lumière............ prix actuel 8 »
 1-9. — Charles Péguy. — Entre deux trains. — Rectifications. — Paul Lafargue. — Le Socialisme et les
@@ -4160,7 +4185,7 @@ scolaire 1900-1901, nos cahiers ont publié: » Il. — Charles Péguy. — Ajou
 
 —
 
-Charles Péguy. — Pour ma maison; Administration; Rectifications. — Jean Jaurès, — Le théâtre
+11-3. Charles Péguy. — Pour ma maison; Administration; Rectifications. — Jean Jaurès, — Le théâtre
 
 1-4. — HuBERT LAGARDELLE. — les Intellectuels
 devant le socialisme. — l'amnistie et les socialistes;
@@ -4173,7 +4198,11 @@ moi. — Contribution aux Preuves. — Lionel Landry.
 — Charles Péguy. — Administration; Cassecou; librairie des caMérs. — Pour et contre Diderot. ÉPUISÉ
 
 — Charles Péguy. — Procès-verbaux; commen-:
-taires. — Paul Mantoux, Charles Guieysse, — Intellectuels et socialisme. — André Bourgeois. — quatre FRE
+taires. — Paul Mantoux, Charles Guieysse, — Intellectuels et socialisme. — André Bourgeois. — quatre jours à Montceau prix actuel 8 »
+
+II-io. — Cahier d'annonces prix actuel 12 »
+
+II-ii.
 
 — Charles Péguy. — Compte rendu de mandat, trois exemplaires sans couverture, prix actuel.. 12
 
@@ -4181,7 +4210,9 @@ taires. — Paul Mantoux, Charles Guieysse, — Intellectuels et socialisme. —
 
 l'instituteur de village.................... prix actuel 12 »
 
-— Charles Péguy. — Librairie des cahiers. —
+—
+
+11-13. Charles Péguy. — Librairie des cahiers. —
 
 Georges Sorel. — quelques mots sur Proudhon......
 
@@ -4193,7 +4224,9 @@ Populaires. — Lionel Landry. — courrier de Chine. 1 »
 — Mémoires et dossiers pour les libertés du
 personnel enseignant en France: Préface du gérant;:
 
-— Interpellation Lavertujon; — le cas Jaurès; —
+— Interpellation Lavertujon; — le cas Jaurès; — Daniel Delafarge, — M. Brunetière historien; — attentats dans l'Yonne 1 »
+
+11-16. — Congrès socialiste internationsil Paris 1900 3 50
 
 Les ion qui étaient abonnées à la deuxième
 série de nos cahiers ont reçu pendant toute l'année scolaire 1900-1901, pour le prix de leur abonnement
@@ -4203,16 +4236,22 @@ deuxième série énoncés ci-dessus. Pour tous renseignements les plus complets
 
 Dans les vingt-et-an cahiers de leur troisième série,
 année scolaire 1901-1902, nos cahiers ont publié:
-— Charles Péguy. — compte rendu de congrès. 1 »
+—
+
+ni-i. Charles Péguy. — compte rendu de congrès. 1 »
 ÎIL-2. — Charles Guieysse. — Les Universités Populaires et le mouvement ouvrier................. 1 »
 ILI-3. — Georges Sorel. — De l'Église et de l'État,
-— JEAN JAuRÈs. — Etudes Socialistes....... —
+— fragments 1 »
+
+III-4. JEAN JAuRÈs. — Etudes Socialistes....... —
 JEAN HuGues. — la Grève. — trois actes... 1 »
 ILI-8. — BErNARD-LAZARE.— les Juifs en Roumanie. 2 »
 Il-10. — les Universités Populaires 1900-1901 Paris
 et banlieue........ 1 » III-11. — Romain Rolland. — le 14 Juillet, —action populaire, — action
 — Monographies. — Personnalités..........
-— Jérôme ET JEAN
+—
+
+III-13. Jérôme ET JEAN
 — Georges Sorel. — Socialismes nationaux...
 IU-15. — ANATOLE FRANCE. — Cahiers de la Quinzaine III-16. — Charles Péguy. — les élections............. 1 »
 ILl-17. — cahier de courriers. —Félicien Challaye. —
@@ -4220,7 +4259,9 @@ impressions sur la vie japonaise. — Edmond Bernus.—
 la Russie vue de la Vistule. — Jean Deck. — courrier
 de Finlande III-18. — Personnalités. — Monographies..........
 Hl-x9. — Pierre Quillard. — Pour l'Arménie... 3
-— Les Universités Populaires
+—
+
+III-20. Les Universités Populaires
 — Jean Deck. — Pour la Finlande.......... »
 Les personnes qui étaient abonnées à la troisième série
 de nos cahiers ont reçu pendant toute l'année scolaire
@@ -4230,15 +4271,25 @@ troisième série énoncés ci-dessus. Pour tous renseignements les plus complet
 
 Dans les vingt-deux cahiers de leur quatrième série,
 année scolaire 1902-1903, nos cahiers ont publié::
-— ANATOLE FRANCE. — l'affaire Crainque-
+—
+
+IV-i. ANATOLE FRANCE. — l'affaire Crainque-
 bille, — édition complète........................... ÉPUISÉ
-— Mosezzy. — l'aube fraternelle............
-— Charles Péguy. — de Jean Coste...........
+—
+
+IV-2. — Mosezzy. — l'aube fraternelle............
+— i »
+
+IV-3. Charles Péguy. — de Jean Coste...........
 — ANTONIN LAVERGNE. — la médaille.
 — la lettre de convocation.................................. —
 Textes et commentaires. — Emile Zola... 2
-— inventaire des cahiers...................
-— Villon, Tolstoi, Tharaud, Gillet. — cahier CAS ; »
+—
+
+IV-6. inventaire des cahiers...................
+— i »
+
+IV-7. Villon, Tolstoi, Tharaud, Gillet. — cahier CAS ; »
 —
 René Salomé. — Monsieur Matou et les circonstances de sa vie........ 2 IDR
 — almanach des cahiers pour l'an 1903... 1 »
@@ -4251,10 +4302,16 @@ IV-14. — Romain Rolland. — Le temps viendra. à
 Dagobert. — première chansonnée...................
 IV-16. — GABRIEL TRARIEUX. — les Vaincus.
 Joseph d'Arimathée. — rois actes..................
-— Affaire Dore — Débats parlemen-
+— Affaire Dore — Débats parlemen- — Intervention Jaurès 3 50
+
 IV-18. — Affaire Dreyfus. — Cahiers de la Quinzaine.— Débats parlementaires...........,........:.
-— GASTON RAPHAËL. — le Rhin allemand..
-1 » IV-20. — Affaire Dreyfus. — Cahiers de la Quinzaine. — reprise politique parlementaire..............
+— i »
+
+IV-19. GASTON RAPHAËL. — le Rhin allemand..
+1 » IV-20. — Affaire Dreyfus. — Cahiers de la Quinzaine. — reprise politique parlementaire.............. 2 »
+
+IV-21. — Edgar Quinet 2 »
+
 1V-22. — Maurice KAuN.— courriers de Macédoine 2 »
 Les personnes qui étaient abonnées à la quatrième
 série de nos cahiers ont reçu pendant toute l'année
@@ -4271,19 +4328,31 @@ scolaire 1903-1904, nos cahiers ont publié:
 
 — Paul Dupuy. — la vie d'Évariste Galois.. 2
 
-— GEORGES CLEMENCEAU. — Discours pour la liberté 2 »
+—
+
+V-3. — le monument de Renan 2 »
+
+V-4. — Romain Rolland. — Le Théâtre du Peuple. 3 50
+
+V-5. GEORGES CLEMENCEAU. — Discours pour la liberté 2 »
 
 —
 
-Daniel Halévy. — Histoire de quatre ans,
+V-6. Daniel Halévy. — Histoire de quatre ans,
 
 — Henri Michel.— Notes sur la Hollande et sur;
 l'intimité. — Henri Lebeau, Jérôme et Jean Tharaud. —
 
-— Roman RoLLaND. — Jean-Christophe. —
+— Moines de l'Athos 2 »
+
+V-8. — Dr. Karl Brunnemann. — Maximilien Robespierre, 2 »
+
+V-9. — Roman RoLLaND. — Jean-Christophe. —
 la seule édition complète. — I. —l'aube.. prix actuel 5 »
 
-— Romain Rolland. — Jean-Christophe, —
+—
+
+V-io. Romain Rolland. — Jean-Christophe, —
 la seule édition complète. — II. — le matin.........
 
 — M.M.MANGASARIAN. — Le monde sans Dieu
@@ -4297,7 +4366,11 @@ Emile Moselly. — Jean des Brebis ou le
 livre de la misère prix actuel 5 » V-16. — le congrès de Dresde, — édition Gaston
 Raphaël
 
-— Louis Ménard. — Prologue d'une Révo-
+— 4 »
+
+V-17. — François Porche. — à chaque jour 2 »
+
+V-18. Louis Ménard. — Prologue d'une Révo-
 
 Les personnes qui étaient abonnées à la cinquième
 série de nos cahiers ont reçu pendant toute l'année scolaire 1903-1904, pour le prix de leur abonnement
@@ -4308,10 +4381,20 @@ cinquième série énoncés ci-dessus. Pour tous renseignements les plus complet
 Dans les dix-sept cahiers de leur sixième série, année
 scolaire 1904-1905, nos cahiers ont publié:
 VI-r. — Charles Péguy. — Texte sans commentaires. — Catalogue analytique sommaire, — 19001904, — de nos cinq premières séries................ 5 »
-— ALexis BERTRAND. — L'égalité devant l'instruction, — crise de l'enseignement................. 2
-— ISRAËL ZANGwILL. — Chad Gadya !........ »
 —
-Raou ALLIER. — L'enseignement primaire des indigènes à Madagasoar...............
+
+VI-2. ALexis BERTRAND. — L'égalité devant l'instruction, — crise de l'enseignement................. 2
+— ISRAËL ZANGwILL. — Chad Gadya !........ »
+— 2 »
+
+VI-4. — Raou ALLIER. — L'enseignement primaire des indigènes à Madagasoar............... 3 00
+
+VI-5. — Le testament politique de "Waldeck-Rousseau 3 50
+
+VI-6. — Élie Éberlin; Georges Delahache. — juifs russes 2 »
+
+VI-7. — Porche; Gillet; Txiahaud. — les primitifs français; contes de la Vierge 20 »
+
 VIS. — ROMAIN ROLLAND. — Jean-Christophe.
 la seule édition complète. — III. — L'adolescent...
 — Textes formant dossier. — La délation aux:
@@ -4333,7 +4416,9 @@ les dix-sept cahiers de cette sixième série
 
 Dans les dix-neuf cahiers de leur septième série,
 année scolaire 1905-1906, nos cahiers ont publié:
-— Charles Péguy. — petit index alphabétique du catalogue analytique sommaire et table
+—
+
+VU-i. Charles Péguy. — petit index alphabétique du catalogue analytique sommaire et table
 analytique très sommaire de la sixième série....... 1 »
 VIi-2. — Charles Richet. — La paix et la guerre 1 »
 — CHarLes PÉGuy. — notre patrie.......... 1 »
@@ -4341,13 +4426,18 @@ VII-7. — CHaRLes PÉGUY. — les suppliants parallèles. — FRANÇoIs PorcHé
 — AnDRÉ SPIRE. — et vous riez............. ».
 l'enseignement supérieur en France. —1.........
 DE es me Ne doute au
-à l'enseignement supérieur en France. —Il...... 3
+à l'enseignement supérieur en France. I 2 »
+
+VII-io. — Jérôme et Jean Thauaud, — les frères ennemis 2 »
+
+VII-ii. — Ferdinand Lot. — De la situation faite à l'enseignement supérieur en France. — II 3
 — GABRIEL TRARIEUX. — Les Vaincus. »
 VII-15. — les cahiers d'Arnold Scherer......... 2 »
 VII-16. — Pierre Mille, Félicien Challaye. — les
 deux Congo a » VII-17. — JEAN SCHLUMBERGER. — Heureux qui
 VII-18. — RomaIN RoLLAND. — Vies des hommes
-illustres. — la vie de Michel-Ange. — I.— la lutte.. épuisé VII-19. — Émile Moselly. — les retours. — Les
+illustres. — la vie de Michel-Ange. — I.— la lutte.. épuisé VII-19. — Émile Moselly. — les retours. — Les haleurs, le soldat 2 »
+
 Les personnes qui étaient abonnées à la septième série
 de nos cahiers ont reçu pendant toute l'année scolaire
 1905-1906, pour le prix de leur abonnement ordinaire, à leur date, généralement et régulièrement de
@@ -4372,6 +4462,9 @@ VIll-10. — EDMOND BERNUS. — Polonais et Prussiens, — Charles-Marie Garnier
 exactions de la germanisation prussienne. — I...... 2 »
 Vili-12. — EDMOND BERNUS. — Polonais et Prussiens, — de la résistance du peuple polonais aux
 . exactions de la germanisation prussienne. — IL.... 2 »
+
+VIII-ii. — Jérôme et Jean Tharaud, — Bar-Cochebas, — notre honneur 2 »
+
 VIIL-14. — EDMOND BERNUS. — Polonais et Prussiens, — de la résistance du peuple polonais aux
 exactions de la germanisation prussienne. — IIL.... 2
 CnARLES-MARIE GARNIER.— les sonnets de »

@@ -104,7 +104,7 @@ de fidélité que par excès d'indépendance.
 renseignements circonstanciés dans Philippe Berthelot,
 Louis Ménard et son œuvre, étude précédée du
 portrait et d'un autographe de Louis Ménard, accompagnée de deux reproductions de tableaux et suivie de
-pages choisies, un volume de 316 pages, le:
+pages choisies, un volume in-18 de 316 pages, le:
 dernier païen, Louis Ménard, l'homme, l'œuvre, pages
 choisies, poésie, variétés littéraires, dialogues philosophiques, rêveries historiques, symbolique des religions,
 problèmes sociaux, état actuel des croyances, chez
@@ -425,8 +425,7 @@ pouvait plus cacher. Des banquets réformistes s'organisèrent dans toute la Fra
 et, au milieu de cette effervescence de l'opposition
 dynastique, le parti républicain se tenait dans l'ombre;
 cependant on perdit peu à peu l'habitude de porter la
-santé du roi dans ces banquets; parfois même des
-la fois le ministère et ceux qui avaient provoqué une
+santé du roi dans ces banquets; parfois même des discours franchement démocratiques épouvantèrent à la fois le ministère et ceux qui avaient provoqué une
 réaction contre lui.
 Ce fut alors que les banquets commencèrent à inspirer
 au gouvernement des craintes sérieuses. La dernière
@@ -523,7 +522,7 @@ monarchie.
 Le Peuple ne se laissa pas non plus arrêter par les
 tergiversations de ses représentants. Dans la matinée
 du mardi 22, des groupes nombreux d'ouvriers se répandirent sur les boulevards et dans les environs des Champs-Elysées. A dix heures, des étudiants, au
-! réunissent sur les quais à un cortège de plus de deux
+! nombre de 150, partent de la place du Panthéon et se réunissent sur les quais à un cortège de plus de deux
 mille ouvriers descendus des faubourgs. La colonne se
 dirige, par la rue Saint-Honoré, vers la place de la:
 Madeleine, aux cris de Vive la réforme! à bas
@@ -697,13 +696,13 @@ dans la ville, et partout la bourgeoisie libérale l'accueillit avec le même en
 
 [p. 16] démocrates se montrèrent moins faciles à satisfaire. Le
 comité électoral démocratique rédigea la pétition
-suivante :
+suivante : Considérant
 
 Que l'application de l'armée à la compression des
 troubles civils est attentatoire à la dignité d'un Peuple
 libre et à la moralité de l'armée elle-même;
 
-négation permanente de la liberté;
+Qu'il y a là renversement de l'ordre véritable et négation permanente de la liberté;
 
 Que le recours à la force seule est un crime contre
 le droit;
@@ -865,7 +864,9 @@ respect pour la propriété, qu'il comprenait la sainteté
 
 de sa cause.
 
-[p. 23] Efforts suprêmes de la royauté. — La duchesse d'Orléans
+[p. 23] CHAPITRE III
+
+Efforts suprêmes de la royauté. — La duchesse d'Orléans
 à la chambre. — Dupin parle en faveur de la régence. —
 Marie et Crémieux demandent un gouvernement provisoire. — Discours d'Odilon Barrot. — Impuissance de
 l'opposition.
@@ -890,7 +891,9 @@ d'Orléans. »
 
 [p. 24] Les députés du centre répondent à ces paroles
 par les cris de: « Vive la régence! vive le comte de
-« Messieurs, continue M. Dupin, vos acclamations, si
+« Paris! »
+
+Messieurs, continue M. Dupin, vos acclamations, si
 précieuses pour le nouveau roi et pour madame la
 régente, ne sont pas les premières qui l'auront saluée;
 elle a traversé à pied les Tuileries et la place de la
@@ -1095,8 +1098,7 @@ les noms des membres proposés du gouvernement provisoire. Enfin Dupont (de l'Eu
 entendre quelques noms : Arago, Lamartine, Dupont
 (de l'Eure), Crémieux.… À
 — Il faut qu'on sache, crie un homme du Peuple, que
-le Peuple ne veut pas de la royauté. La République!
-immédiatement, disent d'autres voix. Assis!
+le Peuple ne veut pas de la royauté. La République! Délibérons immédiatement, disent d'autres voix. Assis!
 assis! prenons la place des vendus, des ventrus, des
 corrompus.
 Le Peuple prend place sur les bancs restés vides.
@@ -1128,7 +1130,9 @@ Enfin la foule commence à diminuer. On se dirige
 
 vers l'Hôtel-de-Ville, et bientôt la salle est complètement
 
-[p. 33] Première proclamation. — Distribution des Ministères. —
+[p. 33] CHAPITRE IV
+
+Première proclamation. — Distribution des Ministères. —
 Le Peuple impose la République au Gouvernement provisoire.
 Composition hétérogène de ce gouvernement. — Trois
 partis hostiles. — La police républicaine.
@@ -1158,7 +1162,9 @@ dans Paris:
 Un gouvernement provisoire vient d'être installé;
 il est composé, par la volonté du Peuple, des citoyens:
 Arago, à
-« Marie,
+« Louis Blanc,
+
+Marie,
 « Lamartine,
 « Flocon,
 « Marrast,
@@ -1196,8 +1202,7 @@ département de la police les noms des victimes de leur
 dévouement à la chose publique, afin qu'il soit pourvu
 aux besoins les plus pressants.
 
-« Fait à Paris, en l'hôtel de la préfecture de police, le
-février 1848. «
+« Fait à Paris, en l'hôtel de la préfecture de police, le 24 février 1848. «
 
 Les délégués au département de la police,
 « CAUSSIDIÈRE et SOBRIER. »
@@ -1250,9 +1255,11 @@ départements, dans la séance du 24 février, est investi
 MM. Dupont (de l'Eure),
 Lamartine,
 Crémieux,
-Arago (de l'Institut),;
-Marie, «
+Arago (de l'Institut),; Ledru-Rollin, Garnier-Pagès, Marie, «
 Ce gouvernement a pour secrétaires:
+
+MM. Armand Marrast, Louis Blanc,
+
 Ferdinand Flocon,
 et Albert.
 
@@ -1279,8 +1286,7 @@ nation par elle-même; la liberté, l'égalité et la fraternité pour principe;
 d'ordre, voilà le gouvernement démocratique que la
 France se doit à elle-même et que nos efforts sauront
 lui assurer.:
-« Dupont (de l'Eure), LAMARTINE,
-MARIE, ARAGO, membres du gouvernement provisoire.
+« Dupont (de l'Eure), LAMARTINE, Crémieux, Ledru-Rollin, Garnier-Pagès, MARIE, ARAGO, membres du gouvernement provisoire.
 a Armand Marrast, Louis Blanc, secrétaires. »
 On remarque que dans cette proclamation le Gouvernement provisoire est formé exclusivement d'anciens
 députés qui appuient leur nomination sur un vote de la
@@ -1546,7 +1552,7 @@ serait pour lui le résultat de la Révolution qu'il avait (
 faite. Bien des réformes étaient indispensables, des
 citoyens isolés en avaient indiqué quelques-unes;
 ainsi on voyait sur les murs de Paris l'affiche suivante;
-avec la signature de Sobrier. À
+avec la signature de Sobrier. PROGRAMME DU PEUPLE FRANÇAIS
 « Liberté, Égalité, Fraternité.
 « Solidarité des Peuples.!
 « Aimons-nous comme des
@@ -1560,9 +1566,7 @@ de fournir du travail, et au besoin un minimum à tous
 
 « 3° Despotisme à jamais désarmé par la transformation de l'armée en régiments industriels propres à la
 fois à la défense du territoire et à l'exécution des
-grands travaux de la République.
-
-pour tous.
+grands travaux de la République. 4° Education publique, égale, gratuite, obligatoire pour tous.
 
 « 5° Les caisses d'épargne, capital mort, seront vivifiées par le travail: le Peuple, qui produit toutes les
 richesses, est assez riche pour être son banquier.
@@ -1571,7 +1575,9 @@ richesses, est assez riche pour être son banquier.
 
 « 7° Liberté absolue de tous les moyens de communiquer la pensée.
 
-« 9° Impôt proportionnel sur les forces employées
+« 8° Impôt progressif.
+
+9° Impôt proportionnel sur les forces employées
 dans l'industrie.
 
 « 10° Garantie du partage loyal des bénéfices entre le
@@ -1766,7 +1772,7 @@ empêcha les chrétiens de s'assembler au grand jour,
 ils descendirent dans les catacombes: les clubs fermés
 deviennent les sociétés secrètes.
 
-[p. 57] CHAPITRE
+[p. 57] CHAPITRE VI
 
 Établissement de la République dans les départements. —
 Les Commissaires de Ledru-Rollin.
@@ -1938,8 +1944,7 @@ ressources à un impôt exceptionnel. Une addition de
 45 centimes par franc au montant des quatre contributions directes fut décrétée pour l'année 1848. Cet impôt
 pesait surtout sur les petits propriétaires des cam- » pagnes, dont les terres sont en général grevées
 d'hypothèques. Le mécontentement fut universel; pour
-les paysans, assez indifférents, en général, aux questions politiques, la République, c'était l'impôt des
-centimes.
+les paysans, assez indifférents, en général, aux questions politiques, la République, c'était l'impôt des 45 centimes.
 C'est au milieu de ces dispositions des esprits que
 devaient avoir lieu les élections pour l'Assemblée
 
@@ -2089,7 +2094,7 @@ l'exemple de l'union, de l'unité, de la confiance et de la
 fermeté, et l'ordre sera solide comme la liberté, et la
 République triomphera. »
 
-Ce conseil d'union et de concorde donné au [p. 69] Gouvertine qui, la veille, dans une réponse aux délégués d'un
+Ce conseil d'union et de concorde donné au [p. 69] nement provisoire s'adressait particulièrement à Lamartine qui, la veille, dans une réponse aux délégués d'un
 club réactionnaire, avait paru désapprouver les actes
 de Ledru-Rollin. D'ailleurs, les divisions qui existaient
 au sein du gouvernement n'étaient un secret pour personne. La coterie bourgeoise qui formait la majorité de
@@ -2207,8 +2212,7 @@ clubs. On lança dans le public une pièce trouvée, disait-on, dans les papiers
 contenant des révélations sur les anciennes sociétés
 secrètes; on attribua cette note à Blanqui; vraie ou
 fausse, elle devait le perdre aux yeux de son parti lui-même. Dès lors l'influence du plus actif des chefs de la
-démocratie fut momentanément annulée, et le Gouvernement provisoire put éluder toutes ses promesses du
-Mars.
+démocratie fut momentanément annulée, et le Gouvernement provisoire put éluder toutes ses promesses du 17 Mars.
 
 On se contenta de reculer les élections de la garde
 nationale de quelques jours. Quant à celles de l'Assemblée nationale, elles furent également reculées d'un
@@ -2303,7 +2307,9 @@ gouvernement. Grâce aux clubs, l'esprit démocratique
 avait pénétré dans les masses: leur influence fut combattue par une conspiration réactionnaire qui aboutit à
 un coup de théâtre.
 
-[p. 77] Complot réactionnaire du 16 avril. — Le rappel battu dans
+[p. 77] CHAPITRE VIII
+
+Complot réactionnaire du 16 avril. — Le rappel battu dans
 tout Paris. — Cris de mort contre les communistes. —
 Enthousiasme de la bourgeoisie pour Lamartine. — Les
 ouvriers reçus par Louis Blanc à l''Hôtel-de-Ville.
@@ -2663,7 +2669,9 @@ terreurs des pouvoirs oppressifs s'étaient dissipées en
 voyant les progrès de la réaction en France; on avait
 cru à une révolution sérieuse, tout se bornait à un changement de cabinet.
 
-[p. 91] Réunion de l'Assemblée nationale. — Acclamation unanime de la République. — Le Gouvernement provisoire
+[p. 91] CHAPITRE IX
+
+Réunion de l'Assemblée nationale. — Acclamation unanime de la République. — Le Gouvernement provisoire
 rend ses comptes. — On lui vote des remercîments. —
 Protestation de Barbès.
 
@@ -2721,7 +2729,9 @@ France. «
 
 La République que veut la France a pour devise:
 
-« Au nom de la patrie, l'Assemblée conjure tous les
+« Liberté, Égalité, Fraternité.
+
+Au nom de la patrie, l'Assemblée conjure tous les
 Français de toutes les opinions d'oublier d'anciens ressentiments, de ne plus former qu'une seule famille. Le
 jour qui réunit les représentants du Peuple est pour
 
@@ -3521,8 +3531,7 @@ leur résistance. On proposa de former un nouveau
 4 gouvernement provisoire; plusieurs listes de noms
 
 [p. 120] furent lues à la tribune au milieu du bruit. Enfin le;
-Peuple sortit de la salle en tumulte, en criant:
-l'Hôtel-de-Ville! On voulut entraîner Barbès; il résista
+Peuple sortit de la salle en tumulte, en criant: A l'Hôtel-de-Ville! On voulut entraîner Barbès; il résista
 longtemps. Mais ses amis étaient compromis; il leur
 fallait un chef: il était digne de lui de se dévouer au
 danger de ce rôle. Albert fut également porté par le
@@ -3650,13 +3659,13 @@ pas y avoir de la haine.
 — Quant à moi, je n'ai aucun sentiment de haine à
 l'égard de ceux qui ne partagent pas mes opinions.
 — À la question!
-— voici: je jure par tout ce qu'il y a de plus
+— M'y voici: je jure par tout ce qu'il y a de plus
 sacré que je n'ai absolument rien fait pour conduire le
 
 [p. 124] Peuple ici, bien que je partage complètement les sentiments que le Peuple a manifestés.. »
 Une explosion de cris: à l'ordre! se fait entendre:
 
-« J'ai toujours été l'homme du droit: je défie qu'on
+« Louis Blanc continue J'ai toujours été l'homme du droit: je défie qu'on
 cite un mot de moi qui soit un appel à la violence. Hier,
 comme tout le monde, j'avais entendu parler de cette
 manifestation, et je l'ai déplorée; et je l'ai dit à plusieurs de mes amis, que je suis bien aise de trouver
@@ -3830,8 +3839,7 @@ avoir beaucoup fait; mais le lendemain, un représentant
 nommé Isambert, proposa d'abolir tous les clubs sans
 à La commission entoura l'Assemblée de troupes; mais
 elle eut beau multiplier les canons et les baïonnettes,
-elle fut encore distancée. Pendant sa panique du
-l'Assemblée avait appelé à son secours tous les gardes
+elle fut encore distancée. Pendant sa panique du 15, l'Assemblée avait appelé à son secours tous les gardes
 nationaux de la banlieue; cet appel au fédéralisme fut
 à entendu; il en vint des départements les plus reculés:
 en route, ils apprenaient que Paris était parfaitement
@@ -3924,7 +3932,9 @@ L'Assemblée n'était pas encore assez sûre de sa force
 pour m'être pas touchée d'un tel argument; elle repoussa l'autorisation des poursuites, mais seulement à
 une majorité de 32 voix. C'était partie remise.
 
-[p. 135] Lois contre les attroupements. — Nouvelles élections. —
+[p. 135] CHAPITRE XIV
+
+Lois contre les attroupements. — Nouvelles élections. —
 Importance donnée à M. Louis Bonaparte par les maladresses de la Commission exécutive.
 Efforts des Républicains pour empêcher une insurrection.
 — Manœuvres des royalistes pour rendre la lutte inévitable. — Rôle équivoque de la Commission exécutive.
@@ -4182,7 +4192,7 @@ célibataires de dix-sept à vingt-cinq ans.
 
 Cette mesure monstrueuse fut le signal de l'insurrection.
 
-[p. 145] CHAPITRE
+[p. 145] CHAPITRE XV
 
 Conférence entre Marie et les délégués des ateliers nationaux. — Préparatifs de la Commission exécutive. —
 
@@ -4428,7 +4438,7 @@ et non une grande artère. — Note des éditeurs.
 (2) C'était alors et uniquement la rue actuelle de Strasbourg, sans
 la gare de l'Est, ni l'énorme ouverture du boulevard de Strasbourg. Elle allait du faubourg Saint-Martin au faubourg Saint-Denis, qu'elle rejoignait au point où celui-ci est aujourd'hui traversé par la trouée du boulevard Magenta. — Note des éditeurs.
 
-[p. 153] Dans la cité, sur le parvis Notre-Dame, combat
+[p. 153] Dans la cité, sur le parvis Notre-Dame, (1)un combat
 de trois heures s'engagea entre le Peuple et la troupe
 
 aidée de la garde mobile, dont une partie, dit-on, passa
@@ -4456,12 +4466,16 @@ par dire qu'il n'a pas à répondre à des hommes qui
 « Nous en élevions ensemble en 1832, lui répondit-on. Vous ne vous souvenez donc plus du cloître Saint-Merry? »
 
 La rue Saint-Jacques (3) et toutes les rues avoisinantes
-: Alors très resserré entre l'ancien Hôtel-Dieu, du côté de la
+:
+
+(1) Alors très resserré entre l'ancien Hôtel-Dieu, du côté de la
 Seine, et un quartier très dense à petites rues étroites qui couvrait
 l'emplacement actuel du nouvel Hôtel-Dieu et de la caserne de la
 Cité. — Note des éditeurs.
 (2) Aujourd'hui quartiers des cinquième, quatorzième et treizième.
 (3) La partie basse qui subsiste encore entre la Seine et le boulevard Saint-Germain, et celle qui va de la rue Soufflot à la rue
+
+153 ix.
 
 [p. 154] étaient barricadées dans toute leur étendue, ainsi que
 la rue de la Harpe, (x) jusqu'au pont Saint-Michel;
@@ -4552,7 +4566,7 @@ meuble et la muraille, échappa miraculeusement à la
 
 mort.
 
-[p. 157] CHAPITRE
+[p. 157] CHAPITRE XVI
 
 Journée du 24 juin. — Proclamation de l'état de siége et de
 la dictature militaire. — Suppression des journaux.
@@ -4940,7 +4954,7 @@ corps à coups de baïonnettes et de crosses de fusils.
 
 À ce moment deux représentants se trouvaient “4
 
-(1) Alors pont suspendu. — Note des éditeurs. Es
+(1) Alors pont suspendu. — Note des éditeurs. (2) Il
 
 ; n'était pas à la même place que le pont actuel du même
 
@@ -5146,8 +5160,7 @@ Dans ce fait, qui ne flétrit en rien l'honneur de l'immense majorité des insur
 
 tout un peuple, la main des partis royalistes se montrait d'une manière flagrante.
 
-L'Assemblée ne tint aucun compte de ces rapports.
-lui aurait fallu remonter jusqu'à des chefs bien connus
+L'Assemblée ne tint aucun compte de ces rapports. Il lui aurait fallu remonter jusqu'à des chefs bien connus
 du parti légitimiste, qui fréquentaient assidûment le
 club des ateliers nationaux quelques jours avant l'insurrection et avaient fait des propositions à divers chefs
 
@@ -5245,7 +5258,7 @@ C'est là l'origine de cette histoire de dragons mutilés
 que les journaux royalistes colportèrent le lendemain.
 Citons comme contraste la conduite des gardes mobiles
 qui jetèrent leurs prisonniers pieds et poings liés dans
-le canal du Temple. La ligne parvint à faire cesser ces
+le canal du Temple. La ligne parvint à faire cesser ces noyades.
 
 Le Marais et le faubourg du Temple furent dans la
 soirée au pouvoir des troupes. Les soldats, les gardes
@@ -5736,7 +5749,7 @@ Vous ignoriez le sort qu'ils gardaient à vos frères,
 L'ivresse des vainqueurs, leurs rires insultants, Et la sanglante orgie, et les froides colères;
 Frères, dormez en paix: vous êtes morts à temps.
 
-[p. 197] CHAPITRE
+[p. 197] CHAPITRE XIX
 
 Suites de l'insurrection. — Récompenses données aux
 vainqueurs. — Dénonciations, perquisitions et arrestations. — Prisonniers fusillés dans les maisons, les rues
@@ -5904,7 +5917,7 @@ bord de l'eau. De tous les prisonniers, ce furent ceux-là
 qui souffrirent le plus. On leur donna du pain et de
 l'eau, mais en quantité si insuflisante, que quelques-uns burent leur urine. L'air méphytique et irrespirable
 de ce caveau forçait les prisonniers à s'approcher des
-soupiraux pour chercher un peu d'air. Alors les sentinelles tiraient par les lucarnes. IL en avait un qui
+soupiraux pour chercher un peu d'air. Alors les sentinelles tiraient par les lucarnes. IL y en avait un qui
 racontait qu'il avait été pris au moment où il allait
 chercher un médecin pour sa femme, surprise par les
 douleurs de l'enfantement; songeant qu'il l'avait laissée
@@ -6567,7 +6580,7 @@ place, sinon à la pitié et au remords, du moins à la
 crainte incessante d'inévitables représailles. Les journaux de la réaction rêvent chaque jour de complots
 imaginaires: c'est le commencement de l'expiation.
 L'armée est dégoûtée et mécontente. Au lieu d'une glorieuse guerre de propagande, les soldats n'ont en
-perspective qu'un métier de gendarmes ou de
+perspective qu'un métier de gendarmes ou de bourreaux.
 
 Quant au Peuple, il ne confond pas, il est vrai, la
 République avec les vampires qui la saignent et les
@@ -6900,7 +6913,7 @@ Qui tournez sans remords vos armes parricides
 Contre vos frères enchaînés,
 Et vous, vils trafiquants, race basse et rampante,
 Qui, dans ces jours maudits, alliez
-Soûlant d'or et de vin la horde rugissante
+Soûlant d'or et de vin la horde rugissante Des égorgeurs stipendiés,
 Loin d'ici! vous souillez l'air pur de la patrie.
 Déjà terrible et menaçant,
 Le peuple est là qui veille: oh! fuyez, qu'il oublie
@@ -6924,7 +6937,7 @@ chapitres VII et VIII;
 
 Le feuilleton du 8 janvier commence avec les mots
 suivants: Les attaques de la Commission exécutive
-contre Louis Bonaparte. qui se trouvent dans le
+contre Louis Bonaparte. qui se trouvent dans le chapitre XIV.
 
 Tous les chapitres qui suivent furent jugés délictueux.
 
@@ -6949,6 +6962,8 @@ adresser au plus tôt leurs renseignements au bureau du
 Peuplé.
 
 Salut et fraternité.
+
+Louis Ménard.
 
 Le Peuple du 25 mars publie la lettre suivante:
 
@@ -6979,6 +6994,8 @@ comme moi aux fusillades. Que fera-t-il alors?
 
 Salut et fraternité.
 
+Louis Ménard.
+
 [p. 244] Dans le supplément au Peuple du lundi 2 avril 1849
 Louis Ménard publia l'article suivant:
 Les poursuites dont quelques parties de mon livré sont
@@ -7008,7 +7025,7 @@ M. Edmond Adam croyait donc qu'un massacre était organisé contre les habitants
 [p. 245] un expédient pour les sauver? Je n'ai rien dit d'aussi violent dans mon livre. On devrait bien poursuivre M. Edmond
 Adam.
 
-qu'on voulait fusiller; il s'y opposa en disant qu'on pourrait en obtenir des renseignemens. Que dites-vous du
+M. Berryer (page 231) vit rue Saint-Fiacre deux hommes qu'on voulait fusiller; il s'y opposa en disant qu'on pourrait en obtenir des renseignemens. Que dites-vous du
 motif?
 
 M. Deguise, chirurgien en chef de la garde nationale
@@ -7206,7 +7223,7 @@ vainqueurs fusillaient les leurs.
 
 La Démocratie du 1* juillet raconte l'assassinat de
 
-Laroche dans une maison rue de la Nation; elle rapporte
+Laroche dans une maison rue de la Nation; (1) elle rapporte
 
 l'assassinat de deux parlementaires du Peuple, dont l'un
 
@@ -7334,7 +7351,7 @@ répéter: Rendez-moi mon fils! Alors on lui tira un coup
 de fusil; il répétait: Rendez-moi mon fils! Un second coup
 lui fracassa l'épaule: Rendez-moi mon fils! Et la cervelle
 du pauvre vieillard jaillit sur ses voisins. M. Cazavant
-cite comme témoins MM. Martin, concierge, rue Grangeaux-Belles, Larroque, même adresse, Thomas, gazier, rue
+cite comme témoins MM. Martin, concierge, rue Grangeaux-Belles, Larroque, même adresse, Thomas, gazier, rue Bichat, 1 ou 2.
 
 M. E. Foucaud, rue Corbeau, 2, m'a adressé une lettre de
 M. Durier, dont le père a reçu 14 coups de feu et trois
@@ -7366,8 +7383,7 @@ M. Samson, rue de la Ferme de Grenelle, 1; (1) M. Devis,
 rue Feydeau, 6; M. Turmel, condamné par les conseils de
 guerre, détenu à Sainte-Pélagie; (2) M. A. Jamard, rue Beaubourg, 23, m'ont également écrit des lettres ou plutôt des
 mémoires très détaillés sur ces faits. On peut aussi consulter MM. Dinaumare, 62, faubourg Saint-Denis; Arrivet,
-rue Saint-Denis, 383, et Lacoste, rue du Croissant,
-Tous ces citoyens sont des victimes échappées au massacre.
+rue Saint-Denis, 383, et Lacoste, rue du Croissant, 8. Tous ces citoyens sont des victimes échappées au massacre.
 
 Les fusillades des Tuileries et du Carrousel sont le fait le
 plus odieux et le mieux attesté des journées de Juin. Le
@@ -7586,7 +7602,7 @@ Bourdonnais, comprise entre le quai de la Mégisserie et la rue de
 Rivoli. — Note des éditeurs.
 (2) Dans le faubourg, près de la rue Saint-Maur. — Note des éditeurs.
 
-Partie de la rue Saint-Sauveur actuellement comprise entre la
+(3) Partie de la rue Saint-Sauveur actuellement comprise entre la
 rue Montorgueil et la rue Montmartre. La rue Saint-Sauveur n'allait
 en 1848 que de la rue Saint-Denis à la rue Montorgueil. — Note des'
 
@@ -7703,8 +7719,7 @@ l'un d'eux et demande grâce par pitié pour sa femme et ses
 deux enfans; mais les deux autres le tirèrent par les bras
 et le tuèrent, et celui à qui il demandait grâce l'acheva.
 
-M. Gourse, rue du Cygne, 17, m'écrit que, le dimanche
-un des prisonniers du Luxembourg, ayant voulu ouvrir la
+M. Gourse, rue du Cygne, 17, m'écrit que, le dimanche 25, un des prisonniers du Luxembourg, ayant voulu ouvrir la
 fenêtre pour prendre l'air, fut atteint d'une balle par un factionnaire. Il mourut laissant un père de 80 ans. Le lundi,
 M. Gourse vit, sur le quai de l'Hôtel-de-Ville, vingt à vingt-cinq mobiles traîner un malheureux puis le faire tomber et:
 lui décharger leurs armes dans le dos. Ils traînèrent ensuite son corps à l'eau. Sur le quai, une femme poussait des
@@ -7743,8 +7758,7 @@ dans un bateau de blanchisseuses, avaient servi de point de
 mire à des mobiles qui tiraient sur eux comme à la cible;
 : on voyait ces malheureux aller et venir tout éperdus, supplier et crier, et puis tomber. M. Abel Agogué offre des
 témoins oculaires pour tous ces faits: il cite notamment
-M. Millet, marchand de meubles, rue de Charenton,
-M. Fossard, marchand de meubles, rue Traversière-Saint-Antoine.
+M. Millet, marchand de meubles, rue de Charenton, 72; M. Fossard, marchand de meubles, rue Traversière-Saint-Antoine.
 M. Couderc, ex-lieutenant du 4° bataillon 9° légion, condamné par le conseil de guerre, ex-chef d'escouade des ateliers nationaux, m'a écrit que le 23, sa brigade se rendant
 sans armes au rendez-vous pour la paie, reçut une décharge
 de la garde nationale, dans la rue des Nonaïindières. (1) Le
@@ -7770,8 +7784,7 @@ fort d''Ivry, dans une citerne de dix-sept mètres de profondeur, et nomme l'ofl
 par les ouvertures; le lendemain sept hommes étaient fous;
 l'un d'eux fut fusillé.
 
-Madame C. Collard, faubourg Saint-Denis, 21, étant le
-dans le faubourg Saint-Denis, 104, vit un convoi d'une
+Madame C. Collard, faubourg Saint-Denis, 21, étant le 26 dans le faubourg Saint-Denis, 104, vit un convoi d'une
 centaine de prisonniers conduits dans la cour de Saint-Lazare, puis trois décharges retentirent; elle cite comme
 témoins mesdames Danjou et Dietrick. Madame Danjou, faubourg Saint-Denis, 104 bis, m'a écrit le même fait. M. Gibert,
 
@@ -7788,7 +7801,7 @@ ceux qui étaient le plus déchirés se trouvait celui de
 Laroche, fusillé dans une allée, dont la tête était hachée à
 coups de baïonnette.;
 
-faubourg Saint-Martin, 98, m'écrit que trois hommes ont
+M. Serre, faubourg Saint-Denis, 182, demeurant en juin faubourg Saint-Martin, 98, m'écrit que trois hommes ont
 été fusillés le 25 dans la caserne Saint-Martin; que le maire
 et le colonel de la 5° légion se sont empressés de faire
 cesser ce massacre. Les trois cadavres ont été portés criblés de balles à l'hôpital Saint-Louis.
@@ -7826,6 +7839,8 @@ Je ne puis remplir tout le journal, je m'arrête pour
 
 aujourd'hui.
 
+LOUIS MÉXARD.
+
 Dans l'exemplaire du Prologue d'une Révolution qui
 appartient à la Bibliothèque de l'Institut, nous avons
 trouvé la lettre manuscrite suivante:
@@ -7850,7 +7865,7 @@ une bonne action.
 Je dois d'abord vous dire qui je suis afin de vous renseigner sur les antécédents de mon fils.
 J'habite depuis quarante ans le onzième (1) arrondt
 où je suis propriétaire de plusieurs maisons pour lesquelles je paye plus de 1.500 fr. d'impôt foncier; Depuis
-quarante ans, j'ai été constamment libraire, de
+quarante ans, j'ai été constamment libraire, md de
 papiers en gros et Banquier ou plutôt escompteur; les renseignements que vous pouvez avoir sur moi sont faciles;
 
 ma position indique assez que je ne suis pas, que je ne puis
@@ -7901,7 +7916,7 @@ jugement étant très rapproché, vous me rendriez service, en
 
 vous réunissant avec d'autres jurés pour cette entrevue.
 
-est très vraisemblable que cette lettre fut copiée à
+Il est très vraisemblable que cette lettre fut copiée à
 plusieurs exemplaires et envoyée à chacun des jurés.
 La signature seule semble autographe.
 
@@ -8034,8 +8049,16 @@ L. Ménard et G. Duchêne furent condamnés, le premier à trois ans, le second 
 PAGES
 
 Notre catalogue analytique sommaire
-de la couverture
-Avertissement, notre collaborateur Émile Buré
+de la couverture 2
+
+Avertissement, notre collaborateur Émile Buré Il
+
+M. Maxime Vuillaume iv
+
+Louis Ménard vi
+
+Daniel Halévy. — Louis Ménard vu
+
 Renommée, ignorance ; notoriété singulière ;
 ni un amuseur, ni un maître; un curieux des
 choses de l'esprit; apprécié de ces seuls curieux

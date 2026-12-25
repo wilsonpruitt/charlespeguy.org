@@ -11,6 +11,9 @@ Pour ou contre le socialisme. La préparation du congrès socialiste national
 
 Les journaux du jeudi 23 novembre publiaient le discours prononcé par Anatole France à l'inauguration de
 l'Emancipation, université populaire du quinzième arrondissement
+
+LA LIBERTÉ PAR L'ÉTUDE (1)
+
 Citoyennes et citoyens,
 L'association que nous inaugurons aujourd'hui
 est formée pour l'étude. C'est un groupe d'hommes
@@ -183,8 +186,7 @@ Puis il s'arrêta et se remit en lampadaire au bord
 du trottoir.
 Après quoi M. Bergeret dit à sa fille
 — Je viens de commettre une mauvaise action
-je viens de faire l'aumône. En donnant deux sous
-Clopinel, j'ai goûté la joie honteuse d'humilier mon
+je viens de faire l'aumône. En donnant deux sous à Clopinel, j'ai goûté la joie honteuse d'humilier mon
 semblable, j'ai consenti le pacte odieux qui assure
 au fort sa puissance et au faible sa faiblesse, j'ai
 scellé de mon sceau l'antique iniquité, j'ai contribué
@@ -256,8 +258,7 @@ Benoît Malon la charité du genre humain? La charité véritable, c'est le don 
 de l'âme qui se penche comme un vase plein de
 nard précieux et qui se répand en bienfaits, c'est
 Michel-Ange peignant la chapelle Sixtine ou les
-députés à l'Assemblée nationale dans la nuit du
-Août, c'est le don répandu dans sa plénitude heureuse, l'argent coulant pêle-mêle avec l'amour et la
+députés à l'Assemblée nationale dans la nuit du 4 Août, c'est le don répandu dans sa plénitude heureuse, l'argent coulant pêle-mêle avec l'amour et la
 pensée. Nous n'avons rien en propre que nous-mêmes. On ne donne vraiment que quand on donne
 son travail, son âme, son génie. Et cette offrande
 magnifique de tout soi à tous les hommes enrichit
@@ -300,8 +301,7 @@ moins féroces quand ils sont moins misérables, que
 les progrès de l'industrie déterminent à la longue
 quelque adoucissement dans les mœurs, et je tiens
 d'un botaniste que l'aubépine transportée d'un terrain sec en un sol gras y change ses épines en
-fleurs. —
-Vois-tu? tu es optimiste, papa! Je le savais
+fleurs. — A Vois-tu? tu es optimiste, papa! Je le savais
 bien, s'écria Pauline en s'arrêtant au milieu du
 trottoir pour fixer un moment sur son père le
 regard de ses yeux gris d'aube, pleins de lumière
@@ -436,8 +436,7 @@ trésors, les biens individuels dont jouissent les plus
 riches d'entre nous sont encore peu de chose en
 comparaison de ceux qui appartiennent [p. 19] indistinetement à tous les hommes. Et dans notre société
 même, ne vois-tu pas que les biens les plus doux ou
-les plus splendides, routes, fleuves, forêts autrefois
-tous? Aucun riche ne possède plus que moi ce vieux
+les plus splendides, routes, fleuves, forêts autrefois royales, bibliothèques, musées, appartiennent à tous? Aucun riche ne possède plus que moi ce vieux
 chène de Fontainebleau ou ce tableau du Louvre.
 Et ils sont plus à moi qu'au riche si je sais mieux
 les voir. La propriété collective qu'on redoute
@@ -682,11 +681,10 @@ fit ses études au collège de Castres. A dix-sept ans il
 vint à Paris, au Collège Sainte-Barbe, d'où il suivait les
 cours du Lycée Louis-le-Grand. Il fut reçu en 1878 à
 l'École Normale avec le numéro 1. Il en sortit agrégé
-de philosophie en Il fut deux ans professeur de
+de philosophie en 1881. Il fut deux ans professeur de
 philosophie au Lycée d'Albi, au chef-lieu de son département natal. Puis il fut deux ans maître de conférences
 de philosophie à la Faculté des Lettres de Toulouse,
-dans la capitale de tout ce midi. Ainsi entré dans [p. 30] l'Université, il ne quitta sa chaire que pour siéger une première fois à la Chambre, comme député du Tarn, en
-et il ne quitta son siège, n'ayant pas été réélu,
+dans la capitale de tout ce midi. Ainsi entré dans [p. 30] l'Université, il ne quitta sa chaire que pour siéger une première fois à la Chambre, comme député du Tarn, en 1885, et il ne quitta son siège, n'ayant pas été réélu,
 que pour continuer, en 1889, son enseignement. Il fut
 alors chargé d'un cours complémentaire de philosophie
 à la Faculté des Lettres de Toulouse. Il devint bientôt
@@ -736,7 +734,7 @@ comment et pourquoi il pourrait bien ne pas devenir
 socialiste, ne pas avoir au moins la pensée socialiste.
 Et quand la pensée est devenue socialiste, la rudesse
 
-(1) Action Socialiste, première série. Avant-Propos, pages et vu.
+(1) Action Socialiste, première série. Avant-Propos, pages vi et vu.
 — Société nouvelle de librairie et d'édition, 17, rue Cujas, Paris,
 
 [p. 32] des événements, l'âpreté des résistances, l'insolence de
@@ -837,8 +835,7 @@ malgré soi le grand orateur. Ceux qui l'avaient une fois
 entendu ne pouvaient l'oublier. Il montait à la tribune,
 Il était si plein de sa pensée que les premières phrases
 paraissaient venir mal, comme trop bourrées. Puis la
-lourde et robuste puissance de sa pensée commençait
-se mouvoir dans la force d'abord un peu grinçante et
+lourde et robuste puissance de sa pensée commençait à se mouvoir dans la force d'abord un peu grinçante et
 
 [p. 36] dans la puissance un peu sourde de sa parole, qui prenait aux entrailles. Alors il dominait, d'autant plus maître
 que la foule avait été plus houleuse, d'autant plus large
@@ -898,7 +895,8 @@ qualités se confondaient en lui. Loin que cette largeur
 et cette universalité affaiblit sa force révolutionnaire, il
 y puisait au contraire les éléments premiers de sa conviction, il y trouvait les puissantes bases de son assurance, de sa robustesse, de sa solidité vigoureuse, montrant ainsi que l'étroitesse de la pensée n'est nullement
 nécessaire à la vigueur de l'action, que la petitesse des
-vues n'est pas le gage nécessaire de la solidité. Des
+vues n'est pas le gage nécessaire de la solidité. Des haines vigoureuses
+
 Que doit donner le vice aux âmes vertueuses,
 il n'avait gardé que la vigueur. Quoi qu'il en ait dit
 parfois, et quoi qu'il en ait voulu croire, il ignorait
@@ -1131,7 +1129,7 @@ lente histoire de la patience paysanne: « Toujours,
 depuis dix-huit siècles, sous la discipline des grands
 domaines gallo-romains, sous la hiérarchie de la pro-
 
-(1) Action Socialiste, première série, pages 225 et
+(1) Action Socialiste, première série, pages 225 et 226.
 
 (2) Action Socialiste, première série, pages 227 et
 
@@ -1157,8 +1155,7 @@ bon, je ne crains pas de le dire à cette tribune, il est
 bon que pendant des années, sur leurs champs étroits, les
 paysans aient pâti par l'effet de phénomènes écono-
 
-(1) Discours prononcé à la Chambre des Députés sur la crise agricole, ses causes et ses remèdes; première partie, prononcée le
-juin 1897 : Détresse paysanne.
+(1) Discours prononcé à la Chambre des Députés sur la crise agricole, ses causes et ses remèdes; première partie, prononcée le 19 juin 1897 : Détresse paysanne.
 
 [p. 48] iniques lointains et vastes; trop longtemps le paysan
 s'était enfermé dans un individualisme étroit et aveugle;
@@ -1366,7 +1363,8 @@ grecque. Il avait défendu ces indépendances non seulement contre la tyrannie d
 contre les complices du Sultan rouge, contre la politique
 néfaste de M. Hanotaux, contre les violences allemandes,
 contre les duplicités russes, contre l'oppression de la
-(1) Action Socialiste, première série, pages 454 et
+(1) Action Socialiste, première série, pages 454 et 455.
+
 (2) Action Socialiste, première série, pages 470 et
 
 [p. 55] finance cosmopolite: « J'ai bien le droit de dire que le
@@ -1425,8 +1423,7 @@ que les socialistes français y intervinssent?
 Il y était intervenu de sa personne alors qu'il était
 encore député. Il avait apporté à Émile Zola, devant la
 
-(1) Cette note, communiquée assez tard dans la soirée du 30 août
-ne fut généralement connue que le lendemain matin.
+(1) Cette note, communiquée assez tard dans la soirée du 30 août 1898, ne fut généralement connue que le lendemain matin.
 
 [p. 57] Cour d'Assises de la Seine, son témoignage de citoyen
 libre... « Pourquoi des citoyens comme M. Zola, comme
@@ -1519,7 +1516,7 @@ sur lui, malgré toutes les injures et toutes les menaces,
 je crois que ce pays aura encore la franchise de la
 lumière et de la vérité. Mais si la vérité devait être
 vaincue, il vaut mieux être vaincu avec elle que de se
-faire le complice de toutes ces équivoques et de tous ces
+faire le complice de toutes ces équivoques et de tous ces abaissements! » (1)
 
 Les camarades parlementaires de Jaurès avaient en
 effet suivi avec les plus grandes hésitations le commencement de sa campagne dreyfusiste. Sur une cinquantaine au moins de socialistes et de soi-disant tels, inscrits ou non au groupe socialiste de la Chambre, une
@@ -1958,7 +1955,7 @@ croyance; ils se bornent à dire: « Nous avons trop parlé, » taisons-nous. Si
 PRÉPARATION DU CONGRÈS » » [p. 77] Il est trop tard, et on ne trompera plus personne. Si
 une partie de la bourgeoisie, pour sauver ses privilèges,
 se ralliait autour du Vatican, essayait de s'abriter sous
-le voile hypocrite d'une religion contrefaite, elle ne retarderait pas d'une minute sa disparition: elle aurait seulement déshonoré son agonie. » Seulement, nous pouvons juger d'avance, nous pouvons pressentir assurément ce que serait demain notre
+le voile hypocrite d'une religion contrefaite, elle ne retarderait pas d'une minute sa disparition: elle aurait seulement déshonoré son agonie. » Seulement, nous pouvons juger d'avance, nous pouvons A'ons pressentir assurément ce que serait demain notre
 enseignement public sous la discipline cléricale restaurée et sous cette douce médication papale dont
 M. d'Hulst nous donnait tout à l'heure une application
 particulièrement atténuée. Oui, on n'essaierait pas d'obtenir du peuple, ni de ses maîtres, ni de ses enfants,
@@ -2031,7 +2028,7 @@ bercement où, quand nous voulions nous faire sincèrement pessimistes, nous pou
 (2) Action Socialiste, première série, page 285.
 
 [p. 80] de trente ans pour avoir parfait la révolution sociale.
-Qui nous eût dit alors qu'un jour viendrait où les conquêtes préalables de la simple Révolution française
+Qui nous eût dit alors qu'un jour viendrait où les con- conquêtes préalables de la simple Révolution française
 bourgeoise et politique seraient aussi gravement mena-?
 cées, sous la raillerie hautaine et aigrement courtoise
 des arrivistes bourgeois et prétendus socialistes. Un
@@ -2114,7 +2111,9 @@ on y a de goût, et parce que plus j'allais, plus je me
 rendais compte que mon portrait devenait infidèle. Je
 l'avais commencé sincèrement; je le continuais infidèlement. La trahison s'accroissait insensiblement. Je
 
-— Voilà une étrange aventure. Il est incontestable
+— m'arrêtai.
+
+Voilà une étrange aventure. Il est incontestable
 que Jaurès refuserait de s'avouer dans l'image que vous
 nous avez donnée de lui. Et moi-même je ne le reconnais
 pas exactement. Cependant votre histoire est faite pour
@@ -2445,8 +2444,7 @@ comme les généralités aux commandements de la loi
 
 morale, en particulier à la loi de vérité. On nomme
 aristocratiques ou mieux oligarchiques les théories de
-ceux qui veulent soustraire quelques personnalités
-légalité de la loi morale. N'instituons aucune oligarchie au cœur de la cité socialiste.
+ceux qui veulent soustraire quelques personnalités à légalité de la loi morale. N'instituons aucune oligarchie au cœur de la cité socialiste.
 
 Nous sommes ainsi conduits à nous poser la question
 universelle: pouvons-nous et devons-nous, par une opération volontaire et factice, réaliser prématurément et
@@ -2555,6 +2553,8 @@ Courage, et comptez sur nous tous.
 
 De tout cœur,
 
+Calixte Gamelle
+
 Lettre du citoyen Delesalle
 Lille, le 15 juillet 1899,
 Cabinet des adjoints
@@ -2575,8 +2575,7 @@ vous — après vous plutôt — et dans la mesure de mes
 
 Ne me faites pas cette injure.
 
-Je crois n'avoir été dupe de personne en m''associant
-votre admirable campagne, sans cesser un instant mes
+Je crois n'avoir été dupe de personne en m''associant à votre admirable campagne, sans cesser un instant mes
 efforts de propagande collectiviste.
 
 Si c'était à refaire, je le ferais encore; car c'était à mon
@@ -2603,7 +2602,7 @@ confraternité socialiste. DELESALLE,
 Adjoint au maire de Lille
 Démission de Henri Turot
 
-Prière d'insérer la déclaration suivante
+Saint-Briac, 16 juillet, 2 h. 10 soir. Prière d'insérer la déclaration suivante
 « En désaccord avec les signataires du manifeste et ne
 pouvant pas m'associer à une flétrissure adressée à des
 amis que j'aime, que j'estime, et dont je partage les opinions, je crois de mon devoir de donner ma démission de
@@ -2760,7 +2759,7 @@ c'est aussi leur impression que je vous communique.
 
 Recevez, mon cher Guesde, l'assurance de mon dévouement,
 
-Député de l'Aude
+D' Ferroul, Député de l'Aude
 
 Les démissions Paris, 17 juillet 1899, Mon cher Landrin, Je vous prie de transmettre au Comité révolutionnaire
 central ma démission de membre du Parti socialiste révolutionnaire.
@@ -2881,7 +2880,11 @@ Bien entendu, je n'ai point voulu dans cet article attaquer
 personne, je ne fais que répondre aux articles de ceux avec
 lesquels j'ai mené jusqu'alors le bon combat.
 
-Et la Petite République publiait cette réponse de
+Coûtant
+
+Et la Petite République publiait cette réponse de Gérault-Richard à Coûtant:
+
+ÉMANCIPONS-NOUS
 
 Coutant répond copieusement à la courte ligne de l'article de Jaurès qui le concernait. On verra par sa lettre
 qu'il ramène tout le débat à l'entrée de Millerand dans le
@@ -3160,6 +3163,8 @@ un sentiment de discipline.
 
 A vous, respectueusement et bien affectueusement dévoué.
 
+Maxence Roldes
+
 La Petite République du vendredi 21 publiait les
 
 protestations et communications suivantes
@@ -3200,7 +3205,7 @@ ceux que le manifeste frappait d'excommunication, non sans
 affirmer que l'excommunicâtion ne serait pas sans appel, et qu'au
 jour inévitable où tout le prolétariat socialiste serait appelé à se
 prononcer entre deux conceptions de combat de classe, l'une
-étriquée, inexacte, l'autre — telle que Jaurès l'a si remarquablement définie dans l'article « La lutte de classe » — plus haute,
+étriquée, inexacte, l'autre — telle que Jaurès l'a si remarquablement définie dans l'article « La lutte de classe » — y plus haute,
 plus vivante, plus vraie, la minorité d'aujourd'hui se changerait en
 puissante majorité.
 
@@ -3467,6 +3472,9 @@ Raymond LAVIGNE
 
 La Petite République du dimanche 23 publiait la
 Lettre du citoyen Ferrero, député
+
+Toulon, 20 juillet 1899,
+
 Mon cher Gérault-Richard,
 
 Je viens d'adresser à Guesde la lettre ci-jointe. Les travailleurs qui nous ont donné mission de défendre leurs
@@ -3475,6 +3483,8 @@ ne peut surgir des spéculations des philosophes, mais de la
 réalité des faits.
 
 Bien cordialement à vous, Prosper FERRERO
+
+Toulon, 20 juillet 1899, Cher citoyen Guesde,
 
 Ma lettre vient un peu tard, mais je la crois nécessaire.
 
@@ -3550,9 +3560,9 @@ M. Mesureur. — Monsieur Cadenat, voulez-vous me permettre un mot?.. Lorsque j'
 du commerce, j'ai fait appliquer la loi. /Très bien! très
 bien! à gauche)
 
-CADENAT.— Eh bien, monsieur Mesureur, il y a un autre
+M. CADENAT.— Eh bien, monsieur Mesureur, il y a un autre
 
-de nos collègues qui fut aussi ministre du commerce et savez-vous ce qu'il me disait hier? « Moi-même j'ai voulu faire appliquer la loi; j'ai même fait dresser des procès-verbaux
+de nos collègues qui fut aussi ministre du commerce et savez-vous ce qu'il me disait hier? « Moi-même j'ai voulu faire ai)- appliquer la loi; j'ai même fait dresser des procès-verbaux
 contre les industriels qui ne s'y conformaient pas, mais —
 ajouta-t-il — savez-vous ce qui est arrivé? C'est que les préfets se sont arrangés pour faire acquitter les industriels
 par les tribunaux. » /Exclamations et rires sur divers bancs)
@@ -3572,6 +3582,9 @@ M. Louis Ricarp (Seine-Inférieure). — Le ministre dont
 parle M. Cadenat n'est pas un ancien ministre du commerce,
 c'est un ancien ministre de la justice.
 M. CADENAT. — Qu'importe? Le résultat est le même. /On
+
+rit)
+
 M. Louis Ricarp (Seine-Inférieure). — Hier, en effet, dans
 la salle des Pas-Perdus, parlant de la loi de 1892, je soutenais
 la thèse qui a été brillamment défendue à la tribune par le
@@ -3637,7 +3650,10 @@ voulu certifier vous-même, j'aurais évité de l'apporter à la
 [p. 126] tribune. Mais, par le raisonnement que vous avez tenu, vos
 paroles ont pu convaincre une vingtaine de collègues qui
 les ont entendues. Dans tous les cas, je ne vous avais pas
-nommé, vous pouviez ne pas vous nommer vous-même,
+nommé, vous pouviez ne pas vous nommer vous-même, (Rires)
+
+M. Louis Ricard (Seine-Inférieure). — Ah si! (Nouveaux rires)
+
 M. CADENAT. — Ou plutôt, si vous voulez, vous n'étiez
 pas visé, puisque je parlais d'un ancien ministre du commerce et que vous étiez ministre de la justice. /On rit)
 M. Louis Ricard (Seine-Inférieure). — Jamais je ne contredis en public ce que j'ai pu dire en particulier.
@@ -3699,8 +3715,7 @@ bien! très bien! à l'extrême gauche)
 Un père de famille a deux enfants: l'un d'eux est
 condamné dans le procès des anarchistes espagnols à Montjuich, pendant que l'autre, le cadet, fait son service militaire. Ce père de famille, âgé de soixante ans, après quarante ans de résidence à Marseille, est expulsé par suite de
 
-l'application de vos lois scélérates. /Applaudissements
-l'extrême gauche)
+l'application de vos lois scélérates. /Applaudissements à l'extrême gauche)
 
 Croiriez-vous que j'aie obtenu justice lorsque j'ai demandé aux ministres qui se sont succédé sur les bancs du
 Gouvernement depuis deux ans de faire revenir en France
@@ -3780,16 +3795,17 @@ M. ÉnouarD VAILLANT. — L'amendement que j'ai déposé
 hier comprend dans son 1” la disposition que je viens
 de lire.
 
-LE PRÉSIDENT DE LA COMMISSION. — Elle a trait à l'article
+M. LE PRÉSIDENT DE LA COMMISSION. — Elle a trait à l'article 2.
 
-devais évidemment chercher, par un amendement, à réduire
+M. Edouard Vaillant. — La disjonction étant votée, je devais évidemment chercher, par un amendement, à réduire
 au minimum les effets nuisibles de cette disjonction.
 
 M. [p. 130] LE PRÉSIDENT DE LA COMMISSION. — J'en appelle à vous-même, monsieur Vaillant. Il faut respecter la décision de la
 Chambre.
 M. Walter. — Respectez aussi le droit de l'orateur,
 monsieur Ferry.
-ÉpouarD VAILLANT. — Je respecte la décision de la
+
+M. ÉpouarD VAILLANT. — Je respecte la décision de la
 Chambre.
 Vous voulez maintenant porter la durée de la journée de
 travail de l'enfant de dix à onze heures. Pour que ce travail
@@ -3874,7 +3890,8 @@ La Chambre des députés n'a pas adopté.
 SCRUTIN RECTIFIÉ
 Nombre des votants 482
 Majorité absolue 242
-Pour l'adoption Contre
+Pour l'adoption 70
+Contre
 La Chambre des députés n'a pas adopté.
 Ont voté contre les citoyens Colliard, Jourde, Labussière et Pierre
 Vaux.
@@ -4281,7 +4298,7 @@ Nombre des votants," CENTRE ASS
 La Chambre des députés n'a pas adopté.
 Tous les citoyens ont voté pour.
 Ce cahier est composé par des ouvriers syndiqués
-Suresnes. — Imprimerie G.-A. RicHarD C!*, 9, rue du Pont. — 1950
+Suresnes. — Imprimerie G.-A. RicHarD & C!*, 9, rue du Pont. — 1950
 
 qui nous servirions utilement des abonnements éventuels
 ou des abonnements gratuits payés d'ailleurs
@@ -4293,12 +4310,10 @@ communication, c'est-à-dire que nous donnons à chacun
 des deux le nom et l'adresse de la personne — qui reçoit
 
 l'abonnement payé, — qui paye l'abonnement reçu.
-Ce troisième cahier vaut 1 fr.
-Nous vendons l'exemplaire au prix marqué: nous
+Ce troisième cahier vaut 1 fr. 50. Nous vendons l'exemplaire au prix marqué: nous
 vendons pour la propagande
 
-Administration et rédaction le lundi et le jeudi, de
-heures à 7 heures. — Envoyer toute la correspondance à M. Charles Péguy. 19, rue des Fossés-Saint-Jacques.
+Administration et rédaction le lundi et le jeudi, de 2 heures à 7 heures. — Envoyer toute la correspondance à M. Charles Péguy. 19, rue des Fossés-Saint-Jacques.
 
 Nous publions vraiment notre état de situation: nous
 avons tiré ce troisième cahier à Soo exemplaires
@@ -4319,8 +4334,7 @@ situation financière à la fin du mois précédent.
 Au 31 janvier les souscriptions mensuelles régulières, les souscriptions extraordinaires, les abonnements fermes et les abonnements gratuits payés
 d'ailleurs nous avaient donné..... 1,580 fr.
 la même date le premier établissement et l'établissement des deux premiers cahiers nous avaient coûté... 2,140 fr.
-Nos recettes montaient donc à
-de nos dépenses.
+Nos recettes montaient donc à 73 °/o de nos dépenses.
 Nous avions donc à cette date un
 égal environ à 27 de nos -dépenses.
 Pour établir l'équilibre, il ne dépend plus de nous de

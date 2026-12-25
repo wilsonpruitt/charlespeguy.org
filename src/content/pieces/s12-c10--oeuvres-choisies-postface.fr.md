@@ -16,15 +16,15 @@ J'étais bien incapable d'établir ce livre moi-même. L'ami et le confident de 
 
 Et quiconque l'aura lu en demeurera saisi.
 
-Il a su, il a admirablement évité le grand danger de ces sortes d'entreprises, qui est d'émietter, de vouloir donner de tout, par amitié, par amitiés particulières, de faire des éminentements, et finalement d'arriver à grand peine à constituer à grands frais une (pauvre) flotte d'échantillons. Révérence gardée, nous avons fait comme ce ministre de la marine que nous avons enfin. Nous nous sommes proposé de constituer une flotte homogène et une flotte de haut bord. Quelques puissantes unités, (je parle de celles de M. Delcassé), bien carrées, bien rangées à leur bord de la cinq, par divisions, par escadres. Bien alignées. Le convoi lui-même, en bon ensemble, non entier, la flotte coupée selon cette ordonnance quintuple qui n'a pas été constituée en cinq et investie comme la haute, comme la grande ordonnance classique, tragique (et comique) française.
+Il a su, il a admirablement évité le grand danger de ces sortes d'entreprises, qui est d'émietter, de vouloir donner de tout, par amitié, par amitiés particulières, de faire des éminentements, et finalement d'arriver à grand peine à constituer à grands frais une (pauvre) flotte d'échantillons. Révérence gardée, nous avons fait comme ce ministre de la marine que nous avons enfin. Nous nous sommes proposé de constituer une flotte homogène et une flotte de haut bord. Quelques puissantes unités, (je parle de celles de M. Delcassé), bien carrées, bien rangées à leur bord à trois ou à cinq, par divisions, par escadres. Bien alignées. Le convoi lui-même, en bon ensemble, en non entier, la flotte coupée selon cette ordonnance quintuple qui n'a pas été constituée en cinq et investie comme la haute, comme la grande ordonnance classique, tragique (et comique) française.
 
-Aussi le simple énoncé de ces cinq actes, de ces cinq parties permettra-t-il de voir d'un regard ce qu'est le livre. Première partie, *portraits d'hommes*. Deuxième partie, *philosophie et méthode.* Troisième partie, *la chronique et l'histoire.* Quatrième partie, *les tragiques.* Cinquième partie, *la mort, la misère, le mystère de la charité de Jeanne d'Arc.* Telle est cette ordonnance classique même et ordonnamcement. C'est dans le tragique, dans le comique, et comme dans le classique et comme dans le français et comme dans le tragique et comme dans le comique, on voit tout de suite où l'on est, où l'on va, de quoi on parle.
+Aussi le simple énoncé de ces cinq actes, de ces cinq parties permettra-t-il de voir d'un regard ce qu'est le livre. Première partie, *portraits d'hommes*. Deuxième partie, *philosophie et méthode.* Troisième partie, *la chronique et l'histoire.* Quatrième partie, *les tragiques.* Cinquième partie, *la mort, la misère, le mystère de la charité de Jeanne d'Arc.* Telle est cette ordonnance quintuple, cet ordonnancement. C'est l'ordonnance classique même et ordonnamcement. C'est dans le tragique, dans le comique, et comme dans le classique et comme dans le français et comme dans le tragique et comme dans le comique, on voit tout de suite où l'on est, où l'on va, de quoi on parle.
 
 [p. 151] On voit ce que ça veut dire et notamment, (si j'ai le droit de le dire), qu'il s'agit bien ici d'un livre et que ce n'est pas seulement un volume.
 
 Nous avons été impitoyables, et l'on m'a rendu généralement cette justice que j'ai été plus impitoyable que les autres. Nous avons coupé tout ce qui ne tenait pas. Nulles tendresses particulières, les plus légitimes, les plus authentiques, n'ont été respectées. N'ont été sauvées, je puis me vanter qu'il n'y a pas dans tout le volume un seul plan incliné; ni une seule dégradation. Je me vante qu'il n'y a pas dans tout le volume un *morceau* qui ne commence et qui ne finisse en falaise.
 
-Dans le tissu même du livre, dans le texte je n'ai pas besoin de dire que nous n'avons rien tripoté. Il ne s'agissait point de faire des morceaux comme on fait des morceaux d'une *poterie*: en tapant dessus. Si on vent bien me passer la grossièreté de le dire, l'opération était un peu plus délicate. Nous n'avons jamais procédé que par abrasement et décantation. Il s'agissait de désarticuler. Il ne s'agissait point de *faire des morceaux.* Il s'agissait de retrouver dans le texte, et quelquefois (et souvent) sous le texte les véritables anciens membres, anciennement faits, primitivement faits, les membres réels, les membres naturels, les membres antérieurs, antérieurement faits, les membres premiers, les membres éléments de ces organismes et de ces organisations. Nous avons donc résolu, nous avons délié, nous avons [p. 152] essentiellement désarticulé. Nous avons peut-être dépecé. Nous n'avons jamais scié ni cassé. A quel point, avec quel bonheur Pesloüan a réussi à obtenir ainsi des *membres,* à deviner, à découvrir, à saisir, isoler), trouver), à configurer pour ainsi dire des membres en mouvement, des membres comme cinématiques et dynamiques dans des textes qui couraient, c'est ce qui saute aux yeux par le simple énoncé de ces membres mêmes, de ces quarante-trois chapitres, par la table, c'est ce qui saute aux yeux dans la table-sommaire du livre comme nous la donnons ci-après.
+Dans le tissu même du livre, dans le texte je n'ai pas besoin de dire que nous n'avons rien tripoté. Il ne s'agissait point de faire des morceaux comme on fait des morceaux d'une *poterie*: en tapant dessus. Si on vent bien me passer la grossièreté de le dire, l'opération était un peu plus délicate. Nous n'avons jamais procédé que par abrasement et décantation. Il s'agissait de désarticuler. Il ne s'agissait point de *faire des morceaux.* Il s'agissait de retrouver dans le texte, et quelquefois (et souvent) sous le texte les véritables anciens membres, anciennement faits, primitivement faits, les membres réels, les membres naturels, les membres antérieurs, antérieurement faits, les membres premiers, les membres éléments de ces organismes et de ces organisations. Nous avons donc résolu, nous avons délié, nous avons [p. 152] essentiellement désarticulé. Nous avons peut-être dépecé. Nous n'avons jamais scié ni cassé. A quel point, avec quel bonheur Pesloüan a réussi à obtenir ainsi des *membres,* à deviner, à découvrir, à saisir, (à isoler), trouver), à configurer pour ainsi dire des membres en mouvement, des membres comme cinématiques et dynamiques dans des textes qui couraient, c'est ce qui saute aux yeux par le simple énoncé de ces membres mêmes, de ces quarante-trois chapitres, par la table, c'est ce qui saute aux yeux dans la table-sommaire du livre comme nous la donnons ci-après.
 
 C'est dans le même esprit que je me suis permis d'écrire, pour ces membres anciens, des titres nouveaux. C'est que mes titres nouveaux sont eux-mêmes en réalité les titres anciens mêmes, les titres anciens propres, retrouvés, les titres que ces membres eussent portés si dans les anciens cahiers nous avions fait des sommaires où ces membres eussent été représentés. Ce sont les titres mêmes que ces chapitres, que ces membres porteront ou eux-mêmes ou dans des sommaires si je suis conduit quelque jour à écrire des sommaires pour des réimpressions plus complètes.
 
@@ -61,7 +61,9 @@ de Bernard-Lazare...................... A.
 8. [p. 154] — Un trait de M. Alfred Dreyfus; quelques traits
 de notre maître M. Gabriel Monod;
 
-II. — philosophie et méthode;
+9. — Péguy 1910;
+
+IL — philosophie et méthode;
 
 — Sur la guerre. — Qu'il y a une première et
 
@@ -77,7 +79,9 @@ révolutionnaire, en ce sens que le progrès de
 l'acquisition scientifique n'est point une capitalisation morte; et sur ce point le témoignage
 personnel de Duclaux;
 
-— De l'autorité de commandement et qu'il y a
+—
+
+13. De l'autorité de commandement et qu'il y a
 
 un langage politique parlementaire propre d'où
 viennent, pour ainsi dire, tous nos malentendus;
@@ -109,8 +113,7 @@ mais, au contraire, une oblitération irrévocable,
 cahier dit de l'ensevelissement d'Hypatie;
 
 21. — Qu'il n'y a point une succession linéaire des
-métaphysiques et des philosophies, mais qu'il y
-au contraire, dans toute grande philosophie
+métaphysiques et des philosophies, mais qu'il y a, au contraire, dans toute grande philosophie
 une race irréductible; et que la métaphysique
 seule fait une connaissance directe;
 
@@ -186,7 +189,9 @@ Polyeucte ;
 
 40. — De la triple promotion des tragédies
 
-— la mort. — la misère. — le mystère de la
+— cornéliennes;
+
+V. la mort. — la misère. — le mystère de la
 
 charité de Jeanne d'Arc;
 
@@ -208,8 +213,7 @@ cause; *particulièrement* (en parlant d'un projet),
 employé dans les sens les plus divers. Ainsi dans la
 langue religieuse il signifie « honorer par des dons
 *augere aram donis.* On dit de même: *augere aliquem
-divitiis, auctus filio,* (1) *augere aliquem nominibus imperatoris. Augeo* signifie aussi « créer ». Lucrèce,
-*Nam quodcunque alias se res auget alitque, Deminui
+divitiis, auctus filio,* (1) *augere aliquem nominibus imperatoris. Augeo* signifie aussi « créer ». Lucrèce, v, 322. *Nam quodcunque alias se res auget alitque, Deminui
 debet.* — Ces différents sens se retrouvent dans *auctor.* Il
 signifie « fondateur, père ». Virgile, vii, 49. *Isque parentem Te, Saturne, refert, tu sanguinis ultimus auctor.* —
 En parlant d'un écrit ou d'une œuvre d'art, « auteur ».
@@ -253,7 +257,7 @@ Laurens. Depuis que le père, depuis que le patron,
 depuis que le peintre, depuis que Jean-Paul-Laurens,
 depuis trois et quatre ans que ce grand peintre m'a
 introduit dans son foyer et dans son cœur; depuis que
-s'est ouverte pour moi maison parfaite aux murs de
+s'est ouverte pour moi la maison parfaite aux murs de
 briques, aux larges baies claires, toute nourrie de
 silence plein et de déférence ancienne; depuis que par
 et avec la merveilleuse complicité des deux fils peintres,
@@ -265,9 +269,10 @@ troisième fils, comme un enfant prodigue de lettres,
 perdu, retrouvé dans cette famille de peintres; depuis
 que je participe à cette dynastie, au sens plein, au
 grand sens, au sens antique de ce mot, c'est-à-dire au
-sens corporatif et ouvrier, au sens de la filiation
+sens corporatif et ouvrier, au sens de la filiation et
+
 d'œuvre; au sens où nous disons encore dans nos
-humanités *la dynastie des Estienne,* ces trois et
+humanités *la dynastie des Estienne,* depuis ces trois et
 ces quatre ans on ne saurait croire et moi-même je m'en
 saisi, je m'émerveille de regarder combien je dois,
 combien j'ai reçu, combien j'ai pris dans cette famille
@@ -376,7 +381,7 @@ mon office; que ce métier, que cet office je l'ai accompli
 moi-même; depuis douze ans, depuis treize ans; que
 pour deux cents volumes ou cahiers; que tout ce qu'il faisait
 pour ce volume je l'avais fait pour deux cents volumes
-ou cahiers, c'était mon métier, je le continuais de
+ou cahiers, que c'était mon métier, je le continuais de
 le faire, comme un métier quotidien, que tout ce qu'il
 faisait pour moi, tout ce que pour ce travail industriel
 et commercial, non seulement de faire le livre, de fabribrer, de le fabriquer, ce qui ne serait rien encore, et de
@@ -434,7 +439,7 @@ avec laquelle, sans rien sacrifier du travail, il a réussi
 quement considérable.
 
 Comme les découvertes vont par paquets et comme
-il paraît que les joies, quand il y en et que les bonnes
+il paraît que les joies, quand il y en a, et que les bonnes
 nouvelles vont au moins par plusieurs, de même que
 par ce volume j'avais vu pour la première fois, j'avais
 appris, j'avais découvert ce que c'était que d'être édité
@@ -444,7 +449,7 @@ connu, par ce volume j'ai vu pour la première fois ce
 que c'est que de gagner de l'argent. J'avance que c'est
 une grande joie. Pour le premier tirage à 3.000
 M. Grasset m'a versé 1.500 francs de droits d'auteur.
-Notre traité stipule des droits croissants des
+Notre traité stipule des droits croissants pour des
 éditions suivantes, si nous y venons. Depuis vingt ans
 que je travaille et non seulement que je travaille mais
 que je produis c'est la première fois que je gagne de
@@ -489,7 +494,7 @@ d'envoyer enfin ce volume à toutes les personnes à qui
 à composer des listes dans ma tête, et j'avoue que ces
 listes croissaient à vue d'œil quand les décemvirs, qui
 savaient que l'on préparait un volume, et qui ne doutaient un peu de soi, qu'il y avait dedans, me firent
-savoir, dans la forme habituelle, non seulement la
+savoir, dans la forme habituelle, que non seulement la
 m'accepteraient pas la moindre de recevoir un seul exemplaire
 de ma main, mais qu'ils avaient tous l'intention bien
 arrêtée d'acheter à M. Bourgeois à la librairie des
@@ -497,7 +502,7 @@ cahiers et leur propre exemplaire et les exemplaires
 qu'ils enverraient à leurs amis et à leurs connaissances. Je
 m'expliquerai, comme toujours, plus loin. Si je suis homme
 (les) décemvirs, l'on seuls ne le savent point, mais c'est
-toujours ainsi, les dix ou quinze ou douze, les
+toujours ainsi, les dix ou quinze amis, ou douze, les
 confidents du premier degré, les dix ou quinze amis sans
 le conseil de qui je ne prends aucune décision important
 (*le peuple en ses comices*, mes enfants, *le roi en ses
@@ -595,6 +600,8 @@ Car on a beau conjoindre les deux travaux, il y a une
 limite à la résistance des yeux et un honnête homme
 ne peut guère lire plus d'une *feuille* d'épreuves par
 jour.
+
+Charles Péguy
 
 *Mardi 20 juin 1911.* — Je présente ce livre comme
 un monument à l'amitié. *Amicitiae et fidei sacrum.* Je

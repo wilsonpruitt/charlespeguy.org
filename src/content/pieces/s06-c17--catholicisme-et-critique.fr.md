@@ -78,7 +78,8 @@ la série; nous l'envoyons contre un mandat de cinq francs
 
 catholicisme et critique
 
-à Richard Simon, critique et prêtre,
+à Richard Simon, critique et prêtre, mort en 1712
+
 réparation et tardif honneur
 
 Êtes-vous curieux de savoir si une pure idée, spéculation métaphysique, notion d'astronomie, d'histoire, de
@@ -138,8 +139,7 @@ dans la philosophie catholique le criticisme de Kant,
 comme autrefois fut capté le néo-platonisme; on parle
 à présent d' « utiliser » Auguste Comte ou Darwin, ou,
 je crois, M. Bergson. Il se produit même deux ou trois
-philosophies originalement catholiques, comme celles
-des idées neuves, mais introduites visiblement pour
+philosophies originalement catholiques, comme celles de M. Blondel et du P. Laberthonnière. Ce sont en effet des idées neuves, mais introduites visiblement pour
 
 renforcer l'apologétique, non pour alimenter la vie au
 dedans. Aucun courant ne s'en suit dans le peuple fidèle.
@@ -277,8 +277,7 @@ des intelligences jeunes.
 C'est que la cohésion, au moins apparente, est exigée
 par la formation de combat. On assiste donc à cette:
 bizarrerie que, tandis que les catholiques se réclament
-des libertés promulguées par la Révolution, que l'Univers de Veuillot en vient à invoquer « la patrie de Molière et de Beaumarchais », « la Révolution de
-etc., et qu'en effet le peu de libéralisme naïf disponible
+des libertés promulguées par la Révolution, que l'Univers de Veuillot en vient à invoquer « la patrie de Molière et de Beaumarchais », « la Révolution de 89 » etc., et qu'en effet le peu de libéralisme naïf disponible
 en France est près de s'intéresser pour l'Église, l'Église
 étouffe tout libéralisme de doctrine et de recherche au
 dedans, se fait plus militaire et plus dure aux siens.
@@ -776,7 +775,8 @@ la vérité surnaturelle et a priori des Écritures, distinction du point de vue
 défendable, ni même intelligent, pour la grande majorité des récits (par exemple pour ceux de la Création,
 du Déluge, et des actes ou paroles de Jésus dans l'évangile de Jean) — et du point de vue de la vérité doctrinale, psychologique, humaine, qu'il faut préserver
 scrupuleusement ;
-Une théorie explicative des faits que la critique!
+
+3° Une théorie explicative des faits que la critique!
 dégage, théorie d'un Développement religieux continu,
 
 [p. 31] depuis les origines, dans le judaïsme, et ensuite dans le
@@ -866,7 +866,7 @@ de défense, car c'est ici une question d'honneur ». Pour
 recueillir de bons échantillons de ce conservatisme par
 provision, il suflit d'ouvrir n'importe quel livre d'histoire sacrée muni de l'imprimatur. Prenez par exemple
 « Essai historique » du P. Ollivier sur la Passion,
-publié en 1891; lisez le chapitre du livre intitulé:
+publié en 1891; lisez le chapitre Il du livre intitulé:
 « Véronique et les Filles de Jérusalem ». Essayez de savoir s'il faut admettre comme fait d'histoire la légende
 
 catholicisme et crilique
@@ -1003,7 +1003,7 @@ telle démangeaison de savoir, que le diable n'a plus
 grand chose à faire. C'est ainsi que le Quatrième Évangile de M. Loisy, étant un gros livre cher, a pu échapper longtemps à ses plus vigilants ennemis: on ne la
 
 d'abord discuté nulle part. Mais ses deux petits livres à
-trois francs ont tout de suite circulé, à son grand dommage. On dit que Pie en personne les a lus. Cependant l'auteur, surpris d'une telle diffusion, suspendait
+trois francs ont tout de suite circulé, à son grand dommage. On dit que Pie X en personne les a lus. Cependant l'auteur, surpris d'une telle diffusion, suspendait
 le débit et cherchait l'ombre. Pourquoi tant de bruit?
 Il ne voulait pas émouvoir, mais seulement démontrer,
 pour les quelques-uns qui savent ce que c'est qu'une
@@ -1582,7 +1582,7 @@ quelle en fut l'eflicacité probante sur l'auteur même,
 qui se rangea au catholicisme. M. Loisy s'est plu à résumer ce livre fameux et incompris dans un article de
 la Revue du Clergé français (décembre 1899). Visiblement, il en prend à son compte, au moins, l'intention
 
-[p. 64] et la conclusion; dans le chapitre de l'Évangile et
+[p. 64] et la conclusion; dans le chapitre iv de l'Évangile et
 l'Église, il s'en inspire encore.
 
 Pour Newman, la théorie du Développement du Christianisme est simplement une hypothèse très probable,
@@ -2030,7 +2030,8 @@ mais du moins on n'en aurait plus de graves pour la
 l'Église catholique, dans les pays où l'on naît catholique, le moyen de retenir, avec la force qui vient de l'organisation, la vie qu'apporte le libre esprit. Vous le
 voyez: il prétend conserver sa foi, et, bien plus, il pense
 en être le conservateur au milieu d'une société infidèle.
-gît ce malentendu entre M. Loisy et les gouvernants de la catholicité; malentendu naturel d'ailleurs.
+
+Là gît ce malentendu entre M. Loisy et les gouvernants de la catholicité; malentendu naturel d'ailleurs.
 — Je ne suis pas moins catholique que vous, qui voulez
 m'empêcher de me dire catholique, et peut-être sais-je
 mieux que vous pourquoi je le suis. — Ah! malheureux!
@@ -2126,7 +2127,8 @@ Observons d'abord que le refus d'assimiler les idées
 de M. Loisy fut accompagné, dans l'Église, d'une émotion très vive. N'est-ce pas là un signe que l'incompatibilité entre ces idées de M. Loisy et le fond doctrinal catholique n'est pas immédiatement évidente à tous
 les esprits, puisque l'entendre proclamer donne à beaucoup de fidèles catholiques une secousse, un émoi,
 comme si l'on tranchait quelque lien, — quand ce ne
-serait qu'un souvenir où un espoir, ou une possibilité
+serait qu'un souvenir où un espoir, ou une possibilité de lien?...
+
 Mais voici une observation qui va plus avant: cette
 vive émotion apparaît très diverse de nature, suivant
 que l'on considère dans l'Église (je veux dire dans le
@@ -2146,7 +2148,7 @@ romain qui dirige l'Institut catholique de Toulouse, —
 se sont dégagés par des duretés superflues et sans péril
 envers un confrère compromettant et un peu trop considérable. Ceux qui dominent de haut, les vrais princes
 de l'Église, âgés et établis, comme le saint archevêque
-de Paris, n'ont éprouvé que du chagrin et de l'étonnement. Pour Pie lui-même, il est, au témoignage de
+de Paris, n'ont éprouvé que du chagrin et de l'étonnement. Pour Pie X lui-même, il est, au témoignage de
 secrétaire d'État « profondément affligé et tristement
 préoccupé des effets désastreux qu'ont produits et que
 peuvent produire encore » les écrits de M. Loisy. Dans
@@ -2214,8 +2216,7 @@ en effet s'impose pour la doctrine du salut, et que
 cependant les recherches de science, autour de points
 de fait, soient libres.
 
-— Oui, mais l'Église, par succession de ses tâches
-Elle enseigne aussi les vérités de fait; on s'en vient au
+— Oui, mais l'Église, par succession de ses tâches médiévales, assume plusieurs magistères ensemble. Elle enseigne aussi les vérités de fait; on s'en vient au
 sanctuaire non seulement pour se retremper le cœur,
 mais pour apprendre la date de la création du monde.
 
@@ -2280,21 +2281,20 @@ suranné et d'eflicacité faible.
 
 On pouvait prendre un deuxième parti: laisser
 tomber la conversation, laisser le critique monologuer;
-puis, comme n'ayant rien entendu, comme par un ressort spontané, professer des enseignements positifs qui
-des thèses du critique.
+puis, comme n'ayant rien entendu, comme par un ressort spontané, professer des enseignements positifs qui impliquassent négation, nettoiement, anéantissement des thèses du critique.
 
 C'est le parti le plus romain. Rome en a essayé. La
 présente controverse n'était que pressentie encore, —
 c'était en 1893; — aucune thèse propre à M. Loisy ne
 s'était produite sous son nom: l'abbé d'Hulst passait
-à ce moment-là pour le tenant de l'&école large c'est
+à ce moment-là pour le tenant de l'a l'&école large c'est
 alors que Léon XIII fit paraître, sous la date du 18 novembre 1893, l'encyclique Providentissimus « de studiis
 scripturae sacrae, par laquelle il se flattait d'« exciter,
 recommander et diriger temporum necessitates congruentius » l'étude des « lettres sacrées ».
 
 [p. 94] Cette pièce de chancellerie n'est pas seulement copieuse, onctueuse et pompeuse, comme il convient;
 elle est surtout évasive. A part une permission, celle
-d'admettre que les écrivains sacrés ont pu, et là,
+d'admettre que les écrivains sacrés ont pu, çà et là,
 parler populairement, selon les apparences sensibles,
 sensibiliter; à part une interdiction, celle de faire prévaloir « dans l'art qu'on appelle la critique » les considérations « internes », tirées des documents mêmes, sur
 la considération « externe » des témoignages; à part
@@ -2339,8 +2339,7 @@ qu'on ne sait pas bien si cette commission pontificale « de
 
 , biblica » est un organe de travail ou un organe de
 gouvernement, un laboratoire ou un tribunal arbitral,
-une académie ou un bureau des poids et mesures. Pie
-lui a trouvé encore une autre destination; par Lettre
+une académie ou un bureau des poids et mesures. Pie X lui a trouvé encore une autre destination; par Lettre
 apostolique du 23 février 1904, il l'a convertie en un suprême jury qui, après examen, conférera des grades
 académiques Sacra Scriptura aux clercs déjà nantis
 du doctorat en théologie; c'est donc une archi-université,
@@ -2489,8 +2488,7 @@ le goût sévère et la constance, comment conduire honnétement une recherche. 
 d'abord de ne point exterminer ceux qui osent se former à cette discipline, à leurs frais et risques.
 
 Là-dessus les témoins désintéressés se trouvent d'accord avec nombre de prêtres instruits qui ont, ces dernières années, esquissé des plans de réforme pédagogique du clergé: l'abbé Moreau, l'abbé Aubry, l'abbé
-Pautonnier, l'abbé Garilhe, l'abbé Beurlier, le
-Baudrillart, auxquels il faut joindre le recteur catholique de Lille et l'évêque de Tarentaise: le congrès
+Pautonnier, l'abbé Garilhe, l'abbé Beurlier, le R. P. Baudrillart, auxquels il faut joindre le recteur catholique de Lille et l'évêque de Tarentaise: le congrès
 ecclésiastique de Reims (1896) a posé hardiment la
 question, et M. Saintyves l'a discutée avec verdeur
 dans un livre récent sur la Réforme intellectuelle du
@@ -2560,7 +2558,8 @@ toujours dans l'Église. La division du travail intellectuel, en même temps qu'
 la religion à la mystique. Ce lui sera encore un beau
 champ que ce champ bien à elle. Les sondages y découvriront sans fin des trésors, ou mieux, des abîmes, par
 où les âmes songeuses, clientes nées de l'Église, seront
-longtemps
+longtemps fascinées.
+
 On peut trouver en effet que les propugnateurs de la
 foi ont choisi maladroitement leur terrain. Ils méconnaissent la nature propre de la foi qu'ils défendent. Ce
 n'est pas dans l'ordre historique et critique, sur l'authenticité des livres; qu'il faut risquer le grand enjeu.
@@ -2628,7 +2627,7 @@ Le labeur est aussi grand que le péril. Il faut avoir
 été commensal d'un prêtre pour imaginer à quel point
 la vie ecclésiastique est faite de répétitions; l'activité
 se meut comme l'aiguille sur le cadran, en revenant
-chaque jour à sa position: pensée suit. Ainsi la lecture quotidienne du bréviaire détermine, par l'insistance
+chaque jour à sa position: Ja. pensée suit. Ainsi la lecture quotidienne du bréviaire détermine, par l'insistance
 des mêmes mots, des mêmes images, un automatisme
 tel que le moindre changement, non dans les mots seulement du bréviaire, mais dans les représentations
 associées de longue date à ces mots, entraîne un affolement véritable. Qu'on lise, par exemple, dans le livre
@@ -2818,7 +2817,7 @@ instruit sur la non-apostolicité, sur la non-historicité
 du Quatrième évangile, et sur le sens symbolique où il
 convient de le prendre?
 
-me semble que non. Les saints ont en eux de quoi
+Il me semble que non. Les saints ont en eux de quoi
 rendre réels tous les symboles qu'on leur offrira simplement comme symboles. Et inversement, toute la réalité
 qui leur est offerte, ils en font le symbole de quelque
 chose de plus profond.
@@ -2855,8 +2854,7 @@ Dans le catholicisme de Newman c'est une pièce essentielle, qui est seulement a
 de M. Loisy. Si je l'entends bien, c'est, à ses yeux, un
 échantillon des systèmes apologétiques que la libre
 critique, une fois admise, permettrait encore aux orthodoxes. On pourra en concevoir une autre; peut-être
-même le faudra-t-il. M. Marcel Hébert a fait de celui-ci
-critique assez fortement fondée en logique.
+même le faudra-t-il. M. Marcel Hébert a fait de celui-ci une critique assez fortement fondée en logique.
 
 En faveur de cette hypothèse du Développement, on
 peut dire toujours qu'elle a plus de vraisemblance que

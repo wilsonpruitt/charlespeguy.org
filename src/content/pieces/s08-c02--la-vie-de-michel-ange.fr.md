@@ -36,7 +36,7 @@ S’il était ainsi conquis par la beauté des pensées, des paroles, ou des son
 
 La force d’un beau visage, quel éperon c’est pour moi ! Rien au monde ne m’est une telle joie.
 
-Pour ce grand créateur de formes admirables, qui était en même temps un grand croyant, un beau corps était divin, — un beau corps était Dieu même apparaissant sous le voile de la chair. Comme Moïse devant le Buisson ardent, il n’en approchait qu’en tremblant. L’objet de son adoration était vraiment pour lui une *Idole*, comme il disait. Il se prosternait à ses pieds ; et cette humiliation volontaire du grand homme, qui était pénible au noble Cavalieri lui-même, était d’autant plus étrange que souvent l’idole au beau visage avait une âme vulgaire et méprisable, comme Febo di Poggio. Mais Michel-Ange n’en voyait rien… N’en voyait-il rien vraiment ? — Il n’en voulait rien voir ; il achevait en son cœur la statue ébauchée.
+Pour ce grand créateur de formes admirables, qui était en même temps un grand croyant, un beau corps était divin, — un beau corps était Dieu même apparaissant saut sous le voile de la chair. Comme Moïse devant le Buisson ardent, il n’en approchait qu’en tremblant. L’objet de son adoration était vraiment pour lui une *Idole*, comme il disait. Il se prosternait à ses pieds ; et cette humiliation volontaire du grand homme, qui était pénible au noble Cavalieri lui-même, était d’autant plus étrange que souvent l’idole au beau visage avait une âme vulgaire et méprisable, comme Febo di Poggio. Mais Michel-Ange n’en voyait rien… N’en voyait-il rien vraiment ? — Il n’en voulait rien voir ; il achevait en son cœur la statue ébauchée.
 
 Le plus ancien de ces amants idéaux, de ces rêves [p. 108] vivants, fut Gherardo Perini, vers 1522. Michel-Ange s’éprit plus tard de Febo di Poggio, en 1533, et de Cecchino dei Bracci, en 1544. Son amitié pour Cavalieri ne fut donc pas exclusive et unique ; mais elle fut durable, et elle atteignit à un degré d’exaltation, que légitimait dans une certaine mesure non seulement la beauté, mais la noblesse morale de l’ami.
 
@@ -109,7 +109,7 @@ dit-il ailleurs à Cavalieri.
 
 À ces poésies trop passionnées, « le doux seigneur aimé », Cavalieri, opposait sa froideur affectueuse et tranquille. L’exagération de cette amitié le choquait, en secret. Michel-Ange s’en excusait :
 
-Mon cher seigneur, ne t’irrite pas de mon amour, qui s’adresse seulement à ce qu’il y a de meilleur en toi ; car [p. 114] l’esprit de l’un doit s’éprendre de l’esprit de l’autre. Ce que je désire, ce que j’apprends dans ton beau visage, ne peut être compris des hommes ordinaires. Qui veut le comprendre doit d’abord mourir.
+Mon cher seigneur, ne t’irrite pas de mon amour, qui s’adresse seulement à ce qu’il y a de meilleur en toi ; car [p. 114] l’esprit de l’un doit s’éprendre de l’esprit de l’autre. Ce que je désire, ce que j’apprends dans ton beau visage, ne peut être compris des hommes ordinaires. Qui veut le comprendre doit d’abord mourir. (1) 1
 
 Et certes, cette passion de la beauté n’avait rien que d’honnête. Mais le sphinx de cet amour ardent et trouble, et chaste malgré tout, ne laissait point d’être inquiétant et halluciné.
 
@@ -196,8 +196,9 @@ Mais souvent elle partait de Viterbe, et elle venait à Rome, uniquement pour vo
 
 Sur son désir, *ajoute Condivi*, il exécuta un Christ nu, qui, détaché de la croix, tomberait comme un cadavre inerte, aux pieds de sa sainte mère, si deux anges ne le soutenaient par les bras. Elle est assise sous la croix ; son visage pleure et souffre ; et, les deux bras ouverts, elle lève les mains au ciel. Sur le bois de la croix, on lit ces mots : *Non vi si pensa quanto sangue costa*. — Par amour pour Vittoria, Michel-Ange dessina aussi Jésus-Christ en croix, non pas mort, comme on le représente d’habitude, mais vivant, le visage tourné vers son Père, et criant : « Eli ! Eli ! » Le corps ne s’abandonne pas, sans volonté ; il se tord et se crispe dans les dernières souffrances de l’agonie.
 
-Peut-être Vittoria a-t-elle également inspiré les deux dessins sublimes de *la Résurrection*, qui sont au Louvre et au British Museum. — Dans celui du Louvre,
-fuir le tumulte de Rome, pour s'abriter dans ce port tranquille
+Peut-être Vittoria a-t-elle également inspiré les deux dessins sublimes de *la Résurrection*, qui sont au Louvre et au British Museum. — Dans celui du Louvre, (2)
+
+Silvestro, au-dessus de la ville; et, en voyant arriver François de Hollande, il le félicite «d’être du petit nombre de ceux qui savent fuir le tumulte de Rome, pour s'abriter dans ce port tranquille
 Condivi.
 Ce ne sont pas, à dire vrai, les lettres que nous avons conservées
 de Vittoria, et qui sont nobles sans doute, mais un peu froides.
@@ -262,7 +263,7 @@ Michel-Ange fut sur le point de fuir.
 
 Il songea à se réfugier près de Gênes, dans une abbaye de l’évêque d’Aleria, qui était son ami, et qui avait été celui de Jules II : il eût terminé là commodément son œuvre, dans le voisinage de Carrare. L’idée lui vint aussi de se retirer à Urbin, qui était un lieu paisible, et où il espérait être bien vu, en souvenir de Jules II : il y avait déjà envoyé, dans cette intention, un de ses gens pour acheter une maison.
 
-Mais, au moment de se décider, la volonté lui manquait, comme toujours ; il craignait les conséquences de ses actes, il se flattait de l’éternelle illusion, éternellement déçue, qu’il pourrait s’en tirer par quelque compromis. Il se laissa de nouveau attacher, et il continua de traîner son boulet jusqu’à la fin.
+Mais, au moment de se décider, la volonté lui man- manquait, comme toujours ; il craignait les conséquences de ses actes, il se flattait de l’éternelle illusion, éternellement déçue, qu’il pourrait s’en tirer par quelque compromis. Il se laissa de nouveau attacher, et il continua de traîner son boulet jusqu’à la fin.
 
 Le premier septembre 1535, un bref de Paul III le nomma architecte en chef, sculpteur et peintre du palais apostolique. Depuis le mois d’avril précédent, Michel-Ange avait accepté de travailler au *Jugement Dernier*. Il fut entièrement occupé par cette œuvre, d’avril 1536 à novembre 1541, c’est-à-dire pendant le séjour de Vittoria à Rome. Au cours de cette énorme tâche, — sans doute, en 1539, — le vieillard tomba d’échafaudage, et se blessa grièvement à la jambe. « De douleur et de colère, il ne voulut être soigné par aucun médecin. » [p. 132] Il détestait les médecins, et manifestait dans ses lettres une inquiétude comique, quand il apprenait qu’un des siens avait eu l’imprudence de s’adresser à leurs soins.
 
@@ -531,8 +532,7 @@ bois, comme il voulait.
 [p. 142] Grecs n’auraient jamais rien eu de semblable : — paroles, dit Vasari, telles qu’il n’en sortit jamais de sa bouche, ni avant, ni après ; car il était extrêmement modeste ». Les Florentins acceptèrent le plan, sans rien y changer. Un ami de Michel-Ange, Tiberio Calcagni, exécuta, sous sa direction, un modèle en bois de l’église : — « c’était une œuvre d’un art si rare, qu’on n’a jamais vu une église pareille, pour la beauté, la richesse et la variété. On commença la construction, on dépensa 5.000 écus. Puis, l’argent manqua, on en resta là, et Michel-Ange en éprouva le plus violent chagrin. » L’église ne fut jamais construite, et même le modèle a disparu.
 
 Telle fut la dernière déception artistique de Michel-Ange. Comment eût-il pu avoir l’illusion, en mourant, que Saint-Pierre, à peine ébauché, serait jamais réalisé, qu’aucune de ses œuvres lui survivrait ? Lui-même, s’il eût été libre, peut-être les eût-il brisées. L’histoire de sa dernière sculpture, la *Déposition de Croix* de la cathédrale de Florence, montre à quel détachement de l’art il était arrivé. S’il continuait encore de sculpter, ce n’était plus par foi dans l’art, mais par foi dans le Christ, et parce que « son esprit et sa force ne pouvaient s’empêcher de créer ». Mais quand il eut fini son œuvre, il la brisa. « Il l’eût détruite entièrement, si
-de toutes ses œuvres: car elle est la plus intime: on sent qu'il
-parle que pour lui, il souffre, et s'abandonne à sa souffrance.
+de toutes ses œuvres: car elle est la plus intime: on sent qu'il n’y parle que pour lui, il souffre, et s'abandonne à sa souffrance.
 visage douloureux, qui soutient le corps du Christ.
 
 FOI : à
@@ -614,6 +614,10 @@ Il n’avait donc avec le monde que les relations indispensables, ou des rapport
 
 Le pauvre ingrat est ainsi fait, de nature, que si vous lui venez en aide dans sa détresse, il dit que lui-même vous a avancé ce que vous lui donnez. Si vous lui donnez du travail pour lui témoigner votre intérêt, il prétend que vous avez été forcé de lui confier ce travail, parce que vous n’y entendez rien. Tous les bienfaits qu’il reçoit, il dit que le bienfaiteur y a été obligé. Et si les bienfaits reçus sont si évidents qu’il est impossible de les nier, alors l’ingrat attend [p. 154] assez longtemps pour que celui dont il a reçu du bien tombe dans une faute évidente ; alors il a un prétexte de dire du mal de lui et de se libérer de toute reconnaissance. — Ainsi, on a toujours agi envers moi ; et pourtant pas un artiste ne s’est adressé à moi sans que je lui aie fait du bien, et de tout mon cœur. Et puis ils prennent prétexte de mon humeur bizarre, ou de la folie, dont ils prétendent que je suis atteint et qui ne fait tort qu’à moi, pour dire du mal de moi ; et ils m’outragent : — c’est le lot de tous ceux qui sont bons.
 
+(1) François de Hollande: Entreliens sur la peinture.
+
+(2) Ibid.
+
 ⁂
 
 Dans sa propre maison, il avait des aides assez dévoués, mais en général médiocres. On le soupçonnait de les choisir médiocres à dessein pour n’avoir en eux que des instruments dociles, et non des collaborateurs, — ce qui, au reste, eût été légitime. Mais, dit Condivi,
@@ -644,9 +648,11 @@ Dans son désarroi, il pria son neveu de venir le voir à Rome. Lionardo et Cass
 
 ⁂
 
-Il avait d’autres amitiés, étranges. Par ce besoin de réaction, si fort chez les natures robustes contre toutes les contraintes qu’impose la société, il aimait à s’entourer de gens simples d’esprit, qui avaient des saillies inattendues et de libres façons : des gens qui ne fussent pas comme tout le monde : — un Topolino, tailleur de pierres à Carrare, « qui s’imaginait être un sculpteur distingué, et qui n’eût jamais laissé partir pour Rome une barque, chargée de blocs de marbre, sans envoyer trois ou quatre petites figures modelées par lui, qui faisaient mourir de rire Michel-Ange » ; — un Menighella, peintre à Valdarno, « qui venait de temps en temps chez Michel-Ange, pour qu’il lui dessinât un saint Roch ou un saint Antoine, qu’il coloriait ensuite et vendait aux paysans. Et Michel-Ange, dont les rois avaient tant de peine à obtenir le moindre travail, laissait tout pour exécuter ces dessins, sur les indications de Menighella, entre autres, un *Crucifix* admirable » ; — un barbier, qui se mêlait de peinture, et pour qui il dessina le carton d’un [p. 159] *saint François aux stigmates ;* — un de ses ouvriers romains, qui travaillait au tombeau de Jules II, et qui crut être devenu un grand sculpteur, sans y avoir pris garde, parce qu’en suivant docilement les indications de Michel-Ange, il avait fait sortir du marbre, à sa stupéfaction, une belle statue ; — le facétieux orfèvre Piloto, dit Lasca ; — le fainéant Indaco, ce peintre singulier, « qui aimait autant à bavarder, qu’il détestait de peindre », et qui avait coutume de dire que « travailler toujours sans prendre de plaisir était indigne d’un chrétien » ; — surtout, le ridicule et inoffensif Giuliano Bugiardini, pour qui Michel-Ange avait une sympathie spéciale.
+Il avait d’autres amitiés, étranges. Par ce besoin de réaction, si fort chez les natures robustes contre toutes les contraintes qu’impose la société, il aimait à s’entourer de gens simples d’esprit, qui avaient des saillies inattendues et de libres façons : des gens qui ne fussent pas comme tout le monde : — un Topolino, Uno, tailleur de pierres à Carrare, « qui s’imaginait être un sculpteur distingué, et qui n’eût jamais laissé partir pour Rome une barque, chargée de blocs de marbre, sans envoyer trois ou quatre petites figures modelées par lui, qui faisaient mourir de rire Michel-Ange » ; — un Menighella, peintre à Valdarno, « qui venait de temps en temps chez Michel-Ange, pour qu’il lui dessinât un saint Roch ou un saint Antoine, qu’il coloriait ensuite et vendait aux paysans. Et Michel-Ange, dont les rois avaient tant de peine à obtenir le moindre travail, laissait tout pour exécuter ces dessins, sur les indications de Menighella, entre autres, un *Crucifix* admirable » ; — un barbier, qui se mêlait de peinture, et pour qui il dessina le carton d’un [p. 159] *saint François aux stigmates ;* — un de ses ouvriers romains, qui travaillait au tombeau de Jules II, et qui crut être devenu un grand sculpteur, sans y avoir pris garde, parce qu’en suivant docilement les indications de Michel-Ange, il avait fait sortir du marbre, à sa stupéfaction, une belle statue ; — le facétieux orfèvre Piloto, dit Lasca ; — le fainéant Indaco, ce peintre singulier, « qui aimait autant à bavarder, qu’il détestait de peindre », et qui avait coutume de dire que « travailler toujours sans prendre de plaisir était indigne d’un chrétien » ; — surtout, le ridicule et inoffensif Giuliano Bugiardini, pour qui Michel-Ange avait une sympathie spéciale.
 
 Giuliano avait une bonté naturelle, une façon simple de vivre, sans méchanceté et sans envie, qui plaisait infiniment à Michel-Ange. Il n’avait d’autre défaut que d’aimer trop ses propres œuvres. Mais Michel-Ange avait coutume de l’estimer heureux pour cela ; car il se trouvait lui-même très malheureux de ne pouvoir se satisfaire pleinement de rien… Une fois, messer Ottaviano de Médicis avait demandé à Giuliano de lui faire un portrait de Michel-Ange. Giuliano se mit à l’œuvre ; et, après avoir tenu Michel-Ange assis deux heures, sans parler, il lui dit : « Michel-Ange, viens voir, lève-toi : l’essentiel de la physionomie, je l’ai déjà attrapé. » Michel-Ange se leva ; et, quand il vit le portrait, il dit en riant à Giuliano : « Que diable as-tu fait ? Tu m’as enfoncé un œil dans la tempe : regarde un peu. » Giuliano, à ces mots, fut hors de lui. Il regarda plusieurs fois le portrait et son modèle, alternativement ; et il répondit hardiment : « Il ne me semble pas ; mais remets-toi à ta place, et je le corrigerai, s’il y a lieu. » — Michel-Ange, qui savait ce qui en était, se replaça en souriant en face de Giuliano, qui le regarda à diverses reprises ainsi que sa peinture, [p. 160] puis se leva, et dit : « L’œil est tel que je l’ai dessiné, et la nature le montre ainsi. » — « Eh bien donc, fit Michel-Ange en riant, c’est une faute de la nature. Continue, et ne ménage pas la couleur. »
+
+(1) Vasai’i.
 
 Tant d’indulgence, dont Michel-Ange n’était pas coutumier avec les autres hommes, et qu’il prodiguait à ces petites gens, ne suppose pas moins d’humour railleuse qui s’égaye des ridicules humains, que d’affectueuse pitié pour ces pauvres fous qui se croyaient de grands artistes et qui lui inspiraient peut-être un retour sur sa propre folie. Il y avait là bien de l’ironie mélancolique et bouffonne.
 
@@ -1381,7 +1387,7 @@ E se tra '1 padre e '1 figlio octimo amore
 Crescie nel ciel, cresciendo ogni virtute.
 
 (Poésies, LVIII)
-
+X
 ^'oir page 102
 
 Oilme, Oilme, ch' i' son tradito

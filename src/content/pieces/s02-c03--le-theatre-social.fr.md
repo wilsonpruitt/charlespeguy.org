@@ -74,8 +74,7 @@ comme la Révolution, il met les foules en mouvement.
 
 Citoyens, ce que je vous dis se vérifie par ce que
 l'on peut appeler l'histoire sociale du théâtre. Depuis un siècle et demi, depuis la seconde moitié du
-dix-huitième siècle jusqu'à aujourd'hui, nous pouvons, au point de vue social, distinguer dans le
-principales: d'abord, dans la deuxième moitié du
+dix-huitième siècle jusqu'à aujourd'hui, nous pouvons, au point de vue social, distinguer dans le théâtre trois moments principaux, trois périodes principales: d'abord, dans la deuxième moitié du
 dix-huitième siècle, il contribue à la préparation de
 la Révolution Française et à l'avènement de la société bourgeoise; — puis, dans la première moitié
 
@@ -453,7 +452,7 @@ encore monté sur la scène, ou plutôt, je crois que
 nous allons entendre ce soir un de ses premiers
 cris, qui probablement en présage d'autres.
 
-Une voix. — Et la Clairière, et les Mauvais
+Une voix. — Et la Clairière, et les Mauvais Bergers?...
 
 Le citoyen JaurÈs. — J'y vais venir, je vous
 remercie; il était dans mon plan d'en parler, de

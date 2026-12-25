@@ -95,7 +95,7 @@ Mon innocence est absolue ; cette innocence, j’en poursuivrai jusqu’à mon d
 >
 > ALFRED DREYFUS
 
-Un de nos anciens abonnés nous a envoyé cette contribution aux *Preuves* :
+Un de nos anciens abonnés nous a envoyé cette con- contribution aux *Preuves* :
 
 Paris, 10 janvier 1901
 

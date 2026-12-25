@@ -20,8 +20,7 @@ si grand nombre de cahiers de lettres, — nouvelles, « romans, drames, dialogu
 dossiers et commentaires, ces cahiers de lettres,
 d'histoire et de philosophie étaient si considérables
 que nous ne pouvons pas songer à en donner ici.
-l'énoncé même le plus succinct; pour savoir ce qui …
-paru dans les cinq premières séries des cahiers,
+l'énoncé même le plus succinct; pour savoir ce qui … a paru dans les cinq premières séries des cahiers,
 il suffit d'envoyer un mandat de cinq francs à M. André
 Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement; on recevra en retour le catalogue analytique
 sommaire, 1900-1904, de nos cinq premières séries.
@@ -48,7 +47,7 @@ série; nous l'envoyons contre un mandat de cinq francs
 à toute personne qui nous en fait la demande.
 
 IL y avait, dans ce bourg de la frontière belge,un
-forçat gracié, très sage, de cette sagesse des petites filles de parents sévères qui restent assises très longtemps et, vivant dans l'effroi, ne font rien qu'en demandant la permission. tu
+forçat gracié, très sage, de cette sagesse des petites filles de parents sévères qui restent assises très longtemps et, vivant dans l'effroi, ne font rien qu'en demandant la permission. On le recomiaissait de loin à sa démarche tranquille
 c'était l'homme du bourg qui marchait le plus lentement, enfoui dans son tricot de laine aux poches déformées par l'habitude d'y mettre profondément les mains.
 Plus grand chose ne l'intéressait et il aimait ses souvenirs;
 cela se voyait à sa figure aussi tranquille que sa ne
@@ -208,13 +207,14 @@ entre Tournai et Douai. Nous dormions dans les bois.
 Une nuit, il faisait aussi tranquille qu'au cimetière;
 on n'entendait rien que l'herbe et les branches. Mon
 frère se lève et dit:
-« On a marché. » C'était vrai, on marchait. Il crie:
+« On a marché. » C'était vrai, on marchait. Il crie: Qui va là? »
+
 Alors dans les arbres, tout près
 5 — « Tire pas, Lecocq. C'est Vanderbecq! »
-4 — « Je viens quère du travail. Rien à faire depuis une
+Que nouvelles? » — « Je viens quère du travail. Rien à faire depuis une
 semaine. »
 Il avait déjà passé des charges pour nous.
-— « Bon! On te donnera un ballot, dit mon frère.
+— « Bon! ça! On te donnera un ballot, dit mon frère.
 « 4 Fais-toi voir. »
 Et voilà des coups de fusil qui partent. Je tombe. Mon
 frère me prend, mais la douane et les gendarmes étaient
@@ -289,7 +289,7 @@ burent une pinte, puis il dit::
 
 « A qui c'est ce quien qui aboie dans t'cour? »
 
-— « Il n'y a pas de quien qui aboie à heure, » dit
+— « Il n'y a pas de quien qui aboie à c't heure, » dit
 Courtecuisse.
 
 — « Mavait semblé. » — «
@@ -394,7 +394,8 @@ charge. »
 faire avoir un procès.
 » — « Ah! c'est comme ça ! »
 Coucou, se ruant dans les portes, surgit dans la cour.
-11 écarta Mirza d'un coup de botte, prit Follette et s'en
+11 écarta Mirza d'un coup de botte, prit Follette et s'en alla en enjambant Lydie.
+
 Courtecuisse trépignait derrière son comptoir. Il but
 un « grand genièvre » et sa femme dit:
 « Cest bon. Qu'on ne le revoie plus, ce quien. Quand
@@ -423,7 +424,7 @@ avait le temps!
 La route traversait un passage à niveau dont on fermait les barrières; le train sifflait proche; perdue, la
 fraudeuse!.… La rusée, passant à reculons entre deux
 croisillons tira sur son collier, chavirant sa charge qui
-resta et sauta les rails étincelant au fanal de la locomotive borgne. Derrière elle, le train coupait en deux le
+resta là et sauta les rails étincelant au fanal de la locomotive borgne. Derrière elle, le train coupait en deux le
 premier chien, l'autre épouvanté se tapit. Les douaniers
 survenus le prirent en laisse et cherchèrent dans le sang
 le collier du mort.
@@ -523,7 +524,7 @@ gare. On lorna ce jour-là d'un drapeau neuf qui pendait sur l'entrée sombre o�
 [p. 32] De chaque côté de la porte stationnait un groupe qui
 se prenait de bec avec les arrivants:
 — « Te v'la ti, gros quien! »
-— « Ta point dit à t'femme que t'vené pinter! Ah!
+— « Ta point dit à t'femme que t'vené pinter! ter! Ah! Ah!
 Mais ces propos cessaient à l'arrivée des fermiers
 notables. La boue du dégel enduisait leurs fortes chaussures. Ils portaient, dans des sacs de toile, des coqs
 qui chantaient de défi. La route par où ils venaient
@@ -537,11 +538,12 @@ Dans leurs sacs pendus aux mêmes clous que les
 chapeaux les coqs invisibles gloussaient.
 Broutin, un mineur blafard, toucha une toile que soulevaient des coups d'ailes:
 « C'est un bon c'ti ci. J'ons été le quere en Belgique:
-dix francs quand il quittô sa mère. Trois mois après, il
+dix francs quand il quittô sa mère. Trois mois après, ii peso huit livres deux hectos. »
 Un fermier colossal, le teint rouge comme un fer à la
 forge, saluait le chef de gare dont la casquette argentée
 glorifiait la salle.
-En réponse au: « Què nouvelles? » cet homme considéré dit::
+En réponse au: « Què nouvelles? » cet homme considéré dit:: Bon Dieu! Mon train! »
+
 et se sauva vers la gare proche où une locomotive sifflait l'arrivée.
 Tiberghien, le propriétaire de l'estaminet n'avait plus
 
@@ -565,7 +567,7 @@ crête et criait à un serviteur piteux:
 « Je te l'avais bien dit. Fallait le laisser courir au
 lieu de l'enfermer. »
 A becqueter sa cage, l'oiseau impatient s'était brisé
-À — « Pas la peine de le mettre au parc, dit Broutin,
+le bec. — « Pas la peine de le mettre au parc, dit Broutin,
 c'est comme s'il était mort, à c't heure. Tu peux le
 manger. »
 Au comptoir, Mademoiselle Tiberghien, une sévère
@@ -573,7 +575,9 @@ fille brune à la lèvre pendante demeurait immobile, le
 poids du corps sur une jambe. Son père l'apostropha:
 « À quoi penses-tu encore? Ça veut se marier avec
 un employé. Pas de commerce. Rien que faire toilette
-: Le chef de gare, de retour, cherchait son verre. IL
+: et se balader. »
+
+Le chef de gare, de retour, cherchait son verre. IL
 choisit, à tout hasard, le plus plein; l'ayant vidé il
 
 [p. 34] affirma fortement qu'il fallait « battre les coqs » tout de
@@ -608,7 +612,7 @@ contributions indirectes tira de son veston de chasse
 une pochette de cuir et l'ouvrit avec attention. Logées
 dans du velours écarlate, comme des compas, des
 virgules d'acier luisaient. Il y avait là des ergots dernier
-modèle, à lames rondes, plates, «
+modèle, à lames rondes, plates, « triangulaires.
 
 Armer les coqs » était la passion et la spécialité
 reconnue de monsieur le receveur; il commença par
@@ -741,7 +745,7 @@ qu'il remit ses lunettes et laissa pendre ses mains vides..
 Résigné, M. Victor tourna le dos et s'en alla dîner au
 restaurant avec les ouvriers, émus de l'affront fait à cet
 homme de cinquante ans. Mais, à la suite, ils lui montrèrent moins d'égards. Entre eux, parlant de lui, ils « disaient: le père Victor; et le deuxième ouvrier, qui
-enviait sa place, osa un jour l'interpeller: « Eh! le vieux! »
+enviait sa place, osa un jour l'interpeller: « : a Eh! le vieux! »
 M. Victor en fut aussi ému que de la suppression de:
 son couvert. Le même soir, il aperçut son sac de tapisserie dans un débarras. Il sentit trop âprement qu'il
 était chez les autres et dit au patron, avec douceur et
@@ -809,7 +813,7 @@ Le cri de la marmaille au bec écarquillé parcourait
 l'espace.
 L'un d'eux tenait une poupée minable, crasseuse, à
 laquelle ils ressemblaient tous; elle avait l'air d'être de
-la famille: le petit dernier. de
+la famille: le petit dernier. M. Victor attendait quelquefois cinq minutes avant
 : de pouvoir planter un clou, mais il n'en plantait jamais « un qui ne fût planté en conscience. Quand il eut mis en
 montre, sur le trottoir, deux malles et un petit sac, on
 pépia dans le quartier:
@@ -817,7 +821,8 @@ Es « Vous avez vu? C'est des affaires de riches. »
 
 [p. 45] Des voyageurs de commerce, en route vers la gare,
 s'arrêtaient, flairant la bonne affaire.
-Bientôt, des gens le pressèrent, criant par le soupirail: « Monsieur Victor! Quand commencerez-vous ma
+Bientôt, des gens le pressèrent, criant par le soupirail: « Monsieur Victor! Quand commencerez-vous ma marmotte? »
+
 Au bout de six mois les commandes le dépassaient, ET
 ï mais il n'en exécutait ni plus vite ni plus mal la première à rendre, ;
 Un parfum d'abondance monta de la cave où le
@@ -969,7 +974,7 @@ chopes. »
 Chacun, tenu coi par la gêne, aspirait son bruit. Un
 merle siffla et changea de perchoir. On entendit, net, le
 coup sec des pattes agriffant le barreau.:
-— « sent si mauvais ici, se plaignit madame du
+— « a Ça sent si mauvais ici, se plaignit madame du
 Trieux. Allons-nous-en, dites. » Dans le groupe des
 
 [p. 53] journaliers, un homme se frappait glorieusement la
@@ -1016,7 +1021,7 @@ Les Flamands parlaient bas.
 aflirma le père Bousigue qui versait les vingt chopes.:
 Ses compagnons les vidèrent en souhaitant:;
 — ÇA la tienne! »
-Il répondit: la vôtre » et biberonna son litre avec
+Il répondit: A la vôtre » et biberonna son litre avec
 un renvoi du gosier. Ça ne passait plus. Il s'assit, les;
 mains entre les genoux, ses gros doigts pendant vers la
 bouteille posée au sol.
@@ -1062,7 +1067,8 @@ château de famille échoué au bord d'un bois du Nord,
 profond comme la mer et où l'on ne chassait plus.
 Monsieur de Samer et ses amis y avaient accompli des
 prouesses dont les plus jolies villageoises gardaient le
-souvenir. Sa veuve laissa vivre en paix le gibier qu'il
+souvenir. Sa veuve laissa vivre en paix le gibier qu'il tuait trop.
+
 Sur le sol vert des routes mortes, les lapins jouaient
 maintenant en famille. On voyait, parmi leurs cabrioles,
 paraître l'envers blanc de leur queue. Ils pullulaient.
@@ -1075,7 +1081,8 @@ récalcitrants. «
 [p. 60] « Laissez en paix cette sainte femme qui est la Providence du pays. »
 Elle donnait à tous: au pape, aux hautes et grandes
 dames patronnesses, à l'évêque doucereux, au curé
-caressant, au sacristain furtif et aux madrés chemineaux qui se confiaient son adresse pour y venir
+caressant, au sacristain furtif et aux madrés chemineaux qui se confiaient son adresse pour y venir chiner ».
+
 Il passait, nu-pieds, des mendiantes de village, entortillées de toile à sac; leur besace, bosselée de croûtons,
 raclait les de leur dos maigre et elles avaient noué
 leur face résignée, aux yeux astucieux, dans un vieux
@@ -1204,7 +1211,8 @@ la redoutable évidence. Il fallut pourtant s'y rendre. Ce » fut la panique:
 
 « Ma de Dieu!.. Tout brûle! Va t'en quere le sac
 qu'est dans le bahut. Et les petits papiers d'argent
-prêté... Et la vaque!… Et le viau! Tire dessus!
+prêté... Et la vaque!… Et le viau! Tire dessus! Hue! »
+
 Les flammes ondoyaient comme les longs cheveux
 d'une baigneuse surprise par une bourrasque. Des
 bandes de rats, la queue ondulant au vent de leur fuite,
@@ -1397,7 +1405,7 @@ ne parvenais pas à lire l'inscription, m'intriguait. Enfin,
 
 je déchiffrai avec application:
 
-.. En effet, je voyais maintenant, derrière les vitres du
+.. DÉ... BI... TANT En effet, je voyais maintenant, derrière les vitres du
 rez-de-chaussée, resplendir les couleurs limpides des
 liqueurs populaires. Mon ami Vancoppenhole, marchand
 de jambons, jambons frais, jambons salés, jambons de
@@ -1505,7 +1513,9 @@ disparu.
 4 2419.
 
 4 une ville riche ME REU
-F. [p. 79] A fortune d'Armentières est récente. Elle fait partie
+F. [p. 79] Armentières, novembre 1908
+
+LA fortune d'Armentières est récente. Elle fait partie
 de ce mouvement de prospérité industrielle qu'ont » suivi les cités du Nord: Roubaix, Tourcoing, et qui fait
 déborder la population de Lille hors des vieilles murailles, dans des quartiers de maisons en bois soumis
 aux servitudes militaires. De temps ancien et jusque
@@ -1709,7 +1719,7 @@ deux sous et je marchai plus vite. Ses compagnes la
 
 regardèrent avec envie et colère, et elle les fuit. Écartant les cheveux qui voilaient leurs regards luisants,
 
-— Moi aussi, Monsieur! Moi aussi, Monsieur!
+— elles crièrent Moi aussi, Monsieur! Moi aussi, Monsieur!
 
 Elles couraient en m'entourant de si près qu'elles
 touchaient mes habits. Une petite, toute petite, paraissait infirme; elle ne parvenait pas à rejoindre les autres,
@@ -1824,7 +1834,8 @@ de sa pinte d'étain:
 — Quelle affaire! On a tout de même trop cassé!
 Un tout jeune, la casquette enfoncée jusqu'aux
 sourcils, dit:
-— Si on n'avait rien cassé, on n'aurait rien eu des
+— Si on n'avait rien cassé, on n'aurait rien eu des patrons.
+
 Ils crachèrent et se remirent à sucer le long tuyau
 
 [p. 89] blanc de leur pipe. Le tour des tables fumait comme un
@@ -1966,8 +1977,7 @@ feu le nécessitait moins, afin de justifier la persistance
 du soin qu'il en prenait. C'est bon le feu, quand on est
 si vieux. Assuré, par le ronflement, du tirage établi, le
 garçon de l'hôtel arrivait en courant, les pieds à droite,
-la tête à gauche, oblique comme un voilier qui vire et À
-dans la salle d'attente où il n'y avait eu de feu qu'une
+la tête à gauche, oblique comme un voilier qui vire et À la porte. Il se réfugiait à la gare, dans la salle d'attente où il n'y avait eu de feu qu'une
 fois, allumé par Sac d'Os avec du bois trouvé.
 Le poêle, surpris par cette innovation, fuma tellement
 qu'il fallut l'éteindre. On courut porter les tisons flambants dans la cheminée du chef de gare, laquelle ne
@@ -2001,7 +2011,7 @@ respect. Il ne s'en montra pas digne car il se saoula
 bientôt d'une façon dégoûtante, mais il grandit dans
 l'estime de l'Hôtel de la Gare dont il devint un excellent
 client. Assis auprès du poêle, il tisonnait en buvant du
-vin et s'irritait contre le garçon joufflu s'il ne servait,
+vin et s'irritait contre le garçon joufflu s'il ne le servait,
 pas de préférence.
 
 — « Je suis pas un malheureux. J'ai de l'argent pour
@@ -2017,9 +2027,10 @@ allaient le voler, que ceux-ci s'en faisaient un jeu. Par
 là commença un jour une grande dispute. Lequien, un
 propriétaire ladre et avide de considération, dit à
 
-; — « Pourquoi me regardes-tu ainsi, vieux filou, as-tu
+; — « Sac d'Os Pourquoi me regardes-tu ainsi, vieux filou, as-tu
 peur que je dise où tu as volé ton argent? »
-Cest qu'es un voleux. m'as fait travailler
+
+Sac d'Os répliqua Cest qu'es un voleux. m'as fait travailler
 dans tes latrines pour quinze sous! »
 
 Un valet de Lequien surnommé « Zoulou » pour
@@ -2105,7 +2116,7 @@ Le front bas et les poings levés, il s'élança, criant:
 « Tonnerre de Dieu! Le premier qui m'em... je lui
 rentre dedans! »
 
-[p. 103] Ceux qui étaient là s'enfuirent raconter leur épouvante et sa maison inspira la terreur. Le buraliste chuchota qu'il avait écrit deux fois à mademoiselle Charlotte Rey, à Saint-Lazare et sans recevoir de réponse.
+[p. 103] Ceux qui étaient là s'enfuirent raconter leur épouvante et sa maison inspira la terreur. Le buraliste chu-, chuchota qu'il avait écrit deux fois à mademoiselle Charlotte Rey, à Saint-Lazare et sans recevoir de réponse.
 Fatiguée de le nourrir, sa mère lui dit qu'on embaull chaït dans le canton de Pont-à-Marcq, mais travailler
 aux champs lui répugnait::
 Moi, masser pour quarante sous par jour et bouffer
@@ -2160,6 +2171,8 @@ puis alla parader et pinter dans le bourg.
 Du seuil de l'église, le curé lui fit les gros yeux. il
 alla vers lui:
 « Le maire m'envoie pour décrocher votre coq. »
+
+— « Mon coq. »
 — « Parfaitement. Le coq du clocher. »
 — « Jamais de la vie! »
 — « On me paie cinq francs pour le faire. Cinq francs
@@ -2236,8 +2249,7 @@ apparaissait redoutablement agrandi et angoissant.
 Au matin, Blondeau, le garde, s'en vint sournois,
 traînant de la paille. Mais Siméon r'était pas « crevé ».
 PRE Il sortit, vert de froid, hoquetant la Carmagnole entre
-ses dents qui claquaient:
-Vive le son du canon! » LA
+ses dents qui claquaient: Et le bon Dieu dans la m... Vive le son du canon! » LA
 Le Maintenant il a disparu du pays. Il doit frauder du côté d'Armentières. pol
 côté d'Armentières. ne
 

@@ -9,12 +9,19 @@ wordCount: 33245
 ---
 Dans les vingt cahiers de leur cinquième série, année
 scolaire 1903-1904, nos cahiers ont publié
-— Henri DAGAN.— les massacres de Kichinef.
-— Paul Dupuy. — la vie d'Évariste Galois.. 2
-— le monument de Renan...................
-— Georges Clemenceau. — Discours pour la liberté 2 »
 —
-Daniel Halévy. — Histoire de quatre ans, =.
+
+V-i. Henri DAGAN.— les massacres de Kichinef.
+— 2 » V-2. Paul Dupuy. — la vie d'Évariste Galois.. 2
+—
+
+V-3. le monument de Renan...................
+— 2 »
+
+V-4. — Romain Rolland. — Le Théâtre du Peuple, épuisé V-5. Georges Clemenceau. — Discours pour la liberté 2 »
+—
+
+V-6. Daniel Halévy. — Histoire de quatre ans, =.
 — Henri Michel.— Notes sur la Hollande et sur
 l'intimité. — Henri Lebeau, Jérôme et Jean Tharaud.
 Robespierre“... MAMIE Ne SEE —
@@ -25,9 +32,16 @@ II. — le matin........ prix actuel
 V-13.— GABRIEL TRARIEUX.— (les Vaincus.— Hypatie 3 »
 — Émile Moselly. — Jean des Brebis ou le
 livre de la misère........ ÉPUISÉ
-— le congrès de Dresde, — édition GASTON
-— FRANÇOIS PoRCHÉ. — à chaque jour....... —
-Louis MÉNARD. — Prologue d'une Révo- ati
+—
+
+V-16. le congrès de Dresde, — édition GASTON
+— FRANÇOIS PoRCHÉ. — à chaque jour....... — 2 »
+
+V-18. Louis MÉNARD. — Prologue d'une Révolution 4 »
+
+V-19. — Jérôme et Jean Tharaud. — les hobereaux 1 »
+
+V-20. — congrès des U. P. mai 1904 2 »
 Voir en fin des autres cahiers les conditions et le
 prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
@@ -108,8 +122,7 @@ camarades, étaient beaucoup moins corrompus qu'ils
 n'auraient voulu le faire croire; je m'aperçus bientôt que
 ces fanfarons de vice posaient pour les mauvais sujets
 qui ne respectent rien. Mais leur gaîté factice et forcée
-4 n'en était pas moins celle de gens blasés avant l'âge; ils
-méchantes et bêtes. Je me sentais déraciné.
+4 n'en était pas moins celle de gens blasés avant l'âge; ils se complaisaient aux plaisanteries sales, aux brimades méchantes et bêtes. Je me sentais déraciné.
 
 C'est seulement chez mes amis de Genève que j'ai
 trouvé une complète intimité. Nous avons passé ensemble les années les plus heureuses de notre existence,
@@ -142,9 +155,8 @@ patriotique, prête à repousser le puissant envahisseur.
 A Genève, les étudiants de l'Académie constituèrent
 aussitôt un corps de volontaires, sous les ordres du
 général Klapka. La Société de Zofingue mit au concours
-un chant patriotique sur l'air du « Rufst du mein Vater- … « land et ce fut le jeune bellétrien Henri Rœhrich, étudiant en philosophie, qui obtint le prix. Voici quelques
-vers de ce chant qui est devenu l'hymne national de la
-O monts indépendants,
+un chant patriotique sur l'air du « ce Rufst du mein Vater- … « land et ce fut le jeune bellétrien Henri Rœhrich, étudiant en philosophie, qui obtint le prix. Voici quelques
+vers de ce chant qui est devenu l'hymne national de la Suisse française O monts indépendants,
 Répétez nos accents
 
 Nos libres chants ! |...
@@ -158,6 +170,9 @@ L'arbre au Grütli planté
 La liberté!
 Que d'âge en âge,
 Malgré l'orage,
+
+Cet héritage
+
 Soit respecté, Rœhrich, à l'époque où il était encore simple étudiant en théologie, manifestait déjà brillamment ses
 qualités de musicien, de poète et de philosophe. (1)
 . Nous l'avions nommé président de la Société de BellesD Lettres, parce que cet honneur lui revenait de droit. Il
@@ -177,7 +192,7 @@ tête bien construite, à la physionomie ouverte, au sourire:
 spirituel et quelque peu moqueur, à la parole facile, à
 l'esprit délié et subtil. Dans nos discussions, sa tendance
 à la controverse se traduisait par certaines thèses paradoxales, qu'il lançait hardiment et soutenait avec beaucoup de verve. Ses convictions religieuses n'ont jamais
-‘rien d'étroitement dogmatique. Je me trompe sans
+‘rien eu d'étroitement dogmatique. Je me trompe sans
 doute, mais j'ai souvent eu l'idée que, s'il eût été élevé
 dans un autre milieu, sa nature peu mystique l'eût
 peut-être incliné vers le scepticisme. (1) Quoi qu'ilen De.
@@ -254,7 +269,12 @@ Dieu, pour l'aimer et te donner à lui, et tu seras heureux,
 et tu vivras dans le temps et dans l'Éternité.:
 Salut fraternel et serrement de main.
 Adieu,
-Mon cher Milliet,
+
+H. E. Balavoine
+
+Balavoine à Paul
+
+Strasbourg, 3 décembre 1863. Mon cher Milliet,
 Je suis entre l'enclume et le marteau; je viens de Charybde et je cours à Scylla; j'ai fini, mes examens et je
 prépare ma thèse. La situation n'a rien, comme tu le vois,
 de particulièrement gai, mais c'est une raison de plus pour
@@ -332,7 +352,7 @@ toujours ton ancien et affectionné co-bellétrien, un vieil:
 ami, qui pense toujours avec plaisir à ces amusantes! LE
 soirées que tout concourait à rendre intéressantes et qui
 sont déjà si loin de nous. — Écris-moi, ce sera une bonne
-action. A. .…
+action. Dresde, 9 mars 64. .…
 J'ai visité la galerie de tableaux; tu sais combien il y
 a là de chefs-d'œuvre. J'y suis allé six ou sept fois. Je n'ai
 pas encore tout vu et tout ce que j'ai vu je ne l'ai pas
@@ -376,8 +396,7 @@ droiture de son jugement, la sagesse de ses conseils
 ont créé autour du vénéré pasteur une atmosphère d'un
 charme bienfaisant.
 La lettre suivante nous révèle un sentiment tendre et
-(1) Marc Doret a publié un excellent livre intitulé Les Convictions
-Robert, éditeur, 1908).
+(1) Marc Doret a publié un excellent livre intitulé Les Convictions protestantes (H. Robert, éditeur, 1908).
 
 mes maîtres et mes amis VOTE
 
@@ -457,8 +476,7 @@ entraîne et vous endort, le fleuve vous entraîne et vous
 fait vivre.
 Comprends-tu? Je te parle peut-être suisse allemand. Que
 
-[p. 24] veux-tu? Chacun parle son langage et les bons
-n'en méprisent aucun, pas même celui des singes,
+[p. 24] veux-tu? Chacun parle son langage et les bons philosophes n'en méprisent aucun, pas même celui des singes,
 s'il existe.
 
 Tu sauras du moins l'influence du Rhin sur ton vieux
@@ -482,9 +500,15 @@ naturels, aucune étude ne saurait les remplacer. Albert!
 
 a toujours eu l'œil et la main d'un maître. — C'est aussi
 de leurs parents que les frères Darier avaient hérité,;
-avec le goût et le talent artistiques, un autre don précieux et rare, une extrême bonté. à
+avec le goût et le talent artistiques, un autre don précieux et rare, une extrême bonté.
 
-.… Je n'ai qu'à me féliciter d'être entré chez M. Gleyre et
+Albert Darier à
+
+.… Paul M.
+
+Paris, 22 mars 1863.
+
+Je n'ai qu'à me féliciter d'être entré chez M. Gleyre et
 j'espère que bientôt tu viendras grossir le nombre de ses
 élèves. Notre digne patron est un homme sérieux, conscien-
 
@@ -521,7 +545,10 @@ des nouvelles de Richard; il est rédacteur d'un nouveau
 journal, le Charivari provincial, et me demande à grands
 cris une chronique charge des Beaux-Arts. C'est toujours:
 laimable railleur que nous connaissons.
-Albert Darier à Paul .…
+Albert Darier à Paul .… M.
+
+Paris, 19 juin 1863.
+
 Tu me fais plusieurs questions sur la vie d'un rapin à
 Paris, je vais Le répondre: En été il n'y a modèle à l'atelier
 
@@ -538,8 +565,7 @@ cher ami, de te voir des nôtres. La rentrée est au mois de
 septembre; si tu veux m'attendre, je serai là pour te
 patronner. Dans le cas où tu voudrais entrer de suite à
 l'atelier, voici les conditions pécuniaires: 30 francs pour la
-masse; trois mois payables à l'avance à 10 francs
-total, 60 francs. De plus, il est d'usage de payer une bienvenue que l'on boit à l'atelier, vin chaud, punch, bière, etc.,
+masse; trois mois payables à l'avance à 10 francs 30, total, 60 francs. De plus, il est d'usage de payer une bienvenue que l'on boit à l'atelier, vin chaud, punch, bière, etc.,
 tu recevras en entrant ton petit contingent de charges;
 elles ne sont pas lourdes à porter; avec un peu d'esprit et
 de complaisance, on s'en tire. Lorsqu'on te demandera de
@@ -591,6 +617,10 @@ signalé.
 [p. 28] Comme beaucoup de jeunes gens très travailleurs,
 mon ami éprouva, à la suite de ses examens, les déplorables effets physiques du surmenage intellectuel. « )
 
+Jules Nicole à Paul
+
+25 août 1863.
+
 Voici un mois bientôt que tu m'as quitté. Je préparais
 alors mes examens, quand le mauvais sang, dont les sciences
 m'approvisionnaient, se mit à sortir avec une énergie surprenante. Je ne laissai pas d'en être excessivement affaibli.
@@ -617,7 +647,7 @@ comme si c'était un autre qui dût s'en aller: j'écris, je réponds, je cours,
 de ma vie, celle qui m'inquiète le plus, qui m'empêche de
 dormir, mais on dirait tout à fait que c'est du dévouement.
 Viendra aussi pour moi l'heure où je verrai fuir mon pays,
-les montagnes que je n'ai jamais quittées… à
+les montagnes que je n'ai jamais quittées… Pâquis, 7 septembre 63.
 
 Cher ami, j'ai trouvé, j'ai trouvé! Je pars à la fin de ce;
 mois pour l'Allemagne. Tout est au-delà de mes plus audacieuses espérances. Mon élève n'est pas un de ces bambins
@@ -673,7 +703,11 @@ idées sont si élevées pour une personne de haute classe;
 fils, sachant déjà qu'il serait riche et très en vue, regardait
 comme ses inférieurs les pauvres et les simples citoyens
 « Je désire beaucoup que l'instituteur combatte cette disposition, » — Je crois que de ce côté-là, elle a bien trouvé son
-homme. À
+homme.
+
+Paul À Jules Nicole
+
+10 septembre 1863. Cher ami,
 
 Ta dernière lettre, je t'assure, a été une bien grande joie
 pour moi,un vrai rayon de soleil. Je me représentais si bien
@@ -875,9 +909,10 @@ battu avec lui. De là vitres et tables cassées, chemises
 déchirées, le tout pour l'édification de Zofingiens (1) présents à la scène et de cinq jeunes membres remplis
 jusqu'alors d'un zèle brûlant.
 
+8
+
 Jules Nicole accepta une place de précepteur en
-Espagne. Il m'écrivait de Madrid le 29 janvier, puis le:
-février 1864 : .…
+Espagne. Il m'écrivait de Madrid le 29 janvier, puis le: 4 février 1864 : .…
 Je demandais un jour à l'un de mes élèves: Qu'arrivat-il à Jésus-Christ six semaines après sa Résurrection? —
 Il y eut un profond silence et de grandes méditations.
 Enfin le plus intelligent des deux me répondit: « Le
@@ -931,7 +966,9 @@ J'espère que tu m'écriras. Tu ne peux te figurer combien
 j'ai soif d'amitié, de souvenirs, de poésie. Fais mes amitiés
 aux Darier. Adieu, mon cher ami, pense toutes les fois que
 
-tu pourras à y
+tu pourras à J. Nicole
+
+Madrid, 5 mai 64.
 .… Le comte d'A..., grand-père de mes élèves étant mort,
 tous les projets d'un prompt retour en Suisse et d'une petite
 station à Paris sont renversés. Il faut que je dise adieu aux
@@ -1012,7 +1049,7 @@ esprit, mon intelligence sont tellement à l'état de repos que
 je grossis et que je prends du ventre. Il y a des moments
 où, m'arrêtant sur le chemin de la vie, pour regarder ces
 deux bambins qui sont toujours à ma suite pour écouter
-les sages conseils que je leur donne, il me semble que je
+les sages conseils que je leur donne, il me semble que je suis papa.
 
 J'ai eu pourtant, il y a deux mois, quelques heures de
 joie et de poésie. Nous avons été voir l'Escurial le Vendredi-Saint. Je connaissais l'Escurial par la géographie, par
@@ -1063,8 +1100,7 @@ ronde et voûtée, dont les parois sont garnies de niches en
 étages. Dans chacune de ces niches est un cercueil de
 pierre: La plupart des cercueils portent des noms de rois
 en lettres noires. Charles-Quint, Philippe II, et tous les souverains d'Espagne, sont placés d'après l'ordre de leurs
-règnes. Quelques cercueils attendent leurs noms.
-peut déjà voir et toucher la place où elle sera. C'est pour
+règnes. Quelques cercueils attendent leurs noms. Isabelle II peut déjà voir et toucher la place où elle sera. C'est pour
 cela quelle n'aime pas l'Escurial et qu'elle y séjourne le
 moins possible.
 Avant d'être mis dans le caveau, le cadavre d'un roi
@@ -1141,14 +1177,19 @@ les tragédies de Sophocle! Mais non, je m'appelle Nicole, je
 porte un chapeau noir, un frac les dimanches, et j'enseigne
 le système décimal à deux bambins tondus à la malcontent.
 
-.. À peine de retour à Genève, je me suis lancé dans la
+..
+
+Septembre 64.
+
+À peine de retour à Genève, je me suis lancé dans la
 politique. J'étais de ce cortège d'électeurs qui, — tu en as
 (1) Toreno, né en 1786, mort en 1843, défendit son pays contre les
 Français en 1808; député aux Cortès en 1811, il proposa de supprimer les ordres monastiques et l'Inquisition. Exilé à plusieurs
 reprises, il vint résider à Paris. En 1834, il fut nommé ministre des
 finances par la reine Christine, puis Président du Conseil. IL
 supprima l'ordre des Jésuites, mais dut donner sa démission en
-1835. Son Histoire de la Révolution d'Espagne a été traduite par
+1835. Son Histoire de la Révolution d'Espagne a été traduite par L. Viardot.
+
 (2) « Don Quichotte est autre chose que la poésie grecque,
 quelque chose qui n'est pas inférieur. » (Note de J. Nicole)
 
@@ -1174,6 +1215,8 @@ noms.
 
 Me sera-t-il donné d'aller vivre à Paris? C'est trop beau
 pour être possible. (1)
+
+Madrid, ii décembre 64.
 
 .… Me voici de nouveau en Espagne pour une année.
 Mon cher ami, dans les premiers temps de ta vie
@@ -1239,15 +1282,15 @@ ministre Balavoine, ou bien retournerai-je en Espagne?
 autant d'X, d'Y et de Z dont je laisse au temps le soin de tirer la valeur.
 
 J'ai acheté dernièrement une belle édition de l'Odyssée,
-j'espère que nous ferons le chant II.
+j'espère que nous ferons le chant III.
 
-É Hier a été signé un contrat qui me lie auprès d'une
+Genève, 12 août 65. Hier a été signé un contrat qui me lie auprès d'une
 
 famille russe... en qualité de précepteur. J'irai d'abord en
 
 Autriche, à Ischl, où. mes nouveaux élèves m''attendent.
 
-De là, la grande locomotive du Destin me conduira jusqu'à
+De là, la grande locomotive du Destin me conduira jusqu'à Saint-Pétersbourg.
 
 Au moment de m'éloigner tellement et pour bien longtemps peut-être, tu comprends si je désire te voir et lavoir.
 Viens donc, cher ami, le plus tôt possible, si tu veux que
@@ -1326,6 +1369,8 @@ choses, mais tout cela ne m'a pas fait plus d'impression
 qu'un rêve ridicule, et je me trouve aussi naïf que
 lorsque je ne voulais pas X... à la Société de Belles-Lettres, parce qu'il allait très souvent au café, sans demander la permission à son oncle.
 
+Pétersbourg, 15 octobre 67.
+
 Me voici de retour dans mes quartiers d'hiver, à cinq
 cents lieues de Paris et sans aucune espérance probable d'y
 revenir avant longtemps. Tout le monde autour de moi est
@@ -1378,6 +1423,12 @@ beaux vers, mais je me les représente tous avec la même
 figure et le même son de voix. C'est un reproche que j'ai
 souvent entendu faire au théâtre de Victor Hugo, et en y
 réfléchissant ce reproche me paraît fondé. (1)
+
+Il
+
+Paul M. à J. Nicole
+
+Paris, 33 février 68.
 
 Nous espérions passer ensemble cet hiver à Rome. Le
 principal motif qui m'a retenu ici, c'est l'éducation de ma
@@ -1563,7 +1614,7 @@ main, et pour les habituer à réfléchir avant de tracer
 une ligne, Lugardon nous faisait dessiner sur une
 feuille de papier collée sur une planche, à la façon des.
 architectes. Nous dessinions directement au crayon:
-noir ou à la sanguine, sans esquisse préalable au
+noir ou à la sanguine, sans esquisse préalable au fusain.
 
 Lugardon retouchait peu nos dessins, il préférait
 tracer en marge quelques traits qui, mieux que des;
@@ -1594,7 +1645,7 @@ pointillé monotone et papillotant. Le public a raison de
 
 [p. 59] ne pas apprécier beaucoup ces tours de force. Les procédés très simples qui furent employés par les primitifs
 et aussi par Léonard, par Michel-Ange, Raphaël, Titien,.
-Corrège et bien d'autres, sont plus modestes et conservent peut-être quelque mérite, bien qu'aujourd'hui
+Corrège et bien d'autres, sont plus modestes et conservent peut-être quelque mérite, bien qu'aujourd'hui démodés.
 
 Avec une rare conscience, Lugardon a fait d'admirables copies. Il choisissait, parmi les chefs-d'œuvre, non
 pas ceux qui auraient pu développer ses défauts natifs,
@@ -1919,7 +1970,7 @@ Christ expirant sur la croix. 1843 (église de Gex), — Ruth
 [p. 68] et Booz (à M. Dufour, banquier à Paris). — Calvin refuse
 la Cène aux Libertins. — Portraits de madame Bernard,
 
-de W. A. Tôpfer, de R. Tôpfer, de M. Schenker-Scheener,;
+de W. A. Tôpfer, de R. Tôpfer, de M. Schenker-Scheener,; de Garibaldi (1861); de M. Gautier, ingénieur, de M. Hentsch-Ghastel, de la mère de l'auteur, au Musée de Genève.
 
 Pour Versailles, quelques portraits historiques dont
 Louis XIII (d'après Philippe de Champagne), et un tableau.
@@ -2089,8 +2140,7 @@ les types des passants, et à constater leurs ressemblances incontestables avec 
 maîtres d'autrefois ont peint ou sculpté les portraits. Un
 vieux mendiant qui me demandait l'aumône, avait
 gardé sur son visage bien construit la majesté des
-anciens consuls. Ici, un marchand de poissons semblait un moulage en chair et en os du premier Brutus; là, un forgeron au regard farouche faisait penser à
-Plus d'une fois la Fornarina ou la Psyché de Raphaël
+anciens consuls. Ici, un marchand de poissons semblait un moulage en chair et en os du premier Brutus; là, un forgeron au regard farouche faisait penser à Caracalla. Plus d'une fois la Fornarina ou la Psyché de Raphaël
 sont venues poser dans mon atelier; et le soir dans mes
 promenades solitaires, j'apercevais parfois, assises dans
 l'ombre mystérieuse de quelque portique, ces femmes
@@ -2315,6 +2365,9 @@ avec un véritable ravissement. Les fragments de lettres
 que je transcris ici témoignent d'un enthousiasme qui
 manque DEntPiRe de mesure, mais non de sincérité.
 Paul M. à sa mère
+
+Genève, 29 juillet 66.
+
 Jamais le trajet de Paris à Genève ne m'a paru moins long.
 J'avais pour compagnon de route un jeune abbé, précepteur des enfants de M. de Nicolaï. Nous avons discuté théologie, morale, littérature, philosophie, métaphysique, etc.
 J'étais étonné de voir combien, avec de l'instruction et de
@@ -2401,7 +2454,11 @@ plus de demandes que de places. Il semble que cet endroit
 ait un charme particulier qui attire les originaux et les
 femmes de lettres.
 Lettres de Paul M. à sa sœur Louise
-.… Écoute ma leçon: Au quinzième siècle, l'architecture
+.…
+
+Florence, 9 août 66.
+
+Écoute ma leçon: Au quinzième siècle, l'architecture
 gothique était devenue flamboyante et les grandes lignes
 des monuments disparaissaient sous la surcharge d'une
 ornementation exubérante. Brunelleschi fut le principal
@@ -2561,7 +2618,11 @@ cortège de jeunes femmes accompagne la Vierge. Tout cela
 est dit simplement, sans l'ombre de malice, sans la moindre
 prétention à l'esprit, et c'est délicieux.
 Paul M. à sa mère
-.… Dante a décrit, avec la sombre puissance de son génie,
+.…
+
+Août 1866.
+
+Dante a décrit, avec la sombre puissance de son génie,
 toutes les horreurs de l'Enfer, mais l'homme qui a le mieux
 connu le Paradis, c'est assurément Fra Angelico. Il se sent
 là chez lui, c'est un habitué de la maison.
@@ -2616,7 +2677,11 @@ païen, d'un peu sensuel, bien qu'elle soit infiniment délicate
 dans sa naïve pureté?
 
 [p. 96] Paul M. à son père
-.… N'allez pas croire que j'admire également tous les primitifs. On l'a souvent remarqué, les plus belles périodes de
+.…
+
+Florence, août 1866.
+
+N'allez pas croire que j'admire également tous les primitifs. On l'a souvent remarqué, les plus belles périodes de
 l'art, soit en Grèce, soit en Italie, ont été précédées d'une (
 période de maniérisme. De même en France, le roman de
 l'Astrée et les raffinements des Précieuses ont précédé la
@@ -2663,6 +2728,8 @@ s'inspirant de la réalité, avait su trouver un style plus
 simple, plus robuste et plus sain.
 
 Paul à Alix Payen
+
+Florence, 4 septembre 66.
 
 Chère sœur. J'ai reçu ta bonne lettre qui contenait un
 mot de maman et un dessin de Louise. Il me semblait vraiment causer avec vous. Je reconnais si bien ma Bonti qui
@@ -2737,7 +2804,11 @@ bien raison de me les recommander; c'est beau et simple
 au delà de toute expression. Qui n'a pas vu cela ne sait pas
 ce que c'est qu'Andrea del Sarto. Ses fresques sont supérieures à ses meilleurs tableaux.
 Paul M. à sa mère
-… Dimanche dernier, je suis allé à la chapelle protestante
+…
+
+Florence, ii septembre 66.
+
+Dimanche dernier, je suis allé à la chapelle protestante
 pour entendre prêcher Boissonnas, un ancien bellétrien,
 actuellement pasteur à Livourne. La sincérité des convictions donne à l'éloquence quelque chose de persuasif. Mes
 amis font beaucoup de bien autour d'eux, ils arrachent ces
@@ -2748,7 +2819,9 @@ se marier. Cela me vieillit et me semble extraordinaire,
 comme si le passé pouvait ne pas changer.
 
 J'irai toucher l'argent qui me reste chez MM. Fenzi, banquiers, qui habitent sur la place de la Seigneurie un admirable palais, attribué à Raphaël. Je crois qu'à Florence, les
-banquiers et les épiciers eux-mêmes sont forcés de devenir
+banquiers et les épiciers eux-mêmes sont forcés de devenir artistes.
+
+16 septembre 66.
 
 J'ai vu chez M. Gonin quelques dessins d'Ingres, ce sont
 de délicieux portraits au crayon. Au temps où il était prix
@@ -2840,6 +2913,8 @@ avis ?
 mes maîtres et mes amis à
 
 [p. 102] Paul M. à son père
+
+Sienne, 26 septembre 66.
 
 Je suis arrivé de nuit à Sienne et j'ai parcouru la ville au
 clair de lune; rien de plus fantastique: les rues montent,
@@ -2943,7 +3018,11 @@ et d'aimer.
 
 Louise M. à son frère
 
-. Je vais entrer au cours de M°*° G., troisième degré.
+.
+
+La Colonie, 4 octobre 66.
+
+Je vais entrer au cours de M°*° G., troisième degré.
 J'espère que tu m'aideras un peu, car j'ai peur d'être en
 retard. Je voudrais bien aller te retrouver, mais j'aimerais
 encore mieux que tu viennes ici, car je m'amuse beaucoup.
@@ -2961,6 +3040,9 @@ de poing sur le pauvre vieux piano de M. Pouliquen et l'a
 tout détraqué.
 
 Paul à sa mère
+
+Turin, 3 octobre 66.
+
 J'arrive à Turin passablement fatigué. Parti hier de Pise
 à 4 heures 1/2 du soir, je suis arrivé à Parme à une heure
 du matin. J'ai attendu le jour au café de la gare, étendu
@@ -3010,7 +3092,7 @@ Salles d'asile. — Pensées. — La Société de l'Aubépine.
 Dès leur arrivée à Paris, mes parents avaient été
 heureux de renouer connaissance avec madame Pape
 qu'ils avaient connue au Mans, et qui était restée en
-relations avec la famille Chassevant. Ses filles devinrent les amies de mes sœurs; une de ses élèves épousa
+relations avec la famille Chassevant. Ses filles devinrent les amies de mes sœurs; une de ses élèves épousa Jules Nicole.
 
 Au moment de la guerre, madame Pape adressa à
 ma mère et à moi des lettres émues dont on appréciera
@@ -3087,8 +3169,7 @@ le carreau.
 « Elle resta huit jours entiers muette, immobile
 comme une morte, sans manger, sans dormir, les yeux
 secs, effrayante! On lui parlait de ses enfants, de moi
-qui allais bientôt naître, de son mari... On aurait voulu
-lavoir pleurer, crier; tout était vain. Enfin, le huitième
+qui allais bientôt naître, de son mari... On aurait voulu la lavoir pleurer, crier; tout était vain. Enfin, le huitième
 jour, un soupir se fit entendre, les larmes coulèrent,
 
 des hurlements, plutôt que des cris, s'échappèrent de
@@ -3168,7 +3249,9 @@ longtemps condamnée par le médecin à un repos absolu.
 La peur de laisser sa mère seule en ce monde lui
 inspira des vers profondément pathétiques. L'image
 de la mort la hantait: Dans sa fièvre, elle croit voir de
-.… couverts d'un long suaire,
+.… lugubres fantômes
+
+couverts d'un long suaire,
 Que soulève à regret Le souflle de la nuit.
 Je crois entendre au loin leur voix mystérieuse
 Gémir en m'appelant au pied d'un noir cyprès,
@@ -3300,8 +3383,7 @@ recueillerez le fruit.
 L'aimable femme ne se trompait pas. Le livre fut
 accueilli avec faveur, adopté par le Conseil royal de
 l'Université et par plusieurs Sociétés d'instruction primaire en France et à l'étranger. L'Académie française,
-sur le rapport de M. Villemain, lui décerna un prix de
-francs en 1847.
+sur le rapport de M. Villemain, lui décerna un prix de 3.000 francs en 1847.
 Villemain écrivait :
 Premiers instincts de dignité morale, et pour ainsi
 dire, premier point d'honneur de l'âme excité dès l'enfance, habitude et goût de l'obéissance sortis du développement même de l'être moral, et destinés non pas à
@@ -3535,8 +3617,7 @@ sifflet, le maître battant la mesure avec un livre en bois, les
 
 deux régiments de petites filles et de petits garçons se
 
-[p. 124] mettent à marcher en marquant le pas et en chantant Sur
-Nous nous mettons en marche,
+[p. 124] mettent à marcher en marquant le pas et en chantant Sur l'air de Marlborough Nous nous mettons en marche,
 Mironton, ton, ton, mirontaine;
 Nous nous mettons en marche,
 Pour aller travailler;
@@ -3665,7 +3746,10 @@ qui résume toutes les autres:
 Ce qui importe, c'est que les enfants apprennent à
 : Cette idée prendra dans l'avenir une importance de
 plus en plus grande. Elle suffira pour fonder la vraie
-morale humaine.
+morale humaine. (1)
+
+6
+
 Lorsque j'entrai pour la première fois dans la Salle
 d'asile modèle dirigée par madame Pape, je fus,
 (1) Le respect de la vie est une règle dont les conséquences logiques
@@ -3825,6 +3909,9 @@ répétez pas à mes filles, mais ces misérables m'ont
 tuée! »
 
 [p. 133] Madame la maréchale de Mac-Mahon à madame Pape
+
+"Versailles, 13 décembre 18:14-
+
 J'ai été si péniblement affectée de ce que vous m'avez dit,
 et si touchée de votre dignité dans cette disgrâce que je me
 suis employée auprès du Ministère. Je puis vous assurer

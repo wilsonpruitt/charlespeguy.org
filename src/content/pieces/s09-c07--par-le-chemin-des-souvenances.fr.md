@@ -1375,7 +1375,7 @@ Il était membre de l'Académie française,
 Pour avoir fait de petits vers, étant abbé.
 
 Monique, Agnès et vous, Sylvie, les scarabées
-Ailés, les sphinx, les bourdons passent repassent:
+Ailés, les sphinx, les bourdons passent et repassent:
 Le long des avenues où vous jouiez aux grâces
 Et qu'envahit le flot des plantains et des ronces
 Entre les treillis verts qui ferment les quinconces.
@@ -1573,8 +1573,7 @@ Les murs des logis posés de guingois,
 
 Les murs écaillés, fendillés et moites.
 
-[p. 90] Des croisées bâillaient sur notre passage, Au on
-SE: réunis des époux bien sa ERA) CAE
+[p. 90] Des croisées bâillaient sur notre passage, Révélant soudain la lampe et la table Où sont réunis des époux bien sa ERA) CAE
 NAT avez montré un vieux cimetière
 Que les murs géants des maisons nouvelles RTE
 On l'utilisai gens y viennent.
@@ -1632,12 +1631,12 @@ Il revient C'est à la maison. Je Le revois.
 Il s'assied au salon d'acajou, dans les choses
 Qui tout comme lui ont l'air d'un autre âge, et il cause
 Avec des mots choisis et bien articulés,
-Et chacun prend plaisir à son charmant parler. FUsESS
-SRE Sur la pendule on voit parader Annibal,
+Et chacun prend plaisir à son charmant parler. On étudie.
+On s'édifie.
+On se régale. Sur la pendule on voit parader Annibal,
 Un Annibal ressemblant à lord Palmerston
 
-É [p. 95] nan an coffret que des lauriers festonnent,
-AR: lui-même est mondain, courtois, complimenteur,
+É [p. 95] nan an coffret que des lauriers festonnent, Et ce guerrier semble priser le visiteur, AR: lui-même est mondain, courtois, complimenteur,
 Ce qui lui a valu d'être vainqueur à Cannes.; ÉÉSE a
 si « RES
 Le visiteur est fort galant. Il offre aux dames
@@ -1646,10 +1645,13 @@ Tout exprès à Paris, au Fidèle Berger; SEX
 a pour les offrir des paroles exquises, Des baise-mains, des saluts qu'on faisait aux marquises
 Dont les falbalas blancs neigeaient à Trianon.
 Car il fut à la cour et porte un noble nom.
-revient, Je le trouve amusant et brave homme.
+Il revient, Je le trouve amusant et brave homme.
 En quittant le logis, il emporte l'album LES
 Du salon pour y déposer un madrigal.
-Car il rime au printemps et n'a point son égal; A
+Car il rime au printemps et n'a point son égal;
+
+Pour l'acrostiche. Il A du trait et de la sève.
+
 L'institutrice a lu parfois à ses élèves Peer
 : Au grand ennui de deux conseillers radicaux)
 Des vers qu'il fit pour feu son perroquet Jacquot. RE:
@@ -1778,7 +1780,7 @@ Contre les artisans des métiers qu'il redoute
 Et qui lui font crisper ses poings déjà goutteux.
 Il a cinq fils, roux tous les cinq, et craignant Dieu,
 Qui prient dévotement la Vierge très benoîte.
-sont en velours noirs, leur mine est grave et coite,
+Us sont en velours noirs, leur mine est grave et coite,
 Leur figure en ivoire et leurs yeux sans émoi.
 Sans doute ils sont d'assez bons clercs, sachant les lois
 Du négoce, et parler roman, flamand, saxon.
@@ -1847,6 +1849,10 @@ Et elle sourit et ne veut contrarier personne,
 Et paraît s'amuser des carillons qui sonnent
 Et des petits cadeaux qu'on dépose à ses pieds.
 Le donateur est son ami particulier.
+
+1906-1907
+
+René Salomé
 1906-1907
 
 Ila été tiré de ce cahier douse exemplaires sur

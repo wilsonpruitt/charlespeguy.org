@@ -182,7 +182,7 @@ Ils n'auront pas besoin d'attendre aussi longtemps. Car
 leurs aînés et eux ils tiennent parfaitement dans la
 même carrière. On dit même qu'ils n'y sont point trop
 serrés, qu'ils s'y meuvent à l'aise, bonnement, sans haines et sans beaucoup de compétitions. Car, du
-moins d'après les récits des voyageurs, ce serait une à
+moins d'après les récits des voyageurs, ce serait une carrière où on ne se bouscule pas.
 Ces gens-là non plus, ces gens de leur côté n'ont pas
 besoin de nos considérations ni de nos conseils. Quand
 un pauvre homme a la probité dans la peau, il est perdu.
@@ -416,7 +416,9 @@ la compétence, qui ne s'acquiert point dans les livres, Let
 moins qu'on ne les vende) (qu'on en vende), et que ‘ta
 . cette expérience, dont on se réclame avec une inlassable
 
-de. est même extraordinaire, quand on y pense, et c'est
+fatuité.
+
+Il est même extraordinaire, quand on y pense, et c'est
 
 assurément une note que nous retrouverons, Comme ce À EN
 monde, qui a toujours ce mot d'expérience à la bouche,
@@ -446,7 +448,7 @@ certaine opposition que j'ai fait déjà un certain nombre
 de fois intervenir par écrit dans ces cahiers mêmes. Il
 m'arrive par exemple d'opposer des mots comme intellectuel à industriel, scolaire à vivant, fonctionnaire à
 
-É [p. 23] tribuable, particulièrement universitaire à éditeur. On le
+producteur, fonctionnaire à citoyen, fonctionnaire [p. 23] à tribuable, particulièrement universitaire à éditeur. On le
 sait de reste, je n'y insiste pas. Ce que tout le monde ne
 sait peut-être pas, parce que tout le monde ne vient pas DURS
 me voir, et il a bien raison, c'est que je suis un pauvre
@@ -722,7 +724,7 @@ quelque manière, qui même y pense, n'est même pas
 Le admissible. Il est refusé d'abord. Celui qui succombe à
 la tentation de ce qu'il y a de socialement temporel dans, ‘A
 les puissances intellectuelles, qui même la subit
-. quelque manière, qui même y pense, n'est non plus
+. de quelque manière, qui même y pense, n'est non plus
 même pas admissible. Il est aussi refusé d'abord. Celui
 qui succombe à la tentation de la gloire, qui même la
 subit de quelque manière, qui même y pense, il serait
@@ -905,7 +907,7 @@ avec le ministère de l'Intérieur et la Sorbonne avec la
 Préfecture de police.
 Le troisième degré de la tentation, particulièrement
 dangereux, est le degré de la tentation de la gloire.
-) parce qu'elle s'attaque à des âmes nobles, inconsidérées. :
+) Particulièrement nocive, particulièrement redoutable parce qu'elle s'attaque à des âmes nobles, inconsidérées. :
 Une révolution capitale s'est accomplie, dans l'histoire
 sociale des arts et des lettres, avec l'avènement des
 temps modernes. On oublie trop que le monde moderne,
@@ -1201,10 +1203,9 @@ qu'il ne fût point dit que l'on n'était pas remonté assez
 haut, assez aux sources, quelques ragots venus, descendus jusque du règne de Louis XIV. Peut-être même
 le régime de Louis XI était-il mis à contribution. Mais
 je ne sais pourquoi, on se gardait comme du feu de
-mettre à contribution le régime et le règne de Louis
-(il n'y avait pourtant qu'une toute petite interversion
+mettre à contribution le régime et le règne de Louis IX (il n'y avait pourtant qu'une toute petite interversion
 graphique à faire, le à changer de place, à mettre
-avant le au lieu d'après) Joinville, Guillaume de
+avant le X, au lieu d'après) Joinville, Guillaume de
 
 et le confesseur de la reine Marguerite.
 
@@ -1285,7 +1286,7 @@ d'un peuple, particulier, d'une nation, particulière,
 de tout le monde ou capitalement de la France à la tête de tout le monde, avant tout le monde, en avance
 sur tout le monde; et il ne faut pas dire contemporaine;
 contemporaine se meut avec nous, contemporaine est
-d'un temps qui se meut avec nous, avec le nôtre; conne, poraine varie; on se sert de contemporaine au cours
+d'un temps qui se meut avec nous, avec le nôtre; contemporaine remue; contemporaine bouge; contemporaine varie; on se sert de contemporaine au cours
 d'une phrase, pour marquer un temps comme en passant, au cours d'une phrase, un temps par comparaison,;
 à nous, à notre temps, un temps par voie de relation,
 par la voie de la relation qu'il a à nous, à notre temps,
@@ -1420,7 +1421,8 @@ pas un monsieur en l'appelant contemporain.
 Quand on eut fini d'expliquer aux petits garçons ce
 qu'il y avait dans Taine ancien régime (deux volumes)
 on se garda bien de leur expliquer ce qu'il y avait dans
-Taine Révolution (six volumes) Taine Anarchie (deux volumes) Taine Conquête jacobine (deux volumes) Taine Gouvernement révolutionnaire (deux volumes) et surtout ce qu'il y avait dans ce que Taine si justement (voir ci-dessus) si proprement nomme LE RÉGIME
+Taine Révolution (six volumes) Taine Anarchie (deux volumes) Taine Conquête jacobine (deux volumes) Taine Gouvernement révolutionnaire (deux volumes) et surtout ce qu'il y avait dans ce que Taine si justement (voir ci-dessus) si proprement nomme LE RÉGIME MODERNE, l'aine régime moderne, trois volumes.
+
 Régime moderne. Il faut bien dire ainsi: régime moderne; et tout le monde moderne. Et non pas (seule- à De
 ment) France, ni contemporaine. Et régime moderne
 est le vrai titre du tout, non d'une partie seulement.
@@ -1444,7 +1446,7 @@ dixième de seconde, — tout le monde a été créé splendide, tout le monde, 
 à 4 naires. Trente et quarante générations de Français
 aujourd'hui croient cela dur comme fer. Des indéfinités de générations de Français le croiront toujours. Caréé
 
-; qu'il y a de plus avantageux dans une opération de cette
+; ce qu'il y a de plus avantageux dans une opération de cette
 sorte, c'est que quand elle est faite, elle est faite une
 
 fois pour toutes. Quand un mécanisme de cette sorte
@@ -1454,7 +1456,7 @@ fonctionner. Au contraire. Plus il marche, mieux il
 marche. Et plus il a envie de marcher. De sorte qu'on
 n'en voit pas la fin. Une majorité se grossit par cela?
 seul qu'elle dure. Du moment que l'on s'est mis, et que
-À (4 l'on reste, sous la loi de pure majorité, plus dure,;
+À (4 l'on reste, sous la loi de pure majorité, plus ça dure,;
 plus c'est solide, et plus c'est gros. Plus ça va, plus c'est
 la même chose, et plus c'est la même chose, plus ça va.
 Plus il y a de générations qui ont pris un certain chemin,
@@ -1815,8 +1817,7 @@ ne entendait par ce mot de réactionnaire. Et ce mot de
 réjouir, dit par lui, avait un sens particulièrement à
 à Les détails suivirent, lamentables. Non, en effet, je ne
 savais pas ce qu'ils avaient fait de l'enterrement de
-Berthelot. Quelques indications seulement,
-pour qui entendait, et que le spectateur avait honte à
+Berthelot. Quelques indications seulement, suffirent, quelques indications suivirent, pitoyables, odieuses pour qui entendait, et que le spectateur avait honte à
 rapporter, que l'interlocuteur avait honte à dire.
 Quelques détails échappèrent, suivirent, cortège inavouable de loqueteux, lugubres, mais non pas au
 sens où dans le mot lugubre il y a le mot deuil, ou si
@@ -2101,7 +2102,7 @@ laids, la ville aux trois collines, équidistantes, équilatérales, équitables
 plus ou moins extérieures aujourd'hui, circonférentielles, qui toutes seront graduellement mangées, et
 ainsi deviendront intérieures, savamment, sagement,
 
-4 disposées, semées, ce réseau de rues et de voies, de
+intelligemment espacées, discrètement, élégamment disposées, semées, ce réseau de rues et de voies, de
 veines et d'artères, cette aorte centrale, la Seine, légèrement, lentement, attentivement cintrée, non pas ni.
 
 4 courbée, cintrée (la crosse), ce peuple aussi d'un peuple,
@@ -2408,7 +2409,7 @@ s'amarrer au quai du Louvre, bateaux de charge qui
 F. 1 d'un trait, d'une traite, tout pleins, sans alléger, sans
 relâcher, vont, naviguent jusqu'aux quais de Londres;
 et pleins reviennent; et cette justice aussi, et surtout
-cette justice que vu d'en haut, vu d'en dessus, par.
+cette justice que vu d'en haut, vu d'en dessus, vu par.
 
 celui qui passe ou va passer dessus il fait une fort belle,
 
@@ -2466,7 +2467,7 @@ les Invalides sous la neige sans qu'aussitôt cette neige
 soit la neige impériale de la retraite de Russie, car il
 n'y a jamais eu qu'une neige qui soit tombée sur le dôme
 des Invalides, et c'est la neige de l'Empereur, la neige
-impériale de la retraite de Russie, comme il n'y a jamais qu'une neige qui soit tombée dans cette
+impériale de la retraite de Russie, comme il n'y a jamais eu qu'une neige qui soit tombée dans cette
 retraite impériale de Russie, il n'y a jamais eu qu'une
 neige impériale, une neige de l'Empereur, et par un singulier rapprochement, par un profond accord intérieur,
 100 c'est la neige de Hugo, la neige qui jamais plus ne
@@ -2686,7 +2687,7 @@ lon sait ce que c'est qu'un été et un hiver, un printemps
 et un automne, où l'on n'a point perdu le souvenir des
 quatre saisons, où l'on sait aussi ce que c'est que le
 jour et la nuit, bourgs et villes des églises et des maisons de ville, tant de bourgs et presque autant tant
-… villes que tant de municipalités modernes, inlassablementconjurées, n'ont point réussi à détériorer, ni à ruiner
+… de villes que tant de municipalités modernes, inlassablementconjurées, n'ont point réussi à détériorer, ni à ruiner
 sensiblement, ces bourgs serrés, mais non point étouffés, ces cercles et ces parfaites ovales des remparts, ces
 
 fossés linéaires, ces mails, circonférentiels, et ces mar-
@@ -2736,8 +2737,7 @@ de l'Ile de France, le très parfait Soissonnais; non pas
 seulement tant de hautes et profondes forêts; mais le
 pays aux lignes admirables, où des étangs et des marais
 savent être plus parfaitement beaux que des lacs, le pays
-aux plans parfaits, aux courbes et ondulations parfaites, ù Le
-rables, aux descentes presque sans montées, aux descentes qui sont des descensions, aux lignes de repos et
+aux plans parfaits, aux courbes et ondulations parfaites, aux lignes presque planes parfaites, aux descentes admirables, aux descentes presque sans montées, aux descentes qui sont des descensions, aux lignes de repos et
 d'action, aux lignes de beauté, aux lignes parfaitement
 nobles, le pays de Racine et de La Fontaine.
 Pays des vallonnements et des toisonnements et des
@@ -2825,7 +2825,7 @@ chevaux pour les fermes; et au milieu de la ligne plusieurs grands triangles et 
 une tache; une tare; mais C'est pour la grande sucrerie
 de Toury.
 
-[p. 103] Plaine, océan de blé, blés mouvants, vagues vivantes, À
+[p. 103] Plaine, océan de blé, blés mouvants, vagues vivantes, vagues végétales, ondulations infinies; mer labourable
 et non plus comme l'était celle des anciens Hellènes, inlabourable et rebelle à la charrue; mais également invincible, et également inépuisable; terre essentielle du midi,
 roi des étés; ondulations inépuisables des épis; océan de
 vert, océan de jaune et de blond et de doré; froissements
@@ -2842,7 +2842,7 @@ pansues, sans obésité toutefois, bien cossues; et cette
 forme sacramentelle, vieille comme le monde, une des
 plus vieilles des formés, indiquée d'elle-même, inévitableet d'autant plus belle, d'autant plus parfaite, étant
 plus parfaitement accommodée, la vieille ogive, aux
-courbes parfaites de toutes parts, à l'angle courbe terminal parfait, terminaison douce et lente et pointe ogivale; innocentes courbes et formes, dites-vous; innotrès habiles, d'une patiente et invincible habileté
+courbes parfaites de toutes parts, à l'angle courbe terminal parfait, terminaison douce et lente et pointe ogivale; innocentes courbes et formes, dites-vous; innotrès apparemment; astucieuses en réalité, astucieuses et très habiles, d'une patiente et invincible habileté
 paysanne, invinciblement astucieuses contre la pluie
 oblique et le vent démolisseur,
 Lie Formes qui donnez le moins, — ou le plus, — de gouttières à la pluie, le moins d'angles au vent, le
@@ -3120,7 +3120,7 @@ que, n'est-ce pas, il ne faut pas nous conter des « ‘oires, et vouloir nous f
 ont conquis le monde, traversé l'Europe vingt fois, sans
 compter les batailles, sans mânger et sans boire un seul
 instant. Et encore je ne parle pas de la Fontaine IX,
-he: Et le peu d'administration qu'il faut qu'il y ait dans
+2, 17. Et le peu d'administration qu'il faut qu'il y ait dans
 un sac, eux-mêmes l'administraient.;
 Le boire et le manger, sans quoi l'homme n'a jamais
 rien fait dans le monde. Le
@@ -3139,7 +3139,8 @@ travaillaient pas administrativement, ils marchaient
 comme des bons enfants, comme des bons garçons. Ils
 ne travaillaient pas arbitrairement, ils travaillaient librement. Ils ne travaillaient pas gouvernementalement,
 ils travaillaient naturellement. Ils ne travaillaient pas
-scientifiquement. Ils travaillaient, ils allaient, ils vivaient :
+scientifiquement. Ils travaillaient, ils allaient, ils vivaient : humainement.
+
 Portant ce sac ami, portant leur ami leur sac, leur seul
 mobilier, mais leur mobilier, leur petit meuble, pardieu,
 un sac de berger, de bouvier, d'ouvrier des champs; je lai
@@ -3235,7 +3236,7 @@ Parisiens du cœur de Paris, et du Paris d'alors, du cœur
 
 ne. Antoine, et parmi eux, emmêlés à eux, et tout autour:
 
-4 des plaines et des vallonnements, paysans des bois et
+d'eux petits paysans français, gamins paysans, paysans des plaines et des vallonnements, paysans des bois et
 
 des côtes, gamins maraudeurs, paysans gamins, gamins
 
@@ -3269,7 +3270,7 @@ plus ou moins Mineure, de la plus antique Egypte et des
 pestes de Jaffa et de Saint-Jean-d'Acre. Ils n'ont pas seulement fait une partie de l'ancien continent, désiré l'Inde
 et le plus grand Orient (Bonaparte). Ils n'ont pas seulement épuisé presque le monde méditerranéen, de l'Espagne au Caire, et aux Pyramides. Ils avaient commencé
 par l'autre continent. Ils avaient commencé par la fin,
-parle (petit) dernier. Ce qui ne pouvait qu'entrer joyeusement dans leur méthode générale. Ils avaient com- Le À
+par le (petit) dernier. Ce qui ne pouvait qu'entrer joyeusement dans leur méthode générale. Ils avaient com- Le À
 mencé, ils avaient pris soin de commencer par le Nouveau Continent, par le jeune Continent qu'était alors le
 Nouveau Continent. Par la libre Amérique ils avaient:
 commencé. Car, n'est-ce pas, toute cette sacrée histoire
@@ -3335,11 +3336,9 @@ ineffaçable dans la mémoire des peuples.
 Nous autres nous allons sur les routes, et si bons
 marcheurs que nous soyons, quelque amour aussi que
 nous ayons de la création naturelle, de ces plaines et
-de ces blés, de ces meules et de ces chaumes, amour
-en nous, après nous, avant nous, amour temporel de la
+de ces blés, de ces meules et de ces chaumes, amour né en nous, après nous, avant nous, amour temporel de la
 création temporelle, temporellement. infiniment plus
-vieux que nous, amour naturel de la création naturelle
-infiniment avant nous dans notre peuple et dans
+vieux que nous, amour naturel de la création naturelle né infiniment avant nous dans notre peuple et dans
 notre race, quel que soit né en nous cet amour, et quel
 qu'il y soit devenu, quand nous marchons sur ces routes
 nos pas s'y effacent à peine que nous soyons passés;

@@ -176,7 +176,7 @@ La brume sans lumière et sans voix où l'on glisse
 
 [p. 15] Parmi les ombres des défunts; les eaux changées
 En sang visqueux; la nef lente à se dégager
-EDS plaine liquide étoupée d'herbes grasses;
+De la plaine liquide étoupée d'herbes grasses;
 Les torches remuées dans la nuit; les espaces
 De cuivre où les cheveux brûlent, où les gosiers:;
 Durcissent, où la poix comme au feu d'un brasier
@@ -201,7 +201,7 @@ Et des rires légers fusèrent dans tes vagues,
 Ile feuillue, ceinturée de porphyre et d'algues.
 
 [p. 17] Sur la colline, entre les pins
-la colline, entre les pins et les cyprès,
+Sun la colline, entre les pins et les cyprès,
 Le long des haïes formées de cactus et d'agaves,
 Dans la nuit que la mer emplissait d'un chant grave,
 Dans la nuit où les dieux répandus murmuraient
@@ -401,8 +401,7 @@ si ont instruit beaucoup d'enfants qui sont des hommes
 Ou des vieillards ou des ombres des jours passés.
 
 Le petit être obscur et f'ou dont les pensées
-Ressemblent aux buées qu'on voit sous les ramures
-Est là souvent juché sur un haut tabouret 1 La
+Ressemblent aux buées qu'on voit sous les ramures Se faire et se défaire aux jeux du crépuscule. Est là souvent juché sur un haut tabouret 1 La
 .., D'architecte et s'occupe à d'âpres écritures
 
 Qui se mêlent et se hérissent en forêts. -
@@ -417,7 +416,8 @@ Leurs jugements sont des lois et des vérités:
 Et ils n'ont de penchant que pour l'autorité, Le mot affirmatif et le gouvernement;
 Surtout ceux-là qui recherchent et qui expliquent
 
-Le (Car tout dans leur esprit s'enchaîne avec rigueur).
+Le liens du physique et du psychologique
+(Car tout dans leur esprit s'enchaîne avec rigueur).
 PENSE
 
 [p. 27] Mais l'enfant persévère en sa damnable erreur
@@ -435,8 +435,8 @@ L'enfant, loin du courroux qui mijote en sourdine,.
 S'extasie au fouillis noir de son écriture
 Et il y voit tout ce qu'il sait de la nature,:
 Tout ce qui tous les jours le hante et le caresse
-- Etfait monter en lui des joies et des détresses;
-y voit les fourrés au sein du bois dormant.
+- Etfait monter en lui des joies et des détresses; Et se condense et s'évapore en un moment.
+Il y voit les fourrés au sein du bois dormant.
 Avec des troncs moussus qui sortent des arbustes
 Et des licornes ou des guivres qui s''embusquent; LE
 : Derrière un chêne aux longs bras de moine en prière,
@@ -475,25 +475,26 @@ Eux pour qui rien n'est bon que la rigidité
 [p. 29] Des jugements bien établis et les idées
 Géométriquement unies et accordées CE
 - A la façon des ornements de la pendule.
-; chacun d'eux pronostiquant dans sa cellule,
+;
+Et chacun d'eux pronostiquant dans sa cellule,
 Émet l'avis que cet enfant tournera mal
 Et qu'il ne verra rien sous un angle normal
 A l'opposé de son grand père et de son oncle
 Ou de son petit cousin qui montre des ongles
 Si bien tenus, ne salit point ses tabliers
 Et dont l'écriture est toute en menus piliers er,
-? Bien verticaux qui et là portent des voûtes
+? Bien verticaux qui çà et là portent des voûtes
 Et des cônes aigus que les vieux livres goûtent,
 Car ils y voient des entrelacs de théorèmes
 C'est pourquoi leur indignation se démène Le
 "Al Entre tant de feuillets où les méthodes sûres;
 Se couvrent lentement de fines moisissures.
-Mais ce courroux lointain ne trouble pas l'enfant 1 OCR
+Mais ce courroux lointain ne trouble pas l'enfant Si occupé à se mêler aux mouvements
 … Des êtres dont il a peuplé son écriture.
 Et du dehors voici qu'avec un long murmure
 Et des parfums, les arbres et les arbrisseaux « S'allongent et font un grand voyage et pénètrent
 Discrètement, comme un zéphyr, par la fenêtre
-Ds. Et là, feuillus, chargés de fleurs, grouillants d'oiseaux,
+De la bibliothèque et viennent au bureau Et là, feuillus, chargés de fleurs, grouillants d'oiseaux,
 4 ne penchent au cahier où l'enfant fait éclore
 Ce noirâtre univers dont la faune et la flore:
 
@@ -541,7 +542,7 @@ Qu'on voit à l'horizon et qui se sont mêlés
 Pour ce pèlerinage au lierre, à l'orme, au chêne;
 Et leurs bras, en souplesse et en vigueur, enchaînent
 Et couvrent d'un feuillage obscur et frémissant;.
-grimaçant et pleins de rumeurs et d'accents
+Et grimaçant et pleins de rumeurs et d'accents
 Les livres obligés à garder le silence
 Sous l''envahissement des choses en démence;
 à Et les livres s'en vont et ils n'existent plus
@@ -797,8 +798,7 @@ Pour la première fois vous semblerez heureuse \4
 Fille entrevue sur des feuillets de parchemin
 
 [p. 45] Le vieux porte-carte en crocodile
-{4 Bien des années parmi l'ombre du secrétaire;
-somnolait dans l'inertie et le mystère
+{4 Bien des années parmi l'ombre du secrétaire; Il somnolait dans l'inertie et le mystère
 Comme au sein d'une Administration d'État.
 
 Son cas est vraiment si moderne et si banal!
@@ -867,7 +867,7 @@ J'ai trouvé ce qu'on ne trouve plus à présent,
 Des épingles à double tête, au corps trapu,
 “010 Dialoguer avec elles dans leur langage.
 Car muettes aux vieux, ces épingles ménagent:
-Aux petits des leçons charmantes et des contes +1
+Aux petits des leçons charmantes et des contes Si les menottes aventurières se domptent
 Et s'abstiennent de toucher au bel acier mat
 Elles avaient ces épingles de vieille date
 Uni sur de tendres cœurs nourris de fadaises
@@ -945,8 +945,7 @@ Et tu me dis, laissant ta douce voix couler
 En eau fraîche qui tasse et peigne son lit d'herbes
 « Tes livres sérieux et recueillis s'énervent
 
-[p. 55] A la longue de leur sagesse d'écoliers;
-rêvent de feuillets minces éparpillés
+[p. 55] A la longue de leur sagesse d'écoliers; Ils rêvent de feuillets minces éparpillés
 Dans la brise et de majuscules qui tournoient
 Et de signes menus présentant leur minois
 Enfantin au cristal imagier des fontaines
@@ -1104,8 +1103,7 @@ Je t'ai revu en banderoles et en floches
 
 Ondoyantes rôder sur l'or d'une omelette,,
 
-Gondole naviguant dans la nuit violette
-
+Gondole naviguant dans la nuit violette le
 De la chambre où les frais visages s'allumaient;
 
 Et le rhum et les œufs sucrés, de leur fumet
@@ -1114,7 +1112,7 @@ Onctueux caressaient la gorge et les narines;
 
 Tu te jouais en phosphorescence marine
 
-tu grimpais vers les épaules, vers les yeux,
+Et lu grimpais vers les épaules, vers les yeux,
 
 [p. 63] Vers les nez étonnés des enfants curieux,
 Vers les cheveux cendrés et bouclés d'une aïeule.
@@ -1415,7 +1413,8 @@ En tous lieux tu poursuis tes premières extases
 Et tu charmes le seuil des maisons et des huttes.
 ; Que sais-tu de ta direction, de ton but,
 Du pourquoi de ta course inégale et chanceuse?
-Le meus dans le temps d'une âme paresseuse » Vers le temple des dieux qui peignent les couchants.
+
+Tu Le meus dans le temps d'une âme paresseuse » Vers le temple des dieux qui peignent les couchants.
 Tu ne l'avises pas de comprendre le chant
 — Varié suivant les climats où tu circules,
 Des oiseaux confiés à ton doux crépuscule.
@@ -1575,7 +1574,7 @@ De la voir tout-à-coup rompue et dispersée:
 Les ombres du logis planent sur ces pensées;
 Les travaux en commun des cœurs, des bras, des sens
 Renaissent finement sous l'intime silence
-À Des heures d'autrefois, un peu sèches et prudes,
+En tendres souvenirs, en douces lassitudes. Des heures d'autrefois, un peu sèches et prudes,
 S'installent, se dérident volontiers, racontent
 Ce qu'il en a coûté d'audaces, de mécomptes,
 De jours patiémment taillés et ciselés
@@ -1653,8 +1652,7 @@ Où la race depuis les vieux héros chemine.
 Il est l'essaim des nobles élans que fulmine
 La jeunesse dans la maison hautaine et forte;
 Il est l'invincible poussée contre les portes
-Des destinées couvant leurs embûches de bêtes;
-est le tourbillon d'amour et de conquête
+Des destinées couvant leurs embûches de bêtes; Il est le tourbillon d'amour et de conquête
 Allant dans l'avenir ambigu s'enfoncer
 La bague des aïeux me confie ses pensées.
 
@@ -1747,8 +1745,7 @@ Avec l'enfant, voilà les seules gens qui peuvent
 Ce gros livre est hostile aux femmes et aux hommes
 De: notre temps narquois et dur aux vieilleries.
 Sur le guéridon, près de la coupe qui série
-Les cartes des bourgeois et des fonctionnaires,
-git béatement, car il n'a point de nerfs,
+Les cartes des bourgeois et des fonctionnaires, Il git béatement, car il n'a point de nerfs,
 A l'inverse de nos petits bouts d'arrivistes.
 Le chien, le chat, l'enfant flairent du nez la piste
 Des âmes qui vaguaient dans la forêt des temps
@@ -1764,8 +1761,8 @@ En sa façon d'écouter et d'être courtois, - ANT LE
 Celui qui rend le plus simplement ce qu'il doit Per
 À l'âge et à l'expérience de l'album,
 Le plus homme du monde et le plus galant homme,
-Le plus grave sans aucun air impertinent, "FUN
-me est classique, il est correct, on a soigné
+Le plus grave sans aucun air impertinent, C'est Black, épagneul noir au museau grisonnant:
+Il est classique, il est correct, on a soigné
 Son éducation, outre que sa lignée
 Est fameuse par l'élégance des manières.
 Je présume qu'il eut des tantes douairières
@@ -1840,7 +1837,7 @@ Dans les reflets et fait craquer les boiseries.
 Avant de regarder leurs falotes images,
 Il a, ce chat (nous dirons qu'il est un chat mage,
 O vieil ami, comme autrefois, en Rhétorique),:
-. a senti leur présence mélancolique
+. Il a senti leur présence mélancolique
 Diffuse parmi les gazons clairs, les feuillages,
 L'ombre moite et fleurie des chambres à ramages,
 Les greniers, les placards, les armoires normandes.
@@ -1915,8 +1912,7 @@ Puis acquit un négoce à Beaumont-le-Roger,
 Ce magistrat soigneux de ses lèvres pincées
 L'enfant explique aux animaux tout ce passé.
 L'enfant module aussi de subtiles remarques
-Qui font rêver ses auditeurs à quatre pattes.
-dit: j'aurais voulu connaître ces deux dames
+Qui font rêver ses auditeurs à quatre pattes. Il dit: j'aurais voulu connaître ces deux dames
 Et jouer avec leurs bracelets et leurs bagues;
 Voyez, elles ont l'air de rentrer dans les cartes.
 Pour l'oncle Antoine, il est vraiment comme un cheval

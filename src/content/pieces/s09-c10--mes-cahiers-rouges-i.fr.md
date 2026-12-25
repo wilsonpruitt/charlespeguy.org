@@ -12,8 +12,12 @@ wordCount: 18427
 Dans les dix-neuf cahiers de la septième série, année
 scolaire 1905-1906, nos cahiers ont publié:
 
-— CHARLES PÉGuy. — petit index alphabétique du catalogue analytique sommaire et table
-analytique très sommaire de la sixième série....... 1 »
+—
+
+Vll-i. CHARLES PÉGuy. — petit index alphabétique du catalogue analytique sommaire et table
+analytique très sommaire de la sixième série....... i »
+
+Vll-a. — Charles Richet. — La paiix et la guerre 1 » »
 
 VII-3. — Charles Péguy. — notre patrie.......... 1 »
 
@@ -36,11 +40,11 @@ Savonarole....
 
 VII-15. — les cahiers d''Arnold Scherer......... 2 »
 
-VII-16. — Pierre Mille, Félicien Challaye. — les
+VII-16. — Pierre Mille, Félicien Challaye. — les deux Congo 2 »
 
-VII-17. — JEAN SCHLUMBERGER. — Heureux qui
+VII-17. — JEAN SCHLUMBERGER. — Heureux qui comme Ulysse 2 »
 
-VIL-18. — RomaIN RoLLAND. — Vies des hommes illustres. — la vie de Michel-Ange. — I.— la lutte.. épuisé VII-19. — Emile Moselly. — les retours. — Les
+VIL-18. — RomaIN RoLLAND. — Vies des hommes illustres. — la vie de Michel-Ange. — I.— la lutte.. épuisé VII-19. — Emile Moselly. — les retours. — Les haleurs, le soldat 2 »
 
 Voir à l'intérieur en fin de ce cahier les conditions
 et le prix de l'abonnement.
@@ -397,8 +401,7 @@ s'isoler.
 
 [p. 20] Dans les papiers d'elle que je possède, une femme de
 lettres et d'action que Vuillaume a bien connue et qui
-partagea volontairement le sort des proscrits, André
-raconte ceci :
+partagea volontairement le sort des proscrits, André Léo, raconte ceci :
 
 Le 4 septembre, emportée avec Louise Michel par
 des vagues humaines vers le Corps législatif, elle apercevait, sur le quai des Tuileries, une rangée de pêcheurs
@@ -412,7 +415,7 @@ d'un flotteur, l'image ardente de son drapeau!
 Aussi bien, il y a de ces phénomènes d'abstraction
 des exemples plus illustres.
 
-C'est Hégel, distrait de sa métaphysique par la canonnade d'Iéna, et disant à sa gouvernante: « Arrangez-vous comme vous voudrez, mais que ce vacarme
+C'est Hégel, distrait de sa métaphysique par la canonnade d'Iéna, et disant à sa gouvernante: « Arrangez-vous comme vous voudrez, mais que ce vacarme cesse!... »
 
 Et c'est encore l'admirable César Franck, pareillement dérangé, dans son domicile du boulevard Saint-Michel, au temps du Siège. Il mettait au monde cette
 joie, ce chef-d'œuvre: Les Béatitudes.… Et dans les
@@ -573,8 +576,7 @@ pas autre chose à faire.
 Brave homme de garçon! Il a déjà deviné, avant
 même que je l'aie interrogé. Vite il va me chercher
 son chapeau rond à lui.
-— Monsieur, ils sont descendus toute la nuit, me dit-il rapidement, étouffant sa voix. Il y en a plein le jardin. Moi, j'ai déjà jeté ma vareuse et tout le reste.
-dort.
+— Monsieur, ils sont descendus toute la nuit, me dit-il rapidement, étouffant sa voix. Il y en a plein le jardin. Moi, j'ai déjà jeté ma vareuse et tout le reste. A chaque marche de l'escalier, il y en a un qui dort.
 Nous sortons, l'ami qui est venu me retrouver dans
 ma chambre, et moi. Le cœur me bat certainement
 quand je mets le pied sur la première marche.
@@ -612,8 +614,7 @@ Nous arrivons à la rue de la Vieille-Estrapade. Là
 une barricade. Deux ofliciers à brassard et capote
 grise. —
 
-Allons! allons! crient-ils aux passants, qu'on me
-ça. Et vite.
+Allons! allons! crient-ils aux passants, qu'on me démolisse ça. Et vite.
 Il faut prendre son pavé, le jeter dans le fossé plein
 d'armes et d'uniformes.
 — Faut-il aussi que je prenne le mien! dit subitement
@@ -638,7 +639,7 @@ de se débarrasser de tout ce qui pourrait rappeler, aux
 yeux des perquisitionneurs, que l'on a touché, de près
 ou de loin, à la Commune.
 Un coup d'œil sur la place du Panthéon. Debout,
-devant pilier de la mairie, deux officiers lisent
+devant mi pilier de la mairie, deux officiers lisent
 l'affiche de Delescluze (1) appelant le peuple aux armes.
 Je suis assez près du groupe pour la reconnaître. Je
 voudrais m'avancer encore, entendre ce qu'ils disent.
@@ -706,12 +707,14 @@ abandonnés, des tas d'armes brisées.
 Fermant la place Saint-Michel, à hauteur de la fontaine, la barricade' défendue la veille par le 248°. Au
 fond du fossé, étendus, la face saignante et boueuse,
 une dizaine de cadavres. Entre leurs lèvres glacées par
-la mort, on a planté des goulots de bouteilles, des
+la mort, on a planté des goulots de bouteilles, des pipes culottées... Infamies!
 
 Les estafettes se succèdent à tout instant, filant au
 grand galop de leur monture. Un fusilier marin passe,
 à cheval, le fusil en travers de la selle, portant, accroché à sa ceinture, un képi de commandant fédéré, au
 quadruple galon d'argent.
+
+perquisitions
 
 Je me sens saisir le bras. C'est un ami, Henri Bellenger, rédacteur au Cri du Peuple de Vallès. (1)
 
@@ -984,8 +987,7 @@ rédacteur du Père Duchéne. Au-dessous, un Vive la
 Commune, foutre! C'est ma condamnation certaine.
 Qui me délivrera de cette montre?
 Comme je l'arracherais avec joie de mon gousset!
-Comme je l'écraserais sous mes pieds! Comme je la
-en mille morceaux !
+Comme je l'écraserais sous mes pieds! Comme je la pilerais en mille morceaux !
 Mais, je suis pris entre mes deux gendarmes, prisonnier, réduit à limmobilité. Allez donc mettre la main à
 la poche, tirer cette montre? Et où la jeter? On la ramasserait. On lirait l'inscription dénonciatrice.
 
@@ -1089,7 +1091,7 @@ et je le vis traverser la cour.
 
 le Prévôt
 
-La petite salle retomba dans le silence, coupé et
+La petite salle retomba dans le silence, coupé çà et
 là par les éclats de rires et les jurons des hommes de
 police. De temps à autre, un prisonnier arrivait, et
 s'asseyait, à la file, sur une des banquettes. Des détonations éclataient. Une porte à deux battants s'entr'ouune journée
@@ -1288,7 +1290,7 @@ sabres semblables dans les deux armées en ce moment
 encore en présence. Découvert un jour dans une armoire
 du Palais de Justice, où il devait sommeiller depuis nombre d'années, ce sabre étrange, qui avait orné le:
 flanc d'un garde du corps de Louis XVIII ou de
-Charles était venu échouer à la caserne de la Cité,
+Charles X, était venu échouer à la caserne de la Cité,
 en face de Notre-Dame.
 Un jour que nous étions allés, Vermersch (1) et moi,
 déjeuner au mess des ofliciers du bataillon, j'avais

@@ -30,7 +30,7 @@ jeune professeur de philosophie du Midi, ancien élève de
 l'Ecole Normale. Autour de M. Lucien Herr se forme en ce
 moment une admirable école de philosophes socialistes,
 qui, abandonnant les abstractions et les disputes vaines,
-apportent au peuple leur intelligence et leur volonté
+apportent au peuple leur intelligence et leur volonté généreuse.
 
 Le nom du jeune philosophe commence par un il/ et finit
 par une. Cherchez...
@@ -90,7 +90,7 @@ articles signés dans la Petite République un Universitaire ne sont
 nullement en effet d'un M. H... qui aurait dernièrement soutenu, en
 Sorbonne, une thèse sur la philosophie allemande. Mais ils ne sont
 pas non plus d'un jeune professeur de philosophie du Midi, dont le
-nom commencerait par un Met finirait par une. Ils sont d'un de
+nom commencerait par un M Met finirait par une. Ils sont d'un de
 mes anciens camarades, ancien élève de l'École Normale, agrégé de
 philosophie, dont je ne donnerai pas les initiales, en congé à Paris,
 Bien qu'il ait deux promotions de plus que moi et qu'il soit monté

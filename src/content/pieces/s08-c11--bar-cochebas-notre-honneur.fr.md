@@ -64,11 +64,13 @@ le classement général de nos collections « 7 13 complètes, le numéro d'ordr
 LA 1 capitales de romain et le numéro d'ordre a
 du cahier lui-même, dans la série ainsi À
 de déterminée, en chiffres arabes, de sorte
-que par exemple doit évidemment se
+que V-Z7 par exemple doit évidemment se
 lire dix-septième cahier de la cinquième
 série ; “es faut, la date du bon à tirer, ou, à son défaut, la date du. fini d'imprimer, ou, à son
 défaut, la date du cahier même;
-à quand il y a lieu, c'est-à-dire pour nos
+c) le prix actuel;
+
+d) quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
 catalogué.
 Jérôme et Jean Tharaud, — le Coltineur débile: l'Échafaudage, la Merveille, sur les routes, la Détresse, août 1898
@@ -86,7 +88,8 @@ sa luxure (IV-7, samedi 20 décembre 1902, un cahier épuisé,
 n'est plus mis en vente que dans les collections complètes
 de la quatrième série.
 Henri Lebeau, Jérôme et Jean Tharaud, — Moines de
-l'Athos mardi 5 janvier 1904...... deux francs
+l'Athos (V-7, mardi 5 janvier 1904...... deux francs 306
+
 Jérôme et Jean Tharaud, — Les hobereaux, — histoire
 vraie; — et trois annonces d'éditions chez Pelletan (V-19,
 — — Contes de la Vierge, dans le Cahier de Noël de la
@@ -199,8 +202,7 @@ Il éprouvait à écouter la musique de notre langue fi.
 ) #00 Jérôme et Jean Tharaud à PPT ASITONEES
 une sorte de volupté. Un jour il me confia, avec un
 enthousiasme puéril, le plaisir qu'il aurait d'en tendre des voix d'hommes et de femmes alternées,
-« car, me dit-il, cela est surtout beau lorsque vos
-Je lui promis ce plaisir.: WAR
+« car, me dit-il, cela est surtout beau lorsque vos voix se mélangent ». Je lui promis ce plaisir.: WAR
 J'avais trouvé dans la maison de M. L..., notre
 Consul général, avec les meubles, la cuisine et les
 vins de France, cet esprit superficiel et délié, cette
@@ -385,8 +387,7 @@ J'écrivis alors au consul pour le prier de s'en- me
 de quérir auprès des autorités de K... de son hôte d'un jour.
 J'appris alors ceci:
 Les gens attablés dans l'auberge du village virent
-un soir entrer mon ami, un revolver à la main
-le braqua sur l'un d'eux, mais au moment de
+un soir entrer mon ami, un revolver à la main Il le braqua sur l'un d'eux, mais au moment de
 faire feu, saisi d'on ne savait quel scrupule, tournant son arme contre lui-même, il s'était fait sauter
 la cervelle.
 L'aimable consul ajoutait: non:
@@ -489,8 +490,7 @@ Il n'y a besoin de nulle capacité pour faire de la métaphysique, pour avoir un
 de la métaphysique, pour avoir une métaphysique,
 pour avoir sa métaphysique, — et même sa religion,
 110 — que dans la mesure où cette métaphysique elle.
-Du même, — où cette religion, — a pour ainsi dire de à
-“4 Faire de la métaphysique, avoir une métaphysique,
+Du même, — où cette religion, — a pour ainsi dire de la capacité. Du contenu. Faire de la métaphysique, avoir une métaphysique,
 avoir sa métaphysique, — sa religion, — n'est pas en
 soi-même et par le fait une opération supérieure, de je
 ne sais quelle supériorité mystérieuse. Tout le monde de
@@ -587,7 +587,7 @@ moderne assez récemment aggloméré de vouloir assurer
 et d'avoir commencé d'assurer par les moyens de la
 force gouvernementale temporelle une domination
 ET ‘semble et étroitement mêlée et confondue temporelle et
-1 a aux principes, et au principe, de la République, redoutablement contraire aux principes et au principe de la
+spirituelle, intellectuelle enfin, redoutablement contraire aux principes, et au principe, de la République, redoutablement contraire aux principes et au principe de la
 Révolution, infiniment contraire au principe de liberté,
 . 484 sans lequel bien nulle vie ne vaut.
 Mais je reprends ma citation de la grande écriture de
@@ -809,7 +809,8 @@ prétendaient être introduits. Il semble bien qu'à cet en
 que l'introduction du monde moderne a été comme les
 modernes veulent que soient les introductions, que l'introduction du monde et de l'esprit scientifique a été ce
 qu'ils nomment scientifique.
-semble bien résulter en effet, notamment de ces (
+
+Il semble bien résulter en effet, notamment de ces (
 travaux de M. Duhem que j'ai dits admirables, que la
 marche ou le progrès ou simplement que la tradition, —
 est-elle en progrès? — des théories scientifiques, de ce:
@@ -946,7 +947,8 @@ démontrer quelque jour, et à un autre point de vue ces
 
 [p. 47] deux hypothèses, ces deux imaginations, font sensible- il "1
 À ment même figure dans le monde. Ce sont deux sœurs
-( qui se chamaillent, mais ce sont deux sœurs, également
+( qui se chamaillent, mais ce sont deux sœurs, également disgraciées.
+
 Ces deux hypothèses, ces deux imaginations aboutissent ensemble et également au mot dont eux-mêmes
 ils sont gonflés, au mot qui à chaque fois leur emplit la
 cavité buccale: que chaque métaphysique précédente
@@ -957,7 +959,7 @@ modernes, chrétiennes, mythologiques même et plus ou
 moins mythiques, ne sont aucunement les termes ni
 d'une série discontinue ni d'une série continue. Car
 elles ne sont les termes d'aucune série linéaire. Elles We:
-sont point des termes qui s'annulent ou qui se nourrissent, moins en ce sens, et qui se dépassent les
+sont point des termes qui s'annulent ou qui se nourrissent, au moins en ce sens, et qui se dépassent les
 uns les autres. Elles ne sont ni des écus qui s'empilent,
 inertes, ni les grains d'un chapelet, ni les grains, perles,
 d'un collier, ni les chaînons d'une chaîne, ni même les
@@ -1046,7 +1048,7 @@ je ne dis pas même totalement, je dis non pas même
 partiellement. Car ce serait encore une grossièreté que
 de croire et de s'imaginer qu'il peut y avoir, en une
 telle matière, des remplacements même partiels. Car il
-ne s'agit nullement, dans cet ordre, de parties de!
+ne s'agit nullement, dans cet ordre, de parties et de!
 touts qui se recouvriraient plus ou moins. Mais il ne
 s'agit que de tons. Une philosophie qui est, qui vient
 d'une tout autre race, est toujours une tout autre philosophie, étant d'un tout autre ton. Si la philosophie platonicienne et plotinienne antique n'était pas née d'une
@@ -1420,7 +1422,7 @@ vue de l'esprit, et à ce titre ne pouvait prévaloir contre
 
 une vue de la réalité.
 
-Deuxième exemple, on m'opposera qu'une bonne partie de l'Esthétique transcendantale a été non pas seulement précisément démolie, mais décontenancée par un
+Deuxième exemple, on m'opposera qu'une bonne partie de y l'Esthétique transcendantale a été non pas seulement précisément démolie, mais décontenancée par un
 chapitre au moins de l'Essai sur les données immédiates;
 
 à démolie ou décontenancée, ce serait donc en tout cas
@@ -1558,7 +1560,7 @@ grandeur de la perte. Demain, et infiniment plus,
 et infiniment autrement, quand la même pousséé, s'attaquant successivement à toutes les culturés qui ont fait
 la grandeur et la force et la moelle de l'humanité, aura
 commencé de ruinér dans les consciences un christianisme quinze et vingt fois séculaire (on peut compter
-sommairement vingt siècles, parce que s'il y à la
+sommairement vingt siècles, parce que s'il y à eu la
 
 [p. 67] préparation de l'établissement, il y avait eu aussi une
 sotte d'incubation) alors nous verrons, et nous pourrons
@@ -1588,7 +1590,7 @@ AS assistent, dans l'ordre de la vie sociale, à quelque
 désintégration, à quelque désorganisation de quelque
 corps, quand ils obtiennent quelque désorganisation et
 désintégration de quelque corps, ils allument aux frontons en faux ionien des sous-préfectures démocratiques
-les lampions vraiment laïques des électorales réjouissances nationales. Qu'ils rassurent, pourtant. Quand
+les lampions vraiment laïques des électorales réjouissances nationales. Qu'ils se rassurent, pourtant. Quand
 une métaphysique et une religion, quand une philosophie disparaît de l'humanité, c'est tout autant, c'est
 
 [p. 68] peut-être bien plus l'humanité qui disparaît de cette
@@ -1668,7 +1670,7 @@ nous admirons, et ce que nous aimons, ce que nous
 honorons, c'est ce miracle de fidélité, mais de fidélité
 entendue autrement, en un sens peut-être infiniment
 plus profond, en un sens et musical et plastique, en
-Ï ligne, ce miracle et cette fidélité, qu'une âme fût si
+un sens harmonieux, en un sens de résonance et de ligne, ce miracle et cette fidélité, qu'une âme fût si
 parfaitement accordée à l'âme platonicienne, et à sa
 filiale l'âme plotinienne, et généralement à l'âme hellénique, à l'âme de sa race, à l'âme de son maître, à
 l'âme de son père, d'un accord si profond, si intérieur,

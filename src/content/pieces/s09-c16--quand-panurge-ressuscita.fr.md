@@ -57,11 +57,11 @@ du cahier lui-même, dans la série ainsi
 
 déterminée, en chiffres arabes, de sorte
 
-que par exemple doit évidemment se
+que F-Z7 par exemple doit évidemment se
 
-lire dix-septième cahier de la cinquième
+lire dix-septième cahier de la cinquième série;
 
-la date du bon à tirer, ou, à son
+b) la date du bon à tirer, ou, à son
 
 faut, la date du fini d'imprimer, ou, à son
 défaut, la date du cahier même;
@@ -96,7 +96,8 @@ LCR COR TE A ete LACET PNR ARE
 en vente à la librairie des cahiers
 Pierre Mille. — Sur La Vaste Terre; — Calmann-Lévy éditeurs, 4906; — Ramary et Kétaka; Barnavaux,
 général; Ruy Blas; Barnavaux, homme d'État; la précaution inutile; Kidi; le dieu; la vengeance de madame
-les Chinois; l'aveugle
+
+Murray; les Chinois; l'aveugle
 PIERRE Mie. — Barnavaux et quelques femmes;
 — Calmann-Lévy éditeurs, 1908; — Marie-faite-en-fer ;
 l'Ile aux Lépreux; Barnavaux vainqueur; le Romancero; la Nef morte; l'Homme qui a vu les sirènes;
@@ -941,7 +942,7 @@ sortir la poche du trou, et que j'eus pied, je me redressais avec vanité.
 — Tu ne lui fais pas seulement mettre les pieds dans
 l'eau à ton héroïsme, dis-je à Touloumès.
 
-— C'est pour te faire plaisir, répondit-il. amuse
+— C'est pour te faire plaisir, répondit-il. Ça amuse
 
 de patauger.
 C'est vrai que j'y allais de toute mon âme de
@@ -999,7 +1000,7 @@ qu'on n'était pas en France. Sur les falaises calcaires
 
 qui le dominent on n'a jamais essayé de semer un grain
 de blé ou de repiquer un cep. Il n'y pousse rien que des
-buissons fous et un figuier sauvage, et là, dont les
+buissons fous et un figuier sauvage, çà et là, dont les
 chèvres seules, et les enfants, mangent les fruits. Quant
 au lit du Gardon, large d'une demi-lieue, il n'est à personne. L'hiver, il roule de l'eau comme un Rhône. L'été,
 il étale des cailloux, de l'herbe et des peupliers. La
@@ -1169,7 +1170,9 @@ ouvraient leurs bons yeux. Le substitut dit enfin:
 
 Et il ajouta d'un ton léger, pour faire excuser sa
 
-— Rabo, dans les textes latins du moyen âge. Antique
+—
+
+pédanterie Rabo, dans les textes latins du moyen âge. Antique
 petite cité. Armes: d'azur à trois rayes d'argent, posées deux et une.
 
 C'était là qu'on allait pour l'inventaire. On apercevait,
@@ -1202,7 +1205,7 @@ les herbes. Puis tout redevint tranquille.
 Mais l'inspecteur de l'enregistrement et le substitut
 
 [p. 49] préférèrent n'avancer qu'à ses côtés, par prudence. Ils
-arrivèrent ainsi au village, et le commandant, regardant ses hommes, cria tout d'un coup:
+arrivèrent ainsi au village, et le commandant, regardant ses hommes, cria tout d'un coup: N... de D...! qu'est-ce qu'il va?
 
 Les cavaliers restaient sur leurs chevaux, immobiles;
 les fantassins attendaient, l'arme au pied. Mais toutes
@@ -1625,8 +1628,7 @@ Ce qu'entendant, jeta Panurge un grand cri horrifique, par effet de stupeur non 
 cailloux et fétus du sol à jambes rebindaines. Puis « demeura pantois, assis sur son bonnet, lequel en fut
 tout foupi.
 — Sommes-nous ici, dit-il, avec gémissements, chez
-ces pauvres extravagants dont est parlé au livre De frigidis et maleficiatis, lesquels ne peuvent boîre de vin?
-Viens-t'en, frère Jean! Quittons ce pays! Je me sens
+ces pauvres extravagants dont est parlé au livre De frigidis et maleficiatis, lesquels ne peuvent boîre de vin? Or ça, allons, trottons, galopons, nageons, volons! Viens-t'en, frère Jean! Quittons ce pays! Je me sens
 
 [p. 63] mourir de pépie, la gorge me sèche, j'ai la fressure
 encollée. Ils ne boivent pas de vin! Ce sont fous, mon
@@ -1665,8 +1667,7 @@ et monte es arbres.
 résigné. —
 
 Pas de sucre, pas de sucre! s'écria Panurge.
-Suis-je né pour boire sucre, et non vin? Qu'on me donne
-beignets, en crêpes; mais qu'on ne me gâte mon piot.
+Suis-je né pour boire sucre, et non vin? Qu'on me donne sucre en fouaces, en beurre d'amandes, en tartes, en beignets, en crêpes; mais qu'on ne me gâte mon piot.
 
 — Vouère, fit Anarque, vous avez raison. Mais ce
 n'est pas le pis des bottées: on verse aussi eau en vin.
@@ -1735,7 +1736,7 @@ quand Panurge ressuscita FRS
 [p. 66] Ce sont ces Albingois eux-mêmes qui le disent: est-ce
 ci du vin? J'allais en faire d'une belle!
 
-donc, ainsi qu'un enfant une balle de feurre, jeta
+Or donc, ainsi qu'un enfant une balle de feurre, jeta
 Pantagruel du plus fort qu'il put, par grand dépit, le
 foudre dédaigné dans la ville; et tombant ce foudre en
 éclats sur la place majeure, du coup tua un chat brûlé, une chatte mouillée, une cane pétière, deux coquecigrues
@@ -1748,7 +1749,7 @@ vin, par cette male erreur d'avoir dit eux-mêmes qu'il
 
 [p. 67] où Panurge calomnia un élément
 
-.… ayant passé le pays d'Outre, qui est plus
+.… Or ayant passé le pays d'Outre, qui est plus
 loin que tout, comme de son nom pouvez inférer, arrivèrent Pantagruel et Panurge, sans compter les autres,
 au royaume de la Quinte-Essence, où ne sont qu'hommes bien savants, car méprisent ce qu'est nature, vivent » par raisonnement au principal, par bâilleries au particulier, et pour rendre l'air es chambres bien pur et
 maisons par les fenêtres, afin de mieux tout nettoyer.
@@ -1780,7 +1781,9 @@ points? Et qu'est garnir la doublure des pourpoints?
 C'est aiguiser ses mandibules. Et pourquoi aiguiser
 ses mandibules? Pour tuer le loup dans son trou. Et
 où est le loup, et où est le trou? Vous le savez bien: « c'est à mi-route entre les pieds et la tête, droit en descendant du gosier; et pour les gens simples, il a nom «
-; Cette invitation acceptèrent les Quinte-Essents, tout
+; faim ».
+
+Cette invitation acceptèrent les Quinte-Essents, tout
 embardocucullés de grands manteaux par crainte du « froid, et mangèrent sans trop rechigner la soupe aux
 porreaux, encore qu'ils prissent leur temps pour bien
 mâcher l'eau et le beurre. Mais Pantagruel n'en fut
@@ -1799,8 +1802,7 @@ année de brume en avril, soleil en août, pluie mince en
 septembre, et puis soleil encore: le diable qui bat sa
 femme et marie ses enfants. Année d'or, année de
 perles, année d'entre les années. C'est vin de taffetas,
-de par Dieu, vin de velours, vin de soie. Buvez, buvez,
-crainte.
+de par Dieu, vin de velours, vin de soie. Buvez, buvez, n'ayez crainte.
 
 Et pour montrer que le piot n'était empoisonné,
 comme celui que- versèrent les Flamands aux reîtres et
@@ -1826,7 +1828,9 @@ RAS quand Panurge ressuscita
 [p. 70] Seigneur, répondirent-ils, nous le révérons, servons fes
 — Et ne savez-vous point, continua Panurge, que
 Dieu est l'ennemi de l'eau, pour ce qu'il ne l'a point
-— Nous ne le savons pas, répondirent-ils, et même
+— créée?
+
+Nous ne le savons pas, répondirent-ils, et même
 tenons cette proposition pour fausse et scandaleuse.
 — Je crois, ajouta Pantagruel, je crois, ami Panurge,
 que vous sentez le fagot. Car du temps que j'étais à
@@ -1981,7 +1985,8 @@ Est-ce que la Terre s'arrête, et le Soleil, et Sirius, et les
 comètes, à moins qu'ils ne se cognent? Moi qui croyais
 que nous étions une comète! Voilà qui démontre l'infériorité des créations humaines sur celles de la nature.
 Mon ami le chauffeur cria
-— Nom de Dieu! il n'y a plus d'essence dans les
+— Nom de Dieu! il n'y a plus d'essence dans les brûleurs!
+
 J'aurais pensé qu'il y en avait trop, puisque ça
 brûlait. Mais les automobiles sont des animaux renversants. Rien ne se passe chez eux comme ailleurs.
 Je dois reconnaître que mon ami éteignit le feu très
@@ -2007,7 +2012,9 @@ aimable.
 
 Je lus, sur la plaque de sa bicyclette: Oustachon,
 
-— Tu vois, dit mon ami, comme nous avons été lentement! Encore cinquante kilomètres à faire.
+— liquoriste.
+
+Tu vois, dit mon ami, comme nous avons été lentement! Encore cinquante kilomètres à faire.
 — Vous voulez dire pour revenir, répliqua froidement
 M. Oustachon. Vous lui tournez le dos, au Puy!
 . Un nuage de perplexité nous enveloppa. Mais je compris, je compris très rapidement à cause de l'activité de
@@ -2051,6 +2058,8 @@ chaudron est détraqué et que vous allez le faire remor-
 
 C'est, en effet, ce que nous fîmes. Je m'aperçus alors
 que la charrette à bœufs est aussi un instrument de
+
+tourisme.
 
 Le voyage en charrette à bœufs acheva de me lier
 avec M. Oustachon. Il connaissait le pays comme un
@@ -2210,8 +2219,7 @@ un abîme de tristesse.
 dites-moi, dites-moi si c'est ma faute? J'ai de quoi
 vivre, du bien à la campagne, qui rapporte sans qu'il
 faille n'occuper de rien. Le travailler moi-même, ce
-bien : est-ce qu'on m'a appris ça au lycée?
-a rien appris, que des mots que je sais par cœur. Quand
+bien : est-ce qu'on m'a appris ça au lycée? On ne m'y a rien appris, que des mots que je sais par cœur. Quand
 j'étais jeune, ma famille m'a forcé de prendre un commerce, parce que je n'étais pas assez fort en thème
 pour le droit ou la médecine, et que je n'étais même pas
 
@@ -2334,8 +2342,7 @@ Vézère les quatre pieds massifs soutenant son poids
 gigantesque; ramassé dans sa force, sa croupe baissant
 
 brusquement depuis le crâne bombé, si intelligent,
-jusqu'à la queue courte et tombante; tout velu, recourbant sa trompe, sans quoi elle traînerait plus basque
-terre; les défenses colossales redressant leurs monstrueuses volutes; l'œil donnant par sa petitesse même
+jusqu'à la queue courte et tombante; tout velu, recourbant sa trompe, sans quoi elle traînerait plus bas que terre; les défenses colossales redressant leurs monstrueuses volutes; l'œil donnant par sa petitesse même
 une expression d'astuce tranquille: l'œil d'une bête
 puissante qui a dû régner sur le grand steppe avant
 l'arrivée des méchants petits hommes.
@@ -2572,7 +2579,7 @@ c'est si peu de chose pour une si grande mémoire! Si;
 on rencontrait cette dalle et ces cyprès dans un cimetière de village, je ne sais seulement pas si l'on s'arrêterait. Seul le silence est magnifique. On n'entend que le
 bruit des petites feuilles qui remuent, des brindilles qui
 tombent, et c'est en vain qu'on l'a enlevé, le mort qu'on
-avait mis: on n'a pris qu'un squelette, une momie,
+avait mis: là on n'a pris qu'un squelette, une momie,
 un uniforme en loques, maïs c'est ici que son corps a
 subi le retour à la matière sans formes: il y a laissé la
 graisse de ses os, et lorsqu'on brise une branche, il
@@ -2645,7 +2652,7 @@ Sans ce détroit, l'Europe devenait toute asiatique. La
 coupure eût-elle été plus large, nos patries demeuraient
 barbares. C'est ce qui fait dire à certains qu'il y a un
 dessein à l'univers. Malheureusement, si les choses ne
-s'étaient point passées ainsi, elles se seraient passées à.
+s'étaient point passées ainsi, elles se seraient passées autrement, et nous continuerions à.
 dessein. .…
 Le vent, qui vient du septentrion, est bien plus
 fort, plus rude, plus frais que sur la Méditerranée. Il n'a plus la même odeur, il sent la glèbe molle, l'eau.
@@ -2670,8 +2677,7 @@ d'une richesse écrasante et puérile. Aux aigrettes des
 turbans énormes, coiffures des anciens souverains, des
 émeraudes et des rubis gros comme des œufs de pigeon, taillés en cabochons, brillent avec tant de naïveté
 qu'ils ont l'air d'être faux; des trônes vastes comme
-des divans sont tout entiers en pierres précieuses, et:
-que ces trônes ressemblent seulement à ces malles de
+des divans sont tout entiers en pierres précieuses, et: il y en a trop, de ces pierres scintillantes, il y en a tant que ces trônes ressemblent seulement à ces malles de
 fer-blanc verni et peinturluré que les mercantis du bazar
 vendent ici pour quelques sous. Mais à travers des jardins qu'un commencement d'abandon et surtout le
 respect que les Turcs ont pour les arbres tels que la
@@ -2714,7 +2720,7 @@ et dont il avait goûté passionnément la grâce. Un de
 ses eunuques s'en procura les plans, parvint à le reproduire avec une exactitude scrupuleuse, et un jour lui en
 fit la surprise. Le sultan émerveillé donna à cet
 eunuque une fortune; puis il lui fit trancher la tête,
-parce qu'un homme si intelligent devait être capable de.
+parce qu'un homme si intelligent devait être capable de. tout.
 
 Le jeune officier s'arrêta un instant, puis il reprit en
 hochant sa rude tête de guerrier mogol, dont les yeux
@@ -2908,8 +2914,7 @@ qu'il était parfaitement pénétré de la valeur mystique
 
 [p. 111] des rites singuliers auxquels il préside. Je veux bien le
 
-croire; mais alors Allah, dont les desseins sont insondables, a donné à son serviteur une physionomie
-trompeuse. —
+croire; mais alors Allah, dont les desseins sont insondables, a donné à son serviteur une physionomie regrettablement trompeuse. —
 
 Vous serez un peu étonné, dit-il en m'offrant une
 cigarette, par la plupart des détails de l'office religieux
@@ -2919,7 +2924,9 @@ moins difficiles qu'ils ne paraissent,
 Il admit pourtant que la congrégation, réduite à une
 vingtaine de membres, recrutait difficilement des
 
-— Ce n'est point cependant, ajouta-t-il, à cause de
+— néophytes.
+
+Ce n'est point cependant, ajouta-t-il, à cause de
 nos rites. On apprend, je vous assure, très facilement à
 tourner, si pénible que cela paraisse. Mais les jeunes:
 redoutent les rigueurs du noviciat. Durant trois années,
@@ -3011,8 +3018,7 @@ Subitement un geste du prieur, un cri bref, élevé du
 chanteur; tout s'arrête, d'un coup, nettement. Et pas
 un des tourneurs n'a trébuché, étourdi; aucun ma l'air
 d'être ému, même échauffé par cet exercice affolant,
-qui a duré dix minutes. Tous saluent, dans la direction
-culons, sans regarder derrière lui!:
+qui a duré dix minutes. Tous saluent, dans la direction de la Mecque, et chacun va regagner sa place, à culons, sans regarder derrière lui!:
 
 Quatre fois les derviches se remirent à tourner, toujours plus fort, plus vite, plus longtemps; et quand ils s'arrêtèrent enfin, aucun n'était essoufflé, leur front
 était sec; le petit danseur seulement, le beau petit artiste souriait d'un air fier, naïf et victorieux.
@@ -3208,7 +3214,7 @@ Cet édifice fait comme un jardin fut construit au début
 du quinzième siècle, trente ans avant que les Turcs
 eussent conquis Constantinople, par le sultan Mohammed Tchelebi, le « seigneur gracieux sur les plans de
 « l'humble Elias », architecte venu de Perse. On s'en
-douterait au plan et à l'aspect des faïences. Mais pourquoi cependant la mosquée verte garde-t-elle un air qui
+douterait au plan et à l'aspect des faïences. Mais pom-- pourquoi cependant la mosquée verte garde-t-elle un air qui
 lui est propre, une beauté d'être vivant qui la distingue
 entre toutes? Peut-être le cimetière des poètes en
 donne-t-il l'explication.
@@ -3243,7 +3249,7 @@ peut-être que le printemps, et dont elle est seule au
 monde, je crois, à jouir; et si ses habitants étaient des
 artistes raflinés, ils ne disposeraient pas autrement
 leurs cultures, mariant sur le même terrain la nuance
-des vignobles à celle des olivettes et des poiriers, laissant croître et là un beau chêne, un noyer rond, un
+des vignobles à celle des olivettes et des poiriers, laissant croître çà et là un beau chêne, un noyer rond, un
 châtaignier dur et dramatique; car une extraordinaire
 fécondité réunit les essences exigeant les sols les plus
 
@@ -3291,7 +3297,7 @@ centre laissa ce roc stérile, terne, couleur de poussière
 durcie. C'est devant ce rocher qu'on se prosterne, non
 devant la beauté créée par les hommes. Que c'est donc
 beau, les imaginations d'une race jeune! Que c'est naïf,
-que c'est fort, et que le cœur en est plus directement
+que c'est fort, et que le cœur en est plus directement ému!
 
 Toutefois, dans ce pays charmant, les mœurs « n'avaient pas tardé à s'adoucir; même la foi musulmane fut comme baignée de scepticisme. M. Bay a
 réuni la plus grande partie des contes populaires qu'on
@@ -3499,7 +3505,8 @@ ronge; il a peur de son ombre; il ne dort ni nuit ni jour:
 les dieux, pour le confondre, l'accablent de trésors dont il
 n'ose jouir. Ce qu'il cherche pour être heureux est précisé
 ment ce qui l'empêche de l'être.
-ne le voit presque jamais; il est seul, triste, abattu, au
+
+On ne le voit presque jamais; il est seul, triste, abattu, au
 fond de son palais: ses amis même n'osent l'aborder, de peur
 de lui devenir suspects. Une garde terrible tient toujours
 des épées nues et des piques levées autour de sa maison.
@@ -3646,7 +3653,9 @@ négligé de prendre la même précaution à l'égard de sa
 belle-mère. On ne saurait se représenter, sans une légitime épouvante, l'attitude qu'a dû prendre fatalement
 celle-ci en face d'un gendre qui lui avait occis son
 
-« Le divorce n'existant pas, à cette époque barbare
+« époux.
+
+Le divorce n'existant pas, à cette époque barbare
 et reculée, il n'a pu résulter du mariage Chimène-Rodrigue, qu'un ou plusieurs assassinats. Voilà ce que
 c'est que d'épouser l'homme qui a tué votre père. Et
 c'est bien fait. »

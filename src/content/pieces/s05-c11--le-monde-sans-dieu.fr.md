@@ -8,9 +8,9 @@ isAvertissement: false
 ocrSource: Archive.org vision OCR 2026-05-24 (see PROGRESS.md)
 wordCount: 37629
 ---
-## [p. V] AVERTISSEMENT
+## AVERTISSEMENT
 
-J’ai dit plusieurs fois dans ces cahiers, je redirai autant que je le pourrai, autant qu’il sera nécessaire, autant qu’il sera convenable, à quel point et pourquoi je suis personnellement opposé à la fabrication de catéchismes laïques; provisoirement nous publions ci-après la traduction française d’un catéchisme rationaliste américain.
+[p. V] J’ai dit plusieurs fois dans ces cahiers, je redirai autant que je le pourrai, autant qu’il sera nécessaire, autant qu’il sera convenable, à quel point et pourquoi je suis personnellement opposé à la fabrication de catéchismes laïques; provisoirement nous publions ci-après la traduction française d’un catéchisme rationaliste américain.
 
 Premièrement ce nouvel exemple, après tant d’autres, et avant tant d’autres, prouve que, intellectuellement, nos différents cahiers sont, dans les séries, parfaitement libres.
 
@@ -28,7 +28,11 @@ Par l’*introduction* anglaise on connaîtra qui est l’auteur américain et c
 
 Je dois avouer que j’hésitai longtemps à en faire un cahier; j’avais cette traduction; mais pour les raisons que j’ai dites et pour celles que l’on devine ce mot et cette forme de catéchisme éveillent en nous des hésitations, des appréhensions peut-être exagérées; aujourd’hui je suis revenu de presque toutes ces appréhensions.
 
-En même temps que ce cahier parvient à nos abonnés [p. IX] paraît chez MM. Cornély et compagnie, éditeurs, 101, rue de Vaugirard, Paris, un volume identique, sous cette réserve que le présent avertissement n’y est pas reproduit; ce volume a été tiré à quinze cents exemplaires, au moins pour la première édition; il forme la seule édition française qui soit aujourd’hui mise dans le commerce; elle est donc la seule aussi qui soit en vente à la *librairie des cahiers;* l’auteur, le traducteur, les éditeurs ont entendu en faire une édition de propagande; ils ont donc marqué le volume un franc cinquante, ce qui est un prix de propagande, un prix réduit, un prix inférieur au prix de revient strictement économique, au prix commercial, au prix marchand.
+En même temps que ce cahier parvient à nos abonnés
+
+VIII
+
+ [p. IX] paraît chez MM. Cornély et compagnie, éditeurs, 101, rue de Vaugirard, Paris, un volume identique, sous cette réserve que le présent avertissement n’y est pas reproduit; ce volume a été tiré à quinze cents exemplaires, au moins pour la première édition; il forme la seule édition française qui soit aujourd’hui mise dans le commerce; elle est donc la seule aussi qui soit en vente à la *librairie des cahiers;* l’auteur, le traducteur, les éditeurs ont entendu en faire une édition de propagande; ils ont donc marqué le volume un franc cinquante, ce qui est un prix de propagande, un prix réduit, un prix inférieur au prix de revient strictement économique, au prix commercial, au prix marchand.
 
 Le traducteur et les éditeurs, considérant que le mot de *catéchisme* avait subi en français une dépréciation que le mot de *catéchism* n’avait pas subie dans l’anglais et dans l’américain, ont jugé qu’il valait mieux intituler la traduction française *le monde sans Dieu;* toutefois, par loyauté intellectuelle bien entendue, par simple fidélité de traducteur, ils ont, sur le livre français, fait mention du titre américain: *a new catechism;* nous avons, pour le cahier correspondant, respecté scrupuleusement leurs intentions.
 
@@ -46,19 +50,23 @@ Ses qualités propres le desserviront sans doute auprès d’un public singuliè
 
 Reste l’anticléricalisme, l’anticatholicisme radical et radical-socialiste, politique, parlementaire, autoritaire, bourgeois, traditionnel, conservateur, démocratique, démagogique, prétendu rationaliste, prétendu libre-penseur, gouvernemental, préfectoral, vulgaire, électoral.
 
-Je dis anticatholicisme et non pas anticléricalisme seulement; c’est en effet sa première hypocrisie, qu’officiellement il est dirigé contre le cléricalisme, c’est-à-dire contre l’autorité de commandement exercée par l’Église, contre l’abus et contre l’ingérence de l’Église dans le domaine gouvernemental, mais qu’officieusement et dans la réalité, dans ses journaux, dans ses discours, dans ses entraînements, dans ses prétentions, il est dirigé contre le catholicisme, c’est-à-dire contre une certaine autorité de compétence exercée dans les consciences par des moyens religieux; qu’il soit juste, qu’il soit convenable, qu’il soit inévitable de combattre le catholicisme même il n’est pas seulement une opinion parfaitement soutenable, et qui au moins mérite la discussion; mais la seule discussion qu’elle puisse mériter, et qu’elle puisse invoquer, est la discussion rationnelle; attaquer le catholicisme même par les moyens du gouvernement dans les consciences, comme on le fait tous les jours, et déclarer officiellement qu’on n’attaque rien que le cléricalisme, c’est effectuer une opération gouvernementale d’hypocrisie bourgeoise.
+Je dis anticatholicisme et non pas anticléricalisme seulement; c’est en effet la première tartufferie de ce mouvement bourgeois, sa première hypocrisie, qu’officiellement il est dirigé contre le cléricalisme, c’est-à-dire contre l’autorité de commandement exercée par l’Église, contre l’abus et contre l’ingérence de l’Église dans le domaine gouvernemental, mais qu’officieusement et dans la réalité, dans ses journaux, dans ses discours, dans ses entraînements, dans ses prétentions, il est dirigé contre le catholicisme, c’est-à-dire contre une certaine autorité de compétence exercée dans les consciences par des moyens religieux; qu’il soit juste, qu’il soit convenable, qu’il soit inévitable de combattre le catholicisme même il n’est pas seulement une opinion parfaitement soutenable, et qui au moins mérite la discussion; mais la seule discussion qu’elle puisse mériter, et qu’elle puisse invoquer, est la discussion rationnelle; attaquer le catholicisme même par les moyens du gouvernement dans les consciences, comme on le fait tous les jours, et déclarer officiellement qu’on n’attaque rien que le cléricalisme, c’est effectuer une opération gouvernementale d’hypocrisie bourgeoise.
 
 t En tout état de la cause, on ne doit procéder contre [p. XII] une religion que par la voie de la raison; nulle autorité de commandement, en particulier nulle autorité de gouvernement, nulle autorité d’État, ne vaut dans les débats de la conscience.
 
 Anticléricalisme radical, anticatholicisme radical, flottant, titubant d’un individualisme égoïste à un étatisme qui n’est lui-même qu’un individualisme égoïste, ne vaut, ne peut rien de conscientiel contre la charité chrétienne, en particulier catholique; la seule solidarité socialiste peut, vaut quelque opération conscientielle au regard et en face de la charité chrétienne, en particulier catholique; la seule solidarité socialiste peut, vaut contre la charité chrétienne, catholique.
 
-Anticléricalisme, anticatholicisme radical-socialiste, s’il est radical, n’est nullement socialiste, et s’il est socialiste, n’est nullement radical, car il n’y a rien de si contraire au socialisme que le radicalisme, comme je me proposais de le dire dans une leçon récente et comme j’ai l’intention de le démontrer quelque jour; mais en réalité, en un temps où le prétendu socialisme lui-même, abandonné aux politiques parlementaires, n’est lui-même qu’un radicalisme atténué, à plus forte raison le radical-socialisme, inventé, imaginé par les politiques parlementaires, n’est-il qu’un radicalisme masqué, trompeur, et, comme tel, supporte-t-il, et au delà, tous les reproches que l’on peut faire au simple radicalisme.
+Anticléricalisme, anticatholicisme radical-socialiste, s’il est radical, n’est nullement socialiste, et s’il est socialiste, n’est nullement radical, car il n’y a rien de si contraire au socialisme que le radicalisme, comme je me proposais de le dire dans une leçon récente et comme j’ai l’intention de le démontrer quelque jour; mais en réalité, en un temps où le prétendu socialisme lui-même, abandonné aux politiques parlementaires, n’est lui-même qu’un radicalisme atténué, timide, à plus forte raison le radical-socialisme, inventé, imaginé par les politiques parlementaires, n’est-il qu’un radicalisme masqué, trompeur, et, comme tel, supporte-t-il, et au delà, tous les reproches que l’on peut faire au simple radicalisme.
 
 Anticléricalisme, anticatholicisme politique, subordonnant la morale à la politique, traitant les personnes morales comme des moyens politiques et non comme des fins morales, employant les hommes et les institutions, les personnes morales, comme des moyens politiques, [p. XIII] admettant, professant que la fin justifie les moyens, en particulier que la fin politique, tout immorale soit-elle, justifie les moyens politiques, tout immoraux soient-ils, admettant, professant, enseignant le mensonge, le parjure et la trahison, ne peut rien, ne vaut rien contre la morale chrétienne, en particulier contre la morale catholique; seule une morale socialiste, strictement kantienne en sa forme, astreinte à ne jamais traiter les hommes et les institutions comme des moyens, mais à les traiter toujours et sans exception comme des fins morales, peut et vaut elle-même comme institution conscientielle au regard et en face de la morale chrétienne, en particulier de la morale catholique, au besoin contre la morale chrétienne, en particulier contre la morale catholique.
 
 En morale comme en physique et en chimie, les déplacements ne se font pas au hasard; ils ne se font pas à l’avantage des vanités; les plus efficients déplacent les moins efficients; un État politique peut opprimer; mais moralement il ne peut pas déplacer une *cité de Dieu;* une cité morale seule peut déplacer une cité religieuse.
 
-Anticléricalisme, anticatholicisme politique, subordonnant la sociale à la politique, ignorant, négligeant, méconnaissant les besoins économiques légitimes, ignorant, négligeant, méconnaissant le travail économique indispensable et dû, ignorant, négligeant, méconnaissant toute organisation du travail économique, toute organisation de la production économique, toute organisation de la consommation économique, ignorant, négligeant, méconnaissant toute servitude [p. XIV] économique, ne la connaissant que pour la subir servilement, ou pour la détourner aux fins politiques, ne la connaissant pas pour en libérer le travail humain, bref un anticléricalisme, un anticatholicisme inéconomique et misérablement politique ne peut rien, ne vaut rien contre le mysticisme chrétien, en particulier contre le mysticisme catholique; seule une sociale, une économique socialiste, seul un socialisme, n’omettant rien de l’économique en sa matière, seule une sociale économique, strictement économique en sa matière, astreinte à ne jamais traiter les travailleurs et les institutions de travail, tout le travail économique, tout le travail social, comme un moyen négligeable, mais à le traiter toujours et sans exception ou bien comme une fin, ou bien au moins comme un moyen respectable, et en quelque sorte final, subsidiairement final, peut et vaut comme institution sociale, et pour la genèse d’institutions sociales, au regard et en face de la mystique chrétienne, en particulier de la mystique catholique, au besoin contre la mystique chrétienne, en particulier contre la mystique catholique.
+Anticléricalisme, anticatholicisme politique, subordonnant la sociale à la politique, ignorant, négligeant, méconnaissant les besoins économiques légitimes, ignorant, négligeant, méconnaissant le travail économique indispensable et dû, ignorant, négligeant, méconnaissant toute organisation du travail économique, toute organisation de la production économique, toute organisation de la consommation économique, ignorant, négligeant, méconnaissant toute servitude
+
+XIII
+
+ [p. XIV] économique, ne la connaissant que pour la subir servilement, ou pour la détourner aux fins politiques, ne la connaissant pas pour en libérer le travail humain, bref un anticléricalisme, un anticatholicisme inéconomique et misérablement politique ne peut rien, ne vaut rien contre le mysticisme chrétien, en particulier contre le mysticisme catholique; seule une sociale, une économique socialiste, seul un socialisme, n’omettant rien de l’économique en sa matière, seule une sociale économique, strictement économique en sa matière, astreinte à ne jamais traiter les travailleurs et les institutions de travail, tout le travail économique, tout le travail social, comme un moyen négligeable, mais à le traiter toujours et sans exception ou bien comme une fin, ou bien au moins comme un moyen respectable, et en quelque sorte final, subsidiairement final, peut et vaut comme institution sociale, et pour la genèse d’institutions sociales, au regard et en face de la mystique chrétienne, en particulier de la mystique catholique, au besoin contre la mystique chrétienne, en particulier contre la mystique catholique.
 
 En sociale comme en morale et ailleurs, les déplacements ne se font pas au hasard; et ils ne se font pas à l’avantage des vanités; les plus graves déplacent les moins graves; les plus efficients déplacent les moins efficients; un État politique, livré par ignorance, inertie, malfaçon aux servitudes économiques, peut opprimer; mais socialement il ne peut pas déplacer une *cité de Dieu;* une cité sociale, outillée pour sauver le monde humain des servitudes économiques, seule peut déplacer une cité religieuse.
 
@@ -88,7 +96,11 @@ De telles raisons respectables et discutables ne peuvent décider que quelques f
 
 La grande masse du populaire appuie le mouvement de la bourgeoisie voltairienne contre la bourgeoisie catholique, ou plutôt se jette à corps perdu dans le débat et prend à son compte pour ainsi dire ce mouvement parce que la grande masse du populaire a une imbécillité mentale et une imbécillité sentimentale; une imbécillité mentale qui la livre désarmée à tous les sophismes, à tous les entraînements de la démagogie; et une imbécillité sentimentale qui lui fait aimer d’une affection particulière tous les vices, tous les entraînements de la démagogie.
 
-Ainsi quand la grande masse du populaire emboîte le pas aux bourgeois anticatholiques, généralement aux bourgeois antichrétiens, quand la grande masse du populaire endosse même devant l’histoire et devant l’humanité la lourde responsabilité des mouvements anticatholiques, généralement des mouvements antichrétiens, il y a dans son cas énormément d’imbécillité mentale; premièrement le populaire inconscient et inorganisé demande aux bourgeois, aux bourgeois voltairiens, de lui accorder quelques fragments de justice sociale non pas comme les objets d’une revendication légitime et comme des objets justement exigibles, mais comme les récompenses facultatives d’un appui militaire prêté pour une bataille politique; ainsi le populaire ignorant et vénal remplace la révolution sociale, c’est-à-dire la revendication légitime de toute la justice [p. XXIII] sociale, par une servile demande gracieuse de faveurs partielles troquées pour une avance de force, d’autorité de commandement.
+Ainsi quand la grande masse du populaire emboîte le pas aux bourgeois anticatholiques, généralement aux bourgeois antichrétiens, quand la grande masse du populaire endosse même devant l’histoire et devant l’humanité la lourde responsabilité des mouvements anticatholiques, généralement des mouvements antichrétiens, il y a dans son cas énormément d’imbécillité mentale; premièrement le populaire inconscient et inorganisé demande aux bourgeois, aux bourgeois voltairiens, de lui accorder quelques fragments de justice sociale non pas comme les objets d’une revendication légitime et comme des objets justement exigibles, mais comme les récompenses facultatives d’un appui militaire prêté pour une bataille politique; ainsi le populaire ignorant et vénal remplace la révolution sociale, c’est-à-dire la revendication légitime de toute la justice
+
+xxii
+
+ [p. XXIII] sociale, par une servile demande gracieuse de faveurs partielles troquées pour une avance de force, d’autorité de commandement.
 
 Deuxièmement il faut une énorme imbécillité mentale pour croire, pour compter que les bourgeois voltairiens, une fois victorieux, tiendront leurs promesses, leurs engagements; énorme imbécillité mentale doublée d’une énorme ignorance de l’histoire, puisqu’il n’y a pas d’exemple que les bourgeois voltairiens, une fois débarrassés ou victorieux de leurs adversaires, de leurs ennemis, de leurs concurrents catholiques, généralement chrétiens, une fois nantis du pouvoir politique, aient tenu envers la classe ouvrière les engagements souscrits à l’heure d’un danger que l’on disait commun.
 
@@ -102,7 +114,7 @@ Les citoyens qui parlent au peuple de travail et d’action, d’une révolution
 
 Un des moyens qui réussissent le mieux parmi les innombrables moyens heureux de l’éternelle démagogie consiste à lancer le populaire, préalablement entraîné, sur une minorité habilement circonscrite; le populaire est naturellement lâche, comme l’homme; comme il est naturellement bête; il ne demande qu’à se ruer sur des minorités déterminées; mais son bonheur est sans égal si on peut lui fournir en outre cette apparence, qu’en se ruant ainsi sur des minorités il se sacrifie noblement pour quelque grande cause, pour quelque salut de l’humanité; tomber sur le plus faibles ne procure qu’un bonheur mélangé; mais tomber sur de plus faibles, et se représenter cette opération comme un grand sacrifice, un tel redoublement donne le bonheur pur.
 
-Telle fut la double opération tentée naguère par la démagogie antisémitique, réactionnaire, nationaliste, [p. XXV] antidreyfusiste; et qui réussit pendant plusieurs années; l’économie de cette opération était simple; en politiciens catholiques réactionnaires, qui la mirent en représentation, ne s’était formé une minorité dreyfusiste résolue; la démagogie consistait premièrement à représenter cette minorité dreyfusiste comme une minorité sémitique, ce qu’elle n’était pas, comme une minorité maçonnique, ce qu’elle n’était absolument pas, et pour cause, deuxièmement à représenter cette minorité juive comme dominante, comme écrasant la nation; de manière premièrement à lancer le populaire sur cette minorité représentée comme juive et deuxièmement à représenter ce populaire à lui-même comme accomplissant une insurrection sainte, comme se sacrifiant, noblement, comme se révoltant contre une oligarchie souveraine au prix des plus grands dangers; cette double opération réussit plusieurs années; le populaire avait le bonheur de se ruer sur une minorité, le double bonheur de sauver la France en se ruant sur cette minorité.
+Telle fut la double opération tentée naguère par la démagogie antisémitique, réactionnaire, nationaliste, [p. XXV] antidreyfusiste; et qui réussit pendant plusieurs années; l’économie de cette opération était simple; et les politiciens catholiques réactionnaires, qui la mirent en représentation, ne se fatiguèrent pas la mentalité; il s’était formé une minorité dreyfusiste résolue; la démagogie consistait premièrement à représenter cette minorité dreyfusiste comme une minorité sémitique, ce qu’elle n’était pas, comme une minorité maçonnique, ce qu’elle n’était absolument pas, et pour cause, deuxièmement à représenter cette minorité juive comme dominante, comme écrasant la nation; de manière premièrement à lancer le populaire sur cette minorité représentée comme juive et deuxièmement à représenter ce populaire à lui-même comme accomplissant une insurrection sainte, comme se sacrifiant, noblement, comme se révoltant contre une oligarchie souveraine au prix des plus grands dangers; cette double opération réussit plusieurs années; le populaire avait le bonheur de se ruer sur une minorité, le double bonheur de sauver la France en se ruant sur cette minorité.
 
 C’est une double opération du même ordre, une double opération analogue et de tous points comparable que la double opération tentée aujourd’hui par la démagogie anticléricale, anticatholique, réactionnaire, nationaliste; et qui réussit depuis plusieurs années; l’économie de cette seconde opération double n’est pas plus compliquée; les politiciens radicaux réactionnaires, qui la mettent en représentation, ne se fatiguent pas davantage la mentalité, pour ainsi dire; ils ont un peu artificiellement constitué, circonscrit une minorité catholique, assez irrésolue; la démagogie consiste premièrement à représenter cette minorité catholique comme une minorité cléricale, deuxièmement à représenter cette minorité cléricale comme dominante, comme écrasant la nation; de manière premièrement à lancer le populaire sur cette minorité représentée comme cléricale et deuxièmement à représenter ce populaire à lui-même comme accomplissant une insurrection sainte, comme se sacrifiant, noblement, comme se révoltant contre une oligarchie souveraine au prix des plus graves dangers; l’insurrection est le plus sacré des devoirs; cette seconde opération double réussit depuis plusieurs années; le populaire a le bonheur de se ruer sur une minorité, le double bonheur de sauver la République en se ruant sur cette minorité.
 
@@ -124,7 +136,7 @@ Une simple inspection du personnel que nous connaissons, une simple expérience 
 
 Qu’il nous suffise aujourd’hui, et dans ce bref *avertissement*, de constater que l’opération démagogique effectuée par les politiciens bourgeois anticatholiques est exactement symétrique de l’opération démagogique précédemment effectuée par les politiciens catholiques bourgeois ; les démagogues radicaux se servent de la République exactement comme les démagogues nationalistes s’étaient servis de la France.
 
-Ni la France, tout de même cette grande nation de liberté, ni la République, ce régime de liberté, somme toute, ne sont responsables des accaparements, de ces contrefaçons et de ces détournements politiques ; [p. XXXI] il y a dans la réalité de la vie politique et sociale une importante minorité catholique sincère ; comme il y a une importante minorité socialiste sincère ; comme il y a une importante minorité de libres-penseurs sincères ; cette importante minorité catholique sincère a été exploitée, dans sa sincérité même, par tout un personnel de politiciens prétendus catholiques ; afin d’établir leur domination, ces politiciens prétendus catholiques, par les moyens de la démagogie, entraînaient la lourde masse amorphe contre la minorité socialiste sincère et contre la minorité des libres-penseurs sincères ; et pendant tout le temps que cette opération d’entraînement réussissait, pendant tout ce temps les politiciens professionnels du socialisme et de la libre-pensée, les politiciens prétendus socialistes et libres-penseurs, parasites, en réalité, du socialisme et de la libre-pensée, voyant que les affaires ne marchaient pas, se taisaient, se terraient, se défilaient, — ou pactisaient avec l’ennemi, flattaient l’ennemi, traitaient avec l’ennemi, se faisaient ennemis ; — et justement pour justifier l’entraînement de démagogie exercé, par eux, de la masse populaire et de la masse parlementaire, au nom et en exploitation de la minorité catholique sincère, le politicien socialiste et de libres-penseurs sincère, les politiciens catholiques, insincères, professionnels, reprochaient, attribuaient à cette minorité sincère ennemie justement les mauvaises qualités, les crimes et les vices des politiciens correspondants ; d’autre part une minorité socialiste et de libres-penseurs sincère, exploitée, dans sa sincérité même, par tout un personnel de politiciens prétendus socialistes et prétendus libres-penseurs, bourgeois en [p. XXXII] réalité, bourgeois, dogmatiques et parasites ; afin d’établir aujourd’hui leur domination, ces politiciens radicaux, radicaux-socialistes, socialistes parlementaires, prétendus socialistes, prétendus libres-penseurs, par les moyens de la démagogie, entraînent la lourde masse amorphe, la masse populaire et la masse parlementaire, contre la minorité catholique sincère ; — ici reconnaissons un manque dans la symétrie ; avouons que si les mêmes platitudes et les mêmes abaissements se précipitent aux pieds de la démagogie anticatholique réactionnaire qui se précipitaient aux pieds de la démagogie réactionnaire catholique, du moins les politiciens, prétendus catholiques, les politiques parlementaires, les chefs nommément catholiques paraissent avoir un peu plus, un peu mieux couvert leurs troupes que dans des événements symétriques nos chefs ne nous avaient couverts ; les chefs catholiques résistent à la bourrasque anticatholique un peu mieux que les chefs radicaux et radicaux-socialistes et socialistes parlementaires et socialistes prétendus révolutionnaires n’avaient résisté à la bourrasque antidreyfusiste ; — aussitôt après la symétrie reprend, en ce que, pour justifier l’entraînement de démagogie exercé, par eux, de la masse populaire et de la masse parlementaire, au nom et en exploitation de la minorité socialiste et de libres-penseurs sincère, contre la minorité catholique sincère, les politiciens radicaux, radicaux-socialistes, socialistes parlementaires, socialistes prétendus révolutionnaires même, insincères, professionnels, reprochent, attribuent à cette minorité catholique sincère justement les mauvaises qualités, les crimes et les vices, les forfaitures et les faux, les injures et les [p. XXXIII] iniquités des politiciens qui lui correspondent ; et dans la deuxième opération de démagogie, comme dans la première, le populaire et le parlementaire marche, parce que le populaire et le parlementaire se plaît à marcher magnifiquement, héroïquement, en troupe, en foule, ensemble du côté du plus fort.
+Ni la France, tout de même cette grande nation de liberté, ni la République, ce régime de liberté, somme toute, ne sont responsables des ces accaparements, de ces contrefaçons et de ces détournements politiques ; [p. XXXI] il y a dans la réalité de la vie politique et sociale une importante minorité catholique sincère ; comme il y a une importante minorité socialiste sincère ; comme il y a une importante minorité de libres-penseurs sincères ; cette importante minorité catholique sincère a été exploitée, dans sa sincérité même, par tout un personnel de politiciens prétendus catholiques ; afin d’établir leur domination, ces politiciens prétendus catholiques, par les moyens de la démagogie, entraînaient la lourde masse amorphe contre la minorité socialiste sincère et contre la minorité des libres-penseurs sincères ; et pendant tout le temps que cette opération d’entraînement réussissait, pendant tout ce temps les politiciens professionnels du socialisme et de la libre-pensée, les politiciens prétendus socialistes et libres-penseurs, parasites, en réalité, du socialisme et de la libre-pensée, voyant que les affaires ne marchaient pas, se taisaient, se terraient, se défilaient, — ou pactisaient avec l’ennemi, flattaient l’ennemi, traitaient avec l’ennemi, se faisaient ennemis ; — et justement pour justifier l’entraînement de démagogie exercé, par eux, de la masse populaire et de la masse parlementaire, au nom et en exploitation de la minorité catholique sincère, le politicien socialiste et de libres-penseurs sincère, les politiciens catholiques, insincères, professionnels, reprochaient, attribuaient à cette minorité sincère ennemie justement les mauvaises qualités, les crimes et les vices des politiciens correspondants ; d’autre part une minorité socialiste et de libres-penseurs sincère, exploitée, dans sa sincérité même, par tout un personnel de politiciens prétendus socialistes et prétendus libres-penseurs, bourgeois en [p. XXXII] réalité, bourgeois, dogmatiques et parasites ; afin d’établir aujourd’hui leur domination, ces politiciens radicaux, radicaux-socialistes, socialistes parlementaires, prétendus socialistes, prétendus libres-penseurs, par les moyens de la démagogie, entraînent la lourde masse amorphe, la masse populaire et la masse parlementaire, contre la minorité catholique sincère ; — ici reconnaissons un manque dans la symétrie ; avouons que si les mêmes platitudes et les mêmes abaissements se précipitent aux pieds de la démagogie anticatholique réactionnaire qui se précipitaient aux pieds de la démagogie réactionnaire catholique, du moins les politiciens, prétendus catholiques, les politiques parlementaires, les chefs nommément catholiques paraissent avoir un peu plus, un peu mieux couvert leurs troupes que dans des événements symétriques nos chefs ne nous avaient couverts ; les chefs catholiques résistent à la bourrasque anticatholique un peu mieux que les chefs radicaux et radicaux-socialistes et socialistes parlementaires et socialistes prétendus révolutionnaires n’avaient résisté à la bourrasque antidreyfusiste ; — aussitôt après la symétrie reprend, en ce que, pour justifier l’entraînement de démagogie exercé, par eux, de la masse populaire et de la masse parlementaire, au nom et en exploitation de la minorité socialiste et de libres-penseurs sincère, contre la minorité catholique sincère, les politiciens radicaux, radicaux-socialistes, socialistes parlementaires, socialistes prétendus révolutionnaires même, insincères, professionnels, reprochent, attribuent à cette minorité catholique sincère justement les mauvaises qualités, les crimes et les vices, les forfaitures et les faux, les injures et les [p. XXXIII] iniquités des politiciens qui lui correspondent ; et dans la deuxième opération de démagogie, comme dans la première, le populaire et le parlementaire marche, parce que le populaire et le parlementaire se plaît à marcher magnifiquement, héroïquement, en troupe, en foule, ensemble du côté du plus fort.
 
 En morale, en sociale, ces deux opérations sont équivalentes, comme étant symétriques ; également immorales ; de part et d’autre une minorité sincère ; de part et d’autre un personnel taré de politiciens professionnels, plus ou moins parlementaires, exploitant cette minorité, usurpant la représentation de cette minorité ; de part et d’autre, pour faire le poids, la même masse populaire, que représente sensiblement la même masse parlementaire ; de part et d’autre, comme levier, une grande idée innocente, la France, des nationalistes, la République, des radicaux ; de part et d’autre, comme prétexte, et pour la justification, pour l’apparence, l’attribution, par le personnel politicien dominant, à la minorité adverse persécutée, des abus exercés, des crimes commis, en face du personnel dominant et au même niveau que lui, en haut, par l’autre personnel politicien, par le personnel politicien symétrique lui-même, et de tout point correspondant.
 
@@ -132,15 +144,27 @@ Attribution également injuste de part et d’autre ; et mal fondée ; car il es
 
 [p. XXXIV] Anticléricalisme, anticatholicisme traditionnel ne peut rien, ne vaut rien contre un christianisme, en particulier contre un catholicisme éminemment traditionnel ; c’est un fait que l’anticléricalisme, que l’anticatholicisme radical est honteusement traditionnel ; j’entends par là premièrement qu’il est traditionnel, et deuxièmement que lui-même en même temps il en a honte, qu’il s’en cache, et qu’il essaie de se faire passer pour ce qu’il n’est pas, pour nouveau, réformateur, novateur ; et même révolutionnaire ; il n’a ainsi ni pleinement la force traditionnelle, ni pleinement la force révolutionnaire.
 
-Anticléricalisme, anticatholicisme radical est traditionnel en ce premier sens qu’il n’a pas apporté à l’humanité pensante un mode nouveau de penser, de travailler, une méthode nouvelle, une matière nouvelle, une révolution mentale, une mentalité nouvelle ; mais au contraire que rien n’est si ancien, que rien n’est si vieux, si connu, si aboli, si entendu et réglé que ce que l’on me pardonnera de nommer la mentalité radicale anticléricale anticatholique ; tout homme quelque peu habitué, quelque peu exercé au travail intellectuel, au maniement des idées, au travail mental, sans hésitation, sans tâtonnement, du premier regard, au premier aspect, au son, à la simple résonance, reconnaîtra du premier coup, du premier abord une imagination radicale, une invention, une fiction radicale, à beaucoup de marques, mais en particulier à ce qu’elle a de vieux, de déjà vu, d’imité, souvent de contrefait, de péniblement recommencé ; le radicalisme est principalement un système de vieux qui veut se faire passer pour du neuf ; un socialisme seul peut rompre [p. XXXV] une tradition ; un socialisme seul, neuf, entièrement nouveau, du moins autant qu’une institution humaine, actuellement, est entièrement nouvelle, un socialisme, sincèrement et profondément, intérieurement nouveau, peut rompre une antique tradition, dans la mesure et au sens où il est permis honnêtement, où il est convenable de rompre une aussi antique tradition que la tradition catholique et généralement chrétienne.
+Anticléricalisme, anticatholicisme radical est traditionnel en ce premier sens qu’il n’a pas apporté à l’humanité pensante un mode nouveau de penser, de travailler, une méthode nouvelle, une matière nouvelle, une révolution mentale, une mentalité nouvelle ; mais au contraire que rien n’est si ancien, que rien n’est si vieux, si connu, si aboli, si entendu et réglé que ce que l’on me pardonnera de nommer la mentalité radicale anticléricale anticatholique ; tout homme quelque peu habitué, quelque peu exercé au travail intellectuel, au maniement des idées, au travail mental, sans hésitation, sans tâtonnement, du premier regard, au premier aspect, au son, à la simple résonance, reconnaîtra du premier coup, du premier abord une imagination radicale, une invention, une fiction radicale, à beaucoup de marques, mais en particulier à ce qu’elle a de vieux, de déjà vu, d’imité, souvent de contrefait, de péniblement recommencé ; le radicalisme est principalement un système de vieux qui veut se faire passer pour du neuf ; un socialisme seul peut rompre
+
+xxxiv
+
+ [p. XXXV] une tradition ; un socialisme seul, neuf, entièrement nouveau, du moins autant qu’une institution humaine, actuellement, est entièrement nouvelle, un socialisme, sincèrement et profondément, intérieurement nouveau, peut rompre une antique tradition, dans la mesure et au sens où il est permis honnêtement, où il est convenable de rompre une aussi antique tradition que la tradition catholique et généralement chrétienne.
 
 La situation du radicalisme et d’un socialisme envers la tradition catholique et généralement chrétienne est sommairement la suivante : le christianisme et particulièrement le catholicisme est essentiellement, profondément, intérieurement traditionnel ; et non seulement cela, mais il n’en est pas honteux, il n’en demeure pas confus, comme le radicalisme ; au contraire il s’en vante, il s’en fait gloire ; il se réclame de sa haute antiquité ; il sait, il dit, et il proclame que l’antiquité catholique et généralement chrétienne est la plus haute, la plus ancienne, la plus antique antiquité réalisée dans le monde occidental de culture, d’inquiétude, et d’avancement.
 
-En face et au regard de cette fierté, contre cette fierté, contre cette superbe, qui vaudra ; contre cette antiquité, contre cette réclamation, contre cette revendication, contre une antiquité aussi hautement revendiquée, aussi hautement traditionnelle, qui vaudra ; sera-ce une antiquité, une ancienneté bassement dissimulée, une ancienneté à la fois aussi ancienne et beaucoup moins ancienne ; aussi ancienne en ce sens qu’elle enveloppe, qu’elle implique les mêmes antiques bassesses, les mêmes antiques vilenies, les mêmes antiques misères, les — les mêmes antiques infirmités, les [p. XXXVI] mêmes antiques platitudes, vanités, faiblesses, habiletés, — les mêmes antiques servitudes, les mêmes antiques avilissements humains ; et beaucoup moins ancienne en ce sens qu’elle n’implique pas les mêmes grandeurs antiques, les mêmes antiques forces, les mêmes antiques puissances et la même continuité ; non, tout radicalisme, étant à la fois traditionnel et honteux de ce qu’il est traditionnel, ne peut avoir pleinement ni l’avantage de la situation traditionnelle, ni l’avantage de la situation révolutionnaire ; traditionnel en réalité, il ne peut jamais donner que les illusions et les contrefaçons d’un mouvement révolutionnaire ; honteux de cette réalité, il ne peut jamais donner que des apparents démentis, en réalité les contrefaçons d’une conservation traditionnelle ; en comparaison du christianisme et particulièrement du catholicisme, le radicalisme manque de tout ce qui fait l’antique force traditionnelle ; en comparaison du socialisme, et en face du catholicisme, le radicalisme manque de tout ce qui fait une force neuve, révolutionnaire.
+En face et au regard de cette fierté, contre cette fierté, contre cette superbe, qui vaudra ; contre cette antiquité, contre cette réclamation, contre cette revendication, contre une antiquité aussi hautement revendiquée, aussi hautement traditionnelle, qui vaudra ; sera-ce une antiquité, une ancienneté bassement dissimulée, une ancienneté à la fois aussi ancienne et beaucoup moins ancienne ; aussi ancienne en ce sens qu’elle enveloppe, qu’elle implique les mêmes antiques bassesses, les mêmes antiques vilenies, les mêmes antiques misères, les — les mêmes antiques infirmités, les
+
+XXXV
+
+ [p. XXXVI] mêmes antiques platitudes, vanités, faiblesses, habiletés, — habitudes et débilités humaines, les mêmes antiques servitudes, les mêmes antiques avilissements humains ; et beaucoup moins ancienne en ce sens qu’elle n’implique pas les mêmes grandeurs antiques, les mêmes antiques forces, les mêmes antiques puissances et la même continuité ; non, tout radicalisme, étant à la fois traditionnel et honteux de ce qu’il est traditionnel, ne peut avoir pleinement ni l’avantage de la situation traditionnelle, ni l’avantage de la situation révolutionnaire ; traditionnel en réalité, il ne peut jamais donner que les illusions et les contrefaçons d’un mouvement révolutionnaire ; honteux de cette réalité, il ne peut jamais donner que des apparents démentis, en réalité les contrefaçons d’une conservation traditionnelle ; en comparaison du christianisme et particulièrement du catholicisme, le radicalisme manque de tout ce qui fait l’antique force traditionnelle ; en comparaison du socialisme, et en face du catholicisme, le radicalisme manque de tout ce qui fait une force neuve, révolutionnaire.
 
 Le christianisme et particulièrement le catholicisme a pleinement l’avantage d’une situation traditionnelle ; un socialisme a pleinement l’avantage d’une situation révolutionnaire ; le radicalisme, traditionnel, ne peut avoir pleinement l’avantage d’une situation révolutionnaire, honteux, ne peut avoir pleinement l’avantage d’une situation traditionnelle.
 
-Or ce qui peut valoir seulement contre une pleine situation traditionnelle, c’est une pleine situation révolutionnaire ; contre une pleine situation révolutionnaire une situation révolutionnaire atténuée ne vaut [p. XXXVII] pas ; contre une pleine situation traditionnelle une situation traditionnelle atténuée ne vaut pas ; contre une pleine situation traditionnelle rien ne vaut qu’une pleine situation révolutionnaire.
+Or ce qui peut valoir seulement contre une pleine situation traditionnelle, c’est une pleine situation révolutionnaire ; contre une pleine situation révolutionnaire une situation révolutionnaire atténuée ne vaut
+
+XXX VI
+
+ [p. XXXVII] pas ; contre une pleine situation traditionnelle une situation traditionnelle atténuée ne vaut pas ; contre une pleine situation traditionnelle rien ne vaut qu’une pleine situation révolutionnaire.
 
 Ce qui fait la force d’une pleine situation traditionnelle, c’est que située actuellement elle ramasse dans l’action présente, et dans la vie actuelle, toute une pleine humanité passée, toute une antiquité de vie et d'action, de pensée, de sentiment, de passion, d’histoire ; contre cela rien, absolument rien ne vaut qu’une pleine action, une pleine situation révolutionnaire, c’est-à-dire non pas un renversement arbitraire, un retournement factice, une éversion politique, parlementaire, scolaire, livresque, mais au contraire un appel intérieur, un appel plus profond à d’autres forces humaines, à des humanités plus profondes, un nouveau et plus profond coup de sonde aux antiques, inépuisables et communes ressources.
 
@@ -218,7 +242,13 @@ CHARLES PÉGUY
 
 Notre pensée grandissante nous est une révélation grandissante.
 
+George Eliot
+
 Croyez-le, mes bons amis, aimer la vérité pour l'amour de la vérité est la partie principale de la perfection humaine dans ce monde. De là découlent toutes les autres vertus.
+
+Locke
+
+Introduction
 
 L'auteur de ce livre, M. M. Mangasarian, Arménien d'origine, a l'honneur d'être le conférencier de la Société de Religion indépendante de Chicago, et chaque semaine, sa parole charme, paraît-il, une assemblée de deux mille personnes qui, pour leur qualité, constituent la plus nombreuse chambrée de fidèles qui soit connue dans aucun pays. Nous en avons de plus nombreuses en Angleterre, mais ce sont des enfants du Dogme qui s'y entassent. Les auditeurs de M. Mangasarian sont des fils de la Raison, qui cherchent l'Esprit et la Morale. C'est une race bien plus rare. La *Open Court publishing company,* (1) de cette cité vivante et tumultueuse qu'est Chicago, a publié plusieurs éditions de ce livre, pour la commodité des lecteurs américains. La *Rationalist Press Association* (2) a eu raison, je crois, de décider qu'elle donnerait aux lecteurs de Grande-Bretagne une pareille facilité pour posséder ce catéchisme original et nouveau.
 La forme la plus difficile de composition littéraire,
@@ -236,6 +266,8 @@ Toute erreur renferme une contradiction intérieure;
 On peut éluder des arguments, tandis qu'une question loyale et pertinente ne crée pas d'animosité et exige une réponse, ou bien le silence est un aveu d'erreur ou d'ignorance.
 L'auteur du catéchisme a montré beaucoup de jugement dans le choix des questions. Les réponses sont simples et sans prétention; elles arrivent avec promptitude et décision, apportant souvent une documentation inédite qui a l'attrait de la surprise. Ces réponses ne se traînent pas comme un attelage surchargé, mais elles volent comme un message de télégraphie sans fil, rompant les entraves, franchissant les obstacles, par dessus l'océan de la pensée nouvelle. Comme il convient à la célérité de notre époque, ces réponses sont exprimées brièvement. La prodigalité des mots appauvrit celui qui les distribue et déprave le goût de ceux qui les acceptent.
 M. Mangasarian, comme Phocion, conquiert avec peu de soldats et convainc avec peu de paroles. Il n'est pas de meilleure définition, dit Landor, d'un capitaine ou d'un maître vraiment grands.
+
+Eastern Lodge, Brighton- — 20 octobre 1902
 
 [p. 10] Note du traducteur français. — *Tout dans ce volume, texte et notes, appartient à l'auteur américain. Si le traducteur avait écrit ce livre pour exprimer sa pensée propre, il l'aurait fait différent sur quelques points. Tel quel, il a jugé utile de le faire connaître au public français. Il n'y a rien ajouté.* — Jean le Clerc.
 
@@ -264,7 +296,8 @@ Raison et Révélation
 4. *Demande.* — Comment un homme peut-il montrer sa foi dans la vérité?
 *Réponse.* — En élevant sa conduite à la hauteur de son savoir.
 
-(1) La vérité est définie par Thomas d'Aquin « *adaequatio intellectus et rei* ». Kirchhoff définit le savoir une « description de faits ». — Cf. Carus. *Primer Philosophy,* pages 37 et
+(1) La vérité est définie par Thomas d'Aquin « *adaequatio intellectus et rei* ». Kirchhoff définit le savoir une « description de faits ». — Cf. Carus. *Primer Philosophy,* pages 37 et 46.
+
 (2) Le savoir nous révèle les choses telles qu'elles sont; donc la vérité, qui est le plus haut savoir, est un reflet de la réalité. « La sagesse, » dit Schopenhauer, n'est pas la perfection purement théorique mais aussi pratique; c'est la connaissance ultime et vraie de toutes choses en gros et en détail, qui a tellement pénétré l'être humain qu'elle apparaît comme le guide de toutes ses actions. » — Zimmern. *Vie de Schopenhauer.*
 
 *le monde sans Dieu*
@@ -287,7 +320,7 @@ Raison et Révélation
 10. *Demande.* — La « Révélation » ou « parole de Dieu » ne nous enseigne-t-elle pas bien des choses que nous ne pourrions pas savoir sans elle?
 *Réponse.* — Comme on connaît plusieurs « révélations il faut d'abord décider de laquelle nous nous occupons.
 
-Demande. — Nommez-en quelques-unes.
+11. Demande. — Nommez-en quelques-unes.
 
 *Réponse.* — Celles de Zoroastre; de Brahma; de Buddha; des juifs; des chrétiens; des mahométans; des mormons...
 
@@ -333,7 +366,11 @@ Buddha.
 
 23. *Demande.* — Si vous aviez la croyance qu'un certain livre contient « la parole de Dieu », ne lui obéiriez-vous pas par cela même, que votre raison l'approuve ou non?
 
-*Réponse.* — Si j'obéissais en aveugle, mon obéissance n'aurait aucun mérite; si c'était par compulsion, ce ne serait pas de l'obéissance volontaire. Mais si
+*Réponse.* — Non.
+
+24. Demande. — Et pourquoi?
+
+Réponse. Si j'obéissais en aveugle, mon obéissance n'aurait aucun mérite; si c'était par compulsion, ce ne serait pas de l'obéissance volontaire. Mais si
 
 [p. 17] j'obéis intelligemment et avec l'approbation de ma raison, alors c'est à ma raison que j'obéis et non au livre.
 
@@ -374,7 +411,7 @@ Réponse. — Le déluge. 31. *Demande.* — Donnez encore un autre exemple.
 36. *Demande.* — Que devons-nous faire dans ces circonstances?
 *Réponse.* — Suivre la meilleure lumière que nous possédions.
 
-Demande. — Laquelle ?
+37. Demande. — Laquelle ?
 
 *Réponse.* — Notre raison.
 
@@ -389,7 +426,8 @@ Demande. — Laquelle ?
 41. *Demande.* — Une telle crainte est-elle justifiée?
 *Réponse.* — Non. Au nom de la Révélation ou de « la parole de Dieu » bien des crimes les plus affreux ont été perpétrés, (2) tandis que d'autre part plusieurs
 
-(1) « Perdu à la nuit tombante dans une forêt, je n'ai qu'une faible chandelle, dit-il, c'est mon guide. Arrive un étranger: « Soufflez votre « chandelle », dit-il, « et vous serez à même de mieux voir le chemin ». Cet étranger est un théologien. » (Diderot). — « Toutes les religions ont demandé le sacrifice de la raison. La religion de l'avenir rendra ce terrible sacrifice inutile. » Cf. la brochure de l'auteur *Religion the future*, page
+(1) « Perdu à la nuit tombante dans une forêt, je n'ai qu'une faible chandelle, dit-il, c'est mon guide. Arrive un étranger: « Soufflez votre « chandelle », dit-il, « et vous serez à même de mieux voir le chemin ». Cet étranger est un théologien. » (Diderot). — « Toutes les religions ont demandé le sacrifice de la raison. La religion de l'avenir rendra ce terrible sacrifice inutile. » Cf. la brochure de l'auteur *Religion the future*, page 6.
+
 (2) Théodore de Bèze, le successeur de Jean Calvin comme chef de l'église réformée de Genève, fit publiquement l'éloge de Poltrot de Méré, l'assassin de François de Guise, prince catholique, et lui promit une croix lumineuse dans le ciel. Jean Calvin lui-même, au nom de « la parole de Dieu », condamna Michel Servet aux flammes. L'assassin d'Henri III de France n'est presque pas dénoncé par les divins des mains des catholiques. Son nom fut introduit dans les litanies de l'église, son portrait fut exhibé sur les saints autels, et son livre forfait fut assimilé aux sacrés mystères de la religion. Le maire de Jacques Clément, l'assassin, vint à Paris demander une récompense pour le crime de son fils, et les prêtres organisèrent une souscription en sa faveur, et la portèrent en procession comme la femme bénie qui avait donné le jour à l'assassin d'un roi qui favorisait les hérétiques... Cf. *Esprit de la ligne*, Estoile, volume III, page 94; aussi Jules Simon, *la liberté de conscience*, pages 86, 87. — On pourrait aisément fournir bien des exemples similaires, pour montrer que la Révélation, loin de protéger les hommes, leur a souvent rendu plus violentes. Tout les supposés enseignements de l'ancien Testament cités ici commis avec la formule: « Et le Seigneur parla à Moïse, disant, etc. »
 
 *le monde sans Dieu*
@@ -449,6 +487,8 @@ Demande. — Laquelle ?
 1. *Demande.* — Des révélations que vous avez citées, laquelle a exercé la plus grande influence dans le monde?
 *Réponse.* — Sans aucun doute, la révélation chrétienne.
 
+2. Demande. — Comment cela?
+
 *Réponse.* — Elle a contribué à constituer l'histoire des nations de premier ordre qui existent dans le monde.
 
 3. *Demande.* — Cette influence a-t-elle été bonne ou mauvaise?
@@ -487,6 +527,8 @@ Réponse. — Matériellement, non.
 *Réponse.* — Non. C'est seulement cent cinquante ans après la mort de Jésus qu'une collection d'écrits a été reconnue comme la nouvelle Alliance. — Le mot « testament » est probablement une traduction erronée de ce mot.
 
 14. *Demande.* — La « révélation » n'a donc pas été enregistrée à l'époque où elle a été donnée aux hommes?
+
+Réponse. — Non.
 
 15. *Demande.* — Ni par les hommes qui l'ont reçue?
 *Réponse.* — Non. À l'exception des quatre épîtres de Paul et d'une de Jacques nous ne possédons absolument aucune connaissance certaine quant à l'attribution des autres livres du nouveau Testament.
@@ -536,6 +578,8 @@ Réponse. — Matériellement, non.
 *Réponse.* — Les copies supposées des originaux disparus.
 
 28. *Demande.* — Savons-nous si ces copies sont dignes de confiance?
+
+Réponse. — Non.
 
 29. *Demande.* — Quand ces copies ont-elles été produites?
 *Réponse.* — Peut-être quelques centaines d'années après que les originaux eurent été perdus.
@@ -614,6 +658,8 @@ ment et appliquent l'appellation de « les Écritures » à l'ancien Testament s
 13. *Demande.* — La Bible Catholique est-elle d'accord à tous les points de vue avec la Bible Protestante?
 *Réponse.* — Non. La Bible Catholique contient soixante-douze livres « inspirés ».
 
+14. Demande. — Comment cela?
+
 *Réponse.* — Les Catholiques acceptent comme inspirés plusieurs livres que les Protestants rejettent comme apocryphes.
 
 15. *Demande.* — Comment l'Église Catholique traite-t-elle ceux qui nient l'inspiration de ces livres apocryphes?
@@ -643,7 +689,7 @@ ment et appliquent l'appellation de « les Écritures » à l'ancien Testament s
 22. *Demande.* — Les variations sont-elles importantes?
 *Réponse.* — Quelques-unes sont très importantes.
 
-Demande. — Lesquelles ?
+23. Demande. — Lesquelles ?
 
 *Réponse.* — Le verset septième du chapitre premier de Jean: « Car ils sont trois qui portent témoignage dans le ciel, — le Père, le Fils et le Saint-Esprit et ces trois sont un seul. » Ce verset, qui a été cité à l'appui de la doctrine de la Trinité, n'apparaît pas dans la nouvelle version.
 
@@ -679,6 +725,8 @@ Demande. — Lesquelles ?
 
 32. *Demande.* — Les catholiques permettent-ils l'interprétation individuelle de la Bible?
 
+Réponse. — Non.
+
 (1) « Nous catholiques... non seulement ne voudrions pas, mais simplement nous ne pourrions pas croire que la Bible est la parole inspirée de Dieu si nous n'avions pas pour elle l'autorité de l'Église. » — Révérend John Scully.
 (2) *Catholic belief*, chapitre VIII, par le Révérend Louis Saint-Lambert.
 
@@ -698,14 +746,18 @@ Demande. — Lesquelles ?
 
 37. *Demande.* — Tous les protestants sont-ils d'accord sur la question du baptême? (2)
 
+Réponse. — Non.
+
 38. *Demande.* — Ou sur la question de la Prédestination?
+
+Réponse. — Non.
 
 (1) « Pour protéger des fidèles contre l'erreur, il a été jugé nécessaire de défendre la lecture des Écritures en langues vulgaires sans la permission des guides spirituels. » — *Bible Catholique*, Préface.
 (2) « De quelle manière le lavage de bébés nouveau-nés » assure leur salut est encore un sujet de discussion dans les Eglises; — voir les ouvrages de James Martineau.
 
-39. [p. 37] *Demande.* — Ou sur la Damnation éternelle?
+39. [p. 37] *Demande.* — Ou sur la Damnation éternelle? Réponse. — Non.
 
-40. *Demande.* — Ou sur la doctrine de l'Expiation?
+40. *Demande.* — Ou sur la doctrine de l'Expiation? Réponse. — Non.
 
 41. *Demande.* — Ou sur la divinité de Jésus?
 *Réponse.* — Non; et cependant ils prétendent avoir une Révélation infaillible sur toutes ces matières disputées.
@@ -725,7 +777,7 @@ Demande. — Lesquelles ?
 *le monde sans Dieu*
 
 46. [p. 38] *Demande.* — Quel est le témoignage de l'histoire à cet égard?
-*Réponse.* — Il est dit qu'Omar ordonna de réduire en cendres la bibliothèque d'Alexandrie, parce que le Coran contient tout ce qui vaut la peine d'être su. Dans le même esprit, l'Église catholique, croyant que la Bible suffisait à tous les besoins humains, fit la guerre aux cultures grecque et romaine jusqu'à ce que toute trace en eût disparu en Europe pendant près de mille ans. Dans les temps modernes, tous les hommes de science, tous les auteurs de découvertes ont été flétris comme infidèles, sinon persécutés à mort, pour avoir publié des conclusions qui diffèrent de celles qu'on tire de la « parole de Dieu ». (1)
+*Réponse.* — Il est dit qu'Omar ordonna de réduire en cendres la bibliothèque d'Alexandrie, parce que le Coran contient tout ce qui vaut la peine d'être su. 2° Dans le même esprit, l'Église catholique, croyant que la Bible suffisait à tous les besoins humains, fit la guerre aux cultures grecque et romaine jusqu'à ce que toute trace en eût disparu en Europe pendant près de mille ans. 3° Dans les temps modernes, tous les hommes de science, tous les auteurs de découvertes ont été flétris comme infidèles, sinon persécutés à mort, pour avoir publié des conclusions qui diffèrent de celles qu'on tire de la « parole de Dieu ». (1)
 
 47. *Demande.* — Quelle conséquence découle de ces exemples?
 *Réponse.* — Qu'un livre infaillible est un obstacle sur la route du progrès de l'humanité.
@@ -741,10 +793,13 @@ Demande. — Lesquelles ?
 50. *Demande.* — Quel est l'usage convenable à faire de la Bible?
 *Réponse.* — Accepter tout secours qu'on peut y trouver et rejeter le reste. (2)
 
-(1) « Il existe des personnes vulgaires et il faut qu'elles aient leur religion. » (James Martineau) — Mais ne laissons pas oublier qu'il existe aussi des hommes et des femmes cultivés, savants et raffinés, qui ont un droit égal à avoir une religion pour eux. — Voir les *James Martineau's Speeches*, etc., page
+(1) « Il existe des personnes vulgaires et il faut qu'elles aient leur religion. » (James Martineau) — Mais ne laissons pas oublier qu'il existe aussi des hommes et des femmes cultivés, savants et raffinés, qui ont un droit égal à avoir une religion pour eux. — Voir les *James Martineau's Speeches*, etc., page 433.
+
 (2) Quand l'Église était toute puissante, personne n'avait la permission de rejeter une partie quelconque de la Bible. Pour sanctionner les persécutions contre les savants et les philosophes, on citait les versets 18 et 19 du dernier chapitre de l'Apocalypse, qui menacent d'horribles fléaux tous ceux qui ajouteront ou retrancheront quelque chose à la Parole écrite. L'auteur d'un livre hérétique devait signer la rétractation suivante pour échapper au bûcher: « L'auteur a fait une soumission louable et réprouvé son livre. » *(Auctor laudabiliter se subjecit et opus reprobavit.)*
 
-[p. 40] CHAPITRE
+[p. 40] CHAPITRE IV
+
+Dieu
 
 1. *Demande.* — Dites-moi quelque chose des idées courantes au sujet de Dieu.
 *Réponse.* — La plupart des gens considèrent Dieu comme la Personne qui a créé le ciel et la terre et tout ce qu'ils contiennent.
@@ -766,6 +821,8 @@ Demande. — Lesquelles ?
 
 7. *Demande.* — Quelles sont les autres idées relatives à Dieu?
 *Réponse.* — Qu'il prend un intérêt profond à ce que nous pensons, disons et faisons.
+
+8. Demande. — Et pourquoi?
 
 *Réponse.* — Pour nous récompenser de ce qui lui cause du plaisir et nous punir de ce qui l'offense.
 
@@ -822,6 +879,8 @@ Demande. — Lesquelles ?
 22. [p. 44] *Demande.* — Quelle est l'origine de la croyance en des dieux?
 *Réponse.* — Cette question a donné lieu à plusieurs théories.
 
+23. Demande. — Mentionnez-en quelques-unes.
+
 *Réponse.* — On rencontre d'abord celle-ci que l'ignorance a conduit les peuples primitifs, qui ressemblaient beaucoup à des enfants, à *craindre* ce qu'ils ne comprenaient pas, et à attribuer ce qu'ils *craignaient* à l'action d'êtres invisibles, constitués d'après le même modèle qu'eux-mêmes mais à une échelle beaucoup plus grande. Une seconde théorie est que le sentiment de la faiblesse des hommes et de leur sujétion est responsable de la croyance dans des êtres plus puissants qu'eux-mêmes. En troisième lieu, d'après une autre théorie, l'homme, qui est un être sociable par sa nature, sent la nécessité d'entrer en relation avec les forces invisibles qui l'entourent, et c'est dans ce but qu'il les personnifie. Enfin la quatrième théorie est que la mort est la cause principale de la croyance dans des dieux.
 
 24. *Demande.* — De quelle manière?
@@ -830,7 +889,9 @@ Demande. — Lesquelles ?
 25. *Demande.* — Le nombre des dieux est-il en croissance?
 *Réponse.* — Il est en décroissance.
 
-[p. 45] *Réponse.* — À mesure que les hommes avancent en connaissance et en puissance ils se sentent de plus en plus capables de prendre soin d'eux-mêmes.
+*26. [p. 45] Demande. — Pourquoi?
+
+Réponse.* — À mesure que les hommes avancent en connaissance et en puissance ils se sentent de plus en plus capables de prendre soin d'eux-mêmes.
 
 27. *Demande.* — Les peuples instruits ont-ils moins de dieux que les peuples ignorants?
 *Réponse.* — Oui. La croyance en plusieurs dieux ne persiste que dans les pays les moins civilisés.
@@ -839,6 +900,8 @@ Demande. — Lesquelles ?
 *Réponse.* — Elle est encore très répandue.
 
 29. *Demande.* — Existe-t-il des gens qui ne croient pas en un dieu?
+
+Réponse. — Il en existe.
 
 30. *Demande.* — Pourquoi n'y croient-ils pas?
 *Réponse.* — Ils disent qu'un être tel qu'il est conçu par la croyance populaire est en dehors de la sphère de notre connaissance.
@@ -876,10 +939,14 @@ Demande. — Lesquelles ?
 
 (1) Voir le chapitre sur Kant dans l'*Histoire de la philosophie*, de George Henry Lewes.
 
-[p. 47] *Réponse.* — Il est dit que, bien que nous soyons des êtres imparfaits, néanmoins nous portons dans nos esprits, comme dans un miroir, l'idée ou l'image d'un être parfait.
+*40. [p. 47] Demande. — Expliquez ceci.
+
+Réponse.* — Il est dit que, bien que nous soyons des êtres imparfaits, néanmoins nous portons dans nos esprits, comme dans un miroir, l'idée ou l'image d'un être parfait.
 
 41. *Demande.* — Quelle est la conclusion?
 *Réponse.* — Que cette réflexion d'un être parfait dans le miroir de l'esprit prouve l'existence d'un tel être, qui est — Dieu. (1)
+
+42. Demande. — Expliquez davantage.
 
 *Réponse.* — Si nous avons dans nos esprits l'image d'un être parfait, cet être doit aussi posséder l'existence, car, si elle lui manquait, il ne serait pas parfait.
 
@@ -888,6 +955,8 @@ Demande. — Lesquelles ?
 
 44. *Demande.* — Quelle est la valeur de cet argument?
 *Réponse.* — Il n'est pas considéré comme aussi fort que le précédent.
+
+45. Demande. — Pourquoi?
 
 *Réponse.* — La perfection est une *qualité*, l'existence est une *condition* et l'argument confond l'une avec l'autre. Nous pouvons avoir dans nos esprits par exemple l'image ou le rêve d'une cité parfaite cachée
 
@@ -901,6 +970,8 @@ Demande. — Lesquelles ?
 *Réponse.* — Pendant bien des siècles on a nourri l'idée que la Terre était plate, cependant cette idée logée dans les esprits de ce temps-là n'était pas la réflexion de la Terre, car une Terre plate n'a jamais existé.
 
 47. *Demande.* — Les êtres parfaitement bons ou parfaitement mauvais n'existent-ils que dans nos esprits?
+
+Réponse. — En effet.
 
 48. *Demande.* — Quel est l'argument suivant?
 *Réponse.* — On l'appelle l'argument du plan de l'univers. (1)
@@ -1055,6 +1126,8 @@ Réponse. — En effet.
 
 33. [p. 56] *Demande.* — A-t-on jamais employé une violence quelconque pour propager les idées de Darwin?
 
+Réponse. — Non.
+
 34. *Demande.* — Et pour propager celles de Moïse?
 *Réponse.* — Oui. Des hommes ont été mis à mort par le fer et par le feu.
 
@@ -1076,7 +1149,7 @@ CHAPITRE
 2. *Demande.* — A quelle époque remonte l'homme?
 *Réponse.* — A des centaines de mille ans en arrière.
 
-3. *Demande.* — Quels sont ses ancêtres?
+3. *Demande.* — Quels sont ses ancêtres? Réponse. — Les mammifères. (2)
 
 4. *Demande.* — Comment le savez-vous?
 *Réponse.* — Dans la composition, la structure, et les fonctions de ses organes, l'homme est exactement conforme aux animaux.
@@ -1133,7 +1206,7 @@ CHAPITRE
 19. *Demande.* — Quelle est cette raison?
 *Réponse.* — Les conditions défavorables.
 
-Demande. — Veuillez expliquer ceci.
+20. Demande. — Veuillez expliquer ceci.
 
 *Réponse.* — Le progrès résulte de la nécessité. Animaux et sauvages restent stationnaires aussi longtemps qu'ils peuvent se maintenir à l'aise. Ils n'inventent et ne développent de nouvelles ressources que quand ils sont forcés ou menacés par le danger et la mort.
 
@@ -1155,6 +1228,8 @@ Demande. — Veuillez expliquer ceci.
 *Réponse.* — Je ne le pense pas.
 
 26. *Demande.* — Alors il était imparfait, par comparaison avec Dieu?
+
+Réponse. — Oui.
 
 27. *Demande.* — Pourquoi dit-on alors que l'homme fut créé parfait?
 *Réponse.* — J'imagine qu'on veut dire aussi parfait qu'un homme pût jamais espérer d'être.
@@ -1226,7 +1301,13 @@ Demande. — Veuillez expliquer ceci.
 
 *Réponse.* — Parce qu'elle paralyse à la fois notre esprit et notre corps, et par là nous retire la capacité de nous défendre nous-mêmes; et quand nous ne pouvons nous défendre nous-mêmes, nous devenons le jouet des fantômes de la politique et de la religion.
 
-1. [p. 65] *Demande.* — Quelle est la croyance dominante relativement à Jésus?
+1. [p. 65] *CHAPITRE VII
+
+Jésus
+
+1.
+
+Demande.* — Quelle est la croyance dominante relativement à Jésus?
 *Réponse.* — Qu'il était un Dieu et un fils de Dieu.
 
 2. *Demande.* — Quoi encore?
@@ -1249,6 +1330,8 @@ Demande. — Veuillez expliquer ceci.
 
 8. *Demande.* — Comment appelle-t-on une telle croyance?
 
+Réponse. — La crédulité.
+
 9. *Demande.* — Comment les gens instruits diffèrent-ils du vulgaire à cet égard?
 *Réponse.* — Ils proportionnent leur croyance à l'évidence.
 
@@ -1266,7 +1349,11 @@ Réponse. — Rien d'autre.
 
 14. *Demande.* — Si un homme, affirmant être dieu, ressuscitait les morts en *notre* présence, cela prouverait-il la vérité de son assertion?
 
-*Réponse.* — Parce que, même s'il créait en plus un nouveau monde en notre présence, il ferait seulement un certain nombre de choses que nous ne pourrions faire nous-mêmes. Parce qu'un homme peut ressusciter les morts, etc., il n'en suit pas qu'il puisse faire n'importe quoi. (1)
+*Réponse.* — Certainement non.
+
+15. Demande. — Pourquoi?
+
+Réponse. Parce que, même s'il créait en plus un nouveau monde en notre présence, il ferait seulement un certain nombre de choses que nous ne pourrions faire nous-mêmes. Parce qu'un homme peut ressusciter les morts, etc., il n'en suit pas qu'il puisse faire n'importe quoi. (1)
 
 (1) Voir le chapitre *Raison et Révélation*. Une règle sûre en ces matières est de toujours préférer le moins merveilleux au plus merveilleux: il est plus probable que les hommes qui ont rapporté les miracles de Jésus se sont trompés, comme on l'admet pour ceux qui ont rapporté les miracles de Mahomet, qu'il n'est probable que les morts, par exemple, se sont levés de leur tombeau.
 
@@ -1330,6 +1417,8 @@ Réponse. — Rien d'autre.
 
 (1) Une tradition de l'Église primitive relatait que Jésus avait vécu jusqu'à près de cinquante ans.
 (2) « N'est-ce pas le charpentier, le fils de Marie, le frère de Jacques, de Joses, de Jude et de Simon? Ses sœurs ne sont-elles pas ici parmi nous? » — Marc, VI,
+(3)
+
 (3) Plusieurs centaines d'années avant que Jésus fût né, Gautama, le Buddha, était adoré comme le Sans Péché. On racontait qu'il était né sans avoir eu de père, et qu'il faisait des miracles. Les mêmes choses ont été dites de Sérafis, d'Apollonius, et de bien d'autres. Les Chinois croient que Lao-Tseu, le fondateur d'une des religions de cet empire, est né à l'âge de quatre-vingt-quatre ans, avec des cheveux gris, afin qu'il pût posséder la sagesse dès sa naissance.
 
 33. [p. 71] *Demande.* — Eurent-ils eux aussi leurs fidèles?
@@ -1344,12 +1433,14 @@ Réponse. — Rien d'autre.
 36. *Demande.* — Quels sentiments convient-il de garder vis-à-vis de ces anciens prophètes?
 *Réponse.* — Ceux de la reconnaissance de leurs services et d'une critique loyale de leurs erreurs.
 
-[p. 72] Les enseignements de Jésus
+[p. 72] CHAPITRE VIII
+
+Les enseignements de Jésus
 
 1. *Demande.* — Quelles étaient les idées de Jésus?
 *Réponse.* — A peu près celles des gens de son temps et de son pays.
 
-Demande. — A quelle nationalité appartenait Jésus?
+2. Demande. — A quelle nationalité appartenait Jésus?
 
 *Réponse.* — C'était un Juif.
 
@@ -1414,9 +1505,9 @@ Demande. — A quelle nationalité appartenait Jésus?
 
 20. *Demande.* — Les enseignements de Jésus doivent-ils en être rendus responsables?
 
-*Réponse.*
+*Réponse.* Seulement en partie.
 
-Demande. — Par exemple? Réponse. —
+21. Demande. — Par exemple? Réponse. —
 Quand il dit que ceux qui ne croient pas en lui sont enfants du démon et seront damnés. (1)
 
 22. *Demande.* — Jésus souhaitait-il d'obliger les gens à croire en lui?
@@ -1425,10 +1516,12 @@ Quand il dit que ceux qui ne croient pas en lui sont enfants du démon et seront
 23. *Demande.* — Que firent ses sectateurs?
 *Réponse.* — Pour sauver les gens de cet affreux châtiment, ils les persécutèrent ou les obligèrent à devenir chrétiens.
 
-(1) On trouvera ci-après quelques paroles de Jésus à ce sujet: — « Quant à mes ennemis qui n'ont pas voulu que je régnasse sur eux, amenez-les ici et faites-les mourir en ma présence. » (Luc, XIX, 27.) — « Et partout où l'on ne vous recevra pas, et où l'on n'écoutera pas vos paroles... je vous dis en vérité que Sodome et Gomorrhe seront traitées moins rigoureusement au jour du jugement que cette ville-là. » (Matthieu, 14.) — « Et celui qui ne croit pas sera damné. » (Marc, XVI, 10.) — « Retirez-vous de moi, maudits! et allez dans le feu éternel. » (Matthieu, XXV, 41.) — « Et s'il ne daigne pas écouter l'Eglise, regardez-le comme un païen et un péager. » (Matthieu, XVIII, 17.) — Lire aussi ce que Jésus aurait dit sur la branche qui doit être jetée au feu; sur ceux qui refusent de le confesser devant les hommes; et aussi les paroles: « Il y a beaucoup d'appelés mais peu d'élus etc...
+(1) On trouvera ci-après quelques paroles de Jésus à ce sujet: — « Quant à mes ennemis qui n'ont pas voulu que je régnasse sur eux, amenez-les ici et faites-les mourir en ma présence. » (Luc, XIX, 27.) — « Et partout où l'on ne vous recevra pas, et où l'on n'écoutera pas vos paroles... je vous dis en vérité que Sodome et Gomorrhe seront traitées moins rigoureusement au jour du jugement que cette ville-là. » (Matthieu, X, 14.) — « Et celui qui ne croit pas sera damné. » (Marc, XVI, 10.) — « Retirez-vous de moi, maudits! et allez dans le feu éternel. » (Matthieu, XXV, 41.) — « Et s'il ne daigne pas écouter l'Eglise, regardez-le comme un païen et un péager. » (Matthieu, XVIII, 17.) — Lire aussi ce que Jésus aurait dit sur la branche qui doit être jetée au feu; sur ceux qui refusent de le confesser devant les hommes; et aussi les paroles: « Il y a beaucoup d'appelés mais peu d'élus etc...
 
 [p. 76] Demande.* — Définissez la persécution.
 *Réponse.* — C'est une tentative en vue de soutenir une opinion par la violence.
+
+25. Demande. — Expliquez davantage.
 
 *Réponse.* — C'est un complot pour conquérir la raison sans l'éclairer. (1)
 
@@ -1503,7 +1596,7 @@ Ni MAT
 
 (1) On peut voir par le passage suivant de quelle manière l'Église a interprété cet enseignement de Jésus: « Si quelqu'un dit que l'état de mariage doit être préféré à l'état de virginité ou de célibat, qu'il soit anathème... » (Canon du concile de Trente).
 (2) Dans l'un des évangiles apocryphes une femme demande à Jésus pendant combien de temps ce monde de péché durera. A quoi Jésus répond: « Aussi longtemps que vous, femmes, vous vous marierez et porterez des enfants. »
-(3) Il est curieux des catholiques, qui croient au célibat des prêtres, font de saint Pierre, — un homme marié, — leur apôtre préféré, tandis que les protestants, qui croient au mariage, montrent une préférence marquée pour saint Paul, le célibataire.
+(3) Il est curieux que des catholiques, qui croient au célibat des prêtres, font de saint Pierre, — un homme marié, — leur apôtre préféré, tandis que les protestants, qui croient au mariage, montrent une préférence marquée pour saint Paul, le célibataire.
 (4) « Et si quelqu'un t'ôte ton manteau, ne l'empêche point de prendre aussi l'habit de dessous. Donne à tout homme qui te demande. Et si quelqu'un t'ôte ce qui est à toi, ne le redemande pas. » (Luc, VI, 29-30.) — « Ne résiste pas au mal; et à celui qui te frappe à une joue présente lui aussi l'autre. » (Luc, VI, 29.)
 (5) Matthieu, 12; et aussi: « Heureux ceux qui sont dans l'affliction, car ils seront consolés. » (Matthieu, 4.) — « Vous êtes bienheureux, pauvres, parce que le Royaume des cieux est à vous. Vous êtes
 
@@ -1636,7 +1729,7 @@ bienheureux vous qui avez faim maintenant, parce que vous serez rassasiés. Vous
 26. *Demande*. — L'Église est-elle aujourd'hui sur un pied d'égalité avec l'État dans aucun pays?
 *Réponse*. — Non. L'Église, qui jadis gouvernait à la fois les rois et les peuples, est maintenant partout subordonnée à l'État.
 
-de son influence pour empêcher le pape d'accorder le divorce. Henri se maria six fois, envoya trois femmes à l'échafaud, et fit aussi décapiter sir Thomas Moore pour avoir refusé de le reconnaître comme le chef suprême de l'Église. Léon a appelé Henri VIII « le Défenseur de la Foi » pour avoir écrit contre Luther.
+de son influence pour empêcher le pape d'accorder le divorce. Henri se maria six fois, envoya trois femmes à l'échafaud, et fit aussi décapiter sir Thomas Moore pour avoir refusé de le reconnaître comme le chef suprême de l'Église. Léon X a appelé Henri VIII « le Défenseur de la Foi » pour avoir écrit contre Luther.
 (1) Henri VIII changea la formule du serment du couronnement qui devint comme il suit: « Le roi jurera alors de maintenir et garder les droits légaux et libertés du temps jadis accordées par les très justes Rois Chrétiens d'Angleterre à la Sainte Église d'Angleterre, sans préjudice à ses juridiction et dignité royales. » Nous avons ici la première affirmation formelle de la suprématie de l'État Séculier sur le Spirituel. Les théologiens de Westminster, qui ont formulé un des *credo* les plus autocratiques qui soient, l'ont présenté au Parlement comme « leur humble avis
 
 ». [p. 89] Demande. — Quelle conséquence implique ceci ? ».
@@ -1667,6 +1760,8 @@ Schaff, ».
 
 33. *Demande*. — Comment appelle-t-on la foi qui est inintelligente?
 
+Réponse. — La superstition.
+
 34. *Demande*. — Analysez et définissez la superstition.
 *Réponse*. — Attribuer à un objet des vertus ou des pouvoirs qu'il ne possède pas est une superstition.
 
@@ -1674,6 +1769,8 @@ Schaff, ».
 *Réponse*. — C'est une superstition de porter sur son corps une chaîne, une image ou un crucifix en croyant qu'il possède des pouvoirs bienfaisants ou des vertus.
 
 36. *Demande*. — Comment appelle-t-on un objet investi de vertus imaginaires?
+
+Réponse. — Un fétiche.
 
 (1) Il y a plus de foi vivante dans un doute honnête que dans la moitié des *credo*. (Tennyson.)
 
@@ -1774,6 +1871,8 @@ tE TES
 
 27. *Demande*. — Les Savants Chrétiens croient-ils au corps?
 
+Réponse. — Non.
+
 28. *Demande*. — Que doit être un jugement impartial sur la Science Chrétienne?
 *Réponse*. — Comme tous les systèmes humains, il contient à la fois de la vérité et de l'erreur.
 
@@ -1812,7 +1911,7 @@ tE TES
 *Réponse*. — Le premier eut lieu entre les Apôtres Pierre et Paul; le premier représentant le parti Juif dans l'Église, et le second le parti des Gentils.
 
 (1) On l'appelle aussi un « symbole » ou une « confession » de foi — *Symbolicum apostolicum*.
-(2) On prétend que Jésus a proclamé la nécessité d'un *credo* quand il a dit: « Quiconque donc me confessera devant les hommes, je le confesserai aussi devant mon père qui est aux cieux. » (Matthieu, 32, 33; Épître de Paul aux Romains, 9, 10.)
+(2) On prétend que Jésus a proclamé la nécessité d'un *credo* quand il a dit: « Quiconque donc me confessera devant les hommes, je le confesserai aussi devant mon père qui est aux cieux. » (Matthieu, X, 32, 33; Épître de Paul aux Romains, X, 9, 10.)
 
 5. [p. 99] *Demande*. — Le désaccord fut-il sérieux?
 *Réponse*. — L'Apôtre Paul le considéra comme tel, car il accusa Pierre de dissimulation, d'hypocrisie, et d'une conduite *inique*. (1)
@@ -1874,7 +1973,7 @@ tE TES
 21. [p. 102] *Demande*. — Était-il obligatoire en Angleterre de souscrire aux trente-neuf articles?
 *Réponse*. — Oui. Même les universités d'Oxford et de Cambridge exigeaient de tous ceux qui prenaient un grade qu'ils souscrivissent aux trente-neuf articles avant de recevoir leur diplôme; un *Bill* du parlement obligeait tous les professeurs et prédicateurs à y souscrire.
 
-22. *Demande*. — Cette loi atteignit-elle son but?
+22. *Demande*. — Cette loi atteignit-elle son but? Réponse. — Non.
 
 23. *Demande*. — La coercition peut-elle empêcher les gens de penser?
 *Réponse*. — Elle peut seulement les empêcher d'enseigner ce qu'ils pensent.
@@ -1897,7 +1996,8 @@ Réponse. — Des hypocrites.
 29. *Demande*. — Comment ce symbole recommande-t-il la force matérielle contre l'hérésie?
 *Réponse*. — Il dit: « Le pouvoir séculier a le droit et le devoir de prendre des mesures pour que l'unité et la paix soient maintenues dans les Églises, *pour que toutes les hérésies soient supprimées* et pour que les abus du culte soient empêchés; et l'article 4 du chapitre XX (3) porte: « Ils (les hérétiques) peuvent être valablement cités à comparaître et poursuivis par *le pouvoir séculier*. » Et le verset 109 du catéchisme porte que les
 
-(1) Les calvinistes modernes admettent la *probabilité* de salut pour *tous* les enfants. — Schaff, volume L page
+(1) Les calvinistes modernes admettent la *probabilité* de salut pour *tous* les enfants. — Schaff, volume L page 795.
+
 (2) Le péché originel était considéré comme si grand qu'un des clergymen déclara: « Si un homme n'était jamais né, il serait néanmoins damné à cause de ce péché. »
 (3) Les Eglises américaines ont modifié cet article.
 
@@ -2000,6 +2100,8 @@ Réponse. — Des hypocrites.
 
 2. *Demande*. — Les gens prient-ils quelquefois aussi les lois de la nature?
 
+Réponse. — Non.
+
 3. *Demande*. — Ou de grands idéals ou de grandes chimères?
 *Réponse*. — Non; la prière est toujours adressée à une personne, parce que seule, une personne peut entendre une prière et y répondre.
 
@@ -2011,6 +2113,8 @@ Réponse. — Des hypocrites.
 
 6. [p. 111] *Demande*. — Dieu peut-il être une personne?
 *Réponse*. — Il ne peut pas être Dieu et une personne à la fois.
+
+7. Demande. — Pourquoi?
 
 *Réponse*. — Être Dieu c'est être infini; être une personne c'est être fini. L'infini ne peut avoir conscience de lui-même, car une telle conscience impliquerait qu'il se distingue de quelque autre chose, et qu'il n'est pas, conséquemment, le « Tout ». Pour pouvoir dire « ceci est moi », l'infini doit pouvoir dire aussi « ceci n'est pas moi », ce qui voudrait dire que l'infini n'est pas infini.
 
@@ -2041,6 +2145,8 @@ III
 
 15. *Demande*. — Les gens prient-ils jamais pour que la loi de la chute des corps soit suspendue dans leur intérêt?
 *Réponse*. — Plus maintenant.
+
+16. Demande. — Pourquoi?
 
 *Réponse*. — Ils ont appris que la loi de la chute des corps est inviolable.
 
@@ -2087,12 +2193,14 @@ III
 29. *Demande*. — Expliquez ce point.
 *Réponse*. — L'Athée dit qu'il n'y a pas de Dieu; le Déiste dit: Il y a un Dieu, mais il n'a de relations d'aucune espèce avec nous; le Théiste dit: Dieu existe et gouverne les hommes, mais par des prières et des
 
-(1) Luther dit: « Tous ces accomplisseurs de la loi, tous ces ouvriers d'œuvres morales sont maudits, car ils marchent dans la présomption de leur justification. Celui qui dit que l'Évangile exige des œuvres pour le salut, je dis moi, tout simple et net, que c'est un menteur ». — *Propos de table*. — Et John Wesley, fondateur de l'Église méthodiste, était aussi positif dans son enseignement, malgré ce que beaucoup de ses paroissiens conquéris pour nous-mêmes, car il dit: « Nous sommes très heureux que nos paroissiens deviennent plus diligents et honnêtes, qu'ils pratiquent à la fois la justice et la pardon; au moins nous nous flattons que nos enseignements peuvent contribuer à les rendre meilleurs hommes; mais la vérité est que nos méthodistes savent en enseignant que *tout cela n'est rien* devant Dieu. » — *Œuvres de John Wesley*, volume III, page 99. — « Le salut est un acte de grâce, et peut être accordé même à celui qui ne mérite pas ce salut. » — *Catholic Belief*, page 263, par le Père Lambert. — La doctrine du salut par la grâce seule est sans aucun doute enseignée dans les textes suivants du Nouveau Testament: Jean, VI, 44; Ephésiens, II, 8; C'est aussi la base de toutes les sectes du méthodisme: Calvinistes, Wesleyens, etc. La doctrine qu'il convienne d'agir bien, voulue par Wesley et auxquels offices de l'Église et qui a placé la médiation des prêtres parmi les moyens du salut.
+(1) Luther dit: « Tous ces accomplisseurs de la loi, tous ces ouvriers d'œuvres morales sont maudits, car ils marchent dans la présomption de leur justification. Celui qui dit que l'Évangile exige des œuvres pour le salut, je dis moi, tout simple et net, que c'est un menteur ». — ii.— *Propos de table*. — Et John Wesley, fondateur de l'Église méthodiste, était aussi positif dans son enseignement, malgré ce que beaucoup de ses paroissiens conquéris pour nous-mêmes, car il dit: « Nous sommes très heureux que nos paroissiens deviennent plus diligents et honnêtes, qu'ils pratiquent à la fois la justice et la pardon; au moins nous nous flattons que nos enseignements peuvent contribuer à les rendre meilleurs hommes; mais la vérité est que nos méthodistes savent en enseignant que *tout cela n'est rien* devant Dieu. » — *Œuvres de John Wesley*, volume III, page 99. — « Le salut est un acte de grâce, et peut être accordé même à celui qui n'a aucun mérite pas ce salut. » — *Catholic Belief*, page 263, par le Père Lambert. — La doctrine du salut par la grâce seule est sans aucun doute enseignée dans les textes suivants du Nouveau Testament: Jean, VI, 44; Ephésiens, II, 8; C'est aussi la base de toutes les sectes du méthodisme: Calvinistes, Wesleyens, etc. La doctrine qu'il convienne d'agir bien, voulue par Wesley et auxquels offices de l'Église et qui a placé la médiation des prêtres parmi les moyens du salut.
 (2) « La religion catholique est une méthode pour obtenir le ciel en se mendiant, parce qu'il serait trop pénible de le gagner. — Les prêtres sont les courtiers de cette transaction. » — *Vie de Schopenhauer*, par Zimmern, page 124. — Cette critique s'applique avec autant de force aux Eglises protestantes.
 
 *le monde sans Dieu*
 
 [p. 116] louanges, des pénitences et des offrandes, nous pouvons influencer sa volonté. Par conséquent toutes ces opinions aboutissent en pratique à nier Dieu.
+
+30. Demande. — Gomment cela?
 
 *Réponse*. — Il y a peu de différence entre un Dieu qui n'existe pas et un Dieu qui existe seulement en dehors des affaires humaines ou un Dieu qui peut être influencé par nous.
 
@@ -2106,7 +2214,7 @@ spontanée, mais forcée; parce qu'elle n'est pas personnelle, mais professionne
 33. *Demande*. — Que devons-nous apprendre aux gens au lieu de leur apprendre à prier?
 Réponse. — A penser.
 
-(1) Maistre de Balliol disait que plus il avançait dans la vie, moins il priait et plus il pensait. Lire aussi l'essai d'Emerson sur « la confiance en soi ». Les gens perdus, d'après Dante, sont ceux qui ne peuvent plus penser. Kant dit que « celui qui a fait un grand progrès moral cesse de prier, car l'humilité est une de ses maximes principales ». Il dit aussi que le désir de devenir les gens mis à crier appel à leur sensualité », c'est-à-dire « s'abaisser jusqu'à eux ».
+(1) Maistre de Balliol disait que plus il avançait dans la vie, moins il priait et plus il pensait. Lire aussi l'essai d'Emerson sur « la confiance en soi ». Les gens perdus, d'après Dante, sont ceux qui ne peuvent plus penser. Kant dit que « celui qui a fait un grand progrès moral cesse de prier, car l'humilité est une de ses maximes principales ». Il dit aussi que le désir de prier devenir les gens mis à crier appel à leur sensualité », c'est-à-dire « s'abaisser jusqu'à eux ».
 
 1. [p. 117] *Demande*. — Depuis combien de temps la mort existe-t-elle sur la terre?
 *Réponse*. — Depuis aussi longtemps que la vie. (1)
@@ -2196,12 +2304,14 @@ Réponse. — Le mouvement.
 7. *Demande*. — Les animaux ont-ils aussi une âme?
 *Réponse*. — Peu de personnes le croient.
 
-8. *Demande*. — Le corps peut-il vivre sans l'âme?
+8. *Demande*. — Le corps peut-il vivre sans l'âme? Réponse. — Non.
 
 9. *Demande*. — Et l'âme, peut-elle vivre sans le corps?
 *Réponse*. — On croit qu'elle le peut.
 
 10. *Demande*. — A-t-on une connaissance scientifique à cet égard?
+
+Réponse. — Pas précisément.
 
 11. *Demande*. — A-t-on jamais vu quelque chose qui n'avait un corps de quelque espèce?
 *Réponse*. — Non; quoique certains assurent avoir vu des esprits.
@@ -2291,10 +2401,13 @@ Réponse. — Le mouvement.
 35. *Demande*. — Quel effet une pareille croyance produirait-elle sur nous?
 *Réponse*. — Elle nous encouragerait à ne cultiver en nous, — pour l'amasser comme un trésor, — que ce qui est vrai et noble, pour en faire le cerveau et l'âme de l'avenir. (2)
 
-(1) « Sous cet aspect la mort cesse d'apparaître comme un anéantissement; car notre âme ne peut pas plus être effacée que la loi de causalité ne peut être suspendue. » — Paul Carus, *Whence and Wither*, page
+(1) « Sous cet aspect la mort cesse d'apparaître comme un anéantissement; car notre âme ne peut pas plus être effacée que la loi de causalité ne peut être suspendue. » — Paul Carus, *Whence and Wither*, page 135.
+
 (2) Quand nous serons au-dessus de cette illusion que l'existence est limitée à notre individualité personnelle, quand nous étendrons notre être jusqu'à le fondre dans l'humanité, qui est immortelle, et par laquelle nous continuons à vivre à jamais, — la mort, à la vérité, ne sera plus que le « clignement d'une paupière qui n'interrompt pas le regard ».
 
-[p. 128] La fin suprême de l'homme
+[p. 128] CHAPITRE XVI
+
+La fin suprême de l'homme
 
 1. *Demande*. — Qu'y a-t-il de plus grand au monde?
 *Réponse*. — Vivre, avec honneur; car sans vivre nous ne pouvons avoir rien autre de bon.
@@ -2351,6 +2464,8 @@ Réponse. — Le mouvement.
 
 17. *Demande*. — Par quelle précaution la Nature a-t-elle incité à l'obéissance à ses lois?
 *Réponse*. — Elle a lié l'action à la réaction, la cause à l'effet.
+
+18. Demande. — Expliquez ceci.
 
 *Réponse*. — A chaque pensée, à chaque parole, à chaque action, la Nature a donné la même puissance qu'à la semence, — de croître et de porter le fruit que chacun comporte.
 
@@ -2428,7 +2543,7 @@ Chapitre premier. — Raison et Révélation......
 Chapitre II. — La Révélation chrétienne.......
 
 Chapitre VIII. — Les enseignements de Jésus....
-Chapitre XVI. — La fin suprême de l'homme.....
+Chapitre XVI. — La fin suprême de l'homme..... 128
 
 *Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce onzième cahier le mardi premier mars 1904.*
 

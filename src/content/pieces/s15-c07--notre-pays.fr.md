@@ -65,7 +65,7 @@ Et des soldats bretons, lorrains ou basques,
 
 Le toit fumeux des solides maisons "4
 
-FA, Et les enfants, les mères, les servantes, ni
+FA, Et les enfants, les mères, les servantes, L'homme de cœur et l'homme de raison,
 La nuit d'hiver qui se voile et qui vente,
 La nuit d'été sous un vaste rosaire, SE.
 a Les blanches nuits de prières ferventes, TU
@@ -166,7 +166,7 @@ Le tout réglé comme une horlogerie, ES
 his Le tout rangé comme aux signes d'un maître
 Qui sait former et sauver harmonie
 Dans le chaos des choses et des êtres,
-Chacun docile en sa place finie, à
+Chacun docile en sa place finie, Le bien, le mal et la foi et le doute.
 Naître et mourir, la force et l'agonie,;
 à Chacun rigide au poste qu'on lui boute
 En la forêt de pierres ciselées, 5 à
@@ -201,7 +201,7 @@ NE: [p. 22] Car dessus l'huis de la sainte cité? oh
 ane Trône Jésus dans la toute-puissance,
 Dans le Royaume et dans l'Éternité.…
 Et devant lui l'Ange tient la Balance. SITE
-Il est aussi pareil à la maison LE
+Il est aussi pareil à la maison Où la naissance et la vie et la mort
 Sont ordonnées près d'un calme horizon;
 Un long passé de vigilance y dort
 Bercé par le chuchotement des feuilles
@@ -292,9 +292,11 @@ L'eau qui dérive et le chant des feuillées,
 L'ombre qui choit peu à peu des hauts murs,
 Le cher silence et l'âme des veillées,:
 Les longs récits d'hier et d'autrefois,
-! Et les vieux lits qui dorment sous la Croix.
+! Portraits, recoins, portes entrebâillées...
 
-[p. 27] Il est aussi comme un vaste jardin... Les premiers feux en pénètrent les
+Et les vieux lits qui dorment sous la Croix.
+
+[p. 27] Il est aussi comme un vaste jardin... Les premiers feux en pénètrent les branches
 
 Et les gazons luisent d'éclairs soudains: Le
 
@@ -377,7 +379,8 @@ Les patients labeurs de la fourmi,
 
 Le A Le jour qui vient de la veille hériter,
 Le dur collier des saines habitudes,
-FLN Il a cherché toutes les latitudes, “4
+La cohérence et la sévérité...
+II a cherché toutes les latitudes, “4
 De Toute diversité, tout changement,
 
 Océanie, Antilles ou Bermudes,
@@ -399,8 +402,7 @@ Lettrés fleuris et tours de porcelaine. Il a
 quêté, dans les senteurs d'épices
 Et de goudron qui s'exhalent des ports,.
 L'étreinte fauve et l'obscur maléfice,
-
-fumé l'opium et la mort,
+Il a fumé l'opium et la mort,
 
 Connu l'abîme où l'esprit se dissout,
 Anéanti la gloire et les remords,
@@ -409,8 +411,7 @@ Sur les paquets de vagues en bataille
 Vers l'inconnu qui happe comme un trou,
 
 Il est aussi TE TES
-[p. 32] Saignant, rompu, transi jusqu'aux entrailles,
-Dans l'eau qui cingle et le froid qui cisaille,
+[p. 32] Saignant, rompu, transi jusqu'aux entrailles, Carguant, clouant, ficelant, amarrant, Dans l'eau qui cingle et le froid qui cisaille,
 Accompagné des cris du cormoran,
 Tour à tour dans un gouffre ou sur un dôme,
 Il a croisé des spectres effarants,
@@ -452,7 +453,7 @@ FAR Dont les récits ondulent en méandres, a
 RU: La lavandière au bord de l'eau rieuse, ï ne
 LES Celle qui fait reluire les faïences
 SES Celle qui suit en manteau de pleureuse.. RTESSS
-A Assise comme un songe au coin du feu,
+A là aussi, lourde présence, Assise comme un songe au coin du feu,
 Il y a là aussi la Patience, CREER
 LÉCOES La Patience auguste des aïeux, se Sa)
 “1 Le col épais et la nuque puissante, TE
@@ -537,7 +538,7 @@ Chantant la nuit qui ouate les roseaux...
 Comme une ronde en la forêt prochaine,
 Den Sous les rameaux d'un vénérable chêne, ‘HE
 Avec un chant mesuré qu'enseignèrent
-Au coin du feu les osseuses grand mères Ke:
+Au coin du feu les osseuses grand mères Se remembrant leurs enfances premières.
 Elles aussi, jadis, les vieilles fées, Je
 Dans les lueurs par le soir étouffées:. te LE
 ‘ARS Ayant dansé, de jacinthes coiffées…
@@ -746,8 +747,7 @@ Le teint fumeux, les souillures, les rides,;
 ? Il voit monter l'obscur foisonnement
 Des actes nés de son âme charnelle
 Durant ce jour qui meurt au firmament….
-Il voit monter cette ignoble séquelle,
-voit les bras se tendre contre lui,
+Il voit monter cette ignoble séquelle, Il voit les bras se tendre contre lui,
 ; Il voit rougir la braise des prunelles…
 Il sent passer les souflles de la nuit,,
 Il sent passer des souflles de luxure,
@@ -821,8 +821,7 @@ Du blé, du sang, des forces et des cœurs,
 Bon enquêteur des maux à soulager.
 Il parle aux gens, apaise les rumeurs,
 Panse un blessé, gourmande le timide,:
-TER Fait honte au lâche et bénit ceux qui meurent. "4
-ne. La fièvre luit dans ses yeux renfoncés, ESA
+TER Fait honte au lâche et bénit ceux qui meurent. L'épuisement le dessèche et le ride, La fièvre luit dans ses yeux renfoncés, ESA
 Mille démons tordent son ventre vide.
 Rien ne l'abat: il court au plus pressé,
 “530 Le long des rues, sur la place, à l'hospice,
@@ -854,7 +853,7 @@ La vieille louve allaite les jumeaux,
 
 Et devant lui Jésus meurt sur la Croix.
 
-SPES [p. 54] Il est aussi pareil au saint archange LA
+SPES [p. 54] Il est aussi pareil au saint archange Michel, vêtu d'armure chevalière,
 Sauveur des blés, des vignes et des granges,
 Des prés, des bois, des huttes, des chaumières,
 De nos cités, de nos bourgs, de nos murs,
@@ -885,8 +884,8 @@ Prudhomme aussi, sénéchal et baron:
 Qui vint quérir Jeannette à Domremy.
 
 [p. 56] Il est aussi pareil à la fileuse
-Filant de jour, de nuit, filant sans cesse,: KS,
-Le Il est aussi pareil à la pauvresse:
+Filant de jour, de nuit, filant sans cesse,: Doigts enflammés, pieds glacés, face creuse,
+II est aussi pareil à la pauvresse:
 De nuit, de jour filant dans sa chaumière
 En marmonnant comme pendant la messe,
 Filant auprès d'une mince lumière,
@@ -911,7 +910,7 @@ Le gardien des hameaux et des chaumes,
 Lui qui peinait durant que les ciseaux
 Taillaient la toile en honnêtes chemises
 Et que les bœufs soufflaient dans leurs naseaux, - {Te
-Le gas tanné par la flamme et la bise 1%
+Le gas tanné par la flamme et la bise Qui besognait de la hache ou du poing
 . Pour conserver la robe des églises, La
 Qui besognait pour qu'on donne les soins
 Qu'il faut donner à la huche, au berceau,
@@ -1073,7 +1072,7 @@ Puis il entend passer l'aveu candide….
 Au nom de Dieu, amoureuse victime,
 L'ayant absout, il l'aide à se nourrir
 Du corps divin qui saigne pour nos crimes. ‘AS
-L'enfant couché sur l'herbe mourir:
+L'enfant couché sur l'herbe va mourir:
 L'oncle Guillaume a baisé son front lisse,
 Et tristement il pense à l'avenir:
 ; La gent païenne experte en maléfices
@@ -1261,7 +1260,7 @@ Ce peu d'espoir d'été sous tant de glace,
 Ce peu de jour au fond de tant de nuit,
 Ce coin vermeil dans la lèpre vorace,
 
-Re: Les fleurs du champ, les pignons de la rue
+Vendraient la ferme et l'étable et le puits. Les fleurs du champ, les pignons de la rue
 Et dans le creux de ce sillon qui fuit
 Les nobles que pousse la charrue.
 
@@ -1278,8 +1277,7 @@ eh Venu des cieux pour soumettre l'enfer;
 si ce Et par milliers brillaient dans les cieux cois
 Et parfumés les étoiles antiques,
 Mères des ans, des semaines, des mois,
-Mais au-dessous l'Étoile prophétique,
-Des Africains et des Asiatiques, TRÈS
+Mais au-dessous l'Étoile prophétique, La Messagère et la sainte Meneuse Des Africains et des Asiatiques, TRÈS
 
 . [p. 75] COMME, DEVANT LES MAGES
 Mais au-dessous l'Étoile bienheureuse
@@ -1410,8 +1408,7 @@ De l'étranger muet et méditant.
 [p. 81] Mais celui-ci, tout à coup, de la voix
 Dont ils aimaient le son doux, grave et pur,
 Dit aux amis: « Hommes de peu de Foi!
-« Ignorez-vous que, selon l'Écriture, se es
-É « Vous montrerait la voie étroite et sûre,
+« Ignorez-vous que, selon l'Écriture, Le Fils de l'Homme accomplirait la Loi, « Vous montrerait la voie étroite et sûre,
 « Et puis serait attaché sur la croix
 « Et mourrait là de la mort des voleurs
 « Pour vous sauver, hommes de peu de foi! le Gi.
@@ -1474,7 +1471,9 @@ pet Tous deux voudraient qu'Il ne s'arrêtât plus...
 Mais Il retourne au Père qui L'attend.
 
 [p. 84] Il est parti vers l'aube des élus; CONCERTS
-Car Il demeure au Vin qu'il a versé. .
+Car II demeure au Pain qu'il a rompu,
+
+Car II demeure au Vin qu'il a versé. .
 HER Il est aussi l'apôtre qui d'abord
 Ayant honni Dieu présent parmi nous,
 Ayant marqué les Douze pour la mort,
@@ -1543,13 +1542,12 @@ Ex. Et lui, malgré la fièvre qui le mine, NOUS
 Malgré ces dieux, ces hommes et ces lois,
 Malgré ces délicats et ces bouchers,
 Malgré ces yeux railleurs et ces yeux froids,
-va, boiteux, dans ce champ de péché, 7180
+Il va, boiteux, dans ce champ de péché, 7180
 Tout dévoré de nielle et de ronce,
 Que lui donna Jésus pour le faucher, '$QS
 L'herbe d'orgueil et l'herbe de luxure,
 L'herbe qui pointe et l'herbe qui s'enfonce, 1808
-Le À Il va coupant de ses sentences dures NY:
-A L'herbe qui ronge et l'herbe qui pressure, DRE
+Le À Il va coupant de ses sentences dures L'herbe de haine et de rapacité, L'herbe qui ronge et l'herbe qui pressure, DRE
 
 Cette herbe folle et cette herbe crispée
 Car Dieu lui dit au cœur: « Sois mon épée. ».
@@ -1594,8 +1592,7 @@ de À Dore
 Comme ce jour, ce demi-jour de cierges;
 Un lent sourire où des pudeurs se mêlent,
 Un mouvement de naissante prière, Re:
-À me L'humilité qui germe sur le zèle; ES
-TRE Dont autrefois nos Saintes étaient faites,
+À me L'humilité qui germe sur le zèle; Le persistant sourire de la pierre Dont autrefois nos Saintes étaient faites,
 Roses et lys de nos grands sanctuaires; +.:
 Le clair sourire où la grâce simplette
 D'un cœur d'enfant comme une aube s'éveille:
@@ -1614,10 +1611,10 @@ Se nourrissant de lait et de pain bis SÈCHE
 Qui va dès l'aube abattre ses mains prestes CORRE
 D. Pour nettoyer, ordonner et blanchir, SE
 ES. Sur les tumeurs, les blessures, les pestes...
-Dès que les cieux font mine de pâlir, Ne
+Dès que les cieux font mine de pâlir, Dès qu'un carreau se teinte un peu de rouge.
 Dès que les Grands commencent à dormir,
 Dans la ruelle et dans le creux des bouges,
-Dans le douaire obscur de la souffrance 5 ne
+Dans le douaire obscur de la souffrance Où rien ne
 luit, ne chante ni ne bouge, Elle s'en va, seule avec l'espérance
 Qui elle aussi se lève de bonne heure
 Et qui ne connaît pas la nonchalance,
@@ -1739,7 +1736,11 @@ L. Comme Jésus se donnant dans la messe,
 Oui tout cela par la simple prière, a.
 Par l'agenouillement devant la croix,
 Par l'abandon de l'âme tout entière. 4108
-Car Dieu vaincu subit vos douces lois. LE
+Car Dieu vaincu subit vos douces lois.
+René Salomé
+1914
+fi.
+ LE
 
 se 972% let 3 Salomé. ne
 

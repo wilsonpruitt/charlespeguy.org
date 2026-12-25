@@ -146,7 +146,8 @@ depuis hier soir.
 À 4. Soupçonneux, le chef de chantier fronça les sourcils.
 NE D'où venez-vous?
 - L'homme, d'un large geste enveloppa l'horizon, baigné de clartés fauves, où des monts lointains s'accroupissaient:
-— De là-bas. —
+— De là-bas. — Il haletait:
+
 J'en ai t'y vu des patelins, depuis que je marche! Des
 - Des bons pays, où y avait de tout, du vin, du lard, des
 pommes de terre! Et d'aut', des pays de chiens, où les
@@ -237,7 +238,9 @@ essuya ses lèvres, et but à même le goulot.
 Ça — vaut mieux qu'un coup de pied dans le derrière,
 dit le mousse jovial.
 — Tout de même, répondit l'homme. Ça va mieux.
-— Y at'y longtemps qu'on a fait cette route?
+— Us causèrent.
+
+Y at'y longtemps qu'on a fait cette route?
 Il montrait par delà les eaux lumineuses, le flanc
 du val tailladé, le banc de roches blanches, qui pre
 
@@ -414,8 +417,7 @@ de forge.
 
 La nuit était venue.
 
-Ils marchaient, tandis qu'une pesanteur somnolente
-leurs cerveaux, endormait leurs pensées, au
+Ils marchaient, tandis qu'une pesanteur somnolente enténébrait leurs cerveaux, endormait leurs pensées, au
 
 rythme de ces battements de pieds retombant sur les
 dalles. Ils ne chantaient plus. Parfois ils traversaient
@@ -563,7 +565,9 @@ indiquait quelque chose :
 Au-dessus du cœur, se dessinait un tatouage grossièrement figuré. Cela représentait une pensée, un cœur
 percé d'une flèche, et un forgeron debout près d'une «
 enclume, les reins ceinturés d'un tablier de cuir.:
-— Mon frère. le Victorin.. avait le tout pareil.
+—
+
+Le mousse bégayait Mon frère. le Victorin.. avait le tout pareil.
 — Pas possible! —
 Mais si, on lui avait fait ça au régiment. Même
 qu'il avait aussi sur le bras gauche le nom de sa bonne
@@ -580,7 +584,7 @@ Le mousse s'affala près du cadavre:
 Il s'agenouillait, et prenait la main inerte, contemplant
 longuement la face immobile.
 
-— Faut-y s'retrouver comme ça!
+— Faut-y s'retrouver comme ça! Les haleurs s'effarèrent.
 
 Un d'eux qui était de l'endroit, dit:
 
@@ -623,7 +627,8 @@ Le corps était très lourd. Parfois un des porteurs
 butait contre une pierre et poussait un juron.
 — Sale corvée! dit l'un d'eux.:
 Les maisons se dessinaient dans la nuit. (
-pignons, les toits s'écrasaient dans un entassement confus. Tout cela dormait de ce sommeil lourd,
+
+Les pignons, les toits s'écrasaient dans un entassement confus. Tout cela dormait de ce sommeil lourd,
 accablé, qui s'empare des choses, comme des êtres à la
 campagne. Le silence pesait sur les toits, pénétrait les
 murs, suintait de chaque pierre. Pénétrant au cœur des
@@ -634,7 +639,7 @@ sans s'en rendre compte, subissaient cette contagion de la peur, terrifiante, lo
 choses. —
 Nous arrivons, dit le mousse, qui les précédait.
 Une grande forme noire se dressait dans la nuit: le
-clocher!Ils passèrent si près, et le silence était si profond,
+clocher!Ils ! Us passèrent si près, et le silence était si profond,
 qu'ils entendirent distinctement le tic-tac de l'horloge, À
 « lentet régulier, éparpillant ses battements dans la nuit.
 Tout à coup il y eut un grincement de poulies et de [p. 32] ressorts, et l'heure sonna, avec cette vibration grave, que
@@ -682,7 +687,8 @@ plus loin le fer d'un soc.
 — Quoi qu'y a? dit une voix.
 
 [p. 33] — Vois donc. Nos gens ne sont pas couchés!
-Les hommes s'approchèrent, et ce qu'ils virent, les
+Les hommes s'approchèrent, et ce qu'ils virent, les effara.
+
 Derrière les vitres poussiéreuses, verdies par l'humidité, obstruées de toiles d'araignée, la salle basse
 apparaissait, avec des chapelets d'oignons pendus aux,
 … solives brunes du plafond. Des buffets éventrés s'accroupissaient dans des coins grouillants d'ombre. Posée
@@ -877,7 +883,7 @@ ses muscles, allégeait son corps. il la respirait, cette
 joie, avec l'odeur forte des sainfoins et des colzas en
 fleurs, ondulant de chaque côté de la route. Et il lui
 prenait des envies folles de gambader, comme un poulain lâché dans les prés, de courir devant lui, jusqu'au
-moment où la flèche du clocher pointerait au fond du
+moment où la flèche du clocher pointerait au fond du val.
 
 Une ferme était posée, à deux pas, au milieu des à
 à champs: une masure dont le toit de tuile glissait, touchait presque le sol. Une femme en sortit, et elle se mit
@@ -1067,7 +1073,7 @@ couleur grisâtre, la muette somnolence.
 
 — Eh bien, la Babette, — cria-t-il, — on ne reconnaît
 
-donc plus son monde! sèche bien par ce temps-là!
+donc plus son monde! ça sèche bien par ce temps-là!
 
 — Vous êtes bien poli, monsieur le soldat, mais faites
 
@@ -1086,8 +1092,7 @@ Il balbutiait, le cœur tordu d'angoisse, ayant peur À
 De d'apprendre des choses. Il se décida, tout d'un coup,
 comme on se jette à l'eau
 — Et les vieux, quoi qu'y font? 4738
-— Y vont leur petit train train, tout doucement!,
-rudement les émotionner de vous voir.
+— Y vont leur petit train train, tout doucement!, Ça va rudement les émotionner de vous voir.
 Elle parlait encore, que déjà Jean Gérard s'était
 engagé dans la ravine. Il descendait, se retenant aux
 branches basses des pommiers. Des endroits qu'il reconnaissait lui soufflaient au passage une odeur de passé,
@@ -1184,7 +1189,8 @@ NE Et chez nous, qu'est-ce que faire?
 110. Ces mots décidèrent Jean Gérard; il se leva et prenant
 l'enfant par la main, tous deux se dirigèrent vers la
 maison. Les gens revenaient de la messe; des femmes
-passaient, tenant à la main des morceaux de pain
+passaient, tenant à la main des morceaux de pain bénit.
+
 Ils tournèrent le mur de la sacristie, par un sentier où
 
 les vieux sureaux, constellés d'ombelles blanches, versaient une ombre légère, criblée de soleil.
@@ -1438,7 +1444,7 @@ Jean Gérard accepta.
 Ils habitaient tout à l'extrémité du village, une maison
 d'apparence cossue. La façade luisait au soleil, revêtue
 d'un crépi de chaux, tout neuf. Il y avait devant
-. porte, un banc de lattes vertes, comme chez des bourgeois, et le tas de fumier endigué dans des pierres de
+. la porte, un banc de lattes vertes, comme chez des bourgeois, et le tas de fumier endigué dans des pierres de
 taille, révélait par sa masse imposante, le nombre de
 bétail enfermé dans les étables.
 La femme rinça des verres. On causa de choses et 518)
@@ -1464,12 +1470,15 @@ grande, nous nous marierons…
 
 elle par regarder avec attention des gens de la ville!
 
-4 un soulagement, quand on se sépara.
+qui passaient.
+
+Ce fut un soulagement, quand on se sépara.
 te an Gérard rentra très tard cette nuit. Il avait bu, (
 dansé, fait les cent coups avec des garçons qui avaient
-de la barbe, et qui étaient hauts comme la botte quand
-vieux ne s'étaient pas couchés. Ils l'attendaient au
-te Vâtre mort, assis au coin de la petite table. Une
+de la barbe, et qui étaient hauts comme la botte quand il était parti.
+
+Les vieux ne s'étaient pas couchés. Ils l'attendaient au
+coin de l'âtre mort, assis au coin de la petite table. Une
 chandelle fumeuse jetait dans la pièce une lumière triste.
 La mère somnolait, la bouche ouverte, sa pauvre tête
 grise tombant par saccades sur sa poitrine avec une
@@ -1488,7 +1497,7 @@ L'aub se levait, nacrée, derrière les cerisiers feuillus.
 Des odeurs de terre mouillée, d'herbe molle de rosée
 
 sortaient des clos. Une clameur de vie se levait
-"is Le vieux parlait à tort et à travers, ayant peur de.
+des campagnes. Le vieux parlait à tort et à travers, ayant peur de.
 AIRE paraître ému. Il mâchonnait maladroitement un cigare
 que Jean Gérard lui avait rapporté du café. Il dit:!
 De: Va — faire chaud sur le coup de midi. FPS

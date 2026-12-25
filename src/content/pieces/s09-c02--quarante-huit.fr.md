@@ -561,7 +561,7 @@ hommes d'Église. M. Thiers parle en homme d'État.
 
 Une pareille divergence de vues ne va pas sans difficultés. Son résultat, c'est que M. Thiers offre à l'Église
 
-plus qu'elle n'accepte, en ce qui touche à l'école primaire, et moins qu'elle ne veut, en ce qui touche à sa
+plus qu'elle n'accepte, en ce qui touche à l'école pri-- primaire, et moins qu'elle ne veut, en ce qui touche à sa
 liberté. Ce dissentiment est bien grave. On finit tout de
 même par s'entendre, si on renonce à se persuader.
 
@@ -641,7 +641,9 @@ maître d'école un ancien sous-officier qu'un élève sortant de l'école norma
 … clubssilencieux, foyers des plus mauvaises passions », (3)
 
 on investirait les congrégations du soin de former les
-instituteurs. Leur nomination, leur révocation s'exerceraient par le recteur, sur désignation du préfet ou du à
+instituteurs. Leur nomination, leur révocation s'exerceraient par le recteur, sur désignation du préfet ou du (1) H. de Lacombe, page 84.
+
+(2) H. de Lacombe, page 88.
 
 (3) H. de Lacombe, pages 83 et suivantes.:
 
@@ -703,7 +705,7 @@ enfin à ce dépouillement de l'État, et de sa chère Université... La douleur
 1 — Et je le tiens, moi, ce projet, pour la plus grande;
 rai tentative contre-révolutionnaire qui se soit encore produite!
 L'abbé Dupanloup contredit gravement (Cousin.
-44 — Quant à moi, dit M. Thiers, j'adopte cette proposition des quatre-vingt-six recteurs, parce qu'elle me paraît sagement inspirée dans l'intérêt de la société, intérêt
+M. l'hiers le réprimande — Quant à moi, dit M. Thiers, j'adopte cette proposition des quatre-vingt-six recteurs, parce qu'elle me paraît sagement inspirée dans l'intérêt de la société, intérêt
 qui, je l'avoue, me paraît beaucoup plus majeur (sic)
 que celui de l'Université, intérêt qui vaut bien la peine
 4 qu'on se sépare quelquefois de ses amis, s'ils sont assez
@@ -763,7 +765,7 @@ M. Tiers. — C'a été et ce sera toujours une grande douleur pour moi de savoi
 Mais Montalembert n'y tient plus! Cette doctrine exorbitante lui rend l'ardeur des luttes anciennes: À
 De: — Pour le coup, dit-il, je ne veux point de vos concessions à pareil prix!
 M. Thiers se lamente, et passe... Puis il a cet aveu
-étrange: — J'aurais alors soutenir contre vous les instituteurs primaires! J'aurais dû, au lieu de faire l'enquête
+étrange: — J'aurais dû alors soutenir contre vous les instituteurs primaires! J'aurais dû, au lieu de faire l'enquête
 contre M. Cousin, la faire contre vous!
 (1) H. de Lacombe, page 199. — Allusion à l'éducation donnée à
 Fribourg par les Jésuites, qui furent expulsés de Suisse en 1847.,
@@ -778,7 +780,7 @@ choix des Supérieurs que l'influence religieuse. » (H. de Lacombe,
 
 [p. 79] Gémissements tardifs, imprécations vaines; sa cause
 est ensevelie d'avance sous ses défaillances et ses
-abandons antérieurs. Même à présent, « philosophe »
+abandons antérieurs. Même à présent, « de philosophe »
 est incapable de garder le respect de la science. A la
 pensée des écoles professionnelles, il se dépouille entièrement de son sang-froid:
 M. Thiers. — C'est Le genre d'établissements que je déteste
@@ -789,8 +791,7 @@ trois ans à un enfant de Scipion et de Caton, que de triangles
 à A ces poltronneries sautillantes, l'abbé Dupanloup riposte par un discours en quatre points, étudié, solide. (2)
 La liberté de l'enseignement secondaire est bonne, elle
 ne fait courir nul péril à la société. M. Dupanloup refuse
-à l'État le droit de « frapper la jeunesse à son effigie ».
-fendre contre un État où l'autorité peut être parfois aux
+à l'État le droit de « frapper la jeunesse à son effigie ». Et mêiiie, il affirme « que la société a le droit de se fendre contre un État où l'autorité peut être parfois aux
 mains d'hommes corrompus ou corrupteurs ». L'abbé
 Dupanloup a raison, c'est la vraie doctrine de la liberté.
 Par malheur, tout à l'heure, il l''atténuera: « En demandant la liberté de l'Eglise, je ne demande pas pour
@@ -844,8 +845,9 @@ inquiété vivement par Montalembert, qui le méprise et
 
 [p. 81] ne s'en cache point, M. Thiers capitule enfin sous
 le' fier discours où précisément l'abbé Dupanloup,
-prenant hardiment la cause des Jésuites, a dit sans ni
-à des Jésuites n'est pas affaire d'amour-propre. L'Eglise peut
+prenant hardiment la cause des Jésuites, a dit sans ambages:
+
+M. l'abbé Dupanloup. — L'insistance de l'Eglise en faveur des Jésuites n'est pas affaire d'amour-propre. L'Eglise peut
 assurément ne pas tenir les Jésuites pour la perfection absolue. Mais elle les considère comme parfaitement innocents
 
 de toutes les accusations portées contre eux. C'est sa conviction profonde. Elle n'a, ni ne peut en avoir d'autre. Et
@@ -860,8 +862,7 @@ de Montalembert, M. Thiers saisit le bras de M. Cou-
 quelle leçon nous avons reçue là? Il a raison, l'abbé!;
 Oui, nous avons combattu contre la justice, contre la
 vertu, et nous leur devons réparation...
-Ce jour-là, M. Thiers retourna à la place Saint-Georges À
-à chemin, il s'interrompait de marcher, pour se répéter à
+Ce jour-là, M. Thiers retourna à la place Saint-Georges en compagnie de M. de Corcelie. Et tout le long du chemin, il s'interrompait de marcher, pour se répéter à
 lui-même
 4 — Oui, décidément, l'abbé Dupanloup a raison!
 À « Une vive lumière avait lui dans l'esprit de M. Thiers;
@@ -921,7 +922,9 @@ de foi. Elle proclame que nous ne croyons plus nous-mêmes
 la liberté de l'Église et n'est que là, je m'en tiens à nos
 vieilles doctrines, et je n'entre point dans un accommodement qui les outrage. (1)
 Et il dit encore:
-! Falloux m'a moins surpris: je n'ai jamais compté sur lui.
+!
+
+Je suis désolé de l'attitude de M. de Montalembert. M. de Falloux m'a moins surpris: je n'ai jamais compté sur lui.
 Quoique chrétien avec ferveur, il n'a jamais été précisément a
 De un des nôtres, ce que nous appelons un catholique avant;
 tout.
@@ -939,7 +942,7 @@ le terrain libre! (2)
 : dE. Lettre à Mgr Rendu, évêque d'Annecy. — Correspondance de
 Louis Veuillot, tome pages 19 et suivantes.
 
-où [p. 85] L'Univers du 1” juillet conclut: De.
+(a) Louis Veuillot, Mélanges, tome IV, page 386. [p. 85] L'Univers du 1” juillet conclut: De.
 À L'enseignement de l'Université est diamétralement l'opposé du nôtre. Elle nie ce que nous croyons, elle renverse
 ce que nous adorons; elle attaque notre histoire, notre
 È morale, nos dogmes; elle ne partage nos sentiments sur
@@ -988,7 +991,8 @@ langage auxquels il se laissa aller plus tard... Les imprécations de
 D. Veuillot eurent dabord peu de succès auprès de l'épiscopat. Bientôt, cependant, à force de persévérance, l'Univers devint plus,
 ne. dangereux, et ses protestations, brillamment formulées, incessamment renouvelées, alarmèrent quelques consciences. » (Falloux,
 Mémoires d'un Royaliste, tome premier, pages 482-483). — Comparer
-l'exposé adverse par M. Eugène Veuillot, Louis Veuillot, tome II,
+l'exposé adverse par M. Eugène Veuillot, Louis Veuillot, tome II, chapitre xiii)
+
 (3) « La prétendue dénonciation portée contre le P. de Ravignan fut tout simplement une lettre virulente du très bon abbé
 Combalot. Cet excellent prêtre, le meilleur homme du monde, et
 10 aussi l'un des plus entreprenants, comme des plus naïfs, avait la
@@ -1166,7 +1170,7 @@ L'adhésion de l'évèque de Langres, malgré ses ré-
 Falloux.
 Le passage à la discussion des articles fut voté, le
 19 janvier, à la majorité énorme de 455 voix contre
-— Bien des membres, ennemis de la loi, étaient amis
+— 187. Bien des membres, ennemis de la loi, étaient amis
 de la liberté.
 Outre les orateurs cités, MM. Audren de Kerdrel, de
 Riancey, Beugnot, et MM. Athanase Coquerel, pasteur, Arnaud (de l'Ariège), démocrate chrétien, Jules Favre,
@@ -1217,8 +1221,7 @@ fonctions pour un article intitulé le Catholicisme et le:
 Socialisme, « renfermant diverses attaques contre la
 religion et le clergé catholiques, et contenant profession de socialisme, — écrit de nature à porter scandale
 dans le lycée auquel appartient M. Deschanel et dans
-l'Université tout entière », disait l'arrêté ministériel du
-février 1850.
+l'Université tout entière », disait l'arrêté ministériel du 18 février 1850.
 Environ un an plus tard, M. Vacherot, directeur des
 études à l'École normale supérieure, fut mis en dispo- « grand malheur, puisque nous y avions fait abolir la proscription
 « des congrégations religieuses enseignantes; mais comme, au
@@ -1246,9 +1249,9 @@ c'est le principe de la liberté.
 
 [p. 97] La République française n'emploie:
 
-NS: - jamais ses forces contre la liberté HAT.
+NS: - jamais ses forces contre la liberté d'aucun peuple.
 
-hi: I. [p. 99] — L'assassinat du comte Rossi
+Préambule de la Constitution du 4 novembre 1848 [p. 99] — L'assassinat du comte Rossi
 Le 15 novembre 1848, à une heure de l'après-midi, la
 voiture du comte Pellegrino Rossi, premier ministre de
 Sa Sainteté Pie IX, s'arrêta devant le palais de la Chancellerie, où siégeait la Chambre des Etats Pontificaux.
@@ -1285,7 +1288,9 @@ un discours d'un patriotisme imité, sans flamme, et
 s'apprêtait à le dire, comme s'il se fût agi d'inaugurer
 un de ces cours que M. Guizot, son maître, lui confiait à
 ‘ei jadis à la Faculté de Droit de Paris.
-: Rossi monta l'escalier. À
+: Rossi monta l'escalier.
+
+Un homme s'élance et le frappe, À
 14 coup de poignard. On transporte le ministre dans les
 appartements du cardinal Gozzoli, où il meurt cinq
 minutes après.
@@ -1299,7 +1304,7 @@ et de la police. Nul ne s'enquit du meurtrier.
 4 soir, un rassemblement vint hurler sa joie devant la
 maison du mort. MA
 ne. Le lendemain, les ministres donnèrent leur démission Ne
-Pie n'avait pas tenté de quitter ses appartements
+Pie IX n'avait pas tenté de quitter ses appartements
 du Quirinal; il y conversait avec les ambassadeurs. A
 onze heures du matin, la foule romaine, les carabiniers,
 la garde civique et les troupes de ligne révoltées couvraient la piazza del Popolo. A midi, trente mille
@@ -1330,7 +1335,7 @@ ne. La garde civique amène du canon. Une balle tue:
 Mgr Palma, secrétaire du pape, et plusieurs Suisses
 tombent. À cinq heures, on envoie un ultimatum au
 pape: il a une heure pour céder. Passé ce délai, on
-0 donnera l'assaut, et seul il aura la vie sauve. Pie se
+0 donnera l'assaut, et seul il aura la vie sauve. Pie IX se
 résigne, et, dans la soirée, charge les démocrates Galletti et Sterbini de former un ministère.
 Rome illumine. Le peuple et les carabiniers acclament
 le pape, promènent le drapeau tricolore à la lueur des
@@ -1375,7 +1380,7 @@ fut infinie et merveilleuse. Un touchant loyalisme animait, en faveur du pape, l
 12 foule romaine. On le savait ému par la doctrine de cet
 abbé Gioberti, prêtre de Turin, dont le Primato, livre A.
 ne. heureux, confiant dans la « primauté » du génie italien,
-avait annoncé la renaissance de l'Italie sous la Papauté ni
+avait annoncé la renaissance de l'Italie sous la Papauté rédemptrice... Massimo d'Azeglio, Alessandro Manzoni,
 Vincenzo Gioberti, Giuseppe Mazzini, Cesare Balbo,
 c'étaient les grands noms littéraires de ce Risorgimento, magnanime désir d'unité et de « résurrection », d'où est
 née la libérale Italie contemporaine. Gioberti avait
@@ -1405,7 +1410,7 @@ se tenaient à l'écart et le bruit courut, selon l'usage,
 qu'ils complotaient la mort du pape. Pie IX alla bravement visiter leur collège. La foule lui criait: Ré:
 
 — Saint-Père, ne goûtez pas à leur chocolat!
-Pie prit peur de tout le monde, — de ses adversaires et de ses défenseurs.
+Pie IX prit peur de tout le monde, — de ses adversaires et de ses défenseurs.
 On lui demandait trop! Le pape venait d'accorder à (ei
 . son peuple un ministère. Nouveauté considérable! A
 la vérité, ce ministère n'était composé que de prélats et
@@ -1532,7 +1537,8 @@ Fabbri lui-même.
 Puis il fut si suppliant envers l'infortuné comte Rossi
 que celui-ci accepta, malgré ses scrupules et sa clairvoyance, le poste où son sort était de périr.
 À Entre temps, le pape avait négocié avec le général
-; Cavaignac, chef du pouvoir exécutif de la République
+; Cavaignac, chef du pouvoir exécutif de la République française.
+
 Pie demandait des troupes à la France. Cavaignac;
 ï refusa d'intervenir sur l'heure; mais il prescrivit au
 général de Lamoricière, ministre de la guerre, de réunir
@@ -1548,7 +1554,8 @@ Cavaignac avait bien joué, apaisant les catholiques,
 
 5 [p. 110] sans déplaire aux républicains. (1) Mais le pape comprit
 son habileté, et il en sentit beaucoup d'amertume. La Ré- Re.
-154 publique attendait l'irréparable, pour entourer sa « personne » d'une protection illusoire et tardive, et n'acceptait point de servir sa politique et ses desseins.;
+154 publique attendait l'irréparable, pour entourer sa « personne » d'une protection illusoire et tardive, et n'acceptait point de servir sa politique et ses desseins.; Pie IX se tut, attendit, et se souvint.
+
 L'irréparable survient au milieu de novembre. Rossi )
 meurt, victime du peuple et du pape. Voici venu, pour
 n. Pie IX, le moment de mettre aux enchères, entre les
@@ -1557,7 +1564,7 @@ sauver le Saint-Siège.
 Justement, l'évêque de Valence venait de faire tenir
 au pape la petite boîte en or où Pie VI, son prédécesseur et son homonyme spirituel, portait l'Eucharistie en
 voyage. Rome vit une aurore boréale. Fort superstitieux,
-Pie crut ces circonstances de bon augure. Elles
+Pie IX crut ces circonstances de bon augure. Elles
 encouragèrent ses projets intimes de départ. Mais où
 partir? Le duc d'Harcourt. conseillait Civita-Vecchia,
 4 port de Rome, d'où le pape aisément gagnerait les côtes
@@ -1586,14 +1593,16 @@ sûre pour le voyage de Sa Sainteté. Ils offraient de
 mener provisoirement le pape à Gaëte, tandis que le
 duc d'Harcourt conduirait les bagages à Civita-Vecchia.
 Puis l'ambassadeur de la République rejoindrait Gaëte
-; Le duc fut entièrement joué. Le vendredi 24 novembre
+; à bord du Ténare, et il accompagnerait Pie IX en France...
+
+Le duc fut entièrement joué. Le vendredi 24 novembre
 1848, au déclin du jour, le pape sortit du Quirinal; il
 portait un chapeau rond, une grosse redingote à longs
 poils, un pantalon noir, et des bottes. Le comte de Spaur
 et le duc d'Harcourt étaient avec lui. Mais le duc rentra
 au palais, et, seul, occupa toute la soirée à parler haut
 et à agiter des lumières dans le cabinet du fugitif, afin
-de simuler sa présence, cependant que Pie s'éloignait:
+de simuler sa présence, cependant que Pie IX s'éloignait:
 Sur la route de Gaëte dans la voiture de madame de
 Spaur. A la frontière, un gendarme trouva que ce voyageur
 ressemblait étrangement aux portraits du pape. Mais ce
@@ -1614,7 +1623,7 @@ III. — L'élection présidentielle
 Le duc d'Harcourt avait mandé par télégraphe l'assassinat du comte Rossi au gouvernement français; mais
 le détail des journées de Rome ne fut connu à Paris
 qu'au bout d'une semaine. Le 1* décembre 1848, le
-gouvernement recevait encore ce télégramme de Civita-Vecchia: « Le pape se rend en France sur le Ténare,
+gouvernement recevait encore ce télégramme de Civila- Civita-Vecchia: « Le pape se rend en France sur le Ténare,
 qui a été le prendre à Gaëte. »
 On aménageait déjà le palais des Tuileries pour y
 recevoir Pie IX. Cette dépêche ne tarda pas à faire sou
@@ -1675,7 +1684,7 @@ Marseille en 1848, pouvait aller de Paris à Nevers par chemin de
 fer; puis de Nevers à Roanne en voiture, car ce tronçon était
 « concédé et en cours de construction », mais non livré à la circulation; puis de Roanne à Lyon par chemin de fer; de Lyon à Avignon en bateau à vapeur; et enfin d'Avignon à Marseille par chemin de fer. Tels furent donc l'itinéraire et les moyens de transport
 
-ièà [p. 115] précédé. Comme homme il est italien. Comme pape il est
+à l'usage de M. de Corcelle. (I) Moniteur, 1848, page 3.4 1"), colonne 3. [p. 115] précédé. Comme homme il est italien. Comme pape il est
 cosmopolite. Qui veut-on protéger: le peuple, ou le prince?
 
 La nationalité, ou l'obstacle éternel à la nationalité? Dans
@@ -1716,7 +1725,8 @@ un oui bref à la question par laquelle on lui demandait
 si la brigade de Marseille avait dû partir sans attendre
 la délibération de l'Assemblée.
 A Un ordre du jour d'approbation n'en fut pas moins
-voté à l'énorme majorité de 480 voix contre
+voté à l'énorme majorité de 480 voix contre 63.
+
 Jules Favre ne s'y « associa » point; il vota contre.:
 Le prince Louis-Napoléon Bonaparte s'était abstenu,
 et son abstention fut très commentée. On n'avait pas
@@ -1855,7 +1865,7 @@ L'occasion paraît bonne à M. Thiers pour infliger ses
 
 ‘us [p. 121] sarcasmes rétrospectifs à la politique extérieure du Gouvernement provisoire. Les traités de 1815 sont toujours debout! Personne (par bonheur) ma pris au”
 sérieux le Manifeste adressé par M. de Lamartine aux
-puissances! Thiers défie la gauche de demander la
+puissances! M. Thiers défie la gauche de demander la
 guerre pour le Piémont, contre l'Autriche. La France
 doit s'entendre avec l'Autriche, et non la combattre: LE SE
 Le ciToyEN Tiers. — La guerre avec l'Autriche, messieurs !
@@ -1873,7 +1883,9 @@ défaite :
 Le cITOYEN Tiers. — Quand tous les Etats d'Italie sont
 dans les mains, de ridicules perturbateurs qui n'ont pas
 su la défendre. /Vive interruption à gauche. — Applaudisse-
-; Malgré Ledru-Rollin, Jules Favre et Cavaignac, malgré les souvenirs d'une séance récente où Lamartine
+; à droite)
+
+Malgré Ledru-Rollin, Jules Favre et Cavaignac, malgré les souvenirs d'une séance récente où Lamartine
 avait éloquemment soutenu la politique de son Manifeste, (1) l'Assemblée adopta la motion Bixio. Elle ne
 (1) Pourtant Lamartine, à cette séance du 9 mars, avait défendu
 et interprété le Manifeste avec une entière liberté d'esprit, et
@@ -1935,7 +1947,7 @@ d'affaires de l'ambassade de France, M. de Forbin- a.
 trouvons forcés à une collision avec la France, que
 nous aimons et dont nous apprécions l'amitié. »
 
-[p. 124] A Gaëte, Pie s'écriait: « Je l'avais bien dit. La
+[p. 124] A Gaëte, Pie IX s'écriait: « Je l'avais bien dit. La
 France, malgré ses utopies, était prête à défendre le
 Saint-Siège, à dépenser pour lui son sang et ses millions! »
 Te Les triumvirs lancèrent un appel aux armes. Garibaldi était dans Rome avec sa légion. Henri Cernuschi,
@@ -1943,12 +1955,15 @@ qui plus tard fut un ami vrai de la France vaincue, s'employait à fortifier les
 2701 princesse Cristina Belgiojoso organisait les ambulances.
 Le général Oudinot marcha sur Rome, il disait: « Les
 Italiens ne se battent pas.
+
+C'était le 30 avril 1849.
+
 Le ministère de la guerre avait omis d'envoyer des
 cartes topographiques, et plus d'une fois dans la journée
 on se trompa de route. L'assaut fut enfin donné aux
 portes Pertussa et San-Pancrazio. Mais les Italiens se
 battaient, contrairement aux prévisions du général. Et
-dans les intervalles du combat, ils criaient: « Siamo
+dans les intervalles du combat, ils criaient: « ce Siamo
 amici! Siamo fratelli! La pace, la pace! » firent;
 4 trois cent soixante-cinq prisonniers, tuèrent ou blessèrent cinq cents Français.
 Mélancoliquement, Oudinot fit sonner la retraite, s'en
@@ -2021,9 +2036,7 @@ et qu'ils peuvent compter sur mon appui et sur ma
 reconnaissance. »
 ‘Aussitôt, Jules Grévy et Ledru-Rollin interpellent au
 ‘sujet de cette lettre. Et M. Odilon Barrot, pour les apaiser, annonce que le gouvernement vient d'envoyer à
-Rome, avec une mission pacificatrice, un homme « qui A
-
-de Lesseps.….
+Rome, avec une mission pacificatrice, un homme « qui A toujours servi la cause de la liljcrté et de l'humanité, M. de Lesseps.….
 
 Mais la lettre du prince-président parut magnifique
 au général Changarnier, qui commandait l'arniée de
@@ -2063,7 +2076,11 @@ dans les sections de vote. Elle donnait ce commentaire
 « Les agitateurs n'attendaient plus qu'un vote de
 l'Assemblée pour courir aux barricades et renouveler Br:
 les, journées de juin. » (2)
-— La mission Lesseps
+—
+
+VI.
+
+La mission Lesseps
 M. Odilon Barrot n'avait pas dit à l'Assemblée, et
 peut-être ignorait-il que M. de Lesseps emportait la
 lettre du prince-président, afin de la rémettre en mains
@@ -2162,8 +2179,7 @@ colonne française fit son entrée solennelle dans Rome;
 vaincue. De nombreux papistes l'acclamaient au passage: « Viva la Francia! Evviva l'Oudinot! »
 (1) Voir la lettre du comte Alexis de Saint-Priest à M. de Barante, 6 juin 1849. (Souvenirs du baron de Barante, tome VI, pages
 
-451-452) [p. 131] A l'entrée du Corso, un petit groupe osa siffler:?
-bas le pape! A bas les prêtres! Dehors les Français! Vive la République romaine! » Un peu plus loin, 4108
+451-452) [p. 131] A l'entrée du Corso, un petit groupe osa siffler:? A bas le pape! A bas les prêtres! Dehors les Français! Vive la République romaine! » Un peu plus loin, 4108
 sur la piazza Colonna, devant la colonne de Marc-
 Aurèle, Henri Cernuschi et ses amis agitaient le drapeau
 italien. Le général Oudinot et ses officiers, outrés,
@@ -2188,7 +2204,7 @@ le droit du peuple à linsurrection. Ledru-Rollin provoque donc, pour le 13 juin
 « manifestation pacifique » dans la rue. — Ainsi averti, l'Élysée prit ses précautions. Le colonel de Goyon
 balaya les boulevards avec ses dragons, et les chasseurs de Vincennes firent une belle charge. [p. 132] Ledru-
 
-Rollin, qui s'était enfermé au des Arts-et- Métiers, se sauva, put gagner Londres, et fut condamné
+Rollin, qui s'était enfermé au Conservatoire des Arts-et- Métiers, se sauva, put gagner Londres, et fut condamné
 par contumace à la déportation.
 Le lieutenant Petit, déposant devant la Haute-Cour de
 Versailles, parla plus tard en ces termes des insurgés du
@@ -2232,7 +2248,8 @@ Bassi fut capturé, torturé, mis à mort par les Autrichiens; l'Italie
 le révère comme un martyr. Ciceruacchio et ses enfants furent
 fusillés. S. Exc. M. Martini, ancien ministre du royaume d'Italie
 et gouverneur de l'Erythrée, après avoir lu cette étude, a bien
-voulu m'informer qu'un des fils de Ciceruacchio échappa pourtant: « celui qui, comme on l'a su depuis, avait tué Pellegrino
+voulu m'informer qu'un des fils de Ciceruacchio échappa pourtant: « celui qui, comme on l'a su depuis, avait tué Pellegrino Rossi ».
+
 (2) « Le pape. plus enlacé qu'il ne l'imaginait lui-même dans
 la politique, indécise en apparence, rétrograde en réalité, du cardinal Antonelli.. » (Falloux, Mémoires d'un Royaliste, tome premier, page 523) (3)
 M. DE TOCQUEVILLE, ministre des Affaires étrangères: « Je
@@ -2343,7 +2360,11 @@ A la faveur des désastres de la France, l'armée de
 Victor-Emmanuel pénétra à cette dernière date dans la
 capitale tant souhaitée, par la brèche de la Porta Pia.
 L'anniversaire du Vingt-Septembre est devenu-la fête
-nationale de l'Italie. À.
+nationale de l'Italie.
+
+Avril 1904
+
+ À.
 
 24 2070
 
@@ -2430,7 +2451,9 @@ de Caussidière.
 Le 2 mars 1848, une délégation de journalistes se
 présente à l'Hôtel de Ville. Ces journalistes viennent
 demander l'abolition de l'impôt du timbre. (1) Revue rétrospective, ou Archives secrètes du dernier Gouverne-
-4 (2) Au lieu de faible, on lit facile dans le texte de la Revue rétrospective (page 95); mais cela semble une coquille.
+ment, (publication Taschereau), 1848, numéro 5, pages 93-95.
+
+(a) Au lieu de faible, on lit facile dans le texte de la Revue rétrospective (page 95); mais cela semble une coquille.
 
 [p. 144] Garnier-Pagès les reçoit et leur parle avec HER
 — Quant aux principes,
@@ -2454,7 +2477,7 @@ pour le peuple! La première chose qu'il faut sauver, c'est la,
 République! Si nous touchons aux recettes, sans pouvoir
 combiner cette suppression de recettes avec les autres impôts, nous porterons une atteinte profonde au crédit. Or,
 il faut que le crédit et la confiance se rétablissent le plus
-tôt possible et il faut que, les moyens les plus rapides,
+tôt possible et il faut que, par les moyens les plus rapides,
 nous venions en aide aux misères du peuple. Notre embarras est grand, parce que nous sommes entre les nécessités de la pensée et les nécessités de la crise financière. (1)
 Le secrétaire général Pagnerre lut ensuite aux visiteurs un décret rédigé en prévision de leur démarche et
 11 qui maintenait l'impôt du timbre, sauf à le suspendre
@@ -2594,7 +2617,7 @@ et d'influences, de gains et de plaisirs, de littérature et
 
 d'affaires. Nous avons, nous aurons longtemps encore la
 
-Mois Relisez cette note de l'an où Rœderer, sur un racontar de Fouché, (1) dénonce au Premier Consul le Journal des Débats, — parfaitement, les Débats des frères Bertin! — comme $'étant fondés avec trois mille abonnements
+Mois Relisez cette note de l'an XI où Rœderer, sur un racontar de Fouché, (1) dénonce au Premier Consul le Journal des Débats, — parfaitement, les Débats des frères Bertin! — comme $'étant fondés avec trois mille abonnements
 
 164 soldés par la perfide Angleterre: « Dix mille abonnés,
 ajoute Rœderer, ne peuvent s'obtenir que d'un scandale
@@ -2675,6 +2698,8 @@ la vie par être Lucien Chardon, Girardin, jusqu'à vingt4! cinq ans, se nomme D
 Humble commis, touchant à la Bourse, et déjà s'approchant du monde et de la profession des Lettres... Soudain, en 1827, Émile, autobiographie anonyme, où il
 conte uniment, crûment, ses déboires et ses impatiences
 
+1.50
+
 [p. 151] d'enfant naturel, fait fortune, rend l'auteur célèbre. La «
 gloire permet bien des audaces.. L'inconnu de la veille,
 qui mourait de faim dans cette petite chambre des Champs-Elysées où il écrivait son Émile, dépose le
@@ -2720,7 +2745,7 @@ sont des journaux de doctrine, solennels, menteurs,
 
 à comme les coteries dont ils dépendent. Dans le journal
 
-à francs, qui doit bien se garder de paraître un
+à 40 francs, qui doit bien se garder de paraître un
 
 journal au rabais, il faut introduire des attraits originaux, un soin ignoré, des allures vives, réunir en
 
@@ -2774,7 +2799,7 @@ A l'honneur des journaux de 1836, constatons vite,
 À elle s'éteindra de même, — leur flamme d'instinctive résistance à la déviation fomentée par Émile de Girardin.
 
 Haineuse et rapide, la bataille s'engage. Les affiches
-de la Presse à francs sont lacérées sur les murailles.
+de la Presse à 40 francs sont lacérées sur les murailles.
 Ses prospectus, où le système s'avoue et s'étale, sont
 
 arrachés aux mains des porteurs. Les insultes pleuvent.
@@ -2958,7 +2983,7 @@ de ces étranges salles de concert, quand les étincelles en
 furie jaillissent de la fournaise. Rien que passion et flamme,
 flamme et passion! Comme un fruit de cette semence, la république menace de sortir tôt ou tard du sol français. »
 
-4 [p. 160] narchie, la loi protège la presse riche. Comment cela?
+(a) Séance du 7 août 1848; Moniteur, 1848, page 1.917, colonne 3. [p. 160] narchie, la loi protège la presse riche. Comment cela?
 
 Par le mécanisme du cautionnement.
 
@@ -3052,7 +3077,7 @@ Antony Thouret, est l'école normale du révolutionnaire! » (2) Asservie par de
 4 (1) Cette anecdote et la suivante sont rapportées par Félix Pyat
 dans son discours du 7 août 1848; Moniteur, 1848, page 1.920.
 (2) Discours du 7 août 1848; Moniteur, 1848, page 1.918, colonne
-— Rires et agitation, constate ici le Moniteur.;
+— 3. Rires et agitation, constate ici le Moniteur.;
 
 [p. 163] ques, autant dire par tout un système social, où se
 réfugie en effet la pensée des pauvres? Précisément
@@ -3110,7 +3135,9 @@ n'était pas d'usage pour les grands journaux, mille personnes
 
 ( avaient fait acheter le Constitutionnel avant midi. » (Souvenirs du (
 
-: (2) Henri de Lacretelle, Lamartine et ses amis, page 15.;
+: Second Empire, tome premier, page 201)
+
+(a) Henri de Lacretelle, Lamartine et ses amis, page 15.;
 
 [p. 165] et de capitaux. — La Démocratie pacifique, de Victor
 Considérant, quémandait pour vivre, dans sa « petite 1404
@@ -3152,7 +3179,11 @@ A la République, il appartient, selon les uns, d'éta-
 [p. 166] blir le règne de la « justice sociale », et selon les autres
 de restaurer le respect de « ordre social », compromis par dix-huit années de monarchie veule.
 
-— Le choc
+—
+
+IV.
+
+Le choc
 
 A l'occasion du 24 février, la Revue indépendante de.
 George Sand, Louis Viardot, Pierre Leroux, publie un
@@ -3323,7 +3354,7 @@ Représentant du peuple, il dit aspirer au moment où il
 avoir besoin de frapper l'attention par un de ces coups
 imprévus qui amènent une saisie ». (1)
 ! a L'orage qui s'amasse frappera plus durement que par
-les procès, les saisies, si jamais il se déchaîne... Après « journée du 15 mai et la dissolution mystificatrice de
+les procès, les saisies, si jamais il se déchaîne... Après « la journée du 15 mai et la dissolution mystificatrice de
 l'Assemblée par l'émeute, on commence à fermer les
 clubs. Raspail et Blanqui sont mis en prison. Leurs
 clubs sont dissous. Mais de cet avertissement la
@@ -3401,13 +3432,12 @@ Quinze jours plus tard, c'est la « saignée » de Juin.
 La répercussion des événements de juin 1848 est directe
 sur les destinées des journaux. Le 26 du mois, les abonnés de la Presse ne reçoivent point leur journal, et le
 bruit se répand dans Paris que M. de Girardin est
-incarcéré. Ce bruit est exact: le général Cavaignac
-fermé l'imprimerie de la Presse, jeté en prison son
+incarcéré. Ce bruit est exact: le général Cavaignac a fermé l'imprimerie de la Presse, jeté en prison son
 adversaire incommode, coupable de s'être montré trop;
 bon prophète sur ses projets. Émile de Girardin écrit de
 sa cellule au général, s'informe auprès de lui des motifs
 officiels de son arrestation. Cavaignac répond: « Citoyen, vos imprudentes publications perdraient la
-République, la nation, la société européenne tout A
+République, la nation, la société européenne tout entière... » Girardin reste au secret jusqu'au 7 juillet.
 Le 9, on le relâche, sans explications, après lavoir fait;
 interroger pour la forme par un capitaine. (r)!
 En même temps que la Presse, dix autres journaux sont
@@ -3542,7 +3572,7 @@ abrogateurs des lois de septembre ont expressément
 réservé le maintien de la législation antérieure à l'année
 1835. En conséquence, une circulaire du ministre de la
 Justice, — à cette date, M. Bethmont, — invite les procureurs généraux à appliquer de près les lois de 1819,
-4 à dormir tout un trimestre les lois de la Restauration et
+1822, 1828, 1830. (1) La République s'excuse d'avoir laissé dormir tout un trimestre les lois de la Restauration et
 de la monarchie de Juillet; elle promet son code de la
 presse. La promesse ne tarde pas à s'accomplir. A la
 séance du 11 juillet 1848, M. Senard, ministre de l'Inté-
@@ -3590,7 +3620,7 @@ pressure, mais que sa puissance même attache à l'ordre
 social où elle s'épanouit, — les intérêts eflrayés crient
 enfin leurs préférences, et ces préférences sont des
 ordres. Le cautionnement décapitera la presse de
-4 en patience les quelques organes où se sera réfugié
+révolution. Saisies, procès, condamnations élimineront en patience les quelques organes où se sera réfugié
 
 l'effort des publicistes réfractaires.
 Dans les dernières semaines du règne de Louis- Philippe, P.-J. Proudhon laisse un entrepreneur rechercher pour lui les fonds nécessaires à la création d'un
@@ -3660,9 +3690,10 @@ dominer cet écrivain.
 à qui sa famille interdit toute relation avec moi. » Proudhon
 n'accueillait pas toujours les fils de famille désireux de venir à
 lui malgré leurs parents. Voir sa très belle lettre du 18 mars 1850
-10 à M. B*‘* fils, de La Ferté-Bernard (Correspondance, tome II,
-A (2) « Par bonheur, l'Univers a gagné beaucoup d'abonnés depuis
-1416 paye ses rédacteurs et que nous vivons. Que peut-on désirer de
+10 à M. B*‘* fils, de La Ferté-Bernard (Correspondance, tome III, page 17a)
+
+(1) « Par bonheur, l'Univers a gagné beaucoup d'abonnés depuis
+la révolution: il est à 9.000 et ne s'arrêtera pas là, en sorte qu'il paye ses rédacteurs et que nous vivons. Que peut-on désirer de
 mieux en ce temps de mortalité? » (Lettre du 21 août 1848 à M. le
 « 24 vicomte Albert de Calvimont; Correspondance de Louis Veuillot,
 Race, 2) Lettres des 15 février et 25 avril 1849. — « Le Peuple gardant

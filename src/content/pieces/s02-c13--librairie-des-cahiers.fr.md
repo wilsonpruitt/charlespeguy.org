@@ -52,7 +52,7 @@ francs. Déjà plusieurs de nos anciens abonnés gratuits!
 ont souscrit des abonnements de propagande payables
 par mensualités. Plusieurs de nos anciens abonnés
 gratuits ont aussi organisé des abonnements collectifs,
-c'est-à-dire payés-par plusieurs personnes qui s'arrangent entre elles. Autant les groupes sont odieux quand
+c'est-à-dire payés-par plusieurs personnes qui s'arrangent ;il entre elles. Autant les groupes sont odieux quand
 ils sont des rendez-vous de bafouillage, d'envie et
 d'autorité, autant ils sont précieux quand ils sont des
 foyers de travail, de lecture, de liberté.
@@ -66,10 +66,10 @@ ont publié
 un dossier de l'affaire Liebknecht — attitude et intervention de Liebknecht dans l'affaire Dreyfus épuisé
 un dossier de la préparation du premier congrès socialiste national, tenu à Paris en décembre 1899 épuisé
 discussion à la Chambre de la proposition de loi,
-adoptée par le Sénat, portant modification de la loi du
-novembre 1892 sur le travail des enfants, des filles
+adoptée par le Sénat, portant modification de la loi du 2 novembre 1892 sur le travail des enfants, des filles
 mineures et des femmes dans les établissements industriels, compte rendu sténographique officiel épuisé
-plusieurs articles, allocutions et discours d'Anatole
+plusieurs articles, allocutions et discours d'Anatole France épuisé
+
 consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand
 dans les cahiers 5, 6, 8, ensemble 3 francs
 et dans le cahier II épuisé
@@ -148,14 +148,16 @@ socialiste international.
 Cette sténographie a une incontestable valeur historique
 a) parce que la plupart des orateurs ont parlé en
 français
-parce que les dévoués traducteurs officiels choisis
+
+b) parce que les dévoués traducteurs officiels choisis
 parmi les délégués ont traduit valablement en français
 les discours prononcés dans les autres langages.
 Nous n'avons pas demandé pour ce compte rendu
 sténographique l'investiture officielle
 a) parce qu'elle était usurpée pour un compte rendu
 analytique établi sans la connaissance des textes
-parce que nous ne voulons soumettre à l'autorité
+
+b) parce que nous ne voulons soumettre à l'autorité
 de personne, individu ou comité, un texte historique
 établi scientifiquement.
 La sténographie établie par les soins des cahiers a été
@@ -185,8 +187,9 @@ envoyés qu'aux nouveaux abonnés fermes à la
 deuxième série. Depuis le premier juin nous n'avons maintenu sur
 nos listes que
 a) les abonnés qui ont payé une somme égale ou
-supérieure à huit francs pour leur abonnement à la
-les abonnés qui paient régulièrement leur abonnement par mensualités ou fractions.
+supérieure à huit francs pour leur abonnement à la deuxième série;
+
+b) les abonnés qui paient régulièrement leur abonnement par mensualités ou fractions.
 
 [p. 8] Nous tenons gratuitement à la disposition de nos
 abonnés
@@ -261,7 +264,8 @@ treizième cahier de la deuxième série
 [p. 10] véritables amis que la librairie des cahiers sauvera sans doute les cahiers, fournira l'appoint indispensable.
 André Bourgeois me communique les premiers résultats de la librairie. Ces résultats passent mon espérance. Et pourtant on m'accuse d'avoir l'espérance
 facile: OPÉRATIONS DE LA LIBRAIRIE La première opération date du 15 février 1907.
-En 3 mois et demi.. 464 volumes 1.334 francs
+En 3 mois et demi.. 464 volumes 1.334 francs 35
+
 Les nombres de la première colonne sont ceux des
 volumes que nous avons achetés chez les éditeurs pour
 nos abonnés. Les nombres de la deuxième colonne
@@ -413,18 +417,24 @@ n'en reste pas moins cette dette. J'en donnerai une
 idée en disant que le déficit n'existerait pas
 a) si nous n'avions jamais servi d'abonnements
 gratuits ;
-si nous avions fondé la librairie des cahiers en
+
+b) si nous avions fondé la librairie des cahiers en
 même temps que les cahiers;
-si nous n'avions pas eu à faire le lancement de la
+
+c) si nous n'avions pas eu à faire le lancement de la
 deuxième série. Je dirai ailleurs ou j'ai dit?
-pourquoi nous avons servi des abonnements
+
+a) pourquoi nous avons servi des abonnements
 gratuits;
-pourquoi nous n'avons pas fondé la librairie des
+
+b) pourquoi nous n'avons pas fondé la librairie des
 cahiers en même temps que les cahiers;
-pourquoi nous avons fait le lancement de la
+
+c) pourquoi nous avons fait le lancement de la
 deuxième série. Provisoirement il suffit que l'on sache
 a) que nous ne servons plus d'abonnements gratuits
-que la librairie des cahiers marche bien
+
+b) que la librairie des cahiers marche bien
 ; c) que nous n'aurons plus jamais à faire un grand
 lancement.
 Il reste qu'il y a pour le présent un déficit, pour lequel je

@@ -12,12 +12,19 @@ le moment où je me décidai enfin à fonder une librairie
 pour subvenir aux besoins des cahiers, je reçus la convocation suivante:
 Directeur : Félix
 Téléphone 801-04 extraordinaire le dimanche
-février à 10 heures à la librairie.
+
+17 février à 10 heures à la librairie.
 ORDRE DU JOUR
+
+Incident Péguy
+
+Le secrétaire
+
+Mario Roques
+
 Le dimanche 17 février, au commencement de la
 séance, un ami que j'avais dans la Société remit au président de séance une lettre que je reproduis de mémoire
-Monsieur le président de séance de l'Assemblée générale de la Société Nouvelle de librairie et d'édition,
-rue Cujas, Paris,
+Monsieur le président de séance de l'Assemblée générale de la Société Nouvelle de librairie et d'édition, 17, rue Cujas, Paris,
 Puisque vous êtes assemblés pour traiter de l'incident
 . Péguy, permettez-moi de rappeler, une fois encore, aux (
 neuvième cahier de la deuxième série
@@ -59,7 +66,11 @@ mon ami. Solécisme juridique. On y vota un second
 
 rapport, beaucoup moins violent que le premier. J'ai
 
-reçu en ces termes communication de ce deuxième
+reçu en ces termes communication de ce deuxième rapport:
+
+SOCIÉTÉ NOUVELLE Paris, 28 février 1901
+
+DE LIBRAIRIE ET D'ÉDITION
 
 Directeur: Félix MALTERRE Mon cher Péguy,
 
@@ -103,13 +114,13 @@ A la page 23 du cahier en question, dont le bon
 à tirer est daté du 28 janvier 1901, se trouvent, au sujet
 du compte rendu du Congrès socialiste international,
 plusieurs affirmations contraires aux faits qui, à
-lassemblée du janvier précédent, avaient été,
+lassemblée du 10 janvier précédent, avaient été,
 Péguy présent, établis par le rapport du Conseil
 d'administration et les explications fournies à la suite;
 aucune note ou post-scriptum n'indique que le texte,
 peut-être composé avant le 10, est désormais inexact;
 
-Péguy, à la page 20 du même cahier, déclare ne
+2° Péguy, à la page 20 du même cahier, déclare ne
 pas avoir obtenu communication du rapport antérieur
 où il était mis en cause et (page 22) ne pas savoir s'il
 obtiendra. Or au 28 janvier il y avait douze jours que,
@@ -335,8 +346,7 @@ contentés de donner à ceux qui nous demandaient les
 raisons de notre attitude les explications que nous
 venons de vous donner.
 
-Je maintiens que mon cahier pour moi donnait exactement la situation comme elle était au premier janvier
-sous cette réserve que je n'ai pas dit pour ma défense
+Je maintiens que mon cahier pour moi donnait exactement la situation comme elle était au premier janvier 1901 sous cette réserve que je n'ai pas dit pour ma défense
 le cinquième de ce que je pouvais dire, que Je n'ai pas
 produit le cinquième de ce que je pouvais produire.
 

@@ -102,6 +102,8 @@ arrondies et griflues. Même qu'il ose venir se vautrer sur moi, qui suis un vie
 diable! Sinon, Noémi, sans vous voir, poussera la
 porte, tournera la clef dans la serrure, et vous serez
 
+i.'ï
+
 en prison, privé de l'air et de la lumière qui sont
 indispensables aux gens de votre espèce. Mais monsieur Matou fait la sourde oreille et continue à
 m'étouffer. Qu'arrive-t-il? Précisément ce que j'avais
@@ -313,8 +315,7 @@ vers le plafond, tel un cierge; son dos fourré qui se
 cambre par dehors, a l'air d'un dos bossu; son
 petit nez couleur d'anémone s'approche timidement
 du gros peloton de laine grise, et les pointes de ses
-oreilles se rabattent vers les touffes de ses favoris.
-apparaît que l'aventure où s'est lancé monsieur
+oreilles se rabattent vers les touffes de ses favoris. Il apparaît que l'aventure où s'est lancé monsieur
 Matou parce qu'il avait des chatouillements dans
 les pattes, prend soudain une importance extraordinaire et que, pour n'y rien risquer, monsieur
 Matou doit préalablement reposer sur $es quatre
@@ -578,9 +579,7 @@ Dictionnaire grec.
 
 Et le gros Dictionnaire grec lui répond ces
 paroles, qu'il mesure et qu'il cadence suivant les
-règles difficiles de l'art oratoire.
-
-certes, tu parles avec sagesse et la clameur de ces
+règles difficiles de l'art oratoire. O Grammaire savante en idiomes barbares, certes, tu parles avec sagesse et la clameur de ces
 petits êtres elliptiques ferait fuir les Muses aux
 
 belles voix et mettrait en courroux l'Archer Phoibos Apollon. Mais il est juste de dire que si l'animal appelé Matou, chat rempli d'audace et ne craignant ni les dieux immortels ni les hommes mortels,
@@ -649,7 +648,9 @@ mur; bien qu'elles aient vécu, je pense, il y a plus
 de quatre mille ans, elles portent déjà des robes
 à volants, des manches à gigot et des coiffures
 
-— Voilà qui est extraordinaire, déclare la Grammaire comparée de l'anglais et de l'allemand.
+— enrubannées.
+
+Voilà qui est extraordinaire, déclare la Grammaire comparée de l'anglais et de l'allemand.
 Mais ces frivolités sont d'intérêt médiocre au prix
 des tablettes en terre cuite dont vous m'entretîntes
 hier, lesquelles sont couvertes d'inscriptions qu'on
@@ -1526,8 +1527,7 @@ Le pire, c'est que nos imaginations travaillaient
 sur le cas de monsieur Matou avec un zèle extrême
 à forger des hypothèses terrifiantes. Nous nous figurions tour à tour monsieur Matou perdu dans la
 forêt, monsieur Matou devenu chat savant dans un
-cirque forain, monsieur Matou emprisonné par une
-en gibelotte de lapin dans un restaurant à prix
+cirque forain, monsieur Matou emprisonné par une vieille demoiselle indélicate, monsieur Matou mué en gibelotte de lapin dans un restaurant à prix
 modiques. Et ces hypothèses, la dernière surtout,
 nous donnaient à réfléchir sur les conséquences des
 expéditions lointaines.
@@ -1872,7 +1872,7 @@ désastreux pour les pantalons et pour les manches.
 Un petit ronflement affectueux et complimenteur
 accompagne ces gestes expressifs.
 
-Inutile de repousser monsieur Matou: il reviendra tout de suite avec une ardeur nouvelle à gratter
+Inutile de repousser monsieur Matou: il l'e reviendra tout de suite avec une ardeur nouvelle à gratter
 et à ronfler. Le plus sage est de lui abandonner une
 bouchée de gigot.
 

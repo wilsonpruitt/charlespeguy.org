@@ -52,7 +52,7 @@ sont des cahiers d'enregistrement. Nous reproduisons
 ci-après, pour mémoire, plusieurs pièces de ce procès
 ; L'Aurore du vendredi 11 avril avait publié cet article
 de Vaughan
-En janvier quand je pris à l'Intransigeant la succession de Theïz pour les Chroniques Socialistes, je ne me
+En janvier 1881, quand je pris à l'Intransigeant la succession de Theïz pour les Chroniques Socialistes, je ne me
 faisais aucune illusion sur mon mérite et me demandais
 très sincèrement si j'étais de taille à tenir l'emploi que je
 n'avais pas sollicité et que je devais à une circonstance
@@ -129,8 +129,7 @@ pour Jaurès si j'étais électeur à Carmaux. Et cela ne veut
 pas dire que j'approuve sa conduite, que je partage ses
 idées. Loin de là! Je le juge avec moins de sévérité que
 d'autres, voilà tout. Je suis le juré que sa responsabilité
-effraie, que son droit de vie et de mort épouvante et quia
-plutôt tendance à chercher et à trouver les circonstances
+effraie, que son droit de vie et de mort épouvante et quia a plutôt tendance à chercher et à trouver les circonstances
 atténuantes.
 
 Jaurès manque de caractère; c'est un improvisateur plus
@@ -156,6 +155,8 @@ dix-huitième cahier … de la troisième série
 L'Aurore du dimanche 13 avril publia, du même,
 l'article suivant
 
+LE DÉPART D'URBAIN GOHIER
+
 Vendredi soir, Urbain Gohier apportait au journal un
 article sur l'élection de Carmaux, dont il demandait l'insertion immédiate. Les précédents, à côté de celui-là, peuvent
 passer pour d'innocentes berquinades. J'aurais voulu voir
@@ -178,7 +179,7 @@ vais.
 
 Pas un de nos lecteurs ne comprendrait une autre
 décision de ma part; et tous ont senti que votre article
-était fait pour provoquer ma démission. Je vous l'apporte
+était fait pour provoquer ma démission. Je vous l'apporte illico.
 
 Avec tous mes vœux de prospérité.
 
@@ -226,7 +227,8 @@ sienne: on sait dans quelle mesure.
 S'est-il un seul instant soucié des légitimes susceptibilités
 [p. 6] qu'il pouvait froisser, même parmi ses camarades, par ses
 violences de mots?
-m'est arrivé une fois, au cours de la polémique,
+
+Il m'est arrivé une fois, au cours de la polémique,
 de faire à Urbain Gohier une observation à propos du
 frère de Jaurès que je ne connais pas; mais que plusieurs de nos amis connaissent et qui, me semble-t-il,
 n'était pour rien dans l'affaire. Hélas! ma tentative d'apaisement valut au malheureux une recrudescence d'épithètes
@@ -334,7 +336,7 @@ Veuillez agréer, mon cher Vaughan, mes hommages
 
 très humbles et très attristés.
 
-Dont acte.
+B. GUINAUDEAU Dont acte. E. V.
 
 On a pu voir par ces articles que M. Vaughan reprochait à M. Gohier d'avoir fait des personnalités. Nous
 ne reprocherons pas à M. Gohier d'avoir fait des personnalités. Nous lui avons reproché d'en avoir fait
@@ -488,13 +490,15 @@ de nombreux intéressés, une joie qu'il serait cruel de
 troubler aujourd'hui.
 
 Le livre de M. Urbain Gohier, à bas la caserne, a été
-publié dans les éditions de la revue blanche; un volume
+publié dans les éditions de la revue blanche; un volume à trois francs cinquante, 30 6 pages.
 
 Enfin dans la Raison datée du dimanche 25 mai
 
 M. Urbain Gohier a publié un article intitulé larmes
 d'assassins. Cet article avait un post-scriptum que nous
-P.-S. — Nos lecteurs et amis voudront bien m''excuser de leur fausser compagnie pendant quelques mois.
+devons reproduire:
+
+P. -S. — Nos lecteurs et amis voudront bien m''excuser de leur fausser compagnie pendant quelques mois.
 Il y a trop de choses à dire en ce moment, et je n'arriverais pas à les dire dans la Raison. J'aime mieux
 aller voir, au delà de l'Océan, si l'humanité est aussi pitoyable que de notre côté.
 
@@ -729,7 +733,7 @@ Administration. — En pleine période électorale, ayant
 
 peur de compromettre les candidats, ou de se fairé
 comprometire par eux, en tout cas ne voulant ou ne
-pouvant pas faire voir ses affiches parles candidats, la
+pouvant pas faire voir ses affiches par les candidats, la
 Ligue a trouvé moyen de timbrer les affiches qui reproduisaient le précédent manifeste. Chaque affiche portait
 un timbre de vingt centimes plus deux dixièmes, en
 tout vingt-quatre centimes. En tout, avec les frais industriels et commerciaux et les faux frais, l'affiche revenait
@@ -743,7 +747,9 @@ dépenser.
 Nous ne pouvons publier tous les documents et renseignements que nos abonnés nous ont envoyés sur les
 dernières élections. Je retiens d'abord l'élection Beauregard, et la proclamation suivante
 
-[p. 21] à Mes cHErs CONCITOYENS,
+[p. 21] à SES ÉLECTEURS
+
+Mes cHErs CONCITOYENS,
 
 Je me représente à vos suffrages.
 C'est mon devoir.
@@ -754,6 +760,8 @@ j'ai le sentiment de l'avoir justifiée. Je vous dois, je me dois
 la tâche entreprise.
 
 Tel je me suis présenté à vous en 1898, tel je suis aujourd'hui. — Mon programme est resté le même.
+
+Fermement RÉPUBLICAIN
 
 Je veux défendre la LIBERTÉ égale pour tous
 Par dessus tout, je suis un PATRIOTE.
@@ -783,6 +791,8 @@ Je veux la classe ouvrière affranchie, mise en possession
 à l'œuvre de prévoyance nécessaire à son avenir; Soutenue
 dans la formation de ses associations; devenant forte sans
 devenir tyrannique. Je veux tout pour elle par les vors
+
+DE LA LIBERTÉ.
 
 Je n'admets aucun État dans l'État. — Résolu, en franc
 libéral, à ne persécuter personne, je ne veux pas non plus
@@ -959,7 +969,7 @@ du professeur BEAUREGARD, eu égard au cas du professeur Hervé.
 
 Comptant sur la réponse loyale que vous devez à la dignité de votre chaire, je vous prie d'agréer mes salutations empressées.
 Emile Terquem
-Ancien élève de l'École
+Ancien élève de l'École Polytechnique
 
 On nous communique en même temps cette circulaire
 commercialo-financière, de caractère purement national,
@@ -1140,8 +1150,10 @@ département moyen du centre.]
 
 Dans le même courrier Fradet nous envoyait cette
 chanson, vendue aussi par les socialistes au bénéfice de
-leur propagande: à
-
+leur propagande:
+LA VESTE à FILLOT
+Air du Bal à l'Hôtel de Ville
+I
 Nous avons un chic candidat,
 C't ami Fillot y s'pose,
 Y'en a pas deux comme celui-là
@@ -1155,7 +1167,7 @@ C'est un vrai curé,
 On lui taillera une veste. /bis)
 
 [p. 33] Paraît qu'il parle épatamment,
-sait bien faire l'article.
+Il sait bien faire l'article.
 Lorsqu'on entend son boniment
 C'est parole d'Évangile.
 Y's' dit républicain
@@ -1165,6 +1177,9 @@ C'est un clérical
 Qui fait carnaval,
 Un fameux nationaliste! (bis)
 
+III
+Y'
+
 en a qui vont voter pour lui,
 Ce sont des imbéciles.
 On sait bien d'avance qu'il est cuit
@@ -1173,14 +1188,13 @@ Mais monsieur Cornet
 Tout l'monde le connaît,
 C n'est plus du jésuitisme.
 Il a de bonnes idées,
-Qui sont approuvées
-
+Qui sont approuvées Détruire l'cléricalisme. (bis)
+IV
 Malgré que les belles petites sœurs,
 Ont fait beaucoup de galette
 Y faut pas croire qu'les électeurs
 S'laisseront conduire à la baguette,
-Faudra qu'ces belles sœurs
-Pour ne plus faire la retape
+Faudra qu'ces belles sœurs Rentrent au Sacré-Cœur Pour ne plus faire la retape
 On va les marier
 Avec les curés,
 Pour faire l'armée du Pape. /bis/
@@ -1190,12 +1204,12 @@ Ce journal qu'on appelle infect,
 C'est par cette feuille cléricale
 Que Fillot dit qu'y s'respecte,
 Ben mon vieux Fillot!
-vendre tes maillots,
+Va vendre tes maillots,
 T'aurais gagné de rester tranquille
 Et les électeurs
 Te disent tous en chœur,
 T'arriveras pas, n'te fais pas de bile. /bis)
-
+VI
 Lucien Cornet, c'est celui-là,
 Qui aura not' confiance.
 Dimanche prochain, c'est ce jour-là
@@ -1207,9 +1221,12 @@ Et Fillot le candidat,
 Pour lui c'est basta
 Il fait partie de la clique. /bis]
 
+VII
+
 Électeurs, c'est dimanche prochain,
 Qu'il faut donner tous vos suffrages,
 A Cornet, c'vieux républicain Et surtout pas de ballottage,
+Que chaque billet
 Soit « Lucien Cornet
 », Faut qu'Fillot reste à sa mercerie,!
 C'est pourquoi Hurpeau
@@ -1309,8 +1326,7 @@ boycotte pas; c'est réservé, cela, aux industriels qui mettent le socialisme e
 donne-nous quelque chose qui en vaille la peine, entre
 deux listes de suspects.
 
-[p. 38] Nous lisons dans le Mouvement Socialiste, sous la
-Numéro 73, du samedi 4 janvier 1902
+[p. 38] Nous lisons dans le Mouvement Socialiste, sous la signature André Morizet Numéro 73, du samedi 4 janvier 1902
 page 1$ et suivantes
 Cette absence de cohésion est propice aux pires influences
 politiciennes. Un parti sans limites précises ni barrières
@@ -1428,6 +1444,8 @@ international.
 
 [p. 42] Numéro 80, du samedi 22 février 4902
 
+page 356
+
 Le 6 février, au cours de la discussion du budget du
 Commerce, la Chambre a rétabli l'Office National de Placement en le dotant de la même subvention de 10.000 francs
 qui lui avait été retirée. Elle l'a fait sur la demande de
@@ -1486,7 +1504,8 @@ Nous aurons une nouvelle représentation de la comédie
 franco-russe. M. Loubet, comme jadis M. Faure, ira voir
 « notre grand ami ». On ignore si le « Parti socialiste français » lui adjoindra son délégué. « Oh! oh! diraient les
 tapis de Peterhof, oh, oh! c'est un révolutionnaire! » Mais
-ne profanons pas la muse de Rostand, notre grand poète
+ne profanons pas la muse de Rostand, notre grand poète lauréat.
+
 Elle s'en est abstenue, comme le « Parti Socialiste frangais » s'est abstenu de célébrer cette année l'anniversaire de
 a Commune. Une autre besogne l'occupe: les élections
 approchent, il faut « sauver la République l'annonce des
@@ -1605,7 +1624,9 @@ du Comité républicain du commerce et de l'industrie (comité
 radical), qui appuie sa candidature en conviant « tout le
 commerce républicain de la Chapelle à se rallier à la
 
-; L'exemple vient de haut; c'est dans la deuxième circonscription &'Albi, à Carmaux, que le théoricien du « Parti
+; Défense Républicaine ». (1)
+
+L'exemple vient de haut; c'est dans la deuxième circonscription &'Albi, à Carmaux, que le théoricien du « Parti
 socialiste », M. Jaurès, s'est chargé de le donner.
 
 Quelques jours après l'élection de Bouveri à Chalon-sur-Saône, on pouvait lire dans la Dépêche de Toulouse (2) un
@@ -1635,8 +1656,7 @@ toute la démocratie. L'élection socialiste et républicaine de
 
 (2) La Dépêche de Toulouse du 23 août 1901.
 
-[p. 48] Chalon, est un grand signal d'action, d'union et de
-victoire. »
+[p. 48] Chalon, est un grand signal d'action, d'union et de A victoire. »
 
 Cette belle leçon de méthode socialiste s'est malheureusement perdue.
 
@@ -1998,7 +2018,9 @@ ami le professeur n'eut pas l'occasion de secourir son
 ennemi M. Woeste. Il dut se résigner à jouer au whist
 et à pousser des cris d'animaux.
 
-: Peuple pour assister au meeting. J'arrive trop tard
+:
+
+Le soir à 8 heures, je me rends à la Maison du Peuple pour assister au meeting. J'arrive trop tard
 au bas de la place du Grand Sablon, un cordon de
 gardes civiques et d'agents barre l'entrée de la rue
 Alfred Stevens. Par dessus leurs têtes, sur la gauche,
@@ -2077,9 +2099,10 @@ me donne une brochure intitulée Constitution revisée de
 la Belgique, publiée à Bruxelles par la Société belge
 de Librairie, 16, rue du Treurenberg, 1893. J'y lis le
 fameux article 47 et je le transcris ci-dessous
-Article 47. ) — Les députés à la Chambre des représentants sont élus directement dans les conditions ci-après
+Article 47. ) — (2) Les députés à la Chambre des représentants sont élus directement dans les conditions ci-après
 . Un vote est attribué aux citoyens âgés de vingt-cinq ans
-L'état de siège n'ayant pas été déclaré, M. De Mot est seul resté
+
+(1) L'état de siège n'ayant pas été déclaré, M. De Mot est seul resté
 chargé d'organiser les services d'ordre pendant toute la durée des
 troubles.
 (2) L'article 47 ancien était conçu en ces termes
@@ -2099,7 +2122,7 @@ veuf ayant descendance légitime, et payer à l'État au moins
 les habitations ou bâtiments occupés, à moins qu'on en soit
 exempté à raison de sa profession.
 
-Etre âgé de vingt-cinq ans accomplis et être propriétaire
+2° Etre âgé de vingt-cinq ans accomplis et être propriétaire
 Soit d'immeubles d'une valeur d'au moins 2.000 francs, à établir sur la base du revenu cadastral ou d'un revenu
 cadastral en rapport avec cette valeur;
 
@@ -2151,7 +2174,7 @@ les alentours de la Maison du Peuple. Rien que des
 gardes civiques. Hier soir, me dit-on, ils ont protesté
 vivement contre la brutalité des gendarmes. Tout va
 
-mieux depuis qu'on les emploie seuls. Ils forment et
+mieux depuis qu'on les emploie seuls. Ils forment çà et
 
 là des cordons pour barrer les rues. On s'approche
 

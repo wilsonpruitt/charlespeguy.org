@@ -10,23 +10,33 @@ wordCount: 8046
 Dans les dix-neuf cahiers de leur septième série,
 année scolaire 1905-1906, nos cahiers ont publié::
 tique du catalogue analytique sommaire et table
-analytique très sommaire de la sixième série......, 7 »
+analytique très sommaire de la sixième série......, i »
+
+VII-2. — Charles Richet. — La paix et la guerre 1 » »
 VII-3. — CnarLes PéÉGuyx. — notre patrie.......... 1
 00e MENT RER Rte »
 VIl-7. — CHarLes PÉGUY. — les suppliants parallèles. — FRANÇoIs PorcHÉ. — les suppliants......... 2
 — ANDRÉ SPIRE. — et vous riez............. »
 l'enseignement supérieur en France. —1......... 2
-— JÉRÔME ET JEAN THARAUD. — les frères »
-à l'enseignement supérieur en France. — IL...... 3 »
+—
+
+VII-io. JÉRÔME ET JEAN THARAUD. — les frères » ennemis 2 »
+
+VII-ii. — Ferdinand Lot. — De la situation faite à l'enseignement supérieur en France. — IL...... 3 »
 VU-12. — FÉLICIEN Challaye. — Le Congo français 2 » VII-i3. — Georges Picquart, lieutenant-colonel en réforme. — de la situation faite à la défense militaire.
-— GABRIEL TRARIEUX. — Les Vaincus.
+— de la France 2 »
+
+VII-14. GABRIEL TRARIEUX. — Les Vaincus.
 VIl-15. — les cahiers d'Arnold Scherer......... 2
-— Pierre Mille, Félicien Challaye. — les deux Congo »
+—
+
+VII-16. Pierre Mille, Félicien Challaye. — les deux Congo » 2 »
+
 VIl-17. — JEAN ScHLUMBERGER. — Heureux qui
 comme Ulysse........ 2 »
 VII-18. — Romain Rolland. — Vies des hommes
 illustres. — la vie de Michel-Ange. — I. — la lutte.. ÉPUISÉ
-VII-19. — Émile Moselly. — les retours. — les AE:
+VII-19. — Émile Moselly. — les retours. — les haleurs, le soldat 2 »
 Voir à l'intérieur en fin des autres cahiers les conditions et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
 dixième cahier de la onzième série; un cahier Jaune de 116 pages; in-i8 grand Jésus; nous le vendons deux francs. onzième série; un cahier jaune.
@@ -328,13 +338,13 @@ Emportent leurs ardeurs en des combats atroces
 Vers le but à saisir.
 
 Le sol durci répond, retentit et résonne;
-Lui reprend par l'élan la force qu'il lui donne
+Le mobile talon Lui reprend par l'élan la force qu'il lui donne
 Et fuit à l'horizon.
 L'enfant court en jouant, l'homme agit et s'empresse
 
 Vers la femme ou l'ami;
 Des rendez-vous lointains unissent l'allégresse
-de. Ils foulent en chantant le long ruban des routes
+Du nord et du midi; Ils foulent en chantant le long ruban des routes
 Tordus dans les champs verts;
 Ils vont ainsi portant leurs credos et leurs doutes
 A des climats divers.
@@ -366,7 +376,7 @@ Rendez vos seins, vos yeux, il n'est plus rien qui mente,
 Plus rien qui dise vrai!
 On va vous séparer, alors tout sera vide! Se
 Chacun seul au cachot!
-O seins, seins de mes nuits, fruits sous ma lèvre avide, À
+O seins, seins de mes nuits, fruits sous ma lèvre avide, Ventre mouvant et chaud!
 O mes félicités précises et mystiques AS
 NE O jumelles ardeurs, à spasmes en cantique, Lines De;
 ; Avez-vous même été! ù 3104
@@ -382,7 +392,7 @@ Ces résolutions;
 Ces gloires que jamais n'entamèrent les rouilles:
 Des âpres passions.
 Or, il est là des arcs comme il est des cuirasses;;
-Les tordait au feu pris dans les désirs tenaces Si
+Sa seule volonté Les tordait au feu pris dans les désirs tenaces Si
 RSA De sa virilité.
 Ton père n'a laissé ni cadavre ni cendre:
 Le Il a laissé du sang! -
@@ -402,7 +412,7 @@ Par son fils escorté;
 Sur de sages desseins ou des reins de chimères,
 Chevauche l'horizon;
 Impose ton armure aux regards des mystères,
-Es Suis le nuage d'or! ou bats du fer aux forges,
+Ils s'y refléteront. Suis le nuage d'or! ou bats du fer aux forges,
 5116 Agis pour toi, par toi!
 De multiples butins il faut que tu regorges
 3; Etant ta propre loi!
@@ -451,8 +461,7 @@ D'un pâtre, à la patrie où le bonheur existe! de
 J'ai crainte d'exprimer ce que j'ai pressenti,
 Mon cœur terrifié sent qu'il est averti.
 Oh! que souvent alors je cours à ma fenêtre
-Afin de voir passer l'archange ou bien le reître,
-Qui me proclame un sort dont je restais hanté.;
+Afin de voir passer l'archange ou bien le reître, Le sonneur matinal, héraut épouvanté Qui me proclame un sort dont je restais hanté.;
 Se de ne l'ai jamais vu, mais j'entends sa mourante
 Plainte, se renforcer tragique et si dolente
 De l'écho du rocher d'où s'enfuit un corbeau
@@ -587,7 +596,8 @@ Et, serrant son archet comme un sceptre subtil,
 Il rêve de lions vieillis aux altitudes.
 Suivons-le pas à pas, pieds et fronts nus, sans bruit,
 Car, parfois il s'arrête, il regarde la nuit,
-Et fait pleurer son cœur au fond des solitudes. [p. 36] AI déjà fait le tour des possibilités
+Et fait pleurer son cœur au fond des solitudes. [p. 36] Le vent fou
+J'ai déjà fait le tour des possibilités
 Et de vagues destins usé les avenues; —
 Les doigts frais du vent fou font aussi dans les nues
 Leur dessin dérisoire et plein d'étrangetés!
@@ -851,8 +861,7 @@ Te coucher solitaire en un linceul de neige!
 [p. 50] TRE RTE RITES ERA apte :
 
 UEL archet traduira la royauté des cœurs,
-Des cœurs ardents, des cœurs plus chauds que les poitrines!
-sont les purs miroirs des figures divines,:
+Des cœurs ardents, des cœurs plus chauds que les poitrines! 1 Ils sont les purs miroirs des figures divines,:
 Et sous la chair d'un jour ils usent leurs ardeurs!
 Qui donc pourra chanter le lys sur les collines, me
 : Le soir d'été, l'azur, les mystiques langueurs?:
@@ -900,9 +909,8 @@ Les lexiques sont pleins de mots... Dépêche-toi,
 La Mort emporte des tuiles de ton toit, » +38
 Et ton seuil est fendu par le pied des années! un
 
-[p. 53] A propos de « Dorian Gray »
-
-È trouble byzantin qu'exhale l''Équivoque;:
+[p. 53] A propos de « ce Dorian Gray »
+y È trouble byzantin qu'exhale l''Équivoque;:
 ; Fait rêver Lohengrin dans les jardins du soir,
 Un parfum double sort de l'unique encensoir,?
 ES: Mais nul ne sait nommer la forme qu'il invoque!
@@ -1040,7 +1048,7 @@ L'introduction du second volume est consacrée aux
 amateurs de dessins du dix-septième siècle, et les artistes
 dont on trouve les œuvres décrites sont, parmi les plus
 célèbres: François Boucher, A.-Ch. Boule, les frères
-lot, etc. Le nombre des illustrations de ce volume est A
+lot, etc. Le nombre des illustrations de ce volume est de 585.
 Le troisième volume débute par l'étude de l'enseignement du dessin à la fin du dix-septième siècle. Puis,
 sont cataloguées les œuvres d'Antoine Caron, J.-B. Car- “4
 

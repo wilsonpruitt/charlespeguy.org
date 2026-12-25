@@ -412,7 +412,9 @@ II
 
 3oi
 
-Étendue de terres cultivées dccialines
+Étendue de terres cultivées
+en
+dccialines
 
 (I)
 
@@ -748,7 +750,7 @@ Les palestinophiles juifs de Russie, partisans de la petite colonisation en Pale
 
 (i) Coutribiilion annuelle de un franc environ payée par chaque sioniste.
 
-[p. 60] pour le rayon d'Elisabethgrad seul, ce nombre a été de
+[p. 60] pour le rayon d'Elisabethgrad seul, ce nombre a été de 83 .000.
 
 Les sionistes russes laissent le soin des démarches et des négociations politiques au docteur Herzl et aux Comités occidentaux. Ils s'occupent surtout de l'éducation politique et nationale des populations juives de l'Empire.
 

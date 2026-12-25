@@ -19,8 +19,7 @@ grandes organisations syndicales anglaises.
 Vers la même époque se constitue l'Independent Labour Party
 (Parti ouvrier indépendant), qui groupe, dans le nord de l'Angleterre spécialement, des milliers de travailleurs. Tom Mann en est, avec
 Keir Hardie, le fondateur. Les militants qui ont assisté au Congrès
-de Londres ont pu apprécier le remarquable talent oratoire de
-Mann.
+de Londres ont pu apprécier le remarquable talent oratoire de Tom Mann.
 Londres, septembre 1899,
 Chers camarades,
 En réponse à vos questions je tiens tout d'abord à
@@ -146,7 +145,7 @@ dont aucun ne peut être engagé par ces réponses.
 En vous adressant mes saluts fraternels et mes meilleurs
 vœux, je suis, chers camarades, bien cordialement vôtre.
 
-HARDIE
+Keir HARDIE
 
 La Petite République du samedi 28 octobre publiait
 deux réponses
@@ -159,7 +158,7 @@ France et dont il a été, à proprement parler, le créateur. Depuis
 quelques années il est membre du Conseil cantonal et du Conseil
 municipal de Zurich.
 
-Zurich, septembre 1899,
+Zurich, septembre 1899, Chers camarades,
 
 Je réponds très volontiers à vos deux questions, heureux
 de me mettre à la disposition des camarades français, ainsi
@@ -230,6 +229,8 @@ morcellement du parti nuit beaucoup plus à la cause du
 prolétariat que ne le ferait même un ministre socialiste qui
 renierait les principes du parti.
 
+Salutations fraternelles,
+
 HERMANN GREULICH
 
 Robert Blatchford est un littérateur de grand talent, qui fait, à
@@ -244,8 +245,7 @@ colossal. Plus de 800,000 exemplaires en furent vendus tant en Angleterre qu'aux
 
 Robert Blatchford est le directeur du journal le Clarion qui a lui
 aussi une physionomie bien particulière et dont le tirage, élevé
-surtout dans les comtés du Nord de l'Angleterre et en Écosse, atteint
-exemplaires.
+surtout dans les comtés du Nord de l'Angleterre et en Écosse, atteint 60,000 exemplaires.
 
 Cowes, Hilston Newford Road (Ile de Wight)
 Citoyens,
@@ -316,6 +316,9 @@ Le chef le plus en vue du parti social-démocrate en Bavière. Député de Munic
 1893. Son talent d'organisateur et de tacticien parlementaire est re- »
 connu par tous, même par ceux des socialistes allemands qui combattent ses tendances modérées. Il est, en effet, à la tête de ce qu'on
 peut nommer l'aile droite du parti socialiste de l'Allemagne.
+
+Chers camarades,
+
 Si je peux juger d'après les socialistes allemands, il n'y
 aura des divergences d'opinion importantes qu'au sujet de
 votre deuxième question.
@@ -330,8 +333,7 @@ Il est certain qu'un socialiste regardera avec défiance tout
 gouvernement bourgeois. Et il ne pourra surtout jamais
 attacher trop d'importance au danger que courent les mem-!
 bres socialistes d'un ministère bourgeois d'être obligés de
-prendre la responsabilité des actes qui sont étrangers
-l'esprit du socialisme. Mais, d'autre part, le nombre des socialistes qui croient encore à la théorie des catastrophes
+prendre la responsabilité des actes qui sont étrangers à l'esprit du socialisme. Mais, d'autre part, le nombre des socialistes qui croient encore à la théorie des catastrophes
 est en train de diminuer rapidement, tandis que la transformation organique de l'état social et la conquête du pouvoir
 politique par étapes successives /die stueckweise Eroberung
 der politischen Macht) sont reconnues de plus en plus
@@ -428,6 +430,8 @@ Peuple, de Leipzig, (1) un grand quotidien. Dans ces derniers temps,
 
 il s'est fait remarquer en combattant les tendances d'une fraction du
 parti, dont Bernstein est le plus remarquable porte-parole.
+
+Chers citoyens.
 
 Voici ma réponse à votre première question
 Le parti qui représente le prolétariat conscient doit nécessairement se mêler aux discussions des fractions bourgeoises pour favoriser les progrès de la lutte de classe par
@@ -800,6 +804,8 @@ ce qu'il faut avant tout, c'est de la vérité, de la clarté, des
 notions justes de la situation, ce qui veut dire un gouvernement reflétant l'évolution économique, qui forme la base
 inébranlable de toute question politique.
 
+P. J. Troelstra
+
 La Petite République du samedi 9 décembre publiait
 
 cette réponse:
@@ -816,6 +822,8 @@ bourgeois allemands.
 Appartenant par sa situation à la classe des riches commerçants,
 il a épousé la cause ouvrière à laquelle il consacre une activité
 constante et extrêmement féconde.
+
+Chers camarades.
 
 Vos questions du 29 août m'offrent l'occasion voulue de vous
 exprimer ma profonde sympathie pour votre attitude énergique et courageuse dans l'affaire Dreyfus pour le triomphe
@@ -882,6 +890,9 @@ dire que dans la société bourgeoise le principe de la lutte
 de classes est radicalement et dans tous les cas opposé à la
 participation au pouvoir ministériel.
 Recevez, chers camarades, des saluts fraternels de votre
+
+Paul Singer
+
 La Petite République du dimanche 31 décembre publiait ces deux réponses
 Le citoyen Belfort Bax est un des représentants les plus célèbres
 de la Social Démocratie Fédération et un des théoriciens les plus en
@@ -896,6 +907,9 @@ philosophiques de Belfort Bax. Nous nous bornerons donc à rappeler celles de se
 socialisme, notamment ses retentissantes polémiques avec Karl
 Kautsky sur le matérialisme historique, et tout récemment une
 série d'articles dans lesquels il réfutait les théories de Bernstein.
+
+Chers camarades,
+
 J'ai eu l'honneur de recevoir votre invitation et je réponds
 volontiers à votre désir.
 
@@ -948,6 +962,9 @@ présentée à lui d'une façon tout à fait imprévue et
 n'avait naturellement pu la trancher.
 
 Avec mes salutations fraternelles.
+
+Belfort Bax
+
 LUDWIG MEYER
 
 Quoique de date récente, le mouvement socialiste dans les pays
@@ -962,6 +979,8 @@ large part, au parti socialiste, dont le citoyen Ludwig Meycr, en sa
 qualité de rédacteur en chef de l'organe central et de membre du
 Comité directeur, est un des représentants les plus actifs, les plus
 dévoués et les plus éclairés.
+
+Chers citoyens.
 
 Des circonstances imprévues et malencontreuses ont
 retardé cette réponse aux questions que vous m'avez fait

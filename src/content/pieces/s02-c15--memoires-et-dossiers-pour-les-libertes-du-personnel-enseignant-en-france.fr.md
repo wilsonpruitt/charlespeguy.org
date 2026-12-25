@@ -180,8 +180,7 @@ dans un sourire, lui dit: « Mais, mademoiselle, vous avez
 le droit d'avoir chez vous tous les livres que vous voulez. »
 « Mais alors, répond mademoiselle Marsat, pourquoi Le.
 a-t-on fait chez moi, hier, cette perquisition? » — « Cette
-perquisition, c'est moi qui l'ai ordonnée, c'est moi quien
-ai donné l'ordre à l'inspecteur primaire », a répondu M. le
+perquisition, c'est moi qui l'ai ordonnée, c'est moi qui en ai donné l'ordre à l'inspecteur primaire », a répondu M. le
 préfet.
 Dans cette affaire dite du Cénacle, approuvez-vous le
 préfet d'avoir si durement frappé deux directrices d'école,
@@ -330,7 +329,8 @@ de mesures disciplinaires pour avoir manifesté leur croyance
 religieuse ou pour avoir suivi tel ou tel exercice religieux.
 Elles ont été déplacées pour avoir assisté à des conférences
 organisées par les ennemis de l'enseignement universitaire et des institutions républicaines.
-MINISTRE. — J'ai à examiner une dernière question.
+
+M. LE MINISTRE. — J'ai à examiner une dernière question.
 M. Lavertujon vous a dit qu'à un moment donné M. le
 préfet de la Haute-Vienne avait donné l'ordre à M. l'inspecteur Gourdon de procéder à une perquisition au domicile
 particulier de mademoiselle Marsat.
@@ -356,9 +356,9 @@ raconté, dit-il dans une lettre adressée à son chef hiérarchique, de meubles
 de pure invention. »
 
 M. LAVERTUJON. — A-t-il, oui ou non, pénétré dans les
-appartements privés l'institutrice?
+appartements privés de l'institutrice?
 
-MINISTRE. — Il y est entré sur l'invitation de
+M. LE MINISTRE. — Il y est entré sur l'invitation de
 mademoiselle Marsat. Il n'y a pas eu de perquisition
 comme on l'a prétendu. La mission de M. Gourdon était
 particulièrement délicate et s'il l'avait accomplie avec
@@ -378,8 +378,7 @@ lieu à de violentes campagnes de presse, Les esprits se sont
 échauffés. Afin de ramener chacun à une idée précise de
 son devoir et pour éviter des malentendus dans l'avenir,
 j'ai adressé à M. l'inspecteur d'académie une lettre que je
-vous demande la permission de vous lire. La voici
-la suite des incidents qui se sont produits récemment
+vous demande la permission de vous lire. La voici A la suite des incidents qui se sont produits récemment
 dans la Haute-Vienne, je vous invite à veiller avec le plus
 grand soin à ce que le personnel de l'enseignement primaire
 remplisse strictement ses devoirs d'éducation laïque et ne
@@ -512,7 +511,9 @@ L'Universitaire a déplacé, resserré, supprimé, sans
 nous en prévenir; le texte qu'il cite n'est plus de M. Brunetière, mais du journaliste. Or, si innocente que soit
 à mes yeux la phrase incriminée, elle l'est bien moins
 que la phrase vraie.
-Un peu plus bas, je rencontre une inexactitude nouvelle. sa
+Un peu plus bas, je rencontre une inexactitude nouvelle. PETITE RÉPUBLIQUE MANUEL
+
+première colonne page 48, petit texte
 Et M. Brunetière ajoute: De l'obscurité de RabeC'est peut-être une question lais; — et que là où il est
 de savoir s'il s'est toujours obscur, c'est peut-être une
 Res lunpnre question de savoir s'il s'est
@@ -525,6 +526,11 @@ Ce qui suit est moins inexact: du moins le journaliste reproduit-il exactement l
 nous savons que des coupures donnent, par leur assemblement, une idée au moins légèrement fausse du passage où elles ont été pratiquées.
 Nous voici à Descartes. Et ici je relève une suppression qui est tout à fait de nature à nous égarer sur la
 pensée véritable de l'auteur cité
+
+PETITE REPUBLIQUE
+
+première colonne
+
 Non, en vérité, le Discours Non! en vérité, le Disde la Méthode n'a point fait cours de la Méthode
 époque dans l'histoire de point fait époque dans
 nee pare! Here l'histoire de notre littérature! Et si la littérature a fini par devenir tare: ‘Pleine d'obiotes
@@ -557,7 +563,11 @@ l'auteur — surtout quand elles sont prises, comme ici,
 
 Voici les exemples les plus probants de cette inexactitude qui est comme perpétuelle. Il s'agit de Voltaire,
 
-cette fois-ci: À
+cette fois-ci: PETITE RÉPUBLIQUE MAXUEL
+
+deuxième colonne, neuvième ligne page 348, petit texte
+
+de la citation en petit texte
 
 Cette première idée le con- Cette première idée le
 dait à une autre qui est de Conduit à une autre qui est
@@ -575,7 +585,7 @@ pages d'où elles sont tirées, 225, 221, 229, 235, 255 (première colonne).
 De là ses attaques à la religion qu'il considère à la fois comme inhumaine et irrationnel te. page 349 petit texte De là ses attaques contre
 la religion qu'il considère à la religion qu'il considère
 Jois comme inhumaine et à la fois comme inhumaine,
-irrationnelle et « bonne
+irrationnelle et « ce bonne
 pour la canaille ».
 PETITE RÉPUBLIQUE
 deuxième colonne, ligne 20
@@ -592,7 +602,8 @@ le christianisme a renouvelé la face du monde, —
 et si, d'autre part, l'intolérance et le « fanatisme » ne
 l'ont point attendu pour se
 déchaîner parmi les hommes.
-me semble qu'en coupant la phrase après le mot de
+
+Il me semble qu'en coupant la phrase après le mot de
 paganisme on altère sensiblement l'idée; on l'altère
 aussi, quoique à un moindre degré, en faisant les deux
 suppressions que j'ai signalées. Au surplus, ce qui rend
@@ -763,10 +774,15 @@ En novembre 1900, au départ de la classe, M. l'abbé
 solennelle où il devait prononcer un sermon patriotique.
 ne la veille même de cette imposante manifestation,
 voici ce qu'écrivit le Sans-Patrie dans Le Travailleur
-? Plusieurs de nos amis, conscrits de cette année, ont
+?
+
+L'ARCHIPRÊTRE ET LES CONSCRITS
+
+Plusieurs de nos amis, conscrits de cette année, ont
 reçu la lettre suivante, qu'ils se sont empressés de me
 communiquer
-Monsieur,
+
+Sens, 9 novembre 1900 Monsieur,
 Fidèle à ses traditions, la conférence de Saint-Vincentde-Paul se fait un plaisir et un devoir de vous informer
 qu'une messe solennelle du départ sera célébrée, à la
 cathédrale, le dimanche 11 novembre, à neuf heures précises du matin, pour attirer la protection du Ciel sur tous
@@ -780,7 +796,7 @@ Pour la Conférence
 Le Président :
 Je me suis rendu immédiatement chez M. l'Archi- « prêtre, avec qui je suis dans les meilleurs termes, »
 De comme avec tout le clergé sénonais, du reste, et il a
-bien voulu, par sympathie pour le Travailleur socialiste, me donner copie de l'allocution qu'il compte prononcer
+bien voulu, par sympathie pour le Travailleur socialiste, y me donner copie de l'allocution qu'il compte prononcer
 à cette religieuse et patriotique cérémonie.
 Je m'empresse d'en donner la primeur à nos lecteurs:
 Mes très chers frères,
@@ -862,7 +878,8 @@ la série des articles publiés par le Travailleur
 l'archiprêtre Olivier a pris au sérieux la plaisante allocution que notre camarade Sans-Patrie lui
 prêtait gratuitement dans notre dernier numéro; aucun
 de nos lecteurs, nous l'espérons, ne s'y est trompé.
-l'archiprêtre nous fait savoir très sérieusement
+
+M. l'archiprêtre nous fait savoir très sérieusement
 qu'il n'a jamais fait de confidences à Sans-Patrie — cela
 est vrai; — il n'a pas prononcé un traître mot du sermon que lui attribuait notre ami — rendons-lui encore
 cette justice; — même il nous requiert d'insérer le texte
@@ -937,7 +954,7 @@ tard pour que nous ayons pu la communiquer à notre
 camarade Sans-Patrie; l'abbé Olivier n'y perdra rien
 pour attendre: notre ami commentera dans notre prochain numéro la parole du saint homme.
 
-E. Nous avons reçu de M. l'archiprêtre Olivier une nouvelle missive de laquelle il réclame l'insertion ainsi que
+L'ARCHIPRÊTRE ET LES CONSCRITS Nous avons reçu de M. l'archiprêtre Olivier une nouvelle missive de laquelle il réclame l'insertion ainsi que
 de celle contenant les commentaires qui encadraient
 son sermon aux conscrits. Cette publication ne peut en
 rien nous gêner malgré qu'elle contienne une charitable
@@ -949,11 +966,12 @@ inséré extenso, c'est que l'exiguïté du format du
 qui, comme M. l'archiprêtre Olivier, veulent bien se
 mettre gratuitement à notre disposition. Cependant,
 comme nous tenons à être agréable jusqu'au bout
-- M. Olivier, nous publions ci-dessous, conformément
-‘son désir, ses deux lettres, en retranchant de celle du
-novembre le texte du sermon publié dans notre dernier numéro. Nous voulons espérer que M. l'archiprêtre
+- M. Olivier, nous publions ci-dessous, conformément à ‘son désir, ses deux lettres, en retranchant de celle du 14 novembre le texte du sermon publié dans notre dernier numéro. Nous voulons espérer que M. l'archiprêtre
 acceptera cette manière de procéder.
 Voici ces deux lettres
+
+Sens, 17 novembre 1900
+
 Monsieur l'Administrateur-Gérant
 du Travailleur socialiste
 Merci pour votre nouveau et gracieux envoi. Il me fait
@@ -978,7 +996,11 @@ mon côté, à moins d'y'être contraint, je ne me départirai
 exclut toute provocation, — et vous savez si elle est venue
 de moi — mais ne défend jamais d'y répondre: j'y suis
 prêt, résigné plutôt, jusqu'au bout.
-Archiprêtre de la cathédrale de Sens
+
+Emile Olivier Archiprêtre de la cathédrale de Sens
+
+Sens, le 14 novembre 1900
+
 Monsieur l'Administrateur-Gérant
 En recevant le numéro du Travailleur socialiste que vous
 avez eu l'aimable délicatesse de m'adresser, j'ai bien pensé
@@ -1023,14 +1045,14 @@ le texte d'une allocution qui n'a rien de commun, vous le
 voyez, avec celle que me prêtait votre correspondant. Son
 amitié, puisque amitié il y a, me pardonnera ce démenti
 qui était nécessaire: Amicus Plato, magis amica Veritas.
-à Archiprêtre de la cathédrale de Sens
+Emile Olivier Archiprêtre de la cathédrale de Sens
 M. l'abbé Olivier ne se plaindra pas, cette fois, que
 nous ne lui ayons pas fait bonne mesure. Nous lui en
 donnons plus qu'il n'avait le droit d'en exiger. Notre
 camarade Sans-Patrie nous a d'ailleurs demandé avec
 instance d'imprimer toute cette prose, nous lui laissons
 maintenant la parole:
-à Qui je suis?
+CHRISTIANISME ET CATHOLICISME Qui je suis?
 Sans doute un salarié, salarié de l'État, d'une Compagnie ou d'un particulier, à qui son patron défend,
 sous peine de mise à pied, d'écrire sous sa signature
 ce qu'il pense de l'état social actuel et des puissants du
@@ -1112,8 +1134,7 @@ deuxième bureau de l'état-major, ai-je altéré sciemment le texte sacré pour
 ce qu'il dit? Peut-être ai-je cité saint Mathieu d'après
 une Bible protestante qui aura déformé le texte authentique? Ce songe creux de Sans-Patrie, « totalement
 étranger aux leçons de l'histoire nationale », ne connaît
-peut-être rien non plus aux choses de l'Écriture sainte!
-l'archiprêtre n'est pas loin de le croire et de le dire. De
+peut-être rien non plus aux choses de l'Écriture sainte! M. l'archiprêtre n'est pas loin de le croire et de le dire. De
 - Il trouve que ma traduction « trop libre et très fantaisiste
 du texte évangélique » n'a « à première vue, aucim air véridique ». Vraiment! j'ai beau être depuis longtemps convaincu
 que le catholicisme et le christianisme n'ont plus rien
@@ -1144,7 +1165,7 @@ littéralement, scrupuleusement. Que M. larchiprêtre
 prenne surtout garde, maintenant qu'il sait avoir affaire
 au vrai texte évangélique, de le méconnaître: en tête de
 mon édition se trouve un décret du concile de Trente
-qui fulmine l'anathème contre quiconque se permettra
+qui fulmine Fana l'anathème contre quiconque se permettra
 de douter de l'authenticité de ce texte.
 Je puis garantir, en outre, à M. l'archiprêtre, sans
 être bien fort en latin, que ma traduction ne contient
@@ -1241,7 +1262,7 @@ clarté qui le distingue, un texte qu'il trouvera apparemment
 
 dans le même volume, s'il est complet, en saint Mathieu,
 
-du [p. 41] quae sunt Caesaris, Caesari; et un autre, qu'il trouvera
+chapitre xxii, verset 21 — en saint Marc, chapitre xii, verset 17 — en saint Luc, chai)itre xx, verset 25, Reddite [p. 41] quae sunt Caesaris, Caesari; et un autre, qu'il trouvera
 sets 2 et 4: qui résista potestati, Dei ordinationi resistit... non enim sine causa gladium portat. Dei autem minister
 est, vindex iram qui malum agit. Priez-le de relire
 en saint Mathieu, chapitre vi, l'histoire du centurion
@@ -1264,7 +1285,8 @@ Archiprètre de Sens
 Nous constatons d'abord que M. l'archiprètre ne conteste plus l'authenticité des textes évangéliques, cités
 par notre camarade Sans-Patrie, ni l'exactitude de sa
 traduction. Nous en prenons acte.
-l'archiprêtre se replie sur sa seconde ligne de
+
+M. l'archiprêtre se replie sur sa seconde ligne de
 retranchements: il oppose à notre ami de nouveaux
 textes. Sans-Patrie, à qui nous communiquons la nouvelle lettre de M. l'archiprètre, nous dit qu'il a prévu
 l'objection et qu'il y répond plus bas. Que M. Olivier
@@ -1273,8 +1295,7 @@ camarade.
 [p. 42] l'archiprêtre « qui est plus généreux » que notre
 ami, dit-il, et qui sans doute aussi est plus riche
 (M. l'abbé ne suit-il pas en toutes choses les préceptes
-de Jésus, ses préceptes sur la pauvreté comme ses préceptes sur la non résistance au mal par la violence
-l'archiprètre offre, le cas échéant, si on lui prouve qu'il
+de Jésus, ses préceptes sur la pauvreté comme ses préceptes sur la non résistance au mal par la violence M. l'archiprètre offre, le cas échéant, si on lui prouve qu'il
 a tort, de verser vingt francs pour le Tronc de la Veuve
 à la prochaine tenue solennelle de la Loge maçonnique
 notre ami Sans-Patrie, qui n'a pas l'honneur d'appartenir
@@ -1282,7 +1303,7 @@ notre ami Sans-Patrie, qui n'a pas l'honneur d'appartenir
 préférerait que M. l'abbé Olivier fit son versement à la
 caisse du Travailleur socialiste. Sans-Patrie, qui est un
 garçon très intéressé, prêche pour son saint. Nous transmettons respectueusement sa requête à M. l'archiprètre.
-La parole est maintenant à notre camarade: À
+La parole est maintenant à notre camarade: CHRISTIANISME ET CATHOLICISME (suite)
 Dans une nouvelle lettre, dont je ne m'amuserai pas
 à souligner et à relever les insinuations (l'insinuation est
 décidément un genre où les ecclésiastiques réussissent
@@ -1337,7 +1358,7 @@ Voilà en substance ce que contient le passage en
 question. Qu'est-ce que M. l'abbé Olivier peut bien en
 tirer pour le besoin de sa cause? Me dira-t-il que si
 Jésus avait voulu condamner le métier militaire il n'aurait pas soulagé cet officier dans sa détresse ou qu'il
-en aurait profité pour faire discours à ce soldat
+en aurait profité pour faire mi discours à ce soldat
 contre l'état militaire. À cet homme qui se dérange
 pour lui adresser une prière pressante, M. l'abbé Olivier trouve étrange que Jésus n'ait pas répondu par
 une charge contre le service militaire. J'aime à croire
@@ -1402,7 +1423,8 @@ grand dans le christianisme?
 
 La quatrième et dernière de M. l'Archiprètre
 Nous recevons de M. l'abbé Olivier la lettre suivante:
-Monsieur l'Administrateur-Gérant
+
+Sens, 3 décembre 1900 Monsieur l'Administrateur-Gérant
 Confiant de nouveau mon droit à votre loyauté, sûr
 d'avance de n'avoir pas besoin de recourir à d'autres
 moyens, je vous prie et vous requiers de publier m extenso,
@@ -1461,6 +1483,9 @@ vous adressant ma carte p. p. c. je vous donne un rendez
 vous prochain dans l'enceinte de la justice, où nous assisteront l'un et l'autre nos amis respectifs, assis sur des
 bancs divers, les miens à celui des calomniés, les vôtres à
 celui des calomniateurs.:
+
+Emile Olivier
+
 Archiprêtre de Sens
 [p. 49] Cette fois, ce n'est plus une retraite, c'est une
 déroute: M. l'Archiprêtre, qui déjà esquissait un prudent mouvement en arrière et ne soufllait plus un mot
@@ -1492,8 +1517,7 @@ confondu avec un autre prêtre d'une autre ville du
 diocèse, actuellement curé de V... Nous rectifions notre
 
 [p. 50] erreur plus loin et nous exprimons à MM. les Vicaires
-de la cathédrale tous nos regrets de les avoir mêlés
-une histoire à laquelle ils sont restés étrangers.
+de la cathédrale tous nos regrets de les avoir mêlés à une histoire à laquelle ils sont restés étrangers.
 Mais nous espérons que, malgré notre rectification,
 MM. les Vicaires ne renonceront pas à leur.intention de
 nous poursuivre pour diffamation ou, à leur défaut,
@@ -1555,7 +1579,7 @@ que vous avez omise au bas de la vôtre et dont la cour-
 bien élevés; permettez-moi, dis-je, de vous saluer avec tout
 
 le respect que je vous dois.
-É Ai-je besoin de vous dire, Monsieur, ainsi qu'à nos
+Un Sans-Patrie Ai-je besoin de vous dire, Monsieur, ainsi qu'à nos
 lecteurs, que je ne suis pas l'auteur de l'entrefilet sans
 signature qui est à la suite de mon dernier article?
 Tout ce que j'écris est signé — d'un lâche et honteux
@@ -1575,7 +1599,7 @@ finasseries et des distinguo des écrivains ecclésias
 tiques, ont savouré, comme elle le méritait, la phrase
 où M. l'abbé Olivier me déclare qu'il persiste à trouver
 
-4 commentaire ». Cette phrase est un pur chef-d'œuvre
+inexacts « ma traduction » ou si je le veux « mon commentaire ». Cette phrase est un pur chef-d'œuvre
 de casuistique. En bon français, cette phrase alambiquée et entortillée signifie simplement que ma tra=
 
 [p. 53] duction est exacte, mais que mon commentaire, mon

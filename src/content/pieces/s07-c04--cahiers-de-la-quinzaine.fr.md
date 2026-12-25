@@ -67,6 +67,8 @@ Nous entendons aujourd'hui que le juste soit réel et sorte du vivant. Et nous n
 
 Au fond, et si nous avions le courage de dire le fond de notre pensée, nous avons une telle nausée du livresque, de l'imaginaire et du factice que, si nous disions tout notre cœur, nous aimons mieux un vivant, vm réel qui risquerait d'être injuste qu'un juste qui serait garanti d'être imaginaire. Ou, pour parler exactement, nous risquons d'aimer un réel qui riscpierait d'être injuste ; nous ne risquons pas d'aimer un juste qui ne risquerait pas d'être réel.
 
+313 18
+
 Automatiquement et sans augmentation de prix les exemplaires sur whatman sont tous recommandés à la poste et envoyés aux souscripteurs dans des enveloppessacs. Je m'en veux moi-même de ne pouvoir introduire dans ces cahiers im élément nouveau d'administration sans remonter à tant de principes. Mais dans ime vie réeUe les principes réels sont partout. Et dans une institution réelle. Et si les citoyens qui nous font des règlements d'administration publique remontaient vm peu plus à un peu plus de principes un peu plus réels, nous serions peut-être un peu mieux administrés publiquement.
 
 Nos cahiers sont une institution réelle, qui a un budget réel, qui baigne de toutes parts dans un milieu économique donné. Loin d'être juste, il serait arbitraire de feindre que ce miUeu n'existe pas.

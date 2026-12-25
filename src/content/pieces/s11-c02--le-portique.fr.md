@@ -12,16 +12,41 @@ ndons 8, rue de la Sorbonne, au rez-de-chaussée
 
 Dans les treize cahiers de leur dixième série, année
 scolaire 1908-1909, nos cahiers ont publié:;
-— Pierre Mille. — l'enfant et la reine morte.
+—
+
+X-i. — Pierre Mille. — l'enfant et la reine morte.
 PrRrRE Hamp. — dix contes écrits dans le
-— Pierre HAMP. — la peine des hommes. —
+—
+
+Nord ÉPUISÉ
+
+X-3. — Pierre HAMP. — la peine des hommes. —
 — marée fraîche........ ÉPUISÉ
 — Pierre Hamp. — la peine des hommes.
 IL. — vin de Champagne........................... ÉPUISÉ —
 —
-Suarès. — le portrait d''Ibsen........... ÉPUISÉ
-— RENÉ SALOMÉ. — plus près des choses... ÉPUISÉ
-— Maxime Vuillaume. — mes cahiers rouges.
+
+X-5. — Suarès. — le portrait d''Ibsen........... ÉPUISÉ
+—
+
+X-6. — RENÉ SALOMÉ. — plus près des choses... ÉPUISÉ
+— X-7. — Maximk Vuillaume. — mes cahiers rouges.
+
+— IV. — qfuelques-uns de la Commune épuisé
+
+X-8. — Maximk Vuillaume. — mes cahiers rouges.
+
+— V. — par la ville révoltée épuisé
+
+X-9. — Romain Rolland. — Jean-Christophe à
+
+Paris. — II. — dans la maison. — i 2 »
+
+X-io. — RoMMN Rolland. — Jean-Christophe à
+
+Paris. — H. — dans la maison. — a 3 »
+
+X-ii. Maxime Vuillaume. — mes cahiers rouges.
 — IV. — quelques-uns de la Commune........ ÉPUISÉ X-8.
 — Maxime Vuillaume. — mes cahiers rouges.
 — Roman RoLLAND. — Jean-Christophe à
@@ -29,7 +54,8 @@ Paris. — Il. — dans la maison. —
 Romain Rolland. — Jean-Christophe à
 Paris, — Il. — dans la maison. —
 MAXIME VUILLAUME. — mes cahiers rouges.
-— CHARLES PÉGUY. — à nos amis, à nos
+— CHARLES PÉGUY. — à nos amis, à nos abonnés 2 »
+
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
 Paris, départements, Alsace-Lorraine,
@@ -45,7 +71,7 @@ de j'2 pages; in-ï8 grand Jésus; nous le vendons deux francs. 72 pages; grand 
 
 Nous avons publié dans nos éditions antérieures et
 dans nos cinq premières séries, 1900-1904, un Si
-; grand nombre de documents, de textes formant dossi grand nombre de cahiers de lettres, — nouvelles,
+; grand nombre de documents, de textes formant dossi de renseignements et de commentaires; — un si grand nombre de cahiers de lettres, — nouvelles,
 romans, drames, dialogues, poèmes et contes; — un
 si grand nombre de cahiers d'histoire et de philosophie; et ces documents, renseignements, textes,
 dossiers et commentaires, ces cahiers de lettres,
@@ -53,7 +79,7 @@ d'histoire et de philosophie étaient si considérables
 que nous ne pouvons pas songer à en donner ici
 l'énoncé même le plus succinct; pour savoir ce qui a
 paru dans les cinq premières séries des cahiers, il
-suffit d'envoyer un mandat de cinq francs à M. André
+suffit d'envoyer un mandat de cinq francs à M. A André
 Bourgeois, administrateur des cahiers, 8, rue de la
 Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement; on recevra en retour le catalogue analytique
 sommaire, 1900-1904, de nos cinq premières séries.
@@ -91,17 +117,17 @@ capitales de romain et le numéro d'ordre
 
 y du cahier lui-même, dans la série ainsi
 déterminée, en chiffres arabes, de sorte
-que par exemple doit évidemment se
-lire dix-septième cahier de la cinquième
+que V-/7 par exemple doit évidemment se
+lire dix-septième cahier de la cinquième série;
 
-la date du bon à tirer, ou, à son
+b) la date du bon à tirer, ou, à son
 
 faut, la date du fini d'imprimer, ou, à son
 défaut, la date du cahier même;
 
 c) le prix actuel;
 
-quand il y a lieu, c'est-à-dire pour nos
+d) quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
 catalogué.
 
@@ -117,6 +143,15 @@ ane des de ON ONE
 Drames modernes :
 Sur la foi des Étoiles................... un volume
 La Guerre au Village.......:............ un volume
+
+L'Otage un volume
+
+La Dette un volume
+
+L'Alibi un volxmae
+
+ROMAN
+
 Elie Greuze (Histoire d'un jeune homme) un volume
 La Lanterne de Diogène (Notes sur le
 Les Petites Provinciales (Sites et portraits) un volume
@@ -129,6 +164,8 @@ L'Agonie Française (Roman).
 qui a'écrit la Vie Secrète,
 ce livre où j'ai mis un peu de la mienne,
 en toute amitié.
+
+G. T.
 
 ; suflit d'un seul cœur brûlant d'un feu mystique,
 Abrité, dit Platon, derrière un petit mur,
@@ -250,7 +287,8 @@ Là, dormit notre ancêtre obscur, le chasseur blond,
 Et son ombre, vers les forêts, par ce trou rond,
 Sans doute, s'évadait parfois, quand le soir tombe,
 
-[p. 25] Des bagues, des colliers d'étain, des poteries,
+[p. 25] Cimetière Gaulois
+Des bagues, des colliers d'étain, des poteries,
 Et la double framée, arme du chef Gaulois,
 Voilà ce que la bêche a heurté, près du bois
 De frênes dont l'ombrage atteint la métairie.
@@ -281,7 +319,8 @@ D'une amoureuse illustre ou d'un mime défunt;
 l'on pleura de voir disparaître Antigone
 Sur la pente où ces lys exhalent leur parfum.
 
-[p. 27] Le petit port de pêche abrite des colères
+[p. 27] Pilotes
+Le petit port de pêche abrite des colères
 De la houle marine et du fleuve profond
 Les bateaux blancs et noirs des pilotes qui vont
 Guider les bricks parmi les récifs séculaires.
@@ -326,8 +365,10 @@ La Mort même, la Mort perd son masque d'effroi;
 Car le gai cimetière inclinant ses verdures,
 Ses emblèmes, ses buis, jusque dans la mer pure,
 
-: le portique
-ï [p. 30] J'ai vu sortir du cloître gris les Nonnes blanches
+:
+Joint le portique
+ï [p. 30] Les Bernardines
+J'ai vu sortir du cloître gris les Nonnes blanches
 Quatre par quatre; elles chantaient; l'antique chant
 Montait suave dans la pourpre du couchant;
 Elles croisaient leurs mains légères sous leurs manches.
@@ -386,8 +427,7 @@ Qu'un clair cortège de fantômes apparaît,
 Qu'il se répand sur tes perrons, sous tes ramures,
 Qu'il égrène, aux charmilles brunes, ses murmures,
 Et, sous le dôme vaporeux du ciel pli,
-Que tes seigneurs, que tes abbés, que tes marquises,
-en gestes lents leurs mains exquises,
+Que tes seigneurs, que tes abbés, que tes marquises, Entrelaçant en gestes lents leurs mains exquises,
 Dansent en chœur quelque pavane de Lulli!
 
 le portique
@@ -399,8 +439,7 @@ Le groupe s'y rassemble, en belliqueux palabres,
 Des jeunes fous qu'une chimère illumina,
 Étudiants barbus et tragédiens glabres
 Que gonflent d'héroïsme Athalie ou Cinna.
-Tout ce monde, en jasant de la Cité meilleure,
-mêlant l'utopie aux refrains, jusqu'à l'heure
+Tout ce monde, en jasant de la Cité meilleure, Va mêlant l'utopie aux refrains, jusqu'à l'heure
 Où l'eau se décolore aux vasques de granit,
 Et nargue, fête heureuse ondulant sous les arbres,
 Le Passé, Faune triste en sa gaine de marbre,
@@ -471,7 +510,8 @@ Lorsque, parmi les grelots d'or des soirs de fête,
 Ils vous prennent la taille et vous grisent la tête
 D'un geste un peu plus tendre ou d'un mot dil trop bas.
 
-[p. 42] Calmes, d'un peu d'orgueil à peine compassées,- ENT
+[p. 42] Fiancées
+Calmes, d'un peu d'orgueil à peine compassées,- ENT
 Parmi la fête des regards, à pas très lents, RASE
 ES Sous le frisson de soie et d'or des voiles blancs,
 S'en vont ces déités d'un jour, les Fiancées.
@@ -486,7 +526,8 @@ El ces Enfants d'hier encor ne savent pas De À
 a Que ces débris de fleurs qui craquent sous leurs pas
 Sont leurs illusions à tout jamais fauchées!
 
-[p. 43] Dante, le noir troupeau des amantes illustres
+[p. 43] Courtisanes
+Dante, le noir troupeau des amantes illustres
 Qu'emporte l'éternel tourbillon des damnés,
 Sans descendre aux enfers, je l'ai vu promener
 Dans la salle aux relents fétides et lacustres;
@@ -532,7 +573,7 @@ L'ombre en robe fanée et la morne figure
 
 De mon Premier Amour, qui ne souriait plus...
 
-[p. 45] D'après la Vita Nuova
+[p. 45] D'après la Vita a Nuova
 Lorsque j'ai rencontré pour la première fois
 La Dame dont les yeux sont toute ma lumière,
 Sa robe était couleur de lys dans l'aube fière.
@@ -597,7 +638,8 @@ Les dieux mêlent toujours la joie à l''épouvante.
 Qui j'aimais? Laisse-moi le taire. Elle est vivante,
 Passant, mais notre amour est mort... Pleure sur lui!
 
-[p. 49] Passant, je fus heureuse et n'aimai qu'un seul homme.
+[p. 49] Épitaphe
+Passant, je fus heureuse et n'aimai qu'un seul homme.
 Artiste, il était faible, il a trahi sa foi.
 Mais il me revenait plus frémissant; et comme
 J'adorais sa musique, il en a fait pour moi.
@@ -633,7 +675,7 @@ Ce banc dans le chemin solitaire, à Neuilly. (S'ÉSnSe TEE
 È Le bois désert était par l'automne endeuilli,
 On voyait par instant une feuille descendre
 D'un arbre vers le sol, et nous pouvions entendre
-L'aboi des chiens hurlant au loin dans les taillis. 'ÉL "EA
+L'aboi des chiens hurlant au loin dans les taillis. O comme, en ce soir là, mon cœur a défailli
 D'incertitude, et comme il fut près de se rendre!
 Mais la vie entre nous creusait ses noirs abimes, à DE:
 Plus profonds que la mer, et des ombres sublimes
@@ -676,7 +718,8 @@ Vous tombâtes dans un lieu perdu, faible Archange...
 Là, depuis lors, s'élève un monolithe étrange,
 Un fragment d'astre mort, la carcasse d'un dieu!
 
-[p. 54] J'ai dit mon grand amour, comme on chante un cantique,
+[p. 54] Soupir
+J'ai dit mon grand amour, comme on chante un cantique,
 Sur le désert des eaux, sous le désert des cieux,
 Voyageur prisonnier d'un songe, insoucieux
 Du sourire éternel qui ridait l'Atlantique.
@@ -697,7 +740,7 @@ Parmi les malheureux c'est peu d'être un vainqueur;
 Avoir eu ton sourire est une autre victoire!
 Ceux-là peuvent descendre seuls dans la nuit noire,
 Sans cortèges sacrés, sans palmes et sans chœurs,
-Le Ceux-là peuvent périr tout entiers, sans mémoire.::
+Que la Femme a trahis, en un soir de rancœur. Ceux-là peuvent périr tout entiers, sans mémoire.::
 
 . Tu m'as aimé, je vis, plein d'espoir et d'orgueil,
 Tu m'as élu moi seul, à ma seule maîtresse,
@@ -808,7 +851,7 @@ Car la brève beauté des Vivantes, les dieux
 La rendront immortelle, Enfant, dans tes pensées.
 
 [p. 65] A Madame Segond-Weber. .
-
+Dédicace
 Nos drames sont pareils aux fantômes d''Homère
 A qui manquent la force et la chaleur du sang,:
 Peuple obscur et mystérieux et frémissant
@@ -825,7 +868,8 @@ Je vous offre, endormie en ces pages de livre,
 Madame, l'ombre en deuil qui sans vous ne peut vivre.
 
 le portique
-[p. 66] Ton âme est sans vigueur, terne, désabusée,
+[p. 66] Musées
+Ton âme est sans vigueur, terne, désabusée,
 Dans la cité de pierre où manquent l'air et l'eau?
 Promène-la parmi le peuple des tableaux
 Dont le sourire luit aux vitres des musées.
@@ -918,7 +962,7 @@ Le crime ou la vertu? l'erreur ou la justice?
 Nul ne sait... de grands coups de marteaux retentissent,
 Et les hommes, ainsi que des insectes noirs,
 Dans la sombre cité se bousculent et rampent.…:
-Et des fronts, et là, s'inclinent sous les lampes...
+Et des fronts, çà et là, s'inclinent sous les lampes...
 
 [p. 72] le portique
 
@@ -988,7 +1032,7 @@ Rentre seul, à pas lents, et verrouille ta porte...
 La charge de l'empire est lourde, et dans sa main
 Vacille, chancelant fardeau, l'orbe romain
 Où plus d'un germe impur se décèle et s'agite.
-Flavie est débauchée, et ne sert qu'Aphrodite;
+Fia Flavie est débauchée, et ne sert qu'Aphrodite;
 Le barbare pullule; un sombre lendemain
 Semble guetter, vautour obscur, le genre humain;
 La secte chrétienne, herbe infecte, croît vite.
@@ -1015,7 +1059,8 @@ NE « Ton soir, à grand Moujick, est splendide d'étoiles.
 Mais, détail suggestif, la comtesse a, par jeu,
 RES Mis des sachets d'iris dans tes blouses de toile...
 
-[p. 81] Tu vécus tes jours brefs en face des monts chastes
+[p. 81] Nietzsche
+Tu vécus tes jours brefs en face des monts chastes
 Que le soir violent vêt de pourpre et de faste,
 Et ta pensée immense et tragique, à Passant,
 Imita leur contour, et leur ombre, et leur sang.
@@ -1032,7 +1077,8 @@ Tu es entré vivant dans l'horreur de la mort...
 
 le portique
 
-[p. 82] Avec sa redingote, avec son haut de forme,
+[p. 82] Ibsen
+Avec sa redingote, avec son haut de forme,
 Ses pieds feutrés, par crainte d'être refroidi,
 — Il avait habité longtemps dans le Midi, —
 On l'aurait pris pour un pasteur de la Réforme.
@@ -1047,7 +1093,8 @@ Timide, il n'était pas de ceux-là qu'on accoste.
 Tous les ans, en Octobre, il mettait à la poste
 Un manuscrit volumineux. C'était Ibsen!
 
-[p. 83] Voici le manoir bas, aux fenêtres cintrées,
+[p. 83] Vigny
+Voici le manoir bas, aux fenêtres cintrées,
 Où, debout devant l'âtre, en l'arrière-saison,
 Le Comte de Vigny, pour finir la soirée,
 Lisait la Bible aux serviteurs de sa maison.
@@ -1075,7 +1122,8 @@ Bel orgueil, qu'il justifiait par son repas.
 Ensuite, il menuisait, charpentait avec rage,
 LA Ou s'allait promener dans l'île, sous l'orage,
 
-El, si Gnthon passait, ne la dédaignait pas. [p. 85] Pauvre géant, frappé des dieux par félonie,
+El, si Gnthon passait, ne la dédaignait pas. [p. 85] Balzac
+Pauvre géant, frappé des dieux par félonie,
 Qui peinas enchaîné trente ans dans un caveau,
 Sans trêve l'un sur l'autre entassant tes travaux,
 Cyclope dont la lampe éclairait l'insomnie,
@@ -1128,7 +1176,7 @@ Tu fermas tes yeux purs, sans plainte et sans effroi.
 Tes yeux fixes, ton menton net, ton front puissant,
 Solitaire dans la foule obscure, trempée
 De pleurs de deuil, de pleurs de colère et de sang,
-Par ses chefs, affamée et sublime, unissant
+Foule française, ardente, indécise, trompée Par ses chefs, affamée et sublime, unissant
 La tendresse et la haine en geste d'épopée
 Et souillant de forfaits son grand rêve innocent,
 Tu dominais tous ces pauvres gens de la tête,
@@ -1246,7 +1294,7 @@ De vendanges qui sort du pressoir salutaire! Je vous connais, et me résigne, pe
 A subir, sans en être dupe, l'amer jeu LE LUTTER
 DU: Du Destin, Janus au front double sous ses voiles, LE
 ! a Par qui la pâle Automne est du Printemps suivie,
-Par qui l'ombre des nuits fait l'éclat des étoiles, ET
+Par qui l'ombre des nuits fait l'éclat des étoiles, ET l'ombre de la Mort la splendeur de la Vie!
 
 [p. 100] le portique
 ; Deviendrai-je cette ombre horrible de moi-même
@@ -1264,7 +1312,8 @@ Vienne la Mort me prendre en plein ciel, en plein vol,
 Comme l'aigle blessé dont se ferment les ailes
 Tombe, enivrant d'azur infini ses prunelles!
 
-[p. 101] Comme le Hollandais habite un sol dompté
+[p. 101] Guérison
+Comme le Hollandais habite un sol dompté
 Dont sur l'océan même il conquit la frontière,
 Pays triste, deux fois chéri d'une âme altière,
 Chef-d''œuvre de sa force et de sa volonté,
@@ -1281,7 +1330,8 @@ Et l'amour, dans ta chair, a fait céder la mort.
 
 le portique
 
-[p. 102] Lorsque le globe vierge encore était sans maître,
+[p. 102] Le Pithécanthrope
+Lorsque le globe vierge encore était sans maître,
 Dans l'Inde, au pied des monts Siwalick, par hasard,
 Naquit un singe étrange au front large, au regard
 Empli d'un songe triste: et ce fut notre Ancêtre.
@@ -1340,7 +1390,8 @@ Et vous dites à l'Homme: « Éduque ces cohortes!
 « Si tu sais vaincre l'une, et fais l'autre assez forte,
 « Tu seras maître de la Vie et de la Mort, »
 
-[p. 105] Lorsque l'Homme aura fait, selon sa fantaisie,
+[p. 105] Euthanasie
+Lorsque l'Homme aura fait, selon sa fantaisie,
 De la vie une fête et du travail un jeu,
 Qu'il rira sur le globe antique tel qu'un dieu,
 Tu seras sa dernière idole, Euthanasie!
@@ -1441,7 +1492,8 @@ L'épi jaillit du sol, il est mûr, le voilà.
 Le poing d'un Mort tendant du blé vers la lumière,
 Qui sait si le secret du Monde n'est point? là
 
-[p. 115] Ce soir naquit un dieu, parmi les fils de Sera.
+[p. 115] L'Étoile
+Ce soir naquit un dieu, parmi les fils de Sera.
 Et mon âme t'appelle, à toi qui l'eus guidée
 Vers l'étable où dormit l'enfant de Myriem..
 Mais la nuit est sans astre et de brume inondée!
@@ -1522,7 +1574,7 @@ Plus beaux, en des jardins fraîchement reverdis? Le
 
 Ou bien, de monde en monde, enfers ou paradis,
 
-M'en irai-je, phalène aux ailes jamais closes? à
+M'en irai-je, phalène aux ailes jamais closes? Il se peut! Par instants, ma mémoire profonde
 , Évoque des aspects évanouis du monde:
 Mon œil d'enfant n'est pas le seul qui la peupla, te, se
 . Et, quand mon front est lourd d'extase inassouvie,
@@ -1534,7 +1586,7 @@ J'ai vu naître et j'ai vu mourir: c'est aussi beau!
 C'est la même blessure affreuse et qui délivre.
 Le même chant sacré, la même terreur ivre
 S'exhalent de la crèche et montent du tombeau.
-Que l'Être soulève ou jette le flambeau,
+Que l'Être nu soulève ou jette le flambeau,
 C'est la même clarté d'un dieu blanc comme givre,
 Le même geste de Quelqu'un qu'on ne peut suivre,
 Le même astre voilé dont rayonne un lambeau.
@@ -1598,7 +1650,7 @@ tions pour cet abonnement particulier sont reçues en
 naturellement aux premières inscriptions; c'est ce nu- a
 mméro d'inscription qui devient automatiquement le
 numéro du tirage réservé à chacun des souscripteurs
-a l'édition sur whatman est strictement limitée au:
+a l'édition sur whatman est strictement limitée au: nombre d'exemplaires à chaque instant souscrit.
 
 ; [p. 127] Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes. à
@@ -1619,3 +1671,5 @@ cahiers de la huitième série complète.
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués.
+
+Adresser à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée , Paris, cinquième arrondissement, toute la correspondance sans aucune exception. N'oublier pas d'indiquer dans la correspondance le numéro de l'abonnement, comme il est inscrit sur l'étiquette, avant le nom. Nous ne répondons pas des manuscrits qui nous sont envoyés; nous n'accordons aucun tour de faveur pour la lecture des manuscrits; nous ne lisons les manuscrits qu'à mesure ([ue nous en avons besoin; les œuvres que nous publions appartiemicnt aux cahiers, du seul fait de cette publication, en toute propriété littéraire, sans aucune réserve, et sans autre signilication ni contrat; les manuscrits non insérés ne sont pas rendus.

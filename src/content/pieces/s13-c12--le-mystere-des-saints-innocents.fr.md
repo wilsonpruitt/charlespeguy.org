@@ -293,7 +293,7 @@ Sera-t-il dit qu’il faut que ce soit
 Qu’il faudra que je leur offre  
 Et qu’ils ne demanderont que cela,  
 Qu’ils ne voudront que de cela.  
-Qu’ils n’auront dégoût que pour cela,  
+Qu’ils n’auront de dégoût que pour cela,  
 Sur ces souillures et sur tant d’amertumes.  
 Et sur cette mer immense d’ingratitude  
 La longue retombée d’une nuit éternelle.
@@ -354,7 +354,11 @@ Comme un grelot dans une courge vide.
 Quand on voit ce que c’est, que ce qu’il appelle ses idées.  
 Pauvre être. Je n’aime pas, dit Dieu, l’homme qui ne dort pas.
 
-Celui qui brûle, dans son lit, d’inquiétude et de fièvre.  
+Celui qui brûle, dans son lit, d’inquiétude et de fièvre.
+
+29 innocents.
+
+  
 
 [p. 30] Je suis partisan, dit Dieu, que tous les soirs on fasse son examen de conscience.  
 
@@ -698,7 +702,7 @@ Je n’aime pas celui qui sait ce que je ferai demain.
 Je n’aime pas celui qui fait le malin. L’homme fort ce n’est pas mon fort.  
 Penser au lendemain, quelle vanité. Gardez pour demain les larmes de demain.  
 
-Il y en aura toujours assez.  
+Il y en aura toujours bien assez.  
 Et ces sanglots qui vous remontent et qui vous étranglent.  
 
 [p. 42] Penser à demain, savez-vous seulement comment je ferai demain.  
@@ -1230,7 +1234,7 @@ tranquille. Croyez-vous que je vais m’amuser à faire des misères à
 
 ces pauvres enfants. Suis-je pas leur père. Et que je vais m’amuser à leur faire des surprises comme
 
-on en fait à la guerre. Est-ce que je leur fais la guerre ? Oui je leur fais la guerre, mais sait bien pourquoi.
+on en fait à la guerre. Est-ce que je leur fais la guerre ? Oui je leur fais la guerre, mais on sait bien pourquoi.
 
 57 LE MYSTÈRE C’est pour les empêcher de perdre la bataille. Je suis un honnête homme, dit Dieu. Croyez-vous que je vais m’amuser à les prendre dans
 
@@ -1720,7 +1724,7 @@ Ou dans la simple chapelle de son château de Joinville, Ce n’est pas un escla
 
 sale tremblement Aux genoux et aux pieds de quelque potentat D’Orient. C’est un homme libre et un baron français, Joinville sire de Joinville,
 
-Qui donne, qui apporte et qui fait tombera genoux Librement et pour ainsi dire et en un certain sens gra- tuitement Et un homme libre et un baron français, Joinville sire de Joinville de la comté de Champagne, Jean, sire de Joinville, sénéchal de Champagne.
+Qui donne, qui apporte et qui fait tombera à genoux Librement et pour ainsi dire et en un certain sens gra- tuitement Et un homme libre et un baron français, Joinville sire de Joinville de la comté de Champagne, Jean, sire de Joinville, sénéchal de Champagne.
 
 11 ne faut pas oublier non plus Joinville, dit Dieu. 11 [p. 80] osait reprendre même le roi. 11 me reprenait bien un peu moi-même Avec son histoire de la lèpre et des péchés mortels. Mais je leur en passe tant, je leur passe tout ce qu’ils veulent.
 
@@ -2057,7 +2061,7 @@ lèpre. Je sais ce que c’est que la lèpre. C’est moi qui l’ai faite. Je l
 
 la lèpre.
 
-84 DES SAINTS ! N N O G E N T S Et je n’ai jamais dilque les épreuves et les exercices de
+84 DES SAINTS ! N N O G E N T S Et je n’ai jamais dit dilque les épreuves et les exercices de
 
 leur vie, l’\]t les maladies et les misères de leur vie, l’^t les détresses de leur vie ce n’était rien. J’ai toujours dit au contraire et j’ai toujours pensé Et j’ai toujours pesé que ce n’était pas rien. Et il faut bien croire qu’en effet ce n’était pas rien [p. 91] Puisque mon fils a fait tant de miracles sur les malades Et puisque jai donné au roi de P’rance T)e toucher les écrouelles.
 
@@ -2135,9 +2139,9 @@ Fa quand les frères s’en furent partis,
 
 Qu’il avait fait venir s’en soient partis. Il attend qu’ils
 
-soient seuls. 11 ne veut pas Faire un semblant d’affront à un baron français), // m’appela tout seul, et me fit seoir à ses pieds et me
+soient seuls. 11 ne veut pas Faire un semblant d’affront à un baron français), // il m’appela tout seul, et me fit seoir à ses pieds et me
 
-dit : « Comment me dites-vous hier ce ? » Et je lui disque encore lui disais-je.
+dit : « Comment me dites-vous hier ce ? » Et je lui dis que encore lui disais-je.
 
 Et je, qui onques ne lui mentis ;
 
@@ -2197,7 +2201,9 @@ Libre, gratuite. L E M Y S T K R E
 
 car vous devez savoir que nulle si laide lèpre nest comme d’être en péché mortel, pour ce que Vâme qui est en péché mortel est semblable au diable ; par quoi nulle si laide lèpre ne peut être.
 
-« Et bien est vrai que quand l’homme meurt, il est guéri de la lèpre du corps ; mais quand Vhomme qui a fait le péché mortel meurt, il ne sait pas ni nest certain que Hait eu en sa vie telle repentance que Dieu lui ait pardonné : par quoi grand peur doit avoir que cette lèpre lui dure tant comme Dieu sera en paradis. Si vous prie, fit-il, tant comme je puis, que vous mettiez votre cœur à ce, pour Vamour de Dieu et de moi, que vous aimassiez mieux que tout méchef avint au corps, de lèpre et de toute maladie, que ce que le péché mortel vînt à Vàme de vous.
+«
+
+ce Et bien est vrai que quand l’homme meurt, il est guéri de la lèpre du corps ; mais quand Vhomme qui a fait le péché mortel meurt, il ne sait pas ni nest certain que il Hait eu en sa vie telle repentance que Dieu lui ait pardonné : par quoi grand peur doit avoir que cette lèpre lui dure tant comme Dieu sera en paradis. Si vous prie, fit-il, tant comme je puis, que vous mettiez votre cœur à ce, pour Vamour de Dieu et de moi, que vous aimassiez mieux que tout méchef avint au corps, de lèpre et de toute maladie, que ce que le péché mortel vînt à Vàme de vous.
 
 Quelle douceur, mon enfant, quelle fermeté dans la douceur, quelle douceur dans la fermeté.
 
@@ -2557,7 +2563,7 @@ libre,
 
 (Et il n’est pas moins chrétien). Et il n’est pas moins gratuit. 102 DES SAINTS INNOCENTS Et mon fils est mort aussi pour Joinville. A cette liberté, à cette gratuité j’ai tout sacrifié, dit
 
-Dieu, Ace goût que j’ai d’être aimé par des hommes libres, Librement, Gratuitement,
+Dieu, A Ace goût que j’ai d’être aimé par des hommes libres, Librement, Gratuitement,
 
 Par de vrais hommes, virils, adultes, fermes. Nobles, tendres, mais d’une tendresse ferme. Pour obtenir cette liberté, cette gratuité j’ai tout sacrifié, Pour créer cette liberté, cette gratuité, Pour faire jouer cette liberté, cette gratuité.
 
@@ -2795,7 +2801,7 @@ Et n’a plus aucun goût pour la santé.
 
 Ainsi sera-t-il dit que sur tant de blessures.
 
-Ils ne supporteront que la fraîcheur du baume.
+Ils ne supporteront plus que la fraîcheur du baume.
 
 Comme un blessé fiévreux.
 
@@ -3013,7 +3019,7 @@ Ses frères lui répondirent : Est-ce que vous serez notre Boi, et que nous ser
 
 [p. 124] Madame Gervaise
 
-Lorsqu’il eut rapporté ce songe à son père et à ses frères, son père lui en fit réprimande, et lui dit : Que voudrait dire ce songe que vous avez eu ? Est-ce que votre mère, vos frères et moi nous vous adorerons sur la terre ?
+Lorsqu’il eut rapporté ce songe à son père et à ses frères, son père lui en fit réprimande, et il lui dit : Que voudrait dire ce songe que vous avez eu ? Est-ce que votre mère, vos frères et moi nous vous adorerons sur la terre ?
 
 Jeannette
 
@@ -3021,7 +3027,9 @@ Ainsi ses frères étaient transportés d’envie contre lui : mais le père co
 
 Madame Gervaise
 
-// arriva alors que les frères de Joseph s’arrêtèrent it Sichem où ils faisaient paître les troupeaux de leur père.
+//
+
+Il arriva alors que les frères de Joseph s’arrêtèrent it Sichem où ils faisaient paître les troupeaux de leur père.
 
 Jeannette
 
@@ -3057,7 +3065,7 @@ Et ils se disaient l’un à l’autre : Voici notre songeur qui vient.
 
 Madame Gervaise
 
-Allons, tuons-le, et le jetions dans cette vieille citerne : nous dirons quunehéte sauvage l’a dévoré ; et après cela on verra à quoi ses songes lui auront servi.
+Allons, tuons-le, et le jetions dans cette vieille citerne : nous dirons quunehéte bête sauvage l’a dévoré ; et après cela on verra à quoi ses songes lui auront servi.
 
 118 DES SAINTS INNOCENTS
 
@@ -3073,7 +3081,9 @@ Jeannette
 
 comme donnant un renseignement, pour qu’on n’aille point s’égarer :
 
-// disait ceci dans le dessein de le tirer de leurs mains, et de le rendre à son père.
+//
+
+Il disait ceci dans le dessein de le tirer de leurs mains, et de le rendre à son père.
 
 M
 
@@ -3111,7 +3121,9 @@ Il vaut mieux le vendre…
 
 Jeannette
 
-// vaut mieux le vendre à ces Ismaélites, et ne point souiller nos mains ; car il est notre frère et notre chair.
+//
+
+Il vaut mieux le vendre à ces Ismaélites, et ne point souiller nos mains ; car il est notre frère et notre chair.
 
 comme condescendant :
 
@@ -3213,7 +3225,7 @@ Un homme avait douze fils. Or celui qu’il aimait plus que tous les autres \[Is
 
 123 L K M \\ S 1’ È H K [p. 131] tous ses autres enfants, parce quil lavAiL eu étant déjà vieux, et il lui avait fait faire une robe de plu- sieurs couleurs) celui-là même était esclave en Kgypte et il croyait qu’il était mort.
 
-Or c’est pour cela même quil eut plus tard cette grande joie.
+Or c’est pour cela même quil en eut plus tard cette grande joie.
 
 Qu’il ne pouvait pas en avoir autrement.
 
@@ -3267,7 +3279,7 @@ On mit aussi en réserve dans tout le ciel cette grande abondance de grâces.
 
 Madame Gervaise
 
-Car il y eut si grande quantité de froment, quelle égalait le sable de la mer, et quelle ne pouvait pas même se mesurer.
+Car il y eut une si grande quantité de froment, quelle égalait le sable de la mer, et quelle ne pouvait pas même se mesurer.
 
 Jeannette
 
@@ -3299,11 +3311,11 @@ grâces Pour les greniers à blé du pays éternel.
 
 Madame Gervaisb
 
-Ces sept années de fertilité d’Égypte étant donc passées.
+Ces sept années de la fertilité d’Égypte étant donc passées.
 
 Jeannette
 
-Ces trente-trois années de fertilité du cœur étant donc passées,
+Ces trente-trois années de la fertilité du cœur étant donc passées,
 
 Madame Gervaisb
 
@@ -3343,7 +3355,7 @@ M
 
 ADAME UERVAISE
 
-Mais il leur dit : Allez trouver Joseph, Et faites tout ce quil vous dira.
+Mais il leur dit : A Allez trouver Joseph, Et faites tout ce quil vous dira.
 
 IEAN NETTE
 
@@ -3473,6 +3485,8 @@ Si vous venez ici dans un esprit de paix, que /’un de vos frères demeure lié
 
 et amenez-moi le dernier de vos frères, afin que Je puisse reconnaître si ce que vous dites est véritable, et que vous ne mouriez point. Ils firent ce qu’il leur avait ordonné.
 
+Jeannette
+
 Et ils se disaient l’un à l’autre : C’est Justement que nous souffrons tout ceci, parce que nous avons péché contre notre frère, et que voyant la douleur de son âme lorsquilnoas priait, nous ne V écoutâmes point : cest pour cela que nous sommes tombés dans cette affliction.
 
 Madame Gervaise
@@ -3519,7 +3533,7 @@ Après avoir ainsi parlé, comme ils jetaient leur hlé hors de leurs sacs, ils 
 
 Jeannette
 
-Alors Jacob, leur père, leur dit :
+A Alors Jacob, leur père, leur dit :
 
 Vous m’avez réduit à être sans enfants. Joseph n’est 136 DES SAINTS INNOCENTS [p. 144] plus au monde, Siméon est en prison, et vous voulez ni enlever Benjamin. Tous ces maux sont retombés sur moi.
 
@@ -3575,7 +3589,7 @@ Je prie mon Dieu le tout-puissant de 7)ous le rendre favorable, qu’il renvoyé
 
 Madame Gervaise
 
-Ils prirent donc avec eux les présents, et le double de l’argent, avec Benjamin ; et étantparlis ils arrivèrent en Égypte, où ils se présentèrent devant Joseph.
+Ils prirent donc avec eux les présents, et le double de l’argent, avec Benjamin ; et étantparlis partis ils arrivèrent en Égypte, où ils se présentèrent devant Joseph.
 
 Jeannette
 
@@ -3615,7 +3629,9 @@ Joseph étant donc entré dans sa maison, ils lui offrirent leurs présents qu�
 
 Jeannette
 
-// les salua aussi, en leur faisant bon visage, et il leur demanda : Votre père, ce vieillard dont vous m’aviez parlé, vit-il encore ? Se porte-t-il bien ?
+//
+
+Il les salua aussi, en leur faisant bon visage, et il leur demanda : Votre père, ce vieillard dont vous m’aviez parlé, vit-il encore ? Se porte-t-il bien ?
 
 Madame Gervaise
 
@@ -3655,7 +3671,7 @@ Et dès le malin on les laissa aller avec leurs ânes.
 
 Lorsqu’ils furent sortis de la ville, comme ils n’avaient fait encore que peu de chemin, Joseph appela l’Inten- dant de sa maison, et lui dit : Courez vile après ces gens ; arrêtez-les, et leur dites : Pourquoi avez-vous rendu le mal pour le bien ?
 
-Lacoupeque vous avez dérobée, est celle dans laquelle mon Seigneur boit, et dont il se sert’ pour deviner. Vous avez fait une très méchante action.
+La coupe que vous avez dérobée, est celle dans laquelle mon Seigneur boit, et dont il se sert’ pour deviner. Vous avez fait une très méchante action.
 
 L’Intendant fit ce qui lui avait été commandé ; et les ayant arrêtés, il leur dit tout ce qu’il lui avait été ordonné de leur dire.
 
@@ -3699,7 +3715,7 @@ Jeannette Juda se présenta le premier avec ses frères devant
 
 [p. 153] Joseph, (fui n était pas encore sorti du lieu où il était : et ils se prosternèrent tous ensemble à terre devant lui.
 
-Mj
+Madame Gervaise
 
 Joseph leur dit : Pourquoi avez-vous agi ainsi ? Ignorez- vous quil ny a personne qui ni égale dans la science de deviner les choses cachées ?
 
@@ -3721,7 +3737,7 @@ Juda Rapprochant alors plus près de Joseph lui dit avec assurance : Mon Seigne
 
 mon Seigneur. Vous avez demandé d’ abord à vos servi- teurs : Avez-vous encore votre père ou quelque autre frère ?
 
-Et nous vous avons répondu, mon Seigneur : Nous avons un père qui est vieux, et un jeune frère qu’il a eu dans sa vieillesse, dont le frère qui était né de la même n\èreest mort : il ne reste plus que celui-là, et son père Vaime tendrement.
+Et nous vous avons répondu, mon Seigneur : Nous avons un père qui est vieux, et un jeune frère qu’il a eu dans sa vieillesse, dont le frère qui était né de la même mère n\èreest mort : il ne reste plus que celui-là, et son père Vaime tendrement.
 
 Vous dites alors à vos serviteurs : Amenez-le moi, Je serai bien aise de le voir.
 
@@ -3831,13 +3847,17 @@ Les enfants d’Israël firent ce qui leur avait été ordonné. Et Joseph leur 
 
 // commanda, aussi que ion donnai deux robes à chacun de ses frères ; mais il en donna cinq des plus belles à Benjamin, et trois cents pièces d’argent.
 
-Il envoya autant d’argent et de robes pour son père, avec dix ânes chargés de tout ce qu’il y avait déplus précieux dans i Égypte, et autant d’ânesses qui por- taient du blé et du pain pour le chemin.
+Il envoya autant d’argent et de robes pour son père, avec dix ânes chargés de tout ce qu’il y avait de déplus précieux dans i Égypte, et autant d’ânesses qui por- taient du blé et du pain pour le chemin.
 
 Madame Gervaise
 
-// renvoya donc ses frères, et leur dit en partant : Ne vous mettez point en colère pendant le chemin.
+//
+
+Il renvoya donc ses frères, et leur dit en partant : Ne vous mettez point en colère pendant le chemin.
 
 Ils vinrent donc de l’Égypte au pays de Chanaan vers Jacob leur père.
+
+Jeannette
 
 Et ils lui dirent cette nouvelle ; Votre fils Joseph est vivant et commande dans toute la terre d’Égypte. Ce que Jacob ayant entendu, il se réveilla comme d’un profond sommeil, et cependant il ne pouvait croire ce qu’ils lui disaient.
 
@@ -3891,7 +3911,7 @@ Madame Gervaise
 
 Joseph dit à ses frères, et à toute la maison de son père : Je m’en vais dire à Pharaon, que mes frères et tous ceux de la maison de mon père sont venus me trouver de la terre de Chanaan où ils demeuraient :
 
-que ce sont des pasteurs de brebis qui s’occupent à nourrir des troupeaux, et qu’ils ont amené avec eux leurs brebis, leurs bœufs et tout ce qu’ils pouvaient
+que ce sont des pasteurs de brebis qui s’occupent à nourrir des troupeaux, et qu’ils ont amené avec eux leurs brebis, leurs bœufs et tout ce qu’ils pouvaient avoir.
 
 Et lorsque Pharaon vous fera venir, et vous demandera : Quelle est votre occupation ?
 
@@ -4367,7 +4387,7 @@ Puisqu’il est donné à tout homme d’avoir été Un jeune enfant laiteux.
 
 Puisqu’il a été donné à tout homme cette bénédiction. Cette grâce unique.
 
-Elle royaume du ciel n’est pas à un moindre prix.
+Et Elle royaume du ciel n’est pas à un moindre prix.
 
 A un autre prix.
 
@@ -4820,7 +4840,7 @@ Et le menu peuple de France et les autres barons fran- çais.
 
 [p. 201] Singulière Égypte, dit Dieu, singulière destinée de cette
 
-Égypte temporelle. Haute et triple destinée. On y fit trois voyages. Une fuite. Une fuite. Une croisade. Une entrée. Une retraite. Une croisade. Un enfant vendu. Un enfant en fuite. Un roi en croisade. Un ministre du roi. Un roi surson âne. Un roi en prison. théâtre d’Égypte, on y a joué trois fois.
+Égypte temporelle. Haute et triple destinée. On y fit trois voyages. Une fuite. Une fuite. Une croisade. Une entrée. Une retraite. Une croisade. Un enfant vendu. Un enfant en fuite. Un roi en croisade. Un ministre du roi. Un roi surson un âne. Un roi en prison. théâtre d’Égypte, on y a joué trois fois.
 
 Une fois avant. Une fois pendant. Une fois après.
 
@@ -4828,7 +4848,7 @@ Longue destinée temporelle, dit Dieu, patience tempo- relle, en vérité cette 
 
 Les pas ont marché dans les pas, dit Dieu, le talon juste dans le talon et les pieds ont retrouvé leur propre trace.
 
-C’est un pays de désert, dit Dieu, du moins on ledit.
+C’est un pays de désert, dit Dieu, du moins on le ledit.
 
 Ou plutôt c’est une grasse vallée longue toute bordée, toute entourée de déserts et l’on n’y accède point autrement que par le désert et le sable.
 
@@ -4908,7 +4928,7 @@ l’ancienne loi Que fut cette naissance et cette enfance et ce commen- cement d
 
 197 LE MYSTÈRE
 
-[p. 205] lerre antique, terre d’Éj^ypte tu parais dormir tu as été visitée trois fois.
+[p. 205] lerre antique, terre d’Éj^ypte tu parais dormir mais tu as été visitée trois fois.
 
 Et la première fois c’était le Juste. Et la troisième fois c’était le Saint.
 
@@ -4922,7 +4942,7 @@ Et la troisième fois c’était le roi de Chrétienté.
 
 Mais la deuxième fois, qui était-ce, rex Judaeorum,
 
-sinon à la fois le roi des Juifs Elle roi de Chrétienté.
+sinon à la fois le roi des Juifs Et Elle roi de Chrétienté.
 
 Terre antique, terre d’I'^gypte tu parais endormie, mais
 
@@ -5334,17 +5354,19 @@ quemilaines pour les enfants. Portant des sabres qui étaient comme des grands c
 
 Une clameur. Des cris. Des dents. Des regards luisants. Des femmes qui fuyaient, des femmes qui mordaient Gomme elles mordent toujours quand elles ne sont pas
 
-les plus fortes. Et il n’y eut plus dans le sang et dans le lait Qu’une grande jonchée de corps morts Un cimetière de poupons et de jeunes femmes juives. \\ous savez, dit Dieu, ce que nous en avons fait. Gesyeux qui s’étaient à peine ouverts à la lumière du
+les plus fortes. Et il n’y eut plus dans le sang et dans le lait Qu’une grande jonchée de corps morts Un cimetière de poupons et de jeunes femmes juives. \\ous savez, dit Dieu, ce que nous en avons fait. Ces Gesyeux qui s’étaient à peine ouverts à la lumière du
 
 soleil charnel. Pour éternellement furent clos à la lumière du soleil
 
-charnel Gesyeux qui s’étaient à peine ouverts à la lumière du
+charnel Ces Gesyeux qui s’étaient à peine ouverts à la lumière du
 
 soleil terrestre Pour éternellement furent clos à la lumière du soleil
 
 terrestre, (^es yeux qui s’étaient à peine ouverts à la lumière du
 
 soleil temporel Pour éternellement furent clos à la lumière du soleil
+
+temporel.
 
 [p. 225] temporel. Ges regards qui étaient à peine montés vers le jour et
 
@@ -5412,7 +5434,7 @@ nom de mon lils, Eux seuls aussi ne portent point aux commissures des
 
 lèvres l’ineffaçable pli, Ce pli de l’infortune et de l’ingratitude Et d’une amertume qui ne sera jamais rassasiée. Or si
 
-nous avons fait d’eux ce que vous voyez, dit Dieu, [p. 227] Il yen a sept raisons que je veux bien vous dire.
+nous avons fait d’eux ce que vous voyez, dit Dieu, [p. 227] Il y yen a sept raisons que je veux bien vous dire.
 
 •219 I. E MYSTÈRE
 
@@ -5566,7 +5588,7 @@ Il n’avait point encore aux commissures des paupières sa ride, le pli des lar
 
 225 [p. 233] innocents — 15
 
-11 n’avait point encore aux commissures de le pli de ne pouvoir point oublier.
+11 n’avait point encore aux commissures de la mémoire le pli de ne pouvoir point oublier.
 
 Il ignorait encore, comme homme il ignorait les vicis- situdes. 11 ignorait, comme homme il ignorait ce qui laissera
 
@@ -5636,7 +5658,7 @@ Immaculés dans la voie ainsi Jean les a vus
 
 Sur la montagne de Sion
 
-228 DES SAINTS INNOCENTS [p. 236] Autour de V Agneau debout. Il n’y en a que pour eux.
+228 DES SAINTS INNOCENTS [p. 236] Autour de V Agneau debout. Et Il n’y en a que pour eux.
 
 Ceux-ci suivent V Agneau partout oii il ira. (Les plus grands saints ne le suivent apparemment pas
 
@@ -5728,7 +5750,7 @@ se réjouissent. Le dimanche de la Passion n’est que pour eux, parce
 
 qu’ils furent la première Passion. Le dimanche des Rameaux n’est que pour eux, parce
 
-qu’ils sont le rameau même quia porté tant de fruits. Et le dimanche du jour de Pâques n’est que pour eux,
+qu’ils sont le rameau même quia a porté tant de fruits. Et le dimanche du jour de Pâques n’est que pour eux,
 
 parce qu’ils sont ressuscites. Ils sont la fleur de l’aubépine qui fleurit pendant la
 

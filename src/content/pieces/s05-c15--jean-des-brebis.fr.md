@@ -268,12 +268,10 @@ chemise entr'ouvert laissait voir son encolure terrible
 et sa poitrine velue, ruisselante de sueur. Il portait aux
 oreilles des boucles d'or, et sa barbe sale, toute grise
 de poussière, retombait comme une broussaille sur sa
-blouse, dont le devant, enduit de crasse, avait une rigidité de carton. On le craignait, mais on ne le respectait pas, bien qu'il fût riche, car c'était un soiffard
+blouse, dont le devant, enduit de crasse, avait une rigidité de carton. On le craignait, mais on ne le respectait pas, bien (lu qu'il fût riche, car c'était un soiffard
 sans pareil, et comme il se soûlait avec ses domestiques, quand il avait bu il ne savait pas tenir son
 
-rang, si bien que ses gens le relevaient des fumiers où
-
-le livre de la misère
+rang, si bien que ses gens le relevaient des fumiers où il se vautrait et le livre de la misère
 [p. 18] mettaient au lit, tout en lui administrant des horions
 et des bourrades familières.
 
@@ -404,6 +402,8 @@ le long de ses flancs, mal retenus par son étreinte généreuse et imprévoyant
 un cartouche se balançait dans le vide, orné par la
 plume de l'instituteur de lettres d'une fantaisie extravagante, et l'on pouvait lire ces mots à travers les arabesques d'une bâtarde terriblement compliquée:
 
+Honneur au Comice:
+
 Honneur à l'Industrie et au Commerce
 et à l'Agriculture!
 
@@ -524,7 +524,7 @@ tables chargées de bocks. D'autres fois les ménagères
 l'employaient, sur le marché, à porter des sacs de
 pommes de terre. Il curait les fosses à purin, enterrait
 les bêtes mortes, faisait toute sorte de besognes un peu
-viles, qu'on n'aurait pas demander à d'honnêtes
+viles, qu'on n'aurait pas osé demander à d'honnêtes
 gens, et quoiqu'il fût bon et serviable, tout le monde
 prenait envers lui un air de familiarité bourrue, où entrait beaucoup de mépris. Lui laissait dire et comme il
 était intelligent, il ne se gênait pas pour donner son avis
@@ -696,7 +696,7 @@ et la Meuse, — qui n'était plus qu'une grande chose
 [p. 30] mouvante dans les ténèbres, — les reflétait une à une,
 comme jalouse de les emporter dans son eau, traînant
 à sa surface enténébrée, parmi les roseaux vibrants et
-les saules mystérieux, leur reflet d'argent qui se déformait, s'allongeait, se tordait comme un frisson de
+les saules mystérieux, leur reflet d'argent qui se déformait, s'allongeait, se tordait comme un frisson de métal.
 
 Dans le village tout dormait. Une porte s'ouvrit, laissant filtrer dans la nuit la trouée rouge d'une lampe,
 projetant sur le mur l'ombre gigantesque d'un homme
@@ -942,9 +942,7 @@ qui leur monta tout de suite au cerveau, habitués qu'ils
 Le vieux devint subitement loquace, lancé dans un
 discours qui n'en finissait pas, comme s'il avait voulu
 se soulager en exprimant des choses qu'il avait dû
-refouler en lui au long des semaines:
-
-marcher la tête haute, vu que j'ai point fait mal à personne, ni causé tort d'un sou à âme qui vive. Pourtant
+refouler en lui au long des semaines: Voilà, c'est ça, je peux le dire à to xt le monde et marcher la tête haute, vu que j'ai point fait mal à personne, ni causé tort d'un sou à âme qui vive. Pourtant
 j'ai eu de la misère et des peines. J'suis gueux comme
 Job et j'ai traîné la galère toute ma vie, ça je peux bien
 le dire, mais quand j'ai bu et mangé quelque part, j'ai
@@ -1171,7 +1169,7 @@ cœur vivait comme un regret tenace.
 Un remous de la foule les jeta à l'entrée de la
 prairie; des bouffées de vent leur apportaient les sons
 
-cuivrés d'une musique qui venait parles rues du village.
+cuivrés d'une musique qui venait par les rues du village.
 Enfin la lyre meusienne apparut, dans une flambée de
 soleil, qui faisait étinceler les cuivres des instruments,
 sous le flottement d'une bannière brodée d'or, chargée
@@ -1266,7 +1264,7 @@ par l'effet de la chaleur que du vin bu, s'était faufilé
 au premier rang et, quand son héros passa, il cria de
 toutes ses forces, dressant sa taille difforme, et jetant en
 l'air son vieux feutre troué, ramassé dans le ruisseau,
-il cria de toutes ses forces:
+il cria de toutes ses forces: Vive Mitouret! vive not' député!
 
 Le député sourit, se rengorgea et passa.
 
@@ -2628,7 +2626,7 @@ Le maire coupa court:
 
 — Allons, vous ferez le nécessaire pour qu'on enterre
 cet enfant. Vous passerez chez Victor le charron et vous
-lui direz de faire une boîte. coûtera encore de l'arle livre de la misère
+lui direz de faire une boîte. Ça coûtera encore de l'arle livre de la misère
 [p. 90] gent à la commune. C'est tout ce qu'on a à gagner avec
 cette engeance.
 
@@ -3372,7 +3370,7 @@ vieille était si résolue, qu'elle ne demanda pas d'explication.
 
 On se mit à table: la Thibaude s'adressant à l'homme
 
-— Allons, asseyez-vous. Vous mangerez toujours
+— l'invita Allons, asseyez-vous. Vous mangerez toujours
 bien une assiettée de soupe avec nous.
 
 L'homme accepta sans mot dire: il alla s'asseoir tout
@@ -3474,7 +3472,7 @@ sur le saint frusquin, une fois qu'ils étaient seuls!
 Une fois partis, cours après. Ni vu ni connu, j't'embrouille.
 
 La voix de la vieille montait dans le silence, aigre,
-méchante,
+méchante, rancunière.
 
 Placide et doux, l'homme baissait la tête et tendait le
 
@@ -3631,8 +3629,7 @@ d'un mur une bestiole voltigeante et minuscule.
 
 Ses yeux étaient pleins de grosses larmes. — C'était
 ce moment-là qu'un malin choisissait, pour se permettre
-une allusion plaisante au rengagement inévitable de
-On lui demandait négligemment si le four était tombé
+une allusion plaisante au rengagement inévitable de Jean Deloison, futur « biscuité », aspirant a rempilé ». On lui demandait négligemment si le four était tombé
 
 dans sa maison, ou si un poil lui était poussé dans le
 creux de la main, maintenant qu'il ne voulait plus en
@@ -3738,8 +3735,7 @@ traversait lentement le ciel d'un bleu vif, cru et rigoureux, et quand il descen
 frisson vous passait le long de l'échine, rien qu'à
 regarder le couchant clair.
 
-La nuit, le froid était terrible, sous la pureté du ciel
-d'étoiles.
+La nuit, le froid était terrible, sous la pureté du ciel fourmillant d'étoiles.
 
 Tous les jours on relevait des sentinelles gelées, raidies, la moustache blanche de glaçons, tenant entre
 leurs mains crispées le mousqueton, dont les garnitures
@@ -3862,7 +3858,7 @@ derrière un fourré d'épines, où la pluie sonnait sur des
 amoncellements de feuilles mortes. Tout à coup il avait
 senti un mauvais frisson traverser sa chair; ses dents
 s'étaient mises à claquer, et ç'avait été en lui un froid
-de glace, si aigu et si profond, que rien n'aurait pu le
+de glace, si aigu et si profond, que rien n'aurait pu le réchauffer.
 
 Comme il était très simple et très doux, il se consolait avec des mots qu'il prononçait à haute voix:
 « Cochon métier! la classe! Vivement le départ! »
@@ -4017,12 +4013,12 @@ un ressort, il pourfendait un ennemi imaginaire.
 On croyait à une plaisanterie, une de ces bonnes
 blagues qui lui étaient familières:
 
-— Ah! le sacré Bouif! voilà qui s'amusait à l'escrime à la baïonnette, comme font les « fantabosses ».
+— Ah! le sacré Bouif! le voilà qui s'amusait à l'escrime à la baïonnette, comme font les « fantabosses ».
 
 Mais le son de sa voix rauque, lointaine, hallucinée
 nous détrompa.
 
-— Volte-face à droite, volte-face à gauche!
+— Il gueulait Volte-face à droite, volte-face à gauche!
 
 armes, v'là l'ennemi! Au secours nom de Dieu, v'là les
 Attrape,
@@ -4500,7 +4496,7 @@ de sapin.
 
 Il était au large, dans cette bière faite à la hâte. Il y
 vacillait, il y glissait, selon les mouvements de notre
-marche
+marche cahotée.
 
 Comme je crois l'entendre encore, ce bruit sinistre, à
 de certaines heures...
@@ -4972,7 +4968,7 @@ dans l'ombre envahissante.
 
 Tout à coup, Marquemal poussa une exclamation
 
-— Bon sang, Trompion, regarde donc! Y a des
+— étouffée Bon sang, Trompion, regarde donc! Y a des
 carpes grosses comme des bourriques.
 
 Il avait des yeux de chat, ce Marquemal, des yeux
@@ -5025,7 +5021,7 @@ Alors Marquemal dit:
 
 — Y a pas mèche.
 
-Et le Trompion répondit:
+Et le Trompion répondit: Décampons.
 
 Ils reprirent leur marche le long de la rivière, dont la
 coulée pâle venait de l'horizon, coupée parfois, sur les
@@ -5560,7 +5556,7 @@ Alors l'homme de garde qui flânait dans le poste,
 [p. 191] occupé à déchiffrer les pancartes qui ornent les murs,
 aflirma :
 
-plus d'une demi-heure. Y s'tirait des flûtes, rapport à
+— Y a pas de pétard. J'ai vu Cri-Cri repasser depuis plus d'une demi-heure. Y s'tirait des flûtes, rapport à
 sa bourgeoise qui doit l'attendre.
 
 Joachim, délivré de sa crainte, déclara au Bagnard:
@@ -5954,8 +5950,7 @@ d'un supérieur.
 [p. 202] Puis, la main portée à la visière du képi, esquissant
 un vague salut, il bredouilla une excuse, et sortit:
 
-Alors le sentiment du ridicule lui vint, très net:
-rougit, haussa les épaules. Il entendait l'officier qui se
+Alors le sentiment du ridicule lui vint, très net: il rougit, haussa les épaules. Il entendait l'officier qui se
 rhabillait derrière lui, à la hâte; des froissements
 d'étoffes glissaient, rapides et maladroits. Puis le lieutenant passa devant Cri-Cri, sans dire mot, correct, une
 badine à la main. Il se coula sans bruit le long des murs
@@ -5989,7 +5984,7 @@ regard curieux sa flânerie nonchalante, le long des
 jardins lui causèrent une sorte de stupeur, comme s'ils
 avaient marché sur la tête.
 
-vivait dans un cauchemar, promenant autour de lui
+Il vivait dans un cauchemar, promenant autour de lui
 des regards d'halluciné. Et il s'attendait à chaque
 instant à voir les maisons tournoyer dans une ronde
 fantastique, les monts lointains se rapprocher et se
@@ -6209,6 +6204,8 @@ air froid, au milieu de la lassitude générale. Ils tombent
 tout de suite dans l'indifférence, comme au fond d'un
 trou, ils s'y traînent, ils y engluent leurs ailes.
 
+Une, deux! Une, deux!
+
 Un homme se tient sur le bord de la route. C'est le
 brosseur du capitaine. Venu au devant de la troupe
 pour affaire importante, il tend à son « patron » un pli
@@ -6232,6 +6229,8 @@ ont mal compris se penchent vers leur voisin et se font
 répéter la chose. Et cette rumeur collective est si vivante et si joyeuse, qu'elle transforme en un instant le
 morne cheminement de la troupe lasse en une marche
 alerte et cadencée.
+
+Une, deux! Une, deux!
 
 Ça y est! On est débarrassé de Cri-Cri! Son affaire
 s'étant ébruitée, on l'a changé de bataillon, en attendant

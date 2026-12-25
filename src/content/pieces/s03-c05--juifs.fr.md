@@ -370,8 +370,7 @@ trop perfide de conclure au « millionnariat » de
 tous leurs coreligionnaires. J'ai sous les yeux une
 statistique intéressante établie par M. Louis Durieu dans un article sur Le Prolétariat juif en
 Algérie (1), et j'y remarque, par exemple, qu' « à
-Constantine, sur 1.249 ménages, on en compte
-aisés, en considérant comme tels ceux où l'on peut
+Constantine, sur 1.249 ménages, on en compte 208 aisés, en considérant comme tels ceux où l'on peut
 dépenser un franc par jour et par personne. Il y a
 1.016 ménages d'une indigence extrême, 364 seulement sont secourus, 717 ont pour logis un bouge
 recevant le jour par la porte seulement; les privilégiés, c'est-à-dire ceux qui sont assistés, reçoivent
@@ -1244,7 +1243,7 @@ Il arrivera, prolétaires des champs et des villes,
 quand vous le voudrez, quand une minorité énergique
 se trouvera parmi vous qui le voudra résolument.
 NOS INTÉRÊTS EN CHINE
-Ouvrier français, les journaux et les gens bien pen-
+Ouvrier français, les journaux et les gens bien pensants te diront
 — Allons en Chine; obligeons les Chinois à nous
 laisser construire chez eux des voies ferrées, et exploiter
 leurs mines. Plus nous introduirons en Chine de
@@ -1909,6 +1908,11 @@ amicale si heureusement instituée entre nos deux
 administrations n'eût pas comme un reflet parmi nos
 amis communs.
 Je demeure :
+
+Votre abonné
+
+Charles Péguy
+
 Nous publierons dans un prochain cahier la réponse
 ouverte que j'ai reçue de M. Gharles Guieysse à la
 3 » distinction que j'ai reconnue entre l'enseignement

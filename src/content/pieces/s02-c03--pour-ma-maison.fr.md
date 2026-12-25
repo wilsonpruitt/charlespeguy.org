@@ -100,7 +100,7 @@ détruit la cohésion de la société française, s'applaudissant de tout ce qui
 patrie. » À ces paroles ignorantes ou menteuses,
 opposons la réalité des vouloirs socialistes
 M. Georges Renard propose, entre autres, le
-« 1° Fonder des journaux qui ne seraient plus
+« remède suivant 1° Fonder des journaux qui ne seraient plus
 aux mains d'un financier ou d'actionnaires anonymes, mais qui, soutenus par les cotisations régu-
 
 (1) Il y a un intérêt à relire ce que tout le monde écrivait de

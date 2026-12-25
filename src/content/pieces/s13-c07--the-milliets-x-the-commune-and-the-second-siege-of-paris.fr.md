@@ -16,7 +16,7 @@ et le second siège de Paris
 
 Les ruraux. — Premières manifestations. — Les canons de la Garde nationale. — Le Comité Central. — Le 18 mars, proclamation de la Commune. — Les droits de Paris. — Sortie du 3 avril. — Mort de Flourens. — Premiers succès de Dombrowski. — Réformes: l'Assistance publique, les Finances, le Travail, la Fédération des artistes, l'Enseignement. — Les délégués à la Guerre.
 
-L'Assemblée de Bordeaux fut élue sous l'œil des Prussiens, alors que la province mal informée et trop crédule ajoutait foi aux calomnies des monarchistes. Ceux-ci représentaient les Parisiens comme des fanfarons et des traîtres, qui avaient voulu livrer la ville le 31 Octobre.
+L'Assemblée de Bordeaux fut élue sous l'œil des Prussiens, alors que la province mal informée et trop crédule ajoutait foi aux calomnies des monarchistes. Ceux-ci représentaient les Parisiens comme des fanfarons et des traîtres, qui avaient voulu livrer la ville dès le 31 Octobre.
 
 A Paris, au contraire, on croyait la province animée de l'ardent patriotisme que Gambetta avait cherché à lui inspirer; on la supposait prête à tous les sacrifices pour continuer la lutte.
 
@@ -26,7 +26,7 @@ avions porté en tête de liste: Garibaldi, Victor Hugo, Louis Blanc, Gambetta, 
 
 L'aberration des ruraux semble aujourd'hui inconcevable; ils nommèrent Trochu, d'Aurelle et leurs pareils. Évidemment ils ne les connaissaient pas.
 
-Trois cent cinquante députés républicains, résolus à continuer la guerre, furent envoyés à l'Assemblée, contre quatre cents réactionnaires, qui avaient promis d'y mettre fin. Et pourtant, même parmi les électeurs les plus affamés de paix, bien peu avaient l'intention d'appeler au pouvoir un empereur ou un roi.
+Trois cent cinquante députés républicains, résolus à continuer la guerre, furent envoyés à l'Assemblée, contre quatre cents réactionnaires, qui avaient promis d'y mettre fin. Et pourtant, même parmi les électeurs les plus affamés de paix, bien peu avaient eu l'intention d'appeler au pouvoir un empereur ou un roi.
 
 Bonapartistes et royalistes coalisés allaient profiter de ce malentendu pour essayer de renverser la République.
 
@@ -34,7 +34,7 @@ Ils étaient dupes des mots ces républicains modérés qui crurent défendre le
 
 Par son empressement à accepter toutes les conditions du vainqueur, l'Assemblée de Bordeaux manifesta un manque de dignité qui n'était, hélas! que l'écho des sentiments de la majorité des Français. Il semble que les ruraux eussent perdu la notion de l'honneur. À qui fera-t-on croire qu'un pays comme la France aurait être subjugué, si la nation tout entière s'était soulevée dans un élan unanime d'indignation patriotique? Émasculés par une longue servitude, et n'ayant plus d'autre
 
-idéal qu'entasser des écus, des lâches ont voulu la paix à tout prix, la paix honteuse. Ce sont de dures vérités qu'il faut dire.
+idéal qu'entasser des écus, des lâches ont voulu la paix à tout prix, la paix honteuse. Ce sont là de dures vérités qu'il faut dire.
 
 La haine contre Paris se traduisit aussitôt par d'insolentes provocations. Pour gouverneur on nous envoya Vinoy, complice du coup d'État de décembre, signataire de la capitulation. Et qui va-t-on nous imposer comme général en chef de la garde nationale? — D'Aurelle de Paladine, le dévot et pusillanime bonapartiste que Gambetta avait trop tardivement destitué!
 
@@ -121,6 +121,8 @@ Le 18 mars, les soldats de ligne chargés de cette opération fraternisaient ave
 
 Moins prudent, le général Lecomte commande une décharge sur la foule, mais ses soldats le renversent à coups de crosse; il est livré aux gardes nationaux qui l'emmènent prisonnier. Clément Thomas, vieillard
 
+(1) Arthur Arnould.
+
 [p. 22] à barbe blanche, que son amitié pour Trochu avait rendu impopulaire, allait de groupe en groupe d'un air affairé. « Il est reconnu, il est saisi et jeté dans le même corps de garde que le général Lecomte... Les malheureux, conduits dans un jardin, furent collés contre la muraille et tombèrent foudroyés, l'ex-général en chef de la garde nationale par dix balles de gardes nationaux, le général Lecomte par les balles de ses soldats. » (1)
 
 Thiers et le gouvernement tout entier furent affolés de terreur, les forts furent abandonnés et, si le Comité central se fût immédiatement emparé du Mont-Valérien, la victoire lui eût peut-être été assurée. C'est dans de pareilles circonstances que la promptitude de coup d'œil décide du succès. La panique gagna deux ou trois cent mille citoyens. Thiers se crut fort habile en donnant à tous les fonctionnaires l'ordre de venir le rejoindre à Versailles. La « capitale décapitalisée » se trouva privée subitement de toute administration. Funeste et irréparable bévue. Thiers ne connaissait pas les ressources de l'esprit parisien.
@@ -180,7 +182,7 @@ Thiers n'en écrivit pas moins à l'archevêque de Paris pris comme otage: « Ja
 
 Flourens essaya vainement de rallier ses troupes... Abandonné par elles, il ne se résignait pas à se retirer. (1)
 
-Il descendit de cheval et suivit tristement le rivage de la Seine, ne répondant pas à Cipriani, son ancien camarade en Crète, jeune et vaillant Italien prêt à toutes les audaces et qui le conjurait de se réserver. Las et découragé, Flourens se coucha sur la berge et s'endormit. Cipriani avisa une maisonnette; Flourens l'y suivit, déposa son sabre et se jeta sur le lit. Un individu envoyé en reconnaissance les dénonça et une quarantaine de gendarmes cernèrent la maison. Cipriani veut se défendre, il est assommé. Flourens reconnu à une dépêche trouvée sur lui, est conduit sur le bord de la Seine où il se tient debout, tête nue, bras croisés. Un capitaine de gendarmerie, Desmarets, accouru à cheval, hurle: « C'est vous, Flourens, qui tirez sur mes gendarmes! » et se redressant sur les étriers, lui fend le crâne d'un coup de sabre furieux.
+Il descendit de cheval et suivit tristement le rivage de la Seine, ne répondant pas à Cipriani, son ancien camarade en Crète, jeune et vaillant Italien prêt à toutes les nobles audaces et qui le conjurait de se réserver. Las et découragé, Flourens se coucha sur la berge et s'endormit. Cipriani avisa une maisonnette; Flourens l'y suivit, déposa son sabre et se jeta sur le lit. Un individu envoyé en reconnaissance les dénonça et une quarantaine de gendarmes cernèrent la maison. Cipriani veut se défendre, il est assommé. Flourens reconnu à une dépêche trouvée sur lui, est conduit sur le bord de la Seine où il se tient debout, tête nue, bras croisés. Un capitaine de gendarmerie, Desmarets, accouru à cheval, hurle: « C'est vous, Flourens, qui tirez sur mes gendarmes! » et se redressant sur les étriers, lui fend le crâne d'un coup de sabre furieux.
 
 « Cipriani, encore vivant, fut jeté avec le mort dans un petit tombereau de fumier et roulé à Versailles. Ainsi finit ce bon chevalier errant que la Révolution aima. » Salomon, même quand ils se trompent, ceux qui savent mourir pour une idée.
 
@@ -200,7 +202,11 @@ Rien n'était noble comme ce vieillard altéré de justice, dévoué au peuple s
 
 Le 6 avril, les Versaillais s'avancèrent jusqu'à l'ancien parc de Neuilly. Bergeret qui s'était fait fort de conserver cette position fut remplacé par Dombrowski, officier polonais dont Garibaldi avait apprécié la valeur à l'armée des Vosges. Delescluze et Vaillant firent accepter le nouveau général. — « Les Fédérés de Neuilly virent un jeune homme, de petite taille, à l'uniforme modeste, (2) inspecter les avant-postes, au pas, sous la fusillade. Au lieu de la furia française, d'entrain et d'éclat, la bravoure froide et comme inconsciente du Slave. Ils quelques heures, le nouveau chef eut conquis son monde. L'officier se révéla bientôt. Le 9, pendant la nuit, avec deux bataillons de Montmartre, Dombrowski, accompagné de Vermorel, surprit les Versaillais dans Asnières, les en chassa, s'empara de leurs pièces; puis, du chemin de fer, avec les wagons blindés, il canonna de flanc Courbevoie et le pont de Neuilly. Son frère enleva le château de Bécon qui commande la route d'Asnières. Vinoy ayant voulu reprendre cette position dans la nuit du 12, ses hommes repoussés s'enfuirent jusqu'à Courbevoie. » (3)
 
+(1) Lissagaray.
+
 (2) Cette simplicité contrastait avec le luxe de dorures qui avaient rendu ridicules Bergeret et son état-major.
+
+(3) Lissagaray, page 204.
 
 [p. 30] L'énergie de la garde nationale pendant le second siège de Paris, dans cette lutte follement disproportionnée, est la réfutation la plus éclatante des reproches dédaigneux de Trochu et de Vinoy, la preuve d'un courage que des chefs incapables n'avaient pas employer contre les cuvalisseurs. Mais c'est étrangement intervertir les rôles et fausser la vérité que de rejeter sur Paris la responsabilité du sang versé. En Russie, quand les prisonniers politiques sont injustement maltraités, ils se laissent mourir de faim, et, comme leurs geôliers sont des hommes, ils sont pris de pitié. Ce sentiment-là était inconnu aux ennemis de la République.
 
@@ -276,6 +282,8 @@ Les plus absurdes légendes ont été répandues sur les hommes de la Commune pa
 
 (1) « La plus belle armée du monde » selon Thiers. Ce dont la Commune ne semble pas s'être rendu compte, c'est que, si elle eût triomphé, même partiellement, les Allemands se fussent unis aux Versaillais pour l'écraser.
 
+(2) Georges Bourgin.
+
 [p. 36] cruauté qui, eux, ne furent que trop réels. La Commune fut élue par deux cent trente mille voix. (1)
 
 Les Allemands avaient gardé les forts de l'Est et du Nord. Les Fédérés occupaient les forts d'Ivry, de Bicêtre, de Montrouge, de Vanves et d'Issy; les villages de Neuilly, Asnières et Saint-Ouen.
@@ -296,7 +304,9 @@ Après la sortie désordonnée de Bergeret, de Flourens, d'Eudes et de Duval, on
 
 Aucun de ces chefs ne fut à l'abri des dénonciations jalouses qui paralysèrent toute action. M. Bourgin semble avoir raison d'écrire que Félix Pyat et le Comité central furent, au point de vue militaire, « les mauvais génies de la Commune ».
 
-[p. 39] « Cluseret était grand; il avait peut-être quarante ans, le teint blanc, les cheveux et la barbe noirs, une figure bellâtre. Son écriture est très nette, sa rédaction beaucoup moins; ce qui dément les analystes qui prétendent juger l'homme sur son écriture. Le caractère de Cluseret manquait surtout de netteté, et son esprit de décision... C'était peut-être un bon et intelligent capitaine d'infanterie... Jeune homme distingué, il était devenu un homme médiocre... Délégué à la guerre, il n'a pas vouloir, ni continuer ce qu'une fois il avait voulu; il n'a pas se soumettre au rôle secondaire que lui donnait l'intelligence de la Commune; il n'a pas non plus la seconde... Cluseret allait en feu très carrément. Il n'a pas mis l'uniforme une seule fois; il marchait devant, en chapeau rond et en veston, et on le suivait... Il n'a pas choisir les hommes; tous ceux qu'il a favorisés étaient des médiocrités parfaites. Rossel, son chef de génie et le colonel Mayer ont été les plus désastreusement médiocres de tous. » Rossel, Papiers posthumes, page
+(1) Georges Bourgin.
+
+[p. 39] « Cluseret était grand; il avait peut-être quarante ans, le teint blanc, les cheveux et la barbe noirs, une figure bellâtre. Son écriture est très nette, sa rédaction beaucoup moins; ce qui dément les analystes qui prétendent juger l'homme sur son écriture. Le caractère de Cluseret manquait surtout de netteté, et son esprit de décision... C'était peut-être un bon et intelligent capitaine d'infanterie... Jeune homme distingué, il était devenu un homme médiocre... Délégué à la guerre, il n'a pas vouloir, ni continuer ce qu'une fois il avait voulu; il n'a pas se soumettre au rôle secondaire que lui donnait l'intelligence de la Commune; il n'a pas non plus la seconde... Cluseret allait en feu très carrément. Il n'a pas mis l'uniforme une seule fois; il marchait devant, en chapeau rond et en veston, et on le suivait... Il n'a pas choisir les hommes; tous ceux qu'il a favorisés étaient des médiocrités parfaites. Rossel, son chef de génie et le colonel Mayer ont été les plus désastreusement médiocres de tous. » Rossel, Papiers posthumes, page 205.
 
 Flourens avait 32 ans. Il était fils du secrétaire perpétuel de l'Académie des Sciences, qu'il suppléa
 
@@ -325,7 +335,7 @@ D'employer la lumière à des choses sinistres;
 Devant les rois, devant le mal et ses ministres,
 Devant ce grand besoin du monde, être sauvé,
 Il sait qu'il doit combattre après avoir rêvé. »
-
+Victor Hugo
 Dans la Légion du Génie auxiliaire, Delbrouck n'accepta pas le commandement en chef qui lui fut offert après le départ de Viollet-le-Duc et de nombreux officiers supérieurs, mais il y conservait une influence considérable, parce qu'il était aimé et vénéré de tous. Persuadés qu'en continuant leurs travaux de fortification, ils défendaient non seulement Paris, mais la République menacée, presque tous nos soldats et quelques-uns de nos officiers se rallièrent à la Commune. Je fis comme eux.
 
 Delbrouck ne se lassait pas de répéter: « Il faut à
@@ -369,6 +379,8 @@ Donnez-moi de vos nouvelles et de celles de votre cher fils, de vos chères enfa
 
 De vos nouvelles de grâce; nous embrassons de tout cœur vous et Louise, et moi je vous aime du cœur le plus dévoué.
 
+Marie
+
 Si vous pouviez nous envoyer quelques journaux sous enveloppe, cela nous ferait un plaisir extrême.
 
 Ma mère répondit à madame Pape. Pour moi, je ne crois pas avoir écrit une lettre à cette époque; nous avions autre chose à faire. Il ne me reste que mes souvenirs.
@@ -399,17 +411,21 @@ A son tour, l'Alliance républicaine des départements vint adhérer à la Commu
 
 Un congrès réuni à Lyon déclara responsable devant la nation souveraine celui des deux partis qui repousserait la conciliation. — Thiers menaça d'envoyer vingt-cinq mille hommes contre la ville rebelle.
 
+(1) Lissagaray.
+
 [p. 52] « Quand Thiers eut lancé sa première bombe contre Paris, nous pensions que tous les députés de Paris qui étaient encore à Versailles protesteraient solennellement contre cette infamie et viendraient prendre avec nous leur part du danger. Nous avions rêvé que Louis Blanc, que Langlois, que Dorian, que Farcy, que Brisson, que Victor Schœlcher, qu'Edgar Quinet iraient se poster à la porte Maillot, et, devant les Vinoy, les Charette, les Cathelineau, les Gallifet, ils étendraient la main: « Nous défendons de toucher à Paris! » Oui, nous rêvions cela. Nous nous trompions. Un seul a agi, un seul s'est employé pour la conciliation: Victor Schœlcher. Il publia avec Floquet et Lockroy la proposition de l'Assemblée d'un traité de paix. » (1)
 
 Lorsque Schœlcher, Lockroy et Floquet portèrent à Versailles ce projet de transaction, Thiers ne voulut pas reconnaître aux Fédérés la qualité de belligérants et refusa tout armistice. Victor Considérant ne fut pas plus heureux.
 
 Delbrouck entreprit d'agir seul. A deux ou trois reprises il essaya de s'interposer comme médiateur entre l'Hôtel de Ville et Versailles. « Et le voilà qui court de l'un à l'autre, fort maltraité d'ailleurs des deux parts. Il traversa plusieurs fois les lignes, marchant la nuit aussi bien que le jour. Une fois il fut arrêté aux postes versaillais, retenu avec des [p. 53] malfaiteurs et conduit sous la pluie jusqu'au quartier de Longjumeau. » (1)
 
-C'est, je crois, pendant la première absence de mon capitaine que je fus chargé de conduire de nuit, à la porte Maillot, un petit détachement de sapeurs. Je commençai par placer mes hommes un peu à l'abri derrière un épaulement, puis je me mis à la recherche du colonel qui devait nous expliquer le travail à faire. Épuisé de fatigue, il s'était jeté un instant tout habillé sur un lit, dans une maison voisine que l'on m'indiqua. Le colonel se leva aussitôt et me conduisit à la redoute construite en avant de la porte Maillot. Là, une importante batterie commandait la grande avenue de Neuilly. Mais le tir des Versaillais était si précis que la plupart des embrasures avaient été démolies. A la place de l'une d'elles surtout il n'y avait plus qu'un monceau de décombres: « Vous le voyez, me dit le colonel, ils ont de bons pointeurs. Nos artilleurs ont se retirer avec leurs pièces, mais je vais les faire revenir, aussitôt que vous aurez réparé le dégât. »
+C'est, je crois, pendant la première absence de mon capitaine que je fus chargé de conduire de nuit, à la porte Maillot, un petit détachement de sapeurs. Je commençai par placer mes hommes un peu à l'abri derrière un épaulement, puis je me mis à la recherche du colonel qui devait nous expliquer le travail à faire. Épuisé de fatigue, il s'était jeté un instant tout habillé sur un lit, dans une maison voisine que l'on m'indiqua. Le colonel se leva aussitôt et me conduisit à la redoute construite en avant de la porte Maillot. Là, une importante batterie commandait la grande avenue de Neuilly. Mais le tir des Versaillais était si précis que la plupart des embrasures avaient été démolies. A la place de l'une d'elles surtout il n'y avait plus qu'un monceau de décombres: « Vous le voyez, me dit le colonel, ils ont de bons pointeurs. Nos artilleurs ont dû se retirer avec leurs pièces, mais je vais les faire revenir, aussitôt que vous aurez réparé le dégât. »
 
 Pendant toutes ces explications, le colonel, avec une bravoure que j'admirais, se tenait debout au milieu de l'embrasure la plus maltraitée, à l'endroit le plus périlleux.
 
-Le jour n'était pas encore levé et le canon tonnait, un peu moins fréquemment, il est vrai, à cette heure matinale. Nos sapeurs m'attendaient, et, avisant près de un chantier de construction, l'un d'eux me donna l'idée de réquisitionner quelques poutres pour hâter l'exécution de notre travail.
+Le jour n'était pas encore levé et le canon tonnait, un peu moins fréquemment, il est vrai, à cette heure matinale. Nos sapeurs m'attendaient, et, avisant près de là un chantier de construction, l'un d'eux me donna l'idée de réquisitionner quelques poutres pour hâter l'exécution de notre travail.
+
+(I) Emile Trélat.
 
 [p. 54] Deux par deux, nos hommes prirent sur leurs épaules de lourds madriers. Nous traversions la grande place nue qu'on nomme rond-point de la porte Maillot, quand un obus tomba tout près de nous. Un éclat vint frapper dans le dos l'un des porteurs qui s'aplatit sur le sol, à demi écrasé par la poutre. Au lieu de s'enfuir, son compagnon, avec une présence d'esprit et un dévouement vraiment admirables, s'agenouilla près du blessé, dégagea le pli du vêtement qui le couvrait et le suça longuement en recrachant bien vite le sang. Les matières explosibles sont en effet des poisons dont on peut atténuer la virulence en traitant une blessure comme une piqûre de serpent. C'est probablement le courage de ce brave homme qui sauva la vie de son camarade.
 
@@ -417,9 +433,9 @@ Cependant quelques-uns de nos sapeurs avaient été pris d'une sorte de panique 
 
 Je les conduisis à la redoute, mais là, quand ils virent l'état lamentable de la batterie, ils commencèrent à murmurer: « On veut nous faire tuer. Ce sont des traîtres qui commandent de pareils travaux! et quelques mécontents semblaient prêts à refuser d'obéir. Alors, me souvenant de l'exemple que venait de me donner le colonel, je montai debout au milieu de l'embrasure en ruines et, pendant que les obus [p. 55] passaient par dessus nos têtes, j'expliquai le travail à faire et son importance: « Si les obus tombent trop près, abritez-vous dans la tranchée; en attendant: à la besogne, et vivement! » Aucun ne refusa et le travail fut exécuté avec un zèle et une rapidité dont le colonel nous fit compliment.
 
-C'est là, je crois, le seul bien petit exploit que j'aie accompli, et je l'avoue, je ressentais aussitôt après une sorte de fatigue physique provenant sans doute de l'effort de volonté que j'avais faire.
+C'est là, je crois, le seul bien petit exploit que j'aie accompli, et je l'avoue, je ressentais aussitôt après une sorte de fatigue physique provenant sans doute de l'effort de volonté que j'avais dû faire.
 
-Notre compagnie fut appelée dans des directions très diverses, le plus souvent hors de l'enceinte, dans les forts, ou à Neuilly. Nos travaux furent commandés par La Cécilia et son état-major, mais je n'ai pas l'occasion d'être placé directement sous les ordres de Rossel. Ce vaillant officier « était rangé comme nous sans hésitation « du côté du parti qui n'a pas signé la paix et qui ne compte pas dans ses rangs de généraux coupables de capitulation ».
+Notre compagnie fut appelée dans des directions très diverses, le plus souvent hors de l'enceinte, dans les forts, ou à Neuilly. Nos travaux furent commandés par La Cécilia et son état-major, mais je n'ai pas eu l'occasion d'être placé directement sous les ordres de Rossel. Ce vaillant officier « était rangé comme nous sans hésitation « du côté du parti qui n'a pas signé la paix et qui ne compte pas dans ses rangs de généraux coupables de capitulation ».
 
 Delbrouck connaissait personnellement quelques-uns des membres du Gouvernement de la Défense nationale. Une seconde fois, il quitta l'uniforme, franchit, je ne sais comment, les lignes des assiégeants, et parvint à se faire introduire auprès d'Ernest Picard. Il plaida éloquemment la conciliation et fut écouté avec une certaine bienveillance. Cependant le ministre ayant jugé ses propositions inacceptables, lui demanda:
 
@@ -447,7 +463,7 @@ Dombrowski avait installé ce jour-là son état-major dans une serre, au fond d
 
 [p. 57] que nous ne connaissions pas, arriva de grand matin. Le général était assis devant une table couverte de plans. C'était un homme de petite taille, à la moustache blonde, aux yeux d'un bleu pâle, scrutateurs et pénétrants derrière leurs lunettes d'or. Sa physionomie était calme, impassible et énergique. Il se leva et donna à nos officiers des instructions très précises: « Vous traverserez la rue Perronet. Une mitrailleuse versaillaise est installée au bout de cette rue, qu'elle balaie régulièrement. Vous attendrez qu'elle ait tiré, et vous donnerez à vos hommes l'ordre de traverser rapidement, en abritant leurs têtes au moyen des pelles et des pioches. Vous remplacez des troupes qui ont passé toute la nuit dans les maisons du boulevard d'Argenson. Les Versaillais occupent l'autre côté de ce boulevard. Entassez les meubles et les obstacles derrière les portes cochères; pendez les matelas du lit devant les fenêtres et recommandez de ne les soulever que pour tirer sur les assaillants. Vous serez remplacés à la tombée de la nuit. »
 
-Ces conseils étaient excellents, ils furent suivis à la lettre. Arrivés à l'angle de la rue Perronet, nous attendîmes que la mitrailleuse eût tiré. Les coups se succédaient à courts intervalles, avec une régularité formidable. A peine le fracas de la décharge est-il entendu, que nous nous élançâmes au pas de course. Mais nous fûmes salués par une vive fusillade. J'avais à mes côtés un brave garçon jeune et vigoureux, nommé Lazergues; il tomba frappé de cinq blessures et m'entraîna dans sa chute en criant: « Vive la Commune! » Son corps m'avait préservé; aucune balle ne m'avait atteint. Je me relevai vivement et nous entrâmes par les jardins dans la maison que nous étions chargés de défendre.
+Ces conseils étaient excellents, ils furent suivis à la lettre. Arrivés à l'angle de la rue Perronet, nous attendîmes que la mitrailleuse eût tiré. Les coups se succédaient à courts intervalles, avec une régularité formidable. A peine le fracas de la décharge est-il été entendu, que nous nous élançâmes au pas de course. Mais nous fûmes salués par une vive fusillade. J'avais à mes côtés un brave garçon jeune et vigoureux, nommé Lazergues; il tomba frappé de cinq blessures et m'entraîna dans sa chute en criant: « Vive la Commune! » Son corps m'avait préservé; aucune balle ne m'avait atteint. Je me relevai vivement et nous entrâmes par les jardins dans la maison que nous étions chargés de défendre.
 
 [p. 58] Les Fédérés que nous allions remplacer étaient épuisés de fatigue, sanglants, noirs de poudre et dans un état de surexcitation indicible, les yeux fiévreux, la parole brève. Ils nous donnèrent quelques indications précieuses: monter aux étages supérieurs d'où l'on dominait mieux l'ennemi, et même sur les toits pour faire un feu plongeant; s'abriter derrière les cheminées.
 
@@ -463,7 +479,7 @@ Déjà les sapeurs versaillais commençaient à frapper à coups de haches contr
 
 Dombrowski, avec son jeune frère, se promenait de long en large sur le boulevard Inkermann, région où tombait une véritable pluie de balles mortes. En nous voyant revenir avant la nuit, il fronça le sourcil, mais le funèbre défilé lui fit comprendre que la partie était momentanément bien compromise sur ce point.
 
-Nous étions brisés, plus encore par l'émotion que par la fatigue. — Pour ma part, je n'ai jamais éprouvé cette réaction qui fait affluer le sang au cerveau, cette colère aveugle qui fait voir rouge. Je me demandais si ce que Delbrouck aurait fait à ma place. Nous ne pouvions pas refuser d'obéir à un chef qui nous ordonnait de mettre une maison en état de défense, et d'autre part, comment oublier que, derrière cette porte prête à céder, j'aurais voir surgir mon frère? L'idée de brûler la cervelle à un Français ou de lui enfoncer ma baïonnette dans le ventre, me faisait horreur. Qu'aurais-je fait s'il eût fallu me défendre dans une lutte corps à corps? J'ai peine aujourd'hui à analyser les sentiments complexes qui m'agitaient. L'instinct de la conservation l'eût-il emporté sur le profond respect que j'ai toujours de la vie humaine, ou bien, disciple de Delbrouck, ne serais-je
+Nous étions brisés, plus encore par l'émotion que par la fatigue. — Pour ma part, je n'ai jamais éprouvé cette réaction qui fait affluer le sang au cerveau, cette colère aveugle qui fait voir rouge. Je me demandais si ce que Delbrouck aurait fait à ma place. Nous ne pouvions pas refuser d'obéir à un chef qui nous ordonnait de mettre une maison en état de défense, et d'autre part, comment oublier que, derrière cette porte prête à céder, j'aurais voir surgir mon frère? L'idée de brûler la cervelle à un Français ou de lui enfoncer ma baïonnette dans le ventre, me faisait horreur. Qu'aurais-je fait s'il eût fallu me défendre dans une lutte corps à corps? J'ai peine aujourd'hui à analyser les sentiments complexes qui m'agitaient. L'instinct de la conservation l'eût-il emporté sur le profond respect que j'ai toujours eu de la vie humaine, ou bien, disciple de Delbrouck, ne serais-je
 
 (1) Elle avait probablement été dirigée contre la maison que nous devions fortifier.
 
@@ -477,7 +493,7 @@ Plus opiniâtre que Ducrot, Dombrowski ne se tenait pas aisément pour battu. Il
 
 Le lendemain, ma mère, visitant l'ambulance du Luxembourg, apprit de nos blessés les dangers que nous avions courus. Son inquiétude était extrême. Ce fut peut-être sur ses instances, — je le suppose du moins,
 
-(1) Le sergent Bérail a analyser avec une remarquable précision ce qu'éprouve un tempérament sanguin et vigoureux dans un combat corps à corps: « Je me sers de ma baïonnette rouge de sang, je casse des têtes à coups de crosse, je ne connais plus, ma vue est trouble, un bruit formidable m'étourdit, je suis d'une force prodigieuse, et la poudre m'enivre. Mes lèvres sont sèches et je ne m'aperçois même pas qu'un filet de sang coule de mon front. » — (Général Ambert, Récits militaires.)
+(1) Le sergent Bérail a analyser avec une remarquable précision ce qu'éprouve un tempérament sanguin et vigoureux dans un combat corps à corps: « Je me sers de ma baïonnette rouge de sang, je casse des têtes à coups de crosse, je ne me connais plus, ma vue est trouble, un bruit formidable m'étourdit, je suis d'une force prodigieuse, et la poudre m'a m'enivre. Mes lèvres sont sèches et je ne m'aperçois même pas qu'un filet de sang coule de mon front. » — (Général Ambert, Récits militaires.)
 
 [p. 61] — que M. Delbrouck me chargea de l'inspection de notre casernement. J'avais à indiquer le nombre des lits disponibles. De plus, la caserne Lowendal contenait un important dépôt d'effets d'équipement, et de nombreux détournements avaient été commis de nuit. J'organisai une active surveillance et, avec l'aide d'un jeune architecte, je commençai un plan et un inventaire des dortoirs. Mais ces fonctions pouvaient être remplies par des hommes plus âgés que moi et je demandais souvent à mon capitaine de l'accompagner dans ses travaux aux avant-postes.
 
@@ -493,7 +509,7 @@ Maman, Marie Delbrouck et moi nous allons tous les jours à l'ambulance du Luxem
 
 [p. 62] C'est triste de voir tous ces martyrs de la République victimes de leur courage et de leur dévouement. Il y a des blessures atroces, des ventres fendus, des crânes à moitié emportés; cela fait mal d'entendre les gémissements de douleur. Le capitaine Lefort de la compagnie a reçu une balle en pleine poitrine, elle est ressortie par le dos. Il a un poumon traversé, cependant il est si vigoureux qu'on espère le sauver. Il mange déjà ses côtelettes.
 
-M. Delbrouck et un autre monsieur, munis d'un laisser-passer de la Commune, se sont rendus à Versailles pour tâcher de faire entendre raison aux Ruraux, mais avec des crétins pareils il n'y a pas de conciliation possible. Des gendarmes les ont arrêtés. Si on avait trouvé leur laissez-passer de la Commune, ils auraient été fusillés sur-le-champ, mais ils l'avaient mâché et jeté en boulettes. Ils sont restés plus de 5 heures sans manger, conduits entre deux gendarmes comme des malfaiteurs, insultés tout le long du chemin. Les Versaillais criaient: « Voyez! ont-ils l'air assez canailles! » — Quand nous racontons cela à nos pauvres blessés, au Luxembourg, ils étaient indignés, surtout le brave Lazergues; il en pleurait de rage. Quand ils parlent de M. Delbrouck et de Paul, c'est avec enthousiasme et vénération; tous donneraient leur vie pour eux. Enfin M. Delbrouck a pu, non sans peine, accomplir sa mission; mais parler aux Ruraux, autant vaudrait parler à une bûche. — On dit que l'Assemblée demander secours aux Prussiens; cela ne m'étonne pas, ils sont assez lâches pour cela. En tout cas, ce n'est pas à nous de céder, nous ne plierons pas. — Lorsque les païens voulaient forcer les chrétiens à adorer leurs dieux, ils ne demandaient qu'une petite prière à Jupiter; c'était bien peu de chose, et cependant ceux-ci préféraient la mort. Ils avaient la foi. Nous aussi nous avons la nôtre, nous voulons la République. Les royalistes veulent l'escamoter et nous faire adorer leur idole, un roi! Espérons que les honnêtes gens triompheront de la réaction; sinon, nous serons encore heureux d'avoir fait notre devoir, d'avoir défendu le progrès et la liberté, et de mourir martyrs de la République.
+M. Delbrouck et un autre monsieur, munis d'un laisser-passer de la Commune, se sont rendus à Versailles pour tâcher de faire entendre raison aux Ruraux, mais avec des crétins pareils il n'y a pas de conciliation possible. Des gendarmes les ont arrêtés. Si on avait trouvé leur laissez-passer de la Commune, ils auraient été fusillés sur-le-champ, mais ils l'avaient mâché et jeté en boulettes. Ils sont restés plus de 5 heures sans manger, conduits entre deux gendarmes comme des malfaiteurs, insultés tout le long du chemin. Les Versaillais criaient: « Voyez! ont-ils l'air assez canailles! » — Quand nous racontons cela à nos pauvres blessés, au Luxembourg, ils étaient indignés, surtout le brave Lazergues; il en pleurait de rage. Quand ils parlent de M. Delbrouck et de Paul, c'est avec enthousiasme et vénération; tous donneraient leur vie pour eux. Enfin M. Delbrouck a pu, non sans peine, accomplir sa mission; mais parler aux Ruraux, autant vaudrait parler à une bûche. — On dit que l'Assemblée va demander secours aux Prussiens; cela ne m'étonne pas, ils sont assez lâches pour cela. En tout cas, ce n'est pas à nous de céder, nous ne plierons pas. — Lorsque les païens voulaient forcer les chrétiens à adorer leurs dieux, ils ne demandaient qu'une petite prière à Jupiter; c'était bien peu de chose, et cependant ceux-ci préféraient la mort. Ils avaient la foi. Nous aussi nous avons la nôtre, nous voulons la République. Les royalistes veulent l'escamoter et nous faire adorer leur idole, un roi! Espérons que les honnêtes gens triompheront de la réaction; sinon, nous serons encore heureux d'avoir fait notre devoir, d'avoir défendu le progrès et la liberté, et de mourir martyrs de la République.
 
 De quel droit l'Assemblée vient-elle se mêler des affaires
 
@@ -501,9 +517,13 @@ De quel droit l'Assemblée vient-elle se mêler des affaires
 
 Madame Milliet à M. Félix Milliet
 
+Paris, 4 mai 71.
+
 Mon cher ami, j'ai reçu ton petit mot. Pour te répondre je dois mettre ma lettre dans une enveloppe mystérieuse, et je n'aime pas ces mystères, n'ayant rien à cacher. Les occasions ne me manqueront pas pour t'écrire, mais toi, prie les personnes qui viendront à Paris d'y mettre les lettres à la poste, cela est facile. Quant à revenir auprès de nous dans l'état de santé où tu es, je ne vois pas ce que tu viendrais y faire; reste paisiblement à bêcher ton jardin. J'ai bien souvent l'envie d'aller te rejoindre à la Colonie, mais je serais trop inquiète des enfants; j'attendrai un armistice. Les choses sont tellement tendues qu'elles ne peuvent rester longtemps dans cet état. A Paris on ferait bon marché de la Commune qui fait sottises sur sottises, si on ne détestait pas davantage l'Assemblée.
 
 Madame Milliet à M. Félix Milliet
+
+Paris, 13 mai 71.
 
 Nous sommes bien peints de la longue durée de ce triste état de choses. Quand Paris aura ses franchises municipales (et il faudra bien qu'il finisse par les avoir), il les aura bien gagnées. Comme dans tous les sièges, les assaillants perdent plus de monde que la place. Il y a eu, dit-on, trois mille tués et blessés du côté d'Ivry. Fédérés et Versaillais; ces derniers y étaient bien pour les deux tiers. Depuis hier matin et toute la nuit nous entendons le canon
 
@@ -513,7 +533,7 @@ Notre espoir c'est que les grandes villes réclament comme Paris les franchises 
 
 Le pauvre fort d'Issy est en triste état; il se fera probablement sauter, mais la position ne sera pas plus tenable pour les Versaillais que pour les Fédérés.
 
-J'espère que tu ne crois pas un mot de tous les mensonges débités par les journaux de Versailles. Il est impossible d'être de plus mauvaise foi. Le gouvernement s'obstine à considérer la révolution de Paris comme le fait d'une poignée de factieux. Un poignée de factieux qui a fait fuir le gouvernement et qui tient en échec la plus belle armée que l'on ait jamais vue, et cela depuis six semaines, et la fin n'est pas fin. Ils devraient comprendre qu'il y a quelque chose au fond, une idée qui vaut la peine d'être discutée; mais non, ils sont aveugles, comme tout ce qui est vieux et destiné à tomber. Pour moi je crois que c'est l'enfantement laborieux d'une ère nouvelle, et non point l'agonie de la France. Je regarde et j'écoute. Le grand malheur c'est le manque d'hommes supérieurs; les uns sont trop vieux, les autres sont des fruits verts, pas mûrs du tout.
+J'espère que tu ne crois pas un mot de tous les mensonges débités par les journaux de Versailles. Il est impossible d'être de plus mauvaise foi. Le gouvernement s'obstine à considérer la révolution de Paris comme le fait d'une poignée de factieux. Un poignée de factieux qui a fait fuir le gouvernement et qui tient en échec la plus belle armée que l'on ait jamais vue, et cela depuis six semaines, et la fin n'est pas fin. Ils devraient comprendre qu'il y a là quelque chose au fond, une idée qui vaut la peine d'être discutée; mais non, ils sont aveugles, comme tout ce qui est vieux et destiné à tomber. Pour moi je crois que c'est l'enfantement laborieux d'une ère nouvelle, et non point l'agonie de la France. Je regarde et j'écoute. Le grand malheur c'est le manque d'hommes supérieurs; les uns sont trop vieux, les autres sont des fruits verts, pas mûrs du tout.
 
 Alix est à Levallois-Perret, toujours bien exposée, mais remplie d'entrain et même de gaieté, autant qu'il est possible d'en avoir dans d'aussi pénibles circonstances.
 
@@ -556,9 +576,9 @@ Henri Payen, sergent de la garde nationale, avait défendu Paris contre les Alle
 
 Alix Payen à madame Milliet
 
-Chère mère,
+Issy, avril 1831. Chère mère,
 
-Tu t'étonnes, n'est-ce pas, de recevoir une lettre de moi datée d'Issy? C'est toute une histoire et je suis stupéfaite d'avoir toute seule tant de décision. Tu vas peut-être me gronder, tant pis! c'est fait. Depuis quelques jours le bataillon de mon mari avait quitté la caserne du Prince Eugène et occupait les baraquements du Champ de Mars. Hier dimanche je pars de bonne heure pour faire visite à mon gros. Déception! Ils étaient partis dans la nuit. — C'est le moment, pensai-je, de mettre mon plan à exécution. Je rêvais d'être ambulancière dans le bataillon d'Henri et de le suivre partout. Je cours à la mairie, je m'adresse à M. S. qui, après mille objections, finit par m'accorder ma demande. Il a été d'une obligeance extrême. Pendant que je préparais ma petite pharmacie, il allait à l'Hôtel de Ville faire signer mon brevet, puis nous partons en voiture découverte pour Issy.
+Tu t'étonnes, n'est-ce pas, de recevoir une lettre de moi datée d'Issy? C'est toute une histoire et je suis stupéfaite d'avoir eu toute seule tant de décision. Tu vas peut-être me gronder, tant pis! c'est fait. Depuis quelques jours le bataillon de mon mari avait quitté la caserne du Prince Eugène et occupait les baraquements du Champ de Mars. Hier dimanche je pars de bonne heure pour faire visite à mon gros. Déception! Ils étaient partis dans la nuit. — C'est le moment, pensai-je, de mettre mon plan à exécution. Je rêvais d'être ambulancière dans le bataillon d'Henri et de le suivre partout. Je cours à la mairie, je m'adresse à M. S. qui, après mille objections, finit par m'accorder ma demande. Il a été d'une obligeance extrême. Pendant que je préparais ma petite pharmacie, il allait à l'Hôtel de Ville faire signer mon brevet, puis nous partons en voiture découverte pour Issy.
 
 Ce petit voyage m'a paru charmant. Il faisait une belle journée d'avril, entremêlée de pluie et de soleil. Songe que depuis le siège je n'avais pas franchi les fortifications; aussi la verdure naissante, les champs, les arbres, la Seine coulant dans la campagne, tout cela me paraissait nouveau et ravissant. Même les petites ondes, qui tombaient sans
 
@@ -566,7 +586,7 @@ Ce petit voyage m'a paru charmant. Il faisait une belle journée d'avril, entrem
 
 [p. 70] cacher le soleil, étaient gaies et faisaient du bien. Qu'il y avait longtemps, bon Dieu, que je n'avais respiré de l'air cru! Comment avons-nous vivre si longtemps dans cette grande prison!
 
-A Issy on nous apprend que mon bataillon campe dans le cimetière. Nous y allons. M. S. m'amenait bien à contre-cœur et me répétait qu'il était encore temps de me raviser.
+A Issy on nous apprend que mon bataillon campe dans le cimetière. Nous y allons. M. S. m'amenait là bien à contre-cœur et me répétait qu'il était encore temps de me raviser.
 
 Quelques balles passent près de nous sans nous atteindre, et nous voilà dans le cimetière, où je retrouve Henri. Il rayonnait, chère mère, que la voix sa figure. Il était rayonnant, attendri. Il a essayé pourtant de gronder un peu, disant que je n'étais pas raisonnable, mais comme sa figure démentait ses paroles! Je lui ai exhibé fièrement mon brevet, et alors il m'a embrassée de tout son cœur, de manière même à m'écraser un peu, et, ma foi le père S. s'est retiré tout seul... Henri alors m'a présentée à une foule de braves gens; ils aiment tant leur sergent qu'ils ont tout de suite été très gentils pour moi. J'ai fait aussi connaissance avec la cantinière, jeune négresse très originale et très spirituelle. La femme du capitaine m'a semblé, au contraire, d'une bêtise surprenante.
 
@@ -576,13 +596,13 @@ Alix Payen à madame Milliet
 
 Chère mère,
 
-Je suis arrivée à bon port et j'ai avec la cantinière et une autre dans une chambre dans Issy. Le bataillon est dans le cimetière dont les murs sont crénelés et dont l'état est épouvantable. Déjà du temps des Prussiens, les bombes ont ouvert des caveaux. C'est que les gardes se mettent à l'abri.
+Je suis arrivée à bon port et j'ai avec la cantinière et une autre dans une chambre dans Issy. Le bataillon est dans le cimetière dont les murs sont crénelés et dont l'état est épouvantable. Déjà du temps des Prussiens, les bombes ont ouvert des caveaux. C'est là que les gardes se mettent à l'abri.
 
-Deux de nos hommes ont à ce sujet une lutte de générosité très drôle. Comme la pluie ne cesse guère, chacun se offrait un abri dans le tombeau qu'il s'était choisi pour logement, et c'était à qui ferait le mieux valoir son
+Deux de nos hommes ont eu à ce sujet une lutte de générosité très drôle. Comme la pluie ne cesse guère, chacun se offrait un abri dans le tombeau qu'il s'était choisi pour logement, et c'était à qui ferait le mieux valoir son
 
-[p. 71] immeuble. — « Le mien, disait Chanoine, (1) a des verres de couleurs! — Le mien, ripostait l'autre, a une marche où l'on peut s'asseoir. — donc! reprenait dédaigneusement Chanoine, avec ton misérable caveau pour cinq ans; moi, c'est une concession à perpétuité! » Cette raison décisive a clos le débat, mais je suis restée dehors, roulée dans ma couverture. C'est inqualifiable de voir ces caveaux à plusieurs étages remplis de soldats qui ronflent, chacun sur son claque.
+[p. 71] immeuble. — « Le mien, disait Chanoine, (1) a des verres de couleurs! — Le mien, ripostait l'autre, a une marche où l'on peut s'asseoir. — Va donc! reprenait dédaigneusement Chanoine, avec ton misérable caveau pour cinq ans; moi, c'est une concession à perpétuité! » Cette raison décisive a clos le débat, mais je suis restée dehors, roulée dans ma couverture. C'est inqualifiable de voir ces caveaux à plusieurs étages remplis de soldats qui ronflent, chacun sur son claque.
 
-Cette nuit, la fusillade a été continuelle; je n'ai fermer l'œil; avec cela il pleuvait à verse. Un homme de la compagnie d'Henri a été blessé à la jambe; on l'a amputé ce matin. Le chirurgien ne veut pas venir dans les tranchées, et c'est pourtant qu'il serait utile, puisque les attaques représentent toutes les nuits.
+Cette nuit, la fusillade a été continuelle; je n'ai fermer l'œil; avec cela il pleuvait à verse. Un homme de la compagnie d'Henri a été blessé à la jambe; on l'a amputé ce matin. Le chirurgien ne veut pas venir dans les tranchées, et c'est pourtant là qu'il serait utile, puisque les attaques représentent toutes les nuits.
 
 J'ai apporté mon petit embryon de pharmacie et je reste cette nuit dans la tranchée. J'espère n'avoir pas de blessés à soigner.
 
@@ -596,7 +616,7 @@ Je suis en ce moment dans les ruines de la loge de concierge du cimetière, et i
 
 [p. 72] Ils ont tiraillé toute la journée, mais personne chez nous n'a été atteint aujourd'hui.
 
-Tâche de me donner des nouvelles de vous tous et surtout de Paul. Adresse la lettre au sergent Payen, bataillon, compagnie, à Issy. — Dans quelques jours, j'irai te voir, car on et vient assez facilement.
+Tâche de me donner des nouvelles de vous tous et surtout de Paul. Adresse la lettre au sergent Payen, bataillon, compagnie, à Issy. — Dans quelques jours, j'irai te voir, car on va et vient assez facilement.
 
 Je t'embrasse bien fort. Ta fille affectionnée.
 
@@ -604,26 +624,30 @@ Issy, mardi (11 avril
 
 Je suis si harassée que je ne sais trop comment je vais t'écrire. J'ai passé toute la nuit auprès du mur crénelé, dans le cimetière, à côté d'Henri. Et tout d'abord, son œil mieux. Il a la paupière et le tour de l'œil noirs et saignants, la poudre y a fait de petits trous, mais il n'en souffle plus; c'est seulement gênant, car il n'y voit guère à cause de l'enflure de la paupière.
 
-J'ai vécu tout à fait comme les soldats, car la cantinière ne semble pas se douter de son métier, et reste toujours dans le village. Les hommes sont très convenables et même très aimables pour moi. Je mange avec eux, j'épluche les légumes avec eux; je m'amuse beaucoup pendant les repos à les entendre causer. Il y a tant d'esprit naturel, des reparties si drôles, chez ces vrais enfants de Paris! Notre campement dans le cimetière y prête beaucoup. Quand je dis campement, je me trompe, car il n'y a pas de tentes et nous n'ont pas de couvertures. La pluie ne cesse guère de tomber, aussi trouve-t-on des soldats dans tous les mausolées. On écrase le café sur le marbre des tombeaux; le lard est entreposé sur le tombeau de la famille Juillet. Toutes les tombes sont plus ou moins endommagées, et ces débris servent à renforcer la barricade, sur la route. On cueille du pissenlit, et l'on s'en régale sans se soucier de l'engrais qui l'a produit. Cela est amusant pour quelques jours, pourtant si je n'avais pas d'occupation, je m'ennuierais vite de cette société pittoresque, mais bien commune.
+J'ai vécu tout à fait comme les soldats, car la cantinière ne semble pas se douter de son métier, et reste toujours dans le village. Les hommes sont très convenables et même très aimables pour moi. Je mange avec eux, j'épluche les légumes avec eux; je m'amuse beaucoup pendant les repos à les entendre causer. Il y a tant d'esprit naturel, des reparties si drôles, chez ces vrais enfants de Paris! Notre campement dans le cimetière y prête beaucoup. Quand je dis campement, je me trompe, car il n'y a pas de tentes et nous n'ont pas de couvertures. La pluie ne cesse guère de tomber, aussi trouve-t-on des soldats dans tous les mausolées. On écrase le café sur le marbre des tombeaux; le lard est entreposé sur le tombeau de la famille Juillet. Toutes les tombes sont plus ou moins endommagées, et ces débris servent à renforcer la barricade, sur la route. On cueille du pissenlit, et l'on s'en régale sans se soucier de l'engrais qui l'a produit. Cela est amusant pour quelques jours, pourtant si je n'avais pas d'occupation, je me lasserais vite de cette société pittoresque, mais bien commune.
 
 Je n'ai pas encore voir le chirurgien, il n'est pas même à Issy. Son infirmier a fait monter au cimetière un brancard, pour que nous puissions, à nous deux, donner
 
-[p. 73] les premiers soins, s'il en est besoin. Tous les services sont aussi mal organisés. Les hommes qu'on envoie aux tranchées n'ont ni équipement, ni campement. Aussi entendstons les jours Henri qui a « chaqueté au Champ de Mars ce qu'ils ont de bidons et de gamelles. Les vivres arrivent en retard de deux jours, et on a soif de la distribution, juste à l'heure où il est défendu d'avoir du feu.
+[p. 73] les premiers soins, s'il en est besoin. Tous les services sont aussi mal organisés. Les hommes qu'on envoie aux tranchées n'ont ni équipement, ni campement. Aussi entendstons tous les jours bénir Henri qui a « chaqueté au Champ de Mars ce qu'ils ont de bidons et de gamelles. Les vivres arrivent en retard de deux jours, et on a soif de la distribution, juste à l'heure où il est défendu d'avoir du feu.
 
 Il y a des canons derrière le cimetière et les obus nous passent sur la tête comme de gros globes de feu. On en reste assourdi pendant quelques minutes, surtout lorsque c'est une grosse pièce qu'on appelle le Père Duchesne. On m'a montré aussi un vieux cannonier, nommé Joly, qui est un pointeur remarquable. Sa pièce est devant la porte du cimetière, et il empêche les Versaillais d'établir une batterie. Ils n'ont pas du tout d'artillerie dans ces parages, et ils reçoivent nos obus des forts et du cimetière.
 
-Je sais maintenant ce que c'est qu'un combat: Cette nuit on a d'abord laissé les Versaillais s'approcher jusqu'à 30 mètres de nos murs; les gardes nationaux avaient ordre de ne pas parler, et c'est lorsqu'ils ont été tout près, que la fusillade a éclaté à travers les créneaux. Jamais, comme tu le penses, je n'avais entendu pareille fusillade. J'étais blottie contre le mur, sous le créneau d'Henri. Les Versaillais se servaient beaucoup de fusils de rempart, et l'on entendait cela siffler ferme. Dès que le feu a montré la place qu'ils
+Je sais maintenant ce que c'est qu'un combat: Cette nuit on a d'abord laissé les Versaillais s'approcher jusqu'à 30 mètres de nos murs; les gardes nationaux avaient ordre de ne pas parler, et c'est lorsqu'ils ont été tout près, que la fusillade a éclaté à travers les créneaux. Jamais, comme tu le penses, je n'avais entendu pétarade pareille fusillade. J'étais blottie contre le mur, sous le créneau d'Henri. Les Versaillais se servaient beaucoup de fusils de rempart, et l'on entendait cela siffler ferme. Dès que le feu a eu montré la place qu'ils
 
 (2) « Dans la journée d'hier, raconte le Rappel du 13 avril, le feu a été de part et d'autre notablement ralenti... Tout à coup, à neuf heures, des détonations ont retenti à coups violents et pressés. C'était le maréchal Mac-Mahon qui tentait de forcer Paris par une surprise nocturne.
-« L'horrible combat a duré une heure et demie avec une effroyable intensité, puis les coups se sont ralentis et bientôt tout s'est calmé. Mac-Mahon et les bataillons de Versailles étaient repoussés. On se serait repris un détail le plus accusé et le désir, du politicien ou du militaire, — de M. Thiers qui tend aux Parisiens le piège des négociations, ou de Mac-Mahon qui doit essayer de prendre sur Paris sa revanche de Sedan. » — (Paul Meurice.)
+« L'horrible combat a duré une heure et demie avec une effroyable intensité, puis les coups se sont ralentis et ont bientôt tout s'est calmé. Mac-Mahon et les bataillons de Versailles étaient repoussés. On se serait repris un détail le plus accusé et le désir, du politicien ou du militaire, — de M. Thiers qui tend aux Parisiens le piège des négociations, ou de Mac-Mahon qui doit essayer de prendre sur Paris sa revanche de Sedan. » — (Paul Meurice.)
 
 [p. 74] occupaient, nos artilleurs se sont mis de la partie. Quel vacarme, quel chaos! Pourtant cela n'empêchait pas d'entendre les officiers crier en courant: « Nourrissez le feu! Obliques à gauche! Cessez le feu! — Il ne pleuvait pas. Le temps était clair et les feux illuminaient par instants les croix, ces pyramides de marbre blanc et les sombres cyprès. Quelle scène étrange! Je ne savais réellement pas si je rêvais ou non.
 
 Cet infernal tapage a cessé tout d'un coup, et le silence paraît plus profond, plus solennel. Soudain, au milieu de ce calme, un rossignol s'est mis à chanter. Le contraste était si grand entre ce joli chant si pur, si doux, et ce que nous venions d'entendre, que j'en suis restée toute surprise. Pendant que les balles sifflaient, le petit oiseau était resté caché dans son cyprès; sans doute il y avait déjà son nid. Les larmes me montaient aux yeux; il me semblait comprendre le rossignol: il chantait l'amour, la famille, la paix. Ce moment de repos n'a pas été long, et le vacarme a recommencé jusqu'au jour. Personne de chez nous n'a été blessé. Je serais étonnée que les Versaillais puissent en dire autant, car on les voyait distinctement courir à droite et à gauche, sans rien pour les protéger, et notre artillerie ne les manquait guère.
 
-On doit relever le bataillon ce soir; il sera caserné dans le village d'Issy, ce n'est pas trop tôt; tous sont rompus de fatigue. Je pense aller te voir un de ces jours. Je voudrais bien savoir comment ton rhumatisme et ce que devient Paul. Chère mère, comment fais-tu pour aimer encore des enfants qui te donnent tant de tourments? A bientôt, la fille qui t'aime.
+On doit relever le bataillon ce soir; il sera caserné dans le village d'Issy, ce n'est pas trop tôt; tous sont rompus de fatigue. Je pense aller te voir un de ces jours. Je voudrais bien savoir comment va ton rhumatisme et ce que devient Paul. Chère mère, comment fais-tu pour aimer encore des enfants qui te donnent tant de tourments? A bientôt, la fille qui t'aime.
+
+Alix
 
 Après un court séjour à Paris, Alix Payen se rendit au Couvent des Oiseaux.
+
+Vendredi matin.
 
 Tu t'imagines sans doute qu'en te quittant je suis paisiblement rentrée aux Oiseaux. Eh bien, pas du tout. Le
 
@@ -633,28 +657,30 @@ Henri aurait voulu que j'y aie un logement, mais le commandant du fort a été a
 
 Quelques hommes de notre bataillon sont sortis des tranchées... ils tiraillent avec les Versaillais... Ils ont l'air de jouer à cache-cache. Ils tirent un coup de feu, puis quittent l'arbre qui les avait cachés, pour se mettre à l'abri d'une pierre ou d'un monticule. Les voilà qui rentrent au complet... Nous le croyions du moins, mais on aperçoit dans la plaine un homme qui fait des signaux... J'aurais voulu aller lui porter secours, mais j'arrive trop
 
-[p. 76] tard; on l'a du fort, des brancardiers avec un drapeau à croix rouge le rapportent. Il a la rotule traversée d'une balle et je crois son cas très grave, à cause de la grande quantité de sang qu'il a perdu.
+[p. 76] tard; on l'a vu du fort, des brancardiers avec un drapeau à croix rouge le rapportent. Il a la rotule traversée d'une balle et je crois son cas très grave, à cause de la grande quantité de sang qu'il a perdu.
 
 Quelques heures plus tard, comme nous étions à dîner, on signale encore un blessé. Assis dans un champ de luzerne, il faisait de grands signes avec les bras. Pas de brancard, pas de drapeau d'ambulance! Ma foi tant pis! Nous voilà partis hors des tranchées, quatre hommes sans armes et moi, sans autre sauvegarde que mon brassard. Comme nous n'étions plus très éloignés de l'homme, le voilà qui se lève tout d'un coup et se sauve comme un lièvre.
 
 Tu conçois notre stupéfaction. Le capitaine nous crie de revenir en courant, et de nous déployer en tirailleurs. Personne n'a tiré sur nous. — Depuis, le même individu a recommencé son manège. Il a un uniforme de garde national. C'était probablement une ruse pour attirer nos hommes à découvert. Reprenaient la fille couraient en zig-zag, sautant pour ne pas accrocher sa robe dans les arbustes, et arrivant cahin au talus, ou se tenant, très inquiets, mon pauvre gros, qui me tend la main et m'aide à la franchir.
 
-Les hommes s'abritent dans de petits trous, de petites baroques, qu'ils construisent avec des échalas de vignes. Une couverture forme le toit. J'ai couché dans un de ces abris avec la cantinière. Quelques officiers ont fait comme nous. La nuit s'est passée sans coup de fusil, mais nous avons une affreuse tempête de vent et de pluie. Nous pataugeons dans un vrai marécage. Je ne sais pas si l'on nous laisser encore cette nuit ici-hors, il est question de nous faire alterner: une nuit au fort, une nuit aux tranchées.
+Les hommes s'abritent dans de petits trous, de petites baroques, qu'ils construisent avec des échalas de vignes. Une couverture forme le toit. J'ai couché dans un de ces abris avec la cantinière. Quelques officiers ont fait comme nous. La nuit s'est passée sans coup de fusil, mais nous avons eu une affreuse tempête de vent et de pluie. Nous pataugeons dans un vrai marécage. Je ne sais pas si l'on va nous laisser encore cette nuit ici-hors, il est question de nous faire alterner: une nuit au fort, une nuit aux tranchées.
 
 Nous mangeons tout plein de bonnes choses, que les hommes trouvent dans les champs environnants, de l'oseille, des asperges, des radis. — Seulement ce n'est pas très substantiel, et les vivres continuent à arriver très peu.
 
 Je suis toujours étonnée des attentions que l'on a pour
 
-[p. 77] moi. Ainsi, l'eau pour la cuisine est assez loin, et on n'en apporte que juste ce qu'il faut, mais je trouve toujours le matin une gamelle d'eau pour ma toilette. Aujourd'hui, comme il faisait froid, Chanoine avait même fait tiédir mon eau! Ce Chanoine est un vrai Parisien du faubourg, gai, moqueur, un peu voyou et il bavard comme une pie. Il est très amusant à entendre. Un autre type original, c'est Paul Parledon, professeur au collège de Vanves, très instruit et pédé. Il improvise des vers que lui inspire notre situation. Un violent chagrin d'amour le rend bizarre, nos soldats disent un peu toqué. Pour chasser ses idées noires, il a pris la fâcheuse habitude de boire outre mesure. Henri seul a sur lui une grande influence, et le pauvre garçon, tout honteux de trouver quelqu'un qui s'intéresse à lui, confie sa peine à mon mari, le priant de lui donner que juste ce dont il a besoin. Cela ne l'empêche pas de se griser parfois, et c'est Henri que l'on en rend responsable.
+[p. 77] moi. Ainsi, l'eau pour la cuisine est assez loin, et on n'en apporte que juste ce qu'il faut, mais je trouve toujours le matin une gamelle d'eau pour ma toilette. Aujourd'hui, comme il faisait froid, Chanoine avait même fait tiédir mon eau! Ce Chanoine est un vrai Parisien du faubourg, gai, moqueur, un peu voyou et il bavard comme une pie. Il est très amusant à entendre. Un autre type original, c'est Paul Parledon, professeur au collège de Vanves, très instruit et pédé. Il improvise des vers que lui inspire notre situation. Un violent chagrin d'amour le rend bizarre, nos soldats disent un peu toqué. Pour chasser ses idées noires, il a pris la fâcheuse habitude de boire outre mesure. Henri seul a sur lui une grande influence, et le pauvre garçon, tout honteux de trouver quelqu'un qui s'intéresse à lui, confie sa peine à mon mari, le priant de ne lui donner que juste ce dont il a besoin. Cela ne l'empêche pas de se griser parfois, et c'est Henri que l'on en rend responsable.
 
 Ce matin on a tiraillé un peu. Figurez-vous que trois gendarmes à cheval sont venus effrontément se loger ce matin dans une petite maison, en face de nous. Je ne comprends pas que le fort n'y ait envoyé pas quelques obus. Nous avons vis-à-vis de nous le plateau de Châtillon...
 
-Je reprends ma lettre après déjeuner. Ton père a été le bienvenu, car les vivres ne sont pas encore arrivés. Henri me fait arranger un gourbi auprès de lui. Je crois que la cantinière en a assez de se promener la nuit aux tranchées, et qu'elle coucher au village. Le chirurgien-major nommer tantôt un brancardier et un porte-sac dans la compagnie. Nous allons enfin être un peu organisés.
+Je reprends ma lettre après déjeuner. Ton père a été le bienvenu, car les vivres ne sont pas encore arrivés. Henri me fait arranger un gourbi auprès de lui. Je crois que la cantinière en a assez de se promener la nuit aux tranchées, et qu'elle va coucher au village. Le chirurgien-major va nommer tantôt un brancardier et un porte-sac dans la compagnie. Nous allons enfin être un peu organisés.
 
 Dépose tes lettres cour des Petites-Écuries, 16, où se trouve une boîte spéciale pour le
 
 A bientôt, je pense, je t'embrasse bien.
 Ta fille qui t'aime.
+
+Alix Payen
 
 Mes bottes vont à merveille. Comprends que je ne les ai pas encore quittées. On ne nous relèvera pas encore aujourd'hui. Il y a du mécontentement chez les hommes, à cause de la mauvaise administration, de l'excès de fatigue, et
 
@@ -668,9 +694,9 @@ Couvent des Oiseaux, 24 avril
 
 Chère mère,
 
-Je n'ai reçu aucune lettre de toi. Je comptais aller te voir demain, mais ce n'est pas possible. Je crois pourtant que l'on ne tardera pas à faire rentrer le bataillon dans Paris. Nous avons bien malheureusement dans ces horreurs de tranchées; la pluie ne nous a pas quittés. Tu ne peux t'imaginer dans quel état de saleté, de crotte, nous étions tous. J'ai passé la seconde nuit dans mon joli gourbi; malheureusement, comme il était couvert avec des branches d'espaliers, l'eau coulait fort bien au travers. Henri a pourtant trouvé moyen de me couvrir de toutes nos couvertures et de rester, lui, exposé à la pluie...
+Je n'ai reçu aucune lettre de toi. Je comptais aller te voir demain, mais ce n'est pas possible. Je crois pourtant que l'on ne tardera pas à faire rentrer le bataillon dans Paris. Nous avons été bien malheureusement dans ces horreurs de tranchées; la pluie ne nous a pas quittés. Tu ne peux t'imaginer dans quel état de saleté, de crotte, nous étions tous. J'ai passé la seconde nuit dans mon joli gourbi; malheureusement, comme il était couvert avec des branches d'espaliers, l'eau coulait fort bien au travers. Henri a pourtant trouvé moyen de me couvrir de toutes nos couvertures et de rester, lui, exposé à la pluie...
 
-Nous sommes restés trois jours dans ce cloaque, et nous y serions peut-être encore, sans les dissentiments du capitaine. Le mécontentement était à son comble. Sauf deux, tous les officiers avaient disparu. Pas d'exécutionnaire pour distribuer un peu. Un gainin de 16 ans, qui avait un peu trop bu, part comme un trait hors des tranchées pour tirailler. Les coups de feu ne se font pas attendre. Deux des nôtres vont soutenir ce mauvais garnin, et les voilà tous trois courant, se couchant dans la boue, et attirant sur eux une grêle de balles. Nous étions fort inquiets. Ils sont pourtant rentrés sains et saufs; mais, comme le soir arrivait et qu'on ne nous relevait pas, le bataillon se mutina et déclara qu'il ne resterait pas cette nuit aux tranchées. Songe qu'avec notre séjour au cimetière d'Issy, cela faisait la neuvième nuit dehors, toujours sans campement. Le capitaine lui-même au fort et cette fois on lui dit formellement qu'un bataillon nous remplacer. Rien. Enfin, à dix heures, le capitaine déclare aux hommes furieux que nous partons quand
+Nous sommes restés trois jours dans ce cloaque, et nous y serions peut-être encore, sans les dissentiments du capitaine. Le mécontentement était à son comble. Sauf deux, tous les officiers avaient disparu. Pas d'exécutionnaire pour distribuer un peu. Un gainin de 16 ans, qui avait un peu trop bu, part comme un trait hors des tranchées pour tirailler. Les coups de feu ne se font pas attendre. Deux des nôtres vont soutenir ce mauvais garnin, et les voilà tous trois courant, se couchant dans la boue, et attirant sur eux une grêle de balles. Nous étions fort inquiets. Ils sont pourtant rentrés sains et saufs; mais, comme le soir arrivait et qu'on ne nous relevait pas, le bataillon se mutina et déclara qu'il ne resterait pas cette nuit aux tranchées. Songe qu'avec notre séjour au cimetière d'Issy, cela faisait la neuvième nuit dehors, toujours sans campement. Le capitaine va lui-même au fort et cette fois on lui dit formellement qu'un bataillon va nous remplacer. Rien. Enfin, à dix heures, le capitaine déclare aux hommes furieux que nous partons quand
 
 [p. 79] même. Ils avaient trouvé en arrivant la tranchée vide, ils la rendaient de même. Songe que depuis quatre heures les sacs étaient faits et que nous n'avions même plus l'abri insuffisant des gourbis, il avait fallu les dépouiller des couvertures et des couvertures qui s'y trouvaient.
 
@@ -678,15 +704,15 @@ Nous voilà donc partis à la nuit noire, par une pluie battante, dans la boue j
 
 Le matin, des clairons d'un autre bataillon nous ont offert l'hospitalité dans une chambre à cheminée, on a bon feu et nous a tout ravigotés. Puis nous repartons pour Issy. La Lisbonne a cheval prend la tête du bataillon, pour le conduire aux tranchées de Montrouge. Mais cette fois tout le monde proteste, et nous voilà aux Oiseaux. Depuis le temps que cette maison sert de caserne, on aurait pu, il me semble, organiser les chambres; mais non; il faut toujours coucher sur le parquet. Henri a trouvé, pour la cantinière et pour moi, une petite chambre qu'il est parvenu à meubler, sauf les matelas. Impossible de s'en procurer, de sorte que j'ai dormi sur un lit de fer, directement sur les lames de fer disposées en carreaux; le matin il me semblait avoir tous ces carreaux imprimés dans le dos; mais je dormais, je crevais, sur des épines. Aujourd'hui j'ai de la paille à gogo: Lisbonne m'en a donné, à regret, deux bottes, prises sur la nourriture de son cheval.
 
-Cette maison et le jardin font mon admiration. On ne peut rêver quelque chose de mieux pour y fonder une Colonie. J'ai trouvé dans une cave des monceaux de livres de piété déchirés, brûlés. Peut-être y avait-il de livres de valeur, mais il y a des imbéciles qui ne s'amusent qu'à détruire. Je dois dire pourtant que tous les volumes que j'ai regardés étaient des récits de miracles idiots ou des [p. 80] exemples de piété pour séminiaristes. Je suis bien aise de constater que les hommes de chez nous n'ont commis aucune dégradation, ils n'ont ni cassé ni brûlé comme avaient fait leurs prédécesseurs.
+Cette maison et le jardin font mon admiration. On ne peut rêver quelque chose de mieux pour y fonder une Colonie. J'ai trouvé dans une cave des monceaux de livres de piété déchirés, brûlés. Peut-être y avait-il là de livres de valeur, mais il y a des imbéciles qui ne s'amusent qu'à détruire. Je dois dire pourtant que tous les volumes que j'ai regardés étaient des récits de miracles idiots ou des [p. 80] exemples de piété pour séminiaristes. Je suis bien aise de constater que les hommes de chez nous n'ont commis aucune dégradation, ils n'ont ni cassé ni brûlé comme avaient fait leurs prédécesseurs.
 
-Jusqu'ici je n'ai pas de blessures graves à soigner mais seulement des bobos. On s'adresse à moi pour avoir une épingle, une aiguille de fil... Je me suis aussi proposée comme terrain public.
+Jusqu'ici je n'ai pas eu de blessures graves à soigner mais seulement des bobos. On s'adresse à moi pour avoir une épingle, une aiguille de fil... Je me suis aussi proposée comme terrain public.
 
 En arrivant ici, Henri a inauguté, pour calmer le mécontentement général, d'organiser un concert au profit des blessés. Le commandant a donné son autorisation; tout l'État-Major y assistera. Ce ne sont pas les pianos qui manquent. Le poète toqué déclamera quelque chose; il y a quelques bons chanteurs; beaucoup savent des chansonnettes; peut-être notre négresse chantera-t-elle aussi; puis les pianistes ne manquent pas.
 
 Je vais aller chercher des fleurs pour orner la salle, et ce soir, je ferai la quête. me donnera la rage des hommes est oubliée, on ne pense plus qu'au concert. Cependant les officiers sont prévenus qu'on nous appellera cette nuit, à trois heures probablement, pour les tranchées de Clamart. Je ai grand peur que bon nombre s'y refuse et qu'il n'y ait quelque révolte. Ce ne sont pourtant pas des poltrons, mais la fatigue est extrême. De plus, presque tous, rentrés d'abord à la caserne du Prince Eugène depuis 25 jours, n'ont pas avoir de permission pour aller chercher du linge. Tu peux t'imaginer leur saleté!
 
-Ce qu'il y a de triste, c'est que, si l'on ramène ces hommes à Paris, ils ne voudront plus repartir; tandis que, si l'on avait soin de ne pas les creveter tout d'un coup, ils ne demanderaient pas mieux que de continuer le service.
+Ce qu'il y a de triste, c'est que, si l'on ramène ces hommes à Paris, ils ne voudront plus repartir; tandis que, si l'on avait eu soin de ne pas les creveter tout d'un coup, ils ne demanderaient pas mieux que de continuer le service.
 
 L'ambulance n'a pas de blessés; on les expédie vite à Paris; il y a seulement quelques hommes fatigués. Du reste ce n'est pas une heureuse idée de mettre une ambulance dans une caserne. C'est un bruit continuel. Les lits sont horribles et il n'y a pas de médicaments. Un homme de chez nous a les fièvres; depuis quatre jours le chirurgien promet de faire venir de la quinine, et tous les jours il l'oublie.
 
@@ -694,21 +720,21 @@ L'ambulance n'a pas de blessés; on les expédie vite à Paris; il y a seulement
 
 Je suis toujours l'objet des attentions d'une partie du bataillon. Je n'ai rien fait pour cela, mais Henri est si bon garçon, si aimé, c'est à lui que ces soins s'adressent. On se marade pour quelque chose de bon, qu'on ne m'invite à y goûter, et je suis sûre que beaucoup se gêneraient pour me contenter.
 
-Comme j'étais en train d'orner la salle du concert, voilà qu'on me crie: un blessé! J'y cours. C'est un artilleur, amené par le bon vieux pointeur du Père Duchesne. Une balle lui a traversé le mollet, je craius que l'os soit atteint. Naturellement il n'y a point de médecin. Avec l'infirmier nous faisons un premier pansement. Le pauvre blessé a la fièvre; il parle sans cesse de ses quatre enfants et de sa craintre qui lui coupe le jarbe. Son vieux compagnon lui remonte le moral de son mieux: « Quatre enfants, dit-il, la belle affaire! Nous autres, nous nous en sommes neuf garçons et moi qui fait dix. »
+Comme j'étais en train d'orner la salle du concert, voilà qu'on me crie: un blessé! J'y cours. C'est un artilleur, amené par le bon vieux pointeur du Père Duchesne. Une balle lui a traversé le mollet, je craius que l'os soit atteint. Naturellement il n'y a point de médecin. Avec l'infirmier nous faisons un premier pansement. Le pauvre blessé a la fièvre; il parle sans cesse de ses quatre enfants et de sa craintre qui lui coupe le jarbe. Son vieux compagnon lui remonte le moral de son mieux: « Quatre enfants, dit-il, la belle affaire! Nous autres, nous nous en sommes neuf garçons sous les drapeaux, et moi qui fait dix. »
 
 Je te quitte, chère mère, sans espérer avoir de lettre de toi, mais je ne tarderai pas te voir. Je vous embrasse tous bien tendrement.
 
 Notre concert a été très varié; quelques choses fort jolies, d'autres d'un ridicule achevé. Le saucés a été cette un pauvre poète qui, bien qu'un peu lancé, a récité de très beaux vers de lui. Notre petite mulâtresse a dit très gentiment une charmante chansonnette, enfin, ce qui m'a fait grand plaisir, un matelot a chanté une des chansons de papa. Henri se donnait un mal! ordonnant tout, veillant à tout. J'ai quête dans son képi et la recette a été superbe, près de
 
-80 [p. 82] francs. Il était minuit quand tout le monde s'est couché. — A deux heures du matin on sonne pour le départ. La moitié de notre bataillon occuper les tranchées de Clamart, sous la conduite du capitaine de la compagnie, un jeune Polonais insouciant et paresseux. Henri, me voyant très lasse, m'a fait retourner, me disant de me le rejoindre qu'un peu plus tard. Dès cinq heures du matin les batteries de Châtillon faisaient pleuvoir sur le fort d'Issy une véritable grêle de projectiles. J'étais à pied, accompagnant un convoi de munitions; il fallut courir et s'abriter de son mieux. J'atteignis alors la gare de Clamart, et j'ai un affreux combat d'artillerie. Les trois batteries de Châtillon étaient infatigables et accablaient principalement le fort d'Issy. Celui-ci ripostait, ainsi que Vanves et une canonnière; mais peu à peu notre feu se ralentissait; celui d'Issy fut bientôt éteint, sauf une seule pièce. Les Versaillais ont d'excellents pointeurs. Les obus tombent juste; à peine s'écartent-ils de quelques mètres. Une à une ils démontent les pièces du fort d'Issy. On voit sauter en l'air les paniers garnis de terre, puis quelques pans de murs s'effondrent avec un bruit. Des éclats d'obus sont projetés dans un gare où je suis; ces éclats arrivent en tournoyant avec un bruit qui ressemble à un miaulement.
+80 [p. 82] francs. Il était minuit quand tout le monde s'est couché. — A deux heures du matin on sonne pour le départ. La moitié de notre bataillon va occuper les tranchées de Clamart, sous la conduite du capitaine de la compagnie, un jeune Polonais insouciant et paresseux. Henri, me voyant très lasse, m'a fait retourner, me disant de me le rejoindre qu'un peu plus tard. Mais Dès cinq heures du matin les batteries de Châtillon faisaient pleuvoir sur le fort d'Issy une véritable grêle de projectiles. J'étais à pied, accompagnant un convoi de munitions; il fallut courir et s'abriter de son mieux. J'atteignis alors la gare de Clamart, et j'ai vu là un affreux combat d'artillerie. Les trois batteries de Châtillon étaient infatigables et accablaient principalement le fort d'Issy. Celui-ci ripostait, ainsi que Vanves et une canonnière; mais peu à peu notre feu se ralentissait; celui d'Issy fut bientôt éteint, sauf une seule pièce. Les Versaillais ont d'excellents pointeurs. Les obus tombent juste; à peine s'écartent-ils de quelques mètres. Une à une ils démontent les pièces du fort d'Issy. On voit sauter en l'air les paniers garnis de terre, puis quelques pans de murs s'effondrent avec un bruit. Des éclats d'obus sont projetés dans un gare où je suis; ces éclats arrivent en tournoyant avec un bruit qui ressemble à un miaulement.
 
-Un fourgon et plusieurs hommes du arrivent en courant et en tigrançant. Ils viennent du fort où ils sont allés chercher des vivres. Ils disent que la position n'est plus tenable. Dans le fort 40 hommes viennent d'être tués ou blessés. Je vois un cheval dont le museau a été emporté par un éclat. La malheureuse bête s'élance, fait quelques pas au galop, puis tombe. Le découragement s'est mis dans la garnison du fort et l'on a fermer les portes pour empêcher les désertions.
+Un fourgon et plusieurs hommes du arrivent en courant et en tigrançant. Ils viennent du fort où ils sont allés chercher des vivres. Ils disent que la position n'est plus tenable. Dans le fort 40 hommes viennent d'être tués ou blessés. Je vois un cheval dont le museau a été emporté par un éclat. La malheureuse bête s'élance, fait quelques pas au galop, puis tombe. Le découragement s'est mis dans la garnison du fort et l'on a du fermer les portes pour empêcher les désertions.
 
 Lasse d'attendre à cette gare, je m'engage dans les tranchées; le commencement est occupé par le nous sommes tout au bout. Dans beaucoup d'endroits, les talus n'étant pas assez hauts pour abriter un homme debout, on a disposé quelques pierres pour former des créneaux au sommet. Une balle versaillaise s'accroche à l'angle d'une de ces pierres et arrive déchiquetée à nos pieds. Une autre
 
 [p. 83] frappe au bout du nez un homme qui saigne comme un bœuf, elle effleure la joue d'un autre et tombe, amortie, sur un têta. — Le commandant vient nous faire une visite: il a appris que les portes du fort d'Issy sont fermées, de sorte que nous n'y passerons de dîner. Heureusement quelques vieux soldats prévoyants ont une petite réserve, et je suis invitée par eux; puis le bataillon voisin nous offre quelques pains.
 
-La nuit arrive, la canonnade se ralentit, mais la fusillade commence avec rage; on dirait un essaim de gros bourdons qui passent sans cesse sur nos têtes. Nous tirons sans relâche, mais les cartouches approchent ne sont pas toutes de bon calibre; puis les fusils ont été trop longtemps exposés à la pluie. En un rien de temps voilà une douzaine d'hommes aveuglés par ces mauvaises tabatières, et leurs fusils hors de service. Inutile de dire qu'il n'y a ni armurnier ni armes de rechange. Je bassine à l'eau fraîche tous ces pauvres yeux maltraités.
+La nuit arrive, la canonnade se ralentit, mais la fusillade commence avec rage; on dirait un essaim de gros bourdons qui passent sans cesse sur nos têtes. Nous tirons sans relâche, mais les cartouches approchent ne sont pas toutes de bon calibre; puis les fusils ont été trop longtemps exposés à la pluie. En un rien de temps voilà une douzaine d'hommes aveuglés par ces mauvaises tabatières, et leurs fusils hors de service. Inutile de dire qu'il n'y a là ni armurnier ni armes de rechange. Je bassine à l'eau fraîche tous ces pauvres yeux maltraités.
 
 Le combat est acharné et notre position devient fort critique; nous allons manquer de cartouches. Le capitaine fait cesser le feu. C'est maintenant vers le cimetière que se dirige l'attaque des Versaillais. Croyant la tranchée abandonnée, ils s'approchent. Nos hommes mettent silencieusement la baïonnette au bout du fusil. Les Versaillais ne sont plus qu'à 50 mètres. Le capitaine revient à pas de loup; il a récolté quelques paquets de cartouches, notre dernière ressource. Il commande de faire successivement deux feux de peloton. Cela résusit à merveille. Les Versaillais surpris se retirent à la hâte. Il fait dire que le jour commençait à poindre, ce fut pour nous un puissant auxiliaire.
 
@@ -718,7 +744,7 @@ On vient nous relever. Il faut en s'en allant enjamber le cadavre de l'homme tu�
 
 [p. 84] et le capitaine avait fait appeler deux hommes pour le faire marcher de force.
 
-En rentrant aux Oiseaux j'ai dormir quelques heures. Il y a cette nuit plusieurs blessés. M. Mallet, le mari de la jeune mulâtresse, qui venait d'être nommé sous-lieutenant, a été tué par accident. J'ai la triste mission de ramener sa femme à Paris.
+En rentrant aux Oiseaux j'ai dormir quelques heures. Il y a eu cette nuit plusieurs blessés. M. Mallet, le mari de la jeune mulâtresse, qui venait d'être nommé sous-lieutenant, a été tué par accident. J'ai la triste mission de ramener sa femme à Paris.
 
 Elle loge en garni chez une horrible femme qui la renvoie brutalement, parce qu'elle lui doit de l'argent. J'ai installé chez nous la pauvre négresse, en lui promettant de revenir le lendemain.
 
@@ -738,7 +764,7 @@ Pendant plusieurs jours, les Versaillais n'osèrent pas entrer dans le fort. Rep
 
 Le Comité avait nommé Éd. Moreau, commissaire civil auprès de Rossel. Ces deux hommes avaient des vues entièrement opposées, et malgré leur remarquable intelligence, ne parvinrent jamais à s'entendre.
 
-Chère mère,
+Jeudi II mai 1871. Chère mère,
 
 Nous sommes repartis vers deux heures de la caserne, musique en tête, moi en voiture. On avait rattrapé pas
 
@@ -749,7 +775,7 @@ Nous sommes repartis vers deux heures de la caserne, musique en tête, moi en vo
 
 Nous nous sommes arrêtés à une très petite distance, à la porte Bineau. C'est le commencement de Levallois-Perret. Les marchands de vin s'empressaient, se multipliaient, pour servir tout le monde; mais sitôt que le commandant eut crié que nous passerions la nuit là, changement à vue des plus comiques: les marchands de vin fermaient boutiques et posent les volets. Heureusement, il y a de belles maisons neuves, avec de nombreux écriteaux d'appartements à louer; aussi sommes-nous parfaitement logés, quoique dans des chambres sans meubles. La concierge a été d'une complaisance charmante; elle a mis dans ma chambre une paillasse et un lit de plume. J'ai partagé ce singulier lit avec une nouvelle cantinière. Son mari n'est pas de Paris, et elle a fait ce métier par goût, car on la dit riche.
 
-Dans la journée, mon gros voyou de Chanoine, qui s'intitule maintenant mon brosseur, à cameuse chez sa mère, dans le village de Clichy. Il y a un petit passage entre les deux villages, où les obus tombent bien. Nous avons déjà beaucoup de visiteurs à Clichy. La vieille bonne femme a reçu son fils en bougonnant, mais
+Dans la journée, mon gros voyou de Chanoine, qui s'intitule maintenant mon brosseur, à cameuse chez sa mère, dans le village de Clichy. assez loin. Il y a un petit passage entre les deux villages, où les obus tombent bien. Nous avons déjà eu beaucoup de visiteurs à Clichy. La vieille bonne femme a reçu son fils en bougonnant, mais
 
 Issy, et, réunissant quelques troupes, les avait ramenées au fort, on il était resté le premier. C'est à son retour de cette expédition que la Commission l'avait fait arrêter. » — Rossel consigna Mégy et envoya au fort d'Issy le général Eudes.
 
@@ -763,11 +789,11 @@ Plus que jamais je suis l'objet des soins et des attentions de tous. On m'a dres
 
 Le bataillon est divisé en deux; il n'y a pas de cantinière avec nous, aussi Aix-je aidé a faire la cuisine. Le père Chrétien a rapporté, je ne sais d'où, des choux, de la salade, des petites pommes de terre nouvelles, etc... On vient de m'apporter une année du Magasin Pittoresque, mais je n'ai guère envie de lire. D'autres ont des gravures de mode, des feuilletons coupés dans les journaux.
 
-Le docteur est retourné à la porte Bineau, laissant son sac. Je pense qu'il reviendra pour la nuit. On dit que demain le service des lettres se faire plus régulièrement.
+Le docteur est retourné à la porte Bineau, laissant son sac. Je pense qu'il reviendra pour la nuit. On dit que demain le service des lettres va se faire plus régulièrement.
 
 Bonsoir, chère mère; je vous embrasse tous trois. Si tu étais malade, ou Paul avec sa porte Maillot, écris-moi, en
 
-[p. 88] mettant ta lettre au 16, cour des Petites-Écuries. Le fourrier d'ordre les prendre tous les jours.
+[p. 88] mettant ta lettre au 16, cour des Petites-Écuries. Le fourrier d'ordre va les prendre tous les jours.
 
 A demain un autre petit mot. Je t'embrasse.
 
@@ -781,11 +807,11 @@ La nuit a été assez calme. Chez nous, toute la journée, les hommes s'amusent 
 
 J'ai visité quelques-unes de nos maisons. C'est déplorable: des ruines, et toujours des ruines. Au milieu de tout cela, les jardins fleurissent et poussent à l'aventure. J'ai un bouquet gros comme un fagot. Les fraises rouges sont déjà, et les groseilles vertes se trouvent des amateurs.
 
-Pendant la nuit, on s'est fusillé comme d'habitude, mais avec moins de violence. Le temps était glacial, nous étions tous gelés. Nous n'avons qu'un blessé, atteint légèrement aux deux jambes par un éclat d'obus. A quelques mètres de
+Pendant la nuit, on s'est fusillé comme d'habitude, mais avec moins de violence. Le temps était glacial, nous étions tous gelés. Nous n'avons eu qu'un blessé, atteint légèrement aux deux jambes par un éclat d'obus. A quelques mètres de
 
-[p. 89] nous, il y a un homme tué depuis quatre jours. Nous voudrions aller le relever, mais les balles pleuvent sur nous chaque fois qu'on essaie. Comme il est inutile de se faire tuer pour un mort, on la laisse là. Ce qui rendait notre position désagréable, c'est que nous avions le feu croisé ennemi à la fois en face et sur le côté gauche. A quatre heures du matin, le est venu nous relever et nous sommes rentrés à notre casernement de Levallois. Mais nous avons beau enlever les jardins, raser les murs, du Mont Valérien, les Versaillais ont notre logis, et les obus ont commencé à bombarder le pauvre village. Aussitôt les boutiques se ferment, les habitants descendent dans les caves. Ils visent joliment bien. Nous en étions quites jusqu'ici pour des vitres cassées, lorsqu'une jeune fille a été tuée dans sa chambre à côté de nous. Le commandant a bien manqué d'être tué par un obus qui a éclaté sous notre porte cochère, sans faire d'autre mal qu'une forte contusion à la cuisse d'un homme.
+[p. 89] nous, il y a un homme tué depuis quatre jours. Nous voudrions aller le relever, mais les balles pleuvent sur nous chaque fois qu'on essaie. Comme il est inutile de se faire tuer pour un mort, on la laisse là. Ce qui rendait notre position désagréable, c'est que nous avions le feu croisé ennemi à la fois en face et sur le côté gauche. A quatre heures du matin, le est venu nous relever et nous sommes rentrés à notre casernement de Levallois. Mais nous avons eu beau enlever les jardins, raser les murs, du Mont Valérien, les Versaillais ont vu notre logis, et les obus ont commencé à bombarder le pauvre village. Aussitôt les boutiques se ferment, les habitants descendent dans les caves. Ils visent joliment bien. Nous en étions quites jusqu'ici pour des vitres cassées, lorsqu'une jeune fille a été tuée dans sa chambre à côté de nous. Le commandant a bien manqué d'être tué par un obus qui a éclaté sous notre porte cochère, sans faire d'autre mal qu'une forte contusion à la cuisse d'un homme.
 
-Ce matin j'ai écrit pour un soldat une lettre à sa bonne amie! Lorsque j'ai fini, un autre s'approche et me dit d'un air de pitié: « Comment peut-on ne pas savoir écrire? Moi, j'ai une écriture qui devrait me valoir le grade de major; voyez plutôt. » Et il me montre une lettre qu'il se disposait à remettre au vaguemestre; je lis en écriture moulée: « A mademoiselle Clarisse, dame du monde. »
+Ce matin j'ai écrit pour un soldat une lettre à sa bonne amie! Lorsque j'ai eu fini, un autre s'approche et me dit d'un air de pitié: « Comment peut-on ne pas savoir écrire? Moi, j'ai une écriture qui devrait me valoir le grade de major; voyez plutôt. » Et il me montre une lettre qu'il se disposait à remettre au vaguemestre; je lis en écriture moulée: « A mademoiselle Clarisse, dame du monde. »
 
 Tout espoir était perdu pour la Commune. Thiers tenait la victoire; « il exultait. En vain le pressait-on d'épargner les horreurs du bombardement aux populations de Montrouge, d'Issy et de Vanves, les batteries de l'armée tiraient toujours.
 
@@ -807,13 +833,15 @@ Article unique: La colonne de la place Vendôme sera démolie.
 
 Les artistes et les historiens n'approuvèrent pas cette décision. Victor Considérant, se faisant leur interprète, écrivit aux membres de la Commune la lettre suivante: « Citoyens, les considérants de votre décret sont admirables. La conclusion, la démolition est, à mon sens, radicalement mauvaise. Un grand peuple éclairé n'efface pas plus son histoire qu'il n'en détruit les
 
+(I) Georges Bourgin.
+
 [p. 91] monuments: il laisse ces procédés aux barbares. Il juge son histoire et il juge ses monuments.
 
 « En fait, la colonne est un monument national. La Commune n'a pas, seule et sans l'assentiment de la France, le droit de la détruire. Mais Paris a le droit d'écrire son jugement sur un monument dont il trouve que la signification le déshonore. — Laissez donc la colonne en place; laissez-lui même cette statue, où l'art napoléonien avait voulu fondre, par accourlement, César, Charlemagne et Louis XIV, dans la figure du chef de cette race néfaste. Seulement, de la tête couronnée, à face de vivant, faites la tête de la Mort porte-diadème, et que la main, squelettique, tienne soit le sceptre, soit la faux, même emblème. Ce sera macabre, impérial, hideux et superbe. » (1)
 
 « La logique de démolition nécessiterait celle de vingt autres monuments, notamment de l'arc de triomphe de l'Étoile. Faites mieux. Ce monument n'est pas fini. On prétait à M. Thiers l'idée de lui donner, pour couronnement, une aigle colossale aux ailes étendues. C'était dans l'esthétique de cet adorateur des gloires de proie. — Proposez que le monument reçoive pour couronnement un monceau de cadavres, français, anglais, allemands, russes, égyptiens, — représentation synthétique et d'un réalisme terrible, de toutes les tueries que le grand homme de guerre a commandées en chef; et que la statue à la redingote, que M. Thiers avait placée sur la colonne, repêchée dans la Seine, — où elle a été jetée, je crois, — soit dressée, enfoncée jusqu'aux genoux, au sommet du tumulus de ses égorgés.
 
-(1) Ce n'eût été que du vandalisme atténué.
+(1) Ce n'eût été là que du vandalisme atténué.
 
 [p. 92] « L'arc de triomphe sera conservé, couronné — et jugé. » »
 
@@ -835,13 +863,13 @@ Bien que nous soyons en seconde ligne, nous distinguons très bien les ruraux. C
 
 [p. 93] la goutte? » Et les gardes nationaux de répondre: « Viens la chercher, cochon! »
 
-Le soir, avant notre départ de Levallois, nous étions couchées, mais quelques hommes causaient encore sur le pas de la porte, lorsqu'une balle traverse la jambe de l'un d'eux. Le docteur n'étant absent, c'est moi qui l'ai pansé. Cette balle a partir d'une maison voisine. On a fait des perquisitions qui sont restées sans résultat.
+Le soir, avant notre départ de Levallois, nous étions couchées, mais quelques hommes causaient encore sur le pas de la porte, lorsqu'une balle traverse la jambe de l'un d'eux. Le docteur n'étant absent, c'est moi qui l'ai pansé. Cette balle a dû partir d'une maison voisine. On a fait des perquisitions qui sont restées sans résultat.
 
 Chère mère, Lundi matin.
 
 La nuit a été orageuse, mais, Dieu merci, sans grand dommage. Un seul tué et quatre blessés légèrement. Notre maison n'est effrondrée sous les bombes, mais notre écurie était au sous-sol, n'a rien eu. Il y avait défense expresse de tirer: nous avions la garde des munitions, et les obus pleuvaient bien assez. La fusillade n'avait plus le même son. C'étaient exclusivement des balles explosibles. (1) Henri était chef de poste à nous étions que douze, la où il y aurait fallu être trente. Heureusement nos blessés ont être apportés pendant qu'il faisait encore jour, car il était défendu d'avoir de la lumière.
 
-Deux des nouvelles ambulancières vont être, je crois, renvoyées; elles ont une peur atroce; mais la grincheuse et une autre ont bravement gagné dans mon estime. Nos hommes ont été vraiment héroïques, et cependant les Versaillais les excitaient par mille insultes et bravades. Nous montions sans bruit deux pièces de canon, lorsque ces gredins envoyent une bombe à pétrole dans la maison que nous occupions. Il fallut dégeurpir, et la lueur de l'incendie empêcha nos artilleurs de terminer leur ouvrage. C'était superbe!
+Deux des nouvelles ambulancières vont être, je crois, renvoyées; elles ont eu une peur atroce; mais la grincheuse et une autre ont bravement gagné dans mon estime. Nos hommes ont été vraiment héroïques, et cependant les Versaillais les excitaient par mille insultes et bravades. Nous montions sans bruit deux pièces de canon, lorsque ces gredins envoyent une bombe à pétrole dans la maison que nous occupions. Il fallut dégeurpir, et la lueur de l'incendie empêcha nos artilleurs de terminer leur ouvrage. C'était superbe!
 
 Nous avons été relevés ce matin; nous voici en repos pour 48 heures; aussi suis tranquille. Du reste mon major est très prudent, trop prudent à mon avis. Ta lettre m'est arrivée hier, tu penses si j'ai été contente. Ce matin on
 
@@ -857,9 +885,11 @@ Chère mère,
 
 Je viens de ramener mon pauvre Henri sérieusement blessé. Un éclat d'obus lui a enlevé un doigt et bien atimé un autre; puis il est entré dans le côté et a traversé la cuisse de part en part. On voulait l'envoyer à Beaujon, mais il a préféré rentrer chez lui, où il sera soigné par le major de notre bataillon, lequel revint aussi ce matin. Je t'écrirai dans la voiture d'ambulance, je ne sais si tu pourras me lire. — Je t'embrasse et compte sur ta visite.
 
+Alix
+
 Chère mère,
 
-Je suis bien en peine de Paul et de vous; écris-moi pour me dire où il est et ce qu'il fait. N'est-ce pas désolant de ne pas pouvoir être ensemble dans un pareil moment! Hier matin j'ai été à la mairie, où M. Salomon m'a donné une lettre pour un chirurgien. Celui-ci est venu immédiatement. C'est un homme âgé. Il a fait un pansement qui m'a paru très bien fait; en tout cas, il y a mis beaucoup de soin et d'attention. Le doigt ne pourra pas être conservé. Aujourd'hui il mettre quelque chose dessus pour faire sortir les esquilles. Les deux autres plaies l'ont effrayé. Il a enfoncé dans l'une une sonde qui a disparu jusqu'à 15 centimètres. Il croit que c'est le même éclat qui a traversé. Enfin je vois que ces blessures, que je considérais
+Je suis bien en peine de Paul et de vous; écris-moi pour me dire où il est et ce qu'il fait. N'est-ce pas désolant de ne pas pouvoir être ensemble dans un pareil moment! Hier matin j'ai été à la mairie, où M. Salomon m'a donné une lettre pour un chirurgien. Celui-ci est venu immédiatement. C'est un homme âgé. Il a fait un pansement qui m'a paru très bien fait; en tout cas, il y a mis beaucoup de soin et d'attention. Le doigt ne pourra pas être conservé. Aujourd'hui il va mettre quelque chose dessus pour faire sortir les esquilles. Les deux autres plaies l'ont effrayé. Il a enfoncé dans l'une une sonde qui a disparu jusqu'à 15 centimètres. Il croit que c'est le même éclat qui a traversé. Enfin je vois que ces blessures, que je considérais
 
 [p. 95] comme beaucoup moins graves que celles de la main, ne sont pas sans danger. Ce médecin recommande une propreté extrême. Il faut le changer souvent de linge et tu sais que ce n'est pas facile, mais j'y veillerai avec soin, car l'odeur est déjà horrible.
 
@@ -872,13 +902,19 @@ Je sais à peine ce qui se passe, puisque je ne sors pas. Notre bataillon est re
 Je vous embrasse tous bien tendrement.
 Ta fille qui t'aime.
 
+Aux
+
+8
+
 Le 21 mai la porte du bastion 64 près de la porte de Saint-Cloud ayant été ouverte par trahison, les troupes des généraux Douay, de Cissey, Ladmirault et Vinoy entraient dans Paris.
 
 Les partisans du Gouvernement de Versailles, pour ne pas être confondus avec ses ennemis, se hâtèrent de prendre comme insigne un brassard tricolore. Ma mère qui tremblait à l'idée de me voir fusiller, me dit timidement: « Laisse-moi coudre ce brassard à ta manche. » Je pris le ruban et je le déchirai. Aussitôt je vis la figure de ma mère s'illuminer de joie. D'un côté elle aurait voulu me sauver du danger, de l'autre elle m'eût un peu méprisé, si j'avais commis cette lâcheté de renier mes convictions dans un pareil moment.
 
 [p. 96] Madame Milliet à M. Félix Milliet
 
-Nous sommes vivants. — Non, mon cher ami, il n'est pas possible de te dépeindre l'horreur de la journée d'hier, Paris en flammes. De tous côtés on se battait sur le boulevard Montparnasse et à l'Observatoire, quand tout à coup le feu prend aux baraques du Luxembourg et, un instant après, à la poudrière saute. Notre maison vacille comme par un tremblement de terre; portes et fenêtres volent en éclats. Avec Paul et Louise nous nous précipitons dans le jardin; les éclats d'obus et les balles y pleuvaient. Nous étions à peu près quarante personnes; impossible de fuir, on se battait sur le boulevard. L'attaque et la défense étaient furieuses au Panthéon qu'on avait ordonné de faire sauter. Il y avait une immense quantité de poudre. Nous attendions notre sort, résignés.
+Paris, 25 mai -i.
+
+Nous sommes vivants. — Non, mon cher ami, il n'est pas possible de te dépeindre l'horreur de la journée d'hier, Paris en flammes. De tous côtés on se battait sur le boulevard Montparnasse et à l'Observatoire, quand tout à coup le feu prend aux baraques du Luxembourg et, un instant après, à la poudrière saute. Notre maison vacille comme par un tremblement de terre; portes et fenêtres volent en éclats. Avec Paul et Louise nous nous précipitons dans le jardin; les éclats d'obus et les balles y pleuvaient. Nous étions là à peu près quarante personnes; impossible de fuir, on se battait sur le boulevard. L'attaque et la défense étaient furieuses au Panthéon qu'on avait ordonné de faire sauter. Il y avait là une immense quantité de poudre. Nous attendions notre sort, résignés.
 
 Pendant ce temps l'Hôtel de Ville brûlait, puis les Tuileries, le Ministère des Finances, le Palais de Justice, que sais-je? Je ne puis m'empêcher de croire que ceux qui brûlent tous ces monuments sont des gens vendus, payés pour commettre ces crimes. — Puis, à côté de ces fous, que d'âmes héroïques!
 
@@ -893,6 +929,8 @@ Chère mère,
 Je ne sais si tu es à Paris ou auprès de mon père. Reviens vite, Henri se meurt. Je doute que tu le revoies. C'est horrible! Je t'en prie, viens. Hier les médecins m'avaient prévenue.
 
 Dans une lettre, écrite peu de temps après ces [p. 97] événements, je racontais à J. Nicole la suite qu'ils eurent pour notre famille:
+
+Cher ami,
 
 Il faut que je te dise comment j'ai échappé. Épuisé de fatigue, je rentrais chez moi de grand matin, par d'instants avant l'explosion de la poudrière du Luxembourg. Tu sais que nous demeurons tout auprès; nous crûmes que la maison s'écroulait. Ma mère et ma jeune sœur se jetèrent dans mes bras. Louise s'était légèrement blessée au visage par des éclats de verre. Nous attendions l'explosion probable du Panthéon; tout le quartier se serait peut-être éfondré dans les catacombes.
 
@@ -912,6 +950,8 @@ Le jour même de l'enterrement, le parent d'Henri
 
 Madame Milliet à M. Félix Milliet
 
+Paris, 30 mai 71.
+
 Mon cher ami, j'ai une bien triste nouvelle à t'apprendre, ce pauvre Henri n'est plus. Il est mort hier à 5 heures après dix jours de maladie. Alix est au désespoir. Je voudrais l'emmener aussitôt qu'il sera possible, mais je ne veux laisser personne derrière moi, je veux les emmener tous. et il se passera sans doute encore quelques jours avant qu'il soit possible d'obtenir un laissez-passer. Je suis brisée de fatigue et d'émotion. Peu s'en est fallu que nous périssions tous, quand la poudrière du Luxembourg a sauté.
 
 Le chef de poste à la porte de Saint-Cloud laissera sortir librement Madame Milliet, née de Tucé; M. Paul Milliet, son fils, élève de l'École des Beaux-Arts; Mademoiselle Louise Milliet, sa fille; Madame Veuve Payen, née Milliet, sa fille, pour se rendre à Rambouillet, par Versailles.
@@ -922,7 +962,7 @@ Le Général Commandant la Place,
 
 [p. 99] A la nouvelle du coup qui venait de nous frapper, Fernand écrivit d'Algérie à sa sœur:
 
-Jemmapes, le 13 juin 1871.
+Jemmapes, le 13 juin 1871. Ma chère Alix,
 
 Tu sais si je l'aimais. J'appréciais toutes les bonnes qualités de ce pauvre cher Henri, son bon cœur, son caractère franc et loyal. C'est te dire combien je partage ta douleur et combien je le regrette.
 
@@ -938,6 +978,7 @@ Embrasse pour moi toute la famille. C'est dans ces moments d'épreuve qu'il fait
 
 Je t'embrasse bien tendrement.
 Ton frère qui t'aime.
+Fernand
 
 Leur sang fait une mare affreuse sur la terre...
 O morts pour mon pays, je suis votre envieux.
@@ -946,7 +987,7 @@ O morts pour mon pays, je suis votre envieux.
 
 Leur sang fait une mare affreuse sur la terre...
 O morts pour mon pays, je suis votre envieux.
-
+Victor Hugo
 En 1840, Thiers, présentant son projet de fortifications, repoussait avec indignation l'idée que ses canons pussent être jamais tournés contre les Parisiens: « C'est calomnier un gouvernement quel qu'il soit, disait-il, de supposer qu'il puisse un jour chercher à se maintenir en bombardant la capitale. »
 
 Le 5 août 1871, le même M. Thiers déclarait à l'Assemblée Nationale: « Nous avons écrasé tout un quartier de Paris et le 24 mai: « J'ai versé des torrents de sang ». (1)
@@ -977,6 +1018,8 @@ La guerre des rues dura huit jours. « La tuerie commença dès les premiers mom
 
 L'infamie des Prussiens fut grandement dépassée par celle des Versaillais. Peu de temps avant l'explosion probable de la poudrière du Luxembourg, on avait transporté au séminaire de Saint-Sulpice les deux cents malades et blessés qui se trouvaient dans les baraquements de la Pépinière. La direction de l'ambulance avait été confiée à l'un de nos amis, comme nous disciple de Fourier, au jeune et distingué docteur Faneau. Aussitôt que les Versaillais furent entrés dans Paris, il fit faire une perquisition sévère dans l'ambulance et les quelques armes qui y restaient encore furent déposées à la mairie. Le mercredi matin, après les terribles combats de la rue de Vaugirard et du Vieux-Colombier, un sergent de la ligne, aidé par des ambulanciers, abattit le drapeau rouge qui flottait sur
 
+(1) Camille Pelletan. (a) Henri Martin.
+
 [p. 106] la porte du séminaire et le remplaça par un drapeau tricolore.
 
 Quelques heures plus tard, une brute féroce, le capitaine L..., entra dans l'ambulance à la tête de ses troupes: « Y a-t-il ici des Communards? — Je n'ai que des blessés, répond le docteur. — Mais ce sont des insurgés et vous êtes l'ami de ces coquins. Où est le chef, ici? — C'est moi. » Le capitaine ajusta Faneau de son revolver. « Ne le tuez pas, criait un aide-major. — Rentrez, ou je commence par vous. » Un coup de revolver atteignit à peine la victime. Un soldat l'acheva d'un coup de fusil à bout portant. Un filet de sang jaillit de la plaie. La mort fut instantanée. (1)
@@ -989,11 +1032,11 @@ Dans la chapelle, deux ambulanciers apportaient les morts de la veille; tous deu
 
 [p. 107] balle dans la tête. » Quelques-uns furent fusillés, d'autres percés de baïonnettes, d'autres tués à coups de revolver. Il y avait des mares de sang sur les matelas.
 
-Un docteur, échappé au massacre, alla chercher à la mairie des brassards tricolores. On porta dans la chapelle soixante-quinze cadavres de fusillés. Le corps du docteur Faneau resta trois jours dans la cour. — « Le lendemain, sa malheureuse mère arrivait, folle de douleur. Tandis elle se jetait sur le corps, tantôt elle se précipitait sur l'officier qui se trouvait et lui criait: Assassin! assassin! On m'a dit que le cadavre avait été si maltraité que, comme elle saisissait les mains pour les embrasser, les mains se détachèrent des bras. »
+Un docteur, échappé au massacre, alla chercher à la mairie des brassards tricolores. On porta dans la chapelle soixante-quinze cadavres de fusillés. Le corps du docteur Faneau resta trois jours dans la cour. — « Le lendemain, sa malheureuse mère arrivait, folle de douleur. Tandis elle se jetait sur le corps, tantôt elle se précipitait sur l'officier qui se trouvait là et lui criait: Assassin! assassin! On m'a dit que le cadavre avait été si maltraité que, comme elle saisissait les mains pour les embrasser, les mains se détachèrent des bras. »
 
 On avait fait espérer une médiation de la Presse, mais les Fédérés refusèrent le passage aux délégués. Vermorel et Delescluze décidèrent alors de mourir.
 
-« Derrière la barricade du Château-d'Eau, Vermorel tomba grièvement blessé; c'est que Delescluze vint chercher stoïquement la mort. » (1) Millière fut exécuté sur les marches du Panthéon, par ordre du capitaine Garcin.
+« Derrière la barricade du Château-d'Eau, Vermorel tomba grièvement blessé; c'est là que Delescluze vint chercher stoïquement la mort. » (1) Millière fut exécuté sur les marches du Panthéon, par ordre du capitaine Garcin.
 
 « Delescluze, s'il n'avait pas été affaibli par l'âge et par la maladie, aurait peut-être été l'homme de la révolution. Il a marqué son arrivée au ministère de la guerre par plusieurs mesures heureuses... Une longue déportation avait ruiné sa santé; il ne parlait plus, il respirait à peine; c'était un cadavre ambulant. L'acceptation du pouvoir était le sacrifice des misérables restes de sa vie, et cependant il accepta. Il accepta de
 
@@ -1015,19 +1058,19 @@ On réplique en tuant six mille prisonniers. (3)
 (2) Voir Vuillaume, II. La Vérité sur la mort des otages.
 (3) Georges Bourgin évalue à plus de 20.000 le nombre des victimes. « On fit 38.568 arrestations dont 1.058 femmes et 651 enfants. Les dénonciations s'accumulèrent au nombre de 399.823 dont un vingtième signé, sur le registre de la police. » Ce registre est un des plus honteux souvenirs de la lâcheté humaine.
 
-[p. 109] Si j'avais alors des ennemis personnels, il ne leur eût pas été difficile de découvrir ma retraite. C'est de la Colonie que j'écrivis à mon ami Nicole la lettre suivante, qui résume les principaux faits dont je venais d'être témoin. (1)
+[p. 109] Si j'avais eu alors des ennemis personnels, il ne leur eût pas été difficile de découvrir ma retraite. C'est de la Colonie que j'écrivis à mon ami Nicole la lettre suivante, qui résume les principaux faits dont je venais d'être témoin. (1)
 
 ... Je suis bien triste, cher ami, mon beau-frère est mort, sa femme, qui ne l'avait pas quitté pendant la lutte, a supporté des fatigues et des dangers inouïs. Elle lui tenait le bras aux avant-postes de Levallois-Perret, quand il a été frappé par un éclat d'obus. Ma sœur a montré un dévouement admirable. Elle était ambulancière; bien souvent son drapeau en main, elle allait chercher les blessés au-delà des tranchées. Les Versaillais la laissaient approcher, puis la recevaient par une grêle de balles. Il y avait des balles explosibles. On me tut cela maintenant... De mes camarades, les uns sont morts, les autres sont en fuite ou sur les pontons; ils attendront cette justice qu'on nomme les Conseils de Guerre.
 
-On a beaucoup calomnié la Commune, et puis elle a des amis qui lui ont fait grand tort. Je voudrais seulement te donner une idée de la situation...
+On a beaucoup calomnié la Commune, et puis elle a eu des amis qui lui ont fait grand tort. Je voudrais seulement te donner une idée de la situation...
 
 ... Que diriez-vous à Genève si, par impossible, un Conseil fédéral, nommé dans un moment de panique, insultait les représentants de votre ville, désarmait votre milice, prétendait régler vos affaires municipales, fixer le prix de vos loyers et la date de vos échéances, et enfin s'il cherchait à vous imposer un roi. Heureux Suisses, vous n'avez pas de prétendants. Et quand vous parleriez de vos droits, que diriez-vous si l'on bombardait vos monuments et vos maisons, si l'on tuait des femmes et des enfants, si l'on tirait
 
 (1) Cette lettre a été égarée, ou volée, il ne m'en reste qu'un brouillon incomplet. Le lecteur excusera quelques redites.
 
-[p. 110] sur vos ambulances, si l'on fusillait vos soldats prisonniers, si des traîtres, bons à décorer, ouvraient vos portes, et si dans la ville commençait alors une boucherie infâme et sans nom. J'ai les cadavres entassés sur d'immenses chariots, serrés comme des gerbes par de grandes chaînes, et laissant couler derrière eux des ruisseaux de sang; tandis qu'à midi, déjà, j'ai entendu les feux de peloton qui fusillaient des braves, condamnés sans jugement, et le lendemain, sur les trottoirs, s'étalaient en longues files des cadavres hideusement mutilés. Les soldats massacraient les blessés dans les ambulances. Tous ces crimes ont été prémédités et accomplis de sang-froid par des hommes qui prétendaient agir au nom de la foi et rétablir l'ordre. J'ose dire que la Commune, si elle n'a pas été à la hauteur de sa tâche, n'a jamais rien fait qui approche de cela.
+[p. 110] sur vos ambulances, si l'on fusillait vos soldats prisonniers, si des traîtres, bons à décorer, ouvraient vos portes, et si dans la ville commençait alors une boucherie infâme et sans nom. J'ai vu les cadavres entassés sur d'immenses chariots, serrés comme des gerbes par de grandes chaînes, et laissant couler derrière eux des ruisseaux de sang; tandis qu'à midi, déjà, j'ai entendu les feux de peloton qui fusillaient des braves, condamnés sans jugement, et le lendemain, sur les trottoirs, s'étalaient en longues files des cadavres hideusement mutilés. Les soldats massacraient les blessés dans les ambulances. Tous ces crimes ont été prémédités et accomplis de sang-froid par des hommes qui prétendaient agir au nom de la foi et rétablir l'ordre. J'ose dire que la Commune, si elle n'a pas été à la hauteur de sa tâche, n'a jamais rien fait qui approche de cela.
 
-Parlera-t-on de quelques arrestations arbitraires? Du moins, elle n'a pas le triste courage d'envoyer trente mille hommes sur les pontons. La Commune n'existait plus, ses membres étaient déjà tués, prisonniers ou dispersés, lorsque deux grands crimes ont été commis: le massacre des otages et les incendies. Un bien petit nombre d'hommes surexcités par les déclamations d'agents provocateurs, soudoyés peut-être par les Prussiens, furent saisis d'une sorte de folie furieuse. D'autres, sachant qu'ils allaient mourir, ont cru que Paris voulait mourir avec eux. Ils ont agi comme le capitaine de vaisseau qui, sans consulter l'équipage, fait sauter navire et matelots plutôt que de se rendre. Ces fanatiques ne savaient pas que les monuments, les musées, les bibliothèques, trésors accumulés pieusement par le passé, sont la propriété de l'avenir; nul n'a le droit de les anéantir. Moi qui considère les chefs-d'œuvre de l'art comme des êtres vivants et qui donnerais volontiers ma vie pour sauver la Joconde ou la Vénus de Milo, je reconnais que ces hommes sont coupables; ce que j'affirme pourtant, c'est que leur crime, si grand qu'il soit, est politique. (1)
+Parlera-t-on de quelques arrestations arbitraires? Du moins, elle n'a pas eu le triste courage d'envoyer trente mille hommes sur les pontons. La Commune n'existait plus, ses membres étaient déjà tués, prisonniers ou dispersés, lorsque deux grands crimes ont été commis: le massacre des otages et les incendies. Un bien petit nombre d'hommes surexcités par les déclamations d'agents provocateurs, soudoyés peut-être par les Prussiens, furent saisis d'une sorte de folie furieuse. D'autres, sachant qu'ils allaient mourir, ont cru que Paris voulait mourir avec eux. Ils ont agi comme le capitaine de vaisseau qui, sans consulter l'équipage, fait sauter navire et matelots plutôt que de se rendre. Ces fanatiques ne savaient pas que les monuments, les musées, les bibliothèques, trésors accumulés pieusement par le passé, sont la propriété de l'avenir; nul n'a le droit de les anéantir. Moi qui considère les chefs-d'œuvre de l'art comme des êtres vivants et qui donnerais volontiers ma vie pour sauver la Joconde ou la Vénus de Milo, je reconnais que ces hommes sont coupables; ce que j'affirme pourtant, c'est que leur crime, si grand qu'il soit, est politique. (1)
 
 (1) Je croyais que la peine de mort avait été abolie en matière politique.
 
@@ -1039,7 +1082,9 @@ Henri Payen s'était en effet lancé, avant la guerre, dans des entreprises comm
 
 Fernand à sa mère
 
-Quel coup de foudre! chère mère! Que tu dois avoir de tourments! J'étais au bureau lorsque j'ai reçu ta lettre. J'ai été obligé de rentrer précipitamment chez moi; j'avais le cœur si gros que je sentais les larmes me monter aux yeux. Pauvre Alix! Elle a du courage, je le sais; mais il lui en faudra pour supporter ce nouveau malheur. Certes la perte d'argent est cruelle, mais j'entends bondonner à mes oreilles ce terrible mot de faillite. La perte de l'honneur serait trop cruelle. Enfin, j'en perds la tête! — As-tu croire un seul instant, chère mère, qu'il me vienne jamais à la pensée de blâmer une de tes actions? Tu as toujours été guidée par ton bon cœur, tu as bien fait. — Ce qui me nauvre et me serre le cœur, c'est de penser que vous être obligée de vous gêner, de vous priver peut-être. Surtout que ce ne soit
+Bône, 20 août 1871.
+
+Quel coup de foudre! chère mère! Que tu dois avoir de tourments! J'étais au bureau lorsque j'ai reçu ta lettre. J'ai été obligé de rentrer précipitamment chez moi; j'avais le cœur si gros que je sentais les larmes me monter aux yeux. Pauvre Alix! Elle a du courage, je le sais; mais il lui en faudra pour supporter ce nouveau malheur. Certes la perte d'argent est cruelle, mais j'entends bondonner à mes oreilles ce terrible mot de faillite. La perte de l'honneur serait trop cruelle. Enfin, j'en perds la tête! — As-tu croire un seul instant, chère mère, qu'il me vienne jamais à la pensée de blâmer une de tes actions? Tu as toujours été guidée par ton bon cœur, tu as bien fait. — Ce qui me nauvre et me serre le cœur, c'est de penser que vous allez être obligée de vous gêner, de vous priver peut-être. Surtout que ce ne soit
 
 [p. 112] pas pour moi, chère mère, bien d'autres sous-lieutenants vivent avec leurs appointements, je puis bien faire comme eux et ne saigner un peu. — Je n'ai qu'à jeter un regard en arrière dans ma vie, pour me trouver relativement heureux. Le beau malheur, quand j'irais quelque fois de moins au café, ou que je porterais un peu plus longtemps la même tunique! Que dit mon oncle de tout cela?...
 
@@ -1047,7 +1092,7 @@ Madame Alix Payen n'étant pas mariée sous le régime de la communauté de bien
 
 Bien peu, je crois, parmi nos camarades de la Légion du Génie ont survécu aux massacres. Ceux qui restaient se trouvèrent dispersés au loin; je n'en ai revu aucun. L'un d'eux, cependant, échappé miraculeusement à la mort, a raconté à nos amis de Vesly et Léon C... son émouvante histoire. (1)
 
-Dollé c'était un jeune serrurier, maigre petit blondin à l'œil éveillé, très crâne dans le danger comme beaucoup de nos loustics parisiens. On assurait qu'il avait été fusillé; des témoins l'avaient tomber. Grand fut
+Dollé c'était un jeune serrurier, maigre petit blondin à l'œil éveillé, très crâne dans le danger comme beaucoup de nos loustics parisiens. On assurait qu'il avait été fusillé; des témoins l'avaient vu tomber. Grand fut
 
 (1) Voir pour plus de détails l'intéressant article publié par M. de Vesly dans la Normandie, 1899, page
 
@@ -1055,7 +1100,7 @@ Dollé c'était un jeune serrurier, maigre petit blondin à l'œil éveillé, tr
 
 « Dès que les troupes de Versailles eurent pénétré dans Paris, raconta Dollé, il nous fallut abandonner la caserne Lowendal et battre en retraite. Nous nous retirions de barricade en barricade, accablés par le nombre. Rue Gay-Lussac, des fuyards nous avertirent que nous allions être cernés. Toute résistance était impossible; je jetai mon fusil dans le soupirail d'une cave et tâchai de trouver un refuge chez des amis, mais toutes les portes restèrent impitoyablement closes. — Je rôdais du côté de mon logis, dans une ruelle de la Montagne Sainte-Geneviève, à la nuit tombante, quand je fus appréhendé par une patrouille et conduit à l'École Polytechnique. Là, sans autre forme de procès, on nous aligna contre un mur, et l'on tira dans le tas. L'émotion me fit tomber en syncope et je m'affaissai, juste au moment où le chef du peloton commandait: Feu! — Je ne sais combien de temps s'était écoulé lorsque je repris connaissance. Il était nuit close, j'étais à moitié enseveli sous des cadavres et tout couvert d'un sang encore chaud. Je me palpai. Pas une égratignure! Je n'osais donner signe de vie. Un lieutenant, désireux de nettoyer promptement la cour, ordonna de charger sur un fourgon « cette vermine démocratique et internationale je vis alors un sergent s'avancer, un falot à la main, un revolver de l'autre, prêt à donner le coup de grâce à ceux qui respiraient encore. Quand il s'approcha de moi, je me redressai subitement d'un bond. Étonné, le sergent resta un instant perplexe, puis il se décida à me conduire
 
-[p. 114] devant l'officier supérieur. — J'expliquai que je n'avais fait qu'obéir à mes chefs, que j'avais une femme et un enfant... Le colonel, pris de pitié, me fit donner une cotte d'ouvrier en échange de mon uniforme. — « Tu as ton compte, dit-il, va, et ne recommence plus. »
+[p. 114] devant l'officier supérieur. — J'expliquai que je n'avais fait qu'obéir à mes chefs, que j'avais une femme et un enfant... Le colonel, pris de pitié, me fit donner une cotte d'ouvrier en échange de mon uniforme. — « Tu as eu ton compte, dit-il, va, et ne recommence plus. »
 
 Les actes de clémence furent si rares à cette époque que j'ai cru devoir en signaler un.
 
@@ -1069,7 +1114,7 @@ Sur une barricade, au milieu des pavés
 Souillés d'un sang coupable et d'un sang par lavés,
 Un enfant de douze ans est pris avec des hommes.
 — Es-tu de ceux-là, toi? — L'enfant dit: Nous en sommes.
-— C'est bon, dit l'officier, on te fusiller.
+— C'est bon, dit l'officier, on va te fusiller.
 Attends ton tour. — L'enfant voit les éclairs briller,
 Et tous ses compagnons tomber sous la muraille.
 Il dit à l'officier: Permettez que j'aille
@@ -1136,9 +1181,9 @@ Ton agonie enfante et ta défaite crée.
 Rien ne t'est refusé; ce que tu veux sera.
 
 Les poètes ont reçu le don de prophétiser l'avenir. Hugo en fait surgir la claire vision. Qu'on le souhaite ou qu'on le redoute, la révolution sociale est devant nous. Les temps sont proches où sa grande vague submergera nos institutions caduques:
-
-O flot, c'est bien. Descends maintenant. Il le faut...
+LE VIEUX MONDE O flot, c'est bien. Descends maintenant. Il le faut...
 Ta vague monte avec la rumeur d'un prodige!
+(I) Camille Pelletan.
 
 C'est ici ta limite. Arrête-toi, te dis-je.
 Les vieilles lois, les vieux obstacles, les vieux freins,
@@ -1151,13 +1196,13 @@ N'y touche pas, va-t-en, ce sont les choses saintes.
 Redescends, et tais-toi! J'ai construit ces enceintes
 Autour du genre humain et j'ai bâti ces tours...
 Mais tu rugis toujours! mais tu montes toujours!
-Tout s'en pêle-mêle à ton choc frénétique:
+Tout s'en va pêle-mêle à ton choc frénétique:
 Voici le vieux missel, voici le code antique,
 L'échafaud dans un pli de ta vague a passé.
 Ne touche pas au roi! ciel! il est renversé.
 Et ces hommes sacrés! je les vois disparaître.
 Arrête! c'est le juge. Arrête! c'est le prêtre.
-Dieu t'a dit: Ne pas plus loin, ô flot amer!
+Dieu t'a dit: Ne va pas plus loin, ô flot amer!
 Mais quoi! tu m'engloutis! au secours, Dieu! la mer
 Désobéit! la mer envahit mon refuge!
 

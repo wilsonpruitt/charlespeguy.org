@@ -184,8 +184,9 @@ exerçait la profession d'avocat au conseil provincial
 d'Arras, comme le grand-père l'avait été avant lui. La
 famille, originaire d'Irlande, avait émigré sous le règne
 d'Henri VIII ou d'Édouard VI, à la suite de persécutions religieuses; (1) elle était devenue propriétaire
-dans le bourg de Carvin, sur la route d'Arras à Lille;
-D'après E. Hamel /Histoire de Robespierre, tome I), c'est là une
+dans le bourg de Carvin, sur la route d'Arras à Lille; ;
+
+(1) D'après E. Hamel /Histoire de Robespierre, tome I), c'est là une
 simple tradition accréditée par la présence d'un oncle de Maximilien dans la loge Constance. Au seizième siècle, les branches de la
 famille Derobespierre étaient déjà fort nombreuses en Artois.
 L'éminent historien ne combat point d'ailleurs cette tradition,
@@ -307,7 +308,7 @@ chantaient, il restait muet; et jusqu'au milieu des saints mystères
 et au pied de l'autel chargé de la Victime sainte, où la surveillance
 contenait son extérieur, il était aisé de s'apercevoir que ses aflections et ses pensées étaient fort éloignées du Dieu qui s'offrait à
 ses adorations. » La vie et les crimes de Robespierre, par M. Le Blond
-de Neuvéglise (l'abbé Proyart). Augsbourg, 1795, — Ainsi, dès
+de Neuvéglise (l'abbé Proyart). Augsbourg, 1795, — in-8. Ainsi, dès
 l'âge de quinze ou seize ans, Robespierre avait secoué le joug du
 catholicisme. A sa sortie du collège, il demeura en très bons termes
 avec l'abbé Proyart, comme avec tous ses anciens professeurs.
@@ -425,7 +426,7 @@ et arrivait, dans la plus pure langue, à convaincre
 chacun de la justesse de ses vues. Un de ses camarades de la société des Rosati écrivait, vers cette
 époque, la strophe suivante: »
 
-J'entends la voix de Robespierre!
+Ah! redoublez d'attention! J'entends la voix de Robespierre!
 Ce jeune émule d'Amphion
 Attendrirait une panthère!
 
@@ -640,7 +641,7 @@ Malgré la présence du roi, les assistants firent entendre
 un vrai tonnerre d'applaudissements. (1)
 
 L'ouverture des États généraux eut lieu le 5 mai dans
-la salle des Menus, en présence de 1177 assistants dont
+la salle des Menus, en présence de 1177 77 assistants dont
 293 membres du clergé, 289 membres de la noblesse et
 
 (1) Il faut dire que l'évêque de Nancy, M. de la Fare, avait flétri
@@ -775,9 +776,9 @@ des pièces essentiellement intéressantes et nécessaires
 
 [p. 32] aux éclaircissements de la plus fatale conspiration qui
 fût jamais tramée? Je ne le crois pas. Les ménagements
-pour les conspirateurs sont une trahison envers le
+pour les conspirateurs sont une trahison envers le Peuple. » (1)
 
-Le juillet, les amis de Besenval, qui avait été
+Le 31 juillet, les amis de Besenval, qui avait été
 arrêté avec d'autres contre-révolutionnaires sur les
 ordres de la municipalité parisienne, ayant proposé des
 mesures contre de semblables arrestations afin d'amener sa mise en liberté, Robespierre s'exprima ainsi:
@@ -1089,7 +1090,9 @@ comme indigne de la liste des avocats pour avoir
 ce fait, — demanda l'abolition de l'esclavage et l'absolue égalité politique et sociale des hommes de couleur, vis-à-vis des blancs, aux colonies.
 C'est ainsi qu'il faut toujours nommer Robespierre
 en première ligne, dès qu'il s'agit de combats en
-faveur du droit, de la justice et de la liberté. Pas une « Voici d'autres passages de ce discours de Robespierre en
+faveur du droit, de la justice et de la liberté. Pas une «
+
+(1) Voici d'autres passages de ce discours de Robespierre en
 faveur de l'émancipation des juifs: « Comment a-t-on pu leur
 opposer les persécutions dont ils ont été victimes chez différents
 peuples? Ce sont au contraire des crimes nationaux que nous
@@ -1106,7 +1109,7 @@ despotisme. Et où trouver une logique plus pressante,
 une pénétration plus grande, une conviction plus profonde, un désintéressement plus pur? Remarquons,
 sur ce dernier point, que les comptes rendus ne
 donnent même pas toujours son nom; et il n'y a
-souvent en tête de ses discours que: membre,
+souvent en tête de ses discours que: Un membre,
 ou M. N., ou parce qu'il n'était pas encore suflisamment connu. (1)
 
 Après le transfert à Paris de l'Assemblée constituante,
@@ -1223,7 +1226,7 @@ d'avoir brûlé les châteaux...
 
 D'Espreménil: Dites donc des brigands!
 
-— … Je ne me servirai que du mot « hommes », et
+— … Je ne me servirai que du mot « d'a hommes », et
 je caractériserai assez ces hommes en disant le crime
 dont on les accuse. La force militaire employée contre
 des hommes est un crime quand elle n'est pas absolument indispensable. Le moyen humain proposé par
@@ -1919,7 +1922,7 @@ Mais l'Assemblée, tout en réservant au Corps législatif;
 : le droit de déclarer la guerre, n'accorda pas moins au
 gouvernement le droit de la proposer. Quand la loi
 vint en discussion, Robespierre essaya encore, au nom
-des mêmes arguments, de détourner le péril qu'il prévoyait pour le pays: « Quand je vois la route qu'ont
+des mêmes arguments, de détourner le péril qu'il prévoyait pour le pays: « : a Quand je vois la route qu'ont
 suivie ceux qui veulent avoir de l'influence sur nos
 délibérations, je ne trouve que des motifs de défiance.
 Ceux pour qui la guerre est le premier des besoins
@@ -1943,7 +1946,8 @@ dans la séance du 25 juin, combien il se laissait peu
 guider par des mobiles d'intérêt personnel, combien il
 était disposé, au contraire, à parcourir immuablement
 la voie que lui traçait sa conscience, et sans égard à
-Cette phrase est empruntée au discours du 16 juin. Lorsque les
+
+(1) Cette phrase est empruntée au discours du 16 juin. Lorsque les
 traitements des évêques vinrent en discussion, le 22 juin, Robespierre s'éleva contre les chiffres proposés par quelques représentants: « Quelle est donc la générosité qui convient à une nation
 grande ou petite et à ses représentants? Elle doit embrasser sans
 doute l'universalité des citoyens; elle doit avoir surtout pour objet
@@ -2124,8 +2128,7 @@ défendus... Quelles qu'aient été les raisons qui ont suspendu la
 prononciation formelle de votre réunion, vous serez Français; vous
 l'êtes, puisque vous le voulez et que le peuple français le veut. Ce
 ne sont point des terres dont nous avons besoin, ce sont des hommes
-libres et vertueux! Et quelle contrée nous en offrira, si ce n'est
-vôtre! Si Rome donnait le droit de cité aux peuples qu'elle avait
+libres et vertueux! Et quelle contrée nous en offrira, si ce n'est la vôtre! Si Rome donnait le droit de cité aux peuples qu'elle avait
 vaincus, pourquoi repousserions-nous des frères, vainqueurs comme
 nous du despotisme, et destinés à combattre avec nous pour la conservation de la liberté commune? Voilà la seule politique qui
 puisse faire le bonheur des hommes; voilà du moins ma profession
@@ -2337,8 +2340,7 @@ pas la charge d'une armée permanente. De cruels événements ont
 empêché la France d'entrer dans cette voie. — Note du traducteur.
 
 [p. 81] des fugitifs à Varennes. Le directoire du département
-de Paris, sous la présidence du duc de la Rochefoucauld, s'était aussi déclaré en permanence dès le
-afin de prendre les mesures dictées par la situation.
+de Paris, sous la présidence du duc de la Rochefoucauld, s'était aussi déclaré en permanence dès le 21, afin de prendre les mesures dictées par la situation.
 Le 22 juin, à dix heures du soir, le chirurgien Magnin,
 de Varennes, qui avait parcouru en vingt heures une
 … distance de 298 kilomètres, apporta tous les détails sur
@@ -2424,8 +2426,7 @@ mains de quelques factieux qui le serviront, le trahiront, le caresseront, l'int
 régner sous son nom. Messieurs, rien ne convient aux
 factieux et aux intrigants comme un gouvernement
 faible, c'est seulement sous ce point de vue qu'il faut
-envisager la question actuelle... Qu'on m'accuse sion
-veut de républicanisme; je déclare que j'abhorre toute
+envisager la question actuelle... Qu'on m'accuse si on veut de républicanisme; je déclare que j'abhorre toute
 espèce de gouvernement où les factieux règnent.
 « Messieurs, aux mesures que vous ont proposées les
 Comités, il faut substituer des mesures générales, évidemment puisées dans l'intérêt de la paix et de la
@@ -2647,15 +2648,16 @@ doivent être comme la nation entière et comme la postérité: il ne
 suffit pas même qu'ils soient exempts de toute vue personnelle et
 de toute ambition; il faut encore qu'ils ne puissent pas en être
 soupçonnés... » Il examine ensuite les objections qui avaient été
-faites. On avait dit que les constituants ne trouveraient pas des
-dignes d'eux : «
+faites. On avait dit que les constituants ne trouveraient pas des remplaçants dignes d'eux : «
 En partageant le sentiment honorable pour l'Assemblée actuelle
 qui est la base de cette opinion, je crois exprimer le vôtre en disant
 que nous n'avons ni le droit, ni la présomption de penser qu'une
 nation de vingt-cinq millions d'hommes, libre et éclairée, est
 
 [p. 91] À siastes: « Voilà les véritables amis du peuple, les
-: C'est ainsi que finit l'époque la plus heureuse et la
+: législateurs incorruptibles! »
+
+C'est ainsi que finit l'époque la plus heureuse et la
 moins connue de la vie de Robespierre. Qui pourrait
 trouver quelque chose à reprendre dans cette existence pleine de dévouement et d'abnégation? Jusqu'à
 présent, l'homme d'action a toujours fait oublier le
@@ -2703,7 +2705,8 @@ C'est par là que s'explique son immense popularité
 qui portait son nom de ville en ville, de hameau en
 hameau, comme un symbole de liberté et de justice.
 Les journaux, les sociétés populaires, retentissaient:
-Dans les discussions des 7 et 8 mai 1791, Robespierre demanda hautement l'abolition de l'esclavage; le 7, il s'écrie: « Oui,
+
+(1) Dans les discussions des 7 et 8 mai 1791, Robespierre demanda hautement l'abolition de l'esclavage; le 7, il s'écrie: « Oui,
 dès le moment où dans un de vos décrets vous aurez prononcé
 le mot esclave, vous aurez prononcé votre propre déshonneur. »
 Le lendemain, il improvise à la tribune une de ses apostrophes
@@ -2812,7 +2815,7 @@ les constitutionnels et les triumvirs (Duport, Lameth, Barnave).
 « universelles, d'après le Contrat social, l'idéal législatif de Rous-
 « seau et de Mably. »
 
-« intriguaient, s'agitaient, et lui, immuable. Ils se mêlaient à
+« Ils intriguaient, s'agitaient, et lui, immuable. Ils se mêlaient à
 tout, pratiquaient, négociaient, se compromettaient de toute manière; lui, il professait seulement. Ils semblaient des procureurs;
 lui, un philosophe, un prêtre du droit. Il ne pouvait manquer de
 les user à la longue.
@@ -2925,8 +2928,9 @@ journal, le Patriote français.
 Au retour de Robespierre, quand celui-ci reparut, le
 28 novembre, parmi les Jacobins, sa présence excita de
 prodigieux transports d'enthousiasme et la présidence
-d'honneur de la séance lui fut immédiatement abandonnée.
-Décret du 9 novembre 1791. — Note du traducteur.
+d'honneur de la séance lui fut immédiatement abandonnée. (3)
+
+(1) Décret du 9 novembre 1791. — Note du traducteur.
 (2) Décret du 29 novembre 1791. — Note du traducteur.
 (3) Voici comment le Journal du Club rapporte cet incident
 « Séance du lundi 28 novembre 1791. Présidence de M. Coure Robespierre entre au milieu des plus vifs applaudissements.
@@ -3286,8 +3290,7 @@ Mais ce n'étaient pas seulement les divergences
 d'opinion sur la guerre qui creusaient entre Robespierre et les Girondins un abîme plus large de jour en
 jour: l'antagonisme avait une cause plus profonde, il
 portait sur les principes. Liberté de conscience; liberté
-de la pensée; inviolabilité du foyer domestique;
-vertu et l'intelligence placées au-dessus des privilèges
+de la pensée; inviolabilité du foyer domestique; Ma vertu et l'intelligence placées au-dessus des privilèges
 soif de l'or ou des honneurs, on leur immole tout, et la gloire, et;
 la justice, et l'humanité, et le peuple, et la patrie. Voilà tout le
 secret du cœur humain; voilà toute la différence qui existe
@@ -3376,8 +3379,7 @@ des vues, ce qui ne doit pas surprendre d'ailleurs, puisque Robespierre et Kant 
 Chez Robespierre, comme chez Kant, la déduction des principes
 est toute rationnelle, a priori. Chez tous les deux, il y a une république des esprits intelligents et libres, des « fins en soi ». Rousseau lui-même n'avait-il pas subi l'influence de Descartes? et le
 Contrat social n'est-il pas le type, en sociologie, de cette méthode
-que Stuart-Mill appellera la « méthode mathématique y, et qu'il
-fort au nom de l'empirisme anglais? — Note du [p. 110] traducaux délibérations. Nous retrouverons en lui l'homme
+que Stuart-Mill appellera la « méthode mathématique y, et qu'il critiquera fort au nom de l'empirisme anglais? — Note du [p. 110] traducaux délibérations. Nous retrouverons en lui l'homme
 de la légalité et aussi le combattant infatigable pour
 les droits du peuple. Il se prononça nettement contre
 toute recommandation de candidats aux élections municipales, de la part des Jacobins, parce qu'on doit, en
@@ -3492,7 +3494,7 @@ indépendant; il ne se trouvait soumis en aucune manière au pouvoir disciplinai
 par exemple; de sorte que le tribunal criminel assurait
 à l'accusé le plus de garanties possible pour un jugement impartial. (1)
 ardent amour pour la causes peuple: Quoi! le despotisme que
-vous aviez vaincu vous. punis de votre civisme et de votre victoire; quoi! frappés de cent mille ordres arbitraires et impies,
+vous aviez vaincu vous. a punis de votre civisme et de votre victoire; quoi! frappés de cent mille ordres arbitraires et impies,
 cent mille soldats, l'espoir de la liberté, sans état et sans pain,
 expient le tort d'avoir trahi le crime pour servir la vertu! Venez
 au moins, gardes nationales. Quoi! vous n'êtes pas encore armés?
@@ -3562,8 +3564,7 @@ Je déclare, moi, et je le fais au nom de la Société, qui
 ne me démentira pas, que je préfère l'individu que le
 hasard, la naissance, les circonstances nous ont donné
 pour roi à tous les rois qu'on voudrait nous donner
-: (1) Robespierre devait plus tard montrer dans l'affaire des
-Girondins protestataires du 31 mai, que les paroles que nous
+: (1) Robespierre devait plus tard montrer dans l'affaire des 73 Girondins protestataires du 31 mai, que les paroles que nous
 avons transcrites étaient pour lui une vérité. — Note du traducteur,
 (2) Le même qui lança plus tard le fameux manifeste. Le duc de
 Brunswick ne publia d'ailleurs ce manifeste que sous la pression du
@@ -3792,7 +3793,7 @@ mettre les rieurs de son côté en interrompant le président par ces mots: « P
 
 président! » Et les Girondins ne rougirent pas de le
 récompenser de cet acte héroïque par une mission de
-commissaire civil à
+commissaire civil à Saint-Domingue.
 
 Il détestait au même degré que l'aveuglement passionné des Girondins, l'exaltation avec laquelle certaines
 femmes cherchent à se faire jour; non qu'il voulût
@@ -3906,7 +3907,7 @@ manière analogue dans la Chronique de Paris, ainsi!
 que Brissot dans le Patriote français, Mercier et Carra
 dans {es Annales patriotiques, Gorsas dans le Courrier
 des 83 départements, Prudhomme dans Les Révolutions
-de Paris, mais surtout Louvet dans Sentinelle; car
+de Paris, mais surtout Louvet dans la Sentinelle; car
 particulier à l'intérêt général. J'ai conservé cette place jusqu'au
 moment où je me suis assuré qu'elle ne me permettrait pas de
 donner aucun moment au soin général de la chose publique; alors
@@ -3945,7 +3946,8 @@ quelques échantillons des gentillesses par lesquelles
 les Girondins cherchaient à ébranler la popularité
 toujours croissante de Robespierre; ils allèrent même, —
 risum teneatis, — jusqu'à l'accuser d'être payé par la
-liste civile. ;
+liste civile. ; (2)
+
 Mais Robespierre devait sortir vainqueur de cette
 lutte parce que la véritable foi démocratique manquait
 aux Girondins tandis que leur adversaire était la
@@ -4147,7 +4149,8 @@ commun des grands objets intéressant la liberté. L'appel de
 Robespierre ne fut pas entendu et les Girondins multiplièrent
 leurs attaques à un tel point que toute conciliation fut rendue
 impossible. — Note du traducteur.:
-Tout en rendant justice au désintéressement de Marat,
+
+(1) Tout en rendant justice au désintéressement de Marat,
 
 Robespierre aimait assez peu cet homme dont les écarts de plume
 et de langage ont fait un si grand tort à la Révolution. « Marat...
@@ -4287,7 +4290,8 @@ portefeuilles qu'on leur avait enlevés n'étaient pas,
 coûte que coûte, remis entre leurs mains. Robespierre
 ne contestait nullement le danger; mais la question de
 personnes lui semblait indifférente, et il se montra » opposé à toute insurrection partielle (3): « Si, au conSe
-Ou, plus exactement, le roi décida Dumouriez à former un
+
+(1) Ou, plus exactement, le roi décida Dumouriez à former un
 nouveau ministère, en lui promettant de sanctionner les deux
 décrets. — Note du traducteur.
 (2) C'est une erreur. La pétition était opposée au décret. — Note du
@@ -4316,8 +4320,7 @@ enfin, comme dernier affront, les Girondins purent
 voir l'Assemblée intimidée lui accorder les honneurs de
 la séance, pendant qu'une pétition circulait à Paris et
 se couvrait de 20.000 signatures, pétition demandant
-aussi des poursuites judiciaires contre les auteurs du
-juin.
+aussi des poursuites judiciaires contre les auteurs du 20 juin.
 mais qu'il faut réprouver les insurrections partielles faites au nom
 d'intérêts secondaires et suscitées par des personnalités ambitieuses.
 Robespierre et ses amis sacrifièrent leur vie à cette doctrine, le
@@ -4370,6 +4373,10 @@ masque grossier du patriotisme qu'il avait déposé... Ceux qui ont
 mis tout en œuvre pour arrêter votre marche; ceux qui vous
 auraient fait égorger s'ils l'avaient osé, vont se présenter à vous
 avec un air caressant. L'aristocratie et l'incivisme veulent, dit-on,
+
+137
+
+VIII.
 
 [p. 138] et ce que nous appelons politique de juste mioffrir la table de l'hospitalité et le baiser fraternel au patriotisme
 et à la liberté. Que l'honneur d'accueillir la vertu soit réservé à la
@@ -4536,8 +4543,9 @@ professeur Guillaume (de Caen), du journaliste Simond
 du maire de Metz, Anthoine. Celui-ci habitait, comme:
 Robespierre, chez Duplay, dans la rue Saint-Honoré; (1) NS.
 il avait également combattu la motion de Lasource, aux
-Jacobins, dans la séance du
-516 fédérés étaient arrivés entre temps de Marseille;
+Jacobins, dans la séance du 29.
+
+5 516 fédérés étaient arrivés entre temps de Marseille;
 influencés par les Girondins, ils ne voulurent d'abord
 pas entendre parler d'insurrection; mais se déclarèrent
 prêts à combattre, le 4 août, lorsque les Girondins
@@ -4599,7 +4607,7 @@ place Vendôme, membre de la nouvelle municipalité,
 de la Commune révolutionnaire; et il assista régulièrement aux séances, du 12 au 26 août. (1) Il déclina, par
 contre, le poste auquel venait de l'appeler la confiance
 des électeurs, de président du tribunal extraordinaire
-pour la poursuite des défenseurs du Château au août,
+pour la poursuite des défenseurs du Château au 10 août,
 parce que de telles mesures lui répugnaient; (2) il
 refusa de même la qualité de membre du Conseil de
 justice qui venait d'être adjoint au ministère. (3)
@@ -4685,7 +4693,7 @@ un moyen de les prévenir. »
 La France se trouvait alors dans une crise telle qu'il
 n'y en a pas eu de semblable dans l'histoire, ni avant, ni;
 depuis. Dès le premier septembre, le bruit de la prise;
-de Verdun se répandait dans Paris, où la crainte devoir
+de Verdun se répandait dans Paris, où la crainte de devoir
 apparaître les ennemis moins de trois jours après devenait générale. Dans de pareils moments, — nous ne
 voulons pas excuser, mais expliquer, — les masses
 agitées et effrayées sont capables de tout; de sorte
@@ -4755,8 +4763,7 @@ parce qu'ils n'avaient pas trouvé suflisamment de place
 la place Vendôme, à laquelle il appartenait, se réunit en assemblée
 électorale afin de nommer seize électeurs; elle choisit à l'unanimité )
 Robespierre comme président. Robespierre la présida chaque jour,
-du 28 au 31 août, de quatre heures à onze heures du soir. Le
-il avait été nommé premier électeur à l'unanimité moins une;
+du 28 au 31 août, de quatre heures à onze heures du soir. Le 28, il avait été nommé premier électeur à l'unanimité moins une;
 voix. Du 26 août au premier septembre, il ne parut pas à
 la Commune et il a pu dire dans la suite, sans crainte d'un
 démenti: « Avant l'époque où ces événements sont arrivés, —
@@ -4780,8 +4787,7 @@ septembre paraissent avoir été un mouvement spontané de la population parisie
 hommes de garde nationale restèrent sourds à toutes les réquisitions du commandant général Santerre. — Note du traducteur.
 
 dans l'ancien bâtiment électoral, l'Évêché; — l'Assemblée se composait des électeurs de la ville de Paris
-et des cantons ruraux environnants, elle comptait
-membres.
+et des cantons ruraux environnants, elle comptait 992 membres.
 A une heure trente minutes, le Conseil général de la
 Commune s'ajourna pour reprendre la séance à quatre
 heures. A peine la séance avait-elle commencé sous la
@@ -4812,7 +4818,7 @@ Jacobins pour remplir une mission dont l'avait chargé l'assemblée
 — Note du traducteur.
 
 Varennes dénonçait une conjuration en faveur du duc
-de Brunswick. Robespierre appuya la dénonciation. Il À
+de Brunswick. Robespierre appuya a la dénonciation. Il À
 se peut qu'il ait songé à Carra et à Brissot; quoi qu'il
 en soit, ses soupçons n'étaient pas sans fondement:
 Carra avait fait de la propagande, dans les Annales
@@ -4881,7 +4887,7 @@ affirme tenir ce détail de la bouche même de celui qui accompagnait
 Robespierre chez Pétion et qu'il ne pouvait nommer sous la Restauration sans le compromettre. Robespierre avait raconté ce trait
 de lâcheté à Saint-Just, comme on a pu le voir par le fragment de
 rapport cité plus haut. De cette époque date la brouille de Robespierre et de Pétion. Charlotte Robespierre raconte ce qui suit dans
-ses Mémoires: « Quelques jours après les événements des 2 septembre, Pétion vint voir mon frère. Maximilien avait désavoué le
+ses Mémoires: « Quelques jours après les événements des 2 et 3 septembre, Pétion vint voir mon frère. Maximilien avait désavoué le
 massacre des prisons, et aurait voulu que chaque prisonnier fût
 
 le don d'ubiquité. Et deux réactionnaires forcenés qui
@@ -4902,8 +4908,9 @@ Pétion parut piqué de ce reproche, et répondit assez sèchement
 Ce que je puis vous dire, c'est qu'aucune puissance humaine ne pouvait
 les empêcher. Il se leva quelques moments après, sortit et ne revint.
 plus. Toute espèce de relations cessèrent, à partir de ce jour, entre
-lui et mon frère. » — Edition Laponneraye, tome II, page
-Ni Jourgniac Saint-Méard, ni aucun de ceux qui ont été mêlés
+lui et mon frère. » — Edition Laponneraye, tome II, page 414.
+
+(1) Ni Jourgniac Saint-Méard, ni aucun de ceux qui ont été mêlés
 aux journées de septembre. Nous n'avons à ce jour, ni une preuve,
 ni le plus léger indice qui permette d'impliquer Robespierre, même
 pour une complicité morale, dans ces massacres qu'il devait appeler
@@ -4942,7 +4949,8 @@ Bazire et Manuel? Croit-on qu'il aurait réussi là où ces derniers
 avaient échoué? Enfin, en vertu de quels pouvoirs aurait-il été
 haranguer le peuple et empiéter sur la mission de ses collègues ou
 de magistrats régulièrement nommés? — Note du traducteur.
-Il faut noter cependant que Robespierre parut une fois au Conseil général, le 18 septembre, et voici à quelle occasion: Une affiche
+
+(1) Il faut noter cependant que Robespierre parut une fois au Conseil général, le 18 septembre, et voici à quelle occasion: Une affiche
 d'un candidat évincé, Méhée fils, lui avait reproché vivement de ne
 plus siéger à la Commune. Robespierre vint se plaindre d'avoir été
 inculpé dans un placard signé d'un membre de la Commune, — Méhée
@@ -4967,8 +4975,12 @@ Pages
 Avertissement 4
 
 Préface de la première édition allemande.......
-“8 I. — Jusqu'à son entrée dans l'Assemblée natio-
-III. — Pendant l'Assemblée législative (1791-1792).
+“8 I. — Jusqu'à son entrée dans l'Assemblée natio- (1758-1789) 13
+
+II. — A l'Assemblée nationale (1789-1791) 27
+
+III. — Pendant l'Assemblée législative (1791-1792). 95
+
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce huitième cahier
 le mardi 19 janvier 1904.

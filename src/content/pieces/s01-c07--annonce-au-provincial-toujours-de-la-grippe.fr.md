@@ -44,7 +44,8 @@ fidèle, non seulement je laissais dire devant moi des
 sévérités où je ne consentais pas intérieurement, de
 ce Coltineur et de plusieurs œuvres et de plusieurs
 hommes et de plusieurs sujets, mais je crois que
-plusieurs fois j'y
+plusieurs fois j'y acquiesçai verbalement.
+
 Faiblesse dont je fais réparation ici.
 
 Le docteur le premier se rappela que son métier n'était
@@ -171,7 +172,7 @@ condamné à temps. Il peut devenir un condamné à perpétuité, un damné à �
 maître de l'heure. Il n'y a aucune hésitation sur ce
 point: que l'Église, commandant pour Dieu, interprétant
 le commandement de Dieu, la cinquième loi, Tu ne
-tueras pas, interdit le suicide. négliger la santé de son
+tueras pas, interdit le suicide. Or négliger la santé de son
 corps c'est exactement commettre un suicide partiel, un
 suicide préparatoire, un commencement d'exécution de
 suicide. C'est avancer l'heure du compte rendu, la fin
@@ -185,7 +186,7 @@ votre pauvre dame a vraiment contribué à sa propre
 [p. 8] mort, j'ai grand peur que, tout de suite après, son Dieu
 ne l'ait fort mal reçue.
 
-— Vous citez du grec, docteur, non moins abondamment que le citoyen Lafargue.
+— Vous citez du grec, docteur, non moins abondamment que le citoyen Lai Lafargue.
 
 — Le citoyen Lafargue est un savant homme et je ne
 suis pas surpris que tous les intellectuels ensemble
@@ -260,8 +261,7 @@ thar, loi du sang des Bédouins et de presque tous les
 
 Arabes; et nous serions revenus aux Germains et aux
 Scandinaves. Et nous serions retournés à Jéhovah, qui
-[p. 10] ne craint pas de se contredire, et au Deutéronome
-16). Alors nous serions derechef revenus
+[p. 10] ne craint pas de se contredire, et au Deutéronome (xxiv, 16). Alors nous serions derechef revenus
 à Pyrrhus, le fils d'Achille, naguère délaissé. Mais
 Caillaud nous eût hardiment conduits chez certaines
 tribus du désert africain. Et Fraser en Perse. Et
@@ -288,8 +288,7 @@ sous silence tout ce que l'on veut quand même infliger
 Nous aurions dévoré tout cru toute cette érudition.
 Nous nous serions instruits. Et puis nous nous serions
 écriés: Comme c'est beau, la science! Et nous aurions fini par la Déclaration des droits de l'homme
-et du citoyen, des bourgeois révolutionnaires de
-et par le pape Léon XIII, dans sa fameuse encyclique sur le sort des ouvriers. Mais vous ne voulez
+et du citoyen, des bourgeois révolutionnaires de 1789, et par le pape Léon XIII, dans sa fameuse encyclique sur le sort des ouvriers. Mais vous ne voulez
 pas m'écouter. Serait-il vrai que vous fussiez un ignorantiste?
 
 [p. 11] — Le citoyen Lafargue n'est pas un ignorantiste. Il
@@ -933,7 +932,7 @@ seule exception, que l'on ferme la porte au nez [p. 32] à per-
 
 sonne. Ciel ou terre, nous n'admettons pas qu'il y ait
 des morceaux de la cité qui ne résident pas au dedans
-je rêves, ceux de nous qui rêvent, nous sommes aussi parfaitement collectivistes en nos rêves et en nos désirs.
+de la cité. Certitudes, probabilités ou rêves, réalités ou rêves, ceux de nous qui rêvent, nous sommes aussi parfaitement collectivistes en nos rêves et en nos désirs.
 que nous le sommes et dans nos actions et dans nos
 enseignements. Jamais nous ne consentirons à un exil
 prolongé de quelque misérable. A plus forte raison
@@ -1008,16 +1007,13 @@ mauvais. —
 
 Je m'en contenterai d'autant plus volontiers pour
 aujourd'hui que cette adaptation assez fidèle nous fut
-heureusement représentée aux Français. Écoutons ce
-Je sais dans un lieu morne et loin de tout sentier
+heureusement représentée aux Français. Écoutons ce Créon Je sais dans un lieu morne et loin de tout sentier
 
 Un antre souterrain qu'entoure l'épouvante.
 
 J'y vais faire enfermer Antigone vivante.
 
-Mouvement d'effroi du Chœur.
-
-Par son cher dieu Pluton peut-être obtiendra-t-elle
+Mouvement d'effroi du Chœur. Créon continue Par son cher dieu Pluton peut-être obtiendra-t-elle
 
 Que sa prison sans air ne lui soit pas mortelle.
 
@@ -1028,8 +1024,7 @@ Les stériles honneurs rendus aux Dieux d'en bas!
 Antigone se lamente
 
 Dans un rocher murée! oh! quelle mort cruelle!
-La morne
-Périt ainsi soudée à la pierre.
+La morne Niobé Périt ainsi soudée à la pierre.
 
 [p. 35] Antigone se lamente et sa lamentation me paraît
 apparentée à la lamentation chrétienne
@@ -1047,8 +1042,7 @@ Et, là, laissez-la seule et fermez-en l'entrée.
 Puis, qu'elle y meure! ou bien qu'elle y vive enterrée!
 Nous n'aurons pas sur nous son sang. Mais que ses yeux
 N'aient plus désormais rien à voir avec les cieux!
-Antigone se lamente, et l'expression de sa lamentation même est à la fois païenne avec des indications
-Tombeau! mon lit de noce! O couche souterraine
+Antigone se lamente, et l'expression de sa lamentation même est à la fois païenne avec des indications chrétiennes Tombeau! mon lit de noce! O couche souterraine
 Où la mort pour la nuit éternelle m! entraîne!
 Et le chœur lui rappelle fort opportunément que ce
 genre de supplice, que vous ne m'empêcherez pas de
@@ -1162,7 +1156,7 @@ convalescents. Puis c'est vous qui reviendrez chez moi.
 — Car je sais les honneurs que les simples citoyens
 doivent aux moralistes. Revenez vite, monsieur l'honorable, revenez bientôt.
 — Je ne saurais, car j'ai beaucoup de commissions
-) faire à Paris.
+) à faire à Paris.
 — Hâtez-vous, monsieur le commissionnaire, hâtez-vous, car j'attends mon cousin.
 — Qui donc ce cousin?
 . — Et quand mon cousin est là, docteur, on ne peut
@@ -1335,6 +1329,10 @@ nous a donné cet exposé au commencement des remarques sur la première provinc
 
 compte de la règle faite contre les moines.
 [p. 47] LA DERNIÈRE PRÉPARATION
+
+ET LA TENUE DU CONGRÈS
+
+DERNIÈRE PRÉPARATION
 La Petite République du dimanche 15 octobre publiait
 du Comité d'entente la circulaire préparatoire au
 Congrès général des Organisations Socialistes Françaises. Cette circulaire de convocation est reproduite à
@@ -1369,12 +1367,14 @@ en assemblée plénière au siège social, cours du Jardin-Public, 4, a
 pris les décisions suivantes relativement au mandat à donner à ses
 délégués au Congrès général du 3 décembre.
 
+Ordre du jour du Congrès
+
 1— La lutte des classes et la conquête des pouvoirs publics.
 a) Dans quelle mesure, et conformément au principe de la
 latte de classe, base même de l'organisation du Parti, celui-ci peut-il participer au pouvoir dans la commune, le département et l'État?
 
-Voies et moyens pour la conquête du pouvoir. Action
-politique {électorale ou révolutionnaire). Action économique
+b) Voies et moyens pour la conquête du pouvoir. Action
+politique {électorale ou révolutionnaire). Action économique (grèves, grève générale, boycottage, etc.)
 
 RésoLUTION. — a) La lutte des classes, étant le facteur
 essentiel de toute l'évolution historique de l'humanité, est
@@ -1541,7 +1541,7 @@ Après le compte rendu de la deuxième séance de la
 troisième journée, mardi 5 décembre, page 210, on doit,
 si l'on veut bien saisir la continuation du débat, inter-
 (1) Société nouvelle de librairie et d'édition, 17, rue Cujas, Paris.
-— Un fort volume de 502 pages, broché, 4 francs.
+— Un fort volume in-18 de 502 pages, broché, 4 francs.
 
 [p. 54] caler quelques documents, qui ne pouvaient figurer au
 Compte rendu officiel: La Petite République datée du jeudi 7 décembre,
@@ -1588,12 +1588,14 @@ pour le socialisme.
 Le puissant esprit d'unité socialiste et de loyauté qui
 anime l'immense majorité des délégués saura déjouer ces
 manœuvres: elles se retourneront avec une force terrible
-contre leurs
+contre leurs inspirateurs.
+
 Voici le texte de la protestation dont il est question ci-dessus
 Dix députés du Parti ouvrier français ont chargé le
 citoyen Pastre d'appuyer la proposition du citoyen
 Delesalle, tendant à ce que les divers projets soient renvoyés à la commission, que le rapport soit déposé demain, et qu'il n'y ait pas de vote d'escamotage.
-KRAUSS, CADENAT, FERRERO, JOURDE,
+
+l'astre, KRAUSS, CADENAT, FERRERO, JOURDE,
 Gabriel BERTRAND, délégué de la Fédération de
 Vaucluse; CAMELLE, conseiller général, adjoint au maire de Bordeaux; PARISoT, conseiller général de Courbevoie.
 

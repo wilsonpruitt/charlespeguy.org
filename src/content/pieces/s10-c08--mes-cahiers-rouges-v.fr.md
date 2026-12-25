@@ -60,9 +60,10 @@ complètes, le numéro d'ordre de la série,
 capitales de romain et le numéro d'ordre
 du cahier lui-même, dans la série ainsi
 déterminée, en chiffres arabes, de sorte
-que par exemple doit évidemment se
-lire dix-septième cahier de la cinquième
-la date du bon à tirer, ou, à son
+que V-/7 par exemple doit évidemment se
+lire dix-septième cahier de la cinquième série;
+
+b) la date du bon à tirer, ou, à son
 faut, la date du fini d'imprimer, ou, à son
 défaut, la date du cahier même;
 c) le prix actuel
@@ -251,6 +252,9 @@ Le soldat ne dit rien.
 — Cochon de Prussien!.…
 Le soldat a compris. Il sourit, décroche sa blague, en
 menace le gamin, qui recule et s'enfuit.
+
+Cuirassiers blancs
+
 Sur l'avenue. Grand remuement. Les bérets se lèvent,
 les soldats prennent l'attitude militaire. Qu''y a-t-il? Des
 éclatent.
@@ -434,7 +438,7 @@ montre ses premières colonnes, criant, hurlant, dévalant dans un incroyable d�
 contre les maisons pour ne pas être entraînés par le
 torrent.
 
-[p. 168] — Les gendarmes! Les gendarmes! A bas les
+[p. 168] — Les gendarmes! Les gendarmes! A bas les roussins!
 
 Derrière ce troupeau fuyant, nous voyons surgir les
 képis bleus à bande blanche des gendarmes et étinceler l'acier des sabres nus. A
@@ -567,7 +571,9 @@ vidaient leurs verres, l'œil vainqueur, le front haut et,
 voisin, la face illuminée, les yeux pleins de larmes, ah!
 mon vieux, vois-tu. C'est aujourd'hui le plus beau jour « de ma vie!
 
-[p. 172] Survivants d'Austerlitz
+[p. 172] LA COLONNE
+
+Survivants d'Austerlitz
 
 Mardi 16 mai 1871. Nous avons déjeuné, Vermersch
 et moi, à côté du journal, chez un petit marchand de
@@ -706,11 +712,11 @@ Invasion et Commune, d'Armand Dayot, page
 (2) Ce tableau de Daubigny, les Blés mûrs, figure aujourd'hui au
 Louvre, où il a été transporté en 1907.
 [p. 176] sarcle une belle fille, avec un ciel très bas et un bouquet ne à
-A d'arbres.
-
-porterai, disais-je en riant 'à Protot, qui présidait la
+A d'arbres. Un beau jour, je roulerai ce Daubigny, et je porterai, disais-je en riant 'à Protot, qui présidait la
 
 table.
+
+César écroulé
 
 Il y a foule dans la grande salle du ministère. Le
 
@@ -981,7 +987,8 @@ empire allemand, arboré par le vainqueur. Versailles,
 c'était la ville maudite.
 Et, des cœurs gonflés d'enthousiasme et de rage, partait comme une vague immense de réprobation contre
 cette capitale de la défaite, qui, après avoir abrité la
-royauté, avait logé Guillaume et donnait asile aujourd'hui à ceux qui avaient laissé vaincre Paris.
+royauté, avait logé Guillaume et donnait asile aujourd'hui à ceux qui avaient laissé vaincre Paris. A Versailles!
+
 Les bataillons s'ébranlèrent dans la nuit.
 Ce soir-là, j'avais suivi un bataillon de Montmartre,
 Depuis la place Pigalle jusqu'aux grands boulevards,
@@ -991,7 +998,7 @@ triomphe!
 
 [p. 187] Ils sonnent encore à mes oreilles.
 
-Quand nous arrivâmes à la Madeleine, la nuit tombait, vaguement éclairée et là par les pâles clartés
+Quand nous arrivâmes à la Madeleine, la nuit tombait, vaguement éclairée çà et là par les pâles clartés
 des réverbères, à peine alimentés par un gaz parcimonieusement distribué.
 
 Les bataillons montaient l'avenue des Champs-
@@ -1229,7 +1236,7 @@ Duchéne — habitait là-haut, au cinquième, il est venu
 me trouver.
 — Citoyen lieutenant, m'a:t-il dit, vous n'avez pas de
 planton. Me voici. Je ferai toutes vos commissions. Et,
-dès le matin, je serai là, à votre porte. nn.
+dès le matin, je serai là, à votre porte. J'ai accepté.
 Mon planton a introduit les deux gardes. Il est resté
 avec eux.
 Mes deux visiteurs me content qu'ils viennent du
@@ -1582,7 +1589,7 @@ membre du Gouvernement sur la résistance des insurgés. Es
 ne. — C'est de la canaille héroïque, répondait-il. (2)
 LE (1) Indépendance Belge. Correspondance de Versailles du a
 Ta (2) Indépendance Belge. Correspondance du 31 mai 1871. Le mot
-a été attribué au général Le alors ministre de la Guerres A
+a été attribué au général Le Flô, alors ministre de la Guerres A
 
 [p. 207] les beaux brigands!
 C'était en chantant qu'ils partaient au combat. Ils en
@@ -1747,6 +1754,9 @@ Il n'y a là, bien entendu, rien de la faute du directeur
 de la Commune. Il fallait frapper vite. Les coins nouveaux n'étaient pas prêts. On n'eut le temps de rien
 changer au type de 1848. C'est ainsi que Dieu continua
 à protéger la France et aussi la Commune de Paris, au mois de mai 1871.
+
+Reliques
+
 La Monnaie était devenue, en peu de jours, le réceptacle de tout ce que les ministères, administrations,
 
 [p. 216] monuments, possédaient de métaux précieux, sous
@@ -1800,7 +1810,7 @@ A côté, un papier, sur lequel est l'inscription suivante:
 « Morceau du tibia de saint Joseph ».
 
 — Ah! nom de Dieu, c'est trop drôle... s'exclame le
-fondeur.. doit être meilleur que de la corde de
+fondeur.. Ça doit être meilleur que de la corde de
 pendu...
 
 Et, de ses gros doigts, il enfonce la relique dans la
@@ -1810,7 +1820,9 @@ Qu'est-il advenu du morceau du tibia de saint Joseph”?
 
 Camélinat, qui m'a conté l'histoire, n'a pu me le dire.
 
-[p. 218] Fin avril. — Les journaux sont pleins de récits extraordinaires. On a fait d'horribles découvertes dans
+[p. 218] A SAINT-LAURENT
+
+Fin avril. — Les journaux sont pleins de récits extraordinaires. On a fait d'horribles découvertes dans
 l'église Saint-Laurent. En fouillant la crypte, on a mis
 au jour des squelettes. D'abord un. Puis, tout un tas.;
 Ces squelettes appartiendraient à des individus dont la
@@ -1876,7 +1888,7 @@ FREE Au bas de l'escalier, un garde national assis, fume se
 pipe. Il semble le gardien de ce cauchemar.
 — Où est la femme aux cheveux blonds?
 — Je n'en sais rien... —
-Vous l'avez vue? a
+Vous l'avez vue? Moi... non...
 Et le garde, philosophiquement, tire de sa pipe me
 bouffée de fumée. 2 ETES
 line me restait qu'à remonter.
@@ -2020,7 +2032,7 @@ voiture qui nous conduit là-bas nous attend depuis déjà
 une heure.
 A regret, le Général se décide. Il boucle son ceinturon, à.
 coiffe son képi. Je les regarde partir, l'un derrière l'autre,:
-le géant et le
+le géant et le nabot.
 
 Me voilà seul. Maïs la porte du café s'ouvre. Le visiteur jette, comme je l'ai fait tout à l'heure, un regard:
 désappointé sur la salle vide. Il m'a aperçu. C'est Gill.
@@ -2085,7 +2097,8 @@ réclamés comme assesseurs.
 Deux chaises. Nous voici installés derrière un pilier.
 Un orateur est à la tribune — la chaire à précher.
 — Oui, citoyens, c'est le feu grégeois qu'il nous faut...
-Je demande qu'on organise un bataillon de feu grégeois.. En quelques arrosées, les Versaillais sont
+Je demande qu'on organise un bataillon de feu grégeois.. En quelques arrosées, les Versaillais sont flambés...
+
 L'homme disparaît. Nous avons, entre deux discours,
 le temps de regarder.
 Fiché au côté gauche de la chaire, un drapeau rouge.;
@@ -2099,8 +2112,7 @@ La citoyenne est déjà là, les coudes appuyés sur le:
 rebord de la chaire.
 — Citoyens.
 Mais notre attention est autre part.
-— Dommage, me dit Gill, je n'ai pas de crayon. Je
-cela.
+— Dommage, me dit Gill, je n'ai pas de crayon. Je croquerais cela.
 Dans la nef, une centaine d'auditeurs. Pas plus. Une
 douzaine de femmes. Les hommes en fédérés. Quelques-uns fument. Les femmes en caracos. Adossés à un pilier,
 deux gardes assis devant une chaise vide, sur laquelle
@@ -2197,7 +2209,7 @@ impérieuse, au garçon qui est à l'autre bout de la salle:
 Régère tend l'épée, puis, le képi galonné.
 
 [p. 230] Vermersch me pousse du coude. Et, entre ses
-— Il est magnifique.
+— dents Il est magnifique.
 Vermersch, retenu aux avant-postes pendant les mois;
 du siège — il était aide-chirurgien aux ambulances de
 monseigneur Bauer — ne faisait que de rares apparitions à notre brasserie de la rue Saint-Séverin. Il ne
@@ -2256,9 +2268,7 @@ longue. Des verres à la centaine, des bouteilles, des
 canettes pleines de bière blonde, des montagnes de
 brioches, des biscuits en paquets. Personne n'a, pour
 
-[p. 233] le moment, le droit de s'approcher de la table. :
-
-buffet pour l'entr'acte.
+[p. 233] le moment, le droit de s'approcher de la table. : Le buffet pour l'entr'acte.
 Un escalier au fond. Au bas, deux lions de marbre,:
 la patte appuyée sur une boule. Et, adossées aux lions,
 deux gentilles cantinières, chapeau à plumes et corsage
@@ -2295,9 +2305,9 @@ La femme chante. Son nom vole sur les banquettes.
 C'est la Bordas. (1) Elle dit, elle mugit le chant qui l'a.
 déjà rendue célèbre. Au refrain, c'est le délire. Toute la
 salle a repris en chœur: :
-Se Eh bien ! J'en suis! PERTE
+C'est la canaille, Eh bien ! J'en suis! PERTE
 sie Je pousse Vermersch du coude.
-— Lune dis rien...
+— Tu Lune dis rien...
 — Moi? Je regarde les Maréchaux...
 Ah oui! Qu'est-ce qu'ils doivent se dire les Maréchaux!
 La Bordas fait un signe.
@@ -2574,7 +2584,9 @@ Le gérant m'écouta, sans se départir un instant du sérieux professionnel.
 — C'est dommage, monsieur, me dit-il gravement.;
 Neuf ans de cela. La maison a changé de propriétaire.
 
-Midi. — J'ai remonté le boulevard jusqu'à la rue
+rue Gay-Lussac
+
+Midi. — J'ai remonté le boulevard jusqu'à la rue Soufflot.
 
 Je suis seul. Et je m'aperçois qu'autour de moi, le silence est effrayant.;
 
@@ -2792,8 +2804,7 @@ me souvient que nous ne voulions pas l'inscrire sur les
 rôles, quand il s'est présenté. Trop vieux.
 
 — Trop vieux, moi! s'était-il écrié. Est-ce qu'on est
-trop vieux, quand on s'est battu partout, au Cloître
-en Février, en Juin.
+trop vieux, quand on s'est battu partout, au Cloître Saint-Merri, en Février, en Juin.
 
 [p. 256] Comment il était là, comment il avait échappé encore
 une fois à la fusillade, je n'avais pas le temps de le lui
@@ -2849,8 +2860,7 @@ Roullier — est-il besoin de le dire? — ignore l'orthographe. Et il s'en fait
 qui avez eu des parents pour vous faire donner de
 l'instruction! clame-t-il dans sa longue barbe d'insurgé.
 Un jour de Février 1870, quand je faisais, avec Passedouet, mort en Calédonie, un petit brûlot, la Misère, (2)
-(1) La « boutique à Roullier » occupait les locaux du rez-dechaussée, aujourd'hui dépendance du Collège de France, numéro
-de la place Marcellin-Berthelot.;
+(1) La « boutique à Roullier » occupait les locaux du rez-dechaussée, aujourd'hui dépendance du Collège de France, numéro 9 de la place Marcellin-Berthelot.;
 (2) La Misère, petite feuille in-quarto. Sept numéros, du 6 au
 la février 1870. Rédacteurs: A. Passedouet, Maxime Vuillaume,
 32-80, boulevard Montparnasse. La Misère mit en vente la brochure
@@ -2918,7 +2928,8 @@ Ligue des Antiproprios... Encore un qui ne touchera
 pas son terme.
 Et ce brave Roullier, rasséréné, heureux d'avoir joué
 le tour à un de ces proprios auxquels il voulait mal de
-mort, enfilait, pour se redonner des forces, un bock
+mort, enfilait, pour se redonner des forces, un bock écumant...
+
 Le croirait-on, Roullier, au fond, était un sage.
 Quand vint le Quatre-Septembre, il se rappela qu'il
 était cordonnier. Et que, par cela même, il pouvait
@@ -3013,7 +3024,11 @@ Roullier.
 Le vieil insurgé avait été, un matin, trouvé mort dans
 son étroite chambrette de la rue Beaubourg, où l'apoplexie, clémente, l'avait terrassé.
 Il avait quatre-vingts ans.
-— J'ai déjà couru tout le quartier, reprit le vieux
+—
+
+Saint-Séverin
+
+J'ai déjà couru tout le quartier, reprit le vieux
 garde. Il y a tout un tas de morts à Saint-Séverin. On
 dit qu'ils ont été tués dans l'église où ils s'étaient enfermés quand ils se sont vus cernés. Ils sont alignés sur
 la petite place, derrière l'abside, en face la rue Galande.

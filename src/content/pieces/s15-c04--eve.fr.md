@@ -2580,7 +2580,7 @@ C’est à quelque fantôme issu de sa cervelle.
 Et par là vous savez le peu que l’homme rend.  
   
 Et par là vous savez le peu que l’homme pèse,  
-Et qu’il est fétu dans les doigts de la main,  
+Et qu’il est un fétu dans les doigts de la main,  
 Et qu’il est un passant sur le bord du chemin,  
 Tout près de retourner dans sa première glaise.  
   
@@ -3038,7 +3038,7 @@ Ne sont devant les bords de la mer atlantique.
   
 Seule vous le savez nos travaux et nos jours  
 Ne valent pas ces jeux qui baignaient dans l’espace.  
-Et nos soucis armés d’une griffe rapace  
+Et nos soucis armés d’une griffe rapace ce
 Ne valent pas ces jeux qui bondissaient toujours.  
 
   
@@ -3143,7 +3143,9 @@ Vous savez ce que c’est que d’avoir inventé.
 Seule vous avez pu faire la différence,  
 Mesurer l’Océan d’avec un pauvre port.  
 Il fallut demander à la jeune espérance  
-Ce qui jusqu’à ce jour était donné d’abord.  
+Ce qui jusqu’à ce jour était donné d’abord.
+133 Eve.
+  
 
   
 [p. 134] Les autres n’ont connu que d’être malheureux.  
@@ -7069,7 +7071,7 @@ Qui nous rattraperont avec leurs analectes.
 Ce ne sont pas des bras tout chargés de glossaires  
 Qui rameront pour nous sur nos derniers radeaux.  
 Ce ne sont pas ces bleus et ces porte-badauds  
-Qui nous rattraperont des mains garnisaires.  
+Qui nous rattraperont des mains des garnisaires.  
 
   
 [p. 285] Ce ne sont pas des bras tout chargés de lexiques  
@@ -7348,7 +7350,7 @@ Et nous ne fierons rien qu’aux voiles de misère
 Parce que c’est Jésus qui nous les a hissées.  
   
 Et nous ne fierons rien qu’aux voiles de prière  
-Parce que c’est Jésus qui nous les tendues.  
+Parce que c’est Jésus qui nous les a tendues.  
 Et nous ne fierons rien qu’aux voiles de misère  
 Par ce que c’est Jésus qui nous les a pendues.  
   
@@ -7709,7 +7711,7 @@ Par la porte de chêne et par la porte d’orne.
 Ce n’est pas ces portiers et ces grands-chambellans  
 Qui nous feront tourner le coin de cette borne.  
 Ce n’est pas ces courtiers avec leurs bras ballants,  
-Par la porte de hêtre et la porte d’orne.  
+Par la porte de hêtre et par la porte d’orne.  
   
 Ce n’est pas ces portiers et leurs clefs dans le dos  
 Qui nous feront sauter la dernière serrure.  
@@ -7823,7 +7825,10 @@ Qui nous ramasseront notre dernier amour.
 Et ce ne sera pas ces maîtres de lavoir  
 Qui sauront nous laver notre vieille guénille.  
 Et ce ne sera pas ces fils d’une illustre famille  
-Qui descendront pour nous la pente du guévoir.  
+Qui descendront pour nous la pente du guévoir.
+313 A
+Eve. — 18
+  
 
   
 [p. 314] Et ce ne sera pas ces maîtres de dortoir  
@@ -8288,7 +8293,7 @@ Qui nous arracheront d’un autre embrassement.
 Ce n’est pas leurs cordons et leur enlacement  
 Qui nous enseigneront le seul nœud que je sais.  
   
-Et ce ne sera tous ces petits poucets  
+Et ce ne sera pas tous ces petits poucets  
 Qui nous arracheront d’un autre enlacement.  
 Et ce n’est pas leur botte et leur entassement  
 Qui nous enseigneront le seul pas que je sais.  
@@ -8985,7 +8990,7 @@ Qui viendront nous chercher sous les graves cyprès.
 Et ce ne sera pas à ces lèvres trop grasses  
 Que nous demanderons notre baiser de paix.  
   
-Et ce n’est pas ces faussement tenaces  
+Et ce n’est sera pas ces faussement tenaces  
 Qui viendront nous chercher sous les charmes épais.  
 Et ce ne sera pas leurs lèvres de menaces  
 Qui viendront nous donner notre baiser de paix.  

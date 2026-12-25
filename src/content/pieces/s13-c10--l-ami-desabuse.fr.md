@@ -126,7 +126,7 @@ Dans son kiosque à minuit, je rejoindrai la lune
 Avec un cœur perdu d'amour et d'infortune;
 
 l'ami désabusé LATTES
-[p. 18] Elle lentement sous ses voiles flottants,
+[p. 18] Elle va lentement sous ses voiles flottants,
 S'attarde à contempler les lacs et les étangs,
 Et demande de loin au pâtre qu'elle abuse
 Un très lent et très doux appel de cornemuse! a
@@ -144,7 +144,7 @@ Elle entendit aussi les hurlements d'Hécube,
 Marc Aurèle rêvant tout haut sur le Danube,
 Napoléon criant comme un aigle, la nuit, à
 Sur le rocher d'exil où l'Anglais l'a conduit! À
-Elle a vu, ne vit plus — l'Histoire s'en étonne — À
+Elle a vu, ne vit plus — l'Histoire s'en étonne — Les amoncellements de Tyr et Babylone,
 ; Les formidables camps qui préparaient Babel,
 Et la tour d'où Nemrod embarquait pour le ciel! Fe.
 Très loin infiniment, la lune paraît proche,
@@ -490,8 +490,7 @@ Tu peux cueillir tous ses mérites
 
 A chaque branche des buissons.
 
-[p. 36] Il est des fruits, il est des roses Ne:
-ù Fais-y des siestes et des poses:
+[p. 36] Il est des fruits, il est des roses Sur le couvercle du cercueil, Fais-y des siestes et des poses:
 Ne gratte pas le sol du deuil!
 Le Ta grandeur est l'incertitude
 De l'avenir et du destin,
@@ -512,7 +511,7 @@ Et la mâchoire du néant!
 Sur tes nacelles indécises,
 L'espoir, le doute, au gouvernail =.
 Luttent; ce sont des cris, des crises,
-Des chants au milieu du travail, a
+Des chants au milieu du travail, Des sommeils au creux de la vague,
 Puis un incoercible effroi
 Revient, c'est le doute qui vague!
 Le vent de mort souflle très froid! ue:
@@ -559,7 +558,7 @@ LES à C'est le citoyen toujours prêt
 Pour Marathon ou Salamine! La bonté, placement certain,
 Donne pour cent, bien plus de mille;
 Le beau, sur l'oreiller s'éteint,
-Le dévoûment tend sa sébile, Le
+Le dévoûment tend sa sébile, Et la gracile chasteté
 Sur des voluptés anticipe,
 Qui dureront l'éternité,
 A moins cependant qu'on te pipe!
@@ -935,7 +934,7 @@ S'endormait soutenu par des femmes enceintes.
 [p. 56] L'œgipan découvrait en criant: « évohé! »
 Daphnis, sous les rameaux, faisant gémir Chloé!
 L'épanouissement gagnait la bien-aimée,
-: les feuilles baisaient de leur langue pâmée
+: Et les feuilles baisaient de leur langue pâmée
 
 -
 
@@ -1313,7 +1312,7 @@ Non des eldorados, mais mieux, des paradis, à
 Des austères jardins pour d'austères échanges,
 Où les chagrins unis feront envie aux anges!
 Nous serons entre tous, fraternels, attentifs,
-Et ce sont des baisers qu'on prendra sous les ifs, A
+Et ce sont des baisers qu'on prendra sous les ifs, Baisers consolateurs, purs baisers, baisers tendres
 Sur les pieuses mains qui porteront nos cendres.
 
 [p. 93] Par la seule vertu de l'amour, nous vaincrons
@@ -1425,7 +1424,7 @@ Tu verras le parcours du fleuve où nous glissons,
 
 Et des traces de Dieu sur le dos des buissons!!
 
-Mais tu marcheras seul sur la voie incomprise, À
+Mais tu marcheras seul sur la voie incomprise, Et tu t'endormiras en rêvant de Moïse!
 
 L'amour s'éloignera de toi, tu seras las,
 
@@ -1478,7 +1477,7 @@ Les flots vivent pour eux, la plaine, le rocher
 Configurent un corps où l'on voit s'accrocher
 L'insecte parasite au pied mouvant et triste,;
 L'Homme qui meurt et croit que lui tout seul existe,
-IL le long des lacs — regards des soirs en feux —
+II va le long des lacs — regards des soirs en feux —
 Comme une mouche au bord des paupières des bœufs.
 Le globe est un démon qui suit son destin même,
 Sans savoir si l'humain sur son dos meurt ou sème,

@@ -46,7 +46,7 @@ entre les dents. Il est connu pour poète,
 le bon folâtre; mais beaucoup plus comme
 fameux écornifleur. Et toutefois, maître
 François n'est pas un ribleur ordinaire:
-il est savant, presque d'Église sera
+il est savant, presque d'Église il sera
 peut-être docteur, ou grand juge, ou
 évêque, ou qui sait quoi? En attendant,
 il fait le ribaud et l'espiègle.
@@ -224,7 +224,7 @@ les convulsions à ressusciter sous une
 forme nouvelle.
 
 [p. 22] Enfin, il a fallu Verlaine. Le pauvre
-Lélian, comme Villon, à la même
+Lélian, né comme Villon, à la même
 heure du siècle, lui a succédé de toutes
 les manières, puisqu'il semble avoir commencé sa vraie vie de poète vagabond et
 sacré, à l'âge où Villon termina la sienne.
@@ -468,8 +468,7 @@ rocher sous bois. La courte phrase est un
 mets simple, de qualité parfaite, assaisonné de parfaites épices. Toute la bouche
 en est enchantée. Le palais se parfame. es
 La saveur se répand dans toute la tête.
-On goûte ce qu'il dit.
-LE avec lui: on y est.
+On goûte ce qu'il dit. On Va, on LE avec lui: on y est.
 
 [p. 35] PIE S'* n'ayment fors que pour l'argent,
 On ne les ayme que pour l'eure.
@@ -478,7 +477,7 @@ LIRE S'il m'eust dit que je le baisasse….
 Mais que ce jeune bacheler Laissast ces jeunes bacheletes? Non! et le deust on vif brusler. Faulse beauté qui tant me couste chier,
 Charme félon, la mort d'ung povre cuer,…
 
-ne [p. 36] Et à pour mieulx des corps s'aisier... Tout aux tavernes et aux filles.
+ne [p. 36] Et à nu pour mieulx des corps s'aisier... Tout aux tavernes et aux filles.
 SUR Où mieulx te plaist qu'onneur ceste meschance.
 Villon, le premier aussi, me semble
 avoir connu l'extrême dépit de la luxure.
@@ -533,8 +532,7 @@ ce qui pourrait bien être dit contre eux,
 quand il n'y a rien à en dire.
 Mais la luxure se parle cruellement à
 elle-même, sans remuer les lèvres. Et
-plus: il est silencieux, plus son péché est
-paroles intérieures. Car la luxure est
+plus: il est silencieux, plus son péché est intarissable en postulations secrètes, en paroles intérieures. Car la luxure est
 toute pleine de remords. Et l'ironie n'est
 pas plus forte, dans Villon, que n'est
 partout présente la repentance.
@@ -602,8 +600,7 @@ et plein de nonchaloir. Un petit homme au
 regard perçant, dans une orbite creuse.
 Le poil rare, et de bonne heure le front;
 chauve. Il portait volontiers la tonsure, ne
-perdant rien à passer pour un clerc.
-et là, dans ses prisons, on lui faisait la
+perdant rien à passer pour un clerc. Çà et là, dans ses prisons, on lui faisait la
 tête rase, chef, barbe et sourcil, comme
 un navet qu'on râpe.
 Un grand crâne tondu, un front haut
@@ -755,7 +752,11 @@ c'est sa jeunesse qui pousse l'éclat de rire:
 mais est-ce lui? Le génie de la satire est
 le plus involontaire. On ne sait pas ce
 qu'eût été Villon dans son âge plus mûr.
-: Je ne vois rien, dans Villon, de cette
+:
+
+VI
+
+Je ne vois rien, dans Villon, de cette
 étrange perversité qu'on lui attribue, plus
 qu'on ne la lui reproche. S'il était pervers, il ne serait pas si fort.
 Au contraire, il est criminel avec innocence. Comme Verlaine, et encore plus.
@@ -852,6 +853,8 @@ maîtresse, pour maudire son supplice ou
 pour avilir sans merci. L'indignité
 des amours n'en bannit pas le martyre.
 
+IX
+
 Villon, dans la crapule, ou à la cour
 d'Orléans, au cachot, sur les routes, reste
 toujours écolier, et toujours un peu de
@@ -895,6 +898,9 @@ une meilleure confrérie; suppôt de taverne
 plutôt que de Sorbonne; et pendu, faute
 de mieux. Ou faute d'être juge: il le
 dirait, je pense.
+
+X
+
 Comme il aime son cher Paris! Comme
 il le connaît! Toutes les rues, toutes les:
 tavernes lui sont familières, toutes les
@@ -911,6 +917,8 @@ La mère de Villon était sans doute
 angevine. Lui, Villon, est Parisien de:
 à Paris, s'il en fut jamais un. Et là encore,
 le premier.
+
+XI
 
 Merle plus que rossignol: merle de la
 montagne Sainte-Geneviève où, depuis
@@ -981,11 +989,10 @@ qu'un autre, il écoute la litanie en souriant
 douloureusement; il caresse les mains
 
 [p. 62] ridées au lavoir et au fourneau, toutes Le
-noires; toujours finissant par faire rire
+noires; et toujours finissant par faire rire
 la pauvre femme, il égaye les yeux rouges -
 Le de pleurs pourtant; il défronce, pour un
-instant, le vieux visage plissé par les
-si longues et si creuses de l'angoisse. Et peut-être ne s'en va-t-il pas,
+instant, le vieux visage plissé par les ravines si longues et si creuses de l'angoisse. Et peut-être ne s'en va-t-il pas,
 qu'il n'ait dit avec elle Notre Père, ou
 quelque prière à Notre Dame.
 
@@ -1100,6 +1107,8 @@ point ployer à la commune contrainte.
 
 ,
 
+XVI
+
 On le fait ou trop pervers, ou trop
 
 puéril, Il n'est ni l'un ni l'autre, étant
@@ -1141,7 +1150,7 @@ ce qu'ils voient faire. Il n'est pas d'artiste qui ne soit, pour la moitié, son
 propre témoin. Là, ils s'entendent rire; et
 là, ils s'écoutent pleurer. Ils goûtent leurs
 propres larmes; si, plus douces; ou si,
-plus amères. Ce n'est pas qu'ils en jouissent toujours: loin de; là mais ils éprouvent le sel, ils pèsent le miel de ces pleurs;
+plus amères. es. Ce n'est pas qu'ils en jouissent toujours: loin de; là mais ils éprouvent le sel, ils pèsent le miel de ces pleurs;
 ils veulent savoir la teneur de fiel ou de
 nectar qui y entre.
 
@@ -1185,7 +1194,7 @@ n'avait pas dû consumer tant de jours
 détestables dans le dénûment et à l'hôpital.
 
 [p. 72] Qu'on ne rie pas de Villon accusant la
-54; me fait frémir. Lui, toujours si vrai, il
+pauvreté de sa mort et de ses crimes. Il me fait frémir. Lui, toujours si vrai, il
 lâche l'aveu que de plus grands n'osent
 pas faire. La misère ne tue peut-être pas
 le génie; mais elle le déforme, et l'entrave; elle en fait ces chênes et ces cryptomères que les Japonais élèvent dans un
@@ -1252,7 +1261,7 @@ que l'horreur de la vie le cède aux ridicules; la raillerie l'attache au plaisi
 de l'en détourner. Pour rire au cimetière,
 il n'attend pas d'y être forcé, là-dessous.
 Villon, souvent, c'est Yorick à Paris.
-L'erreur emporte les hommes et là,
+L'erreur emporte les hommes çà et là,
 comme le vent les feuilles. La pauvreté
 est la source de toute injustice. Elle fait
 la faiblesse; le mal s'en suit, avec le
@@ -1322,6 +1331,8 @@ En ce bordeau où tenons nostre estat.
 Et pour moi, je sais bien qui Villon met
 au bordeau: c'est la vie.
 
+XIX
+
 Où aller enfin, à travers ce charnier? a
 et à qui recourir, si Dieu ne demeurait
 pas la seule espérance?
@@ -1335,7 +1346,7 @@ d'autre forteresse, que la Vierge, « Nostre
 Maistresse ». Se moquant des prêtres, il
 ne tourne pas l'Église en ridicule: il se
 Sarde d'elle, craintif et narquois, prudent
-et docile, ambigu et retrait. Il est
+et docile, ambigu et retrait. Il est religieux désespérément.
 
 Mais il l'est de la bonne manière: cette
 magnifique intelligence abdique. Sans
@@ -1378,7 +1389,9 @@ d'un verset et plus d'un psaume pour l'âme
 du pauvre petit écolier, qui fut nommé
 François Villon. de
 
-[p. 83] A Charnier des Innocents,
+[p. 83] LE POVRE VILLON
+
+Au Charnier des Innocents,
 Dans l'éternel tourbillon
 Où roule toute la terre,
 Où tout s'en va pourrissant,
@@ -1394,7 +1407,7 @@ Ne te feront plus misère:
 C'est toi le plus innocent,
 
 [p. 84] Tous ceux qui furent paissant
-“4 Dans les pleurs et la misère, Me
+Un quignon de vie amère Dans les pleurs et la misère, Me
 Te chantent avec ta mère: CES
 Dors bien, mon pauvre Villon,
 C'est toi le plus innocent.
@@ -1531,9 +1544,9 @@ texte de Villon, une centaine de planches,
 pleines de sens et d'esprit, presque toutes
 dans la forme la plus libre, et quelques-unes
 
-admirables. «
+admirables. « (1)
 
-Ce livre sera l'un des beaux qu'on ait publiés depuis
+(1) Ce livre sera l'un des beaux qu'on ait publiés depuis
 deux cents ans. Je ne ferai qu'un reproche aux caractères,
 dessinés par Bernard Naudin lui-même. Ils sont d'ailleurs
 magnifiques et rappellent l'admirable romain de Nicolas
@@ -1647,6 +1660,9 @@ bien assis. Il lui va, cet air de puissante sauterelle, qui bondit par-dessus le
 idées reçues, jusqu'à ce qu'on la cloue à la
 muraille, et qu'on l'empale à quelque bon
 procès, bien en règle et bien aigu.:
+
+III
+
 La raillerie de Villon, telle que Bernard
 Naudin l'a conçue, est trempée de tristesse.
 Elle est parfois terrible, comme un regard
@@ -1709,6 +1725,10 @@ seulement Yorick, Villon, c'est le Bon Larron
 à Paris. Et tel il fut, selon moi, tel il est à présent dans les images de Bernard Naudin, né
 pour le povre Villon et pour nous le rendre.
 
+Décembre 191 2.
+
+ rendre.
+
 Ne nier Dieux... 1 et EST -
 I. — Bonnes gens, qui l'irez sans doute voir
 A quelques jours près, et peut-être le jour
@@ -1721,18 +1741,23 @@ NV. — Comme il a bien plus d'esprit......
 
 cinquième cahier de la quinzième série
 X. — Comme il aime son cher Paris!..
-. XI. — Merle plus que rossignol.........
-XII. — Il donnait à rougir de lui........
+. XI. — Merle plus que rossignol......... 58
+XII. — Il donnait à rougir de lui........ 59
 XIII. — Comme Verlaine s'en va faire
 retraite 60
 XIV. — Pense-t-on que Villon 63
-XV. — Ses amis allant et venant.........
+XV. — Ses amis allant et venant......... 64
 XVI. — On le fait ou trop pervers, ou trop
-XVII. — Villon sait bien sa mauvaise vie...
+puéril 67
+XVII. — Villon sait bien sa mauvaise vie... 71
 XVIII. — Une profonde connaissance de la vie
-L'erreur emporte les hommes et là......
+L'erreur emporte les hommes çà et là......
 Il croit donc à son malheur, plus qu'à son
+indignité 77
 XIX. — Où aller enfin, à travers ce char- LE
-— Il est à Paris un artiste..............
-IL. — Dans son portrait par lui-même......
+— POVRE VILLON 83
+Villon et son peintre 87
+1. Il est à Paris un artiste..............
+89
+II. — Dans son portrait par lui-même...... 97
 III. — La raillerie de Villon, telle que Bernard Naudin l'a conçue 98 TABLE DE CE CAHIER io3 de Villon, telle que Ber- à

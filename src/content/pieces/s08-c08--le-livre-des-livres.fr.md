@@ -94,7 +94,10 @@ Mais dans les livres vieux où le passé se grave
 Plus immortellement qu'un nom sur une tour.
 
 pour un bibliophile
-les aimez d'amour, comme on aime les choses
+
+à Félix Chambon
+
+VOUS les aimez d'amour, comme on aime les choses
 Que le temps destructeur et rude consacra,
 Vos vieux livres vêtus de robes d'apparat,
 “4 à Qui resongent sans doute avec enchantement,
@@ -104,7 +107,7 @@ Dans le calme bleuté de votre chambre close,
 LU TOITS
 NA ANR Etc.
 
-de 4 [p. 12] Et vous aussi ceux-là en robes neuves
+de 4 [p. 12] Et vous aimez aussi ceux-là en robes neuves
 Comme le rire en fleurs des jardins printaniers,
 Qui rêvent de vieillesse et de mains d'écoliers,
 Livres étincelants de l'empreinte des ors,
@@ -393,7 +396,7 @@ Un doux jeune homme aux bras de son adolescente.
 [p. 34] Ils se diront, tout bas de peut qu'on les entende,
 Les mêmes mots jolis de fièvre et de légende
 Que murmure l'amour de toute éternité;
-tu Leurs corps s'assoupliront aux frissons des caresses,
+Leurs lèvres en baisers mêleront leurs offrandes; Leurs corps s'assoupliront aux frissons des caresses,
 Et quand, un soir de deuil et d'amère détresse,
 ui) L'inévitable mort aura pris leur beauté
 Nul ne saura qui fut l'amant et la maîtresse.
@@ -471,8 +474,7 @@ Ma petitesse avorte en face du passé!
 
 “ol [p. 38] Car au secret du temple où l'âge les agriffe,
 
-Sur les papyrus bruns d'écorce un peu ridée, RFA
-ni ME Nos phrases et nos mots et toutes nos idées de
+Sur les papyrus bruns d'écorce un peu ridée, Sur le parchemin roide ou le papier de chiffe, Nos phrases et nos mots et toutes nos idées de
 je Gisent, à tout jamais vivaces avant nous, Comme un rêve inéclos sommeille en des yeux doux.
 Et je me sens ému de tendresse profonde ?
 Pour ces livres d'hier que le hasard entasse: HAVE
@@ -569,7 +571,7 @@ Tandis qu'un crêpe blanc de Chine effiloché
 Se croise comme un châle et se drape en rucher
 Et vous donne l'aspect d'un rêve qui émerge.
 J'aime ces riens où tant de choses sont encloses;
-Mais j'ai peur qu'en un âge où je ne serai plus,
+Mais j'ai peur (pi' qu'en un âge où je ne serai plus,
 On ne le jette au feu comme du superflu,
 Le petit almanach du chiffonnier de rose.
 
@@ -778,7 +780,9 @@ Le clair secret d'amour où son deuil succomba, mA:
 ‘ONE Et qu'un autre, inquiet de sa chair attristée,
 128 ___. Dans son ivresse vierge ou son orgueil humain,;
 A. A mis sa clameur folle, immense et tourmentée.
-À Où passe, nimbé d'aube et doré de rayons, 5,1
+À vous je n'ai vu de la vie éphémère,
+Ou la laideur s'accouple au mal et au mensonge,
+Qu'un paysage bleu de printemps et de songe Où passe, nimbé d'aube et doré de rayons, 5,1
 Le Comme les vierges d'or des anciens bréviaires,
 Le cortège chantant de mes illusions.
 Vous êtes des amis de toutes les minutes, “4
@@ -794,8 +798,7 @@ Vous répondez à tout ce que je vous demande,
 Puisqu'à mon âme en feu monte de vos feuillets
 Le parfum du passé et des vieilles légendes.
 
-[p. 63] au gré de la
-
+[p. 63] au gré de la rêverie
 à Henri Focillon ce
 Per d'un long jour de soleil et d'ennui
 "Vers le soir, ayant clos les volets et les portes,
@@ -864,7 +867,8 @@ En un bruit sec et court de gouttes d'eau frileuses
 Quand pleuvent au vent les charmilles.
 
 [p. 67] Une odeur de résine emplissait mes poumons
-: Comme la brise immense au loin qui vient des monts
+:
+De vie amère et de fraîcheur, Comme la brise immense au loin qui vient des monts
 Féconde et fait germer la fleur. Dr.
 Mes yeux ne lisaient plus que des lettres sans suite;
 J'ai laissé choir le livre à terre,

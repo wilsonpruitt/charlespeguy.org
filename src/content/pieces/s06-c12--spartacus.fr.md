@@ -57,7 +57,9 @@ BREXOVIR, chef des gladiateurs.
 CATILINA.
 SYLLA.
 TREBONIUS, intendant de Valeria.
-Vœux GLADIATEUR.
+Un Mendiant.
+Un Fossoyeur.
+Un Vœux GLADIATEUR.
 Un VÉTÉRAN LÉGIONNAIRE.
 CITOYEN.
 Me DEUXIÈME CITOYEN.
@@ -105,7 +107,8 @@ Premier citoyen. Des mendiants.
 Deuxième citoyen.. Des filles. ne.
 Artorix. La servante de Lutatia.
 Le Boudoir d'Eutibide à
-Spartacus. Gabinius.
+Spartacus. Gatilina.
+Gabinius.
 Pison. Ocnomao.
 Lucius Bestia. Eutibide.
 Cetegus, Une esclave (muette).
@@ -137,9 +140,15 @@ salle plus petite.
 Tables et escabeaux grossiers, poteries vulgaires, inscriptions et dessins peu décents sur les murailles nues.
 Au cours de l'acte, entrent, sortent et circulent libitum.
 des artisans, des gueux, des gladiateurs, des filles.:
+
+SCENE I
+
 UN ANCIEN GLADIATEUR, UN ANCIEN LÉGIONNAIRE, UN
 SOYEUR, UN MENDIANT, attablés dans la grande salle,
-27 négresse, vaquant à la cuisine et au service.
+LUTATIA MONOCOLA, la cabaretière, sa servante, négresse, vaquant à la cuisine et au service.
+
+LE GLADIATEUR
+
 Holà! sorcière maudite, et ton boudin? de quelle
 carne le fabriques-tu? Les jeux seront finis avant
 que tu ne le serves?
@@ -149,23 +158,34 @@ LE MENDIANT
 Cet honorable fossoyeur a sans doute dérobé pour
 elle, aux corbeaux, un morceau de cadavre qu'elle
 n'arrive pas à cuire dans sa marmite.
-- Morceau de cadavre toi-même, imposteur, avec
+-
+
+LE FOSSOYEUR
+
+Morceau de cadavre toi-même, imposteur, avec
 tes fausses blessures... Ce n'est pas plus dans mes
 caveaux que dans le boudin de Lutatia, que ta carcasse trouvera jamais un asile!
 LE MENDIANT
 Par Pluton! veux-tu que, pour commencer, je!
 fasse quatre ou cinq morceaux de la tienne? Si
 japplique mon poing sur tes crocs -de vieux chacal...
+
+LE FOSSOYEUR
+
 Viens un peu... Allons, viens donc!... Tu n'auras
 plus besoin de te fabriquer des infirmités, quand je t'aurai cassé les pattes pour de bon.
-Ils vont se jeter l'un sur l'autre.
+Ils vont se jeter l'un sur l'autre. LE GLADIATEUR
+
 Assez! je vous dis. Ou je vous prends tous les
 deux par la peau du cou, et je casse vos caboches
 l'une contre l'autre comme deux noix sèches.
+LE LEGIONNAIRE
+
 Paix! voilà le boudin.
 LA SERVANTE
 Voilà, voilà
-Ils se servent et mangent gloutonnement.
+Ils se servent et mangent gloutonnement. LUTATIA
+
 Vous n'êtes pas honteux de vous battre comme
 des chiens, quand toute la ville est en joie, par la
 générosité du grand Sylla? Trois jours de ripaille
@@ -176,10 +196,15 @@ repus?
 LE MENDIANT
 Tiens! le soleil se lève tous les jours; moi, j'ai
 faim tous les jours. Le festin d'hier est loin.
+
+LUTATIA
+
 Et le combat d'aujourd'hui? cent gladiateurs —
 les plus forts, les plus beaux, les plus célèbres de
 l'Italie — qui vont mourir pour vous amuser
 : canaille! ça ne vous a pas retenus au Cirque?
+
+LE FOSSOYEUR
 
 Moi pas. De jeter les morts au charnier ou de les
 réduire en cendres, ça ne me fait rien. Mais de voir
@@ -190,9 +215,15 @@ de Capoue, de Naples et de Rome. J'ai laissé partout des lambeaux de ma chair; 
 dessus. Mais j'ai parié cent sesterces avec Trebonius que Spartacus et ses hommes seraient vainqueurs des Samnites. Et quand j'engage mon
 argent, je ne peux plus regarder le combat. J'ai trop
 d'émotion. :
+
+LE LÉGIONNAIRE
+
 Qui ça, Spartacus? le déserteur Thrace? Il a eu
 trop de chance, déjà, qu'on ne l'exécutât pas sur le
 front de sa cohorte, quand on l'a repris. Un déserteur! C'est là-dessus que tu places tes économies ?
+
+LE GLADIATEUR
+
 Pardon! déserteur.…. Il avait combattu comme un
 lion en Asie. On l'avait promu décurion; il avait.
 
@@ -210,9 +241,11 @@ la bien compris, puisqu'on l'a seulement obligé à
 
 servir comme gladiateur.
 
-3% Un soldat ne connaît que son enseigne, et son
+LE LÉGIONNAIRE Un soldat ne connaît que son enseigne, et son
 
 tribun. Ton Spartacus méritait d'être crucifié. J'espère bien qu'il aura son compte aujourd'hui.
+
+LE GLADIATEUR
 
 Tu aurais bien dû te charger de le lui régler toi-même, son compte. Tu ne connais pas le gaillard,
 
@@ -236,20 +269,33 @@ LE MENDIANT
 Si son pauvre argent allait recevoir un mauvais
 coup, songe donc! Il n'a pas un cœur de roc,
 pour les sesterces.
+Le FOSSOYEUR
+
 Le Cirque est plein?
+
+TREBONIUS
+
 Je crois qu'on ne ferait pas entrer mille personnes
 de plus. Il y a bien, sur les gradins, cent vingt
 
 [p. 9] mille enragés qui ont acclamé Sylla, Sylla l'Heureux, à faire trembler dans l''Olympe Jupiter et
 toute sa clique.
-É Sylla le mérite. Il fait assez grandement les
+É LÉGIONNAIRE
+
+Sylla le mérite. Il fait assez grandement les
 choses!
+
+TREBONIUS
+
 Rien que pour les cinquante paires de gladiateurs,
 il a payé 220.000 sesterces à l'entrepreneur Accianus.
 LE FOSSOYEUR Par Hercule! 220.000 sesterces? LE GLADIATEUR Autrement, Accianus ne se serait pas décidé à
 laisser combattre Spartacus, qui lui a coûté, lui
 seul, 20.000 sesterces. IL aimait mieux le garder
 pour son école, qui n'a jamais eu un maître pareil.
+
+LE LÉGIONNAIRE
+
 Quel génie divin, que le génie de Sylla! Maintenant qu'il a renoncé à la dictature, il est encore le
 maître de Rome et du monde. Cent mille citoyens
 l'acclament d'une seule voix.
@@ -265,7 +311,12 @@ Je l'ai entendu de mes propres oreilles. Je prenais les ordres de sa nouvelle fe
 
 Valeria? la sœur d'Hortensius! Il va bien, notre
 Sylla; c'est la troisième...
+
+LE FOSSOYEUR
+
 Ah! la belle femme!
+
+LE GLADIATEUR
 
 Par Venus, elle est admirable.
 C'est une vraie déesse. Je prenais ses ordres pour
@@ -274,19 +325,29 @@ la litière, quand Sylla s'est tourné vers le consulaire
 [p. 11] Cornelius Dolabella et lui a dit: « Tu crois peut-être que cette plèbe m'applaudit? Non, mon cher,
 elle applaudit mes cuisiniers, qui l'ont gavée de,
 viandes et de vin... Tourbe servile! a-t-il ajouté,
-j'ai eu beau refuser la tyrannie, tu sauras bien trou-
+j'ai eu beau refuser la tyrannie, tu sauras bien trou- un tyran! »
+
+LE MENDIANT
+
 Et les autres, qu'est-ce qu'ils ont répondu? les
 consulaires, les sénateurs, les Pères du Peuple!
 PRIE
 À Se Les sénateurs, rien. Mais Lucius Sergius Catilina
 l'a regardé dans les yeux en murmurant: « Un
 tyran, les lâches le souffriront, les braves le supprimeront. »
+
+LE MENDIANT
+
+Et Sylla?
+
+TREBONIUS
+
 Sylla s'est contenté de hausser les épaules.
 LE MENDIANT
 Il a peut-être bien fait. Avec un lascar tel que
 Catilina, on a plus vite attrapé un coup de poignard
 
-[p. 12] qu'un coup d'encensoir. S'il y avait quelques plébéiens comme ce patricien-là, le peuple romain sortirait de son bourbier. +4
+[p. 12] qu'un coup d'encensoir. S'il y avait quelques plébéiens comme ce patricien-là, le peuple romain sortirait de son bourbier. LE LÉGIONNAIRE
 Possible. Mais si l'on brave Sylla parce qu'il a
 renoncé à la dictature, le premier quis'emparera du
 pouvoir suprême n'y renoncera jamais. Il vous faut
@@ -312,32 +373,47 @@ l'est enfoncée dans la poitrine en hurlant: « Romains, peuple de bourreaux, so
 PREMIER CITOYEN »
 Oui; c'était un Espagnol; sa voix stridente a
 percé tous les bruits du Cirque: « Romains! soyez
-maudits ! »
+maudits ! » LE LÉGIONNAIRE
+
 Depuis quelque temps, les gladiateurs affectent « de mourir avec une étrange insolence. On devrait
 fouetter leurs cadavres sous les yeux des survivants, pour leur rappeler qu'ils sont esclaves.
 LE MENDIANT
 
 Quand les citoyens ont des âmes d'esclaves, il est.
 naturel que les gladiateurs montrent des âmes”
-d'hommes libres. ME.
+d'hommes libres. LE LÉGIONNAIRE
 C'est égal. On devrait les fouetter. S'ils s'étaient
 fait tuer sur le champ de bataille où nous les avons »
 
 [p. 15] pris, ils ne seraient pas obligés de se faire tuer dans
 le cirque.
-“8 Mais la grande bataille? les quarante Thraces
+LE GLADIATEUR Mais la grande bataille? les quarante Thraces
 contre les quarante Samnites?
 ‘ME PREMIER CITOYEN
 Elle est commencée. Seulement, nous n'avons rien parié... Les Samnites sont meilleurs; mais Spartacus est avec les Thraces; alors.
-- Ils sont aux prises?.. Oh! je veux voir la fin.
-7. Et qui l'emporte?
+-
+
+TREBONIUS
+
+Ils sont aux prises?.. Oh! je veux voir la fin.
+Il se précipite dehors.
+
+LE GLADIATEUR Et qui l'emporte?
 ‘Se DEUXIÈME CITOYEN
 Les Samnites, parbleu !
+
+LE GLADIATEUR
+
 Comment, les Samnites? Mais Spartacus?
+
+LE MENDIANT
+
 Mon pauvre vieux, ton Spartacus te coûte cent
 sesterces.
 
-[p. 16] Tout n'est pas dit... N'est-ce pas?
+[p. 16] LE GLADIATEUR
+
+Tout n'est pas dit... N'est-ce pas?
 DEUXIÈME CITOYEN
 Oh! à peu près. Quand nous sommes partis, Faffaire n'était plus douteuse. C'a été un combat
 magnifique; Accianus en avait donné à Sylla pour
@@ -351,6 +427,9 @@ de les y pousser avec les fers rouges.
 DEUXIÈME CITOYEN
 En moins d'une heure, il y en avait soixante-huit
 par terre, morts ou mourants.
+
+LE GLADIATEUR
+
 Pas Spartacus ?
 DEUXIÈME CITOYEN
 Non, Spartacus était debout, sans blessure; mais
@@ -358,7 +437,9 @@ il n'avait plus que deux de ses hommes. Et tous les
 
 [p. 17] trois, épaule contre épaule, sur un monceau de
 cadavres, étaient assiégés par une dizaine de Samnites... Ils sont cuits.
-Le Ce n'est pas sûr.
+Le GLADIATEUR
+
+Ce n'est pas sûr.
 PREMIER CITOYEN
 Ça n'a aucun intérêt: je n'ai pas joué le coup.
 Enfin le programme a paru bien rempli. Le peuple
@@ -368,8 +449,14 @@ LE MENDIANT
 
 Pour ce que l'argent lui coûte, à cet illustre
 citoyen! ;
+
+LE LEGIONNAIRE
+
 Quoi? 220.000 sesterces ne te suffisent pas?
 qu'est-ce qu'il te faut?
+
+LE FOSSOYEUR
+
 Le camarade veut dire que Sylla n'a pas usé la
 paume de ses mains pour gagner les trésors dont
 il nous restitue maintenant une parcelle.
@@ -394,10 +481,17 @@ a la gale.
 
 [p. 19] LE GLADIATEUR Il
 
-a la teigne. ESS
+a la teigne. LE FOSSOYEUR
+
+Il a la rogne, ou la morve.
+
+LE MENDIAXT
 
 C'est le sang de ses victimes qui suinte par tous
 les pores de sa peau.
+
+LE GLADIATEUR
+
 Oui, le sang des six mille Samnites qui s'étaient
 rendus sur sa parole d'honneur, et qu'il a fait tuer » entas, dans le Cirque, à coups de flèches.
 PREMIER CITOYEN
@@ -411,7 +505,9 @@ LUTATIA
 La peste! malheureux que vous êtes! Avez-vous
 juré de faire brûler ma maison?
 
-[p. 20] Puisses-tu rôtir sous ses décombres, vieille sorcière! Me prends-tu pour un délateur? J'ai servi
+[p. 20] LE LEGIONNAIRE
+
+Puisses-tu rôtir sous ses décombres, vieille sorcière! Me prends-tu pour un délateur? J'ai servi
 ; sous Marius; j'ai servi sous Sylla; j'ai tué des
 Athéniens, des Gaulois, des Cimbres, des Thraces,
 des Ibères, des Numides; je porte douze cicatrices.
@@ -425,10 +521,17 @@ Entrée tumultueuse de gladiateurs, filles, gueux.
 Puis, Trebonius, criant, gesticulant.
 Puis, Spartacus, entouré d'Artorix, Crissus, Ocnomao.
 
-[p. 21] Les mêmes, TREBONIUS, puis SPARTACUS, ARTORIX
+[p. 21] SCENE IV
+
+Les mêmes, TREBONIUS, puis SPARTACUS, ARTORIX
 Victoire ! victoire !
 
+LE GLADIATEUR
+
 Spartacus est mort? tu as gagné?
+
+TREBONIUS
+
 Non; j'ai perdu. Victoire ! j'ai perdu : je m'en
 moque! Tiens, le voilà, ton argent... Je ne voudrais
 pas en avoir gagné le double, et n'avoir pas vu cet
@@ -437,7 +540,11 @@ Spartacus est affranchi par le Peuple romain!
 LE MENDIANT
 La liberté à Spartacus ?
 
-[p. 22] A un déserteur ! -
+[p. 22] LE LÉGIONNAIRE
+
+A un déserteur ! -
+
+TREBONIUS
 
 À un héros!... Sept! ils étaient sept contre lui!
 Ses derniers compagnons, en mourant, avaient tué
@@ -513,8 +620,16 @@ Bravo ! bravo ! Lutatia.…
 De LE MENDIANT »
 Mais c'est la dixième muse!
 
+LE FOSSOYEUR
+
 Tu ne nous avais pas dit! ça :
+
+TREBONIUS
+
 Et ton vin?
+
+LUTATIA
+
 Du falerne de quinze ans: du consulat de Domi-
 Mes amis, en l'honneur de cet homme, qui a conquis devant cent mille hommes le droit de vivre
 libre, je bois: à la Liberté!
@@ -580,6 +695,9 @@ Il met un sac d'or sur la table.
 Alors, entreprise commune?
 CATILINA
 Et butin commun.
+
+ARTORIX
+
 Notre seul butin, c'est la liberté.
 CATILINA
 D'accord. Vous êtes là quatre patriciens parmi les
@@ -609,27 +727,41 @@ Comme Tiberius et Caius Gracchus, comme tous
 les tribuns dévoués au peuple.
 CATILINA
 Tous abattus pour la même cause, et par les
-?. Il a du toupet, le seigneur Catilina. Livius Drusus disait aux sénateurs, dans les Comices: « Vous
+?. mêmes mains.
+
+LE MENDIANT
+
+Il a du toupet, le seigneur Catilina. Livius Drusus disait aux sénateurs, dans les Comices: « Vous
 avez Ôté au peuple tout ce qu'on pouvait lui ôter;
 vous ne lui avez laissé que l'air et la lumière: et
 c'est parce que vous n'avez pas encore trouvé le
 moyen de les lui reprendre. »... Les patriciens l'ont
 égorgé. Le seigneur Catilina s'en indigne. Le sei-
 « gneur Catilina est un patricien.
+
+LE FOSSOYEUR
+
 Un patricien richissime.
+
+TREBONIUS
+
 Le fait est qu'il doit 500.000 sesterces rien qu'à
 l'argentier de la rue Ostilia, qui est mon voisin.
 
-[p. 32] Il faut en avoir, une fortune, pour trouver 500.000
+[p. 32] LE GLADIATEUR
+
+Il faut en avoir, une fortune, pour trouver 500.000
 sesterces de crédit!
 LE MENDIANT
 Et quand on a des fortunes pareilles, qu'est-ce
 qu'on vient faire au cabaret de Venus funèbre, chez
-Lutatia la sorcière, parmi les gladiateurs, les mendiants, les esclaves? à
+Lutatia la sorcière, parmi les gladiateurs, les mendiants, les esclaves? LE GLADIATEUR
 Espionner.
-Bafouer notre misère. à
+Bafouer notre misère. LE MENDIANT
 Est-ce qu'ils jouiraient pleinement de leur or, s'ils
 ne jouissaient en même temps de nos souffrances?
+LE FOSSOYEUR
+
 Il faut qu'ils aient compté nos côtes sous notre
 peau d'affamés pour savourer leurs murènes, leurs
 cervelles de faisans, leurs langues de paons et leurs
@@ -641,6 +773,9 @@ A la porte, l'aristocrate!
 ; C'est à toi qu'ils en ont.
 CATILINA
 A moi, cette vermine?
+
+ARTORIX
+
 Ta laticlave les offusque.
 Entrent Mirza (Rodopea) et une autre fille.
 Elles tournent un peu dans la grande salle.
@@ -651,7 +786,11 @@ muette et désolée.
 TREBONIUS, dans la grande salle
 Prenez garde à votre peau. Le patricien a de
 mauvaises colères, et des bras terriblement musclés.
+LE FOSSOYEUR
 Les nôtres sont durs.
+
+TREBONIUS
+
 Il aura les gladiateurs pour lui.
 
 [p. 34] LE MENDIANT :
@@ -680,6 +819,11 @@ neutre.
 SPARTACUS, consultant les siens du regard
 Soit. Nous irons.:
 RUMEURS
+
+Aux Gémonies , Catilina!
+
+LE MENDIANT
+
 Nous sommes la canaille plébéienne! au Palatin,
 la canaille patricienne!
 st: CRIS NOMBREUX
@@ -707,7 +851,9 @@ citoyens !
 Il hausse les épaules, et sort, suivi d'Ocnomao et de
 Crissus.
 
-[p. 37] SPARTACUS — ARTORIX — TREBONIUS — LUTATIA
+[p. 37] SCENE VI
+
+SPARTACUS — ARTORIX — TREBONIUS — LUTATIA
 
 MIRZA — et ceux qui sont par terre.
 Quelques pas en arrière de Catilina, Spartacus et Artorix se
@@ -721,8 +867,15 @@ Spartacus va le suivre, quand il aperçoit — dans le coin de
 femme (Rodopea-Mirza) renversée par les fuyards.
 SPARTACUS, s'approchant
 Qu'a cette enfant?
+
+TREBONIUS
+
 Rien. Ces ivrognes, en se sauvant, l'ont renversée.
 SPARTACUS, la regardant de plus près
+
+Oh!...
+
+TREBONIUS
 
 Quoi donc?
 
@@ -760,11 +913,16 @@ Monenfant... mon enfant chérie... (Elle pleure sur son
 race de bourreaux! Rome, ville de sang, ville de
 fange... ton heure est venue!
 
+Rideau
+
 [p. 43] Stat 3 pas
 
 Le boudoir d'une grande courtisane romaine. — Portes au
 
 fond, à droite et à gauche.
+
+SCENE I
+
 EUTIBIDE seule. Assise près d'une petite table, devant un
 miroir de métal, elle arrange sa coiffure, polit ses ongles, se farde.
 
@@ -799,7 +957,9 @@ plus moi-même, ou je le reprendrai.
 Entrent par le fond, introduits par une esclave, Calpurnius Pison, vieux débauché brutal, Lucius Bestia, jeune
 cynique.
 
-[p. 45] EUTIBIDE, PISON, BESTIA
+[p. 45] SCENE II
+
+EUTIBIDE, PISON, BESTIA
 
 Salut à celle devant qui pâlissent et les Grâces et
 les Muses; salut à la divine Eutibide.
@@ -953,7 +1113,9 @@ BESTIA
 
 Vrai.
 
-[p. 52] Les MÊMES, CATILINA, CETEGUS, GABINIUS,
+[p. 52] SCENE III
+
+Les MÊMES, CATILINA, CETEGUS, GABINIUS,
 
 Je crois, mon cher Bestia, qu'il serait plus piquant d'apprendre à la vestale Licinia que son
 vainqueur est toujours attaché au char de notre
@@ -979,6 +1141,9 @@ CATILINA
 C'est une somme... pour de pauvres diables de
 patriciens comme nous. Mais c'est une misère pour
 Crassus, pour un homme de 5.000 talents.
+
+GABINIUS
+
 Un milliard et demi de sesterces!
 
 BESTIA
@@ -991,7 +1156,9 @@ d'argent comptant, et pas un pied carré de terrain?
 11 faut bien que les trente mille autres possèdent
 quelque chose.
 
-[p. 54] Mais un milliard et demi de sesterces…
+[p. 54] GABINIUS
+
+Mais un milliard et demi de sesterces…
 EUTIBIDE
 Il est fâcheux, vraiment, que je n'aie pas connu
 plus tôt vos statistiques, pour parler affaires avec
@@ -1054,9 +1221,15 @@ appétits la précipiteraient de nouveau dans la servitude.. Pour des hommes tel
 il est pitoyable de n'avoir pas compris que l'ossature, le sang, la moelle du Peuple romain, c'est
 nous... Nous, les patriciens pauvres, la réserve
 d'énergies et d'intelligences …
+
+BESTIA
+
 Nous, qui dépensons plus de génie politique et de
 diplomatie pour tenir tête à nos chefs de famille ou
 à nos créanciers qu'il n'en faudrait pour administrer glorieusement Rome, l'Italie, le monde romain.
+
+GABINIUS
+
 Nous sommes des esclaves en toge brodée.
 
 [p. 57] CETEGUS
@@ -1124,6 +1297,8 @@ Oui. Ce que j'ai à lui dire peut le disposer à
 servir tes desseins.
 CATILINA
 
+Comment?
+
 [p. 60] Comment? Que t'importe? je sais ton secret; tu n'as pas
 besoin de savoir le mien... Venez par ici (à gauche du
 spectateur). Les tables vous attendent... Si vous ne
@@ -1143,6 +1318,7 @@ Entre Spartacus.
 
 EUTIBIDE, fait un mouvement comme pour se jeter dans ses bras
 .
+Toi!
 Spartacus s'incline froidement et l'arrête d'un regard.
 Elle recule.
 Quoi! tu ne me reconnais pas?
@@ -1338,7 +1514,7 @@ encore, dans le Cirque.
 
 CATILINA
 
-Il s'y est montré digne des plus grands Romains. « n'est pas le nom de Romain qui manque à Spartacus, mais Spartacus qui manque à la gloire de
+Il s'y est montré digne des plus grands Romains. « Ce n'est pas le nom de Romain qui manque à Spartacus, mais Spartacus qui manque à la gloire de
 
 notre race... Ami, comprends bien la pensée de « Bestia …
 
@@ -1448,7 +1624,9 @@ Cela fut toujours; cela sera toujours.
 
 « aies et : DATA
 
-[p. 75] Nous tentons le possible; nous ne poursuivons
+[p. 75] CATILINA
+
+Nous tentons le possible; nous ne poursuivons
 pas des chimères.
 BESTIA
 Nous faisons œuvre politique; nous ne sommes
@@ -1487,6 +1665,8 @@ mêler sur les champs de bataille.
 BESTIA
 Insensé !
 CETEGUS
+
+Rêveur!
 
 [p. 77] prie Mon rêve sera fécond plus que vos calculs, parce
 qu'il porte en lui l'avenir... Adieu. CATILINA
@@ -1528,6 +1708,9 @@ sinistres que des goules, qui courent après les mâles
 
 [p. 80] éprouvés dans le Cirque... Ah! ah! pour la pureté
 de ta cause, n'est-ce pas?;
+
+SPARTACUS, terrible
+
 Tais-toi, malheureuse!
 Il se reprend, hausse les épaules, et sort.
 EUTIBIDE
@@ -1542,7 +1725,9 @@ ME OCNOMAO.
 Divine, je viens rejoindre ici Spartacus, quimattend.
 EUTIBIDE
 
-Ah! ah! Spartacus.. t'attend... Tu es son com
+Ah! ah! Spartacus.. t'attend... Tu es son compagnon?
+
+com
 Le plus fidèle et, j'ose dire, le plus solide de ses
 compagnons, son second, son ami.:. 400)
 Comme il la regarde avec des yeux allumés, elle est
@@ -1574,7 +1759,7 @@ aujourd'hui mon hôtesse!
 Il rit lourdement.
 EUTIBIDE
 
-Aussi galant qu'intrépide, ô guerrier!... franchit
+Aussi galant qu'intrépide, ô guerrier!... il franchit
 
 la porte... Cette brute... ma vengeance ! Elle sort. Rideau !
 
@@ -1591,6 +1776,9 @@ finir; trois sont étendus à terre, que les trois vainqueurs
 tiennent sous le pied ou le genou. — Orchestre et danseuses
 sur l'estrade.
 et venant.
+
+PONZANIUS
+
 Par Neptune! il n'y a rien de tel pour activer la
 digestion. Il me revient de l'appétit... Ces faquins
 ne manquaient pas d'un certain brio.
@@ -1624,6 +1812,9 @@ des Romains, pour énumérer tes titres à l'immortalité.
 Tais-toi, lâche flatteur. Mes titres de gloire, je les
 ai inscrits moi-même dans les Annales consulaires,
 et la postérité n'aura pas besoin de ton témoignage.
+
+ATTILIA
+
 C'est étonnant comme les nègres ont le sang
 rouge... Quand le glaive d'Artorix a tranché l'artère
 de celui-ci, un jet a traversé la table jusqu'à moi...
@@ -1632,16 +1823,24 @@ Elle regarde au fond de sa coupe. J'en ai presque deux
 SYLLA
 Bois-le donc.
 
+ATTILIA
+
 Penses-tu, à Sylla, qu'une affranchie de Sylla
 craigne l'odeur ou le goût du sang?
 SYLLA
 Bien répondu. Je t'aime, toi.
 Il l''embrasse. Elle verse du vin dans sa coupe et la lève.
+
+ATTILIA
+
 Par ce vin et par ce sang que tu vas partager
 avec moi, que les dieux puissants te conservent
 
 [p. 88] longtemps la santé! Qu'ils me conservent longtemps
 ton amour!
+
+Elle boit.
+
 SYLLA
 Ah! pourquoi nos femmes ne sont-elles jamais ce
 que savent être nos maîtresses? 11 l'enlace, et achève de
@@ -1716,8 +1915,7 @@ une croix l'heure d'après... Tu entends?... L'esclave
 s'éloigne. Crisogone!... 11 sarrête. Ne le tuez pas tout
 de suite; donnez-lui d'abord cent coups de fouet, en:
 lui répétant: « C'est pour te dédommager de ce que
-tu ne verras pas les funérailles de Sylla!:.. » Ah!
-Crisogone se précipite par la porte de gauche.
+tu ne verras pas les funérailles de Sylla!:.. » Ah! ah! l'infâme! Crisogone se précipite par la porte de gauche.
 Il se croise avec Spartacus, qui entre, et qui reste près
 de la porte, les bras croisés.
 Pendant la fureur de Sylla, la musique s'est tue; musiciens et mimes sont figés par la peur. Sylla se tourne
@@ -1747,7 +1945,7 @@ souverain. Car Sylla pense pour toi, Sylla juge
 
 pour toi, Sylla décide pour toi. Délibérer: quelle
 
-[p. 93] effort! Les Immortels, ô Peuple romain, te
+[p. 93] fatigue! choisir: quelle aventure! vouloir: quel effort! Les Immortels, ô Peuple romain, te
 l''épargnent. Ils ont envoyé l'un d'eux parmi nous
 pour nous ôter les soucis de la vie et pour nous en
 dispenser les joies. Vivons donc, aimons, rêvons:
@@ -1758,6 +1956,11 @@ SYLLA
 Bien, très bien.
 GRANIUS
 Tout à fait juste.
+
+SYLLA
+
+GRANIUS
+
 PONZANIUS
 Oui; mais le régal que nous attendons, c'est
 l'œuvre monumentale du siècle, ce sont tes Commentaires, à Sylla: le récit merveilleux de tes
@@ -1772,6 +1975,9 @@ la plus forte jouissance que nous pussions attendre
 de la vie !
 SYLLA
 Je le veux ainsi
+
+GRANIUS
+
 Du moins, as-tu pris des mesures pour assurer
 la conservation de ce chef-d'œuvre unique?
 
@@ -1783,12 +1989,15 @@ Grâces te soient rendues... Si tu nous refuses la
 relation de tes exploits passés, nous continuerons
 de contempler les exemples et de recevoir les enseignements que tu nous dois encore.
 Pendant ces propos, on a posé devant Sylla un aigle
-aux ailes éployées.
+
+empaillé, aux ailes éployées.
 Sylla l'éventre; il en tire des joyaux qu'il leur jette.!
 
 ACTE TROISIÈME Le
 
-[p. 95] A Roscius: Tiens ce saphir... A Granius: Attrape ce
+[p. 95] SYLLA
+
+A Roscius: Tiens ce saphir... A Granius: Attrape ce
 rubis, plus rouge que ton nez d'ivrogne.… A Attilia
 Pour toi, ma belle, ces perles d'un orient moins pur
 que ton front nacre.
@@ -1815,6 +2024,12 @@ toi, quoique tu aies, hier, triomphé d'un plus grand
 nombre. Tout à l'heure, devant nous, ils ont très
 proprement dépêché trois rudes adversaires.
 
+Quoi
+
+Tu hésites?
+
+SPARTA.CUS
+
 SYLLA
 
 Je ne suis plus gladiateur. Je suis libre. Je suis « l'affranchi du Peuple romain. Je puis instruire tes
@@ -1835,9 +2050,7 @@ bien, qu'on en mette chauffer!.. Tu marcheras,
 poltron!. Hein, vous autres, l'eussiez-vous cru,
 que ce grand fanfaron avait le cœur d'une poule?
 
-Les convives
-
-SPARTACUS, montrant les trois gladiateurs, visière baissée
+Les convives ricanent. SPARTACUS, montrant les trois gladiateurs, visière baissée
 Qui sont-ils?
 SYLLA
 
@@ -1860,6 +2073,9 @@ Ils lèvent leurs visières.
 Artorix! Eh bien? SPARTACUS, à part
 SYLLA ne
 L'un d'eux est mon ami.:
+
+SYLLA, ricanant
+
 Ton ami! Un gladiateur! un esclave! Mais
 tu es un homme libre, rappelle-toi. Et ta dignité
 d'homme libre, qu'en fais-tu? Un homme libre n'est
@@ -1872,16 +2088,19 @@ pieds, je vous fais crever les yeux, je vous fais
 griller à petit feu sur un lit de clous...
 
 [p. 99] SPARTACUS, qui avait pris les deux épées dans sa main gauche,
-en reprend une dans chaque main. Il plie les jarrets pour
+en reprend une dans chaque main. Il plie les jarrets pour bondir.
+
 Eh bien, Sylla, ce n'est pas lui qui va mourir; ce
 n'est pas moi...
-Il s'élancer; les trois gladiateurs vont s'élancer aussi
+Il va s'élancer; les trois gladiateurs vont s'élancer aussi
 sur les convives.
 : Derrière eux la draperie s'ouvre; Valeria les écarte, passe
 entre eux, s'avance, — À. ART
 Au tiers de la scène, elle regarde Spartacus, puis Sylla
 La surprise, la colère, le vin, achèvent d'abrutir Sylla.
-[p. 100] VALERIA
+[p. 100] Les mêmes, VALERIA
+
+VALERIA
 
 Quoi! mon auguste époux donne des festins où je
 ne suis pas conviée?.. Les chants et les rires... ou
@@ -1905,8 +2124,7 @@ je serai le maître à mon foyer.
 Ton foyer! ce n'est pas assez de le souiller par
 tant de débauches; il faut encore que tu le couvres
 de sang! Qu'est-ce que ces morts, qu'on transporte
-à pas furtifs à travers les appartements, et dont les.
-traces? Qu'est-ce que ces combats, ces meurtres”?
+à pas furtifs à travers les appartements, et dont les. blessures béantes laissent partout d'horribles traces? Qu'est-ce que ces combats, ces meurtres”?
 La tuerie du Cirque ne vous suffit plus! IL vous
 faut mêler du sang à vos mets, du sang dans vos
 coupes, et l'ivresse du sang à l'ivresse du vin? Ni
@@ -1931,7 +2149,9 @@ Je... te. répudierai. Ce n'est pas toi qui m'ôteras
 
 ma puissance,
 
-[p. 102] En attendant, chasse ces baladins, chasse ces
+[p. 102] VALERIA
+
+En attendant, chasse ces baladins, chasse ces
 parasites, chasse cette prostituée de ma demeure...
 Songe que tu tiens à la vie, et que tes excès imbéciles avancent l'heure de ta mort.:
 SYLLA
@@ -2024,6 +2244,9 @@ Tu m'as donc regardée?
 décidé de mon sort. J'ai regardé ta démarche de
 déesse et, sur tes épaules d'ivoire, les flots de ta
 chevelure sombre. Je les vois mieux aujourd'hui.
+
+VALERIA, ironique
+
 Et tu me trouves?...
 SPARTACUS, très froid Long
 Admirable.
@@ -2031,6 +2254,9 @@ VALERIA
 Comme ta reconnaissance, ton admiration reste
 maîtresse d'elle-même.
 Je ne connais pas ton âme.
+
+VALERIA
+
 J'ai brisé tes fers. ne
 Tues la femme de Sylla.
 VALERIA
@@ -2051,7 +2277,9 @@ pénétrer jusqu'à ton cœur... Avant de sauver ton
 ami, j'ai délivré ta sœur.
 Mirza! mon enfant! Qui t'a dit. à
 
-[p. 109] Tu l'as retrouvée mourante, esclave d'un infâme.
+[p. 109] VALERIA
+
+Tu l'as retrouvée mourante, esclave d'un infâme.
 Tu l'as cachée dans la maison de Trebonius... As-tu
 supposé que Trebonius, par intérêt pour toi seul,
 s'exposerait à la rigueur des lois, comme receleur
@@ -2179,6 +2407,9 @@ ARTORIX, entrant d'un pas, par la porte de gauche Le
 
 , Pardonnez-moi.. Ces cris... Sylla, dans un accès,
 vient d'expirer.
+
+VALERIA
+
 Le tigre est mort; les chacals veillent.
 Laissons-les hurler; aimons-nous. à
 
@@ -2208,7 +2439,7 @@ Oui, qu'ils ont mise à sac. L'assaut a duré deux
 heures, et le pillage deux jours... Spartacus était;
 furieux.
 PREMIER SOLDAT
-Pourquoi? parce qu'on avait pillé? à
+Pourquoi? parce qu'on avait pillé? DEUXIÈME SOLDAT
 Oui; pour venir à bout des Romains, il dit que
 nous devons nous discipliner à la romaine.
 TROISIÈME SOLDAT
@@ -2248,7 +2479,7 @@ DEUXIÈME SOLDAT
 Et que nous avons battu à plate-couture les
 fameux vainqueurs.
 TROISIÈME SOLDAT
-Nous avons bien gagné le triomphe. À
+Nous avons bien gagné le triomphe. DEUXIÈME SOLDAT
 Nous l'aurons à Rome.
 PREMIER SOLDAT
 J'aime mieux rentrer en Helvétie.
@@ -2287,6 +2518,9 @@ Encore une bataille, encore une victoire!... et je
 te retrouve... Que de craintes, que de nuits sans
 sommeil! que de prières et de sacrifices aux dieux
 pour ta vie, pour ta noble cause!
+
+ARTORIX
+
 Son bras et ses amis suflisent à protéger sa vie,
 sans les dieux.
 
@@ -2340,6 +2574,9 @@ des recrues.
 
 Eh bien?
 
+SPARTACUS
+OCNOMAO
+
 Je suis las de tes caprices.
 De mes caprices?
 OCNOMAO
@@ -2371,7 +2608,7 @@ Nous ne vaincrons les Romains qu'en égalant
 leur discipline et leur endurance. Pourrais-tu mener
 au- combat ces troupeaux de fugitifs qui nous arrivent, sans les avoir transformés en soldats? Non;
 
-3 [p. 129] point de labeur méprisable, quand il est accompli
+tu les conduirais à la boucherie. Sache qu'il [p. 129] n'y a point de labeur méprisable, quand il est accompli
 librement et pour la liberté.
 OCNOMAO
 Je ne dis pas. Mais...
@@ -2381,8 +2618,14 @@ puis deviner, c'est la cause de ta conduite à mon
 toi, qui as recruté avec moi nos premiers affiliés, et
 qui as frappé à mes côtés les premiers coups; toi,
 que je regardais comme un autre moi-même — tu
-cherches sans relâche des griefs et des prétextes de
-m'aimes plus, tu ne crois plus en moi.;
+cherches sans relâche des griefs et des prétextes de plaintes; tu m'incrimines, tu me soupçonnes, tu ne m'aimes plus, tu ne crois plus en moi.;
+
+OCNOMAO, gêné
+
+Oh!...
+
+SPARTACUS
+
 Pourquoi? Ne sens-tu pas que ta confiance, que
 votre confiance à tous m'est nécessaire? et que je
 n'ai pas cessé de la mériter? T'ai-je blessé? L'ai-je
@@ -2438,6 +2681,9 @@ convaincu de mes torts.
 [p. 133] ACTE QUATRIÈME
 
 Il se joue de toi; il vous trahit.
+
+OCNOMAO, révolté
+
 Oses-tu dire ce mot abominable!
 
 EUTIBIDE
@@ -2459,7 +2705,7 @@ EUTIBIDE
 Ne suis-je pas une esclave comme vous? n'ai-je
 
 pas subi les mêmes insultes et les mêmes cruautés
-que vous? n'ai-je pas les mêmes haines et la même
+que vous? a' n'ai-je pas les mêmes haines et la même
 soif de vengeance?.. Tu m'as conquise d'abord,
 parce que tu es beau, et fort... Mais je l'aime plus
 encore parce que tu es le champion de notre cause
@@ -2526,7 +2772,9 @@ guerre à fond; après les trois victoires décisives
 sur Rome? C'est à Rome, et seulement à Rome,que.
 vous abattrez la puissance romaine. Pourquoi vous
 en tient-il éloignés? Pourquoi ne fonce-til pas
-dessus, quand elle est démoralisée par ses dé-
+dessus, quand elle est démoralisée par ses désastres?
+
+OCNOMAO
 C'est vrai.
 EUTIBIDE
 Ne vous a-t-il pas confessé qu'il avait déjà reçu
@@ -2547,7 +2795,11 @@ NE A ANRT EU
 [p. 137] Après, ton héros vous racontera ce qu'il voudra...
 De surenchère en surenchère, quand il aura son
 prix, il signera le marché.
-: Oh!... mais encore, quel prix?
+:
+
+OCNOMAO
+
+Oh!... mais encore, quel prix?
 EUTIBIDE
 
 Le sais-je? n'est-il pas toujours en commerce avec
@@ -2566,6 +2818,8 @@ titre de citoyen, un grade militaire, et la main de
 l'illustre matrone.
 OCNOMAO
 Oh! oui. par une femme!
+
+137 s.
 
 [p. 138] EUTIBIDE
 
@@ -2688,7 +2942,7 @@ DES SOLDATS
 Les licteurs! les licteurs!
 
 [p. 143] de Les soldats poussent sur la scène, en les bousculant,
-4: tiennent leurs faisceaux avec la hache au centre.
+quatre licteurs romains, vieux soldats, hauts, bronzés. Ils tiennent leurs faisceaux avec la hache au centre.
 CRISSUS
 Vous entendez, esclaves! En marche, au camp,
 au combat, vous porterez les faisceaux devant
@@ -2739,7 +2993,11 @@ Ils s'écartent et disparaissent avec la foule.;
 et montre une autre souche à Crassus, qui regarde
 autour de lui avec intérêt.
 
-[p. 147] Eh bien?
+[p. 147] SPARTACUS, CRASSUS
+
+SPARTACUS
+
+Eh bien?
 CRASSUS
 
 Par Hercule! moi qui suis un vieux soldat,
@@ -2759,14 +3017,19 @@ en avez fait des esclaves.
 eux, ce serait nous. Peux-tu nous en vouloir de préférer que ce soit eux?
 Est-ce pour développer des sophismes que t'a envoyé le Sénat?
 CRASSUS
-Pas précisément. Je dois te proposer... hésite.
+Pas précisément. Je dois te proposer... il hésite.
 
 Me proposer ?
+
+CRASSUS
 
 D'abord, de fixer la rançon des quatre mille prisonniers que tu retiens dans ton camp... Quelle
 somme exiges-tu?
 Quelle somme? dix mille armures: boucliers,
 casques, cuirasses, épées, sortant de vos arsenaux.
+
+CRASSUS
+
 Je t'offre de l'argent, pas des armes.
 
 [p. 149] ACTE QUATRIÈME
@@ -2868,6 +3131,8 @@ parmi tous mes hommes, qui eût l'âme assez basse
 pour offrir un pacte de trahison. Et s'ils pouvaient
 soupçonner ton audace, les morceaux de ta carcasse
 
+153 Q.
+
 , [p. 154] orneraient bientôt les pieux de nos palissades.
 
 Holà! Décurion!
@@ -2886,7 +3151,11 @@ L'officier bande les yeux à Crassus et l'emmène.
 [p. 155] SPARTACUS — OCNOMAO — ARTORIX — CRISSUS
 
 BREXOVIR — autres cHers. — Dissimulée dans la foule,
-: Que voulait le Romain, 6 Spartacus Imperator?
+: EUTIBIDE.
+
+OCNOMAO
+
+Que voulait le Romain, 6 Spartacus Imperator?
 pourquoi ces entretiens secrets?
 Tu peux te dispenser de me nommer Imperator.
 Ton absence et celle des légions germaines à la
@@ -2899,7 +3168,12 @@ en aurai répété les termes.
 Qui nous prouvera que tu dis la vérité?
 LES CHEFS
 
-[p. 156] Où veux-tu en venir?
+[p. 156] CRISSUS
+
+Où veux-tu en venir?
+
+ARTORIX
+
 En outrageant l'homme que nous avons choisi
 pour chef et qui a notre confiance, tu nous outrages:
 aussi, nous tous! fais-y attention.
@@ -3022,7 +3296,7 @@ Il ruinera l'œuvre commune... Vite, allons! À
 [p. 163] EUTIBIDE, restée seule, suit des yeux Spartacus et la foule
 Enfin! Elle se dirige vers la tente de Spartacus; le vieil
 esclave en sort à ce moment et, sur un signe, s'approche d'elle.
-.Tues prêt à partir ?
+.Tu es prêt à partir ?
 LE VIEILLARD
 Je suis prêt.
 EUTIBIDE, lui remettant un anneau qu'il passe à son doigt
@@ -3061,6 +3335,7 @@ LE VIEILLARD
 Il m'a pris mes deux fils; et mes deux fils sont
 morts.
 EUTIBIDE
+Comment?
 
 [p. 165] Comment? Oui... Nous vivions heureux, tranquilles; notre
 maître était indulgent... Mais les jeunes gens sont
@@ -3072,6 +3347,9 @@ sous le glaive des légionnaires. L'autre, enlevé aux
 avant-postes par les cavaliers d'Aufidius, a été
 cloué sur le tronc d'un chêne, où j'ai retrouvé son
 pauvre corps.
+
+EUTIBIDE, ricanant
+
 Ils sont morts pour la liberté.
 LE VIEILLARD
 Insensés!.. Quel besoin avaient-ils de liberté?
@@ -3118,12 +3396,21 @@ C'est donc moi qui trainerai son corps au charnier.
 EUTIBIDE
 Va, bon vieillard, et sois sans crainte: les esclaves resteront esclaves. Rideau
 
-[p. 171] Le champ de bataille, éclairé par la lune que les nuages
+[p. 171] Le Vainqueur
+
+Le champ de bataille, éclairé par la lune que les nuages
 tantôt voilent et tantôt découvrent. — Sur la droite, en
 avant, un arbre abattu, au tronc duquel est appuyé Spartacus, percé de flèches, son épée brisée encore à la main, du
 sang figé sur le front et sur la poitrine. Des Romains morts
 sont entassés autour de lui,
-— des SOLDATS — LE VIEIL ESCLAVE
+—
+
+SCENE I
+
+SPARTACUS — puis VALEPOA — MIRZA — puis un centurion des SOLDATS — LE VIEIL ESCLAVE
+
+SPARTACUS, gémissant
+
 La nuit... la nuit froide... noire... la mort.
 Jamais la lumière. 6 Rome! Rome! nous étions
 trop peu. Dix millions d'esclaves... pas cent mille
@@ -3150,6 +3437,9 @@ lumière...
 Il meurt.
 MIRZA
 Frère! frère chéri par dessus tout... Toi, ma conscience, ma volonté... sans toi, je ne suis plus!
+
+Elles sanglotent.
+
 Un centurion et des soldats romains, guidés par le vieil
 esclave et portant des torches, envahissent la scène.
 Le centurion fait un geste pour ordonner aux soldats de
@@ -3224,6 +3514,8 @@ parce que tu es mort et parce que je meurs, Ô Spartacus, que la victoire est à
 heure, les siècles t'appartiennent.
 
 Elle se tue,
+
+Rideau
 
 rez-de-chaussée, Paris, cinquième arrondissement.
 

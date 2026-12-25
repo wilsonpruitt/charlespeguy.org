@@ -34,8 +34,7 @@ commises de Tien-Tsin à Pékin.
 Je suis moins bien informé sur ce qu'ont fait
 
 [p. 66] autour de Pao-Ting les colonnes lancées par le
-général Bailloud. Mon impression néanmoins est
-à la Chambre, et surtout méconnaissance de l'état
+général Bailloud. Mon impression néanmoins est qu'il y a eu des exagérations dans ce qu'on a raconté à la Chambre, et surtout méconnaissance de l'état
 desprit des gens qui se sont rendus coupables de
 CCS massacres. Actuellement je suis placé assez bien
 pour me rendi^e compte de ce point et j'essaiei*ai
@@ -51,8 +50,7 @@ diverses qualités, politesse, tolérance, courtoisie que
 l'on attribuait autrefois à la race. De même, peu
 d'hospitalité. Un esprit de corps étroit, des rivalités
 et des jalousies d'arme à arme — telle est la masse,
-ou plutôt, car la masse est inerte et aveugle
-comme partout, telle est la direction et l'impulsion
+ou plutôt, car la masse est inerte et aveugle là comme partout, telle est la direction et l'impulsion
 que suit la masse.
 
 Un certain nombre d'officiers, plus nombreux que
@@ -121,7 +119,7 @@ la tête de l'ennemi, et expliquant que le « chic »
 petit morceau de peau, et que dans son pays, on
 s'exerçait sur des fruits.
 
-Tien-Tsin, avril 1901
+Tien-Tsin, 13 avril 1901
 
 Voici longtemps que je ne vous ai envoyé de notes.
 On m'écrit que les premières que je vous ai envoyées
@@ -193,7 +191,7 @@ campagne de Chine nous les trouverions sans doute
 contre nous, à la tête des Chinois. Il ne protestait
 pas, mais déclarait que l'intervention des Européens
 
-leur était très nuisible et qu'ils ne la souhaitaient
+leur était très nuisible et qu'ils ne la souhaitaient pas.
 
 J'ajoute que je crois la question des missions différente à Madagascar, au Soudan, en Chine, en
 Syrie, etc. Je crois que pour apporter une réponse
@@ -285,6 +283,8 @@ série par des mémoires et dossiers pour la défense de
 ces libertés.
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce quatorzième cahier
+Émouvant débat socialiste
+
 Monsieur Gaston Stiegler, du
 MATIN, fait le tour du monde
 l'endroit.

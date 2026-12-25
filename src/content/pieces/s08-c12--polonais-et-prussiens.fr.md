@@ -211,9 +211,7 @@ voyez Franz.Wagner: Der Polenring. Berlin, 1899, pages 6 à
 
 Ne Massow: Ouvrage cité, pages 94 et suivantes.
 
-(2) Voyez entre autres: Gazeta Torunska, 1898, numéro
-
-Wiarus Polski, du 98 décembre 1900. Voyez aussi Bogulawski: 85 Jahre preussischer Regierungspolitik in Posen und Westpreussen.
+(2) Voyez entre autres: Gazeta Torunska, 1898, numéro St; Wiarus Polski, du 98 décembre 1900. Voyez aussi Bogulawski: 85 Jahre preussischer Regierungspolitik in Posen und Westpreussen.
 
 Berlin, 1901, pages 53 et suivantes.
 
@@ -265,7 +263,7 @@ Occidentale. .
 (sociétés de gymnastique). A Gerresheim, il y a même
 È une société de Saint-Hubert, dont les membres
 s'exercent au tir. Les sociétés de chant sont nombreuses; elles portent des noms symboliques: « Lutnia »
-(luth), « Fiolek » (violette), « Dzwon » (cloche). Très
+(luth), « Fiolek » (violette), « ce Dzwon » (cloche). Très
 « souvent elles ne sont que des branches d'une association catholique. Parfois elles se réunissent pour organiser des concours. Seulement, comme elles sont
 pauvres, les prix sont modestes. À Wettenscheid, on
 distribua aux lauréats des portraits de Mickiewicz.
@@ -317,7 +315,7 @@ les Polonais, ce fut l'interdiction de faire une conférence
 sur Mickiewicz dans le local même de la société. (1)
 
 Le 24 août 1894, se créa à Bochum une association
-plus générale sous le nom de « Zwiazek Polakow
+plus générale sous le nom de « ce Zwiazek Polakow
 niemiezeck », c'est-à-dire « Fédération de tous les Polonais d'Allemagne
 
 ». Cette fédération ne s'étend qu'aux provinces non
@@ -466,12 +464,13 @@ renseignés sur les choses polonaises.
 le château de Rapperschwyl, acheté à cet effet par le comte Plater.
 Il renferme une précieuse série d'objets historiques et de souvenirs polonais (entre autres le cœur de Kosciusko), enfin une
 bibliothèque de plus de 40.000 volumes.
-(2) Voyez Ostmark, 11, page 87, qui cite le journal principal
+(2) Voyez Ostmark, X, 11, page 87, qui cite le journal principal
 des Polonais d'Amérique: Zgoda, du 14 septembre 1905. Voyez
 aussi la revue Dla Ojczyzny, qui paraît à Paris depuis 1906.
 (3) Voyez Gazeta Handlowo-Geografic:na, du 30 janvier cité
-dans Polenstimmen, page
-(4) Voyez Massow: Polennot, pages 115 et suivantes; Ostmark,
+dans Polenstimmen, page 97.
+
+(4) Voyez Massow: Polennot, pages 115 et suivantes; Ostmark, V, 3, pages 28-29.
 
 [p. 129] La dernière création polonaise est la « Straz » (garde),
 vaste ligue de défense, fondée en 1905 (1) par ce même.
@@ -496,7 +495,7 @@ cette organisation combinée sur une si vaste échelle.
 Mais la tentative est en tout cas intéressante.
 Ces efforts persévérants, cette organisation pratique,
 4 (1) La première réunion générale eut lieu à Posen, le 18 juin 1905.
-1 (3) La Posnanie est divisée en 40 starosties, plus une starostie
+(2) Voyez Ostmark, X, 11, page 90. (3) La Posnanie est divisée en 40 starosties, plus une starostie
 pour chacune des villes de Bromberg, Inowrazlaw, Gnesen et:
 Ostrowo, et quatre pour la ville de Posen.
 (4) A Posen, chaque commissaire a un groupe de dix maisons à
@@ -529,7 +528,9 @@ les nombreux Polonais portant des noms allemands. (3)
 En 1884, dans les écoles primaires de la ville de Posen,
 À 79 enfants à noms allemands recevaient l'enseignement
 religieux en polonais, parce que leurs familles ne parlaient que cette langue. Très souvent les Allemands ont
-A LATE s'agit, bien entendu, que du dix-neuvième siècle. Des
+(1) Millier: Will Deutschland die Ostmarken behallen oder nicht? page 12.
+
+(2) Il ne s'agit, bien entendu, que du dix-neuvième siècle. Des
 familles nobles allemandes ont été polonisées bien avant et ont
 parfois transformé leur nom. Ainsi les « von Stein » sont devenus;
 : des « Kaminski », les « von Hutten » des « Czapski », les « von
@@ -672,7 +673,9 @@ aussi en foule. (3)
 (i) Voyez Fr. Wagner: Der Polenring. Berlin, 1899. Pages 41-42. (2) Ainsi, à Breslau, font partie de l'Ostmarkenverein: les ni
 É « Burschenschaften », la société universitaire de gymnastique, le
 « Verein deutscher Studenten « Akademischer landwirtschaftlicher Verein ». Voyez Ostmark, 4, page
-6) Le député polonais de Jazdzewski se plaint du grand nombre
+27.
+
+(3) Le député polonais de Jazdzewski se plaint du grand nombre
 demployés postaux faisant partie de la société (Chambre des
 députés, séance du 21 janvier 1896).
 [p. 136] A la fin de la première année, la société comptait
@@ -681,8 +684,7 @@ environ 1.000 en Prusse Occidentale. En peu de temps,
 elle fit des progrès étonnants. En juin 1903, elle avait
 30.197 membres; (1) un an après elle en avait environ
 35.000. Toutes les grandes villes de l'Allemagne ont leur
-section; il y en a à Berlin, Königsberg, Stettin, Halle,
-Dresde, Hambourg, Kiel, Francfort,
+section; il y en a à Berlin, Königsberg, Stettin, Halle, Magdeburg, Dresde, Hambourg, Kiel, Francfort,
 Heidelberg, Mannheim, Stuttgart, Munich, Strasbourg, etc. (
 Les femmes font preuve de la même ardeur que les
 hommes. Dans beaucoup d'endroits, elles brodent les
@@ -699,7 +701,7 @@ des sections, elles se ressemblent naturellement toutes.
 Après lecture du procès-verbal, on s'occupe des questions
 administratives et l'on reçoit les membres nouveaux.
 Ensuite un membre fait une conférence sur un sujet
-Nu. 5.110 en Silésie, 1.750 en Prusse Orientale, et 11.992 dans le reste
+(1) A savoir: 5.302 en Posnanie, 6.023 en Prusse Occidentale, 5.110 en Silésie, 1.750 en Prusse Orientale, et 11.992 dans le reste
 de l'Empire.
 
 [p. 137] touchant la question polonaise. La partie officielle se
@@ -713,7 +715,7 @@ troupe, avec fifres et tambours.
 Parfois ces fêtes ont un caractère plus général. Ainsi,
 en juin 1900, M. de Tiedemann organisa chez lui, dans
 son domaine de Seeheim, un « deutscher Tag » (mot à
-. 1.500 invités. Les sections de la Posnanie, de la Prusse
+. mot, journée allemande), auquel participèrent environ 1.500 invités. Les sections de la Posnanie, de la Prusse
 Occidentale, même de la Silésie, de la Poméranie et
 de Berlin y envoyèrent des délégués. Des musiques
 militaires se firent entendre; il y eut de nombreux cours, un banquet somptueux, des feux d'artifice. On
@@ -725,13 +727,21 @@ montre inlassable dans ses efforts pour faire connaître
 ce qu'elle appelle « le danger polonais ». Elle répand
 des brochures à des milliers d'exemplaires. (3) Les
 titres en sont bien suggestifs: Le capital allemand et le
-Polonisme, Le petit livre de Sedan, Allemagne [p. 138] veutelle conserver les Marches de l'Est où non? En 1992
+Polonisme, Le petit livre de Sedan, Allemagne veut-
+
+(1) Voyez Ostmark, VII, 7.
+
+(2) Id. III, 10, pages 113 et suivantes.
+
+(3) Id. I, I, page 4.
+
+ [p. 138] veutelle conserver les Marches de l'Est où non? En 1992
 paraît un Recueil de chants de la Société des Marches
 orientales. Des rimailleurs patriotiques s'empressent
 d'emboucher la trompette de guerre. Toutes sortes de
 sentinelles viennent se placer à côté de la célèbre
 « Garde du Rhin ». Coup sur coup surgissent une
-« Garde dans l'Est » (Wacht Osten), une « Garde
+« Garde dans l'Est » (Wacht un Osten), une « Garde
 sur la Vistule » (Wacht an der Weichsel), une « Garde
 sur la Wartha et la Vistule » (Die Wartha-und
 Cette propagande méthodique ne reste pas infructueuse. En se proposant de « mobiliser les éléments
@@ -750,6 +760,10 @@ remplaça son directeur H. Wagner, partisan d'une politique de
 conciliation, par M. Goldbeck, #dont les sentiments hakatistes
 étaient connus. Voyez Massow: Ouvrage cité, page 253, puis
 Der: et suivantes.
+
+(2) Voyez Ostmark, IV, 2, page 14.
+
+(3) Id. II, 10, pages 73-74, et V, i, page 3.
 
 [p. 139] naise et publie des extraits soigneusement choisis des
 journaux slaves. (1) Elle est d'autant plus redoutable
@@ -796,6 +810,13 @@ de la Prusse Occidentale auront bientôt une « colonne
 de Bismarck » sur le « Turmberg », près de Karthaus. (3)
 L'Ostmarkenverein est soutenu par deux autres associations nationalistes, Allgemeiner deutscher Schulverein », qui s'occupe de la propagation de la langue
 allemande, (4) et « Alldeutscher Verband ». Cette der-
+
+(1) Voyez Ostmark, I, i, page 6.
+
+(2) Id. IX, 12, Aufruf.
+
+(3) Id. VI, I, page 6.
+
 (4) Voyez son organe périodique: Das Handbuch des Deutschtums im Auslande.
 
 [p. 141] nière ligue, la plus agressivement chauvine que nous
@@ -825,7 +846,7 @@ A consulter: Hugo Grell, Der Alldeutsche Verband, seine Geschichte, seine Bestre
 Docteur Reissmann-Grone: Die slawische Gefahr in der Ostmark,
 1899. Rappelons que cest une section de cette société qui a publié
 l'ouvrage déjà cité sur les Polonais du bassin rhéno-westphalien.
-(4) Voyez Petzet: Ouvrage cité, pages 67-68, et Ostmark, 12 de
+(4) Voyez Petzet: Ouvrage cité, pages 67-68, et Ostmark, X, 12 de
 
 [p. 142] charité chrétienne ne peut qu'être agréable au Dieu des
 armées.
@@ -849,7 +870,7 @@ son indignation sont vives, mais elles correspondent à
 la réalité :
 Des lèvres d'hommes d'État allemands, des lèvres de la
 majorité du Reichstag, dans la presse comme dans la littérature et l'histoire, retentit, du Rhin à la Wartha, sous le
-signe H. K. T., le cri unanime: Crucifiez, détruisez, annihilez la nation polonaise récalcitrante... On a créé un (n) Voyez Temps du 19 novembre 1904. 3 à
+signe H. K. T., le cri unanime: Crucifiez, détruisez, annihilez la nation polonaise récalcitrante... On a créé un (n) Voyez Temps du 19 novembre 1904. (2) Massow: Ouvrage cité, page 248.
 
 [p. 143] table enfer dantesque pour deux ou trois millions de
 sujets, et à l'entrée on a mis l'inscription: Poloni! Lasciate 1208 ne
@@ -945,8 +966,11 @@ garder le ton de dignité qu'on aimerait à lui voir
 conserver. (8) Les airs pudibonds que prennent les
 Allemands en citant ces articles sont un peu ridicules.
 Du côté allemand, ce n'est pas seulement le ton de la
-(2) Voyez Petzet: Ouvrage cité, page
-Voyez Schlesische Zeitung, 27 juin 1897. PARU
+(1) Voyez Ostmark, IV, 11, page 91.
+
+(3) Voyez Petzet: Ouvrage cité, page 22.
+
+(3) Voyez Schlesische Zeitung, 27 juin 1897. PARU
 (6) Voyez Gazeta Grudzionska, premier mars 1899; Gazeta
 Gdanska, 18 octobre et 27 novembre 1900; Dziennik Berlinski,
 23 avril 1901; Wiarus Polski, 6 août etc.
@@ -985,7 +1009,8 @@ il n'y a pas de peuple polonais. Le peuple polonais a cessé d'exister avec l'an
 plus de peuple. »
 SARA te
 
-[p. 147] Agé de vingt et un ans, est condamné, en mai 1902, à
+[p. 147] Agé de vingt et un ans, est condamné, en mai 1902, à 1.500 marks d'amende, (1)
+
 Tout membre de l''Ostmarkenverein a le droit d'intenter un procès, pour injure personnelle, à un Polonais
 qui a mal parlé de la puissante société. C'est ce qui
 ( ressort d'un jugement intéressant. Le fait vaut la peine
@@ -1007,7 +1032,7 @@ un procès entre un membre de cette société et un Polonais, le juge pourra-t-i
 négation même du principe judiciaire qui veut qu'on ne
 puisse à la fois être juge et partie? C'est ce que développa le député Mizerski à la Chambre des députés
 prussienne, dans la séance du 17 février 1902. Le
-2 (2) Voyez Breslauer Zeitung, 5 janvier 1898, et Ostmark, II,
+(1) Voyez Ostmark, VII, 5-6, page' 38. (2) Voyez Breslauer Zeitung, 5 janvier 1898, et Ostmark, II,
 
 4 de la résistance du peuple polonais
 
@@ -1057,7 +1082,17 @@ habitant de Koschmin met à sa fenêtre l'inscription
 
 La même amende est infligée à un ouvrier du nom de
 
-(4) Id., IV, 12, page 104. Les considérants du jugement sont [p. 149] sin-
+(1) Voyez Ostmark, II. i, pages 4-5.
+
+(2) Id. II, 3, page 2,3.
+
+(3) Id. II, 6, page 43.
+
+(4) Id., IV, 12, page 104. Les considérants du jugement sont singulièrement suggestifs.
+
+(5) Id. I, 8, page 67.
+
+ [p. 149] sin-
 
 Stiller, qui a osé orthographier son nom à la polonaise
 
@@ -1112,9 +1147,15 @@ en critiquant la tenue de la société allemande. Celle-ci
 (2 É. se hâta de lui intenter un procès, et il fut condanmé à
 200 marks d'amende. (1) On pourrait faire de ceci une:
 jolie fable à morale politique: « Le député polonais et
-les chanteurs reconnaissants. »
+les chanteurs reconnaissants.
 
-[p. 151] Tous ces jugements de tribunaux sont importants
+(1) Voyez Ostmark, Y, n.
+
+ »
+
+[p. 151] CHAPITRE VU
+
+Tous ces jugements de tribunaux sont importants
 comme symptômes d'un état d'esprit; ils sont graves en
 tant que manifestations d'un état moral particulier. A
 ce point de vue, certes, on ne saurait trop les méditer.
@@ -1217,7 +1258,7 @@ Allemands se sentent chez eux dans les villes polonaises, créer des moyens de d
 nécessaires. A ce point de vue, on a déjà beaucoup fait!
 Ni dans le cours des dernières années.
 ; (1) Voyez Vallentin: Ouvrage cité, page fo. de
-hi) Ostprovinzen. Dansig, 1901. — Voyez aussi Ostmark, 11: Der
+hi) Ostprovinzen. Dansig, 1901. — Voyez aussi Ostmark, III, 11: Der
 Grosschiffahrtsweg Berlin-Stettin und die wirtschaftliche Hebung des
 Ostens; et id., III, 12: Das Verkehrsbedürfniss der Ostmarken.
 
@@ -1259,13 +1300,18 @@ cache pas le but germanisateur du nouvel établissement: « Créée sur le sol q
 l'Allemagne a autrefois ouvert à la civilisation, la nouvelle école technique sera comme une tour solide d'où
 la science allemande et l'esprit allemand se répandront
 dans le pays, pour le stimuler, le faire progresser et le
-… Des sociétés spéciales s'associent aux efforts de l'Ostmarkenverein pour venir en aide aux ouvriers agricoles
+… féconder ». (3)
+
+Des sociétés spéciales s'associent aux efforts de l'Ostmarkenverein pour venir en aide aux ouvriers agricoles
 allemands. (4) Il existe en outre à Posen une « Association allemande des logements ouvriers », qui procure aux familles peu fortunées des habitations à bas
 prix. (5) Évidemment l'introduction de l'industrie dans les
 provinces polonaises serait très favorable à une vaste
 immigration allemande. Mais, comme nous l'avons déjà
-cité, page 43. Ostmark, VII, 10, page
-14 (3) Traduction du Temps, 8 octobre 1904.
+
+(1) Voyez Massow: Ouvrage cité, pages 329-330. Petzet: Ouvrage cité, page 43. Ostmark, VII, 10, page
+63.
+
+(2) Voyez Ostmark, III, 6. (3) Traduction du Temps, 8 octobre 1904.
 (4) Spécialement « Ausschuss für Wohlfahrtspflege auf dem
 Lande », dont l'organe est Das Land, publié par Sohnrey, un spécialiste pour les questions de colonisation intérieure.
 65) Voyez Temps, 17 janvier 1905, rubrique La germanisation de la
@@ -1317,13 +1363,13 @@ Orientale. Voyez Vallentin: Ouvrage cité, pages 18 et suivantes.
 tombé de 48.151 à 39.383, alors que la population ne cessait de s'ac-
 16 (3) Les propriétaires polonais, au contraire, gèrent en général
 eux-mêmes leurs propriétés. En 1889, sur 74 propriétaires allemands de la Posnanie, 47 seulement (possédant en tout 158.996 hectares) demeuraient dans la province, tandis que les 27 autres
-(représentant 161.631 hectares) vivaient autre part. Des 75 grands
-traient eux-mêmes leurs terres. Voyez Petzet : Ouvrage cité; ‘à
+(représentant 161.631 hectares) vivaient autre part. Des 75 grands propriétaires polonais, 68 (représentant 262.454 hectares) traient eux-mêmes leurs terres. Voyez Petzet : Ouvrage cité; ‘à
 
 140 de la résistance du peuple polonais FOIE
 [p. 158] dans les « Rittergüter » aussi bien que dans les domaines
 de la couronne. Ainsi, dans le domaine de Krotoschin
-1 compte plus que
+il y avait en 1871, 316 Allemands; en 1896, on n'en compte plus que 181.
+
 Le même phénomène se produit dans les grands domaines affermés: dans ceux du prince de Reuss, dans
 ceux du duc de Saxe-Cobourg-Gotha, à Samter; dans
 ceux du prince polonais Sulkowski (cercle de Lissa),
@@ -1346,6 +1392,12 @@ déperdition énorme, qui fait tort à la cause allemande. (3) Beaucoup de grand
 d'hypothèques.
 Les possesseurs de biens équestres (Rittergüter) ont,
 
+(1) Voyez Dix: Ouvrage cité, page 58.
+
+(2) Id. page 56.
+
+(3) Id. page 68.
+
 [p. 159] il est vrai, des privilèges politiques, grâce auxquels les”
 Allemands conservent la majorité au Landtag provincial et dans plusieurs assemblées de cercle (Kreistage)
 de la Posnanie. Mais cet avantage est peu de chose en
@@ -1364,8 +1416,8 @@ La loi du 26 avril 1886 créa une commission de colonisation et mit à sa dispos
 et en Prusse Occidentale et y établir des colons allemands. (2) En 1898, la Chambre des députés accorda;
 À (1) Voyez Kowalewsky: Institutions politiques de la Russie, cha-
 (2) Le texte de la loi est reproduit dans l'ouvrage de Sohnrey,
-À A consulter, sur cette importante question de la colonisation: À
-u. Berlin, 1891. — Sering: Die innere Kolonisation ôstlichen
+pages 1-4. A consulter, sur cette importante question de la colonisation: À
+u. Berlin, 1891. — Sering: Die innere Kolonisation un ôstlichen
 Deutschland. Leipzig, 1803. — Denkschriften über die Ausführung des Gesetzes vom 26 April 1886, betreffend die Beförderung deutscher Ansiedelungen in den Provinzen Westpreussen und Posen für die
 Jahre 1886-1898, dem preussischen Landtage den Jahren 1887-
 1 1899 zur Kenntnissnahme vorgelegt. (Ce sont les rapports officiels.)
@@ -1451,7 +1503,8 @@ dans le district de Bromberg
 — Marienwerder......
 
 de la surface totale.
-(1) Voyez Stumpfe: Ouvrage cité, pages 227-234; voir aussi les
+(1) Voyez Stumpfe: Ouvrage cité, pages 227-234; voir aussi les cartes.
+
 (2) Sur le détail des acquisitions à cette date, voyez Gehre:
 Ouvrage cité, pages 22-29. Pour les années 1886-1896, on trouvera
 des chiffres dans Petzet: Ouvrage cité, pages 53 et suivantes.
@@ -1482,9 +1535,7 @@ sont convertis en prés. Les routes sont empierrées; des
 chemins sont tracés ou régularisés. En même temps, il
 s'agit de construire les bâtiments nécessaires, fermes,
 
-à De 1886 à fin septembre 1903, la commission a acquis
-
-dentale.
+à De 1886 à fin septembre 1903, la commission a acquis 210.497 hectares, dont 150.061 en Posnanie et 60.436 en Prusse dentale.
 
 [p. 163] granges, étables, laiteries, etc., ou tout au moins de
 réparer ceux qui existent. Ici aussi on a tâtonné avant
@@ -1517,8 +1568,9 @@ plus grands. Il y a des parcelles de 120 hectares,
 d'autres de cinquante à dix, plusieurs n'en ont que
 cinq. Les lots les plus petits sont destinés aux ouvriers
 et aux artisans: forgerons, charrons, etc. L'exemple
-suivant montrera d'après quels principes le partage se
-Voyez les plans et descriptions des différents types de fermes
+suivant montrera d'après quels principes le partage se fait.
+
+(1) Voyez les plans et descriptions des différents types de fermes
 dans Sohnrey: Ouvrage cité, pages 52-83. Ni
 
 de la résistance du peuple polonais
@@ -1544,7 +1596,8 @@ femme d'un colon saxon, à peine arrivée, s'enferma
 dans sa chambre pour pleurer, s'écriant qu'on lui avait
 dit que, pour aller dans l'Est, il fallait s'armer de fusils
 et de revolvers, afin de se défendre contre les cosaques
-et les loups.
+et les loups. (1)r
+
 Pour recruter ses colons, la commission a des agents
 spéciaux, en particulier dans le Hanovre et le Sleswig-
 Holstein. Elle se sert aussi de la presse et fait éditer.
@@ -1589,7 +1642,7 @@ tants, parce qu'on craint pour les Catholiques l'influence
 
 polonaise. (1)
 
-En 1898, il n'y avait que 165 familles catholiques
+En 1898, il n'y avait que 165 familles catholiques contre 2.782 protestantes.
 
 Il va sans dire qu'on élimine les éléments dont la
 
@@ -1888,7 +1941,7 @@ Posnanie \ '^' ^^'^^
 
 Prusse Occi- ( 1891 33. 012
 
-Silésie S'»9' "9?»^
+Silésie S'»9' "9?»^ 1892 24.871
 
 (i) Voyez Kaerger : Ouvrage cité, pages la;? et suivantes.
 
@@ -1950,6 +2003,8 @@ On estime que grâce à ce Wavail dans l'Ouest huit millions de marks entrent an
 
 (3) Voyez Kaerger : Ouvrage cité, page 5t).
 
+(4) Id. pages 191-198.
+
 [p. 182] que les campagnes se polonisent et que, bien que par petites parcelles, les Polonais ont commencé à reconquérir leur sol.
 
 L'émigration temporaire favorise encore la cause slave d'une autre manière. En enlevant des bras à l'agriculture, elle force les propriétaires à faire venir des Polonais de Russie et de Galicie. En outre, elle exerce une influence bienfaisante sur les ouvriers agricoles, en les habituant à une plus grande propreté, à plus de soin dans leurs vêtements, (i) à une meilleure nourriture.
@@ -1959,6 +2014,8 @@ Du côté allemand, où rien ne doit nous surprendre, on a proposé d'arrêter c
 Le gouvernement et la chambre des députés prussienne n'auraient peut-être pas reculé devant le caractère odieux de pareilles mesures, si la province de Saxe n'avait pas un besoin absolu des bras polonais. Mais l'arrêt, voire le simple ralentissement de l'émigration temporaire compromettrait la récolte de l'Ouest. Tel est le besoin de main-d'œuvre, que les patrons paient très cher les agents chargés de leur recruter les ouvriers de l'Est. (3) Ceux-ci ont souvent de la peine à parfaire le nombre de travailleurs demandé. Une fois les ouvriers embauchés, on les surveille étroitement, de crainte qu'ils ne se laissent enlever par un autre agent.
 
 (i) Les jeunes filles, parties pieds nus, reviennent en général avec des souliers. Voyez Kaerger : Ouvrage cité, page 1^9.
+
+(2) Id. page 202.
 
 (3) L'agent reçoit d'ordinaire trois marks par tête. En outre, il se fait souvent payer par les ouvriers embauchés. La vente des contrats donne lieu à une industrie spéciale.
 

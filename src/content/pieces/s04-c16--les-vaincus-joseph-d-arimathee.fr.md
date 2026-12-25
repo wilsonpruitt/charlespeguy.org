@@ -17,7 +17,11 @@ Sur la foi des Étoiles, drame,: un volume
 FORMES La Chanson du Prodigue, poèmes, un volume
 La Coupe de Thulé, poèmes, un volume
 a Pygmalion et Daphné, un acte, une plaquette
-La Lanterne de Diog'ène, essais, un volume Pour paraître: La Guerre au Village, trois actes. 45 TION
+La Lanterne de Diog'ène, essais,
+
+un volume un volume
+
+un volume mi volume un volume une plaquette un volume Pour paraître: La Guerre au Village, trois actes. 45 TION
 se Les Petites Provinciales, essais.
 
 - A monsieur Édouard Schuré
@@ -91,9 +95,8 @@ MARIE, mère de Jacques. JEANNE, femme de Chuza. rot
 DE Jésus.
 
 SOLDATS ROMAINS.
-
-SERVITEUR DE PONCE PILATE.
-
+Un SERVITEUR DE PONCE PILATE.
+Un Essénien.
 UN ESCLAVE. «
 
 Le drame se passe à Jérusalem, les 14, 15 et 16 de Nisan, ne
@@ -165,8 +168,7 @@ PREMIER PHARISIEN
 
 Nous ne verrons plus de l'aube au soir, dans la
 cour du Temple, le prophète avec ses douze rustres,
-traînant à ses talons cette assemblée de gueux!
-aurons enfin passage libre !
+traînant à ses talons cette assemblée de gueux! Nous aurons enfin passage libre !
 DEUXIÈME PHARISIEN
 Il est temps. il était grand temps!
 LE SADDUCÉEN, indiquant Joseph d'Arimaihée
@@ -189,8 +191,9 @@ LE SADDUCÉEN
 [p. 12] Sage qui boite! face de jeûne!.
 Ils passent vers le fond à gauche et se joignent à d'autres.
 Nicodème entre par la porte de droite, regarde, un
-instant, les groupes, et va rapidement, descendant les
-Joseph d'Arimathée!... Je te découvre, enfin!
+instant, les groupes, et va rapidement, descendant les marches, à Joseph d'Arimathée!... NICODEME
+
+Joseph d'Arimathée!... Jeté découvre, enfin!
 Toi seul, tu peux me dire ce que mes yeux ne
 veulent pas croire... Lui, là, comme un brigand,
 vêtu d'un haillon dérisoire, et ceint d'épines!...
@@ -230,7 +233,11 @@ entrait par la porte orientale, et le peuple jetait à
 ses pieds vêtements et rameaux? Et depuis, chaque
 jour, dans le temple, une victoire nouvelle.
 
-[p. 14] C'était là le danger. Trop de gens l'ont trouvé
+[p. 14] JOSEPH
+
+D ARIMATHEE
+
+C'était là le danger. Trop de gens l'ont trouvé
 sur leur route. Hérodiens et prêtres, et les nôtres
 même, depuis ces mouvements du peuple, sont
 unis en secret. Caïphe et son beau-père ont fait le
@@ -239,6 +246,9 @@ connaissait la sentence avant cette nuit, je le sais.
 NICODÈME
 En temps de fête, et la veille du sabbat, c'est oser
 beaucoup... trop, peut-être.
+
+JOSEPH d'ARIMATHEE
+
 Nous le saurons avant la cinquième heure. A
 Qu''a-t-il dit devant le grand prêtre?
 Ils ont parlé seuls, il s'est tu.
@@ -320,6 +330,8 @@ Sans doute !
 DIVERS
 Il a raison !
 
+DEUXIÈME SADDUCÉEN
+
 C'est la vraie tactique!
 NICODÈME
 Jésus n'a jamais dit qu'il fût roi des Juifs!
@@ -333,7 +345,9 @@ Nicodème a perdu l'esprit! a
 Je dis la vérité, que vous savez tous. Jésus n'a pas
 dit qu'il fût roi, il ne veut pas l'être!
 
-[p. 19] Qu'en savons-nous?
+[p. 19] PREMIER PHARISIEN
+
+Qu'en savons-nous?
 Songez au denier de César... Vous êtes revenus
 la bouche close.
 PREMIER SADDUCÉEN
@@ -367,18 +381,20 @@ Nous sommes tous témoins!
 NICODÈME
 Je suis témoin aussi, et dix mille du peuple!
 Qui prononcera entre nous?
+
+CAÏPHE
+
 Tête roide! doutes-tu du grand prêtre? Qu''ai-je
 à faire du peuple et de toi? Il a blasphémé sous
 mes yeux.
 NICODÈME
 La confession seule n'est pas une preuve.
 L'homme sincère peut tomber au piège d'une question rusée…
-LES DEUX
+LES DEUX SADDUCÉENS
 Prends garde !
 
 [p. 21] CAÏPHE
-
-donc demander à Judas, l'apôtre, ce qu'il
+Va donc demander à Judas, l'apôtre, ce qu'il
 
 pense de son maître et du tien!
 NICODÈME
@@ -410,6 +426,8 @@ Les démons le possèdent! — Qu'il ait sa part
 
 avec son maître! — Arrêtons-le!;
 ; Gestes de menace vers Nicodème.
+
+CAIPHE
 
 Laissez dire, laissez-le tout dire... C'est un Pharisien qui parle ainsi!
 
@@ -478,7 +496,10 @@ l'ai vu pleurer sur Jérusalem!... Ah! rappelez-vous
 sa tendresse, sa grandeur tranquille, sa paix!... Chassez de vous la haine et l'esprit violent! Que
 nous restera-t-il pour la lutte, aux jours de combat
 qui s'approchent, si nous nous tuons entre nous?..
-Mourir sous nos murs, oui, mourir
+Mourir sous nos murs, oui, mourir !...
+
+CEPHAS
+
 Tu dis vrai, Nicodème! Je suis avec toi!
 11 quitte le groupe des prêtres, et s'avance vers Nicodème
 et Joseph d'Arimathée toujours immobile.
@@ -684,7 +705,10 @@ Nous sommes parqués ici comme des moutons dans
 un enclos. au dehors, dans la nuit, les loups rôdent,
 et le Berger peut-être est loin... (11 s'approche de la baie et regarde.) Voici que Jérusalem s'éveille…. les hommes
 s'en vont à leurs besognes, et les pierres ne crieront
-pas qu'un prophète ici mourir!
+pas qu'un prophète ici va mourir!
+
+CÉPHAS
+
 Jésus est-il perdu sans ressources? Ne gardez-vous aucun espoir?
 Il n'y en a plus de la part des hommes.
 NICODÈME
@@ -794,9 +818,10 @@ Non! Non! Je ne peux pas comprendre...
 
 Tu veux marquer à Dieu ses voies.
 VOIX DU PEUPLE DANS LE PRÉTOIRE
+Crucifie-le!...
+NICODÈME
 Misérables que nous sommes, de pouvoir parler!
-Oh! sortir d'ici!... hésite et va vers la porte.) J'aurai
-La porte du prétoire s'ouvre. Entrent Ponce Pilate puis
+Oh! sortir d'ici!... (ii hésite et va vers la porte.) J'aurai vu!.. La porte du prétoire s'ouvre. Entrent Ponce Pilate puis
 Hanan, Caïphe et quelques membres du Sanhédrin.
 Ponce Pilate va et vient en silence, d'un air absorbé.
 Tous l'observent.
@@ -892,6 +917,9 @@ PONCE PILATE
 Que sais-je de vos haines de castes, et pourquoi
 me mêler à cela? Il fallait le juger vous-mêmes, je
 vous l'ai dit.
+
+CAÏPHE
+
 Nous ne le pouvons plus maintenant; tous attendent là ta sentence. Et songe quels troubles possibles…
 PONCE PILATE
 Lui, soulever une révolte! Tu veux rire de moi.
@@ -900,7 +928,7 @@ CAÏPHE
 Le peuple connaît l'imposture, il demande sa
 mort, tu le vois.
 PONCE PILATE
-Le peuple ne veut pas tout entier quil meure.
+Le peuple ne veut pas tout entier qu il meure.
 Quelques-uns pleuraient.
 
 es fi ANR LAS LEE
@@ -969,8 +997,7 @@ pouvoir?... Quel ennui!... (Un silence.) Va chercher une
 coupe d'eau lustrale; apporte-la moi. (Sort le serviteur.)
 J'aurais voulu jouer ces prêtres et rester en dehors
 de l'affaire. J'ai fait tout Le possible... — Ah! qui
-sait J'oubliais leur fête... Oui, oui, c'est cela!.…
-voix haute.) Vous savez que c'est la coutume de vous
+sait J'oubliais leur fête... Oui, oui, c'est cela!.… (A voix haute.) Vous savez que c'est la coutume de vous
 relâcher pour vos fêtes un prisonnier: voulez-vous
 Jésus?... (Un silence. Les Juifs s'entretiennent à voix basse.)
 Hâtez-vous.
@@ -1003,6 +1030,9 @@ Voici la main de Dieu!... oh! victoire!... le peuple
 aimera mieux Jésus !..
 NICODÈME !
 Peut-être
+
+JOSEPH d'ARIMATHÉE
+
 Silence.
 Un long silence. Ils écoutent, la tête penchée.
 VOIX DU PEUPLE AU DEHORS
@@ -1049,13 +1079,17 @@ NICODÈME
 Un succès hasardeux, par ce clair de lune, même
 en cheminant, comme nous l'avons fait, dans l'ombre
 étroite des masures! Qu'une seule porte se fût ouverte, nous étions convaincus de sacrilège…
+
+l'essénien
+
 Tout le monde est sur les terrasses, par une telle
 nuit.
 NICODÈME, après un silence, regardant devant lui, vers le mur
 Jésus... Jésus de Bethléem! Voyez, c'est lui »
 encore. Son visage a repris sa grâce, depuis [p. 45] l'agonie. Il est beau de sa première beauté... On dirait
 qu'il répand de la lumière dans l'ombre...
-Sa face en est toute baignée!
+
+l'essénien Sa face en est toute baignée!
 NICODÈME
 C'est ainsi qu'il m'est apparu, messager d'une naissance nouvelle, par une nuit de mon destin!... Son
 front resplendissait de même... Mais où sont le re__. gardet la voix?
@@ -1090,6 +1124,9 @@ Il n'est pas le seul dans la ville; nos pères en
 creusaient de la sorte pour les cas de siège, où l'on
 ne peut franchir les murs; mais ils sont presque
 tous inconnus.
+
+l'essénien
+
 L'heure est tardive. Il faut que je parte.
 Merci, ami de quelques heures, à toi qui t'es offert
 à nous pour le péril...:
@@ -1103,6 +1140,9 @@ salut
 Tu peux demander à Machérous si l'on sait où
 repose le Baptiste. sois sans crainte.
 Où vas-tu, frère?
+
+l'essénien
+
 A En-Guédi. Nous venons ici pour la Päque,
 mais nous n'y demeurons pas plus d'un jour. J'ai
 hâte de secouer de mes pieds la poussière de la
@@ -1133,6 +1173,9 @@ suprême, s'ils avaient pu la dérober. Les vautours
 devaient seuls achever leur œuvre... Ainsi, ce que
 nous venons de faire, la haine, à défaut de l'amour,
 l'aurait fait.
+
+NICODÈME
+
 J'aurais dû songer à cela... Oui, sans doute...
 Mais pourquoi les premières funérailles cette
 ostentation visible des femmes en larmes et de
@@ -1143,7 +1186,10 @@ auprès de Pilate devait être connue... Que répondre,
 alors, aux questions? Ils vont être peu satisfaits.
 Nous devions l'ensevelir d'abord au grand jour,
 comme nous le finies..… et risquer, en secret, le
-: reste. Nous serons, à présent, les derniers qu'on
+: reste. Nous serons, à présent, les derniers qu'on soupçonnera.
+
+NICODÈME
+
 Tu ne laisses pas de prise au hasard, et ton
 silence a plus fait que nos pleurs... J'admire ton
 courage, à cette heure où le deuil semblait seul nous
@@ -1217,11 +1263,15 @@ adieu!
 Nicodème, adieu, (ils s'embrassent.) Tu seras moins
 amer, quelque soir... les hommes sont peu de chose,
 ils s'en vont, et l'Esprit demeure.
+
+NICODÈME
+
 J'aurai vu dans ma vie un homme... Mes frères
 l'ont crucifié, mais il repose là, sous ta garde... Je
 me souviendrai. — Mais on vient, des ombres s'approchent... quelques femmes, je crois. Les étoiles
 vont pâlir bientôt, je me hâte.
-sort. Joseph d'Arimathée le regarde s'éloigner en silence.
+
+Il sort. Joseph d'Arimathée le regarde s'éloigner en silence.
 Les Saintes Femmes, au nombre de quatre, toutes voilées
 et portant une urne, s'arrêtent en passant près du seuil.
 
@@ -1440,15 +1490,22 @@ JEAN
 Tu as enseveli notre maître... Qu'il te plaise nous
 dire en quel lieu, afin que nous allions y prier,
 celui-ci, Simon Pierre, et moi, Jean.
+
+JOSEPH d'auimathée
+
 Je l'ai enseveli au jardin d'Ephron, près du Golgotha. Est-ce maintenant qu'il faut vous [p. 62] l'apprendre? Les femmes sont plus promptes que vous...
 Depuis deux jours, quel est votre abri?
 
 JEAN
 
 Nous étions chez Marie et Marthe, sœurs de Lazare, à Béthanie.;
-Vous pleuriez ensemble... Alors, vous laissiez
+Vous pleuriez ensemble... Alors, vous laissiez seul Jésus.
+JEAN
 Nous avons essayé de Le suivre.
 Jusqu'où?
+
+JEAN
+
 Jusque chez Hanan, avant-hier, la nuit... Nous
 étions près des feux, dans la première salle... On
 nous a menacés...
@@ -1529,7 +1586,11 @@ Son règne!... JEAN Le Fils de l'Homme reviendra! les nuées seront
 déchirées! Il viendra comme le soleil! de per,
 Quand doit-il revenir, d'après vous? JEAN
 Les temps sont proches, et le blé mûr...
-- Et quels sont vos signes RAR.
+-
+
+CÉPHAS
+
+Et quels sont vos signes RAR.
 Ta n'y a de signes que pour ceux qui croient.
 
 Est-ce vraiment tout leur songe?.. A quoi bon
@@ -1562,7 +1623,7 @@ On nous a dérobé Jésus!
 TROISIÈME FEMME
 Hélas ! Hélas !
 CÉPHAS
-Que disent-elles?... la mére des Zébédées.) Parle,
+Que disent-elles?... (a la mére des Zébédées.) Parle,
 toi... Dis ce que tu as vu...
 LA MÈRE DES ZÉBÉDÉES
 Nous allions au sépulcre, Rabbi... Nous lui portions ces aromates... La pierre était déjà levée!.…
@@ -1584,6 +1645,9 @@ LA MÈRE DES ZÉBÉDÉES
 Nous l'avons laissée au sépulcre, à genoux et
 comme en extase... Nous sommes parties sans
 l'attendre….
+
+PIERRE, du seuil de la porte
+
 Marie de Magdala?.… la voici.
 Entre Marie de Magdala, à pas très lents et les yeux fixes.
 Elle parle d'une voix presque basse et sans geste.
@@ -1599,6 +1663,9 @@ PIERRE
 
 [p. 69] Que dis-tu, Marie? Parle-nous.. C'est moi,
 Pierre. Qui as-tu vu?
+
+MARIE DE MAGDALA
+
 C'est toi, Pierre. (Elle regarde autour d'elle.) Vous êtes
 tous là... Pourquoi gardez-vous ces visages?
 elle est passée, la longue nuit... Ne savez-vous pas
@@ -1611,6 +1678,9 @@ Est-ce la douleur qui l'égare?.. — Non, regardez
 comme ses yeux brillent.…
 CÉPHAS
 Oh! parle, parle encore. dis-nous.
+
+MARIE DE MAGDALA
+
 J'étais à genoux, je pleurais... voici que je me
 suis levée. Il était debout devant moi... Il était
 debout près de la porte, dans une robe neuve
@@ -1629,6 +1699,11 @@ Un silence. Les femmes se sont rapprochées de Marie.
 CÉPHAS
 Elle a l'air d'être plus qu'une femme... Elle
 rayonne avec le matin!
+
+i
+
+PIERRE, se réveillant brusquement
+
 Au sépulcre, Jean! Au sépulcre!.. dehors! viens,
 sortons!.…
 JEAN
@@ -1641,6 +1716,8 @@ Elle sort du même pas tranquille, suivie des trois femmes.
 Un silence.
 CÉPHAS
 Joseph, que venons-nous d'entendre?
+
+JOSEPH d'ARIMATHÉE
 
 Des folies. Un rêve de femme!..
 
@@ -1661,8 +1738,7 @@ silence, puis, avec un geste de doute et de résignation, il
 
 [p. 73] s'en va. Même décor qu'à l'acte IL. Au début de la première scène
 Joseph d'Arimathée est seul avec un esclave. On voit au
-dehors, par la porte ouverte, la fin d'un crépuscule nocturne: une brume bleuâtre et chaude où s'étouffent les
-dernières.
+dehors, par la porte ouverte, la fin d'un crépuscule nocturne: une brume bleuâtre et chaude où s'étouffent les lueurs dernières.
 JOSEPH D'ARIMATHÉE, à l'esclave
 Apporte la lumière dans le boisseau, les Galiléens arriveront tout à l'heure. Laisse la porte
 ouverte; tu la refermeras sur le dernier venu, je te
@@ -1679,7 +1755,7 @@ conduire... Demain ils seront loin, dispersés...
 
 [p. 74] leur voix se perdra dans les bourgades... leur zèle
 s'éteindra de lui-même... à moins que?... (Un silence.)
-Que pouvais-je de plus pour guérir ces cœurs passionnés de leur songe?... Rien... ( regarde vers le
+Que pouvais-je de plus pour guérir ces cœurs passionnés de leur songe?... Rien... ( (Il regarde vers le
 sépulcre.) Rien... — Et peut-être, pour eux, vaut-il
 mieux n'être pas guéris.. De quel droit les auraisje troublés d'un savoir stérile, qui les abattrait sans
 les vaincre?.. Envie de boiteux, mécontent que les
@@ -1782,6 +1858,9 @@ lèvres. et il m'a rendu le baiser!
 Chien! dis-nous ce qui t'amène, ou sors d'ici! À
 C'est toi. n'est-il pas vrai, Rabbi? C'est toi.
 qui l'as mis au sépulcre?.…
+
+JOSEPH d'ARIM ATHÉE
+
 Oui, c'est moi.:
 JUDAS
 
@@ -1828,7 +1907,13 @@ nous avait promis le règne, et nous avait trahis…
 C'est bon!
 CÉPHAS
 
-[p. 80] Tu... le crois donc aussi?.…
+Misérable!... et si tu le rencontres?...
+
+[p. 80] JUDAS
+
+m
+
+Tu... le crois donc aussi?.…
 CÉPHAS
 Moi? oui!
 JUDAS
@@ -1865,6 +1950,9 @@ Qui était-ce?.. Moïse et Élie?.…
 TROISIÈME DISCIPLE
 Sans doute... ou Jean Baptiste... C'étaient des
 khéroubs vêtus de feu.
+
+QUATRIÈME DISCIPLE
+
 C'est étrange qu'une Syrienne voie des khéroubs... et celle-ci! Ce n'était pas une sainte,
 autrefois, la Madeleine... Elle dansait dans les
 tavernes pour les matelots!
@@ -1873,13 +1961,21 @@ Il avait chassé de son corps sept démons... et,
 depuis, ce n'était plus la même femme.
 DEUXIÈME DISCIPLE
 Depuis hier matin elle n'est plus la même...
+
+QUATRIÈME DISCIPLE
+
 Mais Jésus?.. En sont-ils bien sûrs 2... Ont-ils vu
 les pieds et les mains?
+
+81 V.
 
 [p. 82] TROISIÈME DISCIPLE
 
 Il était debout dans une grande lumière... comme
 de glaives, disent-ils…
+
+QUATRIÈME DISCIPLE
+
 Ils auraient dû voir les stigmates.…
 PREMIER DISCIPLE
 Patience, nous allons les entendre... Voici les
@@ -1913,10 +2009,14 @@ l'appelle... il est comme une souche... je m'approche... eh! oui, bien pendu! la
 Judas!
 PIERRE
 C'est lui-même qui s'est tué?
+LE DISCIPLE
 Sans doute... On l'a vu passer comme un démo-
 soit loué! 1408
 DEUXIÈME DISCIPLE
 La justice se lève !
+
+TROISIÈME DISCIPLE
+
 Ils périront tous par la corde! 4 3 ES
 
 [p. 84] PIERRE Paix, frères. Il ne nous revient pas de juger.
@@ -1936,6 +2036,9 @@ Où?... Comment?...
 PIERRE
 Soyez témoins, vous tous!.. ils ont vu le Seigneur!.. Ceux-ci ne sont pas des apôtres, ni des …
 femmes. prêtez l'oreille... Et toi parle, selon ton
+
+ame...
+
 Tous les disciples se serrent en un groupe pour écouter le
 Pélerin. Il parle appuyé sur son bâton de route. Sur un
 signe de Joseph d'Arimathée, l'esclave ferme la porte sans
@@ -1966,7 +2069,7 @@ LE SECOND PÈLERIN
 Oui... et il a cité le chant d'Isaïe: « laveh a voulu
 
 [p. 86] le briser par la souffrance... mais, du prix de ses
-fatigues, beaucoup seront rassasiés. » ne
+fatigues, beaucoup seront rassasiés. » CEPHAS, à Joseph d'Arimathée
 Quel est l'homme qui parlait ainsi?.…
 LE PREMIER PÈLERIN
 C'est cela. et il a ajouté beaucoup d'autres
@@ -1988,8 +2091,7 @@ Il parlait de plus loin qu'autrefois… (4
 
 LE PREMIER PÈLERIN
 
-[p. 87] Et nos yeux étaient retenus. nous ne l'avons pas
-disparaître! Il s'en est allé comme le jour... et
+[p. 87] Et nos yeux étaient retenus. nous ne l'avons pas vu disparaître! Il s'en est allé comme le jour... et
 nous restions seuls... — Alors nous avons dit:
 « Qui est-ce? Notre cœur ne brûlait-il point,
 quand il expliquait l'Écriture?.. Et, quand il
@@ -2085,7 +2187,8 @@ Pilate a fait clouer sur le bois de la croix: Jésus,
 Christ! Frères, saluons Christ-Jésus!.….
 TOUS LES DISCIPLES
 Gloire à Christ-Jésus!
-CÉPHAS, à
+CÉPHAS, à mi-voix
+
 Jésus. Christ!
 PIERRE
 Hommes Frères, pour marcher à travers les
@@ -2160,7 +2263,7 @@ qui a vu venir son Sauveur et qui ne l'a pas
 [p. 93] entendu. Nous laisserons au Grand-Prêtre et aux:
 Scribes leur temple qu'ils veulent garder... Que la
 main de Iaveh soit sur eux! Pour nous, frères, en
-Galilée! sont la patrie et le temple. S'il nous
+Galilée! là sont la patrie et le temple. S'il nous
 est apparu ici-même, ne sera-t-il pas avec nous à
 toute heure, à Capharnaüm, à Tibériade, à Nazareth,
 à Bethsaïda? Souvenez-vous de l'ancien printemps.
@@ -2190,7 +2293,10 @@ l'ai!... vu là... près de la porte!... C'est lui... entendez et croyez...
 SECOND DISCIPLE :: PÈRES
 
 Est-ce l'orage? Il vente au dehors.
-J'ai vu briller une lumière.: LA
+
+TROISIÈME DISCIPLE
+
+J'ai vu briller une lumière.: QUATRIÈME DISCIPLE
 J'ai entendu dans l'air: « Schalom.…. » à
 C'était sa voix!
 PLUSIEURS DISCIPLES
@@ -2262,8 +2368,7 @@ Amen!
 PIERRE, après un silence
 A l'œuvre! — Merci d'abord à l'hôte qui ce soir
 
-[p. 97] nous a recueillis. Qu'il ait sa part avec les Justes!
-Joseph d'Arimathée.) Nous te saluons, Rabbi. Adieu.
+[p. 97] nous a recueillis. Qu'il ait sa part avec les Justes! (A Joseph d'Arimathée.) Nous te saluons, Rabbi. Adieu.
 Adieu!
 PIERRE
 Et maintenant, en Galilée!... TOUS LES DISCIPLES En Galilée!... Pierre, Jacques et Jean sortent les premiers, suivis des
@@ -2345,6 +2450,8 @@ CEPHAS, le boisseau à la main, immobile
 Que fait-il?... Il n'y a que la muraille, là... Ce
 
 n'est pas?... non ! non... pas cela !... (Joseph d'Arlmathée apparaît. Il invite Céphas du geste. Céphas s'avance à pas très lents, comnte mû par une force invincible. Il pénètre à son tour sous la voûte et tombe soudain à deux genoux, en poussant un grand cri.)
+
+Ha!... lui!...
 
 Un silence. Il demeure à genoux, la tête cachée dans ses mains, tout son corps secoué d'un sanglot.
 

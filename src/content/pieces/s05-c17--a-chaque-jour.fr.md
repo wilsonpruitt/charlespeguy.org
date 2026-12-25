@@ -78,6 +78,7 @@ J'entends crier l'osier fléchissant des corbeilles…
 O charme du passé qui s'évade le soir,
 Et rôde, et fait craquer les feuilles des allées!
 Un caillou sous des pas a roulé; l'arrosoir
+Retentit invisible aux citernes dallées;
 
 [p. 13] Le jet d'eau se réveille; une voix, qu'on dirait
 Du fond des temps venue, entonne une ariette,
@@ -284,9 +285,11 @@ Quelle soif donc survit à sa bouche NON
 Fil Que chaque jour j'oublie un peu plus?
 Quel désir d'amour, autre et farouche,
 Peut tourmenter un corps qui n'est plus? ENS
-Le 4 je Va-t-en, retourne au pays des âmes,: PAU
+Le 4 je Va-t-en, retourne au pays des âmes,: J'ai peur du baiser que tu réclames!
 
-[p. 41] a chambre de malade est comme un temple où règne
+ [p. 41] PAU
+
+a chambre de malade est comme un temple où règne
 me compassion qui chuchote tout bas.
 Et l'air appesanti d'odeurs fades s'imprègne, BUS
 les bruits de la rue on ne les entend pas.
@@ -427,7 +430,7 @@ Loin derrière les vallonnements sablonneux
 
 Des dunes, là-bas, où le soleil cotonneux,
 Dans le fouillis des pins dressant leurs hampes fines,
-
+S'effilochait en ouates d'or, fondait en bruines,
 Loin, si loin, par delà l'écho même du bois,;
 Avec son vieux cocher excitant de la voix
 
@@ -498,7 +501,7 @@ Ce n'est qu'un rêve... non, car n'entends-je pas
 Crépiter les coquillages sous mes pas?
 
 [p. 62] Et l'eau froide où ma main trempe est aussi vraie
-Qu'il est vrai le rocher que mon ongle raie, CEE
+Qu'il est vrai le rocher que mon ongle raie, Et, derrière moi, du côté de la mer,
 Dont les échos sourds, quand le vent du large entre,
 Roulent en coups de tonnerre au fond de l'antre, PURE
 à Comme le ciel à perte de vue est clair!
@@ -1291,7 +1294,11 @@ le mardi 7 juin 1904. LHETAN
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
 Fin d'imprimer deux mille exemplaires de ce
-dix-septième cahier le jeudi 9 juin 1904
+dix-septième cahier le jeudi g juin IQ04
+
+à l'Imprimerie de Suresnes
+
+(Ed. Grexier, directeur) 9 juin 1904
 
 bonne, rez-de-chaussée, Paris, cinquième arrondissement.
 

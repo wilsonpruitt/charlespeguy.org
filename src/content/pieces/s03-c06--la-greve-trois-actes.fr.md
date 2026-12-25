@@ -21,7 +21,7 @@ de la mème collection.
 Nous publierons au moins la préface et la table de ce
 livre.
 Gustave Laxsox. — L'Université et la Société
-à Nous publierons au moins la préface et la table.
+moderne. Armand Colin, 122 pages i franc 50 Nous publierons au moins la préface et la table.
 Pierre Kropotkine. — Autour d'une Vie, mémoires
 traduits par MM. A. Martin et F. Leray, un volume de à
 A dater du premier janvier 1902 le Mouvement
@@ -176,7 +176,7 @@ samedi 3 novembre 1900, sur la scène de L'ÉManciPATION, Université Populaire 
 Mmes Latour, femme de Latour. Mis Château, étudiante.
 BAJOIE, femme d'ouvrier... Giry, étudiante.
 LANTIER, frappeur......... Martin, électricien.
-forgeron......... Paul Aubriot, employé.
+Mautard, forgeron......... Paul Aubriot, employé.
 LE PARISIEN, ouvrier...... Daunay, ouvrier bijoutier.
 L'ORATEUR, ouvrier mécaÉ MEN eva de Pinto, employé.
 Martin, électricien.
@@ -288,8 +288,7 @@ dernière c'était le même prix.
 Madame Latour. — C'est vrai! Vingt-huit,
 quatre-vingts !
 Latour. — Oui... Hein! travailler douze heures dans la fumée... la dégoûtation, en silence, pour
-gagner quatre francs et des sous. Si c'est passe
-foutre du pauvre monde. Et le patron menace de
+gagner quatre francs et des sous. Si c'est pas se foutre du pauvre monde. Et le patron menace de
 nous diminuer encore... Madame Latour. — Encore! maïs c'est la misère!
 Latour. — Paraît que c'est bon pour nous. Dire,
 qu'il y a quinze jours je gagnais cinquante centimes
@@ -322,7 +321,9 @@ MADAME LATOUR, mettant la casserole sur la table. —
 C'est bon; mange... tu me feras la cour après.
 riant, Si tu y penses. Ils mangent. — Silence.
 Madame Latour. — Eh bien! Comment at-il
-a Larour.— Pas des tas. Il y a toujours ce diable
+été aujourd'hui?
+
+Latour. Pas des tas. Il y a toujours ce diable
 de genou qui m'élance.. Et le petit? Il n'est pas.
 revenu.
 Madame Latour. — Non, pas encore, je préfère
@@ -349,7 +350,7 @@ Geste de madame Latour pour lui offrir une chaise.
 GUÉRIN, qui prend la chaise. — Ne vous tourmentez
 
 [p. 14] Jean Hugues. — la Grève
-pas à cause de moi... J'en vaux point la peine. rit.
+pas à cause de moi... J'en vaux point la peine. ii rit.
 
 4 à GuÉRIN. — Je venais pour causer avec toi sur le
 
@@ -443,7 +444,7 @@ la main sur la figure: « Si tu cognes, lui ai-je fait,
 je touche. » Et comme je suis le plus fort, il s'est
 arrêté.
 
-LATOUR, riant, — Ha! ha!ha!
+Madame LATOUR, riant, — Ha! ha!ha!
 
 GUÉRIN, criant. — Ils sont tous des lâches et des
 jésuites dans cette boîte-là! Latour. — Allons, allons, on ne sait pas encore
@@ -523,7 +524,8 @@ aux grandes lignes dont la disposition par plans combinés
 [p. 20] doit mettre en relief les acteurs principaux. Mais, en
 aucun cas, le travail de composition ne doit se faire sentir.
 Un ensemble maladroit et gêné est préférable, pour cette
-œuvre, à une suite de tableaux réglés comme pour un
+œuvre, à une suite de tableaux réglés comme pour un ballet.
+
 Aux premiers ouvriers qui entrent MADAME LATOUR les
 reçoit en disant: Ah! les voilà!
 LANTIER, continuant comme si de rien n'était, — C'est mon
@@ -535,7 +537,8 @@ quand il est chaud. J'y vas de ce pas et ferme, et
 aussi vrai que je suis compagnon, je parlerai, j'aurai
 pas la langue dans une musette. Je saurai bien leur
 dire leur fait. »
-ouvrier. (1) — Oh! pour répondre, il n'a pas
+
+Un ouvrier. (1) — Oh! pour répondre, il n'a pas
 son pareil, le père Mautard.
 Un ouvrier. (2) — Il ne s'emporte pas. Il vous
 coule son sentiment en douceur, mais il touche.
@@ -550,7 +553,8 @@ Le père Mautard. — J'ai à causer au compagnon
 je vous interromps. Il serre quelques mains et va se mettre à
 côté de Lantier. Bonsoir, mon fi. Ça va ou plutôt ça ne
 va pas. Lantier. — bien quoi! Conte-nous ça..
-pas... Le patron ne veut rien savoir. Voici ce qui
+
+Le père Mautard. — Allons, ne t'émotionne pas... Le patron ne veut rien savoir. Voici ce qui
 s'est passé. Pour lors les tourneurs, les ajusteurs,
 ceux de la mécanique, censément, et les forgerons
 envoient chez Parisol quelques compagnons pour
@@ -564,7 +568,8 @@ ouvre. On lui demande à parler au patron. Il va le
 prévenir. Nous étions là comme des chiens fouettés
 avec un trac, un trac épatant, un trac à tirer ses
 chausses et bonsoir la compagnie.
-ouvrier. (1) — De quoi! vous êtes des hommes
+
+Un ouvrier. (1) — De quoi! vous êtes des hommes
 comme lui.
 Le PÈRE MauTarD. — J'aurais bien voulu
 t'y voir. — Enfin le larbin rapplique. Il nous fait savoir
@@ -582,10 +587,14 @@ reconnaissait plus. — Nom de Dieu, on était prêt à
 tout chambarder; à faire une révolution comme on
 dit. Les uns serraient les poings, les autres
 ouvraient des mirettes comme des masses et flambantes comme des braises. Le petit Vertillet a crié
-‘dans l'antichambre: « Le contre-coup est un
+‘dans l'antichambre: « Le contre-coup est un salaud!... »
+
 UNE Femme. (1) — Ah! mon Dieu! Vertillet a
 dit ça. Le père Mautard. — Oui! oui! Une femme. (2) — Chez le patron?
-devenir ?
+
+Le père Mautard. — Mais oui.
+
+Une femme, (1) — Qu'est-ce que le monde va devenir ?
 Les hommes. — Chut, la mère; allez, père MauÀ BL) tard.
 hi. Il disait que le contre-coup était un assassin, à
 preuve qu'il avait engrossé la petite Louise Duflos...
@@ -636,13 +645,14 @@ causé; vous verrez demain ce qu'il y aura à faire.
 Aux hommes. On a payé le tambour de ville pour
 annoncer la réunion. Bontemps, le tourneur, a
 rédigé la feuille.
-ouvrier. (3) — Je le connais Bontemps, un
+
+Un ouvrier. (3) — Je le connais Bontemps, un
 gars qu'est toujours dans les livres, qu'est savant
 comme pas un, et qui cause faut l'entendre pour le
 croire.
 UNE FEMME. (4) — Ah! mon Dieu! Qui est-ce qui
 aurait dit ça”?
-4 qu'il pense de tout ce tralala?
+Une autre femme, (a) — Et Lantier, qu'est-ce qu'il pense de tout ce tralala?
 À LE PARISIEN, continuant. — On a envoyé un télégramme à Paris, au syndicat des mécaniciens, pour
 
 [p. 25] nous envoyer un gas d'attaque et qui sache se
@@ -655,7 +665,7 @@ UNE FEMME. (2) — En v'là-t-i d'une affaire!
 Pour une affaire, c'est une affaire! Et pour un seul
 homme!
 
-ouvrier. (2) — Un seul homme! Parfaitement
+Un ouvrier. (2) — Un seul homme! Parfaitement
 un seul homme! Est-ce qu'on est pas tous amis?
 Moi, je suis tourneur, je gagne cinq à six francs
 par jour, ce qui n'est pas mauvais pour le pays. Le
@@ -755,8 +765,7 @@ l'exploité sur l'exploitant! Applaudissements, cris: Oui! la
 [p. 31] grève! la grève! — C'est ça! — Mort aux patrons! les patrons
 n'en faut plus. Peu à peu le bruit s'apaise, et, dans le demi-silence,
 une voix s'élève et dit
-— C'est plus facile à dire qu'à faire.
-UNE AUTRE voix. (1) — Pardi, avec des mots.
+— C'est plus facile à dire qu'à faire. Quelques voix. — Pour sûr. UNE AUTRE voix. (1) — Pardi, avec des mots.
 UNE auTRE voix. (3) — Eh! là-bas! les capons!
 D'autres voix. — Chut! chut! Écoutez! silence.
 LE PRÉSIDENT, mal assuré. — La parole est... à
@@ -799,8 +808,9 @@ chacun d'ici, autant que lui... nous sommes ses
 quand je vois un... camarade, comme ils disent à
 Paris, insulté, je me dis: « Mon bonhomme, te
 voilà insulté avec lui ». Nous le sommes itou.
-Des voix. — Oui!
-chose ne l'arrivera pas à toi, père Jean; 11 les désigne
+Des voix. — Oui! oui î...
+
+Le père Mautard. — Qui sait si demain la chose ne l'arrivera pas à toi, père Jean; 11 les désigne
 du doigt dans la salle — à toi, Chevet; à toi, Massard..
 Des voix. — C'est vrai.
 
@@ -858,7 +868,8 @@ Des voix. — Vivent les syndiqués!
 Le PRÉSIDENT. —.. Maintenant, voulez-vous la
 grève, oui ou non?
 [p. 35] Presque Tous. — La grève!
-Le PRÉSIDENT. — Ceux qui ne sont pas d'avis?
+Le PRÉSIDENT. — Ceux qui ne sont pas d'avis? Une voix. (2) — Moi!
+
 L'ORATEUR, qui se substitue au Président. — A l'unanimité moins une voix, la grève est votée.
 LE PRÉSIDENT, regardant autour de lui. — La séance
 est levée. Chacun se lève, tumulte, bruit de chaises, cris: Vive la grève! — Sortie en désordre. — Quête à la porte. Se
@@ -869,11 +880,14 @@ et s'en vont peu à peu pendant toute la durée de la deuxième
 partie.
 Le PÈRE MAUTARD, arrivant. — Hé bien!
 ça y est; pour dire que ça y est, ça y est.
-— T'en as le regret?
+—
+
+Lantier. T'en as le regret?
 Le PÈRE MauTARD. — J'ai pas à en avoir regret,
 mon fi. — Le vin est tiré, comme dit l'autre, il faut
 le boire.
-oUvRIER (1) qui arrive en courant. — Mauvaise
+
+Un oUvRIER (1) qui arrive en courant. — Mauvaise
 nouvelle ! mauvaise nouvelle!
 
 Jean Hugues. — la Grève
@@ -885,35 +899,45 @@ Un ouvrier. (3) — Moi aussi! Rires.
 L'ORATEUR, à l'ouvrier (1). — Il ne faut pas vous
 tourmenter pour si peu.
 Un ouvrier. (3) — Sont-ils nombreux?
-ouvrier. (1) — Oui, pas mal, près de cent
+
+Un ouvrier. (1) — Oui, pas mal, près de cent
 cinquante.
 Un ouvrier. (2) — Des dragons? Un ouvrier, (i) — Non, de la ligne. Un ouvrier. (3) — Où logent-ils?
-ouvrier. (1) — Où ils logent? Chez le patron,
+
+Un ouvrier. (1) — Où ils logent? Chez le patron,
 pardi.
-ouvRIER (3) riant. — En voilà un qui ne doit
+
+Un ouvRIER (3) riant. — En voilà un qui ne doit
 pas être à son aise!
-ouvrier. (4) — Dame, il n'y a pas de quoi être
+
+Un ouvrier. (4) — Dame, il n'y a pas de quoi être
 1 rassuré. Le contremaître, le père Bizot, a pris un
 mauvais coup. Il a la tête en sang, à ce qu'il paraît.
 Vous pensez s'ils sont à la noce!
-ouvrier. (4) — On ne sait point. Celui quil'a
+
+Un ouvrier. (2) — Qui c'est qui a cogné?
+
+Un ouvrier. (4) — On ne sait point. Celui quil'a
 fait ne le dit pas. Et quant à moi, j'en sais pas
 plus que les autres.
 
 [p. 37] ouvrier. (1) — En tout cas, tant mieux. Ils nous en ont assez fait. Chacun son tour.
 Un ouvrier. (3) — Sérieux alors!... Pendant cette conversation, Lantier, Guérin, l'orateur, Mautard et quelques autres causent ensemble, dans un groupe à part.
 
-UN ouvrIER qui s'approche du premier groupe. —
+UN ouvrIER (5) qui s'approche du premier groupe. —
 Alors, comme ça, on fait grève?
 
 Un autre, (i) — Il y paraît. Un ouvrier. (5) — C'est bète, mais je ne peux
 pas m'y habituer!
-ouvrier. (1) — Que veux-tu, c'est comme ça.
+
+Un ouvrier. (1) — Que veux-tu, c'est comme ça.
 
 — Et puis, c'est ce qu'il y avait de mieux.
 UN OUVRIER (2) avec conviction. — Probable.
 Un ouvrier. (5) — Ben, c'est vrai; mais je suis tout chaviré en pensant que demain je n'irai pas gratter à l'étau.
-UN oUvRIER (2) goguenard, — Tu seras rentier, veiouvrier. (5) — Veinard toi-même!
+UN oUvRIER (2) goguenard, — Tu seras rentier, veinard. On rit.
+
+Un veiouvrier. (5) — Veinard toi-même!
 LE PÈRE MaAUTARD, qui a entendu les derniers mots. —
 
 Rentier sans rentes. On rit. C'est bon de rire, mais
@@ -934,7 +958,7 @@ de le faire. »
 QUELQUES voix. — Entendu, compte sur nous.
 Le père Mautard. — Bien, vous êtes de bons
 fieux. Faudra pas flancher. Vous êtes là une équipe
-qui avez l'air à la hauteur, suflit, on compte sur
+qui avez l'air à la hauteur, ça suflit, on compte sur
 vous. Si des fois, vous en voyez qui deviennent
 pâles, qui ne sont pas bon teint, vous me les secouerez pour leur donner des couleurs. Dans une bataille — et c'est une bataille, qu'on livre, pas vrai?
 — quelques bons gars un peu chauds suffisent pour
@@ -945,14 +969,15 @@ c'était là-bas, au Tonkin.
 Le PÈRE MauTARD. — Pour lors, les artistes, on
 compte sur vous, ouvrez l'œil, et le bon.
 QuELQuEs voix. — Bien! bien! on est là.
-OUvRIER (3) qui bille. — Il est temps d'aller
+
+Un OUvRIER (3) qui bille. — Il est temps d'aller
 voir notre lit.
 Un ouvrier. (4) — Et nos femmes.
 
 [p. 39] Un ouvrier. (5) — Qu'est-ce qu'elles vont nous
-sortir? Et le loyer? et le pain? Enfin quoi, tant
+sortir? Et le loyer? et le pain? Enfin quoi, tant pis.
 
-ouvrier. (3) — On les embrassera une fois de
+Un ouvrier. (3) — On les embrassera une fois de
 plus. Rires.
 
 UN GROUPE, s'en allant. — Bonsoir, les gars.
@@ -1069,7 +1094,7 @@ que de l'eau... ou du lait.
 
 GUÉRIN, à Latour. — Ah! Ah! Vois-tu mon vieux?
 
-L'ORATEUR, souriant. — Je vous demande pardon
+L'ORATEUR, souriant. — Je vous demande pardon de...
 
 QUELQUES voix. — Mais non... mais non.
 
@@ -1099,8 +1124,7 @@ vitrine et porte. — Pendant tout l'acte on doit voir passer
 des paysans ou des ouvriers, des femmes, etc.;.
 Quand la toile se lève, l'aubergiste ROLLET essuie ses tables, en
 se parlant à lui-même. — Jeudi, mariage de Marthe
-Gray; samedi, bal: dimanche, marché... .
-J'irai demain au marché pour les provisions.
+Gray; samedi, bal: dimanche, marché... . Euh! J'irai demain au marché pour les provisions.
 Rangeant un journal. Encore une loi sur les établissements publics où l'on débite des boissons. ES
 Un impôt sur l'alcool. Notre député va la danser.
 Il avait bien promis, pourtant... Mais voilà... une
@@ -1131,7 +1155,9 @@ reporte la bouteille. — Le paysan, pendant qu'il est encore dérangé:
 ben? Qu'est-ce qu'ils faisiont dans ce Paris?
 Paraît que les Parisiens se remuent ‘core? Je crés
 ben qu'ils ont le diable au ventre, dame oui.
-— Oui, ça se corse. Les ouvriers du
+—
+
+Rollet. Oui, ça se corse. Les ouvriers du
 bâtiment... Les menuisiers, les charpentiers, les
 maçons. se sont mis en grève. Le gouvernement
 veut les envoyer en masse en province; eux veulent
@@ -1139,7 +1165,7 @@ rester à Paris. Alors on attend...
 Le PAYSAN. — Voyez-vous ça. Ils font les maîtres,
 oui, oui, quasi les maîtres. 11 tend son verre. À la vôtre!
 
-[p. 47] Rollet. — A la vôtre! trinquent.
+[p. 47] Rollet. — A la vôtre! ils trinquent.
 
 “LE PAYSAN. — Alors, comme ça, les choses
 tournent point bien?
@@ -1187,13 +1213,15 @@ dites. On ne peut changer ça. Et quel profit ont-ils retiré de ce beau coup, s
 celui pour lequel on chômait. Il a gardé les autres
 parce qu'il en avait besoin. Maïs... 11 s'arrête,
 LE
-— Mais rien... rien.
+— paysan. — Mais...
+
+Rollet. Mais rien... rien.
 Le paysan. — Ils sont bien avancés... Ils ont!
 perdu des sous et les voilà comme devant... Entrent
 Bontemps et le père Mautard; ils s'asseoient près de la rampe.
 BoNTEMPS, frappant sur la table. — Une bouteille de
 : rouge, par ici.
-Rollet. — Tout de suite, messieurs. les sert,
+Rollet. — Tout de suite, messieurs. il les sert,
 quitte son client, essuie les tables pour se donner une contenance;
 le paysan écoute.
 Le père Mautard. — Oui, ils n'en finissent
@@ -1247,7 +1275,8 @@ A Gros-Jean. C'est tout?
 Gros-JEAN. — Non, ce n'est pas tout. Et la preuve,
 c'est que je profite de l'occase, pour décharger ce
 que j'ai sur le cœur.
-ouvrier. (1) — C'est ça, ne te gène pas, dis-y
+
+Un ouvrier. (1) — C'est ça, ne te gène pas, dis-y
 leur fait.
 Gros-JEAN. — Laisse donc. Ils nous ont fait faire
 grève, pas? à cause d'un Parigot qu'on ne connaissait ni d'Ève, ni d'Adam, pas? et le résultat.
@@ -1265,7 +1294,8 @@ moi? Et comment ça?
 [p. 51] Gros-JEAN. — Comment ça? Eh bien, elle est
 bonne celle-là! Mais parce que je ne les ai pas
 reçues, dame.
-ouvrier. (1) — C'est clair.
+
+Un ouvrier. (1) — C'est clair.
 BONTEMPS, faisant taire l'ouvrier. — Patience, as-tu
 voté la grève?
 Gros-JEAN. — La grève? Moi... je.
@@ -1323,6 +1353,9 @@ GRos-JEAx.— Bonne réponse... Quand on a plus
 rien à répondre. On rit. — Le silence se rétablit.
 Bontemps. — Tu as parlé tout à l'heure d'Allemands, d'Anglais? Crois-tu que ce soient des
 hommes comme te voilà, toi?
+
+Gros-Jean. — Un peu.
+
 Bontemps. — Ils n'ont donc point le droit de
 manger du pain?
 Gros-JEAN. — À manger du pain, je ne dis pas;
@@ -1403,7 +1436,8 @@ il y gagne sur nous.
 [p. 56] QUELQUES OUVRIERS. — Oui! oui! c'est vrai!
 Un autre. (3) — Comme il y a un soleil... Bontemps. — Qu'est-ce que ça nous fait qu'il soit
 prince ou général? IL nous estampera tout autant.
-ouvrier. — Plus.
+
+Un ouvrier. — Plus.
 À Gros-JEAN. — C'est pourtant diflicile. On rit.
 Bontemps. — En un mot, pour en finir, Parisol
 est un patron. Eh bien, il est notre ennemi. Quant
@@ -1412,14 +1446,20 @@ vous savez bien que c'est votre faute..
 Gros-JEAN. — Notre faute?.. savoir.
 È BoxremPs. — Oui. La faute à tout le monde, aux
 femmes comme aux hommes.
-ouvrier. (4) — Bien sûr; avec vos pleurnichailleries. « Y a plus de pain. plus de chaussures... le boucher me regarde d'un drôle d'œil. »
-AUTRE. (5) — Ou bien encore: « Va donc, grand nigaud, tu te montes le bourrichon et
+
+Une femme, (1) — Aux femmes?...
+
+Un ouvrier. (4) — Bien sûr; avec vos pleurnichailleries. « Y a plus de pain. plus de chaussures... le boucher me regarde d'un drôle d'œil. »
+
+Un AUTRE. (5) — Ou bien encore: « Va donc, grand nigaud, tu te montes le bourrichon et
 puis... » Rires des hommes.
 Le père Mautard. — Les femmes finiront par
 entendre raison; mais ceux qui sont les plus fautifs
 à mon avis, ce sont ceux qui sont rentrés les premiers. Un OUVRIER. (3) — C'est pas moi, moi j'étais à
 È battre le blé avec Pierre Viard, mon beau-frère,
-?. AUTRE oUvRIER. (4) — C'est Godefroy.
+?.
+
+Un AUTRE oUvRIER. (4) — C'est Godefroy.
 
 [p. 57] — Moi, t'en as du toupet; mardi
 
@@ -1428,15 +1468,20 @@ Rollet, enfin dites-le.
 RozLer. — Oh moi! vous savez, il passe tant de
 monde... Mais je crois que vous étiez par ici, oui,
 oui, je le crois.
-AUTRE. (2) — En tout cas, c'est pas moi.
-AUTRE. (6) — Ni moi, je raccommodais mon
+
+Un AUTRE. (2) — En tout cas, c'est pas moi.
+
+Un AUTRE. (6) — Ni moi, je raccommodais mon
 lit pour la raison que le sommier était tombé...
 Une femme. (4) — Eh bien, vous en menez une
-vie avec votre épouse! Gros rires. Y
+vie avec votre épouse! Gros rires.
+
+Un ouvrier, un peu timide (7). — Enfin, ce qu'il Y
 a de sûr et de certain, c'est qu'il y en a qui sont
 entrés sans demander l'avis d'aucun et de personne,
 — sauf votre respect.
-ouvrier. (4) — Y avait Chauvel, le grand
+
+Un ouvrier. (4) — Y avait Chauvel, le grand
 L'ouvrier. (1) — Oui, Chauvel, Gigol, Persot,
 Maignan, je les retiens, ceux-là!
 Gros-JEAN. — C'est à crever... Le matin, ils
@@ -1476,7 +1521,11 @@ gars, aimant à rendre service.
 
 UN AUTRE. (2) — Pas fier pour deux sous.
 
-BonremPs. — bien! ce gars, on le flanque sur
+Un autre. (3) — Et travailleur et honnête.
+
+Le père Mautard. — Je pense en répondre.
+
+Bontemps. — Hé — bien! ce gars, on le flanque sur
 la route comme malpropre. Pourquoi? Veux-tu me
 le dire, Gros-Jean, toi qu'es malin.
 
@@ -1490,7 +1539,7 @@ vous auriez dans le ventre, si vous ne rouspétiez
 jamais! Vous n'êtes donc que de la viande à
 travail ?
 
-ouvrier. (1) — Oui, oui, comme tu dis.
+Un ouvrier. (1) — Oui, oui, comme tu dis.
 
 GRos-JEAN, d'un ton piteux mais comique. — Alors,
 mon vieux Bontemps, je vois que t'as raison... Je
@@ -1547,7 +1596,8 @@ UNE AUTRE. (4) — Dommage qu'il soit marié,
 hein, la petite mère? On rit.
 Bonremps. — Oui, je voudrais bien vous faire
 savoir ce que je sais, car lorsque vous saurez.
-ouvrir, (4) — Mais on ne demande pas
+
+Un ouvrir, (4) — Mais on ne demande pas
 mieux.
 BontemPs. — Vous voyez bien que la grève a
 servi à quelque chose, puisque vous vous intéressez
@@ -1587,7 +1637,8 @@ Ah! dame...
 Un ouvrier. (4) — Je te crois, ils avaient sorti leur sabre!
 
 UN AUTRE. (5) — On tient à sa peau... on avait peur de passer un fichu quart d'heure.
-fois.
+
+Une femme, (a) — Et puis on ne meui't qu'une fois.
 
 Le père Mautard. — Je sais bien que vous aviez
 peur, je le sais fichtre bien; je suis payé pour le
@@ -1609,6 +1660,9 @@ ils deviennent nos ennemis, et quand on lutte, il
 faut lutter.
 GRos-JEAN. — Parfaitement; si nous allions
 manger. Il se fait tard et on a assez causé. Rires.
+
+Les femmes. — Oui, oui, à la soupe!
+
 GRos-JEAN. — J'ai perdu vingt francs, j'ai été un
 peu Jacques de m'en plaindre... je vois ça... Sérieux.
 Car c'est peut-être un bonheur pour tous, si je les
@@ -1627,7 +1681,7 @@ donnera le signal, il faudra marcher.
 Gros-Jean. — Et dur. Un ouvrier. (4) — C'est ça.
 Boxremps. — Et dans cette grève, nous pourrons
 réussir, nous réussirons.….
-« Je Les FEMMES. — A la soupe, en attendant.
+« Les ouvriers. — Oui! oui! Les FEMMES. — A la soupe, en attendant.
 Bontemps, souriant. — Elles ont raison aussi elles.
 Il se lève, tous se lèvent; levant son verre: — À la prochaine!
 il Tous, gaiement et sans pose. — A la prochaine!
@@ -1778,8 +1832,10 @@ pour ne publier pas ma réponse dans le journal. J'eus
 la faiblesse de céder. J'eus le tort d'oublier qu'il faut
 presque toujours être un mauvais camarade pour être
 un bon citoyen.
-Nos abonnés replaceront cette lettre à sa date dans la
-Cahiers de la Quinzaine, 16, rue de la Sorbonne, au second,
+Nos abonnés replaceront cette lettre à sa date dans la deuxième série Cahiers de la Quinzaine, 16, rue de la Sorbonne, au second,
+
+dimanche 24 mars 1901
+
 Mon cher camarade,
 
 Je lis dans la Petite République de ce matin, au début

@@ -32,7 +32,8 @@ produire, On croit amener l'union en écartant les questions
 de principe, c'est la marche contraire qu'il faut suivre. Il
 demande, en conséquence, qu'on examine les votes de certains députés lors de l'amendement Zévaës, le conflit entre
 
-[p. 20] les groupes du onzième arrondissement de Paris, l'affaire
+[p. 20] les groupes du onzième arrondissement de Paris, l'affaire Gelez.
+
 DE LA Porte est du même avis quant à la nécessité de
 traiter les questions de principe, mais il demande qu'on
 respecte l'ordre du jour, et il pense que les points touchés
@@ -43,7 +44,7 @@ P. O. S. R. après consultation de tous les groupes. Ce manifeste affirme que le
 la création de fédérations autonomes régionales, mais
 demande qu'il n'y ait pas une fédération unique pour le
 département de la Seine, et déclare, d'autre part, que l'unification du parti socialiste présenterait des dangers si elle
-devait ouvrir le socialisme à des éléments douteux. Estimant que le rôle historique des organisations n'est pas terminé, le P.0.S.R. a donné mandat aux délégués de soutenir
+devait ouvrir le socialisme à des éléments douteux. Estimant que le rôle historique des organisations n'est pas terminé, le P. O. P.0.S.R. a donné mandat aux délégués de soutenir
 le maintien de ces organisations. Il déclare être hostile à la
 participation d'un socialiste au gouvernement, tout gouvernement étant par définition hostile au socialisme. En
 ce qui touche Millerand, « il s'agit de savoir si Millerand
@@ -53,7 +54,9 @@ demandons qu'on nous le fasse savoir, afin que nous
 jugions ses actes ». Enfin, le P. O.S. R. réclame la création
 d'un journal socialiste qui soit l'organe attitré du Parti.
 La proposition Joindy est renvoyée à la commission.: -
-- des fédérations du Doubs et du Haut-Rhin. Cette déclaration condamne la méthode dite « d'action nouvelle ». Présentement, l'unification n'est pas possible, mais le
+-
+
+Gauthier lit une déclaration au nom du P. S.R. de l'A. C, des fédérations du Doubs et du Haut-Rhin. Cette déclaration condamne la méthode dite « d'action nouvelle ». Présentement, l'unification n'est pas possible, mais le
 demande, dans l'intérêt du Parti socialiste, que le Congrès
 recherche les moyens d'établir des liens entre les diverses
 organisations. Il dépose enfin une motion de blâme à Millerand. (Agitation)
@@ -83,8 +86,7 @@ d'affirmer que jamais le Parti socialiste n'a été engagé par
 Millerand. « Les chefs les plus autorisés du socialisme
 français eurent le tort de ne pas protester quand Millerand
 prononça un discours renfermant un programme qui n'avait
-plus le caractère révolutionnaire; mais il est juste de
-portent une part de responsabilité qu'il faut leur attribuer.
+plus le caractère révolutionnaire; mais il est juste de reconnaître que s'il y eut faute, le P. S. R. et le P. O. F. portent une part de responsabilité qu'il faut leur attribuer.
 Je protestai dès lors, comme je proteste à présent, quoique
 ami de Millerand et le considérant comme un honnête
 homme. C'est un devoir d'amitié que je remplis ici, en
@@ -157,7 +159,7 @@ mais non à gauche, pour permettre au Parti de s'étendre
 jusqu'à la Révolution. Mais il n'y eut aucune excommunication. Et maintenant, un autre exemple des singulières
 méprises dans lesquelles nous nous débattons: Parmi les
 signataires de la motion De la Porte, je lis la signature de
-. fédération de la Charente et de son représentant le
+. la fédération de la Charente et de son représentant le
 citoyen Hubert Lagardelle. Eh bien, ce citoyen a écrit un
 article pour la Revue Internationale de Chicago. Dans cet
 article (qui est du premier mai dernier, il y a donc à peine un
@@ -237,7 +239,7 @@ un rapporteur de la minorité.
 De LA Porte déclare que ses amis et lui demanderont le
 vote par mandat.
 [p. 26] Groussier défend Sembat, rappelé à Paris, contre certaines paroles du citoyen Jaurès. « Je suis étonné de voir
-que le citoyen Jaurès, qui a été au Parlement, ait pu confondre le pouvoir exécutif et le pouvoir législatif; car si la
+que le citoyen Jaurès, y qui a été au Parlement, ait pu confondre le pouvoir exécutif et le pouvoir législatif; car si la
 thèse du citoyen Jaurès était poussée à bout, il faudrait
 interdire à tout socialiste d'entrer non seulement dans une
 commission, mais encore dans tout Parlement. Nous pensons qu'il y a certains rapports de la commission du budget
@@ -249,11 +251,13 @@ de Millerand, il a agi au mieux des intérêts du prolétariat
 - mais la question ne peut être là, un membre de la commission du budget n'engage que sa propre responsabilité, au
 gouvernement il n'en est pas ainsi, on ne peut dire qu'un
 ministre, quel qu'il soit, ait toujours sa pleine liberté. »
-Jaurès, interrompant: « Le budget des postes rapporte
-millions à la société bourgeoise. »
+Jaurès, interrompant: « Le budget des postes rapporte 132 millions à la société bourgeoise. »
 Groussier: « Le prolétariat ne peut admettre qu'un socialiste reste au pouvoir alors qu'il a été frappé. »
 La séance est levée et remise au lendemain neuf heures.
 DEUXIÈME JOUR
+
+lundi 27 mai
+
 ALLEMANE est nommé président; Légitimus et Camelle
 lui sont adjoints comme assesseurs, Bonnevial comme secrétaire.
 On reprend l'ordre du jour.
@@ -376,7 +380,7 @@ de cette entrée, la deuxième de suspendre la séance. La
 
 première va être mise aux voix.
 
-priorité pour l'ordre du jour Landrin.
+Le P. S. R. demande au milieu d'un grand tumulte la priorité pour l'ordre du jour Landrin.
 
 La majorité du Congrès s'étant prononcée en faveur de
 la première proposition, il y a un grand tumulte.
@@ -402,6 +406,9 @@ Congrès corporatifs, craignent que les syndicats ne soient
 détournés de la lutte économique.
 La séance est levée à six heures et renvoyée au lendemain matin, neuf heures.
 TROISIÈME JOUR
+
+mardi 28 mai
+
 CoLzy est nommé président avec Barrat et Hahn comme:
 assesseurs et Guillemin comme secrétaire.
 L'ordre du jour appelle le rapport de la commission. Le
@@ -577,8 +584,7 @@ Croyez-vous qu'elle ne leur a pas coûté! Songez aux travailleurs, qui demain j
 fratricides. Ce Congrès choisira entre ceux qui veulent se: “il
 prononcer uniquement sur les principes en se réservant de
 juger plus tard, au besoin sévèrement, les personnes, et
-ceux qui veulent s'assurer des succès de comités. La majorité, dans le sein de la commission, s'est répartie ainsi:
-voix contre la motion De la Porte, 10 voix pour. »
+ceux qui veulent s'assurer des succès de comités. La majorité, dans le sein de la commission, s'est répartie ainsi: 4; voix contre la motion De la Porte, 10 voix pour. »
 De LA Ports rectifie les chiffres, le délégué de Seine-et-
 Oise a quitté le Congrès. « Quand j'ai refusé de me rallier à (
 la motion Briand, c'est que j'ai compris qu'il y avait derrière cette motion une politique que nous voulons combattre. Si l'on déclare que Millerand est non pas hors du
@@ -613,7 +619,7 @@ entretenu des relations d'amitié alors que vous invoquez
 vous-mêmes des relations d'amitié pour excuser un ministre. » /Tumulte)
 Jaurès: « C'est un coup de poignard dans le dos! »
 De LA Porte: « Le citoyen Jaurès est venu nous dire que
-le citoyen Lagardelle avait écrit, dans un de ses articles,
+le citoyen La Lagardelle avait écrit, dans un de ses articles,
 que c'était une singulière fiction que de considérer comme
 appartenant au Parti socialiste ceux qui avaient soutenu un
 homme exclu du Parti socialiste; et c'est alors que le
@@ -643,8 +649,7 @@ ministère. Lassalle qui, quoique n'appartenant pas au
 P.S.R., a pourtant voté une enquête que les autres membres
 du groupe parlementaire refusaient… »
 Lassalle: « Je ne les ai pas nommés assassins
-DE LA Porte: « Nous ne demandons pas des exécutions.?
-In'y a sur la question des élus que deux élus mis en
+DE LA Porte: « Nous ne demandons pas des exécutions.? Il In'y a sur la question des élus que deux élus mis en
 cause et ils le sont au nom du Comité général: Palix et
 Narbonne. Nous n'avons formulé aucune demande d'excommunication. Nous avons demandé, il est vrai, qu'on insti
 tuât un débat sur la tactique parlementaire, mais vous
@@ -664,8 +669,7 @@ adopté la motion Delesalle qui défend toute participation
 dun socialiste et telle était notre attitude au dernier Congrès. Nous n'avons donc pas varié, comme on l'a prétendu.
 Et maintenant nous vous demandons de voter pour la «
 
-[p. 37] motion de la minorité et de dire si oui ou non Millerand
-appartient encore au Parti socialiste. La motion est d'une
+[p. 37] motion de la minorité et de dire si oui ou non Miller and appartient encore au Parti socialiste. La motion est d'une
 netteté telle que personne ne peut éviter d'y répondre. »
 On propose la clôture.
 
@@ -843,7 +847,8 @@ Briand qui n'est pas exclusive de la proposition De la
 RENAUDEL: Je me suis rallié à la proposition Briand,
 parce que nous pensions qu'elle forcerait enfin tous les
 socialistes à s'incliner devant les décisions des Congrès. »
-priorité pour la proposition De la Porte et le vote par,
+
+Un grand nombre de citoyens du P. S. 11. réclament la priorité pour la proposition De la Porte et le vote par,
 mandat.
 Le P. 0.5. R. réclame vivement la priorité pour sa déclaration.
 appuie la priorité en faveur de la motion du
@@ -860,9 +865,11 @@ La priorité est adoptée à mains levées,
 On vote par mandats sur le fond de la motion De la
 Porte.
 RÉSULTATS DU VOTE :
-Mandats représentés”,
-Contre la motion.....,....
-Doubs, du Haut-Rhin, de Seine-et-Oise, du groupe central
+Mandats représentés”, i . 196
+Délégués votant 828
+Pour la motion 286
+Contre la motion.....,.... 910
+Landrin, au nom du P. S. R. de l'A. C, des Fédérations du Doubs, du Haut-Rhin, de Seine-et-Oise, du groupe central
 du onzième arrondissement de Paris, etc., lit une déclaration regrettant que la situation équivoque créée depuis deux
 ans n'ait pas été tranchée. « Nous étions venus au Congres
 avec la résolution de créer l'union, mais une union franche
@@ -871,6 +878,8 @@ prononcée contre nous. Dans ces conditions, nous déclarons nous retirer. Nous 
 prolétariat nous jugerait; c'est du prolétariat que nous
 attendons en effet notre jugement. » /Tout le P.S. R. crie
 Vive la Commune! La droite siffle. Tumulte)
+
+Le P. S, R. TA. C, etc. se retirent.
 
 Le président: « La séance continue. »
 
@@ -900,10 +909,9 @@ le même esprit. Si nous avons été intransigeants, vous
 aussi vous l'avez été; vous n'êtes pas encore assez imprégnés de l'esprit socialiste, c'est à éclairer le prolétariat qu'il
 faut vous attacher désormais. »
 
-dèche, se rallie à l'union.
+Dumas, au nom de la Fédération de la Drùme et de dèche, se rallie à l'union.
 
-[p. 44] LavauD constate que l'extrême-gauche a voté contre!
-motion du P. O.S. R. Nous sommes pour l'union, mais nous
+[p. 44] LavauD constate que l'extrême-gauche a voté contre! la motion du P. O.S. R. Nous sommes pour l'union, mais nous
 sommes contre la disparition des organisations. “773
 RÉvVELIN demande qu'on passe immédiatement à la question de l'unification.
 BAGNoL dit au nom des Coopératives: « Nous ne sortirons
@@ -1007,7 +1015,9 @@ qui se réunit chaque année. »
 ARTICLE 17. — « Les délégués au Congrès national sont
 élus par les Congrès des fédérations, au scrutin de liste
 avec représentation proportionnelle des minorités. »
-« 1° Un délégué de droit, et si elle comprend plusieurs
+«
+
+Article 18. — « Chaque fédération aura 1° Un délégué de droit, et si elle comprend plusieurs
 départements, un délégué de droit par département;
 « 2° Un délégué par deux cents membres inscrits et coti
 sants des groupes socialistes ou par fraction de deux cents
@@ -1033,8 +1043,7 @@ FerrouL propose qu'ils soient sous le contrôle des Congrès.
 
 Le Congrès décide qu'ils seront sous le contrôle du
 
-Comité général. [p. 48] Les articles suivants sont adoptés jusqu'à l'article
-ARTICLE 21.— « Le Congrès ne peut se réunir deux ans
+Comité général. [p. 48] Les articles suivants sont adoptés jusqu'à l'article 26 ARTICLE 21.— « Le Congrès ne peut se réunir deux ans
 de suite dans la même ville. Le Congrès désigne chaque
 année le lieu où se tient le Congrès suivant. »
 ARTICLE 22. — « Les coopératives socialistes établissent
@@ -1060,7 +1069,9 @@ qui a servi de base à la constitution du Parti (article premier) et la signatur
 délivrée à chacun de leurs militants régulièrement inscrits
 porte la mention:
 « 1° Du groupe ou comité politique permanent;
-« 3° De la coopérative ouvrière, dont il est adhérent. »
+« 2° Du groupe de salariés;
+
+3° De la coopérative ouvrière, dont il est adhérent. »
 On décide de suspendre la séance, mais de tenir une. De
 La séance est reprise à neuf heures. Re:
 È Une motion est présentée demandant d'interdire à tout
@@ -1095,8 +1106,7 @@ règlement intérieur. Ils doivent se réunir et se concerter
 pour réaliser autant que possible l'unité de vote; ils peuvent
 au besoin consulter le Comité général. »
 ARTICLE 31, — « Pour la propagande et pour les grèves,
-tous les membres du groupe parlementaire s'inscrivent
-tour de rôle au tableau de service.
+tous les membres du groupe parlementaire s'inscrivent à tour de rôle au tableau de service.
 « Le secrétaire du groupe dresse l'état des inscriptions et
 le communique au Comité général. »
 ARTICLE 32. — « Le secrétaire du Comité général fait
@@ -1154,7 +1164,8 @@ supérieure à dix. «
 Congrès de Lyon, quel que soit le nombre de leurs mandats, auront droit à un délégué au moins. »
 ARTICLE 38. — « Le Comité général est chargé de préparer
 un projet de constitution des groupes socialistes du département de la Seine, d'ouvrir une consultation auprès de
-tous les groupes et de soumettre ce projet au prochain
+tous les groupes et de soumettre ce projet au prochain Congrès national. »
+
 ARTICLE 39.— « L'unification complète du Parti socialiste,
 c'est-à-dire la fusion de toutes les organisations, ne pourra
 être décidée que dans un Congrès national. »
@@ -1194,7 +1205,8 @@ s'accomplit. »
 Des délégués du P. O.S. R. déclarent qu'ils sont pour
 l'union et non pour l'unité.
 Jaurès demande alors d'accorder quelques minutes pour
-que la commission trouve une formule qui permette aux
+que la commission trouve une formule qui permette aux délégués du P. O. S. R. de signer le manifeste.
+
 Pendant cette délibération, une déclaration signée Jean
 Longuet, Buré, etc., est lue à la tribune. Les signataires
 refusent de s'associer au blâme adressé aux camarades qui
@@ -1219,8 +1231,7 @@ nos annonces de la deuxième série::
 de tous les moyens en son pouvoir à réaliser l'émancipation des travailleurs par les travailleurs eux-mêmes.
 
 Le parti socialiste grandit. Dans la décomposition sociale
-qui s'accentue de plus en plus, le socialisme apparaît
-l'humanité comme l'unique espoir, comme l'avenir meilleur.
+qui s'accentue de plus en plus, le socialisme apparaît à l'humanité comme l'unique espoir, comme l'avenir meilleur.
 Le grand et noble idéal socialiste se manifeste comme le
 résultat inévitable et nécessaire de l'évolution intégrale de
 l'humanité, morale, intellectuelle et politique aussi bien
@@ -1299,16 +1310,27 @@ Les questions ouvrières.
 
 [p. 55] La Bibliothèque Ouvrière Socialiste publiera les brochures
 suivantes
+
+1. Les Principes socialistes........Jean Jaurès
+
 2. Les Moyens pratiques du So-
 
-Les Coopératives en France.. A.
+Les Coopératives en France.. A. Hamelin
+
+7. Aux Paysans Jean Allemane
+
+8. VABG socialiste Charles Rappoport
 
 9. La Réaction nationaliste.... Joindy
 12. La Question militaire........ Gaston Moch
 14. Action ministérielle et Législation ouvrière........ PAUL DRAMAS
-La Coopération socialiste.
-16, La Lutte politique et la Lutte
-Patrie;
+
+15. La Coopération socialiste.
+Xavier Guillemin 16. La Lutte politique et la Lutte
+Patrie; Gustave Rouanet
+
+20. La Banque de France René Viviani
+
 Nous ont promis également leur concours
 
 quatorzième cahier de la deuxième série
@@ -1325,18 +1347,33 @@ Robert Owen, Babeuf, Saint-Simon, Charles Tourier, Louis Blanc, Proudhon, A. Bla
 Lassalle, Pierre Lavroff, Michel Bakounine, César de
 Paepe, etc., etc. Pour la catégorie IV
 (Questions d'actualité intéressant le Parti socialiste):
-La religion à travers les âges. — Le rôle des jésuites.
-plébiscite. — La question coloniale. — La liberté de l'enseignement et les congrégations.
+La religion à travers les âges. — Le rôle des jésuites. Le cléricalisme et l'antisémitisme. — L'inquisition. — Le plébiscite. — La question coloniale. — La liberté de l'enseignement et les congrégations.
 Nota. — Nous prions tous ceux qui voudraient écrire sur les
 sujets ci-dessus indiqués de s'adresser au Secrétaire-Administrateur
 de la Bibliothèque. —
 Le prix de chaque brochure, de 16 à 32 pages, est fixé
 à 5 ou à 10 centimes. Le Comité de rédaction est composé des citoyens: ALDABE,
 L'Administrateur-Secrétaire, Docteur KASIMIR
+
+Charles RAPPOPORT
+
 Pour tous les renseignements et les demandes d'abonnements,
 s'adresser à CHARLES RaPPOPoRT, 12, rue du Commandeur, Paris.
 [p. 57] SOCIÉTÉ
-But et Composition de l'Association
+
+POUR
+
+L'ENSEIGNEMENT SUPÉRIEUR POPULAIRE
+
+ET
+
+L'ÉDUCATION MUTUELLE
+
+SOCIÉTÉ DES DNIVERSITÉS POPDLÂIRES
+
+:S Tr-A.T XJ TT ÎS
+
+TITRE PREMIER But et Composition de l'Association
 ARTICLE PREMIER. — Il est fondé à Paris, entre les
 personnes qui adhèrent aux présents statuts, une association dite Société pour l'Enseignement supérieur
 populaire et l'Éducation mutuelle.
@@ -1371,7 +1408,9 @@ l'Association; 2° être admis par le Comité d'administration, ce comité prono
 Les mineurs ne peuvent faire partie de l'Association
 qu'avec le consentement de leurs parents ou tuteurs.
 
-TITRE
+TITRE II
+
+Administration
 
 ARTICLE 7. — L'Association est dirigée par un Comité
 d'administration de trente membres. Le Comité se renou-
@@ -1434,8 +1473,7 @@ ARTICLE 16. — Le Comité de propagande est convoqué périodiquement par le Co
 Il est consultatif.,
 Ses réunions sont ouvertes à tous les sociétaires et
 aux personnes présentées par les sociétaires.
-TITRE
-Ressources annuelles et Fonds de réserve De.
+TITRE IV Ressources annuelles et Fonds de réserve De.
 ARTICLE 17. — Les recettes de l'Association sont les suivantes: 1° Les cotisations annuelles;
 2° Le produit des fêtes, conférences, représentations, etc.,
 données au profit de la Société;
@@ -1502,8 +1540,7 @@ Article 27. — Les Assemblées générales ordinaires
 sont valables, quel que soit le nombre des membres présents, mais les Assemblées extraordinaires doivent
 comprendre au moins un nombre égal au quart des
 associés.
-TITRE
-Démission et Radiation. — Dissolution
+TITRE VI Démission et Radiation. — Dissolution
 Article 28. — La démission de membre de l'Association doit être adressée au Secrétaire général qui la transmet au
 Comité.
 ARTICLE 29. — La radiation est prononcée pour motifs
@@ -1523,3 +1560,7 @@ moins d'intervalle, et cette fois, elle peut valablement délibérer quel que so
 tous les cas, la dissolution ne peut être votée qu'à la majorité des deux tiers des membres présents.
 ARTICLE 32. — En cas de dissolution de l'Association,
 l'actif social est versé à des Sociétés d'instruction et d'éducation populaires, désignées par l'Assemblée générale.
+
+L'École des Hautes Études Sociales annonce pour la deuxième année de ses cours plusieurs leçons qui intéressent les Universités populaires. Nous nous sommes assuré que 7ious publierons ces leçons dans la troisième série de nos cahiers.
+
+Notre ami Lionel Landry nous a envoyé deux nouveaux courriers. Nous en attendons un troisième.

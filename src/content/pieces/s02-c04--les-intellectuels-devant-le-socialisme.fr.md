@@ -322,8 +322,7 @@ reçu un enseignement secondaire ou supérieur, et
 avant tout ceux qui exercent les professions libérales: avocats, juges, médecins, ingénieurs, professeurs, instituteurs, fonctionnaires, journalistes, écrivains, etc. — On y fait entrer ensuite les
 ouvriers d'art, les employés de bureau, etc., —en un
 mot tous ceux dont l'activité pratique. est d'ordre
-spécialement cérébral: c'est en ce sens que le terme
-d'intellectuel s'oppose au terme de manuel.
+spécialement cérébral: c'est en ce sens que le terme à' d'intellectuel s'oppose au terme de manuel.
 Vous savez que cette distinction instituée entre travail manuel et travail intellectuel n'est fondée ni physiologiquement ni toujours expérimentalement. Dans
 le travail manuel, tout effort intellectuel ne disparaît pas, — et que de travaux dits intellectuels ne
 le sont guère! Mais cette différenciation nous est
@@ -347,15 +346,14 @@ l'hétérogénéité des groupements entre lesquels ils
 se subdivisent. L'avocat et l'ingénieur, le médecin
 et le professeur, le chimiste et le journaliste ont des
 intérêts professionnels et non des intérêts de classe.
-Kautsky, dans l'étude que vous connaissez sur le Socialisme elles Carrières libérales, publiée en français
+Kautsky, dans l'étude que vous connaissez sur le Socialisme elles Carrières libérales, aies, publiée en français
 en 1895 parle Devenir social, en a fait très justement
 la remarque. Les intellectuels forment des catégories
 très différentes, des coteries à part, et ne sont unis
 dans ces subdivisions que par une sorte de lien corporatif. Et même dans chacune de ces catégories,
 les intérêts professionnels des individus sont loin
 d'être semblables. La situation d'un pauvre [p. 16] journaliste à 150 ou 200 francs par mois n'a rien de commun
-avec la situation d'un rédacteur en chef à 1000 ou
-francs d'appointements mensuels. Vous pouvez
+avec la situation d'un rédacteur en chef à 1000 ou 2000 francs d'appointements mensuels. Vous pouvez
 voir ainsi combien il est inexact de parler, au sens
 strictement social du mot, d'une classe des intellectuels. Une classe est une catégorie d'individus unis
 par des intérêts économiques et moraux à peu près
@@ -646,8 +644,7 @@ services. La conquête de ces intellectuels d'élite est
 en quelque sorte le rachat du danger de l'arrivisme.
 
 [p. 29] Il va sans dire que ces divers mobiles et ces
-diverses raisons d'adhérer au socialisme se
-dans la réalité. Un prolétaire intellectuel peut avoir
+diverses raisons d'adhérer au socialisme se mêlent dans la réalité. Un prolétaire intellectuel peut avoir
 été déterminé par des motifs scientifiques, et il est
 possible que l'intérêt personnel ou le sentimentalisme ou la mode ou la conscience de l'évolution
 historique se rencontrent dans le même individu.
@@ -671,8 +668,7 @@ passage de l'utopie à la science, où il abandonne
 ses conceptions aprioristiques pour atteindre à une
 connaissance de plus en plus exacte des conditions
 réelles du développement historique. A cette phase
-initiale, que nous pouvons placer avant et vers
-la manière utopique de voir subsiste encore
+initiale, que nous pouvons placer avant et vers 1848, la manière utopique de voir subsiste encore
 fortement. L'organisation de la classe ouvrière
 commence à peine, l'évolution de la société capitaliste est imparfaitement connue, et les constructions purement idéologiques dominent le mouvement. On assiste à cette floraison de systèmes [p. 31] communistes, les plans de société abondent, l'imagination des réformateurs sociaux se donne libre carrière. Tous ces théoriciens viennent de la classe
 intellectuelle, et bien que la plupart soient des
@@ -977,7 +973,7 @@ pas se retrouver. La loi générale qui tend
 pris par nos camarades allemands, selon Kautsky.
 c'est une vie de bourgeois modeste. Vous n'avez
 pas oublié que la Commune rémunéra ses fonctionnaires, quel que fût leur rang, d'une façon
-à peu près égale. Son plus haut traitement fut
+à peu près égale. Son plus haut traitement fut de 6,000 francs!
 
 Et quant au rôle de théoriciens, que jouent principalement les intellectuels attachés au socialisme
 par des raisons scientifiques, il peut seulement
@@ -1024,7 +1020,9 @@ déterminées l'évolution économique, et il rejette
 toutes celles qui ne sont pas dans le sens du mouvement historique et du but socialiste. Il fournit
 au prolétariat sa propre doctrine. Il fait œuvre de
 
-. Je ne voudrais pas vous lasser de citations. Mais
+. légiste.
+
+Je ne voudrais pas vous lasser de citations. Mais
 laissez-moi vous rappeler que c'est ainsi que Marx
 a compris le rôle du théoricien socialiste. Vous
 
@@ -1212,7 +1210,7 @@ des étudiants.
 
 Les étudiants n'ont aucun intérêt de classe, en
 tant qu'étudiants, qui les puisse pousser vers le
-socialisme. Leur intérêt, c'est d'étudier: ils ne sont
+socialisme. Leur intérêt, c'est à' d'étudier: ils ne sont
 pas entrés encore dans la vie, et ce n'est que du
 jour où ils ne seront plus étudiants que les rapports
 de classe s'imposeront à eux. Alors ils se placeront
@@ -1339,7 +1337,7 @@ Sans compter que la division artificielle entre
 travail intellectuel et travail manuel disparaîtra par
 le triomphe du socialisme! Les parasites seront
 éliminés, il n'y aura plus que des travailleurs et du
-travail
+travail productif.
 
 Mais cela nous entraînerait trop loin. J'ai tenu
 en finissant à vous signaler la portée du problème.

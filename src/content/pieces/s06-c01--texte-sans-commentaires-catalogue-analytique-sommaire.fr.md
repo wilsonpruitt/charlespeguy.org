@@ -101,7 +101,7 @@ reçus pendant deux ans pour savoir ce qu'ils sont; nos
 cahiers sont si nouveaux, de toute manière, que l'on essaierait vainement de s'en faire une idée en les comparant, en cherchant des rapprochements, des éléments
 de connaissance et de comparaison dans les publications antérieures; on n'arriverait jamais ainsi, par une
 synthèse artificielle et factice, qu'à se représenter du
-nouveau vieux, et faux; nos cahiers sont du nouveau
+nouveau vieux, et faux; or nos cahiers sont du nouveau
 neuf, et vrai; ils ont cette singulière nouveauté, qu'ils
 sont vrais; il ne faut pas dire: ils sont comme ceci et
 comme cela; ils sont mieux que Paul et plus mal que
@@ -142,6 +142,8 @@ Nous présentons ce catalogue analytique sommaire
 au public en toute confiance, en toute simplicité, en
 toute sécurité.
 
+Le gérant Charles Péguy
+
 antérieures à la fondation des cahiers
 
 MARCEL ET PIERRE BAUDOUIN. — Jeanne d'Arc,
@@ -149,6 +151,8 @@ MARCEL ET PIERRE BAUDOUIN. — Jeanne d'Arc,
 drame en trois pièces; Domremy; les batailles; Rouen;
 — fini d'écrire à Paris en juin 1897, fini d'imprimer en
 décembre 1897, un volume grand octavo de 752 pages;
+
+dix francs
 
 PIERRE DELOIRE. — De la Cité Socialiste, — août
 1897, éditions de la Revue Socialiste, une piqûre de huit
@@ -218,7 +222,10 @@ militant. Et puis, nous avons devant nous tant de travai nous avons si peu fait,
 gerbe: quand la moisson commence à peine? Mais ces
 jeunes gens m'ont dit que publier un volume de propaande, comme on publierait une brochure de propagande,
 
-c'était encore agir, et je me suis rendu de bon cœur à leur
+cahiers antérieurs
+
+c'était encore agir, et je me suis rendu de bon cœur à leur vœu.
+
 Ce sont eux qui ont fait tout le travail, le choix et le
 classement. Je ne sais même pas, en écrivant cet avant-propos, quels sont les morceaux contenus dans ce volume.
 Mais ce que je sais bien, c'est que, quelle qu'en soit la date,
@@ -257,7 +264,7 @@ La Jeunesse pensante et le Peuple;
 L'Idéal de Justice;
 
 L'esprit des paysans;
-
+Les Universités régionales;
 La réforme du baccalauréat;
 
 Jaurès action socialiste
@@ -268,7 +275,7 @@ Fin d'année;
 Le Pape des ouvriers
 Néant du Catholicisme social;
 L'Instruction morale à l'école;
-La Laïcité de l'Enseignement;;
+La Question religieuse; La Laïcité de l'Enseignement;;
 Les libertés du personnel enseignant. — Interpellation
 
 Thierry Cases; !
@@ -280,9 +287,10 @@ Le Socialisme et les Peuples
 La
 Paix; Les Alliances européennes;
 Les Écoles militaires ;
-Loi militaire égale pour tous;
+La Loi militaire égale pour tous;
 En revenant du régiment;
 Paix et revanche;!
+Un discours de M. de Bismarck;
 La Démocratie française en Europe;
 Nos camarades les socialistes allemands;
 La Conférence de Berlin;
@@ -301,16 +309,13 @@ La guerre hispano-américaine;
 Fashoda, l'Angleterre et la paix;
 L'action internationale.
 
-[p. 6] Premier cahier, du 5 janvier 1900, un cahier jaune
-
-Lettre du Provincial; de la Province, jeudi 21 décembre 1899 ; Le « Triomphe de la République »; L'affaire Liebknecht :
+[p. 6] Premier cahier, du 5 janvier 1900, un cahier jaune de 144 pages Lettre du Provincial; de la Province, jeudi 21 décembre 1899 ; Le « Triomphe de la République »; L'affaire Liebknecht :
 
 AU L'affaire Liebknecht: un incident au premier congrès
-TE Liebknecht; compte rendu officiel de cet incident; documents: une lettre adressée par Liebknecht au directeur de
+socialiste national, mardi 5 décembre 1899, à bas Liebknecht; compte rendu officiel de cet incident; documents: une lettre adressée par Liebknecht au directeur de
 « 5 la revue die Fackel, supplément à « Affaire » datée de
 Ex. 1899, 26 octobre 1899; traduction de ces trois articles; la
-traduction de ces articles dans l'Action française, numéro
-du premier décembre 1899: W. Liebknecht et l'affaire
+traduction de ces articles dans l'Action française, numéro 10, du premier décembre 1899: W. Liebknecht et l'affaire
 Dreyfus; un article de la Libre Parole, mardi 5 décembre
 À 2 ‘na Petite République, lundi 11 décembre, l'article de Liebknecht;
 
@@ -327,7 +332,7 @@ parti socialiste français et l'Affaire, le cas de M. Millerand,
 — Liebknecht et Jules Guesde; — une lettre de M. Henri
 Vaugeois, directeur de l'Action française, à l'Echo de Paris;
 une réponse de Gérault-Richard à M. Henri Vaugeois, dans
-la Petite République du dimanche décembre; chez
+la Petite République du dimanche 24 décembre; chez
 Liebknecht, troisième interview, dans l'Écho de Paris du
 dimanche 24 décembre, Le général Mercier sénateur, — en
 France et en Allemagne, — la situation en Allemagne,
@@ -355,9 +360,8 @@ de Jaurès dans La Petite République du samedi premier
 juillet 1899, Action complète, la conclusion; les Fédérations
 socialistes du Doubs, du Haut-Rhin, du Jura, de l'Ain et de
 la Côte-d'Or établissent des propositions; texte de ces propositions, reproduites et commentées par Jaurès, dans La
-Petite République du mercredi juillet; une déclaration de
-Jaurès dans la Petite République du lendemain jeudi
-la vraie question; le manifeste à la France ouvrière et
+Petite République du mercredi 12 juillet; une déclaration de
+Jaurès dans la Petite République du lendemain jeudi 13, la vraie question; le manifeste à la France ouvrière et
 socialiste communiqué à la presse le même jeudi par le
 Parti Ouvrier Français, le Parti Socialiste Révolutionnaire
 et l'Alliance Communiste Révolutionnaire texte emprunté
@@ -370,10 +374,11 @@ trompe-t-on? dans la même Petite République; un article
 de Fournière, premières impressions, dans la Petite République du lundi 17; le même jour Jaurès continue sa réponse:
 Organisons-nous dans la même Petite République; le lendemain Jaurès continue sa réponse: Oui, expliquons-nous,
 dans la Petite République du mardi 18; cet article contient
-une lettre du citoyen Paul Lafargue, datée de Draveil
-juillet 1899, adressée au cher citoyen Jaurès ; en note
+une lettre du citoyen Paul Lafargue, datée de Draveil 15 juillet 1899, adressée au cher citoyen Jaurès ; en note
 une rectification de M. Gabriel Bertrand; et une rectification de M. Gabriel Monod dans La Petite République du
-;. Travail des enfants, discussion à la Chambre de la proposition de loi, adoptée par le Sénat, portant modification
+;. jeudi 20; commentaires;
+
+Travail des enfants, discussion à la Chambre de la proposition de loi, adoptée par le Sénat, portant modification
 de la loi du 2 novembre 1892 sur le travail des enfants, des
 filles mineures et des femmes dans les établissements
 industriels; séances du mercredi 20 et du jeudi 21 décembre
@@ -390,8 +395,7 @@ République du samedi 13, le discours de M. Bourgeois;
 marqué un franc cinquante, ce cahier est en voie
 d'épuisement; chacun des derniers exemplaires
 douze francs
-Troisième cahier, du 5 février 1900, un cahier jaune
-Pour et contre le socialisme: la liberté par l'étude,
+Troisième cahier, du 5 février 1900, un cahier jaune de 144 pages Pour et contre le socialisme: la liberté par l'étude,
 discours prononcé par Anatole France à l'inauguration
 de l'Émancipation, université populaire du quinzième
 arrondissement, texte emprunté aux journaux du jeudi
@@ -436,8 +440,7 @@ dans la même Petite République, une protestation de BerFA
 [p. 11] nard Cadenat, député, contre le manifeste; une déclaration
 du citoyen Pastre, député du Gard, et de son comité, datée
 du Vigan, 18 juillet, 5 heures 35, soir; une déclaration de
-Maxence Roldes, Montceau-les-Mines, 18 juillet, 3 heures
-soir, adressée au citoyen Jean Jaurès; dans la Petite République du vendredi 21 juillet, un article de Maxence
+Maxence Roldes, Montceau-les-Mines, 18 juillet, 3 heures 55. soir, adressée au citoyen Jean Jaurès; dans la Petite République du vendredi 21 juillet, un article de Maxence
 Roldes, parlons net; une lettre du citoyen Carnaud, en
 réponse à l'article du citoyen Rouanet, courtoise réponse,
 adressée mon cher Rouanet; une lettre du citoyen Légitimus, membre du Conseil national du Parti ouvrier français, député, président du conseil général de la Guadeloupe,
@@ -459,8 +462,7 @@ Travail des enfants, suite de la discussion, à la Chambre,
 de la proposition de loi, adoptée par le Sénat, portant
 modification de la loi du 2 novembre 1892 sur le travail des
 enfants, des filles mineures et des femmes dans les établissements industriels; suite de la séance du jeudi 21 décembre 1899; compte rendu emprunté au Journal officiel;
-M. Cadenat; amendement Vaillant; discours de M. Édouard:
-M. Dejeante; détail des scrutins pour les députés socialistes;?
+M. Cadenat; amendement Vaillant; discours de M. Édouard: Vaillant; amendement Groussier: M. Arthur Groussier: M. Dejeante; détail des scrutins pour les députés socialistes;?
 marqué un franc cinquante, ce cahier est en voie
 . d'épuisement; chacun des derniers exemplaires
 
@@ -517,8 +519,7 @@ Socialiste Révolutionnaire, Secrétariat Général, un manifeste aux travailleu
 Travail des enfants, suite de la discussion, à la Chambre,
 de la proposition de loi, adoptée par le Sénat, portant
 modification de la loi du 2 novembre 1892 sur le travail des
-enfants, des filles mineures et des femmes dans les établissements industriels; fin de la séance du jeudi 21 décembre;
-Lemire; le texte; amendement des Rotours; amendement
+enfants, des filles mineures et des femmes dans les établissements industriels; fin de la séance du jeudi 21 décembre; compte rendu emprunté au Journal Officiel; amendement Lemire; le texte; amendement des Rotours; amendement
 Walter;
 amendement Colliard; amendement Dron; amendement
 Colliard; amendement Dron; amendement Walter; sur l'article premier; sur l'article deux; sur
@@ -526,14 +527,14 @@ l'ensemble; détail des scrutins pour les députés socialistes;
 marqué o franc 80, ce cahier est en voie d'épuisement; chacun des derniers exemplaires huit francs
 
 [p. 14] Cinquième cahier, du 5 mars 1900, un cahier jaune
-È La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand: une lettre
+È 72 pages La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand: une lettre
 du citoyen Anseele, député à la Chambre belge, datée de
 Gand, 14 juillet 99, chambre des représentants, adressée
 mon cher Millerand, dans la Petite République du jeudi
 20 juillet; dans La même Petite République une citation du
 Vorwaerts et une citation de l'Avanti; dans la Petite République du mercredi 19, une lettre de Hyndman, secrétaire
 général de la Social-Democratic-Federation, datée de Lonpe don, 17 juillet 1899, adressée mon cher Gérault-Richard
-l'+308 une lettre d'un démocrate italien, Napoléon Colajanni,
+l'+308 une lettre d'un démocrate italien, Dr Napoléon Colajanni,
 député au Parlement italien, datée de Rome, le 27 juin 1899,
 SE adressée citoyen Millerand; dans la Petite République du
 samedi 22 juillet une lettre collective des députés socialistes
@@ -633,8 +634,7 @@ le navire;
 marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires neuf francs
 Huitième cahier, du 20 avril 1900, un cahier jaune
-de 72 pages, bon à tirer du mardi 24 avril et du samedi
-mai:
+de 72 pages, bon à tirer du mardi 24 avril et du samedi 5 mai:
 Première annonce, groupe des Étudiants collectivistes de
 Paris; plusieurs textes et commentaires; programme du
 groupe pour l'année scolaire 1899-1900; tableau de l'emploi
@@ -648,7 +648,7 @@ Anatole France à la représentation du Théâtre-Civique
 donnée à la Porte-Saint-Martin le vendredi 13 avril 1900,
 texte emprunté à la Petite République datée du
 dimanche 15; textes et commentaires;
-a La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand, suite: dans
+a La Consultation internationale ouverte à la Petite République sur X l'affaire Dreyfus et le cas Millerand, suite: dans
 le Socialiste daté dimanche 20-27 août 1899, une lettre de
 Liebknecht adressée mes chers amis; notice inédite, réponse
 inédite du docteur Charles Schidlowski, adressée chers
@@ -677,11 +677,8 @@ Timor, et quatrième partie, les ténèbres;;
 marqué deux francs, ce cahier est en voie d'épuisement; chacun des derniers exemplaires douze francs
 
 Dixième cahier, du 20 mai 1900, un cahier jaune
-de pages, bon à tirer du lundi 11 et du mardi
-
-Communications; dont une rectification du citoyen
-Rubanovitch, datée de Paris, le 18 mai 1900, adressée
-de la conférence Lafargue;
+de 80 pages, bon à tirer du lundi 11 et du mardi 12 juin Communications; dont une rectification du citoyen
+Rubanovitch, datée de Paris, le 18 mai 1900, adressée monsieur, afférente au compte rendu sténographique de la conférence Lafargue;
 
 Les Petits Teigneux, documents sur l'attitude prise par le
 Parti Ouvrier Français envers les Universités Populaires:
@@ -714,8 +711,7 @@ Ardennes, le mardi 6 mars, à l'Hôtel des Sociétés
 à marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires huit francs
 Onzième cahier de la première série, un cahier jaune
-de 90 pages, bon à tirer du mardi 3 et du mercredi
-juillet 1900 :
+de 90 pages, bon à tirer du mardi 3 et du mercredi 4 juillet 1900 :
 Réponse brève à Jaurès; .
 Le Socialisme et les Intellectuels, documents: dans Le
 Socialiste du 10 juin 1900, une note de Paul Lafargue, Les
@@ -740,7 +736,7 @@ article du Socialiste, numéro du 3 juin, l'affaire Dreyfus,
 [p. 21] le nouveau spectre rouge, signé Paul Lafargue; dans la
 Petite République du dimanche 10 un article Basile;
 
-La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand, fin: notice
+La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand, and, fin: notice
 inédite, réponse inédite de Rosa Luxemburg; dans la Petite.
 République du jeudi 3 août 1899, l'article de Jaurès auquel
 Rosa Luxemburg se réfère dans sa réponse à la consultation internationale, méthode socialiste;
@@ -750,10 +746,9 @@ en dehors des collections complètes, il n'en reste aucun
 exemplaire; il n'est donc mis en vente que dans les collections, complètes, de la première série;
 
 Douzième et dernier cahier de la première série, un
-cahier jaune de 72 pages, bon à tirer du vendredi
-novembre 1900 :
+cahier jaune de 72 pages, bon à tirer du vendredi 16 novembre 1900 :
 
-Administration;
+Deuxième série au Provincial Administration;
 
 Nouvelles communications;
 
@@ -832,6 +827,8 @@ jaune de 76 pages, bon à tirer du vendredi 21 décembre
 
 a Pour ma maison; À
 Administration ;
+
+Pages libres;
 
 Rectifications :
 
@@ -992,6 +989,8 @@ boutique où l'on puisse acheter à peu près honnêtement,
 je ne rapporterai rien de Chine.
 Je tâcherai de vous écrire à chaque courrier.,
 
+Lionel Landry 28
+
 [p. 29] Couverture: s'abonner aux Pages libres pour les recevoir
 le samedi et les lire le dimanche; un dessin de Christophe;
 
@@ -1023,7 +1022,7 @@ Casse-cou ;
 Librairie des cahiers; annonces de librairie:
 
 Pour et contre Diderot, confrontation: dans la Petite
-République datée du mardi juillet 1900, discours
+République datée du mardi 31 juillet 1900, discours
 prononcé par Anatole France le dimanche 29 à la salle
 Wagram pour la célébration de Diderot, Diderot, ami
 du peuple; un article du Socialiste, numéro du 5 août;
@@ -1035,7 +1034,8 @@ en dehors des collections complètes, il n'en reste aucun
 à exemplaire; il n'est donc mis en vente que dans les collections, complètes, de la deuxième série;
 Huitième cahier de la deuxième série, un cahier blanc
 de 108 pages, bon à tirer du jeudi 28 février, fini d'imprimer du samedi 2 mars 1901:
-LANDRY. — Bacchus, drame en trois actes ;
+
+Lionel LANDRY. — Bacchus, drame en trois actes ;
 4100 Jacques de Boisjoslin et à M. Lucien Lévy-Bruhl;
 marqué deux francs, ce cahier est en voie d'épuisement; chacun des derniers exemplaires huit francs
 Neuvième cahier de la deuxième série, un cahier
@@ -1067,8 +1067,7 @@ adresse aux camarades russes; comité de solidarité
 universitaire en faveur des étudiants russes; la crise
 des universités russes;
 
-Aulard, Histoire politique de la Révolution française,
-République, 1789-1804, extrait de l'avertissement;
+Aulard, Histoire politique de la Révolution française, Origines et Développement de la Démocratie et de la République, 1789-1804, extrait de l'avertissement;
 
 Nos annonces :
 
@@ -1077,8 +1076,7 @@ Les Journaux pour tous;
 La Propagande socialiste :
 
 Société des Visiteurs;
-
-La Revue d'Art dramatique ;
+Le Mouvement Socialiste La Revue d'Art dramatique ;
 
 Société nouvelle de librairie et d'édition;
 
@@ -1102,7 +1100,7 @@ elle ne sera pas;
 marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires douze francs
 Douzième cahier de la deuxième série, un cahier
-jaune de 208 pages, bon à tirer du mardi 11 juin,
+jaune de vin 208 pages, bon à tirer du mardi 11 juin,
 fini d'imprimer du jeudi 13 juin 1901:
 (1 ANTONIN LAVERGNE. — Jean Coste ou l'instituteur
 de village; — octobre 189/4-juin 1895, Évreux;
@@ -1138,12 +1136,11 @@ communément chères que le vain foisonnement des formules, des programmes et de
 Charles Péguy
 marqué trois francs cinquante, ce cahier est complètement épuisé; en dehors des collections complètes, il
 n'en reste aucun exemplaire; il n'est donc mis en vente
-que dans les collections, complètes, de la deuxième
-ANTONIN LAVERGNE. — Jean Coste ou l'Instituteur
+que dans les collections, complètes, de la deuxième série ANTONIN LAVERGNE. — Jean Coste ou l'Instituteur
 de Village, — nouvelle édition, Paris, Société d'éditions
 littéraires et artistiques, librairie Paul Ollendorff, en
 vente à la librairie des cahiers;
-un volume de 316 pages, cartonné, couverture
+un volume in-18 de 316 pages, cartonné, couverture
 reliée toile de H. Goussé, trois francs cinquante
 
 [p. 34] Treizième cahier de la deuxième série, un cahier
@@ -1156,7 +1153,7 @@ Librairie des cahiers;
 
 Compte rendu de mandat;
 
-A Georges Sorel, quelques mots sur Proudhon; références :
+Jean Coste Georges Sorel, quelques mots sur Proudhon; références :
 
 Proudhon, La Fédération et l'Unité en Italie, écrit en 1862;
 
@@ -1233,8 +1230,7 @@ Tien-Tsin, 1 3 avril igoi; Couverture : Émouvant débat socialiste;
 
 Quinzième cahier de la deuxième série, un cahier
 
-jaune de 72 pages, bon à tirer du mardi 23 juillet:
-Mémoires et dossiers pour les libertés du personnel
+jaune de 72 pages, bon à tirer du mardi 23 juillet: 1901 Mémoires et dossiers pour les libertés du personnel
 
 enseignant en France :
 
@@ -1258,7 +1254,7 @@ Jean Jaurès, Vérité, un article dans la Petite République
 
 du jeudi 11 courant;
 
-2! Attentats dans l'Yonne; qu'il ne faut jamais se brouiller
+Daniel Delafarge, M. Brunetière historien Attentats dans l'Yonne; qu'il ne faut jamais se brouiller
 
 avec son curé; en avril 1900, la Fédération socialiste de
 
@@ -1289,15 +1285,15 @@ Gohier, lettre d'Urbain Gohier datée de Paris, le 4 juillet
 nous fut parvenue, nous avons reçu, et nous n'avons pas
 encore publié, une lettre de Jean Grave à Ludovic Marchand, où il éclaire plusieurs points du débat;
 Couverture: Sanglante bataille socialiste, La corrida
-de Roubaix, dans le Réveil du Nord, numéro daté du
-marqué un franc, ce cahier est en voie d'épuisement;
+de Roubaix, dans le Réveil du Nord, numéro daté du mardi 9 juillet marqué un franc, ce cahier est en voie d'épuisement;
 chacun des derniers exemplaires huit francs
 Seizième cahier de la deuxième série, un cahier jaune
-de 212 pages, bon à tirer du mardi 13 août 1901;
-Compte rendu sténographique non officiel de la version française du cinquième congrès socialiste
-international tenu à Paris du 23 au 27 septembre
+de iv 212 pages, bon à tirer du mardi 13 août 1901;
 
-On a ici le texte même du cinquième congrès socialiste
+trois francs cinquante
+
+Compte rendu sténographique non officiel de la version française du cinquième congrès socialiste
+international tenu à Paris du 23 au 27 septembre 1900 On a ici le texte même du cinquième congrès socialiste
 international, tenu à Paris en septembre 1900. MM. Corcos frères, sténographes habituels du Parti socialiste français,
 en avaient établi par nos soins la sténographie.
 
@@ -1348,8 +1344,7 @@ Convocation du congrès, pour le 23 septembre 1900, salle
 Wagram, avenue Wagram, dix heures du matin;
 Première journée; séance du dimanche 23 septembre 1900;
 matin; réunion de la section française; non sténographiées;
-. texte établi par Lagardelle sur compte rendu de la Petite
-tique officiel et propres notes; formules abrégées pour les
+. texte établi par Lagardelle sur compte rendu de la Petite République, compte rendu allemand, compte rendu tique officiel et propres notes; formules abrégées pour les
 différents partis français; délégués français dix heures un
 quart pour élire bureau; Dubreuilh, secrétaire du Comité
 général; Briand; Allemane; en ce temps on nommait
@@ -1559,15 +1554,14 @@ aux commissions; Furnémont; proposition adoptée; Singer; deux dépêches; une 
 deuxième, télégramme de Carmaux, militants socialistes;
 
 [p. 45] Fribourg; proteste contre méthode de travail proposée par
-le bureau; Singer; propose de rejeter la proposition Fribourg; proposition du bureau adoptée à l'unanimité;
-qu'à cette heure-là, les camarades français seront arrivés à
+le bureau; Singer; propose de rejeter la proposition Fribourg; proposition du bureau adoptée à l'unanimité; Singer; séance plénière ajournée à deux heures; j'espère qu'à cette heure-là, les camarades français seront arrivés à
 s'entendre; Furnémont; grève générale inscrite à l'ordre
 du jour; Singer; entendu; pouvons lever séance; Furnémont; local fermé, clef refusée, incident Dubreuilh; Dubreuilh; se récuse sur Boutié; Boutié; s'explique;
 
 Réunion de la section française; Allemane; ouvre la
 séance; donne la parole à Delory; Delory; bureau définitif; membres des commissions; puisque la France a droit
 à deux membres dans l'un et les autres, propose que chacune des deux fractions françaises désigne l'un des deux
-membres; Allemane; allons procéder au vote dans ces
+membres; AU Allemane; allons procéder au vote dans ces
 conditions; treize chapeaux; hésitation d'un grand nombre
 de délégués; Jaurès; proposition Delory acceptable; s'y
 rallie très volontiers; Guesde; une motion de la gauche
@@ -1726,9 +1720,7 @@ pacifique, avec socialistes de tous les pays; membre du
 groupe parlementaire socialiste autrichien ; élu président
 de cette fraction par socialistes plusieurs nationalités; délégués anglais reprotestent énergiquement; Hyndman; qu'on
 renvoie au bureau; Vandervelde; proposition inutile; Congrès de Londres décidé renvoyât toujours au bureau;
-Rosa Luxemburg; accepte; Singer; entendu; délégué de la
-
-tions; délégué de la Suisse; dix délégués; mandats en règle;
+Rosa Luxemburg; accepte; Singer; entendu; délégué de la Bohème; deux délégués; mandats vérifiés; nouvelles tions; délégué de la Suisse; dix délégués; mandats en règle;
 
 nulle contestation; Knudsen; danois, dix-neuf délégués; neuf au Congrès de Londres; malgré récent lock-out; Van
 
@@ -1760,7 +1752,7 @@ socialisme; Hyndman; au bureau; Singer; discussion close;
 délégué République Argentine ; première fois représentée ;
 un seul délégué; étroitement unis; une voix du P. O.F.;
 ‘mn même révolutionnaires; délégué Bulgarie; cette année
-ES à gais; délégué de l'Irlande; trois délégués; indication d'un
+premier Congrès national; Jaurès à gais; délégué de l'Irlande; trois délégués; indication d'un
 grand progrès; pays malheureux, retardataire, agriculture,
 sans ressources; délégué de la Norvège; récentes élections
 générales nombre élevé de voix; espérons acquérir quelque
@@ -1872,7 +1864,7 @@ prise ce matin est une décision d'une haute portée; je vous
 propose de la souligner en criant tous ensemble: vive
 lInternationale des travailleurs! acclamations unanimes et
 prolongées; Barrat; au nom de ses amis du P.0.S. R. une
-proposition; le texte; une grève internationale des baïonnettes; Furnémont; un scrupule; se demande si les délégués ont le mandat ferme de nommer, au nom de leur
+proposition; le texte; une grève internationale des baïonnettes; Fumé Furnémont; un scrupule; se demande si les délégués ont le mandat ferme de nommer, au nom de leur
 pays, celui qui les représentera dans organisation internationale; les délégations dans les Congrès sont composées
 parfois au hasard des circonstances, et les délégués ne
 représentent pas toujours la pensée exacte et précise des
@@ -1904,7 +1896,7 @@ situation très difficile; nulle part pauvreté plus écrasante;
 ne pouvons nous engager pour le moment à contribuer aux
 frais; conflits au sein du prolétariat lui-même; agents de
 division gouvernementaux; discréditent même le mouvement à l'étranger; appel plus particulier aux socialistes
-A permanent; Furnémont; une lettre au citoyen Gérault-
+autrichiens; Andréa Costa; délégués américains au bureau permanent; Furnémont; une lettre au citoyen Gérault-
 ) Richard, adressée du club ‘internationaliste de Sydney;
 texte de cette lettre; Andrea Costa; un nouveau délégué
 italien; section italienne portée à quinze; Furnémont; il
@@ -2487,7 +2479,7 @@ affirmer, d'une façon nette, les raisons pour lesquelles
 nous nous rallions à la résolution Xautsky. J'aflirme
 le prolétariat était avec nous;
 4 ni:! difficulté grande à question purement doctrinale; situations
-2:19 caoutchouc; chaque fois que le sentiment humain est
+incomparables; formules absolues, rigides; cordons en caoutchouc; chaque fois que le sentiment humain est
 attaqué, chaque fois que, comme dans l'affaire Dreyfus,
 à laquelle il a été fait allusion, toute une nation se précipite contre un individu pour une question de race, le
 
@@ -2502,8 +2494,7 @@ ensuite de savoir si le prochain Congrès sera tenu
 Amsterdam ou Vienne;
 au nom du président des syndicats fédérés de l'Allemagne,
 il a été fait un rapport sur le mouvement social en Allemagne; à la disposition de tous les secrétaires d'organisations
-qui en feront la demande; orateurs dix minutes, rapporteurs
-tendu assez de discours sur la neuvième question; formé
+qui en feront la demande; orateurs dix minutes, rapporteurs vingt minutes; Smith; délégation anglaise unanimité tendu assez de discours sur la neuvième question; formé
 une opinion; ne participera plus à la discussion; ne plus
 lui traduire discours sur cette question; une voix; Quelch;
 dans trois ans; manquons d'habitude; Vandervelde; depuis:
@@ -2542,8 +2533,8 @@ intervenir dans questions nationales; Van Kol; clôture; Autrichiens et Hollanda
 repoussée par vingt-et-une voix contre dix-neuf; trois ans
 adoptée par trente-deux contre huit; Polak; très heureux
 ; honneur Amsterdam; bien organiser; bon accueil; Pernerstorfer; Vienne; ce sera plus joyeux; écarterons tracasseries
-Qu« Vienne inabordable aux délégués russes, police russe en
-1 contre police; et en France; Van Kol; aux voix; Hollande
+policières; préparation; honneur; solidarité; Kritchevsky Vienne inabordable aux délégués russes, police russe en
+Autriche; demande Amsterdam; Adler; prendrait assurances contre police; et en France; Van Kol; aux voix; Hollande
 adoptée; Polak; remerciements; engagements; Van Kol;
 ordre du jour; neuvième question; la parole à Guesde;
 1400 Guesde; la résolution des alliances interdit, au nom de la
@@ -2564,7 +2555,7 @@ groupe engagé; avec Kautsky, avec majorité neuvième commission, entrée d'un 
 nisé;
 déclaration est considérée par nous comme étant d'une
 extrême importance, parce qu'au point de vue inter-: national, elle va séparer ce qui doit être séparé: la prise
-du pouvoir central par le prolétariat,agissantcommeennemi, au
+du pouvoir central par le prolétariat, agissant comme ennemi,
 et l'aumône d'un portefeuille, acceptée par un socialiste; la
 prise du pouvoir ne pourra être confondue avec la mendicité ministérielle...; avec Kautsky
 la commission, lorsqu'il rappelle — car tout cela appartient au passé socialiste révolutionnaire international,
@@ -2648,8 +2639,8 @@ constitutionnelle anglaise déposent ces mêmes crédits, les
 socialistes répondent: vous n'aurez pas un kilo de poudre,
 pas un boulet, pas un soldat !. Il y a là la destruction de
 lInternationale que vous êtes en train de créer ici: avec
-un Millerand prussien, avec un Millerand italien, avec un:
-Millerand français, avec un Millerand anglais il n'y a plus
+un Millerand prussien, avec un Miller and italien, avec un:
+Miller and français, avec un Millerand anglais il n'y a plus
 d'Internationale ouvrière possible! contradiction flagrante
 et nouveau danger sur la route déjà embarrassée du prolétariat d'aujourd'hui; si motion Kautsky non renvoyée à une commission, ne répondrais pas, malgré notre esprit
 d'union nationale et internationale, qu'elle serait respectée;
@@ -2744,7 +2735,7 @@ pour Loubet; en Allemagne assentiment du Parti; en France
 confusion; vraiment on se demande à qui Millerand eût pu
 s'adresser pour savoir quelle attitude prendre; un parti
 fort et unifié; une génération socialiste française à la hauteur; nous ne possédons pas toute la vérité, mais nous
-aspirons à la vérité; liberté d'action dans les circonstances -
+aspirons à la vérité; liberté d'action dans les circonstances - à venir; Van Kol; clôture;
 
 Séance de l'après-midi; même bureau; Andrea Costa;
 explications Ferri; motion Ferri au Congrès de Rome
@@ -2780,7 +2771,7 @@ possible pour écraser cette politique; malheureusement
 nous ne sommes, en Angleterre, qu'un petit groupe; aux
 Indes, une dégénérescence plus horrible que la mort; en
 soixante ans détruit la prospérité des indigènes; en Chine;
-En ruiné une civilisation peut-être supérieure à la nôtre;'avec
+Indes, résolution condamnant gouvernement anglais, quia ruiné une civilisation peut-être supérieure à la nôtre;'avec
 Van Kol une résolution ne pas permettre aux nations
 européennes de détruire la richesse et la prospérité
 EURE d'une population coloniale; Quelch; c'est la Hollande qui a
@@ -2865,8 +2856,7 @@ que ce sera au contraire une vaste crise
 politique mondiale qui va sonner l'heure de mort du capitalisme; peut-être que notre esclavage sera encore plus long
 et plus pénible que nous ne le pensons; Marie Bonnevial;
 
-[p. 81] offre une gerbe de fleurs à Clara Zetkin; petit compliment;
-au citoyen Smith; féminisme socialiste ;
+[p. 81] offre une gerbe de fleurs à Clara Zetkin; petit compliment; remerciement au citoyen Smith; féminisme socialiste ;
 Zetkin; remerciements; femmes socialistes allemandes; un
 ban au camarade Smith; Rosa Luxemburg; résolution de
 la quatrième commission; texte; trois moyens d'action; la
@@ -3025,7 +3015,7 @@ Couverture; annonce; Bibliothèque socialiste de la
 Société nouvelle de librairie et d'édition, 17, rue Cujas,
 Paris; Karl Marx et Frédéric Engels, le Manifeste
 Communiste, traduction nouvelle par Charles Andler,
-avec les articles de Frédéric Engels dans la Réforme,
+avec les articles de Frédéric Engels dans la Réforme, 184;-1848.
 
 Nouvelle arme socialiste ;
 
@@ -3181,7 +3171,7 @@ une U. P. et les autres institutions ouvrières de la même
 localité, il est prématuré d'en parler, car nous ne possédons
 que peu de données expérimentales; il ne nous suflit pas
 de savoir que plusieurs Bourses du Travail ont fondé des
-U. P., et qu'une Coopérative loge une
+U. P., et qu'une Coopérative loge une U. P.
 
 Et sur quoi il importe avant tout d'insister aujourd'hui,
 c'est sur ceci que parce que l'U. P. est l'institution la plus
@@ -3365,7 +3355,7 @@ Nous examinerons modestement ces questions dans les
 cahiers à mesure que nous le pourrons. Nous n'introduirons aujourd'hui la distinction de l'enseignement primaire
 et de l'enseignement supérieur que pour demander non
 pas l'indulgence mais la patience de nos nouveaux abonnés
-(Me. Je n'ai jamais dit, mais je puis dire, à présent que nous
+et de nos abonnés éventuels. Je n'ai jamais dit, mais je puis dire, à présent que nous
 avons défini les mots, que nos cahiers font de l'enseignement supérieur. Que nous y réussissions plus ou moins, il
 appartient à l'événement de le dire. Mais telles sont nos
 
@@ -3441,11 +3431,11 @@ de notre collaborateur mademoiselle Louise Lévi;
 du même cahier, vingt et un exemplaires sans couverture; après l'épuisement prochain des autres exemplaires,
 seront vendus l'un cinq francs
 Quatrième cahier de la troisième série, un cahier
-jaune de 276 pages, fini d'imprimer du jeudi
-décembre 1901 :
+jaune de cvm 276 pages, fini d'imprimer du jeudi 5 décembre 1901 :
 Introduction, question de méthode, datée de Paris,
 novembre ;
-Mon cher Péguy,
+
+Paris, 17 novembre 1901 Mon cher Péguy,
 Vous m'avez demandé de réunir pour les Cahiers de la:
 Quinzaine les études socialistes que j'ai publiées ces derniers
 mois dans la Petite République; vous vous proposez d'adresser un exemplaire de ce volume à chacun de vos abonnés.
@@ -3477,8 +3467,7 @@ réalisera le socialisme? Voilà un problème que nous ne
 pouvons pas éluder: et c'est l'éluder que d'y faire des réponses incertaines et vagues. Ou encore, c'est se tromper
 soi-même, que de répéter, en 1901, les réponses que firent,
 il y a un demi-siècle, nos aînés et nos maîtres.
-Il y à un fait incontestable, et qui domine tout. C'est que
-science. Les ouvriers, les salariés, plus nombreux, plus
+Il y à un fait incontestable, et qui domine tout. C'est que le prolétariat grandit en nombre, en cohésion et en science. Les ouvriers, les salariés, plus nombreux, plus
 groupés, ont maintenant un idéal. Ils ne veulent pas seulement Je m'arrête, mon cher Péguy, en me félicitant une fois
 de plus, quelles que soient nos divergences en bien des
 RUES questions ou à raison de ces divergences mêmes, d'être en
@@ -3555,7 +3544,8 @@ raison. La raison ne demande pas, la raison ne veut pas,
 la raison n'accepte pas qu'on la défende ou qu'on la soutienne ou qu'on agisse en son nom par les moyens de
 l'autorité gouvernementale. En aucun sens la raison n'est
 la raison d'État. Toute raison d'État est une usurpation
-déloyale de l'autorité sur la raison, une contrefaçon, une
+déloyale de l'autorité sur la raison, une contrefaçon, une malfaçon.
+
 En particulier la raison ne procède pas de l'autorité militaire. Elle ignore totalement l'obéissance passive. C'est
 trahir la raison que de vouloir assurer la victoire de la;
 raison par la discipline qui fait la force principale des
@@ -3581,14 +3571,16 @@ non marqué, ce cahier n'est pas mis dans le commerce; il n'est donc mis en vent
 
 [p. 104] tions complètes de la troisième série; nous mettons en
 vente à la librairie des cahiers:
-À Ollendorff, un volume de Lxxvi+276 pages;
+Jean Jaurès. — Études Socialistes, — édition Ollendorff, un volume de Lxxvi+276 pages;
 L'avertissement que l'on a pu lire dans le quatrième
 cahier de la troisième série n'a pas été réimprimé dans
 l'édition Ollendorff;
 volume marqué trois francs cinquante ;
 Cinquième cahier de la troisième série, un cahier
 jaune de 72 pages, bon à tirer du jeudi 19 décembre
-; GEORGES DELAHACHE. — Juifs; — introduction du
+; 1901; un franc
+
+GEORGES DELAHACHE. — Juifs; — introduction du
 gérant ;
 Le mémoire que l'on va lire a été publié pour la première fois chez Ollendorff, en 1901. L'auteur l'avait écrit en
 1900, quand l'affaire battait son plein, quand elle finissait
@@ -3705,15 +3697,15 @@ première préparation professionnelle, celui qui referait
 perpétuellement les mêmes leçons, qui resservirait perpétuellement les mêmes cours, les mêmes notes, quand même
 ces cours à l'origine auraient été les cours des meilleurs
 maîtres, celui-là ferait bientôt des leçons de plus en plus
-mauvaises, raides, sèches, mortes. Celui-là
+mauvaises, raides, sèches, mortes. Celui-là s'encroûterait.
+
 C'est la condition même et la loi de la liberté que l'esprit
 ne puisse pas se répéter identiquement, que: toujours il
 faut qu'il se transforme, s'élabore, se recommence, que la
 simple stagnation pour lui soit déjà de la dégénération.
 L'esprit vivant obéit ainsi à la loi générale de la vie.
 L'esprit ne peut pas échapper à la loi de la vie; et l'enseignement ne peut pas échapper aux lois de l'esprit.
-Mais parmi tous les enseignements s'il y en a un quine
-puisse pas échapper aux lois générales de l'esprit, c'est
+Mais parmi tous les enseignements s'il y en a un qui ne puisse pas échapper aux lois générales de l'esprit, c'est
 bien cet enseignement dont la matière est la variable humanité. Qu'un professeur de mathématiques se tienne assez
 mal au courant, c'est moins grave. Mais qu'un instituteur
 d'action ne se renouvelle pas régulièrement, cela est inadmissible.
@@ -3825,7 +3817,9 @@ Elle est aussi à élaboration plus souple. Il ne s'agit pas
 qu'on reçoive en son esprit des connaissances d'art, de philosophie ou de science, et qu'on les transvase, toutes crues,
 dans l'esprit du paysan. Ni les opérations de la vie corporelle, ni à plus forte raison les opérations de la vie mentale ne sont aussi grossières. Un élément reçu ne ressortira,
 
-[p. 111] que dans quinze ans, et quand il ressortira, qui le reconnaîtrait? L'esprit l'a décanté, analysé, composé, travaillé,
+[p. 111] LA GREVE
+
+que dans quinze ans, et quand il ressortira, qui le reconnaîtrait? L'esprit l'a décanté, analysé, composé, travaillé,
 filtré, parce que l'esprit vit.
 Nous avons eu par les soins de Léon Deshairs une
 photographie de Tolstoi et Gorki se promenant ensemble à Tasnaia Poliana; cette photographie a été prise
@@ -3885,7 +3879,7 @@ réalité.
 Le texte était difficile à établir. Il est évident que pour
 la représentation les personnages doivent parler ouvrier
 et paysan. Nous n'avons altéré le français de la typographie que dans la mesure où cela était indispensable.
-: aurait une espèce d'affectation à traduire en typographie
+: Il y aurait une espèce d'affectation à traduire en typographie
 toutes les nuances du parler populaire quand il ne s'agit
 
 [p. 113] pas de patois proprement dits. Les altérations typographiques sont beaucoup plus désagréables au regard que
@@ -3893,7 +3887,8 @@ les altérations ou les aliénations parlées ne sont désagréables à l'ouïe.
 obtiendront un parler populaire non pas en vulgarisant
 le parler littéraire, mais en imitant le parler populaire
 lui-même.
-Une lettre de Maurice Bouchor;
+
+Racine Une lettre de Maurice Bouchor;
 L'affaire Téry; une lettre à M. Gustave Téry, datée
 Cahiers de la Quinzaine, 16, rue de la Sorbonne, au
 second, dimanche 24 mars 1901, adressée mon cher
@@ -3923,6 +3918,8 @@ collections, complètes, de la troisième série;
 Huitième cahier de la troisième série, un cahier
 jaune de 116 pages, bon à tirer du jeudi 13 février 1902;
 
+deux francs
+
 BERNARD-LAZARE. — L'oppression des Juifs dans
 
 l'Europe orientale, — les Juifs en Roumanie, — daté
@@ -3933,8 +3930,7 @@ Il y a seulement trente-cinq ans que, dans l'Europe occidentale, les Juifs ont �
 
 première, en France, l'Assemblée constituante avait, le
 27 septembre 1791, proclamé cette libération et fait un
-citoyen de l'esclave séculaire, ses droits ne furent définitivement reconnus qu'en 1860 en Angleterre, en 1864 en
-en 1867 en Autriche-Hongrie. La conception théologique
+citoyen de l'esclave séculaire, ses droits ne furent définitivement reconnus qu'en 1860 en Angleterre, en 1864 en Allemagne, en 1866 en Italie, — en 1870 à Rome, — et en 1867 en Autriche-Hongrie. La conception théologique
 du déicide condamné à un éternel servage avait disparu
 pour faire place à une conception du droit indépendante
 des catégories religieuses, mais ce n'avait pas été sans
@@ -3981,7 +3977,8 @@ seizième siècle, depuis Reuchlin combattant contre les
 dominicains, les Juifs avaient trouvé des défenseurs, des
 apologistes même, et le mouvement qui devait aboutir, à
 la veille de la Révolution, aux écrits de Mirabeau et de
-Grégoire en faveur de l'émancipation des Juifs, avait eu de
+Grégoire en faveur de l'émancipation des Juifs, avait eu de nombreux initiateurs.
+
 Pendant la première moitié du dix-neuvième siècle, [p. 116] l'antisémitisme doctrinaire se réveilla. Le Juif libéré devint
 pour l'Église le symbole de sa défaite, elle affecta de l'en
 tenir pour responsable, alors que son rôle dans la bataille
@@ -4052,7 +4049,8 @@ la misère humaine. Nos romanciers en renom placent, d'ordinaire, leurs fables d
 personnages sont habitués à ne jamais vivre que pour la
 représentation; singes et perroquets se meuvent au gré
 du caprice de l'imagination de leur créateur, qui souvent,
-pour se donner encore plus de liberté, en font des
+pour se donner encore plus de liberté, en font des névrosés.
+
 Ici tout est sincère et véridique; point de tirades cornéliennes débitées par des guignols. Jean Coste est trop
 pauvre et trop malheureux pour pouvoir être un stoïcien
 et un révolté, ce luxe est permis seulement aux riches: (1)
@@ -4068,7 +4066,9 @@ leur misère, tous deviennent songeurs; « aucune lueur de
 (1) Lire les revues anarchico-littéraires qui paraissaient il y a
 sept ans.
 
-[p. 118] révolte ne brillait plus dans les yeux et les dos courbés
+[p. 118] Georges Sorel
+
+révolte ne brillait plus dans les yeux et les dos courbés
 semblaient ployer sous le poids ».
 Je crois que les camarades apprécieront la vérité d'une
 situation de ce genre, que des lettrés corrompus par la vie
@@ -4140,7 +4140,9 @@ J'espère que ce livre, qui est plus qu'un beau livre, sera
 lu et apprécié comme il le mérite. Si les Universités populaires sont bonnes à quelque chose, qu'elles l'expliquent et
 en fassent ressortir les enseignements pratiques.
 
-[p. 120] À Tout dans Jean Coste est sincère et vrai. Il serait vain de
+Georges Sorel
+
+[p. 120] Charles Péguy Tout dans Jean Coste est sincère et vrai. Il serait vain de
 disputer si les misères de grand seigneur annoncées dans
 les récitations de Corneille, sincères et vraies, sont pires
 que les misères misérables d'un Jean Coste. Les misères
@@ -4253,8 +4255,7 @@ la marque la plus profondément empreinte de la misère la
 plus basse.
 
 [p. 123] Neuvième cahier de la troisième série, un cahier blanc
-de 36 pages, papier fort, bon à tirer du samedi
-fini d'imprimer du mardi 25 février 1902;. un franc
+de 36 pages, papier fort, bon à tirer du samedi 22, fini d'imprimer du mardi 25 février 1902;. un franc
 
 Tolstoï. — Une lettre inédite, adressée à Romain
 Rolland, datée du 7 octobre 188 7, adressée à monsieur
@@ -4398,9 +4399,11 @@ de civilisations, entassés sur la vie? Qui nous en débarrassera?
 « La première science du monde est la science de vivre de
 manière à faire le moins de mal possible et le plus de bien
 possible. Le premier art du monde est l'art de savoir éviter
-le mal et de produire le bien avec le moins d'efforts possible.
-ROLLAND »
-un avertissement de Charles Péguy, daté de Paris,
+le mal et de produire le bien avec le moins d'efforts possible. x
+
+Romain ROLLAND »
+un avertissement de Charles Péguy, daté de Paris, samedi 22 février IQ02;
+
 Les dépêches, pour la seconde fois, nous rassurent tour à
 tour et nous inquiètent sur la santé de Tolstoi. Nous ne
 pouvons aujourd'hui considérer l'ensemble de sa vie et
@@ -4505,12 +4508,16 @@ touchant, à la pensée de ce vieux grand homme, qui s'applique laborieusement p
 voici bien longtemps que j'ai reçu cette lettre; mais j'en
 garde à celui qui l'écrivit, aussi vive qu'au premier jour,
 ma reconnaissance de tout cœur pour sa bonté paternelle.
+
+Romain Rolland
+
 Dixième cahier de la troisième série, un cahier jaune
 de 48 pages, bon à tirer du jeudi 27 février 1902; il
 un franc
 les Universités Populaires, 1900-1901, I. — Paris
 et banlieue;
-Les notices que nous publions dans ce Bulletin ont été
+
+Gabriel Séailles, introduction Les notices que nous publions dans ce Bulletin ont été
 rédigées par les secrétaires des U. P. qu'elles concernent
 elles constituent par leur seule réunion un document précieux sur le développement général des U. P. et sur la vie
 propre de chacune d'elles.
@@ -4533,8 +4540,7 @@ l'organe qui doit le satisfaire et qu'il modifiera.
 
 [p. 131] Il ne faut pas imaginer d'ailleurs que les U. P. soient
 toutes conçues sur un type uniforme; elles sont très
-diverses, s'adaptent aux circonstances et au milieu, elles
-leurs moyens d'action à leurs ressources,
+diverses, s'adaptent aux circonstances et au milieu, elles proportionnent leurs moyens d'action à leurs ressources,
 aux exigences de ceux qui les fréquentent; les unes ont un
 local à elles où elles tiennent leurs réunions et donnent
 leurs conférences; les autres reçoivent l'hospitalité de la
@@ -4583,7 +4589,7 @@ eux ceux qui savent, parce qu'ils pressentent dans la
 science une force dont ils ne peuvent se passer. Les intellectuels répondent à cet appel. Ils vont au peuple sincèrement, sans arrière-pensée, parce que, eux aussi, Ont
 besoin de lui, parce qu'ils veulent lui confier ce qu'ils ont
 de plus précieux, les biens sans lesquels il ne vaudrait
-- de monstrueux à entretenir de parti-pris, au sein d'une
+- plus la peine de vivre. Ils voient ce qu'il y a d'absurde et de monstrueux à entretenir de parti-pris, au sein d'une
 société, une armée de barbares qui peut l'emporter d'assaut dans un jour de fureur et d'ivresse. Pour sauver de la
 civilisation ce qui pour eux vraiment la constitue, tout ce
 que l'homme a ajouté d'humain à la nature, l'art, la
@@ -4628,6 +4634,10 @@ dans sa volonté les instruments nécessaires de sa délivrance et justifie son 
 assez d'attendre le grand jour, où le Messie, qui s'appelle
 aujourd'hui la Révolution, fera pour eux par un miracle
 soudain ce qu'ils n'auront pas su faire eux-mêmes; ils
+
+133
+
+VIII
 
 [p. 134] découvrent l'illusion de cette providence sans Dieu que
 l'on charge de produire des effets sans cause. Ils veulent
@@ -4688,7 +4698,11 @@ Voltaire, onzième arrondissement, avril 1901 ;
 
 Diderot, douzième arrondissement, mai 1901 ;
 
-Le Contrat Social, Université Populaire des quartiers de Chaillot et de la Porte Dauphine, seizième arrondissement, avril 1901, signée F. I. ; [p. 138] L'Éducation sociale de Montmartre , dix-huitième arrondissement, avril 1901, signée madame TV. ;
+Le Contrat Social, Université Populaire des quartiers de Chaillot et de la Porte Dauphine, seizième arrondissement, avril 1901, signée F. I.
+
+137 VIII.
+
+ ; [p. 138] L'Éducation sociale de Montmartre , dix-huitième arrondissement, avril 1901, signée madame TV. ;
 
 La Maison commune, dixneuvième arrondissement, mai 1901, signée madame T.;
 
@@ -4887,6 +4901,8 @@ René Salomé, — courrier de Belgique ; — grève dite générale d'avril der
 Avertissement. — Pour avoir une vue d'ensemble des mouvements populaires et de la grève dite générale qui troublèrent le pays belge en avril dernier, lire dans le Mouvement Socialiste l'article de M. Emile Vandervelde (numéro du 3 mai). C'est nécessairement une version officielle des événements, — la version officielle du Parti ouvrier belge. Mais c'est un travail complet et bien composé, qu'il faut connaître pour mettre en place les quelques documents et quelques témoignages qui viennent ci-après, ainsi que tous les documents et tous les témoignages qui pourront être produits ultérieurement dans les Cahiers ou ailleurs.
 
 Jeudi 10 avril. — J'entends à la Monnaie le Crépuscule des Dieux. Après le premier acte, souper aux Mille Colonnes. Puis je rentre dans le théâtre et m'arrête à causer devant le contrôle avec un wagnérien. Au moment où nous allons monter, des cris éclatent sur la place. Le wagnérien regagne son perchoir et je me risque dehors.
+
+153 ix.
 
 [p. 154] Une soixantaine de manifestants sont groupés devant la Grande Poste, sifflant et braillant. Je distingue dans le nombre beaucoup de gamins. Cinq ou six agents, les cochers des vigilantes (i) qui stationnent devant le théâtre, un petit nombre de curieux massés devant les tavernes, regardent les manifestants.
 
@@ -5914,6 +5930,8 @@ Une philosophie scolaire opposerait ce matérialisme à cet idéalisme, les conf
 
 Chaules Pegi ri
 
+225 XIII.
+
 [p. 226] Félicien Challaye
 
 Je voulais traiter d'ensemble ces grosses questions ; mais pour les traiter même utilement, il fallait s'inscrire en temps utile. Par exemple notons dès à présent les efforts faits par M. Jean Dupuy, quand il était ministre de l'agriculture dans le ministère de M. Waldeck-Rousseau, pour susciter les découvertes ci-dessus demandées de chimie industrielle.
@@ -6460,6 +6478,8 @@ De la quatrième série nous avons, à la date d'aujourd'hui, un nombre de colle
 
 Aussitôt que ces collections complètes de la quatrième série seront en voie d'épuisement, leur prix sera porté l'une à cent francs [p. 262] CINQUIÈME SÉRIE
 
+1903-1904
+
 Premier cahier de la cinquième série, un cahier jaune de 120 pages, bon à tirer du mardi i3 octobre 1903 ;
 
 deux francs
@@ -6750,6 +6770,8 @@ Je ne sais si la société qui s'élève créera son art nouveau comme elle. Mai
 
 (3) Gluck.
 
+(4) Michel-Ange.
+
 [p. 282] faudrait un lier optimisme pour croire que l'un ou l'autre soit intéressé à la diffusion de notre culture artistique, prise dans son ensemble.
 
 Osons secouer l'orgueilleuse superstition de notre précieux art, dont nous sommes si fiers. Examinons franchement s'il y a rien pour le peuple dans le bagage dramatique du passé. — Et s'il n'y a rien, disons-le, sans souci des préjugés.
@@ -6864,13 +6886,23 @@ Rapport et projet de décret formant un plan général d'instruction publique, p
 
 Écrit d'Anacharsis Cloots, cultivateur et député du département de l'Oise, — nivôse an II, — décembre 1793 ;
 
-Séance de la Convention nationale, du 4 pluviôse an II, — 23 janvier 1794, — président Vadier; décret ; [p. 290] catalogue analytique sommaire
+Séance de la Convention nationale, du 4 pluviôse an II, — 23 janvier 1794, — président Vadier; décret
+
+289
+
+XVII
+
+ ; [p. 290] catalogue analytique sommaire
 
 Affiche des spectacles du même jour ;
 
 Comité de Salut public. — 20 ventôse an II, — 10 mars
 
+1794;
+
 Comité de Salut public. — 5 floréal an II, — 24 avril
+
+1794;
 
 Séance de la Convention nationale, du 18 floréal an H, — 7 mai 1794, — discours de Robespierre sur les rapports des idées religieuses et morales avec les principes républicains et sur les fêtes nationales ;
 
@@ -7020,7 +7052,11 @@ Cahiers de la Quinzaine. — Jeudi 3 décembre igo3, une note de l'Aurore sur le
 
 Les libertés internationales ;
 
-En même temps que se poursuivait pour et contre la liberté de renseignement le débat dont nous constituons peu à peu un dossier, un débat s'engageait, qui se continuera sans doute quelque jour, pour et contre les libertés nationales et internationales ; nous jaunissons aujourd'hui les premières pièces de ce nouveau dossier ; conformément à notre institution, nous publions, après [p. 298] le premier article de M. Clemenceau, la réponse de M. Francis de Pressensé.
+En même temps que se poursuivait pour et contre la liberté de renseignement le débat dont nous constituons peu à peu un dossier, un débat s'engageait, qui se continuera sans doute quelque jour, pour et contre les libertés nationales et internationales ; nous jaunissons aujourd'hui les premières pièces de ce nouveau dossier ; conformément à notre institution, nous publions, après
+
+29- XVII.
+
+ [p. 298] le premier article de M. Clemenceau, la réponse de M. Francis de Pressensé.
 
 Georges Clemenceau. — D'abord, il faut être, — un article paru dans V Aurore du mercredi 20 novembre 1903 ;
 
@@ -7211,6 +7247,8 @@ Il a eu deux éditions : la préface de la première édition est datée de Tét
 Autorisée par son fils, M. Brunnemann, notre collaborateur mademoiselle Louise Lévi en avait commencé depuis longtemps la traduction : la publication du livre traduit en français était impatiemment attendue; mais le traducteur, engagé lui-même depuis longtemps dans des études personnelles sur la Révolution française, en particulier sur Maximilien Robespierre, ne se contentait pas d'effectuer une transcription littérale ; il a voulu nous donner une traduction annotée ; et ces annotations soigneuses, consciencieuses, ne forment pas la partie la moins importante du volume.
 
 Les recherches nécessitées par ce travail personnel ont
+
+313
 
 xvnr
 
@@ -8190,6 +8228,10 @@ Mais je suis bien las de ces tyrannies Qu'adore en tremblant le monde à genoux 
 
 Le présent est plein d'odieuses choses, L'avenir est morne et désespéré : Si l'on peut choisir ses métempsycoses, Ce n'est pas ici que je renaîtrai.
 
+385
+
+XXII
+
 [p. 386] Quand la mort, brisant la dernière fibre, Au limon natal viendra m'arracher, S'il est quelque part un astre encor libre, Là-haut, dans l'éther, je Tirai chercher.
 
 Louis Ménard avait trente années d'âge, et toute sa vie d'homme devant lui. Il fit un peu de peinture, écrivit quelques essais, quelques poèmes. Sollicité par ses amis, fatigué de loisirs, il écrivit deux petits livres, la Morale avant les philosophes, et le Polythéisme hellénique ; puis son Histoire des Grecs.
@@ -8218,6 +8260,8 @@ Une révolution qui n'a pas pour but d'améliorer profondément le sort du peupl
 
 Maximiliex Robespierre Paris; au Bureau du Peuple; 3, rue Coq-Héron;
 
+1849;
+
 CHAPITRE I.
 
 Introduction. — Causes générales de la révolution de Février. — Agonie de la vieille société. — Corruption dans les mœurs et dans la politique. — Session des scandales. — La bourgeoisie se détache de son gouvernement. — Les banquets réformistes. — Le ministère viole le droit de réunion. — L'opposition recule. — Attitude du peuple et des sociétés secrètes. — Conseil de guerre aux bureaux de la Réforme.
@@ -8240,7 +8284,7 @@ roi. — Sa fuite.
 Combat du Château-d'Eau. — Prise des Tuileries. — Probité
 du Peuple.
 
-CHAPITRE
+CHAPITRE III.
 
 Efforts suprêmes de la royauté. — La duchesse d'Orléans
 à la chambre. — Dupin parle en faveur de la régence. —
@@ -8251,7 +8295,7 @@ Envahissement de la chambre. — Discours de Ledru-Rollin
 contre la régence. — Discours de Lamartine. — Essai de
 formation d'un gouvernement provisoire.
 
-CHAPITRE
+CHAPITRE IV.
 
 Première proclamation. — Distribution des Ministères. —
 Le Peuple impose la République au Gouvernement provisoire.
@@ -8275,7 +8319,7 @@ Louis Ménard —
 
 [p. 390] Développement de la presse républicaine. — Ouverture
 des clubs. — Initiation du Peuple à la vie démocratique.
-CHAPITRE
+CHAPITRE VI.
 Établissement de la République dans les départements. —
 Les Commissaires de Ledru-Rollin.
 La circulaire de Lamartine. — Mouvement général des
@@ -8288,6 +8332,8 @@ Indécision du Gouvernement. — Fausses mesures financières. — Dons patrioti
 La circulaire de Ledru-Rollin. — Conspiration des bonnets
 
 à poil.
+
+CHAPITRE VIL
 
 Journée du 17 mars. — Marche du Peuple vers l''Hôtel-de-
 
@@ -8316,7 +8362,7 @@ suffrage universel faussé partout.
 Troubles en province à l'occasion des élections. — Victoire;
 pacifique du peuple de Limoges. — Massacres de Rouen.
 
-[p. 391] CHAPITRE
+[p. 391] CHAPITRE IX.
 
 Réunion de l'Assemblée nationale. — Acclamation unanime de la République. — Le Gouvernement provisoire
 rend ses comptes. — On lui vote des remercîments. —
@@ -8326,7 +8372,7 @@ Création d'une commission exécutive. — Exclusion des
 socialistes. — Précautions prises par l'Assemblée contre
 le Peuple. — Impuissance de la Montagne.
 
-CHAPITRE
+CHAPITRE X.
 
 Défaite générale de la révolution en Europe. — Massacre
 des Insurgés Polonais. — Huber organise une manifestation en faveur de la Pologne.
@@ -8340,7 +8386,7 @@ Efforts de Louis Blanc pour contenir le Peuple. — Raspail
 lit une pétition en faveur de la Pologne. — Barbès engage
 l'Assemblée à délibérer et le Peuple à se retirer.:
 
-CHAPITRE
+CHAPITRE XI.
 
 Blanqui demande au nom du Peuple le rétablissement de la
 Pologne, une enquête sur les massacres de Rouen et des
@@ -8351,7 +8397,11 @@ Blanc pour faire sortir le Peuple. — Huber prononce la
 
 dissolution de l'Assemblée nationale.
 
-. Les Représentants quittent la salle des séances. — On propose un gouvernement provisoire. — Barbès et Albert
+.
+
+CHAPITRE XII.
+
+Les Représentants quittent la salle des séances. — On propose un gouvernement provisoire. — Barbès et Albert
 sont entraînés à l'Hôtel-de-Ville par le Peuple. — La.
 garde nationale ne leur oppose aucun obstacle.
 
@@ -8363,7 +8413,8 @@ Les Représentants rentrent à l'Assemblée, — Tentatives
 d'assassinat contre Courtais et Louis Blanc. — Louis
 Blanc à la tribune. — Clameurs des Représentants. —
 L'Assemblée essaie en vain de délibérer.
-CHAPITRE
+CHAPITRE XIII.
+
 Arrestation de Sobrier. — Pillage de sa maison et de celle
 de Cabet. — Quatre cents arrestations. — Les chefs de la
 démocratie enfermés à Vincennes. — Fête de la Concorde
@@ -8372,7 +8423,11 @@ gardes nationaux tirent les uns sur les autres au passage
 Molière.
 La Commission exécutive se met aux ordres de la réaction.
 — Ses insinuations contre Caussidière. — Rapport contre
-: Loi contre les attroupements. — Nouvelles élections. —
+: Louis Blanc.
+
+CHAPITRE XIV.
+
+Loi contre les attroupements. — Nouvelles élections. —
 Importance donnée à M. Louis Bonaparte par les maladresses de la Commission exécutive.
 Efforts des Républicains pour empêcher une insurrection.
 — Mgnœuvres des royalistes pour rendre la lutte inévitable. — Rôle équivoque de la Commission exécutive.
@@ -8380,13 +8435,14 @@ Mauvaise organisation des ateliers nationaux. — Attaques
 continuelles de lAssemblée contre les ouvriers. — La
 Commission exécutive, par une mesure violente, donne
 le signal de l'insurrection.
-CHAPITRE
+CHAPITRE XV.
+
 Conférence entre Marie et les délégués des ateliers nationaux. — Préparatifs de la Commission exécutive. —
 Résistance de Cavaignac. — Ressources du pouvoir.
 Journée du 93 juin. — Étendue de l'insurrection. — Modération du Peuple. — Premiers combats à la porte Saint-Denis, au faubourg Poissonnière, et aux abords de la
 Cité.
 
-[p. 393] CHAPITRE
+[p. 393] CHAPITRE XVI.
 
 Journée du 24 juin. — Proclamation de l'état de siége et de
 la dictature militaire, — Suppression des journaux.
@@ -8423,7 +8479,7 @@ Propositions de paix faites par les ouvriers. — Mort de
 l'Archevêque. — Proclamation du Peuple. — Journée du
 26. — Capitulation du faubourg. — Massacre des prisonniers. — Adieu des insurgés à leurs frères morts.
 
-CHAPITRE
+CHAPITRE XIX.
 
 Suites de l'insurrection. — Récompenses données aux vainqueurs. — Dénonciations, perquisitions et arrestations.
 
@@ -8605,7 +8661,7 @@ Coopératives: avec les Groupes politiques; avec les
 Patronages:
 Rapport de la première commission, organisation
 générale; lecture par madame Wathier, rapporteur;
-À annexes; statuts; questions financières; où inclus rapport du camarade Casevitz, trésorier de la Fédération
+organisation générale, statuts; question financière; annexes; statuts; questions financières; où inclus rapport du camarade Casevitz, trésorier de la Fédération
 de Paris et de la banlieue, président de la commission;
 ce rapport est sur le budget de cette Fédération; une
 recommandation de la première Commission, aux Universités populaires, d'insérer dans leurs statuts une clause
@@ -8728,7 +8784,11 @@ série complète pour le prix d'un abonnement ordinaire
 série, le prix de cette série est porté au moins au total
 des prix marqués: ainsi à dater du premier janvier
 1905 la cinquième série sera vendue un prix sensiblement égal au total des prix marqués, soit
-: Aussitôt que ces collections complètes de la
+:
+
+quarante-sept francs
+
+Aussitôt que ces collections complètes de la
 cinquième série seront en voie d''épuisement,
 leur prix sera porté l'une à cent francs
 

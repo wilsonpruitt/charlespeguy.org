@@ -8,18 +8,24 @@ isAvertissement: false
 wordCount: 19289
 ---
 CXLII. — L'amour est mon péché, ta vertu c'est la haine........./168 5 0 à
-CXLIII. — Voit-elle un volatile emplumé s'échapper................
-CXLIV. — J'ai deux Amours qui font mon heur et mon tourment!..
+CXLIII. — Voit-elle un volatile emplumé s'échapper................ 183
+
+CXLIV. — J'ai deux Amours qui font mon heur et mon tourment!.. 184
+
+Intermède: lèvres enjouées.
 
 CXLV. — Ces lèvres qu'Amour fit de sa main blanche............. 185 À
 L'âme du poète se révolte.
 CXLVI. — Pauvre âme, centre obscur de mon limon pécheur...... 186
 Harassée par l'amour, elle s'abat vaincue. à
 
-CXLVIL — Mon amour est la fièvre encor passionnée...............
-CXLVIII. — Hélas, quels yeux Amour a donc mis en ma tête........
+CXLVIL — Mon amour est la fièvre encor passionnée............... 187
+
+CXLVIII. — Hélas, quels yeux Amour a donc mis en ma tête........ 188
+
 CXLIX. — Comment peux-tu nier que je l'aime, cruelle... ROUTE
-CL. — Oh! quel Pouvoir te vaut cette insigne puissance.......
+CL. — Oh! quel Pouvoir te vaut cette insigne puissance....... 190
+
 CLI. — L'Amour, trop jeune enfant, n'a point de conscience....
 CLII. — En taimant tu sais bien que je suis un parjure.......... 192 te
 CL. — Deux versions d'une même épigramme de? deux sonnets
@@ -139,8 +145,7 @@ C'est ce qui se fait, par exemple, dans la science dite
 « travail mécanique » accompli par ce corps — est
 indépendant du temps: cela ne veut pas dire, évidemment, que cet espace — ou ce travail — n'a pas exigé,
 pour se produire, un certain temps bien déterminé;
-cela veut dire que, dans le phénomène considéré, ce À
-"8 termes, ce phénomène sera dit identique à lui-même à
+cela veut dire que, dans le phénomène considéré, ce temps n'est pas pris en considération; que, en d'autres termes, ce phénomène sera dit identique à lui-même à
 la seule condition que l'espace — ou le travail — considéré demeurera identique à lui-même, nonobstant quele
 : temps employé à le produire ne le demeurera pas, c'est-
 13 à-dire nonobstant que cet espace — ou ce travail —
@@ -229,8 +234,7 @@ savoir quelle température correspond à la longueur;
 de 1",04 par exemple, de déterminer expérimentalement
 cette température (opération longue, coûteuse, sujette
 à erreurs et à recommencements); il suffira de déterminer mathématiquement (à coup sûr) un nombre tel que
-si on le multiplie par De et qu'on ajoute à ce produit :
-la relation existant pour les couples connus persiste
+si on le multiplie par De et qu'on ajoute à ce produit : le nombre i on trouve le nombre 1,04. — En un mot, si la relation existant pour les couples connus persiste
 pour les couples inconnus et seulement alors, voir n'est
 plus nécessaire pour savoir: prévoir est devenu possible.:
 On cherchera donc si la relation persiste. A cet effet,
@@ -277,7 +281,7 @@ exceptionnel aussi le savant qui s'avoue que la longue durée
 dune relation n'implique pas sa nécessité; que, par exemple, cette
 vérité: « entre la masse d'un corps quelconque et son poids il y a
 proportionnalité » est d'un tout autre ordre que celle-ci: « entre
-Nr: a perpendicularité. » — Pourtant la différence est peu subtile. —
+un rayon d'un cercle et la tangente à l'extrémité de ce rayon il y a perpendicularité. » — Pourtant la différence est peu subtile. —
 
 [p. 13] Supposons maintenant que la relation n'existe pas
 entre et b,. (Ou bien que, existant entre et elle;
@@ -330,8 +334,7 @@ trouvera jamais une telle relation.
 D'où la distinction suivante entre les correspondances: à
 Étant donné une correspondance, il est ou il n'est pas
 possible de croire à une relation persistante (loi) à travers ses couples. (1) Dans le premier cas, nous dirons
-que la correspondance est logique (capable d'une loi);
-le second, qu'elle est illogique ou empirique ou
+que la correspondance est logique (capable d'une loi); dans le second, qu'elle est illogique ou empirique ou
 dans 1 qu'ell illogiq
 fortuite (capable de hasard).
 Reconnaître les correspondances logiques et en expliciter les lois, c'est tout l'objet de la physique mathématique. La forme, seule de ces lois, dira même
@@ -343,7 +346,11 @@ constance de la relation.
 
 [p. 15] Poincaré, importe: peu importe l'idée qu'on se fait,
 suivant les époques, des choses entre lesquelles elles
-ont lieu. (1) Ré.
+ont lieu. (1)
+
+m
+
+LES PHÉNOMÈNES NATURELS ET LES CORRESPONDANCES LOGIQUES
 
 Les correspondances fournies par les phénomènes «
 naturels — c'est-à-dire par le monde extérieur n'ayant
@@ -525,7 +532,7 @@ la mécanique céleste.
 (2) Cela n'est souvent vrai que théoriquement, parce que, la solution du problème étant obtenue par approximation, il peut arriver
 que les formules ne soient bonnes que dans certaines limites: c'est
 ce qui avait lieu, par exemple, dans les anciennes méthodes de la
-mécanique céleste. (Henri Poincaré, les méthodes nouvelles de la
+mécanique céleste. (Henri Poincaré, les méthodes nouvelles de la mécanique céleste, tome I, page 2)
 
 [p. 25] On ne devrait même pas dire que la science a pour,
 objet la connaissance des phénomènes, puisqu'elle porte
@@ -604,7 +611,13 @@ milieu de tant de forces, les orbites des planètes ne
 
 s'écartent jamais beaucoup de leurs figures primitives; (3) les plus grands savants ont fait les plus
 
-. (3) Op. cit., tome III, chapitre xxvi. On n'a jamais pu démontrer
+.
+
+(1) Poincaré, Loc. cit. page 4.
+
+(a) Loc. cit. page i.
+
+(3) Op. cit., tome III, chapitre xxvi. On n'a jamais pu démontrer
 
 que les orbites ne s'éloigneront jamais beaucoup de leurs positions
 
@@ -687,12 +700,14 @@ indifférentes « peuvent être utiles, soit comme artifices
 
 de calcul, soit pour soutenir notre entendement par
 
-des images concrètes, pour fixer les idées, comme on
+des images concrètes, pour fixer les idées, comme on dit ». (2)
 
 L'histoire de la science contemporaine nous révèle
 même quelque chose de plus paradoxal encore: jadis
 , On attachait un grand prix à la vraisemblance des
-(2) M. Poincaré pense que « l'apparence concrète [est exigée par]
+(1) Loc. cit. pages 180-181.
+
+(a) M. Poincaré pense que « l'apparence concrète [est exigée par]
 la faiblesse de notre esprit ». Si je comprends bien sa pensée, les
 
 mathématiques pourraient être conçues sans les images concrètes
@@ -727,7 +742,8 @@ bonnes, c'est l'essentiel, puisque c'est au moyen de ces
 équations que l'on peut prévoir les phénomènes; ces
 équations nous fournissent « les rapports véritables
 à (1) Thomson, Conférences scientifiques et allocutions (traduction!
-È (2) Poincaré, Optique et électricité, tome page 61 et page
+È (2) Poincaré, Optique et électricité, tome page 61 et page 79.
+
 (3) Poincaré, la Science et l'hypothèse, page
 
 [p. 31] entre les objets réels, [c'est-à-dire] la seule réalité que
@@ -796,7 +812,7 @@ les hypothèses c'est le fonds qui manque le moins. »
 
 Ce savant se demande même quelle voie auraient suivie
 
-les physiciens, s'ils avaient voulu construire toute leur à
+les physiciens, s'ils avaient voulu construire toute leur science en partant de l'hypothèse de l'immobilité de à
 
 terre; il semble, au premier abord, que l'expérience du
 pendule de Foucault aurait dû les avertir qu'ils faisaient je
@@ -807,6 +823,12 @@ quelque chose qui ne serait pas plus extraordinaire
 que les sphères de verre de Ptolémée et on irait
 ainsi accumulant les complications jusqu'à ce que le
 Copernic attendu les balaye toutes d'un seul coup en
+
+(1) Loc. cit. pages 118-119, pages 126-128.
+
+(2) Loc. cit. page 202.
+
+(3) Loc. cit. pages 138-141.
 
 [p. 34] disant: Il est bien plus simple d'admettre que la terre
 tourne. »
@@ -910,15 +932,14 @@ passent sous silence dans leurs livres, tant les résultats
 obtenus leur semblent être médiocres et les principes
 douteux. (4) Cette théorie, dont il ne restera peut-être
 
-(1) Clausius, Théorie mécanique de la chaleur (traduction française), La)
+(1) Clausius, Théorie mécanique de la chaleur (traduction française), tome II, page 185.
 
 (2) Thomson, Loc. cit., pages 142-145. — Suivant cette hypothèse, «
 
 les gaz sont formés de particules élastiques, lancées dans toutes
 
 les directions, rebondissant les unes sur les autres, et produisant
-sur les parois une pression par leur percussion. (2
-à (4) M. Poincaré ne l'expose point dans ‘sa Thermodynamique.
+sur les parois une pression par leur percussion. (3) Poincaré, Loc. cit. page 259. (4) M. Poincaré ne l'expose point dans ‘sa Thermodynamique.
 Conférez un article de lui dans la Revue générale des Sciences du a
 à 30 juillet 1894 sur les difficultés que présente le postulat de Maxwell.
 
@@ -948,7 +969,7 @@ important que l'autre pour la physique. C'est Clausius
 
 qui a fait adopter cet ordre et, s'il avait consulté son
 
-amour-propre, il aurait plutôt intérêt à prendre le
+amour-propre, il aurait en plutôt intérêt à prendre le
 
 parti contraire, car il a beaucoup perfectionné la thèse
 de Carnot, à tel point que J. Bertrand a pu dire (2) que
@@ -971,7 +992,7 @@ Il énonça, lui-même, un principe qui a une remarquable analogie
 
 avec celui de Mayer; mais personne n'y prit garde, parce qu'il
 
-n'avait pas pour appui une représentation mécanique. 1°"
+n'avait pas pour appui une représentation mécanique. (a) Joseph Bertrand, Thermodynamique, page 79.
 
 [p. 39] encore faire dériver des représentations mécaniques.
 
@@ -1075,9 +1096,7 @@ inventions de lord Kelvin, l'atomisme a pris une autre
 signification: il apparaît comme un mécanisme constitué
 
 avec des éléments de machines et on a montré que les
-forces centrales pouvaient être remplacées par des systèmes articulés. (1) Nous sommes ainsi amenés à concevoir les hypothèses d'une manière nouvelle et bien plus à
-
-4 [p. 42] déterminée qu''autrefois: elles auraient pour but de
+forces centrales pouvaient être remplacées par des systèmes articulés. (1) Nous sommes ainsi amenés à concevoir les hypothèses d'une manière nouvelle et bien plus (1) Poincaré, Loc. cit. page 197. [p. 42] déterminée qu''autrefois: elles auraient pour but de
 remplacer la nature par des combinaisons analogues à
 celles que nous employons dans nos appareils. C'est
 cette idée qu'il faudrait approfondir, pour comprendre
@@ -1195,7 +1214,11 @@ s'est imposée: on est parti de l'idée que la chaleur
 s'explique par le mouvement et que, dès lors, on peut
 appliquer ici les théorèmes généraux de la mécanique
 rationnelle: « On allègue le principe des forces vives,
-dit J. Bertrand, (2) et l'on passe outre la conviction À
+dit J. Bertrand, (2) et l'on passe outre la conviction
+
+(1) Loc. cit. page 173.
+
+À Joseph Bertrand, Thermodynamique, page vi.
 
 [p. 47] est devenue tellement forte que certaines personnes
 « traitent volontiers d'ignorants ceux que de sérieuses
@@ -1362,7 +1385,9 @@ Un préjugé très général s'oppose à l'identification des
 instruments astronomiques avec les machines; nous
 associons, en effet, l'idée de machine avec celle de
 grosses forces et de changements de forme qui ne
-s'opèrent qu'en triomphant des résistances; mais Reuleaux [p. 54] fait observer (1) que c'est là une mauvaise appréciation des choses et que le théodolithe employé pour
+s'opèrent qu'en triomphant des résistances; mais Reuleaux Loc. cit. pages 512-514.
+
+ [p. 54] fait observer (1) que c'est là une mauvaise appréciation des choses et que le théodolithe employé pour
 
 lever des plans est une machine. Dans l'appareil astronomique la main intervient pour forcer la lunette à se
 
@@ -1639,7 +1664,7 @@ Il semble que la doctrine exposée ici devrait conduire
 à une solution paradoxale: les lois expérimentales (
 dépendraient de l'outillage expérimental employé, alors
 qu'on admet toujours le contraire. Maïs sur quoi se
-ê chez Condorcet.
+(1) De là vient l'extraordinaire naïveté de la théorie du progrès chez Condorcet.
 
 [p. 63] fonde-t-on pour admettre l'indépendance qui existerait
 entre les lois et le mécanisme expérimental? Sur le
@@ -1856,7 +1881,7 @@ phénomènes
 ainsi des contacts plus ou moins parfaits entre la science,
 ; et la nature; ce sont ces contacts qui se traduisent par
 des lois qui font croire à la possibilité d'une identification permanente et universelle entre la science et la
-4 2 nature, mais seulement des lois du mécanisme au moyen
+nature. A vraiment parler, il n'y a pas de loi de la nature, mais seulement des lois du mécanisme au moyen
 duquel nous reproduisons, dans certaines circonstances
 très particulières, certaines déterminations voisines de
 celles que donnent les corps naturels.; 2100
@@ -1948,14 +1973,15 @@ autres articles de M. Sorel publiés dans la méme Revue
 sont dans l'ordre chronologique: À
 ) 1899 mars Y a-t-il de l'utopie dans le marxisme?
 ne ci RAA
-traduit dans les Saggi critica).
+traduit dans les Saggi di critica).
 1899 mai L'éthique du socialisme.
 1900 juillet Le système des mathématiques.
 1901 mai La valeur sociale de l'art (tirage à part
 chez Jacques, éditeur).
 1902 septembre La crise de la pensée catholique (réé- dité chez Jacques, éditeur).
 1903 novembre Sur divers aspects de la mécanique. il
-1 1905 novembre Les préoccupations métaphysiques des
+1 1905 novembre Les préoccupations métaphysiques des physiciens modernes.
+
 Comme annexe à cet article, nous reproduisons ciaprès le compte rendu que M. Sorel fit du livre de
 M. Poincaré à l'apparition de ce livre: ‘tue
 
@@ -2078,7 +2104,9 @@ principe, mais je n'avais pas l'autorité nécessaire (1): à ne
 à mon sens, la science n'est pas tant dans le laboratoire que
 dans les arts usuels et il n'y a vraiment science que de ce
 qui est utilisé journellement par l'industrie.
-- mettre d'accord sur un point: le discours parfait que la
+-
+
+Il me semble que M. Poincaré et M. Le Roy pourraient se mettre d'accord sur un point: le discours parfait que la
 science emploie gêne les vues sur la nature et il est un
 obstacle pour l'introduction des progrès scientifiques; c'est
 parce que l'on a voulu réduire la science à des applications di:
@@ -2120,11 +2148,11 @@ pages. (Épuisé)
 1901 La ruine du monde antique.
 1903 Introduction à l'économie moderne..
 1903 La crise de la pensée catholique.
-1901 La valeur sociale de l'art. 32 pages, 1 franc
-1901 Essai sur l'Église et l'État. 63 pages, 2 francs
+1901 La valeur sociale de l'art. In-8, 32 pages, 1 franc
+1901 Essai sur l'Église et l'État. In-8, 63 pages, 2 francs
 
 [p. 84] Le système historique de Renan.
-In-8, 475 pages, Il francs Sandron, éditeur à Palerme 1903 Saggi critica del marxismo (traduction et pré- Mer.
+In-8, 475 pages, Il francs Sandron, éditeur à Palerme 1903 Saggi di critica del marxismo (traduction et pré- Mer.
 1906 Insegnamenti sociali della economia contemporanea (traduction et préface de M. V. Racca).
 
 Il a été tiré de ce cahier treize exemplaires sur

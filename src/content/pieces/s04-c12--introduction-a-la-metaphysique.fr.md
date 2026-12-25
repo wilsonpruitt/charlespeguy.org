@@ -245,7 +245,7 @@ clarté supérieure ce que les procédés mathématiques empruntent à la réali
 continuera dans le sens de la réalité concrète, non
 dans celui des procédés mathématiques. Disons
 donc, ayant atténué par avance ce que la formule
-aurait à la fois de trop modeste et de trop ambitieux, que l'objet de la métaphysique est d'opérer
+aurait à la fois de trop modeste et de trop ambitieux, que l'objet de la métaphysique est a" d'opérer
 des différenciations et des intégrations qualitatives.
 
 [p. 11] VIII. Ce qui a fait perdre de vue cet objet, et ce
@@ -268,8 +268,7 @@ métaphysique d'où tout le reste est sorti.
 
 De l'oubli de cette intuition procède tout ce qui
 a été dit par les philosophes, et par les savants
-eux-mêmes, de la « relativité » de la connaissance
-scientifique. Est relative la connaissance symbolique par concepts préexistants qui va du fixe au
+eux-mêmes, de la « relativité » de la connaissance se scientifique. Est relative la connaissance symbolique par concepts préexistants qui va du fixe au
 mouvant, mais non pas la connaissance intuitive
 qui s'installe dans le mouvant et adopte la vie même
 des choses. Cette intuition atteint l'absolu.
@@ -614,10 +613,19 @@ de l'expérience, et néanmoins elle pourrait se définir l'expérience intégra
 
 Revue de Métaphysique
 et de Morale Secrétaire de la Rédaction: M. XAVIER LÉON SOMMAIRE H. Bergson. Introduction à la métaphysique.. 1-36
-E. Durkueim. Pédagogie et sociologie...... 37-04
+E. Durkueim. Pédagogie et sociologie...... 3?-54
+
+J. Perrin. . . Le principe d'équivalence et la
 notion (d'énergie.
 ÉTUDES CRITIQUES
 L. Couturat. Le système de Leibniz d'après
+
+M. Cassirer 83-99
+
+QUESTIONS PRATIQUES
+
+'P. Jacob ... La crise du libéralisme 100-120
+
 A. Landry.,. La superstition des principes... 121-137
 Supplément: Livres nouveaux. — Revues. — Thèses de doctorat.
 Librairie Armand Colin
@@ -649,9 +657,9 @@ de 5 fr. pour l'Union postale.
 La Deuxième Année (janvier à août 1902) est en vente au prix de
 8 fr. pour la France et de 10 fr. pour l'Union postale,
 
-philosophie (thèse, M. RAUH). — Mars: Discussion sur les Eléments
+Sommaires des quatre numéros de la dei'xikme année. — Janvier: L'idée d'être (thèse, M. Wbber). — Février: l'Agrégation de philosophie (thèse, M. RAUH). — Mars: Discussion sur les Eléments
 chrétiens de la conscience contemporaine (thèse, M. A. DarLu). —
-Avril: Sur les rapporta de la logique et de la mélaphvsique de Leibniz M. uni. — Mai: Le matérialisme historique
+Avril: Sur les rapporta de la logique et de la mélaphvsique de Leibniz (thèse, M. uni. — Mai: Le matérialisme historique
 (thèse, M. SorEL). — Juin: Le luxe (thèse, M. BELOT). — Juillet et
 Août: Constitution d'un vocabulaire philosophique (thèse, MM. BELOT, COUTURAT, DELBOS, LALANDE).
 
@@ -690,7 +698,8 @@ vente à la librairie des cahiers, sont:
 Essai sur les données immédiates de la conscience, un volume octavo de 184 pages, Alcan
 
 Matière et mémoire, essai sur la relation du corps
-à l'esprit, un volume octavo de 280 pages, Alcan
+à l'esprit, un volume octavo de 280 pages, Alcan éditeur, 5 francs
+
 et que le cours du Collège de France est ainsi distribué:
 
 Philosophie grecque et latine. — M. Bergson étudie,
@@ -760,7 +769,7 @@ yeux vers quelques débris qu'on
 aperçoit encore sur le rivage; tandis
 que le courant nous entraîne et nous
 pousse à reculons vers les abîmes. TOCQUEVILLE
-(De la Démocratie en Amérique,
+(De la Démocratie en Amérique, Introduction)
 
 J'étudie dans ce livre le fonctionnement du gouvernement
 démocratique. Mais ce ne sont pas les institutions qui sont
@@ -918,7 +927,7 @@ celle des partis américains. Pour en établir les éléments,
 j'ai dû me livrer à une longue et minutieuse enquête, poursuivie en Angleterre même et fondée en grande partie sur
 des témoignages personnels et sur l'observation immédiate
 de la vie politique en général et du fonctionnement de
-l'organisation des partis en particulier. J'ai souvent
+l'organisation des partis en particulier. J'ai dû souvent
 recueillir par mes efforts propres la matière brute destinée
 à servir à des généralisations, aller la chercher de ville en
 ville, m'y livrer à des enquêtes contradictoires, pour dégager
@@ -1004,6 +1013,9 @@ qui n'ont pu être naturellement ni appréciés ici ni mentionnés. Mais comme c
 les conclusions auxquelles je suis arrivé, il n'y a pas lieu,
 ni pour le lecteur ni pour moi, de s'en préoccuper.
 Paris, mars 1902
+
+M. O.
+
 Il nous faudrait quatre-vingts pages, que je n'ai
 pas, pour publier ici les 43 pages des deux tables des
 matières; nous ne pouvons donner que les titres des
@@ -1030,12 +1042,13 @@ TOME SECOND (États-Unis d'Amérique)
 Les premières organisations de partis aux États-Unis;
 L'établissement du système des conventions;
 L'évolution du système des conventions;
-Les conventions ;
+L'organisation locale Les conventions ;
 La convention nationale ;
 La campagne électorale ;
 Les politiciens et la machine;
 Les luttes pour l'émancipation;
 Le bilan;
+Conclusion
 Contribuons tant que nous pouvons, s'il en est
 temps encore, à l'éducation de la démocratie; et
 d'abord, sincèrement, par l'histoire de la démocratie.
@@ -1169,7 +1182,7 @@ n'en sont devenus que plus puissants et plus autoritaires, au détriment de l'é
 des membres et des leaders des partis; de plus, ils
 peuvent, selon leurs convenances, se servir du Caucus pour forcer la main aux députés à la Chambre,
 sans se compromettre personnellement. Le concours
-. prêté par le Caucus aux chefs parlementaires ne
+. prêté par le Caucus aux chefs pai parlementaires ne
 
 [p. 44] laisse pas de leur imposer des obligations, parfois
 lourdes. Comment le pouvoir arbitral de l'opinion a
@@ -1197,7 +1210,7 @@ de ses ressources matérielles et par les défaillances
 
 aussi bien que par les qualités de son propre personnel. En somme, le Caucus est encore loin de
 
-« régner en souverain sur les ruines de la Constitution
+« régner en souverain sur les ruines de la Constitution britannique ».
 
 VIII. Toutefois, les forces vives qui tiennent en échec le
 Caucus baissent plutôt. Les influences personnelles
@@ -1238,7 +1251,7 @@ général sur tout le problème de l'organisation des
 masses électorales, l'expérience plus ample de la
 
 partie américaine du monde anglo-saxon.
-tome second, livre cinquième, chapitre le bilan:
+tome second, livre cinquième, chapitre X. le bilan:
 Double rôle assumé par l'Organisation de partis dans
 la démocratie américaine: maintenir le pouvoir de
 l'individu, membre du Souverain, et assurer le fonctionnement de plus en plus complexe du mécanisme
@@ -1349,9 +1362,7 @@ s'affirmer, d'autre moyen que la révolte ouverte
 contre les partis. Victorieuse, l'opinion ne pouvait
 toutefois s'affirmer que dans la répression, elle
 restait dépouillée de son pouvoir le plus essentiel, le
-pouvoir
-
-VI. Comment le parti, ayant failli à ses fonctions légitimes,
+pouvoir préventif. VI. Comment le parti, ayant failli à ses fonctions légitimes,
 servit de levier aux intérêts privés dans leurs [p. 49] entre-
 
 prises sur la chose publique. Comment il favorisa
@@ -1464,7 +1475,9 @@ succès relatif de celles qui ont fait abstraction complète des partis. Les nou
 
 politique et l'avenir de la démocratie.
 
-[p. 52] La vue d'ensemble des phénomènes observés ne révèle
+[p. 52] Tome second, livre sixième, conclusion:
+
+I. La vue d'ensemble des phénomènes observés ne révèle
 d'abord que confusion et contradiction: le triomphe
 de l'individu autonome, victorieux sur toute la ligne
 de la vie politique, aboutit à faire de sa souveraineté un vain simulacre et de la chose politique la
@@ -2105,8 +2118,7 @@ des seuls intérêts électoraux, des plus bas intérêts
 électoraux. Et devant ces intérêts tout plia. Ce que
 n'avait pu faire ni la vérité, ni la justice, ni Le droit;
 ni la tolérance, ni la bonté, ni la facilité; ni les grèves,
-ni les retraites ouvrières; ni la liberté de la culture et;
-liberté de l'enseignement; ni la démagogie cléricale
+ni les retraites ouvrières; ni la liberté de la culture et; la liberté de l'enseignement; ni la démagogie cléricale
 ni la démagogie anticléricale; ni les congrégations ni
 les associations: balancer le gouvernement, faire
 ajourner un budget qu'on nous disait si pressé,
@@ -2351,7 +2363,9 @@ aux autres les mauvais intérêts, au lieu de les subordonner tous aux bons int�
 Les annonces des cahiers sont gratuites. Nous annonçons à nos abonnés les articles de journaux et de revues
 et les volumes qui peuvent devenir pour eux, ou pour
 certains d'entre eux, des moyens de travail et de culture, sans demander aux éditeurs ni leur avis, ni leur
-— Sur les annonces des cahiers publiées dans les trois premières séries des cahiers, se référer au Sixième cahier de la quatrième série, cahier de courrier, inventaire des cahiers, en forme de catalogue, un cahier de jz pages, un franc Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce douzième cahier le mardi i y février iqo3. Le Gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Sup.esnes (E. Païen, administrateur), 9, rue du Pont. — 7181 ;
+— finance.
+
+Sur les annonces des cahiers publiées dans les trois premières séries des cahiers, se référer au Sixième cahier de la quatrième série, cahier de courrier, inventaire des cahiers, en forme de catalogue, un cahier de jz pages, un franc Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce douzième cahier le mardi i y février iqo3. Le Gérant: Charles Péguy Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Sup.esnes (E. Païen, administrateur), 9, rue du Pont. — 7181 ;
 premières séries des cahiers, se référer au
 Sixième cahier de la quatrième série, cahier de
 courrier, inventaire des cahiers, en forme de catalogue, un cahier de 72 pages, un franc

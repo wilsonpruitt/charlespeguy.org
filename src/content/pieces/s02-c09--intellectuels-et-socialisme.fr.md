@@ -197,6 +197,8 @@ cordialement.
 
 M. [p. 21] Charles Guieysse nous écrit:
 
+Mon cher Péguy
+
 J'admets bien volontiers les conclusions de la Causerie de Lagardelle, dans leur ensemble: un intellectuel doit mettre son savoir, sa puissance de pensée au
 
 service du prolétariat. Mais, aux précautions que les
@@ -281,7 +283,8 @@ rendre compte de ses actes à un groupe d'actionnaires, se trouvera responsable 
 [p. 25] considérables, quels seront ses droits? quels seront
 Les droits et les devoirs des employés et ouvriers? Gomment seront désignés les chefs techniques, les
 directeurs capables? quelles sanctions, morales ou
-légales, existeront pour réaliser les droits et les
+légales, existeront pour réaliser les droits et les devoirs?
+
 Il y a là un ensemble de problèmes qui doit préoccuper les socialistes autant que la socialisation des
 moyens de production; il faut arriver à une transformation des lois morales du travail, et elle est
 plus difficile peut-être à obtenir que le changement
@@ -496,8 +499,7 @@ la classe ouvrière; il me semble qu'ainsi je dis que,
 non seulement ils ne sont plus des aristocrates,
 mais encore que c'est librement, par conscience de
 leur vraie dignité, qu'ils rendent des services aux
-ouvriers, qu'ils les instruisent, qu'ils les aident
-s''éduquer.
+ouvriers, qu'ils les instruisent, qu'ils les aident à s''éduquer.
 Et c'est parce que cette pénétration sera libre,
 c'est parce que les liens d'amitié s'établiront librement et pourront se rompre sans haines, c'est parce
 que, dans le domaine intellectuel, les hommes inégaux de valeur ne se hiérarchisent pourtant pas,

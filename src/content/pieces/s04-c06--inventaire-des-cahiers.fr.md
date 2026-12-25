@@ -29,13 +29,12 @@ marchandes suivantes :
 MATÉRIEL ET FRAIS GÉNÉRAUX
 Deux lampes;
 un bougeoir;
-une table de 1 mètre 26 o mêtre
-une table de 2 mètres 20 o mètre
-quatre tréteaux ;
+une table de 1 mètre 26 o mêtre 76 une table de 2 mètres 20 X o mètre 70 quatre tréteaux ;
 une glace;
 une armoire;
 un appareil complet de cyclostyle;
-un cachet;
+
+deux composteurs, caractères cuivre un cachet;
 un timbre dateur;
 sept timbres en caoutchouc, divers ;
 un pot à colle et quatre pinceaux plats;
@@ -54,7 +53,7 @@ un petit dictionnaire Larousse;
 un annuaire des communes;
 papier d'emballage, lisse et ondulé;
 26 mètres 42 de planche à o mètre 32 de largeur;
-23 mètres de planche à o mètre 47 de largeur;
+23 mètres 50 de planche à o mètre 47 de largeur;
 30 mètres 55 de planche à o mètre 54 de largeur;
 11 mètres de planche à o mètre 62 de largeur;
 8 mètres 88 de planche à o mètre 63 de largeur;
@@ -72,7 +71,8 @@ un marteau;
 une paire de tenailles;
 un mètre pliant;
 un colle-timbres:;
-six mois de loyer payé d'avance;;
+
+écritoires six mois de loyer payé d'avance;;
 Bien que ces installations nous aient coûté un assez
 bon prix à établir, il est sage de ne les compter que
 pour mémoire
@@ -121,7 +121,7 @@ d'Art dramatique, achevé d'imprimer le premier août
 
 les 28 derniers exemplaires, à trois francs,
 
-francs Romain Rolland. — Le Triomphe de la Raison,
+84 francs Romain Rolland. — Le Triomphe de la Raison,
 drame en trois actes, représenté pour la première fois
 à Paris, sur le théâtre de l'Œuvre, le 21 juin 1899,
 épigraphe: Instituons une fête plus touchante, la fête
@@ -135,11 +135,12 @@ les 17 derniers exemplaires, à trois francs,
 Romain Rolland. — Les Loups, trois actes, représenté pour la première fois au théâtre de l'Œuvre, le
 18 mai 1898, sous le titre de Morituri, épigraphe
 
-[p. 9] homo homini lupus, la scène à Mayence en
-éditions de Georges Bellais, un beau volume grand
+[p. 9] homo homini lupus, la scène à Mayence en 1793, éditions de Georges Bellais, un beau volume grand
 octavo, carré, de 128 pages, avec une lithographie
 de HENRY DE GRoUx, fini d'écrire à Paris fin mars 1898,
 fini d'imprimer en octobre 1898,
+
+781 exemplaires, à trois francs cinquante, 1.535 francs
 
 JEAN JAURÈS. — Action Socialiste, première série,
 
@@ -160,9 +161,7 @@ La Jeunesse pensante et le Peuple;
 
 L'Idéal de Justice;
 
-L'esprit des paysans;
-
-La réforme du baccalauréat;
+L'esprit des paysans; Les Universités régionales La réforme du baccalauréat;
 
 L'action cléricale et l'Enseignement;
 
@@ -186,9 +185,10 @@ Le Socialisme et les Peuples:
 La
 Paix; Les Alliances européennes ;
 Les Écoles militaires;
-Loi militaire égale pour tous;
+La Loi militaire égale pour tous;
 En revenant du régiment;
 Paix et revanche;
+Un discours de M. de Bismarck;
 La Démocratie française en Europe;
 Nos camarades les socialistes allemands;
 La Conférence de Berlin;
@@ -207,15 +207,12 @@ La guerre hispano-américaine;
 Fashoda, l'Angleterre et la paix;
 L'action internationale;
 
-[p. 11] Premier cahier, du 5 janvier 1900, un cahier de
-
-Lettre du Provincial;
+[p. 11] Premier cahier, du 5 janvier 1900, un cahier de 144 pages Lettre du Provincial;
 Réponse au Provincial;
 
 Le « Triomphe de la République
 
-L'affaire Liebknecht: un incident au premier congrès
-Liebknecht: compte rendu officiel de cet incident;
+L'affaire Liebknecht: un incident au premier congrès socialiste national, mardi 5 décembre 1899, à bas Liebknecht: compte rendu officiel de cet incident;
 documents: une lettre adressée par Liebknecht au
 directeur de la revue die Fackel, supplément à
 « Affaire traduction de ces trois articles; la traduction de ces articles dans l'Action française, numéro
@@ -246,16 +243,13 @@ de l'Aurore; départ de M. Clemenceau; l'affaire Zola,
 lettres de Zola au général de Gallifet et à M. Waldeck-Rousseau, la réponse de M. Waldeck-Rousseau; la
 ligue des Droits de l'Homme: la grâce de Liard-Courtois, la ligue des Droits de l'Homme et les massacres d'Arménie; de l'affaire Dreyfus, une assignation
 du colonel Picquart, une lettre de Philippe, duc
-d'Orléans, au duc de Luynes, Dampierre, de Kis-Jenoë,
-Populaire contre les courses de taureaux;
+d'Orléans, au duc de Luynes, Dampierre, de Kis-Jenoë, 6 décembre, 9 heures matin; contre les barbares, union Populaire contre les courses de taureaux;
 cahier marqué un franc cinquante; en dehors des
 collections complètes il n'en reste que
 
 24 exemplaires, à dix francs, 240 francs
 
-[p. 13] Deuxième cahier, du 20 Janvier 1900, un cahier de
-
-Du second Provincial ;
+[p. 13] Deuxième cahier, du 20 Janvier 1900, un cahier de 144 pages Du second Provincial ;
 
 Réponse provisoire;
 
@@ -312,9 +306,7 @@ collections complètes il n'en reste que
 
 14 exemplaires, à douze francs, 168 francs
 
-[p. 15] Troisième cahier, du 5 février 1900, un cahier de
-
-Pour et contre le socialisme: la liberté par l'étude,
+[p. 15] Troisième cahier, du 5 février 1900, un cahier de 144 pages Pour et contre le socialisme: la liberté par l'étude,
 
 discours prononcé par Anatole France à l'inauguration
 de l'Émancipation, université populaire du quinzième
@@ -396,9 +388,7 @@ collections complètes il n'en reste que
 
 Inventaire des cahiers
 
-[p. 18] Quatrième cahier, du 20 février 1900, un cahier de
-
-De la grippe;
+[p. 18] Quatrième cahier, du 20 février 1900, un cahier de 72 pages De la grippe;
 
 La préparation du congrès socialiste national, suite:
 Fédération des Travailleurs Socialistes de France,
@@ -449,8 +439,7 @@ portant modification de la loi du 2 novembre 1892 sur
 
 [p. 20] le travail des enfants, des filles mineures et des femmes
 dans les établissements industriels; fin de la séance du
-officiel; amendement Lemire; le texte; amendement des
-amendement Walter ; amendement Dejeante;
+officiel; amendement Lemire; le texte; amendement des Retours; amendement Walter ; amendement Dejeante;
 amendement Cadenat; amendement Colliard; amendement Dron; amendement Walter; sur l'article premier; sur l'article deux; sur l'ensemble; détail des
 scrutins pour les députés socialistes;
 
@@ -459,16 +448,13 @@ complètes il n'en reste que
 
 14 exemplaires, à huit francs, 112 francs
 
-Cinquième cahier, du 5 mars 1900, un cahier de
-
-La Consultation internationale ouverte à la Petite
+Cinquième cahier, du 5 mars 1900, un cahier de 72 pages La Consultation internationale ouverte à la Petite
 République sur l'affaire Dreyfus et le cas Millerand:
 une lettre du citoyen Anseele, député à la Chambre
 belge, datée de Gand, 14 juillet 99, chambre des représentants, adressée mon cher Millerand, dans la Petite
 République du jeudi 20 juillet; dans la même Petite
 République une citation du Vorwaerts et une citation
-de l'Avanti: dans la Petite République du mercredi
-une lettre de Hyndman, secrétaire général de la Social-Democratic-Federation, datée de London, 17 juillet
+de l'Avanti: dans la Petite République du mercredi 19, une lettre de Hyndman, secrétaire général de la Social-Democratic-Federation, datée de London, 17 juillet
 1899, adressée mon cher Gérault-Richard; une lettre
 d'un démocrate italien, D'' Napoléon Colajanni, député
 au Parlement italien, datée de Rome, le 27 juin 1899,
@@ -527,17 +513,13 @@ complètes, il n'en reste que
 
 14 exemplaires, à huit francs, 112 francs
 
-Sixième cahier, du 20 mars 1900, un cahier de
-
-De la grippe; inclus Prolétariat et science, allocution
+Sixième cahier, du 20 mars 1900, un cahier de 72 pages De la grippe; inclus Prolétariat et science, allocution
 d'Anatole France, prononcée le dimanche 4 mars pour
 
 [p. 23] la fête inaugurale de l'Université populaire le Réveil des
 premier et deuxième arrondissements, texte emprunté
 à la Petite République datée du mardi 6 mars; et dans
-la même Petite République un article de Jaurès,
-
-La Consultation internationale ouverte à la Petite
+la même Petite République un article de Jaurès, Universités populaires La Consultation internationale ouverte à la Petite
 République sur l'Affaire Dreyfus et le cas Millerand,
 suite: dans la Petite République du dimanche 22 octobre, notice, réponse de Tom Mann, datée de Londres,
 septembre 1899, adressée chers camarades ; notice,
@@ -595,8 +577,7 @@ complètes, il n'en reste que
 9 exemplaires, à neuf francs, 81 francs
 
 [p. 25] Huitième cahier, du 20 avril 1900, un cahier de
-72 pages, bon à tirer du mardi 24 avril et du samedi
-mai :
+72 pages, bon à tirer du mardi 24 avril et du samedi 5 mai :
 
 Première annonce, groupe des Étudiants collectivistes
 de Paris;
@@ -607,9 +588,7 @@ Deuxième annonce, conférence de Jean Jaurès sur
 l'Art; l'Unité de l'Art, allocution prononcée par
 Anatole France à la représentation du Théâtre-Civique
 donnée à la Porte-Saint-Martin le vendredi 13 avril 1900,
-texte emprunté à la Petite République datée du
-
-La Consultation internationale ouverte à la Petite
+texte emprunté à la Petite République datée du dimanche 15 La Consultation internationale ouverte à la Petite
 République sur l'affaire Dreyfus et le cas Millerand,
 suite: dans le Socialiste daté dimanche 20-27 août 1899,
 une lettre de Liebknecht adressée mes chers amis:
@@ -653,8 +632,7 @@ Dixième cahier, du 20 mai 1900, un cahier de
 80 pages, bon à tirer du lundi 11 et du mardi 12 juin:
 
 Communications; dont une rectification du citoyen
-Rubanovitch, datée de Paris, le 18 mai 1900, adressée
-de la conférence Lafargue;
+Rubanovitch, datée de Paris, le 18 mai 1900, adressée monsieur, afférente au compte rendu sténographique de la conférence Lafargue;
 
 Les Petits Teigneux, documents sur l'attitude prise
 par le Parti Ouvrier Français envers les Universités
@@ -826,11 +804,12 @@ Danton, trois actes de Romain Rolland, datés de
 le 29 décembre 1900, par le Cercle des Escholiers, et le
 30 décembre 1900, par le Théâtre Civique; la même
 pièce épuisée dans les éditions de la revue d'Art
-dramatique; aux cahiers fini d'imprimer le samedi
-février 1901 ;
+dramatique; aux cahiers fini d'imprimer le samedi 9 février 1901 ;
 
 cahier marqué trois francs; en dehors des collections
 complètes, il en reste
+
+82 exemplaires, à trois francs, 147 francs
 
 Septième cahier de la deuxième série, un cahier de
 72 pages, bon à tirer du samedi 2 mars 1901;
@@ -852,7 +831,9 @@ complètes, il n'en reste aucun exemplaire;
 Huitième cahier de la deuxième série, un cahier de
 108 pages, bon à tirer du jeudi 28 février, fini d'imprimer du samedi 2 mars 1901:
 
-— Bacchus, drame en trois actes;
+—
+
+Lionel Landry. Bacchus, drame en trois actes;
 
 Inventaire des cahiers
 
@@ -876,6 +857,8 @@ cahier marqué un franc: en dehors des collections
 complètes, il n'en reste que
 
 du même, sans couverture,
+
+22 exemplaires, à 3 francs, 66 francs
 
 Dixième cahier de la deuxième série, un cahier de
 72 pages, bon à tirer du jeudi 4 avril 1901:
@@ -901,6 +884,8 @@ Les Journaux pour tous;
 La Propagande socialiste;
 
 Société des Visiteurs;
+
+Le Mouvement Socialiste;
 
 La Revue d'Art dramatique ;
 
@@ -1043,7 +1028,7 @@ dans le Journal officiel du mercredi 3 juillet;
 
 Jean Jaurès, Vérité, un article dans la Petite République du jeudi 11 courant;
 
-Attentats dans l'Yonne: qu'il ne faut jamais se
+Daniel Delafarge, M. Brunetière historien Attentats dans l'Yonne: qu'il ne faut jamais se
 brouiller avec son curé; en avril 1900, la Fédération
 socialiste de l'Yonne fit paraître à Sens un organe hebdomadaire: Le Travailleur Socialiste: l'Archiprêtre et
 les conscrits, article du Sans-Patrie dans le Travailleur, novembre 1900; l'archiprêtre et les conscrits,
@@ -1159,9 +1144,7 @@ rieure; le cercle et
 
 L'avenir des U. P.;
 
-au commencement du même cahier, Charles Péguy,
-
-cahier marqué un franc; en dehors des collections
+au commencement du même cahier, Charles Péguy, vraiment vrai cahier marqué un franc; en dehors des collections
 complètes, il en reste
 
 200 exemplaires, à un franc, 120 francs
@@ -1226,6 +1209,8 @@ l'édition Ollendorf;
 
 volume marqué trois francs cinquante ; -
 
+20 exemplaires, à trois francs, 40 francs
+
 Cinquième cahier de la troisième série, un cahier de
 72 pages, bon à tirer du jeudi 19 décembre 1901:
 
@@ -1237,7 +1222,7 @@ Chine; au conseil général de l'Yonne; à quoi servent
 les armées permanentes; deux cas de refus de service
 militaire en Hollande;
 
-cahier marqué un franc; en dehors des collections
+Charles Péguy, lettre à M. Charles Guieysse cahier marqué un franc; en dehors des collections
 complètes, il en reste
 
 449 exemplaires, à un franc, 269 francs
@@ -1251,13 +1236,10 @@ l'avons fait reproduire à trois cents exemplaires. Nous
 la vendons deux francs. Il nous en reste
 
 Sixième cahier de la troisième série, un cahier de
-72 pages, bon à tirer du samedi 28 décembre
-
-JEAN HuGuEs. — La Grève, trois actes, pièce représentée pour la première fois le samedi 3 novembre 1900,
+72 pages, bon à tirer du samedi 28 décembre 1901 JEAN HuGuEs. — La Grève, trois actes, pièce représentée pour la première fois le samedi 3 novembre 1900,
 sur la scène de l'Émancipation, Université populaire du
 quinzième arrondissement, datée de Paris, août 1900;
-les rôles ont tous été tenus par des ouvriers; dédiée
-l'ouvrier Jean Allemane;
+les rôles ont tous été tenus par des ouvriers; dédiée à l'ouvrier Jean Allemane;
 
 dans le même cahier, introduction du gérant;
 
@@ -1274,6 +1256,8 @@ camarade :
 
 cahier marqué un franc; en dehors des collections
 complètes, il en reste
+
+465 exemplaires, à i franc, 279 francs
 
 Septième cahier de la troisième série, un cahier de
 72 pages, bon à tirer du jeudi 16 janvier 1902:
@@ -1319,9 +1303,8 @@ Inventaire des cahiers
 [p. 48] Neuvième cahier de la troisième série, un cahier
 de 36 pages, papier fort, bon à tirer du samedi
 22 février, fini d'imprimer du mardi 25 février 1902: Tolstoï. — Une lettre inédite, adressée à Romain
-Rolland, datée du octobre 1887, adressée à monsieur
-Romain Rolland, écrite en français, signée Léon
-une introduction de Romain Rolland;
+Rolland, datée du 4 octobre 1887, y, adressée à monsieur
+Romain Rolland, écrite en français, signée Léon Tolstoy une introduction de Romain Rolland;
 un avertissement de Charles Péguy, daté de Paris,
 samedi 22 février igo2; cahier marqué un franc; en dehors des collections
 complètes, il en reste
@@ -1382,8 +1365,7 @@ théâtre de la Renaissance-Gémier, le 21 mars 1902;
 dédiée au peuple de Paris; en épigraphe: Pour qu'une
 
 Inventaire des cahiers
-[p. 50] nation soit libre, il suffit qu'elle le veuille, La Fayette,
-juillet 1789; fini d'écrire à Paris en juin 1901;
+[p. 50] nation soit libre, il suffit qu'elle le veuille, La Fayette, II juillet 1789; fini d'écrire à Paris en juin 1901;
 cahier marqué trois francs cinquante; en dehors des
 collections complètes, il en reste
 
@@ -1419,8 +1401,7 @@ de 72 pages, bon à tirer du mardi 22 avril 1902:;
 
 Une citation; du Mouvement Socialiste, numéro
 
-[p. 51] du samedi 15 février 1902, sous la signature de
-Vliegen, Amsterdam, premier février 1902,
+[p. 51] du samedi 15 février 1902, sous la signature de M. W.-H. Vliegen, Amsterdam, premier février 1902,
 Etranger, Hollande, le Ministère et le militarisme;
 commentaires; citations de Jaurès, Action Socialiste;
 
@@ -1438,7 +1419,7 @@ Quinzième cahier de la troisième série, un cahier de
 72 pages, bon à tirer du mardi 29 avril, fini d'imprimer
 du jeudi premier mai 1902 pour la première édition:
 
-La liberté par l'étude. discours prononcé par Anatole
+Anatole France. — Cahiers de la Quinzaine La liberté par l'étude. discours prononcé par Anatole
 France à l'inauguration de l'Emancipation, université
 populaire du quinzième arrondissement, texte reproduit d'après les journaux du jeudi 23 novembre 1899;
 
@@ -1511,11 +1492,9 @@ de 52 pages, bon à tirer du mardi 3 juin 1902:
 
 Cahier de courriers:
 
-Félicien Challaye, impressions sur la vie japonaise;
+Félicien Challaye, impressions sur la vie japonaise; envoi du Il mai 1902
 
-[p. 53] Edmond Bernus, la Russie vue de la Vistule, histoire
-
-Jean Deck, courrier de Finlande; en particulier sur
+[p. 53] Edmond Bernus, la Russie vue de la Vistule, histoire de 1895 Jean Deck, courrier de Finlande; en particulier sur
 les troubles des 17 et 18 avril 1902;
 
 Bernard-Lazare, une lettre adressée à monsieur Th.
@@ -1539,7 +1518,7 @@ d'Urbain Gohier, datée de Paris, 11 avril 1902, adressée mon cher Vaughan, por
 ensuite inclus la démission de M. B. Guinaudeau, datée
 de Paris, le 11 avril 1902, adressée mon cher Vaughan; dans la Raison datée du dimanche 13 avril
 M. Gohier avait publié un long article d'intérêt général,
-intitulé Bilan; une note, Gohier et « Aurore », dans
+intitulé Bilan; une note, Gohier et « ce Aurore », dans
 la Raison datée du dimanche 20 avril, sous la rubrique les actes; une réponse de M. Gohier; dans la Raison datée du dimanche 25 mai, M. Gohier a publié un
 
 [p. 54] article intitulé larmes d'assassins; post-scriptum de cet
@@ -1574,18 +1553,16 @@ cordial, André Morizet ;
 Morizet; numéro 73, du samedi 4 janvier 1902; numéro
 75, du samedi 18 janvier 1902; numéro 78, du samedi
 8 février 1902; numéro 80, du samedi 22 février 1902;
-numéro 81, du samedi premier mars 1902; numéro
-du samedi 29 mars 1902; numéro 87, du samedi
+numéro 81, du samedi premier mars 1902; numéro 85, du samedi 29 mars 1902; numéro 87, du samedi
 Socialiste de France, Unité Socialiste Révolutionnaire,
 lettre du même, parvenue le 31 mai, même en-tête que
 la première, intitulée fiche rectificative à joindre au
 dossier du Mouvement Socialiste (lettre de l'inculpé
 Morizet) ; commentaires ;
 
-René Salomé, courrier de Belgique: grève dite générale d'avril dernier; choses vues, documents; daté jeudi 10 avril, vendredi 11, samedi 12, dimanche 13, lundi 14, mardi 15, du mercredi 16 au vendredi
-envoi du 3 juin;
+René Salomé, courrier de Belgique: grève dite générale d'avril dernier; choses vues, documents; daté jeudi 10 avril, vendredi 11, samedi 12, dimanche 13, lundi 14, mardi 15, du mercredi 16 au vendredi 18 envoi du 3 juin;
 
-cahier marqué un franc; en dehors des collections
+Editions d'art Edouard Pelletan, 125, boulevard Saint-Germain, Paris cahier marqué un franc; en dehors des collections
 complètes, il en reste
 
 597 exemplaires, à un franc, 358 francs
@@ -1605,10 +1582,9 @@ massacres proprement dits: Zeïtoun et Sassoun;
 
 Arguments opposés aux défenseurs des Arméniens:
 a)les Arméniens ne méritent aucun intérêt, c'est un peuple
-de changeurs et d'intermédiaires indélicats; nulle
-part en Turquie les Arméniens ne forment la majorité;
-le mouvement arménien est dirigé par les Anglais, —
-ou par les Russes; au reste les Arméniens se laissent
+de changeurs et d'intermédiaires indélicats; b) nulle
+part en Turquie les Arméniens ne forment la majorité; c) le mouvement arménien est dirigé par les Anglais, —
+ou par les Russes; d) au reste les Arméniens se laissent
 égorger comme des moutons et sont incapables d'énergie; enfin une intervention en leur faveur est impossible et amènerait la guerre européenne; réfutation de
 ces arguments; où inclus expédition de Khannazor, coup
 de main d'Antranik, pendaison d'Andrinople;
@@ -1624,8 +1600,7 @@ contrôle; réparations à accorder aux Arméniens, victimes des événements du
 de la Turquie d'Asie;
 
 Projet de réformes administratives à introduire dans
-les provinces arméniennes, vilayets actuels d'Erzeroum,
-mutessarifs ; kaïmakams; cercles communaux (nahiés);
+les provinces arméniennes, vilayets actuels d'Erzeroum, Bitlis, Van, Sivas, Mamouret-ul-Aziz, Diarbékir; valis mutessarifs ; kaïmakams; cercles communaux (nahiés);
 police ; gendarmerie ; prisons ; comité d'enquête
 
 [p. 57] minaire; contrôle des Kurdes; cavalerie hamidié; question des titres de propriété; la perception des dîmes;
@@ -1633,9 +1608,7 @@ police ; gendarmerie ; prisons ; comité d'enquête
 de Kimberley, Constantinople, 9 mai 1895, du Blue
 Book, numéro 1, février 1896, numéro 42; le comte
 
-de Montebello à M. Hanotaux, Saint-Pétersbourg, le.
-
-Projet minimum de réformes pour l'Arménie turque,
+de Montebello à M. Hanotaux, Saint-Pétersbourg, le. 10 mai 1895, Livre Jaune, 1897, numéro 55 Projet minimum de réformes pour l'Arménie turque,
 sur la base du mémorandum du 11 mai 1895, élaboré par
 le parti droschakiste, remis le 13 septembre 1901 par
 M. Pierre Quillard à M. Delcassé, ministre des affaires
@@ -1646,7 +1619,7 @@ circulaire du comité hentchakiste aux ambassadeurs,
 européens, datée de Constantinople le 16/28 septembre 1895, adressée Excellence, signée Comité organisateur (sceau de la Société Hentchakiste), Blue Book,
 pièce annexe numéro 1 au numéro 50; pétition du comité
 hentchakiste, datée de Constantinople, le 30 septembre 1895, Blue Book, pièce annexe numéro 2 au
-numéro; note des ambassades, Blue Book, pièce
+numéro; 50 note des ambassades, Blue Book, pièce
 
 Affaire de la banque ottomane,mercredi 14/26 août 1896;
 récit d'un témoin, signé Manasküitch; lettre circulaire du
@@ -1663,15 +1636,14 @@ révolutionnaire arménien au chargé d'affaires français,
 (les représentants du Comité Central de Constantinople
 de la Fédération Révolutionnaire Arménienne dite
 « Dachnaktzoutioun »), cinq signatures arméniennes,
-Blue Book, Turkey, numéro 1, 1897, pièce annexe numéro 3 au numéro manifeste de Tigrane Yergate,
+Blue Book, Turkey, numéro 1, 1897, pièce annexe numéro 3 au numéro 35, manifeste de Tigrane Yergate,
 copie conforme à l'original du manifeste de Tigrane
 Yergate, transmis à monsieur Paul Cambon, ambassadeur de France, et à tous les ambassadeurs accrédités
 auprès du gouvernement ottoman à Constantinople, au
 lendemain des massacres survenus dans la capitale les
 26 et 27 août 1896, signé La nation arménienne, daté de
 Constantinople, 7 septembre 1896: notes collectives des
-Ambassades, présentée le 27 août par le premier drogman de l'ambassade d'Autriche au nom des représentants des Grandes Puissances, Blue Book, Turkey,
-deuxième note collective des Ambassades, le 31 août
+Ambassades, présentée le 27 août par le premier drogman de l'ambassade d'Autriche au nom des représentants des Grandes Puissances, Blue Book, Turkey, numéro i, 1897, pièce annexe numéro i au numéro 26 deuxième note collective des Ambassades, le 31 août
 
 Annonces du Pro Armenia: comité de rédaction;
 rédacteur en chef Pierre Quillard; secrétaire de la
@@ -1683,8 +1655,7 @@ Bruxelles pour la seconde ou la troisième semaine de
 juillet; formule d'adhésion au congrès; citations du Pro
 Armenia, numéro 1, première année, 25 novembre 1900;
 
-[p. 59] numéro 2, première année, 10 décembre 1900; numéro
-première année, 25 décembre 1900; la presse des opprimés, liste des principaux journaux arméniens, jeunes-turcs, macédoniens, arabes, albanais, kurdes: bibliographie sommaire des principaux ouvrages concernant
+[p. 59] numéro 2, première année, 10 décembre 1900; numéro 3, première année, 25 décembre 1900; la presse des opprimés, liste des principaux journaux arméniens, jeunes-turcs, macédoniens, arabes, albanais, kurdes: bibliographie sommaire des principaux ouvrages concernant
 la question arménienne;
 
 cahier marqué trois francs; en dehors des collections
@@ -1708,9 +1679,7 @@ de mai 1901 ;
 
 Angoulême, 7 avril 1901, Jules Delvaille, président du
 comité de l'U. P., professeur de philosophie au lycée,
-fondée et organisée dans le courant du mois de novembre
-
-Annecy, la Solidarité, 6 avril 1901, G. Martin;
+fondée et organisée dans le courant du mois de novembre 1900 Annecy, la Solidarité, 6 avril 1901, G. Martin;
 
 Inventaire des cahiers
 
@@ -1738,9 +1707,7 @@ L. Laporte, bibliothécaire ;
 
 Le Cateau, réunion en décembre dernier, cours ouverts
 
-Le
-
-janvier ;
+Le 10 janvier ;
 Le Mans, inaugurée le 31 octobre 1900;
 
 Lisieux, fondée le 20 novembre 1900;
@@ -1783,7 +1750,7 @@ Saint-Quentin, a Mutualité intellectuelle ;
 Tarbes, 9 septembre 1901, née vers la fin de 1900,
 E. Récéjac, professeur de philosophie au lycée;
 
-comité formé, première conférence quelques jours
+Toulon, 30 avril 1901, vœu émis eu septembre 1900, comité formé, première conférence quelques jours
 
 [p. 62] après, l'Aurore, au début de 1901 l'Union, l'Émancipation sociale se forme au Mourillon, vu Le président
 Henri Guinard, ancien conseiller municipal, ouvrier mécanicien ;
@@ -1859,9 +1826,8 @@ Notes bibliographiques; généralités; le conflit finlandais;
 
 Introduction :
 
-Conquête de la Finlande;
-
-De 1890 à 1898; les premières tentatives contre la constitution finlandaise;
+Conquête de la Finlande; La Finlande jusqu'en 1890;
+La Question finlandaise De 1890 à 1898; les premières tentatives contre la constitution finlandaise;
 
 La question militaire; le manifeste de février 1899;
 
@@ -1871,7 +1837,7 @@ La diète de 1899 ;
 
 L'administration intérieure de 1898 à 1900;
 
-1901; la loi militaire de 1907;
+Les manifestes de 1900; l'administration en 1900 et 1901; la loi militaire de 1907;
 
 a). — La restriction de la liberté de la presse et de
 réunion ;
@@ -1884,11 +1850,12 @@ d). — La suppression des timbres-poste finlandais;
 
 : La résistance à la loi militaire; l'appel de 1902;
 Les derniers événements; les questions prochaines;
-la question scolaire;
+
+a) la question scolaire;
 
 [p. 65] la question douanière;
 
-la réforme de la diète;
+c) la réforme de la diète;
 
 d) autres questions ;
 
@@ -1900,8 +1867,7 @@ du jeudi 31 juillet 1902; un commentaire à cette circulaire;
 
 Pour et contre les congrégations, dossier: un appel
 du Comité catholique pour la défense du droit, daté de
-Paris, 21 juillet, publié par les journaux du mardi
-signé pour le Comité L. Chaine, J. Quincampoix, Paul
+Paris, 21 juillet, publié par les journaux du mardi 22, signé pour le Comité L. Chaine, J. Quincampoix, Paul
 Viollet, membre de l'Institut; une lettre de M. René
 Goblet, adressée monsieur le directeur de l'Éclair, dans
 l'Éclair du jeudi 24 juillet; une lettre de M. Goblet au
@@ -1933,9 +1899,7 @@ collections complètes, il en reste
 
 123 exemplaires, à trois francs cinquante, 208 francs
 
-De la troisième série complète, il nous reste
-
-collections ;
+De la troisième série complète, il nous reste 248 collections ;
 
 du premier août au 31 décembre 1902 on peut encore
 avoir pour vingt francs les vingt et un cahiers de la troisième série; à partir du premier janvier 1903 la troisième
@@ -1952,6 +1916,8 @@ vingt-et-unième cahiers de la troisième série,
 
 Volumes de librairie en magasin, total des prix forts
 983 francs, valeur en inventaire: 689 francs TOTAL GÉNÉRAL de ces valeurs marchandes au 31 août 1902:
+
+34.955 francs
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
@@ -2003,3 +1969,11 @@ huit heures à onze heures et de une heure à sept heures.
 
 M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction le jeudi soir de deux heures à cinq heures.
+
+Adresser à M. André Bourgeois, administrateur des cahiers, 8, rue delà Sorbonne, Paris, toute la correspondance d'administration et de librairie: abonnements et réabonnements, rectifications et changements d'adresse, cahiers manquants, m.andats, indication de nouveau.x abonnés. N'oublier pas d'indiquer dans la correspondance le numéro de l'abonnement, comme il est inscrit sur l'étiquette, avant le nom..
+
+Adresser à M. Charles Péguy, gérant des cahiers, 8, rue de la Sorbonne, Paris, la correspondance de rédaction et d'institution. Toute correspondance d'administration adressée à M, Péguy peut entraîner pour la réponse un retard considérable.
+
+Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce sixième cahier le jeudi 18 décembre igoj.
+
+Le Gérant: Charles Pkguy Ce cahici' a cli' compose ri lire au taril îles ouvriers syiidiciués Imprimerib ob SoaKsriBS (E. Patkn, admlnlslrateur^ 9. rue du Pont. — &S6t

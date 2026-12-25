@@ -1085,8 +1085,7 @@ L’attente d’une mort plus vivante que vie.
 
 ‌
 
-[p. 87] Nous ne demandons pas que le grain sous la meule  
-Soit jamais replacé dans le cœur de l’épi,  
+[p. 87] Nous ne demandons pas que le grain sous la meule -L 1 Soit jamais replacé dans le cœur de l’épi,  
 Nous ne demandons pas que l’âme errante et seule  
 Soit jamais reposée en un jardin fleuri.  
   

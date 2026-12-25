@@ -68,12 +68,12 @@ membres; chacune est autonome, se donne ses lois,
 s'adapte aux besoins de la région, au degré de culture
 des habitants. Par elles quelque chose se fait en dehors
 de l'État, sans son concours, sans son appui, sans la
-tyrannie aussi d'une autorité centrale qui tend à tout
+tyrannie aussi d'une autorité centrale qui tend à tout uniformiser.
+
 Mais ces groupements multiples, dont chacun jouit
 de sa pleine indépendance, qui semblent s'ignorer, ne
 sont pas, à dire vrai, étrangers les uns aux autres;
-tous se sentent liés par un lien qui, pour être moral,
-lieue ne sont pas fédérées, rattachées à un même organe
+tous se sentent liés par un lien qui, pour être moral, n'en est pas moins fort. Les U. P. de Paris et de la lieue ne sont pas fédérées, rattachées à un même organe
 central qui coordonnerait leur action; mais elles se
 connaissent et librement collaborent: chaque mois À
 où leurs secrétaires se réunissent au siège de la société
@@ -659,7 +659,8 @@ peu des cartes de famille, C'est ainsi que l'U. P. comporte
 aujourd'hui cent quarante cartes personnelles et cent vingt
 cartes de famille. Si l'on compte que la carte de famille
 correspond à au moins trois personnes, on peut dire que
-cinq cents personnes participent tour à tour aux conférences de
+cinq cents personnes participent tour à tour aux conférences de ru. P.
+
 Des conférences suivies ont été organisées; elles ont
 parfaitement réussi, et nous persistons à penser que c'est
 là la méthode qu'il y a lieu d'appliquer généralement dans
@@ -683,8 +684,11 @@ Elles resserrent les liens d'intimité qui unissent tous les
 adhérents.
 Nous n'avons rien à ajouter aux indications données
 dans la notice de l'année dernière en ce qui concerne
-l'organisation et les ressources de
-La Maison commune, XIX° arrondissement à
+l'organisation et les ressources de l'U. P.
+
+Madame W.
+
+La Maison commune, XIX° arrondissement mai 1901
 Notre U. P. doit sa naissance à la collaboration de quelques ouvriers socialistes et de quelques bourgeois du
 « modèle » qu'on a coutume d'appeler désormais des intellectuels.
 Pendant les hésitations et les lenteurs inséparables de
@@ -744,7 +748,9 @@ A la suite d'un incident l'assemblée générale s'est prononcée d'une façon f
 La libre discussion des opinions a créé entre nous une estime mutuelle, et le titre de « camarade ». échangé par
 
 tous, traduit bien la cordialité des relations qui règne dans
-notre
+notre U. T.
+
+Madame T.
 
 [p. 27] Fondation Universitaire de Belleville
 La F.U. B. n'est pas à proprement parler une U. P.:
@@ -910,7 +916,7 @@ que nous y recueillions, ont applaudi l'allocution de
 
 [p. 32] Ernest Lavisse disant, en des paroles que la plupart des
 journaux ont reproduites, la « nécessité d'un progrès vers
-4 un moyen d'y tendre efficacement.
+la justice », et montrant la collaboration à la F. U. B. comme un moyen d'y tendre efficacement.
 de C'était là un précieux encouragement: il en est un
 meilleur encore pour les membres de la F. U. B., c'est de
 se savoir amis, de l'être devenus peu à peu, par le contact
@@ -1045,7 +1051,7 @@ Nous avons actuellement 135 membres ou familles adhérents, dont 50 membres acti
 
 Nos conférences ont lieu deux fois par semaine et sont
 suivies par un public régulier de 30 à camarades. Ce
-nombre monte quelquefois à 60 ou quand les sujets
+nombre monte quelquefois à 60 ou 80 quand les sujets
 
 traités intéressent plus particulièrement notre publie. Sur
 ce nombre nous avons un bon tiers de public féminin.!
@@ -1146,7 +1152,8 @@ du café Moderne, où nous avons, il est vrai, une belle salle;
 Rte cotisations sont fixées à 50 centimes par membre et;
 - pipe mois, ou 75 centimes par famille. "is
 “4 Nous sommes cent vingt inscrits mais nous ne pouvons
-guère compter que sur quatre-vingts pour la régularité du!
+guère compter que sur quatre-vingts pour la régularité du! paiement.
+
 Voilà donc l'état de nos ressources; si elles ne sont pas
 élevées, du moins elles suffisent présentement à couvrir
 nos frais.
@@ -1236,9 +1243,7 @@ de nos concitoyens, en interprétant quelques-unes de ces
 belles poésies qui prédisposent à comprendre et à aimer la
 vie en la voulant rendre meilleure à tous.
 
-[p. 42] PUR Les principales difficultés que rencontrent les
-
-de Paris sont d'ordre budgétaire. Ces mêmes difficultés
+[p. 42] PUR Les principales difficultés que rencontrent les U. P. de Paris sont d'ordre budgétaire. Ces mêmes difficultés
 
 sont moindres dans la banlieue, et beaucoup moindres dans les départements.
 
@@ -1280,9 +1285,10 @@ en ce sens qu'il permet l'accumulation des cotisations en retard, et éloigne ai
 peuvent débourser 2 francs 50 ou 3 francs d'un seul coup.
 La perception de la cotisation peut-elle se faire autrement,
 à domicile par exemple? je ne le crois pas, avec l'organisation actuelle.
-payer un terme, sans un sou en caisse, réaliser la somme
-“He des cotisations arriérées. 1 Le mie
-Cest une précieuse indication qu'on aurait tort de
+
+Pourtant on a vu telle U. P. de banlieue, à la veille de payer un terme, sans un sou en caisse, réaliser la somme
+en quelques jours en établissant la perception à domicile des cotisations arriérées. 1 Le mie
+Cest là une précieuse indication qu'on aurait tort de
 négliger.
 Mais la cotisation à l'U. P. est une dépense qui n'est point
 encore prévue au budget familial. Il me semble bien difficile
@@ -1306,7 +1312,7 @@ fallait faire?
 dont Y'U. P. vivrait matériellement dans l'avenir.
 Il est apparu qu'elle avait à sa disposition un certain
 nombre de moyens. Par exemple: le rattachement de
-7 d'une coopérative par les membres de l'U. P.; l'organisation pr: é Les Universités Populaires 1900-1997
+ru. P. à une coopérative de consommation; la fondation d'une coopérative par les membres de l'U. P.; l'organisation pr: é Les Universités Populaires 1900-1997
 4 [p. 44] de matinées littéraires ou musicales du dimanche, payantes,
 
 et dont le produit serait versé dans la caisse de l'U. P.; en
@@ -1315,7 +1321,8 @@ dernier lieu on a songé à l'augmentation de la cotisation.
 1. de ne crois pas qu'il faille rechercher une solution type
 applicable à toutes les U. P. Ceci a été maintes fois répété
 une U. P. ne ressemble pas à une autre U. P.; qui,
-connaît une U. P., ne connaît pas toutes les
+connaît une U. P., ne connaît pas toutes les U. P.
+
 Une U. P. a pu obtenir d'une coopérative de son quartier, dont certains membres étaient communs aux deux groupements, une subvention annuelle renouvelable, Ce serait
 une grande faute pour cette U. P. si elle tablait ses prévisions budgétaires sur le renouvellement annuel de cette
 subvention. La répartition du boni dans les coopératives est
@@ -1329,7 +1336,7 @@ adhérant à une U. P. qui fonctionnerait au sein même de
 la coopérative, chacun abandonnant à la caisse de l'U.
 sa part de ristourne. Je m'étonne que dans les coopératives,
 où les avis sont si partagés, cette solution n'ait pas encore
-j. Une certaine U. P. s'est constituée au sein même d'une
+été mise en pratique. Une certaine U. P. s'est constituée au sein même d'une
 coopérative; les membres nouveaux ont adhéré aux deux
 associations. La coopérative qui végétait a, de ce fait, considérablement augmenté son chiffre d'affaires. La coopérative reconnaissante abrite l'U. P.; elle tient gracieusement
 un local à la disposition de celle-ci, lui enlevant par cela
@@ -1451,7 +1458,7 @@ ALFORTVILLE et MAISONs-ALFoRT: L'Idée, 6 bis, rue des
 Le ARGENTEUIL: L'U. P., boulevard Héloïse (ancienne
 mairie).
 BEZONS: Fructidor, maison Dubuisson, 7, quai de
-CHARENTON: L'Essor, 29, rue de Paris.
+Seine. CHARENTON: L'Essor, 29, rue de Paris.
 CHOISY-LE-ROI: Éducation mutuelle, 36, rue de Vitry.
 CLICHY: L'U. P., 82, rue de Paris.
 Colombes: L'Avenir, salle de l'Étoile, 41, boulevard de

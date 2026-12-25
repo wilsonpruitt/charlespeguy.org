@@ -12,6 +12,10 @@ Fer.8, rue de la Sorbonne, au rez-de-chaussée
 
 1860-1862
 
+1860-1862
+
+ALIX PAYEN
+
 Mariage d'Alix. — Séjour à Paris. — Un cadre en filigrane.
 
 — « Gaëtana ». — « Le Fils de Giboyer ». — Voyage
@@ -108,7 +112,8 @@ On y respire un air plein de fades sueurs.
 La femme y jette en vain les parfums de sa grâce,
 Cet arôme divin, blanc nuage, s'efface
 Et se perd, englobé dans d'immondes vapeurs.
-Par un jour de pluie, juillet
+Par un jour de pluie, juillet 1861.
+
 Alix à son père (aux bains de Saint-Gervais):
 à.… Nous avons commencé, Suzanne et moi, nos leçons de
 chant avec M. Servais, un vieux monsieur, le plus original
@@ -144,7 +149,7 @@ qui savait déjà la nouvelle. Elle a dit être très contente,
 mais elle avait un peu l'air d'envier mon sort, et répétait
 que j'étais bien jeune.
 Peu de temps avant le mariage d'Alix, mon père
-écrivit de nouveaux vers sur son album: RRÈLSE
+écrivit de nouveaux vers sur son album: A MA FILLE ALIX
 Hélas, comme le temps fuit d'une aile rapide! RAP"
 N'était-ce pas hier qu'elle était tout enfant,
 Et que sa mère et moi suivions d'un œil avide RARE
@@ -184,7 +189,11 @@ n'était pas administrateur.
 
 Alix à sa mère
 
-.… Nous passons, Henri et moi, nos soirées bien gentiment
+.…
+
+Octobre 61.
+
+Nous passons, Henri et moi, nos soirées bien gentiment
 tous les deux au coin du feu, à lire et à travailler en buvant
 notre thé. Nous sommes si bien dans notre petite chambre
 chaude! Nous lisons Les Misérables; je suis contente d'avoir
@@ -268,7 +277,9 @@ conscience. Une si bonne petite fille, qui comprenait si )
 
 vite! Et je trouvais encore à redire! Quand la nombreuse
 
-famille d'Henri sera venue, je ne serai pas si sévère. Le:
+famille d'Henri sera venue, je ne serai pas si sévère. Henri Payen à madame Milliet
+
+30 novembre 61.
 
 … Nous n'avons pas encore commencé à faire des économies et ce mois-ci nous pouvons encore nous permettre
 
@@ -487,8 +498,11 @@ See Et moi aussi me voilà au bout de mon papier. Et le père, Se à
 7 qui s'est amusé à faire un peu enrager sa fille, en souvenir
 des anciennes taquineries dont il était victime, n'a quele
 . temps et l'espace nécessaires pour lui dire qu'il l'aime
-toujours. ACTA HAS
-TKESEE … Il y a deux ans nous étions tous quatre de bon matin
+toujours. F. M.
+
+31 décembre 61.
+
+Lettre d'Alix Chers parents, … Il y a deux ans nous étions tous quatre de bon matin
 auprès de vous, à vous embrasser, à jouir de la joie de
 
 [p. 24] Louise; l'année dernière, il y en avait déjà un de moins, et
@@ -587,7 +601,7 @@ t'aime tendrement.
 
 M. F. Milliet à sa fille Alix
 
-à.… Moi aussi, j'ai reçu des étrennes.. Je trouve ton dessin
+Genève, 3 janvier 1862. Moi aussi, j'ai reçu des étrennes.. Je trouve ton dessin
 
 charmant... Paul nous a donné un conte fantastique qui
 
@@ -681,7 +695,11 @@ quelconque.
 
 Alix Payen à sa mère
 
-.… Je suis toute étonnée et toute ravie de ton projet
+.…
+
+Paris, 3 février 62.
+
+Je suis toute étonnée et toute ravie de ton projet
 d'envoyer Paul à Versailles pour préparer son baccalauréat,
 je pense qu'il y restera longtemps et que je serai de retour
 de Londres pendant son séjour ici.
@@ -703,8 +721,7 @@ M. Payen avait eu l'idée d'envoyer à l'exposition
 universelle de Londres un grand cadre en filigrane et
 émaux formé des écussons des principales nations du
 monde, reliés par des ornements. Au centre une grande
-plaque en émaux cloisonnés représentait la distribution des récompenses. Alix écrivait à ce sujet, le
-février 1862 : .…
+plaque en émaux cloisonnés représentait la distribution des récompenses. Alix écrivait à ce sujet, le 8 février 1862 : .…
 
 M. Payen m'a emmenée l'autre jour à Romainville où
 
@@ -784,7 +801,9 @@ merveille et n'ai nulle envie de tomber malade. D'ailleurs
 je me soignerai bien, afin de pouvoir m''en aller à Genève.
 Alix à sa mère
 Paris, le 16 février
-.… J'attends avec impatience le moment de mon arrivée à
+.… 62.
+
+J'attends avec impatience le moment de mon arrivée à
 Genève. Dans un mois et demi! C'est encore bien long.
 Quand je dis dans six semaines, cela m'a l'air plus près.
 
@@ -806,7 +825,11 @@ parents; mais cela n'a rien d'étonnant; est-ce que tout le
 monde ne vous aime pas? — Si je pouvais donc lui donner
 un fils.
 Alix à sa mère
-.… J'allais oublier de te raconter mon bal de mardi. Voici:
+.…
+
+Samedi 8 mars 62.
+
+J'allais oublier de te raconter mon bal de mardi. Voici:
 d'abord ma toilette: ma robe blanche à pois avec trois
 petits volants tuyautés dans le bas, mon fichu blanc et des
 manches de tulle longues. J'étais coiffée avec deux espèces
@@ -840,7 +863,7 @@ M. Payen m'a parlé de mon voyage à Genève et m'a dit
 que si je voulais ne rester que huit jours, Henri pourrait
 m''accompagner et rester avec moi. Mais huit jours c'est trop
 peu. D'ailleurs j'ai... (parenthèse de l'écriture d'Henri: Je
-suis en train d'embrasser ma femme Je reprends: j'ai la
+suis en train d'embrasser ma femme 7 Je reprends: j'ai la
 
 conviction que nous pourrons le retenir une semaine quand
 il viendra me chercher, tu vois donc que je perdrais beaucoup à accepter.
@@ -927,6 +950,9 @@ cou de la Colonie entière.
 Alix étant allée pendant l'été avec sa mère visiter la
 ferme des Échelles, près de La Ferté-Bernard, écrivait
 à son frère Paul:
+
+Septembre 62.
+
 Ta lettre nous est arrivée drôlement, chez maître Plouse
 (fermier de madame Milliet), par l'entremise de maître
 Bontemps, le violoneux. C'est un jeune gars qui n'est
@@ -959,7 +985,9 @@ brave garçon, nous allons donc le voir!
 Les journaux disent qu'au Mexique la fièvre jaune a complètement cessé. Le général Saragozza est mort. L'armée
 mexicaine ne compte que quinze mille hommes et les
 Français attendent l'arrivée d'un second corps, pour commencer les hostilités. Ce second corps est commandé par le
-général Bazaine. Sais-tu si mon oncle en fait partie? te
+général Bazaine. Sais-tu si mon oncle en fait partie? M. F. Milliet à Alix
+
+2 novembre 62.
 
 Ma chère fille,
 
@@ -1136,7 +1164,7 @@ adaptons, et nous nous transformons incessamment. Le lâche peut
 
 [p. 40] Madame Milliet à sa fille
 
-Louise vient de me tenir une conversation philosophique
+Genève, 2 novembre 62. Louise vient de me tenir une conversation philosophique
 impayable: « D'abord, chère mère, tu vas m'expliquer
 clairement ce que c'est que toujours; ensuite tu Vas
 me dire tout de suite comment Dieu s'est créé lui-même.
@@ -1161,9 +1189,12 @@ que Molière.
 
 [p. 41] ANNEXE AU CHAPITRE 1
 
-Voici la liste des œuvres imprimées ou inédites de Félix
+Voici la liste des œuvres imprimées ou inédites de Félix Milliet:
+
+1. — Poésies
+
 Roman d'Amour. — 1838-1845. — Un volume manuscrit.
-Vers et Chansons. — Le Mans, Monnoyer, 1848. 13 LA
+Vers et Chansons. — Le Mans, Monnoyer, 1848. Chansons. — 1848-1849; 1850-1851. — Deux volumes manuscrits.
 Chansons. — Le Mans, A la Propagande démocratique, 1850. Vie
 Chansons politiques. — 1852-1854. — Un volume manuscrit.
 Chansonnier impérial pour Van de grâce 1853. — Bruxelles et
@@ -1174,6 +1205,9 @@ Sigismond ou la Vie est un songe, opéra en trois actes, tiré de
 Calderon, manuscrit.
 La Tempête, opéra en trois actes et un prologue.
 Almanzor et Zuleima, en trois actes, d'après Henri Heine.:
+
+La Morisque, 1868.
+
 Le Geôlier de soi-même, comédie en quatre actes en vers, d'après
 Calderon, 1869, manuscrit.
 Le Triomphe d'Amour, légende dramatique en deux actes en vers,
@@ -1186,8 +1220,7 @@ Laure d'Arona, feuilleton du Publieateur, 1879. ARE Fe.
 du baccalauréat français, Paul passa trois mois à Versailles dans l'institution Fleury. Séparé pour la première
 fois de sa famille, il s'ennuya profondément:
 Enter écrivait-il, à ren
-PNR; du grec, puis du latin,:
-des mathématiques, de la géographie, de l'histoire, de la ET
+PNR; du grec, puis du latin,: et c'est tout. Le dimanche, M. Fleury me permet de faire des mathématiques, de la géographie, de l'histoire, de la ET
 4 logique, etc... C'est ce qu'il appelle se reposer. Encore,
 si j'étais sûr que dans trois mois tout cela soit fini, je
 me résignerais, mais rien n'est moins certain. Que deviendrai-je, s'il me faut rester ici trois mois de plus Nue
@@ -1248,7 +1281,13 @@ d'impression.
 
 Mon discours latin m'appelle, je te quitte, chère mère.
 
-.… Voici quelque chose de Belles-Lettres qui te réjouira
+.…
+
+Jules Nicole à Paul
+
+Pâquis, 23 mai 1862.
+
+Voici quelque chose de Belles-Lettres qui te réjouira
 : Rœhrich a passé président, Gay est vice-président, Doret
 censeur. (Ces élections avaient pour nous la même importance que s'il se fût agi du salut de la République.) Je ne
 retourne plus aux séances, n'arrivant pas à achever ma
@@ -1390,7 +1429,8 @@ les tuiles brûlantes de ma mansarde. Je suis avec cela tellement aplati que, r�
 [p. 51] passent par la tête, je répondrai une autre fois à ta bonne
 lettre. Arrivant au milieu des repassages, elle m'a aidé et
 soutenu dans bien des moments d'astronomie..
-août.
+
+4 août.
 
 Je reprends une semaine après. J'ai passé quelques jours
 aux Voirons; j'ai vécu de la vie simple des montagnards,
@@ -1515,8 +1555,7 @@ qu'il fit d'une petite fille de sa connaissance. Le contraste
 est singulier et frappant. Il ne l'est pas moins entre le livre
 entier des Premières Poésies et « Le Saule », seul morceau
 convenable qu'elles renferment. Tu le connais sans doute;:
-si tu ne le connais pas, lis-le, et tu feras comme moi, tu le
-souvent. .…
+si tu ne le connais pas, lis-le, et tu feras comme moi, tu le reliras souvent. .…
 
 Je t'avoue que ce n'est pas sans regret que je quitte
 l'Académie, où nous avons vécu ensemble. Je crois bien
@@ -1547,8 +1586,7 @@ auteur très dangereux pour la jeunesse.
 .… J'ai été assez mal reçu jeudi dernier au bureau de la
 Sorbonne. C'était jour de congé, on ne s'inscrivait pas. Il
 m'a donc fallu revenir vendredi, le dernier jour! Il y avait
-une foule énorme. Enfin je suis inscrit sous le numéro
-Sur un pareil nombre de candidats, combien y aura-t-il de:
+une foule énorme. Enfin je suis inscrit sous le numéro 978. Sur un pareil nombre de candidats, combien y aura-t-il de:
 bacheliers? Je subirai l'examen dans un mois. D'ici là,
 j'irai tous les jeudis à Paris pour voir passer les autres. Je
 croyais qu'une fois inscrit, mon inquiétude allait redoubler;
@@ -1562,8 +1600,7 @@ Et Fernand? Avez-vous de ses nouvelles, qu'a-t-il décidé?
 Je te l'avoue, j'aimerais mieux le voir aller à Saumur, et
 pourtant je comprends bien que le Mexique l'attire. De toute
 manière, son avancement semble assuré, et c'est l'essentiel.
-Alix m'a dit qu'elle allait prêter sa traduction de Hermann
-trop longtemps, afin de pouvoir la lire aussi.:
+Alix m'a dit qu'elle allait prêter sa traduction de Hermann et Dorothée à M. Nus. Je souhaite qu'il ne l'accapare pas trop longtemps, afin de pouvoir la lire aussi.:
 Je sors de la Sorbonne. On m'avait dit et répété: « Rien
 de plus facile que cet examen », mais j'ai été désagréablement surpris de la malveillance des examinateurs. Ils posent
 les questions de telle façon qu'ils ont l'air d'avoir pour but
@@ -1697,13 +1734,18 @@ m'ayant reçu bachelier, je les trouvai très intelligents.
 
 [p. 63] Fernand Milliet à son père
 
-.… Je te promets de mettre à profit les bons conseils que
+.…
+
+Constantine, 18 mars 1862.
+
+Je te promets de mettre à profit les bons conseils que
 
 tu me donnes. On parle d'envoyer un escadron au Mexique.
 En ce cas, je demanderais immédiatement à partir, je rendrais plutôt mes galons pour y aller. Ce serait peut-être
 une bêtise, mais c'est une bien belle campagne à faire,
 - M. de Tucé à madame Milliet
-juin 1862. .…
+
+10 juin 1862. .…
 
 Nous sommes en marche depuis le 23 du mois dernier,
 et il nous faudra encore quatre jours pour arriver à Constantine, puis six jours pour nous rendre à Bône.
@@ -1749,7 +1791,9 @@ tout à fait hors ligne, et dont la conversation est des plus
 intéressantes.
 Ton frère et ami.
 Fernand à sa mère
-.… D'un côté, j'aurais de grands avantages en allant à
+.…
+
+Constantine, 14 juin 1862. D'un côté, j'aurais de grands avantages en allant à
 Saumur: d'abord la promesse du colonel de me nommer:
 sous-oflicier dans le courant de l'année, ensuite l'instruction
 que j'acquerrais là, me servirait pendant tout le reste de ma
@@ -1786,7 +1830,8 @@ les oreilles en avant, ses naseaux roses dilatés, son grand
 œil noir bien ouvert. Chevaux et chefs excitaient l'admiration générale, et sans nous vanter, nous pouvons dire que
 les chasseurs d'Afrique sont aussi une troupe d'élite. MUR
 M. de Tucé à madame Milliet
-J'ai reçu ta dépêche (x) trop tard pour faire comprendre
+
+Blidah, 3 août 62. J'ai reçu ta dépêche (x) trop tard pour faire comprendre
 Fernand parmi ceux qui sont désignés pour le Mexique. Il
 verra avec chagrin ses camarades partir sans lui pour cette
 (1) Cédant aux sollicitations de Fernand, mes parents avaient
@@ -1839,7 +1884,8 @@ Mexique.
 Demain je monterai le grand cheval de mon oncle pour
 les courses; nous sommes chargés de maintenir l'ordre
 dans la foule. Il faut songer aussi que les Arabes étant
-réunis au nombre de plus de cinquante mille, pourraient
+réunis au nombre de plus de cinquante mille, pourraient en
+
 bien choisir ce moment Pour se révolter. Tous les riches
 arabes sont campés ici avec leurs chevaux superbement
 harnachés. Si mon père était là, il pourrait voir de bien
@@ -1886,7 +1932,9 @@ pour me libérer de cela. — Je parlerai au major pour ma
 permission, et je suis certain que j'obtiendrai facilement
 quarante jours. .…
 
-Depuis hier Fernand prend avec Paul des leçons d'escrime. Ce grand nigaud n'en avait jamais pris; aussi a-t il
+Madame Milliet à madame Alix Payen
+
+Genève, 27 décembre 62. Depuis hier Fernand prend avec Paul des leçons d'escrime. Ce grand nigaud n'en avait jamais pris; aussi a-t il
 reçu sur le bras un joli coup de sabre dans un duel et je
 
 veux qu'il apprenne ici à manier les armes tant que durera
@@ -1920,7 +1968,7 @@ de moi; il a été si affectueux, si gentil, il m'a dit d'une
 façon si amicale que l'absence l'avait fait apercevoir qu'il
 m'aimait vraiment, profondément, Enfin, j'ai là un frère que
 l'on peut m'envier.
-Fernand à sa sœur Alix se
+Fernand à sa sœur Alix Saumur, 5 octobre 1863.
 .… J'espère être nommé sous-officier à la fin de l'année.
 Lorsque j'irai à Paris, tu me verras avec mon nouveau
 grade. D'ici là, je vais travailler pour réparer le temps
@@ -1995,7 +2043,7 @@ Assurément, l'outrecuidance et l'esprit de contradiction ont leurs dangers; ce 
 une abominable dissertation contre la vieillesse, en
 réponse au de Senectuie de Cicéron qu'on nous faisait
 
-: ‘traduire. J'avais pris pour épigraphe ce mot de Toussenel: « Le vieux est l'ennemi du bien.
+: ‘traduire. J'avais pris pour épigraphe ce mot de Toussenel: « ce Le vieux est l'ennemi du bien.
 
 » A la façon des Précieuses, nous nous amusions
 souvent à écrire les portraits des personnes de notre
@@ -2106,7 +2154,9 @@ nécessité de s'entendre tout d'abord sur le sens des
 mots, et surtout d'entreprendre la recherche sincère de
 la vérité, en se disant bien qu'on ne la connaît pas
 encore. Il commentait le conseil donné par Pascal:
-; « Quand on veut reprendre avec utilité, et montrer
+; «
+
+ce Quand on veut reprendre avec utilité, et montrer
 à un autre qu'il se trompe, il faut observer par quel côté
 il envisage la chose, car elle est vraie ordinairement de
 ce côté-là, et lui avouer cette vérité, mais lui découvrir
@@ -2167,8 +2217,8 @@ demandais si les âmes des fous resteront folles pendant
 persistance du Moi?
 
 Dans la Logique de Port-Royal, je n'étudiai guère
-que deux chapitres véritablement admirables, le chapitre: Des diverses manières de mal raisonner, que
-: l'on appelle sophismes, et le chapitre: Des mauvais
+que deux chapitres véritablement admirables, le chapitre: XIX Des diverses manières de mal raisonner, que
+: l'on appelle sophismes, et le chapitre: xx Des mauvais
 raisonnements que l'on commet dans la vie civile et dans
 les discours ordinaires. — Ce chef-d'œuvre de bon sens
 et de goût mériterait d'être publié à part, à l'usage de
@@ -2263,7 +2313,9 @@ Dieu, ce qui n'aurait ni intelligence ni vertu?
 
 » Les auteurs de la Logique se fâchent et voici leur
 
-« Il est difficile de rien concevoir de plus impertinent
+« réponse emberlificotée:
+
+ce II est difficile de rien concevoir de plus impertinent
 que cette manière de raisonner: Il ne peut y avoir en
 Dieu de vertus semblables-à celles qui sont dans les
 hommes; donc il ne peut y avoir de vertus en Dieu. Et
@@ -2442,7 +2494,7 @@ pitié, qui bousculent ou piétinent parents et amis, et.
 l'innombrable cohorte des ingrats. — L'autre chemin, âpre
 et solitaire, exposé aux ardeurs du soleil, mène vers les
 hauteurs sereines. C'est le sentier de l'étude désintéressée;
-il est peu fréquenté, les faibles refuseront de suivre. —
+il est peu fréquenté, les faibles refuseront de t'y suivre. —
 Choisis-le pourtant..
 Indulgence. — Ceux qui n'ont pas bon estomac se conforment docilement à l'ordonnance du médecin qui leur
 défend le vinaigre. Mais ils n'en veulent pas au vinaigre.
@@ -2662,6 +2714,7 @@ Et Lykos s'en allait éperdu, l'œil humide,
 Plein d'un trouble secret, souriant à demi,
 Mais l'amour l'effrayait et son désir timide
 N'appelait qu'un ami.
+Lykos
 Je voudrais m'appuyer sur l'épaule d'un frère,
 Et sentir sur mon bras sa tête se pencher.
 Nous irions de la vie admirant le mystère,
@@ -2708,6 +2761,7 @@ De cueillir le narcisse au revers des sentiers;
 Il trouvait que l'étude est une chose aride, » Que la raison est froide et la sagesse vide,
 Avec tous ses grands mots et ses rigides lois,!
 Et que l'homme a besoin de sourire parfois.
+Lykos
 Comme un vin généreux le doux printemps m'enivre.
 Nuages, taisez-vous! — Mourir? Moi je veux vivre
 Et vivre pour aimer. Chaque jour le soleil
@@ -2729,12 +2783,14 @@ Allons, jeune homme, il faut revenir sur la terre.
 Entends-tu gazouiller la source au fond des bois?
 A travers les taillis pleins d'ombre et de mystère;
 Elle court en chantant de sa joyeuse voix:
-; Quelqu'un là-bas nous écoute,
+;
+La Source
+Quelqu'un là-bas nous écoute,
 Il faut l'attirer à nous,
 Glou, glou, glou; Glissons, glissons goutte à goutte Sur la mousse et les cailloux,
 Glou, glou, glou.
 Pareille au vent qui frissonne,
-À Flotte dans l'air embaume.
+Une rumeur monotone Flotte dans l'air embaume.
 Cest ma voix, ma voix lointaine,
 Cest la voix de la fontaine,
 Salut, salut, bien-aimé!
@@ -2817,8 +2873,7 @@ Tes lèvres ont la fraîcheur;
 D'un jeune duvêt couverte,
 Ta joue a gardé sa fleur.
 Jette manteaux et tuniques!
-Tes jambes sont, ô Lykos,
-En marbre blanc de Paros.
+Tes jambes sont, ô Lykos, Deux colonnes ioniques En marbre blanc de Paros.
 Bonheur! Je puis, sans contrainte,
 Me jouer dans tes cheveux,
 Je puis, d'une molle étreinte,
@@ -2885,8 +2940,7 @@ Viens à moi, viens à moi, que mon bonheur s'achève!
 Dans mes bras, dans mes bras!
 A moi ton front, tes yeux et ton divin sourire!
 ". Sur ma lèvre ta lèvre et ses baisers de miel!?
-Envolons-nous tous deux, là-haut, là-haut j'aspire,
-enlacé... cœur contre cœur... au ciel !
+Envolons-nous tous deux, là-haut, là-haut j'aspire, Enlaçant, enlacé... cœur contre cœur... au ciel !
 Et Lykos éperdu, se soutenant à peine,
 Se lève; il veut saisir l'étrange vision;
 Il s'élance, il la touche... Oh, désillusion!
@@ -2895,22 +2949,23 @@ CHŒUR DES GRILLONS
 Viens unir leur destinée,
 Et, pour fêter leur bonheur, À
 Nous autres, chantons en chœur
-Vit-on jamais un mari
+Vit-on Hymen, dieu d'hyménée!
+Cricri, cricri.
+Vit -on jamais un mari
 Plus heureux, plus à l'abri?
-Loin de lui l'humeur jalouse!
+Cricri, cricri. Loin de lui l'humeur jalouse!
 Elle est peu tendre l'épouse
 Cri. C'est un vieil arbre pourri,
 Cri, cri, cri.
 Dieu d'hymen, dieu d'hyménée. Viens unir leur destinée,
 Et pour fêter leur bonheur,
-Nous autres, chantons en chœur:
+Nous autres, chantons en chœur: Viens,
+Hymen, dieu d'hyménée!
 L'air abattu, Lykos, dans les taillis épais
 S'en va, le cœur brisé, l'œil perdu dans l'espace,
 Tandis que la grenouille, au fond de son marais,;
 
-[p. 102] Ne me fuis pas, jeune grec!
-
-C'est pour toi que je gazouille
+[p. 102] Ne me fuis pas, jeune grec! Harmonieuse grenouille C'est pour toi que je gazouille
 
 Crois-moi, laisse la sagesse,
 Profite de ta jeunesse!
@@ -2948,7 +3003,7 @@ Tout en me laissant liberté entière de suivre ce que
 j'appelais ma vocation, mes parents n'avaient accepté
 tout d'abord qu'avec regret ma décision de devenir
 peintre; ils savaient trop bien que les talents supérieurs
-sont rares, et que, pour les autres, l'art est bien:
+sont rares, et que, pour les autres, l'art est un bien:
 mauvais métier. J'aurais voulu leur persuader et me
 persuader à moi-même que mon choix était raisonnable, et, cédant à une manie de généralisation trop
 fréquente, je cherchais à justifier mes préférences personnelles, en démontrant la supériorité de l'Art sur la
@@ -3101,9 +3156,11 @@ jours heureux Dose,
 d'une grandeur plus petite que toutes celles que nous pourrions imaginer. Toute grandeur peut être divisée. Nous
 n'avons pas à nous occuper de savoir si vous l'imaginez ou non.
 Il n'y a pas d'atomes.
-! n'y a pas de point mathématique.
+!
+
+Il n'y a pas de point mathématique.
 Il n'y a pas d'Infini, il n'y a que de l'indéfini.
-Les grands ne sont pas ce qu'un vain peuple pense.
+Les grands X ne sont pas ce qu'un vain peuple pense.
 Notre crédulité fait toute leur puissance.
 Point de respect pour les superstitions, fussent-elles
 scientifiques! Haïssons tout ce qui est faux, laid, mauvais
@@ -3210,7 +3267,7 @@ ses yeux se troublent, il travaille toujours; le soir approche, le jour s'obscur
 aimé! Un instant encore et l'œuvre est achevée! » Phidias
 recule. O prodige! Cette fois c'est la statue qui a disparu;
 le dieu seul est resté, le dieu, dans sa grandeur majestueuse et sereine.
-É Il y a une fausse modestie qui est
+LA NUDITE Il y a une fausse modestie qui est
 vanité, une fausse gloire qui est légèreté,
 une fausse grandeur qui est petitesse,
 une fausse vertu qui est hypocrisie,
@@ -3319,7 +3376,12 @@ Parthénon.
 L'absolue perfection des proportions et des formes
 constitue, il est vrai, pour la race grecque, une véritable idéalisation, qui écarte toute idée d'inconvenance.
 Mais comme tout cela est éloigné des préjugés
-modernes!
+modernes! (1)
+
+5
+
+LE COSTUME
+
 Pour les peintres et les sculpteurs, qui admirent principalement la beauté du corps humain, le costume ne
 (1) Dans Dégénérescence bachique, page 95, j'ai ajouté une critique
 du dénouement ridicule qui termine si mal-le chef-d'œuvre de.
@@ -3343,7 +3405,7 @@ tête en cuivre, qui brille au soleil comme de l'or, avee
 solide carapace d'où pendent des engins terribles, qui font
 un menaçant cliquetis de ferraille à chacun de ses pas? —
 A coup sûr, cet être merveilleux, à l'éblouissant plumage,
-. ferait trembler d'effroi, s'il ne lui déclarait pas de sa plus
+. la ferait trembler d'effroi, s'il ne lui déclarait pas de sa plus
 douce voix son humble obéissance. Fière d'avoir subjugué ce
 redoutable agrégat de choses disparates, qu'elle unit dans
 une admirative synthèse, elle rougit de plaisir à lespoir de
@@ -3388,6 +3450,9 @@ choses par elle-même, sans y appeler le corps, se porte
 vers ce qui est pur, éternel, immuable. Conclusion: Ce
 que nous avons de mieux à faire, c'est de nous crever
 les yeux; l'âme y verra beaucoup plus clair.
+
+L'ART VAINQUEUR DU TEMPS
+
 L'artiste, en fixant dans une œuvre ses impressions, ses
 émotions et ses pensées, ne les communique pas seulement
 aux contemporains, mais, son moi éphémère anéanti, il
@@ -3506,7 +3571,7 @@ en d'autres plus petites, nous penserons que la quantité
 peut étre divisée en des parties dont le nombre est
 indéfini. »
 
-Principes,
+Principes, I, 26.
 
 Perfection absolue. — « Le mathématicien raisonne sur des points, des droites et des plans qui
 n'existent que dans sa pensée, sur des solides parfaits, sur des fluides parfaits; la perfection de ces
@@ -3517,7 +3582,7 @@ purs. »
 Jules Tannery.
 Nous ajouterons: Il n'y a pas d'Être parfait. La perfection n'est pas de ce monde-ci, je n'en connais point
 d'autre.
-L'espace infini. — « Qu'un homme aux bornes de
+L'espace infini. — « ce Qu'un homme aux bornes de
 l'Univers, (c'est-à-dire à la fin de l'infini), étende son
 bras; ce bras doit être dans l'espace pur: car il n'est
 pas dans le rien — (rien et espace pur sont synonymes): et, si l'on répond qu'il est encore dans la
@@ -3683,7 +3748,7 @@ contraire quand on le considère comme un polygone d'un
 
 nombre fini de côtés, et l'on ne compense cette erreur
 
-qu'en supposant que ce nombre croît indéfiniment et …
+qu'en supposant que ce nombre croît indéfiniment et … devient infini.
 
 Si l'on conçoit une grandeur continue comme come
 posée d'un nombre fini d'éléments finis, la somme de ces
@@ -3696,7 +3761,7 @@ rétablir la continuité de la grandeur après l'avoir morcelée et détruite »
 contraire de ce qu'on avait posé tout d'abord? N'est-ce
 pas appliquer à la fiction de la continuité un raison ni
 À nement qui n'est valable que pour le discontinu? S'il
-4 entend par ce mot. Corriger une erreur en en faisant
+n'y a pas là contradiction, je ne sais plus ce qu'on entend par ce mot. Corriger une erreur en en faisant
 une seconde, singulière méthode! LeRe
 Dans l'essai d'explication de M. Couturat, il faut
 distinguer deux parties. La première est un aveu: « La
@@ -3837,7 +3902,7 @@ lInfini métaphysique ou théologique, mais ces deux
 pseudo-concepts sont frères. Il est bien difficile de conserver le second, lorsque l'on rejette le premier, après
 avoir démontré qu'il est contradictoire, c'est-à-dire
 absurde.
-L'idole. — « Il faut lutter contre les ombres que la
+L'idole. — « ce II faut lutter contre les ombres que la
 philosophie a douées d'un corps, avant d'aborder au
 pays de la lumière et des réalités toutes nues. L'idole
 qu'on doit abattre offusque d'abord la vue; son antiquité, sa divinité prétendue imposent aux plus hardis,
@@ -3852,7 +3917,11 @@ connue pour ce qu'elle est, on touche le bois qui est
 vermoulu, et lorsqu'enfin elle tombe en poussière, il se
 trouve que rien n'a changé autour d'elle; chaque chose
 a conservé sa place et son nom; il ne s'est point fait
-de vide dans la réalité. »
+de vide dans la réalité.
+
+Renouvier, Premier essai.
+
+ »
 
 une famille de républicains fouriéristes.....
 Mariage d'Alix. — Séjour à Paris. — Un cadre

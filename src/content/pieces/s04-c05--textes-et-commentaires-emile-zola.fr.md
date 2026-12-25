@@ -589,8 +589,7 @@ d'autre chose, une revanche à tant de défaites, à tant
 [p. 23] de douleurs amassées. Je ne ferai pas à Zola le reproche, pudique ou perfide, d'en avoir « trop mis » dans
 ses fresques. Trop osé, non. Pas assez plutôt, puisqu'il
 annonçait un cycle total. Après les flores du Paradou,
-les nourritures de Paris, les relents de l''Assommoir, les
-de la Mine, le fumier de la Terre, le sang de la
+les nourritures de Paris, les relents de l''Assommoir, les houilles de la Mine, le fumier de la Terre, le sang de la
 Débâcle, et quoi encore? après ces orgies de nature
 épuisantes ou charmeresses, on souhaiterait une lumière, un repos, je ne sais quelle porte entr'ouverte. Il
 n'a pas voulu, ou il n'a pas pu. C'était contraire à son
@@ -805,7 +804,7 @@ Son article après l'arrêt de Rennes, Le Cinquième
 Acte, publié dans l'Aurore du mardi 12 septembre;
 
 Et enfin, après la grâce présidentielle, sa Lettre à
-Madame Alfred Dreyfus, publiée dans l'Aurore du
+Madame Alfred Dreyfus, publiée dans l'Aurore du vendredi 22.
 
 Le Conseil de guerre, qui s'était réuni le 10, acquitta
 Esterhazy le 11 janvier. Ce fut un rude coup porté à la
@@ -936,7 +935,7 @@ sincère, que Zola se croit réaliste, qu'il est à l'aise dans
 ses actes, un peu gêné dans ses œuvres, et qu'il fut ce
 que Hugo ne fut jamais, un protagoniste.
 
-Ces mêmes qualités nourrissent le roman, le poème
+Ces mêmes qualités nourrissent le roman, le poème de Fécondité.
 
 Le premier des Quatre Évangiles, le saint Évangile de
 Notre-Seigneur-Jésus-Christ selon saint Matthieu, com-
@@ -1086,7 +1085,8 @@ pas fait, au seuil de leur vie nouvelle, cette simple
 
 Relire dans la revue blanche l'article déjà cité de Gustave
 Kahn.
-Venus Victrix, dans la Petite République du mercredi 25 octobre.
+
+(2) Venus Victrix, dans la Petite République du mercredi 25 octobre.
 
 [p. 40] réflexion, que Mathieu et Marianne ont recommencé
 une ancienne humanité.
@@ -1148,7 +1148,7 @@ qui des régions du ciel montrait la tête, menaçante au-dessus des mortels par
 
 (1) Article cité.
 
-[p. 42] première fois un homme grec osa lever des yeux mortels encontre, et le premier s'asseoir encontre. » Je n'ai
+[p. 42] première fois un homme grec osa lever des yeux moi'- mortels encontre, et le premier s'asseoir encontre. » Je n'ai
 pas à concilier Lucrèce avec Lucrèce, mais au moins
 soyons comme cet homme grec. Levons nos regards
 humains vers les dieux. Ne croyons pas qu'il suflise de
@@ -1199,7 +1199,11 @@ futures ?
 Levons nos regards humains vers les dieux du ciel.
 Vénus ne fut pas une déesse de paix, de bonté. Si
 Iahvèh fut un dieu jaloux, les dieux de l'Olympe étaient
-des dieux envieux. Les dieux d'en haut n'ont pas [p. 44] tou-
+des dieux envieux. Les dieux d'en haut n'ont pas tou-
+
+(1) Fécondité, page 614.
+
+ [p. 44] tou-
 jours aimé la fécondité humaine. La morne Niobé
 ne s'enorgueillit pas un long temps de ses sept filles
 et de ses sept fils.
@@ -1222,7 +1226,7 @@ charité, il s'arrête beaucoup trop tôt. Mais cela vaut
 assurément beaucoup mieux que de rester bourgeois
 simplement. Fécondité n'est pas un livre de bonté,
 d'humanité.
-Fécondité n'est pas un livre de paix. prie qu'on le
+Fécondité n'est pas un livre de paix. 16 prie qu'on le
 relise et que l'on n'oublie pas de voir cette guerre incessante. Ne nous laissons pas séduire à un nouvel artifice
 employé sincèrement. Zola donne aux Froment, à
 quelques exceptions près, une victoire si facile, si
@@ -1254,6 +1258,8 @@ Marianne, au déclin de sa vie, est malade d'âme et
 court le danger de mort par la tristesse de cette guerre
 intestine. Je demande s'il n'y a pas des mères qui
 meurent tout à fait quand Grégoire exerce, en affaires,
+
+(1) Fécondité, page 698.
 [p. 46] sa rudesse d'homme sanguin contre des hommes qui ne
 sont pas des Froment.;
 Que l'on y fasse attention: dans cette aventure de la
@@ -1276,6 +1282,10 @@ pas, remarquons-le bien, qu'il manque de place pour
 travailler, car la ferme est grande, l'usine est grande,
 la maison d'Ambroise est grande: c'est qu'il manque
 de place pour fonder, pour commander, pour être à son;
+
+(1) Fécondité, page 593.
+
+(2) Fécondité, page 721.
 
 [p. 47] tour un patriarche, un chef de dynastie. « Ses frères,
 ses sœurs, avant que son tour fût venu, avaient déjà
@@ -1384,8 +1394,7 @@ nature, patient comme elle, et, pour qui ne sait pas,
 ennuyeux comme elle. Plusieurs, ayant commencé le
 (1) Fécondité, pages 372, 401, 427, 458, 481. Le motif est esquissé à la page 345. On peut remarquer qu'il se succède ensuite à des:
 intervalles presque réguliers de 27, 29, 26, 31 et 23 pages, qu'il ne
-commande, sauf erreur, que 136 pages, au milieu du livre, sur
-laissant libres les 344 premières pages, et les 270 dernières. Le
+commande, sauf erreur, que 136 pages, au milieu du livre, sur 751, laissant libres les 344 premières pages, et les 270 dernières. Le
 motif ne consiste pas seulement en cette phrase fidèle, mais en
 tout un cortège de phrases ou identiques Chantebled, Mathieu et (
 Marianne fondaient, créaient, enfantaient.), ou apparentées.
@@ -1440,7 +1449,8 @@ de chasse non achetés encore prennent de la valeur,
 comme on dit, parce qu'ils sont contigus aux labours
 de la ferme et parce que le fermier veut y mettre la
 charrue. Cela n'a aucun sens. Mais cela est de la SRE
-Fécondité, page 85 et suivantes.
+
+(1) Fécondité, page 85 et suivantes.
 (2) Fécondité, pages 33, 35 et suivantes.
 
 [p. 53] lité bourgeoise. Or Séguin est un bourgeois, Mathieu
@@ -1478,7 +1488,7 @@ veulent, mais trop souvent comme des déclanchements,
 comme des remplacements: à un état d'esprit donné
 succède brusquement un nouvel état d'esprit étranger
 au premier. Déjà dans Paris le plus épouvantable combat de conscience avait fini par un coup de brique mal
-« Et, suffoquant, tremblant de rage, Guillaume avait
+« asséné Et, suffoquant, tremblant de rage, Guillaume avait
 saisi Pierre, lui écrasait les côtes de ses muscles
 solides. « …
 Déjà, la brique s'abattait. Mais les deux poings
@@ -1607,9 +1617,13 @@ avec le cercle de ceux qui, habituellement, lisaient
 Zola. Charles Péguy Les nombres indiqués dans Travail, au verso du fauxtitre, dans mon exemplaire, qui appartient lui-même au
 42e mille, sont les suivants:;
 
-La
+La Débâcle 202.000 exemplaires
 
-La Joie de Vivre.
+Nana 193.000 —
+
+Lourdes 149.000 —
+
+L'Assommoir 142.000 La Joie de Vivre.
 Faute de l'abbé Mouret.. 52,000
 
 Le Ventre de Paris. —
@@ -1651,7 +1665,7 @@ annoncé son apparition dans le onzième cahier de la
 deuxième série.
 
 Vérité est en cours de publication dans Aurore depuis
-le mercredi septembre 1902; il paraîtra ensuite
+le mercredi 10 septembre 1902; il paraîtra ensuite
 chez Fasquelle en un volume de la Bibliothèque-Charpentier, à trois francs cinquante; nous annoncerons son apparition.
 
 Justice n'est pas fait.
@@ -1784,7 +1798,7 @@ Mercier, dont l'intelligence semble médiocre; il y a
 
 bien le chef de l'état-major, le général de Boisdeftre,
 
-Sans alinéa dans l'Aurore.
+(1) Sans alinéa dans l'Aurore.
 
 [p. 68] qui paraît avoir cédé à sa passion cléricale, et le
 sous-chef de l'état-major, le général Gonse, dont la
@@ -2071,7 +2085,7 @@ nous n'avons pour elle que tendresse et respect. Mais il
 ne s'agit pas d'elle, dont nous voulons justement la
 dignité, dans notre besoin de justice. Il s'agit du
 
-Virgule, dans la Vérité en marche.
+(1) Virgule, dans la Vérité en marche.
 
 (2) guerre, il est donc coupable;... dans la Vérité en marche.
 
@@ -2235,7 +2249,7 @@ d'avoir couvert cette illégalité, par ordre, en commettant à son tour le crim
 
 [p. 83] En portant ces accusations, je n'ignore pas que je me
 mets sous le coup des articles 30 et 31 de la loi sur la
-presse du 29 juillet qui punit les délits de diffamation. Et c'est volontairement que je m'expose.
+presse du 29 juillet 1881, qui punit les délits de diffamation. Et c'est volontairement que je m'expose.
 
 Quant aux gens ‘que j'accuse, je ne les connais pas,
 je ne les ai jamais vus, je n'ai contre eux ni rancune ni
@@ -2282,13 +2296,17 @@ nation.
 
 Page 72, ligne 26: que le bordereau fût….;
 
+Page 73, ligne 20: chose! et...
+
+Page 73, ligne 26: impolitiques, devant...
+
 Page 74, ligne 6: de plus en plus loin, jusqu'en..;
 
 Page 79, ligne 21: croulent dans le mépris...;
 
 [p. 85] Page 75, ligne 22: prodigieuse est que l'honnéte
 homme, là-dedans,;
-
+Page 76, ligne 22: pouvoir d'équité?
 Page 77, ligne 6: leur siège, est évidemment...;
 Page 77, ligne 8: guerre, il est donc coupable; et
 nous, ;
@@ -2298,6 +2316,9 @@ Page 77, ligne 13: inique, qui….:
 
 Page 77, ligne 24: peuple, et nous...;
 Page 78, ligne 8: innocent sans que.….;
+Page 78, ligne 13:
+Dreyfus.
+Quel coup...
 Page 79, ligne 19: crime, enfin, que...;
 Page 80, ligne 10: d'autant plus que...
 
@@ -2367,7 +2388,9 @@ Origines.
 Paris, le premier Juillet 1871.
 La Curée, édition complète en un volume, 387 pages;
 Le Ventre de Paris, édition complète en un volume,
-La Conquête de Plassans, édition complète en un
+
+358 pages La Conquête de Plassans, édition complète en un volume, 402 pages;
+
 La Faute de l'abbé Mouret, édition complète en
 un volume, 428 pages;
 Son Excellence Eugène Rougon, édition complète
@@ -2386,8 +2409,7 @@ de tous les crimes. Est-il bien nécessaire d'expliquer ici, en
 
 quelques lignes, mes intentions, d'écrivain? J'ai voulu
 peindre la déchéance fatale d'une famille ouvrière, dans le
-milieu empesté de nos faubourgs. Au bout de l'ivrognerie
-famille, les ordures de la promiscuité, l'oubli progressif
+milieu empesté de nos faubourgs. Au bout de l'ivrognerie et de la fainéantise, il y a le relâchement des liens de la famille, les ordures de la promiscuité, l'oubli progressif
 des sentiments honnêtes, puis comme dénoùment, la honte
 et la mort. C'est de la morale en action, simplement.
 
@@ -2395,7 +2417,7 @@ L'Assommoir est à coup sûr le plus chaste de mes livres.
 Souvent j'ai dû toucher à des plaies autrement épouvantables. La forme seule a effaré. On s'est fâché contre les
 mots. Mon crime est d'avoir eu la curiosité littéraire de
 ramasser et de couler dans un moule très travaillé la langue
-du peuple. Ah! la forme, est le grand crime! Des dictionnaires de cette langue existent pourtant, des lettrés
+du peuple. Ah! la forme, là est le grand crime! Des dictionnaires de cette langue existent pourtant, des lettrés
 l'étudient et jouissent de sa verdeur, de l'imprévu et de la
 force de ses images. Elle est un régal pour les grammairiens fureteurs. N'importe, personne n'a entrevu que ma
 volonté était de faire un travail purement philologique,
@@ -2414,9 +2436,11 @@ son coin, et dont l'unique ambition est de laisser une
 œuvre aussi large et aussi vivante qu'il pourra! Je ne
 démens aucun conte, je travaille, je m'en remets au temps
 et à la bonne foi publique pour me découvrir enfin sous
-l'amas des sottises entassées. À
+l'amas des sottises entassées. Emile ZOLA Paris, premier janvier 1877.
 
-Une Page d'Amour, édition complète en un volume,
+Une Page d'Amour, édition complète en un volume, 406 pages;
+
+NOTE
 
 Je me décide à joindre à ce volume l'arbre généalogique
 des Rougon-Macquart. Deux raisons me déterminent.
@@ -2478,17 +2502,14 @@ Suit l'arbre généalogique, portant 26 noms.
 Nana, édition complète en un volume, 524 pages:
 
 [p. 92] Pot-Bouille, édition complète, un volume, 495 pages;
-Au Bonheur des Dames, édition complète en un
-La Joie de Vivre, édition complète en un volume,
-Germinal, édition complète en un volume, pages;
-L'Œuvre, édition complète en un volume, pages;
+Au Bonheur des Dames, édition complète en un volume, 021 pages La Joie de Vivre, édition complète en un volume,
+447 pages Germinal, édition complète en un volume, 691 pages;
+L'Œuvre, édition complète en un volume, 491 pages;
 La Terre, édition complète en un volume, pages;
 Le Rêve, édition complète en un volume, 310 pages;
-La. Bête humaine, édition complète en un volume,
-L'Argent, édition complète en un volume, 445 pages;
+La. Bête humaine, édition complète en un volume, 415 pages L'Argent, édition complète en un volume, 445 pages;
 La Débâcle, édition complète, un volume, 636 pages;
-Le docteur Pascal, édition complète en un volume,
-Roman dédié
+Le docteur Pascal, édition complète en un volume, 390 pages Roman dédié
 A la Mémoire
 de
 MA MÈRE
@@ -2506,6 +2527,8 @@ Lourdes, édition complète en un volume, 598 pages;
 Rome, édition complète en un volume, 751 pages;
 
 Paris, édition complète en un volume, 608 pages;
+
+LES QUATRE ÉVANGILES
 
 Fécondité, édition complète en un volume, 551 pages;
 
@@ -2712,9 +2735,9 @@ gens d'intelligence, qui n'ont pas besoin, pour voir clair,
 qu'on leur allume une lanterne en plein jour.
 avril 1868.
 
-Madeleine Férat, édition complète en un volume,
+Madeleine Férat, édition complète en un volume, 310 pages Roman dédié ;
 
-Roman dédié ;
+A Edouard Manet
 
 Le jour où, d'une voix indignée, j'ai pris la défense de
 votre talent, je ne vous connaissais pas. IL s'est trouvé des
@@ -2727,7 +2750,9 @@ un témoignage public en vous dédiant cette œuvre.
 
 Premier septembre 1868.
 
-La Confession de Claude, édition complète en un
+La Confession de Claude, édition complète en un volume, 320 pages;
+
+A MES AMIS P. CÉZANNE ET J.-B. BAILLE
 
 Vous avez connu, mes amis, le misérable enfant dont je
 publie aujourd'hui les lettres. Cet enfant n'est plus. Il a
@@ -2787,14 +2812,12 @@ Claude a vécu tout haut.;
 
 octobre 1865.
 
-Naïs Micoulin, édition complète en un volume,
-
+Naïs Micoulin, édition complète en un volume, 380 pages;
 Ce volume contient, outre Naïs Micoulin:
 
 La mort d'Olivier Bécaille;
 
-Les Coquillages de M. Chabre;
-
+Les Coquillages de M. Chabre; Jacques Damour.
 Contes à Ninon, édition complète en un volume,
 
 A Ninon, daté du premier octobre 1864;
@@ -2802,7 +2825,7 @@ A Ninon, daté du premier octobre 1864;
 Le carnet de danse;
 
 Celle qui m'aime;
-
+La Fée amoureuse;
 Le Sang;
 
 Les Voleurs et l'Ane;
@@ -2816,6 +2839,7 @@ un volume, 308 pages;
 [p. 102] A Ninon, daté de Paris premier octobre 1874;
 Contes. — Un Bain;
 Les Fraises;
+Le grand Michu;
 Le Jeûne;
 Les épaules de la Marquise;
 Mon voisin Jacques;
@@ -2825,8 +2849,7 @@ La légende du Petit Manteau bleu de
 l'amour;
 Le
 Le Chômage;
-Le Petit Village;
-LES QUATRE JOURNÉES DE JEAN GOURDON.— Printemps ;
+Le Petit Village; Souvenirs LES QUATRE JOURNÉES DE JEAN GOURDON.— Printemps ;
 Été:.
 Automne ;
 Hiver.
@@ -2847,6 +2870,8 @@ ESQUISSES PARISIENNES. — La Vierge au cirage ;
 
 Les Vieilles aux yeux
 bleus ;
+
+Les Repoussoirs;
 
 L'Amour sous les toits.
 
@@ -2885,8 +2910,7 @@ La Géologie et l'Histoire;
 Les Moralistes français ;
 Le Supplice d'une femme et les
 Deux Sœurs ;
-Erckmann-Chatrian ;
-Taine, artiste ;
+Erckmann-Chatrian ; M. -H. Taine, artiste ;
 Histoire de Jules César;
 Mon SALON. — A mon ami Paul Cézanne;
 Le Jury ;
@@ -2894,9 +2918,8 @@ Le moment artistique ;
 M. Manet ;
 Les réalistes du salon;
 Les chutes ;
-Adieux d'un critique d'art; Edouard Manet. — L'homme et l'artiste;
-Le public.
-Le Roman expérimental, édition complète en un
+Adieux d'un critique d'art; Edouard Manet. — L'homme et l'artiste; Les œuvres; Le public.
+Le Roman expérimental, édition complète en un volume, 416 pages.
 Cinq de ces études ont d'abord paru, traduites en russe,
 dans le Messager de l'Europe, une revue de Saint-Pétersbourg.
 Les deux autres: Du roman et De la critique, ne sont que
@@ -2928,7 +2951,9 @@ de rhétorique romantique, que j'ai déjà derrière moi.
 
 Médan, septembre 1880.
 
-Du Roman. — Le sens du réel;
+Ce volume contient:
+
+du uoman expérimental; Lettre a la Jeunesse; Le Naturalisme au Théâtre; L'Argent dans la littérature Du Roman. — Le sens du réel;
 L'expression personnelle ;
 La formule critique appliquée au
 roman;
@@ -3006,7 +3031,10 @@ théâtre, j'en accepte hautement la responsabilité,
 en deux volumes. Le Naturalisme au Théâtre n'est donc
 qu'une première série. La seconde: Nos auteurs dramatiques,
 paraîtra prochainement.
-- Le Don;
+-
+E. Z,
+Ce volume contient:
+Les Théories. — Le Naturalisme; Le Don;
 Les Jeunes ;
 Les deux Morales ;
 La Critique et le Public;
@@ -3025,8 +3053,7 @@ La Pantomime :
 Le Vaudeville ;
 La Féerie et l'Opérette;
 Les Reprises.
-Nos Auteurs dramatiques, édition complète en un
-Voulant réunir les articles de critique dramatique publiés,
+Nos Auteurs dramatiques, édition complète en un volume, 418 pages Voulant réunir les articles de critique dramatique publiés,
 par moi dans Le Bien public et dans le Voltaire, j'ai les )
 
 [p. 109] Le premier volume a paru dernièrement sous ce titre:
@@ -3044,12 +3071,10 @@ j'ai eu la passiqn du vrai, au point d'en faire une religion,
 en dehors de laquelle j'ai nié tout espoir de salut,
 
 Voici mes études. On les jugera.
+E. Z.
+Ce volume contient Théâtre classique ; Victor Hugo; Émile Augier ;
 
-Théâtre classique ;
-Émile Augier ;
-
-Alexandre Dumas fils;
-Sardou ;
+Alexandre Dumas fils; Victorien Sardou ;
 Eugène Labiche ;
 Meilhac et Halévy; Edmond Gondinet; Édouard Pailleron; Adolphe d'Ennery;
 Théodore Barrière ;
@@ -3071,8 +3096,12 @@ en Russie. D'ailleurs elles se tiennent, et même dans les
 plus lâchées au point de vue des documents et du style,
 j'ai trouvé, en les relisant, des pages dont je désire affirmer
 les idées.
-Chateaubriand ;
-Alfred de Musset;
+
+E. Z.
+
+Ce volume contient Chateaubriand ;
+
+Victor Hugo Alfred de Musset;
 Théophile Gautier ;
 Les Poètes contemporains;
 George Sand;
@@ -3126,7 +3155,7 @@ dans mes sept volumes de critique, que le développement
 . continu, et seulement de plus en plus appuyé, de la même
 idée. L'homme qui, l'année dernière, à quarante et un ans,
 
-[p. 112] publiait les articles d'Une Campagne, est encore celui qui,
+[p. 112] publiait les articles à' d'Une Campagne, est encore celui qui,
 à vingt-cinq ans, écrivait Mes Haines. La méthode est
 restée la même, et le but, et la foi. Ce n'est pas à moi de
 décider si j'ai fait quelque lumière, mais je puis constater
@@ -3190,22 +3219,27 @@ la passion, qui exagère, mais qui s'impose. Allons! où est
 le jeune écrivain qui nous sauvera de cette commère braillarde de la politique, qui parlera aussi haut qu'elle, qui
 plantera dans les décombres le drapeau noble de la littérature, si rudement, que la France oubliera au moins pour un
 jour les torchons sales des partis!
-
-Un homme très fort..
+EMILE ZOLA
+Médan. 15 janvier 1882.
+Ce volume contient Un homme très fort..
 Les trente-six Républiques.
-Le parti de l'indignation.
+Le parti de C l'indignation.
 
 [p. 114] L'encre et le sang.
+Victor Hugo.
 Impuissance de la critique.;
 Futur ministre.
 Un bourgeois.
 Une statue pour Balzac.
 Gambetta.
+Bêtise.
 Monsieur le comte.
+Le naturalisme.
 La fille au théâtre.
 Nana.
 Comment elles poussent.
 L'adultère dans la bourgeoisie.
+Femmes honnêtes.
 Le divorce et la littérature.
 Un cadavre récalcitrant.
 Edmond de Goncourt.
@@ -3220,17 +3254,17 @@ Réponse aux protestants.
 Hugo et Littré.
 Souveraineté des lettres.
 Alexis et Maupassant.
-Pro domo
+Pro domo mea.
 Le suffrage universel.
 Pluie de couronnes.
 
 [p. 115] Esclaves ivres.
 La démocratie. Alphonse Daudet. Adieux.
 
-Nouvelle campagne, 1896, édition complète en un
-Tous les articles réunis dans ce volume ont paru dans le
+Nouvelle campagne, 1896, édition complète en un volume, 298 pages Tous les articles réunis dans ce volume ont paru dans le
 Figaro, excepté le dernier.
-L'Opportunisme de Léon XIII;
+E. Z.
+Ce volume contient L'Opportunisme de Léon XIII;
 La Vertu de la République;
 Le Solitaire;
 A la Jeunesse;
@@ -3253,10 +3287,11 @@ Les Droits du Critique.
 
 [p. 116] L'AFFAIRE DREYFUS
 
-La Vérité en marche, édition complète en un
-
+La Vérité en marche, édition complète en un volume, 316 pages;
 La vérité est en marche
 et rien ne l'arrêtera,
+
+PRÉFACE
 
 Je crois nécessaire de recueillir, dans ce volume, les
 quelques articles que j'ai publiés sur l'affaire Dreyfus,
@@ -3327,17 +3362,16 @@ demain.
 Paris, le premier février 1901.
 [p. 118] Émize ZOLA
 
-M. Scheurer-Kestner, article paru dans le Figaro du
-novembre 1897;
+M. Scheurer-Kestner, article paru dans le Figaro du 25 novembre 1897;
 Le Syndicat, dans le Figaro du premier décembre
 Procès-Verbal, dans le Figaro du 5 décembre 1897;
-Lettre à la Jeunesse, brochure publiée le 14 décembre
+Lettre à la Jeunesse, brochure publiée le 14 décembre 1897;
+
 Lettre à la France, brochure publiée le 6 janvier 1898;
 Lettre à M. Félix Faure, président de la République,
 publiée dans l'Aurore du 13 janvier 1898;
 Déclaration au jury, lue le 21 février 1898 devant la
-cour d'assises de la Seine, et publiée dans l'Aurore du
-Lettre à M. Brisson, président du conseil des ministres,
+cour d'assises de la Seine, et publiée dans l'Aurore du lendemain 22 Lettre à M. Brisson, président du conseil des ministres,
 publiée dans l'Aurore du 16 juillet 1898;
 Justice, article publié dans l'Aurore du 5 juin 1899;
 Cinquième acte, publié dans l'Aurore du 12 septembre 1899;
@@ -3346,7 +3380,8 @@ l'Aurore du 29 septembre 1899;
 Lettre au Sénat, publiée dans /'Aurore du 29 mai 1900;
 Lettre à M. Émile Loubet, président de la République, publiée dans l'Aurore du 22 décembre 1900;
 Mon père, François Zola, quatre articles publiés
-dans l'Aurore du 28 mai 1898, des 23, 24 et 31 janvier
+dans l'Aurore du 28 mai 1898, des 23, 24 et 31 janvier 1900.
+
 La préface du volume a été publiée dans l'Aurore
 du samedi 16 février 1901.
 
@@ -3429,15 +3464,15 @@ nos tendances littéraires.
 
 Médan, premier mars 1880.
 
+Ce volume contient:
+
 ÉmLE ZoLa. — L'Attaque du Moulin;
 
-MaupassanT. — Boule de Suif;
+Guy de MaupassanT. — Boule de Suif;
 
 — Sac au Dos;
 
-Léon HENNIQUE. — L'affaire du Grand
-
-Paul Alexis. — Après la Bataille.
+Léon HENNIQUE. — L'affaire du Grand 7 Paul Alexis. — Après la Bataille.
 
 Les Personnages des Rougon-Macquart, pour
 servir à la lecture et à l'étude de l'œuvre de Emie ZoOLA,
@@ -3597,8 +3632,7 @@ la vie, œuvre de science, de justice et de pitié humaine.
 Telles sont les œuvres de Zola publiées en volumes
 dans la Bibliothèque-Charpentier. Je ne veux pas faire
 des calculs puérils, mais nous devons compter, parce
-que ce compte avait beaucoup d'importance dans l'esprit
-l'esprit du public, dans l'esprit de son public et de ses
+que ce compte avait beaucoup d'importance dans l'esprit de Zola, parce qu'il en a eu et qu'il en a beaucoup dans l'esprit du public, dans l'esprit de son public et de ses
 admirateurs :
 
 que la collection des œuvres de Zola dans la Bibliothèque-Charpentier se compose de quarante-sept
@@ -3612,7 +3646,7 @@ caractères ne sont pas toujours du même œil ni du
 méme corps, ni les interlignes égales;:
 
 que ces quarante-sept volumes, marqués uniformément à trois francs cinquante, font un prix marqué
-total de 164 francs
+total de 164 francs 50.
 
 Nous sommes en mesure d'envoyer les quarante-six
 volumes parus franco à domicile à Paris, en province
@@ -3624,9 +3658,11 @@ suivantes :
 Théâtre 5.000 exemplaires 7.000 — Le Roman expérimental... Une Campagne (18S0-1881). 4.000 — Nouvelle campagne ( i8y6). 7.000 — La. Vérité en marche.... 9.000 — Les Soirées de Médan... 28.000 — Les Personnages des Rougon - Macquart 0.000 Si nous ajoutons ce nouveau total de
 66.000 exemplaires
 au premier total que nous avons obtenu de
-exemplaires,
+
+2.283.000 exemplaires,
 nous obtenons un total général de
-exemplaires,
+
+2.349.000 exemplaires,
 sans compter les exemplaires non millésimés, des
 autres volumes, et sans compter les traductions, qui
 sont, paraît-il, innombrables.
@@ -3641,12 +3677,15 @@ de 16% pages, dont 16 de préface, datée de Paris,
 éditeurs, 1892, deux francs Les Héritiers Rabourdin, comédie en trois actes,
 représentée pour la première fois à Paris, sur le
 théâtre de Cluny, le 3 novembre 1874, un volume grand
-de 128 pages, avec une préface de pages, datée
+de 128 pages, avec une préface de xx pages, datée
 du premier décembre 1874, Paris, Charpentier et Compagnie, libraires-éditeurs, 28, quai du Louvre, 1874,
+
+deux francs
+
 Renée, pièce en cinq actes, représentée pour la première fois, sur le théâtre du Vaudeville, à Paris, le
 16 avril 1887, un volume grand de 138 pages,
 dont une préface inédite de 32 pages, datée de Médan,
-mai 1887, Paris, G. Charpentier et Compagnie, éditeurs, 1887, deux francs cinquante
+mai 1887, y, Paris, G. Charpentier et Compagnie, éditeurs, 1887, deux francs cinquante
 Messidor, drame lyrique en quatre actes et cinq
 tableaux, poème de ÉmiLE ZoLA, musique de ALFRED
 BRUNEAU, représenté pour la première fois à Paris, sur
@@ -3656,8 +3695,10 @@ la scène de l'Académie Nationale de Musique, le
 
 [p. 129] L'Ouragan, drame lyrique en quatre actes, poème de
 Émire ZocA, musique de ALFRED BRUNEAU, représenté
-pour la première fois sur le Théâtre National de l'Opéra-Comique, le 29 avril 1907; le poème, un volume grand
+pour la première fois sur le Théâtre National de l'Opéra- l'Opéra-Comique, le 29 avril 1907; le poème, un volume grand
 de 54 pages, Paris, Fasquelle, 1901, un franc
+
+EN COLLABORATION
 
 Le Rêve, drame lyrique en quatre actes, huit tableaux, d'après le roman de ÉmIre ZoLA, poème de
 Louis Gallet, musique de ALFRED BRUNEAU, représenté
@@ -3680,7 +3721,8 @@ générale des Étudiants, une petite brochure de 32 pages,
 Paris, Charpentier et Fasquelle, éditeurs, 1893,
 o franc cinquante
 Humanité — Vérité — Justice. — L'affaire Dreyfus.
-— Lettre à la Jeunesse, une plaquette octavo de
+— Lettre à la Jeunesse, une plaquette octavo de 13 pages, Paris, Fasquelle, 1897, dix centimes
+
 Humanité — Vérité — Justice. — L'affaire Dreyfus.
 — Lettre à la France, une plaquette octavo de
 Humanité — Vérité — Justice. — L'affaire Dreyfus.
@@ -3700,10 +3742,17 @@ trente francs ;
 sur papier de Hollande, les deux volumes,
 vingt francs ;
 PETITE BIBLIOTHÈQUE CHARPENTIER
-Format petit de poche
+Format petit in-32 de poche
 à quatre francs le volume
 Chaque volume orné de deux ou plusieurs eaux-fortes par
 les principaux artistes
+
+Reliure pleine, veau grenat, poli, tranches dorées S francs
+
+— ilcuii-veau, tranches dorées 6 francs 50
+
+— empire, tête dorée G francs
+
 ZoLa. — Contes à Ninon, avec 2 dessins de Jeanniot,
 un volume
 
@@ -3748,7 +3797,7 @@ cinquième cahier le jeudi 4 décembre 1902
 
 à l'Imprimerie de Suresnes
 
-9, rue du Pont:
+(E. Payen, administrateur) 9, rue du Pont:
 
 [p. 138] Vient de paraître
 de l'Académie française
@@ -3785,7 +3834,9 @@ LE PROCURATEUR DE JUDÉE
 Décoré de compositions en camaïeu et en noir
 d'EUGÈNE GRASSET
 Gravées par ERNEST FLORIAN
-quarto et octavo, imprimé en trois couleurs, tirage
+quarto et octavo, imprimé en trois couleurs, tirage limité à 350 exemplaires numérotés.
+
+IN QUARTO, TEXTE REIMPOSE
 
 Un exemplaire — numéro 1 — sur whatman, contenant tous
 les dessins originaux, plus une double suite d'épreuves
@@ -3804,7 +3855,7 @@ net de 175 francs
 
 316 exemplaires — numéros 33 à 350 — sur vélin à la cuve
 des papeteries du Marais, filigrané KTHMA AEÏ, au
-prix de francs
+prix de 4 » francs
 
 Il sera tiré en outre:
 
@@ -3889,8 +3940,7 @@ M. de Pressensé me faisait encore l'honneur de m'en
 assurer deux jours avant mon départ pour l'Amérique.
 
 Vous faites, d'autre part (page 55), un grief à
-M. de Pressensé de ce qu'il n'aurait « éliminé »
-l''Aurore. Je ne puis croire qu'il ait trempé dans cette
+M. de Pressensé de ce qu'il n'aurait « éliminé » de l''Aurore. Je ne puis croire qu'il ait trempé dans cette
 machination, pour la raison que voici.
 
 Ma lettre de démission avait été accompagnée, dans
@@ -3940,6 +3990,9 @@ l'œuvre si nécessaire du nettoyage socialiste. Est-ce la
 faute de mon loyal ami si je n'ai pas trouvé le filon?
 Veuillez agréer, monsieur, mes compliments les
 meilleurs.
+
+Urbain Gohier
+
 6794 Le gérant : CHARLES PÉGUY À
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
@@ -3962,7 +4015,8 @@ l'île du Diable;
 le petit bleu;
 la double boucle;
 Henry;
-La collusion;
+
+Scheurer-Kestner La collusion;
 Appendice. — Henry et les cornets;
 Boisdeffre et Picquart;
 Le testament de Picquart;

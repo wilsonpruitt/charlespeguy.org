@@ -40,7 +40,7 @@ la Valeur sociale de l'art, un volume à 1 franc.
 Elle va publier du même auteur
 la Ruine du monde antique, un volume à
 
-Karz Marx. — La Commune de Paris, traduction nouvelle et préface de Charles Longuet, un volume
+3 francs 50. Elle a publié Karz Marx. — La Commune de Paris, traduction nouvelle et préface de Charles Longuet, un volume
 
 2 francs
 
@@ -96,7 +96,7 @@ membres.
 (2) Sabatier.:'Église et le travail manuel, pages 144-205. Les papes
 autorisèrent à cultiver les latifundia incultes en payant aux pro-!
 priétaires des redevances en nature déterminée — du cinquième au
-septième. Pie permit même la culture sans redevances sur les
+septième. Pie VI permit même la culture sans redevances sur les
 terres que les propriétaires laisseraient incultes, alors qu'elles
 étaient comprises dans l'assolement obligatoire qu'il avait imposé à
 la campagne romaine.
@@ -222,7 +222,7 @@ remarquable dans l'Église.
 (1) Waltzing. Étude historique sur les corporations professionnelles
 chez les Romains, depuis les origines jusqu'à la chute de l'Empire,
 
-ne L'un des plus grands efforts de la législation
+tome II, pages 481-482. L'un des plus grands efforts de la législation
 moderne a eu pour but de séparer, autant que possible, l'administration et la justice, afin que les
 habitudes d'esprit que prend l'administrateur ne
 viennent pas vicier l'esprit du juge. Sous l'Ancien
@@ -320,7 +320,9 @@ est surtout important, ce qui a justifié, d'après le
 catéchisme romain, la dignité de sacrement qu'on
 lui reconnaît, c'est qu'il sert à procréer des sujets
 
-: « La confession à l'article de la mort et les legs pieux étaient
+: «
+
+(1) La confession à l'article de la mort et les legs pieux étaient
 au Moyen-Age deux idées conjointes et, pour ainsi dire, inséparables. » (Viollet. Précis de l'histoire du droit français, page 744) [p. 12] a
 our l'Église; (1) en second lieu il sert à combattre le libertinage. Les tribunaux ecclésiastiques sont
 des bureaux de police chargés de surveiller les
@@ -398,7 +400,8 @@ condamnations ordinaires. Le type le plus parfait
 de cette législation se trouve dans la loi du 22 prairial an IL, que j'ai déjà citée: « La règle des jugements est la conscience des jurés éclairés par
 l'amour de la patrie; leur but, le triomphe de la
 République et la ruine de ses ennemis » (article 8).
-n'y a de constitution, dit Aristote, qu'à la condition de la
+
+(1) « Il n'y a de constitution, dit Aristote, qu'à la condition de la
 souveraineté des lois. Si donc la démocratie est une des deux
 espèces principales de gouvernement, l'État où tout se fait à coup
 de décrets populaires n'est pas une démocratie, » (Politique,
@@ -427,7 +430,9 @@ convient que la liberté est l'essence de la démocratie.
 À L'idée de la souveraineté est aujourd'hui purement ecclésiastique, et si on la voit quelquefois
 reparaître dans le monde c'est que les idées d'origine catholique sont toujours très puissantes. (2)
 à Pour juger la politique on emprunte ainsi les termes du droit
-À Pour justifier la conversion d'office de la rente italienne,
+civil.
+
+(2) Pour justifier la conversion d'office de la rente italienne,
 M. Crispi a soutenu que les États, en raison de leur souveraineté, ne
 sont pas tenus de respecter les contrats qu'ils passent avec les particuliers, dans les mêmes conditions que le simple citoyen.
 
@@ -639,7 +644,7 @@ qu'il s'est trop laissé aller à des considérations
 d'intérêt immédiat et matériel; c'est par son imprudence qu'il a créé une lutte de l'Église et de l'État.
 Quand il a vu que la République était bien assise,
 il a faussé compagnie aux monarchistes et a haute23
-114 [p. 24] ment proclamé son attachement a Constitution
+114 [p. 24] ment proclamé son attachement a la Constitution
 actuelle. Les prêtres ont vu que l'enseignement laïque
 avait si fort attaché les nouvelles générations à la
 formule républicaine qu'il était dangereux de ne
@@ -840,7 +845,9 @@ J'estime, pour ma part, que le christianisme ne
 périra pas; la faculté mystique est chose très réelle
 (1) Ribot. Psychologie des sentiments, page
 
-5 [p. 32] dans l'homme, et l'expérience nous montre qu'elle
+302.
+
+(2) Ribot. Op. cit. page 307. [p. 32] dans l'homme, et l'expérience nous montre qu'elle
 ne diminue pas d'intensité au travers des âges; elle
 reste aussi puissante aujourd'hui qu'elle a toujours
 été; elle n'est pas affaiblie par le développement
@@ -916,7 +923,7 @@ moments — et même quand notre gouvernement
 passait pour radical — on n'ait pas fait entendre au
 Pape des paroles d'encouragement, (1) capables de
 (1) C'est du moins une opinion généralement répandue en Italie. Il
-y eut, il y a quelques années, une assez vive polémique parce que À
+y eut, il y a quelques années, une assez vive polémique parce que le gouvernement de M. Crispi prétendait que certains articles de journaux très hostiles À
 
 ê&* [p. 35] lui faire croire que la Fille aînée de l'Église défendrait le Vatican en cas de conflit avec l'Italie.
 Depuis le Concordat, la cour de Rome a toujours
@@ -1069,8 +1076,7 @@ classe des juristes.
 ARC développe dans un pays, que les problèmes
 d'administration intérieure deviennent plus complexes et exigent la constitution de corps plus massifs, il se produit une séparation de plus en plus
 marquée entre la politique intérieure et l'extérieure;
-celle-ci devenant le domaine d'une classe quine
-participe presque pas aux mouvements des partis
+celle-ci devenant le domaine d'une classe qui ne participe presque pas aux mouvements des partis
 parlementaires. Cette séparation est extrêmement
 nette en France; mais elle existe partout, d'une
 - manière plus ou moins complète; dans presque
@@ -1121,7 +1127,7 @@ droit au progrès par la liberté. La politique se modèle sur l'économie et ch
 égards, la poursuite du progrès dans la production capitaliste.
 L'Église considère les choses tout autrement; à
 
-ses yeux, n'y a pas de droit contre le droit; toute
+ses yeux, il n'y a pas de droit contre le droit; toute
 sa politique se résume dans cette formule célèbre;
 rien de ce qui est fait contre elle ne peut avoir de valeur définitive; dans aucune mesure législative
 elle ne considère l'amélioration relative qui peut
@@ -1206,7 +1212,7 @@ est difficile aux cléricaux de ne pas froisser les
 sentiments patriotiques d'un pays récemment
 unifié. À l'origine il a conseillé aux catholiques
 l'abstention dans les élections politiques; il avait
-l'espoir de gêner le gouvernement; aujourd'hui il À
+l'espoir de gêner le gouvernement; aujourd'hui il (1) l'aine. Op. cit. page 151.
 
 [p. 47] maintient cette tactique, par nécessité, bien qu'elle
 ne gêne pas du tout la marche des affaires de
@@ -1249,7 +1255,10 @@ où le parti socialiste arriverait à devenir un parti
 vraiment politique, poursuivant la participation
 au pouvoir parlementaire, la vie de l'Allemagne
 serait transformée de fond en comble.
-serait impossible, par exemple, de comprendre en France
+
+I
+
+(1) Il serait impossible, par exemple, de comprendre en France
 
 que les députés socialistes votassent pour le rappel des Jésuites.
 
@@ -1330,8 +1339,7 @@ gouvernement n'adopta pas une attitude nette
 durant les dix années qui précédèrent sa chute:
 
 (1) Marx. La Lutte des classes, page 361.
-(2) Elle essaye d'empêcher les Juifs d'entrer à l'École normale;
-Michel Bréal eut quelque peine à être admis, en dépit de ses
+(2) Elle essaye d'empêcher les Juifs d'entrer à l'École normale; M. Michel Bréal eut quelque peine à être admis, en dépit de ses
 
 examens.
 
@@ -1544,7 +1552,7 @@ Si l'Église se trompe sur les causes des conflits
 modernes, il ne faut pas croire qu'il n'y ait pas
 quelque part de vérité dans ses illusions; car il n'y
 a pas d'illusions de ce genre qui ne renferment une
-(1) Ribet. mystique divine distinguée de ses contrefaçons
+(1) Ribet. La mystique divine distinguée de ses contrefaçons
 diaboliques et de ses analogies humaines, tome III, page 390. —
 Lorsque Joseph de Maistre accusait la Révolution d'être satanique,
 il n'entendait pas employer une figure de rhétorique, il parlait au
@@ -1624,8 +1632,7 @@ ce parti ait la majorité parmi les professeurs. (1) À
 s'inspire trop souvent des idées étroites du dixhuitième siècle; il peut donc être considéré, dans
 une certaine mesure, comme une Anti-Église
 quand on parle de la lutte de l'État et de l'Église,
-pour l'enseignement, on parle, en réalité, du conflit
-entre ce parti et le parti clérical.
+pour l'enseignement, on parle, en réalité, du conflit né entre ce parti et le parti clérical.
 Beaucoup de nos professeurs se soft mis en tête
 (1) Beaucoup de professeurs ont adhéré à la Patrie Française et
 beaucoup plus encore auraient adhéré s'ils n'avaient craint de
@@ -1677,7 +1684,7 @@ ne forme pas des républicains ou n'en forme qu'une
 assez minime proportion, peut-être devons-nous
 redouter que les prochaines révolutions ne soient
 guère pénétrées d'esprit libéral. Le parti politicoscolastique, qui combat l'Église, a exactement le
-même esprit que celle; il voudrait faire marcher
+même esprit que celle; ci il voudrait faire marcher
 le monde à son gré. IL a toutes les ambitions des
 anciens saint-simoniens qui prétendaient tout constituer sous la forme hiérarchique.
 La bataille que se livrent le parti clérical et ce
@@ -1687,7 +1694,7 @@ parti politico-scolastique n'a pas un très grand
 vainqueur, le peuple trouverait des maîtres impitoyables.
 Ce qui nous apparaît comme étant la plus haute
 mission de l'État, c'est de défendre la liberté de
-penser, aussi bien contre la caste des prêtres que
+penser, y aussi bien contre la caste des prêtres que
 contre la caste des professeurs-journalistes. L'État
 a des devoirs spirituels à remplir et celui-ci est
 évidemment le premier de tous dans une démocratie;
@@ -1731,10 +1738,13 @@ réformer l'enseignement suivant les vues contenues
 dans la lettre sur le programme de Gotha.
 Les socialistes votent, en quelque sorte d'instinct,
 toutes les mesures anticléricales que propose le
-; Marx. À propos d'unité, Lettre sur le programme de Gotha,
+;
+
+(1) Marx. À propos d'unité, Lettre sur le programme de Gotha,
 traduction française, pages 39-41. (2) Bernstein. Socialisme théorique et social-démocratie pratique,
-1% Dans l'adresse de l'Internationale, traduite sous le titre:
-Commune de Paris, pages 36-43.
+traduction française, page 227.
+
+(3) Dans l'adresse de l'Internationale, traduite sous le titre: La Commune de Paris, pages 36-43.
 
 [p. 67] vieux parti radical, lorsque celui-ci se trouve, par
 hasard, porté au pouvoir, Mais dans ces derniers
@@ -1760,7 +1770,8 @@ contradictions, si on admettait qu'il ait vraiment
 identifié les partis et les classes. Kautsky lui-même
 reconnaît (i) qu'en Angleterre, au dix-huitième siècle, la différenciation économique existant entre
 whigs et tories allait toujours en décroissant et que
-Kautsky. Parlementarisme et socialisme, page
+
+(1) Kautsky. Parlementarisme et socialisme, page
 [p. 68] finalement elle devint inutile à considérer pour distinguer les partis. Il semble que le progrès de l'économie capitaliste ait pour effet de produire un plus
 grand mélange des couches sociales et d'effacer les
 marques professionnelles: s'il y a une plus grande
@@ -1843,7 +1854,7 @@ prendre l'allure d'un mouvement antipatriotique;
 ‘en France, l'idée patriotique est si fortement liée: se
 aux souvenirs démocratiques de la Révolution que
 les campagnes les mieux menées échouent dès qu'on
-peut leur opposer une campagne pour la défense 1)
+peut leur opposer une campagne pour la défense de la patrie.
 Vouloir attaquer le militarisme avec les seules
 forces du socialisme, c'est marcher à un échec certain
 et rendre le socialisme impopulaire. Dans l'affaire
@@ -1910,3 +1921,7 @@ heures. M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction le jeudi soir de deux heures à cinq heures.
 Par exception je serai aussi aux cahiers le jour de la
 Toussaint, de huit à onze et de une à sept.
+
+Adresser à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, Paris, toute la correspondance d'administration et de librairie.
+
+Nous avons donné le bon à tirer après corrections pour deu.x mille exemplaires de ce troisième cahier le samedi 'jG octobre i go i

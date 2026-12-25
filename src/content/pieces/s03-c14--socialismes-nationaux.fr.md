@@ -31,8 +31,7 @@ je maintiens qu'en la montant il fit un vigoureux effort.
 Nous ne devons pas oublier qu'il reçut en un quart
 d'heure et qu'il monta en trois semaines. Et le jeu du
 peuple, au premier acte surtout, demeure presque un
-modèle du genre. Mais Gémier manqua de constance.
-en dix minutes.
+modèle du genre. Mais Gémier manqua de constance. Il démonta en dix minutes.
 
 La situation de Gémier au Théâtre de la Renaissance
 n'est pas sans analogie avec la situation que nous
@@ -54,7 +53,7 @@ nos abonnés de vouloir bien nous envoyer les programmes, affiches, circulaires 
 viendraient en mains. Nous en constituerons des dossiers. Nos abonnés sauront choisir, nous renseigner
 sans nous encombrer.
 11 faut se promener, ces semaines-ci, par les rues et
-parles routes. Il faut lire les affiches. Il faut lire attentivement les journaux. Il faut lire les circulaires. Il faut
+par les routes. Il faut lire les affiches. Il faut lire attentivement les journaux. Il faut lire les circulaires. Il faut
 collectionner les programmes. Il faut même, autant
 qu'on le peut, assister aux réunions, écouter les boniments. Ce commerce est d'un enseignement formidable.
 Quoi que l'on pense et quoi que l'on puisse penser du
@@ -410,7 +409,7 @@ l'ignorance, ils se sont avisés, pour se rendre heureux,
 de n'y point penser.
 Nonobstant ces misères, il veut étre heureux, et ne
 veut étre qu'heureux, et ne peut ne vouloir pas l'être;
-mais comment prendra-t-? Il faudrait, pour bien
+mais comment s'y prendra-t-? Il faudrait, pour bien
 faire, qu'il se rendit immortel: mais, ne le pouvant, il
 s'est avisé de s'empêcher d'y penser.
 Si l'homme était heureux, il le serait d'autant plus
@@ -439,13 +438,11 @@ nouvel état.
 
 [p. 22] Je lis dans le Mouvement Socialiste, numéro 79, du
 samedi 15 février 1902, sous la signature de M. W.-H.
-Vliegen, Amsterdam, premier février 1902,
-Hollande. le Ministère et le militarisme
+Vliegen, Amsterdam, premier février 1902, Étranger, Hollande. le Ministère et le militarisme
 La Hollande est un pays qui s'oppose terriblement au
 moloch du militarisme, parce que, comme la France, elle
 doit se saigner de deux côtés. Elle a une armée et une flotte.
-L'armée et la flotte de la métropole coûtent par an environ
-millions de florins, soit 80 millions de francs. Le ministère « chrétien » a immédiatement augmenté le budget de
+L'armée et la flotte de la métropole coûtent par an environ 40 millions de florins, soit 80 millions de francs. Le ministère « chrétien » a immédiatement augmenté le budget de
 la guerre d'un million de florins, et un des plus jeunes et
 plus « démocratiques », membres de la majorité, le docteur
 Talma, a, pour la première fois dans le parlement néerlandais, fait l'apologie du militarisme comme une chose
@@ -484,7 +481,7 @@ volume contient les articles sur le Socialisme et l'Enseignement, sur le Sociali
 remis en vente à la Librairie des cahiers, pour trois
 francs cinquante. C'est dans la seconde partie que
 
-M. Vliegen est allé chercher quelques citations
+M. Vliegen est allé chercher quelques citations tronquées.
 
 Si c'est le docteur Talma qui a interprété les citations de l'Action Socialiste en ce sens que Jaurès aurait
 fait l'apologie du militarisme, le docteur Talma lui premier a commis un faux. Si M. Vliegen a endossé l'interprétation de M. Talma,; comme il semble résulter
@@ -742,8 +739,7 @@ internationaliste exact. Si aujourd'hui le Mouvement
 Socialiste nous renseigne aussi bien, par M. Vliegen, sur
 les affaires de Hollande, que M. Vliegen est renseigné
 sur les affaires de France, à qui croire?
-Nous reproduisons ci-après l'introduction écrite par!
-l'Agriculture, publié récemment chez Giard et Brière
+Nous reproduisons ci-après l'introduction écrite par! M. Sorel au livre de M. G. Gatti, le Socialisme et l'Agriculture, publié récemment chez Giard et Brière
 dans la Bibliothèque Socialiste Internationale.
 
 [p. 33] y a dans le monde beaucoup de thèses qui se maintiennent par la force de la routine et qui ne sont plus
@@ -770,7 +766,7 @@ autant de socialismes que de races, et M. G.Le Bon (1)
 qui existent, à ce point de vue, entre les Latins et les
 Anglo-Saxons; son étude est insuflisante, parce qu'elle
 
-Le Bon. — Psychologie du socialisme.
+(1) G. Le Bon. — Psychologie du socialisme.
 
 [p. 34] est fondée sur les qualifications de la psychologie
 classique; et nous savons que celle-ci a été conçue pour
@@ -999,7 +995,7 @@ Je n'ai pas la prétention de donner ici un tableau
 complet de toutes les formes que peut revêtir l'organisation ouvrière et de rechercher toutes les conceptions
 
 (1) Dans le Lancashire il est de règle que 40 0/0 de l'avantage
-soit attribué aux tisseurs (De Rousiers. — Le trade-unionisme en
+soit attribué aux tisseurs (De Rousiers. — Le trade-unionisme en Angleterre, page 320).
 
 (2) C'est une considération fondamentale au point de vue marxiste,
 
@@ -1037,7 +1033,7 @@ virtuosité spécifique si longtemps considéré comme
 essentiel, l'ouvrier américain se trouve être mieux
 approprié au travail des machines modernes que l'Européen. (1) Non seulement la production est plus forte,
 
-Il y a quelques années des fabricants de boutons de nacre
+(1) Il y a quelques années des fabricants de boutons de nacre
 transportèrent leurs machines de France en Amérique et furent tout
 surpris de voir les Américains produire plus qu'on ne produisait
 dans des pays où cette industrie était traditionnelle.
@@ -1282,10 +1278,12 @@ peut donner aucune garantie à l'industriel. En réalité,
 ce contrat collectif n'est pas un contrat; il n'est qu'une
 promesse dont l'exécution n'est assurée par aucun
 moyen de droit; et la force du syndicat est souvent si
-faible que c'est même à peine une promesse dans cer-
+faible que c'est même à peine une promesse dans certains cas.
+
+(1)
 « L'intermédiaire du syndicat auquel appartient l'une des parties peut être utilement employé si toutes deux y consentent;/il ne
 peut être imposé. » (Office du travail. — Statistique des grèves et des
-recours à la conciliation et l'arbitrage survenus pendant l'année 1899, à
+recours à la conciliation et l'arbitrage survenus pendant l'année 1899, page 509)
 (2) Le Mouvement socialiste, 15 mars 1900, page
 
 [p. 51] Le caractère démagogique de la loi de 1884 (x) apparaît surtout dans l'abolition de l'article 416 du Code
@@ -1342,7 +1340,9 @@ encore (1) devenir inapplicable aux syndicats? Il
 fisent point pour protéger les syndiqués contre les vengeances
 patronales: c'est une manifestation non équivoque du besoin que
 le peuple éprouve de penser à la peine pour arriver à comprendre
-“9 Cest, en effet, un privilège que réclame l'Union des syndicats de
+le droit.
+
+(1) Cest, en effet, un privilège que réclame l'Union des syndicats de
 la Seine /le Mouvement socialiste, 15 mars 1900, page 342); et l'auteur,
 auquel j'emprunte cette information, paraît trouver cela très
 légitime. — Certaines affiches qu'on peut lire sur les murs de Paris
@@ -1490,9 +1490,12 @@ et ils seraient disposés à commanditer des laiteries leur
 fournissant du beurre à bon compte: la coopération
 rurale serait ainsi une annexe d'un magasin urbain;
 
-(1) Le Mouvement socialiste, 15 avril 1901, page
-Le Mouvement socialiste, premier avril 1901, page 388 et page
-G@) Cf. les conclusions du mémoire consacré par M. Varlez à la
+(1) Le Mouvement socialiste, 15 avril 1901, page 4"3.
+
+(2) Le Mouvement socialiste, premier avril 1901, page 388 et page
+393.
+
+(3) Cf. les conclusions du mémoire consacré par M. Varlez à la
 
 [p. 58] impossible d'en méconnaître davantage le vrai caractère!
 L'association agricole est l'association par excellence,
@@ -1599,7 +1602,7 @@ Bizzozzero ont accompli une des œuvres qui prouvent le plus l'énergie de nos v
 célèbre agronome S. Solari à inauguré son système
 d'assolement qui semble destiné à exercer une influence si considérable sur l'avenir de l'Italie. (1)
 
-Sur le système Solari voir: Prévoyance sociale en Italie,
+Sur le système Solari voir: la Prévoyance sociale en Italie,
 page 272, et le livre du professeur F. Virgilii: Il problema agricolo
 l'avvenire sociale. IL existe une trés importante littérature populaire
 destinée à vulgariser la méthode Solari; le clergé catholique s'est
@@ -1647,6 +1650,10 @@ de pas décisifs dans cette voie. IL ne serait pas impossible que l'Italie fût 
 plusieurs fois l'éducatrice de l'Europe; elle pourrait
 l'être encore une fois de plus: car elle semble être arrivée à une situation qui lui permettrait d'élaborer des
 doctrines qui revivifieraient le socialisme.
+
+Georges Sorel
+
+Novembre 1901
 
 (1) Compte rendu sténographique dans le seizième Cahier de la quinzaine, deuxième série, pages 118-119.
 Nous publions ci-après le journal de voyage que
@@ -1754,8 +1761,7 @@ mille inoffensifs Chinois, je n'ai dit à personne si j'approuvais ou désapprou
 A force de chercher, je me rappelle avoir écrit, ily a »
 quelques mois, à un ami étudiant russe pour lui annoncer
 mon arrivée prochaine. Depuis, il y a eu de nouveaux
-troubles universitaires à Pétersbourg et à Moscou: on à
-arrêter, perquisitionner. Mon ami est une noble et
+troubles universitaires à Pétersbourg et à Moscou: on à dû arrêter, perquisitionner. Mon ami est une noble et
 généreuse nature: il a dû être arrêté, condamné peut-être;
 on a dû saisir chez lui ma lettre, et, dans cette lettre purement amicale, sans contenu politique, découvrir des sous-entendus mystérieux et compromettants: Cest la seule,
 
@@ -1764,6 +1770,9 @@ contre moi.
 Vers dix heures du soir, je quitte un moment ma cabine
 pour regarder briller dans la nuit les lumières de Vladivostock. Accoudé sur le bastingage, tout près de ma porte,
 mon policier surveille toujours...
+
+Samedi 22 juin
+
 Il fait très froid; une fine pluie glaciale, que le vent jette
 par paquets, rend le pont intenable. Les grands Coréens,
 qui déchargént des sacs de farine, grelottent dans leurs
@@ -1830,7 +1839,9 @@ infâme, et de plus généreux, dans la nation. Ces braves
 marins allemands parlent simplement, calmement, de ces
 choses atroces. Moi, je ne suis pas encore blasé, l''indignation me serre la gorge.
 
-[p. 69] Toute la matinée, attente, singulièrement énervante,
+[p. 69] Dimanche 23 juin
+
+Toute la matinée, attente, singulièrement énervante,
 d'une décision définitive. À trois heures, le premier capitaine du port vient me rendre visite, en uniforme, l'épée au
 côté, les décorations sur la poitrine. C'est un homme
 charmant, plein de politesse, et même de cordialité. Il
@@ -1863,6 +1874,8 @@ toujours et partout, me serre la main à plusieurs reprises.
 Désormais, tous les policiers, mon policier même, me
 “Saluent avec respect. Vraiment, on ne saurait être plus
 courtoisement expulsé.
+
+Lundi 34 juin
 
 Ce matin, un agent de police vient me chercher et me
 conduit à terre. La chaloupe traverse le port, d'une rare

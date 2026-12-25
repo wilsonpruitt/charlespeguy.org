@@ -107,6 +107,9 @@ les efforts désordonnés de nos adversaires que nos propres divisions et les in
 pourraient la retarder. Elle est certaine parce que la
 nature même des choses et les conditions de la vie l'ordonnent et la préparent. Elle sera méthodique, raisonnée, harmonieuse. Elle se dessine déjà sur le monde
 avec l'inflexible rigueur d'une construction géométrique.
+
+Anatole France
+
 Le Socialiste (1) du 5 août publiait dans sa Semaine
 le commentaire suivant
 Les journaux « socialistes » ont fait les honneurs de leurs
@@ -158,7 +161,9 @@ pris l'esquisse des machines et des outils; on n'a rien
 omis de ce qui pouvait les montrer distinctement aux
 yeux.
 
-[p. 70] Mais ce travail, — celui de d'Alembert lui-même
+[p. 70] Plus loin:
+
+Mais ce travail, — celui de d'Alembert lui-même
 tout considérable qu'il est, l'est beaucoup moins que
 celui de M. Diderot, mon collègue. Il est auteur de la
 partie de cette Encyclopédie la plus étendue, la plus

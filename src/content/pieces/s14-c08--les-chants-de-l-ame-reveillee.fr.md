@@ -61,8 +61,7 @@ Et dont tu entrevois les joints que le temps creuse.
 Par elle on pénétrait dans les allées mystérieuses
 D'un parc domanial où cheminaient des nonnes
 Jadis, en un jadis taciturne où revolent
-Quelques âmes nourries à l'ombre du passé.
-par les oraisons dès le matin bercées,
+Quelques âmes nourries à l'ombre du passé. Là par les oraisons dès le matin bercées,
 
 *les chants*
 
@@ -81,7 +80,7 @@ Dans les sous-bois, dans le sanctuaire des oraisons
 Où se sont effeuillées tant d'arrière-saisons
 Aux battements des cœurs qui prient et qui espèrent.
 N'espère plus entrer aux domaines du Père
-Qui accueillit tant d'âmes, après tant d'erreurs.
+Qui accueillit là tant d'âmes, après tant d'erreurs.
 Car ce n'est plus ici la grand porte où le siècle meurt,
 Mais au delà tu vois la route qui, sournoise,
 Serpente entre les petites maisons bourgeoises
@@ -97,7 +96,8 @@ Ta pensée ressaisit dans un regret soudain
 Les élévations des âmes innocentes
 Qui méditaient les oraisons le long des sentes
 
-[p. 21] Du parc, où elles oubliaient le commerce du monde.
+[p. 21] DE L AME REVEILLEE
+Du parc, où elles oubliaient le commerce du monde.
 Peut-être on y laissait danser et chanter des rondes
 Quelques élèves, demoiselles de qualité,
 Dont tu trouves en toi le fantôme gîté
@@ -113,7 +113,7 @@ Ce n'est plus ici la porte où le siècle meurt.
 Enfant je pense à toi dans ces heures d'hiver,
 Pendant que la rumeur lointaine de la ville
 Circule aux alentours, monotone et tranquille,
-Pendant que le vieux temps d'un train de limace,
+Pendant que le vieux temps va d'un train de limace,
 Pendant que des clartés baignent mes paperasses
 Qui prennent à mes yeux des airs de parchemin,
 Pendant que luit dans l'ombre un buste de Romain,
@@ -140,7 +140,7 @@ Autour de toi, les vieux, blottis près des tisons,
 Et ceux qui rentrent las à la fin des journées
 Et les âmes d'enfants, vers l'inconnu tournées,
 Aiment cet ordre net et lumineux des choses:
-Ils trouvent entre ces quatre murs encloses
+Ils trouvent là entre ces quatre murs encloses
 La logique de France et sa fine douceur...
 
 Je ne te dirai plus les vieux contes berceurs
@@ -215,13 +215,14 @@ J'ai retrouvé les bonnes âmes d'autrefois:
 Elles m'ont conté la patience éternelle
 De ceux qui pourvoient aux nourritures charnelles;
 
-[p. 35] Dans la cité de démence et de désarroi,
+[p. 35] DE L AME REVEILLEE
+Dans la cité de démence et de désarroi,
 En de vieillots quartiers perdus sous des cieux cois,
 J'ai rencontré de fortes âmes d'artisans
 Qui m'ont conté leur vie pieusement étroite
 Sous l'image en bois peint d'une sainte benoîte;
 
-Dans l'école de haine où l'on dégoisant
+Dans l'école de haine où l'on va dégoisant
 Que tout ce long passé fut âcre et malfaisant,
 Des âmes sont venues de l'antique misère
 Dire la charité qui passe en eau courante
@@ -369,7 +370,7 @@ Dans son coin familier, le chien rêve en dormant
 Et s'éveille parfois lorsque le soldat jure…
 
 Il dit les joies qu'il a trouvées dans sa vie dure
-Et raconte le peu qu'il a des batailles.
+Et raconte le peu qu'il a vu des batailles.
 Les garçons, orgueilleux soudain, cambrent la taille.
 Les filles ont de petits rires nerveux,
 Et loin du vieux logis, ces nièces, ces neveux
@@ -379,7 +380,7 @@ La gloire à larges flots pénètre dans la salle.
 
 [p. 53] Jadis nous avons vu…
 
-[p. 55] JADIS nous avons sous verre dans des cadres,
+[p. 55] JADIS nous avons vu sous verre dans des cadres,
 Au mur des chambres où vient le marchand de sable
 De bonne heure fermer les paupières d'enfants,
 Ces croix d'honneur que l'Empereur triomphant
@@ -407,7 +408,7 @@ Informes qui étaient des musiques guerrières,
 L'enfant partait en bondissant dans la lumière,
 De l'élan qui porta la Grèce à Salamine.
 
-Jadis nous avons cette croix qu'illumine
+Jadis nous avons vu cette croix qu'illumine
 Toujours une lueur d'aube dans nos mémoires,
 Et bien d'autres que nous se figurent la voir
 Encore, lorsqu'ils se retournent vers les enfances.
@@ -452,11 +453,11 @@ En des campagnes méthodiques et solennelles
 Qui ressemblaient à des parades sur la place,
 Jusqu'au jour où dans une soudaine bourrasque
 Les uniformes rouges et bleu de roi
-Couraient parmi les blés, les vignes les bois
+Couraient parmi les blés, les vignes & les bois
 Forcer brutalement le sort capricieux.
 C'est par eux qu'à la clarté fine de nos cieux
 Que portent ces coteaux nettement dessinés
-Nous nous sentons si bien où nous sommes nés,
+Nous nous sentons si bien là où nous sommes nés,
 Et travaillons, aimons, prions d'une âme égale.
 C'est par eux que paisiblement nos bourgs s'étalent
 
@@ -586,7 +587,7 @@ En priant Dieu, Notre-Seigneur et Notre-Dame,
 Je les prie de sortir un peu de leur grand calme
 Et de s'approcher de leurs arrière-neveux...
 Et comme au soir, effleurant des doigts les cheveux
-De son enfant qui s'endormir, une mère
+De son enfant qui va s'endormir, une mère
 Lui fait balbutier doucement sa prière:
 De même ces revenants tendres et austères
 Nous feront dire pieusement le *Pater*
@@ -631,13 +632,13 @@ Mais je crains d'entrevoir le fond de vos pensées.
 
 J'imagine les lieux dont vous êtes la reine,
 Le coteau, la maison, les fermes, le village,
-La rivière qui d'un train de vierge sage,
+La rivière qui va d'un train de vierge sage,
 Le dur clocher roman dont les cloches mesurent
 Les jours, les ans, la vie lente des créatures
 Attachées au vieux sol qu'ont fouillé leurs aïeux,
 Les fumées s'élevant, tranquilles, vers les cieux
 Et le jardin qui dévale sous vos fenêtres
-Et le verger où vous guettez ce qui naître
+Et le verger où vous guettez ce qui va naître
 Au bout des fins rameaux quand le printemps sourit,
 Enfin tout ce que vous m'avez un peu décrit
 Quand nous étions assis là-bas sous la chênaie.
@@ -701,7 +702,7 @@ Qui ne pèse pas plus que vos jours de bonheur;
 Il est un clair visage au fond de votre cœur...
 Et vous songez au matin où vos mains peu sûres
 Et lentes, poseront sur cette chevelure
-Que vous aurez s'accroître en fuseaux de soie,
+Que vous aurez vu s'accroître en fuseaux de soie,
 Un voile tout pareil à celui que vos doigts
 Soupèsent tristement à la tombée du soir,
 Vous qui ne pouvez plus ressaisir les espoirs
@@ -710,7 +711,7 @@ Parmi de frais jardins pleins d'ombre et de rosée.
 
 [p. 87] Me voici revenu dans le pays de France.
 Je passe un mois près des forêts de pins. Je pense
-A tout ce que j'ai dans les brumes du Nord
+A tout ce que j'ai vu dans les brumes du Nord
 Et je me sens heureux parmi les sables d'or,
 Le long des promptes eaux que le soleil épuise,
 Sous les cieux purs, voûte éternelle de l'Église
@@ -742,7 +743,7 @@ Nourris aux fortes disciplines d'autrefois.
 Mon Dieu, pourquoi errer si loin d'ici? pourquoi,
 Sinon pour désirer le chemin du retour,
 Sinon pour éprouver des regrets chaque jour
-Tandis qu'on parmi des étranges figures,
+Tandis qu'on va parmi des étranges figures,
 Sinon pour savourer la joie profonde et pure
 De retrouver au bout du clocher qui domine
 Les châtaigniers de la grand place et les chaumines,
@@ -763,10 +764,10 @@ Le plateau choit en pente douce vers la plaine.
 [p. 92] J'y écoute jaser une proche fontaine
 Et la voix des enfants du bourg chanter les vêpres.
 Le visage noueux et barbu d'une chèvre
-Perce les feuilles où la haie s'entrebâille.
+Perce les feuilles là où la haie s'entrebâille.
 
 Les morts, gens de labour, d'oraison, de bataille,
-Sont groupés près de leur église robuste
+Sont groupés là près de leur église robuste
 En attendant leur place au royaume des justes,
 Car leur âme fut droite et leur vie selon Dieu.
 
@@ -791,7 +792,7 @@ Dans le calme du parc...
 Dans le calme du parc où la lune pénètre,
 Au bruissement de l'eau qui rôde au pied des hêtres,
 Au lent murmure de la cloche du couvent,
-Nous avons de doux entretiens, bien avant
+Nous avons eu de doux entretiens, bien avant
 Dans la nuit qui joignait nos cœurs et nos pensées.
 
 Nous parlions du bonheur grave d'être fixés
@@ -801,7 +802,7 @@ Près d'un champ, d'une vigne, ou du jardin qu'on toise
 *les chants*
 
 [p. 96] Pour qu'il ait des allées nobles et raisonnables...
-D'être fixés pour la vie, comme aux arbres
+D'être fixés là pour la vie, comme aux arbres
 Géants des bois se fixe la montée du lierre.
 
 Dans le calme du soir où la pâle lumière
@@ -867,7 +868,8 @@ O vous, étoile du matin, reine du ciel,
 Je vous implore pour ces passants du matin,
 Pour ces êtres qui vont sans joie gagner leur pain,
 
-[p. 101] Leur gîte et les vêtements dont ils s'enveloppent,
+[p. 101] DE L AME REVEILLEE
+Leur gîte et les vêtements dont ils s'enveloppent,
 Afin que dans la crypte aux lumières falotes
 Ils se sentent un jour attirés doucement
 Et qu'ils vous offrent leur journée d'un cœur aimant
@@ -969,7 +971,7 @@ Cependant, sirotant quelque vieille eau-de-vie,
 Dans le suaire gris tombant du ciel éteint,
 J'ai songé au temps où cette ville des villes
 Tenait ou peu s'en faut en deux petites îles
-Sur le fleuve qui d'un train de bête lasse.
+Sur le fleuve qui va d'un train de bête lasse.
 
 Et j'ai songé que des quatre coins de l'espace
 Alors s'acheminaient vers cette humble cité
@@ -1003,7 +1005,7 @@ Ne connaîtrez-vous pas le repos du Seigneur?
 Vous faudra-t-il veiller sans fin le long des heures
 Qui glissent sur tant de sécheresse et de crime,
 Pour empêcher de s'éteindre les clartés fines
-Tremblotant et dans la brume fumeuse?
+Tremblotant çà et là dans la brume fumeuse?
 
 O pauvres vieux patrons, pour nos âmes lépreuses
 Vous faudra-t-il sans fin supplier à genoux,
@@ -1065,7 +1067,7 @@ Venus au jour avec les premiers éléments,
 Ont tressailli de joie au son des Évangiles.
 
 Nos apôtres les ont baptisés gravement,
-Ils ont des chapelles et des images,
+Ils ont eu des chapelles et des images,
 Ils ont transmis là-haut des vœux et des serments,
 
 Ils ont reçu de rustiques pèlerinages,
@@ -1144,7 +1146,7 @@ Protégez le sommeil tout proche des fidèles.
 
 Le vieux curé s'est tenu coi dans les querelles
 Qui partagent les docteurs de la sainte Église,
-que les uns, trop indulgents, le scandalisent
+Vu que les uns, trop indulgents, le scandalisent
 Par les facilités qu'ils donnent aux pécheurs
 Et que les autres sont armés d'une rigueur
 Qu'il blâme au nom du tendre amour que Dieu nous porte.
@@ -1178,7 +1180,7 @@ Et qui vogue, elle aussi, de péril en péril,
 Sous l'orage brutal, sur les bas-fonds subtils,
 Près des gouffres sans fond, près des rochers pointus,
 Et qui s'enfonce et qui monte et qui s'évertue,
-Qui de choc en choc et d'angoisse en angoisse...
+Qui va de choc en choc et d'angoisse en angoisse...
 O mon Église, ô ma cité, ô ma paroisse,
 Que Dieu, parmi tant de tempêtes, vous soutienne.
 Mon Dieu, sur cette nuit, versez la paix chrétienne,
@@ -1200,19 +1202,18 @@ Et connurent les vieux curés du temps jadis.
 
 *les chants*
 
-L'église est qui se rappelle par sa voix
+L'église est là qui se rappelle par sa voix
 (L'immuable soutien des âmes qui se noient,
 Le persistant rocher où s'accrochent les âmes),
 L'église de sa voix grave et lente lui clame
-Qu'elle est tout debout et veille dans la nuit,
+Qu'elle est là tout debout et veille dans la nuit,
 Avec ses tours, avec ses nefs, avec son huis
 Où figurent l'origine et la fin des choses,
 Avec sa crypte où des corps de martyrs reposent,
 Avec le corps et le sang de Notre-Seigneur
 Dans un mystère où ne défilent point les heures,
 Avec son long passé de vêpres et de messes,
-Avec son long passé de vœux et de promesses
-Avec son long passé de supplications,
+Avec son long passé de vœux et de promesses Et de confessions et de communions. Avec son long passé de supplications,
 D'offrandes, de bénédictions et d'absoutes,
 Avec tous les fidèles défunts qui écoutent
 Invisibles et silencieux au fond des pierres
@@ -1265,7 +1266,7 @@ Et poursuivent, par-dessus les toits de la ville,
 L'oraison commencée au jour qu'on les bénit
 Et qu'ils jouèrent un rôle bien défini
 Dans le drame sacré que figure la pierre,
-Dans le drame qui de la chute première
+Dans le drame qui va de la chute première
 Jusqu'à la majesté du dernier jugement
 Dont on voit les acteurs et les événements
 S'étager au-dessus de la porte centrale.
@@ -1388,7 +1389,7 @@ L'oraison commencée au jour qu'on les bénit
 Et qu'ils jouèrent un rôle bien défini
 Dans le drame que la cathédrale figure,
 Dans le drame de la grâce et de la nature,
-Dans le drame qui de la chute première
+Dans le drame qui va de la chute première
 Jusqu'au grand jugement rendu dans la lumière,
 En passant par les patriarches, les prophètes,
 Jésus crucifié, Jésus domptant la Bête,
@@ -1474,6 +1475,7 @@ Que les astres des nuits se penchent vers matines,
 Les voix avec un bruit d'abeilles au labeur,
 Modulent doucement, sans hâte ni langueur,
 Les psaumes de ce mois, de ce jour, de cette heure,
+Les psaumes de l'inquiétude et de la crainte,
 Les psaumes douloureux qui se traînent en plaintes,
 Les psaumes de l'amour qui montent à coups d'ailes,
 Les psaumes de la joie au fond des cœurs fidèles,
@@ -1590,6 +1592,7 @@ Parlant à Jeanne au bord des forêts et des chaumes,
 De la grande pitié qui est en ce royaume,
 Et du saint qui cueillait les petits corps glacés
 
+DE L AME REVEILLEE
 Des enfants qu'on abandonne au bord des fossés,
 Dans les ruisseaux ou sous le porche des églises...
 
@@ -1653,6 +1656,7 @@ Au sommet de la tour massive de l'église
 Où vos âmes pourtant à Dieu se sont promises,
 Vous n'avez pas cherché de vos yeux cois et doux
 La lourde croix de fer qui se tourne vers vous.*
+René Salomé 1911-1912
 
 1911-1912
 

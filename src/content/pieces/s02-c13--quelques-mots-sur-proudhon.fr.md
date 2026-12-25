@@ -128,7 +128,8 @@ Waldeck-Rousseau (1) sont les représentants de cette
 doctrine, qui a pour elle la tradition monarchique de la
 France. On a déjà signalé ici le danger que présente le
 réveil de l'esprit saint-simonien parmi les intellectuels
-venus au socialisme
+venus au socialisme (2).
+
 Les réformes qui se font partout peuvent aboutir
 à des résultats bien différents les uns des autres suivant
 les idées que le prolétariat se fera de son rôle; elles
@@ -225,7 +226,7 @@ tête, fier Sicambre; adore ce que tu as brûlé et brûle ce
 que tu as adoré ». Mais ce n'est pas l'empire des Gaules
 qu'il recevrait pour récompense de son baptême...
 Proudhon. Du principe fédératif et de la nécessité de reconstituer le parti de la Révolution. — Œuvres complètes,
-à La vraie, l'unique question entre le parti de la foi et Le
+tome Vlll, pages 206-207 (écrit en 1863) La vraie, l'unique question entre le parti de la foi et Le
 parti du progrès est la question morale, dans laquelle nous
 sommes certains de succomber et nous nous condamnons
 
@@ -268,7 +269,8 @@ mœurs (2) et d'une coterie sans principes..
 . (1) Cet écrit est une polémique à propos de l'unité italienne et du
 pouvoir temporel du pape.
 
-(2) Allusion évidente aux derniers saint-simoniens. [p. 29] Proudhon. De la justice dans la Révolution et dans l'Église,
+(2) Allusion évidente aux derniers saint-simoniens. [p. 29] Proudhon. De la justice dans la Révolution et dans l'Église, tome IV, pages 240-243 (écrit en 1856)
+
 Le premier sentiment que l'homme éprouve à la vue de
 la femme est tout d'amour; il ne s'y arrêtera pas longtemps.
 De l'ivresse des sens il passe rapidement à l'adoration de
@@ -340,6 +342,10 @@ de la pratique du devoir social.
 (1) Madame Ackermann fut, un jour, scandalisée de voir un crucifix suspendu dans la chambre de madame Proudhon.
 
 [p. 31] DOSSIER
+
+JEAN GRAVE ET URBAIN GOHIER
+
+Pai'is, avril 1901 Mon cher Péguy
 
 Tu m'as demandé de mettre au point le différend
 qui s'est élevé entre Jean Grave et Urbain Gohier? Je
@@ -419,9 +425,7 @@ montrer que s'ils sont incontestables, ils sont légers.
 
 Dans les Temps Nouveaux du 5 au 11 janvier, il cracha
 
-son mépris à Vaughan et à Gohier. Dans le numéro du
-
-au 8 mars, il compara Gohier à un tas d'ordures dont
+son mépris à Vaughan et à Gohier. Dans le numéro du 2 au 8 mars, il compara Gohier à un tas d'ordures dont
 
 on s'écarte. Ce sont là des expressions fâcheuses, mais
 
@@ -481,6 +485,8 @@ Autorités anarchistes. Les gens malintentionnés m'ont
 quelquefois représenté comme un anarchiste. On voit bien
 que je n'en suis pas un, puisque j'ai contre moi les personnes qui décernent le diplôme.
 
+U. G.
+
 Il n'y a encore là que des insinuations, de petites
 méchancetés, rien d'irréparable. Je remarque simplement qu'il était assez naturel de la part de Grave de
 s'adresser à Vaughan et non à Gohier, puisque Vaughan était un arbitre accepté; il était bien inutile à ce
@@ -493,9 +499,7 @@ deux mois nous continuâmes à trouver de temps en temps
 dans l'Aurore des filets agressifs contre Jean Grave,
 qui ne répondait pas et ne donna de nouveau prétexte à
 
-) la guerre qu'en laissant passer l'attaque de Girard. Le
-
-février, l'Aurore publia, en première place, un grand
+) la guerre qu'en laissant passer l'attaque de Girard. Le 25 février, l'Aurore publia, en première place, un grand
 
 article de Gohier qu'il est nécessaire de reproduire
 
@@ -569,7 +573,7 @@ pas béni l'état civil. Sur la hiérarchie des rédactions comme
 sur la constitution de la famille, il est intraitable. Il figure,
 d'ailleurs, dans l'annuaire d'une Association scientifique
 à côté de S. M. très catholique le roi d'Espagne, Alphonse
-- Ila moucharder quelqu'un à Montjuich.
+- XIII. Il a dû moucharder quelqu'un à Montjuich.
 Latude ou Silvio Pellico ne parlaient pas plus volontiers
 de « leurs prisons » que M. Jean Grave, incarcéré comme,
 gérant responsable pour l'article d'un anarchiste sérieux.
@@ -598,9 +602,7 @@ eut pour défenseur M. de Saint-Auban, avocat de la Libre
 Parole, rédacteur à l''Écho de Paris, clérico-nationaliste
 effréné. La conclusion me paraît limpide. On l'aurait tirée
 pour moi si, dans le procès de l'Armée contre la Nation,
-j'avais demandé le secours de M. Joseph Ménard ou de
-
-Auffray. .
+j'avais demandé le secours de M. Joseph Ménard ou de M. Auffray. .
 
 Depuis que je lutte sans relâche et sans merci contre les
 prétoriens et contre les jésuites, je n'ai pas été insulté dans
@@ -618,7 +620,8 @@ On attendait une bataille. Nous vîmes des compagnons
 anarchistes se mettre au pain sec pour huit jours, et payer
 vingt francs l'entrée au pesage, pour se trouver au plus
 
-chaud de la mêlée, pour avoir affaire aux ennemis les plus.
+chaud de la mêlée, pour avoir affaire aux ennemis les plus. huppés.
+
 Dès le matin, M. Jean Grave avait filé dans les bois de
 Meudon, malgré les remontrances des autres. L'industriel
 qui fait métier d'aiguiser les couteaux et de charger les
@@ -810,7 +813,7 @@ tergiverser, un certain nombre de camarades se trouvèrent prêts à assumer tou
 Grave pouvait répondre lui-même à Gohier; il ne l'a
 pas voulu. Deux jours avant le grand article de Gohier,
 Charles Albert, dans les Temps Nouveaux, commençait
-un article de portée générale par une citation deM. Louis
+un article de portée générale par une citation deM. M. Louis
 
 [p. 45] Havet à propos de l'affaire Vera Gelo: Il m'est égal
 qu'il paraisse des calomnies dans l'Intransigeant ou
@@ -859,7 +862,9 @@ s'intéressent à la propagande du farouche dynamiteur,
 associé de S. M. le jeune roi d'Espagne: mais elles ne
 s'intéressent pas à la nôtre. -
 
-P.-S. — Tous les renseignements que j'ai publiés dans
+U. G.
+
+P. -S. — Tous les renseignements que j'ai publiés dans
 mon article de dimanche sont littéralement exacts.
 
 Sur un point, Jean Ajalbert me communique un détail
@@ -867,6 +872,8 @@ que l'équité m'oblige à noter. C'est Jean Ajalbert lui-même,
 naguère avocat de La Révolte, qui indiqua M. de Saint-Auban
 comme défenseur à l'accusé du Procès des Trente. Le fait
 subsiste donc, mais avec une justification.
+
+U. G.
 
 Je ne parviens pas à exprimer à quel point la lecture
 de ces lignes me fut pénible, presque douloureuse. Que

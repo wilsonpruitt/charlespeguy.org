@@ -114,7 +114,7 @@ ME AVANT-PROPOS
 
 [p. 13] Le comité modifia, compléta et perfectionna le projet
 du docteur von Wendt; ce nouveau projet, adopté par
-le comité, le sénat et la diète, est devenu la loi électorale du 7/20 juillet 1906.
+le comité, le sénat et la diète, est devenu la loi électorale du y! 7/20 juillet 1906.
 
 Le présent travail se divise en deux parties. J'ai donné
 d'abord une traduction intégrale de la loi électorale. Je
@@ -251,7 +251,7 @@ Temmes, Tyrnävä, Muhos et Utajärvi du bailliage d'Uleå;
 15. Cercle électoral Nord du gouvernement d'Uleåborg,
 comprenant le bailliage de Kemi et les communes de Kuivaniemi, Haukipudas, Kiiminki, Ylikiiminki, Pudasjärvi, Taivalkoski et Kuusamo du bailliage d'Uleå;
 
-16. Cercle électoral de Laponie, comprenant le bailliage
+et 16. Cercle électoral de Laponie, comprenant le bailliage
 de Laponie.
 
 Les villes sont comprises dans‘le cercle électoral auquel
@@ -356,6 +356,8 @@ Le clergé et les présidents de communautés religieuses sont
 tenus de fournir au comité électoral les renseignements
 nécessaires à l'aide des registres et livres ecclésiastiques.
 
+9
+
 Du premier au 15 mars la liste électorale sera mise à la
 disposition de tous, sous la surveillance nécessaire et en un
 endroit convenable dans le district de vote. Il sera donné
@@ -420,6 +422,9 @@ l'arrêt et des pièces de l'affaire, à l'autorité judiciaire suprème du pays
 comité que l'arrêt a acquis force légale.
 Le tribunal suprême fait parvenir au comité électoral, par
 l'intermédiaire du gouverneur, son arrêt dans la cause.
+
+14
+
 Si aucune demande de changement à la liste électorale
 n'a été remise au comité électoral dans les délais prescrits,
 celui-ci doit inscrire sur la liste qu'elle a acquis force légale.
@@ -453,8 +458,10 @@ les élections indiquées dans l'article 15, une nouvelle liste;
 électorale complète avec des listes complémentaires pour
 deux ans sera dressée selon la procédure stipulée dans ce
 chapitre.
-CHAPITRE (
-Des unions d'électeurs et des alliances électorales
+CHAPITRE ( III Des unions d'électeurs et des alliances électorales
+
+18
+
 Si, dans un cercle électoral, des électeurs au nombre d'au
 moins cinquante se sont, par une déclaration écrite portant
 leurs signatures, groupés en vue d'élections déterminées, et
@@ -502,7 +509,7 @@ ou par un délégué pourvu de sa procuration, au plus tard
 le trentième jour avant le scrutin.
 
 [p. 29] Si les pièces ont été remises à la poste assez tôt pour Nue:
-À qu'elles aient parvenir au comité au plus tard le jour dit,: PA:
+À qu'elles aient dû parvenir au comité au plus tard le jour dit,: PA:
 14 elles seront également valables. » 22
 Si un des candidats compris sur la liste de l'union d'électeurs vient à mourir ou cesse d'être éligible, le délégué doit a.
 rayer son nom de la liste.
@@ -531,6 +538,8 @@ Le nombre total des candidats d'une alliance électorale ne
 peut dépasser le nombre des députés à élire par le cercle,
 électoral.
 
+26
+
 La déclaration mentionnée à l'article 23 sera faite par
 écrit et désignera toutes les unions avec lesquelles il est
 constitué une alliance électorale, et leurs listes définitives
@@ -538,9 +547,15 @@ de candidats.
 Cette déclaration sera datée et signée de la moitié au;
 moins des personnes qui ont signé la déclaration de con-
 Stitution de l'union. Pour l'avis à donner au comité central,
-on se conformera aux dispositions de l'article
+on se conformera aux dispositions de l'article 24.
+
+27
+
 L'union d'électeurs qui appartient à une alliance électorale
 ne peut entrer dans une autre alliance. Des alliances électorales ne peuvent s'allier entre elles.
+
+28
+
 Quand une alliance électorale a été déclarée au comité
 central, les listes de candidats portées dans la déclaration
 de formation d'alliance ne peuvent plus subir de changement que celui indiqué à l'article 92. 1 1%
@@ -560,6 +575,8 @@ les formes requises, ou qu'une union n'a pas été constituée
 légalement, avis sera donné à son délégué que la demande
 n'a pas été acceptée; les raisons du rejet seront en même
 temps indiquées.
+
+31
 
 Les demandes faites selon les formes requises par des
 unions légalement constituées sont pourvues d'un numéro
@@ -591,6 +608,8 @@ diète. Le même jour sont examinées aussi les demandes parvenues en retard san
 Si la demande est trouvée acceptable, la liste des candidats
 sera publiée à part comme il est prescrit ci-dessus.
 
+33
+
 Dès que l'impression prescrite dans l'article 32 a eu lieu,
 la feuille contenant les listes de candidats, et, dans le cas
 mentionné à l'article 32 paragraphe 2, la liste spéciale de
@@ -605,13 +624,17 @@ listes de candidats publiées et les déclarations d'alliances
 électorales parvenues au comité.
 Si une déclaration ne peut être acceptée, il est procédé
 comme il est dit à l'article 30, paragraphe
-; Puis la liste imprimée doit être corrigée en tenant compte
+; 2.
+
+Puis la liste imprimée doit être corrigée en tenant compte
 des déclarations acceptées; toutes les listes de candidats
 appartenant à une même alliance électorale y sont réunies
 sous un titre commun et séparées des autres listes, de
 manière que lalliance et les listes de candidats qu'elle
 comprend ressortent nettement. Le groupement ainsi obtenu
 des listes de candidats définitives sera aussitôt imprimé.
+
+35
 
 Le comité central fera ensuite imprimer rapidement des
 bulletins de vote pour tout le cercle électoral, et en enverra
@@ -649,6 +672,9 @@ tions, le scrutin commencera le premier jour du mois qui (il
 commence après soixante jours à dater de la publication
 : du'‘décret, et se continue comme il est dit dans le premier
 paragraphe.
+
+38
+
 Il appartient au comité électoral de prendre toutes les dispositions nécessaires pour les opérations du scrutin.
 En particulier des mesures seront prises pour éviter que
 personne ne puisse obtenir de bulletin de vote avant qu'on
@@ -684,19 +710,26 @@ de ses fonctions.
 
 Lors du scrutin le président du comité électoral montrera
 aux personnes présentes, immédiatement avant le commencement du vote, que l'urne est vide, et ouvrira ensuite l'enveloppe dans laquelle sont placés les bulletins de vote.
+
+43
+
 L'électeur qui veut exercer son droit de vote doit s'annoncer au comité électoral pour retirer un bulletin de
 vote. !
+
+44
 
 Lors du scrutin chaque électeur aura le droit de voter
 pour trois personnes au plus; il doit indiquer, comme
 il est dit à l'article 45, l'ordre dans lequel il désire les voir
 élus.
+
+45
+
 Si un électeur veut donner sa voix à la liste de candidats
 d'une union d'électeurs inscrite sur le bulletin de vote, il
 marquera cette liste d'un trait rouge. S'il veut modifier
 l'ordre des noms sur la liste de candidats, il placera le
-chiffre 1 devant le nom qu'il met en tête et le chiffre
-devant le nom qui doit être le second.
+chiffre 1 devant le nom qu'il met en tête et le chiffre 2 devant le nom qui doit être le second.
 Si l'électeur n'approuve aucune des listes de candidats
 inscrites sur le bulletin de vote, il écrira dans l'espace vide
 
@@ -708,6 +741,8 @@ aussi la profession et le domicile de chacun.
 Puis l'électeur montrera le bulletin plié et fermé au comité
 électoral pour être timbré, et le déposera ensuite dans
 l'urne.
+
+46
 
 L'électeur est autorisé à exercer son droit de suffrage dans
 un autre district de vote que celui sur la liste électorale
@@ -726,12 +761,15 @@ côté extérieur du bulletin de vote avant que celui-ci soit
 
 placé dans l'urne.
 
+47
+
 Après que le bulletin a été placé dans l'urne, il est inscrit
 
 sur la liste électorale que l'électeur a exercé son droit de
 suffrage. Quand un électeur reçoit un extrait de la liste
-électorale pour être employé comme il est dit à l'article
-la remarque doit en être faite sur la liste électorale.
+électorale pour être employé comme il est dit à l'article 46, la remarque doit en être faite sur la liste électorale.
+
+48
 
 Lors des interruptions dans les opérations du scrutin
 l'urne doit être scellée du sceau d'au moins trois personnes
@@ -756,18 +794,22 @@ d'un autre cercle électoral, ils seront lors du comptage
 aussitôt séparés des autres et placés dans une enveloppe
 adressée au comité central de ce cercle électoral.
 
+50
+
 Si les bulletins émis ne peuvent être comptés de suite
 parce que l'heure est trop avancée, il est procédé avec
 l'urne comme il est dit à l'article 48; les bulletins sont
 comptés et placés sous enveloppe le lendemain.
+
+51
+
 Lors des opérations du scrutin un des membres du comité électoral rédige un procès-verbal indiquant le jour du
 scrutin, les membres présents du comité, les heures d'ouverture, de suspension et de clôture des opérations, les
 personnes ayant pris part au vote en vertu d'un extrait de
 la liste électorale d'un autre district de vote et celles d'entre
 ces personnes qui appartiennent à un autre cercle électoral,
 le nombre des bulletins émis et des personnes qui ont voté,
-… et l'heure à laquelle les enveloppes mentionnées à l'article
-ont été fermées. Une empreinte des sceaux employés est
+… et l'heure à laquelle les enveloppes mentionnées à l'article 49 ont été fermées. Une empreinte des sceaux employés est
 marquée sur le procès-verbal.
 
 [p. 38] Les opérations se terminent par la lecture du procès-verbal et l'annotation faite par le président du comité que
@@ -777,20 +819,25 @@ dans une enveloppe adressée au comité central du cercle
 Des formulaires imprimés de procès-verbaux sont fournis
 au comité électoral par les soins du sénat.
 
+52
+
 Le président et un membre du comité porteront aussitôt
 que possible en personne au bureau de poste le plus proche
 les bulletins mentionnés à l'article 49 et le procès-verbal de
 scrutin, placés sous enveloppes séparées.
 
+53
+
 Dans le cercle électoral de Laponie chaque électeur ne
 votera que pour une personne, et pourra employer le bulletin qu'il veut. On se conformera par ailleurs, pour les
 élections à la diète dans le cercle de Laponie, aux dispositions de la présente loi dans leurs parties applicables.
-CHAPITRE
-Des principes pour le calcul des voix "114
+CHAPITRE VI Des principes pour le calcul des voix "114
 
 Celui pour qui l'électeur a voté en première ligne reçoit une
 voix, le second une demie et le troisième un tiers de voix.
 Le chiffre total des voix ainsi obtenues par chaque candidat constitue son chiffre de voix.
+
+55
 
 Si un de ceux pour qui l'électeur a voté n'est pas éligible
 ou n'est pas désigné nettement, la voix de l'électeur compte
@@ -805,6 +852,9 @@ ou employé un bulletin autre que celui fourni par le
 comité électoral,
 ou si le bulletin de vote n'est pas timbré,
 le bulletin est nul.
+
+56
+
 Les bulletins de vote émis pour la liste de candidats d'une
 mème union d'électeurs comptent ensemble comme un groupe
 de voix.
@@ -835,6 +885,8 @@ des bulletins obtenus par le groupe de voix composé, le
 second la moitié, le troisième le tiers, le quatrième le quart
 et ainsi de suite.
 
+59
+
 Si, dans des bulletins de vote n'appartenant à aucun
 groupe de voix, des voix ont été émises pour une seule et
 même personne, la somme de ces voix constitue son chiffre
@@ -845,17 +897,25 @@ simples ou composés, la somme des chiffres de comparaison
 qu'il a obtenus dans ces groupes constituera son chiffre de
 comparaison définitif.
 IL en sera de même, si quelqu'un a un chiffre de comparaison dans un groupe de voix et en même temps un chiffre
-de comparaison d'après l'article
+de comparaison d'après l'article 59.
+
+61
+
 Le chiffre de comparaison résultant de l'addition définie
-par l'article paragraphe 1 ne peut dépasser celui qui
+par l'article 60 paragraphe 1 ne peut dépasser celui qui
 serait échu au candidat si tous les groupes de voix envisagés
 avaient constitué un groupe de voix composé. (
+
+62
+
 En cas d'égalité du chiffre de voix ou du chiffre de comparaison, le sort décide du classement.
 
 [p. 41] EIRE va à :
 
 De la fixation des résultats du scrutin
 et de la rédaction des mandats
+
+63
 
 Dès que les bulletins de vote d'un district sont parvenus
 au comité central, les enveloppes doivent être ouvertes et
@@ -870,6 +930,9 @@ de voix sont séparés des autres, et on additionne les voix
 qui, d'après ces bulletins, sont échues à la même personne.
 Les bulletins de vote nuls sont mis à part et placés ensuite
 dans une enveloppe spéciale qui est cachetée.
+
+64
+
 Après que les bulletins de chaque district de vote ont été
 ainsi comptés et mis en ordre, et les voix émises additionnées comme il est dit à l'article 63, tous les bulletins de vote*
 provenant des divers districts et appartenant au même
@@ -881,13 +944,15 @@ les candidats dans chaque groupe de voix simple sont
 classés d'après la grandeur de leurs chiffres de voix, et on:
 
 [p. 42] marque les chiffres de comparaison qui leur sont échus
-d'après l'article 57 paragraphe
+d'après l'article 57 paragraphe 2;
 
-les candidats dans chaque groupe de voix composé
+b) les candidats dans chaque groupe de voix composé
 sont inscrits dans l'ordre déterminé à l'article 57 paragraphe 2 et avec les chiffres de comparaison calculés d'après
 le paragraphe 2 dudit article;
 
-: les candidats portés sur des bulletins n'appartenant à
+: ;
+
+c) les candidats portés sur des bulletins n'appartenant à
 aucun groupe de voix sont inscrits isolément, leur chiffre
 de voix leur servant de chiffre de comparaison comme il est
 dit à l'article
@@ -900,6 +965,8 @@ aux articles 60 et
 ( tous les candidats sont à nouveau classés d'après la
 grandeur de leurs chiffres de comparaison définitifs; ces
 chiffres sont également inscrits.
+
+66
 
 Après que tous les candidats ont été rangés d'après la
 
@@ -950,6 +1017,8 @@ procédé de même.
 Dans le cercle électoral de Laponie, si l'élu refuse d'accepter la charge, ou si une vacance se produit autrement, de
 nouvelles élections devront avoir lieu sans retard. Le gouverneur fixera par voie d'arrêté la date du scrutin.
 
+68
+
 Le mandat de député à la diète aura la teneur suivante:
 
 « Aux élections à la diète, qui le... ont eu lieu
@@ -976,6 +1045,9 @@ dans une enveloppe qui est scellée des sceaux du comité
 central et du président, et conservée jusqu'à la fin des élections suivantes.
 Tous les calculs doivent être reliés ensemble, placés de
 même sous pli scellé et conservés comme annexe au procès-verbal. ;
+
+70
+
 En cas d'interruption dans les opérations de scrutation,
 tous les bulletins de vote et calculs doivent être conservés
 de telle sorte que personne n'y puisse avoir accès.
@@ -997,6 +1069,8 @@ Chacun d'eux est mentionné avec l'indication de ses nom,
 profession et domicile, ainsi que de son chiffre de voix et
 de son chiffre de comparaison.
 
+73
+
 Le comité central doit de suite informer le gouverneur,
 ainsi que les comités électoraux du cercle des résultats du
 scrutin, et publier ces résultats avec les chiffres de comparaison des élus dans un au moins des journaux de la localité.
@@ -1004,9 +1078,13 @@ scrutin, et publier ces résultats avec les chiffres de comparaison des élus da
 En outre le comité central fera rapidement parvenir à
 chacun des élus son mandat.
 
+74
+
 Les délégués des unions d'électeurs ont le droit d'assister
 aux séances du comité où sont comptés les bulletins de
 vote et fixés les résultats du scrutin.
+
+75
 
 Les expéditions sortant du comité central sont signées au
 nom du comité par le président et contresignées par le
@@ -1021,9 +1099,16 @@ où les résultats du vote ont été affichés conformément à
 [p. 46] Si des contestations touchant une élection lui sont par- (oh
 “TA venues, le gouverneur demandera aussitôt les renseigne ments et explications auxquelles les plaintes donnent lieu,
 et prononcera au plus vite son arrêt dans l'affaire.
+
+78
+
 Concernant la publication de l'arrêt du gouverneur, l'avis
 à en donner aux parties, et l'appel à faire de cet arrêt, on
-appliquera les prescriptions des articles 12 et 13. MA
+appliquera les prescriptions des articles 12 et 13.
+
+CHAPITRE IX Dispositions spéciales
+
+79
 Toutes les dépenses des comités électoraux seront payées
 par les communes; le prix des bulletins de vote et toutes
 les dépenses des comités électoraux centraux sont payés
@@ -1055,10 +1140,22 @@ avant de le proclamer élu (article 66 de la loi électorale).:
 
 A anis FAN Ho
 
-[p. 49] de Cercles électoraux
+[p. 49] de LA
+
+REPRÉSENTATION PROPORTIONNELLE
+
+DANS LE
+
+GRAND-DUCHÉ DE FINLANDE
+
+Cercles électoraux
 Ce qui frappe quand on étudie les divisions électorales fixées par la loi, c'est leur grandeur.
 La répartition des sièges entre les cercles a donné:
 les résultats suivants: (1)
+
+Cercles Sièges
+
+(1)
 
 de la représentation proportionnelle
 [p. 50] Nous sommes loin des chiffres de 4 à 6 députés
@@ -1214,7 +1311,9 @@ de voter hors de leur cercle géographique, toutes les
 exigences idéales seraient satisfaites. Nous reviendrons
 plus loin sur ce dernier point.
 
-[p. 55] Il est à peine besoin d'insister sur ces institutions.
+[p. 55] Comités électoraux
+
+Il est à peine besoin d'insister sur ces institutions.
 La représentation proportionnelle exige pour chaque
 cercle électoral une autorité chargée des calculs qu'implique le dépouillement du scrutin. Il suffit que le recrutement de cette autorité garantisse son impartialité,
 et que son fonctionnement soit entouré du contrôle suffisant.
@@ -1430,7 +1529,7 @@ français le rend inégal. L'électeur y dispose d'autant de
 voix qu'il y a de sièges dans le cercle. Pourquoi un
 électeur de la Seine aura-t-il 10 suffrages, tandis que
 celui des Basses-Alpes n'en aura que 3? Le fait d'habiter dans une circonscription plus peuplée ne constitue
-_pas de droit à un privilège électoral. L'électeur finlandais, où qu'il soit, ne dispose que de 3 voix. Il subsiste,
+_pas de droit à un privilège électoral. L'électeur finlandais, (lais, où qu'il soit, ne dispose que de 3 voix. Il subsiste,
 il est vrai, l'inégalité des cercles; mais elle est inévitable si on ne recourt pas à la ressource du cercle ) "4
 
 de la représentation proportionnelle
@@ -1501,7 +1600,7 @@ pratique et raisonné de représentation proportionnelle.
 Elle peut se formuler de la façon suivante. Étant donné
 qu'on doit élire un nombre n de personnes, et que plu-!
 sieurs listes CG... ont réuni des suffrages, soient À
-x... ces suffrages. On forme successivement les séries de nombres x, x/2, x/3,… y, y/2, y/3,… z, z/2, z/3,… c'est-à-dire qu'on prend successivement de chaque nombre de
+x... y, z,… ces suffrages. On forme successivement les séries de nombres x, x/2, x/3,… y, y/2, y/3,… z, z/2, z/3,… c'est-à-dire qu'on prend successivement de chaque nombre de
 suffrages la totalité, la moitié, le tiers, etc. Les chiffres
 
 ainsi obtenus sont rangés par ordre de grandeur décroissante, et les n sièges à pourvoir sont affectés aux
@@ -1512,17 +1611,15 @@ présentant 7 candidats chacun. Le parti A réunit:
 [p. 65] En opérant les divisions indiquées, on. forme les
 séries :
 
-Comme on le voit, le parti obtient 4 sièges, À en a
-il serait tiré au sort.
+Comme on le voit, le parti obtient 4 sièges, À en a 2 et G I. S'il y avait 8 sièges, A et C arrivant ex œqiio, il serait tiré au sort.
 
 Les chiffres obtenus ci-dessus sont attribués aux partis d'une façon en quelque sorte abstraite. Mais on peut
-aussi convenir de les appliquer à chaque candidat. Si
-candidats de la liste présentés dans cet ordre, nous
+aussi convenir de les appliquer à chaque candidat. Si nous désignons par Ba, lib, Bc, Bd, Be, Bf et Bg les candidats de la liste présentés dans cet ordre, nous
 dirons que, dans la concurrence, se présente avec
 un chiffre de 6.000 voix, avec 3.000, etc. Tout se
 passe donc comme si chaque électeur du parti avait
 
-. C'est la conception de la règle de d'Hondt qui est à la
+. accordé à Ba i voix, à Bh '/. voix,… à Bg '/, de voîx. C'est la conception de la règle de d'Hondt qui est à la
 base de la loi finlandaise. Chaque candidat se présente
 affecté d'un coeflicient (ou de plusieurs le cas échéant),
 qui détermine son classement, — Cette manière de formuler la règle devenait nécessaire du moment qu'on
@@ -1532,7 +1629,8 @@ sur les différents bulletins de vote une valeur différente,
 
 de la représentation proportionnelle
 [p. 66] il fallait trouver un symbole de cette valeur. De là la
-règle formulée dans l'article
+règle formulée dans l'article 54-
+
 Le système des groupements d'électeurs présentant
 une certaine complexité, les calculs à effectuer lors du
 dépouillement du scrutin participent de cette complexité. Les lecteurs non familiarisés avec ces questions techniques trouveront sans doute ces calculs
@@ -1643,10 +1741,13 @@ contenterons à moins de frais.
 Soit donc un cercle élisant 9 députés. Il y a en présence :
 1° Une alliance électorale (parti A) comprenant 3 unions
 HIER A;, A+, A>, dont les listes de candidats sont respectivement
-1 {4° Une union isolée D avec les candidats Da, Db, Dc;
+Aa, Ab, Ac; Ad, Ae, Af; Ag, Ah, Ai;
+
+2° Une alliance B avec 2 listes d'unions Bj et B2. Candidats: Ba, Bb, Bc et Bd, Be, Bf;
+
+3° Une alliance G avec 2 listes: Ca, Cb, Ce et Cd, Ce, Cf; {4° Une union isolée D avec les candidats Da, Db, Dc;
 5° Une union isolée avec les candidats Ea, Eb, Ec.
-La liste A, a 2.200 suffrages; 1.600 conservent l'ordre
-Les voix acquises par chacun seront donc:
+La liste A, a 2.200 suffrages; 1.600 conservent l'ordre proposé; 450 adoptent Ab, Aa, Ac et 150 Ab, Ac, Aa. Les voix acquises par chacun seront donc:
 Les trois candidats conservent leur rang, et on
 a: Chiffre de voix Candidat Chiffre de comparaison
 
@@ -1657,7 +1758,10 @@ La liste A, a 3.500 suffrages. Admettons que, dans le
 calcul des voix, le chiffre de voix de Ah soit inférieur à
 celui de Ai. L'ordre et les chiffres de comparaison /2
 seront alors:!
-—7.500 suffrages. Les chiffres de comparaison primaires, indiqués ci-dessus, permettent le classement
+
+Ag 3.500, Ai 1.750, Ah 1.166 '/s-
+
+L'alliance A a réuni en tout a.aoo -j- 1.800 + 3.500 —7.500 suffrages. Les chiffres de comparaison primaires, indiqués ci-dessus, permettent le classement
 des candidats. En suivant la règle indiquée pour les
 chiffres de comparaison que j'ai appelés secondaires,
 on voit que la liste devient
@@ -1670,7 +1774,7 @@ ordre Be, Bd, Bf. Le classement dans l'alliance à
 ; Chiffre primaire Candidat Chiffre secondaire
 
 Les deux listes de l'alliance ont respectivement:
-LA 2.750, et 1.450 voix; l'ordre des candidats dans
+LA 2.750, et G2 1.450 voix; l'ordre des candidats dans
 les listes n'est pas changé. On a alors pour l'alliance: La liste D a 3.100 suffrages; l'ordre des candidats
 n'est pas modifié. Les chiffres de comparaison sont donc:
 La liste a 1.500 suffrages; passe avant, Æb. il
@@ -1910,10 +2014,10 @@ plaisent aux différents groupes d'électeurs: elles se
 manifestent dans ces votes préliminaires. On ne voit
 pas de place pour une pression du comité central.
 Au contraire l'expérience des élections finlandaises
-À de lui.
+À montré que l'électeur renâcle parfois, quand il on a le pouvoir, et qu'on est alors obligé de tenir compte de lui.
 Classement définitif des candidats
 Revenons à l'exemple de scrutin étudié plus haut.
-Supposons que, dans l'alliance A, Ae et Ab, Ah et Af soient les mêmes personnes; de même dans l'alliance! À
+Supposons que, dans l'alliance A, Ae et Ab, Ah et Af soient les mêmes personnes; de même dans l'alliance! B Bc et Be. Dans la liste D, Db est le même que Bd; Ec
 est le même que Ab. Enfin, parmi les candidats isolés,
 F est le même que Ca, le même que Bb.
 Le classement des alliances se modifie. Dans l'alliance et disparaissent. Ah a pour chiffre pri-
@@ -1936,10 +2040,12 @@ aurait été :
 pour D un. Trois candidats seraient différents.
 4 » Les dispositions prises pour le remplacement de députés sortant avant la fin de la législature n'ont pas
 besoin de commentaires. C'est ainsi que le suppléant de
-+4. sera, non Ah, mais Ai qui sur la liste est placé
++4. sera, non Ah, mais Ai qui sur la liste A3 est placé
 avant lui; le suppléant de Ah sera pris dans la liste: à
 
-[p. 83] Le meilleur des systèmes électoraux est évidemment
+[p. 83] Manœuvres électorales
+
+Le meilleur des systèmes électoraux est évidemment
 celui qui, non seulement permet à toutes les opinions
 d'être représentées, mais encore empêche les manœuvres
 tendant à fausser le sens du scrutin. — Dans le système
@@ -1965,7 +2071,13 @@ loi autorise des candidatures communes. Dans ces conditions, on peut concevoir d
 de la représentation proportionnelle EUR
 [p. 84] désigne Ba, et Bc. Supposons que A ait 2.700 suffrages, 3.000. On aurait alors:
 
-obtient 2.850 voix et passe avant Aa;
+Aa 2.700 Ba 3. 000
+
+Ab 1.350 Ab 1.500
+
+Ac 900 Bc i.ooo
+
+Ab obtient 2.850 voix et passe avant Aa;
 
 2° Un parti fort se dédouble et met au second rang un
 candidat commun pour obtenir une place de plus. Supposons un parti À comptant sur 12.000 voix. Il se divise

@@ -26,7 +26,7 @@ d'artillerie de forteresse. Au cours de manœuvres, dans
 la montagne, par un temps assez dur, il avait contracté
 une pneumonie, qui, dans une constitution appauvrie
 par le surmenage intellectuel, et déjà entamée par suite
-d'hérédités fâcheuses, se transforma bientôt en phtisie
+d'hérédités fâcheuses, se transforma bientôt en phtisie galopante.
 
 Il faut vous dire que dans les hôpitaux, notre attitude à nous, médecins, est assez différente de la hauteur voulue des majors de corps de troupe. Tout en faisant la part des tempéraments et des humeurs particulières, il faut bien reconnaître que, n'ayant pas à faire
 face aux exigences de la discipline et à déjouer les
@@ -369,7 +369,7 @@ Et l'autre, le Parisien, se tourne vers la compagnie,
 la prend à témoin, commente d'un clignement d'yeux et
 d'un sourire:
 
-— Tu vois,
+— Tu vois, i s'dessale.
 
 Et d'autres enfin, Parisiens également, d'allure inquiétante, avec de mystérieux tatouages sur la peau, sur
 qui on se chuchote des histoires, qui parlent de sonner
@@ -960,7 +960,7 @@ le cœur, le noie. J'ai froid; de grands frissons traversent ma chair enfiévré
 
 [p. 39] Le camp
 
-Figurez-vous une plaine, nue, immense. et
+Figurez-vous une plaine, nue, immense. Çà et
 là quelques petits bois de pins chétifs et rabougris, allongeant leurs branches au ras du sol, rapetissés par toute
 cette étendue. Partout de la craie; les ouvrages, les
 redoutes, les batteries qui se dessinent au loin ont l'air
@@ -1194,7 +1194,7 @@ rimes.
 
 Mes enfants j'en ai bien vu d'autres
 
-Car avec vous, j'étais au premier rang.
+A Austerlitz, à Marengo. Car avec vous, j'étais au premier rang.
 Nous serons toujours triomphants;
 Ni les obus, ni la mitraille
 
@@ -1739,7 +1739,9 @@ de choux.
 
 — Pied de choux!
 
-— Croquant! Pour ces citadins c'est l'injure suprême. Ils rient, excités, ragaillardis, humant dans
+— Andouille!
+
+Croquant! Pour ces citadins c'est l'injure suprême. Ils rient, excités, ragaillardis, humant dans
 air, où vibrent encore les mots de gueule, les relents
 évoqués du ruisseau natal.— Ils sont vaguement flattés
 de m'avoir pour public, et comme je m'intéresse, ils
@@ -1997,7 +1999,7 @@ béante. C'est étrange et terrible: on dirait un monstrueux travail de Cyclopes
 
 Tout à coup une voix lointaine sort d'un cornet
 acoustique: en avant; la machine siffle, souffle, la
-vapeur fuse, les engrenages du treuil de fer grincent,
+vapeur fuse, les engrenages du treuil de fer grincent, sonnent, tournent. Attention. Feu.
 
 Et là haut sur nos têtes, une détonation formidable.
 retentit, les deux pièces partent à la fois. L'air vibre et
@@ -2411,8 +2413,7 @@ Telle quelle, la voici:
 Dans cette vie
 Où tout varie
 Où chaque pas,
-Nous conduit au trépas,
-L'as de carreau.
+Nous conduit au trépas, Portons gaiment, portons gaîment L'as de carreau.
 
 Cela se chante à la manière antique, par deux demichœurs qui se renvoient les mots (oh! ce trépas, chanté
 par Boche), et se termine par un point d'orgue majestueux sur l'as de carreau.

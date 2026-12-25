@@ -53,7 +53,7 @@ U. P.; M. Gaston Rabaud, notamment, a relu sur:
 D'où et comment est venue l'idée de réunir en un
 congrès toutes les Universités populaires de France?
 Il serait bien malaisé de l'établir exactement; en tous
-cas, vers la fin de l'année 1903, cette idée était « dans
+cas, vers la fin de l'année 1903, cette idée était « ce dans
 l'air », car dans beaucoup de conversations entre camarades, on entendait parler du congrès comme d'une
 chose prochaine; et à la réunion mensuelle de la Fédération des Universités populaires de Paris, le 13 décembre 1903, un délégué proposait « qu'une commission soit nommée pour étudier la possibilité d'un congrès de toutes les Universités populaires de France ».
 Cette motion était adoptée à l'unanimité, et les délégués décidaient de mettre une somme de 100 francs à
@@ -149,8 +149,7 @@ Le programme du Congrès sera arrêté définitivement
 
 vers le 15 février et envoyé de suite aux Universités populaires adhérentes.
 Pour les Membres de la Commission provisoire
-d'organisation :
-Charles GUIEYSSE
+d'organisation : H. Ablonet, Charles GUIEYSSE
 il En vous communiquant cette circulaire, j'ajoute que
 des démarches seront faites pour obtenir la réduction
 de 50 o/o sur les chemins de fer, et pour obtenir les
@@ -161,9 +160,11 @@ meilleures conditions de logement. Ni
 rapidement possible, je vous prie d'agréer, monsieur et
 cher camarade, mes bien cordiales salutations.
 
-mission annonçait qu'il avait reçu les adhésions provi
+Le Secrétaire de la Fédération des U. P. Paul Kastor
 
-[p. 13] soir es de Universités populaires (55 de province,
+A la réunion du 13 mars, le secrétaire de la mission annonçait qu'il avait reçu les adhésions provi
+
+[p. 13] soir es de 80 Universités populaires (55 de province,
 25 de Paris et banlieue). Les délégués décidaient donc
 qu'il y avait lieu d'organiser le Congrès, et la Commission envoyait à toutes les Universités populaires la
 deuxième circulaire suivante::
@@ -198,6 +199,9 @@ porter atteinte d'aucune manière à l'autonomie des diverses
 organisations.
 Les travaux du congrès sont divisés en cinq sections
 Statuts, moyens financiers, normaux et extraordinaires.
+
+2° Institutions annexes
+
 Rapports avec les organisations syndicales, coopératives,
 — Patronages, mutualités.
 3° Enseignement et éducation
@@ -230,6 +234,11 @@ Mouffetard, 56, rue Mouffetard. — Allocution du président.
 À 10 heures. — Réunion des commissions.
 Après-midi: 2 heures. — Séance plénière et discussion des
 rapports généraux.
+
+Lundi 23 mai
+
+Matin: 8 h. 30. — Séance plénière.
+
 Après-midi: 2 heures. — Réunion des commissions pour
 l'examen des vœux.
 A 4 heures. — Séance plénière.
@@ -270,6 +279,8 @@ je CONS Kate Es
 
 Séance du Dimanche 22 Mai
 
+(matin)
+
 Ouverture de la séance à 9 heures.
 
 Souhaits de bienvenue aux camarades des départements par le camarade Kastor, secrétaire de la Fédération des Universités populaires de Paris et banlieue.
@@ -280,11 +291,10 @@ individuels.
 
 Nomination du bureau:
 
-des amis des Universités populaires.
+Président: M. Gabriel Séailles, Président de la Société des amis des Universités populaires.
 Assesseurs: Madame DEspARMET-RUELLO, de la Fédération
 
-de Lyon.
-le Docteur PLANCHON, de Montpellier.
+de Lyon. M. le Docteur PLANCHON, de Montpellier.
 Secrétaires: MM. BrxvauLr, de Chinon.
 Kasror, de Paris.
 Picipre, de Paris.
@@ -354,7 +364,9 @@ Première Commission: Organisation générale Président: Casevitz (Fédération
 
 dixième). Deuxième Commission: Institutions annexes Président: Mercier (Angers); Assesseur: Pernet (Mouffetard); Secrétaire: Challaye (Évreux et Laval); Rapporteur : CLAIR (Fraternelle),
 
-2140 GiRARD (Montrouge); Secrétaire : Madame Maria Vérone (Égalité du neuvième); Rapporteur: Gaston Rabaud
+Troisième Commission: Enseignement et Éducation
+
+Président: Bouniol (Montpellier); Assesseur: André GiRARD (Montrouge); Secrétaire : Madame Maria Vérone (Égalité du neuvième); Rapporteur: Gaston Rabaud
 (Paris).
 Quatrième Commission: Fêtes et Distractions Président: Maurice Bouchor (Paris); Assesseur: Mertz (Meaux); Secrétaire: Coulet (Marseille); Rapporteur: Georges BAER (Foyer du Peuple).
 
@@ -425,7 +437,7 @@ de leurs membres font partie d'un syndicat.
 COOPÉRATIVES
 Dans les coopératives, les Universités populaires
 devraient toujours rencontrer un bon accueil, car ne
-visent-elles pas le même but? Tandis que les coopératives cherchent à affranchir le travailleur sur le terrain économique par l'organisation de la production et
+visent-elles pas le même but? Tandis que les coopératives cherchent à affranchir le travailleur sur le terrain Tain économique par l'organisation de la production et
 de la consommation, les Universités populaires cherchent à l'affranchir moralement en le débarrassant de
 tous les dogmes et les préjugés qui obscurcissent
 encore son cerveau, en lui montrant les beautés de la
@@ -533,7 +545,7 @@ ne ment de la société capitaliste d'aujourd'hui et l'avènement de la sociét�
 Prenons donc, camarades, la résolution de faire tous
 nos efforts pour amener le plus tôt possible ces rapports si désirables. La tâche, nous en sommes certains,
 nous sera facilitée par les militants des différentes
-à Le rapporteur, ni
+organisations en cause. Le rapporteur, ni
 
 grès discute sur le mode de votation. Plusieurs cama- à
 rades sont d'avis qu'il n'y a lieu d'émettre aucun vote Ne
@@ -737,13 +749,14 @@ distractions sans nombre, se fixe difficilement; et [p. 41] pourtant c'est avec 
 dans les rapports, un mouvement progressif général
 dans les premiers mois de 1904.
 
-L'idée, bonne en soi, répondant à un besoin social,
-germé; et ceux qui viennent à nous aujourd'hui, sans
+L'idée, bonne en soi, répondant à un besoin social, a germé; et ceux qui viennent à nous aujourd'hui, sans
 emballement, parce qu'ils ont constaté l'utilité de notre
 œuvre, nous resteront fidèles. Par leur exemple et leur
 
 propagande, ils grouperont, autour de leurs organisations, les éléments d'un succès prochain et durable,
 auquel nous croyons sincèrement.
+
+ORGANISATION GÉNÉRALE, STATUTS
 
 La première question: Organisation générale, statuts, offre beaucoup de points de contact entre les différentes Universités populaires. Partout (une ou deux
 exceptions seulement), la carte d'adhérent est exigée;
@@ -920,7 +933,7 @@ de dons parmi ceux qui s'intéressent à leur œuvre et
 qui s'élèvent au nombre de 300 environ. Les 15 ou
 20 administrateurs, responsables des frais généraux,
 comblent le déficit au moyen d'une cotisation de
-o franc par semaine, plus quand il le faut... Ce sont
+o franc 50 par semaine, plus quand il le faut... Ce sont
 tous des ouvriers.:
 Il ne nous paraît pas que la commission puisse
 conclure, en proposant aux Universités populaires
@@ -972,7 +985,7 @@ améliorée sensiblement, — 600 francs de réserve en un
 [p. 48] an. — Elle est la plus prospère de celles qui nous ont
 envoyé leurs rapports. Le montant des cotisations
 perçues indique au moins 400 membres. Son dernier
-1.500 francs en caisse, une bibliothèque de 1.010 volumes qu'elle enrichit constamment. Ce résultat est
+compte rendu annuel, — novembre 1902-1903, — indique 1.500 francs en caisse, une bibliothèque de 1.010 volumes qu'elle enrichit constamment. Ce résultat est
 atteint presque sans aide (87 francs de dons). Son loyer
 est peu élevé: 333 francs, le local étant seulement destiné aux services et aux bibliothèques; les conférences
 ont lieu à la justice de paix et à l'hôtel de ville. —
@@ -1039,9 +1052,7 @@ arrondissement :
 
 Considérant la situation précaire d'un grand nombre
 d'Universités populaires, pour assurer leur existence et
-faciliter leur développement, le Foyer du Peuple propose
-
-la nomination d'une délégation chargée de s'entremettre
+faciliter leur développement, le Foyer du Peuple propose au Congrès la nomination d'une délégation chargée de s'entremettre
 auprès des directeurs de journaux favorables aux Universités populaires, afin d'obtenir que, pendant un certain
 temps, ils ouvrent dans leurs organes une souscription en
 faveur des Universités populaires;
@@ -1064,6 +1075,8 @@ La commission, croyant avoir rempli sa tâche consciencieusement, adresse son sa
 nouveaux collègues et forme les vœux les plus sincères
 pour la pleine réussite du congrès.
 
+Le rapporteur,
+
 MARIE WATHIER
 
 [p. 51] Après lecture du rapport provisoire, la commission,
@@ -1081,9 +1094,12 @@ Les membres actifs participent à la nomination d'un
 conseil d'administration.
 Les membres adhérents deviendront membres actifs en
 satisfaisant à une ou plusieurs des conditions suivantes:
-avoir trois ou six mois de présence;
-être présenté par deux ou trois membres actifs;
-être agréé par le conseil d'administration;
+
+a) avoir trois ou six mois de présence;
+
+b) être présenté par deux ou trois membres actifs;
+
+c) être agréé par le conseil d'administration;
 d) être agréé par l'assemblée générale des membres
 actifs;
 3° des membres honoraires payant une cotisation comprise entre certaines limites, de 5 à 20 francs par an, par
@@ -1118,21 +1134,39 @@ outre le loyer du bureau de la Fédération.
 Le nombre d'Universités populaires adhérentes était
 au début de 26; il est aujourd'hui de 34, après avoir
 oscillé et être parvenu, de février à mai 1903, jusqu'au
-total de
+total de 41-
+
 Nous n'avons compris dans ces chiffres que les Universités populaires payant régulièrement leur cotisation
 et ayant participé réellement aux travaux de la Fédération.
 Le nombre d'Universités populaires ayant actuellement fait acte d'adhésion, et n'ayant pas signalé leur
-disparition, est, non pas de 34, mais de
+disparition, est, non pas de 34, mais de 40.
+
 (1) La publication de ce vœu a été décidée.
 
 [p. 53] Le budget mensuel ordinaire de la Fédération s'établit
 actuellement comme suit:
+
+i° Recettes
+
 Subvention de la Société des Universités URPE ES MUR francs
-Recettes diverses des services commerciaux
-Appointements de l'employé....... francs
+Recettes diverses des services commerciaux (programmes, etc.) 3
+
+Total francs 207
+
+2" Dépenses
+
+Appointements de l'employé....... francs 125
+
+Affranchissements . . . 35
+
+Papeterie 9
+
+Divers, matériel, frais généraux 13
+
+Total francs 182
+
 Le loyer est payé par la Société des Universités populaires.
-Ce budget laisse donc mensuellement un boni de
-francs environ.
+Ce budget laisse donc mensuellement un boni de 20 francs environ.
 Dans ce budget ne sont pas comprises, évidemment,
 les recettes et les dépenses exceptionnelles, telles que
 deux dons se montant au total de 261 francs 65 et versés
@@ -1142,13 +1176,13 @@ par la Fédération à la commission d'organisation du
 Congrès. La Fédération a. en outre, contribué à plusieurs
 œuvres et organisations. C'est ainsi qu'elle a organisé
 parmi les Universités populaires une souscription au
-monument Zola,souscription qui a rapporté 91 francs
+monument Zola,souscription qui a rapporté 91 francs 50.
+
 Elle a également organisé diverses fêtes etréceptions,
 
 [p. 54] notamment la réception des camarades des Universités
 populaires belges du mois d'août 1903, laquelle réception
-a occasionné un mouvement de fonds de près de
-francs.
+a occasionné un mouvement de fonds de près de 1.200 francs.
 La Fédération put d'ailleurs, grâce aux ressources
 spéciales créées par des fêtes antérieures à l'organisation de la Fédération, contribuer pour une somme de
 426 francs 65 à ces fêtes; notons également la matinée
@@ -1158,13 +1192,15 @@ pour la représentation de la Bonne Espérance, et enfin
 l'organisation d'une souscription pour l'envoi d'un
 camarade à l'exposition de Saint-Louis, par l'intermédiaire du comité central d'organisation des bourses
 de voyage à l'exposition de Saint-Louis, pour laquelle
-il a été recueilli 143 francs
+il a été recueilli 143 francs 30.
 
-L'encaisse de la Fédération était, fin avril, de
+L'encaisse de la Fédération était, fin avril, de 1.356 francs 05, savoir:
 
 243 francs 95 affectés spécialement au fonds de fêtes;
 
 143 francs 30 affectés spécialement au fonds de l'exposition de Saint-Louis;
+
+968 francs 80 disponibles.
 
 La cotisation mensuelle des Universités populaires
 adhérentes fixée dès le début à 3 francs est donc suffisante pour assurer les services de la Fédération.
@@ -1185,7 +1221,9 @@ neuf conférenciers nécessaires mensuellement, il fallait
 donc compter::
 Environ 3 lettres pour une réponse affirmative, ci ........3 timbres
 Environ 1 lettre pour discuter les dates, ci 1 —
-Environ 1 lettre pour mise d'accord, 1 —
+Environ 1 lettre pour mise d'accord, ci i —
+
+Total 5 timbres —
 Soit 5 timbres par conférencier ou 45 timbres en tout
 par mois, soit une dépense de..... francs 6,7.
 Il fallait ajouter les frais de programme, se
@@ -1233,7 +1271,7 @@ de retard.
 
 Enfin, le nombre d''Universités populaires en retard de
 leurs cotisations, qui avait été nul jusqu'en février 1903,
-4 8 en mai; et 15 en juin, sur 41 Universités populaires en
+atteignait 2 Universités populaires en mars; 5 en avril 8 en mai; et 15 en juin, sur 41 Universités populaires en
 ce moment.
 Cet état de choses pouvait devenir dangereux pour;
 l'existence même de la Fédération; aussi le 7 juin 1903,;
@@ -1273,8 +1311,7 @@ considérable.
 
 [p. 58] C'est ainsi que nous avons vu des Universités populaires de cinq à six cents adhérents recouvrer à grand
 peine 30 à 40 francs par mois, et ainsi, non seulement
-se débattre dans des difficultés financières, mais encore
-vis d'elles pour revenir.
+se débattre dans des difficultés financières, mais encore perdre peu à peu leurs adhérents trop endettés vis d'elles pour revenir.
 La vraie solution, à notre avis, est d'exiger dès leur
 échéance le règlement régulier de toutes les cotisations; le versement de petites sommes ne gêne personne et nous recommandons même le recouvrement à
 domicile.
@@ -1435,7 +1472,7 @@ ciers extraordinai- qui l'a fondée. Dans le Conseil de
 res. 4 membres élus, il n'entre pas de
 membres de la Maison du Peuple.
 
-; organisation financière et administrative
+; [p. 66] organisation financière et administrative
 des Tir mer
 actifs ou honoraires
 Les Lizas (Seine) par mois par mois
@@ -1443,7 +1480,13 @@ ES LIMoGEs par mois
 MEAUx par mois par mois. Te
 MoxrreuiL-sous-Bois par semaine
 
-[p. 67] etc:, etc.
+[p. 67] FINANCIERS
+
+ORGANISATION
+
+DONS SUBVENTIONS ALLOCATIONS
+
+etc:, etc.
 
 Fêtes et représenta- Conseil de 9 membres actifs élus à
 tions. À reçu 200 fr. l'assemblée générale pour deux ans,
@@ -1506,7 +1549,8 @@ Holaran rares suppléants renouvelables tous les
 six mois. Une commission de
 50 francs de la Caisse contrôle de 3 membres, ROUES
 à chaque assemblée. Assemblée
-générale
+générale trimestrielle.
+
 Les membres peuvent devenir actifs
 au bout de six mois. Conseil administratif: 9 membres actifs élus pour
 trois ans, renouvelable par tiers
@@ -1610,7 +1654,7 @@ d'ordre dans ce chaos », écrit l'Université populaire de « Limoges.
 
 Et celle de Montreuil: « C'est pour nous un vif désir
 
-que nos causeries et conférences, tout en étant variées,
+que nos causeries et conférences, tout en étant variées, puissent devenir chronologiques, coordonnées. »
 
 Il conviendra toujours de traiter en des conférences.
 
@@ -1628,7 +1672,8 @@ cours pour les adultes, une longue suite de leçons:
 . régulières sur une même matière serait difficile à
 établir.
 à Ce système d'ailleurs est moins propre à réaliser
-notre conception de l'enseignement dans les
+notre conception de l'enseignement dans les U. P.
+
 Il a réussi à Tarbes, à Bayonne, surtout à Lyon;
 mais outre que cette dernière ville dispose de ressources rares, les leçons alternent de façon à plaire
 aux auditeurs par la variété et « certains jours sont
@@ -1681,7 +1726,7 @@ de littérature sur le dix-neuvième siècle, des conférences de biologie, des 
 méthodes syndicales, sur le mouvement ouvrier en
 France et à l'étranger et enfin sur l'art.
 
-L'Union populaire du quatorzième arrondissement a
+Il L'Union populaire du quatorzième arrondissement a
 
 entendu depuis sa fondation des séries sur l'histoire du
 théâtre, sur le dix-huitième siècle, sur l'histoire de la
@@ -1805,7 +1850,7 @@ techniques; la discussion aurait des dessous plus
 solides et les jeunes gens présents tireraient de là des
 indications fructueuses pour le choix d'une carrière.
 A l'Université populaire du quatorzième un boulanger a traité, de façon remarquable, de l'évolution
-de la boulangerie; de même le secrétaire de la fédération du livre et celui de la fédération du papier ont
+de la boulangerie; de même le secrétaire de la fédération du livre et celui de la fédération lion du papier ont
 fait les monographies de ces groupements; un délégué
 du syndicat des typographes de Paris a fait connaître
 comment est préparé un numéro de journal.
@@ -1860,7 +1905,8 @@ est ainsi déblayé pour la prochaine réunion. Ailleurs, (2)
 un adhérent donne un bref aperçu du sujet, pose la.
 question, ensuite les débats sont ouverts.
 La tentative de Persan-Beaumont est particulièrement
-Montpellier.
+
+(1) Montpellier.
 Versailles.
 
 [p. 85] originale: les membres de FUniversité populaire inscrivent sur un registre les questions qu'ils désirent
@@ -1888,7 +1934,8 @@ valeur éducatrice. Les discussions porteront sur les
 causeries et les lectures, commentées ou non, aussi
 bien que sur les conférences. Elles développeront les
 points de vue, feront jaillir plus de lumière et conduiront à plus de vérité. Elles seront du moins une merveilleuse gymnastique pour l'esprit.;
-(Rouen).
+
+(1) Chartier (Rouen).
 
 [p. 86] On y gagnera encore de devenir plus justes les uns
 pour les autres et plus sociables.
@@ -1990,7 +2037,7 @@ profession domine dans un pays; à Choisy, la principale industrie étant la fa�
 un cours d'art décoratif, dessin et modelage.
 Des cours susceptibles d'être utiles dans plusieurs
 professions, par exemple, la sténographie et la comptabilité, les langues vivantes, ont été faits dans plusieurs
-É Laissons donc chaque groupe étendre ou réduire son
+Universités populaires. Laissons donc chaque groupe étendre ou réduire son
 champ d'activité suivant ses ressources, les désirs de;
 ses adhérents, et les besoins locaux.
 Bibliothèque. — La bibliothèque est le complément
@@ -2156,7 +2203,7 @@ et sur laquelle on portait des jugements si prématurés et
 si injustes. On apprend ainsi à réfléchir, à rendre meilleure
 
 justice, à faire une sorte d'examen de conscience et à comparer intérieurement ce que font les autres à ce que l'on
-: fait soi-même; et s'il arrive qu'on en retire et là quelque
+: fait soi-même; et s'il arrive qu'on en retire çà et là quelque
 vanité légère, il est bien plus fréquent qu'on reçoive une
 leçon de modestie. Rien n'est plus salutaire à la rectitude
 
@@ -2590,7 +2637,7 @@ Nous estimons, — et le congrès nous dira si c'est à
 tort, — que toutes ces raisons ne sont pas solides.
 Envisagées au point de vue éducatif, les soirées
 musicales et littéraires sont d'une utilité que la Fraternelle ne conteste pas; en affirmant qu'on les remplacera
-avantageusement parles théâtres et concerts populaires,
+avantageusement par les théâtres et concerts populaires,
 nos camarades semblent supposer tout d'abord que les
 moyens des adhérents aux Universités populaires sont
 suffisants pour que tous, sans distinction, puissent
@@ -2899,7 +2946,12 @@ ouvrages que le ministère de l'instruction publique met
 3° à l'élaboration d'un règlement de Fédération qui
 assure l''échange régulier de livres entre les diverses
 bibliothèques d'Universités populaires.
+
+Le rapporteur,
+
 GEORGES BAËR
+
+DISCUSSION
 
 Sur la première partie: consultations médicales et juridiques, l'Université populaire du Mans indique qu'elle a
 
@@ -2938,7 +2990,11 @@ frais et si populaire de la Carmagnole que tous reprennent au refrain.
 [p. 122] (après-midi) La séance est ouverte à deux heures et demie.
 On reprend la discussion du matin sur l'utilité ou
 l'inutilité des fêtes et représentations théâtrales.
-; Rouen dit qu'il n'y a qu'un moyen de faire comprendre
+;
+
+DISCUSSION suite
+
+Rouen dit qu'il n'y a qu'un moyen de faire comprendre
 -la musique: c'est d'enseigner le chant choral.
 Maurice Bouchor développe par quel choix méthodique
 des œuvres littéraires ou musicales, on pourrait intéresser
@@ -2969,7 +3025,7 @@ De la lecture de ces documents, il résulte que toutes
 les Universités populaires recherchent les moyens?
 d'entretenir entre elles des rapports aussi fréquents que
 possible; elles reconnaissent la puissance d'action des
-groupements et loin de repousser la formation de Fédéaprès la Fédération Nationale, une Fédération Internationale des Universités populaires ou organisations
+groupements et loin de repousser la formation de Fédéaprès quelques-unes concluent logiquement à créer, après la Fédération Nationale, une Fédération Internationale des Universités populaires ou organisations
 similaires.
 
 Quant à celles qui n'ont pas de rapports avec leurs
@@ -3001,7 +3057,7 @@ Montreuil souscrit à une action plus générale, à
 condition qu'elle ne diminue en rien l'eflort que chaque
 libre-penseur doit faire dans sa localité.
 La Fraternelle du troisième arrondissement, Paris,
-seule, rejette la création d'une fédération nationale. A
+seule, rejette la création d'une fédération nationale. Voici en quels termes
 Les rapports des Universités populaires entre elles sont
 peu étendus; on peut même dire qu'en dehors de la Fédération, lien purement administratif, elles n'en ont vraiment
 aucun. Cet état de choses est peut-être regrettable, mais
@@ -3098,10 +3154,14 @@ seraient versées dans cette intention pourraient être
 calculées en vertu du principe de « chacun selon ses
 forces », et d'après le nombre d'adhérents.
 La commission, unanime sur l'utilité des groupements fédératifs, a résumé à grands traits les avantages qu'ils peuvent offrir:
-FÉDÉRÉES OU NON
+
+1° RAPPORTS ENTRE UNIVERSITÉS POPULAIRES VOISINES FÉDÉRÉES OU NON
 Visites de l'une à l'autre, de localité à localité. —
 Voyages, excursions en commun. — Groupement de plusieurs Universités populaires pour les grandes conférences, telles que celles du docteur Poirrier sur la téléséance du lundi 23 mai
 [p. 128] graphie sans fil, qui nécessite un matériel d'expérimentation.
+
+2° RÔLE DES FEDERATIONS DÉPARTEMENTALES ET RÉGIONALES
+
 Groupement et répartition des conférences. — Entente
 avec les conférenciers. — Matériel roulant pour projections. — Collections de vues. — Bibliothèque circulante, échange de livres. — Organisation de tournées
 de représentations littéraires et théâtrales, etc.
@@ -3165,6 +3225,9 @@ de grands services à la cause de l'émancipation intellectuelle du peuple.
 La cinquième commission adresse son salut fraternel
 à ses nouveaux collègues et forme des vœux pour la
 pleine réussite du congrès.
+
+Le rapporteur,
+
 MARIE WATHIER
 Le comité de Limoges, fondateur de cinq sections ou
 Universités populaires, sur le point d'en créer d'autres
@@ -3296,9 +3359,15 @@ représentants des institutions ouvrières: Bourses du Travail, Syndicats, ou Co
 a Souhaite que les Congrès syndicaux et coopératifs
 mettent à leur ordre du jour la question des Universités
 populaires.
+
+IV
+
 Le Congrès des Universités populaires exprime sa sympathie en faveur de la campagne antialcoolique.
 Le Congrès émet le vœu que les Universités populaires
 ayant des buvettes n'y admettent aucune boisson alcoolique distillée.
+
+VI
+
 Considérant que la femme, — cette éternelle esclave, —
 n'est pas toujours émancipée et se trouve par suite adversaire des organisations démocratiques, croyant que celles-ci
 ne sont pas favorables à ses intérêts;
@@ -3325,8 +3394,14 @@ et émet le vœu que dans les prochaines conférences données
 dans les Universités populaires on développe le plus
 souvent possible cette belle et utile maxime: « Si tu veux la:
 paix, prépare la paix », qui peut seule conduire à l'établissement des Etats-Unis du monde.
+
+IX
+
 Comme corollaire du vœu précédent, un camarade propose que l'on vulgarise le plus possible la bonne et saine
 Histoire de France du camarade Gustave Hervé.
+
+X
+
 Le congrès des Universités Populaires émet un vœu en;
 faveur de la séparation des Églises et de l'Etat.;
 Sont renvoyés pour examen jusqu''après la fondation
@@ -3398,6 +3473,8 @@ méditées, peut-être même inaperçues de ceux qui s'y sont Le
 rapprocher d'une façon plus étroite les Universités populaires et le Théâtre du Peuple: tous n'auraient qu'à y
 gagner. Et les récentes représentations de Liberté données
 en province, par le Théâtre du Peuple, ont permis de constater les heureux effets de cet accord: en certaines villes
+
+i',o
 
 [p. 141] le Théâtre du Peuple a aidé l'Université populaire à grouper des auditoires de 2.000 personnes; — et, d'autre part,
 l'Université populaire a fourni au Théâtre du Peuple
@@ -3505,8 +3582,7 @@ théâtre », comme dit Michelet. — Et lorsqu'ils ne poussent
 pas jusque-là leur sympathie, lorsqu'ils ne vont pas jusqu'à
 fraterniser, — ce qui à mon sens n'est pas nécessaire et dans
 certains cas même serait regrettable, — à tout le moins
-écoutent-ils avec intérêt l'expression de sentiments quine
-sont pas les leurs, mais dont il leur est impossible de ne pas
+écoutent-ils avec intérêt l'expression de sentiments qui ne sont pas les leurs, mais dont il leur est impossible de ne pas
 reconnaître la vérité. Ce n'est plus alors la fraternité qui
 est suscitée par le spectacle, c'est, chose bien plus belle,
 et bien plus difficile, les préjugés qui s'évanouissent et la
@@ -3590,8 +3666,7 @@ Universités populaires et que toutes deux étaient des écoles
 de liberté. III En 1792, donc, patriotisme et révolution se confondaient.;
 « La patrie était en danger ». C'est-à-dire que la liberté
 était menacée.
-Les succès de la Révolution et la chute de Louis
-effrayaient l'Europe. Les peuples applaudissaient, pleuraient
+Les succès de la Révolution et la chute de Louis XYI effrayaient l'Europe. Les peuples applaudissaient, pleuraient
 d'émotion. Mais les rois, naturellement, tremblaient et sentaient chanceler leurs trônes. Leur intervention, crurent-ils,
 pourrait rétablir la tyrannie et mettre à la raison la France
 révolutionnaire. Cependant, les officiers français, tous d'origine noble, trahissaient, apportant aux souverains étrangers
@@ -3637,7 +3712,7 @@ nous n'aurions même pas le droit, nous, de chanter l'Internationale.
 
 [p. 149] Notre catalogue analytique sommaire......
 Préparation de ce cahier.........,...
-Fédération des Universités populaires de Paris Ce
+Fédération des Universités populaires de Paris et banlieue; M. Maurice Kahn; M. Paul Kastor,
 secrétaire de la Fédération des U. P.; M. Gaston
 Rabaud, rapporteur de la troisième commission
 congrès des U. 1904,
@@ -3661,15 +3736,20 @@ et régionales; programme du congrès;
 adhésions; signée pour le Comité, Le Secrétaire,
 H. Ablonet; liste des Universités populaires qui
 ont envoyé leur adhésion; départements;
-villes; titres des Universités populaires; délégués ;
+villes; titres des Universités populaires; délégués ; fédérations régionales; Universités populaires;
+
+PROCES-VERBAL DES SEANCES
+
+Séance du Dimanche 22 Mai, matin 25
 
 Ouverture de la séance; souhaits de bienvenue; appel nominal; nomination du bureau;
 allocution de M. Gabriel-Séailles, nommé président; quelques renseignements sur l'organisation du Congrès; le déjeuner; un bureau par
 commission; nomination de ces bureaux; cinq à
 commissions; réunion de ces commissions;
 cinq rapports généraux ;
-Séance du Dimanche 22 Mai, après-midi...
-Rapport de la deuxième commission, institutions annexes; lecture par le camarade Clair, Fe.
+Séance du Dimanche 22 Mai, après-midi... 29
+
+Rapport de la deuxième commission, institutions annexes; lecture par le camarade Clair, rapporteur; syndicats; coopératives; groupes politiques; patronages; mutualités; conclusions
 avant discussion du rapport, discussion sur
 mode de votation; non vote; surtout congrès
 d'études; utile de se compter; ne pourront
@@ -3694,7 +3774,8 @@ membres adhérents ou participants; membres
 honoraires; dons, subventions, allocations; organisation; fédération parisienne des Universités
 populaires, nombre d'Universités populaires adhérentes et recouvrements; compte des disponibilités de la fédération parisienne des Universités
 populaires ; 1902, 1903, 1904; disponible, monument Zola, fêtes, matinées, Saint-Louis, totaux ;
-Séance du Lundi 23 Mai, matin.........
+Séance du Lundi 23 Mai, matin......... ;4
+
 Plusieurs lettres et télégrammes d'excuses;
 rapport de la troisième commission, enseignement et éducation; lecture par le camarade Rabaud, rapporteur; conférences isolées; cours;
 séries; causeries; lectures; discussions; la Politique; enseignement professionnel; bibliothèque; publications; matériel d'enseignement;
@@ -3775,7 +3856,7 @@ au Nouveau-Théâtre, une représentation de RES »
 22610! Liberté, drame en 3 parties avec prologue et
 intermèdes de Maurice Pottecher, musique de SSR
 : 1 après une allocution de Paul Kastor, secrétaire de la Fédération des Universités populaires
-de Paris et de la Banlieue avait organisé
+de Paris et de la Banlieue qui avait organisé
 la représentation, une causerie d'introduction TES
 ù de Maurice Kahn:
 Maurice KAun, — causerie sur Liberté....

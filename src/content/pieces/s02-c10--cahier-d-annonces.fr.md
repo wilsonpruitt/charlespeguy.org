@@ -14,7 +14,9 @@ prononcée contre les cahiers par la majorité d'une
 assemblée générale de la même Société.
 Georges Bellais, co-fondateur démissionnaire de
 la Société nouvelle
-Daniel Delafarge, ancien élève de l'École Normale Supérieure; À
+Daniel Delafarge, ancien élève de l'École Normale Supérieure; Henri Delafarge, étudiant en droit;
+
+Jules Isaac, licencié es lettres, démissionnaire
 de la Société nouvelle;
 René Lavaud, ancien élève de l'École Normale
 Supérieure; Edmond Marix, étudiant endroit; André Poisson, licencié es lettres ;
@@ -24,8 +26,7 @@ Je suis profondément heureux que des amis éprouvés
 garantissent ma défense. Ils me laissent ainsi le loisir
 de travailler. Nos abonnés trouveront annoncés dans ce
 cahier plusieurs moyens de travailler efficacement. Nos
-abonnés universitaires trouveront en particulier, page
-et suivantes, les éléments d'une action urgente.
+abonnés universitaires trouveront en particulier, page 5 et suivantes, les éléments d'une action urgente.
 
 Depuis plus de deux semaines le duel atroce engagé
 entre la Petite République et le Petit Sou vérifie surabondamment tout ce que nous avons dit depuis l'institution de nos cahiers. Mais nous ne serons pas le mauvais
@@ -86,7 +87,8 @@ a renié la justice pour la faveur, la sincérité pour la
 complaisance, et la vérité pour l'unité factice, quand il
 abandonne la réalité des mœurs pour la vanité des
 phrases, quand il renie son idéal pour des manies politiques, il est inévitable que des empestements pourrissent les organes.
-La révolution sociale sera morale, ou elle ne sera pas.
+
+Travaillons La révolution sociale sera morale, ou elle ne sera pas.
 
 POUR LES ÉTUDIANTS RUSSES
 
@@ -149,8 +151,7 @@ fraternité.
 MEETING SALLE D'ARRAS, 3, rue d'Arras, le mercredi 27 mars
 à huit heures et demie du soir
 VOTE D'UNE ADRESSE AUX CAMARADES RUSSES LA CARTE d'Étudiant sera rigoureusement exigée Il sera perçu 0 franc 25 pour les frais
-Hesse (Lettres), Daniel Le Hire (Docteur en droit),
-philosophie), CHarLes PÉGuy (Lettres), DE LA PORTE
+Hesse (Lettres), Daniel Le Hire (Docteur en droit), Jean Longuet (Droit), Ludovic Marchand (Lettres), Maritain (Sciences), Edgard Miliialt) (Agrégé de philosophie), CHarLes PÉGuy (Lettres), DE LA PORTE
 (Agrégé de philosophie), Wersxopr (Lettres).
 
 dixième cahier de la deuxième série
@@ -204,14 +205,13 @@ heures à six heures, tous les jours, excepté le dimanche.
 
 Les étudiants qui veulent envoyer leur nom écrivent
 à Monsieur Jacques Maritain aux soins de M. André Bourgeois,
-administrateur des cahiers,
-rue de la Sorbonne, au second
+administrateur des cahiers, 16, rue de la Sorbonne, au second
 
 Paris cinquième
 
-Adresser les souscriptions pour cette propagande
+Adresser les souscriptions pour cette propagande spéciale à
 
-aux soins de M. André Bourgeois.
+Monsieur Coulon aux soins de M. André Bourgeois.
 Ceux de nos abonnés qui ont à écrire à M. André
 Bourgeois n'ont qu'à introduire dans leur lettre une
 feuille adressée à M. Maritain ou à M. Coulon.
@@ -323,8 +323,9 @@ quelques pourparlers, somme les étudiants de sortir
 ordre est exécuté sans résistance.
 Le lendemain, les trois cent quatre-vingt-douze étudiants dont on avait ainsi constaté la présence étaient
 déférés à une commission mixte, convoquée spécialement, par le ministre de l'instruction publique (x).
-C'allait être la première application de l'oukase du
-juillet 1899.
+C'allait être la première application de l'oukase du 29 juillet 1899.
+
+II. - L'OUKASE DU 29 juillet 1899.
 Voici, textuellement traduits, les articles 1 et 2 de cet
 oukase, intitulé: Règlement provisoire concernant le
 service militaire des élèves des écoles supérieures exclus
@@ -544,6 +545,10 @@ Voici ce qui me paraît caractériser la situation en
 Russie: à Moscou on a promené le drapeau rouge;
 sur le drapeau était écrit: Abolition de l''Oukase de
 
+Paris, 24 mars 1901
+
+Louis Lapicque,
+
 Maitre de conférences à la Faculté des Sciences
 de l'Université de Paris
 Nous lisons dans la Petite République datée du
@@ -659,8 +664,9 @@ Napoléon Bonaparte: c'est la république plébiscitaire,
 c'est la période du Consulat.
 Cette histoire de la démocratie et de la république
 
-pendant la Révolution se divise donc naturellement en
-la république, c'est-à-dire la formation des partis démocratique et républicain sous le régime censitaire, sous
+pendant la Révolution se divise donc naturellement en quatre parties:
+
+i" De 1789 à 1792, les origines de la démocratie et de la république, c'est-à-dire la formation des partis démocratique et républicain sous le régime censitaire, sous
 la monarchie constitutionnelle
 
 ; 2° De 1792 à 1795, la république démocratique; 3° De 1795 à 1799, la république bourgeoise; 4° De 1799 a 1804, la république plébiscitaire. Ces transformations de la cité politique française se
@@ -705,8 +711,7 @@ ordre je les ai exposés.
 
 L'ordre chronologique s'imposait, et j'ai pu le suivre
 strictement dans presque toute la première partie de ce
-travail. Il n'y avait, en effet, pour la période de 1789 à
-qu'à exposer, à mesure qu'elles se rencontrent, les
+travail. Il n'y avait, en effet, pour la période de 1789 à 1792, qu'à exposer, à mesure qu'elles se rencontrent, les
 manifestations des idées démocratiques et républicaines, en les plaçant dans le cadre de la monarchie
 constitutionnelle et du régime bourgeois. Pour les trois
 
@@ -726,7 +731,8 @@ les fois que c'était nécessaire. J'ai tâché de faire voir
 que ces phénomènes divers n'étaient séparés que dans
 mon livre, et non dans la réalité, que c'étaient les
 aspects d'une même évolution. —
-thode ni de mon plan, j'espère qu'on aura du moins,
+
+Si on n'est pleinement satisfait ni de ma thode ni de mon plan, j'espère qu'on aura du moins,
 quant à ma documentation, une sécurité, qui vient de
 la nature de mon sujet. Je veux dire qu'on n'aura pas
 à craindre qu'il m'ait été matériellement impossible de
@@ -763,7 +769,8 @@ de la méthode historique à l'étude d'une époque défigurée par la passion e
 Pris dans nos bureaux ou franco
 Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
-à onze francs par exception, au lieu de 12 francs 10 francs
+à onze francs par exception, au lieu de 12 francs 10 francs 50
+
 Dans une commande égale ou supérieure
 [p. 31] Vient de paraître dans les éditions de la revue
 Pris dans nos bureaux ou franco
@@ -796,11 +803,14 @@ Deux gros volumes 7 francs; l'Affaire Dreyfus. — La revision du procès. Déba
 de la Cour de cassation. Rapport de M. Ballot-Beaupré,
 conclusions de M. le procureur général Manau, mémoire
 et plaidoirie de maître Mornard, arrêt de la cour (29,30
-et 31 mai, premier juin 1899). Compte rendu sténographique extenso. Un gros volume 3 francs
-l''Affaire Dreyfus. — Le procès de Rennes (7 aoûtles Preuves, de l'ancien Jaurès 1 franc
-Histoire des Variations de l'État-Major, par quatre
-Joseph Reinach. Histoire de l'affaire Dreyfus
-Les douze volumes, dans nos bureaux ou franco à domicile, 40 francs. bureaux ou franco
+et 31 mai, premier juin 1899). Compte rendu sténographique extenso. Un gros volume 3 francs 50;
+
+l''Affaire Dreyfus. — Le procès de Rennes (j août- 9 septembre 1899). Compte rendu sténographique in extenso. Trois gros volumes, ensemble 15 francs;
+
+les Preuves, de l'ancien Jaurès 1 franc
+Histoire des Variations de l'État-Major, par quatre anciens dreyfusards i franc Joseph Reinach. Histoire de l'affaire Dreyfus
+
+7 francs Les douze volumes, dans nos bureaux ou franco à domicile, 40 francs. bureaux ou franco
 
 Vient de paraître à la Société nouvelle de librairie
 et d'édition, 17, rue Cujas, Paris
@@ -873,7 +883,7 @@ d'un exercice exact aux républicains sincères qui
 envoient les journaux. Dépenser régulièrement deux
 centimes une ou plusieurs fois par jour, copier régulièrement soi-même sur des bandes une ou plusieurs adresses
 par jour et mettre à la poste régulièrement constitue
-un traitement que l'on peut recommander contre la frivolité habituelle, contre la propension au bafouillage
+un traitement que l'on peut recommander contre la frivolité habituelle, contre la propension au bafouillage hâbleur.
 
 Nous reproduisons d'abord l'affiche récemment composée pour cette institution
 
@@ -953,7 +963,9 @@ souvent que les journaux et les brochures envoyés à ces
 adresses passent dans tout le village. Que s'il y a
 (1) Avant-projet rédigé en avril 1899!
 (2) Une lettre entre mille
-« J'ai vu que vous envoyez des journaux gratuits pour tous. Si je
+« Monsieur,
+
+J'ai vu que vous envoyez des journaux gratuits pour tous. Si je
 vous écris, c'est que je ne suis pas riche et cependant je voudrais
 en lire pour savoir ce qui se es dans notre pays et ailleurs,
 
@@ -1018,8 +1030,7 @@ encore desservies: 2.000 au moins attendent leur tour.
 
 L'Œuvre a fait de très nombreuses distributions de
 livres ou de brochures, grâce à des donateurs
-Tolstoi.. Les temps sont proches....
-Déclaration des Droits de l'Homme,....
+Tolstoi.. Les temps sont proches.... Lacombe. La guerre et l'homme. . Lea . . . Histoire de l'Inquisition Déclaration des Droits de l'Homme,....
 Environ 20.000 brochures de Bouglé, Duclaux, Reinach,
 Havet, André Léo, Yves Guyot, Le Pic, Baggio, Fournière,
 
@@ -1124,7 +1135,9 @@ trente et un ans.
 [p. 45] Un ami nous avait communiqué cette annonce
 
 rue de Lille
-Autorisée par Arrêtés du Préfet de Police en date des 19 février 1896 et 11 mars 1898
+Autorisée par Arrêtés du Préfet de Police en date des 19 février 1896 et 11 mars 1898 PRÉSIDENT d'honneur:
+
+M. SULLY-PRUDHOMME, de l'Académie Française
 
 But. — L'objet de la Société est de préserver de la
 misère définitive: elle intervient en faveur de ceux qui
@@ -1171,8 +1184,16 @@ Bulletin périodique.
 Placement.
 Renseignements médicaux,
 juridiques, professionnels.
+
+Budget. — Année 1896: 7.030 francs. Année 1899: 30.412 francs.
+
 Familles adoptées depuis l'origine,....
-— relevées — — AMEL ON SRE
+— 580
+relevées — — 248
+
+— reconnues non relevables .... 158
+
+— restant à la charge de la Société. 174
 Remboursements des prêts en 1899: 1.234 fr.
 
 STATUTS
@@ -1240,7 +1261,9 @@ Article 10. — Les ressources de la Société sont: 1° Les cotisations annuell
 
 ARTICLE 11. — Les Visiteurs fixent eux-mêmes l'importance de leurs cotisations. Ils versent au moins 2 francs
 par an.
-1° Donateurs, qui versent au moins 20 francs par an, ou
+Article 12. — Les Bienfaiteurs se divisent en:
+
+i" Donateurs, qui versent au moins 20 francs par an, ou
 peuvent se racheter de toute souscription par un versement
 de 300 francs une fois effectué
 2° Adhérents, qui s'engagent à fournir à la Société des ressources régulières, de quelque nature et de quelque étendue
@@ -1249,9 +1272,7 @@ qu'elles soient, ou à lui rendre des services équivalents.
 ARTICLE 13. — Peuvent recevoir le titre de Dames patronnesses les Dames qui prêtent leur concours à la Société
 pour les quêtes, loteries, ventes de charité, etc.
 
-TITRE
-
-Assemblée générale. — Revision des Statuts
+TITRE III Assemblée générale. — Revision des Statuts
 
 ARTICLE 14. — L'assemblée générale des membres de la
 Société se réunit une fois par an. Elle entend les rapports
@@ -1262,7 +1283,7 @@ ceux de l'exercice courant.
 ARTICLE 15. — Les statuts sont votés par l'Assemblée générale. Ils ne peuvent être modifiés que sur la proposition
 du Comité central, ou du dixième des membres de la Société.
 
-TITRE
+TITRE IV Dispositions générales
 
 ARTICLE 16. — Les mineurs ne peuvent faire partie de la
 Société sans l'assentiment de leurs parents.
@@ -1390,7 +1411,13 @@ C'est pourquoi nous disons aux socialistes: Entrez
 à la Société des. Visiteurs; vous y trouverez le moyen
 d'aider vos amis malheureux; envoyez-nous surtout
 ceux de vos amis que vous n'aurez pu convaincre par
-vos plus habiles arguments: Nous en ferons des …
+vos plus habiles arguments: Nous en ferons des
+
+révoltés.
+
+André Voisin
+
+ …
 
 [p. 55] REVUE BI-MENSUELLE INTERNATIONALE
 
@@ -1400,7 +1427,7 @@ Le Mouvement Socialiste paraît deux fois par mois,
 en une forte livraison de 64 pages. Il est avant tout une
 revue concrète et d'actualité, indispensable à tous les
 militants socialistes, qui peuvent y trouver les renseignements d'ordre théorique et pratique nécessaires
-a lutte quotidienne.
+a la lutte quotidienne.
 Le Mouvement Socialiste publie: 1° des articles
 d'exposition et de discussion théoriques, et des études
 sur l'évolution et la constitution du socialisme dans les
@@ -1422,8 +1449,7 @@ format commode.
 Pour faciliter la propagande, l'Administration fait de
 notables réductions aux groupes ouvriers qui s'engagent à prendre régulièrement un nombre déterminé
 ‘exemplaires.
-Envoyer un mandat postal à la Société Nouvelle de Librairie et d'Édition,
-rue Cujas, Paris.
+Envoyer un mandat postal à la Société Nouvelle de Librairie et d'Édition, 17, rue Cujas, Paris.
 
 DIRECTION - ADMINISTRATION
 
@@ -1439,8 +1465,7 @@ René Arot (la Martinique). — Docteur V. Augagneur
 (Nantes). — Emile Buré (Dreux).
 (Roubaix).— Victor Charbonnel (Paris).— Maurice
 (Paris). — Paul Fauconnet (Paris). — Docteur Georges
-H. Hanriot (Le Havre). — Jean Jaurès (Paris). — Hubert
-Lévy (Paris). — Jean Longuet (Paris). — A.
+H. Hanriot (Le Havre). — Jean Jaurès (Paris). — Hubert Lagardelle (Paris). — Georges Laporte (Paris). — Marcel Landrieu (Paris). — Philippe Landrieu (Paris). — Maurice Lauzel (Paris). — Marius-Ary Leblond (Paris). — Albert Lévy (Paris). — Jean Longuet (Paris). — A.
 Marpaux (Dijon). — Is. Marx (Paris). — Maurice Magre (Paris). — Marcel Mauss (Paris). — Octave Mirbeau (Paris). — Bernard
 Monod (Paris). — Anatole de Monzie (Paris). — A. Morizet
 (Paris). — Marins Moutet (Lyon). — Charles Péguy (Paris). — Fernand Pelloutier (Bruyères-de-Sèvres). — Eugène Petit
@@ -1512,8 +1537,7 @@ KNECHT: Soyons unis. — HUBERT LAGARDELLE: Pour l'unité
 socialiste. — Le congrès national du socialisme français. —
 L'œuvre du congrès. — Le congrès socialiste international.
 
-— Vers l'unité. — La leçon de la conférence Guesde-Jaurès.
-congrès de l'unité socialiste. — Le second congrès du parti
+— Vers l'unité. — La leçon de la conférence Guesde-Jaurès. Jean Longuet: Le dix-septième congrès du P. O. F. — Le congrès de l'unité socialiste. — Le second congrès du parti
 socialiste français. — Marcel Mauss: L'union et la question
 ministérielle. — Ponard: Réflexions d'un militant ouvrier
 avant le congrès national de 1900. — Révelin: Le congrès
@@ -1538,8 +1562,7 @@ Situation économique de la Serbie. — Rivière: Les Trusts
 en Amérique.
 Législation ouvrière
 
-Max ALBERT: L'Inspection du travail en France.
-BRAUN : L'état et l'évolution de la législation —
+Max ALBERT: L'Inspection du travail en France. Adolph BRAUN : L'état et l'évolution de la législation —
 ouvrière en Allemagne. — E. BRIAT: Congrès de la
 Prud'homie, — PAUL DRAMAS: La loi du 9 avril 1898, sur
 les accidents du travail. — FAUQUET: La réduction de la
@@ -1554,7 +1577,7 @@ travail en Australie. — L'industrie à domicile.
 
 Mouvement syndical. — Grèves, etc.
 
-Danemark. — La fin du lockout danois. — BRIAT: La
+René Arot: A la Martinique. — Nina Bang: Lockout en Danemark. — La fin du lockout danois. — BRIAT: La
 bourse du travail de Paris. — Le syndicat des ouvriers en
 instruments de précision. — Adolf Braun: Les syndicats
 allemands. — Coupar: L'union des ouvriers mécaniciens
@@ -1587,9 +1610,10 @@ Une association coopérative en —
 rique. — Marcel Mauss: Le congrès des coopératives socialistes. — Samson: La coopérative « l'Union de Lille ».
 Socialisme et militarisme
 Bedel: Le militarisme et le socialisme. — Paul Brousse: Le désarmement. — Engels: La puissance militaire de la Russie. — Paul Fauconnet: La réforme militaire. — Gaston Vandermeeren: La propagande antimilitariste en Belgique.
-BRuNELLIÈRE: L'agriculture dans l'ouest de la France.
-Critique du programme agraire du —
-Hubert Lagardelle: Le programme agraire du P.O:F:
+
+Questions agraires
+
+BRuNELLIÈRE: L'agriculture dans l'ouest de la France. Engels Critique du programme agraire du — P. O. F. Hubert Lagardelle: Le programme agraire du P.O:F:
 jugé par le P. O.F. lui-même. — VANDERVELDE: Influence
 des villes sur les campagnes: le Limbourg et Anvers, la
 province de Liège. — Les villes tentaculaires. — Le recensement agricole en Belgique. — Vliegen: La question
@@ -1657,7 +1681,10 @@ Henri Heine. — Les Femmes de Shakespeare.
 1899 Tolstoï. — Le premier Bouilleur.
 — SuARÈS. — Wagner. —
 RoBErT BRUSSEL. — Emmanuel Chabrier et le Rire
-musical. —
+musical. — J.-G. Prodhomme. — La Prise de Troie, de Berlioz.
+
+1900 Lucien Besnard. — Les Chiens du Maître.
+
 GÉRARD HAUPTMANN. — Avant le Lever du Soleil.
 
 — Eucène Morer. — Projet de Théâtres populaires.
@@ -1716,8 +1743,7 @@ Madrid, à Bruxelles, à Amsterdam et à New-York, la
 mettent en mesure d'exécuter promptement et au meilleur compte toutes les commandes de livres étrangers.
 Sauf pour les livres américains, russes et espagnols,
 qu'il est impossible de vendre au-dessous des prix marqués, tous les livres étrangers sont vendus avec des remises qui varient selon le pays d'origine et selon
-l'importance de la commande. Port à la charge du destinataire, sauf pour les commandes supérieures
-francs, qui sont expédiées franco à Paris et en province. Abonnements aux périodiques exécutés sans
+l'importance de la commande. Port à la charge du destinataire, sauf pour les commandes supérieures à 30 francs, qui sont expédiées franco à Paris et en province. Abonnements aux périodiques exécutés sans
 frais.
 La Société met à la disposition du public, pour tous
 les ordres de recherches, pour la constitution de bibliothèques, pour tous travaux bibliographiques, un
@@ -1766,13 +1792,16 @@ L'Organisation des partis socialistes français et
 étrangers
 L'Organisation économique (coopératives, syndi
 cats, socialisme communal) ;
-La Législation sociale.
+
+4° La Législation sociale.
 Le Le programme sera, d'année en année, élargi et
 complété.
 
 [p. 71] Le Lundi à 9 heures du soir
 COOPÉRATIVES » 111 février Histoire du mouvement coopératif.
-. » 925 février II. Nature des diverses institutions coopératives. -
+. »
+
+2° 925 février II. Nature des diverses institutions coopératives. -
 3 4 mars II. Le fonctionnement des coopératives de
 consommation.
 4° II mars IV. L'organisation fédérale. — Coopérative
@@ -1785,13 +1814,22 @@ et le syndicat professionnel.
 6° 25 mars IL. Structure syndicale et fonction syndicale.
 
 7° 15 avril III. Les buts syndicaux.
-822 avril IV. Les méthodes syndicales.
+
+8" 822 avril IV. Les méthodes syndicales.
 9° 29 avril V. La fonction syndicale dans la démocratie
 sociale.
 
 À ! SOCIALISME COMMUNAL
 
+10° 6 mai I. Services publics.
+
+11' 13 mai II. Entreprises.
+
 12° 20 mai IL. Budget communal.
+
+II. — ORGANISATION DES PARTIS SOCIALISTES
+
+Le Jeudi à 5 heures 1/2
 
 PARTI ALLEMAND
 
@@ -1816,6 +1854,9 @@ mars PROUDHON.
 9° 27 avril — II. La rente foncière.
 mai DOCTRINES ANGLAISES CONTEMPORAINES.
 mai DocTRINES FRANÇAISES CONTEMPORAINES.
+
+IV. — LA LÉGISLATION SOCIALE ET LE SOCIALISME
+
 Les Samedi 25 et Jeudi 30 mai à 5 heures 1/2.
 Les cartes d'entrée sont délivrées à la Société NouVELLE DE LIBRAIRIE ET D'ÉDITION, 17, rue Cujas. Elles
 peuvent étre demandées par correspondance. Elles sont

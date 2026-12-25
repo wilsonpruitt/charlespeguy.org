@@ -69,11 +69,10 @@ part de ceux, et non des moindres, qui ont participé
 
 ï Ne É 4 mouvement de jadis, dont tout le rythme d'ailleurs ke”
 : pas accompli, c'est qu'ils ont oublié ces règles et
-400 principes dont je vous parlais. — Page 214 et page
-dans un paragraphe capital:::
+400 principes dont je vous parlais. — Page 214 et page 215, dans un paragraphe capital:::
 a — Fait notoire, si nous faisons abstraction du Comité
 ï LIEN catholique, de ses adhérents, et de M. Goblet, tous les
-4100 Lemaître, de M. Cavaignac à M. Aynard, ont protesté
+réactionnaires, de M. Drumont à M. de Mackau, de M. Méline à M. de Cassagnac, de M. François Goppéf à M. Jules Roche, de l'abbé Gayraud à M. Jules Lemaître, de M. Cavaignac à M. Aynard, ont protesté
 : 1 au nom de la liberté violée. Les fractions diverses
 L. À parti républicain ont approuvé au nom des droits de
 ENS! société civile et ont applaudi la légitimité de la force
@@ -83,7 +82,7 @@ positions prises dans ces dernières années. Il per
 2 d'établir que attitude des politiciens dans une die
 È À où nous pensions que la justice seule était engagée
 1 4 motivée par des considérations extérieures, SAT
-étrangères à la justice même; ce sera une raison
+étrangères à la justice même; et ce sera une raison
 désormais valable pour tous ceux qui veulent penser mûrement et logiquement développer leur pensée, de
 1 séparer radicalement des professionnels de la politique
 et d'accomplir leur œuvre en dehors d'eux. —
@@ -228,7 +227,7 @@ installé pour Jaurès un véritable culte, on ne peut
 
 [p. 7] s'imaginer aujourd'hui de quelle innocente, affectueuse
 et respectueuse vénération nous l'entourions. Nous allâmes le voir dans son étroit appartement de la rue
-Madame, je crois au 15, tout au commencement de l'affaire. Il nous fit entrer dans son étroit cabinet de travail. avait sur son bureau, il nous montra un ou des
+Madame, je crois au 15, tout au commencement de l'affaire. Il nous fit entrer dans son étroit cabinet de travail. Il avait sur son bureau, il nous montra un ou des
 albums portant spécimens de l'écriture du bordereau,
 de l'écriture de Dreyfus, et de celle d'Esterhazy. J'étais
 déjà dreyfusiste forcené. Il était l'heure, nous le conduisîmes jusqu'à la Chambre. Il allait à pied pour ni
@@ -352,7 +351,7 @@ abonnés méridionaux se plaignent souvent à nous de
 rencontrer chez eux plus que partout ailleurs beaucoup
 d'autorités de commandement, — aux pays d'assemblée,
 de parole, de chant et de musique, de ténors, de verbe,;.
-d'attroupement, aux pays de fête, aux pays soleil:
+d'attroupement, aux pays de fête, aux pays de soleil:
 aux pays romains, aux pays du commandement romain,
 de la paix romaine et de l'autorité romaine, de l'empire
 et de la domination romaine, aux pays de sénat et de consuls; c'est une pénte habituelle aux pays vraiment et profondément parlementaires, aux pays originaires de la
@@ -424,7 +423,7 @@ orateurs, chanteurs et chefs d'orchestre. Eux seuls ont
 accès directement au public, à la foule. Eux seuls ont
 ce contact immédiat qui est ici indispensable à l'exercice du règne, du gouvernement personnel. Eux seuls
 ont une prise immédiate, une saisie directe. M. Chevillard,
-M. Mounet-Sully, M. Jaurès règnent. Le grand
+M. Monnet - Mounet-Sully, M. Jaurès règnent. Le grand
 orateur gouverne son auditoire, domine, étouffe, éteint,
 réveille, ranime, excite, étreint, outre les sentiments
 des consciences, les sentiments et les instincts des
@@ -448,7 +447,7 @@ tous les sujets comme des sujets oratoires, conmie
 des matières à gouvernement oratoire, et à tout gouvernement, tous les publics ainsi que des auditoires,
 toutes les actions comme des actions oratoires. C'est
 par là, en un sens, que toute son action politique est
-peu à peu devenue gouvernementale, étatiste, jacobine,
+peu à peu devenue gouvernementale, étatiste, te, jacobine,
 autoritaire. Il n'est pas tant devenu autoritaire par un
 effet de son radicalisme qu'il n'est au contraire devenu
 radical par un effet de son autoritarisme. Il a, comme
@@ -490,7 +489,8 @@ de commandement s'exercent et se combattent, il
 y a des meneurs, il y a des chefs. Jaurès est devenu ce
 qu'il n'était pas ou presque pas dans l'ancienne législature, un chef parlementaire. Il exerce, comme tel, une
 autorité de commandement parlementaire. Il est évident
-qu'il a voulu introduire, et qu'il a commencé d'introduire dans le dreyfusisme, avec son autorité de commandement oratoire, son autorité de commandement —.
+qu'il a voulu introduire, et qu'il a commencé d'introduire dans le dreyfusisme, avec son autorité de commandement oratoire, son autorité de commandement —. parlementaire.
+
 Non seulement le philosophe, l'artiste, le savant ne
 règnent pas, mais ils ne sont pas populaires; et plus
 ils sont grands, plus ils ne sont pas populaires; ils ne
@@ -571,7 +571,7 @@ qu'ils sont malins. Au contraire l'orateur, le comédien,
 le tribun, le chef d'orchestre directement règnent, et
 comme orateurs, comme comédiens, comme chanteurs,
 comme tribuns, comme chefs d'orchestre.
-Le prédicateur aussi règne, étant un orateur; et il À
+Le prédicateur aussi règne, étant un orateur; et il y À
 beaucoup plus du prédicateur dans les. autres espèces
 
 [p. 18] à d'orateurs qu'on ne le croit généralement; on pourrait
@@ -724,7 +724,7 @@ raison que c'est la seule qu'il ait, la seule dont il soit
 
 bien assuré, parce que se sentant toujours menacé
 
-; la tribune, menacé parles combinaisons parlementaires,
+; à la tribune, menacé par les combinaisons parlementaires,
 
 où il n'excelle pas, menacé par les négociations politiques, menacé par l'éloquence des véritables orateurs
 
@@ -844,7 +844,7 @@ n'est pas en vain que tant de civils parlent tant de
 discipline.
 
 Or Jaurès, qui n'était pas un homme de groupe dans
-l'ancienne législature, quand le groupe socialiste était tee À
+l'ancienne législature, quand le groupe socialiste était fortement, solidement, honnêtement, utilement constitué,
 quand il y avait un groupe socialiste et que ce groupe “hi
 socialiste n'était presque pas un groupe parlementaire,
 Jaurès est devenu un homme de groupe justement pendant la dernière, la précédente législature, pendant son
@@ -1109,7 +1109,7 @@ parlementaires, les lâchetés des radicaux, les faiblesses
 des radicaux-socialistes, les violences mêmes des antisémites professionnels et des antidreyfusistes lui sont
 moins odieuses que ces frottements perpétuels et que FINS
 ces limitations que l'autorité de commandement subit DANS
-dans une compagnie d'hommes libres. el.
+dans une compagnie d'hommes libres. Il suivait ainsi un penchant de la politique et de la
 démagogie, et en particulier un penchant qui lui est
 propre. C'est un moyen connu de la politique, en particulier de la politique parlementaire, c'est un vice de la
 démagogie, et c'est un vice propre de Jaurès que de
@@ -1636,7 +1636,7 @@ chefs n'auraient pas besoin d'exercer une autorité de
 commandement et de parler sur un ton de commandement; ils n'auraient qu'à donner des indications; ils
 diraient: Voici la créte que nous avons à occuper; elle
 est à dix-huit cents mètres environ; nous avons tout lieu
-de croire, par notre service des renseignements, qu'elle
+de croire, par notre service des renseignements, y qu'elle
 VERRE est défendue par deux bataillons solidement retranchés;
 les autres iraient tranquillement occuper la crête. Mais
 les soldats ne sont pas des parfaitement bons soldats.
@@ -1782,7 +1782,7 @@ le ton. Qu'on se reporte à nos anciens cahiers, à nos
 
 citations, à nos notes. Jaurès ne procédait que par
 
-À risquées ou formellement trompeuses. Là où il fallait
+encouragements, exhortations, assertions, assurances risquées ou formellement trompeuses. Là où il fallait
 
 honnêtement employer le mode conditionnel, un modeste
 
@@ -1969,7 +1969,7 @@ et non parlementaire, — et elle est du même ordre que
 tant de contaminations qui se produisirent à propos de
 la Révolution française: elle est un effet de la même:
 y assimilation fausse; quand on nomme Jaurès un tribun,
-1 même contresks, on commet au moins la même anticipation, la même usurpation que l'on commettait quand
+au sens contemporain de ce mot, on fait au moins le même contresks, on commet au moins la même anticipation, la même usurpation que l'on commettait quand
 on nommait du même nom et qu'on entendait au même
 sens la république française que la république romaine, « la noblesse et l'aristocratie française que la noblesse et
 l'aristocratie romaine; l'écart du sens acquis au sens
@@ -1990,7 +1990,7 @@ puissance tribunitienne qui, pendant tout ce temps,
 gisait amnistiée. Pour que la puissance tribunitienne
 revécût, il fallait que l'affaire Dreyfus au contraire fût
 amnistiée. On l'amnistia. Et c'est elle aujourd'hui qui
-gît amnistiée. La puissance va bien. Sans doute il veut
+gît amnistiée. La puissance va bien. Sans doute il y veut
 à l'amnistie des causes nombreuses, politiques, sociales,
 économiques; mais la cause la plus importante, celle
 où se résumaient, où se ramassaient la plupart des
@@ -2238,7 +2238,7 @@ ous demander si nos cahiers contribueraient au recomnencement de l'affaire, pour
 cahiers, pour leur part de travail, pour leur part [p. 76] d'ac-
 
 tion, pour leur part de responsabilité, n'avaient jamais
-4 ne pouvait pas y avoir pour nous de recommencement
+interrompu l'affaire. Il n'y a pas, il n'y a jamais eu, il ne pouvait pas y avoir pour nous de recommencement
 de l'affaire, parce que depuis le commencement de
 l'affaire il n'y avait jamais eu pour nous d'interruption
 de l'affaire. Depuis le commencement de l'affaire il y a
@@ -2246,7 +2246,7 @@ l'affaire, sans nulle interception, sans nulle amnistie,
 sans nulle prescription. Depuis le commencement de
 l'affaire, l'affaire continuait. Malgré l'amnistie elle continuait. Avec ou sans recommencement, et je dirai
 presque malgré le recommencement elle continuait. Le
-principal inconvénient du mot recommencement du.
+principal inconvénient du mot recommencement et du.
 « mot reprise, et de l'acte même, dans le sens et dans le
 ton et de la teneur où on le fit, fut en effet de faire croire
 que pendant un certain temps, pendant un certain
@@ -2343,7 +2343,7 @@ c'est ce que nous examinerons quand nous étudierons;
 de l'intérieur le recommencement de laffaire. Ce que
 fut notre accueil, nous l'examinerons par suite en même
 temps. Et c'est ce que nous ferons dans un dernier
-cahier. Dans ce dernier cahier nous plaçant au cœur du à
+cahier. Dans ce dernier cahier nous plaçant au cœur du recommencement nous examinerons ce recommencement
 d'un regard intérieur, et comme historiens et comme dreyfusistes nous en esquisserons et nous en critiquerons
 l'histoire. Autant que nous le pourrons nous nous rappellerons le détail des faits, des événements et des
 situations historiques successives. Autant que nous le
@@ -2378,8 +2378,7 @@ cahier, nous n'avons vu le dreyfusisme qu'autant
 que le jeu politique et parlementaire lui-même, annonçant, entourant, embrassant, englobant, étreignant, [p. 81] étouffant ce recommencement de l'affaire, nous y mettait en présence du faux ou du véritable dreyfusisme;
 nous n'étions pas du côté du dreyfusisme; nous étions: il Re.
 pendant tout ce temps du côté politique parlementaire.
-Ayant à étudier le recommencement de l'affaire parles
-moyens politiques parlementaires, nous avons commencé par étudier les moyens politiques parlementaires.
+Ayant à étudier le recommencement de l'affaire par les moyens politiques parlementaires, nous avons commencé par étudier les moyens politiques parlementaires.
 Cette méthode peut sembler inverse, mais cette inversion même était indispensable; j'ai annoncé depuis longtemps que nous essaierions quelque jour de faire une
 histoire de la décomposition du dreyfusisme en France ;
 nous serons entraînés sans doute, par cet essai même, ‘71008
@@ -2393,7 +2392,8 @@ Je prévois que cette histoire du dreyfusisme en
 France ne comportera pas moins de quatre parties, qui
 ‘seraient :
 France: —
-une histoire du fonctionnement, ou de l'exercice
+
+b) une histoire du fonctionnement, ou de l'exercice
 du dreyfusisme en France;
 c)— une histoire de la décomposition du dreyfusisme 51°
 
@@ -2420,7 +2420,7 @@ Dans la réalité du commencement, et ainsi dans une:
 
 [p. 83] histoire du commencement, puisqu'il faut qu'avant tout
 l'histoire accompagne la réalité, nous assistons à un
-mouvement de l'intérieur, partant de l'intérieur, à
+mouvement né de l'intérieur, partant de l'intérieur, à
 un mouvement moral, né dans le secret et dans la profondeur des consciences, à un mouvement de germination mentale et morale, et de végétation qui s'élargissait peu à peu et gagnait de proche en proche. Non pas
 que feignant un miracle nous voulions négliger les circonstances extérieures, les conditions d'histoire et de
 géographie qui accueillirent, mal ou bien, qui entravèrent ou fomentèrent la germination, la croissance et: À
@@ -2564,7 +2564,7 @@ Elles sont à confronter avec les manifestations contraires de M. Henry Bérenge
 anticatholiques antidreyfusistes. Nous ferons cette confrontation, si nous le pouvons, dans le dernier cahier
 que nous préparons sur le recommencement de l'affaire.
 En attendant nous devons dès aujourd'hui, dans un
-dossier de l'affaire Dreyfus, publier l'importante communication que l'on lire:
+dossier de l'affaire Dreyfus, publier l'importante communication que l'on va lire:
 
 [p. 89] Le Temps daté du lundi 20 avril publiait la communication suivante:
 Le comité catholique pour la Défense du Droit qui fut
@@ -2605,7 +2605,8 @@ méritent-elles le nom de lois?
 : Veuillez agréer, monsieur le député, l'assurance de
 notre haute considération.
 Pour le comité:
-Épouarp VIOLLET, avocat; PAUL VIOLLET,
+
+Paul Bureau; Léon Chaîne; J.-M. Grosjean; Camille Pinta, avocat; J. Quincampoix; Épouarp VIOLLET, avocat; PAUL VIOLLET,
 te membre de l'Institut.
 Sur la situation des catholiques envers l'affaire
 Dreyfus, l'annonce que l'on va lire devait passer dans le
@@ -2698,7 +2699,7 @@ juger ?
 gratuitement ou la perspicacité ou la bonne foi des Tribunaux?
 « Veuillez recevoir, Monsieur, l'assurance de mes sentiments
 dévoués. »
-« CARDINAL LECOT, archevêque de Bordeaux.
+« 7 CARDINAL LECOT, archevêque de Bordeaux.
 » Mgr Lecot exprime ici l'opinion de la grande majorité du clergé
 français auquel, en effet on ne pouvait demander de faire une étude
 spéciale de ce colossal procès dont il était impossible de prévoir
@@ -2784,7 +2785,8 @@ respectueux hommage dans tous les partis.
 Son existence ne nous a été révélée que postérieurement
 au 29 mars de cette présente année. Aussi devons-nous
 exprimer ici le profond regret de n'avoir pu, dans notre
-lettre, lui rendre le témoignage d'admiration qui lui était!
+lettre, lui rendre le témoignage d'admiration qui lui était! dû.
+
 Le Comité catholique pour la Défense du Droit, composé
 exclusivement de catholiques, déclare « s'appuyer sur les
 principes de 1789 dont l'application loyale pourra, seule,
@@ -2953,7 +2955,7 @@ procès de Zola;
 le jury;
 mort de Lemercier-Picard;
 les idées contre-révolutionnaires; la chute de Méline;
-Appendice. — Procès-verbal d'autopsie de Lemercier- A
+Appendice. — Procès-verbal d'autopsie de Lemercier- Picard; Le télégramme du 2 novembre 1894;
 Les lettres du colonel Combe;
 Les photographies de Carlsruhe. CRUE
 
@@ -2997,8 +2999,7 @@ cette allégation sous forme d'hypothèse. Mais bientôt,
 jugeant que l'opinion était suffisamment préparée, il
 donnait à son accusation un caractère formel.
 Dans le Siècle du 6 décembre 1898, il écrit en effet:
-Il s'agit seulement de savoir qui sont les traîtres;
-jusqu'à présent il n'y en a que deux qui soient avérés:
+Il s'agit seulement de savoir qui sont les traîtres; or jusqu'à présent il n'y en a que deux qui soient avérés:
 
 [p. 106] Esterhazy et Henry. Je crois pouvoir dire de mon hypothèse
 qu'Henry fut le complice d'Esterhazy, qu'elle devient,
@@ -3075,7 +3076,7 @@ traître, il est contraire à la saine raison d'admettre qu'il
 ait remis bénévolement à ses chefs une pièce qui pouF vait le perdre.
 M. Reinach a senti de tout temps la valeur de l'objection. Au début, il nia que le bordereau eût été livré
 à Henry. Voici ce qu'il écrivit à ce sujet dans le Siècle
-(4 Je sais aujourd'hui que le bordereau n'a pas été reçu en
+du 26 novembre 1898 Je sais aujourd'hui que le bordereau n'a pas été reçu en
 1894 par Henry, qui n'était ni chef ni sous-chef du bureau
 des renseignements. Le bordereau a été reçu par Sandherr
 et par un autre officier. Henry ne l'a vu que plus tard,
@@ -3309,14 +3310,35 @@ habituelle, a adopté, soutenu, développé, proclamé l'hypothèse de M. Reinac
 République, numéro daté du mardi 9 juin, des renseignements sur la fin du recommencement de l'affaire, je
 n'y ai trouvé que cette annonce:
 
+Comité Républicain Socialiste
+
 DE CLIGNANCOURT
 
-Samedi 13 juin, à 8 heures 1/2 du soir
-Député de Carmaux
+Samedi 13 juin, à 8 heures 1/2 du soir THÉATKE TRIAIVOi'V
+
+80, BOULEVARD ROCHECHOUART, 80
+
+GRANDE CONFÉRENCE
+
+Par le citoyen JEAN JAURÈS Député de Carmaux
 sous LA PRÉSIDENCE DU CITOYEN
 Député de Paris
-Où en est l'Affaire Dreyfus?
+
+Sujet Où en est l'Affaire Dreyfus?
 PRIX DES PLACES :
+
+Avant-scènes 5 francs
+
+Baignoires 3 »
+
+Loges 3 »
+
+Fauteuils d'orchestre tt »
+
+Fauteuils de balcon 1 »
+
+Galerie » 50
+
 On trouve des billets à l'avance.: à La Petite République; LA
 au café de la Mairie, 115, rue Ordener; à l'Université Populaire, 3 et 5, rue Jules-Jouy, de 9 heures à 10 heures du soir.
 

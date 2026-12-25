@@ -22,8 +22,10 @@ le soir, ses épaules nues, je l'abandonnerai à des
 mains étrangères, je serai séparée de lui par des
 milliers de lieues. Je ne saurai à aucune minute de
 
-- Madame Saint Adjutory se penchant hors de la
-— Clément !
+- sa vie ni ce qu'il dit, ni ce qu'il fait, ni où il est.
+
+Madame Saint Adjutory se penchant hors de la
+— fenêtre appela Clément !
 
 L'enfant répondit d'en bas
 — Maman. —
@@ -43,7 +45,9 @@ l'escalier, revint à la fenêtre, aperçut le corps
 porta sur son lit, lava son visage. L'évanouissement
 dura peu. Clément rouvrit sur sa mère ses immuables yeux; un filet de sang avait rougi le blanc des
 
-— Tes yeux sont crevés.
+— sclérotiques.
+
+Tes yeux sont crevés.
 
 Clément frissonna. —
 
@@ -112,7 +116,7 @@ mouvement lent et invincible sur toute l'étendue de
 l'horizon. Les enfants regardaient le ciel en voyage.
 
 [p. 62] la lumière
-— Que regardez-vous?
+— Clément demanda Que regardez-vous?
 
 Vincent l'aîné répondit: 22 A
 
@@ -453,7 +457,8 @@ comme moi, la vanité de ce que les hommes
 appellent Ame et Dieu. Vive la joie de vivre.
 — Le temps seulement de régler avec moi.
 De: quelques pensées. Ne me juge pas. Tu ne le pourrais
-pas et je ne le puis pas moi-même. De nouveau la vie les avait réunis au bord d'une
+pas et je ne le puis pas moi-même. De nouveau la vie les avait réunis au bord d'une mer septentrionale.
+
 Reims aimait profondément Majorel, Majorel ne
 savait pas s'il aimait Reims ou s'il le haïssait. Il
 entendit un saut sur le plancher.

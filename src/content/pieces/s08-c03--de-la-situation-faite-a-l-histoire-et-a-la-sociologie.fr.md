@@ -200,7 +200,8 @@ certaine.
 Tout ce qui est gagné par l'histoire n'est gagné
 
 [p. 14] que pour l'histoire, et tout ce qui est perdu par l'histoire
-est perdu tout à la fois pour l'histoire et pour la
+est perdu tout à la fois pour l'histoire et pour la sociologie.
+
 Toute preuve de certitude administrée pour l'histoire
 n'est valable que pour l'histoire, et tout est à recommencer pour la sociologie superposée; toute preuve
 d'incertitude au contraire administrée contre l'histoire
@@ -233,7 +234,7 @@ seulement des historiens qualifiés et professionnels
 qu'ils nous furent alors de quelque secours, nous étant
 de quelque utilité.
 Mais les vrais historiens qualifiés; les vrais historiens
-ï L'immense majorité des historiens se recrutent aujour-
+professionnels vraiment? L'immense majorité des historiens se recrutent aujour-
 à d'hui dans les fonctions de l'enseignement; et comme il
 n'y a rien de si contraire aux fonctions de la science que
 les fonctions de l'enseignement, puisque les fonctions de
@@ -482,8 +483,7 @@ Il faut ici, et avant toute enquête, éliminer les maniaques
 de l'érudition. Les maniaques de l'érudition, comme
 tels, ont été réglés définitivement par la Bruyère, et,
 naturellement aussi, ce règlement n'a servi à rien.
-Ces sortes de règlements n'ont jamais servi à rien.
-LxxIV, Hermagoras, dit la Bruyère, « ne sait pas qui
+Ces sortes de règlements n'ont jamais servi à rien. ce Hermagoras », de la société et de la conversation, LxxIV, Hermagoras, dit la Bruyère, « ne sait pas qui
 est roi de Hongrie; il s'étonne de n'entendre faire
 aucune mention du roi de Bohême: ne lui parlez pas
 des guerres de Flandre et de Hollande, dispensez-le du
@@ -491,10 +491,9 @@ moins de vous répondre; il confond les temps, il ignore
 quand elles ont commencé, quand elles ont fini;
 combats, sièges, tout lui est nouveau. Mais il est
 instruit de la guerre des Géants, il en raconte le progrès
-et les moindres détails; rien ne lui est échappé:
-débrouille de même l'horrible chaos des deux empires,
+et les moindres détails; rien ne lui est échappé: il débrouille de même l'horrible chaos des deux empires,
 le Babylonien et l'Assyrien; il connaît à fond les
-Égyptiens et leurs dynasties. Il n'a jamais Versailles;
+Égyptiens et leurs dynasties. Il n'a jamais Versailles; il ne le verra point: il a presque vu la tour de Babel
 
 [p. 25] il en compte les degrés; il sait combien d'architectes
 ont présidé à cet ouvrage; il sait le nom des architectes. Dirai-je qu'il croit Henri IV (Henri le Grand) fils
@@ -503,8 +502,7 @@ maisons de France, d'Autriche et de Bavière: quelles
 minuties! dit-il, pendant qu'il récite de mémoire toute
 une liste des rois des Mèdes ou de Babylone, et que les
 noms d'Apronal, d''Hérigebal, de Noesnemordach, de
-Mardokempad, lui sont aussi familiers qu'à nous ceux,
-jamais été marié; mais personne ne lui apprendra que
+Mardokempad, lui sont aussi familiers qu'à nous ceux, de Valois et de Bourbo:v. Il demande si l'empereur a jamais été marié; mais personne ne lui apprendra que
 Ninus a eu deux femmes. On lui dit que le roi jouit
 d'une santé parfaite; et il se souvient que Thetmosis,
 un roi d'Égypte, était valétudinaire, et qu'il tenait cette
@@ -627,7 +625,7 @@ plus, s'il n'était point métaphysicien bien doué, s'il
 n'était pas né philosophe. Un historien qui resterait
 fixé sur une méditation de la situation faite à l'histoire
 ne ferait pas avancer beaucoup celte histoire. Et non
-plus la métaphysique, s'il n'était point doué, philosophe et métaphysicien. Ils seraient deux hommes en
+plus la métaphysique, s'il n'était point doué, né philosophe et métaphysicien. Ils seraient deux hommes en
 arrêt, et non des hommes qui travailleraient. Dans
 toutes les occupations humaines la division du travail
 se fait normalement ainsi: se situant également et
@@ -889,16 +887,13 @@ parle pas icy ferieufement; mais cela ferait contraire
 au refpect que luy dois, que ne manqueray
 iamais de lui rendre. Et puis dire, auec vérité, que la
 principale règle que tousiours obferuée en mes
-études, celle que croy m'auoir le plus feruy pour
+études, & celle que croy m'auoir le plus feruy pour
 acquérir quelque connoissance, a efté que n'ay iamais
 employé que fort peu d'heures, par iour, aux penfées
-qui occupent l'imagination, fort peu d'heures, par an,
-à celles qui occupent l'entendement feul, que tay
-donné tout le refte de mon temps au relafche des fens
-au repos de l'esprit; mefme conte, entre les exercices de l'imagination, toutes les conuerfations serieuses,
-tout ce à quoy il faut auoir de l'attention. C'eft ce
-qui ma fait retirer aux champs; (Adam-Tannery,
-d''Egmond du Hoef) Observandum, non adeo incumbendum esse meditationibus, nec rébus metaphysicis, nec
+qui occupent l'imagination, & fort peu d'heures, par an,
+à celles qui occupent l'entendement feul, & que tay
+donné tout le refte de mon temps au relafche des fens & au repos de l'esprit; mefme conte, entre les exercices de l'imagination, toutes les conuerfations serieuses, , & tout ce à quoy il faut auoir de l'attention. C'eft ce
+qui ma fait retirer aux champs; (Adam-Tannery, tome III, pages 692-693; lettre GCCX, 28 Juin 1643; d''Egmond du Hoef) Observandum, non adeo incumbendum esse meditationibus, nec rébus metaphysicis, nec
 
 [p. 39] tant, nam ipse satis alte eas exorsus est. Sed sufficere
 É et sensibilibus, et faciunt eam ineptam illas considerandas, quod tamen maxime optandum ut homines facerent, quia inde utilitas ad vitam redundaret. Ipse
@@ -910,7 +905,7 @@ certitudinem, sic omnes tentare et aggredi non
 
 Descartes avec Burman, 16 avril 1648 [texte de Burman,
 — avec ou sans la collaboration de Clauberg que je
-traduis à mes risques et à mes périls: faut observer,
+traduis à mes risques et à mes périls: : Il faut observer,
 
 non s'adonner (incumbere, se coucher sur, comme cela
 
@@ -952,7 +947,7 @@ savons pas si Descartes n'a donné que fort peu
 d'heures par an aux pensées qui occupent l'entendement seul, et je sais que les pensées qui occupent
 l'entendement seul cartésien ne recouvrent pas, tant.
 s'en faut, qu'elles sont fort loin de recouvrir tout
-ce que nous nommons communément la métaphysique; mais enfin de tout Descartes ce qui a plus;
+ce que nous nommons communément la métaphysique; mais enfin de tout Descartes ce qui a le plus;
 frappé sans doute même les gens de son temps, ce qui
 en tout cas est le plus demeuré dans la mémoire des;
 hommes, ce qui domine aujourd'hui, c'est, à beaucoup
@@ -1286,8 +1281,7 @@ elle ne le pardonne point à la petite compagnie qui,:
 cette haine et ce ressentiment n'est rien en comparaison;
 de celui que cette petite compagnie à son tour devenue
 grande, cette minorité devenue majorité, quand à son
-tour elle fausse compagnie à la même misérable vérité
-voue aux quelques misérables solitaires
+tour elle fausse compagnie à la même misérable vérité continuante, voue aux quelques misérables solitaires
 qui, rompant de nouveau, ne craignent point de continuer d'accompagner une vérité désormais solitaire. Il;
 : semble que cette deuxième rupture, dénonçant la
 première, la remontant, la désavoue pour ainsi dire et
@@ -1528,8 +1522,7 @@ pourquoi tout un monde s'était séparé du christianisme,
 particulièrement du catholicisme. il
 ; Tout particulièrement et centralement la question
 était de savoir comment et pourquoi Renan, au commencement de tout ce monde, comment et pourquoi
-Renan, introduisant, préparant, figurant, représentant tout ce monde, s'était séparé du christianisme, particulièrement du catholicisme, comment et pourquoi notamment, car pour lui la question revêtait cette forme A
-culièrement éminente, comment et pourquoi il avait
+Renan, introduisant, préparant, figurant, représentant tout ce monde, s'était séparé du christianisme, particulièrement du catholicisme, comment et pourquoi notamment, car pour lui la question revêtait cette forme particulièrement critique, particulièrement aiguë, particulièrement éminente, comment et pourquoi il avait
 quitté les fonctions du sacerdoce, le ministère ecclésiastique, l'état religieux.
 Cette ancienne question, cet ancien problème, on peut
 dire qu'il est aujourd'hui à peu près complètement

@@ -9,7 +9,9 @@ wordCount: 25891
 sourceProvenance: "Wikisource (Danton_(Romain_Rolland), status=validated); pulled 2026-05-27"
 ---
 
-Cette pièce a été donnée, pour la première fois, au Nouveau Théâtre, le 29 décembre 1900, par le Cercle des Escholiers, avec la distribution suivante :
+Cette pièce a été donnée, pour la première fois, au Nouveau Théâtre, le 29 décembre 1900, par le Cercle des Escholiers, et le
+
+30 décembre 1900, par le Théâtre Civique, avec la distribution suivante :
 
   
 Robespierre MM. Henri Burguet Danton Henry-Perrin Camille Desmoulins Paul Capellani Vadier Séruzier Billaud-Varenne Bauer-Valin Saint-Just Georges Barrias Herman Robert Liser Westermann Carlo Hérault de Séchelles A. Schneider Philippeaux Daniel Fouquier-Tinville Gavarry-Carpenel Lucile Desmoulins Mmes Marie Marcilly Éléonore Duplay Blanche Toutain Madame Duplay Andral  
@@ -191,11 +193,11 @@ Voilà de grands mots ! Nous nous gonflons les joues pour dire le mot de Peuple
 
 HÉRAULT.
 
-Prends garde, Camille ; tu es un enfant, tu joues avec le feu. Tu crois que le peuple t’a suivi, parce que vous couriez au même but. Il t’a dépassé maintenant. N’essaie de l’arrêter : on n’arrache pas à un chien l’os qu’il ronge.
+Prends garde, Camille ; tu es un enfant, tu joues avec le feu. Tu crois que le peuple t’a suivi, parce que vous couriez au même but. Il t’a dépassé maintenant. N’essaie pas de l’arrêter : on n’arrache pas à un chien l’os qu’il ronge.
 
 CAMILLE.
 
-Il n’y a qu’à lui en jeter un autre. Allons, n’entend-on mon *Vieux Cordelier ?* Sa voix ne résonne-t-elle pas jusqu’au fond de la République ?
+Il n’y a qu’à lui en jeter un autre. Allons, n’entend-on pas mon *Vieux Cordelier ?* Sa voix ne résonne-t-elle pas jusqu’au fond de la République ?
 
 LUCILE.
 
@@ -756,7 +758,7 @@ Quelle est donc ta pensée ?
 
 DANTON.
 
-[p. 39] Épargner la patrie. La sauver à tout prix de nos luttes sacrilèges. Sais-tu le mal dont meurt la République ? Elle manque de médiocrité. Trop d’intelligences s’occupent de l’État. C’est trop pour une nation d’avoir eu Mirabeau, Brissot, Vergniaud, Marat, — Danton, — Desmoulins, Robespierre. Un seul de ces génies eût fait vaincre la Liberté. Réunis, ils s’entre-dévorent, et la France est ensanglantée de leurs haines. J’y ai trop pris part moi-même, bien que mon cœur me rende cette justice que je n’ai jamais combattu un Français sans y avoir été contraint pour défendre ma vie, et que même dans les fureurs du combat, j’ai tout fait pour sauver mes ennemis abattus. Je n’irai pas maintenant, pour un intérêt personnel, engager une lutte avec le plus grand homme de la République, après moi. La forêt s’éclaircit autour de nous, je ne veux pas dépeupler la République. — Je connais Robespierre : je l’ai vu sortir de terre, grandir de jour en jour par sa ténacité, son labeur, sa foi dans ses idées ; et son ambition croissait à mesure, conquérant l’assemblée, s’imposant à la France. Un seul homme lui fait ombrage encore ; ma popularité contrebalance la sienne, et sa vanité maladive en saigne. Plusieurs fois, — je [p. 40] lui rends cette justice, — il a tenté d’imposer silence à ses instincts d’envie. Mais la fatalité des événements, sa jalousie plus forte que la raison, mes ennemis enragés qui l’excitent, tout nous mène à l’assaut. Quel qu’en soit le résultat, la République en sera ébranlée jusqu’en ses fondements. Eh bien ! c’est à moi de donner l’exemple du sacrifice. Que son ambition ne s’inquiète plus de la mienne ! J’ai bu largement de cette âpre boisson, et elle m’a fait la bouche amère. Que Robespierre achève la coupe, s’il veut ! Je me retire sous ma tente. Moins rancunier qu’Achille, j’attendrai patiemment qu’il me tende la main.
+[p. 39] Épargner la patrie. La sauver à tout prix de nos luttes sacrilèges. Sais-tu le mal dont meurt la République ? Elle manque de médiocrité. Trop d’intelligences trop de grandes volontés s’occupent de l’État. Plus pauvre en hommes, la République eût été plus forte. C’est trop pour une nation d’avoir eu Mirabeau, Brissot, Vergniaud, Marat, — Danton, — Desmoulins, Robespierre. Un seul de ces génies eût fait vaincre la Liberté. Réunis, ils s’entre-dévorent, et la France est ensanglantée de leurs haines. J’y ai trop pris part moi-même, bien que mon cœur me rende cette justice que je n’ai jamais combattu un Français sans y avoir été contraint pour défendre ma vie, et que même dans les fureurs du combat, j’ai tout fait pour sauver mes ennemis abattus. Je n’irai pas maintenant, pour un intérêt personnel, engager une lutte avec le plus grand homme de la République, après moi. La forêt s’éclaircit autour de nous, je ne veux pas dépeupler la République. — Je connais Robespierre : je l’ai vu sortir de terre, grandir de jour en jour par sa ténacité, son labeur, sa foi dans ses idées ; et son ambition croissait à mesure, conquérant l’assemblée, s’imposant à la France. Un seul homme lui fait ombrage encore ; ma popularité contrebalance la sienne, et sa vanité maladive en saigne. Plusieurs fois, — je [p. 40] lui rends cette justice, — il a tenté d’imposer silence à ses instincts d’envie. Mais la fatalité des événements, sa jalousie plus forte que la raison, mes ennemis enragés qui l’excitent, tout nous mène à l’assaut. Quel qu’en soit le résultat, la République en sera ébranlée jusqu’en ses fondements. Eh bien ! c’est à moi de donner l’exemple du sacrifice. Que son ambition ne s’inquiète plus de la mienne ! J’ai bu largement de cette âpre boisson, et elle m’a fait la bouche amère. Que Robespierre achève la coupe, s’il veut ! Je me retire sous ma tente. Moins rancunier qu’Achille, j’attendrai patiemment qu’il me tende la main.
 
 CAMILLE.
 
@@ -908,7 +910,7 @@ Maximilien, en t’écoutant, un passage de Platon me revient à l’esprit : �
 
 Il faut que ce méchant garçon contredise sans cesse. Si tu savais comme il me fait enrager quelquefois ! Cher Maximilien, vous êtes toujours les mêmes. Vous vous disputez comme au collège d’Arras.
 
-Robespierre, glacé, ne répond rien et se dispose à sortir. DANTON, changeant de ton et s’avançant vers Robespierre avec une cordialité sincère.
+Robespierre, glacé, ne répond rien et se dispose à sortir. DANTON, changeant de ton et s’avançant vers Robespierre avec l’expression une cordialité sincère.
 
 Robespierre, nous avons tort tous trois. Soyons des hommes qui n’obéissent qu’à la raison, et sachons sacrifier nos rancunes à la patrie. Je viens à toi, et je t’offre ma main. Pardonne-moi un mouvement d’impatience.
 
@@ -1445,7 +1447,7 @@ Je n’ai nommé personne. Malheur à qui se désigne lui-même !
 
 WESTERMANN
 
-Tonnerre ! Il regarde, avec un geste menaçant, Robespierre impassible ; il tremble de tous ses membres, et va pour sortir, d’un pas égaré. Se retournant. Prends [p. 73] garde à toi, Sylla ! Ma tête est plus solide que celle de Custine. Il y a encore des hommes qui ne craignent point ta tyrannie. Je vais trouver Danton.
+Tonnerre ! Il regarde, avec un geste menaçant, Robespierre impassible ; il tremble convulsivement de tous ses membres, et va pour sortir, d’un pas égaré. Se retournant. Prends [p. 73] garde à toi, Sylla ! Ma tête est plus solide que celle de Custine. Il y a encore des hommes qui ne craignent point ta tyrannie. Je vais trouver Danton.
 
 Il se heurte au mur, avant de trouver la porte, et sort avec fracas.
 
@@ -1701,7 +1703,7 @@ Danton fut républicain. Il aima la patrie. Il l’aime encore, peut-être.
 
 SAINT-JUST.
 
-Il n’aime point la patrie, celui qui ne la respecte point par l’austérité de sa vie. Il n’est point républicain, celui qui a les vices et les maximes d’un aristocrate. Je hais Catilina. Son cœur cynique, sa lâche intelligence, sa politique ignoble, qui flotte entre tous les partis, pour se servir de tous, avilit la République. Que Danton soit frappé !
+Il n’aime point la patrie, celui qui ne la respecte point par l’austérité de sa vie. Il n’est point républicain, celui qui a les vices et les maximes d’un aristocrate. Je hais Catilina. Son cœur cynique, sa lâche intelligence, sa politique ignoble, qui flotte entre tous les partis, pour se servir de tous, avilit et menace la République. Que Danton soit frappé !
 
 ROBESPIERRE.
 
@@ -1731,9 +1733,7 @@ ROBESPIERRE, gêné, s’écarte. Puis revenant, après un court silence.
 
 Merci. — Tu es heureux ; jamais tu ne balances. Rien ne fait contrepoids en toi à la haine du vice.
 
-SAINT-JUST.
-
-J’ai vu le vice de plus près que toi.
+SAINT-JUST. sombre J’ai vu le vice de plus près que toi.
 
 ROBESPIERRE.
 
@@ -1925,7 +1925,7 @@ BILLAUD, violemment.
 
 La guillotine !
 
-Il tombe, la tête sur la table, comme un bœuf abattu. ROBESPIERRE.
+Il tombe, la tête sur la table, étourdi comme un bœuf abattu. ROBESPIERRE.
 
 Il s’évanouit ?
 
@@ -2003,7 +2003,7 @@ Forteresse à vendre !
 
 VADIER.
 
-L’épouvantail de la Révolution ! Dans les dangers publics, on sort l’idole monstrueuse pour mettre l’ennemi en fuite ; mais elle fait surtout peur à ceux qui la portent. Sa figure hideuse effraie la Liberté.
+L’épouvantail de la Révolution ! Dans les dangers publics, on sort l’idole monstrueuse pour mettre l’ennemi en fuite ; mais elle fait surtout peur à ceux qui la portent. Sa figure hideuse effraie l’image de la Liberté.
 
 ROBESPIERRE.
 
@@ -2019,7 +2019,7 @@ Et qu’Adrien mit dans le Panthéon…
 
 SAINT-JUST, violent.
 
-Cesse tes sales ironies ! Est-ce au nom de la corruption que tu combats la corruption ?
+Cesse tes sales ironies ! Est-ce au nom de la coi"- corruption que tu combats la corruption ?
 
 VADIER.
 
@@ -2331,7 +2331,7 @@ VADIER.
 
 SAINT-JUST.
 
-Je méprise la poussière dont je suis formé. Mon cœur est le seul bien qui m’appartienne ; je passerai au travers du monde ensanglanté, sans souiller sa pureté.
+Je méprise la poussière dont je suis formé. mais je défie qu’on m’arrache cette vie indépendante que je me suis donnée dans les siècles et dans les cieux. Mon cœur est le seul bien qui m’appartienne ; je passerai au travers du monde ensanglanté, sans souiller sa pureté.
 
 BILLAUD, avec une sévérité dure et méprisante.
 
@@ -2410,8 +2410,7 @@ VADIER.
 Tu as signé.
 
 BILLAUD.
-
-Je ne me souviens pas. — Qu’ai-je fait ? Ai-je bien fait ?… *Tristis est anima mea !*… Oh ! s’étendre dans les prairies, sur la terre fraîche ; sentir l’odeur balsamique des bois ; un ruisseau entre des saules ! Du repos ! Du repos !…
+Où? Je ne me souviens pas. — Qu’ai-je fait ? Ai-je bien fait ?… *Tristis est anima mea !*… Oh ! s’étendre dans les prairies, sur la terre fraîche ; sentir l’odeur balsamique des bois ; un ruisseau entre des saules ! Du repos ! Du repos !…
 
 ROBESPIERRE.
 
@@ -2594,7 +2593,7 @@ Vous êtes un aristocrate. Votre fortune date de vos relations avec la cour, et 
 
 HÉRAULT.
 
-Sauf un point : la divulgation des secrets d’État, que je nie formellement, et que je vous mets
+Sauf sur un point : la divulgation des secrets d’État, que je nie formellement, et que je vous mets
 a) UNE FILLE. — Ah! il est bel homme!
 UNE TRICOTEUSE. — C'est encore un faraud de l'ancien régime !
 
@@ -2614,7 +2613,7 @@ Vous aviez été président de la Convention. C’était à vous de donner à la
 
 HÉRAULT.
 
-Je lui donne l’exemple de la mort pour le devoir.
+Je lui ai donne l’exemple de la mort pour le devoir.
 
 [p. 125] LE PRÉSIDENT.
 
@@ -2728,7 +2727,9 @@ LES QUATRE.
 
 Silence, toi-même, bourreau ! Peuple, protège nos droits, les droits sacrés de la défense !
 
-Le peuple s’agite. DANTON, frappant dans les mains de Desmoulins.
+Le peuple s’agite. du bruit.
+
+DANTON, frappant dans les mains de Desmoulins.
 
 Allons, mon enfant, relève ton courage.
 
@@ -2857,7 +2858,7 @@ Encore une fois, Danton, vous manquez à la représentation nationale, au tribun
 
 DANTON.
 
-Je vais donc descendre à ma justification, je vais suivre le plan adopté par Saint-Just… En [p. 138] parcourant cette liste d’horreurs, je sens toute mon existence frémir ! — Moi, vendu à Mirabeau, Orléans, Dumouriez ! Je les ai toujours combattus. J’ai contrarié les desseins de Mirabeau, quand je les croyais dangereux pour la liberté. J’ai défendu Marat contre lui. Je n’ai vu Dumouriez que pour lui demander compte des millions qu’il avait gaspillés. Je pressentais ses projets, et, pour les entraver, je caressai la vanité du drôle. Fallait-il le pousser à bout, quand il tenait dans ses mains le salut de la République ? Oui, je lui envoyai Fabre ; oui, je lui fis promettre qu’il serait généralissime ; mais je chargeais en même temps Billaud de le surveiller de près. Va-t-on me reprocher d’avoir menti à un traître ? J’ai commis bien d’autres crimes pour la patrie ! On ne sauve pas un État avec des vertus de sacristie. Tous les crimes, tous, je les eusse portés sur ces épaules, sans plier, s’il l’eût fallu pour vous sauver, vous tous, juges, peuple, vils imposteurs même qui m’accusez !… Moi, conspirer avec la royauté ! Je me souviens, en effet, d’avoir provoqué le rétablissement de la puissance monarchique au 10 août, le triomphe des fédéralistes au 31 mai, la victoire des Prussiens à Valmy !… Mes accusateurs ! qu’on [p. 139] me les produise ! Je demande à parler des coquins qui perdent République. J’ai des choses essentielles à révéler ; je demande à être entendu.
+Je vais donc descendre à ma justification, je vais suivre le plan adopté par Saint-Just… En [p. 138] parcourant cette liste d’horreurs, je sens toute mon existence frémir ! — Moi, vendu à Mirabeau, Orléans, Dumouriez ! Je les ai toujours combattus. J’ai contrarié les desseins de Mirabeau, quand je les croyais dangereux pour la liberté. J’ai défendu Marat contre lui. Je n’ai vu Dumouriez que pour lui demander compte des millions qu’il avait gaspillés. Je pressentais ses projets, et, pour les entraver, je caressai la vanité du drôle. Fallait-il le pousser à bout, quand il tenait dans ses mains le salut de la République ? Oui, je lui envoyai Fabre ; oui, je lui fis promettre qu’il serait généralissime ; mais je chargeais en même temps Billaud de le surveiller de près. Va-t-on me reprocher d’avoir menti à un traître ? J’ai commis bien d’autres crimes pour la patrie ! On ne sauve pas un État avec des vertus de sacristie. Tous les crimes, tous, je les eusse portés sur ces épaules, sans plier, s’il l’eût fallu pour vous sauver, vous tous, juges, peuple, vils imposteurs même qui m’accusez !… Moi, conspirer avec la royauté ! Je me souviens, en effet, d’avoir provoqué le rétablissement de la puissance monarchique au 10 août, le triomphe des fédéralistes au 31 mai, la victoire des Prussiens à Valmy !… Mes accusateurs ! qu’on [p. 139] me les produise ! Je demande à parler des coquins qui perdent la République. J’ai des choses essentielles à révéler ; je demande à être entendu.
 
 LE PRÉSIDENT.
 
@@ -2881,7 +2882,13 @@ La preuve de vos rapines est dans la large vie que vous menez depuis deux ans, e
 
 DANTON.
 
-Avec le remboursement de ma charge d’avocat aux conseils, j’ai acheté quelque bien dans le district d’Arcis. J’ai assuré de petites rentes à maman, à mon beau-père, à la brave citoyenne qui [p. 142] m’a nourri. Ces sommes n’excèdent pas la valeur de ma charge avant la Révolution. — Quant à la vie que j’ai menée à Paris ou Arcis, il se peut que je ne me sois pas astreint à une ignoble économie. Je n’oblige pas mes amis, quand je les reçois, à la soupe aux herbes de la mère Duplay. Je ne sais pas plus lésiner pour moi que pour les autres. N’avez-vous point honte de chicaner Danton sur ce qu’il boit et sur ce qu’il mange ? Une méprisable hypocrisie menace d’infecter la nation. Elle rougit de la nature ; l’énergie lui fait peur, elle se voile la face devant un geste libre. Les vertus négatives lui tiennent lieu des autres. Pourvu qu’un homme ait l’estomac mauvais et les sens atrophiés, pourvu qu’il vive d’un peu de fromage et couche dans un lit étroit, vous le nommez Incorruptible, et ce mot le dispense de courage et d’esprit. Je méprise ces vertus anémiques. La vertu, c’est d’être grand, pour soi et pour la patrie. Quand vous avez le bonheur d’avoir un grand homme parmi vous, n’allez pas lui reprocher son pain. Les besoins, les passions, les sacrifices, tout chez lui est bâti sur un autre plan que chez les autres. Achille mangeait le dos d’un bœuf à son repas. S’il faut à un Danton de vastes aliments pour nourrir sa fournaise, jetez-les sans compter : ici est
+Avec le remboursement de ma charge d’avocat aux conseils, j’ai acheté quelque bien dans le district d’Arcis. J’ai assuré de petites rentes à maman, à mon beau-père, à la brave citoyenne qui m’a
+
+LE PEUPLE
+
+a) Rires. — b) Rires.
+
+ [p. 142] m’a nourri. Ces sommes n’excèdent pas la valeur de ma charge avant la Révolution. — Quant à la vie que j’ai menée à Paris ou Arcis, il se peut que je ne me sois pas astreint à une ignoble économie. Je n’oblige pas mes amis, quand je les reçois, à la soupe aux herbes de la mère Duplay. Je ne sais pas plus lésiner pour moi que pour les autres. N’avez-vous point honte de chicaner Danton sur ce qu’il boit et sur ce qu’il mange ? Une méprisable hypocrisie menace d’infecter la nation. Elle rougit de la nature ; l’énergie lui fait peur, elle se voile la face devant un geste libre. Les vertus négatives lui tiennent lieu des autres. Pourvu qu’un homme ait l’estomac mauvais et les sens atrophiés, pourvu qu’il vive d’un peu de fromage et couche dans un lit étroit, vous le nommez Incorruptible, et ce mot le dispense de courage et d’esprit. Je méprise ces vertus anémiques. La vertu, c’est d’être grand, pour soi et pour la patrie. Quand vous avez le bonheur d’avoir un grand homme parmi vous, n’allez pas lui reprocher son pain. Les besoins, les passions, les sacrifices, tout chez lui est bâti sur un autre plan que chez les autres. Achille mangeait le dos d’un bœuf à son repas. S’il faut à un Danton de vastes aliments pour nourrir sa fournaise, jetez-les sans compter : ici est
 a) Rires.
 
 [p. 143] l’incendie, dont les flammes vous protègent contre les bêtes fauves qui guettent la République.
@@ -2904,8 +2911,7 @@ Ce n’est rien, je puis continuer.
 
 LE PRÉSIDENT.
 
-Vous reprendrez tout à l’heure votre justification avec plus de calme.
-
+Vous reprendrez tout à l’heure votre justification avec plus de calme. et de tranquillité.
 DANTON, furieux.
 
 Je suis calme ! — Mes témoins ! il y a trois jours que je les réclame ; aucun n’est encore assigné. Je somme l’accusateur public de me déclarer, en face du peuple, pourquoi la justice m’est refusée.
@@ -2923,6 +2929,10 @@ FOUQUIER-TINVILLE.
 Je déclare donc permettre que les témoins soient appelés, — autres toutefois que ceux désignés par
 a) Oui! oui!
 PLusieurs voix. — Les témoins!
+
+c) Ah!
+
+d) Ah!
 
 [p. 145] les accusés dans la Convention : car l’accusation émane de l’Assemblée tout entière, et il serait ridicule de prétendre faire concourir à votre justification vos propres accusateurs, surtout les représentants du peuple, dépositaires du pouvoir suprême, qui n’en doivent compte qu’au peuple.
 
@@ -2968,11 +2978,9 @@ Silence !
 
 LE PEUPLE.
 
-Les témoins !
+Les témoins ! d) qu’on lusse venir les députés! Les juges s’effarent. [p. 147] FOUQUIER-TINVILLE.
 
-Les juges s’effarent. [p. 147] FOUQUIER-TINVILLE.
-
-Il est temps de faire cesser ce débat scandaleux ; je vais écrire à la Convention, lui transmettre votre requête : nous lui obéirons.
+Il est temps de faire cesser ce débat scandaleux ; je vais écrire à la Convention, a), lui transmettre votre requête : nous lui obéirons.
 
 Le peuple applaudit. — Fouquier et Herman se consultent, écrivent, lisent à voix basse ce qu’ils ont écrit. CAMILLE, exultant.
 
@@ -3199,7 +3207,7 @@ Nous en avions besoin.
 
 Agitation, — puis profond silence. Fouquier lit, debout, — les deux Conventionnels debout auprès de lui. FOUQUIER, lisant.
 
-« La Convention nationale, après avoir entendu le rapport de ses Comités de Salut public et de Sûreté générale, décrète que le Tribunal révolutionnaire continuera l’instruction relative à la conjuration de Danton et autres, que le président emploiera tous les moyens que la loi lui donne afin de faire respecter son autorité et de réprimer toute tentative des accusés pour troubler la tranquillité publique et entraver la marche de la justice, — décrète que tout prévenu de conspiration, qui résistera ou [p. 158] insultera la justice nationale, sera mis hors des débats sur le champ. »
+« La Convention nationale, après avoir entendu le rapport de ses Comités de Salut public et de Sûreté générale, décrète que le Tribunal révolutionnaire continuera l’instruction relative à la conjuration de Danton et autres, a), que le président emploiera tous les moyens que la loi lui donne afin de faire respecter son autorité et de réprimer toute tentative des accusés pour troubler la tranquillité publique et entraver la marche de la justice, — décrète que tout prévenu de conspiration, qui résistera ou [p. 158] insultera la justice nationale, sera mis hors des débats sur le champ. »
 
 Stupeur. Puis brusquement la foule parle fort, avec animation, et les accusés, d’abord atterrés, éclatent. CAMILLE.
 
@@ -3235,7 +3243,7 @@ Canailles ! Canailles ! ils ont inventé ce complot pour nous perdre
 
 Rumeur du peuple. FOUQUIER, continuant à lire, dominant le bruit, réussissant à reprendre l’intérêt de la foule.
 
-« … Laflotte se décida à feindre de partager leurs idées pour mieux connaître leur plan. Dillon, s’imaginant l’avoir associé à son infâme complot, lui détailla les différents projets. Laflotte se met à la disposition du Comité de Salut public pour lui en révéler les détails… »
+« … Laflotte se décida à feindre de partager leurs idées pour mieux connaître leur plan. En effet, Dillon, s’imaginant l’avoir associé à son infâme complot, lui détailla et discuta devant lui les différents projets. Laflotte se met à la disposition du Comité de Salut public pour lui en révéler les détails… »
 
 L’agitation de la foule couvre sa voix. CAMILLE, comme fou.
 
@@ -3283,7 +3291,7 @@ La première chose de toutes : fais-les rentrer en prison ; mets à l’ombre 
 
 DANTON, montrant le poing à Vadier.
 
-Voyez ces lâches assassins ! ils nous suivront jusqu’à la mort… Vadier ! Vadier ! chien ! viens ici ! Puisque c’est une lutte de cannibales, qu’ils viennent au moins me disputer ma vie à coups de poing !
+Voyez ces lâches assassins ! ils nous suivront jusqu’à la mort… Vadier ! Vadier ! chien ! viens ici ! Puisque c’est ici une lutte de cannibales, qu’ils viennent au moins me disputer ma vie à coups de poing !
 
 [p. 163] VADIER, à Fouquier.
 
@@ -3379,7 +3387,7 @@ Ils ne l’entendront plus longtemps. J’ouvre la fosse, Robespierre m’y suiv
 
 FABRE.
 
-J’eusse voulu voir pourtant le développement du caractère de certaines petites canailles : Barras, Talien, Fouché. Mais il ne faut pas trop demander. Allons-nous-en, Hérault.
+J’eusse voulu voir pourtant le développement du caractère de certaines petites canailles : Barras, Talien, Fouché. Mais il ne faut pas trop demander. Allons-nous-en, eu, Hérault.
 
 Ils sortent. CAMILLE, s’accrochant à son banc, d’où les gendarmes l’arrachent.
 

@@ -178,7 +178,9 @@ loin me voir à l'imprimerie. De Passy à Suresnes, parle
 bois, la route est belle. Jaurès qui en ce temps-là travaillait beaucoup, beaucoup trop, à ses articles de
 la Petite République, et surtout à son énorme Histoire socialiste de la Révolution française, Constituante, LégisXIU
 
-[p. XIV] Convention, quatre énormes volumes au moins,
+[p. XIV] XIII
+
+Convention, quatre énormes volumes au moins,
 
 si j'ai bon souvenir, quarto, sang-de-bœuf, ne portait
 pas toujours très bien tant de travail. Qui l'eût porté, à
@@ -376,7 +378,8 @@ bien dit que Jaurès finirait par faire son journal. Enfin
 On attendait. Il ne fallait rien dire. Ce serait un journal
 comme on n'en avait jamais vu. Le journal de Jaurès,
 enfin. Ce mot disait tout. Ce mot valait tout. On verrait
-ce que ce serait que le journal de Jaurès. Les titres
+ce que ce serait que le journal de Jaurès. Les titres couraient.
+
 Ce fut sur ces entrefaites qu'arrivant un jour à
 l'imprimerie un peu de temps après le déjeuner les
 imprimeurs me dirent: Vous savez, que Jaurès est venu
@@ -530,6 +533,8 @@ patron veut que l'on voie.
 
 Son personnel, ce personnel dont il était plein avant
 
+XXIV
+
 [p. XXV] même que d'avoir commencé ses premières démarches,
 et dont lui-même il n'était pas si fier, à l'œuvre nous
 avons vu ce que c'était, son personnel. Pour la partie
@@ -561,7 +566,7 @@ malheureusement, le temps de remonter aux sources.]:
 Avenard.
 
 [p. XXVI] Il y a deux espèces de normaliens et d'agrégés: ceux
-24 à métier équivalent; c'est-à-dire ceux qui de quelque
+qui font de l'enseignement, ou de la science, ou un métier équivalent; c'est-à-dire ceux qui de quelque
 manière font leur classe; nous en sommes; et nous
 devons les respecter comme on doit respecter tout honnête homme qui cherche à gagner honnêtement sa vie.
 Mais nous devons mépriser toute cette tourbe, toute
@@ -729,6 +734,8 @@ de l'humanité, une partie considérable, s'avance douloureusement dans les voie
 quand toute une énorme révolution tend aux plus douloureux enfantements des libertés les plus indispensables par on ne sait combien de sanglants et d'atroces
 avortements, guerres de peuples, guerres de races,
 guerres de classes, guerres civiles et plus que civiles,
+
+XXXI
 
 [p. XXXII] guerres militaires, massacres et boucheries, incendies
 et tortures, démagogies sanglantes et crimes insensés,

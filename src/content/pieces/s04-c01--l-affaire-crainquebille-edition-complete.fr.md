@@ -19,8 +19,9 @@ cahiers : Et
 é Le Crime de Sylvestre Bonnard.
 L''Etui de nacre.
 Le Jardin d'Épicure.
-Jocaste et le chat maigre. Le Livre de mon ami. ‘it
-La Le Puits de Sainte Claire.
+Jocaste et le chat maigre. Le Livre de mon ami. Le Lys rouge.
+
+Les Opinions de M. Jérôme Coignard. Le Puits de Sainte Claire.
 La Rôtisserie de la Reine Pédauque. SUCRE
 La Vie littéraire, quatre volumes.
 Le Mannequin d'osier.
@@ -64,7 +65,10 @@ de l'Académie française
 L'AFFAIRE CRAINQUEBILLE
 ÉDITION ORIGINALE
 63 compositions de Steinlen
-quarto et octavo jésus, tirage en rouge et noir sur les
+
+Gravées par Deloche, Ernest et Frédéric Florian, les deux Froment, Guzman, Mathieu et Perrichon
+
+In quarto et octavo jésus, tirage en rouge et noir sur les
 presses à bras de Lahure, limité à exemplaires
 numérotés. IN quarto, texte réimposé Un exemplaire — numéro 1 — sur whatman, contenant tous
 les dessins originaux, avec une double suite d'épreuves
@@ -77,6 +81,8 @@ chine ;
 sur grand vélin, contenant un dessin original de Steinlen,:
 plus une collection d'épreuves d'artiste, sur chine, au prix
 net de 600 francs
+IX OCTAVO JÉSUS
+
 30 exemplaires — numéros 28 à 57 — sur chine, au prix
 nel de 300 francs
 343 exemplaires — numéros 58 à 400 — sur vélin à la cuve
@@ -121,6 +127,8 @@ dans les mêmes conditions et sous les mêmes garanties
 que les juges disent le juste.:
 (Gustave Téry, dans la Petite République
 du mardi 23 septembre 1902) Je m'en voudrais de commenter ce texte. Charles Péguy 1902) JANTES
+
+CHAPITRE PREMIER
 
 La majesté de la justice réside tout entière dans
 chaque sentence rendue par le juge au nom du
@@ -546,7 +554,7 @@ en lui l'insulteur d'un ancien soldat. On accuse
 mon client d'avoir dit: « Mort aux vaches! » Le
 sens de cette phrase n'est pas douteux. Si vous
 feuilletez le Dictionnaire de la langue verte, vous
-y lirez: « Vachard, paresseux, fainéant; qui s'étend
+y lirez: « ce Vachard, paresseux, fainéant; qui s'étend
 « paresseusement comme une vache, au lieu de
 « travailler. — Vache, qui se vend à la police;
 « mouchard. » Mort aux vaches! se dit dans un
@@ -575,8 +583,7 @@ né alcoolique. Vous le voyez ici abruti par soixante
 ans de misère. Messieurs, vous direz qu'il est irresponsable.
 » Maître Lemerle s'assit et M. le président Bourriche;
 lut entre ses dents un jugement qui condamnait
-Jérôme Crainquebille à quinze jours de prison et
-francs d'amende. Le Tribunal avait fondé sa;
+Jérôme Crainquebille à quinze jours de prison et 50 francs d'amende. Le Tribunal avait fondé sa;
 conviction sur le témoignage de l'agent Matra.
 Mené par les longs couloirs sombres du Palais,
 Crainquebille ressentit un immense besoin de sympathie. Il se tourna vers le garde de Paris qui le
@@ -681,8 +688,7 @@ innombrables. Les perceptions des sens et les
 jugements de l'esprit sont des sources d'illusion et
 des causes d'incertitude. Il ne faut pas se fier au témoignage d'un homme: Testis unus, testis nullus.
 Mais on peut avoir -foi dans un numéro. Bastien
-Matra, de Cinto-Monte, est faillible. Mais l'agent
-abstraction faite de son humanité, ne se trompe pas.
+Matra, de Cinto-Monte, est faillible. Mais l'agent 64, abstraction faite de son humanité, ne se trompe pas.
 C'est une entité. Une entité n'a rien en elle de ce
 qui est dans les hommes et les trouble, les corrompt,
 les abuse. Elle est pure, inaltérable et sans mélange.
@@ -739,8 +745,7 @@ le plus fort. Si après avoir crié: « Mort aux;
 vaches! » vous vous étiez fait déclarer empereur,
 dictateur, président de la République ou seulement
 conseiller municipal, je vous assure que je ne vous
-aurais pas condamné à quinze jours de prison et
-francs d'amende. Je vous aurais tenu quitte de
+aurais pas condamné à quinze jours de prison et 50 francs d'amende. Je vous aurais tenu quitte de
 toute peine. Vous pouvez m'en croire.;
 Ainsi sans doute eût parlé le président Bourriche,
 car il a l'esprit juridique et il sait ce qu'un magistrat doit à la société. Il en défend les principes
@@ -911,9 +916,10 @@ monde qu'elle s'était fait une idée du panier à
 salade et du Dépôt. Mais on peut être honnête dans
 tous les états, pas vrai? Chacun a son [p. 52] amourpropre, et l'on n'aime pas avoir affaire à un individu
 qui sort de prison. Aussi ne répondit-elle à Crainquebille qu'en simulant un haut-le-cœur. Et le vieux
-marchand ambulant, ressentant l'affront, hurla
+marchand ambulant, ressentant l'affront, hurla Dessalée! va!
+
 Madame Laure en laissa tomber son chou vert
-et s'écria: — Eh! va donc, vieux cheval de retour! sort
+et s'écria: — Eh! va donc, vieux cheval de retour! Ça sort
 de prison, et ça insulte les personnes!
 Crainquebille, s'il avait été de sang-froid, n'au
 rait jamais reproché à madame Laure sa condition.
@@ -977,7 +983,7 @@ proprement râleuses et purées: pareillement chez
 le troquet, il engueulait les camarades. Son ami, le
 marchand de marrons, qui ne le reconnaissait plus,
 déclarait que ce sacré père Crainquebille était un
-vrai porc-épic. On ne peut le nier: il devenait à
+vrai porc-épic. On ne peut le nier: il devenait incongru, mauvais coucheur, mal embouché, fort
 
 [p. 55] en gueule. C'est que, trouvant la société imparfaite,;
 À il avait moins de facilité qu'un professeur de l'École
@@ -1124,11 +1130,11 @@ Enfin le sergot parla:
 ce n'est pas à dire. A votre âge on devrait avoir
 
 plus de connaissance... Passez votre chemin.
-— Pourquoi que vous m''arrêtez pas? demanda
+— Pourquoi que vous m''arrêtez pas? demanda Crainquebille.
 
 Le sergot secoua la tête sous son capuchon
 
-— S'il fallait empoigner tous les poivrots qui
+— humide S'il fallait empoigner tous les poivrots qui
 
 [p. 62] disent ce qui n'est pas à dire, y en aurait de l'ouvrage!.. Et de quoi que ça servirait?
 
@@ -1153,9 +1159,17 @@ s'enfonça sous la pluie dans l'ombre.
 
 [p. 63] TABLE
 
-Chapitre II. L'aventure de Crainquebille Chapitre III. Crainquebille devant la justice Chapitre IV. Apologie pour M. le Président Bourriche.
+Chapitre II. L'aventure de Crainquebille 19
 
-CHAPITRE VI. Crainquebille devant l'opinion.....
+Chapitre III. Crainquebille devant la justice 29
+
+Chapitre IV. Apologie pour M. le Président Bourriche.
+
+CHAPITRE VI. Crainquebille devant l'opinion..... 49
+
+Chapitre VU. Les conséquences 53
+
+Chapitre VIII. Les dernières conséquences og
 
 [p. 65] Fini d'imprimer cinq mille exemplaires pour la
 première édition le jeudi 9 octobre 1902
@@ -1193,7 +1207,9 @@ prix net de 300 francs
 forme, avec une double suite d'épreuves d'artiste signées,
 sur japon et sur chine;
 
-exemplaires — de 31 à — sur japon des manufactures
+IX OCTAVO RAISIN
+
+50 exemplaires — de 31 à — 80 — sur japon des manufactures
 impériales, avec un tirage à part de toutes les gravures,
 sur japon et sur chine, au prix net de 150 francs
 
@@ -1258,8 +1274,7 @@ suite d'épreuves d'artiste signées, sur japon ancien et sur
 chine, au prix net de 350 francs
 
 100 exemplaires — numéros 28 à 127 — sur grand vélin à
-la cuve des papeteries du Marais, filigrané KTHMA
-AEI, au prix de 125 francs
+la cuve des papeteries du Marais, filigrané KTHMA E2 AEI, au prix de 125 francs
 
 Il a été tiré en outre:
 
@@ -1316,6 +1331,12 @@ sur bois par Florian
 98 [p. 72] illustrations de BELLERY-DESFONTAINES, gravées par Froment
 38 compositions dessinées et gravées
 par FRÉDÉRIC FLORIAN
+LES BOUQUINISTES ET LES QUAIS par Anatole France
+
+ALRHANÂCH DU BIBLIOPHILE 1900
+
+(troisième année)
+
 31 compositions de SxEINLEN, gravées
 par les deux Froment
 gravées par Émile Froment
@@ -1380,7 +1401,7 @@ la troisième série, un cahier de 72 pages, un franc
 Dans le même cahier: l'affaire Hervé, documents, articles de Hervé: à bas la guerre; nos intérêts en Chine;:
 embarquement pour la Chine; au conseil général de
 l'Yonne; à quoi servent les armées permanentes; deux
-cas de refus de service militaire en Hollande. — Charles:
+cas de refus de service militaire en Hollande. — Charles: Péguy, lettre à M. Charles Guieysse.
 
 [p. 75] Jean Hugues. — La Grève, trois actes, sixième
 cahier de la troisième série, un cahier de 72 pages,
@@ -1422,7 +1443,7 @@ Dixième cahier. — Les Universités Populaires
 M. Gabriel Séailles, un cahier de 48 pages, un france
 
 [p. 76] Cahiers de la Quinzaine FENTE
-banlieue; Édouard Dujardin, la Question budgétaire
+banlieue; Édouard Du Dujardin, la Question budgétaire
 liste et adresses des U. P. à la date du premier mars
 1902.
 Romain RoLLanD. — Le 14 Juillet, action populaire
@@ -1461,7 +1482,7 @@ Guieysse, un cahier de 156 pages, deux francs
 Quarante -deux notices d'Universités Populaires départements.
 Dans le même cahier, Louise Lévi, Rectification.
 JEAN DECK.— Pour la Finlande, mémoire et documents, vingt-et-unième cahier de la troisième série, un
-fort cahier de 242 pages, trois francs cinquante
+fort cahier de xii 242 pages, trois francs cinquante
 Dans le même cahier: le Livre pour tous;
 Pour et contre les Congrégations, dossier: appel du
 comité catholique pour la défense du droit; une lettre de
@@ -1532,3 +1553,13 @@ huit heures à onze heures et de une heure à sept
 heures.
 M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction le jeudi soir de deux heures à cinq heures.
+
+Adresser à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, Paris, toute la correspondance d'administration et de librairie: abonnements et réabonnements, rectifications et changements d'adresse, cahiers manquants, m,andats, indication de nouveaux abonnés. N'oublier pas d'indiquer dans la correspondance le numéro de l'abonnement, comme il est inscrit sur l'étiquette, avant le nom.
+
+Adresser à M. Charles Péguy, gérant des cahiers, 8, rue de la Sorbonne, Paris, la correspondance de rédaction et d'institution. Toute correspondance d'administration adressée à M. Péguy peut entraîner pour la réponse un retard considérable.
+
+Nous avons donné le bon à tirer après corrections pour cinq mille exemplaires de ce premier cahier le mardi 'j octobre igo2.
+
+Le Gérant: Charles Péguy
+
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Scresnes (E. Paten, administrateur), 9. rue du Pont. — 6523

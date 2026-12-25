@@ -70,6 +70,9 @@ Mon cher Jaurès,
 Dans la Petite République datée du mardi 8 janvier
 6 1907, vous avez publié un article que je vous demande
 la permission de vous reproduire en entier
+
+LA PHILOSOPHIE DE VAILLANT
+
 Depuis quelques semaines le citoyen Vaillant, s'élevant
 au-dessus des passagères querelles et des dissentiments
 secondaires qui troublent encore l'action socialiste, semble
@@ -108,8 +111,7 @@ révolutionnaire une longue période de préparation économique et politique.
 Longtemps on a cru qu'i suffirait de briser quelques
 rouages du mécanisme capitaliste, pour le remplacer tout
 entier. On le conçoit aujourd'hui « comme un organisme transformable », qui doit évoluer vers le socialisme,
-sous la direction consciente du prolétariat organisé. Longtemps aussi on a cru utile, pour animer le prolétariat
-l'action d'amoindrir dans des prophéties à court terme les
+sous la direction consciente du prolétariat organisé. Longtemps aussi on a cru utile, pour animer le prolétariat à l'action d'amoindrir dans des prophéties à court terme les
 chances de durée et les forces de résistance du capitalisme.
 
 Il a encore bien des moyens de renouvellement: l''expansion coloniale fournit une issue à sa production surexcitée.
@@ -234,11 +236,10 @@ récemment dans Le Petit Sou, sous le titre: « Assurance
 
 sociale ». Il s'agit d'assurer tous les travailleurs contre l'intégralité des risques qu'ils courent: accidents, vieillesse où
 
-« C'est à la contribution propriétaire et patronale de tous
+« invalidité, chômage C'est à la contribution propriétaire et patronale de tous
 
 ceux qui sont employeurs de salariés; c'est aux budgets
-actuels de l'assistance de fournir les fonds nécessaires, et
-l'État de compléter annuellement tout ce qui peut manquer
+actuels de l'assistance de fournir les fonds nécessaires, et à l'État de compléter annuellement tout ce qui peut manquer
 [p. 8] pour le fonctionnement de l'assurance et son développement.
 « Dans l'égalité de fait de la société socialiste, l'assurance disparaîtra à son tour dans les formes plus hautes
 des institutions de solidarité, comme aujourd'hui elle doit,
@@ -534,7 +535,7 @@ allemande est aujourd'hui abandonné. Demandez aux
 philosophes de ce temps quelle part Fichte — comme
 philosophe — Hegel et Feuerbach ont eue dans la formation philosophique des générations nouvelles. Et
 jusqu'où leur philosophie a-t-elle été allemande, ou hui maine, ou scolaire, ou vivante, ou sociale, ou vaine”? Et
-pourquoi voulez-vous attribuer Spinosa, juif portugais d'Amsterdam, à la famille allemande? Est-ce de
+pourquoi voulez-vous attribuer Spinosa, né juif portugais d'Amsterdam, à la famille allemande? Est-ce de
 
 [p. 18] la politesse internationale? Ne soyons pas Allemands:
 Ne soyons pas nationalistes allemands. Ne soyons pas
@@ -677,8 +678,7 @@ spiritualiste. C'est ainsi, dites-vous, que le christianisme
 
 et le spiritualisme ont soumis le monde à la tyrannie de
 
-Dieu. Le dualisme engendre donc oppression et terreur.
-quence. Il paraît plutôt que c'est encore un besoin
+Dieu. Le dualisme engendre donc oppression et terreur. Singulière conclusion. Rapide, facile, téméraire quence. Il paraît plutôt que c'est encore un besoin
 
 [p. 23] mystique de monisme religieux qui a poussé les chrétiens à ramasser en l'unité d'un Dieu créateur l'indéfinie
 variété des créatures. Il n'y aurait donc pas à dire que
@@ -773,7 +773,7 @@ variété des hommes. Je connais Pierre et je connais
 
 [p. 26] Paul, et je n'éprouve aucunement le besoin que Pierre
 soit Paul ou que Paul soit Pierre ou que Pierre et Paul
-soientun Tiers supérieur. Pierre est Pierre. Paul est
+soientun xm Tiers supérieur. Pierre est Pierre. Paul est
 Paul. Jaurès est Jaurès. Vaillant est Vaillant. Je sais ce
 que cela veut dire. Je vais plus loin. Quand je me
 rappelle, dans ces loisirs, l'avancement de ma pensée
@@ -876,11 +876,10 @@ Comte et Marx. Il faudra reprendre le mouvement de
 la science de Laplace à Maxwell, en passant par
 Darwin, proposer les principaux résultats et les tendances principales au prolétariat qui veut vivre de la
 pleine vie et projeter sur l'univers une ardente lumière
-à où les clartés de la pensée individuelle se mêleront
-l'ardent rayonnement de la vie sociale. Cette organisation
+à où les clartés de la pensée individuelle se mêleront à l'ardent rayonnement de la vie sociale. Cette organisation
 vivante d'une Encyclopédie socialiste sera une des plus
 hautes tâches qui s'imposeront demain à notre parti et
-? l'humanité. Et vous revenez à la belle conception moniste
+? à l'humanité. Et vous revenez à la belle conception moniste
 du citoyen Vaillant. Je n'y reviens pas encore avec vous.
 Je reste à la première des trois conditions qui sont
 nécessaires pour assurer, hâter la marche méthodique
@@ -1230,7 +1229,7 @@ que les cléricaux ne s'étonnent point si dans nos rapports
 avec eux nous leur faisons l'honneur d'adopter la politique
 cléricale.
 
-UNIVERSITAIRE
+Un UNIVERSITAIRE
 
 Je ne veux pas traiter incidemment l'incident Deherme. Je crois que cette affaire, oubliée aujourd'hui,
 
@@ -1276,8 +1275,7 @@ La manie de la persécution et la manie des grandeurs
 qui altèrent la mentalité de Gohier y exercent des
 ravages croissants. Vous avez connu la brutalité toute
 militaire avec laquelle hier et naguère il a traité un
-homme comme Jean Grave. Dans l'Aurore du mardi
-février il écrivait
+homme comme Jean Grave. Dans l'Aurore du mardi 5 février il écrivait
 Puisqu'on exige, pour appliquer la loi contre la soutane,
 que lexhibition de la soutane soit un sujet de scandale et
 une cause de désordre, rien n'est plus facile que de remplir
@@ -1314,9 +1312,7 @@ de Zola et l'irréprochable lettre du colonel Picquart. Je
 vous reproduis cette note
 Il conviendrait de l'aborder une bonne fois entre dreyfusards de lavant-veille, entre dreyfusards violents et intransigeants — dont je suis, — mais j'entends de l'aborder
 autrement que par des ululements ou des rodomontades,
-ou autrement aussi que par des silences et des abstentions.
-
-faut voter oui ou non et donner de son vote des raisons.
+ou autrement aussi que par des silences et des abstentions. Il faut voter oui ou non et donner de son vote des raisons.
 1° Notre cause nous autorise-t-elle à y sacrifier des innocents? Voilà sur quoi d'abord il faut se prononcer. Je
 compte nos otages. Puisque, n'est-ce pas? nous avons confiance dans la partialité de la justice militaire et que même
 un ministre de la guerre dreyfusard, lui ordonnant, par innovation, d'être effectivement une justice, ne serait pas

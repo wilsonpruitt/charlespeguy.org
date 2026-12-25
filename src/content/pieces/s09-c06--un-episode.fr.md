@@ -70,9 +70,10 @@ Louis Ménard, une étude préliminaire à la réim- Lee
 pression de Louis Ménard, Prologue d'une Révolution #75
 
 Le: en vente à la librairie des cahiers Daniel Halévy. — Essai sur le mouvement ouvrier en France. — Société Nouvelle de Librairie et
-Danrec Harévy RoBerr DREYFUS. — une traduction française (1893) de Frédéric Nietzsche. — le Cas
-Wagner, un problème musical........... deux francs » Au A
-aprés un travail inédit de madame Duclaux. Librairie
+d'Edition. 1901 trois francs cinquante
+
+Daniel Halévy et Robert DREYFUS. — une traduction française (1893) de Frédéric Nietzsche. — le Cas
+Wagner, un problème musical........... deux francs » Daniel Halévy. — Emile Duclaux (1840- 1904) d'après un travail inédit de madame Duclaux. Librairie
 de Pages Libres. 1907............. cinquante centimes nt.
 
 Laissez-moi vous dédier ce conte où vous reconnaîtrez les traces d'expériences qui nous furent À
@@ -352,7 +353,8 @@ pensée de réconfort.
 malade, dit-elle, et qu'on me dise le nom de sa
 maladie. J'aimerais mieux qu'il soit tuberculeux.
 Je le soignerais alors, je le guérirais peut-être... —
-C'est le cerveau qui est touché.
+
+Groslay murmura C'est le cerveau qui est touché.
 La jeune fille semblait absorbée par son émotion.
 Et tout à coup avec un long sanglot qui lui rompit
 la voix:
@@ -378,7 +380,9 @@ peiné. La matinée étant fort avancée, ils sortirent.
 Mégy, Groslay, Rudoul allèrent ensemble; Dorsel
 et Marot les devancèrent un peu: une sorte d'instinct les groupait ainsi, les ouvriers marchant avec
 les ouvriers et le jeune bourgeois avec le bourgeois
-— Monsieur Marot, s'informa Dorsel, aviez-vous
+— déclassé.
+
+Monsieur Marot, s'informa Dorsel, aviez-vous
 vu Guinou, ces temps-ci?
 — Un peu. Quelquefois il montait dans ma
 chambre. —
@@ -437,7 +441,7 @@ un acte solennel, il ouvrit son sac, en tira Les!
 Fleurs du mal et mania sans hâte ce livre qu'il ne
 connaissait pas.
 
-quelques pages, hésitant à choisir,
+Il feuilleta quelques pages, hésitant à choisir,
 
 craignant de manquer l'instant délicieux, la première entrée dans cet univers inconnu qu'un tel jour
 lui ouvrait. Il leva les yeux, s'attarda, fit durer son
@@ -594,7 +598,7 @@ leur courage un peu fou, leur amour du hasard et
 
 du risque. Il avait été ami de Raoul Rigault; il
 
-avait Flourens, un soir de réunion publique,
+avait vu Flourens, un soir de réunion publique,
 
 arrêter au nom du peuple le commissaire de police
 
@@ -983,7 +987,8 @@ des yeux suppliants.
 sérieux et peut-être même tragique de tout cela.
 Guinou l'inquiétait et le touchait singulièrement.
 — J'irai, dit-il. À
-Adeline hésita un instant puis osa demander
+Adeline hésita un instant puis osa demander Quand?
+
 Dorsel eut pitié d'elle.
 — Je déjeune et je pars, dit-il. 208 » La visite d'Adeline avait bouleversé Julien. Elle
 était la seule figure dans son passé qu'il n'eût
@@ -1011,7 +1016,9 @@ pas, disait-il, la chambre est vide. Elle est occupée,
 affirmait le garçon. Le père ébranla violemment la
 porte. —
 Julien, cria-t-il d'une voix impérative, réponds,
-— Comme il crie, la brute! pensait Julien. Moi je
+— si tu es là!
+
+Comme il crie, la brute! pensait Julien. Moi je
 
 de ipidate UN ÉPISODE
 [p. 47] ne veux plus le voir. Il a gâté ma vie, qu'il me

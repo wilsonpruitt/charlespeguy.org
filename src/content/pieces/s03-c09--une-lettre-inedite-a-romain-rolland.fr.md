@@ -240,8 +240,7 @@ et à entretenir l'édifice social. Partagée entre tous, elle
 ne serait pas assez écrasante pour empêcher les vrais
 artistes de faire leur art par surcroît; mais elle suffirait!
 
-à enlever aux faux artistes tout désir de prendre
-leurs heures de loisir pour se livrer à une occupation
+à enlever aux faux artistes tout désir de prendre sur leurs heures de loisir pour se livrer à une occupation
 intellectuelle. — Et combien l'art y gagnerait en
 santé !
 
@@ -285,7 +284,9 @@ aucune indignation à l'incendie de la bibliothèque
 d'Alexandrie. Que nous fait ce passé mort qui nous
 écrase, et cet échafaudage de sciences, d'arts, de
 civilisations, entassés sur la vie? Qui nous en débarrassera?
-« La première science du monde est la science de
+«
+
+ce La première science du monde est la science de
 vivre de manière à faire le moins de mal possible et Le
 plus de bien possible. Le premier art du monde est l'art
 de savoir éviter le mal et de produire le bien avec le

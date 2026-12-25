@@ -150,7 +150,9 @@ d'autres séries, mettront cet historique au point, à
 mesure que se développerdnt les événements qui en
 forment la matière. — Charles Péguy LE COM
 
-. [p. 227] Venons-en maintenant au centre du combat, c'est-à-dire
+. [p. 227] CHAPITRE X
+
+Venons-en maintenant au centre du combat, c'est-à-dire
 à l'attaque et à la défense de la langue polonaise.
 Cest là, les deux partis en sont parfaitement conscients,
 qu'est le point vital. Les Allemands veulent germaniser
@@ -334,7 +336,7 @@ trouve bien armé. La loi du 11 mars 1872, une des fameuses loi de Falk, annulan
 
 Celui-ci n'a plus que le droit de s'occuper de l'instruction religieuse, et même dans ce domaine restreint, il
 
-est sous la surveillance étroite de l'État. (4) IL sans
+est sous la surveillance étroite de l'État. (4) IL va sans
 
 Eu. (1) Pour la législation sur cette matière, voyez E. von Bremen:
 
@@ -343,6 +345,8 @@ l'AS Die preussische Volksschule: Gesetze und Verordnungen. Stuttgart
 (2) Id., pages 730 et suivantes.
 
 ON 6) Id., pages 188 et suivantes.
+
+(4) Id. page 187.
 
 [p. 233] dire qu'aucun membre d'une congrégation religieuse ne
 peut enseigner dans une école publique. (1)
@@ -400,7 +404,7 @@ ordinaires. Les professeurs de l'enseignement secondaire de Posnanie et de la Pr
 Chambre des députés pour obtenir ce dixième « colonial ». (Voyez
 
 Schlesische Schulzeitung, 18 février 1904.) Dans sa séance du 29 octobre 1905, le comité de l'Ostmarkenverein demande que ce traitement de faveur soit accordé aussi aux instituteurs de la Haute-;
-1100 Silésie et de la Warmie. Voyez Ostmark, 11, page
+1100 Silésie et de la Warmie. Voyez Ostmark, X, 11, page
 (as é (3) Voyez le récit d'un ancien instituteur: Ostmark, II,
 
 [p. 235] en allemand dans toutes les écoles. Il n'y a d'exception
@@ -423,9 +427,13 @@ Aucune mesure du gouvernement n'a été aussi maladroite, car sans gain réel po
 exaspéré les populations de l'Est. Les tristes événe-
 (à) Décrets du 20 septembre 1872 pour la Haute-Silésie, du 94 juillet 1873 pour la Prusse Orientale et Occidentale, du 27 octobre 1873
 pour la Posnanie.
+
+(a) Voyez E. von Bremen: Ouvrage cité, page G53.
+
 (3) Sur la législation scolaire, voyez Franke: Verordnungen
 6) En 1898, il y avait encore au gymnase de Lissa six heures
-consacrées au polonais. En 1900, il n'y en a plus du tout. Voyez
+consacrées au polonais. En 1900, il n'y en a plus du tout. Voyez Ostmark, V, 6, page 57.
+
 (6) Voyez entre autres Particle dela Posener Zeitung du 2 mai 1900. Po:
 (7) Voyez une pétition des Polonais de Pleschen à l'archevêque
 de Posen, dans l'Orendownik du 2 mars 1901.
@@ -521,9 +529,10 @@ de 130 élèves, à Zalesik 160, à Csolkowo 150, à Graponop 144. A Plonkowo, u
 l'enseignement, dans deux classes, à 236 enfants! En
 1904, dans l'école catholique de Bukowiec, pendant
 plusieurs mois, 235 élèves n'ont eu qu'un seul maître.
-Rien qu'en Posnanie, on a dû refuser, faute de place,
+Rien qu'en Posnanie, on a dû refuser, faute de place, environ 1.700 enfants. (3)
+
 Le fait est que l'État lésine sur les écoles primaires.
-Elles n'ont pas été augmentées proportionnellement à Ni
+Elles n'ont pas été augmentées proportionnellement à l'accroissement de la population. (4)
 Aussi la germanisation a fait peu de progrès, si nous
 
 (à) Voyez Herr: Ouvrage cité, page 77. Conférez les discours du
@@ -544,14 +553,18 @@ Parmi les élèves des écoles primaires parlaient:
 
 Orientale... polonais et allemand... 16.133 18.038
 "à. seulement polonais...
-FAANER polonais et allemand... 14.2
-‘à seulement polonais...
+FAANER polonais et allemand... dentale / ,
+
+cassube
+
+En Posnanie En Silésie seulement polonais...
 Fommene.. à polonais et allemand... 13.149 12.502
 à Biéaie à polonais et allemand... 27.420 31.087
 Dans le district de Posen, en 1891, les élèves des
 écoles primaires se décomposaient de la manière suivante: (2) 29 0/0 ne savaient que l'allemand, 67 0/0 ne
 parlaient que le polonais, 4 0/0 étaient bilingues.
-à é Rien d'étonnant aussi, si les provinces orientales sont
+
+En 1901, on à 25,5 0/0 enfants de langue allemande, 70 0/0 de langue polonaise, et 4,5 0/0 bilingues. Rien d'étonnant aussi, si les provinces orientales sont
 celles qui comptent le plus d''illettrés. Pour l'année 1889-
 1890, il y avait parmi les recrues: en Prusse Occidentale 3,26 oJo d'analphabètes, en Posnanie 3 oo, en
 Prusse Orientale 2,49 0/0, en Silésie 0,74 0/0; alors que
@@ -599,7 +612,7 @@ le 13 janvier 1902 Voyez aussi le point de vue allemand dans Massow: Ouvrage cit
 
 le vicaire Laskowski le leur avaient défendu. Puis, les
 
-ï allemand, l'inspecteur scolaire autorisa les corrections
+élèves se refusant à répondre aux questions faites en allemand, l'inspecteur scolaire autorisa les corrections
 
 corporelles. Il vint lui-même assister à l'exécution, qui
 
@@ -643,7 +656,7 @@ janvier 1902).
 
 Posen, châtie un élève polonais de telle sorte, que celui-ci est
 
-forcé de garder la chambre pendant huit jours. Voyez Ostmark,
+forcé de garder la chambre pendant huit jours. Voyez Ostmark, V, 5, page 48.
 
 [p. 243] Le résultat de cette méthode barbare, c'est l'hostilité
 déclarée entre le maître allemand et ses élèves. L'instituteur de Granowo, qui à blessé un enfant en le
@@ -674,6 +687,10 @@ tête et disent à contre-cœur ce qu'on les force à dire.
 Mais que doivent-ils penser, lorsqu'ils réfléchissent? De
 pareils procédés sont une école de lâcheté. Les mêmes
 pédagogues, qui s'extasient devant les pages de Schil-
+
+(1) Voyez Ostmark, IX, 12, page 114.
+
+(a) Id. X, la, page loi.
 
 (3) Dans une commune de la Prusse Occidentale, une fillette
 polonaise devant réciter une poésie finissant par ces mots: « Je
@@ -725,12 +742,17 @@ est restreint, et d'obliger les jeunes Polonais à en suivre
 les cours. (2) On conçoit quelle gêne économique l'application de cette mesure serait pour les familles polonaises
 peu aisées, dont les enfants doivent pouvoir gagner de ta
 à bonne heure.
-L'obligation pour les jeunes ouvriers industriels de fréquenter
+
+(1) Voyez Herr: Ouvrage cité, pages 68-:8.
+
+(2) L'obligation pour les jeunes ouvriers industriels de fréquenter
 les écoles complémentaires jusqu'à l'âge de dix-sept ou dix-huit
 ans existe en Wurtemberg, en Saxe et dans le grand-duché de
 Bade, mais non en Prusse. et
 
-[p. 246] Si l'école doit être le moyen principal pour favoriser
+[p. 246] CHAPITRE XI
+
+Si l'école doit être le moyen principal pour favoriser
 l'expansion de l'allemand, il va sans dire que bien
 d'autres mesures sont destinées à entraver l'emploi de
 la langue polonaise. Le mouvement hakatiste a gagné;
@@ -746,8 +768,7 @@ Ces dispositions lèsent gravement la population
 minière.
 La presse polonaise s'empressa de protester. (2) La
 à (à) Voyez Rosa Luxemburg: Die industrielle Entwicklung Polens,
-(2) Voyez Orendownik du 10 février Gazeta Gradziadzka du
-février 1899.
+(2) Voyez Orendownik du 10 février Gazeta Gradziadzka du II février 1899.
 
 [p. 247] fédération polonaise organisa à Bochum, le 5 mars 1899,
 une réunion publique à laquelle assistèrent environ:
@@ -849,7 +870,9 @@ employés ne connaissant pas le polonais, comme Poznan
 
 (1) Voyez le texte complet du rescrit dans Paalzow: Ouvrage
 
-(2) Lors de la discussion du budget, le Reichstag revint sur la
+cité, pages 51-52.
+
+(a) Lors de la discussion du budget, le Reichstag revint sur la
 question, dans les séances des 15 et 16 février 1901.
 
 helmsplatz), ulica Bismarcka (Bismarckstrasse). (1)
@@ -928,9 +951,9 @@ Tantôt l'administration recherche les noms qui ont
 pu exister lors de la domination de l'Ordre Teutonique; (4)
 tantôt elle se borne à une traduction; (5) tantôt enfin
 
-elle invente des noms nouveaux, tels que « Wilhelmsau À
+elle invente des noms nouveaux, tels que « Wilhelmsau (1) Voyez Paalzow: Ouvrage cité, page 72.
 
-(2) Voyez Plehn: Ouvrage cité, page 328; voyez aussi Petzet:
+(2) Voyez Plehn: Ouvrage cité, page 328; voyez aussi Petzet: Ouvrage cité, pages 30-31.
 
 (3) Voyez de nombreux exemples dans Gehre: Ouvrage cité, ne
 
@@ -956,7 +979,7 @@ ville d''Inowrazlaw s'est vue subitement transformée en
 
 à Il reste encore beaucoup à faire pour débaptiser
 toutes les communes polonaises, et les germanisateurs
-ont une belle besogne devant eux. Peut-être verronsnous aussi l'état-civil refuser d'inscrire lès prénoms polonais comme il l'a fait pour les noms français en Alsace-
+ont une belle besogne devant eux. Peut-être verronsnous aussi l'état-civil refuser d'inscrire lès prénoms polonais comme il l'a fait pour les noms français en Alsace- Lorraine, (1)
 
 Il va sans dire que la langue administrative est
 
@@ -1086,7 +1109,7 @@ débats auraient lieu en polonais.
 recevra sous peu une grave atteinte et qu'une des plus Ne
 (1) Voyez l'article de L. Trampe: Das Urteil des Oberverwaltungsgerichts vom 20 März 1903, dans Ostmark, IX, 9. Conférez la
 conférence de Wagner sur le droit de réunion: supplément de
-4 (2) Paalzow: Ouvrage cité, et Hubrich: Die Sprachenfreiheit
+l'Ostmark, IX, 3. (2) Paalzow: Ouvrage cité, et Hubrich: Die Sprachenfreiheit
 il (3) Voyez le vœu exprimé par le comité général de l'Ostmarkenverein dans sa séance plénière du 29 octobre 1905. (Ostmark,
 
 X, n, page 84) (4) Berthold Otto: Polen und Deutsche, pages 59-61. (5) Voyez Herr: Ouvrage cité, page 4i- [p. 257] précieuses conquêtes de 1848 sera escamotée, de telle
@@ -1131,18 +1154,19 @@ capital considérable. (2) Déjà en 1882, elle venait en
 aide à bien des églises des provinces polonaises. A cette
 date, Adelnau avait reçu 31.682 marks et Grabow 25.153.
 Rien qu'en Posnanie, 195 églises avaient reçu des
-secours.
-Une autre société religieuse, la « Ligue évangélique
+secours. (3) Une autre société religieuse, la « Ligue évangélique
 pour la défense des intérêts du protestantisme allemand créée en 1887, a un caractère beaucoup plus
 agressif et chauvin. C'est une organisation de combat,
 Dans son organe la Wartburg, le surintendant Meyer
 préconise un nouveau Kulturkampf et parle de « donner
-Haupt und Gliedern. Leipzig 1882. Et Dr. Herm. Ferd. von
+
+(1) A consulter: Julius Oscar Zenker: Der Gustav-Adolf-Verein in Haupt und Gliedern. Leipzig 1882. Et Dr. Herm. Ferd. von
 Criegern: Der Gustao-Adolf- Verein den ersten 50 Jahren seines
 Bestehens. Leipzig 1882. Voyez aussi: Atlas des Gustav-Adolf-
 (2) En une seule année, elle distribua des secours pour plus d'un
-million de francs. Voyez Criegern: Ouvrage cité, page
-Voyez la liste dans Zenker: Ouvrage cité, pages 30-57.
+million de francs. Voyez Criegern: Ouvrage cité, page 87.
+
+(3) Voyez la liste dans Zenker: Ouvrage cité, pages 30-57.
 
 [p. 259] sur les doigts au clergé d'Alsace et de Posnanie, qui est
 hostile à la germanisation ». (1)
@@ -1178,7 +1202,9 @@ ne [p. 260] qui ont un grand succès. (1) Une association active, (2)
 villages où, grâce à cette organisation patriotique, on
 ne trouve un dépôt de livres polonais.
 Depuis sa fondation, en 1880, jusqu'en 1900, la société
-à Ainsi dans ce combat, dont la langue d'un peuple est
+à fondé 1.090 bibliothèques, (3)
+
+Ainsi dans ce combat, dont la langue d'un peuple est
 l'enjeu, les Polonais ont pu tenir bon jusqu'ici, et cela
 malgré la pression gouvernementale, malgré la caserne
 et malgré l'école.
@@ -1186,8 +1212,7 @@ Nous allons voir que sur le terrain politique, ils n'ont
 pas non plus reculé.
 (1) Voyez Gazeta Opolska du 22 mars 1901. Conférez Polenstimmen,
 va (6) En 1903, la société a 23.329 marks de recettes. Avec cette
-somme, elle fonde 49 bibliothèques nouvelles et met en circulation
-livres polonais.
+somme, elle fonde 49 bibliothèques nouvelles et met en circulation 18.563 livres polonais.
 
 [p. 261] Quelques Allemands peu clairvoyants se sont réjouis
 de voir le bloc polonais se scinder en partis politiques
@@ -1243,7 +1268,7 @@ de la langue polonaise; partout l'instituteur prussien
 les trouve en face de lui. (2)
 Dès l'origine du Kulturkampf, la question polonaise
 fut étroitement liée à la question religieuse. L'alliance
-des Polonais et du Centre fut cimentée parla persécution.
+des Polonais et du Centre fut cimentée par la persécution.
 L'archevêque Ledochowski devint aux yeux des
 catholiques allemands un héros et un martyr au même:
 titre que son collègue de Cologne. Ce sont des souvenirs qui ne s'effacent pas de sitôt. Au Reichstag comme
@@ -1346,8 +1371,7 @@ ne s'agit pas des droits de l'Église, Rome ne combat
 pas. Dans son encyclique du 11 mars 1894 « Caritatis
 
 Providentiaeque », adressée aux archevêques et évêques À
-polonais, Léon XIII recommandait la plus complète
-chiennes et allemandes.
+polonais, Léon XIII recommandait la plus complète soumission aux autorités impériales russes, chiennes et allemandes.
 En août 1905, Guillaume II profita de son séjour à
 Gnesen pour rappeler aux catholiques polonais, que
 lors de sa dernière visite au Vatican, le vieux pape
@@ -1363,7 +1387,7 @@ se trouvera-t-il pas un Polonais pour nous la donner?
 
 [p. 267] signifia au clergé polonais que son devoir était de
 réaliser la promesse de Léon XIII.
-Pie suit la même voie. On se souvient de son
+Pie X suit la même voie. On se souvient de son
 encyclique aux Polonais russes, de cette condamnation
 de leurs aspirations les plus légitimes
 Nombreux sont les maux qui affligent la Pologne, et
@@ -1416,7 +1440,7 @@ en guerre: Nous combattrons toutes les manifestations du cléricalisme internati
 l'obéissance passive aux autorités ecclésiastiques dans;
 le domaine des affaires laïques, si leurs ordres sont
 contraires à la prospérité de notre peuple. » (4) Dans
-À (2) Voyez Gazeta Torunska du 30 juillet et du 7 août 1901.:
+(1) Voyez Massow: Ouvrage cité, pages nom. (2) Voyez Gazeta Torunska du 30 juillet et du 7 août 1901.:
 ES (4) Goniec Wielkopolski du 8 août PER
 
 : [p. 269] l'Ouest, le conflit était du reste déjà latent depuis
@@ -1507,8 +1531,7 @@ En 1903, aux élections pour le Reichstag, les Polonais
 avaient remporté une victoire signalée dans la circonscription silésienne de Kattowitz-Zahrze, qui de 1874 à
 1903 avait été représentée par un membre du Centre.
 Grâce à l'appui des socialistes, M. Korfanty, un des
-chefs du mouvement polonais anticatholique, lemporta. (2) Son élection fut cassée, mais le 12 octobre
-sa victoire fut éclatante. Alors qu'en 1903, il
+chefs du mouvement polonais anticatholique, lemporta. (2) Son élection fut cassée, mais le 12 octobre 1905, sa victoire fut éclatante. Alors qu'en 1903, il
 n'avait été élu qu'au scrutin de ballottage et seulement
 par quelques centaines de voix de majorité, il fut nommé!
 cette fois au premier tour par 23.208 voix, tandis que
@@ -1542,7 +1565,7 @@ fraterniser avec leurs frères protestants. Au commence- À
 ! ment du dix-neuvième siècle, le prince Antoine Sulkowski fut le protecteur et le bienfaiteur de la célèbre
 école protestante de Lissa (Leszno). (4) Actuellement
 les relations entre les deux religions sont devenues
-à (2) Les Polonais protestants des cercles d'Ostrowo, Schildberg et
+(1) Voyez Ostmark, X, 12, page 100. (2) Les Polonais protestants des cercles d'Ostrowo, Schildberg et
 Adelnau, au nombre d'environ 16.000, restent fidèles à la cause
 nationale, ainsi que les élections le prouvent. Ceux des cercles
 silésiens de Wartenberg et de Kreuzberg sont plus exposés à
@@ -1603,7 +1626,8 @@ finit par ces mots: « C'est avec ce mot d'ordre d'un
 Parlement polonais à Varsovie, élu par le peuple, que;
 nous entrons dans la grève générale. » (2) De même,
 
-l'Association des socialistes polonais à l'étranger demande la constitution de la Pologne en « république
+l'Association des socialistes polonais à l'étranger demande la constitution de la Pologne en « république démocratique indépendante ». (3)
+
 C'est ce point de vue si naturel que les socialistes
 allemands, Kautsky, Rosa Luxemburg en particulier,
 ne veulent pas comprendre. Pourtant il s'agit non seulement d'une question dont il est impossible de se
@@ -1618,8 +1642,7 @@ eut à ce sujet un vif conflit entre le citoyen Dascynski
 (1) Voyez l'article de Séménoff dans l'Européen du 3 décembre
 1904. Conférez Courrier Européen du 2 décembre 1904.
 
-(3) Voyez article de Wierny dans le Courrier Européen du
-décembre 1904.
+(3) Voyez article de Wierny dans le Courrier Européen du 9 décembre 1904.
 Les socialistes polonais de Londres (meeting du 9 avril 1904)
 prennent une résolution où se trouve cette phrase très nette
 ; « Attendu que le parti socialiste polonais ayant pour but politique
@@ -1789,8 +1812,9 @@ tout autre, si le Wiarus Polski n'avait pas existé. Les
 suppléments littéraires que publient beaucoup de journaux sont admirablement adaptés au caractère du;
 peuple. On y trouve ce mysticisme qui nous déconcerte
 parfois, mais qui est si cher, à l'âme polonaise. Fréquentes sont les poésies comme celle-ci, que nous donnons à titre d'exemple, et qui rappelle un peu les
-fameuses Litanies du Pèlerin polonais de Mickiewiez:
-(d'après le Pater)
+fameuses Litanies du Pèlerin polonais de Mickiewiez: :
+
+PSAUME DU PEUPLE (d'après le Pater)
 Notre père, qui êtes aux cieux,
 Regardez vos fils qui succombent dans le combat.
 Que votre nom soit sanctifié, C'est notre cri,
@@ -1909,9 +1933,20 @@ façon singulière et archaïque. Le roi a droit de nomination aux canonicats de
 mois impairs, l'archevêque à ceux devenus vacants
 pendant les autres mois. (5) Il n'y,a donc pas impossibilité, si les circonstances sont favorables, à ce que le
 gouvernement s'assure d'une majorité allemande. (6)
+
+(1) Voyez Petzet: Ouvrage cité, page 37.
+
 (2) Voyez la lettre que lui adressa l'empereur en janvier 1906.
 (Temps du 8 janvier 1906)
-! (4) Voyez Zorn: Kirchenrecht, page 311. il
+!
+
+(3) Voyez Massow: Ouvrage cité, pages 207-209.
+
+(4) Voyez Zorn: Kirchenrecht, page 311.
+
+(5) Id. page 301.
+
+(6) Voyez Herr: Ouvrage cité, pages 81-85.
 
 [p. 284] Même pour la nomination des simples prêtres, l'État?
 n'est pas complètement désarmé. Les lois du 11 mai
@@ -2027,7 +2062,7 @@ Monarchie. — Von Stengel: Wôrterbuch des deutschen Verwaltungsrechts. — Ott
 
 française par l'auteur, 4 volumes. Paris. (Giard et Brière)
 
-La loi du 30 janvier 1900 n'a pas imposé l'uniformité. Elle
+(I) La loi du 30 janvier 1900 n'a pas imposé l'uniformité. Elle
 
 permet, dans de certaines limites, aux conseils communaux, de
 
@@ -2118,16 +2153,14 @@ En résumé, la situation est telle, que dans la vie poli-
 (1) Voyez Berichte des Abgeordneten-Hauses, 1889. Volume
 À page 660, cité par Herr: page 23..
 (2) Dans les anciennes provinces, le gouvernement s'est réservé
-le droit de dissolution par l'article 179 de la « Kreisordnung » du
-décembre 1872.
+le droit de dissolution par l'article 179 de la « Kreisordnung » du 13 décembre 1872.
 
-14 [p. 291] tique provinciale et locale, les Polonais n'ont rien à
+(3) Voyez Ostmark, XI, 1, page 10. [p. 291] tique provinciale et locale, les Polonais n'ont rien à
 espérer d'un self-government de façade.
 Au Landtag prussien, leur rôle est un peu plus considérable.
 (1)
 Malgré le système détestable du suffrage, (2) le nombre
-des députés polonais oscille entre 14 (en 1898) et
-(1879). Maïs il est évident que contre la majorité gouvernementale, leur, influence est à peu près nulle. Ils:
+des députés polonais oscille entre 14 (en 1898) et 19 (1879). Maïs il est évident que contre la majorité gouvernementale, leur, influence est à peu près nulle. Ils:
 peuvent tout au plus protester publiquement contre de
 ! l'oppression de leur nationalité. Dans les questions
 religieuses, ils suivent naturellement le Centre, qui lui-même n'est qu'une minorité.
@@ -2144,7 +2177,9 @@ d'essayer une obstruction efficace selon l'exemple des
 Irlandais et des Tchèques. D'un autre côté, le groupe
 polonais est gêné par le règlement intérieur du Reichstag. Pour qu'il y ait débat sur une interpellation, il faut
 qu'au moins cinquante membres le réclament. Or, les
-! y a quelques Polonais à la Chambre des Seigneurs: un
+!
+
+(1) Il y a quelques Polonais à la Chambre des Seigneurs: un
 ( Radziwill, un Sulkowski, les comtes Kwilecki et de Koscielski.:
 Mais il va sans dire qu'ils ne peuvent y jouer aucun rôle marquant. (2)
 Système censitaire à trois classes. Élection à deux degrés.
@@ -2209,7 +2244,8 @@ voix).
 de (5) Schlochau-Flatow (5.617 voix polonaises en 1903).
 En 1903, à Danzig-ville : 44o voix polonaises ; (
 (5) En particulier dans les circonscriptions de Strehlitz-Kosel,
-Lublinitz-Tost-Gleiwitz, Ratibor,
+Lublinitz-Tost-Gleiwitz, Ratibor, Waldenburg:
+
 (8) Lors des dernières élections, il y a eu 832 voix polonaises
 dans la quatrième circonscription de Berlin, 589 dans la sixième,
 1 815 à Teltow-Charlottenburg. Même à Breslau, même à Rostock
@@ -2456,7 +2492,7 @@ Allemands ne se l'imaginent. La volonté consciente
 d'un peuple est tout de même un terrible obstacle. Jusqu'ici, les Polonais n'ont aucune raison de désespérer,
 et rien ne dit que le jour de la justice ne viendra pas
 pour eux.
-Puisse ce jour venir pour tous les peuples! à
+Puisse ce jour venir pour tous les peuples! Edmond Bernus
 
 Nous avons donné le bon à tirer après corrections
 pour seize cents exemplaires de ce quatorzième cahier

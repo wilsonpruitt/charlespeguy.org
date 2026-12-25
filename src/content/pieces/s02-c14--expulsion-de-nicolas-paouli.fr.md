@@ -14,8 +14,7 @@ l'orthographe de l'original
 Paris, le 15 juin 1901
 Monsieur,
 Au mois d'Avril de l'année dernière, nous soussignés,
-étions chargés de la surveillance de Paouly, demeurant.
-rue Gassendi, réputé comme un révolutionnaire russe
+étions chargés de la surveillance de Paouly, demeurant. 15 rue Gassendi, réputé comme un révolutionnaire russe
 « très dangereux ». À notre grande stupéfaction, nous
 avons conduit notre client deux mois après, au restaurant
 Durand place de la Madeleine, où en cabinet particulier, il
@@ -41,8 +40,7 @@ quelques jours avant de rentrer à Paris.
 
 Quelque temps avant son retour à Paris, nous étions
 chassés de notre emploi, prétendant que par notre faute,
-nous l'avions perdu, et ceci sans tenir compte de 10 et
-ans de loyaux services, bien mieux on ne nous a
+nous l'avions perdu, et ceci sans tenir compte de 10 et 12 ans de loyaux services, bien mieux on ne nous a
 même payer notre dernier mois d'appointement.
 
 Cette ingratitude nous délie du secret professionnel, nous
@@ -61,14 +59,16 @@ votre Cher Ami.
 Si nous pouvions voir un des vôtres, nous aurions certainement, long à en dire à ce sujet, seulement nous crainderions voir étouffer cette affaire, et pour le moment nous
 nous contentons de vous faire parvenir cela.
 
-P.S.— Au dernier moment nous avons appris que c'est
+E. Boisselier Guillaume
+
+P. S. Au dernier moment nous avons appris que c'est
 sur la plainte de Paouly, que nous avons été révoqués.
 
 Voici la traduction exacte de la lettre décalquée mentionnée dans la missive
 Monsieur,
 
 Hier je me suis adressé. à vous par une lettre anonyme, aujourd'hui je vous écris sous ma signature.
-Certes, je cherche quelque profit, mais je pense que les
+Certes, je cherche quelque profit, y mais je pense que les
 avantages que je suis en mesure d'offrir en échange,
 
 [p. 4] seront très considérables. C'est pourquoi j'espère que
@@ -116,8 +116,7 @@ voyage, sans effets, et sans qu'il ait pu prévenir ses amis. *.
 Pourquoi cette mesure? Pour donner au gouvernement
 russe la satisfaction de se venger du progrès énorme que
 fait, en Russie, la cause de la révolution; pour donner
-satisfaction à l'agent policier du gouvernement tsariste
-Paris, le nommé Ratchkovsky, que M. Millerand reçoit si
+satisfaction à l'agent policier du gouvernement tsariste à Paris, le nommé Ratchkovsky, que M. Millerand reçoit si
 souvent à table, — triste nécessité de l'application de la
 théorie de la collaboration des classes.
 Bien plus, on a opéré une perquisition chez Paouli et on
@@ -281,7 +280,7 @@ Vacances. — Définitivement c'est à peu près du.
 samedi 3 août au lundi 16 septembre que nous demandons qu'on nous laisse des vacances devenues indispensables.
 Cependant même alors je serai aux cahiers, régulièrement, le jeudi de deux heures à cinq heures
 et nous prions nos souscripteurs mensuels de vouloir
-bien nous continuer leurs souscriptions pendant les vacances. Nous prions nos nouveaux souscripteurs mensuels de vouloir bien commencer leurs souscriptions
+bien nous continuer leurs souscriptions pendant les vacances. Nous prions nos nouveaux souscripteurs men- mensuels de vouloir bien commencer leurs souscriptions
 pendant les vacances. Ainsi nos cahiers pourront se
 refaire un peu. Et les mois de vacances sont pour nos
 budgets ceux où la souscription est le plus facile.

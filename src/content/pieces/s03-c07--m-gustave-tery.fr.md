@@ -60,7 +60,7 @@ et le mouvement ouvrier 1 franc
 la rédaction ni sur l'administration: ces fonctions
 demeurent libres. Nous servons:.
 des abonnements de souscription à cent francs;
-des abonnements ordinaires à vingt francs:
+des abonnements ordinaires r-es à vingt francs:
 et des abonnements de propagande à huit francs.
 Il va sans dire qu'il n'y « a pas une seule différence
 de service entre ces différents abonnements. Nous voulons seulement que nos cahiers soient accessibles à tout
@@ -299,7 +299,7 @@ condamné, et c'est votre faute.
 Peut-être même a-t-il ajouté — et si je ne puis m'en porter garant, car je n'ai pas attaché le même prix à
 ses paroles, c'est bien ce qu'il y avait au fond de sa
 pensée, c'est bien là le sens des insinuations que tu
-— Gustave Hervé est condamné, comme vous laviez voulu.
+— relèves Gustave Hervé est condamné, comme vous laviez voulu.
 
 Alors, avec un mouvement de dépit bien excusable à cette minute et devant ce reproche, j'ai dû répondre
 — Tant mieux! Maintenant nous savons à quoi nous
@@ -389,7 +389,7 @@ hautes. Je t''expliquerai ça, quand nous aurons le temps.
 
 Es-tu satisfait?
 Non, pas encore. J'entends des malins qui disent
-« y a d'autres formes de l'arrivisme. Téry veut se
+« Il y a d'autres formes de l'arrivisme. Téry veut se
 faire une brillante situation dans la presse. » Et c'est
 sans doute pour cela, dis-le donc! que j'ai traité l'affaire
 Hervé non pas en « universitaire », mais en journaliste,
@@ -638,6 +638,8 @@ une trop courte liste de bons ouvrages scolaires, dont les
 auteurs, socialistes ou non, n'eurent en écrivant pour la
 jeunesse que des préoccupations scientifiques.
 
+Gustave Téry
+
 Je recommande tout spécialement à nos camarades instituteurs
 deux excellents recueils de conférences populaires publiés par la
 librairie Cornély: Pour l'Ecole laïque, de Jacob; — Pour la démocratie française, de C. Bouglé.
@@ -702,7 +704,9 @@ suis presque allé pour Jaurès au devant des critiques à lui faire. Je lui ai 
 
 [p. 20] — Pour moi aussi tout jugement est revisable.
 
-§. — Oui, l'article que nous avons reproduit prouverait du libéralisme. Je ne crois pas que Téry se soit
+§. —
+
+55. Oui, l'article que nous avons reproduit prouverait du libéralisme. Je ne crois pas que Téry se soit
 conduit et se conduise conformément à cet article.
 
 $. — Je crois que j'ai une conception du libéralisme
@@ -1028,7 +1032,9 @@ IL me dit alors qu'il pensait autant de mal que moi des
 journalistes et des hommes politiques. Il jugeait La
 Petite République aussi sévèrement que moi.
 
-$. — Je ne crois pas que je sois rosse, comme ils
+$. —
+
+li. Je ne crois pas que je sois rosse, comme ils
 disent. Même je le voudrais, que je ne serais pas assez
 malin pour cela. Et puis c'est fatigant. La sévérité qu'on
 
@@ -1233,7 +1239,7 @@ $. — Oui de Carcassonne à Paris Téry a perdu cent
 francs par mois. Mais de Téry professeur de sixième
 classe au lycée de Carcassonne au Téry que nous connaissons, en réalité quel avancement rapide. $. —
 
-J'ai laissé le passage relatif à madame Téry.
+55. J'ai laissé le passage relatif à madame Téry.
 J'ai pu le faire sans indiscrétion. Madame Téry est un
 journaliste notoire. Et tout récemment encore elle fut
 nommée du comité Condorcet ensemble avec Téry.
@@ -1285,9 +1291,7 @@ Nous publions aujourd'hui l'article Wagram, sur
 lequel s'est portée l'attention. Nos abonnés nous le
 demandaient. Je l'ai demandé à Hervé. Un abonné nous l'envoie de l'Yonne. Cet article a été publié dans
 le Travailleur Socialiste de l'Yonne, Organe de la
-Fédération des Travailleurs Socialistes du Département, paraissant le samedi matin, numéro du samedi
-
-juillet 1901.
+Fédération des Travailleurs Socialistes du Département, paraissant le samedi matin, numéro du samedi 20 juillet 1901.
 
 Je viens de lire la lettre que M. Téry vousa
 envoyée et que vous m'avez communiquée. Je ne
@@ -1419,7 +1423,8 @@ de nos aînés ait été tourné en ridicule par les mascarades et les clownerie
 « Si les vieux grognards de Wagram, ajoute-t-il,
 avaient pu, pour quelques heures, revenir parmi nous,
 comme ils auraient, à coups de bottes, balayé la cour de
-la caserne de tous les cotillons et de tous les guignols
+la caserne de tous les cotillons et de tous les guignols chamarrés. »
+
 Erreur, camarade, c'était eux-mêmes des guignols
 chamarrés; ils n'auraient rien balayé du tout, ils
 seraient venus se soûler avec leurs petits-fils et ils
@@ -1457,6 +1462,9 @@ témoignage que nous publierons.
 que celle où la violence essaie d'opprimer la vérité. Tous les efforts de la
 violence ne peuvent affaiblir la vérité
 et ne servent qu'à la relever davantage.
+
+Pascal
+
 Me voici condamné par les tribunaux universitaires,
 révoqué définitivement et, cette fois, sans le moindre
 traitement.
@@ -1535,7 +1543,7 @@ Qu'on se rassure! Je n'oublie pas l'importante question du viatique; je ne m'emb
 comme disent les marins bretons. Le ministre de
 l'instruction publique et des théâtres m'ayant fait
 supprimer mon traitement, des collègues ont eu l'idée,
-Ne [p. 49] servir quand même. Sur l'initiative de mon ami
+à la fois délicate, ingénieuse et audacieuse de me le [p. 49] servir quand même. Sur l'initiative de mon ami
 Lapicque, maître de conférences à la Sorbonne, l'un
 des quatre universitaires qui vinrent si crânement
 déposer pour moi en Cour d'assises, une Caisse de
@@ -1840,7 +1848,7 @@ L'aventure parut si ridicule qu'elle fit le tour de la
 ville.
 Au point de vue des rapports entre Européens et indigènes, les fonctionnaires me paraissent en général
 moins mauvais que les colons; les nouveaux fonctionnaires (qui connaissent ou apprennent la langue) moins
-mauvais que les anciens. Le gouverneur-général Doumer scandalise tout le monde en faisant dîner à sa
+mauvais que les anciens. Le gouverneur-général rai Doumer scandalise tout le monde en faisant dîner à sa
 table son interprète annamite; il donne le bon exemple.
 De jeunes femmes récemment venues de France sont
 assez douces pour être énergiques et résister à l'opinion générale; une d'elles me disait: « Si mon mari ne
@@ -1898,6 +1906,10 @@ délivrer les Annamites des brutalités qu'ils subissent,
 nous pouvons agir par l'opinion publique sur le Parlement, par le Parlement sur le Ministère, par le Ministère
 sur le Gouvernement général, les fonctionnaires et les
 colons de l'Indo-Chine.
+
+II
+
+Novembre 1901
 
 Pour quelqu'un qui a vécu en Extrême-Orient, ne
 fût-ce que quelques mois, rien n'est irritant comme
@@ -2164,8 +2176,7 @@ texte et n'est pas un jeu de scène. Ainsi
 
 LANTIER. — Un peu démonté, je ne sais quoi répondre.
 
-Même page, dernier mot, et commencement de la
-au lieu de simplem, on doit lire simplet.
+Même page, dernier mot, et commencement de la 17, au lieu de simplem, on doit lire simplet.
 
 Page 23, quinzième ligne, au lieu de à la côte, on
 doit lire à la cote.
@@ -2209,6 +2220,8 @@ lire. J'en conclus qu'il faut être prudent.
 Maurice Kahn veut bien me signaler que dans la
 lettre de Maurice Bouchor on doit lire ligne 5 de la
 lettre, au lieu de scène des Bavards, scène des
+ligne 12 de la lettre, au lieu do t//. hi;
+
 ligne 13 de la lettre, au lieu de Grégoire, Gringoire.
 Kahn est plus familiarisé que moi avec l'écriture de
 Maurice Bouchor, qui n'est pas familière. J'avoue que Eje ne connaissais pas la scène des Bavardes. Mais

@@ -152,6 +152,8 @@ le visage était rubicond d'un récent coup de soleil:
 — Votre face est rouge comme la mienne: nous
 sommes tous les deux nés dans l'Aurore!
 
+22 juin
+
 Nous sommes réveillés, le lendemain, par des chants
 et des prières. Des pèlerins russes sont debout, tête
 nue, rassemblés autour d'une large ouverture carrée
@@ -214,8 +216,7 @@ plus abrupte encore que la côte de l'est, et d'une végétation très différen
 vignes, des cyprès, des oliviers, des lauriers-roses. Les
 couvents apparaissent, sur cette côte, encore plus surprenants. On les voit de plus près: ils sont semblables
 à des forteresses. Juchés sur des fondations énormes,
-ils dominent presque à pic la mer d'une hauteur de
-à 300 mètres. Ils sont entourés de remparts et de tours
+ils dominent presque à pic la mer d'une hauteur de 200 à 300 mètres. Ils sont entourés de remparts et de tours
 crénelées. Dès le onzième siècle, les moines ont dû
 
 fortifier ainsi leurs enceintes pour se défendre contre
@@ -672,6 +673,8 @@ venus en pèlerins et qui assisteront, eux aussi, à l'office entier, priant et 
 offert encore le thé cher aux moines russes, d'autres
 verres de vin, d'autres gâteaux acidulés au goût douceâtre.
 
+Karyès, 28 juin
+
 Le lendemain nous avons vite fait de visiter le Seraï.
 Dans l'église entrevue hier à la lueur des cierges tout
 est neuf, clair, verni, doré, rutilant et d'un goût plus
@@ -730,7 +733,7 @@ bains chauds par semaine. Des moines m'ont dénoncé
 au père supérieur. J'ai dû m'excuser sur ma santé.
 
 Nous arrivons à la plage. Le père Anaximène est le
-premier déshabillé, car il est sous sa robe.
+premier déshabillé, car il est nu sous sa robe.
 
 [p. 63] En revenant au couvent, il nous parle de Tolstoï, de
 son excommunication par le saint synode.
@@ -805,7 +808,9 @@ un Christ en croix.
 
 — Mais ce linceul est trop étroit pour que le mort y
 
-— Aussi bien, répond le père, le cadavre du pèlerin
+— soit roulé?
+
+Aussi bien, répond le père, le cadavre du pèlerin
 n'est pas roulé dedans. On pose cette bande de toile
 sur SOn COrps nu.
 
@@ -1019,8 +1024,7 @@ résignée : —
 C'est un fanatique!
 Ensuite il nous fait visiter de haut en bas le couvent,
 confus assemblage des édifices les plus variés: tours,
-chapelles à coupoles, kiosques peints,
-appartements pour les moines et les étrangers. La
+chapelles à coupoles, kiosques peints, buanderies, appartements pour les moines et les étrangers. La
 cuisine, le réfectoire, les cours et le cloître sont de
 proportions colossales: le couvent a dû être autrefois
 très peuplé. La polychromie, l'emploi des couleurs
@@ -1042,7 +1046,7 @@ montre enfin au dernier étage du couvent une nouvelle
 que la nôtre. D'une petite terrasse voisine, qui forme
 toit, on voit luire les deux mers qui baignent la presqu'île, on embrasse tout le chaos de montagnes boisées
 au milieu duquel s'élève le monastère. Tout autour,
-plus haut que les frêles balcons coloriés perchés et
+plus haut que les frêles balcons coloriés perchés çà et
 là entre les lourds contreforts de pierre, des nuées
 d'hirondelles se donnent la chasse dans le jour finissant et crient.
 25 juin
@@ -1060,7 +1064,7 @@ prenons la route de Vatopédi. Nous sommes confiés
 aux bons soins du père Euphorion, le seul moine du
 Zôgraphe qui parle français. La vie de couvent semble
 
-[p. 73] m'avoir aucune influence sur le père Anaximène.
+[p. 73] m'avoir eu aucune influence sur le père Anaximène.
 On ne saurait en dire autant du père Euphorion. Le
 pauvre homme semble bien déprimé. Il ne parle que
 par monosyllabes, avec un bizarre sourire ennuyé, qui
@@ -1077,7 +1081,7 @@ attriste le père Euphorion.
 — Votre ami est un mélancolique, me dit-il; il devrait:
 se marier, parce que les femmes, voyez-vous, les
 
-… femmes, excite. — Et, ce disant, il imite avec
+… femmes, ça excite. — Et, ce disant, il imite avec
 
 son pouce le geste d'un homme qui fait sauter le
 bouchon d'une bouteille de champagne.
@@ -1115,7 +1119,7 @@ hommes se tuaient avec des frondes ou au moyen
 d'arcs. Aujoùrd'hui, ils se tuent avec des obus. C'est
 la même chose, au fond. C'est toujours... comment
 dirai-je, — il cherche quelques instants le mot français
-qui rendra sa pensée, — … c'est toujours... le jet. Il
+qui rendra sa pensée, — … c'est toujours... le jet. Il n'y
 a là aucune différence fondamentale. — Et sa figure
 s'éclaire de ce sourire constipé qui nous étonne toujours.
 
@@ -1178,7 +1182,9 @@ avons vu pratiquer toute pareille au Lido? A la nuit,
 nous retournons voir l'église à double portique, entourée de lauriers. Elle renferme une des Panaghia les
 plus vénérées de l'Athos, tellement sainte que nous
 ne pouvons l'apercevoir qu'en passant et à la hâte: les
-moines ne souffrent pas qu'on s'attarde à la contem- » pler.
+moines ne souffrent pas qu'on s'attarde à la contempler.
+
+26 juin
 Pantocrator, qu'un cap rocheux sépare de Vatopédi,
 est un couvent bien déchu de son ancienne splendeur.
 Quelques moines y vivent chichement du produit de
@@ -1311,7 +1317,11 @@ habitués à l'oisiveté, mais non au silence. Nous
 admirons la sveltesse et l'élégance des bateliers, des
 marins de Longos, où la race grecque s'est conservée
 pure de tout mélange.
-; D'Iviron à Lavra la route est longue: nous n'arrivons
+;
+
+29 juin
+
+D'Iviron à Lavra la route est longue: nous n'arrivons
 qu'à la nuit au couvent fondé par saint Athanase à
 l'extrémité méridionale de l'Aghion Oros. Précédés
 par un jeune agoyate boiteux qui marche en sautillant
@@ -1383,7 +1393,7 @@ que ce seul couvent emporterait de la montagne sainte
 une vision éternelle de beauté. L'antique enceinte
 
 [p. 83] carrée, flanquée de tours aux quatre angles, est restée
-debout. et là dans la muraille, des lézardes, envahies
+debout. Çà et là dans la muraille, des lézardes, envahies
 de plantes grimpantes; au bas, des bosquets de houx,
 de cyprès, rompant la monotonie de la pierre; plus
 haut que la ligne de faîte très nette sur le ciel cru, les
@@ -1413,7 +1423,7 @@ byzantin du moyen âge. Au tympan de l'unique porte
 
 [p. 84] d'entrée, un saint Athanase, peint à fresque, étend les
 mains. comme pour accueillir le visiteur; par un couloir voûté, tortueux, on accède à la cour, irrégulièrement plantée de cyprès. Au milieu, à la place d'honneur, le Catholicos, la grande église à murs et à
-coupoles écarlates; et là, dans la cour, parmi
+coupoles écarlates; çà et là, dans la cour, parmi
 
 d'autres bâtiments, plusieurs chapelles plus petites,
 
@@ -1623,6 +1633,8 @@ tout ce qui n'est pas l'orthodoxie russe chez ce jeune
 moine si intelligent et instruit, enlevé dès douze ans à
 la vie à demi barbare du steppe!
 
+3 juillet
+
 Les sentiers de la côte méridionale sont plus escarpés
 encore que ceux de l'ouest. La montagne tombe presque
 à pic sur la mer. Même, pour aller du couvent de
@@ -1727,7 +1739,8 @@ allumée devant la Panaghia se met à danser.
 — Vous n'avez pas senti? répond le kaïmakam, qui
 reprend péniblement ses esprits. Un tremblement de
 terre.
-Un peu de café, en effet, s'est renversé dans nos
+Un peu de café, en effet, s'est renversé dans nos soucoupes.
+
 Au Seraï, nous retrouvons une ancienne connaissance, le-père Anaximène, qui vient d'y accompagna
 deux hôtes: il nous fait de grandes protestations d'amitié. Au diner, il s'amuse à faire raconter à un moine
 pèlerin un miracle très populaire en Russie: comment

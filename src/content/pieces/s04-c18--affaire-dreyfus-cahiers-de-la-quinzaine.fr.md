@@ -471,4 +471,12 @@ Pages 76 et 77. — En envisageant l'hypothèse de l'expulsion des juifs et des 
 
 Amitiés.
 
+Be rn ard-L az are
+
+Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce dix-huitième cahier le mardi 12 mai igo3.
+
+Le Gérant: Charles Péguy
+
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués Imprimerie de Soresnes (E. Payen, administrateur), 9, rue du Pont. — 7510
+
 BERNARD-LAZARE

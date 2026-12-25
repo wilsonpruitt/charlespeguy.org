@@ -110,8 +110,7 @@ dresser une statistique nouvelle des différentes populations chrétiennes de la
 abouti sur ce point à plus d'exactitude que mes devanciers. Enfin j'ai négligé de parti-pris le détail des rencontres journalières, toujours les mêmes, et toujours
 aussi obscures, entre les bandes bulgares et la troupe
 turque. Il en était invariablement de toutes ces affaires
-comme de l'affaire d'Ichtip, que j'ai choisie pour
-toutes deux « officielles », émanant la première des
+comme de l'affaire d'Ichtip, que j'ai choisie pour exemple (1): deux versions contradictoires circulaient, toutes deux « officielles », émanant la première des
 autorités
 
 Documents diplomatiques, Affaires de Macédoine.
@@ -130,6 +129,8 @@ conserver aux choses leur couleur, aux paroles leur
 sonorité vécue.
 Je ne me flatte point d'avoir atteint à la vérité. Mais.
 le mécontentement général que j'ai provoqué m'a été
+
+(1) Voir page 51.
 
 [p. 8] la plus douce des satisfactions: les Turcs m'ont trouvé
 bulgarophile; les Bulgares, encore indulgent aux
@@ -364,7 +365,7 @@ jour. Un de ses secrétaires me disait: « Il en fait plus
 à lui tout seul que nous tous ensemble. » Cela ne me
 surprend pas: d'abord, parce que les secrétaires travaillent peu, — en Turquie; — mais surtout parce que j'ai
 vu l'inspecteur à la besogne. Je l'ai vu, assis devant
-une table chargée de dossiers, de cigarettes, de boissons chaudes et froides, sans cesse offertes et sans à
+une table chargée de dossiers, de cigarettes, de boissons chaudes et froides, sans cesse offertes et sans cesse renouvelées, — café, thé, liqueurs, orangeade, etc.
 — recevoir, pendant que nous causions, dix visites en
 deux heures de temps, donner des ordres à dix secrétaires ou officiers, leur distribuer ou leur expliquer le
 travail, au fur et à mesure que les papiers lui parvenaient, lire, examiner, annoter, signer, critiquer vingt dépêches ou rapports, d'un ton très net et sans se
@@ -401,8 +402,7 @@ proportion: — police, 10 0/0 dans le sandjak d'Uskub;
 gendarmerie, 20 0/0 dans le vilayet; il reste encore
 quelques places de gendarmes pour les demandes
 éventuelles. — Il convient de remarquer que si 10 0/0
-des policiers du sandjak sont chrétiens, — 22 sur
-exactement 10,89 0/0, — les chefs sont tous musulmans.
+des policiers du sandjak sont chrétiens, — 22 sur 202, exactement 10,89 0/0, — les chefs sont tous musulmans.
 Puis, pour assurer la sécurité du vilayet, on entreprit
 la poursuite de malfaiteurs qui n'avaient jamais été
 inquiétés; on en captura cinq cents. Il en reste davantage. L'histoire suivante est racontée dans les milieux
@@ -613,8 +613,7 @@ piastres ! »
 
 Je me demande comment Hilmi pacha fait son:
 compte: la dîme seule représente 12,60 0/0 de la récolte;
-une récolte de 2.000 piastres payerait 252 piastres de
-et il y a d'autres impôts ; et le paysan n'a de
+une récolte de 2.000 piastres payerait 252 piastres de dîme et il y a d'autres impôts ; et le paysan n'a de
 revenu que sa récolte, quand il la!
 
 « Et même, ajoute Hilmi pacha, voyez comme mon
@@ -676,8 +675,7 @@ somme pour ce revenu, l'inspecteur n'en savait rien. -
 son souverain (page 27). — Hilmi pacha prit texte de ce;
 que j'en disais pour me présenter victorieusement cette
 remarque ingénue: « Vous reconnaissez que je suis un
-homme de bonne volonté. Mais qui est-ce qui m'a choisi?
-Sa Majesté me connaît. Son choix prouve qu'elle veut
+homme de bonne volonté. Mais qui est-ce qui m'a choisi? Or Sa Majesté me connaît. Son choix prouve qu'elle veut
 que les réformes soient exécutées. » J'avais répondu par avance, LL:
 
 A Ce De ET RAR RAR MARCEL ERA a LES
@@ -904,7 +902,9 @@ la question commençait à être agitée. Toutes tendances au rapprochement ont 
 Chez les révolutionnaires bulgares
 L'Organisation intérieure et les comités macédoniens.
 — Sarafof et Tzontcheff. — Trois dangereux personnages: Mikhaïlowski, Tatartcheff, Radeff. — Y aura-t-il
-une insurrection ? — Des garanties,
+une insurrection ? — Des garanties, s. v. p.
+
+Sofia, samedi 28 mars!
 
 Il y a une dizaine d'années, un mouvement curieux
 se dessinait dans plusieurs villages bulgares de la
@@ -927,7 +927,7 @@ et d'une manière particulièrement active depuis 1885.
 comités macédoniens ont pu être dissous. L'Organisation intérieure subsiste, sur laquelle le gouvernement
 bulgare n'a aucune prise.
 Un Haut comité macédonien siégeait à Sofia. Son rôle
-devait être et au début était de pure propagande;
+devait être et au début était de pure propagande; propagande patriotique en Bulgarie propagande;
 humanitaire en Europe. Ayant dépassé ces limites, il a
 été dissous; ses réunions restent interdites. Un second
 comité, dissident du premier, a été également dissous.
@@ -1255,8 +1255,7 @@ propositions de M. Steeg, écarta l'idée du contrôle. Aujourd'hui,;
 après qu'un délai de six mois laissé à la Turquie pour appliquer
 les réformes a prouvé l'impuissance du gouvernement ottoman et
 sa mauvaise volonté, l'idée du contrôle reparaît: et c'est la Russie
-qui la met en avant dans un ultimatum présenté à la Porte le jeudi
-août 1903.
+qui la met en avant dans un ultimatum présenté à la Porte le jeudi 20 août 1903.
 Que les partisans du contrôle ne se hâtent point de se réjouir.
 Que sera ce contrôle? Comment s'exercera-t-il? Le mot ne signifie:
 rien. Il faut définir. On parle d'un contrôle exercé par les consuls.
@@ -1273,8 +1272,7 @@ Mais est-il encore temps?
 consuls de Russie et d'Autriche-Hongrie seulement? On parle aussi
 d'augmenter le nombre des consuls. Des consuls russes sans doute?
 Il y a dans le seul vilayet de Kossovo trois consulats russes: à
-Uskub, à Mitrovitza, à Prizrend. C'est beaucoup, étant donné que la
-naux à protéger.
+Uskub, à Mitrovitza, à Prizrend. C'est beaucoup, étant donné que la Russie n'a aucun intérêt commercial en Macédoine, aucuns naux à protéger.
 M. Steeg ne semble pas partisan du contrôle par les consuls. Il.
 proposait la nomination d'inspecteurs européens pour un terme fixe
 et avec le consentement des ambassades.
@@ -1328,7 +1326,7 @@ La fusillade fait dès le début trois morts parmi les soldats, puis un quatriè
 heures. Dans la bande on compta au cours de la fusillade dix-sept morts. Après que le feu eut cessé, neuf
 cadavres furent trouvés au milieu de maisons brûlées,
 qui avaient pris feu, des monceaux de paille allumés
-par la fusillade et par des bombes lancées parla bande.
+par la fusillade et par des bombes lancées par la bande.
 On reconnut parmi les victimes appartenant à la bande
 un nommé Godof portant l'uniforme de capitaine de
 l'armée bulgare et un sous-lieutenant du nom de Pando.
@@ -1348,7 +1346,9 @@ villages voisins (Kozek, Argulitza, Radana, Tservoulevo, etc.). Dans la maison d
 trouvait une bande d'une vingtaine de personnes. La
 troupe ayant su la présence de cette bande a attaqué la
 
-[p. 53] maison; la bande a riposté: la fusillade a duré dix-huit
+L [p. 53] AFFAIRE D IGHTIP
+
+maison; la bande a riposté: la fusillade a duré dix-huit
 heures; entre temps la bande a fait usage d'une bombe
 qui a mis le feu à la maison. On ignore ce qui est
 advenu de la bande.
@@ -1371,7 +1371,8 @@ tombait aux mains des soldats n'était respectée.
 « Ont été brûlées la maison de Dane Dambeff et celle de
 son frère Petro, ainsi que deux monceaux de paille et
 quatre greniers de blé appartenant à ce dernier. Egalement brûlées, les maisons de Tasse Kirmidji, de.;
-Stoian Domazetof, d''Ephrem Serebren, de Spaso Taran-;
+Stoian Domazetof, d''Ephrem Serebren, de Spaso Taran-; etc. »
+
 Il n'est pas indifférent de remarquer que chaque maison abritait les membres de toute une famille de vingt
 à trente personnes. «
 Tout le bétail, sauf celui du bey, a été enlevé par les
@@ -1391,9 +1392,7 @@ deKarabintzi,et deux individus originaires de Kruchovo,
 
 habitants de Kotcheni, et venus pour affaires; avec eux;
 
-était venu un enfant, un jeune garçon, dont un soldat;
-
-par pitié, facilité la fuite. Neuf femmes jusqu'à présent sont venues chercher abri et protection à Ichtip,;
+était venu un enfant, un jeune garçon, dont un soldat; a, par pitié, facilité la fuite. Neuf femmes jusqu'à présent sont venues chercher abri et protection à Ichtip,;
 
 avec vingt enfants; elles voulaient partir pour Uskub;
 on le leur à déconseillé et on les a installées provisoirement dans une école. »
@@ -1451,7 +1450,8 @@ s. — Je suis très renseigné sur ce point: voici les chiffres qui m'ont été
 — ce chiffre représente la part de l'État; les communes participent, en outre, pour un tiers dans les dépenses de l'enseignement primaire.
 à ENSEIGNEMENT PRIMAIRE :
 2.883 écoles, dont 2.776 mixtes, 103 de garçons, 4 de filles.
-filles.
+
+Nombre d'élèves: 286. 108, dont 164.952 garçons, 71.156 filles.
 Instituteurs — des deux sexes 5.639.
 : Écoles du soir: avec 15.000 auditeurs.
 ENSEIGNEMENT SECONDAIRE :
@@ -1825,6 +1825,10 @@ trouve à Prizrend et à Prichtina, Mitrovitza est un
 pays béni. Alors il ne faut plus rien dire.
 
 [p. 71] Le Temps du samedi 18 avril:
+
+Les bandes
+
+Uskub, dimanche 12 avril:
 Depuis quelques jours on entend beaucoup parler
 des bandes. Les rencontres deviennent plus fréquentes.
 Des bruits inquiétants circulent: la date de l'insurrection générale serait fixée; cent mille Macédoniens seraient prêts à se soulever au premier signe. En même temps, les trains militaires succèdent aux bateaux
@@ -1961,7 +1965,7 @@ récentes, et dans cette hypothèse on ne s'expliquerait
 pas qu'elles eussent pu naître à l'occasion d'une communication peu bienveillante; ou ces relations sont
 (1) Le consul de Russie à Monastir était M. Rostkowsky; on sait
 qu'il a été tué le 8 août dernier, a
-(2) C'est moi qui souligne. avril 1903 [p. 76] anciennes, et dans ce cas on est endroit de se demander
+(2) C'est moi qui souligne. avril 1903 [p. 76] anciennes, et dans ce cas on est en endroit de se demander
 
 si elles n'ont pas eu dans le passé un caractère très
 différent de celui qu'elles affectent aujourd'hui.
@@ -1983,7 +1987,7 @@ Insécurité et misère. — Une maison à une heure d''Uskub. Re:
 a Grande et petite propriété. — Trois modes d'exploitation.
 — Un bail entre propriétaire et ouvriers, Monastir. — RATÉ
 Concurrence et émigration.— Transformation de la propriété. — Travaux nécessaires. — Améliorations projetées. — Les charges d'un village. — Le budget d'une
-famille. — Conclusion. A?
+famille. — Conclusion. Uskub, mercredi 15 avril
 Le Parisien qui arrive en Macédoine éprouve, dés l'abord, une déception: il est venu pour voir des massacres, des « atrocités et il ne voit pas de massacres. Déjà satisfait de sa déception, il est tenté de
 s'écrier, — j'ai entendu tenir ce propos « Mais la
 Macédoine est le pays le plus tranquille du monde! »
@@ -2102,7 +2106,8 @@ pour préserver la maison des esprits. »
 Un peu plus bas, une porte de bois ouvre sur une
 cave, — un trou creusé dans la terre. — Des croix sont
 gravées, d'un couteau malhabile, sur la porte. La
-maison que je viens de visiter est habitée par des;
+maison que je viens de visiter est habitée par des; chrétiens.
+
 J'ai vu d'autres maisons, d'autres Villages. J'ai trouvé
 partout la même misère. Partout, et à Uskub même,
 j'ai trouvé des êtres humains qui n'avaient plus d'apparence humaine, et qui me faisaient songer aux paysans
@@ -2261,7 +2266,8 @@ kilé de blé, le kilé représente environ 30 kilos, éva-;
 kilés de maïs, à 12 piastres le kilé... 480 —.
 une somme en espèces de 55 piastres.... 55 —
 55 kilos de sel, à 30 paras, soit 3/4 de
-16 paires de tchareks, chaussures en peau
+
+piastre 40 16 paires de tchareks, chaussures en peau
 de bœuf, valant 5 piastres pièce....: ce
 Total pour {4 personnes...:.. 1.600 piastres
 
@@ -2271,7 +2277,7 @@ pétrole à discrétion; ils ont la jouissance d'un petit
 jardin d'où ils tirent pour leur nourriture quelques légumes, tels que pommes de terre, courges, piment, haricots; ils ont enfin le droit de faire paître leurs moutons;
 et cette dernière clause pourrait être la source d'un
 certain profit: chaque brebis rapporte, en effet, 20 piastres par an; et le prix d'une brebis avec son agneau
-est de 70 à piastres. L'élevage des moutons peut:
+est de 70 à 90 piastres. L'élevage des moutons peut:
 donc être avantageux: il suffit d'avoir devant soi assez
 d'économies pour en acheter beaucoup. C'est bien
 rarement le cas du paysan macédonien. Conséquence:
@@ -2289,7 +2295,7 @@ La concurrence produit une baisse continuelle du prix
 de la main-d'œuvre.
 Une autre conséquence de cet état de choses est « 5 l'émigration, considérable. Les paysans macédoniens
 quittent leurs villages pour s'employer temporairement;
-4 sont mieux payés.
+en Roumanie, en Bulgarie, à Constantinople. Ils y sont mieux payés.
 
 courrier de Macédoine, mercredi 15 avril 1903
 [p. 88] La comparaison leur fait sentir plus douloureusement
@@ -2315,7 +2321,7 @@ travaux indispensables d'irrigation et d'assainissement
 sont exécutés, si l'impôt est allégé et régulièrement
 perçu, si enfin la sécurité rétablie permet le travail des
 champs, l'agriculture peut connaître des jours pros-
-(1) Ce passage est tombé à la composition, ne figure pas dans
+(1) Ce passage est tombé à la composition, II ne figure pas dans
 le Temps, quoique le titre en soit mentionné au sommaire. Il était
 un peu plus développé. Je l'ai rétabli de mémoire,
 
@@ -2378,6 +2384,9 @@ vilayet de Kossovo, compte cent cinquante maisons, ce
 
 [p. 91] qui représente une population d'environ sept cents habitants. Le total des impôts payés par ce village monte à a
 — 2.837 francs 50, — pour l'impôt foncier, et 185 livres,
+
+— 4-199 francs 50, — pour la dîme.
+
 Ajoutez à ce total la charge de sept Albanais, qui se
 font payer leur indulgence entre 8 et 20 livres par an,
 en espèces ou en nature.
@@ -2454,8 +2463,11 @@ jour: Le sélamlik (Petit Temps du dimanche 17 mai). Nous
 avons préféré le réserver, puisqu'il trouvera sa place dans
 ces Impressions de Constantinople. À
 
-[p. 95] SE. ( es] 28 mat et mardi 2 Juin Hier
+[p. 95] Le Temps des jeudi 28 mat et mardi 2 Juin Hier
 je Les responsabilités. — La répression.
+
+Salonique, vendredi 15 mai
+
 Il y a quinze jours que se sont produits ici les effroyables attentats à la dynamite; et, bien qu'on voie un
 peu plus clair que le premier jour dans la situation, il
 est trop tôt encore pour pouvoir déterminer exactement
@@ -2567,7 +2579,7 @@ Quoi qu'il en soit, les résultats sont les suivants:
 douze cents, disent les Turcs; six à huit mille, disent
 les Bulgares sérieux. La statistique officielle du vilayet
 donne, pour l'année dernière, le chiffre dérisoire de
-deux naissances bulgares dans tout caza;
+deux naissances bulgares dans tout le caza;
 2 la population bulgare vit comme en marge de la
 société. Des quantités de Bulgares ne payent pas d'impôts; n'étant pas en mesure de prouver qu'ils ont payé;
 
@@ -2824,7 +2836,11 @@ qui renseignent sur la situation actuelle.
 — Documents
 Livre jaune, affaires de Macédoine. — Paris, 1903.
 Livre bleu. — Londres, 1903.
-— Études
+—
+
+II.
+
+Études
 Max CnougLier. — La question d'Orient depuis le traité
 de Berlin. — octavo, Arthur Rousseau. Paris, deuxième
 édition, 1899.
@@ -2850,14 +2866,17 @@ Victor Bérard. — La Macédoine. — In-18, Colin. Paris,
 — Les finances de la Turquie.
 octavo, Guillaumin. Paris, 1902.
 Contient des renseignements intéressants sur l'administration turque.
-Georges Gaulis. — La question de Macédoine. — Pages
+
+III. — Revues
+
+Georges Gaulis. — La question de Macédoine. — Pages libres, numéro 109, du 31 janvier 1908.
+
 Georges Gaulis. — Bulgarie et Macédoine. — Revue de
 Paris, du premier novembre 1902.
 Georges Gaulis. — En Albanie. — Revue de Paris, du
 premier mars 1903.
-Victor Bérard. — La note austro-russe. — Revue de
-Victor Bérard. — La Macédoine. — Revue de Paris, du
-juin 1905.
+Victor Bérard. — La note austro-russe. — Revue de Paris, du 15 mars 1908.
+Victor Bérard. — La Macédoine. — Revue de Paris, du 15 juin 1905.
 P. ARMINJON. — La protection religieuse dans l'empire
 ottoman, — Revue de Paris, du 15 avril 1903.
 

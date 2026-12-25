@@ -66,8 +66,7 @@ le projet de loi sur l'enseignement secondaire libre:
 M. le président. — Article 2, texte nouveau, à titre
 d'amendement proposé par M. Louis Legrand:
 ministre de l'instruction publique et des beaux-arts.
-— Retrait de l'amendement par son auteur. — Article
-de la commission: MM. de Lamarzelle, Clemenceau. — Renvoi de la suite de la discussion à la prochaine séance.
+— Retrait de l'amendement par son auteur. — Article 2 de la commission: MM. de Lamarzelle, Clemenceau. — Renvoi de la suite de la discussion à la prochaine séance.
 M. le président. — La parole est à M. Clemenceau. M. Clemenceau. — Messieurs, cette longue et grave
 discussion aboutira-t-elle enfin à des résolutions de
 clarté? Je voudrais, pour ma part, y contribuer de mon
@@ -245,7 +244,7 @@ On supprime les grades, c'est contraire à la liberté.
 
 On donne pour base à l'enseignement, l'ignorance; on
 réduit le programme primaire après d'éloquents anathèmes à l'astronomie, coupable de désaccords avec la
-Bible; on abroge l'ordonnance de Charles qui,
+Bible; on abroge l'ordonnance de Charles X qui,
 en 1828, interdisait l'enseignement aux congrégations
 non autorisées.
 
@@ -273,11 +272,11 @@ l'enseignement supérieur; et, quand la République
 reprit l'avantage, Jules Ferry proposait aux Chambres
 le vote de l'article 7, qui n'était pas autre chose, —
 combien modeste était l'ambition des républicains! —
-que l'ordonnance de Charles de 1828, déclarant que
+que l'ordonnance de Charles X, de 1828, déclarant que
 les congrégations non autorisées ne pourraient pas
-enseigner. Charles sous le masque de Jules Ferry,
+enseigner. Charles X, sous le masque de Jules Ferry,
 fut jugé trop libéral encore par l'honorable M. Ribot,
-qui combattit l'article
+qui combattit l'article 7.
 
 Si je mentionne ce nom, c'est pour que, dans la
 confusion des idées présentes, il soit bien entendu que
@@ -314,7 +313,7 @@ collègue et ami M. Lintilhac.
 M. Lintilhac nous propose de transférer la puissance
 spirituelle du pape à l'État, du pape infaillible,
 immuable, à l'État faillible et changeant. C'est un
-catholicisme civil, laïque, avec un clergé universitaire..
+catholicisme civil, laïque, avec un clergé universitaire.. (Rires)
 
 M. Lintilhac. — J'ai dit qu'il fallait profiter de l'expérience sociale.
 
@@ -367,7 +366,7 @@ où commencerait la liberté de l'homme et où finirait
 l'annihilation de l'enfant, les hommes de logique ont
 demandé qu'on leur concédât encore l'enseignement
 
-; exige le monopole de l'enseignement supérieur, c'est-à-
+; secondaire. Enfin, M. Lintilhac, logique jusqu'au bout, exige le monopole de l'enseignement supérieur, c'est-à-
 .,
 
 dire que vous enverrez à l'armée, à l'ennemi, des
@@ -1975,7 +1974,8 @@ questions jaillissent des lèvres, appelant, en réponse,
 de vagues formules, provisoirement acceptables dans
 l'impossibilité de l'analyse. Jusque-là l'esprit des;
 parents et l'esprit de l'enfant ne sont qu'un. Mais prochaine est l'épreuve.
-Il faut étudier. Il faut travailler. Il faut, apprendre.
+
+Les deux maîtres Il faut étudier. Il faut travailler. Il faut, apprendre.
 Devant la jeunesse ingénue deux hommes se présentent.
 L'un pauvre, rébarbatif, souvent morose, montrant sur!
 son visage les sillons douloureux de la vie, qui vient
@@ -2436,7 +2436,7 @@ département, paraît le samedi matin. S'adresser pour
 la rédaction, les abonnements et les annonces à l'administrateur- gérant, rue du Puits-de-la-Chaîne,
 
 Sens, et au citoyen Monneret, rue Sous-Murs,
-Auxerre. L'article nous reproduisons ci-après est
+Auxerre. L'article jue nous reproduisons ci-après est
 l'article de tête, numéro daté du samedi 16 mai 1903:
 
 Il ne faudrait pas que, dans son ardeur fort louable à
@@ -2546,6 +2546,8 @@ frapper un adversaire, le droit, leur travail terminé,
 d'afficher n'importe quelle opinion religieuse ou politique, qu'elle plaise ou non au gouvernement.
 
 Hors de là, il n'y a qu'arbitraire et despotisme. .
+
+Gustave Hervé
 
 Jeudi 3 décembre 1903. — Je lis dans l'Aurore de ce
 
@@ -3110,6 +3112,8 @@ plus, par l'arbitrage et le désarmement que lord
 Curzon opère au Thibet. Beaucoup de marge encore de
 l'intention au fait!.…
 
+G. C.
+
 Le Bloc, première année, numéro 47, daté du
 . dimanche 15 décembre 1901, avait publié l'article
 suivant, qui fait partie intégrante de ce dossier:
@@ -3333,10 +3337,12 @@ gouvernement que la « concentration de nos forces est la première
 « difficultés, maïs qui serait absolument stérile », nous nous lancions
 — pour nous arrêter, nul ne peut prévoir où — dans les aventures
 coloniales qui aboutissaient à « disséminer sur des points épars du
-« monde les ressources de toute nature qu'un intérêt supérieurnous
+« et monde les ressources de toute nature qu'un intérêt supérieurnous
 « fait la loi de concentrer sur un seul. »
 
-« Je ne demande pas s'il est résulté pour nous de cette expansion,
+«
+
+Et je citais ce passage de l'article de M. de Broglie Je ne demande pas s'il est résulté pour nous de cette expansion,
 ou plutôt de cette enflure de puissance si largement dessinée sur le
 
 [p. 111] été conçues et exécutées, je ne veux pas le redire. S'il
@@ -3424,7 +3430,7 @@ Bismarck.
 
 Cette dépêche, je ne voulais pas la lire. M. Jules
 Ferry lui-même m'invita à le faire, parlant de son banc
-avec mon autorisation expresse. Jaurès écrit: « Il
+avec mon autorisation expresse. Jaurès écrit: « ce II
 essaya en vain de s'expliquer de son banc, il fut acculé
 sous l'orage nationaliste qui venait de gauche ». J'en
 suis fâché pour Jaurès, mais cette description est d'invention pure. Jules Ferry demanda à parler de son
@@ -3443,7 +3449,7 @@ vérité.
 Faut-il ajouter pour ma défense, que dès le mois de
 novembre (Voir la séance du 27 novembre) je montrais
 comment la politique coloniale nous entraînerait à
-réclamer « le concours » (le mot est à l'Officiel) de
+réclamer « ce le concours » (le mot est à l'Officiel) de
 M. de Bismarck. « Il est un ennemi dangereux, disaisje. Il peut être un ami plus dangereux encore. » Et après
 
 [p. 114] avoir rappelé qu'il nous avait montré Tunis au Congrès
@@ -3494,7 +3500,7 @@ moyens où échoua la monarchie, tandis qu'on écarte
 la seule solution de justice et de liberté qui donna sept
 
 ans de paix cultuelle à la France jusqu'au concordat
-de: la laïcisation complète de l'État.
+de: 1801 la laïcisation complète de l'État.
 
 La réforme financière, dont l'urgence est attestée par
 laggravation démesurée des impôts qui écrasent les
@@ -3615,8 +3621,7 @@ simplement la porte à la concurrence étrangère. Est-ce un signe
 de force ou de faiblesse de la France, selon Jaurès? de
 
 [p. 119] séquent de la Petite République. Je veux parler de la
-« revanche ».
-Surtout rien ne pourra abolir, rien ne pourra rayer de
+« revanche ». Jaurès écrit Surtout rien ne pourra abolir, rien ne pourra rayer de
 l'ordre du jour de la France cette question vitale: Voulons-nous être un peuple de guerre ou un peuple de paix? Et la
 grandeur de notre pays exige-t-elle qu'il retrouve, même
 par la force, les frontières perdues en 1870? Ou exige-t-elle:
@@ -3791,7 +3796,7 @@ leur faire honte de leurs méfaits, au lieu de s'en
 prendre aux victimes pour leur prêcher le renoncement;
 à tout ce qui fait la dignité de l'âme humaine? Il est
 trop contraire à la vérité de nous représenter comme à
-“embusqués, au coin d'un bois, pour guetter « sournoisement » l'innocente Germanie. Depuis 1871,l Allemagne
+“embusqués, au coin d'un bois, pour guetter « sournoisement » l'innocente Germanie. Depuis 1871,l 1,1' Allemagne
 a le pied sur nous: ce n'est pas la même chose. En
 dépit de Jaurès, je vis et je mourrai, Français et républicain socialiste, dans l'espoir de la délivrance.
 
@@ -3803,11 +3808,11 @@ au i5 mars 1902, inclus. M. Georges Clemenceau signait le Bloc à titre de réda
 
 Les numéros parusen 1901 portent, outre leur date,
 
-la mention: première année, et sont numérotés
+la mention: première année, et sont numérotés de I à 49-
 
 Les numéros parus en 1902 portent, outre leur date,
 
-la mention: deuxième année, et sont numérotés
+la mention: deuxième année, et sont numérotés de I à II.
 
 La collection complète se compose donc de
 
@@ -3855,7 +3860,9 @@ quarante francs l'une;;:
 sous cette réserve qu'au moment où il ne nous
 restera plus de ces collections complètes qu'un nombre
 
-[p. 127] égal au nombre qui nous restera de collections complètes des cahiers à la même date, ces collections
+[p. 127] Li; BLOC
+
+égal au nombre qui nous restera de collections complètes des cahiers à la même date, ces collections
 complètes du Bloc seront jointes respectivement aux
 collections complètes des cahiers et vendues avec elles
 inséparablement pour un prix global que nous déterminerons alors.
@@ -3991,6 +3998,8 @@ en dehors des collections, 55 exemplaires, dont les
 quarante premiers o franc 80, les quinze derniers un
 franc. . «
 
+Numéro 9. — dimanche 24 mars 1901.
+
 Tu ne tueras pas ». —Sur le refus du service militaire,
 Des Doukhobors de Russie au Français Gontaudier. Contradiction universelle entre les paroles de pacification et
 l'organisation militaire du meurtre. La résistance: l'anarchiste Vaillant et le système de la révolte; le chrétien
@@ -4001,7 +4010,10 @@ qui veulent absolument voir l'Eden avant que de mourir,
 n'ont qu'à faire comme le Doukhobor.. »
 ; L'Aveu: la maison de tolérance des Jésuites de Shanghaï.
 Acculé dans sa bauge (le Jésuite de l'État-Major). Aveu involontaire du Père Du Lac.
-en dehors des collections, 20 exemplaires, un franc
+en dehors des collections, 20 exemplaires, un franc l'un.
+
+Numéro 10. — dimanche 31 mars 1901.
+
 La Révolution en Russie. — Opposition du Tsarisme et
 de la nation russe.
 Toujours la liberté. — A René Viviani. Le discours du
@@ -4070,6 +4082,10 @@ fortement pour la détente d'effort continu qui aboutit à
 l'acte, voilà seulement ce qui manque... Il se peut que
 beaucoup des mieux intentionnés restent au-dessous de
 
+133
+
+VIII
+
 [p. 134] leur tâche. Je crois même que c'est la règle, et je ne
 crains pas de'dire d'une façon générale que tout homme
 est supérieur à son œuvre.
@@ -4113,6 +4129,9 @@ Pour la paix. — Lettre de Bjoernson à Clemenceau.
 Encore l'exclusivisme français: la thèse de Larroumet.
 en dehors des collections, ce numéro est complètement
 épuisé.
+
+Numéro 23. — dimanche 30 juin 1901.
+
 Magnificence de bourgeoisie. — « Propos de Félix
 Faure n, par Saint-Simonin, parus dans le Figaro. La
 
@@ -4187,6 +4206,8 @@ Numéro 29. — dimanche ii août 1901.
 Encore la colonisation de l'Église. — Comment les
 missionnaires obtiennent des concessions de terrains à
 
+137 VIII.
+
 [p. 138] Madagascar. — De l'utilité pour un Malgache, d'avoir, à
 défaut d'une conscience nette, un Jésuite dans sa
 manche. — Les sentiments chrétiens du Père Labaste;
@@ -4237,12 +4258,16 @@ en dehors des collections, six exemplaires, deux
 
 francs l'un.
 
+Numéro 35. — dimanche 22 septembre 1901.
+
 Le divorce et l'annulation. — L'Église contre le divorce: l'adultère lui suflit. Les consultations canoniques des
 Pères Farelli-Pourcel; les moyens de faire rentrer les
 divorces laïques dans le cadre des annulations religieuses. Il ne s'agit que de passer à la caisse.
 en dehors des collections, dix exemplaires, deux
 
 francs l'un.
+
+Numéro 36. — dimanche 29 septembre 1901.
 
 Bilan. — Après la visite des souverains russes à Compiègne.
 Le prix de l'alliance. Comment les nationalistes n'ont pu
@@ -4252,7 +4277,9 @@ en dehors des collections, ce numéro est complètement
 
 épuisé.
 
-[p. 140] Égalité! Égalité! — La question « féministe ». — Réponse
+[p. 140] Numéro 37. — dimanche 6 octobre 1901.
+
+Égalité! Égalité! — La question « féministe ». — Réponse
 à madame Bradamante. De la théorie à la pratique. On
 possède les droits que l'on est capable de prendre. Les
 inconvénients actuels du vote féminin. — Réponse à
@@ -4261,6 +4288,9 @@ La femme au foyer.
 Sous la coupole: Le budget de l'académie; des comptes.
 en dehors des collections, ce numéro est complètement
 épuisé.
+
+Numéro 38. — dimanche 13 octobre 1901.
+
 Histoires d'insurgés. — Le départ du général Davout,
 grand chancelier de la Légion d'honneur. A propos d'une
 décoration. Le pouvoir militaire contre le pouvoir civil.
@@ -4269,7 +4299,9 @@ actes contestables du général André.
 en dehors des collections, 15 exemplaires, un franc
 A la Comédie. — La victoire de M. Claretie sur ses comédiens. Un acte d'autorité qui n'est pas un acte de raison:
 la suppression du comité de lecture. Mauvaise gestion
-artistique et financière de l'administrateur du Théâtreen dehors des collections, huit exemplaires, deux
+artistique et financière de l'administrateur du Théâtreen Français.
+
+en dehors des collections, huit exemplaires, deux
 francs l'un.
 Numéro 40. — dimanche 27 octobre 1901.
 Le Peuple-Roi. — Étude critique sur La Vie Publique, de
@@ -4314,6 +4346,9 @@ de ce document, tenu secret parce qu'il contient certaines vérités que la cong
 a été organisé par nos missionnaires et à leur profit.
 en dehors des collections, onze exemplaires, deux
 francs l'un.
+
+Numéro 45. — dimanche premier décembre 1901.
+
 Moines et Révolutionnaires. — Comment la défense
 républicaine exporte le cléricalisme. Les responsabilités
 des socialistes de gouvernement. La colonisation de
@@ -4331,7 +4366,9 @@ le Yun-nam est territoire chinois.
 en dehors des collections, dix exemplaires, deux
 francs l'un.
 
-[p. 143] Pro domo. — L'hypothèse d'un rapprochement francoallemand et la question de l'Alsace-Lorraine. Réponse à
+[p. 143] Numéro 47. — dimanche 15 décembre 1901.
+
+Pro domo. — L'hypothèse d'un rapprochement francoallemand et la question de l'Alsace-Lorraine. Réponse à
 Jaurès. La politique d'expéditions coloniales de Jules
 Ferry, instituée pour détourner les regards de la frontière de l'est, et satisfaire en même temps le chauvinisme
 
@@ -4370,6 +4407,8 @@ encombrées.
 en dehors des collections, ce numéro est complètement
 
 épuisé.
+
+Numéro 2. — dimanche 12 janvier 1902.
 
 L'État, c'est lui! — La dictature de M. Claretie, à la
 Comédie-Française. Le déficit financier et les intérêts des
@@ -4414,6 +4453,8 @@ en dehors des collections, ce numéro est complètement
 
 ‘épuisé.
 
+Numéro 6. — dimanche 9 février 1902.
+
 Tous les moyens. — Campagne électorale des femmes du
 monde contre la République. Boycottage des fournisseurs
 qui ne seraient pas « bien pensants ». La revanche du
@@ -4427,7 +4468,9 @@ en dehors des collections, ce numéro est complètement
 
 épuisé.
 
-[p. 146] Les Prétendants. — Un manifeste électoral du prince
+[p. 146] Numéro 7. — samedi 15 février 1902.
+
+Les Prétendants. — Un manifeste électoral du prince
 Victor-Napoléon Bonaparte. Le régime parlementaire »
 d'une part, et ses garanties de liberté; d'autre part, la
 concentration réactionnaire sous la direction de Rome.
@@ -4473,11 +4516,9 @@ Bruxelles. L'abolition des primes.
 La Traite rétablie. — Le recrutement d'Annamites, transportés en Nouvelle-Calédonie. en dehors des collections, ce numéro est complètement
 épuisé.
 Les deux premières feuilles de ce cahier étaient tirées
-quand l'Aurore publia, dans son numéro du vendredi
+quand l'Aurore publia, dans son numéro du vendredi 4 décembre, l'article suivant de M. Clemenceau, —
 
-décembre, l'article suivant de M. Clemenceau, —
-
-article complémentaire au dossier que nous avons commencé des libertés internationales:
+article complémentaire au dossier que nous avons com- commencé des libertés internationales:
 
 [p. 148] A PROPOS DE L'ARBITRAGE
 
@@ -4530,7 +4571,7 @@ Dans la Grèce antique l'amphictyonie de Delphes était
 un véritable tribunal de La Haye, sans force d'éxécution.
 Il devait assurer la paix. Philippe de Macédoine en fit
 
-[p. 150] sortir « la guerre sacrée », qui fut le premier acte de
+[p. 150] sortir « ce la guerre sacrée », qui fut le premier acte de
 sa domination par la force des armes. Nouveau danger
 à signaler: le cas où la force d'exécution abuserait de
 son pouvoir.
@@ -4562,6 +4603,8 @@ haut se trouveraient d'un seul coup résolues.
 BERNARD-LAZARE ET TRARIEUX
 
 J'ai reçu la lettre suivante:
+
+Paris, premier décembre,
 
 Monsieur le Sénateur,
 
@@ -4616,6 +4659,8 @@ suivit son cours. Trarieux, s'il m'a lu, n'a pas douté de ma
 grande joie à lui rendre justice pour l'héroïsme tranquille
 et la tenace revendication de droit dont il nous a donné le
 magnifique exemple.
+
+G. C.
 
 Je ne prévoyais pas que dans un cahier que nous
 voulions réserver presque tout entier au beau discours

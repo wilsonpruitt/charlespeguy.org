@@ -210,8 +210,7 @@ réclamèrent l'égalité de salaire pour le même travail.
 La Compagnie ne voulut rien changer à son système.
 Les ouvriers du jour déclarèrent la grève, et les mineurs
 se joignirent à eux. La grève fut ainsi déclarée de fait
-le 19 janvier 1901 par la cessation du travail des travailleurs de Montmaillot, imités successivement, dès le
-par ceux de Magny, de Lucy et des autres puits.
+le 19 janvier 1901 par la cessation du travail des travailleurs de Montmaillot, imités successivement, dès le 22, par ceux de Magny, de Lucy et des autres puits.
 Dans quelles conditions allait pouvoir se faire la
 grève ?
 La paie a lieu par quinzaine; il faut de quatre à cinq
@@ -270,6 +269,17 @@ Le siège social du Syndicat est installé au-dessus
 d'un café, au premier étage de la maison qui fait le coin
 de la rue du Nord et de la rue de la Cantine, à côté de la salle Pézerat, salle de bal où se tiennent généralement les réunions publiques et où se font les [p. 53] conférences. Sur le mur de la maison, près de l'entrée de la
 salle, sont collées des affiches dont celle-ci
+
+VILLE DE MONTCEAU-LES-MINES
+
+Parti Socialiste Révolutionnaire
+
+GROUPE DE LA JEUNESSE SOCIALISTE RÉVOLUTIONNAIRE
+
+NOËL SOCIALISTE
+
+Fête d'adoption
+
 Camarades Libres-Penseurs !
 
 Les gouvernants de toutes les époques n'ont jamais su
@@ -285,11 +295,11 @@ PROGRAMME
 
 1° Conférence par un élu du parti;
 
-Punch monstre offert à tous les possesseurs d'une carte
+2° Punch monstre offert à tous les possesseurs d'une carte
 (des cantiques socialistes seront chantés par plusieurs membres de la Jeunesse Socialiste pendant que brûlera le punch
 dans l'obscurité);.
 
-Grand bal.
+3° Grand bal.
 
 N. B. — On peut mener les enfants à cette fête.
 
@@ -314,9 +324,7 @@ vieilles toiles. C'est la cuisine. Un grand guichet en
 demi-cercle, avec un volet et une tablette, a été aménagé pour les distributions; à côté, une petite porte
 simplement fermée d'un vieux rideau autrefois rouge.
 
-Deux petits drapeaux tricolores, quelques
-
-gauche, écrit à la main
+Deux petits drapeaux tricolores, quelques écriteaux. A gauche, écrit à la main
 Il est interdit à toute personne étrangère
 de stationner sans autorisation.
 Au-dessus du guichet, imprimée, affiche blanche,
@@ -348,8 +356,7 @@ Une dizaine de forts gaillards sont là s'agitant dans la
 vapeur. « Vous venez goûter la soupe? — Bien sûr. »
 
 Et tout de suite l'on vous tend la cuiller. « Excellente,
-mais mettez-y encore un petit peu de sel... » Et la connaissance est vite faite. Cinq énormes marmites chantent sur des feux de bois; elles contiennent ensemble
-portions. Une table de bois rectangulaire occupe le
+mais mettez-y encore un petit peu de sel... » Et la connaissance est vite faite. Cinq énormes marmites chantent sur des feux de bois; elles contiennent ensemble 375 portions. Une table de bois rectangulaire occupe le
 milieu de la tente, de grandes cuillers sont accrochées
 aux murs. Sur des ficelles tendues près du plafond
 sèchent plus ou moins quelques guenilles et un vieux
@@ -625,7 +632,7 @@ On applaudit ferme; la foule s'excite visiblement, et
 puis, c'est si commode de crier sous un parapluie!
 
 Enfin paraissent au balcon les orateurs habituels de
-la grève, les plus écoutés jusqu'à ce jour par les grévistes: Goujon, Chalmandrier, secrétaire du syndicat,
+la grève, les plus écoutés jusqu'à ce jour par les gré" grévistes: Goujon, Chalmandrier, secrétaire du syndicat,
 et Maxence Roldes; ils combattent la violence, font
 appel à l'union, défendent le drapeau rouge. Mais l'expression deuil et misère a frappé la foule; elle reste
 favorable au drapeau noir.

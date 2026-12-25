@@ -28,7 +28,7 @@ Notre contre-projet était très simple. Les effectifs indispensables à toutes 
 
 Le surnombre, libérable après deux ans ou trente mois de service, aurait été d'autant plus important que des dispositions spéciales auraient déterminé un plus grand courant d'engagements volontaires et de rengagements. Nous cherchions notamment à les provoquer par l'appât des fonctions publiques. La monnaie électorale des emplois aurait été un peu diminuée; eût-ce été un malheur? Ces soldats à long terme auraient donné un encadrement d'une remarquable solidité.
 
-Nous avions proposé cette rédaction qui marquait et, même, qui exagérait un peu notre pensée: « L'armée active se recrute: 1° par engagements volontaires et rengagements; 2° par appels annuels du contingent. » Dans tous les textes précédents, les engagés et rengagés venaient après le contingent.
+Nous avions proposé cette rédaction qui marquait et, même, qui exagérait un peu notre pensée: « ce L'armée active se recrute: 1° par engagements volontaires et rengagements; 2° par appels annuels du contingent. » Dans tous les textes précédents, les engagés et rengagés venaient après le contingent.
 
 On nous accusa, assez plaisamment, de vouloir revenir aux armées de « mercenaires » et de « prétoriens ». Le fait — pourquoi n'en pas convenir? — c'est que la faveur incontestable avec laquelle l'opinion accueillit notre contre-projet fut due beaucoup moins au principe résistant de la permanence des effectifs, qui était surtout apprécié par les militaires, qu'à l'organisation d'une seconde portion du contingent. Nous ne faisions pas désigner par le sort, arbitre évidemment impartial, mais aveugle, les soldats qui seraient mis en congé au cours de la troisième année. Mais nous les prenions parmi les jeunes gens des familles nombreuses, en commençant par les plus nombreuses, les soutiens de famille devant être libérés les
 
@@ -46,7 +46,7 @@ Cette loi plus forte et moins dure, nous pensions la tenir. Pourquoi nous a-t-el
 
 Il n'y a d'inédit dans cet ouvrage que les pages où je résume ce chapitre d'histoire parlementaire. Je tiens d'ailleurs pour assuré que la question de la deuxième portion du contingent reviendra sous peu devant les Chambres. Peut-être même se posera-t-elle devant la prochaine législature dans des conditions plus favorables qu'au cours des débats de 1913 où notre premier devoir était de faire entrer dans la loi le principe de la fixité des effectifs. La loi du 7 août appelle, au surplus, d'autres corrections qui n'ont pas échappé au Sénat,
 
-[p. 19] mais qu'il a ajournées, avec beaucoup de patriotisme et de clairvoyance. Il fallait, en effet, que le Sénat ratifiât, enregistrât simplement le texte tel qu'il lui était venu de la Chambre pour qu'aux masses allemandes qui seraient incorporées à l'automne nous fussions en état d'opposer des forces, sinon égales, au moins équivalentes. « Bien ou mal, écrivait récemment M. Clemenceau, les Chambres nous ont donné le service de trois ans. » Dans l'état actuel de l'Europe, c'est l'instrument indispensable. L'instrument est solide et il est perfectible.
+[p. 19] mais qu'il a ajournées, avec beaucoup de patriotisme et de clairvoyance. Il fallait, en effet, que le Sénat ratifiât, enregistrât simplement le texte tel qu'il lui était venu de la Chambre pour qu'aux masses allemandes qui seraient incorporées à l'automne nous fussions en état d'opposer des forces, sinon égales, au moins équivalentes. « ce Bien ou mal, écrivait récemment M. Clemenceau, les Chambres nous ont donné le service de trois ans. » Dans l'état actuel de l'Europe, c'est l'instrument indispensable. L'instrument est solide et il est perfectible.
 
 LE PROJET DU MARÉCHAL NIEL
 
@@ -68,7 +68,7 @@ Avant de se rendre devant la Commission, le maréchal Niel avait dit à l'Empere
 
 Si le maréchal Niel avait donné sa démission de ministre de la Guerre, comme il s'y était engagé, le pays, le Corps législatif auraient compris; l'histoire était changée.
 
-Selon M. Émile Ollivier, l'Empereur pensa un instant à recommencer la lutte du roi Guillaume et de M. de Bismarck contre les Chambres prussiennes, — la [p. 23] résistance fameuse qui conduisit la Prusse à Düppel, à Sadowa, à Sedan. Rouher l'en dissuada. Sa terrible maladie de la volonté avait fait déjà, chez l'Empereur, de grands progrès. Il n'y vit clair, par accès.
+Selon M. Émile Ollivier, l'Empereur pensa un instant à recommencer la lutte du roi Guillaume et de M. de Bismarck contre les Chambres prussiennes, — la [p. 23] résistance fameuse qui conduisit la Prusse à Düppel, à Sadowa, à Sedan. Rouher l'en dissuada. Sa terrible maladie de la volonté avait fait déjà, chez l'Empereur, de grands progrès. Il n'y vit très clair, par accès.
 
 C'était une majorité de députés ministériels qui avait imposé à la loi tant d'affaiblissements. Si énervée qu'elle fût, la loi, en séance, fut combattue encore par la gauche. Jules Simon se déclara pour « une armée sans esprit militaire » et recommanda — déjà — le système suisse. M. Émile Ollivier dit de son propre discours qu'il comprenait des erreurs.
 
@@ -122,7 +122,7 @@ Les auteurs de la loi de 1905 avaient eu le tort de ne pas prendre l'avis du Con
 
 On a contesté par la suite que l'avis du Conseil supérieur de la Guerre ait été rendu à l'unanimité. Cette invention fut officiellement démentie. Le général Joffre, mis en cause, demanda au ministre de la Guerre l'autorisation de porter lui-même sa protestation à la Commission de l'Armée.
 
-Cependant l'avis du Conseil supérieur de la Guerre, si considérable qu'il fût, ne liait pas le Gouvernement. Dans les pays libres, le Parlement ne connaît que le Gouvernement et il n'y a de responsabilités que là où la Constitution les a placées. Ce fut donc sa pleine et entière responsabilité, qu'il devait revendiquer avec beaucoup de force, et après de nouvelles délibérations que le ministère décida de proposer le retour au service de trois ans.
+Cependant l'avis du Conseil supérieur de la Guerre, si considérable qu'il fût, ne liait pas le Gouvernement. Dans les pays libres, le Parlement ne connaît que le Gouvernement et il n'y a de responsabilités que là où la Constitution les a placées. Ce fut donc sous sa pleine et entière responsabilité, qu'il devait revendiquer avec beaucoup de force, et après de nouvelles délibérations que le ministère décida de proposer le retour au service de trois ans.
 
 Le projet de loi « ayant pour objet de modifier la loi
 
@@ -138,7 +138,7 @@ C'eût été, en effet, la sagesse, mais il eût fallu obtenir des partis d'oppo
 
 La Commission de l'Armée siégea, trois ou quatre fois par semaine, jusqu'aux vacances de Pâques. Son président, M. Le Hérissé, était délégué de la Côte d'Ivoire au Conseil supérieur des Colonies; il venait de partir pour l'Afrique. En son absence, les séances furent présidées, à tour de rôle, par les quatre vice-présidents, M. de Montebello, M. Gallois, M. Treignier et moi. M. Bénazet, député de l'Indre, et M. Paté, député de la Seine, furent candidats au rapport; ils étaient tous deux partisans de la loi de trois ans. M. Paté fut élu au second tour de scrutin.
 
-[p. 32] La publication des procès-verbaux de la Commission, si sommaires qu'ils puissent être, lui ferait honneur. On s'est plaint de la lenteur de ses travaux. C'est lui reprocher d'avoir apporté beaucoup de conscience à l'étude du problème redoutable dont elle était saisie. La discussion, à certains égards, a été très supérieure aux débats en séance publique. On y a serré davantage les questions. M. Jaurès ne saurait s'empêcher d'être éloquent. En Commission, il arrive à son éloquence de se ignorer. Sur les sujets les plus techniques, sa puissance d'assimilation étonna parfois le général Legrand, sous-chef d'État-Major, qui suivait nos séances. Dirai-je qu'il ne peut pas s'empêcher d'être sophiste qu'orateur? Notre principal adversaire, et toujours sur la brèche, il nous obligea à tremper plus fortement nos arguments. La Commission tira grand profit des connaissances spéciales de plusieurs de ses membres qui avaient passé par l'armée et qui opposèrent souvent à des idées ingénieuses, mais aventureuses, leur expérience et leur bon sens. Ce qui fit le plus défaut à la Commission, ce fut une direction; des vice-présidents, alternant à chaque séance, ne pouvaient la lui donner. Quand le président, à son retour d'Afrique, reprit sa place, il trouva la Commission engagée sur notre contre-projet qui ne répondait pas à ses idées personnelles.
+[p. 32] La publication des procès-verbaux de la Commission, si sommaires qu'ils puissent être, lui ferait honneur. On s'est plaint de la lenteur de ses travaux. C'est lui reprocher d'avoir apporté beaucoup de conscience à l'étude du problème redoutable dont elle était saisie. La discussion, à certains égards, a été très supérieure aux débats en séance publique. On y a serré davantage les questions. M. Jaurès ne saurait s'empêcher d'être éloquent. En Commission, il arrive à son éloquence de se ignorer. Sur les sujets les plus techniques, sa puissance d'assimilation étonna parfois le général Legrand, sous-chef d'État-Major, qui suivait nos séances. Dirai-je qu'il ne peut pas plus s'empêcher d'être sophiste qu'orateur? Notre principal adversaire, et toujours sur la brèche, il nous obligea à tremper plus fortement nos arguments. La Commission tira grand profit des connaissances spéciales de plusieurs de ses membres qui avaient passé par l'armée et qui opposèrent souvent à des idées ingénieuses, mais aventureuses, leur expérience et leur bon sens. Ce qui fit le plus défaut à la Commission, ce fut une direction; des vice-présidents, alternant à chaque séance, ne pouvaient la lui donner. Quand le président, à son retour d'Afrique, reprit sa place, il trouva la Commission engagée sur notre contre-projet qui ne répondait pas à ses idées personnelles.
 
 La Commission employa sa première séance à entendre les explications du ministre de la Guerre. M. Jaurès occupa, à lui seul, toute la séance suivante.
 
@@ -172,7 +172,7 @@ M. Jaurès a cité hier, avec les plus grands éloges, le livre, en effet, admir
 
 Les armées française et allemande ont, à des titres divers, de bons outils de guerre sur l'emploi desquels chacune des deux nations peut fonder des espérances.
 
-S'il nous fallait, d'une manière plus précise, évaluer la valeur réciproque de leurs différentes parties, nous dirions qu'il y quant à la qualité:
+S'il nous fallait, d'une manière plus précise, évaluer la valeur réciproque de leurs différentes parties, nous dirions qu'il y a, quant à la qualité:
 
 Pour l'infanterie, égalité;
 
@@ -286,7 +286,7 @@ Est-ce, d'ailleurs, un acte de foi qui m'a été dicté? Assurément, acte de fo
 
 [p. 49] moment, la sécurité de nos frontières par une couverture de fer, et, à l'abri de cette couverture, la sécurité de notre mobilisation? (Applaudissements)
 
-On a rappelé que Gambetta s'était prononcé, en 1882, pour le service de trois ans, qu'il avait déposé au lendemain de la chute de son ministère, un projet de loi qui l'organisait, qu'il a écrit dans l'exposé des motifs de son projet: « La durée de trois ans est généralement considérée comme le minimum du temps nécessaire à l'instruction de l'ensemble des classes et à la constitution des cadres inférieurs. » Si vraies que soient restées, notamment pour les armes à cheval, certaines des raisons de Gambetta, ce ne sont pas elles pourtant qui font notre conviction présente. Notre conviction, ou pour parler plus exactement, notre certitude procède de deux faits que rien ne peut supprimer. L'Allemagne, depuis longtemps, escompte patiemment le premier: la défaillance de notre natalité. Il y a vingt ans, presque jour pour jour, que le successeur immédiat de M. de Bismarck, le général de Caprivi, disait à la Commission du budget du Reichstag: « Le danger venant de la France s'atténue chaque année, à raison de la diminution de sa population, occasionnée par le petit nombre de ses naissances. » Le second a pris l'Allemagne elle-même à l'improviste: la loi déjà virtuellement votée, la loi qui porte à peu près à 900.000 hommes les effectifs immédiatement mobilisables de l'armée qui, sans attendre ses réserves, pourra, du soir au matin, au premier appel du télégraphe, entrer en campagne.
+On a rappelé que Gambetta s'était prononcé, en 1882, pour le service de trois ans, qu'il avait déposé au lendemain de la chute de son ministère, un projet de loi qui l'organisait, qu'il a écrit dans l'exposé des motifs de son projet: « La durée de trois ans est généralement considérée comme le minimum du temps nécessaire à l'instruction de l'ensemble des classes et à la constitution des cadres inférieurs. » Si vraies que soient restées, notamment pour les armes à cheval, certaines des raisons de Gambetta, ce ne sont pas elles pourtant qui font fait notre conviction présente. Notre conviction, ou pour parler plus exactement, notre certitude procède de deux faits que rien ne peut supprimer. L'Allemagne, depuis longtemps, escompte patiemment le premier: la défaillance de notre natalité. Il y a vingt ans, presque jour pour jour, que le successeur immédiat de M. de Bismarck, le général de Caprivi, disait à la Commission du budget du Reichstag: « Le danger venant de la France s'atténue chaque année, à raison de la diminution de sa population, occasionnée par le petit nombre de ses naissances. » Le second a pris l'Allemagne elle-même à l'improviste: la loi déjà virtuellement votée, la loi qui porte à peu près à 900.000 hommes les effectifs immédiatement mobilisables de l'armée qui, sans attendre ses réserves, pourra, du soir au matin, au premier appel du télégraphe, entrer en campagne.
 
 [p. 50] LA QUESTION DES EFFECTIFS
 
@@ -294,11 +294,13 @@ Dès lors, messieurs, quelle autre solution efficace, quelle autre réplique à 
 
 Tels sont les arguments qui nous décident et qui vous décideront. Ceux-là les connaissent et n'y répondent pas qui nous reprochent d'obéir à je ne sais quelles idées préconçues, à une simple vue de l'esprit, à une inexplicable poussée de réaction. Nos contradicteurs sont-ils seuls à se préoccuper de l'étendue du sacrifice qui sera réclamé de tous, sans dispense aucune, sans distinction de classe, des ouvriers et des paysans, des jeunes hommes des professions libérales et de ceux des professions manuelles, des riches comme des pauvres? Quelle injustice, quelle mauvaise polémique! Pourtant, nous aussi, nous avons à justifier nos actes devant les électeurs. (Mouvement prolongé)
 
+l'opinion du pays
+
 Je pourrais vous rappeler qu'il m'est déjà arrivé de préférer à mon mandat la satisfaction de ma conscience. Je ne le ferai pas, car je suis sans inquiétude devant le
 
 [p. 52] lendemain et au sujet de l'approbation du pays. Nous nous apercevrons, à mesure que les uns et les autres nous accomplirons tranquillement notre devoir, que ce devoir était aussi facile qu'honorable, et qu'il était par avance accepté par l'admirable intelligence patriotique de l'opinion. (Applaudissements)
 
-La situation continuellement troublée de l'Europe ne lui a pas échappé. Quel avenir nous préparent les événements qui se succèdent? Le pays ne le sait pas plus que les diplomates dont ces événements surprennent régulièrement la clairvoyance. Mais ce qu'il sent, et ce qu'il sent profondément, c'est d'abord qu'il ne doit pas être surpris et frappé par l'inconnu, par ces événements dont Challemel-Lacour disait il y a plus de vingt ans « qu'ils peuvent être ajournés longtemps indéfiniment « qu'ils peuvent même être conjurés mais que, tout de même, si résolus que nous soyons « à ne pas les hâter d'une minute, à ne jamais les déchaîner de parti pris, ils peuvent éclater du soir au matin dans une partie dont notre existence même serait l'enjeu ». Et ce que le pays, soyons certains, a pu compris avec une moindre sagacité, c'est que du fait des circonstances qui nous y obligent, la loi de trois ans sera, de toutes les garanties de la paix, la plus solide. Annoncée, ratifiée d'avance par le pays, elle nous a fortifiés dans l'estime du monde. Votée, appliquée, elle éclairera ceux, s'il s'en trouve, qui peuvent imaginer que la démocratie et la bien-être ont ralenti dans la nation la source des mâles vertus. Repoussée, elle nous coûterait plus cher qu'une défaite. (Nombreuses marques d'assentiment)
+La situation continuellement troublée de l'Europe ne lui a pas échappé. Quel avenir nous préparent les événements qui se succèdent? Le pays ne le sait pas plus que les diplomates dont ces événements surprennent régulièrement la clairvoyance. Mais ce qu'il sent, et ce qu'il sent profondément, c'est d'abord qu'il ne doit pas être surpris et frappé par l'inconnu, par ces événements dont Challemel-Lacour disait il y a plus de vingt ans « qu'ils peuvent être ajournés longtemps sinon indéfiniment « qu'ils peuvent même être conjurés mais que, tout de même, si résolus que nous soyons « à ne pas les hâter d'une minute, à ne jamais les déchaîner de parti pris, ils peuvent éclater du soir au matin dans une partie dont notre existence même serait l'enjeu ». Et ce que le pays, soyons certains, a pu compris avec une moindre sagacité, c'est que du fait des circonstances qui nous y obligent, la loi de trois ans sera, de toutes les garanties de la paix, la plus solide. Annoncée, ratifiée d'avance par le pays, elle nous a fortifiés dans l'estime du monde. Votée, appliquée, elle éclairera ceux, s'il s'en trouve, qui peuvent imaginer que la démocratie et la bien-être ont ralenti dans la nation la source des mâles vertus. Repoussée, elle nous coûterait plus cher qu'une défaite. (Nombreuses marques d'assentiment)
 
 Il y a des lieux où toute pensée s'épure et s'élève.
 
@@ -314,7 +316,17 @@ Les lois relatives à la constitution des cadres et des effectifs de l'infanteri
 
 [p. 56] modifiées comme suit en ce qui concerne l'effectif des unités: (1)
 
-Compagnies des régiments d'infanterie Compagnies des bataillons de chasseurs à pied Régiments de cavalerie Batteries d'artillerie de 75 et 155 T. R. Batteries d'artillerie à cheval
+Compagnies des régiments d'infanterie Compagnies des bataillons de
+
+Régiments de
+
+Batteries d'artillerie
+
+montées de 75 à
+
+d'infanterie
+
+chasseurs à pied Régiments de cavalerie Batteries d'artillerie de 75 et 155 T. R. Batteries d'artillerie à cheval
 
 Les effectifs fixés par les lois des cadres et des effectifs représentent les nombres au-dessous desquels le total des hommes du service armé présents dans les différentes unités ne peut être abaissé. Ces effectifs ne peuvent être modifiés que par des lois spéciales indépendantes des lois de finances.
 
@@ -454,7 +466,9 @@ Les militaires appelés sous les drapeaux au titre des contingents annuels pourr
 
 Ces permissions seront réparties de façon qu'en dehors des périodes des fêtes légales, le nombre total d'hommes simultanément en permission ne puisse excéder dans chaque unité le dixième de l'effectif fixé par les lois des cadres et effectifs.
 
-CHAPITRE
+CHAPITRE IV Dispositions diverses
+
+ARTICLE 24
 
 La présente loi entrera immédiatement en vigueur et sera appliquée à tous les hommes appartenant aux classes qui se trouvent sous les drapeaux au moment de sa promulgation.
 
@@ -479,28 +493,28 @@ La Commission de l'Armée reprit ses travaux le 24 avril, sous la présidence de
 INFANTERIE
 
 Effectifs minima Effectifs à l'incorporation
-Compagnie d'infanterie de couverture...
-Compagnie d'infanterie de l'intérieur...
-
+Compagnie d'infanterie de couverture... 200 220
+Compagnie d'infanterie de l'intérieur... 140 154
 CAVALERIE
 
-Régiment de cavalerie en France et chasseurs d'Afrique (couverture et intérieur).
-
+Régiment de cavalerie en France et chasseurs d'Afrique (couverture et intérieur). 740 810
 ARTILLERIE
 
-Batterie montée de couverture...
+Batterie montée de couverture... 140 154
 Batterie montée de l'intérieur...
-Batterie à cheval (couverture et intérieur).
-Batterie de montagne...
-Batterie à pied de couverture...
+Batterie à cheval (couverture et intérieur). 176 192
+Batterie de montagne... 140 154
+Batterie à pied de couverture... 160 176
 Batterie à pied de l'intérieur...
 
 (1) « D'une manière générale, ils semblent avoir été parfaitement étudiés: ils sont ceux que réclamerait toute sage réforme, soucieuse à la fois d'échapper à tout reproche de mégalomanie, d'assurer à l'armée de bonnes conditions d'instruction et de ramener à des proportions raisonnables le nombre des réservistes dans les unités mobilisées. » (Les armements allemands et la réponse française, par un officier, dans le Parlement et l'Opinion du 15 avril; — de même, le commandant Thomasson dans Journal des Débats, etc.)
 
 [p. 67] GÉNIE
 
-Compagnie du génie de couverture (sapeurs-mineurs, sapeurs de chemins de fer)...
-Compagnie du génie de l'intérieur (sapeurs-mineurs, télégraphistes)...
+Compagnie du génie de couverture (sapeurs-mineurs, sapeurs de chemins de fer)... 200 220
+
+Compagnie du génie de l'intérieur (sapeurs-mineurs, télégraphistes)... 140 154
+
 Section de projecteurs...
 
 Section d'aviation...
@@ -573,7 +587,7 @@ La loi allemande de 1913, ce n'est pas moi qui le dis, ce sont deux membres du R
 
 M. le comte Albert de Mun. — Très bien!
 
-M. Joseph Reinach. — Dès lors, messieurs, quelles que soient nos préférences théoriques et quel que soit notre souci de ménager les grands intérêts sociaux, économiques, agricoles, industriels, intellectuels du pays, comment, puisque nous pensons tous que l'intérêt de la défense nationale doit primer tous les autres, comment ne pas reconnaître que l'armée du service de deux ans qui pouvait suffire à assurer notre sécurité, quand l'armée allemande n'était encore que de 540.000 hommes et ne pouvait mobiliser qu'avec le même nombre, ou à peu près, de réservistes que nous, comment ne pas reconnaître que cette armée du service de deux ans ne suffirait plus aux besoins de la guerre en présence d'une armée allemande forte qu'elle de 500.000 hommes,
+M. Joseph Reinach. — Dès lors, messieurs, quelles que soient nos préférences théoriques et quel que soit notre souci de ménager les grands intérêts sociaux, économiques, agricoles, industriels, intellectuels du pays, comment, puisque nous pensons tous que l'intérêt de la défense nationale doit primer tous les autres, comment ne pas reconnaître que l'armée du service de deux ans qui pouvait suffire à assurer notre sécurité, quand l'armée allemande n'était encore que de 540.000 hommes et ne pouvait mobiliser qu'avec le même nombre, ou à peu près, de réservistes que nous, comment ne pas reconnaître que cette armée du service de deux ans ne suffirait plus aux besoins de la guerre en présence d'une armée allemande plus forte qu'elle de 500.000 hommes,
 
 [p. 75] c'est-à-dire exactement du double et mobilisable avec un tiers à peine de réservistes?
 
@@ -603,7 +617,7 @@ M. Félix Chautemps. — C'est pour cela que vous voulez les développer à la c
 
 M. Joseph Reinach. — Et, alors que nous subissions ces diminutions, d'autres, après avoir agrandi leur territoire, accroissaient, dans une progression constante, le chiffre de leur population et réduisaient, dans des proportions considérables, le taux de leur mortalité.
 
-Si nous sommes aujourd'hui 39 millions de Français contre 66 millions d'Allemands, c'est que, depuis un demi-siècle, la natalité allemande a été du double de la nôtre et que la mortalité décroissait péniblement chez nous de 5 0/00, tandis qu'elle décroissait de 10 0/00 en Allemagne. Tout cela se traduit dans les effectifs, tout cela se paye.
+Si nous sommes aujourd'hui 39 millions de Français contre 66 millions d'Allemands, c'est que, depuis un demi-siècle, la natalité allemande a été plus du double de la nôtre et que la mortalité décroissait péniblement chez nous de 5 0/00, tandis qu'elle décroissait de 10 0/00 en Allemagne. Tout cela se traduit dans les effectifs, tout cela se paye.
 
 Assurément, après avoir été sourds pendant trop longtemps aux avertissements qui, entendus, auraient enrayé le progrès du mal, nous en reconnaissons enfin toute l'étendue, et la volonté de réagir apparaît. Mais
 
@@ -761,7 +775,7 @@ Le général de Heeringen s'exprime alors en ces termes:
 
 Je vous disais tout à l'heure, messieurs, que cet extraordinaire effectif de 871.000 hommes, qui sera demain celui de l'armée allemande, n'était que la moitié du danger. Vous en apercevez maintenant la seconde moitié. C'est une armée dont les corps de l'intérieur peuvent mobiliser avec un tiers de réservistes. Ce sont des corps d'armée de premier choc qui peuvent mobiliser effectivement sans attendre leurs réserves, donc, en quelques heures, passer la frontière au premier signal.
 
-Cela dit, est-il nécessaire d'ajouter que, tout de même, en cas de guerre, l'Allemagne fera encore largement appel, tant pour grossir encore ses effectifs que pour combler les vides qu'auront creusés les batailles, aux 1.250.000 hommes de ses cinq premières classes de réserve, hommes de vingt-deux à vingt-huit ans, aux 990.000 hommes des cinq premières classes de la
+Cela dit, est-il nécessaire d'ajouter que, tout de même, en cas de guerre, l'Allemagne fera encore largement appel, tant pour grossir encore ses effectifs que pour combler les vides qu'y qu'auront creusés les batailles, aux 1.250.000 hommes de ses cinq premières classes de réserve, hommes de vingt-deux à vingt-huit ans, aux 990.000 hommes des cinq premières classes de la
 
 [p. 93] landwehr, hommes de vingt-huit à trente-deux ans, aux deux ou trois premières classes de 1.100.000 hommes des six classes suivantes de la landwehr, hommes de trente-trois à trente-six ans, tous instruits, tous ayant passé deux ou trois ans dans l'armée active, sans parler des hommes qui, après ces immenses prélèvements, restent encore à l'Ersatz-Reserv, soit à plus de 3 millions de réservistes que son nombre, auquel il faut toujours revenir, lui permet d'opposer, dans la proportion de 3 contre 2, aux 760.000 hommes de nos quatre premières classes de la réserve et aux 1.200.000 hommes des sept classes suivantes, hommes qui sont à peu près du même âge et qui sont également exercés? (Très bien! très bien
 
@@ -814,6 +828,8 @@ C'est l'opinion que soutenait hier notre honorable collègue M. Chautemps.
 Seulement, depuis la loi allemande de 1912, surtout depuis le projet actuel, que deviennent les arguments qui ont été opposés à l'hypothèse de l'attaque brusquée? (Très bien! très bien
 
 L'éventualité d'une attaque brusquée, d'une immense agression suivant à quelques heures la déclaration de guerre ou en tenant lieu, comme ce fut le cas, au dix-septième et au dix-huitième siècle, dans la plupart de nos guerres avec l'Allemagne, cette éventualité ne saurait plus être aujourd'hui une hypothèse de stratégie
+
+97 Reinach. — (i
 
 [p. 98] en chambre. Pour quiconque n'a pas écouté d'une oreille distraite ou dans un esprit préconçu les déclarations répétées des plus hautes autorités militaires allemandes; pour quiconque cherche une explication rationnelle aux nouvelles dispositions de la loi allemande; pour quiconque sait lire une carte de chemin de fer, ce n'est plus une hypothèse, c'est une certitude. (Très bien! très bien
 
@@ -873,7 +889,7 @@ Remplacez l'Autriche par la Russie, et vous aurez tout le plan allemand: cherche
 
 Vous pouvez penser, messieurs, que cette stratégie n'est pas à l'abri de toute critique et qu'elle serait de nature à causer à l'Allemagne une déception sévère.
 
-Quoi qu'il en soit, c'est l'événement qu'il faut prévoir, regarder en face, auquel nous avons le devoir impérieux de nous préparer. Au jour de la déclaration de guerre, l'Allemagne laissera seulement cinq ou six corps d'armée sur sa frontière orientale; elle se portera contre nous avec dix-neuf ou vingt corps d'armée; dès la première heure, ses sept corps d'armée, d'Alsace-Lorraine et du Palatinat, corps d'armée à effectif renforcé, prendront, si nous ne les dérangeons pas, l'offensive.
+Quoi qu'il en soit, c'est là l'événement qu'il faut prévoir, regarder en face, auquel nous avons le devoir impérieux de nous préparer. Au jour de la déclaration de guerre, l'Allemagne laissera seulement cinq ou six corps d'armée sur sa frontière orientale; elle se portera contre nous avec dix-neuf ou vingt corps d'armée; dès la première heure, ses sept corps d'armée, d'Alsace-Lorraine et du Palatinat, corps d'armée à effectif renforcé, prendront, si nous ne les dérangeons pas, l'offensive.
 
 Contre ces sept corps d'armée quelle serait demain, sous le régime de la loi de 1905, notre couverture? Trois corps d'armée. Si l'attaque se produit en hiver, quel sera leur effectif mobilisable?
 
@@ -893,7 +909,7 @@ Il me suffira de vous rappeler rapidement quelques chiffres.
 
 D'un côté, une armée aux effectifs de paix de 871.500 hommes se décomposant ainsi:
 
-hommes appelés ;
+661.000 hommes appelés ;
 
 115.000 sous-officiers rengagés;
 
@@ -906,6 +922,8 @@ officiers.
 519.533 hommes de troupes métropolitaines;
 
 25.030 hommes de troupes coloniales;
+
+Ensemble 544-563 hommes.
 
 Desquels il faut déduire 63.804 hommes de troupes blanches engagées au Maroc, soit 480.759 hommes.
 
@@ -953,7 +971,7 @@ Nous prétendons, nous aussi — et nous l'avons dit et répété au cours de la
 
 Il est inadmissible, ainsi que l'a fait observer maintes fois M. Messimy, que le seul service de l'habillement dans les corps de troupe détourne plus de 14.000 hommes, l'effectif d'une division sur le pied de guerre.
 
-Il me sera peut-être permis de dire que ce n'est pas de ma faute si la Chambre, malgré mon intervention et, de ma part, qui fut sans doute trop véhémente pour être efficace, a ajourné aux calendes, dans sa séance du 23 décembre 1908, la suppression des musiques d'artillerie qui aurait grossi de 2 à 3.000 hommes nos effectifs combattants, quatre bataillons de chasseurs.
+Il me sera peut-être permis de dire que ce n'est pas de ma faute si la Chambre, malgré mon intervention et, de ma part, qui fut sans doute trop véhémente pour être efficace, a ajourné aux calendes, dans sa séance du 23 décembre 1908, la suppression des musiques d'artillerie qui aurait grossi de 2 à à 3. 3.000 hommes nos effectifs combattants, quatre bataillons de chasseurs.
 
 Et nous sommes d'avis, nous aussi, que la création des « coopératives » a été une erreur; qu'un trop grand nombre d'hommes sont distraits de la préparation à la guerre qui devrait être leur seule occupation pour d'inutiles et coûteuses gardes d'honneur, et encore, que certains régiments de cavalerie pourraient être utilement déplacés vers l'Est. (Très bien! très bien
 
@@ -983,7 +1001,7 @@ La loi de 1905 est donc condamnée; ce n'est pas le Gouvernement qui est sur ce 
 
 [p. 111] de l'Armée qui l'a condamnée. C'est ce qu'il y a de plus invincible au monde, c'est le fait, c'est la force même des choses. (Applaudissements au centre et sur divers bancs à gauche)
 
-Il ne fallait pas laisser tomber les naissances masculines de 500.000 en 1872 à 385.000 en 1912 alors que, dans le même temps, leur nombre s'élevait en Allemagne de 770.000 à 1 million.
+Il ne fallait pas laisser tomber les naissances masculines de 500.000 en 1872 à 385.000 ooo en 1912 alors que, dans le même temps, leur nombre s'élevait en Allemagne de 770.000 à 1 million.
 
 Chute volontaire, chute due à l'égoïsme de la famille qui a préféré le bien-être, son bien-être et le bien-être des enfants au bien de la nation et de la race; chute que n'ont pu empêcher ni la science, ni la philosophie, ni la religion en se coalisant à temps pour faire entendre des avertissements salutaires. Mais le fait est là, le fait irrecusable avec toutes ses conséquences. (Très bien! très bien
 
@@ -1043,7 +1061,7 @@ C'est de vous refuser à alourdir et à ralentir par un nombre excessif de rése
 
 C'est, en résumé, d'assurer à nos compagnies, à nos régiments une force, une valeur combatives égales à celles que les compagnies, les régiments allemands vont tenir de la nouvelle loi allemande.
 
-On nous accuse de ne pas croire aux réservistes, car il n'y paraît-il, que nos contradicteurs qui croient aux réservistes; c'est un privilège qu'ils revendiquent. (Applaudissements au centre)
+On nous accuse de ne pas croire aux réservistes, car il n'y a, paraît-il, que nos contradicteurs qui croient aux réservistes; c'est un privilège qu'ils revendiquent. (Applaudissements au centre)
 
 Eh bien, non, messieurs, nous aussi, nous croyons aux réservistes; et nous aussi, nous croyons aux réserves; M. Messimy en a donné plus d'une preuve, et, pour ma part, il doit me suffire de vous renvoyer, si vous le permettez, à ce que j'ai déjà eu l'honneur de dire à la Chambre, dans la discussion de la loi des cadres de l'infanterie, au sujet de l'encadrement des réservistes des premières classes et de la nécessité de voter une loi d'organisation des régiments de réserve sur les bases indiquées par M. Baudin.
 
@@ -1237,7 +1255,7 @@ Il faut aller, messieurs, il est de toute nécessité que vous alliez à la réa
 
 La question, la très grave question, la question vraiment décisive et capitale que vous allez trancher, ce n'est pas du tout de savoir si le service militaire dans l'armée active doit être de trente-six ou de trente mois ou de vingt-huit, mais si les effectifs que vous allez établir par la loi et qui ne pourront être modifiés que par une autre loi, laquelle ne pourra jamais être une loi de finances, seront des effectifs permanents ou des effectifs variables. (Applaudissements au centre et sur divers bancs à gauche)
 
-L'erreur, selon moi, et c'est toute la raison du contre-projet que j'ai déposé avec mon ami M. Adrien de Montebello, dont le principe a été ratifié par le Conseil supérieur de la Guerre, le Gouvernement et que la Commission de l'Armée ont fait leur — l'erreur de nos dernières lois militaires, ce n'a pas été de faire descendre à trois ans, puis à deux ans, la durée du service dans l'armée active.
+L'erreur, selon moi, et c'est toute la raison du contre-projet que j'ai déposé avec mon ami M. Adrien de Montebello, dont le principe a été ratifié par le Conseil supérieur de la Guerre, que le Gouvernement et que la Commission de l'Armée ont fait leur — l'erreur de nos dernières lois militaires, ce n'a pas été de faire descendre à trois ans, puis à deux ans, la durée du service dans l'armée active.
 
 L'erreur, ce fut de faire de la loi des cadres et des effectifs la fonction de la loi de recrutement, alors que
 
@@ -1311,7 +1329,7 @@ M. Bedouce. — Nous sommes d'accord, mais qui se trompe?
 
 M. Cornudet (Seine-et-Oise). — Qui s'est trompé?...
 
-M. Joseph Reinach. — Est-ce que ces lignes ne semblent pas écrites pour la discussion, pour la situation présente?
+M. Joseph Reinach. — Est-ce que ces lignes ne semblent pas écrites pour la discussion, d'aujourd'hui, pour la situation présente?
 
 M. Thiers aborde la question des réserves. Déjà, pour Jules Favre, pour Garnier-Pagès, les réserves c'était la véritable armée. M. Thiers ne contestait, lui aussi, ni la valeur des réserves, ni le profit qu'il en fallait tirer; mais la véritable armée de guerre, disait-il, ce ne sont pas les réserves; c'est l'armée du temps de paix exercée, instruite, constamment entraînée.
 
@@ -1339,7 +1357,11 @@ M. le président. — Veuillez écouter l'orateur.
 
 À l'extrême gauche. — Écoutez M. Thiers.
 
-« L'armée de la paix, c'est l'école de la guerre. L'armée de la paix est destinée à former une société qui a certainement quelque chose d'artificiel, car, enfin, il faut dans cette société qu'on appelle l'armée, faire vivre les hommes toujours avec la pensée de la mort; il faut les arracher à leurs intérêts individuels pour y substituer le seul sentiment de l'honneur du drapeau, sentiment qui les enchaîne à ce drapeau et les décide à mourir plutôt que de l'abandonner. »
+«
+
+M. Joseph Reinach. — Écoutez M. l'hiers, en effet:
+
+«  L'armée de la paix, c'est l'école de la guerre. L'armée de la paix est destinée à former une société qui a certainement quelque chose d'artificiel, car, enfin, il faut dans cette société qu'on appelle l'armée, faire vivre les hommes toujours avec la pensée de la mort; il faut les arracher à leurs intérêts individuels pour y substituer le seul sentiment de l'honneur du drapeau, sentiment qui les enchaîne à ce drapeau et les décide à mourir plutôt que de l'abandonner. »
 
 [p. 138] Puis, avec ce bon sens souverain qui faisait de lui le Voltaire de la politique: « Ce n'est pas de suite qu'on fait naître ces sentiments-là dans le cœur de cette société qui s'appelle l'armée. Il faut une longue éducation. Il faut que les hommes aient vécu longtemps... »
 
@@ -1365,7 +1387,7 @@ C'est là, messieurs, toute notre loi. C'est l'article 3 de notre loi. Et cet ar
 
 Voilà, dans ses grandes lignes, le discours de M. Thiers du 30 juin 1870. Mais le Corps législatif, droite, centre et gauche, sans distinction de partis, avait son opinion faite pour des motifs politiques. La réduction du contingent, ce sera le cadeau que les élus apporteront à leurs électeurs pendant les vacances de juillet à octobre 1870. Il fallait regarder vers le Rhin, vers la Sarre. Et déjà on regardait vers les circonscriptions.
 
-Et, je le répète, quinze jours après c'était la guerre, la guerre éclatait soudain dans ce ciel dont Hammond disait à lord Granville que, depuis des années, il ne l'avait vu plus serein.
+Et, je le répète, quinze jours après c'était la guerre, la guerre éclatait soudain dans ce ciel dont Hammond disait à lord Granville que, depuis des années, il ne l'avait pas vu plus serein.
 
 M. Paul Aubriot. — Alors ceux qui sont contre les trois ans le sont uniquement par intérêt électoral?
 
@@ -1395,9 +1417,11 @@ M. Joseph Reinach. — « La première armée vaincue tombait dans le vide! »
 
 Messieurs, l'historien, l'auteur de ce jugement sans appel, c'est notre collègue M. Jaurès. (Vifs applaudissements et rires au centre et sur divers bancs à gauche)
 
-Jaurès. — Parfaitement. (Mouvements divers)
+M, Jaurès. — Parfaitement. (Mouvements divers)
 
 M. Jaurès. — Mais, messieurs, c'est extraordinaire, car c'est toute ma thèse: ma thèse est qu'il faut lutter contre l'adversaire avec le maximum des forces nationales. Et voilà pourquoi, au lieu de compter seulement, comme vous, sur l'effectif, même grossi, de caserne, je veux mettre debout toute la nation organisée... (Applaudissements à l'extrême gauche. — Interruptions au centre)
+
+M. Lucien Dior. — Quinze jours trop tard.
 
 M. Jaurès. — Ce que je vous reproche précisément, c'est de recommencer les fautes de l'Empire. Nous vous empêcherons d'aller jusqu'au bout. (Applaudissements à l'extrême gauche. — Bruit au centre)
 
@@ -1428,6 +1452,8 @@ M. Marcel Rauline. — Et les abstentions.
 M. le général Pédoya. — Nous avons été battus parce qu'à ce moment nous n'avions ni organisation en vue de la guerre, ni plan de mobilisation, ni plan de concentration; aucune entente n'existait entre l'État-Major et les Compagnies de chemins de fer; l'armée ne recevait rien de ce qui lui était indispensable.
 
 M. Jaurès. — On avait la loi de sept ans.
+
+M. Driant. — Et Bazaine.
 
 M. le général Pédoya. — Nous avons été battus parce que nos magasins avaient été vidés par la campagne du Mexique, que l'armée manquait de tout. (Vifs applaudissements à l'extrême gauche et à gauche)
 
@@ -1479,7 +1505,7 @@ Ainsi c'est à cause de l'abondance extrême de son contingent que l'Allemagne a
 
 [p. 148] de la pénurie de notre contingent que nous allons porter de deux à trois ans, ou à trente mois, selon les contre-projets de nos collègues, le service militaire dans toute l'armée.
 
-Qu'avons-nous donc fait à la Commission de l'Armée, lorsqu'une étude attentive du projet primitif du Gouvernement nous a démontré que les jeunes gens des familles nombreuses qu'il proposait de renvoyer au bout de deux ans et de trente-six mois, n'étaient pas quelques milliers, comme on l'avait supposé, mais, d'après les statistiques officielles publiées par le ministère du Travail, environ 38.000 jeunes gens de familles ayant 6 et plus d'enfants, 22.000 jeunes gens de familles ayant 5 enfants, 32.000 jeunes gens de familles ayant 4 enfants, soit 60.000 à 80.000 hommes sur un effectif de 200.000 hommes, ce qui ne faisait plus de la loi de trois ans qu'une étiquette, mais, je dois le dire, ce qui n'a pas peu contribué à faire apparaître la nécessité de donner à la nouvelle loi la base et la garantie d'un principe qui s'imposât avec la double force de la vérité et de l'expérience?
+Qu'avons-nous donc fait à la Commission de l'Armée, lorsqu'une étude attentive du projet primitif du Gouvernement nous a démontré que les jeunes gens des familles nombreuses qu'il proposait de renvoyer au bout de deux ans et de trente-six mois, n'étaient pas quelques milliers, comme on l'avait supposé, mais, d'après les statistiques officielles publiées par le ministère du Travail, environ 38.000 jeunes gens de familles ayant 6 et plus d'enfants, 22.000 jeunes gens de familles ayant 5 enfants, Sa. 32.000 jeunes gens de familles ayant 4 enfants, soit 60.000 à 80.000 hommes sur un effectif de 200.000 hommes, ce qui ne faisait plus de la loi de trois ans qu'une étiquette, mais, je dois le dire, ce qui n'a pas peu contribué à faire apparaître la nécessité de donner à la nouvelle loi la base et la garantie d'un principe qui s'imposât avec la double force de la vérité et de l'expérience?
 
 Or ce principe, d'où dépendrait la durée du service militaire, ce ne pouvait être que celui de la permanence des effectifs parce que, seul, le retour à ce principe pouvait nous donner l'armée qui rétablirait et qui, une fois rétabli, maintiendrait entre l'Allemagne et nous l'équilibre militaire qui a été rompu par l'accroissement continu de l'armée allemande depuis huit ans, surtout depuis 1912.
 
@@ -1527,7 +1553,7 @@ Nous avons besoin de 727.000 hommes et aucun effort, aucun sacrifice ne nous co�
 
 Mais nous n'avons pas besoin de 750.000 ou de 780.000 hommes.
 
-Et, dès lors, en vertu du principe fondamental que nous avons inscrit en tête de la loi; à raison de la subordination rationnelle de la question de recrutement à la question primordiale des effectifs: chaque fois que l'effectif sera dépassé, nous renverrons dans ses foyers le surnombre devenu inutile à la défense nationale. (Applaudissements au centre et sur divers bancs à gauche)
+Et, dès lors, en vertu même du principe fondamental que nous avons inscrit en tête de la loi; à raison de la subordination rationnelle de la question de recrutement à la question primordiale des effectifs: chaque fois que l'effectif sera dépassé, nous renverrons dans ses foyers le surnombre devenu inutile à la défense nationale. (Applaudissements au centre et sur divers bancs à gauche)
 
 De quel droit, en effet, dans quel intérêt le garderions-nous?
 
@@ -1571,7 +1597,7 @@ Mais si, contre toute attente, je me trompais sur ce point, — et ce sera mon d
 
 Je suis profondément convaincu et tous ceux d'entre vous qui ont réfléchi aux enseignements de l'histoire savent comme moi que, de toutes les garanties de la paix, il n'y en a pas de plus solide que la force au service du droit. (Applaudissements au centre et sur divers bancs à gauche) Mais comme il n'existe pas de balance où se puisse peser la force qui, partout, toujours, quoi qu'il arrive, assurera la victoire du droit;
 
-[p. 156] s'il faut choisir et puisque, nécessairement, il faut choisir entre une force qui risque seulement d'être supérieure à la menace et une force qui ne lui serait pas égale; comme il n'y a pas une circonstance, une seule, où l'on puisse avoir à regretter d'avoir fait plus que son devoir, (Applaudissements sur les mêmes bancs) et comme il pourrait, hélas! s'en produire où l'on aurait à pleurer toute sa vie de n'avoir pas fait tout son devoir; (Applaudissements sur les mêmes bancs) comme il y je l'ai dit déjà, mais permettez que je le répète, comme il y a entre les députés de l'Empire, opposition et majorité, et nous, patriotes de tous les partis et républicains qui avons assumé la responsabilité des destinées de la France, cette différence redoutable qu'ils ont péché par imprévoyance et que nous avons, nous, l'expérience cruelle de leur faute; (Applaudissements sur les mêmes bancs) comme ceux-là, enfin, ont été unanimes dans leur avis qui auraient, à l'heure des suprêmes périls, la charge de conduire nos armées au feu et le devoir de vaincre: mon choix est fait. (Double salve d'applaudissements au centre et à gauche. — L'orateur, en retournant à son banc, reçoit les félicitations de ses amis)
+[p. 156] s'il faut choisir et puisque, nécessairement, il faut choisir entre une force qui risque seulement d'être supérieure à la menace et une force qui ne lui serait pas égale; comme il n'y a pas une circonstance, une seule, où l'on puisse avoir à regretter d'avoir fait plus que son devoir, (Applaudissements sur les mêmes bancs) et comme il pourrait, hélas! s'en produire où l'on aurait à pleurer toute sa vie de n'avoir pas fait tout son devoir; (Applaudissements sur les mêmes bancs) comme il y a, je l'ai dit déjà, mais permettez que je le répète, comme il y a entre les députés de l'Empire, opposition et majorité, et nous, patriotes de tous les partis et républicains qui avons assumé la responsabilité des destinées de la France, cette différence redoutable qu'ils ont péché par imprévoyance et que nous avons, nous, l'expérience cruelle de leur faute; (Applaudissements sur les mêmes bancs) comme ceux-là, enfin, ont été unanimes dans leur avis qui auraient, à l'heure des suprêmes périls, la charge de conduire nos armées au feu et le devoir de vaincre: mon choix est fait. (Double salve d'applaudissements au centre et à gauche. — L'orateur, en retournant à son banc, reçoit les félicitations de ses amis)
 
 À PROPOS DE CITATIONS
 
@@ -1597,9 +1623,9 @@ Il est puéril de prétendre, comme le font volontiers les apologistes de l'Empi
 
 D'ailleurs le parti républicain ne désarmait pas la nation. Il demandait la liberté politique, le contrôle effectif du pays sur
 
-[p. 161] les affaires extérieures comme sur les affaires intérieures. Il disait que, jusque là, donner des soldats à l'Empire, c'était les donner à la tyrannie et à l'esprit d'aventure. Assurer la paix par la liberté, et constituer la défense de la nation par une organisation vraiment populaire, par une vaste organisation de milices nationales qui aurait mis tous les citoyens en état de manier le fusil, c'était le programme des républicains; ils ne pouvaient pas en avoir d'autre. En ceci d'ailleurs qu'il les juge.
+[p. 161] les affaires extérieures comme sur les affaires intérieures. Il disait que, jusque là, donner des soldats à l'Empire, c'était les donner à la tyrannie et à l'esprit d'aventure. Assurer la paix par la liberté, et constituer la défense de la nation par une organisation vraiment populaire, par une vaste organisation de milices nationales qui aurait mis tous les citoyens en état de manier le fusil, c'était le programme des républicains; ils ne pouvaient pas en avoir d'autre. En ceci d'ailleurs qu'il faut les juge.
 
-Mais puisque l'Empire n'adoptait pas cette politique générale de l'opposition républicaine, c'était à lui d'opposer et sa majorité ses plans, ses systèmes d'organisation. Celui de Niel était bien lointain encore et bien incomplet; il aurait pu, mieux adopté intégralement, accroître que de peu et à long terme la force de l'armée. L'Empire n'osa pas le soutenir à fond. Les dépenses de détails, tout en renonçant aux libertés réelles et au contrôle effectif qui auraient pu sauver la paix, ne partageait pas que de paix, l'Empire, qui les investissait, qui leur donnait jeux mandait tout préparé dans les cabinets préfectoraux, n'a sut pas leur demander un acte de courage. Min-même ne disposait pas de toute la force de terreur et de tout le prestige violent qui avait servi le coup d'État, et ne pouvait pas chercher l'aumône une force nouvelle fondée dans la démocratie et la liberté; il savait par assez d'instinct de mots pour demander à la nation un sacrifice. Aucun brutalité ce qu'il y a de plus haut dans les consciences, il était obligé de ménager ce qu'il y a de plus médiocre dans les habitudes. (Très bien! très bien! à l'extrême gauche) il avait que des velléités, point de volontés; et si ses pas le génie trempait, lui et la France, sur une barque lui-même savait distinguer et tarer. Depuis des années, l'Empire n'était plus un gouvernement, c'était une aventure en liquidation. (Vifs applaudissements à l'extrême gauche et sur divers bancs à gauche)
+Mais puisque l'Empire n'adoptait pas cette politique générale de l'opposition républicaine, c'était à lui d'opposer et sa majorité ses plans, ses systèmes d'organisation. Celui de Niel était bien lointain encore et bien incomplet; il aurait pu, mieux adopté intégralement, accroître que de peu et à long terme la force de l'armée. L'Empire n'osa pas le soutenir à fond. Les dépenses de détails, tout en renonçant aux libertés réelles et au contrôle effectif qui auraient pu sauver la paix, ne partageait pas que de paix, l'Empire, qui les investissait, qui leur donnait jeux mandait tout préparé dans les cabinets préfectoraux, n'a sut pas leur demander un acte de courage. Min-même ne disposait pas de toute la force de terreur et de tout le prestige violent qui avait servi le coup d'État, et il ne pouvait pas chercher l'aumône une force nouvelle fondée dans la démocratie et la liberté; il savait par assez d'instinct de mots pour demander à la nation un sacrifice. Aucun brutalité ce qu'il y a de plus haut dans les consciences, il était obligé de ménager ce qu'il y a de plus médiocre dans les habitudes. (Très bien! très bien! à l'extrême gauche) il avait que des velléités, point de volontés; et si ses pas le génie trempait, lui et la France, sur une barque que lui-même savait distinguer et tarer. Depuis des années, l'Empire n'était plus un gouvernement, c'était une aventure en liquidation. (Vifs applaudissements à l'extrême gauche et sur divers bancs à gauche)
 
 Pour les républicains d'aujourd'hui, comme pour les républicains d'hier, je dis que démocratie et défense nationale sont inséparables. (Nouveaux applaudissements sur les mêmes bancs)
 
@@ -1649,9 +1675,9 @@ Nous savons que les chefs de l'artillerie ont pleine confiance dans la solidité
 
 [p. 165] À quelque arme qu'ils appartiennent, nos réservistes sont, dans toute la force du mot, des soldats. S'ils ne quittent pas sans regret leurs familles et leurs travaux, ils retrouvent, à peine ont-ils revêtu l'uniforme, les soldats qu'ils étaient pendant leurs années de service actif. (Applaudissements à l'extrême gauche et sur divers bancs à gauche)
 
-Bientôt les progrès du machinisme d'une fois, et l'homme exercé actuel! Pourtant sans être inutile à la pensée du chef, est au pourquoi de l'ordre, a fait place, depuis quelques années, à une méthode plus rationnelle, au de soldats; la manœuvre, s'habiller sous la pensée claire et les explications de ses supérieurs, à voir en elle l'image, un raccourci, de la guerre. Cette connaissance des choses double la valeur de l'homme. Le fantassin et le serma de la tactique nouvelle de l'infanterie; l'artilleur le sema de la batterie à tir rapide.
+Bientôt les progrès du machinisme d'une fois, et l'homme exercé actuel! Pourtant sans être inutile à la pensée du chef, est au pourquoi de l'ordre, a fait place, depuis quelques années, à une méthode plus rationnelle, au de soldats; la manœuvre, s'habiller sous la pensée claire et les explications de ses supérieurs, à voir en elle l'image, un raccourci, de la guerre. Cette connaissance des choses double la valeur de l'homme. Le fantassin et le serma de la tactique nouvelle de l'infanterie; l'artilleur a le sema de la batterie à tir rapide.
 
-Des esprits inquiets qu'avaient point paru l'âme française redoutaient que le poison de l'antimilitarisme ne s'y fût infiltré. Les démonstrations de quelques sophistes, les blasphèmes de quelques misérables, ont glissé sur elle. Elle est restée intacte.
+Des esprits inquiets qui qu'avaient point paru l'âme française redoutaient que le poison de l'antimilitarisme ne s'y fût infiltré. Les démonstrations de quelques sophistes, les blasphèmes de quelques misérables, ont glissé sur elle. Elle est restée intacte.
 
 D'autres redoutaient que le service à court terme ne fût préjudiciable à la solidité de l'armée. Le législateur qu'il s'était est voulù défit il y a deux preuves: l'une militaire l'autre politique. Il faut qu'un jeune d'une instruction intensive suffisante à faire un soldat d'un conscrit. Il ne songent à la lourdeur du fardeau que le service à long terme imposait à la démocratie laborieuse. Son centre a accompli, il lui arrive parfois d'en douter: si, par malheur, il avait affaibli l'armée, c'eût retirait aux citoyens essentiels de la défense nationale?
 
@@ -1697,7 +1723,7 @@ M. Jaurès. — Puisque nous en sommes à la période charmante des remerciement
 
 M. Joseph Reinach. — Vous venez de dire le contraire.
 
-M. Jaurès. —... aux choses militaires de l'Allemagne, ou nous ne pouviez pas ignorer et vous n'ignoriez pas, puisque vous en parlez au début de votre rapport, au moment où vous avez écrit ces lignes, que l'Allemagne pouvait à une date rapprochée accroître son effectif de caserne; et vous n'avez pas écrit: Ce que j'ai dit des réserves, ce que j'ai dit de notre armée n'a qu'une valeur provisoire jusqu'à l'heure où l'Allemagne aura accru son effectif de caserne. Mais si cela n'avait pas une valeur provisoire...
+M. Jaurès. —... aux choses militaires de l'Allemagne, ou nous ne pouviez pas ignorer et vous n'ignoriez pas, puisque vous en parlez au début de votre rapport, au moment où vous avez écrit ces lignes, que l'Allemagne pouvait à une date rapprochée accroître son effectif de caserne; et vous n'avez pas écrit: Ce que j'ai dit là des réserves, ce que j'ai dit de notre armée n'a qu'une valeur provisoire jusqu'à l'heure où l'Allemagne aura accru son effectif de caserne. Mais si cela n'avait pas une valeur provisoire...
 
 M. Jaurès. —... si la valeur reconnue par vous à ces réserves c'était une valeur définitive, si la nécessité de mettre en œuvre la loi de deux ans et l'éducation militaire sous les règles de la loi de deux ans avaient porté à un niveau supérieur les officiers et les soldats, en quoi, je vous prie, la réalisation de l'hypothèse, des lors prévue, de l'accroissement d'armements de l'Allemagne vient-elle affaiblir cette force d'excellence que vous reconnaissiez aux réserves, à notre armée?
 
@@ -1707,7 +1733,7 @@ M. Jaurès. — J'ai été accusé de vouloir livrer sans défense la Champagne,
 
 [p. 169] France, les provinces les plus riches! Et M. André Lefèvre, qui a un génie de calculateur, a fait le bilan de tous les milliards, de tous les hommes, de toutes les cités, de tous les villages que je livrais ainsi à l'ennemi, sans défense. (Applaudissements à l'extrême gauche et sur divers bancs à gauche) Et bien, je cherche quelle c'est l'origine de cette légende. Elle est dans un discours de M. Joseph Reinach. (Rires à l'extrême gauche)
 
-C'est lui qui, dans un débat sur la loi des cadres, a dit à cette tribune que je voulais abandonner, non pas sans combat, assurément, en la disputant pied à pied, mais enfin abandonner cette étendue de territoire; c'est lui qui a appris au monde que je voulais d'abord concentrer nos forces dans le triangle stratégique Moret, Montereau, Fontainebleau. Et a eu même l'aimable pensée d'ajouter que si, du temps de la Convention, je m'étais risqué à une pareille hypothèse, l'échafaud aurait été mon habitation prochaine. (On rit) Car les hommes d'ordre, de douceur et de civilisation prodiguent volontiers contre nous les menaces d'emprisonnement, de fusillade et de guillotine. (Applaudissements à l'extrême gauche et sur divers bancs à gauche)
+C'est lui qui, dans un débat sur la loi des cadres, a dit à cette tribune que je voulais abandonner, non pas sans combat, assurément, en la disputant pied à pied, mais enfin abandonner cette immense étendue de territoire; c'est lui qui a appris au monde que je voulais d'abord concentrer nos forces dans le triangle stratégique Moret, Montereau, Fontainebleau. Et a eu même l'aimable pensée d'ajouter que si, du temps de la Convention, je m'étais risqué à une pareille hypothèse, l'échafaud aurait été mon habitation prochaine. (On rit) Car les hommes d'ordre, de douceur et de civilisation prodiguent volontiers contre nous les menaces d'emprisonnement, de fusillade et de guillotine. (Applaudissements à l'extrême gauche et sur divers bancs à gauche)
 
 Or, dans mon livre sur l'Armée Nouvelle, dans l'exposé des motifs de ma proposition de loi, il y a qu'un passage, à la page 50, un seul passage, où il soit question du triangle Moret, Montereau, Fontainebleau; on n'en trouvera pas d'autre. Et ce n'est pas dans un texte de moi, c'est dans une citation que je citais, que je critique et que je réfute! (Exclamations et applaudissements à l'extrême gauche et sur divers bancs à gauche) C'est charmant!
 
@@ -1721,7 +1747,7 @@ En toute occasion, il faut nous inspirer de cette pensée saine de Clausewitz, q
 
 (Mouvements divers) — je ne discute pas, je cite —
 
-... et qu'il y a peu d'inconvénient à en sacrifier momentanément une certaine étendue pour frapper des coups décisifs. À ce prix seulement, nous appliquerons, avec l'énergie qu'ils réclament, ce principe tout puissant et toujours méconnu de l'union absolue des forces.
+... et qu'il y a peu d'inconvénient à en sacrifier momentanément une certaine étendue pour frapper des coups décisifs. À ce prix seulement, nous appliquerons, avec l'énergie brutale qu'ils réclament, ce principe tout puissant et toujours méconnu de l'union absolue des forces.
 
 Je ne discute pas si, par le double emploi des forteresses arrêtant le premier flot de l'envahisseur et par des procédés techniques modernes et scientifiques de mobilisation, on réduirait au minimum cette marge première.
 
@@ -1759,11 +1785,11 @@ M. le président. — Je dois dire à la Chambre que M. Joseph Reinach, s'étant
 
 [p. 172] séance d'hier, m'a prévenu qu'il ne lui serait pas possible de se rendre à la Chambre ce matin.
 
-M. Jaurès. — Je ne dis rien à l'égard de M. Reinach qui ne puisse être dit soit en sa présence, soit en son absence. (Applaudissements à l'extrême gauche) Il comme moi, le droit d'être souffrant à ses heures. S'il n'avait que ce défaut!... (Rires à l'extrême gauche)
+M. Jaurès. — Je ne dis rien à l'égard de M. Reinach qui ne puisse être dit soit en sa présence, soit en son absence. (Applaudissements à l'extrême gauche) Il a, comme moi, le droit d'être souffrant à ses heures. S'il n'avait que ce défaut!... (Rires à l'extrême gauche)
 
 Dès que je pris connaissance du discours de M. Jaurès, j'adressai au directeur du Temps la lettre suivante:
 
-Mon cher directeur,
+Paris, 19 juin 1918. Mon cher directeur,
 
 La Faculté me condamnant à rester alité, voulez-vous me permettre de répondre dans le Temps aux allégations de M. Jaurès dans la séance d'hier?
 
@@ -1793,7 +1819,7 @@ Aussi bien, quiconque voudra se reporter à l'exposé des motifs de M. Jaurès y
 
 Cette théorie de l'offensive brusquée, dont on paraît plaisanter toujours à l'extrême gauche, n'a jamais été établie avec plus de force que par M. Jaurès.
 
-« En tout cas, dit-il, sur les intentions de l'état-major allemand, aucun doute n'est possible. Il n'aurait pas poussé audacieusement les quais de débarquement aussi près de la frontière française s'il n'avait pas eu la volonté de devancer l'adversaire, s'il aurait mis à la merci des Français la concentration allemande. Presque tous sont à moins de cinquante kilomètres de la frontière. Il y en a quatre-vingts en Lorraine, dont la moitié ont une longueur supérieure à cinq cents mètres. En Alsace, il y en a une trentaine, dont un tiers ont une longueur supérieure à cinq cents mètres.
+« En tout cas, dit-il, sur les intentions de l'état-major allemand, aucun doute n'est possible. Il n'aurait pas poussé audacieusement les quais de débarquement aussi près de la frontière française s'il n'avait pas eu la volonté de devancer l'adversaire, car s'il aurait mis à la merci des Français la concentration allemande. Presque tous sont à moins de cinquante kilomètres de la frontière. Il y en a quatre-vingts en Lorraine, dont la moitié ont une longueur supérieure à cinq cents mètres. En Alsace, il y en a une trentaine, dont un tiers ont une longueur supérieure à cinq cents mètres.
 
 » Il est inutile de spéculer ici sur la répartition probable des armées allemandes. Ce qui est certain, c'est que c'est par les forces déjà accumulées en Alsace-Lorraine et rapidement grossies qu'ils brusqueraient l'offensive. Par la forme même de la frontière, qui est en équerre, ils se sont ménagé des combinaisons multiples. Toul, Nancy, Épinal, sont pris dans l'angle de l'équerre, dans ce que le commandant Rossel appelle, comme nous le verrons, « les mâchoires de l'étau ». C'est pour se ménager ce jeu multiple que de Moltke avait insisté pour avoir Metz. La disposition de la nouvelle frontière est telle que les Allemands peuvent aisément masser leurs forces pour un effet écrasant et qu'ils peuvent déboucher à la fois sur la frontière et sur les flancs de l'adversaire. C'est semble-t-il l'idéal de l'offensive. »
 
@@ -1802,6 +1828,8 @@ Cette théorie de l'offensive brusquée, dont on paraît plaisanter toujours à 
 « Ce Gouvernement de conquête et de violence (qu'est l'Allemagne) ne peut étouffer chez son propre peuple les inquiétudes de la conscience et de la pensée que par la soudaineté et la violence des coups portés à son adversaire. Il faut qu'il verse d'emblée à son peuple qui s'émeut, une ivresse de violence triomphante, un alcool de victoire. S'il y a ajournement, attente, délai; si l'armée de première ligne, excitée comme un taureau, a foncé dans le vide; si l'ennemi, tout en résistant, s'est dérobé; si là-bas, dans une zone de concentration plus reculée, toute une nation s'amasse, comme s'amasseraient au creux de l'horizon des nuages noirs de tempête; et si pour faire équilibre à cette force accumulée d'un grand peuple qui ne veut pas périr, il faut faire appel aux réserves laissées au second plan, quel émoi grandissant dans la nation du Gouvernement envahisseur. »
 
 Si ce n'est pas le triangle Montereau-Moret-Fontainebleau, où M. Jaurès place-t-il donc la zone de concentration plus reculée où s'amassera la nation en armes pour résister au taureau allemand « qui jusqu'alors a foncé dans le vide
+
+Joseph Reinach
 
 [p. 177] La question de l'incorporation à vingt ans fut posée devant la Chambre par un amendement de M. Escudier (25 mars) et, dans la presse, par M. Touron, sénateur de l'Aisne, qui s'appuyait sur les délibérations des Chambres de Commerce. Les services sanitaires du ministère de la Guerre avaient été de tout temps hostiles à l'incorporation à vingt ans; on n'ignorait pas qu'ils persistaient dans leur opposition.
 
@@ -1857,7 +1885,7 @@ M. Clemenceau, dans cette séance du Sénat, avait dit au Gouvernement: « Vous 
 
 M. Barthou eut nécessairement à cœur de repousser cette imputation. C'était l'évidence que l'incorporation de la classe 1913 à vingt ans devait avoir pour résultat la libération de la classe 1910. « Mais là où vous avez vu, dit-il à M. Clemenceau, une relation de moyen à fin, j'ai le droit de dire que le Gouvernement n'a vu qu'une relation de cause à effet. »
 
-Il rappela donc que « l'incorporation à vingt ans n'était pas d'initiative gouvernementale, mais d'initiative parlementaire la question avait été posée par M. Touron, des déclarations publiques, par des députés, dans des amendements, avant les événements regrettables qui s'étaient produits les 17, 18 et 19 mai, à Toul et à Belfort ».
+Il rappela donc que « l'incorporation à vingt ans n'était pas d'initiative gouvernementale, mais d'initiative parlementaire la question avait été posée par M. Touron, dans des déclarations publiques, par des députés, dans des amendements, avant les événements regrettables qui s'étaient produits les 17, 18 et 19 mai, à Toul et à Belfort ».
 
 Comme « il se produisait en faveur de cette réforme un mouvement dans l'opinion publique le Gouvernement était tenu de l'examiner.
 
@@ -1875,9 +1903,11 @@ Le ministre de la Marine, M. Baudin, et le rapporteur de la Commission de l'Arm�
 
 Nous examinons,
 
+continue M. Barthou,
+
 la question de l'incorporation à vingt ans; je pose des questions au Service de Santé. Le Service de Santé me déclare, qu'à la condition que certaines mesures rigoureuses soient prises, il n'est pas opposé au principe. Je me retourne vers le généralissime, je me retourne vers le général Pau, je leur demande en quoi le principe de l'incorporation à vingt ans et de l'application de la mesure à la classe 1913.
 
-Messieurs, il n'est pas dans mes habitudes de me retrancher derrière d'autres responsabilités, et je manquerais au devoir essentiel du Gouvernement si, à l'opinion qu'il à celle qu'il doit défendre devant vous, à celle dont il est responsable, je substituais d'autres opinions.
+Messieurs, il n'est pas dans mes habitudes de me retrancher derrière d'autres responsabilités, et je manquerais vraiment au devoir essentiel du Gouvernement si, à l'opinion qu'il a, à celle qu'il doit défendre devant vous, à celle dont il est responsable, je substituais d'autres opinions.
 
 Le Gouvernement prend une attitude, puis il recueille les avis de ses services, j'ai aussi recueilli les avis de l'État-Major général de l'Armée.
 
@@ -1885,7 +1915,7 @@ Je prends ma responsabilité, mais, tout de même, j'ai le droit de dire que j'a
 
 [p. 186] réponse et que la réponse de l'État-Major n'a pas été défavorable, non seulement au principe de l'incorporation à vingt ans, mais à l'application à la classe 1913.
 
-À la suite de la réunion dont je viens de parler, j'ai su le désir d'éviter les difficultés et les dangers qui résultent du maintien de la classe, j'ai si peu cette préoccupation de m'arracher à cette question obsédante, que je n'engage pas le Gouvernement. Je demande le temps de réfléchir, d'examiner encore la question, je ne me prononce pas, je dis simplement que, comme ministre de l'Instruction publique, je suis favorable au principe de l'incorporation à vingt ans, et je n'ai pas besoin d'en donner devant le Sénat les raisons que tout le monde connaît; j'ajoute que, comme président du Conseil, mon opinion n'est pas faite, que je veux réfléchir, que je veux peser toutes les conséquences, soit au point de vue du maintien de la classe 1910, soit au point de vue de l'appel anticipé de la classe 1913. Et, messieurs, vous savez quelle est à cet égard ma préoccupation principale?
+À la suite de la réunion dont je viens de parler, j'ai si peu le désir d'éviter les difficultés et les dangers qui résultent du maintien de la classe, j'ai si peu cette préoccupation de m'arracher à cette question obsédante, que je n'engage pas le Gouvernement. Je demande le temps de réfléchir, d'examiner encore la question, je ne me prononce pas, je dis simplement que, comme ministre de l'Instruction publique, je suis favorable au principe de l'incorporation à vingt ans, et je n'ai pas besoin d'en donner devant le Sénat les raisons que tout le monde connaît; j'ajoute que, comme président du Conseil, mon opinion n'est pas faite, que je veux réfléchir, que je veux peser toutes les conséquences, soit au point de vue du maintien de la classe 1910, soit au point de vue de l'appel anticipé de la classe 1913. Et, messieurs, vous savez quelle est à cet égard ma préoccupation principale?
 
 L'honorable M. de Trévenuc, au début de cette séance, parlait du contre-projet de MM. Reinach et de Montebello. MM. Joseph Reinach et de Montebello étaient favorables à l'incorporation à vingt ans, en faveur de laquelle ils avaient présenté un amendement à la Chambre. Mais savez-vous comment ils en concevaient l'application?
 
@@ -1895,7 +1925,7 @@ Messieurs, cette solution m'est apparue comme la pire de toutes. (Très bien! su
 
 [p. 187] lors, messieurs, si la classe est maintenue en vertu d'un droit qui figure dans la loi, si j'affirme ce droit, si je constate que le Parlement s'est trouvé d'accord avec moi pour le proclamer et pour me donner les moyens de l'exercer, je peux pourtant dire, comme l'honorable M. Labbé, que le maintien de la classe sous les drapeaux a causé une certaine déception aux hommes qui croyaient ne devoir faire que deux ans de service militaire.
 
-Et alors, ne comprenez-vous pas que j'avais cette préoccupation, et vous l'aurez tous, j'espère, à ma place — de ne pas compliquer, de ne pas aggraver d'une inégalité injustifiable que les hommes sous les drapeaux considéreraient comme une injustice?
+Et alors, ne comprenez-vous pas que j'avais cette préoccupation, et vous l'aurez tous, j'espère, à ma place — de ne pas compliquer, de ne pas aggraver d'une inégalité injustifiable ce que les hommes sous les drapeaux considéreraient comme une injustice?
 
 Je ne me suis pas prononcé, je n'avais pas le souci de libérer la classe 1910, et si je l'avais eu, comme le disait M. Clemenceau, j'eusse, dès ce moment, accepté l'amendement de MM. Reinach et de Montebello.
 
@@ -1917,11 +1947,15 @@ J'observe d'abord que cette critique, très juste à mon sens, ne s'appliquait p
 
 En effet, à la date du 11 juin, jour de la réunion au ministère de la Guerre, le Gouvernement, après avoir fait sien, dès le 24 avril, (1) notre contre-projet, était d'accord sur tous les points avec la Commission de l'Armée qui avait accepté et le principe de la fixité des effectifs et l'institution d'une seconde portion du contingent. Il n'y avait plus, depuis plusieurs semaines, de « contre-projet Reinach-Lannes de Montebello ». Il n'y avait, comme je l'ai dit plus haut, qu'un projet de loi commun au Gouvernement et à la Commission de l'Armée. En ce qui concerne les modalités, le renvoi anticipé des jeunes gens appartenant à des familles
 
+(1) Voir page 67.
+
 [p. 191] nombreuses avait fait partie du projet primitif du Gouvernement. C'était une idée de M. Chéron, alors rapporteur général de la Commission du Budget, que le ministère Briand, dont faisait partie M. Barthou, avait accueillie. Il l'avait même accentuée un peu hâtivement, sans en calculer la répercussion sur les effectifs. (1) Notre contre-projet comportait le renvoi des jeunes gens des familles nombreuses, mais sous la réserve de la fixité, préalablement établie, des effectifs. Le Gouvernement (c'était le ministère Barthou) avait accepté les idées directrices. Il n'y en avait deux, de notre contre-projet. Enfin, le Gouvernement avait fait sien le projet de la Commission de l'Armée qui combinait, à tort ou à raison, le système du renvoi des jeunes gens appartenant aux familles nombreuses et celui du tirage au sort.
 
 À la vérité, la Chambre ne s'était encore prononcée, à la date du 11 juin, ni sur la seconde portion du contingent ni sur la fixité des effectifs, articles principaux, essentiels, capitaux, non seulement de notre contre-projet, mais du projet commun à la Commission de l'Armée et au Gouvernement. Mais, à cette date, Gouvernement et Commission étaient fondés, l'un et l'autre, à penser que ces deux idées directrices de notre projet seraient acceptées par la Chambre comme elles l'avaient été par l'opinion. Aussi bien l'amendement Vincent était-il encore dans les limbes.
 
 Ainsi, à la date du 11 juin, la libération anticipée d'une seconde portion du contingent, soit par le système des familles nombreuses et des soutiens de famille, soit
+
+(1) Voir pages 15 et 148.
 
 [p. 192] par le système du tirage au sort, soit par ces deux systèmes jumelés, n'était pas encore apparue à M. Barthou « comme la pire de toutes les solutions c'était alors la sienne. Un mois plus tard, dans la séance du 10 juillet, M. Barthou disait encore de notre contre-projet: « La Commission de l'Armée, le Gouvernement et la Chambre ont accepté les idées principales de leur système. » Le mécanisme de notre projet était bon ou mauvais; en tous cas, le 11 juin au soir, dans le cabinet du ministre de la Guerre, il passait encore pour bon; c'est qu'il facilitait l'incorporation prudente, rationnelle, de la classe à vingt ans, cela n'était pas contestable. — De fait, M. Barthou et ses collègues me remercièrent, avec une très manifeste satisfaction, lorsque j'offris de rédiger, avec M. de Montebello, sous forme d'amendement, les idées que j'avais exposées sur l'incorporation d'une classe très sélectionnée de vingt ans et sur le renvoi de la classe 1910 dans la proportion où les effectifs légaux seraient dépassés du fait de cette incorporation. Comme le règlement ne permet pas au Gouvernement de déposer d'amendement à ses propres projets, — interdiction absurde, car pourquoi, à la réflexion, le Gouvernement ne corrigerait-il pas ou ne compléterait-il pas lui-même ses propositions? — il n'y a pas pour lui d'autre moyen, quand lui apparaît l'utilité d'un amendement, que de demander à des amis politiques d'en prendre l'initiative, ou d'accueillir ceux qui se montrent disposés à la prendre. Le Gouvernement, dans la circonstance, n'eut rien à nous demander, puisque j'avais, très spontanément, proposé de prendre l'initiative d'un nouvel amendement, non certes sans quelque inquiétude, en raison de la gravité et de la
 
@@ -1929,10 +1963,12 @@ Ainsi, à la date du 11 juin, la libération anticipée d'une seconde portion du
 
 [p. 194] à un nouvel examen du conseil de revision; (1) et que, même reconnus bons pour le service armé on pour le service auxiliaire par les conseils de revision qui sont, parfois, enclins à trop d'indulgence, les appelés, avant ou après l'incorporation, pourraient être ajournés pour un an par décision d'une commission de réforme, composée exclusivement de militaires. (2) Ces dispositions ont, par la suite, passé dans la loi.
 
-M. Barthou et ses collègues ont, quelque temps après, pris d'autres positions. C'était leur droit absolu. Leur fut-il démontré que notre texte comportait plus d'inconvénients que d'avantages? Nous n'y contredirions pas par un amour-propre d'auteurs qui serait puéril. Peut-être M. Barthou aurait-il pu qualifier autrement, devant la Haute Assemblée, la solution qui était devenue celle de sénateurs qui n'étaient point parmi les moins compétents sur les questions militaires. Répondant à M. Clemenceau, ayant affaire à aussi forte partie, il sans doute, cru nécessaire de frapper plus dur que juste afin de gagner le vote de la fraction de l'Assemblée qui hésitait. De fait, ce fut l'amendement Vincent (3) qui conduisit le Gouvernement et la Chambre à l'incorporation, presque totale, de la classe 1913, et, par conséquent, au renvoi total, en novembre, de la classe 1910. Et ce n'est pas moi qui reprocherai au Gouvernement de M. Barthou d'avoir, à plusieurs reprises, sacrifié, si important fût-il, l'accessoire au principal qui était le vote de la loi. Dans une bataille
+M. Barthou et ses collègues ont, quelque temps après, pris d'autres positions. C'était leur droit absolu. Leur fut-il démontré que notre texte comportait plus d'inconvénients que d'avantages? Nous n'y contredirions pas par un amour-propre d'auteurs qui serait puéril. Peut-être M. Barthou aurait-il pu qualifier autrement, devant la Haute Assemblée, la solution qui était devenue celle de sénateurs qui n'étaient point parmi les moins compétents sur les questions militaires. Répondant à M. Clemenceau, ayant affaire à aussi forte partie, il a, sans doute, cru nécessaire de frapper plus dur que juste afin de gagner le vote de la fraction de l'Assemblée qui hésitait. De fait, ce fut l'amendement Vincent (3) qui conduisit le Gouvernement et la Chambre à l'incorporation, presque totale, de la classe 1913, et, par conséquent, au renvoi total, en novembre, de la classe 1910. Et ce n'est pas moi qui reprocherai au Gouvernement de M. Barthou d'avoir, à plusieurs reprises, sacrifié, si important fût-il, l'accessoire au principal qui était le vote de la loi. Dans une bataille
 
 (1) Voir l'article 10 de l'amendement, paragraphe
 (2) Voir même article, paragraphes 2 et suivants.
+
+(3) Voir page 207.
 
 [p. 195] aussi rude que celle qu'il conduisit, il ne suffit pas de résister, d'attaquer, de foncer, avec une belle vaillance, sur l'adversaire; il n'est pas moins nécessaire de savoir louvoyer et « il y faut parfois, selon Mirabeau, plus de peine et de véritable habileté que pour combattre ». Ni le courage ni la souplesse n'ont manqué à M. Barthou. Avec des erreurs qui furent sans doute inévitables, mais qui ne sont pas irréparables, la loi, telle qu'elle est, restera pour son gouvernement un grand titre d'honneur.
 
@@ -2078,7 +2114,11 @@ L'article 49 de la loi du 21 mars 1905 est remplacé par les dispositions suivan
 
 « Des règlements d'administration publique détermineront les mesures d'exécution de la présente loi, notamment en ce qui concerne les conditions dans lesquelles les dispositions nouvelles relatives aux avantages pécuniaires attribués aux militaires engagés ou rengagés seront appliquées à ceux d'entre eux qui se sont liés au service antérieurement à sa promulgation. »
 
-« La classe 1913 sera incorporée en même temps que la classe 1912, le 10 novembre 1913 au plus tard. Pour le contingent incorporé à cette date, la durée du service comptera du 1er octobre 1913.
+«
+
+Article additionnel
+
+La classe 1913 sera incorporée en même temps que la classe 1912, le 10 novembre 1913 au plus tard. Pour le contingent incorporé à cette date, la durée du service comptera du 1er octobre 1913.
 
 » Les tableaux de recensement de la classe 1913 seront dressés sans délai par les maires, dans les conditions indiquées à l'article 10 de la loi du 21 mars 1905, modifié par l'article 6 de la présente loi. Ils seront publiés aussitôt et de telle manière que l'unique publication qui en sera faite ait lieu au plus tard le premier dimanche d'août 1913.
 
@@ -2110,9 +2150,9 @@ C'est dans cet article, après les mots: « l'article 32 de la loi du 21 mars 19
 
 [p. 208] par le Gouvernement et par la Commission de l'Armée: (1) « Le service militaire est égal pour tous. Hors le cas d'incapacité physique, il ne comporte aucune dispense. » Mais cette superfétatation n'était nullement dans la pensée de M. Vincent. Ce qu'il entendait, c'était, selon ses propres expressions, « couper court aux libérations anticipées » (2) que nous avions prévues; en d'autres termes, faire disparaître de la loi soumise à la Chambre la seconde portion du contingent.
 
-Au cours des longs débats de la Commission de l'Armée, non seulement c'avait été l'opinion presque unanime que l'égalité du service militaire, telle qu'elle est formulée dans la loi de 1905, n'est pas incompatible avec l'institution d'une seconde portion du contingent; mais le principe même d'une seconde portion du contingent n'avait pas été contesté. La discussion n'avait porté que sur le chiffre du surnombre du « surcroît d'effectif qui ne saurait être conservé » et des « modes les plus propres à la libération anticipée de cet excédent ». (3) C'était l'une des prétentions de M. Jaurès d'avoir « obligé
+Au cours des longs débats de la Commission de l'Armée, non seulement c'avait été l'opinion presque unanime que l'égalité du service militaire, telle qu'elle est formulée dans la loi de 1905, n'est pas incompatible avec l'institution d'une seconde portion du contingent; mais le principe même d'une seconde portion du contingent n'avait pas été contesté. La discussion n'avait porté que sur le chiffre du a surnombre du « surcroît d'effectif qui ne saurait être conservé » et des « modes les plus propres à la libération anticipée de cet excédent ». (3) C'était l'une des prétentions de M. Jaurès d'avoir « obligé
 
-(1) Le ministre de la Guerre avait écrit dans son exposé des motifs: « Ce que la loi du 21 mars 1905 a voulu, ce que le pays entend persévérer à assurer avec elle, c'est l'égalité des charges militaires entre tous les citoyens valides: c'est la sauvegarde de notre sécurité par la nation culière, instruite, organisée et armée pour sa défense. Est-il besoin de déclarer que le Gouvernement ne saurait songer « à désavouer cette œuvre ni à renier l'esprit qui l'a inspirée? » — M. Paté avait cité ce passage dans son rapport (page 8). Il avait même proposé de reproduire dans le projet de la Commission le texte de l'article 2, alinéa Mais il n'y avait pas insisté parce que, toutes les dispositions de la loi de 1905, qui n'étaient pas modifiées par le nouveau texte, étaient nécessairement maintenues.
+(1) Le ministre de la Guerre avait écrit dans son exposé des motifs: « Ce que la loi du 21 mars 1905 a voulu, ce que le pays entend persévérer à assurer avec elle, c'est l'égalité des charges militaires entre tous les citoyens valides: c'est la sauvegarde de notre sécurité par la nation culière, instruite, organisée et armée pour sa défense. Est-il besoin de déclarer que le Gouvernement ne saurait songer « ni à désavouer cette œuvre ni à renier l'esprit qui l'a inspirée? » — M. Paté avait cité ce passage dans son rapport (page 8). Il avait même proposé de reproduire dans le projet de la Commission le texte de l'article 2, alinéa Mais il n'y avait pas insisté parce que, toutes les dispositions de la loi de 1905, qui n'étaient pas modifiées par le nouveau texte, étaient nécessairement maintenues.
 (2) Séance du 7 juillet 1913.
 
 [p. 209] la Commission à avouer que le surnombre s'élèverait à 40.000 hommes ». (1)
@@ -2276,7 +2316,7 @@ Le « coup droit » resta sans riposte. Est-il nécessaire de dire que M. Vincen
 
 On passa au scrutin. L'amendement Vincent fut adopté à l'unanimité, moins une voix (564 voix et 10 abstentions).
 
-Il n'y a pas de règle sans exception. Au chapitre des permissions, nous en avions accepté la règle de la permanence des effectifs. Nous avions écrit dans notre article 23, devenu, avec quelques modifications de pur style, l'article 20 du projet de la Commission: « Les permissions seront réparties de façon qu'en dehors des périodes des fêtes légales, le nombre total des hommes simultanément en permission ne puisse excéder dans chaque unité le dixième de l'effectif fixé par les lois des cadres et effectifs. » Seul, l'amendement de M. Vincent serait-il sacro-saint, intangible, tabou?
+Il n'y a pas de règle sans exception. Au chapitre des permissions, nous en avions accepté à la règle de la permanence des effectifs. Nous avions écrit dans notre article 23, devenu, avec quelques modifications de pur style, l'article 20 du projet de la Commission: « Les permissions seront réparties de façon qu'en dehors des périodes des fêtes légales, le nombre total des hommes simultanément en permission ne puisse excéder dans chaque unité le dixième de l'effectif fixé par les lois des cadres et effectifs. » Seul, l'amendement de M. Vincent serait-il sacro-saint, intangible, tabou?
 
 M. Jaurès dut reconnaître lui-même, au cours de cette
 
@@ -2286,9 +2326,13 @@ Le résultat du scrutin était à peine prononcé que M. Breton escalada la trib
 
 Il exposa avec beaucoup de force l'idée sociale qui avait inspiré le Gouvernement dans son premier projet, puis, M. de Montebello et moi dans notre contre-projet.
 
+Si,
+
 dit-il,
 
-la Chambre écarte du projet toutes les dispositions ayant pour but exclusif d'arrêter la dépopulation de notre pays, elle assumera devant l'histoire la plus écrasante responsabilité. (Applaudissements sur divers bancs) Si nous n'agissons pas, l'Allemagne n'a qu'à attendre quelques années, nous serons bientôt pour elle une proie facile. Actuellement, vous le savez, il naît cinq Allemands contre deux Français, de telle sorte que, dans vingt ans, nous n'aurons plus que deux soldats à opposer à cinq envahisseurs allemands.
+la Chambre écarte du projet toutes les dispositions ayant pour but exclusif d'arrêter la dépopulation de notre pays, elle assumera devant l'histoire la plus écrasante responsabilité. (Applaudissements sur divers bancs) Nous sommes quelques-uns tout au moins qui entendons dégager notre responsabilité personnelle, en criant de toutes nos forces l'effroyable danger qui menace notre pays.
+
+Il est encore temps d'agir aujourd'hui. Nous pouvons encore Si nous n'agissons pas, l'Allemagne n'a qu'à attendre quelques années, nous serons bientôt pour elle une proie facile. Actuellement, vous le savez, il naît cinq Allemands contre deux Français, de telle sorte que, dans vingt ans, nous n'aurons plus que deux soldats à opposer à cinq envahisseurs allemands.
 
 [p. 225] Mais il sera trop tard demain. La maladie qui la rouge deviendra bientôt incurable et nous ne pourrons plus qu'assister à sa lente agonie.
 
@@ -2310,7 +2354,7 @@ M. Augagneur demanda la parole: « Un très grand nombre de mes amis et moi, nou
 
 On venait déjà d'ajouter aux dépenses publiques l'entretien du surnombre, 40.000 hommes dont la présence prolongée sous les drapeaux avait été jugée superflue
 
-[p. 227] par le Conseil supérieur de la Guerre, soit une dépense d'au moins 30 à 40 millions. On allait voter un accroissement considérable des allocations accordées par la loi de recrutement de 1905 et par la loi de finances de 1910 aux soutiens de famille, sans limitation de nombre, alors qu'elles n'avaient été précédemment accordées qu'à 8, puis à 10 0/0 du contingent incorporé: environ 60 à 80 millions. (1) — Au total, cent millions de dépenses annuelles et, en plus, celles que M. Augagneur se déclarait prêt à voter et qu'il était impossible de chiffrer. À augmenter, même au taux nouveau, l'allocation des soutiens de famille, mais seulement pendant deux ans pour les uns, trente mois pour les autres, on économisait, par le système des libérations anticipées, de beaucoup plus favorable aux pauvres gens, on l'évitait de gaspiller de 50 à 60 millions. — On a vu des régimes, séculaires et puissants, périr par les finances.
+[p. 227] par le Conseil supérieur de la Guerre, soit une dépense d'au moins 30 à 40 millions. On allait voter un accroissement considérable des allocations accordées par la loi de recrutement de 1905 et par la loi de finances de 1910 aux soutiens de famille, sans limitation de nombre, alors qu'elles n'avaient été précédemment accordées qu'à 8, puis à 10 0/0 du contingent incorporé: environ 60 à 80 millions. (1) — Au total, cent millions de dépenses annuelles et, en plus, celles que M. Augagneur se déclarait prêt à voter et qu'il était impossible de chiffrer. À augmenter, même au taux nouveau, l'allocation des soutiens de famille, mais seulement pendant deux ans pour les uns, trente mois pour les autres, on économisait, par le système des libérations anticipées, de beaucoup plus favorable aux pauvres gens, ou on l'évitait de gaspiller de 50 à 60 millions. — On a vu des régimes, séculaires et puissants, périr par les finances.
 
 Le bas-relief de Dalou, Mirabeau et le marquis de Dreux-Brézé, orne l'une des salles du Palais-Bourbon: « Allez dire à votre maître... » Il faudrait graver, en gros caractères, sur une grande plaque de marbre, dans la salle même des séances, un autre discours de Mirabeau, le discours sur la banqueroute.
 
@@ -2358,7 +2402,7 @@ Nous avons donc cherché le minimum d'effectif de paix qui nous permette d'escom
 
 Nous avons pensé pouvoir descendre jusqu'à 150 hommes, en aucun cas au-dessous, et si nous avons cru pouvoir aller jusque-là, c'est d'une part, parce que nous avons une confiance inébranlable dans la valeur individuelle du soldat français (Applaudissements); d'autre part, parce que, dans cette compagnie de 150 hommes, nous aurons au moins une quarantaine d'hommes au cours de leur troisième année de service, ayant par conséquent une plus-value d'instruction et d'entraînement par rapport aux hommes des deux plus jeunes classes.
 
-Nous avons constaté, en outre, qu'à cet effectif de paix de 150 hommes, correspondait dans la compagnie mobilisée une proportion de réservistes au plus égale à celle des hommes de l'armée active; là encore, bien que numériquement dans une situation inférieure à celle de la compagnie allemande, nous estimons que notre cohésion sera suffisamment assurée, en faisant rentrer, comme nous y tenons, le réserviste dans l'unité même où il a accompli son service actif. (Très bien! très bien
+Nous avons constaté, en outre, qu'à cet effectif de paix de 150 hommes, correspondait dans la compagnie mobilisée une proportion de réservistes au plus égale à celle des hommes de l'armée active; là encore, bien que numériquement dans une situation inférieure à celle de la compagnie allemande, nous estimons que notre cohésion sera suffisamment assurée, en faisant rentrer, comme nous y tenons, le réserviste dans l'unité même où il a accompli son service actif. (Très bien! très bien .'I
 
 L'effectif minimum de 140 hommes pour la compagnie de l'intérieur, n'a, d'ailleurs, déjà donné lieu à bien des discussions, et mérite de retenir un instant l'attention de la Chambre.
 
@@ -2424,7 +2468,7 @@ M. Adrien Lannes de Montebello. — Le maintien de l'article 3, devenu l'article
 
 Je ferai simplement observer à la Chambre que cet article n'est que la reproduction de l'article qui figurait dans la loi de 1905 et qui avait très sagement prévu qu'il ne pouvait pas dépendre du caprice d'une majorité au moment de la discussion de la loi de finances, ou de la défaillance d'un
 
-(1) L'article portait, dans notre contre-projet et dans le projet de la Commission, le 3. Il était devenu l'article 1er, la Présidence de la Chambre ayant fait observer que notre article 1er, qui modifiait l'intitulé de la loi, n'avait pas sa place dans le texte et qu'il devait être seulement mis aux voix avant le vote sur l'ensemble.
+(1) L'article portait, dans notre contre-projet et dans le projet de la Commission, le 11° 2. Il était devenu l'article 1er, la Présidence de la Chambre ayant fait observer que notre article 1er, qui modifiait l'intitulé de la loi, n'avait pas sa place dans le texte et qu'il devait être seulement mis aux voix avant le vote sur l'ensemble.
 
 [p. 235] gouvernement de faire tomber au-dessous des chiffres jugés nécessaires les effectifs de notre armée.
 
@@ -2453,6 +2497,8 @@ L'article fut adopté par 356 voix contre 185. C'était la base du projet, que M
 Entre autres conséquences, le vote de l'amendement Vincent renversait notre contre-projet sur l'incorporation à vingt ans.
 
 Deux impossibilités, l'une matérielle, l'autre légale, résultaient, en effet, de ce vote. Impossible, d'abord, d'avoir simultanément sous les drapeaux, de loger, même dans des casernes élargies et dans les nouvelles casernes en construction, la classe 1910, maintenue en vertu des décisions du Gouvernement et des Chambres, la classe 1911 qui entrait dans sa deuxième année, la classe (nouvelle) 1912 et, si rigoureuse qu'en serait la sélection, la classe 1913. Impossible, d'autre part, de libérer partiellement la classe 1910; nous avions proposé de la libérer dans la proportion du surnombre déjà
+
+(1) Voir page 220.
 
 [p. 237] réalisé et qu'accroîtrait de 100.000 hommes environ la classe sélectionnée; mais tout notre mécanisme de libérations anticipées était brisé.
 
@@ -2490,11 +2536,11 @@ Restaient l'amendement de M. Escudier, que la Commission avait déjà repoussé,
 
 Le ministre fixera, chaque année, le nombre maximum des devancements d'appel autorisés pour les jeunes gens âgés de vingt ans révolus. Ils auront lieu sous le bénéfice de l'examen médical applicable aux engagements.
 
-La discussion reprit le lendemain devant la Chambre, sur l'article 6 (tableau de recensement). Nouveau réquisitoire de M. Jaurès. Il devenait impossible au Gouvernement de n'avoir pas d'opinion. M. Barthou annonça qu'il était à la veille de prendre parti. Il d'abord, déclaré à la Commission que, si elle acceptait l'incorporation à vingt ans, il n'y ferait pas d'opposition. Il lui a communiqué, avec une loyauté parfaite et désintéressée, tous les documents. Entre temps, il a fait procéder par le Service de Santé à une enquête dans un très grand nombre de régiments. Dès qu'il aura l'avis
+La discussion reprit le lendemain devant la Chambre, sur l'article 6 (tableau de recensement). Nouveau réquisitoire de M. Jaurès. Il devenait impossible au Gouvernement de n'avoir pas d'opinion. M. Barthou annonça qu'il était à la veille de prendre parti. Il a, d'abord, déclaré à la Commission que, si elle acceptait l'incorporation à vingt ans, il n'y ferait pas d'opposition. Il lui a communiqué, avec une loyauté parfaite et désintéressée, tous les documents. Entre temps, il a fait procéder par le Service de Santé à une enquête dans un très grand nombre de régiments. Dès qu'il aura l'avis
 
 [p. 241] de ses conseils techniques sur les statistiques et les documents résultant de cette enquête, le Gouvernement s'expliquera devant la Chambre, mais sans poser la question de confiance; la Chambre statuera dans sa pleine liberté.
 
-La conséquence de cette habile déclaration, c'était que la Chambre devait, elle aussi, attendre, pour trancher le débat, les résultats de l'enquête; dès lors qu'elle ne pouvait pas statuer d'ores et déjà sur l'article 6, qu'il fallait le renvoyer à la Commission (10 juillet).
+La conséquence de cette habile déclaration, c'était que la Chambre devait, elle aussi, attendre, pour trancher le débat, les résultats de l'enquête; dès lors qu'elle ne pouvait pas statuer d'ores et déjà sur l'article 6, et qu'il fallait le renvoyer à la Commission (10 juillet).
 
 La Commission se réunit le lendemain sous la présidence de M. de Montebello, remplaçant M. Le Hérissé qui était candidat au Sénat. Elle entendit d'abord le ministre de la Guerre. M. Driant avait déposé un amendement tendant à faciliter les engagements volontaires et à donner des primes plus fortes aux rengagements de façon à accroître l'effectif instruit. Avec un nouvel afflux d'engagés et de rengagés, s'ajoutant aux 31.000 engagés volontaires, déjà incorporés, mobilisables à l'automne, on n'aurait besoin que de faire appel à une classe à vingt ans très sélectionnée. Les effectifs légaux seraient atteints. On pourrait renvoyer toute la classe de 1910. M. Étienne trouvait la proposition séduisante; mais donnerait-elle les résultats qu'en attendait son auteur? De plus, elle comportait des répercussions financières importantes; il fallait donner au Gouvernement le temps de les étudier.
 
@@ -2510,7 +2556,7 @@ La réplique de M. Jaurès fut véhémente. Il opposa à l'amendement, que je n'
 
 « La Commission, considérant qu'elle est tenue par les votes antérieurs de la Chambre d'appliquer dans les permissions et les congés le principe de l'égalité effective du service pour tous, passe à l'ordre du jour. »
 
-la réflexion, il supprima les mots: « les permissions convenant lui-même que le principe de l'égalité effective ne leur était pas applicable.)
+(A la réflexion, il supprima les mots: « les permissions convenant lui-même que le principe de l'égalité effective ne leur était pas applicable.)
 
 M. Bénazet combattit avec beaucoup de force la motion de M. Jaurès. C'était l'évidence qu'il fallait trouver un moyen de sortie de l'impasse où l'on était engagé. La solution que j'indiquais n'était nullement incompatible avec les votes précédents de la Chambre. Le système que je préconisais était, depuis de longues
 
@@ -2556,7 +2602,7 @@ Je puis dire avec assurance à tous les réacteurs, à tous les machinateurs, qu
 
 La suprême tentative de M. Joseph Reinach pour éluder l'amendement Daniel Vincent et pour ramener dans la loi les inégalités, les privilèges, les libérations partielles et les congés de faveur lui apparaît comme le crime des crimes et aussi comme l'utopie des utopies. Oui, c'est la chimère des chimères, comme c'est la scélératesse des scélératesses. Tout
 
-[p. 247] parti, tout homme public qui entrera dans ce jeu prononcera sur lui-même une condamnation irrévocable. L'idée de se faire pardonner le maintien arbitraire et illégal de la classe en la libérant par partie, et en établissant à demeure dans notre institution militaire le favoritisme, la corruption, le privilège est une idée absurde. La classe libérable sait que sa force, sa vraie force, est d'être solidaire. Il faut qu'on la libère tout entière. On ne peut pas se dispenser de la libérer tout entière. Ceux qui tentent de la diviser pour mieux la perdre font une besogne détestable et dont ni les travailleurs ni les soldats ne sont les dupes.
+[p. 247] parti, tout homme public qui entrera dans ce jeu prononcera sur lui-même une condamnation irrévocable. L'idée de se faire pardonner le maintien arbitraire et illégal de la classe en la libérant par partie, et en établissant à demeure dans notre institution militaire le favoritisme, la corruption, le privilège est une idée absurde. La classe libérable sait que sa force, sa vraie force, est d'être solidaire. Il faut qu'on la libère tout entière. On ne peut pas se dispenser de la libérer tout entière. Entre les battants de la porte entrebâillée on l'écraserait. Ceux qui tentent de la diviser pour mieux la perdre ceux-là font une besogne détestable et dont ni les travailleurs ni les soldats ne sont les dupes.
 
 C'est ce qui signifie, hier, avec une force incomparable, le peuple militant assemblé au Pré-Saint-Gervais. Il ne veut pas de la loi de trois ans. Il ne veut pas des combinaisons de M. Joseph Reinach qui cherche à se venger sur le peuple, par des lois de réaction et de privilège comme par des mesures de répression arbitraire, de l'humiliation qu'il a subie il y a quinze ans, quand il fut obligé, pour une œuvre de réparation, de rechercher le nécessaire concours de ce noble prolétariat qu'il déteste et qu'il redoute.
 
@@ -2614,8 +2660,7 @@ Le général Legrand communiqua à la Commission de l'Armée, à titre confident
 
 Or, le même rapport paraît devoir se trouver pendant le courant de l'hiver, période inévitable de transition aux deux côtés de la frontière, entre les effectifs mobilisables des deux pays:
 
-Classes anciennes..................
-
+Classes anciennes.................. 275.000
 Sous-officiers et assimilés.......... 110.000
 Engagés volontaires................
 Au total....
@@ -2623,12 +2668,10 @@ Au total....
 FRANCE — Hommes
 
 Classe 1911......................
-Contingent permanent métropolitain.
-Engagés volontaires en surnombre
-depuis le 1er janvier 1913.........
-Armée coloniale en France.........
-Au total....
-
+Contingent permanent métropolitain. 90.000 Engagés volontaires en surnombre
+depuis le 1er janvier 1913......... 00.000
+Armée coloniale en France......... 20.000
+Au total.... 344.000
 Ces mesures, ces chiffres, les promesses réitérées des ministres qui avaient donné des preuves de courage et de résolution, ne rassuraient qu'à peu près nos consciences. Ce n'était pas un secret que l'État-Major, que M. Étienne, si confiant qu'il fût à l'ordinaire, ne se faisaient pas d'illusion sur l'application de la mesure projetée. Dure, cerassant, serait la tâche qui incomberait aux officiers et aux cadres subalternes. L'hiver leur serait rude. Voilà des années qu'à peine le ciel a-t-il été balayé de nuages que de nouveaux nuages se forment. L'idée de l'attaque brusquée, toujours possible,
 
 [p. 255] était entrée dans les esprits. Mais il y avait quelque chose de supérieur à ces chiffres et à ces mesures: c'était le tempérament national, son ressort, surtout aux heures difficiles, débrouillard jusqu'au génie, et le souffle nouveau, ou, pour mieux dire, le vieux souffle des temps de vaillance et de foi patriotique qui passait sur le pays.
@@ -2673,7 +2716,9 @@ Par contre, la Chambre avait précédemment repoussé l'amendement suivant que j
 
 Rédiger comme suit le paragraphe 2 de l'article
 
-« Les jeunes gens admis après concours à l'école normale supérieure et nommés boursiers par les facultés des sciences ou des lettres à la suite du même concours; les jeunes gens admis après concours à l'école des chartes, à l'école forestière, à l'école centrale des arts et manufactures, à l'école des mines, à l'école des ponts et chaussées, à l'école des mines de Saint-Étienne, à l'institut national agronomique, à l'école des hautes études commerciales, pourront faire à leur choix la première de leurs trois années de service dans un corps de troupes aux conditions ordinaires, avant leur entrée dans ces écoles ou ces facultés, ou après en être sortis. »
+« 13:
+
+« 2° Les jeunes gens admis après concours à l'école normale supérieure et nommés boursiers par les facultés des sciences ou des lettres à la suite du même concours; les jeunes gens admis après concours à l'école des chartes, à l'école forestière, à l'école centrale des arts et manufactures, à l'école des mines, à l'école des ponts et chaussées, à l'école des mines de Saint-Étienne, à l'institut national agronomique, à l'école des hautes études commerciales, pourront faire à leur choix la première de leurs trois années de service dans un corps de troupes aux conditions ordinaires, avant leur entrée dans ces écoles ou ces facultés, ou après en être sortis. »
 
 L'amendement avait été soutenu par MM. Henry Cochin et Théodore Reinach; le Gouvernement l'acceptait. Le président et le rapporteur de la Commission le repoussèrent, parce que, sauf l'Institut agronomique,
 
@@ -2703,7 +2748,7 @@ La paix sera d'autant plus assurée que sera plus forte l'organisation de la dé
 
 Nous avons conscience de nous être élevés au-dessus de toutes les préoccupations de parti pour n'élaborer cette loi que dans la seule pensée de l'intérêt national. Si différentes qu'aient pu être les compétitions militaires, si différentes aussi que soient les préférences politiques des uns et des autres, nous tenons à reconnaître hautement que ces grands débats ont été inspirés par la pensée d'un grand devoir patriotique. Le même devoir s'imposait à tous.
 
-S'il s'imposait d'une façon plus pressante au parti républicain, c'est que le parti républicain depuis plus de quarante années, la responsabilité du pouvoir, responsabilité qui ne se réduit pas à l'accomplissement de
+S'il s'imposait d'une façon plus pressante au parti républicain, c'est que le parti républicain a, depuis plus de quarante années, la responsabilité du pouvoir, responsabilité qui ne se réduit pas à l'accomplissement de
 
 [p. 264] ses obligations quotidiennes, mais qui consiste avant tout à assurer l'avenir d'un pays dont le passé, dix fois séculaire, est glorieux entre tous et à lui garder toute sa place dans le monde. (Vifs applaudissements au centre et sur divers bancs à gauche. — Bruit à l'extrême gauche)
 
@@ -2735,7 +2780,9 @@ Il importe d'avoir immédiatement le renforcement de notre armée. Ailleurs, on 
 
 Le sacrifice peut d'autant mieux être accepté que le mal est réparable et réparable promptement. Une loi nouvelle peut modifier demain, sur certains points, les dispositions que vous allez voter. On a opéré ainsi, après le vote de la loi du 21 mars 1905 qui établissait le service de deux ans.
 
-[p. 266] Le Sénat consacra à la discussion du projet les séances du 31 juillet, des 1er, 5, 6 et 7 août. Un discours admirable du général Pau fit apparaître tout l'intérêt qu'il y avait au vote immédiat de la loi. L'ensemble du projet fut adopté, sans modification, par 254 voix contre
+(1) Voir page 55.
+
+[p. 266] Le Sénat consacra à la discussion du projet les séances du 31 juillet, des 1er, 5, 6 et 7 août. Un discours admirable du général Pau fit apparaître tout l'intérêt qu'il y avait au vote immédiat de la loi. L'ensemble du projet fut adopté, sans modification, par 254 voix contre Sj.
 
 Avec des erreurs, sans doute inévitables, la loi du 7 août 1913, je l'ai déjà dit, est un acte. Mais cet acte, si important qu'il soit, en appelle d'autres; l'effort immense du pays impose de grands devoirs au Gouvernement, aux chefs de l'armée; la loi n'est qu'un commencement.
 
@@ -2759,7 +2806,11 @@ Cher collègue et ami, il vous a paru que vous ne pouviez plus être ni rapporte
 
 Vous n'étiez pas seulement notre collaborateur; vous vous êtes consacré, dès la première heure, à la réforme démocratique de notre organisation militaire, vous lui avez donné tous vos efforts pendant plusieurs années; vous avez pris, il y a onze ans, l'initiative de cette œuvre, que vous
 
-[p. 273] voyiez enfin aboutir. Votre nom y est attaché. C'est vous dire si nous nous félicitons de la poursuivre avec vous, et combien nous regrettons de la continuer sans vous.
+(1) Voir page 255.
+
+[p. 273] l'extrême gauche de 1887
+
+voyiez enfin aboutir. Votre nom y est attaché. C'est vous dire si nous nous félicitons de la poursuivre avec vous, et combien nous regrettons de la continuer sans vous.
 
 Mais nous ne comprenons que trop bien le motif qui a amené votre double démission. La suppression de l'article 49 a changé du tout au tout le caractère du projet. Le pays demandait et le parti républicain avait promis une diminution des charges militaires compatible avec les nécessités de la défense.
 
@@ -2773,7 +2824,7 @@ Votre démission suffit pour avertir l'opinion.
 
 Si nous nous retirions tous ensemble, les ennemis avoués ou secrets de la loi essaieraient de rejeter sur notre départ collectif la responsabilité de l'avortement auquel ils n'ont cessé de travailler.
 
-Nous restons donc pour leur ôter la ressource de cette équivoque, pour défendre jusqu'au bout ce qui reste de la loi, contre ceux qui l'ont déjà mutilée, et pour établir clairement les responsabilités devant le pays.
+Nous restons donc pour leur ôter la ressource de cette équivoque, pour défendre jusqu'au bout tout ce qui reste de la loi, contre ceux qui l'ont déjà mutilée, et pour établir clairement les responsabilités devant le pays.
 
 [p. 274] Ainsi, en 1887, c'était l'extrême gauche qui repoussait le dogme de « l'incorporation totale » et qui jugeait inutile d'infliger au pays et au budget un surcroît de charges militaires que ne réclamaient pas « les nécessités de la défense ».
 
@@ -3063,7 +3114,9 @@ L'article 51 de la loi du 21 mars 1905 est modifié ainsi qu'il suit:
 
 « Les jeunes gens réunissant les conditions prévues à l'article 50 ci-dessus peuvent contracter, pour les troupes métropolitaines, des engagements de quatre et cinq ans et, pour les troupes coloniales, ainsi que pour certains corps métropolitains d'Afrique désignés par le Ministre de la Guerre, des engagements de trois, quatre et cinq ans, sous réserve toutefois, pour les troupes coloniales, de la restriction imposée par le paragraphe de l'article
 
-« Le service militaire compte, pour les engagés, du jour de la signature de l'acte d'engagement. Ils passent dans la réserve à l'expiration de leur service actif et suivent ensuite le sort de la classe incorporée dans l'année de leur engagement.
+« 50.
+
+Le service militaire compte, pour les engagés, du jour de la signature de l'acte d'engagement. Ils passent dans la réserve à l'expiration de leur service actif et suivent ensuite le sort de la classe incorporée dans l'année de leur engagement.
 
 « Les jeunes gens qui contractent un engagement volontaire de quatre ou cinq ans ont le droit de choisir leur arme et leur corps, sous réserve des conditions d'aptitude physique exigées pour cette arme. Ces engagements de quatre ou cinq ans sont admis à des dates fixées par le Ministre de la Guerre. »
 
@@ -3139,7 +3192,7 @@ Ce même article est complété par les paragraphes suivants:
 
 Le deuxième paragraphe de l'article 69 de la loi du 21 mars 1905, modifié par la loi du 10 juillet 1907, est remplacé par les dispositions suivantes:
 
-« Les emplois désignés au tableau également annexé à la présente loi sont réservés, dans les mêmes conditions, aux sous-officiers, brigadiers, caporaux de toutes armes qui ont accompli au moins quatre ans de service, et aux simples soldats ayant accompli au moins cinq ans de service dans la cavalerie ou l'artillerie des divisions de cavalerie. Un certain nombre d'emplois de ce dernier tableau seront réservés aux militaires de tous grades de l'armée coloniale ayant quinze années de service, dont dix au moins dans l'armée coloniale, et aux militaires de tous grades de certaines unités métropolitaines d'Afrique désignées par le Ministre, ayant accompli quinze années de
+« Les emplois désignés au tableau également annexé à la présente loi sont réservés, dans les mêmes conditions, aux sous-officiers, brigadiers, caporaux de toutes armes qui ont accompli au moins quatre ans de service, et aux simples soldats ayant accompli au moins cinq ans de service dans la cavalerie ou l'artillerie des divisions de cavalerie. Un certain nombre des d'emplois de ce dernier tableau seront réservés aux militaires de tous grades de l'armée coloniale ayant quinze années de service, dont dix au moins dans l'armée coloniale, et aux militaires de tous grades de certaines unités métropolitaines d'Afrique désignées par le Ministre, ayant accompli quinze années de
 
 [p. 294] service dont dix au moins dans des corps; ces militaires ont également droit aux autres emplois du même tableau. »
 

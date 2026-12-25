@@ -19,7 +19,7 @@ Hamadryade. Sa mère et ses sœurs étaient allées à
 Genève; son père se reposait à la Colonie de Condé.
 Paul M. à sa sœur Louise
 
-è Je suis allé chez M. Gleyre et je l'attends demain. Peut-être l'attendrai-je longtemps. Je lui ai fait une longue visite
+Paris, 10 août 68. Je suis allé chez M. Gleyre et je l'attends demain. Peut-être l'attendrai-je longtemps. Je lui ai fait une longue visite
 et j'avais grand plaisir à l'entendre parler d'art. Mais il est
 très spirituel, très moqueur, et moi je suis tellement intimidé que je dois lui paraître bête comme une oie.
 
@@ -51,7 +51,7 @@ couper la tête! J'en frémis. — Je compte passer l'hiver pro- MURS
 chain en Italie; si mon tableau n'est pas prêt, eh bien, l'exposition de 1869 devra se résigner à s'en passer. M. Gleyre
 m'approuve. Chaque année, après le Salon, un bon bain
 d'Italie pour se laver les idées, cela doit être très sain.
-Paul à sa jeune sœur à
+Paul à sa jeune sœur Paris, 15 août 08.
 Rien de nouveau à l'annoncer, sinon des choses très me
 tristes: D'abord le trépas funeste d'un des poissons de ton: à
 aquarium, puis la perte douloureuse d'une de tes anguilles,
@@ -168,7 +168,7 @@ chênes; je ne puis te dire quelle bonne impression m'a
 — elle peut attendre ton retour en toute sécurité, tu la
 reverras avec grand plaisir.
 Paul à sa mère
-de Ce que tu me dis de mon Hamadryade m'a fait plaisir,
+Milan, sept. 68. Ce que tu me dis de mon Hamadryade m'a fait plaisir,
 quoique je sache très bien que tu en parles ainsi pour me
 
 d'études De
@@ -252,6 +252,9 @@ Luini, n'éveillent en rien l'idée d'un sujet de genre,
 mais celle d'une œuvre de grand style.;
 
 4440 [p. 19] Paul M. à sa mère
+
+Milan, septembre 68.
+
 ‘L'exposition de tableaux modernes est pitoyable. Le
 public tombe en extase devant cette peinture commerciale,
 faite pour plaire à des sauvages ou à des épiciers enrichis.
@@ -267,7 +270,9 @@ rembourrée, ils ont toujours l'air d'être en scène et de
 s'apprêter à chanter quelque cavatine. C'est sans doute le
 même désir de paraître qui inspire à leurs artistes cette
 peinture voyante et criarde, ces gestes de théâtre et ces
-… Je n'ai qu'un livre dans ma valise, mais il fait mes
+… expressions outrées.
+
+Je n'ai qu'un livre dans ma valise, mais il fait mes
 délices, c'est le gros volume de Vasari Vite de' Pittori;
 c'est mon bréviaire. Je le lis en wagon et toutes les fois
 que je puis prendre un moment de repos. Malgré quelques
@@ -380,7 +385,12 @@ limitation des fresques, et aussi grâce à mon maître et
 ami Puvis de Chavannes, on cherche les tons mats et:
 clairs. Maïs comme tout progrès dégénère en formules,
 je crains que bientôt on en vienne à peindre à la sauce
-blanche.
+blanche. (1)
+
+Paul M. à sa mère
+
+Milan.
+
 Lundi dernier je suis allé à Saronno par une pluie
 battante. Le pays est bien cultivé, mais peu pittoresque;:
 c'est un vaste jardin potager, planté régulièrement de
@@ -459,7 +469,11 @@ le même plaisir. Elle est encore trop jeune pour faire un
 voyage d'études en Italie. Il vaut mieux attendre un an ou
 deux pour que cela lui soit plus profitable.
 Louise M. à son frère;
-… Deux ou trois fois par semaine il y a bal d'enfants à
+…
+
+La Colonie, 21 septembre 68.
+
+Deux ou trois fois par semaine il y a bal d'enfants à
 la Colonie et nous nous en donnons à cœur joie.
 Nous sommes ici trois jeunes filles à peu près du même
 âge: Rose, Marie et moi. Nous ne sommes pas précisément
@@ -539,8 +553,7 @@ Filles: — L'âme est la source de la vie dans tous les
 
 Qu'est-ce que le corps?
 
-Garçons: — Le corps est la partie matérielle d'un être
-
+Garçons: — Le corps est la partie matérielle d'un être animé. (Adopté)
 Que devient l'âme après la mort?
 
 Garçons: — Elle paraît devant Dieu pour être jugée selon
@@ -565,6 +578,8 @@ choses! dans le genre du père Chassevant. Il n'y a pas de
 danger que je sois jamais de leur avis!
 
 [p. 27] Paul à sa sœur Louise
+
+Milan, septembre 68.
 
 J'ai l'intention d'aller passer quelques jours à Padoue.
 C'est là qu'autrefois un nommé Giotto reçut la visite d'un
@@ -788,7 +803,8 @@ trouvera pas un amateur intelligent pour m'envoyer;
 deux cent mille francs !
 
 À Monsieur le Directeur des Beaux-Arts
-Monsieur le Directeur,
+
+Padoue, 30 septembre 68. Monsieur le Directeur,
 
 Permettez-moi de vous faire part d'une nouvelle qui vous
 intéressera sans doute: Il serait possible en ce moment
@@ -845,7 +861,7 @@ C'est comme un chant d'hymen qu'au loin l'écho prolonge...
 Je t'aime, viens! Merci! Dans mes bras ton beau corps!
 
 Paul M. à sa mère;
-Padoue,
+Padoue, oct. 68.
 
 Enfin je reçois votre lettre! J'étais triste, énervé. Il pleuvait. Les orages se succédaient sans interruption. Je me
 sentais seul, abandonné, sans nouvelles. Aussi qui m'aurait
@@ -871,8 +887,7 @@ Donatello ni de Mantegna à Padoue, j'ai préféré les étudier le
 crayon à la main.
 
 [p. 37] Madame Milliet à son fils
-Paris,
-Voici un mois que tu nous as quittés, cher enfant, il faut
+Paris, oct. 68. Voici un mois que tu nous as quittés, cher enfant, il faut
 tâcher de ne pas rester en route. Garde un peu de ton
 enthousiasme et de ton argent pour arriver jusqu'à Rome.
 Je pense que tu t'y rendras rapidement, à moins que tu ne
@@ -887,7 +902,11 @@ soigne-le, écoute-le et fais-le reposer, quand il te dit qu'il en
 a assez. Je te le recommande, ne l'oublie pas. Là-dessus,
 je t'embrasse de tout cœur et taime tendrement.
 Madame Milliet à son fils
-. Fernand est enfin arrivé. Le général du Barail a
+.
+
+Paris, 8 octobre 68.
+
+Fernand est enfin arrivé. Le général du Barail a
 promis de l'appuyer, de sorte qu'il a un peu d'espoir de
 passer officier au mois de janvier.:
 Je suis allée hier voir M. Carré pour Louise. C'est un
@@ -921,7 +940,7 @@ prétend que ton imagination te fait voir des tas de choses
 auxquelles le peintre n'a jamais pensé. Il ne comprend pas
 le plaisir qu'on peut trouver à contempler de pareils
 griffonnages, et il a fini par dire que le meilleur tableau
-ne valait pas son morceau de fromage.' Si tu l'entendais,
+ne valait pas son morceau de fromage.' Si tu l'entendais, cela t'indignerait.
 
 Au Louvre, j'ai commencé à copier l'Enfant Jésus de
 Luini, dans l'Adoration des Bergers. Nous avons demandé
@@ -936,7 +955,11 @@ les quatre règles dans la tête?
 
 A Louise M. à son frère
 
-… Nous avons reçu la fameuse caisse. Tu dois t'être
+…
+
+Paris, octobre 68.
+
+Nous avons reçu la fameuse caisse. Tu dois t'être
 ruiné en photographies. Tant mieux! tu nous reviendras
 plus vite. Tout cela m'a paru bien beau, mais ce que
 j'aime le'mieux ce sont tes dessins. Je crois que M. Perrin
@@ -949,7 +972,7 @@ d'imprudent.
 
 Paul M. à Louise
 
-Padoue,
+Padoue, oct. 68.
 
 Tu me demandes des explications sur les Allégories de
 Giotto dont je t'ai envoyé les photographies. Il faut bien
@@ -1060,15 +1083,18 @@ n'est pas absolument exempte d'une sorte de maniérisme inconscient, délicieux 
 si jolis petits traits qu'ils manquent un peu de
 caractère.
 Louise à son frère
-.… Tu n'es pas avantageusement remplacé par M. Carré.
+.…
+
+Paris, 17 octobre 68.
+
+Tu n'es pas avantageusement remplacé par M. Carré.
 Le jour de ma première leçon, il avait mal aux dents et,
 avec un emplâtre sur la joue, il était laid à faire peur. Je
 lui ai montré mes livres, je lui ai expliqué la méthode de
 A (1) Je n'avais pas encore vu les admirables fresques qu'il a
 peintes au Vatican.
 
-[p. 42] Jacquet, mais il n'y a rien compris, il n'écoutait pas.
-m'a interrogée sur mon cahier de César; je n'ai pas mal
+[p. 42] Jacquet, mais il n'y a rien compris, il n'écoutait pas. Il m'a interrogée sur mon cahier de César; je n'ai pas mal
 répondu, mais sur ses questions d'analyse, je n'ai pas été
 brillante. Ce n'est pas étonnant, il me parle de la syntaxe.
 que je n'ai pas vue... Il me dit que César est un auteur
@@ -1077,7 +1103,8 @@ faut que je cherche tous les mots dans le dictionnaire. Il
 me fera traduire Cornelius Nepos, puis un dialogue des
 morts de Lucien (je les ai trouvés dans ta chambre). Il me
 demande que ce soit en très bon français, après cela il me
-dit qu'il veut le mot à mot, puis il ne veut pas que ce soit
+dit qu'il veut le mot à mot, puis il ne veut pas que ce soit élastique ».
+
 J'ai pris aussi une première leçon d'arithmétique du père;
 Chassevant. Figure-toi qu'il ne veut pas se les faire payer.
 Il a juré qu'en quelques leçons je serais très forte et que
@@ -1089,6 +1116,9 @@ sort par l'autre; mais il n'y a pas moyen de prendre des
 notes, il ne s'arrête pas un instant, c'est un vrai moulin à
 paroles. A la fin de la leçon, on est tout abasourdie.
 Louise M. à son frère:
+
+Paris, octobre 68.
+
 M. Carré n'a plus mal aux dents, mais il a un rhumatisme dans l'œil, et sa femme a reçu un tuyau de poêle dans
 la joue; ces gens-là ont toujours quelque chose. Pour le
 grec (le Dialogue des Morts) il me l'avait expliqué, se servant de grands mots que lui comprend, mais moi pas toujours; me demandant pardon pour les expressions peu
@@ -1102,6 +1132,9 @@ en était très content.
 
 ; OCTOBRE 1868 Mosaïques byzantines.
 [p. 45] Paul M. à sa mère
+
+Ravenne, octobre 68.
+
 Je subis sans doute l'influence du temps et de la fatigue,
 mais la ville m'a paru affreusement triste. Dans les rues
 désertes règne un silence de mort; on n'entend que le bruit
@@ -1137,6 +1170,8 @@ crois qu'elle aura de la peine à en faire un saint. Pourtant,
 avec une auréole et un fond d'or... il terrasserait le démon
 tout comme un autre.
 Paul M. à sa sœur Louise
+
+Ravenne, octobre 68.
 
 C'est ici qu'il faut venir pour apprendre à connaître les
 dangers de l'idéalisme. Les mosaïstes byzantins n'ont jamais
@@ -1331,7 +1366,7 @@ dans de mauvaises auberges, pas bien portant peut-être.
 Je voudrais te savoir avec un rayon de soleil et quelqu'un
 à qui parler.
 Nous allons au Louvre deux fois par semaine, je ne puis
-_. dire si ce que fait Louise est bien, tout ce que je sais
+_. te dire si ce que fait Louise est bien, tout ce que je sais
 c'est qu'elle s'applique tant qu'elle peut et s'y donne tout:
 entière. Lorsque, au bout de deux heures, je lui dis qu'il
 FER faut partir, elle me regarde d'un air étonné, elle s'imagine
@@ -1340,8 +1375,11 @@ que nous venons d'arriver.:
 [p. 55] OCTOBRE 1868
 
 La Chapelle des Espagnols. — Andrea Pisano. — Ghiberti.
-1 — Botticelli. — Lettres de Louise.
+Donatello. — Masaccio. — Filippo Lippi. — Ghirlandajo. — Botticelli. — Lettres de Louise.
 Paul M. à sa sœur Louise
+
+Florence, octobre 68.
+
 Me voici de nouveau à Florence au milieu de mes amis
 les Primitifs, et heureux comme un poisson dans l'eau.
 Giotto a formé de nombreux élèves, moins grands que lui,
@@ -1360,8 +1398,7 @@ tout entier: Peut-on gagner le ciel en s'en tenant aux
 anciens dogmes de l'Eglise, ou bien faut-il se soumettre
 respectueusement aux dogmes récents? Cela ne te [p. 56] tourmente pas outre mesure, mais c'est le dernier avis que
 soutenait l'Inquisition par les moyens persuasifs que tu
-connais. — Des brebis couchées aux pieds du pape Benoit
-figurent les croyants. Ces chiens tachetés de blanc et de
+connais. — Des brebis couchées aux pieds du pape Benoit XI figurent les croyants. Ces chiens tachetés de blanc et de
 noir, ce sont les Dominicains, domini canes (calembour
 latin); ils triomphent de l'hérésie représentée par des loups
 qu'ils mordent à belles dents. Les dévots n'ont d'ailleurs
@@ -1647,8 +1684,11 @@ ont subies, le milieu dans lequel ils ont vécu. — (Bon!
 voilà que je parle comme M. Taiïine, dont la théorie me
 semble pourtant exagérée). — N'essayons pas de refaire
 ce qu'ils ont fait, nous n'y parviendrions pas.
+
+4
+
 Paul M. à sa sœur Louise
-4 3 «. Donatello est un des maîtres à la fois les plus célèbres
+Florence, octobre 68. «. Donatello est un des maîtres à la fois les plus célèbres
 et les plus discutés. Les uns l'admirent à cause de son
 
 [p. 64] lisme, les autres malgré son réalisme. La Renaissance a été
@@ -1876,7 +1916,11 @@ et qu'elles négligent parfois de se tenir d'aplomb.
 
 Paul M. à sa sœur Alix
 
-.… Pour cette fois, mon intention était d'étudier uniquement les maîtres primitifs, mais je suis déjà bien tiraillé,
+.…
+
+Florence, octobre 68.
+
+Pour cette fois, mon intention était d'étudier uniquement les maîtres primitifs, mais je suis déjà bien tiraillé,
 bien indécis. Je ne sais pas ce que ce sera à Rome. Comme
 j'ai eu raison de ne pas aller à Venise! Il y a des moments
 où je suis un peu las de copier des dessins d'enfants;
@@ -1927,7 +1971,7 @@ très instruite, et il se trompe.
 Je voulais aussi te demander ce que c'est que Bréra, si
 cest une ville ou un homme.
 Madame Milliet à son fils
-À Louise va te raconter la visite de M. Perrin, et moi
+Paris, novembre 68. Louise va te raconter la visite de M. Perrin, et moi
 j'éprouve le besoin de te dire tout le plaisir qu'elle m'a
 fait. Il faut que Louise soit aussi naïve qu'elle l'est pour
 n'avoir pas la tête un peu montée par tous les éloges
@@ -1967,6 +2011,9 @@ ses lèvres disparaissent: « Madame, il n'y a rien à voir dans
 les coloristes, rien à y chercher, ce n'est qu'une
 enveloppe! » Je me le suis tenu pour dit.
 Louise M. à son frère.
+
+Novembre 1868.
+
 M. Perrin est venu chez nous, c'est bien beau de sa part.
 11 a d'abord regardé mon Hercule et Antée et m'a montré avec
 
@@ -2024,16 +2071,22 @@ opinion juste. Il a beau avoir connu beaucoup de femmes,
 il ne connaît pas les femmes, c'est toujours la même qu'il
 a vue...
 Madame Milliet à son fils
-… On enterre aujourd'hui Rothschild, demain Rossini,
+…
+
+[p. 77] Novembre 68. On enterre aujourd'hui Rothschild, demain Rossini,
 Berryer est fort malade, Lamartine aussi. Les grands:
 hommes du siècle s'en vont; que les jeunes se dépêchent!
 
-[p. 77] Assise. — Allégories. — Rome. — Raphaël. — Mosaïque de
+Assise. — Allégories. — Rome. — Raphaël. — Mosaïque de
 Sainte-Pudentienne. — Lettres de Louise.
 
 Paul M. à son père
 
-… J'ai voyagé dans le même compartiment que trois jeunes
+…
+
+Assise, novembre 68.
+
+J'ai voyagé dans le même compartiment que trois jeunes
 aristos tout frais sortis de quelque jésuitière. Ah! qu'ils
 avaient bien profité des excellents principes inculqués par
 nos Révérends Pères! L'un d'eux racontait avec maints
@@ -2053,6 +2106,8 @@ religieux, restent pourtant les plus loyaux et les plus
 honnêtes garçons que je connaisse.
 
 [p. 78] Paul à sa mère:
+
+Assise, novembre 68.
 
 Me voici à Assise, la patrie de saint François. Ce doux
 illuminé excita de son vivant un indescriptible enthousiasme et sa vie devint promptement légendaire. Des séries
@@ -2148,6 +2203,9 @@ gravité des gestes conservent, il est vrai, quelque chose
 d'imposant, mais la science du dessin est encore en enfance,
 et les fresques de Padoue, postérieures seulement de
 quelques années, marquent un grand progrès dans le talent « de Giotto.:
+
+Assise, nov. 68.
+
 Hier au soir j'ai vu arriver dans mon auberge un petit
 abbé français joli, joli comme une fille, tout jeune, au
 visage poupin, blanc et rose. Il s'est fait servir un fin
@@ -2173,7 +2231,9 @@ Il engourdit, accable ; on s'endort, on s'affale.
 
 Je t'appelle, au secours ! Quinine triomphale, Plus forte que les traits d'Héraclès irrité, Occis tous les oiseaux empestés de Stymphale.
 
-[p. 82] Parti d'Assise à 4 heures du matin, j'espérais arriver à
+[p. 82] Rome, novembre 68.
+
+Parti d'Assise à 4 heures du matin, j'espérais arriver à
 Rome avant la nuit; j'aurais loué une chambre le jour
 même. Mais notre train qui n'en finissait pas, s'arrêtait à
 chaque instant; nous voyagions en compagnie d'immenses
@@ -2214,7 +2274,7 @@ Novembre 68.
 Ce matin j'irai faire visite à Raphaël. Les fresques de la Farnésine ne sont visibles que le 1° et le 15 de chaque mois,
 
 [p. 83] Madame Milliet à son fils
-Paris, ce 15 novembre
+Paris, ce 15 novembre 68.
 
 Je suis bien aise que tu aies trouvé des jeunes gens de
 connaissance, je ne crains pas autant que M. Perrin que tu
@@ -2251,6 +2311,8 @@ n'étant pas positivement leur guide, — qu'elle ira le
 rejoindre.
 Paul M. à sa mère -
 
+Rome, nov. 68.
+
 Je suis allé plusieurs fois chez M. Pilliard, (1) toujours
 très aimable, très obligeant, très spirituel. Sa peinture,
 imitée du style pompéien, ne me plaît qu'à moitié; c'est
@@ -2283,7 +2345,9 @@ m'empècher de leur dire ma façon de penser.
 
 Paul M. à sa sœur Louise
 
-… Il y a une formule qu'on répète partout et qui
+…
+
+Rome, nov. 68. Il y a une formule qu'on répète partout et qui
 m'exaspère; on dit: les Grecs ne cherchaient que la
 beauté physique, l'art moderne a trouvé l'expression. C'est
 faux! Mais cette erreur (que Taine a répétée) s'est
@@ -2305,6 +2369,8 @@ la grimace de l'effroi ou de la colère, ou mieux encore dont
 la tête se penche et dont l'œil attendri se lève au ciel,
 avec une larme!
 Paul M. à son père
+
+Rome, nov. 68.
 
 C'est à grand peine que je trouve un moment pour
 t'écrire, tant je suis occupé toute la journée au
@@ -2367,7 +2433,8 @@ et si rapidement, que j'ai comme une indigestion de
 merveilles.
 
 Paul à sa mère
-M. Perrin aura beau dire, il me sera toujours diflicile À
+
+Rome, nov. 68. M. Perrin aura beau dire, il me sera toujours diflicile À
 d'admettre que l'art du divin Raphaël soit le commencement de la décadence. M. Lugardon n'était pas de cet
 avis.
 Ce qui est unique au monde, ce dont les copies des;
@@ -2421,6 +2488,8 @@ s'en défier. :
 
 Paul à sa sœur Louise
 
+Rome, novembre 68.
+
 Je préfère de beaucoup les fresques des Stanse au fameux tableau de la Transfiguration. Ici, je me range à
 l'avis de M. Perrin; la simplicité des Primitifs a déjà disparu, nous
 sommes sur la voie qui mène au style académique. Regarde,
@@ -2439,14 +2508,16 @@ regrette le temps où Raphaël était moins savant, mais plus
 
 Paul M. à son père
 
-.… Raphaël a confié à son élève Jean d'Udine, l'exécution
+.…
+
+Rome, décembre 68.
+
+Raphaël a confié à son élève Jean d'Udine, l'exécution
 des stucs et des charmantes arabesques qui décorent les
 pilastres des Loges. Si l'on avait besoin de démontrer à
 quel point les mœurs étaient relâchées à cette époque, il
 suflirait de présenter quelques-unes des compositions
-licencieuses qui ont trouvé place dans la demeure de Léon
-
-Ces images risquées n'étaient pas pour choquer des prélats,;
+licencieuses qui ont trouvé place dans la demeure de Léon X, Ces images risquées n'étaient pas pour choquer des prélats,;
 
 - que n'effarouchaient guère les réalités les plus scandaleuses.
 Ici, plus encore peut-être qu'au palais Farnèse, La Bruyère;
@@ -2457,7 +2528,11 @@ pour les Pères de l'Église ».
 
 [p. 89] Paul M. à sa mère
 
-.… Me promenant l'autre jour au hasard, je suis entré
+.…
+
+Rome, décembre 1868.
+
+Me promenant l'autre jour au hasard, je suis entré
 dans l'église de Sainte-Pudentienne, monument dont larchitecture a subi des restaurations modernes et qui ne
 semblait pas offrir un grand intérêt. Les guides n'en parlent
 pas.
@@ -2508,6 +2583,9 @@ que les plus illustres des statuaires grecs avaient créés, et
 dont rien dans l'art moderne ne saurait nous donner une
 idée même approximative. (1)
 Paul M. à sa mère
+
+Rome, décembre 68.
+
 Il faut que je vous fasse des reproches à toutes deux.
 Pourquoi avoir accepté d'illustrer ce cahier d'honneur?
 Louise a déjà si peu de temps pour faire des études sérieuses. Ses vacances ont été employées à fignoler de jolis
@@ -2541,7 +2619,11 @@ blaguent pas, ils ne font ni minauderies ni petites
 manières.
 Louise M. à son frère
 
-.. Tâche de ne pas trop te plaire là-bas; il ne faut pas
+..
+
+Décembre 68.
+
+Tâche de ne pas trop te plaire là-bas; il ne faut pas
 l'habituer à vivre tout seul. Je t'assure que nous ne nous
 habituons pas du tout à ton absence, tu nous fais un grand
 vide; tes sermons, qui me sont si utiles, me manquent.
@@ -2567,7 +2649,8 @@ rétrécir.
 (1) Cette opinion me semble aujourd'hui très exagérée.
 
 [p. 92] Madame Milliet à son fils
-Cher enfant,
+
+Paris, décembre 68. Cher enfant,
 
 Nous avons hier, Louise et moi, passé la soirée chez
 madame Pape avec M. Gleyre et M. Monchablon. M. Gleyre a
@@ -2622,7 +2705,8 @@ idiot s'il ne les avait pas appréciées, cela avait glissé sur
 elle; tandis que l'attention avec laquelle M. Gleyre s'est
 occupé d'elle, l'a beaucoup flattée.
 Paul M. à Louise
-Rome,
+Rome, déc. 68.
+
 Je t'étonnerai peut-être, mais je suis un peu de l'avis de
 ta maîtresse d'école. IL n'est pas bon d'avoir des idées au-dessus de son âge. Cette maxime n'est pas aussi absurde
 que tu le penses. J'aime d'ailleurs ton indignation. Tu
@@ -2721,7 +2805,9 @@ et dans l'autre.
 
 Paul M. à sa sœur Louise
 
-.… Jusqu'ici j'ai suivi docilement le conseil de M. Perrin et
+.…
+
+Rome, décembre 1868. Jusqu'ici j'ai suivi docilement le conseil de M. Perrin et
 je n'ai guère étudié que les Primitifs, mais je commence à
 croire que cette méthode n'est pas sans danger. Comment
 vivre avec ces hommes de génie sans les aimer, et comment
@@ -2772,7 +2858,11 @@ ont-ils un peu tâtonné.
 — Fresques de Monte-Oliveto. — Parme. — Corrège.
 
 Paul à sa mère
-- Le chemin de fer ne va pas encore jusqu'à Orvieto, il faut
+-
+
+Orvieto, janvier 69.
+
+Le chemin de fer ne va pas encore jusqu'à Orvieto, il faut
 faire un long détour et la diligence est traînée par des bœufs.
 De Viterbe, pour me faire conduire ici, j'ai dû débattre
 le prix du voyage avec deux vetturini qui faisaient semblant
@@ -2800,7 +2890,7 @@ contraire, très douce et même très honnête. Ma valise est
 d'ailleurs si plate, je suis si débraillé, si râpé, qu'un brigand
 ne m'arrêterait pas. Cette tenue me vaut des économies. En
 voyant ce pauvre artiste en voyage, les photographes
-baissent leurs prix et je crois que je fais pitié même aux,
+baissent leurs prix et je crois que je fais pitié même aux, aubergistes.
 
 Paul M. à son père
 
@@ -2848,8 +2938,7 @@ de cadavres. Sous nos yeux, le sang coule de la blessure
 qu'un jeune moine a reçue à la tête; il expire et près de
 lui voici, terrassé, un malheureux vaincu qu'on étrangle.
 Partout des scènes de meurtre.
-Cependant, debout sur un piédestal sculpté, l''Antéchrist
-rassemblé le peuple; il parle, et le démon, à demi caché
+Cependant, debout sur un piédestal sculpté, l''Antéchrist a rassemblé le peuple; il parle, et le démon, à demi caché
 derrière son manteau, lui souffle à l'oreille les pernicieuses
 doctrines qui vont semer la discorde. Les gens qui
 l'écoutent, femmes, jeunes gens, vieillards, riches et
@@ -2870,7 +2959,7 @@ alors l'Italie. Les scènes de violence qu'il nous montre
 
 [p. 102] ne sont point les rêves de son imagination; il a vu tout
 cela; il nous l'affirme, en plaçant dans un coin deux
-spectateurs impassibles, son propre portrait et celui de
+spectateurs impassibles, son propre portrait et celui de Fra Angelico.
 
 L'Antéchrist est le signe avant-coureur de mille prodiges
 et de mille maux: « Alors, toutes choses accomplies, le
@@ -2915,7 +3004,7 @@ soupir, sans verser une larme, il fit le portrait de son.
 fils entièrement nu, afin de pouvoir toujours contempler,
 grâce à l'œuvre de ses mains, celui que la nature
 
-lui avait donné, et que lui avait ravi une fortune
+lui avait donné, et que lui avait ravi une fortune ennemie ».
 
 Le mâle visage et la fière tournure de ce jeune homme
 sont aisément reconnaissables dans les fresques de son
@@ -3000,9 +3089,13 @@ mais aujourd'hui, obéissant à un scrupule que nous
 
 appelons le respect du mur, devons-nous nous interdire
 ces effets qui feraient oublier la surface à décorer? Je
-ne sais.
+ne sais. (1)
+
+2
 
 Paul M. à sa mère
+
+Sienne, janvier 69.
 
 C'est ici seulement que l'on peut étudier un peintre bien
 séduisant, Antonio Bazzi, dit le Sodoma.
@@ -3049,6 +3142,8 @@ avec une vérité pour ainsi dire médicale et pourtant pleine
 d'émotion.
 
 Paul M. à sa mère
+
+Sienne, janvier 69.
 
 Je vous écris au retour d'une excursion qui m'a vivement
 intéressé. Je suis allé jusqu'au cloître de Monte-Oliveto pour
@@ -3245,14 +3340,20 @@ cinq heures, et le capitaine, je ne sais pour quelle raison
 d'économie, s'est remis en marche au bout d'une heure. Je
 pleurais presque en voyant Athènes s'éloigner.
 
-Je neveux pas te mener plus loin pour cette fois: si je
+Je ne neveux pas te mener plus loin pour cette fois: si je
 franchissais les Dardanelles, il faudrait aller à Constantinople, et il ne me resterait rien pour ma prochaine lettre.
 C'est mon ami Paul Milliet qui devrait m'envoyer quelques
 bribes de son superflu; lui qui ne sort de Paris que pour
 
 [p. 115] vivre à Rome et qui est continuellement dans une atmosphère saturée d'idéal..
 
-.… Tu me demandes si le mouvement politique m'intéresse. Il faudrait être bien égoïste pour y demeurer complètement étranger. J'ai suivi quelques réunions électorales;
+.…
+
+Paul M. à J. Nicole
+
+Paris, 23 août 69.
+
+Tu me demandes si le mouvement politique m'intéresse. Il faudrait être bien égoïste pour y demeurer complètement étranger. J'ai suivi quelques réunions électorales;
 j'ai eu l'honneur d'être bousculé par les sergents de ville;
 j'ai entendu des discours furibonds, où Jules Favre était
 accablé d'injures; on lui reprochait surtout de n'être pas
@@ -3445,7 +3546,7 @@ retenir.
 
 Jules Nicole à Paul M.
 
-Pétersbourg, le 13 janvier
+Pétersbourg, le 13 janvier 70.
 
 Les Russes, qui sont de trois cents ans en retard sur
 nous, ont imaginé, pour qu'on s'en aperçoive moins, de
@@ -3566,6 +3667,8 @@ dans la forêt en écoutant le bruit des feuilles, ai-je songé
 que je tâcherai de faire: Hippolyte écoutant la voix de
 Diane invisible pour lui.
 
+Jules Nicole à Paul M.
+
 Varsovie.
 
 En arrivant à Varsovie, j'ai vu bien des choses dignes
@@ -3576,8 +3679,7 @@ ces deux peuples, les Chrétiens et les Juifs, vivant dans les
 mêmes rues, mais aussi séparés de condition et de figure
 que les blancs et les nègres en Amérique.
 
-(1) Cette lettre, commencée en janvier, ne fut terminée que le
-juin 1870.
+(1) Cette lettre, commencée en janvier, ne fut terminée que le 3 juin 1870.
 
 [p. 123] Je n'ai pas vu, même en Espagne, un type aussi beau,
 aussi intelligent, une proportion aussi forte de jolies
@@ -3585,7 +3687,7 @@ femmes que chez les Polonais; et presque aussi nombreux
 qu'eux sont les Juifs, tous laids, vêtus de longues redingotes graisseuses qui leur tombent sur les talons et portant
 deux boucles de cheveux frisés, deux tire-bouchons, qui
 pendent sur leurs joues et donnent à leur laideur quelque
-chose
+chose d'efféminé.
 
 Et voilà que, pour être resté six mois sans t'écrire, je
 suis obligé de me rabattre sur les Juifs de Varsovie. Mais

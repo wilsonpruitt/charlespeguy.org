@@ -174,7 +174,7 @@ Il savait son métier, celui-là ; et rien de son métier ne lui demeurait étr
 
 *et demain le tocsin,* quand de tels vers, si impérieux, si commandeurs, si puissants, remontent à la surface, envahissent la mémoire, le chemin est tout fait pour qu’ils remontent jusqu’aux lèvres ; il faut donc obéir à la poussée intérieure, militaire mécanique, de la mémoire ; il faut réciter ces vers qui montent, ces couplets qui viennent, ces strophes qui reviennent, tout ce Hugo militaire, somptuaire, cérémoniel et triomphal qui remonte.
 
-Bons vers, mauvais vers, platitudes ou abondances, marquetteries et chevilles, au moins il savait dessiner son rythme, celui-là il savait faire ses strophes et construire ses périodes ; il savait ses couplets.
+Bons vers, mauvais vers, platitudes ou abondances, marquetteries et chevilles, au moins il savait dessiner son rythme, celui-là il savait faire ses strophes et construire ses périodes ; il savait faire ses couplets.
 
 Il faut donc réciter ces vers qui vous reviennent, il faut donc s’en aller bras dessus bras dessous, récitant du Hugo, et quand l’un s’arrête, l’autre, qui sait plus outre, étant bibliothécaire et ainsi conservateur de poèmes, l’autre continue. Et c’est le même poète en deux mémoires, en deux amitiés, en deux mémoires amies.
 
@@ -680,7 +680,7 @@ Il est seul et debout sur son sublime faîte.
 À sa droite couché, le désert qui le fête  
 D’un nuage de poudre importune ses yeux :  
 À sa gauche la mer, dont jadis il fut l’hôte,  
-Élève jusqu’ici sa voix profonde et haute,  
+Élève jusqu’ici lui sa voix profonde et haute,  
 Comme aux pieds de son maître aboie un chien joyeux.  
   
 Et le vieil Empereur, que tour à tour réveille  

@@ -11,6 +11,7 @@ ocrSource: "Existing charlespeguy.com vision OCR (raw/s15-c10-ocr.txt); ingested
 nous, parce qu'ils partaient de la même veine et qu'il était aisé de voir cette veine courir au travers de toute une œuvre.
 
 Je remercie grandement nos confrères et amis du Mercure de France et de la Nouvelle Revue Française qui nous ont permis avec une parfaite bonne grâce de nous saisir de ces textes et de les publier.
+Charles Péguy
 
 J'ai songé bien des fois à mon lointain ancêtre,
 A celui qui reçut le nom qu'il m'a légué
@@ -30,7 +31,8 @@ Mais, dans mon cœur, comme un reproche à ma faiblesse,
 Il revit. A chacun l'orgueil de sa noblesse!
 — Il faut aimer ton nom, mon fils, car il est beau.
 
-[p. 23] Le bruit à l'étranger court que la France est folle,
+[p. 23] A TRAVERS CHAMPS
+Le bruit à l'étranger court que la France est folle,
 Déchue. Encore quoi? Malade. Est-ce tout? Non.
 Morte. Morte à jamais, la nation frivole!
 Bien pis, pour entacher l'honneur de son doux nom:
@@ -47,7 +49,7 @@ Les herbes hautes sont fleuries,
 Les grandes marguerites des prairies
 Baiseront tes genoux!
 
-Vois comme ils ont des tailles fines,
+Vois comme ils ont des tailles fines, Nos peupliers d'argent,
 Comme le front de nos collines
 A l'air intelligent!
 
@@ -57,18 +59,17 @@ Et partout des buissons entrecroisent leurs lignes
 Où se repose l'œil.
 
 Quelle nature est plus humaine,
-Quelle belle a moins de dédain
-Comme en un jardin?
+Quelle belle a moins de dédain Que la France où l'on se promène Comme en un jardin?
 
 [p. 25] Elle pourrait être inutile,
-Mais non, la coquette est fertile
+Étant si jolie, Mais non, la coquette est fertile
 Pour mieux séduire, par folie!
 
 Folle, en effet, la France est folle,
-Sa folie est l'esprit qu'elle
-Toute chose est folie, qui vole,
-Mais savoir voler, tout est!
-
+Sa folie est l'esprit qu'elle a Toute chose est folie, qui vole,
+Mais savoir voler, tout est! là I
+II
+A TABLE
 Et de ce peuple fou le bon sens me confond.
 Veux-tu voir, sous nos murs ajourés en dentelle,
 Ce qui, quand le mauvais destin les démantèle,
@@ -161,8 +162,7 @@ C'est nous les Français dépravés!
 
 On médit de nous parce qu'on envie
 Ce grain de sel fin,
-Cet esprit qui donne en France à la vie
-
+Cet esprit qui donne en France à la vie Un goût si bon qu'on en a faim.
 Goûtez donc, ma chère, à tous nos plats, mais
 Si l'on vient vous dire
 Que nous nous mourons, il faudra sourire.
@@ -222,6 +222,7 @@ Fils flottants de la pluie au loin, jaune lumière
 Dorant sur un fond noir les tuiles des maisons,
 C'est vous qui, par-dessus la route coutumière,
 M'attirez du côté des libres horizons
+Où va s'amincissant la ligne de la grève,
 Plate et pâle entre deux abîmes — dans le rêve.
 Ajoncs d'un vert malade et chardons d'un bleu gris,
 Dune rose ou blanchâtre ou mauve, selon l'heure,
@@ -265,6 +266,7 @@ Ta pensée appartient à nous qui l'avons peinte
 De mille tons fondus l'un dans l'autre. Il est clair
 Que ton sort est pareil au goéland dans l'air,
 Lorsque, ne sachant plus où se poser, en butte
+A la tempête, il va de culbute en culbute.
 Mais nous, les pins, la mer, si nous t'avons versé
 Le poison sombre et doux qui rend l'âme inquiète,
 S'il est vrai que ce sont nos voix qui t'ont bercé,
@@ -281,7 +283,7 @@ Que forges-tu dans l'ombre avec tant de chaleur?
 
 O pins, douce résine où s'endort la douleur,
 Volutes de la vague, ô terrestre et marine
-Calmez, calmez ce cœur qui m'empêche d'entendre
+Sérénité, Calmez, calmez ce cœur qui m'empêche d'entendre
 Les profondes voix de la vérité!
 
 O nature, il n'est point de reproche plus tendre
@@ -350,6 +352,7 @@ Le premier sentiment qu'il eût de la Beauté.
 Je l'aimais. Que de fois, rêvant sur la terrasse
 D'un jardin ou le coude au balustre d'un pont,
 J'écoutai sa leçon de clarté qui répond
+A l'idéal de ma pensée et de ma race.
 C'est, au printemps, un soleil gris dans les nuées,
 A ciel fin comme un œil trop sensible qui cligne,
 Des colorations de pierre atténuées,
@@ -420,7 +423,7 @@ J'écarte les rideaux: eh! quoi, rien au dehors
 Que le pavé luisant et le pont noir qui semble
 Porter l'hiver brumeux d'un bord à l'autre bord?
 Pourtant, bien que mes yeux n'aient distingué personne,
-Je sais bien qu'une foule était; je soupçonne
+Je sais bien qu'une foule était; là je soupçonne
 L'humble troupeau craintif d'avoir fui mon regard.
 Les pauvres gens qu'emplit la terreur de déplaire
 Croient que leur seule vue est un manque d'égard,
@@ -465,7 +468,7 @@ Ma chambre est-elle un temple ou le palais d'un roi,
 Pour que l'humanité vienne y gémir et rampe
 Autour de la clarté qui tombe de ma lampe?
 C'est fou, voyons, ou bien c'est moi qui perds l'esprit
-Mais non. Je vivais comme un arbre qui pousse,
+Mais non. Je vivais là comme un arbre qui pousse,
 Prenant mon temps. Le soir s'étendait sa main douce
 Au-dessus du silence où mon rêve mûrit;
 Je travaillais. — Alors vous vous trompez d'adresse!
@@ -550,17 +553,16 @@ D'autres fièvres, après ses sueurs, des sueurs
 Plus tristes, ô cité, fument dans tes lueurs!
 Ta nuit de joie en tous les coins nous tend ses lèvres,
 
-[p. 50] Et plus haut que tes bruits du soir le tapage
+[p. 50] Et plus haut que tes bruits du soir va le tapage
 De notre sang. Il crie, il est trop jeune, hélas!
 Trop fou pour qu'en nos cours descende et se propage
 Le grand silence des étoiles... Vous, si las,
 N'est-ce pas que voilà, mes amis, ressurgie
 Pour les souffrances du désir votre énergie?
-
+X
 Ami, le pavé sec vibrait, la fièvre allègre
 D'un bel avril courait les boulevards...
-
-Vieille terre de la cité, durcie, aride,
+O maigre, Vieille terre de la cité, durcie, aride,
 Des tunnels, des égouts t'ont murée, et voilà
 Qu'une sève en ta nuit vient à sourdre, coula
 D'un caillou dans les veines de l'arbre et, viride,
@@ -596,13 +598,12 @@ Si l'endroit, sa chaleur, le verre où nous buvons,
 Tout est songe ou bien la vie accoutumée.
 Il est tard, on le sent, car déjà le matin
 Du jour même se perd dans un brouillard lointain.
-Les yeux sont las de trop de choses; la journée
-semble-t-il, duré plus que toute l'année.
+Les yeux sont las de trop de choses; la journée A, semble-t-il, duré plus que toute l'année.
 Quelqu'un parle, est-ce vous ou moi? cela résonne
 Comme une voix que rien ne rattache à personne.
 Et tandis que nos cours débiles sont partis
 Là-bas rejoindre un violoncelle qui pleure,
-Nos corps demeurent tristes, appesantis,
+Nos corps demeurent là tristes, appesantis,
 Sans plus bouger, sans plus s'inquiéter de l'heure...
 
 [p. 52] Mais dans la rue où le silence emplit l'espace,
@@ -714,7 +715,7 @@ Qui remplit mon oreille à cette heure, à entendre
 Que mon pas engagé dans un nouveau chemin,
 Qui s'éloigne... Être loin, être très loin, demain!
 
-Le train partir. Ombres que je vois
+Le train va partir. Ombres que je vois
 A travers la vitre embuée,
 Adieu, mes amis! Déjà votre voix
 Est lointaine et diminuée.
@@ -726,7 +727,7 @@ Tous, des clichés de ma Douleur.
 
 La locomotive a sifflé. Vos bouches
 Ouvrent des trous noirs pleins de cris.
-J'ai sans entendre. Adieu! j'ai compris
+J'ai vu sans entendre. Adieu! j'ai compris
 Qu'il est des secondes farouches.
 
 [p. 57] Adieu, mes amis! Pendant que je roule,
@@ -813,7 +814,7 @@ Fidèle, et tu les aimais!
 
 Sous le manteau de l'âtre où le tison charbonne,
 Une pauvre vieille âme bonne
-Songe à la Mort debout près de sur le seuil,
+Songe à la Mort debout près de là sur le seuil,
 Un pauvre corps songe au cercueil.
 
 L'azur brûle dehors dans la rue aveuglante,
@@ -836,12 +837,11 @@ Car, au fond de son grand fauteuil,
 Elle a cette atroce pensée
 Que son propre foyer aussi l'a repoussée.
 
-Humble face de femme âgée
-
+Humble face de femme âgée Que, détestable laboureur.
+Avec fureur Le Temps a ravagée;
 Pâles yeux remplis d'une eau trouble
 Où chaque image se dédouble,
-Tous les vivants ayant près d'eux
-
+Tous les vivants ayant près d'eux Des squelettes hideux;
 Chère main qui vas de toi-même
 Te placer à l'endroit du corps
 Où l'on croise les mains des morts
@@ -963,7 +963,7 @@ Funèbre et doux comme la cire.
 
 Lorsque je t'ai quittée à la saison dernière,
 Quand j'eus baisé ton front, ta main,
-Tu te tins debout sur le bord du chemin,
+Tu te tins là debout sur le bord du chemin,
 Droite autant que tu le pouvais, et fière.
 
 Et ta figure était effrayante au grand jour:
@@ -1002,8 +1002,8 @@ Elle vient, voilà tout, et sa main est pesante.
 
 [p. 73] Rien pour l'art, et pourtant le plus grand art, celui
 Qui, comme un éclair dans la nue,
-Fait tout pâlir quand il a lui:
-
+Fait tout pâlir quand il a lui: La vérité nue.
+IX
 J'ai retrouvé mon vieux père un peu plus voûté,
 Et ma mère et ma sœur toutes de noir vêtues,
 Et lorsque, sur le seuil, leurs trois voix se sont tues,
@@ -1012,7 +1012,7 @@ J'ai longtemps encore écouté...
 Le couvert était mis, mais, au bout de la table,
 S'arrondissait un large espace vide et seul,
 Un coin de nappe empreint d'une paix redoutable,
-Rigide et comme un linceul.
+Rigide et nu comme un linceul.
 
 Et mes yeux fouillaient l'ombre, espérant un miracle,
 Et tout mon cœur tendait vers toi d'un tel effort
@@ -1062,8 +1062,7 @@ Remontez de l'abîme, à l'occident glacé,
 Soleils de mil huit cent quarante!
 
 Fantômes, levez-vous, car cette heure où j'écris
-Apporte un miracle: ma plume
-vous redonner un frisson posthume,
+Apporte un miracle: ma plume Va vous redonner un frisson posthume,
 Vous rendre vos yeux et vos cris!
 
 [p. 76] C'est, de nouveau, l'ardeur de midi dans les rues,
@@ -1092,7 +1091,7 @@ Au moindre courant d'air,
 Annonce de loin
 Le barbier du coin;
 Mais les pannonceaux du notaire
-Sont fixes et d'un poudreux, vétuste, austère.
+Sont fixes et d'un or poudreux, vétuste, austère.
 
 [p. 77] Et Verteuil serait-il Verteuil sans son château,
 Sans la cour d'honneur pavée et fleurie,
@@ -1101,14 +1100,12 @@ Et sans l'orangerie?
 
 Les orangers étaient si beaux que l'on raconte
 — Nul ne sait à quand l'histoire remonte —
-Que de Versailles l'ordre vint,
-De couper les plus beaux: on en compta cent vingt
+Que de Versailles l'ordre vint, Du roi jaloux, De couper les plus beaux: on en compta cent vingt
 Puis nouvel ordre: tous!
 
 Et cependant, le long des murs, dans l'ombre mauve,
 S'en vient, très rouge et le front haut,
-L'intendant de monsieur de La Rochefoucauld:
-
+L'intendant de monsieur de La Rochefoucauld: Une poule se sauve.
 Puis voici le commis-voyageur d'autrefois,
 A cheval, avec sa valise en croupe,
 Qui, mettant pied à terre, entre manger la soupe
@@ -1120,15 +1117,14 @@ Cette musiquette qui grince
 Et chante les amours?
 
 [p. 78] Que sa gaîté légère est pâlotte! on dirait
-L'éclair d'un vin clairet
-D'un vin extrêmement vieux qui se décompose.
+L'éclair d'un vin clairet A peine rose, D'un vin extrêmement vieux qui se décompose.
 
 O crincrin du ménétrier, mon trisaïeul,
 Comme ton méchant rire,
 Quand il s'est bien moqué des larmes qu'il me tire,
 Me laisse ensuite exilé, seul!
 
-Et pourtant, aigre voix,
+Et pourtant, aigre voix, Violon villageois
 De mon ancêtre,
 Je t'ai compris, peut-être!
 
@@ -1187,8 +1183,7 @@ Quelque femme peu savante
 Aura pris sur ses genoux
 Bébé qui rit sans comprendre.
 Le cercle sera choisi
-Car tous auront l'âme tendre.
-
+Car tous auront l'âme tendre. Et maintenant, allons-y!
 Battons des mains en cadence
 Pour accompagner la danse.
 
@@ -1211,25 +1206,25 @@ Dans l'auge de bois taillée
 A même un tronc de bouleau,
 La bonne femme égayée
 Verse l'eau.
-
+La paupière écarquillée,
+Le visage épanoui,
 Dans la savonneuse mousse
 Tiède et douce
 L'enfant rose est enfoui.
 
 Comme un soupir de colombe
 Sort du mignon cou gonflé,
-Le gros ventre se bombe
-
+Le gros ventre nu se bombe Tout musclé.
 Bébé s'agite: il attrape
-Qui résonne en quelque endroit;
+Une tape Qui résonne en quelque endroit;
 C'est afin qu'il n'ait pas froid.
 
 [p. 82] Puis un silence! la douche
-Le souffle au bord de la bouche
+Interrompt Le souffle au bord de la bouche
 Et resserre le dos rond.
 
 L'eau semble une sœur câline
-Sur un petit frère, et joue
+Qui s'incline Sur un petit frère, et joue
 A lui chatouiller la joue,
 A le baiser dans l'oreille.
 
@@ -1288,8 +1283,7 @@ Et la brise renchérit
 Sur sa douceur coutumière;
 Dans sa barbe de lumière
 L'azur floconneux sourit.
-Tout se transforme, tout cède
-Il n'est plus de chose laide,
+Tout se transforme, tout cède Au minuscule enchanteur Il n'est plus de chose laide,
 Il n'est plus d'espoir menteur!
 Une poule vient, picore,
 Se redresse, pique encore,
@@ -1320,7 +1314,7 @@ Frissonne, attristé soudain.
 
 Une voix qui chantonne, à midi, en été,
 Dans l'ombre d'une chambre,
-Un pied qui s'agite, et le corps qui se cambre
+Un pied nu qui s'agite, et le corps qui se cambre
 D'un petit entêté;
 
 Une voix qui se fâche et rit de sa colère,
@@ -1333,7 +1327,7 @@ Douloureuse au soleil torride,
 Avec ses cailloux blancs et ses buissons brûlés,
 Et, par dessus, l'azur sans ride.
 
-Ma femme, mon enfant, vous êtes blottis,
+Ma femme, mon enfant, vous êtes là blottis,
 Le silence ému vous écoute,
 Le miroir prend plaisir à vos gestes gentils,
 Mais ce n'est qu'une halte au bord de la route.
@@ -1342,7 +1336,9 @@ Mais ce n'est qu'une halte au bord de la route.
 Où tous trois, la main dans la main,
 Nous sortirons sur le chemin:
 Moi, le plus fort, entre vous deux,
-Tirant l'enfant contre le vent;
+La poitrine en avant.
+Bravant
+Le destin hasardeux, Tirant l'enfant contre le vent;
 Et toi, ma femme, à ma hauteur,
 Allongeant le pas, délivrée
 De toute pesanteur,
@@ -1364,7 +1360,8 @@ Même il pleuvait dans le beau ciel de France.
 Une si fine pluie! une poussière d'eau
 Qui partout filtrait d'invisibles nues,
 Et, distinctes à peine à travers ce rideau,
-Des terres qui me semblaient inconnues...
+Des terres qui me semblaient inconnues... v;
+La vitre du wagon ruisselait: je n'ai su m
 Qu'étudier longtemps ces gouttes pâles,
 Tandis que, dans mon cœur humilié, déçu,
 L'ombre se glissait avec de longs râles.
@@ -1400,8 +1397,7 @@ Taquine l'enfant que son sein nourrit,
 Se penche sur lui, le baise et caquette,
 Et le fait sauter au soleil, et rit,
 O Patrie, ainsi m'as-tu retenu,
-Ce matin-là, longtemps sur ton bras!
-
+Ce matin-là, longtemps sur ton bras! nu!
 Nancy, murs ornés parmi des verdures,
 Nation qui fais un bruit de volière,
 Frivole, dit-on, plutôt familière,
@@ -1419,7 +1415,7 @@ Et d'innombrables toits dont chaque tuile abrite
 Un espoir accouru de très loin, comme si,
 Dans ce coin d'univers, de fumée obscurci,
 Toute une humanité nomade, haletante,
-Ayant établi son camp,
+Ayant établi là son camp,
 Y vivait dans le rêve absurde et dans l'attente
 D'un bonheur promis pour on ne sait quand;
 
@@ -1428,14 +1424,13 @@ Débrouillent et dénouent;
 A travers des signaux brillants comme les fleurs
 D'une fusée épanouie,
 Des croisements de trains hurleurs,
-Une gare aussitôt que vue évanouie;
-Mille sentiments divers,
+Une gare aussitôt que vue évanouie; A travers Mille sentiments divers,
 Si bousculés qu'on a peine,
 Dans le vent qui les entraîne
 Et les sème
 Comme de la poudre aux yeux,
 A bien distinguer soi-même,
-L'insensé d'avec le sage
+Au passage. L'insensé d'avec le sage
 Et le triste du joyeux;
 
 A travers tout ce qui clame,
@@ -1445,17 +1440,15 @@ Aux tourbillons de notre âme;
 
 [p. 95] Courir, s'élancer dans tous les combats,
 Courir et, pour prix de la course,
-Oh! boire, boire à cette source
-
+Oh! boire, boire à cette source De lumière, là-bas.
 Au foyer de toutes les fièvres
 Courir, et, le front en sueur,
-Embrasser, baiser sur les lèvres
-
+Embrasser, baiser sur les lèvres Cette lueur!
 Oh! sans doute, pour qu'elle monte
 Dans les noirs nuages si haut,
 Il faut qu'ici chauffent les fours
 Où s'opérera la refonte
-
+Des anciens jours!
 Il faut qu'ici soit engagée,
 Dans ce champ clos élu de Dieu,
 Une partie âpre, enragée,
@@ -1475,14 +1468,14 @@ L'Enfer a quelque succursale.
 Sur ce bûcher,
 Avec les autres cœurs en tas!
 Faites que j'aie une cellule —
-Dans le gigantesque rucher.
+Un galetas Dans le gigantesque rucher.
 
 Encore que tout bonnement
 J'apporte dans l'immense ville
 Quel tribut? le bourdonnement
 De l'abeille inutile,
 Vous qui m'aimez, qui sans mentir
-Ne me laissez pas repartir:
+Souvent les dites, Ne me laissez pas repartir:
 Au prix de mon exil mes plaintes sont petites!
 
 Et j'ai revu Paris. De la gare à l'hôtel
@@ -1505,12 +1498,9 @@ Paraissaient méditer, car, derrière les murs,
 Le sort remis, les lendemains meilleurs, plus mûrs,
 Hantaient dans leur sommeil des milliers de paupières.
 
-Paris gronde, Paris
-
+Paris gronde, Paris Gomme autrefois!
 D'un triangle gris
-Entre les toits
-Et, du pavé qu'on ne voit pas,
-Comme d'une tombe,
+Entre les toits Le brouillard tombe, Et, du pavé qu'on ne voit pas, En bas, Comme d'une tombe,
 Une chanson de pauvre monte.
 
 Quelle heure passée
@@ -1520,19 +1510,16 @@ De ma pensée?
 
 [p. 98] Tout mon cœur s'arcboute
 Pour barrer la route,
-Mais elle, plus forte,
-Comme avec pitié
-
-O douceur qui raille!
+Mais elle, plus forte, Horriblement douce, Comme avec pitié Pousse...
+O douceur qui raille! La porte à moitié
+Bâille,
 Et la mauvaise heure
 Entre dans ma demeure...
 
 Un doigt sur la bouche,
 Elle vient s'asseoir
-Au bord de ma couche,
-Et quand Paris éteint
-Sur ma vitre blafarde
-Longtemps, longuement elle me regarde.
+Au bord de ma couche, Le soir, Et quand Paris éteint
+Sur ma vitre blafarde Son murmure lointain, Longtemps, longuement elle me regarde.
 
 Lorsque mon cœur cherchait un abri près du vôtre,
 Que nous vaguions, tous deux, dans Paris endormi,
@@ -1578,32 +1565,28 @@ Se plaisent au moelleux de la lumière jaune,
 Qui dore gravement la Beauté dans son lit
 Et met tant de douceur sur la page qu'on lit.
 
-Qui n'a pas Paris en avril, à midi,
+Qui n'a pas vu Paris en avril, à midi,
 Quand, d'un joli geste hardi,
 Rejetant le manteau fourré qui l'emmitouffle,
 La Beauté livre au vent qui souffle
 Son cou de linot étourdi;
 
-Qui n'a pas entendu le fifre
-Quand, d'un doigt frileux encore, il déchiffre,
-Sur le banc mouillé d'un jardin,
-Où s'attarde un dernier frisson d'hiver;
+Qui n'a pas entendu le fifre Du faune citadin, Quand, d'un doigt frileux encore, il déchiffre,
+Sur le banc mouillé d'un jardin, Son premier air Où s'attarde un dernier frisson d'hiver;
 
 [p. 101] Qui n'a pas respiré cette minute aiguë
 Comme la jeune feuille,
 Où dans l'amour survit une enfance ambiguë,
 Virginité de l'an qu'on cueille;
 
-Qui n'a pas les toits du Louvre,
+Qui n'a pas vu les toits du Louvre,
 Quand, par les clairs matins, ils font,
 Sous le tendre azur qui les couvre,
 Un bloc d'un azur plus profond;
 
 Alors l'aiguille d'or
-De la Sainte-Chapelle
-Clouant au sol Paris vermeil,
-Un trait planté par le soleil,
-
+De la Sainte-Chapelle Rappelle, Clouant au sol Paris vermeil,
+Un trait planté par le soleil, Qui vibre encor;
 D'un pont comme d'une avant-scène
 L'œil suit la courbe de la Seine,
 Au loin, dans un brouillard si bleu
@@ -1658,7 +1641,7 @@ Où mon cœur exilé souvent en rêve passe,
 Et ce radeau sur l'infini, c'est un trottoir.
 Au coin d'un vieux café dont la tente, le soir,
 S'enfle comme une voile au vent de la rivière,
-Il commence, et de monte vers la lumière.
+Il commence, et de là monte vers la lumière.
 Que de fois, voyageant en pays étranger,
 L'ai-je aperçu de loin comme une étroite plaine
 Qui suit le mouvement de la planète, et penche,
@@ -1698,8 +1681,7 @@ Qui pour le malheureux est un suprême asile.
 
 [p. 105] Sous un filet d'eau fine
 Où la lumière est prise,
-D'un bleu si nuancé qu'elle semble un peu grise,
-
+D'un bleu si nuancé qu'elle semble un peu grise, Le gazon se devine.
 Le ciel s'y mire dans la perle
 Qui tremble; un passage de merle
 Tire un long trait noir sur la mousse;
@@ -1726,7 +1708,7 @@ D'un vieil épicurien:
 L'eau s'écoule dans la vasque,
 Tout dans rien.
 
-je m'assieds, j'écoute
+je m'assieds, là j'écoute
 Les conseils de Paris double:
 Jouence de flûte et vieillard.
 O sons légers! mon cœur se trouble.
@@ -1737,12 +1719,12 @@ Ne m'interrogez pas. Que sais-je
 Du juste ou de l'injuste, moi?
 Là-bas c'était l'exil, l'interminable neige,
 Et voici Paris. Quel émoi!
-Sous un filet d'eau fine
-Je n'ai pour horizon
+Sous un filet d'eau fine Le gazon se devine... Je n'ai pour horizon
 Que ce coin de gazon.
 
 Il pleut sur la Marne! il pleut sur les îles!
 C'est pour le bonheur des feuilles dociles!
+Chacune se dilate
 Et se fait plate, plate...
 
 [p. 107] Chacune semble un petit miroir noir
@@ -1775,7 +1757,7 @@ Comme ces ouvriers qui désertent l'ouvrage
 Pour écouter chanter le vent.
 
 Étaient-ce les flambeaux des anciennes fêtes
-Qui, rallumés, doraient d'un pâli les faîtes
+Qui, rallumés, doraient d'un or pâli les faîtes
 De ces vieux marronniers?
 Et ce rideau bleuâtre était-ce un peu de brume,
 Ou le soudain silence atroce et lourd qui fume
@@ -1852,8 +1834,7 @@ Veille avec le Seigneur sous la voûte éternelle.
 
 Du moins jamais mon cœur n'a-t-il blasphémer,
 Jamais n'a-t-il connu l'envie.
-Je n'ai pas attendu d'être heureux pour aimer
-
+Je n'ai pas attendu d'être heureux pour aimer La vie.
 Les pauvres m'ont appris qu'à côté de la mort
 Il n'est peine qui ne soit douce,
 Et, lorsque je me plains, chaque cri que je pousse
@@ -1861,11 +1842,10 @@ Est suivi d'un remord.
 
 De bonne heure, Paris a bercé ma souffrance
 Dans la sienne où chante l'espoir,
-Et j'ai dans les pas de la foule, le soir,
+Et j'ai vu dans les pas de la foule, le soir,
 Une marche à la délivrance.
 
-[p. 112] Je regarde monter sur le versant des cieux
-La pluie et les orages;
+[p. 112] Je regarde monter sur le versant des cieux Des escadrons silencieux La pluie et les orages;
 La ville en bas reluit sombre et toute trempée,
 Et chaque tour dresse une épée
 Dans les nuages.
@@ -1878,10 +1858,10 @@ Bordant des perspectives droites,
 Et le fleuve en travers.
 
 Lueur d'acier dans le jour faux,
+La Seine courbe
 Semble une faulx
 Que tiendraient d'invisibles mains
-Fauchant la tourbe
-
+Fauchant la tourbe Des humains.
 L'ombre approche, et Paris est pris
 Sous un immense réseau gris;
 On dirait un grand tas de bois mouillé qui fume
@@ -1898,8 +1878,7 @@ O vaisseau de Paris courbé dans la tempête,
 Toujours dédaignant l'eau calme du port,
 Comme tu bondis, comme tu fais tête
 Aux trahisons du sort!
-
-Laisse-moi m'accrocher
+O sublime navire. Laisse-moi m'accrocher
 A ton haut bord qui vire
 En frisant le rocher!
 
@@ -1965,7 +1944,7 @@ Le sort jeté, la partie engagée, la face de la vie brutalement retournée!
 
 [p. 122] Qu'un jour — un jour qui n'est pas loin, peut-être — cette rude voix pathétique puisse faire refluer depuis la frontière les nappes d'azur paisible étalées sur la France, comprenez donc que c'est cela, c'est le sentiment de cette menace qui donne à l'entour des soldats une expression sévère, concentrée, fatale, au plus riant tableau.
 
-Je vois, du tertre où je suis assis, l'horizon tendu comme une chaîne entre les faisceaux alignés: ne dirait-on pas qu'il s'appuie sur les trépieds des fusils, comme si, à l'approche d'un danger, le profil de ces plaines cherchait sa défense?
+Je vois, du tertre où je suis assis, l'horizon tendu comme une chaîne entre les faisceaux alignés: ne dirait-on pas qu'il s'appuie sur les trépieds des fusils, comme si, à l'approche d'un danger, le profil de ces plaines cherchait là sa défense?
 
 Le mur de pierres sèches en avant du village prend tout à coup un air renfrogné, défiant!
 
@@ -1991,7 +1970,7 @@ Qui maintenant, hélas! n'est plus,
 Un vrai ancien qui m'a reçu
 A son foyer et dans son cœur.
 
-C'était bien le sel meilleur,
+C'était bien le sel le meilleur,
 Un soleil piquant à Moscou,
 Notre midi, entendons-nous;
 Le fin midi, classique et clair;
@@ -2007,7 +1986,7 @@ Cette jeunesse en cheveux gris,
 Cet humanisme et cet esprit.
 
 Ami qui dors là-bas au cimetière étranger,
-Toi qui longtemps as ton pays comme on voit
+Toi qui longtemps as vu ton pays comme on voit
 Par-dessus un grand mur le faîte aigu d'un toit
 Et un bel arbre en fleurs, le plus haut du verger,
 Grâce à toi j'ai connu la douceur des minutes
@@ -2025,17 +2004,16 @@ Elle fait le geste respectable
 De poser le pain sur la table.
 
 Témoin l'honnêteté de Paris,
-Sans effort, sans parti pris,
+Sans effort, sans dur parti pris,
 Aussi facile qu'un sourire.
 — Marguerite, je vous admire,
 
 [p. 125] J'admire en vous tout un passé
 De vaillance aimable et polie,
 Cet instinct d'un cœur bien placé
-Qui, mieux qu'un principe, vous lie
-Vous le bon sens de la maison,
+Qui, mieux qu'un principe, vous lie Au devoir et à la raison, Vous le bon sens de la maison,
 La vertu qui n'a rien d'austère
-Mais son train au jour le jour,
+Mais va son train au jour le jour,
 Vertu du peuple de la terre
 Le plus indulgent à l'amour.
 
@@ -2062,8 +2040,7 @@ Venez, amour qu'on nous envie,
 Manière à nous très sensuelle
 D'accoler la vie,
 Notre amour d'âme et de chair belle
-Où tout se mêle
-Notre amour profond!
+Où tout se mêle Et se confond, Notre amour profond!
 
 Notre amour, avec tout ce qui,
 Greffé sur lui, fleurit par lui:
@@ -2084,16 +2061,17 @@ Notre amour, sous un ton badin
 Cachant parfois des pleurs de rage,
 Venez nous donner du courage.
 
-[p. 127] Notre amour qui toujours fut
-Notre amour qui toujours mêla
+[p. 127] Notre amour qui toujours fut là
+Au moment grave, Notre amour qui toujours mêla
 L'heure du berger,
 L'heure du danger,
 Venez, notre amour qui rend brave.
 
 Venez, amour, tout voile ôté,
-Qui sur l'Olympe était si à l'aise;
+Svelte beauté,
+Vénus française, Qui sur l'Olympe était si à l'aise;
 Venez tout nu, cher corps doré,
-Le divin est seul secret,
+Le nu divin est seul secret,
 Seul pur aussi,
 Venez ainsi
 Que, dans le marbre et dans la pierre,
@@ -2115,8 +2093,7 @@ Bonheur et souci infini.
 
 Trois ans, et déjà il abuse, il flaire
 Sous les mots grondeurs ma faiblesse immense,
-Et saisit l'instant où dans la colère
-
+Et saisit l'instant où dans la colère Le pardon commence.
 On dirait qu'il me nargue et lit sur mon visage
 L'amour craintif que j'ai pour lui,
 Et quand, pour en finir, il promet d'être sage,

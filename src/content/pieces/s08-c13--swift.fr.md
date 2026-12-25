@@ -351,8 +351,7 @@ Vanessa n'avait pas vingt ans, Swift en avait déjà
 plus de quarante, quand leurs destinées se croisèrent.
 Cette différence d'âge contribua probablement à aveugler
 Swift sur les dangers de leur intimité. Il ouvrit les
-yeux peu de temps avant son retour à Dublin en 1713,
-quand Vanessa lui avoua son amour. Son secret lui
+yeux peu de temps avant son retour à Dublin en 1713, 13, quand Vanessa lui avoua son amour. Son secret lui
 échappa lorsqu'elle apprit qu'il allait partir. Elle espérait que Swift l''épouserait. Elle ignorait qu'une autre
 avait sur lui des droits plus anciens et plus sacrés que
 les siens. Une sorte de pudeur portait toujours Swift à
@@ -643,7 +642,9 @@ balai »
 
 Te AMIE LE RAR Et CNRS
 
-[p. 61] Avant de s'abîmer définitivement dans la misanthropie, Swift devait encore accomplir une grande œuvre.
+[p. 61] CHAPITRE IV
+
+Avant de s'abîmer définitivement dans la misanthropie, Swift devait encore accomplir une grande œuvre.
 
 Les années de lutte politique l'avaient laissé complètement désabusé, mais n'avaient pas épuisé l'énorme PAUL
 réserve d'activité qui fermentait en lui. La chute du
@@ -719,7 +720,7 @@ du Conseil le droit pendant trois ans d'emprisonner
 pour trois mois tous ceux qu'ils voudront, sans jugement
 et sans interrogatoire et j'espère être des premiers à
 voir la loi exécutée contre ma personne. » (18 Avril
-En 1719, il dit: « Je suis plus vieux de six ans et
+En 1719, 19, il dit: « Je suis plus vieux de six ans et
 plus abêti de vingt ans. » (1 six years' older and
 twenty years' duller.) Mots ironiques, arrachés par
 l'impatience d'agir et l'ennui, non par la conscience
@@ -807,7 +808,7 @@ classe à la résistance et emploie les arguments les
 mieux faits pour les toucher. (1)
 Dublin fut bientôt en rumeur et l'agitation gagna la
 
-ou (On doing good) un de ces sermons qui, suivant sa
+province. A Saint-Patrick, Swift prêchait contre Wood (On doing good) un de ces sermons qui, suivant sa
 propre expression, « étaient des pamphlets ». Les deux
 
 chambres irlandaises demandèrent à la Couronne le
@@ -831,7 +832,7 @@ quatre, menacera de battre le boucher ou le cabaretier, ou prendra les marchandi
 Dans ce cas et dans les Cas analogues, le boutiquier ou le débitant de viande, ou toute autre marchandise, n'a pas d'autre chose
 à faire que de demander dix fois le prix de sa marchandise, sion
 
-; veut le payer en monnaie de Wood,— par exemple vingt pence de
+; on veut le payer en monnaie de Wood,— par exemple vingt pence de
 cette monnaie pour un quart d'ale, — et ainsi dans toutes les autres
 choses, et ne jamais lâcher sa marchandise qu'il ne tienne de
 l'argent. »
@@ -1038,7 +1039,7 @@ avec lequel il'avait toujours évité de donner prise à la
 malignité publique. On comprend aussi que dans ce
 moment tragique, il ait voulu écarter à tout prix les
 commentaires indiscrets que son orgueil et sa réserve
-naturelle lui faisaient en tout temps redouter presque
+naturelle lui faisaient en tout temps redouter presque maladivement.
 
 Au moment de partir, il dit encore: « Je m'attends à
 
@@ -1595,13 +1596,15 @@ ci-dessous soient inscrits sur sa tombe, Aute
 
 rected with notes Thomas Sheridan.: NE
 
-[p. 95] The works Jonathan Swift, with notes and life of-the
+[p. 95] Ouvrages consultés
+
+The works Jonathan Swift, with notes and life of-the
 
 The prose works and letters, edited T. Scott. — 1897. ‘ri
 
 English Humourists, Thackeray.
 
-La vie et les œuvres du Dr. Swift, par Prévost-Paradol. ne
+La vie et les œuvres du Dr. Swift, par Prévost-Paradol. 1856. Life of Swift, by H. Craik. Life of Swift, by J. Forster.
 
 Œuvres de Swift
 
@@ -1635,7 +1638,12 @@ A Proposal for the universal Use Irish Manufactures. Vie
 Public. — 1729. :
 A on that all the Ladies and Women Ireland
 On giving Badges the Poor... etc.
-On the Causes the wretched Condition Ireland.: Un
+
+III. — Sermons
+
+On the Causes the wretched Condition Ireland.: On sleeping in Church.
+On doing Good... etc..
+IV. — Religious Tracts
 Thoughts on Religion.
 Further Thoughts on Religion. à
 Tracts on the Test Act.

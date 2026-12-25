@@ -30,7 +30,8 @@ GEORGES SOREL. — Essai sur l'Église et l'État,
 octobre 1901. Charles Guieysse. — Les Universités populaires
 et le mouvement ouvrier 1 franc
 Les cahiers ont publié dans leur deuxième série
-É de village, un roman 3 francs
+É de village, un roman 3 francs 00
+
 Dans ses deux premiers numéros hebdomadaires le
 nouveau Mouvement Socialiste a publié de M. Maxime
 Leroy une étude: Propriété individuelle et le Code -
@@ -46,7 +47,7 @@ Bailey que tous les honnêtes gens attendaient. a
 René Salomé a commencé à envoyer de la copie à
 Jean-Pierre.
 
-Nous avons publié dans le cahier de la
+Nous avons publié dans le cinquième cahier de la
 troisième série, quatrième page de la couverture, le
 choix de livresque Jean-Pierre avait fait cette année
 pour les étrennes. Jean-Pierre a dans son numéro 3, du
@@ -98,9 +99,10 @@ und Jan Murillo Walleau
 
 Du même auteur, en vente à la librairie des cahiers
 Le Miroir des Légendes, 1892. — Lemerre, chez
-P.-V. Stock, un volume 3 francs
+P.-V. Stock, un volume 3 francs 50
 L'Antisémitisme, son histoire et ses causes, 1894.
-— Chailley, chez P.-V. Stock, un volume 3 francs
+— Chailley, chez P.-V. Stock, un volume 3 francs 50
+
 Figures contemporaines, 1895. — Perrin, un volume
 Les Porteurs de Torches, 1897. — Colin, un volume
 
@@ -112,7 +114,8 @@ actes, 1888. — Camille Dalou, chez Stock, un volume
 Du méme auteur de
 LUTION, mars 1895. — Réimprimé chez Stock, une bro- Duc
 GONTRE L'ANTISÉMITISME. — Histoire d'une polémique,
-1896. — Stock, une brochure o franc)
+1896. — Stock, une brochure o franc) 50
+
 HISTOIRE DES DOCTRINES RÉVOLUTIONNAIRES. — Leçon
 d'ouverture faite le 16 décembre 1895 au Collège libre des
 Sciences sociales, extrait du Devenir Social, numéro de
@@ -134,7 +137,10 @@ DU - Gustave Bridier, A. de Rougemont, Paul Moriaud, à Ne Ed. de Marneffe, Walt
 Du même auteur en préparation
 
 pour les Cahiers de la Quinzaine
-À La Superstition chrétienne du meurtre rituel
+
+Sionisme et Assimilation
+
+en librairie Le Fumier de Job, un volume À La Superstition chrétienne du meurtre rituel
 Une histoire économique des Juifs
 Un des tout prochains cahiers sera du même auteur L'Oppression des Juifs dans l'Europe orientale. - LES JUIFS EN RUSSIE. A va
 L'Oppression des Juifs dans l'Europe orientale —
@@ -273,8 +279,7 @@ des colonies israélites s'étaient établies sur les bords
 de la mer Noire, quelques individus purent venir
 jusqu'au Danube, de même qu'il en vint au huitième
 siècle, après la conversion des Khazares. Sous la domination des princes galiciens, les anciennes villes de
-Berlad et de Galatz accueillirent des Juifs, mais il
-cut une pénétration réelle qu'au treizième siècle, sous
+Berlad et de Galatz accueillirent des Juifs, mais il n'y cut une pénétration réelle qu'au treizième siècle, sous
 le règne de Radu Negru (Rodolphe le Noir), et surtout
 au quatorzième siècle, sous Vladislav Basarab, lorsque
 les Juifs, chassés de Hongrie par Louis le Grand, se
@@ -390,8 +395,7 @@ industriels et les artisans étaient presque uniquement
 Juifs. Les Serbes, les Bulgares et les Hongrois étaient
 surtout en Valachie, les Juifs, en Moldavie.
 Pendant le protectorat russe, l'état économique ne
-changea guère. Si le Règlement Organique, en
-établit une organisation judiciaire, une comptabilité
+changea guère. Si le Règlement Organique, en 1831, établit une organisation judiciaire, une comptabilité
 régulière, et créa à peu près l'instruction publique, il
 ne modifia pas la constitution oligarchique du pays;
 les impôts continuèrent à ne frapper que les paysans,
@@ -439,9 +443,8 @@ propriété des emplacements dont ils ont la possession. En aucun
 cas, la quantité de terrain qui devient la propriété des paysans ne
 pourra dépasser les deux tiers de la terre sur laquelle ils sont établis.
 Auront la faculté de se transporter sur les terres de l'État les plus
-proches: Les paysans qui habitent une terre dont les deux tiers
-ne suffisent pas à donner à chacun l'étendue déterminée par la loi
-les hommes mariés qui ne possèdent pas l'étendue de terrain
+proches: a) Les paysans qui habitent une terre dont les deux tiers
+ne suffisent pas à donner à chacun l'étendue déterminée par la loi b) les hommes mariés qui ne possèdent pas l'étendue de terrain
 déterminée par la loi... Sont à jamais supprimés en Roumanie la
 corvée, la dîme, le transport gratuit au compte du propriétaire, le
 transport du bois à brûler, et toutes charges ou redevances, soit en
@@ -848,9 +851,7 @@ Juifs qui sont nés dans le pays — notamment si leurs
 
 parents eux-mêmes y sont déjà nés — et qui n'ont
 
-jamais joui d'une protection étrangère. Cela aux conditions suivantes: Accomplir le service militaire;
-
-Payer l'impôt personnel; c) Avoir fréquenté une
+jamais joui d'une protection étrangère. Cela aux conditions suivantes: a) Accomplir le service militaire; b) Payer l'impôt personnel; c) Avoir fréquenté une
 
 école roumaine; d) Exercer un métier dans le pays, etc.
 
@@ -893,11 +894,11 @@ catégories de Juifs
 1° Ceux qui avaient satisfait à la loi militaire et servi
 sous les drapeaux
 ; 2° Ceux qui avaient acquis des grades académiques
-en Roumanie et suivi les cinq premières classes d'un à
+en Roumanie et suivi les cinq premières classes d'un lycée roumain
 3° Ceux qui avaient fait des donations à l'État, aux
 institutions de bienfaisance ou d'éducation;
-Ceux qui avaient publié un ouvrage en langue
-5° Ceux qui avaient fondé des fabriques, excepté des
+
+4° Ceux qui avaient publié un ouvrage en langue roumaine 5° Ceux qui avaient fondé des fabriques, excepté des
 distilleries
 6° Les propriétaires fonciers urbains ayant un revenu
 — d'au moins cent ducats et les commerçants et industriels
@@ -958,14 +959,15 @@ naturalisation portant indication du capital qu'il 7208)
 
 [p. 42] possède, de la profession qu'il exerce et de sa volonté.
 d'établir son domicile en Roumanie.
-À dater de cette demande, il élira domicile pendant dix ans dans le pays et prouvera par ses actes
+
+b) À dater de cette demande, il élira domicile pendant dix ans dans le pays et prouvera par ses actes
 qu'il lui est utile.
 $2. — Peuvent être dispensés du stage
 : a) Ceux qui auront introduit en Roumanie des industries ou des inventions utiles, ceux qui auront des
 talents distingués, ou ceux qui auront fondé dans le pays
 de grands établissements de commerce et d'industrie.
 
-Ceux qui, nés et élevés en Roumanie de parents y
+b) Ceux qui, nés et élevés en Roumanie de parents y
 étant établis, n'ont jamais joui, non plus que leurs
 parents, d'une protection étrangère.
 
@@ -979,7 +981,8 @@ lequel les étrangers pourront établir leur domicile en À
 Les droits acquis jusqu'à ce jour sont respectés.
 
 Les conventions internationales existantes resteront
-en vigueur avec toutes les clauses et délais qui y sont
+en vigueur avec toutes les clauses et délais qui y sont stipulés.
+
 Pour donner à l'Europe la mesure de sa sincérité, la
 : Avec ce système et son application étroite — et c'est ce mode -
 É d'application que l'on a toujours fait aux Juifs — un homme peut
@@ -1136,8 +1139,7 @@ on en comptait 15 °/,dans les écoles primaires urbaines,
 et dans quelques localités 30, 40, 50, 70 et même 75 à
 4 de la totalité des écoliers.
 A cette époque, la tactique changea. On se demanda
-2 comment on pourrait, avant peu, représenter raisonnablement comme étrangers 260.000 individus qui ne
-d'autre langue, d'autres mœurs, d'autres
+2 comment on pourrait, avant peu, représenter raisonnablement comme étrangers 260.000 individus qui ne connaîtraient d'autre langue, d'autres mœurs, d'autres
 coutumes que les coutumes, les mœurs et la langue
 roumaines. La presse commença à protester. Jadis
 elle reprochait aux Juifs leurs instincts séparatistes
@@ -1208,7 +1210,7 @@ lourdes leur étaient imposées. (1) Quelle en fut la conséquence? En 1896-1897
 Pour les études de médecine, par exemple, la taxe est de
 trois cent soixante francs par an.
 
-[p. 51] Déjà la loi du avril 1893 avait exclu les Juifs des
+[p. 51] Déjà la loi du 9/21 avril 1893 avait exclu les Juifs des
 écoles professionnelles. Dans les écoles forestières, les ne.
 : étrangers n'étaient plus admis, comme auditeurs, qu'avec l'autorisation du ministre, toujours refusée aux
 Juifs. Dans les écoles d'arts et métiers, les étrangers Ne
@@ -1382,7 +1384,9 @@ rouerie politique, et le gouvernement s'efforça d'arrêter
 
 les troubles. Il estimait, et avec raison, que l'œuvre …
 
-) Les quatre cinquièmes des Juifs roumains sont artisans,
+)
+
+(1) Les quatre cinquièmes des Juifs roumains sont artisans,
 sans travail, ou pauvres vivant de la charité publique.
 
 (2) C'est en 1882 que M. Bratiano l'imagina.
@@ -1426,7 +1430,7 @@ fonctions publiques, les Juifs n'y ont pas accès. Ils ne
 peuvent entrer dans les chemins de fer depuis que
 l'État les a rachetés. Ils ne peuvent pas davantage obtenir un emploi dans l'administration des tabacs. La loi
 de 1872 et celle de 1879 sur le monopole, complétées par
-les dispositions de et de 1887, exigent en effet que
+les dispositions de 1881 et de 1887, exigent en effet que
 les fonctionnaires de la régie soient roumains: employés, entrepreneurs ou simples débitants.
 Trop de carrières restaient cependant ouvertes, carrières dans lesquelles le bourgeois roumain redoutait
 l'activité juive; il fallait les fermer, ou les rendre d'abord
@@ -1556,7 +1560,7 @@ comme s'il s'agissait d'un flagrant délit; ils sont ensuite menés sous
 escorte devant le juge de paix: celui-ci les condamne séance tenante,
 et c'est toujours séance tenante qu'il transforme l'amende en prison,
 sans même s'enquérir s'ils peuvent la payer. »
-(2) « J'estime que le nombre de vingt mille est au-dessous de la
+(2) « 4 J'estime que le nombre de vingt mille est au-dessous de la
 vérité », avait dit M. Poni au Sénat lors de la discussion de la loi.
 
 [p. 63] pleine rue ou dans leurs taudis. Les antisémites
@@ -1580,7 +1584,8 @@ l'industrie (du 24 mai 1885), qui accordait des privilèges
 mille francs ou exigeant l'emploi journalier de vingts cinq ouvriers au moins ». La loi ne pouvait exclure
 les capitalistes étrangers ou juifs des avantages conférés, car c'eût été aller à l'encontre du but poursuivi,
 mais elle stipulait que: « cinq ans après la fondation
-d'une fabrique, les deux tiers des ouvriers devraient
+d'une fabrique, les deux tiers des ouvriers devraient être Roumains ».
+
 De même, d'après la loi sur-les concessions de chemins de fer, obligeant le concessionnaire à employer
 
 [p. 64] d'employés roumains, on donna en régie et non
@@ -1611,8 +1616,7 @@ présentés, celui notamment de M. Filipesco, ministre du
 commerce, de l'industrie et de l'agriculture dans le
 cabinet conservateur de M. Carp, dont le but est de
 
-[p. 65] réorganiser le système corporatif. Il classe pour cela les
-et métiers libres, et il subordonne leur exercice à
+[p. 65] réorganiser le système corporatif. Il classe pour cela les métiers en: métiers réglementés, métiers autorisés, et métiers libres, et il subordonne leur exercice à
 l'obtention soit du livret de libre pratique, soit d'une inscription corporative, délivrés et accordés de telle sorte
 que les étrangers et les Juifs ne puissent y prétendre.
 L'adoption d'une semblable législation est maintenant
@@ -1846,6 +1850,8 @@ des Roumains qui ont toujours nié les expulsions en
 masse et les scènes navrantes et désolantes qu'elles ont
 provoquées, mais encore à l'incrédulité des personnes
 
+(1) Séances des 7 cl Il mars 1898.
+
 (2) E. Sincerus, Les Juifs en Roumanie, pages 178-179.
 
 [p. 73] bienveillantes pour le judaïsme, qui croiraient à une
@@ -1935,7 +1941,7 @@ et l'officier de l'état civil alla jusqu'à s'opposer à l'inhu-
 (1) Les loteries de toute nature sont interdites en Roumanie, sauf
 les loteries « d'objets mobiliers en vue d'une œuvre de bienfaisance
 ou pour l'encouragement des arts », qui peuvent être autorisées par
-le gouvernement. Or, les autorisations sont systématiquement refusées aux Juifs, quine les ont demandées que pour se procurer les
+le gouvernement. Or, les autorisations sont systématiquement refusées aux Juifs, qui ne les ont demandées que pour se procurer les
 ressources nécessaires à l'entretien de leurs écoles et à la fondation
 d'écoles nouvelles. Mais on les oblige à prendre des billets pour
 bâtir une cathédrale.
@@ -2122,16 +2128,22 @@ roumaine aux mains des Roumains
 roumain par les Roumains et la diminution de l'influence
 financière que les Juifs ont acquise
 ; d) La lutte contre l'usure juive et la spéculation
-dans toutes les branches de l'agriculture, principale-
+dans toutes les branches de l'agriculture, principale- en Moldavie;
+
+e) La sauvegarde et le développement du sentiment
+
 (1) L'Adverul, de M. Mille, député, par exemple.!
 
 [p. 81] religieux, la lutte contre l'action corruptrice des Juifs
 et contre la démoralisation causée par une mauvaise
 interprétation des services humanitaires
-L'encouragement et la protection des ouvriers
+
+f) L'encouragement et la protection des ouvriers
 roumains
-Comme l'élément juif n'est pas assimilable, l'Alliance combattra contre l'augmentation des droits politiques qu'on voudrait accorder aux Juifs;
-Elle usera de tous les moyens permis qui pourront contribuer à rendre impossible la situation des
+
+g) Comme l'élément juif n'est pas assimilable, l'Alliance combattra contre l'augmentation des droits politiques qu'on voudrait accorder aux Juifs;
+
+b) Elle usera de tous les moyens permis qui pourront contribuer à rendre impossible la situation des
 Juifs en Roumanie et favoriser leur émigration du
 pays.
 Chapitre II, 8: L'Alliance inaugurera une politique
@@ -2507,12 +2519,12 @@ ARTICLE 8. — Personne n'est admis à exercer un métier
 pour son propre compte ou à faire de l'exercice de son
 métier sa principale occupation, s'il n'a pas le Brevet de
 Maitre. .
-inconnues au Comité de la corporation, devront présenter
+
+Article 9. — Les personnes étrangères à la localité et inconnues au Comité de la corporation, devront présenter
 des documents prouvant leur identité et leur moralité,
 documents délivrés par les autorités compétentes.
 ARTICLE 12. — Tout ouvrier doit avoir un Carnet.
-ARTICLE 13. — Le Carnet est délivré par le Comité de la
-.…3) à ceux qui prouveront avoir travaillé dans une
+ARTICLE 13. — Le Carnet est délivré par le Comité de la Corporation aux personnes suivantes .…3) à ceux qui prouveront avoir travaillé dans une
 fabrique, atelier ou chantier, dans le pays ou à l'étranger,
 au moins cinq ans dans un métier spécial. À
 ARTICLE 45. — Tout artisan de la commune fait partie
@@ -2638,7 +2650,8 @@ M. Poni, ministre de l'Instruction publique, est pour la plupart
 étrangère. Nous n'avons pas une bourgeoisie nationale, »
 (2) Il commence à y avoir en Valachie un prolétariat national,
 mais il n'existe à peu près pas en Moldavie.
-Le Roumain fonctionnaire et budgétivore refuse un si
+
+(.3) Le Roumain fonctionnaire et budgétivore refuse un si
 minime emploi.
 (4) Des sociétés d'émigration vidant méthodiquement quelques
 villes de leurs Juifs artisans et petits trafiquants précipiteraient
@@ -3052,7 +3065,8 @@ Tome premier. — Origines et procédure de
 l'Inquisition, un fort volume de 632 pages très denses
 Tome II. — L'Inquisition dans les divers pays
 de la chrétienté, un très fort volume de 682 pages
-très denses, avec un portrait de l'auteur 3 francs
+très denses, avec un portrait de l'auteur 3 francs 00
+
 Le tome III est sous presse.
 Mêmes éditeurs, en vente à la librairie des cahiers: Ch.-V. Langlois. — L'Inquisition, d'après des travaux récents, un volume de 144 pages 1 franc Vient de paraître chez Alcan, dans la Bibliothèque;
 a générale des Sciences sociales. en vente à la librairie à

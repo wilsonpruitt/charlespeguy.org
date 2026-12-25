@@ -123,14 +123,16 @@ l'extermination des juifs.
 Néanmoins les émeutes ne furent pas enrayées tout de
 suite. Voici le tableau des persécutions qui eurent lieu
 du mois de décembre 1881 au mois de juin 1882:
-décembre Varsovie.......... troubles, pillage;
+
+27 décembre Varsovie.......... troubles, pillage;
 10 janvier... Radomysl........ pillage; 18 —... Winnica........ pillage d'un cabaret;
 23 mars..... Saint-Pétersbourg. fermeture des pharmacies
 À juives ;
 expulsions:
 4 4 2 et 3 avril.. Mordarovka........ désordres;
 —.. Walegozoulof........ pillage, incendies;
-avril., Kherson......,.... incendies;
+
+6 avril., Kherson......,.... incendies;
 
 [p. 14] avril, Pâques Varsovie..,....,.. désordres graves, pillage,
 blessures ; —..
@@ -202,8 +204,12 @@ Nous comptons sur la générosité de la nation française
 qui, dans toutes les circonstances et sans distinction de
 pays ni de culte, sait secourir ceux qui souffrent. -
 
+Paris, le 31 mai 1882.
+
 Les membres du Comité de secours pour
 Les israélites de Russie:
+
+Victor Hugo, président
 
 Parmi les signataires de cet appel nous relevons:
 
@@ -348,7 +354,7 @@ des pires forfaits. Les plus endurcis ne pouvaient voir sans
 commisération ces pauvres gens subir les traitements les
 plus humiliants et les plus cruels pour leur qualité de
 juifs.
-Les autorités de Moscou ne se laissèrent pas émouvoir par l'opinion: le mai le directeur de la police,
+Les autorités de Moscou ne se laissèrent pas émouvoir par l'opinion: le 10 mai le directeur de la police,
 
 [p. 22] Jurkovski, adressa à ses subordonnés la circulaire
 suivante :
@@ -597,8 +603,7 @@ envers les israélites, et de faire connaître à la population
 [p. 29] la fausseté des bruits ineptes qui circulent au sujet des
 israélites et qui ont pour but d'attenter à la vie et aux biens
 de ceux-ci: finalement, de propager parmi les habitants
-la certitude que le gouvernement punira sévèrement toute
-portée aux biens et aux personnes habitant l'Empire, à quelque culte qu'elles appartiennent. Les gens qui
+la certitude que le gouvernement punira sévèrement toute atteinte portée aux biens et aux personnes habitant l'Empire, à quelque culte qu'elles appartiennent. Les gens qui
 
 feraient courir des bruits faux avec l'intention de provoquer des troubles seront arrêtés immédiatement, et vous
 
@@ -990,10 +995,14 @@ commission fut appelée de Saint-Pétersbourg pour procéder à une seconde auto
 les précédentes. Ce qui n'empêche pas Bessarabetz de
 continuer sa campagne..
 Et lorsque le grand rabbin de Kichinef,
+
+dit M. B.-A. Henry, (1)
+
 s'adressa à l'archiéréï (évêque) pour lui demander d'apaiser les esprits, ce
 prélat répondit qu'il croyait fermement que les juifs
 emploient le sang chrétien pour la fabrication de leurs
-pains
+pains azymes.
+
 C'est alors qu'une association se forma, en vue d'organiser
 et de régler le massacre. Elle tenait au café la Russie
 des réunions quotidiennes où l'on centralisait le personnel
@@ -1221,8 +1230,7 @@ cela couvert d'une couche épaisse de plumes.
 L'hôpital juif, assez étendu, est transformé en poste de
 secours pour les blessés. Tous les lits sont occupés; au
 8-21 avril, on comptait 62 personnes grièvement blessées.
-Beaucoup d'entre elles sont couchées par terre. Il y a
-cadavres, dont plusieurs rendus méconnaissables par les
+Beaucoup d'entre elles sont couchées par terre. Il y a 37 cadavres, dont plusieurs rendus méconnaissables par les
 blessures reçues. Les cris et pleurs des femmes font mal à
 -entendre. En ce moment il règne une misère effroyable.
 Aujourd'hui 9-22 avril, tous les magasins juifs qui, par
@@ -1235,7 +1243,7 @@ de Kichinef datée du 8-27 avril:
 
 Voilà le troisième jour que toute la ville est agitée. Les
 troubles ont commencé le dimanche; une centaine
-d'hommes se sont mis à casser les carreaux, à piller et
+d'hommes se sont mis à casser les carreaux, à piller çà et
 là. La police les avait d'abord dispersés, mais elle se retira
 bientôt et se tint près des bâtiments communaux. La foule
 continuait à piller, et gagnait, en criant, d'autres rues de
@@ -1244,7 +1252,7 @@ la ville. Les juifs se cachèrent en attendant que la troupe
 arrivât. Les régiments, les brigades et les bataillons qui
 ‘sont ici ou dans la banlieue comptent de huit à dix mille
 soldats. Mais ils n'ont été appelés que le troisième jour,
-alors qu'il était déjà trop tard. Les scènes les plus terribles se sont déroulées le deuxième jour, le lundi 7 avril.
+alors qu'il était déjà trop tard. Les scènes les plus ter- terribles se sont déroulées le deuxième jour, le lundi 7 avril.
 Sentant que ni la police ni la troupe n'interviendraient,
 les pillards sont devenus plus hardis. IL s'est formé des
 bandes comptant jusqu'à trois cents hommes. Elle a envahi
@@ -1351,9 +1359,9 @@ mortes entre les mains de leurs bourreaux. On a aussi
 trouvé une fillette coupée en deux.
 
 Quatre mille familles environ sont restées sans abri et sans
-secours.
+secours. (1)
 
-Des souscriptions furent ouvertes dès le lendemain à Kichinef même, et depuis en Allemagne, en Angleterre et en Amérique.
+(1) Des souscriptions furent ouvertes dès le lendemain à Kichinef même, et depuis en Allemagne, en Angleterre et en Amérique.
 Le grand rabbin de France, M. Zadoc Kahn, adressa un appel au
 public par l'organe du Temps (5 mai).
 
@@ -1492,7 +1500,8 @@ parce que tu n'as pas vu dans ta ville natale les scènes
 sanglantes qui se déroulent ici depuis des jours. On nous
 assassine et on démolit tout. Quelque chose d'aussi
 effroyable n'a jamais été vu. Toutes les maisons juives sont
-littéralement
+littéralement démolies.
+
 La police jusqu'aujourd'hui ne fait qu'encourager les
 émeutiers. Les soldats eux-mêmes prennent part au pillage
 et aux massacres. Des tas de juifs assassinés jonchent le
@@ -2230,8 +2239,7 @@ Lorsqu'on demanda au général Beckman de les disperser,
 celui-ci répondit qu'en sa qualité de commandant de la
 ville, il n'avait de pouvoir que dans l'enceinte de la ville
 et non en dehors. Par suite, la population continue à être
-sur le qui vive d'autant plus que dimanche prochain, le
-doit avoir lieu la « reconduite » et le 17, la sortie de
+sur le qui vive d'autant plus que dimanche prochain, le 13, doit avoir lieu la « reconduite » et le 17, la sortie de
 « l'icône
 
 Pour disculper le représentant de la police qui avait loué
@@ -2350,7 +2358,7 @@ en nous imputant la mystérieuse coutume d'assassiner
 des enfants et de les manger... On nous appelle ainsi,
 mais vous ne prenez pas le moindre souci de le prouver...
 
-Histoire ecclésiastique, »
+(1) Histoire ecclésiastique, » V, 1.
 
 (2) Le païen Caecilius, chapitre IX,
 
@@ -2368,9 +2376,7 @@ du Palatinat. (Oest Wochenschrift, 1892, numéro 19)
 
 Pour revenir aux juifs et aux accusations de meurtre
 rituel, nous citerons l'interdiction de consommer le sang
-qui figure à plusieurs reprises dans le Pentateuque
-
-Et tout homme, qu'il soit de la maison d'Israël ou un
+qui figure à plusieurs reprises dans le Pentateuque (Lévitique, XVII, 10-14) Et tout homme, qu'il soit de la maison d'Israël ou un
 étranger parmi vous, qui mange du sang, je tournerai ma
 face contre lui et je l''exterminerai du milieu de son peuple.
 Car le sang c'est l'âme, et je vous l'ai donné pour l'autel
@@ -2387,7 +2393,9 @@ chair; car l'âme de toute chair, c'est son sang; quiconque
 en mange sera exterminé. (1)
 
 (1) Lévitique, chapitre VII, 26 et suivants. Voir encore Lévitique,
-chapitre IL, 17; chapitre XIX, 26; Deutéronome, XII, 2, 16, 23, chapitre XV, 36. Puis, livre de Samuel, chapitre XIV, 32-34. Actes des
+chapitre IL, 17; chapitre XIX, 26; Deutéronome, XII, 2, 16, 23, chapitre XV, 36. Puis, livre de Samuel, chapitre XIV, 32-34. Actes des Apôtres, chapitre XV, 29.
+
+81 V.
 
 [p. 82] Sans doute, comme le fait remarquer Strack, la
 défense expresse de consommer du sang humain m'est
@@ -2519,13 +2527,13 @@ Il a été prouvé par les recensements que dans les
 
 provinces du Territoire, quand on mesure la superficie
 des logements habités par les chrétiens et les juifs, on
-trouve que 410 à 510 chrétiens occupent le même espace
+trouve que 410 à 510 chrétiens occupent le même espace que 1.229 juifs. (4)
 
 (1) Voir Le Prolétariat juif mondial, par Henri Dagan.
 
 (2) Journal des Débats, 15 août 1890.
 
-(3) Voir Code complet des lois, volume XL,
+(3) Voir Code complet des lois, volume XL, 42, 264.
 
 (4) Souravski. — Description du gouvernement de Kief, volume
 
@@ -2610,10 +2618,10 @@ superstitieuse contre la race. (1)
 en examinant la situation économique de Kichinef, où la population prolétarienne juive ne cesse d'augmenter.
 
 Un recensement opéré en 1897 accuse pour Kichinef une population de 108.796 habitants, dont 50.000 juifs; le reste est en majeure
-partie
+partie moldave.
 
 Les israélites de Kichinef prennent une part considérable à
-l'activité commerciale de cette ville qui est un centre de transactions pour le blé, le vin, le tabac, les grains, la laine, les
+l'activité commerciale de cette ville qui est un centre de transactions pour le blé, le vin, le tabac, les grains, la laine, les peaux, etc.
 
 Mais c'est surtout dans les corps de métiers qu'on les trouve en
 grand nombre. En 1893, le nombre des artisans juifs était de 6.807,
@@ -2621,12 +2629,10 @@ celui des contremaîtres de 2.155. Un tiers environ des artisans sont
 des tailleurs et des couturières dont le gain annuel ne dépasse pas
 258 roubles. Les cordonniers (925), menuisiers (625), ne gagnent pas
 davantage, et il est des métiers (typographes) dont le salaire annuel
-est encore moindre. Les manœuvres juifs sont au nombre de
-dont la moitié environ sont portefaix, journaliers, avec un gain
+est encore moindre. Les manœuvres juifs sont au nombre de 877, dont la moitié environ sont portefaix, journaliers, avec un gain
 quotidien 40 à 50 kopecks. Les israélites travaillent aussi dans
 les usines de distilleries, dans les manufactures de tabac et les
-moulins à vapeur. Les charretiers (226) et les cochers (124) gagnent
-à 5 roubles par semaine. Le nombre des ouvriers israélites augmente encore au moment de la vendange; nombreux sont ceux
+moulins à vapeur. Les charretiers (226) et les cochers (124) gagnent 4 à 5 roubles par semaine. Le nombre des ouvriers israélites augmente encore au moment de la vendange; nombreux sont ceux
 qui pressent le raisin: 200 familles environ s'occupent de la fabrication du vin; 95 s'adonnent au jardinage, beaucoup d'autres font
 la culture du tabac.
 
@@ -2890,7 +2896,7 @@ D'ailleurs, le bénéfice net de la taxe spéciale mise
 sur les animaux tués selon le rite juif est, par une
 disposition formelle de la loi, affecté à cet usage, mais
 en réalité il ne reçoit que rarement cette destination.
-Le gouverneur de Kichinef a « emprunté » un jour
+Le gouverneur de Kichinef a « ce emprunté » un jour
 100.000 roubles sur ces taxes pour se construire une
 résidence officielle. Dans plusieurs circonscriptions, les
 juifs essayèrent néanmoins de fonder des Écoles supérieures à leurs frais, mais un édit le leur interdit, sous
@@ -2980,11 +2986,11 @@ Institutions locales, article 2035.
 
 (4) Circulaire du ministre de l'intérieur, 12 octobre 1879, numéro 7795.
 
-Recueil des lois, volume IX,
+(5) Recueil des lois, volume IX, 989.
 
 (6) Règlements civiques du royaume de Pologne, 1, 16; VII,
 
-(7) Recueil des lois, volume XI,
+(7) Recueil des lois, volume XI, 338, 474.
 
 (8) Ordre impérial du 20 mai 1874.
 
@@ -3151,7 +3157,7 @@ terres. »
 disent quelques publicistes superficiels, — de la part des
 juifs contre l'agriculture. Veut-on d'autres exemples?
 
-(1) Leroy-Beaulieu. — L'Empire des Tsars, tome III, page
+(1) Leroy-Beaulieu. — L'Empire des Tsars, tome III, page 627.
 
 (2) Matériaux pour l'étude de la population rurale en Sibérie
 
@@ -3247,7 +3253,7 @@ peuvent librement faire le commerce le dimanche, etc.
 
 Nous arrêtons cette série de lois et de règlements restrictifs. On les retrouve partout: dans les opérations
 industrielles, dans le service civil, dans les fonctions
-électives, dans le service militaire, dans la procédure,
+électives, dans le service militaire, dans la procédure, etc.
 
 En résumé, la tendance générale des lois russes à l'égard des juifs a été de leur enlever tous les moyens de
 se livrer à un travail productif quelconque et de les rejeter dans le commerce (où, cependant, ils trouvent encore des entraves). « Acheter, vendre, revendre et prêter
@@ -3303,8 +3309,7 @@ peur, et de deux cents roubles pour chaque grande presse à vapeur.
 
 Nota bene. — L'impôt du tronc et l'impôt des bougies, ainsi que la
 taxe pour l'entretien des établissements d'instruction et le revenu
-de la fondation Gunsbourg destinée à fournir des subsides aux agriculteurs juifs, ne sont pas inscrits au budget du ministère. (Supplément au 221, deuxième partie; note 2, et 3, volume partie
-loi sur le Cabinet)
+de la fondation Gunsbourg destinée à fournir des subsides aux agriculteurs juifs, ne sont pas inscrits au budget du ministère. (Supplément au 221, deuxième partie; note 2, et 3, volume partie 2, loi sur le Cabinet)
 
 (1) Extraits du Times, 9 et 13 octobre 1890.
 
@@ -3358,9 +3363,13 @@ l'application aux juifs de la législation commune. Ce
 ne serait pas seulement une mesure d'équité, — ce langage n'est pas entendu des gouvernements, — mais une
 mesure de bonne politique.
 
-[p. 115] Pages L'oppression des juifs dans l'Europe orientale.
+[p. 115] Pages L'oppression des juifs dans l'Europe orientale. 5
+
 Les massacres de Kichinef et la situation
-des prolétaires juifs en Russie......
+des prolétaires juifs en Russie...... 9
+
+Les persécutions et massacres antérieurs, 1881- 1882 II
+
 Lois de mai 1882, texte; tableau des persécutions qui eurent lieu du mois de décembre 1881
 au mois de juin 1882; mouvement de protestation en Europe; grand meeting du premier février
 1882 convoqué par le Lord Maire de Londres au
@@ -3384,7 +3393,8 @@ Neuseit du 15 janvier 1892, à Samozansk et à
 Pages Kerson; désordres à Yousofka, Odesski Listok du 21 octobre-2 novembre; ordonnance du
 ministre de l'intérieur aux gouverneurs, 14-26 janvier 1893, Odesski Listok du 30 janvier-11 février.
 1893 ; exécutions.
-Les massacres de Kichinef, avril 1903.....
+Les massacres de Kichinef, avril 1903..... 89
+
 Kichinef; l'assassinat de Rybalenko; campagne de Bessarabetz; instruction; commission;
 les massacres; lettre d'un correspondant des
 Novosti, numéro des 14-27 avril; récit d'un
@@ -3404,7 +3414,8 @@ extrait d'une lettre adressée par Tolstoï à un
 israélite; opinion de Maxime Gorki; à Paris
 réunion du 15 mai, ordre du jour; à Bruxelles,
 meeting; appel du Bureau socialiste international; discours de M. Roosevelt.
-Les explications du gouvernement russe....
+Les explications du gouvernement russe.... 69
+
 Circulaire officielle adressée par M. de Plehwe
 aux gouverneurs, maires et chefs de police; [p. 117] plusieurs inexactitudes de cette circulaire; sur la
 situation économique des juifs, le Peterbourgskia
@@ -3419,7 +3430,8 @@ sommaire de la question; Thomas de Cantimprey; accusations contre les chrétiens
 consommer le sang; interdiction talmudique;
 autres protestations.
 Les causes de l'antisémitisme en Russie. — La
-situation juridique des juifs.........
+situation juridique des juifs......... 85
+
 Causes générales et économiques. — Conflit
 permanent d'intérêts; législation d'exception ;
 résumé très sommaire; la rivalité mercantile et
