@@ -152,6 +152,7 @@ def edits(b, R):
                 if n in ('M.', 'MM.') and re.search(r'MM?\.\s*$', b[:lo]) or re.fullmatch('[IVX]+', n) and re.match(MONTH, b[lo:]): continue
                 if len(n.split()) >= 3 and (re.search(r'[*•^_{}|\\\\\"~=]|\w\'\s—|[a-z][A-Z]|\bcl\b', n) or norm(n) in near): continue
                 if n.isupper() and len(n) > 4 and any(norm(x) in near for x in n.split() if len(x) > 3): continue
+                if '<' in n: continue      # archive.org text never brings markup in
                 L = whole_lines(n, p['lines'])
                 if L and len(n.split()) > 1 and (not lo or b[lo-1].isspace()):
                     gap = '\n\n' if re.search(r'\n\s*\n\s*$', b[:lo]) else '\n'; E.append((lo, hi, gap.join(L) + gap, d, p['num'], p['vol'], p['n'])); continue
