@@ -101,7 +101,7 @@ These match the corpus majority; they are the frozen standard.
 | Quotation marks | straight `"…"` — convert `«  »` and `“ ”` | 209 vs 16 vs 7 |
 | Dashes | em-dash `—` for Péguy's interruptive dash; keep them, they are voice | 131 files |
 | Footnotes | **`(1)` in the text, `[footnote: (1) text]` on its own line at the point of reference** | see below |
-| Page markers | **none** — `[p. N]` lives in `raw/` only, never in `src/content/pieces/` | 0 files, both langs |
+| Page markers | **`[p. N]` before the first word of printed page N** (`[p. XVII]` where the original counts in Roman), French and English alike. Keep every one, in order; never add or guess one. A page we could not place for certain has none | amended 2026-12-25: all FR prose files; EN gains them as it is translated |
 
 **Footnotes are the one genuinely inconsistent convention in the
 existing corpus** — three styles coexist: bare `(1)` with the note run
@@ -113,7 +113,7 @@ drops the note text out of the reading flow. **Frozen standard: the
 build change, and keeps the note adjacent to its reference. Existing
 files are not retro-converted as part of a wave (see §10).
 
-Bracketed insertions permitted in the body — **these three only**:
+Bracketed insertions permitted in the body — **these only**, besides the page markers above:
 
 - `[footnote: (1) …]`
 - `[illegible in source]`
