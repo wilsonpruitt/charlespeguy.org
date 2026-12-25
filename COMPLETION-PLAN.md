@@ -73,7 +73,10 @@ No translation has run since v2. `translate-batch.ts` is not built.
    - s01-c04, c09, c10, c11 and s09-c14 are Gallica-only: untested, unmarked.
    - **English now behind its French** (was roughly complete before): s09-c06, s09-c07, s09-c10, s08-c02, s08-c04, s09-c13, s02-c16; new pieces have none.
    - The ~$95 estimate for the full run predates these words: re-run `plan` before asking.
-   - **Proposed, not approved:** replace our noisy old-scan French with archive.org's cleaner page text, keeping Wikisource and hand-corrected pieces.
+   - **Do NOT swap in archive.org's text wholesale** (proposed, then disproved the same day): its letters are worse than ours (un/im, ll/U, C/G); it
+     only has fewer stray marks. Instead `scripts/collate.py` corrects ours where the other reading and a word list agree, and flags the rest.
+     Samples: `scripts/collate_review.py` -> `raw/review/french-samples.html`. Dry count for the site: ~86k changes, ~65k spots left flagged. Not applied; awaiting Wilson.
+     It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →
 other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
