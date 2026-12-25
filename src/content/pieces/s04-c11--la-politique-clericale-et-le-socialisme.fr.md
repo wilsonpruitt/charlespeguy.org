@@ -3,200 +3,1678 @@ cahier: s04-c11
 pieceSlug: la-politique-clericale-et-le-socialisme
 lang: fr
 title: La politique cléricale et le socialisme
-author: charles-peguy
-isAvertissement: true
-wordCount: 10850
-ocrSource: "Archive.org s4cahiersdelaquinz11pg leaves 11-66 (printed p. V-LX approx, avertissement), vision re-OCR (Sonnet 5) 2026-08-10 — replaces noisy prior OCR"
+author: edouard-berth
+isAvertissement: false
+wordCount: 14237
 ---
-
-## AVERTISSEMENT
-
-J’ai dit plusieurs fois dans ces cahiers, je redirai autant que je le pourrai, autant qu’il sera nécessaire, autant qu’il sera convenable, à quel point et pourquoi je suis personnellement opposé à la fabrication de catéchismes laïques; provisoirement nous publions ci-après la traduction française d’un catéchisme rationaliste américain.
-
-Premièrement ce nouvel exemple, après tant d’autres, et avant tant d’autres, prouve que, intellectuellement, nos différents cahiers sont, dans les séries, parfaitement libres.
-
-Deuxièmement le catéchisme rationaliste américain dont nous publions ci-après la traduction française a des qualités toutes particulières; qu’on oublie pour un instant, qu’on ajourne ou qu’on laisse à leur place les critiques préalables que nous avons accoutumé de faire à tout catéchisme, et ces qualités apparaîtront.
-
-Étant donné que le vice profond des catéchismes religieux est le dogmatisme, l’audace et l’affirmation dogmatique, étant donné d’autre part que les catéchismes laïques s’opposent aux catéchismes religieux comme une puissance à une autre puissance, et qu’une opposition est tentée de ressembler à la position à qui elle s’oppose, la tentation d’un catéchisme laïque est d’opposer au catéchisme religieux, à l’autorité de commandement exercée par le catéchisme religieux, une autorité de commandement, égale, ou plutôt supérieure, et de sens contraire; ainsi le vice profond des catéchismes laïques est aussi le dogmatisme, l’audace, l’affirmation dogmatique; les catéchismes laïques, étatistes, que nous connaissons ne sont pas pour la plupart des catéchismes religieux, en particulier des catéchismes catholiques, retournés, des catéchismes contre-catholiques, des contre-catéchismes; ils ne se proposent pas de libérer l’esprit humain; ils ne se proposent que d’exercer une autorité de commandement; ils parlent de la société moderne, ils traitent, ils enseignent de l’État moderne et du monde moderne au moins aussi catégoriquement, au moins aussi merveilleusement, au moins aussi miraculeusement que les vieux catéchismes enseignaient de l’Église et de la chrétienté; ils ne sont pas moins mystiques; ils ne sont pas moins autoritaires; ils ne sont pas même une réplique aux catéchismes religieux; ils sont de leur droite filiation; ils sont des catéchismes religieux plus particulièrement affectés au culte rituel d’un nouveau Dieu qui est l’État moderne.
-
-Le *nouveau catéchisme* de M. M. Mangasarian n’est nullement un catéchisme religieux, un catéchisme catholique retourné.
-
-C’est ce que l’on verra dès la première page: le baptême liminaire du vingtième siècle *au nom de la Paix, de la Liberté et du Progrès* n’est nullement un de ces baptêmes laïques et civils, répliques, imitations grossières et contrefaçons grotesques d’une cérémonie religieuse, du baptême catholique; cette invocation, cette réclamation, cette revendication du vingtième siècle est profondément humaine; et, pour qui ne s’arrête pas à quelques imitations de forme, symboliques et voulues, elle est profondément originale; pareillement les épigraphes ne sont pas deux citations, produites superstitieusement, de nouveaux livres saints.
-
-Par l’*introduction* anglaise on connaîtra qui est l’auteur américain et comment le livre est né; l’auteur du livre, M. M. Mangasarian, est Arménien d’origine, et pour nous qui nous sommes tant occupés de l’Arménie et des Arméniens, qui personnellement connaissons quelques Arméniens, cette origine est extrêmement intéressante; l’auteur est le conférencier de la Société de Religion indépendante de Chicago, *lecturer of the Independent Religious Society of Chicago*, que le traducteur français aimerait mieux traduire: *orateur de la Société de Libre Pensée religieuse de Chicago;* on nous dit qu’une assemblée de deux mille personnes entend toutes les semaines sa parole; ce sont là des mœurs que nous n’avons guère en France, et qui, à première vue, pourraient nous déplaire un peu; pour ce qui est d’un service hebdomadaire, nous prétendons libres-penseurs n’ont su rien imaginer que de manger gras, rituellement, tous les vendredis; et, véritables libres penseurs, nous nous représentons malaisément ces sortes de sermons laïques américains; mais nous sommes internationalistes; nous admettons en notre entendement les mœurs des peuples étrangers, pourvu qu’elles soient honnêtes; il ne nous suffit pas qu’une coutume s’établisse, qu’une institution naisse et fonctionne en dehors de cette nation française pour que nous la réprouvions; nous n’avons rien de commun avec ces radicaux de gouvernement nationalistes qui croient avoir tout dit contre l’Église catholique aussitôt qu’ils ont découvert, dans le catéchisme de leur enfance, qu’elle était l’Église romaine; si l’Église catholique nous apportait la vérité, nous accepterions que l’Église et que la vérité, l’un portant l’autre, nous vînt de Rome; c’est parce que nous croyons que l’Église catholique ne nous apporte pas la vérité, non parce qu’elle est romaine, que nous avons rejeté ses enseignements; et nous ne croyons pas qu’il suffise que l’État français réside à Paris pour que les enseignements de l’État soient, plus que ceux de l’Église, miraculeusement soustraits aux critiques légitimes rationnelles.
-
-Édité par la *Open Court publishing company* de Chicago, ce nouveau catéchisme obtint plusieurs éditions; édité par la *Rationalist Press Association*, de Londres, on m’assure qu’il s’en est vendu plusieurs milliers d’exemplaires, quatre ou six mille, en quelques semaines, quatre mille en six semaines; on ne doit pas m’attribuer l’initiative de la présente édition française; notre collaborateur habituel, M. Jean le Clerc de Pulligny, ayant connu ce catéchisme nouveau, nous apporta la traduction toute prête.
-
-Je dois avouer que j’hésitai longtemps à en faire un cahier; j’avais cette traduction; mais pour les raisons que j’ai dites et pour celles que l’on devine ce mot et cette forme de catéchisme éveillent en nous des hésitations, des appréhensions peut-être exagérées; aujourd’hui je suis revenu de presque toutes ces appréhensions.
-
-En même temps que ce cahier parvient à nos abonnés paraît chez MM. Cornély et compagnie, éditeurs, 101, rue de Vaugirard, Paris, un volume identique, sous cette réserve que le présent avertissement n’y est pas reproduit; ce volume a été tiré à quinze cents exemplaires, au moins pour la première édition; il forme la seule édition française qui soit aujourd’hui mise dans le commerce; elle est donc la seule aussi qui soit en vente à la *librairie des cahiers;* l’auteur, le traducteur, les éditeurs ont entendu en faire une édition de propagande; ils ont donc marqué le volume un franc cinquante, ce qui est un prix de propagande, un prix réduit, un prix inférieur au prix de revient strictement économique, au prix commercial, au prix marchand.
-
-Le traducteur et les éditeurs, considérant que le mot de *catéchisme* avait subi une dépréciation que le mot de *catéchism* n’avait pas subie dans l’anglais et dans l’américain, ont jugé qu’il valait mieux intituler la traduction française *le monde sans Dieu;* toutefois, par loyauté intellectuelle bien entendue, par simple fidélité de traducteur, ils ont, sur le livre français, fait mention du titre américain: *a new catechism;* nous avons, pour le cahier correspondant, respecté scrupuleusement leurs intentions.
-
-Quelque opinion que l’on ait de ce catéchisme nouveau, nous le présentons d’abord à nos abonnés, et les éditeurs le présentent au public particulier de leur maison, historiquement et géographiquement parlant, comme un exemple, comme un *specimen* de ce que l’on fait en Amérique, et peut-être comme un modèle de ce que, une fois le genre admis, on peut se proposer de faire en France.
-
-A ce titre, comme *specimen*, et peut-être comme modèle, quel accueil peut-on prévoir pour ce catéchisme nouveau?
-
-Je suis pleinement rassuré sur l’accueil que nos abonnés feront à ce nouveau cahier; ils recevront ce cahier comme ils reçoivent tous nos cahiers, d’un esprit libre, d’une critique ouverte; ils le liront pour se renseigner, pour travailler; ce n’est pas en vain que depuis bientôt cinq années viennent régulièrement à nous, pour nous lire et pour nous critiquer, pour travailler avec nous et par nous, pour travailler eux-mêmes, spontanément et librement, pour que nous travaillions avec eux et par eux, tant d’hommes libres, tant de lecteurs qui savent lire, tant d’auditeurs qui savent écouter.
-
-Je suis beaucoup moins rassuré sur l’accueil que ce catéchisme nouveau recevra du public spécial, du public anticlérical particulier français.
-
-Son origine américaine le servira peu, si elle ne le dessert, auprès d’un public naïvement nationaliste.
-
-Ses qualités propres le desserviront sans doute auprès d’un public singulièrement gâté; l’anticléricalisme, l’anticatholicisme français n’a jamais été bien fort, même celui du dix-huitième siècle, jadis tant vanté, même celui de Voltaire, même celui du dix-neuvième siècle, même celui de Renan, naguère tant célébré; le socialisme seul fournirait une base d’appui suffisante, je ne dis pas pour attaquer, car on ne doit pas attaquer pour attaquer, avant toute critique, avant toute expérience, mais pour critiquer honnêtement le christianisme, en particulier le catholicisme; mais qui parle encore de socialisme? le plus grand mouvement des temps modernes, remis criminellement aux mains des politiques parlementaires, a versé presque entièrement dans la plus basse démagogie radicale.
-
-Reste l’anticléricalisme, l’anticatholicisme radical et radical-socialiste, politique, parlementaire, autoritaire, bourgeois, traditionnel, conservateur, démocratique, démagogique, prétendu rationaliste, prétendu libre-penseur, gouvernemental, préfectoral, vulgaire, électoral.
-
-Je dis anticatholicisme et non pas anticléricalisme seulement; c’est en effet sa première hypocrisie, qu’officiellement il est dirigé contre le cléricalisme, c’est-à-dire contre l’autorité de commandement exercée par l’Église, contre l’abus et contre l’ingérence de l’Église dans le domaine gouvernemental, mais qu’officieusement et dans la réalité, dans ses journaux, dans ses discours, dans ses entraînements, dans ses prétentions, il est dirigé contre le catholicisme, c’est-à-dire contre une certaine autorité de compétence exercée dans les consciences par des moyens religieux; qu’il soit juste, qu’il soit convenable, qu’il soit inévitable de combattre le catholicisme même il n’est pas seulement une opinion parfaitement soutenable, et qui au moins mérite la discussion; mais la seule discussion qu’elle puisse mériter, et qu’elle puisse invoquer, est la discussion rationnelle; attaquer le catholicisme même par les moyens du gouvernement dans les consciences, comme on le fait tous les jours, et déclarer officiellement qu’on n’attaque rien que le cléricalisme, c’est effectuer une opération gouvernementale d’hypocrisie bourgeoise.
-
-En tout état de la cause, on ne doit procéder contre une religion que par la voie de la raison; nulle autorité de commandement, en particulier nulle autorité de gouvernement, nulle autorité d’État, ne vaut dans les débats de la conscience.
-
-Anticléricalisme radical, anticatholicisme radical, flottant, titubant d’un individualisme égoïste à un étatisme qui n’est lui-même qu’un individualisme égoïste, ne vaut, ne peut rien de conscientiel contre la charité chrétienne, en particulier catholique; la seule solidarité socialiste peut, vaut quelque opération conscientielle au regard et en face de la charité chrétienne, en particulier catholique; la seule solidarité socialiste peut, vaut contre la charité chrétienne, catholique.
-
-Anticléricalisme, anticatholicisme radical-socialiste, s’il est radical, n’est nullement socialiste, et s’il est socialiste, n’est nullement radical, car il n’y a rien de si contraire au socialisme que le radicalisme, comme je me proposais de le dire dans une leçon récente et comme j’ai l’intention de le démontrer quelque jour; mais en réalité, en un temps où le prétendu socialisme lui-même, abandonné aux politiques parlementaires, n’est lui-même qu’un radicalisme atténué, à plus forte raison le radical-socialisme, inventé, imaginé par les politiques parlementaires, n’est-il qu’un radicalisme masqué, trompeur, et, comme tel, supporte-t-il, et au delà, tous les reproches que l’on peut faire au simple radicalisme.
-
-Anticléricalisme, anticatholicisme politique, subordonnant la morale à la politique, traitant les personnes morales comme des moyens politiques et non comme des fins morales, employant les hommes et les institutions, les personnes morales, comme des moyens politiques, admettant, professant que la fin justifie les moyens, en particulier que la fin politique, tout immorale soit-elle, justifie les moyens politiques, tout immoraux soient-ils, admettant, professant, enseignant le mensonge, le parjure et la trahison, ne peut rien, ne vaut rien contre la morale chrétienne, en particulier contre la morale catholique; seule une morale socialiste, strictement kantienne en sa forme, astreinte à ne jamais traiter les hommes et les institutions comme des moyens, mais à les traiter toujours et sans exception comme des fins morales, peut et vaut elle-même comme institution conscientielle au regard et en face de la morale chrétienne, en particulier de la morale catholique, au besoin contre la morale chrétienne, en particulier contre la morale catholique.
-
-En morale comme en physique et en chimie, les déplacements ne se font pas au hasard; ils ne se font pas à l’avantage des vanités; les plus efficients déplacent les moins efficients; un État politique peut opprimer; mais moralement il ne peut pas déplacer une *cité de Dieu;* une cité morale seule peut déplacer une cité religieuse.
-
-Anticléricalisme, anticatholicisme politique, subordonnant la sociale à la politique, ignorant, négligeant, méconnaissant les besoins économiques légitimes, ignorant, négligeant, méconnaissant le travail économique indispensable et dû, ignorant, négligeant, méconnaissant toute organisation du travail économique, toute organisation de la production économique, toute organisation de la consommation économique, ignorant, négligeant, méconnaissant toute servitude économique, ne la connaissant que pour la subir servilement, ou pour la détourner aux fins politiques, ne la connaissant pas pour en libérer le travail humain, bref un anticléricalisme, un anticatholicisme inéconomique et misérablement politique ne peut rien, ne vaut rien contre le mysticisme chrétien, en particulier contre le mysticisme catholique; seule une sociale, une économique socialiste, seul un socialisme, n’omettant rien de l’économique en sa matière, seule une sociale économique, strictement économique en sa matière, astreinte à ne jamais traiter les travailleurs et les institutions de travail, tout le travail économique, tout le travail social, comme un moyen négligeable, mais à le traiter toujours et sans exception ou bien comme une fin, ou bien au moins comme un moyen respectable, et en quelque sorte final, subsidiairement final, peut et vaut comme institution sociale, et pour la genèse d’institutions sociales, au regard et en face de la mystique chrétienne, en particulier de la mystique catholique, au besoin contre la mystique chrétienne, en particulier contre la mystique catholique.
-
-En sociale comme en morale et ailleurs, les déplacements ne se font pas au hasard; et ils ne se font pas à l’avantage des vanités; les plus graves déplacent les moins graves; les plus efficients déplacent les moins efficients; un État politique, livré par ignorance, inertie, malfaçon aux servitudes économiques, peut opprimer; mais socialement il ne peut pas déplacer une *cité de Dieu;* une cité sociale, outillée pour sauver le monde humain des servitudes économiques, seule peut déplacer une cité religieuse.
-
-Une politique ne déplace pas une religion; une politique ne déplace pas une mystique; une morale déplace une religion; une sociale, une économique déplace une mystique.
-
-A cette idée éternelle, à cette idée infinie, chrétienne, en particulier catholique, du salut éternel, une seule idée peut s’opposer, pour le débat, ou pour la simple confrontation, une seule idée peut se mesurer: l’idée, socialiste, économique, peut, parce que, ainsi que je l’ai démontré ou montré toutes les fois que j’ai parlé de la misère, dans des cahiers précédents, en particulier dans le cahier traitant de *Jean Coste*, les servitudes, les avilissements, les supplices, les hontes, les crimes et les condamnations, les fermetures des misères économiques sont infinies, éternelles, absolues, autant, au même titre, exactement, que les damnations religieuses, chrétiennes, catholiques, représentées; ainsi le salut économique, au sens où l’entendent les quelques socialistes qui ont survécu, étant la révolution complète, l’éversion de la misère, éternelle, infinie, absolue, étant donc lui-même le résultat d’une opération éternelle, infinie, absolue, exigeant une telle opération, peut se mesurer au salut éternel; il exige une opération du même ordre; il met en mouvement des grandeurs du même ordre.
-
-Les misères économiques sont du même ordre de grandeur que les misères des damnations religieuses; le salut hors des misères économiques est donc du même ordre de grandeur que le salut hors des damnations religieuses.
-
-Or une révolution ne peut affronter une conservation, ne peut se mesurer à elle, que si elle est au moins du même ordre de grandeur.
-
-Anticléricalisme, anticatholicisme parlementaire peut valoir contre ce qu’il y a de parlementaire dans l’Église contemporaine; il ne peut rien, il ne vaut pas contre ce qu’il y a de populaire dans une religion; seul un socialisme populaire peut et vaut au regard et en face d’une religion, au besoin contre une religion beaucoup plus populaire que ne le disent ou que ne le croient ses adversaires, ses ennemis, ses docteurs, ses maîtres, — ses parlementaires.
-
-Anticléricalisme, anticatholicisme autoritaire, exerçant une autorité de commandement, une autorité de gouvernement, une autorité d’État, peut valoir contre une Église exerçant elle-même une autorité de commandement, une autorité de gouvernement, une autorité d’État; l’État-Église peut valoir contre l’Église-État; il n’a aucune autorité de compétence; il ne peut exercer aucune autorité morale, aucune autorité conscientielle, aucune autorité dans l’administration des croyances, dans les prières, dans les élévations, dans les contemplations, dans les méditations des consciences; un socialisme seul, exprimant un mouvement profond de vie intérieure, ayant une valeur intrinsèque, manifestant un mouvement profond originel, répondant à une inquiétude profonde intérieure, exerçant, accomplissant, satisfaisant un profond désir intérieur de solidarité, accomplissant une opération intérieure de solidarité, toute une révolution intérieure, ayant sa source au plus profond de la conscience et de la connaissance, au cœur même de la vie morale, seul un socialisme peut exercer une autorité morale, une autorité conscientielle, une autorité de vie intérieure, une autorité intrinsèque, une autorité dans l’administration des croyances, dans le travail, dans les méditations des consciences.
-
-Anticléricalisme, anticatholicisme autoritaire peut s’opposer comme une puissance à la puissance de l’Église; il peut opposer à son autorité de commandement, à sa soif de domination, une autorité de commandement, une soif de domination égale, au moins égale, plutôt supérieure, et de sens contraire; mais pourquoi veut-on que l’humanité ne s’affranchisse d’une autorité de commandement que pour tomber sous une autorité de commandement au moins égale et de sens contraire; pourquoi veut-on que l’humanité ne se sauve d’une domination que pour tomber sous une domination au moins égale et de sens contraire; pourquoi surajouter tout un travail, tout un effort humain de libération, d’affranchissement, à tout un travail d’asservissement pour n’aboutir, en fin de compte, qu’à changer de servitude, pour n’aboutir, somme faite, qu’à remplacer une servitude par une servitude au moins égale et de sens contraire, pour n’aboutir qu’à substituer à une servitude insupportable une servitude au moins également insupportable et de sens contraire; — et sans doute une servitude pire, car une servitude qui se présente comme un dogme, c’est-à-dire comme une servitude intellectuelle, et non pas comme une liberté, parce qu’elle est loyale, en ceci au moins, est moins dangereuse, plus honorable, moins avilissante, moins asservissante qu’une servitude qui est servitude et qui se présente comme une liberté; et une servitude ancienne, ayant eu le temps qu’on l’ait généralement reconnue comme servitude, est moins dangereuse qu’une servitude récemment fondée, qui ne manque pas de se présenter comme une liberté, sous prétexte que son établissement a nécessité qu’on se libérât de la servitude précédente antagoniste; seul un socialisme libertaire justifie le mouvement, le travail, tout l’effort de libération qu’il demande à l’humanité, car il ne lui demande pas cet effort pour fonder sur la libération même une servitude nouvelle; mais au contraire sur l’affranchissement même l’affranchissement total qu’il se propose de fonder.
-
-Anticléricalisme, anticatholicisme bourgeois ne peut soulever le monde ouvrier, ne peut émouvoir le prolétariat que par un perpétuel abus de confiance, par un perpétuel détournement du dévouement ouvrier, du travail et de l’effort prolétarien; car le bourgeois voltairien, contre son adversaire, contre son ennemi, contre son concurrent le bourgeois catholique, fait perpétuellement appel au dévouement ouvrier, au travail, à l’effort prolétarien; généralement l’ouvrier, le prolétariat répond à cet appel; et même il y répond avec enthousiasme; en échange de quoi, toutes les fois que les intérêts de classe ou les revendications ouvrières opposent les ouvriers aux autres bourgeois voltairiens aux ouvriers, au prolétariat, une expérience constante, et qui n’a jamais souffert aucune exception, nous montre que le patron voltairien, comme patron, que le bourgeois voltairien, comme bourgeois, n’est pas moins féroce que le bourgeois catholique, s’il ne l’est pas davantage; — par exemple, et pour ne citer qu’un seul exemple, aujourd’hui, en temps de paix, le préfet de police est maître de Paris comme il ne l’a jamais été sous les précédents gouvernements réactionnaires; M. Lépine a commis impunément sous le gouvernement, historiquement et constitutionnellement responsable, de M. Combes, des abus d’autorité de commandement, — envahissement de la Bourse du Travail, et quantité d’autres, — qui n’avaient pas été commis sous le gouvernement de M. Méline; — le réactionnaire de gauche n’est pas moins féroce que le réactionnaire de droite; un gouvernement réactionnaire bourgeois de gauche emprisonne et fusille autant qu’un gouvernement réactionnaire bourgeois de droite; les quelques atténuations apparentes s’expliquent toutes par des intérêts politiques parlementaires, en particulier par des considérations électorales; regardez vers vos circonscriptions; ces apparences tombent avec ces intérêts; elles n’impliquent pas une modification profonde de l’attitude gouvernementale; sommairement les bourgeois voltairiens, les patrons voltairiens, au nom de la liberté générale, au nom de la culture générale, au nom de la civilisation, au nom de la société moderne et du progrès, au nom du salut de l’humanité, invoquent l’énergie ouvrière, la révolution prolétarienne contre les bourgeois et les patrons chrétiens, en particulier contre les bourgeois et les patrons catholiques, leurs adversaires, au moins momentanés, leurs ennemis, au moins momentanés, leurs concurrents perpétuels, concurrents économiques et concurrents politiques; le danger passé, quelquefois en plein danger, concurremment avec le danger, ils se retournent contre leurs auxiliaires, ils retombent sur le prolétaire avec une lourdeur, une férocité au moins égale à celle des bourgeois chrétiens, catholiques, des patrons chrétiens, catholiques.
-
-Ce qu’il y a d’admirable, c’est que cette manœuvre, séduction, détournement et retournement, réussit toujours; le prolétariat marche toujours pour la bourgeoisie voltairienne et contre la bourgeoisie chrétienne, en particulier catholique; et toutes les fois que le mouvement de la bourgeoisie voltairienne contre la bourgeoisie catholique rate, c’est contre et sur le prolétariat que retombe le ressentiment féroce de la bourgeoisie catholique; mais toutes les fois que le mouvement de la bourgeoisie voltairienne contre la bourgeoisie catholique réussit, c’est contre et sur le prolétariat que tombe l’ingrate vacance féroce de la bourgeoisie voltairienne enfin libre.
-
-Non qu’il faille attribuer au prolétariat un dévouement sublime, une vertu surnaturelle, un amour merveilleux et comme religieux, chrétien, du sacrifice, — d’un perpétuel sacrifice de classe pour le salut de la culture humaine.
-
-Il y a dans le prolétariat conscient des parties entières qui vont perpétuellement au secours de la bourgeoisie voltairienne contre la bourgeoisie catholique et généralement chrétienne consciemment, sachant parfaitement le peu que vaut la bourgeoisie voltairienne, attendant de la bourgeoisie voltairienne exactement le traitement que peut en attendre un prolétariat conscient; ces fractions du prolétariat conscient, averties, désabusées, vont tout de même perpétuellement au secours de la bourgeoisie voltairienne contre la bourgeoisie chrétienne et particulièrement catholique; c’est qu’elles se proposent perpétuellement de sauver, de conserver, même sous une forme restreinte, en attendant de les pouvoir généraliser, universaliser, certaines vérités, certaines libertés, en particulier de penser, de conscience, dont la bourgeoisie voltairienne, tout indigne, est, dit-on, provisoirement dépositaire; selon ces fractions du prolétariat dit organisé, qu’il vaut mieux nommer prolétariat conscient, la bourgeoisie voltairienne est, par l’effet d’événements qui la dépassent, provisoirement dépositaire de certaines vérités et de libertés qui la dépassent, et que nous devons provisoirement sauvegarder en elle, au risque de la sauvegarder elle-même, en défendant le tout ensemble, dépôt et dépositaire, humanité future, éventuelle, et bourgeoisie présente, actuelle, ensemble contre la bourgeoisie réactionnaire de droite, catholique, généralement chrétienne, contre le patronat catholique, généralement chrétien; le raisonnement de ces fractions prolétariennes est éminemment respectable; il demanderait un examen sérieux; mais dans l’examen sérieux que l’on en ferait il faudrait faire entrer en ligne de compte ceci que la bourgeoisie voltairienne, ayant depuis longtemps découvert elle-même le point cardinal de son détournement et le secret de sa force, exerce un véritable chantage historique sur ces fractions du prolétariat, chanterie dont le gage est précisément ce trésor de vérités et de libertés humaines, supérieures à la bourgeoisie, dont des événements qui la dépassent l’ont faite provisoirement dépositaire.
-
-De telles raisons respectables et discutables ne peuvent décider que quelques fractions particulièrement éclairées du prolétariat; c’est pour des causes beaucoup plus basses, et beaucoup plus mêlées, ce n’est pas pour des raisons et aussi hautes, et aussi pures, que la grande masse du populaire, inconscient, appuie le mouvement de la bourgeoisie anticatholique; c’est pour des causes qui ne tiennent aucunement à la culture humaine, à la civilisation, aux vérités humaines, aux libertés humaines; c’est enfin pour des causes qui ne relèvent que de la plus basse démagogie.
-
-La grande masse du populaire appuie le mouvement de la bourgeoisie voltairienne contre la bourgeoisie catholique, ou plutôt se jette à corps perdu dans le débat et prend à son compte pour ainsi dire ce mouvement parce que la grande masse du populaire a une imbécillité mentale et une imbécillité sentimentale; une imbécillité mentale qui la livre désarmée à tous les sophismes, à tous les entraînements de la démagogie; et une imbécillité sentimentale qui lui fait aimer d’une affection particulière tous les vices, tous les entraînements de la démagogie.
-
-Ainsi quand la grande masse du populaire emboîte le pas aux bourgeois anticatholiques, généralement aux bourgeois antichrétiens, quand la grande masse du populaire endosse même devant l’histoire et devant l’humanité la lourde responsabilité des mouvements anticatholiques, généralement des mouvements antichrétiens, il y a dans son cas énormément d’imbécillité mentale; premièrement le populaire inconscient et inorganisé demande aux bourgeois, aux bourgeois voltairiens, de lui accorder quelques fragments de justice sociale non pas comme les objets d’une revendication légitime et comme des objets justement exigibles, mais comme les récompenses facultatives d’un appui militaire prêté pour une bataille politique; ainsi le populaire ignorant et vénal remplace la révolution sociale, c’est-à-dire la revendication légitime de toute la justice sociale, par une servile demande gracieuse de faveurs partielles troquées pour une avance de force, d’autorité de commandement.
-
-Deuxièmement il faut une énorme imbécillité mentale pour croire, pour compter que les bourgeois voltairiens, une fois victorieux, tiendront leurs promesses, leurs engagements; énorme imbécillité mentale doublée d’une énorme ignorance de l’histoire, puisqu’il n’y a pas d’exemple que les bourgeois voltairiens, une fois débarrassés ou victorieux de leurs adversaires, de leurs ennemis, de leurs concurrents catholiques, généralement chrétiens, une fois nantis du pouvoir politique, aient tenu envers la classe ouvrière les engagements souscrits à l’heure d’un danger que l’on disait commun.
-
-Premièrement ensemble et deuxièmement le populaire ainsi abusé remplace la révolution sociale entière et légitime, universelle et droite, non seulement par un marché diminué, avili, fragmentaire, ce qui double cette imbécillité mentale, par un perpétuel marché de dupes. Premièrement le populaire achète ce qui n’est pas à vendre; il transforme en marchandise la justice; et deuxièmement la livraison de la marchandise n’a jamais lieu.
-
-Imbécillité sentimentale, beaucoup plus profonde encore et plus grave que l’imbécillité mentale; si le populaire ainsi abusé abandonne lâchement la revendication légitime de toute une révolution sociale pour un vil marché fragmentaire, ce n’est pas qu’il ne soit pas clair seulement, et si pour un perpétuel marché de dupe, ce n’est pas seulement qu’il ne sait pas escompter; beaucoup plus profondément, et beaucoup plus gravement, c’est qu’il aime d’une affection singulière les entraînements de la démagogie.
-
-Là est vraiment son cœur; là est sa dilection; là est sa voie, sa vérité, sa vie.
-
-Les citoyens qui parlent au peuple de travail et d’action, d’une révolution sociale de justice, d’une révolution sociale profonde essayée, commencée, patiemment poursuivie, achevée, accomplie, obtenue par le travail et par l’action, par l’effort, sont désagréables et impopulaires; mais les flatteurs et les perpétuels courtisans, les inventeurs de panacées reçoivent des fortunes immédiates et momentanément illimitées; surtout si leurs panacées politiques, surtout si leurs démagogies apportent un heureux assouvissement, et spécieusement justifié, aux éternels sentiments de la haine, et de l’envie, et de la jalousie.
-
-Un des moyens qui réussissent le mieux parmi les innombrables moyens heureux de l’éternelle démagogie consiste à lancer le populaire, préalablement entraîné, sur une minorité habilement circonscrite; le populaire est naturellement lâche, comme l’homme; comme il est naturellement bête; il ne demande qu’à se ruer sur des minorités déterminées; mais son bonheur est sans égal si on peut lui fournir en outre cette apparence, qu’en se ruant ainsi sur des minorités il se sacrifie noblement pour quelque grande cause, pour quelque salut de l’humanité; tomber sur le plus faibles ne procure qu’un bonheur mélangé; mais tomber sur de plus faibles, et se représenter cette opération comme un grand sacrifice, un tel redoublement donne le bonheur pur.
-
-Telle fut la double opération tentée naguère par la démagogie antisémitique, réactionnaire, nationaliste, antidreyfusiste; et qui réussit pendant plusieurs années; l’économie de cette opération était simple; en politiciens catholiques réactionnaires, qui la mirent en représentation, ne s’était formé une minorité dreyfusiste résolue; la démagogie consistait premièrement à représenter cette minorité dreyfusiste comme une minorité sémitique, ce qu’elle n’était pas, comme une minorité maçonnique, ce qu’elle n’était absolument pas, et pour cause, deuxièmement à représenter cette minorité juive comme dominante, comme écrasant la nation; de manière premièrement à lancer le populaire sur cette minorité représentée comme juive et deuxièmement à représenter ce populaire à lui-même comme accomplissant une insurrection sainte, comme se sacrifiant, noblement, comme se révoltant contre une oligarchie souveraine au prix des plus grands dangers; cette double opération réussit plusieurs années; le populaire avait le bonheur de se ruer sur une minorité, le double bonheur de sauver la France en se ruant sur cette minorité.
-
-C’est une double opération du même ordre, une double opération analogue et de tous points comparable que la double opération tentée aujourd’hui par la démagogie anticléricale, anticatholique, réactionnaire, nationaliste; et qui réussit depuis plusieurs années; l’économie de cette seconde opération double n’est pas plus compliquée; les politiciens radicaux réactionnaires, qui la mettent en représentation, ne se fatiguent pas davantage la mentalité, pour ainsi dire; ils ont un peu artificiellement constitué, circonscrit une minorité catholique, assez irrésolue; la démagogie consiste premièrement à représenter cette minorité catholique comme une minorité cléricale, deuxièmement à représenter cette minorité cléricale comme dominante, comme écrasant la nation; de manière premièrement à lancer le populaire sur cette minorité représentée comme cléricale et deuxièmement à représenter ce populaire à lui-même comme accomplissant une insurrection sainte, comme se sacrifiant, noblement, comme se révoltant contre une oligarchie souveraine au prix des plus graves dangers; l’insurrection est le plus sacré des devoirs; cette seconde opération double réussit depuis plusieurs années; le populaire a le bonheur de se ruer sur une minorité, le double bonheur de sauver la République en se ruant sur cette minorité.
-
-J’entends bien qu’on prétend que les catholiques dans l’État constituent une écrasante majorité, non une simple, faible et persécutée minorité; c’est du moins ce que prétendent leurs ennemis, leurs adversaires, leurs concurrents les bourgeois voltairiens; c’est ce que croit plus ou moins complaisamment ou fait semblant de croire le populaire plié aux entraînements de la démagogie.
-
-Nous ne pouvons entamer un aussi gros débat d’évaluation dans ce simple *avertissement;* mais personnellement je crois que dans presque toute l’histoire de l’humanité, et en particulier dans l’histoire de la France contemporaine la majorité de force et de domination, la majorité souveraine et de domination n’est constituée par aucun parti ayant un sens, par aucune majorité; elle n’est aujourd’hui et en France constituée ni par la minorité dreyfusiste, ni par la toute différente minorité sémitique, ni par la minorité maçonnique parasitaire, ni par la minorité nationaliste, ni par la minorité antisémitique, ni par la minorité catholique, ni par la moindre minorité protestante; mais à tour de rôle, selon les événements de l’histoire et selon les combinaisons politiques, parlementaires, des hommes, selon les fortunes et les évolutions et les dévolutions des entreprises, des institutions, chacune de ces minorités, pour se sauver elle-même de la persécution, ou pour asseoir sa domination propre, et se donner à son tour le rare plaisir d’exercer à son tour une persécution, autant qu’elle peut, par politique et par démagogie, exerce l’entraînement de la véritable majorité; qui est donc cette véritable majorité? cette véritable et perpétuelle majorité, c’est la lourde et lâche masse du populaire informe; car ce n’est pas seulement dans les assemblées parlementaires qu’il y a des masses flottantes, des libéraux populistes des plaines et des marais; ces planitudes parlementaires ne font que représenter d’énormes planitudes populaires; c’est ici un des rares cas où la représentation parlementaire en effet représente; il y a dans le pays des plaines infinies, des marais immenses.
-
-Les politiciens réactionnaires catholiques exerçaient incontestablement, il y a plusieurs années, une énorme autorité de commandement, une extrêmement dangereuse domination; mais il ne s’ensuit nullement, comme voudraient nous le faire croire leurs adversaires, leurs ennemis, leurs concurrents, leurs émules les politiciens bourgeois réactionnaires anticatholiques, il ne s’ensuit nullement que depuis plusieurs années leur situation soit demeurée la même; leur force en effet, leur autorité de commandement, leur force de domination ne résidait pas en eux-mêmes ; elle résidait dans les forces populaires, dans les masses que leur démagogie, au nom de la France, au nom de l’idée nationale, avait momentanément entraînées.
-
-Quand donc, de ce que les politiciens catholiques réactionnaires, il y a plusieurs années, ont commis les attentats les plus odieux contre la justice, contre la vérité, contre l’humanité, on conclut qu’aujourd’hui encore, et depuis plusieurs années, le catholicisme est également odieux, et également redoutable, nous, dreyfusistes de la première heure, nous nions formellement la conséquence ; la démagogie a tourné depuis ; elle est, comme toujours, du côté du plus fort ; et nous qui en temps utile avons défendu la liberté, la justice, la vérité, l’humanité contre les servitudes, contre les iniquités, contre les abus, contre les injures et les injustices, contre les faux et les parjures, contre les forfaitures, les crimes et les inhumanités de la démagogie antisémitique réactionnaire, nous reconnaissons parfaitement aujourd’hui où est la réaction, où est la démagogie, où est la domination.
-
-Nous avons depuis les premiers temps de l’affaire connu le goût même, la saveur, l’arrière-goût de la domination tyrannique ; cette connaissance est le résultat d’un apprentissage que nous avons fait ; aujourd’hui, formés par cet apprentissage même, nous connaissons où est le goût de la domination tyrannique.
-
-Momentanément en en fait, l’autorité de commandement dominante n’est pas dans le catholicisme ; et nous qui depuis les tout premiers commencements de l’affaire avons appris à connaître notre personnel politique parlementaire, et les masses populaires aussi, nous n’en voulons que cette preuve : si le catholicisme était aujourd’hui et depuis plusieurs années aussi dangereux qu’il était il y a plusieurs années, nous ne verrions point partir en guerre contre le catholicisme tant de politiciens valeureux, tant de comités intrépides, et tant de masses impétueuses, qui le flattaient, qui le ménageaient, qui le servaient du temps qu’il était redoutable.
-
-Un simple recensement de comparaison nous en donne la certitude ; il y a plusieurs années, dreyfusistes libertaires, nous avions contre nous la formidable ruée de tout le populaire, la trahison et l’oppression de tous les politiciens ; aujourd’hui, comme alors, socialistes libertaires, aujourd’hui et depuis plusieurs années, depuis quelques années seulement, pour combien d’années ? nous avons contre nous le mauvais vouloir et sur nous la suspicion de tout le populaire, la trahison et l’oppression de tous les politiciens ; comme l’avancement des hommes dans l’acheminement de la vie n’est point merveilleux et instantané, comme les générations de populaire et les générations de politiciens ne se renouvellent pas instantanément, ni en quelques années, à moins de supposer que dans un corps donné il peut y avoir deux majorités absolues qui n’aient pas d’*éléments* communs, ce à quoi l’arithmétique s’oppose immanquablement, à moins de supposer que dans un corps donné il peut y avoir deux unanimités qui ne soient pas formées des mêmes éléments, ce à quoi s’oppose infailliblement et la même arithmétique, et la logique formelle, par le principe d’identité, par le principe de non-contradiction, il faut bien admettre que ce sont les mêmes éléments populaires et parlementaires, sommairement, il faut bien que ce soient les mêmes masses et les mêmes politiciens qui naguère exerçaient la démagogie antisémitique et aujourd’hui qui exercent la démagogie anticatholique.
-
-Une simple inspection du personnel que nous connaissons, une simple expérience de recensement vérifie les résultats de ce simple raisonnement ; naturellement les tout premiers éléments des états-majors, trop évidemment engagés, n’ont pu permuter avec toute la célérité désirable ; mais dans les états-majors même, combien de retournements de vestes instantanés ; c’était ce même Viger, aujourd’hui sénateur, qui fut ministre de l’agriculture dans le ministère de M. Brisson, c’était ce même Bourrat, toujours prêts à nous fusiller ou nous faire enfumer dans nos tanières, ce n’est que dans une *histoire du dreyfusisme en France* qu’il y aurait lieu de poursuivre, sans jamais l’épuiser, ce recensement.
-
-Qu’il nous suffise aujourd’hui, et dans ce bref *avertissement*, de constater que l’opération démagogique effectuée par les politiciens bourgeois anticatholiques est exactement symétrique de l’opération démagogique précédemment effectuée par les politiciens catholiques bourgeois ; les démagogues radicaux se servent de la République exactement comme les démagogues nationalistes s’étaient servis de la France.
-
-Ni la France, tout de même cette grande nation de liberté, ni la République, ce régime de liberté, somme toute, ne sont responsables des accaparements, de ces contrefaçons et de ces détournements politiques ; il y a dans la réalité de la vie politique et sociale une importante minorité catholique sincère ; comme il y a une importante minorité socialiste sincère ; comme il y a une importante minorité de libres-penseurs sincères ; cette importante minorité catholique sincère a été exploitée, dans sa sincérité même, par tout un personnel de politiciens prétendus catholiques ; afin d’établir leur domination, ces politiciens prétendus catholiques, par les moyens de la démagogie, entraînaient la lourde masse amorphe contre la minorité socialiste sincère et contre la minorité des libres-penseurs sincères ; et pendant tout le temps que cette opération d’entraînement réussissait, pendant tout ce temps les politiciens professionnels du socialisme et de la libre-pensée, les politiciens prétendus socialistes et libres-penseurs, parasites, en réalité, du socialisme et de la libre-pensée, voyant que les affaires ne marchaient pas, se taisaient, se terraient, se défilaient, — ou pactisaient avec l’ennemi, flattaient l’ennemi, traitaient avec l’ennemi, se faisaient ennemis ; — et justement pour justifier l’entraînement de démagogie exercé, par eux, de la masse populaire et de la masse parlementaire, au nom et en exploitation de la minorité catholique sincère, le politicien socialiste et de libres-penseurs sincère, les politiciens catholiques, insincères, professionnels, reprochaient, attribuaient à cette minorité sincère ennemie justement les mauvaises qualités, les crimes et les vices des politiciens correspondants ; d’autre part une minorité socialiste et de libres-penseurs sincère, exploitée, dans sa sincérité même, par tout un personnel de politiciens prétendus socialistes et prétendus libres-penseurs, bourgeois en réalité, bourgeois, dogmatiques et parasites ; afin d’établir aujourd’hui leur domination, ces politiciens radicaux, radicaux-socialistes, socialistes parlementaires, prétendus socialistes, prétendus libres-penseurs, par les moyens de la démagogie, entraînent la lourde masse amorphe, la masse populaire et la masse parlementaire, contre la minorité catholique sincère ; — ici reconnaissons un manque dans la symétrie ; avouons que si les mêmes platitudes et les mêmes abaissements se précipitent aux pieds de la démagogie anticatholique réactionnaire qui se précipitaient aux pieds de la démagogie réactionnaire catholique, du moins les politiciens, prétendus catholiques, les politiques parlementaires, les chefs nommément catholiques paraissent avoir un peu plus, un peu mieux couvert leurs troupes que dans des événements symétriques nos chefs ne nous avaient couverts ; les chefs catholiques résistent à la bourrasque anticatholique un peu mieux que les chefs radicaux et radicaux-socialistes et socialistes parlementaires et socialistes prétendus révolutionnaires n’avaient résisté à la bourrasque antidreyfusiste ; — aussitôt après la symétrie reprend, en ce que, pour justifier l’entraînement de démagogie exercé, par eux, de la masse populaire et de la masse parlementaire, au nom et en exploitation de la minorité socialiste et de libres-penseurs sincère, les politiciens radicaux, radicaux-socialistes, socialistes parlementaires, socialistes prétendus révolutionnaires même, insincères, professionnels, reprochent, attribuent à cette minorité catholique sincère justement les mauvaises qualités, les crimes et les vices, les forfaitures et les faux, les injures et les iniquités des politiciens qui lui correspondent ; et dans la deuxième opération de démagogie, comme dans la première, le populaire et le parlementaire marche, parce que le populaire et le parlementaire se plaît à marcher magnifiquement, héroïquement, en troupe, en foule, ensemble du côté du plus fort.
-
-En morale, en sociale, ces deux opérations sont équivalentes, comme étant symétriques ; également immorales ; de part et d’autre une minorité sincère ; de part et d’autre un personnel taré de politiciens professionnels, plus ou moins parlementaires, exploitant cette minorité, usurpant la représentation de cette minorité ; de part et d’autre, pour faire le poids, la même masse populaire, que représente sensiblement la même masse parlementaire ; de part et d’autre, comme levier, une grande idée innocente, la France, des nationalistes, la République, des radicaux ; de part et d’autre, comme prétexte, et pour la justification, pour l’apparence, l’attribution, par le personnel politicien dominant, à la minorité adverse persécutée, des abus exercés, des crimes commis, en face du personnel dominant et au même niveau que lui, en haut, par l’autre personnel politicien, par le personnel politicien symétrique lui-même, et de tout point correspondant.
-
-Attribution également injuste de part et d’autre ; et mal fondée ; car il est aussi injuste d’attribuer les crimes et les abus politiques des politiciens catholiques aux hommes qui ont fondé le *comité catholique pour la défense du droit*, qu’il serait injuste de nous attribuer les crimes et les abus politiques des hommes qui se réclament de nous, du socialisme et de la pensée libre.
-
-Anticléricalisme, anticatholicisme traditionnel ne peut rien, ne vaut rien contre un christianisme, en particulier contre un catholicisme éminemment traditionnel ; c’est un fait que l’anticléricalisme, que l’anticatholicisme radical est honteusement traditionnel ; j’entends par là premièrement qu’il est traditionnel, et deuxièmement que lui-même en même temps il en a honte, qu’il s’en cache, et qu’il essaie de se faire passer pour qu’il n’est pas, pour nouveau, réformateur, novateur ; et même révolutionnaire ; il n’a ainsi ni pleinement la force traditionnelle, ni pleinement la force révolutionnaire.
-
-Anticléricalisme, anticatholicisme radical est traditionnel en ce premier sens qu’il n’a pas apporté à l’humanité pensante un mode nouveau de penser, de travailler, une méthode nouvelle, une matière nouvelle, une révolution mentale, une mentalité nouvelle ; mais au contraire que rien n’est si ancien, que rien n’est si vieux, si connu, si aboli, si entendu et réglé que ce que l’on me pardonnera de nommer la mentalité radicale anticléricale anticatholique ; tout homme quelque peu habitué, quelque peu exercé au travail intellectuel, au maniement des idées, au travail mental, sans hésitation, sans tâtonnement, du premier regard, au premier aspect, au son, à la simple résonance, reconnaîtra du premier coup, du premier abord une imagination radicale, une invention, une fiction radicale, à beaucoup de marques, mais en particulier à ce qu’elle a de vieux, de déjà vu, d’imité, souvent de contrefait, de péniblement recommencé ; le radicalisme est principalement un système de vieux qui veut se faire passer pour du neuf ; un socialisme seul peut rompre une tradition ; un socialisme seul, neuf, entièrement nouveau, du moins autant qu’une institution humaine, actuellement, est entièrement nouvelle, un socialisme, sincèrement et profondément, intérieurement nouveau, peut rompre une antique tradition, dans la mesure et au sens où il est permis honnêtement, où il est convenable de rompre une aussi antique tradition que la tradition catholique et généralement chrétienne.
-
-La situation du radicalisme et d’un socialisme envers la tradition catholique et généralement chrétienne est sommairement la suivante : le christianisme et particulièrement le catholicisme est essentiellement, profondément, intérieurement traditionnel ; et non seulement cela, mais il n’en est pas honteux, il n’en demeure pas confus, comme le radicalisme ; au contraire il s’en vante, il s’en fait gloire ; il se réclame de sa haute antiquité ; il sait, il dit, et il proclame que l’antiquité catholique et généralement chrétienne est la plus haute, la plus ancienne, la plus antique antiquité réalisée dans le monde occidental de culture, d’inquiétude, et d’avancement.
-
-En face et au regard de cette fierté, contre cette fierté, contre cette superbe, qui vaudra ; contre cette antiquité, contre cette réclamation, contre cette revendication, contre une antiquité aussi hautement revendiquée, aussi hautement traditionnelle, qui vaudra ; sera-ce une antiquité, une ancienneté bassement dissimulée, une ancienneté à la fois aussi ancienne et beaucoup moins ancienne ; aussi ancienne en ce qu’elle enveloppe, qu’elle implique les mêmes antiques bassesses, les mêmes antiques vilenies, les mêmes antiques misères, les — les mêmes antiques infirmités, les mêmes antiques platitudes, vanités, faiblesses, habiletés, — les mêmes antiques servitudes, les mêmes antiques avilissements humains ; et beaucoup moins ancienne en ce sens qu’elle n’implique pas les mêmes grandeurs antiques, les mêmes antiques forces, les mêmes antiques puissances et la même continuité ; non, tout radicalisme, étant à la fois traditionnel et honteux de ce qu’il est traditionnel, ne peut avoir pleinement ni l’avantage de la situation traditionnelle, ni l’avantage de la situation révolutionnaire ; traditionnel en réalité, il ne peut jamais donner que les illusions et les contrefaçons d’un mouvement révolutionnaire ; honteux de cette réalité, il ne peut jamais donner que des apparents démentis, en réalité les contrefaçons d’une conservation traditionnelle ; en comparaison du christianisme et particulièrement du catholicisme, le radicalisme manque de tout ce qui fait l’antique force traditionnelle ; en comparaison du socialisme, et en face du catholicisme, le radicalisme manque de tout ce qui fait une force neuve, révolutionnaire.
-
-Le christianisme et particulièrement le catholicisme a pleinement l’avantage d’une situation traditionnelle ; un socialisme a pleinement l’avantage d’une situation révolutionnaire ; le radicalisme, traditionnel, ne peut avoir pleinement l’avantage d’une situation révolutionnaire, honteux, ne peut avoir pleinement l’avantage d’une situation traditionnelle.
-
-Or ce qui peut valoir seulement contre une pleine situation traditionnelle, c’est une pleine situation révolutionnaire ; contre une pleine situation révolutionnaire une situation révolutionnaire atténuée ne vaut pas ; contre une pleine situation traditionnelle une situation traditionnelle atténuée ne vaut pas ; contre une pleine situation traditionnelle rien ne vaut qu’une pleine situation révolutionnaire.
-
-Ce qui fait la force d’une pleine situation traditionnelle, c’est que située actuellement elle ramasse dans l’action présente, et dans la vie actuelle, toute une humanité passée, toute une antiquité de vie de pensée, de sentiment, de passion, d’histoire ; contre cela rien, absolument rien ne vaut qu’une pleine action, une pleine situation révolutionnaire, c’est-à-dire non pas un renversement arbitraire, un retournement factice, une éversion politique, parlementaire, scolaire, livresque, mais au contraire un appel intérieur, un appel plus profond à d’autres forces humaines, à des humanités plus profondes, un nouveau et plus profond coup de sonde aux antiques, inépuisables et communes ressources.
-
-Contre une situation traditionnelle pleinement traditionnelle, contre une pleine situation traditionnelle, rien, absolument rien ne vaut qu’une pleine situation révolutionnaire, c’est-à-dire non pas une situation de transbordement ou de débordement autoritaire, arbitraire et livresque mais, au fond, un appel à une tradition plus profonde ; une révolution est un appel d’une tradition moins parfaite à une tradition plus parfaite, un appel d’une tradition moins profonde à une tradition plus profonde, un reculement de tradition, un dépassement en profondeur ; une recherche à des sources plus profondes ; au sens littéral du mot, une ressource ; ce n’est pas seulement parce qu’elles sont également puissantes, ce n’est pas seulement parce qu’elles sont également fortes, parce qu’elles sont des grandeurs du même ordre que seule une pleine situation révolutionnaire peut affronter une pleine situation traditionnelle ; ce n’est pas seulement parce qu’elles sont des grandeurs du même ordre ; c’est, beaucoup plus profondément, parce qu’elles sont des grandeurs de même espèce, de même nature ; c’est parce qu’elles constituent des opérations de même nature, la même opération à des profondeurs variables, et, autant que nous le pouvons, croissantes ; une révolution n’est vraiment et pleinement révolutionnaire et ne réussit comme révolution que si elle atteint, comme d’un coup de sonde, que si elle fait surgir et sourdre une humanité plus profonde que l’humanité de la tradition à qui elle s’oppose, à qui elle s’attaque ; elle ne vaut que si elle est dans le commerce une humanité plus profonde et, proprement, plus traditionnelle, que l’humanité courante, que l’humanité actuelle, usuelle, que l’humanité connue ; elle ne vaut que si elle apporte ce merveilleux renouvellement, ce merveilleux rafraîchissement de l’humanité, par approfondissement, qui donne tant de jeune ivresse aux véritables crises révolutionnaires, dans toute leur peine, dans toute leur misère, dans tout leur effort ; au fond une révolution n’est une pleine révolution que si elle est une plus pleine tradition, une plus pleine conservation, une antérieure tradition, plus profonde, plus vraie, plus ancienne, et ainsi plus éternelle ; une révolution n’est une pleine révolution que si elle met pour ainsi dire dans la circulation, dans la communication, si elle fait apparaître un homme, une humanité plus profonde, plus approfondie, où n’avaient pas atteint les révolutions précédentes, ces révolutions de qui la conservation faisait justement la tradition présente. Une pleine révolution, il faut littéralement qu’elle soit plus pleine, s’étant emplie de plus d’humanité, il faut qu’elle soit descendue en des régions humaines antérieures, il faut qu’elle ait, plus profondément, découvert des régions humaines inconnues ; il faut qu’elle soit plus pleinement traditionnelle que la pleine tradition même à qui elle s’oppose, à qui elle s’attaque ; il faut qu’elle soit plus traditionnelle que la tradition même ; il faut qu’elle passe et qu’elle vainque l’antiquité en antiquité ; non pas en nouveauté curieuse, comme on le croit trop généralement, en actualité fiévreuse et factice ; il faut que par la profondeur de sa ressource neuve plus profonde, elle prouve que les précédentes révolutions étaient insuffisamment révolutionnaires, que les traditions correspondantes étaient insuffisamment traditionnelles et pleines ; il faut que par une intuition mentale, morale et sentimentale plus profonde elle vainque la tradition même en traditionnel, en tradition, qu’elle passe en dessous ; loin d’être une suraugmentation, comme on le croit beaucoup trop généralement, une révolution est une excavation, un approfondissement, un dépassement de profondeur.
-
-De si loin revenons au radicalisme ; anticléricalisme, anticatholicisme radical est traditionnel en ce deuxième sens, particulier, que loin d’apporter à l’humanité pensante un mode nouveau de penser, de travailler, une méthode nouvelle, une matière nouvelle, une révolution mentale, une mentalité nouvelle, non seulement il n’apporte que du vieux, du déjà connu, mais ce vieux, ce déjà connu est du vieux catholique, du déjà connu catholique ; tout homme quelque peu habitué, quelque peu exercé aux comparaisons, aux rapprochements, aux analogies, aux méthodes comparatoires, au maniement de ces méthodes, qui ont tant contribué à l’avancement de nos connaissances, et aussi tout homme qui aura de quelque manière subi l’oppression de la domination catholique, et tout homme surtout qui, ayant subi de quelque manière l’oppression de la domination catholique, pour avoir tenu la même conduite morale et sociale, ensuite aura, exactement de la même manière, subi l’oppression de la domination radicale, tout homme réaliste, éprouvé, sans hésitation, sans tâtonnement, du premier regard, au premier aspect, au son, à la simple résonance, reconnaîtra du premier coup, au premier abord, dans une imagination radicale, dans une invention, dans une fiction radicale, toujours une inspiration catholique, retournée, grossièrement, imitée, obtenue par extrait et descendance, toujours le perpétuel esprit catholique, l’éternelle imagination, invention, fiction catholique ; c’est un fait d’histoire aujourd’hui si universellement admis, que le radicalisme, autoritaire, dogmatique, politique, parlementaire, gouvernemental est un cas particulier du catholicisme, exactement un cas particulier de retournement du catholicisme, que l’on me permettra de n’y pas insister davantage dans cet *avertissement* ; tout ce que j’en veux provisoirement dire est que c’est un cas si parfaitement réalisé que l’on pourrait, dans le besoin, en faire un cas typique, un cas *specimen* ; c’est un cas si parfaitement réalisé qu’il dépasse les cas imaginaires mêmes ; si, avant l’expérience de l’histoire, on avait voulu imaginer un cas particulier de retournement de catholicisme, on n’aurait jamais osé le supposer aussi topique, aussi parfait.
-
-Anticléricalisme, anticatholicisme radical, étant conservateur, ne vaut pas contre un christianisme, et particulièrement contre un catholicisme aussi puissamment conservateur ; un socialisme seul, pleinement révolutionnaire, peut affronter une aussi énorme puissance de conservation ; qui veut de la tradition, il va aux pleins traditionnalistes, aux chrétiens, aux catholiques ; et qui généralement veut de la conservation, il va aux pleins conservateurs, aux chrétiens, aux catholiques ; mais qui ne veut ni tradition, ni conservation, il va aux pleins révolutionnaires, aux socialistes, libertaires, anarchistes ; les situations bâtardes, les traditions atténuées, les conservations atténuées, comme les révolutions atténuées, n’obtiendront jamais que des fortunes accidentelles, des réussites politiques, truquées, des autorités de commandement précaires ; un radicalisme, politique, n’obtiendra jamais ni des dévouements entiers, ni des collaborations entières, ni des fortunes entières.
-
-Les dévouements entiers, les collaborations entières, les fortunes et les infortunes entières ne se sont jamais données qu’aux idées entières, aux théories entières, aux sentiments entiers, aux systèmes entiers.
-
-Les idées entières, les théories entières, les sentiments, les systèmes entiers seuls vivent et meurent, vivent ou meurent, vivent puis meurent, se réalisent dans la vie ou s’éternisent dans la mort ; à eux seuls reviennent ces deux formes de la réalité, la vie et la mort ; les autres se meuvent dans l’irréel, dans l’imaginaire, les autres ne vivent pas, comme ils ne meurent pas : ils font de la politique.
-
-Ainsi la conservation ne demande que des hommes ordinaires, ou des hommes de talent ; la révolution demande et des hommes ordinaires, et des hommes de talent, et, en outre, elle exige du génie, que ce soit le génie d’un homme, ou de plusieurs hommes, ou le génie plus profond d’une race, ou d’un peuple, ou d’une classe, ou enfin ce génie particulièrement profond qui naît d’une expérience continuée de la misère.
-
-La conservation ne requiert aucun génie, parce que la conservation est réalité réalisée, qu’elle conserve, lui confère de la réalité de quoi s’emplir ; la révolution au contraire exige impérieusement un génie, qui, ayant l’intuition d’une réalité non réalisée, lui confère cette réalité de quoi s’emplir.
-
-Une révolution est en face de la conservation correspondante non pas comme un adversaire, non pas comme un ennemi sur le même plan, non pas comme un antagoniste, mais comme un candidat au remplacement total.
-
-Ainsi une atténuation de la révolution est forcément à l’avantage de la conservation, puisque la conservation occupe ; une atténuation de la révolution, diminuant le remplacement ou l’éventualité du remplacement, renforce d’autant ce qui est, ce qui existe, ce qui est réalisé, puisque, en attendant, cela est toujours.
-
-Mais une atténuation de la conservation n’est pas forcément à l’avantage de la révolution, car la révolution n’occupe pas ; elle attend ; elle n’occupe qu’en idée, en génie ; elle n’occupe qu’une réalité éventuelle, une réalité non présentement, non actuellement vivante, une réalité non fonctionnant, non réalisée, non actuelle ; une atténuation de la conservation peut fort bien tourner à l’avantage d’une autre situation réactionnaire, d’une autre situation plus réactionnaire même, ou simplement d’une autre conservation ; ou généralement, et malheureusement, une atténuation de la conservation peut tourner en corruption ; l’atténuation de la conservation romaine impériale n’a pas, dans la réalité, tourné à l’avantage de la révolution chrétienne ; elle n’a servi qu’à léguer à la révolution chrétienne les germes, les corruptions de vice et d’autorité de commandement de la Rome impériale ; l’atténuation de la conservation politique en France dans les dernières années du second Empire n’a pas, dans la réalité, tourné à l’avantage de la troisième République ; elle n’a servi qu’à léguer à la troisième République les germes, les corruptions de vice et d’autorité de gouvernement du second Empire ; logiquement, la diminution, l’atténuation de la conservation romaine impériale pouvait tourner à l’avantage de la révolution chrétienne, et la diminution de la conservation, de l’autorité politique en France pendant les dernières années du second Empire pouvait tourner à l’avantage de la troisième République ; mais, en fait, il n’en a pas été ainsi ; que la faute en soit aux premiers chrétiens et aux premiers républicains, ou à des circonstances, à des événements indépendants de leur action, les faits sont là, et on pourrait multiplier les exemples ; et ils ne font que vérifier le raisonnement ; une atténuation de la révolution est forcément, automatiquement, à l’avantage de la conservation ; une atténuation de la conservation n’est pas forcément, automatiquement, à l’avantage de la révolution ; la conservation, la réaction joue à qui perd peut gagner ; la révolution joue à qui perd ne gagne rien ; la conservation ne risque pas tout ; la révolution risque toujours son tout.
-
-S’il en est ainsi, quiconque atténue, diminue la révolution fait en réalité les affaires de la conservation, quand il ne fait pas les affaires de la réaction ; quiconque atténue au contraire, diminue la conservation ne fait pas forcément ni automatiquement les affaires de la révolution ; c’est pour cela qu’il est rigoureusement vrai de dire que l’on voit dans la réalité beaucoup d’anciens ou de prétendus révolutionnaires trahir la cause de la révolution ; tandis que, pour cette raison et pour beaucoup d’autres, on ne voit pas de prétendus conservateurs trahir la cause de la conservation, qui n’est pas pour la révolution est contre elle ; qui n’est pas contre la conservation est pour elle ; une révolution a contre elle tous les neutres et tous les indifférents ; la conservation a pour elle tous les neutres et tous les indifférents.
-
-Ainsi encore tout ce qui est perdu pour une révolution est gagné forcément, automatiquement pour la conservation, ou pour de la réaction ; mais tout ce qui est perdu pour la conservation n’est pas gagné forcément, automatiquement pour la révolution.
-
-Tout ce qui est gagné sur une révolution est gagné forcément, automatiquement pour la conservation, ou pour de la réaction ; mais tout ce qui est gagné sur la conservation n’est pas gagné forcément, automatiquement pour la révolution.
-
-Ainsi enfin les fragments, les fractions de révolution ne constituent pas la révolution, tandis que les fragments, les fractions, les appoints de conservation constituent ou renforcent la conservation.
-
-Ce qui est gagné pour la conservation n’est gagné pour la révolution que si c’est total, ou au moment où ce devient total ; pour la révolution un gain n’est gain que s’il est un gain total, ou au moment où il devient un gain total.
-
-Tout est gagné pour la conservation ; tout gain est gain pour elle.
-
-Un commencement de révolution ne fait pas une révolution, même commencée, ne fait pas de la révolution, pas pour la valeur même de ce commencement ; un commencement de conservation fait une conservation, fait de la conservation, au moins pour la valeur de ce commencement.
-
-Un tiers de révolution ne fait pas de révolution, même pour un tiers ; un tiers de conservation fait de la conservation, au moins pour un tiers.
-
-Comme trois tiers de preuve ne font pas une preuve, ainsi trois tiers de révolution ne font pas une révolution ; trois tiers de conservation font de la conservation pour ces trois tiers.
-
-Parce qu’une révolution, n’ayant à sa disposition aucune réalité, réalisée, organisée, qui lui soit propre, qui soit sa matière et qui soit en elle, doit apporter elle-même, doit être elle-même une organisation ; au lieu qu’une conservation, ayant à sa disposition toute, ou presque toute la réalité politique et sociale, réalisée, par conséquent organisée, qui lui appartient, qui est sa matière et qui est en elle, n’a plus besoin d’apporter elle-même, d’être elle-même une organisation ; c’est le propre d’une organisation qu’elle n’est une organisation que si elle est totale, globale, absolue ; elle ne s’obtient point par une addition, par une juxtaposition de ses parties, mais elle n’existe que par une organisation, par une composition de ses membres.
-
-C’est pour cela que les fractions de conservation, même inorganisées, sont valables pour la conservation ; tandis que les fractions de révolution, si elles sont distinctes, si elles restent séparées, ne peuvent s’organiser et devenir valables pour la révolution, ni du fait de la révolution, ni du fait de la réalité ; tant que les fractions de révolution restent inorganisées elles-mêmes, tant qu’elles n’ont pas une organisation intrinsèque, elles ne peuvent attendre, de la révolution, de la réalité, une organisation introduite.
-
-Quand on fait sa part à la révolution, quand on limite la révolution, on ne fait pas de révolution, on tue la révolution ; quand on fait sa part à la conservation, quand on limite la conservation, on fait de la conservation, on fait vivre la conservation, elle trouve sa part bonne et s’en fait un avantage.
-
-On ne peut pas faire de la révolution ; on est tenu de faire, on ne peut faire que la révolution ; tandis qu’on peut parfaitement faire de la conservation, sans faire absolument la conservation.
-
-Si l’on veut bien prêter quelque attention à cette profonde disparité intérieure de la conservation et de la révolution, sans nier qu’il y ait eu des trahisons, des défaillances, des déviations individuelles ou personnelles, politiques, parlementaires, partielles, on s’apercevra que cette imparité profonde intérieure est peut-être la principale cause pourquoi il est si facile de faire de la conservation, et si difficile de faire la révolution ; pourquoi, par suite, il y a tant de gens qui font de la conservation, et si peu de citoyens qui font la révolution, tant de véritables conservateurs, si peu de véritables révolutionnaires ; enfin pourquoi nous voyons tant d’anciens ou de prétendus révolutionnaires devenir de véritables conservateurs ; ils suivent la ligne de la plus grande pente ; pourquoi nous voyons si peu de véritables conservateurs devenir de véritables révolutionnaires ; ils sont ou ils seraient contraints de remonter.
-
-Il est sage d’être conservateur, si l’on croit que la conservation vaut mieux que la révolution ; il est sage d’être absolument révolutionnaire, si l’on croit que la révolution vaut mieux que la conservation ; il n’est pas sage de fragmenter la révolution, si l’on croit que la conservation n’est pas bonne.
-
-Loin que ce soient les modérés, les socialistes parlementaires, les socialistes radicaux, les socialistes opportunistes, les radicaux-socialistes, les radicaux, les opportunistes, les modérés, les progressistes qui soient sages et les socialistes révolutionnaires qui soient fous, ce sont au contraire tous les républicains non socialistes révolutionnaires qui ne sont pas sages, parce qu’ils veulent fragmenter un tout indivisible, et ce sont les conservateurs et les socialistes révolutionnaires, de part et d’autre, chacun de leur bord, qui sont sages.
-
-Nous avons vu précédemment, et dans un certain détail, quelle était la situation du radicalisme anticlérical, anticatholique envers un catholicisme traditionnel, par ce qu’elle était envers la tradition même ; mais la tradition n’est qu’un cas particulier de la conservation ; la tradition est la conservation des usages, des habitudes, la conservation des mœurs ; la conservation est la tradition de tout ; la situation particulière du radicalisme anticlérical, anticatholique envers un catholicisme traditionnel et envers la tradition ne fait qu’annoncer la situation générale de ce même radicalisme envers un catholicisme conservateur, envers la conservation même, situation générale non moins misérable, non moins stérile, non moins précaire, non moins inégale ; car à une situation pleinement conservatoire, une situation pleinement révolutionnaire se peut seule opposer ; le radicalisme entend conserver la propriété individuelle des moyens de production et d’échange dans la mesure où cette conservation profite à ses intérêts politiques, parlementaires ; il entend ne conserver pas cette propriété, ou la supprimer, dans la mesure où elle nuit à ses intérêts politiques, parlementaires, par exemple quand il s’agit des biens ecclésiastiques ; il entend conserver la petite propriété, la petite agriculture, la petite industrie et le petit commerce, la petite boutique, dans la mesure où cette conservation profite à ses intérêts politiques, parlementaires ; il entend ne les conserver pas, ou les supprimer, dans la mesure où ils nuisent à ses intérêts politiques, parlementaires ; il entend conserver la petite propriété, agriculture, industrie, commerce, boutique, pourvu qu’elle soit radicale ; mais il entend ne la conserver pas, ou la supprimer, pourvu qu’elle soit réactionnaire et catholique ; il entend conserver le capitalisme, le plus grand capitalisme, le patronat le plus injurieux, et même il décore les patrons des rubans les plus rouges d’honneur, pourvu que les capitalistes subventionnent les journaux radicaux, pourvu que les patrons subventionnent, entretiennent des députés radicaux, soit directement et personnellement, soit subventionnant les comités ; quand ce ne sont pas les grands patrons eux-mêmes et les grands capitalistes qui sont, comme c’est le cas le plus fréquent, députés radicaux ; il entend conserver le nationalisme quand le nationalisme profite à ses intérêts politiques, parlementaires, par exemple contre le catholicisme romain ; il entend ne le conserver pas quand il nuit à ses intérêts politiques, parlementaires, quand il est par exemple le nationalisme catholique, réactionnaire ; ennemi du nationalisme réactionnaire, il ne se propose que de passer les nationalistes réactionnaires en nationalisme même ; il flatte bassement les associations militaires, les sociétés de tir et de gymnastique ; il entend conserver le surnaturel, merveilleux, miraculeux, il entend conserver le miracle quand la conservation du miracle profite à ses intérêts politiques, parlementaires, quand il s’agit par exemple du miracle politique, patriotique, démocratique, du miracle que l’on nous demande aujourd’hui d’accorder pour la reconnaissance surnaturelle de l’État moderne ; il entend ne pas le conserver quand le miracle nuit à ses intérêts politiques, parlementaires, quand il est, par exemple, le miracle catholique, ecclésiastique.
-
-CHARLES PÉGUY
+la politique anticléricale
+et le socialisme
+rue de la Sorbonne, au rez-de-chaussée
+
+Pour savoir ce que sont les Cahiers de la Quinzaine,
+il suffit d'envoyer un mandat de trois francs cinquante
+à M. André Bourgeois, administrateur des cahiers,
+8, rue de la Sorbonne, Paris. On recevra en spécimens
+six cahiers de la deuxième et de la troisième série.
+Nous mettons ce cahier dans le commerce; nous le
+
+vendons un franc
+
+L'essai que l'on lire a été publié pour la première
+fois dans la Revue Socialiste, numéro de novembre,
+15 novembre 1902. On doit noter à l'avantage de Gustave Rouanet, député, directeur de la Revue Socialiste,
+qu'il a justement et libéralement, comme directeur dela
+Revue, accueilli et mis en bonne place un article fortement contraire à la politique de gouvernement qu'il
+soutient comme député. Non seulement ce déplacement
+d'attitude est tout à l'avantage personnel de M. Gustave
+Rouanet, mais il est en général à l'avantage personnel
+de certains métiers.
+
+C'est un fait notoire, et notable, que dans les longs
+débats qui se poursuivent pour et contre la liberté de la
+conscience les revues et les livres, qui sont d'une matière et d'une forme plus épaisse, d'un travail plus épais,
+et, ainsi, presque toujours plus sérieux, ont pour la
+plupart défendu la liberté; au contraire la liberté n'a
+guère été opprimée que par des hommes de travail léger
+ou de nul travail, par des hommes de gouvernement, de
+parlement, de conférence, de discours, d'allocution, de
+journal, d'élections, de vice-présidence, toutes formes
+où les responsabilités s'atténuent, s'effacent et disparaissent.
+
+On peut avoir ou n'avoir pas, on peut avoir plus ou
+
+L. moins l'opinion de Berth sur la politique anticléricale
+et le socialisme: personnellement je crois que je suis
+devenu anarchiste comme il ne l'est pas; toutes opinions
+libres sont librement discutables; — ce qui est indiscutable, c'est qu'il y a plus, beaucoup plus de travail et
+beaucoup plus de réalité, beaucoup plus de pensée, beaucoup plus de réalité repensée, beaucoup plus de justice
+depuis trois ans dans tous les discours de tous les
+ministres, de tous les sénateurs, de tous les députés, de
+tous les conseillers généraux, de tous les conseillers
+municipaux, de tous les conseillers d'arrondissement,
+et dans les articles de tous les journalistes, sur les conflits primordiaux qui font l'objet de ces importants
+
+Les beaux temps de l'anticléricalisme sont revenus. Toute la politique actuelle gravite autour du
+péril clérical, et la lutte contre l'Église reprend plus
+vigoureuse que jamais. L'affaire Dreyfus a mis à
+le travail souterrain accompli par le catholicisme pour reconquérir la société moderne. Comme
+on l'a fait observer très justement, l'Église est en
+train de payer son attitude antirevisionniste; on n'a
+pas osé toucher à l'État-Major; les conseils de guerre
+sont encore debout; dans un pays aussi chauvin
+que le nôtre, aucun gouvernement n'oserait heurter
+de front la religion patriotique, cette religion que
+la Troisième République, pour sa part, a si diligemment cultivée. Mais si le pays est ardemment
+patriote, il est non moins ardemment anticlérical,
+— M. Jules Lemaïître, qui a se séparer de
+France un nationalisme radical et anticlérical
+aurait peut-être des chances de triompher, — et le
+ministère Waldeck-Rousseau a faire voter cette
+
+loi de représailles et de « défense républicaine »
+qui s'appelle la loi sur les associations ou plutôt la.
+loi contre les congrégations.
+
+A cette lutte contre le cléricalisme, les socialistes
+s'associent pleinement, sans réserves et sans réticences d'aucune sorte; ils renchérissent même sur
+les simples radicaux et vont jusqu'à proposer des
+mesures du plus pur jacobinisme. Et ce n'est pas
+seulement au Parlement que les socialistes tiennent
+le record de l'anticléricalisme: les maires socialistes
+passent leur temps à prendre les arrêtés les plus
+étranges et les plus bizarres dans le seul but de « taquiner » les curés. Et qu'on ne se permette pas la
+
+: moindre observation! Le « Bloc » ne badine pas, et
+on aura vite fait, si l'on tient à rester poli, de vous
+traiter de « métaphysicien de « dupe candide de
+
+« légiste ahuri de « libérâtre à moins qu'on
+n'insinue, plus brutalement et plus simplement, que
+vous trahissez la République, la Démocratie, l''Esprit moderne. Et cet état d'esprit est presque universel parmi les socialistes. Je relève seulement,
+comme protestations, un article de Briquet dans Le
+Mouvement socialiste, (x) déplorant les excès d'anticléricalisme où versent de propos délibéré les
+socialistes actuels, faisant voir combien la loi sur
+
+les associations contient de dispositions inquiétantes pour le' socialisme, s'étonnant des propositions jacobines que Breton, Allemane et d'autres
+osèrent déposer à la Chambre; je relève aussi la
+consultation de Bernard-Lazare, dans les Cahiers
+de la Quinzaine, (x) et les observations dont Péguy
+la fait suivre, et où, du point de vue dreyfusiste,
+l'étrangeté de la conduite actuelle desex-dreyfusards
+est très justement mise en relief. Mais, à part ces
+deux articles, nous n'avons nulle part faire des
+
+réserves: et tous les journaux socialistes, y compris
+l'Aurore, sont unanimes pour accabler de leurs
+louanges la politique du ministère.
+
+Malgré tout, et au risque de donner, nous aussi,
+dans la métaphysique et la libérâtrerie, nous voudrions examiner si cette fureur d'anticléricalisme est
+bien conforme aux principes socialistes et si, dans
+
+la lutte contre l'Église, d'autres moyens ne seraient
+pas plus réellement efficaces, en même temps que
+plus respectueux de la liberté.
+
+Il est évident, certes, que le socialisme doit lutter
+contre l'Église, puisque l'Église représente par ex-
+
+(1) Vingt-et-unième cahier de la troisième série.
+
+cellence l'esprit de domination et l'opposition au
+libre examen. Mais le socialisme doit dans cette
+lutte conserver une attitude originale et rester
+fidèle à lui-même. Or, son esprit est nettement antiidéologique; j'oserai même dire anti-idéaliste: Le
+socialisme n'est pas une doctrine, une science, une
+philosophie, un nouveau dogmatisme, un nouvel
+absolu; essentiellement réaliste et relativiste, il répugne, par conséquent, à tout idéalisme; car un
+idéal, qu'est-ce, sinon une abstraction qui prétend
+régenter le réel, le dominer, et qui, née d'un sentimentalisme toujours exclusif, conduit tout droit ses
+partisans à quelque nouveau fanatisme? Je sais
+bien que cette manière d'entendre le socialisme est
+susceptible de heurter beaucoup de gens; on rééditera, sans doute, l'accusation fameuse de « doctrine
+du ventre ». Le monde regorge de gens chez qui le
+“sentiment et l'idéal débordent, et qui voudraient
+calquer l'univers entier sur le patron rêvé par leur
+cœur généreux. Tous nos braves idéalistes partent
+Raison... et de la Liberté, et n'ont rien tant à cœur
+que d'opprimer les gens assez obtus pour ne pas
+concevoir à leur manière la Vérité, la Justice, la
+
+Raison et la Liberté.
+Que l'esprit du socialisme soit bien tel cependant
+et qu'il se caractérise essentiellement par l'opposition à toute idéologie nouvelle, rien de plus clair et
+de plus certain: qu'est-ce, en définitive, que le
+socialisme? Ce n'est pas autre chose qu'un mouvement social déterminé par la révolte du prolétariat
+contre l'ordre économique actuel. La classe ouvrière
+s'organise, crée des institutions, lutte pour son
+émancipation; cette émancipation est liée à la ruine
+de certains rapports sociaux objectifs; mais cela n'a
+rien à voir avec aucune théologie ni aucune métaphysique, et cela n'implique aucun credo nouveau
+que l'humanité dût adopter. La métaphysique,
+l'idéalisme, la religion, tout cela est du domaine
+sentimental, que le socialisme laisse libre et considère comme chose privée; cela seul est social qui
+est scientifique et impersonnel, susceptible d'être
+traduit en formules juridiques et de devenir le droit.
+C'est en ce sens que le socialisme moderne se dit
+scientifique; non qu'il croie à une science sociale
+planant au-dessus des classes, mais la science n'est
+à ses yeux qu'une systématisation de la pratique; et
+il est la théorie de la pratique prolétarienne: quand
+le prolétariat se sera élevé à la capacité et qu'il aura
+élaboré dans son sein de nouvelles formes de vie
+économique, son droit deviendra le droit social
+général, puisque le droit n'a rien d'absolu, mais se
+réfère toujours au système dominant des relations
+économiques. Or, c'est une évolution toute objective, toute réaliste, où l'idéologie n'a rien à faire et
+par où se concilient pratiquement des antagonismes
+théoriquement irréductibles. Et la révolution, qui en
+sera le terme, pourrait être pacifique, si le prolétariat accomplissait son devenir d'un mouvement
+libre, sans se heurter à la mauvaise volonté des
+classes dirigeantes. Une révolution idéaliste, au
+contraire, ainsi que Sorel en a fait si judicieusement la remarque, est presque forcément violente,
+sinon sanguinaire, — les gens qui ont le cœur généreux et de l'idéal à revendre voulant toujours faire
+le bonheur de l'humanité malgré elle. Le socialisme
+convie l'humanité, non à embrasser un credo nouveau, mais à vivre une nouvelle vie; ou plutôt, et ce
+sera parler plus exactement, le mouvement ouvrier
+crée des cadres nouveaux, des formes nouvelles de
+vie, où l'humanité pourra trouver plus de justice et
+- plus de liberté. Et c'est une création toute impersonnelle qui ne doit en rien violenter les volontés
+individuelles ou les croyances privées, en s'imposant du dehors par une force extérieure quelconque,
+étatiste ou autre, puisqu'elle sortira du jeu même
+des institutions modernes. Sans doute, à cette vie,
+à cette pratique nouvelle de l'humanité, correspondra une théorie nouvelle, une conception spécifique
+des rapports sociaux et pour tout dire, si l'on veut,
+une métaphysique originale; car, selon les principes
+
+marxistes, ce n'est pas la théorie qui domine la
+pratique, mais la pratique qui détermine la théorie;
+et, en dernière analyse, si le socialisme implique
+un idéal nouveau, c'est que cet idéal surgira des
+entrailles mêmes du réel; ce ne sera pas, comme le
+socialisme de Fourier ou de Saint-Simon, le produit
+arbitraire de quelque cerveau illuminé voulant
+régenter la vie sociale.
+
+Une telle révolution comporte, je le répète, un
+minimum de force, de contrainte et de violence;
+sinon, comment opérer? Il y a en France, actuellement, trois grandes classes dominantes: les classes
+précapitalistes, qui restent attachées à la religion
+catholique et dont l'idéal social est plus ou moins
+réactionnaire; les classes capitalistes, qui sont au
+pouvoir et se réclament des principes de 89; enfin
+la classe ouvrière, dont le socialisme est l'idéologie.
+
+Catholiques, républicains libres-penseurs, socialistes, ce sont les forces du passé, du présent et de
+l'avenir qui seheurtent; le problème consiste à assurer le triomphe des forces de l'avenir, mais comment? On peut suivre deux voies: la voie étatiste
+ou jacobine, qui procède par contrainte, croit à la
+puissance de l'Idée, ou plutôt y croit si peu, malgré
+l'idéalisme professé, qu'elle veut mettre à son service la force très positive, très matérialiste et très
+brutale, de l'État centralisé, — et ce n'est pas la
+
+moindre ironie des choses que de voir nos idéalistes
+se réclamer du très réaliste droit des Majorités,
+alors que nous, marxistes, qui soi-disant nous soucions fort peu de morale, nous sommes au contraire
+très jaloux en pratique de ne rien faire qui blesse
+la liberté et la tolérance.
+
+L'autre voie, la voie marxiste, économique, consiste à compter, pour créer l'unité morale et intellectuelle d'un pays et fondre les classes l'une dans
+l'autre, non sur des forces extérieures, mais sur le
+développement interne de la société elle-même;
+elle ne saurait, par conséquent, faire violence à
+aucune croyance, la violence venant toute des
+choses eiles-mêmes, non des hommes. Il est vraiment commode de gémir sur les deux jeunesses, sur
+les deux Frances; nos rêveurs d'unité dogmatique,
+intellectualiste et jacobine, cléricaux à rebours, ont
+
+toujours une conception ecclésiastique de l'unité;
+la Force, destinée à cette unification mystique et
+transcendantale, seule, change; le gendarme de
+l'État et l'instituteur laïque remplacent l'Inquisiteur
+et le frère ignorantin; la métaphysique des Droits
+de l'Homme se substitue à la métaphysique de saint
+Thomas d'Aquin; on en est quitte pour s'identifier
+ingénument avec la Raison et la Liberté et pour
+dire: je suis la Liberté; donc, si mon parti triomphe,
+c'est la Liberté qui l'emporte sur la servitude et le
+
+dogme! Mais vraiment, est-ce nous, socialistes, qui
+pouvons adopter une semblable façon de raisonner,
+nous à qui l'on reproche de créer un État socialiste
+dans l'État, d'opposer classe à classe, prolétariat à
+bourgeoisie, de diviser par la nation et de pousser à la guerre civile? Et n'avons-nous pas, en effet,
+l'ambition que le monde ouvrier se constitue à
+part du monde bourgeois, grâce à des organismes
+économiques, francs de toute tutelle civile ou religieuse, dressés aussi bien contre l'État que contre
+
+l'Église? Et, sauf le caractère parfaitement pacifique de nos intentions, demandons-nous autre
+chose à la classe bourgeoise que la liberté, le plus
+de liberté possible? Mais si nous réclamons pour
+nous une liberté pleine et entière, allons-nous travailler à la ravir aux autres? Ne devons-nous pas
+nous rappeler sans cesse, qu'intéressés plus qu'aucun autre parti à la liberté, toute mesure antilibérale
+est destinée fatalement à retomber sur nous de tout
+son poids? Il suflit de penser à l'article 12 de la loi
+Waldeck-Rousseau, cet article que quinze socialistes, plus anticléricaux que socialistes, n'ont pas
+hésité à voter! Non, moins qu'à personne, il ne nous
+est permis de pratiquer une politique aveugle et
+imprudente, hypnotisée par le moment présent;
+parti d'avenir, nous devons avoir au plus haut degré
+cette prévoyance, sauvegarde contre l'arbitraire,
+
+qui doit caractériser toute grande et large politique.
+A voir l'esprit dont républicains et socialistes sont
+animés aujourd'hui, ne dirait-on pas que les ministères sont soudain devenus éternels et les réactions
+impossibles? Et puis, non seulement la classe
+ouvrière a besoin du maximum de liberté pour
+pouvoir accomplir son devenir dans les cadres de
+la société actuelle, — et c'est en cela qu'elle est intéressée au premier chef au plein développement de
+l'entière démocratie, — mais sa mission historique
+n'est-elle pas, finalement, l''évanouissement de
+l'État dans la société, la résorption de l'organisme
+politique dans l'organisme industriel? Et n'est-ce
+pas dès lors un contresens sans nom, pour des
+socialistes, que de donner ainsi, tête baïssée, dans
+la frénésie de l'étatisme? La croyance à ce que
+Marx nommait si heureusement le surnaturel démo-
+“cralique s'est installée en souveraine dans la conscience socialiste actuelle. Il est vrai que, par
+contre, l'idée de la lutte de classe et les principes
+marxistes en général sont fort en baisse. Oui, il
+semble aux socialistes actuels que rien ne doive
+échapper à l'action miraculeuse de l'État: sa puissance mystique doit violenter le corps social, précipiter l'évolution, créer de toutes pièces une bienheureuse unité dogmatique. Il suffirait, par exemple,
+que l'État reprit le monopole de l'enseignement
+
+pour que, par dessus les antagonismes sociaux et
+par dessus tes classes, l'unité intellectuelle et morale
+de la nation fût rétablie: préjugé que de simples
+démocrates peuvent caresser, mais dont les socialistes ne sauraient que sourire. Autrefois, c'était
+dans l'unité d'un catéchisme religieux que nos rois
+rêvaient de maintenir l'unité nationale; aujourd'hui c'est d'un catéchisme civique que nos démocrates attendent le même miracle social. On se
+figure énorme et décisive l'influence de l'école sur
+. la société et sur la vie, en vertu de cette prénotion
+intellectualiste et antimarxiste, que l'Idée gouverne
+le monde et n'a qu'à paraître, soleil intelligible,
+pour que toutes les oppositions fondent à sa
+chaleur. D'ailleurs, comment des socialistes peuvent-ils s'exagérer à ce point les bienfaits et la
+valeur de l'enseignement étatiste? Essentiellement
+idéologique, aussi idéologique que l'enseignement
+de l'Église, reposant sur la croyance que la théorie
+: sans la pratique a une valeur souveraine, non
+seulement il n'a aucune portée socialiste, mais on
+pourrait dire qu'il est antisocialiste. Faut-il rappeler ce qu'écrivait Proudhon en 1851 (1): «.… La
+centralisation gouvernementale, en matière d'instruction publique, est impossible dans le ré-
+(1) Idée générale de la Révolution, pages 290-291.
+
+gime industriel, par la raison décisive que l'instruction est inséparable de l'apprentissage, l'éducation scientifique de l'éducation professionnelle.
+Il répugne que l'école soit séparée de l'atelier,
+et sous prétexte de perfectionnement, qu'elle
+tombe sous une puissance extérieure: séparer,
+comme on le fait aujourd'hui, l'enseignement de
+l'apprentissage, et ce qui est plus détestable encore,
+distinguer l'éducation professionnelle de l'exercice
+réel, utile, sérieux, quotidien, de la profession,
+c'est reproduire sous une autre forme la séparation
+des pouvoirs et la distinction des classes, les deux
+instruments les plus énergiques de la tyrannie gouvernementale et de la subalternisation des travailleurs. Que les prolétaires y songent! Si l'école des
+Mines est autre chose que le travail des mines,
+accompagné des études propres à l'industrie miné-
+Ÿale, l'école n'aura pas pour objet de faire des
+mineurs, mais des chefs de mineurs, des aristocrates… C'est ainsi que nous voyons les choses se
+passer dans notre régime d'oppression politique et
+d'anarchie industrielle. Nos écoles, quand elles ne
+sont pas des établissements de luxe ou des prétextes
+à sinécure, sont les séminaires de l'aristocratie. Ce
+n'est pas pour le peuple qu'ont été fondées les écoles
+Polytechnique, Normale, Saint-Cyr, de Droit, etc.;
+c'est pour entretenir, fortifier, augmenter la distinction des classes, pour consommer et rendre irrévocable la scission entre la bourgeoisie et le prolétariat. » — Ces paroles de Proudhon sont bien remarquables: non seulement elles indiquent, avec une
+admirable netteté, quel est en matière d'éducation
+l'idéal socialiste, mais elle font voir quelle valeur
+antisocialiste possède l'enseignement étatiste. Les
+socialistes, qu'on accuse de prêcher la lutte des
+classes, peuvent bien l'oublier, pour se suspendre,
+hypnotisés, aux crochets de l'État: la bourgeoisie,
+
+- elle, n'est pas si naïve et s'entend à maintenir sa
+domination en pratiquant sourdement cette lutte
+de classes, et cette séparation de classes, qu'elle fait
+un crime aux ouvriers de dénoncer ouvertement. Le
+devoir des socialistes, en tous cas, en matière d'enseignement, est clair et tout tracé: ce n'est pas de
+réclamer le monopole universitaire, mais de pousser au contraire le prolétariat à se donner lui-même
+un enseignement prolétarien. Les Bourses du Travail semblent l'avoir compris, et c'est un bon signe:
+dans cette voie, qui est une voie sûre, est l'avenir
+du socialisme. C'était l'opinion, non seulement de
+Proudhon, mais de Marx, (1) et l'on conviendra qu'en
+fait de devenir socialiste il est peu d'autorités plus
+indiscutables. Oui, que les syndicats ouvriers éten-
+
+Voir: Marx, à propos d'unité (lettre sur le programme de
+
+dent leurs attributions, créent tout un réseau
+d'œuvres sociales intéressant l'ensemble de la classe
+ouvrière et l'enveloppant, que les syndicats et coopératives de la ville donnent la main aux syndicats
+et coopératives de la campagne; et l'unité de la classe
+ouvrière se constituera sur le solide terrain de la
+vie économique, en dehors de tout sectarisme religieux ou politique. Les catholiques peuvent créer,
+eux aussi, des syndicats et des coopératives; mais la
+force des antagonismes sociaux est telle que ces
+créations ne sauraient compromettre sérieusement
+l'unité ouvrière en formation. Que la législation,
+mal inspirée, égarée précisément par cette croyance
+dans la vertu du surnaturel démocratique, ne vienne
+pas à la traverse; que les ouvriers se maintiennent
+sur leur terrain propre, et ils réaliseront l'unité.
+Or, seule, l'unité prolétarienne nous intéresse; car
+étle ne sera pas, comme l'unité que rêvent les catholiques et les bourgeois, uneunité dogmatique, transcendantale, faite par la subordination des producteurs aux non-producteurs, mais elle sera une unité
+pratique, réaliste, établissant le libre gouvernement
+des producteurs par les producteurs eux-mêmes. Ce
+n'est pas après tout de réciter tel ou tel catéchisme,
+fût-ce celui des Droits de l'Homme, qui fait les
+hommes libres et les producteurs sérieux dont la
+classe ouvrière a besoin pour parvenir à s'émanciper: ce qu'elle doit acquérir, c'est la capacité technique et l'aptitude à se diriger dans l'atelier auto-
+-nome, débarrassé de la tutelle capitaliste, afin de
+pouvoir démontrer l'inutilité du patronat et de
+résorber en elle, devenue majeure, l'État pensant,
+produit actuellement aussi bien par l'enseignement
+universitaire que par celui de l'Église.
+
+.. Mais, dira-t-on, vous n'envisagez que la classe
+ouvrière; or, en France surtout, où, à côté de la
+une petite bourgeoisie et une petite paysannerie
+très considérables, — et l'on ne peut plus compter,
+pour amener leur réduction, sur la fameuse loi de
+concentration capitaliste, reconnue aujourd'hui tout
+au moins inexacte, — la politique socialiste peutelle se ramener aux proportions resserrées d'une
+simple politique prolétarienne? Ne doit-elle pas
+forcément s'élargir en une politique démocratique?
+Les socialistes ne doivent-ils pas s'allier aux représentants des parties avancées de la bourgeoisie pour
+travailler au développement des institutions républicaines? N'est-ce pas l'opinion de Bernstein que
+la pleine et mûre démocratie est une condition
+nécessaire à la réalisation du socialisme, et Sorel
+
+lui-même n'a-t-il pas reconnu qu'au moins sur le
+côté spirituel de la vie sociale, il y avait accord
+entre la démocratie et le socialisme, si sur le côté
+économique il y avait contradiction? l'anticléricalisme n'est-il pas fatalement la maîtresse pièce
+d'une politique républicaine? La lutte n'est-elle pas
+entre la Révolution et l'Église? Comment dès lors
+le socialisme garderait-il cette sorte de neutralité
+passive et contemplative que vous semblez préconiser? Pour imparfait que soit l'enseignement de
+l'État, pour inadéquat à l'idéal que le socialisme se
+fait de l'éducation, n'est-il pas, malgré tout, bien
+supérieur à l'enseignement de l'Église? Son esprit
+n'est-il pas plus libre, son respect de la liberté
+intellectuelle de l'enfant plus grand? IL y a de
+l'exagération, de l'injustice même, à mettre sur le
+même plan l'enseignement universitaire et l'enseignement congréganiste: c'est toujours le sophisme
+guesdiste de a masse réaclionnaire, renvoyant dos
+à dos monarchie et république, réactionnaires et
+bourgeois. Que les syndicats ouvriers créent un
+compléter dans un sens nettement socialiste l'éducation ébauchée à l'école primaire, fort bien: mais
+cette ébauche n'est-elle pas meilleure à l'école primaire laïque qu'à l'école des Frères? C'est ici où
+vraiment la démocratie prépare le terrain au socialisme. D'autre part, n'est-ce pas l'intérêt du socialisme que la bourgeoisie soit à la hauteur de sa
+mission historique, et développe au plus haut
+degré les forces productives du pays? Une bourgeoisie hardiment révolutionnaire au point de vue
+économique, un prolétariat s'élevant librement à la
+capacité, ne sont-ce pas les deux conditions nécessaires à la réalisation du socialisme? Or, qui
+niera l'influence déprimante du cléricalisme sur
+l'énergie industrielle et économique d'un peuple?
+
+L'exemple de l'Espagne n'est-il pas là, cruellement
+probant”? L'enseignement clérical ne peut produire
+qu'une bourgeoisie émasculée, sans vigueur pour
+les luttes économiques modernes: laisser libre cet
+enseignement, c'est donc enlever au socialisme un
+de ses droits à la réalité. Et cette liberté même,
+indispensable au devenir prolétarien, ne faut-il
+pas l'attendre plutôt d'une bourgeoisie hardiment
+libérale, telle que l'enseignement laïque est certainement plus capable de la former? L'avenir
+du socialisme serait donc doublement compromis,
+si on laissait l'Église continuer à instruire la bourgeoisie. Allons-nous, maintenant, prendre au sérieux les objections d'un libéralisme abstrait?
+On ne peut pas assimiler la liberté d'enseigner
+aux autres libertés: celles-ci concernent des majeurs, celle-là des mineurs. On conçoit un enseignement supérieur libre; un enseignementprimaire,
+un enseignement secondaire libres, non.Ilne s'agit
+nullement de faire violence à des croyances; quoi
+qu'on en dise, l'enseignement de l'État est vraiment
+impartial, scientifique, respectueux de toutes les
+convictions. Concevrait-6n une justice à la merci
+des opinions et des partis? De mième que le Juge
+dit le droit, dans une pleine indépendance, et sans
+acception de personnes, de même le professeur doit
+dire le Vrai, d'un esprit libre de toute préoccupation extérieure. c'est seulement dans les établissements de l'État que le professeur peut jouir de
+cette liberté intellectuelle: ailleurs, il est l'esclave
+d'une secte, d'une croyance, d'une coterie, d'intérêts privés; il doit faire plier la science devant
+mille considérations subjectives ou sociales. Il ne
+faut pas exagérer, après tout, le caractère de classe
+l'État moderne: il est faux d'affirmer qu'il soit
+seulement le conseil d'administration de la bourgeoisie; déjà, dans la société actuelle, il représente
+une force supérieure et relativement indépendante
+des intérêts purement capitalistes, une force qui se
+pénètre et se charge de plus en plus de préoccupations morales, scientifiques, hygiéniques. Comprendrait-on, autrement, toute la législation sociale contemporaine? Et Marx, lui-même, ne faisait-il pas
+appel, entre autres mobiles, aux motifs d'ordre
+
+élevé, qui devaient guider la bourgeoisie dans sa
+conduite vis-à-vis de la classe ouvrière? Sans doute
+l'État actuel n'enseigne pas la morale, ni la politique, ni l'économie socialistes; mais sont-ce matières entrées définitivement dans la science? ‘Au
+surplus, c'est trop lui demander: il nous suflit en
+somme qu'il forme des esprits assez critiques, assez
+libres, assez scientifiques, pour pouvoir s'élever
+ensuite d'eux-mêmes à ce que nous croyons être la
+. vérité socialiste. Or, encore une fois, ces esprits
+libres, ne faut-il pas plutôt les attendre de l'Université que de l'Église? Et qu'on n'invoque pas la
+liberté du père de famille! L'autorité paternelle ne
+saurait être absolue; elle n'est qu'une délégation de
+la loi civile; celle-ci peut intervenir chaque fois
+qu'il y a abus, et en fait, elle intervient déjà de par
+les lois de fabrique et la loi de 1889 sur les enfants
+moralement abandonnés. n'y at-il pas un véritable abus de la puissance paternelle lorsque celleci attente à la liberté intellectuelle de l'enfant”? Et
+un enseignement aussi partial que celui de l'Église
+n'est-il pas, par définition, un attentat à la liberté
+de l'esprit? L'État ne saurait donc le supporter,
+pas plus qu'il ne saurait supporter une justice catholique, une justice protestante, une justice maçonnique, une justice, en un mot, livrée à l'arbitraire et
+au subjectivisme des croyances individuelles. Son
+
+rôle est de défendre la liberté de penser, de dire le
+Vrai impersonnel, comme il dit le Droit. serait
+assurément incapable de remplir ce rôle, s'ilétait la
+chose d'une secte ou d'une classe: mais, encore une
+fois, peut-on sérieusement ne voir dans l'État démocratique moderne qu'un État de classe? Après tout
+une société ne saurait vivre sans une certaine unité;
+il ne s'agit nullement de créer artificiellement une
+unité mystique et dogmatique, mais de réaliser ce
+minimum d'unité spirituelle qui s'exprime dans
+l'unanime adhésion à certains principes fondamentaux constituant l'armature juridique et morale
+d'une société. Cette unité est une unité pour ainsi
+dire matricielle, qui n'empêche en aucune façon
+l''éclosion des variétés individuelles; elle est le
+canevas commun sur lequel la Liberté peut bro-
+- der les dessins les plus divers. Un acte ne peut
+comporter deux directions divergentes ni relever,
+dans le même temps, de principes opposés; de
+même une Cité ne saurait admettre en soi deux
+spirituels contradictoires. Si la société moderne
+veut progresser dans le sens de la liberté, il faut
+done, comme disait Proudhon, que le spirituel de
+la Révolution se subordonne le spirituel chrétien.
+n'est nullement question de ravir aux catholiques
+les libertés essentielles: liberté de la presse, de réunion, d'association, liberté d'enseignement supérieur, toutes libertés, encore une fois, qui concernent des majeurs: ce qu'ils ne sauraient garder,
+c'est la liberté de l'enseignement primaire et secondaire: ici l'enseignement requiert, en définitive, La
+même sorte d'unité que la justice: on a aboli les
+justices locales et particulières; on doit abolir l'enseignement congréganiste. Il n'y aurait aucune
+atteinte à la liberté; il n'y aurait aucun jacobinisme; mais simplement l'affirmation du Droit révolutionnaire, devant qui, à peine de mort pour la
+
+civilisation moderne issue de 1789, le mysticisme et
+le subjectivisme chrétiens, dont l'essence est antijuridique et antisociale, doivent enfin s'incliner.
+
+; Telle est, résumée mais, croyons-nous, non affaiblie, l'argumentation que l'on pourrait nous opposer. Le problème, au fond, revient à déterminer
+quels rapports exacts le socialisme soutient avec la
+démocratie. La démocratie ignore les antagonismes
+de classes; elle prétend planer au-dessus d'eux;
+le socialisme, lui, a pour idée maîtresse et directrice, au contraire, l'idée de la lutte de classes.
+Sans doute, démocrates et socialistes sont d'accord
+pour réclamer le maximum de liberté, de droit égal
+pour tous, etc.; mais cet accord finaliste cesse dès
+
+qu'on en vient aux moyens. La démocratie, par
+cela même qu'elle ignore la distinction des classes,
+se fait une conception mystique et surnaturelle de
+l'État et tend par son seul organe à réaliser la
+liberté. Le socialisme, par cela même qu'il appuie
+au contraire sur l'opposition irréductible des
+classes, voit dans l'État un instrument de servitude
+qu'il faut plutôt abattre que fortifier. Pour lui, la
+lutte contre l'État est aussi essentielle que la lutte
+contre l'Église, alors qu'aux démocrates c'est la
+lutte contre l'Église qui est le point capital. Aussi
+les socialistes hésitent-ils à se servir de l'État pour
+diminuer l'influence de l'Église; ils craignent de
+jouer un jeu de dupes. Les démocrates ne sont
+jamais même eflleurés par une pareille crainte:
+tout ce qui est gagné par l'État sur l'Église est à
+leurs yeux un gain absolu pour la Liberté. Être
+libre, pour un démocrate, c'est avoir rejeté le joug
+clérical; le joug administratif lui pèse peu: pour en
+moins sentir le poids, l'illusion du contrôle parlementaire lui suffit. La liberté démocratique est plus
+. formelle que réelle. Pour un socialiste, être libre,
+c'est surtout posséder son instrument de production,
+faire partie d'un atelier autonome, débarrassé de
+toute tutelle, capitaliste ou administrative. La
+liberté socialiste possède un contenu plus concret,
+plus riche; sa notion est celle d'une capacité, d'un
+
+pouvoir réel, qui touche aux racines mêmes de la
+vie etne s'embarrasse pas de formes mensongères.
+Le démocrate croit avoir tout conquis avec la
+liberté intellectuelle et métaphysique; en réalité,
+timide et emprunté devant la vie aux cadres résistants, il s'y laisse enfermer avec une extrême facilité. Le socialiste, lui, estime que tout reste à faire,
+tant qu'il n'a pas brisé ces cadres: la liberté, pour
+lui, ce n'est pas l'Ariel descendant des cieux supérieurs pour tomber dans la prison terrestre, c'est le
+prisonnier qui, d'un rude effort, rompt les barreaux
+de sa cage et conquiert du même coup la liberté du
+
+Une semblable opposition de principes, et pour
+ainsi dire de tempérament politique, ne peut, on le
+conçoit, conduire socialistes et démocrates aux
+mêmes conclusions pratiques. Ils sont bien d'accord
+pour lutter contre la démagogie nationaliste et le
+cléricalisme, mais les démocrates ne voulant dans
+cette lutte que se servir de l'État, les socialistes
+hésitent: l'instrument leur paraît dangereux. Sans
+doute, il est au moins inexact de soutenir que l'État
+moderne n'est que le conseil d'administration de la
+classe bourgeoise; il est bon toutefois de ne jamais
+oublier qu'il est surtout cela, encore aujourd'hui.
+Et les influences, étrangères aux intérêts strictement
+capitalistes, qu'il peut subir, sont des influences
+
+socialisme. La démocratie radicale, en France, a de
+telles traditions, est animée d'un tel esprit, que le
+concours du socialisme à une politique dite de
+défense républicaine en est rendu très difficile, très
+sujet à caution. N'y aurait-il, entre la démocratie et
+le socialisme, que leur opposition sur la question
+du patriotisme, qu'elle suflirait à faire de leur
+alliance presque une mésalliance! La lutte contre
+la démagogie nationaliste est à l'ordre du jour:
+mais s'il y a un fait certain, c'est la responsabilité
+de l'enseignement primaire laïque dans la crise
+nationaliste. Les radicaux ont la prétention d'être
+plus patriotes encore que les nationalistes: lutter
+contre ceux-ci revient pour eux à battre le record
+du chauvinisme. On l'a bien à la rentrée des
+
+Chambres: M. Léon Bourgeois, le grand homme
+de la démocratie radicale, n'a-t-il pas cru devoir
+interrompre Jaurès opposant à la politique de
+revanche une politique de sincérité et de loyauté?
+Le général André et Pelletan n'ont-ils pas prononcé dernièrement d'assez étranges discours
+« revanchards Et M. Goblet, enfin, un des
+chefs du radical-socialisme, dans la lettre que la
+Dépêche a publiée, (x) ne voit qu'un moyen de
+
+. lutter contre le nationalisme, c'est d'être plus nationaliste que lui.
+
+Mais ce n'est pas seulement sur le terrain du
+patriotisme qu'il y a opposition entre le socialisme
+et la démocratie, c'est aussi sur le terrain de la
+législation sociale et ouvrière. Les simples démocrates tendent invinciblement au socialisme d'État,
+qui n'est, comme on l'a dit, que la caricature du
+socialisme. Pour eux, socialiser, cela veut dire
+étatiser, transformer en un service administratif
+‘public un service privé; pour les socialistes, socialiser signifie remettre aux mains des producteurs
+eux-mêmes la direction de la production. Les démocrates ne veulent que substituer à la tutelle capitaliste la tutelle de ce patronat collectif qu'est l'État,
+l'Administration; or, les ouvriers ne veulent plus
+
+d'aucune tutelle, fût-ce celle d'un État très bienveillant, très pénétré de ses devoirs, très soucieux
+de morale et d'hygiène, comme ne peut manquer de
+l'être, selon les radicaux, la haute et noble personnalité d'un État vraiment démocratique. Accroissement des pouvoirs de l'État, tel serait le résultat
+d'une politique radicale, alors que le but des
+socialistes est l'extension des attributions syndicales
+et la résorption de l'organisme politique gouvernemental dans l'organisme prolétarien. Dira-t-on que
+le socialisme, en France surtout, ne peut rester
+
+exclusivement ouvrier et qu'on ne peut attendre du
+prolétariat seul la transformation totale de la
+société? Opposera-t-on à la formule de Marx, selon
+laquelle c'est au prolétariat à éduquer la société,
+l'affirmation contraire: la classe ouvrière doit-elle
+encore être éduquée par la société? Mais il faut
+justement s'entendre sur le sens de cette éducation
+du prolétariat par la société, en l'espèce l'État: le
+socialisme soutient que c'est au prolétariat à se
+former lui-même et qu'iln'y a de véritable formation
+prolétarienne qu'au sein du prolétariat lui-même;
+c'est évidemment le sens de la formule: l'émancipation des travailleurs doit être l'œuvre des travailleurs eux-mêmes. La société ne peut dès lors:
+intervenir que comme auxiliaire; elle ne saurait
+prétendre à un rôle tutélaire. Ce qu'elle doit faire,
+c'est donner aux organismes prolétariens des
+occasions d'agir, de se développer, d'exercer leur
+liberté, d'accroître leur capacité juridique; car il
+n'y a encore que l'usage de la liberté qui soit eflicacement et profondément éducatif. Craindre les abus
+de la liberté, se méfier d'elle, la mettre en tutelle,
+appréhender les excès de la « tyrannie syndicale
+voilà qui est peut-être conforme au caractère
+français, mais qui n'est nullement « socialiste ».
+L'État, en France, a toujours traité les associations
+comme les parents français traitent leurs enfanis,
+
+en mineurs éternels. Que l'on ait peu, chez nous, le
+sens de la liberté, que l'esprit public soit peu développé, que l'individualisme français soit un individualisme puéril, fait plutôt de caprice, d'arbitraire,
+d'un amour de l'indépendance animale, mesquinement égoïste, bien différent en cela de l'individualisme anglo-saxon, qui unit, lui, si fortement
+au sens de l'initiative personnelle celui de la
+
+solidarité sociale, — ce n'est pas douteux. Ce n'est
+pas en vain que des siècles de centralisation
+
+monarchique, césarienne et démocratique, ont pesé
+sur nous, pétrissant nos âmes dans le moule d'une
+docilité invincible mème aux plus fiers accès de
+révolte et de révolution. Mais le socialisme est
+précisément la réaction la plus caractérisée contre
+cette « tradition nationale ». Proudhon, toute sa vie,
+
+a combattu les jacobins, les partisans de la démocratie une et indivisible, à laquelle il opposait le
+système fédératif. Et tous ceux qui ont
+Commune de Paris, de Marx, savent que les conceptions politiques du grand philosophe socialiste
+allemand n'ont pas, finalement, différé de celles que
+défendit, inlassable, le grand philosophe socialiste
+français. « L'unité de la nation, écrit Marx, ne
+devait pas être brisée, mais au contraire organisée
+d'après la constitution communale et devenir une
+réalité par la destruction du pouvoir central qui
+
+prétendait être le corps même de cette unité, indépendant de la nation, — dont il n'était qu'une
+excroissance parasite, — et supérieur à elle. En
+même temps qu'on amputait le vieux pouvoir gouvernemental de ses organes purement répressifs,
+on arrachait à une autorité qui usurpait la prééminence et se plaçait au-dessus de la société ses
+fonctions utiles pour les rendre aux agents responsables de la société même... En réalité, la constitution communale eût restitué au corps social toutes
+les forces absorbées jusque-là par l'État parasite
+paralyse le libre mouvement. Par ce seul fait, elle
+eût été le point de départ de la régénération de la
+France. » (x) Et Sorel nous semble avoir dorné la
+véritable interprétation de la lutte des classes et
+indiqué au devenir prolétarien son orientation
+
+“Yéritable, lorsqu'il fait dépendre du développement
+autonome des syndicats l'avenir du socialisme.
+Dira-t-on que le mouvement ouvrier en France a
+peu de chance de prendre cette direction, que, lui
+aussi, sera obligé de s'adapter au génie séculaire de
+la nation, à la tradition étatiste? Il se peut, mais, en
+tous cas, le devoir des socialistes est de travailler à
+combattre cette tradition, et c'est ce qui rend, encore
+
+(1) La Commune de Paris, traduction Charles Longuet, Jacques
+
+une fois, le concours du socialisme et de la simple
+
+Mais examinons le problème de plus près. L'avenir du socialisme, dit-on, est suspendu à deux conditions: il faut, d'une part, que la bourgeoisie soit
+au point de vue économique hardiment révolutionnaire, qu'elle développe à leur plus haut degré les
+: forces productives du pays; il faut, d'autre part,
+que le prolétariat puisse, d'un mouvement libre,
+s'élever à la capacité, afin de pouvoir un jour diriger
+L'atelier collectiviste légué par le capitalisme.
+Autrement dit, le socialisme se réalisera si dans un
+pays la bourgeoisie est, d'une part, assez hardie pour
+donner au capitalisme tout son développement, et
+assez large d'esprit, d'autre part, pour laisser le
+prolétariat s'élever librement à la capacité. Mais,
+insiste-t-on, est-ce d'une bourgeoisie encapucinée,
+cléricalisée à outrance, cagotisée jusqu'à la moelle,
+qu'on peut attendre cette hardiesse et ce libéralisme?
+Est-ce l'enseignement congréganiste qui pénétrera
+la bourgeoisie française, par tempérament déjà si
+timorée et si réactionnaire, de cette vigueur industrielle et de ce large esprit social?
+
+Nous savons tout le mal qu'on peut dire de l'enseignement clérical, mais nous demanderons, à
+notre tour, si ce n'est pas se bercer d'étranges illusions que de compter sur le monopole universitaire
+
+pour redonner à la bourgeoisie cette hardiesse et
+cette liberté d'esprit dont l'enseignement de l'Église
+l'aurait soi-disant châtrée. Sans doute, nous n'irons
+pas jusqu'à mettre absolument sur le même plan
+l'Université et l'Église; il y aurait là, en effet, de
+l'exagération, voire de l'injustice. Mais la différence
+est-elle si grande? Ne sont-ce pas là, en somme,
+deux grands corps idéologiques, ayant en gros les
+mêmes défauts essentiels, aussi mal adaptés l'un
+que l'autre aux nécessités de la vie économique
+moderne? M. Gustave Le Bon, dans le livre qu'il
+vient de faire paraître, la Psychologie de l'éducation, dresse contre l'Université, d'après l'enquête
+officielle elle-même, un réquisitoire dont on ne
+saurait méconnaître le grand fond de vérité. Et l'on
+aura beau remanier les programmes, essayer
+« d'adapter la lourde machine à la société contemporaine; ce sera toujours la même chose; quoi
+qu'on enseigne, comme on l'enseignera d'après les
+mêmes méthodes intellectualistes, on aura toujours,
+comme résultat, les mêmes esprits faussés par l'idéologie, les mêmes caractères affaissés par l'inertie,
+les mêmes âmes sans ressort ni direction. D'aucuns
+affirment que la réforme actuelle ne fera qu'augmenter encore le nombre des aspirants fonction-:
+naires. Et il faudrait compter sur le monopole
+universitaire pour infuser à la bourgeoisie française,
+
+fatiguée et craintive, une vigueur, une hardiesse
+nouvelles! Il nous donnera, assure-t-on, des esprits
+libres, affranchis de tout dogme. Cela même est-il
+sûr? Un esprit libre, c'est un esprit qui sait voir le
+réel, qui n'a aucune œæillère, aucune lunette s'interposant entre la réalité et son jugement pour le prédisposer et, partant, le fausser; et l''éducateur idéal
+est celui qui s'efface le plus derrière son élève, de
+manière à influencer le moins possible son esprit et
+
+à le laisser bien voir, bien regarder, bien observer,
+
+selon la force de ses yeux. La grande machine universitaire est-elle, plus que l'Église, proche de cet
+éducateur idéal? S'il y a une empreinte jésuite, n'y
+a-t-il pas une empreinte universitaire? Avec la
+centralisation actuelle, au surplus, si favorable à la
+domination d'une caste pensante, se posant en Anti-
+Église, (x) et si l'on considère l'état d'esprit régnant
+dans les milieux radicaux, le monopole universi-
+
+. taire aboutirait presque nécessairement à la mise
+en tutelle du pays par une coterie politique. A la
+vérité, on peut faire de beaux discours sur l'enseignement créateur de liberté spirituelle; mais ce
+qu'il y a de plus sûr, c'est que la liberté ne s'enseigne pas; et c'est par dérision sans doute qu'on a
+
+(1) Voir à ce sujet l'essai de Sorel sur l'Église et l'État, page
+
+liberté se conquiert par un contact incessant avec le
+réel, la vie, le mouvement des choses et des idées;
+seule la participation effective et pratique à des
+institutions peut la développer. Nous avons exposé
+plus haut, d'après Proudhon, quel était l'idéal socialiste en fait d'éducation: il consiste à combiner
+l'enseignement et l'apprentissage, c'est-à-dire à fondre l'école et la vie, de manière à confronter de
+bonne heure l'esprit avec le réel, à donner le plus
+tôt possible le sens de la responsabilité et de l'initiative. Un enseignement idéologique, fût-il le plus
+impartial du monde, ne peut engendrer qu'une
+liberté intellectuelle abstraite et négative, fabriquer
+des dilettantes, des dialecticiens, des amuseurs, des
+esthètes de l'intelligence; dans le monde des idées
+pures, il n'y a aucune responsabilité; on peut dire
+que c'est le royaume de la fantaisie transcendantale,
+‘où l'on peut tout soutenir, toutavancer, tout plaider,
+puisque jamais la réalité, au-dessus de laquelle on
+se balance tout à loisir, n'inflige de démenti immédiat ni ne force à un choix pratique où la responsabilité soit engagée. Or, être libre, ce n'est pas planer
+abstraitement au-dessus des choses sans pouvoir
+jamais, dans leur tissu compact, insérer une action;
+mais c'est savoir s'organiser avec le réel pour le
+dominer. Et le réel, c'est la complexité et la variété:
+plus donc il y aura d'écoles diverses, avec des
+
+méthodes diverses et des enseignements divers, et
+plus il y aura de chances pour que les esprits soient
+libres. Le malheur, en France, c'est qu'il n'y a
+guère, pour distribuer l'enseignement, que deux
+qui d'ailleurs se copient l'une l'autre: l'Église et
+l'Université. Prise ainsi entre ces deux énormes
+marteaux-pilons, qui brisent tous les cerveaux,
+la Liberté a peine à grandir; elle végète, elle s'étiole.
+L'Université, seule, vaudra-t-elle mieux? On soutient
+quelquefois que c'est la concurrence de l'Église qui
+déprime l'enseignement de l'État. Mais l'Université
+a été seule pendant un demi-siècle: était-elle alors
+soutient au contraire que si l'Université s'est réformée, quelque peu, depuis 1850, c'est sous l'aiguillon
+de la concurrence congréganiste. (1) Il n'a peut-être
+pas tort. Dira-t-on que, débarrassée de sa rivale,
+l'Université pouvoir se décentraliser, faire pénétrer partout la vie avec l'autonomie? L'État ne
+serait ainsi qu'un tuteur provisoire, qui, après avoir
+déblayé le terrain des ennemis trop encombrants,
+rentrerait dans la coulisse et laisserait la liberté
+s'avancer librement sur la scène. Cette hypothèse
+nous paraît bien peu probable. Ce n'est pas à l'heure
+(1) Problèmes politiques, voir article sur la Liberté de l'enseigneoù les républicains songent à rétablir le serment
+politique, à surveiller de près tous les fonctionnaires; ce n'est pas à l'heure où le vent politique
+souffle au jacobinisme officiel, où l'on veut créer
+l'unité morale du pays par la récitation unanime
+d'un catéchisme civique, que la centralisation se
+relâcher et laisser respirer un peu la France. Décentraliser, ce serait rendre aux influences locales,
+régionales, particulières, un libre jeu; et les catholiques, après avoir été chassés par la grande porte,
+pourraient rentrer par mille petites fenêtres dans
+l'enseignement public. Ce serait à recommencer;
+l'unité laïque serait de nouveau compromise. Non,
+c'est à choisir: ou la liberté d'enseignement pleine
+et entière, pour les catholiques aussi bien que pour
+les autres, ou le monopole universitaire dans toute
+
+Dire: l'État seul, par son indépendance des intérêts privés, locaux, des coteries et des sectes, peut
+donner un haut enseignement vraiment scientifique
+et assurer à ses professeurs toute la liberté intellectuelle dont ils ont besoïn; assimiler l'enseignement
+à la justice et donner pour fonction à l'enseignement public de proclamer le Vrai comme les tribunaux déclarent le Droit; et vouloir supprimer
+l'enseignement privé, comme on a aboli les juridictions ecclésiastiques, c'est une théorie très séduisante, mais un peu spécieuse, il nous semble.
+L'impartialité de la justice, nous la connaissons,
+nous socialistes, pour qui la justice n'est encore le
+plus souvent que la plus partiale des justices de
+classe. Nous savons aussi quelle est l'indépendance
+du juge dans le système de centralisation politique
+actuelle. L'impartialité de l'enseignement, l'indépendance du professeur, seraient du même aloi.
+D'ailleurs, où sont ces vérités dont l'État serait
+
+détenteur? Sauf en matière de sciences, où la certitude est plus grande, il y a encore partout matière à
+controverses; en morale, histoire, littérature, philosophie, il n'y a point de vérités indiscutables, et
+les esprits se partagent. Il n'y a pas de physique
+catholique, bourgeoise ou socialiste, mais il y a une
+morale catholique, une morale bourgeoise, une
+morale socialiste, il y a une histoire catholique, une
+bourgeoise, une socialiste. L'État va-t-il les enseigner toutes impartialement? laissera-t-il chaque
+professeur enseigner ce qu'il croit, en conscience,
+être le vrai? Mais ce serait en fait rétablir la
+liberté de l'enseignement. Va-t-il choisir, émettre
+des vérités qui seront officielles: mais de quel droit
+l'État choisirait-il? Pratiquement, un État de classe
+le fait, et l'État bourgeois actuel enseigne sa morale,
+son économie, son histoire. Mais nous tombons en
+pleine partialité, en pleine tyrannie: que devient la
+
+liberté? que devient le vrai impersonnel? Soutiendra-t-on qu'il y soustraites déjà à la controverse,
+un certain nombre de vérités morales, historiques,
+littéraires, philosophiques, et que, d'ailleurs, ce qui
+importe, c'est moins ce qu'on enseigne que la
+méthode par où on l'enseigne? Mais les méthodes
+elles-mêmes sont controversables: l'État sera-t-il
+détenteur de l'unique bonne méthode? Et qui déterminera les points soustraits à la controverse? On a
+beau faire: de quelque façon que l'on s'y prenne,
+l'enseignement ne peut que refléter la société, et si
+dans une société il y a diversité d'opinions, il ne
+peut pas ne pas la traduire. On ne saurait, par
+aucun moyen connu, créer théoriquement une unité
+qui n'existe pas praliquement. Croit-on d'ailleurs
+
+que dans cette espèce de duel où l'on acculerait
+l'école et la société, ce soit nécessairement l'école
+qui triompherait? Les familles catholiques, obligées d'envoyer leurs enfants au lycée, lui feraient
+une guerre sourde, sournoise, acharnée: qui de la
+famille ou du professeur serait le plus fort? Même
+en prenant en considération l'esprit d'indépendance
+qui souffle parmi les enfants modernes, l'issue de
+ce duel apparaît fort incertaine. On invoque la
+liberté de l'enfant; mais on pourrait tout aussi bien,
+avec un tel argument, limiter la liberté de la presse,
+par exemple, que la liberté d'enseignement. A voir
+
+comment la presse arrive à façonner l'esprit des
+foules, à créer d'étranges fanatismes, on pourrait,
+au nom de la liberté de ces mineurs que sont encore
+les peuples, demander le monopole de la presse par
+l'État. L'homme qui lit tous les jours l'Intransigeant, la Libre Parole, le Petit Journal, a la mentalité aussi peu libre que l'enfant dressé par l'Église
+dans ses écoles. Peut-on dire même que les jour-
+
+_naux soi-disant libres-penseurs respectent mieux la
+liberté de leurs lecteurs? Hélas, non, il s'en faut
+étrangement. Personne, cependant, ne demande la
+limitation de la liberté de la presse.
+
+ÆEt puis, en définitive, n'a-t-on pas exagéré l'incompatibilité entre le catholicisme et l'esprit moderne? Sans doute, si l'homme était partout et
+toujours un {out psychologique parfaitement cohérent dans toutes ses parties et logiquement systématisé, il y aurait, à notre sens, incompatibilité
+absolue entre le catholicisme et l'esprit moderne.
+Un catholicisme libéral est, au fond, un pur nonsens. Mais l'homme n'est nullement ce tout bien
+coordonné, rigoureusement agencé; c'est un mélange complexe, chaotique, où peuvent coexister
+les états les plus contradictoires. Des savants
+comme Pasteur, des philosophes comme Lachelier,
+des observateurs sociaux comme MM. Paul Bureau
+et Paul de Rousiers, sont catholiques: ont-ils
+
+l'esprit moins moderne que n'importe quel député
+du « Bloc républicain La vie religieuse, c'est la
+vie intérieure, domaine complexe et mystérieux, —
+royaume de la liberté spirituelle, incommensurable
+avec la vie sociale, politique, économique. Aussi
+faut-il se garder de croire que telle religion implique
+nécessairement telle économie, ou telle économie
+telle religion. Entre la vie économique et la vie
+spirituelle, la relation n'est pas aussi simple. Les
+peuples anglo-saxons sont des peuples remarquables par leur esprit d'initiative et leur sens de la
+liberté: est-ce uniquement parce que leur formation
+religieuse a été protestante? Les peuples catholiques sont plus artistes, moins utilitaires, moins
+adaptés aux luttes industrielles, plus dociles,
+malgré des révoltes et des soubresauts révolutionnaires: est-ce uniquement parce que le catholicisme a pétri leur âme? Il y a des catholiques en
+Amérique, il y en a en Angleterre; la Belgique est
+catholique. Le Nord de la France est catholique et
+pourtant c'est que se déploie la plus vive activité
+économique de tout le pays. N'est-ce pas plutôt une
+question de race, et ne faut-il pas distinguer, avec
+M. Le Bon, les Anglo-Saxons et les Latins? Les
+peuples imprègnent beaucoup plus une religion de
+leur esprit que la religion ne les imprègne euxmêmes du sien. Sans doute, il y a réaction de la
+
+religion sur l'homme, et renforcement par elle des
+qualités ou défauts naturels d'un peuple. Mais en
+gros, il reste plutôt vrai de dire avec Marx que
+c'est l'homme qui fait la religion et non la religion
+l'homme. Encore est-il que l'homme est un produit
+historique prodigieusement complexe, et l'on peut
+se demander avec Sorel (x) si la faculté mystique
+acquise par l'humanité avec le christianisme se perdra jamais. La religion est peut-être un fait irréductible, avec lequel il faut par conséquent compter.
+Quoi qu'il en soit, ce qu'il importe de constater,
+c'est qu'aujourd'hui personne ne conteste plus la
+nécessité de travailler au progrès économique: tout
+le monde, y compris les catholiques, est obligé d'y
+collaborer. Et s'il se manifeste des tendances susceptibles de compromettre l'avenir économique,
+elles se rencontrent aussi bien parmi les soi-disant
+libres-penseurs, grands pontifes de l'esprit moderne, que parmi les catholiques. M. Le Bon, dans
+son livre sur la Psychologie de l'éducation, parle
+d'écoles techniques fondées par des Frères, où les
+méthodes d'enseignement sont excellentes, alors
+que les élèves des écoles techniques de l'État sont
+malaisément utilisés par l'industrie ou l'agriculture.
+C'est un exemple de la facilité d'adaptation de
+
+l'Église à la civilisation moderne. On a beau dire:
+l'initiative individuelle est plus souple, plus inventive, qu'une administration, une bureaucratie. Et
+les vraies racines de l'esprit de liberté qui nous
+anime aujourd'hui ne sont pas dans telle ou telle
+idéologie, religieuse ou laïque, mais surtout dans le
+caractère essentiellement révolutionnaire de l'économie moderne.
+
+Il ne nous semble donc pas que ce soit le monopole universitaire qui puisse insuffler à la bourgeoisie cette hardiesse industrielle et cette largeur
+
+5 d'esprit social que l'on envisage avec raison comme
+une des conditions auxquelles l'avenir du socialisme est suspendu. A notre avis, ce n'est pas d'une
+réforme de l'enseignement public que pourrait
+venir le salut, mais de la classe ouvrière elle-même.
+
+« C'est ici qu'elle pourraït être l'éducatrice de la
+société, loin d'être sa pupille et son élève. Que le
+prolétariat, fortement pénétré de l'esprit socialiste
+et révolutionnaire, s'organise en puissants syndicats, et que ceux-ci luttent sans relâche, avec une
+énergie également éloignée des emballements et
+des compromissions, avec un sens si haut de leur
+responsabilité, que leur autorité morale puisse
+s'imposer aux patrons et à la masse ouvrière, — ei,
+en conquérant de hauts salaires et de courtes journées, ils forceront la bourgeoisie à renouveler son
+
+outillage industriel, à sortir de sa quiétude, à devenir hardiment progressiste; ils la contraindront
+aussi à renoncer à tout paternalisme, à toute fausse
+philanthrophie, à tout gouvernement patronal, et à
+reconnaître dans la classe ouvrière une force matérielle et morale qu'on ne peut plus domestiquer,
+mais avec qui l'on doit compter, arbitre de la production, vraiment capable, jalouse autant de la
+qualité du travail que de ses droits et de sa dignité,
+
+; la classe dirigeante enfin! Le prolétariat pourrait
+ainsi, tout en s'éduquant lui-même, en éliminant de
+son sein toute démagogie comme toute docilité étatiste, éduquer la bourgeoisie elle-même et, avec elle,
+toute la société, qu'il entraînerait hors des voies
+croupissantes du gouvernementalisme à outrance,
+
+de la centralisation étouffante, du protectionnisme
+effréné. Un tel esprit d'initiative et de progrès soufflerait dès lors sur la société qu'aucune réaction ne
+serait plus à craindre; la Liberté serait désormais
+invincible! Dira-t-on que la faiblesse du mouvement syndical en France ne permet pas d'en
+augurer un si brillant avenir? Et qu'étant donné
+l'état inorganique, où végète encore la classe ouvrière française, un rôle aussi providentiel ne
+saurait lui être attribué? Nous répondrons qu'en
+Angleterre même le mouvement ouvrier a passer
+
+par cette phase de faiblesse inorganique; et s'il y a
+
+incontestablement des différences de race et de traditions historiques qui créent entre la classe ouvrière
+anglaise et la classe ouvrière française de notables
+différences psychologiques, il ne faut pas oublier
+non plus que la caractéristique de l'ère moderne,
+c'est la mise au second plan des facteurs biologiques et purement psychologiques désormais
+dominés par le facteur économique. Avouons donc,
+au lieu de gémir sur l'infériorité du mouvement
+ouvrier en France, que les socialistes ont peutêtre dans cette infériorité leur part de responsabilité. Comptant trop, précisément, sur l'État,
+attendant leur salut d'un miracle politique, ou
+d'une catastrophe révolutionnaire, les ouvriers
+français ont trop négligé leur organisation économique pour perdre leur temps et leurs forces dans
+les voies douteuses d'un socialisme purement élecToral. La propagande socialiste a été à la fois jusqu'ici trop idéaliste et trop matérialiste: trop idéaliste, en faisant miroiter devant les yeux du
+prolétariat français la possibilité messianique d'une
+conquête rapide des pouvoirs publics; trop matérialiste, en ne pénétrant pas les ouvriers français
+d'une idée assez haute de leur mission et de leur
+responsabilité dans le devenir moderne, en négligeant de leur dire que leur émancipation dépendra
+autant de leur élévation morale que de leur élépation politique. Nous n'avons pas encore essayé, en
+définitive, les voies de la liberté: pourquoi désespérer d'elle? Ou le socialisme se dégagera, lui et la
+société française, du bourbier où l'étatisme, combiné avec la démagogie, risque de les enlizer l'un
+et l'autre, et la classe ouvrière s'engagera résolument dans les voies de la liberté; ou il faut déclarer
+que le socialisme n'a aucun avenir en France, et
+
+que, forcé de s'adapter à de séculaires et désastreuses traditions, il laissera notre pays achever sa
+décadence et tomber, à l'instar de l'Espagne, au
+dernier rang des nations européennes.
+Ce n'est pas dans cette voie, il faut l'avouer, que
+l'on semble s'engager, et la politique actuelle, suivie
+par le « Bloc républicain » et soutenue sans réserve
+par les socialistes, est faite pour inspirer les plus
+vives inquiétudes à tous les vrais amis de la liberté.
+Et quel paradoxe! La politique de défense républicaine est née de l'affaire Dreyfus; c'est à la lumière
+de cet événement tragique, qui a secoué si violemment la société française, que le péril clérical est
+l'offensive contre l'Église. Cependant, de quoi s'agissait-il, dans cette fameuse affaire? — De droit indi45 ni.
+
+viduel, supérieur à toute raison d'État; le dreyfusisme, c'est lanégation intrépide, héroïque, obstinée,
+farouche, de toute raison d'État. aujourd'hui,
+— et Bernard-Lazare l'a parfaitement marqué dans
+sa consultation aux Cahiers de la Quinzaine, (1) —
+on ne parle plus que de raison d'État de la pensée
+moderne; il n'est plus question que d'intérêt supé-
+Raison. Et au nom de cet intérêt supérieur, on foule
+aux pieds tous les droits individuels, avec la même
+désinvolture, avec le même cynisme, qu'il y a quatre
+ans les nationalistes immolant Dreyfus sur l'autel
+de la Patrie. Maintenant que les dreyfusistes sont
+au pouvoir et qu'ils ont la force, voici que l'éternel sophisme, voici que l'antidreyfusisme éternel
+obscurcit leur conscience, et la fait trébucher dans
+”. l'éternel mépris du Droit. La passion anticléricale,
+égale à la passion nationaliste, aboutit, comme toute
+de la liberté pour l'ennemi, le non-conformiste.
+On ne raisonne plus, on frappe; on ne discute
+plus, on court sus à l'Infâme. L'arrêt critique est
+complet: la haine domine, furieuse, grossière, impérieuse, terrible à tout empêcheur de hurler en )
+rond. Nous avons connu les débordements sauvages
+(4) Voir le vingt-et-unième Cahier de la troisième série (août 1902).
+
+de la rage nationaliste: nous connaissons aujourd'hui ceux de la rage anticléricale; ils ne nous
+changent guère: dent pour dent, œil pour œil; pour
+Jaurès lui-même, la justice, c'est le talion! Il semblait que, d'une lutte comme l'affaire Dreyfus, la
+d'autre lumière que celle de la Vérité et du Droit, et
+c'est à cela que nous aboutissons! IL n'y a pas
+d'exemple d'une telle banqueroute. Il est vrai
+qu'une fois accaparé par les politiciens, si prudents,
+si circonspects au début, sinon hostiles, le grandiose et héroïque mouvement de justice devait
+avorter. La politique gâte tout ce qu'elle touche; les
+politiciens n'ont jamais ce que c'était que le
+Droit: ils ne connaissent que des forces, des majorités, des blocs. On pouvait espérer que Jaurès,
+Pressensé, qui jouèrent dans la tragique tourmente
+un rôle si grand et si noble, échapperaient à la
+contagion politicienne: ils approuvent sans réserves. La lecture des journaux socialistes est
+édifiante. On y lit couramment que tel fonctionnaire
+ferait bien de ne pas mal parler d'un gouvernement
+qui le paie, comme si le socialisme n'était pas précisément la révolte de la liberté contre tout patropat, collectif autant qu'individuel! On y lit des
+appels à l'arbitraire administratif contre des professeurs nationalistes, dans le même temps où l'on
+
+proteste au nom de la liberté des professeurs socialistes. On y approuve l'idée monstrueuse du serment
+politique, renouvelée de l'Empire, et que M. Combes
+veut remettre en honneur. Nous enfin, qui journellement protestons contre l'emploi de l'armée dans
+les grèves, et qui tressons des couronnes de gloire
+aux soldats qui refusent, par conscience socialiste,
+de marcher sur les grévistes, nous entendons réclamer toutes les rigueurs de la justice militaire et de
+l'arbitraire gouvernemental contre des officiers
+coupables d'obéir à leur conscience de chrétiens!
+En tout cela, aucun sens de la justice, aucun souci
+de tolérance, aucun esprit de liberté; du pur sectarisme, du pur jacobinisme! Vraiment la conscience
+socialiste, depuis quelques années, s'est singulièrement adultérée. Est-ce sous l'influence des intellectuels socialistes? On a constater un retour au
+sentimentalisme trouble de 48; mais, comme le dit
+si finement Anatole France, le sentiment, c'est la
+musique de l'intérêt; il n'est pas étonnant que
+s'obscurcisse l'idée du Droit, à laquelle le sentiment,
+autant que l'intérèt, est irréductiblement étranger.
+Combien cependant était préférable, il y a dix ans
+tout au moins, l'attitude du Parti ouvrier français, combien plus respectueuse de la liberté
+individuelle, combien plus digne et plus haute! Le
+maire de Roubaix, Carrette, — le fait est cité par
+
+Briquet, (x) et mérite d'être signalé — faisait faire
+maigre aux enfants le vendredi dans les cantines
+scolaires instituées par la municipalité collectiviste.
+Aujourd'hui, on l'accuserait sans doute d'être un
+affreux clérical, et les maires socialistes actuels,
+loin de faire montre d'une telle largeur d'esprit,
+n'oñt qu'un souci: gêner dans ses manifestations
+légitimes l'exercice du culte catholique, sous prétexte qu'elles portent atteinte à la liberté de conseienee des autres religionnaires et des non-croyants.
+Conception ratatinée de la liberté, qui, d'une faculté
+positive, expansive, fait une prudence mondaine,
+attentive à ne choquer personne! Comme si la
+liberté était si prude qu'elle ne saurait sans scandale supporter une liberté voisine!
+
+Ce n'est pas dans un esprit aussi mesquin et aussi
+étroit que nous devons penser à défendre la eivilisation moderne. La civilisation moderne repose sur
+
+- la liberté, et c'est en restant sur le terrain de la
+liberté et de la tolérance qu'il nous faut la sauver
+des périls évidents dont elle est menacée. Si nous
+limitons arbitrairement la liberté des autres pour
+accroître la nôtre, nous ne ferons, sans grand profit,
+que nous mentir à nous-mêmes; car, s'il est au
+moins étrange d'entendre les cléricaux crier: vive
+
+la liberté, il ne l'est pas moins que des libéraux se
+réclament d'elle pour la ravir à leurs adversaires.
+Il ne faudrait pas justifier la spirituelle boutade de
+M. Faguet, faisant dire aux libéraux: (Nous vous
+demandons la liberté quand vous êtes au pouvoir,
+parce que ce n'est pas votre principe; et nous vous
+la refusons quand nous y sommes, parce que c'est
+le nôtre. » Sachons au contraire profiter des libertés
+conquises, sans enlever aux autres des droits que
+nous avons soustraits à leur tyrannie. Nous ne
+savons pas, dit-on, en user; nous les laissons dépérir entre nos mains: il nous faut la tutelle de l'État.
+Mais si vraiment nous avons besoin de tutelle, si
+nous sommes indignes de la liberté et avons soif
+de servitude, qu'importe alors la nature de cette
+servitude: autant l'Église que l'État! La meilleure
+manière de restreindre la liberté de ses antagonistes, c'est d'être plus actif, plus inventif qu'euxmêmes; c'est de démontrer par l'effet, pratiquement,
+la supériorité de son principe; c'est de se développer
+hardiment dans le sens de ses idées. A la civilisation moderne donc de faire éclater en des œuvres
+concrètes et vivantes la beauté supérieure et la
+valeur intrinsèque de son idéal. Trois mesures
+générales, à notre sens, s'imposeraient:
+1° Une mesure négative: la séparation de l'Église
+et de l'État; plus de budget des cultes; une législation précise et sévère sur la mainmorte territoriale
+et foncière; car, sans vouloir enlever à l'Église la
+possibilité économique de vivre, et faire de la
+séparation une tentative déloyale d'égorgement
+indirect du catholicisme, il est permis de parer aux
+dangers évidents pour la société civile d'un développement exagéré de la mainmorte foncière. La
+séparation dégagerait définitivement l'État civil de
+: tout caractère religieux; la religion deviendrait
+chose libre, cesserait d'être chose officielle; la
+situation respective de la société civile et de la
+société religieuse serait nette et franche. Actuelle-.
+ment, sous le régime concordataire, il y a entre
+Rome et le gouvernement français un système de
+transactions en vertu duquel le Pape laisse au gouvernement français, s'il continue à protéger les
+missions catholiques étrangères, carte blanche dans
+sa lutte contre les congrégations: c'est ainsi que
+l'on a la politique double d'un anticléricalisme
+intérieur et d'un cléricalisme extérieur. Gette
+situation fausse cesserait; et, si un parti catholique
+pur se constituait, comme en Allemagne, les questions n'en seraient posées qu'avec plus de précision. (1) » Une mesure déjà plus positive: une large
+(t) Voir à ce sujet ce que dit Sorel, Essai sur l'Église et l'Etat,
+pages 41-42 et suivantes.
+
+décentralisation politique et administrative qui
+redonnerait la vie, avec l'autonomie, à la société
+française, assurerait un franc et large essor à toutes
+les libertés, et permettrait ainsi à la cité moderne
+de mieux se défendre contre les empiétements du
+clergé. Proudhon, dans son livre sur le Principe
+Jfédératif, a fort bien posé la question: « Je vous
+- en préviens, écrit-il, (1) pour peu que le clergé le
+veuille, pour peu qu'il lui plaise d'appuyer ses
+candidatures de quelques démonstrations de réforme et de progrès, en peu d'années il est sûr
+d'obtenir au scrutin populaire plus de nominations
+que la démocratie et le gouvernement réunis. Que
+dis-je? C'est lui-même qui deviendra l'organe de la
+démocratie... Jusqu'à présent le clergé n'a pas
+profité du droit qu'assure à tout ecclésiastique la
+législation de 89, mais pourquoi? C'est que depuis
+89 la situation de l'Église, ses rapports avec l'État,
+son influence sociale ont été réglés, d'une autre manière, par le Concordat. Mais supprimez le Concordat, abolissez le budget ecclésiastique, et comme
+saint Paul fabriquait des tentes pour vivre, le prêtre
+fera du commerce, de l'industrie, de l'enseignement, de la politique enfin, et de l'économie politique avec tous les citoyens et vous verrez bien
+Du Principe fédératif, chapitre VII, pages 120-122-123.
+
+autre chose. Pour moi, si l'on me demande comment je pense sortir de cet effrayant cercle vicieux
+qui nous montre dans les éventualités de l'avenir,
+parmi les suggestions d'une société redevenue
+mystique à force de matérialisme, un califat universel sortant d'un scrutin universel, je déclare,
+dût-on me taxer de monomanie, que je n''aperçois
+d'échappatoire que dans la fédération... Supposons
+
+dans la confédération un développement extraordinaire du sentiment religieux, donnant lieu à des
+prétentions exagérées de la part du ministère ecclésiastique et aboutissant à un conflit entre les deux
+ordres, temporel et spirituel. Possible alors que le
+clergé, jouissant comme le reste du peuple des
+droits civils et politiques, obtienne une certaine
+influence dans l'administration des localités; possible que l'évêque devienne, dans un canton, président du Sénat, du Corps législatif, du Conseil
+d'État. Jamais l'Église ne pourra devenir maîtresse
+de la confédération; jamais le suffrage universel ne
+fera d'une république fédérative un État pontifical.
+La proportion des cleres dans le corps électoral
+étant naturellement fort limitée, le principe d'autorité et d'unité tout à fait subordonné, toujours,
+en cas de conflit, l'intérêt politique et économique,
+c'est-à-dire temporel, anticlérical, l'emportera sur
+l'intérêt ecclésiastique... Contre un cataclysme des
+
+consciences, je ne connais, je le répète, de remède
+que la division des masses, non seulement par États,
+communes et corporations, mais par églises, synaj gogues, consistoires, associations, sectes, écoles.
+Ici l'unité, loin de faire obstacle au péril, l'aggraverait encore. L'entraînement des masses, un jour
+folles d'impiété, le lendemain ivres de superstition, s'accroît de toute la puissance de la collectivité. Mais à la fédération politique, joignez la
+fédération industrielle, à la fédération industrielle
+ajoutez celle des idées, et vous pouvez résister à
+tous les entraînements... Faites-le donc, encore
+une fois, ce pacte de libre union; il n'est pas trop
+tard; et non seulement vous n'aurez plus à vous
+inquiéter de la papauté devenue pour moitié
+puissance du siècle, mais vous tenez l'Église tout
+entière, révolutionnée dans son chef et forcée de
+marcher avec la liberté, et vous échappez à
+l'inconvénient de soulever contre vous l'univers
+3° Proudhon nous indique aussi la troisième mesure générale à prendre, mesure, celle-là, tout à fait
+positive et décisive: joindre à la fédération politique la fédération industrielle, pratiquer une politique hardiment sociale. De quoi, en effet, s'agit-il
+en définitive? D'arracher le peuple à la domination
+de l'Église. Après tout, quela bourgeoisie s'encapucine, c'est son affaire, il n'y a que demi-mal; l'essentiel, c'est de tirer le peuple ouvrier et paysan, qui
+forme l'immense majorité du pays. hors du joug
+clérical. Mais, en fait, le peuple est déjà, spirituellement, détaché de l'Église; l'ouvrier, le paysan ne
+croient plus, et s'ils pratiquent encore, s'ils mettent
+encore leurs enfants à l'école congréganiste, c'est
+que la crainte du seigneur... Capital est pour eux
+
+L'Église a été très habile d'ailleurs; elle a multiplié les œuvres sociales, elle essaie de toute façon
+de demeurer une réalité rationnelle et pratique aux
+yeux du peuple. Prétant son appui au capitalisme,
+elle fonde des mutuelles, des coopératives, des
+syndicats catholiques. Elle a beau faire, cependant;
+déjà épiphénomène, comme dit Sorel, elle ne rede-
+
+- viendra pas une réalité juridique essentielle; elle a
+contre elle l'instinct profond du peuple, qui répugne
+à la charité cléricale et veut la justice. Depuis 1789,
+l'État s'est, en partie, substitué à l'Église dans les
+œuvres essentielles de l'enseignement et de l'assistance, et déjà le peuple a touché, par là, des réalités collectivistes. Mais l'État, c'est encore, comme
+l'Église, quoique plus prochaine, une entité qui
+pour le prolétariat est transcendante; la solidarité
+oficielle et laïque, si elle est moins humiliante que
+la charité chrétienne, fait encore l'effet d'une aumône et le peuple. à l'hôpital comme à l'école,
+quoique laïcisés, ne se sent pas encore tout à fait
+chez lui. Ce qui donc serait tout à fait décisif, ce
+serait d'opérer un transfert plus profond et plus
+essentiel que celui de l'Église à l'État: Le transfert
+de l'État aux organismes ouvriers des fonctions sociales fondamentales, en donnant aux syndicats la
+haute main sur le service de l'enseignement et de
+l'assistance publique. Que la classe ouvrière, alliée
+aux paysans et leur donnant la main, devienne
+un faisceau compact d'institutions mutualistes et
+fédératives, — comme la fédération gantoise, par
+exemple, en offre un modèle admirable, — etl'Église
+deviendra pour elle, moins encore qu'un épiphénomène, un songe du passé. Pour cette œuvre, la
+classe ouvrière ne demande qu'une chose: la liberté;
+qu'une législation libérale augmente sa capacité juridique, laisse les attributions de ses organismes
+s'étendre, et s'accroître les libertés générales, et cela
+lui suffit. On parle toujours de l'impossibilité pour
+la classe ouvrière de résister à elle seule à une coalition de toutes les puissances réactionnaires. On
+assure que si l'État ne venait mettre sa force au service de la démocratie, l'Église, unie au capital, arriverait vite à écraser tout mouvement ouvrier. Mais
+les meilleures lois sociales, si la classe ouvrière
+est trop faiblement organisée pour en assurer ellemême l'exacte application, sont, on le sait bien, la
+chose la plus vaine du monde. Rien ne saurait dispenser le prolétariat de défendre lui-même tous ses
+droits, y compris sa liberté de conscience. Le paternalisme clérical d'un Schneider ou d'un Chagot
+suppose une classe ouvrière encore inorganique.
+On craint le danger que fait courir au mouvement
+- syndical la multiplication, sous les auspices de
+l'Église et des patrons, des syndicats jaunes. Mais
+qui donc, au moment même où les capitalistes commençaient à se fatiguer de gouverner leurs ouvriers,
+au moment où les grèves du Creusot et de Montceau-les-Mines venaient de démontrer l'impossibilité de maintenir longtemps des prolétaires modernes sous une tutelle philanthropique et cléricale,
+qui donc est venu fournir aux patrons un précepte
+légal à s'immiscer dans les affaires de leurs ouvriers?
+N'est-ce pas le ministère Waldeck-RousseauMillerand, qui, s'inspirant des idées démocratiques
+courantes, a créé les conseils du travail, cet essai
+de parlementarisme industriel, où la pointe révolutionnaire des revendications prolétariennes viendra s'émousser dans l'eau dormante des discussions
+académiques? C'est un exemple saisissant du caractère équivoque de cette législation soi-disant sociale
+etouvrière où se plaisent les démocrates. On prétend créer la paix sociale, atténuer les conflits entre
+
+les classes: on aboutit à susciter des embarras au
+mouvement ouvrier et à favoriser la dispersion
+syndicale. Les ouvriers, en général, regardent avec
+une défiance extrême, parfois exagérée et mal
+fondée, parce qu'elle est systématique, les projets de
+lois émanés de l'initiative gouvernementale. Les
+meilleurs, ou qui semblent les mieux intentionnés,
+ne leur disent rien qui vaille. Ce qu'ils demandent,
+dans leurs congrès, c'est la pleineliberté de réunion
+et d'association. Et de plus en plus, ils s'occupent
+de développer leurs œuvres de défense, de mutualité
+et d'enseignement; ils se créent par un véritable
+monde nouveau, où, hors de l'Église comme de
+l'État, ils montent à un avenir de liberté et de justice. S'ils s'intéressent à la politique démocratique,
+c'est en tant qu'elle doit supprimer dans la société
+tout arbitraire, tout monopole, tout privilège et
+porter la liberté à son plus hautpoint. Lutter contre
+le cléricalisme, c'est lutter contre l'esprit de domination. Dans l'affaire Dreyfus, les ouvriers ont lutté
+contre la domination de la caste militaire; dans
+cette révolte tragique de toutes les consciences
+libres contre le plus odieux des jougs, ils ont été au
+premier rang. Ils veulent y être aussi dans la révolte
+contre la domination de la caste ecclésiastique et
+sont prêts à s'associer à toute politique anticléricale.
+Mais ils pensent avec Proudhon que, pour s'opposer
+
+véritablement aux intérêts cléricaux, il faut développer l'intérêt politique et économique, c'est-à-dire
+anticlérical, et que par conséquent la véritable politique anticléricale, ce n'est pas une politique jacobine et pseudo-démocratique, mais une politique
+libérale et socialiste. L'État, lui aussi, incarne
+l'esprit de domination, non moins peut-être que
+
+l'Église et l'armée; et la démocratie unitaire a trop
+d'affinités de principes avec l'Église catholique
+pour en être le véritable antidote, qu'il faut chercher bien plutôt dans la fédération, « où, comme dit
+Proudhon, le principe d'autorité étant subalternisé,
+la liberté prépondérante, l'ordre politique est une
+hiérarchie renversée dans laquelle la plus grande
+part de conseil, de richesse et de puissance reste
+aux mains de la multitude confédérée, sans pouvoir
+jamais passer à celles d'une autorité centrale (1) et
+qui, par conséquent, ajouterons-nous, constitue la
+décisive résorption dans le corps même de la société de ces deux oppresseurs de la conscience et de
+la liberté, l'Église et l'État.
+(1) Du Principe fédératif, page
+
+Sur les documents, renseignements, contributions et
+
+les œuvres intéressant le socialisme et la politique anticléricale publiés dans les éditions des cahiers antérieures à la fondation des cahiers et dans les trois premières séries des cahiers, se référer au
+
+Sixième cahier de la quatrième série, cahier de
+
+à courrier, inventaire des cahiers, en forme de catalogue,
+
+un cahier de 72 pages, un franc
+
+Le courrier que l'on lire laisse une impression
+
+pénible; mais nous savons de longtemps que la misère
+
+nest pas un exercice de vertu, qu'elle est laide.
+
+Notre correspondant est un instituteur; non pas un
+
+de ces instituteurs que l'on a introduits du dehors pour
+
+mater la Bretagne, la franciser et la républicaniser;
+
+mais un instituteur breton, breton, aimant et sachant
+
+la Bretagne.
+
+La lettre est adressée à M. Émile Boivin, fondateur--
+
+gérant de lŒuvre du Livre pour tous, 8, rue de la
+
+Sorbonne, rez-de-chaussée, Paris, cinquième arrondis-
+
+A peine ai-je besoin d'avertir que nous n'avons maincommune; écrasés entre la réaction des réactionnaires
+
+et la réaction des radicaux, entre la stupidité des foules
+
+nationalistes réactionnaires et la stupidité des foules
+
+radicales nationalistes, les petites gens ne publient pas
+
+Tmpunément ce qu'ils savent de vérité; nos cahiers s'en
+
+aperçoivent; mais nous avons le droit et le devoir de
+
+compromettre, quand il est juste, la prospérité de nos
+
+cahiers; nous n'avons pas le droit de jouer la vie d'un
+
+homme pauvre; nous laissons aux politiciens ce jeu
+
+Nous prions notre correspondant de vouloir bien nous
+
+continuer ses courriers.
+
+C'est avec plaisir que je m'empresse de vous donner
+
+les renseignements que vous demandez sur la question
+à à l'ordre du jour dans la presse: la misère de nos
+pêcheurs sardiniers et des ouvriers de friterie.
+
+Comme vous l'avez deviné, il y a dans toutes les
+histoires que l'on ressasse une grosse part d'exagération. La pêche de la sardine est surtout localisée dans
+le Finistère, aux ports de Douarnenez, Audierne, Penmarch, Guilvinec, Lesconil, l'Ile-Tudy et Concarneau.
+
+Elle a lieu pendant l'été, de mai en octobre généralement, époque de l'année où le poisson apparaît sur nos
+
+Depuis quelques années, cette pêche devenait de
+moins en moins rémunératrice, par suite de la rareté
+du poisson.
+
+La campagne de 1902 a été particulièrement mauvaise. Aussi les bateaux sardiniers ont-ils pratiqué, en
+très grand nombre, d'autres pêches: congres, raies, et
+principalement celle des langoustes.
+
+Il n'est donc pas tout à fait exact de dire que la
+saison a été entièrement perdue pour les sardiniers.
+
+Toutefois, la concurrence faite de cette façon aux
+pècheurs de langoustes a été fâcheuse pour ces derniers.
+Les bateaux sardiniers se servent, en effet, de filets
+
+pour capturer les crustacés et causent souvent des
+dégâts aux engins des langoustiers, nasses ou casiers.
+De plus, la pêche se faisant sur une plus grande
+échelle, il est tout naturel que les profits soient
+
+Le manque de sardines a donc une répercussion
+malheureuse sur tout le littoral.
+
+Néanmoins, c'est pour l'industrie de la sardine exclusivement que M. Le Bail et quelques autres députés de
+la région bretonne ont sollicité un secours de la Chambre. Leur initiative a immédiatement mis en émoi tout
+le clan réactionnaire. Calotins et cléricaux de toute
+marque ont vu, dans cette réclamation, un danger pour
+leur influence politique. Avec la décision qui caractérise
+tous leurs actes, ils ont vite fait d'organiser des
+souscriptions, dans leurs journaux et dans les sacristies.
+Ils sont arrivés des premiers à fournir des secours aux
+
+La Commission instituée à la Préfecture a également
+réparti 100.000 francs entre un certain nombre de commûnes. La nôtre n'a rien reçu et, naturellement, nos
+pêcheurs sont fort mécontents.
+
+Je crains fort que, si cela continue, l'attribution des
+secours ne cause plus d'ennuis de toutes sortes aux
+promoteurs de ce mouvement humanitaire qu'elle ne
+leur attirera de sympathies.
+
+Vous avez sans doute vous demander ce qu'il
+pouvait y avoir de vrai dans les descriptions émouvantes
+de la misère de nos populations maritimes, descriptions faites de visu par les reporters des journaux
+
+Pour moi, je tiens pour certain que les auteurs de ces
+
+articles n'ont trouver partout la situation vraiment
+navrante qu'ils dépeignent.
+
+Les logis de nos marins sont certes bien pauvres,
+mais ils ne sont pas tels qu'on nous le raconte.
+
+Si cela est, c'est que la plupart des maisons visitées
+
+avaient été préparées d'avance (on me l'a dit) et que
+la leçon était faite préalablement aux habitants.
+
+Donc, il y a une certaine misère, mais pas la détresse
+absolue qu'on se plaît à répéter sur tous les tons. Et
+
+les plus à plaindre ne sont pas surtout ceux qu'on
+
+Nous étions bien calmes, bien tranquilles au pays
+breton avant que cet état. de famine fût officiellement décrété. Il y avait, certes, dans nos ports et sur le
+littoral, bien des infortunés qui avaient besoin d'être
+secourus. Nous leur venions en aide dans la mesure de
+nos moyens et nous avons été très heureux qu'on leur
+assure une plus large assistance.
+
+La crise allait, d'ailleurs, prendre fin avec l'ouverture
+prochaine de la pêche aux maquereaux.
+
+Et voici que, tout à coup, l'on veut nous prouver que
+chez nous les petits enfants meurent faute d'une alimentation suffisante, que les grandes personnes sont
+anémiées et affaiblies par les privations, que le recrutement de la flotte de guerre est compromis par suite
+de l'anéantissement de nos jeunes gens, que sais-je!….
+
+Encore une fois, tout cela est exagéré.
+
+Le gain d'un pècheur sardinier pendant la campagne
+annuelle, c'est-à-dire pendant six à sept mois, est d'un
+millier de francs, en moyenne.
+
+Les soudeurs-boîtiers se font de 900 à 1.000 francs
+pendant le même temps (j'en connais qui se font 1.500
+
+et 1.500 francs par an); les femmes employées aux
+usines atteignent 200 ou 250 francs.
+
+Avec ces salaires, auxquels s'ajoutent, pour les!
+pêcheurs, le produit de leurs autres pêches de l'année
+et la valeur du poisson et des crustacés, dont ils fournissent leur ménage; pour les soudeurs et les femmes,
+la rémunération des besognes accessoires pendant la
+morte saison, une famille pourrait vivre facilement
+toute l'année. Notez, d'ailleurs, que les Bretons, les
+gens du littoral surtout, sont très prolifiques et que la
+maisonnée est souvent nombreuse; que les enfants,:
+arrivés à l'âge de treize ou quatorze ans, apportent
+déjà à leurs parents leur part de gain.
+
+Malheureusement, et vous le savez peut-être, nos
+marins sont loin d'être des modèles de tempérance.
+Quand la pêche donne, leurs stations aux cabarets sont
+longues et fréquentes. L'alcoolisme est le fléau des
+
+D'autre part, sans vouloir calomnier les femmes de
+
+“pêcheurs, il faut avouer qu'elles ignorent ce que c'est
+que l'économie.
+
+Elles gaspillent l'argent que leurs maris ont tant de
+peine à gagner: les pâtissiers, les crépières en savent
+quelque chose. Jamais ces derniers ne font faillite,
+tandis que les boulangers et les autres commerçants
+font, trop souvent, de mauvaises affaires.;
+
+Il faut voir, dans les ports de pêche, à Audierne et
+Douarnenez, le luxe des femmes et des jeunes filles de
+pêcheurs et d'ouvriers. Vêtues plus richement que ne:
+le comporte leur condition et leur état de fortune,
+chaussées et gantées comme des personnes très riches,
+on peut affirmer qu'elles prodiguent inutilement le petit
+
+pécule de la famille, sans souci de la misère qui les
+attend pendant les mauvais jours.
+
+Peut-on s'étonner, après cela, du dénûment qui règne
+chez les marins?
+
+Pour en revenir aux questions que vous me posez
+
+dans votre lettre, je vous dirai que la promenade
+ministérielle a passé presque inaperçue ici. On ne
+s'occupe guère des personnes en ce moment. L'avidité
+naturelle prime tout chez les pauvres diables; ils ne
+
+4 parlent que secours, argent, pain, etc.
+
+A ce sujét, lon me racontait que certains quémandeurs, à Douarnenez, à Audierne, refusent le pain
+qu'on leur offre ou les bons de viande qu'on leur distribue: « Donnez-nous de l'argent, disent-ils; cet argent
+nous appartient! »
+
+C'est une réponse qui caractérise réellement la
+détresse des marins bretons, tant prônée par la presse.
+La population maritime, en général, crie, non pas la
+misère, mais le manque de superfiu.
+
+L'évêque s'est montré aussi à nos pêcheurs.
+
+Il a été plus remarqué que la délégation officielle.
+C'est qu'en effet, dans chaque localité, il s'est rendu à
+l'église, accompagné de la foule.
+
+Là, un petit speech, approprié à la circonstance, a
+fait comprendre aux gens combien le clergé leur était
+dévoué. Monseigneur n'a pas manqué, naturellement,
+de faire allusion aux événements récents.
+
+A Audierne, il a exalté les sœurs expulsées des
+écoles, qui, restées au pays, semaient les aumônes sur
+leur passage, soignaient les malades, etc.
+
+En somme, la question politique reparaît avec l'entrée en scène des robes noires et de leur chef.
+
+Que vous dirai-je encore? Ici, la question des
+secours et de la misère fait l'objet de toutes les conversations. Les uns exultent, les autres récriminent. C'est
+certes un événement qui fera époque dans la vie des
+
+Si j'apprends quelques faits de nature à vous intéresser, je vous écrirai encore bientôt.
+
+Vous seriez bien aimable de m'adresser, dès que
+vous le pourrez, un journal quelconque de l'Œuvre des
+Livres pour tous.
+
+Au mois d'août dernier, vous m'avez adressé une
+circulaire relative aux Livres pour tous. Je m'attendais
+à recevoir plus tard les détails du fonctionnement de
+cette nouvelle institution. Je n'ai rien reçu.
+
+Mais vous pouvez compter sur moi si vous pensez
+que je puisse vous être utile.
+
+Nous avons donné le bon à tirer après corrections
+pour deux mille exemplaires de ce onzième cahier
+le mardi 3 février 1903.
+
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
+
+Sur les courriers des cahiers, courriers de Chine,
+courriers d'Indo-Chine, courriers du Japon, courriers
+de Finlande, cahier de Finlande, courrier de Russie,
+cahier d'Arménie, cahier de Roumanie, courriers de
+France, publiés dans les trois premières séries des
+
+Sixième cahier de la quatrième série, cahier de
+courrier, inventaire des cahiers, en forme de catalogue,
+
+un cahier de 72 pages, un franc
+
+Nous avons reçu de M. Urbain Gohier la circulaire
+
+La première série du Vieux Cordelier s'est arrêtée au
+septième numéro, le 3 février 1794. Le premier rédacteur,
+Camille Desmoulins, est monté sur l'échafaud le 5 avril
+La seconde série commencera dès que vous le voudrez.
+à Le nouveau rédacteur, URBAIN GOHIER, n'est pas
+encore disposé à se laisser couper la tête.
+B. GUINAUDEAU, qui a quitté l'Aurore en même
+temps et pour les mêmes raisons, prêtera au Vieux Cordelier ressuscité le concours de son talent et de sa probité.
+Le Vieux Cordelier n'aura ni commanditaires, ni action-;
+naires. Il restera seul maître chez lui.
+Le Vieux Cordelier sera ce que les fripons appellent un
+Il dira ce qu'il jugera bon de dire en toute matière et sur « toute personne. Il dira particulièrement ce que les autres
+feuilles ne voudraient ou ne pourraient pas dire.
+Il criera les vérités que les « hommes d'ordre et de gouvernement » s'efforcent d'étouffer.
+Les citoyens qui l'ont déjà à l'œuvre savent s'il est À
+capable d'amnistier un crime, de pardonner un mensonge
+ou de reculer devant un coquin.
+Ils savent aussi combien de parasites politiciens ont;
+gagné des places en exploitant ses idées, ou ramassé des
+mandats en récitant ses écrits. On le pille, on le gruge, on
+l'excommunie, on l'insulte. Maïs il a quelquefois son
+Le Vieux Cordelier se moque des pharisiens et des tar-:
+
+tufes. Il suit les avis de sa sensibilité, les élans de sa passion, plus sage que la sagesse des pleutres.
+
+Le Vieux Cordelier paraîtra chaque semaine sur 16 ou
+
+Il se vendra 15 centimes le numéro, 6 francs par an.
+
+Il se développera, sans augmentation de prix, si le succès
+répond à son effort.
+
+Pour s'établir, il n'aura que les ressources fournies par
+les premiers abonnements. Il les attend.
+
+La présente circulaire est un appel aux souscripteurs.
+
+Si le Vieux Cordelier reçoit en réponse un nombre
+d'abonnements suflisant pour lui assurer un an d'existence,
+la publication commencera dans le courant de février.
+
+Sinon, les souscriptions versées seront retournées aux
+souscripteurs, et tout sera dit.
+
+La promesse ou la résolution d'acheter le Vieux Corde-
+
+- lier au numéro ne sufliraient pas. La vente au numéro sert
+à la propagande sans fournir d'aide financière au journal.
+
+Prière d'adresser au soussigné soit un mandat-carte de
+6 francs, soit l'engagement formel d'expédier le mandat au
+reçu du premier numéro.
+
+Le Vieux Cordeiier ne peut espérer aucun secours des
+journaux; il ne peut faire les frais d'un aflichage; sa résur-
+
+. rection ou sa mort définitive dépend uniquement de la
+réponse qu'il recevoir.
+
+suelles ‘régulières et par des souscriptions extraordinaires; La souscription ne confère aucune autorité sur
+. la rédaction ni sur l'administration: ces fonctions;
+a 4 des abonnements de souscription à cent francs;
+DE des abonnements ordinaires à vingt francs;
+et des abonnements de propagande à douze francs.
+service entre ces différents abonnements. Nous vouJ 1 lons seulement que nos cahiers soient accessibles à tout
+4. le monde également.
+Le prix de nos abonnements ordinaires est à peu près
+Le égal au prix de revient; le prix de nos abonnements de
+Der “propagande est donc sensiblement inférieur au prix
+de revient. Nous ne consentons des abonnements de
+propagande que pour la France.
+Nous acceptons que nos abonnés paient leur abonnement par mensualités de un ou deux francs.
+… Pour tout changement d'adresse envoyer soixante
+centimes, quatre timbres de quinze centimes.
+LA L'abonnement de propagande cesse de fonctionner
+Are pour chaque série à l'achèvement de cette série; la
+troisième série ayant fini fin juillet dernier, on pouvait
+ii: jusqu'au 31 juillet inclus avoir au prix de propagande
+les vingt premiers cahiers de la troisième série.
+- L'abonnement ordinaire cesse de fonctionner pour
+chaque série au plus tard le 31 décembre qui suit
+… l'achèvement de cette série; ainsi du premier août au
+31 décembre 1902 on pouvait encore avoir pour
+. vingt francs les vingt et un cahiers de la troisième série.
+
+A partir du premier janvier qui suit l'achèvement NAN:
+d'une série, le prix de cette série est porté au moins au.
+total des prix marqués; ainsi depuis le premier janvier 1903 la troisième série se vend trente-troïs francs.
+
+M. André Bourgeois, administrateur des cahiers,
+reçoit pour l'administration et pour la librairie tous
+les jours de la semaine, le dimanche excepté, — de
+huit heures à onze heures et de une heure à sept heures.
+M. Charies Péguy, gérant des cahiers, reçoit pour à
+la rédaction le jeudi soir de deux heures à cinq heures.

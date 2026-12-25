@@ -5,1160 +5,2527 @@ lang: fr
 title: Spartacus
 author: urbain-gohier
 isAvertissement: false
-wordCount: 12077
+wordCount: 17831
 ---
-luisants, que le surveillant général, en pleine cour de
-récréation, par n'importe quelle température, ne couvrait jamais d'aucun chapeau, crainte d'en déranger
-
-Filon, — ainsi se nommait l'important et désolé fonctionnaire, — prit tout de suite Yves pour confident, et
-Yves ne tarda pas à constater comme déjà cet adolescent — blond et dodu — était aigri et déçu, méprisant
-et vaniteux — rancunier et médisant. Il avait conscience
-que le principal l'exploitait, que l'Université l'exploi-
-
-. tait, que les élèves le détestaient, que les professeurs
-Voubliaient, que ses collègues l'enviaient. Il ne trouvait
-qu'à se plaindre, qu'à grincer des dents, qu'à « z'yeuter
-la glace — et les p'tites femmes! »
-
-— N'auriez-vous pas été plus heureux dans l'ensei-
-
-- gnement primaire? interrogeait Yves. Ou bien pourquoi
-m'essayez-vous pas le certificat de professeur élémentaire?
-
-… Filon mouillait ses belles lèvres du bout de la langue,
-
-et de ses beaux yeux clairs et purs, regardait Yves en
-
-— On n'arrive à rien dans l'enseignement primaire.
-
-… C'est un métier à crever de faim; et pour le certificat,
-je n'ai pas le temps de travailler!
-
-Les deux autres répétiteurs étaient aussi deux jeunes
-
-gens. L'un, déjà vieux dans le métier, avait près de
-
-… trente ans. Il s'appelait Corard: petit, brun, très barbu,
-
-très rieur, très fumeur de pipes, très buveur de bière
-ou de simple bleu, très amateur de blanchisseuses ou
-
-… repasseuses, de beau sexe, en général, dont ses fonc-
-
-… tions monacales ne devaient pas lui permettre l'abus. IL
-
-… vivait sa vie sans bougonner, en ricanant, et sans espé-
-
-; rance. Il pensait bien que — nom de Dieu! finirait
-
-2 un jour ou l'autre — et qu'il coucherait alors ailleurs
-qu'entre vingt-cinq ou trente bipèdes sans plumes; —
-mais il ne semblait pas en faire dépendre le bonheur de
-L'autre, Piray, était à peine sorti du collège où il
-avait fait ses études. Il n'avait pas vingt ans; et, bachelier, il préparait des examens pour entrer aux
-Ponts-ei-Chaussées. Grand, blond, robuste, sans un poil
-de barbe, sans ombre de moustaches, il avait l'air d'un
-bel écolier, et Yves le prit en effet pendant quelques
-jours pour un « grand » de « Philo » ou de « Mat-.
-Yves causa beaucoup avec eux du métier, de ce qu'il
-était, de ce qu'il pourrait être. [ls lui montrèrent leur
-chambre. Au premier, dans un coin de la grande ferme,
-deux cases, l'une à la suite de l'autre, communiquant
-une fenêtre à l'une, donnant sur la rue, et une fenêtre à
-- l'autre, sur les rameaux des tilleuls de la cour des;
-élèves: les deux fenêtres et la porte de communication
-en enfilade. La chambre de l'arrivée était plus vaste,
-elle était pourvue d'une cheminée: elle était commune:
-aux deux répétiteurs. L'autre, plus petite, était assez
-Es nue, mais proprement rangée, avec une couchette de
-fer, dans un rideau d'indienne, une table carrée et
-quelques planches avec des livres. Celle-ci appartenait
-à Monsieur le surveillant général. Elle offrait un contraste parfait avec la « turne » des deux répétiteurs,
-
-pavée de briques, alors que l'autre était planchéiée, et
-
-sans lit, ni rideau, tapissée de journaux illustrés, de
-gravures jaunâtres, sur une tapisserie loqueteuse. La
-table était un tas de bouquins de tous formats, surtout
-
-broc hés et sales, — de pipes, d'accessoires de bicy- Se
-clettes, de pommes, de croûtons de pain et de chan-:
-. delle, et le parquet s'encombrait de bottes, de chaus- a
-sons, de chiffons, de pain, et d'une vieille bécane rouil-
-…lée. Les vitres étaient noires et vertes, et le plafond
-pendeloqué d'araignées. La cheminée, plâtrée et crou-
-Jante, en face la porte d'entrée donnant sur un corri_dor, était bouchée d'un vilain petit poêle de fonte,
-bave et tricolore, boitillant parmi des noiïx de coke.
-is. expliquèrent à Yves, sans doute en manière d'excuse, que n'ayant que leurs quatre heures de liberté par
-singt-quatre heures, ils ne pouvaient guère s'occuper:
-d'eux ni de la turne, que le garçon s'en fichait pas mal,
-et que les potaches avaient tant de fois enfoncé leur
-por te, forcé la serrure, qu'ils y venaient librement
-fame Môcrs cigarettes, pendant leurs heures de service,
-qu'eux-mêmes étaient contraints de chiper de l'essence;
-pour leur lampe de cuivre, quand ils étaient libres le
-soir, en vacances, ou les dimanches et jeudis d'études
-réunies; — que le patron refusait de refaire encore une
-fois leur serrure; qu'enfin il leur fallait se payer du fromage, du jambon, de la confiture, pour suppléer à l'ordinai qu'on leur servait, sur leur traitement de Sas
-quarante-cinq francs pour le plus jeune, de $oixante-etonze francs pour l'ancien.
-disaient tout cela presque en riant, sans arrièrejensée, sans indignation, comme des bohèmes amusés
-de leur misère. Yves était stupéfait. Il se demandait ce
-qu'il serait devenu, lui, s'il s'était trouvé dans une telle
-ituation; la vie du répétiteur de lycée, celle qu'il avait
-récr ne, et dont il avait pourtant si amèrement souffert,
-Plepps comme une existence de bourgeois aisé,
-
-comparée à celle-ci. Il regardait ces misérables réduits,
-ces deux jeunes gens pleins de force et de gaieté, et ne
-savait s'ils n'étaient pas d'admirables stoïques.;
-Non. Leur bonne humeur, si loyale qu'elle fût, n'était
-pas admirable. Il les en blâmait intérieurement. Ils n'auraient pas tolérer un tel état de choses; ils se
-devaient à leur caractère d'êtres humains, d'individus
-éduqués et libres, de s'indigner, de se révolter, de faire
-respecter leurs droits — connaïssaient-ils seulement les
-décrets de 91? n'étaient-ils donc pas applicables aux
-répétiteurs de collège autant qu'à leurs collègues des
-lycées? Pourquoi ne protestaient-ils pas? Pourquoi
-ne signalaient-ils pas aux inspecteurs, aux recteurs,
-les abus dont ils étaient victimes? Pourquoi ne les:
-criaient-ils pas sur les toits? Il était bon de rire sans
-doute, mais le rire est lâche qui console des iniquités;
-le rire est égoïste et stupide qui fait oublier le droit, la.
-justice. Si vous avez l'âme haute, insouciante et;
-sereine, au moins que ce soit au risque de votre pain,
-en vous révoltant, non parce que vous le mangez dans
-la honte!
-Et puis Yves, revenant chez lui, se disait qu'après
-tout inspecteurs et recteurs étaient instruits de tout
-cela, et que les droits de l'homme et du citoyen
-n'étaient que de beau bois dont les politiciens font des
-flûtes pour faire danser les ânes! Il s'était promis
-d'agir de son côté, pour mettre un peu de noble souci,
-de fécond mécontentement peut-être, dans la vie de ces
-deux malheureux insouciants collègues, et d'alléger
-leurs tâches, pour sa part, autant qu'il pourrait.
-Il les convia à venir prendre le thé chez lui, entre
-quatre et cinq heures, quand l'un d'eux serait libre. Jse
-
-mit à songer à ce que l'Université perd, gaspille, gâche
-de force précieuse dans la personne de ses répétiteurs,:
-en les traitant en parias comme elle fait. Répétiteurs
-de lycées, malgré leur confort relatif, répétiteurs de
-collèges, tous pions encore, logés à la même enseigne,
-tous domestiques, dédaignés et bêtes de somme, larbins pour les gros ouvrages, bêtes à corvées. Tout ce
-qui est sale, ennuyeux, pénible, tout leur est gardé: et
-
-on leur donne un logis ignoble, un salaire dérisoire,
-pour récompense de tels services.
-
-— Je veux, murmurait Yves, presque à haute voix, en
-remontant « le Château que l'internat soit un mal
-
-nécessaire, qu'il faille faire des dortoirs, qu'il faille des
-gens pour surveiller les bains de pieds, pour conduire
-ces marches militaires qu'on appelle « Promenades
-et pour demeurer muets trois heures durant dans des
-études; mais pourquoi ces tâches sont-elles réservées
-aux mêmes! pourquoi ne sont-elles pas équitablement
-partagées entre tous les membres de l'Enseignement;
-et pourquoi ne demande-t-on pas à tous, à tous, répétiteurs aussi bien que professeurs, de donner de leur
-cœur, de leur pensée, de leur âme, autant que de tout
-ce qu'ils estiment le moins en eux, à la haute œuvre de
-l'éducation des hommes!
-
-Car enfin tout cela participe de l'éducation des
-
-Tout cela n'est pas corvées, choses sales ou pénibles,
-pourvu que tout cela ne soit pas mal compris, mal
-traité, traité en tas, par quintaux, par tonnes impo-
-+. sées aux épaules de pauvres hères. Un dortoir,
-- deux dortoirs par mois, pour un professeur, quatre,
-
-cinq récréations par mois, une, deux promenades
-
-. par mois, avec ou sans supplément de salaire, ne A à
-seraient pas des corvées, mais même peut-être des;
-fonctions intéressantes. En tous cas, si fous les par-:
-tageaient, tous auraient conscience de l'équité de cette à
-ils s'y donneraient en toute fierté.
-Mais non! au lieu de cela, du plâtrage. On allait
-replâtrer encore, paraît-il! Toujours le vieux, l'antique,
-l'éternel système de drogues mirifiques, de panacées
-mitigées au clair de lune — langues de serpent, œufs
-de vipère.. Moribonde, pauvre moribonde! Tu mourras
-quand même, vieille Université! Ce ne sont pas tes
-pédants décorés, tes praticiens à déductions fleuries,:
-ni tes doctes volumineuses enquêtes qui te sauveront.
-Bien plutôt tout ce tas de faquins et de bouquins te;
-tueront-ils! On replâtrer! Logique éblouissante,
-solution merveilleuse du noir problème: on garderait
-les dortoirs, promenades, bains de pieds, récréations—
-toutes les corvées — oui, on les garderait et cependant
-les répétiteurs en seraient libérés? Oui! Entendons.
-bien! les répétiteurs ne jouiraient plus du doux « repos
-en commun ». Ils allaient avoir une chambre à eux,
-avec, dedans, un lit, où ils coucheraient! Et ils n'allaient
-plus être les honteux garde-bipèdes, chiens de bergers,
-chiens loups: « Mords-le, Pion! » Les répétiteurs n'allaient plus être des Pions, Alma mater! mais peut-être
-enfin les emploierait-on à des répétitions! de classes,
-de leçons, etc. Les répétiteurs allaient être des répétiteurs!.…
-— Parfait! Bravo! mais comment? Les dortoirs,
-les marches militaires, qui les ferait? Et parbleu! des
-commis de magasins, des garçons d'écuries, des sousofficiers, de jeunes ou vieux bureaucrates, ronds-de-cuir
-en purée! des larbins ou des gens chics. — Quoi donc? à
-Tous ces gens-là de bonne volonté, par enthousiasme?
-Que non! Pour de la galette. On paieraïit tant la nuit,
-de huit heures du soir à six heures du matin; et tant
-pour une promenade, tant pour une récréation, etc. En
-un mot tant et tant pouvait atteindre, bon an, mal an,
-- à treize cents francs (c'est beau, messieurs! un instituteur ne gagne que neuf cent francs par an! N'est-ce pas
-- à déserter l'enseignement primaire en effet?).
-Alma mater. Bonne âme, âme généreuse! Tu ouvres
-- enfin tes bras longtemps croisés méditativement pour y
-recevoir tous les petits. Tous universitaires! Tu penses
-- à ceux d'en dehors, aux profanes, qui peinent pour
-ê joindre les deux bouts, et tu leur offres ce dont
-tes fils orgueilleux, enrichis, luxueux sans doute, ne
-veulent plus. Tu exonères ceux-ci, et tu honores
-Et le système est à l'essai, se disait Yves outré. Ce
-m'est pas un rêve, un cauchemar de cervelle hébétée,
-une hantise de pédagogue ivre. C'est fait, s'essaie
-dans des grands lycées, à deux pas d'ici! Voilà donc
-l'éducation des consciences, des esprits, des cœurs.
-… L'Université de France enseignait aux jeunes Français;:
-les graves et doctes messieurs du conseil de l'instruction publique décrétaient, que, pour faire des dortoirs,
-- des récréations, des promenades, n'importe qui était
-bon, venu de n'importe où. Elle déclarait: corvées,
-plus haut et plus fort que quiconque, toutes ces fonctions accomplies jusqu'ici par des jeunes gens qu'elle
-avait prétendu avoir choisis et elle payait ces corvées,
-elle les vendait à l'encan, comme un tas de saletés dont
-
-pour sa part, elle était heureuse et fière de se laver les
-
-Pions? Ah! qu'on eut donc raison de vous blaguer,
-de vous mépriser, de vous honnir! Il y en a parmi
-vous qui crurent à un sacerdoce! Pions! oui. Bien bêtes;
-de somme puisque vous ne faisiez que cela, que n'importe qui — venu de n'importe où — pour un peu plus
-de beurre sur son pain — ou tout simplement pour un:
-peu plus d'absinthe — est jugé digne de faire! Honte,
-
-Les graves et doctes messieurs, d'âme si haute et si
-éclairée, ignorent donc que ces corvées sont la moitié de
-la vie des élèves, la moitié de la vie de tous enfants de
-dix à dix-huit ans, dans tous lycées et collèges? Que
-reste-t-il, en dehors des corvées? des classes, des études;
-dans les classes, leçons de grammaire, de littérature,
-de mathématiques, de physique, de géographie, d'histoire, etc. Dans les études, les devoirs de toutes ces
-leçons. Et cela comporte assurément quelque part
-d'éducation spirituelle. Mais tout le reste du temps?
-Plus de la moitié du temps? Les récréations, les promenades, les réfectoires, les dortoirs, — les matins,
-midis — soirs — hors du travail, — où l'enfant, le jeune
-homme rêve, songe, se repose, se distrait, s'amuse?:
-Tout cela est corvées. Et c'est là, qu'au foyer familial, à
-la chère maison du pays, le père, la mère, les sœurs,
-les frères donnent précisément le meilleur d'eux-mêmes!
-— Mais l'Université, grande dame, donne cela, le jette,
-à n'importe qui, venu de n'importe où, ayant besoin
-d'arrondir son budget! — Oui, honte, vraiment honte!
-
-Ces heures sont sacrées, — heures de sommeil,
-heures de loisir, heures des repas; heures où le cœur
-
-se joue, où l'esprit se détend et s'éveille pour d'autres
-horizons que les horizons marqués; où le corps s'étire
-aussi, se refait, se fait, se fortifie, parle, car le corps a
-sa voix; une voix de bête, dans les corvées, de brute,
-pour plus tard, après des années de corvées, dans les
-
-— Ces heures sont sacrées; pour ces heures-là, il faut
-des hommes, non des pions, non des crève-la-faim; des
-hommes qui savent être à l'interne maussade prisonnier, ce que le père est à l'externe heureux et libre:
-des hommes au cœur délicat comme celui d'une mère;
-à l'imagination riche, comme celle d'une sœur aimante;
-des hommes au front loyal, et à la main ferme.
-
-é Mais où les trouver ces hommes? Les professeurs
-s'estiment trop grands messieurs, pour partager ces
-heures-là avec les répétiteurs; les répétiteurs répugnent
-à être regardés comme des pions, pour ne vivre que ces
-
-- heures-là; et l'Université les déclare heures de corvées,
-et y convie tout ce qui se gratte les poches; et l'Université s'étonne de dégringoler pierre à pierre? Tout le mal
-est là! La question du répétitorat de l'internat, est la
-question de vie et de mort de l''Université.., et ce mal
-ne fait qu'empirer, à de tels replâtrages!
-
-Une fin d'après-midi du commencement de novembre,
-Yves corrigeait des devoirs d'allemand près de sa fenêtre encore ouverte aux pâles rayons d'un crépuscule
-déjà froid de l'hiver.
-
-Il entendit en l'air un bruit singulier; quelque chose
-comme un claquement de mâchoires. Levant les yeux
-_vers le nord, il aperçut dans le ciel assombri une longue
-file d'oiseaux qui fuyaient, en une mince guirlande. IL
-quitta sa table et se pencha à la fenêtre pour les voir.
-Tout à coup une voix lui cria d'en bas::
-
-— Les oïes sauvages, monsieur Madec! Si vous aimez
-le froid, c'est signe de froid!
-
-C'était Lina, la servante, blonde, très pâle, avec son
-tablier blanc, qui l'interpellait ainsi, de sa voix fraîche,
-toujours joyeuse. Elle venait de puiser de l'eau à la fontaine de ciment, au rebord de la petite pelouse du jardinet. Elle posa son broc de zinc en émail bleu, et les
-mains aux hanches, le menton levé, elle regardait flotter la banderolle des oiseaux.
-
-— Tiens! curieux! dit Yves. Et ils annoncent le froid?
-Brrr! Je ne l'aime guère!
-
-1 — Ah! ah! tant pis! faudra bientôt que vous songiez
-au bois. Je l'disais justement c'matin, à mame Guiraud!
-- — C'est vrai; mais je compte sur vous pour cela?
-Vous savez, je ne m'y connais pas?
-4 — Oui, bien sûr, le plus tôt possible!
-La jeune fille reprit son broc, et rentra avec un petit
-— salut amical de la tête.
-D'une timidité sauvage, comme tout bon Breton, Yves
-avait à peine encore osé adresser la parole à la servante.
-“3 La servante! Il jeta sa plume d'encre rouge sur sa table,
-. passa sa main sur son front, et soudain se laissa aller
-à quelque rêverie. « Après tout, songea-t-il, je n'ai plus
-besoin de me tant presser. Je puis bien soufiler un peu.
-D'ailleurs, je n'y vois plus, les jours diminuent... Je
-— commence à être à peu près à la hauteur de la grosse
-2 besogne. IL est temps que je me recueille et regarde autour de moi. »
-Depuis son arrivée, il était encore comme étourdi de
-a son voyage; de son changement de vie, de la hâte qu'il;
-avait mise à se faire à ses nouvelles fonctions, pour
-quoi il ne se trouvait pas compétent; et voici qu'à l'ap-
-… proche frileuse de cette nuit de novembre, il s'arrêtait
-À pour se reconnaître un peu, voir où il en était.
-…. - — Ah oui! Une servante. Monsieur avait une servante!
-- Monsieur le Professeur se faisait servir! Monsieur le
-— Professeur prenait pension au plus grand hôtel de la
-ville! Comment! Je ne vais pas encore au café! Je ne
-- fais pas encore ma « partie Il est vraiment extraE. ordinaire que je ne sois pas membre du « Cercle
-
-Patience! Cela viendra. Ouais! je devais faire des tas de
-choses, « quand je serais libre ». Quand je n'aurais plus
-été ce vil esclave qu'est le répétiteur! Il ne s'agirait
-plus seulement d'écrire ma grande machine: Révolution
-immédiate dans la Conscience et les actes de la vie privée, mais de la faire, cette fameuse révolution; de la;
-vivre! J'aurais donné l'exemple, moi, l'exemple du vrai
-acte révolutionnaire. Chacun de mes gestes accompli
-dans la vérité, aurait dénoncé la vanité monstrueuse, le.
-mensonge flagrant, le cynisme hypocrite de ces g'ens-là,
-les fameux socialistes, révolutionnaires de tintamarre,
-décrocheteurs de mandats parlementaires, et saltimbanques politiques, qui vont changer le monde, le
-recréer de leur souffle puissant, empesté d'alcool et de
-relents de truffes! Je serais venu, moi, un privilégié, un
-intellectuel, un professeur de l'Université; j'aurais pris
-une maisonnette nue, dans un quartier pauvre et populaire; j'aurais fait mon ménage moi-même; j'aurais lavé
-mon plancher, vidé mes eaux sales! J'aurais mangé
-avec les ouvriers; j'aurais donné toutes mes heures de
-loisir aux ouvriers. Je les aurais aidés à s'éduquer en
-rais reçu chez moi leurs enfants, gamins, fillettes, en
-haïllons, sales, mal nourris, picorant toutes les ordures
-des ruisseaux; je les aurais décrassés; je leur aurais
-à revendiquer la justice sur la terre! Oui, oui! Ah!
-ah! comme c'était beau tout cela! Même dans ses
-classes, avec ses élèves, il devait parler, il devait dire
-ceci, cela... Et au dehors, l'Université Populaire... Il
-s'entendait encore dire, à la nouvelle de sa nomination:
-« Dans quinze jours, il y aura une U. P. à Villetaupier!! »
-
-Il ricana.. « Je vis tout bonnement en bourgeois... Je
-suis un menteur et un lâche. » Il haussa les épaules et
-se coucha sur la table, la tête entre les bras. Un chagrin
-immense l'avait tout à coup envahi. Il se sentait vaincu
-déjà, emprisonné, asservi par toutes les circonstances,
-écrasé par le poids formidable de la tradition; et si seul,
-si infime, si faible contre tout!
-« Le second mois est déjà à demi écoulé. J'aurais dû,
-j'aurais pu, il y a quinze jours, briser encore tous ces
-liens, ces lacs que l'habitude bourgeoise m'a tendus de
-- toutes parts, et où je me suis laissé prendre. Je n'ai pas
-osé n'affranchir alors qu'ils me tenaient à peine; que
-sera-ce maintenant que chaque heure les resserre plus
-fortement encore et les multiplie! Quel traquenard! Que
-è puis-je dire dans mes classes? Ces enfants, des petits
-aux grands, sont plus nuls, plus ignorants les uns que
-…. les autres. Je ne puis rien faire d'autre que leur enseid gner les éléments de grammaire anglaise et allemande.
-; Depuis un mois et demi je n'ai moi-même penser à
-rien de plus qu'à me mettre en état d'accomplir comme
-il faut cette tâche insipide et nécessaire! Si encore je
-5 pouvais leur enseigner quelque littérature? Oui, un peu.
-À Cinq, dix minutes d'histoire anglaise et allemande
-1 chaque classe! Je leur lirais des traductions de Shakes3 peare, de Heïine, etc. Par un instant au moins de
-1 temps à autre je pourrais approcher de leur être intérieur, — les forcer à voir que, par délà la Manche, par
-LE: delà le Rhin, des hommes comme nous ont vécu, vivent,
-pour de la Beauté, de la Justice, de la Vérité! — les
-ment me sont autant de barrières hérissées et meurtrières
-r. entre eux et moi!….
-
-« Et à l'extérieur? Comment n'ai-je donc encore rien
-tenté? Mes collègues! Tous bourgeois, tous mariés, tous
-indifférents à ce qui n'est pas leur bien-être personnel!
-Il n'y a que mon voisin... et il me blague! et il est con- Ée:
-scient que sa vie est inique, et il continue à la vivre en
-s'en moquant! Mais les instituteurs! les ouvriers! Connais pas! je ne sais rien d'eux! C'est honteux! faut à
-que je les voie au plus tôt. Et ici? Eh bien j'oserai! Ce
-soir, quand « la petite » venir faire ma couverture,
-elle la trouvera faite... Je ferai mon lit dès le lever; je;
-viderai mon vase; j'époussetterai; … nous verrons! Il
-faut que je commence, que je devienne un homme! je
-me le suis juré. Je crois que la vérité et la justice sont
-là, dans l'accomplissement quotidien incessant de la
-révolution personnelle. Je ferai ma révolution, coûte
-que coûte!
-Il leva la tête, raffermi un peu par l'espérance d'un;
-plus grand effort. La nuit était tout à fait tombée, il
-Soudain la porte s'ouvrit. Quelque chose de blanc se
-montra. Un petit cri d'émoi, puis un franc rire:
-— Oh! je vous demande pardon, monsieur Madec! Je
-vous croyais sorti. Je ne voyais plus de lumière dans
-votre chambre... Mais vous devez geler d'être sans
-bouger à la fenêtre!
-C'était Lina. Il s'était levé, s'étirait:
-— Pardon aussi, mademoiselle! Je crois que j'ai
-— Mais ce n'est pas prudent! voyons! Je venais chercher votre broe. Vous n'avez pas d'eau ce matin, la
-pompe était fermée. Ils ont un tuyau de crevé, je ne sais
-quoi.
-
-— Laissez donc, mademoiselle, je prendrai de l'eau
-moi-même!
-— Ah mais non, par exemple!
-Elle courut, gamine, vers le petit cabinet, au fond de
-chambre, où il y avait juste place à une petite table
-à toilette. Yves se précipita, l'arrêtant par le bras:
-— Non! vous dis-je, laissez!
-Un peu interdite, riant toujours, la jeune fille s'écria:
-— Bon! comme vous voudrez! mais quelle idée!
-— Vous me croyez donc trop grand seigneur pour
-aller prendre de l'eau moi-même”? Hein? Ce que vous
-à devez me trouver bête, tout de même, de me laisser
-servir comme cela, grand dadais! par une demoiselle!
-À Tout ceci était si nouveau pour mademoiselle Lina,
-4 qu'elle se laissa tomber sur une chaise au pied du lit,
-: en éclatant de rire. Cependant Madec, craquant une
-A allumette, allumait sa lampe. Il ferma la fenêtre et la
-… porte, et, se frottant les mains, voyant que mademoi2 selle Lina se levait:
-— Mais non! restez assise! Vous n'êtes pas pressée?
-_. — Si, monsieur Madec! Il faut que je fasse mon
-… diner. Alors vous irez prendre votre eau?
-- Elle marchait vers la porte.
-— Oui, après ce tas-là!
-Il montrait une poignée de copies. Elle se rapprocha, » se pencha sous la lampe:
-— C'est-y des devoirs?
-… Oui, mon enfant! c'est des devoirs! répéta-t-il,
-imitant plaisamment le ton de la jeune fille... — Et de
-C'est-y des fautes, toutes ces marques rouges?
-
-— Oui, c'est des fautes, vous voyez que ne manque
-— C'est-y de l'anglais?
-— Non, c'est de l'allemand!
-— Vous savez donc l'allemand aussi?
-— Non! rugit Yves. Mais il paraît qu'on peut apprendre aux autres ce qu'on ne sait pas soi-même!
-Lina ne comprit pas; elle soupira:
-— J'aurais tant voulu savoir l'anglais!
-— Vous voudriez savoir l'anglais! Fichtre! Rien de
-plus simple! Asseyez-vous là, je vais vous donner une
-Lina se sauva jusqu'à la porte:
-— Ah ben! Est-ce que j'ai le temps! Et mon diner!
-— Votre diner?.. Non, mais sérieusement, parlezmoi deux minutes... Avez-vous été à l'école? Qu'est-ce
-que vous avez appris? Qu'est-ce que vous savez?
-— Bien sûr, j'ai été à l'école! Jusqu'à quatorze ans!
-— Quel âge avez-vous?
-— J'ai vingt ans à la saint Jean passée!
-— Il y a donc six ans que vous avez quitté l'école; et
-vous ne faites rien depuis?
-— Qu'est-ce que vous voulez que je fasse, monsieur
-Madec? Je ne m'appartiens pas, je n'ai pas une minute
-à moi. C'est toute la journée: Lina par ci, Lina
-— Quoi? pas un moment pour lire?
-— Écoutez, mademoiselle Lina. Demain nous en
-reparlerons. Il faut, si vous le voulez, — et vous devez
-
-le vouloir, — que vous trouviez ne serait-ce qu'une
-demi-heure par jour... je vous aiderai à travailler, à
-rapprendre peut-être ce que vous ne savez plus... Je...
-Dans l'escalier la voix affectueuse de madame Guiraud appelait:
-— Lina! Où êtes-vous donc?.…
-Yves tendit la main:
-— Sauvez-vous, à demain, nous recauserons: J'ai
-une idée... camarades, n'est-ce pas?
-Lina, bravement, prit la main du jeune homme:
-— C'est! à bientôt, monsieur Madec! Mais vous
-savez. Je ne peux pas compter.
-La voix du dehors montait encore:
-Et elle se sauva.…
-— Entendu! se dit Madec; voilà de la bonne ouvrage
-toute prête!.… C'est le commencement! Ce sera bien
-le diable si je ne trouve pas le moyen de faire quelque
-chose pour cette petite! Elle a l'air bien gentille, pas
-. idiote du tout!.. C'est inouï de penser qu'elle ne lit
-… rien, jamais! que n'a pas le temps de penser, de
-devenir une personne! reste une chose; une chose!
-à cela, de par le monde! Qu'est-ce qu'elle devenir?
-quelle est sa destinée?.. La tâche quotidienne, l'éternel balayage, cuisinage, échaudage, époussetage! Et
-comme distractions: les commérages aux portes; les
-échappées rares au bal du mastroquet; quelque ouvrier
-ou commis Jui pince la taille... et allez donc! on n'est
-pas de bois! Elle se laisse faire, ou pas. Dans tous les
-- cas, épouse un jour ou l'autre une pauvre « chose »
-
-mâle — s'abêtissent ensemble, ont des gosses, filles où
-garçons, qui serviront aussi; les garçons un jour ou
-l'autre se feront casser la tête pour un patron, oules
-patrons — à la mine, ou au fameux « champ d'honneur — Les filles Dieu sait! Et puis voilà encore
-des « choses »!.… — Ou bien. elle n'épouse pas.
-Alors c'est peut-être pis!.. Et puis c'est le monde!.
-Pouah! l'immonde saleté!.…
-En rentrant du restaurant, ce même soir, il fit sa couverture, et se remit au travail, résolu à interroger plus à
-longuement la jeune fille sur son passé dès qu'elle vien-;
-Vers neuf heures et demie, il reçut la petite visite attendue. Sans embarras, mademoiselle Lina lui dit sa vie.
-Elle était fille de paysans des environs. Elle avait servi
-d'abord chez un horloger en qualité de bonne et de factrice à la fois. Elle gardait souvent la boutique. Il y
-avait peu d'ouvrage. Elle s'était plu là. Elle avait
-quinze ans. Madame était très bonne, mais jalouse...
-et monsieur plaisantait trop.
-— Un soir, pris de vin sans doute... C'est pas rare
-dans c'pays-ci, monsieur Madec... Tout le monde ne
-boit pas de l'eau, comme vous... Il voulut m'embrasser. Justement madame arrive comme je courais en
-Elle avait quitter la maison, après avoir exigé et
-obtenu des excuses de madame et de monsieur.
-Ensuite elle avait été à la Poste... enfin chez madame
-Guiraud depuis un an. C'était sa meilleure place.
-Yves dit:
-— C'est bien! Demain je parlerai à madame Guiraud. Nous vous trouverons bien deux ou trois demiheures par semaine pour faire quelques dictées, lettres,
-part, je vous ferai toute cette partie de votre ouvrage:
-que vous devez faire chez moi — cela vous dégagera FPS
-, d'autant. Madame Guiraud est très bonne, elle ne
-. refusera pas cela. Vous ne devez pas vous laisser aller
-la stupidité. Vous avez reçu une instruction élémentaire, vous devez la compléter — ou au moins ne pas
-+4 perdre ce que vous savez. Il faut que vous ne vous ren_ diez pas inférieure à ceux que vous servez... Il ne faut
-pas laisser l'infériorité — l'esclavage, se justifier.
-Leur conversation se prolongea jusqu'à près de onze
-…. heures. Yves se coucha radieux. Il lui semblait avoir
-vraiment fait un premier pas dans le bon chemin, et
-tout l'avenir, muet et fermé jusque-là, se rouvrit à lui
-avec une gloire d'aube.
-…. Dès le lendemain en effet, il obtint de la bonne dame
-- Guiraud trois demi-heures par semaine du temps de
-mademoiselle Lina, qu'il choisit parmi ses heures libres
-… des matins, et il commença cette même semaine à interroger sa nouvelle élève.
-
-Ce fut aussi vers ce temps qu'il rencontra un ouvrier
-chez un de ses collègues: Têtu. Têtu était un ancien
-instituteur: un brave garçon, rien qu'à le voir, pensait
-Madec; petit, trapu, avec une grosse tête blonde, ronde,
-au large front dur, poli comme une roche de marbre,;
-et de gros yeux bleus sans profondeur; des gestes
-courts et étroits, — et monotones; — un brave garçon,
-rien qu'à entendre sa voix nette, cependant roulante en
-la gorge, comme des Cra » de tambour. Têtu était
-radical-socialiste; il avait combattu le maire actuel
-aux élections; il était mal en haut lieu pour des
-crimes politiques dont assurément il était incapable,
-mais dont il pouvait se rendre complice, à cause de sa;
-sincérilé à penser, et de son obstination à dire ce qu'il!
-pensait. Bavardant un jour avec Madee, il lui avait
-appris qu'une section de la Ligue des Droits de l'Homme
-et du Citoyen allait se fonder à Villetaupier, entre bourgeois et ouvriers:
-— Venez donc me voir, ajouta-t-il, je vous présenterai Périer, un des ouvriers les plus sérieux sur qui
-nous comptons.
-
-Un soir, Madec s'en fut chez Têtu. Têtu était marié.
-
-. Sa femme, grande, mince, d'apparence un peu roide,
-: mais toute pleine de bons efforts pour de la grâce, lui
-poussa Jean-Pierre dans les bras. Jean-Pierre était un
-gamin de sept ans, fort et grave, de visage obstiné
-- comme celui de son père. Périer était déjà quand
-- Yves arriva. L'ouvrier, ajusteur aux chemins de fer de
-J'État, se leva du coin de la cheminée où il était assis
-- fumant la pipe. Il toucha son béret béarnais, qu'il avait
-… sur la tête, et se rassit, après avoir serré la main que
-… Jui offrait Madec. Périer plut tout de suite à Yves: il
-avait l'air joyeux et grave tout à la fois; son visage
-brun, aux traits fins, nez droit, grands yeux noirs,
-à longs sourcils, petite moustache noire, avait quelque
-—._ chose d'aristocratique. Il portait une courte blouse de
-toile bleue d'atelier, ouverte sur une chemise de couleur sans cravate.:
-
-Déjà on causait des chemins de fer, du travail aux
-4 ateliers, — tandis que madame Têtu, après avoir mis
-Een train le café, montait coucher Jean-Pierre. Yves
-
-- écoutait avec émotion. Périer tendait au feu ses pieds
-4 chaussés de sabots, et, une jambe croisée sur la main
-— gauche à plat sur le genou de l'autre jambe, de la main
-É. droïte tenant sa pipe, il décrivait quelques rares gestes
-— en parlant. Il causait avec des heurts, tantôt les longs
-4 sourcils se fronçaient, et de l'ombre venait dans ses
-— yeux; tantôt le front se détendait, et un beau sourire
-… éclairait le visage sous la lumière de la lampe. — A
-
-. l'atelier Périer était regardé de travers: il avait fait
-- des jaloux de ses camarades et de ses supérieurs. Il
-- passait pour un « poseur ».
-
-É — Parce que d'abord je ne mets pas les pieds au
-
-café... Jamais je n'accepte un verre de vin blanc:
-me fait mal, et puis je n'en ai pas envie.
-Ensuiteil travaillait beaucoup, et sa tâche l'intéressait:
-— J'ai apporté deux ou trois modifications aux cylindres et à la chaudière; — et c'est en essai — tou
-jours; mais vous comprenez, je ne sais pas dessiner!
-Alors il m'a fallu l'aide du chef de dépôt. Alors
-voulu dire que c'est son système, parce qu'il l'a des
-siné, lui. J'ai réclamé. On m'a donné raison. Mais il « m'en veut. Et les camarades se foutent de moi parce
-que mes inventions ne m'ont rien rapporté encore, et
-qu'elles me passeront sous le nez, parce qu'elles portent « maintenant le nom de l'ingénieur! Ils disent: « T'es
-bien muff! de t'esquinter le tempérament! »
-. Périer ricana. Il n'était la dupe de personne: il ne
-travaillait pas pour de l'avancement, ni même pour:
-des récompenses quelconques, ou de la gloire. Il travaillait parce qu'il aimait travailler, voilà tout; et
-bien sûr que personne ne pouvait l'empêcher..
-Têtu, le torse cambré sur la chaise, la cigarette entre
-— Ah! sacré Périer! Il n'a pas peur, lui!
-Et il se pencha en avant, se frottant les mains en
-riant. — Madec s'abstenaïit de tout commentaire, surpris d'une muette admiration pour ce très simple ouvrier sans ambition, sans vanité, qui disait sa vie:
-pénible et joyeuse, toute absorbée en la mâle énergie
-du quotidien labeur. La causerie s'élargissait maïintenant. Madec revint sur la phrase de Périer
-— Je ne mets pas les pieds au café.
-— Ah! bon Dieu! Si tous étaient comme vous! C'est
-
-bien cela, c'est beau! savez-vous? Je ne parle pas seulement des ouvriers; moins que les autres ils sont pables quand ils boivent jusqu'à la soûlerie. — J'aime
-. beaucoup ces bons bourgeoïs, ceux de mon genre, par
-exemple, qui passent leurs journées le derrière sur une
-chaise, sans sueur, avec des entours confortables, pré-
-à chant aux ouvriers de ne pas boire; aux ouvriers
-324 comme vous, comme les mécaniciens, les mineurs qui
-“4 respirent un air vicié de charbon, et dépensent dans
-leurs efforts musculaires, toutes les sécrétions néces-
-à saires à la vie; dont le sang se brüle, et la gorge se
-…._ dessèche du matin au soir! S'ils donnaient l'exemple
-seulement, ces doux prêcheurs! Mais non! au dernier
-4 de ces petits freluquets de bureaucrates comme au preke: mier gros rentier, dont les jouissances pourraient être
-—. si variées et si hautes, il faut quoi! L'apéritif, le
-… digestif, le jeu de manille interminable, devant les bou-
-—. ‘teilles! — Ignoble en vérité! Ignoble! c'est pourtant là,
-— l'exemple que reçoivent les ouvriers, qui d'ailleurs
-
-onn'a jamais parlé d'éducation morale), de ceux qui
-… ont passé dix, quinze ans sur les bancs des collèges et
-
-des lycées, dans leurs familles aisées et comme il faut,
-
-avec du loisir.et tant de soin au milieu des plus beaux
-
-- principes, des plus grandes maximes!
-
-— Oui, affirma Têtu, c'est bien vrai ce que vous
-… dites; c'est les bourgeois qui, pouvant plus, devraient
-
-… — Et bien sûr, parbleu! Tu dois ce que tu peux!
-
-- — Voyez-vous, je ne fais partie d'aucun groupe, d'au-
-
-- cune société. Cependant j'approuverais hautement la
-propagande antialcoolique, si elle ne s'était pas si mesquinement entichée de l'unique but qu'elle poursuit — à
-
-avec les armes déloyales de la Foi — aveuglément, stupidement quelquefois. Oui, assurément, il faut tuer
-l'alcoolisme. Mais je dis que la voie qu'on prend, — bien
-qu'on ait l'air d'attaquer la bête en face, — est la plus À
-longue et la plus détournée pour marcher à l'ennemi.
-L'alcoolisme est un mal dérivé.Le vraimalestplushaut,
-plus secret, plus adhérent à l'individu social. Les
-ouvriers boivent, et boivent de l'alcool, parce qu'ils ne
-connaissent pas d'autres joies, parce que les bourgeois
-ne leur en enseignent pas d'autres, parce que les bourgeois n'en connaissent pas d'autres! Et si les bourgeois
-n'en connaissent pas d'autres, c'est que le bourgeois est
-pourri par le milieu qu'il s'est créé. — Il s'est bâti cette
-société pour son propre bien-être, égoïstement, voracement. Or, tout égoïsme est bestial et condamné à ne se
-nourrir que de grossières, que de crapulardes jouissances. L'égoïsme repose sur la force brute. Tout individu qui ne s'efforce pas de faire entrer dans chacun
-des actes de sa vie la préoccupation d'autrui, qui
-n'érige pas la maxime de son action en maxime universelle, est fatalement amené à rouler, sans délai, au
-plus bas degré de l'échelle humaine. Si je convoite
-quelque bien matériel pour moi seul, je ne le fais
-qu'à mes dépens. Ce que je possède en propre, je le
-
-: vole! — Preuve? … Il me faut des gendarmes, des soldats et des canons pour défendre mon bien contre autrui,
-qui, à son tour, encouragé par la loi de mon action, veut
-aussi posséder pour soi. — Mais du jour où j'arrive à
-considérer que tout bien matériel, nécessaire à la vie
-d'autrui, m'est commun avec autrui, de ce jour, j'ai
-d'autres préoccupations que de garder jalousement,
-férocement mon bien! J'ai libéré ma personne de chaînes
-
-impitoyables; je sens naître en moi le dégoût, le
-
-mépris, l'horreur de toutes jouissances basses et violentes auxquelles j'étais contraint de m'abandonner,
-quand la pensée n'était pour moi que la geôlière des
-soucis d'augmenter et de garder mon bien-être matériel! Le bourgeois souffre à penser; son rêve est de ne
-plus penser; d'où nécessité de quelque passion qui lui
-ôte un moment le souci de soi-même, qui l'aliène à soimême; d'où les jeux stupides, prétextes à boire, à s'enivrer; d'où l'alcool!... Et d'autre part l'ouvrier misérable, anxieux de son pain, perpétuellement, ignorant
-de tout, n'ayant pas le temps de penser à autre chose,
-voyant la folie hilare et bruyante du bourgeois, n'ima_gine pas d'autre jouissance!
-
-— Abolissez la propriété privée, et vous vous libérerez de toutes folies, de l'alcoolisme entre autres!
-
-à Têtu tapa sur ses genoux:
-
-à — Eh! l'ami Madec! C'est un communard! Tiens,
-
-Périer, secouant la cendre de sa pipe sur le chenetne
-
-à moi comme vous voudrez! Je m'en fiche! Ce sont des
-
-… mots! Les mots ne sont rien — les actes sont tout:
-
-retenez ceci: la Révolution ne se fera que par l'in-
-
-… dividu non plus par la foule; et elle se fera quotidiennement, heure par heure, par chacun de nous. La Révo-
-
-…—. lution se fait à toute minute, depuis le commencement.
-
-Il faut que chacun de nous s'affranchisse personnelle-
-
-À ment de toute bestialité d'abord, et aide à la même
-
-œuvre, de tout son pouvoir ceux qui l'entourent: chacun de nous, bourgeois ou ouvriers. La tâche est
-d'autant plus ardue que l'individu est plus étroitement
-asservi aux forces ennemies dont l'enserre l'esprit
-inique de la société actuelle; mais, coûte que coûte, il
-faut qu'il s'affranchisse! C'est l'heure des Héros obscurs. Fais-toi toi-même ce que tu voudrais que les
-autres soient! Tu veux que la justice règne? Fais de
-toi un juste, envers et contre tous et tout! Que la jus- …
-tice règne en toi, par toi! Exige ton droit imprescriptible à la lumière, à l'air, au bien-être, à la liberté. —
-Accomplis ta tâche avec justice, avec amour, et
-dénonces-en les iniquités, si tu ne peux les arracher
-seul. — Refuse obstinément de te soumettre à toute
-besogne que tu juges en conscience inutile ou nuisible.
-Unis-toi à ceux qui souffrent les mêmes maux que toi!
-Agissez sur l'opinion publique contre vos chefs hiérarchiques, contre vos maîtres; soutenez-vous les uns les!
-à autres, par les syndicats, les secours mutuels! —
-Abolis dans ta vie privée tout ce qui n'est pas propre,
-tout ce qui est antisocial. La société humaine doit
-reposer sur la raison: vis une vie toute de raison. (2
-Interdis-toi tout geste, toute parole, toute action contraires à la raison. Maïîtrise-toi toi-même: Ilest lamentable, il est honteux, il est odieux, il est ixhumain, que
-tu supportes un autre maître que toi-même! — Quand
-l'individu s'exerce à un pareil jeu, il s'y prend d'amour
-lui-même, et cette joie lui suffit. IL n'a bientôt plus
-besoin que de satisfaire aux nécessités essentielles de
-son existence: il ne songe plus à amasser; il donne
-aisément de soi à ceux qui manquent, à ceux qu'il faut
-élever à d'analogues conditions matérielles de luttes: »
-
-comme on l'a dit: « la révolution sociale sera morale
-ou elle ne sera pas! »
-— Eh bien? Qu'est-ce que vous pensez de la poli_ tique? — questionna Têtu.
-— Rotten!/ comme disent les Anglais: Pourrie! à
-… bas toute politique! La politique, voilà vraiment l'en_ nemi!::
-Bravo! cria derrière lui madame Têtu, qui, une petite
-à lampe à globe à la main, rentrait après le coucher de
-ne — Bravo, M. Madec! vous faites bien, allez! de dire
-
-à mon mari. Ab! si vous pouviez le convaincre!.…
-
-…—._ Le visage de Têtu s'était rembruni. Il eut l'air d'un
-… gros Dee ennuyé qui Il LE: regardant
-
-— Tais-toi donc, toi! Tu ne sais pas de quoi il est
-
-- Agacée tout de suite, madame Têtu, posant la lampe
-
-- sur la table, ripostait:
-
-— Comment? J'entends bien ce que dit M. Madec!
-
-- Oui! Pas de politique! Elle trouble la paix des ménages » et puis on se met le Gouvernement contre soi... Et qui
-
-« est-ce qui paie les pots cassés? Hein? Tu le sais bien,
-
-_toi! avec ta politique! quand on n'est pas le plus
-
-Têtu, le sourcil froncé, haussa les épaules en mouil-
-
-- lant sa cigarette. Madec sentait que quelque raneune
-
-- conjugale grondait sourdement. Il éprouva un profond
-
-._ malaise, et, d'un air plaisant, essaya de donner le
-
-—. — Parfait, chère madame! vous parlez d'or! Plus de
-
-Chambre des Députés, je la supprime!
-
-… Périer le regarda avec une douce ironie, non sans
-
-tristesse. Madame Têtu affecta de rire et soufila la
-ù lampe. Elle servit le café et la conversation devint
-A la fin, comme Madec et Périer se levaient pour se
-retirer, on conclut
-Alors, dit Tétu, vous consentez? à la Ligue?
-— C'est le docteur Pirault qui prendra la présidence
-trouve un local?;
-— Entendu, dit Madec — à bientôt!
-Et il sortit avec Périer. à
-
-Le mois de décembre fut pluvieux et doux comme en
-Bretagne. Yves, déchargé maintenant du gros travail
-du début était moins soucieux de la tâche profession_ nelle. s'habituait à ses élèves. Il commençait à les
-. connaître tous, et il osait espérer qu'à force de patience
-… et de soin, il parviendrait à leur apprendre quelques
-sûrs éléments des deux langues qu'il avait à leur enseigner. D'autre part, il avait un peu apaisé sa conscience.
-Il était lié maintenant avec quelques ouvriers, et avec
-deux instituteurs. Enfin il avait parlé aux collègues et à
-. ses nouveaux amis de l'œuvre des Universités Popu_ laïires. Le cœur battant, il escomptait déjà les joies de
-d'ailleurs entrait dans son plan de vie. IL voulait que
-. chacun eût assez de loisir, pour, à défaut d'autre exer-
-. cice physique, se permettre une marche d'au moins une
-. heure et demie chaque jour, au grand air. Il prolongeait
-ses promenades à pied les jeudis, vendredis et di-
-; manches, où il avait tout le temps à lui. IL connut
-4 bientôt toute la pauvre campagne nue et nulle des environs.. Cependant, au cœur même de la petite ville, il
-n'avait pas tardé à trouver un lieu familier: le cha a
-teau. C'était un antique donjon carré, de vingt à trente
-mètres de hauteur, à douze arcs-boutants, fait de tuffe
-blanche et datant du douzième siècle; seul reste de
-l'immense citadelle dont de vagues débris s'effritaient
-encore par la plaine. Cette tour carrée, visible de dix à
-vingt kilomètres à la ronde, était plantée sur le sommet
-du coteau dont les vieilles maisons de Villetaupier tapissaient les flancs, et comblaient le vieux vallon. Le donjon
-s'élevait dans une solitude orgueilleuse, et les trous
-
-; carrés de son couronnement lorgnaient tristement la
-campagne. Vingt fois pris et repris par les catholiques
-et les protestants, au temps des guerres de religion, il
-semblait maintenant dormir, dans l'oubli et le dédain
-des chicanes d'aujourd'hui, un éternel sommeil hanté du
-fracas des antiques armures, quand les vents du lointain soufflaient en tempête autour de lui. Non loin, des
-murailles de jardins — jadis de remparts — s'écroulaient; puis une esplanade s'ouvrait, dressée sur les
-fondements de l'ancienne grande salle du palais, —
-entourée de tilleuls. Enfin tout un taillis de lilas pous-
-
-3 sait à la diable sur la pente qui regardait le sud, et que;
-les habitations avaient laissée déserte, des acacias sauvages et des élanthes, deux ou trois jeunes cèdres
-ornaient les lignes de l'ancien chemin de ronde.
-
-L'endroit était si peu fréquenté, bien que charmant
-dans sa sauvagerie, que Madec s'y trouvait toujours
-
-seul. Il y passait maintes fois pour se rendre au collège.
-
-Il y montait encore pour se choisir d'en haut, un but de
-promenade. De il dominait le pays à l'est, au sud, où
-
-la plaine s'abaissait, et à l'ouest. La « contrée » était
-
-: monotone, faiblement ondulée, presque entièrement sans
-arbres, et tout à fait sans eau. Du nord au sud Yves
-aïmait à suivre des yeux, à sa droite, la ligne maigre
-des peupliers, et il évoquait le mystère fuyant d'une
-source imaginaire qu'ils auraient dérobée. Il se plaisait
-surtout aux jours de tempête. Il aimait la tiède
-humidité du vent d'ouest. Enveloppé de sa pèlerine, il
-marchait sur le gravier trempé dont on avait semé les
-… allées de l'esplanade. Aux rumeurs du vent qui soufflait par la plaine et frémissait dans les ramures dénu_ dées des vieux tilleuls bossués et tordus comme d'immenses ceps au-dessus de sa tête, il se souvenait du
-Miss de la mer. foulait les sables des grèves, il
-aspirait avec délices la fraîcheur marine des embruns
-perlant sur ses cils, ses joues, ses moustaches. Puis il
-ouvrait les yeux et regardait vers le sud.
-—. L'illusion ne s'évanouissait pas. Le ciel n'était qu'une
-ite éperdue de nuées sombres, au ventre lourd, traînant jusqu'aux menus sommets des ondulations stériles.
-Par delà se creusait un long et large vallon peuplé
-; 2 d'arbres, de champs cultivés, de maisons dispersées. IL
-… distinguait comme une haute bouée, dominant les
-masses noires des flots, la silhouette trapue d'une
-— antique tourelle d'un bourg démantelé. Dans l'atmosphère grisâtre où se noyaient toutes choses, c'était le
-… prolongement indéfini des remous d'une mer de tem_pête. Par instant, quelque lueur éparse d'un rayon faisait, dans les profondeurs de l'horizon, luire une
-“toiture d'ardoise, une vitre, ou la blanche volute d'une
-lumée de locomotive. Et Yves croyait voir gerber, dans
-la pluie, l'écume éclatante d'un brisant. Il restait là,
-“immobile, apaisé, comme si, dans la tourmente des
-
-choses, se perdait, en une goutte d'eau dans la mer, …
-l'angoisse infime de son individualité.…. - DE
-Ses jours de loisir dans la semaine étaient aussi bien
-remplis. Les matins, c'était l'arrivée de mademoiselle
-Lina, dans sa chambre, avec, à la main, quelque balai “4
-et un livre scolaire. Il écartait aussitôt toutes ses paperasses, sur l'étroite table lui ménageait un coin. Elle
-était bonne écolière, docile, travailleuse; et c'était une
-bonne demi-heure qu'ils passaient ensemble vraiment:
-frère et sœur. Il lui faisait faire des lettres, des dictées,
-de courtes narrations. Il lui donnait des leçons de litté- à
-rature, d'art. Elle se plaignait de n'avoir pas assez de « temps, d'être contrainte de mâchonner ses leçons en
-époussetant, en lavant sa vaisselle, en balayant. « Je
-n'ai vraiment pas une minute, si vous saviez! vous ne
-vous rendez pas compte, monsieur Madec! »
-Et alors il la plaisantait sur son goût du bavardage:
-— Allons donc! Tenez! vous avez perdu hier matin
-trois quarts d'heure, montre en main, avec Louise, dans
-le jardin. Que diable aviez-vous besoin d'étendre son
-linge sur le treillage? Est-ce que c'est votre ouvrage?
-Ne dites pas cela! Vous reveniez de prendre du bois.
-sous le hangar, et madame Guiraud vous appelait!
-Je n'ai pas voulu avoir l'air d'intervenir!;
-Et mademoiselle Lina, avec son balai et sa nouvelle
-Un jeudi par mois Yves faisait la promenade à
-place du répétiteur de service. Il trouvait maintenant
-autant de plaisir à errer par la campagne avec les
-trente où quarante pauvres diables en uniforme, pendant trois heures, qu'il y avait trouvé de peine autrefois, quand cette tâche lui était régulièrement imposée
-
-deux fois par semaine. Cependant le répétiteur qu'il
-Jibéraït ainsi, avait une après-midi par mois pour faire
-de son temps ce qui lui plaisait. À quatre heures il rentrait, et retrouvait un répétiteur qui, frais et dispos,
-gardait les élèves en cour de récréation, tandis qu'Yves
-Le retournait vivement chez lui pour soufller un peu,;
-en prenant une tasse de thé; puis il revenait au collège
-- à cinq heures pour la rentrée des élèves en étude. Tous
-les jeudis, qu'il fit ou non la promenade, il donnait deux
-Heures aux élèves, de cinq à sept. La première, qu'il ne
-… roulait pas que les élèves prissent pour une « retenue
-à ait cependant consacrée aux paresseux qui n'avaient
-: as la moyenne pour leurs leçons ou devoirs de la
-semaine. Il y faisait venir les externes, et, afin que
-_ce heure ne leur fût pas comme une punition, il les
-. laissait bavarder ensemble, plaisantait même avec eux,
-— Lout en exigeant qu'ils réparassent leurs fautes. Il les
-— prenait chacun à son tour, tâchait d'obtenir leur aveu
-de ce qu'ils n'avaient pas compris de ses explications,
-et leur développait tel ou tel point de grammaire qui
-avait embarrassé les moins intelligents. Durant l'heure
-suivante, il allait à la grande étude. Le répétiteur qui la
-urveillait était enchanté de cette liberté d'une
-heure que lui apportait Madec au milieu de cette
-horrible surveillance de trois heures, venant souvent
-une récréation d'une heure et une promenade
-trois heures. Madec lisait à haute voix aux
-- élèves de l'étude; la plupart du temps c'était quelque
-. œuvre de romantique français ou étranger. Il s'appli-
-. quait à simplifier, à commenter, — à causer, de façon à
-ne pas faire durer une heure entière sa lecture. Le
-choix des ouvrages présentait toujours quelque difficulté, car cette étude réunissait presque tous les élèves à
-internes du collège, de tous âges. IL y avait quelques a
-philosophes et rhétoriciens, de dix-sept et dix-huit ans;
-mais la majorité était faite de moyens et de petits, de
-seize à douze ans. Il lui fallait rendre intéressantes à
-tous également sa lecture et sa causerie. Il lut des
-poèmes de Victor Hugo, de Vigny, un drame de Schilz
-ler, des pages de Tolstoï, un conte de Ruskin. Il s'at-
-_tarda longuement sur « l'Ennemi du Peuple » d'Ibsen,
-et les petits mêmes écoutèrent attentivement le com
-mentaire qu'il en fit, et les applications qu'il leur suggéra de l'idée maîtresse de cette grande œuvre aux
-événements de la vie présente les invitèrent à lui poser
-des questions si embarrassantes, que Madec resta à
-court de réponses. Un d'eux, fils d'un avocat connu,
-gamin de treize ans peut-être, s'écria
-
-— Mais, m'sieur, il y a des métiers où on ne peut pas
-dire la vérité, puisque papa est obligé quelquefois de
-plaider pour quelqu'un qu'il sait être coupable!
-
-— M'sieur, comment donc faire alors, puisque papa
-fait souvent arranger ses vieux chevaux pour les vendre
-comme s'ils étaient de jeunes étalons!.
-
-— Mes amis, je n'ai pas à juger des personnes! Vous
-voyez bien, par ce beau drame norvégien, que seule la
-vérité est sacrée, et doit être dite, au risque de notre
-bien être et de notre vie. Vous-mêmes vous l'avez
-reconnu, et que tout le reste, mensonges et menteurs,
-vous à paru misérable. Le monde où nous vivons est
-pétri d'iniquités. C'est à vous de les juger, partout où
-elles sont, — de vous efforcer avec tout votre cœur et
-
-toute votre raison, et toute votre énergie, à les faire
-disparaître, en y employant les moyens les plus dignes
-d'hommes généreux et vaillants, et aimants!
-Un des grands dit même en riant, à moitié sûr seulement de sa réflexion
-— Mais, m'sieur, l'Ennemi du Peuple est-ce que
-west pas un peu l'affaire Dreyfus?
-Un autre jour de la semaine Yves était parvenu à
-amener chez lui un gamin de quatorze ans, le fils d'un
-pauvre garde-barrière, qui travaillait à obtenir une
-bourse. En outre, non sans difficulté, il avait persuadé
-Têtu de lui laisser deux quarts d'heure par semaine son
-gros garçonnet, Pierrot, pour le préparer à jaboter
-… quelques mots d'anglais. À ce propos, une scène avait
-failli éclater dans le ménage Têtu. Madame Têtu enten-
-Tout travail doit être rétribué.
-à Et Yves dut se rendre chez madame Têtu un soir,
-pour lui exposer ses principes:
-— D'accord, madame, mais ce n'est pas un travail
-pour moi, d'apprendre le « how you do? » à votre
-À Pierrot. Si c'est un amusement? Allez-vous me payer
-… mes plaisirs, hein? Et puis quand même, qu'est-ce que
-Sa vous fait? Si je crevais de faim ce serait une autre
-affaire! Mais puisque je suis payé au collège d'une façon
-4 satisfaisante en somme; puisque mon travail me laisse
-À du temps de libre et-que je n'ai aucune charge par leurs? Dites, est-ce que n'est pas un devoir pour
-4 nous, et une joie, de donner, pour la joie même, et sans
-— salaire, l'activité qui nous reste à dépenser? — Si
-. vous étiez millionnaire, bien sûr que je ne ferais pas ce
-… que je fais! Et toutefois, ne prenez pas cela pour une
-
-charité! Non! Vous n'en avez pas besoin, Dieu merci! …
-C'est une affaire de justice, de raison surtout. Votre -
-gamin aimerait déjà à apprendre l'anglais; vous ne le “3
-trouvez pas encore d'âge à avoir de très sérieuses a
-leçons — qui d'ailleurs le fatigueraient. Tout en s'amusant avec moi, il trouve le moyen d'éviter d'avance les
-difficultés qui pourraient le décourager ensuite. Pourquoi allez-vous empêcher cela par un faux-orgueil bour- à
-geois? Eh, que diable! habituez-vous donc à penser;
-Le service que je vous rends, ou à votre gamin, si tant À
-est qu'il vaille quelque chose, eh bien rendez-le donc,!
-non à moi, bien sûr, puisque je n'en ai pas besoin, à
-maintenant, mais à quelque autre qui en a besoin, sous;
-une forme ou sous une autre. Et sinon vous, laissezmoi par apprendre à Pierrot que cela doit se faire,;
-se fera couramment, dans une société supérieure, un.
-peu plus vraiment humaine que celle-ci. Le salaire que
-je demande pour ce que je fais gratuitement, le voici:
-que mon « obligé » s'engage vis-à-vis de soi-même, à
-« obliger » pareiïllement tel premier autre qu'il rencon-:
-trera de la même façon, en sorte que cet autre, à son
-tour, en « oblige » un troisième, et ainsi de suite indéfiniment..
-
-Et Madec ajouta en riant:
-
-— Chère madame je vous interdis de croire que vous
-êtes quitte envers la société et l'homme quand vousm'avez
-donné en argent ce que vous estimez être la valeur de mon
-action. Nous ne sommes jamais quittes les uns envers les
-autres, tant qu'il y a un besoin ou un manque quelque
-part. Et cela durera longtemps; ne craignez pas que le:
-« salaire » ne trouve pas d'emploi, allez!.…
-
-La bonne madame Têétu se résigna en apparence;
-mais, à la grande désolation de Yves, elle s'obstina à
-le payer lui-même, qui n'en avait cure ni besoin, en
-mille attentions, prévenances, et quelquefois flatteries.
-Elle fit si bien que Pierrot, au jour de la « fête de
-M. Madec » lui apporta un présent de valeur. Yves
-en eut une grande colère.
-— Cette femme, s'écriait-il, contant l'histoire au sarA castique Arverne, réussit à anéantir une de mes actions.
-a Elle la coupe au ras du sol, et en détruit toutes les
-semences! Voilà un cadeau qui coûte cher aux inconnus qui seront privés des conséquences que je voulais
-plus tard pour eux du seul fait de cette « leçon gra_… tuite Quand Pierrot sera grand, nul doute que lui
-1 aussi ne se figure quitte envers ce que j'ai fait pour lui,.
-et parce qu'il m'a fait ce cadeau, il se détournera sans
-scrupule ni remords d'une tâche désintéressée qui s'of-
-… frira à lui! Bougre de sacrés bourgeois!
-…._ — Bougre de sacré apôtre! Vous me faites tordre...
-— Pourquoi diable semez-vous vos « marguerites » devant
-des porcs! Et pourquoi diable ne foutez-vous pas la
-paix aux gens! Est-ce qu'on vous demande quelque
-a chose! Vous figurez-vous que vous allez changer le
-— monde, vous? Vous êtes trop pêtit, mon bon!
-—. Arverne raillait avec amertume, comme s'il en vou-:
-lait vraiment à Yves de sa naïveté — et Yves quelquefois trouvait que le ricanement d'Arverne avait quelque
-; chose de diabolique. Il sortait, meurtri.
-
-a Cependant les vacances du jour de l'An étaient arri-
-
-4 vées. Le soir du premier janvier Yves se rendit dans
-
-Jes bas quartiers de la ville:
-
-— Je viendrai à votre rencontre avec une lanterne,
-avait dit Périer; sans cela vous ne vous reconnaîtriez
-
-(C'était une joie pour Yves d'avoir accepter l'invitation de Périer. Celle de Têtu était venue un peu plus
-
-2. — J'en ai assez des soirées bourgeoises, murmurait-
-— il, en s'acheminant au rendez-vous, avec un saint4 honoré à la crème sous le bras. — Je ne suis pas fâché
-—. d'aller fumer une pipe chez un vrai ouvrier.
-
-—._ Madec avait déjà fait connaissance avec madame
-… Périer, une après-midi de jeudi que Périer, indisposé,
-avait garder la chambre. C'était une grosse, rouge,
-… fraîche petite femme de vingt-sept à trente ans, qui
-avait de fort beaux yeux, et un grand front intelligent
-… et doux. Elle lui avait plu, dans la simplicité de son
-- grossier caraco usé, et de son long tablier bleu, du cou
-- aux pieds, qui l'enveloppait comme un sarrau. Elle
-
-vaillait tout le jour, à une machine à bas, pour une
-maison de la ville.
-— Halte au falot! cria Yves, dans la nuit des ruelles,
-dès qu'il aperçut la lueur trouble de la lanterne.
-— Avance au ralliement! répliqua en riant le bon “4 Ki.
-Ils se trouvèrent, et aussitôt, sautant un large ruisseau débordé qui encombraïit le milieu de la rue, ils À
-entrèrent. Périer était seul locataire de la maisonnette
-proprette, pauvrette, blanchie à la chaux, d'une fraicheur de linge.
-— Dommage d'être dans ce trou! disait Périer. Si.
-c'était seulement la campagne, on aurait de l'air
-Il y avait deux pièces en bas: la salle à manger, où:
-était aussi le métier à bas, devant la fenêtre, — où les
-deux amis pénétrèrent; puis la cuisine. En haut était
-une chambre à coucher, d'où on allait au grenier par
-une échelle.;
-. Sous la petite lampe vulgaire, à abat-jour, sur la
-table ronde, un vase de fleurs, deux assiettes de biscuits et de grands verres.
-Madame Périer vint à eux de la cuisine, et toute sa
-pleine face de bonne enfant riait:
-— Eh ben! — elle avait un accent un peu traînant,
-une sorte de mélopée paysanne (elle était vendéenne);
-— eh ben? vous vous êtes donc pas perdu? Pauv
-monsieur Madec! A-t-on idée aussi de venir dans des
-maisons comme celle-ci? À
-Elle parlait toujours ainsi, avec une ironie sans amertume, qui dilatait légèrement ses narines.;
-— Non, madame! Vous me prenez toujours pour un si
-
-Périer, le poing sur la hanche où se plissait la blouse
-bleue, se grattait la tête sous son béret béarnais, en
-riant simplement, avec une vraie joie dans ses beaux
-— Tu sais bien, Valentine, qu'y dit comme qu'il a
-toujours mal au cœur, ou envie de vomir chez les
-bourgeois. Tâche donc voir que ton thé soit pas de la
-mélasse, et ta conversation aut' que d'chiffons!
-Périer et Madec s'étaient revus quelquefois, depuis
-leur rencontre chez Têtu, et ils avaient senti naître
-entre eux une fraternelle amitié.
-… — C'est-y qu'y pas venir, Boulon? Y s'fait déjà
-Périer avait fait asseoir Yves:
-É — J'sais pas! Probab' que si! — Attends un peu!
-— Et Périer s'assit, tandis que Valentine retournait à sa
-— Faiït-y assez chaud, monsieur Madec! cria-t-elle de
-Vautre pièce. J'ai pas fait de feu. C'est si petit ici
-— qu'avec le fourneau de cuisine chauffe trop... Mais si
-vous voulez un'chaufferette!
-- Elle s'esclaffait, la moqueuse.
-—. — Allez-y! y est! Vous ne cesserez jamais de me
-“prendre pour une poule mouillée!
-—. Périer bourrait sa pipe et riait aussi:
-— Vous êtes qu'un bourgeois! qu'voulez-vous y
-— faire? Ma femme vous traite en p'tit m'sieur
-…—…. — Dites donc en p'tite femme!
-Et on entendait le gloussement de rire de Valentine,
-— Boulon doit venir? Chouette alors!.. Et son
-
-— Y z'ont dit qui viendraient, toujours, déclara
-Périer. Je leur z'ai dit que vous veniez!
-Périer, à demi levé, allumait sa pipe au verre de. 2€
-Boulon était un instituteur dont Yves tentait de se
-rapprocher. Deux ou trois fois, à la sortie des classes,
-ils s'étaient rencontrés et avaient fait une promenade
-ensemble autour du boulevard. Un moment il était
-entré chez Boulon, et avait aperçu madame Boulon,
-petite, échevelée un peu, très affairée derrière sa ma-;
-chine à coudre, et aussi frivole et loquace que son mari
-(un gars de trente ans, petit, trapu) lui avait paru
-grave et roide.
-— J'entends justement des pas sul'pavé! dit Périer. -
-Et il alla vers la porte. Mais Valentine revenait vers
-la petite table ronde et s'exclamait devant le gâteau à
-la crème offrant sa neige à la lumière de la lampe:
-— C'est-y donc vous qu'apportez? Ah! m'sieu
--Madec, par exemple, v'là qu'est borgeois!.
-— Mais non! erreur! c'est Périer qui vous fait
-une surprise. Sacré Périer!
-Des voix, des pas s'approchaient dans le couloir,
-avec un froufroutement d'étoffes mouillées. Yves se
-— Il pleut donc? Bonsoir monsieur, madame
-— J'vous crois, qu'il pleut!
-Et Boulon, le menton encadré d'une barbe noire
-d'Assyrien symétriquement taillée, la bouche ouverte
-en un rire, tendait à Yves une large et robuste main
-blanche. Et la petite dame Boulon papottait déjà étourdiment parmi les lentes paroles grasses de Valentine,
-tandis que Périer, fermant les portes, criait derrière
+paraissant vingt fois par an
+
+rue de la Sorbonne, au rez-de-chaussée
+
+Nous avons publié dans nos éditions antérieures et
+dans nos cinq premières séries, 1900-190f/, un Si
+grand nombre de cahiers de lettres, — nouvelles, « romans, drames, dialogues, poèmes et contes; — un si
+grand nombre de cahiers d'histoire et de philosophie; « et ces cahiers de lettres, d'histoire et de philosophie
+étaient si considérables que nous ne pouvons pas songer
+à en donner ici l'énoncé même le plus succinct; pour
+savoir ce qui a paru dans les cinq premières séries des À
+cahiers, il suffit d'envoyer un mandat de cinq francs à
+M. André Bourgeois, administrateur des cahiers, 8, rue
+de la Sorbonne, rez-de-chaussée, Paris, cinquième
+arrondissement; on recevra en retour le catalogue
+analytique sommaire, 1900-1904, de nos cinq pre-\
+
+Ce catalogue a été justement établi pour donner, « autant qu'il se pouvait, une image en bref, un raccourci,
+
+. une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
+dans l'ordre; il suffit de le lire pour trouver, à leur « place, les références demandées.
+
+Ce catalogue, grand jésus, forme un cahier
+très épais de XI1+-408 pages très denses, marqué cinq.
+francs; ce cahier comptait comme premier cahier de la
+sixième série et nos abonnés l'ont reçu à sa date, le
+2 octobre 1904, comme premier cahier de la sixième
+
+: série; toute personne qui s'abonne à la sixième série le
+reçoit, par le fait même de son abonnement, en tête de
+la série; nous l'envoyons contre un mandat de cinq francs
+
++403 à toute personne qui nous en fait la demande.
+
+partacus sa
+
+Après avoir le roman historique de Raphael
+Giovagnoli, traduit de l'italien par madame J.-W.
+
+D. OCNOMAO, chef des gladiateurs germains.
+ARTORIX, chef des gladiateurs gaulois.
+CRISSUS, chef des gladiateurs.
+À BREXOVIR, chef des gladiateurs.
+TREBONIUS, intendant de Valeria.
+CRISOGONE, intendant de Sylla.
+
+MIRZA, sœur de Spartacus. 1.0
+ATTILIA, affranchie de Sylla.
+
+Taverne de Venus Funèbre;
+Un fossoyeur. Une fille.
+Un vieux légionnaire. Des gladiateurs..
+Un vieux gladiateur. Des artisans.
+Premier citoyen. Des mendiants.
+Deuxième citoyen.. Des filles. ne.
+Artorix. La servante de Lutatia.
+Cetegus, Une esclave (muette).
+
+Le Triclinium de Sylla
+; Un convive muet. Esclaves pour le service.
+
+É Le Camp des Gladiateurs
+Artorix. Deuxième soldat.
+: à Crassus. Des chefs libitum.
+Simpliciane. Des soldats libitum.
+Un vieil esclave. Eutibide,
+Un centurion romain. Soldats romains (muets).
+; Un vieil esclave. Cadavres.
+
+Fe. La Taverne de Venus Funèbre
+- Cabaret borgne. A droite (du spectateur), la grande salle
+commune, avec une porte au fond; porte à droite sur la
+À gauche, une cloison qui s'avance du fond sépare une
+salle plus petite.
+Tables et escabeaux grossiers, poteries vulgaires, inscrip-
+. tions et dessins peu décents sur les murailles nues.
+Au cours de l'acte, entrent, sortent et circulent libilum.
+des artisans, des gueux, des gladiateurs, des filles.:
+SOYEUR, UN MENDIANT, altablés dans la grande salle,
+27 négresse, vaquant à la cuisine et au service.
+Holà! sorcière maudite, et ton boudin? de quelle
+_carne le fabriques-tu? Les jeux seront finis avant
+biique tu ne le serves?
+
+Cet honorable fossoyeur a sans doute dérobé pour
+elle, aux corbeaux, un morceau de cadavre qu'elle
+n'arrive pas à cuire dans sa marmite.
+- Morceau de cadavre toi-même, imposteur, avec
+tes fausses blessures... Ce n'est pas plus dans mes
+caveaux que dans le boudin de Lutatia, que ta carcasse trouvera jamais un asile!
+Par Pluton! veux-tu que, pour commencer, je!
+fasse quatre ou cinq morceaux de la tienne? Si
+japplique mon poing sur tes crocs -de vieux chacal...
+Viens un peu... Allons, viens donc |... Tu n'auras
+plus besoin de te fabriquer des infirmités, quandje
+taurai cassé les pattes pour de bon.
+Ils vont se jeter l'un sur l'autre.
+Assez! je vous dis. Ou je vous prends tous les
+deux par la peau du cou, et je casse vos caboches
+l'une contre l'autre comme deux noix sèches. à
+
+È Paix! voilà le boudin.
+ù Ils se servent et mangent gloutonnement.
+Vous n'êtes pas honteux de vous battre comme
+5 des chiens, quand toute la ville est en joie, par la
+générosité du grand Sylla? Trois jours de ripaille
+- et de spectacles. Du gibier rare, des vins vieux à
+: pleines tables, rien que la peine de vous emplir la
+…_. panse pour six semaines... Et vous n'êtes pas encore
+Tiens! le soleil se lève tous les jours; moi, j'ai
+faim tous les jours. Le festin d'hier est loin.
+Et le combat d'aujourd'hui? cent gladiateurs —
+les plus forts, les plus beaux, les plus célèbres de
+— qui vont mourir pour vous amuser
+: canaille! ne vous a pas retenus au Cirque?
+
+Moi pas. De jeter les morts au charnier ou de les
+réduire en cendres, ne me fait rien. Mais de voir
+tant de vivants changés en morts, me tourne les
+Moi, j'ai servi pendant vingt ans dans les cirques
+de Capoue, de Naples et de Rome. J'ai laissé par-
+. tout des lambeaux de ma chair; je suis blasé
+dessus. Mais j'ai parié cent sesterces avec Trebonius que Spartacus et ses hommes seraient vainqueurs des Samnites. Et quand j'engage mon
+argent, je ne peux plus regarder le combat. J'aitrop
+: Qui ça, Spartacus? le déserteur Thrace? Ilaeu …
+trop de chance, déjà, qu'on ne l'exécutât pas surle
+front de sa cohorte, quand on l'a repris. Un déser-
+- teur! C'est là-dessus que tu places tes écono-
+Pardon! déserteur.…. Il avait combattu commeun
+lion en Asie. On l'avait promu décurion; il avait.
+
+obtenu la couronne murale; il n'y avait pas un
+
+soldat comme lui dans toute l'armée d'Orient...
+
+Mais quand on a porté la guerre dans son propre
+
+. pays, dam! il a passé aux ennemis... qui étaient ses
+
+- frères. Il ne faut pas trop demander aux gens... On
+
+la bien compris, puisqu'on l'a seulement obligé à
+
+servir comme gladiateur.
+
+3% Un soldat ne connaît que son enseigne, et son
+
+- tribun. Ton Spartacus méritait d'être crucifié. J'es-
+
+- père bien qu'il aura son compte aujourd'hui.
+
+Tu aurais bien te charger de le lui régler toimême, son compte. Tu ne connais pas le gaillard,
+
+. mon camarade. Il est entré quarante-sept fois dans
+
+É. un cirque, depuis qu'on l'a condamné à tuer pour
+
+n'être pas tué. Il en est sorti presque sans égratignure. Tous ceux qu'on lui a opposés sont morts.
+Donne-lui une bonne épée avec un bouclier, ou
+mets-lui, sans bouclier, un glaive espagnol dans
+
+chaque main et deux, trois, quatre adversaires...
+
+Eh! Caius, tu ne viens pas? la grande bataille
+Non. me fait trop d'effet.
+Si son pauvre argent allait recevoir un mauvais
+coup, songe donc! Il n'a pas un cœur de roc,
+pour les sesterces.
+Le Cirque est plein?
+Je crois qu'on ne ferait pas entrer mille personnes
+de plus. Il y a bien, sur les gradins, cent vingt
+
+mille enragés qui ont acclamé Sylla, Sylla l'Heu_ reux, à faire trembler dans l''Olympe Jupiter et
+toute sa clique.
+É Sylla le mérite. Il fait assez grandement les
+Rien que pour les cinquante paires de gladiateurs,
+il a payé 220.000 sesterces à l'entrepreneur Accianus.
+Autrement, Accianus ne se serait pas décidé à
+laisser combattre Spartacus, qui lui a coûté, lui
+seul, 20.000 sesterces. IL aimait mieux le garder
+pour son école, qui n'a jamais un maître pareil.
+Quel génie divin, que le génie de Sylla! Maintenant qu'il a renoncé à la dictature, il est encore le
+maître de Rome et du monde. Cent mille citoyens
+l'acclament d'une seule voix.
+
+Oui... Sais-tu ce qu'il a dit, quand il a entendu
+les applaudissements? a à
+
+Non. Mais tu ne peux pas le savoir non plus. Fe.
+
+Je l'ai entendu de mes propres oreilles. Je pre- …
+
+nais les ordres de sa nouvelle femme...
+
+Valeria? la sœur d'Hortensius! Il bien, notre
+Sylla; c'est la troisième...
+Ah! la belle femme!
+
+Par Venus, elle est admirable.
+C'est une vraie déesse. Je prenais ses ordres pour
+la litière, quand Sylla s'est tourné vers le consulaire
+
+Cornelius Dolabella et lui a dit: « Tu crois peut-:
+ètre que cette plèbe m'applaudit? Non, mon cher,
+… elle applaudit mes cuisiniers, qui l'ont gavée de,
+viandes et de vin... Tourbe servile! a-til ajouté,
+- j'ai beau refuser la tyrannie, tu sauras bien trou-
+Et les autres, qu'est-ce qu'ils ont répondu? les
+consulaires, les sénateurs, les Pères du Peuple!
+À Se Les sénateurs, rien. Mais Lucius Sergius Catilina
+l'a regardé dans les yeux en murmurant: « Un
+tyran, les lâches le souffriront, les braves le suppri-
+Sylla s'est contenté de hausser les épaules.
+. Il a peut-être bien fait. Avec un lascar tel que
+Catilina, on a plus vite attrapé un coup de poignard
+
+qu'un coup d'encensoir. S'il y avait quelques plébéiens comme ce patricien-là, le peuple romain sortirait de son bourbier. +4
+Possible. Mais si l'on brave Sylla parce qu'ila
+renoncé à la dictature, le premier quis'emparera du
+pouvoir suprême n'y renoncera jamais. Il vous faut
+un maître: vous l'aurez! vous l'aurez!
+Plusieurs hommes se précipitent tumultueusement dans
+
+a Hé! vieille Sibylle! fille de Cerbère, Lutatia, ma
+
+; chérie, du vin plein les cruches! et du vieux! J'ai
+
+À gagné ma journée, je régale. Deux cents sesterces
+sur le Mirmillon: c'était joué,!
+
+a fait une belle défense; mais il était de l'école
+de Modène; et le Mirmillon a travaillé chez Accianus; il était entraîné par Spartacus. C'était gagné
+
+Non pas. Nous avons tous baissé le pouce avec
+ensemble. Croiriez-vous que ce coquin a saisi uimême Fépée de son adversaire à deux mains, et se,
+l'est enfoncée dans la poitrine en hurlant: « Ro-
+mains, peuple de bourreaux, soyez maudits! »
+Oui; c'était un Espagnol; sa voix stridente a
+percé tous les bruits du Cirque: « Romaïns! soyez
+Depuis quelque temps, les gladiateurs affectent « de mourir avec une étrange insolence. On devrait
+fouetter leurs cadavres sous les yeux des survi-"
+vanis, pour leur rappeler qu'ils sont esclaves.
+
+. Quand les citoyens ont des âmes d'esclaves, il est.
+naturel que les gladiateurs montrent des âmes”
+C'est égal. On devrait les fouetter. S'ils s'étaient "W}
+fait tuer sur le champ de bataille où nous les avons »
+
+pris, ils ne seraient pas obligés de se faire tuer dans
+le cirque.
+“8 Mais la grande bataille? les quarante Thraces
+comire les quarante Samnites?
+-. Elle est commencée. Seulement, nous n'avons rien:
+…._ parié.…. Les Samnites sont meilleurs; mais Spar- -
+tacus est avec les Thraces; alors.
+- Ils sont aux prises?.. Oh! je veux voir la fin.
+7. Et qui l'emporte?
+Comment, les Samnites? Mais Spartacus?
+Mon pauvre vieux, ton Spartacus te coûte cent
+
+Tout n'est pas dit... N'est-ce pas?
+Oh! à peu près. Quand nous sommes partis, Faffaire n'était plus douteuse. été un combat
+magnifique; Accianus en avait donné à Sylla pour
+son argent: quarante paires de jeunes hommes
+- superbes, intrépides, charpentés et musclés comme
+des géants.
+chauds à l'attaque! Les valets n'avaient pas besoin
+de les y pousser avec les fers rouges.
+En moins d'une heure, il y en avait soixante-huit
+par terre, morts ou mourants.
+Non, Spartacus était debout, sans blessure; mais
+il n'avait plus que deux de ses hommes. Et tous les
+
+4 trois, épaule contre épaule, sur un monceau de
+cadavres, étaient assiégés par une dizaine de Sam__ nites. Ils sont cuits.
+Le Ce n'est pas sûr.
+n'a aucun intérêt: je n'ai pas joué le coup.
+. Enfin le programme a paru bien rempli. Le peuple
+est content de Sylla.
+
+ee. Pour ce que l'argent lui coûte, à cet illustre
+; Quoi? 220.000 sesterces ne te suffisent pas?
+À qu'est-ce qu'il te faut?
+Le camarade veut dire que Sylla n'a pas usé la
+paume de ses mains pour gagner les trésors dont
+il nous restitue maintenant une parcelle.
+
+Spartacus ne
+Il a se fatiguer tout de même; car, sa première
+fortune, il l'a héritée tout jeune d'une vieille drôlesse
+- Ce n'est rien à côté de ce qu'il a pillé dans la
+Et ses réquisitions en Grèce, donc!:.
+Et les proscriptions! 17 hommes consulaires,
+étranglés, saignés, déportés, dont les biens sont
+: allés aux caisses publiques, dans un temps où les
+‘caisses publiques se confondaient avec la caisse du
+Tout ne l'empêche pas de pourrir vivant. Il a
+des temples comme Jupiter, et des statues en
+massif. Mais il a le cuir d'un cochon malade.
+
+Ila la teigne. ESS
+
+C'est le sang de ses victimes qui suinte par tous
+les pores de sa peau.
+Oui, le sang des six mille Samnites qui s'étaient
+rendus sur sa parole d'honneur, et qu'il a fait tuer » entas, dans le Cirque, à coups de flèches.
+; Le sang des douze mille hommes, femmes et
+Pi. enfants de Préneste qu'il a égorgés jusqu'au dernier.
+- Cen''étaient pas des esclaves, c'étaient des Italiens,
+che À comme aussi ceux de Florence, de Salmone, de
+Temnes, de Spolète.
+La peste! malheureux que vous êtes! Avez-vous
+juré de faire brûler ma maison?
+
+Puisses-tu rôtir sous ses décombres, vieille sor-
+à cière! Me prends-tu pour un délateur? J'ai servi
+; sous Marius; j'ai servi sous Sylla; j'ai tué des
+: Athéniens, des Gaulois, des Cimbres, des Thraces,
+des Ibères, des Numides; je porte douze cicatrices.
+. Mais je n'ai dénoncé personne, et ma bourse est
+Celle de ton général est pleine, sois tranquille.
+Bruits et clameurs au dehors. Ne
+: Tous les hôtes du cabaret se tournent vers la porte.?
+Entrée tumultueuse de gladiateurs, filles, gueux. À
+Puis, Trebonius, criant, gesticulant. #4;
+ice Puis, Spartacus, entouré d'Artorix, Crissus, Ocnomao.
+
+Spartacus est mort? tu as gagné?
+moque! Tiens, le voilà, ton argent... Je ne voudrais
+pas en avoir gagné le double, et n'avoir pas cet
+exploit merveilleux... Spartacus est vainqueur!
+Spartacus est affranchi par le Peuple romain!
+
+- À un héros!... Sept! ils étaient sept contre lui!
+Ses derniers compagnons, en mourant, avaienttué
+chacun leur homme. Sept Samnites restaient contre
+Spartacus. Une immense clameur s'éleva quand les
+deux Thraces, en tombant, découvrirent les épaules
+et les flancs de leur chef... Avant que le cri eût à
+expiré sur nos lèvres, il n'y avait plus debout que
+cinq Samnites. Mais ils étaient tous blessés; Spartacus, intact... Alors, évoquant le souvenir et l'âme
+; de notre Horace, il rompt, il s'esquive, il fuit. Les
+Samnites le poursuivent, se disjoignent, s'écartent.…
+Il se retourne soudain: c'est la foudre qui passe!.…
+Un crâne fendu, un poignet abattu d'un coup de
+revers... Le troisième assommé d'un coup de bouclier.. Le glaive dans la gorge du quatrième jusqu'à la garde... Et le voilà, sans armes, tordant les.
+bras du dernier, le précipitant — brisé — sur Le sol,
+appuyant son pied sur la nuque du vaincu, et jetant
+un regard de lion sur la tribune du Sénat... Ah!cent
+? sesterces! Mais j'en aurais donné deux cents, jen
+aurais donné cinq cents, pour un pareil spectacle...
+
+… liberté! la liberté à Spartacus! ».… On attendait un
+signe de Sylla. Quelques milliers de mauvais
+joueurs, ayant parié pour les Samnites, essayent de
+4 protester: « Pas de liberté pour un déserteur!.….. »
+Mais cent mille voix reprennent furieusement:
+« Liberté! liberté à Spartacus! ».… On aurait dit
+que les murailles énormes du Cirque en frémis-
+4 saient.. Le peuple regardait Sylla... Sylla regarde
+sa Valeria, qui sourit et dit: « Qu'il soit libre! Il
+enest digne. » Et Sylla consent... le peuple rugit.…..
+._ Spartacus est libre!
+“3 » Spartacus, arrivé pendant la fin de ce récit, et d'abord -
+25 arrêté à la porte, s'avance sur le front de la scène,
+FAT entouré de ses trois compagnons.
+144..
+Libre!.. Moi... Et les autres?...
+a Tout le cabaret est en -émoi. Agitation fiévreuse autour du
+4 héros; ses compagnons écartent doucement les gueux
+4 « et les filles qui se pressent.
+-. O Spartacus, je t'aime!.. Nous t'aimons toutes;
+nous sommes à toi... à toi, le plus fort et le plus
+4 brave, à toi l'invincible. Tu es libre et nous
+sommes tes esclaves
+
+; SPARTACUS l'écarte et la regarde avec tristesse.
+Je ne veux pas d'esclaves.
+TREBONIUS, appelant Spartacus et ses compagnons
+dans la petite salle
+Ici, camarades! nous serons bien... Et toi, Luta- …
+tia, cabaretière du Styx, tâche de te distinguer.
+Ce n'est pas du chat qu'on sert en gibelotte à des …
+hôtes comme celui-ci.
+
+Mauvais plaisant! Je vous ferai souper comme »
+ne soupera point Lucullus lui-même
+« J'ai de petits fromages qui sèchent sur le tamis
+d'osier; j'ai les fruits de cire de la divine Pomone,
+des müres couleur de sang, des châtaignes, et le
+concombre vert suspendu par un jonc... J'ai des.
+guirlandes dorées mêlées de roses pourpres, et des …
+lys cueillis sur les bords d'Achéloïs…. Chez moi …
+logent Cérès et l'Amour et Bacchus; sur mon toit,
+Priape est en sentinelle. Viens, beau jeune homme,
+cueillir des grappes à notre cep, et des baisers sur -
+deux lèvres fraîches. Ne réserve point les cou- -
+ronnes de fleurs pour ta pierre funéraire... Malheur
+
+à qui songe au lendemain... Ne sens-tu pas la mort
+qui te tire l'oreille et te murmure: « J'arrive!
+1 hâte-toi d'user ta vie! »
+Mais c'est la dixième muse!
+
+Tu ne nous avais pas dit!
+: Et ton vin?
+Du falerne de quinze ans: du consulat de Domi-
+Mes amis, en l'honneur de cet homme, qui a conquis devant cent mille hommes le droit de vivre
+libre, je bois: à la Liberté!
+
+A la liberté! Spartacus a conquis le droit de vivre
+=. libre. et nous, c'est la mort qui nous affranTrebonius sort de la petite salle pour louer Lutatia; il
+circule dans les groupes, choquant son gobelet et buvant
+à toutes les tables.
+: - Les quatre gladiateurs restent donc seuls..
+Vite. Quelles nouvelles? Toi, Crissus, tu viens de
+J'en arrive. A l'École de Lentulle Basiate, sept
+mille. Plus de la moitié nous sont acquis. Les derFN
+niers venus seront initiés au dernier moment. Ils
+suivront presque tous.
+Quatre mille; j'en réponds. Tous nos Gaulois …
+sont prêts.
+Et les Germains? LA
+
+Les Germains attendent le signal.
+Mais Catilina.… Catilina!.. Marcherat-il avec a
+Un patricien, contre Rome, avec des esclaves!
+Il avait juré.
+Les serments ne leur coûtent guère. Il nous
+trahirait après: mieux vaut qu'il nous abandonne
+Chut!il vient.
+È 5 Catilina vient d'entrer dans le cabaret. Un ample man-
+RS.; teau noir sur sa toge. Il cherche des yeux.
+
+Trebonius se précipite à la rencontre de Catilina.
+Seigneur, le héros glorieux, l'invincible Spartacus
+est là. C'est lui, je gage, que vous cherchez en ce
+C'est lui.
+TREBONIUS, le conduisant
+Seigneur, par ici.
+-
+CATILINA, entrant dans la petite salle
+28 7714
+
+Que vient faire ici cet aristocrate?
+La salle commune commence à chuchoter; les regards se
+tournent vers la petite salle.
+ÊcS Quand le dialogue est dans la petite salle, scènes muettes
+à dans l'autre.
+Jeux d'osselets.. et jeux de mains.
+È CATILINA, prenant un escabeau, s'asseoit tranquillement à la
+‘ee table des gladiateurs, le dos tourné vers la salle commune
+Spartacus, tu m'as fait gagner aujourd'hui dix
+risqué mon argent, tu as risqué ta vie: parta-
+“0! Il met un sac d'or sur la table.
+Alors, entreprise commune?
+Notre seul butin, c'est la liberté.
+D'accord. Vous êtes quatre patriciens parmi les
+gladiateurs. Mes amis et moi, nous sommes des
+
+gladiateurs parmi les patriciens.. Nous avons les
+mêmes ennemis que vous: combattons ensemble.
+Lutatia leur apporte du vin. +4
+TREBONIUS, entre les deux salles
+Eh! divine hôtesse, as-tu déterré l'amphore précieuse qui convient à ce grand jour? car tune
+verras pas souvent, dans ton antre, un demi-dieu
+comme Spartacus assis en face d'un illustre patricien comme Catilina. nn.
+Quand ce serait Jupiter lui-même assis en face de
+Pluton, son Ganymède ne lui verserait pas d'ambroisie pareille à celle-ci. Un falerne que mon
+pauvre mari a mis en cruches l'année même où fut
+Assassiné traîtreusement, devant sa propre
+
+LE Comme Lucius Saturninus.
+Comme Tiberius et Caius Gracchus, comme tous
+les tribuns dévoués au peuple.
+Tous abattus pour la même cause, et par les
+?. Il a du toupet, le seigneur Catilina. Livius Drusus
+… disait aux sénateurs, dans les Comices: « Vous
+avez Ôté au peuple tout ce qu'on pouvait lui ôter;
+vous ne lui avez laissé que l'air et la lumière: et
+…. c'est parce que vous n'avez pas encore trouvé le
+moyen de les lui reprendre. »... Les patriciens l'ont
+égorgé. Le seigneur Catilina s'en indigne. Le sei-
+« gneur Catilina est un patricien.
+Le fait est qu'il doit 500.000 sesterces rien qu'à
+l'argentier de la rue Ostilia, qui est mon voisin.
+
+Il faut en avoir, une fortune, pour trouver 500.000
+sesterces de crédit!
+Et quand on a des fortunes pareilles, qu'est-ce
+qu'on vient faire au cabaret de Venus funèbre, chez
+Lutatia la sorcière, parmi les gladiateurs, les mendiants, les esclaves? à
+Bafouer notre misère. à
+Est-ce qu'ils jouiraient pleinement de leur or, s'ils
+ne jouissaient en même temps de nos souffrances?
+Il faut qu'ils aient compté nos côtes sous notre
+peau d'affamés pour savourer leurs murènes, leurs à
+cervelles de faisans, leurs langues de paons et leurs
+salmis de langoustes.
+
+A la porte, l'aristocrate!
+; C'est à toi qu'ils en ont.
+A moi, cette vermine?
+Ta laticlave les offusque.
+Entrent Mirza (Rodopea) et une autre fille.
+Elles tournent un peu dans la grande salle.
+On les appelle dans le coin à droite: « — Hé! là,
+Rodopea! Syria! » Elles y vont et s'asseyent.
+Tandis que sa compagne bavarde et rit, Mirza reste
+muette et désolée.
+TREBONIUS, dans la grande salle
+; Prenez garde à votre peau. Le patricien a de
+4 mauvaises colères, et des bras terriblement mus-
+Les nôtres sont durs.
+Il aura les gladiateurs pour lui.
+
+Pourquoi? parce que Spartacus est libre depuis
+: une heure, va-t-il déjà passer à l'ennemi?
+. Hors d'ici, les espions! De
+CATILINA, se lève, s'avance vers la salle commune, se tourne
+vers Spartacus à
+Demain, chez Eutibide. Mes amis se réunirontà
+souper. Venez aussi. Nous déciderons si nos voies
+doivent se séparer ou se confondre.
+Qui, Eutibide?.. L'affranchie grecque de Publius
+Sans doute. Elle est assez connue de Rome. Sa
+beauté fait plus de victimes que ton bras.
+Au Palatin, l'aristocrate!
+Eutibide. Pourquoi chez cette courtisane?
+
+Chez moi, la rencontre serait suspecte. Ici, vous
+voyez l'effet. Chez Eutibide, c'est un terrain
+SPARTACUS, consultant les siens du regard
+Soit. Nous irons.:
+Nous sommes la canaille plébéienne! au Palatin,
+la canaïlle patricienne!
+a. J'allais sortir. Mais si vousle prenez ainsi, je veux
+que vous sortiez d'abord. Entendez-vous, misérables ivrognes! Est-ce ainsi que vous connaissez
+vos amis? Vous léchez le pied qui vous écrase, et
+vous mordez la main qui vous relève... On n'aura
+plus la peine de vous affranchir, s'il faut d'abord
+vous assommer!
+
+de Spartacus
+Nous assommer, toi, pourri!
+FE" Il se jette sur Catilina. Mais il est ivre mort. 2 PARTS
+SE Catilina labat d'un coup de poing; puis il saisit, de la.
+main gauche, le mendiant à la gorge, et le jette à terre. Eur
+De la main droite, il tire un glaive court et large, etse A
+Ne rue, en frappant du pommeau sur les crânes.
+Sur un signe de Spartacus, Ocnomao et Crissus poussent
+EN devant eux, sans violence, la foule des ivrognes.
+; Sous les rudes coups de Catilina, quelques-uns tombent,
+-les autres s'enfuient.: ne.
+CATILINA, sur le seuil, remet son glaive au fourreau à
+a Et c'est avec que nous voulons faire des.
+Il hausse les épaules, et sort, suivi d'Ocnomao et de
+
+MIRZA — et ceux qui sont par terre.
+Quelques pas en arrière de Catilina, Spartacus et Artorix se
+sont avancés dans la salle commune. à
+Des ivrognes assommés, les uns demeurent immobiles; es
+3 d'autres se relèvent et s'en vont, appuyés le long des
+Artorix est déjà sur le seuil.
+Spartacus le suivre, quand il aperçoit — dans le coin de
+4 droite — Trebonius et Lutatia qui raniment une jeune
+14 femme (Rodopea-Mirza) renversée par les fuyards.
+Qu'a cette enfant?
+Rien. Ces ivrognes, en se sauvant, l'ont renversée.
+SPARTACUS, la regardant de plus près
+
+Quoi donc?
+
+pie La connais-tu?
+trs Euh... Quelquefois elle entre ici... Les gens l'ap-
+ù pellent Rodopea, parce qu'elle a été achetée dans
+, le dernier convoi de Thraces.
+SPARTACUS, écartant Trebonius et Lutatia, prend la jeune fille:
+Le dans ses bras, l''appuie sur un banc; il s'agenouille près d'elle
+Allez! laïssez-moï... Artorix fait un mouvement pour
+rentrer. Va! je t'en prie... Artorix disparaît. Mirza.. mon À
+enfant... ma chérie.
+; MIRZA, ouvre les yeux, passe la main sur son front, sent.
+74 l'étreinte, se dégage brusquement, puis regarde Spartacus avec
+stupeur. Elle se jette sur lui avec une joie folle:
+É Toi! oh! frère! frère! Elle recule et se couvre le visage
+de ses mains. Mon frère!
+“1 SPARTACUS, la rapproche de lui et lui découvre le visage:
+Les autres, là-bas... tous morts?;
+Et toi. esclave?
+
+54? MIRZA, sourdement, baissant la tête RSR
+SPARTACUS, avec angoisse: HSE
+
+Esclave... seulement?... dans ce bouge. FER
+Ils m'ont vendue à Velenius.
+a Vendue à cet immonde!... Tu es...
+Frère, ils m'ont battue de verges.. ils m'ont dé- Le
+chirée de coups de fouet... ils m'ont brûlée au fer
+Monenfant... mon enfant chérie. (Elepleuresurson
+- épaule. Il éclate et brandit son poing.) O race de bandits!
+race de bourreaux! Rome, ville de sang, ville de à
+fange... ton heure est venue!
+
+Stat 3 pas
+
+Le boudoir d'une grande courtisane romaine. — Portes au
+
+fond, à droite et à gauche.
+EUTIBIDE seule. Assise près d'une petite table, devant un
+miroir de métal, elle arrange sa coiffure, polit ses ongles, à » se farde.
+
+Ilvadonc venir... Moi à Rome... lui à Rome... Que
+la vie est étrange et terrible!.. Saitil ma destinée?
+
+voulais, quelle fortune serait la nôtre!.. Lui, plus
+
+beau, plus fort, plus intrépide qu'Athènes ne l'avait:
+connu; libre, maintenant, protégé des grands,
+
+idole de la populace... Et moi... moi! Rome nous
+
+appartiendrait.. Plus sûrement que par ces conspirations d'esclaves, déjà voués aux trahisons, aux
+
+massacres... Mon Spartacus, grand lion des montagnes, sublime et simple... Si, pourtant, la souffrance l'avait instruit, s'il voulait comprendre la
+vie, s'il voulait me comprendre! Oh! je veux que
+cela soit. (Elle se lève, et marche nerveusement.) Il le faut.
+A l'ombre d'un tel bras, je régnerais sur la reine
+du monde... Sénateurs, consulaires, chevaliers, ces
+amoureux grotesques ou sinistres m'ont faite riche.
+Pas assez. Il me faut la richesse infinie, la richesse
+où l'on ne compte plus... Mais il me faut d'abord la
+sécurité; j'ai peur, quelquefois; ceux que j'ai trop
+bafoués, ceux que j'ai mordus ou tondus trop fort
+m'inquiètent.. Il me faut Spartacus.. Ou je ne suis
+plus moi-même, ou je le reprendrai.
+Entrent par le fond, introduits par une esclave, Calpurnius Pison, vieux débauché bruial, Lucius Bestia, jeune
+
+Salut à celle devant qui pâlissent et les Grâces et
+les Muses; salut à la divine Eutibide.
+- Salut à la souveraine de Rome, à celle qui com__ mande au Sénat. Même avant que Sylla ne monte
+au rang des dieux, notre dictateur, à nous, est la
+Belle des Belles.
+À Ah! que son empire est cruel! Sylla frappe
+3 d'un seul coup ses offenseurs.. Eutibide fait mourir
+._ à petit feu ses adorateurs.
+Depuis que dure ton adoration, tu n'es pas encore
+
+Un peu... Quelles nouvelles?
+Quoi! tu ne sais pas l'événement dont Rome est
+Prodigieux... Auprès d'Arimino, dans la villa
+d'Ulpianus, un coq s'est mis à parler.
+Est-il possible?
+À parler comme un homme.
+
+; Après tout, pourquoi pas? tu pourrais peut-être
+? chanter, toi qui n'es pas précisément un coq.
+Pas un coq... Tu n'as jamais voulu t'en assurer.
+Elle préfère s'en rapporter au bruit public.
+Jeune présomptueux, je ten souhaite autant à
+mon âge... Enfin, vous conviendrez que le fait est
+De. Il est prouvé?!
+Ulpianus lui-même, sa famille et ses clients l'at-
+É Le collège des Augures, convoqué d'urgence, s'est
++73 réuni tout entier pour en délibérer. On attend
+D. l'oracle.
+
+Et l'oracle attend, pour être publié, l'avis des
+maîtres de la République. Mais qui le dictera, maintenant que Sylla se récuse? qui dira ce qu'il importe
+de faire croire au peuple? les Augures n'ont sans
+doute pas choisi encore l'intermédiaire entre
+l'Olympe et leur temple.
+Fi! l'incrédule!
+Impie!... Tu souffres trop les assiduités de ce
+petit faiseur de vers et rêveur de systèmes qui
+blasphème les Immortels.
+C'est vrai. Comment se fait-il que nous ne l'ayons
+pas trouvé près de toi, ce merveilleux Lucrèce?
+; L'avons-nous mis en fuite?
+Il vous aurait rassurés, trembleurs. Il vous aurait
+démontré que les coqs, parlants ou chantants, ne
+sont pas l'œuvre des dieux, pour la simple raison À
+
+que les dieux eux-mêmes sont l'œuvre de votre
+imagination malade. Elle déclame:
+Rien n'est sorti de rien. Rien n'est l'œuvre des dieux.
+C'est à force de voir, sur terre et dans les cieux,
+Des faits dont la raison cherche en vain l'origine,
+Que nous plaçons en tout la volonté divine.
+n. De cette terreur qui nous accable. Eh bien!
+Quand nous saurons que rien ne peut sortir de rien,
+. Nous verrons s'éclairer notre route, et les choses
+Sans miracle et sans dieu nous révéler leurs causes.
+Le Sénat ne devrait pas souffrir ces théories,
+: même en vers. Comment gouverner le peuple, si de
+) pareilles doctrines se répandent? Après les dieux,
+4..
+
+on mettra fatalement en question le pouvoir des
+EUTIBIDE, déclamant Dès que la Vérité, par ma bouche, vous crie
+Que l'immense univers n'est pas l'œuvre des dieux,
+Les terreurs de l'esprit se dissipent, les cieux
+S'ouvrent et, par delà les murailles du monde,
+À Dans le vide se meut la matière féconde. (1)
+. (1) De Natura rerum, traduction de Pongerville.
+
+Mais. il bien, le jeune homme!
+Non; j'en tiens pour ce que j'ai dit. Et toi, ma
+chère, si tu n'écoutes pas mon amour, tu devrais
+écouter ma sagesse. Crois-moi. Qu'une matrone,
+appuyée d'un grand nom, de puissantes parentés,
+d'une fortune séculaire, se permette de railler
+l'Olympe, la religion, les oracles, pour obéir à
+quelque mode extravagante — c'est déjà maladroit.
+Mais toi, fille exquise, dont le pouvoir est fait de
+notre pouvoir à nous, tu dois l'interdire une telle
+imprudence. Respecte les dieux et les prêtres: ils te
+serviront, ils te protégeront. Si tu les offenses, il
+n'y aura pas de sénateur ou de consulaire amoureux
+qui te sauve de leurs coups. Pour prospérer, mon
+enfant, ne heurte point les opinions vénérables.… Et
+si tu connais le prix d'un bon conseil, tu me prouveras ta gratitude.;
+Holà! Calme-toi.. Propose-moi plutôt une explication, du prodige.
+Ce n'est pas difficile.
+
+C'est un avertissement de Vesta qui, par la voix SE
+de ce coq, se plaint du dévergondage de ses pré-
+Ah!ah! tu devines déjà.
+
+Tu demanderas à Marcus Crassus, ton illustris- -
+Le: sime et richissime seigneur et maître, ce qu'il avait FNTAE
+à confier, il y a trois nuits, dans sa villa de Tibur,
+4 à la vestale Licinia.
+Entrent Catilina et trois autres personnages.
+
+Je crois, mon cher Bestia, qu'il serait plus piquant d'apprendre à la vestale Licinia que son
+vainqueur est toujours attaché au char de notre
+Peuh! Les deux cent mille sesterces qu'elle a
+tirées de lui feraient bien passer la pilule. A ce
+prix, on peut n'être pas fidèle.
+lui a donné deux cent mille sesterces?
+Dam! une vierge de Vesta!
+Et il ose, à moi...
+
+à Tu vois, mon enfant, que les sacrés mystères ont
+du bon. Si tu étais vestale, ou si tu respectais seulement les Augures.….
+-..,.
+Deux cent mille sesterces! il n'en faudrait pas
+plus pour me remettre à flot.
+C'est une somme... pour de pauvres diables de
+patriciens comme nous. Mais c'est une misère pour
+Crassus, pour un homme de 5.000 talents.
+Un milliard et demi de sesterces!
+
+Savez-vous qu'il y dans Rome, 463.000 citoyens,
+sur lesquels 433.000 ne possèdent pas une obole
+d'argent comptant, et pas un pied carré de terrain?
+11 faut bien que les trente mille autres possèdent
+
+Mais un milliard et demi de sesterces…
+Il est fâcheux, vraiment, que je n'aie pas connu
+plus tôt vos statistiques, pour parler affaires avec
+Son avarice est aussi renommée que sa richesse.
+Il me semble pourtant qu'avec les vestales…
+La Religion!... ma chère.
+
+Les biens de Crassus s'étalent au soleil. Avec les …
+capitaux qu'il avait amassés en pratiquant l'usure,
+
+il s'est rendu acquéreur, pour un prix dérisoire, des
+
+terrains confisqués par Sylla. Il y a construit toute
+
+une ville. La moitié des maisons de Rome lui appar-
+
+Il sera demain ce qu'il voudra dans la Répu-
+
+Tribun, préteur, consul: à son choix. Il achètera Ne,
+la plèbe, ou bien le Sénat... Tandis que nous, qui
+. sommes de vieille souche patricienne, qui avons du
+. tempérament, de la volonté, qui saurions tous rem- es:
+plir quelque haute destinée, nous pouvons solliciter 50608
+une magistrature ou un commandement!.…::
+Oui, nous serons bien reçus. -
+
+Si vous ne savez pas vous faire écouter, vous ne
+
+serez jamais entendus.
+Nous tâcherons qu'on nous entende.
+…. Iln'est que temps.
+
+Ce que Tiberius et Caïus Gracchus ont essayé, ce
+
+- que Drusus a tenté pour les plébéiens, il faut,
+l'exécuter pour nous, qui sommes la plèbe du patri-
+
+Je vous demande un peu quelintérêtil y auraitàa
+tirer de sa bourbe une populace de faquins et de
+brutes, incapables de se conduire, incapables même
+de sentir le bien-être où les démagogues espéraient
+Evidemment. Cette racaille ne serait pas plutôt affranchie que la lächeté de son âme et la bassesse deses
+appétits la précipiteraient de nouveau dans la servitude.. Pour des hommes tels que les Gracques,
+il est pitoyable de n'avoir pas compris que l'ossature, le sang, la moelle du Peuple romain, c'est
+nous... Nous, les patriciens pauvres, la réserve
+d'énergies et d'intelligences …
+Nous, qui dépensons plus de génie politique et de
+diplomatie pour tenir tête à nos chefs de famille ou
+à nos créanciers qu'il n'en faudrait pour administrer glorieusement Rome, l'Italie, le monde romain.
+Nous sommes des esclaves en toge brodée.
+
+Vous gémissez, en effet, comme des esclaves au
+lieu d'agir comme des patriciens.
+Pour parler au peuple, il nous aurait fallu Cicé-
+…. ron:etce pleutre se fait embaucher par le parti des
+plus forts.
+Pour agir, il nous faudrait une armée: où la
+recruter, dans cette populace avilie?
+Cicéron et son verbiage, nous nous en passerons;
+si nos ennemis n'ont pas d'autre auxiliaire que ce
+bavard poltron, nous aurons la partie belle. Quant
+à une armée, nous allons voir.
+Celui que tu attends vous la donnera?
+Je l'espère.
+
+Qui? Spartacus? les gladiateurs?
+: Cette canaïlle? allons donc! mieux vaudrait
+encore la plèbe.
+Ils savent pourtant se battre, et mourir..
+Se battre dans l'amphithéâtre, oui; mourir pour
+nous amuser, oui. Se battre et mourir sur l'ordre de;
+leurs maîtres. Mais pour s'affranchir? pour leur « propre cause? j'en doute.
+Justement. C'est pour nous qu'il s'agit de les faire
+combattre; pour notre cause à nous, qu'il s'agit de
+les envoyer à la mort. Nous ne changeons rien à
+leur destinée. Maïs, dans le Cirque, leur massacre
+ne sert à rien; faisons-le servir à quelque chose
+nous conquérir le pouvoir.
+
+É Ils demanderont leur part. Quel salaire leur des_ tines-tu?;
+Sans interrompre le dialogue, une esclave avertit Eutibide À
+de l'arrivée de Spartacus.
+- Quand ils nous auront faits les maîtres de la
+République, nous serons en situation de régler tous +48
+- les comptes... généreusement. D'ailleurs, après:
+avoir soutenu le premier choc des légions, la plu-
+- part des révoltés n'auront plus rien à réclamer.
+- Nous leur élèverons un monument funèbre.
+Voici votre homme.
+Tu tiens à le voir d'abord?
+
+Oui. Ce que j'ai à lui dire peut le disposer à
+servir tes desseins.
+
+Que t'importe? je sais ton secret; tu n'as pas
+besoin de savoir le mien... Venez par ici gauche du
+spectateur). Les tables vous attendent... Si vous ne
+trouvez pas mon Falerne supérieur au Samos de
+Lucullus, Crassus m'en répondra. Car c'est un don
+de sa munificence.. La vestale ne prendra pas
+tout!
+Catilina et ses amis passent, à gauche, dans le triclinium.
+Eutibide fait un signe à l'esclave restée au fond.
+1 y a longtemps que je n'avais senti mon cœur...
+
+; - EUTIBIDE, fait un mouvement comme pour se jeter dans ses bras
+.
+Spartacus s'incline froidement et l'arrête d'un regard.
+Quoi! tu ne me reconnais pas?
+Alors? cinq ans écoulés ont-ils effacé de ta
+mémoire un bonheur si cher, et suivi de tant
+Pourquoi cet accueil? est-ce uniquement pour
+ceux-là que tu viens? quand ils Vont dit: « Tu nous
+trouveras chez Eutibide ton être entier n'a pas
+
+tressailli? ton âme at-elle changé? ton corps a-t-il
+oublié mes caresses? Non, Spartacus... non, c'est
+Après la prise d'Athènes, je n'ai retrouver tes
+traces. Je t'ai crue morte. Lorsque j'ai su, à Rome,
+que tu avais conservé la vie, j'ai du même coup
+l'usage que tu en faisais. La femme que j'avais
+aimée est morte.
+J'étais esclave, comme toi-même. Ceux qui t'obligeaient à tuer tes compagnons m'obligeaient à
+sacrifier ma pudeur. Je suis affranchie et libre,
+comme tu es affranchi et libre. Nous avons souffert
+des mêmes fatalités; le destin féroce nous a broyés;
+dans la même ornière…. Et quand il nous remet l'an
+devant l'autre, alors que tes bras devraient s'ouvrir
+à ton amie meurtrie par tant de malheurs, tu me;
+repousses? tu m'outrages?.… Est-ce bien toi de qui
+le cœur généreux avait ouvert le mien à la confiance, à
+au bonheur? toi dont l'affection m'avait rendue si
+forte contre les menaces de l'avenir? Tu ne reconnais pas ta créature?.. Non! c'est une épreuve...
+Tu veux juger de ton pouvoir sur moi. Tu veux à
+mesurer ce que je suis prête à souffrir de dédain et
+
+4 de cruauté... Tout! je souffrirai tout, si tu m'aimes
+: encore, si tu veux m'aimer encore. Ils m'ont
+affranchie; mais, pour toi, je serai toujours esclave.
+Je leur commande à tous; mais, à toi, je t'obéirai.…;
+Oh! je sais tes rêves, tes projets. Oui! tes projets.
+Ils sont sublimes, ils sont naïfs, comme ton noble
+É cœur. Tu veux châtier Rome: moi aussi! Le glaive
+de tes compagnons, le crois-tu plus redoutable que
+ma ruse? leurs muscles de brutes, les crois-tu plus
+4 puissants que ma volonté de femme”? Oui, tu es plus
+1 beau, plus robuste encore et ton âme est plus ferme
+À qu'au temps où nous fûmes heureux... Mais, moi
+3 aussi, je suis plus belle, plus savante, plus hardie. Je
+à connais mieux le sens des choses et les ressorts de
+la société humaine. Je suis riche, très riche... Eh
+bien! quoi? c'est la dépouille de l'ennemi, dont il
+4 faut nourrir la guerre... Je veux ce que tu veux. Ma
+force a besoin de la tienne, et la tienne est incom-
+: plète, impuissante, sans moi... En me prenant, c'est
+; Rome que tu prendras. Rome est à nous deux, si
+1 tu acceptes.. que t'importent les moyens?
+Espères-tu conquérir plus vite la liberté pour les
+; opprimés, en courant par monts et par vaux comme
+un chef de bandits, avec des soldats mal armés, mal
+é instruits, sans discipline, prompts à la défiance,
+
+si la première légion qu'on mettre à leurs
+trousses leur laisse le temps de trahir? Ici, ton
+œuvre s'accomplirait par des voies moins rudes et
+plus sûres. Ici, c'est le bonheur tout de suite, une
+victoire nouvelle chaque jour, le triomphe bientôt.
+
+Ah! ne crois pas que l'ambition m'inspire, ou la
+vanité, la soif de luxe et de jouissances.. Hier, oui,
+tout à l'heure encore, c'était vrai... Mais depuis que
+tu es là, près de moi, c'est mon cœur qui parle... Je
+ne sens plus que mon amour, je ne sens plus que
+mon maître, que toi, à qui seul j'ai appartenu... oui
+seul, je te le jure, et pour toujours... mais qui
+m'appartiens aussi, qui es à moi tant que j'existe.
+Je ne m'appartiens plus à moi-même. Et la femme
+que j'ai aimée n'est plus.
+Écoute. Ils viennent. Ne medis pas de ces paroles
+qui ne peuvent être oubliées. Tandis qu'ils t'entretiendront du prix de leur alliance, songe à la valeur
+besoin de réfléchir. Grains Catilina, défie-toi de
+Bestia; ce sont des hommes compliqués. Ton bras
+est fort et ton cœur généreux; mais tu n'as point
+
+! d'armes contre le mensonge, ‘contre la duplicité…
+Ne sens-tu pas de quel secours je te serais, dans ce
+1 monde que tu ignores?.. Aime-moi, reprends-moi,
+sauve-moi de moi-même. Ensemble, nous serions
+heureux et nous serions invincibles; ensemble.
+; Je suis resté le même homme; tu es devenue une
+autre femme. Il n'y a plus rien de possible entre
+nous que la souffrance ou l'oubli. Oublie-moi.
+Je ne peux pas... Je ne veux pas... Je t'en conjure.
+
+Entrent Catilina, Cetegus et Bestia.
+
+Quoi! charmante amie, tu fais languir tes hôtes.:
+Sans toi, les mets les plus exquis leur semblent
+fades et grossiers; ils n'ont plus d'appétit, si leurs
+; yeux ne peuvent se rassasier de ta beauté. De grâce,
+
+à exauce leur prière.
+ù A Spartacus: Que la mienne soit entendue!….
+Salut à Spartacus, vainqueur des vainqueurs.:
+Mes amis, Caïus Cetegus et Lucius Bestia, admirent
+comme moi le héros qui a brisé ses fers, et conquis
+sa liberté l'épée au poing. Comme moi, ils pensent
+qu'un tel homme est capable de briser aussi nos
+
+« propres chaînes et de conquérir la liberté pour tout:
+
+. un peuple... Où sont tes compagnons?
+
+A l'œuvre... L'un devait me suivre; je l'attends.
+
+-. Mais je puis parler au nom de tous.
+
+k. Bien. Le temps presse. Si nous devons agir de
+
+concert, agissons vite. Sinon, ton secret courir
+
+. les rues, à la merci de cent mille esclaves... Quel est
+
+…. ton vrai but? quelles sont tes ressources?
+
+Tu veux en savoir beaucoup.
+
+- Nous en avons le droit...
+
+; Que crains-tu? Si nous associons nos eflorts aux
+tiens, nous devons connaître ton apport. Si nous ne
+
+pouvons nous entendre, notre intérêt te garantit
+notre discrétion. La seule révélation de nos délibérations communes suflirait à nous perdre: car le
+
+Sénat serait trop heureux de nous traiter comme tes
+
+complices. Et, même séparé de nous, tu travailles
+pour nous: puisque tu ébranles d'un premier choc
+
+l'édifice que nous voulons abattre.
+A moins que sa défaite ne le consolide, en resser-
+: rant la coalition des repus et des lâches autour du
+Sénat... A Spartacus: Seul, tu seras vaincu; et l'aristocratie, par cette victoire, sera plus forte qu'auparavant... A Catilina: Je crois, moi, que sa chute
+préparerait la nôtre... Unis, nous emporterions
+tout; divisés, nous serons écrasés à tour de rôle.
+Donc, soyons unis.
+Que demandez-vous? Que promettez-vous?
+Nous demandons que ton armée soit la nôtre.
+Nous n'avons pas de légions à dresser devant celles
+du Sénat; il nous faut les tiennes.
+Et qu'apportez-vous?
+
+- Nos personnes, et nos noms.
+Nous sommes vingt mille aujourd'hui. Nous se-
+… rons cinquante mille en armes après une escarmouche heureuse, cent mille après une victoire. Et
+Nous sommes mille: et les plus pauvres de Rome,
+- sous nos toges de patriciens. Mais nous portons les
+plus vieux, les plus beaux noms de la République.
+Nos pères ont été les vrais fondateurs de la puissance romaine, qui est tombée maintenant aux
+- mains des gens d'affaires, des financiers, des intri-
+- gants, des hommes nouveaux. Sans nous, ton entreprise n'est qu'une émeute de gladiateurs. Avec
+nous, elle est la résurrection de la Rome glorieuse
+et noble contre la Rome avilie, encanaillée.
+Mes compagnons ne sont pas Romains; la vieille
+et la nouvelle Rome leur importent peu. C'est à
+Rome, sans épithète, qu'ils ont affaire.
+
+Ne sais-tu pas la valeur des mots? la puissance:
+
+É des noms? Tu laisses trop voir que tu étais, hier
+
+encore, dans le Cirque.
+
+s'y est montré digne des plus grands Romains. « n'est pas le nom de Romain qui manque à Spartacus, mais Spartacus qui manque à la gloire de
+
+notre race... Ami, comprends bien la pensée de « Bestia …
+
+LEE Je la comprends bien.
+
+Tu comptes que, derrière tes vingt mille com- « pagnons, il s'en lèvera demain cinquante mille,
+
+bientôt cent mille autres. Mais c'est une révolte
+
+d'esclaves, contre laquelle se prononcera toute:
+
+lJtalie aussi bien que Rome... Tandis que, si nous
+
+sommes à la tête de vos légions, l'Italie peut se
+
+déclarer contre Rome, en haine de l'oppresseur
+
+commun. De la Sicile jusqu'aux Alpes, tout frémira.
+
+La caste exécrée s'écroulera. La face du monde
+
+romain sera changée.
+
+Ce sera toujours le monde romain. Nous ne Dia
+sommes pas des Romains; nous sommes les vic- +2
+times de Rome.
+Vous serez Romains, puisque vous serez libres
+- dans Rome.
+SPARTACUS 7 » Ainsi, vous voulez notre aide pour conquérir le
+
+- Etle premier usage que nous faisons du pouvoir
+
+- conquis est de vous donner la liberté.
+
+La liberté, nous allons la prendre. Et le pouvoir,
+
+- vous ne sauriez le prendre sans nous.
+- La liberté que, seuls, vous allez prendre, vous la
+garderez deux semaines, ou deux mois: jusqu'à ce
+
+qu'on vous écrase.
+
+Et si vous ne prenez pas le pouvoir avec notre
+: aide, « vous périssez à la première délation d'un
+traître, à la première imprudence d'un ivrogne
+comme Pison.
+Qu'exiges-tu donc?
+De savoir, à mon tour, vos vrais desseins. Vous « nous offrez d'être nos chefs; vous annoncez la naissance d'un monde nouveau, d'une Rome régénérée:
+quelles en seront les lois?
+Les débiteurs y seront protégés contre la rigueur
+des créanciers.
+Les fils auront un droit d'hommes et de citoyens,
+devant la tyrannie du père de famille.
+Nous brisons la loi des Douze Tables, nous abattons l'insolence du Sénat, nous faisons rendre gorge:
+
+aux financiers, nous abolissons pour jamais la
+Mais. les esclaves?
+Tous ceux qui te suivront et qui s'armeront pour
+nous seront libres, comme tu l'es toi-même aujourd'hui.
+Et les autres?
+Comment, les autres?
+Ils sont un million, nos frères, en Italie seulement.
+Vous nous accordez la liberté à nous, qui sommes
+prêts à la prendre. Maïs nous ne combattons pas
+pour affranchir les seuls révoltés. Nous combattons
+pour affranchir tous les opprimés, surtout ceux qui
+ne sont pas en état de combattre. Vous les laissez
+donc dans la servitude?
+
+Nous adoucirons les lois; nous protégerons la vie;
+_de l'esclave contre les violences du maître.
+à Mais vous maintiendrez l'esclavage?.
+Les trois Romains se regardent avec stupeur.
+Nous voulons atténuer les iniquités d'une société
+mauvaise; nous n'entendons pas détruire la société
+Et l'esclavage en est le fondement éternel; le droit
+du vainqueur en est la règle imprescriptible.
+Vous croyez éternel et imprescriptible le prétendu
+; droit qui fait d'un homme la chose d'un autre
+homme, qui supprime des existences humaines, qui
+transforme des enfants et des femmes en objets
+mobiliers, qui livre les pères aux tueries du cirque (
+et les filles à vos débauches?
+Cela fut toujours; cela sera toujours.
+
+Nous tentons le possible; nous ne poursuivons #1
+pas des chimères.
+Nous faisons œuvre politique; nous ne sommes
+- pas en proie à la folie de destruction.
+C'est juste. Votre œuvre est une œuvre politique;
+la mienne est une œuvre humaine. Vous êtes des
+
+citoyens mécontents; je suis un homme révolté.
+. Vous travaillez pour une faction, pour demain; je
+travaille pour l'humanité, pour les siècles à venir.
+- Nos buts sont si différents que nos voies ne sau-
+Rentre Eutibide, qui assiste muette à la fin de lentretien.
+à Spartacus, Spartacus, tu te perds, tu perds les
+. tiens, tu perds leur cause.
+
+Non; notre cause est impérissable. Notre mort
+
+préparera le triomphe d'une autre génération.
+
+Tu nous perds avec toi. J'avais presque ta parole.
+C'est une désertion.. La deuxième fois qu'il
+Il est vrai, j'ai déserté vos légions victorieuses
+pour me jeter dans les rangs des vaincus, mes
+frères. Et si je vous suivais aujourd'hui, je déserterais la cause des opprimés pour servir celle des
+oppresseurs. Car je vous reconnais, maintenant!
+Vous êtes bien Romains. Vous êtes de la race des
+égorgeurs de peuples. Vous ne voulez pas de maîtres,
+mais il vous faut des esclaves. Et moi, je veux qu'il
+n'y ait plus d'esclaves!.. Une alliance entre nous
+serait déloyale et dégradante pour tous. Puisque
+nos cœurs sont ennemis, notre sang ne doit pas se À
+mêler sur les champs de bataille.
+
+prie Mon rêve sera fécond plus que vos calculs, parce
+qu'il porte en lui l'avenir... Adieu. LE
+Adieu donc. Et que les dieux te sauvent s'ilsle
+peuvent. ne
+Ù Siles dieux ne sont pas un mythe, que leur foudre à
+
+J'admire ta politique!
+Je n'ai qu'une politique: garder pure la cause
+queje sers. Sa pureté fait sa grandeur et sa force.
+Tant qu'elle sera pure, elle vivra. Elle est perdue,
+“2 si jamais de basses compromissions la souillent. La
+défaite ou la victoire d'un jour ne sont rien; lhonRL
+16 neur sans tache: tout est là.
+Du moins, si tu les a repoussés... tu me gardes?
+Oublie-moi. J'ai dit.
+
+À C'est impossible; tu es à moi. Puisque le destin
+m'a replacée sur ta route, c'est qu'il veut unir nos
+Prends garde! On ne rejette point Eutibide quand
+elle s'offre. J'ai sur toi des droïts que je tiens de
+notre amour passé... Quel obstacle nous sépare,
+4 autre que ta volonté? Les spectres d'amants qui
+- furent les maîtres et les bourreaux de mon corps
+. ne sont pas plus odieux que les spectres de tes com-
+- pagnons de servitude, abattus sous ton glaive.
+Qu'y at-il donc entre nous? Ton œuvre? Allons
+. donc! tu sais bien comme je la servirais.. Alors?
+Quelle autre chose?.… Spartacus se rapproche de la porte
+du fond, pour sortir. Une femme!.. une autre femme!.…
+Tu aimes une autre femme... Mais on n'en voit pas
+auprès de toi... C'est donc une Romaine... une
+patricienne, peut-être? Une de ces nobles prêtresses
+de Priape, plus impudentes que des chiennes, plus
+sinistres que des goules, qui courent après les mâles
+
+éprouvés dans le Cirque... Ah! ah! pour la pureté
+de ta cause, n'est-ce pas?;
+Tais-toi, malheureuse!
+Il se reprend, hausse les épaules, et sort.
+Vaincue.. moi! par lui! oh! par la flamme des
+Erinnyes! je serai vengée.. moi! dédaignée, refusée
+comme une fille de carrefour... Oh!
+
+Par la porte de droite, l'esclave introduit Ocnomao, magnifique brute, immédiatement subjuguée par la courtisane élégante.:
+
+Qui es-tu? que veux-tu? Rene.
+Divine, je viens rejoindre ici Spartacus, quimat-
+
+Ah! ah! Spartacus.. t'attend... Tu es son com
+Le plus fidèle et, j'ose dire, le plus solide deses
+compagnons, son second, son ami.:. 400)
+Comme il la regarde avec des yeux allumés, elle est
+prise d'une idée subite. RUT:
+Son émule en tout, je pense. Elle le détaille. Un ne.
+Vaillant comme lui, un homme! #7;
+
+Oh! divine! Dans nos forêts de Germanie, j'ai
+
+: des frères qui me valent... Mais... Spartacus? il est
+
+MA. Oui, parti... Seul, il tranche, il décide... Il ta
+
+02,.. « 4 oublié! Qu'importe? au festin de mes hôtes, une
+place t'est réservée. près de moi.
+
+Elle le conduit, charmé, vers le triclinium.
+
+CEE Que ne suis-je Mars lui-même, puisque Venus est À
+
+aujourd'hui mon hôtesse!
+
+À Aussi galant qu'intrépide, ô guerrier!... franchit
+
+la porte... Cette brute... ma vengeance!
+
+Le Triclinium de Sylla
+Fin d'orgie chez Sylla. — Sylla au centre, dominant la
+seène; il a les cheveux blancs, le visage marbré de rouge
+frotte continuellement; il est ivre, et de plus en plus qu'à la fin, où l'ivresse le terrasse: mais trop terrible pour
+A sa gauche, son affranchie Attilia; en face de lui,
+Au lever du rideau, un combat de gladiateurs vient de
+finir; trois sont étendus à terre, que les trois vainqueurs
+tiennent sous le pied ou le genou. — Orchestre et danseuses
+À sur l'estrade.
+et venant.
+Par Neptune! il n'y a rien de tel pour activer la
+digestion. Il me revient de l'appétit... Ces faquins
+ne manquaient pas d'un certain brio.
+
+À Un combat de gladiateurs dans un festin: jamais
+on n'avait cette idée avant notre admirable
+
+pos Parlez-moi de voir un beau combat de près. Au
+Cirque, on peut à peine juger les coups: les détails
+sont perdus. Tandis qu'ici, rien n'échappe à l'œil du
+C'est tout au plus si l'œil du connaisseur échappe
+à l'épée des combattants... Ce grand pendard, qui
+, dégorge son âme sinistre, a failli m'enlever le nez
+avec ses stupides moulinets. Le voilà bien avancé!
+Peut-être eût-il mieux fait de te raccourcir la
+langue, Lupereus; car elle me paraît un peu longue.
+Elle ne sera jamais assez longue, ô le plus grand
+des Romains, pour énumérer tes titres à l'immortalité.
+
+Tais-toi, lâche flatteur. Mes titres de gloire, je les
+ai inscrits moi-même dans les Annales consulaires,
+- et la postérité n'aura pas besoin de ton témoignage.
+C'est étonnant comme les nègres ont le sang
+; rouge... Quand le glaive d'Artorix a tranché l'artère
+. de celui-ci, un jet a traversé la table jusqu'à moi...
+Elle regarde au fond de sa coupe. J'en ai presque deux
+- doigts dans ma coupe.
+À Bois-le donc.
+
+Penses-tu, à Sylla, qu'une affranchie de Sylla
+craigne l'odeur ou le goût du sang?
+Bien répondu. Je t'aime, toi.
+Il l''embrasse. Elle verse du vin dans sa coupe et la lève.
+Par ce vin et par ce sang que tu vas partager
+avec moi, que les dieux puissants te conservent
+
+longtemps la santé! Qu'ils me conservent longtemps
+ton amour!
+Ah! pourquoi nos femmes ne sont-elles jamaïs ce:
+que savent être nos maîtresses? 11 l'enlace, et achève de
+: vider la coupe. Hola! qu'on m'ôte ces charognes, et
+qu'on aille chercher Spartacus.
+Il est donc chez toi, cet invincible?
+Je l'ai pris pour exercer mes gladiateurs. Il me
+doit bien ses services... Aux esclaves qui vont emporter les.
+cadavres. Laissez deux épées. Aux trois gladiateurs, montrant la porte de droite. Vous, restez là. À
+Les esclaves emportent les trois corps, et laissent deux
+épées dans le coin à gauche.
+Les trois gladiateurs se rangent, visière baissée, près de
+la porte drapée droite du spectateur). — Jusqu'à la
+fin, ils restent immobiles comme des statues.
+Quelque surprise encore?
+Vous allez voir... Je disais donc, Lupercus, que
+
+ta langue est trop longue, ou que j'ai l'oreille
+
+trop fine. Qu'est-ce que tu confiais tout à l'heure à
+Oui, toi. Tu voulais lui raconter quelque chose.
+Par la triple Hécate, je ne sais.
+Tu avais commencé ainsi: « Quand on a réclamé
+à l'édile de Cumes l'amende à laquelle Sylla l'avait
+condamné, il a haussé les épaules... » Mais tu as
+senti que je t'écoutais; tu les arrêté net. Veux-tu
+me faire la grâce d'achever?
+Je te permets de parler, de parler vite, de parler
+
+Mais... j'en atteste les dieux de l''Olympe...:
+Et moi, j'atteste les dieux infernaux que, situne
+parles pas, les hommes que voilà [les gladiateurs] vont
+te couper en quatre; et que, pour terminer joyeusement cette petite fête, nous irons jeter les morceaux
+de ta chair à mes poissons.
+Puisque tu l'exiges, voici ce que l'édile a
+pondu: « Je ne paierai pas; Sylla n'a pas huit jours
+à vivre; sa mort me donnera quittance. »
+SYLLA, étranglé de rage
+Ma mort! ma mort! le misérable escompte
+ma mort! Ah! ah!... comme si j'allais mourir,
+moi!.. Non, non, soyez tranquilles, mes amis, mes
+chers amis: vous serez tous morts avant moi. Lui,
+d'abord!... Appelant. Crisogone!... Il ne verra pas
+mes funérailles, celui-là... Il n'a pas payé son
+amende avec de l'argent; il paiera son insolence )
+avec du sang... Crisogone!... Lesclave est incliné devant
+lui. Écoute-moi bien. Tu vas prendre les hommes et
+
+les chevaux qu'il te faudra. Tu connais l'édile de
+Cumes. Je veux sa tête demain matin, à l'heure de à
+mon bain... Si je ne vois pas sa tête sur la table de
+marbre, en arrivant au balneum, tu seras cloué sur
+une croix l'heure d'après... Tu entends?... L'esclave
+s'éloigne. Crisogone!... 11 sarrête. Ne le tuez pas tout
+. de suite; donnez-lui d'abord cent coups de fouet, en:
+lui répétant: « C'est pour te dédommager de ce que
+. tu ne verras pas les funérailles de Sylla!:.. » Ah!
+Crisogone se précipite par la porte de gauche.
+Il se croise avec Spartacus, qui entre, et qui reste près
+de la porte, les bras croisés.
+Pendant la fureur de Sylla, la musique s'est tue; musiciens et mimes sont figés par la peur. Sylla se tourne
+; vers eux,
+
+: Et vous, canaiïlles, qui vous arrête? M'avez-vous
+volé tant de falerne que vous ne puissiez plus trouver le trou de vos flûtes, ou vous tenir sur vos
+
+jambes?.. Je veux être gai, moi, quand je suisentouré d'amis; et la musique soutient ma gaieté...
+
+Le plaisir donne la santé. Sois toujours en joie,
+
+mon maître adoré, pour que nous jouissions éternellement de tes bienfaits.:
+
+Du plafond, des feuilles de roses tombent sur les convives.;
+
+Des esclaves, vêtus de tuniques blanches, placent des
+
+vases d'albâtre sur les tables, et portent aux convives
+
+des couronnes d'or.
+ROSCIUS, levant sa coupe
+Rome, souveraine du monde! le Destin ta donné
+
+plus que la puissance: il t'a comblée du bonheur
+souverain. Car Sylla pense pour toi, Sylla juge
+
+pour toi, Sylla décide pour toi. Délibérer: quelle
+
+effort! Les Immortels, ô Peuple romain, te
+l''épargnent. Ils ont envoyé l'un d'eux parmi nous
+pour nous ôter les soucis de la vie et pour nous en
+dispenser les joies. Vivons donc, aimons, rêvons:
+un dieu veille pour nous. Tandis que Sylla suflit à
+la tâche surhumaine de savoir, de comprendre et
+d'ordonner, jouissons ardemment, jouissons pieu_ sement des loisirs qu'il nous fait!
+Bien, très bien.
+Tout à fait juste.
+Oui; mais le régal que nous attendons, c'est
+l'œuvre monumentale du siècle, ce sont tes Commentaires, à Sylla: le récit merveilleux de tes
+actions, où les générations futures puiseront, comme
+nous, de si hautes lecons.
+Euh!. L'œuvre est faite, et parfaite. Mais elle
+ne paraîtra qu'après moi.
+
+ï Faut-il que tu nous prives, nous, tes dévoués, de
+; la plus forte jouissance que nous pussions attendre
+Je le veux ainsi
+Du moins, as-tu pris des mesures pour assurer
+la conservation de ce chef-d'œuvre unique?
+
+Oui; j'ai fait déposer des copies dans les bibliothèques de plusieurs villes.
+Grâces te soient rendues... Si tu nous refuses la
+4 relation de tes exploits passés, nous continuerons
+de contempler les exemples et de recevoir les ensei--
+gnements que tu nous dois encore.
+Pendant ces propos, on a posé devant Sylla un aigle
+Sylla l'éventre; il en tire des joyaux qu'ii leur jette.!
+
+A Roscius: Tiens ce saphir... A Granius: Attrape ce
+rubis, plus rouge que ton nez d'ivrogne.… A Attilia
+Pour toi, ma belle, ces perles d'un orient moins pur
+que ton front nacre.
+Ê TOUS, levant leurs coupes
+Longue vie à Sylla tout-puissant!
+- Gloire à Sylla l''Heureux, favori d'Apollon.
+Félicité à Sylla, chéri de Venus.:
+Attilia jette ses bras autour du cou de Sylla.:
+Qu'on lui donne les épées. Un esclave présente lés
+deux épées à Spartacus, qui en prend une de chaque main.
+. Nous t'avons faire des merveilles dans le Cirque.
+
+Nous voulons t'admirer ici de plus près. On ma
+conté que, sans bouclier, sans casque, avec une
+épée dans chaque main, tu peux venir à bout d'un
+combattant tout armé... En voici trois: montrenous ton adresse... Oh! ils ne sont pas indignes de
+toi, quoique tu aies, hier, triomphé d'un plus grand
+nombre. Tout à l'heure, devant nous, ils ont très
+
+Je ne suis plus gladiateur. Je suis libre. Je suis « l'affranchi du Peuple romain. Je puis instruire tes
+; athlètes, mais je suis libre.
+SYLLA, pouffant de rire
+Libre!.. Vous l'entendez?... Ce garçon est impayable. Libre où tu voudras; libre parmi la tourbe
+qui t'applaudissait hier. Maïs quand je commande,
+tu n'es pas assez stupide pour prendre au sérieux « ta liberté. Si j'ai permis à la canaille de vaffranchir, je reste ton maître, moi qui suis le maître de
+tous. Et je te dis que tu vas te battre.
+
+Je ne suis plus gladiateur. Je suis libre.
+
+Non; tu n'es que lâche. Tu te battais hier parce
+que tu craignais les verges et les lances rougies au
+feu. Comme tu n'en vois pas ici, tu recules.. Eh
+bien, qu'on en mette chauffer!.. Tu marcheras,
+poltron!. Hein, vous autres, l'eussiez-vous cru,
+que ce grand fanfaron avait le cœur d'une poule?
+
+SPARTACUS, montrant les trois gladiateurs, visière baissée
+Qui sont-ils?
+
+Bon. Voilà qu'il demande le nom de ces espèces.
+Le sais-je? Cela peut-il seulement avoir un nom?
+Que t''importe, puisque tu vas les tuer?
+
+SPARTACUS, le fixant
+Justement. Je veux savoir qui je tuerai.
+Les convives cessent de ricaner, et regardent Spartacus
+avec inquiétude.
+Ceux qui sont sur les lits à l'intérieur du fer à cheval
+passent doucement de l'autre côté.
+
+SAN Si c'est ton goût... Aux gladiateurs: Faïtes-lui voir
+1€ vos faces de coquins.
+1% Ils lèvent leurs visières.
+L'un d'eux est mon ami.:
+Ton ami! Un gladiateur! un esclave! Mais
+tu es un homme libre, rappelle-toi. Et ta dignité
+d'homme libre, qu'en fais-tu? Un homme libre n'est
+À pas l'ami d'un esclave... Tu vas tuer celui-là comme
+les autres... Si tu le préfères, tu te laisseras tuer
+par lui... Mais c'est trop de paroles. Avant que nous
+ayons vidé cette amphore, vous aurez terminé votre
+affaire. ou je vous fais couper les mains et les
+pieds, je vous fais crever les yeux, je vous fais …
+griller à petit feu sur un lit de clous...
+
++4 AREA GONS ‘qui avait pris les deux épées dans sa main gauche,
+en reprend une dans chaque main. Il plie les jarrets pour
+Eh bien, Sylla, ce n'est pas lui qui mourir;ee
+n'est pas moi...
+Ê Il s'élancer; les trois gladiateurs vont s'élancer aussi
+08 sur les convives.
+: Derrière eux la draperie s'ouvre; Valeria les écarte, passe
+entre eux, s'avance, — À. ART
+Au tiers de la scène, elle regarde Spartacus, puis Sylla
+La surprise, la colère, le vin, achèvent d'abrutir Sylla.
+
+Quoi! mon auguste époux donne des festins où je
+ne suis pas conviée?.. Les chants etles rires. ou
+les hoquets..…. pénètrent jusqu'au fond de ma retraite. Ce n'est pas, cependant, que mon sexe soit;
+banni de vos fêtes. Mais la fille de Valerius Messala,
+la sœur de Quintus Hortensius, n'est pas digne de
+paraître à table aux côtés de l'illustre Dictateur…
+Il est d'autres objets plus dignes de ses soins.
+Dans ma maison même, on m'outrage, on me brave.
+Ta verte vieillesse, ô Sylla, ne peut respecter même
+une troisième union... Mais tu as raison, grand
+homme! tu fais bien de me tenir à l'écart de tes « honteux plaisirs. Ma place n'est pas au milieu des
+parasites, des histrions et des filles.
+Je te trouve bien audacieuse, de troubler mes
+joies. Sache que je suis le maître dans Rome, et que
+je serai le maïtre à mon foyer.
+
+Ton foyer! ce n'est pas assez de le souiller par
+tant de débauches; il faut encore que tu le couvres
+de sang! Qu'est-ce que ces morts, qu'on transporte
+à pas furtifs à travers les appartements, et dont les.
+traces? Qu'est-ce que ces combats, ces meurtres”?
+La tuerie du Cirque ne vous suffit plus! IL vous
+faut mêler du sang à vos mets, du sang dans vos
+coupes, et l'ivresse du sang à l'ivresse du vin? Ni
+les viandes savoureuses ni les fruits rares n'excitent
+votre appétit, si vous ne les mangez à l'odeur du
+sang? Quand vous mordez dans une pièce de gibier,
+il vous faut l'illusion que vous mordez dans un cadavre humain?.….
+
+Je pense que ta quatrième épouse est déjà choisie.
+J'offre mes vœux à l'heureuse matrone qui aura
+l'honneur de garder un foyer si respectable.
+
+Je... te. répudierai. Ce n'est pas toi qui m'ôteras
+
+ma puissance,
+
+En attendant, chasse ces baladins, chasse ces
+parasites, chasse cette prostituée de ma demeure...
+Songe que tu tiens à la vie, et que tes excès imbéciles avancent l'heure de ta mort.:
+Non. Je ne veux pas mourir. Je ne mourrai pas.;
+Mais toi. à
+Allons! Ne sens-tu pas ton mal? et les flammes )
+obscures qui te dévorent? Dictateur débile,
+vieillard insensé, n'oublie pas ton médecin,
+Elle a raison. Le médecin. Cest l'heure du mé-
+à Et ton apothicaire, et tes masseuses, et toutes les
+drogues qui doivent conserver, quelques jours encore, ta divine personne à l'adoration du grand
+peuple romain... Sylla, mon auguste époux, hâte-
+: toi, je t'en prie; cuver tout ce vin et tout ce
+sang; une goutte de plus te noierait.
+
+Elle a raison. Je la répudierai. Maïs elle araison.
+Le médecin. soutiens-moi, Roscius... devant,
+Les musiciens et les danseuses se sont éclipsés. 1} SON
+En parlant, Valeria s'est avancée vers la gauche; elle DT: -
+4 a passé Spartacus, qui se trouve donc à droite, près du
+5 groupe des gladiateurs.
+Les gladiateurs font un mouvement pour suivre les 3118
+convives. le.
+- à VALERIA, leur montrant les portes de droite, de gauche,
+Veillez là... et là... Les trois hommes sortent par les:
+endroits indiqués. Spartacus attend. Toi, reste. |.
+
+Dans cette immensité? tu te vantes.
+Je t'ai vue. À la minute effrayante où le peuple
+demandait ma liberté, Sylla s'est tourné vers toi.
+J'ai tes yeux briller, j'ai tes lèvres s'ouvrir,
+et Sylla ratifier la volonté de cent mille hommes.
+Sais-tu ce que j'ai dit?
+
+J'ai dit: qu'il soit libre! il en est digne.
+À Parce que je suis fort?
+È Parce que tu es brave... parce que.
+Par Pollux! tu sais contenir les transports de ta
+reconnaissance. Ne sens-tu pas le prix de la liberté?,
+4 me suis-je trompée”? N'as-tu pas maudit la honte de à
+l'esclavage?
+La liberté, je l'aurais prise. L'esclavage, des
+1 millions de mes frères l'endurent toujours. Je ne
+à suis pas libre, tant qu'ils sont esclaves.
+
+Que ne savent-ils s'affranchir, si les chaînes leur
+
+Quel est ton pays? ta famille? à
+
+( Sur les flancs du mont Rhodope, mes bergers
+menaient deux cents bœufs, mille chèvres et brebis.
+Mes ancêtres avaient été pasteurs; je l'étais, quand
+les Romains ont apporté chez nous la guerre, la;
+ruine, la mort. à
+
+Les femmes de ton pays sont belles?
+
+Elles sont bonnes, elles sont fières; maïs leur …
+
+beauté s'efface dans la mémoire de qui te con-
+
+Tu m'as donc regardée?
+
+J'ai regardé tes yeux et tes lèvres, quandtuas
+décidé de mon sort. J'ai regardé ta démarche de
+déesse et, sur tes épaules d'ivoire, les flots de ta
+chevelure sombre. Je les vois mieux aujourd'hui.
+SPARTACUS, très froid Long
+Comme ta reconnaissance, ton admiration reste
+maîtresse d'elle-même.
+Je ne connais pas ton âme.
+J'ai brisé tes fers. ne
+Tues la femme de Sylla.
+
+Renierais-tu le monstre?
+À Je viens de lui parler devant toi.
+La jalousie... le dépit. ta dignité de femme
+te Non. Tes compagnons, ton ami, toi-même
+Allons donc! Ton orgueil, je t'en avertis,
+fondre sous mes paroles comme la neige aux rayons
+du soleil. Je sais par quel défaut de ta cuirasse
+pénétrer jusqu'à ton cœur... Avant de sauver ton
+ami, jai délivré ta sœur.
+Mirza! mon enfant! Qui t'a dit. à
+
+Tu l'as retrouvée mourante, esclave d'un infâme.
+Tu l'as cachée dans la maison de Trebonius... As-tu
+supposé que Trebonius, par intérêt pour toi seul,
+s'exposerait à la rigueur des lois, comme receleur
+d'une esclave fugitive? Non. Trebonius est à mon
+È service; il a ma confiance; il m'a raconté l'événement. Ce matin même, il était chez le maître de ta
+; sœur, avec le prix de sa rançon... Mirza m'appar-
+-tient; elle est ici, dans ma maison. Quand mes
+soins auront effacé de son souvenir l'horrible cauchemar, quand elle aura repris goût à la vie, je
+l'affranchirai.. Libre, elle me quittera, si tu le
+souhaites... Mais quel asile sera plus sûr que mon
+foyer? où sera-t-elle plus respectée, plus chérie?
+SPARTACUS, s'agenouille à ses pieds
+O divine, divine Valeria! puisque ta beauté souveraine est le rayonnement d'une telle âme, il faut
+bien que mon triste orgueil s'anéantisse à tes
+pieds. Que veux-tu done de moi?
+Toi-même.
+SPARTACUS, il se relève
+Je ne m'appartiens pas.
+
+Comment? qu'as-tu compris?
+. Je connaïs ton œuvre, et tes desseins.
+D'autres aussi. Parmi tant de milliers d'initiés,
+comment n'y aurait-il pas des imprudents et des
+traîtres? Sylla n'ignore rien. Tout à l'heure,
+il se jouait de toi, comme le tigre joue avec sa.
+proie avant de la déchirer. Il compte ajouter;
+un dernier exploit à ses forfaits. Mais ses instants sont mesurés. La maladie implacable, les
+haines furieuses, l'insomnie, la débauche, l'ont
+usé. Demain, cette nuit peut-être, il aura vécu...
+Catilina et ses gens se taisent, parce qu'ils espèrent
+encore vous avoir pour dupes, et que vos cadavres
+leur serviront de degrés pour monter au pouvoir... (
+Dolabella et Crassus, informés en même temps que
+
+Sylla, retardent leurs révélations pour les vendre
+
+plus cher au Sénat quand le péril sera plus grand...
+
+… Mais il faut agir sur le champ. Si le Sénat, averti,
+
+4 vous devance, tes hommes seront égorgés dans
+
+toutes les villes d'Italie avant d'avoir saisi une
+
+arme... Tandis que, vous levant demain vingt mille,
+
+“vous serez cent mille dans trois mois: et chaque » victoire augmentera ton armée d'une armée nou-
+
+Et c'est toi, Romaine.
+
+Moi, Romaine, j'appelle sur Rome le châtiment.
+
+Trop de crimes et trop de hontes la souillent. Il faut
+
+; qu'elle souffre, et qu'elle expie. Certes, dans mes
+veines coule le sang des vieux Romains. Je hais
+cette tourbe de mendiants et de bouffons, aussi
+féroces que lâches, impitoyables aux faibles, agenouillés devant les forts, jamais rassasiés de
+débauches ni d'atrocités, cherchant partout de nouvelles victimes, cherchant toujours un maître...
+
+Rome! ce n'est pas la Rome de mes ancêtres! Que
+le feu de la Révolte la purifie! Lève-toi, Spartacus,
+frappe, frappe fort, et que tes coups fassent jaillir
+du sol un monde nouveau!
+
+Tu m'aimes donc, debout contre les tiens?
+Mais c'est pour ta Révolte, que je t'aime! Pourrais-tu croire que tu m'as conquise par tes muscles »
+d'acier, par ton adresse à tuer des hommes, par ta
+carrure d'athlète, par ta gloire de gladiateur?.. Je
+serais vraiment, alors, la femelle de ce tigre, au lieu
+d'être la femme que je suis, que je me glorified'être..
+Oui, tu as soupçonné d'abord en moi l'une de ces;
+Romaines perverses, qui rêvent de se sentir broyées
+aux bras d'un lutteur, et dont les sens émoussés ne
+se réveillent plus qu'à l'odeur âcre de la sueur, à
+l'odeur fade du sang. Mais c'est mon âme, qui
+taime; c'est ton âme, que j'aime... Je t'aime parce À
+que tu oses te dresser contre la force gigantesque
+de Rome, parce que ni le Sénat ni ses légions ni ses
+trésors, ses délateurs et ses bourreaux ne tépouvantent.. Va! mon amour ne t'amollira pas. Je
+n'ôterai pas de ta main le glaive au matin du com-.
+bat. Je te crierai: Courage! toujours plus fort!
+toujours plus avant! Quand tu auras rendu-tes
+frères à leurs patries délivrées, lorsqu'un torrent de
+sang aura lavé le sol de l'Italie entière — alors, dans
+tes montagnes, nous irons jouir de nous-mêmes et;
+
+de la reconnaissance du monde... Mais si la mauvaise fortune, les défections et les trahisons t'accablent, mon amour te criera encore: en avant!
+Tes vengeances seront justes; ton exemple sera
+fécond.. Il faut que des hommes comme toi combaïtent et meurent, pour qu'il reste et pour qu'il
+renaisse des hommes sur la terre. Je aimerai
+implacable. Je t'aimerai indomptable. Je t'aimerai
+vaincu... Avec toi, je mourrai... Aimons-nous dans
+l'effort, aimons-nous devant la gloire éternelle qui
+Vattend — libérateur des terres et des corps — ou
+libérateur des âmes!.. Aimons-nous dans la mort.
+Je le jure, ô femme sacrée! âme divine ajoutée
+par un prodige à mon âme humaine. Tu seras la
+lumière de ma volonté, la flamme de mon courage.
+L'œuvre que la haïne seule avait inspirée, voici que
+ton amour l'ennoblit. Aiïmons-nous donc dans
+l'amour des victimes qu'il faut venger, des esclaves
+qu'il faut délivrer, de l'humanité qu'il faut instruire.
+Que la victoire nous couronne ou que la défaite nous
+écrase, la bataille aura jeté aux quatre vents de la
+terre les germes de l'avenir. Arrosés de notre sang,
+ils donneront leurs fruits... Le Destin nous avait
+destinés l'un à l'autre, et pour cette œuvre... Oh!
+
+rêves d'infini, rêves fous, qu'étiez-vous auprès d'une
+telle réalité?.. Valeria, que j'adore ton âme, plus
+
+AUS sublime encore que ta beauté!
+
+On entend des cris et des lamentations.
+ARTORIX, entrant d'un pas, par la porte de gauche Le
+
+, Pardonnez-moi.. Ces cris... Sylla, dans unaccès,
+Le tigre est mort; les chacals veillent.
+Laissons-les hurler; aimons-nous. à
+
+sortent, enlacés, par la porte de droite.
+
+; Le camp des gladiateurs
+Des tentes, des huttes, des feux. — A droite (du spectateur),
+D. la tente de Spartacus; une sentinelle se promène devant la
+porte; trois soldats sont assis ou demi-couchés, à gauche,
+; autour d'un feu.
+Sonnerie de trompes.
+Cette sonnerie, qu'est-ce que c'est?
+
+Rien; Brexovir qui rentre au camp.
+Revenant de Nola?
+Oui, qu'ils ont mise à sac. L'assaut a duré deux
+heures, et le pillage deux jours... Spartacus était;
+Pourquoi? parce qu'on avait pillé? à
+Oui; pour venir à bout des Romains, il dit que
+nous devons nous discipliner à la romaine.
+Et que, pour n'avoir pas toute l'Italie sur le dos,
+nous ne devons pas traiter les Italiens comme ils
+nous ont traités nous-mêmes dans notre pays.
+IL a peut-être raison.
+
+RASE NE a toujours raison, jusqu'ici, dans tout ce
+Il a le droit de parler en chef, après trois vic-
+à Casiline, Fondi, les Fourches Caudines, trois pré-
+Sans compter la sortie de Capoue, et le camp du
+À Vésuve. Nous étions douze cents, pris dans un traquenard; il nous en a tirés par une ruse merveilleuse. Ce fut le premier coup, ‘mais un coup de
+maître: huit jours après, nous étions dix mille.
+Et maintenant, malgré nos pertes, nous sommes
+Oui, des légions comme les Romains; un camp tel
+que les Romains n'en ont jamais construit; et des
+
+Les premiers du monde.
+Naturellement, puisque c'est nous.;
+Et que nous avons battu à plate-couture les
+Nous avons bien gagné le triomphe. À
+Nous l'aurons à Rome.
+Pas moi. J'ai envie d'être Père conscrit à mon
+tour, quand nous aurons pris le Capitole, et que
+Spartacus sera dictateur comme Sylla.
+Il aura le pouvoir suprême plus tôt que ça. Aujourd'hui même, on le proclamer Zmperator.
+
+Mais oui, c'est arrangé. Dans chaque légion, les
+votes ont été recueillis par manipules. Il y a unanimité, sauf que les Germains se sont abstenus. Vous
+- n'étiez donc pas?
+Non. Nous étions en reconnaissance depuis trois
+jours sur la route de Tusculanum, avec Artorix.
+5! Attention! le voici.
+Entre Artorix, conduisant Mirza.
+
+one Salut, camarades. On fait l'appel dans les cohortes
+pour la parade. Allez. ALES
+sortent tous, FER
+
+- ARTORIX, MIRZA. — SPARTACUS parait sur le seuil
+À de sa iente,
+Elle vole dans ses bras.
+Encore une bataille, encore une victoire!... et je
+te retrouve... Que de craintes, que de nuits sans
+sommeil! que de prières et de sacrifices aux dieux
+pour ta vie, pour ta noble cause!
+Son bras et ses amis suflisent à protéger sa vie,
+sans les dieux.
+
+S'il y avait des dieux, il n'y aurait pas de révolte.
+contre l'oppression: car il n'y aurait pas d'op-
+Il en faut bien, me dit Valeria, pour que tu les
+délivres.. ou que tu les venges.?
+SPARTACUS « Tu es heureuse auprès d'elle?
+Autant que je puis l'être loin de toi. Elle t'aime.
+Nous t'aimons ensemble.
+
+Elle me pardonne le mal que je fais à Rome?;
+Oh! frère, Rome, et toute la terre, et l'univers,
+pour elle, c'est toi.
+SPARTACUS, la caressant
+Chère, chère enfant.
+
+a piqué encore cet aurochs de Germanie?
+Entre, et repose-toi quelques heures.
+: Mirza l''embrasse et se retire.
+Artorix se place devant la porte de la tente.
+à Spartacus, un peu en avant..
+Ocnomao arrive à pas pressés, suivi d'un officier (Eutibide) enveloppé de son manteau et masqué de sa
+L'officier reste au fond, à gauche, comme par discrétion,
+.: et se dissimule dans un coin.
+,.
+
+Quelle est la cause de cette hâte, camarade?
+Quelle nouvelle t'émeut si fort? as-tu quelque infor-;
+mation sur la marche du consul? tes éclaireurs
+ont-ils repris le contact avec sa cavalerie? "1
+Ce n'est pas du consul qu'il s'agit, ni de sa cava-
+
+De qui donc?
+
+De toi, de moi, de nous tous. Tu m'as fait porter
+cette nuit un ordre pour le châtiment des pillards,
+
+et tu veux m'obliger à diriger moi-même l'instruction
+des recrues.
+
+Je suis las de tes caprices.
+De mes caprices?
+Certes. Esclavage pour esclavage, le nôtre était
+moins dur à Rome. Nous nous sommes révoltés pour
+combattre, et non pour subir la tyrannie d'un chef.
+Je ne veux plus être asservi à tes volontés.
+
+Tu t'es révolté pour combattre? est-ce que tu ne
+combattais pas dans le Cirque? Seulement, tu combattais nos frères, au lieu que tu combats mainte-
+
+- nant nos ennemis... Veux-tu que nous recommencions à nous égorger les uns les autres?
+
+Non. Mais je ne veux pas que tu commandes en
+L'autorité que j'exerce, et les responsabilités que
+je prends, c'est vous-mêmes qui m'en avez chargé.
+Je suis prêt à les déposer. Dès le premier jour, au
+sortir de Capoue, vous m'avez élu pour chef; après
+chaque victoire que nous avons remportée ensemble,
+vous m'avez confirmé dans le commandement. Vous
+en êtes-vous mal trouvés jusqu'ici?
+Je ne dis pas cela. Maïs nous ne sommes pas des
+Romains, pour que tu nous condamnes, comme leurs
+légionnaires, à ces manœuvres, à ces exercices,
+ces besognes de terrassiers.
+Nous ne vaincrons les Romains qu'en égalant
+leur discipline et leur endurance. Pourrais-tu mener
+au- combat ces troupeaux de fugitifs qui nous arrivent, sans les avoir transformés en soldats? Non;
+
+3 point de labeur méprisable, quand il est accompli
+librement et pour la liberté.
+Je ne dis pas. Mais...
+Ce que tu ne dis pas, non plus, et ce que je ne
+puis deviner, c'est la cause de ta conduite à mon
+À égard. Toi, mon compagnon de la première heure;
+toi, qui as recruté avec moi nos premiers affiliés, et
+qui as frappé à mes côtés les premiers coups; toi,
+que je regardais comme un autre moi-même — tu
+cherches sans relâche des griefs et des prétextes de
+m'aimes plus, tu ne crois plus en moi.;
+Pourquoi? Ne sens-tu pas que ta confiance, que
+votre confiance à tous m'est nécessaire? et que je
+n'ai pas cessé de la mériter? T'ai-je blessé? L'ai-je
+manqué? ai-je trahi notre amitié d'autrefois? ai-je
+entendu seulement tes paroles mauvaises? Si tu
+
+franchement. N'invente pas des raisons puériles
+pour offenser un homme qui t'aime toujours.
+Mais non... mon ami.
+serre la main de Spartacus en baïssani la iêie.
+Spartacus le contemple avec chagrin, en cherchant le
+Viens. L'armée s'assemble tout entière hors « camp. A et:
+Ocnomao reste penaud, tournant le dos à son officier,
+qui s'avance alors et le iouche du doigt.
+
+C'est pour le serrer dans tes bras que tu accourais ici, et que tu m'entraînais sur tes pas?
+Mais il te mène comme il mène son cheval. Il n'a
+qu'à te faire sentir la bride pour t'avoir en main,
+souple, docile, bien dressé.
+Que tu es cruelle! Je l'ai aimé comme un frère;
+je ne puis rien contre lui. Tu le vois: il m'aime
+aussi.
+
+Croïs-tu?.. Et moi, est-ce que je ne t'aime pas?.…
+Moi qui ai quitté Rome et ses délices, les fêtes où
+je régnais, l'adoration de tous ces patriciens qui
+n'attendaient qu'un signe, qu'un regard de moi
+pour prévenir mes désirs les plus extravagants..
+Moi qui ai renoncé à une vie exquise pour te rejoindre dans un camp d'esclaves barbares... J'en-
+....
+dure la fatigue, je brave mille dangers, je reste
+cachée sous cette ferraille qui meurtrit ma chair, je
+n'entends que les propos sauvages de tes Germains... Et cela n'est rien, sans doute?
+Oh! toi, je t'adore. Tu sais bien que tu es toute
+ma viè désormais, et que je suis ta chose. Mais...
+
+Mais tu te défies de moi. À
+Pourquoi m'obliges-tu à lui chercher des querelles
+qui sont injustes, puisque je ne peux pas les soutenir? Il n'a pas commencé de parler qu'il m'a déjà
+convaincu de mes torts.
+
+Il se joue de toi; il vous trahit.
+Oses-tu dire ce mot abominable!
+
+- Oui, frappe-moi, guerrier sans peur. Devantton
+maître, qui se joue de toi, qui te trahit, tu baïssais
+la tête, humblement. Ton courage se déployer
+
+sans risque, et ta brutalité s'exercer sans frein
+À contre une pauvre femme qui a tout sacrifié pour
+
+Mais, des preuves! donne-moi des preuves!
+
+Ne suis-je pas une esclave comme vous? n'ai-je
+
+pas subi les mêmes insultes et les mêmes cruautés
+que vous? n'ai-je pas les mêmes haines et la même
+soif de vengeance?.. Tu m'as conquise d'abord,
+parce que tu es beau, et fort... Mais je l'aime plus
+encore parce que tu es le champion de notre cause
+à tous. Et tu ne me crois pas! Folle que j'étais!
+javais mis en lui tout mon bonheur... et voilà ma
+
+Oui, tu aimes ma beauté; tu aimes mes caresses;
+
+je suis une maîtresse qui flatte ta vanité... Mais tu
+ne comprends pas mon âme; tu ne lis pas dans ma
+pensée; tu ne sais pas tout ce que je rêve pour toi
+de gloire et de puissance... Tu méprises mon jugement et mon instinct de femme.
+Non pas; j'en atteste les dieux immortels! Jete
+
+vénère comme une créature céleste, descendue sur.
+la terre pour me combler d'orgueil et de joie. J'admire souvent clairvoyance et la sagesse de tes
+
+avis. Je ne demande qu'à t''écouter, qu'à tecroire...
+
+; Donne-moi seulement des raisons.
+
+idole, tu vas te jeter sur moi comme un fauve...
+
+De grâce, pardonne-moï... Jamais, plus jamais je
+
+ne douicrai de toi... Il tire son poignard. Veux-tu que je
+
+scelle ma parole de mon sang?... il s'ouvrir une
+É veine: elle l'arrête. Mais explique-toi. Dis-moi ce que tu
+
+Des raisons! Elles crèvent les yeux... Pourquoi
+: défend-il à vos hommes de piller les villes prises » - d'assaut?
+. Mais... pour sauver la discipline... pour empêcher
+les troupes de se débander, de se débaucher…
+Dans une guerre comme celle-ci? Dans une lutte
+. implacable, où chacun ne doit avoir en vue que
+Yextermination de l'adversaire? Allons done! Dis
+4 plutôt qu'il se ménage de la reconnaissance et des
+3 protections, pour faire à meilleur compte sa paix
+avec le Sénat.
+
+Comment, sa paix?
+
+. Oui, sa paix. Tu vois bien qu'il ne conduit pas la
+guerre à fond; après les trois victoires décisives
+
+que vous avezremportées, qu'attend-ilpour marcher
+sur Rome? C'est à Rome, et seulement à Rome,que.
+vous abattrez la puissance romaine. Pourquoi vous
+en tient-il éloignés? Pourquoi ne fonce-til pas
+dessus, quand elle est démoralisée par ses dé-
+C'est vrai.
+Ne vous a-t-il pas confessé qu'il avait déjà recu
+des propositions du consul Varinus, après la
+bataille de Fondi? qu'on lui offrait une préfecture,
+ou un commandement à l'armée d'Espagne, s'ilvou
+laït quitter votre camp?
+C'est-à-dire. il ne l'a pas confessé; il nous la
+déclaré aussitôt, de lui-même, après avoir rejeté
+avec indignation ces offres outrageantes.
+Parce qu'il ne les trouvait pas assez avantageuses.
+Un de ces jours, demain peut-être, un ambassadeur
+viendra de Rome lui apporter de meilleures conditions. Ils s'entretiendront tête à tête, secrètement.
+
+Après, ton héros vous racontera ce qu'il voudra...
+De surenchère en surenchère, quand il aura son
+prix, il signera le marché.
+: Oh!... mais encore, quel prix?
+
+: Le sais-je? n'est-il pas toujours en commerce avec
+Rome”? Tiens, cette jeune fille qui arrive au camp
+de temps en temps et qui repart, toujours sous la
+garde du fidèle Artorix.…
+C'est sa sœur. (
+D'où vient-elle? où retourne-t-elle? quand il a
+quitté Rome, le bruit a couru qu'il y laissait une
+maîtresse, une grande passion, une patricienne de
+haute volée. C'est de là, probablement, que vient
+la sœur. Il trahira quand le Sénat lui accordera le
+titre de citoyen, un grade militaire, et la main de
+l'illustre matrone.
+Oh! oui. par une femme!
+
+Tu commences à voir clair. C'est par une femme À
+
+qu'ils le prendront... Il y a des hommes qui dominent les femmes, parce qu'ils sont nés réellement
+
+pour la domination; ce sont des maîtres. Devant. (
+toi, Ô mon guerrier aimé, je ne suis rien... rien
+
+qu'une esclave qui bénit son esclavage... Mais lui,
+
+c'est un homme à grands sentiments, un faible, au
+
+fond. Même si son caractère est honnête, ils l'attaqueront au cœur. La femme sera l'appät pour
+
+l'attirer dans leurs filets. Si tu ne l'arrêtes pas par
+
+un coup d'éclat, il vous perdra, vous et la cause... À
+
+Sonneries de trompettes. Clameurs qui se rapprochent.
+
+Oui... je vois clair. tu as raison, toujours à
+
+Il rentre au camp. Oui. L'armée vient de l'accla- À
+
+mer Zmperator. C'était arrangé pour la revue d'au-
+
+Imperator!…. Et tu te laisseras prendre, comme
+tout à l'heure, à ses grimaces bienveillantes, à sa
+condescendance!... Imperator!.. Avant de vous
+livrer, il vous dompte, il met son pied sur vos
+têtes. Hier encore, vous pouviez vous figurer que
+- -vous étiez ses compagnons... Il voulait bien, par
+.. instants, vous le laisser croire. Maintenant, vous
+êtes ses officiers, ses subalternes.
+Dis donc le mot: ses esclaves. Gladiateur, tu
+versais ton sang pour amuser les anciens maîtres.
+Aujourd'hui, tu verses ton sang pour satisfaire
+l'ambition d'un maitre nouveau.
+Non. Cela ne sera pas.
+
+: La scène est envahie par la foule des officiers et soldats.
+
+qui précèdent et accompagnent Spartacus et ses lieutenants.
+Spartacus a les épaules couvertes d'un grand manteau
+
+Ocnomao reste à l'écart. À
+
+Lui qui nous a faits libres, qu'il aït sur tous le
+
+Dictateur! qu'il soit dictateur!:
+
+Gloire à Spartacus!.. Longue vie à Spartacus!
+Les licteurs!... Qu'il ait devant lui des licteurs,
+comme le dictateur de Rome!
+Mais qui sera licteur? nous voulons tous l'être.
+Non. Faïtes marcher devant lui les licteurs
+romains qu'il a pris à Fondi, avec les faisceaux de
+
+? la République.
+À Oui! les licteurs romains! amenez-les!
+Sonnerie de {trompe dans la coulisse.
+: C'est l'orgueil même de la République abaissé
+devant vous; c'est le signe de sa puissance à la tête
+de nos légions. Ainsi, les haches romaines vont
+nous frayer la voie jusqu'au cœur de Rome.
+
+Les licteurs! les licteurs!
+Nouvelle sonnerie. — Un officier accourt. — La foule
+Un parlementaire s'est présenté aux avant-postes;
+on l'a conduit à la porte du camp. Il se dit préteur,
+envoyé du Sénat vers toi.
+Il arrivera juste pour voir les licteurs de son consul porter les faisceaux devant notre Imperator.
+à Les licteurs! les licteurs!
+
+de Les soldats poussent sur la scène, en les bousculant,
+4: tiennent leurs faisceaux avec la hache au centre.
+Vous entendez, esclaves! En marche, au camp,
+À au combat, vous porterez les faisceaux devant
+Spartacus Imperator comme vous les portiez devant
+: votre consul. Ou bien, gare la corde et la première
+Trois licteurs baissent la tête.
+L'autre, Simpliciane, jette son faisceau par terre aux
+pieds de Crissus.
+C'est trop de honte... Mieux valait mourir sur le
+.
+champ de bataille.
+Oui; mais tu n'es pas mort: tu t'es rendu.
+
+Il est encore temps.; )
+Il arrache la courte épée d'un soldat et se frappe.
+Les soldats le saisissent, avec des imprécations, et lèvent
+leurs poings sur sa tête.
+: Arrêtez!.. Cet homme préfère la mort à l'humiliation: il nous enseigne le devoir. Ses pareils ont
+donné à Rome l'empire du monde: et pour les À
+vaincre, il faut que nous nous fassions des cœurs
+de la même trempe...
+Les trois licteurs emportent le corps de Simpliciane.
+À Pendant que la fouie les suit du regard, l'officier amène
+4 le parlementaire, les yeux bandés.;;
+La Sur un signe de Spartacus, on lui ôte le bandeau.
+
+Les MÈMES (moins les licteurs), CRASSUS
+Que veux-tu?
+T'apporter un message du Sénat romain.
+Je dois parler à toi seul.
+
+; Nous délibérons et nous décidons en commun.
+Parle devant tous. UPS CE
+
+"8 Non. A toi seul. PRE,
+:.._ Spartacus consulte du regard les chefs, qui consentent.
+LE; ù Ils s'écartent et disparaissent avec la foule.;
+à Spartacus s'asseoit sur un tronc d'arbre devant sa tente,
+ET et montre une autre souche à Crassus, qui regarde
+autour de lui avec intérêt. il
+
+Par Hercule! moi qui suis un vieux soldat,
+j'admire tout ici: tes compagnons, ton camp, ton
+Elle a fait ses preuves.
+Son chef n'était pas pour être gladiateur.
+Il y a soixante mille hommes autour de nous, et
+des millions d'autres sur le sol romain, qui n'étaient
+pas non plus nés pour l'esclavage. Cependant, vous
+en avez fait des esclaves.
+
+11 y aura toujours des esclaves. Si ce n'était pas
+eux, ce serait nous. Peux-tu nous en vouloir de préférer que ce soit eux?
+Est-ce pour développer des sophismes que t'a envoyé le Sénat?
+Pas précisément. Je dois te proposer... hésite.
+
+D'abord, de fixer la rançon des quatre mille prisonniers que tu retiens dans ton camp... Quelle
+. somme exiges-tu?
+Quelle somme? dix mille armures: boucliers, de
+casques, cuirasses, épées, sortant de vos arse-
+Je t'offre de l'argent, pas des armes.
+
+Je veux des armes, pas d'argent.
+Des armes pour nous combattre!
+Pour vous battre.
+Impossible de vous battre 2... Cependant...
+Trêve de raillerie. Je refuse.
+Tu es bien catégorique, pour un simple chevalier,
+messager du Sénat?
+Que veux-tu dire?
+Ceci: dans quinze jours, les armes seront ici; ou
+fes quatre mille Romains, qui nous encombrent,
+seront pendus.
+
+Pendus!.. La fleur de nos chevaliers:
+Quand je dis pendus. ce sera peut-être crucifés,
+comme vous crucifiez les nôtres... A moins que nous
+ne les fassions s'égorger entre eux, sous les piques
+rougies au feu des lorarü, comme vous nous faisiez
+nous entr'égorger au Cirque. Eh! c'est bien à votre
+tour de nous réjouir par votre mort... à
+Vous osez bien. C'est tout?
+CRASSUS, reprenant son calme
+Non. Ce n'est rien. Voici le principal... jette un:
+regard autour de lui. Veux-tu cesser la guerre?
+CRASSUS, avec précaution
+y parmi nos patriciennes, une femme quetu
+aimes et qui t'ai...
+
+Quoi donc?.… Tu es jeune. Devant toi s'ouvrent
+de longues années de gloire, de bonheur... Tu as
+bien servi dans nos légions comme soldat et comme
+décurion... Tu y rentrerais comme questeur de
+Yarmée d'Espagne. Ou si tu préfères une préfec-
+Et les esclaves de l'Italie? du monde entier?
+: Ils resteront esclaves, naturellement.
+F. Et mes compagnons d'armes?
+Ils rentreront chez leurs maîtres. Aucun châtiment
+ne les menace. Le pardon sera complet: le Sénat s'y.
+La clémence du Sénat me touche.
+
+À bon droit: puisque tes hommes, jusqu'au #4
+
+Que vous êtes magnanimes!.. Je vais dire à mes
+camarades, à mes amis: « Vous vous êtes affranchis
+le glaive au poing, vous avez lutté, vous avez souffert, vous avez tomber vos frères par milliers,;
+vous avez vaincu trois fois les consuls et les légions A
+de Rome... Et Rome vous fait une grâce, une grâce
+inouie: elle vous convie à reprendre vos chaînes
+de bon gré, vous promettant que vous ne serez pas
+fouettés le jour même. »... Comment supposes-tu
+que mes soldats me recevront?
+Oh! nous ne prétendons pas que tu leur annonces
+toi-même les conventions. Disparais seulement de
+l'armée... après l'avoir conduite, par exemple...;
+dans une position... difficile... où les conseils de la
+Parce que vos légionnaires tiendraient sous leürs
+piques mes compagnons trahis, n'est-ce pas?….
+
+: Rends grâces à tes dieux de marbre et de boue
+qu'un Barbare aït l'âme assez haute pour respecter
+l'hospitalité, même au profit d'un infime Romain!
+Tu m'insultes, moi, ambassadeur!
+Tu ne m'insultes donc pas, avec tes suggestions
+misérables?.. Et tu ne m'as donc pas menti, tout
+pas Rufus Ralla: tu es le consul lui-même; tu es
+Licinius Crassus... Tu n'as pas assez d'impudence pour charger d'une telle démarche le plus vil
+de tes ofliciers.. Toi seul pouvais assumer cette
+honte... Ah! vous affectez le mépris des esclaves
+révoltés! Mais c'est eux qui, vous ayant battus, ont
+encore le droit de vous mépriser. Il n'y en a pas un,
+parmi tous mes hommes, qui eût l'âme assez basse
+pour offrir un pacte de trahison. Et s'ils pouvaient
+soupçonner ton audace, les morceaux de ta carcasse
+
+, orneraient bientôt les pieux de nos palissades.
+
+Que fais-tu? prends garde!
+L'officier qui avait amené Crassus reparaît.
+Artorix, Crissus, Ocnomao, Brexovir et d'autres chefs
+Ne tremble pas. Tu diras de ma part au Sénat;
+qu'il dépasse en abjection son peuple de bandits. Et tu lui transmettras ma décision pour les
+prisonniers: avant la fin de la deuxième semaine, À
+dix mille armures ou quatre mille pendus... Recon.
+duisez-le.
+L'officier bande les yeux à Crassus et l'emmène.
+
+BREXOVIR — autres cHers. — Dissimulée dans la foule,
+: Que voulait le Romain, 6 Spartacus Imperator?
+pourquoi ces entretiens secrets?
+Tu peux te dispenser de me nommer Imperator.
+Ton absence et celle des légions germaines à la
+parade ont manifesté suffisamment que tu ne partageais pas l'avis des autres chefs... C'est donc en
+égal que je te réponds... L'entretien a été secret,
+parce que le Romain l'a exigé, et que vous y avez
+consenti. Mais il ne sera plus secret quand je vous
+en aurai répété les termes.
+Qui nous prouvera que tu dis la vérité?
+
+Où veux-tu en venir?
+En outrageant l'homme que nous avons choisi
+pour chef et qui a notre confiance, tu nous outrages:
+aussi, nous tous! fais-y attention.
+Non, s'il vous trompe. Il m'a bien trompé,
+Veux-tu t'expliquer? Je te croyais, tantôt, revenu
+au bon sens. Quel démon de haine et d'envie s'est
+emparé de toi?
+Pas de phrases, et pas de comédie. Tu vas nous
+dire que le Romain a tenté de te corrompre et que
+tu as repoussé ses offres, héroïquement.… IL faut le
+prouver par tes actes. Par les actes que voici...
+. Nous nous sommes révoltés contre Rome... Nous
+voulons la perte de Rome: d'abord pour nous venger
+des maux que nous y avons soufferts; ensuite,
+pour assurer l'affranchissement des peuples qu'elle
+opprime… Veux-tu donner tout à l'heure l'ordre à
+l'armée de marcher sur Rome?
+
+,
+J'ai tort. Tu m'as trompé. Trois défaites des
+consuls ont réduit à rien les forces romaines qui
+restaient entre nous et la Ville. Tout ce qu'elle a de
+troupes solides est retenu en Ibérie par Sertorius,
+en Asie par Mithridate. Nous avons ici plus de
+soixante mille hommes aguerris, enhardis par la
+victoire, enflammés de courage, d'espoir et de
+haine... Veux-tu foncer sur Rome?
+Donc, tu trahis.
+Tais-toi, misérable!
+Je vous dis qu'il est vendu aux Romains. Le
+Romain qui sort d'ici lui a compté sans doute le
+
+prix de vos cadavres. Et sa catin romaine l'attend à
+Rome, pour en jouir avec lui dans la débauche.
+Pendant qu'il hurle ces paroles, Spartacus tire son épée
+et se précipite vers lui.
+Ocnomao essaie de tirer la sienne; il est retenu par
+Brexovir et Crissus, tandis qu'Artorix se jette, suppliant, au-devant de Spartacus.:
+Spartacus se reprend, remet son épée au fourreau, hausse
+les épaules et regarde Ocnomao avec un mépris mêlé
+C'est toi qui es vendu à Rome, pour semer parmi À
+nous la division, pour exciter la défiance contre un
+chef irréprochable. Il nous a conduits à la victoire
+en grand général; il a toujours combattu au premier À
+rang des soldats.
+Il a fait son devoir au début, pour se vendre plus
+cher. Maintenant, marché conclu. Je le sais. Je vous
+le dis. Si vous êtes assez aveugles pour ne rien voir,
+votre perte est écrite. Suivez-le donc. Suivez-le dans
+la honte. Menez, sur ses pas, vos légions à la mort.
+Pour moi, je vais mettre mes Germains en sûreté. Ce
+que vous ne voulez pas faire, je le ferai tout seul. Je
+
+marche sur Rome. Et quiconque n'est pas vendu,
+quiconque n'est pas traître, nous rejoindra...
+Tu vas livrer vingt mille des nôtres à l'ennemi!
+Ocnomao, mon frère, je t'en supplie, écoute-moi.…
+Tes outrages ne m'irritent point... Je ne connais
+que le bien de notre cause, et le salut de l'armée.
+Je te le jure, sur les cendres de ma mère, sur mon
+honneur, sur.
+
+Malheur sur nous, si les meilleurs donnent
+Mais quel démon le possède?
+Cependant, son avis n'est pas dépourvu de rai- à
+son; sous ses insultes, il y a des vérités; pourquoi
+ne pas marcher sur Rome?
+O mes amis!.. douterez-vous à votre tour?... Le
+doute est contagieux... Mais il faudrait donc que ma
+haïne contre notre ennemi ne fût pas égale à la
+vôtre? Prendre Rome! l'abattre au ras du sol, purifier par le fer et par le feu ce cloaque d'immondices,
+anéantir ce foyer de souffrance, de vice et de servi-.
+tude, rappeler à la vie humaine cinq cent mille de
+nos frères qui gémissent dans les fers et dans les
+tortures!.… croyez-vous qu'un tel rêve ne hante pas
+mes jours et mes nuits? Quelle fin plus triomphante
+assigner à notre œuvre, à notre justice, à nos ambi-
+-. tions?.. Être plus grands que les plus grands, réaliser ce qu'essayèrent en vain Brennus, Pyrrhus,
+Annibal: quelle immensité de gloire! Mais d'insurmontables obstacles se dressent entre la ville
+monstrueuse et notre haine. Elle nous engloutirait
+comme un gouffre. Elle nous écraserait de ses
+quatre cent mille citoyens, dont chacun fait un soldat. Ce n'est pas dans ses propres murs que nous
+pouvons la vaincre à jamais... Une partie de nos
+compagnons sont impatients de regagner la patrie
+d'où la cruauté romaine les arracha... Quant à ceux
+qui ont juré la guerre implacable, la guerre éternelle
+au nom romain, c'est hors de l'Italie qu'ils achèveront l'entreprise. Allons ourdir la coalition universelle ‘des peuples que Rome égorge ou qu'elle
+dépouille… Et que le monde enfin soulevé par nous
+retombe sur elle pour la broyer.
+Sonneries répétées de trompettes. — Tumulte et cla-
+
+Cette brute d'Ocnomao fait des siennes.
+L'OFFICIER, à Spartacus « Les Germains achèvent de franchir la Porte de
+. droïte... Ils sont presque tous hors du camp. Les
+légions gauloises, croyant que tu en as donné
+l'ordre, s'arment pour les suivre... Ocnomao les.
+Il ruinera l'œuvre commune... Vite, allons! À
+
+EUTIBIDE, restée seule, suit des yeux Spartacus la foule
+Enfin! Elle se dirige vers la tente de Spartacus; le vieil
+esclave en sort à ce moment et, sur un signe, s'approche d'elle.
+EUTIBIDE, lui remettant un anneau qu'il passe à son doigt
+Get anneau te servira de sauf-conduit pour péné-
+Je verrai Marcus Crassus.
+EUTIBIDE, lui offrant une bourse pleine
+Et voici, pour à-compte…
+
+Comme tu voudras: le Romain te récompensera
+lui-même.
+
+Qu'attends-tu donc en retour?
+
+Toi aussi!
+
+Pour quelle offense?
+
+Il m'a pris mes deux fils; et mes deux fils sont
+
+Oui... Nous vivions heureux, tranquilles; notre
+maître était indulgent... Mais les jeunes gens sont
+fous. Quand ce maudit Thrace, avec ses complices,
+a passé près de notre ville, mes enfants l'ont
+- Je ne les verrai plus... L'aîné est tombé à Fondi,
+sous le glaive des légionnaires. L'autre, enlevé aux
+avant-postes par les cavaliers d'Aufidius, a été
+cloué sur le tronc d'un chêne, où j'ai retrouvé son
+Ils sont morts pour la liberté.
+Insensés!.. Quel besoin avaient-ils de liberté?
+quel besoin de se perdre pour affranchir d'autres
+misérables qui ne sauront jamais notre sacrifice?
+Est-ce qu'il n'y aura pas toujours des maîtres et des
+. esclaves? Chez le patricien à qui nous appartenions, nous avions le nécessaire. Le maître pourvoyait à tout. Ce n'était pas quelque mot un peu
+rude ou quelque châtiment vite oublié qui pouvait
+gâter l'existence. Maintenant, mes fils ont péri. Je
+
+n'ai plus qu'à disparaître à mon tour. Mais je veux
+d'abord punir le traître qui les a séduits. À
+
+Eh bien, si tu m'obéis exactement, il est perdu.
+
+Le consul, avec six légions, campe devant Bar-;
+letta; le préteur Aufidius, arrivant de Siponte, le
+joindra cette nuit même avec quatre légions. Porte
+à Crassus la nouvelle que l'armée des gladiateurs
+est coupée en deux. Il faut qu'il accoure sans perdre
+une heure: car les Germains pourraient comprendre leur faute et rentrer au camp. Hâte-toi. À
+Les vingt mille hommes qui s'éloignent en ce
+moment sont les plus exercés, les plus braves. Ceux
+qui restent seront ébranlés, démoralisés par une
+telle défection. Dix légions réunies les écraseront
+
+Le jour qui vient verra tomber ici-même l'invin
+
+Fassent les dieux infernaux que la terre s'entr'ouvre pour l'engloutir!
+Non pas: le consul m'a promis sa tête.
+C'est done moi qui trainerai son corps au char-
+Va, bon vieillard, et sois sans crainte: les
+
+Le champ de bataille, éclairé par la lune que les nuages
+- tantôt voilent et tantôt découvrent. — Sur la droite, en
+avant, un arbre abattu, au tronc duquel est appuyé Spartacus, percé de flèches, son épée brisée encore à la main, du
+4 sang figé sur le front et sur la poitrine. Des Romains morts
+sont entassés autour de lui,
+La nuit... la nuit froide... noire... la mort.
+Jamais la lumière. 6 Rome! Rome! nous étions
+trop peu. Dix millions d'esclaves... pas cent mille
+révoltés. Ah! misérables esclaves! je ne verrai
+plus la lumière...
+11 se tait et s'affaisse un peu, puis se raidit sur un genou.
+Valeria et Mirza paraissent, enveloppées de manteaux
+noirs, inclinées sur les cadavres qu'elles examinent
+avec horreur, avec angoisse.
+Un rayon de lune tombe sur Spartacus. Valeria pousse
+un cri étouffé; elle accourt en chantcelant.
+Mirza la rejoint.
+
+Frère! frère!
+Elles le soutiennent doucement et lui essuient le visage.
+O vous, plus fidèles que la Justice, plus vaillantes
+que la Liberté! je vous attendais... je n'attendais
+plus que vous... pour. oh! la nuit. plus de
+Frère! frère chéri par dessus tout... Toi, ma conscience, ma volonté... sans toi, je ne suis plus!
+Un centurion et des soldats romains, guidés par le vieil
+esclave et portant des torches, envahissent la scène.
+Le centurion fait un geste pour ordonner aux soldats de
+saisir les deux femmes. à
+Valeria se rapproche de Mirza.
+Mirza ramasse un poignard; elle se frappe, chancelle, et
+tombe sur les genoux.
+Arrachant de son sein le poignard, elle le tend à Valeria. À
+Tiens! cela ne fait pas de mal …
+Valeria prend le poignard.
+
+LE VIEIL ESCLAVE, montrant au centurion le corps de Spartacus
+Le voilà, le bandit.
+Les soldats marchent vers Valeria, qui recule jusqu'auprès du corps de Spartacus. à
+; Sulpicius, porteras-tu la main sur Valeria Mesni) sala 7...
+LE CENTURION, écartant de la main les soldats
+La veuve de Sylla!
+Non. La femme de Spartacus!.. Comme vousmêmes, j'ai subi le tyran. Je me suis donnée librement à l'homme libre... Ah! Romains, vous avez
+honoré comme un dieu le Dictateur qui vous faisait
+plus esclaves que vos derniers esclaves, et vous
+avez égorgé le Héros qui vous eût appris la liberté.
+Son âme, régénérant ton peuple, 6 Rome, te rendrait vraiment digne de l'empire du monde... au
+lieu que l'injustice et la cruauté te perdront.. Des
+piques, des glaives, des cadavres, du sang... toujours des cadavres, toujours du sang.. À plein les
+campagnes, plein les cirques.. Un immense charnier pour domaine... et sur les millions de morts,
+des millions d'esclaves qui sont morts aussi à la vie
+
+humaine, morts au bonheur... Mais le châtiment
+vient. Le souflle de cet homme-ci a passé sur la
+terre. Et la liberté renaîtra, la douleur sera
+vengée... Romains, ces Barbares que vous opprimez, que vous torturez, que vous dépouillez, ils ont À
+des frères! Au delà des limites de l'empire, s'agitent
+des centaines de peuples et des hommes innombrables qui vous demanderont compte, un jour, de
+tant de forfaits. Alors, par-dessus les camps
+et les forteresses de vos frontières bondira
+le torrent dévastateur.. Du nord, du midi, de
+l'orient, vont se ruer les libérateurs et les justiciers.. La flamme purificatrice est prête à dévorer
+vos temples, vos villas, vos lupanars, vos ergastules
+et vos capitoles.. Votre et votre argent couleront en ruisseaux avec votre sang sous les ruines
+de vos cités. Au fracas des muraïlles croulantes,
+aux crépitements de l'incendie, aux rires sauvages
+des vainqueurs, entendez-vous se mêler un concert
+de pleurs et de gémissements? c'est l'expiation qui,
+commence. Quand, sur les débris de vos foyers,
+vos mères seront écharpées; quand les longues files
+de vos femmes et de vos enfants se traîneront sous à
+le fouet vers les marchés d'esclaves; quand vos
+sœurs et vos filles serviront de jouets aux Barbares
+effrénés: rappelez-vous vos propres crimes, et les
+
+nations détruites, les villes en cendres, les pillages
+atroces. Rappelez-vous comment vous avez porté
+chez les plus nobles peuples le fer et la torche de
+votre civilisation menteuse. Pensez alors aux douces
+créatures que vous avez souillées dans vos infâmes
+débauches, aux générations de jeunes hommes que
+vous avez immolés dans vos fêtes monstrueuses…
+Parmi tant de divinités stupides ou dégoûtantes à
+qui votre superstition dresse des autels, vous n'avez
+pas reconnaître les déesses souveraines, la Justice, la Bonté... Rome! Rome! tu sombreras dans
+le sang et dans la fange, sous le poids de tes forfaits. Le corps de Spartacus est là, déchiré,
+
+livide. Mais son nom survit à jamais pour enflammer le courage des vengeurs.. Spartacus, admirable ami, celle que tu aimas ne saurait voir sans
+toi le soleil d'un autre jour... Pour que mon âme se
+fonde avec la tienne, dispersée désormais sur le
+monde, il faut que mon sang se mêle au tien. C'est
+parce que tu es mort et parce que je meurs, Ô Spartacus, que la victoire est à nous. Vaincu d'une
+heure, les siècles t'appartiennent.
+
+rez-de-chaussée, Paris, cinquième arrondissement.
+
+Nos Cahiers sont édités par des souscriptions men
+suelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
+
+la rédaction ni sur l'administration; ces fonctions
+
+À Nos Cahiers paraissent par séries; une série paraît
+
+dans le temps d'une année scolaire, d'une année
+ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
+
+! Le prix de l'abonnement est de vingt francs pour la
+série. Nous acceptons que nos abonnés paient leur
+abonnement par mensualités de deux francs.
+
+Pour tout changement d'adresse envoyer soixante
+centimes, quatre timbres de quinze centimes.
+
+Nous engageons nos abonnés de certains pays à nous
+demander un abonnement recommandé; le prix de
+l'abonnement recommandé est de vingt-cinq francs
+pour la série; tous les cahiers de l'abonnement recommandé sont empaquetés à part et recommandés à la
+poste; la recommandation postale, comportant une
+transmission de signature, garantit le destinataire
+
+L'abonnement ordinaire cesse de fonctionner pour
+chaque série au plus tard le 51 décembre qui suit
+l'achèvement de cette série; ainsi du 2 octobre au
+31 décembre 1904 on pouvait encore avoir pour vingt
+francs les vingt cahiers de la cinquième série complète,
+
+A partir du premier janvier qui suit l'achèvement
+d'une série, le prix de cette série est porté au moins
+
+au total des prix marqués; ainsi depuis le premier
+janvier 1905 la cinquième série complète se vend
+
+M. André Bourgeois, administrateur des cahiers,
+reçoit pour l'administration et pour la librairie tous
+les jours de la semaine, le dimanche excepté, — de huit
+heures à onze heures et de une heure à sept heures.
+
+; M. Charles Péguy, gérant des cahiers, reçoit pour la
+rédaction le premier mercredi du mois de trois heures

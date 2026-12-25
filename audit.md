@@ -2,11 +2,13 @@
 
 ## Flag counts
 
-- **COM_MISSING**: 267
+- **COM_MISSING**: 266
 - **LOW_PROSE_EN**: 16
-- **EMPTY_EN**: 9
-- **NO_EN**: 6
+- **EMPTY_EN**: 8
+- **NO_EN**: 7
 - **AUTHOR_MISMATCH**: 4
+- **LOW_PROSE_FR**: 1
+- **ORPHAN_FILE**: 1
 
 
 ## AUTHOR_MISMATCH
@@ -68,7 +70,7 @@
 - s02-c13--librairie-des-cahiers: Librairie des cahiers  *charles-peguy*
 - s02-c13--quelques-mots-sur-proudhon: Quelques mots sur Proudhon  *georges-sorel*
 - s02-c14--expulsion-de-nicolas-paouli: Expulsion de Nicolas Paouli  *charles-peguy*
-- ... and 217 more
+- ... and 216 more
 
 ## EMPTY_EN
 
@@ -79,7 +81,6 @@
 - s02-c01--nos-annonces: nos annonces  *charles-peguy*
 - s02-c14--courrier-de-chine: Courrier de Chine  *lionel-landry*
 - s07-c07--les-suppliants: Les suppliants  *francois-porche*
-- s08-c02--l-abdication: L'abdication  *romain-rolland*
 - s10-c04--vin-de-champagne: Vin de Champagne  *pierre-hamp*
 
 ## LOW_PROSE_EN
@@ -101,11 +102,20 @@
 - s15-c07--notre-pays: Notre pays  *rene-salome*
 - s15-c09--mes-cahiers-rouges-x-proscrits: Mes cahiers rouges. X. Proscrits  *maxime-vuillaume*
 
+## LOW_PROSE_FR
+
+- s05-c13--les-vaincus-hypathie: Les Vaincus. Hypathie  *gabriel-trarieux*
+
 ## NO_EN
 
+- s12-c06--les-milliet-v-jours-heureux: Les Milliet. V. Jours heureux  *paul-milliet*
 - s12-c10--les-milliet: Les Milliet (VII — Adrien de Tucé, Cinq ans au Mexique)  *paul-milliet*
 - s12-c10--oeuvres-choisies-postface: Œuvres choisies (postface)  *charles-peguy*
 - s14-c08--les-chants-de-l-ame-reveillee: Les chants de l'âme réveillée  *rene-salome*
 - s14-c11--mes-cahiers-rouges: Mes cahiers rouges. IX — Lettres et témoignages  *maxime-vuillaume*
 - s15-c03--la-loi-militaire: La loi militaire  *joseph-reinach*
 - s15-c10--nous: Nous  *francois-porche*
+
+## ORPHAN_FILE
+
+- s08-c02--l-abdication:   **

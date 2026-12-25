@@ -3,12 +3,10 @@ cahier: s04-c11
 pieceSlug: la-politique-clericale-et-le-socialisme
 lang: en
 title: La politique cléricale et le socialisme
-author: charles-peguy
-isAvertissement: true
+author: edouard-berth
+isAvertissement: false
 wordCount: 1992
-translationNotes: "FR re-OCR'd 2026-08-10 (s04-c11--la-politique-clericale-et-le-socialisme.fr.md) revealed this piece is Péguy's own signed Avertissement (catechism-translation preface, closing on revolution/conservation and anticlericalism), not a standalone essay by Berth — see the author/isAvertissement fix. This EN file (1,992w vs the new 10,850w FR) does not match the corrected FR at all and should be treated as a fresh translation, not an extension, when Phase C reaches it."
 ---
-
 ELEVENTH CAHIER OF THE FOURTH SERIES
 
 EDOUARD BERTH
