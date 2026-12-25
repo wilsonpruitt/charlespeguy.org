@@ -57,8 +57,10 @@ No translation has run since v2. `translate-batch.ts` is not built.
 8. **Pilot: ran 2026-12-24** (`scripts/translate-batch.ts`, run `pilot`). 12 of 12 sections passed the checks; $1.03
    for 33.6k French words, so about $105 for 3.43M. 160 `[illegible in source]` marks, mostly caused by item 7.
    Not assembled into the site: re-run it on the restored French.
+   **Re-run on the restored French (`pilot2`), same day:** 12 of 12 passed, $0.93, illegible marks 160 → 47. Full run
+   at that rate: about $95. Awaiting Wilson's reading. British and American spelling are mixed: settle before the run.
 
-**Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → re-run pilot, Wilson reads → Péguy slice →
+**Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →
 other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
 
 ---
