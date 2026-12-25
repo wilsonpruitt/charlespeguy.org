@@ -633,5 +633,3 @@ Nous mettons le présent cahier dans le commerce;
 neuvième cahier de la douzième série; cahier de
 96 pages; grand jésus; nous le vendons
 deux francs.
-
-[NOTE: leaves 0458–0461 belong the NEXT cahier (s12-c10, *Les Milliet* Adrien de Tucé, *cinq ans au Mexique*, 1862-1867), beginning with the wrapper "DIXIÈME CAHIER DE LA DOUZIÈME SÉRIE — UNE FAMILLE DE RÉPUBLICAINS FOURIÉRISTES — LES MILLIET — VII. — Adrien de Tucé — *cinq ans au Mexique* — 1862-1867 — CAHIERS DE LA QUINZAINE — périodique paraissant tous les deux dimanches — PARIS — 8, rue de la Sorbonne, au rez-de-chaussée" on leaf 0458, followed blank leaf 0459, half-title "UNE FAMILLE DE RÉPUBLICAINS FOURIÉRISTES" with running foot "Mexique. — 1" on leaf 0460, and blank verso leaf 0461. Per instructions, STOP — these are s12-c10 front matter; though they ended the s12-c09 image directory, they precede the proper s12-c10 leaf 0462.]

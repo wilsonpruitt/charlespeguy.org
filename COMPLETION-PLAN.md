@@ -103,8 +103,8 @@ No translation has run since v2. `translate-batch.ts` is not built.
      Method: `python3 scripts/proof.py show PIECE FIRST 8` (scans two to a sheet in `raw/proof/` + every place ours and archive.org differ), Read the sheets, settle each difference from the SCAN, write the decisions as JSON,
      `proof.py apply PIECE FILE`, then `page_map.py`, `page_marks.py --apply`, build, commit locally. Read the whole scan, not only the listed spots. Pages with no scan match (`proof.py` skips them) are checked against the piece text by hand.
      Order: s13-c11 first, then the other worst pieces (~600 pages in them carry a likely wrong word, a floor: `raw/ia/wrong-words.json`), then the rest.
-     Progress: s13-c11 pages index 0-7 (printed 15-24) done, 66 corrections; NEXT `show s13-c11 8 8`. In pp. 20-21 (HathiTrust splice, not in our scan) two lost "248e" were supplied from the sense.
-     Also found: a working [NOTE] published at the end of s12-c09 FR; three EN pages that say only "OCR source text is unreadable" (s13-c10, s15-c07, s15-c09).
+     Progress: s13-c11 printed pp. 15-62 done (index 0-39); NEXT `show s13-c11 40 12`, first page = printed 63. The tool skips pages the map cannot place (pp. 38, 54, 55 were such: badly wrong, retyped from the scan), so ALWAYS check that printed page numbers run on without a gap and fetch the missing image. In pp. 20-21 (HathiTrust splice, not in our scan) two lost "248e" were supplied from the sense.
+     (The working [NOTE] at the end of s12-c09 FR is removed.) Also found: three EN pages that say only "OCR source text is unreadable" (s13-c10, s15-c07, s15-c09).
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →
