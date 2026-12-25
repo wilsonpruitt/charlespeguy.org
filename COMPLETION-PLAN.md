@@ -43,10 +43,20 @@ No translation has run since v2. `translate-batch.ts` is not built.
    and 16 neighbours are repaired; see `eve-drafts.csv`. To replace one, edit its `english` cell and run
    `python3 scripts/build-eve.py`. The print edition waits for Wilson's own versions.
    His version also has the stray verse numbers stripped and small fixes: ingest all of it.
-6. **G5 done** (main = origin). **G6 done** (`raw/` ignored). The live site is still the
-   2026-09-25 deploy and does not have the Ève English; that deploy is its own OK.
+6. **G5 done** (main = origin). **G6 done** (`raw/` ignored). Deployed 2026-12-24 with the
+   Ève English, which carries a visible provisional note (`readerNote`).
 
-**Order:** ~~Ève fill and splice~~ (site done, provisional) → deploy → ~~B0 boundaries~~ (done) → build + pilot → Péguy slice →
+7. **NEW GATE, B1: restore French lost to our own cleanup (found by the pilot, 2026-12-24).**
+   `denoise-fr-pieces.py` (May) deleted short lines with no common French word (last lines of paragraphs, speaker
+   names, signatures) and most two-letter words outside its safe list. Against the first import
+   (`17f32a1`): roughly 19,000 plausible real lines gone (this count includes some running heads), 191 of 253
+   pieces missing 20 or more; *pu* 2,088 → 716, *dû* 663 → 245, *eu* 2,711 → 965. Restore from `17f32a1` before the
+   full run. Never run that script again as it stands.
+8. **Pilot: ran 2026-12-24** (`scripts/translate-batch.ts`, run `pilot`). 12 of 12 sections passed the checks; $1.03
+   for 33.6k French words, so about $105 for 3.43M. 160 `[illegible in source]` marks, mostly caused by item 7.
+   Not assembled into the site: re-run it on the restored French.
+
+**Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → B1 restore French → re-run pilot, Wilson reads → Péguy slice →
 other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
 
 ---
