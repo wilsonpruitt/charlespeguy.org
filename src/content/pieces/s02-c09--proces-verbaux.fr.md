@@ -5,16 +5,19 @@ lang: fr
 title: Procès-verbaux
 author: charles-peguy
 isAvertissement: false
-wordCount: 3348
+wordCount: 3214
 ---
 Le samedi 9 février dernier, quelques instants avant
 - le moment où je me décidai enfin à fonder une librairie
 pour subvenir aux besoins des cahiers, je reçus la convocation suivante:
+Directeur : Félix
 Téléphone 801-04 extraordinaire le dimanche
 février à 10 heures à la librairie.
+ORDRE DU JOUR
 Le dimanche 17 février, au commencement de la
-séance, un ami que j'avais dans la Société remit au président de séance une lettre que je reproduis de mé-
+séance, un ami que j'avais dans la Société remit au président de séance une lettre que je reproduis de mémoire
 Monsieur le président de séance de l'Assemblée générale de la Société Nouvelle de librairie et d'édition,
+rue Cujas, Paris,
 ne Puisque vous êtes assemblés pour traiter de l'incident
 . Péguy, permettez-moi de rappeler, une fois encore, aux (
 neuvième cahier de la deuxième série
@@ -78,6 +81,7 @@ Nouvelle de librairie et d'édition, réunis extraordinaire-
 seconde série, entendu le rapport que lui a présenté
 ce sujet le Conseil d'administration, et reçu l'avis de la
 commission spéciale instituée pour examen de linci-
+dent :
 
 È Donne son approbation complète à la conduite du
 É Conseil d'administration exposée dans le rapport;
@@ -95,6 +99,7 @@ répondait à la conscience de ses membres et des membres de la Société solida
 Regrette pour Péguy qu'il n'ait pas cru devoir se
 rendre à la présente réunion pour des explications
 contradictoires avec qui de droit sur les trois points
+suivants
 A la page 23 du cahier en question, dont le bon
 tirer est daté du 28 janvier 1901, se trouvent, au sujet
 du compte rendu du Congrès socialiste international,
@@ -108,7 +113,7 @@ peut-être composé avant le 10, est désormais inexact;
 Péguy, à la page 20 du même cahier, déclare ne
 pas avoir obtenu communication du rapport antérieur
 où il était mis en cause et (page 22) ne pas savoir s'il
-obtiendra. au 28 janvier il y avait douze jours que,
+obtiendra. Or au 28 janvier il y avait douze jours que,
 usant de l'autorisation que l'assemblée du 10 lui avait
 donnée, Péguy avait copie prise de ce rapport: aucun
 post-scriptum n'indique que sur ce point son incertitude
@@ -129,7 +134,7 @@ h. Société Nouvelle. » Cette phrase donne à entendre que
 Péguy avait, lorsque la librairie fondée par lui s'est
 transformée en société, perdu les deux cinquièmes de
 son avoir, qu'un capital restant, égal aux trois cinquièmes, avait été engagé dans la nouvelle société et y
-était, pour une cause laissée obscure, rendu indisponible pour un long délai. Un rapport, à l'assemblée
+était, pour une cause laissée obscure, rendu indisponible pour un long délai. Un rapport, lu à l'assemblée
 du 10 janvier dernier, a rappelé, Péguy présent et sans
 observation contraire, que les actions de Péguy et de
 son prête-nom Bellais lui ont été reconnues « en représentation d'apport » — et non contre versement de
@@ -156,7 +161,9 @@ L'assemblée décide que la présente résolution avec
 ses annexes et sera envoyée à Péguy pour être
 insérée dans les Cahiers de la Quinzaine.
 
-Extrait du rapport à l'Assemblée du 10 janvier 1901
+ANNEXE À
+
+Extrait du rapport lu à l'Assemblée du 10 janvier 1901
 
 et résumé des explications orales, données à la suite,
 
@@ -208,7 +215,7 @@ le nouveau Comité général avait reconnu que le compte
 rendu analytique, élaboré comme il a été dit, méritait
 seul la reconnaissance officielle.
 
-Extrait du rapport à l'Assemblée générale du 18 janvier 1900. — Au nom du Conseil d'administration.
+Extrait du rapport lu à l'Assemblée générale du 18 janvier 1900. — Au nom du Conseil d'administration.
 Il s'est produit il y a quelques jours un incident qui a
 été notre seul grand chagrin au cours de ces cinq mois.
 . Nous devons nous expliquer là-dessus sans réticences.
@@ -231,7 +238,7 @@ moins onéreuses. Péguy essaya de prendre pour nous
 ces renseignements; puis, au bout de huit jours, nous
 écrivit qu'il se sentait inapte à faire ce que nous attendions de lui, et qu'il renonçait à ses fonctions. Nous ne
 comprîmes rien à cette démission que rien ne motivait,
-et qui nous parut déraisonnable et insensée., J'ai
+et qui nous parut déraisonnable et insensée., J'ai su
 depuis que, dès ce moment, il estimait que sa place
 à n'était plus dans une maison qui n'était plus ce qu'il
 avait espéré qu'elle serait et qui prenait l'allure d'une
@@ -316,7 +323,7 @@ répondit que c'était tout réfléchi, qu'il ne reviendrait
 pas sur sa résolution, et il partit.
 Votre Conseil d'administration s'est trouvé unanime
 partager mon sentiment. Nous avons fait ce que nous
-avons pour l'empêcher de nous quitter. Il était libre de
+avons pu pour l'empêcher de nous quitter. Il était libre de
 partir, il est parti, et il s'est jeté, en toute indépendance,
 
 neuvième cahier de la deuxième série

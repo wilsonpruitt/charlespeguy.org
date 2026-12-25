@@ -5,7 +5,7 @@ lang: fr
 title: Les Milliet. V. Jours heureux
 author: paul-milliet
 isAvertissement: false
-wordCount: 31231
+wordCount: 31709
 ---
 de périodique paraissant tous les deux dimanches
 Fer.8, rue de la Sorbonne, au rez-de-chaussée
@@ -24,9 +24,12 @@ les simples lettres nous laissent voir les plus intimes
 pensées, peut-être le lecteur la suivra-t-il avec plus
 
 d'intérêt, lorsque bientôt il la retrouvera méléeàde
+tragiques événements.
 
 Déjà lors de notre premier séjour à Genève,
 M. Müiet 8 était lié d'amitié avec M. Reynaud, mix
+
+horloger-bijoutier.
 
 +208 A (1) Il lui confia d'assez grosses sommes qui se trouvérent: bien "2
 SATA DRprumises, quand son ami vint à mourir. M. Reynaud étaitun
@@ -60,6 +63,7 @@ mate et d'un seul ton, offraient ces plans simples, sur
 lesquels la lumière s'étale largement, et qui donnent
 tant de grandeur aux beaux portraits du Titien. Ses
 yeux très doux, sa physionomie calme exprimaient la
+bonté.
 Alix, toute petite, vive, aimable, gaie, moqueuse,
 avait, à défaut d'une grande beauté, le charme de ses
 : dix-huit ans. Les jeunes gens se rencontrèrent, se plurent
@@ -69,6 +73,8 @@ longtemps qu'il est d'usage en Suisse, et le mariage fut
 fixé à l'année suivante.
 M. Milliet célébra cet événement sur l'album d'Alix.
 
+CINQ FÉVRIER 1860
+
 Je me l'étais promis, je ne voulais écrire
 Sur ton gentil album rien que des vers joyeux;
 Chacun d'eux devait faire éclore ton sourire
@@ -76,7 +82,7 @@ Et d'un éclair charmant illuminer tes yeux.
 Et cependant, hélas! voilà que je soupire! à
 C'est le jour du départ, c'est l'heure des adieux!
 C'est l'instant où l'on pleure, où le cœur se déchire.
-Ton frère bien-aimé s'en sous d'autres cieux.
+Ton frère bien-aimé s'en va sous d'autres cieux.
 Vous quittez tour à tour le doux nid de famille,
 O nos oiseaux chéris! le fils... et puis la fille.
 Tristes, nous vous suivons avec les yeux du cœur.
@@ -106,6 +112,7 @@ On y respire un air plein de fades sueurs.
 La femme y jette en vain les parfums de sa grâce,
 : Cet arome divin, blanc nuage, s'efface
 Et se perd, englobé dans d'immondes vapeurs.
+Par un jour de pluie, juillet
 Alix à son père (aux bains de Saint-Gervais):
 à.… Nous avons commencé, Suzanne et moi, nos leçons de
 chant avec M. Servais, un vieux monsieur, le plus original à
@@ -117,7 +124,7 @@ Ensuite, comme ma langue se retroussait toujours, il me la
 fait renfoncer avec une petite cuillère. Il regardait dans ma:
 bouche pour voir la manière dont je plaçais cette malheureuse langue, quand tout à coup je vois Suzanne étouffer de
 rire. C'est que nous venions de sucer un bâton de réglisse
-et que j'avais la langue toute noire. IL a croire que
+et que j'avais la langue toute noire. IL a dû croire que
 j'avais Le choléra. Selon mon professeur, j'ai de l'oreille et
 une toute petite voix, mais qui peut devenir agréable pour:
 chanter dans un salon. Ce M. Servais enseigne très bien, il,
@@ -129,6 +136,7 @@ souhaite que ce soit bientôt, car, moi qui vais te quitter, je
 voudrais ne perdre mon père chéri que le moins possible
 : jusque là. Comme tu ne t'amuses guère, je suis bien sûre
 que tu nous reviendras aussitôt que le médecin te le per- à
+mettra.
 Nous avons annoncé mon mariage à madame Hanauer,
 qui nous a débité de petites phrases remplies d'étonne- “4
 
@@ -159,7 +167,7 @@ Aujourd'hui jeune fille, et demain jeune femme... JET
 PULL Je la verrai partir! On lui dira: Madame!
 Oh, le triste moment! Quel vide en la maison!
 Une jeune fille élevée dans un milieu littéraire et
-artistique se trouver transplantée chez des fabricants
+artistique va se trouver transplantée chez des fabricants
 - de bijouterie, dont les occupations et les préoccupations
 - sont uniquement celles de leur industrie et de leur
 
@@ -191,15 +199,17 @@ avons commencé, avec Suzanne et son mari, une petite
 bourse de jeu, pour aller tous quatre voir le bal de l'Opéra:
 cet hiver.
 
-Henri a avec ses parents une grande explication à
+Henri a eu avec ses parents une grande explication à
 laquelle je n'ai pas assisté. Ils nous accusaient de faire des
-cérémonies avec eux! Je crois que nous aurions leur
-renvoyer cette accusation. Enfin, il y a raccommodement
+cérémonies avec eux! Je crois que nous aurions pu leur
+renvoyer cette accusation. Enfin, il y a eu raccommodement
 complet, serrements de mains, embrassade. Tu ne peux pas
 timaginer toutes les gâteries de tante Rosalie; depuis
 quinze jours, tous les matins, elle m'a apporté mon déjeuner
 
-à à dans mon lit. J'ai beau me récrier, comme au fond cela
+dune.
+
+à à dans mon lit. J'ai eu beau me récrier, comme au fond cela
 
 ne m'était pas désagréable, j'ai fini par me laisser faire.
 
@@ -218,7 +228,7 @@ M. Payen, et Henri s'occupe de placer le reste. N'est-ce pas
 singulier d'avoir tant d'argent et de n'avoir pas le sou? J'ai
 reçu le manteau de soie dont tu me fais cadeau. Hier j'ai
 travaillé au magasin. Tant qu'il ne s'agit pas de grands
-calculs, cela bien. Par moments, je me sens des besoins
+calculs, cela va bien. Par moments, je me sens des besoins
 d'embrasser mon père chéri et toi, ma Bonti. Comme je me
 
 5 dédommagerai au printemps! Le jour de l'an prochain sera
@@ -283,7 +293,11 @@ que cela s'efface et j'y parviens un peu. Je crois, chère mère,
 
 qu'il est impossible à un homme d'être plus heureux que Re.
 
-.… Nous n'étions pas encore allés au spectacle. Samedi
+moi.
+
+à. Alix à sa mère à .…
+
+Nous n'étions pas encore allés au spectacle. Samedi
 
 dernier on nous apporte deux billets pour Haydée. Tu
 
@@ -291,7 +305,7 @@ comprends si j'ai été contente! J'ai donc entendu Roger, ne
 
 qui chante admirablement, mais en faisant beaucoup trop:
 
-de grimaces; et j'ai son bras de bois qui, à dire vrai,
+de grimaces; et j'ai vu son bras de bois qui, à dire vrai,
 
 m'a causé autant d'admiration que sa voix. C'est un chef-
 
@@ -305,7 +319,7 @@ M.Payen t'a beaucoup exagéré mes talents commerciaux.
 SES J'ai seulement prêté mes oreilles pour essayer des boucles;
 
 LE on m'a enfoncé là-dedans des tiges grosses comme le petit
-doigt; j'en ai les oreilles cramoisies pendant le reste de
+doigt; j'en ai eu les oreilles cramoisies pendant le reste de
 
 É la journée. Enfin nous avons fait quelques affaires et nous
 
@@ -349,6 +363,8 @@ avoir 20 ans, tu n'es plus une petite fille; il ne faut pas
 
 toujours douter de toi comme tu le fais. C'est ta mère qui
 
+te le dit, tu as de l'intelligence, des moyens, mais si tu
+
 crois toujours n'être qu'une petite sotte, tu finiras par le
 faire croire aux autres. Commence par t'apprécier, et les
 autres apprécieront. Je suis sûre que ton bon Henri est de
@@ -385,7 +401,7 @@ caisse. Discours, toasts, chansons, chœurs de la section de
 chant, récitations comiques se sont succédé sans interruption. La Symphonie enfantine a été exécutée avec le plus
 grand succès par l'orchestre bellétrien. Rœbhrich dirigeait.
 MM. Bétant, Longchamp et Decrue étaient venus, et ce
-dernier nous a une très jolie chanson de Juste Olivier,
+dernier nous a lu une très jolie chanson de Juste Olivier,
 sur l'air de la Dame Blanche et dont voici le refrain:;
 « Prenez garde, le vieux professeur vous regarde! » Sa voix
 d'ogre eût fait peur aux petits enfants.:
@@ -395,8 +411,10 @@ consiste dans l'emploi en peinture des dissonances et de leur résolution. me
 J'étais chargé du discours aux professeurs, et comme je
 ne suis pas orateur, je l'avais écrit, ce qui me permet de
 tenvoyer ce chef-d'œuvre académique, tout bourré de fines
+allusions :
+« Messieurs, «
 
-« Je voudrais remercier messieurs les professeurs qui ont
+Je voudrais remercier messieurs les professeurs qui ont
 bien voulu oublier un instant des occupations plus graves,
 pour venir se mêler à notre jeunesse et à notre gaieté.
 Cette marque de bienveillance nous prouve une fois de plus
@@ -463,11 +481,12 @@ DS: une cabale catholique contre About qui est protestant. On
 
 a été chez lui faire un charivari infernal; enfin les caba
 leurs ont fort mal agi.:
-Comment M. Lugardon? Le pauvre homme, je serais
+Comment va M. Lugardon? Le pauvre homme, je serais
 _bien fâchée d'apprendre qu'il est toujours malade.
 ne. M. Payen t'a décidément en admiration. Son plus grand
 bonheur, dit-il, aurait été d'avoir un fils comme toi
-:.… Je te plans, ma chère fille, de n'avoir pour.te rensei-
+Genève. :.…
+Je te plans, ma chère fille, de n'avoir pour.te rensei-
 à gner que l'immense, l'imposant, l'officiel, limpérial, mais
 peu véridique Moniteur. Pauvres Parisiens! On ne leu.
 dit que ce qu'on veut qu'ils sachent, et ils tiennent des
@@ -499,7 +518,9 @@ que c'est que l'absence, il faut l'avoir éprouvé. Pourquoi
 
 avez-vous toujours été si bons, si indulgents? Je vous
 
-regretterais moins. Si je n'ai pas toujours vous exprimer toute mon affection, vous savez bien que c'est maladresse ou timidité seulement. Enfin, nous allons passer le
+regretterais moins. Si je n'ai pas toujours su
+
+vous exprimer toute mon affection, vous savez bien que c'est maladresse ou timidité seulement. Enfin, nous allons passer le
 
 jour de l'an avec Henri bien gentiment, j'en suis sûre. Il
 
@@ -533,6 +554,7 @@ peu ma privation? Puis enfin nous avons l'avenir devant
 nous, et j'espère un jour réunir autour de nous tous nos
 
 enfants, sans compter les petits enfants que vous nous
+promettez !
 Ce que je vous souhaite, chers enfants, c'est d'être toujours l'un pour l'autre ce que vous avez été jusqu'à présent.
 Aimez-vous et soyez toujours bien unis, c'est le meilleur
 moyen d'être heureux, et de supporter l'adversité quand
@@ -542,6 +564,7 @@ de vous. Henri lui a fait une impression très favorable;
 il me dit que plus il le voit, plus il l'apprécie et le trouve
 bon garçon. La manière dont vous êtes ensemble lui a fait;
 aussi très grand plaisir.
+Paul à Alix
 Chère sœur,
 
 Nous venons de recevoir votre inépuisable caisse, et tu
@@ -554,8 +577,9 @@ pauvre homme est bien malade et garde le lit. Il te chargera
 d'aller de sa part chez M. Ingres, ce qui ne sera pas désagréable pour toi, et de lui demander une esquisse dont
 
 - M. Lugardon lui a fait autrefois cadeau, et qu'il voudrait
+recopier. .…
 
-.… Je vous souhaite de faire beaucoup d'économies, il est
+Je vous souhaite de faire beaucoup d'économies, il est
 temps d'y songer après toutes vos folies, dont je ne me
 plains pas du tout, je vous l'assure. Adieu, chère sœur,
 pense de temps en temps à ton grognon de frère.
@@ -578,7 +602,7 @@ Loffrix; car le bon génie c'est toi, et la poupée c'est ta
 
 petite sœur, dont le cœur n'est pourtant pas de bois, car il
 
-.
+- taime tendrement. .
 
 M. F. Milliet à sa fille Alix
 
@@ -654,6 +678,7 @@ voulant m'influencer en rien, ne m'en ouvre pas la bouche.
 donnerait du courage; mais me mettre à une chose qui me.
 déplaît tant, si cela lui est égal? eh bien non! Parle-moi
 de cela, grende-moi, raisonne-moi, cela me fera du bien. Il
+y a si longtemps que tu ne l'as pas fait. As-tu pensé le
 qu'il y avait quatre mois que nous sommes mariés?:.
 Fernand à sa mère; PRE
 ;. Je viens d'avoir une affaire avec un de mes collègues;
@@ -670,6 +695,8 @@ car la discussion avait bien peu d'importance.
 Je voudrais bien que mon oncle revint. Je me sens très
 isolé maintenant, et la vie de garnison en Afrique est
 insupportable. J'appelle de tous mes vœux une guerre
+
+quelconque.
 
 Alix Payen à sa mère
 
@@ -691,13 +718,14 @@ autrefois; si mademoiselle Jalouse me le permet. Nous
 ferons aussi de fameuses parties ensemble. Ce sera un bon
 moment pour moi et je voudrais en être déjà plus près.
 
-M. Payen avait l'idée d'envoyer à l'exposition
+M. Payen avait eu l'idée d'envoyer à l'exposition
 universelle de Londres un grand cadre en filigrane et
 émaux formé des écussons des principales nations du
 monde, reliés par des ornements. Au centre une grande
 plaque en émaux cloisonnés représentait la distribution des récompenses. Alix écrivait à ce sujet, le
+février 1862 : .…
 
-.… M. Payen m'a emmenée l'autre jour à Romainville où
+M. Payen m'a emmenée l'autre jour à Romainville où
 
 l'on passe au feu la fameuse plaque. Nous sommes arrivés
 regarde maintenant comme réussie, bien qu'elle doive
@@ -714,14 +742,14 @@ de cette plaque réussie enfin, et dont ils rappelaient toutes:
 les mésaventures, tous les accidents. Tu t'imagines aussi
 le bonheur de mon beau-père.
 
-Paul doit aller à ses leçons de gymnastique, comme on
+Paul doit aller à ses leçons de gymnastique, comme on va
 à un enterrement, mais j'espère que cela lui fera du bien.
 Madame S... l'a trouvé très maigre et très pâle. Mon oncle
 voudrait bien le voir élargir un peu des épaules.
 
 Ce matin Henri avait à faire une longue course, il m'a
 emmenée avec lui; en passant, nous avons visité l'église
-Saint-Sulpice, où j'ai des peintures de Delacroix si
+Saint-Sulpice, où j'ai vu des peintures de Delacroix si
 étranges que, sans la signature, j'aurais trouvé cela atroce. (1):
 Plus loin, nous avons rencontré des soldats et, comme la
 musique jouait, nous nous sommes mis, comme deux
@@ -733,6 +761,7 @@ retour qu'à trois heures, aussi nous a-t-on fait une mine un
 
 peu raide, et madame Payen a déclaré que, lorsqu'elle aurait
 des courses pressées à faire, elle ne nous enverrait jamais
+ensemble.
 
 Alix Payen à son père
 
@@ -780,7 +809,7 @@ Quand je dis dans six semaines, cela m'a l'air plus près.
 
 Henri est gentil au possible. Je ne lui parle que de ce
 moment-là, et le pauvre garçon m'écoute avec patience, lui
-qui rester tout seul. Quel bonheur quand, à mon tour,
+qui va rester tout seul. Quel bonheur quand, à mon tour,
 j'irai l'attendre à la gare!
 Sais-tu, chère mère, que je vais bientôt avoir vingt ans,
 et qu'il y aura bientôt un an que je connais mon Henri!
@@ -821,6 +850,7 @@ Cela me faisait pitié, et pourtant la pauvre fille s'apercevait
 si peu qu'on se moquait d'elle, elle semblait si fière, si heureuse, qu'on ne pouvait s'empêcher de rire.
 
 Hier nous avons fait une gentille promenade au moulin
+où l'on mange de la galette. Il y a longtemps
 que je n'avais si bien respiré du bon air et tant sauté et
 couru. Henri et Léon (son frère) ont joué à saute-mouton; il
 faisait un peu de vent, enfin c'était charmant.
@@ -845,6 +875,7 @@ aime et vous embrasse.
 
 Après un charmant séjour à Genève, Alix revint à
 Paris accompagnée de son mari et de son frère Paul.
+Elle écrivit :
 
 Nous voici rentrés dans nos pénates après un excellent
 voyage. À peine arrivé, Paul a visité le Musée, et s'est
@@ -865,7 +896,7 @@ bijoux vraiment sauvages, entre autres des colliers très
 riches, avec vingt-cinq rangs de chaînes.
 
 M. Payen est désolé. Sa place à l'exposition de Londres
-est trop petite; il a mettre son cadre en biais. Il croit
+est trop petite; il a dû mettre son cadre en biais. Il croit
 à de la malveillance de la part des administrateurs. D'autres exposants sont trop au large.
 
 Alix à sa mère
@@ -877,7 +908,9 @@ Henri organise une fête pour cet anniversaire. C'est une
 surprise, mais dont je suis très au courant. Nous serons
 dix ou douze personnes et nous irons visiter Fontainebleau, château et forêt.
 
-.… Figure-toi que j'ai l'empereur; cela m'a fait une
+.… Figure-toi que j'ai vu l'empereur; cela m'a fait une
+
+vilaine impression.
 
 Pendant que Paul se préparait chez M. Fleury à
 l'examen du baccalauréat es lettres, ses parents étaient
@@ -890,6 +923,7 @@ Guelma, charmante ville, mais où l'on voit très peu de
 Français. C'est mon oncle qui, de Bône, les commande.
 Fernand me parle d'une chose qui fera grand plaisir à mon:
 père. Il est porté pour être envoyé à Saumur. Il serait heureux de vous voir bientôt, mais il craint d'avoir beaucoup:
+à travailler.
 
 (1) Ménage sociétaire fondé par des phalanstériens dans la forêt
 de Rembouillet.
@@ -904,6 +938,7 @@ Sorbonne. M. Fleury veut persuader à Paul de ne se présenter à l'examen qu'ap
 cela soit nécessaire. Paul est décidé à se risquer. Le pauvre
 garçon doit être bien inquiet, bien tourmenté, et papa et
 : toi aussi. Je souhaite qu'il soit débarrassé une bonne fois
+de ce tourment, il a si grande envie de faire de la peinture.
 Mon gros vous embrasse, et tous deux nous nous jetons au
 cou de la Colonie entière.
 Alix étant allée pendant l'été avec sa mère visiter la
@@ -922,6 +957,8 @@ qu'entre deux entrechats il la sortit de sa boîte à violon...
 Alix à sa mère
 .…… On commence à parler des revues pour les théâtres. IL
 est expressément défendu de faire la moindre allusion aux à
+
+ere
 
 Misérables. Tous les Charivaris et journaux pour rire font
 
@@ -964,6 +1001,8 @@ critiquant, gourmandant ma paresse et celle des autres, de
 
 façon à mériter le surnom de Lord Bougon, décerné par
 
+Gallois.
+
 Ta mère a dit vrai en t'écrivant que je passais tout mon
 
 temps dans la mansarde que j'appelle pompeusement mon
@@ -994,7 +1033,9 @@ Ainsi, l'enfant de mes veilles!. étouffé au berceau!
 C'est bien douloureux! comme dit la romance. Ainsi, plus
 de mille vers de douze pieds chaque, bonne mesure... bons
 
-La peinture ne guère mieux. Je prends pourtant des
+à jeter au panier! Enfer!
+
+La peinture ne va guère mieux. Je prends pourtant des
 leçons du jeune Albert Lugardon, une fois par semaine.
 Hélas, j'ai bien peur, après avoir jeté ma lyre au lac, d'en
 être réduit à briser mes pinceaux... Une ressource me
@@ -1032,14 +1073,14 @@ De la prison. — Au fait, c'est votre affaire. RAR
 . Envolez-vous! ‘EE
 Alix à sa mère
 L'inauguration du Boulevard (de Sébastopol) ressemblait
-à toutes les fêtes. Nous avons très bien le cortège de nos
+à toutes les fêtes. Nous avons très bien vu le cortège de nos
 fenêtres. Une chose m'a beaucoup plu, c'est un bataillon de
 vieux soldats du premier Empire. Tu penses qu'il n'est pas
 nombreux. C'était vraiment touchant de voir toutes ces
 vieilles têtes blanches. Chaque soldat portait son ancien
 uniforme et il n'y en avait pas deux pareils. Ce qui n'emme suis demandé si je ne m'étais pas trompé dans mon jugement.
 J'ai relu le drame, et il m'a paru démodé; mais ce n'est peut-être
-qu'une impression personnelle.
+là qu'une impression personnelle.
 (x) Voir annexe du présent chapitre.
 
 pêche pas que ces costumes-là étaient bien beaux. En avant,
@@ -1049,7 +1090,7 @@ tambours, mais leur battement avait lui-même un air triste et
 vieux; pourtant, au milieu des gardes nationaux, ils avaient
 encore un air plus martial que nos bourgeois déguisés.
 Chère Bonti, écoute bien. Mon fâtre, prête les oreilles:
-j'ai hier la pièce d'Émile Augier: Le Fils de Giboyer!!!
+j'ai vu hier la pièce d'Émile Augier: Le Fils de Giboyer!!!
 J'en ai rêvé cette nuit, et ce matin j'en suis encore éblouie,
 pétrifiée, tentée d'applaudir encore. Vous ne pouvez rien
 imaginer de plus beau ni de plus fort. Il tape sur les
@@ -1066,7 +1107,7 @@ avoir un cœur de pierre si je n'avais pas pleuré. Et à la fin
 il y a un baiser qui, à lui tout seul, est un chef-d'œuvre. A
 la lecture on n'en peut juger. C'est un grand succès. Je
 voudrais que Paul vit jouer cela. Voilà de vrais comédiens!
-Nous n'avons que des places debout, et pourtant nous
+Nous n'avons eu que des places debout, et pourtant nous
 étions arrivés de bonne heure; n'importe! on ne faisait pas
 attention à la fatigue. Henri se répète tout bas quelques
 phrases qui expriment si bien une pensée: « La gaieté est
@@ -1075,8 +1116,9 @@ niveau. Ce grand mot ne peut avoir qu'un sens: à chacun
 selon ses œuvres. » « La pire des utopies est celle qui
 veut faire rebrousser chemin à l'humanité. Les fleuves ne
 se trompent pas, et ils submergent les fous qui veulent les
+arrêter.
 Alix à sa mére
-M. et madame Payen sont revenus de Londres et l'on
+M. et madame Payen sont revenus de Londres et l'on va
 à commencer l'inventaire annuel, ce qui n'est pas très «
 
 amusant. C'est un moment de presse où toute la maison est
@@ -1100,7 +1142,7 @@ on n'a pas de détails sur la prise de Puebla. La dépêche qui
 annonçait cette victoire ne parlait pas d'un grand combat.
 Alix à sa mère
 Henri m'a menée chez le dentiste, mais hélas! malgré ses
-exhortations, malgré mes souffrances, je n'ai surmonter
+exhortations, malgré mes souffrances, je n'ai pu surmonter
 ma frayeur, et je suis revenue comme j'étais allée, sauf que
 j'avais les nerfs très agacés. Je prévois qu'il faudra retourner
 dans quelques jours; j'espère être plus courageuse. (2)
@@ -1146,10 +1188,13 @@ Chansons politiques. — 1852-1854. — Un volume manuscrit. ITA
 Chansonnier impérial pour Van de grâce 1853. — Bruxelles et
 Rimes intimes, publiées par son fils. — Paris, La Plume, 1994. RES
 Fol Amour, drame ique en trois actes, tiré de Henri Heine, 1862,
+manuscrit.
 Sigismond ou la Vie est un songe, opéra en trois actes, tiré de ET
+Calderon, manuscrit.
 La Tempéte, opéra en trois actes et un prologue. HAE
 Almanzor et Zuleima, en trois actes, d'après Henri Heine.:
 Le Geôlier de soi-même, comédie en quatre actes en vers, d'après
+FRE Calderon, 1869, manuscrit.
 Le Triomphe d'Amour, légende dramatique en deux actes en vers,
 Re. traduit de Giuseppe Giacosa. — Le Mans, Lebrault, 1882
 Laure d'Arona, feuilleton du Publieateur, 1879. ARE Fe.
@@ -1175,8 +1220,9 @@ Pendant que j'y pense, apporte-moi l'histoire de France
 ; de Lavallée. Je te quitte, chère mère, j'ai un discours latin
 à faire. Je voudrais bien pourtant aller au Musée. Je vous
 embrasse tous, venez vite.
+Versailles, juin 1862. .…
 
-.… Les inscriptions se font du 15 au 25 juillet, et les
+Les inscriptions se font du 15 au 25 juillet, et les
 examens commencent le 1° août; tu vois qu'il n'y a pas de
 temps à perdre. Je suis encore bien loin d'être prêt, pour
 toute la partie orale surtout. M. Fleury me fait revoir toute
@@ -1219,6 +1265,7 @@ et de musiciens qui jouent des valses, tant de disparates
 qu'on se croirait chez des sauvages. Il serait pourtant
 facile aujourd'hui d'organiser de belles cérémonies; mais
 on oublie complètement le grand principe: l'unité
+d'impression.
 
 Mon discours latin m'appelle, je te quitte, chère mère.
 
@@ -1232,12 +1279,14 @@ poésie, je ne peux me résoudre à me présenter sans rien,
 - et j'ai bien envie de me faire suspendre pour cause d'incapacité. Balavoine m'assure que l'homme ne devrait rien
 écrire avant vingt-six ans (époque à laquelle il aura fini
 ses études de théologie et où il compte se venger d'un long
+silence…..).
 
 Je tenverrai ma poésie et tu m'en feras une critique
 sévère. Je me réjouis de ton retour; nous pourrons, notre
 grand poème achevé, (1) entamer une étude sur les comiques
-anciens et modernes. Relis la scène de l'acte du Cordage, relis-la en latin, compare avec le fameux Châteaux
+anciens et modernes. Relis la scène II de l'acte IV du Cordage, relis-la en latin, compare avec le fameux Châteaux
 peut supporter une aussi mauvaise imitation d'une œuvre
+pareille.
 
 (1) Je crois me souvenir que dans le premier chant de cette
 œuvre gigantesque l'action devait se passer avant la Création
@@ -1245,11 +1294,12 @@ du Monde.
 
 Je sors d'une réunion convoquée par l'avocat Radcliffe,
 écossais. C'est un croyant qui veut faire partager aux autres
-la paix de Jésus-Christ. J'ai à Genève, dans la ville où
+la paix de Jésus-Christ. J'ai vu à Genève, dans la ville où
 lon se moque de tout, des jeunes gens se lever en pleine -
 assemblée pour dire qu'ils avaient été touchés, et pour
 inviter leurs compagnons à la foi. Il faut avoir de l'orgueil,
 comme j'en ai, pour ne pas les avoir imités.
+Nicole à Paul
 É.… Pour me remettre à ma poésie, j'attends un repos complet, une large perspective de fantaisie. L'homme littéraire
 est en moi dans un bien triste état. Les sciences me ruinent.
 Ah! cher ami, la science avilit les hommes jusqu'à s'en:
@@ -1295,8 +1345,9 @@ rien et que le salut est un don purement gratuit. On s'imagine qu'il faut des ef
 pardon. Voici comme Radcliffe répondait: « Si j'allais vers
 un condamné à mort lui porter la lettre de grâce, et s'il me
 . répondait: « j'essayerai ne le trouveriez-vous pas un
+insensé ? » .…
 
-.… Les leçons achèvent de me tuer. Il faut de l'ordre, du
+Les leçons achèvent de me tuer. Il faut de l'ordre, du
 positivisme. Tout ce que je peux faire pour conserver mon
 individualité, c'est de ne jamais fixer le prix d'avance et
 de ne point compter le nombre des cachets. Je te prie,
@@ -1308,6 +1359,7 @@ ladmirer, mon inquiétude est là, elle dit: « Qu'est-ce que
 tu éprouves, qu'est-ce que tu sens? Quelle idée te fais-tu? »
 En s'écoutant ainsi on est incapable de rien sentir. Sérieu- à
 sement cette lutte est très pénible. Dis-moi quelque chose
+là-dessus.
 Quant à Belles-Lettres, j'ai voulu parler l'autre jour de
 Profils et Grimaces, mais je les ai ennuyés. A propos, ce
 Vacquerie m'a frappé comme imitation extraordinaire. Im- -
@@ -1339,10 +1391,14 @@ dans le « Pantologue ». Ce sera sur le plan de Vinet, trois
 parties: Enfance, Adolescence, Age mür. Je suis embarrassé pour l'art dramatique de l'âge mür.
 
 Adieu, mon cher ami, écris-moi bientôt, envoie-moi des
+consolations.
+
+Nicole à Paul
+Cher ami,
 
 J'ai fini mes examens depuis vendredi: Admis tout court.
 Mais que veux-tu? J'ai été coulé sur les chélidonés, n'ayant
-que leur carapace était de l'os et ayant dit que c'était de
+su que leur carapace était de l'os et ayant dit que c'était de
 l'écaille. Je commence déjà à m'en consoler, et laissant le
 passé derrière moi, je me demande avec une certaine
 inquiétude ce que je vais faire de ces trois mois de chaleur.
@@ -1359,6 +1415,7 @@ les tuiles brûülantes de ma mansarde. Je suis avec cela tellement aplati que, 
 passent par la tête, je répondrai une autre fois à ta bonne
 lettre. Arrivant au milieu des repassages, elle m'a aidé et
 soutenu dans bien des moments d'astronomie..
+août.
 
 Je reprends une semaine après. J'ai passé quelques jours
 aux Voirons; j'ai vécu de la vie simple des montagnards,
@@ -1376,9 +1433,9 @@ agréable, je me débats de toutes mes forces contre cette
 idée. Je m'observe, et quand je suis devant un beau tableau,
 une belle poésie, ou à écouter de la musique, s'il m'arrive
 de sentir quelque chose, vite l'observateur est là, qui prend
-note, qui est tout joyeux, et pendant ce temps les impres-
+note, qui est tout joyeux, et pendant ce temps les impressions s'effacent. .…
 
-.… J'aime beaucoup l'histoire, que tu n'aimes pas, (1) et
+J'aime beaucoup l'histoire, que tu n'aimes pas, (1) et
 je veux rendre mon goût plus concevable à tes yeux, en
 transcrivant un passage d'Augustin Thierry; tu m'en diras
 des nouvelles. Un roi saxon, pressé par un missionnaire
@@ -1390,7 +1447,7 @@ parfois les jours d'hiver, lorsque tu es assis à table avec les
 (1) Ce que je n'aimais pas dans lhistoire c'était le manque de
 -certitude, mais aussi et surtout l'obligation où j'étais de graver
 dans ma mémoire rebelle les longues listes de noms et de dates
-que l'on demande dans les examens J'ai depuis l'histoire se
+que l'on demande dans les examens J'ai vu depuis l'histoire se
 faire sous mes yeux, et j'ai reconnu qu'aucun roman, aucun poème
 
 ; ne légale en intérêt. à
@@ -1406,28 +1463,35 @@ Jui en un clin d'œil, et de l'hiver il repasse dans l'hiver. Telle
 d'un moment comparé à la longueur du temps qui la précède et qui la suit. Ce temps est ténébreux et incommode
 pour nous; il nous tourmente par l'impossibilité de le connaître; si donc la nouvelle doctrine peut nous apprendre
 quelque chose d'un peu certain, elle mérite que nous la
+suivions. »
 N'estu pas converti? (1)
 
 Balavoine, que j'ai rencontré, t'engage beaucoup à essayer
 l'examen d'août, et ne doute pas de ta réussite, Je prie Dieu
 qu'il t'aide dans l'épreuve qui s'approche.
 
+Adieu, cher ami.
+
 A l'époque où nous sommes arrivés, Marc Doret était
 simple étudiant en théologie, et il ne sera pas, je crois,
 sans intérêt de trouver ici les impressions d'un jeune
 
 à protestant qui, pour la première fois, se risque à lire
+Musset.
 
-Vif sentiment des beautés poétiques, franchise, sincérité enjouée, liberté d'esprit qui jusqu'au doute sur
+Vif sentiment des beautés poétiques, franchise, sincérité enjouée, liberté d'esprit qui va jusqu'au doute sur
 l'existence de l'âme, pureté naturelle et simple de la
 pensée, tout cela est bien loin du ton de fausse humi-
 
 (1) Je n'ai pas été converti, parce que la « nouvelle doctrine » ne?
 m'a rien appris de certain sur une seconde vie. La salle que j'ai
 traversée était pleine d'hommes pervers qui se battaient, ivres de
+fureur.
 
 lité, de dépendance servile et de louche sévérité morale
 qu'on observe trop souvent chez nos séminaristes.
+Marc Doret à Paul
+Cher ami, :
 
 J'entame donc une épiître à toi adressée et je prie les neuf
 sœurs de m'aider à en venir à bout. Les travaux d'examen;
@@ -1437,14 +1501,15 @@ qui veut que l'on fasse aux autres ce que, etc.., puis le
 plaisir de blaguer un peu avec toi, l'espoir de te distraire
 un moment, les instances de Nicole, le manque d'excuse,
 voilà je pense suflisamment de raisons pour réagir contre
+la réaction.
 
 Tu sauras donc que c'est un Maître ès-arts qui t'écril.
 Franchement ce n'est pas quelque chose de fameux qu'un
 Maître ès-arts. Moi qui suis à même de juger le fait, je,
-déclare qu'un Maître ès-arts perd beaucoup à être de
+déclare qu'un Maître ès-arts perd beaucoup à être vu de
 près; mais la gloire, que veux-tu, sera toujours la gloire.
 
-Je suis sûr que le soleil serait très laid, de tout près, et -
+Je suis sûr que le soleil serait très laid, vu de tout près, et -
 cette réflexion me console. Puisses-tu sentir ces choses
 comme moi, c'est-à-dire puisses-tu avoir aussi bonne
 É chance que moi, à tes prochains examens. Car en second
@@ -1466,7 +1531,7 @@ a ses plaines, à la condition de marquer moi-même la mesure,
 Cet Alfred de Musset est un drôle de corps. Il est curieux
 d'entendre ce pauvre homme, au beau milieu de ses débauches, soupirer après la pureté. On voit qu'il aime l'innocence, il est à même d'en comprendre le prix. L'on s'étonne
 que ce contraste ne l'amène pas plus souvent au désespoir.
-Connais-tu la Coupe et les lèvres? (1) Il y a un nommé
+Connais-tu la Coupe et les lèvres? (1) Il y a là un nommé
 Franck, mauvais sujet, dont le bon cœur perce parfois, et
 qui me semble représenter assez bien l'auteur. Si jamais
 cette espèce‘ de tragédie te tombe entre les mains, je te
@@ -1476,8 +1541,9 @@ est singulier et frappant. Il ne l'est pas moins entre le livre
 entier des Premières Poésies et « Le Saule seul morceau
 convenable qu'elles renferment. Tu le connais sans doute;:
 si tu ne le connais pas, lis-le, et tu feras comme moi, tu le
+souvent. .…
 
-.… Je t'avoue que ce n'est pas sans regret que je quitte
+Je t'avoue que ce n'est pas sans regret que je quitte
 l'Académie, où nous avons vécu ensemble. Je crois bien
 que ces deux dernières années resteront les plus belles de
 notre carrière d'études. Je l'ai pressenti bien des fois,
@@ -1488,6 +1554,7 @@ heureusement on a des amis qui respirent la poésie et les
 arts, et qui vous tirent du bourbier.
 
 Néanmoins je puis déclarer que rien dans les sciences, à
+mon vu et su, ne s'oppose à l'existence d'un Dieu; de :
 l'âme, c'est autre chose, mais d'un Dieu, non. Aussi je
 comprends les matérialistes, mais non les athées.
 
@@ -1497,7 +1564,7 @@ Puisque je t'ai parlé de moi comme un gros égoïste, parlemoi de toi pendant q
 
 Adieu, cher ami, reçois mes vœux sincères pour ta réussite, et mes amitiés de bon Bellétrien.
 
-(1) Je n'avais pas Musset, considéré à Genève comme un
+(1) Je n'avais pas lu Musset, considéré à Genève comme un
 
 auteur très dangereux pour la jeunesse.
 
@@ -1528,6 +1595,7 @@ les questions de telle façon qu'ils ont l'air d'avoir pour but
 de troubler les candidats. Ce que je viens de voir m'a ôté le
 peu d'espérance qui me restait encore. Je ne compte aucu-
 (x) Était-ce un pressentiment? N'était-ce pas plutôt la délivrance
+souci ?
 (2) J'avais promis à mes parents de ne reprendre mes études
 de peinture qu'après avoir obtenu le grade de bachelier.!
 
@@ -1537,11 +1605,11 @@ nement sur la réussite pour cette fois, mais ‘cela ne me
 4 reste je n'étais pas le seul à les suivre avec émotion. Le
 il publie nombreux était composé principalement de parents
 ou amis qui attendaient avec anxiété le résultat de chaque
-épreuve. Ceux que j'ai vus étaient très forts; ils ont
-; presque tous la note assez bien; or, pour l'obtenir, il faut
+épreuve. Ceux que j'ai vus étaient très forts; ils ont eu ;
+presque tous la note assez bien; or, pour l'obtenir, il faut
 avoir cinq boules blanches sans aucune noire. Le dernier
 candidat a hésité sur quelques points, pourtant il a été
-admis, et personne n'a retenir un soupir de soulagement.
+admis, et personne n'a pu retenir un soupir de soulagement.
 Je me représentais la joie de l'heureux jeune homme; j'aurais bien voulu être à sa place.
 Les examinateurs ne s'en tiennent pas du tout au programme; ils ne cherchent qu'une chose: faire de l'esprit,
 ? souvent aux dépens de leur victime. Autre désavantage
@@ -1550,13 +1618,14 @@ comparaison avec les Genevois, mais ces Parisiens ont une
 présence d'esprit incroyable; ils savent admirablement se
 - retourner et se tirer d'un mauvais pas. Je tassure que
 jamais représentation dramatique ne m'a si vivement
+intéressé.
 Je suis content d'apprendre que tu viendras avec papa
 À passer quelques jours à Paris pendant mon examen;
 cela me fera du bien de vous sentir tous près de moi; il
 me semble que cela me soutiendra. Je tâche de me bien
 persuader que je ne réussirai pas, afin de diminuer, autant
 que possible, l'ennui d'un insuccès. Rester encore trois
-mois séparé de vous, ce sera bien pénible. Il faut m'y pré-
+mois séparé de vous, ce sera bien pénible. Il faut m'y préparer.
 Tu m'écris que M. Nus n'a pas apprécié Hermann et
 Dorothée; cela m'a surpris tout d'abord, puis, à la
 réflexion, j'ai trouvé cela naturel. On a beau n'écrire des
@@ -1565,6 +1634,7 @@ mélodrames que pour gagner de l'argent, on ne peut pas
 Les buveurs d'eau-de-vie ne trouvent plus de saveur aux
 meilleurs vins. Je suis persuadé qu'Homère ne lui plairait
 pas davantage. Alix m'a ditavoir entendu M. Nus lire un chapitre de son ouvrage philosophique /Les Grands Mystères);
+Le EUX
 
 elle l'a trouvé très “ntéréssant et très bien écrit. Je souhaite
 ; que M. Nus soit encore à la Colonie quand j'y irai après
@@ -1621,6 +1691,7 @@ au prix de sa liberté, un de nos amis, M. Gelle qui
 assistait à l'examen, m''assura que ma voix eut je ne
 sais quelle vibration de colère contenue, si bien que
 l'auditoire vibra avec moi, quand je lançai le trait
+final : ;
 Il importe si bien, que de tous vos repas
 Je ne veux en aucune sorte,.:
 Et ne voudrais pas même à ce prix, un trésor!
@@ -1659,13 +1730,14 @@ tu me donnes. On parle d'envoyer un escadron au Mexique.
 En cas, je demanderais immédiatement à partir, je rendrais plutôt mes galons pour y aller. Ce serait peut-être
 une bêtise, mais c'est une bien belle campagne à faire,
 - M. de Tucé à madame Milliet
+juin 1862. .…
 
-.… Nous sommes en marche depuis le 23 du mois dernier,
+Nous sommes en marche depuis le 23 du mois dernier,
 et il nous faudra encore quatre jours pour arriver à Con-:
 stantine, puis six jours pour nous rendre à Bône.
 
 Fernand est enchanté de cette expédition et en parfaite
-santé ainsi que moi. Nous avons toujours un temps
+santé ainsi que moi. Nous avons toujours eu un temps
 superbe. Le soleil nous a dorés tous les deux: pour moi,;
 j'ai le teint d'une vieille pipe culottée, mon nez a changé de
 peau six fois. Fernand est un peu plus frais. On est très
@@ -1690,8 +1762,9 @@ romaines. On trouve des traces de fermes et de villas toutes
 les deux ou trois lieues. Sur d'autres points, des forteresses;
 et enfin des restes de villes de cinq à six kilomètres de
 circuit, où l'on voit encore debout des arcs de triomphe
-avec inscriptions et des théâtres bien conservés. Il a y
+avec inscriptions et des théâtres bien conservés. Il a dû y
 avoir dans ces contrées une population énorme à l'époque
+romaine.
 Cette vie nomade me convient beaucoup. J'ai une bonne;
 tente doublée, un lit avec matelas et draps, enfin tout le
 confort possible. Je suis parti avec deux mulets et trois
@@ -1701,16 +1774,18 @@ voyage, beaucoup plus d'encre que je n'en ai, car mon
 3 encrier est séché à peu près. Nous vivons d'ailleurs admirablement bien; notre table est très agréable, surtout grâce
 au colonel du Barail qui est un homme très remarquable,
 tout à fait hors ligne, et dont la conversation est des plus
-; Ton frère et ami.
+intéressantes. ;
+Ton frère et ami.
 Fernand à sa mère
 .… D'un côté, j'aurais de grands avantages en allant à
 Saumur: d'abord la promesse du colonel de me nommer:
 sous-oflicier dans le courant de l'année, ensuite l'instruction
 que j'acquerrais là, me servirait pendant tout le reste de ma
+Carrière militaire.
 
 Cependant le voyage au Mexique me tente énormément
 
-aussi. Si j'y allais, j'aurais les quatre parties du monde.
+aussi. Si j'y allais, j'aurais vu les quatre parties du monde.
 
 Ensuite, mon oncle me dit qu'il est sûr de me faire nommer
 également sous-officier là-bas. Quant à la fièvre jaune, elle
@@ -1788,6 +1863,7 @@ et j'espère voir déjà à mon retour un chef-d'œuvre de toi.
 Je pense tous les jours au bonheur que j'aurai de vous voir
 tous dans deux mois. Cette idée m'a aidé à supporter la peine
 que j'ai eue, lorsqu'il a fallu renoncer à partir pour le
+Mexique.
 
 Demain je monterai le grand cheval de mon oncle pour
 les courses; nous sommes chargés de maintenir l'ordre
@@ -1838,8 +1914,9 @@ pour dix francs de pose de galons sur ma veste et mon
 dolman. J'attends avec impatience ta lettre, chère mère,
 PS, pour me libérer de cela. — Je parlerai au major pour ma
 permission, et je suis certain que j'obtiendrai facilement
+quarante jours. .…
 
-.… Depuis hier Fernand prend avec Paul des leçons d'escrime. Ce grand nigaud n'en avait jamais pris; aussi a-til
+Depuis hier Fernand prend avec Paul des leçons d'escrime. Ce grand nigaud n'en avait jamais pris; aussi a-til
 reçu sur le bras un joli coup de sabre dans un duel et je
 
 veux qu'il apprenne ici à manier les armes tant que durera
@@ -1857,10 +1934,11 @@ possible pour moi et charmant pour madame Payen. Il m'a
 
 remis tout ce dont il était chargé pour moi. Merci mon
 
-Jfâtre de ton joli tableau; il orner notre petit salon et
+Jfâtre de ton joli tableau; il va orner notre petit salon et
 me rappellera en même temps ce cher pays et mon père
 
 chéri. Vous me gâtez tous; j'ai vraiment été comblée cette
+- année.
 
 Nous sommes allés avec Fernand voir Méliotte qui a été
 d'une joie folle. Elle s'est mise à raconter tous ses vieux:
@@ -1870,7 +1948,7 @@ bon rire communicatif. Il part demain matin pour Saumur.
 Je suis bien contente de ce petit séjour qu'il a fait auprès
 de moi; il a été si affectueux, si gentil, il m'a dit d'une
 façon si amicale que l'absence l'avait fait apercevoir qu'il
-m'aimait vraiment, profondément, Enfin, j'ai un frère que
+m'aimait vraiment, profondément, Enfin, j'ai là un frère que
 l'on peut m'envier.
 Fernand à sa sœur Alix se
 .… J'espère être nommé sous-officier à la fin de l'année.
@@ -1881,7 +1959,7 @@ pour faire plaisir à mon père et à ma mère, je vais tâcher à
 de sortir avec un bon numéro. En tout cas, j'ai fait des
 progrès en équitation, c'est la chose pour laquelle j'ai le
 plus de goût, et je suis un des tout premiers. Ma jument
-: Corinne a été malade et a entrer à l'infirmerie, cela m'a
+: Corinne a été malade et a dû entrer à l'infirmerie, cela m'a
 bien ennuyé, car j'étais obligé de monter tous les jours un:
 nouveau cheval. Quant au sauteur qui m'a si bien décroché
 une fois, je me moque de lui maintenant; voilà plusieurs
@@ -1904,6 +1982,7 @@ De retour à Genève, je me remis à suivre les cours
 de l'Académie, mais je donnais la plus grande partie de
 mon temps à des études de dessin, afin de me préparer LA?
 au concours d'admission à l'École des Beaux-Arts de
+Paris.
 
 Je n'intéressais toujours vivement à notre chère
 Société de Belles-Lettres, et j'y présentai quelques
@@ -1923,14 +2002,15 @@ Les événements de la vie d'un étudiant ce sont ses
 prétentieuse reproduction de simples devoirs d'écolier. Je prie le lecteur de les considérer non pas en
 9 eux-mêmes, car ils n'ont rien que de très ordinaire,
 mais comme les éléments d'une étude de psychologie
+individuelle à différents âges.
 
 La jeunesse sent bouillonner en elle mille pensées,
 mille désirs, mille projets. C'est bien une fermentation.
-L'avenir est en puissance, et si tous les germes
+L'avenir est là en puissance, et si tous les germes
 n'arrivent pas à maturité, ils contiennent pourtant des
 
-ï virtualités conscientes. De cette haute opinion que
-la plupart des jeunes gens ont d'eux-mêmes. De
+ï virtualités conscientes. De là cette haute opinion que
+la plupart des jeunes gens ont d'eux-mêmes. De là
 aussi leur dédain pour la vieillesse, pour l'expérience
 et pour la tradition. Voulant tout réformer, ils commen
 cent par tout démolir.
@@ -1938,7 +2018,7 @@ cent par tout démolir.
 Chaque génération nouvelle éprouve le besoin de
 s'affirmer en se séparant nettement de la génération
 qui l'a précédée. Celle-ci allait à gauche, bon! nous
-irons à droite. Il y à une oscillation normale et
+irons à droite. Il y à là une oscillation normale et
 probablement nécessaire, soit du goût artistique et
 littéraire, soit des systèmes philosophiques.
 
@@ -1958,6 +2038,7 @@ lorsque je fis le portrait-charge d'un sénateur réactionnaire que nous avions 
 nous avait amusés, tant par la solennité prétentieuse
 de ses manières que par le caractère antédiluvien de
 ses doctrines.
+UN SÉNATEUR
 Où sont les beaux vieillards que célébrait Homère?
 Où sont-ils les Nestors au vénérable aspect,
 Dont les sages conseils commandaient le respect?
@@ -1976,6 +2057,7 @@ En ma qualité d'idéaliste, j'essayais aussi de réunir
 Sur une même figure différents traits, tous pris sur
 nature, mais empruntés à plusieurs modèles. C'est
 ainsi qu'à la façon de La Bruyère, je décrivis un vieil à
+amoureux.
 Je ne sais si le vieux Polyphile était encore jeune en 1830,
 toujours est-il que, poète romantique, il eut alors du!lvague
 à l'âme, et prit l'habitude de ne vivre que par l'imagination.
@@ -2008,8 +2090,8 @@ vers pour Chloris, mais il en a aussi pour Margot; son
 ; Polyphile en a vingt. Cela ne fait de mal à personne.
 De nos jours on ne connaît plus guère ce sentiment
 À suranné et démodé qu'on appelait jadis le respect de la
-vieillesse. est vrai de dire qu'il y a beaucoup de vieil-
-: lards peu respectables, et c'est peut-être une excuse
+vieillesse. II est vrai de dire qu'il y a beaucoup de vieil-
+: lards peu respectables, et c'est peut-être là une excuse
 pour les jeunes moqueurs.
 
 Ce que je tiens à indiquer ici par quelques exemples,
@@ -2031,13 +2113,14 @@ laquelle J. Nicole, avec une remarquable hardiesse et
 une grande rectitude de jugement, refusa son admiration, non pas au génie de. Corneille qui n'est pas en
 cause, mais à sa façon de comprendre Le christianisme.
 On devine avec quelle joie moi, jeune artiste, fervent
-dévot de la religion de la beauté et ennemi de toutes
+dévot de la religion de la beauté et ennemi né de toutes
 les brutes iconoclastes, j'entehdis mon ami blâmer sévè-;
 rement un vandalisme révoltant, que tant de gens
 continuent à admirer, suivant une tradition peu raisonnée et inacceptable. C'est au nom des véritables
 principes d'un christianisme plus pur que Nicole s'élevait contre les violences d'un intolérant fanatique. Briser
 des statues, qu'est-ce que cela prouve? et qui cela peut-il
-. La recherche du martyre est une désobéissance à la
+convertir ? .
+La recherche du martyre est une désobéissance à la
 volonté de Dieu, qui nous ordonne de vivre pour son service, jusqu'au jour marqué par Lui-même, et une méconnaissance eomplète de l'exemple que le Maître a donné, Lui
 qui attendit la mort.
 
@@ -2073,7 +2156,7 @@ Fénelon sur l'Existence de Dieu. Ces livres figuraient
 au programme du baccalauréat français.
 
 Très consciencieusement, j'essayai de suivre le conseil de Descartes, remettre en question tout ce que
-j'avais accepté jusque sans contrôle.
+j'avais accepté jusque là sans contrôle.
 
 Je fus épouvanté du résultat.
 
@@ -2099,8 +2182,10 @@ Déjà ma raison inclinait vers le scepticisme: j'écrivais:
 Lorsque Descartes prend l'évidence pour base de la certitude, il a soin d'ajouter que cette certitude restera toujours imparfaite, comme la raison humaine. Nous pouvons
 croire à nos idées, mais seulement dans ce qu'elles ont de
 clair et de distinct. Qui donc déterminera le degré de clarté
-nécessaire? Tous ceux qui se sont trompés ont une idée
+nécessaire? Tous ceux qui se sont trompés ont eu une idée
 claire de leurs erreurs.
+
+ONE tue TA
 
 La vérité ressemble à un vin précieux dont Dieu aurait
 : versé quelques gouttes dans l'Océan, en disant à l'homme:
@@ -2131,6 +2216,7 @@ les relire.
 Je citerai donc presque au hasard quelques-unes
 
 pensées judicieuses dont est rempli ce beau livre trop
+peu connu :
 
 VI. — L'amour-propre fait souvent faire ce raisonnement ridicule: C'est une opinion que j'ai inventée,
 c'est celle de mon ordre, c'est un sentiment qui m'est
@@ -2138,6 +2224,7 @@ commode, il est donc véritable; la malignité naturelle
 fait souvent füire cet autre qui n'est pas moins absurde
 C'est un autre que moi qui l'a dit, cela est donc faux;
 ce n'est pas moi qui ai fait ce livre, il est donc mau-:
+vais.
 
 VII. — Il est rare que l'on termine quelque question
 par la dispute, et il n'arrive presque jamais que deux
@@ -2187,12 +2274,15 @@ Je n'étais pourtant pas toujours d'accord avec les
 savants auteurs de l'Art de penser. Leur jugement sur
 Montaigne est plus que sévère, il est injuste et presque
 
+méchant.
+
 Dans la question de l'Existence de Dieu, je n'auraïs
 pas osé prendre résolument, comme je le ferais aujourhui, le parti de Cotta et de Cicéron, mais j'étais frappé
 
 de la vigueur de leurs arguments et de la faiblesse des
+réponses. «
 
-« Comment, dit Cotta, pouvons-nous concevoir Dieu,
+Comment, dit Cotta, pouvons-nous concevoir Dieu,
 si nous ne pouvons lui attribuer aucune vertu? Car
 : dirons-nous qu'il a de la prudence? Mais la prudence
 consistant dans le choix des biens et des maux, quel
@@ -2265,7 +2355,7 @@ pour s'envoler au ciel, sur les ailes de la fantaisie et pour.
 
 , se perdre dans un éblouissement de lumière. Toujours
 alerte et souriant, moitié sérieux, moitié moqueur, il se
-joue des plus graves problèmes; il prendre les thèses les
+joue des plus graves problèmes; il va prendre les thèses les
 plus sévères dans leur froide nudité, et s'amuse à les:
 habiller de la tunique transparente des mythes. Ce vêtement
 tout uni, mais rehaussé pourtant de quelques sobres ornements d'or, c'est le style attique.
@@ -2300,9 +2390,11 @@ d'esclaves qui pourtant les font vivre de leur travail;
 ils oublient la pitié pour ceux qui souffrent, ils ne savent
 pastendrela main àleurs frères inférieurs et infortunés. (1)
 (1) J'ai exprimé depuis des sentiments analogues dans les vers
+- suivants :
 Accoudé tristement au roc de nos rivages,
 ; Je contemple les flots cabrés sous le grand vent,
 Et je plains le pêcheur qu'un espoir décevant
+Jette aux cruels écueils fertiles en naufrages.
 Dans nos sillons la guerre a semé la terreur;
 La gueule des canons rugit comme un orage.
 Vois! des brutes, avec des hurlements de rage,
@@ -2333,6 +2425,7 @@ big dtie one sédibiatrige dti. 8 dote des deg ES den
 Obligés d'étudier les grands écrivains, les jeunes
 gens sont amenés tout naturellement à les imiter, et ils
 se bercent de l'espoir de les égaler un jour. Cette illusion est bienfaisante; elle les soutient dans leurs
+travaux.
 Nous aimions à prendre le ton sentencieux des
 moralistes, et nous croyions être déjà de petits La
 Voici quelques-unes de mes maximes: (1)
@@ -2363,6 +2456,7 @@ une autre.
 vices. Si vous disiez à une vipère qu'elle est méchante,
 elle en serait fort étonnée. Nos défauts font si bien
 ; partie de notre nature qu'ils nous semblent des faits
+normaux.
 4 — Quelques hommes et certaines femmes ne voient pas
 d'autre profession digne d'eux que celle de soleil. Ne
 brillent-ils pas du plus vif éclat? Ils se contemplent et
@@ -2374,8 +2468,10 @@ montre-t-elle peu de goût pour le métier de satellite, ils en
 Ne pas s'incliner devant une aussi incomparable supériorité,
 À n'est-ce pas le comble de la sottise? Cependant, certaines
 comètes récalcitrantes n'hésitent pas, et vont faire un petit
-— L'honnèêteté n'est proportionnelle ni à l'intelligence, ni
-— Sans' être Hercule, tout homme rencontre dans la vie un
+tour ailleurs. —
+L'honnèêteté n'est proportionnelle ni à l'intelligence, ni
+au savoir. —
+Sans' être Hercule, tout homme rencontre dans la vie un
 carrefour. Deux chemins s'ouvrent devant lui: l'un est
 verdoyant et fleuri à l'entrée, il offre de frais ombrages,
 mais descend rapidement vers les fondrières La foule s'y
@@ -2411,6 +2507,8 @@ et chrétienne excitaient mon enthousiasme, et pourtant
 je devinais la force des arguments déterministes qui
 atténuent la responsabilité:
 
+— L'hygiène,
+
 écrivais-je,
 
 c'est la moitié de la morale. La
@@ -2420,13 +2518,15 @@ qualités qui font l'artiste, le poète, le penseur et l'honnête
 homme, sont intimement liées et subordonnées à la santé
 du système nerveux.
 — Le sentiment que nous avons de notre liberté est en
+grande partie illusoire. -
 
-- (1) « Nul n'est libre excepté Dieu. » Eschyle: Prométhée.
+(1) « Nul n'est libre excepté Dieu. » Eschyle: Prométhée.
 
 — Le mot liberté n'est pas exact, si on le prend au sens
 fort. Un honnête homme n'est pas libre de commettre une
+mauvaise action. —
 
-— Cet enfant a le fémur brisé; on lui donne une jambe de
+Cet enfant a le fémur brisé; on lui donne une jambe de
 bois. Cet autre est aveugle; on lui achète un chien qui
 lui servira de guide. Mais en voici un troisième auquel
 manque le sens moral; que faire? Cet article ne se vend
@@ -2440,6 +2540,7 @@ des agneaux et des bœufs. Mille circonstances fatales pèsent
 sur la volonté et la déterminent. La société finira peut-être
 par reconnaître qu'elle a sa part de responsabilité dans
 bien des crimes. Un progrès nécessaire s'accomplira dans
+le sens de la pitié, de l'indulgence et du pardon.
 descendants, plus humains, s'étonneront de la tardive
 férocité de nos lois et de nos mœurs.
 
@@ -2475,12 +2576,14 @@ sait distinguer une montagne d'un marécage et le droit
 chemin d'un précipice… Mais toi, tu te complais dans la
 boue, tu as voulu t'y vautrer, et tu cherches maintenant à
 y entraîner les voyageurs. Point de pitié pour ceux qui
+tombent ! »
 dit et s'éloigna, non sans avoir lancé une pierre à
 - l'aveugle, qui s'affaissa mourant, accablé de douleur, et plus
 encore de désespoir. (1)
 J'extrais aussi des notes que j'écrivais à cette époque
 quelques lignes où se trouvent en germe des idées que
-— La guerre est l'école du vice. Cependant le bien sort
+j'ai exprimées depuis : —
+La guerre est l'école du vice. Cependant le bien sort
 quelquefois du mal: les conquêtes d'Alexandre ont préparé
 les voies à l'empire romain, qui lui-même a rendu possible
 la vaste diffusion du christianisme, première ébauche de la
@@ -2539,6 +2642,9 @@ devenir peintre. La peinture est une maîtresse jalouse qui n'admet
 guère de rivale, A Paris je n'allais plus avoir envie d'écrire des
 vers, mais de faire des tableaux.
 
+Les FLeurs ;
+À Où t'en vas-tu si farouche,
+
 Mon bel éphèbe, où vas-tu?
 Pourquoi ce pli sur ta bouche,
 Pourquoi cet air abattu?
@@ -2566,6 +2672,7 @@ Ainsi chante la fleur, Lykos, l'âme ravie,
 Tout grisé de parfums, s'éloigne au fond des bois,
 Et sous les verts arceaux où palpite la vie,
 Il entend murmurer une confuse voix:
+LES ARBRES
 Bel enfant, toi qui t'enfonces
 Dans nos taillis inconnus,
 Malgré le lierre et les ronces,
@@ -2586,6 +2693,7 @@ Ab, ton cœur ne peut se taire,
 Bientôt, mon beau solitaire,
 Tout seul, tu ne viendras plus.
 Quand la vierge rougissante,
+Se donnera palpitante,
 Bel éphèbe, entre les bras.
 Sur vous, versant mon ombrage,
 Je veux joncher de feuillage
@@ -2602,6 +2710,7 @@ Nous irions, enivrés de la chaude lumière
 À Qui ruisselle en flots d'or sur les fauves épis;
 : Nous irions en chantant une même prière
 Dans le calme des nuits.
+Les ROCHERS :
 D'un vain rêve, enfant, tu te leurres;
 Insensé, profite des heures,
 Cherche enfin la réalité.
@@ -2611,10 +2720,13 @@ Du corps seul vient la volupté.
 à N'as-tu pas des bras pour étreindre?
 : à Crois-moi l'amour seul peut éteindre
 
+à À : ST VERS
+
 port; Cette ardeur qui vient tembraser.
 a Hâte-toi, la Mort est avide,
 ; Bientôt de sa lèvre livide
 Tu sentiras le froid baiser:
+Les NUAGES
 Assez de profanes paroles!
 Pere Il faut, enfant, que tu t'envoles
 LA Dans l'éther, bien loin du réel.
@@ -2623,6 +2735,7 @@ LA Dans l'éther, bien loin du réel.
 ; Ton esprit seul est éternel.:
 Déjà, plein d'un sacré délire,
 JE Dans son triste exil, il aspire
+Au mystérieux Inconnu,
 Et bientôt, déployant ses ailes,
 Vers les régions éternelles:
 Il ira chercher l''Absolu.
@@ -2671,8 +2784,10 @@ Avoir des lèvres de roses:
 Pour en baiser ton œil noir.
 Viens sous la forêt profonde,
 Je veux au sein de mon onde,
+Palpitant te recevoir.
 4. Chut! chut! vers nous il s''avance,
 Flots babillards, taisous-nous!
+Glissons, glissons en silence
 Sur la mousse et les cailloux,
 Lykos, en écoutant de loin les flots rapides
 Chuchoter en passant sous les saules en pleurs,
@@ -2689,6 +2804,7 @@ A chanter tout nous invite,
 Oh! le soleil est si beau!
 Que la forêt retentisse,:
 Que lhymme sacré jaillisse
+En soupirs mélodieux!
 Phœæbus, je chante ta gloire,
 Oh, de ta lyre d'ivoire
 Réponds-moi du haut des cieux;
@@ -2789,14 +2905,20 @@ Et lui, brûlant d'amour, penché sur la fontaine,
 ne Mais il ne rougit point de voir sa nudité;
 Rougir! N'était-il pas comme le marbre antique,
 
+Vêtu de sa beauté ?
+
 à Le bonheur sur son front formait une auréole.
 Adieu la tristesse et l'ennui!
 Sa bouche restait sans parole,
 Mais son âme chantait en lui:
+O Terre ! O Soleil!
 Amour, tu me noies
 D'un rayon vermeil!
 À C'est toi! Tu m'entraînes,
 , Ton feu, dans mes veines, ce
+A Coule en flot brûlant.
+Mes lèvres pâlissent, ;
+À, Mes yeux s'obscurcissent,
 
 Le voilà l'idéal, le voilà le doux rêve!
 Oh! dis-moi que jamais tu ne m'échapperas.
@@ -2805,10 +2927,12 @@ Dans mes bras, dans mes bras!
 A moi ton front, tes yeux et ton divin sourire!
 ". Sur ma lèvre ta lèvre et ses baisers de miel!?
 Envolons-nous tous deux, là-haut, là-haut j'aspire,
+enlacé... cœur contre cœur... au ciel !
 Et Lykos éperdu, se soutenant à peine,
 Se lève; il veut saisir l'étrange vision;
 Il s'élance, il la touche... Oh, désillusion!
 Il serrait dans ses bras le tronc rugueux du chêne.
+CHŒUR DES GRILLONS
 Viens unir leur destinée,
 Et, pour fêter leur bonheur, À
 Nous autres, chantons en chœur
@@ -2817,6 +2941,7 @@ Plus heureux, plus à l'abri?
 Loin de lui l'humeur jalouse!
 Elle est peu tendre l'épouse
 C'est un vieil arbre pourri,
+Cri, cri, cri.
 Viens unir leur destinée,
 Et pour fêter leur bonheur,
 Nous autres, chantons en chœur:
@@ -2840,9 +2965,11 @@ De ta livide carcasse,
 ; En plein jour rêver encore!
 Prends-moi deux grains d'ellébore
 
-Et ne plus chez Platon;
+Et ne va plus chez Platon;
 ; Mais entends ma voix sonore:
 Ne me fuis pas, jeune grec.
+
+Harmonieuse grenouille ;
 
 C'est pour toi que je gazouille
 
@@ -2867,6 +2994,7 @@ mauvais métier. J'aurais voulu leur persuader et me
 persuader à moi-même que mon choix était raison-:
 nable, et, cédant à une manie de généralisation trop
 fréquente, je cherchais à justifier mes préférences personnelles, en démontrant la supériorité de l'Art sur la
+Science.
 Au beau pays de l'Antiquité, l'artiste s'élance joyeux pour
 un voyage de découvertes. Tout d'abord il flâne à l'aventure; il cueille les fraises des bois, grimpe aux arbres,
 . mange les pommes, abat les noix, pille les vignes, se roule
@@ -2899,7 +3027,7 @@ science ne lui sera qu'un marchepied pour s'élever jusqu'à
 la beauté. L'artiste qui fait parade de sa science ressemble
 à ces gentlemen qui se font les cochers de leur groom. Les
 savants sont d'excellents serviteurs, d'excellents postillons;
-ils ont le paysage avant nous, mais ils ne l'ont pas compris, et c'est nous qui l'admirons. (1)
+ils ont vu le paysage avant nous, mais ils ne l'ont pas compris, et c'est nous qui l'admirons. (1)
 
 ; Proudhon n'était pas très éloigné de cette manière de
 voir:
@@ -2911,12 +3039,13 @@ est même défendu, à peine de ridicule, de se mettre à
 romantique allemande: la supériorité de l'intuition sur lintelligence et la raison. Cette thèse, reprise avec un merveilleux talent
 par M. Bergson, me semble pouvoir être admise, mais pour Part
 seulement. Je ne la crois plus vraie, lorsqu'il s'agit des grandes
+questions philosophiques.
 
 en contradiction avec elle; il est condamné à
 référer à mesure qu'elle se produit. Mais il ne l'attend
 pas; il la prévient dans son éclosion, la dépasse dans
 
-sa marche, la préjuge par ses aspirations, et même,
+sa marche, la préjuge par ses aspirations, et va même,
 
 dans les siècles d'ignorance et chez la multitude des
 
@@ -2948,6 +3077,7 @@ ES présentées, non pas à la science elle-même, maïs à ses
 formules et à la théorie de l'Infini.
 FULE C'est avec l'aplomb des demi-savants que je soulevai
 ; quelques graves problèmes. Je n'ai nullement la prétention de les avoir résolus.
+L'esprit humain,
 disais-je,
 ayant des”limites, ne saurait
 4 atteindre l''Absolu. Les mathématiques elles-mêmes, malgré
@@ -2961,15 +3091,15 @@ CA: Qu'est-ce, par exemple, qu'un point mathématique qui,.
 par définition, n'aurait ni longueur, ni largeur, ni épaisseur? Ce n'est pas de la matière, puisque, généralement,
 on reconnaît à la matière les trois dimensions de l'étendue.
 Le point est-il un esprit? Non, mais une conception de
-l'esprit, et cette conception, j'avoue que je ne la conçois pas.
+né l'esprit, et cette conception, j'avoue que je ne la conçois pas.
 Comment, en mécanique, dans la définition du pendule
 Eve idéal, ose-t-on parler d'un point matériel pesant? A-ton -
-: jamais une conception matérielle? A-l-on pesé un kilo
+: jamais vu une conception matérielle? A-l-on pesé un kilo
 de conceptions? Dire « un point matériel c'est dire: une
 chose immatérielle qui serait matérielle, un rien pesant,
 un rien savant, commode pour ceux, très nombreux, qui
 consentent à accepter ce qu'ils ne comprennent pas, un
-{rien sur lequel on bâtir tout un édifice.
+{rien sur lequel on va bâtir tout un édifice.
 En réalité, le point mathématique est un mot vide de
 sens, une entité métaphysique, toute verbale, dans laquelle.
 on a la prétention de faire entrer deux idées qui s'excluent.
@@ -2989,6 +3119,7 @@ donc nous allons raisonner sur le cercle comme si c'était un Se
 Mon manuel de géométrie ajoute en effet: « Il résulte
 évidemment de ce qui vient d'être dit, que {oute propriété
 - qui aura lieu pour le périmètre ou la surface d'un polygone inscrit, quel que soit le nombre de ses côtés, s'appli-
+à la longueur ou à la surface du cercle. »
 Mais, direz-vous, l'erreur pourra être aussi petite que lon
 voudra. — D'accord; cependant une erreur reste toujours
 une erreur. Me ferez-vous croire que le cercle aura toutes TE
@@ -3021,10 +3152,12 @@ résiste pas à l'examen. Et qu'on ne vienne pas nous parler
 n'avons pas à nous occuper de savoir sivouslimaginezounon.
 Il n'y a pas d'atomes.
 ! n'y a pas de point mathématique.
+Il n'y a pas d'Infini, il n'y a que de l'indéfini.
 Les grands ne sont pas ce qu'un vain peuple pense.
 Notre crédulité fait toute leur puissance.
 Point de respect pour les superstitions, fussent-elles
 scientifiques! Haïssons tout ce qui est faux, laid, mauvais
+et puissant!
 
 Je respecte aujourd'hui la science et je suis devenu
 un partisan convaincu de l'hypothèse atomique. La
@@ -3063,9 +3196,9 @@ plaisir qu'en dehors des classes nous passions de
 longues heures délicieuses devant ces textes vénérables, qui ont conservé dans toute leur fraîcheur
 quelques-unes des fleurs les plus brillantes et les plus
 ‘parfumées qu'ait jamais produites le génie humain.
-Chez les jeunes gens, l'admiration ne guère sans
+Chez les jeunes gens, l'admiration ne va guère sans
 fanatisme. Mon ambition aurait été d'imiter le style
-des auteurs grecs. Mes compositions littéraires m'auraient semblé parfaites, si on avait les prendre pour
+des auteurs grecs. Mes compositions littéraires m'auraient semblé parfaites, si on avait pu les prendre pour
 des traductions. Cette tendance, que j'ai conservée
 longtemps en peinture, est une marque évidente de la
 . faiblesse de mon tempérament.
@@ -3104,7 +3237,7 @@ d'une voix tonnante
 Oses-tu bien, Phidias, modeler l'image du grand
 Zeus? — Phidias se prosterna contre terre, puis après
 à une courte prière, il dit: Maître, d'autres avant moi n'ont-ils
-HER pas cette audace? Tous n'ont fait, il est vrai, que des"
+HER pas eu cette audace? Tous n'ont fait, il est vrai, que des"
 5 images indignes de toi. Je voudrais te représenter tel que
 tu m'apparais, à Souverain, splendide et bon.
 
@@ -3124,7 +3257,7 @@ seul en face de son œuvre, qui lui semblait froide et sans vie.
 . redouble d'ardeur; un pieux respect le saisit en face de.
 l'auguste apparition, la sueur coule de son front brûlant,
 . ses yeux se troublent, il travaille toujours; le soir appro- ART
-che, le jour s'obscurcit: « Ne ten pas, à Zeus bien
+che, le jour s'obscurcit: « Ne ten va pas, à Zeus bien
 aimé! Un instant encore et l'œuvre est achevée! » Phidias
 recule. O prodige! Cette fois c'est la statue qui a disparu;
 le dieu seul est resté, le dieu, dans sa grandeur majes
@@ -3138,12 +3271,13 @@ Comme tous les artistes, M. Lugardon savait que la
 à nudité n'a rien d'indécent. Je suivais donc les leçons de
 mon maître, lorsque j'essayai de combattre un préjugé
 encore trop répandu et qui a causé la perte de bien des
+chefs-d'œuvre.
 
 ‘Je rappelais d'abord l'histoire de Noé qui, le premier,
 
 cultiva la vigne: « Et il fut enivré et se découvrit au
 milieu de sa tente. — Et Cham, père de Chanaan,
-ayant la nudité de son père, sortit, et le rapporta
+ayant vu la nudité de son père, sortit, et le rapporta
 à ses deux frères. — Alors Sem et Japhet prirent un
 manteau qu'ils mirent sur leurs deux épaules; et
 
@@ -3156,13 +3290,14 @@ pudeur, que les nègres ne connaissent guère, et que les
 
 Grecs ont résolument dédaigné. Sem et Japhet auraient
 
-jeter simplement un manteau sur la nudité de leur
+pu jeter simplement un manteau sur la nudité de leur
 père, sans faire tant de façons et de simagrées. Les
 
 voilà bien effarouchés et scandalisés pour peu de
 chose! La pruderie est souvent mauvais signe, cestun
+d'impureté. «
 
-« La mode grecque, selon un vieux dicton, est de ne
+La mode grecque, selon un vieux dicton, est de ne
 rien voiler. » Le mot gymnastique signifie que tout
 vêtement était rejeté dans les exercices de la palestre
 et dans les luttes des grands jeux publics, par exemple
@@ -3181,7 +3316,7 @@ reste trop souvent l'hypocrisie.:
 
 A Sparte, les filles, comme les garçons, le corps
 
-(1) et frotté d'huile, étaient exercées de par la loi à
+nu (1) et frotté d'huile, étaient exercées de par la loi à
 la gymnastique. Elles apprenaient à courir, à sauter,
 à lutter, à lancer le disque et le javelot. IL y avait des
 épreuves publiques, dans lesquelles les garçons assistaient aux jeux des filles, et les filles à ceux des
@@ -3223,18 +3358,21 @@ la joie enthousiaste de l'hymne triomphal. Puis le chœur
 Due souriaient à l'avenir, les mères pleuraient de joie et d'orgueil,
 et la cité de Minerve, toute frémissante d'un espoir profond,
 ; saluait d'avance la splendide floraison de ce glorieux
+te printemps.
 Ce sont de pareils spectacles qui font surgir les Polygnote
 et les Phidias.
 Le génie de Sophocle brille encore, et notre scène
 retentit des nobles accents du grand tragique. Et vous
 aussi, jeunes Athéniens, nous vous connaissons; ou du
-moins nous avons vos fils. Beaux et simples comme
+moins nous avons vu vos fils. Beaux et simples comme
 vous, ils vivent, éternellement jeunes, par la magie de
 est l'art; ils défilent encore, dans leur nudité.sereine, avec
-leurs chevaux pleins de feu, sur la frise de marbre du -
+leurs chevaux pleins de feu, sur la frise de marbre du
+Parthénon. -
 L'absolue perfection des proportions et des formes
 AN constitue, il est vrai, pour la race grecque, une véritable idéalisation, qui écarte toute idée d'inconvenance.
 Mais comme tout cela est éloigné des préjugés
+modernes!
 Pour les peintres et les sculpteurs, qui admirent prin
 LES cipalement la beauté du corps humain, le costume ne
 (1) Dans Dégénérescence bachique, page 95, j'ai ajouté une critique
@@ -3266,6 +3404,7 @@ A coup sûr, cet être merveilleux, à l'éblouissant plumage,
 redoutable agrégat de choses disparates, qu'elle unit dans Le
 une admirative synthèse, elle rougit de plaisir à lespoir de Ne
 porter un jour dans son sein toute une ribambelle de petits ES
+dragons reluisants.
 Il y a d'ailleurs une part de vérité dans l'opinion com- AAA
 mune sur l'importance du costume. Les philosophes nous THAT
 l'apprennent, l'unique réalité que puisse atteindre la con
@@ -3289,7 +3428,7 @@ solide et simple, qui ont l'air honnête, et dont la sobre gra-
 - vité inspire le respect. — Lorsqu'il y a accord entre la toilette et la personne, le costume devient un interprète révélateur de l'âme et du caractère. Si les femmes comprenaïent
 È mieux cette vérité, elles se défieraient de la mode uniforme
 et bête, qui n'exprime rien d'individuel,:
-Voici encore quelques-unes des opinions que j'exprimais à cette époque sur de graves questions d'esthé-
+Voici encore quelques-unes des opinions que j'exprimais à cette époque sur de graves questions d'esthétique :
 “ER En art, les idéalistes sont ceux qui ont des idées; les
 ; - réalistes, ceux qui n'en ont pas. -
 ù Ceux qui ne savent qu'imiter pourront faire de belles
@@ -3323,6 +3462,7 @@ odieux, Jabsence de durée, et nous imaginons des idées
 abstraites que nous voudrions croire positives et réelles
 la stabilité, l'unité, la perfection, l'infini, l'éternité. Tout
 . ce qui dure excite notre admiration: Pyramides d'Égypte,
+monuments romains, vieillards centenaires, institutions,
 lois, traditions, religions, erreurs antiques, tout cela nous
 semble beau et vénérable. La mémoire du passé récent qui
 nous suit nous donne l'illusion d'un arrêt dans le flux du
@@ -3340,6 +3480,7 @@ l'action. Plus sages étaient les Grecs. Épicure disait avec
 : une sérénité admirable: « La mort ne nous concerne
 REA point. Tant que nous sommes, elle n'est pas; quand elle
 est là, nous ne sommes plus. » C'est ainsi que pense tout
+LA esprit sain.
 L'hérédité n'apporte à aucun homme cette préoccupation
 REA morbide de sa fin. L'enfant végète plutôt qu'il ne vit. S'il
 ‘ie souffre déjà et s'il jouit un peu, du moins il n'a souci ni
@@ -3348,7 +3489,7 @@ que naît en lui le sentiment délicieux des virtualités
 cachées que recèle son organisme. Elles lui semblent
 ARS innombrables et inépuisables ces puissances en germe,
 2 dont bien peu cependant atteindront leur plein développe-
-à ment. Le jeune homme ne sait pas cela; de son orgueil
+à ment. Le jeune homme ne sait pas cela; de là son orgueil
 en partie justifié. Insoucieux des dangers, parce qu'il est …
 Rsite fort et qu'il a pleine conscience de sa force, il s'avance
 fièrement dans la lumière et dans la joie; il entonne un chant
@@ -3357,7 +3498,7 @@ Ravissant spectacle! Au loin, à perte de vue, un sentier
 4 ensoleillé déroule ses capricieux méandres, au milieu des
 se fleurs parfumées, sous les frais ombrages de grands laua riers toujours verts. Ce qu'il ignore, c'est qu'une loi
 "res inflexible lui défend de s'arrêter jamais. Sans repos; il
-devra continuer sa route, et le paysage bientôt changer.
+devra continuer sa route, et le paysage va bientôt changer.
 PRTURE Au bout d'une région aride et désolée, s'ouvre un gouffre
 73 sombre, béant, devant lequel se dresse un spectre inexorable, toujours prêt à saisir sa proie. -
 Mais non! non! Nous ne voulons pas savoir tout cela.
@@ -3367,7 +3508,7 @@ oublions! Non, les plus douces joies de notre vie, nos
 n'a pas de prise sur elles. Les grands maitres'de l'art sont
 venus avec leurs chefs-d'œuvre; il faut les remercier, ces
 magiciens, il faut les aimer, les vénérer, les adorer; car en …
-créant des images durables de l'éphémère beauté, ils ont
+créant des images durables de l'éphémère beauté, ils ont su
 à É Jui donner une jeunesse éternelle. Grand miracle! Dans le
 4 flux perpétuel des choses et des êtres, l'art demeure; il.
 ; nous suit partout, il nous charme et nous console. C'est lui
@@ -3379,8 +3520,10 @@ la vie, l'oubli de la Mort. es
 j'allais partir pour Paris et entrer à l'École des
 Beaux-Arts. Il fallait quitter mes amis. Ce fut le terme
 de la période heureuse de ma vie, et j'en avais bienle
-. A l'heure du départ, j'écrivis à mes chers compagnons
+pressentiment. .
+A l'heure du départ, j'écrivis à mes chers compagnons
 ; d'études cette lettre attristée: AS
+Chers amis,
 Voici le moment où je dois vous dire adieu et je ne le dis
 , pas sans regrets. J'ai passé au milieu de vous de si douces
 heures, j'y ai trouvé tant de bonne amitié et de franchise
@@ -3401,6 +3544,8 @@ avec vous sont de ceux, bien rares, quine laissent après
 eux aucune amertume. ne.
 Un jour peut-être quelques-uns d'entre vous viendront à
 "hf Paris; frappez alors à ma porte, un ami vous y attendra
+
+à EN PER
 
 Ce titre, emprunté à Sextus Empiricus, n'indique
 nullement une injustifiable hostilité contre les mathématiques, encore moins contre la science en général;
@@ -3423,6 +3568,9 @@ ce qu'on ne saurait diviser un corps en des parties si
 é petites, que chacune de ces parties ne puisse être divisée
 en d'autres plus petites, nous penserons que la quantité
 peut étre divisée en des parties dont le nombre est
+indéfini. »
+
+Principes,
 
 Perfection absolue. — « Le mathématicien rai-
 ; sonne sur des points, des droites et des plans qui
@@ -3430,7 +3578,10 @@ n'existent que dans sa pensée, sur des solides parfaits, sur des fluides parfai
 solides et de ces fluides est impossible, contradictoire
 avec ce que nous savons de la matière. Le chimiste
 raisonne sur des corps purs; il a pas de Corps
+purs. »
+à Juces TANNERY.
 Ù Nous ajouterons: Il n'y a pas d'Être parfait. La fection n'est pas de ce monde-ci, je n'en connais point
+d'autre.
 L'espace infini. — « Qu'un homme aux bornes de
 l'Univers, (c'est-à-dire à la fin de l'infini), étende son
 bras; ce bras doit être dans l'espace pur: car il n'est
@@ -3451,15 +3602,17 @@ nous croyons rester en place, tandis que les arbres,
 les maisons et ‘tout le paysage passent devant nos AN
 yeux emportés par un mouvement bizarre, d'autant
 plus rapide que les objets sont plus rapprochés de
+nous. me.
 C'est aussi une illusion d'optique qui a fait croire à
 pendant de longs siècles au mouvement du soleil et
 des étoiles autour de la terre, et ces illusions ont donné
-naissance à des doctrines métaphysiques tout aussi »
+naissance à des doctrines métaphysiques tout aussi
+erronées. »
 Nous sommes obligés de reconnaître que le temps
 n'a pas de limites, et cette négation du commencement Ù à
 ‘et de la fin, nous l'exprimons par le mot Éternité. Mais
 l'esprit humain est ainsi fait, qu'il ne peut se passer de
-la notion du temps et que, lorsqu'il essaie de la supprimer par abstraction, il tombe bientôt dans l'ab-
+la notion du temps et que, lorsqu'il essaie de la supprimer par abstraction, il tombe bientôt dans l'absurde.
 Dans l'étude d'un théorème mathématique, nous à
 pouvons, il est vrai, faire un instant abstraction du À à
 temps et du lieu. Les vérités que nous démontrons PES
@@ -3498,9 +3651,11 @@ de leurs rapports; aucune abstraction ne peut la
 détruire. La terre tourne, même pendant mon sommeil.
 Et si le temps n'est « qu'une forme pure de ma sensibilité ce qui est très contestable, encore faut-il convenir que l'esprit humain ne peut rien imaginer ni rien
 concevoir en dehors de cette forme, dans laquelle il est
+emprisonné.
 Les sensations ou événements psychologiques nous
 apparaissent et nous apparaîtront toujours comme successives. — Erreur! répondent des métaphysiciens
 malades, et voici le petit conte fantastique qu'ils ont
+inventé :
 Vous êtes, disent-ils, perpétuellement victimes d'une
 illusion d'optique mentale: les événements, que vous je
 croyez successifs, sont écrits de toute éternité sur le
@@ -3529,6 +3684,7 @@ que nous connaissons clairement se meut; tout naît, vit,
 évolue, meurt ou se transforme. C'est seulement par
 abstraction et d'une manière toute relative que nous
 pouvons parler de repos, d'immobilité et de durée
+indéfinie.
 
 Spinoza, daps ses heures de mysticisme, était très
 occupé de ce pseudo-concept. Il avait fini par y croire,
@@ -3560,11 +3716,12 @@ la définition des mots. Il semble plus simple et plus:
 ment des idées contradictoires. (1)
 M. Couturat a vainement essayé de réfuter la belle
 démonstration donnée par Cauchy (2) qui lui-même
+- J'attribue à Galilée :
 Supposons donnée toute la suite des nombres entiers,
 à nous pourrons former une autre suite exclusivement
 : composée des carrés de la première. Ainsi, la seconde
 à suite aura un nombre de termes égal nombre des
-termes de la première. la première contient tous les
+termes de la première. Or la première contient tous les
 FER nombres, tant carrés que non carrés; la seconde ne.
 contient que les carrés. La première a donc un nombre
 de termes plus grand que la seconde, puisqu'elle
@@ -3585,6 +3742,7 @@ que nous ne devons pas considérer la série indéfinie
 des nombres comme actuellement donnée. RATE CE
 . Cest cependant ce que font les mathématiciens,,
 lorsqu'ils nous parlent d'un infini positif actuel et Eee
+donné.
 M. Couturat cherche à nous faire avaler ce qu'il
 nomme lui-même « un merveilleux artifice
 : On ne commet pas une erreur en considérant un cercle
@@ -3614,6 +3772,7 @@ Dans l'essai d'explication de M. Couturat, il faut SE
 “4 somme d'éléments finis, quel que soit leur nombre, ne
 
 53 donnera jamais qu'une valeur approchée, donc toujours
+inexacte. »
 TEA La seconde partie du raisonnement consiste à prétendre, ce qui est inadmissible, qu'un nombre croissant
 indéfiniment deviendra infini; c'est dire que la négation
 deviendra affirmation, par quel miracle? Un nombre
@@ -3637,6 +3796,7 @@ contradictoires, et ce serait le fausser que de l'habituer
 à s'y résigner. Les mathématiques perdraient en partie
 leur principale vertu éducative.
 « Un esprit de rectitude et de rigueur, un esprit vraiment analytique tend à s'établir dans l'enseignement;
+Certitude logique.
 
 encore un pas, et les professeurs qui rejettent la chimère de l'infini, rejetteront aussi les notions inexactes
 sous lesquelles elle se déguise: les incommensurables à
@@ -3645,11 +3805,13 @@ ni fractions, en un mot le nombre continu. Les principes du calcul infinitésima
 cessé d'obscurcir la plus lumineuse des sciences, et
 l'étude des mathématiques sera la meilleure introduc-
 … tion à la vraie philosophie, c'est-à-dire la critique
-générale des connaissances. »
+générale des connaissances.
+RENOUVIER, Premier essai. »
 L'être infini. — Même pour raisonner sur les
 problèmes métaphysiques, nous devons toujours nous
 placer au point de vue humain, parce qu'il nous est
-… Tout être conscient débute par l'affirmation de sa
+impossible d'en sortir. …
+Tout être conscient débute par l'affirmation de sa
 propre existence. Le « Je suis » est la notion primordiale, elle précède la conscience de la pensée, opération -
 déjà plus complexe. On l'a dit cent fois, mais il faut le
 redire, la formule de Descartes a le tort d'intervertir
@@ -3690,7 +3852,8 @@ Se avec des formules algébriques, sans jamais substituer LE
 È au signe conventionnel la chose signifiée.;
 Nous devons nous défier beaucoup des expressions
 a l'Ensemble des êtres, le grand Tout, l'Univers, la Syn-
-: Ces expressions vicieuses portent en elles des contrase dictions latentes qu'il faut dégager. La distinction carde tésienne entre l''Infini et l'Indéfini peut seule nous;
+thèse totale, etc. :
+Ces expressions vicieuses portent en elles des contrase dictions latentes qu'il faut dégager. La distinction carde tésienne entre l''Infini et l'Indéfini peut seule nous;
 è mettre en garde contre certains sophismes de la méta-
 En Le monde extérieur, le Non-moi, est indéfini, il n'a”
 
@@ -3717,6 +3880,7 @@ nécessaire de la pensée humaine.
 
 L'Infini, si l'on donne à ce mot le sens négatif,
 sans limites, si on l'emploie dans le sens d'Indéfini,
+existe.
 
 L'Infini, au sens positif, l'Infini des spiritualistes,
 n'existe pas; c'est le Néant, ou mieux la Négation.
@@ -3724,7 +3888,8 @@ Nous pourrons continuer à dire que les parallèles se
 rencontrent à l'infini, mais cela signifiera qu'elles ne se
 rencontrent jamais. La négation exprimée par le préfixe
 - du mot infini, porte sur toute la proposition qni
-, Nous ne pouvons ni imaginer ni concevoir un Infini
+devient négative. ,
+Nous ne pouvons ni imaginer ni concevoir un Infini
 
 : qui serait en dehors de l'espace et du temps, en dehors
 du monde réel, au-dessus de la notion de cause et du
@@ -3744,10 +3909,12 @@ _L'Indéfini n'est ni unité ni totalité, il ne peut être
 : Les mots Unité et Totalité répondent à des concepts
 A finis, étroitement humains, ils conviennent aussi peu
 É à l'Indéfini qu'à l'infini dont ils sont les contradic…
+toires.
 On a essayé de distinguer l'Infini mathématique de
 lInfini métaphysique ou théologique, mais ces deux
 È pseudo-concepts sont frères. Il est bien difficile de conserver le second, lorsque l'on rejette le premier, après sa
 avoir démontré qu'il est contradictoire, c'est-à-dire
+absurde.
 L'idole. — « Il faut lutter contre les ombres que la
 , philosophie a douées d'un corps, avant d'aborder au
 pays de la lumière et des réalités toutes nues. L'idole

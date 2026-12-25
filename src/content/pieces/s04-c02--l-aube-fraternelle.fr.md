@@ -5,7 +5,7 @@ lang: fr
 title: L'aube fraternelle
 author: emile-moselly
 isAvertissement: false
-wordCount: 22152
+wordCount: 20194
 ---
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -26,6 +26,7 @@ d'artillerie de forteresse. Au cours de manœuvres, dans
 la montagne, par un temps assez dur, il avait contracté
 une pneumonie, qui, dans une constitution appauvrie
 par le surmenage intellectuel, et déjà entamée par suite
+d'hérédités fâcheuses, se transforma bientôt en phtisie
 
 Il faut vous dire que dans les hôpitaux, notre attitude à nous, médecins, est assez différente de la hauteur voulue des majors de corps de troupe. Tout en faisant la part des tempéraments et des humeurs particulières, il faut bien reconnaître que, n'ayant pas à faire
 face aux exigences de la discipline et à déjouer les
@@ -154,6 +155,7 @@ précieuse, elle hantera mon imagination avec ses
 moines d'autrefois, son plain-chant, les sonorités de
 l'orgue, elle amusera mes yeux par ses clartés matinales, son essor dans l'air bleu, par sa masse noire et
 confuse, son dessin hardiment simplifié, dans les soirs
+romantiques.
 
 Au pied, dans l'ombre humide des arcs-boutants,
 un petit jardin public, sous des allées de tilleuls,
@@ -173,17 +175,19 @@ je suis différent, avec mes mains blanches, mes vêtements plus soignés. Maît
 
 ; Voilà mon lit, ma place sur la planche à paquetage,
 mes crochets dans le bat-flanc, en face de la fenêtre
-étroite. Deux mètres carrés où tenir ma vie perdant
+étroite. Deux mètres carrés où va tenir ma vie perdant
 de longs mois.
 
 Déjà mon ancien s'est emparé de moi. Cest un
 ouvrier serrurier, un visage franc, énergique. Je crois
 que nous ferons bon ménage tous les deux. Quand
 il a appris que j'étais étudiant, un rire entendu a plissé
-ses lèvres: Alors un an à faire. se tirera, va, mon
+ses lèvres: Alors un an à faire. Ça se tirera, va, mon
+bleu !
 
 Le soir tombe. Le ciel bas et noir crève soudain, la
 pluie cingle les carreaux et la rafale siffle dans les longs
+couloirs.
 
 Mon cœur se noie dans les flots d'une immense tristesse, fine, grise, amère comme la cendre. Toutes sortes
 de terreurs me hantent, celle des lendemains, à ce tournant de ma vie, la peur physique de la lumière qui
@@ -200,7 +204,7 @@ Mon ancien a relevé les planches du châlit, les a mises
 en bateau, pour que je ne tombe pas la nuit. — Il se
 penche sur moi: « Tiens, voilà un foulard, les nuits sont
 fraîches, sous les combles. Mets-le autour de ton cou. »
-C'est dit d'une voix rude et maladroite, mais cela me
+C'est dit d'une voix rude et maladroite, mais cela me va
 
 l'Aube fraternelle
 
@@ -210,7 +214,7 @@ remercie gauchement, mais j'ai la sensation très nette
 qu'il me comprend, et que mes paroles en disent plus
 qu'elles n'expriment.
 
-Des pas sonnent sur le plancher. On on vient, puis
+Des pas sonnent sur le plancher. On va on vient, puis
 le calme descend dans la pièce où montent des soufiles.
 Le lit est étroit et dur, j'ai peur de me remuer, de glisser.
 Je flotte dans un demi-sommeil, d'où me tirent des sursauts brusques, qui font dans ma conscience des éveils
@@ -221,6 +225,7 @@ blonde et fine, d'un de mes maîtres sous son binocle
 d'or, dans un couloir vitré, les moulages des marbres
 d'Égine, les grands quais, des bois, des pans de fleuve
 aux moires brillantes de soleil; les pignons aïgus de la
+petite ville.
 
 Tout à coup, une sonnerie dans la cour du quartier
 m'éveille tout à fait. J'écoute, le cœur battant.
@@ -268,6 +273,7 @@ de la syrinx parmi ses chèvres.
 La nuit venue, nous allions sur les quais, le long de
 l'eau noire qui roulait de l'argent et de l'or. — Nous
 aimions les mêmes poètes que nous lisions dans de
+jeunes Revues, aux couleurs nuancées, riches seulement
 d'espoir. — Nous recherchions les rythmes subtils et les
 vocables bizarrement somptueux. — La poésie était une
 essence précieuse qui ne se vendait qu'en flacons de
@@ -368,6 +374,8 @@ Et l'autre, le Parisien, se tourne vers la compagnie,
 la prend à témoin, commente d'un clignement d'yeux et
 d'un sourire:
 
+— Tu vois,
+
 Et d'autres enfin, Parisiens également, d'allure inquiétante, avec de mystérieux tatouages sur la peau, sur
 qui on se chuchote des histoires, qui parlent de sonner
 les pantes, nous font la démonstration familière, avec
@@ -400,10 +408,11 @@ frôlé, coudoyé dans la rue, les prévenances de mes
 vain l'égalité était-elle inscrite aux murs des monuments
 publics, les mœurs, les convenances, les barrières
 élevées par l'orgueil et l'égoïsme m'en séparaient.
-Je l'ai représenté dans le roman, mais je sais bien
+Je l'ai vu représenté dans le roman, mais je sais bien
 que ces images sont fausses, embellies ou trivialisées,
 défofmées par la vision de l'artiste et les exigences de
-Pourtant j'ai Michelet: quel hymne en l'honneur
+PArt.
+Pourtant j'ai lu Michelet: quel hymne en l'honneur
 de son énergie, de sa bonté originelle. Le vieux Jacques
 Bonhomme, courbé sur les sillons lointains, enténébrés,
 lève sa face terreuse et vient vers moi, la cognée à la
@@ -446,7 +455,7 @@ fenêtres de verre dépoli n'ont pas de regard. La petite
 ville, devenue une immense caserne, où roule chaque
 année le flot tumultueux, bientôt discipliné, des Français de toutes provinces, voit avec stupeur ses coutumes
 d'autrefois disparaître, ses vieilles familles se disperser,
-ses vieux hôtels s'emplir du et vient d'étrangers. Et 1}
+ses vieux hôtels s'emplir du va et vient d'étrangers. Et 1}
 lentement, avec un plaisir subtil d'imagination, je le
 cherche à découvrir, derrière sa banalité présente, sa
 
@@ -454,6 +463,7 @@ cherche à découvrir, derrière sa banalité présente, sa
 cinquante ans en arrière, moitié ville et moitié village,
 avec ses bourgeois récoltant leurs vins, cueillant leurs
 houblons, ses vignerons, la hotte au dos, la serpette
+aux genoux.
 
 J'allais par les rues pavées de cailloux pointus. Parfois
 dans les petites places désertes, je distinguais dans le
@@ -493,7 +503,7 @@ Des rires mauvais se lèvent derrière lui.
 
 Le lendemain c'est au tour d'un autre.
 
-Ils n'ont pas le temps de cultiver leur délicatesse.;
+Ils n'ont pas eu le temps de cultiver leur délicatesse.;
 
 Et parfois, ils ont comme un remords, ils se consolent
 
@@ -507,10 +517,11 @@ Oh! ces phrases stupides, ces refrains idiots, ces
 scies désespérantes, ils les entendent avec une joie
 toujours épanouie, une admiration toujours renaissante,
 celui qui les lance a toujours l'air important de celui
-qui en dire « une bien bonne ». Tout le jour, la grosse
+qui va en dire « une bien bonne ». Tout le jour, la grosse
 bêtise passe et repasse dans l'air avec un bourdonnement obsédant de mouche qui se heurte aux vitres et À
 repart. C'est qu'ils sont jeunes et tout d'instinct, et que
 le comique n'est pas dans les choses qu'ils disent mais
+en eux.
 
 Les jours se succèdent, pareils, sans aucun événement qui tranche dans leur trame grise et uniforme. Le
 matin, tandis que le réveil sonne dans la cour, et que
@@ -546,13 +557,14 @@ ma solitude et faisaient un accompagnement très doux
 parfums. Les cités où j'ai vécu en imagination n'ont
 plus pour moi leur cortège de visions; les noms harmonieux de la Hellade n'éveillent plus en moi de longs
 échos. Ma vie devient plus réelle, plus terne, et plus
+âpre.
 
 Par une compensation dont je suis surpris, et que
 j'analyse curieusement, car j'étais loin de m'y attendre,
 mes sensations les plus rudimentaires, celles du corps
 humain qui peine, qui souffre, qui a faim, qui a froid,
 sont plus riches, plus étoffées, et m'ouvrent un champ
-d'études presque infini. me semble que par elles
+d'études presque infini. II me semble que par elles
 j'atteins les racines profondes de mon être, que je
 prends conscience d'une vie obscure, puissante, active,
 qui m'avait été voilée jusque-là.
@@ -606,16 +618,20 @@ rythme le chatoiement des couleurs.
 
 Crépuscules de mars, pleins de tendresses indécises.
 
-Les hommes, qui vous ont tant chantés, n'ont vous
+Les hommes, qui vous ont tant chantés, n'ont pu vous
 profaner. Toujours vous engluez nos cœurs dans le
 réseau de vos clartés, de vos odeurs errantes. Joies
 banales, qui éveillent dans nos êtres un frisson toujours
+nouveau.
 
 Un léger bruit de pas. C'est le soldat Finoche, qui
-rôdant par me rejoint dans ma cachette.
+rôdant par là me rejoint dans ma cachette.
+
+— As-tu du perle?
 
 J'ai du perle, et des feuilles, il roule une cigarette,
 l'allume, s'allonge à mes côtés, les pieds dans l'herbe
+humide.
 
 Finoche est un de ces « Pantruchards » qui m'inspirent
 de la curiosité et de l'horreur. Il court des bruits sur
@@ -636,7 +652,7 @@ qui l'entoure, il accentue sa canaillerie par fierté. Il
 montre avec mystère un tatouage qu'il a au pouce de
 la maïn droite, le même qu'ont les camaros du bat d'Af.
 Même que, quand il est arrivé ici, le major lui a dit,
-voyant le signe: « Allez à la Villette; c'est qu'on
+voyant le signe: « Allez à la Villette; c'est là qu'on
 marque la viande. » Grâce à lui, je connais les ponts où
 l'on peut dormir à l'aise, ceux où les courants d'air
 sont si vifs, qu'on est forcé pour se réchauffer, de se
@@ -655,6 +671,7 @@ traîne sur le sol. Ses yeux gris luisent entre les paupières clignotantes; ses
 par la chique, son visage flétri n'a pas d'âge, sur ses
 joues glabres se tordent quelques poils follets décolorés. Il a fini sa cigarette: soigneux, il prend le mégot,
 le met dans le fond de son képi qu'il replace sur sa
+tête.
 
 Il me confie un cas de conscience:
 
@@ -665,8 +682,9 @@ l'Aube fraternelle
 tu sais, le rouquin qui est de Charonne. Ben sûr;ila
 une femme en ville. Il a attrapé trente jours de grosse.
 Crois-tu qu'elle lui a envoyé quarante sous et un paquet
-de tabac. C'est tout. Ah là, si j'avais une gonzesse
+de tabac. C'est tout. Ah là, là, si j'avais une gonzesse
 pas plus à la manque, c'que j'lui rentrerais dans la
+peau.
 
 J'acquiesce vaguement. M. Nisard n'a-t-il pas dit
 qu'il y avait deux morales.
@@ -677,8 +695,7 @@ se cure les ongles avec son couteau, un lingue solide,
 par un anneau de métal.
 
 Je suis des yeux cette lueur d'acier, coupante et
-
-.
+froide. .
 
 Il a neïgé tout le jour.
 
@@ -706,7 +723,7 @@ fait filer la lampe, entre un nouveau-venu.
 
 On le salue de cris, d'exclamations joyeuses.
 
-C'est Émile! « Tiens, comment va, le pays? »
+C'est Émile! « Tiens, comment ça va, le pays? »
 
 Il s'approche, dans un grognement, prend en passant une poignée de feu, et se dirige vers son lit, maussade.
 
@@ -727,13 +744,14 @@ Je le vois mieux. Il est gras à lard, ses petits yeux
 aux cils pâles sont noyés dans la panne- qui matelasse
 ses joues, quelques brins de moustache tombent aux
 coins de ses lèvres. Ses traits sont figés dans une
+morne stupeur.
 
 Les anciens nous renseignent.
 
 C'est un Vosgien. Quand il vint ici, les premiers
 temps, il étonna tout le monde par sa voracité, il
 engloutissait une grande terrine de rata. Jamais on n'a
-rien en faire; il ne sait même pas marcher au pas:
+pu rien en faire; il ne sait même pas marcher au pas:
 de garde à l'arsenal, il n'a pas rendu les honneurs au
 général, qu'il prenait pour un pompier. Son plaisir est
 d'aller dans la cour, de prendre des pierres et de les
@@ -744,7 +762,7 @@ fait redescendre ce soir.
 
 Je comprends. Bûcheron, segard, ou pâtre des hautes
 chaumes, habitué à vivre avec ses vaches dont les clarines sonnent là-haut, dans l'air vif, sur les prés tapissés de gentianes drues ‘et d'anémones larges comme
-des nénuphars, il n'a plier son corps indolent et ses
+des nénuphars, il n'a pu plier son corps indolent et ses
 
 À membres épais aux gymnastiques compliquées, son
 
@@ -761,12 +779,14 @@ quand une corvée de vigoureux compagnons, COmmandée pour la fête, le conduit 
 frotte sur le rebord de l'auge avec une brosse de chiendent.
 
 Sans dire mot, il roule sa couverture, ouvre son lit,
+se couche.
 
 D'autres chauffeurs arrivent, qui nous apprennent
-qu'il a failli causer un déraillement: une erreur d'aiguillage. Il ne pas y couper de ses quinze jours de
+qu'il a failli causer un déraillement: une erreur d'aiguillage. Il ne va pas y couper de ses quinze jours de
+grosse,
 
 Et des propos s'échangent, des rires partent. « Quelle
-bonne blague. Pas de danger. On rire. »
+bonne blague. Pas de danger. On va rire. »
 
 Les heures passent: l'appel, le margis de semaine
 passe en coup de vent dans la carrée; on se couche, on
@@ -779,6 +799,7 @@ allumé jette des lueurs dansantes sur les murs et nous
 laisse entrevoir, à nous autres bleus, béants sur nos
 lits, un piquet d'hommes en grande tenue, gants blancs,
 jugulaire au menton, dolman de parade, raides sous les
+armes.
 
 l'Aube fraternelle
 Un autre, encapuchonné dans un manteau à pèlerine,
@@ -792,6 +813,7 @@ la tête, en sort, éperdu, se traîne, bannière au vent, sur
 le plancher, demande grâce.
 Grave, exécutant le maniement d'armes avec un
 sérieux imperturbable, le piquet rend les honneurs au
+condamné à mort.
 Sournois, un homme qui s'est glissé dans l'ombre,
 cingle ses fesses nues de toute la volée d'eau de la
 cruche, tout le monde rit à se tordre, et lui, délivré de
@@ -883,6 +905,8 @@ de la rafale, qui s'arrête puis repart, plus haute, plus
 effrayante, où il y à tant de rages parfois qu'elle vous
 donne l'idée d'êtres invisibles déchaînés dans les
 
+ténèbres.
+
 Du noir, du noir, du noir. À quelques pas de moi,
 un mur d'ombre; je distingue à mes pieds un champ
 avec quelques chaumes, derrière moi la guérite et le
@@ -937,6 +961,7 @@ Le camarade rejoint en courant son poste. Elle ne vient
 pas jusqu'à nous; elle s'arrête au corps de garde, puis
 repart, le falot se balance, disparaît derrière les arbres,
 reparaît. On ne le voit plus. D'ailleurs on vient nous
+relever.
 
 Au matin, je reviens au même poste. Des nuages bas
 filtre une aube douteuse; une lumière jaunâtre et livide
@@ -950,6 +975,8 @@ flancs gazonnés; des touffes de saules ont gardé quelques feuilles jaunies par
 Des chaumes grisâtres et détrempés, de la prairie inondée où roulent des vapeurs blanches, de la terre
 boueuse se lève une tristesse infinie, qui me tombe sur
 le cœur, le noie. J'ai froid; de grands frissons traversent ma chair enfiévrée.
+
+Le camp
 
 Figurez-vous une plaine, nue, immense. et
 quelques petits bois de pins chétifs et rabougris, allongeant leurs branches au ras du sol, rapetissés par toute
@@ -1063,6 +1090,7 @@ boivent, ils mangent, avec de gros rires, de grosses -
 plaisanteries, le cœur épanoui, et la rate dilatée.
 Deux Lorrains causent de leurs villages qui se touchent, parlent de leurs champs, de leurs vignes, des
 filles de tel endroit qui sont faciles, voire du prix du
+bétail.
 Un Flamand chantonne entre ses dents la chanson
 du petit Quinquin. On l'interrompt, on se moque de lui
 et de son accent:
@@ -1096,6 +1124,7 @@ Il ne sait plus, il s'arrête, repart, s'embrouille. Sa maladresse lui donne du 
 ronds, stupides. Boche le serre sur son cœur et lui.
 bégaye, avec des larmoiements d'ivrogne, qu'il est une
 vieille bête et une vieille branche. Il l'écarte impatienté et continue bravement son récit auquel nous ne
+comprenons rien.
 Il y est question d'une nouvelle mariée, d'un curé
 paillard et libidineux, venu en droite ligne des fabliaux
 du Moyen-Age, d'un chandelier dont je ne saurai jamais
@@ -1120,6 +1149,7 @@ pieds, geignent, grognent, s'éveillent dans des jurons.
 La fête se prolonge, la chandelle qui touche à sa fin,
 grésille, fume, jette de grandes lueurs qui tombent
 tout à coup, on entend au loin de sourds roulements de
+tonnerre.
 
 Stupeur. Par la porte basse de la tente, apparaissent
 deux longues jambes, des bottes, des éperons qu'ils
@@ -1160,11 +1190,14 @@ bandoulière un sac de toile grise. Il tient à la main une
 clarinette de buis, cerclée d'anneaux d'ivoire, avec des
 clefs de cuivre. Il joue des airs, des pas redoublés, des
 
+marches.
+
 Il passe lentement sur le front de bandière. Sa haute
 taille emplit le couchant glorieux.
 
 C'est l'heure où les hommes, assis en cercles, causent,
 fument, raccommodent leurs vestes et leurs effets de
+treillis.
 
 Parfois il chante; sa voix est éclatante et rauque,
 éraillée parfois et trouée de misère.
@@ -1176,6 +1209,7 @@ vieille l'a composée aux feux du bivouac?
 
 Elle chante la gloire de l'Autre. Gloire élimée et qui
 montre la corde. La chanson, dans les étapes nombreuses, sur la route des temps, a laissé tomber ses
+rimes.
 
 Mes enfants j'en ai bien d'autres
 
@@ -1197,7 +1231,7 @@ Les nôtres ne comprennent pas le passé. Si l'aiguille
 tombe de leurs doigts, c'est qu'ils rêvent aux blés
 lourds qui ondulent, aux moissons pacifiques, aux labours d'où se lèvent, le matin, des vapeurs blanches.
 
-Et la légende napoléonienne s'en sur la route poudreuse, où tombe la nuit, son sac de toile grise plein
+Et la légende napoléonienne s'en va sur la route poudreuse, où tombe la nuit, son sac de toile grise plein
 de pain dur et de morceaux de biscuits que les nôtres;
 lui ont donnés.
 
@@ -1266,6 +1300,7 @@ somptueux d'un vert profond et lourd parfois teinté de
 roux. Dans l'immense étendue grise, les herbes avaient
 reverdi par places, et sur ce tableau, le couchant jetait
 une teinte chaude, transparente et claire comme une
+laque.
 
 Les ouvrages de craie étaient d'une blancheur dorée.
 Pareils à des façades, au milieu de cette couleur fauve,
@@ -1294,6 +1329,7 @@ La lune est au milieu du ciel pâle et limpide. Et son
 dur éclat se trouble, s'attendrit, se voile de buées roses,
 comme troublé par les effluves ardents que la terre
 exhale vers les astres, par les nuits d'été, après les
+journées chaudes.
 
 Au bas de la pente, dans un pli du terrain, les cônes
 des tentes alignées blanchissent vaguement, de molles
@@ -1325,6 +1361,7 @@ côtés, sur ma tête, le long des branches. Je m'endors,
 et quand je me réveille le lendemain, le soleil est déjà
 haut, des oiseaux chantent. Il me semble que je sors
 d'une eau fraîche, tant j'ai le corps reposé et l'âme
+alerte.
 
 D'autres couchers de soleil somptueux où les derniers
 rayons flambent comme des torchères sous des nuages
@@ -1349,6 +1386,7 @@ sur la plaine. De loin c'est comme l'étrave d'un vaisseau
 qui fendrait l'air. Nous sommes l'équipage de ce vaisseau, muni de réflecteurs, de tourelles, de canons,
 d'appareils électriques; seuls, bien seuls, perdus dans
 la plaine immense qui s'étale à nos pieds comme une
+mer.
 
 Je vais m'asseoir sur un mur de pierres sèches à
 l'avant, et j'y passe de longues heures, les matins de
@@ -1372,6 +1410,7 @@ mes pieds, comme une carte gigantesque, avec les;
 routes, les cours d'eau marqués d'un trait net, immense
 échiquier où demain peut-être le hasard, mettant en
 mouvement les corps d'armée, jouera la suprême
+partie.
 
 Tout le jour on travaille dur; on remue les terres, on
 fait des gabions et des fascines. La soupe mangée à
@@ -1400,12 +1439,14 @@ et du sol spongieux, tapissé d'épaisses mousses, s'épanchent intarissables et
 sur leurs lits de cailloux ou dorment sous un rideau de
 
 jones fins; toute la vie fluide et fuyante qui jaillit de la
+terre.
 
 Vers le soir l'ombre y est fraîche et pleine d'odeurs
 d'herbes, des fruits sauvages, qui pourrissent sur le sol.
 C'est un grand silence, traversé seulement par des
 poursuites de bêtes dans les fourrés, par le halètement
 de la machine à vapeur qui élève l'eau d'une source
+jusqu'au fort.
 
 L'été s'avance et déjà les fruits du cornouiller rougissent.
 
@@ -1451,6 +1492,7 @@ sources, où les troncs de pommiers noueux émergent!
 de l'herbe haute et drue. De fines odeurs de mirabelles
 müres y flottent et des vaches appuyant leurs têtes sur:
 les palissades de planches vous suivent d'un regard
+étonné.
 Je l'ai traversée l'autre nuit, rentrant de permission.
 La lune à son premier quartier, posée au bord de À
 l'horizon, versait des lueurs confuses, mystérieuses, et
@@ -1460,7 +1502,7 @@ Tout dormait, on croyait surprendre dans le frémissement léger du vent le brui
 Une paix infinie tombait sur les toits endormis, on
 entendait dans les crèches les vagues bruits de chaînes à
 
-des bêtes qui heurtaient leurs mangeoires. Et haut
+des bêtes qui heurtaient leurs mangeoires. Et là haut
 d'autres hommes dormaient, qui se préparaient aux
 œuvres de mort, et dans les clartés blêmes, les ouvrages
 blancs luisaient étrangement sur la côte. Et tout à
@@ -1518,6 +1560,7 @@ Il répond doucement: « Ben sûr ».
 
 Mais tout cela n'est rien. C'est bon le confort, les souliers larges, les vêtements souples, la soupe chaude. —
 Sans doute, mais il est flatté au plus profond de sa
+vanité :
 
 Il a l'orgueil d'être artilleur.
 
@@ -1551,6 +1594,7 @@ côté des vaisselles ridiculement minuscules dévolues à
 la « troisième du quatre ».
 
 Justement voiciune occasion de bien prendre notre
+revanche.
 
 Notre petit chien Canon joue avec le chien des sousofficiers d'infanterie.
 
@@ -1558,11 +1602,12 @@ Car nous avons un chien à nous, un méchant petit
 roquet jaune, qui boitille, sa patte ayant été écrasée
 par une roue. On lui prête des trésors d'affection et
 d'intelligence, on raconte qu'il fait la tournée des forts,
-à la suite du planton qui à la ville chercher les
+à la suite du planton qui va à la ville chercher les
 lettres, quand toutes les batteries sont dispersées.
 est deux jours au Redan, deux jours à Mortfontaine,
 deux jours aux Romont. — Comme ça, il ne nous oublie
 pas, il nous voit tous. » De fait, il fait ici quelques rares
+apparitions.
 
 Le chien des fantassins est un caniche tout blanc,
 tout mignon, bien tondu en lion, avec une peau fine et
@@ -1574,7 +1619,7 @@ frétille au bout de la queue.
 Jean Hersapuech l'a vu, il le regarde fixement, visiblement absorbé, les sourcils froncés. Tout à coup sa
 face s'épanouit en un rire énorme.
 
-Il a trouvé. Il en faire une bien bonne. Vlan, y
+Il a trouvé. Il va en faire une bien bonne. Vlan, ça y
 est. Il empoigne le chien ahuri, en trois coups de pirceau du pot à minium, voilà un chien rouge, d'un beau
 rouge vif, rouge comme les culottes du sergent, un vrai
 chien d'infanterie. Deux heures après, quand les fantassins reviennent du tir à la cible, un animal bizarre,
@@ -1618,6 +1663,7 @@ forêt, les femmes aux champs. Quelques poules picoraiïent sur les fumiers et d
 à la porte des granges...
 
 J'ai passé toute cette journée de dimanche dans la
+forêt.
 
 J'ai suivi les allées larges, pleines d'herbes, de gramens tremblotants:; sur les revers des fossés, des
 champignons s'étalaient, énormes, bruns, d'un jaune
@@ -1627,6 +1673,7 @@ l'Aube fraternelle
 cela sentait le bois pourri, les feuilles croupissant dans
 les mares, la mousse humide. Parfois un parfum plus
 léger sorti des hautes digitales pleines de rosée vibrait
+délicieusement.
 
 Par places, les fourrés s'épaississent; des mouche-
 
@@ -1730,6 +1777,7 @@ s'efforcent de triompher de l'adversaire par le pittoresque de linjure, de lui a
 poing le vocable rare et l'épithète ingénieuse. Ils
 finissent par se ruer l'un sur l'autre, par se rouler dans
 la poussière, d'où ils se relèvent, suant, soufllant,
+heureux.
 
 Leurs armes sont plus compliquées et plus dangereuses. Mais s'ils marchaient au combat, comme les
 héros d''Homère, ils diraient encore des injures à l'ennemi.
@@ -1746,6 +1794,7 @@ qui griffent le fer, à la manœuvre à pied, les ongles
 saignants et douloureux. Chaque fois que notre troupe
 au matin traversant la cour se dirige vers le réduit où
 sont les masses, les pioches, les barres à mine, un
+frisson d'angoisse me traverse.
 
 Je fais si peu de besogne avec tant de peine. Je ne
 saurai jamais relever ma pelle lourde de terre, avec:
@@ -1768,7 +1817,7 @@ semaines avec des poupées grotesques de linge au bout
 des mains.
 
 Cette fois, il paraît que ce sera plus dur encore. Les
-camarades ont dit: « barder! »
+camarades ont dit: Ça va « barder! »
 
 On fait des plates-formes pour les grosses pièces. IL
 faui ranger de lourds madriers et des lambourdes dans
@@ -1789,7 +1838,7 @@ m'apercevoir que c'était un mauvais poste.
 
 Dans le chemin de communication de la batterie, une
 marmite de goudron est posée sur quatre grosses
-pierres, au-dessus d'un feu. On y chercher le coaltar
+pierres, au-dessus d'un feu. On va y chercher le coaltar
 chaud et on l''étend à grands coups de pinceau sur les
 bois des plates-formes.
 
@@ -1802,7 +1851,7 @@ l'Aube fraternelle
 poursuit la nuit, dans mon sommeil, le flot noir et visqueux me submerge; roule le cœur défaillant, tordu
 de nausées. Mes mains, comment les laver, les avoir
 blanches, nettes? Il faut les arroser d'huile de lampe,
-pouah! les frotter de savon noir. ne suflit pas, je
+pouah! les frotter de savon noir. Ça ne suflit pas, je
 fais comme les autres, je les râcle sur le rebord en
 pierre de l'auge, je les polis, je les use.
 
@@ -1835,12 +1884,13 @@ douleur. Le sang gicle, s'épanche, et sur mes plaies
 tombe la chaleur implacable du soleil, qui les fouille,
 
 les avive, les creuse d'une morsure lancinante et
+tenace.
 
 Je me rappellerai toujours avec horreur le supplice
 que j'ai enduré le samedi de la semaine maudite.
 Libre, je suis descendu à la ville voisine. J'avais une
 douzaine de kilomètres à faire sous le grand soleil de
-midi. Les rayons ardents tenaillaient si douloureusement la chair vive de ma face et de mes mains saignantes, que j'ai m'asscoir sur le revers du fossé,
+midi. Les rayons ardents tenaillaient si douloureusement la chair vive de ma face et de mes mains saignantes, que j'ai dû m'asscoir sur le revers du fossé,
 prêt à défaillir. Parmi des pierres moussues, sur un lit
 de cresson et de menthes parfumées, des sources jaillissaient, vivifiantes et bonnes, roulant dans leurs eaux
 toute la fraîcheur odorante des sous bois; nymphes aux
@@ -1850,6 +1900,9 @@ hommes avaient ouvertes dans ma chair. Je trempai
 dans les ruisseaux des bandes de toile, des mouchoirs; j'en bandai ma tête et j'en enveloppai mes
 mains, marrêtant de temps à autre pour arroser le
 pansement d'eau fraîche, et je pus continuer ma
+route.
+
+Heures douces.
 
 Je suis venu m'échouer, après une longue promenade,
 
@@ -1861,6 +1914,7 @@ ravissement mes lèvres dans mon verre plein de vin;
 rose, frais comme de l'eau de source et qui sent la
 framboise. Je mets mes coudes sur la table, et la tête
 dans mes mains je rêve. Tout ce grand calme me
+grise.
 
 Oh la douceur de cette halte exquise, dans la bonne
 
@@ -1910,7 +1964,8 @@ roulent sur les rails, avec un sourd grondement qui
 emplit les voûtes de pierre, les plaques tournantes
 sonnent, des portes métalliques battent. Dans la cour
 on entend la trépidation d'une machine à vapeur, qui
-actionner la dynamo pour les projecteurs électriques. Les hommes sont répartis en équipes de travail
+va actionner la dynamo pour les projecteurs électriques. Les hommes sont répartis en équipes de travail
+ou de combat. C'est un va et vient de bourgerons de
 toile et d'uniformes. Ceux qui vont se battre, en collection de guerre, sac au dos, partent le long des chemins pierreux vers les batteries avancées. Déjà sous les;
 peupliers de la route, dans la plaine, défilent en longues
 masses d'un bleu sombre les régiments d'infanterie.
@@ -1949,6 +2004,7 @@ de l'épaisseur de la voûte de métal. On songe malgré
 soi au choc formidable des obus de rupture tombant sur
 nos têtes, ébranlant la masse de métal, l'ébréchant, la
 fendant. Sur des affûts de fonte reposent côte à côte
+deux lourds canons, jumeaux monstrueux, si pesants
 qu'il faut pour les lever, leur donner l'angle, une presse
 hydraulique, toute une complication de pompes, de
 pistons, de manœuvres.
@@ -2017,6 +2073,7 @@ Autour d'eux tournent des convoitises, des complaisances s'empressent intéress�
 ; de la pièce leur offrent de « faire leur truc s'emparent
 de leurs armes, les visitent et les nettoient, dans l'espérance d'une aubaïne inattendue, quelques sous à
 gagner, une chopine de vin blanc à lamper, à la
+cantine.
 Leur venue est un sujet de conversations inépuisables. On rappelle de vieux souvenirs, on raconte des
 histoires, on parle du gros, qui faisait l'exercice sur la
 planche à pain, du petit qui avait du bon tabac de Belgique, de cet autre qui était si bête qu'on lui avait fait,;
@@ -2024,7 +2081,7 @@ pour une revue, badigeonner le plancher sous son lit avec
 du blanc de guêtre étalé au pinceau. Et les propos vont
 leur train; mais la conclusion inattendue est toujours
 
-la même, conclusion qu'on proclame en chœur: Non
+la même, conclusion qu'on proclame en chœur: Non ça
 n'est pas juste, des pères de famille qui ont des enfants,
 un commerce des fois. Ils ne devraient pas venir ici.-
 « Nous au moins, nous faisons notre temps, et nous
@@ -2043,6 +2100,7 @@ un haussement d'épaules:
 
 —Si c'est pas malheureux. Pour ce que vous faites ici.
 Comme si vous ne seriez pas mieux à côté de vos
+femmes.
 
 Je m'approche des nouveaux venus, et je cause volontiers avec eux. Ce sont des hommes faits: leur conversation est savoureuse, la vie en les modelant, leur a
 
@@ -2051,6 +2109,8 @@ tout à fait à ceux qui m'entourent. Ceux qui viennent
 des champs apportent une âme simple et rude, un fort
 
 accent du terroir, un langage plein des odeurs de la
+
+terre.
 
 En voici un qui nous plaît moins. C'est un domestique
 de bonne maison; il doit servir dans un château, il
@@ -2077,7 +2137,7 @@ de ses gestes. Les ouvriers parisiens surtout ne peuvent
 s'empêcher de temps à autre de lancer un brocard au
 larbin. Il faut entendre Boche, d'un bout de la chambre
 à l'autre, lui jeter par dessus les paillasses alignées,
-son titre injurieux et solennel: « là-bas, le valet de
+son titre injurieux et solennel: Hé « là-bas, le valet de
 chambre ». Il en a plein la bouche. L'autre répond, sans
 avoir l'air de comprendre. Et ce sont des allusions perfides « à la voiture de Monsieur, au pot de chambre de
 Monsieur ». Dans quelques propos évasifs, nous avons
@@ -2177,12 +2237,14 @@ de lui avoir donné une foi robuste dans leur efficacité. À
 sans mystère. À
 Il fait le charroï des bois de grume à Paris. Chose:
 curieuse, il a le plus profond dédain pour la grande
+ville, où il y a trop de monde, pas de bon air; il ne s'y
 arrête jamais à ses voyages. Ce charroi l'occupe, quand
 les travaux des champs chôment, et lui fait gagner
+beaucoup d'argent.
 Mais ce qui revient toujeurs dans ses propos, c'est
 une inquiétude pour ses bêtes. « Quand le maître n'est
 pas dame... vous savez, on a beau avoir confiance,
-les autres n'est pas vous... si j'avais une permission,
+les autres ça n'est pas vous... si j'avais une permission,
 j'irais faire un tour là-bas et je serais plus tranquille.
 Justement j'ai un cheval qui a souvent des coliques.
 C'est mauvais ces tranchées, il faut rester toute la nuit À
@@ -2192,6 +2254,7 @@ vieux blanc, encore solide du collier: « J'ai commencé:
 avec lui, il y a plus de vingt ans, mais quelle bête. Je
 lui collerais la charge de quatre autres, qu'il démarrerait encore. » Et il ajoute, et cela est beau: « Ah! celui-là,
 ne sortira pas de chez moi. Il y crèvera, dans l'herbe;
+jusqu'au ventre. »
 Ce matin justement, par une aube grise et pluvieuse,
 nous étions penchés à la fenêtre ouverte, attendant le
 moment de descendre dans cour. On sortait de l'écurie le cadavre d'un pauvre cheval mort pendant la nuit.
@@ -2222,6 +2285,7 @@ des chiens aboient.
 
 Nous passons, nos trompettes sonnent en fanfare, et
 les filles, la chevelure ébouriffée, soulèvent un coin du
+rideau.
 
 Des odeurs de matin traînent dans la fraîcheur exquise
 de l'air, cela sent bon l'étable, le foin coupé dont les
@@ -2242,13 +2306,14 @@ lève du sol, nous enveloppe, nous prend à la gorge,
 . dessèche nos lèvres. Les sources sont taries; on traverse
 des plateaux rocailleux où le soleil tombe en coulées
 de métal sur des pierres rongées de mousse. Pas un
+arbre.
 Alors, dans la chaleur accablante qui monte du sol,
 une torpeur vous prend. Une à une les idées s'éteignent
 dans le cerveau; une, deux, une, deux, la tête baissée
 vers la terre; les yeux suivent le mouvement des
 guêtres blanches de l'homme qui vous précède: les
 quarts miroitent sur les vestes blanches de poussière.
-Une, deux, on marche machinalement, le et vient
+Une, deux, on marche machinalement, le va et vient
 des mains, des pieds, l''ondulation des épaules, tous
 ces rythmes de la marche simultanés, répétés, identiques agissent à la façon d'un narcotique puissant et
 endorment la pensée. Et dans la demi-inconscience où
@@ -2306,12 +2371,13 @@ il me semblait que je me fondais dans les choses.
 Penchés sur moi, Jean Hersapuech et le laboureur
 de Senlis, me souriaient; ils étaient proches et lointains, et j'entendais leurs voix étranges et douces.
 
-— Allons mieux. — Avec une tendresse maladroite, ils raïllaient ma faiblesse, ils m'excusaient d'être
-si douillet. — n'est pas habitué à la dure.
+— Allons ça va mieux. — Avec une tendresse maladroite, ils raïllaient ma faiblesse, ils m'excusaient d'être
+si douillet. Ça — n'est pas habitué à la dure.
 
 Et le laboureur approchait de mes lèvres un quart
 plein de vin que l'autre avait versé de son bidon;
 passant sous ma tête sa grosse main calleuse, il me
+faisait boire lentement, à petites gorgées.
 
 Puis ils ont pris mon sac et l'ont porté, tour à tour.
 
@@ -2327,7 +2393,7 @@ couchés sur les planches du fond, d'autres perchés
 dans les barreaux de l'échelle, sur le devant.
 
 L'automne s'avance. Ces jours derniers, dans nos
-marches, nous l'avons bien en traversant les vignobles. Le manteau clair couleur d'émeraude jeté sur
+marches, nous l'avons bien vu en traversant les vignobles. Le manteau clair couleur d'émeraude jeté sur
 le flanc des vieux monts se fonce par places de pourpre,
 ou s'avive de jaune pâle. Ce n'est rien encore et pour
 s'en apercevoir il faut avoir un œil habitué aux colo
@@ -2344,8 +2410,11 @@ pommes de terre, chaumes gris, se perdent dans une
 brume légère, blanche, qui s'épaissit un peu plus loin,
 où se perdent les couleurs et les formes, qui flotte
 comme une mer impalpable et diaphane, qui serait
+montée jusqu'au ciel.
 
 Voilà que sur nos têtes, la voûte s'éclaircit, se subti-
+
+sa AU FORT
 
 1% lise, on devine que dans les hauteurs de l'air, le soleil
 
@@ -2366,6 +2435,7 @@ la brume se fond, se dissipe, s'envole, traîne en longs
 lambeaux que la brise efliloche, qui roulent et se
 déchirent à la cime des bois. Et le soleil emplit la
 plaine, sous le ciel bleu, où montent en chantant des
+alouettes.
 
 Voilà que les nôtres, ragaïllardis, chantent aussi.
 
@@ -2391,7 +2461,7 @@ par Boche), et se termine par un point d'orgue majestueux sur l'as de carreau.
 Quelques heures plus tard, nous sommes tous couchés
 derrière un talus de terre, les yeux fixés sur un point
 de l'horizon, où dans un renflement du sol luit comme
-un reflet de métal. C'est la tourelle qui tirer tout à
+un reflet de métal. C'est la tourelle qui va tirer tout à
 l'heure. Devant nous s'ouvre une plaine immense, avec
 des bouquets de saule, quelques labours et la ligne
 blanche des panneaux minuscules.
@@ -2425,7 +2495,7 @@ têtards, sont noyés jusqu'à leurs grosses branches.
 Les cafuts, les éclats, les culots sont audiable, au fond
 de l'eau, qu'ils y restent. Entre vingt, nous en ramassons
 bien une livre. Nous avons pour la porter seize sacs à
-distribution, de grands sacs où on met l'avoine.
+distribution, de grands sacs où on met l'avoine. Ça
 nous fait rire longuement cette livre de ferraille dans
 seize sacs portée par vingt hommes. Un mois à peine
 me sépare de la libération. Je vais reprendre ma vie de
@@ -2480,6 +2550,7 @@ Non, ce n'est pas ainsi, couché sur ce matelas, parmi
 mon paquetage, ce n'est pas ainsi que j'avais rêvé ce
 dernier voyage, cette descente des monts tant de fois
 gravis sous le soleil. J'ai l'air d'un blessé; et de quelle
+blessure! Oh! j'ai peur.
 
 Jetons de longs regards, bien longs, sur les champs
 de l'automne. Des souffles déjà froids passent dans les
@@ -2493,6 +2564,8 @@ Et d'autres printemps. Oh! les voir! Oui, d'autres
 printemps, pleins du tressaillement des sèves, d'autres
 encore lointains, sûrs, pleins du piétinement des foules,
 de la rumeur des mondes qui naissent.
+
+Le gérant : CnARLEs PÉGUY
 
 Imprimerie de Suresmes (E. PAYEN, administrateur), 9, rue du Pont. — 6607
 

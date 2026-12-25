@@ -5,7 +5,7 @@ lang: fr
 title: A chaque jour
 author: francois-porche
 isAvertissement: false
-wordCount: 8958
+wordCount: 9028
 ---
 paraissant vingt fois par an
 — 8, rue de la Sorbonne, au rez-de-chaussée
@@ -42,12 +42,12 @@ temps cette personne; elle recevra en octobre notre
 - Visiteur du jardin, prends garde que les roses
 . Ne s'effeuillent au cri des grilles longtemps closes.
 
-Ne pas réveiller le lion de granit,
+Ne va pas réveiller le lion de granit,
 Qui depuis tant de jours bâille sur un pilastre
 Que des abeilles dans sa gueule ont fait leur nid.
 « Vole, rends tes talons plus légers que les astres
 ; Qui glissent dans les nuits chaudes, silencieux...
-Ami, nos grands parents vécurent très vieux.:
+Ami, nos grands parents vécurent là très vieux.:
 … C'étaient de bonnes gens dont, en nous, la mémoire:
 … S'allie à l'odeur saine et franche de l'armoire
 — De famille, parfums de fruits, de linge frais,
@@ -69,7 +69,7 @@ Des lézards dorment sous les pierres, engourdis.
 L'herbe amoureusement monte aux genoux verdis
 D'une nymphe effrayée, et seul, au grand silence,
 Un taon dans une fleur bourdonne et se balance.
-Cependant, lourd de suc, imprimant son pied
+Cependant, lourd de suc, imprimant son pied nu
 Dans la vase, Septembre obèse est revenu,
 Et son souffle a rôti les raisins dans les treilles.
 Des mains, j'entends des mains froisser les pampres roux,
@@ -86,7 +86,7 @@ Du fond des temps venue, entonne une ariette,
 . Visiteur du jardin, si tes pieds sur la route,
 Ont saigné, rougissant l'herbe dure que broute
 L'âne veuf de Silène errant et détrôné,
-Si ton cœur, fastueux et misérable, est
+Si ton cœur, fastueux et misérable, est né
 Poëte, apte à souffrir du mal visionnaire,
 Viens, le dieu du logis est un dieu débonnaire,
 Assieds-toi sur le banc de mousse et ne crains plus.
@@ -101,7 +101,7 @@ Caresse, au cœur, d'un vieux soleil de Saint-Martin!
 « Heureux, car ils ont pu, guéris de l'âcre envie,
 Sourire, par dessus l'épaule, vers la vie
 - Vécue, et qui n'est plus, au bord du ciel lointain,
-Comme Paris, le soir, des tristes banlieues,
+Comme Paris, le soir, vu des tristes banlieues,
 Qu'un peu d'or qui palpite au fond des cendres bleues.
 
 Quand la ville, à Noël, agenouillée autour
@@ -272,6 +272,7 @@ Fume et sent bon,.
 Et je rêve d'amours anciennes, de.
 Le cigare aux lèvres. le temps fuit. ni
 Soudain, aux fentes des persiennes, por.
+à à Un éclair luit !
 Un bec de gaz au bout de la rue à
 File un chant aigu, flûté, plaintif... jIER
 È Dans le silence de l'heure indue De
@@ -397,7 +398,7 @@ Crispation de l'âme affolée, en l'instant
 De crève-cœur suprême où la voiture attend,
 Tous ces tableaux enfin d'une crise cruelle
 Étaient chose vécue, atrocement réelle!
-J'aurais voulu crier: « Ne t'en pas, j'ai tort,
+J'aurais voulu crier: « Ne t'en va pas, j'ai tort,
 Je aime! Vois mes pleurs, vois mes bras que je tords,
 Et vois mon orgueil à terre qui s'humilie!
 Pardonne, ou mieux encor, fais ce miracle, oublie!
@@ -446,6 +447,8 @@ Quand crépite la pluie en bulles sur la mer, À
 
 Mon âme dans le vent qui souflle est aux écoutes.
 
+LOIRE PROMENADES
+
 “HÉRUE à madame Simone Le Bargy
 
 C'était je ne sais quel matin, frais et nacré
@@ -453,11 +456,12 @@ Comme le poisson vif aux gluantes écailles
 
 Dans le filet tiré dont s'égouttent les mailles, +44
 À Un matin de santé, jeune, oublieux, sacré, ME
-De ceux où l'on s'en sur ses jambes, à l'aise,;
+De ceux où l'on s'en va sur ses jambes, à l'aise,;
 ._ Heureux d'être robuste et que le ciel soit clair!
 J'errais sur les récifs que découvre la mer,
 . Et qu'à son tour, à nu, l'aurore épouse et baise,
 - Les varechs pustuleux craquaient, les crabes verts
+à PUS.
 Grattant la vase se terraient à mon approche, PL:
 Ou, plus souvent, surpris dans l'amour, de travers non.
 S'esquivaient, emportant dans des fentes de roches À
@@ -504,13 +508,15 @@ Dont les échos sourds, quand le vent du large entre,
 à Comme le ciel à perte de vue est clair!
 ‘tr Beauté, flammes de joie en mon œil indigne,
 à Éblouissements dont ma paupière cligne.
-De son flanc blessé son sang coule. Elle a
+De son flanc blessé son sang coule. Elle a dû
 Aborder, pour y mourir, ce coin perdu.
 ; Elle dormait, à l'aube, sur la mer lisse...
 
 Comme une méduse, à fleur d'eau, vers l'azur
 Émergeait son ventre lumineux et pur.
 nes. Quelque steamer, peut-être, d'un coup d'hélice…
+
+Tee À
 
 Ah! l'automne et ses fins de jour, au vieux village,:
 Et ses squelettes noirs, sur le ciel encor clair,
@@ -637,6 +643,7 @@ Où se détend, Ô masque, l'orgueil que tu joues, À
 Fronts ravagés, vieillis, tout à coup, de dix ans,
 Plis des bouches, las de plaisirs ou méprisants,
 Et ce désordre des cheveux, ces pattes-d'oie,
+Flétrissures de la douleur et de la joie.
 Compagnons ballottés dans vos manteaux, pressés
 D'arriver j'ignore où, venant d'où je ne sais, à
 Vous que transperce, à chaque sursaut des voitures,
@@ -657,7 +664,7 @@ Odeur de houille, odeur de poussière et de cuir,
 De nous évader loin d'où notre âme est liée,
 Recluse en quelque chambre et sur soi repliée!
 Pour tout de bon, vraiment, un soir comme aujourd'hui,
-S'en aller, planter son âme sédentaire,;
+S'en aller, planter là son âme sédentaire,;
 Avec son pauvre fond de phrases et d'ennui,
 Et, dieu sait où, vagabonder... Grande est la terre!
 
@@ -704,12 +711,17 @@ Qui, couvé tout le jour, éclate! un cri de rage 1:53
 Etoufté, depuis l'aube, entre les murs, au fond
 Des cours, dans les bureaux où pèse le plafond “Lee
 
+l'AUEs
+
 Sur les têtes, et sous le toit vibrant de vitres
 7008 Des fabriques, parmi ce bruissement d'élytres:;
 Que font en s'allumant les lampes.
 O doux son;
 
+De la cloche disant la fin de la journée,
+
 Le pain gagné, la rue, au loin, illuminée,
+Par où l'on s'en revient hâtif à la maison.
 Après ces poêles, ces poussières, l'odeur rance,
 Des machines glissant dans l'huile, la souffrance
 Du revers de la main essuyée, Ô l'instant
@@ -745,7 +757,7 @@ Et tout ce qu'un brouillard sali de gaz, l'hiver,
 Ce brouillard de capitale, contient d'amer.
 En drap sombre, à grands pas, sous son noir parapluie,
 Vois s'agiter l'âme moderne qui s'ennuie.
-Mais plains l'être, surtout, qui s'en seul, perdu
+Mais plains l'être, surtout, qui s'en va seul, perdu
 Dans la cohue, et triste et si las pourtant n'ose:
 Rentrer chez soi, n'étant de personne attendu,
 Sans amour, sans un sein où sa tête se pose...
@@ -768,6 +780,7 @@ Qui planaït sur la ville ce jour d'avril, crève,
 
 De quel bonheur, vers quelle éclaircie apparue, “4
 D'azur pâle, en la perspective de la rue?
+L'Espoir !
 Si c'était vrai, pourtant, qu'elle colporte,
 Cette feuille d'un sou, l'espoir, de porte en porte.
 Si tous les yeux, ce soir, ceux-là rougis qu'éteint
@@ -823,6 +836,8 @@ Le cher mort! je sais bien, son âme n'est pas là, À
 Son âme sur les bouches vole, et sa couronne
 Est ailleurs. Mais, des mains d'une enfant simple et bonne
 Ces roses de faubourg, il dut aimer cela. il
+
+on uni nu es
 
 Notre amitié, quand j'y pense, je nous revois,
 
@@ -934,7 +949,7 @@ Où la ville, au loin, gronde et pousse un ahan sourd, 3 » Où, toujours, comme
 
 À travers le brouillard et la houille du soir, à
 
-Un sifllet monte et mourir dans le ciel noir... À
+Un sifllet monte et va mourir dans le ciel noir... À
 
 Oui, j'ai peur, car je sais, et mon âme recule,
 
@@ -1029,9 +1044,13 @@ Mais quel réveil, au coin du pont: un coup de feu
 A retenti. L'écho dans mon cœur vibre encore.
 C'était une nuit froide et pure, de ces nuits 1.6
 
+mors.
+
 Ointaines, où l'espace calme est si sonore
 
 Qu'on entend finement trembler les moindres bruits.: "#0
+
+TENTE
 
 Que pesait dans ce grand équilibre qui plane
 
@@ -1064,7 +1083,9 @@ L'éclat cruel. La rue est nette, unie, exacte
 
 ; Comme une décision prise et comme un acte.
 
-- Couple silencieux, ils vont, l'été, s'asseoir
+NUITS -
+
+Couple silencieux, ils vont, l'été, s'asseoir
 
 Dans les coins d'ombre des jardins et, tout un soir,
 - Sentent, de l'un à l'autre, à travers leurs mains nues,
@@ -1095,14 +1116,16 @@ Que savent-ils? Longtemps ils ont dans la tristesse,
 
 De hautes maisons neuves, de vagues espaces,:
 Des masures, plus loin, en embuscade, basses.
-. des réseaux de rails luisent. Combien de fils;
+Là . des réseaux de rails luisent. Combien de fils;
 Emmêlent sur le ciel leurs lignes! Où vont-ils?
-Où le crépuscule sournois sur la route?
+Où va le crépuscule sournois sur la route?
 4 omme un escarpe il rôde, puis s'arrête, écoute. À
 Rien sur la route. Au loin la ville éteint ses cris:
 Dans le brouillard où se dilue un dôme gris. à
 Le soir se penche au bord d'un crime... Oh! rentre vite;
 De l'école. Si tu savais, pauvre petite!
+
+BANLIEUE
 
 Un jour de bise au ciel hérissé de souffrance
 Hargneuse et sèche, un jour grisâtre en apparence
@@ -1111,7 +1134,7 @@ Les espaces d'un champ de course au bord du boïs. À
 Comme ce jour, depuis, a fleuri, comme il plonge
 Ses racines avant dans mon cœur! Je revois
 Ton fin visage rose de froid et ton air
-Fragile dans ce paysage d'hiver,
+Fragile dans ce nu paysage d'hiver,
 Entre les prés gercés et les grilles rouillées
 Des villas où craquaient ces branches dépouillées.
 ; Notre tout jeune amour avait déjà des pleurs
@@ -1270,7 +1293,10 @@ Chaque jour, OUTRE
 
 se à madame Simone Le Bargy F'ial
 ADres-midi. ent eMPeNSEENPE ne
+Revenir.)
 Ù à Jérôme et Jean Tharaud
+
+fre à 2104
 
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce dix-septième cahier 1200
@@ -1280,10 +1306,11 @@ Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 Fin d'imprimer deux mille exemplaires de ce
 dix-septième cahier le jeudi 9 juin 1904
 
-bonne, rez-de-chaussée, Paris, cinquième arrondisse-
+bonne, rez-de-chaussée, Paris, cinquième arrondissement.
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
@@ -1323,7 +1350,8 @@ A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi depuis le premier
 janvier 1904 la quatrième série se vend trente-cinq
-; M. André Bourgeois, administrateur des cahiers,
+francs. ;
+M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous
 _les jours de la semaine, le dimanche excepté, — de huit
 . heures à onze heures et de une heure à sept heures.

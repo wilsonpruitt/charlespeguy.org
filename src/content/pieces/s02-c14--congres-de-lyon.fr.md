@@ -5,10 +5,11 @@ lang: fr
 title: Congrès de Lyon
 author: louise-levi
 isAvertissement: false
-wordCount: 13085
+wordCount: 13269
 ---
 AUGAGNEUR est élu président. Le Congrès lui adjoint
 Renou et Gérault-Richard comme assesseurs, Briand eomme
+secrétaire.
 
 VAILLANT, proposé pour être assesseur, avait refusé en
 déclarant qu'aucun membre de son organisation ne ferait
@@ -23,6 +24,7 @@ Finalement, l'adjonetion est adoptée au milieu du bruit.
 Révezn lit le rapport du Comité général sur les réponses
 faites au projet d'unification. Il propose d'inscrire la question de l'unité socialiste en tête de l'ordre du jour, conformément à la décision du Congrès de l'année dernière, et de
 nommer une commission chargée d'examiner le projet
+d'unification,
 
 Joxpy dénonce les deux courants qui se produisent dans
 le socialisme, l'un, qui est traditionnel, le courant révolutionnaire, et l'autre, le courant opportuniste, qui tend à se
@@ -35,6 +37,7 @@ DE LA Porte est du même avis quant à la nécessité de
 traiter les questions de principe, mais il demande qu'on
 respecte l'ordre du jour, et il pense que les points touchés
 par Joindy seront mieux à leur place lors du débat sur la
+tactique parlementaire.
 Wizzm lit la déclaration émanée du secrétariat du
 nifeste affirme que le projet d'unification du Comité général
 la création de fédérations autonomes régionales, mais
@@ -44,6 +47,7 @@ devait ouvrir le socialisme à des éléments douteux. Estimant que le rôle his
 le maintien de ces organisations. Il déclare être hostile à la
 participation d'un socialiste au gouvernement, tout gouvernement étant par définition hostile au socialisme. En
 ce qui touche Millerand, « il s'agit de savoir si Millerand
+n'appartient à aucune organisation socialiste, auquel cas
 ses actes échappent à notre appréciation; mais s'il appartient à quelque organisation ou à quelque fédération, nous
 demandons qu'on nous le fasse savoir, afin que nous
 jugions ses actes ». Enfin, le P. O.S. R. réclame la création
@@ -98,6 +102,7 @@ militants et les groupes socialistes, cessant une agitation
 stérile, voudront bien organiser le Parti pour une action
 révolutionnaire et nous demanderons que les éléments
 parlementaires du socialisme aient une attitude moins évolutionniste et s'occupent d'organiser révolutionnairement le
+pays. »
 
 VAILLANT repousse l'accusation portée par Briand contre
 Mandé, il dissuada Millerand de prononcer ce discours.
@@ -124,6 +129,7 @@ ce qui nous permettra d'agir en face du péril clérical et
 césarien et de ramener nos amis du P. O. F. parmi nous.
 
 C'est pourquoi je vous demande de voter la proposition du
+citoyen Gauthier. »
 Jaurès demande le renvoi à la commission de la proposition De la Porte. Il trouve qu'il y a dans les termes de
 cette proposition des éléments qui peuvent être acceptés et
 d'autres non. « est puéril de nier que l'avènement, même
@@ -206,6 +212,7 @@ l'organisation des Fédérations autonomes. Nous pensons
 que l'unité peut se faire dès ce Congrès. Où donc les organisations puisent-elles leur vie si ce n'est dans le peuple, dans
 les Fédérations elles-mêmes? Je demande done qu'on
 organise l'unité en prenant comme base les Fédérations
+autonomes. »
 LAGARDELLE croit qu'il faut mettre fin à l''équivoque
 actuelle. « Pour la troisième fois le Parti se réunit, et si nous
 ne voulons pas que ce soit une comédie éternelle, il faut
@@ -230,7 +237,7 @@ un rapporteur de la minorité.
 De LA Porte déclare que ses amis et lui demanderont le
 vote par mandat.
 GnroussiER défend Sembat, rappelé à Paris, contre certaines paroles du citoyen Jaurès. « Je suis étonné de voir
-que le citoyen Jaurès, qui a été au Parlement, ait confondre le pouvoir exécutif et le pouvoir législatif; car si la
+que le citoyen Jaurès, qui a été au Parlement, ait pu confondre le pouvoir exécutif et le pouvoir législatif; car si la
 thèse du citoyen Jaurès était poussée à bout, il faudrait
 interdire à tout socialiste d'entrer non seulement dans une
 commission, mais encore dans tout Parlement. Nous pensons qu'il y a certains rapports de la commission du budget
@@ -246,8 +253,9 @@ Jaurès, interrompant: « Le budget des postes rapporte
 millions à la société bourgeoise. »
 Groussier: « Le prolétariat ne peut admettre qu'un socialiste reste au pouvoir alors qu'il a été frappé. »
 La séance est levée et remise au lendemain neuf heures.
+DEUXIÈME JOUR
 ALLEMANE est nommé président; Légitimus et Camelle
-lui sont adjoints comme assesseurs, Bonnevial comme secré-
+lui sont adjoints comme assesseurs, Bonnevial comme secrétaire.
 On reprend l'ordre du jour.
 FourxiÈre demande qu'on ne passe pas au vote avant que
 les propositions soient examinées par la commission.
@@ -265,6 +273,7 @@ trouver une formule telle qu'elle ne meurtrisse personne et -
 rallie tout le Parti. »
 
 VAILLANT, interrompant: « La formule De la Porte est
+telle. »
 
 RÉvELIX: « IL me suffit, citoyen Vaillant, que des camarades ne le croient pas pour que je demande que la motion
 soit examinée mürement. » /Des voix du P. S. R.: « Nous
@@ -276,6 +285,7 @@ Réveuix: « Ne procédons pas par un vote de division,
 
 La clôture de la diseussion est prononcée par le Congrès.
 On demande le vote par mandat. Le vote par mandat est
+accordé.
 
 Pendant qu'on dépouille le scrutin, un vote par acelamation a lieu sur la proposition du P. O.S. R. flétrissant la
 guerre de Chine. /Cris: Abas la guerre! guerre à la guerre
@@ -289,6 +299,7 @@ renvoi à la commission: 402 mandats,
 
 La proposition De la Porte est en conséquence renvoyée
 à la commission et la séance suspendue jusqu'à deux
+heures.
 
 du Haut-Rhin et du Doubs, considérant que la proposition
 De la Porte est primordiale, demande que eette proposition
@@ -304,6 +315,7 @@ rapport sur la proposition du P. S. R. viendront en tête.
 MoxaGixoT rappelle que la mission essentielle du Congrès
 est le projet d'unification. IL demande que le rapport
 cette question vienne le premier en discussion.
+se rallie à la proposition Landrin.
 Viviani déclare qu'il est prêt à se rallier à la proposition Landrin à la condition que la commission soit en
 mesure dans une heure ou une heure et demie de venir
 donner un rapport sur les différentes questions. /Cris du
@@ -317,7 +329,7 @@ apportez depuis quelque temps contre certains députés.
 prompts à monter à cette tribune pour apporter la preuve
 de ces accusations et pour examiner si les ordres du jouren
 faveur du ministère partent de ceux des députés qu'on « qualifie de ministériels. D'un côté comme de l'autre, il y a
-peut-être des erreurs commises, mais il faut établir le
+peut-être eu des erreurs commises, mais il faut établir le
 bilan de ces fautes. Et je vois un député révolutionnaire
 qui a refusé de venir siéger à côté de notre président
 Allemane et qui récemment m'écrasait presque dans les
@@ -334,6 +346,7 @@ propos des fêtes de Toulon, je me demande quelle assimilation il peut y avoir e
 
 ministère et accepter une place dans une voiture. Ona
 cherché en soulevant cette question à faire une misérable
+diversion. »
 
 Vivraxi ayant voulu reprendre la parole est accueilli à la
 tribune par un tumulte indescriptible, il se produit même
@@ -362,6 +375,8 @@ deux propositions, l'une de discuter l'entrée des syndicats
 et des coopératives dans le Parti socialiste et les conditions
 de cette entrée, la deuxième de suspendre la séance. La
 
+première va être mise aux voix.
+
 priorité pour l'ordre du jour Landrin.
 
 La majorité du Congrès s'étant prononcée en faveur de
@@ -371,12 +386,14 @@ Le président lit une déclaration du citoyen Landrin qui
 
 Doubs et du Haut-Rhin. Ces organisations déclarent
 qu'elles se retirent, non du Congrès, mais de la présente
+séance.
 
 Toutes ces organisations se retirent.
 
 La majorité du Congrès continue à discuter l'ordre du jour.
 Lévy se prononce pour l'entrée des syndicats dans le
 socialisme, mais à la condition que les membres des syndicats soient adhérents d'abord aux Fédérations de leur
+région.
 
 Plusieurs orateurs parlent pour l'entrée dans le Parti
 
@@ -385,6 +402,7 @@ orateurs parlent contre. Ces derniers, s'appuyant sur les
 Congrès corporatifs, craignent que les syndicats ne soient
 détournés de la lutte économique.
 La séance est levée à six heures et renvoyée au lendemain matin, neuf heures.
+TROISIÈME JOUR
 CoLzy est nommé président avec Barrat et Hahn comme:
 assesseurs et Guillemin comme secrétaire.
 L'ordre du jour appelle le rapport de la commission. Le
@@ -428,9 +446,9 @@ P.S.R. se rallia à la proposition De la Porte. Dans ces
 conditions, c'est sur cette proposition que la discussion
 s'engagea. Toute la question portait sur la nécessité de
 
-dégager la responsabilité du Parti et c'est que nous nous
+dégager la responsabilité du Parti et c'est là que nous nous
 
-sommes trouvés en désaccord et c'est que le Congrès.
+sommes trouvés en désaccord et c'est là que le Congrès.
 
 aura à se décider entre deux ordres du jour présentés, l'un
 par la majorité, l'autre par la minorité de la commission.
@@ -441,7 +459,7 @@ maintenus et je dois déclarer que tout en maintenant ma
 
 signature au bas de la motion, je fais des réserves au
 
-sujet de ces mots; nous n'avons aucune idée de flétrissure
+sujet de ces mots; nous n'avons eu aucune idée de flétrissure
 envers qui que ce soit. D'autres ont voulu y voir une
 
 sorte de mise en dehors du socialisme du citoyen Müillerand.
@@ -456,7 +474,7 @@ le seul fait qu'il est entré au Pouvoir. Notre motion est
 identique dans ses considérants théoriques, mais nous
 ‘ajoutons « C'est-à-dire en acceptant de son initiative
 
-« privée une fonction, ete., n'a engager la responsabilité -
+« privée une fonction, ete., n'a pu engager la responsabilité -
 « du Parti et plus loin: « déclare en outre que l'attitude
 « du Parti et du groupe parlementaire vis-à-vis du mi-
 
@@ -472,30 +490,30 @@ Mais je dois dire que le citoyen De la Porte a maintenu sa
 motion sur laquelle il viendra s'expliquer tout à l'heure
 
 appuyer parfois le ministère par ses votes, mais il dit que
-s'il a étre ministériel, il n'est pas ministérialiste, c'est
+s'il a pu étre ministériel, il n'est pas ministérialiste, c'est
 à-dire qu'il n'est point partisan de l'appui donné au ministère en tant que ministère, mais pour ce que ses actes
 ont contenir de républicain. Cette position m'avait
-frappé moi-même. J'ai constater que certains militants
+frappé moi-même. J'ai pu constater que certains militants
 considéraient trop le ministère comme un ministère socialiste et s'étonnaient qu'il n'eùt encore rien bouleversé; car
 notre Parti est encore un peu trop démagogique et il
 convient de l'éclairer sur la situation. Et nous étions tous
 d'accord à la commission pour dire au prolétariat que ce
 ministère n'est pas un ministère socialiste, qu'il peut avoir
 une certaine bonne volonté socialiste, mais que ce n'est
-pas le ministère socialiste, le pouvoir socialiste. Cette
+pas là le ministère socialiste, le pouvoir socialiste. Cette
 déclaration, nous la voulons faire. Dans ma motion, le
 Parti socialiste est dégagé d'une manière nette et précise.
 Quelques camarades préfèrent la motion De la Porte,
 parce qu'elle dit qu'en entrant au ministère, Millerand est
 sorti du Parti socialiste; mais beaucoup des signataires
-n'entendaient pas exprimer par une excommunication.
+n'entendaient pas exprimer par là une excommunication.
 Et de plus ces camarades semblent vouloir englober dans
 la même excommunication tous ceux qui depuis lors ont
 soutenu Millerand. Il faudra que vous preniez à la face du
 Congrès socialiste la responsabilité de votre motion. Vous
 inaugurerez dans le Parti socialiste une méthode d'après
 laquelle un homme pourra être expulsé sans être entendu,
-sans que vous ayez le courage de l'entendre en face. Il
+sans que vous ayez eu le courage de l'entendre en face. Il
 faut qu'on sache les conditions dans lesquelles Millerand
 est entré au ministère. Il s'est institué hier au sein de la
 commission un débat très intéressant pour l'histoire. Voici
@@ -515,9 +533,9 @@ affichés dans les villes ne ressemblaient pas aux circulaires
 affichées dans les circonscriptions rurales! Déplorons tous
 ces bassesses, ces petites lâchetés.. Millerand se présenta
 un jour dans son groupe et lui dit: « On m'a offert une
-« combinaison dans laquelle j'aurais un portefeuille;
+« combinaison dans laquelle j'aurais eu un portefeuille;
 « celte combinaison, elle a avorté. » Vous, socialistes, vous
-avez tenir à Millerand un langage sévère? — Les choses
+avez dû tenir à Millerand un langage sévère? — Les choses
 se passèrent autrement. Le citoyen Vaillant lui-même était
 troublé par les circonstances; cependant je reconnais qu'il
 a dit, mais sur le ton amical: « Citoyen Millerand, si vous
@@ -534,7 +552,7 @@ voulait qu'on prit une résolution, mais il eut la stupeur de
 constater que le groupe parlementaire était si troublé par
 la situation qu'il le vit fondre comme beurre et il se trouva
 seul avec sa motion et ses bonnes intentions. Vous auriez
-vous dresser devant Millerand et lui crier: Non! Et c'est
+dû vous dresser devant Millerand et lui crier: Non! Et c'est
 deux ans après que vous voulez déclarer Millerand mort
 alors qu'il peut se dresser devant vous. Il est certain qu'à
 ce moment-là l'impression que dut emporter Müillerand
@@ -543,7 +561,9 @@ avec lui, mais qu'on ne le considérerait pas comme
 s'excluant du Parti socialiste. Le citoyen Vaillant était
 uniquement préoccupé de faire écarter Galliffet, mais il n'a
 pas dit à Millerand: Vous ne devez: pas entrer au ministère. »
-Une voix du P.S. R.: « Millerand, c'est un assassin! »
+Une voix du P.S. R.: « Millerand, c'est un assassin!
+
+à Briand : « Politicien! » »
 
 BriaxD à Ebers: « Et c'est toi, Ebers, qui me traites depoliticien!!... Je dis que lorsqu'un ouvrier vient nous traiter
 de politiciens, je l'excuse, mais toi, Ebers!!., » /Tumulteformidable):
@@ -631,10 +651,10 @@ In'y a sur la question des élus que deux élus mis en
 cause et ils le sont au nom du Comité général: Palix et
 Narbonne. Nous n'avons formulé aucune demande d'excommunication. Nous avons demandé, il est vrai, qu'on insti
 tuât un débat sur la tactique parlementaire, mais vous
-savez que cette question n'a venir en discussion au
+savez que cette question n'a pu venir en discussion au
 Comité général. Sur la question purement ministérielle,
 vous n'avez à envisager que la question de principe sans
-vous préoccuper de ce que nous avons dire ou écrire sur -
+vous préoccuper de ce que nous avons pu dire ou écrire sur -
 la question de la tactique parlementaire. En acceptant les
 fonctions de rapporteur, j'ai demandé à dire très nettement
 ce que je pense et ce que pensent avec moi quelques-uns
@@ -665,9 +685,9 @@ Cette dernière motion est votée.
 On propose dix minutes pour chaque orateur. — Accepté.
 BrranD: « Quelques brèves explications pour préciser
 
-certains points de ma motion. Je n'ai aucune intention
+certains points de ma motion. Je n'ai eu aucune intention
 malveillante contre certains camarades, je m'étonne que
-De la Porte ait avoir cette idée alors qu'hier, au sein
+De la Porte ait pu avoir cette idée alors qu'hier, au sein
 de la commission, Jean Longuet et d'autres ont protesté
 
 quand on a attribué à quelques camarades des idées
@@ -684,7 +704,7 @@ nettement qu'il pourra y avoir lieu de demander à Millerand des explications. L
 Delesalle ont tranché la question en qui concerne
 l'avenir, il ne faut donc pas donner à ma motion une intention qu'elle n'a pas. — En ce qui touche l'historique de
 l'entrée de Millerand au ministère, je dois faire encore
-remarquer que la protestation n'a lieu qu'après l'entrée
+remarquer que la protestation n'a eu lieu qu'après l'entrée
 de Millerand au ministère et non avant. »
 À VAILLANT: « Nous avons appuyé la motion De la Porte
 parce qu'elle est la réponse nette au ministérialisme, qu'elle
@@ -701,7 +721,7 @@ pourparlers semblables étaient repris, je me verrais obligé
 de-déeclarer que le Parti socialiste ne participerait en rien
 de telles combinaisons car le socialisme ne peut participer
 à un pouvoir bourgeois, Millerand fit un geste d'acquiescement. Le groupe sortit peu à peu, je n'entendis pas la
-motion Gadenat; si je l'avais entendue, je n'aurais pas
+motion Gadenat; si je l'avais entendue, je n'aurais pas eu
 à la soutenir car je croyais que la tentative ne se renouvellerait pas et je n'aurais pas voulu admettre une participation comme possible. Je le répète, le groupe n'était pas
 convoqué à cet effet, Millerand nous racontait le fait comme
 un simple objet de curiosité et cependant des pourparlers
@@ -732,8 +752,8 @@ motion De la Porte peut seule ramener la paix dans les
 consciences, condition indispensable de l'union. Le P.S.
 comprend que la République est indispensable pour que
 nous puissions espérer obtenir les revendications que nous
-poursuivons, mais c'est derrière ce mot que la réaction versaillaise a fusiller les Parisiens impunément; il a
-pas d'autre gouvernement qui aurait faire passer les
+poursuivons, mais c'est derrière ce mot que la réaction versaillaise a pu fusiller les Parisiens impunément; il a
+pas d'autre gouvernement qui aurait pu faire passer les
 massacres de la Martinique et de Chalon. Pour enlever
 aux socialistes des instruments de démoralisation, il faut
 que justice soit faite dans le présent. »
@@ -751,7 +771,7 @@ juste de dire que le citoyen Millerand ait demandé conseil
 -ments de camarades. Les divergences des citoyens Cadenat
 et Vaillant, loyaux tous les deux, prouvent la confusion
 qui existait alors et qu'il n'y eut pas l'ordre impératif qui
-interdisait à Millerand d'entrer au ministère. On mit seulement à couvert la responsabilité du Parti socialiste. Pour_ quoi n'avez-vous pas le langage ferme que vous avez
+interdisait à Millerand d'entrer au ministère. On mit seulement à couvert la responsabilité du Parti socialiste. Pour_ quoi n'avez-vous pas eu le langage ferme que vous avez
 aujourd'hui? J'admire ces jeunes hommes de vingt ans qui
 tranchent les questions de principe dans le silence du cabinet; mais quand on est en face de problèmes redoutables,
 quand on sent quelle est sa responsabilité, on hésite et l'on
@@ -796,6 +816,7 @@ de justice qui existent maintenant dans le monde? Et si le
 citoyen Millerand s'est exclu lui-même du Parti, il est bien
 évident que nous n'avons pas à l'exclure, mais il faut du
 moins le constater. Je pose pour la dernière fois la question
+au citoyen Briand. »
 
 Brraxp: « Vous aviez semblé admettre qu'il n'y aurait
 pas de décision pour exclure définitivement Millerand du
@@ -832,7 +853,9 @@ RENAUDEL: Je me suis rallié à la proposition Briand,
 parce que nous pensions qu'elle forcerait enfin tous les
 socialistes à s'incliner devant les décisions des Congrès. »
 priorité pour la proposition De la Porte et le vote par,
+mandat.
 Le P. 0.5. R. réclame vivement la priorité pour sa déclaration.
+appuie la priorité en faveur de la motion du
 P. O.S.R., puis il demande qu'on vote après sur celle de
 De la Porte. {(Tumulte)
 Le président déclare que la première proposition parvenue
@@ -844,6 +867,9 @@ La priorité est repoussée.
 On vote surla priorité en faveur de la motion De la Porte.
 La priorité est adoptée à mains levées,
 On vote par mandats sur le fond de la motion De la
+Porte.
+RÉSULTATS DU VOTE :
+Mandats représentés”,
 Contre la motion.....,....
 Doubs, du Haut-Rhin, de Seine-et-Oise, du groupe central
 du onzième arrondissement de Paris, etc., lit une déclaration regrettant que la situation équivoque créée depuis deux
@@ -893,6 +919,7 @@ BAGNoL dit au nom des Coopératives: « Nous ne sortirons
 pas de cette salle sans que l'unité soit accomplie. »
 Poxarp parle dans le même sens. É à
 Vivraxi fait appel au dévouement de tous en faveur du
+prolétariat.
 CarxauD parle dans le même sens, mais repousse toute
 coercition. « Nous devons donner l'exemple de l'amour
 entre nous. »
@@ -908,7 +935,7 @@ nous ne voulons pas régler d'avance ce que seront les rapports des syndicats et
 rigides; laissant au temps le soin de les déterminer. Nous
 mesurons seulement la force des syndicats et des coopératives par le nombre des inscrits; et comme dans la
 constitution commune, nous donnons un mandat pour
-çant qu'il lire article par article le projet d'unification
+çant qu'il va lire article par article le projet d'unification
 qui sera ainsi voté au fur et à mesure que les articles
 seront lus.
 ALLEMAXE dit qu'il est partisan de la ratification ulté
@@ -919,7 +946,7 @@ organisation aflirment au contraire qu'ils ont mandat de
 maintenir les anciennes organisations sans faire une unité
 
 prématurée, mais en recherchant les moyens propres
-resserrer le plus possible les liens d'amitié entre organi-
+resserrer le plus possible les liens d'amitié entre organisations.
 JauRÈs voulant monter à la tribune, les guesdistes des
 tribunes crient: À Chalon, etc. — On les expulse.
 RéveLn lit l'article premier: -
@@ -936,6 +963,7 @@ la doctrine et la tactique du Parti. »
 ARTICLE 3. — « Les syndicats sont invités à adhérer aux
 fédérations d'industrie ou de métiers, et les coopératives
 sont obligées d'attribuer une subvention à la propagande
+socialiste. »
 ARTICLE 4. — « Les groupes d'études et de propagande,
 les groupes politiques permanents, les syndicats et les coopératives doivent adhérer à la fédération du département
 ou de la région.
@@ -952,7 +980,8 @@ ARTICLE 7. — « Les groupes d'une commune ou d'un
 quartier forment une union de commune ou de quartier.
 « Les groupes des unions de commune ou de quartier sont
 convoqués en réunion plénière au moins une fois tous les
-; « Ils se concertent pour la propagande, désignent les candidats aux élections municipales et élisent le comité de
+trois mois. ; «
+Ils se concertent pour la propagande, désignent les candidats aux élections municipales et élisent le comité de
 l'union des groupes. »
 ARTICLE 8. — « Les groupes d'une circonscription législative forment une section unique. Ils peuvent désigner les
 candidats et nommer un comité de section. »
@@ -973,6 +1002,7 @@ et du Comité fédéral ont lieu au scrutin de liste avec représentation propor
 ARTICLE 14. — « Les groupes ne pourront désigner
 qu'un candidat ou qu'une liste de candidats par circonseription.
 « En cas de conflit entre les groupes, le Comité fédéral
+servira d'arbitre. »
 ARTICLE 15. — « Nul ne pourra être considéré commecandidat socialiste, s'il ne rappelle dans ses professions de foi
 
 les principes qui ont servi de base à la constitution du
@@ -1000,7 +1030,7 @@ membres inscrits égale ou supérieure à cent;
 immédiatement le Congrès ou par fraction de cinq mille
 suffrages égale ou supérieure à deux mille. »
 
-ARTICLE 19. — « Le Congrès nomme les délégués au secré-
+ARTICLE 19. — « Le Congrès nomme les délégués au secrétariat international. »
 
 ARTICLE 20. — « Le Congrès national fixera chaque année
 la subvention qui doit être attribuée à l'organisme central
@@ -1052,7 +1082,7 @@ socialiste de solliciter la Légion d'honneur. Renvoyé à Sa
 l'examen du Comité général, ainsi que tous ies amendements présentés sur les différents articles.
 On adopte sans discussion tout le reste du projet d'unilication.
 ARTICLE 26. — « Le Comité général reçoit les cotisations
-perçues au profit de l'organisme central par les fédé-
+perçues au profit de l'organisme central par les fédérations. »
 ARTICLE 27. — « Le Comité général prépare les rapports
 qui sont soumis tous les ans au Congrès national.
 « Ces rapports sont imprimés et adressés aux fédérations
@@ -1060,13 +1090,16 @@ deux mois avant l'ouverture du Congrès. »
 ARTICLE 98.— « Le Comité général fait observer les
 décisions des Congrès nationaux et internationaux.
 « IL contrôle la presse du Parti, conformément aux résolutions du Congrès de Paris en 1899, les élus et tous les
-« Sa fonction essentielle est d'organiser la propagande
+militants. «
+Sa fonction essentielle est d'organiser la propagande
 générale et l'action d'ensemble du Parti. »
 ARTICLE 29. — « Le Comité général préparera, pour les
 élections législatives et municipales, un programme qui
 sera précédé d'un exposé théorique des principes du
-« Ce programme sera soumis à l'examen des fédérations
+socialisme. «
+Ce programme sera soumis à l'examen des fédérations
 et du Congrès national de 1902, qui se réunira avant les
+élections législatives. »
 ARTICLE 30. — « Les députés socialistes forment à la
 Chambre un groupe parlementaire unique. Ce groupe est
 fondé sur les mêmes principes que le Parti lui-même.
@@ -1120,6 +1153,7 @@ groupes un mois avant l'ouverture du Congrès.
 
 « Tous les rapports sont transmis au Comité général du
 Parti socialiste, qui soumet un rapport au Congrès
+national. »
 
 ARTICLE 37. — « Le prochain Comité général sera constitué
 sur-les mêmes bases que la commission des résolutions du
@@ -1127,8 +1161,9 @@ Congrès de Lyon.
 
 « Chaque fédération ou organisation nationale aura un
 délégué pour vingt-cinq mandats, ou par fraction égale ou
+supérieure à dix. «
 
-« Toutes les fédérations qui ont été représentées au
+Toutes les fédérations qui ont été représentées au
 Congrès de Lyon, quel que soit le nombre de leurs man-
 -dats, auront droit à un délégué au moins. »
 ARTICLE 38. — « Le Comité général est chargé de préparer
@@ -1141,21 +1176,25 @@ L'ensemble du projet mis aux voix est adopté.
 On agite le choix d'une ville pour le prochain Congrès.
 Un violent tumulte se produit.
 STRooBANT propose Albi où se trouve la verrerie
+ouvrière.
 Jaurès, tout en reconnaissant la pensée qui a dicté cette
 proposition, met en doute les conditions matérielles de
 succès d'un Congrès tenu à Albi. « Il ne faut pas non plus
 qu'on soupçonne en ceci les militants, auxquels on reproche
 à tort des préoccupations personnelles /Applaudissements),
 d'avoir voulu placer le Congrès sur le terrain de leurs
+premiers efforts. »
 On propose successivement Dijon, Nantes, Bourg, ete. Un
+tumulte épouvantable se produit. Certains congressistes
 crient le mot de Cambronne, d'autres Hou! Hou! Le spectacle
 du Congrès est lamentable.
 Finalement la ville de Tours est choisie à cause de sa
+position centrale.
 On vote des félicitations à Révelin, pour le dévouement
 -qu'il a montré dans ses fonctions de rapporteur.
 On vote également à l'unanimité une motion en faveur
 de l'abolition de la réglementation (motion qui sera adres--
-sée au congrès abolitionniste qui s'ouvrir le lendemain);
+sée au congrès abolitionniste qui va s'ouvrir le lendemain);
 et des remerciements à la ville de Lyon pour l'hospitalité
 accordée au Congrès, ainsi qu'à la commission d'organisation pour la bonne préparation du Congrès.
 Un débat très vif et très confus s'engage sur la question
@@ -1167,6 +1206,7 @@ REexAUDEL demande qu'on étudie la question d'un journal ofliciel du Parti. — 
 Rexaupez lit le manifeste rédigé par la commission et
 adressé à la France prolétarienne.Il peut se résumer en cette
 phrase: « C'est par les fédérations autonomes que l'unité
+s'accomplit. »
 Des délégués du P. O.S. R. déclarent qu'ils sont pour
 l'union et non pour l'unité.
 Jaurès demande alors d'accorder quelques minutes pour
@@ -1224,15 +1264,18 @@ contre la réaction et la barbarie menaçantes.
 à Quand vous aurez nos petites brochures de la Bibliothèque Ouvrière Socialiste, repassez-les à vos compagnons
 de labeur et de servitude, comme les anciens se passaient
 de main en main le flambeau symbolique dans leurs fêtes
+fraternelles.
 
 Faites-les lire à vos femmes et à vos sœurs pour que les
 lueurs de la science émancipatrice chassent de leur cerveau
 les ténèbres du mystère et les aveuglants éclairs du
+miracle,
 
 Discutez-les entre vous pour vous prouver à ous-mêmes
 
 quatorzième cahier de la deuxième série
 que vous avez bien compris la pensée socialiste qui les
+anime.
 Songez bien surtout que notre désir le plus ardent n'est —
 pas de vous imposer une doctrine quelconque, mais de
 vous renseigner sur les conditions réelles du milieu social a
@@ -1242,6 +1285,7 @@ libération. Apprenez à penser et à conduire votre pensée.
 Rappelez-vous toujours que vous n'émanciperez vos bras
 de la servitude capitaliste que lorsque vous aurez chassé,
 de vos cerveaux l'ignorance et les préjugés que vos maitres
+y entretiennent soigneusement.
 Vous assurerez le succès de votre Bibliothèque Ouvrière
 Socialiste, car elle sera bien à vous. Fondée sans esprit de
 lucre et sans désir de briller par l'étalage d'une fausse
@@ -1261,21 +1305,29 @@ adresseront, et même par les critiques qu'ils nous feront. 4€
 La Bibliothèque Ouvrière Socialiste n'est pas une œuvre
 de secte. Notre programme est celui du Parti socialiste.
 L'unité définitive et absolue est notre idéal d'organisation
+socialiste.
 Nous convions les représentants de toutes les écoles
-socialistes à collaborer à notre œuvre d'une utilité incon-
+socialistes à collaborer à notre œuvre d'une utilité incontestable.
 La Bibliothèque Ouvrière Socialiste contiendra quatre
 catégories de brochures qui traiteront: 1 À
+
+Les questions ouvrières.
 
 3) L'histoire du mouvenient et des idées socialistes.
 4) Les questions d'actualité intéressant le Parti socialiste.
 
 La Bibliothèque Ouvrière Socialiste publiera les brochures
+suivantes
 2. Les Moyens pratiques du So-
+
+Les Coopératives en France.. A.
 
 9. La Réaction nationaliste.... Joixpx
 12. La Question militaire,.... Gasrox Mocn
 14. Action ministérielle et Législation ouvrière........ PAUL DRAMAS
+La Coopération socialiste.
 16, La Lutte politique et la Lutte
+Patrie;
 Nous ont promis également leur concours
 
 quatorzième cahier de la deuxième série
@@ -1288,7 +1340,9 @@ chie. — Le socialisme et l'action municipale. — Les syndi- à
 cats. — L'unité socialiste, ete., etc.
 La journée de huit heures. — Les grèves. — Boycottage.
 5 — Bureaux de placement. — Caisses de retraite et assurances, etc., etc.
+Pour LA CATÉGORIE III /Histoire du socialisme) : De
 Biographies socialistes: Thomas Morus et Campanella,
+Blanc, Proudhon, A. Blanqui, Karl Marx, Benoît Malon,
 Lassalle, Pierre Lavroff, Michel Bakounine, César de
 Paepe, etc., etc. De:
 {Questions d'actualité intéressant le Parti socialiste):
@@ -1302,6 +1356,7 @@ Le Comité de rédaction est composé des citoyens: ALDABE,
 L'Administrateur-Secrétaire, Docteur KASIMIR
 Pour tous les renseignements et les demandes d'abonnements,
 s'adresser à CHARLES RaPPOPoRT, 12, rue du Commandeur, Paris.
+SOCIÉTÉ
 But et Composition de l'Association
 ARTICLE PREMIER. — Il est fondé à Paris, entre les
 personnes qui adhèrent aux présents statuts, une association dite Société pour l'Enseignement supérieur
@@ -1324,7 +1379,7 @@ ARTICLE 3. — L'Association n'a aucun caractère politique ou religieux.
 ARTICLE 4. — La Société publie un bulletin, centralise Re,
 
 les documents et toutes les demandes venant des associations adhérentes, fournit tous renseignements utiles,
-statuts et programmes, etc., fait tous actes de propa-
+statuts et programmes, etc., fait tous actes de propagande.
 ARTICLE 5. — Le siège de la Société est établi Hôtel
 des Sociétés Savantes, 28, rue Serpente.
 Il pourra être changé par décision du Comité d'ad- À
@@ -1339,11 +1394,16 @@ tion, ce comité prononçant l'admission au scrutin secret
 Les mineurs ne peuvent faire partie de l'Association
 qu'avec le consentement de leurs parents ou tuteurs. “10
 
+TITRE
+
 ARTICLE 7. — L'Association est dirigée par un Comité
 d'administration de trente membres. Le Comité se renou-
 (1) Ce siège a été transféré 16, rue de la Sorbonne, au second.
 
+SOCIÉTÉ DES UNIVERSITÉS POPULAIRES
+
 velle par quart chaque année, les membres sortants sont
+rééligibles.
 
 ARTICLE 8. — Les membres du Comité d'administration
 sont élus par l'Assemblée générale, au scrutin secret.
@@ -1355,6 +1415,7 @@ ARTICLE 9. — Le Comité d'administration choisit parmi
 ses membres le Bureau pour une année. Le Bureau est composé d'un Président, de trois Vice-Présidents, d'un Secrétaire
 général, d'un Trésorier.
 Il peut nommer des adjoints au Secrétaire général et au
+Trésorier.
 
 ARTICLE 10. — Le Comité d'administration fait rédiger
 
@@ -1362,7 +1423,8 @@ chaque année, par le Secrétaire général, un rapport sur la
 situation morale, et par le Trésorier un rapport sur la
 situation matérielle de l'Association; les deux rapports
 sont soumis à l'approbation de l'Assemblée générale
-. ARTICLE 11. — Le Secrétaire général a la garde des
+annuelle. .
+ARTICLE 11. — Le Secrétaire général a la garde des
 archives; il est chargé de la correspondance, reçoit et
 transmet au Comité d'administration les demandes d'admission, tient les registres des procès-verbaux des séances
 du Conseil d'administration et des Assemblées générales;
@@ -1382,6 +1444,7 @@ d'administration est nécessaire pour la validité de ses délibérations.
 
 Tout membre du Comité qui, sans s'être fait excuser,
 manque trois séances consécutives, est considéré comme
+démissionnaire.
 quatorzième cahier de la deuxième série
 Comité de Propagande
 ARTICLE 15. — Le Comité d'administration s'adjoint
@@ -1390,10 +1453,12 @@ de propagande. Ces personnes sont choisies: 1° parmi
 les membres des différentes associations adhérentes;
 2° en dehors des associations, parmi les personnes qui
 peuvent rendre service à la Société en raison de leur
+compétence.
 ARTICLE 16. — Le Comité de propagande est convoqué périodiquement par le Comité d'administration.
 Il est consultatif.,
 Ses réunions sont ouvertes à tous les sociétaires et
 aux personnes présentées par les sociétaires.
+TITRE
 Ressources annuelles et Fonds de réserve De.
 ARTICLE 17. — Les recettes de l'Association sont les sui- 3 Evanies: à
 2° Le produit des fêtes, conférences, représentations, etc.,
@@ -1418,6 +1483,9 @@ gestion pour l'année expirée.
 
 ARTICLE 20. — Le rapport du Trésorier sera vérifié par
 une commission de trois membres nommée en assemblée
+générale.
+
+TITRE
 
 Assemblées généräles
 ARTICLE 21, — L'Assemblée générale des membres
@@ -1439,6 +1507,7 @@ adressées quinze jours à l'avance aux sociétaires, une
 Sur demande motivée signée de cinquante sociétaires
 au moins, le Comité est tenu de convoquer, dans le
 délai maximum d'un mois, une Assemblée générale
+extraordinaire.
 
 ARTICLE 24. — Toute revision des présents statuts ne
 peut être faite que par une Assemblée générale extraquatorzième cahier de la deuxième série
@@ -1457,8 +1526,11 @@ de l'ordre du jour du Comité.
 Arricze 27. — Les Assemblées générales ordinaires
 sont valables, quel que soit le nombre des membres présents, mais les Assemblées extraordinaires doivent
 comprendre au moins un nombre égal au quart des
+associés.
+TITRE
 Démission et Radiation. — Dissolution
 doit être adressée au Secrétaire général qui la transmet au
+Comité.
 ARTICLE 29. — La radiation est prononcée pour motifs
 graves par le Comité d'administration, le membre intéressé
 ayant été préalablement appelé à fournir des explications,

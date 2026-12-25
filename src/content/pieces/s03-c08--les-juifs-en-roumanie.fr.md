@@ -5,26 +5,31 @@ lang: fr
 title: Les Juifs en Roumanie
 author: bernard-lazare
 isAvertissement: false
-wordCount: 28141
+wordCount: 28470
 ---
 Juan Jaurès. — Études Socialistes, un volume de
 2! 276 pages, édité par la Société d'Editions
 littéraires artistiques, librairie Paul Ollendorff, un
-L'avertissement que l'on a lire dans le quatrième
+volume à trois francs cinquante.
+L'avertissement que l'on a pu lire dans le quatrième
+cahier de la troisième série n'a pas été réimprimé dans .
 
-. l'édition Ollendorff.
+l'édition Ollendorff.
+me. JEAN JAURÈS. — Action Socialiste, première série,
 Le Socialisme et l'Enseignement, le Socialisme et les ‘ie
 Peuples, un volume de 560 pages, édité par la
 3 librairie Georges Bellais, devenue la Société Nouvelle.
 de Librairie et d'Edition, un volume à trois francs
+cinquante.
 Grorces SoreL. — De l'Église et de l'État, ments 1 franc JET
 Et Vient de paraître à la librairie Jacques, en vente à la.
 librairie des cahiers:
 GEORGES SOREL. — Essai sur l'Église et l'État,
 b. édition complète, un volume in-octavo de 64 pages
 Extrait de Revue Socialiste, août, septembre, 5208
+octobre 1901. —
 
-— Cnarres GUIEYSSE. — Les Universités populaires
+Cnarres GUIEYSSE. — Les Universités populaires
 et le mouvement ouvrier 1 franc
 je Les cahiers ont publié dans leur deuxième série
 É de village, un roman 3 francs
@@ -41,6 +46,7 @@ Dans la partie Art et Littérature, dirigée par Lucien À
 Bailey que tous les honnêtes gens attendaient. a
 
 René Salomé a commencé à envoyer de la copie à
+Jean-Pierre.
 
 Nous avons publié dans le cahier de la
 troisième série, quatrième page de la couverture, le
@@ -56,13 +62,15 @@ Miss Cummixs. — L'Allumeur de réverbères
 ANATOLE FRANCE.— Le crime de Sylvestre Bonnard
 ANATOLE FRANCE.— Le livre de mon ami 3 francs
 DEmorper. — Le cœur des pauvres 3 francs
-. Nous sommes heureux d'annoncer à nos abonnés de
+— Vieilles maisons, vieux papiers .
+Nous sommes heureux d'annoncer à nos abonnés de
 Paris et à nos abonnés de province qui sont de pere
 que le restaurant coopératif, au coin de la rue du Sommerard et de la rue Phénard, a fait effectuer dans ses
 locaux l'agrandissement depuis longtemps attendu et
 impatiemment demandé. La surface utile a été majorée
 1 environ des deux Liers.
 , Nous avons reçu de M. Gustave Téry une réponse au
+sixième cahier.
 
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce septième cahier le
@@ -75,13 +83,20 @@ commandait souvent des Kuentsler-Monographien de
 Knackfuss, nous avons commencé à en avoir d'avance.
 ne Les monographies inscrites au dernier catalogue sont
 les suivantes: 1778
+Botticelli Lenbach.
 ne: Dürer Millet(u.Rousseau) Steen
+van Eyck, Hubert
 Gebhardt, E. v. van Ostade Tintoretto SA
+Rembrandt,
+Rubens Werner, A,
 
 Parmi ces monographies nous avons d'avance à la
 librairie des cahiers:
 
+Botticelli Giotto Rembrandt "Ha
+
 Le Burne-jones Hals, Franz Rubens:
+van Eyck, Hubert
 und Jan Murillo Walleau
 
 Du même auteur, en vente à la librairie des cahiers
@@ -101,6 +116,7 @@ Du méme auteur de
 LUTION, mars 1895. — Réimprimé chez Stock, une bro- Duc
 GONTRE L'ANTISÉMITISME. — Histoire d'une polémique,
 1896. — Stock, une brochure o franc)
+HISTOIRE DES DOCTRINES RÉVOLUTIONNAIRES. — Leçon
 d'ouverture faite le 16 décembre 1895 au Collège libre des RES
 Sciences sociales, extrait du Devenir Social, numéro de Der:
 janvier 1896. — Giard et Brière, un tirage à part o franc 50 À
@@ -118,10 +134,12 @@ DU - Gustave Bridier, A. de Rougemont, Paul Moriaud, à Ne Ed. de Marneffe, Walt
 
 4 une brochure o franc
 
+méme auteur en préparation
+
 Le pour les Cahiers de la Quinzaine
 À La Superstition chrétienne du meurtre rituel
 Une histoire économique des Juifs FDA
-Un des tout prochains cahiers sera du même auteur A
+Un des tout prochains cahiers sera du même auteur A va
 L'Oppression des Juifs dans l'Europe orientale —
 
 . 8, rue de la Sorbonne, au rez-de-chaussée
@@ -186,7 +204,7 @@ les dominicains, les Juifs avaient trouvé des défenseurs,
 . des apologistes même, et le mouvement qui devait
 aboutir, à la veille de la Révolution, aux écrits de
 Mirabeau et de Grégoire en faveur de l'émancipation
-des Juifs, avait de nombreux initiateurs.
+des Juifs, avait eu de nombreux initiateurs.
 
 Pendant la première moitié du dix-neuvième siècle,
 l'antisémitisme doctrinaire se réveilla. Le Juif libéré
@@ -206,11 +224,11 @@ ans, peuvent exaspérer les raisons tirées de la concurrence ou du protectionni
 seraient capables de faire aboutir l'antisémitisme
 théorique en le traduisant en loi. L'Europe occidentale
 verra-t-elle un tel recul? Il est incontestable qu'elle y
-tend et, en 19071, on a la Diète bavaroise adopter par
+tend et, en 19071, on a vu la Diète bavaroise adopter par
 77 voix contre 51 la proposition d'un député du centre
 catholique, limitant le nombre des juges israélites en
 
-Bavière. C'est un fait isolé, ce n'en est pas moins
+Bavière. C'est là un fait isolé, ce n'en est pas moins
 ; un symptôme, et nous avons sous les yeux l'exemple
 ; de ce que peut produire le système quand il est rigoureusement appliqué. Dans deux pays de l'Europe orientale, le droit en est encore à ce stade de son développement où on ne le sépare pas d'une religion déterminée;
 ._ dans deux pays, le Juif est placé encore sous le régime
@@ -242,6 +260,8 @@ Charles (une traduction française en a été publiée par l'Aurore,
 octobre-novembre 1901) et le Mémoire de l'Association générale des
 , ke” Parlement, en avril 1893 (une traduction française a paru dans le
 
+Den : À!
+
 Le sentiment antisémite en Roumanie se fondant en,
 partie sur la théorie que le Juif est un nouveau venu
 au milieu des descendants des Daces, il est bon d'exposer préalablement l'histoire des communautés juives
@@ -249,7 +269,7 @@ dans les principautés de Moldavie et de Valachie. Cela,
 non dans le but de rechercher ce qui dans la pensée
 des nationalistes serait « un titre de noblesse mais
 seulement pour montrer comment ces groupements ont
-participer au développement économique du pays "50
+pu participer au développement économique du pays "50
 dans lequel ils étaient fixés.
 La légende raconte que les Juifs vinrent en Dacie aux
 temps mythiques de Décébale, sous Domitien. En réalité, comme, dès les premiers siècles de l'ère chrétienne,
@@ -417,6 +437,7 @@ industriel. De la recherche de leurs solutions sortit un
 violent antisémitisme en même temps que fut élaboré
 tout un système de lois xénophobes et protectrices
 comme, sans doute, aucune nation européenne n'en
+connaît.
 
 La loi rurale émancipa le paysan roumain. (1) Dès sa
 
@@ -478,7 +499,7 @@ composés principalement d'étrangers et de Juifs, venus
 petit à petit, au fur et à mesure que les besoins se produisaient, et que le travail national était incapable de
 les satisfaire. Ce sont les Roumains, eux-mêmes, qui
 appelèrent ces Juifs et ces étrangers, et la lutte qu'ils
-soutiennent aujourd'hui contre eux provient de l'impossibilité où ils sont d'accorder leur chauvinisme, des
+soutiennent aujourd'hui contre eux provient de l'impossibilité où ils sont d'accorder leur chauvinisme, né des
 luttes pour l'indépendance et la liberté, avec les nécesSités économiques et avec l'idéologie libérale qu'ils ont
 empruntée à des nations dont le développement économique a dépassé depuis longtemps le stade où se
 trouve la Roumanie. En 1848, le comité réformiste de
@@ -529,7 +550,7 @@ LES JUIFS EN ROUMANIE communautés juives organisées; nous avons fait voir auss
 Juifs, s'était produit à travers des frontières, dont la limitation était variable. Lorsque l'état de guerre ne
 justifia plus ce flux et ce reflux d'hommes, un courant permanent d'invasion ne continua pas moins, composé de Hongrois, de Serbes, de Bulgares, d'Arméniens, de
 
-Grecs et de Juifs, venant en Roumanie prendre la place des classes indigènes qui n'avaient se former. À
+Grecs et de Juifs, venant en Roumanie prendre la place des classes indigènes qui n'avaient pu se former. À
 “partir de 1866, moment où recommença la persécution contre les Juifs et où elle se systématisa, l''émigration israélite s'arrêta ou, du moins, elle devint insignifiante,
 individuelle. D'ailleurs, la situation du pays l'obligeait à se ralentir; la population avait augmenté par elle- même et par l'assimilation des éléments bulgares et serbes qui, grâce à la communauté de religion, avaient été rapidement absorbés, et des émigrants n'avaient
 plus de places à prendre. Or, déjà, une statistique donnait, en Moldavie seulement, pour 1775 et 1793,
@@ -543,6 +564,7 @@ moment là, M. Stourdza donnait à la tribune du Parlement le nombre de 482.188.
 en assez grand nombre, fut annexée en 1812 à la Russie,
 54 l'envahissement des Juifs étrangers, hongroïs ou galiF ciens, fut moins sérieux qu'on ne l'a dit. Il fut cependant
 réel et inévitable, les villes roumaines et les campagnes faisant sans cesse appel à la production et au
+travail étrangers.
 Il y a donc 269.000 Juifs en Roumanie. Que leur
 5 reproche-t-on? Les griefs que l'on a contre eux sont-ils
 justifiés? Nous venons de répondre au premier, celui
@@ -552,7 +574,8 @@ le sol roumain, et elle a été à tel point considérée
 comme roumaine, qu'elle a été soumise au service militaire; de plus, le pays a bénéficié jusqu'à ce jour de son
 activité commerciale ou productrice. Nous reviendrons
 sur ce point, quand nous exposerons la législation
-contre les étrangers, car est la clé de la question
+contre les étrangers, car là est la clé de la question
+juive en Roumanie.
 Quels sont les autresreproches, qui, d'ailleurs, dérivent
 tous du premier? Les Juifs n'ont, dit-on, ni relation
 ; historique, ni relation morale avec le pays. Ils ont d'autres mœurs dues à leur religion différente, et ils
@@ -563,6 +586,7 @@ la roumanisation des Juifs par l'école, on les accusa
 d'être plus avides de s'instruire que les Roumains; (1)
 mais ce grief, en contradiction avec le précédent, ne fit
 (1) Affirmations de M. Poni, ministre de l'Instruction publique, au
+Parlement roumain en 1896.
 
 pas disparaître cette prévention que le Juif était inassimilable. (1)
 Les Juifs, dit-on encore, ont accaparé l'activité commerciale. Ceci est vrai, non seulement de certains
@@ -606,6 +630,7 @@ dures, étant donné que, en 1899, la Banque nationale
 ces usuriers juifs, quelle que soit leur action, ne sont
 qu'une infime fraction; il suflit d'examiner la réelle
 situation économique des Israélites roumains pour
+s'en convaincre.
 Les Juifs forment avec les étrangers la majorité des
 commerçants, et des artisans: les deux tiers environ, et
 dans certaines localités de Moldavie, ils sont 90 °/..
@@ -621,8 +646,8 @@ fabrique, etc. C'est une population à peu près complètement urbaine, puisque 
 
 les Juifs des villages. En considérant que quelques-uns
 de ces gros bourgs ont encore une population juive
-qu'on n'a totalement éliminer, on voit que l'immense
-majorité des Israélites est urbanisée. Cette concentration dans les cités, obtenue par un refoulement systématique, à pour conséquence un appauvrissement et
+qu'on n'a pu totalement éliminer, on voit que l'immense
+majorité des Israélites est urbanisée. Cette concentration dans les cités, obtenue par un refoulement systématique, à eu pour conséquence un appauvrissement et
 une prolétarisation des refoulés. Les lois restrictives,
 depuis 1872, ont précipité cette prolétarisation et créé
 une catégorie de plus en plus grande de sans-travail.
@@ -636,7 +661,7 @@ pauvres comme à Bacau, comme dans toutes les villes,
 de Roumanie. Depuis quinze ans, le nombre des malheureux s'est accru encore. Les colporteurs ont été ruinés
 par la loi sur le commerce ambulant et les ouvriers
 juifs, ne faisant aucun ‘progrès dans leurs métiers,
-écartés qu'ils sont des écoles professionnelles, n'ont
+écartés qu'ils sont des écoles professionnelles, n'ont pu
 soutenir la concurrence des ouvriers allemands, dont
 l'afflux en Roumanie a été si considérable. A ces causes
 de décadence économique, il faut joindre les persécutions proprement dites, les vexations et enfin tout le
@@ -727,10 +752,12 @@ perpétrés sans aucun motif raisonnable ou même
 roumain envoya une note aux Puissances, s'engageant
 à résoudre la question juive, « à l'honneur de notre
 siècle, disait-il, et sans que les intérêts nationaux
+soient lésés
 Une période de calme suivit, les démocrates redoutaient les interventions étrangères et la consigne
 fut donnée par eux: plus d'éclats publics, plus
 d'émeutes; on se borna à des mesures administratives
 vexatoires. Cependant, pendant l'été de 1870, les
+troubles recommencèrent. A Bacau,
 
 les maisons et les magasins juifs furent démolis et
 pillés, leurs propriétaires frappés et blessés; en 1871 et
@@ -751,6 +778,7 @@ parmiles persécutés, et les ministres du prince Charles,
 effrayés des conséquences possibles d'une exode de
 malheureux, réduits à fuir, en s'en remettant pour vivre
 à la charité publique, prirent des mesures dont la conséquence fut quelques années de paix relative, jusqu'à
+la fin de 1876.
 
 Au commencement de 1877, la chasse aux Juifs
 recommença; seules la guerre russo-turque et la participation de l'armée roumaine à la campagne l'arrêta.
@@ -792,6 +820,7 @@ Après la promulgation de cet article, les Juifs roumains purent se croire libre
 et détourné de persécutions, qui devait peser sur eux
 plus durement que jamais. En annonçant au prince
 ( (1) Article qui disait que seuls les chrétiens pouvaient être natu-
+Roumains.
 Char es les décisions du congrès, Bratiano et Cogalni-;
 ceano disaient que: « la signification de cette décision Re:
 4 ne souffrait aucune équivoque: les droits de citoyens
@@ -884,10 +913,12 @@ en Roumanie et suivi les cinq premières classes d'un à
 …. institutions de bienfaisance ou d'éducation;
 Ceux qui avaient publié un ouvrage en langue
 5° Ceux qui avaient fondé des fabriques, excepté des
+distilleries
 6° Les propriétaires fonciers urbains ayant un revenu
 — d'au moins cent ducats et les commerçants et industriels
 
 ‘ès payant un impôt fiscal direct sur le revenu de quatre-
+vingts piastres.
 33% Pour tous ceux non compris dans ces catégories, ils
 4 pouvaient obtenir la naturalisation individuelle en se
 4 conformant aux prescriptions de l'article 16 du Code
@@ -904,6 +935,7 @@ D'autre part les antisémites roumains ne voulaient
 0 le ministre des affaires étrangères Boeresco le déclaTR rait formellement. Devant la mauvaise foi des RouRC mains, M. Waddington demanda, d'accord avec l'Angleterre, qu'on introduisit dans la Constitution l'article
 suivant: « Les individus nés en Roumanie et y étant
 à élevés jusqu'à leur majorité, qui n'auront jamais été
+sujets étrangers, obtiendront immédiatement, en vertu
 du principe contenu dans l'article 44 du traité de
 Berlin, tous les droits civils et politiques. »
 Si l'entente européenne avait persisté, l'opposition
@@ -939,7 +971,7 @@ et politiques. à
 
 qu'il soit soumis ou non à une protection étrangère, #3
 
-peut obtenir la naturalisation aux conditions sui-
+peut obtenir la naturalisation aux conditions suivantes :
 Il adressera au gouvernement une demande de
 4 naturalisation portant indication du capital qu'il 7208)
 
@@ -1016,6 +1048,7 @@ plus, parce que tant qu'il le sera l'interprétation même
 littérale des différentes lois militaires ne permettra
 pas de lui appliquer légitimement la législation contre
 les étrangers, et on ne la lui fera subir que par un
+scandaleux arbitraire.
 L'article 118 de la Constitution roumaine porte que:
 À « Chaque Roumain fait partie de l'armée régulière, ou
 de la milice, ou de la garde civique, conformément aux
@@ -1023,6 +1056,7 @@ lois spéciales ». Quant aux Juifs, ils ont toujours été
 È astreints au service militaire; mais la loi qui le leur
 
 |. imposait a sans cesse varié dans ses mobiles et ses
+considérants.
 D'après la loi de 1864, les Juifs étaient recrutés comme
 « étrangers qui habitent le pays et qui ne sont pas
 3 soumis à une protection étrangère ». Mais la loi de
@@ -1044,6 +1078,7 @@ leur enjoindre d'exclure les Juifs. De plus, on fit signer
 lire, et on contraignit les autres à signer, une déclara- A
 tion par laquelle ils se reconnaissaient fils d'étrangers à
 non naturalisés et « demandaient à ne pas être soumis
+à la loi de recrutement ». Mais, en 1882, le gouvernement, ne ne
 peu sûr de ce système, fit modifier et rédiger comme
 suit les articles 1 et 2 de la loi de 1896:
 Article premier. — Tous les habitants du pays doivent …
@@ -1061,11 +1096,13 @@ guerre, déclara que seuls les Roumains pourraient,
 obtenir le grade d'officier. À ceux qui firent observer
 que « ceux qui servent la patrie doivent également
 260 jouir des droits de citoyens le général Manou répliqua: « L'impôt du sang qu'on paie n'a rien à faire
-Ne. avec la naturalisation. Un fils d'étranger dans le
+Ne. avec la naturalisation. Un fils d'étranger né dans le
 de pays peut tirer au sort et servir dans l'armée autant
 qu'il le pourra, il ne deviendra pas pour cela citoyen
+roumain
 Er. A ceux qui craignaient une intervention étrangère, le
 libéral Bratiano, président du Conseil, répondit que les
+États européens, étant maintenant devenus antisémites,
 à n'interviendraient pas..
 +8). La loi fut votée, mais d'après ses stipulations, le Juif
 228 ne pouvait désormais ni s'engager comme volontaire, à
@@ -1107,6 +1144,7 @@ que de rémunérer les maîtres qui devaient enseigner
 ; jeunesse juive à la jeunesse roumaine. « Que les Juifs, a
 ajoutait-elle, ne souhaitent pas des écoles séparées,
 à car la séparation des écoles perpétuera leur séparation
+de la nation. »
 L'article 13 de la Constitution de 1866 confirma ces
 dispositions. En 1867, au milieu même des persécu- #4
 
@@ -1124,6 +1162,7 @@ ni et dans quelques localités 30, 40, 50, 70 et même 75 à
 4 de la totalité des écoliers.
 A cette époque, la tactique changea. On se demanda
 2 comment on pourrait, avant peu, représenter raisonnablement comme étrangers 260.000 individus qui ne
+d'autre langue, d'autres mœurs, d'autres
 24 coutumes que les coutumes, les mœurs et la langue
 à roumaines. La presse commença à protester. Jadis
 elle reprochait aux Juifs leurs instincts séparatistes
@@ -1301,6 +1340,7 @@ qui leur était imposé. On a pensé la satisfaire en décrétant qu'on peut pay
 ce qui est faux: on peut servir un pays dont on n'est
 pas le citoyen, on peut le servir librement, mais sitôt
 qu'on le sert obligatoirement, c'est qu'on est membre
+de la cité et qu'on en a les droits.
 La deuxième préoccupation était de dégrader le Juif;
 de diminuer pour lui la possibilité de participer à la vie
 moderne; de le rendre moins apte à s'assimiler; de
@@ -1309,11 +1349,13 @@ faire un citoyen, et de le mettre en même temps dans
 (1) Le gouvernement roumain comprend si bien cela, et que sa
 1 théorie n'est pas défendable, qu'en 1897 il prépara un projet de loi
 qui n'aboutit pas, d'ailleurs, pour exclure complètement les Juifs du
+service militaire,
 
 des conditions moins bonnes pour supporter la concurrence. L'éviction scolaire répondit à ce souci. Mais
 À cette méthode n'était pas susceptible d'amener un
 résultat rapide, et des raisons politiques et économiques, liées les unes aux autres, exigeaient que le
 Juif fat placé le plus tôt possible dans l'impossibilité
+de nuire.
 La bourgeoisie roumaine — petite et moyenne —
 demandait à ses représentants de lui permettre de se
 développer sans craindre des adversaires redoutables.
@@ -1328,7 +1370,7 @@ les frappa comme étrangers, étrangers non soumis à une
 ; protection étrangère, c'est-à-dire que l'on peut vexer
 impunément, sans redouter les représentations des
 1 consuls, les notes des diplomates, les interventions
-, des Puissances. C'est la caractéristique du mouk vement antijuif roumain: le mensonge et l'hypocrisie.
+, des Puissances. C'est là la caractéristique du mouk vement antijuif roumain: le mensonge et l'hypocrisie.
 Un peuple qui se prétend cultivé et éclairé, qui dit
 être en Orient le représentant de la civilisation dentale (1), qui vit de belles phrases: « Le Roumain a
 toujours été tolérant « le Roumain a toujours été
@@ -1340,7 +1382,7 @@ por Te de Bernard Lazare
 
 pas professer ouvertement un brutal et fanatique anti
 
-; sémitisme. Le Juif gênait, mais on avait jadis qu'il
+; sémitisme. Le Juif gênait, mais on avait vu jadis qu'il
 
 était dangereux et mauvais pour le bon renom de la à Roumanie de le massacrer ou de le noyer dans le
 
@@ -1390,6 +1432,7 @@ agités, de quelques jeunes gens non encore dressés à la
 
 législative suflisait, puisqu'elle frappait toutes les catéÀ gories, et que bientôt, sur le sol de la Moldavie et de la!
 É Valachie, le Juif ne pourrait exercer ni une fonction, ni
+un état, ni un art, ni un métier.
 Ces soi-disant usuriers, aptes seulement à l'usure, à
 étaient en effet représentés dans toutes les professions,
 É et il fallut travailler activement à les déloger. On y nn.
@@ -1418,6 +1461,8 @@ On retenait même au Juif, pendant le temps qu'il était
 en exercice, un tantième pour la retraite, bien qu'il n'y "0
 eût aucun droit. Le médecin ainsi évincé n'avait pas Bi.
 
+SERRE à
+
 la ressource de se faire pharmacien, la loi de 1893
 n'accordant qu'aux seuls Roumains et naturalisés le à
 droit d'être propriétaires ou gérants d'une pharmacie,
@@ -1438,10 +1483,11 @@ visa les agents de change et les courtiers en marchandises. On ne put désormais
 même qualité fut exigée des mandataires des agents et
 - courtiers, et des gens à leur service. La loi était appliÀ cable immédiatement, excepté dans les ports, où elle ne
 l'était que trois ans après la promulgation, car il y
-avait des étrangers chrétiens qui auraient
+avait là des étrangers chrétiens qui auraient pu
 faire respecter leurs droits. Des banquiers et des
 1 commerçants roumains lésés aussi protestèrent, signa4 lant l'augmentation et la variabilité des courtages
 exigés par les agents et courtiers roumains, qui, ayant
+éliminé leurs concurrents, pouvaient imposer leurs
 8 tarifs: il était trop tard. Une loi du 24 juin 1886
 
 aggrava même les défenses, en interdisant aux non_ Roumains l'exercice des métiers de courtiers en céréa-
@@ -1460,6 +1506,7 @@ commissionnaires et expéditeurs en douane, la loi de
 ministre. On avait voulu d'abord ne donner l'autorisa-
 ——_._ ‘tion qu'à ceux qui étaient inscrits comme électeurs;
 mais devant les protestations des agents diplomati_ ques, on se contenta de l'assentiment ministériel, impi-
+refusé aux Juifs.
 Le cercle se resserra encore. La loi du 16 juin 1886 et
 le règlement du 27 octobre 1893 interdirent à tout
 … individu non Roumain d'être droguiste ou épicier vendant des substances toxiques nécessaires à l'industrie.
@@ -1470,6 +1517,7 @@ revenus des communes; il était défendu aux fermiers
 —. revenus. Quant aux adjudications publiques, si la loi
 ne permet pas d'en exclure les Juifs, l'arbitraire ministériel y supplée en stipulant dans les arrêtés de mise
 … en adjudication que seuls les Roumains et naturalisés
+« peuvent y prendre part.
 
 1088 Pour les simples commerçants, qu'on ne pouvait direcÊc: tement atteindre, on les entrava. Bien que, Juifs et
 4 étrangers, ils formassent l'immense majorité, on refusa
@@ -1484,6 +1532,7 @@ en commandite et sur les sociétés anonymes restreignit
 exigea que l'administrateur unique ou la moitié plus
 PTS un des administrateurs de ces sociétés fussent Roua mains; de même pour les censeurs et les suppléants.
 Le capital étranger, le capital juif étaient misen tu
+telle.
 Si draconienne, si arbitraire que fût cette législation commerciale, elle ne réduisait pas à la misère
 ceux qu'elle atteignait, car ils appartenaient à une
 catégorie sociale aisée dont l'action était gènée, mais
@@ -1517,7 +1566,8 @@ le colportage, petit à petit et insensiblement, les hommes qui le
 pratiquent peuvent employer leurs bras ailleurs, tandis que chez
 nous, où les fabriques n'ont pas encore pris d'essor, voter une loi
 pareille c'est mettre sur le pavé vingt mille âmes, car nous ne
-« Nous ne disposons pas de capitaux: notre seule fortune est le
+pouvons trouver d'autres moyens d'existence. «
+Nous ne disposons pas de capitaux: notre seule fortune est le
 ballot ou la malle que nous emportons, et bien souvent nous ne les
 devons qu'à des commerçants bienveillants qui ont confiance en
 nous et nous honorent de leur crédit.
@@ -1532,6 +1582,7 @@ projet, et celle-ci n'en tint aucun compte, pas plus que de celles
 qui purent être ultérieurement envoyées.
 
 Bernard Lazare impasses de cours, couloirs, portes cochères ou autres
+entrées. »
 L'article 7 permettait le commerce ambulant dans les.
 communes rurales et dans les foires où le petit commerçant des villes n'allait pas. L'article 6 autorisait le
 commerce ambulant des produits d'agriculture, de
@@ -1567,6 +1618,7 @@ Juifs exploiteurs. D'ailleurs, toute la législation natioæ naliste amenait de 
 ! quelques riches — ceux-là, le gouvernement roumain
 1 leur empruntait de l'argent — mais sur les prolétaires.
 Les ouvriers sont, en effet, atteints par toutes les
+mesures restrictives, soit directement soit indirecte-
 ment. Après la loi sur le monopole des tabacs, on
 4 ordonna l'élimination des manufactures des ouvrières
 et ouvriers juifs (ils l'étaient tous en Moldavie), et si
@@ -1657,6 +1709,7 @@ ne leur permet pas de s'établir dans les villages, en
 raison de la loi sur la police rurale et sur l'organisation
 communale; aussi ne peuvent-ils pas participer aux
 travaux agricoles, qui attirent chaque année quarante.
+à cinquante mille ouvriers étrangers.
 Ces lois ou règlements ont porté à son comble la
 misère ouvrière, en même temps qu'elles ont paralysé les
 Juifs dans leur défense. La première, la loi sur les
@@ -1674,6 +1727,7 @@ Article 2. — « La décision ministérielle d'expulsion,
 prise par le conseil des ministres, ou celle par laquelle?
 on oblige l'étranger à résider dans un endroit déterminé, ou à quitter sa résidence actuelle, sera notifiée à
 l'intéressé par la voie administrative et ne sera pas
+motivée. »
 Article 6. — « L'étranger récemment venu dans le
 pays, et qui n'aura pas de domicile ou résidence connus,
 (1) 500 chassés de Bucarest en 1887.
@@ -1698,6 +1752,7 @@ articles. Ces Juifs avaient commis un crime de lèse-
 lesquelles ils étaient frappés dans un pays qui leur refusait non seulement les droits de citoyens, mais encore
 les droits d'hommes. La presse roumaine, quoique antisémite, crut devoir protester; on ne tint pas compte de
 la protestation et désormais on expulsa systématiquement. Les Juifs nés en Roumanie, n'étant placés sous
+aucune protection étrangère, purent être conduits hors
 des frontières, par ordre administratif, sans que les
 - motifs de leur expulsion fussent donnés. Ils attentaient,
 : disait-on, à la sûreté intérieure ou extérieure de l'État.
@@ -1780,6 +1835,7 @@ lois. On pourra donc facilement expulser le Juif. Mais
 préalable de venir s'installer dans la commune rurale.
 
 ; L'article 40 dit en effet: « Aucun établissement
+public, cabaret, auberge, épicerie, café,
 
 gerie, etc., ne pourra être ouvert sans l'autorisation du
 
@@ -1823,10 +1879,11 @@ le empoisonné nationalement, et il l'est plus que jamais,
 puisque la falsification se pratique plus cyniquement
 —. que jadis, et que les nouveaux tenanciers des débits
 obligent, en vertu de leurs fonctions officielles et grâce
-À (1) Sauf dans les communes où on n'a trouver de débitants
+À (1) Sauf dans les communes où on n'a pu trouver de débitants
+orthodoxes.
 
 à l'autorité dont ils disposent, leurs clients à consommer
-davantage, ce que le Juif n'eût jamais faire.!
+davantage, ce que le Juif n'eût jamais pu faire.!
 
 En 1898, à la Chambre roumaine (1), un député interpella, mais sa protestation fut vaine, car derrière les
 débitants se trouvent de gros capitalistes roumains.
@@ -1886,7 +1943,9 @@ les petites villes du pays depuis leur fondation ou depuis une époque reculée,
 ayant fait un stage légal dans l'armée étaient également
 autorisés à s'établir « dans les villages et bourgs où
 
-: ils avaient été recrutés ». (1) On tolérait aussi ceux qui
+aie DES :
+
+ils avaient été recrutés ». (1) On tolérait aussi ceux qui
 venaient provisoirement avec leurs femmes et leurs enfants pendant la période des travaux agricoles — quand
 on ne pouvait se passer de leur concours — mais seulement pour la durée de leur engagement. En 1896, le
 cabinet libéral Stoloyan abrogea cette décision comme
@@ -1923,7 +1982,7 @@ pas les Juifs, dont ils avaient besoin comme ouvriers. ESS
 “2 Je viens d'exposer les lois, de montrer l'arsenal
 qu'elles sont, non seulement par elles-mêmes, mais par la
 façon dont la police et l'administration les interprètent. FETE
-; On a encore y surajouter des vexations illégales,
+; On a pu encore y surajouter des vexations illégales,
 sans que l'opinion ou le gouvernement aient paru s'en
 è émouvoir. Les communes, excitées par les autorités,
 4 sûres de l'impunité, ont légiféré financièrement, sant aux Juifs des taxes et des capitations spéciales,
@@ -2028,7 +2087,7 @@ constamment les communes rappellent les Juifs, dont
 
 village, est un répit à sa détresse. Il revient et de
 nouveau nourrit le policier jusqu'au jour où il est de nouveau chassé. Et il en est ainsi depuis vingt ans;
-depuis vingt ans c'est le flot constant des expulsés et des rappelés qui et vient sur les routes de Moldavie
+depuis vingt ans c'est le flot constant des expulsés et des rappelés qui va et vient sur les routes de Moldavie
 
 : et de Valachie.
 
@@ -2038,6 +2097,9 @@ Nul ne s'émeut de ces douleurs, et qui pourrait s'en
 À moins taillable que le Juif, pour lequel il ne ressent
 
 4 aucune haine, qui est pour lui un frère de misère, mais
+
+octobre 1899.
+Frankfurter Zeitung, juillet 1897.
 
 de. il n'a pas plus de sensibilité pour le malheur des
 À autres que pour le sien. Quant à la classe dirigeante,
@@ -2077,9 +2139,9 @@ de vivre encore. Après les émeutes de 1897, à Bucarest, un Juif, aveuglé par
 qui t'ont frappé? » demande le président au milieu me (1) En 1885, un journaliste énuméra, dans le journal Fraternitatea,
 de nombreux cas de brutalités, de meurtres même, perpétrés sur les Juifs. On ne voulut pas le poursuivre, il aurait apporté des
 
-preuves. On préféra l'expulset, bien qu'il fût en Roumanie, de
+preuves. On préféra l'expulset, bien qu'il fût né en Roumanie, de
 
-À A père en Roumanie. Ce fut une leçon pour les autres, et c'est
+À A père né en Roumanie. Ce fut une leçon pour les autres, et c'est
 ainsi qu'on bâillonne les écrivains juifs en Roumanie,
 
 des rires de l'assistance. Pour donner une leçon aux
@@ -2087,6 +2149,7 @@ a Israélites, les pillards, les meurtriers, les incendiaires,
 à les profanateurs de cimetières, les démolisseurs de
 4 synagogues, les noyeurs de Juifs, ou ne sont pas pour- SE
 suivis, ou sont acquittés, aux applaudissements de la
+foule.
 Et tout contribue à maintenir, à développer même
 É cet état d'esprit: l'école, la presse, les organisations
 antisémites. Dans certaines classes, on place les élèves
@@ -2109,7 +2172,7 @@ a ajouter les insultes qui dépriment l'âme de l'enfant, qui
 F. dit un professeur à un élève israélite, je ne puis supporter l'odeur du Juif. « Tu es en retard, dit un autre, à (1) Grammaire de la langue roumaine, par M. T. Suchianou, proÀ fesseur de langue roumaine au lycée Saint-Sava et Saint-Georges.
 Bucarest, quatrième édition, 1898, pages 28, 72 et
 
-ton père a faire l'usure pour que tu puisses apporter
+ton père a dû faire l'usure pour que tu puisses apporter
 ta taxe. » L'esprit qui anime les journaux est pire
 encore: à de rares exceptions près, (1) toute la presse
 est antisémite et, dans les polémiques, fait triompher le
@@ -2121,10 +2184,12 @@ viennent l'aider. La plus puissante est l'Alliance antisémite, dont faisait par
 de l'instruction publique. Fondée en 1895 à Bucarest,
 elle comprend un nombre considérable de politiciens
 et de fonctionnaires, et, d'après ses statuts, elle a pour
+objet
 Chapitre premier. 2. — La lutte par toutes les
 voies permises et dans tous les sens pour la préservation de l'élément roumain contre l'élément juif, dont
 — le nombre et les vices sont devenus un danger pour la
-. La protection et le développement d'une industrie
+nation roumaine ; À .
+La protection et le développement d'une industrie
 roumaine aux mains des Roumains
 L'encouragement et le développement du commerce
 roumain par les Roumains et la diminution de l'influence
@@ -2137,6 +2202,7 @@ religieux, la lutte contre l'action corruptrice des Juifs
 à et contre la démoralisation causée par une mauvaise
 interprétation des services humanitaires
 L'encouragement et la protection des ouvriers
+roumains
 Comme l'élément juif n'est pas assimilable, liance combattra contre l'augmentation des droits politiques qu'on voudrait accorder aux Juifs;
 Elle usera de tous les moyens permis qui pourront contribuer à rendre impossible la situation des
 à Juifs en Roumanie et favoriser leur émigration du
@@ -2177,6 +2243,7 @@ Leur milice, ainsi organisée, voulut jouer un rôle actif.
 Elle ne se borna pas à exercer par ses membres une
 action dans le Parlement, elle contribua à organiser
 à l'émeute, quand elle parut nécessaire: à Bacau, à Le.
+en 1890, à Bucarest en 1897, à Jassy en 1898, À
 à Dranceni en 1900. Les troubles de Bucarest furent les
 plus graves et les plus caractéristiques. Ils éclatèrent à
 suite du projet de loi qui avait pour but d'exclure
@@ -2295,10 +2362,10 @@ Depuis cette année de la grande exode (1900), la situaÀ tion n'a pas changé, 
 la masse de ceux qui émigrent n'étant pas suflisante
 24 pour remédier à l'engorgement produit parune quantité
 ; de sans-travail aussi considérable. Momentanément, il
-é y a un soulagement. Dans quelques villes, les
+é y a eu un soulagement. Dans quelques villes, les
 ouvriers juifs sont restés en moins grand nombre, etles …
 partants n'ayant pas été remplacés par des ouvriers
-4 4 chrétiens, ils ont leurs salaires se relever. Les
+4 4 chrétiens, ils ont vu leurs salaires se relever. Les
 maisons s'étant vidées, une baisse de 33 s'est proLe, ‘duite sur les loyers, les propriétaires effrayés ont
 À cherché à retenir leurs locataires et le sentiment
 A public, en quelques endroits, s'est amélioré sous l'inrt fluence des intérêts. Les Juifs ont un instant respiré.
@@ -2317,7 +2384,8 @@ législateurs ne pourra pas améliorer? En un mot, a
 
 Il faut d'abord nous demander si une intervention
 étrangère est possible, légitime, et de quelle façon elle
-- pourrait s'exercer. Si l'Europe avait jamais l'intention de faire exécuter le traité de Berlin, de 1858, parles
+- pourrait s'exercer. Si l'Europe avait jamais eu
+l'intention de faire exécuter le traité de Berlin, de 1858, parles
 parties contractantes, cette question même ne se poserait pas. En réalité elle n'exigea que le strict accomplissement des clauses concernant les intérêts directs
 des Puissances qui l'avaient inspiré et de celle, la
 Russie, qui l'avait accepté. Quand l'Angleterre eut pris
@@ -2341,7 +2409,7 @@ Roumains peuvent se féliciter d'avoir résolu dans un
 sens national la question la plus brûlante et la plus
 dangereuse, et cela, nous pouvons l'avouer maintenant, » contrairement à la volonté manifeste des Puissances, et
 : contrairement à l'esprit même du traité de Berlin. »
-; Les Juifs avaient des illusions et, poussés par
+; Les Juifs avaient eu des illusions et, poussés par
 elles, ils avaient demandé au congrès ce que, ils
 devaient le savoir, la duplicité roumaine ne leur nerait pas. La question fut mal posée par leurs repré-
 - sentants, abusés, il est vrai, par les déclarations et
@@ -2350,7 +2418,7 @@ Dès 1864, bien que soumis aux obligations du service
 militaire, les Juifs étaient considérés par la loi comme
 « étrangers non soumis à une protection étrangère ».
 : L'Europe a permis que cette définition absurde et antijuridique subsistât dans l'article 7 de la nouvelle constiLi tution roumaine, celle de 1879. Les intéressés auraient …
-4 demander au congrès soit de nommer une puissance
+4 dû demander au congrès soit de nommer une puissance
 ; protectrice de ces « étrangers non soumis à une protec+
 124708 tion étrangère car il fallait bien les rattacher à une.
 AI nationalité quelconque, soit de repousser une qualification qu'aucun principe du droit international ne peut …
@@ -2363,13 +2431,13 @@ Juifs sous un formalisme religioso-juridique, a fait d'eux le type
 “ke une minorité de riches. Or, ces riches, ou ces intellectuels, en
 
 reconnaître l'indigénat aux Israélites qui n'étaient pas
-sujets étrangers, elle n'eût leur appliquer les lois
+sujets étrangers, elle n'eût pu leur appliquer les lois
 votées contre les étrangers, et les antisémites moldovalaques auraient été acculés à légiférer contre les
 Juifs, ce qu'ils n'eussent probablement pas osé faire.
 Demander aujourd'hui à l'Europe, qui, en violation
 du traité de Berlin, a permis le massacre de milliers
 d'Arméniens chrétiens par des musulmans et n'a pas
-arrêter le bras de l'Assassin, lui demander d'empêcher un peuple chrétien de faire périr de misère
+su arrêter le bras de l'Assassin, lui demander d'empêcher un peuple chrétien de faire périr de misère
 . et de faim plus de cent mille Juifs, serait une ironie à
 trop forte. Espérer soulever une conscience qui est
 restée insensible devant les flots de sang versé, en
@@ -2397,7 +2465,9 @@ Lkd de trente ans n'est qu'une longue négation de tout droit
 È et de toute équité?
 il: Seul, peut-être, l'intérêt les fera parler, seul il est capable de les faire agir, et c'est la Roumanie elle-.
 même qui suscitera une intervention en appelant, pour
-exploiter ses richesses naturelles, les capitaux européens. (1) ces capitaux n'entreront pas dans un pays où aucune garantie ne leur est offerte, où ils n'ont pas le droit de s'administrer eux-mêmes, où il leur « de est interdit de posséder le sol et le sous-sol qui sont »
+exploiter ses richesses naturelles, les capitaux européens. (1)
+
+Or ces capitaux n'entreront pas dans un pays où aucune garantie ne leur est offerte, où ils n'ont pas le droit de s'administrer eux-mêmes, où il leur « de est interdit de posséder le sol et le sous-sol qui sont »
 
 la matière de leur exploitation, puisque l'article 7 de
 
@@ -2418,7 +2488,9 @@ cause de toutes les restrictions édictées contre les étrangers et don
 
 7 la mise en vigueur eût provoqué l'abstention du capital inter=
 
-; (2) Le cas semble se produire dès maintenant, Pour attirer les.
+national. ;
+
+(2) Le cas semble se produire dès maintenant, Pour attirer les.
 
 capitaux étrangers en Roumanie, une loi sur l'industrie suerièr
 
@@ -2445,6 +2517,10 @@ A une nouvelle loi a été votée sur la proposition du ministre Pallad
 
 adressé une réclamation à M. Delcassé et lui ont demandé d'inter=
 
+venir.
+
+CONCLUSION
+
 jour-là d'autres revendications que celles spécialement
 mises en avant pourront se produire, et fatalement
 labrogation de toute loi restrictive apportera au Juif, -
@@ -2467,8 +2543,8 @@ je ne suis pas tenu de garder vis-à-vis d'eux les À
 ménagements auxquels je suis obligé vis-à-vis des
 nationaux d'autres pays. Quand j'aurai fait d'eux des:
 meurt-de-faim, des sans-travail, je les déverserai sur
-l'Europe centrale, sur l'Angleterre et sur l'Amérique. »
-l'Europe centrale a fermé ses frontières. On a voir
+l'Europe centrale, sur l'Angleterre et sur l'Amérique.
+Or » l'Europe centrale a fermé ses frontières. On a pu voir
 errer sur les limites de la Transylvanie et de la Bukovine des bandes de Juifs, repoussés à la fois par la
 Hongrie, l'Autriche et la Roumanie même, car, aux
 débuts de l'émigration, elle avait refusé des passeports
@@ -2489,7 +2565,7 @@ la nécessité de proposer une loi réglementant et empêchant l'immigration, à
 étrangers ». La proposition n'a été retirée qu'après une déclaration
 de M. Balfour reconnaissant les conséquences dangereuses de
 l'immigration, mais déclarant qu'une enquête préalable devait être A
-ouverte, Des meetings ont lieu également, pour demander que
+ouverte, Des meetings ont eu lieu également, pour demander que
 l'immigration soit interdite. Leur caractère a été nettement antijuit.
 (2) A la suite des représentations occasionnées par les mesures
 prises contre l'industrie sucrière, le ministre Aurélian, redoutant
@@ -2508,6 +2584,7 @@ prescrites par la présente loi...
 ARTICLE 4. — Les étrangers qui voudront exercer un
 métier, devront prouver qu'il existe dans leur pays le droit
 de réciprocité pour les Roumains.,
+SES CONCLUSION.
 Se Vinfiltration se tourneront fatalement vers la Roumanie.
 a lui demanderont si une nation peut créer de toutes
 pièces une classe de parias qualifiés d'« étrangers non Sie
@@ -2524,7 +2601,8 @@ La présente loi ne déroge en rien aux conventions internationales qui régisse
 ARTICLE 8. — Personne n'est admis à exercer un métier
 pour son propre compte ou à faire de l'exercice de son
 métier sa principale occupation, s'il n'a pas le Brevet de
-. inconnues au Comité de la corporation, devront présenter
+Maitre. .
+inconnues au Comité de la corporation, devront présenter
 des documents prouvant leur identité et leur moralité,
 documents délivrés par les autorités compétentes.
 ARTICLE 12. — Tout ouvrier doit avoir un Carnet.
@@ -2577,6 +2655,7 @@ qui aurait un intérêt réel, immédiat, à intervenir dans
 les affaires roumaines? La Russie seule, et quel avan-
 
 . tage les Juifs auraient-ils à passer sous le joug moscovite. Le sort de leurs frères russes peut le leur faire
+prévoir.
 
 Il ne nous reste plus qu'à voir si, par la force des
 choses, la Roumanie elle-même ne sera pas conduite à
@@ -2584,6 +2663,7 @@ modifier sa ligne de conduite vis-à-vis des Israélites;
 si fatalement sa situation économique propre ne contraindra pas son nationalisme antisémite à capituler.
 
 La législation protectrice ne s'est pas appesantie unispéciale composée de trois fonctionnaires supérieurs du
+ministère.
 
 ARTICLE 92. — À tous les ouvriers qui, jusqu'à la mise en
 vigueur de la présente loi, prouveront qu'ils ont travaillé
@@ -2592,6 +2672,7 @@ effectivement dans un métier, au moins deux ans, il sera délivré, par excepti
 . à ce qui est prescrit dans l'article précédent pour le Brevet de Maitre.
 ARTICLE 95. — Dans toutes les entreprises de travaux
 publics, les Roumains seront préférés aux étrangers à des
+conditions égales.
 
 Dans les cahiers de charges des travaux publics ou des
 fournitures, on insérera la clause que l'entrepreneur ne
@@ -2602,7 +2683,7 @@ nature des travaux et la région où ils s'exécutent.
 quement sur les Juifs. Provoquée, fomentée par une.
 bande politicienne qui n'a aucun intérêt économique
 réel dans le pays, qui vit uniquement du budget et doit
-se maintenir par tous les moyens possibles, elle a
+se maintenir par tous les moyens possibles, elle a eu
 une répereussion à la fois sur l'État et sur les particuliers. Elle est retombée d'abord sur l'État par une
 diminution des revenus dus aux taxes et aux impôts
 baisse sur le produit des licences pour le commerce
@@ -2631,7 +2712,7 @@ des tarifs maximum. La vérité est qu'il n'existe pas
 de classes roumaines pour se substituer aux Juifs,
 soit comme commerçants, soit comme ouvriers. (1)
 Ainsi, lors de la mise à exécution de la loi sur les
-manufactures de tabac, on n'a remplacer les ouvriers
+manufactures de tabac, on n'a pu remplacer les ouvriers
 Juifs. (2) Une interpellation de M. Tocilescou, en
 février 1890, a fait connaître qu'il existait encore des
 juifs détenant des débits de tabac. Le ministre des
@@ -2657,6 +2738,7 @@ M. Poni, ministre de l'Instruction publique, est pour la plupart
 (2) commence à y avoir en Valachie un prolétariat national,
 ; mais il n'existe à peu près pas en Moldavie.
 Le Roumain fonctionnaire et budgétivore refuse un si
+minime emploi.
 4 (4) Des sociétés d'émigration vidant méthodiquement quelques
 4 villes de leurs Juifs artisans et petits trafiquants précipiteraient
 assurément la crise.
@@ -2678,7 +2760,7 @@ touchent 62 millions sur les 182 restant. Or, ces fonctionnaires, c'est-à-dire 
 temps de se réduire, (2) dans l'espoir de jours meilleurs, mais si ces jours ne viennent pas, ils chercheront
 à lever de nouveaux impôts. (3) Sur qui les lèverontils? Sur le seul, l'unique imposable, sur le corvéable
 dont vit la classe improductive, sur le paysan.
-Un seul parti eût proposer des solutions autres,
+Un seul parti eût pu proposer des solutions autres,
 ou s'opposer au moins à des projets dangereux. C'eût
 
 (1) Sans compter l'imprévu. Par exemple, 350 millions ont été
@@ -2753,16 +2835,19 @@ sommes qu'il doit en paiement de ses annuités arrié5 rées. Cette parcelle qu'
 É moyens nécessaires, le paysan est contraint de la mor- Le
 celer sans cesse et de l'hypothéquer. Finalement, quand
 
+ne MES CONCLUSION
+
 la terre sera aliénable, elle reviendra aux grands propriétaires, auxquels l'État sera forcé de la racheter un
 jour, quand son propre domaine sera épuisé, pour la
 répartir encore entre les dépouillés.
 à C'est cette crainte des revendications agraires qui
+pousse, inconsciemment peut-être, quelques politiciens
 à demander des lois destinées à chasser l'ouvrier juif.
 Ils espèrent ainsi prolétariser quelques-uns de leurs
 paysans, mais c'est un espoir chimérique et la jacquerie
 reste la terreur redoutable des gouvernants et des
 budgétivores roumains. Ils ont déjà vu, en 1888, l''émeute
-dans les campagnes, ils ont les pacants soulevés
+dans les campagnes, ils ont vu les pacants soulevés
 envahir les propriétés, jeter les récoltes dans les rivières,
 détruire tout sur leur passage. La bourgeoisie des
 agrariens et des fonctionnaires a férocement réprimé
@@ -2792,6 +2877,7 @@ aux romans écrits pour les gens du monde aient
 mal reçu le manuscrit de M. Lavergne. Ils ne sont
 pas très nombreux les lettrés qui sont capables de
 s'intéresser aux aveux de la misère humaine. Nos
+romanciers en renom placent, d'ordinaire, leurs
 fables dans un milieu tout artificiel; leurs personnages sont habitués à ne jamais vivre que pour la
 représentation; singes et perroquets se meuvent au
 gré du caprice de l'imagination de leurs créateurs,
@@ -2811,7 +2897,10 @@ moi je trouve qu'il est homme.
 
 Je trouve admirable la scène qui suit la conférence pédagogique: d'abord des plaintes banales et
 abstraites; mais après que Jean a révélé à ses collègues la profondeur de leur misère, tous deviennent
-songeurs; « aucune lueur de révolte ne brillait plus
+songeurs; « aucune lueur de
+sept ans.
+
+révolte ne brillait plus
 dans les yeux et les dos courbés semblaient ployer
 sous le poids ».
 
@@ -2824,18 +2913,21 @@ tombe en miettes; le premier contact de la misère
 nous ouvre la mystérieuse cachette de l'âme; si
 
 (1) Lire les revues anarchico-littéraires qui paraissaient il
+sept ans.
 
 Rousseau a été si pénétrant et a découvert ce qu'il
 appelait la nature, c'est que son génie avait été
 aiguisé par une vie toujours voisine de la misère.
 Que d'hommes de talent se sont éteints quand ils
 ont participé aux mensonges conventionnels de la
+société bourgeoise ?
 La force intérieure de l'homme se mesure dans les
 crises où il se trouve seul en présence de lui-même,
 au moment où il connaît tout ce qu'a d'horrible et
 d'inexorable l'existence. Un faible cherche à se
 cacher la vue du calice: il ferme les yeux ou s'étourdit de paroles vengeresses; le fort descend jusqu'au
 fond de lui-même et se demande: « Quel est mon
+droit ? » Acculé aux dernières détresses, Jean Coste
 dit: « Ai-je le droit de disposer de la vie des
 miens? » Question terrible qui a fait trembler
 d'effroi plus d'un malheureux résolu à se délivrer
@@ -2886,14 +2978,16 @@ gentille; mais ce ne sont pas les gentillesses qui
 sont capables de donner à l'homme la force dont il
 a besoin. Malheur à celui qui, trompé par une
 amourette, n'a pas rencontré la femme forte qui
-aurait lui révéler sa destinée et lui donner du
+aurait dû lui révéler sa destinée et lui donner du
 cœur dans les jours de défaillance! C'est dans
 l'amour d'une pareille compagne que s'engendre
 l'âme des hommes qui triompheront de tous les
+obstacles.
 J'espère que ce livre, qui est plus qu'un beau
-livre, sera et apprécié comme il le mérite. Si les
+livre, sera lu et apprécié comme il le mérite. Si les
 Universités populaires sont bonnes à quelque chose,
 qu'elles l'expliquent et en fassent ressortir les
+enseignements pratiques.
 
 Tout dans Jean Coste est sincère et vrai. Il Serait
 vain de disputer si les misères de grand seigneur annon-
@@ -2918,7 +3012,7 @@ des grands poètes classiques les grands personnages
 fussent les représentants éminents de toute l'humanité.
 Ainsi Polyeucte représenterait éminemment tous les
 martyrs obscurs, les Horaces les soldats obscurs, Cid
-les guerriers, et Chimène un très grand nombre de personnes. J'entends par qu'au lieu de s'opposer aux
+les guerriers, et Chimène un très grand nombre de personnes. J'entends par là qu'au lieu de s'opposer aux
 modestes ou aux humbles, les grands personnages
 cornéliens les représentent sur un plan éminent. C'est
 pour des raisons d'art, et non pour des causes de matière
@@ -2966,7 +3060,7 @@ mental, moral, pour l'analyse de la société, la pauvreté
 ; vaut au moins le génie. A la plupart des grands
 théoriciens socialistes, il a manqué d'être pauvres.
 L'usure des talents par la société bourgeoise est
-; peut-être l'usure la plus grave qu'il y ait depuis le
+; peut-être l'usure la plus grave qu'il y ait eu depuis le
 commencement de l'humanité.
 Je ne crois pas que l'on puisse reprocher à Louise
 d'être comme elle est. Elle est exactement en femme ce
@@ -2981,14 +3075,14 @@ beauté, c'est la grande réalité de ce livre que les
 misères n'y sont pas artilicieuses, mais qu'elles se
 commandent mutuellement, qu'elles se tiennent comme
 les pièces d'un enfer bien fait.
-J'ai le livre attentivement une fois en copie et trois
-fois en épreuves: je n'ai pas trouver le joint par où
+J'ai lu le livre attentivement une fois en copie et trois
+fois en épreuves: je n'ai pas pu trouver le joint par où
 passer. Le cercle est serré de coins et de nœuds. Notre
 3 ami Pierre-Félix, ému profondément à la simple lecture,
 m'a dit: Je me suis défendu; j'ai voulu savoir si on
 pouvait s'en tirer; j'ai relu exprès pour trouver le,
 défaut. Un seul détail m'a paru douteux; j'entends par
-qu'il donnait jeu à deux effets au lieu d'un, que l'un
+là qu'il donnait jeu à deux effets au lieu d'un, que l'un
 des deux était contraire à Coste, que le second pouvait
 ne lui être pas contraire.
 On a dit: C'est trop noir; ce n'est pas l'instituteur de
@@ -3007,10 +3101,12 @@ propose une histoire vraie d'exception. Et non seulement cela, mais il nous aver
 
 une histoire d'exception. Cette exception est nombreuse.
 L'auteur nous dit de quel nombre, et en quelle proportion. Tout au long du ron:an il compare son Coste aux
+camarades, aux collègues.
 
 Dans la conférence académique en particulier, nous
 voyons combien d'instituteurs sont comme Jean Coste,
 combien sont un peu mieux, combien ordinaires,
+combien heureux.
 
 Pour ces raisons et sous ces conditions, je maintiens
 que ce livre est profondément réaliste. On m'a dit
@@ -3026,10 +3122,13 @@ empreinte de la misère la plus basse.
 La place me manque aujourd'hui. Je veux dire tout
 ce que j'ai à dire de ce roman. J'y reviendrai dans le
 
+prochain cahier.
+
 Quelqu'un de particulièrement bien situé nous prépare. un cahier des Poisons industriels.
 Un des tout prochains cahiers sera: Monographies
 d'Universités populaires, Paris et banlieue.
 Un des cahiers suivants sera: Monographies d'Uni-
+versités populaires, départements.
 La copie de ces deux cahiers nous sera fournie par la es
 Société des Universités populaires.
 Nous continuons à recevoir au moins un abonnement
@@ -3089,6 +3188,7 @@ est, en partie, le résumé d'un travail plus étendu:
 1902. La Revue générale des Sciences vaut 1 franc
 le numéro.
 Nous mettons ce cahier dans le commerce; nous le
+vendons deux francs.
 Pour la propagande nous en vendons
 six exemplaires pour neuf francs
 douze exemplaires pour seise francs

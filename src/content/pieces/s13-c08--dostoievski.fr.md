@@ -5,7 +5,7 @@ lang: fr
 title: Dostoïevski
 author: andre-suares
 isAvertissement: false
-wordCount: 22083
+wordCount: 20870
 sourceProvenance: "Wikisource (Dostoïevski_(Suarès), status=validated); pulled 2026-06-20"
 ---
 
@@ -107,7 +107,10 @@ Au début comme à la fin, il gémit : « Que m’importe la gloire, quand je 
 
 On dit parfois que la misère est bonne aux grandes âmes. Il paraît qu’elle les fortifie. C’est l’idée de ceux qui n’ont jamais passé par cette damnation et cet ensevelissement. Ils ne savent pas tout ce que la misère a tué dans un homme : les forces qu’il a mises à gratter la terre pour en tirer son pain sont volées aux belles œuvres qu’il eût faites, s’il avait été de loisir. Le mal qu’il s’est donné pour tenir bon, les veilles, la colère, les angoisses qui épuisent, que d’heures, que d’années perdues ! La misère fortifie ? Oui, sans doute, quelquefois, et à quel prix ? On ne reste debout que sur le cadavre de la joie. Et la misère tue aussi. Tel a toujours été malade, pour mourir avant le temps, qui, bien portant, eût multiplié les chefs-d’œuvre ; et d’abord, il eût vécu. On oublie trop le plus bel et le plus sûr avantage, qui est, premièrement, de vivre.
 
-La correspondance de Dostoïevski est un monument à la misère du génie, un long cri de désespoir. Lettres lamentables, en vérité : car on y entend l’éternelle lamentation d’un éternel mendiant. À vingt ans ou à quarante, et à cinquante comme à trente, c’est le même gémissement. Il pleure famine. Il appelle au secours. Il n’a plus de vêtements, il ne sait où trouver de quoi payer son terme. « Il s’agit de payer toutes mes dettes avec mon prochain roman. Si l’affaire ne réussit pas, il est possible que je me pende. » Un quart de siècle ensuite, ayant femme et enfant, il crie : « Il m’a fallu engager mes pantalons pour me procurer deux thalers. Elle, ma femme, qui nourrit son enfant, elle va engager *elle-même* sa dernière jupe d’hiver, en laine ! Et pourtant, voilà deux jours qu’il neige ici. »
+La correspondance de Dostoïevski est un monument à la misère du génie, un long cri de désespoir. Lettres lamentables, en vérité : car on y entend l’éternelle lamentation d’un éternel mendiant. À vingt ans ou à quarante, et à cinquante comme à trente, c’est le même gémissement. Il pleure famine. Il appelle au secours. Il n’a plus de vêtements, il ne sait où trouver de quoi payer son terme. « Il s’agit de payer toutes mes dettes
+
+a DURE.
+avec mon prochain roman. Si l’affaire ne réussit pas, il est possible que je me pende. » Un quart de siècle ensuite, ayant femme et enfant, il crie : « Il m’a fallu engager mes pantalons pour me procurer deux thalers. Elle, ma femme, qui nourrit son enfant, elle va engager *elle-même* sa dernière jupe d’hiver, en laine ! Et pourtant, voilà deux jours qu’il neige ici. »
 
 La dette a été son Tartare : il n’en est jamais sorti. Après *Crime et Châtiment*, déjà célèbre, il a dû fuir la Russie pour se soustraire à la prison. Il a erré six ans à l’étranger, sous le fouet de la dette. Exil, pour un homme comme Dostoïevski, peut-être plus dur que son temps de bagne en Sibérie.
 
@@ -115,7 +118,11 @@ Ce sont les dettes qui lui arrachent les aveux pitoyables dont ses lettres sont 
 
 Et la misère des misères n’est pas de jeûner, ni de manger son pain sec au chevet d’une femme malade. Il peut y avoir pis : qu’il faille gagner ce pain de chaque jour avec son âme, quand on est plein d’œuvres qui n’ont point cours. La plus noire infortune n’est pas de souffrir, tant qu’on peut suffire à la souffrance ; mais d’être dans les chaînes, quand il faut vivre en Tantale, séparé de son art par la maladie et tous les vils soucis de la vie quotidienne : ils font la vie d’autant plus abjecte qu’elle devait être plus grande. « Comment puis-je écrire, tandis que je meurs de faim ? » demande le malheureux ; « et là-dessus, qu’exigent-ils de moi ? ils exigent de l’art, de la pureté poétique, sans effort, sans délire ; ils me donnent Tourguenev, Gontcharov et Tolstoï pour modèles ! Qu’ils voient donc la condition, moi, où je travaille ! » Et, pour conclure : « Toute ma vie, j’ai dû travailler pour de l’argent ; et toute ma vie j’ai continuellement été dans le besoin, à présent plus que jamais. »
 
-Voilà bien le cri de toute une vie. Voilà Dostoïevski entre la maladie, la misère et le deuil, pendant trente ans. Il lui faut toucher au tombeau pour avoir enfin quelque relâche. Les cinq dernières années, où il rencontre la gloire et une sorte d’aisance, sont la place au soleil, qui sépare de la fosse celui qui fait halte. Pour venir jusque là, un chemin affreux dans les orties et les tourments. Et, une fois sur la terrasse, qu’elle est vite traversée ! La main nocturne, dont le ciel infini est la paume, tient l’homme aux épaules et le pousse dans le dos. Encore un pas, et la place dorée tombe à pic dans une marge de nuit, étroite hélas comme un corps d’homme ramené au cocon, mais d’une profondeur insondable.
+Voilà bien le cri de toute une vie. Voilà Dostoïevski entre la maladie, la misère et le deuil, pendant trente ans. Il lui faut toucher au tombeau pour avoir enfin quelque relâche. Les cinq dernières années, où il rencontre la gloire et une sorte d’aisance, sont la place au soleil,
+
+Lettre d'octobre 1869.
+
+qui sépare de la fosse celui qui fait halte. Pour venir jusque là, un chemin affreux dans les orties et les tourments. Et, une fois sur la terrasse, qu’elle est vite traversée ! La main nocturne, dont le ciel infini est la paume, tient l’homme aux épaules et le pousse dans le dos. Encore un pas, et la place dorée tombe à pic dans une marge de nuit, étroite hélas comme un corps d’homme ramené au cocon, mais d’une profondeur insondable.
 
 Ni Tolstoï, ni Tourguenev, ni les autres fameux Russes n’ont connu le sort du pauvre et du malade. Je ne parle pas de l’homme humilié : car Dostoïevski, s’il a dévoré les colères et la rage de l’artiste méconnu, n’a jamais été sensible à la honte du bagne. Un bagne politique, à la russe, est un lieu plein d’honneur. Et d’ailleurs les criminels même, là-bas, acceptant la peine en conscience, ne sont point honteux de leur crime, puisqu’ils l’expient. Pouchkine, Tolstoï, Tourguenev, tant d’autres, ce sont de riches seigneurs, libres de leur temps, en possession de la fortune et de ce bien sans prix : une santé robuste. Ils obéissent à leur fonction créatrice, et rien ne la combat. Le bonheur du poète est là même et non ailleurs.
 
@@ -529,7 +536,10 @@ L’erreur d’une grande âme n’est jamais que dans l’action : la volonté
 
 L’œuvre qui fit la fortune de Dostoïevski jeune homme, et celles qui vinrent ensuite jusqu’à la catastrophe du bagne, me semblent d’une invention médiocre et d’un très faible prix. Elles sentent la crasse sentimentale des galetas. Elles sont geignardes et larmoyantes. Le peu de gaîté qu’elles ont grimace. Elles annonçaient le Gogol des mansardes, s’il peut y avoir un Gogol moins la force et le style. Le trait est forcé, le dessin sans beauté, les ombres épaisses. Elles ressemblent aux tableaux d’un peintre oublié, Tassaert, qui pleurnichait lourdement dans les taudis, de grabat en grabat. Subtiles enfin, mais sans profondeur. Or, la profondeur du sentiment corrige seule la subtilité qu’elle implique ; seule, la profondeur de l’analyse suppose l’extrême complexité et la justifie. Ce double don, qui devait porter Dostoïevski à une hauteur où personne ne le dépasse, ne se fait sentir dans les premières œuvres que par l’embarras de l’action et la contorsion des caractères.
 
-Au début comme à la fin, Dostoïevski ne peint que des jeunes gens, et quelquefois des vieillards. Là encore, c’est la Russie même, qui n’est pas mûre, toujours trop verte ou trop avancée ; elle a ses adolescents pourris et de vieilles gens à l’âme plus fraîche que l’enfance. Souvent là-bas, les jeunes femmes portent un cœur de cadavre, plein de vermine et de cendres, sous une chair en fleur. La Russie vit dans l’excès : en tout, jusqu’ici, elle ignore l’entre deux.
+Au début comme à la fin, Dostoïevski ne peint que
+Les Pauvres Gens, 1846 ; Le Double, Les Nuits blanches, etc., ;
+
+des jeunes gens, et quelquefois des vieillards. Là encore, c’est la Russie même, qui n’est pas mûre, toujours trop verte ou trop avancée ; elle a ses adolescents pourris et de vieilles gens à l’âme plus fraîche que l’enfance. Souvent là-bas, les jeunes femmes portent un cœur de cadavre, plein de vermine et de cendres, sous une chair en fleur. La Russie vit dans l’excès : en tout, jusqu’ici, elle ignore l’entre deux.
 
 Dostoïevski lui-même et ses livres sont au centre de ce monde inconnu. Lui et ses livres sont les grandes œuvres de l’âge mûr. C’est l’homme dans toute sa force, qui possède la jeunesse : les jeunes gens ne connaissent pas les jeunes gens. Dostoïevski est cet homme, celui qui ne fait tort ni de la réalité au rêve, ni du rêve à la réalité, qui peut seul comprendre toute la profondeur de la vie.
 
@@ -623,7 +633,10 @@ Dostoïevski pleure avec délices, et ses amis pleurent bien souvent comme lui. 
 
 §
 
-Larmes de la tendresse, pluie qui espère et qui renouvelle la forêt humaine, vous êtes la source ouverte aux cœurs pleins d’amour. Et partout où l’on frappe ce tendre rocher, l’ondée s’épanche ; et elle n’est jamais tarie, cette eau amoureuse. Quel orgueil vient de plus haut ? Or, elle ne fond pas sur les feuilles : elle se donne et les pénètre. Et parce qu’elle se penche vers la prairie, on la dédaigne de s’abaisser. Mais tant elle a de pieuse complaisance, que nulle offense ne l’atteint, et qu’elle sourit au mépris même.
+Larmes de la tendresse, pluie qui espère et qui renouvelle la forêt humaine, vous êtes la source ouverte aux cœurs pleins d’amour. Et partout où l’on frappe ce tendre rocher, l’ondée s’épanche ; et elle n’est jamais tarie, cette eau amoureuse. Quel orgueil vient de plus haut ? Or, elle ne fond pas sur les feuilles : elle se donne et les pénètre. Et parce qu’elle se penche vers la prairie, on la
+
+pee LA PROFONDEUR RUSSE ;
+dédaigne de s’abaisser. Mais tant elle a de pieuse complaisance, que nulle offense ne l’atteint, et qu’elle sourit au mépris même.
 
 Baiser la terre avec transports, dans la joie ou dans la douleur, dans l’ivresse du bien ou dans l’aveu du crime, baiser la terre en pleurant, s’y renouer, y remplir au griffon du sang le cœur qui se vide et s’altère, voilà le culte où Dostoïevski convie ses enfants. Et ces pleurs sont riches d’un bonheur ineffable : ils ont la vie, qui est la seule joie et toute joie.
 

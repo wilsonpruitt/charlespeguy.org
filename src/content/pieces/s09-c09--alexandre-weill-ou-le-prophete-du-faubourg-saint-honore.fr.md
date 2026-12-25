@@ -5,7 +5,7 @@ lang: fr
 title: Alexandre Weill, ou le prophète du Faubourg Saint-Honoré
 author: robert-dreyfus
 isAvertissement: false
-wordCount: 20834
+wordCount: 14849
 ---
 ou le prophète
 du faubourg Saint-Honoré
@@ -39,6 +39,7 @@ place, les références demandées.
 très épais de XII+/08 pages très denses, marqué cinq
 francs; ce cahier comptait comme premier cahier de la
 sixième série et nos abonnés l'ont reçu à sa date, le
+Rois: à.
 2 octobre 1904, comme premier cahier de la sixième RAR
 … série; toute personne qui jusqu'au 31 décembre 1905
 ( s'abonnait rétrospectivement à la sixième série le rece- De
@@ -52,7 +53,7 @@ Roserr DreyFus. — la vie et les prophéties du
 
 I. — La morale aristocratique du comte de Gobineau.
 
-II. — Années de jeunesse (1816-1855). — L'Essai sur l'iné-
+II. — Années de jeunesse (1816-1855). — L'Essai sur l'inégalité.
 
 II. — Méthode historique. — Ineflicacité des mœurs, des
 lois, du climat, des croyances. — Efficacité du
@@ -64,6 +65,7 @@ IV. — Théorie des races. — Gobinisme et Antisémitisme.
 humaines. — Théorie de la démocratie. — Pessimisme.
 
 VI. — Gobinisme et Nationalisme, — Tableau des valeurs:
+gobiniennes.
 VII. — Gobineau, Renan et Taine, — Voyages et carrière
 (855-1877). — L'Histoire des Perses.
 VIII. — Le Génie asiatique. — Trois ans en Asie. — Traité
@@ -72,6 +74,9 @@ philosophies dans l'Asie centrale.:
 
 IX. — Littérature. — Souvenirs de voyage. — Nouvelles
 asiatiques. — Les Pléiades. — La Renaissance.
+
+— « Ottar Jarl, pirate norvégien » — Dernières
+années
 
 un cahier blanc de xu--360 pages, marqué............
 On sait que ce cahier est complètement épuisé; la:
@@ -83,6 +88,7 @@ Rogertr DREYFUS. — Essai sur les lois agraires
 à Rome; Spurius Cassius Vicellinus et les premiers
 démagogues 4 Tiberius Sempronius Gracchus et Caïus
 Sempronius Gracchus; crises sociales et secousses
+agraires; — Calmann Lévy, éditeurs.................
 Rogerr DREYFUS. — La vie et les prophéties du
 comte de Gobineau; — nouvelle édition; — Calmann
 Danrez HALÉVY ET ROBERT DREYFUS. — une tra-
@@ -90,7 +96,7 @@ Danrez HALÉVY ET ROBERT DREYFUS. — une tra-
 Wagner, un problème musical.......... deux francs
 
 aux Cahiers de la Quinzaine
-d'histoire contemporaine. — deuxième cahier de la pré-
+d'histoire contemporaine. — deuxième cahier de la présente neuvième série :
 I. — la révolution de Février, — causerie faite aux Soirées
 ouvrières de Montreuil-sous-Bois en féprier 1900.
 II. — précis historique de la loi Falloux.
@@ -100,7 +106,11 @@ de l'enseignement;
 V. — Les « catholiques avant tout
 III. — l'expédition de Rome (1848-18/9).
 IL. — L'assassinat du comte Rossi;
+Il. — L'élection présidentielle ;
+— Le corps expéditionnaire ;
 V. — Les Français devant Rome;
+— La mission Lesseps ;
+à VII. — La prise de Rome ;
 NIIL. — Le retour de Gaëte.
 IV. — les deux presses.
 I. — De Napoléon à M. Garnier-Pagès;
@@ -115,7 +125,7 @@ Je ne tiendrai jamais à
 suis élu moi-même dès l'âge
 de sept ans, quand, tout
 en gardant les bêtes de mon
-village, j'ai l'histoire de
+village, j'ai lu l'histoire de
 
 Il y avait une fois, voici une centaine d'années, un
 petit Juif alsacien âgé de douze ans, qui gardait les
@@ -137,7 +147,7 @@ Conférence faite à la Société des Études juives, le 23 mars 1907,
 étonné d'avoir des rêves de ce genre. Celui-ci pourtant
 m'avait vivement frappé.
 
-D'abord je n'éveillai tout de suite après le songe, en réeitant le verset, ce qui, d'après le Talmud, est signe de pro-
+D'abord je n'éveillai tout de suite après le songe, en réeitant le verset, ce qui, d'après le Talmud, est signe de prophétie.
 
 Puis, la vision était si nette, si claire, si palpable, que
 je ne pus m'empêcher de la communiquer à mon rabbi et
@@ -145,6 +155,7 @@ au maire M. Heiser, catholique fort versé dans la Sainte-
 Écriture, et m'aimant comme son fils.
 
 Rabbi Aron me dit: « Mon enfant, c'est la voix de Dieu, il
+faut partir. »
 
 Heiser, à son tour, me dit: « Imbécile, tu comptes donc
 
@@ -155,7 +166,7 @@ passeport et le signerai pour lui. »
 Mais où alier? Mon rabbi me proposa d'aller à l'académie
 talmudique de Prague. Deux cent cinquante lieues, rien que
 
-Le maire me dit: « à Metz, à Nancy, au diable,
+Le maire me dit: Va « à Metz, à Nancy, va au diable,
 5 mais ne reste pas dans le village! Quand on fait des psaumes
 comme toi (j'en avais composé un en hébreu que je lui avais.
 traduit en patois alsacien), on part comme David et l'on
@@ -178,7 +189,7 @@ Alexandre Weill avait, sur le Pentateuque, des idées
 fort originales. Au reste, il avait des idées originales
 Ersue toutes choses. Ou plutôt, il avait sur toutes choses
 . une idée originale.
-: Entendez par que, dans les méditations de sa vie,
+: Entendez par là que, dans les méditations de sa vie,
 qui fut très longue, (1) Alexandre Weill fut constamment assiégé par une idée, — je dis bien, une seule, —
 mais qui lui était très personnelle, et qui était hardie,
 et qui est peut-être assez importante. Cette idée (que je:
@@ -190,12 +201,12 @@ en allemand; en prose et en vers, — en très mauvais
 vers; par des envolées, des fureurs et des boutades, —
 , avec une fertilité de petit journaliste et une majesté de
 ; S'il est parmi vous des personnes qui aient connu
-. Alexandre Weill, elles ont garder sur lui une opinion:
+. Alexandre Weill, elles ont pu garder sur lui une opinion:
 faite de leurs sentiments et de leurs souvenirs. Pour
 moi, je ne l'ai jamais vu. Mais j'ai tant vécu dans l'intimité de sa parole écrite que j'ai, moi aussi, une sorte
 de vision de sa personne. Et c'est cette vision que je
 voudrais vous communiquer telle quelle.
-(1) en Alsace au printemps de 1811, Alexandre Weill mourut
+(1) Né en Alsace au printemps de 1811, Alexandre Weill mourut
 à Paris, le 18 avril 1899; il avait près de quatre-vingt-huit ans.
 
 : Mais auparavant, je crois décent de vous avertir des -
@@ -212,6 +223,7 @@ complète de la vie et de l'œuvre d'Alexandre Weill: je
 tenterai seulement d'esquisser sa silhouette. Et je con_ terai donc quelques épisodes remarquables de son
 existence, ce qui nous permettra de nous initier, chemin
 faisant, à plusieurs de ses livres et au travail de sa
+- pensée.
 Je me souviens d'une matinée déjà ancienne où, me
 : promenant au Bois-de-Boulogne, je croisai soudain
 M. Maurice Barrès au détour d'une allée.
@@ -219,6 +231,7 @@ Rencontrer ainsi M. Maurice Barrès, — l'entendre
 parler librement, — est toujours une bonne fortune. Ce
 7 matin-là, il me dit son étonnement de ce que, parmi
 tant de jeunes litiérateurs juifs, aucun ne songeût à
+s'aider d'instincts personnels, d'impressions d'enfance,
 de papiers de famille, pour fixer âme juive dans
 une œuvre d'imagination, comme lui-même s'efforçait
 de fixer « âme lorraine ».. Et je me permis d'expliquer
@@ -237,7 +250,7 @@ Je n'en fus pas surpris. Ma Jeunesse, d'Alexandre
 d'Alexandre Weill. IL est délicieux, à cause du talent
 de l'auteur, qui, se laissant aller sur le tard à ce goût
 des vieillards qui les porte à regarder du côté de leur
-enfance, plutôt que du côté de la mort, a se créer
+enfance, plutôt que du côté de la mort, a su se créer
 À un ton inêlé de réalisme alsacien et d'idéalisme biblique
 qui communique à son récit des accents inimitables.
 - Etil est émouvant, parce qu'il met devant nous, mieux
@@ -255,28 +268,33 @@ parisien, non le « livre juif » proposé par M. Barrès.
 
 resque: je n'utiliserai ces souvenirs d'Alexandre Weill
 que dans la mesure où ils permettent d'observer son
+développement intérieur.
 
 A cet égard, voici une page qui nous donne une
 indication sur l'esprit dans lequel il convient de les
+interroger : ;
+
+Je suis né, ;
 
 dans une époque
 où les principes de 89 ont commencé à pénétrer la moelle
 du judaïsme et à expulser les parties corrompues du Talmudisme. À cheval sur un passé qui se meurt et un avenir
 qui naît, je ferai connaître au public tout un monde à lui
-inconnu, qui disparaissant depuis cinquante ans, et qui,
+inconnu, qui va disparaissant depuis cinquante ans, et qui,
 malgré les tentatives réactionnaires des prêtres et des
 rabbins fanatisés, ne reviendra plus. Pour décrire ce monde
 plein de mystères, de préjugés, de superstitions et aussi de
-douleurs, il ne suffit pas d'être Juif, il faut avoir étudié
+douleurs, il ne suffit pas d'être né Juif, il faut avoir étudié
 le Talmud pendant toute sa jeunesse; il faut avoir la science;
 d'un rabbin érudit (car il y en a d'ignares, c'est même la
 grande majorité) et ne plus l'être. On a beau avoir les aspirations d'un homme de progrès, d'un philosophe, dès qu'on
 est prêtre, dès qu'on vit de l'auiel, forcé de se prononcer
 entre l'intérêt et la vérité, on s'expose à opter pour l'intérêt.
 Le vrai sage, comme la vraie vertu, craint la tentation et
-s'entoure d'une haie d'épines. Dès que j'ai le diplôme de
-rabbin, et je l'ai pour ainsi dire malgré moi, je me suis
+s'entoure d'une haie d'épines. Dès que j'ai eu le diplôme de
+rabbin, et je l'ai eu pour ainsi dire malgré moi, je me suis
 dit: « Tu ne mangeras pas de ce pain de mensonge et
+d'erreur, »
 
 Un instant, on me berça de l'idée de devenir un grand
 réformateur dans le judaïsme, mais ces genres de réformateurs m'ont fait l'effet de médecins, coupant un orteil malade
@@ -285,7 +303,7 @@ les attributs de la Bible et du Talmud m'ont paru contraires
 
 à la vérité, dès que j'eus l'âge de vingt-deux ans. On verra
 que, fort de ma volonté, j'ai vécu, tant bien que mal, plutôt
-mal que bien, sans avoir recours à ce pain de mystère,
+mal que bien, sans avoir eu recours à ce pain de mystère,
 à ce vin du vertige...
 
 Ce ton ne doit pas nous surprendre. Élevé pour être
@@ -322,6 +340,7 @@ Vraie ou prétendue, cette « amitié » des grands
 hommes de la Révolution et de son humble grand-père
 était, pour Alexandre Weill, un titre de noblesse
 auquel, — vous le sentez, — on ne l'eût pas fait renoncer
+aisément.
 
 Israël a toujours été un peuple reconnaissant. En ce
 temps-là, les juifs d'Alsace sentaient avec force les
@@ -351,13 +370,16 @@ de lui seul. Et il eut violemment à souffrir des premiers
 hep! hep! qu'il entendit de mauvais gamins et des
 hommes haineux lancer contre ceux de sa religion:
 
-, nous était venu de l'autre côté
-. du Rhin, où la réaction cléricale donnait la main à l'oppres-
+Le fanatisme,
+écrit-il, ,
+
+nous était venu de l'autre côté
+. du Rhin, où la réaction cléricale donnait la main à l'oppression féodale.
 
 Quand un Allemand sent l'éperon de son seigneur, il rue
 
 À contre le juif. Partout où le chrétien allemand rencontrait
-un juif, il lui criait: hkep! hep! Personne n'a jamais ce
+un juif, il lui criait: hkep! hep! Personne n'a jamais su ce
 que cela voulait dire. Aujourd'hui encore, les savants germains se creusent la tête pour déchiffrer cette énigme...
 
 (On a prétendu, vous le savez, qu'il faut voir dans cette
@@ -379,16 +401,19 @@ d'ailleurs leur religion et leur race. Peut-être n'était-ce,
 en somme, qu'une sorte d'onomatopée méprisante.)
 
 Quoi qu'il en soit, Alexandre Weill conclut avec
+sagesse: ;
 
-; Cela fait une injure, et de l'injure à la voie de fait, il n'y
+Cela fait une injure, et de l'injure à la voie de fait, il n'y
 a qu'un mouvement.
 
 Le juif a toujours été habitué à ne pas répondre aux
 injures; il est un contre cent mille. Il sait que devant la “4
 justice chrétienne, je parle ioujours de cette époque, dès
+qu'il y a dans un plateau de la balance un juif contre un
 chrétien, il faut qu'il ajoute quelques pièces d'or, non pour
 avoir gain de cause, mais pour maintenir les deux plateaux
 en équilibre; autrement le chrétien l'emporterait de son
+propre poids.
 Un ancien dicton du juif dit: « Supporte injures et horions,
 si tu veux avoir la vie sauve. » Pourtant, après Robespierre
 et l'Empire, il élait difficile à la jeunesse alsacienne de
@@ -398,7 +423,7 @@ Je cherchais les malheurs de ma race, sans les trouver.
 Ma mère, quand je lui en parlais, n'avait qu'une réponse:
 « Nous sommes dans le Golès. » Ce mot, qui veut dire Exül,
 date de la destruction de Jérusalem.
-Ce Golès me parut bien long. J'avais bien dans Moïse,
+Ce Golès me parut bien long. J'avais bien lu dans Moïse,
 qu'en cas de désobéissance et de violation de la loi, Dieu
 accablerait Israël de malheurs sans nom et de misères sans
 fin, mais puisque à côté de ces malédictions il est question
@@ -410,12 +435,13 @@ est-il toujours le bouc émissaire, le souffre-douleur de Dieu?
 Nul ne put me résoudre ce problème.
 M. Lévy, (2) à ces questions, ne répondait que par des
 coups de règle, ou bien par de sinistres prédictions sur mon
+avenir.
 Parfois je m'adressais à M. Michel Heiser, qui, tout
 versé qu'il était dans l'Ancien Testament, ne sut me satis-
 (2) C'est le maître d'école.
 
 faire. « Guidèle, disait-il à ma mère, veille bien sur ton garL çon, c'est une vieille âme; il a vécu du temps de Moïse, » (1)
-; Or, le petit Alexandre avait un récit hébraïque, où
+; Or, le petit Alexandre avait lu un récit hébraïque, où
 il était dit qu'un certain Jésus, « élève talmudique de
 Rabbi Siméon ben Perachia, pour faire des miracles,
 s'était emparé du nom mystérieux de Jéovah; nom que
@@ -449,6 +475,7 @@ lui dans son commerce de bestiaux. )
 Lorsqu'il eut treize ans et trois mois, on décida qu'il
 irait étudier à Metz. Sa mère, après avoir cousu cin_ quante francs dans ses vêtements, lui recommanda de
 n'y toucher qu'en cas de nécessité extrême; puis elle le
+laissa partir, en priant Dieu.
 En ce temps-là, les étudiants talmudiques voyageaient
 à pied, s'arrêtant dans les villages où il y avait des
 Juifs. Le commissaire de la commune leur assurait le
@@ -459,12 +486,12 @@ qu'à tour de rôle chaque famille israélite admiît quelques
 étudiants à sa table, aux différents jours de la semaine.
 du ciel te jettera une amande en guise de récompense. — Il y a
 donc des amandiers au ciel? lui répondis-je. » (Ma Jeunesse, page 30)
-— « À cinq ans et demi, après avoir traduit le premier verset hé-
-: « Avec le commencement Dieu créa les cieux et la terre je demandai à M. Lévy, mon maître d'école: « Et qu'est-ce que Dieu à fait
+— « À cinq ans et demi, après avoir traduit le premier verset hébraïque, : «
+Avec le commencement Dieu créa les cieux et la terre je demandai à M. Lévy, mon maître d'école: « Et qu'est-ce que Dieu à fait
 avant de créer le monde? » Au lieu de me répondre, il mappliqua
 sur l'épaule une douzaine de coups de règle en s'écriant: (Malheureux, tu renieras la foi d'Israël! » De fait, il a dit vrai. J'arracherai
 avec la racine l'ivraie pullulante de toutes les religions fondées sur
-Verreur philosophique. est ma mission. » (Ma Jeunesse, préface)
+Verreur philosophique. Là est ma mission. » (Ma Jeunesse, préface)
 « La lecture et la traduction de la création du monde m'arrachèrent aux jeux les plus attrayants de mon jeune âge et livrèrent
 ; mon âme à des réflexions, à des doutes, qui devinrent pour moi
 .. un véritable danger. Je n'osais plus faire de questions à mon
@@ -487,6 +514,7 @@ juif, un Gil Blas vertueux. — Ses miraculeuses aventures de misère, de joie e
 Ma Jeunesse... Sans pouvoir le suivre dans toutes ses
 pérégrinations romanesques, je vous transporterai tout
 de suite dans la ville où s'effecitua sa rupture avec la
+synagogue, —-- à Francfort.
 Alexandre Weïll approchaït de sa vingtième année.
 Il était très petit, chétif, avec des yeux intelligents, un
 grand nez, et des favoris floconneux. Il avait plus d'une
@@ -542,6 +570,7 @@ Le café pris, on se rendait chez Rabbi Trier. Ce n'était
 plus un froid cours archéologique de syllabes et de phrases,
 comme chez Rabbi Fould, un récit de moribond; c'était la
 parole vivante, débordante, enivrante; une parole de feu et
+de foi !
 
 Une demi-heure à peine, et c'était une mêlée, une bataille
 de discussions, de disputes, de cris, de rugissements. Les
@@ -572,6 +601,8 @@ coupait la parole. A notre tour alors de sourire, non d'aise,
 
 à mais de dédain. Il nous fallait des raisons et non des
 
+pupitres,
+
 Un jour, le voyant se courroucer contre un condisciple, je
 criai à celui-ci en hébreu le verset de Moïse: « Ne sais-tu
 
@@ -585,7 +616,7 @@ Pourtant, cette théologie n'absorbaït pas entièrement!
 le jeune Alexandre. Sa curiosité d'esprit, sa soif intérieure de justice le tournaient vers le monde moderne.
 Des journaux français parvenaient à Francfort: c'étaient
 F. le Constitutionnel, la Gazette de France. (2) Et comme
-les événements de France ont toujours le don
+les événements de France ont toujours eu le don
 d'éveiller au dehors l'attention passionnée des peuples,
 ; ces pelits apprentis rabbins dévoraient les nouvelles de;
 France, et ils s'exaltaient au contact lointain de Paris:
@@ -624,7 +655,7 @@ La Révolution de 1830 a retenti comme une trompette de
 Jéricho dans les cœurs de tous les juifs de l'univers. Nous
 autres, Israélites alsaciens et français, nous parcourûmes
 les rues de Francfort, ivres d'orgueil et de bonheur, chantant, criant, gesticulant comme des fous mis en liberté. Que
-de larmes de joie j'ai couler! Pendant trois jours, nous
+de larmes de joie j'ai vu couler! Pendant trois jours, nous
 ne sentions pas le besoin de nourriture. Et quand enfin le
 Constitutionnel arriva avec des détails, ce fut une fièvre,
 une liesse perpétuelle, quelque chose qui, d'après un proverbe allemand, n'a pas encore été! Une cohue hurlante,
@@ -668,6 +699,7 @@ révélation personnelle de Moïse, encore moins au
 Talmud. Je passais mes nuits à chercher les preuves de
 l'existence de Dieu. » (1) Et vous entendez bien que ces
 preuves, s'il les cherchait, c'est qu'il ne les trouvait plus
+ent:
 Ailleurs, il nous conte les étranges soirées qu'il passait en compagnie de deux jeunes filles, couturières de
 Jeur état, dont l'une, — Réginèle, — fut, dit-il, « son
 
@@ -686,7 +718,7 @@ et d'orgueil:
 Dire que, dans le fond d'une chambre, au fond d'un couloir, au fond de la rue des Juifs, un étudiant, un barbier et
 deux couturières mettaient en doute tous les principes sur
 lesquels l'humanité roule depuis des siècles! (2)
-(En vérité, n'était-ce point là, très exactement, la pre-
+(En vérité, n'était-ce point là, très exactement, la première Université populaire
 De pareilles crises sont toujours redoutables chez ceux
 qui sont aptes à les trouver sur leur chemin. Mais com-
 . bien davantage chez un futur prêtre! Soudain, le jeune
@@ -695,6 +727,7 @@ _sible qu'envers la raison, ni de goût intime que pour
 … les joies de la vie, de l'esprit et de l'amour. Incertain de
 … croire en Dieu, il était certain de rejeter le dogme et le
 ( rituel... Et brusquement, il sentit qu'il ne pourrait pas
+être rabbin...
 De telles natures ignorent l'art d'accommoder le juge-
 ) (1) La troisième et dernière partie de Ma Jeunesse a pour titre:
 Réginèle, mon premier amour.
@@ -737,6 +770,8 @@ même pour les femmes, toutes connues pour leur piété et
 leur charité.
 
 Le Pentateuque écrit sur parchemin est sans voyelles:
+
+Lévitique, xxvI,
 
 Comme j'en faisais tous les samedis une lecture à haute
 voix de sept coupures et tous les lundis et jeudis d'un chapitre, je le savais par cœur. Un samedi (j'avais déjà sauté
@@ -830,22 +865,26 @@ faisait-il quelque illusion sur ses dons d'écrivain. Même,
 il n'est pas impossible que cette foi en son génie l'ait
 secrètement encouragé à quitter le métier de rabbin...)
 
-— Non, me dis-je, c'est une vie de mensonges dont tu ne
+Il continue : —
+
+Non, me dis-je, c'est une vie de mensonges dont tu ne
 goüteras pas. Le bon Dieu fut de mon avis. Il m'envoya
 une bonne petite maladie de peau, me livra à un tas de
 médecins allemands, plus ignorants, plus empiriques l'un
 que l'autre, et le théâtre et le chant furent, non sans luttes,
 écartés pour toujours, malgré une nouvelle tentative de mon
+ami
 
 Le même sénateur — il s'appelait Coester — qui avait
 souscrit pour faire de moi un chanteur, après avoir mon
 
-refus et après avoir de moi une brochure intitulée:
+refus et après avoir lu de moi une brochure intitulée:
 Kolladi et son ami, réponse aux questions vitales de la philosophie et de la religion, vint m'offrir en mariage sa nièce,
 son héritière, à condition de me convertir et de me faire
+pasteur protestant.
 
 Là-dessus, soyons un peu sceptiques... Si Alexandre
-Weill avait épouser toutes les jeunes filles qui,
+Weill avait pu épouser toutes les jeunes filles qui,
 d'après ce qu'il conte, (1) s'offrirent à lui ou lui furent
 offertes, il eût possédé le harem du roi Salomon. Et
 c'est sa manie de montrer avec quel courage il sut
@@ -908,6 +947,7 @@ En 1836, Gérard de Nerval traversa Francfort, en
 compagnie de Dumas père. Alexandre Weill combattait
 alors dans les rangs de la Jeune Allemagne. Gérard le
 vit, s'attacha à ce drôle de garçon, et l''engagea à venir
+chercher fortune à Paris.
 Alexandre Weill en était bien tenté, mais il hésitait:
 Comment aller à Paris sans être sûr d'y gagner ma vie
 avee ma plume française, affligé que j'étais de mon accent
@@ -917,10 +957,12 @@ Israélites, devint pour moi une patrie, sempara tellement
 de mon esprit, qu'elle faillit briser le corps. (1)
 IL se décida à jouer la partie, quitta Francfort, et
 « devint » Français, comme il le dit, par un libre
+choix.
 Cette grande patrie retrouvée, la France, il l'aima
 jusqu'à sa mort et, quand vinrent les malheurs de
 1870-71, ses Lettres de vengeance d'un Alsacien (2)
-dirent sa douleur et sa colère d'avoir Schirhof changé
+dirent sa douleur et sa colère d'avoir vu Schirhof changé
+en village allemand.
 Mais en 1837, époque où il vint s'installer à Paris,
 convenons qu'il était encore un peu étranger à la
 France, sinon dans son cœur, du moins dans son langage et sa tournure. Surtout, il était étranger au boule-:
@@ -957,7 +999,7 @@ et philosophiques. Mais j'étais décidé, dussé-je mourir de faim, à
 briser ma plume allemande et à ne plus écrire que dans la langue
 sacrée de ma patrie, à laquelle je ne préfère que lhébreu. » (La
 
-Et Henri Heine d'intervenir en riant: « Bien répondu... » disait-il. Et il ajoutait: « Weïll, tu as
+Et Henri Heine d'intervenir en riant: « Bien répondu... » disait-il. Et il ajoutait: « Weïll, tu as dû
 
 voler ce motlà quelque part! » (x)
 
@@ -965,7 +1007,7 @@ voler ce motlà quelque part! » (x)
 Saint-Victor non plus. Le petit paysan d'Alsace l'avait
 trouvée en lui-même, dans sa fierté de descendre d'une
 vieille nation pastorale et vénérable, (2) et dans la
-conscience de leffort qu'il avait fournir, — lui,
+conscience de leffort qu'il avait dû fournir, — lui,
 humble étudiant talmudique, — pour être admis à la
 table où daignait s'asseoir cet imposant Saint-Victor.
 
@@ -995,8 +1037,8 @@ Les Souvenirs intimes de Henri Heine, par Alexandre Weill
 ! mais, à vrai dire, je ne tenais pas et ne tiendrai jamais à
 être élu par d'autres. Je me suis élu moi-même dès l'âge de
 sept ans, quand, tout en gardant les bêtes de mon village,;
-J'ai l'histoire de David en hébreu. (1)
-Je sens une force de style et une hauteur sauvage
+J'ai lu l'histoire de David en hébreu. (1)
+Je sens là une force de style et une hauteur sauvage
 qui, — pour reprendre le langage du comte de Gobineau,
 — caractérisent directement le fils de rois ou, si vous
 préférez, le fils de prophètes.
@@ -1009,6 +1051,7 @@ d'un contemporain du roi David. (2) Dans ce petit Alsa-
 (2) Tel était bien son propre sentiment sur lui-même. Aussi a-t-il
 mis les vers que voici en tête de ses Xniltelverse eines Elsässer
 Propheten (Paris, 1885, chez l'auteur):
+es aus den
 Traduits en français par lui-même (ARimes alsaciennes, Paris, 1889),
 . ces vers ont moins de force, mais non moins de saveur:
 n'est plus de prophètes,
@@ -1033,7 +1076,7 @@ apparaît comme un type assez éminent.
 Mais ce travail excéderait de beaucoup le cadre de
 cette causerie. Je ferai donc ici un bond d'une trentaine
 ou d'une quarantaine d'années, afin de peindre
-Alexandre Weill tel que certains d'entre vous ont le
+Alexandre Weill tel que certains d'entre vous ont pu le
 connaître encore; et je lui restituerai, si je puis, la
 figure qui semble s'évoquer d'elle-même, lorsque son
 nom est prononcé de notre temps.
@@ -1108,8 +1151,11 @@ il vivait en compagnie de ses deux servantes, qui laidaient
 relire et à corriger tous ses livres. Alexandre Weill leur dédia yne
 « idylle dramatique en vers intitulée Christian et Christine (Paris,
 1896), qui porte en exergue:
+A Mademoiselle
 à ma fidèle et honnête servante depuis seize ans,
 qui me sert fidèlement, depuis cinq ans, de sercante et de secrétaire.
+
+portrait d'Agathina Weill, née Marx
 
 à l'âge de cinquante ans
 d'après une photographie
@@ -1118,7 +1164,7 @@ Elle n'avait jamais été belle dans son apparence périssable, et ce n'est plus
 fut même un peu contrefaite; mais son âme était haute
 et pure. Tant qu'elle vécut, Alexandre Weill l'aima religieusement; et, dans le volume de vers qu'il a nommé
 Agathina, ma femme! Les grandes Juives de l'histoire, (1) il lui a dédié un monument poétique après sa
-mort. Grâce à elle, il avait d'assez bonne heure:
+mort. Grâce à elle, il avait pu d'assez bonne heure:
 s'affranchir des besognes ingrates du journalisme, et
 s'adonner à sa flamme d'inspiré. Agathina comprenait
 qu'il en devait être ainsi. Elle était fière de son époux.
@@ -1160,26 +1206,26 @@ l'héritier direct et le légitime continuateur:
 Depuis Moïse, Josué, Samuel, Isaïe, Amos et Jésus (qui
 était un prophète mosaïste) il n'y a pas eu, il ne pouvait
 pas y avoir un juif comme moi. Spinoza, tout en puisant
-ses principes dans Moïse, n'a pas compris ses vérités éternelles, à cause des falsifications pharisiennes qu'il n'a:
+ses principes dans Moïse, n'a pas compris ses vérités éternelles, à cause des falsifications pharisiennes qu'il n'a: pu
 séparer pour les rejeter, Si un juif comme moi avait surgi,
 il y a seulement un siècle, il aurait été brülé par les prêtres
 (1) « La vérité est que je ne médite pas. Je ne cours jamais
 après une pensée. Les pensées sautent sur moi et me quittent de
-même, si je ne les retiens pas par la parole écrite. De vient que
+même, si je ne les retiens pas par la parole écrite. De là vient que
 je les appelle, peut-être à tort, des révélations. » (La Mission nouvelle, préface)
 Dans cette singulière petite brochure, c'est Dieu qui parle, de la
 première à la dernière ligne: « Je suis la Force-Justice, la Loi autonome et universelle, immuable, etc. » Dieu y commente son univers; Alexandre Weill tient la plume. Il semble que ce ne soit
-point un procédé littéraire, mais le signe d'un état de suggestion.
+point là un procédé littéraire, mais le signe d'un état de suggestion.
 Le titre dit: « Révélations ». Les chapitres se nomment des « dictées L'auteur écrit, mais Dieu dicte.
 
 juifs et chrétiens, comme ils ont voulu le faire à Maimonide,
 du moins envoyé aux galères.
 J'ai expulsé de l'Ancien Testament les fraudeurs de Moïse
 et conséquemment du Nouveau Testament les fraudeurs de
-Jésus, qui en sont sortis. J'ai toujours la conscience de,
+Jésus, qui en sont sortis. J'ai toujours eu la conscience de,
 ma mission, même, je crois, dans le ventre de ma mère,
 même dans mes errements politiques. Comme Moïse,
-Yéovah m'a parlé dans mes songes. Je l'ai dans toute la
+Yéovah m'a parlé dans mes songes. Je l'ai vu dans toute la
 splendeur de sa Loi immuable, conforme à la plus haute
 raison qui vient de lui, et qui ne vient que de lui... (1)
 Ces paroles nous donnent l'essentiel de la pensée
@@ -1228,6 +1274,7 @@ dans la bouche de Moïse. — Cinq volumes, Paris, 1890-1891.
 (2) Alexandre Weill émet une pareille hypothèse au sujet de
 lAthique de Spinoza. (Voir La Parole Nouvelle, page 59; édition de
 1892) Il voit des contradictions dans l'Zthique et décide, en conséquence, qu'elle n'est pas tout entière de Spinoza. Cela peut mettre
+en défiance,
 
 tout acte humain se mesurent à la valeur de cet acte,
 et contiennent l'expiation ou la récompense. Et il croit,
@@ -1238,6 +1285,7 @@ pour détruire ses propres lois par le pardon et le
 miracle, c'est-à-dire par l'arbitraire.
 Il y a intérêt à considérer comment Alexandre Weill
 relie à cette philosophie sa théorie du prophétisme:
+dit-il,
 n'est pas un prêtre ignorant qui,
 après avoir pendant des années avalé des erreurs religieuses
 et pris de nausées, vomit des prophéties miraculeuses sur
@@ -1255,6 +1303,8 @@ loi immuable de Dieu, des causes et des effets par le Temps,
 chaque cause produisant son effet sans qu'aucun pouvoir » puisse détacher les effets de sa cause par un miracle ou par
 Lettres de vengeance d'un Alsacien, page
 
+trs a AN te
+
 Alexandre Weill; du
 
 le pardon, uhe action de vertu ou de justice produisant
@@ -1265,10 +1315,10 @@ leurs chefs. Cette prophétie disparut forcément dès que les
 nations admettaient que Dieu change ou viole ses lois naturelles par un miracle ou le pardon, le miracle ou le pardon
 n'ayant pas d'autre raison d'être que d'annihiler ou de
 détacher les effets naturels de leurs causes. Il est vrai que
-cette fausse croyance des hommes n'a jamais la moindre
+cette fausse croyance des hommes n'a jamais eu la moindre
 influence sur Dieu, dont la loi fut, est et sera immuable et
 qui punira toujours, par la justice divine, les crimes invengés par la justice humaine, quadruplement, tout en centuplant les récompenses des vertus et des devoirs accomplis
-des humains. De tous les malheurs et toutes les misères
+des humains. De là tous les malheurs et toutes les misères
 des peuples croyant aux miracles et au pardon, vivant dans
 des erreurs religieuses et étant vicieux et criminels. Les
 Juifs n'y font point exception. Leurs malheurs, qui sont
@@ -1288,8 +1338,9 @@ des chrétiens, il n'y avait plus de prophétie possible, Comment menacer, au no
 d'un châtiment de justice, dans un certain laps de temps,
 puisque dans ce même laps de temps le Dieu, au nom duquel
 parle le prophète, peut avoir changé de volonté et de loi?
-Et voilà la raison pourquoi il n'y a plus de prophètes,
+Et voilà la raison pourquoi il n'y a plus eu de prophètes,
 ni sous le second temple, ni dans l'exil, ni pendant les
+siècles chrétiens.
 
 Le Centenaire de l'émancipation des Juifs, pages 87-88.
 
@@ -1304,6 +1355,8 @@ santé et gaieté. » (1) — Armé de ce déterminisme spiritualiste, Alexandre
 choisit Isaïe comme son prototype et son modèle, parce
 qu'il aime son mépris des rites, sa sévérité contre les
 grands, et ses promesses d'universelle fraternité millé-
+naire :
+à Car de Sion sortira la loi, À
 Et de Jérusalem la parole de l'Éternel.
 Il sera le juge des nations,
 L'arbitre d'un grand nombre de peuples.
@@ -1321,6 +1374,7 @@ Moab...) et ses objurgations à son peuple: « Réveille-toi, réveilletoi, Jér
 
 plies, ou s'accompliront. Mais Alexandre Weill était si
 habile à deviner partout les marques de la justice de
+Dieu !
 
 Ce Dieu impassible, qui jamais ne s'attendrit sur la
 créature, qui jamais ne pardonne, est-il vraiment le
@@ -1335,6 +1389,8 @@ ouvrages. C'est pourquoi nous nous interdirons de sourire de son mauvais style p
 
 à la lignée des grands « justiciers » d'Israël.
 
+DEUX LETTRES
+
 Cette esquisse de la vie d'Alexandre Weill, d'abord
 accueillie par la Revue des Études juives, m'a procuré
 bien des lettres intéressantes, dont je voudrais faire un
@@ -1347,11 +1403,14 @@ les façons essentiellement religieuses du rabbin qu'il a été,
 prend, à mes yeux, l'aspect d'une sorte de petit Renan
 juif, plus rude, plus crochu que lautre, plus comique et
 plus pur à la fois, — un petit Renan grimacier de l'Ancien à
+Testament.
 Ce petit portrait, d'une caresse si fine et si forte, est
+dû à l'auteur du Partage et de Décadence : je le découpe
 dans une lettre signée de M. Albert Guinon.
 Puis, je recopie cette lettre charmante qu'a bien voulu,
 - Jui aussi, m'écrire l'érudit et spirituel philosophe qu'est
 M. Jacques de Boisjoslin:
+Cher monsieur
 Je vous suis bien reconnaissant de votre Alexandre
 Weill. me rappelle un temps bien curieux, où on n'était
 pas scientifique comme aujourd'hui, ni mystique non plus,
@@ -1360,7 +1419,7 @@ encore comme aujourd'hui. On observait, on raisonnait. On
 expérimentait moins, on se mettait aussi moins en extase.
 Alexandre Weill mélangeait le bon sens, le sentiment, la
 tradition. Je crois qu'on me l'a montré un jour, un petit
-vieux, caractérisé, une espèce d''Ibsen d'Orient. J'ai certainement sa femme, à une soirée de mariage. On l'appelait la Merveille, tant on fuyait peu les jeux de mots. J'ai
+vieux, caractérisé, une espèce d''Ibsen d'Orient. J'ai certainement vu sa femme, à une soirée de mariage. On l'appelait la Merveille, tant on fuyait peu les jeux de mots. J'ai
 quelquefois lu, en extraits, des lignes d'Alexandre Weill
 qui se recommandaient par un air de révolte, pour aboutir
 à un truisme humanitaire. Mais humanitaire, il l'était, ce
@@ -1378,6 +1437,7 @@ non clément. Au fond cela veut dire que les actions portent
 
 1 leurs effets, ce qui est d'un bon déterminisme. Et Victor
 Hugo ne dit pas autre chose (dans une des dernières
+œuvres) :
 
 La clémence n'est pas; tout est de la tristesse.
 
@@ -1387,17 +1447,20 @@ du sentiment. Et sur tout cela l'ombre des ailes d'Isaïe.
 
 Il me représente une époque du Sémitisme, hésitant entre
 Francfort et Paris. J'aurais aimé qu'il fût du Parlement de
-Franefort en 1848 et qu'en 1886 il eût discuter avec Drumont. Mais je m'égare, comme dit Stendhal dans ses mé-
+Franefort en 1848 et qu'en 1886 il eût pu discuter avec Drumont. Mais je m'égare, comme dit Stendhal dans ses mémoires.
 
 En vraie confraternité philosophique et littéraire.
 
+DEUX ARTICLES
+
 M. André Beaunier (r) et M. Édouard Drumont (2) se
 sont récemment occupés d'Alexandre Weill; chacun,
-cela de soi, à sa manière.
+cela va de soi, à sa manière.
 
 : Et M. André Beaunier m'a fait un amical reproche,
 mais dont il a pris soin de me justifier aussitôt avec
 tant de subtilité judicieuse que j'en demeure émer-
+-veillé.
 
 Voici le reproche:
 
@@ -1408,12 +1471,14 @@ M. Robert Dreyfus ne nous le dit pas beaucoup; et c'est
 
 ) le défaut de son étude... Elle est, à cause de cela, un peu
 
+décevante.
+
 Et voici ma défense:
 
 Seulement, à cause de cela, elle est aussi plus philoso-
 . phique, si elle donne à entendre que l'essentiel ne sera
-- jamais ce qu'on prophétise, mais que le grave est de prophé-
-; Ah! oui, qu'on prophétise, en notre temps; qu'on prophé-
+- jamais ce qu'on prophétise, mais que le grave est de prophétiser. ;
+Ah! oui, qu'on prophétise, en notre temps; qu'on prophé-
 (1) Figaro du 27 juillet 1907.
 (2) Libre Parole du 12 août
 
@@ -1423,7 +1488,7 @@ passé; qu'on veuille, après cette expérience, empiéter sur -
 l'avenir avec plus de hardiesse et de sûre intrépidité qu'on
 n'empiète sur les âges révolus, les faits accomplis, — cette
 tentative extravagante et magnifique honore les prophètes,
-les chiromanciennes et tous les sorciers qui nous res-
+les chiromanciennes et tous les sorciers qui nous restent.)
 Le principe de la prophétie à laquelle se consacra le vieux
 Weill chimérique, c'est une croyance furieuse au principe
 de causalité.
@@ -1431,7 +1496,8 @@ Cela encore est merveilleux!.…
 L'idée du pardon lui était insupportable. Il la disait immorale, absurde et inintelligible; il lui reprochait d'être injurieuse pour Dieu même... Et encore, Dieu, — on devine
 qu'Abraham-Alexandre se ferait ici une raison; mais
 surtout l'idée de pardon est injurieuse pour le principe de
-Pauvre vieux Weill, qui avait beaucoup: dangereuse:
+causalité
+Pauvre vieux Weill, qui avait beaucoup: lu dangereuse:
 aventure!.… Mais il n'avait pas lu, probablement, les œuvres
 du subtil David Hume. Elles l'eussent, je crois, averti de ce
 qu'a de calamiteux le principe de causalité.
@@ -1476,6 +1542,8 @@ arcades de la place de la Concorde et laissant errer
 pas, les imprudents, que leurs propos seraient guettés,
 mais ne seraient pas toujours compris.
 
+À LA MER TAN à Le NAT TORRES
+
 Alexandre Weill É de
 Pour saisir dans sa simplicité vraie le sentiment
 français d'Alexandre Weill, je relis les premières lignes
@@ -1490,6 +1558,7 @@ autre guerre, fait trembler la plume dans ma main et
 rien que l'idée qu'après avoir écrit ces lignes je ne
 pourrai plus visiter la tombe de mes parents enterrés à
 Haguenau me brise le cœur et m'arrache des lar-:
+mes... »
 
 Essai de Bibliographie
 Une bibliographie complète des œuvres d'Alexandre Weill
@@ -1505,12 +1574,15 @@ en vers, dans Mon Théâtre (Dentu, 1885). Alexandre Weill
 Dumas fils (dans l'Etrangère), Sardou (dans Divorçons), et
 Georges Ohnet (dans le Maître de Forges)... Plagiats peu
 croyables. Mais Alexandre Weill se jugeait dépouillé, et le
-- Souvenirs. — Ma Jeunesse. — Souvenirs intimes de Henri
+supportait mal.
+(Zürich, 1896). -
+Souvenirs. — Ma Jeunesse. — Souvenirs intimes de Henri
 Heine (1883). — Histoire véridique et vécue de la Révolution
 de 1848. — Mes années de bohème (1888). — Nos fiangailles. — Lettres d'amour entre deux Époux (1892). — Signalons aussi l'Introduction à mes Mémoires (1890), donnée
 comme la « suite » de Ma Jeunesse. Les mémoires promis
 par ce titre n'ont jamais paru. Ils eussent été terriblement
 . sévères, et voisins du diffamatoire, à en juger par cette
+Deutschlands (Zürich, 1889).
 
 (A) Hisrorre. — Vie de Schiller (Dentu, 1855). — Histoire de la
 VAR grande guerre des Paysans (Poulet-Malassis, 1862). — Histoire de la guerre des Anabaptistes (Dentu, 1874).
@@ -1569,6 +1641,7 @@ il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième, de la quatrième, de la
 cinquième, de la sixième ou de la septième série.
 Pour savoir ce qui a paru dans les cinq premières
 séries des cahiers, 1900-1904, envoyer un mandat de
@@ -1576,6 +1649,9 @@ cinq francs à M. André Bourgeois, même adresse: on
 recevra en retour le catalogue analytique sommaire,
 1900-1904, de nos cinq premières séries, premier cahier
 de la sixième série, un très fort cahier de XIIH408
+grand jésus, marqué cinq francs.
+Pour s'abonner à la huitième série des cahiers, qui
+
 Pour s'abonner à la neuvième série des cahiers, qui
 ( est la série en cours, envoyer en un mandat à M. André
 Bourgeois, même adresse, le prix de l'abonnement; on
@@ -1586,6 +1662,7 @@ rez-de-chaussée, Paris, cinquième arrondissement.
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
@@ -1597,6 +1674,8 @@ valable pour la série en cours.
 
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
+
+Paris, départements, Alsace-Lorraine,
 
 naire........... 0 Autres pays de l'Union postale universelle....... vingt-cinq francs
 
@@ -1618,6 +1697,9 @@ Méro d'inscription qui devient automatiquement le
 
 numéro du tirage réservé à chacun des souscripteurs;
 l'édition sur whatman est strictement limitée au
+nombre d'exemplaires à chaque instant souscrit.
+
+PARTNER ES : à
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes.

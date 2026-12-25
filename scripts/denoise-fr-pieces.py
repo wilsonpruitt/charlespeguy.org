@@ -401,6 +401,7 @@ def denoise_text(text: str) -> tuple[str, int, int]:
 
 
 def main() -> int:
+    sys.exit("Disabled 2026-12-24: this deleted ~20,000 real lines. See COMPLETION-PLAN.md v3, gate B1.")
     ap = argparse.ArgumentParser()
     ap.add_argument("files", nargs="+")
     ap.add_argument("--dry-run", action="store_true")

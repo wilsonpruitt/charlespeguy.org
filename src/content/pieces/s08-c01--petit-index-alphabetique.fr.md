@@ -5,7 +5,7 @@ lang: fr
 title: Petit index alphabétique
 author: charles-peguy
 isAvertissement: false
-wordCount: 22693
+wordCount: 13913
 ---
 able analytique très sommaire
 ‘EE paraissant seize fois par an
@@ -54,6 +54,7 @@ sulter ci-après le petit index alphabétique provisoire
 nous avons établi automatiquement de ce catalogue
 . analytique sommaire dans l'index total de nos éditions
 ; an érieures et de nos sept premières séries.
+STE a
 
 Il a été tiré de ce cahier treize exemplaires sur
 whatman ainsi distribués::
@@ -61,6 +62,11 @@ premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'administrateur;
 troisième exemplaire de souche, exemplaire de l'imprimeur;
 dix exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement.
+
+et huit exemplaires d'auteur numérotés a,
+exemplaires d'auteur.
+
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureuse à
@@ -70,11 +76,18 @@ sur whatman à cette huitième série est de cent francs
 pour tous pays.
 Les Cahiers de la Quinzaine sont composés à la main,
 en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume et compagnie successeurs) 21, rue du Montparnasse, à Paris, sixième
+arrondissement.
+
+Era Le
+
+Le ET DE NOS SEPT.
 
 Le présent petit index alphabétique donne automati-;
-. pour tout nom d'auteur le nom du cahier;
+quement : .
+pour tout nom d'auteur le nom du cahier;
 pour le nom du cahier réciproquement le nom de
 l'auteur toutes les fois que le nom du cahier forme un
+titre assez caractérisé ;
 pour tout nom d'auteur ou de cahier, c'est-à-dire
 pour tout cahier indiqué:
 1) le numéro d'ordre de ce cahier dans le classement
@@ -86,6 +99,7 @@ arabes, de sorte que par exemple doit évidemment
 se lire dix-septième cahier de la cinquième série;
 la date du bon à tirer, ou, à son défaut, la date du
 fini d'imprimer, ou, à son défaut, la date du cahier
+même ; ;
 tn) le prix actuel;?
 quand il y a lieu, c'est-à-dire pour nos éditions
 antérieures et pour nos cinq premières séries, la page
@@ -102,8 +116,10 @@ Action Socialiste, par Jean Jaurès, — première série; Le
 ; trois francs cinquante
 Aërt, — trois actes, — de Romain Rolland, — premigr
 août 1898, — un volume en voie d'épuisement............
+RUE sept francs:
 courrier d'Algérie, — par François Dagen, — cahier de:
 cour iers, — considérations sur les causes de la grandeur À
+“et de la décadence de l'antisémitisme en Algérie
 ourrier d'Algérie, —cinq brèves rectifications de Bernard-
 Rips oul Allier, — l'enseignement primaire des indigènes
 LA ENNEMIS trois francs cinquante
@@ -159,9 +175,11 @@ ne: samedi 16 août 1902........... trois francs cinquante 17%
 
 Anatole Leroy-Beaulieu (IV-13, mardi 24 février 1903....:
 
+— — cinq brèves rectifications au courrier d'Algérie
+
 À Bernard-Lazare et Trarieux, une communication de
 
-Edmond Bernus, — La Russie vue de la Vistule, — histoire
+or Edmond Bernus, — La Russie vue de la Vistule, — histoire
 
 Fa! 5 Ernest Bersot, — discours prononcé sur la tombe d'Arnold
 
@@ -226,6 +244,8 @@ Me Cahiers nivernais, une annonce (Il-r, mardi premier oc-
 
 Catalogue analytique sommaire, 1900-1904, — de nos
 
+cinq francs
+
 Catholicisme et critique, — par Paul Desjardins, — ré-
 Jlexions d'un profane sur l'affaire Loisy (VEx17, mardi
 :34 — — — — édition des Libres entretiens, en vente à à
@@ -281,7 +301,7 @@ La Consultation internationale ouverte à La Petite blique sur l'affaire Dréyfu
 
 4 … Jean Coste ou l'instituteur de village, — par Antonin:; TPE
 … Lavergne (Î-12, mardi 11 juin 1901, un cahier épuisé, n'est
-à plus mis en vente que dans les collections complètes de la
+à plus mis en vente que dans les collections complètes de la va
 En Le. — — — édition Ollendorff, en vente à la librairie
 « des cahiers..................... trois francs cinquante
 ù 4 Jean Coste, — une étude brève de M. Sorel sur le roman à
@@ -337,6 +357,7 @@ de difficultés actuelles; lieutenant-colonel Picquart, l'affaire
 4 rences peuplant toute la collection; sans compter la mé-
 Fi: thode et l'âme de l'ancien, du premier dreyfusisme gardées
 ici intact, en particulier contre les corruptions politiques
+parlementaires ;
 Robert Dreyfus, — la vie et les prophéties du comte de
 ; Gobineau (VI-16, mardi 9 mai 1905, un cahier retiré du
 à commerce, n'est plus mis en vente que dans les collections
@@ -414,7 +435,8 @@ Riquet; discours pour la liberté (I-15, mardi 29 avril 1902,
 — — L'affaire Crainquebille, — édition complète (IV-7,!
 mardi 7 octobre 1902, un cahier retiré du commerce, n'est
 plus mis en vente que dans les collections complètes de la
-— — préface au docteur Oyon, précis de l'affaire
+— — Discours prononcé aux funérailles d'Émile Zola — —
+préface au docteur Oyon, précis de l'affaire
 Dreyfus, lettre à un ami qui ne sait pas, éditions de Pages
 libres, annonce (IV-13, mardi 24 février 1903, un franc
 d''Anatole France; l'affaire Crainquebille, administration
@@ -434,7 +456,8 @@ Le — dans le premier Cahier de Noël (IV-7, samedi 20 décembre 1902, un cahie
 6 la vie et les prophéties du comte de Gobineau, — de Robert
 Dreyfus (VI-16, mardi 9 mai 1905, un cahier retiré du:
 commerce, n'est plus mis en vente que dans les collections
-— — — — édition Calmann Lévy, en vente à la
+série. — — — —
+édition Calmann Lévy, en vente à la
 : librairie des cahiers............... trois francs cinquante
 Jean Grave et Urbain Gohier, — un dossier, — par Ludovic
 Urbain Gohier, — une lettre de rectification au dossier
@@ -585,6 +608,7 @@ es principes (IV-12, mardi 17 février 1903... un france
 — courrier de Chine, même temps (I-14, samedi 6 juil-. A
 de Lanessan, — résultats de cette enquête, — conclu- CURE
 sions, — dans le cahier de Raoul Allier, la séparation des ES
+pas ;
 …Holises et de l'État (VI-14, mardi avril 1905.. six francs
 …. — — édition du Siècle, en vente à la librairie des AU
 Laval, — dans Pelites garnisons (V-12, mardi 15 mars 1904 on.
@@ -640,7 +664,12 @@ Yves Madec professeur de collège, — par Brenn (VI-10,
 
 Le petit index alphabétique ne
 ê Ypes Madec professeur de collège, — Cahiers de la Quin
-Society Chicago, — le monde sans Dieu, — a new catechism, — traduit avec l'autorisation de l'auteur par Le Clerc
+Society Chicago, — le monde sans Dieu, — a new catechism,
+
+l'auteur par Le Clerc de Pulligny, — un cahier non
+mis dans le commerce, n'est mis en vente que dans les
+complètes de la cinquième série.......... —
+traduit avec l'autorisation de l'auteur par Le Clerc
 ; de Pulligny (V-11; mardi premier mars 190, un cahier non
 mis dans le commerce, n'est mis en vente que dans les collections complètes de la cinquième série..............:
 Society Chicago, — le Monde sans Dieu, — a new cate-
@@ -649,6 +678,7 @@ feu de Pulligny, préface par Émile Vandervelde, député au
 Parlement belge, édition Cornély, en vente à la librairie des
 Paul Mantoux, — Intellectuels et socialisme, — une Conpi" tribution (Il-9, mardi 19 mars 1901, un cahier en voie
 Marcel, — par Pierre Baudouin, — premier dialogue dela;
+cité harmonieuse, juin 1898.............. deux francs
 à Ludovic Marchand, — Jean Grave et Urbain Gohier, dos- ne
 AE] Eddy Marix, — la tragédie de Tristan et Iseut, — einq DUR
 Clément Marot, — une réponse à L. Maillard (IV-3, mardi
@@ -679,8 +709,9 @@ mardi premier mars 190, un cahier non mis dans le com-
 Le monde sans Dieu, de M. M. Mangasarian, — introduc-:
 LE ion de George Jacob Holyoake, — traduction Jean le Clere
 de Pulligny, — préface par Émile Vandervelde, député au TA » Parlement belge, — édition Cornély, en vente à la librairie Ms.
+cahiers........................ un franc cinquante … …
 
-… … quatre jours à Moniceau, — par André Bourgeois
+quatre jours à Moniceau, — par André Bourgeois
 . mardi 19 Mars 1901, un cahier en voie d'épuisement...... (LT
 E. D. Morel, — préface, et post-scriptum au cahier de Le.
 … Pierre Mille, le Congo léopoldien (VI-6, mardi 21 novembre a
@@ -738,9 +769,10 @@ national; travail des enfants (1-4, 20 février 1900, un cahier A
 en voie d'épuisement................. huit francs 12 et
 Si — — la Consultation internationale ouverte à La Petite
 République sur l'affaire Dreyfus et le cas Millerand
+— — de la grippe; la Consultation internationale ou À
 verte à La Petite République sur l'affaire Dreyfus et le cas
-Millerand (1-6, 20 mars 1900, un cahier en voie d'épuise-
-Wat — — Annonce au Provincial; toujours de la grippe;
+Millerand (1-6, 20 mars 1900, un cahier en voie d'épuisement... RUE francs
+Wat — — Annonce au Provincial; toujours de la grippe; là
 se dernière préparation et la tenue du congrès socialiste natio-
 A nal (1-7, 5 avril 1900, un cahier en voie d'épuisement.....
 neuf francs 16 et 17 +20
@@ -759,6 +791,7 @@ Intellectuels, documents; comparaison; la Consultation
 Dreyfus et le cas Millerand (1-11, mardi 3 et mercredi.
 4 juillet 1900, un cahier épuisé, n'est plus mis en vente
 … que dans les collections complètes de la première série, Ne:
+— — Deuxième série au Provincial; administration;
 Lantier (12, vendredi 16 novembre 1900, un cahier en voie
 — — Ajournement; nouvelles communications; nos Et:
 annonces, nos comptes rendus, École des Hautes Études
@@ -836,7 +869,7 @@ dossier comment il a quitté l'Aurore; Ligue française
 
 ù Charles Péguy, — Annonces de librairie (I-20, mardi:
 :.. — — Annonce de librairie; le Livre pour tous; pouret "7
-. contre les congrégations, dossier (Il-21, samedi 16 août 4 ne
+Va . contre les congrégations, dossier (Il-21, samedi 16 août 4 ne
 Au! 1902!:...::4:.:1:.0444..:. trois francs cinquante (iyE « 13 — — un mot de citation devant Anatole France, laf
 faire Crainquebille; éditions d'art Edouard Pelletan, plu
 AU du commerce, n'est plus mis en vente que dans les collec-:
@@ -852,7 +885,7 @@ si de la République; bibliographie et librairie; éditions d'art PAR
 ï — — Cahier de Courrier, courrier de: Paris, — inper-.
 taire des cahiers, — en forme de catalogue (IV-6, jeudi
 — — présentation des {rois lettres de Tolstoi; présen-
-4 7 iation de légende de la Vierge dans le premier Cahier de
+4 7 iation de lu légende de la Vierge dans le premier Cahier de
 Ne Noël samedi 20 décembre 1902, un cahier en voie
 A — — Almanach des Cahiers pour l'an 1903; courrier de
 Montfaucon; courrier de France; courrier de barbarie
@@ -906,7 +939,8 @@ avant Félicien Challaye, la France one de Laval; Orléans
 ou de Montargis, un avertissement et trois comptes rendus;
 Cahiers de la Quinzaine: Georges Clemenceau, discours
 pour la liberté; Cahiers de la Quinzaine, souscriptions.
-— — un avertissement au cahier: Gabriel Trarieux,
+mensuelles, souscriptions extraordinaires, Bernard-Lazare, — —
+un avertissement au cahier: Gabriel Trarieux,
 — — un avant-propos au cahier le congrès de Dresde,
 — textes et documents, — septembre 1903 (V-16, mardi
 — — réédition et présentation de: Louis Ménard, Prologue d'une Révolution; vacances, distributions de prix
@@ -972,7 +1006,7 @@ les prophéties du comte de Gobineau, édition Calmann « Lévy; sixièmes séri
 Paul Desjardins, catholicisme et critique, réflexions d'un
 
 profane sur l'affaire Loisy (VII, mardi 14 novembre 1905,
-— — le cahier que l'on lire; Cahiers de la Quinzaine,
+— — le cahier que l'on va lire; Cahiers de la Quinzaine,
 
 Romain Rolland, Jean-Christophe (VII-6, mardi
 
@@ -993,10 +1027,11 @@ ré: SA deux francs cie
 sans compter tout ce qui concerne la fondation, l'insti-
 . … tution, la tenue, le maintien et la présentation de tous ces EL:
 cahiers, leur correction leur établissement typographique,
-— plusieurs annonces dans laffaire Crainquebille
+- industriel, commercial, social; —
+plusieurs annonces dans laffaire Crainquebille
 mardi 7 octobre 1902, cahier retiré du commerce,
 ne m'est plus mis en vente que dans les collections complètes
-“4 — — annonces de deux éditions d'Anatole France dans (2
+“4 — — annonces de deux éditions d'Anatole France dans (2 eu
 ‘le cahier Emile Zola (IV, jeudi 4 décembre 1902..........
 . — — plusieurs annonces d'Anatole France après la
 …_. chanson du roi.Dagobert ({V-15, mardi 24 mars 1903...
@@ -1037,6 +1072,7 @@ Jean Psichari, gendre d''Ernest Renan, parle au nom de la,
 à tions complètes de la cinquième série......... 330 et
 4 — — traduction de M. M. Mangasarian, « new cate-
 à chism, en: le monde sans Dieu; notes; préface par Emile
+Vandervelde, député au Parlement belge, édition Cornély,
 en vente à la librairie des cahiers, un franc cinquante
 Pierre Quillard, — Pour l'Arménie, mémoire et dossier
 Edgar Quinet, — avec un portrait au crayon par Flora
@@ -1067,6 +1103,8 @@ Robespierre jusqu'à son entrée dans l'Assemblée nationale,
 1898, un volume en voie d'épuisement.. sept francs 2 à
 à — — le Triomphe de la Raison, — trois actes, — 20 0€
 tobre 1899, un volume en voie d'épuisement......:....." à
+sept francs
+— — les Loups, — trois actes, — octobre 1898
 un cahier épuisé, n'est plus mis en vente que dans les col-
 à lections complètes de la deuxième série...............
 — — une introduction à une lettre inédite de Tolstoi,
@@ -1111,12 +1149,14 @@ René Salomé, — Vers l'action (Il-2, 1 7 décembre 1900, un
 — — courrier de Belgique (Ul-18, mardi 10 juin 1902,
 — — Monsieur Matou et les circonstances de sa vie,
 avec le portrait authentique de M. Matou (IV-8, samedi
+mademoiselle Mathilde Salomon, — traduit Chad Gadya!
 de l'anglais d'Israël Zangwill; — une note sur Zangwill:
 Savonarole, — cinq actes de Gabriel Trarieux, troisième
 et dernière pièce des Vaincuüs (VII-14, mardi 20 mars 1906,
 
 En les cahiers d'Arnold Scherer (VIL-15, mardi 3 avril 1906,
 Jean Schlumberger, — Heureux qui comme Ulysse (VII-17,:
+tre y
 Gabriel Séailles, — introduction au cahier Les Universités,
 - Populaires, 1900-1901, 1. — Paris et banlieue (U-10, jeudi
 JE séparation des Églises et de l'État, — une campagne du
@@ -1152,10 +1192,14 @@ Les Petits Teigneux, — documents (I-10, lundi 11 et mardi À
 Le temps viendra, — trois actes, — de Romain Rolland AN
 Eur Émile Terquem, — dossier de l'élection Beauregard (HI-18,
 
+une
+
 tre Gus ave Téry (non point à titre de collaborateur, mais en
 _eitation) — polémiques et dossiers, une réponse à ARE
 À. M. Charles Péguy (Il-7, jeudi 16 janvier 1902, un cahier
-… » Jérôme et Jean Tharaud, — le Coltineur débile: lÉchafaudage, la Merveille, sur les routes, la Détresse, août 1898 A Le
+1118 en vente que dans les collections complètes de la … »
+
+Jérôme et Jean Tharaud, — le Coltineur débile: lÉchafaudage, la Merveille, sur les routes, la Détresse, août 1898 A Le
 ù__ — la Lumière: le navire, le magicien, Timor, les È É Nr:
 — — Dingley, l'illustre écrivain (Il-13, samedi 12 avril DUAL.
 ‘ie — — la légende de la Vierge, dans le premier Cahier
@@ -1167,7 +1211,8 @@ du clere qui priait Notre Dame pour sa luxure (IV-7,
 8] Henri Lebeau, Jérôme et Jean Tharaud, — Moines de
 Jérôme et Jean Tharaud, — Les hobereaux, — histoire ae.
 - vraie; — et trois annonces d'éditions chez Pelletan (V-19,
-. sixième série; Renaud lutte avec les mauvais anges; la
+a — — Contes de la Vierge, dans le Cahier de Noël de la .
+sixième série; Renaud lutte avec les mauvais anges; la
 Vierge aux colombes, — ou la Vierge ennemie d'orgueil- he:
 leuse vertu; les trois ducats; la Vierge aux voleurs; la
 Vierge aux oiseaux; celui qui fit pleurer la rose; la jongle-
@@ -1180,6 +1225,7 @@ le Théâtre du Peuple, — de Romain Rolland mardi
 je que dans les collections complètes de la cinquième série..…
 
 le Théâtre du Peuple, — de Romain Rolland, sous cou
+verture Fischbacher, quelques exemplaires................
 le théâtre social, — par Jean Jaurès, — matinée-conférence si
 (1-3, vendredi 21 décembre 1900, un cahier en voie d'épui-
 Tolstoi, — une photographie de Tolstoi et Gorki se pro-
@@ -1303,6 +1349,7 @@ se elles souscrivaient, dans le courant de la même année »
 me nos cahiers; “4
 Les prix marqués ici pour les cahiers vendus séparé-.
 ment ne peuvent naturellement pas diminuer; ils augmenteront à mesure que ces cahiers viendront en voie
+d'épuisement.
 
 de notre septième série -
 
@@ -1324,22 +1371,26 @@ de notre catalogue analytique sommaire;;
 Charles Péguy, — table analytique très sommaire
 provisoire de notre sixième série;
 
+En résumé ;
+
 Charles Péguy, gérant, — Cahiers de la Quinzaine, —
 de la dérision due par les hommes supérieurs aux
 hommes inférieurs qui dressent des inventaires, fabriquent des catalogues, établissent des index, et font
 
 table analytique très sommaire 39 SNA
 profession de mettre en vente toutes autres sortes de
+répertoires ; :
 Nos Cahiers sont édités;
 épuisé, ce cahier n'est plus mis en vente que dans les … eu.
 collections complètes de la septième série;
 Deuxième cahier de la septième série, un cahier jaune
-de 68 pages, grand jésus, bon à tirer du
+de IV 68 pages, grand jésus, bon à tirer du
 CnarLes Ricuer. — La paix et la guerre;
-Charles Péguy, — l'étude que l'on lire; la Revue à
+Charles Péguy, — l'étude que l'on va lire; la Revue à
 philosophique; nous devons remercier; à
 Troisième cahier de la septième série, un cahier jaune
 de 88 pages, grand jésus, bon à tirer du mardi
+y. octobre 1905.
 cahier pour le voyage; TE
 CHARLES PéÉGuY. — notre patrie; à
 Quatrième cahier de la septième série, un cahier jaune
@@ -1371,6 +1422,10 @@ de statuts et formalités; Églises réformées de France;
 Église de la Confession d'Augsbourg;
 
 Le culte israélite et la séparation;
+
+Répertoire ;
+
+Le Siècle;
 
 Charles Péguy, — Cahiers de la Quinzaine, — Robert
 
@@ -1414,6 +1469,7 @@ nr: Gapone]; le soulèvement ouvrier; vers la Révolution?
 gouvernement se défend; la révolte de l'opinion; (ENS
 si enquête sur les journées révolutionnaires; Gapone; Me
 la foule; l'armée; les responsables; les moris etles 1°
+blessés;
 le pardon du Tsar; le tsar pardonne et bénit;
 1 quelques documents; [un passeport]; Fe) à
 Charles Péguy, — Cahiers de la Quinsaine, — le
@@ -1443,11 +1499,14 @@ tirer du mardi 12 décembre 1905......... deux francs “.
 ‘7:48 Cxarzes PÉGuY. — les suppliants parallèles;
 
 Charles Péguy, — cahier de Noël et cahier pour le.
+nouvel an;
 Huitième cahier, cahier pour le jour de l'an de la à
 en septième série, un cahier blanc de XXXVI<+ 116 pages,
 DR. grand jésus, bon à tirer du mardi 26 décembre
 VIE avec les bons souhaits
 Charles Péguy.— Louis de Gonzague; Se
+
+à ANDRÉ SPIRE. — et vous riez, — poèmes;
 
 Charles Péguy. — Cahiers de la Quinsaine; — éditable analytique très sommaire LEUVSR
 tions sur whatman, et particulièrement abonnement
@@ -1458,11 +1517,13 @@ même cahier, page 46; le prix de la Vie heureuse; une LE.
 Neuvième cahier de la septième série, un cahier jaune
 de XXIV pages, grand jésus, bon à tirer du
 cahier pour la rentrée:
+Charles Péguy. — Bibliothèques ;
 Ferpwanp Lot. — De la situation faite à l'enseiavertissement: les revenus des Universités et établissements d'enseignement supérieur en Allemagne et en ne.
 France; les Facultés des Lettres et des Sciences en ESS
 France et en Allemagne, étude de statistique du Per- De
 sonnel Enseignant; les lacunes du personnel enseignant #4
 des Facultés des Lettres et de Droit de province; le a
+Privat-Dozentisme ;
 Dixième cahier de la septième série, un cahier blanc CE
 de 104 pages, grand jésus, bon à tirer du mardi 33,. LE
 fini d'imprimer du jeudi 25 janvier 1906... deux francs
@@ -1477,14 +1538,16 @@ M. Paul Desjardins, l'ancienne Union pour l'action
 morale, échange d'abonnements; Romain Rolland, à
 Jean-Christophe; une rectification de M. Gabriel Monod;
 É 17 Onzième cahier de la septième série, un cahier jaune [it
-…_. de XII 132 pages, grand jésus, bon à tirer du
+…_. de XII 132 pages, grand jésus, bon à tirer du 11e
 11 cahier pour la discussion; ta
 on peut noter; je
+gnement supérieur en France;
 n__ l'installation matérielle en province, (1. les Bâtiments.
 — II. Maisons d'étudiants); les cadres, les méthodes, Ne.
 les grâdes; nos Facultés des Lettres de province,
 l'effectif scolaire; nos Universités françaises sont-elles AU
 les crédits de matériel des Universités allemandes et il
+françaises;
 Douzième cahier de la septième série, un cahier jaune +4
 de 120 pages, grand jésus, bon à tirer du mardi à
 cahier pour la publication;
@@ -1505,6 +1568,8 @@ Treisième cahier de la septième série, un cahier jaune 1 “4
 de XII-+-96 pages, grand jésus, bon à tirer du
 et cahier pour la discussion; Den
 Charles Péguy, — Tout ce qu'il faut;
+GEoRGEs PicquaRT, lieutenant-colonel en réforme.
+de la situation faite à la défense militaire de la
 Deux armées, 1. — Armée française; II. — L'armée “2
 la défense de la Belgique; l'armée anglaise; la puissance EN
 de l'armement moderne; Recrutement régional; les
@@ -1529,14 +1594,18 @@ a cahier). — Journal de l'invasion à Versailles
 L:2008 (2° cahier). — Journal de l'invasion à Versailles
 départ des troupes Prussiennes;
 :.. Résultat des Élections Municipales du 25 Septembre
-- … Seizième cahier de la septième série, un cahier jaune
+— Lettres d'Edmond Scherer à madame Edmond
+Scherer; - …
+Seizième cahier de la septième série, un cahier jaune
 de 96 pages, grand jésus, bon à tirer du mardi
 110 les deux Congo devant la Belgique et devant la;
 Prrre Mn. — Les deux Congos devant la Belgique et devant la France;
 
 ENS table analytique très sommaire _. à
 Féricen CHALLAYE. — La réorganisation du Cong
-Pierre Mie. — Le Congo léopoldien devant la …
+français ;
+Pierre Mie. — Le Congo léopoldien devant la
+Chambre belge; …
 fon Dix-septième cahier de la septième série, un cahier
 4 blanc de 104 pages, grand jésus, bon à tirer du
 JEAN ScHLUMBERGER. — Heureux qui comme …
@@ -1551,15 +1620,19 @@ Dix-neuvième cahier de la septième série, un cahier
 1 de blanc de 72 pages, grand jésus, bon à tirer au
 mur à la gloire;
 LE Émize Mosezzy. — les retours. — les haleurs, le,
+soldat.
 
 rést né, à la date du dimanche 7 octobre 1906,
 maît le présent cahier:
 La première série de nos cahiers, année 1900, dont
-nous avons reconstituer quelques collections, se vend
+nous avons pu reconstituer quelques collections, se vend
+francs;
 La à euxième série, année I{00-I9OT, en voie d'épuiment, se vend cent francs;
 La troisième série, année 1901-1902,se vend trenteuatrième série, année 1902-1903, se vend trenteTe,
 Le:1peot série, année 1903-1904, se vend qua-
+francs;
 La sixième série, année 1904-1905, se vend soiFF
+francs ;
 Jusqu'au 31 décembre 1906, inclus, et sauf épuiseent, un abonnement à la septième série, année 1905FAP « 906, se vend vingt francs; à
 Jusqu'au 31 décembre 1907, inclus, et sauf épuiseent. un abonnement à la huitième série, année 1906-
 07; se vend vingt francs.
@@ -1569,6 +1642,7 @@ Nos Cahiers sont édités par des souscriptions men:
 suelles régulières et par des souscriptions extraordi
 naires; la souscription ne confère aucune autorité
 la rédaction ni sur l'administration; ces fonctions.
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scoluire, d'une Gnnée
 ouvrière, d'octobre-novembre à juin-juillet; l'abor nee
@@ -1579,6 +1653,7 @@ valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série: AH
 DATE. Autres pays de l'Union postale un
+verselle....... vingt-cinq fi ancs
 Abonnement sur whatman... cent francs pour tous
 Les exemplaires sur whatman, tirage non
 sont numérotés à la presse et imprimés au nom du
@@ -1592,7 +1667,10 @@ naturellement aux premières inscriptions; c'est ce
 méro d'inscription qui devient automatiquement le
 numéro du tirage réservé à chacun des souscripteurss
 l'édition sur whatman est strictement limitée au
+nombre d'exemplaires à chaque instant souscrit.
 Brera et
+
+d'adresse envoyer soixante
 
 es, six timbres de dix centimes.
 Nous engageons nos abonnés de certains pays à nous

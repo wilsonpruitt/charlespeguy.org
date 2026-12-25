@@ -5,7 +5,7 @@ lang: fr
 title: Les Universités Populaires 1900-1901, Paris et banlieue
 author: charles-guieysse
 isAvertissement: false
-wordCount: 16444
+wordCount: 14132
 ---
 les Universités Populaires
 1900-1901
@@ -20,6 +20,9 @@ Société des Universités Populaires. PNR te
 nie:. les Universités Populaires, 1900-1901. — Départeoise
 14% ments. Un fort cahier d'au moins cent pages.
 
+has à
+arr 2e
+
 Les notices que nous publions dans ce Bulletin ont
 été rédigées par les secrétaires des U. P. qu'elles concernent; elles constituent par leur seule réunion un
 document précieux sur le développement général des
@@ -27,7 +30,8 @@ U. P. et sur la vie propre de chacune d'elles.
 Après l'inauguration brillante de la Coopération des
 Idées, quand on vit surgir spontanément dans les divers
 quartiers de Paris des groupements où se mêlaient les
-noms de travailleurs manuels et de travailleurs intellectuels, on put craindre qu'il n'y eût qu'un engouement, une mode passagère. Les jours d'orage amènent
+noms de travailleurs manuels et de travailleurs intellectuels, on put craindre qu'il n'y eût là
+qu'un engouement, une mode passagère. Les jours d'orage amènent
 des éclosions soudaines de mouches bourdonnantes qui
 4 disparaissent avec les derniers roulements du tonnerre.
 Il n'en fut rien. Les gens à qui la peur pour un instant
@@ -107,6 +111,7 @@ peuple sincèrement, sans arrière-pensée, parce que,
 eux aussi, ont besoin de lui, parce qu'ils veulent lui
 confier ce qu'ils ont de plus précieux, les biens sans
 lesquels il ne vaudrait plus la peine de vivre. Ils voient
+ce qu'il y a d'absurde et de monstrueux à entretenir de
 parti-pris, au sein d'une société, une armée de barbares
 qui peut l'emporter d'assaut dans un jour de fureur et.
 d'ivresse. Pour sauver de la civilisation ce qui pour
@@ -155,7 +160,7 @@ instruments nécessaires de sa délivrance et justifie son
 esclavage. Les travailleurs en ont assez d'attendre le
 grand jour, où le Messie, qui s'appelle aujourd'hui la
 Révolution, fera pour eux par un miracle soudain ce
-qu'il n'auront pas faire eux-mêmes; ils découvrent
+qu'il n'auront pas su faire eux-mêmes; ils découvrent
 l'illusion de cette providence sans Dieu que l'on charge
 de produire des effets sans cause. Ils veulent commencer quelque chose, se mettre à l'œuvre sur des points
 multiples, sérier les questions et les efforts; ils calculent leurs forces, ils tiennent compte des résistances
@@ -168,8 +173,10 @@ ils ne renoncent à aucune de leurs espérances, ils pas-
 Le: l'utopie à l'idéal, s'il est vrai que l'idéal soit l'idée conçue dans son rapport au possible, c'est-à-dire aux con-
 : ditions qui permettent de la réaliser.
 é Le peuple ne demande pas aux intellectuels un idéal
+nouveau, il a un idéal, il y tient et il s'y tient ; il leur
 a demande une méthode et des moyens d'action. Grande
 3 serait l'illusion de ceux qui iraient lui parler du besoin à
+se de croire et d'espérer: il croit et il espère. Mais il
 4; refuse de transporter désormais ses croyances et ses.
 Dis: ‘espérances dans l'au-delà des paradis inaccessibles,
 1 dont la vaine promesse a bercé sa misère, alors qu'il
@@ -220,6 +227,7 @@ les lèvres du poète etle sculpteur cherche encore la
 forme d'Aphrodite. Il y a place pour le dieu de la
 souffrance volontaire comme pour les dieux de la joie
 bienfaisante dans le panthéon de la mémoire humaine.
+Condamné au labeur précoce, au dur apprentissage
 de la vie, le peuple n'a pas le loisir de se complaire
 dans la vision d'un passé, dont l'image lointaine, simLes Universités Populaires 1900-1901
 plifiée, embellie se prête sans résistance au caprice de
@@ -249,7 +257,7 @@ et sa foi se résument dans la volonté du règne de
 la justice sur la terre.
 -VY Mais si la foi mystique, avec ses espérances intemporelles, peut s'enfermer dans la contemplation et laprière,
 celui qui veut agir, modifier ce qui est, tôt ou tard
-découvre qu'il ne suffit pas d'annoncer qu'il se
+découvre qu'il ne suffit pas d'annoncer qu'il va se
 passer quelque chose et de se croiser les bras. Le verbe
 de l'homme n'est pas créateur. Parler n'est point encore
 
@@ -280,6 +288,7 @@ fassent l'éducation morale et sociale de tous ceux qui
 À y collaborent, commençant tout à la fois la société
 ! future et préparant des hommes capables et dignes de
 la réaliser.
+Gabriel Séailles
 
 des Universités populaires de Paris et banlieue. Il est
 
@@ -307,13 +316,14 @@ troisième; sa situation est assez bonne, puisque nous
 sommes dans le quartier le plus populeux, et le plus avancé
 du troisième arrondissement; malheureusement, nous -
 sommes petitement logés, les loyers étant très chers, et nos
+ressources, relativement minimes; malgré cela, grâce à
 l'école libertaire qui nous sous-loue son local pour 600 francs
 par an, nous arrivons à couvrir les frais de loyer, sans
 trop de peine. L'administration a été réduite à sa plus
 à simple expression, c'est dire que s'il y a association, il n'y a
 4 pas de statuts proprement dits, ceux qui existent n'ayant
 qu'une valeur très minime; les membres actifs sont ceux qui
-: suivent régulièrement les conférences, et les membres adhéht rents sont, en somme, ceux qui viennent quand leur plaît.
+: suivent régulièrement les conférences, et les membres adhéht rents sont, en somme, ceux qui viennent quand ça leur plaît.
 Ceux qui font partie du conseil appartiennent à la catéJ gorie des actifs, et nous nous sommes arrangés de telle façon
 qu'il n'y a aucune autorité, aucune domination; chacun a
 X. sa fonction déterminée; à lui de se débrouiller, mais pas un
@@ -332,6 +342,7 @@ Les membres adhérents apportent une moyenne de
 50 francs par mois (soit 100 cotisations), les membres actifs
 à peu près autant; ce qui donne en somme 100 francs
 par mois d'assuré; hélas! ils représentent la totalité de nos
+dépenses.
 Jusqu'à présent, nos conférences ont lieu les lundi, mercredi et vendredi de chaque semaine, d'une façon absolument régulière. Nous avons pris de préférence ces trois
 jours, parce qu'ils sont plus généralement goûtés des familles, et trois jours par semaine suffisent à satisfaire les
 plus affamés de la science et de la littérature.
@@ -390,7 +401,7 @@ l'École normale, qui ont accepté les fonctions de délégués.
 groupe d'études, en collaboration avec un membre ouvrier.
 5: Autant que possible les sujets appartenant à une science
 déterminée, à un même ordre de recherches, ont été traités
-à un jour fixé de la semaine. Nos auditeurs savaient, en venant, quel délégué ils allaient trouver, à quel genre de discussion ou d'étude ils allaient participer. Ainsi ont se
+à un jour fixé de la semaine. Nos auditeurs savaient, en venant, quel délégué ils allaient trouver, à quel genre de discussion ou d'étude ils allaient participer. Ainsi ont pu se
 ) former de précieux liens d'intimité et de confiance entre les
 camarades qui enseignaient et ceux qui venaient régulièrement les entendre. Les idées n'ont pas été jetées au hasard
 par des inconnus qu'on savait ne plus revoir, mais présentées avec suite et méthode, longuement discutées, accueillies ou repoussées avec réflexion et liberté.
@@ -472,14 +483,15 @@ statuts la règle suivante: « Les exposés et les discussions
 : ayant lieu à l'Union seront libres et pourront porter sur
 toutes les questions politiques et religieuses, à la condition
 d'être placés sur le terrain rationnel et positif. » Elle a
-. entendu déclarer par qu'il n'y aurait pas de questions
+. entendu déclarer par là qu'il n'y aurait pas de questions
 réservées, et qu'elle réclamait le droit d'investigation rationnelle pour tous les problèmes.
 L'Université Populaire du cinquième arrondissement
 A pense être ainsi restée fidèle au programme qu'elle s'était
 tracé et à la mission qu'elle devait remplir. On peut consié dérer qu'aujourd'hui, au point de vue des idées directrices
 autant que de l'organisation matérielle, elle est passée de
 la phase des essais et des tâtonnements à celle de la
--
+constitution définitive.
+Lu et approuvé en séance du comité d'administration, le -
 
 Sur l'initiative de quelques camarades, une première
 réunion eut lieu le 19 mars dernier. Les journaux l'avaient
@@ -512,6 +524,8 @@ sorties du dimanche: conférences-concerts à la campagne.
 volonté suppléera à notre inexpérience, et qu'à l'automne
 prochain notre organisation nous permettra de faire
 
+besogne utile.
+
 Actuellement l'élément bourgeois domine plutôt dans nos
 . nieurs, employés de commerce, voyageurs); le milieu où
 
@@ -539,10 +553,12 @@ permirent non seulement d'acquérir le mobilier indispensable, mais encore d'ins
 7 avec décors, coulisses, etc….., grâce à laquelle il est offert
 aux familles des adhérents des distractions hebdomadaires
 (IR où elles peuvent trouver le repos des fatigues de la
+semaine.
 qe: C'est dans ces détails matériels que se manifesta de
 suite l'esprit des nouveaux « universitaires ». Chacun, en
 effet, y mit du sien; les frais, grâce à la collaboration
 ne d'ouvriers volontaires, furent réduits à l'achat des matières
+premières.
 ù 1 La soirée d'ouverture, où nul n'entra sans payer la.
 
 cotisation mensuelle, souleva un tel mouvement d'enthou4 siasme, que l'on dut refuser plus de cent personnes, et
@@ -550,7 +566,7 @@ cotisation mensuelle, souleva un tel mouvement d'enthou4 siasme, que l'on dut re
 Sous ces heureux auspices, la jeune Université se développa; maintenant, elle vit et assurera, par le recouvrement
 de la cotisation de o franc 50 par mois, ses frais généraux,
 é lorsque, complètement connue, elle aura rassembler
-autour d'elle tous ceux qui recherchent ce genre d'orga-
+autour d'elle tous ceux qui recherchent ce genre d'organisation.
 Des conférences y sont données trois fois par semaine
 - (mardi, jeudi et samedi), par des savants, des philosophes
 à et des hommes de lettres.
@@ -567,6 +583,7 @@ Un Conseil d'administration, nommé pour un an, est, il est
 dans une réunion générale, il rend compte de son mandat,
 moral et financier, Cette action commune des administra_ teurs et des sociétaires crée entre eux des liens constants
 … etattache chacun davantage à l'œuvre pour laquelle chacun
+travaille effectivement.
 Lorsque la saison d'hiver reprendra, l'Université PopuÀ laire Diderot espère pouvoir ajouter à son service de con-
 … férences et de fêtes, une bibliothèque avec salle de lecture
 sur place et de travail, et d'autres services destinés à facil liter à tous l'acquisition des connaissances utiles pour
@@ -614,6 +631,7 @@ jusqu'à ce jour composées de dons, quêtes et cotisations
 : mensuelles; le Comité ne pourra bien les établir qu'à la
 fin de cette année, attendu que notre association n'a
 que six mois d'existence, et est encore à la période de
+formation.
 C'est pourquoi avant de songer aux projets pour l'hiver
 prochain, le Comité se préoccupe de cet été. 11 ne croit
 ù pas pouvoir établir l'année des U. P. comme l'année scolaire, c'est-à-dire d'octobre à juillet. Il croit très utile à
@@ -636,8 +654,10 @@ rompront avec l'usage et viendront en été discuter avec
 … le travailleur beaucoup plus heureux, car les journées sont
 
 longues, le soleil est chaud, et le chômage beaucoup moins
-À Et c'est que nous serons heureux de constater que les
+fréquent.
+À Et c'est là que nous serons heureux de constater que les
 à intellectuels ont aussi bien la volonté pratique quel'énergie
+de la parole.
 A L'Éducation sociale de Montmartre
 He: La marche de notre U. P. qui a été créée en mars 1900,
 4 à s'est poursuivie très régulièrement.
@@ -647,9 +667,11 @@ peu des cartes de famille, C'est ainsi que l'U. P. comporte
 aujourd'hui cent quarante cartes personnelles et cent vingt
 cartes de famille. Si l'on compte que la carte de famille
 correspond à au moins trois personnes, on peut dire que
+cinq cents personnes participent tour à tour aux confé.
+rences de
 Des conférences suivies ont été organisées; elles ont
 parfaitement réussi, et nous persistons à penser que c'est
-A la méthode qu'il y a lieu d'appliquer généralement dans
+A là la méthode qu'il y a lieu d'appliquer généralement dans
 5 l'organisation des conférences.
 Les conférences ont lieu les mardis, jeudis et samedis.
 Le Tous les quinze jours, le samedi, la conférence est rem.
@@ -659,6 +681,7 @@ un cours de musique.
 À Quelques sections de syndicats ouvriers ont établi des
 4 réunions hebdomadaires dans nos locaux. SA
 La bibliothèque est ouverte tous les soirs, sauf le.
+are! dimanche,
 en Nous avons organisé le mardi de chaque semaine, l'après--
 midi, des réunions consacrées à des questions intéressant.
 particulièrement les femmes. Les conférences, faites
@@ -670,8 +693,10 @@ Les réunions de jour ont l'avantage de permettre l'accès
 de VU. P. à des femmes, que leurs occupations de famille
 retiennent le soir à la maison. JE
 Elles resserrent les liens d'intimité qui unissent tous les “4
+adhérents.
 Nous n'avons rien à ajouter aux indications données à
 dans la notice de l'année dernière en ce qui concerne
+l'organisation et les ressources de
 La Maison commune, XIX° arrondissement à
 Notre U. P. doit sa naissance à la collaboration de quelques ouvriers socialistes et de quelques bourgeois du
 « modèle » qu'on a coutume d'appeler désormais des intellectuels.
@@ -687,6 +712,7 @@ bourgeois. On vota les statuts, d'après le modèle proposé
 par la Société des U. P. Enfin grâce aux dons que nous
 avions recueillis, on put arrêter un local qui serait bien à
 nous, une grande boutique de la rue Mathis, tout proche
+de la rue de Flandre.
 Les travaux nécessaires furent faits pour l'approprier à À
 ; sa destination, et notre salle prit un aspect clair et gai
 4 tout à fait engageant.
@@ -724,13 +750,14 @@ samedi seules remplissent régulièrement notre salle qui
 
 : Le dimanche après-midi les enfants des membres peuvent venir s'amuser au patronage. L'été, on les conduira
 faire des promenades. Nous avons organisé aussi pour les
-grandes personnes des promenades instructives ou sim-
+grandes personnes des promenades instructives ou simplement amusantes.
 
 A la suite d'un incident l'assemblée générale s'est prononcée d'une façon formelle contre toute politique de parti.
 
 La libre discussion des opinions a créé entre nous une estime mutuelle, et le titre de « camarade échangé par
 
 tous, traduit bien la cordialité des relations qui règne dans
+notre
 
 Fondation Universitaire de Belleville
 La F.U. B. n'est pas à proprement parler une U. P.:
@@ -773,7 +800,7 @@ LE nouveaux arrivants, leur fait visiter le local, les présente
 10 aux camarades présents, les renseigne sur la vie et l'orgaà nisation de l'association.
 « Le résident enfin est cette figure connue et bien vite
 amie, que nos camarades ouvriers retrouvent chaque soir,
-que nos camarades étudiants connaissent pour la plupart. à Le résident voir ceux de nos adhérents qui sont malades;
+que nos camarades étudiants connaissent pour la plupart. à Le résident va voir ceux de nos adhérents qui sont malades;
 ô ilrencontre les autres ici ou là, à l'heure des repas, dans
 ses courses; tel ou tel d'entre eux l'invite à venir causer
 chez lui. Il est l'âme de notre association. » Depuis la
@@ -788,11 +815,12 @@ venu de Londres, où il travaillait, chercher parmi nous une
 “400 destiné, lui permit de remplir le rôle social qu'il ambition-
 ; nait. — Il devait trouver à la Fondation, outre des amiWe. tiés profondes et sûres, le moyen, par la discussion sérieuse
 SAR et le contact incessant avec des hommes d'éducations et de
-vies très diverses, d'enrichir le fond de ses connaissances,”
+or vies très diverses, d'enrichir le fond de ses connaissances,”
 A d'agrandir le champ de ses observations. Il est certes à
 en souhaiter que le fait se renouvelle; mais dût-il rester.
-isolé, la U. B. aurait trouvé une de ses meilleures
-: Le: Groupes d'études. — Nous entendons par la réunionun à
+isolé, la U. B. aurait trouvé là une de ses meilleures
+raisons d'être. :
+Le: Groupes d'études. — Nous entendons par là la réunionun à
 jour fixe par semaine de tous les camarades qu'intéresse un
 ordre particulier de questions. Les sujets sont passés en
 
@@ -806,11 +834,13 @@ questions qu'on traite tel soir de suivre plus aisément
 Le ration, d'étudier la question au préalable, de faire quelques:
 lectures spéciales et d'apporter à la discussion qui suivra à
 l'exposé des arguments müris. Les groupes d'études de la
+correspondent en somme assez exactement à l'or- à
 ganisation des études supérieures, à la Faculté des lettres
 parexemple, et surtout à l'École pratique des Hautes Études.
-Il convient de noter ici que tous les groupes n'ont pas À
+Il convient de noter ici que tous les groupes n'ont pas eu À
 4 le même succès. On peut en effet à ce point de vue les
-; classer ainsi: groupe d'études philosophiques, — éconoJ miques, — artistiques, — historiques, — scientifiques, —
+; classer ainsi: groupe d'études philosophiques, — éconoJ miques, — artistiques, — historiques, — scientifiques,
+littéraires. —
 A côté des groupes d'études, il importe maintenant de
 signaler une initiative qui s'est produite cette année: un
 groupe de camarades — six ou sept — conviennent de se
@@ -828,6 +858,7 @@ exactement ce qui se passe dans ces « University's settlements » qui ont servi
 - du règne d'Élisabeth), une « Toynbee Shakespeare Society »
 - (groupe pour l'étude de Shakespeare), etc.
 Conférences. — Un jour par semaine est réservé aux
+conférences proprement dites, conférences d'actualité,
 
 4 récits de voyages, conférences de propagande, données par
 : diverses sociétés (Ligue contre la tuberculose — Société pour
@@ -902,11 +933,11 @@ une simplicité noble et forte le sens de l'action que nous
 M. Ernest Lavisse disant, en des paroles que la plupart des
 journaux ont reproduites, la « nécessité d'un progrès vers
 4 un moyen d'y tendre efficacement.
-de C'était un précieux encouragement: il en est un
+de C'était là un précieux encouragement: il en est un
 meilleur encore pour les membres de la F. U. B., c'est de
 se savoir amis, de l'être devenus peu à peu, par le contact
 NE incessant et la diseussion loyale, de le devenir chaque jour.
-LE, plus intimement. C'est la raison de notre confiance en
+LE, plus intimement. C'est là la raison de notre confiance en
 à l'avenir: la fondation universitaire vivra, parce qu'elle est
 ns” une maison de travail et d'amitié, et n'est que cela.
 La Semaille fut inaugurée en juillet 1900 au préau de
@@ -920,23 +951,24 @@ composé de mécaniciens. Depuis, le nombre des adhérents
 (ts d'entrée réservée au bureau ainsi qu'à la bibliothèque
 108 (contenant environ 800 volumes et brochures), et l'autre,
 plus grande, servant de salle de conférences et de lieu de
+1728 réunion.
 Notre université fonctionne sous la direction d'un secréDir taire assisté d'un sous-secrétaire ainsi que d'un trésorier,
 Plus un conseil, composé de trente membres, sesubdivisant
 en commissions, s'occupant de l'administration. Malgré ça,
 chaque membre a l'obligation morale de s'occuper des intéut « rêts communs, et par ses actes de contribuer au bon fonc- …
 ? tionnement de notre association.
 Jusqu'à présent, sauf au début un don (400 francs je
-crois), la Semaille a subvenir à ses besoins parsesseules
+crois), la Semaille a pu subvenir à ses besoins parsesseules
 
 ressources provenant des cotisations de ses membres à rai- de
 son de o france 50 par personne et o franc 75 par famille. 3 008"
-Nous n'avons jusqu'à ce jour donner à nos camarades
+Nous n'avons pu jusqu'à ce jour donner à nos camarades
 que trois conférences par semaine: les mardis, jeudis, ie:
 samedis. Ces conférences sont tour à tour historiques,
 philosophiques, sociologiques, scientifiques. En plus, une
 soirée de dimanche par mois est consacrée aux concerts
 musicaux de M. de Solenière. Des matinées et des soirées ré.
-, enfantines ou amicales réunissent souvent tous les cama-
+, enfantines ou amicales réunissent souvent tous les camarades.
 Jusqu'ici, les difficultés de l'heure présente et le peu de,
 
 temps que nous pouvons consacrer à la Semaille ne nous ont pas permis d'établir des projets pour l'hiver prochain.
@@ -966,9 +998,9 @@ réunit dans le même local que la Loge maçonnique; elle
 EUR en est cependant indépendante, ainsi que de tout autre
 groupe politique de la région. EHe a été autorisée par le
 préfet de police, un mois après son ouverture.
-: Pendant la saison d'hiver, les conférences ont lieu le
+: Pendant la saison d'hiver, les conférences ont eu lieu le
 mercredi et le samedi soir; depuis la fête d'inauguration
-; une matinée a été donnée régulièrement le deuxième « 28 dimanche de chaque mois. Nous avons aussi une visite
+; une matinée a été donnée régulièrement le deuxième « 28 dimanche de chaque mois. Nous avons eu aussi une visite
 à l'Institut Pasteur, une conférence au Musée du Louvre,
 enfin une visite à l'usine à gaz de Saint-Mandé.
 L'été, les conférences auront lieu le samedi soir seulement.
@@ -994,14 +1026,17 @@ en aurait cerlainement qui s'intéresseraient à notre œuvre
 : et qui viendraient grossir le nombre de nos adhérents. C'est,
 à croyons-nous, une question à étudier.
 
+A nos FAR
+
 Ce que nous disions de « Germinal » au mois de juin
 dernier, dans la notice parue dans le bulletin de la
 Société des U. P., n'a guère changé depuis; notre public
 ; est presque exclusivement ouvrier et notre programme est
 de faire œuvre d'éducation mutuelle, laïque et sociale.
 Pourtant, depuis le mois de juin 1900, notre champ s'est
+sensiblement étendu.
 D'abord « Germinal » a organisé une grande fête cham_ pêtre à laquelle ont été conviées toutes les U. P. de Paris
-- et de la banlieue, et cette fête a un succès tel qu'il a dépassé toutes nos espérances; ensuite, Nanterre a élu une
+- et de la banlieue, et cette fête a eu un succès tel qu'il a dépassé toutes nos espérances; ensuite, Nanterre a élu une
 municipalité cléricale, militariste, nationaliste, et ces deux
 - causes réunies, succès de la fête et nomination de la nou-.
 velle municipalité, n'ont pas peu contribué à nous créer
@@ -1044,6 +1079,7 @@ ce nombre nous avons un bon tiers de public féminin.!
 , Enfin, deux fois par mois, nous donnons des matinées
 musicales et littéraires qui sont très suivies; tous les dimanches soir ont lieu des veillées familiales auxquelles
 chacun contribue, soit par une lecture, soit par une
+chanson.
 
 Nous organisons en ce moment des cours de dessin et de
 solfège gratuits pour les membres et enfants des membres
@@ -1064,6 +1100,7 @@ petit groupement, c'est le point de vue budgétaire, car nos
 sont durs à couvrir, mais nous avons bon espoir et bonne
 ? confiance et sommes persuadés qu'avec ces deux facteurs “EN
 on arrive à tout.
+L'idée, Puteaux
 L'Université Populaire de Puteaux s'est constituée au mois
 de novembre 1900, date à laquelle le développement de ces
 institutions était déjà'très prononcé. À
@@ -1078,13 +1115,14 @@ que suffisant, et l'U. P. était fondée avec cette nuance, tou_ tefois, que nou
 4 permettant pas de considérer comme tel la salle à manger
 qu'un de nos camarades voulait bien nous prêter et qui,
 4 d'ailleurs, était notoirement insuflisante. Enfin, après
-avoir fouillé dans tout Puteaux, nous finimes par découvrir un hangar à charbon qui nous parut faire merveilleupe sement notre affaire, la modicité du prix de location.
+avoir fouillé dans tout Puteaux, nous finimes par découvrir un hangar à charbon qui nous parut faire merveilleupe sement notre affaire, vu la modicité du prix de location.
 Après lui avoir fait subir de nombreux lavages et passé
 . quatre couches de chaux sur les murs, nous nous y instalÿ lâmes et nous y sommes encore, avec l'espérance d'en
-é sortir le plus rapidement possible. Nous sommes aujourŒ d'hui 125 adhérents et ce chiffre en progressant graduel4 lement. +4
+é sortir le plus rapidement possible. Nous sommes aujourŒ d'hui 125 adhérents et ce chiffre va en progressant graduel4 lement. +4
 ni Nos ressources financières se composent purement et
 de. simplement de nos cotisations, notre U. P. ne comprenant
 7 jusqu'ici que des ouvriers; les quelques éléments bourÆ: geois qui peuvent exister à Puteaux sont d'un cléricalisme
+bon teint.
 Toutefois, nous sommes convaincus que nous pouvons
 
 Les Universités Populaires 1900-1907 its
@@ -1123,6 +1161,7 @@ ln], nous étant fait connaître d'un bon publie, nous commen
 nes, après annonces faites, la série de nos conférences y CRE
 ne hebdomadaires, étant alors assurés du précieux concours A fat
 . des hommes qui se sont dévoués à la cause de l'enseigne- LENS
+ment populaire.
 Depuis cette époque, la moyenne d'auditeurs à nos
 . séances a varié de quarante à quatre-vingts. MA
 Nous fonctionnons donc normalement, et même légale-
@@ -1156,12 +1195,14 @@ coopérative de Levallois-Perret. à
 LE ais nous désirons donner un second jour de conférence
 dans la semaine, quand même nous devrions rester où nous
 
-;. sommes actuellement, mais nous espérons bien d'ici
+;. sommes actuellement, mais nous espérons bien d'ici là
 trouver un local, ce qui nous permettrait de nous installer
 te chez nous et d'atteindre par cela même le but que nous
 poursuivons tous, qui est, nous croyons, d'offrir à nos amis
 1 un lieu de réunion où l'on trouve le bon enseignement qui
 ul": réconforte la raison, et la saine distraction si nécessaire à
+la détente et au repos de l'esprit.
+L'Avenir, Colombes
 Nous regrettons infiniment que les idées de solidarité et
 Le d'humanité ne suscitent pas dans l'élément laïque des
 « dévouements et des générosités semblables à ceux dont
@@ -1172,6 +1213,7 @@ entreprendre la campagne de l'hiver prochain. Mais ilnya
 que la foi qui sauve, disent les chrétiens, et comme nous
 avons la ferme volonté de travailler quand même pour le
 développement intellectuel de nos concitoyens, nous irons
+jusqu'aux derniers eflorts humainement possibles.
 Mais cela sera dur! Notre commune est certainement une
 ANS des plus réfractaires aux idées de solidarité, étant habitée
 À en grande partie par des employés, dont vous devez
@@ -1232,6 +1274,7 @@ Kai Il est utile de les signaler en publiant la note ci-après
 
 ; d'Édouard Dujardin, qui a rempli les fonctions de
 secrétaire adjoint de la Société des Universités populaires depuis sa fondation, et qui connaît bien la
+Pen question.
 
 DE. L'U. P. parisienne a besoin pour vivre d'un budget qui
 1 peut varier entre 2.000 et 4.000 francs selon l'importance
@@ -1251,7 +1294,7 @@ est de 50 centimes par mois; ce qui indique pour un budget
 minimum de 2.000 francs une moyenne de 300 à 350 cotisants
 
 . par mois. Il est nécessaire de remarquer que pendant la
-11 période qui de juin à octobre la vie de VU. P. est
+11 période qui va de juin à octobre la vie de VU. P. est
 
 presque suspendue. Les recettes de ce fait sont moins impor1e tantes. On ne comprendrait pas bien cette diminution dans
 
@@ -1266,9 +1309,11 @@ en ce sens qu'il permet l'accumulation des cotisations en retard, et éloigne ai
 peuvent débourser 2 francs 50 ou 3 francs d'un seul coup
 +. La perception de la cotisation peut-elle se faire autrement,
 à domicile par exemple? je ne le crois pas, avec l'orga
+A nisation actuelle.
 payer un terme, sans un sou en caisse, réaliser la somme
 “He des cotisations arriérées. 1 Le mie
 Cest une précieuse indication qu'on aurait tortde
+négliger.
 Mais la cotisation à l'U. P. est une dépense qui n'est point
 1 encore prévue au budget familial. Il me semble bien difficile
 no: de présenter à la ménagère un reçu de cotisation pour une NE
@@ -1301,7 +1346,7 @@ dernier lieu on a songé à l'augmentation de la cotisation.
 applicable à toutes les U. P. Ceci a été maintes fois répété
 4% une U. P. ne ressemble pas à une autre U. P.; qui,
 connaît une U. P., ne connaît pas toutes les
-Une U. P. a obtenir d'une coopérative de son quartier, tn. dont certains membres étaient communs aux deux groupeLe ments, une subvention annuelle renouvelable, Ce serait
+Une U. P. a pu obtenir d'une coopérative de son quartier, tn. dont certains membres étaient communs aux deux groupeLe ments, une subvention annuelle renouvelable, Ce serait
 Lun une grande faute pour cette U. P. si elle tablait ses pré-,
 visions budgétaires sur le renouvellement annuel de cette
 subvention. La répartition du boni dans les coopératives est
@@ -1320,6 +1365,7 @@ coopérative; les membres nouveaux ont adhéré aux deux
 4 associations. La coopérative qui végétait de ce fait, conÿ sidérablement augmenté son chiffre d'affaires. La coopéraà tive reconnaissante abrite l'U. P.; elle tient gracieusement
 je un local à la disposition de celle-ci, lui enlevant par cela
 4 même tout souci matériel. Voilà, ce me semble, un excel
+À lent exemple.
 Les membres de l'U. P. peuvent-ils fonder la coopérative
 NE qui doit leur fournir les moyens de faire vivre V'U. P.?
 C'est, à mon avis, la solution la plus difficile à réaliser.
@@ -1333,12 +1379,14 @@ A leur, bon comptable, bon épicier. Puis la fondation d'une
 Ati coopérative réclame une mise de fonds considérable: 3 à a 13508
 :5484 et 7 loyers d'avance, agencement d'un local, marchandises à
 “he de emmagasiner. Quelques billets de mille francs sont vite Ne
-CNE absorbés. On a voir des coopératives se fonder avec
+CNE absorbés. On a pu voir des coopératives se fonder avec
 y beaucoup moins d'argent en caisse, vivant tout simplement
 SA sur le crédit qui leur a été accordé par certains fournis- à
 À seurs, celui qui fournissait le vin, par exemple; mais elles
 
 se livraient ainsi à ces fournisseurs qui les tenaient pour
+
+longtemps.
 
 AAC L'organisation par l'U. P. de matinées payantes, outre
 
@@ -1371,6 +1419,8 @@ Il faut à tout prix limiter ces défections. Il faut à tout
 
 prix que la cotisation de l'U. P. puisse être inscrite au bud-
 
+familial.
+
 Pour cela il faut offrir à la femme d'autres avantages que à les avantages intellectuels, dont elle ne peut, quant à
 
 LA] présent, qu'imparfaitement profiter.
@@ -1394,8 +1444,9 @@ De, souvent la misère et toutes ses conséquences. Ter
 ignorance, on ne s'est pas aflilié à une société de secours
 mutuels, et dans les moments douloureux et difficiles, on à
 178 se trouve seul pour lutter contre l'adversité.
-« Ne pensez-vous pas qu'il y aurait une question à À
-« Ne pourrait-on pas établir une société de secours mutuels, entre les membres actifs des U. P.?... » “4
+« Ne pensez-vous pas qu'il y aurait là une question à À
+étudier? «
+Ne pourrait-on pas établir une société de secours mutuels, entre les membres actifs des U. P.?... » “4
 Peut-être pourrait-on créer tout au moins dans l'U. P. une
 caisse de secours médicaux et pharmaceutiques dont pro-
 Le. fiterait l'adhérent et toute sa famille, À
@@ -1426,25 +1477,31 @@ Le Foyer du Peuple du XVIF, 8, place Boulnois.
 L'U. P. des Batignolles, 71 bis, rue de La Condamine.
 L'Éducation sociale de Montmartre, 3et5,rue Jules-Jouy.
 L'Enseignement mutuel du XVIII, 41, rue de la
+Chapelle.
 La Maison commune du XIX°, 27, rue Mathis.
 La Fondation universitaire de Belleville, 19, rue de
+Belleville.
 La Semaille du XX°, 78, rue des Partants.
 
 ALFORTVILLE et MAISONs-ALFoRT: L'Idée, 6 bis, rue des
 Le ARGENTEUIL: L'U. P., boulevard Héloïse (ancienne
+mairie).
 Bezoxs: Fructidor, maison Dubuisson, 7, quai de
 CHARENTON: L'Essor, 29, rue de Paris.
 Cnoisy-Le-Rot: Éducation mutuelle, 36, rue de Vitry.
 Cuicuy: L'U. P., 82, rue de Paris.
 CoLomsess: L'Avenir, salle de l'Étoile, 41, boulevard de
+la République, à la Garenne. De.
 LevaLrLois-PErrer: La Vérité, 46, rue Rivay.
 ; Les Licas: Le Progrès social, 4, rue Bernard.
 ù Meupox: chez M. Guichard, 4, rue Lavoisier. À
 MoxrReuIL-sOUs-Bois: Soirées ouvrières, 15, rue des
+Écoles.
 MowrROUGE: L'Effort, 33, rue du Marché.
 SAINT-OUEN: L'U. P., chez M. Lamotte, 8, rue Raspail.
 Pureaux: L'Idée, 15, rue Parmentier.
 VERSAILLES: L'Institut populaire, 15, rue Colbert.
+ViLLENEUVE-SAiT-GEORGES : L'éducation mutuelle,
 chez M. Bedeaux, 11, rue de Crosne.
 À VINCENNES: L'Émancipation, 3, rue de l'Église.
 

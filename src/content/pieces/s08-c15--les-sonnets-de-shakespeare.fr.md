@@ -5,7 +5,7 @@ lang: fr
 title: Les sonnets de Shakespeare
 author: marie-garnier
 isAvertissement: false
-wordCount: 15444
+wordCount: 11436
 ocrSource: "Moved 2026-05-25 from s08-c15--untitled.fr.md (mis-slugged by migration parser as 'untitled'; the OCR content is Marie Garnier's French translation of Shakespeare's Sonnets, which is the labeled piece of this cahier)."
 translationNotes: "OCR garble remains throughout. The untitled sister file is now reduced to a stub since its content was the labeled piece all along."
 ---
@@ -27,6 +27,7 @@ Bourgeois, même adresse, le prix de l'abonnement; on AR.
 recevra les cahiers parus, et de quinzaine en quinzaine,
 . à leur date, les cahiers à paraître de cette huitième ets
 Voir à l'intérieur en fin de ce cahier les conditions
+et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;:
 quatorzième cahier de la huitième série; un cahier jaune
 de 108 pages; grand jésus; nous le vendons 3 5%
@@ -52,6 +53,8 @@ ment; on recevra en retour le catalogue analytique
 sommaire, 1900-1904, de nos cinq premières séries.
 É Ce catalogue a été justement établi pour donner, “4
 1 autant qu'il se pouvait, une image en bref, un raccourci,
+1e L'AUTRE
+
 une idée, abrégée, mais complète, de nos éditions anté-
 È rieures et de nos cinq premières séries; tout y est classé
 ne dans l'ordre; il suffit de le lire pour trouver, à leur Ke,
@@ -85,14 +88,19 @@ NE Charles-Marie Garnier
 DUR à la librairie des cahiers
 Revue de Métaphysique et de Morale, mai 1903: à
 (0 “4 Le Nirvana de Lafcadio Hearn (traduction);
+Revue pédagogique, avril 1902 :
 L'enseignement aux Iles Hawaï;
 il Revue pédagogique, décembre 1904:
 ‘PER Charles Dickens, auteur de Contes de Noël; si
 Die: Revue internationale de l'enseignement, septembre 1902: AS
 Notre devoir intellectuel en Indo-Chine;:.
+Revue germanique, janvier 1905 :
 Les « Sonnets élisabéthains » de Sidney Lee; put
 Autour du Monde, Félix Alcan, 1904:.! 0 ES
+7e PAR
 Les Américains aux Philippines, pages 172-205.
+
+DU MÈME AUTEUR
 
 aux Cahiers de la Quinzaine ARTE
 à Le présent petit index donne automati- LA EN
@@ -106,12 +114,16 @@ du cahier lui-même, dans la secs ainsi {#8
 déterminée, en chiffres arabes, de sorte Der
 que par exemple doit évidemment se SCAN
 à lire dix-septième cahier de la cinquième (TES
+À. série;
+la date du bon à tirer, ou, à son
 faut, la date du fini d'imprimer, ou, à son 3 HET
 défaut, la date du cahier même;
+le prix actuel
 quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq pre TRER
 mières séries, la page du catalogue ana- te Mess
 lytique sommaire où ce cahier se trouve:
+catalogué.
 Charles-Marie Garnier, — les sonnets de Shakespeare,
 — essai d'une interprétation en vers français, — premier
 
@@ -122,6 +134,8 @@ qua sonnets, mais les pages de ces deux cahiers sont numérotées en une seule s
 de cette méthode est de simplifier les citations et références. Une personne dès lors qui veut citer cetteinterRe. à He:
 prétation n'a plus qu'à indiquer le nom, le titre et la
 14 page. Elle n'a point à indiquer le cahier, qui résulte
+automatiquement du numéro de la page.
+te TUE
 
 Il a été tiré du présent cahier quinze exemplaires
 sur whatman ainsi distribués:
@@ -129,6 +143,7 @@ premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'administrateur;
 troisième exemplaire de souche, exemplaire de l'imprimeur;
 dix exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement ;
 et deux exemplaires d'auteur numérotés exem-#
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
@@ -217,10 +232,12 @@ Ta beauté n'embellit que l'art de leurs écrits:
 L'âme des miens, c'est toi, qui jusqu'à la science:
 Je Exaltes et grandis ma grossière ignorance.
 
+LXXIX
+
 Tant que seul j'invoquais l'appui de tes regards,
 Mon vers seul se parait des charmes de ta grâce;
 Mais la grâce a faibli de mes nombres mignards:
-Et ma muse épuisée a céder la place.
+Et ma muse épuisée a dû céder la place.
 J'accorde, à doux Amour, que chanter ta splendeur
 Veut l'œuvre d'un poète et plus riche et plus tendre;
 Pourtant, ce que ton barde invente en ton honneur,
@@ -243,7 +260,7 @@ Sur votre large sein se montre impudemment.
 Tandis qu'il cingle, lui, sur votre mer sans fond;
 à 1 Je touche, et ne suis plus qu'une infime pinasse;
 Lui, garde son haut bord et l'orgueil de son front.
-. S'il entre sauf au port, si je cède à l'orage,
+Eu . S'il entre sauf au port, si je cède à l'orage,
 Le grand mal c'est qu'Amour a causé le naufrage! TER
 
 Ou, vivant, j'écrirai l'épitaphe à ta gloire, à
@@ -264,6 +281,7 @@ je Tu renaîtras où souffle un souffle qui renomme, de
 Re: Et que tu peux sans crime abaisser tes regards
 Sur l'épître d'honneur dont les poètes, usent sVa
 !/:1 100 Pour grandir leur héros et rehausser leur art.;
+Grand tu es en beauté, grand tu es en science; !
 Tu sens que ta grandeur dépasse mon talent,
 He) Qu'il te faut demander, en parfaite innocence, - Era
 Aux pinceaux plus récents un portrait plus parlant.
@@ -303,6 +321,8 @@ Et ce reflet sincère en ondes glorieuses
 Baiïignera son génie et son œuvre de dieu!
 : Vous laissez profaner votre beauté d'archange
 L'amour de la louange avilit la louange.
+
+a Lis
 
 Et chacun vous célèbre en louangeux accords, na.
 En couplets de joyaux achevés à la lime,
@@ -348,6 +368,7 @@ Mais, grandissant encore avec l'erreur que j'aime, A
 Ton bienfait éclairé remonte à son auteur. Tea
 Quand je te possédais, j'étais le roi d'un rêve:
 "1 Qui, maintenant, dans le néant du vrai s'achève.
+Garnier.
 
 les sonnets de Shakespeare Fra
 Quand tu croiras venu le moment du mépris, À
@@ -411,6 +432,7 @@ précieux que l'or, plus beau que le satin,
 m'a rendu plus fier que faucons et cavales, LE
 ; J'ai par lui savouré tous triomphes humains:
 à Mon unique misère est que tu peux te plaire
+À te reprendre, à me laisser à ma misère !
 
 tous tes efforts pour te ravir à moi:
 Tu m'appartiens, Ami, pour le bail de la vie.
@@ -426,6 +448,8 @@ Quand ta révolte abîme à tout jamais mon sort.
 . Heureux de ton amour et jusque dans la mort!
 Mais il n'est front si pur qui ne craigne une tache
 Tu peux m'être infidèle, et sans que je le sache.
+
+à: AN ait
 
 Il me faut vivre en te croyant toujours fidèle, a
 Comme un mari trompé; dans les yeux de amour?
@@ -456,6 +480,7 @@ Mais dès que l'a touchée un vil chancre infestant,
 À Au plus vil des roseaux elle cède l'empire.
 Le plus doux miel toujours devient le plus acide; *.
 Pourri, le lis bien plus que la ronce, est fétide.
+ne Net fil
 
 Ton doux philtre ennoblit jusqu'à cette impudeur: NAT
 Qui, pareille au cancer des roses consumées, Ne
@@ -521,13 +546,15 @@ A Tous ne sont à mes yeux que fantômes pâlis.
 Je joue avec les fleurs, ombres et souvenances,:
 Mais c'est toujours l'hiver, à cher, en votre absence.
 
+LATIN
+
 Je gronde, en mon regret, la violette osée: PRO
 « suave friponne, où pris-lu ces parfums
 Sinon dans les soupirs de mon Amour lésée? il
 Et la pourpre fierté de ce fard diaprun à
 S'est aux veines que j'aime insolemment puisée! »
 A tes mains le lis prit sa moins vivante hermine;
-À tes cheveux leur la marjolaine en fleur;
+À tes cheveux leur or la marjolaine en fleur;
 Coupable aussi, la rose était sur les épines, ni
 Ou rougissant de honte, ou pälissant de peur.
 Une autre, ayant déjà pillé ta pure haleine,
@@ -582,6 +609,7 @@ Moins rare, un chant très doux perd sa douceur native. Te
 
 Un: Comme le rossignol qui craint par ses concerts
 De lasser un ami, moi je suspends mes vers.
+PENSE
 
 Hélas! quels pauvres fruits produit ma triste Muse!
 ù Elle eut, pour étaler l'orgueil de ses couleurs,
@@ -611,10 +639,14 @@ Passe, et mon œil voilé glisse à l'erreur déclive.
 Je tremble et je l''évoque, à siècle à naître encor:
 : SENS L'Été de la Beauté, quand tu vins, était mort! RU.
 
+à à PUR
+
 N'allez pas regarder comme une idolâtrie (tt
 Mon amour, ni l'aimé comme idole d'autel, “jo ni
 Parce que tous mes chants, ma voix jamais tarie {Sri
 Monte au même être, unique, immuable, éternel. À
+Constante fermeté ! merveilleuse excellence !
+fire A
 Il est bon aujourd'hui comme hier il était bon: A
 Et mes sonnets voués à la seule constance AN
 Rendent le fixe éclat de ses divers rayons.
@@ -642,6 +674,8 @@ Ils n'avaient pour te voir que leurs yeux devineurs
 "4 Pour peindre ton mérite ils manquaient de génie,
 Et nous, humbles témoins que le siècle interroge, WE:
 Pour voir sommes tout yeux, mais sans voix pour l'éloge.
+
+INTERPRÉTATION
 
 Ni l'effroi de mon cœur, ni l'âme prophétique
 Du monde méditant l'avenir en chemin (1
@@ -754,6 +788,7 @@ Bal Vous ayant pour couronne, est-ce que mon esprit À
 Boit à longs traits la mort des rois, la flatterie?
 Dirai-je que mes yeux, du seul vrai tout épris, ni.
 ha: Doivent à votre amour cette étrange alchimie de,
+far
 De métamorphoser des monstres de laideur
 En chérubins moulés à votre ressemblance? A.
 De créer du parfait avec de la hideur "44
@@ -824,7 +859,7 @@ aie Dans l'amertume, ai-je plongé mes vivres fades: à
 De maux inexistants fit réelles souffrances
 Aux médecins livra l'âme saine et le corps, et
 Cherchant en la faiblesse une aise à leur puissance.
-: 34 Et de j'ai tiré la leçon qui m'absout:
+: 34 Et de là j'ai tiré la leçon qui m'absout:
 Remèdes sont poisons quand on souffre de vous. h).
 
 Je me suis abreuvé des larmes de sirène
@@ -919,6 +954,7 @@ Herbe qu'on foule aux pieds, pauvre fleur éphémère!
 Non! je lui construisis un plus haut piédestal!
 Ne. Il est hors de l'atteinte et des pompes rieuses
 Et des serviles coups de ce dédain brutal
+à Que donne le respect de la mode
 ne ( Point il ne craint la politique au front pâli,
 Hérétique qui broche un canevas d'une heure;
 Il se dresse, tout seul, politique accompli,
@@ -994,6 +1030,8 @@ Verse à ces impudents le lait dont-tu me sèvres,
 
 Réserve-leur tes doigts, mais livre-moi tes lèvres! Hi,
 
+qui se dépense en un désert de honte
+
 Voilà la passion: avant d'agir, elle est
 Désir honni, sanglant, parjure et qui vous dompte ner
 Sous le cruel excès d'un flux traître et mauvais; ge.
@@ -1003,6 +1041,7 @@ Follement exécré, comme l'appät qu'on happe, ni
 Tendu pour capturer le gobeur affolé;
 Fou dans son âpre chasse et fou quand il possède;. à
 Extrême en la curée et dans l'affût amer;
+Avant, bonheur en vue, après, vision laide,
 Félicité qui passe et, passée, un enfer!
 Personne ne sait fuir — quand tous savent ce drame—
 ) Le ciel qui nous conduit au tourment de ces flammes!
@@ -1028,9 +1067,10 @@ Tout comme une beauté fière, arrogante et dure; Ne.
 Tu sais que pour mon pauvre cœur idolâtrant (eh
 Il n'est gemme ici-bas et plus chère et plus pure.
 Tout franc, — il en est qui refusent à tes traits
+et LUE
 Le don de torturer l'Amour, pouvoir suprême;; 1 si
 ! Proclamer leur erreur jamais je n'oserais, “08
-Mais je jure en secret que c'est l'erreur même!
+Mais je jure en secret que c'est là l'erreur même!
 ! Et, sois-en sûre, il n'est pas faux l'affreux serment!
 Le gémissement qui, si j'évoque ta face,
 Sans pitié me déchire, en témoigne âprement:
@@ -1080,6 +1120,7 @@ PRE Les droits entiers que la Beauté t'a dévolus
 a Et poursuivre l'Ami qui sombre en la misère À
 Pour moi qui l'ai perdu par un indigne abus. [40
 A Je l'ai perdu, sans me reprendre, ample faillite: “4
+"à Il a payé ma dette, et je ne suis pas quitte!
 
 Femme riche en succès comme une autre en désirs,
 En désirs drus et qui débordent en fontaine,
@@ -1164,7 +1205,7 @@ D'un coup, viens achever ma vie et ma misère!
 
 ANT les sonnets de Shakespeare
 Sois sage aussi, cruelle; et, ma langue liée,
-LA Ne pas l'aceabler sous un trop lourd dédain!
+LA Ne va pas l'aceabler sous un trop lourd dédain!
 Prends garde; il peut jaillir de la douleur criée
 Le Des mots où la pitié se distille en venin!
 Es. Si tu pouvais comprendre, il serait salutaire,
@@ -1258,14 +1299,15 @@ Se fond et me sauve en ces mots «.… pas vous! » ne
 4: pige âme, centre obscur de mon limon pécheur,.
 À Que harasse un assaut de puissances rebelles,
 Pourquoi, quand tu languis de faim et de douleur,
-4# Peindre d'un joyeux tes murs et tes tourelles?
+4# Peindre d'un or joyeux tes murs et tes tourelles?
 Pourquoi loyer si fort pour un bail aussi court?
 En Pourquoi se ruiner pour un palais qui croule? À
 {te Héritier de ce luxe, il arrive, il accourt!
-Le ver rongeur! Est-ce donc que ton corps roule?
+Le ver rongeur! Est-ce donc là que ton corps roule?
 O mon âme, vis donc des affres de ma chair, il.
 \3 Qui gémira pour enrichir ton intime; à.
 ne Acquiers siècles divins au prix d'heures d'enfer: À
+Au dehors, misérable; au dedans richissime !
 “14 Repais-toi de la Mort qui se repaît de nous:
 Morte la Mort, mort le mourir, et pour nous tous!
 
@@ -1275,6 +1317,7 @@ Pour tout ce qui nourrit le foyer de son mal;
 Qui flatte les-accès d'un appétit brutal.
 Au mépris affiché pour sa docte ordonnance, CLR
 À Ma raison, — médecin de mon amour trop fort — 3,45
+M''abandonne, et je trouve, en ma désespérance,
 Que, rebelle à tous soins, le désir c'est la mort!
 A raison sans vertu malade sans remède; ne
 Et ma raison plus que jamais s'échauffe et bout: A
@@ -1361,6 +1404,7 @@ La femme à qui je dois ma grandeur et ma chute,
 En t'aimant tu sais bien que je suis un parjure,
 LS. Mais toi, tu l'es deux fois qui te donnes à moi, à
 à À Qui peux trahir ton lit et, dernière souillure,
+Accepter amour neuf, jurer nouvelle foi!
 Mais pourquoi t'accuser de ta double traîtrise,
 Quand vingt fois je fus traître? Est-ce que tous mes vœux
 Ne sont pas des serments hurlant ma convoitise?
@@ -1376,6 +1420,7 @@ Erer de:
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
@@ -1384,7 +1429,7 @@ l'année, mais l'abonnement ainsi souscrit est, de droit,
 valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle!
 pendant le cours de cette série:
-maire Autres pays de l'Union postale uni-
+maire Autres pays de l'Union postale universelle....... vingt-cinq francs
 Abonnement sur whatman... cent francs pour tous pays
 Les exemplaires sur whatman, tirage non réimposé,
 sont numérotés à la presse et imprimés au nom du for

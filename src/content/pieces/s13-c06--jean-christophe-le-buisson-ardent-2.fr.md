@@ -5,7 +5,7 @@ lang: fr
 title: Jean-Christophe. Le buisson ardent. 2
 author: romain-rolland
 isAvertissement: false
-wordCount: 38746
+wordCount: 37487
 sourceProvenance: "Wikisource (Le Buisson ardent/Texte entier, status=validated; split structural split at book Part I/II, approved 2026-06-19); pulled 2026-06-19"
 ---
 
@@ -514,6 +514,8 @@ Il s'interrogeait fiévreusement. Pourquoi, pourquoi cette femme ?... Pourquoi 
 Parce qu'il y a une âme cachée, des puissances aveugles, des démons, que chacun porte emprisonnés en soi. Tout notre effort, depuis que l'humanité existe, a été d'opposer à cette mer intérieure les digues de notre raison et de nos religions. Mais que vienne une tempête, (et les âmes plus riches sont plus sujettes aux tempêtes), que les digues aient cédé, que les démons aient le champ libre, qu'ils se trouvent en présence d'autres âmes que soulèvent des puissances semblables... Ils se jettent l'un sur l'autre. Haine, ou amour ? Fureur de destruction mutuelle ? --- La passion, c'est l'âme de proie.
 
 La mer est déchaînée. Qui la remettra dans son lit ? --- Alors, il faut faire appel à plus puissant que soi. À Neptune, dieu des flots.
+Rte: à, DUR
+Deer.
 
 Après quinze Jours d'efforts inutiles pour fuir, Christophe revint dans la maison d'Anna. Il ne pouvait plus vivre loin d'elle. Il étouffait.
 
@@ -630,6 +632,7 @@ Quelques jours après, --- (c'était pendant l'absence de Christophe), --- le pa
 Malgré le danger, Anna n'eût peut-être pas cédé ; peut-être le sentiment de cette lâche hostilité l'eût-elle poussée à la provoquer rageusement, si elle n'avait porté en elle l'esprit pharisaïque de cette société qui lui était ennemie. L'éducation avait asservi sa nature. Elle avait beau juger la tyrannie et la niaiserie de l'opinion : elle la respectait ; elle souscrivait à ses arrêts, même quand ils la frappaient ; s'ils avaient été en opposition avec sa conscience, elle eût donné tort à sa conscience. Elle méprisait la ville ; et le mépris de la ville lui eût été impossible à supporter.
 
 Or, le moment venait où l'occasion allait s'offrir à la médisance publique de s'épancher. Le carnaval approchait.
+chait.
 
 Le carnaval, dans cette ville, avait gardé jusqu'au temps où se déroule cette histoire --- (il a bien changé, depuis) --- un caractère de licence et d'âpreté archaïque. Fidèle à ses origines, où il était une détente au dévergondage de l'esprit humain asservi, volontairement ou non, au joug de la raison, nulle part il n'eut plus d'audace qu'aux époques et dans les pays où pesaient le plus lourdement les mœurs et les lois, gardiennes de la raison. Aussi la ville d'Anna devait-elle rester une de ses terres d'élection. Plus le rigorisme moral y paralysait les gestes, y bâillonnait les voix, plus durant quelques jours les gestes étaient hardis et les voix affranchies. Tout ce qui s'amassait dans les bas-fonds de l'âme : jalousies, haines secrètes, curiosité impudique, instincts de malveillance inhérents à la bête sociable, crevaient d'un coup avec le fracas et la joie d'une revanche. Chacun avait le droit de descendre dans la rue et, masqué prudemment, de clouer au pilori, en pleine place publique, celui qu'il détestait, d'étaler aux passants tout ce que lui avait appris un an d'efforts patients, tout son trésor de secrets scandaleux, goutte à goutte amassés. Tel en faisait la parade sur des chars. Tel promenait des lanternes transparentes, où s'affichait en inscriptions et en images l'histoire secrète de la ville. Tel osait même se faire le masque de son ennemi, si facilement reconnaissable que les polissons du ruisseau le désignaient de son nom. Des journaux de médisances paraissaient pendant ces trois jours. Des gens de la société se mêlaient sournoisement à ce jeu de *Pasquino*. Nul contrôle exercé, sauf pour les allusions politiques, --- cette âpre liberté ayant été la cause, à diverses reprises, de contestations entre le gouvernement de la ville et les représentants des États étrangers. Mais rien ne protégeait les citoyens contre les citoyens ; et cette appréhension de l'outrage public, constamment suspendue, ne devait pas peu contribuer à maintenir dans les mœurs l'apparence impeccable dont la ville s'honorait.
 

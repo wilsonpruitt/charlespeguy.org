@@ -5,18 +5,23 @@ lang: fr
 title: La maison vers le lac
 author: joseph-melon
 isAvertissement: false
-wordCount: 14322
+wordCount: 8046
 ---
 Dans les dix-neuf cahiers de leur septième série,
 année scolaire 1905-1906, nos cahiers ont publié::
 tique du catalogue eaers 2 sommaire et table
 analytique très sommaire de la sixième série......, 7 »
-VII-3. — CnarLes PéÉGuyx. — notre patrie.......... 1 »
-VIl-7. — CHarLes PÉGUY. — les suppliants parallèles. — FRANÇoIs PorcHÉ. — les suppliants......... 2 »
-l'enseignement supérieur en France. —1......... 2 »
+VII-3. — CnarLes PéÉGuyx. — notre patrie.......... 1
+00e MENT RER Rte »
+VIl-7. — CHarLes PÉGUY. — les suppliants parallèles. — FRANÇoIs PorcHÉ. — les suppliants......... 2
+— ANDRÉ SPIRE. — et vous riez............. »
+l'enseignement supérieur en France. —1......... 2
+— JÉRÔME ET JEAN THARAUD. — les frères »
 à l'enseignement supérieur en France. — IL...... 3 »
-réforme. — de la situation faite à la défense mili-
-VIl-15. — les cahiers d'Arnold Scherer......... 2 »
+réforme. — de la situation faite à la défense militaire.
+— GABRIEL TRARIEUX. — Les Vaincus.
+VIl-15. — les cahiers d'Arnold Scherer......... 2
+— PrerRE MiLLe, FÉLICIEN CHALLAYE. »
 VIl-17. — JEAN ScHLUMBERGER. — Heureux qui
 comme Ulysse.:....5..,5247RR ORNE RTS
 VII18. — Roman RocLanp. — Vies des hommes ne
@@ -44,7 +49,7 @@ très simples travaux, des heures non hâtives
 wenclôt un jardinet et que recouvre un chaume,
 Avoir tout sous la main, l'aliment et le baume
 Les conserves d'hiver et les fruits de l'été!
-On se met rarement aux portes, aux fenêtres;:
+On se met rarement aux portes, aux fenêtres;: EU
 Les volets sont des yeux à qui la veille nuit,.
 _Ouverts dès le matin et fermés dès la nuit.
 A dehors, on le sait, c'est un glissement d'êtres
@@ -57,7 +62,7 @@ Et des Eldorados aux foules souveraines.
 La maison vers le lac n'est pas loin de la route;
 ! Très charitablement elle reçoit, écoute
 Le discours attendri du pauvre pèlerin
-Qui ne s'en jamais sans bénir, au matin.
+Qui ne s'en va jamais sans bénir, au matin.
 Il n'est jamais le même et c'est la même chose
 Cependant, un émoi vague, presque sans cause,
 Que le cœur seul comprend et que seul il perçoit,:
@@ -103,6 +108,7 @@ Qui semblent, sous le jour, ne pas avoir de causes 2]
 Et n'être qu'un décor qu'on pose au ras du sol Me
 Sous l'outremer joyeux d'un vaste parasol. ne
 Ils ne voient point la nuit qui crève et qui déforme À “4
+Les yeux de la Couleur et les bras de la Forme,
 Et qui, pour travailler seule dans les sillons iosbe De,
 Jette au puits où l'on dort les êtres par millions; AGE
 Et si parfois l'enfant s'éveille, sans rancune, à si
@@ -174,6 +180,7 @@ A certain dieu niais, maladroit et salace.
 On perd ses meilleurs ans à songer à la race, SAP
 À la Patrie! on vit dans un fou contre-sens, Le
 Eh On bâtit des futurs sans giîter aux présents, AS Le À
+Le lendemain plus vide à la veille s'enlace.
 Que la vie est donc brève et falot le destin,
 PER Et que le soir d'un jour est près de son matin; A NET
 Comme insensiblement le sablier s'écoule! De PRE.
@@ -196,6 +203,7 @@ Chacun de nos tombeaux ouvre un nouveau chemin. LA
 Les soirs d'amour, les soirs de sang, les soirs de lutte
 Sont des clairons d'ardeur pour l'ange et pour labrute;
 a Qui forgent en saignant un mutuel destin.
+NÉE : TRIER
 
 Je veux un masque
 suis très las du masque indifférent et triste
@@ -203,7 +211,7 @@ Que le destin m'a mis pour parcourir la piste;;
 Ni poète ni fou, je suis le figurant;
 Qu'un stupide ténor repousse au dernier rang.
 Je feins de mépriser sa chanson et son geste,
-Ses lauriers enfantins, son que je déteste,
+Ses lauriers enfantins, son or que je déteste,
 Mais mon cœur emmuré, qui par effroi s'est tu,.
 Comme en un noir ghetto voit noir en sa vertu.
 Ma vaine dignité du fond de la coulisse
@@ -237,6 +245,8 @@ Le à Le masque antique et lourd et qui pleure et qui rit
 Sur la brutalité consciente de l'esprit!
 Me. Ê Dans mon cœur vide et clair, hélas! plus d'hirondelles,
 a Plus de reflets mouvants, plus d'images, plus d'ailes!.
+
+Méchanceté A va
 
 LES CIGARE O sol! en te frappant mes pas sont très joyeux THE
 Es De sentir que tu sers de sarcophage immense! FEI
@@ -303,6 +313,8 @@ Le crapaud monstrueux et triste a pris la pose à
 De grotesque chanteur, de barde humilié
 Dans un cachot charnel par la laideur lié.: 2544
 
+LE CRAPAUD
+
 à Sur le limon visqueux il se tend avec crainte,
 
 à à Vibrante catapulte il projette la plainte
@@ -341,6 +353,7 @@ Viennent très lentement sous la sollicitude LE TÉPRRNE
 Des arbres dans les champs, des astres dans la nue, LEE ee.
 Du doux crapaud chanteur. me.
 Ils ignorent ce soir la fatale advenue:
+Du moment destructeur.
 à Un mutuel amour les endort et les berce, de
 à Et ce sont des fourmis
 Qui refont des palais pour la dent de la herse
@@ -354,9 +367,11 @@ TE Ils ne verront jamais que leur beauté provoque
 e.: Sous leurs pas lents, la mort que leur amour révoque
 Prépare ses déserts.
 a eue Adieu le bel amant! assez la belle amante!
+Le Ce n'était là qu'un prêt.
 Rendez vos seins, vos yeux, il n'est plus rien qui mente,
 Plus rien qui dise vrai! pe.
-- On vous séparer, alors tout sera vide! Se
+- On va vous séparer, alors tout sera vide! Se
+Chacun seul au cachot!
 è O seins, seins de mes nuits, fruits sous ma lèvre avide, À
 O mes félicités précises et mystiques AS
 NE O jumelles ardeurs, à spasmes en cantique, Lines De;
@@ -370,12 +385,16 @@ Comme un essaim vibrant les allègres vaillances
 Entends ses actions clamer leurs résistances, +2
 Me Et son cheval hennir.
 Dr: - Contemple l'arsenal; seraient-ce des dépouilles
+Ces résolutions;
 Ces gloires que jamais n'entamèrent les rouilles:
-Or, il est des arcs comme il est des cuirasses;;
+Des âpres passions.
+Or, il est là des arcs comme il est des cuirasses;;
 Les tordait au feu pris dans les désirs tenaces Si
 RSA De sa virilité.
+PRE à
 Ton père n'a laissé ni cadavre ni cendre:
-- Du sang vermeil et chaud que tu peux bien entendre NES
+Le Il a laissé du sang! -
+Du sang vermeil et chaud que tu peux bien entendre NES
 LE Dans ses canaux puissants.
 Tombeau mouvant, vivant, tu portes tes ancêtres!
 Il est des disparus, ne.
@@ -424,7 +443,7 @@ ect Le vent du carrefour, le vent méchant qui fuit,:
 Flétrira sur leur sein tes larmes de minuit. ue,
 à Pourquoi semer des fleurs sur un parvis profane?
 Dee 2 Ecoute: dans les champs mystérieux du soir À
-Res L'âme rêveuse par les fécondes landes
+Res L'âme rêveuse va par les fécondes landes
 Chercher pour ses autels de mystiques guirlandes; a
 Et les subtils parfums qu'exige l'encensoir. 3 à
 : La contemplation l'enferme en son domaine; ARE Me
@@ -445,6 +464,7 @@ Mon cœur terrifié sent qu'il est averti.
 Oh! que souvent alors je cours à ma fenêtre
 Afin de voir passer l'archange ou bien le reître,
 Qui me proclame un sort dont je restais hanté.;
+Se de ne l'ai jamais vu, mais j'entends sa mourante
 Plainte, se renforcer tragique et si dolente En
 De l'écho du rocher d'où s'enfuit un corbeau SE
 … Dans l'effroi de mon cœur où surgit un tombeau! Se:
@@ -456,7 +476,7 @@ Puis son aile rejoint un angélique chœur
 Qui déroule dans l'air son cortège de gloire;
 Vers les remparts dorés de la cité d'ivoire.;
 On ne s'y souvient plus que rien ait commencé,
-Le mystique présent n'a pas de passé,
+Le mystique présent n'a pas eu de passé,
 Partant plus de remords, plus de ces affreux songes
 : Où l'on voit revenir tous les anciens mensonges.;
 On ne se souvient plus, pas même des étés,
@@ -474,10 +494,12 @@ Comme elle s'assoupit, tendre sous la terreur
 Du réveil incertain du cœur contre le cœur; VE:
 La vie, au port divin rentre, quand le soir tombe,
 Et l'étoile au ciel noir veille sur sa colombe; REESE
-Elle gémit d'espoir dans le vent qui s'en HÉSES
+Elle gémit d'espoir dans le vent qui s'en va HÉSES
 Porter à l'infini l'amour qu'elle rêva, TE
 Tandis que le rocher, le vallon et la dune RTE ES
 Absorbent l'âme fraiche et triste de la lune! AR.
+
+à En attendant.
 
 allons à pas lents vers un soir incertain.
 Le sentier tôt rompu, comme un fil qui se casse,
@@ -507,6 +529,7 @@ Sa gerbe est dispersée aux vents, aux froids, aux doutes. à
 O monfrère! à ma sœur, je vois des ciels d'été,
 À 4 Voulez-vous avec moi goûter la pureté
 D'un soir aromatique au fond de la vallée?
+Pen: a.
 Mes pleurs trop lourds, trop chauds, sont de mystiques fruits
 Pan sein délicieux qui nourrirait vos nuits!
 Pourquoi donc mépriser mon âme désolée!
@@ -533,7 +556,7 @@ Je vivrai sans aimer pour être heureux et pur!
 Et les rames semblaient deux ailes qui jamais
 : Ne remonteront plus en essors aux sommets,
 
-Et dans le lac, miroir qu'encadre un d'automne,;
+Et dans le lac, miroir qu'encadre un or d'automne,;
 À - Jai regardé glisser le passé qui s'étonne:
 D'avoir été longtemps, d'être encor, sans savoir
 
@@ -563,6 +586,7 @@ L'infiniment petit de mes vertus modestes. de
 : Vibre comme une cloche en sa cage sonore. NE “4
 
 PRES L'étrange passant À Fate
+5e au sculpteur
 ET et dur passant que vous avez couvert SEINE
 ._ Du dédaigneux haïillon qui maudit et renonce, ANSE
 . Cherche par le mépris où son regard s'enfonce RE.
@@ -611,6 +635,8 @@ O se débarrasser des formules acquises,;
 Du fardeau de savoir, et des vertus apprises!
 Vibrer! mais seulement sous la force du vent,
 … Et non pas comme un luth qu'on tourmente souvent!
+
+CRT RENE RCE PNR AN RON TE nes dE
 
 la maison pers le lac EN
 ne 11 faut aller pleurer aux pieds d'une inconnue
@@ -685,7 +711,7 @@ Et son rythme indolent qu'un vain désir domine,
 ; Le veilleur effrayé tombera de sa tour,
 Et peut-être, demain, à l'heure où naît le jour,
 Le dernier matin descendra la colline.
-Déjà j'ai le soir des esprits, deux à deux, 4 en
+Déjà j'ai vu le soir des esprits, deux à deux, 4 en
 Effleurer nos maisons de leurs pieds lumineux!
 Redis des chants pieux sur une austère corde. ES.
 - Pour attendre l'instant si trouble mais prochain RCD
@@ -838,11 +864,15 @@ Blanche tour, je mourrai, mes destins sont connus,
 
 Et tes degrés d'ivoire attendront mes pieds nus!
 
+Or, je n'ai point de fils : à qui te laisserai-je ?
+
 Habitacle divin, d'où je vis Dieu souvent,
 Puisses-tu par la nuit de Noël — pas avant! —
 à 4. Te coucher solitaire en un linceul de neige!
 
-: UEL archet traduira la royauté des cœurs, è à
+TRE RTE RITES ERA apte :
+
+UEL archet traduira la royauté des cœurs, è à
 Des cœurs ardents, des cœurs plus chauds que les poitrines!
 sont les purs miroirs des figures divines,: 1°
 Et sous la chair d'un jour ils usent leurs ardeurs! “4
@@ -856,6 +886,8 @@ Le cœur, le divin cœur, très doucement s'allume.
 - La tragique chanson du vent capricieux REG Re.
 Meurt; — qui donc chantera? — tous les regards descieux
 Se penchent sur le cœur ardent qui se consume!
+
+Les volets.
 
 ERMONS soigneusement les lourds volets de bois!
 LE La nuit vient: elle est triste; et dans l'ombre elle allume rent
@@ -873,6 +905,7 @@ Rôde, chante, soupire: endors-toi, c'est minuit. À
 Dors; la lampe meurt, le feu meurt, neige tombe,
 Mais le temps, qui chez toi s'est fait familier,
 Frappe d'un marteau d'or sur le balancier!
+Et si l'on voit la vie on la voit en estampes, ne
 Sous la protection circulaire des lampes! a
 
 Des maux, des mots.
@@ -921,6 +954,7 @@ Qui reviendra porteur de fruits et d'abondances
 Et qu'on invitera pendant huit soirs, aux danses.
 Mais plus longtemps encore on irait écouter De
 Les récits merveilleux dont on voudrait douter.
+Le matelot a vu la figure du globe
 En ses contours précis que l'océan englobe,
 Soit que le soleil nu, sur le sol africain,
 Fit pleuvoir ses traits d'or sur des faces d'airain,
@@ -929,10 +963,10 @@ Soit que, sous son filet d'argent pâle, la lune +3
 
 - Fit rêver l'occident d'amour et de lagune.
 Le matelot aussi, dans des yeux étrangers 2 à
-A passer l'éclair des ruts et des dangers,:
+A vu passer l'éclair des ruts et des dangers,:
 
 Et dans des soirs d'orgie en de lointains bosphores,::
-Il a s'allumer de monstrueux phosphores!
+Il a vu s'allumer de monstrueux phosphores!
 Mais quand il reviendra, la Madone et Jésus
 DE Souffleront sur son front l'oubli de tant d'abus, À
 Et le soir où, du corps, s'envole la colombe,
@@ -999,6 +1033,8 @@ Et son sein est un dôme où flotte une prière!
 È Les archanges vieillis attendaient, en extase;
 Dans l'infini muet, le fini s'extravase.
 
+Des SE RCE
+
 ‘rate FUME SERRE ne
 
 chacun d'environ 550 reproductions de dessins.
@@ -1043,6 +1079,7 @@ Le cinquième volume, sous presse, fera connaître les
 .. Duvivier, Eisen, Fragonard, et le recueil, si important
 - pour l'histoire et l'archéologie, de dessins de Du Perac,:
 … d'après les monuments antiques de Rome.;
+Dans le tome: sixième les dessins de
 Les notes savantes qui accompagnent les descriptions
 de dessins ont exigé des recherches nombreuses et à
 - patientes. Et on peut affirmer sans exagération que cet

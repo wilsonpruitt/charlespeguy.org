@@ -5,7 +5,7 @@ lang: fr
 title: Affaire Dreyfus. Cahiers de la Quinzaine
 author: charles-peguy
 isAvertissement: false
-wordCount: 17797
+wordCount: 17882
 ocrSource: "Archive.org s4cahiersdelaquinz18pg leaves 7-78 (printed p.1-72), vision re-OCR (Sonnet 5) 2026-08-10 — replaces noisy prior OCR"
 ---
 
@@ -24,7 +24,8 @@ Mais comme gérant, comme historien, comme éditeur, cela ne nous regardait pas.
 
 Quand nous étudierons *le dépérissement du parlementarisme en France*, nous étudierons en particulier le jeu des assemblées parlementaires, les séances de la Chambre, l'enregistrement analytique et sténographique de ces débats, la fidélité de cet enregistrement. Ce que nous dirons alors fera un retour, portera sur tous nos comptes rendus parlementaires, sur nos comptes rendus précédents, sur tous les comptes rendus publiés au *Journal officiel*.
 
-Nous avons suivi rigoureusement l'*Officiel*. Mais il faut bien savoir qu'il ne présente pas seulement un effet de réduction, d'appauvrissement. En outre cette réduction n'est pas constante; cet appauvrissement n'est pas constant; de sorte que l'opération inverse n'est pas garantie; le rétablissement est toujours très précaire. En effet, outre que les sténographes ne peuvent saisir et enregistrer qu'une image des débats, outre qu'ils ne peuvent saisir et enregistrer qu'une image pauvre et pour ainsi dire linéaire de débats tumultueux et nombreux de personnages; — car nous n'entendons pour ainsi dire jamais qu'un personnage à la fois; et il n'y a jamais qu'un personnage à la fois qui parle dans une sténographie prise et rédigée, où les lignes se suivent, et au contraire dans la réalité il peut y avoir tous les personnages, toute l'assemblée à la fois qui parle; et même quand il y a des rumeurs nombreuses, collectives ou non, la sténographie ne peut que leur donner cette forme littéraire et linéaire : *Exclamations, bruit, protestations au centre, à droite, à gauche, à l'extrême gauche,* forme qui fait du centre, de la gauche, de l'extrême gauche, de la droite, — il y a beau temps qu'il n'y a plus d'extrême droite, — un personnage collectif un peu factice, unique, un, linéaire; — en outre les sténographes ne peuvent saisir et enregistrer qu'une image textuelle dans un débat où tout compte, l'accent, le ton, le geste, la force de la voix, le timbre, et non seulement ce qui s'entend, mais les traits, mais le regard, mais la taille, mais le port de tête, et les épaules, et tout le corps, et la veste, et la cravate. Une image textuelle n'est pas une image totale. Une image textuelle n'est qu'une image linéaire textuelle de ce qui s'entend. Elle ne rend ni tout ce qui s'entend, ni ce qui ne s'entend pas, ni ce qui accompagne ce qui s'entend, ni ce qui se voit, ni ce qui se fait, ni ce que l'on sent bien, ni ce qui se sent, ni ce qui se devine.
+Nous avons suivi rigoureusement l'*Officiel*. Mais il faut bien savoir qu'il ne présente pas seulement un effet de réduction, d'appauvrissement. En outre cette réduction n'est pas constante; cet appauvrissement n'est pas constant; de sorte que l'opération inverse n'est pas garantie; le rétablissement est toujours très précaire. En effet, outre que les sténographes
+va ne peuvent saisir et enregistrer qu'une image des débats, outre qu'ils ne peuvent saisir et enregistrer qu'une image pauvre et pour ainsi dire linéaire de débats tumultueux et nombreux de personnages; — car nous n'entendons pour ainsi dire jamais qu'un personnage à la fois; et il n'y a jamais qu'un personnage à la fois qui parle dans une sténographie prise et rédigée, où les lignes se suivent, et au contraire dans la réalité il peut y avoir tous les personnages, toute l'assemblée à la fois qui parle; et même quand il y a des rumeurs nombreuses, collectives ou non, la sténographie ne peut que leur donner cette forme littéraire et linéaire : *Exclamations, bruit, protestations au centre, à droite, à gauche, à l'extrême gauche,* forme qui fait du centre, de la gauche, de l'extrême gauche, de la droite, — il y a beau temps qu'il n'y a plus d'extrême droite, — un personnage collectif un peu factice, unique, un, linéaire; — en outre les sténographes ne peuvent saisir et enregistrer qu'une image textuelle dans un débat où tout compte, l'accent, le ton, le geste, la force de la voix, le timbre, et non seulement ce qui s'entend, mais les traits, mais le regard, mais la taille, mais le port de tête, et les épaules, et tout le corps, et la veste, et la cravate. Une image textuelle n'est pas une image totale. Une image textuelle n'est qu'une image linéaire textuelle de ce qui s'entend. Elle ne rend ni tout ce qui s'entend, ni ce qui ne s'entend pas, ni ce qui accompagne ce qui s'entend, ni ce qui se voit, ni ce qui se fait, ni ce que l'on sent bien, ni ce qui se sent, ni ce qui se devine.
 
 C'est pour cela que nous devons nous montrer extrêmement prudents quand partant d'une image, d'un texte, nous essayons de nous représenter une réalité historique. Ceux qui n'ont jamais fait d'histoire, les politiques et certains sociologues, font, des textes et des monuments à la réalité, un transfert immédiat, un passage instantané, imprudent, présomptueux; ils prétendent opérer sur des textes, et que leurs opérations vaillent directement pour la réalité des événements et des hommes. Le véritable historien est prudent, sage, modeste; recherchant la réalité même, il en connaît toute la profondeur, toute la richesse, toute la variété, la complexité, l'abondance, la difficulté, la fécondité; il en connaît surtout ce caractère capital, que la réalité ne se recommence pas, que l'événement de la réalité ne devient pas deux fois, que par conséquent il ne se produit pas une première fois sous sa forme de réalité même et des fois suivantes sous des formes d'images qui se succéderaient; mais il sait que la réalité ne vient qu'une fois, la fois qu'elle vient, que la réalité de l'histoire n'est matière à aucuns recommencements exacts, à aucuns recommencements vrais, pas plus à des recommencements d'images qu'à des recommencements de secondes ou de tierces réalités, de réalités secondaires, suivantes; le véritable historien sait que les systèmes politiques et sociologiques, prétendus historiques, sont faits pour la commodité, pour la paresse des politiciens et des sociologues, pour la commodité de la propagande ou de l'enseignement, — cet enseignement dont malheureusement on fait presque toujours une seconde propagande, — il sait que ces systèmes fructueux, mais inféconds, ne sont pas faits pour le travail et ne sont pas faits pour la manifestation de la vérité; le véritable historien sait que les images ne sont que des images, que les comptes rendus ne sont que des images, et qu'ainsi nous ne pouvons les manier, les élaborer qu'avec la plus extrême réserve, avec une prudence totale, avec une modestie exacte.
 
@@ -63,6 +64,8 @@ Au contraire ceux qui n'avaient reçu de l'altercation que la connaissance textu
 *J'ai trois choses à répondre à M. Henri Brisson…* (Interruptions)
 
 *Il n'a pas craint de dire que sur la question du faux Henry ma conviction était faite le 14 août, cela n'est pas vrai.*
+— était fait avant. (Bruit au :
+centre)
 
 *Ma conviction n'a été faite sur le faux Henry que le jour où, après être sorti volontairement des procédures régulières, j'ai fait venir devant moi l'homme qui avait commis cet acte et où, par la force de ma résolution et de ma volonté, j'ai obtenu de lui un aveu que personne autre que moi ne lui aurait arraché.*
 
@@ -101,6 +104,12 @@ De l'aveu de tous ceux qui ont lu le texte, le coup droit porté aux anciens pan
 *Quant à cette autre affirmation, que vous avez été sin-*
 
 *gulièrement imprudent de porter ici, monsieur Henri Brisson, d'après laquelle je vous aurais dissimulé la pièce dont a parlé M. Jaurès, je n'ai jamais, quant à moi, connu cette pièce; aucune des personnes avec qui j'ai été en rapport au ministère de la guerre, ne m'en a jamais soufflé un seul mot.*
+dit tout à l'heure le contraire ?
+n'en aviez pas tenu compte !
+Brisson faisait allusion à la prétendue lettre de
+
+argumentation.
+général de Pellieux ? Non! C'est entendu !
 
 *Mais s'il s'agit de la lettre du général de Pellieux, en quoi cette lettre était-elle une pièce du dossier?* (Exclamations à gauche et à l'extrême gauche)
 
@@ -125,10 +134,14 @@ M. Godefroy Cavaignac répond :
 *Vous n'êtes pas des juges; vous êtes des adversaires politiques, et des adversaires politiques que nous combattrons sans relâche.*
 
 *M. Henri Brisson évoquait ici le souvenir des républicains d'autrefois, des républicains dont nous nous honorons de revendiquer les traditions, et faisait appel à leurs témoignages. Oui, je voudrais bien qu'on les appelât ici, les hommes qui ont fondé autrefois la République contre les régimes de corruption de jadis; je voudrais bien qu'on les appelât ici…*
+l'échafaud, ceux-là!
 
 *J'ai peut-être plus de droits que M. Henri Brisson de parler au nom de ceux qu'il a eu l'audace d'évoquer tout à l'heure. Oui, je voudrais qu'on rappelât ici les hommes qui ont fondé la République autrefois en face des monarchies et qui ont créé ce parti d'honnêteté politique et de fierté nationale qu'était le parti républicain. Je voudrais bien qu'on rappelât ici…* (Interruptions et bruit à l'extrême gauche et à gauche)
+Juces-Louis Breton. — Si nous étions la Conven-
+tion, il y à longtemps que vous seriez guillotiné !
+à l'ordre. ; SHOT *…
 
-*… ceux qui ont fondé le parti républicain en face de la monarchie parlementaire de Juillet, je voudrais qu'on pût leur demander si le régime d'aujourd'hui ressemble plus à celui qu'ils avaient rêvé qu'à ceux qu'ils ont combattus et renversés.* (Applaudissements au centre)
+ceux qui ont fondé le parti républicain en face de la monarchie parlementaire de Juillet, je voudrais qu'on pût leur demander si le régime d'aujourd'hui ressemble plus à celui qu'ils avaient rêvé qu'à ceux qu'ils ont combattus et renversés.* (Applaudissements au centre)
 
 Ceux qui n'avaient de l'altercation que la connaissance textuelle étaient unanimes à juger que l'avantage du ton demeurait entier à M. Godefroy Cavaignac. Ceux qui avaient assisté à la séance en rapportaient au contraire que ç'avait été l'effondrement de Cavaignac, un effondrement total, brutal : il n'en reste rien, disaient-ils communément, il n'en reviendra pas. Vous ne pouvez pas vous représenter, me disait un dreyfusiste ancien, vous n'étiez pas à la séance, vous ne pouvez pas vous représenter cette voix misérable, cet aspect minable, cette tournure gauche, hâve, ces épaules voûtées, cette face creuse, laide, jaune, cette tête d'oiseau et surtout ce crâne allongé; il a un crâne en bonnet de coton; il faut avoir vu ce bonnet de coton en os, un microcrâne pointu; son effondrement, continuait ce dreyfusiste ancien, juste, son effondrement, sous la vague de ses ennemis, devant la face muette et lâche de ses amis, son effondrement était si total que le malheureux faisait pitié. Vous savez si nous avons réprouvé cet homme hagard. Mais son effondrement était pitoyable. Et comme je demandais à cet ancien dreyfusiste s'il était vraiment juste, et ainsi dreyfusiste, de huer un homme sur le vu de son crâne et sur le témoignage de la couleur de sa face terreuse, doux, triste et souriant cet ancien dreyfusiste me répondit :
 
@@ -298,7 +311,11 @@ Un article du journal *la Fronde*, paru le 20 décembre 1900, sous la signature 
 
 Un autre article publié par le journal *l'Intransigeant* du 25 décembre 1900 sous la signature de M. Rochefort, non explicite il est vrai, sur la question de communication, indiquait aussi comme la raison déterminante de ma condamnation le prétendu bordereau annoté, sur lequel il fournit des explications circonstanciées.
 
-Enfin, un juge titulaire du conseil de guerre de Rennes, le commandant Merle, a fait une déclaration plus explicite encore. Au docteur Dumas qui se déclarait stupéfait d'une condamnation après de tels débats, le commandant Merle répondit : « Ne vous occupez pas des dépositions. On ne peut pas se faire une conviction avec elles. *Nous avons eu des éléments que vous ne pouvez pas connaître et qui nous ont fixés.* » Le docteur Dumas, lui demandant alors si cet élément n'était pas le bordereau sur papier épais annoté par l'empereur d'Allemagne, dont certains journaux avaient affirmé la communication aux juges, le commandant Merle s'écria : « de ne point parler de cela ». Enfin, le docteur Dumas ayant essayé de faire comprendre au commandant Merle que pareille pièce ne pouvait être qu'un abominable faux, celui-ci lui déclara quelques jours après : « Tout le monde peut être trompé. Si l'on m'a trompé, je ne demande pas mieux, en cas d'enquête, que de le reconnaître. »
+Enfin, un juge titulaire du conseil de guerre de Rennes, le commandant Merle, a fait une déclaration plus explicite encore. Au docteur Dumas qui se déclarait stupéfait d'une condamnation après de tels débats, le commandant Merle répondit : « Ne vous occupez pas des dépositions. On ne peut pas se faire une conviction avec elles. *Nous avons eu des éléments que vous ne pouvez pas connaître et qui nous ont fixés.* » Le docteur Dumas, lui demandant alors si cet élément n'était pas le bordereau sur papier épais annoté par l'empereur d'Allemagne, dont certains journaux avaient affirmé la communication aux juges, le commandant Merle s'écria : « de ne point parler de cela ». Enfin, le docteur Dumas ayant essayé de faire comprendre au commandant Merle que pareille pièce ne pouvait être qu'un abominable faux, celui-ci lui déclara quelques jours après : « Tout le monde peut être trompé.
+de lui démontrer nettement la fausseté de la pièce en
+question.)
+— Certes, et je ne doute pas de votre sincérité.
+Si l'on m'a trompé, je ne demande pas mieux, en cas d'enquête, que de le reconnaître. »
 
 L'aveu de la communication de pièces secrètes à certains juges, soit collectivement, soit individuellement, à titre privé, pendant leurs délibérations ou en dehors de leurs délibérations, ou de l'affirmation, par une voie quelconque, de l'existence et de l'authenticité de documents secrets non versés aux débats et non communiqués à la défense, quoique implicite, ne peut être plus formel, et cet aveu sera forcément renouvelé dans une enquête officielle.
 
@@ -402,7 +419,8 @@ Les documents portés à la tribune, de part et d'autre, n'avaient pas le caract
 
 La lettre du général de Pellieux était déjà connue, dans son essence de viduité, depuis septembre 1899. La fausse lettre de l'empereur d'Allemagne avait fait la risée de tous les bureaux de rédaction depuis 1896.
 
-Seule, la communication secrète de cette fausse lettre au conseil de guerre de Rennes, si elle avait pu être prouvée, aurait menacé de déchaîner une nouvelle tempête judiciaire et politique. Mais cette communication n'est rien moins que certaine jusqu'à présent, et la conversation du commandant Merle, transcrite par le docteur Dumas, ne constitue pas un témoignage décisif, ni même très probant.
+Seule, la communication secrète de cette fausse lettre au
+1e conseil de guerre de Rennes, si elle avait pu être prouvée, aurait menacé de déchaîner une nouvelle tempête judiciaire et politique. Mais cette communication n'est rien moins que certaine jusqu'à présent, et la conversation du commandant Merle, transcrite par le docteur Dumas, ne constitue pas un témoignage décisif, ni même très probant.
 
 Alors?
 

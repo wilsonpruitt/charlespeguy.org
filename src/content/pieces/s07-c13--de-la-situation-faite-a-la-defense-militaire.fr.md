@@ -5,7 +5,7 @@ lang: fr
 title: De la situation faite à la défense militaire
 author: georges-picquart
 isAvertissement: false
-wordCount: 29244
+wordCount: 23455
 ---
 Beni, l'ARN
 
@@ -53,6 +53,7 @@ teurdes cahiers, 8, rue de la Sorbonne, rez-de-chaussée,
 Paris, cinquième arrondissement; on recevra en retour
 220380
 le catalogue analytique sommaire, 1900-1904, de nos
+cinq premières séries.
 CES Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une image en bref, un raccourci,
 une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé A.
@@ -81,8 +82,9 @@ abonnés l'ont reçu à sa date, le premier octobre 1905,
 MN: personne qui s'abonne à la septième série, qui est la à
 Ni série en cours, le reçoit, par le fait même de son abonnement, en téte de la série; nous l'envoyons contre un
 de mandat de un franc à toute personne qui nous en fait
+la demande.
 Pour la sixième série, année ouvrière 1904-1905,et
-: en attendant que paraïsse le catalogue analytique som
+va : en attendant que paraïsse le catalogue analytique som
 Me: maire de nos deuxièmes cinq séries, 1904-1909, on
 peut consulter, — provisoirement, — la petite table
 : analytique très sommaire que nous avons publiée en fin
@@ -117,7 +119,7 @@ parasites, ne peuvent vivre qu'à la condition de
 
 parasiter quelque réalité. S'il n'y avait point de la mon-…
 naie, il n'y aurait point de papier-monnaie. S'il n'y avait
-jamais quelque mine d'or dans la réalité, il n'y aurait
+jamais eu quelque mine d'or dans la réalité, il n'y aurait
 jamais avoir aucune opération financière, même fictive, sur les mines d'or. Une opération financière, même.
 fictive, requiert toujours une certaine couverture, au À
 moins présumée, de réalité.
@@ -140,7 +142,8 @@ interdit jusque-là de combattre en dialecticiens la'
 détestable démagogie hervéiste. Sous l'invocation de.
 Louis de Gonzague nous avons résolu de conduire à son”
 plein achèvement cette septième série comme si de rien
-Les études que l'on lire ont été publiées pour lan
+n'était.
+Les études que l'on va lire ont été publiées pour lan
 première fois dans l'Aurore, à peu près régulièrement
 deux ou trois fois par mois. Trop peu de personnes les
 avaient lues dans l'Aurore. Nous sommes particulière
@@ -162,7 +165,7 @@ Lcrise qui n'a point cessé de nous menacer. Nulle trace,
 
 Mdans ces tout premiers articles, nulle trace de cet affo-
 1 ement qui saisit quelques-uns, mais, il faut dire les
-Mmots, un grand exemple de sagesse et de courage mili-
+Mmots, un grand exemple de sagesse et de courage militaire.
 Cest un grand honneur pour nos cahiers que de
 mpublier ce cahier. Si rien ne casse avant le moment où
 Mnous recommencerons à parler en dialecticiens de ces
@@ -205,14 +208,18 @@ L'émotion n'est pas née seulement des clameurs
 
 poussées par les ennemis de la République. Une appréhension s'est propagée dans les rangs mêmes des républicains, juste au moment où le plus grand sang-froid
 est non seulement nécessaire, mais encore pleinement
-; Portés aux extrêmes, nous avons la mauvaise habitude, en France, de passer avec une facilité incroyable
+justifié. ;
+Portés aux extrêmes, nous avons la mauvaise habitude, en France, de passer avec une facilité incroyable
 de l'excès de confiance à une complète défiance de nos
+forces.
 Notre situation militaire à l'égard de l'Allemagne
 n'est pas faite, cependant, pour motiver de pareilles
+exagérations,
 Moltke l'a dit souvent: « Tout ce que l'argent peut
 donner, l'armée française le possède; pour le reste on a
 le droit de faire des réserves. »
 Les aflirmations du vieux maréchal sont encore
+exactes aujourd'hui.
 Nous possédons un excellent matériel d'artillerie.
 L'arme de notre infanterie est comparable aux meilleurs
 fusils des armées étrangères. Nos approvisionnements
@@ -239,6 +246,7 @@ les troupes coloniales stationnées dans la métropole).
 , L'Allemagne a 23 corps d'armée; la France en a
 Enfin il est probable qu'en temps de guerre la même
 proportion numérique subsisterait entre les deux armées
+mobilisées.
 
 La question du nombre n'a donc rien de particulièrement inquiétant pour nous aujourd'hui. Il est à prévoir
 toutefois qu'elle s'aggravera dans l'avenir.
@@ -268,6 +276,7 @@ belles relations ou le génie de l'intrigue.
 Je n'insisterai pas sur les éléments de trouble que les À
 dissentiments politiques et religieux qui agitent le pays
 apportent dans un milieu où les influences réactionnaires
+dominent.
 Sans aller plus loin dans cet ordre d'idées, je tiens à (
 constater seulement que si, depuis 1870, des efforts À
 sérieux ont été faits pour mettre nos officiers à hauteur
@@ -297,6 +306,8 @@ Depuis 1870, les forces militaires de l'Allemagne se
 
 environ. Mais les institutions en elles-mêmes n'ont guère
 
+fi changé.
+
 Tandis que sur les ruines accumulées par nos désastres
 . nous nous efforcions de construire un édifice nouveau,
 
@@ -321,7 +332,9 @@ Ki: le patriotisme des Chambres françaises, si larges en
 
 matière de crédits militaires, lui a été proposé comme
 
-À On ferait erreur cependant, si l'on concluait de que
+exemple.
+
+À On ferait erreur cependant, si l'on concluait de là que
 le gouvernement ne trouverait pas un concours dévoué
 
 pol auprès des représentants du pays, au cas où l'honneur
@@ -391,12 +404,13 @@ d'après leur ancienneté. Aussi l'avancement à Georges Picquart.
 
 à cienneté est-il de règle, avec cette réserve toutefois que
 l'officier reconnu incapable de passer au grade supérieur Se
-prend sa retraite au moment où arrive son tour de pro-
+prend sa retraite au moment où arrive son tour de promotion.
 Quelques avantages sont réservés aux officiers d'étatmajor, afin de leur permettre d'arriver plus vite aux
 « grades supérieurs, Cette exception est pleinement justi- À
 fiée par la valeur de ce corps d'élite qui est devenu un
 19 modèle pour toutes les armées, depuis que Moltke la à
 sui porté au degré de perfection où il se trouve encore
+aujourd'hui.
 Le corps d'officiers allemands, solide et homogène,
 : comme il nous apparaît, constitue évidemment l'un des à
 éléments de puissance les plus sérieux de l'armée, à
@@ -404,19 +418,22 @@ ne condition qu'il soit en état de remplir en toutes circon
 jé! stances les devoirs qui lui incombent, Mais l'exclusi-
 ; visme qui, dans certains cas, fait sa force, peut en
 revanche, dans d'autres circonstances, être pour lui une
-) Je ne veux pas m'étendre sur les symptômes fâcheux
+cause de faiblesse et de ruine. )
+Je ne veux pas m'étendre sur les symptômes fâcheux
 et sans doute exagérés que quelques romanciers prétendent avoir découverts dans telle ou telle « Petite
 Garnison » et qui tendraient à faire croire que sous
 1 cette belle façade se cachent des germes de décomposi- “4
+tion.
 Maïs, à un autre point de vue, n'avons-nous pas constaté, en 1870, combien les corps allemands les plus;
 -éprouvés par le feu souffraient cruellement du manque
+d'officiers ?
 Cette situation ne menaçait-elle pas de devenir cri- À
 À tique pour certaines de ces unités si la paix ne fût
 intervenue? Et n'est-ce pas pour une armée une cause
 
 à d'infériorité réelle que cette impossibilité de recourir à
 la nation tout entière quand il s'agit de reconstituer des
-éléments essentiels, fauchés lors des premières ren-
+éléments essentiels, fauchés lors des premières rencontres
 L'armée allemande est fort bien organisée pour porter
 ) à l'adversaire, dès le début d'une guerre, des coups
 rapides et terribles. Sa valeur ne peut que diminuer
@@ -432,13 +449,15 @@ nationale, mal armées, mal équipées, dépourvues de
 toute instruction militaire.
 ni Quand on compare notre situation vis-à-vis de l'Allemagne avec ce qu'elle était alors, on a le droit d'attendre
 les événements avec sérénité.
-On aurait croire qu'après la première émotion
+On aurait pu croire qu'après la première émotion
 causée par l'affaire du Maroc, chacun se serait ressaisi.
 On était en droit d'espérer que le sentiment de la
 dignité nationale, soutenu par une appréciation raisonnable de nos forces, mettrait bientôt fin à des manifesII
 
 tations de découragement regrettables toujours, mais
+surtout en un pareil moment.
 C'eût été compter sans l'aveuglement et la passion
+politique.
 La presse réactionnaire continue à nous apporter,
 chaque jour, les nouvelles les plus inquiétantes: Notre
 ; armée est incapable' de résistance; nos forteresses sont
@@ -448,6 +467,7 @@ que beaucoup de réservistes ne marcheraïent point, il;
 nous est impossible de prouver mathématiquement le
 contraire. Tout ce que l'on peut faire c'est de constater
 la faiblesse des arguments qui accompagnent ces
+à fâcheuses prédictions.
 D'autres allégations, en revanche, s'appuient sur des
 données précises. On nous oppose des chiffres. On nous à
 met en présence de faits. Telles, par exemple, les déclarations alarmantes qui ont été citées ici-même, d'après
@@ -477,6 +497,7 @@ rôle de troupes de couverture. Cela veut dire qu'en cas
 de guerre ils sont chargés de protéger, de « couvrir » la
 mobilisation du reste de l'armée, sa concentration par
 voies ferrées et son débarquement à proximité de notre
+frontière.
 
 Pour mettre ces troupes en état de remplir effectivement leur rôle, on ne leur a pas seulement donné l'appui
 
@@ -512,8 +533,9 @@ ne serait moins conforme aux principes en honneur
 frontière sont donc à prévoir, et il dépend beaucoup de
 la vigilance et de l'activité de nos propres troupes de
 Fair, couverture, que ces opérations aboutissent ou non à des À
+résultats appréciables.
 
-à Mais de à craindre une brusque invasion de notre
+à Mais de là à craindre une brusque invasion de notre
 territoire par une armée de 400.000 hommes, il y a
 É L'armée allemande compte, il est vrai, 600.000 À
 hommes, sur le pied de paix, et, dans ces conditions, il à
@@ -522,7 +544,8 @@ poser qu'une bonne partie de ces forces, soit 400.000
 4 hommes, seraient destinées à envahir notre frontière, “4
 non pas en vingt-quatre heures, — la capacité de transport des chemins de fer, même allemands, n'a pas
 
-encore atteint ces proportions, — mais du moins en (
+encore atteint ces proportions, — mais du moins en
+AN quelques jours. (
 La question présente un autre aspect quand on connaît les besoins d'une armée, quand on sait ce qu'il lui
 faut pour entrer en opérations, c'est-à-dire pour se
 1 battre, pour subsister, pour se ravitailler sur un territoire;
@@ -553,7 +576,9 @@ Saarlouis, petite place située très en l'air, à 7 kilomètres -
 seulement de la frontière française, IL voulait que tout
 le mécanisme de la mobilisation se déclanchât à la fois
 et poursuivit ensuite sa marche régulière et prévue sans
+qu'aucune disposition prise hâtivement en
 lharmonie. Il obtint gain de cause et l'événement lui
+donna raison.
 Il n'y à aucune raison de croire qu'entre les deux
 systèmes l'Allemagne préfère aujourd'hui celui qui nous
 a si mal réussi en 1870 et que le général Boulanger avait
@@ -565,6 +590,7 @@ d'ailleurs, suffisantes pour tenir en échec la couverture
 allemande et pour nous permettre d'accomplir en toute
 sécurité nos opérations de mobilisation et de concentration qui, quoi qu'on en ait dit, ne dureraient certainement pas vingt jours, ni même sensiblement plus que À
 les opérations correspondantes allemandes, — à condition, bien entendu, que tout se passe avec calme et
+sang-froid.
 Notre frontière est jalonnée, comme du côté allemand,
 par trois corps d'armée (6°, 20° et 7°).
 Quand bien même nos effectifs seraient descendus à
@@ -628,14 +654,17 @@ lant la neutralité de la Belgique, marchait droit sur à
 6 n'en veux pour preuve que l'émotion causée il y a
 quelques années par la création d'un camp d'instruction
 4 pour le 8° corps prussien à Elsenborn (Malmédy), à deux
+pas de la frontière de Belgique.
 Des esprits inquiets ont cru reconnaître dans cette
 je mesure la préparation d'une base d'invasion, sans se
 Font rendre compte que chaque corps d'armée allemand est
 pourvu d'un camp de cette espèce, et que les environs
 de de Malmédy se prêtent tout particulièrement à une
+pareille installation.
 Il est cependant facile de démontrer que l'Allemagne
 ferait un bien mauvais calcul si elle espérait arriver
 plus rapidement au cœur de la France en violant la
+neutralité de la Belgique.
 La distance de la frontière prusso-belge à Parisest,
 à vol d'oiseau, de 300 kilomètres. Celle de la trouée de
 Lunéville (entre Nancy et les Vosges) à Paris est de
@@ -657,6 +686,7 @@ Mais elle est barrée, dès son origine, par les forts de
 À Liége, construits d'après les dernières idées du général
 Brialmont. Ce sont des massifs énormes de béton de
 ciment, d'où émergent des coupoles cuirassées, tournantes ou à éclipse, garnies de canons de place du plus
+gros calibre.
 En amont de Liége, la place de Namur est organisée
 d'après les mêmes principes.:
 ( Une armée d'invasion allemande pourrait éviter, il est
@@ -758,6 +788,7 @@ il a été augmenté. Par compensation, on a diminué le.
 ; les conscrits tombés au sort: variable suivant les
 armes, cette durée est actuellement de vingt mois seulement dans l'infanterie; mais l'homme n'est définitive-
 (4 ment libéré de ses obligations militaires qu'au bout de
+treize ans.
 En somme l'armée belge est fort éloignée du type de
 la nation armée dont on trouve la réalisation en Suisse.
 é Elle ne se recrute guère que dans le prolétariat. À
@@ -789,6 +820,7 @@ l'Angleterre.
 Belgique à entretenir qu'une armée peu considérable. Il
 présentait l'inconvénient grave de laisser la plus grande
 partie du pays à l'abandon, au moment d'une guerre. Il
+permettait aux grandes puissances militaires voisines
 d'utiliser, sans rencontrer d'obstacles sérieux, la ligne
 … d'invasion classique: Liége, Namur, Charleroi, qui est
 … la route la plus directe entre la Prusse rhénane et la À
@@ -796,6 +828,7 @@ région française de l'Oise.
 É C'est sans doute cette dernière considération qui a
 . décidé la Belgique, en 1888, à entourer Liége et Namur
 - d'une ceinture de forts du type le plus nouveau, et À
+puissamment armés.
 Dès lors la situation s'est trouvée changée sur toute
 la frontière orientale de la Belgique, car ces fortifications
 
@@ -804,7 +837,7 @@ l'Allemagne. Elles contribuent encore à la défense générale du pays.
 : En cas d'invasion allemande, l'armée d'opérations
 , belge peut s'y appuyer pour disputer à l'adversaire la:
 ligne de la Meuse et protéger ainsi la plus grande partie
-; du territoire national. Ce n'est qu'après avoir forcer
+; du territoire national. Ce n'est qu'après avoir vu forcer
 ; ces premiers obstacles qu'elle serait obligée desereplier
 3 sur Anvers.
 Par contre, si l'on imagine une armée envahissant la
@@ -825,10 +858,15 @@ d'augmenter l'effectif de l'armée? A ce sujet les avis
 : sont partagés. Mais il est certain que cette augmentation la Belgique pourrait la réaliser facilement enadoptant le service militaire obligatoire.
 La Suisse, qui a un peu plus de trois millions d'habitants, met sur pied en cas de guerre près de trois cent
 1 mille hommes armés, sans compter le landsturm non
+armé.
 La Belgique, dont la population est double de celle de
 
+16e LA DÉFENSE DE LA BELGIQUE ;
+
 la Suisse, ne peut aligner en cas de guerre qu'une armée
-! En faisant un effort proportionnel à celui des Suisses,
+moitié moins nombreuse, soit cent cinquante mille
+hommes environ. !
+En faisant un effort proportionnel à celui des Suisses,
 les Belges pourraient mettre sur pied de cinq à six cent
 mille hommes. Mais il ne serait pas nécessaire d'aller
 jusque et le service obligatoire appliqué avec plus de TA
@@ -872,7 +910,9 @@ A la métropole. Toutes les unités de l'armée sont sou-
 ê mises à un roulement analogue, excepté les régiments
 de la garde qui, normalement, restent stationnés en
 
-; La plupart des colonies sont en outre défendues par
+Europe. ;
+
+La plupart des colonies sont en outre défendues par
 à des troupes indigènes.
 L'armée régulière compte en chiffres ronds 280,000
 ni hommes sous les drapeaux, plus une réserve de près de
@@ -909,14 +949,17 @@ La yeomanry est une sorte de cavalerie territoriale
 recrutée parmi des propriétaires ruraux et de petits
 fermiers qui, généralement, fournissent eux-mêmes leur
 monture. L'effectif des yeomen est d'environ 28.000
+hommes.
 
 un Georges Picquart FENTE
 Enfin les volontaires, composés d'infanterie, d'artillerie à pied et de troupes spéciales (du génie, des che- à
 mins de fer, etc.) sont au nombre de 250.000, dont!
+seulement pourraient rendre quelques services.
 C'est en somme une espèce de garde nationale au sujet
 ; de laquelle la commission de lord Norfolk n'est pas
 moins sévère qu'à l'égard de la milice, puisqu'elle l'a à
 trouvée hors d'état de faire campagne contre une
+me armée régulière
 A la suite de la guerre du Transvaal, M. Brodrick,
 alors secrétaire d'État à la guerre, avait été frappé des
 difficultés de la mobilisation et, d'une façon générale,
@@ -929,9 +972,11 @@ et ailleurs.
 Les forces régulières devaient fournir les troupes des
 ! trois premiers corps d'armée; les forces auxiliaires
 devaient contribuer à former presque entièrement les
+trois derniers.
 Pour obtenir les fortes réserves nécessaires à la
 mobilisation, M. Brodrick avait en outre réduit de
 le nombre d'années que devaient passer sous les draif peaux les soldats de l'armée régulière engagés pour
+douze ans.
 La faillite complète de ce système a montré claire- à
 ment qu'il est impossible d'avoir une armée à deux fins,
 à la fois coloniale et métropolitaine.
@@ -955,12 +1000,14 @@ susceptibles d'être utilement employés aux colonies. Il
 a même porté à neuf ans le temps que les hommes de
 troupe devront passer, désormais, sous les drapeaux.
 Quant aux six corps d'armée de M. Brodrick, — dont
-. deux n'ont pas même le temps de voir le jour, — ils
+. deux n'ont pas même eu le temps de voir le jour, — ils
 ont été remplacés par des commandements militaires,
 mieux appropriés à la composition actuelle des forces
+britanniques.
 L'armée régulière anglaise est, je le répète, une armée
 essentiellement coloniale. Elle est organisée et recrutée
-— Sans doute en cas de guerre européenne la portion
+en conséquence. —
+Sans doute en cas de guerre européenne la portion
 … employée offensivement comme appoint de forces alliées
 ou pour des opérations spéciales telles qu'une expédition
 
@@ -968,12 +1015,14 @@ dirigée de concert avec la marine contre un port de
 fi. Elle apporterait dans de semblables actions de guerre
 0 les qualités et les défauts inhérents aux armées de
 ÈTRE métier et, en plus, la froide obstination propre aux
+troupes britanniques.
 Mais le rôle d'une si petite armée ne peut être
 4 qu'épisodique au début d'un conflit où s'entrechoque-
 A raient plusieurs grandes puissances militaires. Comme
 l'a dit spirituellement un membre de la Chambre des
 Communes, il y a quelques années, ce ne serait qu'une
 guêpe dans un nid de frelons.:
+La Si l'Angleterre éprouve le besoin de disposer de
 A 4 forces plus considérables, soit pour intervenir efficace
 30 ment sur un échiquier européen, soit simplement pour
 DRE: mieux assurer la défense du Royaume-Uni, il est
@@ -1029,6 +1078,8 @@ Mais alors, que doit être une bataille moderne? Une
 
 en deux ou trois minutes fait couler des flots de
 
+sang?
+
 En aucune façon. Des statistiques officielles, irréfutables, le démontrent. Non seulement une bataille gagnée
 14 ou perdue coûte proportionnellement moins de monde
 : qu'autrefois, mais encore il faut beaucoup plus de temps
@@ -1038,6 +1089,7 @@ A l'époque du grand Frédéric, les forces en présence
 4 perdaient couramment 15, 20, 30 o/o de leur effectif; on
 a l'exemple de pertes prussiennes qui se sont élevéesàa
 0/0. Dans ce temps-là une bataille duraït de quatre à
+six heures, rarement davantage.
 Les batailles napoléoniennes ne furent pas plus san-
 à glantes, mais elles se terminaient moins vite parce que
 les troupes étaient disposées en profondeur et non en
@@ -1092,10 +1144,10 @@ Japonais que 14 oJo de leur effectif et la deuxième
 a tandis que les Russes ont perdu dans la première de
 il ces batailles 11 0/0, dans la deuxième 22, dans la troi-.
 1 sième 28 compris un grand nombre de prisonniers
-14 et d'hommes dispersés). C'est tout le dommage qu'ont
+14 et d'hommes dispersés). C'est là tout le dommage qu'ont
 produire l'entrain japonais et la ténacité russe
 opposés l'un à l'autre dans des combats d'une longueur
-de a Comment expliquer cette anomalie entre l'effet terrible des armes modernes et le résultat pratique ob-
+de a Comment expliquer cette anomalie entre l'effet terrible des armes modernes et le résultat pratique obtenu ?
 FER Quand les fusils portaient efficacement à 2 ou 300mè-
 14 tres; quand les canons ne commençaient à cracher la
 144 mitraille qu'à 4 ou mètres, les troupes marchaient
@@ -1134,7 +1186,7 @@ qu'il occasionne. à
 Dans quelques semaines, les jeunes gens que leur âge (
 appelle à remplir leur devoir militaire seront sous les
 … drapeaux, et plus d'une famille est en train de se demander, anxieuse, vers quels rivages lointains partira
-… l'enfant que le régiment prendre. a
+… l'enfant que le régiment va prendre. a
 Mais, cette année-ci, nos futurs soldats n'auront, pour
 . la plupart, que peu de chemin à faire pour rejoindre
 . leur corps, car M. Berteaux, à l'exemple de son prédécesseur, paraît décidé à s'engager franchement dans la
@@ -1216,7 +1268,7 @@ La rapidité de la mobilisation exige, en effet, impérieusement, que les hommes
 Te il était interdit de les envoyer pour accomplir leur serRON, vice actif.
 "Ge N'est:l pas, au contraire, bien plus naturel que le
 soldat de la réserve revienne autant que possible dans
-Rex la compagnie qui l'a instruit, auprès des chefs qu'il 1 naît et dont il est connu? N'y a-t-il pas une garantie
+Rex la compagnie qui l'a instruit, auprès des chefs qu'il 1 naît et dont il est connu? N'y a-t-il pas là une garantie
 3 indéniable de cohésion? Sans compter qu'accessoirement
 É cette manière de faire permettra de diminuer sans …
 : 14 À inconvénients la durée des exercices qui sont imposés
@@ -1236,6 +1288,7 @@ s'en réjouir et souhaïter que l'administration de la guerre
 persévère dans une voie où elle a semblé trop long- di:
 temps ne s'avancer qu'à regret.
 On a beaucoup médit des grandes manœuvres
+d'automne.
 Pour bien des gens elles ne sont pas autre chose
 qu'un spectacle coûteux, une caricature de la guerre,
 . inventée pour permettre aux grands chefs de parader à
@@ -1318,6 +1371,7 @@ tout le monde des idées! fausses, il vaudrait mieux se
 borner à esquisser les exercices de combat pour reporter
 toute son attention sur les épisodes qui précèdent ou
 suivent les chocs décisifs: marches, cantonnements,
+établissement d'avant-postes,
 déploiements en vue du combat, etc., etc., en un mot
 
 toutes les opérations qui peuvent être exécutées dans «
@@ -1328,7 +1382,8 @@ Cette manière de comprendre la question permettrait ER.
 tout entière dans les limites de la vraisemblance. Elle
 ferait cesser cette comédie trompeuse des batailles figurées, à la réussite de laquelle on sacrifie trop souvent la ge:
 partie vraiment sérieuse et utile des grandes manœu- #4
-; Quant à l'instruction des troupes en vue du combat,
+vres. ;
+Quant à l'instruction des troupes en vue du combat,
 elle doit être donnée sur des champs de tir en terrain
 varié, avec des fusils chargés à balle, avec des canons À
 tirant vraiment des obus, et en présence de cibles
@@ -1347,10 +1402,12 @@ doctoral les fautes qui avaient conduit tant de généraux
 
 sur sa droite; celui-là n'avait pas accordé assez d'attention aux dangers qui menaçaient sa gauche; tel autre, ail
 — qui l'eût cru! — s'était montré assez inepte pour se
+laisser percer en plein centre.
 Quant au vainqueur, sa marche oblique, son ordre
 1 échelonné ou son mouvement tournant avaient produit
 . un effet décisif. C'est avec une désinvolture parfaite je
 : qu'en un tour de main il avait coupé et enveloppé l'armée ennemie, ni plus ni moins que s'il s'était agi d'une
+simple galette.
 Tout cela donnait à nos jeunes imaginations l'impression que la guerre est une sorte de jeu dont les soldats
 sont les pions, et où il suffit, pour gagner, d'observer
 certaines règles, d'une rigueur mathématique.
@@ -1360,6 +1417,7 @@ tactique et la stratégie. Sa tâche, plus modeste, consistait à nous inculquer
 À coutumière, — par quel subterfuge, je n'en sais plus?
 rien, — et alors il nous entretenait longuement des
 forces morales sans lesquelles, disait-il, tout n'est que
+vanité.
 D'ailleurs, on l'écoutait peu; on le tournait généralement en ridicule; on le traitait de prêcheur. C'était lui
 pourtant qui disait vrai et ceux d'entre nous dans l'es- à
 prit desquels il a déposé la graine qui germa plus tard
@@ -1375,6 +1433,7 @@ cherché à le réduire à cet état, dans certaines armées
 de métier. C'est un être fait de chair et de sang, qui,
 
 dans le cours d'une campagne, est appelé à souffrir
+journellement de la faim, de la soif, de la fatigue, de la
 
 maladie, et que la crise de la bataille met en lutte avec
 
@@ -1385,6 +1444,8 @@ peur des coups, ne suffisent pas pour l'élever au-dessus
 de ces misères, pour lui permettre de les traverser sans
 défaillance. Il n'y a de salut que dans un sentiment
 profond du devoir, dans un esprit de solidarité, de dévouement et d'abnégation poussé jusqu'à ses dernières
+
+limites.
 
 De semblables qualités se trouvent en germe dans la
 plupart des individus, maïs elles ne peuvent atteindre
@@ -1423,7 +1484,8 @@ que leurs chefs sont habitués à leur parler, c'est la nature des sentiments qu
 . Comme document intéressant à ce sujet, nous avons:
 les ordres du général Oku, dont un exemplaire, tombé
 entre les mains des Russes, a été publié récemment. En
-.« Le secret de la victoire réside dans le courage,:
+voici quelques extraits : .«
+Le secret de la victoire réside dans le courage,:
 l'énergie, l'entrain, l'endurance dont les troupes font
 preuve en cherchant à atteindre, à tout prix, le but qui
 leur est assigné.
@@ -1441,7 +1503,7 @@ sont les bonnes relations, résultat d'une confiance mutuelle, qui doivent exist
 le bien du service, le bien général. » à
 Un autre passage dénote une singulière préoccu- à
 pation de faire toujours mieux sans se laisser distraire
-ni par les soucis et les fatigues de la vie en cam-
+ni par les soucis et les fatigues de la vie en campagne :
 À « Comme la guerre durera longtemps encore, il faut
 È que notre armée reste forte à tous les points de vue. À
 DU Les jeunes officiers devront travailler à perfectionner
@@ -1450,6 +1512,7 @@ me aucune occasion d'améliorer l'instruction des réser-
 Ta Et enfin, pour conclure, cette phrase typique: À
 ne « Des soldats qui ne pensent qu'à eux et ne pensent
 Bts pas aux autres ne savent pas ce que c'est que la
+guerre. »
 Remarquez combien, tout en s'inspirant d'idéesélevées,
 le général japonais sait rester pratique. Il n'oublie pas
 qu'il parle à des hommes et il tient compte d'un sentii ment très humain quand il fait observer que marcher
@@ -1491,7 +1554,7 @@ préparer qu'avec une autorisation formelle du Parle- Et
 mentet le concours de l'opinion publique, ce n'est jamais
 
 1 nous qui choisirons l'heure. »
-DK: Nous devons donc être en mesure de supporter le
+DK: Nous devons donc être en mesure de supporter le 1e
 choc d'un moment à l'autre. Nous devons être prêts.
 Le sommes-nous?: UNIS
 
@@ -1503,10 +1566,12 @@ contiennent à tout moment de l'année trop d'hommes
 insuffisamment instruits. Une pareille situation lui paraît
 d'autant plus inquiétante qu' « en Allemagne les troupes
 de couverture ont toujours leurs effectifs de guerre au
+complet
 
 Nos ouvrages fortifiés sont-ils du moins assez bien
 protégés, assez puissamment armés, pour fournir des
 points d'appui sérieux à nos faibles bataillons de couverture et pour arrêter l'ennemi pendant que le reste de
+se mobilise ?
 
 M. de Lanessan ne le croit pas davantage.:
 
@@ -1525,12 +1590,13 @@ foudroyante les masses allèmandes pourraient envahir
 notre territoire tandis que les armées françaises seraient
 non seulement incapables de prendre l'offensive, mais;
 encore hors d'état de s'opposer en temps utile à cette
+formidable poussée.
 
 Si la situation était telle que la dépeint M. de Lanessan, nous aurions le droit de nous montrer justement
 alarmés. Nous aurions le droit de demander des comptes
 sévères à un État-Major qui, au bout de trente-cinq ans,
 
-n'a pas faire un meilleur usage des ressources mises
+n'a pas su faire un meilleur usage des ressources mises
 
 à sa disposition avec une bonne volonté dont l'adminis-
 
@@ -1544,7 +1610,9 @@ Mais ce tableau répond-il bien à la réalité?
 aujourd'hui par les deux premiers articles de M. de
 É Lanessan, et en réservant le troisième pour une étude
 
-! M. de Lanessan dit qu'une guerre peut surgir à l'improviste. En cela il a parfaitement raison. C'est même
+prochaine. !
+
+M. de Lanessan dit qu'une guerre peut surgir à l'improviste. En cela il a parfaitement raison. C'est même
 
 pour parer à cette éventualité qu'en France comme en
 Allemagne il existe des forteresses et des troupes de
@@ -1570,7 +1638,8 @@ dernier chiffre me paraît contestable. A supposer qu'il
 
 füt vrai, la situation par rapport aux effectifs allemands
 ne serait pas particulièrement défavorable, puisque la
-. 5 officiers et 160 hommes (et non 250). Nous possédons
+compagnie allemande renforcée compte en chiffres ronds .
+5 officiers et 160 hommes (et non 250). Nous possédons
 du reste sur les Allemands quelques avantages à d'au-:
 tres points de vue. C'est ainsi que nos bataillons de
 chasseurs sont à 6 compagnies, tandis que tous les bataillons d'infanterie allemands, chasseurs ou lignards,
@@ -1596,7 +1665,7 @@ M. de Lanessan dit qu'avec le service de trois ans
 nous avions les 2/3 des hommes de chaque compagnie
 pourvus d'une instruction suflisante à un moment quel-
 
-1 conque de l'année. Avec le service de deux ans, nous
+1 conque de l'année. Avec le service de deux ans, nous nu
 4 n'en aurons plus que la moitié. Si la France, ajoute-t-il, De
 était attaquée à l'époque de l'incorporation des recrues,
 4 dans une compagnie de 130 hommes, 65 soldats auraient
@@ -1606,7 +1675,8 @@ pourvus d'une instruction suflisante à un moment quel-
 ; 1 absolument analogue, et cela depuis 1893, date à la-
 0 quelle le service de deux ans a été adopté en Allese magne! Remarquons, en outre, que depuis cette année0 les recrues françaises et allemandes sont incorporées
 14 à la même époque, au commencement d'octobre. L'inKa struction de ces hommes se poursuit donc parallèlement.
-« —-on ne saurait s'en prendre aux défauts d'organisake tion invoqués par M. de Lanessan. )
+S'il y a infériorité de notre côté, — et je ne le crois pas, «
+—-on ne saurait s'en prendre aux défauts d'organisake tion invoqués par M. de Lanessan. )
 Je passe à la question de nos forteresses.
 M. de Lanessan dit que l'Allemagne possède plus de
 150 pièces (obusiers de 150 millimètres et mortiers de
@@ -1645,13 +1715,14 @@ ne serait pas précisément commode en présence de nos
 calibres supérieurs (canon de 155 et mortiers de 270),
 sur un terrain admirablement connu et repéré par la
 
-M. de Lanessan dit enfin que l'artillerie lourde d'armée nous fait entièrement défaut. C'est une grave
+M. de Lanessan dit enfin que l'artillerie lourde d'armée nous fait entièrement défaut. C'est là une grave
 erreur. M. le général Langlois, dans l'article que je
 viens de citer, affirme formellement le contraire: nous
 
 possédons depuis 1898 une artillerie de gros calibre
+attelée.
 
-M. de Lanessan, qui est député de Lyon, a pourtant voir circuler plus d'une fois dans cette ville de gros
+M. de Lanessan, qui est député de Lyon, a dû pourtant voir circuler plus d'une fois dans cette ville de gros
 canons traînés par un fort attelage et escortés d'un
 détachement du 16° bataillon de forteresse. Eh bien ces
 
@@ -1669,7 +1740,7 @@ Je remets à un numéro prochain l'étude du troisième
 
 article de M. de Lanessan.
 
-Il est probable que d'ici l'honorable député nous
+Il est probable que d'ici là l'honorable député nous
 aura indiqué le remède qu'il propose d'apporter à la
 situation telle qu'elle lui apparaît. Mais sa conclusion
 
@@ -1681,6 +1752,7 @@ deux ans et qu'il déposa à cette occasion un contre-
 ; projet dont l'économie consistait: 1° dans l'adoption du
 service de dix-huit mois; 2 dans la création de
 60.000 rengagés destinés à donner du corps à notre
+jeune armée.
 
 Je ne serais donc pas surpris si M. de Lanessan proposait d'appliquer son système de rengagés au renforcement des troupes de couverture, à la création d'une
 armée de premier choc, pas plus que je ne m''étonnerais
@@ -1695,10 +1767,11 @@ prouver l'existence du mal par des arguments plus
 Le troisième article que M. de Lanessan consacre,:
 dans le Matin, à l'étude de notre défensesnationale,
 précise l'importance des dangers qui, d'après l'auteur,
-menaceraient la France en cas de guerre avec nos voi-
-; « L'Allemagne est prête à attaquer.
+menaceraient la France en cas de guerre avec nos voisins de l'Est: ; «
+L'Allemagne est prête à attaquer.
 1 « Nos moyens de résistance sont inférieurs.
 ou « Il nous faut douze jours pour rassembler nos
+troupes.
 2 « Il faut vingt-quatre heures aux Allemands.;
 « Même pour la défensive, nos voisins sont mieux:
 organisés que nous. »
@@ -1710,10 +1783,10 @@ vit L'Allemagne est prête à attaquer, dit M. de Lanessan: (il
 ‘ni « L'État-Major allemand peut en vingt-quatre heures
 masser sur un point quelconque et à deux pas de notre;
 
-territoire, 110.000 fusils, 10.000 sabres et 888 pièces d'ar-
+territoire, 110.000 fusils, 10.000 sabres et 888 pièces d'artillerie.
 
 A. Cette concentration est, en effet, admissible, maté- à
-riellement, à condition que l'on ne chicane pas trop:
+riellement, à condition que l'on ne chicane pas trop: su ii
 
 la brièveté du délai. Mais dans quelle mauvaise passe #4)
 s'engagerait l'État-Major allemand s'il agissait ainsi!
@@ -1727,10 +1800,12 @@ fort difficile de mettre plus tard sur le pied de guerre,
 Que ferait cette masse de 130.000 combattants sans
 ! trains, sans échelons de munitions, sans les compléments
 et les rechanges de toute sorte que seule fournit une
+mobilisation générale ?
 Elle serait réduite à la défensive. Elle se trouverait
 À identiquement dans le même état que nos corps d'ar-
 À mée jetés étourdiment à la frontière au début de la;
-( Ne l'oublions pas: les troupes de couverture sont
+guerre de 1870. (
+Ne l'oublions pas: les troupes de couverture sont
 susceptibles de fournir une certaine résistance et d'exécuter de petites opérations de guerre dans un rayon
 restreint, parce qu'elles ont un effectif renforcé et
 à qu'elles peuvent se ravitailler dans les dépôts et les
@@ -1756,6 +1831,7 @@ Une petite remarque en passant. Si M. de Lanessan
 refaisait le calcul de nos forces de cavalerie disponibles
 à la frontière dans les vingt-quatre heures, il arriverait
 certainement à un chiffre presque double de celui qu'il
+indique.
 
 Mais M. de Lanessan ne croit pas seulement que les
 Allemands sont en état de masser 120.000 hommes à la
@@ -1764,7 +1840,9 @@ procédé qui leur permettrait de concentrer leurs troupes
 de manière à pouvoir déboucher avec toutes leurs
 forces dans ce même délai de vingt-quatre heures.
 
-« Grâce au recrutement régional, il ne faut pas plus
+Je cite textuellement : «
+
+Grâce au recrutement régional, il ne faut pas plus
 de deux jours aux corps d'armée allemands pour incorporer leurs réservistes. Cinq jours plus tard, leur armée
 de campagne peut être rendue et constituée sur le lieu
 de rassemblement, prête à prendre l'offensive. Et il est
@@ -1789,7 +1867,7 @@ avec une résignation semblable à celle dont M. de.
 
 Lanessan nous juge capables.
 
-Mais nous n'en sommes pas heureusement!
+Mais nous n'en sommes pas là heureusement!
 
 Et comme chaque jour qui suit l'ordre de mobilisation
 amène de nouvelles forces sur le terrain, les Allemands,
@@ -1808,7 +1886,7 @@ marine a pensé sans doute aux troupes coloniales qu'il
 a vues dans nos ports de guerre et qui, en effet, se
 
 mobilisent avec des réservistes venus de points du
-territoire parfois éloignés. Mais il n'en pas de même
+territoire parfois éloignés. Mais il n'en va pas de même
 avec les troupes de terre; celles-ci reçoivent leurs
 compléments des communes les plus voisines. Il n'est
 
@@ -1828,13 +1906,14 @@ envoient un bon nombre dans l'intérieur, tandis que de
 \êE renforcer les corps et les places de première ligne.
 ne C'est une raison de plus pour repousser avec énergie
 À cette double affirmation, si nettement énoncée par M. de
+À Lanessan :
 Il nous faut douze jours pour rassembler nos troupes.
 ‘ri Il faut vingt-quatre heures aux Allemands. »
 . M. de Lanessan trouve que nos places sont à la a
 merci de l'artillerie allemande. Par contre, après avoir
 énuméré les places allemandes, il les trouve inexpugnables, « parce que nous n'avons aucune pièce (1
 d'artillerie lourde de campagne ». NE
-HEuT J'ai déjà l'occasion de dire que l'honorable député
+HEuT J'ai déjà eu l'occasion de dire que l'honorable député
 fait erreur: nous possédons une artillerie lourde d'ar-
 à mée et une artillerie lourde de corps d'armée.
 RES Ce matériel serait d'ailleurs insuffisant pour venir
@@ -1932,9 +2011,11 @@ En voici un autre:
 ï efficace, la sécurité des voies ferrées exploitées en
 
 pays hostile. Le procédé consistait tout simplement à
-faire voyager, sur les locomotives, des habitants no-
+bu faire voyager, sur les locomotives, des habitants no-
 
 à tables, afin qu'ils fussent les premières victimes d'un
+
+accident éventuel.
 
 M. Mais ceci est mieux:
 
@@ -1951,6 +2032,7 @@ auteurs, de toutes les nations, sont d'accord pour
 condamner de semblables procédés. Néanmoïns on ne
 à pourra pas toujours s'en dispenser; on les emploiera À
 sans doute à regret, mais les exigences de la guerre
+forceront souvent d'y avoir recours. »
 Le livre n'indique pas les violences que l'on mettra
 en œuvre pour obliger à des actes de trahison vis-à-vis
 228 de leurs compatriotes les non-belligérants, c'est-à-dire
@@ -1961,12 +2043,14 @@ mais il est facile de concevoir qu'à cette besogne
 inavouable ne peuvent satisfaire que des moyens plus
 inavouables encore.
 
+LES CONTRADICTION ;
+
 Cependant vous auriez tort de vous indigner: tout
 2 cela, avec bien autre chose encore, est non seulement à
 admissible, mais louable, car, — je continue à citer tex-
 . tuellement: « Certaines rigueurs sont inhérentes à la.
 guerre et c'est dans l'emploi impitoyable des violences
-nécessaires que réside souvent la seule et vraie huma-
+nécessaires que réside souvent la seule et vraie humanité, »
 Par contre, ce qui est impardonnable, aux yeux du
 Grand État-Major, ce qui est un véritable retour à la
 sauvagerie des premiers âges, c'est d'employer à la
@@ -2012,12 +2096,14 @@ C'est un des officiers les plus en vue de l'armée allek mande, le général von
 non seulement l'état-major, mais encore tout le système
 militaire de la Turquie et, à l'issue de la guerre grécoturque de 1897, il a publié un récit de la campagne,
 dans lequel il constate avec amour les progrès de ses
+élèves.
 Mais il y a plus. Toute une pléiade d'officiers ottomans sont venus perfectionner leur instruction dans l'armée prussienne. Ils ont fait des stages dans les régile ments et y ont exercé un commandement effectif, — ce
-qui par parenthèse a cruellement afiliger l'âme chrétienne des soldats allemands placés sous leurs ordres.
+qui par parenthèse a dû cruellement afiliger l'âme chrétienne des soldats allemands placés sous leurs ordres.
 L'un d'entre eux, Pertev Bey, ayant servi auprès du
 
 comte de Haeseler, alors commandant du 16° corps
 d'armée à Metz, a même écrit sur son ancien chef un
+livre fort intéressant, fort attrayant, plein d'aperçus
 ingénieux et dans lequel ïil reconnaît au vieux
 général les solides vertus qui distinguent un bon musulman! -
 
@@ -2067,7 +2153,7 @@ légèrement au choc revient en avant et replace le canon
 
 ! exactement dans la position qu'il avait d'abord. À
 
-À Sans être artilleur, il suffit d'avoir tirer les anciens
+À Sans être artilleur, il suffit d'avoir vu tirer les anciens
 
 canons, d'avoir observé le saut formidable qu'ils faisaient en arrière quand le coup partait, et d'avoir
 
@@ -2087,6 +2173,7 @@ conséquent avec autant de sûreté que de rapidité. Aussi,
 je grâce à ce perfectionnement et à quelques autres qu'il
 
 est inutile de mentionner ici, notre canon tire-t-il normalement, par minute, vingt coups parfaitement ajustés. On peut même aller un peu plus vite en cas de
+besoin.
 
 Le canon de campagne allemand est d'un calibre;
 
@@ -2095,6 +2182,8 @@ voisin du nôtre, — 77 millimètres. Mais le recul n'y est
 pas supprimé; il est seulement atténué; par suite, la
 
 1 pièce ne peut tirer que huit coups par minute, au
+
+NE maximum,
 
 Les Allemands ont adopté ce matériel un peu hâtive-;
 
@@ -2117,6 +2206,7 @@ les Allemands diminuent la dépense, mais ils gagnent
 aussi du temps, et l'on peut s'attendre à voir prochainement toutes leurs batteries munies de cette pièce per- À
 fectionnée. Ce jour-là, ils n'auront pas seulement rattrapé l'avance que nous avions sur eux au point de vue
 de l'artillerie: ils nous auront dépassés de beaucoup, et
+voici pourquoi : à
 Quand notre nouveau matériel a été mis en service,
 on a réduit de six à quatre le nombre des pièces qui
 composent une batterie d'artillerie de campagne, et l'on
@@ -2133,6 +2223,7 @@ pendant le tir. Mais il est fortement discutable, d'autre
 part, et je ne sache pas que l'on aït jamais songé,
 par exemple, à réduire le nombre des tireurs d'infanterie lorsqu'ont paru les armes à répétition, sous
 prétexte qu'un nouveau fusil en valait deux ou trois:
+anciens.
 Quoi qu'il en soit, les Allemands ne paraissent aucunement disposés à diminuer le nombre des pièces de:
 leurs batteries, et comme ils mettent en ligne autant de
 batteries que nous, à peu de chose près, nous allons
@@ -2151,7 +2242,7 @@ de prétexte pour encombrer nos batteries de campagne
 avec des pièces de gros calibre, comme on l'a demandé
 récemment. Les obusiers de campagne, lançant de fortes
 charges de mélinite, peuvent avoir leur utilité dans
-certains cas, quand il s'agit de battre des ouvrages solidement armés et fortiliés, et des obstacles très résistants. Mais c'est un rôle exceptionnel, auquel il ne
+certains cas, quand il s'agit de battre des ouvrages solidement armés et fortiliés, et des obstacles très résistants. Mais c'est là un rôle exceptionnel, auquel il ne
 
 faut pas sacrifier l'essentiel, c'est-à-dire la pièce légère,
 larme de bataille. On ne tire pas les perdreaux à
@@ -2163,13 +2254,14 @@ s'y résigner. Les convois de munitions devront être prévus en conséquence, e
 chevaux pour traîner tant de voitures, ce sera le cas
 d'étudier l'emploi de la traction automobile, du moins
 pour les échelons les plus éloignés du champ de bataille.
+Lundi premier janvier 1906
 Dans quelques semaines, dans quelques jours peutêtre, paraîtront les tableaux d'avancement des officiers
 de l'armée française pour 1906; tableaux « impatiemment attendus suivant l'expression consacrée; source
 de joie pour quelques-uns, cause de dépit et de découragement pour le plus grand nombre, car si la foule est
 grande, de ceux qui prétendent y figurer, le chiffre des
 élus est relativement modeste.
 Cependant, l'année qui s'ouvre sera bonne pour les
-candidats. Depuis longtemps on n'avait pas en
+candidats. Depuis longtemps on n'avait pas eu en
 perspective un pareil remue-ménage dans les hauts
 grades. Une vingtaine de généraux de division à nommer, une soixantaine de généraux de brigade, plus de
 
@@ -2181,11 +2273,11 @@ ment escomptés et notés au passage par les aspirants Fe.
 aux étoiles ou à la graine d'épinards.
 Le ministre de la guerre aura donc à remplir, cette
 fois, une tâche particulièrement délicate. Selon que ses
-SE choix seront mauvais ou bons, la tête de l'armée se:
+SE choix seront mauvais ou bons, la tête de l'armée va se:
 a trouver, et pour longtemps, encombrée de non-valeurs
 _ou peuplée par l'élite du corps d'officiers.
-La responsabilité est grande; elle est même redou-
-Le ministre est-il, du moins, suffisamment armé pour
+La responsabilité est grande; elle est même redoutable.
+Lu Le ministre est-il, du moins, suffisamment armé pour
 pouvoir agir au mieux des intérêts qui lui sont confiés? a
 Si l'on en juge d'après la multiplicité et la diversité
 des décrets, règlements, instructions et circulaires de
@@ -2200,12 +2292,12 @@ pleinement de tous les droits que la loi lui confère, Une
 année, système est orienté de manière à tenir le plus
 grand compte de l'ancienneté de service des officiers;
 ‘une autre année, on parle de rajeunir lés cadres et l'on À
-chercher des candidats parmi des gens qui ne
+va chercher des candidats parmi des gens qui ne
 comptent que quelques années de grade.
 Le travail qui s'effectue dans le mystère du cabinet
 ministériél n'est pas moins fécond en variations de
 
-principe, que celui qui s'élabore sous les yeux du
+principe, que celui qui s'élabore sous les yeux du 11e
 public. Tel ministre éprouve une répugnance marquée
 à laisser avancer les officiers qui ne sortent pas des
 grandes écoles. Tel autre, au contraire, dans sa hâte à #4
@@ -2218,6 +2310,7 @@ réunit ses brigadiers; le général en chef réunit ses divi- à À
 sionnaires, et de ces conférences successives sort, dans à
 chaque corps d'armée, un tableau des officiers proposés
 pour le grade supérieur, classés suivant l'ordre de préférence définitivement arrêté par le commandant de
+corps.
 Les propositions pour le grade de colonel et au-dessus
 vont, en outre, aux généraux inspecteurs de corps à
 d'armée qui réduisent chacun en un tableau unique,
@@ -2250,6 +2343,7 @@ en est d'autres qui, inconsciemment ou non, se laissent
 ; entraîner par des motifs différents et chez qui l'esprit
 de coterie, les relations personnelles ou mondaines
 jouent un rôle décisif. D'ailleurs, l'exemple vient de
+haut.
 Ne voyons-nous pas des officiers attachés à maison
 militaire du président de la République décrocher jusqu'à trois grades en cinq ans (sans compter les décora4 tions), et l'Élysée n'est-il pas devenu la véritable pépinière du haut commandement?
 Ne voyons-nous pas la plupart des ministres de la
@@ -2260,9 +2354,10 @@ pendant quelques mois, — sans préjudice des faveurs
 De pareils errements sont contagieux. Aussi,
 M. Étienne ne devra-t-il pas s'étonner si les états de
 proposition qu'on lui soumet sont encombrés d'ofliciers
-d'ordonnance, de membres des « grandes familles militaires et de « postards transformés pour la circon-
+d'ordonnance, de membres des « grandes familles militaires et de « postards transformés pour la circonstance en loyaux républicains. ?
 
-? Mais quelle que soit sa bonne volonté, il restera
+Mais quelle que soit sa bonne volonté, il restera
+désarmé, faute d'éléments d'appréciation suffisamment
 précis et sûrs. Il pourra peut-être écarter quelques choix
 scandaleux, réparer quelques injustices trop criantes. Il?
 sera hors d'état d'empêcher que l'œuvre, dans son
@@ -2293,6 +2388,7 @@ de faire passer indûment sur le dos de ses camarades
 un oflicier qui sert dans un régiment, il éprouve naturellement moins de gêne pour favoriser son officier
 d'ordonnance ou d'autres individualités isolées telles
 que des gens attachés à des services spéciaux ou à des
+états-majors.
 Aussi les tableaux d'avancement pour 1906 présentent-ils les particularités suivantes.
 L'ancienneté de service a une grande influence sur le
 choix exercé dans les régiments. On voit même reparaître sur les tableaux approuvés par M. Étienne une
@@ -2321,7 +2417,7 @@ ont toujours conclu, invariablement, à la victoire de
 Kouropatkine. Ce « flair d'artilleur » ne pouvait manquer
 d'être récompensé d'une manière éclatante.
 Quoi qu'il en soit, la préférence donnée aux « embusqués » sur les officiers de iroupe est, ici, évidente, et
-j'en pourrais citer d'autres exemples, nombreux et pro-
+j'en pourrais citer d'autres exemples, nombreux et probants.
 De pareïls symptômes sont inquiétants. Sacrifier des
 gens attachés à un labeur qui constitue le métier militaire par excellence.et d'autre part favoriser outre mesure
 des officiers employés au service personnel d'un chef
@@ -2344,14 +2440,15 @@ abus s'il prodigue de son côté les faveurs les plus ex-
 : 4} traordinaires à ses collaborateurs d'un moment, — à
 des collaborateurs dont, par surcroît, l'armée sait fort
 è bien qu'ils sont loin d'être choisis tous pour des raisons
-; Les chiffres que je vais citer paraîtront incroyables.
+d'ordre militaire? ;
+Les chiffres que je vais citer paraîtront incroyables.
 Ils sont rigoureusement exacts. Chacun peut les vérifier;
 en consultant les publications officielles.
 
 Le cabinet militaire de M. Étienne compte, en plus du
 général chef de cabinet, dix-huit officiers de l'armée, du
 grade de lieutenant à celui de lieutenant-colonel. Sur
-VAE ces dix-huit officiers, neuf faisaient déjà partie du ca-
+VAE ces dix-huit officiers, neuf faisaient déjà partie du cabinet précédent.
 {5 Or, deux mois à peine se sont écoulés depuis la démission de M. Berteaux, et déjà seize de ces officiers À
 ont récolté, qui une croix, qui un avancement, qui une
 : inscription au tableau, les uns à la suite du « testament » du ministre sortant, les autres par don de
@@ -2409,7 +2506,7 @@ et deux ans en qualité de commandants avant d'être
 promus lieutenants-colonels. Dans le même ordre
 d'idées, un colonel d'infanterie ou de cavalerie doit
 JE avoir commandé un régiment pendant deux ans avant
-d'obtenir les étoiles de général. C'est une mesure fort
+d'obtenir les étoiles de général. C'est là une mesure fort
 sage; le contact avec le rang est indispensable pour
 rendre à l'officier l'habitude du commandement, après
 quelques années passées dans les bureaux.;
@@ -2443,8 +2540,10 @@ milieu spécial, constituaient un monde fermé, s'organisant avec ses propres re
 effectifs, au moment d'une mobilisation, elles ne recouraient pas à l'ensemble de la nation, comme cela
 se passe aujourd'hui. Elles ne disposaient que de
 réserves relativement peu nombreuses, composées de
+soldats en congé.
 Il était donc indispensable que ces armées fussent
 dotées en tout temps des services administratifs et sanitaires qui leur étaient nécessaires le jour d'une entrée en
+campagne : trains, infirmiers, boulangers, etc.
 Pareïllement il fallait que les corps eussent à leur disposition, d'une manière permanente, des tailleurs, des
 bottiers, des selliers, des bourreliers ou autres ouvriers
 , du même genre.
@@ -2471,6 +2570,7 @@ facile de trouver les spécialités dont on a besoin pour À
 assurer la vie matérielle des troupes de campagne.
 Mais les anciennes habitudes n'en subsistèrent pas
 moins, entretenues par la routine, par l'esprit de particularisme, par l'attrait de la commodité et des avantages matériels que cette situation procurait aux
+cadres.
 On assista même au développement d'abus nouveaux.
 C'est ainsi que les officiers virent reconnaître légalement un droit qui leur était formellement dénié par les
 anciens règlements: celui d'employer des soldats pour
@@ -2515,6 +2615,7 @@ On peut y comprendre, par exemple, dans les régiments
 à d'infanterie, les bicyclistes, les conducteurs de voitures,
 
 les hommes chargés de soigner les chevaux des officiers
+montés.
 
 Mais il est inadmissible que chaque officier ait à sa
 disposition comme domestique un soldat-ordonnance
@@ -2545,6 +2646,7 @@ civile ou par des hommes inaptes au service armé et
 classés dans les services auxiliaires, — car la loi prévoit
 l'incorporation des soldats de cette catégorie dès le
 temps de paix, ce qui est, d'ailleurs, une mesure
+discutable.
 
 Dans le même ordre d'idées nos services accessoires:
 trains, troupes d'administration, sections d'infirmiers et
@@ -2565,6 +2667,7 @@ de Paris, plus de 500 hommes se relaient toutes les
 vingt-quatre heures pour accomplir un fastidieux et
 inutile service de garde? Sans compter, bien entendu,
 les troupes déléguées aux obsèques, aux réceptions
+solennelles, etc., etc.
 
 Enfin il serait indispensable de remettre en honneur
 comme elles le méritent, les fonctions de l'officier de
@@ -2594,7 +2697,7 @@ accomplir, dans les régiments, le temps de service
 L'épreuve ne durera qu'un an pour ces privilégiés.
 Tandis que le commun des mortels est tenu de passer
 deux ans à la caserne, eux ne paraîtront une seconde À
-fois dans la troupe qu'avec l'épaulette d'or ou d'ar-
+fois dans la troupe qu'avec l'épaulette d'or ou d'argent.
 Cependant l'innovation n'est pas du goût de tout le
 monde. Il existe une catégorie de Français qui veulent
 bien être officiers, mais pour qui le métier de soldat
@@ -2602,6 +2705,7 @@ reste sans charmes. Rien n'illustre mieux cet état
 d'esprit que l'histoire incroyable, et pourtant authentique, de ce rejeton d'une très noble famille qui ayant
 échoué à Saint-Cyr, il y a quelques années, préféra:
 déserter plutôt que de servir son pays comme simple
+troupier.
 Ce jeune homme avait évidemment des traditions
 militaires incompatibles avec le régime d'une démocra-
 ï tie. Mais il ne faudrait pas croire que sa mentalité fût
@@ -2614,7 +2718,8 @@ dans nos grandes écoles militaires?
 On eût été, d'ailleurs, plus près de la vérité en disant
 que, dans ces conditions, l'épaulette attirerait moins
 d'amateurs du genre de ce réfractaire titré dont je viens
-de citer l'exemple, et il n'y a rien qui doive nous;
+de citer l'exemple, et il n'y a rien là qui doive nous;
+au contraire!
 Quoi qu'il en soit, aucun candidat au grade d'officier
 ne pourra se dispenser désormais d'aller faire ses premières armes au régiment. Mais on connaîtrait mal la
 ténacité de l'homme attaché à ses privilèges si l'on
@@ -2633,6 +2738,7 @@ Ils mèneront une vie complètement séparée, moralement
 et matériellement, de celle des autres soldats. Comme
 6 autrefois les volontaires d'un an, ils auront sans doute
 à leur service des ordonnances, et vivront en mess, à la
+cantine !
 Il n'est pas besoin d'insister beaucoup pour démontrer
 qu'une pareïlle manière d'envisager la question serait
 complètement opposée à l'esprit de la loi. Rien ne ferait
@@ -2644,7 +2750,7 @@ officiers à partager pendant quelques mois l'existence
 4 de la troupe, c'est qu'il s'est plu à exercer sur eux;
 une puérile brimade, c'est qu'il a obéi à je ne sais
 1 quel sentiment de jalousie égalitaire, mesquin et ran-
-à Ce sont de bien misérables chicanes. Comme s'il
+à Ce sont là de bien misérables chicanes. Comme s'il
 7 n'était pas nécessaire, indispensable, que celui qui
 1 assume la lourde responsabilité d'instruire et, le cas
 ; échéant, de mener au feu les défenseurs de notre indé-
@@ -2654,16 +2760,20 @@ quel est le langage qu'il comprend, par quels moyens
 on peut gagner sa confiance, éveiller et cultiver en lui
 cet esprit de dévouement et de sacrifice, sans lequel une;
 armée n'est qu'un troupeau voué aux paniques et aux
+défaites !
 Aujourd'hui encore, quand un jeune homme, sorti
 des grandes écoles, arrive au régiment, investi de cette
 ; autorité redoutable, qui est celle de l'officier sur le
 soldat, il tombe dans un milieu dont il a certes beaucoup entendu parler, mais qui, pratiquement, lui est
+complètement étranger.
+Les inconvénients de ce manque de préparation ne
 À tardent pas à se faire sentir. Ce nouveau venu, généralement gonflé d'une science fraîchement acquise, — et
 4 souvent bien creuse, — effarouche les hommes de troupe
 plutôt qu'il ne les conquiert, et les sous-officiers rompus
 au métier, qui observent en sa présence un respect de
 commande, ne se gênent pas pour prendre leur revanche
 derrière son dos en riant de son inexpérience et de ses
+inévitables maladresses.
 Certaines natures, bien douées, savent vaincre ces
 
 premières difficultés. L'instinct du devoir les conduit
@@ -2706,11 +2816,13 @@ les répartir à raison de deux ou trois par régiment,
 A sans autre faveur que de les placer dans des compaFIN.. A ES:
 TRE gnies, des escadrons ou des batteries commandés par
 des chefs particulièrement intelligents, énergiques,
+- attachés à leurs devoirs.
 pur Nulle initiation ne vaut celle-là. ù Le.
 
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordi4 naires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+Due demeurent libres.
 Nos Cahiers paraïssent par séries; une série paraît
 È dans le temps d'une année scolaire, d'une année;
 ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
@@ -2719,7 +2831,8 @@ l'année, mais l'abonnement ainsi souscrit est, de droit,
 ; valable pour la série en cours, et pour toute cette série.
 Prix de l'abonnement, pour chaque série annuelle
 4 pendant le cours de cette série:;
-naire........... Autres pays de l'Union postale uni-
+À ! Paris, départements, Alsace-Lorraine, à
+naire........... Autres pays de l'Union postale universelle....... vingt-cinq francs
 Abonnement sur whatman... cent francs pour tous pays
 Les exemplaires sur whatman, tirage non réimposé,;
 à sont numérotés à la presse et imprimés au nom du

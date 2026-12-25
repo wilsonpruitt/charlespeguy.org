@@ -5,7 +5,7 @@ lang: fr
 title: Le Socialisme et les intellectuels
 author: charles-peguy
 isAvertissement: false
-wordCount: 10477
+wordCount: 8614
 ---
 Le Socialiste du 10 juin publiait la note sur;
 Les intellectuels ne sont pas satisfaits de ma conférence,
@@ -25,6 +25,7 @@ sans me communiquer l'épreuve sténographique. Les intellectuels qui déblatèr
 ouvriers, ont d'étranges belles manières. 11 est d'usage par Es,
 tout pays de faire reviser la sténographie par l'orateur. ec) a
 Mais avec un socialiste ces messieurs se croient dispensés a Dpe,
+Les intellectuels, tout ce qu'il y a de plus comme il faut,
 Mouvement socialiste sont coutumiers du fait, Les œuvres
 ne ont dernièrement acquis une valeur commerciale, Ne. -
 dont exploiter: ils ont traduit et publié deux
@@ -39,11 +40,13 @@ suivante, que je fais parveni tation
 venir au secrétaire de rédac- lis
 Merci d'avance et bien à vous,
 Monsieur le secrétaire de rédaction du Socialiste,
+Cher citoyen,
 Le numéro du 10 juin 1900 de votre journal porte contre
 les rédacteurs du Mouvement Socialiste des accusations
 inexactes, que je vous prie de rectifier. gui
 il Votre collaborateur P. L., parlant des « instincts praL tiques » que tout « intellectuel tient de la classe bourgeoise,
 d'où il sort ajoute, sans préciser davantage: fra!
+Les intellectuels, tout ce qu'il y a de plus comme il faut, du
 Te Mouvement Socialiste sont coutumiers du fait. Les œuvres de Marx
 ont dernièrement acquis une valeur commerciale qu'ils entendent Je
 à 5 exploiter: ils ont traduit publié deux volumes de Marx, sans en d'u
@@ -71,7 +74,10 @@ Je vous serais fort obligé de vouloir bien accorder À
 l'hospitalité de la Petite République à la rectification
 - Suivante que j'envoie au Socialiste.
 Veuillez recevoir, avec mes remerciements, mon salut nn.
+fraternel.
+Camarade,
 Jelis dans le Socialiste du 10 jui
+juin rte A"
 merciale qu'ils Pate nat acquis une valeur com- À
 volumes de Marx, sans en dem der ils ont traduit et publié deux Us".
 Lafargue, et sans même dai l'autorisation à sa fille, Laura
@@ -82,6 +88,7 @@ aduction d'une seule ligne de Ma: Jmais fait paraitre
 Mais j'ai publié chez Schleiche sous mon nom.
 Monsieur l'administrateur délégué,
 Je lis dans Le Socialiste du 10 juin, sous ce titre (ES
+à lui, a
 ed: de publier ma conférence sur « le Socialisme et les Intellectuels sans m'en demander l'autorisation et sans me communiquer Hp:
 l'épreuve eténographique. Les intellectuels qui déblatérent sur les
 mœurs grossières des ouvriers ont d'étranges belles manières. Il est
@@ -103,7 +110,9 @@ rectification avait été insérée au Socialiste, car a 5 Ne
 numéro du Sociali; pin (100
 a talisie ne lui est plus parvenu. Mais un A
 Onné payant et régulier
+ce journal, dont
 Que le nom, de peur qu'on ne lui coupe, EN
+abonnement,
 (1) Rectifions nous-mé
 même
 fargue Passera non pas à “he Fer canine: la réponse à M. Lamn. devenu bien différent das 1 cahier, du 5 juillet, mais
@@ -155,13 +164,19 @@ tes les responsabités qui seront établies par l'enquête judiciaire, à “4
 passe à l'ordre du jour.
 
 Et parmi ces 292 membres se trouvent 22 membres du
+groupe socialiste : Albert Poulain, A. Boyer, Breton, Cade-
+nat, Calvinhac, Carnaud, Charles Gras, Chassaing, Colliard, : (ME
+Devèze, Ferrero, Ferroul, Fournière, Paschal Grousset,
 Jourde, Krauss, Labussière, Lassalle, Narbonne, Palix, Et
 Ce n'est pas tout, hélas! un sieur Massabuau s'étant avisé
+de faire « RÉPROUVER par la Chambre LES DOCTRINES COLLEC-
 tion de tout le socialisme moderne transformé en piège à
 ouvriers, acceptée par Waldeck-Rousseau et par Millerand
 et incorporée à l'ordre du jour précédent dans le scrutin
 sur l'ensemble, réuni 285 voix, parmi lesquelles celles des
+socialistes A. Boyer, Breton, Calvinhac, Charles Gras, Chas- se.
 saing, Colliard, Devèze, Ferrero, Ferroul, Fournière, Pas-
+chal Grousset, Jourde, Krauss, Labussière, Narbonne,
 Palix, Rouanet, Viviani. — Albert Poulain, Cadenat, Carnaud, Pastre n'ont pas pris part au vote. "Pre
 
 qu'il s'est imaginé quen puni
@@ -174,7 +189,9 @@ Le Parti ouvrier (1) du 3 juin 1900 publiait en pre-
 défaite des ennemis de la justice sociale, le Parti
 ouvrier mener avec plus de vigueur encore, à Paris f\..
 et dans les départements, sa campagne socialiste révo
+lutionnaire.
 s'adressera de préférence aux Syndicats, Cercles
+d'études sociales, groupements agricoles, aux
 tions locales et nationales, aux Bourses du travail, aux
 de Universités populaires, à tout ce qui se meut et combat
 ne. pour l'émancipation des salariés.
@@ -186,6 +203,8 @@ Paris. — Adresser lettres et communications a don.
 ne E'émancipation des trabai
 que l'œuvre Es à dus Abonnement, fran
 2 spi Le Parti ouvrier est dans sa treizième année,?
+petit journal.
+COMPARAISON
 à ictrative, la généralisation
 l'entière indépendance administrative,:
 ï ublics dans la commune, le dép!
@@ -209,9 +228,10 @@ oisifs) a pour principal complice l'État centralisateur,
 dont les ministres ne sont que les humbles commis. Ces.
 destructeurs de toute initiative, de tout ressort chez les
 individus, ont amené notre malheureux pays à un degré - À
-tel de veulerie qu'il leur livre son et son sang sans
+tel de veulerie qu'il leur livre son or et son sang sans
 compter, sans exiger le moindre contrôle. Or, c'est Let
 contre ce honteux état de choses que le Parti ouvrier
+s'élèvera.
 Sachant par expérience que l'émancipation du monde À
 du travail est intimement liée à scati
 ini: son organisation écononique, nous aiderons de tout notre pouvoir à
@@ -220,10 +240,12 @@ ceux déjà créés. Nous mnélant en que oPPement de
 s. Nous mélant aux divers mouve en
 Ouvriers, nous nous efforcerons de les fair ments
 conseils amicaux, vers un 8 faire évoluer, par.
+onzième cahi De
 plus tôt se consti a
 défier tont Sreue des forces aésez Püissantes pour
 à La Science étant la résultante de sacrifices sans
 consentis par les générations passées et cell 1 à
+présente
 nous la considérons Comme la propriété de tous 12. Be, à
 ! cmbres de la société et, de ce fait, Pantes
 d'elle: progrès mécaniques, chimiques, tous les enfan.
@@ -269,6 +291,7 @@ Ainsi agissant, les hommes de science faisaient à leur
 insu — les savants ont aussi leur côté faible (1) — le à
 premier pas vers le Socialisme qui, seul, peut accomplir la complète et définitive délivrance de l'humanité nn.
 en “nur la propriété commune et désormais impossible l'exploitation de l'homme par l'homme.
+Cela serait d'ailleurs contraire à là
 ticulier, nous croyons devoir faire allemaniste. Ici, en parintellectuels, des universitaires qui que beaucoup des!
 laires avec les socialistes étaient valllent aux Universités popu- Ni
 de l'affaire Dreyfus: — que istes avant le commencement
@@ -280,6 +303,7 @@ tuellement le socialisme, Cet errant EUX, acceptant éven- à
 droit chemin, socialisme qui est au bout du
 
 Ajoutons encore qu'en ce qui.
+Concerne l'
 établir entre tous les Socialistes, nous à des
 toute loyauté et liberté d'esprit 4 'echercherons en
 cher ces éléments combatifs: "ce qui peut rappro- LE.
@@ -293,6 +317,8 @@ Le la besogne de Propagande vigilante, d'éduaf. nue révolutionnaire que nous c
 d'égalité d'aider à implanter en ce pays les idées
 Le Socialiste, organe central du Parti Ouvrier Fran- À
 Sais, publiait en première place, le 3 juin, l'article sui-
+à vant :
+LE NOUVEAU SPECTRE ROUGE
 L.. La saleté est de la matière hors de sa place.
 « Le parlementarisme ne peut vivre sans spectre rouge, il
 parti politique qui possèdent un bon spectre rouge et qui
@@ -318,7 +344,7 @@ Waterloo; Bismarck a joué du même spectre en Allemagne,
 il n'a jamais raté son effet parlementaire.
 Les jésuites, les patriotards à la Déroulède, les antisé- (EE
 mites à la Drumont, le juif renégat, les bonapartistes, les À À
-gamellistes et les réactionnaires de tout poil ont la veine À
+gamellistes et les réactionnaires de tout poil ont eu la veine À
 de trouver un spectre rouge d'une nouvelle constitution.
 L'Affaire Dreyfus, qui leur a permis de grouper les canaille- (PES
 ries, hontes, convoitises et sottises en un parti politique, le 1 à
@@ -370,7 +396,9 @@ dd... 0 combattu l'État-major pour sauver la République, nous le
 ce temps-là il marchait d'accord là-dessus et sur beaucoup de
 questions avec le Parti Ouvrier Français; on n'a pas oublié la colla50 boration de Guesde à la Lanterne.
 “hi Nous nous faisons un devoir de reconnaître que ces afirmations de Lafargue sont en grande partie fondées. Les suivantes le sont -
-à moins ou ne le sont pas. -
+à moins ou ne le sont pas.
+
+COMPARAISON -
 
 jaissons vivre tranquille, toujours pour sauver la République. Périssent les principes immortels, plutôt que le ministère ne chute. Est-ce sublime, hein?
 Tous les justiciards et tous les véritards, soulevés par un
@@ -395,6 +423,8 @@ chose, dit le proverbe: Le malheur est bon à quel
 erbe; la Turquie le sai quelque
 ne d'être devenue la terre mers elle avait le
 nancière, c'est ce qui l'a sauvée de l'é ise de l'exploitation
+et que de-
+set
 é. sud de l'Afrique, un De es doux chrétiens. « poing, se dresse contre l''Angl ple de paysans, le fusil: L'TNSS
 Pour mieux voler ses its le colosse du monde: cr?
 joug de Cecil Rhodes, de Beit: +. le courber idée, Pl,
@@ -425,7 +455,10 @@ guerre turco-hellène, les nationalistes font reléguer dans
 leurs appartements secrets les belles petites du dreyfuLe sisme, mais le spectre Dreyfus est au bout de son rouleau
 et bientôt les drôlesses éternelles pourront reprendre leur
 commerce sur les boulevards...
+PAUL LAFARGUE
 La Petite République du dimanche 10 publiait cet
+article : ;
+De. BASILE
 À. On lit dans l'Intransigeant
 a jaliste révoluici en quels termes le citoyen Paul Lafargue,
 papier à la Petite Moucharde: ublique,
@@ -444,6 +477,7 @@ guerre, pourrir dans les silos des compagnies de discipline et tomber
 sous les balles des pelotons d'exécution. Dreyfus est gracié, nous
 sommes satisfaits; nous n'avons plus rien à réclamer. Périssent les
 principes immortels plutôt que le ministère ne chute. Est-ce 1 À
+sublime, hein ? »
 M. Paul Lafargue connaît bien les renégats du socialisme passés Re:
 avec armes et bagages à la suite de Dreyfus le traître.:
 Chaque numéro de la Petite République donne un dément aveuglant à ce gribouillage d'ineptes mensonges.
@@ -465,6 +499,7 @@ gauche du parti socialiste allemand — est d'origine polonaise, Née
 à Varsovie, elle se mêla de très bonne heure au mouvement socialiste polonais, à l'époque même où ce dernier subissait de pro- à
 à fondes transformations. Elle fut bientôt obligée de quitter la Po-
 logne et se réfugia en Suisse, où elle fit ses études, à l'Université de.
+Zurich.
 Pendant ce temps, le mouvement socialiste en Pologne prenait
 si corps sous la forme de deux organisations différentes: l'Union
 à. Ouvrière, à tendances plutôt politiques, et l'Association Ouvrière, à
@@ -479,7 +514,8 @@ Late ancienne organisation terroriste — le pren ne Le
 cher côte à côte avec le prolétariat russe, et rte
 ndance de la Pologne — en tant qu'elle peut dépendre de l'inibi
 è étariat — à la conquête préalable des
-tive ou de l'action du prolétaria Rue «
+tive ou de l'action du prolétaria Rue
+la: vrière organisée en parti de «
 pouvoirs publics par la classe ou' parti, Elle fut
 Fe. Rosa Luxemburg fut un des fondateurs de ce dernler part. osé
 DES 1 placée pendant quelque temps à la tête de
@@ -497,6 +533,7 @@ la bourgeoisie. Tout déplacement dans les rapports des
 puissances sociales de la société bourgeoise, tout change- à
 ment dans les rapports politiques du pays influe aussi en
 première ligne sur la situation de la classe ouvrière. Nous
+ne pourrions assister à ce qui se passe à l'intérieur de la
 bourgeoisie, comme des témoins indifférents, qu'au cas où
 le socialisme pourrait être réalisé à l'extérieur de la société
 bourgeoise, par exemple par la fondation dans chaque
@@ -534,6 +571,9 @@ ations toujours dans l'agitati socialiste, AS
 parole et la Plume en vertu et de tion générale par
 nos principes et de nos
 
+tendances générales. Combien : :
+HONTE
+
 (f] donc de ne pas entrer en latte one nPréHensible sérait-il
 gissait de les démasquer, non Pas en tant que abs si s'a:
 se servant des Vivants événements du jour!
@@ -548,7 +588,7 @@ socialistes l'occasion rare de rendre évidente la désagrègation de la sociét
 bourgeois, par leur action sur l'État-Major, voulaient guérir
 le militarisme de son abcès afin de le rendre capable de
 vivre, les socialistes au contraire étaient forcés de combattre le système même du militarisme dans sa décadence
-et de lui opposer la revendication des milices' et de l'arme-
+et de lui opposer la revendication des milices' et de l'armement populaire.
 L'attitude du parti socialiste pouvait donc se différencier
 d'une façon tellement fondamentale de celle des dreyfusards!
 bourgeois, qu'on n'avait même pas besoin de parler d'un.
@@ -556,9 +596,11 @@ appui du monde revisionniste bourgeois de la part.des
 socialistes, ces derniers ayant trouvé “occasion de mener
 une lutte tout à fait indépendante, c'està-dire une lutte de
 a. classe nettement caractérisée qui les différenciait des autres
-Dans quelle mesure ce mouvement a en fait ce caraë -
+ne. fractions du mouvement. LOUE
+Dans quelle mesure ce mouvement a eu en fait ce caraë -
 ion. Il semble que parci
 Lite à 1 une autre question. Il nous
+par-là le point de vue de la justice abstraite et de
 à de la personne de Dreyfus a été peut-être mis trop en
 arades et que l'on a un peu négligé
 avant par nos Cam 4 one j'a
@@ -570,6 +612,8 @@ nnaté moins de conscience de classe du reste les.
 Ne des français auront encore de la
 camarades leurs conséquences, au profit de
 d'utiliser avec toutes leurs ni
+
+affaire Dreyfus,
 
 lutte de classe, les enseignements de aura saisi la fr: à
 lorsque l'ensemble des ne our la cause du prolétariat.
@@ -595,6 +639,7 @@ délivrée des clichés abstraits. La conception matérialiste à 2 À
 de l'histoire ne nous Permet pas ici non plus de croire au
 Et d'un mouvement populaire vivant, engendré TES:
 embrassant tout le. ins dde
+claire de la théorie et des de Dre
 
 den Den nonnale de non deiiton — Soit comme
 Participation aux assemblées légi telle que la
@@ -627,6 +672,7 @@ Nous avons reproduit cet article dans la préparation du Congrès
 
 … République 3 août — il parait
 por a a La vrai, dit-il, c'est qu'au!
+seil municipal, ete.
 jourd'hai le socialisme est assez fort pour pénétrer toutes
 les institutions et “apte les pouvoirs sans
 laisser absorber par la société bourgeoise. LAN
@@ -650,7 +696,7 @@ n'est pas que nous craignions pour les sociali; à
 ï ialistes les 2 "Toi"
 dangers et les difficultés de l'activité ministérielle: nous ne ne
 devons reculer devant aucun danger ‘et aucune difficulté ne"
-produisons plus Lies GAL pie) de Jaurès. Nous le redonné sur la préparation du Congrès Ssons par que nous avons,
+produisons plus Lies GAL pie) de Jaurès. Nous le redonné sur la préparation du Congrès Ssons par là que nous avons,
 « renseignements en excès, comme des documents et des
 peu nombreux, nous ont éiea de nos lecteurs, d'ailleurs
 le Mouvement Socialiste Quetor de Tactique: Le cas Millerand
@@ -683,9 +729,10 @@ ministériel qu'en soutenant l'État bourgeois. L'entrée des
 - socialistes dans un gouvernement bourgeois n'est donc pas,
 À 2) comme on le croit, une conquête partielle de l'État bourgeois
 A par les socialistes, mais une conquête partielle du partisoæ
-— à jali l'État bourgeois. -
-l'article de Jaurès auquel Rosa Luxemburg. reIen
+— à jali l'État bourgeois.
+su - l'article de Jaurès auquel Rosa Luxemburg. reIen
 ne de dans sa réponse à la consultation internationalé:.
+MÉTHODE SOCIALISTE
 J'ai appris hier, par une lettre pee.
 ques-uns de nos camarades socialis
 paient texte du discours que jai prononcé Mai
@@ -737,7 +784,7 @@ ES mentaire n'affaiblissent l'énergie révolutionnaire du quand
 prolétariat. — Peu à peu, cependant, le ne 4 ess
 7. saient d'abord de l'action électorale et par” se à Fra
 quête des mandats législatifs pot de
-que par le socialisme à subi une déchéance Ah
+que par là le socialisme à subi une déchéance Ah
 
 clamé à la tribune du Parlement nue
 toute bataille, le droit souverain du À
@@ -747,6 +794,7 @@ de « déviations et de compromissions ». Ils opposaien
 Et nous, nous répondons que ces distinctions
 vaines, que ces oppositions sont factices, qu'en réalité
 la Révolution doit être présente partout, parce qu'elle
+peut agir partout.
 Maintenant on a renoncé. à opposer le socialisme
 socialisme électoral ou socialisme parlementaire. On y
 a renoncé, parce que le socialisme révolutionnaire, À
@@ -764,13 +812,14 @@ plus d'éclat. PEUR Ce Paris ne se manifesta avec ni
 Ah! que toutes ces chicanes sont vaines! et comme
 - la première sers
 aps ne de la Révolution ellemême
+subtilités !
 _Guesde, dans sa lettre explicative au Parti ouvrier.‘
 dit: « La différence est grande. Quand nos élus entrent
 Parlement, dans les municipalités, c'est la classe
 ouvrière elle-même qui force la porte. La porte s'ouvre
 du dehors. Au contraire, quand un élu socialiste entre
 dans un ministère, c'est la classe bourgeoise qui l'appelle: la porte s'ouvre du dedans. »
-Ce sont d'ingénieuses et vaines distinctions.
+Ce sont là d'ingénieuses et vaines distinctions.
 En réalité, si la classe bourgeoise était réduite, dans pu:
 l'avenir, à appeler dans ses ministères des élus
 socialistes, c'est que la classe ouvrière aurait conquis
@@ -789,6 +838,7 @@ de serrurerie. Et je dis qu'à mon sens MÉMT
 de posent mal la ques- il
 cateurs et amis Vaillant et Guesde il!
 A n'est pas d'interdire au socialisme Se
+d'action. L'essen
 tionnaire tel ou tel à caractère de
 que partout où il pénètre, il gare é exerce un
 classe. L'essentiel, c'est que le parti 0rganis de ses'
@@ -799,18 +849,21 @@ interdire aux socialistes l'action électorale; mais
 faut la soumettre au contrôle du parti unifié afin
 qu'aucun candidat ne puisse, sous le nom usurpé de
 socialisme, glisser en contrebande des idées bour- dE!
+geoises.
 Oui, il peut y avoir déviation et compromission dans
 l'action parlementaire. Ce n'est pas une raison pour
 interdire aux socialistes le Parlement, — mais il faut
 soumettre tous les ans au contrôle du Parti unifié et:.HÈ
 organisé l'action parlementaire des élus.
-dans la participation directe d'un socialiste à un ministère bourgeois. Le péril est même bien plus grand,
-précisément parce que est la force centrale de la
+Oui, il y a péril de déviation et de compromission
+dans la participation directe d'un socialiste à un ministère bourgeois. Le péril est même là bien plus grand,
+précisément parce que là est la force centrale de la
 PAIAnee bourgeoise et que, comme une roue animée a
 un mouvement violent, elle peut entraîner, rejeter ou *:. Je
 tout ce qui ne se meut pas dans le même sens De
 al:; « ne m'est pas une raison pour refuser en tout
-et a priori toute participation d'un élu socialiste ML. 2 -
+et a priori toute participation d'un élu socialiste ML. 2
+au pouvoir bourgeois. -
 geois. C'est une raison suprême
 Organiser et unifier nez
 le Parti, afin qu'il contrôl
@@ -822,7 +875,7 @@ La fond, ce n'est pas la présence à #4 ges
 socialiste dans tell a en
 tuer une dévi à Ron tele assemblée qui peut const.
 CE. Ceviaton, S'il y avait compromission, elle daterait du
-dE Jour où le parti socialiste a un programme d'action
+dE Jour où le parti socialiste a eu un programme d'action
 immédiate. ni Guesde ni Vaillant ne se bornent
 affirmer la Révolution finale. S'ils disaient seulement
 4 qu'il faut exproprier la bourgeoisie de sa puissance
@@ -835,6 +888,7 @@ Ils démandent la protection légale des syndicats, la
 SUV constitution d'un ministère du travail, lesretraitespour
 tous les travailleurs, l'inspection ouvrière des manufactures, la journée de huit heures, etc., ete. Je n'ai pas
 besoin de rappeler le fameux programme agricole du » ES Parti ouvrier, à propos duquel, dans un article un peu
+dela Neue Zeit, Engels reproche à
 Le Mais je demande ceci à nos anés dre
 qui ne sont pas essentiellement socialistes,
 et peuvent être réalisés en régime bourgeois,
@@ -844,13 +898,15 @@ propriation de la bourgeoisie au profit de la commu- on
 norité. Dès lors ou bien ces programmes ne sont qu'une
 illusion ou Guesde et Vaillant comptent, pour les réaliser, sur l'action combinée de la minorité socialiste,:
 qui, seule, serait impuissante, et d'une fraction de la
-bourgeoisie. Voilà le véritable appel à la classe bour-. (
+bourgeoisie. Voilà le véritable appel à la classe bour-.
+geoise. (
 Je défie Vaillant et Guesde de dire comment ils réaliseront la journée de huit heures. Ce n'est point par la Se +.
 Révolution, qui ira bien au delà. La journée de huit ‘es ne
 heures est, comme l'a proclamé Marx, la réforme la Le
 plus féconde que comporte le régime bourgeois. Mais _Ns
 c'est une réforme de régime bourgeois et qui ne sera
 accomplie que par une collaboration partielle de la
+classe bourgeoise.
 Promulguer un programme de transiti: 1 Faut
 se ansition, c'est donc CNT
 solliciter publiquement, officiellement, au nom du socia-. Fes
@@ -863,12 +919,15 @@ c'èst, pour un parti révolutionnaire, destructif de la bour-
 
 &eoisie, d'avoir un programme d'exécution Pour la pé.
 
+riode bourgeoise.
+
 Ou bien Guesde et Vaillant abandonneront ce programme et rétrograderont jusqu'à la Stérile intransi.
 &eance de l'anarchisme doctrinal, ou ils 2'auront pas le
 droit de dire que le parti socialiste doit être toujours
 et quand même un parti d'opposition, ne faisant añcune
 différence entre les divers éléments bourgeois: il fant
 qu'ils déchirent leur programme on qu'il déchirent leur
+manifeste.
 
 Ce cahier a été composé par adm, 9, rue du Pont
 
@@ -945,6 +1004,7 @@ Il serait personnellement monts à récRMEl
 ingénieur de l'École Ceni, DÜL GONNA RES
 sorti ingénieur de l'Et iences RAÏ
 pendant les vacances des tete de
+matiques, physiques, chimiques.
 Nous avons donné le one si mardi 3 juillé
 onsième cahier, -pour Link es donné le bon à Hrenæele
 À rimeurs ont eux-mêmes ( Es

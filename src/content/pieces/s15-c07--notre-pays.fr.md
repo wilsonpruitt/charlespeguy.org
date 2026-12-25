@@ -5,7 +5,7 @@ lang: fr
 title: Notre pays
 author: rene-salome
 isAvertissement: false
-wordCount: 22140
+wordCount: 12130
 ---
 périodique paraissant tous les deux dimanches
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -15,7 +15,7 @@ ee. Notre pays...
 À notre ami Lotte
 
 Mer. pays est comme un doux berceau res
-De rameaux verts, de moissons et de fruits, “3
+De rameaux verts, de moissons et de fruits, “3 or
 D'arbres géants, de tendres arbrisseaux,
 a De ceps feuillus longtemps cuits et recuits,
 De beaux matins couchés dans les pâtures, SES
@@ -100,6 +100,7 @@ nr. Les hauts clochers, les calvaires, les croix, FLAC
 Les cheveux blonds des anges et des cierges,
 : #40 Les vœux des jours et les fêtes des mois.
 ET Et les regards de la Très Sainte Vierge. TE
+il VAE
 Il est aussi comme une cathédrale (se
 Dont le clocher, les deux tours, les arêtes RER
 Suivent sans fin des routes triomphales; if,
@@ -193,6 +194,7 @@ L'inquiétude et les bêtes rapaces,
 à Tous les désirs et toutes les audaces, À
 Même ceux-là dans cette république
 Où tout s'unit, s'enchaîne et s'organise
+Restent soumis au code liturgique, :
 Même la guerre et l'hiver et la bise, « Même les flots appliqués au naufrage,
 Même la nuit tendant ses ailes grises,
 Même Satan qui chevauche l'orage, à
@@ -209,6 +211,7 @@ Sont ordonnées près d'un calme horizon; 44%
 Un long passé de vigilance y dort LA
 Bercé par le chuchotement des feuilles o EPS
 a Et par les eaux lissant l'herbe du bord; LED
+à Les blonds matins en éclairent le seuil, SA
 Les beaux couchants le jardin vert de mousse,
 [#4 Et la gaîté les âmes sans orgueil;
 
@@ -254,9 +257,10 @@ Pendant que craque une branche effeuillée,
 ) Le sentiment que les murs:et les cœurs,
 Les toits, les gonds, les profondes assises
 Résisteront à ces démons qui pleurent
-Et qu'on est comme dans une église
+Et qu'on est là comme dans une église
 Tout contre Dieu, bien clos, bien abrité,
 Loin de ce qui déprime ou scandalise,
+En plein repos, en pleine sûreté,
 Malgré ces heurts de l'huis et des fenêtres,
 Malgré ce bruit lointain des vanités.
 
@@ -281,6 +285,7 @@ Ont poursuivi d'imprenables chimères,
 À Des inquiets, des nerveux, des prodigues _.
 ee. (Ceux qu'on raconte à mi-mots, à mi-voix) ne
 DE Flots déchaïînés qui renversent les digues,
+Salomé.
 
 Du fils prodigue absent des jours, des mois, pet
 Des ans, lâché dans la gueuse de ville,
@@ -294,6 +299,8 @@ L'ombre qui choit peu à peu des hauts murs, +710
 : Le cher silence et l'âme des veillées,:
 Les longs récits d'hier et d'autrefois,
 ! Et les vieux lits qui dorment sous la Croix.
+
+von À.
 
 Re: Il est aussi comme un vaste jardin. '<06
 
@@ -339,7 +346,9 @@ L'eau ruisselante et si pure des voix,
 Grâce, mesure et simple dignité,
 Vieilles chansons, nous n'irons plus au bois
 Et les cent ans que dormit cette Belle,
+Et la Bergère et le Prince et le Roi,
 Les pas hardis, les courses, les querelles,
+Brises passant en rapides bouffées,
 Et l'or divin qui jaillit des prunelles,
 Les bras ballants, les têtes décoiftées,
 Les doigts unis, les cercles, les poursuites, à
@@ -349,6 +358,7 @@ Les elfes roux se nichant dans les fleurs,
 L'ogre qui ronfle et les marmots en fuite, (
 
 . Une fontaine avec Peau d'âne en pleurs, - LUE
+Les Chevaliers du Lac et de la Table,
 Ceux du Graal et ceux de la Douleur.
 ‘+4 Ces marronniers, ces tilleuls, ces érables HUE
 Voient de tels jeux dans leurs ombres mouvantes
@@ -360,7 +370,8 @@ Dans-le tissu des pierres et des plantes. ES
 En cheminant sans bruit, trotte-menu, A
 “he A l'heure douce où le calme pénètre, Lee
 Le va-et-vient des enfants ingénus Me
-au milieu des choses mi-voilées (
+au milieu des choses mi-voilées
+PRE Glisse, bondit, s'élève, s'insinue, (
 D'un saut de chèvre enjambe les allées,
 Bat les échos. et s'arrête soudain,
 Dès que les voix lointaines et mêlées
@@ -374,12 +385,17 @@ FRE Le pré, la vigne et les tilleuls amis, "40
 Le bel aplomb des choses bien assises,
 La règle sûre et les songes permis,
 
+La permanence et la sécurité,
+Les patients labeurs de la fourmi,
+
 Le A Le jour qui vient de la veille hériter,
 Le dur collier des saines habitudes,
 FLN Il a cherché toutes les latitudes, “4
 De Toute diversité, tout changement,
 
 - Océanie, Antilles ou Bermudes, ces
+
+des.
 
 La terre chaude et les arbres dormants, PNA
 CT. La poudre d'or et les planches d'ébène, 3 ES
@@ -397,13 +413,16 @@ Ila quêté, dans les senteurs d'épices
 Et de goudron qui s'exhalent des ports,.
 L'étreinte fauve et l'obscur maléfice,
 
-._ Connu l'abîme où l'esprit se dissout,
+fumé l'opium et la mort, ._
+
+Connu l'abîme où l'esprit se dissout,
 Anéanti la gloire et les remords,
 Puis relancé par les ouragans fous nie
 Sur les paquets de vagues en bataille
 É Vers l'inconnu qui happe comme un trou,
 
 Il est aussi TE TES
+Saignant, rompu, transi jusqu'aux entrailles,
 Dans l'eau qui cingle et le froid qui cisaille,
 Accompagné des cris du cormoran,
 à Tour à tour dans un gouffre ou sur un dôme,
@@ -433,9 +452,10 @@ Les tout petits qui se tiennent bien droits, 0100
 
 L'oncle soldat qui jure comme un drille.. Je
 
-Ilya aussi, graves et cois, Los:
+Ilya là aussi, graves et cois, Los:
 é…_ Dans les fumets, les clartés et les choses, {138860
 Tout ce qui fut et vécut autrefois. 200 dE
+a là dans l'ombre où
 L'humble vertu qui produit et dispose, ne
 L'humble vertu qui goûte au pain moisi,
 Fait avant l'aube éclore un feu des cendres,
@@ -447,6 +467,7 @@ RU: La lavandière au bord de l'eau rieuse, ï ne
 LES Celle qui fait reluire les faïences
 SES Celle qui suit en manteau de pleureuse.. RTESSS
 A Assise comme un songe au coin du feu,
+ere. Il y a là aussi la Patience, CREER
 LÉCOES La Patience auguste des aïeux, se Sa)
 “1 Le col épais et la nuque puissante, TE
 D. Les yeux petits clignant au fond d'un creux,: Dee
@@ -454,18 +475,20 @@ D. Les yeux petits clignant au fond d'un creux,: Dee
 Le foin, la terre et les fruits de l'année,
 Les cheveux drus et qui collent aux tempes; #4
 LES La très fidèle et très enracinée, -
-RE: Le dur lien de cette maisonnée.. ÊTES
+RE:
+La permanente et la recommençante,
+Le dur lien de cette maisonnée.. ÊTES
 Et bien prudente et toujours avisée ne
 
 Expérience au nez pointu qui flaire,
 2 a Au prompt regard qui pétille en fusées...
-à Ilya l'éternelle prière, PAIE.
+à Ilya là l'éternelle prière, PAIE.
 En simple bure et en voile de lin? FRE
 a Et dont la voix trottine dans les pierres. No:
-Ily a aussi les orphelins. LULMFENSS
+Ily a là aussi les orphelins. LULMFENSS
 “14 Qui ont reçu des tranches de la miche RUN
 Quand ils geignaïent au seuil du pathelin… nie
-Il y a tous les siècles qui nichent AU
+Il y a là tous les siècles qui nichent AU
 Sous le vieux chêne et le cuivre et l'étain,
 Sous les vertus dont les pauvres sont riches,
 Ilya tous les siècles éteints,
@@ -516,6 +539,7 @@ D'un geste évangélique et baptismal. TES
 Il est aussi comme une ronde au bois,
 "ss Doigts enlacés, blonds cheveux, douces voix, ce
 Blancheurs de linge entre les chênes cois, SUERSS
+Salomé.
 
 Lorsque le soir calme plantes et bêtes Es FERME
 En Et lentement vient reposer sa tête
@@ -646,6 +670,8 @@ Que les vivants sont ivres ou perclus
 Et que les morts au tombeau sont reclus
 En attendant la suprême journée.
 
+Het) PAPE MES LAN à
+
 56440 Il est aussi comme la vie étroite; +1 ES
 D'un journalier qui casse des caïlloux
 Pour soutenir sa famille humble et coite;
@@ -668,13 +694,14 @@ WE, Dans la naissance ou la mort des lumières, Dee:
 Ne creuse point sa rocheuse caboche #0
 3 à Pour déméler les raisons, ces bougresses,
 +4 Qui font toujours le vide au fond des poches...
+Et le Dimanche il écoute la Messe,
 108) Gauche et timide auprès du bénitier,
 Fier d'être net en sa blouse sans pièces.
 Toute sa vie est un mince sentier - "AK
 E. Entre des murs, chiche de perspective,
 Pauvre de fleurs, de soleil, de pitié.
 ES D'un pas lourdaud et la mine pensive,
-54 11 va, il sans s'arrêter jamais, LEE
+54 11 va, il va sans s'arrêter jamais, LEE
 Ainsi qu'un bœuf qui hale sur la rive.. FPE
 e…_._O Etles malins qui décochent des mais, +213
 Des cependant, des quoique, des pourquoi,
@@ -749,10 +776,12 @@ Er) Le chant des vœux qui coulent en murmures,
 Les oraisons vers la Toute-Puissance,
 à. L'élan de ses esprits illuminés,
 La paix du cœur et la foi des enfances, Fc.
+RARES
 L'offrande à Dieu des jours et des années
 : Qu'on souffre et peine et façonne et cisèle,.
 Qu'on est meurtri, humilié, gêné.: SRE
 Il a connu la grâce qui ruisselle
+Sur la fatigue et la lutte et l'effort, :
 à Sur le dégoût des lächetés charnelles…
 Il a connu, par des soirs sans remords, 17167
 Jésus priant à sa table, à son cœur,
@@ -766,6 +795,7 @@ Il est tombé dans un piège sournois… Le
 
 - Et l'ennemi aux aguets, aux écoutes, LENS
 EPS L'envie obscure autour de nous dissoute, ne.
+Le patient et souple séducteur
 HT. L'a ressaisi dans la faute première,
 Dans la faiblesse et le doute et l'erreur,
 1197: #0 Dans le mensonge et les fausses lumières,
@@ -790,6 +820,7 @@ Et les beaux vœux des fidèles en rangs! CE
 « La nuit énorme enserre la maison, ne
 La horde immonde enserre mon vouloir,; 5 es
 Et contre moi se tasse l'horizon... » 1020
+Il va trouver sa compagne du soir, TES
 En: Sa pauvre lampe aux clartés incertaines LÉO
 A Et lui demande une goutte d'espoir...: TEE
 be. Alors, perçant les fantômes de haine Meet.
@@ -797,6 +828,7 @@ be. Alors, perçant les fantômes de haine Meet.
 D'où se détache une image soudaine. Net
 Et le pécheur voit le sourire pur,
 Les yeux mi-clos et l'agenouillement,
+Le voile en lin et la robe de bure,.
 Et les longs doigts joints monastiquement Deer
 rit De Celle qui porta dans ses entrailles A
 - Le Donateur de l'Affranchissement, Ma.
@@ -816,6 +848,8 @@ Mille démons tordent son ventre vide. RE.
 Rien ne l'abat: il court au plus pressé,
 “530 Le long des rues, sur la place, à l'hospice,
 - Dans un taudis, une échoppe, un fossé.
+
+COMME, AUX JOURS DE SCANDALES 5e
 
 Vers l'humble tâche et le pauvre service,, à “Es ME
 Vers le danger des remparts et des tours,.
@@ -867,6 +901,7 @@ Et sur la côte où les vagues gémissent; [TS ÈRES
 Politiquant, sabotant son métier, De
 Glaçant d'un mot les zèles trop bouillants,
 Mais bon soldat, bon marquis, bon côtier, FAN
+À Rude assaillant, rude poing, rude cœur,
 Piéton, routier, gai soldat, gai luron, É PAR
 A nos terroirs, à nos âmes commis, -
 Prudhomme aussi, sénéchal et baron:
@@ -943,6 +978,7 @@ Les trahisons, les louches racolages,
 Es L''étranglement nocturne, à la muette,
 È Les lâchetés où les âmes se vautrent, STE
 Le pacte obscur et l'entente secrète, Ne
+La danse ignoble et la lèpre et la faim,
 Le rire ignoble et les yeux faux qui guettent,
 La joie ignoble et les tours du plus fin, a A
 La course ignoble aux tas d'or et d'argent, NE
@@ -961,19 +997,21 @@ Mes Malgré le froid qui lui pique les yeux,
 me Malgré ses doigts engourdis et brülants;
 : Malgré son front où bouillonne du feu,
 
-Cette fileuse est filant, filant
+Cette fileuse est là filant, filant
 Jusqu'au dégoût qui fait éclore en elle
 ? Un long vertige et de fades relents..
 
-à Cette fileuse est dont les pieds gèlent,
+à Cette fileuse est là dont les pieds gèlent,
 Dont le front cuit, dont les oreilles tintent
 Et dont la faim dévore les mamelles,
-Cette fileuse est parlant aux saintes
+Cette fileuse est là parlant aux saintes
 Et récitant des Ave, des Ave
 Qui sont des vœux, des appels et des plaintes,
-Cette fileuse est pour nous sauver,
+Cette fileuse est là pour nous sauver,
 à Dont les deux bras sont lourds comme du plomb,
 Les Dont tout le corps à la tâche est rivé..
+
+De "PAREIL À LA FILEUSE LAS
 
 Cette fileuse en délire se fond, 6 a
 Laisse tomber au carreau sa quenouille, TRS
@@ -992,11 +1030,13 @@ Par où jadis le monde fut sauvé, en
 Elle filait, modeste filandière, “13
 à Quand l'ange vint lui dire son Ave.
 
+RNA de TE
+
 LES Il est aussi comme l'heure dernière
 RUE ô De Vivien, neveu du preux Guillaume,
 Aux Aliscamps, la plaine meurtrière.
 Que serviraient les onguents et les baumes? JTE
-RAT" Le Le sang vermeil s'en par quinze trous: HAE
+RAT" Le Le sang vermeil s'en va par quinze trous: HAE
 SES L'âme suivre et quérir son royaume. FES
 LE Aux noirs païens plus féroces que loups
 Me: L'oncle a ravi le beau corps de l'enfant,
@@ -1032,7 +1072,7 @@ Et vous aurais délié de vos torts... “LR
 
 Il est aussi! à
 ,
-Et sur moi, j'ai dans cette aumônière
+Et là sur moi, j'ai dans cette aumônière
 Du pain bénit sur l'autel Saint-Germain.
 J'aurais sur vous récité mes prières,
 Puis vous aurais fait manger de ce pain,
@@ -1059,7 +1099,7 @@ Dee De l'autre main, tout doucement, il guide TE
 La faible main qui se bat la poitrine
 Puis il entend passer l'aveu candide….
 P. Au nom de Dieu, amoureuse victime,
-L'ayant absout, il l'aide à se nourrir:
+L'ayant absout, il l'aide à se nourrir: OR
 É Du corps divin qui saigne pour nos crimes. ‘AS
 L'enfant couché sur l'herbe mourir:
 L'oncle Guillaume a baisé son front lisse,
@@ -1070,12 +1110,13 @@ B:: D'où par vaillance il la chassa jadis.
 Morts dans la plaine ou captifs sur les nefs; a
 Tous ses neveux, ses hommes, ses fidèles.
 Plus de soldats pour obéir au chef.
-Et le meilleur est couché sous l'aile
+Et le meilleur est couché là sous l'aile
 (4 De la mort, pur et fin comme les anges, Re:
 +4 Déjà sortant de ses liens charnels; - 117)
 ne Qui défendra les campagnes d'Orange
 A Et la cité, les murailles, les tours, 743}
 pee Etles maisons, les celliers et les granges?
+Salomé.
 
 Mais il n'est pas
 Et les enfants, les femmes... et Guibourg, à
@@ -1241,6 +1282,7 @@ A cette église, à ces mouvants drapeaux,
 Au beau vignoble, au frisson sous la peau, Er.
 Aussi vendraient la blessure et l'entaille, Te
 Toute fierté, tout labeur, toute gloire,
+Le sang, la race et la force et la taille, a.
 Toute la gloire et toute la mémoire,
 E. Vendraient Châlons, Bouvines et Rocroy, 5#
 Vendraient Jemmape et Lodi sur la foire, TER
@@ -1329,9 +1371,9 @@ Peser leurs pieds qui si légèrement ES
 L'avaient suivi de Lumière en Lumière.
 Et les voici venus au croisement
 De leur chemin avec d'autres chemins: Lea
-._ Un homme est dans son long vêtement;
+._ Un homme est là dans son long vêtement;
 
-"4 À Un homme est dans le soir incertain
+"4 À Un homme est là dans le soir incertain
 Qui méle et fond les choses peu à peu, “4
 SE Un homme est là, vague, dans l'air éteint. « Ils se saluent, ils échangent des vœux, nas
 Et les voilà tous les trois qui cheminent,
@@ -1381,7 +1423,7 @@ Les cinq ayant omis de s'éclairer… à
 à La lourde nuit tombe comme un suaire.….
 Leur deuil se fait plus tendre et plus subtil.
 Ils disent tout, de la Crèche au Calvaire:
-- Le Maître est qui se ranime en eux;
+- Le Maître est là qui se ranime en eux;
 L'étranger semble à leur voix se complaire.
 se Voici l'auberge au bord du chemin creux,
 Et les voici dans une salle basse:
@@ -1402,10 +1444,11 @@ Dit aux amis: « Hommes de peu de Foi!
 4 « Ignorez-vous que, selon l'Écriture, se es
 É « Vous montrerait la voie étroite et sûre,
 « Et puis serait attaché sur la croix
-« Et mourrait de la mort des voleurs 0000
+« Et mourrait là de la mort des voleurs 0000
 D. « Pour vous sauver, hommes de peu de foi! le Gi.
 « Ignorez-vous que malgré les veilleurs
-« Et reviendrait pour assurer vos cœurs?.….
+à « Il sortirait de sa tombe de pierre BU. «
+Et reviendrait pour assurer vos cœurs?.….
 « Oubliez-vous ce qu'il disait hier, à
 É:. « Ce qu'avaient dit les prophètes, les sages,
 « Ce qu'avaient dit les pères de vos pères”? FEES
@@ -1414,7 +1457,9 @@ D. « Pour vous sauver, hommes de peu de foi! le Gi.
 4 de « Le roi moqué, les hardes qu'on partage,;
 « avaient dit la croix sur son échine, es
 « Le manteau rouge et l'échelle et la lance,
-QEt ce grand cri tombant de la colline. »
+QEt ce grand cri tombant de la colline.
+
+ARRET »
 
 Il est aussi Pres, ES
 L'étranger parle, et la foi des enfances RAS
@@ -1462,7 +1507,8 @@ pet Tous deux voudraient qu'Il ne s'arrêtät plus.
 Mais Il retourne au Père qui L'attend. LTÉE
 
 Iiest parti vers l'aube des élus; CONCERTS
-. HER Il est aussi l'apôtre qui d'abord ne,
+Car Il demeure au Vin qu'il a versé. .
+HER Il est aussi l'apôtre qui d'abord ne,
 Ayant honni Dieu présent parmi nous,
 : Ayant marqué les Douze pour la mort,
 À Le rencontra ce Dieu paisible et doux
@@ -1476,7 +1522,7 @@ Il dans ses guenilles et pieds nus
 EX. Quand il n'a point quelques mauvais souliers,
 
 Il va, boiteux, pleurant sur ce qu'il fut, oe.
-LR: Il n'ayant ici d'autre foyer À de
+LR: Il va n'ayant ici d'autre foyer À de
 Que ce foyer qui dévore son âme LAC
 Depuis qu'un Dieu saignant le fit ployer. me.
 Les feux d'en haut lui labourent le crâne, ERA
@@ -1488,7 +1534,7 @@ Il n'ayant que besace et bâton,
 Il boiteux sur les grand routes dures No.
 : Comme l'esprit de ce peuple romain ne
 Qui les traça pour les races futures, Se
-ne Il marchant parmi les vieux destins DER
+ne Il va marchant parmi les vieux destins DER
 Qui gouvernaient l'homme depuis la chute
 Aux flots de Grèce et sous les cieux latins, ENRS
 
@@ -1505,6 +1551,7 @@ Parmi les ripailles des débauchés,
 Parmi les bavardages des forums, »
 Parmi ce grand empire du péché, AVE
 Il dans ce grand empire de Rome, ne
+Nu Petit, chétif, affamé, vagabond, ;
 De à Mais dans son cœur portant le Dieu fait homme, +4
 Fee Clopin-clopant, dans l'empire sans fond, À
 É De la Syrie aux rochers ibériques
@@ -1515,16 +1562,16 @@ ARE Il laisse un peu de sa chair dans les bourgs,
 Mais chuchotant Dieu lui dit son amour ".
 Pour lui, victime, et les autres, bourreaux, à
 Pour lui, qui parle, et pour eux, qui sont sourds,
-ne Et le voilà qui dans les haros,
+ne Et le voilà qui va dans les haros,
 Dans les sifflets des morveux et des pitres,
 Un. Dans la torpeur des hommes de bureau,
 
 Dans le niaïis sourire des behtres,
 mar. Dans l'infatuation des docteurs, 2 VETTEE
 ARS Dans ce bourbier que font l'or et les titres. de) “1
-Il est mal des illustres voleurs,
-Il est mal des pâles cabotines,.
-Il est mal des élégants hâbleurs, “42
+Il est mal vu des illustres voleurs,
+Il est mal vu des pâles cabotines,.
+Il est mal vu des élégants hâbleurs, “42
 Mais l'Homme Dieu couché dans sa poitrine FENTE En
 : Lui dit tout bas: « Je demeure avec toi
 Ex. Et lui, malgré la fièvre qui le mine, NOUS
@@ -1536,7 +1583,7 @@ Tout dévoré de nielle et de ronce, A
 Que lui donna Jésus pour le faucher, '$QS
 L'herbe d'orgueil et l'herbe de luxure, TEE
 L'herbe qui pointe et l'herbe qui s'enfonce, 1808
-Le À Il coupant de ses sentences dures NY:
+Le À Il va coupant de ses sentences dures NY:
 A L'herbe qui ronge et l'herbe qui pressure, DRE
 
 Cette herbe folle et cette herbe crispée
@@ -1572,8 +1619,11 @@ Pour y loger des lampes électriques,
 LE: De la Très-sainte et Très-modeste Vierge
 Qui est leur Mère en Son Éternité;: 1130
 
+asie À
+
 Sourire uni comme la robe en serge, RAA LEE
 REC: Comme ce lin qui les recouvre d'ailes, De
+de À Dore
 Comme ce jour, ce demi-jour de cierges;
 Un lent sourire où des pudeurs se mêlent,
 Un mouvement de naissante prière, Re:
@@ -1673,7 +1723,7 @@ Elle écoutait notre Maître éternel
 Pour ceux qui ne veulent pas l'écouter,
 PES Pour les distraits, les sourds et les charnels,
 Pour le malin qui prend ses sûretés,
-Pour l'ennuyé qui de rive en rive, 324 RAS "0
+Pour l'ennuyé qui va de rive en rive, 324 RAS "0
 Pour le ventru qui soigne sa santé, ne.
 ; Pour tous ceux-là qui pensent et qui vivent HENEE
 Ê Dans les locaux bien rangés de leur moi, AN
@@ -1687,6 +1737,7 @@ Pour tous ceux-là qui, vivant de la terre,
 À Mais tous ceux-là ne sont pas gens pratiques, FRERE
 à Vous le savez, petite sœur Marie
 Qui méditez dans ces ombres gothiques, à ne.
+à Ste
 Et vous savez que leur ménagerie
 Ne gagne rien que pauvreté finale,
 É Que camelote et que verroterie,
@@ -1734,6 +1785,7 @@ Notre pays est comme un doux berceau...............
 L'est aussi comme un aventurier.....:.......:.....%
 A Il est aussi comme une ronde au bois................,
 Ilestaussi comme Id, vie étroite... 1.2e224000m
+Il est aussi comme l'âme en détresse...................
 Il est aussi comme, aux jours de scandales,........... 52 CAES
 Le Jlest aussi pareil au saint archange................... 54 de
 Mais il n'est pas comme ces pacifistes................. 67 DRE

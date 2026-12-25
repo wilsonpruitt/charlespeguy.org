@@ -5,7 +5,7 @@ lang: fr
 title: Vies parallèles
 author: paul-milliet
 isAvertissement: false
-wordCount: 34241
+wordCount: 27316
 ---
 0 d'un soldat
 De: et d'un écolier
@@ -33,13 +33,15 @@ rivales; mon père ne voulut pas se mêler de ces
 mesquines querelles, et c'est ainsi que mon frère etmoi “3;
 nous perdîimes l'occasion d'être admis dans cette
 
+ne À PRESENT Te PAL PEN
+
 vies parallèles d'un soldat et d'un écolier
 Société, dont le but reste très beau, malgré ce qu'il y …
 a d'un peu suranné dans quelques-uns de ses rites.
 Paul avait treize ans. Ayant toujours été, à BonneEt ville, à la tête de sa classe, il espérait pouvoir entrer à
 Peu. Genève en première latine; mais il s'aperçut bientôt de CE
 la considérable différence de niveau qui existait entre
-7 les deux collèges. (1) A Bonneville, il avait pour;
+7 les deux collèges. (1) A Bonneville, il avait eu pour;
 ne professeurs de très jeunes licenciés français; à Genève,
 les maîtres étaient de vrais savants. ne -
 La méthode alors en usage pour l'étude du latin et
@@ -65,12 +67,14 @@ seconde, il fut le quinzième. TE
 A (2) Les versions étaient faites sans dictionnaire. SRE
 
 Paul à sa mère
+Chère Bonti,
 
 Si tu savais comme tout est triste quand tu n'es plus là,
 comme la maison paraît déserte. Il nous manque toujours
 quelque chose, nous ne sommes plus gais et nous devenons stupides. Louise te demande à chaque instant; il faut
 qu'on lui dise ce que tu fais. Elle croit toujours que c'est
 vous qui sonnez, et elle veut aller à la gare pour vous voir
+arriver.
 
 Toute la journée, je me demande où vous êtes et ce que
 vous faites; quand je ferme les yeux, je vous vois en chemin de fer ou bien à l'hôtel, et il me semble que si j'étais
@@ -81,6 +85,10 @@ que vous faites. Je ne t'en dis pas plus long, parce que
 Louise me tourmente pour aller chez les petits Silly. à
 Portez-vous bien et revenez vite.
 Paul à M. de Tucé
+Juillet 1858.
+Mon cher oncle,
+
+Où es-tu? Que fais-tu? Que deviens-tu? Où vas-tu?
 
 Comment vas-tu?.. Pour nous, nous nous plaisons beaucoup à Genève, où nous sommes très bien accueillis.
 
@@ -100,7 +108,7 @@ Maman est allée à Valence et elle n'est restée que trois;
 jours en voyage, grâce au chemin de fer que nous avons
 
 vies parallèles d'un soldat et d'un écolier CAE
-maintenant. Fernand est toujours à la banque, Alix continue ses leçons de dessin; pour moi, j'ai un prix de HER
+maintenant. Fernand est toujours à la banque, Alix continue ses leçons de dessin; pour moi, j'ai eu un prix de HER
 “littérature et un accessit d'arithmétique. La distribution A
 des prix est ici une fête nationale; la ville entière prend
 part au plaisir des écoliers. La grande salle du Bâtiment
@@ -127,7 +135,9 @@ qu'à maman qui la gâte un peu moins que nous tous. Je
 voudrais bien commencer la peinture avec Alix, mais tant
 que je suis au collège le temps me manque. Je m'en console:
 en faisant parfois des vers.
-.… Les prix que tu as obtenus à la distribution me font
+de Tucé à Paul
+Juillet 1858. .…
+Les prix que tu as obtenus à la distribution me font
 À voir que tu sais faire marcher de front les sciences et les
 4 lettres. Je suis maintenant fort occupé; nous sommes en
 inspection générale. C'est l'examen passé par un général de -
@@ -160,7 +170,7 @@ C'est seulement dans les romans qu'on trouve des -
 héros parfaits; les hommes réels ont des moments de
 
 faiblesse et je me propose de faire ici des portraits à
-ressemblants, je ne flatterai donc ni les autres ni moi-
+ressemblants, je ne flatterai donc ni les autres ni moimême.
 Nous dormions, Fernand et moi, dans une petite;
 chambre donnant sur une cour intérieure. Souvent mon
 
@@ -192,6 +202,7 @@ mots qui m'aideraient à me souvenir des autres. Nous
 520 récitions par écrit, méthode excellente, adoptée par les
 : maîtres qui veulent bien consacrer leurs veilles à la
 fastidieuse correction des copies. Peu expert dans l'art.
+de tromper, je fus pincé, et la gravité de ma faut
 Pit, m'apparut aussitôt. Elle était préméditée; je pouvais
 : enlever un prix à un camarade à la fin de l'année.
 Ta Voler une place n'est pas plus beau que voler eee
@@ -208,10 +219,11 @@ m'épargna les reproches. Un de ces regards noirs que
 je craignais tant, et ce fut tout.
 
 J'ai gardé à M. Oltramare un souvenir reconnaissant
-pour sa noble manière de punir. Avec ce tact que possèdent seuls les vrais instituteurs, il avait à qui il -
+pour sa noble manière de punir. Avec ce tact que possèdent seuls les vrais instituteurs, il avait vu à qui il -
 avait affaire; en s'adressant à ma conscience, à ma
 dignité, il espérait les éveiller et les fortifier. Ce fut, je
 crois, la première et la dernière indélicatesse que j'aie
+commise.
 
 Plus tard, par exemple à l'École des Beaux-Arts, dans
 les concours d'esquisse pour le prix de Rome, la plupart de mes camarades apportaient de contrebande
@@ -221,6 +233,7 @@ se doit à soi-même ». Une petite victoire remportée sur
 
 ; de mauvais instincts procure d'ailleurs un plaisir plus
 vif que la fausse gloriole d'un honneur injustement
+acquis.
 
 On faisait alors des vers latins, ce qui est un petit
 jeu très amusant. Un autre exercice excellent consistait
@@ -229,12 +242,14 @@ jeu très amusant. Un autre exercice excellent consistait
 du bulletin qu'il me donna à la fin de l'année scolaire 1858-59:
 
 « Milliet est du nombre des élèves qui rendent à un maître la
+tâche douce et dont il a regret de se séparer.
 louer de sa bonne volonté et de son excellent esprit. Quant à
 l'état de son instruction, je l'exhorte à se mettre sérieusement à
 
 ; VYœuvre pour combler des lacunes fâcheuses dans l'histoire, dans la
 géographie, et surtout dans le grec et le latin. Il a très bien réussi
 dans la récitation et dans la composition française.
+à « A. OLTRAMARE, régent. »
 
 vies parallèles d'un soldat et d'un écolier SOS
 à mettre en prose quelques vers français d'auteurs
@@ -259,7 +274,7 @@ Thonon un bocal contenant le cœur et les intestins d'un
 enfant empoisonné par sa mère. Il fallait qu'il reconnût si
 le corps contenait ou non de l'arsenic. M. Dumont a d'abord
 ! fait une expérience sur le cœur et une partie des intestins.;
-È Il les a fait brûler, les a fait passer dans une foule de cornues et d'alambics; enfin nous avons apparaître sur la
+È Il les a fait brûler, les a fait passer dans une foule de cornues et d'alambics; enfin nous avons vu apparaître sur la
 ; porcelaine les terribles taches qui constatent la présence
 du poison; ces taches sont brunes et métalliques, ou plutôt
 métalloïdiques. Cela m'a fait une singulière impression. Je
@@ -268,7 +283,7 @@ chez mon ami Miche] Rey.
 
 étoyais voir cette mère empoisonnant son enfant, puis ses 1%
 remords, sa condamnation, son exécution... tout cela dans
-cette tache! M. Dumont faire une seconde expérience “7
+cette tache! M. Dumont va faire une seconde expérience “7
 . sur le reste des intestins; il doit retrouver de l'arsenie dans RES
 un tube et former ce qu'on appelle l'anneau. Michel remuait
 le cœur de l'enfant pendant qu'on le faisait cuire. N'est-ce
@@ -280,6 +295,7 @@ toute sa vie. Madame Milliet, tout en laissant à Fernand
 liberté complète dans le choix d'une carrière, s'efforçait
 de le faire réfléchir mûrement, et lui demandait de bien
 peser les avantages et les inconvénients de chaque
+profession.
 Fernand adressa donc à son père ses Réflexions sur
 le choix d'un avenir. — En voici la substance: 1:14;
 Il pense d'abord à l'état militaire, puis à la marine,
@@ -291,13 +307,15 @@ vent, les guerres n'ont d'autres motifs que de puériles
 querelles de monarque à monarque. Bientôt toutes
 les limites s'effaceront; les peuples sauront mieux employer leurs forces, leur intelligence et leurs richesses
 LE. qu'à la destruction. Les armées permanentes sont CSS
-: Avocat? « Les chicanes du barreau me semblent bien
+appelées à disparaître. » :
+Avocat? « Les chicanes du barreau me semblent bien
 mesquines et les accoutrements ridicules ne sont pas
 
 'HÉSRNSE vies parallèles d'un soldat et d'u écolier
 RAR de mon goût. (1) Puis cette justice humaine qui pun es
 2 le crime, ne sait pas le prévenir et ne récompense
-“. Fonctionnaire? « Il faudrait savoir flatter le pouvoir
+De jamais la vertu. » “.
+Fonctionnaire? « Il faudrait savoir flatter le pouvoir
 he” et mettre à sa disposition son honneur et sa conscience. »
 jee. Prêtre? « Je n'ai pas foi dans les pratiques de la
 ligion. Je sais que, pour les personnes qui ne regardent
@@ -321,8 +339,9 @@ pas celui qui est restreint dans une boutique, où RUE
 marchand, s'il veut s'enrichir, est forcé de devenir un
 Je voleur. (2) Ce que je veux, c'est être commerçant en
 2% (1) La considération du êostume tient une place souvent EXCesETS sive dans l'esprit des jeunes gens au moment de choisir une pro
-(2) Fernand avait cette anecdote racontée par Ch. Fourier:
+(2) Fernand avait lu cette anecdote racontée par Ch. Fourier:
 Lac « Je remarquai, dès l'âge de six ans, le contraste qui existe entre
+le commerce et la vérité. On m'enseignait au catéchisme et FLE
 70 l'école qu'il ne fallait jamais mentir; puis on me conduisait au
 : magasin pour m'y façonner de bonne heure au noble métier du Le
 mensonge ou art de vente. Choqué des tricheries et
@@ -349,8 +368,9 @@ leurs produits; c'est lui qui pousse les hommes à faire
 la conquête de leur planète par l'industrie. REPRISE
 « Je viens, cher père, de t''exposer les raisons quime:
 décident pour le commerce. Tu connais mon caractère;
-, c'est à toi de juger si j'ai bien les choses sous leur -
+, c'est à toi de juger si j'ai bien vu les choses sous leur -
 véritable point de vue. Je m'en remettrai toujoursäta
+es Frs.
 xigilante affection. Sois convaincu que, lorsque tu
 que je voyais, j'allais tirer à part les marchands et les leur révéler. PRE 2 es
 A Lun d'eux, dans sa plainte, eut la maladresse de me déceler, ce
@@ -374,17 +394,21 @@ acceptait ces occupations sédentaires, si peu conformes
 sont proportionnelles aux destinées ». Un beau jour,
 sans prévenir personne, Fernand disparut. Il était parti
 pour Turin, afin de s'engager comme volontaire dans
-larmée de Garibaldi. -
+larmée de Garibaldi.
+
+FERNAND -
 
 Solférino. — Armistice. — Le Mont Tonale. — Chasse à
 l'ours. — Le retour.
 
 Fernand à son ami Baptiste Rey (1)
+Cher Baptiste,, ;
 Je t'écris à la hâte ces quelques lignes pour te prier de:
 tranquilliser mes parents. Je suis parti hier soir à huit
 heures par la diligence, demain matin je serai à Turin et
 engagé immédiatement. Il est done complètement inutile de
 faire aucune démarche pour me faire revenir, il serait trop
+tard.
 (1) Je donne ici quelques lettres de mon frère, mais c'est son
 histoire seule qu'elles racontent. Celui qui chercherait dans les
 pages qui suivent un récit de la guerre d'Italie, serait entièrement à
@@ -405,7 +429,7 @@ Hervé le; cts pee 1)
 vies parallèles d'un soldat et d'un écolier
 J'écrirai de Turin à mes parents pour leur donner mes
 raisons d'avoir agi ainsi; en attendant, qu'ils soient tranquilles et me pardonnent le chagrin que je leur cause. Je
-les embrasse mille et mille fois. Que j'ai de peine à
+les embrasse mille et mille fois. Que j'ai eu de peine à
 retenir mes larmes lorsque je suis parti, seul, sans un ami,
 mais il le fallait. Pardonne-moi aussi la blague que je ai
 contée; si je t'avais dit la vérité, tu m'aurais retenu, et je
@@ -418,6 +442,7 @@ actes: s'il s'engagea, ce fut au service d'une noble
 cause. Ce qui l'avait enthousiasmé, c'était le courage, -
 le désintéressement absolu, les victoires invraisemblables de Garibaldi, entré le premier en Lombardie,
 à Côme, et partout entraînant les populations sur son
+passage.
 A côté de cette politique d'enthousiasme, il y avait la
 politique d'intérêt et de dissimulation.
 La bombe d'Orsini avait rappelé à Napoléon III la
@@ -447,13 +472,14 @@ j'ai été reçu. (1) Je ne sais pas dans quel corps on m'en- » verra; sitôt q
 - cela me fera de recevoir de vos nouvelles! Mon Dieu, pourquoi vous ai-je quittés? Le voici: je vous ai déjà parlé du
 à bureau; j'avais pris cette vie sédentaire en horreur, puis
 FE. j'aurais voulu contribuer à la délivrance du peuple italien.
-Le Vous ayant sondés à cet égard, j'ai que vous ne voudriez;
+Le Vous ayant sondés à cet égard, j'ai vu que vous ne voudriez;
 - jamais; c'est alors que j'ai pris la résolution que je viens -
 Re. d'exécuter. Jusqu'à présent, j'ai été trop heureux, il me faut
 absolument manger un peu de vache enragée. Ce métier de
 
 "7 gratte-papier ne me valait rien, je ne suis bon qu'à faire un
 -. soldat. C'est moi seul qui ai pris cette résolution, personne
+ne m'y a entraîné; je n'en ai parlé à aucun de mes amis,
 4 ils m'auraient retenu.
 Maintenant, cher père et chère mère, il me reste à vous
 - demander pardon du tourment et du chagrin que je vous
@@ -481,7 +507,7 @@ les forces de mon âme; avec quel bonheur je vous reverrai;
 ME je t'en prie, tranquillise-toi; j'avancerai, je ferai mon
 chemin; ne crains rien; souviens-toi de notre conversation 3 #3
 de samedi à diner. La guerre n'est pas si terrible qu'on se
-es le figure. Et toi, mon cher père, que n'ai-je te serrer au
+es le figure. Et toi, mon cher père, que n'ai-je pu te serrer au
 moins la main avant de partir et recevoir tes recommanda- -
 tions. Paul, Alix, écrivez-moi souvent; racontez-moi toute
 ES votre vie; et vous lisant, je croirai être encore près de vous...
@@ -494,6 +520,7 @@ Cette guerre finie, je reviendrai vers vous, j'aurai une. Se
 position faite. Voyez tout en beau. A quoi bon se déses- …
 pérer? — Je suis jeune, bien portant, l'avenir est tout rose
 devant moi; s'il y a quelques épines, je les écarterai
+gaiement.
 Je veux vous raconter un peu mon voyage: je suis parti se
 samedi soir à huit heures par la diligence, ne pouvant pas …
 prendre le chemin de fer sans passeport. J'ai emporté dans
@@ -517,6 +544,7 @@ Je suis avec Michel (Rey) qui n'a pas encore terminé ses ne
 
 examens de droit, Il m'a appris qu'Émile (Reynaud) n'était
 pas avec Garibaldi à Côme, mais que sa Légion allait le
+rejoindre. IL à fait des masses de conquêtes à Turin.
 Je voudrais bien rejoindre aussi Garibaldi; je ferai plus
 probablement partie des Chasseurs des Apennins. CEE
 … Adieu cher père, adieu ma bonne mère, adieu Paul, Alix, "23
@@ -529,7 +557,7 @@ Chère mère, surtout je t'en supplie, ne te crée pas de
 Ton enfant chéri, (2) ASE
 Je trouve enfin un petit moment de libre pour t'écrire. Je
 suis à la citadelle, où l'on n'est pas mal du tout. Je fais
-l'exercice toute la journée. Hier, j'ai entrer ici cinq cents
+l'exercice toute la journée. Hier, j'ai vu entrer ici cinq cents
 prisonniers autrichiens, pris tout dernièrement à une SÉSE
 victoire que nous (3) avons remportée. Beaucoup d'entre dite
 eux étaient Italiens et tout contents d'être prisonniers. Jai
@@ -559,6 +587,7 @@ et un certificat de bonne conduite du consul français ou ge.
 du maire de Genève. Si je présente cela aux chefs, ils auront
 plus d'égards pour moi... (1) Ma bonne mère chérie n'a rien;
 à craindre, je ne serai pas envoyé au feu avant quelque
+temps.
 Adieu, cher père, ton fils qui t'aime et te chérit.
 Ma chère amie, ne.
 J'ai été bien surpris en apprenant le coup de tête de
@@ -581,7 +610,7 @@ que je mène ici, moi qui porte un sabre depuis plus de
 vingt ans, et qui ne suis allé ni en Afrique, ni en Crimée et à
 peut-être n'irai pas en Italie. 3 À
 Le 7" Lanciers fait partie de l'armée de Paris.
-; (Il n'avait pas s'engager d'une façon définitive sans papiers.
+; (Il n'avait pas pu s'engager d'une façon définitive sans papiers.
 
 3 mon escadron est au dépôt, ce qui me fait désirer encore
 plus vivement mon épaulette de chef d'escadrons, c'est la
@@ -603,16 +632,19 @@ foncé à lisérés rouges, une grande capote bleue, le pantalon:
 2 gris ou noir, avec une bande verte et enfoncé dans des
 guêtres bleu clair, le ceinturon de la baïonnette est noir.
 Les officiers sont mis comme nous, sauf qu'ils portent un
-; Le 2 juin, Garibaldi, à la tête de ses Chasseurs des
+À sabre. ;
+Le 2 juin, Garibaldi, à la tête de ses Chasseurs des
 Alpes, avait battu une seconde fois les Autrichiens
 devant Varèse. Ce fut un grand regret pour Fernand
 - de n'avoir pas pris part à cette bataille, ni à celle de
-- Le 4 juin 1859, l'armée française avait remporté à
+Côme. -
+Le 4 juin 1859, l'armée française avait remporté à
 - Magenta une grande victoire. Napoléon III comman-
 É dait; son plan, qui avait pour objectif Milan, échoua
 54 (1) Les militaires sont presque aussi coquets que les jolies
+femmes. ;
 
-; llèles d'un soldat et d'un école
+llèles d'un soldat et d'un école
 ke: complètement. Les grenadiers et les zouaves, dont:
 l'élan était irrésistible, réussirent à s'emparer du Ponte-: …
 ES Nuovo. Mais l'ennemi ayant repris l'offensive, la
@@ -634,7 +666,7 @@ Le rages, et les populations entières, électrisées, prenaient
 se les armes. Garibaldi possédait au plus haut degré les “4
 ; qualités qui manquèrent totalement à d'Aurelles et à.
 Trochu: l'audace et la confiance. (1)
-à (1) Plus tard, pendant un long séjour à Rome, j'ai souvent
+à (1) Plus tard, pendant un long séjour à Rome, j'ai eu souvent
 ". é l'occasion de voir de près Garibaldi, et chaque fois sa présence
 soulevait les mêmes acclamations passionnées. Il ne portait plus
 la chemise rouge; son costume était arrangé avec art: toque élégante, cache-nez jeté en écharpe, manteau de drap gris, drapé à
@@ -675,6 +707,7 @@ LE tu veux m'envoyer de l'argent, tu peux m'en envoyer par
 lettres ou autrement, si tu trouves quelque moyen plus
 ©. venable. Tu comprendras que, quand on est depuis cinq
 heures du matin jusqu'à huit.et demie à l'exercice, et que: Se
+l'on n'a rien dans le ventre, l'on est bien aise de se payer un se
 petit verre pendant un repos. Pendant la journée, si je ne SE
 prenais pas quelque chose à la cantine, je tomberais vite __.
 malade; notre soupe est du riz, et toujours du riz, aveeun
@@ -682,7 +715,7 @@ Se -petit morceau de bœuf; j'ai assez de pain, mais ce n'est pas __..
 . trop bon à manger sec, surtout celui-là qui l'esi diablement.
 
 vies parallèles. d'un soldat et d'un écolier
-Dis bien à papa que si j'ai un instant l'intention
+Dis bien à papa que si j'ai eu un instant l'intention
 d'entrer dans l'armée française, c'est en la voyant si belle,
 mais je savais combien cela aurait déplu à papa, et moimême en y réfléchissant je n'ai pas voulu...
 Notre capitaine parle très bien français; il veut que sa
@@ -708,14 +741,15 @@ tard, quand j'en saurai assez, je ne dirai pas non. Les
 Français sont disséminés dans toutes les compagnies et
 n'en forment pas une seule, comme tu le croyais.
 Adieu, chère et bonne mère, je te demande mille fois
-pardon de la douleur que je t'ai causée; c'est mon seul
+pardon de la douleur que je t'ai causée; c'est là mon seul
 regret, avoir causé de la peine à vous, mes chers parents,
 toujours si bons pour moi. J'ai pleuré aussi en lisant ce …
 que tu me dis de Louise. Pauvre petit chiffon! Je l'embrasse
-de tout mon cœur. Je n'ai embrasser qu'elle et toi au
+de tout mon cœur. Je n'ai pu embrasser qu'elle et toi au
 départ, et encore pas comme je l'aurais voulu. Je me
 cache chaque fois que je lis vos lettres pour pleurer, et
 maintenant que je vous écris, les larmes me viennent aux
+yeux.
 ù Mais, allons, point de tristesse, nous nous reverrons
 
 tous. Quelle joie! oh, quel jour de fête pour moi quand je
@@ -730,7 +764,7 @@ et demie, tout cela sans manger. Réception magnifique,
 bravos, bouquets, etc…., etc... La ville nous a payé double
 ration de vin, du salé, enfin nous avons été admirablement
 bien traités.
-Avant-hier, il y a une révolte au régiment. Le bruit
+Avant-hier, il y a eu une révolte au régiment. Le bruit
 avait couru que nous restions en garnison à Plaisance. Après à
 Vappel, tous se sont mis à crier: Vive Garibaldi! Vive la
 guerre! Nous voulons partir! Les officiers arrivent et l'un;
@@ -755,10 +789,12 @@ le Pô. C'est un grand beau fleuve, l'eau est trouble comme
 . celle de lArve et assez froide. Il fait ici une chaleur épouvies parallèles d'un soldat et d'un écolier
 vantable, aussi tout le monde ne sort-il que le soir. a voit
 des toilettes superbes, portées par des femmes qui méritent
+bien ce luxe. Je n'ai jamais vu de pays où il y
 25 belles femmes! C'est maintenant que je regrette de ne
 tre pas savoir l'italien, j'aurais donné des leçons de français
+à quelques-unes.
 Vous devez avoir entendu parler de la grande bataille qui
-LÉPIESR Les alliés ont trente mille hommes mis hors de combat
+LÉPIESR Les alliés ont eu trente mille hommes mis hors de combat
 À et les Autrichiens près du double. Ceci, je le tiens d'un em- pee
 ployé de l'Intendance française. Ici, on fait évacuer l'hôpital.
 Les malades sont dirigés sur Alexandrie, pour faire place
@@ -771,6 +807,7 @@ On vient de nous donner des sacs pris aux Autrichiens.
 La On a aussi créé dans notre régiment des premiers soldats
 qui ont le sabre; ce sont tous ceux qui ont déjà servi autre
 Te fois. Ils ont un sou de plus. Tu dois bien penser que je n'en
+suis pas.
 Re:: La bataille de Solférino commença à quatre heures
 du matin. D'un côté 170.000 Autrichiens et 500 pièces
 me d'artillerie; de l'autre, 150.000 hommes et 400 pièces. La
@@ -792,7 +829,7 @@ toutes les langues, contribua beaucoup à l'organisation:
 des secours aux blessés. Les plénipotentiaires de douze
 grandes puissances signèrent, le 2 août 1864, les dix
 - articles de la Convention de Genève, et la Croix Rouge
-sur le drapeau blanc protégea désormais les ambu-
+sur le drapeau blanc protégea désormais les ambulances.
 È Quelques jours après t'avoir écrit, nous sommes partis de
 Plaisance et nous sommes venus ici dans le Tyrol. Sur
 toute la route nous avons été admirablement reçus, à Milan
@@ -820,7 +857,7 @@ TE 12 juillet. Mon lieutenant m'a payé les 30 francs et je lui
 ai endossé la traite. Il était bien temps que cela arrive, car
 BEN je ne battais plus que d'une aile. pre
 Nous sommes sous (les ordres de) Garibaldi, et formons
-Pre: son #4" régiment. Du reste on nous licencier prochai- …
+Pre: son #4" régiment. Du reste on va nous licencier prochai- …
 : nement et j'espère vous voir dans quelque temps. Rien qu'à
 cette idée, je ne me sens pas de joie, je deviens comme fou:
 Quel bonheur quand je vais pouvoir vous embrasser tous,
@@ -831,10 +868,11 @@ maigre, mais pas très brûlé par le soleil, car ici dans les
 LE montagnes il fait déjà bien froid; la neige et les ours ne
 ? sont pas loin de nous. Pour nous soutenir, nous faisons tous
 les jours du café et nous en avalons de pleines gamelles.
-C'est cela qui m'a guéri et m'empêche d'être malade main-
+C'est cela qui m'a guéri et m'empêche d'être malade maintenant.
 Ne soyez pas inquiets de ma santé. J'ai appris avec plaisir
 que Louise se portait à merveille. Dis-lui de moins blaguer
 sur mon compte, car si ce n'est un coup de baïonnette que
+j'ai flanqué en duel à un Italien de ma compagnie, je n'ai
 pas fait de grandes prouesses. (1)
 : Bonneville, le 2 août 1859.
 He. « … Fernand est à Edolo; il ne m'écrit rien de précis sur son
@@ -844,7 +882,7 @@ KES vers. Un jour la bombe éclate et nous nous disputons à propos de. me
 …_._..pas grand chose, je lui flanque une gifle. Alors mon individu, sans
 KES rien dire, prend son fusil et me fait un signe. Je le comprends de
 ( suite, je prends le mien et accompagnés chacun de deux amis,
-nous sommes allés à un quart d'heure du village et nous nous …
+nous sommes allés à un quart d'heure du village et là nous nous …
 LITE sommes battus à la baïonnette. Le combat ma pas duré cinq
 
 Assurément il est très beau de donner sa vie pour SE
@@ -858,13 +896,15 @@ tués. Aujourd'hui, le Tribunal de la Haye pourrait
 payer aussi cher. Telle est, je crois, la leçon que l'aïeul SE
 4 devrait tirer de ces événements tragiques, lorsqu'il les …_.
 - raconte à ses petits-enfants. CEE
-… Après avoir écrit ma lettre à Alix avec des ambrunes, (1) Es
+août 1859. …
+Après avoir écrit ma lettre à Alix avec des ambrunes, (1) Es
 .” j'ai reçu la tienne du 26 juillet. Nous sommes partis ce
 - matin de cette maudite montagne et, après huit heures de
 - marche, sans la moindre croûte de pain dans le ventre,
 . nous sommes arrivés à Edolo, pays un peu plus civilisé.
 Notre licenciement est décidé, et l'on fait partir cinquante
 hommes par jour de chaque bataillon. L'autre jour j'étais
+en sentinelle avancée au Mont Tonale; quatre déserteurs TERRE
 autrichiens se sont présentés devant moi et je les tes
 emmenés. Je me rappellerai longtemps.les misères que sen
 nous avons subies. Tu ne saurais V'imaginer le nombredes +3
@@ -890,7 +930,7 @@ point de bas, ni de linges de pieds à mettre dedans.
 Jamais je ne m'en rassasierai, chère mère. Si tu savais
 À comme je pensais à vous, surtout lorsque j'étais en sensi tinelle. Je me figurais toujours être au milieu de vous, puis
 5 tout à coup j'entendais des pas et j'étais forcé de donner le:
-Halte! Qui là? et de demander La parola d'ordine. Il faut
+Halte! Qui va là? et de demander La parola d'ordine. Il faut
 à - te dire que j'ai fait des progrès effrayants en maltais, c'est-
 à-dire en italien.;
 .. Allons, adieu, chère mère, je vous embrasse tous, papa,
@@ -898,6 +938,7 @@ Paul, Alix, Louison. Que l'on est heureux de savoir qu'ily
 à a toujours quelqu'un.qui vous est cher, qui pense à vous
 4 et que l'on n'est pas seul dans la vie!
 ; Ton fils qui t'adore,
+août 1839.
 Me voilà dans le désespoir. Figure-toi que l'on nous fait
 de retourner en arrière. Ma compagnie part demain pour
 Vezza. Le licenciement n'avance pas du tout. Je bous;
@@ -908,14 +949,14 @@ d'impatience de vous revoir, je suis comme un fou. Encore
 É Lovera, le 19 septembre 1859.
 ë. Cher père,
 Depuis ma dernière lettre, nous sommes remontés au
-1; Mont Tonale, où je te réponds que nous n'avons pas
+1; Mont Tonale, où je te réponds que nous n'avons pas eu
 chaud. Nous nous sommes battus à coups de boules de
 neige, et nous avons été à la chasse à l'ours..La première
 4 fois, nous ne l'avons pas vu, mais nous avons trouvé
 un mouton qu'il venait d'étrangler et que les bergers
 l'avaient forcé d'abandonner. Alors, le soir, nous y sommes
 4 - retournés, sept hommes avec le lieutenant, et nous nous
-Et sommes mis à l'affût. Nous avons passé une partie de la
+Et sommes mis à l'affût. Nous avons passé là une partie de la
 
 nuit. Enfin, maître Martin est venu et nous l'avons tué. Tu
 ne saurais croire quel régal nous avons fait avec. Toute la
@@ -926,7 +967,7 @@ Enfin, enfin je vais vous revoir! Demain ou après-demain
 j'aurai mon congé. Il est temps que j'arrive à Turin pour
 avoir de l'argent, car voilà longtemps que je n'en ai plus,
 ce qui n'est pas agréable du tout dans ce pays de sauvages.
-.… Il paraît que l'on nous donner des médailles, mais;
+.… Il paraît que l'on va nous donner des médailles, mais;
 je ne suis pas sûr de cela.
 Chère mère, )
 Figure-toi que l'on nous a encore retenus dix jours à Bergame pour nos congés. Maintenant je l'ai, ce n'est pas trop
@@ -960,8 +1001,9 @@ Le Mille livra à Garibaldi la Sicile et le Royaume de Naples. Ce fut
 - une promenade triomphale; les Chemises Rouges s'emparèrent de
 74 la Calabre sans combat, et ne trouvèrent qu'une faible résistance
 sur le Vulturne et à Capoue. Acclamé par les Napolitains, GariAE baldi fut nommé dictateur des Deux-Siciles, mais son désinliéreset sement égalait sa bravoure; il s'empressa de remettre le pouvoir.
+à Victor-Emmanuel.
 En 1862, nouvelle campagne de Garibaldi: « Rome ou la mort! »
-Tel était son cri de guerre. Alors il vit se dresser contre lui ce
+Tel était son cri de guerre. Alors il vit se dresser contre lui ce nu
 même gouvernement qui avait si bien profité de ses victoires,
 ; mais nosait pas résister aux exigences de la diplomatie. Battu
 ; près de Reggio, Garibaldi fut cerné à Aspromonte et blessé griès
@@ -989,11 +1031,12 @@ tableau peint par Lugardon. — Débuts de J. Nicole dans
 le professorat. — Seize ans. — Vers contre la moquerie. —
 
 Une mystification littéraire. — Vacquerie et le Romande Les privations, les fatigues, les dangers, rien n'avait
-dégoûter Fernand de la vie militaire. Aussitôt que
+pu dégoûter Fernand de la vie militaire. Aussitôt que
 sa santé fut un peu rétablie, il s'engagea à Lyon dans
 l'armée française et obtint d'être envoyé en Algérie, où.
 il alla rejoindre son oncle.
 Valence, le 9 février 1860.
+Mon cher ami,
 
 Hier, vers deux heures de l'après-midi, un grand et beau
 jeune homme est entré dans mon étude. Je l'ai salué et lui
@@ -1004,7 +1047,7 @@ ai demandé à qui j'avais l'honneur de parler. Il a fallu qu'il
 vies parallèles d'un soldat et d'un écolier se
 déclinàt le nom de Fernand pour me mettre sur la voies
 alors la connaissance a été bientôt refaite. Chez madame:
-; Marquet, (1) s'est mieux passé; on a dit: « Mais je crois à
+; Marquet, (1) ça s'est mieux passé; on a dit: « Mais je crois à
 que c'est Fernand! » Une dame qui était en visite, madame
 Gérin, a dit: « Voici un jeune homme qui ressemble bien à
 : madame Milliet; ne serait-ce pas son fils? ». Fernand est
@@ -1016,6 +1059,7 @@ très causant, très agréable. Je l'ai conduit jusqu'au wagon,
 Nous avons été très enchantés des bonnes manières, de
 À la tenue, de l'affabilité de ce jeune homme; il est tout à fait
 À gentil, et je suis heureux d'en faire compliment à son
+père et à sa mère.
 Ce brave et excellent garçon était malheureusement
 d'une faiblesse extrême, lorsqu'il s'agissait de lutter
 contre l'attrait du plaisir. Il se laissait trop facilement
@@ -1027,22 +1071,24 @@ Marseille, je vais t'expliquer comment cela se fait. A peine
 arrivé ici, j'ai fait viser ma feuille de route à l'intendance;
 à mais le lendemain matin, jour de l'embarquement, une tem-
 : pête affreuse! Malgré cela, je me suis rendu sur le bateau,
+où j'ai payé ma place de secondes, et là, le capitaine m'a
 à dit que l'on ne partirait pas avant demain matin, à huit
 6 heures; si bien que je suis sorti, accompagné de plus de la
+Autre amie d'enfance.
 
 moitié des passagers, pour aller manger et coucher en ville,
 et le lendemain matin, à six heures, je suis arrivé comme
 les roues du bateau se mettaient en mouvement. Me voilà
 donc cloué ici pour jusqu'à vendredi prochain. Je suis avec
 un jeune brigadier de mon régiment qui sort de l'école de
-Saumur et qui rejoindre aussi. Tu dois penser quelle
+Saumur et qui va rejoindre aussi. Tu dois penser quelle
 contrariété j'ai éprouvée: d'abord je perds ma place de
 secondes, et ensuite je mange tout l'argent que j'emportais
 pour le confier à mon oncle. De plus, mon sac est parti
 avec le bateau, de sorte que je suis sans effets...
 Ma bonne mère,
 
-Tu as recevoir ma première lettre qui te disait que
+Tu as dû recevoir ma première lettre qui te disait que
 j'avais manqué le bateau. Il vient de m'arriver quelque
 chose de bien plus désagréable encore. Lorsque je voulus
 me rembarquer vendredi passé, le capitaine me dit que
@@ -1053,8 +1099,9 @@ jure que lorsqu'on m'a annoncé cela, je me serais volontiers
 
 - brûlé la cervelle. C'est un joli début! Il n'y a cependant pas
 de ma faute, car j'ignorais absolument qu'il n'était pas permis de rester en ville. Comment mon oncle va-t-il prendre
+cela? .…
 
-.… Me voilà bientôt à la fin de mon temps qui me paraît
+Me voilà bientôt à la fin de mon temps qui me paraît
 bien long. Pour se disiraire, on tend des trappes à prendre
 les rats, on fabrique de la chandelle avec la graisse de nos
 portions de viande, afin de pouvoir veiller un peu. A côté,
@@ -1071,18 +1118,19 @@ moi, car ils veulent absolument me quitter.
 : vies parallèles d'un soldat et d'un écolier
 É J'oubliais de te dire que les dimanches nous allons à la Se
 à messe et que nous chantons des cantiques.;,
+Vendredi.
 Grande nouvelle, je pars aujourd'hui.
 à Fernand est enfin arrivé à Constantine par un beau temps
 à et en bonne santé... À Philippeville, on lui a refusé l'autoa risation de prendre la diligence; il a donc été obligé de
 faire les étapes à pied. Il est arrivé pas trop fatigué de ses
 Eu”. trois jours de marche.
-FE: Il n'a pas retrouver son sac, ainsi il est bien perdu;
+FE: Il n'a pas pu retrouver son sac, ainsi il est bien perdu;
 ; seulement il avait conservé son portefeuille contenant son
 congé de la Légion italienne, et la lettre de Félix (son père).
-pour M. Franq. Comme il n'avait pas les perdre à la;
+pour M. Franq. Comme il n'avait pas pu les perdre à la;
 prison de Marseille, il les a perdus immédiatement en
 débarquant à Philippeville. J'en ai été fàché, car son congé
-3 aurait lui être utile un jour, et la lettre de Félix auraït
+3 aurait pu lui être utile un jour, et la lettre de Félix auraït
 5 fait plaisir à M. Franq. Il a reçu Fernand de la manière la <.
 : plus aimable et l'a emmené déjeuner avec lui... Au quartier,
 Be:: il y avait une revue du général. Fernand a un peu fait
@@ -1110,7 +1158,7 @@ de lit avec le trompette, vieux troupier qui doit lui
 apprendre les détails du métier.
 
 Nous partons pour Bône au premier jour. Une révolte
-vient d'éclater dans le Sud; il paraît qu'il y a une affaire
+vient d'éclater dans le Sud; il paraît qu'il y a eu une affaire
 très chaude.
 
 Fernand à sa mère
@@ -1177,6 +1225,7 @@ LES ses deux chevaux dont il tenait les bridons dans sa
 44 lancent dans deux voies opposées, et chacun d'eux,
 É sous l'influence de milieux différents, subir dans sa
 manière de penser et d'agir des modifications jpro=
+fondes.
 ee: Assurément, dans nos universités, on ne fait pas une ce
 place assez grande aux exercices physiques. Les Grecs.
 d'autrefois avaient de meilleurs principes d'éducation,
@@ -1193,6 +1242,8 @@ ES. L'existence matérielle étant assurée, l'homme n'a plus
 
 - propos de n'importe quoi, et cet état d'âme prolongé
 . créer chez ses descendants de fâcheuses tendances
+
+héréditaires.
 
 Entre le Collège et l'enseignement supérieur de l'Uni-
 … versité, il y avait alors, à Genève, une transition: le
@@ -1238,7 +1289,7 @@ heureuses années de notre vie.
 ; Il existe à Genève plusieurs Sociétés d'étudiants et,
 chacune d'elles étant peu nombreuse, l'intimité s'établit
 à naturellement entre des camarades qui tous se con-
-; naissent bien. C'est l'utilité et le charme de ces réu
+; naissent bien. C'est là l'utilité et le charme de ces réu
 nions: on y trouve un terrain favorable pour faire
 È germer et fleurir de durables sympathies. Après les …
 relations fortuites et passagères de l'enfance, avant les …
@@ -1259,8 +1310,9 @@ allemands: le spirituel E. Richard qui devint un avocat très en
 6 vogue et qui joua un rôle politique important comme Conseiller
 4 d'Etat. Un peu plus avancés dans leurs études étaient nos amis de
 3 la Société de Belles-Lettres, Roehrich, Balayoine et Doret qui sont
+d'éloquents pasteurs. -
 
-- lourd), et même un Censeur, dont la frimousse imberbe
+lourd), et même un Censeur, dont la frimousse imberbe
 
 répondait mal à ses graves fonctions. Il les remplissait
 
@@ -1283,6 +1335,8 @@ admiré combien l'habitude de chanter en chœur est un -
 ; bien remplir sa partie dans un ensemble harmonieux.
 
 C'est sur ce modèle que devraient se régler toutes les
+
+À organisations collectives.
 
 Chaque séance littéraire était suivie d'une réunion
 
@@ -1314,6 +1368,8 @@ de Zago, dont personne ne voulait, mais comment trouver une;
 Desdémone? Un travesti eût été ridicule; le rôle fut sans façon A
 — supprimé. L'inconsciencé de la jeunesse a seule de pareilles
 
+audaces.
+
 vies parallèles d'un soldat ‘et d'un écoier.
 : Ses donne ma démission! » On le suppliait de garde
 charge, ce dont il avait grande envie, et il finissait par
@@ -1329,7 +1385,7 @@ FRE Désireux de rétablir notre bonne renommée, les étu=
 É diants sobres regrettaient de favoriser de leurs deniers; À
 lintempérance de quelques camarades. Ils deman- …
 4 dèrent que chacun payât ses consommations person-.
-4 »elles. De des protestations indignées, au nom de la
+4 »elles. De là des protestations indignées, au nom de la
 bonne camaraderie et de la solidarité.?
 Pour mes débuts à la Société de Belles-Lettres,
 j'écrivis dans un petit recueil humoristiqüe, intitulé le
@@ -1349,7 +1405,9 @@ _énérgie superbe mais malheureusement très injuste:
 - « Hypocrisie! hypocrisie!! hypocrisie!!! » s'écriaitil;et
 c'est sous les plus noires couleurs, — car, hélas! la
 passion aveugle, — qu'il dépeignait les prêtres de LA » Bouddha, « prêchant la vertu et pratiquant le vice, De
-mentant, mentant, mentant! » Enfin, supposant le
+mentant,
+leurs amis, se mentant à eux-mêmes, mentant à Dieu!
+mentant, mentant! » Enfin, supposant le
 … triomphe de la tempérance, j'ajoutais cette péroraison:
 « Et maintenant, vitres, dormez en paix! Réjouissez- ‘Eee
 y vous, portails, et grincez de joie sur vos gonds! »
@@ -1359,9 +1417,9 @@ aussi, les doux liens de l'amitié qui ne peuvent se Lee
 Mais, tandis que je parodiais les discours de nos Ne
 à adversairés, je citais textuellement les paroles émues de
 . notre cher Rochrich: Le
-Il est vrai, disait-il, j'ai plus d'une fois des gens,
+Il est vrai, disait-il, j'ai vu plus d'une fois des gens,
 a ui, pendant l'ivresse, s'embrassaient après l'orgie. —
-Mais est-ce bien de l'amitié? Non, vous ne savez pas » ce que c'est que l'amitié, vous qui croyez la trouver au Se
+Mais est-ce bien là de l'amitié? Non, vous ne savez pas » ce que c'est que l'amitié, vous qui croyez la trouver au Se
 … fond d'un verre. L'amitié est quelque chose de plus pur
 - et de plus noble; elle naît de la similitude des idées et
 de la sympathie. C'est une voix intérieure qui vous crie: et
@@ -1392,11 +1450,12 @@ magne, ne serait pas plus mal reçu que je ne le fus,
 de se réconcilier avec Zoffingue, Société rivale. J'eus
 É beau faire observer que nous autres, nouveaux Bellé-
 ù triens, nous ignorions totalement les antiques griefs qui
-“9 avaient autrefois diviser les étudiants, que le mot
+“9 avaient pu autrefois diviser les étudiants, que le mot
 Union brillait dans notre devise et celui Amitié dans
 celle de Zoffingue. Il paraît que ces mots étaient vides -
 À de sens. La haine des Grosboutiens se perpétuera éterk nellement chez les Petitsboutiens; les deux Sociétés
 ; sœurs restèrent hostiles, sans que personne püût dire
+clairement pourquoi.
 
 Fourier a donné le nom de cabaliste à cet esprit de parti, qui
 
@@ -1441,6 +1500,8 @@ le sentiment tendre et mélancolique me semblait et me
 
 R. les vers suivants:
 
+UN MOINE
+
 Tableau peint par Lugardon
 
 É C'était en Italie, en un couvent, le soir,
@@ -1467,7 +1528,7 @@ Seigneur, que direz-vous au jugement suprême,
 Lorsque vous me verrez tout tremblant devant vous,:
 Quand vos anges, poussant le moine effaré, blème,:
 Le jetteront à vos genoux!
-Et pourtant j'aurais travailler comme un autre, 5: à
+Et pourtant j'aurais pu travailler comme un autre, 5: à
 : Faire pousser le blé dans les sillons des champs, à
 Au lieu de réciter la vaine patenôtre,;
 Protéger l'orphelin, combattre les méchants.:
@@ -1476,7 +1537,7 @@ Morts pour la liberté.
 Qu'ai-je fait, qu'ai-je fait, Italie, ma mère,
 Pour t'arracher à la captivité?
 Rien, rien! Je t'ai laissée esclave.
-Seigneur, si j'avais la véritable foi,
+Seigneur, si j'avais eu la véritable foi,
 J'aurais vous servir en mourant comme un brave;
 J'aurais pu... j'aurais pu... Seigneur, pardonnez-moi!
 Le jour baissait, le ciel était profond, immense;.
@@ -1487,6 +1548,7 @@ Comprenant ses regrels, ses amères pensées,
 : Il en garda le souvenir;
 De ses pinceaux émus il les a retracées,:
 Moins pour nous que pour l'avenir.
+(Genève, août 1860).
 
 Le M. Morizot m'avait inspiré le goût des mathéma- » tiques. La géométrie et l'algèbre me plaisaient à peu
 près autant que le jeu des échecs et j'ai regretté plus
@@ -1505,7 +1567,8 @@ une excellente méthode, lorsque l'on veut apprendre
 une science, que d'essayer de l'enseigner, Plus d'une
 fie, je me suis “af 0 aller à cette ane d'expliquer À
 . ceux qui ne savent rien ce que moi-même je ne savais
-… Parmi tous nos camarades, il y en avait un qui se SFR
+qu'à moitié. …
+Parmi tous nos camarades, il y en avait un qui se SFR
 de distinguait déjà par sa vive intelligence, sa précoce
 érudition et la finesse de son esprit moqueur, Jules Du
 2. Nicole est resté mon meilleur ami; il m'a soutenu dans … en
@@ -1514,6 +1577,7 @@ trop grande pour que je ne lui en fasse pas au moins es
 une petite dans ces mémoires. rer
 
 LES vies parallèles d'un soldat et d'an écolier
+- Cher Milliet,
 
 Voici bien peu de mots, cher Paul, c'est pour te dire... (1).
 Se qu'il faut remballer au plus vite tes peintures et quitter
@@ -1542,7 +1606,7 @@ Le maître s'efforce de rattraper son sérieux. « Continuez
 .…de stuc mêlé de bouse de vache, si brillant etsi poliqu'on …
 Ne:: pourrait s'y mirer (rires réciproques). — Allons, finissez! de.
 LE quoi riez-vous? — De cette bouse de vache. — Eh bien!n'en
-“ENS avez-vous jamais? — Et le maître qui grondeet quirit. —
+“ENS avez-vous jamais? vu — Et le maître qui grondeet quirit. —
 Le Et puis, mon cher, les parents! ces affreux parents, plus …
 fatals aux jeunes maîtres et à leur dignité que le fou …
 
@@ -1553,16 +1617,17 @@ ESS substantif et que reste invariable. » — Maman, j'ai bien soif... …
 pe: — Eh bien, mon Ernest, monsieur te permet d'aller boire.
 pra: (2) Le vers dont mon ami se moque avait êté écrit sur mOn:
 es album par M. Fleury.
+TRES - SA En
 
 É Eu) Coup de sonnette. — Qui est-ce qui est venu? — Madame
-Une Telle. — Mon Albert, la saluer pendant que ton
+Une Telle. — Mon Albert, va la saluer pendant que ton
 frère boire.— Et comme l'élève Nicole n'a que deux élèves,
 ne sa classe se trouve fort amoindrie par ces évolutions.
 De J'espère que tu me permettras de voir tes toiles. J'espère
 È aussi qu'il ne sera pas besoin de plusieurs années, comme
 c'est le cas pour celles des grands maitres du Louvre, pour
 É que le mérite s'en laisse voir à moi, car je renoncerais à
-- … lobservation, la proximité de l'examen du baccalauréat
+- … lobservation, vu la proximité de l'examen du baccalauréat
 dont Bétant m'a fait une peur horrible. é et
 Quant à Belles-Lettres, c'est quelque chose de pitoyable.
 Le local de la Société a été transféré dans un des quartiers
@@ -1589,9 +1654,9 @@ lui-même, pour me faire une surprise. La bonne ayant oublié les
 brindilles, il en taillait dans une bûche avec mon rasoir. C'était la
 première fois que cet instrument servait à quelque chose et il ma
 jamais servi depuis. Trente ans plus tard, j'ai raconté cette avenke: ture à M. Alfred Vincent, Conseiller d'Etat, Président du Départe-
-a Ê ment de l'Instruction Pubiique. Il ne s'en souvenait plus, le mal-
+a Ê ment de l'Instruction Pubiique. Il ne s'en souvenait plus, le malheureux! » _!.
 
-_!. vies parallèles d'un sol et d'un écolier
+vies parallèles d'un sol et d'un écolier
 |. demandai de copier sur mon album ses Romains en A
 Pourquoi les cris de l'ours au fond de son repaire
 l'OS Troublent-ils des forêts la triste majesté? à
@@ -1602,12 +1667,14 @@ L'aigle romain, qui sent le lion de l'Afrique
 ÈS) Veut déchirer aussi le vautour helvétique
 L'ART EEME Et planer maître au-dessus du glacier. nes
 NE Les divers épisodes de la lutte sont racontés en
+détail : ;
 ET On combattit longtemps, la vallée était noire, pute
 Quand sous le ciel pensif l'on n'entendit plus rien -
 “ge Que le fracas des eaux et le chant de victoire.
 . De l'Helvétien. SRE
 C'est avec une sauvagerie d'un réalisme barbare que
 4 le jeune poète décrivait le carnage et toutes ses féroces
+horreurs.
 È 5: Et le ciel souriait. Qui venge sa patrie
 HET Aux yeux du Tout-Puissant jamais n'est trop cruel.
 La sanglante vapeur qui souillait la prairie
@@ -1627,7 +1694,8 @@ Des enfants de Brutus.
 ; Qu'ils passent ces vainqueurs de la terre et de l'onde
 Qui se réjouissaient au râle des humains
 ne Écrasés autour d'eux; passez, maîtres du monde,
-; Je commençais à peindre et j'aimais surtout à faire
+à Passez, troupeaux romains! ;
+Je commençais à peindre et j'aimais surtout à faire
 à de nombreux et vastes projets de tableaux et de
 … poèmes. Pour fêter l'anniversaire de ma naissance,
 ; mon père écrivit quelques vers sur mon album:
@@ -1661,7 +1729,7 @@ RE. Il écoute, ravi, le ruisseau qui murmure,
 x. La brise qui soupire, et toute la nature
 À Lui parle. Et lui, rêveur et joyeux à la fois,
 S'étonne de comprendre enfin toutes ces voix.
-“2 Seize ans! Il quitter le toit qui le protège
+“2 Seize ans! Il va quitter le toit qui le protège
 À Et secouer gaîment la poudre du collège;
 ne: Dans le grand drame humain, las d'être spectateur,
 4 11 veut jouer son rôle et devenir acteur.
@@ -1731,7 +1799,7 @@ sorte de névrose. Heureusement, la joyeuse réalité
 à m''arrachait souvent à cette vie imaginaire. Il fallut
 14 bien se mettre à hurler avec les loups. On s'était moqué
 É de moi, à mon tour je me moquai un peu des autres.
-Jules Nicole a toujours beaucoup d'esprit; sa gaîté à
+Jules Nicole a toujours eu beaucoup d'esprit; sa gaîté à
 : Le eut sur moi la plus heureuse influence, elle me préserva
 de cette misanthropie lamentable dans laquelle j'allais.
 re) tomber. Nous fimes alors en collaboration quelques
@@ -1739,6 +1807,7 @@ mystifications littéraires. Nous voulions donner une
 SRE leçon à de jeunes pédants, qui avaient la prétention de. À
 tout connaître. Nicole a raconté cette anecdote beaucoup
 Fur mieux que je ne saurais le faire, (r) je lui laisse la
+LE parole :
 On peut fabriquer de toutes pièces un poème où un traité « en prose et le revêtir d'un titre d'ouvrage suivi d'un nom
 d'auteur. C'est ce qu'avaient imaginé dans le temps, au
 profit de la littérature française, deux étudiants de ma
@@ -1759,8 +1828,9 @@ portrait de Coriolan le Volsque; tracé par un certain Tullus ARS
 _vers dont on était invité à savourer la sublime énergie. a
 Quelques jugements des contemporains les plus célèbres,de
 Boileau et de Racine entre autres, et aussi des critiques du 2 à
+- dix-huitième siècle, dont Voltaire en personne, montraient
 qu'avant de plonger dans l'abime d'une injuste obseurité,
-Pierre Delong avait des admirateurs compétents. A
+Pierre Delong avait eu des admirateurs compétents. A
 …. Cette mystification fut couronnée d'un plein succès. On
 avala tout: la tragédie, l'auteur et ses critiques. Parmi les Es
 membres de ladite Société, plusieurs estimèrent que les ….
@@ -1796,6 +1866,7 @@ parfois par découvrir un sens mystérieux à ces énigmes.
 Assurément, ce petit jeu était bien puéril. IL n'est
 pourtant pas tout à fait inutile de se moquer des pédants
 prétentieux. Bientôt, hélas, toutes ces folies de jeunesse
+allaient prendre fin.
 Les grands écrivains qui avaient débuté ou fleuri
 vers 1830, n'étaient pas morts, et le style qu'ils avaient;
 créé se prolongeait, mais il allait se transformer. Le
@@ -1814,15 +1885,17 @@ querelles sont apaisées et bien des gens croient pouvoir
 admirer à la fois Victor Hugo et Racine, malgré la
 diversité de leurs génies.
 Voici, d'après Vacquerie, la théorie et le code du
+drame romantique :
 La vie, c'est la perpétuelle rencontre du triste et dugai,
 du sérieux et du ridicule, du beau et du hideux, du grand
+et du médiocre, de l'épique et du trivial, de l'infini et du
 matériel. La tragédie sépare la vie en deux lots: dans l'un,
 les héroïsmes, les catastrophes, les crimes; dans l'autre, les À
 vices, les ridicules, les infirmités, les appétits. Elle s'adjuge
 ._ le premier lot et jette le second à la comédie. On ne peut
 pas plus abstraire une passion de l'âme qu'on ne peut
 puiser dans l'Océan un verre d'eau de la Seine... Louis XIV
-n'a jamais été Sans perruque: ni la tragédie non plus.
+n'a jamais été vu Sans perruque: ni la tragédie non plus.
 Le vers tragique est un vers pompeux, magnifique, endimanché, empesé, jamais chiffonné, qui prend tout au sérieux,:
 qu'une plaisanterie consterne, qui se croirait déshonoré s'il
 lui arrivait de rire. IL porte sa rime comme un suisse;
@@ -1848,10 +1921,11 @@ cabrent, jettent leur crinière au vent, étincellent des pieds
 ; 5 et puis vont au pas, s'emportent et s'arrêtent, galopent et se.
 couchent, « ce qui fait un contraste choquant et ce qui.
 répugne à la grave simplicité du style » des ânes.
+Ne RAS
 RER L'étude des auteurs grecs et des grands écrivains de
 È Ù notre admirable dix-septième siècle commençait à
 LPS m'inspirer quelques réserves dans l'admiration sans
-limites que j'avais professée jusque pour la littéra
+limites que j'avais professée jusque là pour la littéra
 ture de 1830. Sur ce chapitre, mon père n'entendait pas
 ASE raillerie. Il ne fallait pas toucher à ses idoles. Se sou
 É venant sans doute du beau temps où Alexandre Dumas
@@ -1873,6 +1947,7 @@ De tous les hommes positifs!
 Loin, ces sages rimeurs dont la muse discrète,
 Les vers alignés au cordeau,
 - Sans passion, sans vie, en leur forme correcte.
+Auraient jadis ravi Boileau.
 N'ayez peur qu'emportés ils sautent la barrière,
 Ce sont des cavaliers prudents,
 Leur Pégase est poussif, il piaffe dans lornière,
@@ -1921,6 +1996,7 @@ sévère, plus humain, et il l'exprimait en vers très har-
 Le présent te verse à longs flots l'ivresse:
 Lr> Au sein des plaisirs, au bruit des chansons.
 a L'essaim des amours, troupe enchanteresse,
+Papillons légers,
 Près de tes vingt ans voltige sans cesse,:
 Comme le zéphyr autour des buissons.
 , Vois, le temps jaloux, d'une aile hâtive,
@@ -1929,6 +2005,8 @@ Et demain, hélas! peut s''évanouir.
 RES, Va, cueille tes jours, fleurs à peine écloses;
 : Trop souvent on voit les boutons de roses
 she Tomber tristement sans s'épanouir. à
+
+se RTS
 
 Plus tard, j'ai vu, parmi mes camarades d'études, de
 jeunes artistes et de jeunes poètes, dont les brillants
@@ -1952,6 +2030,7 @@ Avant que vint le soir, cohortes harassées,
 Les poètes ailés descendaient vers la mort. (1):
 (x) Cest encore la même idée que j'ai cherché à exprimer dans
 le sonnet suivant::
+LES SIRÈNES
 Puissante Volupté, des mortels souveraine,
 N'éblouis plus nos yeux d'un mirage enjôleur!
 C'est ton appel fatal, ton souffle ensorceleur
@@ -2021,6 +2100,7 @@ Devenu vieux, j'assiste souvent à la Sorbonne à
 quelques-unes de ces brillantes conférences d'agréga- à
 
 lion où, sous la direction de maîtres éminents, de très
+bass À
 
 jeunes philosophes, déjà étonnamment érudits, agitent ce”
 . avec passion les questions les plus graves et les plus
@@ -2091,10 +2171,12 @@ Dru es et la race juive. L'adoralion du veau le porte à supposer
 qu'ils sont d'origine samaritaine, LETTRE
 
 Les Druses cultivent la vigne et l'olivier, le tabac et les vers à
-soie, mais comme ils ne savent ni lire ni écrire, ils ont aban- DE
+soie, mais comme ils ne savent ni lire ni écrire, ils ont dû aban- DE
 donner aux Maronites le commerce et les affaires. ES
 
 vies parallèles d'un soldat et d'un écolier
+
+tite :
 
 musulmans excitaient leur envie. D'autre part, les
 Druses se sentaient favorisés par le gouvernement. (1)
@@ -2130,7 +2212,8 @@ au milieu des tribus du désert; sa physionomie cependant est
 arabe; les hommes sont grands, beaux, au regard franc et fier, au
 sourire spirituel et doux, les yeux bleus, le nez aquilin, la barbe
 blonde, le geste noble, la voix grave et gutturale, les manières
-polies sans bassesse, le costume splendide et les armes éclatantes. »
+polies sans bassesse, le costume splendide et les armes éclatantes.
+(Lamartine, Voyage en Orient). »
 
 Kader, qui, aidé de ses Algériens, recueillit dans son
 palais et nourrit ceux qu'il put dérober à la fureur des
@@ -2156,10 +2239,13 @@ Maronites avec les plus vifs témoignages d'affection et
 de reconnaissance, à la fois comme des coreligionnaires
 et comme de puissants protecteurs.
 
+octobre 1860.
+
 Depuis le 25 septembre, jour de notre débarquement, je
 n'ai pas aperçu Fernand; il a quitté le vaisseau pour entrer
 (1) M. Chauvin, maire de Montoire, écrivait, en 1863, la notice
-Louis-Adrien de Tucé est à Montoire (Loir-et-Cher), le 8 mai
+suivante :
+Louis-Adrien de Tucé est né à Montoire (Loir-et-Cher), le 8 mai
 
 vies parallèles d'un soldat et d'un écolie: Me,
 à l'hôpital, et moi pour aller au camp, où nous avons reçu
@@ -2183,7 +2269,7 @@ cruauté dont on ne saurait se faire idée. Les journaux qui
 ont raconté ces horreurs sont tous restés au-dessous de la ‘tra
 - vérité. Seulement on n'accuse que les Druses de ces atrocités; ils en ont fait leur part, mais ceux qui les ont le
 mieux aidés, ce sont les troupes turques. Les massacres
-n'ont lieu que où il y avait des Tures; c'était une
+n'ont eu lieu que là où il y avait des Tures; c'était une
 à. sorte de Saiïint-Barthélemy organisée par le vieux parti
 Ê turc. Vous pouvez penser, d'après cela, que l'armée turque
 chargée de marcher en première ligne pour châtier les
@@ -2199,10 +2285,10 @@ capitaine. En 1859, il passa, avec le grade de chef d'escadron, au
 y la Légion d'honneur fut la récompense de la distinction avec
 laquelle il avait concouru à cette mission. è CES
 
-Druses, n'a pas leur faire beaucoup de mal. Ils les ont
+Druses, n'a pas dû leur faire beaucoup de mal. Ils les ont
 laissé passer tranquillement de l'autre côté de Damas, dans;
 … le pays de Haurann, de sorte que nous n'en avons pas
-un seul et que nous n'avons pas la moindre action de
+un seul et que nous n'avons pas eu la moindre action de
 guerre. Actuellement tout est fini. Le gouvernement ture
 donne des indemnités aux villes détruites, pour se rebâtir,
 et chacun rentre chez soi.
@@ -2214,9 +2300,10 @@ fenêtre, ni lucarne, les meubles sont composés d'espèces de
 cloisons, faites avec de la boue, de la paille hachée et de la
 … bouse de vache. Cela forme aussi des compartiments dans 208) » lesquels on met le maïs, l'orge, etc... Les ustensiles de
 ménage sont tout ce qu'on peut imaginer de plus élémen- hr:
-taire; c'est au point que j'ai toutes les peines du monde FRE
+taire; c'est au point que j'ai eu toutes les peines du monde FRE
 pour trouver ici un plat en terre pour le service de ma REA
-: Nous sommes établis pour passer l'hiver à Kab-Elias ES
+tente. :
+Nous sommes établis pour passer l'hiver à Kab-Elias ES
 (tombeau d'Elie), c'est un village de la force de Saint-
 . Rimay (1) et de tout autant de ressources; aussi sommesnous obligés de tout faire venir de Beyrouth, situé à de
 - deux jours de marche. Il y a des magasins d'administra-
@@ -2224,10 +2311,10 @@ pour trouver ici un plat en terre pour le service de ma REA
 sommes campés sous la tente, au pied de la montagne, Se
 avec une perspective peu gaie pour l'hiver, car les chemins
 de la montagne sont impraticables. Nous sommes établis -
-É pour garder la route de Damas à Beyrouth et toute la -
+É là pour garder la route de Damas à Beyrouth et toute la -
 a plaine depuis Baalbeck jusqu'à sept ou huit lieues plus bas dE
 É au-dessous de nous. Nous n'avons pas grand'chose à faire: TES
-on à la chasse, tuer des cailles et des bécassines dans
+on va à la chasse, tuer des cailles et des bécassines dans
 … les marais; on se construit des abris avec des murs comme.
 à ceux des habitations du pays, en roseaux. Jusqu'à présent
 … nous ne sommes pas trop mal; on nous a donné de grandes … RES
@@ -2258,6 +2345,8 @@ Le soir, pour nous éclairer, nous allumons une chandelle:
 fichée dans une vieille croûte de pain en guise de chan- « delier. Tout le monde vient voir et admirer notre gourbi,
 jusqu'à des officiers. A l'entrée il y a un écriteau avec cette
 inscription: Tribu des béni af-al-tou, et au-dessus flotte le
+
+drapeau tricolore.
 
 Je vais très souvent à Beyrouth, un omnibus nous y
 transporte pour six sous. C'est pour moi un grand plaisir
@@ -2311,7 +2400,8 @@ maîtresse de langue s'appelle Basseïa, c'est une belle brune, …
 avec des yeux superbes et des cheveux traînant jusqu'à Te
 : terre. Je ne lui reproche que deux choses, c'est de marcher Si
 - nu-pieds et de ne pas porter de corset. Mes camarades font
-aussi tout leur possible pour apprendre l'arabe avec mesde …
+aussi tout leur possible pour apprendre l'arabe avec mesde
+etc., etc... …
 et je assure que c'est un joli spectacle de voir le dimanche
 toutes ces demoiselles à la messe dans leurs habits fantasia. il
 Il y a aussi un théâtre monté par les zouaves, j'y suis déjà
@@ -2451,6 +2541,7 @@ ensemble magnifique formaient ces constructions gigantesques
 dHéliopolis, dont les seules ruines opposent à la majesté mena-
 É çante du désert l'image de la prodigieuse activité des hommes qui
 ; remplissaient autrefois ces solitudes de mouvement, de bruit et
+richesses. » (Histoire Romaine,
 
 vies parallèles d'un soldat et d'un écolier FRE
 culière, une veste et un grand pantalon à la mamelouck;
@@ -2462,12 +2553,13 @@ un sabre turc et un fusil; ils ont l'air d'affreux coquins.
 Les femmes se montrent peu, elles ne sont pas belles et Le
 affublées de vêtements qui ne les font pas valoir. (1) +4
 Adieu, tout à vous,
+à ADRIEN
 Fernand à son père
 J'ai reçu ta lettre et celle de ma mère, m'annonçant que _.
 j'avais la médaille d'Italie. Cette nouvelle m'a fait un sen- FE.
 sible plaisir et je remercie de tout mon cœur ma bonne
 mère du mal qu'elle s'est donné pour me l'obtenir.
-J'ai enfin M. Duchesne, qui a été très aimable pour
+J'ai enfin vu M. Duchesne, qui a été très aimable pour
 - moi, ainsi que sa femme. Il m'a remis le paquet; j'ai laissé. PE.
 chez lui la pharmacie que ma mère envoie à mon oncle, et
 emporté la chemise de flanelle, les deux foulards et le Le
@@ -2499,6 +2591,7 @@ mettait mon taconnet sur la tête, tous étaient contents:
 ._ que j'ai éprouvé à me trouver ainsi au milieu d'une famille:
 qui me rappelait la mienne. J'ai subitement perdu mes made nières de régiment et il ne m'est pas arrivé de lâcher une
 seule expression grossière ou triviale, ce que je craignais
+beaucoup.
 Mon oncle a reçu la lettre contenant ma médaille d'Italie,
 . en attendant de l'avoir, je porte le ruban sur ma veste. Le
 4 jour où j'ai reçu ta lettre, cher père, mon oncle m'avait
@@ -2509,6 +2602,7 @@ pas avec vous; pensez à moi un peu ce jour-là, en vous.
 amusant, tâchez de le passer gaiement; j'essaierai de mon
 côté avec mes camarades, mais ma pensée sera toujours au.
 - milieu de vous, mes bons parents.; es
+février 1861.
 À.… Le temps a bien changé depuis ma dernière lettre.
 Figure-toi qu'à Kab-Elias il est tombé au moins cinq piedsde
 neige. Juge de notre position sous les tentes, dont la plupart
@@ -2518,7 +2612,7 @@ neige autour des chevaux et de dessus les toits. Une des:
 nous nous sommes régalés de biftecks de cheval pendant
 5 quelques jours, et je t'assure que je n'avais pas encore
 _mangé de viande aussi tendre et aussi bonne. Le froid était -
-horrible, deux de nos hommes ont les pieds entièrement
+horrible, deux de nos hommes ont eu les pieds entièrement
 3 gelés, un autre est mort dans la neige à quelques pas du:
 ni camp. Avec cela peu de vivres, nous avons été sur le point Ne
 … de manquer despain et de biscuit. Enfin tous ceux qui ont » été en Crimée disent qu'ils n'ont pas tant souffert qu'ici.
@@ -2526,7 +2620,7 @@ ni camp. Avec cela peu de vivres, nous avons été sur le point Ne
 vies parallèles d'un soldat et d'un écolier
 - Moi je m'en suis assez bien tiré: je suis allé m'installer =.
 dans la tente de mon oncle avec ses ordonnances, et comme
-lon peut y faire du feu, j'ai un peu moins froid. Mon LE.
+lon peut y faire du feu, j'ai eu un peu moins froid. Mon LE.
 oncle doit être de retour de son voyage à Jérusalem, mais
 il ne peut pas encore venir de Beyrouth ici, il y a trop de
 neige sur la montagne. suis maintenant à Zahlé, petite
@@ -2540,7 +2634,7 @@ ville est toute chrétienne, il y a une fort belle église et on
 trouve beaucoup plus de ressources qu'à Kab-Elias, qui n'est
 qu'un misérable village. On boit ici d'excellent vin du pays à
 huit sous le litre, c'est un vin très doux, comme du cidre,
-mais très capiteux. Nous avons un mal affreux à venir de
+mais très capiteux. Nous avons eu un mal affreux à venir de
 Kab-Elias ici; les chemins n'étaient pas tracés et nos chevaux?
 tombaient dans des trous; nous avons fait une partie de la à
 _route à pied en les trainant par la figure. Je suis toujours à
@@ -2563,9 +2657,13 @@ Napoleone qui est dessus, je leur dis que oui, et alors ils
 l'embrassent avec transport..
 Encore adieu, chère mère, j'espère pouvoir bientôt:
 
+CURE EN SYRIE
+
 t'annoncer que je suis brigadier. Toutes les nominations se
 font au mois de mai, à la naissance du petit prince. Tu
 dois savoir que mon oncle est décoré depuis le premier
+
+février 1861.
 
 Ma chère amie, je suis rentré le 10 de ce mois-ci d'un
 voyage que je viens de faire en Palestine et à Jérusalem,
@@ -2576,15 +2674,16 @@ le monde, après vingt-trois ans de service.
 
 Nous sommes partis, une caravane de vingt officiers de
 toutes armes dont j'étais le chef, pour faire notre excur-.
-sion, nous sommes allés par mer jusqu'à Jaffa, et de en
+sion, nous sommes allés par mer jusqu'à Jaffa, et de là en
 deux jours par terre à Jérusalem, au moyen de chevaux,
 mulets, bourricots du pays. Nous avons été admirablement
 
 . reçus à Jérusalem au couvent des Franciscains et chez
 M. de Barrère, consul de France, qui s'est mis à notre disposition avec une bonne grâce et une complaisance dont nous
+étions confus.
 
 N'attendez pas que je vous fasse la description de tout ce
-que j'ai vu. Je vous dirai seulement que j'ai tout ce qu'on
+que j'ai vu. Je vous dirai seulement que j'ai vu tout ce qu'on
 peut voir et ce que beaucoup de voyageurs ne voient pas,
 c'est-à-dire les mosquées célèbres d'Omar et d'El-Aksa, premiers temples de l'islamisme après La Mecque.
 
@@ -2667,6 +2766,7 @@ départ serait le signal d'un nouveau massacre des chrétiens. Le
 Adieu, ma chère amie, je voudrais pouvoir vous envoyer.
 : un peu du-beau soleil qui chauffe les palmiers et les orangers de notre jardin, car vous êtes, je pense, à l'époque de
 4 la bise et des grands froids.;
+Maintenant que j'ai vu Baalbeck et la Palestine, je ne
 a serai content que lorsque j'aurai Damas... Quant à SE
 ._. Palmyre, c'est un voyage diflicile et sur lequel nous avons
 peu de renseignements.:
@@ -2680,7 +2780,7 @@ nous étions campés, nous avions des vedettes, et les gardes
 d'écurie faisaient faction avec le fusil chargé. Nous n'avons
 pas été inquiétés, bien que nous fussions peu nombreux.
 
-Nous avons le Jourdain et nous avons fait la soupe et le;
+Nous avons vu le Jourdain et nous avons fait la soupe et le;
 
 ! café avec ces eaux célèbres.
 
@@ -2695,10 +2795,11 @@ trompe. Étant d'arrière-garde, nous avons été forcés de nous
 arrêter pour un cheval de bât, qui avait dégringolé dans un
 ravin et s'était cassé la jambe. Le vétérinaire a donné
 l'ordre de lui brüler la cervelle. Cela fait, tous ceux qui
-étaient se sont jetés sur ce malheureux cheval pour en
+étaient là se sont jetés sur ce malheureux cheval pour en
 couper des morceaux. Tu aurais cru voir une bande de
 chacals. J'ai mangé pendant deux jours de cette viande en
 biftecks, en soupe et en sauce, et je t'assure qu'elle est
+excellente
 
 Je vais envoyer à madame Grivaz un chapelet que mon
 oncle a rapporté de Jérusalem. Je regrettais bien cet hiver
@@ -2712,7 +2813,9 @@ donc de m'écrire, pour que je voie si elle a fait bien des!
 progrès. Quant à Alix, j'espère bien la trouver mariée
 mon retour de Syrie.
 
-.… Je suis revenu à Kabélias sitôt que les neiges ont
+avril 1861. .…
+
+Je suis revenu à Kabélias sitôt que les neiges ont
 un peu fondu dans le Liban et ont rendu les sentiers ce
 qu'on appelle praticables dans ce pays-ci, ce qui ne veut
 
@@ -2735,7 +2838,7 @@ chrétiens du pays, sous le coup de menaces continuelles
 de la part des Turcs, des Druses et des Métualis. De DjobDjennin nous sommes allés à Der-el-Ahmar, village ruiné:
 dans les derniers massacres; au dessus, dans la montagne se trouve Racheya, ville assez importante, où les:
 . chrétiens ont été massacrés aussi. Il n'y en resie que de
-trop misérables pour fuir ou tenter la cupidité des mu-
+trop misérables pour fuir ou tenter la cupidité des musulmans.
 Nous sommes allés avec le colonel faire une visite au
 pacha turc qui y tient garnison. La ville est ruinée de fond
 en comble. Vous ne pouvez vous imaginer l'affreux aspect
@@ -2745,14 +2848,15 @@ approche et, en passant avec nos chevaux dans les pierres
 et les cendres, car il n'y a plus de rues, de malheureux
 chrétiens sortaient des trous où ils se mettent à l'abri, et
 venaient baiser nos bottes en faisant le signe de la croix.
-Il y a une assez forte garnison turque, mais qui ne
+Il y a là une assez forte garnison turque, mais qui ne
 descend jamais de son nid d'aigle et laisse paisiblement
 les Druses révoltés venir rançonner les villages de la
+y vallée:
 à Le pacha nous a reçus avec le cérémonial habituel en
 
 Orient. Il était entouré des ofliciers supérieurs de son com-.
 Les mandement; ils ont tous l'air de vraies brutes.
-De nous sommes allés à Hasbeya en deux jours. La
+De là nous sommes allés à Hasbeya en deux jours. La
 ville a encore plus souffert que Racheya; le sérail où les —
 chrétiens s'étaient réfugiés pour obtenir protection du
 pacha, est encore rouge du sang de ces malheureux quelles
@@ -2766,7 +2870,7 @@ Notre camp était établi sur une légère éminence dans une …
 belle plaine verte qui s'étend jusqu'au lac Houlé. Asnotre
 gauche le cours du Jourdain et la Palestine. On voyait les
 ruines de la première ville frontière, Dan, dans la Bible, A
-actuellement Barias; au-dessus, celles de Césarée. Malheureusement le temps est devenu mauvais et nous n'avons Se
+actuellement Barias; au-dessus, celles de Césarée. Malheureusement le temps est devenu mauvais et nous n'avons pu Se
 aller les visiter. Nous comptions trouver dans cette valléeles …
 tribus arabes qui se tiennent l'hiver entre Damaset Bagdad,
 à. mais elles n'étaient pas arrivées et leurs chevaux paissaient
@@ -2813,6 +2917,7 @@ soleil des colorations d'une richesse et d'une harmonie
 merveilleuses. Nous avons traversé les riants jardinsetles
 vergers des faubourgs, c'est d'une fertilité extrême; des
 ruisseaux partout; les arbres sont énormes et ce sont des
+arbres fruitiers, noyers, cerisiers,
 à et abricotiers; très peu d'orangers et pas de palmiers. La
 vigne grimpe aux troncs et se suspend en guirlandes qui.
 courent d'un arbre à l'autre. te
@@ -2832,21 +2937,21 @@ Après un déjeuner très confortable, visite au Consulet …
 ensuite à Abd-el-Kader, qui nous a fort bien reçus.
 notre demande, il nous a fait voir tous les cadeaux que lui
 ont envoyés les puissances chrétiennes pour le remercier:
-de sa conduite pendant les massacres. Je l'avais déjà à -
+de sa conduite pendant les massacres. Je l'avais déjà vu à -
 Paris. Je ne l'ai pas trouvé changé; il a une figure sérieuse,
 extrêmement belle et distinguée; tout dans son extérieur
 révèle l'énergie et l'intelligence. Il a parlé de la France et
 de l'empereur en termes qui exprimaient une profonde
 reconnaissance des égards qu'on a eus pour lui.
 
-De nous avons été voir la ville chrétienne. C'est un
+De là nous avons été voir la ville chrétienne. C'est un
 spectacle affreux: ce quartier de Damas est une wille de
 
 150.000 âmes, où tout a été rasé. À peine quelques murs
 ï figurent l'emplacement des maisons qui étaient fort riches,
 si l'on en juge par les marbres, les mosaïques, scuiptures,
 épars et là. On voit au milieu des décombres noircis,
-sortir des débris de meubles, des lits de fer tordus, etc.
+sortir des débris de meubles, des lits de fer tordus, etc. Ça
 n'est pas gai. Fernand m'accompagne dans toutes ces courses.
 
 Le lendemain nous avons visité les bazars, où il serait #4
@@ -2881,6 +2986,7 @@ la tente très pénible.
 A Damas, le nouveau gouverneur Emin Pacha ne
 tarda pas à réintégrer dans leurs fonctions les auteurs
 connus des massacres, et n'appliqua le désarmement
+qu'aux Algériens
 
 (1) À la même date, l'ordonnance de M. de Tucé, serviteur
 dévoué de la famille, écrivait à madame Milliet:
@@ -2892,7 +2998,7 @@ toujour bien. Je vous dirai que nos officiers ils sont allé voire
 Addèle Cadère, et nous aussi nous avions grand envie dallé voire
 Adèle Cadère, car on l'aime baucou dans le péiys. Je vous dirai
 que monsieur Fernand aussi il avait grand en vie de revoire
-Addèle Cadère, et il à lotorisation pour nous et il s'est faufilé
+Addèle Cadère, et il à eu lotorisation pour nous et il s'est faufilé
 avec les ordonnances. Lémire il nous a reçu bien poliment, que:
 c'est un bien bel homme et pas fier avec les sousordre. Il a très
 bien reconnu monsieur Fernand pour être venu la veye avec les
@@ -2903,7 +3009,7 @@ bien empenne pour savoir ce qui dirai à un si grand chef. Il a dit
 Pour quante à monsieur Fernand il ma pas été empenne, disant
 qui parlai au nom de tous les Français massacrés, qui n'oubliron
 jamais l'homme courageux qui leurs a sauvé la vie. Et il a parlé
-comme lontant, que j'en avai la larme à l'œil tant sétai gentiment tourné. Addèle Cadère a fait plaisire et il a dit qu'il
+comme ça lontant, que j'en avai la larme à l'œil tant sétai gentiment tourné. Addèle Cadère a fait plaisire et il a dit qu'il
 
 . aimait baucou la france, et il a dit que c'était un bien joly péys et
 
@@ -2917,7 +3023,9 @@ qui ne pouvait pas être mieux représenté. Il lui a serré la main
 
 Milliet et à vos enfant.
 
-- « Votre obéissen serviteur pour la vie. MUNIER. »
+- « Votre obéissen serviteur pour la vie. MUNIER.
+
+soldat. »
 
 vies parallèles d'un soldat et d'un écolier
 Les chrétiens effrayés ne voulaient pas regagner
@@ -2944,13 +3052,15 @@ j'en suis aussi fort heureux. Je pense qu'ayant désormais …
 autorité sur les autres, il en prendra un peu sur lui-même.
 Il voudrait bien avoir ses galons, mais comme je n'ai.
 pas encore sa nomination officielle, je ne lui en ai pas laissé
-poser; il les mettra à Constantine. aussi je lui donnerai …
+poser; il les mettra à Constantine. Là aussi je lui donnerai …
 de quoi les arroser avec les camarades. J'ai tout lieu de
 croire que je vais recevoir l'ordre du Médjidié.
 Je suis content d'apprendre que vous vous amusez et
 je regrette de ne pas avoir ma part de tous vos plaisirs.
 
-- Quant à moi, je ne m'amuse guère, je t'assure: j'ai trouvé
+A or nue : FRAME -
+
+Quant à moi, je ne m'amuse guère, je t'assure: j'ai trouvé
 en arrivant une partie de mon escadron tout en désarroi.
 Cependant mon arrivée a été une vraie fête. Le soir, mes
 - camarades ont acheté des chandelles et illuminé la planche:
@@ -2979,7 +3089,7 @@ Basseïa. La nuit tombe, le Génie des ruines paraît. Il blesse …
 - Fernand et reprend Basseïa. Ce Génie des ruines est une
 basse, affreux rival de Fernand. — Troisième acte: les
 Cèdres du Liban. Fernand a été emprisonné dans des souter_ rains, mais Pauvre-corps saura bien le tirer de là. Faut-il
-4 - que finisse bien ou mal? Les avis sont partagés. Moi je
+4 - que ça finisse bien ou mal? Les avis sont partagés. Moi je
 Dei voudrais faire mourir Basseïa, ton père ne veut pas. Cela
 me semble plus dramatique; lui trouve cela trop triste.
 

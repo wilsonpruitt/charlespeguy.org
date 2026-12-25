@@ -5,12 +5,13 @@ lang: fr
 title: librairie des cahiers
 author: charles-peguy
 isAvertissement: false
-wordCount: 3495
+wordCount: 3343
 ---
 Étant donné qu'à partir du quatrième cahier inclus
 nous avons cessé d'envoyer nos cahiers à tous ceux de
 nos nouveaux abonnés éventuels qui n'avaient pas
 accepté nos reçus, André Bourgeois a fait depuis les
+envois suivants
 
 Belgique et autres pays.
 
@@ -27,6 +28,8 @@ nous manifester sans retard leurs intentions.
 
 (1) Les Intellectuels devant le socialisme.
 
+Danton.
+
 septième cahier de la deuxième série
 Nous supprimons rigoureusement l'envoi des cahiers
 à tous ceux de nos anciens abonnés qui, n'ayant pas
@@ -35,6 +38,7 @@ moins écrit pour nous manifester leurs intentions.
 Nos finances restent lourdes. Je ne puis en donner
 l'état aujourd'hui. Le mouvement des fonds, entrées et
 sorties, est si considérable qu'un état de situation,
+arbitrairement daté, n'aurait aucun sens. Au moment
 où nous avons commencé la deuxième série, deux
 méthodes se présentaient: la méthode petite-bourgeoïse,
 et la méthode révolutionnaire. Sur les quatre cents
@@ -80,6 +84,7 @@ par de sérieuses références. La plupart de nos abonnés
 gratuits nous assurent que nos cahiers sont beaucoup
 lus autour d'eux et voyagent en pays abandonnés.
 Sur demandes fortement motivées, nous avons gardé
+quelques abonnements entièrement gratuits.
 Décidés que nous sommes à garder toutes nos charges, nous demandons que nos abonnés nous procurent
 les moyens d'équilibrer nos budgets.
 Plusieurs de nos abonnés gratuits ont d'eux-mêmes
@@ -97,6 +102,7 @@ sont en retard de vouloir bien s'acquitter. Un tiers environ de nos abonnés de 
 d'attirer leur attention sur cette situation. Nous les
 prions d'examiner, chacun sous sa responsabilité, s'ils
 peuvent ou s'ils ne peuvent pas devenir pour vingt
+francs abonnés ordinaires.
 
 Cependant nous attirons l'attention de tous nos amis
 sur l'avantage que nous avons à ce que de nouveaux
@@ -113,7 +119,7 @@ abonné de propagande qui se désabonne, en faisant
 monter le prix de revient, nous devient plus onéreux
 encore.
 
-Quelques abonnés de propagande ont la délicatesse de nous dire: Mon cher Péguy, je ne suis pas socialiste. Je ne veux pas rester à charge à une institution
+Quelques abonnés de propagande ont eu la délicatesse de nous dire: Mon cher Péguy, je ne suis pas socialiste. Je ne veux pas rester à charge à une institution
 socialiste. Je m'en vais. — Pour la raison que j'ai indiquée ils nous laissaient en partant une charge plus
 lourde. Et ils cédaient à un sentiment mal entendu.
 Abonnement de propagande ne veut pas dire prix doux
@@ -125,7 +131,7 @@ le plus utilement parmi ceux qui ne sont pas convertis.
 septième cahier de la deuxième série
 Nos abonnés ordinaires n'ont pas tous payé leur abonnement à la deuxième série. Nous prions ceux qui sont
 en retard de vouloir bien s'acquitter.
-Nous avons quelques abonnés de souscription à la
+Nous avons eu quelques abonnés de souscription à la
 première série. Nous espérons qu'ils nous continueront
 leur abonnement. Nous avons peu de ces grands abonnements. Depuis que nous sommes institués nous n'avons
 pas reçu un sou des républicains honnêtes qui subven-.
@@ -137,7 +143,7 @@ veuille aux innombrables citoyens qui ne sont pas
 abonnés. Mais quelques amis anciens et anciens camarades m'ont dit: Mon cher Péguy nous avons résolu
 d'ignorer tout à fait tes cahiers. Nous ne t'en gardons
 pas moins notre vieille amitié. — Cette vieille amitié
-me sembla de même qualité que la vieille gaieté fran-
+me sembla de même qualité que la vieille gaieté française.
 
 Nous savons que beaucoup de personnes lisent nos
 cahiers de mains en mains, sans s'abonner. Nous nous
@@ -184,7 +190,7 @@ nombreux. Nos amis immédiats finiraient par succomber
 sous la charge librement assumée. Je demande instamment qu'il se révèle des vocations amies. Dansun personnel aussi nombreux, parmi douze cents abonnés
 fermes, il est impossible qu'il ne se lève pas une centaine.
 environ de syndicataires. Plusieurs de nos nouveaux
-abonnés ont d'eux-mêmes cette intention. D'autant
+abonnés ont eu d'eux-mêmes cette intention. D'autant
 plus que cette souscription se confond au besoin avec
 l'abonnement. Des abonnés gratuits, des abonnés de
 propagande, des abonnés ordinaires nous ont écrit
@@ -209,6 +215,7 @@ ainsi de suite. Il est indispensable que chaque institution libre ait un entoura
 ces amis soient assurés qu'une souscription mensuelle
 régulière à une publication soignée est d'une action
 plus efficace à beaucoup près qu'une accumulation de
+parlements.
 
 ceux de nos abonnés qui nous ont demandé comment se partager entre les institutions libres nous donnerons dans le neuvième cahier des indications utiles.
 
@@ -241,6 +248,7 @@ de deux ou trois francs, et que nos abonnés ordinaires
 paient le leur en quatre mensualités de huit, quatre,
 quatre et quatre francs. Nous ne faisons d'exceptions
 que pour ceux de nos abonnés que nous connaissons
+- personnellement.
 Enfin nous fondons La librairie des cahiers, c'est-à-dire
 que nous faisons pour nos abonnés la commission de
 tous les livres. Nous réservons rigoureusement ce service à nos abonnés.
@@ -257,7 +265,7 @@ Le huitième cahier sera le Bacchus de notre ami
 Lionel Landry. Nos abonnés savent que notre ami est
 en Chine. Je lui avais promis de lui faire une édition
 rouge et noire, comparable à de belles éditions anglaises
-qu'il aime. Je ne puis tenir cette promesse. Il me pardonnera. Nous avons corriger les épreuves sans lui.
+qu'il aime. Je ne puis tenir cette promesse. Il me pardonnera. Nous avons dû corriger les épreuves sans lui.
 De grosses difficultés d'orthographe se présentaient
 pour les noms propres. Il fallait passer des noms grecs
 aux noms français par des variations voulues. Nous
@@ -275,6 +283,7 @@ et ceux qui sont heureux, les mécontents et les désireux, ceux qui sont joyeux
 tous les amants. Puissent-ils trouver ici consola-.
 tion contre l'inconstance, contre l'injustice, contre
 le dépit, contre la peine, contre tous les maux
+d'amour !
 
 Pris dans nos bureaux ou franco
 Franco à domicile en province ou à l'étranger
@@ -288,12 +297,17 @@ Franco à domicile en province ou à l'étranger
 Seul ou dans une commande inférieure
 Dans une commande égale ou supérieure
 La série de l'histoire contemporaine est ainsi
+portée à quatre volumes
 I. — L'Orme du Mail.
+— Le Mannequin d'Osier.
+III. — L'Anneau d'Améthyste.
+— Monsieur Bergeret à Paris.
 Les quatre volumes, dans nos bureaux ou franco
 
 Vient de paraître chez Fasquelle, éditeur, dans la
 La vérité est en marche
 et rien ne l'arrêtera.
+PRÉFACE
 
 Je crois nécessaire de recueillir, dans ce volume, les
 quelques articles que j'ai publiés sur l'affaire Dreyfus,
@@ -322,6 +336,7 @@ l'homme de lettres, l'homme de métier tenait absolument
 n'ai écrit ni romans ni drames, et peut-être voudra-t-on
 bien ne pas m'accuser d'avoir battu monnaie avec cette
 histoire si poignante, dont l'humanité entière a été
+bouleversée.
 
 Pour plus tard, mon intention est d'utiliser, en deux
 œuvres, les notes que j'ai prises. Je voudrais, sous le
@@ -336,7 +351,7 @@ et les personnages, dans la complète solitude où je
 m'étais muré. Mais ce sont des désirs, des projets
 simplement, et il est bien possible que ni les circonsiances ni la vie ne me permettent de les réaliser.
 
-D'ailleurs, ce ne serait pas une histoire de l'affaire
+D'ailleurs, ce ne serait pas là une histoire de l'affaire
 Dreyfus, car ma conviction est que cette histoire ne
 saurait être écrite aujourd'hui, parmi les passions
 actuelles, sans les documents qui nous manquent
@@ -344,6 +359,8 @@ encore. Il y faudra du recul, il y faudra surtoùt l'étude
 désintéressée des pièces dont l'immense dossier se
 prépare. Et je voudrais uniquement apporter ma con
 tribution à ce dossier, laisser mon témoignage, dire ce
+
+que j'ai su, ce que j'ai vu et entendu, dans le coin de
 
 l'affaire où j'ai agi.
 
@@ -370,6 +387,7 @@ Dreyfus, les quelques documents de mon action personnelle, dont j'ai tenu à lai
 Paris, le premier février 1901
 
 M. Scheurer-Kestner, article paru dans le Figaro du
+novembre 1897;
 
 Le Syndicat, dans le Figaro du premier décembre
 

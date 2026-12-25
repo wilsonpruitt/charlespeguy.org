@@ -5,7 +5,7 @@ lang: fr
 title: Boecklin chez les Français
 author: leon-deshairs
 isAvertissement: false
-wordCount: 2195
+wordCount: 2108
 ---
 Pour justifier le reproche d'exclusivisme qu'il nous
 adresse, d'indifférence à l'égard des manifestations
@@ -45,7 +45,8 @@ fresques dont Boecklin, en 1869, décora un pavillon de
 son hôtel et que les connaisseurs les plus délicats
 mettent au premier rang dans l'œuvre si complexe du
 maître. Ne nous étonnons plus que l'œuvre du grand
-peintre suisse ainsi cadenassée n'ait pénétrer davantage en France et y soit même absolument ignorée. »
+peintre suisse ainsi cadenassée n'ait pu
+pénétrer davantage en France et y soit même absolument ignorée. »
 Voilà pour les reproductions. Quant aux originaux, il y
 en a un groupe assez considérable au musée de Bâle, À
 un autre à la galerie de Schack à Munich; le reste est
@@ -67,7 +68,7 @@ mesurer leur enthousiasme, que Boecklin eût conquis
 chez nous le plus d'admirateurs. La culture des lettres à
 et des arts, en général, enrichit peu les jeunes gens. Du ee.
 moins, comme Burne Jones et tant d'autres, Boecklin
-eût venir à eux. Il pouvait envoyer des toiles à nos
+eût pu venir à eux. Il pouvait envoyer des toiles à nos
 salons annuels, largement ouverts aux étrangers. Il ne
 le fit pas. En 1897, M. André Michel terminait un article
 
@@ -149,10 +150,11 @@ est, elle suflit à prouver que Boecklin n'est pas si ignoré
 des Français que le croit Bjoernson. Je connais pour ma
 
 part bien des admirateurs de ses Sirènes, de ses Centaures, de ses Paysages idéaux, et Romain Rolland
-« Pour Boecklin, il y a quinze ans que j'en entends parler
+m'écrivait «
+Pour Boecklin, il y a quinze ans que j'en entends parler
 
-- et je n'ai même jamais l'impression de le découvrir
-comme cela a m'arriver pour d'autres peintres très
+- et je n'ai même jamais eu l'impression de le découvrir
+comme cela a pu m'arriver pour d'autres peintres très
 connus: Lenbach, par exemple. Bæœcklin me semblait
 toujours un nom de 1840. J'admire son imagination.
 Reste à savoir si le plus grand peintre allemand est -
@@ -171,7 +173,7 @@ Je sais aussi que ces articles représentent quelques « gouttelettes dans les f
 jour; que les hommes qui les ontécrits, lus ou discutés,
 sont une faible minorité; que le colonel Picquart, fortifiant de son témoignage l'affirmation de Bjoernson, écrit
 que dans le milieu où il a vécu Boecklin est absolument
-ignoré, même de nom, et conte spirituellement comment cette ignorance aurait le faire envoyer à l'île du
+ignoré, même de nom, et conte spirituellement comment cette ignorance aurait pu le faire envoyer à l'île du
 Diable. Je ne voudrais pas encourir le reproche de généralisation téméraire que j'adresse moi-même à Bjoernson. 3 À
 Mais il me semble que, lorsqu'on veut juger des goûts,
 des connaissances et des ignorances d'un peuple en “2

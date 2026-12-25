@@ -5,7 +5,7 @@ lang: fr
 title: Polonais et Prussiens
 author: edmond-bernus
 isAvertissement: false
-wordCount: 19891
+wordCount: 15123
 ---
 Pol et Prussiens
 paraissant seize fois par an
@@ -78,9 +78,11 @@ déterminée, en chiffres arabes, de sorte du:
 que par exemple doit évidemment se À TIRE
 
 lire dix-septième cahier de la cinquième UE.
+la date du bon à tirer, ou, à son
 
 NE faut, la date du fini d'imprimer, ou, à son «
 4 défaut, la date du cahier même; AUDE
+le prix actuel; Me
 
 quand il y a lieu, c'est-à-dire pour nos Ni
 
@@ -98,10 +100,13 @@ Il a été tiré du présent cahier treize exemplaires sur
 1 premier exemplaire de souche, exemplaire du gérant;
 0 deuxième exemplaire de souche, exemplaire de ladel ministrateur;
 ES. troisième exemplaire de souche, exemplaire de lim
+primeur;
 18 dix exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement.
 :100 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureuse20 EME
+ment limités au nombre d'abonnements à chaque
 41 stant souscrits; nous ne vendons point d'exemplaires
 ne. sur whatman en dehors de l'abonnement: l'abonnement
 sur whatman à cette huilième série est de cent francs
@@ -110,6 +115,7 @@ ne. Les Cahiers de la Quinzaine sont composés à la main,
 en caractères fin dix-huitième siècle (Didot) de la fon
 4 derie Mayeur (Allainguillaume et compagnie succes
 (ri seurs) 21, rue du Montparnasse, à Paris, sixième
+arrondissement.
 
 é à. oire de Gustave Canton
 :108 Bernus et Péguy "ia
@@ -140,6 +146,8 @@ par une coïncidence vraiment tragique la crise de la Sa
 "498 maladie et la mort de Canton est venue pendant la
 semaine même où Bernus avait ses épreuves à corriger.
 
+CHAPITRE
+
 Ù La cause polonaise a contre elle un gouvernement
 
 Le 1 fort, avec toute l'armée de fonctionnaires dont il dispose,
@@ -147,7 +155,7 @@ la majorité du Landtag, enfin de plus en plus l'opinion
 publique non seulement prussienne, mais allemande.
 Ù En vérité, c'est une lutte tragique. Nous allons essayer
 d'en montrer les différents côtés et de faire voir com-
-à. ment à chaque attaque les Polonais ont répondre par à
+à. ment à chaque attaque les Polonais ont su répondre par à
 [1 une contre-attaque, en opposant aux forces combinées
 E. de l'ennemi toutes les ressources que peuvent offrir les
 4 lois, l'initiative privée, les conditions économiques.
@@ -185,6 +193,7 @@ et incessante en faveur des groupements nationaux. En \.:
 ; les Xrieg'ervereine (sociétés d'anciens soldats), conjurant
 les Polonais de ne pas entrer dans ces associations
 ù allemandes, où l'on cultive surtout le nationalisme
+prussien.
 À Chaque jour, les sociétés polonaises se font plus nombreuses et plus fortes. Le clergé a été pour beaucoup
 dans ce mouvement. Les nombreuses sociétés polonaises dans les districts industriels rhéno-westphaliens
 
@@ -225,7 +234,7 @@ Saint-Wenzeslas, de Saint-Nepomuk, de Saint-Thaddée,
 les mêmes statuts. Elles déclarent vouloir conserver à
 leurs membres leur caractère ethnique, en cultivant le:
 à chant polonais, en organisant des conférences et des de
-à lectures sur des sujets d'histoire ou de littérature polo-
+à lectures sur des sujets d'histoire ou de littérature polonaise.
 Les Allemands accusent ces sociétés de faire de la.
 politique. Reproche naïf! Il est évident que s'efforcer
 de conserver et de cultiver la langue polonaise, c'est
@@ -260,7 +269,8 @@ bibliothèque, alimentée par la « Société des biblio-
 À Poniatowski, de Kosciusko, etc. Chaque association est
 en outre abonnée à des journaux polonais de l'Est, qui
 contribuent à entretenir la communication avec la pagande nationale en Posnanie, en Silésie et en Prusse
-. "Il existe aussi des sociétés qui ont un but plus spécial. A Bochum et à Oberhausen, il y a des Sokols
+à Occidentale. .
+"Il existe aussi des sociétés qui ont un but plus spécial. A Bochum et à Oberhausen, il y a des Sokols
 (sociétés de gymnastique). A Gerresheim, il y a même
 È une société de Saint-Hubert, dont les membres
 s'exercent au tir. Les sociétés de chant sont nombreuses; elles portent des noms symboliques: « Lutnia »
@@ -279,6 +289,7 @@ des pèlerinages à Kewlar. Dans les occasions solen- -
 
 ; Société de Saint-Adalbert, fêtant la commémoration de
 ! la consécration de son drapeau, réunit dix-sept sociétés
+sœurs.
 Les Polonais ont toujours aimé les pompes brillantes,
 À les couleurs vives, les emblèmes éclatants. Toute association a sa bannière; elle ne craindra pas de dépenser
 
@@ -312,6 +323,7 @@ Lorsque la Société de Saint-Pierre, à Horst, voulut
 1 fêter le centenaire de Mickiewiez et que le cortège était
 4 déjà prêt à se rendre à l'église, la police défendit de,
 marcher en rangs. Défense fut faite au porte-drapeau a.
+vue
 (1) Voyez Wiarus Polski, 28 avril 1898.
 
 de la résistance du peuple polonais pin
@@ -326,6 +338,7 @@ sur Mickiewicz dans le local même de la société. (1)
 Le 24 août 1894, se créa à Bochum une association À
 plus générale sous le nom de « Zwiazek Polakow
 niemiezeck c'est-à-dire « Fédération de tous les Polo-
+nais d'Allemagne
 
 Cette fédération ne s'étend qu'aux provinces non
 
@@ -355,7 +368,7 @@ populaires, tandis qu'un troisième est préposé à l'orga-
 
 È Dans les provinces proprement polonaises, les sociétés
 
-sont naturellement encore plus nombreuses. aussi la:
+sont naturellement encore plus nombreuses. Là aussi la:
 
 ; Voyez Wiarus Polski du 22 novembre 1898.
 
@@ -394,7 +407,8 @@ gymnastique. Mais, sans aller jusqu'à dire comme cer-
 servir de premier groupement militaire en cas d'insur- a
 É rection, il est indéniable que ces sociétés poursuivent;
 4 un but nettement patriotique. Et l'on ne peut que les
-: 1 Plus une oppression est brutale, plus la résistance
+en louer. :
+1 Plus une oppression est brutale, plus la résistance
 sait revêtir des formes ingénieuses. Lors de la domina-
 14 tion napoléonienne, les Allemands eux-mêmes se sont
 +44 servis avantageusement des sociétés de gymnastique
@@ -511,7 +525,7 @@ des starostes sont des commissaires, (4) qui sont sans
 doute appelés à être les rouages essentiéls de la
 Straz ». Ils doivent entre autres créer des tribunaux
 il d'arbitrage, de manière à ce que les litiges entre Polo-
-! nais ne soient jamais portés devant la justice alle-
+! nais ne soient jamais portés devant la justice allemande.
 Il n'est pas encore possible de savoir quel succès aura
 cette organisation combinée sur une si vaste échelle.
 Mais la tentative est en tout cas intéressante.
@@ -521,6 +535,7 @@ Ces efforts persévérants, cette organisation pratique,
 pour chacune des villes de Bromberg, Inowrazlaw, Gnesen et:
 Ostrowo, et quatre pour la ville de Posen.
 (4) A Posen, chaque commissaire a un groupe de dix maisons à
+surveiller.
 
 "144088 de la résistance du peuple polonais
 ï ces sacrifices n'ont pas été perdus. Non seulement les
@@ -573,6 +588,7 @@ L'exemple le plus typique de la polonisation volon-
 :. taire d'Allemands est l'histoire des colons appelés PRE.
 « Bamberger ». Ce cas a été étudié de près, si bien que
 à l'on peut suivre les étapes de cette curieuse transfor- - Ce
+mation.
 Après la guerre avec la Suède et la peste de 1709, la
 Posnanie était fort appauvrie et avait perdu beaucoup
 à d'habitants. Les autorités de la ville de Posen déci-
@@ -591,6 +607,7 @@ lewski « Berg » (montagne) devient « Gora » ou « Gorek ».
 6) Voyez A. von Bogulawski: Ouvrage cité, pages 22-29, et surtout
 à l'ouvrage de Bär: Die Bamberger bei Posen, sugleich ein Beitrag A
 zur Geschichte der Polonisierungsbestrebung'en der Provinz Posen,
+Posen, 1882.
 
 de la résistance du peuple polonais
 venaient des environs de Bamberg, et le nom de « Bamberger » fut appliqué aussi aux quelques familles venues
@@ -618,6 +635,7 @@ Wladislaw, des Kaz'mierz, des Stanislaw, etc. Dans
 à. les autres villages, le changement s'est effectué déjà un
 peu plus tôt. En 1858, à propos d'une inspection scolaire
 à à Ratai, l'inspecteur signale dans son rapport que les
+à enfants répondent beaucoup mieux en polonais qu'en
 allemand. Un rapport de 1867 constate que les enfants
 
 lisent mal l'allemand et sans le compréndre. En 1882,;
@@ -628,6 +646,7 @@ Aujourd'hui la polonisation est complète. Les « Bamk berger » ne se distingue
 ‘costume pittoresque des femmes. Lors du recensement
 de 1880, tous se sont fait inscrire comme Polonais. Ils
 votent en bloc contre les candidats allemands, et la politique de germanisation n'a pas d'adversaires plus
+décidés.
 Ces faits sont très caractéristiques. Ils prouvent la
 force d'expansion des Polonais. Ils montrent surtout
 . que ceux-ci savent se faire aimer. Le gouvernement À
@@ -643,6 +662,8 @@ père, converti au catholicisme, est Allemand, que la:
 mère est Allemande et protestante, et que les deux
 il: parents savent mal le polonais.
 
+CHAPITRE
+
 Mais les Allemands à leur tour,se sont organisés. Et
 ne devant leur offensive redoutable, les Polonais doivent,
 D. 5 pour le moment, surtout songer à défendre leurs positions. Aux groupements polonais les Allemands déci-
@@ -656,6 +677,8 @@ tous les pays de l'Empire, de manière à seconder le
 : k. 4 gouvernement dans sa politique anti-polonaise et même
 
 à l'inspirer et le pousser, s'il se montrait trop lent ou
+
+Et. trop hésitant.
 
 Cette société se constitua en automne 1894, peu après
 le fameux pèlerinage des Allemands de Posnanie à Var-
@@ -708,11 +731,13 @@ elle fit des progrès étonnants. En juin 1903, elle avait
 30.197 membres; (1) un an après elle en avait environ
 35.000. Toutes les grandes villes de l'Allemagne ont leur
 section; il y en a à Berlin, Künigsberg, Stettin, Halle,
-( Les femmes font preuve de la même ardeur que les
+Dresde, Hambourg, Kiel, Francfort,
+berg, Mannheim, Stuttgart, Munich, Strasbourg, etc. (
+Les femmes font preuve de la même ardeur que les
 hommes. Dans beaucoup d'endroits, elles brodent les
 drapeaux des sections. (2) Ne pouvant faire partie de
 lOstmarkenverein, elles fondent une association analogue, la « Société des femmes allemandes pour les
-Les organisateurs de l'Ostmarkenverein ont la
+Les organisateurs de l'Ostmarkenverein ont eu la
 sagessg de ne pas exiger des membres une forte cotisation, ce qui aurait nui au recrutement. Il suffit de
 payer trois marks. Tous ceux qui paient au moins
 quatre marks reçoivent la revue mensuelle Ostmark,
@@ -768,6 +793,7 @@ n'hésite pas à sévir contre ceux d'entre eux qui montrent
 le moindre signe de faiblesse envers l'ennemi. Il exclut
 1 non seulement ceux qui ont donné leur voix à un didat polonais, (2) mais encore ceux qui se sont abste- (
 nus de voter.eh faveur d'un Allemand ou qui ont vendu
+un terrain à un Polonais.
 L'association surveille de très près la presse polo-
 Ne (1) La Posener Zeitung, principal organe libéral de la Posnanie,
 48 remplaça son directeur H. Wagner, partisan d'une politique de
@@ -793,6 +819,7 @@ et agricoles. (4) Il aide les agriculteurs à trouver des,
 4 prêts, en Ss'abouchant avec une société de crédit berli-!
 14 noise. (5) Il recommande les maisons de commerce alle- QU.
 mandes, ce qui est une manière de boycotter le commerce polonais. Par des subventions à des acheteurs
+Presse. Berlin, 1902.
 (3) Id., VI, 4: Deutsche Lehrlinge für den Osten.
 
 de la résistance du peuple polonais,
@@ -856,6 +883,7 @@ Docteur Reissmann-Grone: Die slatwische Gefahr der Ostmark,
 (4) Voyez Petzet: Ouvrage cité, pages 67-68, et Ostmark, 12 de
 
 charité chrétienne ne peut qu'être agréable au Dieu des
+armées.
 Il est inutile de dire que l''Ostmarkenvereiïn est bien
 à 4 en haut lieu. Les ministres le comblent d'éloges du haut
 0 de la tribune et l'empereur lui fait adresser des télé-
@@ -865,6 +893,7 @@ DU - Cette société repousse l'accusation d'être intolérante;
 4! elle déclare n'avoir aucun fanatisme, ne vouloir nulle
 : ment l'écrasement de la nationalité polonaise. « Seulement, ajoute un de ses défenseurs, nous sommes
 1 forcés de repousser l'élément polonais du sol et du rain en danger. » (2) Point n'est besoin de pareils naïfs
+aveux.
 ni - Pour tout homme impartial, l'Association des ches de l'Est, de par son but même, ne peut être
 : qu'intolérante et oppressive; elle y est condamnée.
 ni Fondée pour la guerre, elle a contribué dans une large
@@ -873,6 +902,7 @@ je Lors de sa fondation, l'ancien député polonais
 Dr. Skarzynski écrivit une brochure de protestation:
 Nasza sprawa (Notre cause). Les paroles que lui dicte
 104 son indignation sont vives, mais elles correspondent à
+la réalité :
 ne: Des lèvres d'hommes d'État allemands, des lèvres de la
 Le majorité du Reichstag, dans la presse comme dans la littérature et l'histoire, retentit, du Rhin à la Wartha, sous le
 4 signe H. K. T., le cri unanime: Crucifiez, détruisez, anni-
@@ -978,6 +1008,7 @@ polémique d'un peuple opprimé ne peut pas toujours
 garder le ton de dignité qu'on aimerait à lui voir
 conserver. (8) Les airs pudibonds que prennent les
 Allemands en citant ces articles sont un peu ridi-;
+cules.
 Du côté allemand, ce n'est pas seulement le ton de la
 (2) Voyez Petzet: Ouvrage cité, page
 Voyez Schlesische Zeitung, 27 juin 1897. PARU
@@ -1007,6 +1038,7 @@ Les procès de presse deviennent de plus en plus nomon. breux. (3) En 1900, un r
 4 termes trop vifs de la Commission de colonisation.
 Malheur à qui proteste trop fort contre l'Ostmarken-
 Me verein. Ce délit coûte, en 1901, 35 marks d'amende àla
+Volksseitung, organe catholique allemand.
 :410 Quand il s'agit d'un journal polonais, les amendes
 14 sont beaucoup plus fortes; ce détail ne manque pas de
 saveur. Un article contre l'Association des Marches de
@@ -1017,7 +1049,9 @@ Due les programmes imprimés de concerts donnés à Posen comportent
 ES une traduction polonaise.
 en. La Xülnische Volksseitung ayant employé lPexpression « peuple
 Es polonais la Rheinisch-westfälische Zeitung écrit: « En Allemagne,
-il n'y a pas de peuple polonais. Le peuple polonais a cessé d'exisRe ter avec l'année 1795, car où il n'y a pas d'Etat, il nyapasnon
+il n'y a pas de peuple polonais. Le peuple polonais a cessé d'exisRe ter avec l'année 1795, car là où il n'y a pas d'Etat, il nyapasnon
+plus de peuple. »
+SARA te
 
 Agé de vingt et un ans, est condamné, en mai 1902, à
 Tout membre de l''Ostmarkenverein a le droit d'intenter un procès, pour injure personnelle, à un Polonais
@@ -1025,16 +1059,17 @@ qui a mal parlé de la puissante société. C'est ce qui
 ( ressort d'un jugement intéressant. Le fait vaut la peine ni
 d'être raconté, ne fûüt-ce que pour montrer que la À
 fameuse phrase « il y a des juges à Berlin » a perdu sa
-valeur. Les tribunaux de Guillaume ne sont pas ceux
+valeur. Les tribunaux de Guillaume II ne sont pas ceux
 de Frédéric II. Un certain Sarnowski, invalide mili-:
 taire, avait, dans une lettre privée, nommé l''Ostmarkenverein en ajoutant l'onomatopée « Brr! » Cette lettre
 tomba par hasard entre les mains d'un monsieur de V.., à
-qui se déclara injurié, qu'il était membre de la à
+qui se déclara injurié, vu qu'il était membre de la à
 société hakatiste. Sarnowski eut beau faire valoir qu'il
 s'agissait d'une lettre privée, qu'il ne connaissait pas
 De M. de V..., qu'il ne l'avait pas nommé, il fut condamné
 le 21 septembre 1897, par le tribunal de Preussisch- à
 Stargart à deux mois de prison, et son appel fut
+rejeté.
 Un fait singulièrement grave, c'est que beaucoup de
 juges font partie de l'Ostmarkenverein. Comment, dans
 un procès entre un membre de cette société et un Polonais, le juge pourra-t-il être impartial? N'est-ce pas la;
@@ -1063,7 +1098,7 @@ L'instituteur Wonzel, à Witaschütz, qui avait dit du à
 
 à fants fut absous. Le jugement déclara que ce terme
 
-4 correspondait à la réalité, que le curé polonais
+4 correspondait à la réalité, vu que le curé polonais
 
 ; avait blâmé la prière allemande imposée aux en-
 
@@ -1076,6 +1111,8 @@ Par contre, le rédacteur Nowicki, à Ostrowo, est
 É allemand avait la « fureur de germanisation ». (2)
 
 ï à Toute manifestation polonaise expose à de sévères
+
+punitions.
 
 Le président de la société industrielle catholique de
 
@@ -1114,6 +1151,8 @@ Le verdict dont nous venons de parler est très
 
 prussien. En voici un qui a une couleur locale plutôt A
 
+russe.
+
 Le 15 novembre 1905, le tribunal d'Empire rejette le ‘ie
 
 4 pourvoi de treize jeunes gens de Gleiwitz (Haute-
@@ -1132,6 +1171,7 @@ Enr Cette opinion philosophique ou juridique est si caractéristique, que l'on p
 a les pays en ceux où il y a des chants punissables « en
 he. soi » et les autres. Dans la première catégorie il y a la
 À Prusse, la Russie et peut-être la Turquie; dans la
+seconde il y a le reste du monde.
 Ne. L'anecdote suivante est aussi très instructive. En
 1897, une société allemande de chant, à Miloslaw,
 demanda à M. de Koscielski la permission de célébrer
@@ -1174,9 +1214,9 @@ l'Ouest dans les provinces orientales. Celles-ci, excep- A
 
 de la résistance du peuple polonais du.
 
-tion faite de la Silésie, sont pauvres, presque misérables; et nous avons déjà que cette pauvreté a été
+tion faite de la Silésie, sont pauvres, presque misérables; et nous avons déjà vu que cette pauvreté a été
 
-jusqu'ici la plus solide garantie contre l'envahissement
+va jusqu'ici la plus solide garantie contre l'envahissement
 
 À germanique. La Prusse Occidentale est restée arriérée
 
@@ -1276,9 +1316,11 @@ la « bibliothèque Empereur Guillaume (1) qui est
 président de la province de Posen, pour fonder des bibliothèques, créer des locaux de réunion, en un mot
 : pour soutenir par des créations analogues la cause
 allemande, sans qu'il ait à rendre compte de ses dé-
+‘à penses au Landtag.
 On crée de nouveaux établissements d'instruction.
 En 1898 s'ouvre à Posen une école pour jeunes filles. (3)
 À En 1903, on inaugure dans cette même ville une « Aca-.
+démie impériale », sorte d'école d'études supérieures,
 qui ne prépare cependant pas aux examens. (4) Car les
 È (2) Voyez son appel dans Ostmark, II,
 « Gewerbe-und Haushaltungsschule. » En 1898, elle compte
@@ -1290,6 +1332,7 @@ versité régulière à Posen, qui deviendrait très vite le à
 lieu de rassemblement des étudiants polonais. (1) Par
 
 À contre, ils réclament encore la fondation d'un « institut
+d'hygiène ».
 Le 6 octobre 1904, l'empereur lui-même préside à.
 l'inauguration d'une école technique à Danzig. Il profite he:
 de l'occasion pour faire un discours, dans lequel il ne
@@ -1311,11 +1354,13 @@ cité, page 43. Ostmark, VII, 10, page
 (4) Spécialement « Ausschuss für Wohlfahrtspflege auf dem \Qes
 Lande dont l'organe est Das Land, publié par Sohnrey, un spéle cialiste pour les questions de colonisation intérieure.
 65) Voyez Temps, 17 janvier 1905, rubrique La germanisation de la
+À Pologne.
 
 1 de la résistance du peuple polonais
 ; dit, la Posnanie et la Prusse Occidentale sont des pays
 agricoles, qui ne se prêtent pas à l'industrie. « industrialisation de l'Est que prêchent certains écono-;
 mistes allemands, (1) ne semble pas avoir de grandes
+chances.
 En attendant, les chefs du mouvement hakatiste réclament une augmentation des garnisons en Posna- à
 ; nie. (2) Il s'agit naturellement de garnisons allemandes,
 car les Polonais sont exclus du recrutement régional.
@@ -1336,10 +1381,11 @@ e. La conquête du sol est un des points principaux du
 : longtemps commis l'erreur de-chercher à maintenir en
 
 Posnanie le régime de la grande propriété terrienne, (1)
-qui s'est développée au détriment de la petite pro-
+qui s'est développée au détriment de la petite propriété.
 Or, la grande propriété, telle qu'elle existe dans l'Est, 4)
 14 est un obstacle à la germanisation, bien que la plupart
 A des grands domaines soient entre les mains d'Alle-
+mands.
 D'après la statistique du Dr. Kirstein pour 1899, 32 0/0
 seulement appartenaient à des Slaves. Mais l'influence
 des grands propriétaires allemands est minime, parce à
@@ -1351,7 +1397,7 @@ qui réclament un moindre salaire que les Allemands.
 On sait qu'ils sont même forcés de s'adresser pour la
 moisson à des travailleurs de la Pologne russe et de la
 (4 Galicie, auxquels la frontière, fermée par Bismarck en
-1885, a être de nouveau ouverte en 1890 par le
+1885, a dû être de nouveau ouverte en 1890 par le
 1 chancelier de Caprivi. il
 Partout les ouvriers agricoles allemands diminuent,
 (1) La Posnanie est la province où le régime de la grande pro-
@@ -1365,6 +1411,7 @@ eux-mêmes leurs propriétés. En 1889, sur 74 propriétaires alle-
 14 mands de la Posnanie, 47 seulement (possédant en tout 158.996 hec-
 1 tares) demeuraient dans la province, tandis que les 27 autres )
 LA (représentant 161.631 hectares) vivaient autre part. Des 75 grands
+traient eux-mêmes leurs terres. Voyez Petzet : Ouvrage cité; ‘à
 
 140 de la résistance du peuple polonais FOIE
 dans les cRittergüter » aussi bien que dans les domaines à à.
@@ -1390,6 +1437,7 @@ perdu pour le germanisme!
 Les grands domaines sont aussi proportionnellement
 4 moins productifs que les petites propriétés. Il y a une
 déperdition énorme, qui fait tort à la cause alle__ mande. (3) Beaucoup de grands domaines sont grevés
+d'hypothèques.
 Les possesseurs de biens équestres (Rittergüter) ont,
 
 À il est vrai, des privilèges politiques, grâce auxquels les”
@@ -1399,6 +1447,7 @@ comparaison du détriment occasionné par le régime
 (1 terrien au progrès du germanisme. Aussi le gouverneK: ment prussien a-til changé de tactique. Il s'efforce
 maintenant d'acheter des grandes propriétés, pour les
 morceler et y établir le plus grand nombre possible
+d'agriculteurs allemands.
 Il n'était guère possible de suivre complètement À
 l'exemple de la Russie, qui, par des lois d'exception, a
 cherché à développer dans l'Ouest la propriété russe au
@@ -1465,6 +1514,8 @@ et à les établir, enfin à surveiller les nouveaux habies: qui donnent les ré
 
 a sion. Berlin, 1902 (avec une bonne carte). — Langhans: Xarte der
 
+Berlin, 1903.
+
 te ( Les propriétés étant vendues et non données, Etat ne perd
 
 en réalité qu'une partie des intérêts. Cette perte a été évaluée
@@ -1493,7 +1544,7 @@ les nouveaux villages de telle sorte qu'ils ne soient pas a
 isolés, mais qu'ils forment une chaîne, chaque centre à
 soutenant les autres. On groupe par exemple les colonies allemandes de manière à entourer les petites villes À
 
-où l'élément germanique s'est encore maintenu. On renforce la population allemande où elle semble faiblir.
+où l'élément germanique s'est encore maintenu. On renforce la population allemande là où elle semble faiblir.
 
 On tend aussi à séparer les Polonais prussiens de leurs
 frères de la Pologne russe par une solide barrière ger-
@@ -1504,6 +1555,8 @@ Naïurellement, il y a un plus grand avantage à acqué- +1
 qu'une propriété allemande ne tombe en main polonaise.;
 Les acquisitions faites par le gouvernement sont déjà
 considérables. À la fin de l'année 1808, il avait acheté: (2)
+dans le district de Bromberg
+— Marienwerder......
 
 de la surface totale.
 À Vos Stumpfe: Ouvrage cité, pages 227-234; voir aussi les
@@ -1542,6 +1595,8 @@ Ee. sont convertis en prés. Les routes sont empierrées; des
 
 à De 1886 à fin septembre 1903, la commission a acquis
 
+dentale.
+
 granges, étables, laiteries, etc., ou tout au moins de À
 réparer ceux qui existent. Ici aussi on a tâtonné avant
 
@@ -1567,6 +1622,8 @@ Le plan d'un centre de colonisation doit être soigneu- à
 sement étudié. Il s'agit d'ordinaire d'un véritable;
 village. C'est un nouveau travail qui exige une grande à
 
+À compétence.
+
 Le terrain est divisé en lots: inégaux; il y en a pour
 tous les besoins, mais chaque lot doit être assez grand?
 ; pour permettre à une famille d'y trouver de quoi vivre.
@@ -1584,9 +1641,11 @@ Le) Le domaine équestre de Tarnowo (cercle de Posen-
 Ouest), qui a une superficie totale de 1.195,55 hectares,
 ; fut divisé de la manière suivante
 1,78 hectare fut employé pour la maison d'école
+à et le terrain de l'instituteur; À
 2,07 hectares furent pris pour les places, chemins, etc.;
 89,41 hectares furent réservés en cas de besoin.
 Le reste fut partagé en lots pour les colons, à
+savoir :
 4 6 propriétés de 30 à 25 hectares, 40 de 25 à 13 hec218 tares, 15 de 13 à 4 hectares, 3 au-dessous de 4 hectares.
 Les lots préparés et cadastrés, il s'agit de faire
 6 venir les colons. Pour les attirer, la commission fait de
@@ -1643,6 +1702,8 @@ Sohnrey: Ouvrage cité, pages 113 et suivantes.
 
 tants, parce qu'on craint pour les Catholiques l'influenee
 
+polonaise.
+
 En 1898, il n'y avait que 165 familles catholiques
 
 Il sans dire qu'on élimine les éléments dont la
@@ -1651,7 +1712,7 @@ Il sans dire qu'on élimine les éléments dont la
 
 “4 durable, on ne s'adresse qu'à des paysans donnant des
 
-garanties sérieuses. Cependant il y a sur le nombre
+1e garanties sérieuses. Cependant il y a eu sur le nombre
 
 quelques non-valeurs, des alcooliques, des paresseux
 
@@ -1676,7 +1737,7 @@ L'AIR contre une rente fixe que le colon a à payer au fisc.
 payer. (3) Le contrat qu'il signe l'oblige à assurer ses
 le de (1) Il y eut une élection où les catholiques allemands d'une
 colonie, près de Gnesen, votèrent pour le candidat polonais.
-hé. (3) Pour empêcher la spéculation, il est stipulé (paragraphe 4 des
+hé. (3) Pour empêcher la spéculation, il est stipulé (paragraphe 4 des 4e
 30 « Conditions générales qu'en cas d'aliénation du lot dans le
 courant des cinq premières années, le colon doit au fisc la rente
 ; 0 de la première année.
@@ -1689,13 +1750,15 @@ récoltes contre la grêle. IL n'a pas la faculté de morceler son lot. En cas d
 des terrains ou d'en profiter. Tous les lots ne sontpas
 !. vendus; beaucoup sont affermés, en général pour une À
 période de douze ans. Maïs on encourage le fermier à à
+devenir propriétaire.
 Les colons vivent surtout de l'élevage du bétail, car
 la culture du blé rapporte trop peu. Si un paysan arrive:
-sans bétail, la commission, qui s'occupe de tout, est À
+sans bétail, la commission, qui s'occupe de tout, est là À
 pour lui en vendre; elle a‘des spécialistes pour choisir et
 
 acheter veaux, vaches et chevaux. Les colons font de
 bonnes affaires par le commerce des porcs et de la volaille. Ils cultivent aussi des légumes et envoient des À
+fruits jusqu'à Berlin.
 Toute agglomération créée a naturellement besoin de
 bâtiments d'utilité publique: bureau de poste, école, (el
 église, cimetière, lavoir, etc. Tout cela incombe encore
@@ -1717,7 +1780,9 @@ lonka (cercle de Marienwerder).
 
 ù neuve d'une colonie resta absolument vide, tous les
 
-; Dans chaque centre, il y a aussi une auberge, ou un
+colons étant baptistes. ;
+
+Dans chaque centre, il y a aussi une auberge, ou un
 
 débit de boisson, mais ces établissements ne sont
 jamais vendus; ils ne sont qu'affermés et restent la
@@ -1784,7 +1849,7 @@ des terres. On s'en est plaint parfois. Mais si l'entreprise officielle n'a qu'u
 ; y ajoute un but commercial, le résultat est le même
 pour les progrès du germanisme.
 Que faut-il penser de cette œuvre de colonisation au
-point de vue des résultats? Elle a à subir des critiques très sévères. On a reproché en particulier à la
+point de vue des résultats? Elle a eu à subir des critiques très sévères. On a reproché en particulier à la
 commission de ne pas concéder assez de petits lots, À
 destinés par leur bon marché à attirer beaucoup d'ou- de
 vriers ou de petits métayers. Outre que les propriétés
@@ -1801,7 +1866,7 @@ et ce sont ordinairement des ouvriers et domestiques
 polonais que ‘les colons allemands sont obligés de
 4 prendre. C'est l'ennemi installé dans la place. En 1889,;
 dans sept colonies, il y avait, à côté de 141 ménages
-allemands, 63 ménages polonais, représentant 354 indiFL vidus. (1) Or, cette invasion slave en augmentant.
+allemands, 63 ménages polonais, représentant 354 indiFL vidus. (1) Or, cette invasion slave va en augmentant.
 Ainsi dans la colonie de Lulkau, près de Thoôrn, on
 À comptait, en 1896, 54 élèves allemands et 13 polonais;
 
@@ -1812,6 +1877,8 @@ Ainsi dans la colonie de Lulkau, près de Thoôrn, on
 après, les Allemands étaient 229 et les Polonais 167. (2)
 
 Il y a donc danger que les enfants ne se polonisent peu
+
+à peu.
 
 On a aussi fait remarquer que ces achats de terrains
 à étaient une aubaine excellente pour les Polonais, qui
@@ -1879,6 +1946,8 @@ allemande, ils ont longtemps victorieusement combattu,
 
 jusqu'à ce que la loi brutale de 1904 les ait réduits de
 
-Avec beaucoup d'habileté, ils ont se servir d'une A
+nouveau à la défensive.
+
+Avec beaucoup d'habileté, ils ont su se servir d'une A
 
 ï institution prussienne, la « Commission générale de il

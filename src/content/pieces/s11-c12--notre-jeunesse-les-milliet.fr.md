@@ -5,7 +5,7 @@ lang: fr
 title: Notre jeunesse. Les Milliet
 author: charles-peguy
 isAvertissement: false
-wordCount: 67110
+wordCount: 58016
 ---
 Dans les seize cahiers de leur huitième série, année
 scolaire 1906-1907, nos cahiers ont publié:
@@ -29,6 +29,7 @@ Vll-14. — Enmonp BERNUS. — Polonais et Prussiens, — de la résistance du p
 exactions de la germanisation prussienne. — I.... 2 » ITS
 Shakespeare, — essai d'une interprétation en vers
 LES A red des physiciens modernes, — avant-
+propos de Julien Benda...............................
 Voir à l'intérieur en fin des autres cahiers les conditions et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
 onzième cahier de la onzième série; un cahier vert
@@ -45,8 +46,8 @@ pour nos cahiers que de pouvoir commencer aujour-
 d'huila publication de ces archives d'une famille répu_ blicaine. Quand M. Paul Milliet m'en apporta les
 premières propositions, avec cette inguérissable mo_ destie des gens qui apportent vraiment quelque chose
 … il ne manqua point de commencer par s'excuser, disant:
-… Vous verrez. Il y a dedans des lettres de Victor Hugo,
-de Béranger. (Il voulait par s'excuser d'abord sur ce
+… Vous verrez. Il y a là dedans des lettres de Victor Hugo,
+de Béranger. (Il voulait par là s'excuser d'abord sur ce
 - qu'il y avait, dans les papiers qu'il m'apportait, des
 documents sur les grands hommes, provenant de
 - grands hommes, des documents historiques, sur les
@@ -58,6 +59,7 @@ hommes historiques, et, naturellement, des documents
 2 des documents historiques, sur les grands événements
 à de l'histoire, provenant, venant directement des grands
 7 événements, et naturellement des documents authentiques, et naturellement des documents inédits.) Je lui
+répondis non. ; RARE
 Je lui dis non vous comprenez. Ne vous excusez pas.
 Glorifiez-vous au contraire. Des lettres de Béranger, des
 lettres de Victor Hugo, il y en a plein la chambre. Nous
@@ -66,9 +68,11 @@ bibliothèques sont faites. C'est même de cela que les;
 bibliothécaires aussi sont faits. Et nous autres aussi les
 amis des bibliothécaires. Nous en avons nous en avons
 nous en avons. On nous en publie encore tous les jours.
+Et quand il n'y en aura plus on en publiera encore.
 Parce que, dans le besoin, nous en ferons. Que dis-je,
 nous en faisons, on en fait. Et la famille nous aidera à
-en faire. Parce que fera toujours des droits d'auteur à
+en faire. Parce que ça fera toujours des droits d'auteur à
+à toucher.
 Mais ce que nous voulons avoir, ce que nous ne pou- à
 vons pas faire, c'est précisément les lettres de gens qui:
 ne sont pas Victor Hugo. Quinet, Raspail, Blanqui,
@@ -98,6 +102,7 @@ savoir c'est de quel tissu était tissé, tissu ce peuple et:
 ce parti, comment vivait une famille républicaine ordinaire, moyenne pour airsi dire, obscure, prise au
 34 hasard, pour ainsi dire, prise dans le tissu ordinaire,
 : 4 prise et taillée à plein drap, à même le drap, ce qu'on
+y croyait, ce qu'on y pensait, — ce qu'on y faisait, car
 c'étaient des hommes d'action, — ce qu'on y écrivait;
 “4 comment on s'y mariait, comment on y vivait, de quoi,
 70 comment on y élevait les enfants; — comment on y
@@ -212,7 +217,8 @@ pas avec lui, c'est que je crois que nous en sommes
 
 littéralement les derniers représentants, et à moins
 DE que nos enfants ne s'y mettent, presque les survivants,
-: 7 En tout cas les derniers témoins.
+posthumes. :
+7 En tout cas les derniers témoins.
 Je veux dire très exactement ceci: nous ne savons à
 ke. pas encore si nos enfants renoueront le fil de la tra- -
 ù À dition, de la conservation républicaine, si se joignant
@@ -226,8 +232,9 @@ perdu le sens républicain, le goût de la République,
 l'instinct, plus sûr que toute connaissance, l'instinct de à
 À la mystique républicaine. Elle est devenue totalement
 étrangère à cette mystique. La génération intermédiaire,
-et fait vingt ans.
+et ça fait vingt ans.
 4 4 Vingt-cinq ans d'âge et au moins vingt ans de:
+durée.
 Nous sommes l'arrière-garde; et non seulement une
 4 -arrière-garde, mais une arrière-garde un peu isolée, à
 È É quelquefois presque abandonnée. Une troupe en l'air. À
@@ -263,6 +270,7 @@ profondément le même mouvement que le mouvement:
 de sa déchristianisation. C'est ensemble un même, un LE
 seul mouvement profond de démystication. C'est du
 même mouvement profond, d'un seul mouvement, que
+ce peuple ne croit plus à la République et qu'il ne croit À
 plus à Dieu, qu'il ne veut plus mener la vie républicaine, et qu'il ne veut plus mener la vie chrétienne, 3%
 (qu'il en a assez), on pourrait presque dire qu'il ne veut #2
 plus croire aux idoles et qu'il ne veut plus croire au
@@ -289,8 +297,9 @@ ensemble, à toutes les anciennes cités ensemble, à
 4 tout ce qui est culture, à tout ce qui est cité. C'est en
 …._ effet la première fois dans l'histoire du monde que tout
 un monde vit et prospère, paraît prospérer contre toute
+culture.
 Que l'on m'entende bien. Je ne dis pas que c'est pour
-É.. toujours. Cette race en a bien d'autres. Mais enfin;
+É.. toujours. Cette race en a vu bien d'autres. Mais enfin;
 Le: cest pour le temps présent.
 Et nous y sommes.
 Nous avons même des raisons très profondes d'espérer
@@ -305,7 +314,7 @@ celles qui l'ont encore et celles qui ne l'ont plus. Alors
 personne ne veut nous croire. Des deux côtés. Neutri,:
 ni les uns ni les autres des deux. Les vieux républicains ne veulent pas croire qu'il n'y a plus des jeunes
 républicains. Les jeunes gens ne veulent pas croire qu'il
-y a des vieux républicains.
+y a eu des vieux républicains.
 Nous sommes entre les deux. Nul ne veut donc nous
 croire. Ni les uns ni les autres. Pour tous les deux nous
 
@@ -366,7 +375,7 @@ ingrate, la maigre tâche, le petit office, le maigre devoir
 . d'assurer la communication entre les uns et les autres,
 É d'avertir les uns sur les autres, de renseigner les uns +4
 É sur les autres. Nous serons donc généralement conspués È à
-de part et d'autre. C'est le sort commun de quiconque
+nu de part et d'autre. C'est le sort commun de quiconque
 essaie de dire un peu de vérité(s).:
 Nous sommes chargés, comme par hasard, de faire
 communiquer par nous entre eux des gens qui précisément ne veulent pas communiquer. Nous sommes
@@ -426,15 +435,16 @@ cela n'a pas d'importance; prouvée, réfutée. Ce qui;
 3 importe, ce qui est grave, ce qui signifie, ce n'est pas
 que ce soit appuyé ou soutenu, plus ou moins indifféremment, c'est que ce soit une thèse.
 …. C'est-à-dire, précisément, qu'il faille l'appuyer ou la à
+soutenir.
 
 Quand un régime est une thèse, parmi d'autres,
 (parmi tant d'autres), il est par terre. Un régime qui est
 debout, qui tient, qui est vivant, n'est pas une thèse.
 — Qu'importe, nous disent les politiciens, profes-.
-sionnels. Qu'est-ce que nous fait, répondent les
-politiciens, qu'est-ce que peut nous faire. Nous avons “4
-à de très bons préfets. Alors qu'est-ce que peut nous
-faire. marche très bien. Nous ne sommes plus républicains, c'est vrai, mais nous savons gouverner. Nous À
+sionnels. Qu'est-ce que ça nous fait, répondent les
+politiciens, qu'est-ce que ça peut nous faire. Nous avons “4
+à de très bons préfets. Alors qu'est-ce que ça peut nous
+faire. Ça marche très bien. Nous ne sommes plus républicains, c'est vrai, mais nous savons gouverner. Nous À
 savons même mieux gouverner, beaucoup mieux que
 quand nous étions républicains, disent-ils. Ou plutôt
 quand nous étions républicains nous ne savions pas du
@@ -456,11 +466,11 @@ ment. Ce n'est point un cercle vicieux, comme vous
 . pourriez le croire. Il n'est point du tout vicieux. C'est Lee
 
 un cercle, tout court, un circuit parfait, un cercle fermé.:
-Tous les cercles sont fermés. Autrement ne serait
+Tous les cercles sont fermés. Autrement ça ne serait
 pas des cercles. Ce n'est pas tout à fait ce que nos fondateurs avaient prévu. Mais nos fondateurs ne s'en
 tiraient pas déjà si bien. Et puis enfin on ne peut pas
 fonder toujours. fatiguerait. La preuve que dure,
-la preuve que tient, c'est que dure déjà depuis
+la preuve que ça tient, c'est que ça dure déjà depuis
 quarante ans. Il y en a pour quarante siècles. C'est les
 premiers quarante ans qui sont les plus durs. C'est le
 premier quarante ans qui coûte. Après on est habitué. À
@@ -496,6 +506,7 @@ dans une période, durable. Qu'elles se sont trouvées
 comme ça, dans une période, de durée. Elles sont contemporaines, elles trempent dans le même temps, dans À
 le même bain de durée. Elles baïignent dans la même
 période. Elles sont du même âge. Voilà tout ce que
+prouve.
 
 Quand donc les républicains arguënt de ce que la;
 
@@ -545,8 +556,10 @@ contraire, la même, une anticipation, une usurpation,
 6 un détournement, un débordement, un dépassement de
 crédit symétrique, antithétique, homothétique: la même
 3 anticipation, la même usurpation, le même détournement, le même débordement, le même dépassement de
+crédit.
 Quand les républicains attribuent à la République,
 (aux républicains), (au peuple, aux citoyens) à l'assiette,
+à la tranquillité, à la solidité, à la durée de la Répu-
 blique la durée de la République ils attribuent à la
 À République ce qui n'est pas d'elle mais du temps où
 à elle se meut. Quand les monarchistes attribuent aux
@@ -571,6 +584,7 @@ situés, ils se meuvent sur le plan (de la) politique. Ils
 parlent donc le même langage. Ensemble les uns et les
 autres. Ils se meuvent donc sur le même plan. Ils;
 7 croient aux régimes, et qu'un régime fait ou ne fait pas
+la paix et la guerre, la force et la vertu, la santé et la À
 maladie, l'assiette, la durée, la tranquillité d'un peuple.
 La force d'une race. C'est comme si l'on croyait que les
 châteaux de la Loire font ou ne font pas les tremblements de terre.
@@ -596,6 +610,7 @@ même raisonnement contraire, ils font des raisonne- -
 tout autre plan, essayant d'atteindre à de tout autres
 profondeurs, nous pensons, nous croyons au contraire
 que ce sont les peuples qui font les régimes, la paix et:
+la guerre, la force et la faiblesse, la maladie et la santé
 des régimes.;
 he. Les républicains et les monarchistes ensemble, pre-;
 … mièrement font des raisonnements, deuxièmement font
@@ -613,7 +628,7 @@ dites, dans votre système, mais ce qui, dans notre
 système, est grave, dans nos idées, considérable), vous
 risquez plus, dans votre système, même dans vos idées,
 vous risquez d'être sots. Pour entrer dans votre système,
-dans votre langage même. Vous oubliez, vous méconnaissez qu'il y a une mystique républicaine; et de
+dans votre langage même. Vous oubliez, vous méconnaissez qu'il y a eu une mystique républicaine; et de
 l'oublier et de la méconnaître ne fera pas qu'elle n'ait;
 pas été. Des hommes sont morts pour la liberté comme
 des hommes sont morts pour la foi. Ces élections aujourd'hui vous paraissent une formalité grotesque, universellement menteuse, truquée de toutes parts. Et vous.
@@ -629,7 +644,7 @@ terrible, un laborieux, un redoutable enfantement. Cene
 - autour de nous, des peuples entiers, des races tra À
 vaillent du même enfantement douloureux, travaillent À
 et luttent pour obtenir cette formalité dérisoire. Ces À
-élections sont dérisoires. Mais il y a un temps, mon
+élections sont dérisoires. Mais il y a eu un temps, mon
 cher Variot, un temps héroïque où les malades et les à
 mourants se faisaient porter dans des chaises pour
 aller déposer leur bulletin dans l'urne. Déposer son
@@ -639,11 +654,11 @@ d'un héroïsme à la littéraire. Par un siècle du plus;
 
 incontestable, du plus authentique héroïsme. Et je dirai
 É du plus français. Ces élections sont dérisoires. Mais il
-y a une élection. C'est le grand partage du monde,:
+y a eu une élection. C'est le grand partage du monde,:
 la grande élection du monde moderne entre l'Ancien;
-tage, Variot, Jean Variot. Il y a ce petit ballottage;
+tage, Variot, Jean Variot. Il y a eu ce petit ballottage;
 qui commença au moulin de Valmy et qui finit à peine
-sur les hauteurs de Hougoumont. D'ailleurs a fini
+sur les hauteurs de Hougoumont. D'ailleurs ça a fini
 comme toutes les affaires politiques, par une espèce de
 compromis, de cote mal taillée entre les deux partis
 qui étaient en présence.;
@@ -684,7 +699,8 @@ demeurent des républicains; que les républicains soient
 des républicains.
 Et j'ajouterai, et ce ne sera pas seulement pour la _4
 symétrie, complémentairement j'ajoute: que les roya-:
-listes soient, demeurent des royalistes. c'est peutêtre ce qu'ils ne font pas en ce moment-ci même, où très
+listes soient, demeurent des royalistes. Or
+c'est peutêtre ce qu'ils ne font pas en ce moment-ci même, où très
 sincèrement ils croient le faire le plus, l'être le plus.
 Vous nous parlez toujours de la dégradation républi- À
 caine. N'y a-t-il point eu, par le même mouvement,
@@ -694,7 +710,7 @@ une certaine politique, issue d'elle, correspondante, en
 
 une, en la politique monarchiste, en la politique roya-
 
-4 liste. N'avons-nous pas pendant des siècles, ne
+4 liste. N'avons-nous pas vu pendant des siècles, ne
 É yoyons-nous pas tous les jours les effets de cette politique. N'avons-nous pas assisté pendant des siècles à
 
 ù la dévoration dela mystique royaliste par la politique
@@ -719,6 +735,7 @@ De. tion française, sous des formes rationalistes qui n'ont
 jamais trompé qu'eux-mêmes, et la politique étant au
 Gaulois, comme d'habitude sous des formes mondaines.
 . Que serait-ce s'ils étaient au pouvoir. (Comme nous, ÉLaS
+hélas).
 On nous parle toujours de la dégradation républi-:
 +3 caine. Quand on voit ce que la politique cléricale a fait
 =. de la mystique chrétienne, comment s'étonner de ce à
@@ -744,6 +761,7 @@ secondaires, et dans beaucoup des supérieures on
 tique républicaine. Dans l'Action française tout revient
 à ce qu'on compare presque inlassablement la politique
 républicaine à la mystique royaliste. Cela peut durer;
+longtemps.
 On ne s'entendra jamais. Mais c'est peut-être ce que
 demandent les partis.
 C'est peut-être le jeu des partis.
@@ -753,6 +771,7 @@ l'ancien régime, ils nous avaient masqué dix siècles de:
 l'ancienne France. Nos adversaires d'aujourd'hui nous
 veulent masquer cette mystique d'ancien régime, cette
 - mystique de l'ancienne France que fut la mystique pl:
+républicaine.
 Et nommément la mystique révolutionnaire.
 Car le débat n'est pas, comme on le dit, entre l'Ancien )
 régime et la Révolution. L'Ancien Régime était un
@@ -790,6 +809,7 @@ qui parasite la République, qui est le plus dangereux
 Le débat est entre toute cette culture, toute la culture,
 
 et toute cette barbarie, qui est proprement la bare “24
+- barie.
 Le débat n'est pas entre les héros et les saints; le
 combat est contre les intellectuels, contre ceux qui
 méprisent également les héros et les saints. à
@@ -797,6 +817,7 @@ méprisent également les héros et les saints. à
 ‘grandeur. Le combat est contre ceux qui haïssent la À
 grandeur même, qui haïssent également l'une et l'autre
 grandeurs, qui se sont faits les tenants officiels de la à
+petitesse, de la bassesse, et de la vilenie.
 C'est ce que l'on verra, ce qui éclate avec une évidence saisissante dans les papiers de cette famille répu- Le
 blicaine fouriériste. Ou plutôt, car c'est un peu moins
 compact, un peu moins tassé, dans les cahiers de cette
@@ -810,18 +831,19 @@ tissu même du parti républicain était héroïque, et ce
 qui est presque plus important combien il était cultivé; “4
 : combien il était classique; en un mot, pour qui sait voir,
 ; pour qui sait lire, combien il était ancienne France,et,
+au fond, ancien régime.
 
 On y verra ce que c'était que la pâte même dont le
 |. pain était fait.
 à Notre collaborateur M. Daniel Halévy a fort bien
 É indiqué, dans ces cahiers mêmes, dans son dernier
 À cahier, il a marqué seulement mais il a fort bien marqué
-8 que l'histoire de ce siècle ne pas pour ainsi dire tout
+8 que l'histoire de ce siècle ne va pas pour ainsi dire tout
 de go. Qu'elle n'est pas simple, unique, unilatérale,
 univoque, bloquée, blocarde, enfin elle-même qu'elle:
-à n'est pas un bloc; qu'elle ne point toute et toujours
+à n'est pas un bloc; qu'elle ne va point toute et toujours
 É dans le même sens; qu'elle n'est point d'un seul tenant.
-1. Il n'y a pas un ancien régime qui a duré des siècles;
+1. Il n'y a pas eu un ancien régime qui a duré des siècles;
 È puis un jour une révolution qui a renversé l'ancien
 régime; puis des retours offensifs de l'ancien régime; et
 L. une lutte, un combat, un débat d'un siècle entre la révo-
@@ -907,6 +929,8 @@ seulement à la tête, mais dans le corps même, dans
 
 la nation, dans le tissu du corps politique et social un
 
+personnel nouveau, nullement mystique, purement
+
 politique et démagogique; il fut proprement l'introduction d'une démagogie; le 4 septembre fut une restauration, républicaine; le 31 octobre, le 22 janvier même fut
 une journée républicaine; le 18 mars même fut une
 journée républicaine, une restauration républicaine en
@@ -969,6 +993,7 @@ aucun grand événement, je veux dire aucun événement
 
 inscriptible, à cette date la République a commencé de
 se discontinuer. De républicaine elle est notamment
+devenue césarienne.
 Il ne faut pas dire seulement: Tout s'explique, je
 dirai: Tout s'éclaire par là. Les difficultés incroyables
 : de l'action publique et privée s'éclairent soudainement,
@@ -1039,7 +1064,9 @@ devient généralement son contraire, son propre con-
 
 … traire. Et c'est ainsi qu'on devient innocemment
 
-… La même action, qui était propre, devient sale, devient
+criminel. …
+
+La même action, qui était propre, devient sale, devient
 
 … une autre action, sale.
 
@@ -1079,6 +1106,7 @@ même, qui trahit sa mystique pour entrer dans la politique correspondante, dans
 ne Je ne suis pas le seul. Les abonnés de ces cahiers,
 
 même aujourd'hui, après douze ans de morts, et de:
+annuels, se composent aujourd'hui !
 encore pour les deux tiers, sont encore pour les deux
 ; tiers des anciens dreyfusards, des nouveaux dreyfusards, des dreyfusards perpétuels, des dreyfusards
 impénitents, des dreyfusards mystiques, des hommes
@@ -1100,7 +1128,7 @@ succomber à la démagogie de leurs amis; une première
 fois pour ne pas succomber à l'inimitié, une deuxième
 +1 fois pour ne pas succomber à la plus difficile amitié.
 
-Tous nous savons ce que nous a coûté. Et c'est
+Tous nous savons ce que ça nous a coûté. Et c'est
 pour cela que nous exigerons toujours de nos amis un
 
 4 respect que nos ennemis ne nous ont jamais refusé.
@@ -1120,6 +1148,7 @@ Mais ils n'en sont peut-être pas maîtres.
 
 Ils ne sont pas nos maîtres. Tout le monde n'est pas
 sous leurs ordres. Ils ne sont pas même leurs propres
+maîtres.
 
 Parlons plus simplement de ces grands hommes. Et
 moins durement. Leur politique est devenue un manège
@@ -1160,7 +1189,7 @@ faut bien faire une carrière. Au moins rendez-nous
 cette justice que quand il le faut, quand on le peut,
 9 quand loccasion s'en présente, nous sommes encore
 compétents, nous sommes encore capables de nous
-3 intéresser aux grands intérêts spirituels, de les dé-
+3 intéresser aux grands intérêts spirituels, de les défendre.
 Ils ont raison. Et il faut que nous leur fassions cette
 justice. C'est une espèce de coquetterie qu'ils ont, fort
 louable, une dilection, (un remords), une sorte de gaE rantie intérieure qu'ils prennent, un regret qui leur
@@ -1176,7 +1205,7 @@ de parti intellectuel et de l'envahissement de la domi-
 . nation du primaire il faut prendre garde. Il ne suffit
 pas de dire primaire, primaire. Il faut bien voir aujour-
 d'hui que le primaire n'est pas tout, (tout entier), dans
-le primaire. Il s'en faut. Il n'est point tant dans le primaire. Il s'en faut, et ce n'est même pas qu'il est le?
+le primaire. Il s'en faut. Il n'est point tant dans le primaire. Il s'en faut, et ce n'est même pas là qu'il est le?
 plus. Il faut prendre garde que c'est sans aucun doute
 dans le supérieur aujourd'hui qu'il y a le plus de primaire, de contamination primaire, de domination primaire. Pour moi j'ai la conviction qu'il distribue;
 Le beaucoup plus de véritable culture, aujourd'hui même
@@ -1208,6 +1237,8 @@ bee relles, les puissances constituées. Contre les familles,
 4 - le ministre, les députés, toute la machine, toute la hiéne rarchie, contre les hommes politiques, contre leur
 me avenir, contre leur carrière, contre leur (propre) avancement; littéralement contre leur pain. Contre leurs
 É chefs, contre leurs maîtres, contre l'administration, la
+grande Administration, contre leurs supérieurs hiérar-
+contre leurs défenseurs naturels, contre ceux ;
 qui devraient naturellement les défendre. Et qui les
 abandonnent au contraire. Quand ils ne les trahissent:
 pas. Contre tous leurs propres intérêts. Contre tout le
@@ -1242,6 +1273,7 @@ même plus, pour essayer seulement de sauvegarder un:
 peu, dans ce vieux pays, un peu de bon goût, un peu
 de tenue, un peu d'ancien goût, un peu des anciennes
 mœurs de l'esprit, un peu de ce vieil esprit de la liberté;
+de l'esprit.
 
 Les instituteurs ne font point tant partie du parti
 intellectuel. Ni tant qu'ils le croient. Ni tant qu'ils le
@@ -1263,6 +1295,7 @@ de l'enseignement secondaire font des classes, tandis:
 que messieurs les maîtres et professeurs de l'enseignement supérieur au contraire font des cours. Il faut mal-
 ê - heureusement le leur dire: Dans l'état actuel de l'enseignement c'est dans les classes que se distribue
 À à encore beaucoup de culture, et c'est dans les cours
+qu'il »'y en a plus.
 Ceux qui sont acharnés surtout, comme parti poli-
 4 tique, comme parti intellectuel, ceux qui sont forcenés,
 ce sont ces jeunes gens qui passent directement de
@@ -1270,6 +1303,8 @@ l'ancienne et de la nouvelle École Normale au Parti
 Socialiste Unifié. Les dernières élections viennent de
 3 nous envoyer encore tout un paquet de ces jolis garçons. Les enfants de chœur, notamment celui qui est si
 4 joli et joufflu. Comme c'est son devoir d'enfant de chœur.
+
+FEES De.
 
 Notre première règle de conduite, ou, si l'on préfère, “4
 la première règle de notre conduite sera done, étant
@@ -1333,6 +1368,7 @@ mystique républicaine à la politique royaliste et quand
 tous les matins nos royalistes comparent la mystique à
 royaliste à la politique républicaine, ils font, ils
 commettent le même manquement, deux manquements
+mutuellement complémentaires, deux manquements ;
 le même, un manquement conjugué; ensemble ils
 manquent à la justice et à la justesse ensemble.
 Une première conséquence de cette distinction, une
@@ -1351,7 +1387,8 @@ sont tout autrement, à une profondeur infiniment plus
 essentielle, avec une noblesse infiniment plus profonde.
 
 Par exemple jamais la mystique civique, la mystique
-5 antique ne s'est opposée, n'a s'opposer à la mystique
+de antique, la mystique de la cité et de la supplication
+5 antique ne s'est opposée, n'a pu s'opposer à la mystique
 . du salut comme la politique païenne s'est opposée à la
 ; politique chrétienne; aussi grossièrement, aussi basse4 ment, aussi temporellement, aussi mortellement que
 3 les empereurs païens se sont opposés aux empereurs
@@ -1363,7 +1400,8 @@ a ensemble bon chrétien et bon citoyen, tant qu'on ne
 : fait pas de la politique.
 : Les politiciens, au moment qu'ils changent la mystique en politique, une mystique en une politique, si;
 À on ne les suit pas, alors c'est eux qui vous accusent de
-Nous en avons un exemple éminent dans l'affaire
+changer.
+Nous en avons eu un exemple éminent dans l'affaire
 Dreyfus continuée en affaire dreyfusisme. On peut dire.
 que les politiciens introduisent et dans l'action et dans
 À de naturelles), des difficultés artificielles, des difficultés
@@ -1375,7 +1413,8 @@ Sance, par incapacité d'aller profondément, que les
 
 déchirures temporelles gratuites, des déchirures politiques artificielles. Comme si ce n'était pas assez déjà À
 des grands déchirements mystiques. Ils créent ainsi des:
-Nous en avons un exemple éminent dans cette;
+Nous en avons eu un exemple éminent dans cette;
+immortelle affaire Dreyfus continuée en affaire Dreyfu-
 sisme. S'il y en eut une qui sauta par dessus son point
 de discernement, ce fut celle-là. Elle offre, avec une
 perfection peut-être unique, comme une réussite peutêtre unique, comme un exemple unique, presque comme
@@ -1384,7 +1423,8 @@ c'est que la dégradation, l'abaissement d'une action
 humaine, mais non pas seulement cela: particulière-
 à ment, proprement un raccourci unique, (comme) une À
 culmination de ce que c'est que la dégradation d'une
-: ment?) par dessus son point de rupture, par dessus son
+action mystique en action politique passant (aveuglé- :
+ment?) par dessus son point de rupture, par dessus son
 point de discernement, par dessus son point de rebroussement, par dessus son point de continuité discontinue.
 Faut-il noter une fois de plus qu'il y eut, qu'il y a
 dans cette affaire Dreyfus, qu'il y aura longtemps
@@ -1449,6 +1489,7 @@ point, nous n'éviterons point de le considérer, de le
 méditer longuement dans les études que nous avons
 commencées de la situation faite à l'histoire et à la
 sociologie dans la philosophie générale du monde
+moderne.
 Il faut donc le dire, et le dire avec solennité: l'affaire
 Dreyfus fut une affaire élue. Elle fut une crise éminente
 dans trois histoires elles-mêmes éminentes. Elle fut une
@@ -1483,7 +1524,7 @@ ne dans le bon sens, dans le sens mystique, une force Son
 : force, une vertu de vice incroyable. Aujourd'hui encore,
 4 aujourd'hui comme toujours, aujourd'hui plus que
 jamais on ne peut pas en parler à la légère, on ne peut
-pas en traiter légèrement, on ne peut pas en parler d'un
+va pas en traiter légèrement, on ne peut pas en parler d'un
 À air détaché. On ne peut pas en parler sans se passion3 ner, aussitôt. Aujourd'hui comme jamais tout propos
 A qui se tient, tout article de revue ou de journal; tout
 3 livre, tout cahier qui s'écrit de l'affaire Dreyfus a en lui,
@@ -1668,6 +1709,7 @@ demeurés mystiques. Mais j'atteste en plus, en surcroît,
 nombre. Même au grossier point de vue, non plus de
 la qualité, de la vertu, mais de la quotité même et de
 la quantité, c'est eux qui comptaient, c'est eux qui
+comptent.
 La politique se moque de la mystique, mais, c'est
 encore la mystique qui nourrit la politique même.
 Car les politiques se rattrapent, croient se rattraper
@@ -1698,6 +1740,7 @@ qu'ils ont, avec nous, c'est de se taire. Et de tâcher de
 Ce que je prétends, c'est que tout le corps mystique
 3 du dreyfusisme est demeuré intact. Qu'importe que les
 À politiciens aient trahi cette mystique. C'est leur office
+même.
 “3 Après vous me direz que ni les États-Majors ni les
 4 comités ni les ligues n'étaient donc de cette mystique.
 Naturellement qu'ils n'en étaient pas. Vous n'auriez
@@ -1715,8 +1758,9 @@ Vous ajouterez que la victime elle-même n'était done
 point de sa mystique. De sa propre mystique. Cela est
 : 4 devenu évident. Nous fussions morts pour Dreyfus.
 
-Dreyfus n'est point mort pour Dreyfus. Il est de bonne à
+Dreyfus n'est point mort pour Dreyfus. Il est de bonne nu à
 règle que la victime ne soit point”de la mystique de sa
+propre affaire.
 C'est le triomphe de la faiblesse humaine, le couronnement de notre vanité, la plus grande preuve; le plus
 grand effort, le chef-d'œuvre, la démonstration la plus
 haute, suprême, culminante de notre infirmité.
@@ -1724,7 +1768,8 @@ Il fallait que ce fût ainsi pour que le chef-d'œuvre de
 ; notre misère fût achevé, pour que toute l'amertume fût
 bue, pour que l'ingratitude fût vraiment couronnée.
 Pour que ce fût complet. Pour que le désabusement
-; L'affaire Dreyfus, le dreyfusisme, la mystique, le
+fat achevé. ;
+L'affaire Dreyfus, le dreyfusisme, la mystique, le
 mysticisme dreyfusiste fut une culmination, un recoupement en culmination de trois mysticismes au moins
 juif, chrétien, français. Et comme je le montrerai ces
 trois mysticismes ne s'y déchiraient point, ne s'y meur-
@@ -1767,7 +1812,7 @@ se compteront, tous les mystiques sont restés invariables,
 
 - infléchissables. Toutes les petites gens. Nous enfin. J'en -
 
-ai encore la preuve et reçu le témoignage aux
+ai encore eu la preuve et reçu le témoignage aux
 
 vacances de Pâques, aux dernières, et à ces vacances
 
@@ -1804,6 +1849,7 @@ lordre mystique. Elle nous récompense nous-mêmes
 d'une fidélité toute mystique à notre mystique.
 Il n'est pas mort, pour lui; mais plusieurs sont morts
 : pour lui. Cela fait, cela consacre, cela sanctionne une,
+mystique.
 D'autres sont morts pour lui.
 Il ne s'est pas ruiné pour lui-même. Il ne se ruinera
 pour nul autre. Mais beaucoup se sont ruinés pour lui.
@@ -1847,7 +1893,7 @@ tout ordre, mal doué de talents, à travers des difficultés
 
 de toutes sortes, à travers des traverses sans nombre
 
-j'ai tenir le coup, si j'ai continuer cette œuvre,
+j'ai pu tenir le coup, si j'ai pu continuer cette œuvre,
 persévérer dans cette œuvre, dans cette opération incessante, c'est certainement que je suis attaché à ces
 
 cahiers, à cette institution, à cette œuvre d'un atta-
@@ -1903,6 +1949,7 @@ d'épreuves, n'avaient que trop pris l'habitude, politique,
 avoir la paix, la paix du ménage politique, la paix des
 rois et des grands, la paix de leurs débiteurs, la paix à
 des populations et des princes, la paix des antisémites.
+Ils ne demandaient qu'à recommencer. Ils ne deman-
 4 daient qu'à continuer. Ils ne demandaient qu'à sacrifier
 … Dreyfus pour conjurer l'orage. La grande majorité des
 Juifs est comme la grande majorité des (autres) élec__ teurs. Elle craint la guerre. Elle craint le trouble. Elle
@@ -1926,14 +1973,15 @@ les peuples, il ne demande qu'à ne pas entrer dans une
 époque. Quand il est dans une période, il ne demande
 qu'à ne pas entrer dans une crise. Quand il est dans
 une bonne plaine, bien grasse, où coulent les ruisseaux:
+de lait et de miel, il ne demande qu'à ne pas remonter
 sur la montagne, cette montagne füt-elle la montagne -
 : de Moïse. Israël a fourni des prophètes innombrables;:
 plus que cela elle est elle-même prophète, elle est ellemême la race prophétique. Toute entière, en un seul
 corps, un seul prophète. Mais enfin elle ne demande que;
 ceci: c'est de ne pas donner matière aux prophètes à À
-s'exercer. Elle sait ce que coûte. Instinctivement,
+s'exercer. Elle sait ce que ça coûte. Instinctivement,
 historiquement, organiquement pour ainsi dire elle sait
-ce que coûte. Sa mémoire, son instinct, son orga- À
+ce que ça coûte. Sa mémoire, son instinct, son orga- À
 nisme même, son corps temporel, son histoire, toute sa:
 mémoire le lui disent. Toute sa mémoire en est pleine.
 
@@ -1950,8 +1998,8 @@ points toujours douloureux, les Pyramides et les
 Champs-Élysées, les rois d'Égypte et les rois d'Orient,
 le fouet des eunuques et la lance romaine, le Temple
 À détruit et non rebâti, une inexpiable dispersion leur en
-ont dit le prix pour leur éternité. Ils savent ce que
-coûte, eux, que d'être la voix charnelle et le corps tem_ porel. Ils savent ce que coûte que de porter Dieu et
+ont dit le prix pour leur éternité. Ils savent ce que ça
+coûte, eux, que d'être la voix charnelle et le corps tem_ porel. Ils savent ce que ça coûte que de porter Dieu et
 . ses agents les prophètes. Ses prophètes les prophètes.
 Alors, obscurément, ils aimeraient mieux qu'on ne
 recommence pas. Ils ont peur des coups. Ils en ont
@@ -1972,7 +2020,7 @@ du grand Napoléon, ceux de la fin, ne provenaient-ils
 pas généralement de bandes de déserteurs et d'insoumis
 que les gendarmes impériaux avaient poussés, menottes
 aux mains, avaient refoulés comme un troupeau
-jusqu'en cette île de Walcheren. De sortit pourtant
+jusqu'en cette île de Walcheren. De là sortit pourtant
 Lutzen, Bautzen, la Bérésina, le glorieux WalcherenInfanterie, 131%° de l'arme.
 Ils ont tant fui, tant et de telles fuites, qu'ils savent
 le prix de ne pas fuir. Campés, entrés dans les peuples
@@ -1983,7 +2031,7 @@ que tout le monde nomme, de se faire oublier. Tant de
 meurtrissures lui saignent encore. Mais toute la
 mystique d'Israël est qu'Israël poursuive dans le monde
 à sa retentissante et douloureuse mission. De des
-: déchirements incroyables, les plus douloureux antagonismes intérieurs qu'il y ait peut-être entre une
+: déchirements incroyables, les plus douloureux antagonismes intérieurs qu'il y ait eu peut-être entre une
 mystique et une politique. Peuple de marchands. Le
 5 même peuple de prophètes. Les uns savent pour les:
 autres ce que c'est que des calamités.
@@ -1996,8 +2044,10 @@ bleu, une ancienne contusion, une douleur sourde, la #4
 : mémoire d'une douleur sourde, une cicatrice, une bles-.
 sure, une meurtrissure d'Orient ou d'Occident. Ils ont
 les leurs, et toutes celles des autres. Par exemple on a
+del
 
 se meurtri comme Français tous ceux de l'Alsace et de la
+Lorraine annexée.
 Te C'est bien mal connaître la politique juive, au moment
 4 même qu'on en parle, que de supposer que ce soit la
 politique juive et le parti juif qui aient jamais soulevé
@@ -2010,7 +2060,7 @@ En fait et dans le détail même c'est ne pas connaître
 un mot de l'affaire Dreyfus et du dreyfusisme et notam3 ment de la manière dont elle a commencé que de croire,
 que de s'imaginer qu'elle est comme une invention, une
 Ê fabrication, une forgerie du parti juif, de la politique
-juive, que le parti juif, la politique juive ait de bon RS,
+juive, que le parti juif, la politique juive ait vu de bon RS,
 4 cœur poindre le commencement de cette affaire. C'est
 très exactement le contraire. Ils ne savaient pas bien,
 mais ils se méfiaient. Ils avaient raison de se méfier.
@@ -2070,6 +2120,7 @@ Le prophète, en cette grande crise d'Israël et du
 4 moi, si la vie m'en laisse l'espace, je considérerai comme
 une des plus grandes récompenses de ma vieillesse de
 pouvoir enfin fixer, restituer le portrait de cet homme
+à extraordinaire.
 a - J'avais commencé d'écrire un portrait de Bernard-
 : Lazare. Mais pour ces hommes de cinquante siècles il
 4 faut bien peut-être un recul de cinquante ans. D'énormes
@@ -2137,6 +2188,8 @@ es de tant d'autres, sinon la nôtre, une ingratitude commune), fut la situation
 faux triomphe de l'affaire Dreyfus. La méconnaissance à
 520 totale, l'ignorance même, la solitude, l'oubli, le mépris
 
+où on le laissa tomber, où on le fit tomber, où on le fit
+
 périr. Où on le fit mourir.
 
 — C'est de sa faute aussi s'il est mort, disent-ils.
@@ -2179,6 +2232,7 @@ Cela voulait dire qu'on n'avait plus besoin de lui, ou
 que l'on croyait que l'on n'avait plus besoin de lui.
 Peut-être en effet leur coûtait-il un peu; leur avait-il
 coûté un peu plus. C'était un homme qui avait la main
+ouverte.
 Seulement il faudrait peut-être considérer qu'il était.
 3; sans prix.
 à Car il était mort avant d'être mort. Israël une fois de
@@ -2201,7 +2255,7 @@ de Je ne parle pas des cahiers, dont il demeure l'ami
 très exactement, le patron. En dehors de nous, je dis:
 très limitativement, comme on dit dans le droit, en
 dehors de nous des cahiers, il n'y a que M. Édouard
-Drumont qui ait parler de Bernard-Lazare, qui ait
+Drumont qui ait su parler de Bernard-Lazare, qui ait
 voulu en parler, qui lui ait fait sa mesure.
 Les autres, les nôtres se taisaient dès avant sa mort, à
 se sont tus depuis avec un soin, honteux, avec une
@@ -2296,7 +2350,8 @@ Et lui il était si bon que par cette incurable, par cette
 inépuisable bonté il le leur laissait croire aussi, et il le
 laissait croire au monde. Mais il m'en parlait tout
 autrement, parce que j'étais son seul confident, parce
-qu'il me confiait tous les secrets, tout le secret de sa £.
+qu'il me confiait tous les secrets, tout le secret de sa
+pensée. £.
 Il avait de l'amitié non pas une idée mystique seulement, mais un sentiment mystique, mais une expé- °4
 
 66 rience d'une incroyable profondeur, une épreuve, une
@@ -2306,8 +2361,8 @@ attachement mystique à la fidélité qui est au cœur de
 l'amitié. Il faisait un exercice mystique de cette fidélité
 : qui est au cœur de l'amitié. Ainsi naquit entre lui et
 4 nous cette amitié, cette fidélité éternelle, cette amitié
-que nulle mort ne devait rompre, cette amitié parfai-
-£. parfaite, nourrie de la désillusion de toutes les autres,
+que nulle mort ne devait rompre, cette amitié parfaitement £.
+parfaite, nourrie de la désillusion de toutes les autres,
 du désabusement de toutes les infidélités.
 ? Cette amitié que nulle mort ne rompra.
 avait au plus haut degré, au plus profond, cette
@@ -2320,7 +2375,7 @@ Il avait cette fidélité à soi-même qui est tout de même
 “4 beaucoup, c'est déjà beaucoup que de ne pas se trahir
 soi-même. Beaucoup de politiques peuvent trahir,
 7 peuvent dévorer, peuvent absorber beaucoup de mystiques. C'est beaucoup que les mystiques ne se hissent point elles-mêmes.
-: Beaucoup de maréchaux ont trahir Napoléon. Mais
+: Beaucoup de maréchaux ont pu trahir Napoléon. Mais
 
 au moins Napoléon ne s'est pas trahi lui-même. Le. 5 +2
 maréchal Napoléon n'a pas trahi Napoléon empereur. 5 Se
@@ -2332,6 +2387,8 @@ pour parler plus exactement, le jeudi aux cahiers. Il &.
 
 aimait beaucoup deviser avec M. Sorel. Je dois dire CARS.
 que leurs propos étaient généralement empreïints d'un
+
+grand désabusement.
 
 Il avait un goût secret, très marqué, très profond, et “4
 
@@ -2473,7 +2530,7 @@ plus facile de débarrasser des anciennes superstitions;
 et ainsi ce serait celui qui montrerait la route aux
 autres. L'excellence des Juifs était selon lui, venait de
 ce qu'ils étaient comme d'avance les plus libres pen- à
-seurs. Même avec un trait d'union. Et dessous, et à
+seurs. Même avec un trait d'union. Et là dessous, et là à
 dedans un cœur qui battait à tous les échos du monde,
 un homme qui sautait sur un journal et qui.sur les
 quatre pages, sur les six, huit, sur les douze pages
@@ -2540,20 +2597,23 @@ masqués par les politiciens nos cahiers ne parvenaient À
 point alors auprès du grand public et qu'aujourd'hui,:
 dans le désarroi des politiciens, et sans doute pour une
 autre cause, et au moins même pour deux, ils y par-:
+viennent.
 La seule différence qu'il y c'est qu'on ne nous lisait:
 point; et que l'on commence à nous lire.
 
 Et d'autre part il est certain que nous sommes les
 seuls, qu'il n'y a que nous qui depuis quinze ans ayons:
-cette mystique. était notre force. Et aujourd'hui,
+cette mystique. Là était notre force. Et aujourd'hui,
 obscure avec nous, ignorée avec nous, conservée avec
 
 2258 nous, par nos soins, aujourd'hui par nos soins, avec;
 nous cette mystique naturellement apparaît.
 À Elle était notre force, à nous autres faibles, à nous
 - autres pauvres. La mystique est la force invincible des
+faibles.
 Mais toute la différence qu'il y c'est qu'elle était
 è inconnue; et qu'aujourd'hui, avec nous, en nous elle est
+connue.
 C'est pour cela que je veux bien qu'il y aït une
 4 apologie pour notre passé, et que je La trouve très bien
 1 faite, pourvu qu'il soit bien entendu seulement qu'il ne
@@ -2586,7 +2646,7 @@ pour les cahiers ni pour le passé des cahiers. Je ne veux
 pas qu'on me défende. Je n'ai pas besoin d'être défendu.
 Je ne suis accusé de rien.
 Je ne redoute rien tant que ceci: qu'on me défende.:
-Voilà tout le désaveu que j'ai le courage de m'in- -
+Voilà tout le désaveu que j'ai le courage de m'infliger. -
 Je ne suis pas accusé. Nous ne sommes pas accusés.
 Notre affaire Dreyfus n'est pas accusée. Sous ce nom À
 commun d'affaire Dreyfus, comme il arrive si souvent
@@ -2595,8 +2655,8 @@ moins, dans la réalité, deux affaires parfaitement
 distinctes, extrêmement différentes. Deux affaires ont
 couru, ont poussé leur carrière, ont suivi leur fortune.
 Ont poussé leur chemin. La nôtre n'a rien à se repro-
-.. cher. Il y a des dreyfusistes purs et des dreyfusistes impurs. C'est le niveau de l'humanité. Il y a
-une affaire Dreyfus pure et une affaire Dreyfus
+.. cher. Il y a eu des dreyfusistes purs et des dreyfusistes impurs. C'est le niveau de l'humanité. Il y a
+eu une affaire Dreyfus pure et une affaire Dreyfus
 impure. C'est le niveau de l'événement. Nous ne souffrirons pas que la première fasse des excuses, donne
 des pénitences pour la deuxième. Ou si l'on préfère,
 que la deuxième en fasse et en donne pour la première.
@@ -2627,13 +2687,13 @@ nous connaissent pas. Nos politiciens ont tout fait pour
 - nous dérober à vous, pour nous masquer à vous, pour
 nous désavouer, pour nous renier, pour nous trahir,
 - notre mystique et nous. Il est tout naturel que placés
-2 en face d'eux dans la bataille vous n'ayez que le;
+2 en face d'eux dans la bataille vous n'ayez vu que le;
 dessus, la politique, qui se manifestait, et que vous ne
-nous ayez pas vu, que vous n'ayez pas le dessous,
+nous ayez pas vu, que vous n'ayez pas vu le dessous,
 
 les profondeurs, qui nourrissaient. Vous avez les
 manifestations et pendant que nous suivions les règles
-de notre honneur vous n'avez pas les forces. C'est la
+de notre honneur vous n'avez pas vu les forces. C'est la
 loi même du combat. Aujourd'hui vous ne pouvez pas
 tout lire. En arrière, en remontant. Vous ne pouvez pas
 tout nous connaître. On ne se rattrape pas, on ne se
@@ -2698,7 +2758,7 @@ par des tiers, par le public, par les ignorants, dans les
 
 Opérant travaillant la même matière, évoluant dans
 
-la même matière il y à au moins deux affaires
+la même matière il y à eu au moins deux affaires
 
 Dreyfus, élaborant la matière de la même histoire. Celle
 
@@ -2807,9 +2867,9 @@ Cour de Cassation, naturellement aussi, n'hésita point
 ami (comme on dit) vint lui dire, triomphant: Vous
 voyez, mon cher ami, la Cour de Cassation a jugé
 contre vous. Les dreyfusards devenus combistes crevaient déjà d'orgueil, et de faire les malins, et de la À
-pourriture politicienne. Il faut avoir alors son œil
+pourriture politicienne. Il faut avoir vu alors son œil
 pétillant de malice, mais douce, et de renseignement,
-Qui n'a pas son œil noir n'a rien vu, son œil de
+Qui n'a pas vu son œil noir n'a rien vu, son œil de
 myope; et le pli de sa lèvre. Un peu grasse. — Mon
 cher ami, répondit-il doucement, vous vous trompez.;
 . C'est moi qui ai jugé autrement que la Gour de Gassation. L'idée qu'on pouvait un instant lui comparer, à lui À
@@ -2829,12 +2889,12 @@ ES flant les joues, crevait d'orgueil d'avoir été historiquement, juridiquemen
 la grandeur, de cette gaminerie noble, de cette nerie aisée qui est la marque de l'aisance dans la gran- à
 deur. Et surtout de cette gaminerie homme qui est
 2 rigoureusement réservée aux cœurs purs. Non jamais
-4 je n'ai une aisance telle, aussi souveraine. Jamais
-: je n'ai un spirituel mépriser aussi souverainement,
+4 je n'ai vu une aisance telle, aussi souveraine. Jamais
+: je n'ai vu un spirituel mépriser aussi souverainement,
 4: aussi sainement, aussi aisément, aussi également une
-4 compagnie temporelle. Jamais je n'ai un spirituel
+4 compagnie temporelle. Jamais je n'ai vu un spirituel
 à annuler ainsi un corps temporel. On sentait très bien
-que pour lui la Cour de Cassation ne lui en imposait
+que pour lui la Cour de Cassation ça ne lui en imposait
 2 pas du tout, que pour lui c'étaient des vieux, des vieux
 É bonhommes, que l'idée de les opposer à lui Bernard-
 Lazare comme autorité judiciaire était purement baroque,
@@ -2900,7 +2960,7 @@ Cour de Cassation, qui faisait ou ne faisait pas une
 . Cour de Cassation même, parce qu'il en faisait la noursaitla magistrature. Ce n'était pas la Cour de Cassation qui lui faisait bien de l'honneur. C'était lui qui
 faisait bien de l'honneur à la Cour de Cassation.
 
-. Jamais je n'ai un homme croire, savoir à ce point
+. Jamais je n'ai vu un homme croire, savoir à ce point
 que les plus grandes puissances temporelles, que les
 54 plus grands corps de PÉtat ne tiennent, ne sont que À
 par des puissances spirituelles intérieures. On sait
@@ -2942,11 +3002,11 @@ politique, il fallait au moins qu'elle fût droite. Il avait
 un goût incroyable de la droiture, surtout dans ce qu'il
 p'aimait pas, dans la politique et dans le judiciaire. IL
 se rattrapait pour ainsi dire ainsi d'y aller malgré lui
-en y étant droit malgré eux. Je n'ai jamais quelqu'un
+en y étant droit malgré eux. Je n'ai jamais vu quelqu'un
 savoir aussi bien garder ses distances, être aussi distant,
 
 ne - aussi doucement, aussi savamment, aussi horizontale-
-à ment pour ainsi dire. Je n'ai jamais une puissance
+à ment pour ainsi dire. Je n'ai jamais vu une puissance
 L. spirituelle, quelqu'un qui se sent, qui se sait une puis-
 sance spirituelle garder aussi intérieurement pour ainsi
 ; dire des distances horizontales aussi méprisantes envers
@@ -2961,13 +3021,13 @@ de balancement, d'équité, d'égalité, de justice, de santé
 qu'on fit aux autres ce que les autres vous avaient fait,
 mais qu'on ne voulait pas qu'ils vous fissent. Les cléricaux nous ont embétés pendant des années, disait-il, et
 plus énergiquement encore, il ne s'agit pas à présent
-d'embéter les catholiques. On n'a jamais un Juif
+d'embéter les catholiques. On n'a jamais vu un Juif
 aussi peu partisan, aussi peu pensant, aussi peu concevant du talion. Il ne voulait pas rendre précisément le
 bien pour le mal, mais très certainement le juste pour
 l'injuste. Il avait aussi cette idée que vraiment n'était
 pas malin, qu'il ne fallait guère se sentir fort pour avoir
-3 recours à de telles forces. il se sentait fort. Qu'il ne
-fallait guère avoir confiance en soi. il avait confiance -
+3 recours à de telles forces. Or il se sentait fort. Qu'il ne
+fallait guère avoir confiance en soi. Or il avait confiance -
 en soi. Comme tous les véritables forts. Comme tous
 : les véritables forts il n'aimait point employer des armes
 faciles, avoir des succès faciles, des succès diminués,
@@ -2977,7 +3037,7 @@ faciles, avoir des succès faciles, des succès diminués,
 Deuxièmement il avait certainement une sympathie à
 secrète, une entente intérieure avec les autres puis-:
 sances spirituelles. Sa haïne de l'État, du temporel se
-retrouvait toute entière. On ne peut pas poursuivre,;
+retrouvait là toute entière. On ne peut pas poursuivre,;
 - disait-il, par des lois, des gens qui s'assemblent pour
 faire leur prière. Quand même ils s'assembleraient cinq
 cent mille. Si on trouve qu'ils sont dangereux, qu'ils
@@ -3005,7 +3065,7 @@ incompétence. Il se sentait au contraire une secrète,;
 
 üne singulière complicité de compétence spirituelle au
 besoin avec le pape.
-Jamais je n'ai un homme je ne dis pas croire, je
+Jamais je n'ai vu un homme je ne dis pas croire, je
 dis savoir à ce point je ne dis pas seulement qu'une:
 4 conscience est au-dessus de toutes les juridictions, mais Se
 quelle est, qu'elle exérce elle-même dans la réalité une
@@ -3016,7 +3076,7 @@ son sens, si on avait seulement suivi le respect que l'on Me.
 devait à sa mémoire, aujourd'hui la revision même du:
 procès Dreyfus ne serait pas en danger, comme elle
 2 l'est. Elle ne serait pas exposée, comme elle l'est.
-EN Aussi nous avons son enterrement, Je dirai quel.
+EN Aussi nous avons vu son enterrement, Je dirai quel.
 fut son enterrement. Qui nous étions, combien peu
 dans ce cortège, dans ce convoi, dans cet accompagne- SUR à
 . ment fidèle gris descendant et passant dans Paris. En;
@@ -3060,12 +3120,12 @@ athée, cet officiellement athée en qui retentissait, avec
 une force, avec une douceur incroyable, la parole éternelle; avec une force éternelle; avec une douceur éternelle; que je n'ai jamais retrouvée égale nulle part
 4 ailleurs. J'ai encore sur moi, dans mes yeux, l'éternelle
 ; bonté de ce regard infiniment doux, cette bonté non
-4 pas lancée, mais posée, renseignée. Infiniment désa-
+4 pas lancée, mais posée, renseignée. Infiniment désabusée;
 1 elle-même. Je le vois encore dans son lit, cet athée
 4 ruisselant de la parole de Dieu. Dans la mort même
 tout le poids de son peuple lui pesait aux épaules. Il ne
 fallait point lui dire qu'il n'en était point responsable.
-Je n'ai jamais un homme ainsi chargé, aussi chargé
+Je n'ai jamais vu un homme ainsi chargé, aussi chargé
 d'une charge, d'une responsabilité éternelle. Comme
 nous sommes, comme nous nous sentons chargés de
 ; nos enfants, de nos propres enfants dans notre propre
@@ -3209,7 +3269,7 @@ remontée d'une gloire de cinquante siècles, comme
 Peuple pour qui la pierre des maisons sera toujours la
 È toile des tentes. Et pour nous au contraire c'est la toile
 des tentes qui était déjà, qui sera toujours la pierre de
-nos maisons. Non seulement il n'avait donc pas pour
+nos maisons. Non seulement il n'avait donc pas eu pour
 4 le métropolitain cette aversion, cette distance qu'au fond
 É nous lui gardons toujours, même quand il nous rend
 les plus grands services, parce qu'il nous transporte trop
@@ -3264,12 +3324,13 @@ révélation, aux yeux de tous, dans une entente
 ET, littéraire, une révélation morale, soudaine, un pressenEee timent dévoilé, révélé, la révélation, l'éclatement, la:
 soudaine communication d'une grande fortune morale.
 Mais tout ce mouvement se gonflait, n'avait pas encore
+eu le temps de se manifester. Le cahier, je le répète,
 venait tout juste de paraître. Bernard-Lazare me dit:
-Ah j'ai votre cahier de Romain Rolland. C'est
+Ah j'ai lu votre cahier de Romain Rolland. C'est
 . vraiment très beau. Il faut avouer que l'âme juive et
 Le l'âme hellénique ont été deux grands morceaux de
 l'âme universelle. Je ne manifestai rien, parce que j'ai
-dit que quand on voir un malade on est résolu à ne:
+dit que quand on va voir un malade on est résolu à ne:
 rien manifester. On est donc gardé par une cuirasse, à
 : invincible, par un masque impénétrable. Mais je fus:
 saisi, je me sentis poursuivi jusque dans les vertèbres..
@@ -3402,23 +3463,26 @@ si dure marque, si indélébile que nous en resterons.
 
 christianisme ne sera jamais ni un christianisme parlementaire ni un christianisme de paroisse riche. Nous -
 avions reçu dès lors une telle vocation de la pauvreté,
+de la misère même, si profonde, si intérieure, et en
 
 É même temps si historique, si éventuelle, si événemen-
 
-3 taire que depuis nous n'avons jamais nous en tirer,
+3 taire que depuis nous n'avons jamais pu nous en tirer,
 2 que je commence à croire que nous ne pourrons nous
 
 À en tirer jamais.
 
 de C'est une sorte de vocation.
 
-Ce qui a donner le change, c'est que toutes les
+à Une destination.
+
+Ce qui a pu donner le change, c'est que toutes les
 forces politiques de l'Église étaient contre le dreyfu-
 
 SE sisme. Mais les forces politiques de l'Église ont toujours
 été contre la mystique. Notamment contre la mystique
 chrétienne. C'est l'application la plus éminente qu'il y
-ait jamais de cette règle générale que nous posions
+ait jamais eu de cette règle générale que nous posions
 
 4 plus haut.
 On pourrait même dire que l'affaire Dreyfus fut un
@@ -3491,6 +3555,7 @@ tentant, très solide, très commun, le même où nous
 nous étions arrêtés si longtemps à la montée: la France,
 le monde, l'histoire coupés en deux, en deux partis
 bien distincts, bien coupés, bien arrêtés, croyant pro-
+officiellement, l'un à la culpabilité et
 l'autre à l'innocence, faisant profession de croire l'un à
 la culpabilité et l'autre à l'innocence. C'est la situation,
 c'est la position commune, usuelle, familière, pour ainsi
@@ -3593,7 +3658,7 @@ d'où sont venus tous ces maux, a été une invention de
 Jaurès, que c'est Jaurès qui par sa détestable force po-
 à litique, par sa force oratoire, par sa force parlemen-
 À taire a imposé cette invention, cette tyrannie au pays,
-À cette domination, que lui seul l'a maintenue et a la
+À cette domination, que lui seul l'a maintenue et a pu la
 maintenir; que pendant trois et même quatre ansila
 4 été, sous le nom de M. Combes, le véritable maître de
 à la République. « Quand Jaurès, disait déjà Bernard4 Lazare dans cet admirable dossier, dans cet admirable
@@ -3613,6 +3678,7 @@ même pas attendu la fin de laffaire Dreyfus, la conclusion pour opérer la cont
 déshonneur, la déviation, la dégradation de mystique:
 en politique, mais c'était entre les deux affaires Dreyfus même que l'on se préparait à la commettre,
 4 laccomplir, avant même d'avoir liquidé l'affaire, au
+moment même où on se préparait à la rouvrir, à la
 reprendre), (c'est-à-dire qu'on avait commencé d'opérer
 la dégénération de mystique en politique au moment
 même où l'on se préparait à faire appel de nouveau à
@@ -3621,6 +3687,7 @@ C'est pour cela que nos politiciens, que nos politiques
 furent les derniers des criminels, qu'ils furent des cfiminels au deuxième degré. S'ils n'avaient fait que leur poli- à
 tique, pour ainsi dire professionnellement, s'ils n'avaient
 fait qu'exercer leur métier de politiciens, ils pouvaient A
+n'être coupables qu'au premier degré, criminels qu'au
 premier degré. Mais ils voulaient en même temps conserver tous les avantages de la mystique. Et c'est cela -
 très précisément qui constitue le deuxième degré. Ils à
 voulaient bien en même temps trahir la mystique et en “4
@@ -3644,7 +3711,7 @@ deuxième degré est culminante. Lui entre tous, lui au
 chef de l'opération il était un politicien comme les
 ê autres, pire que les autres, un retors entre les retors,
 un fourbe entre les fourbes; mais lui il faisait semblant
-; de n'être pas un politicien. De sa nocivité culminante. De sa responsabilité culminante. Quand les
+; de n'être pas un politicien. De là sa nocivité culminante. De là sa responsabilité culminante. Quand les
 nationalistes, professionnels, disaient que nous étions
 le parti de l'étranger, ils ne pouvaient que nous calomnier, ils ne pouvaient que nous faire un tort temporel,
 à la limite un tort temporel limite, à l'extrême un tort
@@ -3697,6 +3764,7 @@ font, sous ce nom, de la politique, il y a le double
 politique et la nommer mystique, prendre de la mystique et en faire de la politique, c'est un détournement
 inexpiable. Voler les pauvres, c'est voler deux fois.
 Tromper les simples, c'est tromper deux fois. Voler ce
+qu'il y a de plus cher, la croyance. La confidence.
 confiance. Et Dieu sait si nous étions des âmes simples,
 des pauvres gens, des petites gens. C'est bien ce qui
 les fait rire aujourd'hui. Quels sont, dit-il, quels sont
@@ -3723,8 +3791,9 @@ c'est une raison théologique que de nous dire:
 Bernard-Lazare): « Il y a des crimes politiques et
 2 sociaux qui se payent, et le grand crime collectif
 commis par l'Église contre la vérité, contre l'humanité, à
-centre le droit et contre la République, enfin recevoir son juste salaire. Ce n'est pas en vain qu'elle a A
+centre le droit et contre la République, va enfin recevoir son juste salaire. Ce n'est pas en vain qu'elle a A
 révolté les consciences par sa complicité avec le faux, le
+parjure et la trahison. » (Fin du Jaurès, de la citation
 de Jaurès. Bernard-Lazare disait plus simplement: On à
 4 ne peut pas embéter des hommes parce qu'ils font leur
 : prière. Il les avait, celui-là, les mœurs de la liberté. à
@@ -3734,7 +3803,7 @@ une liberté intellectuelle et conceptuelle, une liberté
 livresque, une liberté toute faite, une liberté de biblio- A
 thèque. Une liberté d'enregistrement. Mais une liberté,
 aussi, de source, une liberté toute organique et vivante.:
-Je n'ai jamais un homme croire, à ce point, avoir à
+Je n'ai jamais vu un homme croire, à ce point, avoir à
 ce point la certitude, avoir conscience à ce point qu'une -
 conscience d'homme était un absolu, un invincible, un
 éternel, un libre, qu'elle s'opposait victorieuse, éternel
@@ -3769,6 +3838,8 @@ accepter les dogmes formulés par l'État enseignant, que les dogmes formulés p
 Nous n'avons pas plus confiance en l'Université;
 qu'en la Congrégation. » Mais il faut que je m'arrête
 
+à SRE
+
 de citer. Je ne peux pourtant pas citer toute cette
 admirable consultation, citer tout un cahier dans un
 cahier, refaire les cahiers dans les cahiers, mettre tout
@@ -3792,6 +3863,7 @@ point, elle-même ou quelque imitation, quelque contrefaçon, elle-même ou cont
 Comment ne pas noter aussi son exact, son parfait,;
 son réel internationalisme, Israël excepté, l'exactitude,
 l'aisance, l'allant de soi de son internationalisme, qui était
+beaucoup trop simple, beaucoup trop naturel, nullement
 trop aisé, beaucoup trop allant de soi pour jamais
 
 être un antinationalisme. Quand il parlait des Polonais
@@ -3826,6 +3898,7 @@ la détournant instantanément en politique nos politiciens, Jaurès en tête, J
 double illusion, politique, premièrement que le dreyfusisme était antichrétien, deuxièmement qu'il était
 
 - antifrançais. Il faut s'arrêter quelques instants à la
+deuxième.
 Notre socialisme même, notre socialisme antécédent,
 à peine ai-je besoin de le dire, n'était nullement anti-
 Il était essentiellement et rigoureusement, exactement
@@ -3961,6 +4034,7 @@ sont sincères, il y en ils croient que le christianisme si.
 fut toujours moderne, c'est-à-dire, exactement, qu'il
 
 fut toujours comme ils voient qu'il est dans le monde
+moderne, où il n'y a plus de chrétienté, au sens où il y en
 avaitune. Ainsi dans le monde moderne tout estmoderne,
 quoi qu'on en ait, et c'est sans doute le plus beau coup
 - du modernisme et du monde moderne que d'avoir en
@@ -4002,6 +4076,7 @@ inexistant; tout ce qu'il y a de plus pauvrement, de;
 plus misérablement formel; et d'autre part et surtout;
 tout ce qu'il y a de plus contraire à son institution; à
 la sainteté, à la pauvreté, à la forme même la plus:
+formelle de son institution. A la vertu, à la lettre et à à
 l'esprit de son institution. De sa propre institution. Il À
 
 : suffit de se reporter au moindre texte des Évangiles.
@@ -4019,6 +4094,7 @@ qui a fait la dégradation de la mystique en politique. à
 Me un grand état de ce que depuis la séparation le catholi-
 é cisme, le christianisme n'est plus la religion officielle,
 la religion d(e lJ'État, de ce que, ainsi, l'Église est libre.
+Et on a raison en un certain sens. La position de
 à l'Église est évidemment tout autre, tout à fait autre
 sous le nouveau régime. Sous toutes les duretés de la
 liberté, d'une certaine pauvreté, l'Église est autrement
@@ -4099,7 +4175,7 @@ fausse valeur, en lumière, en fausse lumière, pour
 è mettre en surface, en vue, dans toute la surface le
 modernisme intellectuel, l'appareil du modernisme
 ; ï intellectuel, le solennel, le glorieux appareil. Ainsi tout
-le monde y gagne, car ne coûte plus rien, ne
+le monde y gagne, car ça ne coûte plus rien, ne
 
 coûte plus aucune révolution économique, industrielle,
 sociale, temporelle, et nos bourgeois de l'un et l'autre
@@ -4116,14 +4192,14 @@ frais. Ne point lâcher les cordons de la bourse. On me:
 pardonnera cette expression grossière. Mais il en faut
 une, il la faut dans cette situation grossière. Concert:
 merveilleux, merveilleuse collusion. Tout le monde y
-gagne tout. Non seulement que ne coûte rien, mais
+gagne tout. Non seulement que ça ne coûte rien, mais
 aussi, en surplus, naturellement la gloire, qui ne vient à
 : jamais qu'à ceux qui la méritent. Tout le monde y À
 trouve son compte, et même le nôtre. Une fois de plus
 deux partis contraires sont d'accord, se sont trouvés,
 se sont mis d'accord non pas seulement pour fausser le
 débat qui les divise ou paraît les diviser, mais pour
-fausser, pour transporter le terrain même du débat À
+fausser, pour transporter le terrain même du débat là À
 où le débat leur sera le plus avantageux, leur coûtera
 le moins cher à l'un et à l'autre, poussés par la seule
 considération de leurs intérêts temporels. L'opération
@@ -4145,11 +4221,11 @@ ensemble et les bons bourgeois cléricaux, censés catho-
 ; le riche, des effrayantes réprobations sur l'argent dont
 4 l'Évangile est commesaturé, moelleusement assis dans la
 
-paix du cœur, dans la paix sociale, tous nos bons bourgeois se récrient: Tout aussi, se récrient-ils, c'est de
+paix du cœur, dans la paix sociale, tous nos bons bourgeois se récrient: Tout ça aussi, se récrient-ils, c'est de
 la faute à ces sacrés professeurs, qui ont inventé, qui
 À ont trouvé des arguments, des raisonnements si extra-:
 ordinaires. La preuve que c'est vrai, c'est que c'est
-È nous, curés, qui le disent. Alors bien, et non
+È nous, curés, qui le disent. Alors ça va bien, et non
 3 seulement tout le monde est en République, mais tout
 4 le monde est content. Les porte-monnaies restent dans
 les poches, et les argents restent dans les portemonnaies. On ne met pas la main au porte-monnaie.:
@@ -4160,6 +4236,7 @@ Le monde clérical bourgeois affecte de croire que ce
 1 sont les raisonnements, que c'est le modernisme céré-
 4 bral qui est important uniquement pour n'avoir point à
 dépenser une révolution industrielle, une révolution
+économique.
 A. Tel étant notre socialisme, et cela ne faisait alors
 
 aucun secret, comme cela ne faisait aucun doute, il est
@@ -4208,7 +4285,7 @@ descend par nappes horizontales dans le monde ouvrier.
 Ce n'est point le monde ouvrier qui exaspère des vices
 propres. C'est le monde ouvrier qui s'embourgeoise
 graduellement. Contrairement à ce que l'on croit, le
-sabotage n'est point inné, dans le monde ouvrier. Il
+sabotage n'est point inné, né dans le monde ouvrier. Il
 y est appris. Il y est enseigné dogmatiquement, intellectuellement, comme une invention étrangère. C'est une
 invention bourgeoise, une invention politique, parlementaire, essentiellement intellectuelle, qui pénètre par
 contamination et enseignement, intellectuel, par en haut
@@ -4225,6 +4302,7 @@ ainsi dire tout entiér consacré au plaisir. On trouverait!
 ‘encore un très grand nombre d'ouvriers, et non pas à
 seulement des vieux, qui aiment le travail.
 Tel étant notre socialisme, il est évident qu'il était,
+qu'il faisait un assainissement de la nation et du peuple,
 un renforcement encore inconnu, une prospérité, une
 floraison, une fructification. Bien loin d'en conjurer,
 d'en conspirer la perte. Nous avions déjà la certitude,:
@@ -4266,7 +4344,7 @@ le droit de dire que ce désordre, que ce mauvais
 É. exemple a été introduit dans le monde ouvrier par une
 
 sorte d'insertion intellectuelle, par une opération en un
-sens aussi artificielle qu'a l'être par exemple cette
+sens aussi artificielle qu'a pu l'être par exemple cette
 
 Es autre invention des Universités Populaires.
 
@@ -4276,6 +4354,8 @@ l'effort au bien, la morale qui soit artificielle. Le mal,
 surtout dans une race comme la nôtre, l'effort au mal,
 
 l'effort d'avilissement, de contamination peut aussi bien
+
+être artificiel. Appris.
 
 Autant que personne je sais combien ces efforts d'instruction et de moralisation, ces Universités Populaires
 
@@ -4347,6 +4427,7 @@ la sève et dans la race même. Dans la sève
 : - abondante et sobre, généreuse et pourtant renseignée, À
 pleine et pure, féconde et nette, pleine et fine, abondante sans niaiserie, renseignée sans stérilité. Un
 héroïsme enfin plein et sobre, gai et discret, un héroïsme #2
+à la française.
 Telétant notre socialisme, un socialisme français, quel Es
 devait être notre dreyfusisme, un dreyfusisme éminemment français. La plus grande erreur sur ce point, la À
 plus grande illusion, sur ce chef de la patrie, est venuesans aucun doute de l'affaire Hervé. De l'hervéisme,
@@ -4355,7 +4436,7 @@ doute beaucoup plus de la complaisance suspecte à la
 démagogie hervéiste. Je ne parlerai qu'avec un grand
 respect d'un homme qui vient de rentrer en prison pour “2
 la troisième ou quatrième fois, peut-être plus. Au moins
-il en prison. On n'en saurait dire autant de M. Jaurès
+il va en prison. On n'en saurait dire autant de M. Jaurès
 qui s'est toujours arrangé pour ne pas aller en prison.
 Et pourtant ce n'est point tant Hervé qui a fait le virus ne
 de l'hervéisme, de la démagogie hervéiste. C'est sans
@@ -4391,14 +4472,18 @@ d'une autorité politique, d'une autorité sociale. Car
 homme, par cette invention qu'il avait faite du com-:
 bisme, et qu'il maintenait, patronnait, protégeait, représentait le gouvernement même de la République. Il y
 É eut ainsi ici un des plus beaux cas qu'il y eût jamais?
-de détournement d'autorité morale, politique et
+eu de détournement d'autorité morale, politique et
 - sociale. Et ainsi de report de la responsabilité. Sans
 Jaurès Hervé n'était rien. Par Jaurès, avec Jaurès il À
 È devint autorisé, il devint authentique, il devint (comme)
 un membre, et secrètement à beaucoup près le plus
 
+redouté, du' gouvernement de la République.
+
 Jaurès, par le jauressisme, par le combisme, c'était le
 gouvernement même pour ainsi dire qui recevait, qui:
+
+endossait Hervé.
 
 Cela étant, il faut serrer de plus près, d'un peu plus
 près, il faut serrer au plus près cette affaire Hervé. Il
@@ -4472,6 +4557,7 @@ fus la même affaire, la même conversation. Elle n'était
 plus la même. Elle en était une tout autre, infiniment
 autre, parce que le langage même était autre, infiniment autre, parce que le plan même du débat n'était
 plus le même. Hervé est un homme qui dit: Il faut À
+trahir.
 Nommément il faut trahir militairement. “34
 Les antidreyfusistes professionnels disaient: Il ne À
 faut pas être un traître et Dreyfus est un traître. Nous
@@ -4495,6 +4581,7 @@ Eee de la plus basse façon que l'on y pût entrer, non point;
 3 de laisser passer, par une complicité les yeux baissés.
 É. La plus basse de toutes. Et Dreyfus, faute de marquer
 à les temps, est entré, s'est laissé entrer dans le crime
+de Jaurès.
 Quelle fut la répercussion de cette double dérivation,
 es de cette double décadence, de ce double détournement,
 de ce détournement à deux temps sur l'efficacité de;
@@ -4506,16 +4593,17 @@ point un traître laissant dire et disant qu'il faut être un
 es traître, l'opération, la démonstration devient extrême-
 À ment suspecte. Car alors, dans l'hypothèse hervéiste,
 É.. qu'il faut trahir, qu'il faut être un traître, s'il n'a pas
-4 - trahi, il a les plus grands torts, ce Dreyfus. Et alors:
+4 - trahi, il a eu les plus grands torts, ce Dreyfus. Et alors:
 F. pourquoi le défendre. Par une sorte de gageure, de
 - suprême élégance on le défendrait d'avoir commis un
 3 crime que précisément il faudrait commettre, on le
 défendrait d'avoir fait ce que précisément il fallait:
 faire: c'est bien de l'honneur, c'est bien de la poli44 tesse. C'est trop poli pour être honnête. S'il faut être
 
-traître militaire, Dreyfus a les plus grands torts
+traître militaire, Dreyfus a eu les plus grands torts
+de ne le point être. Et on le défendrait précisément
 d'avoir fait ce qu'il faut faire. On dirait: Il n'a pas
-trahi. Il a tort, car il faut trahir. Aussi nous le défendons. Ce serait, ce ferait un retournement de poli- À
+trahi. Il a eu tort, car il faut trahir. Aussi nous le défendons. Ce serait, ce ferait un retournement de poli- À
 tesse bien acrobatique, une galanterie bien française,
 un retournement diagonal, diamétral de politesse. Une
 opération bien suspecte. Ces gens ne nous avaient
@@ -4533,7 +4621,7 @@ chemins de fer et il ne les aurait pas instantanément Ne:
 sabotés. Quel être. Il ne faut pas oublier que Hervé est
 un monsieur qui le premier jour de la mobilisation,
 plus précisément dans la première heure du premier de
-jour, c'est-à-dire, je pense, de minuit à 1 heure
+jour, c'est-à-dire, je pense, de minuit or à 1 heure
 fusillera les cinq cent trente-sept mille hommes de FE:
 l'armée (française) active; plus les treize cent cinquante- 4. Le
 sept mille hommes de la réserve de l'armée active, qui
@@ -4548,7 +4636,7 @@ fusillera aussi les troupes noires, de récente formation,
 la célèbre, la fameuse division noire, les Toucouleurs,
 : Ouolofs, Sarakollés, Malinkés, et les autres popula-
 ! tions, Djermas, Bellas, Baribas, Baoulés, Bobos, Soussous, et Nagots, et les Tourelourous et mesdames leurs
-; épouses. Tout avec des revolvers américains, car il
+; épouses. Tout ça avec des revolvers américains, car il
 ne veut point encourager la production nationale.
 Je me garderai de dire que ce sont des Brownings,
 on leur a déjà assez fait de publicité. A cette marque.
@@ -4561,7 +4649,7 @@ conséquent, constant avec lui-même, s'il était logique,
 4 logiciens, pour les autres, ne sont pas toujours ceux
 qui sont les plus impitoyables pour soi, — s'il était
 ; logique avec lui-même il dirait: Nous avons défendu
-ce Dreyfus, nous avons tort. Pensez donc: Il était
+ce Dreyfus, nous avons eu tort. Pensez donc: Il était
 capitaine; capitaine d'État-Major; enfin il travaillait
 dans les bureaux de l''État-Major de l'armée. Il était
 merveilleusement outillé, merveilleusement situé pour
@@ -4685,6 +4773,7 @@ tionne, il n'y a pas un exemple que j'aie trahi mes
 ennemis. C'est vous dire que j''excelle dans tous les
 sentiments politiques. On ferait un beau roman de À
 l'histoire des soumissions que j'ai faites à notre cama- À
+rade, au citoyen Hervé.
 Ce vice, secret, ce goût secret que j'ai pour l'avanie. a
 J'encaisse, j'encaisse. Ce goût infâme que j'ai pour
 l'avanie. Pour le déshonneur, de l'avanie. Je suis
@@ -4715,7 +4804,7 @@ Je parle. Je parle. Je suis éloquent. Je suis orateur. Je
 suis oratoire. Je redonde. J'inonde. Je reçois précisé-
 
 ; ment ces coups de pied au quelque part que fort ingratement vous me reprochez. (Pourquoi me les reprochezvous, vous à moi, puisque moi je ne les reproche pas à
-ceux qui me les donnent). Mais ces coups de pied,
+ceux qui me les donnent). Mais ces coups de pied, ça
 n'empêche pas de parler, au contraire. lance pour
 parler. Enfin bref, ou plutôt long, après un certain
 temps de cet exercice, (et je ne parle pas seulement,
@@ -4730,6 +4819,7 @@ vail des commissions, dans les (petits) complots, Es
 ;.majorités, factices; faites, obtenues par un savant compartimentage des scrutins. Dans tout ce qui est le petit
 et le grand mécanisme politique et parlementaire.) enfin, 4 -
 à au bout d'un certain temps de cet exercice il n'y a plus
+de programme, il n'y a plus de principe, il n'y a plus de
 parti, il n'y a plus rien, il n'y a plus aucune de ces virulences. Quand je me suis bien collé à eux pendant un
 certain temps, supportant pour cela les avanies qu'il
 faut, quand je suis resté dans un parti pendant un certain temps, pendant le temps voulu, au bout de ce
@@ -4742,7 +4832,9 @@ c'est un parti qui devient malade. Quand je me mets;
 mal. ne marche plus. Quand je me mets dans une En.
 idée, elle devient véreuse. à
 Je l'ai fait au dreyfusisme; je l'avais fait et je l'ai fait
+au socialisme; je l'ai fait et je le fais à l'hervéisme; je à
 l'ai fait et je le fais au syndicalisme. C'est encore le À
+radicalisme que j'ai trahi le moins.
 combisme que je n'ai jamais pas trahi du tout.:
 Je crois Jaurès très capable de trahir tout le monde, 2540
 
@@ -4756,13 +4848,14 @@ Jaurès, en pareille matière on ne sait jamais où l'on va,
 : autres, ceux où l'on entre, réussissent contre vous, sur
 3 vous, en vous même. J'entends bien que c'est une espèce;
 de contre-espionnage. Mais justement on sait assez com-
-: - bien les services du contre-espionnage (on l'a notamment par l'affaire Dreyfus même, on l'a par tant
+: - bien les services du contre-espionnage (on l'a su
+notamment par l'affaire Dreyfus même, on l'a vu par tant
 Ex: d'autres) sont bizarrement mais naturellemeni embarbouillés, imbriqués dans les services contraires du droit
 2 espionnage. On ne sait jamais bien jusqu'où on trahit
 3, les traîtres. Jusqu'où on y réussit. Et jusqu'où au traire la trahison, l'habitude, le goût de la trahison
 ; s'infiltre, pénètre dans les veines mêmes. On voit bien
 ce qu'on fait pour eux. On voit moins bien ce qu'on LES
-fait contre eux. Quand on officiellement, formellement avec eux, parmi eux, on voit bien la force qu'on
+fait contre eux. Quand on va officiellement, formellement avec eux, parmi eux, on voit bien la force qu'on
 È leur apporte. On voit beaucoup moins bien le tort qu'on
 leur fait.
 La trahison de tous que l'on fait avec eux, à leur
@@ -4849,11 +4942,15 @@ en arrière cette illusion que le dreyfusisme était barbare, était contre la c
 
 le socialisme) du syndicalisme démagogique, je veux
 
+dire de ce qu'il y a de démagogique dans le
+
 lisme, dans l'invention et dans l'enseignement du sabotage, il créa en arrière cette illusion que le dreyfusisme
 
 était un élément important, peut-être capital, du désordre,
 
 de la désorganisation industrielle, de la désorganisation
+
+nationale.
 
 S. Nous fâmes des héros. Il faut le dire très simplement,
 
@@ -4927,8 +5024,10 @@ Comment nos ennemis, comment nos adversaires le
 jureraient leurs grands dieux, si je puis dire, qu'ils n'ont
 jamais été aussi indisciplinés. Les gens sont tous et si
 profondément intellectualistes qu'ils aiment mieux
+trahir, se trahir eux-mêmes, trahir, abandonner, renier
 leur histoire et leur propre réalité, renier leur propre
 grandeur et tout ce qui fait leur prix, tout plutôt que de
+renoncer à leurs formules, à leurs tics, à leurs manies
 intellectuelles, à l'idée intellectuelle qu'ils veulent avoir
 d'eux et qu'ils veulent que l'on ait d'eux.
 
@@ -5044,7 +5143,7 @@ point venu pour fonder. C'est précisément la commune
 erreur historique, la commune erreur intellectuelle en
 matière d'histoire, que de reporter, en toute affaire historique, sur les vertus des fondateurs l'ombre portée des
 abusements des profiteurs.
-Les fondateurs viennent d'abord. Les profiteurs vien-
+Les fondateurs viennent d'abord. Les profiteurs viennent ensuite.
 On peut préparer toute une carrière, toute une vie,
 on ne peut pas la monter. On peut préparer une guétre, à
 une révolution, (et encore), (il faut être beaucoup, et
@@ -5063,7 +5162,7 @@ C'est à peine déjà si on peut monter une affaire, au
 sens industriel et commercial de ce mot.:
 C'est précisément ce qui est en cause. Si le parti intellectuel était assez malin, assez fort, assez pénétrant
 dans la réalité pour avoir monté, pour avoir su, pour
-avoir monter une aussi grosse affaire, s'il avait été
+avoir pu monter une aussi grosse affaire, s'il avait été
 de taille et d'une profondeur à soulever ainsi un gros
 mouvement de la réalité, un aussi gros mouvement, s'il
 avait été capable de malaxer ainsi, de triturer, de:
@@ -5142,6 +5241,7 @@ une opération _intérieure, purement arbitraire, elle
 
 . signe. Le grief que l'on devrait faire à Hervé, c'est
 précisément celui-là que l'on nous fait à nous son
+contraire.
 Ils commettent une erreur non pas seulement du même
 ordre, mais de la même tribu, de la même gens, une »
 erreur voisine, alliée, une erreur apparentée, une erreur
@@ -5167,7 +5267,7 @@ avouées, contre le silence et la peur et l'activité politique du parti. Le par
 
 É engagea lui-même que quand il crut que l'heure des
 dépouilles était venue.
-Il ést certain qu'il y a une trahison au moins dans
+Il ést certain qu'il y a eu une trahison au moins dans
 l'affaire Dreyfus, et c'est la trahison du dreyfusisme
 même. Mais c'est commettre une erreur totale que de
 s'imaginer que cette trahison a été montée, délibéré-.
@@ -5183,7 +5283,7 @@ mais du courage mental et intellectuel même, de la
 conséquence, il dirait: Voyez, je suis en fait le parti
 de l'étranger; dans le parti de l'étranger je vois Hervé;
 
-par endossement de Hervé nous avons Jaurès. Par
+par endossement de Hervé nous avons vu Jaurès. Par
 
 endossement Jaurès nous en atteindrions, j'en ai
 : bien peur, quelque autre. Mais enfin je ne vois dans ce
@@ -5259,6 +5359,7 @@ relèvent plus malaisément encore.;
 Comme nous ils sont des demi-soldes, ils sont et
 4 ils seront toute leur vie dans cette situation ingrate
 à de demi-soldes qui n'auraient point fait de grandes
+campagnes historiques.
 Ce qu'il faut dire, c'est qu'un État-Major de juifs et de
 chrétiens a trahi des troupes excellentes de juifsetde
 
@@ -5276,8 +5377,8 @@ est très grande. (Havas) — Ce qu'il y a de poignant
 dans cette dépêche, ce n'en est point seulement la
 sécheresse et la brièveté. C'est à quel point de telles
 1 dépêches passent aujourd'hui inaperçues. Ce que je
-veux dire, c'est que sous Bernard-Lazare elles ne pas-
-; Le même Temps, — du mercredi 15 juin 1910: Les
+veux dire, c'est que sous Bernard-Lazare elles ne passaient point inaperçues. ;
+Le même Temps, — du mercredi 15 juin 1910: Les
 ; travaux de la Douma. — On a déposé sur le bureau de
 . l'Assemblée un projet de loi tendant à abolir la séquestration des juifs dans des quartiers spéciaux. Ce projet
 ! a l'appui de 166 députés de l'opposition et de quelques
@@ -5299,13 +5400,14 @@ exclus, sauf comme employés.
 À Le projet présenté par le gouvernement privait les
 Polonais de la majeure partie de ces droits: mais
 ê l'opposition, soutenue par les octobristes, a imposé ces
+amendements.
 Dans le Matin du lundi 13 juin 1910: Six mille
 k. israélites sont expulsés de Kieff. — Saint-Pétersbourg,
 12 juin. — D'après la Rietch, près de six mille israé-
 4 - lites ont été expulsés de Kieff. La plupart sont de
 pauvres gens. Beaucoup d'entre eux, sans foyer et dans Le
 la plus grande misère, errent aux environs de la ville.
-Un fait à peine croyable est que leur expulsion a “6:
+Un fait à peine croyable est que leur expulsion a eu “6:
 - lieu en vertu de la circulaire de 1906 de M. Stolypine,
 circulaire qui accordait à tous les israélites alors à RAR
 . Kieff sans droit légal de résidence la permission d'y: es
@@ -5321,7 +5423,8 @@ un boycottage turc des marchandises grecques. C'est
 Constantinople, 12 juin. — Les bateliers de Salonique,
 qui pour la plupart sont des israélites, (c'est encore
 moi qui souligne), ont décrété le boycottage des
-: Ici cependant, l'agitation antigrecque semble devenir
+steamers grecs. :
+Ici cependant, l'agitation antigrecque semble devenir
 moins violente et on espère que le gouvernement
 prendra les mesures nécessaires pour empécher toute
 nouvelle propagation du mouvement. (Times.) Singulier
@@ -5350,6 +5453,7 @@ le monde moderne est inventé, a été inventé, monté, de
 toutes pièces, par les juifs sur nous et contre nous.
 C'est un régime qu'ils ont fait de leurs mains, qu'ils
 nous imposent, où ils nous dominent, où ils nous gouvernent, où ils nous tyrannisent; où ils sont parfaitement heureux, où nous sommes, où ils nous rendent
+parfaitement malheureux.
 
 C'est bien mal connaître le monde moderne, que de
 
@@ -5375,7 +5479,7 @@ le monde en est atteint. Les modernes mêmes en
 SE n'en souffrent pas en souffrent. Ceux qui font les heu-
 . reux sont aussi malheureux, plus malheureux que les
 autres, plus malheureux que nous. Dans le monde moderne tout le monde souffre du mal moderne. Ceux qui
-font ceux que leur profite sont aussi malheureux,
+font ceux que ça leur profite sont aussi malheureux,
 plus malheureux que nous. Tout le monde est malheureux dans le monde moderne.
 Les Juifs sont plus malheureux que les autres. Loin
 que le monde moderne les favorise particulièrement,
@@ -5390,6 +5494,7 @@ sa mortelle inquiétude, son inquiétude incurable à la
 mortelle, à l'inquiétude incurable de la race, à l'inquié-
 - tude propre, à l'antique, à l'éternelle inquiétude.
 Il a ajouté l'inquiétude universelle à l'inquiétude
+propre.
 é Ainsi ils cumulent. Ils sont à l'intersection. Ils se
 
 recoupent sur eux-mêmes. Ils recoupent l'inquiétude
@@ -5430,6 +5535,7 @@ mécanisme, qu'ils partagent avec nous, fraternellement,
 une misère double, une double infortune inexpiable.
 Dans cette course du monde moderne ils sont comme
 nous, plus que nous ils scnt lourdement, doublement
+chargés.
 Les antisémites parlent des Juifs. Je préviens que je
 vais dire une énormité: Les antisémites ne connaissent point les Juifs. Ils en parlent, mais ils ne les
 : mais ils ne les connaissent point. Les antisémites riches
@@ -5439,6 +5545,7 @@ Les antisémites d'affaires connaissent peut-être les Juifs
 d'affaires. Pour la même raison je ne connais guère que
 des Juifs pauvres et des Juifs misérables. Il y en a. Il
 y en a tant que l'on n'en sait pas le nombre. J'en vois
+partout.
 
 Il ne sera pas dit qu'un chrétien n'aura pas porté
 3 témoignage pour eux. Il ne sera pas dit que je n'aurai
@@ -5466,7 +5573,8 @@ Dans le monde moderne les connaissances ne se font,
 1 ne se propagent que horizontalement, parmi les riches
 
 entre eux, ou parmi les pauvres entre eux. Par couches
-; Pauvre je porterai témoignage pour les Juifs pauvres.
+‘horizontales. ;
+Pauvre je porterai témoignage pour les Juifs pauvres.
 Dans la commune pauvreté, dans la misère commune
 . pendant vingt ans je les ai trouvés d'une sûreté, d'une
 fidélité, d'un dévouement, d'une solidité, d'un attachement, d'une mystique, d'une piété dans l'amitié inébranlable. Ils y ont d'autant plus de mérite, ils y ont d'autant plus de vertu qu'en même temps, en plus de nous,.
@@ -5583,6 +5691,8 @@ juif. C'est une pure illusion d'optique historique, d'optique pour ainsi dire g�
 corriger cet angle d'erreur, pour faire la correction,.
 É. les corrections nécessaires, pour nous redonner, pour
 
+à RSR nine RES
+
 retrouver la ligne, la direction, pour nous redonner,
 - pour retrouver la justice et la justesse, il est un
 exercice salubre, excellent pour la justice, pour la:
@@ -5604,6 +5714,7 @@ nous demander une fois: Qu'est-ce qu'on dirait s'il!
 rectifie. Combien il rend. On voit vite alors, on compte
 aisément que les plus grands scandales et les plus
 nombreux ne sont point des scandales juifs. Et il s'en
+faut.
 Sans nous livrer délibérément ici à cet exercice,
 - n'est-il pas frappant déjà, au premier abord, que nos
 grandes hontes, nos hontes nationales, Jaurès, Hervé,
@@ -5631,6 +5742,8 @@ compatriote Hervé a si superbement sorties, qu'est-ce
 ne dirait si Thalamas était juif.
 
 Pour prendre un exemple d'épisode, tout petit, mais.:
+
+d'autant mieux dessiné peut-être, d'autant mieux carac-
 
 térisé, d'autant mieux (dé)limité, d'autant plus aisé, À
 
@@ -5662,7 +5775,7 @@ ofBciellement, ce que l'on a nommé le parti juif. Dans
 le parti politique dreyfusiste il représentait pour ainsi
 : dire le parti politique juif. Seul en outre il était d'un
 volume politique et social, d'un ordre de grandeur au
-É moins égal à celui d'un Jaurès. que voyons-nous. Il
+É moins égal à celui d'un Jaurès. Or que voyons-nous. Il
 faut toujours dire ce que l'on voit. Surtout il faut toujours, ce qui est plus difficile, voir ce que l'on voit.
 Nous voyons que de tout notre État-Major il est le seul
 qui n'ait point faibli devant les démagogies dreyfusistes,
@@ -5681,18 +5794,18 @@ et si on ne laissait pas au seul M. Sorel tout le soin de
 aussi sévère que lui pour toutes les démagogies dreyfu- à
 : sistes, issues du dreyfusisme, pour toutes les déviations
 politiques, pour toutes les dégradations du dreyfusisme.
-On en est même surpris. Il y a comme une sorte de
+On en est même surpris. Il y a là comme une sorte de
 stoïcisme politique assez curieux. Et même quelquefois
 comme une espèce de gageure. On est surpris, et c'est
 bien le plus grand éloge que je connaisse d'un homme,
 on est surpris que cet homme politique, riche et puis-
-É sant, ait plusieurs fois les vertus politiques d'un
+É sant, ait eu plusieurs fois les vertus politiques d'un
 pauvre. De quel non-Juif pourrait-on en dire autant.
 
 De Dreyfus même, pour aller au cœur du débat, à
 l'objet, à la personne mème, de Dreyfus il est évident
 que je n'ai rien voulu dire, que je n'ai rien dit ni rien
-dire qui atteignit l'homme privé. Je me rends bien
+pu dire qui atteignit l'homme privé. Je me rends bien
 compte de tout ce qu'il y a de tragique, de fatal dans
 la vie de cet homme. Mais ce qu'il y a de plus tragique,
 de plus fatal c'est précisément qu'il n'a pas le droit
@@ -5727,10 +5840,11 @@ SEE public, durement comme un homme public. Laïssant de
 côté, non seulement devant une réalité, mais devant
 une aussi saisissante, aussi tragique, aussi poignante
 réalité laissant de côté tout l'appareïl des méthodes
+prétendues scientifiques, censément historiques, laissant
 de côté tout l'appareil des métaphysiques métahistoriques notre vieux maître, assis, disait, avec des larmes
 intérieures: On dirait qu'il y a une fatalité. On dirait
 que c'est un homme qui est marqué d'une fatalité. Il ne
-sort point constamment du malheur. Je viens de le
+sort point constamment du malheur. Je viens de le 3e
 quitter encore. (Et il nous contait cette dernière
 entrevue, ce dernier deuil, cette sorte d'embrassement,
 ce deuil familial, privé). Je l'ai ou, nous disait-il, ce EST
@@ -5804,10 +5918,10 @@ homme ait été cette affaire, qu'il ait été jeté irrévocablement dans l'act
 aurait fait sans doute un si bon homme d'affaires.
 Qu'est-ce qu'il est allé faire capitaine. Qu'est-ce qu'il
 
-! est allé faire dans les bureaux de l'État-Major. est la
+! est allé faire dans les bureaux de l'État-Major. Là est la
 fatalité. Qu'est-ce qu'il est allé faire dans une réputation, dans une célébrité, dans une gloire mondiale.
 Victime malgré lui, héros malgré lui, martyr malgré
-lui. Glorieux malgré lui il a trahi sa gloire. est la
+lui. Glorieux malgré lui il a trahi sa gloire. Là est la
 3 fatalité. Invitus invitam adeptus gloriam. Parce qu'il
 était devenu capitaine, parce qu'il était entré dans les
 
@@ -5818,14 +5932,14 @@ inexpiable. Mystérieuse destination du peuple d'Israël.
 Tant d'autres, qui voudraient la gloire, sont forcés de
 se tenir tranquilles. Et lui, qui voudrait bien se tenir
 tranquille, il est forcé à la vocation, il est forcé à la
-charge, il est forcé à la gloire. est sa fatalité même. -
+charge, il est forcé à la gloire. Là est sa fatalité même. -
 Voilà un homme qui était capitaine. Il pensait monter
 colonel ou peut-être général. Il est monté Dreyfus. Comment voulez-vous qu'il s'y reconnaisse. Il fallait pourtant
 qu'il s'y reconnût, il devait pourtant s'y reconnaître. On
 la improvisé pilote, gouverneur, gubernator d'un
-énorme bateau qu'il n'a pas conduire, qu'il n'a pas
-gouverner. Et pourtant il en est responsable. est
-la fatalité. est la mystérieuse destination d'Israël.
+énorme bateau qu'il n'a pas su conduire, qu'il n'a pas
+su gouverner. Et pourtant il en est responsable. Là est
+la fatalité. Là est la mystérieuse destination d'Israël.
 Brusquement revêtu, revêtu malgré lui d'une énorme
 magistrature, d'une magistrature capitale, de la magistrature de victime, de la magistrature de héros, de
 la magistrature de martyr il s'en est lamentablement
@@ -5845,10 +5959,12 @@ lui il fut indigne de cette triple investiture. Historique-
 È pable. Impéritie et incurie. Incapacité profonde. Indigne
 1 de ce triple sacre, de cette triple magistrature. Et ce
 
+quil y a de pire, ce qu'il y a de fatal, ce
+
 “plus tragique, c'est qu'à moins d'entrer dans son crime:
 et sous peine de participer de son indignité, de cette
 .. indignité même nous ne pouvons pas ne pas lui en
-as demander compte. Quiconque a le monde en main,
+as demander compte. Quiconque a eu le monde en main,
 est responsable du monde. Nous ne pouvons pas entrer
 4 dans son jeu. Nous n'avons pas le droit d'entrer dans
 ses raisons, fussent-elles légitimes; privément légitimes.
@@ -5867,7 +5983,8 @@ Et il a perdu cette immense bataille. Et nous ne pouvons
 lui parler que de cela. Nous n'avons le droit que de lui
 3 parler de cela. Nous n'avons le droit d'engager, d'ac- a
 cepter de lui, avec lui nulle autre conversation, aucun
-: Nous devons taire, nous devons faire taire tous nos
+autre entretien. Nul autre propos. :
+Nous devons taire, nous devons faire taire tous nos
 autres sentiments. Il a été constitué un homme public. Il
 a été constitué un homme de gloire, d'un retentissement
 universel. Nous ne pouvons que lui demander compte
@@ -5895,11 +6012,12 @@ malgré lui homme de gloire. Tant d'autres ont voulu la
 
 4 gloire, et y ont mis le prix, et en ont été implacablement
 
-4 refoulés par l'événement. Et lui il a tout cela. Il a
+4 refoulés par l'événement. Et lui il a eu tout cela. Il a eu :
 
-: tout malgré lui. Il a tout ce qu'il ne voulait pas. Mais
+tout malgré lui. Il a eu tout ce qu'il ne voulait pas. Mais
 ; il faut que celui qui est investi marche.
 à Tant d'hommes, des milliers et des milliers d'hommes, À
+soldats, poètes, écrivains, artistes, hommes d'action,
 
 (victimes), héros, martyrs, tant d'hommes, des milliers
 
@@ -5927,7 +6045,7 @@ rien faire, malgré lui en quelques semaines il est devenu
 
 depuis la mort de notre maître Napoléon. Ce que cent
 
-batailles avaient donné à l'autre, il l'a malgré lui. Et;
+batailles avaient donné à l'autre, il l'a eu malgré lui. Et;
 “il n'en était pas plus fier. C'est bien pour cela que nous
 ne pouvons écrire et parler de lui que comme nous
 l'avons fait dans les deux premiers tiers de ce cahier.
@@ -5937,7 +6055,7 @@ toujours à un mot de Bernard-Lazare. Ce mot-ci sera le
 mot décisif de l'affaire. Puisqu'il vient, puisqu'il porte
 de son plus grand prophète sur la victime même. Il est
 donc culminant par son point d'origine et par son point
-d'arrivée. Bernard-Lazare, à Nîmes le 14 juin 1866;
+d'arrivée. Bernard-Lazare, né à Nîmes le 14 juin 1866;
 mort à Paris le premier septembre 1903. Il avait donc
 trente-huit ans. Parce qu'un homme porte lorgnon,
 parce qu'il porte un binocle transverse barrant un pli
@@ -5948,14 +6066,14 @@ C'était le temps où quand il rencontrait Maurice Montégut il disait. L'autre 
 tout le monde, comme tout pauvre mercenaire intellectuel. Et lui aussi il croyait avoir mal à l'estomac comme
 tout le monde. Il disait à Montégut: Hein, Montégut,.
 en riant, car il était profondément gai, intérieurement
-gai: bien, Montégut, hein bien avant de
+gai: bien, Montégut, hein ça va bien avant de
 déjeuner, quand on rien dans l'estomac. On est
 léger. On travaille. Mais après. Il ne faudrait jamais
 manger. Dreyfus venait de revenir. Dreyfus était rentré
 - et presque instantanément, aux premières démarches,
 aux premiers pourparlers, au premier contact tout le
 
-monde avait brusquement l'impression qu'il y avait
+monde avait eu brusquement l'impression qu'il y avait
 
 une paille, que ce n'était pas cela, qu'il était comme il
 était, et non point comme nous l'avions rêvé. Quelquesuns déjà se plaignaiïent. Quelques-uns, sourdement,
@@ -5990,7 +6108,7 @@ de guerre, c'est qu'un grand peuple, une grande race a
 en a assez de la paix. C'est toujours qu'une grande
 masse éprouve un violent besoin, un grand, un profond
 besoin, un besoin mystérieux d'un grand mouvement.
-Si le peuple, si la race, si la masse française eût
+Si le peuple, si la race, si la masse française eût eu
 envie d'une grande guerre il y a quarante ans, cette
 misérable, cette malheureuse guerre elle-même de 1870,
 si mal commencée, si mal engagée qu'elle füt, fût
@@ -6014,8 +6132,8 @@ guerre, de guerre militaire, et de gloire militaire, par me
 
 Ris un besoin de sacrifice et jusque de martyre, peut-être,
 (sans doute), par un besoin de sainteté. Ce que nos:
-adversaires n'ont voir que en face, de l'autre côté,
-3 de face, ce qu'ils n'ont recevoir que en creux, ce que
+adversaires n'ont pu voir que en face, de l'autre côté,
+3 de face, ce qu'ils n'ont pu recevoir que en creux, ce que
 nos chefs mêmes ont toujours ignoré, c'est à quel point à
 nous marchâmes comme une armée, militaire. Comment
 tant d'espérance, tant d'entreprise a été brisée sans
@@ -6045,6 +6163,8 @@ ne le dit, et quelquefois ils se combattent, et se
 à et chrétiens pauvres, nous gagnons notre vie comme.
 |. nous pouvons, généralement mal, dans cette chienne
 5 de vie, dans cette chienne, dans cette gueuse de société
+
+4e moderne.
 
 Mais dans cette misère même, et à cause de cette misère même, nous voulons avoir été grands, nous voulons
 
@@ -6090,9 +6210,9 @@ de nos propos, c'est parce qu'il est bien entendu que -
 nous le savons. Et surtout nous n'avons pas à dire le
 contraire et aux autres et à l'histoire.
 
-Nous voulons bien avoir été bernés, mais nous vou-
+Nous voulons bien avoir été bernés, mais nous voulons avoir été grands. :
 
-: Voilà, cher Halévy, à quel point nous en sommes;
+Voilà, cher Halévy, à quel point nous en sommes;
 
 À voilà, mon cher Halévy, ce que je nomme un examen
 
@@ -6104,11 +6224,11 @@ de conscience. Voilà ce que je nomme exprimer des
 
 : fliger un désaveu. C'est ce que je nomme être timoré.
 
-. C'est ma manière d'être timoré. C'est comme que
+. C'est ma manière d'être timoré. C'est comme ça que
 
 je porte la chemise longue, et la corde au cou, la:
 
-corde de chanvre. C'est comme que je tiens mon
+corde de chanvre. C'est comme ça que je tiens mon
 
 cierge. On parle toujours comme si dans une société
 
@@ -6134,6 +6254,7 @@ comme sous Guizot, comme dans les huit, dix, douze
 dernières années de Louis-Philippe. Un ordre de surface, (comme aujourd'hui d'ailleurs), un ordre gangrené,
 mortifère, mort, une chair morte (comme aujourd'hui).
 De toute façon une crise venait, comme elle vient
+aujourd'hui.
 Un ordre mortel pour la fécondité, pour les intérêts
 profonds, pour les intérêts durables de la race et du
 peuple, de la patrie. a
@@ -6176,8 +6297,8 @@ toute une race; tout un peuple de mémoires; toute
 3 l'histoire, toute la montée, toute la poussée, tout le
 passé, tout le futur, toute la promesse d'un peuple et
 ; d'unerace; tout ce qui est inestimable, incalculable, d'un
-4 prix infini, parce que ne se fait qu'une fois, parce
-- que ne s'obtient qu'une fois, parce que ne
+4 prix infini, parce que ça ne se fait qu'une fois, parce
+- que ça ne s'obtient qu'une fois, parce que ne
 : recommencera jamais; parce que c'est une réussite,
 
 unique; un peuple, et notamment, nommément ce
@@ -6289,7 +6410,7 @@ vie. Je ne connais rien de cette affaire. Je ne soupçon-
 à. pas sacrifier tout un peuple pour un homme. Je n'eus:
 2 rien à lui répondre que de prendre un livre dans mon
 armoire, un petit livre cartonné, une petite édition
-É Hachette. — 27. lui dis-je. « vous demant:je, fist-il,
+É Hachette. — 27. lui dis-je. Or « vous demant:je, fist-il,
 : « lequel vous ameriés miex, ou que vous fussiés mesiaus,
 (mesiaus c'est lépreux), ou que vous eussiés fait un
 « pechié mortel? » Et je, qui onques ne menti,
@@ -6306,7 +6427,7 @@ a « ce que l'ame qui est en pechié mortel est semblable
 28. — « Et bien est voirs que quant hom meurt, il
 « est gueris de la meselerie dou cors; mais quant
 « hom qui a fait le pechié mortel meurt, il ne sait pas
-À « ne nest certeins que il ait en sa vie tel repenbance.
+À « ne nest certeins que il ait eu en sa vie tel repenbance.
 « que Diex ait pardonnei: par quoy grant poour doit
 ( « avoir que celle mezelerie dure tant comme Diex
 à « yert en paradis. Si vous pri, fist-il, tant comme je
@@ -6526,10 +6647,10 @@ dans Maurras des raisonnements, des logiques d'une
 rigueur implacable, des explications impeccables, invincibles comme quoi la royauté vaut mieux que la république, et la monarchie que la république, et surtout le
 royalisme mieux que le républicanisme et monar-:
 chisme mieux que le républicanisme, j'avoue que si je
-voulais parler grossièrement je dirais que ne prend
-pas: On pense bien ce que je veux dire. ne prend
+voulais parler grossièrement je dirais que ça ne prend
+pas: On pense bien ce que je veux dire. Ça ne prend
 pas comme un mordant prend ou ne prend pas sur un
-: vernis. n'entre pas. Des explications, toute notre
+: vernis. Ça n'entre pas. Des explications, toute notre
 éducation, toute notre formation intellectuelle, universitaire, scolaire nous a tellement appris à en donner,:
 
 . à en faire, des explications et des explications, que nous

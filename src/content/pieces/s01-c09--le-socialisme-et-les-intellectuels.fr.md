@@ -5,7 +5,7 @@ lang: fr
 title: Le Socialisme et les intellectuels
 author: paul-lafargue
 isAvertissement: false
-wordCount: 21031
+wordCount: 18305
 ---
 de: Citoyennes et Citoyens,
 Les organisateurs de cette réunion m'ont offert, et j'ai
@@ -15,7 +15,7 @@ l'alliance qui réunit dès maintenant dans une action commune le Parti Ouvrier 
 : elle sera définitive et produira tous ses effets.
 a Déjà, il y a une douzainé d'années, nous avons assisté
 des événements semblables à ceux qui se sont produits!
-dans ces derniers temps; nous avons un gouvernement
+dans ces derniers temps; nous avons vu un gouvernement
 opportuniste reniant ses promesses, déchirant ses programmes, lasser tellement le pays que le césarisme avait
 cru le moment venu pour l'attaquer et le remplacer. Alors,
 certains socialistes se sont laissé entrainer, les uns d'un
@@ -49,7 +49,7 @@ signions de nouveau un pacte d'alliance,
 A LE nce lique, qui a produit certaines
 es qui s'en vont diminuant de jour en jour, et
 pouvons espérer que, de même qu'après la cri,
-Das nous avons tous les Lie ses me Dar
+Das nous avons vu tous les Lie ses me Dar
 dire, dans le giron de la révolution, cui doter -
 [1 tous les socialistes, même ution, qui doit comprendre
 séparer pour une action 5 4 on peut s'en
@@ -63,6 +63,7 @@ croyons que l'uni et dans le cerveau de tous: évolon est le produit de cette f.
 orce, que l'unité,
 
 élaborée par cette
+me force, fini
 elle ne peut se fonder d'une Les se fonder; mais
 du parti socialiste qu'à la condition développement
 ration de l'unité nous donnions au Pal Se Prépathode, la direction et les principes de CE #elu mé.
@@ -80,7 +81,7 @@ formée de tout ce qui concerne le Parti Socialiste, non pas
 4 5: retrouver au milieu des conflits la complexité de la vie;
 à. voilà la manière que nous devons suivre, le but vers lequel
 doit tendre tout l'effort socialiste.
-C'est ainsi que nous avons le développement du sociaL) lisme prendre des proportions de plus en plus considéraci bles; nous avons la masse ouvrière préoccupée par la
+C'est ainsi que nous avons vu le développement du sociaL) lisme prendre des proportions de plus en plus considéraci bles; nous avons vu la masse ouvrière préoccupée par la
 propagande socialiste et nombre d'ouvriers, restés longtemps indifférents, chez qui la conscience de classe n'était
 pas éveillée, venir rejoindre les rangs organisés des syndicats et des comités politiques; par le fait que cette masse a
 be. été pénétrée, le parti socialiste grandissait de pus
@@ -119,7 +120,8 @@ nous; il faut donc que nous fassions connaître, non pas
 seulement à ceux de nos amis qui peuvent avoir des idées
 différentes des nôtres, mais aussi à ceux qui adhèrent au “4
 Parti Socialiste, ce que nous avons le droit d'attendre
-. Quel est le résultat obtenu jusqu'ici de ces adhésions? Si
+d'eux. .
+Quel est le résultat obtenu jusqu'ici de ces adhésions? Si
 les intellectuels aux manuels, il est bien évi-
 : ris qué nous concevons qu'il y a une diffé- À
 nee. nos habitudes; ce que nous voulons,
@@ -136,11 +138,16 @@ ans ces conditions il me sembl
 uen plus intéressante que a pas de
 or, que vous allez entendre Farah est propoppée avec cette En
 
-! té, cette netteté, cette force de pensée et d'ex
+clarté !
+
+té, cette netteté, cette force de pensée et d'ex
 qui sont la Caractéristique du citoyen Lafar
 Suite je donne la parole. {Applaudissements a a
+Mouvements.)
+Citoyennes, Citoyens,
 à its commencerai par vous demander votre indulgence
-grippe; si je n'avais peur de désappointer des cam.
+j'ai eu le tort de me mettre à la mode hier et d'attraper la
+grippe; si je n'avais eu peur de désappointer des cam.
 rades, et de vous avoir fait venir pour rien, je serais dans
 1 mon lit au lieu d'être ici à causer avec vous. Mais je suis
 venu coûte que coûte, nous allons faire le possible et avec
@@ -167,7 +174,7 @@ PRESSE iècle dernier la Révolution fut prédr: Vous savez qu'au siecle ne Ency
 A parée par les intellectuels,
 
 sophes du dix-huitième siècle. Jamais dans Yhistoire il n'y
-a un tel déploiement d'intelligence, d'énergie qu'il en a
+a eu un tel déploiement d'intelligence, d'énergie qu'il en a
 été déployé dans la seconde moitié du dix-huitième siècle.
 Ainsi donc la bourgeoisie avait le devoir de récompenser
 les intellectuels. Elle leur promit que dans le monde qu'elle
@@ -183,6 +190,7 @@ En de comment elle a réalisé la liberté, “se
 ! que raillerie elle. ne, pee une RonMère et Grn
 rie es, de ses ateliers d'État et de ses
 Mais pour vous mont
+rer st ni
 rien de nouveau, je vous Lie n'apportaït
 que n'étant pas formulés écrit H:Que 6 DrneIpes, que
 lation done de” 4 nulle part, ont trouvé leur
@@ -199,9 +207,12 @@ Payer une somme brins:; our être électeur, il faut
 C'est-à-dire envir à trois journées
 faut payer une somme é “ira, et pour être éligible il
 à-dire cinquante-ci quivalente au marc d'ar Res
+Les intellect:
 mille De se sont révoltés contre
 et Loustalot ont dit: « cette loi et Ca-
 : (Mais avec votre loi Ne
+
+iii, à
 
 1 es votre devin, l'auteur du Contrat
 omment la bourgeoisi ni électeur ni
@@ -258,6 +269,7 @@ n'existe qu'à la condition d'avoir des applications indus-
 pratiques; elle n'a aucune curiosité pour les hautes spéculations, et si elle les permet à ses savants, c'est bien à son se
 corps défendant. La meilleure preuve du mépris de la bourdés boueyogise: IL: carne si bien l'esprit grossier
 Eh bien, pour montrer la sollicitude que la bourgeoisie a
+pour les intellectuels, il n'y a qu'à considé À à es
 à érer la situation
 qui est faite à la propriété de sant
 matérielle et à la riété devant la loi, à la propriété
@@ -312,6 +324,7 @@ Aussi, dans les familles. la nature a
 un malheur, d'être inventeur; l'invention est destiné au
 marqué au front du génie de une partie de sa
 malheur, var il #arnts 2 A ne: il je trouve,
+nouvelles,
 1; A mate pour les lui voler; ou bien il
 a appliquer ses idées, il Jui faut un sen Se ES
 quand il peut les appliquer, c'est dans les de
@@ -326,7 +339,7 @@ les plus difficiles, qui ruinent l'inventeur, ce sont quelque-.
 fois les plus simples, celles qui sont immédiatement réalisables. Ainsi dernièrement, mourait à Paris, dans la misère,
 ! un homme qui a enrichi les Compagnies de chemins de fer,
 les Compagnies minières, et leur a fait gagner des centaines
-de mille franes, des millions: c'est l'homme qui a l'idée
+de mille franes, des millions: c'est l'homme qui a eu l'idée
 de transformer en briquettes ces masses de charbon qui
 entouraient les gares; eh bien cet homme qui a enrichi sax
 ainsi les compagnies est mort dans la misère absolue.
@@ -354,7 +367,7 @@ a des fabriques d'inventions. Siemens, le grand
 a de machines électriques, a de grands ateliers
 ni à Lon vège et à Berlin; à côté de ces ateliers il y a des laboFA ratoire où des ingénieurs et des électriciens sont occupés
 Lie à faire de nouvelles recherches, de nouvelles applications
-de l'électricité, comme par exemple les grandes usines d'aniF line de Francfort, c'est où a été trouvée l'antipyrine, qui
+de l'électricité, comme par exemple les grandes usines d'aniF line de Francfort, c'est là où a été trouvée l'antipyrine, qui
 plusieurs douzaines de chimistes sont occupés spécialement
 à étudier les eaux mères (2) du goudron pour découvrir de
 nouveaux produits; et quand dans ces maisons on fait une
@@ -392,7 +405,7 @@ dont elle avait besoïn pour ses usines si à pense
 avec le Conseil Municipal, et le dét int à Paris, s'entendit
 d'années de cela; je ne sais pas: (. Il y a une vingtaine
 au débat: ces écoles est encore le cas, mais
-écoles communales: c'étaient les personnel dans les
+écoles communales: c'étaient les personnel dans les nu
 telligents, ceux qui avaient l'es its garçons les plus inchoisis pour recevoir cette ni rit le plus éveillé, qui étaient EE,
 étaient en partie nourris très supérieure; ils
 matin et 50 francs par ma. aient le petit déjeuner le
@@ -426,10 +439,11 @@ avait le propre de transformer tout en or; la bourgeoisie!
 à transforme en marchandise tout ce qu'elle touche; aujour-
 d'hui les capacités intellectuelles sont devenues une marchandise; on achète des chimistes, on achète des ingénieurs,
 des pharmaciens, comme on achète du guano.. {Rires et
+approbation)
 à Une voix. — Et comme on achète des députés aussi! /Ap- Ni
 plaudissements et protestations)
 . Le citoyen LAFARGUE. — Les gens qui n'ont pas de
-de veau à vendre, ont leur conscience, on leur achète.
+de veau à vendre, ont leur conscience, on là leur achète.
 PT: À Eh bien, de même que les capacités
 devenues une marchandise, elles doivent RAR
 bissent le sort des marchandises; quand, as Mais quil
@@ -475,11 +489,13 @@ a récompensé les industri
 gnifique révolution du siècle (ui avaient Préparé sa ma.
 È Jaurès, dans sa Préface de l'Histoir Socinr:
 ce fait; il dit: Socialiste remarque ii:
+Des: « Le trouble
 qu'une société mercantile et intellectuelle
 délicatesses... » ofensé en toutes ses
 Et plus loin il dit
 tuel au socialisme ble moral amène l'intellec.
 Eh bien, malheureuse
+ment ce n'
 lectuels ne sentent ps. Rest Pas exact; les intel.
 ntent pas l'abaissement dans lequel ils sont
 ans cette société, Dans la société antique un homme libre
@@ -487,10 +503,10 @@ considérait descendre au rang des esclaves quand il venLe Son travail. Cicéron
 à vail, descend au rang des esclaves; Socrate et Platon ont
 attaqué les sophistes qui faisaient payer leurs leçons; ils
 disaient 4 non, la pensée est tellement grande, tellement
-Le haute, qu'elle ne doit jamais être payée! {Vifs applaudis-
+Le haute, qu'elle ne doit jamais être payée! {Vifs applaudissements)
 Aujourd'hui, qu'ils sont devenus mercantiles, les intellectuels ne sentent pas cette dégradation; aussi, quand ils se
 n. trouvent en présence de socialistes, ils leur demandent
-mais comment, dans la société future, être payé le travail intellectuel?.. /Rires). — Est-ce qu'il sera mis sur le
+mais comment, dans la société future, va être payé le travail intellectuel?.. /Rires). — Est-ce qu'il sera mis sur le
 pied d'égalité avec le travail manuel?...
 Mais, imbéciles d'intellectuels, c'est bourgeoisie qui
 fait cette grossière égalité; aujourd'hui c'est elle qui, non
@@ -529,6 +545,7 @@ servilité à Le dis-PHiipp. Charles qui a prêté serment de
 ouis-Philippe, qui l'a fait pai À A
 servi la science, aussi!
 à droite et dans les tribunes); FÉES
+à FARGUE.
 je prends leur rôle Seine Lys pas le contraire, mais
 
 du rôle scientif.
@@ -540,7 +557,8 @@ as Une voix. — 11 n'y a que des socialistes, ici!
 “4 Une autre, — Nous Sommes entre camarades!
 a des camarades qui veulent faire des observations, eh bien,
 je me ferai un plaisir de leur répondre, de leur donner les
-explications qu'ils me demanderont. {Longue agitation. —
+explications qu'ils me demanderont. {Longue agitation.
+Interruptions diverses) —
 Non seulement les savants se sont mis au service du goube. vernement, mais ils ont falsifié la science, pour rendre
 service au gouvernement et à la bourgeoisie. /Exclamations
 7. 1 Je vous disais qu'au dix-huitième siècle il y eutun bien beau
@@ -594,12 +612,13 @@ qui même accompli Pas leur dégradation et
 plissent avec beaucou de joi
 servile, n'a pas senti toute la vérité de Joie leur tâche
 :Fai arlé ce
-£enre humain, qui pen. l'émancipatrice du
+£enre humain, qui pen. dû l'émancipatrice du
 nité, aujourd'hui, parce qu' onheur de l'huma- » Parce qu'elle est accaparée, monopolisé
 par la classe bourgeoise, fait le malheur
 Ï Toutes les applications de la sci? ans
-11 la science n'ont pour résultat
+11 la science n'ont eu pour résultat
 Le que d'augmenter le travail de la classe ouvrière, le travail
+ne de jour et le travail de nuit!
 É 4 se l'éclairage; c'est à la fin du siècle dernier que les
 ectionnements du mode d'éclairage ont commencé; c'est
 “4 alors qu'Argand et Carcel ont trouvé leur lampe à double
@@ -616,7 +635,7 @@ prolétariat ont été tenus à la tâche la nuit et le jour, justement à cause
 
 à gauche. — Exclamations à droite) N'est-ce pas une ban-
 
-Ceux qui ont les journaux de la révolution doivent
+Ceux qui ont lu les journaux de la révolution doivent
 PT: A savoir que, lorsqu'on s'occupa de l'abolition des privilèges
 A aristocratiques; il y eut un cri général dans tous les journaux, parce qu'on disait qu'il y avait des nobles qui faisaient
 , battre les étangs la nuit par les serfs pour faire taire les
@@ -631,6 +650,7 @@ cause des progrès de la science! La science, parce
 dus: par italiste, est une arme
 possédée aujourd'hui Par la classe A
 terrible entre ses mains pour ne
+vrière. (Applaudissements à gauche)
 Les économistes? ils ont vendu la science; depuis Ricardo
 et Adam Smith il n'y a plus de science économique, tous les
 économistes ne font que répéter ce qu'ils ont dit, ou purs
@@ -650,6 +670,7 @@ on M. Giffen, le grand statisticien de Londres, se seres nos chifres contre la c
 n'a jamais été plus heureuse qu'
 anjourd'hni, reuse qu'elle ne l'est a
 se Le Sul nomistes, aujourd'hui, ils sont des aboyeurs
+lorsque Cecil Rhodes, A
 autres voleurs ont lancé
 l'économiste qui était à é leurs mines d'or
 gistes, car la bourgeoisie qui et ils sont aussi des apoloqui n'a pas l'éducation Se on LE qui est incapable, ne
@@ -661,7 +682,7 @@ les œuvres dont ont besoin de PRIMES ils lui font
 &oûts dépravés, et ils ne
 
 somprennent pas la grandeur
-£. ils ne comprennent pas la qu'ils auraient à jouer,
+£. ils ne comprennent pas la su qu'ils auraient à jouer,
 adorent, de ce Molière qu'ils
 SEA Molière est être l'écrivat
 Pie. cri "3 remplirait cette salle
@@ -694,9 +715,10 @@ voyez-vous, si vous allez vous mêler avec les aristocrates,
 vous serez ridiculisés, volés, battus; arrière! formez voire
 
 1 sans
-ton intellectuel il n'a conjecturer utilement.
+ton intellectuel il n'a pu conjecturer utilement.
 
 classe, opposez-la à celle-ci, et Lee
+eut-être lutter contre
 é nous le faisons aussi aujourd'hui,
 de difficultés dns disait tout à l'heure Vaillant, à ‘la
 nous disons, comme lisai: ie.
@@ -743,7 +765,7 @@ j'excite votre colère, ici.
 Une voix. — Oh! non, cela n'arrive pas jusque-là!
 Le citoyen LararGue. — Quand Jaurès est venu au 0 cialisme /Cris prolongés de Vive Jaurès), nous avons accueilli
 à avec plaisir sa venue; il trouvera un autre langage que nous
-n'avons pas trouver, il aura une influence...
+n'avons pas su trouver, il aura une influence...
 Une voix. — l'a eue!
 Le citoyen LAFARGUE. — sur lés milieux intellectuels,
 A En effet, il a ébranlé les milieux universitaires, et depuis la
@@ -765,7 +787,7 @@ former le socialisme. {Trés bien, à gauche)
 Ils veulent réformer et ses théories
 sa tactique, et les réformes théoriques qu'ils proposenl
 sont des réformes absolument ridicules, ECG
-nous disent: que ces théories aient être bonnes \4: )
+nous disent: que ces théories aient pu être bonnes \4: )
 cinquante ans, aujourd'hui elles sont démodées, elles son
 trop simplistes, parce que, dans notre société, on ne peut
 tracer de ligne de démarcation entre les classes « parce
@@ -789,6 +811,7 @@ la théorie de la Révoluti ire des barricades, de faire
 sa raison d'être ere aujourd'hui cela n'a plus
 à par es choses marchent si bien que
 nous arr
+la A nous en douter au bonheur es
 En effet, d'un côté:
 intellectuels dont le sort nRIeUs, est que ce sont les
 soutiennent que le sort des ant de jour en jour qui
@@ -801,6 +824,7 @@ rant, le intérer ROSIUOn des capitalistes empi- » taux de l'intérêt diminue:
 lalistes n'auront pas de rai time a donne dE
 capitaux, aison d'être; ils donneront leurs
 À;, \eureux de travailler, Comme disait M. Waldeck.
+à Rousseau dernièrement.
 théorie-là est Purement enfantine et prouve leur
 absolue ignorance des phénomènes économiques. Au siècle
 dernier Adam Smith reconnaissait déjà, en Angleterre, pour
@@ -827,6 +851,7 @@ socialiste; cela a été dit, publié dans les due le
 à voulait désorganiser les organisations qui pes pour
 iali tous,
 AS liste. Le socialisme pour aus
+parti socia ; ents à gauche)
 soi, c'est ce qu'on a voulu. /Applaudissem
 é plus rares.
 È (1) Le citoyen sténographe a conjecturé
@@ -845,7 +870,7 @@ Eh bien cette crise, loin de désorganiser le Parti Ouvrier,
 Français, le Parti Socialiste Révolutionnaire, elle nous a
 fait au contraire serrer les coudes. Je viens dernièrement
 d'assister à un congrès dans le Centre, et je vous assure
-que je n'avais jamais tant d'ardeur parmi nos camarades, comme à Melun, dimanche, et le fait que nous sommes ici, Vaillant et moi, non seulement décidés à marcher
+que je n'avais jamais vu tant d'ardeur parmi nos camarades, comme à Melun, dimanche, et le fait que nous sommes ici, Vaillant et moi, non seulement décidés à marcher
 la main dans la main, aujourd'hui, mais dans l'avenir,
 prouve que cette crise a été on ne peut plus utile pour le
 ! ne nous sommes unis, que nous sortias toutes ces luttes et de toutes ces en-
@@ -873,6 +898,7 @@ coup. Si la classe intellectuelle s'affranchit, elle
 see le travail eue Jusqu'ici c'est la classe ou-
 ! qui a pris les devants; c'est elle qui s'est organisée
 en parti socialiste, c'est elle qui a lutté, a bravé toutes les
+colères.
 Et les poursuites qu'on exerce contre la classe ouvrière
 sont autrement terribles que celles que les gouvernements.
 Dir font contre les propagandistes socialistes, car l'ouvrier de
@@ -884,9 +910,11 @@ Eh bien, malgré toutes ces misères, la classe ouvrière
 les intellectuels veulent rester en arrière? Est-ce qu'ils ne
 veulent pas suivre les ouvriers? Est-ce qu'ils veulent attendre que les ouvriers les affranchissent? Est-ce que l'heure
 n'est pas venue pour eux de se mêler à la révolution
+sociale?
 La production moderne sera bientôt généralisée, elle bou-
 à leverse tout; vous avez un journal à Paris, ages
 des machines; vous avez des machines à Ste
+À, chine aujourd'hui pénètre partout.
 Fta de tout qu'un seul métier. Autrefois il fallait des ann
 à être ébéniste, par exemple. Maintenant si on est mécaL ù il ste plus qu'un seul
 nicien on peut labourer, semer, il ne Te pus légalité
@@ -927,6 +955,8 @@ De la division du travait social. Alcan.
 €z-la pour en faire un
 l'humanité; voilà votre pin; - bonheur pour
 Ne nous vous appelons, Applandissements Pride
+acclamations. — Mouvements divers) FLE
+Citoyens,
 Avant de donner la Parole aux personnes qui la demanha deront, je crois que je devrai adresser tous mes remerciements au citoyen Lafargue pour l'intéressante conférence
 qu'il vient de faire.
 a certaines interruptions qui se sont produites,
@@ -939,9 +969,11 @@ absolument égoïstes, et il célébrait le moment où, dans la
 société prochaine, ces organes étant rendus à la fonction,
 à les hommes étant dignes de cette fonction, nous ne pour-
 à rons que louer ceux qui donneraient des moyens plus
-grands à l'humanité, C'est pourquoi je crois que la confusion qui a naître est maintenant dissipée à la seule
+grands à l'humanité, C'est pourquoi je crois que la confusion qui a pu naître est maintenant dissipée à la seule
 réflexion. Mais cependant si quelqu'un a des observations
 de à faire, sur la demande du citoyen Lafargue, je lui donne
+la parole.
+Citoyens,
 J'ai demandé la parole, parce que je crois. a
 Lafargue a beaucoup généralisé. Vous laisser de
 che à Taine, c'est de prendre des petits fai
@@ -954,7 +986,7 @@ Le citoyen Lafargue — nous nous connaissons,
 mouvement chez les intellectuels, qu'il faut
 suis bien peu qualifié pour prendre leur ense,
 entré à l'âge de treize ans dans l'usine — parce quon
-peut entrer plus tôt — mais j'ai de longues fréquentations avec Guesde et Vaillant et Lafargue. Souvent vous
+peut entrer plus tôt — mais j'ai eu de longues fréquentations avec Guesde et Vaillant et Lafargue. Souvent vous
 savez qu'il y a des proscriptions contre les socialistes —
 j'ai remarqué ceci: quand on se frotie contre un mur fraichement peint, on attrape de la peinture; quand on se
 frotte avec des personnes intelligentes, on finit par avoir,
@@ -993,6 +1025,7 @@ Hier nous sommes allés:
 t;le tableau était auditeur an Conseil
 11158) Par terre, des adre
 : nous étions tous les deux Nes ne
+copier, pattes:
 Nous allons avoi: “un
 véritable université a dans le quinzième une
 prendre Je titre en mauvais ape — Car on peut
@@ -1011,14 +1044,16 @@ entre les mains de tous les camarades s\c'est un camarade
 qui a répondu à l'appel que nous avions fait, tandis que
 d'autres, comme le citoyen Deville, pour des raisons de
 santé, n'est pas venu.
+Citoyens,
 È Je ne répondrai pas directement, mais je crois répondre
 0 6 d'une certaine manière; j'appartiens au deuxième arron
-é À ne dissement. Dernièrement il y a üne réunion sous le titre
+é À ne dissement. Dernièrement il y a eu üne réunion sous le titre
 à Le Réveil des premier et deuxième arrondissements. Îlest
 à (1) Le citoyen Demesy représentait au Congrès le Syndicat des
 bourreliers de Toulouse, adhérent au Parti Ouvrier Français.
 
 beaucoup parlé des es Énorec
+bien qu'il est nécessaire de s'en OCCuper,
 des statuts au citoyen Lafargue, de manière à lui mor je 4 "4
 quel est le rôle. de ces universités. Je ne généralise pas, En:
 dis ce qui se ‘passe dans les premier et deuxième arron-
@@ -1038,6 +1073,8 @@ mouvement syndical, il y en a Quatre, et du moment
 qu'avec celui-ci les ouvriers peuvent s'instruire et arriver
 an socialisme, je crois que ce sera toujours un de pris.
 Voilà ce que je voulais dire. {Vive approbation à droite) Fe:
+Le citoyen
+Citoyens,
 Quand on nous a annoncé une confé?
 et Intellectuels, surtout lorsque ss, jet a pes.
 . dE nee un des représentants les plus auto- De
@@ -1062,6 +1099,7 @@ Par un esprit de justice, tend, en se développant toujours,
 h. en s'assimilant toujours la science, en s'approchant toujours du groupe actif, à réaliser un certain idéal. Voilà la
 définition de l'intellectuel. Et Lavrov explique même les
 conditions dans lesquelles ils trouveront l'application de
+leurs idées.
 L. Et Lafargue nous parlera justement de ces intellectuels,
 %-.. 4 de ces personnes qui, armées de l'esprit critique et du désir
 de réaliser la justice, arriveront à la réalisation de leur
@@ -1090,7 +1128,8 @@ Vous verrez que, dans la bourgeoisie française, il y a a
 cette double caractéristique: esprit critique et désir de servir la cause des déshérités. Supposons enfin, pour parler
 de cette cause particulière, que ce ne füt pas un individu MES
 de la classe bourgeoise qui ait été injustement condamné...
-Voix diverses. — Ah!enfin.. Nous y voilà. {Vive approbation et protestations bruyantes) #.
+Voix diverses. — Ah!enfin.. Nous y voilà. {Vive approbation et protestations bruyantes)
+Cris nombreux #.
 de Parlez! Parlez! — Il répond très bien)
 — de ferai simplement
 que Lafargue n'a pas parlé de cela!
@@ -1099,6 +1138,7 @@ intellectuels qui ont pri
 d'un innocent injustement condamné il
 sonnes qui entendaie 6 y avait des pernt ne défendre que cette cause.
 cahi du
+Une voix,
 Un, OX. — Ce pauvre Alfred... {Rires)
 il Le citoyen RUBANOVITCH. — Pourano:
 Ont dévié: c'est parce qu'il Hrquoi certains indivique
@@ -1112,6 +1152,7 @@ ne suis convaincu qu'une partie de daté “és Eh bien, je
 commencé son action par une sim ourgeoisie, qui
 uneinjustice individuelle, si elle appli e"#4i0n Contre
 ni que, elle viend ue, si elle applique son esprit critin. Viendra certainement au socialisme...
+Le citoyen
 à. Le choy en VAILLANT. — Nous n'avons pas à entrer dans
 ces questions.
 Le citoyen RuBANovrreu. — J'ai fini; eh bien, je dis qu'il
@@ -1125,7 +1166,7 @@ trois ou quatre premiers socialistes qui ont protesté...
 (1) L'Aurore du vendredi 23 mars contenait un article d'Urbain
 LE Gohier contre les conseils de guerre, intitulé: à bas/ où je relève
 cette phrase: « Et ces radicaux, ces socialistes du Parlement, qui ont
-: résisté aussi fort et aussi longtemps qu'ils ont à la cause de la
+: résisté aussi fort et aussi longtemps qu'ils ont pu à la cause de la
 Vérité, pour ne pas s'intéresser à un bourgeois riche, à un officier
 d'état-major, à un juif, ne vont-ils pas se rattraper maintenant? Il ne
 : 3 s'agit plus d'un privilégié; il s'agit des pauvres, des humbles soldats,
@@ -1135,12 +1176,13 @@ assassinats durer et se multiplier sans fin? »
 
 ment des intellectuels vers le peuple, pour l'éclairer; Je
 salue ce mouvement parce qué c'est la répétition de celui
-qui a lieu en Russie, où les intellectuels sont venus au
+qui a eu lieu en Russie, où les intellectuels sont venus au
 peuple et de cette union sont sorties de grandes choses,
 comme vous le savez.
 {Vifs applaudissements à droite et dans les tribunes)
+Citoyens, ;
 Rubanovitch a répondu à des choses que Lafargue n'a
-pas dites et c'est qu'est la confusion; Lafargue n'a nullement critiqué le rôle de l'intelligence dans le développement du socialisme, il a critiqué le rôle d'individus et non
+pas dites et c'est là qu'est la confusion; Lafargue n'a nullement critiqué le rôle de l'intelligence dans le développement du socialisme, il a critiqué le rôle d'individus et non
 le que. rôle o ces hommes devienne tellement adé-
 a fonction qu'ils doivent rempli ‘il
 de critiques à leur adr mplir qu'il n'y aura plus
@@ -1149,6 +1191,7 @@ il place pour sa critique. individuel
 crois par consé: -
 les Fra a sis citoy en Rubanovitch, dans
 lrque n'a pas répondu au citoyen La-
+Citoyens, :
 Quand le cito.; LL:
 rence sur les intellectuels. ne: annoncé une confédans les journaux sociali quand il a maintes fois dénoncé Le
 danger social, lalistes, que les intellect
@@ -1201,7 +1244,7 @@ Je vous demande pardon que ce soient deux Russes l'un
 après l'autre qui viennent parler et je demande votre indulgence pour ma prononciation, j'ai le tort non seulement
 d'être un intellectuel, mais un intellectuel russe; et si les ne
 intellectuels russes prennent ici la parole, c'est qu'ils ont
-une douloureuse, longue expérience.
+eu une douloureuse, longue expérience.
 On a longuement discuté dans les journaux socialistes
 russes dirigés par Lavrov, dans d'autres, dans nos groupes,
 partout, cette question. Pour nous c'est une question déjà
@@ -1214,7 +1257,7 @@ C'est comme de discuter sur l'utilité: nant.
 universités: sur l'utilité de la science, sur les
 populaires. ne
 propos d'un Mcrl Route gens ubliciste russe, à à
-dit: j'ai qu'on y diseutait sur ati eee à Londres, a se
+dit: j'ai vu qu'on y diseutait sur ati eee à Londres, a se
 iné suis ah un utilité de la science, alors,
 qu'il est impossible que le un journal sérieux, parce
 questions élémentaires. Oclalisme discute encore sur ces
@@ -1233,6 +1276,7 @@ atlaqués jadis par lui. Mais je crois qu'ils n'ont qu'un tort,
 es les intellectuels: allant dans le Parti Ouvrier, ils seraient
 Je bien reçus. (Applaudissements et longues Protestations)
 se Une voix. — Nous irons à vos conférences Jaurès, nous
+Fi autres!
 Une autre voix ironiquement. — À bas les idées, vivent
 les individus! {Longue agitation)
 Le citoyen VAILLANT. — J'espère que personne n'a l'in11 tention de troubler cette réunion... on:
@@ -1289,12 +1333,12 @@ ep: ait ces
 ont été frappés de cel, - intellectuels et qui sont-ils?
 bourgeoise, de notre se es sortis de notre classe
 
-instruction avait être
+instruction avait pu être
 dans le peuple: Pas venus immédiatement
 Peuple; au moment du triomphe de
 Populaire tout entière, au moment où ils celte classe
 Ke, peuple se réveillait: ils ne ont senti que le
-ï ils ne l'ont pas par leur iidipne à
+ï ils ne l'ont pas su par leur iidipne à
 ils ont cessé d'être intelligents. Ils ont senti qu'il
 contre lequel il n'y a rien à faire.
 à ais yen 4 qui ont senti que des idées autres venaient
@@ -1303,8 +1347,8 @@ au monde, ils n'ont point abdiqué, car ce sont des hommes
 À ont cherché à rendre service à la classe populaire et pour
 Li. rendre service à la classe populaire, quel a été leur pre-
 : mier acte? Il a été cette maladresse de ceux qui n'ont pas
-abdiquer leur bourgeoisie, leur famille, qui n'ont pas
-5 8 abdiquer leur classe, n'ont Pas venir dans le peuple,
+abdiquer leur bourgeoisie, leur famille, qui n'ont pas su
+5 8 abdiquer leur classe, n'ont Pas su venir dans le peuple,
 É vivre de sa vie, vivre de sa misère, qui n'ont pas enfin
 1 1 connu la faim pendant quelques jours, fussent-ils avocats,
 4 professeurs, qui n'ont pas fait à leurs idées le sacrifice de
@@ -1322,6 +1366,7 @@ ont pensé qu'ils avaient assez de science pour enseigner
 ouvriers, mais ceux-ci n'avaient pas assez de temps pour
 à entendre leurs enseigne A tout le monde
 de dix heures a préparé une loi pour
+travaille onze heures.
 Le citoyen Zévaës. — Très bien!
 
 avons dit: vous
@@ -1332,17 +1377,19 @@ votre enseignement, c'est la liberté de ce même peuP
 Une voix. — Réduisez, c'est une répétition générale. — On
 vous nommera, allons, vous serez nommé
 (L'orateur ne peut continuer par suite des interruptions}
+Citoyens,
 Tous ceux qui sont venus à cette tribune n'ont pas atlaqué la conférence. (Rires) Ils ont dit: vous eussiez
 définir l'intellectuel. Marx n'a pas dit cela, n'a pas fait cela.
 Nous, marxistes, nous ne voyons pas par Marx, mais eux,!
 qui ne sont pas marxistes, ne jurent que par Marx. /Rires)
 On est venu parler des Universités populaires, je n'en
 avais pas parlé; on est venu parler des affaires russes, des
-crises qu'il y a en Russie entte les intellectuels et les
+crises qu'il y a eu en Russie entte les intellectuels et les
 ouvriers. Cela peut être très intéressant, je ne le conteste
 pas, mais cela n'est pas en question. {Mouvement prolongé) Ne
 J'ai dit que, dans la production artisane, le travail intellectuel de le travail manuel sont fondus dans la même per- »
 sonne; j'ai montré dans tout mon discours que les intel-
+Une voix. — Et Molière?
 Molière PAFARGUE, — J'arriverai tout à l'heure à Lee
 J'ai dit que les intellectu: été pis
 els ont iqué
@@ -1362,7 +1409,7 @@ ne. {Vifs applaudissements à gauche) de Lei tnitions!
 sas Parce que la définition que vous scholastique,
 ire sera pas bonne demain, et ce qui aujoufd'hui ne
 n'est pas bon pour la France 4. pour la Rüssie
-rait donner en 1848 des battle ne que Mart auil 1° 44 ghea à capitaliste n'était pas développe ne
+rait pu donner en 1848 des battle ne que Mart auil 1° 44 ghea à capitaliste n'était pas développe ne
 l'est aujourd'hui, ne serait pas bonn: mA
 définitions ne comptent done de actuellement. Les
 Vous m'avez parlé tout à l'heur
@@ -1418,6 +1465,8 @@ intellectuels venant parmi nous apprendre la science socia.
 
 liste et ne s'improvisant pas socialistes pour Nous imposer un socialisme de leur fabrication. (Applandissements
 
+à gauche)
+
 Rappoport croyait me lancer une pointe terrible en disant:
 
 a s'ils étaient avec vous, vous seriez enchantés |... Vous avez
@@ -1453,6 +1502,8 @@ Qui perd les yeux à
 perd'Ila ‘beauté de: Le
 homme qui serait Le
 enfermé vivant dans
+aurait mouvement
+et vie.
 
 À 4. Une voiture attelée de trois chevaux en flèche, et
 ï abritée contre le soleil par un tendelet de toile écrue
@@ -1482,12 +1533,13 @@ de suite, fut très près de son cœur. Élisabeth.
 dès qu'elle le vit, cet étrange frère tombé du Ciel.
 
 Elle le conduisit par la main, fidèle comme son
+ombre.
 La maison était sans livre et sans musique. ne
 Dehors brûlait le soleil. La forêt était tout près,
 avec sa végétation d'arbres monstrueux.
 Clément écrivit à Majorel: Maître, qui vous:
 dira combien: je vous regrette? Pourquoi ai-je
-la lâcheté de partir? J'aurais résister à ma mère Ÿ. 2 2 a
+la lâcheté de partir? J'aurais dû résister à ma mère Ÿ. 2 2 a
 et lui dire: Laïsse-moi aux charmes de ces paysages 4 à Eh
 humains que je comprends. — Pendant toute la ere
 traversée, j'ai entendu nommer des pays de rêve:
@@ -1507,15 +1559,16 @@ spectacle ‘et oublieuse, m'a dit: Regarde leurs
 : me suis retenu de pleurer.
 Mes frères me méprisent pour ma faiblesse; mon
 père est une intelligence caduque. Maître, je.
-n'aurais pas venir ici: meurs d'ennui. La
+n'aurais pas dû venir ici: meurs d'ennui. La
 fête de cette nature qui est autour de moi, et qui
 n'est pas pour moi!
 Élisabeth entr'ouvrit la porte. Si léger Los
 le bruit, il réveilla Clément de son sommeil. En
 même temps un oiseau chanta.
+Élisabeth se mit à rire :
 C'est done bien étonnant un loriot? Tu n'en
 avais pas'encore entendu ici? Mais il y en a beaucoup autour de la maison. Les premiers colons en
-apportèrent avec eux. Ce sont de très vieux émi-
+apportèrent avec eux. Ce sont de très vieux émigrés.
 Clément s'habilla et sortit pour entendre de plus
 près l'oiseau. Élisabeth l'accompagna.
 leur approche l'oiseau s'envola et d'arbre en
@@ -1524,7 +1577,8 @@ Ils demeurèrent quelques minutes aux aguets. Ils
 n'entendirent plus rien.: 1%
 — Cette forêt étrangle le chant des oiseaux dans A
 leur gorge. Elle m'est odieuse.
-— Comment sont donc les forêts là-bas? à
+Élisabeth demanda : a. —
+Comment sont donc les forêts là-bas? à
 — Dans noire vrai pays il n'y a pas de forêts, à
 petitesœur; il y a seulement des bois où poussent des °.
 plus petits et moins serrés, dont les feuilles
@@ -1537,17 +1591,17 @@ le maître. Ici nous Sommes des étrangers. La forêt
 nous haïit, elle préfère les grandes bêtes.,
 4 — Tu veux rire. Dans les Champs qui sont
 à Poussaient autrefois des arbres. On Y à mis le feu:
-En On a déterré les racines. Et où les charrues ont
+En On a déterré les racines. Et là où les charrues ont
 . Passé, la forêt n'est plus revenue,
 — Les bois de là-bas sont pleins d'oiseaux — de
 bi. À toute espèce d'oiseaux — de loriots, de mésanges,
-de pieds noirs, de rossignols, de fauvettes, de merles,
+pu de pieds noirs, de rossignols, de fauvettes, de merles,
 a de sansonnets.
 4 4 — Est-ce donc parce que tu n'entends pas de
 à chants d'oiseaux que tu es triste d'être venu chez
 Ni nous?
 — Tu es trop curieuse! Et d'abord si je n'étais pas
-venu ici, je n'aurais pas t'embrasser.
+venu ici, je n'aurais pas pu t'embrasser.
 É — Cependant tu n'es pas heureux d'être avec nous.
 DU Tu rêves toujours à des choses lointaines.
 Élisabeth défendit Clément contre ses frères. Elle
@@ -1570,6 +1624,7 @@ des barbares, il regrette la nature et plus encore les
 hommes de l'Europe occidentale. Le
 Les six garçons répétèrent ensemble:
 — C'est bien cela, il regrette les hommes de l'Eu-
+rope occidentale, :
 mieux: il regrette ses amis.
 pourrez le devenir.
 
@@ -1579,10 +1634,10 @@ nous pensons que tu n'a:
 à uras pas raison; Clément
 nest pas de notre race.
 (ea tendu sous la véranda, par delà les côllines
-de. vertes, Clément aurait voir une mer diamantine.
+de. vertes, Clément aurait pu voir une mer diamantine.
 Une lunette marine était orientée vers la méditer.
 ranée de l'Insulinde. Élisabeth guettait Je passage
-des vapeurs qui faisaient le service de Timor à Java
+là des vapeurs qui faisaient le service de Timor à Java
 et à Batavia. Elle avertissait son frère et lui nomol 1 mait les bateaux. A des intervalles réguliers, un
 domestique piquait les heures en frappant avec un
 maillet un cylindre de bois suspendu aux branches
@@ -1596,14 +1651,16 @@ la chasse sous les meubles; quelquefois aussi par le
 d'un volcan en éruption.
 ne a Son père se reprochait de l'avoir jadis abanM donné. Il disait à sa femme
 — Pardonne-moi; tu étais plus clairvoyante.
-Nous n'aurions jamais nous séparer de lui. C'est
+Nous n'aurions jamais dû nous séparer de lui. C'est
 un étranger qui est revenu parmi nous. Ah! Ma-
 jorel que vous êtes puissant sur les âmes!
 
 Madame Saint-Adjutory lui répondit:
 — Oui Majorel. — Mais Clément a subi une 1: À
 fluence plus puissante encore.
-— Ne le lui as-tu jamais demandé?
+— Et laquelle?
+— Tu le sais? —
+Ne le lui as-tu jamais demandé?
 Elle encouragea son mari à cette hardiesse.
 Clément s'expliqua devant son père:
 — Non vraiment, je n'ai jamais été amoureux.
@@ -1617,6 +1674,7 @@ moi les portes du monde visible. C'était un enchanmenait dans le passé, dans l
 il exaltait ma vie.
 sou clame” atst pri été sous
 Comme toi. Aime-t-il toujours le cinquième siècle de la Grèce?
+— Toujours.
 la lumière
 Souviens de son enthousiasme
 parlait de ce temps où la vie de quel
@@ -1635,6 +1693,7 @@ nos têtes, quand, allant et venant sur la digue, nous
 CESR Le: nous entretenions du Christ. Il me le représentait
 dans la Judée. —
 Vu, ces paroles. L'influence de Majorel avait été siprodon 4 fonde, que son mari la subissait encore! Elle
+s'écria:
 3 — N'achève pas; tu parlerais du Christ comme
 -.i s'il était un homme. A la dérive de tes souvenirs,
 tu redeviendrais le blasphémateur que tu as été. -
@@ -1669,10 +1728,11 @@ la lumière
 lade onu d'orgueil, malade de regret, ma
 — Qu'importe que je sois malade d'orgueil
 regret ou d'amour si je suis malh
+Majorel écrivit à Clément:
 Ta désolation m'afflige, Il aurait fallu ne jamais
 et de l'espace, dans
 les combinaisons innumérables du possible, nous
-avions la chance, merveilleuse vraiment, de nous
+avions eu la chance, merveilleuse vraiment, de nous
 rencontrer, il est triste que ‘notre amitié préparée
 par des séries d'événements inconnus de nous, et
 nouée par notre volonté, soit à la merci d'Êtres
@@ -1730,6 +1790,7 @@ démonté par la rafale.
 à lumière! La terre se meut silencieusement dans
 l'espace; il me semble que personne au monde
 n'aurait plus joui de voir les aspects divers de sa
+révolution éternelle.
 ke. — Frère, en t'attristant ainsi tu nous fais injure.
 Il a tant d'amour autour de toi qu'il devrait en
 . L. naître invinciblement du bonheur.
@@ -1799,6 +1860,8 @@ accompagner sa famille, mais c'était un scandale de 1{
 voir, debout dans l'église, ce jeune homme qui ne
 faisait aucun geste de prière.
 
+VIL
+
 la lumière
 Clément ne recevait plus de lettres de Majorel.
 ù maître ne se Souvenait déjà plus de lui? Il écri.
@@ -1812,6 +1875,7 @@ au chagrin. Vous haïssez la faiblesse.
 Majorel, lui aussi, attendait en vain des lettres de
 a Clément. Madame Saint-Adjutory interceptait tous
 les messages; son mari ne se résignait pas à cette
+manœuvre.
 1 — 11 ne faut tromper personne: jamais Clément
 n'a été plus triste. Tu exaspères ses regrets.
 2 — Le salut de son âme vaut un mensonge: ils
@@ -1834,9 +1898,11 @@ boire. La cloche des repas tintait, il ne l'entendait ras
 pas. Ses frères se mettaient en quête, le ramenaient
 à la maison. Insoucieux des tendresses familiales, il 23 Mes
 poursuivait ses rêveries sur d'anciens récits de
-— Les mages de Chaldée étudiant les astres au
+Majorel. —
+Les mages de Chaldée étudiant les astres au
 l'Iran. Les troupeaux d'esclaves ramenés à coups de fouet dans A À
 courses des pirates phénici ssur. Les.
+ris
 la lumière
 Élisabeth Surprit par hasard le mensonge de sa
 tue maintenant son ami.
@@ -1845,6 +1911,7 @@ Clément venait dans une allée, Ses mains appe4! Es laient les arbres, caressai
 à nature était traîtresse. Toi qui ne vois ni les men.
 4 songes ni les pièges, tu as droit à la vérité.
 Quand Clément arriva près d'elle, elle lui
+dit
 BE. — Non, Majorel n'est pas mort.
 
 — Vous m'avez trompé.Je veux partir.
@@ -1855,7 +1922,8 @@ plus aller à un autre.
 — Vous avez joué avec ma douleur. Je veux.
 partir. Quand je serai loin de vous je vous pardonnerai votre mensonge..
 Madame Saint Adjutory se révolta contre la
-— Pourquoi me parles-tu ainsi? Tu n'as donc
+dureté filiale. —
+Pourquoi me parles-tu ainsi? Tu n'as donc
 jamais menti? Pars. Emporte à ton ami ton cœur
 inhumain. Je te souhaite de ne souffrir par personne comme je souffre par toi.
 Élisabeth choisit un moment où elle était seule: a
@@ -1896,7 +1964,8 @@ Vous êtes beau — — la grâce enfantine der
 traits — — — mais vos yeux — VOS See
 — Elle découvrir le mystère.
 Et il trembla que sa grâce pour lui n'en fût
-— Vous ne voyez pas regardez bien. Ce doit
+diminuée. —
+Vous ne voyez pas regardez bien. Ce doit
 pourtant être clair — clair comme le jour — clair
 comme la nuit. — _.
 La lumière du soleil qui pénétrait ses paupières
@@ -1912,6 +1981,7 @@ visages, apportant les claires
 la lumière
 pensées, et chassant des cervell
 es les souveni
+trouble Orient.
 Clément salua Alexandrie avec la joie de l'Hellène
 qui revient des pays barbares dans sa patrie,
 Près de Malte un Passager lui raconta une
@@ -1924,7 +1994,9 @@ frayeur. Le roi demeura calme au milieu d'eux. Et
 comme ils s'étonnaient de son intrépidité, Le saint
 répondit: N'ayons point de crainte; à cette heure,
 les moines de Citeaux sonnent les cloches et chantent pour nous.
+LES TÉNÈBRES À À
 Reims était seul à attendre Clément.
+— Majorel?
 Nous allons chez lui. Un bateau de pêche Le
 s'était échoué au bout de l'estacade, démonté par les À
 grandes marées de ces derniers jours. Quelques
@@ -1940,6 +2012,7 @@ clarté de la vei (ans la
 illeuse. Clément S'approcha de lui. Il
 le reconnnt.
 L. C'est toi, Clément? Je savais que tu arrivais
+aujourd'hui.
 Sans que je t'aie entendu. Dis-moi, avant que je
 meure: De quoi me remercies-tu le plus? — le
 Maître vous m'avez appris à aimer la vie et
@@ -1952,16 +2025,21 @@ Jamais je n'ai tant vécu qu'au moment où la vague
 m'a jeté sur ce poteau éclaté.
 Les ténèbres éternelles commencèrent à s'appesantir sur les yeux du moribond, qui agita les bras
 hors de son lit pour retenir une chose qui fuyait. Il
+murmura:
 Pr. #4 À Reims s'approcha de lui. Majorel devina sa
-— Je ne me confesserai pas. Dans ma vie jen?
+pensée : —
+Je ne me confesserai pas. Dans ma vie jen?
 ai fait ni bien ni mal. Je n'attends, après ma mori,
 4% punition ni récompense.
+
+LES TÉNÈBRES
 
 Le jour encore lointain fit pâlir la pan à ù LA
 étoiles. Majorel ouvrit les yeux pour contempler
 travers les fenêtres blémies et sans rideaux le céré
 monial de l'aurore — sa dernière aurore.
 Il vit mourir Vénus, mais il ne vit pas lever le
+Soleil.
 Clément demanda à l'abbé de le laisser seul avec
 le cadavre. Il s'assit au chevet du lit et songea
 Celui qui a voulu mettre la lumière dans mes
@@ -2008,7 +2086,7 @@ se portent bien. Il est
 est vivement regrettable que
 Puisse pas tout faire soi-mé PER
 Parmi les républicain iali
-J'ai toujours toute efficacité fuir en de lles
+J'ai toujours vu toute efficacité fuir en de lles
 é es exactitudes. Aussi longt
 Manifesterons des indignation
 Où que nous allongerons

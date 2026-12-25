@@ -5,7 +5,7 @@ lang: fr
 title: Les hobereaux
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 11718
+wordCount: 11969
 ---
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -32,6 +32,8 @@ de la personne à qui on s'intéresse; avertir en même
 
 temps cette personne; elle recevra en octobre notre
 
+catalogue analytique sommaire.
+
 Nous demandons particulièrement à nos abonnés
 
 d'utiliser les déplacements des vacances pour nous
@@ -41,6 +43,10 @@ chercher des abonnés nouveaux.
 . RES notre ami Pierre Baudouin
 
 AS à la mémoire de monsieur Jean de Monéis
+
+Lee ne A us,
+
+— À table, messieurs, à table !
 
 La table du curé de Villefaignes était célèbre dans
 le pays: quatre fois par an, aux grandes foires, il
@@ -53,6 +59,7 @@ distribua, pour les découper, à ses hôtes.
 A moi cet eunuque!
 
 Les bêtes, ouvertes en un tour de main, épandirent dans les assiettes les truffes qui tendaient à
+crever leurs peaux dorées.
 
 Les hobereaux étaient partis le matin, de bonne
 heure, à cheval; ils avaient bataillé dans les auberges avec les bouchers; il était plus de deux
@@ -64,13 +71,15 @@ de guerre est écartée.
 Jérôme et Jean Tharaud AU:
 à — Ma foi, je le regrette, répondit Jean de Vivans.
 Les Prussiens méritaient une lecon... Vous avez
+le Conservateur ?.…..
 Du Landier s'étonna d'entendre parler de guerre.
 Il vivait à trente kilomètres du bourg, comme un;
 1 loup, dans une bicoque où n'arrivait jamais ni un
-journal, ni une lettre.
+eu journal, ni une lettre.
 — Vraiment... l'Empereur?.….
 Il agitait sa tête couverte de cheveux grisonnants, bien qu'il fût jeune, d'un mouvement nerveux pour chasser les sons de sa gorge, car il
-— l'Empereur a voulu déclarer la guerre?..
+bégayait. —
+l'Empereur a voulu déclarer la guerre?..
 À Les convives éclatèrent de rire: ne
 ; — Mais tous les paysans savent ça... Et ton
 à Du Landier adorait les bêtes: il avait dressé un
@@ -85,7 +94,8 @@ Nous rentrons.. Dans la cour, du Landier se
 penche pour rattacher son soulier... son loup se
 
 jette sur lui, le mord au bras... mon fusil était
-— Il ne m'aurait pas fait de mal, dit du Landier
+armé... —
+Il ne m'aurait pas fait de mal, dit du Landier
 qui regrettait son loup.
 — Savez-vous, s'écria Montcharmin, que la
 Sicotière a une fille?
@@ -142,7 +152,7 @@ sautant les haïes, traversant les blés noirs, disparaissant dans les chemins c
 Les hobereaux se turent, anxieux comme des
 gens qui n'emploient le télégraphe que pour expédier des nouvelles de mort.
 — Du nouveau, monsieur Pierre; monsieur le
-maire est?
+maire est? là
 Dagoury se leva de table. Plus-Petit lui tendit
 un pli de la sous-préfecture. Le maire l'ouvrit, le
 parcourut des yeux.
@@ -155,9 +165,11 @@ Borgnes empoignèrent Dagoury par les cuisses, le
 soulevèrent au bout de leurs bras; Montcharmin
 embrassait la métayère; du Landier, coniplètement
 ivre, pleurait; le curé versait à boire.
-— Vive l'empereur! à
+Tous criaient : —
+Vive l'empereur! à
 — Lâchez-moi, dit le maire, je vais faire battre le
-— Et moi sonner les cloches, dit le curé.
+tambour ! —
+Et moi sonner les cloches, dit le curé.
 
 Jérôme et Jean Tharaud
 ; A la fenêtre, Jean de Vivans criait: « La guerre
@@ -180,11 +192,14 @@ Sur le champ de foire, du haut de la voiture dem
 2 tait dans ses glaces Vivans appuyé à son drapeau,
 4 la traînèrent autour du champ de foire. “4
 Devant l'auberge, Jean voulut descendre: on le
+porta en triomphe.
 1 — Vive monsieur de Vivans! Vive l'empereur!
 11 monta sur une table, recommenca de parler:
 On se pressait pour l'entendre dans l'auberge
 enfumée. On montait sur l'évier, sur les portes.
 Vivans se grisait de ses paroles et de cette passion à
+
+pre
 
 que sa voix dégageait peu à peu des forces endor-.
 
@@ -204,8 +219,10 @@ hobereaux accourus dans le bourg à la nouvelle, le
 — Oui, oui! dit Jean de Vivans, nos paysans
 sont lents à s'émouvoir, mais quand ils sont
 
-— C'est comme le chêne, dit le curé: c'est long à
-prendre, mais brûle bien.
+partis. —
+
+C'est comme le chêne, dit le curé: c'est long à
+prendre, mais ça brûle bien.
 
 — Partons, dit Pierre.
 
@@ -235,7 +252,8 @@ A la côte de la Barde, quand leurs chevaux
 prirent le pas, Pierre, qui n'avait pas encore parlé,
 dit à Jean: À
 — Je m'ennuie ici, il faut profiter de l'occasion.
-— T'engager! et notre mère?.… )
+Je m'engage. —
+T'engager! et notre mère?.… )
 — Tu restes, toi.!
 Jean rougit, comme si les paroles de son frère:
 enfermaient un reproche; il ne pouvait faire un
@@ -292,6 +310,7 @@ ne du feu: madame de Vivans avait toujours froid.
 Une lourde couronne de cheveux noirs penchaït sa …
 7% tête sur un métier à tapisserie; elle leva sur ses fils
 É son visage au teint de rouille, éclairé par des yeux.;
+Ne fiévreux.
 1 — Vous arrivez bien tard, mes enfants.;
 — Vous connaissez la nouvelle? demanda Pierre. …
 — Je sais. Mais je n'aime pas vous savoir sur …
@@ -300,6 +319,7 @@ les routes quand le soleil est couché... à
 demanda-t-elle après un silence.
 ï — Avec enthousiasme, répondit Pierre.
 a — Oui, on m'a dit... Vous n'y êtes pas étranger, « 4 Jean... On vous a traîné, paraît-il, dans une voiture
+de charlatan…
 de Elle retroussa ses lèvres sur ses dents en ruines.
 4 — Je doute que cette guerre nous apporte rien
 à bon, reprit-elle en regardant le haut portrait d'un,
@@ -346,12 +366,14 @@ un lit pour s'apercevoir en se levant qu'il était
 - estropié pour la vie! À
 — Eh bien! Jean, fit madame de Vivans, vous ne )
 dites plus rien, vous avez trop bavardé avec les
-— Il n'y avait donc pas dans tout le pays un
+paysans. —
+Il n'y avait donc pas dans tout le pays un
 rebouteux capable de remettre ma jambe! Cette
 brute de médecin.
 — Sois donc raisonnable, dit Pierre, nous ne
 pouvons partir tous les deux, ta jambe n'y est pour
-— Vous partez! demanda madame de Vivans, dont
+rien. —
+Vous partez! demanda madame de Vivans, dont
 le visage jauni devint terreux.
 — Évidemment! il part, vous ne voudriez pas
 qu'il se terrât ici, quand tous nos paysans sont à à
@@ -389,20 +411,24 @@ Jean répondit avec une malignité inconsciente:
 
 — À cette jambe maudite.
 
-— Je donnerais mes deux jambes pour te raccommoder la tienne et mes deux bras aussi, et ce départ
+Pierre furieux, s'écria : —
+
+Je donnerais mes deux jambes pour te raccommoder la tienne et mes deux bras aussi, et ce départ
 à l'armée, mais, jour de Dieu, ne me parle plus de
 ta jambe, ne m'en parle plus!
 
 Jérôme et Jean Tharaud
 à Pendant quelques minutes, personne ne parla
+plus.
 Madame de Vivans rompit le silence:
 — Je suis vieille, mes enfants.
 Pour ses fils elle avait toujours été vieille. Ils ne
 comprirent pas à quelles réflexions secrètes réponFe daient ses paroles. Elle continua de sa voix éteinte,
 3 à laquelle la fièvre de ses yeux donnait une couleur
-— Quand votre père est parti pour la Crimée,
+passionnée : —
+Quand votre père est parti pour la Crimée,
 4 nous étions, lui et moi, dans cette salle... Vous étiez
-à couchés... Nous sommes restés jusqu'à deux
+à couchés... Nous sommes restés là jusqu'à deux
 ï ï heures du matin...
 
 Le bruit sec d'une noix que Jean brisa dans ses
@@ -519,6 +545,7 @@ trouvé dans une allée, écrasé au pied d'un peuplier
 — J'ai peur, mes enfants, j'ai peur... Et cette
 à guerre ne m'effraie pas seulement pour vous.
 La chanson d'un métayer perça les volets des
+fenêtres fermées.
 Nous partons pour l'Amérique,
 Au pays de l'Occident.
 
@@ -560,8 +587,10 @@ congédia la servante.
 n'avait qu'une idée, en finir au plus vite. Il fit un
 pas vers sa mère les bras ouverts.
 ÿ. Elle l'arrêta.
+— Attendez.
 Elle prit dans une sébile sur la cheminée un don de soie, au bout duquel pendaïit un sachet de
-— Voici un sachet que votre père m'a rapporté de
+a flanelle bleue. —
+Voici un sachet que votre père m'a rapporté de
 Jérusalem; il contient de la terre du Christ; j'ai
 hésité à vous donner ce sachet ou une médaille que
 votre père portait à son cou, mais j'ai réfléchi qu'une
@@ -577,8 +606,10 @@ recommandations abrégeaient les adieux.
 — Maintenant, mon cher enfant, il ne me reste
 plus qu'à vous dire de vous confesser et de vous
 confier à Dieu quand vous sentirez le danger
+dE proche.
 Pierre ouvrit de nouveau les bras avec la joïe que;
 dans quelques secondes la porte retomberait sur ces
+adieux.
 
 Mais quand il tint sa mère enlacée, il regretta À
 cette hâte de partir et il la garda longtemps, amolli
@@ -588,8 +619,9 @@ Madame de Vivans traça sur son front avec son
 pouce un signe de croix.
 
 — Pierre! cria Jean sous la fenêtre; tu seras en
+retard. —
 
-— Au revoir, dit Pierre.
+Au revoir, dit Pierre.
 
 Madame de Vivans pleurait.
 
@@ -604,6 +636,7 @@ des corridors.
 — Eh bien, demanda Jean?
 — C'est fini, répondit Pierre mélancolique.
 Ils montèrent à cheval. Pierre dit bonjour aux
+domestiques.
 Ils traversaient un pays montueux et pauvre. Peu À
 de champs de blé; des sarrazins, des maïs. Jean
 s'intéressait à la culture et à l'entretien de son
@@ -655,10 +688,11 @@ pièces de son domaine. Ce sont les seules qui soient.
 — Sans cela, il y a longtemps que je les aurais
 mis dehors! Ses fils et lui ont un air faraud. Dès #1
 que les paysans cessent d'être des brutes, ils
-— Les Boucille habitent le pays depuis aussi
+deviennent odieux... —
+Les Boucille habitent le pays depuis aussi
 longtemps que nous, on trouve leur nom dans tous à
 nos papiers.;
-— n'a pas empêché le grand-père Boucille;
+Ça — n'a pas empêché le grand-père Boucille;
 d'être à la tête des citoyens qui ont brûlé la
 Garenne. Sais-tu ce que m'a raconté le cocher de des
 Borgnes? Un jour qu'il passait avec Boucille devant:
@@ -667,6 +701,7 @@ notre bâtisse du plus pur style Louis-Philippe!
 Boucille, montrant du doigt à Martin la façade et
 les toits plats comme la main de Vivans, s'est écrié
 — On les fera tomber ces créneaux, comme les;
+autres !
 Pierre éclata de rire.
 
 — Tu ris... Il faudra, peut-être un jour, nous
@@ -710,7 +745,8 @@ vers le chef de gare qui chargeait des cercles de
 barrique. L'impatience qu'il eût fini les irritait tous
 les deux. #.
 Les cercles chargés ils crurent que le train allait
-— Allons, mon vieux...
+partir. —
+Allons, mon vieux...
 
 Ils s''embrassèrent. Pierre escalada son wagon, le;
 chef de gare courut à la salle d'attente et revint si
@@ -722,7 +758,9 @@ Pierre éclata de rire
 
 — C'est la mobilisation des volailles!!
 
-— Ah! cette fois. a
+Le sifflet roula. —
+
+Ah! cette fois. a
 Jean suivit quelques pas le train qui s'ébranlait.
 
 — Tu nous écriras.!
@@ -788,7 +826,8 @@ son courrier.
 Il trouvait du Landier, des Borgnes, d'autres
 hobereaux, ses amis. Les matinées passaient à disf cuter les événements annoncés par le Conservateur
 du Périgord, les armées en Lorraine et en Alsace,
-l'empereur sur le Rhin, l'Autriche impatiente …
+l'empereur sur le Rhin, l'Autriche impatiente
+d'entrer en campagne, Victor Emmanuel, prêt à …
 passer les Alpes.
 — Sapristi! ma messe! criaitle curé.Ils'esquivait « vers l'église. Le crâne rocheux de Sourdille,
 l'épicier, apparaissait à la fenêtre.
@@ -802,7 +841,8 @@ taient les manœuvres de l'escadre du nord. On allait
 porter la terreur au cœur de l'Allemagne en débarquant une armée sur les côtes de la Baltique.
 
 On saluait le retour de l'ecclésiastique par ces:
-— Ah bien, curé, vous les avalez, vos messes!;:
+mots : —
+Ah bien, curé, vous les avalez, vos messes!;:
 L'ecclésiastique relevait, dans un gros rire, ses:
 lèvres sur ses dents vertes.
 — Vous avalez encore mieux mes bouteilles! Si
@@ -814,8 +854,8 @@ les matins pour ne rien apprendre. Le premier qui. à
 saura quelque chose donnera un coup de trompe...
 On sera averti. On se transportera chez celui qui
 aura sonné... As-tu compris, du Landier?
-— Et si c'est moi qui apprends le premier la vic-
-— Si c'est vous, curé, vous sonnerez les cloches! à
+— Et si c'est moi qui apprends le premier la victoire —
+Si c'est vous, curé, vous sonnerez les cloches! à
 
 Les jours passèrent. Jean n'entendit ni sons de
 cloches, ni sons de trompe.
@@ -842,7 +882,8 @@ la vallée du Rhin. Il s'ingénia par des barres à
 marquer la position des corps de l'armée impériale
 d'après les indications du Conservateur. Mac-Mabon
 à Strasbourg, Bazaine à Metz, Bourbaki avec la
-; Le son d'une trompe lointaine vint mourir à travers les vitres fermées dans le petit salon. à
+garde à Nancy. ;
+Le son d'une trompe lointaine vint mourir à travers les vitres fermées dans le petit salon. à
 — Des nouvelles! s'écria-t-il. J'entends la basse à
 de du Landier.
 La fanfare arrivait, assourdie, épuisée, hors
@@ -852,6 +893,7 @@ du soldat de Marathon.:
 Jean embrassa madame de Vivans. « — Une victoire! mère. C'est une victoire!
 
 — Dieu soit loué et que votre frère soit en sa
+garde.
 
 Il sortit vers l'écurie.
 
@@ -893,6 +935,8 @@ Jean saisit du Landier par la nuque. à
 oui ou non? à
 — Eh bien oui, nous sommes vainqueurs.
 Ses doigts s'engluaient dans une bouillie desang
+et de plumes.
+— Quel dommage.
 Vivans, sûr de la victoire, partit d'un éclat de rire. RE:
 — Te voilà! cria Jean. Impossible de rien tirer
 de ce hibou! Enfin, nous sommes vainqueurs.
@@ -901,6 +945,7 @@ de ce hibou! Enfin, nous sommes vainqueurs.
 gueux. La nouvelle est arrivée ce matin... Le petit
 prince était là-bas. il a ramassé une balle après la
 bataille... Ah! si vous aviez été à Périgueux,
+aujourd'hui !.. J'y ai laissé Montcharmin.
 
 Le tapecul de Dagoury qui amenait le curé roula
 dans la cour.
@@ -927,7 +972,7 @@ jamais d'en boire!
 Du Landier et des Borgnes, descendus à la cave,
 apportaient une cruche par les oreilles.
 
-— c'est du vin français, mais du bon.
+Ça — c'est du vin français, mais du bon.
 
 On remplit les verres, ils burent à la santé de
 l'empereur, de l'impératrice, du prince impérial,:
@@ -968,6 +1013,7 @@ Montcharmin monta les marches quatre à quatre:
 de l'escalier, il entendait ronfler ses amis.
 
 — Tas de cochons ivres! cria-t-il en poussant la
+porte.
 
 Personne ne se réveillait.
 
@@ -994,13 +1040,16 @@ Haguenau est pris, le général est mort.
 
 — Quel général? balbutia des Borgnes.
 
+— Douay ! Douay! Douay !
+
 Mais vaincu par le sommeil, des Borgnes
 retomba contre le mur.
 
 Le curé, les yeux humides, sa chemise plaquée
 sur le ventre, fit un effort pour rassembler ses idées
+éparses. —
 
-— Ne vous inquiétez pas, Montcharmin, Dieu
+Ne vous inquiétez pas, Montcharmin, Dieu
 protège la France!
 
 — Sûrement! fit énergiquement du Landier, qui,
@@ -1039,17 +1088,19 @@ pour faire place à son cheval: le maire ne se
 ù Montcharmin et Vivans chevauchèrent quelque
 
 temps ensemble entre des haies couvertes de
+rosée. —
 
-— À quelque chose malheur est bon! dit Montcharmin, interrompant le silence. Je prenais au
+À quelque chose malheur est bon! dit Montcharmin, interrompant le silence. Je prenais au
 
 cercle une culotte! Quand la nouvelle est arrivée,
 
 je n'avais pas trois points dans les doigts. Tu
 penses si j'ai lâché mes cartes.
 
-6 — Alors tout bien, répondit Jean.
+6 — Alors tout va bien, répondit Jean.
 
 : Montcharmin ne sentit pas l'ironie, Jean le lächa
+au premier chemin.
 
 Ni La fraîcheur et l'ombre, chassées des champs par
 
@@ -1066,7 +1117,8 @@ avait commencé la moisson. Mais la bataille perdue
 s'acharnait après lui. Les paysans s'arrétaient de
 couper le blé pour lui demander:
 — C'est vrai, monsieur Jean, nous avons été
-— n'est rien... Nous avons été surpris... Le
+battus —
+n'est rien... Nous avons été surpris... Le
 blé est lourd cette année?.….
 — Monsieur Jean, pour une année bonne, c'est
 une mauvaise année; mais pour une mauvaise;
@@ -1087,22 +1139,25 @@ branche de houx et revint à Vivans étendu sur les
 Jérôme et Jean Tharaud
 gerbes au rythme lent des bœufs. Des paysans, par
 groupes, bavardaient sur la route. Le soleil embrasait l'horizon, quelques éclairs sillonnaient le:
-ciel. Ce pays de rochers et de boïs semblait inexpu-
+ciel. Ce pays de rochers et de boïs semblait inexpugnable.
 La confiance rentrait en Jean comme le blé dans
 les granges; quand le char pénétra dans la cour,
 les premières gouttes de pluie commencèrent à
+tomber.
 L'orage n'éclata avec violence sur Vivans que.
 vers le milieu de la nuit. Jean, endormi d'un
 sommeil profond, n'entendit ni le bruit desbranches
 cassées, ni le mugissement de la rivière.
 Il passa la journée à surveiller le travail de ses À
+métayers.
 Dans l'après-midi, il entendit, sur la route, des
 roulements de tambour. Francillou s'avançait en À
 battant la caisse. Vivans et les paysans l'entourèrent. Il enfila ses baguettes dans son baudrier, tira
 de sa blouse un papier et ânonnant les syllabes:
 « Au nom de l'Empire français. » il lut la convocation qui appelait les réservistes des communes
-de Villefaignes, Bourgueil et Chamboreau, à l'ar-
-— Si, monsieur Jean, nous avons été battus.
+de Villefaignes, Bourgueil et Chamboreau, à l'armée.
+— Pas d'autres nouvelles ? —
+Si, monsieur Jean, nous avons été battus.
 — Oui, oui, je sais, à Wissembourg.
 
 — À Wissembourg, il y a trois jours; mais hier
@@ -1133,6 +1188,7 @@ derniers numéros du Conservateur ouverts près de
 ni rivière des charges de cuirassiers et de turcos, bon:
 ï dissant dans les houblonnières et les vignes, des
 44 assauts furieux contre des collines et des bois; une
+armée, cavaliers, fantassins, artilleurs, confondus,
 À fuyant pêle-mêle avec les canons, les voitures, les
 4 trains d'artillerie, dans la nuit, à travers champs,
 vers des maisons, derrière des murailles.
@@ -1143,7 +1199,9 @@ nables jours il n'attendait rien que l'approche du
 à ligne, remontait le sentier qui menait à Vivans,
 jetait un regard, en passant, dans la cuisine.
 — Plus-Petit est arrivé?
-1 — Pas encore, monsieur Jean.
+1
+Lite, —
+Pas encore, monsieur Jean.
 
 IL allait attendre le facteur à l'entrée de l'allée,
 s'asseyait sur une racine de châtaignier, regardant
@@ -1156,6 +1214,7 @@ Mapa surgissait au sommet de la côte, Jean
 
 se levait pour aller au-devant de lui; dès les premiers pas, le sentiment de sa ridicule infirmité:
 anéantissait ses projets de départ. Une armée n''acceptait pas un boiteux! Il s'arrêtait, attendait le
+facteur, immobile.
 
 Mapa n'apportait que des renseignements vagues:
 l'empereur et l'armée de Metz se retiraient derrière la Moselle. Les jours passaient, le Conservateur ne faisait prévoir aucune bataille. Jean cessa
@@ -1203,12 +1262,14 @@ avaient hâté l'hiver, ne descendait plus de sa
 chambre où les flammes du feu éteignaient les reflets
 du soleil sur les meubles.
 Jean déjeunait seul; il vit un jour entrer Montcharmin, le visage en sueur luisant de graisse et de
-— Eh bien! Jean, on ne te voit plus.
+sang. —
+Eh bien! Jean, on ne te voit plus.
 — Tu déjeunes avec moi?
-— Rien de nouveau?
+— Volontiers…. —
+Rien de nouveau?
 Montcharmin déboutonna le haut de sa veste, sur
 ‘son cou rouge et court.
-— Ah! mon pauvre ami, depuis que je ne t'ai
+— Ah! mon pauvre ami, depuis que je ne t'ai vu
 il s'en est passé de belles!
 — Oui, répondit Jean avec tristesse, il s'en est
 passé de belles.
@@ -1227,9 +1288,11 @@ mettre les rieurs de son côté. Mais Jean le sentait
 
 Jérôme et Jean Tharaud Vis
 4, humilié, furieux. Il lui servit une tranche de galan-
-— Fameux!... je mourais de faim... A propos,
+à tine —
+Fameux!... je mourais de faim... A propos, ça
 ne marche pas là-bas!
 — Qu'y a-til encore qui ne marche pas? demanda
+Jean, ironique.
 ne Montcharmin posa ses coudes sur la table.
 — La guerre! parbleu, la guerre! Tu es comme
 ce sauvage de du Landier, tu ne t'inquiètes de rien!
@@ -1247,7 +1310,7 @@ Montcharmin se garda de dire que les paysans (
 lui avaient crié, en ricanant
 — Soignez bien vos puces, monsieur de Mont-
 Jean, irrité d'entendre cet homme vigoureux, qui!
-aurait être à l'armée, parler de la guerre, s'informa de des Borgnes.
+aurait dû être à l'armée, parler de la guerre, s'informa de des Borgnes.
 — Il s'est foulé le pied avec sa manie de grimper À
 
 sur des échelles pour atteindre ses paperasses;
@@ -1265,8 +1328,10 @@ venir, des Borgnes s'avança vers eux à cloche-pied.
 
 Sa jambe heurta une chaïse, il retint un cri:
 
-— Assez mal, comme tu vois, mais notre pauvre
-noblesse plus mal encore... Vous avez des nouvelles de Pierre?
+— Comment va? demanda Vivans. —
+
+Assez mal, comme tu vois, mais notre pauvre
+noblesse va plus mal encore... Vous avez des nouvelles de Pierre?
 
 — Pas de lettres depuis quinze jours, ma mère
 ne sort plus de sa chambre.
@@ -1281,7 +1346,7 @@ Michel, tous derniers du nom... Ah! si nous avions
 gardé nos princes!
 
 — Mon cher, ce n'est pas le jour de récriminer.
-Vous avez les journaux? Vous savez ce qui se
+Vous avez lu les journaux? Vous savez ce qui se
 passe à Paris... Gambetta et ses amis préparent la
 
 Jérôme et Jean Tharaud
@@ -1291,18 +1356,20 @@ mains, ils n'attendent qu'une occasion pour proclamer la République.
 sont partis en chantant Marseillaise, à tue-tête.
 Un clairon dans la guérite du serre-frein…
 ) — La Marseillaise! interrompit des Borgnes en
+à faisant la moue; l'empereur a eu la faiblesse de la
 tolérer à l'armée.
-. — À l'armée, n'est rien! s'écria Vivans, mais
+. — À l'armée, ça n'est rien! s'écria Vivans, mais
 34 chez nous, dans nos campagnes, c'est la révolution.;
 ! Montcharmin se plaignit que ses métayers ne le
 saluaient plus.
 — L'autre jour il a fallu que j'enlève avec ma
 cravache le chapeau d'un paysan. Depuis que
 leurs fils sont à l'armée, ils se croient les maîtres
-— Ils n'ont peut-être pas tort, dit lentement;
+du pays. —
+Ils n'ont peut-être pas tort, dit lentement;
 Vivans; le pays est à ceux qui le défendent.;
 — Je te trouve bien démocrate, mon bon Jean.
-Ton grand-père aussi a voulu faire le patriote.
+Ton grand-père aussi a voulu faire le patriote. Ça
 9 n'a pas empêché ses métayers de brûler sa maison”
 4 et ils l'auraient rôti si un grand oncle à moi ne
 l'avait caché dans sa cave... Tu étais impérialiste, « te voilà républicain!
@@ -1377,10 +1444,15 @@ travail, repartait dans une autre ferme et ainsi
 jusqu'au soir. Sa mère l'attendait dans sa chambre
 Fast le Conservateur sur ses genoux. ne.
 
+— Rien?
+
+de — Rien.
+
 La métairie des Ages eut fini de battre la
 première. Jean faisait avec sa mère le compte des
 sacs qui leur revenait, quand ils entendirent dans
 la cuisine la voix de Mapa; des exclamations, des
+paroles confuses.
 
 Jean s'élança vers la porte.
 
@@ -1395,9 +1467,11 @@ tué. Elle entra dans la cuisine; sa lourde couronne
 de cheveux s'était renversée sur sa nuque.
 
 — L'empereur s'est rendu avec toute l'armée! lui
+cria Jean. —
 
-— Dieu soit loué! murmura-t-elle, en se laissant
+Dieu soit loué! murmura-t-elle, en se laissant
 tomber sur le banc; j'avais cru que votre frère était
+mort !
 
 Le lendemain était le 6 septembre, la foire la plus
 importante de l'année à Villefaignes. Par tradition
@@ -1412,9 +1486,15 @@ Jérôme et Jean Tharaud
 
 — Allez au bourg, lui dit sa mère, vous vous
 
+rendrez malade d'ennui.
+
+partit.
+
 À La route était déserte: tous les paysans des envi-
 
 à rons qui s'étaient rendus à la foire étaient arrivés
+
+au bourg depuis longtemps.
 
 de Ces déjeuners à Villefaignes, chez le maire ou le
 
@@ -1448,7 +1528,7 @@ lui ressemblaient par la race et par l'attachement
 à la terre, gentilshommes et paysans, restaient
 dévoués à l'empereur dans la détresse.
 Un empereur, un roi de France prisonnier, cela
-ne s'était pas depuis François Premier. Le souvenir de Pavie réveilla dans son âme de gentilhomme, volontairement ignorante de la différence
+ne s'était pas vu depuis François Premier. Le souvenir de Pavie réveilla dans son âme de gentilhomme, volontairement ignorante de la différence
 des temps, dans la loyauté de la France qui n'abandonnait pas ses rois parce qu'ils étaient vaincus,
 une confiance qu'affermissait la vigoureuse allure
 de sa jument et la vue des hautes meules de paille
@@ -1460,7 +1540,7 @@ gardait des enfants.
 
 - Rien n'avait bougé depuis des siècles dans ce
 village. Il devait être tel, à peu près, pendant la
-guerre de Cent Ans: il avait les Anglais. Les
+guerre de Cent Ans: il avait vu les Anglais. Les
 
 . Prussiens pouvaient s'emparer de Paris; ils ne
 changeraient pas l'âme des gens qui habitaient ces
@@ -1481,22 +1561,31 @@ Jérôme et Jean Tharaud
 
 La bouche pleine, il lui cria:
 
+— Arrive ! arrive!
+
 Le corridor était plein de rires, de voix, du bruit
 des assiettes remuées.
 
 — Bonj our Vivans! crièrent les convives.
 
+— Bonjour, bonjour.
+
 Jean fit le tour de la table serrant les mains à la
+ronde.
 
 Quand il arriva à des Borgnes:
 
-— Comment ta jambe, Simon?
+— Comment va ta jambe, Simon?
 
-) Les convives éclatèrent de rire.
+— Je te remercie, citoyen ! )
+
+Les convives éclatèrent de rire.
 
 Jean haussa les épaules,
 
 ; — Tes plaisanteries sont stupides.
+
+— Comment stupides !... À partir d'aujourd'hui
 
 nous sommes tous citoyens.
 
@@ -1506,10 +1595,13 @@ classes, plus de Messieurs!
 — Je parie qu'il ne sait rien? cria Dagoury.
 — Ah ça! vous m'embêtez avec vos farces!
 : — La Ré-é-publique est proclamée! bafouilla du
+Landier.
 
 De sa place, chacun, en mangeant, jeta des lambeaux de nouvelles: L'empire renversé, la chambre
 envahie par le peuple des faubourgs, l'impératrice
 disparue, Gambetta et ses amis maîtres de Paris.
+
+Vivans demeurait stupide.
 
 La république c'était la ruine achevée du pays, le
 résultat terrible des défaites, la catastrophe plus
@@ -1524,7 +1616,8 @@ satisfait, tout cela était prévu: L'empire c'était
 déjà la révolution.
 — C'était le seul gouvernement qui pût défendre
 ce que vous aimez: La religion, la famille, la
-— Vous avez raison, Jean, fit le curé; ces événements sont regrettables… Asseyez-vous, le rôti froid
+propriété. —
+Vous avez raison, Jean, fit le curé; ces événements sont regrettables… Asseyez-vous, le rôti froid
 ne vaut rien.
 Jean se mit à table entre le curé et du Landier,
 inattentif à l'inquiétude de Dagoury se demandant
@@ -1532,8 +1625,10 @@ s'il était toujours maire; à la stratégie de des
 Borgnes qui redressait au bout de la table les plans
 de campagne des armées; aux soucis de du Landier
 s'informant si la république serait dure aux bracon-!
+niers.
 Le curé se pencha à l'oreille de Jean et lui expliqua
 comment Montcharmin s'était « remis » avec sa
+servante.
 
 Jérôme et Jean Tharaud
 
@@ -1559,6 +1654,7 @@ place une nouvelle qui troublait le monde. Les gens
 ne semblaient pas plus émus que leurs bêtes. Il
 s'assit près du cimetière, à l'endroit où se tenait le
 marché aux fagots. C'était le point le plus élevé du
+bourg.
 
 On apercevait au loin dans les arbres la façade de
 Vivans; des fumées montaient au-dessus des toits
@@ -1568,6 +1664,7 @@ Jean imagina Paris, la descente des faubourgs,
 les rues parcourues par des foules chantant la
 Marseillaise, les discussions passionnées dans les
 cafés, sur les places; les mairies envahies, les
+Tuileries désertes…
 
 Que devient Pierre?.. Mort ou prisonnier?
 Il se représenta sur des routes pareilles à celle
@@ -1605,12 +1702,15 @@ bruissante de ces idées qui troublaïent son esprit, il
 descendit la rue du bourg. A la fenêtre de l'auberge
 du Pin du Landier l'appela:
 
+— Vivans!
+
 L'auberge était pleine de paysans, qui criaient,
 hurlaient, chantaient. Montcharmin, des Borgnes
 et du Landier jouaient aux cartes.
 
-— Si tu avais été une minute plus tôt, tu
+— Si tu avais été là une minute plus tôt, tu
 les aurais entendus brailler Marseillaise, dit
+Montcharmin.
 
 Jean s'écria furieux:
 
@@ -1645,7 +1745,8 @@ Des Borgnes le tira par sa veste: A
 Personne ne répondait à son défi. Il continua:.
 — Nous ne serons pas en République tant que;
 l'empereur sera vivant. Nous n'obéirons pas à ces:
-- — Vive la République! brailla au fond du cabaret
+bandits - —
+Vive la République! brailla au fond du cabaret
 la même voix.
 — Fais-toi voir! cria Vivans. À
 Un gaillard vigoureux se leva dans un angle de
@@ -1655,9 +1756,11 @@ paysan, leva la main sur lui, mais avant qu'il l'eût:
 souffleté, d'un coup de bâton le paysan lui brisa le Es
 poignet et, d'un autre coup sur la tête, il l'étourdit.
 Vivans chancela, des lumières s'allumèrent dans ses
-— Vive l'empereur! a
+yeux : Il cria : ; —
+Vive l'empereur! a
 
 Qui pourra dire ce qui se passa dans ces cervelles
+sombres?
 
 Jérôme et Jean Tharaud
 Tous ces gens rassemblés dans l'auberge avaient
@@ -1671,6 +1774,7 @@ Il les avait trompés. IL sembla aux imaginations
 troublées que c'était lui qui avait déclaré la guerre.
 Peut-être ne furent-ils pas plus coupables qu'une
 grêle qui couche une moisson, qu'un orage qui renverse un arbre, qu'un sanglier qui ravage un
+champ...
 Les paysans assommèrent monsieur de Vivans.
 Devant cette fureur soudaine, ses amis, sentant
 que la tempête allait se déchaîner sur eux, avaient
@@ -1684,16 +1788,22 @@ avait rêvé deux heures. On le jeta sur les fagots….
 Personne ne sut jamais qui mit le feu au bûcher,
 mais dès que les premières flammes montèrent, les
 
+paysans épouvantés coururent à leurs bœufs, à leurs
+
 ânes, à leurs chevaux et sur toutes les routes ce fut,;
 dans le soir, une fuite éperdue de gens qui n'osaient
+regarder derrière eux.
 Madame de Vivans, inquiète de ne pas voir
 revenir Jean, aperçut de la fenêtre de sa chambre
 une lueur rouge dans la direction de Villefaignes.
 Elle fut rassurée.
-— Il y a là-bas un incendie, pensa-t-elle, Jean
+— Il y a eu là-bas un incendie, pensa-t-elle, Jean
 sera resté pour l'éteindre.
 Et sa pensée s'en alla vers son autre fils, vers
 l'armée en déroute, l'empereur prisonnier et la
+France perdue.
+
+USERS FANS
 
 Fini d'imprimer trois mille exemplaires de ce ‘25788
 dix-neuvième cahier le samedi 16 juillet 1904 Sn.
@@ -1727,7 +1837,8 @@ l'a prix net de 10 Fran
 bonne, rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions men_ suelles régulières et par des souscriptions extraordid naires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
-; Nos Cahiers paraissent par séries; une série paraît
+demeurent libres. ;
+Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonne-
 ! ment se prend pour une série.
@@ -1742,9 +1853,12 @@ l'abonnement recommandé est de vingt-cinq francs
 pour la série; tous les cahiers de l'abonnement recommandé sont empaquetés à part et recommandés à la
 poste; la recommandation postale, comportant une
 transmission de signature, garantit le destinataire
+contre certains abus.
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
 : l'achèvement de cette série; ainsi du premier juillet au
+
+à ATEN CRUE
 
 31 décembre 1903 on pouvait avoir pour vingt francs
 les vingt-deux cahiers de la quatrième série complète.
@@ -1752,6 +1866,7 @@ A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi depuis le premier
 É janvier 1904 la quatrième série se vend trente-cinq
+francs.
 M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous
 les jours de la semaine, le dimanche excepté, — de huit

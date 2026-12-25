@@ -5,7 +5,7 @@ lang: fr
 title: "Études socialistes"
 author: jean-jaures
 isAvertissement: false
-wordCount: 71346
+wordCount: 69904
 ocrSource: "fr.wikisource.org — Études socialistes (Cahiers de la Quinzaine, 1901), texte entier 2026-05-25"
 ---
 Jean Jaurès, préface de Charles Péguy
@@ -97,7 +97,8 @@ ennemis qui voudront. La raison ne veut aucune Église.
 Il ne peut pas, il ne doit pas y avoir une Église de la
 raison. Les pratiques cérémonielles, cultuelles et rituelles sont totalement étrangères à l’honnêteté de la raison. Les pratiques surhumaines, religieuses, infernales ou divines, inhumaines, sont totalement étrangères à l’humanité de la raison. La raison est honnête homme. Il n’y a pas un clergé de la raison. Nous n’avons pas renoncé, nous n’avons pas dénoncé les religions d’hier pour annoncer la religion de demain, pour prêcher quelque religion nouvelle. Nous sommes irréligieux de toutes les religions. Nous sommes athées de tous les dieux. Dans le douloureux débat de la raison et de la foi nous n’avons pas laissé la foi pour la foi dans la raison, mais pour la raison de la raison. La raison n’admet ni prophéties ni déclamations ni proclamations, — ni dogmes ni décrets des conciles ni brefs des papes. Et c’est tromper lamentablement le peuple perpétuel que de lui présenter les vérités de la raison sur le même ton et comme on lui annonçait les vérités prétendues révélées.
 
-La raison ne procède pas de l’autorité parlementaire. Elle ne tient ni de ces longues assemblées, que nous nommons parlements, ni de ces assemblées courtes, que nous nommons congrès. La raison n’a ni président, ni assesseurs, ni secrétaire, ni aucun bureau. Elle manque souvent de sténographes. Elle n’a pas toujours un procès-verbal, un compte rendu. Elle ne constitue aucun comité directeur. Elle ne procède pas par votation. Elle n’est pas soumise à la loi de majorité. Elle n’est pas proportionnelle au nombre. Beaucoup peuvent se tromper. Il se peut qu’un seul ait raison. Même il se peut que pas un n’ait raison. La raison ne varie pas avec le nombre. Elle ne flatte pas plus les foules qu’elle ne flattait les grands. Elle ne flatte pas plus les peuples qu’elle ne flattait les rois. Elle ne flatte pas plus les démocraties qu’elle ne flattait les monarchies ou les oligarchies. Nous savons qu’il y a dans le passé de longs temps et de vastes régions où la raison ne résidait qu’en des minorités, en des unités. Même il y a des nations où la raison ne résidait pas. Elle peut s’absenter aujourd’hui encore.
+La raison ne procède pas de l’autorité parlementaire. Elle ne tient ni de ces longues assemblées, que nous nommons parlements, ni de ces assemblées courtes, que nous nommons congrès. La raison n’a ni président, ni assesseurs, ni secrétaire, ni aucun bureau. Elle manque souvent de sténographes. Elle n’a pas toujours un procès-verbal, un compte rendu. Elle ne constitue aucun comité directeur. Elle ne procède pas par votation. Elle n’est pas soumise à la loi de majorité. Elle n’est pas proportionnelle au nombre. Beaucoup peuvent se tromper. Il se peut qu’un seul ait raison. Même il se peut que pas un n’ait raison. La raison ne varie pas avec le nombre. Elle ne flatte pas plus les foules qu’elle ne flattait les grands. Elle ne flatte pas plus les peuples qu’elle ne flattait les rois. Elle ne flatte pas plus les démocraties qu’elle ne flattait les monarchies ou les oligarchies. Nous savons qu’il y a eu dans le passé de longs temps et de vastes régions où la raison ne résidait qu’en des minorités, en des unités. Même il y a eu
+des nations où la raison ne résidait pas. Elle peut s’absenter aujourd’hui encore.
 
 La raison ne procède pas de l’autorité démagogique. Ameuter les masses, lancer les foules est un exercice d’autorité non moins étranger à la raison que d’amasser quelque majorité, de lancer quelque régiment. Nous sommes aujourd’hui sous le gouvernement de la démagogie beaucoup plus que sous le gouvernement de la démocratie. Les tribuns, les avocats et les journalistes nous gouvernent lourdement. Libre de la monarchie, de l’oligarchie et de la démocratie, gouvernements réguliers, la raison est libre aussi de la démagogie, gouvernement de fait. Elle n’est pas plus soumise aux nouveaux courtisans qu’elle n’était soumise aux anciens. Ni les manifestations de la rue ni les manifestations des meetings ne valent au regard de la raison. La raison ne monte sur aucuns tréteaux. Les mouvements des masses ne pèsent pas plus que les révolutions de palais. Le peuple abusé ne peut pas faire que la raison ne soit pas la raison, et que la déraison devienne la raison. La foule abusée ne peut pas plus que ne pouvait le monarque abusé. Le peuple n’est pas souverain de la raison.
 
@@ -105,13 +106,13 @@ La raison ne procède pas de l’autorité manuelle. Autant il est vrai que la r
 
 Dans la société présente, où le jeu de la spécialisation s’est outré automatiquement, les fonctions intellectuelles et les fonctions manuelles ne sont presque jamais attribuées aux mêmes ouvriers; les ouvriers intellectuels délaissent presque tout le travail des mains; les ouvriers manuels délaissent presque tout travail de l’esprit, presque tout exercice de la raison. Dans la cité harmonieuse, dont nous préparons la naissance et la vie, les fonctions intellectuelles et les fonctions manuelles se partageront harmonieusement les mêmes hommes. Et la relation de l’intellectuel au manuel, au lieu de s’établir péniblement d’un individu à l’autre, s’établira librement au cœur du même homme. Le problème sera transposé. Car nous n’avons jamais dit que nous supprimerions les problèmes humains. Nous voulons seulement, et nous espérons les transporter du terrain bourgeois, où ils ne peuvent recevoir que des solutions ingrates, sur le terrain humain, libre enfin des servitudes économiques. Nous laissons les miracles aux praticiens des anciennes et des nouvelles Églises. Nous ne promettons pas un Paradis. Nous préparons une humanité libérée.
 
-Les chefs audacieux et les foules blasées, les meneurs menés, les candidats et les électeurs trouveront sans doute que ce programme est insuffisant. Mais nous savons par l’histoire de l’humanité, par l’histoire des sciences, des arts, de la philosophie, qu’un changement de plan est un événement, une opération considérable. Dans tous les genres de travail deux progrès sont ouverts. On peut d’abord avancer par évolution en continuant dans le même sens. Mais il vient presque toujours un moment où le travailleur a l’impression que le sens est épuisé: aucune application, aucune insistance ne peut plus tirer du réel ce que le réel n’a plus dans le sens commencé. Des vies entières consommées dans un travail ingrat ne rendraient plus ce qu’elles coûteraient. Alors intervient la révolution. d’ailleurs, attaqué d’ailleurs, le réel recommence brusquement à couler à pleins bords. Et pourtant le réel est le même qu’il était. Mais il n’est plus du même regard, il n’est plus le même, il n’est plus connu le même. C’est ainsi que nous sommes révolutionnaires. Nous voulons que la même humanité se donne la liberté nouvelle.
+Les chefs audacieux et les foules blasées, les meneurs menés, les candidats et les électeurs trouveront sans doute que ce programme est insuffisant. Mais nous savons par l’histoire de l’humanité, par l’histoire des sciences, des arts, de la philosophie, qu’un changement de plan est un événement, une opération considérable. Dans tous les genres de travail deux progrès sont ouverts. On peut d’abord avancer par évolution en continuant dans le même sens. Mais il vient presque toujours un moment où le travailleur a l’impression que le sens est épuisé: aucune application, aucune insistance ne peut plus tirer du réel ce que le réel n’a plus dans le sens commencé. Des vies entières consommées dans un travail ingrat ne rendraient plus ce qu’elles coûteraient. Alors intervient la révolution. Vu d’ailleurs, attaqué d’ailleurs, le réel recommence brusquement à couler à pleins bords. Et pourtant le réel est le même qu’il était. Mais il n’est plus vu du même regard, il n’est plus le même, il n’est plus connu le même. C’est ainsi que nous sommes révolutionnaires. Nous voulons que la même humanité se donne la liberté nouvelle.
 
 Nous ne méprisons pas les humanités passées, nous n’avons ni cet orgueil, ni cette vanité, ni cette insolence, ni cette imbécillité, cette faiblesse. Nous ne méprisons pas ce qu’a d’humain l’humanité présente. Au contraire nous voulons conserver ce qu’avaient d’humain les anciennes humanités. Nous voulons sauver ce qu’a d’humain l’humanité présente. Nous évitons surtout de faire à l’humanité présente la plus grave injure, qui est de la vouloir dresser. Nous n’avons pas la présomption d’imaginer, d’inventer, de fabriquer une humanité nouvelle. Nous n’avons ni plan ni devis. Nous voulons libérer l’humanité des servitudes économiques. Libérée, libre, l’humanité vivra librement. Libre de nous et de tous ceux qui l’auront libérée. Ce serait commettre la prévarication maxima, le détournement le plus grave que d’utiliser la libération pour asservir les libérés sous la mentalité des libérateurs. Ce serait tendre à l’humanité comme un guet-apens universel que de lui présenter la libération pour l’attirer dans une philosophie, quand même cette philosophie serait étiquetée philosophie de la raison.
 
 Attacher au socialisme un système, lier au socialisme, fût-ce au nom de la raison, un système de science, ou d’art, ou de philosophie, c’est littéralement commettre un abus de confiance envers l’humanité. Attirer l’humanité vers sa libération pour la précipiter dans un système, c’est commettre au nom de la raison la malversation que l’Église a commise au nom de la foi. C’est vendre à l’humanité ce que nous devons lui donner. C’est vendre un objet que nous ne devons pas laisser tomber dans le commerce économique. Par une libération c’est introduire à un asservissement. Disons plus: vendre à l’humanité sa libération économique pour l’établissement d’un système, ce n’est pas seulement tromper et voler l’humanité, ce n’est pas seulement trahir l’humanité, ce n’est pas seulement vendre l’invendable, ce n’est pas seulement laïciser la malversation de l’Église, recommencer en laïque la prévarication de l’Église, qui vend aux pauvres le pain pour le billet de confession, pour la respectable prière et pour la sainte communion, c’est commettre le crime le plus grave pour un socialiste: c’est monnayer à son avantage la servitude économique même.
 
-Attacher au socialisme libérateur une augmentation de système pour que passe avec n’est pas seulement une opération inélégante, laide, muffle, de mauvais ton, de mauvaise tenue, de mauvaise culture, de mauvais goût, de mauvaise allure; ce n’est pas seulement une opération immorale, injuste, perverse, inverse, et de mauvaise administration; c’est une opération proprement, particulièrement contraire au socialisme. L’idéalisme ou le matérialisme, l’idéaliste ou le matérialiste, le déterministe ou le libéraliste qui feraient du socialisme avec l’arrière-pensée plus ou moins confuse que leur système en soit avantagé ne joueraient pas seulement un jeu laidement déloyal, mais leur jeu serait un perpétuel reniement du socialisme; ils ne joueraient pas seulement faux, ils joueraient bourgeois. Utilisant à leurs fins intéressées le désir, le besoin, la passion de libération économique, ils utiliseraient en effet, au second degré, l’asservissement précédent, la servitude même à laquelle on veut échapper. Ils n’exerceraient pas seulement un chantage, mais ils exerceraient précisément le chantage économique, vice propre de la société bourgeoise, du régime bourgeois.
+Attacher au socialisme libérateur une augmentation de système pour que ça passe avec n’est pas seulement une opération inélégante, laide, muffle, de mauvais ton, de mauvaise tenue, de mauvaise culture, de mauvais goût, de mauvaise allure; ce n’est pas seulement une opération immorale, injuste, perverse, inverse, et de mauvaise administration; c’est une opération proprement, particulièrement contraire au socialisme. L’idéalisme ou le matérialisme, l’idéaliste ou le matérialiste, le déterministe ou le libéraliste qui feraient du socialisme avec l’arrière-pensée plus ou moins confuse que leur système en soit avantagé ne joueraient pas seulement un jeu laidement déloyal, mais leur jeu serait un perpétuel reniement du socialisme; ils ne joueraient pas seulement faux, ils joueraient bourgeois. Utilisant à leurs fins intéressées le désir, le besoin, la passion de libération économique, ils utiliseraient en effet, au second degré, l’asservissement précédent, la servitude même à laquelle on veut échapper. Ils n’exerceraient pas seulement un chantage, mais ils exerceraient précisément le chantage économique, vice propre de la société bourgeoise, du régime bourgeois.
 
 Nous n’avons pas plus à vendre la terre que les chrétiens n’avaient à vendre le ciel. Nous n’avons pas à laïciser les marchandages des clercs. Bien loin que le socialisme repose officiellement sur un système d’art ou de science ou de philosophie, loin qu’il tende à l’établissement, à la glorification d’un système, loin qu’il soit matérialiste ou idéaliste, athéiste ou théiste, au contraire le socialisme est ce qui laissera l’humanité libérée libre enfin de travailler, d’étudier, de penser librement. C’est l’effet d’une singulière inintelligence que de s’imaginer que la révolution sociale serait une conclusion, une fermeture de l’humanité dans la fade béatitude des quiétudes mortes. C’est l’effet d’une ambition naïve et mauvaise, idiote et sournoise que de vouloir clore l’humanité par la révolution sociale. Faire un cloître de l’humanité serait l’effet de la plus redoutable survivance religieuse. Loin que le socialisme soit définitif, il est préliminaire, préalable, nécessaire, indispensable mais non suffisant. Il est avant le seuil. Il n’est pas la fin de l’humanité, il n’en est pas même le commencement. Il est, selon nous, avant le commencement. Avant le commencement sera le Verbe.
 
@@ -121,7 +122,7 @@ Réciproquement c’est trahir la raison, comme on trahissait le socialisme, que
 
 C’est trahir la raison et c’est trahir le peuple que de vouloir établir sur le peuple un gouvernement, un commandement, une autorité de la raison. Mais c’est trahir aussi la raison et c’est trahir aussi le peuple que de vouloir établir sur la raison, par la démagogie ou par la pédagogie, un gouvernement, un commandement, une autorité des ouvriers manuels. Entendons-nous: les ouvriers manuels, parce qu’ils sont des hommes, et qu’ils ont leur part de la raison commune, ont le droit et le devoir de penser dans la mesure de leur compétence. Mais c’est un des modes les plus dangereux de la démagogie que de masquer au peuple ses incompétences inévitables, provisoires, mais provisoirement inévitables. Dénoncer au peuple des ouvriers manuels un ouvrage de philosophie parce qu’il se vend sept cinquante chez Alcan, dénoncer au peuple un ouvrage de métaphysique parce qu’il y a quinze fois le mot Dieu à la page 28 et quatre-vingt-douze fois le mot Dieu à la page 31, dénoncer au peuple cet ouvrage comme entaché de cléricalisme, je dis que c’est du jésuitisme, et je dis que c’est de l’Inquisition.
 
-C’est du jésuitisme et c’est de la duplicité, car le journal a deux clientèles, deux régions. Si le journal n’était que par des intellectuels, une inculpation de cléricalisme intentée à une thèse de philosophie, — échafaudée sur ce que le mot Dieu y paraît, ne serait pas dangereuse, parce que le lecteur, avisé, y reconnaîtrait un amusement. Un amusement d’un goût douteux, assez pervers, mais un amusement enfin. Si le journal n’était que par des ouvriers manuels, si l’auteur de l’accusation était lui-même un manuel, cette accusation serait dangereuse, mais elle serait sincère. Ce qui fait la duplicité, c’est qu’un auteur intellectuel délibérément jette cette accusation devant un double public. L’auteur, intellectuel, sait ce que c’est que la métaphysique et la théodicée. L’auteur ne peut pas croire que son accusation existe. Et parce qu’il a du talent l’accusation insidieuse est énoncée en termes attentivement violents. Les intellectuels verront bien que c’est une bonne blague et ne mépriseront pas le journaliste comme ignorant. Les ouvriers manuels prendront pour argent comptant. La réputation littéraire sera sauve auprès des premiers, la réputation morale sera sauve auprès des seconds.
+C’est du jésuitisme et c’est de la duplicité, car le journal a deux clientèles, deux régions. Si le journal n’était que par des intellectuels, une inculpation de cléricalisme intentée à une thèse de philosophie, — échafaudée sur ce que le mot Dieu y paraît, ne serait pas dangereuse, parce que le lecteur, avisé, y reconnaîtrait un amusement. Un amusement d’un goût douteux, assez pervers, mais un amusement enfin. Si le journal n’était lu que par des ouvriers manuels, si l’auteur de l’accusation était lui-même un manuel, cette accusation serait dangereuse, mais elle serait sincère. Ce qui fait la duplicité, c’est qu’un auteur intellectuel délibérément jette cette accusation devant un double public. L’auteur, intellectuel, sait ce que c’est que la métaphysique et la théodicée. L’auteur ne peut pas croire que son accusation existe. Et parce qu’il a du talent l’accusation insidieuse est énoncée en termes attentivement violents. Les intellectuels verront bien que c’est une bonne blague et ne mépriseront pas le journaliste comme ignorant. Les ouvriers manuels prendront pour argent comptant. La réputation littéraire sera sauve auprès des premiers, la réputation morale sera sauve auprès des seconds.
 
 Je ne crois pas que rien soit aussi dangereux pour le peuple et pour la raison que ces malentendus à double malentente. M. le marquis de Rochefort y excellait. Il savait admirablement inventer la calomnie qui ferait sourire les gens d’esprit et qui soulèverait l’émotion du peuple. Faire la calomnie assez grosse pour que sa grosseur même avertisse les gens avertis qu’on est averti soi-même; et utiliser cette même grosseur pour soulever une grosse émotion du peuple: c’est à ce double jeu que M. de Rochefort était un joueur que l’on croyait inimitable. De toutes les solutions que l’on peut imaginer au problème intellectuel-manuel, celle-ci est la plus injurieuse à la fois pour les intellectuels et pour les manuels, car elle suppose que les intellectuels sont si sensibles aux plaisirs douteux d’un amusement pervers qu’ils en oublient les plus simples éléments de la moralité commune, et elle suppose que les ouvriers manuels sont si empressés d’indignation grossière qu’ils ne se renseignent jamais sur le bien fondé, sur la vérité, sur la justice des réquisitoires que des procureurs de complaisance, que des avocats-généraux de journalisme leur jettent.
 
@@ -129,31 +130,36 @@ Ce n’est pas cette solution injurieuse, douteuse, double, que nous acceptons. 
 
 Exactement comme on n’admet pas l’autorité professionnelle de l’ouvrier manuel sur l’ouvrier manuel dans des corps de métier différents, exactement ainsi on ne doit admettre aucune autorité professionnelle de l’ouvrier manuel sur l’ouvrier intellectuel. Comme les boulangers sont ignorants de la bâtisse et les moissonneurs de la taille et du tissage, exactement ainsi les boulangers et les maçons, les moissonneurs et les tisseurs, comme tels, sont ignorants de la théodicée. On peut la leur enseigner, s’il y a des raisons pour qu’on la leur enseigne. On peut ne pas la leur enseigner, s’il y a des empêchements ou des raisons contraires. Mais c’est les flatter bassement que de leur dénoncer par des accusations politiques un travail où ils n’ont pas encore acquis la compétence. Déclarons-le hautement: un professeur de philosophie peut et doit faire de la théodicée quand et comme la raison le demande. Et il n’est responsable et comptable de sa théodicée que devant la raison, devant la raison raisonnante, devant la raison en travail, devant la raison critique.
 
-Ne fondons pas, ne laissons pas fonder une religion de la raison. Nous avons renoncé une religion qui nous commandait de faire maigre le vendredi saint; ne fondons pas une religion qui nous forcerait à faire gras ce même jour. Nous avons renoncé une religion qui nous commandait de croire en un Dieu personnel, en trois personnes, souverainement bon, souverainement aimable, tout-puissant, créateur du ciel et de la terre, et souverain seigneur de toutes choses; ne fondons pas une religion qui nous interdirait de prononcer même un nom dont le moins que l’on puisse dire est qu’il a quelque fortune dans l’histoire de l’humanité. La raison ne procède pas de l’autorité presbytérale. Une religion de la raison cumulerait tous les vices religieux avec tous les envers des vertus rationnelles. Ce serait un cumul rare, singulier, culminant, unique de vices communément inconciliables, habituellement séparés, logiquement contradictoires. Ce serait comme une gageure de cumulation. Un catéchisme est insupportable. Mais un catéchisme de la raison tiendrait en ses pages la plus effroyable tyrannie. À la fois parodie et texte.
+Ne fondons pas, ne laissons pas fonder une religion de la raison. Nous avons renoncé une religion qui nous commandait de faire maigre le vendredi saint; ne fondons pas une religion qui nous forcerait à faire gras ce même jour. Nous avons renoncé une religion qui nous commandait de croire en un Dieu personnel, en trois personnes, souverainement bon, souverainement aimable, tout-puissant, créateur du ciel et de la terre, et souverain seigneur de toutes choses; ne fondons pas une religion qui nous interdirait de prononcer même un nom dont le moins que l’on puisse dire est qu’il a eu
+quelque fortune dans l’histoire de l’humanité. La raison ne procède pas de l’autorité presbytérale. Une religion de la raison cumulerait tous les vices religieux avec tous les envers des vertus rationnelles. Ce serait un cumul rare, singulier, culminant, unique de vices communément inconciliables, habituellement séparés, logiquement contradictoires. Ce serait comme une gageure de cumulation. Un catéchisme est insupportable. Mais un catéchisme de la raison tiendrait en ses pages la plus effroyable tyrannie. À la fois parodie et texte.
 
 La raison ne procède pas plus des autorités officieuses que des autorités officielles. Ni le publiciste, ni le journaliste, ni le tribun, ni l’orateur, ni le conférencier ne sont aujourd’hui de simples citoyens. Le journaliste qui a trente ou cinquante ou quatre-vingts milliers de lecteurs, le conférencier qui a régulièrement douze ou quinze cents spectateurs exercent en effet, comme le ministre, comme le député, une autorité gouvernementale. On conduit aujourd’hui les lecteurs comme on n’a pas cessé de conduire les électeurs. La presse constitue un quatrième pouvoir. Beaucoup de journalistes, qui blâment avec raison la faiblesse des mœurs parlementaires, feraient bien de se retourner sur soi-même et de considérer que les salles de rédaction se tiennent comme les Parlements. Il y a au moins autant de démagogie parlementaire dans les journaux que dans les assemblées. Il se dépense autant d’autorité dans un comité de rédaction que dans un conseil des ministres; et autant de faiblesse démagogique. Les journalistes écrivent comme les députés parlent. Un rédacteur en chef est un président du conseil, aussi autoritaire, aussi faible. Il y a moins de libéraux parmi les journalistes que parmi les sénateurs.
 
-C’est le jeu ordinaire des journalistes que d’ameuter toutes les libertés, toutes les licences, toutes les révoltes, et en effet toutes les autorités, le plus souvent contradictoires, contre les autorités gouvernementales officielles. — Nous simples citoyens, vont-ils répétant. Ils veulent ainsi cumuler tous les privilèges de l’autorité avec tous les droits de la liberté. Mais le véritable libertaire sait apercevoir l’autorité partout où elle sévit; et nulle part elle n’est aussi dangereuse que où elle revêt les aspects de la liberté. Le véritable libertaire sait qu’il y a vraiment un gouvernement des journaux et des meetings, une autorité des journalistes et des orateurs populaires comme il y a un gouvernement des bureaux et des assemblées, une autorité des ministres et des orateurs parlementaires. Le véritable libertaire se gare des gouvernements officieux autant que des gouvernements officiels. Car la popularité aussi est une forme de gouvernement, et non des moins dangereuses. La raison ne se fait pas de clientèle. Un journaliste qui joue avec les ministères et qui arguë du simple citoyen n’est pas recevable. Cela aussi est double, et cela est trop commode.
+C’est le jeu ordinaire des journalistes que d’ameuter toutes les libertés, toutes les licences, toutes les révoltes, et en effet toutes les autorités, le plus souvent contradictoires, contre les autorités gouvernementales officielles. — Nous simples citoyens, vont-ils répétant. Ils veulent ainsi cumuler tous les privilèges de l’autorité avec tous les droits de la liberté. Mais le véritable libertaire sait apercevoir l’autorité partout où elle sévit; et nulle part elle n’est aussi dangereuse que là où elle revêt les aspects de la liberté. Le véritable libertaire sait qu’il y a vraiment un gouvernement des journaux et des meetings, une autorité des journalistes et des orateurs populaires comme il y a un gouvernement des bureaux et des assemblées, une autorité des ministres et des orateurs parlementaires. Le véritable libertaire se gare des gouvernements officieux autant que des gouvernements officiels. Car la popularité aussi est une forme de gouvernement, et non des moins dangereuses. La raison ne se fait pas de clientèle. Un journaliste qui joue avec les ministères et qui arguë du simple citoyen n’est pas recevable. Cela aussi est double, et cela est trop commode.
 
 Quand un journaliste exerce dans son domaine un gouvernement de fait, quand il a une armée de lecteurs fidèles, quand il entraîne ces lecteurs par la véhémence, l’audace, l’ascendant, moyens militaires, par le talent, moyen vulgaire, par le mensonge, moyen politique, et ainsi quand le journaliste est devenu vraiment une puissance dans l’État, quand il a des lecteurs exactement comme un député a des électeurs, quand un journaliste a une circonscription lectorale, souvent beaucoup plus vaste et beaucoup plus solide, il ne peut pas venir ensuite nous jouer le double jeu; il ne peut pas venir pleurnicher. Dans la grande bataille des puissances de ce monde, il ne peut pas porter des coups redoutables au nom de sa puissance et quand les puissances contraires lui rendent ses coups, dans le même temps il ne peut pas se réclamer du simple citoyen. Qui renonce à la raison pour l’offensive ne peut se réclamer de la raison pour la défensive. Il y aurait déloyauté insupportable, et encore duplicité.
 
 La raison ne procède pas de la terreur, qui est la forme aiguë de la force. La raison ne procède pas de la suspicion, qui est la forme sournoise de la terreur. Le régime de la terreur, que ce soit de la terreur gouvernementale ou de la terreur populaire non moins gouvernementale, quand même ce régime dresserait des autels à la raison, et surtout si ce régime dressait des autels à la raison, n’est pas un régime de la raison. Le régime des suspects, où l’exercice de la force exercée est mystérieusement agrandi par la peur de la force exerçable, quand même les suspects seraient les ennemis de la raison, et surtout si les suspects étaient les ennemis de la raison, le régime des suspects est le plus contraire à la raison. Mais il n’y a pas seulement à redouter pour la raison un régime officiel des suspects, agrandissant quelque terreur officielle. Plus redoutable encore, plus odieux, plus ennemi de la raison, plus haïssable un régime officieux des suspects, comme celui auquel nous soumet le gouvernement de la presse. Ni les dénonciations calomnieuses, ni les allégations sans preuves ne sont de la raison. La raison n’est pas policière. Elle n’est pas plus policière de presse que policière d’État.
 
-La raison ne procède pas même de cette popularité plus fine et plus aérée qui s’obtient dans les régions de culture. Ni les décorations d’État, ni les distinctions corporatives, ni les cooptations, ni les grades professionnels, ni les académies, ni les fêtes scientifiques, ni les cinquantenaires, ni les centenaires, ni les statues, ni les bustes, ni les noms inscrits aux plaques des rues, ni les banquets, quand même on les nommerait dîners, ni la renommée, ni la gloire ne sont proprement de la raison. Tout cela suppose quelque émulation. la raison ne procède pas par l’émulation. Tout cela suppose une application aux travaux de la raison de grandeurs qui ne sont pas du même ordre. La raison n’admet pas la rivalité, mais la seule collaboration, la coopération. Toute idée de récompenses ou de punitions, de sanctions, fussent-elles élégantes, spirituelles et psychologiques, est étrangère à la raison. Dans les sciences mêmes il est souvent difficile de proportionner les cérémonies aux travaux dont elles sont la consécration. Dans les lettres, dans les arts et dans la philosophie, cela est littéralement impossible. Au contraire les œuvres les plus fortes sont aussi les plus inattendues, les moins entourées, ou les plus enviées. Enfin les cérémonies laïques ressemblent toujours à des cérémonies religieuses.
+La raison ne procède pas même de cette popularité plus fine et plus aérée qui s’obtient dans les régions de culture. Ni les décorations d’État, ni les distinctions corporatives, ni les cooptations, ni les grades professionnels, ni les académies, ni les fêtes scientifiques, ni les cinquantenaires, ni les centenaires, ni les statues, ni les bustes, ni les noms inscrits aux plaques des rues, ni les banquets, quand même on les nommerait dîners, ni la renommée, ni la gloire ne sont proprement de la raison. Tout cela suppose quelque émulation. Or la raison ne procède pas par l’émulation. Tout cela suppose une application aux travaux de la raison de grandeurs qui ne sont pas du même ordre. La raison n’admet pas la rivalité, mais la seule collaboration, la coopération. Toute idée de récompenses ou de punitions, de sanctions, fussent-elles élégantes, spirituelles et psychologiques, est étrangère à la raison. Dans les sciences mêmes il est souvent difficile de proportionner les cérémonies aux travaux dont elles sont la consécration. Dans les lettres, dans les arts et dans la philosophie, cela est littéralement impossible. Au contraire les œuvres les plus fortes sont aussi les plus inattendues, les moins entourées, ou les plus enviées. Enfin les cérémonies laïques ressemblent toujours à des cérémonies religieuses.
 
 La raison ne procède pas de l’autorité historique. Pas plus que les majorités contemporaines les majorités historiques des générations mortes ne peuvent commander à la raison. Pas plus qu’elle n’est toujours et proprement révolutionnaire, la raison n’est toujours et proprement traditionnelle. Mais elle est proprement rationnelle, et raisonnable. C’est la méconnaître que de l’assimiler ou de l’identifier à la révolution; c’est la méconnaître aussi que de l’assimiler ou de l’identifier à la tradition. Elle est la raison. Et n’obéissant pas à la révolution, n’obéissant pas à la tradition, elle n’obéit pas non plus à la coïncidence des deux, à la tradition révolutionnaire. Car par un accouplement singulier, par un retour inattendu, nous voyons de plus en plus les poussées révolutionnaires se cristalliser en formes traditionnelles. De plus en plus la révolution, qui est la rupture de la tradition, tend à constituer elle-même un appareil traditionnel. Et en face de ces nouvelles traditions révolutionnaires, doublement nouvelles, comme étant des traditions, puisqu’elles sont révolutionnaires, et comme étant révolutionnaires, puisqu’elles sont des traditions, la raison n’a pas trop de ses deux libertés propres: liberté qu’elle sait garder en face de la tradition, liberté qu’elle sait garder en face de la révolution.
 
 De tout temps les mouvements révolutionnaires, les ruptures de tradition, essentiellement libres d’origine, ont de la tendance à retomber dans l’ancien automatisme. Ainsi la conservation recommençait, la tradition renaissait avec la matière même que lui fournissait la révolution. Mais jamais comme aujourd’hui le mouvement révolutionnaire n’a été amorti en des formes aussi traditionnelles, aussi conservatoires. Par une étrange inconséquence, ou par une étrange insuffisance de pensée, le précédent constitué par la Révolution française, par la grande révolution bourgeoise, a fasciné les révolutionnaires socialistes, les fascine aujourd’hui plus que jamais. Les journées de 1830, les doubles journées de 1848, les mois de la Commune ont contribué à former, ont complété comme un code révolutionnaire. Jamais comme aujourd’hui les partis révolutionnaires, les comités, les commissions, les congrès, les conseils n’ont été liés, ne se sont liés, ne se sont figés, n’ont lié leurs commettants et leurs commis par autant de cérémonial, par autant d’étiquette, par autant d’habitude, par autant de protocole, par autant de tradition, par autant de conservation.
 
-Par une ingratitude mentale singulière, les gouvernements révolutionnaires, les autorités socialistes opposent à la raison, à la liberté, dont ils sont nés, des traditions supplémentaires, des conservations surencombrantes. La raison ne doit se soumettre à ces traditions onéreuses ni parce qu’elles sont traditionnelles, ni parce qu’elles sont révolutionnaires. Imiter les anciens révolutionnaires, les vieux révoltés, ne consiste pas à penser en face du monde que nous connaissons identiquement les pensées qu’ils avaient en face du monde qui leur était contemporain. Mais c’est les imiter bien que d’avoir en face du monde que nous connaissons la même attitude, le même sentiment de liberté, déraison, qu’ils avaient en face de leur monde. Imiter servilement, ponctuellement leurs idées, comme on accepterait un héritage inerte, mort, avoir en face du monde présent les idées qu’ils avaient en face du monde passé, recommencer nos anciens, qui étaient justement des révolutionnaires parce qu’ils ne recommençaient pas leurs anciens, calquer leurs idées, ce serait n’imiter ni leur conduite, ni leur méthode, ni leur action, ni leur vie. Ce serait n’imiter pas l’usage qu’ils ont fait de la raison.
+Par une ingratitude mentale singulière, les gouvernements révolutionnaires, les autorités socialistes opposent à la raison, à la liberté, dont ils sont nés, des traditions supplémentaires, des conservations surencombrantes. La raison ne doit se soumettre à ces traditions onéreuses ni parce qu’elles sont traditionnelles, ni parce qu’elles sont révolutionnaires. Imiter les anciens révolutionnaires, les vieux révoltés, ne consiste pas à penser en face du monde que nous connaissons identiquement les pensées qu’ils avaient en face du monde qui leur était contemporain. Mais c’est les imiter bien
+à XXIX
 
-Imiter bien les anciens révolutionnaires, c’est nous placer librement en face du monde comme ils se plaçaient librement en face du monde. Ce n’est pas nous placer servilement en face de leur monde. C’est user de la raison comme ils en usaient, sans aucun artifice d’école ni retard factice. Pas plus que nous ne devons attacher à la révolution sociale et imposer aux humanités futures nos systèmes, nous ne devons pas plus leur imposer des systèmes hérités, fussent-ils hérités de révolutionnaires. Nous ne devons pas leur imposer, leur communiquer en passant par nous des systèmes anciens. Nous ne devons pas plus transmettre des autorités que nous ne devons en instituer. L’opération serait la même. Que le système imposé plus tard au nom de la révolution soit parmi nous ou que nous l’ayons nous-mêmes reçu de nos aînés, le résultat serait le même. Ce serait toujours marquer l’humanité au lieu de la libérer. Ce serait toujours marchander et fausser l’affranchissement. Ce serait toujours opprimer la raison, faire sur la raison libre peser les anciennes œuvres d’une raison moins libre. Ce serait toujours monnayer la servitude économique pour avantager déloyalement le personnel révolutionnaire.
+que d’avoir en face du monde que nous connaissons la même attitude, le même sentiment de liberté, déraison, qu’ils avaient en face de leur monde. Imiter servilement, ponctuellement leurs idées, comme on accepterait un héritage inerte, mort, avoir en face du monde présent les idées qu’ils avaient en face du monde passé, recommencer nos anciens, qui étaient justement des révolutionnaires parce qu’ils ne recommençaient pas leurs anciens, calquer leurs idées, ce serait n’imiter ni leur conduite, ni leur méthode, ni leur action, ni leur vie. Ce serait n’imiter pas l’usage qu’ils ont fait de la raison.
+
+Imiter bien les anciens révolutionnaires, c’est nous placer librement en face du monde comme ils se plaçaient librement en face du monde. Ce n’est pas nous placer servilement en face de leur monde. C’est user de la raison comme ils en usaient, sans aucun artifice d’école ni retard factice. Pas plus que nous ne devons attacher à la révolution sociale et imposer aux humanités futures nos systèmes, nous ne devons pas plus leur imposer des systèmes hérités, fussent-ils hérités de révolutionnaires. Nous ne devons pas leur imposer, leur communiquer en passant par nous des systèmes anciens. Nous ne devons pas plus transmettre des autorités que nous ne devons en instituer. L’opération serait la même. Que le système imposé plus tard au nom de la révolution soit né parmi nous ou que nous l’ayons nous-mêmes reçu de nos aînés, le résultat serait le même. Ce serait toujours marquer l’humanité au lieu de la libérer. Ce serait toujours marchander et fausser l’affranchissement. Ce serait toujours opprimer la raison, faire sur la raison libre peser les anciennes œuvres d’une raison moins libre. Ce serait toujours monnayer la servitude économique pour avantager déloyalement le personnel révolutionnaire.
 
 Nous n’apportons pas avec nous, nous n’apportons ni comme une invention ni comme un héritage des sentiments inédits, fabriqués exprès pour nous, et portant la marque de cette fabrication. Nous n’entendons pas remplacer, suppléer, remettre au magasin les vieux sentiments qui ont fait la joie ou la consolation, le bonheur et la beauté du monde. Nous n’avons pas des sentiments nouveaux qui remplaceraient l’antique amour, l’amitié, les affections, les sentiments et les passions de l’amour, les sentiments et les passions de l’art, des sciences, de la philosophie. Nous ne sommes pas des dieux qui créons des mondes. Nous voulons devenir des économes utiles, des gérants avisés, des ménagers diligents. Nous ne demandons pas à créer des animalités ni des humanités, mais modestes nous demandons que les biens économiques de la présente humanité soient administrés pour le mieux, afin que la servitude économique étant soulevée des nuques, les têtes libres se redressent, les corps vivent en santé, les âmes aussi. Nous sommes avant tout modestes. Un socialisme orgueilleux serait une aberration. Un métaphysique serait criminel ou fou.
 
 La raison ne procède pas de la pédagogie. Nous touchons ici au plus grave danger du temps présent. Malgré la complicité des mots mêmes, il ne faut pas que la pédagogie soit de la démagogie. C’est la pédagogie qui doit s’inspirer de la raison, se guider sur la raison, se modeler sur la raison. Il ne faut pas qu’après avoir souffert de notre négligence le peuple aujourd’hui soit déformé par notre complaisance. Il ne faut pas qu’ayant souffert de l’ignorance où il était laissé, il soit aujourd’hui déformé par un demi-savoir, qui est toujours un faux-savoir. C’est l’immense danger de l’enseignement primaire, à programmes encyclopédiques indigestes, c’est encore plus l’immense danger de l’enseignement primaire supérieur, c’est au plus haut degré l’immense danger et l’immense difficulté des universités populaires. Des individus admirablement dévoués, parfaitement sages, des personnes entendues, préviennent, évitent le danger, tournent, surmontent la difficulté, mais elles sont aussi les premières à les avoir mesurés. Ceux qui aiment le primaire, les instituteurs et le peuple, au lieu de les exploiter, en sont justement soucieux.
 
-Ce serait fausser irréparablement l’esprit du peuple, ce serait donc trahir la raison la plus nombreuse, faire déraisonner la raison la plus nombreuse, encourager l’insanité générale, cultiver la démence et semer à pleines mains la déraison que de faire ou de laisser croire au peuple des travailleurs manuels, aux différents degrés de l’enseignement primaire, que le travail de la raison obtient ses résultats sans peine, sans effort et sans apprentissage. D’autant plus que le peuple sait fort bien, le peuple admet fort bien, mieux que les bourgeois, le peuple connaît par son expérience professionnelle que dans aucun ordre du travail manuel on n’obtient des résultats gratuits, donnés. Dans tous les métiers manuels tout le monde sait qu’il faut qu’on travaille et qu’il faut qu’on ait appris. Par quelle injuste infériorité, ou par quelle complaisance au fond démagogique, par quelle flatterie ferait-on croire ou laisserait-on croire au peuple que la science, que l’art et que la philosophie, que les travaux intellectuels, que les travaux de la raison ne sont pas aussi sérieux.
+Ce serait fausser irréparablement l’esprit du peuple, ce serait donc trahir la raison la plus nombreuse, faire déraisonner la raison la plus nombreuse, encourager l’insanité générale, cultiver la démence et semer à pleines mains la déraison que de faire ou de laisser croire au peuple des travailleurs manuels, aux différents degrés de l’enseignement primaire, que le travail de la
+2e raison obtient ses résultats sans peine, sans effort et sans apprentissage. D’autant plus que le peuple sait fort bien, le peuple admet fort bien, mieux que les bourgeois, le peuple connaît par son expérience professionnelle que dans aucun ordre du travail manuel on n’obtient des résultats gratuits, donnés. Dans tous les métiers manuels tout le monde sait qu’il faut qu’on travaille et qu’il faut qu’on ait appris. Par quelle injuste infériorité, ou par quelle complaisance au fond démagogique, par quelle flatterie ferait-on croire ou laisserait-on croire au peuple que la science, que l’art et que la philosophie, que les travaux intellectuels, que les travaux de la raison ne sont pas aussi sérieux.
 
 Ce serait rendre à la démocratie le pire des mauvais services que de vulgariser, d’étendre au peuple des ouvriers l’ancien préjugé nobiliaire. Il ne faut pas que le peuple non plus veuille tout savoir sans avoir jamais rien appris. Il ne faut pas que le peuple non plus ne se soit donné la peine que de naître peuple. Jamais on n’aurait l’idée de faire du pain sans avoir appris la boulangerie, ni de labourer sans savoir le labourage. Pourquoi veut-on traiter des grands problèmes sans avoir fait l’apprentissage indispensable. On accorde à peu près à la science qu’elle exige un apprentissage; mais on le dénie trop souvent aux lettres, aux arts, à la philosophie. On introduirait ainsi la présomption la plus dangereuse; on se préparerait les déceptions les plus graves, les plus méritées. Ce qu’on doit enseigner au peuple, ce n’est ni une vanité, ni un orgueil, c’est la modestie intellectuelle, et cette justesse qui est la justice de la raison. Au lieu de le lancer sur l’existence, ou, ce qui revient au même, sur l’inexistence de Dieu, sur l’immortalité de l’âme ou sur sa survivance ou sur sa mortalité, sur le déterminisme ou l’indéterminisme, sur le matérialisme ou la philosophie de l’histoire, enseignons-lui modestement des matières plus prêtes. Cela seul sera probe. Et c’est seulement ainsi que nous le respecterons. sacrifier à la réussite extérieure. Il faut que la raison
 pénètre de plus en plus l’humanité; il faut que la
@@ -182,7 +188,8 @@ impressions, les pensées obscures, les sentiments et
 même les sensations. Mais nous demandons que l’on
 n’oublie pas que la raison est pour l’humanité la condition rigoureusement indispensable. Nous ne pouvons
 
-Non pas que nous voulions interdire au peuple l’accès de la raison. C’est nous au contraire qui ne voulons pas qu’il aille se casser le nez à de fausses portes. Nous demandons qu’il avance raisonnablement, sagement, rationnellement dans les voies de la raison, aussi loin qu’il peut, mais en toute probité. La raison n’use pas du mensonge, quand même le faux serait plus court. Si l’on est en face d’un auditoire qui n’entend pas la démonstration du théorème afférent au carré de l’hypoténuse, il ne faut pas fabriquer une démonstration fausse mais saisissable aboutissant à la même proposition et la présenter au peuple avec cette arrière tranquillité que ne fait rien puisque la vraie démonstration fournit une assurance éternellement valable, une certitude. Non, mais on dit honnêtement à ceux qui ne sont pas géomètres: Les géomètres démontrent que le carré construit sur l’hypoténuse est équivalent à la somme des carrés construits sur les côtés de l’angle droit. — Il ne faut pas oublier que la plupart des grands problèmes sont plus difficiles et demandent plus de préparation que le théorème du carré de l’hypoténuse.
+Non pas que nous voulions interdire au peuple l’accès de la raison. C’est nous au contraire qui ne voulons pas qu’il aille se casser le nez à de fausses portes. Nous demandons qu’il avance raisonnablement, sagement, rationnellement dans les voies de la raison, aussi loin qu’il peut, mais en toute probité. La raison n’use pas du mensonge, quand même le faux serait plus court. Si l’on est en face d’un auditoire qui n’entend pas la démonstration du théorème afférent au carré de l’hypoténuse, il ne faut pas fabriquer une démonstration fausse mais saisissable aboutissant à la même proposition et la présenter au peuple avec cette arrière tranquillité que
+ça ne fait rien puisque la vraie démonstration fournit une assurance éternellement valable, une certitude. Non, mais on dit honnêtement à ceux qui ne sont pas géomètres: Les géomètres démontrent que le carré construit sur l’hypoténuse est équivalent à la somme des carrés construits sur les côtés de l’angle droit. — Il ne faut pas oublier que la plupart des grands problèmes sont plus difficiles et demandent plus de préparation que le théorème du carré de l’hypoténuse.
 
 Non pas que pour assurer l’indépendance, la pleine liberté de la raison, nous voulions lui instituer quelque royaume en dehors et au-dessus de l’humanité. C’est dans l’humanité même et pour l’humanité que nous entendons que la raison fonctionne. C’est l’intérêt commun de la raison et de l’humanité que l’humanité entende la voix de la raison. Les deux intérêts sont ici inséparables. Mais le fonctionnement, le travail de la raison a ceci de propre, que dans ce travail on ne doit rien sacrifier à la réussite extérieure. Il faut que la raison pénètre de plus en plus l’humanité; il faut que la raison s’insère de plus en plus dans l’action, mais à cette condition que par cette pénétration, par cette insertion la raison ne soit jamais entamée. Les avantages que la raison tire de son travail propre et les avantages que la raison et l’humanité tirent de sa propagation ne sont pas des avantages du même ordre qui se balancent et peuvent s’équivaloir. Mais les avantages propres de la raison travaillant sont rigoureusement conditionnels, constituent la condition indispensable sans quoi l’avantage extérieur est annulé.
 
@@ -211,16 +218,18 @@ Mais cette réponse première, quelque forte et substantielle qu’elle soit, ne
 Marx et Blanqui croyaient tous deux à une prise de possession révolutionnaire du pouvoir par le prolétariat. Mais la pensée de Marx était beaucoup plus complexe. Sa méthode de révolution avait des aspects multiples. C’est donc chez Marx surtout que je veux la discuter. Or, toute entière et en quelque sens qu’on la prenne, elle est surannée. Elle procède ou d’hypothèses historiques épuisées, ou d’hypothèses économiques inexactes. D’abord, les souvenirs de la révolution française et des révolutions successives qui en furent, en France et en Europe, le prolongement, dominaient l’esprit de Marx. Le trait commun de tous les mouvements révolutionnaires, de 1789 à 1796, de 1830 à 1848, c’est qu’ils furent des mouvements révolutionnaires bourgeois auxquels la classe ouvrière se mêla pour les dépasser. Dans toute cette longue période, la classe ouvrière n’était pas assez forte pour tenter une révolution à son profit: elle n’était pas assez forte non plus pour prendre peu à peu, et selon la légalité nouvelle, la direction de la révolution. Mais elle pouvait faire et elle faisait deux choses. D’abord elle se mêlait à tous les mouvements révolutionnaires bourgeois pour y exercer et y accroître sa force; elle profitait des périls que courait l’ordre nouveau menacé par toutes les forces de contre-révolution pour devenir une puissance nécessaire. Et en second lieu, quand sa force s’était ainsi accrue, quand l’espérance et l’ambition s’étaient éveillées au cœur des prolétaires, quand les diverses fractions révolutionnaires de la bourgeoisie s’étaient usées ou discréditées par leurs luttes réciproques, la classe ouvrière tentait, par une sorte de coup de surprise, de s’emparer de la révolution et de la faire sienne. C’est ainsi que sous la Révolution française en 1793, le prolétariat parisien pesa, par la commune, sur la Convention et exerça parfois une sorte de dictature. C’est ainsi qu’un peu plus tard Babeuf et ses amis tentaient de saisir, par un coup de main et au profit de la classe ouvrière, le pouvoir révolutionnaire. Ainsi encore, après 1830, le prolétariat français, après avoir joué dans la Révolution de Juillet le grand rôle noté par Armand Carrel, essaya d’entraîner la bourgeoisie victorieuse, et bientôt de la dépasser. C’est ce rythme de révolution qui s’impose d’abord à la pensée de Marx. Certes en novembre 1847, au moment où avec Engels il écrit le *Manifeste communiste*, il sait bien que le prolétariat a grandi: c’est le prolétariat qu’il considère comme la vraie force révolutionnaire; et c’est contre la bourgeoisie que se fera la révolution. Il écrit: « Le progrès de l’industrie dont la, bourgeoisie sans préméditation et sans résistance, est devenue l’agent, au lieu de maintenir l’isolement des ouvriers par la concurrence, a amené leur union révolutionnaire par l’association. Ainsi le développement même de la grande industrie détruit dans ses fondements le régime de production et d’appropriation des produits où s’appuyait la bourgeoisie. Avant tout la bourgeoisie produit ses propres fossoyeurs. La ruine de la bourgeoisie et la victoire du prolétariat sont également inévitables ».
 
 Et encore: « Le but immédiat pour les communistes est le même que pour tous les autres partis prolétariens: la constitution du prolétariat en classe, le renversement de la domination bourgeoise, la conquête du pouvoir politique par le prolétariat ». Voici qui est très précis encore: « Nous avons suivi la guerre civile plus ou moins latente dans la société actuelle jusqu’au point où elle éclate en une révolution ouverte, et où, par l’effondrement évident de la bourgeoisie, le prolétariat fondera sa domination ». Ainsi, c’est par une révolution violente contre la classe bourgeoise que le prolétariat s’emparera du pouvoir et réalisera le communisme. Mais, en même temps, il paraît à Marx que c’est la bourgeoisie elle-même qui, ayant à compléter son propre mouvement révolutionnaire, donnera le signal de l’ébranlement. Contre l’absolutisme ou ce qui en reste, contre le féodalisme ou ce qui en reste, la bourgeoisie se lèvera, et quand elle aura déchaîné les événements, quand elle aura ouvert la crise, le prolétariat, plus puissant aujourd’hui que ne l’étaient sous la révolution anglaise en 1648 les niveleurs de Lilburne et en 1793 les prolétaires de Chaumette, s’emparera révolutionnairement de la révolution bourgeoise. Il commencera par lutter aux côtés de la bourgeoisie, et aussitôt qu’elle sera victorieuse, il l’expropriera de sa victoire. « En Allemagne, écrivent en 1847 Marx et Engels, le parti communiste luttera aux côtés de la bourgeoisie dans toutes les occasions où la bourgeoisie reprendra son rôle révolutionnaire; avec elle il combattra la monarchie absolue, la propriété foncière féodale, la petite bourgeoisie. Mais pas un instant il n’oubliera d’éveiller parmi les ouvriers la conscience la plus claire possible de l’opposition qui existe entre la bourgeoisie et le prolétariat et qui en fait des ennemis. Il faut que les conditions sociales et politiques qui accompagneront le triomphe de la bourgeoisie se retournent contre la bourgeoisie elle-même comme autant d’armes dont aussitôt les ouvriers allemands sauront faire usage. Il faut qu’après la chute des classes réactionnaires en Allemagne, la lutte contre la bourgeoisie s’engage sans tarder.
+XLIX «
 
-« C’est l’Allemagne surtout qui attirera l’attention des communistes. L’Allemagne est à la veille d’une révolution bourgeoise. Cette révolution, elle l’accomplira en présence d’un développement général de la civilisation européenne et d’un développement du prolétariat que ni l’Angleterre au dix-septième siècle ni la France au dix-huitième n’ont connu. La révolution bourgeoise sera donc, et de toute nécessité, le prélude immédiat d’une révolution prolétarienne ».
+C’est l’Allemagne surtout qui attirera l’attention des communistes. L’Allemagne est à la veille d’une révolution bourgeoise. Cette révolution, elle l’accomplira en présence d’un développement général de la civilisation européenne et d’un développement du prolétariat que ni l’Angleterre au dix-septième siècle ni la France au dix-huitième n’ont connu. La révolution bourgeoise sera donc, et de toute nécessité, le prélude immédiat d’une révolution prolétarienne ».
 
-Ainsi, c’est sur une Révolution bourgeoise victorieuse que se greffera la Révolution prolétarienne. L’esprit de Marx, en sa haute ironie un peu sarcastique, se complaisait à ces jeux de la pensée. Que l’histoire mystifiât la bourgeoisie en lui arrachant des mains sa victoire toute chaude, c’était pour lui une âpre joie. Mais c’était un plan de révolution prolétarienne trop compliqué et contradictoire. D’abord, si le prolétariat n’a pas la force de donner lui-même le signal de la Révolution, s’il est obligé de compter sur les surprises heureuses de la Révolution bourgeoise, comment peut-on être assuré qu’il aura contre la bourgeoisie victorieuse la force qu’il n’avait pas avant le mouvement bourgeois? Ou bien, dans sa tentative de révolution contre le vieux monde absolutiste et féodal, la bourgeoisie sera vaincue: et sous sa défaite le prolétariat sera accablé bien avant d’avoir combattu pour lui-même. Ou bien elle l’emportera; elle brisera l’arbitraire des rois, la puissance des nobles et des prêtres, absorbera la propriété féodale, abolira les entraves corporatives: et elle s’élancera d’un mouvement si vif, si enthousiaste dans la carrière ouverte par elle, que le prolétariat sera impuissant à créer soudain un mouvement nouveau et contraire. Et il aura beau procéder par surprise et violence, tenter d’organiser « sa dictature  et de « conquérir la démocratie » par la force, sa puissance réelle ne pourra pas être élevée artificiellement au-dessus du niveau où elle était avant la Révolution bourgeoise. Miquel ne manquait pas de clairvoyance lorsqu’il écrivait à Marx dans sa fameuse lettre de 1850, et en prévision d’une reprise de Révolution: « Le parti ouvrier pourra l’emporter sur la haute bourgeoisie et les restes de la haute féodalité, mais il sera fusillé dans les flancs par les démocrates. Nous pouvons peut-être donner pour quelque temps à la Révolution une direction antibourgeoise, nous pouvons détruire les conditions essentielles de la production bourgeoise: mais il nous est impossible d’abattre la petite bourgeoisie. Obtenir autant que possible, voilà ma devise. Nous devons empêcher aussi longtemps que possible après la première victoire toute organisation des petits, bourgeois, et notamment nous opposer en phalange serrée à toute assemblée constituante. Le terrorisme particulier, l’anarchie locale, doivent remplacer pour nous ce qui nous manque en gros ». Mais on ne remplace pas ainsi « ce qui manque en gros ». Il est certain que lorsqu’une classe n’est pas encore prête historiquement, lorsqu’elle est obligée d’attendre le signal et le moyen de sa propre action de ceux-là mêmes qu’elle prétend remplacer, lorsque sa Révolution empruntant sa force du mouvement ennemi n’est encore qu’une Révolution parasitaire, elle ne peut se promettre quelque succès que si elle tient la Révolution ouverte et « en permanence  si elle prolonge l’agitation de tous les éléments sociaux. Mais à ce jeu elle ne fait guère que gagner du temps ou accroître les chances d’une réaction qui emporte à la fois et prolétariat et bourgeoisie. C’est la tactique à laquelle la classe ouvrière est condamnée, quand elle est encore dans une période d’insuffisante préparation. Et si un des caractères du socialisme utopique est de n’avoir pas compté sur la force propre de la classe ouvrière, le *Manifeste communiste* de Marx et de Engels fait encore partie de la période d’utopie. Robert Owen, Fourier, comptaient sur le bon vouloir des classes supérieures. Marx et Engels attendent, pour le prolétariat, la faveur d’une Révolution bourgeoise. Ce que propose le *Manifeste*, ce n’est pas la méthode de révolution d’une classe sûre d’elle-même et dont l’heure est enfin venue: c’est l’expédient de Révolution d’une classe impatiente et faible, qui veut brusquer par artifice la marche des choses.
+Ainsi, c’est sur une Révolution bourgeoise victorieuse que se greffera la Révolution prolétarienne. L’esprit de Marx, en sa haute ironie un peu sarcastique, se complaisait à ces jeux de la pensée. Que l’histoire mystifiât la bourgeoisie en lui arrachant des mains sa victoire toute chaude, c’était pour lui une âpre joie. Mais c’était un plan de révolution prolétarienne trop compliqué et contradictoire. D’abord, si le prolétariat n’a pas la force de donner lui-même le signal de la Révolution, s’il est obligé de compter sur les surprises heureuses de la Révolution bourgeoise, comment peut-on être assuré qu’il aura contre la bourgeoisie victorieuse la force qu’il n’avait pas avant le mouvement bourgeois? Ou bien, dans sa tentative de révolution contre le vieux monde absolutiste et féodal, la bourgeoisie sera vaincue: et sous sa défaite le prolétariat sera accablé bien avant d’avoir combattu pour lui-même. Ou bien elle l’emportera; elle brisera l’arbitraire des rois, la puissance des nobles et des prêtres, absorbera la propriété féodale, abolira les entraves corporatives: et elle s’élancera d’un mouvement si vif, si enthousiaste dans la carrière ouverte par elle, que le prolétariat sera impuissant à créer soudain un mouvement nouveau et contraire. Et il aura beau procéder par surprise et violence, tenter d’organiser « sa dictature  et de « conquérir la démocratie » par la force, sa puissance réelle ne pourra pas être élevée artificiellement au-dessus du niveau où elle était avant la Révolution bourgeoise. Miquel ne manquait pas de clairvoyance lorsqu’il écrivait à Marx dans sa fameuse lettre de 1850, et en prévision d’une reprise de Révolution: « Le parti ouvrier pourra l’emporter sur la haute bourgeoisie et les restes de la haute féodalité, mais il sera fusillé dans les flancs par les démocrates. Nous pouvons peut-être donner pour quelque temps à la Révolution une direction antibourgeoise, nous pouvons détruire les conditions essentielles de la production bourgeoise: mais il nous est impossible d’abattre la petite bourgeoisie. Obtenir autant que possible, voilà ma devise. Nous devons empêcher aussi longtemps que possible après la première victoire toute organisation des petits, bourgeois, et notamment nous opposer en phalange serrée à toute assemblée constituante. Le terrorisme particulier, l’anarchie locale, doivent remplacer pour nous ce qui nous manque en gros ». Mais on ne remplace pas ainsi « ce qui manque en gros ». Il est certain que lorsqu’une classe n’est pas encore prête historiquement, lorsqu’elle est obligée d’attendre le signal et le moyen de sa propre action de ceux-là mêmes qu’elle prétend remplacer, lorsque sa Révolution empruntant sa force du mouvement ennemi n’est encore qu’une Révolution parasitaire, elle ne peut se promettre quelque succès que si elle tient la Révolution ouverte et « en permanence  si elle prolonge l’agitation de tous les éléments sociaux. Mais à ce jeu elle ne fait guère que gagner du temps ou accroître les chances d’une réaction qui emporte à la fois et prolétariat et bourgeoisie. C’est la tactique à laquelle la classe ouvrière est condamnée, quand elle est encore dans
+tu une période d’insuffisante préparation. Et si un des caractères du socialisme utopique est de n’avoir pas compté sur la force propre de la classe ouvrière, le *Manifeste communiste* de Marx et de Engels fait encore partie de la période d’utopie. Robert Owen, Fourier, comptaient sur le bon vouloir des classes supérieures. Marx et Engels attendent, pour le prolétariat, la faveur d’une Révolution bourgeoise. Ce que propose le *Manifeste*, ce n’est pas la méthode de révolution d’une classe sûre d’elle-même et dont l’heure est enfin venue: c’est l’expédient de Révolution d’une classe impatiente et faible, qui veut brusquer par artifice la marche des choses.
 
-Aussi bien, au bout de cet effort paradoxal, après cette sorte de détournement prolétarien de la Révolution bourgeoise, ce n’est pas une pleine victoire du prolétariat et du communisme que Marx entrevoit: c’est un régime singulièrement mêlé de propriété capitaliste et de communisme, de violence à la propriété et d’organisation du crédit. Chose singulière! Après avoir constaté que c’est l’évolution de l’industrie et la croissance du prolétariat industriel qui créent une force révolutionnaire, le *Manifeste* ne prévoit d’abord, dans le programme immédiat de la révolution communiste victorieuse, que l’expropriation de la rente foncière. Il rétrograde au delà de Babeuf, dont la gloire est d’avoir fait entrer la production industrielle aussi bien que la production agricole dans le plan communiste. Il recule presque jusqu’à Saint-Just, qui semble avoir prévu la possibilité pour la nation d’absorber les fermages. « Nous avons plus haut, dit Marx, que la première démarche de la révolution ouvrière serait de constituer le prolétariat en classe régnante, de conquérir le régime démocratique.
+Aussi bien, au bout de cet effort paradoxal, après cette sorte de détournement prolétarien de la Révolution bourgeoise, ce n’est pas une pleine victoire du prolétariat et du communisme que Marx entrevoit: c’est un régime singulièrement mêlé de propriété capitaliste et de communisme, de violence à la propriété et d’organisation du crédit. Chose singulière! Après avoir constaté que c’est l’évolution de l’industrie et la croissance du prolétariat industriel qui créent une force révolutionnaire, le *Manifeste* ne prévoit d’abord, dans le programme immédiat de la révolution communiste victorieuse, que l’expropriation de la rente foncière. Il rétrograde au delà de Babeuf, dont la gloire est d’avoir fait entrer la production industrielle aussi bien que la production agricole dans le plan communiste. Il recule presque jusqu’à Saint-Just, qui semble avoir prévu la possibilité pour la nation d’absorber les fermages. « Nous avons vu plus haut, dit Marx, que la première démarche de la révolution ouvrière serait de constituer le prolétariat en classe régnante, de conquérir le régime démocratique.
 
 « Le prolétariat usera de sa suprématie politique pour arracher peu à peu à la bourgeoisie tous les capitaux, pour centraliser entre les mains de l’état, c’est-à-dire du prolétariat constitué en classe dirigeante, les instruments de production et pour accroître au plus vite la masse disponible des forces productives.
 
-« Il de soi que cela impliquera dans la période du début des infractions despotiques au droit de propriété et aux conditions bourgeoises de la production. Des mesures devront être prises qui sans doute paraîtront insuffisantes et auxquelles on ne pourra pas s’en tenir, mais qui, une fois le mouvement commencé, mèneront à des mesures nouvelles et seront indispensables à titre de moyens pour révolutionner tout le régime de production. Ces mesures, évidemment, seront différentes en des pays différents. Cependant les mesures suivantes seront assez généralement applicables, du moins dans les pays les plus avancés:
+« Il va de soi que cela impliquera dans la période du début des infractions despotiques au droit de propriété et aux conditions bourgeoises de la production. Des mesures devront être prises qui sans doute paraîtront insuffisantes et auxquelles on ne pourra pas s’en tenir, mais qui, une fois le mouvement commencé, mèneront à des mesures nouvelles et seront indispensables à titre de moyens pour révolutionner tout le régime de production. Ces mesures, évidemment, seront différentes en des pays différents. Cependant les mesures suivantes seront assez généralement applicables, du moins dans les pays les plus avancés:
 
 «  Expropriation de la propriété foncière; affectation de la rente foncière aux dépenses de l’État.
 
@@ -242,23 +251,24 @@ Aussi bien, au bout de cet effort paradoxal, après cette sorte de détournement
 
 «  Éducation publique et gratuite de tous les enfants. Abolition des formes actuellement en usage du travail des enfants dans les fabriques. Réunion de l’éducation et de la production matérielle, etc. »
 
-Étrange programme, où sont rapprochés le communisme agraire du dix-huitième siècle et quelques éléments de ce que nous appelons aujourd’hui le programme de Saint-Mandé: Marx et Engels, dans l’ordre industriel, se contentent d’abord de la nationalisation des chemins de fer: il n’y a même pas la nationalisation des mines acceptée aujourd’hui par les radicaux-socialistes. Mais ce qui me frappe, ce n’est pas le chaos du programme, la coexistence du communisme agricole et du capitalisme industriel. Ce n’est pas la contradiction entre l’article qui abolit l’héritage et qui retire ainsi par aux générations nouvelles le capital industriel, et l’ensemble des articles qui laissent subsister la propriété individuelle. L’histoire démontre que des formes diverses et même contradictoires ont souvent coexisté: longtemps la production corporative et la production capitaliste ont fonctionné côte à côte: tout le dix-septième et tout le dix-huitième siècles sont faits du mélange des deux, et longtemps aussi le travail libre agricole et le servage avaient coexisté. Et je suis convaincu que dans l’évolution révolutionnaire qui nous conduira au communisme, la propriété collectiviste et la propriété individuelle, le communisme et le capitalisme seront longtemps juxtaposés. C’est la loi même des grandes transformations. Marx et Engels avaient parfaitement le droit, sans se désavouer eux-mêmes, de dire en 1872 qu’ils faisaient assez bon marché de leur programme de 1847. « Ce passage aujourd’hui devrait être modifié en plusieurs de ses termes. Les progrès immenses accomplis par la grande industrie dans les vingt-cinq dernières années, les progrès parallèles accomplis par la classe ouvrière organisée en parti… font paraître vieillis plus d’un passage de ce programme. » Tout au plus peut-on s’étonner qu’ils n’aient pas fait, dès 1847, une part plus large au communisme industriel.
+Étrange programme, où sont rapprochés le communisme agraire du dix-huitième siècle et quelques éléments de ce que nous appelons aujourd’hui le programme de Saint-Mandé: Marx et Engels, dans l’ordre industriel, se contentent d’abord de la nationalisation des chemins de fer: il n’y a même pas la nationalisation des mines acceptée aujourd’hui par les radicaux-socialistes. Mais ce qui me frappe, ce n’est pas le chaos du programme, la coexistence du communisme agricole et du capitalisme industriel. Ce n’est pas la contradiction entre l’article qui abolit l’héritage et qui retire ainsi par là aux générations nouvelles le capital industriel, et l’ensemble des articles qui laissent subsister la propriété individuelle. L’histoire démontre que des formes diverses et même contradictoires ont souvent coexisté: longtemps la production corporative et la production capitaliste ont fonctionné côte à côte: tout le dix-septième et tout le dix-huitième siècles sont faits du mélange des deux, et longtemps aussi le travail libre agricole et le servage avaient coexisté. Et je suis convaincu que dans l’évolution révolutionnaire qui nous conduira au communisme, la propriété collectiviste et la propriété individuelle, le communisme et le capitalisme seront longtemps juxtaposés. C’est la loi même des grandes transformations. Marx et Engels avaient parfaitement le droit, sans se désavouer eux-mêmes, de dire en 1872 qu’ils faisaient assez bon marché de leur programme de 1847. « Ce passage aujourd’hui devrait être modifié en plusieurs de ses termes. Les progrès immenses accomplis par la grande industrie dans les vingt-cinq dernières années, les progrès parallèles accomplis par la classe ouvrière organisée en parti… font paraître vieillis plus d’un passage de ce programme. » Tout au plus peut-on s’étonner qu’ils n’aient pas fait, dès 1847, une part plus large au communisme industriel.
 
-Mais ce qui étonne, c’est qu’ils aient croire le prolétariat capable de confisquer à son profit les révolutions bourgeoises et de conquérir, par un coup d’autorité, la démocratie, alors qu’ils le supposaient incapable, au lendemain de sa victoire et même dans les pays les plus avancés, d’instituer largement le communisme industriel. Ce qui frappe surtout, dans le *Manifeste*, ce n’est pas le chaos du programme, qui pourrait se débrouiller, mais le chaos des méthodes. C’est par un coup de force que le prolétariat s’est installé d’abord au pouvoir: c’est par un coup de force qu’il l’a arraché aux révolutionnaires bourgeois. Il « conquiert la démocratie  c’est-à-dire qu’en fait il la suspend, puisqu’il substitue à la volonté de la majorité des citoyens librement consultés la volonté dictatoriale d’une classe. C’est encore par la force, par la puissance dictatoriale, qu’il commet ces premières « infractions despotiques » à la propriété que le *Manifeste* prévoit. Mais ensuite, pour tout le développement de la révolution, pour l’élaboration et l’organisation de l’ordre nouveau, est-ce encore la dictature du prolétariat qui subsiste, ou est-il rentré sous la loi de la démocratie, du suffrage universel et des transactions? Il est impossible de supposer que Marx et Engels aient songé à suspendre longtemps, au profit de la dictature prolétarienne, la démocratie. Comment le pourraient-ils, la révolution prolétarienne elle-même ayant surgi d’un mouvement vaste vers la démocratie? Comment le pourraient-ils encore, puisqu’ils laissent subsister la puissance économique de la bourgeoisie, la forme capitaliste de l’industrie? Laisser au patronat, au moins dans une période provisoire dont ils n’essaient même pas d’indiquer le terme, la direction des ateliers, des manufactures et des usines, et tenir ce même patronat hors du droit politique, hors de la cité, c’est une impossibilité. Il est contradictoire de faire des bourgeois des citoyens passifs et de leur laisser encore dans une large mesure la maîtrise de la production. Il est contradictoire d’organiser le crédit d’État et de ne pas soumettre au contrôle de toute la nation le fonctionnement de ce crédit. Une classe, née de la démocratie, qui, au lieu de se ranger à la loi de la démocratie, prolongerait sa dictature au delà des premiers jours de la révolution, ne serait bientôt plus qu’une bande campée sur le territoire et abusant des ressources du pays. Donc ou Marx et Engels acheminent le prolétariat à un chaos de barbarie et d’impuissance, ou ils prévoient qu’après les premiers actes politiques et économiques qui auront donné à la classe ouvrière un grand essor et marqué d’un sceau socialiste la démocratie, il se confondra de nouveau dans la vie nationale et dans la légalité du suffrage universel. Mais qu’est-ce à dire? Et si la démocratie n’est point préparée au mouvement communiste, ne va-t-elle point contrarier, au lieu de les étendre, les effets des premières mesures dictatoriales du prolétariat? Et si au contraire la démocratie y est préparée, si le prolétariat peut, par la seule force légale, obtenir d’elle qu’elle développe dans le sens communiste les premières institutions révolutionnaires, c’est en réalité la conquête légale de la démocratie qui devient la méthode souveraine de Révolution. Tout le reste, je le répète, n’est que l’expédient, peut-être nécessaire un moment, d’une classe encore débile et mal préparée. Mais ceux des socialistes d’aujourd’hui qui parlent encore de « dictature impersonnelle du prolétariat » ou qui prévoient la prise de possession brusque du pouvoir et la violence faite à la démocratie, ceux-là rétrogradent au temps où le prolétariat était faible encore, et où il était réduit à des moyens factices de victoire.
+Mais ce qui étonne, c’est qu’ils aient pu croire le prolétariat capable de confisquer à son profit les révolutions bourgeoises et de conquérir, par un coup d’autorité, la démocratie, alors qu’ils le supposaient incapable, au lendemain de sa victoire et même dans les pays les plus avancés, d’instituer largement le communisme industriel. Ce qui frappe surtout, dans le *Manifeste*, ce n’est pas le chaos du programme, qui pourrait se débrouiller, mais le chaos des méthodes. C’est par un coup de force que le prolétariat s’est installé d’abord au pouvoir: c’est par un coup de force qu’il l’a arraché aux révolutionnaires bourgeois. Il « conquiert la démocratie  c’est-à-dire qu’en fait il la suspend, puisqu’il substitue à la volonté de la majorité des citoyens librement consultés la volonté dictatoriale d’une classe. C’est encore par la force, par la puissance dictatoriale, qu’il commet ces premières « infractions despotiques » à la propriété que le *Manifeste* prévoit. Mais ensuite, pour tout le développement de la révolution, pour l’élaboration et l’organisation de l’ordre nouveau, est-ce encore la dictature du prolétariat qui subsiste, ou est-il rentré sous la loi de la démocratie, du suffrage universel et des transactions? Il est impossible de supposer que Marx et Engels aient songé à suspendre longtemps, au profit de la dictature prolétarienne, la démocratie. Comment le pourraient-ils, la révolution prolétarienne elle-même ayant surgi d’un mouvement vaste vers la démocratie? Comment le pourraient-ils encore, puisqu’ils laissent subsister la puissance économique de la bourgeoisie, la forme capitaliste de l’industrie? Laisser au patronat, au moins dans une période provisoire dont ils n’essaient même pas d’indiquer le terme, la direction des ateliers, des manufactures et des usines, et tenir ce même patronat hors du droit politique, hors de la cité, c’est une impossibilité. Il est contradictoire de faire des bourgeois des citoyens passifs et de leur laisser encore dans une large mesure la maîtrise de la production. Il est contradictoire d’organiser le crédit d’État et de ne pas soumettre au contrôle de toute la nation le fonctionnement de ce crédit. Une classe, née de la démocratie, qui, au lieu de se ranger à la loi de la démocratie, prolongerait sa dictature au delà des premiers jours de la révolution, ne serait bientôt plus qu’une bande campée sur le territoire et abusant des ressources du pays. Donc ou Marx et Engels acheminent le prolétariat à un chaos de barbarie et d’impuissance, ou ils prévoient qu’après les premiers actes politiques et économiques qui auront donné à la classe ouvrière un grand essor et marqué d’un sceau socialiste la démocratie, il se confondra de nouveau dans la vie nationale et dans la légalité du suffrage universel. Mais qu’est-ce à dire? Et si la démocratie n’est point préparée au mouvement communiste, ne va-t-elle point contrarier, au lieu de les étendre, les effets des premières mesures dictatoriales du prolétariat? Et si au contraire la démocratie y est préparée, si le prolétariat peut, par la seule force légale, obtenir d’elle qu’elle développe dans le sens communiste les premières institutions révolutionnaires, c’est en réalité la conquête légale de la démocratie qui devient la méthode souveraine de Révolution. Tout le reste, je le répète, n’est que l’expédient, peut-être nécessaire un moment, d’une classe encore débile et mal préparée. Mais ceux des socialistes d’aujourd’hui qui parlent encore de « dictature impersonnelle du prolétariat » ou qui prévoient la prise de possession brusque du pouvoir et la violence faite à la démocratie, ceux-là rétrogradent au temps où le prolétariat était faible encore, et où il était réduit à des moyens factices de victoire.
 
-En fait, la tactique du *Manifeste*, qui consiste pour le prolétariat à dériver vers lui des mouvements qu’il n’eût susciter lui-même, cette tactique de la force croissante et hardie mais subordonnée encore, la classe ouvrière l’a employée d’instinct dans toutes les crises de la société démocratique et bourgeoise. Marx en avait reçu l’idée de la révolution française et de Babeuf. Après 1830, les mouvements ouvriers de Paris et de Lyon prolongèrent en une confuse affirmation prolétarienne la révolution de la bourgeoisie. En 1848, les prolétaires de Paris, de Vienne, de Berlin tentèrent, en d’audacieuses journées, de dériver vers le socialisme le mouvement de la Révolution. La fameuse parole de Blanqui: « On ne crée pas un mouvement, on le dérive » est l’expression même de cette politique. C’est la formule active du *Manifeste communiste* de Marx, c’est le mot d’ordre d’une classe qui se sent mineure encore mais appelée à de hautes destinées. En 1870, le 31 octobre succédant au 4 septembre est une reprise de la méthode marxiste et blanquiste. Dans la commune même, l’action croissante du prolétariat socialiste se substituant à la démocratie petite-bourgeoise est encore une application de la tactique du *Manifeste*: greffer la révolution prolétarienne sur la révolution démocratique et bourgeoise.
+En fait, la tactique du *Manifeste*, qui consiste pour le prolétariat à dériver vers lui des mouvements qu’il n’eût pu susciter lui-même, cette tactique de la force croissante et hardie mais subordonnée encore, la classe ouvrière l’a employée d’instinct dans toutes les crises de la société démocratique et bourgeoise. Marx en avait reçu l’idée de la révolution française et de Babeuf. Après 1830, les mouvements ouvriers de Paris et de Lyon prolongèrent en une confuse affirmation prolétarienne la révolution de la bourgeoisie. En 1848, les prolétaires de Paris, de Vienne, de Berlin tentèrent, en d’audacieuses journées, de dériver vers le socialisme le mouvement de la Révolution. La fameuse parole de Blanqui: « On ne crée pas un mouvement, on le dérive » est l’expression même de cette politique. C’est la formule active du *Manifeste communiste* de Marx, c’est le mot d’ordre d’une classe qui se sent mineure encore mais appelée à de hautes destinées. En 1870, le 31 octobre succédant au 4 septembre est une reprise de la méthode marxiste et blanquiste. Dans la commune même, l’action croissante du prolétariat socialiste se substituant à la démocratie petite-bourgeoise est encore une application de la tactique du *Manifeste*: greffer la révolution prolétarienne sur la révolution démocratique et bourgeoise.
 
-Lassalle avait une ambition plus hardie. Lui, il ne voulait pas laisser la révolution, même bourgeoise, prendre d’abord une forme bourgeoise. Il voulait la capter, pour ainsi dire, à sa source même, et la dériver d’emblée vers le prolétariat. Ainsi, lorsque, en 1863, éclata le conflit entre la représentation prussienne et le ministère prussien, lorsque la bourgeoisie progressiste et libérale d’Allemagne s’agita pour défendre le droit constitutionnel menacé par Bismarck, on put se demander si le conflit n’aboutirait point à une révolution. En celle-ci, ce n’est donc pas la question sociale, la question de la propriété qui aurait été posée. Elle n’eût pas été d’origine communiste et prolétarienne, mais au contraire d’origine bourgeoise et parlementaire. Elle eût été comme la reprise de la Révolution bourgeoise allemande que Marx annonçait en novembre 1847, et qui avorta en 1848 et 1849.
+Lassalle avait eu une ambition plus hardie. Lui, il ne voulait pas laisser la révolution, même bourgeoise, prendre d’abord une forme bourgeoise. Il voulait la capter, pour ainsi dire, à sa source même, et la dériver d’emblée vers le prolétariat. Ainsi, lorsque, en 1863, éclata le conflit entre la représentation prussienne et le ministère prussien, lorsque la bourgeoisie progressiste et libérale d’Allemagne s’agita pour défendre le droit constitutionnel menacé par Bismarck, on put se demander si le conflit n’aboutirait point à une révolution. En celle-ci, ce n’est donc pas la question sociale, la question de la propriété qui aurait été posée. Elle n’eût pas été d’origine communiste et prolétarienne, mais au contraire d’origine bourgeoise et parlementaire. Elle eût été comme la reprise de la Révolution bourgeoise allemande que Marx annonçait en novembre 1847, et qui avorta en 1848 et 1849.
 
-Mais cette Révolution allemande, si bourgeoise qu’elle fût en ses origines, Lassalle ne voulait pas qu’elle fût bourgeoise, même un moment, dans sa manifestation et dans sa marche. C’était, selon lui, le prolétariat allemand organisé qui devait susciter du conflit bourgeois la Révolution et prendre tout de suite en main la force nouvelle des événements. Il proclamait que la bourgeoisie était sans audace, qu’elle essaierait tout au plus de revenir à la fédération allemande de 1848, et qu’il fallait au contraire instituer l’entière unité de l’Allemagne démocratique. « Des buts misérablement médiocres, s’écriait-il, ne peuvent susciter qu’une conduite misérablement médiocre; seule une grande idée, seul l’enthousiasme pour des buts puissants créent le dévouement, l’esprit de sacrifice, la vaillance! » Et de quel droit la bourgeoisie allemande, qui avait laissé périr la liberté en 1848, se donnerait-elle aujourd’hui comme la gardienne de la liberté? Aussi bien, et Lassalle en prenait acte triomphalement, les chefs de la bourgeoisie libérale déclaraient d’avance se refuser à toute révolution. C’est donc le prolétariat qui passerait d’emblée au premier plan si la crise devenait révolutionnaire. « Je trouve très maladroit De Benningsen, disait Lassalle, de nous rappeler que lui et son parti ne veulent point de révolution! Puisqu’il nous le rappelle sans relâche, nous voulons lui faire cette joie de ne point l’oublier. Levons nos mains et engageons-nous, si sous une forme ou sous une autre se produit le grand ébranlement, à rappeler aux nationaux-libéraux que jusqu’au dernier moment ils ont déclaré ne vouloir pas de révolution. »
+Mais cette Révolution allemande, si bourgeoise qu’elle fût en ses origines, Lassalle ne voulait pas qu’elle fût bourgeoise, même un moment, dans sa manifestation et dans sa marche. C’était, selon lui, le prolétariat allemand organisé qui devait susciter du conflit bourgeois la Révolution et prendre tout de suite en main la force nouvelle des événements. Il proclamait que la bourgeoisie était sans audace, qu’elle essaierait tout au plus de revenir à la fédération allemande de 1848, et qu’il fallait au contraire instituer l’entière unité de l’Allemagne démocratique. « Des buts misérablement médiocres, s’écriait-il, ne peuvent susciter qu’une conduite misérablement médiocre; seule une grande idée, seul l’enthousiasme pour des buts puissants créent le dévouement, l’esprit de sacrifice, la vaillance! » Et de quel droit la bourgeoisie allemande, qui avait laissé périr la liberté en 1848, se donnerait-elle aujourd’hui comme la gardienne de la liberté? Aussi bien, et Lassalle en prenait acte triomphalement, les chefs de la bourgeoisie libérale déclaraient d’avance se refuser à toute révolution. C’est donc le prolétariat qui passerait d’emblée au premier plan si la crise devenait révolutionnaire. « Je trouve très maladroit De Benningsen, disait Lassalle, de nous rappeler que lui et son parti ne veulent point de révolution! Puisqu’il nous le rappelle sans relâche, nous voulons lui faire cette joie de ne point l’oublier. Levons nos mains et engageons-nous, si sous une forme ou sous une autre se produit le grand ébranlement, à rappeler aux nationaux-libéraux que jusqu’au dernier moment ils ont déclaré ne vouloir pas de révolution.
+révolution. » »
 
 C’est donc au prolétariat que serait, pour ainsi dire, adjugée dès la première heure la Révolution. Lassalle, conscient de la croissance de la classe ouvrière, et impatient aussi de cueillir tous les fruits de la vie, n’accepte point, comme Marx en 1847, une période première de révolution bourgeoise. Quoique née d’un conflit entre la bourgeoisie libérale et l’absolutisme royal, la Révolution passera dès le premier jour aux mains ouvrières. C’est encore l’application de la méthode marxiste, mais dans une sorte de cas limite où est réduite à zéro la durée de la période bourgeoise. De ce pouvoir révolutionnaire soudain conquis, Lassalle se proposait, il est vrai, de faire un usage très modéré. Il se serait borné à fonder le suffrage universel, à supprimer les impôts indirects, à affranchir la presse du joug du capital et à subventionner largement sur les ressources de l’État des associations ouvrières de production: pas d’expropriation; pas d’application étendue d’un plan communiste.
 
-Ainsi, depuis cent vingt ans, la méthode de révolution ouvrière dont Babeuf a donné l’application première, dont Marx et Blanqui ont donné la formule, et qui consiste à profiter des révolutions bourgeoises pour y glisser le communisme prolétarien, a été essayée ou proposée bien des fois, et sous bien des formes. Elle a donné certes de grands résultats. C’est par elle qu’en de grandes journées historiques la classe ouvrière a pris conscience de sa force et de son destin. C’est par elle qu’indirectement encore et obliquement, le prolétariat s’est essayé au pouvoir. C’est par elle que la question de la propriété et du communisme a été constamment à l’ordre du jour de l’Europe selon le conseil du *Manifeste*. « Dans tous ces mouvements, la question que les communistes mettront au premier plan, la question pour eux essentielle, est celle de la propriété, *dût même le débat sur cette question n’être pas encore engagé très à fond*. » C’est par cette méthode enfin que le prolétariat a agi, bien avant d’avoir la force décisive. Mais c’était une chimère d’espérer que le communisme prolétarien pourrait être greffé sur la révolution bourgeoise. C’était une chimère de croire que les agitations révolutionnaires de la bourgeoisie donneraient au prolétariat l’occasion d’un coup de force heureux. En fait, cette tactique n’a jamais abouti. Tantôt la bourgeoisie révolutionnaire a sombré, entraînant avec elle le prolétariat. Tantôt la bourgeoisie révolutionnaire victorieuse a la force de contenir, de refouler le mouvement prolétarien. Et d’ailleurs, même si par surprise un mouvement prolétarien s’était soudain imposé à des agitations d’un autre ordre et d’une autre origine, à quoi eût-il abouti? Il se serait rapidement affaibli en un mouvement purement démocratique par une série de compromis. De la Commune victorieuse, c’est tout au plus une république radicale qui serait sortie.
+Ainsi, depuis cent vingt ans, la méthode de révolution ouvrière dont Babeuf a donné l’application première, dont Marx et Blanqui ont donné la formule, et qui consiste à profiter des révolutions bourgeoises pour y glisser le communisme prolétarien, a été essayée ou proposée bien des fois, et sous bien des formes. Elle a donné certes de grands résultats. C’est par elle qu’en de grandes journées historiques la classe ouvrière a pris conscience de sa force et de son destin. C’est par elle qu’indirectement encore et obliquement, le prolétariat s’est essayé au pouvoir. C’est par elle que la question de la propriété et du communisme a été constamment à l’ordre du jour de l’Europe selon le conseil du *Manifeste*. « Dans tous ces mouvements, la question que les communistes mettront au premier plan, la question pour eux essentielle, est celle de la propriété, *dût même le débat sur cette question n’être pas encore engagé très à fond*. » C’est par cette méthode enfin que le prolétariat a agi, bien avant d’avoir la force décisive. Mais c’était une chimère d’espérer que le communisme prolétarien pourrait être greffé sur la révolution bourgeoise. C’était une chimère de croire que les agitations révolutionnaires de la bourgeoisie donneraient au prolétariat l’occasion d’un coup de force heureux. En fait, cette tactique n’a jamais abouti. Tantôt la bourgeoisie révolutionnaire a sombré, entraînant avec elle le prolétariat. Tantôt la bourgeoisie révolutionnaire victorieuse a eu la force de contenir, de refouler le mouvement prolétarien. Et d’ailleurs, même si par surprise un mouvement prolétarien s’était soudain imposé à des agitations d’un autre ordre et d’une autre origine, à quoi eût-il abouti? Il se serait rapidement affaibli en un mouvement purement démocratique par une série de compromis. De la Commune victorieuse, c’est tout au plus une république radicale qui serait sortie.
 
 Aujourd’hui, le mode déterminé sous lequel Marx, Engels et Blanqui concevaient la Révolution prolétarienne est éliminé par l’histoire. D’abord, le prolétariat plus fort ne compte plus sur la faveur d’une révolution bourgeoise. C’est par sa force propre et au nom de son idée propre qu’il veut agir sur la démocratie. Il ne guette pas une révolution bourgeoise pour jeter la bourgeoisie à bas de sa révolution comme on renverse un cavalier pour s’emparer de sa monture. Il a son organisation à lui, sa puissance à lui. Il par les syndicats et les coopératives, une puissance économique grandissante. Il a par le suffrage universel et la démocratie une force légale indéfiniment extensible. Il n’est pas réduit à être le parasite aventureux et violent des révolutions bourgeoises. Il prépare méthodiquement, ou mieux, il commence méthodiquement sa propre Révolution par la conquête graduelle et légale de la puissance de la production et de la puissance de l’État. Aussi bien il attendrait en vain, pour un coup de force et de dictature de classe, l’occasion d’une révolution bourgeoise. La période révolutionnaire de la bourgeoisie est close. Il se peut que pour la sauvegarde de ses intérêts économiques et sous l’action de la classe ouvrière la bourgeoisie d’Italie, d’Allemagne, de Belgique, soit conduite à étendre les droits constitutionnels du peuple, à revendiquer la plénitude du suffrage universel, la vérité du régime parlementaire, la responsabilité des ministres devant le parlement. Il se peut que l’action combinée de la démocratie bourgeoise et du prolétariat fasse reculer partout la prérogative royale ou l’autocratie impériale jusqu’au point où la monarchie n’a plus qu’une existence nominale. Il est certain que la lutte pour l’entière démocratie n’est pas close en Europe: mais, dans cette lutte, la bourgeoisie ne jouera guère qu’un rôle d’appoint, comme il est visible en ce moment en Belgique. Et d’ailleurs, il y a déjà, dans toutes les constitutions de l’Europe centrale et occidentale, assez d’éléments de démocratie pour que le passage à l’entière démocratie s’accomplisse sans crise révolutionnaire. Ainsi le prolétariat ne peut plus, comme l’avaient pensé Marx et Blanqui, abriter sa Révolution derrière les révolutions bourgeoises: il ne peut plus saisir et tourner à son profit les agitations révolutionnaires de la bourgeoisie, qui sont épuisées. Maintenant c’est à découvert, sur le large terrain de la légalité démocratique et du suffrage universel, que le prolétariat socialiste prépare, étend, organise sa Révolution. C’est à cette action révolutionnaire méthodique, directe et légale que Engels, dans la dernière partie de sa vie, conviait le prolétariat européen en des paroles fameuses qui rejetaient, en fait, le *Manifeste communiste* dans le passé. Désormais, l’action révolutionnaire de la bourgeoisie étant close, tout moyen de violence employé par le prolétariat ne ferait que coaliser contre lui toutes les forces non prolétariennes. Et c’est pourquoi j’ai toujours interprété la grève générale non comme un moyen de violence, mais comme un des plus vastes mécanismes de pression légale que, pour des objets définis et grands, pouvait manier le prolétariat éduqué et organisé.
 
-Mais si l’hypothèse historique dont procède la conception révolutionnaire du *Manifeste communiste* est en effet épuisée, si le prolétariat ne peut plus compter sur les mouvements révolutionnaires de la bourgeoisie pour déployer sa propre force de révolution, s’il ne peut plus faire surgir sa dictature de classe d’une période de démocratie chaotique et violente, peut-il du moins attendre son avènement soudain d’un brusque effondrement économique de la bourgeoisie, d’un cataclysme du système capitaliste acculé enfin à l’impossibilité de vivre et déposant son bilan? C’était encore une perspective de Révolution prolétarienne ouverte par Marx. Il comptait à la fois, pour susciter la dictature de classe du prolétariat, sur l’avènement politique révolutionnaire de la bourgeoisie et sur sa chute économique. De lui-même, un jour, sous l’action toujours plus intense et plus fréquente des crises déchaînées par lui, et par l’épuisement de misère auquel il aurait réduit les exploités, le capitalisme devait succomber. Il n’est pas possible de contester sérieusement que ce fût là, dans le *Manifeste*, la pensée de Marx et de Engels. « Toutes les sociétés jusqu’à ce jour ont reposé, nous l’avons vu, sur l’antagonisme de classes oppressives et de classes opprimées. Mais pour pouvoir opprimer une classe, au moins faut-il lui assurer des conditions d’existence qui lui permettent de traîner sa vie d’esclavage. Le serf, malgré son servage, s’était élevé au rang de membre de la commune, le petit bourgeois était devenu bourgeois malgré le joug de l’absolutisme féodal. L’ouvrier moderne, au contraire, au lieu de s’élever par le progrès de l’industrie, descend de plus en plus au-dessous de la condition de sa propre classe. Le travailleur devient un pauvre, et le paupérisme grandit encore plus vite que la population et la richesse. Il devient ainsi manifeste que la bourgeoisie est incapable de demeurer désormais la classe dirigeante de la société et d’imposer à la société, comme une loi impérative, les conditions de son existence de classe. Elle est devenue incapable de régner, car elle ne sait plus assurer à ses esclaves la subsistance qui leur permette de supporter l’esclavage. Elle en est réduite à les laisser tomber à une condition où il lui faut les nourrir au lieu d’être nourrie par eux. La société ne peut plus vivre sous le règne de cette bourgeoisie; c’est-à-dire que l’existence de cette bourgeoisie n’est plus compatible avec la vie sociale. »
+Mais si l’hypothèse historique dont procède la conception révolutionnaire du *Manifeste communiste* est en effet épuisée, si le prolétariat ne peut plus compter sur les mouvements révolutionnaires de la bourgeoisie pour déployer sa propre force de révolution, s’il ne peut plus faire surgir sa dictature de classe d’une période de démocratie chaotique et violente, peut-il du moins attendre son avènement soudain d’un brusque effondrement économique de la bourgeoisie, d’un cataclysme du système capitaliste acculé enfin à l’impossibilité de vivre et déposant son bilan? C’était encore là une perspective de Révolution prolétarienne ouverte par Marx. Il comptait à la fois, pour susciter la dictature de classe du prolétariat, sur l’avènement politique révolutionnaire de la bourgeoisie et sur sa chute économique. De lui-même, un jour, sous l’action toujours plus intense et plus fréquente des crises déchaînées par lui, et par l’épuisement de misère auquel il aurait réduit les exploités, le capitalisme devait succomber. Il n’est pas possible de contester sérieusement que ce fût là, dans le *Manifeste*, la pensée de Marx et de Engels. « Toutes les sociétés jusqu’à ce jour ont reposé, nous l’avons vu, sur l’antagonisme de classes oppressives et de classes opprimées. Mais pour pouvoir opprimer une classe, au moins faut-il lui assurer des conditions d’existence qui lui permettent de traîner sa vie d’esclavage. Le serf, malgré son servage, s’était élevé au rang de membre de la commune, le petit bourgeois était devenu bourgeois malgré le joug de l’absolutisme féodal. L’ouvrier moderne, au contraire, au lieu de s’élever par le progrès de l’industrie, descend de plus en plus au-dessous de la condition de sa propre classe. Le travailleur devient un pauvre, et le paupérisme grandit encore plus vite que la population et la richesse. Il devient ainsi manifeste que la bourgeoisie est incapable de demeurer désormais la classe dirigeante de la société et d’imposer à la société, comme une loi impérative, les conditions de son existence de classe. Elle est devenue incapable de régner, car elle ne sait plus assurer à ses esclaves la subsistance qui leur permette de supporter l’esclavage. Elle en est réduite à les laisser tomber à une condition où il lui faut les nourrir au lieu d’être nourrie par eux. La société ne peut plus vivre sous le règne de cette bourgeoisie; c’est-à-dire que l’existence de cette bourgeoisie n’est plus compatible avec la vie sociale. »
 
 Et c’est à ce moment que, l’exploitation bourgeoise et capitaliste ayant atteint pour ainsi dire la limite de tolérance vitale des classes exploitées, il se produit une commotion inévitable, un soulèvement irrésistible, et la guerre civile latente entre les classes se dénoue enfin par « l’effondrement violent de la bourgeoisie ».
 
@@ -272,21 +282,22 @@ Cette organisation toutefois, qui crée une classe prolétarienne et, par suite,
 
 Si j’ai reproduit ce génial tableau du mouvement ouvrier moderne, ce n’est pas pour en discuter chaque trait: il y aurait en plusieurs points, et notamment sur le nivellement des salaires, bien des réserves à faire. Mais j’ai voulu que le lecteur pût se poser utilement la question que je me pose ici moi-même: dans quelle mesure Marx a-t-il admis que l’organisation économique et politique des prolétaires faisait échec à la tendance de paupérisation qui est, selon lui, la loi même du capitalisme? Je crois qu’on peut répondre: dans une mesure très faible. Sans doute, les ouvriers ainsi groupés en classe et en parti remportent, surtout grâce aux divisions de la classe possédante, quelques avantages partiels: mais il semble bien que leur union dans le combat est le seul bénéfice substantiel qu’ils retirent du combat même. Donc la force de cohésion et de protestation des ouvriers s’accroît en vue d’un soulèvement général; leurs chances s’accroissent de mener à bien le mouvement révolutionnaire et de précipiter l’effondrement de la bourgeoisie. Mais en fait, et dans le fond même de leur vie actuelle, ils subissent, en n’y opposant que de trop faibles contrepoids, la loi de paupérisation prolétarienne. C’est même sans doute cette contradiction entre la paupérisation croissante subie par le prolétariat et la force croissante de revendication et d’action qui s’organise en lui qui apparaît à Marx comme le ressort des grands soulèvements prochains, comme la force immédiate de révolution. Les améliorations concrètes obtenues par l’effort ouvrier ne compensent qu’imparfaitement la dépréciation concrète que subit la vie ouvrière par la loi de la production bourgeoise. Dans le conflit des tendances qui se disputent le prolétariat, la tendance déprimante a la primauté dans le présent; c’est elle surtout qui agit sur la condition réelle de la classe ouvrière.
 
-Et puisqu’on parle de tendances, c’est dans ce sens qu’inclinait visiblement toute la pensée de Marx et de Engels. Je dirai presque que Marx avait besoin d’un prolétariat infiniment appauvri et dénué, dans sa conception dialectique de l’histoire moderne. Le prolétariat, pour être dans la dialectique hégélienne de Marx le moment humain, pour être vraiment l’idée même de l’humanité, devait à ce point être dépouillé de tout droit social, que l’humanité seule, infinie en détresse et en droit, subsistât en lui. Et comment pourrait-on se flatter de comprendre Marx sans descendre aux origines dialectiques, aux sources profondes de sa pensée? Sa *Critique de la philosophie hégélienne du droit*, parue en 1844 dans les *Annales germano-françaises*, est à cet égard un document décisif. « Où est donc, dit-il, la possibilité positive de l’émancipation allemande? Réponse: dans la formation d’une classe avec des chaînes radicales, d’une classe de la société bourgeoise, qui ne soit pas une classe de la société bourgeoise, d’un état, qui soit la dissolution de tout état, d’une sphère qui ait un caractère universel par la souffrance universelle et qui ne revendique aucun droit particulier, parce que ce n’est point une injustice particulière, mais l’injustice totale qui est accomplie sur lui, qui ne puisse faire appel à aucun titre historique, mais seulement au titre d’humanité, qui soit non pas en opposition particulière avec telle ou telle conséquence, mais en opposition générale avec tous les principes de l’État allemand, d’une sphère enfin qui ne puisse s’émanciper elle-même, sans s’émanciper de toutes les autres sphères de la société, et sans émanciper par toutes les autres sphères de la société, qui, en un mot, soit la perte totale de l’homme, et qui ne puisse par conséquent se retrouver elle-même que par l’entière restitution de l’homme. »
+Et puisqu’on parle de tendances, c’est dans ce sens qu’inclinait visiblement toute la pensée de Marx et de Engels. Je dirai presque que Marx avait besoin d’un prolétariat infiniment appauvri et dénué, dans sa conception dialectique de l’histoire moderne. Le prolétariat, pour être dans la dialectique hégélienne de Marx le moment humain, pour être vraiment l’idée même de l’humanité, devait à ce point être dépouillé de tout droit social, que l’humanité seule, infinie en détresse et en droit, subsistât en lui. Et comment pourrait-on se flatter de comprendre Marx sans descendre aux origines dialectiques, aux sources profondes de sa pensée? Sa *Critique de la philosophie hégélienne du droit*, parue en 1844 dans les *Annales germano-françaises*, est à cet égard un document décisif. « Où est donc, dit-il, la possibilité positive de l’émancipation allemande? Réponse: dans la formation d’une classe avec des chaînes radicales, d’une classe de la société bourgeoise, qui ne soit pas une classe de la société bourgeoise, d’un état, qui soit la dissolution de tout état, d’une sphère qui ait un caractère universel par la souffrance universelle et qui ne revendique aucun droit particulier, parce que ce n’est point une injustice particulière, mais l’injustice totale qui est accomplie sur lui, qui ne puisse faire appel à aucun titre historique, mais seulement au titre d’humanité, qui soit non pas en opposition particulière avec telle ou telle conséquence, mais en opposition générale avec tous les principes de l’État allemand, d’une sphère enfin qui ne puisse s’émanciper elle-même, sans s’émanciper de toutes les autres sphères de la société, et sans émanciper par là toutes les autres sphères de la société, qui, en un mot, soit la perte totale de l’homme, et qui ne puisse par conséquent se retrouver elle-même que par l’entière restitution de l’homme. »
 
 J’entends bien que c’est de l’Allemagne que parle ici Marx, et des conditions particulières de son affranchissement. Je sais qu’il reconnaît aux classes sociales de la France un plus haut idéalisme historique, qu’elles ont, selon lui, l’habitude de se considérer comme les gardiennes de l’intérêt universel et qu’il suffira en France, pour que s’accomplisse l’entière émancipation, que cette action idéaliste passe de la bourgeoisie, en qui la mission humaine est limitée et contrariée par des soucis de propriété, au prolétariat français, en qui la mission humaine peut développer sans obstacle son universalité.
 
-Oui, c’est de l’Allemagne et du prolétariat allemand qu’il s’agit. Mais qui ne voit que, malgré les différences ethniques et historiques, il est pour Marx une figure du prolétariat et même, par son absolu dénuement, la figure suprême? C’est donc sous une transposition hégélienne du christianisme que Marx se représente le mouvement moderne d’émancipation. De même que le Dieu chrétien s’est abaissé au plus bas de l’humanité souffrante pour relever l’humanité toute entière, de même que le sauveur, pour sauver en effet tous les hommes, a se réduire à ce degré de dénuement tout voisin de l’animalité, au-dessous duquel ne se pouvait rencontrer aucun homme, de même que cet abaissement infini de Dieu était la condition du relèvement infini de l’homme, de même dans la dialectique de Marx, le prolétariat, le Sauveur moderne, a être dépouillé de toute garantie, dévêtu de tout droit, abaissé au plus profond du néant historique et social, pour relever en se relevant toute l’humanité. Et comme le dieu-homme, pour rester dans sa mission, a rester pauvre, souffrant et humilié jusqu’au jour triomphal de la résurrection, jusqu’à cette victoire particulière sur la mort qui a affranchi de la mort toute l’humanité, ainsi le prolétariat reste d’autant mieux dans sa mission dialectique, que, jusqu’au soulèvement final, jusqu’à la résurrection révolutionnaire de l’humanité, il porte, comme une croix toujours plus pesante, la loi essentielle d’oppression et de dépression du capitalisme. De évidemment, chez Marx, une tendance originelle à accueillir difficilement l’idée d’un relèvement partiel du prolétariat. De une sorte de joie, où il entre quelque mysticité dialectique, à constater les forces d’écrasement qui pèsent sur les prolétaires.
+Oui, c’est de l’Allemagne et du prolétariat allemand qu’il s’agit. Mais qui ne voit que, malgré les différences ethniques et historiques, il est pour Marx une figure du prolétariat et même, par son absolu dénuement, la figure suprême? C’est donc sous une transposition hégélienne du christianisme que Marx se représente le mouvement moderne d’émancipation. De même que le Dieu chrétien s’est abaissé au plus bas de l’humanité souffrante pour relever l’humanité toute entière, de même que le sauveur, pour sauver en effet tous les hommes, a dû se réduire à ce degré de dénuement tout voisin de l’animalité, au-dessous duquel ne se pouvait rencontrer aucun homme, de même que cet abaissement infini de Dieu était la condition du relèvement infini de l’homme, de même dans la dialectique de Marx, le prolétariat, le Sauveur moderne, a dû être dépouillé de toute garantie, dévêtu de tout droit, abaissé au plus profond du néant historique et social, pour relever en se relevant toute l’humanité. Et comme le dieu-homme, pour rester dans sa mission, a dû rester pauvre, souffrant et humilié jusqu’au jour triomphal de la résurrection, jusqu’à cette victoire particulière sur la mort qui a affranchi de la mort toute l’humanité, ainsi le prolétariat reste d’autant mieux dans sa mission dialectique, que, jusqu’au soulèvement final, jusqu’à la résurrection révolutionnaire de l’humanité, il porte, comme une croix toujours plus pesante, la loi essentielle d’oppression et de dépression du capitalisme. De là évidemment, chez Marx, une tendance originelle à accueillir difficilement l’idée d’un relèvement partiel du prolétariat. De une sorte de joie, où il entre quelque mysticité dialectique, à constater les forces d’écrasement qui pèsent sur les prolétaires.
 
 Marx se trompait. Ce n’est pas du dénuement absolu que pouvait venir la libération absolue. Quelque pauvre que fût le prolétaire allemand, il n’était pas la pauvreté suprême. D’abord dans l’ouvrier moderne il y a d’emblée toute la part d’humanité conquise par l’abolition des sauvageries et des barbaries premières, par l’abolition de l’esclavage et du servage. Puis, quelque médiocres que fussent en effet à ce moment les titres historiques propres des prolétaires allemands, ils n’en étaient point tout à fait démunis. Leur histoire, depuis la Révolution française, n’était pas tout à fait vide. Et surtout, par leur sympathie pour l’action émancipatrice des prolétaires français, des ouvriers du 14 juillet, des 5 et 6 octobre, du 10 août, des sections parisiennes, ils avaient une part dans les titres historiques du prolétariat français, devenus des titres universels, comme la Déclaration des Droits de l’homme avait été un symbole universel, comme la chute de la Bastille avait été une délivrance universelle. Au moment même où Marx écrivait pour le prolétariat allemand ces paroles de mystique abaissement et de mystique résurrection, les prolétaires allemands, comme d’ailleurs Marx lui-même, tournaient leur cœur et leurs yeux vers la France, vers la grande patrie des titres historiques du prolétariat. Mais quoi d’étrange que Marx, avec cette conception dialectique première, ait accordé la primauté, dans l’évolution capitaliste, à la tendance de dépression? Quoi d’étonnant que dans le *Capital* encore il ait écrit que « l’oppression, l’esclavage, l’exploitation, la misère, s’accroissaient  mais aussi « la résistance de la classe ouvrière, sans cesse grossissante et de plus en plus disciplinée, unie et organisée par le mécanisme même de la production capitaliste  mettant encore ici en balance une force de dépression qui agit immédiatement et une force de résistance et d’organisation qui semble surtout préparer l’avenir?
 
-Engels, lui, s’est fait de l’inflexibilité du système capitaliste, de son impuissance à s’adapter à la moindre réforme, une idée si rigide et si stricte qu’il commet dans l’interprétation des mouvements sociaux les plus graves et les plus décisives erreurs. Il est difficile d’imaginer des méprises plus lourdes que celles qu’il commet à chaque pas dans son livre célèbre sur *la situation des classes laborieuses en Angleterre*. Il a partout des incompatibilités, des impossibilités, des contradictions insolubles et qui ne pouvaient se résoudre que par la Révolution. Il annonce en 1845, comme imminente et absolument inévitable en Angleterre, une Révolution ouvrière et communiste, qui sera la plus sanglante qu’ait vue l’histoire. Les pauvres égorgeront les riches et brûleront les châteaux. Il n’y a pas de doute possible à cet égard. « Nulle part il n’est aussi facile de prophétiser qu’en Angleterre, parce qu’ici tous les développements sociaux sont d’une netteté et d’une acuité extrêmes. La révolution *doit* venir, et il est déjà trop tard pour introduire une solution pacifique. » Étrange vue sur ce pays d’Angleterre, si habile toujours aux évolutions et aux compromis! Il pousse si loin son intransigeance sociale qu’il en arrive à tenir sur les grandes questions précises qui sont posées à ce moment le langage des conservateurs les plus têtus. Comme à eux, tout progrès politique et social lui paraît impossible dans le système présent. Les chartistes acculent l’Angleterre ou à l’abîme ou à l’entière révolution communiste. Ils demandent le suffrage universel: mais il est inconciliable avec la monarchie; ils demandent la journée de dix heures: mais elle est inconciliable dans le système capitaliste avec les exigences de la production; et son effet, vraiment excellent, sera d’obliger l’Angleterre à entrer sous peine de ruine dans des voies toutes nouvelles. « Les arguments d’économie nationale des fabricants, écrit Engels, que le bill des dix heures accroîtra les frais de production, que par l’industrie anglaise sera rendue incapable de lutter contre la concurrence étrangère, que le salaire du travail tombera nécessairement, sont à moitié vrais: mais ils ne prouvent qu’une chose, c’est que la grandeur industrielle de l’Angleterre ne peut être maintenue que par le traitement barbare infligé aux ouvriers, par la destruction de la santé, par la décadence sociale, physique et intellectuelle de générations entières. Naturellement si la journée de dix heures devenait une mesure légale définitive, l’Angleterre serait ruinée par; mais parce que cette loi entraînerait nécessairement après elle d’autres mesures, qui obligeraient l’Angleterre à entrer dans une voie tout autre que celle qui a été suivie jusqu’ici, cette loi sera un progrès. »
+Engels, lui, s’est fait de l’inflexibilité du système capitaliste, de son impuissance à s’adapter à la moindre réforme, une idée si rigide et si stricte qu’il commet dans l’interprétation des mouvements sociaux les plus graves et les plus décisives erreurs. Il est difficile d’imaginer des méprises plus lourdes que celles qu’il commet à chaque pas dans son livre célèbre sur *la situation des classes laborieuses en Angleterre*. Il a vu partout des incompatibilités, des impossibilités, des contradictions insolubles et qui ne pouvaient se résoudre que par la Révolution. Il annonce en 1845, comme imminente et absolument inévitable en Angleterre, une Révolution ouvrière et communiste, qui sera la plus sanglante qu’ait vue l’histoire. Les pauvres égorgeront les riches et brûleront les châteaux. Il n’y a pas de doute possible à cet égard. « Nulle part il n’est aussi facile de prophétiser qu’en Angleterre, parce qu’ici tous les développements sociaux sont d’une netteté et d’une acuité extrêmes. La révolution *doit* venir, et il est déjà trop tard pour introduire une solution pacifique. » Étrange vue sur ce pays d’Angleterre, si habile toujours aux évolutions et aux compromis! Il pousse si loin son intransigeance sociale qu’il en arrive à tenir sur les grandes questions précises qui sont posées à ce moment le langage des conservateurs les plus têtus. Comme à eux, tout progrès politique et social lui paraît impossible dans le système présent. Les chartistes acculent l’Angleterre ou à l’abîme ou à l’entière révolution communiste. Ils demandent le suffrage universel: mais il est inconciliable avec la monarchie; ils demandent la journée de dix heures: mais elle est inconciliable dans le système capitaliste avec les exigences de la production; et son effet, vraiment excellent, sera d’obliger l’Angleterre à entrer sous peine de ruine dans des voies toutes nouvelles. « Les arguments d’économie nationale des fabricants, écrit Engels, que le bill des dix heures accroîtra les frais de production, que par là l’industrie anglaise sera rendue incapable de lutter contre la concurrence étrangère, que le salaire du travail tombera nécessairement, sont à moitié vrais: mais ils ne prouvent qu’une chose, c’est que la grandeur industrielle de l’Angleterre ne peut être maintenue que par le traitement barbare infligé aux ouvriers, par la destruction de la santé, par la décadence sociale, physique et intellectuelle de générations entières. Naturellement si la journée de dix heures devenait une mesure légale définitive, l’Angleterre serait ruinée par; là mais parce que cette loi entraînerait nécessairement après elle d’autres mesures, qui obligeraient l’Angleterre à entrer dans une voie tout autre que celle qui a été suivie jusqu’ici, cette loi sera un progrès. »
 
 Quel esprit de défiance à l’égard des réformes partielles! Quelles limites étroites assignées aux facultés de transformation du régime industriel! Et quand en 1892, cinquante ans après, Engels réédite ce livre, il ne songe pas un moment à se demander par quel vice de pensée, par quelle erreur systématique il a été induit à des idées aussi fausses sur le mouvement politique et social de l’Angleterre. Il aime mieux se complaire dans une œuvre que l’histoire a presque toute démentie. Il est donc tout naturel de supposer que Engels, avec cette façon première de comprendre les choses, a incliné toujours, comme Marx, à donner aux forces de dépression qui abaissent en régime capitaliste la classe ouvrière, la primauté sur les forces de relèvement.
 
 Mais, quelle que soit l’interprétation donnée sur ce point à la pensée incertaine et obscure de Marx et de Engels, il importe peu. L’essentiel, c’est que nul des socialistes, aujourd’hui, n’accepte la théorie de la paupérisation absolue du prolétariat. Les uns ouvertement, les autres avec des précautions infinies, quelques-uns avec une malicieuse bonhomie viennoise, tous déclarent qu’il est faux que dans l’ensemble la condition économique matérielle des prolétaires aille en empirant. Des tendances de dépression et des tendances de relèvement, ce ne sont pas au total, et dans la réalité immédiate de la vie, les tendances dépressives qui l’emportent. Dès lors il n’est plus permis de répéter après Marx et Engels que le système capitaliste périra parce qu’il n’assure même pas à ceux qu’il exploite le minimum nécessaire à la vie. Dès lors encore, il devient puéril d’attendre qu’un cataclysme économique menaçant le prolétariat dans sa vie même provoque, sous la révolte de l’instinct vital, « l’effondrement violent de la bourgeoisie ». Ainsi, les deux hypothèses, l’une historique, l’autre économique, d’où devait sortir, dans la pensée du *Manifeste communiste*, la soudaine Révolution prolétarienne, la Révolution de dictature ouvrière, sont également ruinées.
 
-Ni il n’y aura dans l’ordre politique une révolution bourgeoise que le prolétariat révolutionnaire puisse soudain chevaucher; ni il n’y aura dans l’ordre économique un cataclysme, une catastrophe qui, sur les ruines du capitalisme effondré, suscite en un jour la domination de classe du prolétariat communiste et un système nouveau de production. Ces hypothèses n’ont pas été vaines. Si le prolétariat n’a se saisir d’aucune des révolutions bourgeoises, il s’est poussé cependant depuis cent vingt années à travers les agitations de la bourgeoisie révolutionnaire, et il continuera encore, sous les formes nouvelles que développe la démocratie, à tirer parti des inévitables conflits intérieurs de la bourgeoisie. S’il n’y a pas réaction totale et révolutionnaire de l’instinct vital du prolétariat sous un cataclysme total du capitalisme, il y a d’innombrables crises qui, en attestant le désordre intime de la production capitaliste, ont naturellement excité les prolétaires à préparer un ordre nouveau. Mais où l’erreur commence, c’est lorsqu’on attend en effet la chute soudaine du capitalisme et l’avènement soudain du prolétariat ou d’un grand ébranlement politique de la société bourgeoise, ou d’un grand ébranlement économique de la production bourgeoise.
+Ni il n’y aura dans l’ordre politique une révolution bourgeoise que le prolétariat révolutionnaire puisse soudain chevaucher; ni il n’y aura dans l’ordre économique un cataclysme, une catastrophe qui, sur les ruines du capitalisme effondré, suscite en un jour la domination de classe du prolétariat communiste et un système nouveau de production. Ces hypothèses n’ont pas été vaines. Si le prolétariat n’a
+pu se saisir d’aucune des révolutions bourgeoises, il s’est poussé cependant depuis cent vingt années à travers les agitations de la bourgeoisie révolutionnaire, et il continuera encore, sous les formes nouvelles que développe la démocratie, à tirer parti des inévitables conflits intérieurs de la bourgeoisie. S’il n’y a pas eu réaction totale et révolutionnaire de l’instinct vital du prolétariat sous un cataclysme total du capitalisme, il y a eu d’innombrables crises qui, en attestant le désordre intime de la production capitaliste, ont naturellement excité les prolétaires à préparer un ordre nouveau. Mais où l’erreur commence, c’est lorsqu’on attend en effet la chute soudaine du capitalisme et l’avènement soudain du prolétariat ou d’un grand ébranlement politique de la société bourgeoise, ou d’un grand ébranlement économique de la production bourgeoise.
 
 Ce n’est pas par le contre-coup imprévu des agitations politiques que le prolétariat arrivera au pouvoir, mais par l’organisation méthodique et légale de ses propres forces sous la loi de la démocratie et du suffrage universel. Ce n’est pas par l’effondrement de la bourgeoisie capitaliste, c’est par la croissance du prolétariat que l’ordre communiste s’installera graduellement dans notre société. À quiconque accepte ces vérités désormais nécessaires, des méthodes précises et sûres de transformation sociale et de progressive organisation ne tardent pas à apparaître. Ceux qui ne les acceptent pas nettement, ceux qui ne prennent pas vraiment au sérieux les résultats décisifs du mouvement prolétarien depuis un siècle, ceux qui rétrogradent jusqu’au *Manifeste communiste* si visiblement dépassé par les événements, ou qui mêlent aux pensées directes et vraies que la réalité présente leur suggère des restes de pensées anciennes d’où la vérité a fui, ceux-là se condamnent eux-mêmes à vivre dans le chaos.
 
@@ -296,11 +307,12 @@ Je ne veux, dans cette introduction, ajouter qu’un mot, qui a un rapport direc
 
 Maxime Leroy, dans *La revue blanche*, m’a fait quelques objections: il me dit que l’usufruit, l’usage, l’habitation, l’hypothèque, la copropriété des gros murs et escaliers, etc., sont des droits anciens qui n’impliquent en aucune manière un droit social nouveau.
 
-Mais il y a un malentendu. Je n’ai jamais dit que ce fussent des formes nouvelles, encore moins des ébauches de copropriété sociale. J’ai au contraire toujours rappelé que c’était au profit d’autres individus qu’était limité le droit de l’individu. Mais il reste vrai que la propriété, même individuelle, est extrêmement complexe, qu’elle est formée de droits très divers, tantôt réunis dans la main d’un seul individu, tantôt dispersés dans les mains de plusieurs; qu’elle est bien loin d’être un bloc indécomposable et une quantité simple, qu’il y a dès lors quelque enfantillage à se donner, *in abstracto*, comme le défenseur de la propriété individuelle, et qu’on est mal fondé en outre à nous reprocher l’extrême complication du concept de la propriété communiste, qui enveloppera le droit de la nation, le droit des groupes intermédiaires et le droit des individus. C’est là, en ce point, tout ce que j’ai voulu démontrer.
+Mais il y a un malentendu. Je n’ai jamais dit que ce fussent là des formes nouvelles, encore moins des ébauches de copropriété sociale. J’ai au contraire toujours rappelé que c’était au profit d’autres individus qu’était limité le droit de l’individu. Mais il reste vrai que la propriété, même individuelle, est extrêmement complexe, qu’elle est formée de droits très divers, tantôt réunis dans la main d’un seul individu, tantôt dispersés dans les mains de plusieurs; qu’elle est bien loin d’être un bloc indécomposable et une quantité simple, qu’il y a dès lors quelque enfantillage à se donner, *in abstracto*, comme le défenseur de la propriété individuelle, et qu’on est mal fondé en outre à nous reprocher l’extrême complication du concept de la propriété communiste, qui enveloppera le droit de la nation, le droit des groupes intermédiaires et le droit des individus. C’est là, en ce point, tout ce que j’ai voulu démontrer.
 
 Leroy dit: « Ce qu’il faut constater, c’est que toutes les législations ont apporté des restrictions au droit de propriété individuelle comme à tous les droits individuels… L’individualisme juridique absolu ne peut être qu’une entité métaphysique. »
 
-Sans doute: mais ce que je note, c’est d’abord que la Révolution française elle-même, malgré sa préoccupation individualiste, a porté à la propriété individuelle, dans l’ordre de l’héritage, une atteinte sans précédent. Leroy me dit que « le principe de l’égalité des partages était un principe coutumier déjà appliqué en Germanie et dans la Grèce d’avant Solon ». Il y aurait sans doute beaucoup à dire sur cet objet: mais quelle distance entre ces coutumes anciennes et la législation vigoureuse de la Convention! Et surtout, comment Leroy n’a-t-il pas que ce qui fait l’intérêt de la législation révolutionnaire c’est son apparente antinomie? C’est au nom du droit des individus et pour le sauvegarder, que la révolution est obligée de constituer un domaine familial commun et intangible. L’individualisme concret se traduit ici par un communisme familial: de même, lorsque la société aura souci de *tous les individus*, lorsqu’elle verra et protégera en eux contre toutes les usurpations, non pas les héritiers désignés de tel ou tel patrimoine familial, mais les héritiers du patrimoine humain, c’est le communisme social qui sera la forme suprême et la suprême garantie de ce haut individualisme universel. Que ce soit la logique individualiste qui ait abouti au collectivisme familial, voilà qui est nouveau dans le monde et je m’étonne que Leroy me rappelle aux forêts de la Germanie.
+Sans doute: mais ce que je note, c’est d’abord que la Révolution française elle-même, malgré sa préoccupation individualiste, a porté à la propriété individuelle, dans l’ordre de l’héritage, une atteinte sans précédent. Leroy me dit que « le principe de l’égalité des partages était un principe coutumier déjà appliqué en Germanie et dans la Grèce d’avant Solon ». Il y aurait sans doute beaucoup à dire sur cet objet: mais quelle distance entre ces coutumes anciennes et la législation vigoureuse de la Convention! Et surtout, comment Leroy n’a-t-il pas vu
+que ce qui fait l’intérêt de la législation révolutionnaire c’est son apparente antinomie? C’est au nom du droit des individus et pour le sauvegarder, que la révolution est obligée de constituer un domaine familial commun et intangible. L’individualisme concret se traduit ici par un communisme familial: de même, lorsque la société aura souci de *tous les individus*, lorsqu’elle verra et protégera en eux contre toutes les usurpations, non pas les héritiers désignés de tel ou tel patrimoine familial, mais les héritiers du patrimoine humain, c’est le communisme social qui sera la forme suprême et la suprême garantie de ce haut individualisme universel. Que ce soit la logique individualiste qui ait abouti au collectivisme familial, voilà qui est nouveau dans le monde et je m’étonne que Leroy me rappelle aux forêts de la Germanie.
 
 En second lieu, ce que j’ai noté c’est que dans cette société individualiste la propriété individuelle subit un refoulement incessant et une incessante dénaturation. Leroy en convient pour toute une catégorie de lois: « Aussi, dit-il, c’est moins dans le Code civil de 1804, qui n’est que le proche passé remanié, qu’il faut chercher le droit nouveau, que dans les lois sociales postérieures qui, ainsi que le remarque Jaurès, constituent, elles, de véritables dépossessions dans un sens collectiviste: droit de grève, inspection du travail, etc. » Cela est très important et suffirait à montrer la frivolité et l’inconsistance doctrinale des radicaux, qui se proclament contre nous les sauveurs de la propriété individuelle et qui ne paraissent pas se douter que les lois sociales auxquelles ils consentent sous l’action de la classe ouvrière en sont une perpétuelle restriction. Mais s’il serait puéril de chercher dans le Code Napoléon les traits du droit nouveau, il y a intérêt à montrer que, même dans le Code civil, même en dehors de la législation sociale que la classe ouvrière a peu à peu imposée, la propriété individuelle a des facultés presque illimitées de décomposition, qu’elle se prête à toutes sortes de démembrements et que les rapports mêmes des propriétés individuelles se marquent par de réciproques expropriations partielles.
 
@@ -312,7 +324,7 @@ Il y a onze ans, au moment où la démocratie socialiste allemande élaborait so
 
 Ici je cite textuellement, d’après la lettre de Engels qui vient d’être trouvée dans les papiers de Liebknecht et que publie la revue de Kautsky, la *Neue Zeit*:
 
-« On se dit à soi-même et au parti que la société d’aujourd’hui vers le socialisme par une évolution interne, et on ne se demande pas si, par cette évolution même, elle ne brisera point les formes, les enveloppes de la constitution actuelle.
+« On se dit à soi-même et au parti que la société d’aujourd’hui va vers le socialisme par une évolution interne, et on ne se demande pas si, par cette évolution même, elle ne brisera point les formes, les enveloppes de la constitution actuelle.
 
 On parle comme si l’Allemagne n’avait point à s’évader des chaînes d’un ordre politique absolutiste et chaotique. *Il est permis de se représenter que la vieille société pourra se transformer pacifiquement en la nouvelle dans les pays où la représentation du peuple concentre en soi tous les pouvoirs, où l’on peut faire constitutionnellement ce que l’on veut dès qu’on a la majorité du peuple derrière soi, dans les Républiques démocratiques comme la France et l’Amérique*, dans les monarchies comme l’Angleterre où la dynastie est impuissante contre le peuple. Mais en Allemagne, où le gouvernement est presque tout-puissant et où le Reichstag et les autres corps représentatifs sont destitués de pouvoir réel, tenir un pareil langage c’est se lier à l’absolutisme tout nu.
 
@@ -320,7 +332,7 @@ Si une chose est certaine, c’est que notre parti et la classe ouvrière ne peu
 
 De ces remarquables paroles de Engels, je ne veux retenir aujourd’hui que deux points. Le premier, c’est que, pour l’illustre ami de Marx, la République démocratique n’est pas, comme le disent si souvent chez nous de prétendus doctrinaires du marxisme, une forme purement bourgeoise, qui importe aussi peu au prolétariat que toute autre forme gouvernementale. Mais la République est, selon Engels, la forme politique du socialisme: elle l’annonce, elle le prépare, elle le contient même déjà en quelque mesure, puisque seule elle y peut conduire par une évolution légale, sans rupture de continuité.
 
-C’est donc nous qui étions fidèles à la véritable pensée marxiste, lorsque dans la crise des libertés françaises nous avons défendu la République contre tous ses ennemis. Et ceux qui, sous prétexte de révolution et de pureté doctrinale, se réfugiaient tristement dans l’abstention politicienne, ceux-là désertaient la pensée socialiste. Ils désertaient aussi la tradition révolutionnaire du prolétariat français. Engels parle de la République de 1793, de cette Révolution que quelques socialistes français déclarent exclusivement bourgeoise, et qui à un moment fut, selon Engels, l’instrument approprié de la dictature prolétarienne. Or, avant-hier, en cherchant aux Archives, avec Gabriel Deville, des documents sur la Révolution, j’y ai avec un tressaillement de joie ce fragment d’un journal de Babeuf. Babeuf se félicite d’avoir défendu la Révolution et la République, même quand elles étaient aux mains des persécuteurs du peuple. Il se félicite d’avoir sauvé la République au risque même de sauver en même temps les hommes indignes qui la représentaient: « Oui, dit-il, si les royalistes n’ont pas triomphé au 13 vendémiaire, c’est que, dans ce grand danger de la liberté publique, les démocrates sentirent que, pour un intérêt aussi sacré, ils devaient, au péril de leurs jours, sauver ceux de leurs persécuteurs qui l’avaient tant trahie, mais ne pouvaient périr eux-mêmes sans qu’elle succombât. » Admirables paroles, et qui crient contre le citoyen Vaillant. Elles ne laissent rien subsister des prétextes par lesquels il essayait de couvrir son abstention et sa politique d’équilibre aux jours du péril républicain, dans la crise boulangiste et dans la crise nationaliste. C’est par une usurpation de titre qu’il prétend se rattacher au babouvisme; c’est nous qui avons été, en ces jours troublés, fidèles au communisme révolutionnaire de la France.
+C’est donc nous qui étions fidèles à la véritable pensée marxiste, lorsque dans la crise des libertés françaises nous avons défendu la République contre tous ses ennemis. Et ceux qui, sous prétexte de révolution et de pureté doctrinale, se réfugiaient tristement dans l’abstention politicienne, ceux-là désertaient la pensée socialiste. Ils désertaient aussi la tradition révolutionnaire du prolétariat français. Engels parle de la République de 1793, de cette Révolution que quelques socialistes français déclarent exclusivement bourgeoise, et qui à un moment fut, selon Engels, l’instrument approprié de la dictature prolétarienne. Or, avant-hier, en cherchant aux Archives, avec Gabriel Deville, des documents sur la Révolution, j’y ai lu avec un tressaillement de joie ce fragment d’un journal de Babeuf. Babeuf se félicite d’avoir défendu la Révolution et la République, même quand elles étaient aux mains des persécuteurs du peuple. Il se félicite d’avoir sauvé la République au risque même de sauver en même temps les hommes indignes qui la représentaient: « Oui, dit-il, si les royalistes n’ont pas triomphé au 13 vendémiaire, c’est que, dans ce grand danger de la liberté publique, les démocrates sentirent que, pour un intérêt aussi sacré, ils devaient, au péril de leurs jours, sauver ceux de leurs persécuteurs qui l’avaient tant trahie, mais ne pouvaient périr eux-mêmes sans qu’elle succombât. » Admirables paroles, et qui crient contre le citoyen Vaillant. Elles ne laissent rien subsister des prétextes par lesquels il essayait de couvrir son abstention et sa politique d’équilibre aux jours du péril républicain, dans la crise boulangiste et dans la crise nationaliste. C’est par une usurpation de titre qu’il prétend se rattacher au babouvisme; c’est nous qui avons été, en ces jours troublés, fidèles au communisme révolutionnaire de la France.
 
 Mais les paroles de Engels nous révèlent encore à quel point les socialistes allemands se préoccupaient des moyens de réaliser le communisme. Engels regrette passionnément qu’il n’y ait pas une République allemande. Et il laisse entrevoir qu’autant il lui répugnerait de voir des socialistes ministres sous un empereur, autant il lui paraîtrait naturel qu’ils prissent part à la direction gouvernementale d’une république démocratique évoluant vers le socialisme. Liebknecht, comme on le verra par les fragments cités, allait plus loin, puisqu’il prévoyait la participation des socialistes au gouvernement, même sous la constitution impériale; mais quoi qu’il en soit de la question ministérielle, tout à fait secondaire, le problème qui les obsédait tous était celui-ci: comment passer de la société bourgeoise à la société communiste? Par quels chemins? Par quelle évolution? C’est là, j’ose le dire, le problème qui est toujours présent à notre pensée. C’est à la solution théorique et pratique de ce problème que nous avons donné, sans réserve et sans retour, tout notre effort d’esprit, tout notre effort d’action.
 
@@ -332,7 +344,7 @@ Voilà la pensée qui m’a animé dès le début de la bataille. Voilà la mét
 
 J’ai vu, il y a quatre ans, par l’odieux soulèvement d’ignorance et de barbarie, par le triste fléchissement des volontés et des consciences, qu’il ne suffisait pas de pousser et de percer vers le socialisme, qu’il fallait encore raffermir la liberté républicaine ébranlée. Quand l’ouvrier mineur, qui enfonce son pic dans la houille et qui la détache bloc à bloc, s’aperçoit soudain que la galerie est ébranlée, que les appuis fléchissent et que le plafond s’abaisse, il dépose un moment le pic, et il raffermit les appuis. Dira-t-on qu’il s’est arrêté dans sa marche et qu’il a quitté le vigoureux outil offensif? Non, il a au contraire assuré la suite et le progrès de son travail.
 
-J’ai aussi par Lille, Roubaix, Paris, Carmaux, Rive-de-Gier, que la puissance capitaliste était grande encore, plus grande et plus résistante que Guesde ne nous l’avait dit. Et j’ai compris qu’il nous faudrait un long et immense effort, une longue suite d’œuvres, pour désarmer les préjugés les plus violents, et pour pénétrer les consciences. Et il ne m’a pas paru indifférent, pour dissiper une part des préjugés hostiles, que la société bourgeoise fût obligée elle-même, en une heure de crise, d’appeler un socialiste à une part du pouvoir. Je crois que, quoi qu’il advienne et quand même l’expérience ne serait jamais reprise, cet événement, dans un avenir prochain, servira la propagande de tous. J’ai cru, même à travers des circonstances difficiles, qu’il valait la peine de laisser cette combinaison prendre par sa durée une importance historique. Je pense encore qu’il serait funeste d’y mettre fiévreusement un terme.
+J’ai vu aussi par Lille, Roubaix, Paris, Carmaux, Rive-de-Gier, que la puissance capitaliste était grande encore, plus grande et plus résistante que Guesde ne nous l’avait dit. Et j’ai compris qu’il nous faudrait un long et immense effort, une longue suite d’œuvres, pour désarmer les préjugés les plus violents, et pour pénétrer les consciences. Et il ne m’a pas paru indifférent, pour dissiper une part des préjugés hostiles, que la société bourgeoise fût obligée elle-même, en une heure de crise, d’appeler un socialiste à une part du pouvoir. Je crois que, quoi qu’il advienne et quand même l’expérience ne serait jamais reprise, cet événement, dans un avenir prochain, servira la propagande de tous. J’ai cru, même à travers des circonstances difficiles, qu’il valait la peine de laisser cette combinaison prendre par sa durée une importance historique. Je pense encore qu’il serait funeste d’y mettre fiévreusement un terme.
 
 Mais ce n’est pas seulement pour obéir aux décisions de principe de nos congrès, c’est par l’effet d’une conviction personnelle très réfléchie, que je dis très nettement qu’il me paraîtrait mauvais de faire entrer le Parti socialiste dans les combinaisons gouvernementales qui suivront. Il faut d’abord que le Parti socialiste se donne à lui-même le temps de juger à distance les effets bons et mauvais de la participation. Il faut qu’il puisse situer les événements dans une juste perspective. Et il faut aussi qu’il réserve d’abord tout son effort à déployer devant le Parlement et devant le pays son programme d’action agrandi et renouvelé. Il le fera avec l’autorité plus pressante que lui donne maintenant le rôle décisif joué par lui dans de grandes crises de la liberté et de la nation. Il le fera devant des esprits moins brutalement prévenus, plus ouverts aux libertés nouvelles. Il le fera sans se désintéresser un moment des parcelles de réformes qu’il pourra obtenir du gouvernement républicain, sans stériliser par une opposition systématique le ministère où il ne sera pas représenté, mais avec le souci de donner toujours toute la mesure de sa pensée.
 
@@ -346,7 +358,7 @@ Le mouvement économique n’a pas à la campagne la même forme qu’à la vill
 
 Enfin, l’effet de la machine est exactement le contraire, à la campagne, de ce qu’il est à la ville. Dans l’industrie, la machine supprime parfois des bras, mais ce n’est que momentanément; elle suscite des formes nouvelles d’activité, et c’est ainsi qu’à mesure que se développe le machinisme, s’accroît aussi le chiffre de la population ouvrière. Et les petits artisans étant transformés en prolétaires, l’effet de la machine est d’accroître le prolétariat industriel. Au contraire, dans l’ordre agricole, la machine, semeuse, faucheuse, moissonneuse, lieuse, batteuse, supprime purement et simplement des bras. Et ce sont les prolétaires qu’elle élimine. Les petits propriétaires ne sont pas supprimés par le machinisme comme les artisans. La machine agricole s’adapte en effet de plus en plus à la petite propriété, et bien loin de détruire le petit propriétaire, elle le dispense des frais de main-d’œuvre qu’il avait à supporter par exemple pour la moisson.
 
-Le prolétariat rural devenant de plus en plus rare, la croissance de la grande propriété se trouve naturellement arrêtée. Et par s’explique l’état à peu près stagnant de la propriété agricole en France.
+Le prolétariat rural devenant de plus en plus rare, la croissance de la grande propriété se trouve naturellement arrêtée. Et par là s’explique l’état à peu près stagnant de la propriété agricole en France.
 
 Dans la remarquable étude qu’il a faite de la propriété rurale, Gabriel Deville concluait à un mouvement de concentration, mais lent et peu marqué. Bien des causes sembleraient devoir agir dans le sens de la grande propriété. Il est naturel, par exemple, que les capitalistes urbains soient tentés de consolider en terres une petite partie de leur fortune grandissante. De plus, il y a des branches de la production agricole qui s’industrialisent de plus en plus, comme la culture betteravière, et qui semblent devoir subir la loi de groupement de l’industrie elle-même.
 
@@ -362,11 +374,12 @@ D’abord, tout naturellement, il semble malaisé d’instituer un puissant mouv
 
 Mais si les forts mouvements prolétariens y sont plus malaisés à susciter ou à organiser qu’ailleurs, on peut dire qu’ils y seraient d’une efficacité extraordinaire. Précisément parce que la main-d’œuvre s’y fait rare, elle y pourrait facilement devenir souveraine. Il n’y a pas d’armée de réserve à qui puisse faire appel la propriété bourgeoise. Celle-ci, dans certains vignobles, est à la merci de la coalition d’un nombre assez restreint de salariés. Et si quelques familles de métayers connus, estimés, et qu’il serait impossible de remplacer en bloc, s’entendaient dans telle ou telle région, il serait difficile à la propriété bourgeoise de ne pas accepter certaines clauses de travail plus favorables aux métayers.
 
-Il est vrai que beaucoup de propriétaires bourgeois aimeraient mieux renoncer à la culture et laisser pendant un an leurs domaines en sommeil, que de renoncer à une part de leurs revenus fonciers souvent assez maigres. Mais il y aurait une crise économique et sociale aiguë, d’où sortirait un long ébranlement. De sorte que la réduction du prolétariat constitue une menace pour la propriété foncière bourgeoise, comme l’accroissement et l’agglomération du prolétariat industriel constituent une menace pour la propriété capitaliste industrielle. Des deux côtés il n’y a d’issue que vers une forme nouvelle de propriété et de société.
+Il est vrai que beaucoup de propriétaires bourgeois aimeraient mieux renoncer à la culture et laisser pendant un an leurs domaines en sommeil, que de renoncer à une part de leurs revenus fonciers souvent assez maigres. Mais il y aurait là une crise économique et sociale aiguë, d’où sortirait un long ébranlement. De sorte que la réduction du prolétariat constitue une menace pour la propriété foncière bourgeoise, comme l’accroissement et l’agglomération du prolétariat industriel constituent une menace pour la propriété capitaliste industrielle. Des deux côtés il n’y a d’issue que vers une forme nouvelle de propriété et de société.
 
-Marx a dit que la révolution sociale serait au meilleur marché possible si elle pouvait indemniser les détenteurs actuels du capital. Il voulait dire par qu’il y avait intérêt pour le socialisme révolutionnaire à éviter l’exaspération suprême de la vieille société expropriée et les longues convulsions destructrices de richesse. Il est encore temps, pour la transformation de la propriété rurale, de recourir à des procédés amiables. L’état, les communes, les coopératives pourraient, soit par des obligations assez rapidement amorties, soit par des assignations sur les produits agricoles concentrés dans les magasins communaux, coopératifs et sociaux, commencer la transformation de la grande propriété foncière en propriété sociale, avec un triple caractère national, communal, syndical.
+Marx a dit que la révolution sociale serait au meilleur marché possible si elle pouvait indemniser les détenteurs actuels du capital. Il voulait dire par
+là qu’il y avait intérêt pour le socialisme révolutionnaire à éviter l’exaspération suprême de la vieille société expropriée et les longues convulsions destructrices de richesse. Il est encore temps, pour la transformation de la propriété rurale, de recourir à des procédés amiables. L’état, les communes, les coopératives pourraient, soit par des obligations assez rapidement amorties, soit par des assignations sur les produits agricoles concentrés dans les magasins communaux, coopératifs et sociaux, commencer la transformation de la grande propriété foncière en propriété sociale, avec un triple caractère national, communal, syndical.
 
-Les petits propriétaires ne seraient nullement effrayés par cette transformation graduelle qui ne les menacerait point et qui aurait des formes juridiques. Et ils se rattacheraient bientôt par des liens volontaires au grand centre d’action formé par la propriété communale ou coopérative. Il se produit en ce moment dans leur esprit des modifications lentes, peu sensibles, mais dont l’effet à la longue sera décisif. D’abord, ils ont beaucoup plus que jadis foi en la science. Les voilà maintenant qui recourent à la chimie agricole et au machinisme. Ils ont le sentiment très net qu’ils ne s’arrêteront plus dans cette voie. Ils ont concilier leur antique passion de la terre et de la propriété individuelle avec le souci des progrès techniques, puisque ces progrès sont applicables dans les limites de la petite propriété. Mais il est bien clair qu’engagés dans cette voie ils ne peuvent plus se reprendre, et que si, à l’avenir, l’application parfaite du machinisme exigeait de leur part une certaine renonciation à la rigueur du droit individuel, aux habitudes étroites de la culture parcellaire, ils seraient, si je puis dire, entraînés au delà de leur individualisme fermé par la puissance même du mouvement scientifique auquel ils se sont dès maintenant livrés.
+Les petits propriétaires ne seraient nullement effrayés par cette transformation graduelle qui ne les menacerait point et qui aurait des formes juridiques. Et ils se rattacheraient bientôt par des liens volontaires au grand centre d’action formé par la propriété communale ou coopérative. Il se produit en ce moment dans leur esprit des modifications lentes, peu sensibles, mais dont l’effet à la longue sera décisif. D’abord, ils ont beaucoup plus que jadis foi en la science. Les voilà maintenant qui recourent à la chimie agricole et au machinisme. Ils ont le sentiment très net qu’ils ne s’arrêteront plus dans cette voie. Ils ont pu concilier leur antique passion de la terre et de la propriété individuelle avec le souci des progrès techniques, puisque ces progrès sont applicables dans les limites de la petite propriété. Mais il est bien clair qu’engagés dans cette voie ils ne peuvent plus se reprendre, et que si, à l’avenir, l’application parfaite du machinisme exigeait de leur part une certaine renonciation à la rigueur du droit individuel, aux habitudes étroites de la culture parcellaire, ils seraient, si je puis dire, entraînés au delà de leur individualisme fermé par la puissance même du mouvement scientifique auquel ils se sont dès maintenant livrés.
 
 Le paysan propriétaire devient, presque à son insu, collectiviste pour la vente. Il est de plus en plus soumis à des crises de prix formidables. C’était, depuis des années, pour le blé. Et voici que l’heureuse et admirable renaissance de la vigne a cet effet terrible et paradoxal de ruiner les vignerons. Évidemment, une grande baisse de prix était rendue nécessaire par la fécondité du plant américain greffé, par l’excellence de deux récoltes successives. Cette baisse de prix, si elle s’était tenue dans de justes limites, aurait été bonne pour tous. Mais notre système économique et social est si déréglé que la baisse, soudain précipitée à un degré incroyable, a accablé les producteurs viticoles, ruinés par l’abondance même du produit. Aussi les producteurs paysans aspirent-ils à être délivrés de ces désordres ruineux du marché. Et si le blé, le vin étaient acquis par des fédérations de coopératives et par des fédérations de communes, si le prix en était déterminé selon l’abondance de la récolte, les frais d’exploitation scientifique et de perfectionnement et le salaire normal des travailleurs employés à la culture, les propriétaires paysans, affranchis de la spéculation, du parasitisme mercantile, de l’anarchie du marché, travailleraient avec la certitude allègre d’une rémunération équitable. Ce collectivisme de l’échange ne les effraie nullement.
 
@@ -390,7 +403,7 @@ J’ai à peine besoin de dire que ce travail qu’ils accomplissent pour eux-m�
 
 Et pourquoi la société communiste, habile à cultiver toutes la variété des joies, abolirait-elle celle-là? Que notre effort conscient dirige de plus en plus dans le sens du communisme le vaste mouvement social qui y incline par tant de pentes; mais une fois engagées dans cette direction, ce sont les forces variées de la vie qui détermineront elles-mêmes, librement, souverainement, leur mouvant équilibre.
 
-Je ne sais pas quelle conclusion la classe ouvrière du nord tirera des dernières élections, en particulier des élections de Lille. Elle a fait assurément un grand effort de propagande et de combat, et elle a témoigné, dans tout le département, d’une énergie qui se retrouvera aux prochaines batailles. Assurément aussi, les radicaux de Lille sont inexcusables, malgré les attaques violentes dirigées contre eux au premier tour, d’avoir favorisé ou d’avoir permis au second tour la victoire de la réaction cléricale. Enfin, partout la lutte est difficile aux socialistes. Partout ils se heurtent aux traditions persistantes du passé, aux forces égoïstes du présent. Pour toutes les fractions du parti socialiste, pour toutes ses *méthodes*, il y a des victoires et des échecs.
+Je ne sais pas quelle conclusion la classe ouvrière du nord tirera des dernières élections, en particulier des élections de Lille. Elle a fait assurément un grand effort de propagande et de combat, et elle a témoigné, dans tout le département, d’une énergie qui se retrouvera aux prochaines batailles. Assurément aussi, les radicaux de Lille sont inexcusables, malgré les attaques violentes dirigées contre eux au premier tour, d’avoir favorisé ou d’avoir permis au second tour la victoire de la réaction cléricale. Enfin, partout la lutte est difficile aux socialistes. Partout ils se heurtent aux traditions persistantes du passé, aux forces égoïstes du présent. Pour toutes les fractions du parti socialiste, pour toutes ses *méthodes*, il y a eu des victoires et des échecs.
 
 Mais il reste vrai qu’à Lille et dans la région du Nord a éclaté d’une façon déplorable la contradiction de pensée qui perdra le Parti ouvrier français. Il a deux conceptions rigoureusement opposées du mouvement social. De ces deux conceptions opposées dérivent deux tactiques contraires. Le Parti ouvrier français de Lille recourt successivement, et dans un très faible espace de temps, à ces deux tactiques: et comme elles sont inconciliables, il est clair qu’elles se paralysent et qu’elles le paralysent.
 
@@ -583,7 +596,7 @@ A quelles autres guerres extérieures ou civiles
 pensait Marx? Sans doute aux guerres qui
 affranchiraient l’Italie, et qui unifieraient
 l’Allemagne, que la débile bourgeoisie libérale
-du parlement de Francfort n’avait pas lier par
+du parlement de Francfort n’avait pas su lier par
 la liberté. Peut-être aussi avait-il accueilli la
 pensée de Engels, qui, voyageant en France après
 les journées de juin 1848, écrivait dans ses notes
@@ -618,9 +631,12 @@ moscovite, et ayant abouti ou tendant
 Maintenant que cette condition est réalisée, la
 classe ouvrière de l’Europe, et particulièrement la
 classe ouvrière de France, a le chantier et l’outil.
+De là à l'achèvement de l'œuvre, il y a loin.
 Aujourd’hui, comme il y a un demi-siècle, il faut se
 garder de la *phrase révolutionnaire* et comprendre
 profondément les lois de *l’évolution révolutionnaire* dans les temps nouveaux.
+
+RER MAJORITÉS RÉVOLUTIONNAIRES Het
 
 Ces grands changements sociaux qu’on nomme des
 révolutions ne peuvent pas ou ne peuvent plus être
@@ -632,7 +648,7 @@ faut le concours, l’adhésion de la majorité, de
 l’immense majorité.
 
 Il se peut — c’est un difficile problème d’histoire
-à résoudre — qu’il y ait des périodes et des
+à résoudre — qu’il y ait eu des périodes et des
 pays où la multitude humaine était si passive, si
 inconsistante, que les volontés fortes de quelques
 individus ou de quelques groupes la façonnaient.
@@ -651,6 +667,8 @@ majorité qui décide. Une société n’entre dans une
 forme nouvelle que lorsque l’immense majorité des
 individus qui la composent réclame ou accepte un
 
+changement.
+
 Cela est évident pour la Révolution de 1789. Elle
 n’a éclaté, elle n’a abouti que parce que l’immense
 majorité, on peut dire la presque totalité du
@@ -663,7 +681,7 @@ divisés, incertains. Il y a des privilèges que les
 privilégiés renoncent à défendre. Eux-mêmes
 doutaient de leurs droits, de leurs forces, et
 semblaient se livrer au courant. La royauté même,
-acculée, avait convoquer les États-Généraux,
+acculée, avait dû convoquer les États-Généraux,
 tout en les redoutant.
 
 Quant au Tiers-État, au peuple immense des
@@ -856,8 +874,7 @@ concordante de l’immense majorité des citoyens, que
 s’accomplira la Révolution socialiste. Qui compterait
 sur la faveur des événements ou les hasards de la
 force, et renoncerait à amener à nos idées
-l’immense majorité des citoyens, renoncerait par
-même à transformer l’ordre social.
+l’immense majorité des citoyens, renoncerait par là même à transformer l’ordre social.
 
 le 7 août, premier anniversaire de la mort de
 Liebknecht, le *vorwaerts* a publié de lui
@@ -889,7 +906,7 @@ posée et à laquelle je veux répondre. Mais pour
 bien répondre à une question, il faut d’abord la
 bien poser. Or, la question précédente n’est pas
 bien posée, elle n’est pas du moins assez
-précise. Il de soi, en effet, que les mesures
+précise. Il va de soi, en effet, que les mesures
 à prendre dépendent essentiellement des
 circonstances dans lesquelles le parti socialiste
 conquiert une influence appréciable sur la
@@ -919,7 +936,10 @@ il est permis de penser, quoiqu’il ne faille
 guère y compter, que dans les hautes sphères on
 comprendra le danger et qu’on essaiera, par
 l’entrée en scène de réformes intelligentes, de
-prévenir une catastrophe autrement inévitable. *Dans ce cas notre parti serait nécessairement appelé à participer au gouvernement et particulièrement chargé d’améliorer les conditions du travail.* Nous n’entrerons pas plus
+prévenir une catastrophe autrement inévitable.
+
+fes a ; à.
+*Dans ce cas notre parti serait nécessairement appelé à participer au gouvernement et particulièrement chargé d’améliorer les conditions du travail.* Nous n’entrerons pas plus
 avant dans les possibilités; celles que nous
 avons pressenties suffisent à montrer que le
 mode de notre action dépendrait des circonstances
@@ -937,7 +957,7 @@ ou cela signifie-t-il simplement que nous aurons
 de l’influence sur un gouvernement formé en
 entier *ou pour une très grande part* par les
 
-En ce dernier cas nous devrions, cela de soi,
+En ce dernier cas nous devrions, cela va de soi,
 agir autrement que dans le premier.
 
 Et à l’intérieur de chacune des possibilités
@@ -1003,8 +1023,7 @@ lendemain même de la chute violente de l’empire, il
 ne pourra saisir tout entier. Non, c’est seulement
 une part du pouvoir, une part du gouvernement que
 les *hautes régions* confieront au parti
-socialiste. Et aux yeux de Liebknecht il y a
-une nécessité absolue. Pour que la politique de
+socialiste. Et aux yeux de Liebknecht il y a là une nécessité absolue. Pour que la politique de
 réformes soit possible, pour qu’elle soit efficace,
 pour qu’elle inspire confiance au peuple allemand,
 il faudra que le Parti socialiste contribue à la
@@ -1026,6 +1045,7 @@ auquel il sera associé pour une oeuvre de réforme
 sera plus ou moins décisive et les réformes
 elles-mêmes auront une portée socialiste plus ou
 moins grande, un caractère prolétarien plus ou
+moins marqué.
 
 Jamais vue plus large ne fut jetée sur l’avenir;
 et je considère la publication de ces pages
@@ -1059,6 +1079,7 @@ pensé, médité, écrit ces pages fortement
 travaillées, par quel prodigieux renversement
 d’idées ce même homme a-t-il condamné aussi
 âprement l’entrée d’un socialiste français dans un
+bourgeois?
 
 Je me risquerai seulement à conjecturer que son
 erreur dans l’affaire Dreyfus avait faussé sa vue
@@ -1108,7 +1129,7 @@ demeura à l’état d’opposition violente et
 irréductible. A quoi bon alors tracer ce programme
 d’action, de réalisation, en un temps qui restait
 un temps de combat à outrance, défensif et
-offensif? Par s’explique sans doute que
+offensif? Par là s’explique sans doute que
 Liebknecht n’ait pas produit à la lumière cette
 oeuvre si importante, qui révèle tout un grand
 aspect de sa pensée. Je l’avoue, en lisant ces
@@ -1117,7 +1138,7 @@ regretter qu’elles n’eussent pas été connues du
 congrès international de Paris de 1900. Il a
 acclamé avec une sorte de piété la grande mémoire
 de Liebknecht; peut-être quelques âpres paroles
-auraient été adoucies si l’on avait qu’elles
+auraient été adoucies si l’on avait su qu’elles
 frappaient Liebknecht lui-même.
 
 Au demeurant, c’est toute la tactique du parti que
@@ -1132,13 +1153,13 @@ considérations générales. Avant d’entrer dans
 les points de détail, résumons brièvement ce qui
 a été dit.
 
-Nous avons qu’il est impossible de tracer
+Nous avons vu qu’il est impossible de tracer
 d’avance à notre parti une tactique valable pour
 tous les cas. La tactique se détermine d’après
 les circonstances. L’intérêt du parti forme
 l’unique loi, l’unique règle.
 
-Nous avons que les buts du Parti doivent être
+Nous avons vu que les buts du Parti doivent être
 entièrement distingués des moyens qui devront
 être employés pour atteindre ces buts.
 
@@ -1149,7 +1170,7 @@ d’un perfectionnement du programme. Au contraire,
 les moyens de combat et l’usage qui en est fait
 peuvent changer et doivent changer.
 
-Nous avons que le parti, pour être capable du
+Nous avons vu que le parti, pour être capable du
 plus haut degré possible d’organisation efficace
 et d’action, doit avoir avant toutes choses une
 claire notion de l’essence de notre mouvement, et
@@ -1168,7 +1189,7 @@ de tactique sont des questions pratiques, et
 elles doivent être absolument distinguées des
 questions de principes.
 
-Nous avons en particulier qu’il est
+Nous avons vu en particulier qu’il est
 absolument injustifié de tenir la tactique de la
 force pour la seule tactique révolutionnaire, et
 de déclarer mauvais révolutionnaire celui qui
@@ -1288,6 +1309,7 @@ que nous devons employer toute notre énergie à
 Ainsi, Liebknecht a posé le problème exactement,
 littéralement, comme je le pose: des moyens de conquérir à l’entier idéal socialiste l’immense
 majorité de la nation par la propagande et l’action
+légale.
 
 Liebknecht est si préoccupé de trouver un large
 terrain sur lequel il pourra d’abord assembler
@@ -1334,7 +1356,7 @@ pour *le pauvre homme* et pour la classe
 ouvrière; et il est hors de doute que le prince
 de Bismarck, s’il le veut, peut trouver dans le
 présent reichstag une majorité pour son
-socialisme d’État. Que le clergé protestant et catholique, que les hobereaux et grands propriétaires fonciers s'accommodent du socialisme d'État — les prêtres l'appellent socialisme chrétien, — il n'y a point de quoi s'étonner.
+socialisme d’État. Que le clergé protestant et catholique, que les hobereaux et grands propriétaires fonciers s'accommodent du socialisme d'État — les prêtres l'appellent socialisme chrétien, — il n'y a point là de quoi s'étonner.
 
 Mais c'est un phénomène saisissant et sans analogue dans l'histoire des temps nouveaux, que de voir le parti national libéral, qui, si cassé et chétif soit-il, est toujours partie essentielle de la bourgeoisie allemande, et qui est même la bourgeoisie par excellence, réconcilié avec le socialisme d'État.
 
@@ -1343,7 +1365,7 @@ l’organisation croissante du parti socialiste et du
 prolétariat amènent les classes mêmes et les partis qui y répugnaient le plus à accepter enfin des
 projets de législation sociale « qui conduisent tout
 droit au socialisme  puisque l’immense majorité de
-la nation a ainsi être engagée dans les voies
+la nation a pu ainsi être engagée dans les voies
 socialistes et comme soulevée à un premier degré
 d’organisation sociale, c’est donc que l’immense
 majorité de la nation peut être haussée, de degré
@@ -1394,6 +1416,7 @@ l’écoutèrent point, et ils eurent bien raison; car
 à quoi bon entrer au Parlement, si sous prétexte
 de ne pas se compromettre, on se refuse, dans le
 détail, à tout ce qui peut rendre l’action
+efficace.
 
 Je ne note ce menu trait que parce qu’il caractérise
 un état d’esprit. Gêné par ses paroles tranchantes
@@ -1428,6 +1451,7 @@ bourgeois libéraux. Mais, par l’absolu de cette formule étroite, Liebknecht 
 conception générale, vaste et souple, qu’il apportait.
 
 Il définissait en effet très largement la classe
+ouvrière
 
 Le concept de classe ouvrière ne doit pas être entendu
 trop étroitement. Comme nous l’avons exposé dans la
@@ -1435,6 +1459,7 @@ presse, dans les écrits de propagande et à la tribune, nous
 comprenons dans la classe ouvrière tous ceux qui vivent
 exclusivement ou *principalement* du produit de leur travail
 et qui ne s’enrichissent point par le concours du travail
+d'autrui.
 
 Ainsi, dans la classe ouvrière doivent être compris, outre
 les travailleurs salariés, la classe des paysans et cette
@@ -1526,7 +1551,7 @@ Je ne cite point ces magnifiques paroles pour couvrir d’une autorité révolut
 
 Non, nous n’avons pas besoin de l’autorité de personne, de la protection de personne, pour chercher tout haut, avec le prolétariat lui-même, quelle est la route qui convient le mieux, quel est le chemin le plus large, le plus lumineux, le plus doux et le plus rapide.
 
-Et à vrai dire, je crois que dans l’esprit même de Liebknecht, ces grandes idées si nobles et si pratiques tout ensemble étaient contrecarrées et obscurcies par trop d’idées différentes ou même opposées pour qu’elles aient agir utilement et profondément. Je crois que l’heure est venue de les méditer et d’en faire non plus l’heureux et brillant accessoire, mais le fond même et la substance de notre politique et de notre pensée. Je crois que si le parti socialiste ne laissait pas ces grandes pensées à l’état de formule générale, s’il les réalisait en un programme précis d’évolution équitable et large vers un communisme bien défini, s’il donnait l’impression qu’il est à la fois généreux et pratique, ardent au combat et ami de la paix, très ferme contre les institutions iniques et décidé à les abattre méthodiquement, très conciliant aussi envers les personnes, il avancerait d’un demi-siècle la vraie Révolution sociale, celle qui serait dans les choses, dans les lois et dans les cœurs, non dans les formules et dans’les mots, et il épargnerait à la grande œuvre de la Révolution prolétarienne l’écœurante et cruelle odeur de sang, de meurtre et de haine qui est restée attachée à la Révolution bourgeoise.
+Et à vrai dire, je crois que dans l’esprit même de Liebknecht, ces grandes idées si nobles et si pratiques tout ensemble étaient contrecarrées et obscurcies par trop d’idées différentes ou même opposées pour qu’elles aient pu agir utilement et profondément. Je crois que l’heure est venue de les méditer et d’en faire non plus l’heureux et brillant accessoire, mais le fond même et la substance de notre politique et de notre pensée. Je crois que si le parti socialiste ne laissait pas ces grandes pensées à l’état de formule générale, s’il les réalisait en un programme précis d’évolution équitable et large vers un communisme bien défini, s’il donnait l’impression qu’il est à la fois généreux et pratique, ardent au combat et ami de la paix, très ferme contre les institutions iniques et décidé à les abattre méthodiquement, très conciliant aussi envers les personnes, il avancerait d’un demi-siècle la vraie Révolution sociale, celle qui serait dans les choses, dans les lois et dans les cœurs, non dans les formules et dans’les mots, et il épargnerait à la grande œuvre de la Révolution prolétarienne l’écœurante et cruelle odeur de sang, de meurtre et de haine qui est restée attachée à la Révolution bourgeoise.
 
 Mais je veux citer encore, avant de prendre congé de Liebknecht, quelques fragments où éclate le même souci de noble culture, de large humanité, d’équitable et paisible évolution:
 
@@ -1546,7 +1571,7 @@ Sans le côté humain, le but économique manquerait de consécration morale.
 
 Les deux sont liés.
 
-Il y a de tout temps des rêveurs qui se sont échauffés pour le bonheur de tout le genre humain. C’étaient ou des songes, ou des duperies, parce que le moyen substantiel et matériel de réalisation faisait défaut. La réglementation des rapports économiques, que le socialisme veut réaliser, et qui doit assurer avec l’accroissement de la production une répartition plus juste, crée le fondement économique d’une existence vraiment humaine, d’un développement harmonique de l’individu.
+Il y a eu de tout temps des rêveurs qui se sont échauffés pour le bonheur de tout le genre humain. C’étaient ou des songes, ou des duperies, parce que le moyen substantiel et matériel de réalisation faisait défaut. La réglementation des rapports économiques, que le socialisme veut réaliser, et qui doit assurer avec l’accroissement de la production une répartition plus juste, crée le fondement économique d’une existence vraiment humaine, d’un développement harmonique de l’individu.
 
 Même les bienfaits de la propriété commune et du travail associé ont été compris dans des époques antérieures, et le principe même de la communauté, du communisme y a été réalisé; mais il y manquait l’idéal humain qui caractérise le socialisme, et ce communisme est tenu avec raison pour un degré de civilisation inférieur à notre société bourgeoise d’aujourd’hui.
 
@@ -1586,7 +1611,10 @@ révolutionnaire. Depuis cent vingt ans, depuis la
 révolution, les énergies humaines, déjà excitées
 par la réforme et la renaissance, ont été animées
 prodigieusement. Dans toutes les classes, dans
-toutes les conditions, il y a des volontés actives, des forces en mouvement. Partout les individus ont
+toutes les conditions, il y a des volontés actives,
+
+« Jean Jaurès ;
+des forces en mouvement. Partout les individus ont
 pris conscience d’eux-mêmes. Partout ils redoublent
 d’effort. La classe ouvrière est sortie du
 demi-sommeil et de la passivité. Mais la petite
@@ -1674,6 +1702,7 @@ vigoureuse puisse ébranler. Il y a partout des
 centres de force, qui deviendraient vite des centres de résistance, des
 points de réaction, si peu à peu leur mouvement
 propre ne se dirigeait pas dans le sens de la
+nouvelle.
 
 En second lieu, la transformation de propriété
 que le socialisme veut et doit accomplir est
@@ -1734,7 +1763,7 @@ L’adhésion des paysans propriétaires est d’autant
 plus nécessaire que par rapport à leur nombre le
 nombre des propriétaires ruraux diminuant.
 Mais cette adhésion, ils ne la donneront pas à un
-mouvement soudain, dont ils n’auront calculer
+mouvement soudain, dont ils n’auront pu calculer
 les effets. Ils ne la donneront qu’à un mouvement
 délibéré avec eux, et qui en accroissant tous les
 jours leur force de production et leur bien-être,
@@ -1899,7 +1928,7 @@ en grève pour obtenir la journée de huit heures,
 une pension de retraite plus élevée et un
 minimum de salaires, c’est une grève très
 importante, et on peut l’appeler la grève générale
-des ouvriers mineurs. Mais ce n’est point ce
+des ouvriers mineurs. Mais ce n’est point là ce
 qu’entendent, par *la grève générale*, ceux qui
 y voient l’instrument décisif d’émancipation. Il ne
 s’agit point, dans leur pensée, d’un mouvement
@@ -1933,6 +1962,7 @@ le nœud du système économique, décident la
 suspension du travail, et il suffit qu’elles soient
 écoutées par un nombre d’ouvriers tel que,
 pratiquement, le travail de la corporation soit
+suspendu.
 
 A la grève générale ainsi entendue, on ne peut
 objecter ni qu’elle est chimérique ni qu’elle serait
@@ -1955,6 +1985,7 @@ a une efficacité absolue et inconditionnée. La
 grève générale est pratique ou chimérique, utile ou
 funeste, suivant les conditions où elle se produit,
 la méthode qu’elle emploie et le but qu’elle se
+propose.
 
 Il y à mon sens, trois conditions indispensables
 pour qu’une grève générale puisse être utile:
@@ -1966,6 +1997,7 @@ légitimité de cet objet. — 3° il faut que la grève
 générale n’apparaisse point comme un déguisement de
 la violence, et qu’elle soit simplement l’exercice
 du droit légal de grève, mais plus systématique et plus vaste, et avec un caractère de classe plus
+marqué.
 
 Et tout d’abord, il est nécessaire que l’ensemble
 des ouvriers organisés attache un très grand prix
@@ -2057,13 +2089,13 @@ y aura un grand malaise. Les masses ouvrières, en
 arrêtant la production et les échanges, se seront
 affamées elles-mêmes; elles seront ainsi acculées
 à la violence, pour se nourrir, pour saisir vivres
-et denrées où ils se trouvent. Elles seront
+et denrées là où ils se trouvent. Elles seront
 acculées aussi à frapper d’épouvante les
 privilégiés, menacés dans leurs personnes et dans
 leurs biens par l’inévitable colère du prolétariat
 dont les souffrances séculaires seront comme
 exaspérées par la crise de misère et par la faim.
-De d’inévitables conflits entre la classe
+De là d’inévitables conflits entre la classe
 ouvrière et les gardiens affolés du système
 capitaliste. De là, par conséquent, au bout de
 quelques jours, le caractère révolutionnaire de
@@ -2132,7 +2164,8 @@ ouvrière en mouvement. Et ils espèrent que ce
 mouvement, devenant forcément révolutionnaire,
 s’élargira de lui-même en communisme complet.
 
-Mais est précisément le vice essentiel de la
+Mais là est précisément le vice essentiel de la
+tactique. ELLE RUSE AVEC LA CLASSE
 Elle se propose de l’entraîner, comme par l’effet irrésistible d’un mécanisme, au delà du
 point qu’on lui aura indiqué tout d’abord. C’est
 par l’attrait de quelques réformes concrètes,
@@ -2140,6 +2173,7 @@ précises, immédiates, qu’on la détermine à la
 grande opération de la grève générale, et on
 imagine qu’une fois prise dans l’engrenage elle
 sera conduite, presque automatiquement, à la
+niste.
 
 Or, je dis que dans une démocratie, cela est
 contraire à l’idée même de la Révolution. Je dis
@@ -2201,7 +2235,7 @@ peu à peu, cette grève générale, cette grève de
 classe s’affirmera nécessairement en grande
 bataille sociale, en combat révolutionnaire. Par le souffrance, par la misère, par les inévitables conflits qui mettront aux prises, en bien des points, la force ouvrière et la force capitaliste, les esprits s'animeront, les justes colères s'enflammeront, et même cette partie du prolétariat qui aurait reculé avant l'ouverture de la grève devant l'emploi systématique de la force, sera peu à peu, au feu des événements, de la lutte et de la souffrance, portée à la température révolutionnaire. Dès lors, le vieux monde fera explosion. »
 
-Voilà bien, si l’on au fond, la conception et
+Voilà bien, si l’on va au fond, la conception et
 l’espoir d’un certain nombre de ceux qui voient
 dans la grève générale un moyen de révolution. Elle
 est dans leur pensée une méthode d’entraînement
@@ -2266,7 +2300,7 @@ procédé, fût-il celui de la grève générale, qui,
 d’un premier mouvement de légalité puisse avec
 certitude faire sortir la révolution.
 
-D’ailleurs, et c’est surtout qu’est l’illusion
+D’ailleurs, et c’est là surtout qu’est l’illusion
 d’un grand nombre de militants, il n’est pas
 démontré du tout que la grève générale, même si
 elle prend en effet un caractère révolutionnaire,
@@ -2290,6 +2324,8 @@ pourrait supposer mortel. Et pourtant, les sociétés
 résistent avec une élasticité extraordinaire à des
 crises qu’on pouvait croire funestes, à des maux
 qui paraissaient accablants.
+
+Je ne parle pas de la guerre de Cent Ans en
 
 France, de la guerre de Trente Ans en Allemagne.
 A travers des épreuves inouïes, les brigandages, les
@@ -2426,6 +2462,7 @@ une classe, elle a beau s’emparer matériellement de
 quelques usines et chantiers, elle ne possède rien:
 ce n’est pas être maître de la circulation que de
 tenir dans ses mains quelques cailloux de la route
+déserte.
 
 Il ne resterait donc plus aux forces ouvrières,
 étonnées de leur impuissance dans leur apparente
@@ -2439,6 +2476,7 @@ sociale, de la morceler. Arrêter les locomotives,
 immobiliser les navires, refuser aux machines de l’industrie la houille, c’est substituer à la vie
 générale et une de la nation la vie dispersée
 d’innombrables groupes locaux. Or, ce morcellement
+vie, C'EST PRÉCISÉMENT LE CONTRAIRE DE
 
 La révolution bourgeoise a été faite par des
 fédérations qui venaient de proche en proche se
@@ -2455,7 +2493,7 @@ les groupes isolés, retombés par l’arrêt de la
 circulation à une civilisation inférieure, ce sont
 les oligarchies possédantes qui, disposant de
 moyens de subsistance accumulés et s’attachant
-par toute une clientèle passive, deviendront
+par là toute une clientèle passive, deviendront
 souveraines. Ce sont les riches qui seront en bien
 des cantons et des communes les rois momentanés,
 les chefs sociaux, les maîtres du fief. Et peu à
@@ -2496,7 +2534,7 @@ pas ce peuple qui produit tout, *et qui pour être formidable n’aurait qu’à
 Or, à ce prolétariat qui a cette formidable
 puissance négative, et qui peut tout au moins être
 tenté d’en user, les classes possédantes et
-dirigeantes n’ont accorder jusqu’ici qu’une trop
+dirigeantes n’ont su accorder jusqu’ici qu’une trop
 faible part de puissance positive. Elles ont donné
 ou elles ont laissé à la classe ouvrière si peu de
 confiance en l’efficacité de l’évolution légale,
@@ -2702,6 +2740,8 @@ la paix. Mais c’est la nation qui, longtemps
 encore, fournira le cadre historique du
 socialisme, le moule d’unité où sera coulée la
 
+à à LE BUT
+
 Et qu’on ne s’étonne point qu’ayant revendiqué
 d’abord la liberté de la personne humaine, nous
 fassions intervenir maintenant la communauté
@@ -2765,10 +2805,11 @@ plus précis et vaste. Il signifie qu’en tout
 homme, en tout individu l’humanité doit être
 pleinement respectée et portée au plus haut. Or, il
 indépendance, volonté active, libre et joyeuse
-adaptation de l’individu à l’ensemble. où des
+adaptation de l’individu à l’ensemble.
+Là où des
 hommes sont sous la dépendance et à la merci
-d’autres hommes, où les volontés ne coopèrent
-pas librement à l’œuvre sociale, où l’individu
+d’autres hommes, là où les volontés ne coopèrent
+pas librement à l’œuvre sociale, là où l’individu
 est soumis à la loi de l’ensemble par la force et par l’habitude, et non point par la seule
 raison, l’humanité est basse et mutilée. C’est donc
 seulement par l’abolition du capitalisme et
@@ -2935,7 +2976,7 @@ facultés, de tous les instincts. La même
 association qui supprimera les crises multipliera
 les richesses en ordonnant, en combinant les
 efforts. Ainsi la nuance d’ascétisme dont la
-Révolution avait assombrir le socialisme
+Révolution avait pu assombrir le socialisme
 s’évanouit. Ainsi le socialisme, après avoir
 participé, avec les prolétaires de la révolution,
 et avec Babeuf, à toute la vie révolutionnaire,
@@ -2988,7 +3029,7 @@ industrielle et marchande, d’une artisanerie que
 la concentration et l’absorption capitaliste
 guettaient mais n’avaient pas abolie encore. De là,
 dans la partie positive de l’œuvre de Proudhon,
-des flottements et des contradictions; de un
+des flottements et des contradictions; de là un
 singulier mélange de réaction et de révolution selon qu’il s’applique à sauver par
 des combinaisons factices de crédit la petite
 bourgeoisie industrielle ou qu’il pressent
@@ -3078,7 +3119,7 @@ techniques de réalisation socialiste se précisent aussi. C’est la nation qui
 plus dans son unité et dans sa souveraineté et qui
 est obligée d’assumer de plus en plus des fonctions
 économiques, prélude grossier de la propriété
-sociale. Ce sont les grandes communes urbaines et
+sociale. Ce sont les grandes communes urbaines et 17e
 industrielles où par les questions d’hygiène, de
 logement, d’éclairage, d’enseignement,
 d’alimentation, la démocratie entrera de plus en
@@ -3145,7 +3186,7 @@ Tout d’abord, c’est une véritable déchéance
 intellectuelle, pour un parti de démocratie, que de
 souscrire à de pareilles formules. Comment des
 hommes aussi cultivés que M. Léon Bourgeois et
-M. Camille Pelletan ont-ils croire que la
+M. Camille Pelletan ont-ils pu croire que la
 déclaration du parti radical affirmant le maintien
 de la propriété individuelle avait un sens? Ainsi
 employé d’une façon générale et abstraite, le mot
@@ -3228,14 +3269,15 @@ maintenir la propriété capitaliste.
 
 Quiconque, en Grèce et à Rome, aurait déclaré
 tout simplement qu’il entendait maintenir la
-propriété privée, eût déclaré par même qu’il
+propriété privée, eût déclaré par là même qu’il
 maintenait l’esclavage. Quiconque, au Moyen-Age,
 eût déclaré tout simplement qu’il entendait maintenir
 la propriété individuelle ou personnelle, aurait
-maintenu par même le servage et la féodalité. Et
+maintenu par
+là même le servage et la féodalité. Et
 aujourd’hui, quand les radicaux, en une formule
 toute générale, annoncent au monde qu’ils veulent
-maintenir contre nous la *propriété individuelle*, ils se constituent par même
+maintenir contre nous la *propriété individuelle*, ils se constituent par là même
 les gardiens de la propriété capitaliste.
 
 Et quelle pauvreté dans ces formules abstraites!
@@ -3296,9 +3338,7 @@ formule scolastique et enfantine des radicaux? De
 même qu’il s’est déjà modifié, le concept de
 propriété se modifiera encore: et il est certain
 que maintenant c’est dans le sens d’une complication
-plus grande, d’une complexité plus riche qu’il
-évoluer. Une force nouvelle est apparue, qui
-compliquer et transformer tous les rapports sociaux,
+plus grande, d’une complexité plus riche qu’il va évoluer. Une force nouvelle est apparue, qui va compliquer et transformer tous les rapports sociaux,
 tout le système de propriété. Cette force nouvelle,
 c’est l’individu humain.
 
@@ -3373,6 +3413,7 @@ hommes l’éternel mouvement qui décompose et recompose, selon des
 formes et des lois nouvelles, la propriété. Et il
 est impossible que de proche en proche ces études
 des maîtres ne pénètrent pas jusqu’à la jeunesse
+bourgeoise.
 
 Ainsi, quand les radicaux, pour arrêter ou pour
 ralentir le mouvement d’émancipation du prolétariat,
@@ -3566,19 +3607,24 @@ actuel de la propriété. Or, que sont encore ces
 servitudes sinon un démembrement de la propriété,
 une diminution du droit que l’individu possédant a
 sur l’immeuble rural ou urbain dont il est
+taire? «
 
-« Une servitude, dit l’article 637 du code civil,
+Une servitude, dit l’article 637 du code civil,
 est une charge imposée sur un héritage pour l’usage
 et l’utilité d’un héritage appartenant à un autre
+propriétaire. »
 
 C’est si bien un démembrement et une restriction
 du droit de propriété que les rédacteurs du code
 civil ont craint que la servitude parût créer, d’un
 immeuble à un autre, une sorte de dépendance
 analogue à l’ancienne vassalité. Et l’article
+précise : «
 
-« La servitude n’établit aucune prééminence d’un
-héritage sur un autre. »
+La servitude n’établit aucune prééminence d’un
+héritage sur un autre.
+
+A ven »
 
 Ces servitudes sont très diverses. Tantôt elles ont
 pour objet de rendre possible à un individu
@@ -3604,7 +3650,7 @@ fonds, à son cours ordinaire; — S’il s’élève une
 contestation entre les propriétaires auxquels ces
 eaux peuvent être utiles, les tribunaux, en
 prononçant, doivent concilier l’intérêt de
-l’agriculture avec le respect à la propriété. »
+l’agriculture avec le respect dû à la propriété. »
 
 Tantôt elle a pour objet d’assurer, par le concours
 forcé de divers propriétaires, ce qui est la
@@ -3675,7 +3721,7 @@ Mais au moment où tous les partis se dressent
 contre nous comme les gardiens de la *propriété individuelle*, il n’est point inutile, pour
 constater le néant de la formule et l’équivoque
 de leurs pensées, de constater que la société
-bourgeoise elle-même n’a assurer son propre
+bourgeoise elle-même n’a pu assurer son propre
 fonctionnement sans soumettre la *propriété individuelle* à des démembrements, à des
 restrictions, à des règles qui semblent annoncer
 un droit social nouveau.
@@ -3716,6 +3762,7 @@ propriété, et n’y coexistent qu’en la démembrant.
 
 La propriété individuelle bourgeoise n’est donc
 pas un bloc homogène: elle-même, bien des fois,
+n'a pu subsister qu'en se décomposant.
 fêlures dans le code bourgeois. Et, même au point
 de vue du code civil, les partis qui se donnent, en
 une formule générale, comme les défenseurs de la
@@ -3825,7 +3872,7 @@ grandit en nombre, en organisation, en conscience.
 
 Or, à mesure que la démocratie et le prolétariat
 accroîtront leur influence sur l’État moderne, ils
-accroîtront par même leur influence et leurs
+accroîtront par là même leur influence et leurs
 prises sur le budget de l’État moderne transformé. Ils en réduiront le plus possible les dépenses de
 classe, pour développer les dépenses d’intérêt
 commun, et pour tourner à l’émancipation de la
@@ -3851,9 +3898,12 @@ peu assimiler en propriété communiste.
 
 Si la formule des radicaux: *maintien de la propriété individuelle*, a un sens pour leur
 esprit, ils doivent désirer que la propriété
-collective d’État constituée par l’impôt reste le plus près possible
+collective d’État
+
+5128 Jean Jaurès ;
+constituée par l’impôt reste le plus près possible
 de la propriété individuelle, le plus éloignée
-possible de la propriété sociale et commune. je
+possible de la propriété sociale et commune. Or je
 prends, à titre d’exemple, la combinaison proposée
 par le ministre des finances pour les retraites
 
@@ -3861,7 +3911,7 @@ Aujourd’hui, dans le budget de l’État, la partie la
 plus bourgeoise assurément et la plus imprégnée de
 propriété individuelle, c’est la partie qui est
 consacrée au service de la dette, au payement des
-rentes; car d’abord, c’est une des forces les
+rentes; car d’abord, c’est là une des forces les
 plus constantes, les plus certaines de la
 bourgeoisie, et en second lieu, les porteurs de
 rentes ont des titres individuels, des créances
@@ -3937,6 +3987,7 @@ salarié, il n’y a aucun des caractères de la
 propriété individuelle définie par le code civil.
 Et à peine est-elle constituée au nom et au compte
 du salarié, mais par un acte social, qu’elle
+salarié.
 
 Il pourra, par ses camarades délégués dans les conseils de gestion, gérer les fonds de la caisse;
 mais que sera cette participation de l’individu à
@@ -3990,10 +4041,11 @@ de l’empreinte décisive de la propriété bourgeoise
 et d’un profond caractère de classe, évoluera
 nécessairement, sous l’action de la démocratie et
 des prolétaires, vers la propriété sociale et
+Et qu'on ne me dise point qu'il y a toujours eu,
 
 sous des formes diverses, ce qu’on appelle l'impôt, et que si l’impôt pouvait être considéré comme une
 sorte de propriété collective, ou même comme un
-germe de cette propriété, il y aurait de tout
+germe de cette propriété, il y aurait eu de tout
 temps des germes de communisme.
 
 Ce qui est nouveau, c’est que cette propriété
@@ -4169,7 +4221,7 @@ mêmes règles de dévolution et de succession.
 On pourrait comprendre, à la rigueur, *au point de vue de la propriété individuelle*, que la loi
 de l’État obligeât le père à transmettre à tous ses
 enfants la part de ses biens que lui-même a reçue
-de ses ascendants. Ce serait comme une sorte de
+de ses ascendants. Ce serait là comme une sorte de
 réserve héréditaire, de patrimoine familial que le
 père transmettrait comme il l’a reçu. Mais pour
 cette part des biens que le père lui-même a acquise,
@@ -4215,7 +4267,7 @@ avenir, d’une hypothèque éternelle.
 Le Code civil prend les précautions les plus
 minutieuses pour défendre la propriété familiale,
 créée par la loi de l’État, contre la volonté du
-possédant individuel. Il jusqu’à briser, par un
+possédant individuel. Il va jusqu’à briser, par un
 effet rétroactif, toutes les transactions qui
 seraient contraires au droit de la propriété
 familiale, supérieur au droit de la propriété
@@ -4297,7 +4349,8 @@ décès du donateur ou testateur. On y réunit fictivement ceux dont il a été 
 vifs, d’après leur état à l’époque des donations,
 *et leur valeur au temps du décès du donateur*.
 On calcule sur tous ces biens, après en avoir
-déduit les dettes, quelle est, égard à la
+déduit les dettes, quelle est,
+eu égard à la
 qualité des héritiers qu’il laisse, la quotité
 dont il a disposer. »
 
@@ -4309,7 +4362,8 @@ de ce qui a été donné, immeuble ou titre mobilier,
 s’est accrue, il faut qu’il y ait réduction: c’est
 sur la valeur qu’a le bien donné, non pas au
 moment de la donation, mais au moment de la mort,
-que se fait le calcul. Tout acte de donation est
+que se va
+fait le calcul. Tout acte de donation est
 donc frappé d’une incertitude absolue.
 
 L’article 929 dit: « Les immeubles à recouvrer
@@ -4332,11 +4386,15 @@ personnes qui n’avaient point d’enfants ou de
 descendants actuellement vivants dans le temps de
 la donation, de quelque valeur que ces donations
 puissent être, et à quelque titre qu’elles aient
-été faites, demeureront révoquées de plein droit
+été faites,
+même celles qui auraient été faites À
+dants aux conjoints, ou par les conjoints l'un à
+demeureront révoquées de plein droit
 par la survenance d’un enfant légitime du
 donateur, même d’un posthume, ou par la
 légitimation d’un enfant naturel par mariage
-subséquent, s’il est depuis la donation.
+subséquent, s’il est né
+depuis la donation.
 
 C’est la grande proclamation bourgeoise du droit
 de l’enfant, prélude de la magnifique proclamation
@@ -4423,7 +4481,11 @@ du même ordre, qu’il n’y aura ni préférence ni
 privilège. Ainsi, même la quotité disponible,
 soustraite à la première génération à la loi du
 partage égal, y retombe à la seconde. Le
-grand-père a le droit de penser à ses petits-fils; il a le droit de leur
+grand-père a le droit de
+
+“Late Jean Jaurès Le
+
+penser à ses petits-fils; il a le droit de leur
 faire parvenir, par l’intermédiaire de ses enfants,
 une portion de ses biens sur laquelle ses enfants
 n’auront aucune prise. Mais il n’a le droit de
@@ -4452,6 +4514,7 @@ et des remboursements de rentes. » — Article
 aura été ordonné par l’auteur de la disposition,
 s’il a désigné la nature des effets dans lesquels
 l’emploi doit être fait; sinon, il ne pourra l’être qu’en immeubles, ou avec privilège sur les
+immeubles. »
 
 Ainsi, quand le grand-père, après avoir laissé,
 comme la loi l’y oblige, les trois quarts de son
@@ -4615,7 +4678,8 @@ peut s’exercer sous diverses formes et en diverses
 directions. La convention élimine une de ces
 formes, ferme une de ces directions; et
 Sagnac, résumant en ce point l’œuvre
-révolutionnaire, a écrire sans aucun parti pris
+révolutionnaire, a pu
+écrire sans aucun parti pris
 de système:
 
 La fortune appartient moins à l’individu qu’à la
@@ -4711,7 +4775,8 @@ qu’ils font de leur propriété, être soumis aux
 lois, aux conditions que la société leur impose.
 La révolution ajoute que c’est déjà bien assez pour
 l’individu d’avoir, de son vivant et par des actes
-qui n’engagent pas le fond même de la propriété,
+qui n’engagent pas le fond
+pu même de la propriété,
 administré librement le domaine particulier qu’il
 s’est constitué dans l’activité sociale. Il ne peut
 pas prétendre prolonger son droit, sa volonté au
@@ -4748,6 +4813,7 @@ soumettre toutes les successions à la loi du
 partage égal, pour lier aussi étroitement la
 volonté de l’ascendant? Elle donna trois raisons,
 l’une de combat, mais d’éternel combat; les deux
+essentielles.
 
 Elle déclara d’abord que dans les grands
 mouvements humains, dans les grandes crises
@@ -4913,8 +4979,9 @@ la Révolution, il y a cent vingt ans, pour assurer le droit des membres de la f
 propriété individuelle la propriété familiale, de
 même la révolution nouvelle, prolétarienne et
 humaine, pour assurer le droit des membres de la
-société, créera aux dépens de la propriété
+2e société, créera aux dépens de la propriété
 individuelle et bourgeoise la propriété sociale, la
+commune.
 
 Enfin, si la Révolution a décrété le partage égal
 des biens, à l’intérieur de chaque famille, entre
@@ -4961,7 +5028,8 @@ le poursuivre si bien en tous ses déguisements,
 métamorphoses, contrefaçons et succédanés, que
 jamais, sous une forme quelconque, plus moderne et
 bourgeoise, il ne pût reparaître. Or, si le père
-avait disposer librement de son bien, qui
+avait
+pu disposer librement de son bien, qui
 l’empêchait de constituer au profit de son fils aîné un
 véritable droit d’aînesse, qui fût comme le
 prolongement bourgeois du droit d’aînesse d’ancien
@@ -4976,7 +5044,7 @@ qui constituait une propriété intangible, dont la
 volonté du testateur, créant à travers le temps
 toute une série de privilégiés, déterminait
 d’avance, et pour plusieurs générations, la
-transmission héréditaire. C’était un débris du
+transmission héréditaire. C’était là un débris du
 régime féodal, un prolongement de l’esprit de
 caste, qui perpétuait sur la tête d’enfants et de
 petits-enfants privilégiés l’orgueil de la fortune
@@ -4992,6 +5060,7 @@ bourgeoisie révolutionnaire de prévenir la
 renaissance de celui-ci sans limiter, et presque
 supprimer, jusque dans la transmission des
 propriétés bourgeoises, la faculté de disposer, le droit
+individuel.
 
 Cela éclate dans le bref et curieux rapport par
 lequel Laplaigne demande à la Convention, qui
@@ -5010,7 +5079,7 @@ de despotisme, dans une organisation sociale en
 un mot absolument fondée sur *égalité* — c’est
 Laplaigne qui a souligné le mot — l’usage de
 pareilles dispositions serait une monstruosité
-politique, *par même qu’il perpétuerait, avec l’inégalité des partages dans les familles, l’aristocratie des propriétés*, et cumulerait
+politique, *par là même qu’il perpétuerait, avec l’inégalité des partages dans les familles, l’aristocratie des propriétés*, et cumulerait
 pendant plusieurs générations sur des têtes
 privilégiées des fortunes capables d’alarmer la
 liberté publique.... Toutes dispositions de ce genre, ayant pour objet principal d’*empêcher la division des héritages, si favorable, si nécessaire même à la liberté, et de perpétuer ainsi, de degré en degré, le despotisme des propriétés, et par conséquent des personnes,* doivent être enveloppées dans la même proscription.
@@ -5170,6 +5239,7 @@ l’industrie. Du coup, nous sommes avertis, par les
 révolutionnaires bourgeois eux-mêmes, des grandes
 conséquences qui peuvent sortir de ce principe,
 des vastes expropriations légales qui peuvent sortir de ce germe
+d'expropriation.
 
 La propriété individuelle résistait; les
 habitudes, violentées par la loi d’expropriation,
@@ -5227,6 +5297,7 @@ leur concession; il suffira de l’obstination de
 quelques possédants, sur le trajet projeté, pour tout traîner en longueur, pour user
 les capitaux dans une attente improductive, ou
 pour obliger la ligne à des détours absurdes et
+ruineux.
 
 La grande bourgeoisie capitaliste de Louis-Philippe
 ne l’entend pas ainsi. Et en mai 1841, elle
@@ -5299,7 +5370,7 @@ Quelle objection juridique pourrait opposer la
 société bourgeoise après les précédents légaux
 qu’elle-même a créés? La notion de *l’utilité publique*, introduite dans le code bourgeois
 pour limiter le droit absolu de la propriété
-individuelle, se transformant et s’élargissant
+individuelle, va se transformant et s’élargissant
 à mesure que se transforme la société elle-même.
 Les révolutionnaires bourgeois de la Constituante
 se seraient révoltés, en 1789, si on leur avait
@@ -5487,7 +5558,8 @@ par des fibres profondes: ce domaine qui pour
 l’indifférent ressemble sans doute à tous les
 domaines a pour celui qui dès longtemps le possède
 une physionomie particulière et un langage secret.
-C’est qu’il a joué, grandi, rêvé, aimé; et ses
+C’est là
+qu’il a joué, grandi, rêvé, aimé; et ses
 souvenirs ont pris la forme de cet horizon.
 
 Entre le propriétaire industriel ou marchand et sa
@@ -5531,7 +5603,7 @@ ou commercial ne peut se démembrer, il faut
 trouver un preneur qui achète en bloc; il faut
 que le vendeur trouve une autre personne qui se
 substitue pleinement et exactement à lui. Et c’est
-souvent bien malaisé. De une grande lenteur des
+souvent bien malaisé. De là une grande lenteur des
 transactions immobilières et foncières. De là,
 pour les industries et les commerces qui n’ont pas
 pris encore la forme de la société par actions, la
@@ -5557,6 +5629,7 @@ qu’eux-mêmes et les nécessités économiques. Ils
 ne sont pas liés par le vote d’une majorité
 d’actionnaires: c’est leur volonté personnelle
 qui décide; c’est leur action personnelle qui
+s'exerce.
 
 Enfin, et c’est le dernier trait de la propriété
 vraiment personnelle, la responsabilité civile et
@@ -5638,6 +5711,7 @@ toute entière qui répondent de ses engagements.
 Or, avec le contrat de société, voici que ces
 caractères s’affaiblissent; et avec le contrat de
 société anonyme voici que tous ces caractères sont
+abolis.
 
 Le contrat de société a plusieurs formes: et
 c’est par des degrés que nous allons passer de la
@@ -5702,7 +5776,10 @@ ou plusieurs des associés responsables et
 Ainsi, tandis que dans la société en nom collectif
 tous les associés sont égaux et sur le même plan,
 ici il y a deux catégories d’associés. Les uns sont
-dirigeants et solidairement responsables. Ce sont eux qui donnent leur nom à l’entreprise et qui ont
+dirigeants et solidairement responsables. Ce sont
+
+nom à
+eux qui donnent leur nom à l’entreprise et qui ont
 seuls qualité pour le donner. Ce sont eux qui sont
 responsables, sur tous leurs biens, et
 solidairement, des engagements de la société. Mais,
@@ -5751,7 +5828,7 @@ lien entre le propriétaire et la propriété
 se relâche! L’associé commanditaire ne peut à
 aucun degré intervenir dans la gestion de
 l’entreprise où il a engagé une partie de sa
-fortune. S’il au delà du contrôle ou du simple
+fortune. S’il va au delà du contrôle ou du simple
 conseil, il est tenu pour solidairement responsable
 et déchu de son immunité. Mais s’il reste dans ce
 rôle discret, effacé et un peu lointain, de simple
@@ -5776,6 +5853,7 @@ un tout organique, et indivisible. Il est impossible
 de blesser ou d’enlever un organe sans atteindre et
 blesser l’organisme tout entier. Et chaque acte de
 l’individu engage la responsabilité de la personne
+indivisible.
 
 Or, les possédants s’appliquent de plus en plus à
 introduire dans leur fortune, dans leur propriété,
@@ -5814,14 +5892,16 @@ les propriétaires bourgeois eux-mêmes commencent
 individualité. Et si la propriété *individuelle* est celle où l’individu
 s’engage, tout l’effort du capitalisme moderne et
 de ses combinaisons est dirigé contre la propriété
+individuelle.
 
-Fournière a bien cela et il l’a supérieurement
+Fournière a bien vu cela et il l’a supérieurement
 dit dans son *Essai sur l’individualisme*, livre
 ingénieux et profond, le plus concentré et le plus
 savoureux qu’il ait écrit.
 
 Mais c’est dans la société anonyme par actions
 que s’achève cette révolution intérieure de la
+es propriété individuelle.
 
 Avec les sociétés anonymes par actions tout lien
 personnel entre le propriétaire et l’objet de sa
@@ -5847,8 +5927,7 @@ n’en demandent qu’une chose: que rapporte-t-elle?
 Quel en est le dividende? Quelle en est l’allure
 sur le marché des valeurs? C’est à travers le
 papier mort du compte rendu administratif qu’ils
-l’aperçoivent. Souvent ils sont très éloignés; ils n’ont jamais
-de leurs yeux l’horizon noirci par la fumée
+l’aperçoivent. Souvent ils sont très éloignés; ils n’ont jamais vu de leurs yeux l’horizon noirci par la fumée
 de leurs usines.
 
 La propriété du paysan est un morceau de sa vie:
@@ -5933,6 +6012,7 @@ bourgeois qui ne soit obligé de lire des journaux
 spéciaux, des journaux financiers, pour savoir où
 en est sa propre fortune. *la propriété est devenue* *si étrangère au possédant que c’est par la voie*
 du journal que le possédant a des nouvelles de sa
+propriété.
 
 Mais il ne suffit pas au capitalisme d’avoir créé
 la société anonyme par actions. L’action donne
@@ -6070,13 +6150,15 @@ de gestion qui lui est appliqué rappelle, au moins
 par un trait, le mode de gestion régulier de la
 propriété anonyme. Quelle distance, quelle
 opposition entre les diverses formes de la
+propriété individuelle !
 
 Dans la propriété vraiment personnelle, la
 responsabilité du possédant est engagée à fond.
 Dans les sociétés anonymes, la responsabilité du
 possédant est réduite au minimum. L’article 33 du code de commerce dit, à propos des sociétés
+anonymes : «
 
-« Les associés ne sont passibles que de la perte du
+Les associés ne sont passibles que de la perte du
 montant de leur intérêt dans la société. »
 
 l’actionnaire ne répond pas des obligations de
@@ -6135,9 +6217,12 @@ L’article 35 dit:
 
 « L’action peut être établie sous la forme d’un
 titre au porteur. Dans ce cas, la cession
-s’opère par la tradition du titre. »
+s’opère par la tradition du titre.
+
+Par la simple remise d'un titre de la »
 
 main, la translation de la propriété est
+à opérée.
 
 Mais surtout, puisqu’il n’y a aucun lien personnel
 et direct entre le propriétaire et sa propriété,
@@ -6191,7 +6276,7 @@ engager toute leur fortune dans une seule
 entreprise, répartissent leurs fonds entre plusieurs
 sociétés anonymes. Ils ont en portefeuille des
 actions des chemins de fer, des actions des mines, des actions des aciéries et des
-tissages. Ils ont par le droit de participer aux
+tissages. Ils ont par là le droit de participer aux
 assemblées générales d’un grand nombre
 d’industries: ils participent donc à la direction
 de la production dans ses formes diverses et dans

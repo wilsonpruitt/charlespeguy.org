@@ -5,7 +5,7 @@ lang: fr
 title: Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël
 author: charles-peguy
 isAvertissement: false
-wordCount: 17071
+wordCount: 12131
 ---
 de Noël
 paraissant vingt fois par an
@@ -45,6 +45,8 @@ La ioye auoir me fay, haulte Deesse,
 Comblez de foy, sans fainte ne paresse.
 En ceste foy vueil viure et mourir.
 
+ENVOI
+
 Vous portastes, digne Vierge, princesse,
 Jesus regnant, qui n'a ne fin ne cesse.
 Le Tout-Puissant, prenant nostre foiblesse,
@@ -55,6 +57,7 @@ En ceste foy vueil viure et mourir.
 
 Ces lettres ont été publiées dans V'Athenaeum du
 octobre 1902, avec la permission de M. Aylmer
+Maude.
 
 La première, écrite en anglais, est adressée à John
 Bellows, président du Comité des Amis des Doukhobors,
@@ -63,15 +66,19 @@ par M. Aylmer Maude et provenant de sa traduction de
 Résurrection. Il avait écrit à Tolstoi pour lui reprocher
 limmoralité de son livre, se plaignant surtout du
 chapitre xvir du livre I. Les deux autres lettres sont en
+russe.
 
 Traduction établie pour les cahiers par les soins de
+Romain Rolland.
+
+PREMIÈRE LETTRE
 
 Cher ami, j'ai reçu votre lettre et je voulais y
 répondre, mais j'ai été si faible depuis deux mois
-que je n'ai le faire. Ainsi, il faut excuser mon
+que je n'ai pu le faire. Ainsi, il faut excuser mon
 
 J'ai deux fois votre lettre et j'ai considéré la
-chose aussi bien que j'ai mais je n'ai pas réussi
+chose aussi bien que j'ai pu mais je n'ai pas réussi
 à résoudre la question d'une manière définitive. Il
 est possible que vous ayez raison, mais pas pour
 tous ceux qui liront le livre. Il est possible que
@@ -105,6 +112,7 @@ La Revue Blanche de mars dernier contenait un
 bref exposé de vues qui m'étaient attribuées sur la
 question des sexes, suivi des opinions d'un certain
 nombre d'auteurs français concernant ces mêmes
+vues.
 
 Les opinions qu'on m'y attribue sont d'une absurdité grotesque et ne sont qu'un résumé incorrect,
 inexact, et de seconde main, d'une collection d'articles et d'extraits non datés, réunis et publiés par
@@ -116,6 +124,9 @@ eux pour l'exposé de mes véritables opinions. Aussi
 suis-je heureux de voir dans votre préface à l'édition
 revue et corrigée de Résurrection un nouvel exposé
 de mes vues sur la question des sexes, aussi raisonnable que le résumé de la Revue Blanche était
+absurde.
+
+TROISIÈME LETTRE
 
 (Tout récemment écrite à une proche parente)
 
@@ -142,6 +153,7 @@ vous écrirais pas à ce sujet, si ce n'était pas une:
 
 - affaire d'une aussi énorme importance. Surtout,
 croyez votre mari qui voit les choses tout à fait
+raisonnablement.
 
 Mais alors, vient l'objection habituelle. Si l'on
 n'enseigne rien aux enfants, comment les occuperat-on? Faut-il qu'ils jouent aux osselets avec les
@@ -177,6 +189,7 @@ la mort, je vous supplie de faire pour vos enfants.
 Qu'ils fassent pour eux-mêmes tout ce qu'ils pourront; qu'ils portent leurs eaux sales, remplissent
 leurs brocs, lavent et arrangent leur chambre,
 nettoient leurs souliers et leurs habits, mettent le
+couvert, etc.
 Croyez-moi, ces choses, bien qu'elles puissent
 paraître sans importance, sont cent fois plus importantes pour le bonheur de vos enfants que la connaissance du français ou de l'histoire, etc. Il est vrai
 qu'ici la principale difliculté se présente: les
@@ -234,6 +247,7 @@ tenu pour ridicule.
 
 M. Joseph Bédier avait indiqué à Tharaud ces contes
 de la Vierge. Tharaud les a lus, et nous les donne
+aujourd'hui.
 
 En face de ces contes anciens, et authentiques, deux
 attitudes se présentent. On peut, comme savant, comme
@@ -243,7 +257,7 @@ exacte, le conte. On peut comme artiste, comme historien, conter le conte à son
 Il y aurait bien une troisième méthode, qui serait
 d'obtenir la coincidence parfaite de la méthode de
 science et de la méthode d'art; c'est cette troisième mé- à
-thode que M. Bédier a tenir dans sa restitution de
+thode que M. Bédier a pu tenir dans sa restitution de
 Tristan et Iseut. À défaut de cette troisième méthode,
 les Tharaud ont opté pour la deuxième. Ils n'ont pas
 altéré la légende ancienne. Mais ils se sont réservé le
@@ -253,8 +267,9 @@ l'avaient faite, la faisaient et la refaisaient sans cesse.
 Les Tharaud ne sont que deux conteurs de plus, après
 et parmi tant de conteurs.
 
-Les cinq contes que l'on lire sont les premiers
+Les cinq contes que l'on va lire sont les premiers
 d'une série qui sera intitulée la légende de la Vierge.
+Du moine qui voulut voir Notre Dame ;
 
 Un jeune moine chantait:
 
@@ -284,6 +299,7 @@ la légende de la Vierge
 l'espérance de tout salut, la gemme, la fleur de lys
 et d'églantier, Notre Dame Sainte Marie. Il aurait
 voulu la voir, ne fût-ce qu'une fois, des yeux de son
+corps.
 
 Exact à chanter chaque jour ses Heures, il la
 priait très humblement, à la fin de chaque office,
@@ -296,6 +312,7 @@ Pour tromper un désir que les jours, les semaines,
 les années exaltaient sans le satisfaire, il peignit
 sur les parchemins les plus précieux des images de
 celle qu'il n'avait jamais vue et qui emplissait son
+cœur.
 
 Aucune de ces peintures n'était pareille: car ses
 visions de la Reine d'amour étaient changeantes
@@ -354,6 +371,7 @@ de mai, semée de toutes les planètes et les étoiles
 du ciel. Si clair était son visage que près de sa
 
 splendeur paraïîtrait noir un jour d'été.
+CANONS
 
 La Vierge et son cortège passèrent devant l'œil
 
@@ -367,8 +385,9 @@ permettez qu'une seconde fois je vous voie.
 
 — Tu me verras, répondit l'Image posée sur le
 pupitre, si tu consens à perdre le second de tes
+yeux. —
 
-— Il est à vous, reine des Anges, répondit le
+Il est à vous, reine des Anges, répondit le
 moine, et tout ce que je possède et ma vie.
 
 — Regarde-moi donc encore une fois si ma vue
@@ -395,8 +414,9 @@ dans votre gloire et votre joie.
 
 Notre Dame allait disparaître dans le lointain de
 la route, elie se retourna pour dire au moine en
+extase : —
 
-— Continue, beau doux ami, de jouir de la
+Continue, beau doux ami, de jouir de la
 douce clarté de Dieu.
 
 Longtemps après que la plaine, le chemin, les
@@ -415,9 +435,10 @@ mes yeux et puis me l'avez rendu. Merci. Mais
 la légende de la Vierge
 volontiers j'aurais consenti à ne plus rien voir de
 ma vie et garder dans la nuit le souvenir de votre
+passage béni.
 
 A nul clerc de son moutier le moine dit qu'il
-avait Notre Dame, et de ce jour ne toucha plus
+avait vu Notre Dame, et de ce jour ne toucha plus
 un pinceau.
 
 Au prieur qui s'en étonnait répondit:
@@ -466,11 +487,11 @@ Pèlerin suis du roi de gloire, du Saint Sépulcre
 en la cité de Jérusalem.
 
 Miséricorde! s'écria la dame, qui n'avait
-encore de sa vie voyageur en route pour le
+encore vu de sa vie voyageur en route pour le
 saint tombeau. Longue est la route.
 
 Plus longue encore sera la grâce, dit le
-passant. Qui a le Saint Sépulcre peut mourir:
+passant. Qui a vu le Saint Sépulcre peut mourir:
 son âme monte droit en Paradis.
 
 Je vous suivrais — ah! quel désir et quel
@@ -502,11 +523,12 @@ suflirait pas à remplir son cœur. L'ennui le prit, et
 le regret de son pays.
 
 Au bout d'une semaine il songeait déjà au retour.
+De la nonnain ni de l'image ne se souvint...
 reprit dans sa main le bâton de voyage et se remit
 en marche, heureux d'être venu, plus heureux
 encore de partir: il s'arrêta, sous un arbre, au
 point où la route tourne et d'où pour la dernière
-fois le pèlerin qui s'en peut voir les murs de la
+fois le pèlerin qui s'en va peut voir les murs de la
 cité de Jérusalem. Le clerc regardait la ville qu'il
 pensait ne revoir jamais plus, pour en retenir un
 clair souvenir et pouvoir dire, dans son pays, à
@@ -516,13 +538,14 @@ ceux qui lui demanderaient:
 
 la légende de la Vierge
 
-Elle est ainsi et ainsi. est la maison de
-Pilate, le saint tombeau, Et
+Elle est ainsi et ainsi. Là est la maison de
+Pilate, là le saint tombeau, Et
 
 ce moment, tout près de lui, il entendit une
 voix à la fois très impérieuse et très douce qui
+disait : —
 
-— Vite, retourne sur tes pas, clerc oublieux...
+Vite, retourne sur tes pas, clerc oublieux...
 
 Le pèlerin regarde autour de lui: personne. Des
 champs désolés dont les cailloux brillent sous le
@@ -531,6 +554,7 @@ soleil comme autant de pierres précieuses. Impossible de deviner d'où vient ce
 Clerc oublieux, que diras-tu à la bonne dame
 qui t'a reçu dans son ermitage, quand tu passeras
 devant sa porte? Elle te demandera cette image que
+tu as promise... Ah ! qu'as-tu fait de ta promesse
 
 Le clerc, à genoux, écoule, le front sur les cailloux,
 cette voix d'un ange invisible; il se frappe mainte
@@ -551,16 +575,18 @@ loyales de bons artistes.
 
 C'est la nuit: sculpteurs et peintres ont allumé
 
-dans leurs boutiques des lanternes. Le clerc et
+dans leurs boutiques des lanternes. Le clerc va et
 vient dans la rue étroite, sous l'œil des Saintes et
 des Saints, de la Vierge et de son fils.
 
 Les images lui font des signes et lui parlent à
+voix basse : —
 
-— Prends-moi, chuchote un saint Théodore qui
+Prends-moi, chuchote un saint Théodore qui
 appuie sa lance dans la gueule ouverte d'un
+monstre... —
 
-— Achète-moi, murmure une sainte Catherine
+Achète-moi, murmure une sainte Catherine
 qui porte sa roue dans ses bras.
 
 — Emporte-moi, dit à mi-voix saint Tryphon qui
@@ -627,8 +653,9 @@ des Oliviers? Comment les clous, comment la couronne d'épines, enfoncée sur la
 gloire? mais elle n'ose toujours lui demander son
 image. Et tandis qu'il répond à ses questions, le
 moine pense qu'il ne lui donnera pas la belle
+image. —
 
-— Beau très doux sire, se décide enfin à dire la
+Beau très doux sire, se décide enfin à dire la
 nonne, n'avez-vous en une poche de votre robe une
 Figure de la mère de Dieu? Donnez-la moi si
 l'avez. En mon oratoire la mettrai: il me semble
@@ -641,11 +668,13 @@ poitrine, seulement à cette minute, je me souviens
 de la promesse que je vous fis. Hélas! que n'en
 
 la légende de la Vierge
-ai-je plus tôt souvenance! Pardonnez-moi,
+ai-je eu plus tôt souvenance! Pardonnez-moi,
 bonne dame, le cœur est sûr mais la mémoire est
+faible.
 
 La nonne s'attriste en son âme; peu s'en faut
 qu'elle ne pleure. Elle ne fit rien paraître de son
+chagrin.
 
 Le lendemain, au petit jour, le clerc s'habille:
 l'image est bien cachée sous sa robe. Il lui tarde
@@ -678,6 +707,7 @@ ouverte; la nonnaïin paraît sur le seuil effrayée:
 — Beau sire, qu'avez-vous? Votre visage ruisselle de sueur et de sang?
 Avec effort, avec regret, de dessous sa robe, sans
 une parole, le clerc lui tend l'image de la mère de
+Dieu.
 La nonnain entre ses doigts, vivement, la
 prend et contemple ravie le visage douloureux de
 la reine de pitié.
@@ -704,6 +734,7 @@ arrivé dans le pays et que c'était, dans cette forêt,
 la première chasse qu'il suivait.
 
 — S'il en est ainsi, noble sire, je vais au chà-
+teau.
 
 Beowulfe descendit de cheval, et la bride négligemment passée sous son bras, il suivit la nonnain.
 
@@ -754,6 +785,8 @@ Il offrit de l'accompagner, — la nuit était noire,
 — et de prendre la charge sur ses épaules, — le sac
 était lourd. La nonnain lui dit en souriant:
 
+— Merci.
+
 Elle était accoutumée à aller par les chemins, la
 nuit comme le jour, et à porter des fardeaux.
 
@@ -779,9 +812,10 @@ appelait le passeur:
 
 Trois fois elle fit le même cri: personne dans
 l'ile n'y répondit. Le passeur était sans doute
+endormi.
 
 La nonnain s'assit sur une pierre et elle aurait
-passé toute la nuit, près de la lourde barque qui
+passé là toute la nuit, près de la lourde barque qui
 servait à passer les bœufs du couvent et dont ses
 bras trop faibles ne pouvaient manœuvrer la
 perche, si le chevalier n'était descendu vers elle, à
@@ -828,7 +862,7 @@ ses doigts frôlèrent la nuque d'Apollonie: il sentit
 sous sa main la caresse des cheveux légers. La nonnain rougit et se hâta de sauter hors de la barque.
 Le chevalier la regarda monter entre des genévriers
 qui tiraient du roc ingrat leur vie misérable. Une
-cloche tinta. Une porte rouillée grince haut...
+cloche tinta. Une porte rouillée grince là haut...
 Beowulfe repoussa la rive du pied: il ramenait
 distraitement la barque sur l'autre rive, les yeux
 
@@ -852,7 +886,7 @@ La nonnaïin s'était appuyée au bord de l'étroite
 fenêtre et elle s'attardait là, à regarder vers le pré,
 malgré la fraîcheur du soir. Cela était une faute
 contre la règle. Mais elle n'y songeait guère: elle
-était retenue devant sa fenêtre par une espérance
+était retenue là devant sa fenêtre par une espérance
 qu'elle n'avait pas l'audace de s'avouer.
 Beowulfe, poussé par la passion et attiré par
 cette lumière, se dépouilla de ses vêtements, entra
@@ -866,7 +900,7 @@ terreur quand elle vit que ce qu'elle espérait dans
 le secret de son cœur était arrivé. Toute la nuit et
 tout le jour son esprit avait été obsédé du souvenir
 du chevalier. Elle désirait le revoir: et maintenant
-qu'il était tout près d'elle, prise d'effroi, elle
+qu'il était là tout près d'elle, prise d'effroi, elle
 aurait souhaité ne l'avoir jamais rencontré.
 
 Beowulfe, s'aidant des aspérités du roc, montait
@@ -884,6 +918,7 @@ son amie, toutes les veines de son visage gonflées
 dans un terrible effort. Apollonie lui dit à miVoix:
 
 — Pour l'amour de Dieu, redescendez. Vous êtes
+perdu.
 
 la légende de la Vierge
 
@@ -901,6 +936,7 @@ elle était amoureuse.
 Ainsi pendant longtemps, chaque soir, le chevalier vint retrouver son amie. Quand la nuit était
 noire, Apollonie plaçait une chandelle allumée sur
 l'appui de sa fenêtre: le chevalier se guidaït sur la
+lumière tremblante.
 
 Or, une nuit qu'il nageaït ainsi dans l'eau paisible, tout d'un coup un vent furieux s'éleva qui
 éteignit le cierge de la nonnain. La nuit devint si
@@ -927,7 +963,7 @@ la chandelle: le vent chaque fois la souffle et
 l'éteint. Quand même la nonnain réussirait à tenir
 la lumière sur sa fenêtre allumée, dans ces ténèbres
 son ami ne la verrait pas. Elle sent que son heure
-est venue, qu'il périr, elle se jette à genoux
+est venue, qu'il va périr, elle se jette à genoux
 devant une image de Notre Dame et supplie la
 reine de miséricorde qu'elle aït pitié d'elle et de lui.
 Et le chevalier, las de lutter contre les vagues
@@ -976,6 +1012,7 @@ Roc Amadour est un pèlerinage très ancien: on
 dit que saint Amadour n'était rien d'autre que ce
 petit homme nommé Zachée qui grimpa sur un
 figuier pour voir Notre Seigneur quand il entrait à
+Jérusalem.
 
 Pourtant ce n'était pas vers son tombeau que
 s'acheminait, un jour de juin d'il y a très longtemps,
@@ -1065,7 +1102,8 @@ dame sans pareille et sans égale, Notre Dame
 Sainte Marie en personne qui lui sourit de ses yeux
 ! clairs, sous son diadème d'étoiles serties de rayons
 de soleil, en sa robe ouvrée dans la douce clarté des
-nuits, haut, emmi la moisson tremblante des
+nuits, là haut, emmi la moisson tremblante des
+cierges.
 
 Insensiblement, légère comme la respiration de
 l'enfant qui sur son épaule s'était endormi, s'acheva
@@ -1077,6 +1115,7 @@ degrés de l'autel, et s'inclinant humblement trois
 fois devant Notre Dame, il dit à haute voix:
 
 — Hé! mère du roi qui tout créa, si tu as
+daigné te plaire à ma chanson, je te demande, en
 témoignage de ta grâce, pour m'éclairer dans mon
 
 auberge et faire la fête de mon souper, un des
@@ -1090,8 +1129,9 @@ où il était planté et vint se poser tout droit sur
 les cordes de la viole de Pierre de Syglar, qui
 s'était mis à genoux. Un murmure d'admiration
 courut la foule des pèlerins; ils crièrent d'une
+seule voix : —
 
-— Los, los au roi des chanteurs!
+Los, los au roi des chanteurs!
 
 Mais un laid petit homme noir, sacristain de
 l'église et qui tirait son profit des débris de cierges
@@ -1100,6 +1140,7 @@ démenant fort et criant:
 
 .— A la porte! A la porte! Boutons-le hors la
 porte. Ce gueux est un sorcier, un magicien, un
+enchanteur
 
 En même temps il prend le cierge sur la viole
 du ménestrel, hausse ses jambes torses sur un escabeau et plante le cierge dans son chandelier. La
@@ -1138,7 +1179,7 @@ encore frémissantes de la viole de Pierre de Syglar.
 Le sacristain forcené bondit et saisit le cierge:
 
 — Non, jamais, s'écrie-t-il de sa voix aigre,
-on n'a tel sortilège. A mort! A mort, l'enchanteur!
+on n'a vu tel sortilège. A mort! A mort, l'enchanteur!
 
 La foule s'indigne et gronde contre ce laïd petit
 homme qui est remonté sur son escabeau et qui
@@ -1146,17 +1187,19 @@ ente solidement le cierge, avec ses deux mains, sur
 la pointe du chandelier; et pour le mieux assurer il
 le lie avec une ficelle de fer. Puis il se retourne
 et, s'adressant à Pierre, toujours à genoux, il lui
+crie: —
 
-— Sache bien que Symon Magus, le prince des
+Sache bien que Symon Magus, le prince des
 enchanteurs, n'était rien auprès de toi si tu fais
 redescendre ce cierge!
 
 Par métier le jongleur est un homme sage et ami
-du rire. Et Pierre de Syglar, dans sa vie, avait
+du rire. Et Pierre de Syglar, dans sa vie, avait eu
 tant et tant d'aventures, que pareille histoire ne
 pouvait pas l'émouvoir. Il se mit à rire tranquillement de la fureur du petit homme, dont la colère
+redoubla : —
 
-— Tu peux rire, magicien du diable! nous verrons
+Tu peux rire, magicien du diable! nous verrons
 si ton maître t'écoutera encore une fois.
 
 Pierre de Syglar se remit à vieller et à chanter
@@ -1171,6 +1214,7 @@ voix jeune et sonore:
 
 — Marie, étoile de la mer, joie des cieux, espérance du monde, clarté de l'aube, nef de salut,
 colombe de l'arche, rose mystique, lumière de la
+vie.
 
 Avec sa tête, avec ses bras, avec son corps le
 ménestrel accompagne le rythme de sa chanson.
@@ -1215,7 +1259,7 @@ la légende de la Vierge
 
 qu'il avait possédées, il les avait aimées un temps
 très court, et puis quittées gaiement pour d'auires.
-il se sentait lié à la femme de son frère par un
+Or il se sentait lié à la femme de son frère par un
 sentiment nouveau, qui faisait que nulle autre
 femme n'attirait ses yeux et qu'il était triste à
 mourir quand il n'était pas auprès d'elle.
@@ -1237,6 +1281,7 @@ n'est-ce donc pas toi qui l'as voulu?
 Césaire ne répondait rien: sa maîtresse disait
 vrai. Il l'avait décidée, et maintenant il se sentait
 lié à elle par des liens que nulle force humaine ne
+pouvait rompre.
 
 Un matin qu'il s'était endormi sur un banc de
 pierre, dans l'atrium, torturé par la jalousie, le
@@ -1276,8 +1321,9 @@ amant: mais celui-ci la repoussa doucement, se
 leva, lui dit adieu, et se dirigea vers la porte.
 Elle le suivit toute tremblante et tenta de le retenir.
 Penchée sur lui, elle lui disait d'une voix basse,
+désespérée : —
 
-— Où t'en vas-tu? Je ne te cherchais pas. C'est
+Où t'en vas-tu? Je ne te cherchais pas. C'est
 toi qui m'as ensorcelée!
 
 la légende de la Vierge
@@ -1285,9 +1331,11 @@ la légende de la Vierge
 Le frère de Césaire parut dans l'atrium. Domitilla
 essuya vivement ses yeux. Quand son frère fut
 près de lui, Césaire se mit à ses genoux et lui baisa
-les pieds. Le mari de Domitilla étonné lui de-
+les pieds. Le mari de Domitilla étonné lui demanda :
 
-— Ne voyez-vous pas qu'il est fou.
+— Que fais-tu là ? —
+
+Ne voyez-vous pas qu'il est fou.
 
 Un mendiant était à la porte de la maison:
 Césaire échangea ses habits contre les guenilles.
@@ -1342,6 +1390,7 @@ Que de changements depuis ce temps s'étaient
 faits dans son âme.
 
 Alors la passion encore mal éteinte brüûlait son
+cœur. Il avait à la fois le dégoût et le regret de la
 luxure, l'amour et la terreur de la pénitence.
 
 la légende de la Vierge
@@ -1410,6 +1459,7 @@ perverses comme le soleil les nuées. Et le pape se
 mit à penser que cette reine était la reine des cieux:
 
 il eut grande douleur de son péché et il se mit à
+pleurer.
 
 Quand la Vierge vit qu'il pleurait, elle repassa
 lentement devant lui; arrêtant sur lui ses yeux
@@ -1430,6 +1480,7 @@ Le soldat recula épouvanté:
 — Seigneur, dit-il, que m'ordonnez-vous?
 
 — Coupe-moi le poing, répéta impérieusement le
+pape.
 
 Alors le garde tira son épée et d'un seul coup,
 il trancha le poing. La main tomba.
@@ -1462,6 +1513,7 @@ Le pape ne sait que répondre; il est triste en son
 cœur. À voix basse il implore l'aide de la douce
 vierge Marie. Au ciel, la reine de miséricorde entend sa prière; elle descend jusqu'au lit dans un
 rayon de soleil. Elle passe au-dessus des Romains
+assemblés.
 
 la légende de la Vierge
 Le Pape tremblant la voit qui vient à lui. Elle
@@ -1475,6 +1527,7 @@ main de ton corps céleste.
 Le pape alors sortit de son manteau son bras qu'il
 y tenait caché, vit qu'une main avait repoussé à
 son poignet mutilé, et il connut que cette main était
+incorruptible.
 se leva, étendit des deux doigts sur le Concile
 un geste paisible de bénédiction; et sans un mot
 se rendit à l'église de Latran célébrer l'office divin.
@@ -1483,17 +1536,18 @@ Le poème suivant n'est que la traduction d'une
 gwerz en breton de Cornouaïilles; ou plutôt, comme
 je ne sais pas le breton, c'en est une traduction en
 prose que j'ai tournée en vers. Je l'ai fait aussi exacte- À
-ment que j'ai: j'ai observé le rythme le nombre
-des strophes de mon texte, jusque que j'ai respecté
+ment que j'ai: pu j'ai observé le rythme le nombre
+des strophes de mon texte, jusque là que j'ai respecté
 les deux dernières, que j'eusse retranchées sans doute:
 si j'avais écrit d'invention; j'en ai rendu de mon mieux
 le mouvement rude et sauvage, et conservé, de ses
-idiotismes, tout ce que j'en ai distinguer dans la
+idiotismes, tout ce que j'en ai pu distinguer dans la
 version française. Je ne me suis permis qu'un seul changement dars l'ordre des vers, au cinquième morceau,
 dont voici la première sirophe:
 « Qu'as-tu vu, marin, sur la mer?
 « — Une barque sans rames et sans voiles; et sur;
 l'arrière, pour pilote, un ange debout les ailes
+étendues. »
 J'ai cru mieux faire de réserver les vers 3 et 4 pour à
 le dernier trait.
 Quand j'écrivis cette pièce, dans le premier mois
@@ -1530,7 +1584,8 @@ vers moins bons pour manquer à cette règle, je ne travaille de tout mon cœur 
 — Pécheurs si ces vagues décombres
 Furent bien Armor, nul de vous
 N'a-t-il vu, vers l'heure des ombres,
-— Monsieur nous l'avons vue: où penche
+Madame Azénor à genoux ? —
+Monsieur nous l'avons vue: où penche
 Ce mur noir fouetté par le grain.
 Front pale, et l'air pourtant serein.
 Un jour d'août arrive une troupe
@@ -1540,7 +1595,7 @@ Des chevaux gris harnachés d'or.
 
 cahier de Noël
 Descend l'homme de l'échauguette: es
-— Sire ils sont de manteaux bleus à
+— Sire ils sont là de manteaux bleus à
 Une douzaine, dit la guette;
 Faut-il ouvrir? — Ouvre parbleu!
 Faïs dresser dans ma salle haute
@@ -1572,6 +1627,7 @@ Tout nouveau tout beau. Bah qu'y faire?
 Ces jeunesses... Malheur aux vieux!
 Les clefs neuves on les préfère.
 Pourtant les vieilles ouvrent mieux.
+Avant huit mois — à mer ! montagne !
 Huit mois d'amour! à temps jaloux! —
 La vieille dit: C'est bon, Bretagne,
 De garder la lune du loup?
@@ -1585,12 +1641,14 @@ cahier de Noël
 La perfide! Gueuse en prison!
 Seules les mères sont fidèles.
 Dans trois jours au feu ce poison!
+III
 Quand le vieux roi sut la nouvelle,
 Il pleura, — pleura! pauvre roi:
 — Vieil imprudent! fou sans cervelle!
 Malheur à moi! malheur à moi!
 A l'heure où rentre la flottille
 Des pêcheurs par les soirs sereins:
+— Est-ce qu'on m'a brûlé ma fille,
 Ou vit-elle encore, marins?
 — Elle n'est pas brûlée encore,
 Seigneur, on la brûle demain.
@@ -1615,6 +1673,7 @@ Mais la chienne ardente après eux:
 De l'écraser avec ses œufs.
 Hobhé! souffleurs,! de l'haleine!
 Hohé! soufflons,! des poumons.
+bons gars, à bouche pleine.
 Souflions ce feu comme démons.
 J'ai beau soufiler, j'y perds ma peine.
 Soufllez, soufllez. Qu'a-t-il ce feu?
@@ -1640,7 +1699,7 @@ Sur la mer sa voix retentit
 Fais dodo, mon pauvre petit.
 Que ton père te vit si frêle!.…
 Mais ton père est perdu, chétif.
-son ange, droit derrière elle, de
+Or son ange, droit derrière elle, de
 Pilotait des aïles l'esquif.
 
 Sur Armor plane une épouvante.

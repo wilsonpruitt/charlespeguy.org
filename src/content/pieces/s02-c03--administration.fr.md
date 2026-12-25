@@ -5,7 +5,7 @@ lang: fr
 title: Administration
 author: charles-peguy
 isAvertissement: false
-wordCount: 10820
+wordCount: 10511
 ---
 les socialistes veulent socialiser le travail social,
 c'est-à-dire l'ensemble du travail qui est nécessaire
@@ -30,6 +30,7 @@ ce sens que les différences qu'elles auront encore.
 ne seront commandées que par les différents besoins
 de la cité et par les différentes aptitudes individuelles des citoyens comme travailleurs, et en ce
 sens que ces inévitables différences de qualité, d'intensité, de durée, seront, autant que possible, compensées par d'autres différences de qualité, d'intensité, de durée, de manière que les parts individuelles du travail social soient, autant que possible,
+égales en quantité.
 
 En échange cité assurera aux citoyens une
 éducation vraiment humaine, et l'assistance exacte
@@ -51,7 +52,8 @@ l'égard de la cité et à l'égard des citoyens.
 
 l'égard de la cité, ce régime épargnera letravail humain, dont le gaspillage est immoral. Cette
 épargne sera réalisée par plusieurs causes, dont les
-La concurrence sera supprimée. elle est mautroisième cahier de la deuxième série
+trois suivantes
+La concurrence sera supprimée. Or elle est mautroisième cahier de la deuxième série
 vaise. Il semble à première vue qu'elle a de bons
 effets dans la société présente, maïs ces bons effets
 ne sont que des commencements de réparation aux
@@ -142,6 +144,7 @@ des cités humaines possibles, en ce sens que toutes,
 les difficultés, toutes les souffrances y seront au pisaller égales à ce qu'il faut qu'elles soient dans toute
 société individualiste. Soient les difficultés, par
 exemple, qui tiennent au choix du métier et à la
+paresse
 Comment pourrez-vous, nous dira-t-on,
 assurer dans la cité socialiste le service des métiers
 les plus pénibles, ou les plus ennuyeux, en un mot
@@ -156,8 +159,8 @@ des avantages de durée ce que les métiers sacrifiés
 auraient encore de pénible ou d'ennuyeux. Et enfin,
 si, malgré cette compensation, les travailleurs volontaires désertaient certains métiers, il suflra,
 pour assurer le service de ces métiers, d'en faire un
-service commandé, obligatoire, universel et personnel. — Mais, dira-t-on, c'est de la contrainte! —
-Sans doute, c'est de la contrainte, mais c'est une
+service commandé, obligatoire, universel et personnel. — Mais, dira-t-on, c'est là de la contrainte! —
+Sans doute, c'est là de la contrainte, mais c'est une
 contrainte juste et officielle. Tandis que dans la
 société présente sévit une contrainte universelle,
 d'autant plus redoutable qu'elle est à la fois injuste
@@ -201,6 +204,7 @@ troisième cahier de la deuxième série
 hôpitaux, ses prisons, ses colonies de relégation, ou
 dans ses plus somptueux hôtels, parasites mendiants
 ou parasites luxueux, ou bien ouvriers des mauvais
+métiers.
 
 Selon cette méthode d'analyse exacte et de comparaison, toujours on verra que ce sont justement
 les pis-allers de la cité socialiste, supposés, qui sont
@@ -221,14 +225,16 @@ une imposante minorité, après vingt ans on est une respectable majorité, apr�
 sans violence mauvaise, on est devenu l'humanité même,
 l'humanité enfin sauvée du mal bourgeois, de tout
 le mal, et instituée en cité harmonieuse. Ainsi le veut
+arithmétique.
 
-il est simple de convertir les générations montantes. Il n'y a pour ainsi parler qu'à les divertir de la
+Or il est simple de convertir les générations montantes. Il n'y a pour ainsi parler qu'à les divertir de la
 contamination bourgeoise. L'excellence du socialisme
 est telle que le socialisme se fait valoir lui-même. Il a
 une évidence autonome, automatique et antérieure.
 n'a besoin d'aucun avocat. Il ne demande qu'un démonstrateur. Il suffit qu'on le fasse voir. Si un journal exactement et moralement socialiste paraissait, la simple
 démonstration, la simple proposition du socialisme introduirait au socialisme les générations montantes. Il
 n'y avait plus qu'à faire un journal socialiste, le journal
+socialiste. Cela serait facile.
 
 Car ces jeunes gens ignoraient à peu près tout du
 personnel qui sévissait déjà sous le nom de socialiste.
@@ -299,6 +305,7 @@ premiers adhérents. Je donnais la communication. Je
 n'exerçais aucune autorité. Je n'avais rien de commandement. J'étais le citoyen téléphoniste. Il était d'ailleurs
 entendu que l'on se passerait de moi le plus que l'on
 pourrait, que l'activité de la compagnie serait spontanée, qu'il n'y aurait pas congestion centrale et refroidissement aux extrémités, mais que tout marcherait tout
+seul.
 
 troisième cahier de la deuxième série
 Admettant que cinq cents personnes souscrivent dix
@@ -317,6 +324,7 @@ mouvements des fonds étaient marqués par la valeur,
 par la date, et par les seules initiales. Au cas où la
 police y eût mis le nez, elle n'y eût appris que les nombres et l'alphabet. Ces précautions sont devenues amusantes. Elles étaient sérieuses. M. Méline et M. Dupuy,
 non pas M. Waldeck-Rousseau, trahissaient alors la
+République.
 Cette institution de jeunesse ne prospéra pas. Je
 ferais plaisir à beaucoup de personnes si j'attribuais
 la faiblesse humaine l'étiolement de cette institution.
@@ -328,6 +336,7 @@ mes nouveaux amis de Lakanal et de Sainte Barbe
 
 accueillirent l'idée commune et souscrivirent. Ils n'ont
 pas cessé depuis de souscrire leur mensualité, sans?
+fatigue.
 
 La seconde croissance fut assez rapide. J'étais
 l'école normale. C'était un lieu favorable, malgré d'apparentes résistances. Une compagnie de jeunes gens,
@@ -347,6 +356,7 @@ l'institution. « Ce qui paraissait devenir impraticable
 était la simple communication de l'intention première.
 
 Et les gens ne donneraient pas d'argent pour dans dix
+ans.
 
 Le remède vint. Pour donner à l'institution commune
 la surface de base qui lui manquait, il fallait un comité.
@@ -393,16 +403,17 @@ intacts, et si ces cahiers avaient publié pendant les
 trente mois de l'affaire l'équivalent de ce qu'ils ont
 publié depuis, je suis assuré qu'ils auraient à présent
 un solide fonds de réserve et une solide clientèle
+d'abonnés.
 
 Mais je me défiai de moi. Un peu épaté par le redoutable aspect de science que la plupart des sociologues
 savent distribuer autour d'eux, je me semblai encore
 plus ignorant que je ne le suis. Et surtout je redoutais
 que je devinsse autoritaire. On avait déjà si souvent
-nommé autorité le soin que j'ai toujours de garder
-ma liberté contre les autorités prochaines, et un certain zèle indiscret dont je n'ai me défaire dans la
+nommé autorité le soin que j'ai toujours eu de garder
+ma liberté contre les autorités prochaines, et un certain zèle indiscret dont je n'ai pu me défaire dans la
 propagande, on m'avait si souvent répété que j'étais
 un autoritaire, que je devenais un autoritaire, que
-j'avais fini par le croire presque. je haïssais ferme
+j'avais fini par le croire presque. Or je haïssais ferme
 l'autorité. À mesure que je connaissais un peu le personnel socialiste, les sévices de l'autorité individuelle
 m'apparaissaient. J'étais décidé à ne rien faire qui ressemblât à du guesdisme. Je ne savais pas que l'autorité
 collective anonyme est encore plus redoutable que
@@ -422,6 +433,7 @@ j'attribuais à ma témérité ou à ma stupidité, à mon
 troisième cahier de la deuxième série
 incurie, à mon ineptie un insuccès aussi notoire. Mais
 je distingue des causes. La principale est encore l'affaire
+Dreyfus.
 Elle passionnait le monde quand la librairie put commencer à fonctionner, à travailler. Elle fit au commerce
 un tort considérable, au commerce parisien. En particulier elle nuisit au commerce des livres, parce que les.
 gens gardaient tout leur temps et toute leur finance pour
@@ -448,7 +460,7 @@ par souscription, le calcul des frais n'impliquait pas les
 frais généraux de la maison. — Je mis toutes mes
 - dernières finances, tout mon dernier travail sur le livre
 de Jaurès l'action socialiste. Je pensais que ce livre
-serait un merveilleux moyen de propagande moralement socialiste. Il y a des pages vraiment impérissables et définitives. Le livre ne se vendit pas. Événement incroyable: on eut honte de lui. Au commencement
+serait un merveilleux moyen de propagande moralement socialiste. Il y a là des pages vraiment impérissables et définitives. Le livre ne se vendit pas. Événement incroyable: on eut honte de lui. Au commencement
 des deux allées qui forment cette première série, au
 seuil des deux avenues les premières pages ne sont pas
 d'un socialisme exactement fixé. Rien de plus historique, de plus naturel, de plus convenable, de plus inévitable et je dirai de plus indispensable puisque justement il s'agit ici de l'explicitation d'un socialisme implicité d'abord, puisqu'il s'agit ici d'un socialisme en
@@ -510,8 +522,9 @@ matérielle sur les destinées de la France et du monde.
 Car on était à un aiguillage, et les forces contraires se
 balançaient. A plus forte raison les initiateurs de ces
 listes exerçaient-ils une extraordinaire poussée. Un nom
-mis au commencement de la première liste avait aussitôt une survaleur immense. il suffit que l'on se reporte aux premières listes Zola pour y lire le nom de
+mis au commencement de la première liste avait aussitôt une survaleur immense. Or il suffit que l'on se reporte aux premières listes Zola pour y lire le nom de
 M. Herr et les noms de la plupart de ses amis, dont
+j'étais.
 
 mesure que l'affaire s'avançait deux tendances,
 deux mentalités se dessinèrent puis se manifestèrent
@@ -519,6 +532,7 @@ parmi les anciens dreyfusards. Ayant communément
 exercé une action puissante pour la réalisation de la
 justice et pour la manifestation publique de la vérité,
 les uns continuêrent à chercher partout la réalisation
+de la justice et la manifestation de la vérité, mais la
 plupart commencèrent à préférer l'action, la puissance,
 la réalisation même et la manifestation. Les premiers,
 Picquart, Zola continuèrent comme ils pouvaient leurs
@@ -549,6 +563,7 @@ Ce compte sera rendu dans le cinquième cahier.
 Le quatrième cahier sera tout entier de Lagardelle.
 Nous nous reposerons pendant les vacances du premier
 de l'an. Nous publierons huit cahiers de janvier
+Pâques.
 
 Nous avons supprimé nos services. Nous prions nos
 abonnés de vouloir bien accepter Les reçus que nous
@@ -585,7 +600,7 @@ Nous tirons à quatre mille environ depuis le douzième
 et dernier cahier de la première série inclus. Nous envoyons à quatre mille destinataires sérieusement choisis. Combien de ces quatre mille destinataires nous resteront abonnés? Nous le saurons quand la poste aura
 présenté nos reçus. Combien de nos anciens abonnés
 se réabonneront? Nous le saurons vers la fin de janvier.
-Nous avons la semaine passée le premier désabon-.
+Nous avons eu la semaine passée le premier désabon-.
 nement. Un de mes vieux camarades, révolté à la lec- À
 ture du premier cahier, s'est violemment désabonné
 pour sept raisons. Charles Guieysse, qui a éprouvé plu- À
@@ -601,8 +616,9 @@ mois, sans repos hebdomadaire. Nous sommes en contravention à la loi Millerand-
 
 Charles Guieysse me dit dès longtemps que ses amis
 et lui avaient l'intention de fonder ce qui est devenu les
+prochaines Pages libres. —
 
-— Je vous en parle un des premiers, me dit-il à peu
+Je vous en parle un des premiers, me dit-il à peu
 près, parce que j'ai peur de faire du tort aux cahiers.
 Ce que nous voulons faire sera dans le même sens que
 les cahiers, à un autre étage.
@@ -635,6 +651,7 @@ et marchands de journaux: cela nous forcerait à faire des
 remises que notre situation financière ne peut supporter;
 5° Nous ne voulons avoir que des abonnés.
 Tout cela fait que nos frais sont réduits au minimum. Par
+contre
 6° Nous ne publierons pas d'annonces payées: il n'est pas
 correct de donner des annonces commerciales dans une “4
 publication qui n'est pas un journal d'informations, mais
@@ -671,6 +688,7 @@ Nous n'aurons pas pour eux une reconnaissance proportionnelle au prix de leur ab
 Il aura dans le premier numéro des Pages libres une
 consultation de ce Jean Prolète, ouvrier ciseleur.
 Guieysse veut bien me communiquer la copie de cette
+consultation
 Je contai, dit-il, à Jean Prolète comme quoi, avec quelques camarades de toutes conditions, nous voulions fonder une petite Revue populaire, indépendante de toute
 
 puissance d'argent; je lui dis que nous étions sûrs de
@@ -711,7 +729,8 @@ Je contai comment nous comptions lancer les Pages
 libres, comment nous avions reçu des noms et adresses de
 camarades, comment nous avions aussi dépouillé des annuaires; — à tous ceux dont nous avons les noms et
 adresses, nous allons envoyer gratuitement plusieurs numéros, ils verront alors eux-mêmes s'ils doivent
-— Et tu penses, Charles Gé, que ceux qui recevront plu-
+s'abonner. —
+Et tu penses, Charles Gé, que ceux qui recevront plusieurs
 Moi, je crois qu'ils liront ce que tu leur enverras, mais
 qu'après ils ne s'ahbonneront pas. Je suis très sceptique.
 — Moi je crois que si nous pouvons leur envoyer assez
@@ -720,8 +739,9 @@ peuvent dépenser quelques sous s'abonneront. Ce que je
 crains seulement, c'est que nous ne puissions pas nous
 
 faire connaître assez, parce que nous n'avons pas assez
+d'argent. —
 
-— Oui, toujours la même chose; les riches réussissent et
+Oui, toujours la même chose; les riches réussissent et
 les pauvres ne réussissent pas!
 
 — Crois-tu par exemple que telle société d'éducation
@@ -744,9 +764,12 @@ lui-même auront peur de ta revue.
 Au moment où nous mettons sous presse nous recevons
 la copie de la pièce de Jean Hugues, la Grève, représentée pour la première fois à l'Émancipation, université populaire du quinzième arrondissement. À première » vue cette pièce peut faire un beau cahier.
 
+RECTIFICATIONS
+
 J'ai reçu de Gérault-Richard la lettre suivante
 
 Paris, le 6 décembre 1900
+Mon cher Péguy,
 
 Votre zèle à dire leurs quatre vérités aux camarades
 vous expose à de dangereuses licences envers la vérité une
@@ -804,20 +827,24 @@ qui était devant lui... Oh! logique de Pandore.
 
 Mais les juges ne s'arrêtent pas à ces détails, ils condamnent: Marinier, à un mois de prison; Lanacq, à deux
 est acquitté. Plusieurs des condamnés bénéficient de la loi
+Bérenger.
 
 troisième cahier de la deuxième série
 Je répondis à peu près à Gérault-Richard: >. je n'ai
-pas gardé copie de ma lettre —
+pas gardé copie de ma lettre
+Mon cher Gérault, —
 Je communiquerai à Louzon la rectification que vous
 m'avez envoyée. Le premier cahier de la deuxième série
 est parti, je n'aurai pas la parole dans le deuxième,
 la rectification passera dans le troisième.
 Je reste, au fond, un de vos meilleurs amis.
 Gérault-Richard me répondit sur une carte
+Mon cher Péguy,
 Je ne vous reproche pas de communiquer à M. Louzon
 ma rectification. Mais je suis en droit de vous reprocher de
 n'avoir pas usé à mon égard du même procédé. Vous auriez
 pu, vous auriez vérifier l'assertion mensongère de votre
+correspondant.
 On n'accuse pas des militants comme nous de duperie
 sans preuves. — Vous trouverez bon que je me réserve la
 faculté de publier notre correspondance si M. Louzon ne
@@ -891,6 +918,7 @@ représentative. Ces deux raisons se composant, je lui
 fis dire ou je lui écrivis que je désirais publier sa lettre
 et lui demandai si je pouvais aussi publier sa signature. N'ayant plus alors un souvenir ferme dela teneur,
 il me répondit que je pouvais publier et la lettre et la
+signature.
 Sur l'espèce de mutation, de virement, qui consiste
 publier en communication un avertissement d'abonné,
 je demande à plaider coupable. Je l'ai fait plusieurs
@@ -928,6 +956,7 @@ n'a jamais passé. Enfin je me fiais au recensement total
 
 troisième cahier de la deuxième série
 que je ferai des journaux quand je ferai les cahiers du.
+premier congrès au deuxième.
 Comme simple lecteur j'ai beaucoup à dire pour ma
 défense. Intituler un crime militaire le crime de Chalon,
 c'est déjà détourner l'attention. Les gendarmes sont des
@@ -948,11 +977,12 @@ sien. Donner à toute l'affaire de Chalon, comme titre
 générique, ce qui ne peut en constituer qu'un titre spé- À
 cifique, c'est déjà détourner l'attention.
 Je me reporte à ma collection. Ce titre un crime militaire couvrait tous les jours l'affaire de Chalon. C'était
-mal spécifié. Nous avons tant et connu de crimes
+mal spécifié. Nous avons tant lu et connu de crimes
 militaires qu'un tel titre attirait peu l'attention publique sur le crime de Chalon. Dans Petite République du mercredi 6 juin ce titre couvre les sous-titres
 suivants: Le mouvement gréviste de Chalon-sur-Saône.
 — La journée d'hier. — Obsèques des victimes. Dans
 le numéro du jeudi le titre couvre ces sous-titres:
+RECTIFICATIONS
 
 A Chalon-sur-Saône. — Nouveau mort. — Les obsèques
 de Geoffray. Dans le numéro du vendredi 8 un très gros
@@ -988,12 +1018,13 @@ grévistes. Un lecteur pressé peut s'imaginer qu'il s'agit
 des quelques jours de prison et des quelques francs
 
 troisième cahier de la deuxième série
+d'amende habituellement distribués aux manifestants
 arrêtés dans les bagarres. Le sous-titre ne fait pas prévoir un total de plus de vingt-sept mois de prison. Le
 ton de l'article n'annonce pas la gravité judiciaire et
 sociale des condamnations. Enfin ces condamnations
 sont bloquées en un seul paragraphe de neuf lignes,
 sans alinéas. Les inculpations ne sont pas spécifiées.
-Voilà pourquoi tant de militants sincères avaient
+Voilà pourquoi tant de militants sincères avaient lu
 
 le journal sans y voir la nouvelle de ces condamnations.
 Je ne puis accepter le ton de la rectification que
@@ -1017,10 +1048,10 @@ premières pages du journal. (1)
 conterai une admirable histoire sur la publicité de l'Équitable
 des États-Unis dans la Petite République aussitôt que j'aurai fait des
 recherches dans les numéros anciens du journal.
-je suis assuré que Jaurès et que Gérault-Richard
+Or je suis assuré que Jaurès et que Gérault-Richard
 sont privément et personnellement des bons socialistes.
-C'est même de qu'est venu l'incident Louzon. Louzon, qui est tout jeune et qui ne connaît ni Jaurès ni
-Gérault, m'avait dit: Comment sont-ils honnêtes, puisqu'il y a ceci et dans leur journal. — Je lui avais
+C'est même de là qu'est venu l'incident Louzon. Louzon, qui est tout jeune et qui ne connaît ni Jaurès ni
+Gérault, m'avait dit: Comment sont-ils honnêtes, puisqu'il y a ceci et ça dans leur journal. — Je lui avais
 répondu: Ils sont évidemment honnêtes, je le sais pour
 l'avoir éprouvé. La lettre que j'ai publiée était la réponse de Louzon à cette affirmation. La seconde lettre
 de Louzon, que j'ai publiée dans le premier cahier de
@@ -1073,16 +1104,19 @@ que tous ces militants dont tu parles paient déjà une foule
 de cotisations? qu'ils ne trouveront pas dans leur bourse
 de quoi payer l'abonnement à la revue
 — Voilà, Jean Prolète, la véritable objection à notre projet. Mais que veux-tu? nous ne pouvons pas distribuer notre
-— Vous devriez la vendre meilleur marché... Si tu crois
+revue gratis ? —
+Vous devriez la vendre meilleur marché... Si tu crois
 que ce n'est pas horriblement cher que trente-neuf sous par
-— C'est exactement ce que coûte la Revue. Et encore ne
+trimestre. —
+C'est exactement ce que coûte la Revue. Et encore ne
 paierons-nous pas ceux qui nous feront les articles! Et encore toute l'administration est-elle assurée par des camarades qui viennent tenir les registres et écrire les adresses
 après avoir terminé leur journée.
 
 Il y a donc déjà beaucoup de travail gratuit dans les
 Pages Libres, nous ne pouvons pas y mettre de l'argent en
+surplus. —
 
-— Oui, mais les annonces?
+Oui, mais les annonces?
 
 — Oh! Jean Prolète, que dis-tu? Crois-tu honnête de combattre l'alcool dans l'intérieur d'un journal, et d'annoncer
 sur la couverture les qualités de l'Absinthe Second frères,
@@ -1091,6 +1125,7 @@ ou de la liqueur des Capucins?
 Crois-tu convenable aussi de vendre la couverture des
 Pages libres à Monsiel qui attirera les petits ménages
 ouvriers dans ses grands magasins et les ruinera en leur
+vendant à crédit ?
 
 Veux-tu aussi par hasard, Jean Prolète, que nous ayons
 des primes, que nous vendions dans nos bureaux des
@@ -1123,11 +1158,12 @@ un second désabonnement d'un second ancien cama- À
 rade, motivé par quatre moyens numérotés. L'un de
 ces moyens est encore ici que j'ai attaqué M. Herr.
 Cela devient insupportable. M. Herr me dit textuellement un matin: Aussi longtemps que vous avez attaqué
-Guesde et tout dans la revue blanche, vous alliez,
+Guesde et tout ça dans la revue blanche, vous alliez,
 en franc-tireur, c'était bien. Mais à présent qu'on a fait -
 l'unité sosialiste, il ne faut plus les attaquer. — Pardon,
 ce que je dis de Guesde est-il moins vrai aujourd'hui
 qu'hier. — Il ne s'agit pas de cela. Il faut laisser tout
+tranquille.
 
 Je refusai de marcher. Tout est venu de là. Je refusai de faire marcher les quelques amis que j'ai. Cette
 insubordination m'a coûté assez pour qu'au moins on
@@ -1142,6 +1178,8 @@ Au moment où nous mettons sous presse, on me Communique le dernier numéro de l
 où M. G. Deherme a bien voulu m'envoyer un article de
 deux colonnes et demie. Cet envoi m'accable, et m'inquiète. Mais je ne puis le laisser sans réponse.
 
+MATINÉE-CONFÉRENCE
+
 L'ancien Comité Général, n'ayant pas reçu des souscripteurs assez d'argent pour l'organisation du Congrès
 international, résolut un jour de donner une matinéeconférence.
 
@@ -1150,9 +1188,9 @@ deuxième série de ces cahiers, sous ce titre courant
 du premier congrès au deuxième, en particulier les procès-verbaux des séances tenues par le Comité Général. Nous y publierons donc, si elles y sont, les résolutions afférentes à cette fête.
 
 Pour aujourd'hui nous commençons par publier le
-programme, ainsi que nous l'avons dans la Petite
+programme, ainsi que nous l'avons eu dans la Petite
 République. Nos abonnés remarqueront combien ce
-programme est composite, mêlé. Il est difficile de composer un spectacle pour le peuple ou pour le peuple-etdemi qui peut à Paris se payer une après-midi de repré-
+programme est composite, mêlé. Il est difficile de composer un spectacle pour le peuple ou pour le peuple-etdemi qui peut à Paris se payer une après-midi de représentation.
 
 On voit que les deux gros morceaux de ce programme
 étaient la conférence de Jaurès et la représentation de
@@ -1168,7 +1206,8 @@ donner l'image, l'écho de la parole même.
 
 y aurait à redire à ce qu'a dit Jaurès. Nous le ferons si nous le pouvons après que nous aurons donné
 pleine réponse à la conférence antérieure sur l'art et le
-La Revue d'Art dramatique a l'heureuse idée de
+socialisme.
+La Revue d'Art dramatique a eu l'heureuse idée de
 publier cette seconde conférence au commencement de
 son numéro de décembre, consacré au théâtre populaire.
 

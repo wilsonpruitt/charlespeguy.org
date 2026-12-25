@@ -5,7 +5,7 @@ lang: fr
 title: La tapisserie de Notre Dame
 author: charles-peguy
 isAvertissement: false
-wordCount: 7205
+wordCount: 6846
 sourceProvenance: "Wikisource (La_Tapisserie_de_Notre_Dame, status=validated); pulled 2026-05-27"
 ---
 
@@ -438,9 +438,8 @@ De nous trouver tout seuls par devant votre face.
 Mais voici que c’est vous, reine de majesté.  
 Comment avons-nous pu nous laisser décevoir,  
 Et marcher devant vous sans vous apercevoir.  
-Nous serons donc toujours ce peuple inconcerté.  
-  
-  
+Nous serons donc toujours ce peuple inconcerté.
+NAT de
 Ce pays est plus ras que la plus rase table.  
 À peine un creux du sol, à peine un léger pli.  
 C’est la table du juge et le fait accompli,  
@@ -551,8 +550,8 @@ Et nous n’entendrons pas et nous ne verrons pas
 Le tumulte des voix, le tumulte des pas,  
 Et dans la salle en bas l’innocente ripaille.
 
-  
-  
+Nome Dame De
+
 Ni les rouliers venus pour le jour du marché.  
 Ni la feinte colère et l’éclat des jurons :  
 Car nous contemplerons et nous méditerons  
@@ -1049,8 +1048,8 @@ N’est ici que la fleur de la jeune raison ;
 Ce qui partout ailleurs est un redressement  
 N’est ici que la pente et le pli du gazon.
 
-  
-  
+PAR TE SRE Te.
+
 Ce qui partout ailleurs est une écorcherie  
 N’est ici qu’un modeste et beau dévêtement ;  
 Ce qui partout ailleurs est une affouillerie  
@@ -1292,9 +1291,8 @@ Nous sommes ces soldats qui grognaient par le monde,
 Mais qui marchaient toujours et n’ont jamais plié,  
 Nous sommes cette Église et ce faisceau lié,  
 Nous sommes cette race internelle et profonde.
+Chartres.
 
-  
-  
 Nous ne demandons plus de ces biens périssables,  
 Nous ne demandons plus vos grâces de bonheur,  
 Nous ne demandons plus que vos grâces d’honneur,  

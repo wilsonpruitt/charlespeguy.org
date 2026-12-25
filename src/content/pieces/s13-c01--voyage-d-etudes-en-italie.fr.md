@@ -5,7 +5,7 @@ lang: fr
 title: Voyage d'études en Italie
 author: paul-milliet
 isAvertissement: false
-wordCount: 36595
+wordCount: 29892
 ---
 17020 17480
 
@@ -57,7 +57,7 @@ tristes: D'abord le trépas funeste d'un des poissons de ton: à
 aquarium, puis la perte douloureuse d'une de tes anguilles,
 décédés tous deux un jour d'orage. Que veux-tu? Ils
 étaient nés mortels! à
-Comme j'aurais m'y attendre, M. Gleyre n'est pas Je
+Comme j'aurais dû m'y attendre, M. Gleyre n'est pas Je
 venu; il m'aura sans doute encore oublié. J'irai demain
 chez M. Perrin. J'ai grand besoin de conseils, car je ne sais ù A
 vraiment plus ce que je fais. A
@@ -92,7 +92,8 @@ RUE où je me suis un peu follement engagé, je tomberais bienEY tôt dans la ma
 4 sol vient à manquer sous les pas. (2) Je crois pourtant
 Le: 5 avait raison.
 4 (2) J'ai repris la même idée dans des vers intitulés:
-. L'idéal est bien loin, le réel est vivant.
+“ta L'ART RÉALISTE .
+L'idéal est bien loin, le réel est vivant.
 Rens Observe avec amour et, dans ton humble sphère,
 EUR Creuse droit ton sillon et tâche à le parfaire.
 A Du fumier surgira le lis pur et l'enfant.
@@ -172,6 +173,8 @@ vvrs Paul à sa mère
 de Ce que tu me dis de mon Hamadryade m'a fait plaisir,
 dique je sache très bien que tu en parles ainsi pour me
 
+d'études De
+
 quelque chose; tant de gens ont de mauvaises |.
 Jaurais voniw montrer que le: num peut être chaste,
 refusent à l'analyse et s'évaparent des qu'on essaie deles
@@ -193,6 +196,7 @@ comment se soustraire à la domination d'un tel génie? —
 Il lui a souvent emprunté quelques traits de son idéal
 de beauté: les types de ses jeunes femmes et de ses
 adolescents sont exquis de délitatesse; mais les différences sautent aux yeux, et je m'étonne que des
+connaisseurs aient pu attribuer si longtemps au Vinci
 à certaines œuvres de Luini, comme la Modestie et la
 Vanité, par exemple.
 Léonard c'est le désir inassouvi, l'esprit inquiet que
@@ -204,7 +208,7 @@ de Luini est calme, heureuse et sereine, un peu moins
 grâce est primesautière et naturelle. Ses œuvres sont
 4 nées sans effort, sans hésitation, sans recherche; ce
 ; sont les fleurs et les fruits nécessaires de son génie. De
-une sorte d'allégresse dans la fécondité qui nous
+là une sorte d'allégresse dans la fécondité qui nous
 charme. Luini n'est jamais violent, ni fougueux, ni
 sublime, ni même voluptueux; il est calme et doux; il
 est tendre, mais sans aucune langueur, sans aucune
@@ -220,6 +224,7 @@ académiques. L'exécution de ses peintures est aussi
 toute spontanée, simple et franche, bien éloignée de la
 
 profondeur subtile et des raffinements compliqués de
+Léonard.
 Combien j'aurais été heureux de vivre auprès de pareils
 maîtres, de me laisser diriger par eux! je les aurais aïdés
 dans leurs travaux avec la plus entière humilité, avec la
@@ -243,7 +248,7 @@ essaient de suppléer aux défaillances de leur imagination.
 Le procédé rapide de la fresque (la nécessité de
 peindre un morceau sur l'enduit pendant qu'il est frais
 et l'impossibilité des retouches) oblige à une grande
-simplification, De une largeur du faire qui réagit sur:
+simplification, De là une largeur du faire qui réagit sur:
 la conception et relève les sujets les plus familiers:
 Trois jeunes filles jouant à la main chaude, peintes par
 Luini, n'éveillent en rien l'idée d'un sujet de genre,
@@ -274,13 +279,16 @@ r. que je puis prendre un moment de repos. Malgré quelques
 vivantes, d'informations consciencieusement recueillies et
 de réflexions judicieuses..
 Di. Paul M. à sa sœur Louise
+‘à Milan.
 A Tu devines avec quelle émotion, avec quel respect pieux:
 à je suis entré pour la première fois dans le réfectoire de
 mm. Sainte-Marie des Grâäces, où Léonard a peint sa fameuse
+Cène.
 Les moines et les soldats ont fait subir au chef-d'œuvre
 de nombreuses mutilations; il est à moitié détruit. HeuEr réusement pourtant les dernières restaurations ont consisté
 
 à faire disparaître les odieuses retouches qui l'avaient
+souillé,.
 Le maître a choisi le moment où le Christ prononce
 cette accusation terrible: « Un de vous me trahira. »
 Il parle sans amertume, attristé mais résigné. Les apôtres
@@ -311,12 +319,16 @@ du moins la plus émouvante, la plus profondément pathétique. Une majesté sim
 résignation se lisent sur ce noble visage douloureux.
 Jamais Rembrandt lui-même n'a créé une image plus sincèrement émue, et ce chef-d'œuvre est la meilleure réponse à;;
 ceux qui ne veulent voir en Léonard qu'un artiste d'une. …
-A côté de ces qualités supérieures du sentiment et de...
+A
+haute intelligence.
+côté de ces qualités supérieures du sentiment et de...
 . l'expression, j'ai encore admiré dans le Cenacolo l'art de la EN
 
 perspective. Les lignes du plafond, celles du parquet et de
 . la table, tout ramène invinciblement l'attention vers la tête
+du Christ.
 Paul M. à sa mère
+Milan.
 
 Me voici revenu à Luini. J'ai toujours regretté la perte
 irrémédiable des chefs-d'œuvre de la peinture grecque; eh
@@ -324,6 +336,7 @@ bien, Luini nous en donne peut-être une idée. Il n'a pas la
 puissance grandiose de Michel-Ange, ni cette intensité de
 vie nerveuse qui chez Léonard vous remue jusqu'à la
 moelle des os; toujours calme, exempt de la fièvre moderne,
+il conserve le charme de la simplicité et de la sincérité,
 
 avec cette santé robuste de la pensée, que l'art a si rarement
 connue depuis les Grecs.
@@ -346,6 +359,7 @@ Ils sont jeunes tous les deux et se tiennent amicalement
 par la maïn. Cela est plein de tendresse aimable et vraie,
 d'un sentiment très personnel, très humain. Et comme c'est
 loin de l'austérité sombre des Byzantins et des traditions
+orthodoxes!
 
 De nos jours quelques artistes de grand talent (tels
 que Cazin) cherchent à rajeunir les sujets bibliques, en
@@ -354,8 +368,9 @@ y introduisant des détails de costumes empruntés à la
 
 vie contemporaine; mais c'est par ignorance que les
 
-primitifs ont cette hardiesse; aujourd'hui ces anachronismes nous choquent comme une fausse naïveté; "#i
+primitifs ont eu cette hardiesse; aujourd'hui ces anachronismes nous choquent comme une fausse naïveté; "#i
 ils sont en contradiction avec ce que tout le monde
+sait.
 Les fresques ont beaucoup pâli. Les draperies avaient
 peut-être autrefois des couleurs plus vives; le temps et …
 la poussière leur ont donné des tons fins et délicats qui
@@ -370,20 +385,25 @@ limitation des fresques, et aussi grâce à mon maître et
 ami Puvis de Chavannes, on cherche les tons mats et:
 clairs. Maïs comme tout progrès dégénère en formules,
 je crains que bientôt on en vienne à peindre à la sauce
+blanche.
 Lundi dernier je suis allé à Saronno par une pluie
 battante. Le pays est bien cultivé, mais peu pittoresque;:
 c'est un vaste jardin potager, planté régulièrement de
 müriers où grimpent des vignes. On comprend que ces.
 grasses et riches contrées aient attiré tant de fois les;
+rapaces envahisseurs.
 A l'époque de la Renaissance, les moindres bourgades Fbâtissaient à l'envi de jolies églises, pas religieuses du tout,:
 ni grandioses, ni sévères, mais d'un style charmant et;
 délicat, librement inspiré de l'antique. L'église de Saronno
 est attribuée à Bramante, et elle est digne d'un tel maître. Les
 peintures qui la décorent sont un véritable trésor. En face À
 (1) Je ne pouvais pas prévoir la peinture irisée aujourd'hui à la
+mode.
 
 de ces délicieuses fresques, peintes par Luini dans sa verte
 vieillesse, j'ai cessé de mettre des réserves à mon admiration.
+
+Il y a là un Jésus au milieu des docteurs et surtout un
 
 Mariage de la Vierge! Que t'en dirai-je? Si j'avais le prix
 de Rome, je ferais une demande pour être chargé de le
@@ -429,6 +449,7 @@ endiablé. — Tout cela n'est peut-être pas très paradisiaque,
 ni même d'un sentiment très élevé, c'est bien un peu
 
 vulgaire, mais si vivant, si plein de fraîcheur, charmant en LEHErS
+somme!
 Et dire qu'il n'existe pas encore de photographies d'après
 ces chefs-d'œuvre!
 Madame Milliet à son fils PAIN
@@ -436,8 +457,8 @@ Madame Milliet à son fils PAIN
 sans compter ses petits portraits. Elle en a fait de très
 ressemblants, mais je crois que M. Perrin trouvera son
 coup de crayon trop hardi. La philosophie l'a beaucoup
-occupée ces jours-ci et je pense qu'elle l'en parler. C'est;
-un drôle de mélange: elle passe de la corde à la philosophie, de au dessin ou à la balançoire, je ne dirai pas
+occupée ces jours-ci et je pense qu'elle va l'en parler. C'est;
+un drôle de mélange: elle passe de la corde à la philosophie, de là au dessin ou à la balançoire, je ne dirai pas
 avec la même ardeur, mais avec le même calme et, au fond,
 le même plaisir. Elle est encore trop jeune pour faire un
 voyage d'études en Italie. Il vaut mieux attendre un an ou
@@ -456,20 +477,23 @@ pratiques, ne faisant rien, et par conséquent s'ennuyant.
 — Marie, 14 ans et demi, figure agréable, douce, bonne,
 mais hélas! dévote aussi. — Quant à la troisième, tu la
 connais: grande fille, pas belle du tout, mais pourtant pas
+trop désagréable, aimante, peu démonstrative, lente, à
 mettant fort longtemps avant de comprendre les choses,:
 souvent dans les nuages, aspirant à la philosophie, aux
 
 . choses élevées, à la grande peinture, mais n'ayant pas
 encore d'ailes pour s'élever dans de si hautes régions.
 Le Malgré tous ses défauts je te dirai que c'est la troisième
-que j'aime le mieux, parce que je crois qu'elle vaut mieux
+nu que j'aime le mieux, parce que je crois qu'elle vaut mieux
 que les autres; n'es-tu pas de mon avis?
 : Puis viennent les petites filles. Berthe, vrai diable, ne
 s'occupant ni de toilette, ni de leçons, passant sa journée
+À à jouer au cheval, bonne nature d'ailleurs. — Juliette,
 His onze ans, joli visage, beaux yeux sans expression. —
 Marguerite, petite figure fine, trouvant toujours une
 réponse drôle à faire; ses bons mots font la joie de la
 Colonie, chacun les répète. — Enfin, deux petites poupées,
+timides, propres, tirées à quatre épingles.
 Du côté des garçons: Jules, poseur et blagueur, fort mathématieien. — Paulo, petit espiègle malin et futé. — Alfred,
 k. bon garcon, pas bête. — Pierre Nus, moyens médiocres,
 y ayant le jugement assez juste, travailleur et bon garçon.
@@ -480,6 +504,7 @@ A la suite d'un pari, que Jules a gagné, il a proposé à
 ; Rose deux questions embarrassantes, et l'on m'a demandé
 conseil; c'était:
 ! Quelle différence y a-t-il entre le corps et l'âme de l'homme
+et de la femme?
 FL) J'ai répondu: Le corps de l'homme est le symbole de la
 1 force brutale, celui de la femme de la beauté et de la grâce.
 \cÈ Le fond de l'âme de l'homme, c'est l'égoïsme, l'ambition et
@@ -496,6 +521,7 @@ toutes choses.
 Filles: — Dieu est le principe du Beau et du Bien; notre
 
 âme est une parcelle de son être, éternelle comme lui. Tout
+- ce qu'il y a de beau, de vrai et de bien dans l'univers
 émane de lui.
 
 Donnez des preuves de l'existence de Dieu.
@@ -546,7 +572,7 @@ danger que je sois jamais de leur avis!
 Paul à sa sœur Louise
 
 J'ai l'intention d'aller passer quelques jours à Padoue.
-C'est qu'autrefois un nommé Giotto reçut la visite d'un
+C'est là qu'autrefois un nommé Giotto reçut la visite d'un
 certain Dante Alighieri. Comme j'aurais voulu descendre à
 la même auberge! J'ai choisi la Croce d'Oro, uniquement
 
@@ -576,13 +602,14 @@ richesse, la gaîté et l'harmonie de la couleur. Cela ne te
 airait guère, à toi, vieille primitive, — J'ai déjà un bon
 … nombre de croquis et de photographies; mais je n'en ai
 4 ‘jamais assez; je voudrais emporter l'Italie dans ma valise.
-É. J'ai avec grand plaisir tes questions philosophiques.
+Paul à Louise
+É. J'ai lu avec grand plaisir tes questions philosophiques.
 “Jaime à te voir t'intéresser à ces sujets-là, mais il n'est pas
 étonnant qu'une fillette de ton âge emploie parfois des
 “termes dont elle ne comprend pas bien la portée.
 Tes idées me font un peu l'effet de ces enfants qui essayent
 habit de leur grand mère. Je te dirai que tu es passablement panthéiste, sans le savoir; ailleurs spiritualiste, ce qui à
-s'accorde difiicilement. — Ma mère ne t'aurait-elle point
+s'accorde difiicilement. — Ma mère ne t'aurait-elle point lu
 “quelques passages de certaine tartine philosophique, publiée
 récemment par George Sand dans la Revue des Deux
 Mondes? J'admire beaucoup ses descriptions de paysages et
@@ -611,6 +638,8 @@ du moins comment on peut traiter les sujets les plus
 abstraits d'une façon profonde, d'un style clair et naturel,
 pas allemand du tout.
 
+Il y a une branche de la philosophie qu'on ne saurait
+
 étudier trop tôt, c'est la morale, et surtout la morale pratique. En l'absence d'une religion positive, il me semble très
 nécessaire de cultiver en soi-même l'idée du bien, et de
 travailler à se rendre meilleur. Les religions ont été inventées pour fortifier la conscience et pour la remplacer un
@@ -628,7 +657,8 @@ dans l'âme humaine des racines profondes. Ceux-là même
 qui les nient y croient si bien au fond, que tu les verras
 
 4 s'indigner contre une mauvaise aclion, admirer le
-410 dévouement, le sacrifice, et réfuter par leurs propres
+410 dévouement, le sacrifice, et réfuter par là leurs propres
+doctrines,
 Louise M. à son frère
 “5. Ton enthousiasme pour Luini est contagieux; nous
 nous promettons, maman et moi, d'aller l'étudier au
@@ -660,6 +690,7 @@ discours en grec: je récitais des déclinaisons et quelques
 Mes disciples se lamentaient et déploraient de me voir
 … condamné si injustement. Ils me proposaient de me faire
 … … (1) C'est ainsi qu'un conseil, juste dans certains cas, devient une
+formule contestable.
 
 évader, mais je refusais et je les consolais en leur
 expliquant l'immortalité de l'âme. Puis j'ordonnai qu'on
@@ -675,20 +706,21 @@ Les sujets que tu m'as donnés sont trop difficiles. Je ne
 puis me représenter ces figures allégoriques.
 
 Il faut que tu sois un peu sorcier pour avoir deviné que
-maman m'avait quelques passages philosophiques de.
+maman m'avait lu quelques passages philosophiques de.
 George Sand dans la Revue des Deux Mondes; c'était très
 vrai; cependant je ne crois pas que cela m'ait influencée. Ce
 qui te fait dire que je suis un peu panthéiste, c'est parce
 que je dis: Notre âme est une parcelle de son être. Je n'en
 suis pas sûre, ce n'est qu'une supposition, attendu que
+personne n'en sait rien.
 
 Madame Milliet à son fils
 
 Je te dirai pour le voyage de Venise ce que saint Paul
-disait du mariage: Vas-y, tu feras bien, n'y pas, tu feras
+disait du mariage: Vas-y, tu feras bien, n'y va pas, tu feras
 encore mieux. Tu es trop impressionnable; les coloristes
 vont te remuer, te bouleverser; ils nuiront à la calme
-sérénité qu'a te laisser Luini. — Enfin tu suivras probablement ton impulsion; ce que je te dirais ou rien serait la
+sérénité qu'a dû te laisser Luini. — Enfin tu suivras probablement ton impulsion; ce que je te dirais ou rien serait la
 même chose, mais je serais bien aise d'apprendre que tu
 n'y es pas allé. à
 
@@ -719,14 +751,14 @@ Ces saints en prière, ces jeunes filles si pures qui S'avan- À
 cent chastement drapées, ces fonds bleus, tout cela vous
 enivre et vous transporte au-dessus de la terre, on croit
 Jrréver, c'est le ciel!
-ne ï. Je reste pendant des heures dans une sorte d'extase, et
+ne ï. Je reste là pendant des heures dans une sorte d'extase, et
 
 il me semble que Giotto vient s'asseoir près de moi, en
 silence, et qu'il me prend par la main.
 
 - Mais je suis bientôt dérangé de mes rêves par quelque
-visiteur imbécile, curieux et pressé, qui veut avoir tout
-en un quart d'heure et qui s'en sans avoir rien compris.
+visiteur imbécile, curieux et pressé, qui veut avoir tout vu
+en un quart d'heure et qui s'en va sans avoir rien compris.
 Les Anglais admirent de confiance: leur guide leur a dit
 d'admirer. Les Français sont plus sots, ils blaguent Giotto:
 
@@ -739,7 +771,7 @@ inexcusable, Le dessin des primitifs n'est pas toujours
 correct, les têtes n'ont pas une beauté régulière, avec leurs
 yeux trop rapprochés et leur bouche trop éloignée du nez.
 Dans l'expression des sentiments que l'âme de Giotto
-éprouvait avec tant de force, sa main a le trahir parfois.
+éprouvait avec tant de force, sa main a pu le trahir parfois.
 
 On finit par admirer jusqu'à ses faiblesses; ce serait un
 danger de les imiter.
@@ -756,6 +788,7 @@ Je voyais déjà la chapelle de Giotto transportée dans la
 grande cour du Louvre. L'opération ne serait pas facile,
 mais je ne la crois pas impossible. Et dire qu'il ne se
 trouvera pas un amateur intelligent pour m'envoyer;
+deux cent mille francs !
 
 À Monsieur le Directeur des Beaux-Arts
 Monsieur le Directeur,
@@ -770,6 +803,7 @@ Est-il besoin de vous rappeler combien deviennent rares
 en Italie de pareilles occasions, et combien il serait à désirer
 - de voir un pareil maître représenté au Louvre d'une
 manière aussi splendide! Me défiant de mon propre enthou64 siasme, je laisse parler M. du Pays, l'auteur d'un excellent
+- guide en Italie :
 A « Cette chapelle est un des monuments les plus précieux
 de l'art de la peinture. C'est ici, ainsi qu'à l'église Saint-
 Krançois d'Assise, qu'il faut étudier le grand initiateur de
@@ -785,6 +819,7 @@ Quant à la difficulté de transporter à Paris ces légères
 . murailles de briques avec leur précieux enduit, je ne crois
 …__. pas qu'elle soit pour effrayer des spécialistes; chaque
 composition, entourée d'une bande d'ornements, pourrait
+être détachée à part.
 La Commune de Padoue est en pourparlers pour acheter
 … l'église; on parle de cent mille francs offerts. Rien n'est
 … encore conclu. Ce serait une chose unique et grandiose que
@@ -793,6 +828,9 @@ de prendre cette église dans votre main, pour en doter le
 Pardonnez, je vous prie, à mon jeune enthousiasme une
 idée peut-être irréalisable, mais qui mérite pourtant de ne
 pas être rejetée sans examen.
+Agréez... etc.
+
+IDÉALISME
 
 J'ai suivi dans son vol léger la Fantaisie.
 Le Vrai qu'on dit si beau, parfois me semble laid
@@ -811,10 +849,11 @@ C'est comme un chant d'hymen qu'au loin l'écho prolonge...
 Je t'aime, viens! Merci! Dans mes bras ton beau corps!
 
 Paul M. à sa mère;
+Padoue,
 
 Enfin je reçois votre lettre! J'étais triste, énervé. Il pleuvait. Les orages se succédaient sans interruption. Je me
 sentais seul, abandonné, sans nouvelles. Aussi qui m'aurait
-me jeter sur votre lettre, rire et pleurer en la lisant, ne
+vu me jeter sur votre lettre, rire et pleurer en la lisant, ne
 m'aurait pas accusé d'être froid. — Maintenant je me plais
 à Padoue; je ne trouverai rien de plus beau ailleurs, et j'y
 reste. (1) — J'ai renoncé à Mantoue. Je n'y verrais guère
@@ -836,6 +875,7 @@ Donatello ni de Mantegna à Padoue, j'ai préféré les étudier le
 crayon à la main.
 
 Madame Milliet à son fils
+Paris,
 Voici un mois que tu nous as quittés, cher enfant, il faut
 tâcher de ne pas rester en route. Garde un peu de ton
 enthousiasme et de {on argent pour arriver jusqu'à Rome.
@@ -867,12 +907,18 @@ Je suis curieuse de savoir si M. de Nieuwerkerke donnera
 : suite à ta lettre et cherchera à acquérir la chapelle de
 Giotto. Je crains bien que ce ne soit trop cher pour le
 Louvre. Si c'était un canon, on trouverait toujours de
+l'argent.
 (1) Inutile d'ajouter que ma lettre resta sans réponse.
+
+Rte LU à
 
 Louise à son frère
 
+Paris,
+
 Tu nous fais bien envie avec tes descriptions des
 fresques de Giotto, il me semble les voir, ce doït être bien
+beau...
 
 Ton enthousiasme n'est pas partagé par Fernand. Il
 prétend que ton imagination te fait voir des tas de choses
@@ -884,6 +930,7 @@ ne valait pas son morceau de fromage.' Si tu l'entendais,
 Au Louvre, j'ai commencé à copier l'Enfant Jésus de
 Luini, dans l'Adoration des Bergers. Nous avons demandé
 une permission, mais il faut la recommandation d'un
+peintre connu.
 
 Je vais prendre des leçons d'arithmétique de notre vieux
 phalanstérien, le père Chassevant. Trouvera-t-il moyen de
@@ -902,6 +949,9 @@ elles ne soient pas toutes très claires: la Prudence est
 assise à un comptoir et regarde sa montre? Je ne vois
 pas ce qu'elle a de pfudent. L'Imprudence est un sauvage
 ventru tenant une massue, je ne vois pas ce qu'il a.
+d'imprudent.
+
+Padoue,
 
 Tu me demandes des explications sur les Allégories de
 Giotto dont je t'ai envoyé les photographies. Il faut bien
@@ -959,8 +1009,10 @@ Voici gisante sur le chemin une femme que deux brigands
 viennent d'assommer et qu'ils ont dépouillée de ses vêtements. Un troisième tire par la bride un cheval récalcitrant
 dont le cavalier mis à mort est aussi étendu à terre. Cependant deux soldats armés de boucliers et la lance en avant,
 viennent au secours des voyageurs massacrés, … trop tard
+naturellement.
 
 Je ne puis pas t'expliquer tout, devine un peu les autres
+allégories.
 
 Ces idées ingénieuses, que Dante a inspirées, auraient
 peu de valeur, si Giotto ne les avait pas exprimées en
@@ -980,7 +1032,7 @@ d'or des Byzantins; ils donnent à l'ensemble une merveil-
 
 4 leuse impression de calme et de sérénité.
 
-Giotto toujours droit au but, simplement, hardiment. Il exprime avec puissance la scène telle qu'il la
+Giotto va toujours droit au but, simplement, hardiment. Il exprime avec puissance la scène telle qu'il la
 conçoit. Il a une ignorance charmante des balancements
 de lignes, des groupes pyramidants, des bouche-trous,
 
@@ -992,7 +1044,9 @@ seul personnage, de toutes ces conventions banales,
 
 ressembler, et qui passent à l'école pour des règles
 
-: Giotto nous prouve que tout cela est faux et inutile.
+À de l'art. :
+
+Giotto nous prouve que tout cela est faux et inutile.
 
 ; Le meilleur arrangement sera toujours le plus simple
 
@@ -1011,12 +1065,14 @@ retrouve un peu le miniaturiste. Sa grâce florentine
 A n'est pas absolument exempte d'une sorte de manié-
 _risme inconscient, délicieux d'ailleurs; parfois ses » jeunes saintes, ses angelots et ses moinillons ont de
 … si jolis petits traits qu'ils manquent un peu de
+caractère.
 Louise à son frère
 .… Tu n'es pas avantageusement remplacé par M. Carré.
 . Le jour de ma première leçon, il avait mal aux dents et,
 ; avec un emplâätre sur la joue, il était laid à faire peur. Je
 lui ai montré mes livres, je lui ai expliqué la méthode de
-A (1) Je wavais pas encore les admirables fresques qu'il a
+A (1) Je wavais pas encore vu les admirables fresques qu'il a
+peintes au Vatican.
 
 Jacquet, mais il n'y a rien compris, il n'écoutait pas.
 m'a interrogée sur mon cahier de César; je n'ai pas mal
@@ -1035,7 +1091,7 @@ Il a juré qu'en quelques leçons je serais très forte et que
 cela m'amuserait beaucoup. Il explique en effet très bien.
 C'était des choses que je savais déjà, mais j'ai compris, et
 cela ne m'a pas ennuyée. Il faut que j'écrive un peu tout ce
-qu'il m'a dit, car sans cela, entre par une oreille et
+qu'il m'a dit, car sans cela, ça entre par une oreille et ça
 sort par l'autre; mais il n'y a pas moyen de prendre des
 notes, il ne s'arrête pas un instant, c'est un vrai moulin à
 paroles. A la fin de la lecon, on est tout abasourdie.
@@ -1059,12 +1115,12 @@ de ses pas. Je ne resterai pas longtemps ici. Les brigands
 italiens ne sont pas un mythe: il y a une huitaine de jours,
 C..., un de mes camarades de l'atelier Gleyre, faisant son
 voyage de noces, a trouvé en rentrant à l'hôtel sa malle
-forcée et son argent disparu. Il a télégraphier à ses
+forcée et son argent disparu. Il a dû télégraphier à ses
 parents pour pouvoir continuer sa route. Un chef de bande
 ayant été condamné récemment, ses camarades ont enlevé
 le fils du Président du Tribunal, un garçon de quinze ans,
 et plutôt que de le voir tuer ou mutiler, le malheureux
-juge a payer douze mille livres de rançon.
+juge a dû payer douze mille livres de rançon.
 Les églises sont du plus grand intérêt, entièrement couvertes à l'intérieur de ces splendides mosaïques à fond d'or
 que je connaissais seulement de réputation. Les saints,
 vêtus pour la plupart de la longue tunique blanche, avec
@@ -1073,6 +1129,7 @@ deux bandes de pourpre verticales, sont drapés de façons
 très variées, dans le manteau blanc et carré des Grecs (qui
 ne ressemble en rien à une toge). Tristes et fous, ils vous
 regardent de leurs grands yeux enfiévrés. C'est superbe de
+gravité barbare.
 
 Ces peintures sont des cinquième et sixième siècles, Giotto
 ne viendra qu'au treizième. Ainsi, entre ces premiers
@@ -1114,9 +1171,10 @@ avec étonnement que le côté le plus éloigné est figuré par
 
 5. une ligne plus longue que le côté le pin rapproché, de telle
 sorte que les lignes latérales, au lieu de converger vers un
-même point, s'éloignent en divergeant. cette bizarrerie ne
+même point, s'éloignent en divergeant. Or cette bizarrerie ne
 dénote pas seulement une ignorance, mais une absence totale
 d'observation, un inconcevable dédain des choses visibles et
+tangibles.
 Nous avons deux cerveaux, comme nous avons deux
 yeux, le droit et le gauche. Dans l'état de santé, ces
 deux organes jumeaux fonctionnent d'accord; mais le
@@ -1125,6 +1183,7 @@ des gens qui louchent du cerveau, qui voient de travers
 et qui raisonnent faux, et qui ne s'en doutent pas, et
 qui en sont bien aises. N'ont-ils pas la foi? Ils suivent
 : avec assurance la tradition de ceux qui ont louché avant
+eux.
 Remarque-le bien, la grosse erreur de perspective que je
 te signale n'est pas chose accidentelle; pendant des siècles
 elle a été enseignée comme une règle sacro-sainte. Tu serveras, sans une seule exception, dans toutes les mosaïques,
@@ -1134,13 +1193,14 @@ sans avoir une seule fois l'idée de regarder ce qu'ils avaient
 ; tous les jours sous les yeux, une table! Et ils ont continué
 4 de peindre ces carrés de l'autre monde qui se rétrécissent
 4 mystiquement à rebours, en sens inverse de la perspective
-". Que Cimabue n'ait pas se dégager!des errements byzanfe tins, cela est excusable, mais ce quim'étonne, ce qui m'attriste,
+‘à humaine. ".
+Que Cimabue n'ait pas su se dégager!des errements byzanfe tins, cela est excusable, mais ce quim'étonne, ce qui m'attriste,
 c'est de retrouver ce défaut choquant au quatorzième siècle,
 de chez mon cher maître et ami, chez le grand Giotto lui-même.
 Comment ce libre esprit, si ouvert, si positif, si éloigné de
 +4. toute superstition traditionnelle, comment ce hardi novateur
 qui a créé l'art moderne en brisant tant de vieilles formules,
-: g-t-il respecter celle-là?
+: g-t-il pu respecter celle-là?
 
 N'est-ce pas un exemple saisissant du danger qu'il y a à se
 fier sans contrôle aux traditions, fussent-elles consacrées par
@@ -1170,13 +1230,17 @@ oubli de la beauté.
 Semblables à des gens hébétés à la suite d'une longue
 orgie, les artistes byzantins sont malades de la névrose
 
+mystique.
+
 Malades comme eux sont leurs saints à l'air stupide
 et ahuri, à l'œil fixe, égaré, tristement perdus dans de
+vagues hallucinations.
 
 Malades comme eux sont ces fantoches qui ne se
 
 . tiennent pas debout; ils ont perdu leur aplomb; leurs
 jambes molles et flasques flageollent, ne pouvant supporter le poids de leur torse. Parfois leurs proportions
+s'allongent démesurément.
 
 Malades sont leurs yeux qui ne voient plus le relief.
 
@@ -1207,7 +1271,7 @@ dans le marbre grec.
 
 A quoi songent-ils ces saints si tristes? Ils méditent
 peut-être avec regrets sur le grand mystère de cette vie
-qu'ils n'ont pas comprise et qu'ils n'ont pas transmettre. Ils ont négligé la réalité pour le rêve, qui console mal. Seule, devant les murailles d'or des palais
+qu'ils n'ont pas comprise et qu'ils n'ont pas su transmettre. Ils ont négligé la réalité pour le rêve, qui console mal. Seule, devant les murailles d'or des palais
 célestes, la Panagia leur apparaît dans sa raideur
 imposante d'idole: elle siège sur un trône d'or constellé
 
@@ -1217,6 +1281,7 @@ Ici se révèle la qualité maîtresse de l'art byzantin, la
 splendeur féerique des colorations. A Saint-Apollinaire le
 Neuf, la Vierge porte une tunique et un manteau de
 pourpre; l'Enfant est vêtu de blanc; le trône est vert, blanc
+et or, le coussin orangé et or.
 
 Rien dans nos plus belles cathédrales, dans nos palais
 les plus somptueux ne peut donner une idée de la merveilleuse richesse d'une basilique byzantine entièrement vêtue
@@ -1235,6 +1300,9 @@ couleurs les plus éclatantes et les feux des pierreries sont
 comme voilés de mystère, ils chantent dans la pénombre,
 sotto voce. Rien de criard, rien de clinquant, rien qui
 ressemble au luxe vulgaire de l'art turc ou de l'art
+moderne.
+
+Et de ces colorations à la fois si fortes et si douces, de
 
 ces bleus sombres, profonds comme une nuit d'été semée
 
@@ -1255,6 +1323,7 @@ laiteux blancs d'opale, de ces verts tendres ou austères,:
 de ces pourpres, couleur de vieux vin, qui brillent discrèteNe ment, semblables à des fleurs rares, dans l'éclat amorti y
 088 des vieux ors, de tout cela se dégage une impression
 grave, austère, pénétrante, qui vous enivre comme un
+parfum.
 Oublie donc les incorrections du dessin, ne vois plus que
 ce la couleur, et l'art byzantin t'apparaîtra comme le rêve
 grandiose d'un poète d'Orient, comme la vision troublante
@@ -1283,7 +1352,7 @@ Giotto a formé de nombreux élèves, moins grands que lui,
 é mais encore bien intéressants. Ce sont eux qui ont couvert
 4 de leurs peintures la Chapelle des Espagnols à Sainte-Marie-
 Nouvelle. Leur programme est très curieux pour l'histoire
-ne de l'enseignement. Il y a quatorze figures allégoriques,
+ne de l'enseignement. Il y a là quatorze figures allégoriques,
 représentant les Sciences que l'on étudiait alors, et à leurs
 pieds un savant célèbre. Te l'avouerai-je, quelques-unes de
 ces célébrités je ne les connais guère que de nom. Serionsnous moins instruits que les gens du moyen âge?
@@ -1321,8 +1390,10 @@ vrai, l'art de la Renaissance où la vie déborde, mais le
 génie de Giotto, comme celui des Grecs, consiste à simplifier, à dire ce qui est nécessaire, rien de plus. C'est un art
 
 que je ne possède pas encore et cette lettre t'en donne la
+preuve.
 
 Paul M. à sa mère
+Florence.
 
 Parmi les maîtres primitifs que j'étudie cette année il en
 est un pour lequel j'ai une admiration et une prédilection
@@ -1371,6 +1442,7 @@ Au-dessus de cette série, sept bas-reliefs figurent les
 Sacrements. Par une bizarre coïncidence, après en avoir
 
 (1) L'artiste leur a prêté ses propres sentiments, afin de les
+suggérer au spectateur.
 
 fait quelques dessins, je relisais un soir le beau poème de
 Schiller, la Cloche, et les vers du poète me semblaient
@@ -1380,7 +1452,7 @@ même; c'est qu'il est de tous les temps: les cloches du
 Campanile ne sonnent-elles pas pour toutes les joies et
 pour toutes les douleurs de la vie? Ici, point d'allégories
 recherchées, c'est l'homme même que le grand sculpteur
-nous montrer « depuis le jour solennel où l'enfant
+va nous montrer « depuis le jour solennel où l'enfant
 bien aimé s'éveille à la lumière du jour, jusqu'à l'heure
 sombre où commence ce dernier sommeil dont personne
 ne s'est réveillé ».
@@ -1420,13 +1492,13 @@ Que son homme accomplit quelque chose d'auguste,
 Un espoir d'avenir germe en son âme fruste:
 La mère dans ses bras a serré son enfant.
 Puisse-t-il être fort, être bon, être juste!
-un peintre qui fut à la fois simple et grand,
+Or un peintre qui fut à la fois simple et grand,
 Prenant l'émotion, dans sa couleur l'incruste.:
 Je n'ai point consulté les archives, mais je crois
 pouvoir affirmer sans crainte qu'Andrea Pisano n'a
 pas sculpté le bas-relief du Mariage et ne l'a même:
 pas inspiré. L'artiste, — je le soupçonne d'être
-quelque barbare venu du Nord, — a le compère
+quelque barbare venu du Nord, — a vu le compère
 son voisin passer l'anneau au doigt de la commère
 ‘sa voisine. La scène lui a paru drôle, et il a voulu
 nous faire rire en la racontant. Oh, lui aussi, il a
@@ -1481,9 +1553,9 @@ seront la caricature.
 - Dans la scène des Saintes femmes au tombeau, remarque
 que les Apôtres placés au fond sur un balcon sont trop
 grands pour l'architecture. Ghiberti ne connaît pas encore
-les lois de la perspective que Brunelleschi bientôt découvrir et enseigner. Cependant cette unité de proportions
+les lois de la perspective que Brunelleschi va bientôt découvrir et enseigner. Cependant cette unité de proportions
 entre les personnages et l'architecture, c'est ce même
-Ghiberti qui la trouver et qui en donnera d'admirables
+Ghiberti qui va la trouver et qui en donnera d'admirables
 exemples dans la troisième porte du Baptistère.
 
 Ici chaque battant est divisé en cinq grands panneaux
@@ -1493,12 +1565,13 @@ larges, dans lesquelles les compositions peuvent se développer plus librement.
 
 L'influence de l'art antique que Ghiberti avait étudié avec
 passion, est facilement reconnaissable dans cette œuvre, si
+originale pourtant.
 
 Une règle généralement admise, mais contre laquelle
 
 Michel-Ange a protesté aussi bien que Ghiberti, c'est
 Vunité rigoureuse du sujet figuré dans un seul cadre.
-C'est une pure convention. Quoi! nous aurions le
+C'est là une pure convention. Quoi! nous aurions le
 droit de dérouler, dans une série de dessins ou de peintures, une longue histoire, mais chaque scène devrait
 être présentée en tranches distinctes, séparées par des
 divisions apparentes: Une moulure, un pilastre, ou un
@@ -1526,7 +1599,7 @@ Un second reproche a été adressé à Ghiberti: Certaines figures, presque en r
 qu'elles devraient décorer. Il faut du moins remarquer
 avec quel art les saillies ont été ménagées selon l'éloignement des figures. On trouve aussi ces bas-reliefs
 
-é trop pittoresques, et nos pédants historiens ont la prétention d'enseigner au maître ce qu'il aurait faire.
+é trop pittoresques, et nos pédants historiens ont la prétention d'enseigner au maître ce qu'il aurait dû faire.
 
 Pour moi, les portes du Baptistère étant ainsi, je les
 
@@ -1543,6 +1616,8 @@ Cet aspect nécessaire, inchangeable, est celui des véritables créations artis
 
 défauts, si elle en font si bien partie intégrante d'ellemême, qu'on ne peut les corriger sans qu'elle cesse
 
+d'être.
+
 Nos modernes réalistes me semblent avoir aussi une
 horreur excessive de la tournure renaissance. Ils ont
 raison, lorsque c'est une formule apprise, un maniérisme, mais le rythme des lignes a pourtant son charme.
@@ -1550,7 +1625,7 @@ L'interdire absolument serait se tromper, comme ceux
 qui reprochent aux poètes de parler en vers.
 
 Si Ghiberti n'avait pas débuté chez un orfèvre, son
-talent aurait peut-être encore plus d'ampleur et de
+talent aurait eu peut-être encore plus d'ampleur et de
 liberté, mais avec moins de finesse et de précision. S'il
 n'avait pas étudié la peinture et la perspective, ses
 reliefs auraient peut-être été conçus dans des données
@@ -1562,6 +1637,7 @@ pittoresque en sculpture, comme aussi dans la peinture
 un aspect trop sculptural, mais il faut faire une distinction entre les conseils que donne un sage professeur à
 des commençants et l'appréciation des chefs-d'œuvre
 qui échappent à cette grammaire et à cette rhétorique
+d'écoliers.
 
 Il faut s'efforcer de comprendre les maîtres, il faut les
 étudier, les respecter, les aimer; mais il faut aussi se
@@ -1590,16 +1666,19 @@ Byzantins. Donatello représente très brillamment cet esprit
 nouveau. Il constate les caractères individuels avec une
 audace joyeuse; la fougue des mouvements donne à son art
 une vie intense, quelque chose de violent, de passionné, de
+dramatique, extrêmement moderne.
 
 Tour à tour délicat et brutal, il a subi diverses influences,
 et il a eu, parfois simultanément, plusieurs manières; sans
 les documents certains que nous possédons, on n'oserait
 pas attribuer au même maître des œuvres de tendances si
+opposées.
 
-Donatello a beaucoup étudié la sculpture antique; c'est
+Donatello a beaucoup étudié la sculpture antique; c'est là
 qu'il a retrouvé les vrais principes du bas-relief: aussi certains connaisseurs le considèrent comme le plus grand des
+sculpteurs modernes. .
 
-. Tu admireras comme moi le Saint Georges dont je t'envoie
+Tu admireras comme moi le Saint Georges dont je t'envoie
 la photographie et qui ressemble un peu à Fernand. Il est
 debout, tête nue et si fièrement campé sur les deux jambes
 qu'en le voyant je me rappelais les beaux vers de Tyrtée
@@ -1621,6 +1700,7 @@ a été pour moi une révélation. J'ai compris que les caractères
 
 individuels peuvent s'allier au plus grand style; mais les
 formes jeunes et belles étant tout aussi réelles que la laideur, un artiste a bien le droit de les préférer et de les
+choisir.
 
 Même dans ses statues de saints, Donatello s'est
 complètement affranchi des traditions béates et figées;
@@ -1656,10 +1736,11 @@ je songe alors aux gestes contenus, sobres et comme
 inconscients, qu'Andrea Pisano a trouvés dans l'observation sincère de la vie et dans le sentiment profond
 de son cœur.
 Paul à sa sœur Louise
+Florence. .…
 
-.… Ce que j'étudie de préférence dans l'art ancien, c'est ce;
+Ce que j'étudie de préférence dans l'art ancien, c'est ce;
 qui peut servir de modèle à l'art moderne. Benedetto
-Majano, ayant à faire le portrait d'Onofrio Vanni, a
+Majano, ayant à faire le portrait d'Onofrio Vanni, a su
 éviter l'emploi de nos désagréables piédouches; il a placé
 son buste dans une niche, avec un large cartel portant une
 inscription. La tête est laide et de type plébéien, mais
@@ -1668,6 +1749,7 @@ d'encombrer nos places des statues en pied de contemporains plus ou moins célè
 les bottines d'un grand homme nous intéressent peu. Ce
 que la postérité désirera connaître, c'est le visage et la tête,
 cette boîte osseuse qui fut l'enveloppe d'un cerveau bien
+organisé.
 
 Je n'oublierai jamais l'impression profonde que j'ai
 ressentie lorsque j'entrai pour la première fois dans un
@@ -1679,20 +1761,20 @@ famée des cierges, surgit rayonnante la pensée immortelle de Masaccio. Le jeun
 admirables fresques, il est mort dans sa fleur, et cette
 fin prématurée est à jamais regrettable. Pauvre et
 méconnu, a-t-il du moins été soutenu dans sa tâche par
-la joie de créer un chef-d'œuvre? A-t-il pleine conscience de la révolution profonde que son génie allait
+la joie de créer un chef-d'œuvre? A-t-il eu pleine conscience de la révolution profonde que son génie allait
 produire dans l'art moderne? Il faut l'espérer,
 
 Masaccio le premier a donné l'exemple d'un accord
 . parfait entre l'observation savante de la réalité et cette
 puissance de vision intérieure qui donne la vie à une
-scène légendaire. Le peintre en fixer une image
+scène légendaire. Le peintre en va fixer une image
 durable par une sorte de création.
 Ils le savaient bien ces grands maîtres de la Renaissance qui tous, à commencer par Michel-Ange, sont
 venus en pèlerinage dans l'humble chapelle, et qui y
 sont restés de longues heures, dans une contemplation
 respectueuse. Ils écoutaient et méditaient ce que disent
 ces vieilles murailles, qui enseignent si bien la simplicité, la conviction et l'honnêteté artistiques.
-C'est que, pour la première fois, j'ai appris qu'il existe
+C'est là que, pour la première fois, j'ai appris qu'il existe
 à un grand et beau naturalisme, aussi éloigné de la vulgarité
 4 mesquine ou grossière que des pompeuses conventions acçadémiques, un naturalisme qui dit fortement la vérité, sans
 adoucissements ni réticences, mais qui sait choisir les traits
@@ -1717,6 +1799,7 @@ peindre, comme il y a plusieurs sortes de beauté,
 mais l'entente sculpturale des formes. Il distribue les ombres
 par larges masses qui déterminent les grands plans. Un
 statuaïre pourrait modeler d'après ces figures si bien
+construites.
 
 Compare l''Adam et Êve de Van Eyck, ou bien les espèces
 de vilains singes auxquels Rembrandt a donné ces noms, à
@@ -1748,7 +1831,7 @@ sa Madone et obtint de faire poser une charmante novice
 nommée Lucrezia Buti. Un jour la jeune fille demanda dévotement la permission d'aller voir l'exposition de la ceinture
 de la Vierge. Mais l'ingénue ne revint pas, s'étant laissée
 enlever par ce païen de Filippo. Un pape indulgent les
-libéra tous deux de leurs vœux; ils auraient s'épouser,
+libéra tous deux de leurs vœux; ils auraient pu s'épouser,
 mais on prétend que le peintre, jaloux de sa liberté, préféra
 ne pas profiter de la permission. De cette union libre naquit
 Filippino, artiste de grand talent, qui termina les fresques
@@ -1773,19 +1856,21 @@ donner bien des distractions aux jeunes florentines en
 prière. L'enfant Jésus est un bon gros bébé, mais le petit
 saint Jean m'a tout l'air d'un espiègle plein de malice
 comme le peintre son père; sa gentille et rieuse frimousse
+n'a rien d'édifiant..
 
 Ghirlandajo est le véritable héritier de l'art de Masaccio.
 Dans ses belles fresques de Sainte-Marie-Nouvelle, il a
 peint des sujets religieux et les a traités d'une manière
 admirable, mais ce qui n'est pas moins intéressant pour
-nous, ce sont les groupes de nombreux personnages contemporains qu'il a y introduire. Voilà des portraits!
+nous, ce sont les groupes de nombreux personnages contemporains qu'il a su y introduire. Voilà des portraits!
 C'est vraiment toute une époque qui ressuscite. Ces gens-là
-ont une telle intensité de vie qu'on croit les avoir rencontrés dans la rue, on les connaît, on leur adresser la
+ont une telle intensité de vie qu'on croit les avoir rencontrés dans la rue, on les connaît, on va leur adresser la
 parole. Le dessin de Ghirlandajo est du plus grand style;
 le modelé ferme, simple et large; les colorations forment
 un ensemble très harmonieux dans sa sobriété; ce sont des
 tons de feuilles mortes ou bien de beaux cachemires des
 Indes. Au fond, des boiseries en vieux chêne avec quelques
+fines arabesques d'or.
 
 Quand tu viendras à Florence, c'est cet art-là que je te
 conseillerai d'étudier, plutôt que celui du tendre et maniéré
@@ -1801,7 +1886,7 @@ Paul M. à sa sœur Alix
 
 .… Pour cette fois, mon intention était d'étudier uniquement les maîtres primitifs, mais je suis déjà bien tiraillé,
 bien indécis. Je ne sais pas ce que ce sera à Rome. Comme
-j'ai raison de ne pas aller à Venise! Il y a des moments
+j'ai eu raison de ne pas aller à Venise! Il y a des moments
 où je suis un peu las de copier des dessins d'enfants;
 Michel-Ange, qui a déjà tourné la tête à tant de gens, n'a
 pas encore fini. — D'autres fois je me souviens de Phidias,!
@@ -1819,12 +1904,13 @@ malgré Phidias et malgré Minerve. Cependant si j'arrive
 devant ce beau bronze qu'on nomme l'/dolino, alors, comme
 en face des frontons du Parthénon, Michel-Ange me semble
 un géant malade, noblement exalté par la fièvre. Sa fougue,
-son âpre génie, sa douleur tragique ne valent pas la séré-
+son âpre génie, sa douleur tragique ne valent pas la sérénité grecque.
 
 Tu le vois, je suis toujours le même esprit flottant et
 inquiet, toujours en quête du mieux, n'admirant que d'un?
 
 - œil et ne sachant m'arrêter à rien. Entre Giotto et MichelAnge, il y a un abîme; eh bien, je suis au fond; je grimpe
+tantôt à droite, tantôt à gauche, perdant en continuelles
 hésitations tout le fruit de mes études.
 
 Dis à maman que je me porte à merveille; elle a grand
@@ -1834,11 +1920,12 @@ individu embêté par la pluie et les Byzantins, mais pas
 malade du tout.
 
 Louise M. à son frère
-À la ferme des Échelles nous avons beau temps. Je
+Paris, novembre 1868.
+À la ferme des Échelles nous avons eu beau temps. Je
 crois que, si j'y étais restée quelques jours de plus, j'aurais
 fini par adopter l'accent et les manières de parler de ces
 braves gens, ce qui choquerait fort M. Carré.
-Figure-toi qu'il me demandait si j'avais Tacite. Maintenant qu'il connaît son Tacite à fond, il ne lit plus les journaux; tous les actes politiques qu'on peut imaginer sont
+Figure-toi qu'il me demandait si j'avais lu Tacite. Maintenant qu'il connaît son Tacite à fond, il ne lit plus les journaux; tous les actes politiques qu'on peut imaginer sont
 là-dedans. (1) — Il m'a proposé de faire un ouvrage sur la
 relation des monnaies grecques et de leur valeur; surtout il
 ne faut pas que je parle de cette idée, on me la volerait.
@@ -1851,7 +1938,7 @@ de très instruite, et il se trompe.
 Je voulais aussi te demander ce que c'est que Bréra, si
 cest une ville ou un homme.
 A Madame Milliet à son fils
-À Louise te raconter la visite de M. Perrin, et moi
+À Louise va te raconter la visite de M. Perrin, et moi
 ! j'éprouve le besoin de te dire tout le plaisir qu'elle m'a
 fait. Il faut que Louise soit aussi naïve qu'elle l'est pour
 n'avoir pas la tête un peu montée par tous les éloges
@@ -1899,7 +1986,7 @@ lui ont béaucoup plu, il a dit que c'était fait simplement,
 qu'on voyait que je n'avais pas copié de modèles de fleurs;
 il a cependant trouvé quelques verts un peu louches.
 Ensuite venait un âne d'après un plâtre; ila trouvé la tête
-bien dessinée: « C'est le principal, on doit toujours
+bien dessinée: « C'est là le principal, on doit toujours
 dessiner les têtes mieux que le reste. »
 
 Une Descente de Croix d'après Fra Angelico; il est tombé
@@ -1918,19 +2005,21 @@ Maman n'a pas osé insister. — Il nous a parlé d'Orsel pour
 lequel il a une véritable vénération et qui, prétend-il,
 
 lorsqu'il dessinait les lions du Jardin des Plantes, les avait
+domptés.
 
-Je te dirai aussi que nous avons une composition de
+Je te dirai aussi que nous avons eu une composition de
 style: l'Enfant et l'Ange gardien. Mon ange a fait un
 magnifique sermon à l'enfant. Tu l'aurais trouvé un peu
 long et embêtant, et tu en aurais retranché la moitié. Je
 crois bien qu'au fond c'eüt été mieux, mais j'aurais bien
+crié. J'ai été première.
 
 Adieu, mon cher maître, car c'est à toi que je dois les
 compliments que j'ai reçus.
 
 Madame Alix Payen à son frère
 
-... Julien Plissonnier a les dessins et compositions de
+... Julien Plissonnier a vu les dessins et compositions de
 Louise. Il ne lui a pas marchandé les éloges. Il est véritablement étonné, ébahi de ce qu'elle a fait...
 
 Dimanche nous diînions chez maman avec Fanny et
@@ -1942,6 +2031,7 @@ Fernand, il a des femmes une singulière idée. Du reste
 celles qu'il a fréquentées ne pouvaient pas lui donner une
 opinion juste. Il a beau avoir connu beaucoup de femmes,
 il ne connaît pas les femmes, c'est toujours la même qu'il
+a vue...
 Madame Milliet à son fils
 … On enterre aujourd'hui Rothschild, demain Rossini,
 Berryer est fort malade, Lamartine aussi. Les grands:
@@ -1962,6 +2052,7 @@ exactement toutes ses dépenses, son calepin portait certains:
 frais ingénieusement inscrits sous cette rubrique à double
 entente: « Œuvres; sans préciser, disait-il, s'il s'agissait de
 bonnes œuvres ou d'œuvres de chair, car il ne faut jamais
+mentir! »
 
 Mon expérience n'est pas bien longue, mais j'ai toujours
 remarqué que l'immoralité et l'hypocrisie sont en raison
@@ -1983,7 +2074,7 @@ père, homme positif, l'accablait publiquement de reproches;
 le jeune exalté s'écrie qu'il ne veut plus rien devoir à ses
 parents, rien conserver de ce qu'ils lui ont donné. Aussitôt,
 en pleine place publique, il se dépouille de ses vêtements
-qu'il jette à terre, et le voilà tout qui continue à
+qu'il jette à terre, et le voilà tout nu qui continue à
 prendre le ciel à témoin. — De nos jours, semblable incartade mènerait tout droît en police correctionnelle. Heureusement l'évêque, qui passait par là, s'interpose; il abrite
 sous son manteau sacerdotal le jeune mystique, et protège
 le fils rebelle contre la colère de son père.
@@ -2001,7 +2092,9 @@ J'oublie donc volontiers les hallucinations et les « extases du malade déséqu
 infini de sa tendresse pour tout ce qui respire, de cette
 bonté qui se dévoue, de cette poésie qui apportait un
 peu de joie et d'espoir aux pauvres gens de sa triste
+époque.
 Paul M. à sa sœur Louise
+Assise.
 
 J'ai été quelque peu déçu en voyant les grandes peintures
 
@@ -2035,19 +2128,20 @@ L'allégorie de la Chasteté est un rébus amphigourique.
 Défie-toi des critiques d'art et de leurs belles phrases: Ils
 te parleront d'une vertueuse damoiselle renfermée dans
 une haute tour d'ivoire que défendent des créneaux et des
-mâchecoulis. Pour moi, je n'ai qu'une femme assez
+mâchecoulis. Pour moi, je n'ai vu qu'une femme assez
 
 laide, assise à la fenêtre d'une minuscule tourelle, dans
 
 (1) Elles semblent pour la plupart avoir été exécutées par ses
+élèves.
 
 laquelle elle ne pourrait pas se tenir debout. — Un peu plus
 bas se penchent deux femmes, à demi cachées par des
 remparts crénelés. Leurs noms sont inscrits au-dessus
-d'elles, fort heureusement, sans cela j'aurais grand'peine
+d'elles, fort heureusement, sans cela j'aurais eu grand'peine
 à deviner que c'est la Pureté avee la Force d'âme /Munditia
 et Fortitudo). Elles présentent la lance et le bouclier à un
-jeune néophyte qui, très humblement, lave ses péchés
+jeune néophyte nu qui, très humblement, lave ses péchés
 dans l'eau bénite. A gauche, un saint guerrier tient une
 discipline à lanières de cuir, tandis que saint François tend
 la main à quelques fidèles qui montent vers lui. A droite, la
@@ -2056,14 +2150,14 @@ par un terrible ennemi, l'Amour, grand garçon nu, ailé,
 aux yeux couverts d'un épais bandeau, au front couronné
 de roses, et dont les jambes se terminent en griffes d'oiseau
 de proie. Un moine également ailé le frappe des lanières de
-son fouet. À ses pieds, tombée à la renverse, s'étale l'Impureté, monstre aux jambes velues et à tête de porc. Au « fond, dans l'ombre, la Mort apparaît, horrible, brandissant
+son fouet. À ses pieds, tombée à la renverse, s'étale l'Impureté, monstre aux jambes velues et à là tête de porc. Au « fond, dans l'ombre, la Mort apparaît, horrible, brandissant
 sa faux contre un satyre qui personnifie les désirs sensuels.
 Tout cela ne te semble-t-il pas trop ingénieux, terriblement compliqué, obseur, subtil? La modération et la
 gravité des gestes conservent, il est vrai, quelque chose
 d'imposant, mais la science du dessin est encore en enfance,
 et les fresques de Padoue, postérieures seulement de
 quelques années, marquent un grand progrès dans le talent « de Giotto.:
-Hier au soir j'ai arriver dans mon auberge un petit
+Hier au soir j'ai vu arriver dans mon auberge un petit
 abbé français joli, joli comme une fille, tout jeune, au
 visage poupin, blanc et rose. Il s'est fait servir un fin
 entremets sucrés, desserts variés, le tout arrosé de vieux « Chianti et d'Orvieto premier choix. À peine arrivé, il avait
@@ -2096,6 +2190,7 @@ guide Joanne et, renonçant à mon italien de cuisine, je parlai simplement fran
 petit hôtel, non pourtant sans m'avoir demandé mon passeport. — Le lendemain, de grand matin, j'avais loué une
 chambre où je m'installai à la hâte, puis en route pour le
 Vatican! Je n'en ai visité qu'une bien petite partie, mais
+j'en suis ébloui!
 
 Le soir même je dessinais à la Villa Médicis, où le modèle
 vivant pose tous les jours, de sept heures à neuf heures. Je
@@ -2118,7 +2213,7 @@ Je suis bien aise que tu aies trouvé des jeunes gens de
 connaissance, je ne crains pas autant que M. Perrin que tu
 fréquentes des camarades. Ce sera un plaisir pour toi d'aller
 
-dessiner à la Villa Médicis et tu trouveras de beaux
+dessiner à la Villa Médicis et tu trouveras là de beaux
 modèles. Je déplore avec toi tous ces jours de fête qui vont
 tempêcher de travailler dans les musées, cependant il ne
 faut pas t''absorber complètement dans la contemplation des
@@ -2146,6 +2241,7 @@ pas raisonnable qu'elle s'absentät en même temps que son
 
 — mari, on ne m'en parle plus, mais je crois bien, — la raison
 n'étant pas positivement leur guide, — qu'elle ira le
+rejoindre.
 Paul M. à sa mère -
 
 Je suis allé plusieurs fois chez M. Pilliard, (1) toujours
@@ -2162,11 +2258,13 @@ théories ‘antédiluviennes, insensées. Leur éloquence est
 bien celle du désespoir: plus d'injures que de raisons.
 Ces pauvres gens se sentent perdus; les gros mots sont
 leur dernière ressource, et cette arme-là n'a jamais fait
+grand mal à personne.
 Bien entendu, je n'ai pas dit un mot contre ma pensée,
 mais j'avoue que mon silence était un peu jésuitique;
 à on pouvait le prendre pour une approbation. J'avais
 grande envie de voir leur air effaré, si je m'étais déclaré
 3 fougueux socialiste; mais cela aurait arrêté leur verve,
+j'aurais trop perdu.
 
 Ces gens-là ont une singulière façon d'entendre la
 charité chrétienne. Il faut voir comme ils traitent ce
@@ -2174,7 +2272,7 @@ pauvre M. Duruy, et « ces canaïlles de républicains
 avec quelle joie féroce ils prévoient la guerre civile en
 Espagne; avec quel enthousiasme ils sont allés voir les
 odieuses exécutions de condamnés politiques commises
-ces jours derniers. — Sur ce point je n'ai pas
+ces jours derniers. — Sur ce point je n'ai pas pu
 m'empècher de leur dire ma façon de penser.
 
 Paul M. à sa sœur Louise
@@ -2217,7 +2315,8 @@ que le papier n'était pas d'un assez grand format, c'était
 chez Monseigneur Pacca, Majordome de Sa Sainteté, le
 lendemain dans les bureaux de l'Administration, et enfin
 chez le Directeur des Musées, dont personne n'a voulu
-me dire l'adresse et que j'ai trouver comme j'ai pu.
+me dire l'adresse et que j'ai dû trouver comme j'ai pu.
+Il en faut de la patience ! Ah, si j'avais eu un confesseur,
 tout aurait été bien plus facile. Enfin je suis en règle;
 mais cela ne dispense pas des pourboires: à chaque porte,
 il y a une grille, et à chaque grille un gardien qui n'ouvre
@@ -2238,12 +2337,13 @@ pensant me font sortir de mon caractère; ce mélange de
 débauche et de bigotisme est repoussant.
 Assise m'avait semblé une curiosité antédiluvienne; c'est
 un village resté en retard de mille ans; cela m'amusait. Il
-y avait de vieux moines momifiés qui pouvaient être
+y avait là de vieux moines momifiés qui pouvaient être
 plusieurs fois centenaires; ils me montraient la « maison
 de saint François » et parlaient de lui comme s'ils eussent
 été ses contemporains.
-A Rome le jésuitisme est tout puissant. J'ai avec
+A Rome le jésuitisme est tout puissant. J'ai vu avec
 étonnement que la vilaine bête vit encore, cela me dégoûte.
+et m'irrite.
 Partout ailleurs en Italie j'ai trouvé l'obligeance et cette
 simplicité de manières à laquelle on reconnaît tout d'abord
 les gens qui ont reçu une éducation libérale. Ici au
@@ -2256,12 +2356,14 @@ labandon, au milieu des immondices; on transforme en
 mauvais goût qui fait mal à voir. Partout les styles
 baroque et rococo étalent leur emphase et leur maniérisme
 ridicules. Il faudrait plus de temps que je n'en ai pour s'habituer à tout cela et ne plus le voir. Pourtant au milieu de ce
-fatras on découvre des choses admirables, J'en ai tant
+fatras on découvre des choses admirables, J'en ai tant vu
 et si rapidement, que j'ai comme une indigestion de
+merveilles.
 
 Paul à sa mère
 M. Perrin aura beau dire, il me sera toujours diflicile À
 d'admettre que l'art du divin Raphaël soit le commencement de la décadence. M. Lugardon n'était pas de cet
+avis.
 Ce qui est unique au monde, ce dont les copies des;
 
 frères Balze ne vous donnent pas la moindre idée, ce sont
@@ -2279,6 +2381,7 @@ plus libre et très supérieure. C'est le moment précis de
 l'épanouissement. Comme ces plantes qu'on voit
 grandir et fleurir en une journée de printemps, le génie
 de Raphaël se développe alors avec une étonnante
+rapidité.
 
 Aujourd'hui encore la puissante race romaine a
 
@@ -2287,6 +2390,7 @@ cette santé robuste que j'ai admirées dans les figures
 de Psyché et des déesses de la Farnésine. A côté de
 ces formes sculpturales, les élégances lymphatiques de
 nos Parisiennes paraissent bien mièvres et bien
+pauvres.
 
 Je dois dire cependant que les Loges m'ont un peu déçu,
 non pas pour la composition, que j'admire beaucoup, mais
@@ -2307,7 +2411,9 @@ de Chapron, elles sont peu fidèles, Rubens a passé par là,
 
 le dessin est devenu flamboyant, dans le style du dixseptième siècle; M. Perrin a raison, Louise fera bien de
 
-: Paul à sa sœur Louise
+s'en défier. :
+
+Paul à sa sœur Louise
 
 Je préfère de beaucoup les fresques des Stanse au fameux à
 M. Perrin; la simplicité des Primitifs a déjà disparu, nous
@@ -2323,6 +2429,7 @@ une habileté prodigieuse, mais draperies et personnages
 qui les portent, ne bougeront pas, ils auraient peur de
 déranger la belle ordonnance du tableau, ils posent. Je
 regrette le temps où Raphaël était moins savant, mais plus
+ému.
 
 Paul M. à son père
 
@@ -2338,7 +2445,7 @@ Ces images risquées n'étaient pas pour choquer des prélats,;
 - que n'effarouchaient guère les réalités les plus scandaleuses.
 Ici, plus encore peut-être qu'au palais Farnèse, La Bruyère;
 
-aurait s'indigner de voir « les saletés des dieux peintes;
+aurait pu s'indigner de voir « les saletés des dieux peintes;
 
 pour les Pères de l'Église ».
 
@@ -2347,6 +2454,7 @@ pour les Pères de l'Église ».
 .… Me promenant l'autre jour au hasard, je suis entré
 dans l'église de Sainte-Pudentienne, monument dont larchitecture a subi des restaurations modernes et qui ne
 semblait pas offrir un grand intérêt. Les guides n'en parlent
+pas.
 
 A peine cependant avais-je fait quelques pas dans une nef
 mal éclairée, je fus forcé de m'arrêter soudain, stupéfait,
@@ -2374,7 +2482,7 @@ surnaturelle: Le Christ est là, de taille colossale; sa barbe
 est brune, ses longs cheveux noirs pendent sur ses épaules.
 Il regarde au loin, vaguement, de ses yeux pâles et sévères,
 les iniquités humaines; le regard est si triste, si intense,
-si poignant, qu'il vous jusqu'au fond de l'âme. Les larmes
+si poignant, qu'il vous va jusqu'au fond de l'âme. Les larmes
 me montaient aux yeux. La main gauche tient un livre
 ouvert, tandis que la droite s'étend dans un grand geste de
 bénédiction. La tunique d'or a de larges manches et deux
@@ -2382,11 +2490,12 @@ bandes verticales d'azur; le manteau grec, drapé sur les
 jambes, est aussi tout entier en souple étoffe d'or, le trône
 d'or, d'un dessin barbare est orné d'émeraudes et de rubis,
 recouvert d'un riche coussin de pourpre délicatement
+brodé d'or.
 
 Ce qui fait, à mon sens, l'intérêt exceptionnel de cette;
 émouvante figure du Christ, c'est que je la crois inspirée par
 un souvenir du Jupiter Olympien de Phidias. Evidemment,
-il y a transposition et libre interprétation, mais cet être*
+il y a eu transposition et libre interprétation, mais cet être*
 grandiose et surhumain peut néanmoins nous aider à
 deviner l'aspect imposant de ces colosses d'ivoire et d'or
 que les plus illustres des statuaires grecs avaient créés, et
@@ -2407,7 +2516,8 @@ de Bertall, point de Gustave Doré, point non plus de vos à
 petites gravures allemandes. Même dans les meilleures, le
 dessin est dur, lourd et sec. Les sujets gracieux y sont exploi-
 à tés systématiquement, trop de petites fleurs, petits oiseaux,
-. naïfs qu'ils n'en ont l'air, trop de banalités d'une poésie sentimentale, mesquine et bourgeoise. Point de Gavarni, point
+petits ruisseaux, petites chaumières, petits enfants moins .
+naïfs qu'ils n'en ont l'air, trop de banalités d'une poésie sentimentale, mesquine et bourgeoise. Point de Gavarni, point
 (1) La mosaique de Sainte-Pudentienne a subi quelques restaurations au huitième puis au seizième siècle, mais la composition, qui date probablement du quatrième siècle, a été respectée.
 Une faible reproduction en chromo-lithographie se trouve dans;
 Labarte, Histoire des Arts industriels, tome II, planche
@@ -2415,7 +2525,7 @@ Labarte, Histoire des Arts industriels, tome II, planche
 de Tôpfer! — Les grands maîtres n'avaient pas la notion du
 ridicule. Aujourd'hui nous en avons peur, et cela nous
 
-paralyse. — J'ai à Munich les caricatures colossales de
+paralyse. — J'ai vu à Munich les caricatures colossales de
 Kaulbach, c'est colossalement triste et peu spirituel. Je connais bien quelques caricatures antiques qui sont des badinages charmants, mais, en général, le rire n'est pas du
 domaine des arts plastiques. (1) Le sourire éginétique est
 déjà irritant. Heureusement pour Louise, elle étudie les
@@ -2423,6 +2533,7 @@ déjà irritant. Heureusement pour Louise, elle étudie les
 bien un peu raides, ils ont des yeux de face dans des têtes.
 de profil, mais du moins, ils ne plaisantent pas, ils ne
 blaguent pas, ils ne font ni minauderies ni petites
+manières.
 Louise M. à son frère
 
 .. Tâche de ne pas trop te plaire là-bas; il ne faut pas
@@ -2444,8 +2555,9 @@ J'ai fait aussi un style: Un jour de bonheur. Il a mérité
 une place de première, mais une chose m'indigne: MadameG...
 me dit: « C'est bien, mais vous avez des idées trop élevées
 pour votre âge. » J'ai trouvé cela si absurde, si stupide!
-J'en suis bien aise d'avoir des idées élevées! me semble
+J'en suis bien aise d'avoir des idées élevées! II me semble
 qu'on doit chercher à s'élever les idées et non pas à les
+rétrécir.
 
 (1) Cette opinion me semble aujourd'hui très exagérée.
 
@@ -2465,7 +2577,7 @@ Je lui ai dit que cette chapelle était à vendre, et que tu
 avais écrit à M. de Nieuwerkerke.— « Ah bien, il $'adresse
 bien! » — Il a l'air de détester Nieuwerkerke, mais avec
 M. Monchablon, ils se sont monté la tête pour la chapelle;
-je crois que s'ils avaient l'acheter séance tenante, ils
+je crois que s'ils avaient pu l'acheter séance tenante, ils
 l'eussent fait.
 
 Il nous a parlé ensuite de son voyage en Égypte. Il a
@@ -2473,7 +2585,7 @@ remonté pendant 700 lieues le cours du Nil; il est allé
 jusqu'aux frontières de l'Abyssinie, a failli être dévoré par
 des crocodiles, etc. Enfin, il a été très intéressant.
 
-M. Monchablon faire le portrait de madame Pape. —
+M. Monchablon va faire le portrait de madame Pape. —
 
 « Il sera très ressemblant disait-il. M. Gleyre le regardait
 
@@ -2504,6 +2616,7 @@ ses compositions naïvement, mais comme elle était parfaitement de son avis et 
 idiot s'il ne les avait pas appréciées, cela avait glissé sur
 elle; tandis que l'attention avec laquelle M. Gleyre s'est
 occupé d'elle, l'a beaucoup flattée.
+Rome,
 Je t'étonnerai peut-être, mais je suis un peu de l'avis de
 ta maîtresse d'école. IL n'est pas bon d'avoir des idées audessus de son âge. Cette maxime n'est pas aussi absurde
 que tu le penses. J'aime d'ailleurs ton indignation. Tu
@@ -2540,7 +2653,7 @@ de ma maîtresse d'école, mais ce que j'ai dit, j'ai cru devoir
 le dire, car je dis tout ce que je pense et je pense tout ce
 que je dis.
 
-Nous avons dernièrement une composition. J'ai choisi
+Nous avons eu dernièrement une composition. J'ai choisi
 ce sujet: Ne jugez pas sur l'apparence. J'ai renfoncé ma
 philosophie, puisque ces petites bécasses ont l'esprit trop
 mesquin pour comprendre ce qui est vraiment beau et
@@ -2606,7 +2719,7 @@ Paul M. à sa sœur Louise
 je n'ai guère étudié que les Primitifs, mais je commence à
 croire que cette méthode n'est pas sans danger. Comment
 vivre avec ces hommes de génie sans les aimer, et comment
-les aimer sans les imiter un peu? ce sont leurs défauts
+les aimer sans les imiter un peu? Or ce sont leurs défauts
 que je reproduirai sans doute. Il est plus facile de leur
 prendre leur raideur et leur gaucherie que d'infuser en soi
 leur simplicité de cœur, la fraîcheur vive de leur imagination d'enfant, la sincérité communicative de leur émotion.
@@ -2624,7 +2737,7 @@ que l'étude de Michel-Ange soit aussi dangereuse qu'il le
 dit. N'avons-nous pas sous les yeux les œuvres ridiculement prétentieuses de ses imitateurs? Il y a autre chose à
 étudier chez Michel-Ange que des attitudes contournées et
 des muscles formidables; nul parmi les modernes, pas même
-Raphaël, n'a au même degré le sentiment de la beauté du
+Raphaël, n'a eu au même degré le sentiment de la beauté du
 corps humain. Cette machine merveilleuse, il en connaît
 tous les ressorts; mais il n'a pas seulement la science de
 lanatomie, il y joint un vif sentiment d'admiration pour
@@ -2635,7 +2748,7 @@ s'il exprimait sans effort des choses grandes et fortes, c'est
 parce qu'il ne lui eût pas été possible de penser autrement.:
 Paul M. à son père
 Dans ce premier séjour, beaucoup trop bref, j'aurai bien
-mal Rome, et bien peu dessiné. J'avais gardé Michel-
+mal vu Rome, et bien peu dessiné. J'avais gardé Michel-
 Ange pour la fin, et j'ai bien fait. Si j'avais commencé par
 lui, je n'aurais pas quitté la Chapelle Sixtine.
 .…. J'ai trop de belles choses, j'en suis tout troublé.
@@ -2652,9 +2765,9 @@ Orvieto. — Signorelli. — Sienne. — Le Sodoma.
 — Fresques de Monte-Oliveto. — Parme. — Corrège.
 
 Paul à sa mère
-- Le chemin de fer ne pas encore jusqu'à Orvieto, il faut
+- Le chemin de fer ne va pas encore jusqu'à Orvieto, il faut
 faire un long détour et la diligence est traînée par des bœufs.
-- De Viterbe, pour me faire conduire ici, j'ai débattre
+- De Viterbe, pour me faire conduire ici, j'ai dû débattre
 … le prix du voyage avec deux vetturini qui faisaient semblant
 d'être en concurrence. Je me suis enfin arrangé avec l'un
 … d'eux, et c'est l'autre qui m'a conduit, c'étaient le père et le
@@ -2684,12 +2797,15 @@ baissent leurs prix et je crois que je fais pitié même aux,
 
 Paul M. à son père
 
-.… Luca Signorelli n'est pas un élève des Grecs, c'est un
+Orvieto, janvier 1869. .…
+
+Luca Signorelli n'est pas un élève des Grecs, c'est un
 barbare et un réaliste, mais son énergie sauvage est d'une
 singulière puissance. Je ne connais rien de plus étrange, de
 plus saisissant que les fresques de sa grande chapelle dans
 la cathédrale d'Orvieto. — On s'étonne du courage et de la
 vigueur de cet artiste qui, âgé de soixante ans, osa entreprendre cet immense travail, et qui l'exécuta avec une
+fougue infatigable.
 
 Tout autour de la chapelle, règne un soubassement très;
 richement décoré de rinceaux fantastiques à fond d'or,
@@ -2699,23 +2815,26 @@ l''Iliade, de l'Enéide, des Métamorphoses d'Ovide, de la
 Pharsale, quelques-uns aussi de la Divine Comédie. Par- à
 tout des hommes nus, des mouvements violents, des rapts,
 des meurtres, un dessin brutal, mais plein de vie et de
+caractère.
 
 Michel-Ange admirait ces peintures et il s'en est même
 inspiré, très librement d'ailleurs, pour certaines figures de
 la Chapelle Sixtine, et en y mettant la marque de son
+génie idéaliste. :
 
-: Parmi les grandes fresques d'Orvieto, l'une des plus
+Parmi les grandes fresques d'Orvieto, l'une des plus
 belles nous montre la Prédication de l'Antéchrist.
 A droite, au fond d'une grande place, s'élève un temple
 imposant, entouré de portiques et d'escaliers. Cet édifice
 rectangulaire, orné de niches et de colonnes, est surmonté
 de tours arrondies qui se superposent, sorte de Babel qui
-se perd à des hauteurs vertigineuses. C'est que
+se perd à des hauteurs vertigineuses. C'est là que
 VAntéchrist se fait adorer comme un dieu.
 Dans le ciel, au milieu d'une gloire où brillent mille
 étoiles d'or, l'archange Michel ardent au combat, accourt
 à tire d'aile. Il triomphe de l'Esprit du Mal qui tombe à la
 renverse, la tête en avant, enveloppé d'un tourbillon de
+draperies.
 Sur la terre aussi règne la violence. Une grêle de feu
 mêlée de sang jette l''épouvante dans une cohorte de gens
 armés dont les chevaux se cabrent. Déjà le sol est jonché
@@ -2735,14 +2854,15 @@ ceux du quinzième siècle, auxquels s'ajoutent pourtant
 Contre toutes les règles banales, le centre de la
 composition a été laissé vide. Cette hardiesse étonne;
 cela est unique, cela est imprévu comme la réalité. Cette
-- l'impression d'épouvante et de deuil qui se dégage de
+grande place nue, déserte, contribue assurément à -
+l'impression d'épouvante et de deuil qui se dégage de
 lœuvre; on éprouve une sorte d'angoisse indicible, une
 attente de mort, on croit respirer l'âcre odeur du sang.
 Signorelli vivait à une époque troublée; il fut témoin
 et peut-être acteur dans les guerres civiles qui déchiraient
 alors l'Italie. Les scènes de violence qu'il nous montre
 
-ne sont point les rêves de son imagination; il a tout
+ne sont point les rêves de son imagination; il a vu tout
 cela; il nous l'affirme, en plaçant dans un coin deux #4
 spectateurs impassibles, son propre portrait et celui de
 
@@ -2775,6 +2895,7 @@ en a qui sautent de joie. Quelques amis qui se retrouvent
 après une longue séparation, se tiennent fraternellement
 embrassés. Tous sont nus. Leurs et leurs muscles sont
 énergiquement accentués par un dessin nerveux, précis et
+savant.
 
 C'est avec amour, avec une sorte de fanatisme, que
 les grands italiens du quinzième siècle tels que Castagno
@@ -2809,6 +2930,7 @@ des figures imaginaires; leur beauté est restée terrestre, ce
 sont des portraits. — Peut-être, pour peindre les joies du
 Paradis et ses béatitudes, souhaïterait-on un génie moins
 farouche que celui de Signorelli. En revanche il a créé un
+Enfer vraiment terrifiant :
 
 Trois archanges, beaux jeunes gens munis de grandes
 ailes et armés de pied en cap, apparaissent dans le ciel.
@@ -2817,11 +2939,14 @@ la puissance divine menacent de tirer du fourreau leur
 épée, et déjà démons et damnés saisis de terreur tombent
 précipités. — Au milieu des airs descend en planant un
 
+À la Farnésine,
+
 fauve démon, aux cornes de taureau, aux larges ailes +3
 griffues; son visage haineux se retourne comme pour;.
 
 cracher à la face de Dieu un dernier blasphème. Il emporte
 sur son dos une femme nue, frissonnante, échevelée, livide Fr.
+d'effroi.
 
 Plus bas grouille une cohue hurlante, enchevêtrement
 hideux de tortionnaires et de suppliciés. Toutefois le.
@@ -2872,6 +2997,7 @@ mais aujourd'hui, obéissant à un scrupule que nous
 
 appelons le respect du mur, devons-nous nous interdire
 ces effets qui feraient oublier la surface à décorer? Je
+ne sais.
 
 Paul M. à sa mère
 
@@ -2902,10 +3028,10 @@ ménagerie, il énumère d'abord les animaux qu'il possède:
 ajoute à cette liste: « J'ai de plus trois bêtes méchantes, je
 veux dire trois femmes, ete. »
 
-Déjà, à Florence, j'avais le Saint Sébastien du Sodoma,
+Déjà, à Florence, j'avais vu le Saint Sébastien du Sodoma,
 beau jeune homme nu, d'un dessin libre et souple, d'un
 modelé moelleux, d'une couleur délicate et un peu morbide.
-J'avais admiré la puissance expressive que le maître a
+J'avais admiré la puissance expressive que le maître a su
 tirer du celair-obscur; sur le visage douloureusement tourné.
 vers le ciel, il a fait descendre une ombre tragique, celle
 de la mort.
@@ -2918,6 +3044,7 @@ la pâleur subite de son visage d'où le sang se retire, ces
 
 yeux qui se ferment languissamment, les genoux quifléchissent, tous les symptômes de la syncope sont rendus
 avec une vérité pour ainsi dire médicale et pourtant pleine
+d'émotion.
 
 Paul M. à sa mère
 
@@ -2927,7 +3054,8 @@ voir des fresques de Signorelli et du Sodoma. Cette longue À
 série de peintures raconte toute la vie de saint Benoît et son
 entrevue avec Totila. Reîtres et lansquenets, vêtus de costumes collants, sont crâänement plantés, la lance au poing.
 Les scènes qui se déroulent à différents plans, dans de beaux
-paysages profonds, sont gravées dans ma mémoire, mais
+paysages profonds, sont là gravées dans ma mémoire, mais
+je ne sais comment te les décrire, il y en a trop.
 
 Je me souviens pourtant d'un jeune homme que le Sodoma;
 a figuré à genoux devant un grand moine, c'est une sorte;
@@ -2972,7 +3100,7 @@ Paul M. à son père
 .. Je commence à compter avec impatience les jours qui
 me restent avant mon retour au milieu de vous. Ce n'est
 pas que je sois las de voir de belles choses, je ne m'en
-lasserai jamais, mais j'en ai trop et en trop peu de
+lasserai jamais, mais j'en ai trop vu et en trop peu de
 temps. Puis la solitude commence à me peser, et j'éprouve
 de plus en plus le besoin de cette vie de famille dont
 j'espère bien ne me déshabituer jamais.
@@ -2991,7 +3119,7 @@ analyser les formes. Chez Corrège, la lumière est étudiée
 pour elle-même, avec amour, avec enthousiasme, elle
 devient le but suprême de la peinture. C'est elle qui donne
 la vie aux êtres et aux choses, elle éclaire, elle réchauffe,
-elle enveloppe tout d'une atmosphère de grâce et de volup-
+elle enveloppe tout d'une atmosphère de grâce et de voluptueuse poésie.
 
 A l'église Saint-Jean, j'ai beaucoup admiré la coupole
 décorée de figures hardiment lancées en plein ciel et
@@ -3000,12 +3128,12 @@ simple draperie d'un rose doré, s'élève dans une gloire
 resplendissante, c'est un éblouissement. Les apôtres sont à
 assis sur des nuages et la science des raccourcis est déjà
 complète dans ces figures. Le mérite était grand, vingt ans À
-avant que Michel-Ange eût terminé le Jugement dernier.
+avant que Michel-Ange eût terminé le Jugement dernier. NU
 
 On peut critiquer le système décoratif des plafonds
-plafonnants, mais l'idée une fois admise, Corrège a
+plafonnants, mais l'idée une fois admise, Corrège a eu .
 
-. raison d'en poursuivre la réalisation logiquement
+raison d'en poursuivre la réalisation logiquement
 jusqu'au bout. Ici d'ailleurs la clarté reste encore
 
 parfaite. Plus tard, Corrège et ses imitateurs abuseront
@@ -3020,7 +3148,7 @@ J'ai fait de grands efforts pour comprendre cette
 vaste composition, mais je ne la connais bien que grâce
 à des gravures.
 
-Nul n'a comme Corrège opposer les lumières aux
+Nul n'a su comme Corrège opposer les lumières aux
 lumières et noyer les ombres dans d'autres ombres, ce qui
 donne à l'ensemble une admirable largeur, parfois cependant au détriment de la clarté.
 
@@ -3036,7 +3164,7 @@ Chez ses successeurs, cette recherche d'une grâce tendre
 et raffinée produira un art moins pur, moins élevé, plus
 sensuel que celui des anciens maîtres.
 
-Mais je m'arrête, ce sont des critiques de vieux pédants
+Mais je m'arrête, ce sont là des critiques de vieux pédants
 et je n'en crois pas un mot. En présence des grands chefsd'œuvre, ne faut-il pas tout d'abord tàcher de comprendre
 
 et admirer? Qu'il est difficile de garder une juste mesure
@@ -3085,7 +3213,8 @@ victoire absolue sur toutes les autres nationalités, voilà ma
 première idée. Le peu de différences essentielles entre la
 civilisation d'alors et la nôtre, voilà ma seconde. Ce n'est
 pas neuf, mais à présent, je suis sûr que c'est vrai. Toi qui
-as Rome à Rome, dis-moi ce que tu penses de mes
+as vu Rome à Rome, dis-moi ce que tu penses de mes
+idées.
 
 L'année dernière, j'ai fait le voyage de Genève à Odessa
 par Marseille, Messine et Constantinople. C'était magnifique.
@@ -3108,12 +3237,13 @@ cette mer au pied; ce mélange de montagnes et d'eau, de.
 hauteur et d'infini, et cette lumière qui enchante tout cela;
 c'est quelque chose qu'il faut que tu voies. — J'ai passé près
 de Cythère, île très nue, en souvenir de Vénus; près de.
-l'Argolide, enfin près d'Athènes. Oui, cher ami, j'ai le
+l'Argolide, enfin près d'Athènes. Oui, cher ami, j'ai vu le
 Pirée, l'Acropole et le Parthénon; j'ai entendu cette musique
 inexprimable qui se dégage de ces ruines, et je n'y suis pas
 monté! À Marseille on nous avait promis un arrêt de
 cinq heures, et le capitaine, je ne sais pour quelle raison
 d'économie, s'est remis en marche au bout d'une heure. Je
+pleurais presque en voyant Athènes s'éloigner.
 
 Je neveux pas te mener plus loin pour cette fois: si je
 franchissais les Dardanelles, il faudrait aller à Constantinople, et il ne me resterait rien pour ma prochaine lettre.
@@ -3127,13 +3257,13 @@ j'ai l'honneur d'être bousculé par les sergents de ville;
 j'ai entendu des discours furibonds, où Jules Favre était
 accablé d'injures; on lui reprochait surtout de n'être pas
 athée. Cela ne m'a pas empêché de voter pour lui. Mon père,
-qui a bien le droit d'être irréconciliable, votait pour Rochefort. Quant à l'émeute, personne n'a au juste ce que
+qui a bien le droit d'être irréconciliable, votait pour Rochefort. Quant à l'émeute, personne n'a su au juste ce que
 c'était, ni qui l'avait faite.
 
 Je n'ai pas tardé à reprendre ma vie accoutumée, et je
 crois bien que je ne serai jamais un homme politique. Je vis
 trop dans un monde imaginaire, en dehors de l'espace et du
-temps. N'ai-je pas de longues et délicieuses causeries
+temps. N'ai-je pas eu de longues et délicieuses causeries
 avec Giotto et avec Michel-Ange?
 
 Ah, cher ami, quel beau rêve j'ai fait pendant quatre mois,
@@ -3158,18 +3288,21 @@ avec l'œuvre, comme le mystique avec Dieu.
 J'en suis à me demander si cet état d'esprit n'est pas
 
 désastreux pour l'originalité; mais je le goûte si rarement
-et j'y trouve tant de charmes que je n'ai jamais résister.
+et j'y trouve tant de charmes que je n'ai jamais su résister.
 D'ailleurs il me reste dans la mémoire une image que je
 puis consulter ensuite pour faire la part de l'éloge et du
 blâme, mais il m'est impossible d'admirer et de juger à la
 
-.… Tu me parles de Rome, mais de la Rome antique, de
+fois. .…
+
+Tu me parles de Rome, mais de la Rome antique, de
 sa force, de ses conquêtes, de sa civilisation si peu difrérente de la nôtre; mais dans la Rome des Papes il ne reste.
 
 rien de cela. J'ai été véritablement attristé, et, sans les
 chefs-d'œuvre qui font oublier tout le reste, on se dégoüterait vite de cette sale ville et de son sale peuple. Je ne
 
 À suis pas encore arrivé à comprendre la beauté des tas
+d'ordures.
 
 Partout une architecture théâtrale, prétentieuse, des
 statues de style flamboyant, partout la pose et l'ostentation..
@@ -3192,7 +3325,7 @@ me faisait un mal physique; mon cœur se serrait. Dans
 ces moments-là, moi inoffensif, j'aurais voulu cravacher
 ces brutes, ou plutôt ceux qui les commandent. C'est qu'il
 s'agissait de choses importantes! Il fallait bien changer
-les tentures d'un autel qu'on a l'heureuse idée de plaquer
+les tentures d'un autel qu'on a eu l'heureuse idée de plaquer
 
 (1) Cf. G. Bizet. Lettres de Rome.
 
@@ -3249,7 +3382,7 @@ déplorable. Si vous étiez un simple amateur, cela aurait
 moins d'importance. et encore? Non, je vous dirais la
 même chose. Il fallait, dans tout votre voyage, faire
 seulement deux ou trois dessins. Chaque croquis läché
-est un pas en arrière. Je ne vois que des à peu près,
+est un pas en arrière. Je ne vois là que des à peu près,
 des barbouillages romantiques, c'est-à-dire sans conscience. »
 
 Et, après quelques épithètes injurieuses, il termina
@@ -3277,6 +3410,7 @@ d'une science, d'une probité, d'une volonté admirables!
 ) Ces émotions m'avaient remué profondément. Je sortis
 en remerciant bien sincèrement M. Perrin, calme en
 apparence, mais le désespoir dans l'âme. J'étais donc bien
+décidément incapable d'arriver à rien. Après quatre mois
 d'efforts, je me trouvais moins avancé qu'avant. J'étais
 brisé, hors de combat.
 
@@ -3294,13 +3428,16 @@ qualités ni ses défauts, pour se faire une originalité factice.
 Tout ce qu'on peut lui demander, c'est d'exprimer avec
 sincérité ce qu'il voit et ce qu'il sent; réalité ou vision, peu
 importe, pourvu qu'il puisse dire en conscience: voilà ce
+que j'ai vu.
 
 Cette malheureuse scène m'a attristé; je me suis remis
 au travail sans goût. Quelques petits succès d'école, qui
 m'ont guère d'importance, ont pourtant contribué à me
+rendre courage.
 
 Et toi, cher ami, viendras-tu à Paris pour un hiver seulement! Je souhaite que le paquet de programmes que je
 t'envoie soit un hamecon capable de te prendre et de te
+retenir.
 
 Pétersbourg, le 13 janvier
 
@@ -3317,6 +3454,7 @@ travaille et j'économise; j'économise surtout, c'est la condition sine qua non
 . donc à la soif des richesses, au plaisir d'entasser; je m'in-:
 forme des meilleurs placements; j'ai l'œil sur la cote et je
 surveille les oscillations du change. Tu ne m'en aurais pas
+cru capable.
 
 Cependant mon ardeur au gain ne m'empêche pas de
 travailler. Je partage mes heures de loisir entre le russe,
@@ -3348,6 +3486,7 @@ moi je n'ai que le texte grec. (1)
 
 (x) Mon ami lisant une édition dont le texte était altéré, avait (
 su, au moyen de corrections ingénieuses et savantes, rétablir la
+meilleure leçon.
 
 Pardonne-moi, cher ami, de te faire la victime de mes.,
 études. Je n'ai que toi. Quand je serai à Paris, tu en verras
@@ -3358,8 +3497,9 @@ Et toi, comment vas-tu? Est-ce que tu fais toujours bon
 ménage avec ton Hamadryade? Elle est venue souvent me
 voir cette figure si naïvement divine; c'est surtout quand
 je travaille à mon grec qu'elle m'apparaît sortant de son
+chêne. …
 
-… À Genève on me regarde déjà comme un Russe et,
+À Genève on me regarde déjà comme un Russe et,
 j'aurai à faire des frais considérables d'amabilité et de
 patriotisme, quand il s'agira de me gagner une place à
 notre soleil. Il y a des moments où j'ai bien peur de rester
@@ -3367,7 +3507,9 @@ ici pour tout de bon; il me semble que je pousse des
 racines comme Philémon, et j'ai besoin de me dire bien vite
 pour me rassurer que je n'ai pas de Baucis.
 
-.… Tu me demandes des nouvelles de mon Hamadryade.
+janvier 1870. .…
+
+Tu me demandes des nouvelles de mon Hamadryade.
 
 Elle a un peu changé depuis que tu ne l'as vue. J'ai le
 malheur de croire tout ce qu'on me dit, et chaque fois que
@@ -3376,7 +3518,7 @@ arriver à contenter ni les autres ni moi-même. Mon chêne
 
 a presque suivi les saisons; pour le moment il est en
 
-automne; je ne sais pas s'il reverdir au printemps.
+automne; je ne sais pas s'il va reverdir au printemps.
 
 .… Je suis bien loin de partager ton dédain pour Euripide
 
@@ -3420,7 +3562,9 @@ dans la forêt en écoutant le bruit des feuilles, ai-je songé
 que je tàcherai de faire: Hippolyte écoutant la voix de à
 Diane invisible pour lui.
 
-En arrivant à Varsovie, j'ai bien des choses dignes
+Varsovie.
+
+En arrivant à Varsovie, j'ai vu bien des choses dignes
 d'attention. Comment ne pas s'intéresser à cette population
 si sympathique, pour ne pas dire plus; et puis quel contraste
 pittoresque, inconnu dans nos pays d'égalité, n'offrent pas
@@ -3429,6 +3573,7 @@ mêmes rues, mais aussi séparés de condition et de figure
 que les blancs et les nègres en Amérique.
 
 (1) Cette lettre, commencée en janvier, ne fut terminée que le
+juin 1870.
 
 Je n'ai pas vu, même en Espagne, un type aussi beau,
 aussi intelligent, une proportion aussi forte de jolies
@@ -3436,6 +3581,7 @@ femmes que chez les Polonais; et presque aussi nombreux
 qu'eux sont les Juifs, tous laids, vêtus de longues redingotes graisseuses qui leur tombent sur les talons et portant
 deux boucles de cheveux frisés, deux tire-bouchons, qui
 pendent sur leurs joues et donnent à leur laideur quelque
+chose
 
 Et voilà que, pour être resté six mois sans t'écrire, je
 suis obligé de me rabattre sur les Juifs de Varsovie. Mais
@@ -3463,6 +3609,7 @@ une famille de républicains fouriéristes.....
 Premier tableau: une Hamadryade. — Orsel et
 Milan et à Saronno. — Lettres de deux jeunes
 Giotto. La chapelle de l''Arena. Allégories. — Un.
+professeur trop savant.
 
 premier cahier de la treizième série
 

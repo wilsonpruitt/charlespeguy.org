@@ -5,7 +5,7 @@ lang: fr
 title: Jean-Christophe. III. La fin du voyage. I. Les amies. 1
 author: romain-rolland
 isAvertissement: false
-wordCount: 31914
+wordCount: 30741
 sourceProvenance: "Wikisource (Les Amies (Jean-Christophe)/Texte entier, status=validated; split archive.org-anchored boundary (cahier 7 end), 2026-06-19); pulled 2026-06-19"
 ---
 
@@ -210,6 +210,7 @@ Derrière chacun de ces artistes et de ces gens d'esprit, qui avaient été gran
 Bien que Christophe ne fît que passer dans ce monde, il en vit assez pour sentir le danger. Plus d'une, naturellement, cherchait à l'accaparer pour son salon, pour son service ; et Christophe n'avait pas été sans happer à demi l'hameçon des aimables paroles et des sourires prometteurs. Sans son robuste bon sens et l'exemple inquiétant des transformations déjà opérées autour d'elles par les modernes Circés, il n'eût pas échappé indemne. Mais il ne tenait pas à grossir le troupeau de ces belles gardeuses de dindons. Le risque eût été plus grand pour lui, si elles avaient été moins à le poursuivre. À présent que tous et toutes étaient bien convaincus qu'ils avaient un génie parmi eux, suivant leur habitude, ils s'évertuaient à l'étouffer. Ces gens-là n'ont qu'une idée, quand ils voient une fleur : la mettre en pot, --- un oiseau : le mettre en cage, --- un homme libre : en faire un plat valet.
 
 Christophe, un moment troublé, se ressaisit aussitôt, et les envoya tous promener.
+TRES voyage.
 
 Le destin est ironique. Il laisse passer les insouciants à travers les mailles de son filet ; mais ce qu'il se garde bien de manquer, ce sont ceux qui se défient, les prudents, les avertis. Ce ne fut pas Christophe qui fut pris dans la nasse parisienne, ce fut Olivier.
 

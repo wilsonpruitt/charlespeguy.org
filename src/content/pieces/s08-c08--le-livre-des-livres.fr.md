@@ -5,13 +5,14 @@ lang: fr
 title: Le livre des livres
 author: jean-bonnerot
 isAvertissement: false
-wordCount: 14106
+wordCount: 6642
 ---
 Pour savoir ce que sont les Cahiers de la Quinzain ÉRX
 il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 a 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 : arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième, de la quatrième, de la
 Pour savoir ce qui a paru dans les cinq premières: de
 séries des cahiers, 1900-1904, envoyer un mandat de
 cinq francs à M. André Bourgeois, méme adresse; on.
@@ -23,16 +24,22 @@ Pour s'abonner à la septième série des cahiers, qui
 est la dernière série, envoyer en un mandat à M. André
 Bourgeois, méme adresse, le prix de l'abonnement; on *.
 recevra en relour les dix-neuf cahiers parus de cette à
+septième série.
 Pour s'abonner à la huitième série des cahiers, qui #4
 est la série en cours, envoyer en un mandat à M. André
 Bourgeois, même adresse, le prix de l'abonnement: on A
 recevra les cahiers parus, et de quinzaine en quinzaine,
 à leur date, les cahiers à paraître de cette huitième
 Voir à l'intérieur en fin de ce cahier les conditions
+et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
 septième cahier de la huitième série; un cahier vert
 
 de 96 pages; grand jésus; nous le vendons #4
+
+deux francs.
+
+HUITIÈME CAHIER, CAHIER POUR LE PREMIER
 
 Je livre des livres
 12 paraissant seize fois par an NA)
@@ -42,12 +49,17 @@ Ne. Il a été tiré de ce cahier quatorze exemplaires sur
 À whatman ainsi distribués
 10 premier exemplaire de souche, exemplaire du gérant; sul
 1 deuxième exemplaire de souche, exemplaire de ad.”
-. troisième exemplaire de souche, exemplaire de l'im-
-4 dix exemplaires d'abonnement, numérotés de à
+Ne ministrateur ; .
+troisième exemplaire de souche, exemplaire de l'im-
+4
+primeur ;
+dix exemplaires d'abonnement, numérotés de à
 et un exemplaire d'auteur numéroté a exemplaire
+d'auteur.
 ne “il Tous nos exemplaires sur whatman sont numérotés à
 à la presse et imprimés au nom du souscripteur; nos
 1 tirages d'exemplaires sur whatman sont rigoureuse
+ai ment limités au nombre d'abonnements à chaque
 A stant souscrits; nous ne vendons point d'exemplaires
 sur hatman en dehors de l'abonnement: l'abonnement
 ne sur whatman à cette huitième série est de cent francs
@@ -68,7 +80,10 @@ Qui maudissaient le siècle en regrettant l'hier.
 Vos cheveux étaient blancs des neïges de l'hiver;: 4 Et, sous l'orbe agrandi des lunettes pensives,
 Vos yeux ne voyaient plus que très loin dans l'éther.
 
-: 1) a C'est que l'âge morose a noué sur vos tempes! RTE.
+LAN ne :
+
+1) a C'est que l'âge morose a noué sur vos tempes! RTE.
+à HER
 ni L'aveugle bandeau noir qu'Amour met aux amants; à
 Les jours vous semblent courts ainsi que des moments;
 Le réel s'exagère à la clarté des lampes: rte FAT
@@ -87,13 +102,16 @@ Vos vieux livres vêtus de robes d'apparat,
 Dans le calme bleuté de votre chambre close,
 : Au passé'qui ressemble aux beaux contes charmants.
 
+LU TOITS
+NA ANR Etc.
+
 de 4 Et vous aussi ceux-là en robes neuves
 QU: Comme le rire en fleurs des jardins printaniers,
 : 18 Qui rêvent de vieillesse et de mains d'écoliers, (
 1140 Livres étincelants de l'empreinte des ors,
 A Pour avoir le moirage atténué des fleuves, “0
 ï Et la moile douceur des rêves qui sont morts.
-Ils sont tous dans un bel ordre de musée à de.
+Ils sont tous là dans un bel ordre de musée à de.
 
 Les maroquins ridés comme d'anciens tableaux +."
 BAL Les chagrins pointillés de gouttelettes d'eau,
@@ -114,7 +132,7 @@ Parmi l'or blond du lierre et des roses en tresse,
 Sirise une couronne aux chiffres enlacés…; SA
 
 Vous aimez le passé dans votre âme d'artiste
-Len Comme ces paradis clairs des missels anciens, #4
+Len Comme ces paradis clairs des missels anciens, #4 né
 Le beau passé dont les livres sont les gardiens, ne):
 Le passé d'âge d'or, le seul qui soit réel...
 Aujourd'hui n'est qu'un songe... à peine s'il existe.:
@@ -170,6 +188,8 @@ Tandis que blasonnant les marges et la tranche
 Évoquent les traits doux, amoureux et lassés
 “. D'une vierge au missel et qui prie et se penche.
 
+HAINE à
+
 Fut verdi par le temps et bronzé par l'oubli,;;
 Comme un buste d'Amour que l'âge ensevelit
 
@@ -220,12 +240,14 @@ Que sur l'estampe antique et le long de sa joue
 ‘fi Dévide à son fuseau l'inexorable Parque.
 
 : Mais l'or se défleurit et la blancheur s'efface;;
+à STE
 Et de fauves refleis nuancent le vélin
 41 ui, fané dans son rêve et pâle en son destin
 Imite la douceur pieuse d'une châsse: “pe
 Que ferment les volets d'un diptyque d'ivoire.
 7101 Le silence lui pèse et les siècles l'écaillent,
 ‘SR Et l'ombre se dessine à ses plats endormis Es
+Et ma main, au toucher de sa peau, a frémi, À:
 Comme sous un baiser une femme tressaïlle
 a Parce que se ranime en sa frêle mémoire,
 Et que s'éveille, au chaud frisson de mes caresses,
@@ -311,6 +333,8 @@ Des nimbes de lueur et des grappes de flamme,
 M'a fait songer à la Bible en couleurs d'antan
 Que m'expliquait ma mère, à mi-voix, sous la lampe.
 
+un livre de prix de l'an douze TANT
+
 1 à mon cousin Marcel Bonnerot
 +114 fes comme un pastel et comme un vieux visage,
 C'est un livre de prix conservé d'un autre âge, #01
@@ -360,12 +384,13 @@ Mettez, en souvenir des songes d'autrefois,
 Le signet odorant d'une fleur écrasée. À
 
 ù. en marge d'un Ronsard
+à Henri
 VRIL est descendu avec ses corbeïllées;
 È La chanson des oiseaux du ciel s'est éveillée;
 Et dans l'air enivrant de fleurs et de bourgeons
 h. Flotte l'odeur d'amour des premières feuillées.
 Et ce matin, rêveur à l'âme bruissante,
-Le. J'ai fuir devant moi, au détour d'une sente, “ai
+Le. J'ai vu fuir devant moi, au détour d'une sente, “ai
 Sous le soleil qui les vêtait de rayons blonds,
 Un doux jeune homme aux bras de son adolescente.
 
@@ -399,10 +424,14 @@ Mieux que tous les serments et les caresses mièvres,
 Pour vous éterniser il a sufli d'un vers “EX
 NPANE Qui chante et s'éblouisse aux baisers de vos lèvres.
 
+Le VOIES
+
 “4 Las! rêveurs et amants se plaisent à relire A
 Les chants victorieux que Ronsard vous soupire: À
 ne, Car il flotte parfois aux feuillets entr'ouverts. (12408
 Le vertige attardé d'un de vos longs sourires, 1708
+
+1118 Pipe Es
 
 110 le Temple des Livres À
 : AISNE à la Mémoire de monsieur Jules de Chantepie du Dézert
@@ -450,10 +479,12 @@ Sur les papyrus bruns d'écorce un peu ridée, RFA
 ni ME Nos phrases et nos mots et toutes nos idées de
 je Gisent, à tout jamais vivaces avant nous, 4 P'APRTOS
 DRRUUIN Comme un rêve inéclos sommeille en des yeux doux.
-? Pour ces livres d'hier que le hasard entasse: HAVE
+Et je me sens ému de tendresse profonde ?
+Pour ces livres d'hier que le hasard entasse: HAVE
 À Car ils sont nos amis et leur œuvre est féconde.
 (An Tout disparaît, les rois changent, les siècles passent;
 A Et seul a survécu de toute éternité
+Le livre indestructible en sa fragilité.
 
 Joe Grammaire latine du prince de Condé
 À maroquin rougi semé de fleurs de lys
@@ -463,6 +494,7 @@ L'immortel souvenir des mains qui l'ont poli. ARC
 Sous le paraphe noir, écartelé, on lit ne “#4
 La prière en latin et les notes de garde: EN
 À Que de son écriture incertaine et bâtarde: 16}
+Louis Bourbon en hommage à loubli.
 Le titre est décoré tel un beau bréviaire,
 Et chaque majuscule, enluminée et claire,;
 - S'enroule de feuillage ou se nimbe d'azur.
@@ -517,7 +549,7 @@ Du Où de semblables jours glissaient d'un même pas,
 Sur des airs de cantique et de vieil opéra,
 A Dans le salon Empire en geste d'apparat,
 ‘ee Avec l'éventail bleu battant comme deux ailes.
-À En fin, sous les oiseaux et fleurs en frontispice,
+EU À En fin, sous les oiseaux et fleurs en frontispice,
 Douze feuillets pieux, moitié roux, moitié blanc, 3}
 Pour mettre, en souvenir de chaque mois de l'an,
 INTER L'inscription d'un deuil ou d'un amour propice. #1
@@ -529,7 +561,7 @@ Mons Et vous revivez toute en ces pages vieillottes,
 Aïeule au nom fané des romances du temps,
 Le Fleurant, sous leur habit verdi qui se détend, qi:
 Parfum mauve de soie et verte bergamote.
-Je revois, dans le cadre en de la grand chambre,
+Je revois, dans le cadre en or de la grand chambre,
 MAD Votre visage étroit d'un blane pastellisé,
 ui: Auprès d'une.sanguine où l'oncle au teint bronzé à
 Vous brave d'un regard, se raidit et se cambre, se
@@ -545,7 +577,8 @@ Avec votre päleur où deux yeux bleus tremblotent. #4
 Et vous donne l'aspect d'un rêve qui émerge.
 J'aime ces riens où tant de choses sont encloses;
 Mais j'ai peur qu'en un âge où je ne serai plus, Le +5
-; Le petit almanach du chiffonnier de rose.
+On ne le jette au feu comme du superflu, Ne: ;
+Le petit almanach du chiffonnier de rose.
 
 “RUES fond d'un vieux pupitre en bois brun d'acajou
 Parmi d'anciens cahiers fleuris de Notre-Dame #4
@@ -578,6 +611,7 @@ Les saisons d'autrefois revivent de lueur;
 Mais la couleur se fond, se nuance et se fane
 
 Au travers du réseau de veines diaphanes, à 3 ‘0%
+Et la page, où s'écrase et se sèche la fleur,
 
 Garde, comme un débris du pollen qui féconde, a
 Le reflet vert du bois ou blond des plaines blondes.
@@ -591,7 +625,7 @@ Vous n'êtes qu'une tombe où mon cœur se recueille. ke:
 Votre vie amoureuse est dans ce vieil herbier
 Avec toutes les fleurs que vous avez cueillies, SHARE
 — Roses de vos printemps que le siècle a vieillies — FETE
-Comme demeure et vit, immortel et entier FES
+Comme demeure et vit, immortel et entier FES nu
 Dans l'effacement gris d'un dessin à la plume, PAS
 Votre portrait d'aïeule en coiffe et vieux costume.
 
@@ -599,6 +633,7 @@ Votre portrait d'aïeule en coiffe et vieux costume.
 É plus beau livre ancien dont mes yeux se souviennent
 Est une vieille Bible in-folio de cuir, |.
 Dont ma mère tout bas m'expliquait les gravures,
+à CRT pas
 Pour que, selon son rêve infini de chrétienne,
 Mon âme soit très simple et très bonne et très pure,
 Comme un soir de Chaldée où l'on voit s'éblouir
@@ -645,6 +680,7 @@ Mettra son baiser d'aube à mes lèvres d'aurore!
 MIE aux yeux de songe et que je veux aimer,
 F. CES que mon cœur blessé s'apaise et refleurisse "CNSIER
 Comme au printemps d'avril le taillis embaumé » LEE
+Se dore de la feuille et du bourgeon propice,
 Prenez ce petit livre aux pages déchirées 1 Lo.
 hr: Vêtu grossièrement de parchemin blondi, À
 VU: Que ferme sur la tranche en deux boueles pourprées 217400
@@ -653,10 +689,11 @@ Ni Le ruban de satin où l'âge se raidit.: *ATeNe
 Vous ne trouverez plus à la première page
 Ai La gravure du titre et le portrait sur bois, au
 ‘11488 Où, le front ébloui du glorieux feuillage, LA
+Ronsard, poète Vendômois.
 ANS Les feuillets sont brûlés de piqüres de rouille;
 Es Et tel sonnet s'efface en son tercet dernier,
 ) Qui garde sur le vers où la rime gazouille ‘EA
-Ni L'empreinte du doigt qui mouilla le papier.
+Ni L'empreinte du doigt nu qui mouilla le papier.
 di: 1 Et telle Ode d'amour à Cassandre s'oublie
 de Avec la rose éclose et ses plus beaux souhaits
 1 à Parce que le feuillet qu'une corne replie
@@ -692,7 +729,7 @@ ous êtes tout pareil aux sages de la Grèce,
 ; Qui près de la mer bleue et des grèves d'or fin, Fr,
 Laissaient fuir leur pensée et leur songe sans fin, #4
 Selon le rythme ami de la vague en caresse.
-- Vous avez déjà d'innombrables années
+- Vous avez vu déjà d'innombrables années
 Tordre à votre front blanc le laurier immortel,
 Par qui l'homme est un Dieu vêtu d'aube et de ciel,
 Maïgré l'heure invisible et les saisons fanées.
@@ -767,6 +804,8 @@ Vous répondez à tout ce que je vous demande,
 Puisqu'à mon âme en feu monte de vos feuillets
 te; Le parfum du passé et des vieilles légendes. ne
 
+au gré de la
+
 à Henri Focillon ce
 Per d'un long jour de soleil et d'ennui
 "Vers le soir, ayant clos les volets et les portes, VUE
@@ -790,11 +829,12 @@ Comme les baisers blancs qu'on donne à l'épousée.
 Oubliant au feuillet un vers inachevé,
 y Mes yeux suivaient dans l'air un papillon d'image,
 Aux ailes d'azur pourpre et fauve de feuillage,
+se ete
 Et distrait, ébloui, je cherchais à rêver
 
 Le quatrain merveilleux et beau de ses couleurs
 ) Qui fuirait de lèvre en lèvre, de fleurs en fleurs.
-ae, Le livre abandonné pèse et bâille et choir;
+ae, Le livre abandonné pèse et bâille et va choir;
 Et je penche mes yeux aux strophes fortunées.… Ni
 É Mais la brise en caresse a les pages tournées
 Et ce sont, plus vieillots que les plats du dressoir
@@ -831,7 +871,7 @@ ni; à pleines voiles
 sous la paix de mes sapins bleuis, HE.
 Comme un enfant qui rêve et dort,: LRU
 ni Je lisais, de mes yeux de lumière éblouis, LEUR
-À Il tombait par instants des pommes écailleuses
+nu À Il tombait par instants des pommes écailleuses
 : 10 Sur le sol roux piqué d'aiguilles,
 Text En un bruit sec et court de gouttes d'eau frileuses
 ‘Ars Quand pleuvent au vent les charmilles.
@@ -851,6 +891,7 @@ De pius en plus vague et mouvant.
 Les lieux vers lesquels tu fais voiles,
 Sont des pays riants de fable et de mensonges
 Et Qu'illuminent d'autres étoiles.
+On part à l'improviste, on va de ciel en ciel
 Au souffle aérieñ des mots
 À Vers d'autres orients, où l'on croit éternel
 hi. Le chant de source des échos.
@@ -873,7 +914,10 @@ FINS Sans autres voiles que tes phrases. A
 à Grand mère, qui, le soir, au rougeoiement des bûches..
 3 sur une reliure en peau de truie estampée...............
 à ancre de prix de lan douse 7.2... 21280
+À en signet pour, un livre de vers...........:.............
 
 (ie huitième cahier de la huitième série
 WW," Grammaire latine du prince de Condé........:...:/N99000
+14e Almanach de demoiselle"... MORE
+Bible).
 4 à Amie aux yeux de songe et que je veux aimer..........

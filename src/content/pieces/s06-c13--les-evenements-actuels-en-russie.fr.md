@@ -5,18 +5,23 @@ lang: fr
 title: Les Événements actuels en Russie
 author: leon-tolstoi
 isAvertissement: false
-wordCount: 4014
+wordCount: 4008
 ocrSource: "Archive.org s6cahiersdelaquinz13pg leaves 43-64 (printed p.3, 39-58), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
 *La lettre que l’on va lire a été publiée pour la première fois en français dans le Courrier Européen ; deuxième année, numéro 18, vendredi 10 mars 1905 ;* nous publions plus loin, *disait* le Courrier *dans sa première page,* un important article de Tolstoy sur les événements de Russie. C’est l’article dont il a été question récemment dans la presse et que l’on attendait. Il paraît en même temps en français dans *le Courrier Européen* et en anglais dans le *Times*. Il sera publié en russe dans quelques jours.
 
 *M. Bienstock a relu sur épreuves l’édition que nous donnons ici de cette lettre.*
 
+ADAM ANS Ne !
+
 Il y a deux mois, je reçus d’un journal de l’Amérique du Nord, un câblogramme, avec réponse payée de cent mots ; on me demandait mon opinion sur *l’importance, le but et les conséquences probables de l’agitation des Zemstvos.* Ayant sur ce sujet une opinion très nette, et en désaccord avec celle de la majorité, je crus nécessaire de la donner.
 
 Voici ce que je répondis :
 
-L’agitation des Zemstvos a pour but la limitation du despotisme et l’institution d’un gouvernement représentatif. Les meneurs de cette agitation atteindront-ils leur but ou continueront-ils seulement à troubler la société ? Dans les deux cas, le résultat probable de tout cela sera l’ajournement de la véritable amélioration sociale, puisque la véritable amélioration sociale ne s’obtient que par le perfectionnement religieux et moral de l’individu. Tandis que l’agitation politique, plaçant devant les individus l’illusion pernicieuse de l’amélioration sociale par le changement des formes extérieures, arrête, ordinairement, le vrai progrès, ce qu’on peut remarquer dans tous les États constitutionnels : France, Angleterre, Amérique.
+L’agitation des Zemstvos a pour but la limitation du despotisme et l’institution d’un gouvernement représentatif. Les meneurs de cette agitation atteindront-ils leur but ou continueront-ils seulement à troubler la société ? Dans les deux cas, le résultat probable de tout cela sera l’ajournement de la véritable amélioration sociale, puisque la véritable amélioration sociale ne s’obtient que par le perfectionnement religieux et moral de l’individu. Tandis que l’agitation politique, plaçant devant
+
+il que,
+les individus l’illusion pernicieuse de l’amélioration sociale par le changement des formes extérieures, arrête, ordinairement, le vrai progrès, ce qu’on peut remarquer dans tous les États constitutionnels : France, Angleterre, Amérique.
 
 Le contenu de ce télégramme parut dans les *Moskovskïa Viédomosti,* avec quelques inexactitudes ; et, aussitôt après, je commençai à recevoir, et reçois encore, des lettres pleines de reproches pour l’idée que j’ai exprimée ; de plus les journaux américains, anglais et français me demandent ce que je pense des événements qui se produisent actuellement en Russie. Je ne désirais répondre ni aux uns ni aux autres, mais, après le massacre de Saint-Pétersbourg et les sentiments d’indignation, de peur, de colère et de haine qu’il a provoqués dans la société, j’ai cru de mon devoir d’exprimer avec plus de détails et de netteté ce que j’avais exposé brièvement dans les cent mots du journal américain.
 

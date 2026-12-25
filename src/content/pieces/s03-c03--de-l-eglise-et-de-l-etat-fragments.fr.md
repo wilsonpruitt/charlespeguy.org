@@ -5,19 +5,20 @@ lang: fr
 title: De l'Église et de l'État, fragments
 author: georges-sorel
 isAvertissement: false
-wordCount: 16632
+wordCount: 16849
 ---
 rue de la Sorbonne, au rez-de-chaussée
 
 Nous mettons ce cahier dans le commerce; nous le
 vendons un franc.
-Les fragments que l'on lire sont empruntés à une
+Les fragments que l'on va lire sont empruntés à une
 étude récemment publiée par la Revue Socialiste. Nous
-n'avons donner ici que les deux tiers de ce travail.
+n'avons pu donner ici que les deux tiers de ce travail.
 Ceux de nos abonnés qui voudront le lire en entier le
 trouveront dans la Revue Socialiste, numéros de août,
 septembre et octobre 1901. Ou bien ils pourront nous
 demander le tirage à part édité par la librairie Jacques,
+rue Casimir-Delavigne, Paris.
 
 Les trois numéros de la Revue Socialiste coûtent
 quatre francs pris à la librairie des cahiers. Le tirage
@@ -32,16 +33,22 @@ qu'il se souscrit à la librairie des cahiers.
 La librairie Jacques a déjà publié du même auteur
 l'Avenir socialiste des Syndicats, un volume à
 
+franc;
+
 la Valeur sociale de l'art, un volume à 1 franc.
 
-Elle publier du même auteur
+Elle va publier du même auteur
 la Ruine du monde antique, un volume à
 
 Karz Marx. — La Commune de Paris, traduction nouvelle et préface de Charles Longuet, un volume
 
+francs.
+
 Épouarp BerrH. — Dialogues socialistes, un volume
 
 Juces GuEspe. — Quatre ans de lutte de classe, deux volumes, chaque 3 francs.
+
+Josepn SARRAUTE. — Socialisme d'opposition,
 
 socialisme de gouvernement et lutte de classe,
 un volume 2 francs.
@@ -72,6 +79,7 @@ savoir si, en fait, nos représentants donnent toute
 2 nous contentons de cette situation. »
 Pourquoi donc fait-on des lois sur les associations
 religieuses, si celles-ci se contentent du régime du
+droit commun ?
 Avant la Révolution le problème de la mainmorte se posait surtout au point de vue agronoci mique; on observait que les vastes domaines des
 abbayes étaient souvent négligés, parce que les
 moines ne voulaient pas se priver d'une partie de
@@ -82,9 +90,11 @@ ne des siècles pour tâcher de faire cultiver la pagne romaine. On pensait que 
 “8 rations, qui avaient tous les vices des latifundistes
 vivant loin de la terre et ne s'y intéressant pas.
 L'expérience a prouvé que l'on ne s'était pas
+trompé.
 On trouvait qu'il était absurde, en un temps où
 à (1) Il est à noter que la loi de 1884 sur les syndicats profesNES sionnels n'a pas beaucoup tenu compte de cette considération, car À
 le syndicat peut disparaître sans qu'on ait de recours contre ses a
+membres.
 Ten) (2) Sabatier.:'Église et le travail manuel, pages 144-205. Les papes
 autorisèrent à cultiver les latifundia incultes en payant aux pro-!
 priétaires des redevances en nature déterminée — du cinquième au
@@ -103,6 +113,7 @@ pour leurs enfants.
 On sait, enfin, combien la question de la population préoccupait nos pères; ils pensaient que la
 propriété est surtout faite pour les familles, pour
 permettre d'élever les enfants; ainsi les monastères devaient leur paraître ne pas mériter le droit d'être
+propriétaires.
 Aujourd'hui les considérations économiques n'ont
 plus autant de valeur qu'au dix-huitième siècle.
 — Dans l'Église s'est formé un parti militant; sa
@@ -121,6 +132,7 @@ mo, plutôt les comparer aux séminaires, chapitres de
 PAS cathédrales, fabriques d'église; elles ne seront pas
 assimilées aux associations ayant acquis la person120 nalité civile par une déclaration d'utilité publique
 elles deviennent des corps auxiliaires, presque des
+établissements publics.
 IL est bien remarquable que d'après la théorie de
 M. Waldeck-Rousseau ces associations religieuses
 14 officielles ne seront jamais propriétaires; elles
@@ -134,7 +146,7 @@ En politique comme en économie, on afinipar
 “14 admettre que la sagesse est dispersée dans la masse,
 que la valeurdes choses ne se mesure qu'à l'épreuve
 vel et qu'il faut faire appel, le plus qu'ilest possible, à
-(1) Je crois done qu'on a tort de regarder la loi nouvelle comme
+(1) Je crois done qu'on a eu tort de regarder la loi nouvelle comme
 RUB. une préparation de l'abolition du Concordat; elle me semble être
 un renforcement du régime concordataire. M. Waldeck-Rousseau ne
 à 078 lui a pas, d'ailleurs, attribué un autre caractère. au
@@ -142,7 +154,7 @@ un renforcement du régime concordataire. M. Waldeck-Rousseau ne
 l'expérimentation. Le régime parlementaire est
 fondé sur le même principe que le régime économique capitaliste; il ne fonctionne convenablement
 que dans les pays où l'esprit industriel moderne est
-fortement développé et où les classes industrielles jouent un rôle prépondérant dans les Parlements. C'est un régime où tout est provisoire; la
+fortement développé et là où les classes industrielles jouent un rôle prépondérant dans les Parlements. C'est un régime où tout est provisoire; la
 variabilité du pouvoir a pour conséquence de faciliter des corrections successives dans les lois et\de
 ne pas permettre aux abus de s'accumuler dans
 une progression croissante. Ce qu'il y a surtout
@@ -172,7 +184,7 @@ la nature, cette indépendance de chaque produc- teur qui essaie ce qu'il invent
 
 "4 Prométhée moderne ressemble fort à un sacrilège aussi n'a-t-elle pas manqué de lancer des anathèmes contre cet esprit qui ne respecte rien.
 
-Les auteurs catholiques ont assez généralement bien que l'anarchie religieuse, l'anarchie poli-
+Les auteurs catholiques ont assez généralement bien vu que l'anarchie religieuse, l'anarchie poli-
 
 4 tique et l'anarchie économique se tiennent très
 
@@ -189,9 +201,12 @@ siècle; ce seraient trois aberrations de l'esprit,
 4 semblable que c'est l'inverse qui est vrai; le protesà tantisme est devenu libre quand il a pénétré dans
 4 (1) Charles Antoine, Cours d'économie sociale, pages 190-191. L'auPal teur est jésuite.
 
+LISTE USSR
+
 des classes qui pratiquaient la liberté industrielle,
 et ce sont ces classes qui ont amené les anciennes
 constitutions représentatives à revêtir la forme
+parlementaire.
 
 Nous avons relevé ailleurs que le christianisme
 avait laissé de côté la considération des droits pour
@@ -215,10 +230,10 @@ Waltzing. Étude historique sur les corporations professionnelles
 chez les Romains, depuis les origines jusqu'à la chute de l'Empire,
 
 ne L'un des plus grands efforts de la lés islation À
-. moderne a pour but de séparer, autant que possible, l'administration et la justice, afin que les
+. moderne a eu pour but de séparer, autant que possible, l'administration et la justice, afin que les
 habitudes d'esprit que prend l'administrateur ne
 viennent pas vicier l'esprit du juge. Sous l'Ancien
-Régime, il y avait souvent confusion entre ces
+Régime, il y avait eu souvent confusion entre ces
 4 deux offices, et nos pères avaient été vivement frapXI pés par des abus qu'ils voulurent faire disparaître.
 Dans justice, la discussion s'engageant entre des
 4 personnes abstraites qui fondent leurs prétentions
@@ -229,6 +244,7 @@ Les formalités du droit civil ont acquis une telle
 110 importance que pour assurer des garanties aux
 accusés, on n'a pas trouvé de meilleur moyen que
 711 de copier, en matière criminelle, la procédure
+civile.
 Contre ce procédé, les criminologistes contem_ porains ont élevé beaucoup d'objections: illeurest
 44 facile, évidemment, de montrer que le procès civil
 : 112 et le procès criminel ne se ressemblent en aucune
@@ -241,7 +257,7 @@ gistes, il aurait fallu remettre l'accusé à des experts
 plus efficaces à prendre pour le mettre hors d'état )
 de nuire, ou même pour le ramener dans le bon
 chemin; — par analogie avec ce qui se passe pour
-lesaliénés, les experts auraient garder leurswjet
+lesaliénés, les experts auraient pu garder leurswjet
 aussi longtemps qu'ils l'auraient jugé utile. Ces
 grands progrès de la science nous auraient rame- ARR
 nés tout simplement aux conceptions ecclésiastiques
@@ -258,13 +274,14 @@ ne pouvait être admis à faire la preuve que sur les
 … faits justificatifs choisis par le juge: la conscience
 … du magistrat était souveraine. (1) Un dernier reste
 de cette doctrine se retrouve dans une disposition
-célèbre de la loi du 22 prairial, an: « La loi donne pour défenseurs aux patriotes calomniés des
+célèbre de la loi du 22 prairial, an: II « La loi donne pour défenseurs aux patriotes calomniés des
 jurés patriotes; elle n'en accorde point aux conspif Ds:
 (1) On prétendait ainsi rechercher la vérité par les moyens les
 plus simples et se mettre à l'abri des faux témoignages combinés y.
 entre les amis de l'accusé; ainsi quand un fait était déjà considéré
 4 comme prouvé (par deux témoins ou autre moyen de preuve fs:
 ._ légale) il n'était pas admis qu'il y eût une preuve contraire à
+tenter.
 
 rateurs » (article 6); comme dans beaucoup de
 238 mesures prises par le gouvernement révolutionnaire on retrouve ici l'influence de l'esprit d'Ancien
@@ -275,8 +292,8 @@ mesurer, à armes égales, avec l'autorité, qui repré110 sente l'intérêt gé
 
 En mesures propres à faire prospérer l'Eglise, à assurer
 une exacte discipline et à éviter des scandales.
-Toutes les personnes qui ont étudier le fonctionNi: nement des oflicialités à la fin de l'Ancien Régime
-(550) ont se rendre compte des raisons pratiques qui
+Toutes les personnes qui ont pu étudier le fonctionNi: nement des oflicialités à la fin de l'Ancien Régime
+(550) ont pu se rendre compte des raisons pratiques qui
 avaient fait donner tant d'extension à l'appel comme
 1 d'abus, au moyen duquel on finit par enlever
 UN presque toutes les affaires aux tribunaux ecclésiastiques pour les porter devant les Parlements: les
@@ -309,6 +326,7 @@ quels étaient les besoins de son salut et savoir s'il
 prenait la défense du malheureux absent contre des,
 héritiers avides; elle faisait œuvre de protection et
 de charité — en même temps qu'elle augmentait ses
+revenus.
 Le mariage a des fins très multiples; mais ce qui
 est surtout important, ce qui a justifié, d'après le
 A catéchisme romain, la dignité de sacrement qu'on EUA:
@@ -319,7 +337,7 @@ au Moyen-Age deux idées conjointes et, pour ainsi dire, insépa4 rables. » (Vi
 our l'Église; (1) en second lieu il sert à combattre le libertinage. Les tribunaux ecclésiastiques sont
 des bureaux de police chargés de surveiller les
 18 mœurs et d'assurer la complète exécution des fins
-14 matrimoniales: de résultent tant de décisions
+14 matrimoniales: de là résultent tant de décisions
 bizarres et parfois scandaleuses selon les idées
 42 modernes. La séparation de corps offre un double
 20 inconvénient: elle prive l'Église de sujets et elle
@@ -394,6 +412,7 @@ condamnations ordinaires. Le type le plus parfait
 de cette législation se trouve dans la loi du 22 prai_ rial an IL, que j'ai déjà citée: « La règle des juge_ ments est la conscience des jurés éclairés par
 l'amour de la patrie; leur but, le triomphe de la
 République et la ruine de ses ennemis » (article 8).
+n'y a de constitution, dit Aristote, qu'à la condition de la
 souveraineté des lois. Si donc la démocratie est une des deux
 espèces principales de gouvernement, l'État où tout se fait à coup
 de décrets populaires n'est pas une démocratie, » {Politique,
@@ -428,6 +447,7 @@ sont pas tenus de respecter les contrats qu'ils passent avec les particuliers, d
 
 - Appliquée au domaine économique, elle cond uità
 des résultats absurdes; elle suppose une servitude
+nu universelle : défense aux producteurs d'innover
 sans la permission de la police, obligation pour les
 ‘ai 2 consommateurs de se contenter de ce que veulent
 0 bien leur offrir les corporations réglementées. Cette
@@ -442,6 +462,7 @@ que cela est insuffisant et qu'il faut faire dériver
 cette opposition des théories que la société moderne
 à et l'Église se font sur la science. Taine a soutenu
 4 cette opinion et il est nécessaire d'en dire quelques
+mots.
 Pendant très longtemps les représentants des
 idées libérales ont prétendu que le monde est verné par des principes; mais dans ces dernières
 5 années il s'est produit un grand changement dans
@@ -500,6 +521,7 @@ d'accumuler des hérésies dans ses publications sur
 l'archéologie chrétienne; ces attaques ne l'ont pas
 100 empêché de faire une œuvre utile et considérable,
 “12 qui ne comporte, en définitive, aucune conclusion
+théologique.
 (1) J'emprunte ce renseignement à une notice de l'abbé Duchesne,
 publiée dans le Bulletin de l'Institut catholique de Paris, juin 1892.
 
@@ -530,6 +552,7 @@ Taine croyait certaines, devaient être complétées pour tenir compte de l'obse
 40 théologiens ne sont-ils Leu Lis aire faire
 bon ménage à des théories bien opposées VAS
 Es apparence — comme celles de la liberté et de la
+grâce?
 Bien loin que les conflits de la science et de la foi
 : 4 augmentent d'intensité, il semble qu'ils aient été
 4 beaucoup plus graves autrefois qu'aujourd'hui: il
@@ -555,6 +578,7 @@ philosophie à l'usage des gens du monde; il devait
 donc désirer se concilier la faveur des directeurs
 
 des seuls établissements qui pouvaient accepter sa
+philosophie.
 
 L'explication de Taïine, en tout cas, ne pourrait
 s'appliquer qu'aux professionnels de la science; et
@@ -600,7 +624,7 @@ notre mémoire. Les hommes qui ont reçu l'enseignement primaire dans les école
 depuis la guerre ne peuvent parler d'histoire et de
 politique sans utiliser le vocabulaire extrêmement
 2°106 restreint qu'on leur a appris à manier, et ce voca_ bulaire est républicain et nationaliste. Ils sont
-(1) M. Buisson a s'en apercevoir quand les patriotes l'ont honni à
+(1) M. Buisson a pu s'en apercevoir quand les patriotes l'ont honni à
 - à cause de son rôle dans l'affaire Dreyfus. à
 (2) Sur la grande importance de la langue, lire le chapitre
 Nationalité dans les Paradoxes sociologiques de M. Max Nordau.
@@ -629,10 +653,10 @@ réactionnaires pour établir, avec leur aide, des
 à comprendre qu'il a commis une grande faute et
 qu'il s'est trop laissé aller à des considérations
 d'intérêt immédiat et matériel; c'est par son imprudence qu'il a créé une lutte de l'Église et de l'État.
-Quand il a que la République était bien assise,
+Quand il a vu que la République était bien assise,
 il a faussé compagnie aux monarchistes et a haute23
 114 ment proclamé son attachement a Constitution
-Les prêtres ont que l'enseignement laïque
+Les prêtres ont vu que l'enseignement laïque
 avait si fort attaché les nouvelles générations à la
 4 te formule républicaine qu'il était dangereux de ne
 31 pas reconnaître le fait accompli et ils ont pensé
@@ -667,7 +691,8 @@ abstraite: il faut, pour la déterminer, préciser le
 genre de questions que l'on prétend aborder; la
 nature est quelque chose d''essentiellement relatif.
 Il est bien clair que l'Église n'est pas une association comme tant de sociétés créées pour un but
-discussion qui a lieu à la Chambre française a
+philanthropique, éducateur, etc.
+discussion qui a eu lieu à la Chambre française a
 beaucoup servi à dissiper des sophismes répandus:
 les défenseurs les plus éclairés des congrégations
 n'ont pas craint de reconnaître que les ordres
@@ -700,6 +725,7 @@ LAN devenant beaucoup plus ardent, il était devenu
 beaucoup plus étranger à la philosophie qu'autrefois; la philosophie ne comporte pas de division de
 la société en classe pensante et en classes dégagées
 4 40 de la faculté de raisonner; la philosophie est toute
+liberté.
 L'art, la religion, la philosophie sont considérés
 ï par Hegel et par Marx comme étant des produits de
 l'esprit, à peu près complètement étrangers aux
@@ -712,14 +738,16 @@ indépendant de la police, voilà une des œuvres les
 plus importantes de la législation dans les démocraties modernes. Rien ne nous semble plus bouffon À
 que l'idée d'avoir un art officiel et cependant l'art a
 bien plus d'attaches avec l'économie que n'en a la
+philosophie.
 
 Les théoriciens ecclésiastiques soutiennent que
 l'Église devrait jouir, dans un pays démocratique,
 de la plus grande liberté, parce qu'elle est essentiellement une école de théologie et que la théologie
 est une scrte de philosophie. Ils revendiquent, en
 conséquence, pour leur corps, le droit à l'activité
+libre.
 L'Église est bien autre chose qu'une école de théologie; elle est aussi un corps de prêtres distribuant des sacrements sous certaines conditions qu'il
-détermine. Les sacrements ont été parfois assimilés » à des rites magiques; mais ce n'est qu'une assi-
+détermine. Les sacrements ont été parfois assimilés » à des rites magiques; mais ce n'est là qu'une assi-
 
 1 milation incomplète ou même fausse; l'expérience
 
@@ -758,6 +786,7 @@ aujourd'hui acquis à la science que le catholicisme
 est un phénomène qui n'a pas d'analogues dans le
 cours des siècles; dès lors il est impossible de le
 traiter suivant un droit commun, puisqu'il est
+unique.
 
 L'Église se présente sous un double aspect: école
 de théologie et corps de police religieuse: l'unité
@@ -768,13 +797,13 @@ Les fidèles lui obéissent parce que chez eux existe
 la ferme conviction qu'elle est une autorité unique,
 ayant le monopole des grâces divines en même
 temps qu'elle est la source de toute vérité. Que
-l'Église supprime son exclusivisme et son intolél rance, elle se dissoudre en sectes innombrables
+l'Église supprime son exclusivisme et son intolél rance, elle va se dissoudre en sectes innombrables
 à parmi les causes qui ont assuré son triomphe au
 ï quatrième siècle, les historiens mettent au premier
 rang son exclusivisme, qui donnait au christianisme
 une supériorité sur tous les cultes avec lesquels on
 pouvait le comparer. (1)
-À Plus l'Église a s'émanciper des apports que lui
+À Plus l'Église a pu s'émanciper des apports que lui
 avait laissés la société du Moyen-Age, plus elle s'est
 4 (1) Cf. Gasquet. Essai sur le culte et les mystères de Mithra,
 pages 104-105. — Il est à noter que durant les derniers siècles
@@ -793,6 +822,7 @@ l'Eglise par voie d'imitation; il n'aurait ici aucune
 144 raison d'être, puisqu'il est fondé sur une conception
 
 de la recherche du mieux par une voie tout opposée
+aux voies catholiques.
 Dre Il semble bien que l'Église soit destinée mainte5 nant à suivre ses destinées assez librement pour
 que des forces extérieures ne viennent plus agir
 sur sa constitution propre; elle est etrestera ponti-
@@ -803,7 +833,7 @@ FOR coexistence pourra durer. Il y a quelques années,
 le professeur Labriola a émis sur l'avenir du catho1 lcisme une opinion originale: « Ce que je vois très
 ASS clairement, dit-il, (2)c'est ceci: que le christianisme,
 “3 qui est en substance la religion des peuples les plus
-Fur (1) Le professeur Labriola s'étonne que la différenciation hiérarNA chique ait se produire en deux siècles /Socialisme et philosophie, À
+Fur (1) Le professeur Labriola s'étonne que la différenciation hiérarNA chique ait pu se produire en deux siècles /Socialisme et philosophie, À
 page 177). Le problème est, au contraire, de trouver les raisons qui
 ont relativementdissous la force pontificale dans les temps modernes
 jusqu'à la renaissance ultramontaine actuelle.
@@ -815,6 +845,7 @@ renonceront très probablement à toute explication
 transcendante des problèmes pratiques de la vie de
 tous les jours, parce que Primus orbe deos fecit
 timor! La formule est ancienne, mais sa valeur est
+éternelle. »
 Il est très regrettable que le professeur italien
 n'ait donné aucun argument à l'appui de ces aflirmations et, notamment, n'ait pas cru devoir explil quer en quoi sa croyance à la disparition des
 religions dépend du matérialisme historique; la
@@ -927,11 +958,13 @@ puisse être regardée comme] la citadelle de l'influence française dans le Lev
 discussion de la loi sur les congrégations, par neuf membres de
 Institut et divers professeurs, l'État était une personne se vant en présence
 d'une autre personne qui serait l'Église; mais la
+difficulté disparaît (au moins en grande partie)
 lorsqu'on examine de quels éléments multiples se
 
 compose l'Etat.
 ‘UE Les anciens philosophes, se plaçant à un point de
 vue très abstrait, réduisaient l'État à quelque chose
+d'infiniment simple : à! aurait dû être, d'après leurs
 définitions, l'expression de la volonté générale qui À
 fait des lois conformes à la raison et ils croyaient
 qu'il était réellement semblable à cette image; ils en faisaient un être possédant des qualités empruntées
@@ -976,7 +1009,7 @@ but de permettre l'accomplissement des volontés
 4 populaires que de créer des obstacles aux volontés
 “des partis, de manière à assurer une certaine continuité dans la législation. Le régime parlementaire
 3 est pratiquement parvenu, beaucoup mieux que
-n'auraient le faire toutes les constitutions les
+n'auraient pu le faire toutes les constitutions les
 (1) Sur la grande différence qui existe entre l'opinion d'un Parle- de
 es ment et la moyenne des opinions des citoyens, consulter: Kautsky,
 Parlementarisme et Socialisme, page 155 et page 173. — A l'heure
@@ -997,7 +1030,7 @@ une action modératrice. L'application de la loi est,
 une très grande liberté d'interprétation: rien ne
 serait plus absurde — dans un État qui aspire à
 créer l'ordre juridique — que de vouloir forcer les
-juges à suivre servilement les ordres du parti au
+or juges à suivre servilement les ordres du parti au
 pouvoiret à se conformer ainsi — comme ondit quelquefois — aux intentions du législateur. Pendant la
 Révolution on annexait aux lois des instructions
 , rédigées par la commission qui en avait arrêté le
@@ -1037,6 +1070,7 @@ assez voisines de celles des primitifs et dominées
 par des superstitions. Tandis que la classe des
 juristes représente ce qu'il y a de plus intellectuel À
 dans l'état pensant, la classe militaire représente ce
+qu'il y a de plus instinctif.
 On sait que les opinions dans lesquelles domine
 l'instinct, sur lesquelles la logique agit faiblement,
 sont celles qui présentent le plus de stabilité; aussi
@@ -1073,8 +1107,10 @@ parlementaires. Cette séparation est extrêmement
 nette en France; mais elle existe partout, d'une
 - manière plus ou moins complète; dans presque a
 toutes les monarchies constitutionnelles, le roise
+- à; ARR
 considère commeayant le droit d'exerceruneaction
 personnelle sur les affaires de la guerre et de la
+diplomatie.
 Si l'Église recherche, chez nous, avec tant d'obs- À
 12, tination, à s'attacher la classe militaire, ce n'est pas (3
 Seulement — comme on le lui a reproché souvent —
@@ -1086,10 +1122,11 @@ extérieure conforme aux intérêts catholiques. Ses efforts portent sur la mari
 à l'armée de terre, parce que la marine met continuel_ lement la force du pays en contact avec des adver__ saires du catholicisme.
 
 Depuis trente ans, cette alliance de l'Église et de
-la classe militaire a développer ses résultats en ES
+la classe militaire a pu développer ses résultats en ES
 toute liberté et produire une fièvre nationaliste;
 cette propagande n'était génée par personne etelle
 profitait de la préparation patriotique faite par les
+écoles primaires.
 
 Les prêtres forment dans la société une classe
 bien déterminée, qui présente peut-être un développement plus parfait qu'aucune autre classe;
@@ -1097,6 +1134,7 @@ nulle part on ne trouve une pareille unité de
 vues. Longtemps, en France, l'Église à vécu à
 l'ombre des partis conservateurs; maintenant elle
 cherche à s'émanciper de cette tutelle et il est souvent question de la formation d'un parti purement
+catholique.
 Quand il existe un parti catholique, ce n'est
 pas un parti comme les autres; alors que les éléments des partis sont généralement très mobiles,
 ici ils sont soudés en un bloc; le parti catholique ne
@@ -1219,6 +1257,7 @@ que dans une grande partie de l'Italie les catho_ liques respectent fort peu les
 4 pontificales et qu'ils votent; mais ils s'arrangent ne
 avec les candidats au mieux de leurs intérêts
 - locaux et ils évitent d'avoir des députés à eux.)
+En Allemagne il y a un parti catholique presque Ne
 pur; mais cela tient à ce que l'État moderne n'a
 … pas encore pris possession de l'Allemagne. Les
 4 mœurs du pays ne sont pas favorables à la
@@ -1263,6 +1302,7 @@ fortune et leur gestion ne pourra manquer dese
 partie notable des ressources accumulées par la
 4 piété des fidèles ne soit détournée de leur destination pieuse pour être affectée à la propagande
 politique. Il semble que la papauté ait tacitement
+ne. ; MORE
 accepté ce contrôle et compris qu'il y avait pour LE
 - elle un certain danger à laisser se développerun
 … état d'esprit trop militant dans le clergé français. “4
@@ -1288,6 +1328,7 @@ Ce que l'Église offre de plus tentant à ses clercs, c'est la domination; c'est
 pas assez mis en évidence. On s'étonne parfois de voir des prêtres anglicans venir au catholicisme, À
 en abandonnant de belles situations; mais existe: t-il un corps religieux où les plus hauts dignitaires,
 5 eux-mêmes, aient si peu de pouvoir réel que chez les anglicans? Un simple curé de village dans sa petite sphère, avec ses confréries et ses œuvres, un pouvoir plein de charmes pour ceux qui aiment
+le commandement. L'expérience de la politique et
 de l'Église montre qu'il y a peu de passions qui
 soient plus fortes que celle qui nous fait désirer le
 40 pouvoir sur nos semblables. (1)
@@ -1319,6 +1360,8 @@ pensée philosophique; en 1858, elle obtient contre 1 de
 
 Proudhon des poursuites pour des motifs les plus A.
 
+absurdes.
+
 La guerre d'Italie amena un grand changement ET
 
 dans les relations de l'Empire avec l'Église; mais le
@@ -1330,6 +1373,8 @@ gouvernement n'adopta pas une attitude nette
 
 - (2) Elle essaye d'empêcher les Juifs d'entrer à l'École normale;
 Michel Bréal eut quelque peine à être admis, en dépit de ses STARS
+
+examens.
 
 (3) On reprochait notamment à Proudhon d'avoir écrit que
 l'Église ne distingua pas le mariage et le concubinat (Œuvres PaUÉ
@@ -1358,10 +1403,11 @@ eurent la bonne fortune de trouver sur leur chemin
 l'affaire du Panama, qui leur permit de jeter la suspicion sur tout le parti gambettiste. Ce fut la
 
 revanche de la laïcisation; personne n'osait résister;
-l'antisémitisme était depuis quelques années
+l'antisémitisme était né depuis quelques années
 mais son succès avait été médiocre avant la fondaà tion de la Libre Parole (x); les cléricaux hésitaient,
 dans beaucoup de villes, à se mêler à ce mouvement
 qui leur paraissait dangereux à cause de ses allures
+démagogiques.
 Les discussions soulevées par les socialistes au
 Dans un livre publié en 1896, M. Chirac revendique ses
 droits à l'invention de l'antisémitisme: « Les colères avaient entassé?
@@ -1369,7 +1415,7 @@ la première charge à fond contre la juiverie que fut en 1876 ma
 Haute banque et les révolutions, sur ma collaboration à l'Antisémitique en 1882; ce précurseur de la Libre Parole, où avec ce pauvre
 Abel Fauverge, mort depuis à Sainte-Anne écrasé sous la persécution, j'avais mené le bon combat. » {Le Droit de vivre, page à
 52 où sujet des monopoles, des concessions scandaleuses
-et des profits capitalistes, ont toujours le défaut
+et des profits capitalistes, ont toujours eu le défaut
 d'avoir une allure trop abstraite pour être parfaitement comprises des masses; et on a la malheureuse
 habitude d'exposer les idées de Marx sous une
 forme si dure à entendre et si peu applicable que
@@ -1377,7 +1423,7 @@ l'enseignement socialiste est donné en pure perte. (x)
 Les démagogues ont toujours procédé d'une manière
 opposée; ils cherchent à dénoncer des hommes que
 l'on puisse charger de tous les vices d'un régime
-il n'y a pas de pauvre qui n'ait affaire à quelque
+il n'y a pas de pauvre qui n'ait eu affaire à quelque
 mauvais créancier dans sa vie et qui ne soit, par
 À suite, disposé à bien accueillir tout projet de loi qui
 frappera les prêteurs d'argent. Ce procédé a été
@@ -1395,6 +1441,7 @@ prétend même que le langage employé est inintelligible. /Le
 Congrès général du parti socialiste français, page 66)
 
 de comptes, pourraient permettre à l'Etat d'entreprendre de grandes choses sans qu'il en coutât
+rien aux contribuables.
 Je ne crois pas que l'antisémitisme soit un accident passager, une aberration due à l'influence
 perverse de quelques hommes; je crois qu'il durera
 tant que le socialisme n'aura pas vaincu bien nettement la démagogie, tant qu'il ne se sera pas attaché
@@ -1422,7 +1469,7 @@ de la laïcisation, parce que dans toute la France
 les Juifs avaient été d'ardents partisans des lois
 À scolaires. Cependant ils n'acceptèrent nettement
 l'appui des antisémites que le jour où ils virent le 5 #4
-À grand parti que M. Drumont avait tirer du
+À grand parti que M. Drumont avait su tirer du
 procès Dreyfus: il devint clair alors que les clé-
 23 ricaux et les conservateurs pourraient entraîner les
 esprits en faisant usage de l'argument patriotique. 0)
@@ -1453,12 +1500,12 @@ avec effroi que les Idées ne sont pas bien puissantes
 quand elles sont seules; et ils virent qu'il y avait
 des réformes à faire dans les institutions pour
 défendre le monde moderne contre l'Église.
-L'affaire Dreyfus n'aurait aboutir que si on
+L'affaire Dreyfus n'aurait pu aboutir que si on
 avait admis que l'armée fût soumise au libre
 contrôle des citoyens; or, cela paraissait inadmis-?
 sible aux militaires habitués à se considérer comme
 formant une classe isolée, faite pour la lutte contre
-1 le dehors et vivant en dehors du régime parlemen-
+1 le dehors et vivant en dehors du régime parlementaire; — cela paraissait extraordinaire à beaucoup
 4 d'hommes politiques qui avaient longtemps prêché à
 A le respect de l'armée. Les radicaux hésitaient
 ne beaucoup à prendre la défense d'un officier riche,
@@ -1511,7 +1558,7 @@ cette assemblée renfermait de dreyfusistes.
 On aurait donc tort de voir ici un épisode d'une
 lutte engagée par l'esprit de la Révolution contre
 l'Église, en vue de persécuter les catholiques; il y
-a seulement une mesure de revanche — assez
+a eu seulement une mesure de revanche — assez
 modeste d'ailleurs — venant après la plus formidable campagne que les cléricaux aient menée
 depuis les réactions qui suivirent 1848.
 : (1) En 1847, Marx croyait que la révolution éclaterait d'abord en
@@ -1519,6 +1566,7 @@ Allemagne /Manifeste communiste, page 73). Dans l'Allemagne en
 : 1848 (traduction Rémy, page 45), il dit que la révolution prussienne
 était certaine, et (page 63) que le caractère inattendu que prit le À
 mouvement parisien changea tout le cours des événements en
+Allemagne.
 
 L'Église ne se représente pas les choses de cette
 manière; elle se croit attaquée par une secte qui,
@@ -1587,6 +1635,7 @@ Il existe cependant une petite fraction anticléricale dans la presse; cette fra
 alliances anciennes et étroites avec le personnel
 enseignant, et elle réagit sur l'Université, de même
 que la presse cléricale réagit sur les collèges
+ecclésiastiques.
 Lorsqu''après la Révolution l'enseignement public
 fut réorganisé, on se proposa de former des
 jeunes gens cultivés; rien dans les programmes ou
@@ -1612,6 +1661,7 @@ neutralité serait pour elle l'abdication; ce qu'elle
 veut, comme je l'ai dit, c'est de former des militants qui lui soient dévoués. C'est pour atteindre
 cette fin qu'elle mène depuis trois quarts de siècle
 une si ardente campagne contre l'enseignement
+universitaire.
 Contre l'Église s'est constitué, sous l'influence de
 la presse anticléricale, un parti politico-scolastique,
 qui prétend représenter l'Université, ou plutôt la
@@ -1635,6 +1685,7 @@ s'ils n'avaient charge d'âmes, s'ils n'étaient destinés
 régénérée. Dans leur chaire ils se considèrent FAR
 ‘#1 comme étant des journalistes en disponibilité et ils \344
 4 se croient des militants chargés de défendre l'esprit a
+moderne.
 Les résultats obtenus par l'action de ce parti
 à politico-scolastique ne semblent pas être fort encou- ‘ji
 . rageants; une polémique très vive s'est engagée,:
@@ -1720,7 +1771,7 @@ avait bien raison quand, en 1855, (1) il signalait
 l'opportunité de créer, avec l'aide purement financière du Trésor public, des écoles soustraites à la
 fois aux influences de l'État et de l'Église. Je crois
 que cette opinion est une des plus importantes que
-l'on trouve dans ses écrits; nous voyons par qu'il
+l'on trouve dans ses écrits; nous voyons par là qu'il
 avait l'idée d'une organisation fédéraliste de l'en_ seignement: une pareille organisation est très peu!
 favorable à la dictature d'une classe pensante.
 Bernstein a montré (2) que dès 1871 Marx avait
@@ -1773,6 +1824,7 @@ de la division du travail.
 Il ne faut pas oublier que dans les pays modernes, les partis s'efforcent, de plus en plus, de dissimuler les intérêts matériels sous des aspects idéologiques. Les disputes d'ordre purement matériel
 qui se produisirent dans les républiques grecques
 et italiennes nous semblent aujourd'hui tout à fait
+méprisables ; chaque parti prétend maintenant
 défendre le Droit et la Vérité. Les anciennes factions démagogiques étaient fondées sur la simple
 division de la Cité en riches et en pauvres; elles
 amenèrent la ruine de tous les pays où elles se produisirent; jusqu'ici les États modernes ont marché,
@@ -1831,6 +1883,7 @@ Pour qu'on puisse agir efficacement contre le
 3 militarisme, il faut qu'il se présente des circonstances vraiment extraordinaires: l'affaire Dreyfus
 se trouvait dans ce cas; mais on ne trouve pas
 toujours deux circonstances pareilles dans un siècle. À
+Par suite de la rencontre de beaucoup de hasards,
 des hommes appartenant à toutes les classes de la
 société et à des partis très opposés s'étaient réunis
 4 en vue de poursuivre une œuvre qui pouvait produire de très grands résultats pratiques et démocratiques. Les socialistes qui ont cru que le dogme de
@@ -1854,7 +1907,7 @@ Vouloir attaquer le militarisme avec les seules
 4 forces du socialisme, c'est marcher à un échec certain
 et rendre le socialisme impopulaire. Dans l'affaire
 Dreyfus, il n'y avait aucune question d'ordre dico-économique en jeu; et par suite que venait
-4 faire le précepte de la lutte de classes? Quelques
+4 faire là le précepte de la lutte de classes? Quelques
 auteurs, mal informés des principes du socialisme
 1 moderne, ont trouvé ce bel argument que Dreyfus
 était riche et que les malheurs d'un riche ne devaient
@@ -1862,7 +1915,7 @@ pas intéresser les pauvres; et ils ajoutaient que
 beaucoup de pauvres diables étaient martyrisés
 3 dans les ateliers de travaux publics. Et après?
 
-L'argument aurait avoir quelque valeur s'il se fût
+L'argument aurait pu avoir quelque valeur s'il se fût
 agi de savoir quel degré de sympathie méritent
 les victimes des conseils de guerre; mais il ne
 s'agissait pas de cela, maïs de savoir quelles sontles
@@ -1882,12 +1935,13 @@ d'influence est la guerre contre les curés.
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 Nos Cahiers sont édités par des souscriptions men_ suelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 La rédaction ni sur l'administration: ces fonctions demeurent libres.
+Nous servons:
 
 des abonnements de souscription à cent francs;
 TER des abonnements ordinaires à vingt francs;
 “Ée et des abonnements de propagande à huit francs.
 
-à Il sans dire qu'il n'y a pas une seule différence
+à Il va sans dire qu'il n'y a pas une seule différence
 de service entre ces différents abonnements. Nous vou-
 
 Lons seulement que nos cahiers soient accessibles à tout
@@ -1897,10 +1951,18 @@ propagande est donc très sensiblement inférieur au prix -
 
 Le _de revient.
 Nousne consentons des abonnements de propagande que pour la France et pour la Belgique. - Nos cahiers étant très pauvres, nous ne servons plus
-— Nous envoyons éventuellement nos cahiers à qui nous
+- d'abonnements gratuits. —
+Nous envoyons éventuellement nos cahiers à qui nous
 … les demande. — Nous envoyons pour soixante centimes
 
+renseignements nécessaires.
+
 Nous acceptons que nos abonnés paient leur abonneE ment par mensualités de un ou deux francs.
+
+Pour savoir ce que sont les Cahiers de la Quinzaine,
+il suffit d'envoyer un mandat de trois francs cinquante
+rue de la Sorbonne, Paris. On recevra en spécimens
+six cahiers de la deuxième et de la troisième série.
 
 André Bourgeois, administrateur des cahiers,
 

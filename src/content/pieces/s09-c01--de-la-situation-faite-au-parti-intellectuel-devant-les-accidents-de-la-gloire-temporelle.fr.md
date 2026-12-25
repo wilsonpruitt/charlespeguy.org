@@ -6,7 +6,7 @@ title: De la situation faite au parti intellectuel devant les accidents de la gl
   temporelle
 author: charles-peguy
 isAvertissement: false
-wordCount: 43057
+wordCount: 35121
 ---
 de la situation faite
 
@@ -22,6 +22,7 @@ fi. 8, rue de la Sorbonne, au rez-de-chaussée
 +100 Nous avons publié dans nos éditions antérieures et te
 D. dans nos cinq premières séries, 1900-1904, un Si il
 ni grand nombre de documents, de textes formant dos- ie.
+siers, de renseignements et de commentaires; — un es
 14 si grand nombre de cahiers de lettres, — nouvelles, “5
 romdäns, drames, dialogues, poèmes et contes; — un
 - si grand nombre de cahiers d'histoire et de philo
@@ -71,6 +72,7 @@ tion, que l'initiation d'un jeune homme dans le grand Rit
 à “parti intellectuel moderne lui ouvre automatiquement.
 toutes les puissances de la domination temporelle
 cures, chaires, titres et décorations, prébendes laïques,
+rentes civiques, avancements, gouvernements d'État,
 dominations politiques parlementaires, honneur de
 Sauver, — aujourd'hui, — 5 “République, — et par
 dessus le tout ce que je vois qui est le plus prisé
@@ -126,6 +128,7 @@ font, et nous ne le saurons jamais. Ils n'ont besoin ni
 À ont que nous n'avons pas, que nous n'aurons jamais;
 Le ni de nos aversions et de nos découragements. Ils nous
 1 méprisent. Ils nous tiennent pour des sots. Ils ont bien.
+raison.
 Sur ces grandes vilenies, sur les turpitudes gouverne- à
 mentales, sur les hontes politiques, sur les roueries des
 combinaisons parlementaires, sur les fraudes électorales à
@@ -207,6 +210,7 @@ a du moins ces admirables petits métiers, tenus ettenants,, À
 comme de sales métiers. Il sait pertinemment que toute
 sa. vie on lui fera éreinter les yeux à corriger des copies
 et des compositions ou de la copie et des épreuves
+d'imprimerie
 Dans les honneurs obscurs de quelque légion.
 Mais il aime cela, cet homme. Il est si bête qu'il ne
 pense même pas à nommer cela probité, honnêteté,
@@ -219,11 +223,12 @@ manie de faire des catalogues et des index. Il ma
 24 besoin ni de nos classements, ni de nos encouragements, ni de nos conseils. Tout ce qu'il sait, cet ignorant, c'est qu'il y a des démarches que les autres font
 ; tout le temps et qu'il ne fera jamais, pas même une
 fois, pas même un seul quart d'heure. Parce que ce
-ï quart d'heure lui resterait sur l'estomac, lui serait im-
+ï quart d'heure lui resterait sur l'estomac, lui serait impossible à digérer.
 Tout ce qu'il sait aussi, tout ce qu'il sait enfin, car il
 1 voit de loin, et au loin, il voit jusqu'au bout, c'est que
 sa vie sera telle, toute entière, et que telle sera sa
 ! mort, qui est pour lui comme une sorte de fin de
+sa vie.
 "41; Car pour cette sorte de gens, de petites gens, elle
 
 n'est pas, elle me paraît pas beaucoup le commencement de leur éternité. A
@@ -243,6 +248,7 @@ véritable, qu'il y a des hommes qui ne trahiraient point
 car, — et dépendances, — et dont le cœur chancelle et
 ï qui feraient on ne sait pas bien quoi, et on se le demande
 avec inquiétude, pour être mis seulement dans un dernier chapitre, que l'auteur ferait, de l'histoire de
+Lanson.
 est heureux pour la solidité du régime que des
 À hommes comme Andler et Lanson soient de fermes 1)
 4 républicains. Qu'ils en soient les appuis les plus solides “4
@@ -311,8 +317,11 @@ ment de l'État, parmi ces âmes éminentes et singulièrement rares il se produ
 A même infiniment plus dangereux, puisqu'il tombe juste-
 : ment, comme par hasard, sur les quelques-uns qui A
 avaient échappé aux premiers, aux anciens communs
+ravages. De.
 Il se produit ainsi un nouveau, un dernier déchet, le “<CNR
 pire de tous.
+
+À Le EME
 
 Charles Péguy de,
 si Une âme un peu noble se méfie, d'elle-même, instne
@@ -331,6 +340,7 @@ atteint, qui entame justement les âmes élevées, d'ailleurs
 3 d'autant plus redoutable qu'elle ëst plus insinuante et
 À qu'elle se glisse à des âmes plus précieuses ayant ellemême revêtu les aspects presque d'une vertu, presque
 n. d'un devoir, presque d'une obligation métaphysique et
+À morale.
 à De bons esprits s'aperçoivent aisément, de naissance,
 ; de race, et sans qu'il soit besoin de les tirer par la
 4 manche, de ce que c'est qu'une domination temporelle,
@@ -354,7 +364,7 @@ monde moderne simplement une forme, et même assez
 ; de faire appel à moi-même, ce qui n'est pas convenable,
 . à mon propre témoignage. Mais tous nos abonnés ne
 sont peut-être pas éditeurs. Et quelques-uns certainement ne sont pas journalistes. Il faut avoir conduit
-depuis plus de dix ans, il faut avoir la charge et la “#1
+depuis plus de dix ans, il faut avoir eu la charge et la “#1
 responsabilité de conduire depuis au moins dix ans la À
 seule entreprise qui, sans aucunes ressources capita- Det
 listes, ait jamais été faite pour lutter contre les puissances d'argent dans l'ordre de l'édition, qui seule ait
@@ -449,7 +459,7 @@ installer une expérience, monter une expérience, réus-
 4. bouche, plissant un peu les lèvres) est aussi le premier,
 est aussi le seul qui ait méprisé à ce point la propre
 expérience, l'expérience proprement dite, cet accroissement incalculable et constant, qui est dela vie même, A
-; cette entrée perpétuelle de l'événement total dans l'événement de la vie propre. Nous reviendrons certai-
+; cette entrée perpétuelle de l'événement total dans l'événement de la vie propre. Nous reviendrons certainement.
 Je n'apporte donc mon témoignage que pour avoir la
 ‘ti conscience tranquille, et parce qu'il ne faut rien oublier.
 À J'ai Dieu merci non seulement un grand nombre de
@@ -465,7 +475,7 @@ ne: jamais depuis quinze minutes, et, dans les treize dixseptièmes des cas, dep
 RE) de seconde sans faire intervenir dans mes propos une
 ni certaine opposition que j'ai fait déjà un certain nombre #3
 “#c de fois intervenir par écrit dans ces cahiers mêmes. IL {4
-m'arrive par exemple d'opposer des mots comme intel-
+m'arrive par exemple d'opposer des mots comme intellectuel à industriel, scolaire à vivant, fonctionnaire à
 
 É tribuable, particulièrement universitaire à éditeur. On le
 sait de reste, je n'y insiste pas. Ce que tout le monde ne
@@ -481,9 +491,12 @@ espèce d'hébétude. J'admire, et ne peux point imiter, à a
 : ma grande honte, j'admire tous ces grands hommes,
 nos contemporains chez eux, qui ont un nombre indéfini
 4 d'écritures, et un nombre non moins indéfini de propos, a
+autres. Je n'ai qu'une écriture, on me l'a dit assez.
+n'ai aussi qu'un propos. Et ce qu'il y a de plus désa-
 gréable, c'est que le propos est tout le même que l'écriture. Je dis ce que j'écris. J'écris ce que je dis. Je disais
 . donc à l'instant que lorsqu'un de mes plusieurs amis
 universitaires veut bien venir me voir, et que nous
+commençons à causer, il ne se passe pas un nombre de
 minutes que j'ai déjà oublié, mais qui est mis quelque
 part Sur un écrit, sans que je radote et que je me mette a
 à sortir une certaine opposition, qui commence à être
@@ -524,9 +537,9 @@ entreprise industrielle privée, un homme qui n'est point à
 par une entreprise commerciale, — un homme dont la
 1 vie, même, n'en dépend pas, un homme enfin, pour dire
 
-à le mot, qui n'a pas à payer des traites à des quinze
+à le mot, qui n'a pas eu à payer des traites à des quinze
 (pl et à des fins de mois, — et où trouver de l'argent pour A
-ces traites? — un homme qui n'a point à établir un
+ces traites? — un homme qui n'a point eu à établir un
 LE budget et qui n'a point incessamment à recommencer,
 un homme qui n'a point entièrement un budget de droit
 Ù commun, un budget privé, un budget particulier, entiè- où
@@ -591,7 +604,7 @@ eux, qui ne s'étend à nuls autres, qui s'étend à tous les
 ; patrons et ouvriers, qui ne s'étend à aucun de ceux qui
 ne sont ni patrons ni ouvriers.
 Cette misère ne sévit qu'en dehors des guichets de Ne
-PÉtat. Un homme qui n'a point passé par ne sait pas,;
+PÉtat. Un homme qui n'a point passé par là ne sait pas,;
 ne peut pas dire qu'il sait ce que c'est d'être misérable,
 et ce que c'est d'être tenté. "1010
 De Un homme assez avantageusement connu comme à
@@ -640,7 +653,7 @@ Y discriminante. Nous avons le guichet discriminant. y +3
 “2 devant. Celui qui est, assis, derrière, et ceux qui sont “4
 4 debout devant, ceux qui défilent, devant, comme à la
 
-parade, en on ne sait quelle grotesque parade de servitude librement consentie. est la grande, la vraie
+parade, en on ne sait quelle grotesque parade de servitude librement consentie. Là est la grande, la vraie
 A séparation du peuple de France. Et c'est pour cela que
 les grands débats politiques de ces dernières années et
 de cette présente ne parviennent point à me passionner.
@@ -671,8 +684,8 @@ venir. Bureaucrates, tous, et ayant du monde et de +010
 
 É la vie, notamment de la vie politique et sociale, une "140
 ni représentation de bureaucrates. Bureaucrates tous, ni
-mêmeet surtout celui qui est un orateur, même et aussi:
-. celui qui‘est un journaliste. Bureaucrate Jaurès, bureaucrate Clemenceau, — c'est pour cela que leurs duels ‘#4
+mêmeet surtout celui qui est un orateur, même et aussi: eu .
+celui qui‘est un journaliste. Bureaucrate Jaurès, bureaucrate Clemenceau, — c'est pour cela que leurs duels ‘#4
 oratoires sont purement fictifs, — et ne parviennent
 3 point à m'émouvoir et que c'est à peine si je les suis:
 NE je sens trop le battage, l'entente secrète, que ce sont
@@ -722,6 +735,8 @@ organique intérieure. On sait sa mort, on ne la croit pas,
 ou on n'y croit pas. C'est je crois l'un des mots les plus
 A profonds que l'on ait prononcé depuis qu'il y a la mort.
 
+Etil y a longtemps qu'il y a la mort. C'est un mot si
+
 profond, et qui atteint si profondément aux plus pro-
 
 4 fondes et plus essentielles sources sentimentales qu'il
@@ -736,6 +751,7 @@ Le aucune idée organique; il est vrai surtout de la misère,
 comme je crois l'avoir indiqué dans un très ancien
 74 cahier de Jean Coste, très exactement ce que dit la
 formule très rare de l'Antigone grecque: une mort
+vivante.
 L. Celui qui n'a pas été tenté, dans la misère, ne sait
 - pas ce que c'est que la misère et que la tentation, et
 à par suite il ne sait pas ce que c'est que la probité, ce
@@ -743,6 +759,7 @@ que c'est que d'être honnête. Ou pour parler tout à fait
 …._ exactement et nous en tenir en toute rigueur au mot
 3 que nous avons rapporté, il peut le savoir, mais il ne
 . fait que de le savoir: il ne le croit pas et il n'y croit
+pas.
 Je ne m'attarderai pas à revenir sur ce que j'ai dit de la À
 à misère dans un très ancien cahier. Je m'attarderai encore
 moins à traiter de la probité, à en parler seulement. Les
@@ -751,7 +768,7 @@ nuér, pour courir leurs carrières. Ce que je voulais noter à
 seulement aujourd'hui, et c'est pour cela que je faisais
 . appel à mon propre témoignage, à ma propre expé-
 
-LE à rience, faute d'autre, c'est qu'il y a trois degrés dans la
+LE à rience, faute d'autre, c'est qu'il y a trois degrés dans la nu
 tentation de la puissance. FTP
 : A Le premier degré est la tentation de la puissance tem-
 4 porelle. C'est un degré d'une tentation si basse que nous
@@ -772,6 +789,7 @@ pouvons travailler que l'oral. faut se réduire et.nous Nc:
 ! 2 tion de la puissance temporelle, qui même la subit de
 quelque manière, qui même y pense, n'est même pas
 Le admissible. Il est refusé d'abord. Celui qui succombe à
+tentation de ce qu'il y a de socialement temporel dans, ‘A
 les puissances intellectuelles, qui même la subit
 . quelque manière, qui même y pense, n'est non plus
 ai même pas admissible. Il est aussi refusé d'abord. Celui
@@ -779,10 +797,11 @@ ai même pas admissible. Il est aussi refusé d'abord. Celui
 14 subit de quelque manière, qui même y pense, il serait
 bien admissible, Mais il est malheureusement refusé, il (30
 ; Le échone à l'oral, il n'est malheureusement pas sur la liste re:
+définitive.
 
 Telles sont sensiblement les relations, les superposi-
 13 tions et imbrications de ces trois degrés.
-Un deuxième degré est la tentation, intermédiaire et
+Un deuxième degré est la tentation, intermédiaire et 1e
 transitoire, composite, mêlée de l'un et de l'autre
 ni porel dans les puissances intellectuelles: chaires, examens, concours, places et décorations. Et argent et na,
 considération là-dedans. Cette tentation est encore plus Se:
@@ -919,7 +938,7 @@ qu'iciincontestablement notre ennemi c'est notre maître,
 ce sont ceux qui font de la politique dans l'impolitique,
 A dans ce qui devait demeurer impolitique; du parlementaire dans l'imparlementaire, dans ce qui devait de- Le
 meurer imparlementaire; généralement du temporel an
-dans l'intemporel, dans ce qui devait demeurer intemporel. Parce qu'alors et on ne se méfie pas. Ceux qui
+dans l'intemporel, dans ce qui devait demeurer intemporel. Parce qu'alors et là on ne se méfie pas. Ceux qui
 sont infiniment dangereux, ce sont ceux qui sont tyranniques, ce sont ceux qui par des moyens temporels dans
 … des situations intellectuelles veulent introduire, veulent
 établir un gouvernement (absolu, tyrannique) des esprits, "40
@@ -927,7 +946,7 @@ sont infiniment dangereux, ce sont ceux qui sont tyranniques, ce sont ceux qui p
 37 monde moderne.
 
 mener les esprits à la baguette, faire des écoles et des
-sectes qui soient comme des régiments prussiens, ce
+4e sectes qui soient comme des régiments prussiens, ce
 sont ces hommes, ces professeurs qui se conduisent
 3% dans leurs chaires comme des préfets, de Combes où:
 24 de Clemenceau, qui introduisent, qui ont introduit en
@@ -954,7 +973,7 @@ ne supporterons pas, où nous ne supporterons jamais À
 Charles Cinq Langlois, pour ne citer que ces deux historiens, pour ne citer que des historiens. Car les socio À
 logues, il faudrait tous les citer. LIN
 C'est qu'est le danger, la tyrannie insupportable;
-6 c'est qu'est le danger, l'inendurable audace de la
+6 c'est là qu'est le danger, l'inendurable audace de la
 5 tyrannie; la menace qüe nul ne supportera; c'est là,
 
 c'est alors que se produit cette espèce de contamination, cette sorte d'intoxication, cette quelque simonie à
@@ -979,7 +998,8 @@ avec le ministère de l'Intérieur et la Sorbonne avec la
 Le troisième degré de la tentation, particulièrement
 dangereux, est le degré de la tentation de la gloire.
 ) parce qu'elle s'attaque à des âmes nobles, inconsidé- ni
-: Une révolution capitale s'est accomplie, dans l'histoire +44
+rées. :
+Une révolution capitale s'est accomplie, dans l'histoire +44
 sociale des arts et des lettres, avec l'avènement des
 … temps modernes. On oublie trop que le monde moderne,
 sous une autre face est le monde bourgeois, le monde à
@@ -1030,6 +1050,7 @@ quand on était mal averti, contrairement à ce qu'espé-
 monde ou la plupart de ces démolisseurs et les promo:
 teurs et les introducteurs du monde moderne, tout est ne
 allé aux seules puissances de force qui fussent demeu- REA.
+rées, aux puissances d'argent.
 Dans les anciens mondes, sous les anciens régimes,:
 d'autres puissances de force balançaient à la fois et
 cette puissance de force qu'est l'argent et les puissances
@@ -1049,7 +1070,7 @@ rie, et sur tout puissances de la race, alors les plus fortes
 dynastiques, dynasties des rois, dynasties des grands,
 dynasties des gueux, toutes également dynastiques,
 h. tout le monde alors était dynastes, une infinité de belles ce:
-et fortes puissances de force, à la limite toutes temporelles et de indéfiniment dégradées en puissances
+et fortes puissances de force, à la limite toutes temporelles et de là indéfiniment dégradées en puissances
 - qui devenaient en une indéfinité de graduations spiri- BA:
 tualisées, une indéfinité de puissances de force ou de Au:
 demi-force à la fois luttaient ou pactisaient et se comattaient entre elles, et ainsi doublement se balançaient,
@@ -1127,7 +1148,7 @@ nombre elles pouvaient tout de même s'organiser. Elles
 A. devaient même s'organiser, et vivre. Elles y étaient
 tenues. Vivant parmi et contre ou avec des organismes
 vivants, non seulement elles pouvaient s'organiser,
-Ni mais elles étaient par même comme invitées à l'orga-
+Ni mais elles étaient par là même comme invitées à l'orga-
 à nisation. Elles étaient inclinées à la vie. Un organisme à
 ami les pouvait inviter à l'organisation, les conduire à
 He:. la vie. Un organisme ennemi invite et conduit aussià
@@ -1170,6 +1191,8 @@ même de la liberté, quand on ne l'a pas soi-même, et
 À qu'un fatras vivant vaut mieux qu'un ordre mort.
 
 Avec un fatras, avec un désordre vivant, il y a
+
+toujours de la ressource, et de l'espoir. Il n'y a plus
 
 aucun espoir avec un ordre mort.
 Dans tous les anciens mondes, sous tous les anciens il
@@ -1279,6 +1302,7 @@ Le mêmes l'avaient docilement, pieusement reçu des mains À
 10 de notre grand-maître M. Ferdinand Buisson. M. Ferdine nand Buisson n'était point, alors, le grand-maître de
 l'Université. C'étaient les ministres qui étaient les
 1 grands-maîtres de l'Université. Directeur de l'enseignement primaire pendant on ne sait combien d'années, et
+as à PAPA
 
 lui-même ne le sait plus, M. Ferdinand Buisson était, ce ne
 qui est autrement capital, en France, le grand-maîtré
@@ -1306,12 +1330,14 @@ l'on avait demandées au règne de Louis XV, quelques
 racontars empruntés au règne de Louis XVI; et pour 4 à
 qu'il ne fût point dit que l'on n'était pas remonté assez
 haut, assez aux sources, quelques ragots venus, descendus jusque du règne de Louis XIV. Peut-être même
-le régime de Louis était-il mis à contribution. Mais
+le régime de Louis XI était-il mis à contribution. Mais
 ; je ne sais pourquoi, on se gardait comme du feu de LT.
 mettre à contribution le régime et le règne de Louis
 (il n'y avait pourtant qu'une toute petite interversion
 1 graphique à faire, le à changer de place, à mettre
 avant le au lieu d'après) Joinville, Guillaume de
+
+et le confesseur de la reine Marguerite.
 
 fallait aller, décidément, et ne s'arrêter point avant les ta
 
@@ -1328,20 +1354,21 @@ Mat incontestables. Elle suppose en outre, elle admet et
 elle aime un vêtement scientifique. C'est un vêtement
 1 4 tout fait, aujourd'hui, et c'est ce qui coûte aujourd'hui
 A le moins cher. Qui n'a point aujourd'hui son (petit) vête- CMS.
+ment scientifique. Quelle idée, quelle hypothèse, quel
 système. Un système aurait l'air d'aller, de marcher
-(13 tout dans le monde s'il n'avait point passé son petit
+(13 tout nu dans le monde s'il n'avait point passé son petit
 ‘#0 vêtement scientifique. On l'enfermerait certainement
 comme fou. Et on le doucherait. Il fallait trouver à À
 cette opération un vêtement scientifique. Taïne était là.
 Taine ancien régime. Taine devint ainsi le fournisseur,
 __attitré, mais Le fournisseur de confections, toutes faites, À
 é 1 toujours un peu raides, et qui font des plis, justement
-Re. où il ne faudrait pas, où se voit bien, qui froncent,
+Re. où il ne faudrait pas, où ça se voit bien, qui froncent,
 qui plissent, qui bâillent, l'Aristide Boucicaut de ce Bon
 Marché (exceptionnel), (un un peu moinsigrand peut-être
 . Aristide Boucicaut, parce que le mouvement des sy- À
 . stèmes sera toujours moins grand que le mouvement des
-étoffes, heureusement, et de tout ce que l'autre a imaginé et réalisé de vendre ensemble, et que l'autre a
+étoffes, heureusement, et de tout ce que l'autre a imaginé et réalisé de vendre ensemble, et que l'autre a eu
 de bien autres chefs de rayon, mais un au moins aussi À
 De grand Bon Marché, un peut-être encore plus grand Bon
 Marché, car s'il fait beaucoup moins d'affaires à Paris,
@@ -1447,7 +1474,8 @@ bonne, cette excellente méthode intérieure et person-
 apparemment contraire (au fond c'est la même) méthode, si connue, devenue classique, par laquelle,
 À qui consiste à ce qu'un parti (politique, national,
 
-religieux, intellectuel, un parti de toute sorte) prenne, )
+religieux, intellectuel, un parti de toute sorte) prenne,
+1e ramasse un nom et s'en habille et s'en loue et )
 s'en flatte, un nom qui lui avait été jeté comme dans la
 
 4 boue de la bataille par le mépris de l'ennemi, le pro-
@@ -1459,6 +1487,7 @@ avons nous-mêmes bel et bien pris ce nom de dreyfu-
 16 sards. Sans être hollandais. Maïs je me trompe. C'est au )
 ne moins aussi loin que la Hollande, à présent. Ces deux
 méthodes de nommer, ou plutôt ces deux parties com- à
+plémentaires, apparemment contraires,
 À adverses, de la même méthode, ces deux faces de la:
 même méthode, au fond aussi intérieures et personnelles
 l'une que l'autre, cette méthode intérieure et personnelle
@@ -1478,13 +1507,14 @@ temps très déterminé, avec un commencement (une
 époque) et une période, ayant un commencement, une
 époque et une période, un temps très déterminé dont:
 nous connaissons très bien, dont très nettement je vois
-le commencement, dont nous avons le commencement, dont nous voyons peut-être en ce moment-ci:
+le commencement, dont nous avons vu
+le commencement, dont nous voyons peut-être en ce moment-ci:
 même le milieu, (mais est-ce au juste le commencement -
 du milieu, ou le milieu du milieu, ou la fin‘du milieu,
 et le commencement de sa décadence temporelle, voilà
 ce que nous ne Savons pas) dont assurément le monde
 verra la fin, dont sans aucun doute le monde et l'humanité verra successivement le commencement, le milieu, à
-la fin de la fin (il en a bien d'autres) si nous n'avons
+la fin de la fin (il en a vu bien d'autres) si nous n'avons
 pas, nous, quand même nous n'aurions pas ce bonheur,
 nous-mêmes, que nous n'avons peut-être encore pas
 
@@ -1497,7 +1527,7 @@ est daté, enregistré, paraphé. Moderne pourrait se
 mettre sur un timbre à date, sur un dateur automatique. Moderne est connu. Moderne est déterminé.
 … Moderne ne bouge plus. Moderne est une période,
 … parfaitement déterminée. Moderne a (eu) un commenune fin. Moderne a des limites, il a des frontières indé
-plaçables. Il en a heureusement, et qui sont indé-
+plaçables. Il en a eu heureusement, et qui sont indé-
 ; plaçables, heureusement, dans le passé. Il en aura,;
 - heureusement, et qui, une fois obtenues, seront ainsi
 aussi devenues à leur tour indéplaçables, heureuse-
@@ -1582,9 +1612,11 @@ a jamais, pour qu'il se fatigue, et pour qu'il s'arrêté, de
 n'en voit pas la fin. Une majorité se grossit par cela?
 seul qu'elle dure. Du moment que l'on s'est mis, et que
 À (4 l'on reste, sous la loi de pure majorité, plus dure,;
-plus c'est solide, et plus c'est gros. Plus va, plus c'est
-la même chose, et plus c'est la même chose, plus va.
+plus c'est solide, et plus c'est gros. Plus ça va, plus c'est
+la même chose, et plus c'est la même chose, plus ça va.
 Plus il y a de générations qui ont pris un certain chemin,
+
+ne plus il y en a de suivantes qui le prennent. Les généra-
 
 ï tions majoritaires, groupées, massées, compactes, qui:
 SUR s'accroissent d'une chaque année, font un gouvernement
@@ -1596,8 +1628,9 @@ faire à son image et à sa ressemblance, majoritaires di.
 comme lui et de la même majorité, c'est, c'est le cas de
 le dire, un cercle vicieux, et automatiquement, mécani- (il
 quement, non seulement il n'y a pas de raison pour que
-sortes, ou plutôt il y en a une totale, largement sufise Sante, pour qu'en effet ne puisse pas et que
-ne cesse pas de croître et d'embellir. On n'a pas (EEE
+cela cesse, mais il y en a beaucoup, il y en a de toutes
+sortes, ou plutôt il y en a une totale, largement sufise Sante, pour qu'en effet ça ne puisse pas et que
+ça ne cesse pas de croître et d'embellir. On n'a pas (EEE
 mesuré encore, il s'en faut, tout l'effet de cette croyance.
 On a noté, un peu dans tous les journaux, on a fait
 remarquer, au moment des dernières élections législa- RU:
@@ -1607,11 +1640,12 @@ sur les résultats des élections auxquelles nous devons
 la belle Chambre que nous avons. C'était une remarque
 fort juste. Mais l'on n'a pas fini d'en voir ces réper- a
 Ces répercussions sont sans fin. Mécaniquement, automatiquement, extérieurement elles sont sans fin. Pour “1
-qué cela casse, il faut que casse en dedans, comme
+qué cela casse, il faut que ça casse en dedans, comme
 cela paraît bien en train de commencer à se produire,: Le.
 il faut que les répercussions automatiques, mécaniques, (8
 extérieures, soient interrompues par l'effet soudain de
-. Une opération de cet ordre réussit toujours. Et elle
+quelque cassure intérieure. .
+Une opération de cet ordre réussit toujours. Et elle
 est sans aucun danger. Au moins pour l'opérateur,
 Comment ces pauvres petits garçons s'apercevraient-ils +0
 
@@ -1632,6 +1666,7 @@ et sans aucun enseignement puisse avoir l'idée de recou-
 4 suivant la filière, des élèves de nos enseignements
 
 : 50 secondaires ou de nos enseignements supérieurs. De
+l'un et de l'autre, ou de l'un ou de l'autre. Heureuse-
 
 24 ment, — heureusement pour la tranquillité du gouverneir ment du parti intellectuel, — ce n'est pas pour les
 timides tentatives de cultures de l'enseignement secon10 daire, c'est encore moins pour les dangereuses quoique
@@ -1664,7 +1699,7 @@ pornographies de la culotte rouge, et autres. C'est pour
 qu'à vingt-et-un ans accomplis, et même avant, souvent
 avant, avec presque autant de zèle, ils puissent lire en
 
-connaissance de lettres les pornographies des pro-
+connaissance de lettres les pornographies des programmes électoraux.
 
 à Et couvrant le tout, fournissant le tout, pour les crimes, Des
 
@@ -1703,7 +1738,7 @@ temporels et organismes de toutes sortes, organismes
 D. nismes, les puissances d'esprit étaient contraintes aussi
 Me d'être organisées, vivantes, d'être organismes. Quand
 08 même elles ne l'eussent pas voulu, naturellement, quand à
-10 même elles n'en eussent pas l'essence, la vie, le génie
+10 même elles n'en eussent pas eu l'essence, la vie, le génie
 “1 intérieur, la nature, qu'elles avaient. Elles y étaient
 Ni contraintes. Autrement elles étaient peu à peu, elles
 “110 étaient enfin finalement éliminées, comme une substance
@@ -1719,7 +1754,7 @@ qu'un organisme ami pour aimer et soutenir.
 C'est depuis ce temps, et c'est pour cette raison, entre
 beaucoup d'autres, mais c'est beaucoup pour cette raiD). son que l'enseignement secondaire, et, naturellement,
 encore plus l'enseignement supériéur sont devenus à ce
-22 point suspects à la démocratie, et qu'on les a tant maltraités, et que l'on a fait tout ce que l'on a pour les.
+22 point suspects à la démocratie, et qu'on les a tant maltraités, et que l'on a fait tout ce que l'on a pu pour les.
 M. démolir, sans toujours en avoir l'air. Il y a tant de
 ne moyens, doucereux ou aïgres, sournois ou violents, de
 Hi. démolir un enseignement qui à cessé de plaire, un
@@ -1741,9 +1776,9 @@ grammes et des chaires, beaucoup de remaniements, il
 un remaniement incessant, le choix scandaleux de
 certains candidats pour titulaires, une préférence mar- ‘Le
 
-dats politiciens sur les candidats simplement universi-
+dats politiciens sur les candidats simplement universitaires simplement intellectuels, simplement travailleurs, !
 
-! il y a cent moyens pour un État, tous également sûrs, “4
+il y a cent moyens pour un État, tous également sûrs, “4
 
 de déshonorer sûrement, de déprécier un enseignement Re:
 
@@ -1760,7 +1795,7 @@ culture chrétienne (et ce qui ne se passera peut-être pas
 
 È tout à fait de même), qui étaient, à des titres fort difféne. rents, les deux seuls morceaux d'humanité que l'on
 avait, l'un essentiellement éternel, mais l'autre si respectable, en tant de sens, que l'on pouvait espérer que
-ce respect au moins, à défaut d'une puissance et même
+va ce respect au moins, à défaut d'une puissance et même
 a d'une résidence temporelle présente, le ferait au moins -
 he. comme temporellement éternel, et peut-être plus.
 D'autant plus et d'autant mieux que si l'opération est
@@ -1769,6 +1804,7 @@ maintenir une certaine armature, extérieure, certains
 As échafauds, certains aspects, certains drapeaux et déco-.
 ni: rations, certains décors, titres et vêtements qui donnent
 : d'autant plus facilement le change que tout le monde,
+au fond, ne demande qu'à le recevoir, le change.
 D. peuple grossier ne demande qu'à ne pas voir, clair, et à
 ne s'occuper de rien. Et qu'on lui fiche la paix. Les
 Nu. intéressés ne donnent que trop souvent le spectacle de
@@ -1810,6 +1846,8 @@ femme de l'État français, ménage uni, parce que les HN:
 malheureusement pas sous le régime de la séparation
 
 1 de biens et encore moins, si possible, de la séparation
+
+de corps.
 
 Mise au service de l'État, qui est devenu tout puissant
 
@@ -1856,7 +1894,7 @@ même singulier comme ce pays, qui manque de progé-
 
 4 niture, absolument parlant, ne manque jamais de pro-
 
-( géniture de créatures politiques. Il y a un phénomène
+( géniture de créatures politiques. Il y a là un phénomène
 
 très singulier. Voir Démographie. Et même démographie
 
@@ -1881,7 +1919,7 @@ pour l'État moderne, ce n'est que de son utilité. Avilir
 est de son instinct.
 Avilir est de son instinct, le plus profond. Quand il
 avilit, quoi que ce soit, très profondément mais très #1:
-sûrement il se sent bien dans la voie de sa desti-
+sûrement il se sent bien dans la voie de sa destination.
 11 faudrait donc plutôt dire que c'est encore plutôt ‘il
 pour avilir l'enseignement que l'État case ses créatures.
 qu'il ne faut dire que c'est pour caser ses créatures ou,
@@ -1918,6 +1956,7 @@ avilit. C'est sa spécialité. Je dirais presque que c'est;
 son métier, s'il ne fallait point respecter au-dessus de
 tout ce beau nom de métier. Quand le monde moderne
 avilit, mettons que c'est alors qu'il travaille de sa
+partie.
 Le monde moderne avilit. Il avilit la cité; il avilit
 l'homme. Il avilit l'amour; il avilit la femme. Il avilit la à
 
@@ -1971,11 +2010,12 @@ Il souriait tristement, et les lèvres marquaient une
 appuyé d'un sourire d'entente aux trois quarts triste ce à à
 mot de réactionnaire, et l'avait souligné d'un coup LOU
 °2488 d'œil, parce qu'il entendait aussi bien et même mieux Le
-que vous, chers lecteurs et abonnés, ce que il 4 à
+que vous, chers lecteurs et abonnés, ce que là il 4 à
 ne entendait par ce mot de réactionnaire. Et ce mot de …
 réjouir, dit par lui, avait un sens particulièrement à
 à Les détails suivirent, lamentables. Non, en effet, jene
 pee savais pas ce qu'ils avaient fait de l'enterrement de
+Berthelot. Quelques indications seulement,
 pour qui entendait, et que le spectateur avait honte à
 4 rapporter, que l'interlocuteur avait honte à dire.
 inavouable de loqueteux, lugubres, mais non pas au
@@ -1997,6 +2037,7 @@ apothéose personnelle, fabriquée comme une apothéose Re.
 du monde moderne en la personne et sur le corps de
 . l'un de ses représentants les plus éminents (car ils sont ne
 poursuivis dans leurs imitations par l'idée du corps et
+de la présence réelle, au moins, à défaut d'un autre, à
 défaut de l'autre, de la présence au moins de ce misérable corps charnel, mortel, déjà mort, périssable), dans #8
 toute cette cérémonie apothéotique il n'y eut pas un
 geste qui ne fût une offense au respectable respect. On
@@ -2026,7 +2067,7 @@ terrement de Berthelot. Voilà ce que l'on m'a dit de
 0 plusieurs parts qu'ils avaient fait à l'intérieur. On me
 :20 l'a dit: je n'y étais pas. Il n'y avait pas de service de
 1 contremarques, et je ne suis pas dans la Républiqueun
-É assez gros seigneur pour avoir des billets.
+É assez gros seigneur pour avoir eu des billets.
 
 On n'accusera point le monde et la foule moderne de
 4 respecter le respect; c'est une faiblesse qui lui est incon- il
@@ -2036,6 +2077,7 @@ Je sais que la musique tient de plus en plus de place.
 À ne Non seulement dans les cérémonies, officielles, mais dans
 0 le tissu même de la vie moderne. Il resterait seulement
 à départir ce qu'il y a de sincérité dans cet amour
+soudain de la musique, et ce qu'il y y a au contraire de
 ne: snobisme. Ou, comme on disait quand on parlait fran-
 
 38 3 çais, d'engouement. Je voudrais faire observer seulement
@@ -2044,7 +2086,7 @@ pour les cérémonies, officielles, des enterrements gou-
 
 7 vernementaux, il y a un abus qui vient d'une insincérité
 : propre, d'un malentendu plus ou moins conscient, plus
-4 ou moins volontaire. Qu'il y a une duplicité, l'exploitation d'un double entendu. Cette très bonne musique
+4 ou moins volontaire. Qu'il y a là une duplicité, l'exploitation d'un double entendu. Cette très bonne musique
 4 en effet que l'on nous fait faire dans les cérémonies
 58 funèbres par de très bons musiciens, ou bien elleest
 128 mauvaise, et alors elle est proprement moderne, et
@@ -2059,7 +2101,7 @@ exactement religieuse. De la musique de génie créée et
 mise au monde par un certain nombre de très bons De
 chrétiens dont Rolland vous dirait les noms successifs (51
 autant que vous en voudrez.
-Il y a un véritable abus, parfaitement caractérisé, le.
+Il y a là un véritable abus, parfaitement caractérisé, le.
 une véritable duplicité, enfin tout ce que notre maître
 M. Maurice Bouchor, quand il était ivre, — ivre de mu- 5%
 sique, certes, c'est la seule ivresse qu'on lui ait jamais nn.
@@ -2073,6 +2115,7 @@ supplémentaire, mais, tout le monde le sent bien, pour ES
 en faire le cœur même et la substance de la cérémonie.
 : Pour être tout ce qui compte dans la cérémonie.
 È après (ou avant), le lendemain (ou la veille), on rencontre des gens qui vous disent: J'ai été (ou j'irai) à tel Re.
+À, enterrement (ou à tel mariage); on y a fait (ou on y fera) 4210
 de la bien belle musique. Je ne sais pas comment cela à
 se fait, je n'ai peut-être pas l'âme assez moderne, mais
 je suis choqué par de tels propos. Il me semble qu'au-!
@@ -2081,6 +2124,7 @@ trefois un mariage, un enterrement, valaient en eux-
 n'étaient pas seulement un prétexte. Un thé.
 : Et ce n'est pas parce que je ne suis pas musicien que 4 «
 je suis froissé. Au contraire. Si j'étais musicien je serais;
+ni : froissé en outre et au contraire de la part de la musique.
 
 à Si l'on voulait faire le procès du monde moderne, —
 
@@ -2111,6 +2155,7 @@ Tes de tous ces mondes anciens dont il passe en même
 En temps tout son temps à dire que tous ces mondes-là,
 a que tous ces mondes précisément étaient des mondes
 à stupides, des mondes foutues bêtes, et les derniers des
+mondes imbéciles.
 
 Méthode: celui qui ne pourrait pas résister à la ten-
 
@@ -2157,7 +2202,7 @@ lui-même. IL croit, il affecte plus ou moins sincèrement
 14 quelque chose qui dépasse, dans sa pensée, qu'il aït à
 organiser quoi que ce soit dont il aït plus ou moins
 vaguement l'impression, si peu que ce soit, qu'il faut
-que dépasse, de quelque manière, vite alors, avec un
+que ça dépasse, de quelque manière, vite alors, avec un
 —._ toupet lui-même incalculable, avec un aplomb invrai-
 —…._ semblable il chausse les vieilles bottes, il coiffe les
 vieux chapeaux. On se coiffe les pieds, disait un personbr. nage du premier Victor Hugo, qui était je pense notre
@@ -2168,6 +2213,7 @@ a même des casques les plus antiques. Et il chausse des
 
 5% bottes, militaires et autres, qui sont plus vieilles que
 De les plus vieilles et les plus authentiques bottes de sept
+lieues.
 
 Il chevauche les vieux chevaux avec une impudence a
 +4 tranquille, un sans-gêne, avec une assiette, une incon-
@@ -2175,9 +2221,9 @@ Il chevauche les vieux chevaux avec une impudence a
 54 emprunt perpétuel, ce sans-gêne et cette usurpation, ce
 13% détournement dessus dit se voit surtout, s'aperçoit, lui-
 : 188 même, aux cérémonies, officielles. Et en effet c'est en,
-“4 ‘un certain sens qu'il doit s'apercevoir le plus. Les
+“4 ‘un certain sens là qu'il doit s'apercevoir le plus. Les
 4 cérémonies, officielles, sont en effet des manifestations;
-2# volontairement culminantes; elles ont un sens volontairement marqué; c'est bien que tout un monde, repré-;
+2# volontairement culminantes; elles ont un sens volontairement marqué; c'est bien là que tout un monde, repré-;
 senté par son gouvernement, officiellement, veut faire;
 ï aboutir et culminer tout ce qu'il pense qu'il a en soi:
 
@@ -2225,9 +2271,10 @@ Et nous la prenons tous les jours davantage. Mais de
 est le décor? On peut dire, cette fois, que le décor en
 4 était tout fait et que le monde moderne était heureux
 4 que les mondes ses pères fussent venus au monde avant
-4 ( C'est qu'il faut voir dans les comptes ce qui est de
+4 ( C'est là qu'il faut voir dans les comptes ce qui est de
 Jactif, ce qui est du passif, ce qui est de l'arriéré, ce ‘ai
 quiest du zéro, ce qui est du pour et du contre, du plus \TH
+et du moins, de l'allant et du venant, du descendant et
 
 1 du remontant, du sens et du contre-sens. Bien faire
 3444 attention que les mêmes mots recouvrent, peuvent re- de
@@ -2241,7 +2288,7 @@ nom et sous le nom de moderne. Ainsi, encore, ce gou-
 “. vernement, ce système de gouvernement, que lon dé-
 44 fend, que l'on célèbre, que l'on prône sous le nom de
 constitutionnel, de République, et de républicain, que
-js. l'on démolit au besoin, le même, sous le nom de parle-
+js. l'on démolit au besoin, le même, sous le nom de parlementaire.
 à Il est heureux pour le monde moderne, qui d'ailleurs
 à s'en sert très libéralement, avec une aisance non
 4 affectée, il est heureux pour lui, et pour nous qui le
@@ -2249,7 +2296,7 @@ js. l'on démolit au besoin, le même, sous le nom de parle-
 48 soient venus au monde avant lui, et que ces foutues
 2 bêtes de mondes, qui d'ailleurs n'existaient point,
 140 n'existent point et n'ont jamais existé, qui n'existeront
-jamais, au moins on en est sûr, puisque c'est du;
+jamais, ça au moins on en est sûr, puisque c'est du;
 passé, lui aient fait et laissé Notre-Dame et la
 Sainte-Chapelle, lui aient fait les admirables Invalides
 et l'Arc de Triomphe, lui aient fait, mon Dieu, ce Pan-
@@ -2265,6 +2312,8 @@ Très imposant, très majestueux, mais d'une assurance à
 4 aussi; et pourtant si familier, si passant, que vous à.
 voyez des gens, derrière les bornes et les chaînes,
 des gens qui osent passer dessous. Pour traverser la
+
+place.
 
 Et puis il y sur votre côté, sur votre droite, cette
 Marseillaise de Rude, cette Marseillaise de pierre, qui
@@ -2434,6 +2483,7 @@ nouveaux platanes, terres mortelles pour les racines,
 4 qui ne soit de l'humus et du terreau historique.
 
 Ville pour ainsi dire la plus extérieure du plus de vie
+intérieure.
 Ville du plus grand peuplement, du plus de surpopu-?
 
 . lation. Ville aussi du plus de solitude, de la plus grande,
@@ -2470,6 +2520,7 @@ de faux et du plus de vrai, du plus de snob et du plus
 1712 Ville du plus de culture..
 Ville odieuse du plus de pépiaillerie, et ville respectable, ville respectueuse, ville quand on veut du plus;
 ; total silence, du plus infini, du plus éternel, du plus
+authentique silence.
 Du plus grand des biens: le silence. Du silence qui (
 ; est presque aussi cher que la conversation d'un ami,
 plus éternel, presque aussi cher que l'interruption que
@@ -2485,11 +2536,13 @@ dans la dernière, au quatorze juillet), en cette saison,
 le plus parfaitement dessiné, et qui sait se taire.
 . La ville donc du jeu, du papotage et du divertissement. 1 le:
 
-Ville du plus d'élévation, du plus de contemplation, du
+Ville du plus d'élévation, du plus de contemplation, du 1e
 plus de méditation. Ville de la plus grande prière.
 Ville où se fabrique, ville où se fomente et se cuit,
 comme on cuit le pain, ville où germe et se travaille le
 plus de cette matière de l'élévation dans cette forme de 1504
+l'élévation, de la contemplation, de la méditation.
+prière.
 Ville où se vend le plus de vice, où se donne le plus ai
 de prière. as
 Où vous avez ce Luxembourg ami pour ainsi dire à
@@ -2507,6 +2560,7 @@ l'extérieur à l'intérieur, du plein air et du plein soleil
 ; aux intimités du foyer, approchement des veillées
 .; d'hiver, sentiment poignant doubleface, attente et
 crainte, espoir, calme, avec, peut-être, un soupçon de
+regret.
 Couleur singulièrement calme du soleil de septembre. Ne
 Les fièvres sont passées, définitivement pour un
 an, les ardeurs, les insolations. Les autres fièvres,:
@@ -2536,6 +2590,7 @@ et pourrait même se chanter; d'une ligne beaucoup
 “1 moins pure; beaucoup plus juillet et août par consé-
 “4 quent; les lourdeurs de l'été; et donc infiniment moins
 4 septembral; infiniment moins ambré, moins fin, moins
+pur; dessiné beaucoup moins sec, beaucoup moins jeté,
 118 d'une rive à l'autre, beaucoup moins lancé, beaucoup
 moins posé, comme avec la main; beaucoup moins fin,:
 4 beaucoup moins trait; d'une indication beaucoup moins
@@ -2577,7 +2632,7 @@ peu ornement luimême, un peu ornementaire, un peu
 4 réception de rois et d'empereurs, par conséquent
 
 500 un peu trop pont de défense et d'alliance républicaines,
-‘ou à qui pourtant il faut rendre cette justice que d'en
+‘ou à qui pourtant il faut rendre cette justice que vu d'en
 
 48 bas, d'en dessous, il fait une belle voussure pour laisser
 
@@ -2603,9 +2658,9 @@ et surtout ces deux ou plusieurs beaux grands bateaux
 F. 1 d'un trait, d'une traite, tout pleins, sans alléger, sans
 : relâcher, vont, naviguent jusqu'aux quais de Londres;
 {oh et pleins reviennent; et cette justice aussi, et surtout à
-1 cette justice que d'en haut, d'en dessus, par.
+1 cette justice que vu d'en haut, vu d'en dessus, par.
 
-celui qui passe ou passer dessus il fait une fort belle,
+celui qui passe ou va passer dessus il fait une fort belle,
 
 ‘fort large, fort somptueuse, fort majestueuse avenue, je
 14 très digne assurément des deux palais modernes d'où
@@ -2623,7 +2678,7 @@ lequel que c'est qui est une petite pure merveille, et
 l'autre une horreur) (parce que ces deux palais, mo- 2°
 dernes, dont on parle quelquefois, je ne les ai jamais È Ne
 
-vus; non point que je ne passe par aussi souvent
+vus; non point que je ne passe par là aussi souvent
 
 qu'à mon tour, et plus souvent qu'à mon tour de bête;
 sur limpériale de Passy-Hôtel-de-Ville et tous autres, et Ne:
@@ -2664,7 +2719,7 @@ te transparent brouillard du premier automne, sous les
 “LR neiges de l'hiver; et je vous défends bien de regarder À
 44 les Invalides sous la neige sans qu'aussitôt cette neige
 soit la neige impériale de la retraite de Russie, car il
-11 n'y a jamais qu'une neige qui soit tombée sur le dôme
+11 n'y a jamais eu qu'une neige qui soit tombée sur le dôme
 - des Invalides, et c'est la neige de l'Empereur, la neige
 jamais qu'une neige qui soit tombée dans cette
 retraite impériale de Russie, il n'y a jamais qu'une
@@ -2687,6 +2742,7 @@ peu béquillards; un de ces vieux se nomme naturelle-
 1 tous beaux, selon la beauté de leur âge; tous done, tous
 (TA ainsi merveilleusement accordés, d'un seul accord
 . accordés entre eux directement; et tous ensemble
+accordés au beau fleuve; accord mutuel direct, accord
 avec le fleuve; réprésentant, symbolisant, ‘ramassant
 Me. ainsi, dans ce raccourci linéaire, toute la beauté de À
 
@@ -2699,6 +2755,7 @@ haut de ces trois collines équivalentes, excellemment
 du haut du mont Martre, des hauteurs de la rue Lepic,
 ! océan de toits; immenses vagues immobiles des toits de
 tant de maisons; apparemment mobiles; vagues mobiles
+immobiles; immenses vagues mobiles immobilières ;
 qui recouvrent, qui revêtent, qui traduisent, qui ne font
 4 que traduire les membrures, la serrée, la forte mem-
 . brure du terrain subordonné, d'un terrain tout inécrou- lable, perforé pourtant depuis la plus haute antiquité,
@@ -2776,7 +2833,7 @@ matin, tous les lendemains, sans aucune faute, se ressaisit, qui se débarrasse,
 
 et se débarbouille la face, afin de: recommencer. De
 
-. sorte qu'on n'a jamais dans l'histoire du monde une Lis
+. sorte qu'on n'a jamais vu dans l'histoire du monde une Lis
 
 . ligne droite faite d'autant de courbes, d'autant de brisures
 
@@ -2789,7 +2846,11 @@ infailliblement; aussi sévèrement, aussi sérieusement,
 aussi strictement assurée par autant d'incertitudes
 4 4 apparentes et réelles, par autant de fausses et de vraies
 
+NA aberrations.
+
 Du modernanianisme, rendez-vous de toutes les héré
+
+sies.
 
 Et des systèmes ainsi, qui sont très réellement autant
 
@@ -2822,6 +2883,7 @@ ne Ville de toute charité, dans tous les sens de ce mot,
 
 à technique qui l'emporte infiniment sur les autres. Ville y
 d'orgueil et d'humilité, de modestie toujours. Capitale
+de la pensée. Capitale de la production et de la con-
 sommation de la pensée.
 Ville du monde les arrivistes temporels arrivent
 Je plus, le plus vite, le plus infailliblement, le plus automatiquement. Et tous les snobs temporels. Ville aussi
@@ -2844,9 +2906,10 @@ saletés de toute sorte, poussières de vapeur, vapeurs
 tant d'huiles lourdes, vapeurs aussi de tant de respira-
 (1 tions malsaines, cœur d'où monte, à travers toute cette
 buée temporelle, le plus de spécifiquement, le plus de que
+techniquement véritable prière.
 De même que (généralement, universellement parlant),
 il est bien heureux pour le monde moderne que ces
-mêmes mondes foutues bêtes et sans aucune espèce
+mêmes mondes foutues bêtes et sans aucune espèce nu
 
 4 d'existence aient inventé, lui aient inventé, sans même
 En lui demander son avis, les insolents, aient fait cerme. tain nombre d'introductions, naturellement stupides,
@@ -2897,6 +2960,7 @@ infinité de monuments uniques de la vie d'autrefois,
 frais comme la pierre, brûlants commeé le soleil, fidèles
 comme la tombe, silencieux comme une éternité, où De:
 lon sait ce que c'est qu'un été et un hiver, un printemps
+et un automne, où l'on n'a point perdu le souvenir des
 ‘quatré saisons, où l'on sait aussi ce que c'est que le
 jour et la nuit, bourgs et villes des églises et des mai- #2
 . sons de ville, tant de bourgs et presque autant tant
@@ -2967,6 +3031,7 @@ nobles, le pays de Racine et de La Fontaine. ES
 également doux, toisons moutonneuses des lichens et,
 : ‘is des motisses vêtant les toits des maisons, toisonnements
 7 des bois, des moissons, des foins vêtant le sol, toit de
+la terre.
 2 4 Le Vermandois, la Thiérache, le Tardenois, Fère en
 : Le plus beau pays d'avant le jugement.
 “4 Que de tout cela on lui ait fait et gardé pour le lui
@@ -3014,7 +3079,7 @@ et sereine égalité, sans un caprice d'adieu pour tel ou
 ; sans. une fantaisie, dans toute son ampleur plane et
 À toute son amplitude, dans toute sa majesté couchée,
 1] tous les soirs il se couche, tous les soirs il meurt d'un
-1 seul coup pour le monde, en une seule fois pour tout le
+1 seul coup pour le monde, en une seule fois pour tout le 11e
 monde, sans un regret, perdu, pour un détail de la
 ù terre, sans une amitié particulière terrestre, sans égarer
 un rayon, sans un de ces rayons de brocanteur qui s'accrochent aux détails temporels comme quelqu'une de
@@ -3022,6 +3087,8 @@ ces odieuses couronnes d'immortelles qui lugubrement à
 s'accrochent aux piquants en bronze véreux des grilles (4
 des tombeaux des cimetières.
 ; IOI monde moderné.
+
+Plaine infinie. Plaine infiniment grande. Plaine infini
 
 110 ment triste. Sérieuse et tragique. Plaine sans un creux
 et sans un monticule. Sans un faux pas, sans un dévers,
@@ -3061,7 +3128,7 @@ vert, océan de jaune et de blond et de doré; froissements à
 lents et sûrs, froissements indéfiniment renaissants, et
 doucement bruissants, froissements moirés et vivants
 dés inépuisables vagues céréales; puis parfaits aligne- À
-ménts des beaux chaumiers; des grandes et parfaite- À
+ménts des beaux chaumiers; des grandes et parfaite- or À
 . ment belles meules dorées; meules, maisons de blés, AIDE
 entièrement faites en blé, greniers sans toits, greniers Le
 sans murs, toits et murs de paille et de blé protégeant,
@@ -3111,6 +3178,9 @@ leurs sabots les gênaic aient plus:
 envie (des sabots ont mieux RARES (
 que des souliers, tot s'en lasser, FORIL
 
+dE moins de prise à la tempête, le moins de surface au
+malheur.
+
 Bâtiments de blé, insubmersibles aux tempêtes de
 É 1: terre, qui debout contre le vent, contre les larges vents
 me d'automne, contre les durs vents d'hiver, contre les
@@ -3144,7 +3214,7 @@ Alors, à cette saison, terre de chaumes, plancher dur
 
 ensuite, entre les deux moissons, entre la moisson qui
 
-7] vient et la moisson qui s'en va, entre le blé qu'on
+7] vient et la moisson qui s'en va, entre le blé qu'on va
 3 semer et le blé qu'on vient de ramasser, entre le blé
 
 futur, dont on sait qu'il viendra, et le blé passé, que l'on.
@@ -3159,7 +3229,8 @@ De de platitude. Le seul horizon où le soleil
 règne, et ne s'amuse point à faire des calembredaines
 pour les peintres.
 Pays parfaitement classique, parfaitement probe, où
-: Pas un creux où nicherait, où se cacherait un effet. "8
+il n'y a pas un effet. :
+Pas un creux où nicherait, où se cacherait un effet. "8
 Plaine, océan, plateau, univers de blés temporels;
 plateau plat comme la main, dites-vous; sans une re- ie.
 traite, sans un recreux, sans une discrétion: toujours
@@ -3169,11 +3240,12 @@ le creux de la main. Il faut avoir fait des grandes manœuvres Beauce. 1900. Que
 qui ne sont rien. Non elles ne sont rien dans l'immensité 1 PL:
 À de cet univers d'horizontal, un rien, des ondulations
 innocentes: où vous cacheriez la Grande Armée. Vous?
-verrez seulement si masque une division de cavalerie
+verrez seulement si ça masque une division de cavalerie
 indépendante à trois brigades à trois régiments. A on
 ne sait plus combien d'escadrons.et de pelotons. Plaines
+équitables en effet. Justes, non démocratiques..J'y pen-
 sais beaucoup, Halévy, et dedans je pensais beaucoup vai
-à vous la dernière fois que j'ai sérieusement du blé. 0 à
+à vous la dernière fois que j'ai vu sérieusement du blé. 0 à
 Ce n'était malheureusement pas en Beauce. Non licet
 omnibus. N'étant pas universitaire, vous savez encore
 
@@ -3186,6 +3258,8 @@ trouve très beau, que vous trouvez très beau, que j'aime
 . beaucoup pour lui-même, et parce que nous y avons
 
 quelquefois marché côte à côte, un pays que nous avons
+
+quelques fois parcouru ensemble, quelques rares fois,
 
 où nous avons quelques rares fois fait cette alliance,
 
@@ -3281,7 +3355,7 @@ envie (des sabots ont beau être bon(s), et valoir mieux
 que des souliers, tout de même on peut s'en lasser,
 
 a à la fin) ils faisaient, les bons gars, comme on a tou
-“pit jours fait dans tous les pays du monde où l'on a
+“pit jours fait dans tous les pays du monde où l'on a su
 marcher proprement quand on a voulu marcher prement: ils mettaient leurs deux sabots sur leur épaule,
 attachés avec une ficelle par les deux trous comme
 chez le marchand, et ils s'en allaient nu-pieds; je le
@@ -3323,13 +3397,13 @@ rence la fin des hostilités.
 C'était un sac ami. Leur sac n'était point, est-il besoin è 48)
 : de le dire, un sac moderne et automatique, imbécile et {0
 scientifique, établi scientifiquement par des commissions dE
-de vieux généraux qui se le mettent sur le dos trois minutes et quart pour voir comme fait, pour enquêter, ù Me
-pour constater scientifiquement comme fait. C'était
+de vieux généraux qui se le mettent sur le dos trois minutes et quart pour voir comme ça fait, pour enquêter, ù Me
+pour constater scientifiquement comme ça fait. C'était
 comme c'était. Un sac. Enfin vous savez ce que c'est de
 qu'un sac. Tout le monde saurait ce que, c'est qu'un sac y
 S'il n'y avait pas les scientifiques; les commissions; à
 les généraux commandants de corps d'armée. Comme
-c'était. Comme se trouvait. Un sac nom commun. Pas À ns:;
+c'était. Comme ça se trouvait. Un sac nom commun. Pas À ns:;
 un Sac. Généralement un sac en peau, avec des poils
 dessus, fauve. Et ce sac, figurez-vous, savez-vous ce ne
 qu'il était: il était portatif. On n'a pas idée de ça. Si
@@ -3344,12 +3418,14 @@ le portaient. Il n'était pas lourd par un décret du Président de la Républiq
 
 14 sion, suivant l'événement, suivant la fortune. Du jour.
 Quand il était léger, c'était bien, parce qu'il n'était pas
--. besoin d'y mettre, quoi. Et quand il était lourd, c'était
+lourd à porter. On y mettait ce qu'on pouvait, ce qu'on -.
+besoin d'y mettre, quoi. Et quand il était lourd, c'était
 bien. C'était mieux encore: c'était qu'on y avait mis ce
 110 qu'on avait besoin. Parce qu'il n'était point lourd de
 quantités incroyables de tripoli calculées scientifiquede ment. Par additions, multiplications et divisions de
 jours et d'hommes. Maïs il était lourd de ce qu'on avait
-envie et besoin d'y mettre. Et ce qu'ils avaient
+trouvé, de ce qu'on avait pu y mettre, de ce qu'on avait
+envie et besoin d'y mettre. Et ce qu'ils avaient eu
 envie et besoin d'y mettre, vous le savez aussi bien que
 5: moi, Halévy, puisque vous vous êtes fait un si bon marcheur: c'était à boire et à manger; allons donc; parce
 que, n'est-ce pas, il ne faut pas nous conter des « ‘oires, et vouloir nous faire croire que tous ces gens-là
@@ -3361,6 +3437,7 @@ un sac, eux-mêmes l'administraient.;
 Le boire et le manger, sans quoi l'homme n'a jamais
 114 rien fait dans le monde. Le
 “4 C'étaient des hommes, de pauvres hommes comme.
+nous.
 Quand donc ils portaient leur sac, ils en étaient heu-
 4 reux, de leur sac. Et de le porter. C'était un ami. Ce
 n'était pas Le sac, c'était leur sac. C'était leur affaire à
@@ -3376,8 +3453,8 @@ travaillaient pas adminisirativement, ils marchaïent MS.
 comme des bons enfants, comme des bons garçons. Ils À
 ne travaillaient pas arbitrairement, ils travaillaient librement. Ils ne travaillaient pas gouvernementalement, À
 ils travaillaient naturellement. Ils ne travaillaient pas
-scientifiquement. Ils travaillaient, ils allaient, ils vi-
-: Portant ce sac ami, portant leur ami leur sac, leur seul “1
+scientifiquement. Ils travaillaient, ils allaient, ils vivaient :
+Portant ce sac ami, portant leur ami leur sac, leur seul “1
 mobilier, mais leur mobilier, leur petit meuble, pardieu,
 unsac de berger, de bouvier, d'ouvrier des champs; je lai
 dit: un sac de peau de bête, fauve, avec le poil; mais Re.
@@ -3385,19 +3462,21 @@ n'étaient-ils pas tout cela et n'allaient-ils pas le devenir y
 tout à faiten grand; des bergers, des bouviers de quels Lu.
 à un sac de trimardeurs, mais n'étaient-ils point essentiel- 3 54 à
 ; lement des trimardeurs, et n'ont-ils point été essentiellement des grands compagnons, des compagnons du tour #3
-d'Europe comme il y a pendant des siècles tant de
-- être encore aujourd'hui quelques-uns; et les guerres de
+d'Europe comme il y a eu pendant des siècles tant de
+compagnons du tour de France, comme il y en a peut- -
+être encore aujourd'hui quelques-uns; et les guerres de
 … la Révolution et de l'Empire n'est-ce pas cela; ne sont- nu.
-…. elles pas venues de toutes: d'un instinct profond, d'un
+…. elles pas venues de là toutes: d'un instinct profond, d'un
 . besoin vieux et puissant commeunerace,profondcomme
 À un peuple, de toute une race de compagnons, de tout un
 peuple de trimardeurs qui ayant fini, une bonne fois fini -
 leur tour de France éprouvèrent ce besoin, cet irrépres-
 44 sible besoin de faire un peu, après ensuite, (et cela se
+à Art ne
 
 comprend si bien), leur tour d'Europe; et la Révolution
 elle-même et l'Empire elle-même n'est-elle point toute
-entière là, toute entière issue, sortie, venue de: toute
+entière là, toute entière issue, sortie, venue de: là toute
 PY. une race, tout un peuple de trimardeurs intellectuels
 “44 qui ayant fait leur tour du monde, le tour de leur monde
 intellectuel, et qui voulurent (pourquoi, mon Dieu) faire
@@ -3412,7 +3491,7 @@ avaient des sabots; ceux qui n'avaient pas de sabots
 ï “4 que c'était fait pour ça; mais généralement, suivant.;
 l'instinct (et la raison, parce que c'est un des plus grands
 À principes (de morale rationnelle) que le sabot prime le
-… soulier et que, d'autant, le pied prime le sabot) géné-
+… soulier et que, d'autant, le pied nu prime le sabot) géné-
 4 ralement, comme les gamins des bois et des plaines,
 comme ces grands gamins maraudeurs et dénicheurs de
 ‘nids qu'ils étaient tous (rien de la contamination de
@@ -3444,20 +3523,25 @@ reux, qui les plaignons. Sots que nous sommes. C'est
 nous. Ou plutôt, parmi nous, c'est le pâle historien,
 V'intellectuel historien, le cérébral historicus qui artifi-
 , ciellement les fait malheureux. Demandez aux grands
+bougres, aux véritables historiens, à Michelet, à Hugo,
 À à ceux qui les ont vus, réellement, vus, s'ils étaient "0
+malheureux.
 Ils étaient heureux, les bougres. Ils faisaient quelque
 . chose. Et ils savaient très bien qu'ils faisaient quelque
 — chose. Envions-les. Hugo: ces va-nu-pieds superbes; il
 est littéralement vrai qu'on les voyait marcher sur le
-monde ébloui. Leurs sabots, leur pied a obtenu de
+monde ébloui. Leurs sabots, leur pied nu a obtenu de
 ce monde un retentissement qui n'a été dofiné à nul
-homme depuis. Leur pied a obtenu de l'instrument
+homme depuis. Leur pied nu a obtenu de l'instrument
 monde une résonance, des cordes, des routes de ce Ne.
 monde une résonance, un rétentissement que nul n'en:
+a tiré depuis.
 
 Nul homme, isolé, nul grand homme n'en a tiré depuis
 
 544 un retentissement de cette résonance. Et encore moins
+
+nuls hommes en troupes.
 
 er” Paris ville de la révolte. Ville de la soumission. Ville
 
@@ -3476,6 +3560,7 @@ ne. Antoine, et parmi eux, emmêlés à eux, et tout autour:
 à des côtes, gamins maraudeurs, paysans gamins, gamins
 
 dénicheurs de nids, paysans de l'Ile de France, paysans
+De de la Beauce, paysans de la vallée de la Loire; et aussi,
 
 À 28 quelques-uns, paysans des montagnes, ou du moins
 
@@ -3490,7 +3575,7 @@ leur France, le Paris de ce temps-là, la France de ce:
 
 - temps-là, sur tous les chemins du monde. à
 Ïls étaient heureux. C'est nous, les cuistres, qui les à
-4 faisons malheureux, dans nos bouquins, dans les ma-
+4 faisons malheureux, dans nos bouquins, dans les mad'histoire.
 O soldats de l'an deux! 6 guerres! épopées! C'est ça,
 
 18 mon ami, une épopée. C'est toujours une opération de
@@ -3521,7 +3606,7 @@ de-Ville, à deux pas des rails, et il y a même un arrêt,
 ? exprès, mais la statue n'est pas comme celle du Com- «
 À mandeur: elle n'est jamais montée, dont on nous fait des À
 cérémonies et par-dessus nos têtes de très chics banquets me
-franco-américains, tout c'était déjà le commencement Re.
+franco-américains, tout ça c'était déjà le commencement Re.
 de la Révolution française et de l'Empire; une espèce
 de grande fête; militaire; toute une race, tout un peuple
 devenant maboule à la fois, toute une nation, et se met-
@@ -3532,6 +3617,7 @@ Une autre définition de l'épopée: Se méler (frénétier. quement) de tout ce
 Louis XVI, ainsi, a fomenté le commencement dela
 Révolution et de l'Empire. C'est bien fait pour lui. Etàa
 “#4 tant d'autres égards, on la fomentait depuis avan
+Richelieu.
 Du tourisme, aussi. Naturellement du très grand tou-
 ï ‘:108 risme. Commencer par Amérique. En ce temps-là New-
 York n'était pas à cinq jours et je ne sais plus combien
@@ -3542,7 +3628,7 @@ Ils ne se sont pas embêtés, les bougres, dans le monde.
 2. Ils ont même fait, ils ont réussi à faire ce qu'il y a de
 se plus difficile à faire au monde, un calendrier. Ils ont fait
 7, réussir un calendrier nouveau. Non point réussir à ce que
-à l'on s'en serve. A le faire prendre. Ça, serait trop;
+à l'on s'en serve. A le faire prendre. Ça, ça serait trop;
 4 beau, et c'est devenu sans doute littéralement impossible.
 1] On n'ouvre plus-une ère.'H y en a une qui a été ouverte,
 ‘4% sans doute pour la bonne fois. Mais réussir à ce qu'on
@@ -3572,7 +3658,7 @@ de l'oubli, ils ont sauvé pour la mémoire un nom même ne
 d'année. Une date d'année. Quatre-vingt-treize est très sil
 beau, dans notre calendrier. Quatre-vingt-quatorze
 n'existe pas. Excepté pour les savants, pour les historiens. Par eux, et aussi par Hugo, mais enfin c'est légi- à
-time, et d'ailleurs revient au même, cette simple
+time, et d'ailleurs ça revient au même, cette simple
 date, l'an deux, ce simple nom de date, cet adjectif
 numéral cardinal pour ordinal, ainsi placé, restera
 ineffacable dans la mémoire des peuples.
@@ -3584,7 +3670,7 @@ en nous, après nous, avant nous, amour temporel de la à
 , création temporelle, temporellement. infiniment plus
 3 vieux que nous, amour naturel de la création naturelle
 infiniment avant nous dans notre peuple et dans
-notre race, quel que soit en nous cet amour, et quel
+notre race, quel que soit né en nous cet amour, et quel
 . qu'il y soit devenu, quand nous marchons sur ces routes
 à nos pas s'y effacent à peine que nous soyons passés;
 d'autres pas innombrables les effacent, aussi tempo- de
@@ -3609,6 +3695,7 @@ nature, que nous avons, qui nous reprend aussitôt que
 ï nous arrivons là-haut, que nous avions, qui nous avait,
 qui nous tenait profondément déjà, regret obscur, temK porellement éternel, invincible, à la maison, toujours,
 É avant de partir, couché sur notre table d'écritures et
+Le d'épreuves.
 A Nous allons sur les routes; et instantanément les
 traces de nos pas s'y effacent; le soleil en fait de la
 poussière, la pluie en fait de la boue. Sur le macadam
@@ -3629,15 +3716,18 @@ propres de l'éternité temporelle que celui qui lobtient 4 il
 peut pour ainsi dire, je ne dis pas toujours, mais dans l'E
 certains cas, sous certaines formes, peut pour ainsi dire
 la toucher instantanément, que l'éternité temporelle
+peut se toucher instantanément. Ayant, obtenue,
 nité temporelle, ils savaient parfaitement qu'ils venaient,
 en effet, de l'obtenir, que c'était une affaire faite, pour a
 cette éternité temporelle, Qu'ils nemanquèrent d'ailleurs
 généralement point de prendre pour une éternité éter- à Di:
+nelle.
+Naturellement.
 Quand un peuple, quand une nation; quand des
 hommes, quand une race obtient de quelque manière,
 sous quelque forme une consécration temporelle, quand
 elle obtient une éternité temporelle, cette éternité temporelle, enfin l'éternité temporelle (de cette terre), la
-seule qui présentement, actuellement soit à noire disposition, généralement se sait, se sent (je dis généralement parce qu'on pourrait peut-être imaginer, à la
+seule qui présentement, actuellement soit à noire disposition, généralement se sait, ça se sent (je dis généralement parce qu'on pourrait peut-être imaginer, à la
 rigueur, des cas où cette connaissance instantanée ne se
 produirait peut-être pas); et généralement le déposi- fes
 taire, le titulaire en est le premier averti (je dis généralement, parce qu'à la rigueur peut-être on pourrait
@@ -3718,9 +3808,9 @@ En nellement temporelle, mais instantanément ils savaient,
 
 à d'une connaissance, d'une conscience instantanée, que
 
-ne” y était.
+ne” ça y était.
 
-à Une singulière fortune éternellement temporelle, in-
+à Une singulière fortune éternellement temporelle, inconnue. Sue. Possédée, ;
 
 Surtout ne geignons point pour eux. Ils ne geignaient
 
@@ -3767,7 +3857,7 @@ mot que je n'aime pas, parce que je trouve qu'on en
 
 abuse beaucoup. Un mot dont je me défie. Et de ceux ni.
 qui l'emploient. Un mot que l'on emploie toujours,
-aujourd'hui. Justement depuis que a baissé. C'est
+aujourd'hui. Justement depuis que ça a baissé. C'est
 toujours comme ça. Un mot qu'il faut au contraire em- ni
 ployer très rarement. Aujourd'hui plus rarement que
 jamais. Il me semble bien que j'ai parlé de héros. J'avais
@@ -3786,7 +3876,7 @@ C'est d'ailleurs ainsi aussi que nous devons entendre
 
 que Hugo tout aussitôt l'entendait: Fac
 Ivres, ils savouraient tous les bruits héroïques.
-l'héroïsme est essentiellement une vertu, un état,
+Or l'héroïsme est essentiellement une vertu, un état,
 l'action héroïque est essentiellement une opération de À
 à santé, de bonne humeur, de joie, même de gaieté,
 4 presque de blague, une action, une opération d'aisance,
@@ -3813,6 +3903,7 @@ jouer. Cest d'abord, c'est uniquement de jouer.
 Le jeu seul est essentiel à ces grands joueurs. Le
 À seul jeu les intéresse. Ils aiment infiniment mieux
 1 jouer sans gagner, qu'ils n'aimeraient de gagner sans
+jouer.
 Ce que je dis là, tout ce que nous venons de dire est
 totalement vrai des peuples; d'une nation, d'un peuple,
 d'une armée, d'une race. C'est peut-être un peu moins:
@@ -3842,6 +3933,7 @@ pas (bien) ensemble. Et qu'on ne se rappelle jamais où le «
 est prier, dans les trois, ni même où sont les deux
 autres entre eux. Prier, pleurer, gémir; pleurer, prier, à
 gémir: il y a malheureusement six combinaisons (voir
+formules).
 Prier est d'un autre ordre que les deux autres. Prier
 n'est sans doute pas ce que Vigny s'était ce jour-là re- #88
 présenté. Ni aucun autre jour. Même, en poussant plus
@@ -3857,12 +3949,13 @@ un pleurer qui redescend vers gémir, vers geindre et
 , prier. (Saint Louis, le don des larmes) ‘tl
 É De même que (se) lamenter, lamentation est tout autre x',
 Les plaindre serait une manière artificieuse de les
+À faire se plaindre. Par la réverbération de la mémoire. .
 
-. Par la vitale participation du souvenir. Et aussi, au
+Par la vitale participation du souvenir. Et aussi, au
 sens, aux deux sens où nous sommes leurs enfants, leurs
 À fils, leurs enfants (temporels) charnels et leurs enfants
 temporels de gloire, par cetteresponsabilité remontante,
-bénédiction ou malédiction remontante, par cette héré-
+bénédiction ou malédiction remontante, par cette hérédité remontante dont j'ai parlé.
 
 Comme aussi c'est un moyen, sournois, une manière
 artificieuse de les ramener à nous, de les réduire à.
@@ -3899,6 +3992,8 @@ tous les péchés qui est coté le plus sec, l'orgueil, et sans
 doute, avec, un certain nombre d'autres. Ce qui serait
 
 le plus rigoureusement contradictoire dans les termes PAL
+
+mêmes.
 
 Puisque ce serait faire du principe de sa sainteté
 
@@ -3945,6 +4040,8 @@ Le plus important, selon Immanuel, dans une écono-
 
 14 mie pragmatique, dans une économie de conduite et
 
+d'action.
+
 Un saint ne joue aucunement, ne peut jouer aucu-
 
 0 nement, ne peut avoir aucune idée ni représentation
@@ -3953,6 +4050,8 @@ Un saint ne joue aucunement, ne peut jouer aucu-
 
 On,ne voit pas, on ne se représente pas comme il
 joucrait, comme il aimerait à jouer.
+
+Opposition, contrariété. totale, irréductible, infinie,
 
 4 absolue, elle-même éternelle d'autant plus capitale,
 d'autant plus significative que le mode, nous l'avons

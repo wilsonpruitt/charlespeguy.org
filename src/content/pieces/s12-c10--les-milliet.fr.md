@@ -7,7 +7,7 @@ author: paul-milliet
 isAvertissement: false
 ocrSource: Archive.org vision OCR 2026-05-24 (see PROGRESS.md)
 translationNotes: FR text is the whole-cahier OCR; per-piece split pending.
-wordCount: 31685
+wordCount: 31928
 ---
 les Milliet
 
@@ -19,6 +19,7 @@ Catholicisme et monarchie. — L'avenir des races latines.
 Au Mexique, depuis de longues années, deux partis
 rivaux se disputaient le pouvoir: les catholiques et les
 libéraux. Les révolutions se succédaient avec une
+incroyable rapidité.
 
 Les commerçants, anglais, français et espagnols
 n'avaient pas été épargnés dans ces guerres civiles et
@@ -44,6 +45,7 @@ La créance de Jecker semblait bien
 compromise, quand l'habile homme eut l'idée de se faire naturaliser
 français (le 26 mars 1862). Il soudoya quelques personnages influents et peu scrupuleux dans l'entourage de
 Morny, auquel il promit pour sa part une vingtaine de
+millions.
 
 M. de Saligny menaçait le Gouvernement mexicain
 d'une ruine certaine, si les propositions de Jecker
@@ -54,6 +56,7 @@ créance fictive que la France a prodigué les hommes et
 les millions. » (3)
 
 (1) Voir de Montluc, *Correspondance de Juarez*. Charpentier,
+éditeur, 1885.
 (2) Le fait a été prouvé par les comptes de la succession de
 Morny (mort en 1865). Jecker le confirma par une lettre qu'il écrivit en décembre 1869 à M. Conti, chef du Cabinet de l'Empereur: « Vous ignorez sans doute que j'avais pour associé dans
 cette affaire M. le duc de Morny, qui s'était engagé, moyennant
@@ -76,6 +79,7 @@ prépotence envahissante des Anglo-Saxons! — C'était
 oublier que la grande question est qu'il parviendrait difficilement à arrêter la décadence latine. Esprit nuageux et
 chimérique, Napoléon III fut dupe de ces grands mots
 vides et obéit à de funestes suggestions. Rouher, complice, déclara solennellement à la Chambre que l'Expédition du Mexique était « la plus grande pensée du
+règne »
 
 On ne tarda pas à mettre en avant les indemnités réclamées par les commerçants, qu'en octobre 1861, l'Angleterre, la France et l'Espagne convinrent d'envoyer leurs
 
@@ -96,11 +100,12 @@ de Saligny. C'est lui qui, aux réclamations de nos
 nationaux, avait ajouté celles de Jecker; c'est lui qui
 fit repousser par la France la convention de la Soledad;
 mais il dissimula adroitement son action et, se prétendant malade, laissa au naïf amiral Jurien de la
-Gravière la responsabilité de cette regrettable déci-
+Gravière la responsabilité de cette regrettable décision.
 
 Le Gouvernement français désapprouva la convention
 de la Soledad. L'amiral Jurien de la Gravière fut blâmé
 et rappelé. (2) M. de Saligny resta seul chargé des
+pleins pouvoirs politiques.
 
 Une armée française, forte seulement de six mille
 hommes, sous les ordres du général Lorencez, s'avança
@@ -112,6 +117,7 @@ avait l'intention d'offrir le trône du Mexique à l'archiduc Maxi-
 des négociations.
 
 s'emparer du fort de Guadalupe (5 mai 1862). Elle dut
+se retirer à Orizaba.
 
 C'est pour réparer cet échec que le général Forey
 partit en septembre. Il fut suivi du colonel de Brincourt
@@ -130,6 +136,7 @@ lutte injuste, à laquelle il a été provoqué à son corps
 
 La traversée. — Tempête. — La Martinique: Fort-de-France.
 — La Vera-Cruz. — Cordova. — Orizaba. — San Agus-
+del Palmar. — Nopaluca.
 
 Le général de Mirandol commandait la brigade de
 cavalerie qui fut envoyée comme renfort à l'armée du
@@ -145,6 +152,7 @@ et, frappant la voilure du transport, le transforment en un
 grand fantôme blanc. Groupés sur le gaillard d'arrière,
 les officiers chantent un nocturne à plusieurs voix que les
 hommes, impressionnés par la magie du spectacle, écoutent
+silencieusement.
 
 Le vaisseau longea les côtes d'Espagne et, le 13 septembre, il voguait déjà en plein Océan. Mais la brise
 étant tombée, la marche se ralentit. L'existence à bord
@@ -156,24 +164,25 @@ nous ne
 sommes que trois: le commandant Rozier, très brave
 homme et très bon marin, très sec aussi avec ses subordonnés et attristé par la lenteur de sa carrière, le commandant de Tucé, très honorable officier, mais très taciturne
 convive, de plus, fort éprouvé par le mal de mer, et
+moi.
 
 Il ne sera pas inutile de faire faire au lecteur une
 connaissance un peu plus complète avec M. de Tucé,
-qu'il a déjà en Syrie, et dont les lettres vont nous
+qu'il a déjà vu en Syrie, et dont les lettres vont nous
 raconter toute la campagne du Mexique.
 
-en 1817, Adrien de Tucé était alors âgé de 45 ans.
+Né en 1817, Adrien de Tucé était alors âgé de 45 ans.
 Sa haute stature, sa longue et épaisse moustache
 blonde qui cachait complètement sa bouche, ses yeux
 d'un bleu clair, la douceur calme de sa physionomie,
 la modération extrême de ses gestes, tout révélait en
 lui le descendant d'une race du Nord. Grave, froid,
 silencieux, il manquait un peu de vivacité et d'expansion, et ses traits impassibles laissaient rarement
-deviner ce qui se passait en lui; je ne l'ai jamais
+deviner ce qui se passait en lui; je ne l'ai jamais vu
 rire aux éclats ni se mettre en colère. A son retour du
 Mexique, lorsque, après cinq ans d'absence, il retrouva
 sa famille, qu'il aimait beaucoup, il nous serra la main
-aussi tranquillement que si nous l'avions la veille.
+aussi tranquillement que si nous l'avions vu la veille.
 C'est ce calme imperturbable qui lui permettra de
 sauver son régiment du désastre de Sedan.
 
@@ -195,7 +204,7 @@ lorsqu'il était monté sur son grand cheval, lui
 faisait dominer de toute la tête les cavaliers de son
 régiment. En 1862, il remplissait les fonctions de chef
 d'escadron. Officier intrépide, Adrien de Tucé semblait
-pour le commandement; personne n'aurait l'idée
+né pour le commandement; personne n'aurait eu l'idée
 de lui désobéir. C'était un chef prévoyant; d'une
 sollicitude paternelle et éclairée. Audacieux, mais non
 téméraire, parce qu'il avait le sentiment de sa responsabilité, au moment du danger, il faisait passer dans
@@ -207,6 +216,7 @@ de bienveillance. Son apparente froideur laissait vite
 deviner l'ami sûr et dévoué, l'homme droit et loyal. Sa
 modestie excessive retarda peut-être son avancement,
 mais elle inspirait à tous ceux qui l'ont connu une
+profonde estime.
 
 *M. de Tucé à madame Milliet*
 
@@ -220,6 +230,7 @@ temps. Cette heureuse traversée s'est prolongée jusqu'à l'île
 de Ténériffe, où les temps brumeux nous a empêchés de
 bien voir le pic. Santa Cruz est une ville espagnole, bâtie
 au bord de la mer. La campagne est triste, ce sont des
+rochers volcaniques, de la lave.
 terre, on cultive le nopal pour l'élève de la cochenille. Le
 vin des Canaries a une certaine réputation. Personne n'a
 été malade à bord, et pour moi je m'y trouve très bien,
@@ -237,7 +248,7 @@ bordages. Lorsqu'il s'inclinait, il était impossible de se tenir
 debout sans s'accrocher solidement à quelque objet. Les
 chevaux étaient renversés et projetés d'un côté à l'autre. Tu
 peux t'imaginer quel chaos faisaient les caisses, les
-fourrages, les sacs. Nous avons beaucoup de chevaux
+fourrages, les sacs. Nous avons eu beaucoup de chevaux
 renversés, six noyés, dix-neuf broyés et d'autres asphyxiés.
 On en a jeté d'un même coup trente-deux à la mer. Beaucoup de ceux qui restent ont des blessures très graves et
 n'en réchapperont pas; sans cela, les fourrages et l'orge ont été
@@ -258,6 +269,7 @@ seront pas terminées avant une dizaine de jours.
 Je compte aller faire quelques promenades à cheval,
 
 malgré les serpents qui pullulent dans cette île et sont fort
+dangereux.
 
 Écrivez-moi au corps expéditionnaire du Mexique, et
 dites-moi ce que nous allons faire là, si vous le savez.
@@ -279,7 +291,7 @@ ils vous appellent tous *ché*, pour dire cher.
 
 En arrivant, le bâtiment a été envahi par une nuée de
 femmes qui venaient demander notre linge à blanchir. La
-plupart auraient bien commencer par se blanchir ellesmêmes, mais malgré cela elles sont d'une affabilité rare et
+plupart auraient bien dû commencer par se blanchir ellesmêmes, mais malgré cela elles sont d'une affabilité rare et
 pas sauvages du tout.
 
 J'ai été bien occupé pendant notre escale de cinq jours:
@@ -289,12 +301,13 @@ fous. Le navire l'*Allier*, qui était passé quelque temps avant
 nous, portant un millier de zouaves, a presque été cause
 d'une révolution. Les zouaves mutinés s'étaient emparés du
 fort Desaix. Ils ont tiré sur l'infanterie de marine. Toutes
-les forces de l'île étaient là. Il y a plus de 80 tués ou
+les forces de l'île étaient là. Il y a eu plus de 80 tués ou
 blessés, et tout cela causé par le tafia. Quant à nous, nous
 n'étions plus maîtres de nos hommes; j'ai été obligé de me
 
 (1) Je place ici cette lettre malgré sa date postérieure. Fernand
 ne partit pour le Mexique qu'après avoir passé par l'école de
+Saumur.
 
 flanquer des coups de poings avec quelques-uns. Les autres
 sous-officiers de même. Enfin, heureusement, ils n'ont pas
@@ -302,6 +315,7 @@ commis de grandes bêtises.
 
 Nos chevaux sont dans un état admirable, nous n'en
 avons perdu que trois. On parle beaucoup des serpents de
+la Martinique, je n'en ai pas vu un seul. J'ai goûté à tous
 les fruits du pays, le coco, la banane, la goyave, l'arbre à
 pain, l'ananas, la sapotille, la canne à sucre, mais franchement tout cela ne vaut pas une pomme. Le tabac est détestable et extrêmement cher.
 
@@ -335,6 +349,7 @@ séjour sous la tente est assez pénible dans ces parages
 
 Le vice-roi d'Égypte nous a donné un bataillon de nègres
 du Soudan. Cette race a la chance d'être réfractaire à la
+fièvre jaune.
 
 Le lendemain de notre débarquement, une affreuse tempête a détruit nos tentes, nous y voyions, au plus fort de la
 chaleur, dormir en plein soleil. La vente fonctionnait avec un
@@ -416,6 +431,7 @@ petits comme un crayon dont la morsure est très dangereuse; le remède consiste
 attaqué, c'est le seul moyen d'échapper à la mort; d'autres,
 gros comme ma cuisse, pétrissent leur proie dans leurs
 plis et la gobent comme une cerise, mais ils ne sont pas
+venimeux.
 
 *M. de Tucé à madame Alix Payen*
 
@@ -456,7 +472,7 @@ et de bananiers. (1)
 A Orizaba, les maisons n'ont généralement qu'un rez-dechaussée; d'immenses toits de tuile débordent sur la rue et
 protègent contre le soleil. Les habitants ne nous accueillent
 pas trop mal, mais tout est pillé et brûlé. Les bêtes de
-somme et les moyens de transport manquent presque com-
+somme et les moyens de transport manquent presque complètement.
 
 Après avoir traversé des montagnes très difficiles, nous
 voici dans une plaine admirable, très bien cultivée, où l'on
@@ -500,6 +516,7 @@ rouge et brodée de laine par en bas, une basquine et un
 dames riches ont le *tapalo*, châle en soie blanche ou noire,
 qu'elles savent draper avec beaucoup de grâce; souvent
 elles s'en enveloppent le visage et ne laissent voir que leurs
+yeux brillants.
 
 Les Indiens sont vêtus du *zarape*, pièce d'étoffe grossière,
 percée au centre d'un trou pour laisser passer la tête, et
@@ -512,7 +529,7 @@ seul les deux escadrons de mon régiment. (1)
 Tout n'est pas couleur de rose dans ce voyage et, à
 certaines choses dont la privation se fait vivement sentir.
 Ainsi nous ne mangeons plus de pain; celui que nous
-avons fait avec de la farine de maïs. Il y a longtemps
+avons eu fait avec de la farine de maïs. Il y a longtemps
 qu'il n'est plus question de vin, et malheureusement l'eau
 n'est pas toujours bonne; celle d'ici est sont mauvais, elle est
 
@@ -529,16 +546,20 @@ piastre (5 fr. 35) et le reste à l'avenant; aussi a-t-on jugé
 indispensable de nous donner un supplément de solde.
 
 Je crois que nous allons rester ici quelques jours pour
-protéger les moissons contre les guérillas; de nous nous
+protéger les moissons contre les guérillas; de là nous nous
 porterons probablement sur Puebla, où se tient presque
 toute l'armée mexicaine et où on nous assure qu'ils veulent
 faire sérieuse résistance.
+
+Je ne te dis rien de la politique du pays ni de la guerre
 
 que nous faisons, pour plusieurs raisons: La première
 c'est que je n'y comprends pas grand'chose; la seconde
 c'est qu'on nous assure que nos lettres sont décachetées.
 Je pense que l'honorable Monsieur qui remplit ces fonctions et auquel je présente mes civilités, voudra bien laisser
 passer celle-ci, en raison de ma discrétion, et qu'elle t'arrivera avec toutes mes amitiés pour ton mari et tes parents.
+
+Ton oncle d'Amérique,
 
 *M. de Tucé à madame Milliet*
 
@@ -565,19 +586,19 @@ nous rencontrer. Il est vrai que nous les avons un peu
 maltraitées dans plusieurs engagements.
 
 Le 12 de ce mois, nous avons un convoi de malades
-et de munitions, escorté par le devait être attaqué à
+et de munitions, escorté par le 51e, devait être attaqué à
 un certain passage. Nous nous y sommes rendus à la
-hâte, mais la bataillon du nous passant avant que les
+hâte, mais la bataillon du 51e, nous passant avant que les
 ennemis, nous a reçus par une grêle de balles qui n'a
 heureusement blessé personne, quelques plusieurs de nos
 hommes ainsi été atteints dans leur équipement ou le
 harnachement des chevaux. L'erreur reconnue, nous nous
 sommes portés en avant: un autre bataillon se trouvant
-engagé avec les Mexicains à environ une lieue de; nous
+engagé avec les Mexicains à environ une lieue de; là nous
 y sommes allés en grande hâte, et nous les avons chargés
 de suite. Ils étaient environ 200 cavaliers que nous avons
 sabrés et dispersés dans les montagnes, où nous n'avons
-les suivre. Nous n'avons en personne de blessé; seulement cinq chevaux tués; mais la journée a été un peu
+pu les suivre. Nous n'avons en personne de blessé; seulement cinq chevaux tués; mais la journée a été un peu
 rude. Partis le matin à six heures, nous ne sommes rentrés
 qu'à dix heures du soir, n'ayant guère mis pied à terre que
 trois quarts d'heure, car nous étions obligés de
@@ -599,7 +620,7 @@ pain de maïs... L'essentiel est qu'on a porte bien. Nous
 avons reçu pour nous remonter quelques chevaux mexicains. Quoi qu'en disent les romans, ce sont d'affreuses
 biques sans force et sans vitesse. Le moindre de nos chevaux arabes vaut mieux que les *mustangs* les plus vantés.
 
-Les troupes mexicaines auxquelles nous avons affaire
+Les troupes mexicaines auxquelles nous avons eu affaire
 sont assez bien armées: sabre, lance, mousqueton, mais
 mal vêtues; beaucoup de jeunes gens, presque des enfants.
 Ils tiennent bien au feu et tiraillent volontiers, mais
@@ -607,7 +628,7 @@ n'aiment pas à se laisser joindre par nos cavaliers et se
 sauvent en se débarrassant de leurs armes.
 
 Nous allons, je pense, nous porter en avant et entourer
-Puebla dont on enfin commencer le siège. Il nous arrive
+Puebla dont on va enfin commencer le siège. Il nous arrive
 à ce sujet les bruits les plus contradictoires: tantôt les
 Mexicains doivent se rendre à notre approche; tantôt ils
 vont faire une défense héroïque, et la place regorge de
@@ -619,6 +640,10 @@ J'écris à Fernand pour lui donner des nouvelles de ses
 camarades et le consoler un peu de n'être pas avec moi.
 
 Adieu, mes bons amis, je vous aime et vous embrasse
+tendrement.
+
+Devant Puebla. — Combat de Cholula. — Combat d'Atlixco.
+— Bataille de San Lorenzo. — Prise de Puebla.
 
 Devant Puebla. — Combat de Cholula. — Combat d'Atlixco.
 — Bataille de San Lorenzo. — Prise de Puebla.
@@ -661,6 +686,7 @@ Vous avez quitté votre patrie, vos familles, et malheureusement beaucoup d'entr
 ici, et pourquoi, pour qui? Pour les réclamations injustes
 de vils agioteurs, qui ne sont pas même Français, pour
 rétablir ce que vous avez renversé dans votre immortelle
+Révolution de 1789.
 
 *M. de Tucé à madame Milliet*
 
@@ -700,9 +726,10 @@ hommes; ils avaient pour les premiers. Heureusement
 nous n'étions pas loin d'eux; nos Chasseurs se sont jetés
 dessus à corps perdu et les ont mis en déroute. (2) Nous
 n'avons aucun un régiment entier, les Lanciers rouges du
-Nouveau-Léon. Ce combat, qui a fait honneur au Chasseurs d'Afrique, est connu sous le nom de combat de
-Cholula. Nous avons 2 hommes tués et 16 blessés, dont
-deux capitaines. Pour moi, j'ai le bonheur d'en sortir sain
+Nouveau-Léon. Ce combat, qui a fait honneur au 3e
+Chasseurs d'Afrique, est connu sous le nom de combat de
+Cholula. Nous avons eu 2 hommes tués et 16 blessés, dont
+deux capitaines. Pour moi, j'ai eu le bonheur d'en sortir sain
 et sauf, après avoir culbuté avec mon cheval qui a été
 parfaitement pendant toute la bataille. J'en avais reçu un autre
 
@@ -724,12 +751,13 @@ peu la joie de notre succès. La nuit était si noire que nous
 trouvions difficilement notre chemin; le général eut l'heureuse idée de réquisitionner ces grandes lanternes d'église
 que l'on porte dans les processions, et c'est ainsi, dévotement éclairés, que nous rentrâmes au bivouac.
 
-Cette belle affaire, il y a des récompenses;
+Cette belle affaire, il y a eu des récompenses;
 trois croix de chevalier et huit médailles. Quant à moi j'ai
 été nommé officier de la Légion d'honneur. Le plus, si cela
 peut te rendre fière d'avoir un frère décoré de l'ordre du
 Medjidié classe, sois-le! Le Sultan vient de m'envoyer
 cette décoration pour les services que je lui ai rendus en
+Syrie.
 
 Aix et son mari m'envoyaient des lettres de recommandation pour des négociants du pays, m'assurant ainsi des
 relations agréables et des moyens de se procurer de
@@ -775,18 +803,20 @@ Marquez n'était pas parvenu à débarrasser son armée de ces nombreuses femmes
 
 Terribles après le combat, ces mégères se précipitent sur les morts et les blessés, les achèvent, les dépouillent, les déshabillent avec une célérité que n'atteindra jamais le plus pillard des bandits armés qui déshonorent le nom de soldat. (2)
 
-Les lenteurs et les tergiversations du général Forey avaient permis à Ortega de compléter les fortifications de la ville assiégée. A tout propos, très habilement, Juarez affirmait sa sympathie pour la France, et ses proclamations étaient véridiques, lorsqu'elles assuraient que Napoléon III avait été trompé: « Sans cela, jamais l'Empereur n'aurait l'idée d'attenter à l'indépendance d'un peuple, pour lui imposer un gouvernement abhorré. »
+Les lenteurs et les tergiversations du général Forey avaient permis à Ortega de compléter les fortifications de la ville assiégée. A tout propos, très habilement, Juarez affirmait sa sympathie pour la France, et ses proclamations étaient véridiques, lorsqu'elles assuraient que Napoléon III avait été trompé: « Sans cela, jamais l'Empereur n'aurait eu l'idée d'attenter à l'indépendance d'un peuple, pour lui imposer un gouvernement abhorré. »
 Marquez, qui connaissait bien les fortifications de
 
 (2) « On enrôle l'Indien par force, sous les drapeaux du parti qui passe dans son village. Il se bat ma foi très bien mais avec une insouciance complète, pour le compte de n'importe qui. » — P. LAURENT (*Journal de marche*)
 
-Puebla, conseillait d'attaquer la place par le Sud et par le fort Carmen. Forey préféra diriger ses efforts contre le fort San Xavier, du côté de l'Ouest. Il était dupe des affirmations mensongères de M. de Saligny, assurant que « la population tout entière attendait impatiemment sa délivrance, prête à tomber aux genoux du vainqueur ».
+Puebla, conseillait d'attaquer la place par le Sud et par le fort Carmen. Forey préféra diriger ses efforts contre le fort San Xavier, du côté de l'Ouest. Il était dupe des affirmations mensongères de M. de Saligny, assurant que « la population tout entière attendait impatiemment sa délivrance, prête à tomber aux genoux du vainqueur
 
-*Deux escadrons à cheval, demain à 6 heures; deux jours de vivres; n'emmener que des chevaux en très bon état, laisser au camp les indisponibles et les mulets de bât; colonne légère; absence présumée de quatre à cinq jours. Le commandant de Tucé prendra le commandement et ira se mettre à la disposition du colonel de Brincourt, qui en ravitaillement à Atlixco. (1)*
+avril 1863. ».
+
+*Deux escadrons à cheval, demain à 6 heures; deux jours de vivres; n'emmener que des chevaux en très bon état, laisser au camp les indisponibles et les mulets de bât; colonne légère; absence présumée de quatre à cinq jours. Le commandant de Tucé prendra le commandement et ira se mettre à la disposition du colonel de Brincourt, qui va en ravitaillement à Atlixco. (1)*
 
 M. de Tucé à madame Milliet
 
-Je viens d'être très heureux. J'ai livré avec mes Chasseurs un combat de cavalerie qui a des résultats magnifiques.
+Je viens d'être très heureux. J'ai livré avec mes Chasseurs un combat de cavalerie qui a eu des résultats magnifiques.
 
 (1) M. du Barail explique dans ses *Souvenirs* pourquoi il n'était pas ce jour-là à la tête de ses troupes. Le général Forey avait voulu que l'opération fût dirigée par le colonel de Brincourt, et M. du Barail, plus ancien que ce dernier, ne pouvait pas marcher sous ses ordres. C'est pour cela que les Chasseurs d'Afrique se trouvèrent commandés par M. de Tucé, simple chef d'escadrons.
 
@@ -800,7 +830,9 @@ Tandis que les troupes commandées par Etchegaray, chef d'état-major de Comonfo
 (1) *Expédition du Mexique*, page
 
 couchés sur le champ de bataille, et parmi les morts se trouvait le général Porfirio Garcia. Ce succès ne coûta cependant que trois chasseurs tués, deux officiers et sept chasseurs blessés. La cavalerie mexicaine alliée, qui se comporta bravement, eut dix-sept tués et trente-deux blessés.
-Le capitaine Paul Laurent, dans son *Journal de marche du Chasseurs d'Afrique*, ajoute à ce récit quelques détails pittoresques:
+Le capitaine Paul Laurent, dans son *Journal de marche du 3e Chasseurs d'Afrique*, ajoute à ce récit quelques détails pittoresques:
+
+avril.
 
 Je suis de très mauvaise humeur. J'avais découvert un établissement de bains, j'en profitais, et mon ordonnance avait emporté, pour la raccommoder, mon unique chemise, nos bagages étant restés au camp. On sonne à cheval par alerte: me voilà forcé de mettre mon spencer sans chemise et de partir ainsi. Il paraît que cela presse. Les cavaliers, à mesure qu'ils sont prêts, rejoignent au galop. Le commandant de Tucé est déjà en avant, à un kilomètre de la ville, avec ce qu'il a trouvé sous la main. Nous prenons le trot dans un chemin couvert, dont les berges, arrivant à la hauteur de nos têtes, nous cachaient à l'ennemi. Aux premiers coups de feu, le commandant de Tucé nous donna l'exemple, et d'un bond de son cheval, il fut sur la berge. Chaque cavalier l'imita individuellement, et nous sortîmes du chemin creux comme des diables d'une boîte. Mais la plaine, déserte d'ordinaire, est aujourd'hui occupée par douze escadrons mexicains formés en échelons. (1) Heureusement l'ennemi n'eut pas l'idée de nous charger avant que notre formation fût achevée. Nous y sommes, tout le monde a passé, et ces maladroits-là se sont contentés de nous opposer un feu de tirailleurs. Le commandant de Tucé nous montre le premier échelon du bout de son sabre et nous dit avec son air bonhomme: « A fond! et dans le tas! »
 
@@ -821,9 +853,9 @@ Le colonel du Barail au commandant de Tucé
 
 Cholula, le 17 avril 1863.
 
-*J'ai avec le plus grand intérêt et le plus vif plaisir le rapport que vous m'avez adressé sur le brillant combat que vous avez livré à la cavalerie mexicaine près d'Atlixco. Je vous renouvelle encore toutes mes chaleureuses félicitations, et je vous prie de les transmettre aux escadrons sous vos ordres, et surtout au qui a la plus grosse part dans le succès que vous avez obtenu.*
+*J'ai avec le plus grand intérêt et le plus vif plaisir le rapport que vous m'avez adressé sur le brillant combat que vous avez livré à la cavalerie mexicaine près d'Atlixco. Je vous renouvelle encore toutes mes chaleureuses félicitations, et je vous prie de les transmettre aux escadrons sous vos ordres, et surtout au 5e qui a eu la plus grosse part dans le succès que vous avez obtenu.*
 
-*C'est précisément parce que je sens très vivement tout l'honneur qu'il y a à commander une pareille troupe, que je cherche par tous les moyens possibles à récompenser de mon mieux ces braves gens, sans lesquels les officiers, si bons qu'ils fussent, ne pourraient pas remporter l'avantage sur un ennemi peut-être quatre fois plus nombreux. Aussi ai-je avec quelque regret que vous n'avez proposé pour la croix aucun sous-officier ou soldat. — Zimmer, Mattu devaient être cependant dans les conditions à obtenir au moins ce grand témoignage de satisfaction.*
+*C'est précisément parce que je sens très vivement tout l'honneur qu'il y a à commander une pareille troupe, que je cherche par tous les moyens possibles à récompenser de mon mieux ces braves gens, sans lesquels les officiers, si bons qu'ils fussent, ne pourraient pas remporter l'avantage sur un ennemi peut-être quatre fois plus nombreux. Aussi ai-je vu avec quelque regret que vous n'avez proposé pour la croix aucun sous-officier ou soldat. — Zimmer, Mattu devaient être cependant dans les conditions à obtenir au moins ce grand témoignage de satisfaction.*
 
 *Je n'ai pas à blâmer ce que vous avez fait, vous aviez*
 
@@ -844,9 +876,9 @@ M. de Tucé à madame Milliet
 
 Je suis actuellement à Cholula, où un grand nombre de familles se sont réfugiées pour fuir le siège de Puebla. C'est l'ancienne ville des Aztèques et on y voit les restes de plusieurs pyramides ou *Téocalis*, sur le sommet desquelles les Mexicains offraient les sacrifices humains. Sur l'une d'elles, assez bien conservée, on a bâti une jolie église.
 Sans avoir toutes nos aises, nous ne sommes pas trop mal ici. On loge dans les maisons et le service n'est pas pénible: quelques reconnaissances du côté de l'armée mexicaine qui tient la campagne sous les ordres du général Comonfort, et dont les avant-postes sont à 6 kilomètres de nous. On a converti une église en hôpital où l'on transporte les fiévreux du corps de siège.
-Puebla est à 10 kilomètres de Cholula; le siège n'avance pas. La ville est fortifiée au delà de toute prévision, et nos moyens d'attaque sont tout à fait insuffisants. Les rues tirées au cordeau et se croisant à angle droit, forment des pâtés de maisons ou *cadres*, et chacun est converti en citadelle, dont il faut entreprendre le siège. Les édifices publics, églises, couvents, etc... sont également devenus des forteresses. Sur 89 cadres, nous en avons pris 7, et sur 73 édifices publics, nous en avons 3. Nous perdons beaucoup de monde. Le Zouaves a un bataillon presque détruit, il n'y reste qu'un officier. — La saison des pluies approche et encore compliquer les difficultés. Comment sortir de
+Puebla est à 10 kilomètres de Cholula; le siège n'avance pas. La ville est fortifiée au delà de toute prévision, et nos moyens d'attaque sont tout à fait insuffisants. Les rues tirées au cordeau et se croisant à angle droit, forment des pâtés de maisons ou *cadres*, et chacun est converti en citadelle, dont il faut entreprendre le siège. Les édifices publics, églises, couvents, etc... sont également devenus des forteresses. Sur 89 cadres, nous en avons pris 7, et sur 73 édifices publics, nous en avons 3. Nous perdons beaucoup de monde. Le 1er Zouaves a eu un bataillon presque détruit, il n'y reste qu'un officier. — La saison des pluies approche et va encore compliquer les difficultés. Comment sortir de
 
-sans renforts? et ils ne sont guère possibles avant le mois d'octobre, à cause de la fièvre jaune qui sévit tout l'été à Vera-Cruz. — On prétend que Mexico veut imiter la défense de Puebla et se fortifie également. *Si* nous entrons à Puebla, la ville sera complètement détruite. C'est cependant une grande et bien belle ville.
+là sans renforts? et ils ne sont guère possibles avant le mois d'octobre, à cause de la fièvre jaune qui sévit tout l'été à Vera-Cruz. — On prétend que Mexico veut imiter la défense de Puebla et se fortifie également. *Si* nous entrons à Puebla, la ville sera complètement détruite. C'est cependant une grande et bien belle ville.
 Je pense souvent à vous et ne tiens pas le gouvernement quitte à moins de six mois de congé en rentrant. Ce n'est pas trop pour vous raconter toutes mes aventures. En attendant, je vo[u]s embrasse. Ton frère et ami.
 
 Malgré l'énergie de ses défenseurs, « l'arrogante Puebla » ne pouvait plus résister bien longtemps. Le fort San Xavier tombait en ruines, une quatrième parallèle avait été ouverte à 70 mètres du bastion attaqué; le 29 mars, Bazaine commandait l'assaut. Chasseurs à pied et zouaves s'élancèrent sur les parapets malgré une vive fusillade. Balles, boulets, bombes et mitraille, rien n'arrêta leur élan et le drapeau tricolore flotta bientôt sur le fort.
@@ -867,7 +899,7 @@ Le général Bazaine, après cette brillante affaire, où il avait fait preuve d
 
 De jour, de nuit, dans la tranchée, au bivouac, on voyait perpétuellement Bazaine circuler sans faste, sans escorte, à pied, la canne à la main, l'air bonhomme, causant familièrement avec tout le monde, plaisantant avec le soldat; l'écoutant, lui expliquant ce qu'il avait à faire et comment il devait le faire, marchant, en somme, très habilement à son but, qui était de supplanter son chef. (1)
 
-(1) Du Barail, page 436. « Le lendemain du combat de San Lorenzo, le colonel du Barail est venu attaquer San Martino avec deux escadrons du chasseurs d'Afrique, ayant pour toute infanterie deux bataillons mexicains, plaisantant avec la veille à l'armée de Comonfort; ces braves gens firent admirablement le coup de feu, à côté de nous, sur leurs camarades d'hier. » — P. LAURENT.
+(1) Du Barail, page 436. « Le lendemain du combat de San Lorenzo, le colonel du Barail est venu attaquer San Martino avec deux escadrons du 3e chasseurs d'Afrique, ayant pour toute infanterie deux bataillons mexicains, plaisantant avec la veille à l'armée de Comonfort; ces braves gens firent admirablement le coup de feu, à côté de nous, sur leurs camarades d'hier. » — P. LAURENT.
 
 Jaloux de son subordonné, le général Forey lui refusa l'autorisation de poursuivre l'ennemi en déroute.
 
@@ -895,14 +927,14 @@ Il n'y a pas de convention écrite, répondit le général Forey, mais il y a le
 
 Les officiers mexicains furent envoyés en France comme prisonniers de guerre. Quant aux simples soldats, habitués à l'obéissance passive, ils ne se souciaient guère de politique; cinq mille d'entre eux consentirent à être incorporés dans l'armée cléricale
 
-(2) Thiers n'a pas ce noble langage après la Commune.
+(2) Thiers n'a pas eu ce noble langage après la Commune.
 
 du général Marquez. Les autres furent employés à la construction du chemin de fer dans les parages malsains des Terres-Chaudes. (1)
 
 M. de Tucé à madame Milliet
 
 ... Le 19 mai, nous avons fait notre entrée dans Puebla. Pas un habitant dans les rues, pas une fenêtre ouverte, partout le silence et le deuil. On eût dit une ville morte. C'était très émouvant. Sur la grande place que des portiques entourent de trois côtés, se trouve la cathédrale. C'est la plus belle et la plus riche que j'aie jamais vue, avec ses portes revêtues d'ornements de bronze, ses deux tours majestueuses, sa coupole de faïence jaune et verte et tout un peuple de statues de marbre. Elle n'a pas trop souffert du siège, mais la plupart des monuments ont été complètement ruinés par nos obus.
-C'est à Cholula que le général de Mirandol a ramené la cavalerie, et c'est que le clergé vient de célébrer en grande pompe nos succès, « partageant son enthousiasme entre l'envahisseur et le bon Dieu ».
+C'est à Cholula que le général de Mirandol a ramené la cavalerie, et c'est là que le clergé vient de célébrer en grande pompe nos succès, « partageant son enthousiasme entre l'envahisseur et le bon Dieu ».
 
 Je complète le récit sommaire de M. de Tucé par quelques mots empruntés à la pittoresque description de M. du Barail:
 
@@ -925,24 +957,24 @@ Les musiciens, gorgés de pulque, faisaient rage toute la nuit. A la fin, n'y te
 
 *Voici quelques extraits de l'article qui parut dans l'Illustration le 27 juin
 
-Les deux escadrons du Chasseurs d'Afrique et les 150 chasseurs du colonel Lapena, sous les ordres du commandant de Tucé, partirent rapidement sur la gauche barrer la route à la cavalerie qui allait menacer notre convoi. Vers les 11 heures, la colonne du Chasseurs d'Afrique, en débouchant sur le plateau d'Acacopan, rencontrait l'ennemi à 200 mètres sur sa droite. Les Mexicains nous attendaient de pied ferme dans le plus grand silence... Alors on peut se compter. Trois cents contre quinze cents! Quel parti prendre? Le commandant de Tucé, sabre en main, se retourne vers sa poignée d'hommes en criant: « Chargez, et à fond! » Les escadrons s'ébranlent; les Mexicains font une décharge à 30 mètres et croisent la lance. La mêlée commence, puis grâce à la poussière, on ne voit plus rien. Sur tous les points du plateau, ce sont des combats singuliers. Par la bravoure du colonel Lapena, cinq chasseurs d'Afrique, pris au lasso et garrotés, sont délivrés. Une demi-heure après, les régiments mexicains se reforment en masse. La charge recommence. Le colonel Carillo, du régiment d'Iturbide, tombe mort. Le payeur général de l'armée, don Manuel Gallegos, est fait prisonnier. Le général de cavalerie Porfirio Garcia de Léon, après avoir massacrer toute son escorte, est tué par M. Yarka, brave officier valaque, attaché au Chasseurs d'Afrique, qui vient d'essuyer le feu du général à bout portant. Les Mexicains, mis en pleine déroute, fuient dans la direction du pont, où ils sont accueillis comme le Zouaves sait accueillir. Les Chasseurs d'Afrique ramenait à Atlixco blessés et prisonniers: les trompettes, coiffés des casques des Lanciers d'Iturbide, sonnaient la marche; chaque chasseur portait au moins une lance.
+Les deux escadrons du 3e Chasseurs d'Afrique et les 150 chasseurs du colonel Lapena, sous les ordres du commandant de Tucé, partirent rapidement sur la gauche barrer la route à la cavalerie qui allait menacer notre convoi. Vers les 11 heures, la colonne du 3e Chasseurs d'Afrique, en débouchant sur le plateau d'Acacopan, rencontrait l'ennemi à 200 mètres sur sa droite. Les Mexicains nous attendaient de pied ferme dans le plus grand silence... Alors on peut se compter. Trois cents contre quinze cents! Quel parti prendre? Le commandant de Tucé, sabre en main, se retourne vers sa poignée d'hommes en criant: « Chargez, et à fond! » Les escadrons s'ébranlent; les Mexicains font une décharge à 30 mètres et croisent la lance. La mêlée commence, puis grâce à la poussière, on ne voit plus rien. Sur tous les points du plateau, ce sont des combats singuliers. Par la bravoure du colonel Lapena, cinq chasseurs d'Afrique, pris au lasso et garrotés, sont délivrés. Une demi-heure après, les régiments mexicains se reforment en masse. La charge recommence. Le colonel Carillo, du régiment d'Iturbide, tombe mort. Le payeur général de l'armée, don Manuel Gallegos, est fait prisonnier. Le général de cavalerie Porfirio Garcia de Léon, après avoir vu massacrer toute son escorte, est tué par M. Yarka, brave officier valaque, attaché au 3e Chasseurs d'Afrique, qui vient d'essuyer le feu du général à bout portant. Les Mexicains, mis en pleine déroute, fuient dans la direction du pont, où ils sont accueillis comme le 1er Zouaves sait accueillir. Les 3e Chasseurs d'Afrique ramenait à Atlixco blessés et prisonniers: les trompettes, coiffés des casques des Lanciers d'Iturbide, sonnaient la marche; chaque chasseur portait au moins une lance.
 
 Une heure après, le régiment allait enterrer ses morts dans le grand cimetière de la ville. Le cortège était nombreux. Le brancard était beau pour les braves tombés au champ de bataille, car leurs corps reposaient sur les lances prises à l'ennemi.
-Le lendemain, le général Uraga accusait une perte de 600 hommes, et en souvenir des cruels coups de sabre donnés par les chasseurs, laissait comme vengeance au Chasseurs d'Afrique le surnom de *bouchers bleus (carniceros azules)*.
+Le lendemain, le général Uraga accusait une perte de 600 hommes, et en souvenir des cruels coups de sabre donnés par les chasseurs, laissait comme vengeance au 3e Chasseurs d'Afrique le surnom de *bouchers bleus (carniceros azules)*.
 
 Fernand Milliet à sa sœur Alix
 
-... Je te remercie du journal que tu m'as envoyé. Tu ne saurais croire avec quel plaisir j'ai tous ces détails concernant mon oncle, et le surnom de *bouchers bleus* donné à mon régiment me fait regretter plus que jamais de ne pas être parti au Mexique. J'ai reçu une lettre de Manière qui me cite seulement les noms de ceux qui ont été médaillés et de ceux qui ont été tués.
+... Je te remercie du journal que tu m'as envoyé. Tu ne saurais croire avec quel plaisir j'ai lu tous ces détails concernant mon oncle, et le surnom de *bouchers bleus* donné à mon régiment me fait regretter plus que jamais de ne pas être parti au Mexique. J'ai reçu une lettre de Manière qui me cite seulement les noms de ceux qui ont été médaillés et de ceux qui ont été tués.
 
 Madame Milliet à sa fille Alix
 
-Nous avons reçu des nouvelles de Fernand qui enrage de ne pas être au Mexique. Il espère que la guerre ne sera pas finie avant qu'il puisse y aller. Louise me fait des reproches sur la manière dont j'ai élevé Fernand: Je n'aurais jamais lui donner des soldats de plomb, ni des images de soldats. Chaque fois qu'il en aurait ou aurais parler, j'aurais lui dire que c'étaient des gens fort méchants, qu'on les mettait en prison, et qu'ils étaient très malheureux. Après cela il n'aurait pas l'idée de se faire militaire.
+Nous avons reçu des nouvelles de Fernand qui enrage de ne pas être au Mexique. Il espère que la guerre ne sera pas finie avant qu'il puisse y aller. Louise me fait des reproches sur la manière dont j'ai élevé Fernand: Je n'aurais jamais dû lui donner des soldats de plomb, ni des images de soldats. Chaque fois qu'il en aurait vu ou aurais parler, j'aurais dû lui dire que c'étaient des gens fort méchants, qu'on les mettait en prison, et qu'ils étaient très malheureux. Après cela il n'aurait pas eu l'idée de se faire militaire.
 
 Le 18 mai, un décret impérial confirmait la nomination de M. de Tucé au grade d'officier de la Légion d'honneur, avec la mention suivante: 26 ans de services,
 
 6 campagnes, chevalier du 29 décembre 1860, a très vaillamment conduit ses escadrons à la charge du combat de cavalerie de Cholula; prendra rang au 26 mars.
 Le *Moniteur* du 17 juin publia un rapport du général commandant en chef à S. Ex. le Ministre de la Guerre, citant la brillante affaire d'Atlixco, qu'avaient eue, le 14 avril, les escadrons du commandant de Tucé.
-Le 9 juillet, décret impérial qui le nomme à l'emploi de lieutenant-colonel au régiment de Chasseurs à cheval.
+Le 9 juillet, décret impérial qui le nomme à l'emploi de lieutenant-colonel au 12e régiment de Chasseurs à cheval.
 
 Entrée à Mexico. — Les trois Caciques. — Une bande de brigands. — Départ du maréchal Forey.
 
@@ -976,7 +1008,7 @@ Almonte, bien que fils d'un célèbre curé libéral, se montra l'un des plus r�
 (1) Le Triumvirat rétablit les titres de noblesse et l'ordre de Guadalupe, institué autrefois par Iturbide, avec de somptueuses pensions.
 
 arriérées, « un mulet obstiné dans l'immobilité; il regrettait le Tribunal du Saint-Office et les autodafés ». (1)
-Ce qu'il regrettait par-dessus tout, c'étaient ces beaux biens de mainmorte dont une loi avait dépouillé le clergé et que ni Forey, ni l'empereur lui-même n'auraient lui rendre. (2)
+Ce qu'il regrettait par-dessus tout, c'étaient ces beaux biens de mainmorte dont une loi avait dépouillé le clergé et que ni Forey, ni l'empereur lui-même n'auraient pu lui rendre. (2)
 Dès que la Junte eut décrété le rétablissement de la monarchie, Napoléon III s'empressa d'offrir la couronne du Mexique à son protégé, l'archiduc Maximilien d'Autriche.
 
 M. de Tucé à madame Milliet
@@ -986,25 +1018,29 @@ Je ne vais pas souvent à Mexico, j'y ai pourtant passé toute la journée d'hie
 
 (2) « Ces biens étaient si considérables qu'ils immobilisaient une valeur d'un milliard environ. La captation et les abus d'autorité n'avaient pas été étrangers à cette accumulation de richesses si contraire à l'esprit de renoncement. » — DE KÉRATRY, page
 
-passionne malgré soi à cette lutte. — On nous promet un beau bal que doivent nous rendre les habitants de Mexico. S'il ne faut que de l'argent, on n'en aura jamais de plus magnifique, car la richesse de la plupart des particuliers est quelque chose d'inouï. Un monsieur qui demeure à côté de moi possède une mine qu'il loue 50.000 piastres, (1) et plusieurs Mexicains possèdent des fortunes semblables. Tu dois penser qu'un pays où il y a tant d'argent, sa valeur n'est pas la même qu'en France: tous les objets de consommation et de luxe sont à un prix exorbitant: 100 fr. un pantalon, 350 une tunique d'officier d'infanterie, etc...
+passionne malgré soi à cette lutte. — On nous promet un beau bal que doivent nous rendre les habitants de Mexico. S'il ne faut que de l'argent, on n'en aura jamais vu de plus magnifique, car la richesse de la plupart des particuliers est quelque chose d'inouï. Un monsieur qui demeure à côté de moi possède une mine qu'il loue 50.000 piastres, (1) et plusieurs Mexicains possèdent des fortunes semblables. Tu dois penser qu'un pays où il y a tant d'argent, sa valeur n'est pas la même qu'en France: tous les objets de consommation et de luxe sont à un prix exorbitant: 100 fr. un pantalon, 350 une tunique d'officier d'infanterie, etc...
 J'ai visité le Musée de Mexico; il y a deux ou trois choses curieuses et belles, telles que le Zodiaque et la Pierre des sacrifices, qui servait au culte des anciens Aztèques, mais on est étonné de voir qu'il n'existe pas plus de traces du passé d'un peuple qui avait sa civilisation, sa religion et ses arts. Probablement les Espagnols ont détruit toutes ces images pour y substituer les leurs; c'est seulement changer d'idolâtrie.
 
-... Il faudra qu'on nous envoie des renforts: ce n'est pas avec une vingtaine de mille hommes que l'on peut espérer pacifier un pays grand comme l'Europe. Puis, que veut-on? Personne ne le sait. On dit bien que nous ne voulons servir aucun parti, mais la nomination du Gouvernement provisoire prouve le contraire. Les arrestations, qui servent souvent des rancunes personnelles, le prouvent aussi.
-Un décret punit de 50 piastres celui qui travaille le dimanche sans avoir entendu la messe et obtenu la permission du curé; et à défaut des cinquante piastres, cinquante jours de prison avec travail forcé. — Cela a fait si mauvais effet qu'on a rapporter le décret. — L'état civil est remis entre les mains des prêtres. — On attribue ces mesures à l'influence de M. de Saligny. On prétend qu'il est rappelé. Je le désire, car je crois qu'il a fait beaucoup de mal, et,
+juillet 1863. ...
+
+Il faudra qu'on nous envoie des renforts: ce n'est pas avec une vingtaine de mille hommes que l'on peut espérer pacifier un pays grand comme l'Europe. Puis, que veut-on? Personne ne le sait. On dit bien que nous ne voulons servir aucun parti, mais la nomination du Gouvernement provisoire prouve le contraire. Les arrestations, qui servent souvent des rancunes personnelles, le prouvent aussi.
+Un décret punit de 50 piastres celui qui travaille le dimanche sans avoir entendu la messe et obtenu la permission du curé; et à défaut des cinquante piastres, cinquante jours de prison avec travail forcé. — Cela a fait si mauvais effet qu'on a dû rapporter le décret. — L'état civil est remis entre les mains des prêtres. — On attribue ces mesures à l'influence de M. de Saligny. On prétend qu'il est rappelé. Je le désire, car je crois qu'il a fait beaucoup de mal, et,
 
 (1) A 5 francs 37 la piastre.
 
 d'après ce qu'on en dit, je le considère comme un coquin très fin et très adroit qui se joue du général Forey. Celui-ci n'est pas plus malin diplomate que fameux général. Mais je ne veux pas en dire de mal, s'il me fait passer lieutenant-colonel...
 De la Vera-Cruz les lettres arrivent, mais les paquets n'arrivent pas. — Pour la nourriture, excepté le vin, rien ne nous manque et nous vivons plus ou moins bien, selon les chefs de popote qui font chacun leur mois. Il y en a qui ont même le talent de faire paraître quelquefois sur la table l'entremets sucré; ce sont de beaux jours que ceux-là, et la crème au chocolat est fêtée comme tu peux le penser. Notre popote est toujours de cinq: le médecin, le vétérinaire, le payeur, l'adjudant-major et moi. Nous nous entendons très bien et vivons fort agréablement.
 
-... Je suis encore à Tacubaya, faisant de temps à autre des excursions contre des bandes de voleurs. J'en ai arrêté et pris une de trois cents, il y a quelques jours, de concert avec des troupes mexicaines.
+juillet 1863. ...
+
+Je suis encore à Tacubaya, faisant de temps à autre des excursions contre des bandes de voleurs. J'en ai arrêté et pris une de trois cents, il y a quelques jours, de concert avec des troupes mexicaines.
 
 Le brigandage était à l'état endémique depuis de longues années dans tout le pays. Sous prétexte de politique, des bandes de voleurs fortement organisées pillaient les villages, les haciendas et détroussaient les voyageurs. Un certain Buitron, célèbre chef de bande, s'était donné d'abord pour un fougueux libéral, puis, en présence de nos succès, il se convertit soudain à la bonne cause; depuis lors il ne volait plus qu'au nom du trône et de l'autel. Il avait installé son quartier général à San Angel, dans un couvent fortifié, ce qui ne l'empêchait pas de venir de temps en temps à Mexico pour ses plaisirs. Un soir, le général Bazaine, fatigué
 
 des plaintes qu'il recevait de tous côtés, se décida à le faire arrêter. Buitron fut pris à l'improviste dans une maison de jeu, et, avant que les brigands pussent être informés du sort de leur chef, M. de Tucé reçut l'ordre de s'emparer de toute la bande.
 Le capitaine Laurent a raconté avec beaucoup de verve cette petite expédition. J'abrège, en le rectifiant, son amusant récit:
 
-« Avant le jour, le couvent est cerné; les chasseurs d'Afrique occupent tous les sentiers. La garnison s'est endormie après une nuit d'orgie; la grande porte du couvent n'a pas même un factionnaire. Deux chasseurs d'Afrique mettent pied à terre et frappent à coups redoublés. La porte s'entr'ouvre, un Mexicain passe sa tête effarée et regarde avec des yeux encore gros de sommeil. Avant qu'il ait le temps de revenir de son étonnement, le peloton d'avant-garde se précipite sous la voûte et saute sur le ratelier d'armes; le poste mexicain se réveille prisonnier. Les chasseurs à pied entraient par toutes les fenêtres du couvent, pendant que les chasseurs d'Afrique s'emparaient des chevaux dans les écuries.
+« Avant le jour, le couvent est cerné; les chasseurs d'Afrique occupent tous les sentiers. La garnison s'est endormie après une nuit d'orgie; la grande porte du couvent n'a pas même un factionnaire. Deux chasseurs d'Afrique mettent pied à terre et frappent à coups redoublés. La porte s'entr'ouvre, un Mexicain passe sa tête effarée et regarde avec des yeux encore gros de sommeil. Avant qu'il ait eu le temps de revenir de son étonnement, le peloton d'avant-garde se précipite sous la voûte et saute sur le ratelier d'armes; le poste mexicain se réveille prisonnier. Les chasseurs à pied entraient par toutes les fenêtres du couvent, pendant que les chasseurs d'Afrique s'emparaient des chevaux dans les écuries.
 « Buitron avait demandé au général Marquez de la solde pour un nombre d'hommes double de celui qu'il avait. Nous allons les compter: Un trompette sonne l'appel. Tous les hommes viennent, l'oreille basse et sans armes, se mettre au rang. Ainsi, sans avoir brûlé une cartouche, nous tenons prisonniers les trois cent cinquante bandits qui désolaient la vallée de Mexico.
 « Trois cents magnifiques chevaux (1) — les bandits,
 
@@ -1016,22 +1052,22 @@ ayant le choix, prennent toujours les meilleurs — tombent entre nos mains avec
 
 M. de Tucé à madame Milliet
 
-... Le mauvais temps durer jusqu'au mois d'octobre. Il est question de nous faire avancer vers le Nord, pour disperser les forces que Juarez essaie de réunir. Ce sera un long voyage, car les distances sont énormes dans cet immense Etat.
-La Commission qui offrir le sceptre à Maximilien, part, je crois, en même temps que cette lettre. (1) Le sceptre est
+... Le mauvais temps va durer jusqu'au mois d'octobre. Il est question de nous faire avancer vers le Nord, pour disperser les forces que Juarez essaie de réunir. Ce sera un long voyage, car les distances sont énormes dans cet immense Etat.
+La Commission qui va offrir le sceptre à Maximilien, part, je crois, en même temps que cette lettre. (1) Le sceptre est
 
 (1) La députation envoyée à Miramar comprenait MM. Guttierez l'espagnol Hidalgo, le général Woll et le Père Miranda.
 
 un petit bâton artistement orné et décoré, fabriqué à Mexico. Il est en or, bien entendu, mais creux; il sera déposé après en être un rentremant le procès-verbal de la séance de la Junte qui le nomme empereur. — Le pauvre homme prendra une lourde charge, s'il accepte et, malgré les bonnes intentions qu'il peut avoir, aura bien du mal à tirer quelque chose de bon d'une race aussi corrompue. Si de moins on voulait faire de ce pays une possession française, ce serait un but pour lequel on pourrait travailler, avec l'espoir de rentrer un peu dans la dépense qui dépasse tout ce que l'on peut imaginer. (1)
-Si nous restons ici, ce n'est pas 30 mille hommes qu'il faut, c'est au moins 60 mille, sous les ordres d'un autre chef que le maréchal Forey. Il y a ici un général très capable sous tous les rapports, et qui inspire une grande confiance à l'armée, c'est le général Bazaine. On dit qu'il a l'intention de se prendre allez aussi; il sera fort regretté. C'est lui qui commandait le 8 mai à la bataille de San Lorenzo, où on a détruit une partie de l'armée de Comonfort, et près le convoi qu'il voulait faire entrer à Puebla; il a conduit cette opération d'une façon très remarquable. Je crois l'avoir déjà rendu compte de cette bataille à laquelle j'ai assisté. Aussi, n'ai-je même été cité par mon colonel, mais de petites considérations ayant pour but de favoriser des officiers qui n'avaient pas encore l'occasion d'obtenir des récompenses, l'ont fait passer sur ce fait qui est de l'ordre de l'armée.
-Tu me demandes si le service des ambulances est bien organisé. Oui, il l'est aussi bien que possible; ce qui ne vent pas dire que, pendant les marches, les malades aient toutes leurs aises; mais les hôpitaux sont bien tenus; il n'y manque rien. Le médecin en chef, M. Hermann, est un habile homme. Je le connais beaucoup, il était avec moi à Kab-Elias. Les médecins sont autant d'excellents chirurgiens. Indépendamment de l'ambulance qui suit toute colonne un peu considérable, chaque régiment porte sur un mulet une pharmacie suffisante pour les premiers besoins,
+Si nous restons ici, ce n'est pas 30 mille hommes qu'il faut, c'est au moins 60 mille, sous les ordres d'un autre chef que le maréchal Forey. Il y a ici un général très capable sous tous les rapports, et qui inspire une grande confiance à l'armée, c'est le général Bazaine. On dit qu'il a l'intention de se prendre allez aussi; il sera fort regretté. C'est lui qui commandait le 8 mai à la bataille de San Lorenzo, où on a détruit une partie de l'armée de Comonfort, et près le convoi qu'il voulait faire entrer à Puebla; il a conduit cette opération d'une façon très remarquable. Je crois l'avoir déjà rendu compte de cette bataille à laquelle j'ai assisté. Aussi, n'ai-je même été cité par mon colonel, mais de petites considérations ayant pour but de favoriser des officiers qui n'avaient pas encore eu l'occasion d'obtenir des récompenses, l'ont fait passer sur ce fait qui est de l'ordre de l'armée.
+Tu me demandes si le service des ambulances est bien organisé. Oui, il l'est aussi bien que possible; ce qui ne va vent pas dire que, pendant les marches, les malades aient toutes leurs aises; mais les hôpitaux sont bien tenus; il n'y manque rien. Le médecin en chef, M. Hermann, est un habile homme. Je le connais beaucoup, il était avec moi à Kab-Elias. Les médecins sont autant d'excellents chirurgiens. Indépendamment de l'ambulance qui suit toute colonne un peu considérable, chaque régiment porte sur un mulet une pharmacie suffisante pour les premiers besoins,
 
 (1) Bazaine faisait répandre habilement cette idée.
 
 à la disposition de son médecin qui ne le quitte pas. Nous avons même dans chaque régiment de cavalerie une pharmacie vétérinaire, mais l'état sanitaire est excellent en dehors des Terres-Chaudes.
 Malgré les pluies, les matinées sont très belles toujours, et il ne pleut jamais, jamais, avant deux heures.
-Paul me demande s'il y a ici quelques tableaux de l'École espagnole. Je n'ai pas visiter l'École des Beaux-Arts de Mexico, où je vais très rarement... J'ai un Murillo dans la chapelle d'une hacienda, à Nopaluca, très beau; d'autres tableaux qui doivent être d'un maître, à la chapelle de l'hacienda de Zopiapian; dans l'église de Puebla, il y a de fort belles copies de Rubens: *Le Triomphe de la Foi*, par exemple; tous les autres tableaux ont été enlevés pendant le siège. Il y a quelques statues, entre autres celle d'un roi d'Espagne, dont M. de Humboldt fait grand cas; je ne partage pas son opinion; rien de plus lourd et de plus laid que le cheval.
+Paul me demande s'il y a ici quelques tableaux de l'École espagnole. Je n'ai pas pu visiter l'École des Beaux-Arts de Mexico, où je vais très rarement... J'ai vu un Murillo dans la chapelle d'une hacienda, à Nopaluca, très beau; d'autres tableaux qui doivent être d'un maître, à la chapelle de l'hacienda de Zopiapian; dans l'église de Puebla, il y a de fort belles copies de Rubens: *Le Triomphe de la Foi*, par exemple; tous les autres tableaux ont été enlevés pendant le siège. Il y a quelques statues, entre autres celle d'un roi d'Espagne, dont M. de Humboldt fait grand cas; je ne partage pas son opinion; rien de plus lourd et de plus laid que le cheval.
 Ton rêve qui t'a fait voir une belle ville avec de magnifiques monuments en ruines peut parfaitement s'appliquer à Mexico, et mieux encore à Vera-Cruz ou à Puebla. Nulle part au monde on ne peut voir autant de ruines qu'ici. Ce devait être bien beau il y a une centaine d'années; il en faudra bien autant pour rendre au pays toute sa splendeur.
-J'ai écrit à Fernand pour lui faire prendre un peu patience. Je pense qu'on le nommer maréchal des logis. — Je ne sais pas encore si on fera de moi un lieutenant-colonel; je ne saurai cela qu'après vous, si je suis nommé. Quant au colonel du Barail, il a l'assurance formelle de sa nomination au grade de général.
+J'ai écrit à Fernand pour lui faire prendre un peu patience. Je pense qu'on va le nommer maréchal des logis. — Je ne sais pas encore si on fera de moi un lieutenant-colonel; je ne saurai cela qu'après vous, si je suis nommé. Quant au colonel du Barail, il a l'assurance formelle de sa nomination au grade de général.
 
 Le 20 août, le courrier de France, si impatiemment attendu, apporta la liste officielle des récompenses; le général Forey recevait le bâton de maréchal, le colonel du Barail était nommé général; M. Margueritte, qui le remplaçait comme colonel au Chasseurs d'Afrique, était remplacé lui-même comme lieutenant-colonel par le commandant de Tucé.
 M. du Barail devenait le plus jeune des généraux de l'armée française.
@@ -1042,7 +1078,7 @@ Le maréchal Forey avait le droit d'en vouloir à cet astucieux diplomate auquel
 (1) M. de Saligny avait épousé mademoiselle Luz Ortiz, de famille mexicaine, ultra-cléricale. « Il était plus occupé de ses propres affaires que des intérêts de la France. » — MONTLUC.
 
 Le ministre de la guerre écrivait au général Bazaine:
-« M. le Maréchal Forey sera déjà bien loin du Mexique, quand vous recevrez cette lettre. Vous avez être frappé des fautes qui ont été commises depuis l'entrée à Mexico. Je ne doute pas que vous vous soyez déjà mis à l'œuvre pour réparer les fâcheuses mesures ordonnées par votre prédécesseur. » (1)
+« M. le Maréchal Forey sera déjà bien loin du Mexique, quand vous recevrez cette lettre. Vous avez dû être frappé des fautes qui ont été commises depuis l'entrée à Mexico. Je ne doute pas que vous vous soyez déjà mis à l'œuvre pour réparer les fâcheuses mesures ordonnées par votre prédécesseur. » (1)
 La proclamation que le maréchal Forey adressa aux troupes le 30 septembre, laisse deviner son chagrin. Très modestement, il attribue ses succès à la vaillance et au dévouement des soldats, bien plus qu'à son propre mérite. Puis il fait généreusement l'éloge de son successeur:
 
 « *Souvenez-vous de San Lorenzo où, à la tête de quelques bataillons, le général Bazaine a détruit tout un corps d'armée. Rappelez-vous que la prise du fort San Xavier a commencé le siège de Puebla, que celle du fort de Totiméhuacan l'a terminé, et que c'est sous son intelligente et vigoureuse direction que ces deux faits d'armes ont été accomplis.*
@@ -1061,10 +1097,10 @@ M. de Tucé à madame Milliet
 
 ... Le maréchal Forey est parti dimanche dernier. En nous quittant, il a exprimé ses regrets d'une façon si touchante que nous étions tous très émus. Nous ne pensions plus à son indécision, à ses lenteurs, mais à sa loyauté et à la réelle bienveillance qu'on devinait toujours sous la rudesse rébarbative de ses manières.
 C'est maintenant M. Bazaine qui commande l'expédition et qui a aussi les pouvoirs diplomatiques. On compte beaucoup sur lui, peut-être trop, car il lui sera difficile de satisfaire à tant d'intérêts divers. On dit que nous sommes ici pour longtemps. Je ne vois pas encore clairement le but de l'expédition. S'il faut régénérer le pays et faire d'honnêtes gens de tous les coquins qui l'habitent, ce sera long. On n'a pas idée d'une démoralisation pareille.
-Mes nouvelles fonctions n'ont rien changé à mes habitudes ni à mes occupations, seulement je suis président du Conseil de guerre, ce qui me fait aller plus souvent à Mexico pour siéger. Il y a des causes assez importantes et le code militaire est sévère. Il y parfois de la vie d'un homme.
+Mes nouvelles fonctions n'ont rien changé à mes habitudes ni à mes occupations, seulement je suis président du Conseil de guerre, ce qui me fait aller plus souvent à Mexico pour siéger. Il y a des causes assez importantes et le code militaire est sévère. Il y va parfois de la vie d'un homme.
 
 Tu diras à Louise que Manière lui élève une petite perruche verte qu'il a dénichée. J'espère pouvoir l'emporter; elle est très apprivoisée et baragouinera tout ce qu'on voudra.
-J'oubliais de vous dire que j'ai reçu le *Loir*, journal de Vendôme et l'*Avenir*, journal de Blois, dans lesquels il y a un article sur moi, signé de M. Chauvin, mais je crois que c'est d'Harcourt qui l'a fait. Il y est dit que je suis un grand homme et que Montoire est fier de m'avoir naître Il y en a une grande page. J'ai peur qu'on ne m'élève une statue sur la place. Il n'y a que d'Harcourt capable d'avoir écrit cela.
+J'oubliais de vous dire que j'ai reçu le *Loir*, journal de Vendôme et l'*Avenir*, journal de Blois, dans lesquels il y a un article sur moi, signé de M. Chauvin, mais je crois que c'est d'Harcourt qui l'a fait. Il y est dit que je suis un grand homme et que Montoire est fier de m'avoir vu naître Il y en a une grande page. J'ai peur qu'on ne m'élève une statue sur la place. Il n'y a que d'Harcourt capable d'avoir écrit cela.
 
 1863-1864
 
@@ -1091,7 +1127,7 @@ Bazaine avait une seconde mission: obtenir en faveur de Maximilien les suffrages
 
 ... Le temps du repos est passé. Me voici en route depuis le 15 octobre, et je ne sais pas trop quand je m'arrêterai. Je suis parti de Tacubaya avec le commandement d'une colonne composée d'infanterie, d'artillerie et de cavalerie, plus un fort convoi de munitions de toute espèce. J'ai voyagé pendant huit jours à travers les forêts et les montagnes, la cavalerie à pied, conduisant ses chevaux par la figure, passant par des endroits où jamais bête de somme n'avait passé, nos mulets dégringolant dans les précipices et les ravins. Il n'y avait aucune trace d'habitations ni d'habitants; nous bivouaquions dans les bois et sur le bord des torrents. Enfin nous avons rejoint le général de Bertier à Témascaltépec; il était temps, car les provisions commençaient à nous manquer.
 Nous sommes restés un jour à Témascaltépec. C'est une petite ville dans les montagnes où l'on exploitait les mines d'argent, mais depuis deux ans les usines ont été détruites par les bandes armées, et on ne fait plus rien.
-Je suis donc en ce moment à Toluca, recevant le matin l'ordre de partir le lendemain, et le soir contre-ordre. C'est la guerre: on se figure généralement que ce sont des coups de fusil, de sabre et de canon; ce n'est que l'exception; le fond se compose de marches et de contremarches très fatigantes. Heureusement je me porte toujours parfaitement.
+Je suis donc en ce moment à Toluca, recevant le matin l'ordre de partir le lendemain, et le soir contre-ordre. C'est là la guerre: on se figure généralement que ce sont des coups de fusil, de sabre et de canon; ce n'est que l'exception; le fond se compose de marches et de contremarches très fatigantes. Heureusement je me porte toujours parfaitement.
 Nous avons ici une force assez considérable de Mexicains alliés, que la France vient d'habiller et d'équiper. Ils imitent le troupier français le mieux qu'ils peuvent et ont beaucoup gagné depuis qu'ils sont avec nous. Je désire de tout mon cœur que cette armée s'organise complètement et devienne une force respectable, qui permette de se passer de nos services.
 La ville de Toluca est grande et bien bâtie, elle est plus agréable que Mexico qui, hors de la Place d'armes, n'est qu'un horrible infect. Seulement, il n'y a pas ici les beaux magasins, ni les ressources de la capitale, ni d'aussi beaux monuments.
 
@@ -1103,7 +1139,7 @@ C'est ici, comme dans tout le Mexique, le pays du jeu, de la roulette, du *mont�
 
 Nous marchons toujours sans connaître le but et le terme de ce voyage. L'armée mexicaine se retire devant nous à
 
-mesure que nous avançons; c'est à peine si nous l'apercevons quelquefois. Cependant, en arrivant à Maravatio, mon peloton d'avant-garde a rencontré un escadron ennemi qui se retirait trop tard; il les a chargés et dispersés en leur tuant pas mal de monde. J'ai fait médailler un vieux soldat qui s'est très bien conduit.
+mesure que nous avançons; c'est à peine si nous l'apercevons quelquefois. Cependant, en arrivant à Maravatio, mon peloton d'avant-garde a rencontré un escadron ennemi qui se retirait trop tard; il les a chargés et dispersés en leur tuant pas mal de monde. J'ai fait médailler là un vieux soldat qui s'est très bien conduit.
 Le pays que nous parcourons n'est pas gai; ce sont d'immenses plaines entourées de montagnes volcaniques. Elles sont uniquement cultivées en maïs; c'est la nourriture pour les hommes et les animaux; nos chevaux ne mangent que cela. L'eau est très rare, et nous avons déjà fait des bivouacs où il n'y en avait pas du tout. Les villes sont toujours du même modèle, peu animées et le siège de leurs nombreux monuments, mais on n'y trouve rien comme ressources.
 Célaya est une grande ville d'environ 25,000 âmes; beaucoup d'églises et très peu de boutiques. Je me suis installé près de mes escadrons dans un pensionnat. J'ai donné congé aux élèves et me suis établi, avec mon lit de cantine, dans la salle d'études, d'où je viens d'écrire sur la chaire du professeur. Il y a sur la table *Les Aventures du jeune Télémaque*, en français. Les sentiments de bureau sont de fabrique française et me servent à renouveler les miens à peu de frais.
 Le pays est beaucoup plus haut que le plateau de Mexico; nous nous sommes rapprochés de l'Océan Pacifique, à l'entrée des Terres-Chaudes. C'est la même végétation que du côté de l'Est, mais l'air, que c'est moins malsain. Les pluies ont complètement cessé; nous n'en aurons plus avant le mois d'avril. La journée et la nuit sont chaudes, mais les matinées très froides: au lever du soleil, on grelotte dans son manteau, puis on s'essuie le front deux heures après.
@@ -1115,8 +1151,8 @@ Dis à Fernand de m'apporter ma selle, que j'ai laissée chez le sellier du rég
 Depuis le 15 octobre, je ne me suis pas arrêté plus de quatre jours dans un endroit. L'arrivée de Guadalajara et nous repartons pour Zacatécas, où l'on prétend que les débris de l'armée mexicaine se fortifient et nous attendent. Il y a 9 jours de marche d'ici à Zacatécas qui se trouve à 12 lieues de Mexico; où irons-nous ensuite?
 Voici la troisième fois que je viens à Lagos, et je vous ai même écrit déjà une fois de cette ville, mais le pourrite a été pris par les Mexicains, et quelques soldats qui l'accompagnaient ont été massacrés, ainsi que deux officiers suédois qui s'en retournaient dans leur pays.
 Quant au terme de la campagne, je l'aperçois de moins en moins. Malgré les discours et écrits, je doute que Maximilien vienne ici. Il doit avoir envoyé quelqu'un de confiance pour avoir des renseignements sûrs. S'il accepte après cela, il n'aura que ce qu'il mérite.
-J'apprends que le Chasseurs s'est embarqué le 20 décembre pour nous rejoindre... J'avais écrit au colonel de la Jaille pour le prier de m'envoyer Fernand. Je désire maintenant qu'il vienne. Le plus fort de la campagne est faite maintenant, mais il y a encore quelque chose à faire pour un jeune homme qui a envie d'arriver...
-Le corps auquel j'étais attaché revient à Mexico, mon ennemi me tient, et il ne reste plus avec moi qu'une batterie d'artillerie et ma rentre au Chasseurs.
+J'apprends que le 1er Chasseurs s'est embarqué le 20 décembre pour nous rejoindre... J'avais écrit au colonel de la Jaille pour le prier de m'envoyer Fernand. Je désire maintenant qu'il vienne. Le plus fort de la campagne est faite maintenant, mais il y a encore quelque chose à faire pour un jeune homme qui a envie d'arriver...
+Le corps auquel j'étais attaché revient à Mexico, mon ennemi me tient, et il ne reste plus avec moi qu'une batterie d'artillerie et ma rentre au 1er Chasseurs.
 Le général du Barail est dans un assez fâcheux état de santé. Ces marches lui font beaucoup fatigué; il demande à rentrer en France.
 La température est très bonne; jamais de pluie. On vit bien: gibier, volailles, viande en quantité, très bon pain,
 
@@ -1125,7 +1161,7 @@ Je vous embrasse tous et voudrais bien être auprès de vous.
 Le général Bazaine vient d'apprendre la mort de sa femme; il l'avait épousée en Afrique.
 
 Me voici au milieu de montagnes dont les flancs, ouverts d'endroit en endroit, laissent sortir l'or et l'argent. La valeur de ces mines mal exploitées est considérable; on pourrait en tirer dix fois plus, au dire de l'ingénieur français qui suit nos colonnes et qui doit rendre compte des richesses minérales de ce pays. (1) La terre est très fertile, mais la population manque, et le peu qui existe préfère le brigandage à l'agriculture.
-Tu apprendras peut-être par les journaux que nous avons une petite affaire à Téocatliche. Cette lettre te fait voir que je n'y ai été ni tué ni blessé. Nous allons maintenant redescendre vers le sud et retourner à Guadalajara, où je voudrais bien passer la saison des pluies. Cette ville me plaît plus que les autres.
+Tu apprendras peut-être par les journaux que nous avons eu une petite affaire à Téocatliche. Cette lettre te fait voir que je n'y ai été ni tué ni blessé. Nous allons maintenant redescendre vers le sud et retourner à Guadalajara, où je voudrais bien passer la saison des pluies. Cette ville me plaît plus que les autres.
 Je viens de voir, affichée sur les murs de la ville, une lettre de Maximilien, qui accepte et s'embarquera dans les premiers jours de mars. J'ai bien mauvaise opinion de l'avenir de son règne, si jamais il commence.
 
 *M. de Tucé à madame Alix Payen*
@@ -1145,7 +1181,7 @@ Après le triomphe des Fédéraux du nord sur les Confédérés du sud, l'exempl
 
 (1) Dès le début de l'expédition, le Président Lincoln avait pris parti pour les républicains du Mexique. Il écrivait à Juarez: « Nous ne sommes pas en guerre ouverte avec la France, mais comptez sur de l'argent, sur des canons et sur des provisions volontaires que nous favoriserons. »
 
-progrès, rendaient plus impopulaires au Mexique les doctrines rétrogrades et cléricales. Comment les Français, dont les sympathies s'alliaient jamais du côté des esclavagistes, auraient-ils la prétention d'instaurer en Amérique un ordre de choses aboli depuis longtemps chez eux? (1)
+progrès, rendaient plus impopulaires au Mexique les doctrines rétrogrades et cléricales. Comment les Français, dont les sympathies s'alliaient jamais du côté des esclavagistes, auraient-ils eu la prétention d'instaurer en Amérique un ordre de choses aboli depuis longtemps chez eux? (1)
 Les biens de main-morte ayant été légalement vendus, le général Forey avait promis que ces ventes ne seraient pas attaquées. Les généraux Almonte et Salas promulguèrent ou ce sens un décret de la Régence. Mais ce décret excitait jusqu'à la démence la fureur du cupide Labastida; « Un beau matin l'armée française apprit qu'elle venait d'être excommuniée. » Bazaine répondit à cette sentence ridicule en destituant l'obstiné archevêque. Mais dès lors les hommes du clergé devinrent nos pires ennemis.
 Il fallait faire accepter au Mexique tout entier le gouvernement de Maximilien. D'une vraie adhésion momentanée, rien n'était plus facile. « Ces populations, habituées à voter aujourd'hui pour Pierre, demain pour Paul, auraient acclamé le diable ou le grand Turc, si nous avions présenté leur candidature au bout de nos sabres et de nos baïonnettes. » (2) Mais que se passerait-il aussitôt que les sabres auraient disparu?
 Beaucoup de riches propriétaires avaient formé à leurs frais des corps francs et commandaient les
@@ -1167,10 +1203,10 @@ De tels hommes valaient-ils mieux que les brigands qu'ils étaient chargés de c
 
 *M. de Tucé à madame Milliet*
 
-... La tournée que nous venons de faire a été assez pénible. J'avais déjà bien des horreurs commises par les brigands mexicains, mais jamais encore pareil spectacle ne m'était apparu: le 21 mars, en entrant dans un bois, nous vîmes huit malheureux pendus aux branches des arbres et brûlés avec des raffinements de cruauté atroces.
+... La tournée que nous venons de faire a été assez pénible. J'avais déjà vu bien des horreurs commises par les brigands mexicains, mais jamais encore pareil spectacle ne m'était apparu: le 21 mars, en entrant dans un bois, nous vîmes huit malheureux pendus aux branches des arbres et brûlés avec des raffinements de cruauté atroces.
 Plus loin, 32 cadavres, hommes et femmes, gisaient massacrés dans un ravin. Nous étions tous saisis d'horreur et de dégoût; aussi tu peux te figurer avec quelle ardeur ces monstres ont été sabrés et poursuivis par nos Chasseurs, lorsque nous les avons rencontrés, sur les 11 heures. Ils étaient environ six cents. On leur a tué à peu près une centaine d'hommes, pris deux cents chevaux, une pièce de canon et des armes en quantité. La poursuite a duré 12 kilomètres à travers les bois et les rochers. Ils ont été
 
-dispersés de la manière la plus complète et n'ont la vie qu'aux difficultés du terrain qu'ils connaissaient parfaitement.
+dispersés de la manière la plus complète et n'ont dû la vie qu'aux difficultés du terrain qu'ils connaissaient parfaitement.
 Quel affreux pays! on plutôt quels affreux habitants! Maximilien aura un grand homme s'il parvient jamais à en tirer la moindre chose. Il nous arrive quelques journaux et il nous faisons avidement tout ce qui a rapport à nous autres. Quelles bonnes blagues on vous raconte, et comme elles paraissent passer facilement!
 Maximilien nous rendra un grand service en venant, mais viendra-t-il? Cela me paraît impossible, s'il n'est pas aveuglé par l'ambition, et il a pris suffisamment de renseignements sur le pays... Je reste à Guadalajara où je commande la cavalerie du district. Mon ancien, mon colonel, M. Marguerite, venant de partir en congé de convalescence.
 Je vous envoie mon portrait fait par un photographe du cru. Je suis en tenue d'expédition, sauf le couvre-nuque. J'ai reçu celui de Paul que je trouve bien changé; c'est-à-dire que sa physionomie a pris un aspect plus viril. Il manque à sa collection celui de certaine jeune personne que je désirerais bien voir; j'espère que vous me l'enverrez dans une de vos prochaines lettres. Je n'ai pas de nouvelles de sa perruche qui est restée à Mexico; elle doit faire du chemin.
@@ -1179,7 +1215,7 @@ C'est aujourd'hui dimanche. Je vais assister à une superbe course de taureaux, 
 Un bataillon de Turcos est venu nous rejoindre ce matin; les Mexicains en ont une peur affreuse; ils croient fermement que ces sauvages ils dévorent les petits enfants.
 
 C'est toujours à Guadalajara que je reviens après mes excursions. Nous vivons très bien chez un pâtissier suisse qui nous fait d'excellente cuisine. Cela repose la cuisine de popote, très militaire il est vrai, mais peu variée.
-Je ne vois pas arriver Maximilien que tu me promets dans chacune de tes lettres. Il est temps qu'il vienne, car le *comito negro* ne pas tarder à paraître à la Vera-Cruz et il ne fera pas bon y passer. Il est probable, mais c'est mon opinion, qu'il viendra pas du tout, car, quelque grand que puisse être son désir d'avoir une couronne, il recevra sur le pays des renseignements tels qu'il préférera rester chez lui.
+Je ne vois pas arriver Maximilien que tu me promets dans chacune de tes lettres. Il est temps qu'il vienne, car le *comito negro* ne va pas tarder à paraître à la Vera-Cruz et il ne fera pas bon y passer. Il est probable, mais c'est mon opinion, qu'il viendra pas du tout, car, quelque grand que puisse être son désir d'avoir une couronne, il recevra sur le pays des renseignements tels qu'il préférera rester chez lui.
 Personne ne voit une issue à notre situation. Impossible de retourner en prétexte pour nous en aller; nous n'avons pas fait un pas. Le parti clérical que nous avons appuyé, ou sur lequel nous nous sommes appuyés, n'a aucune force; il est même contre nous, parce que nous ne pouvons pas soutenir ses exigences exorbitantes. Les armées ennemies, peu redoutables il est vrai, sont encore tout entières et conservent leur unité. Elles usent d'un très bon système: se tenir toujours loin de nous, sans s'engager; elles reculent à mesure que nous avançons et, lorsque nous nous retirons, comme nous ne sommes pas assez nombreux pour occuper toutes les positions, elles reviennent tranquillement se réinstaller dans les places qu'elles occupaient. Ce territoire est si vaste qu'elles peuvent jouer ce jeu-là aussi longtemps qu'elles voudront.
 Les officiers supérieurs de mon nouveau régiment sont maintenant tous arrivés; je reste seul ici, loin, à la présidé un Conseil de guerre.
 On a fait de la cavalerie une la moitié du bataillon de Turcos; ils montent des chevaux du pays et rendent beaucoup de services.
@@ -1189,23 +1225,27 @@ forte d'environ 40.000 hommes, était presque partout victorieuse. Cependant Jua
 
 *M. de Tucé à madame Payen*
 
-... Je suis toujours à Guadalajara et je m'y trouve bien, aussi bien qu'on peut l'être à trois mille et quelques cents lieues de sa famille et de ses amis. Je suis logé chez de fort braves gens, la famille est nombreuse, comme presque toutes les familles mexicaines; il y a huit enfants, et ce n'est pas fini. Quoiqu'ils ne soient pas très partisans de l'intervention française, je suis bien traité, tout gênant que je suis, avec mes huit chevaux et trois quatre domestiques; ils ne reçoivent aucune indemnité et ils ne sont pas riches. La mère est une femme bien élevée et d'un grand bon sens; je parle espagnol avec elle et avec son mari qui ne m'a tire pas trop mal maintenant. Les filles aînées ont 17 et 16 ans, je voudrais reconnaître les soins de ces braves gens en donnant à ces deux demoiselles deux beaux colliers que tu choisiras; je ne demande pas les perles de Golconde, mais ce qu'on soit joli et de bon goût; demande superflue, puisque cela sortira de la maison Payen.
-J'ai aperçu ces jours derniers une dame en chapeau; je n'en avais pas depuis que je suis au Mexique. La pauvre dame était suivie et regardée comme tu peux le penser, d'autant plus que cette mode est affreuse. Est-ce que tu portes un cabriolet semblable? Enfin cette pauvre dame est allée à l'Église; le curé, ému du brouhaha que causait cet événement, a sans approuvé d'elle et lui a dit qu'il était inconvenant de se présenter dans une église avec une machine comme celle-là sur la tête, ouvrage de l'inventeur le Bon Dieu, et il a mise à la porte. — Les dames sortent toujours la tête nue, avec les cheveux pendant en deux tresses sur les épaules. A l'église, elles s'enveloppent la tête dans une écharpe ou *reboso* qui encadre fort bien la figure. Il n'y a pas de chaises ni de bancs dans les églises, toutes
+Ma chère Alix, ...
+
+Je suis toujours à Guadalajara et je m'y trouve bien, aussi bien qu'on peut l'être à trois mille et quelques cents lieues de sa famille et de ses amis. Je suis logé chez de fort braves gens, la famille est nombreuse, comme presque toutes les familles mexicaines; il y a huit enfants, et ce n'est pas fini. Quoiqu'ils ne soient pas très partisans de l'intervention française, je suis bien traité, tout gênant que je suis, avec mes huit chevaux et trois quatre domestiques; ils ne reçoivent aucune indemnité et ils ne sont pas riches. La mère est une femme bien élevée et d'un grand bon sens; je parle espagnol avec elle et avec son mari qui ne m'a tire pas trop mal maintenant. Les filles aînées ont 17 et 16 ans, je voudrais reconnaître les soins de ces braves gens en donnant à ces deux demoiselles deux beaux colliers que tu choisiras; je ne demande pas les perles de Golconde, mais ce qu'on soit joli et de bon goût; demande superflue, puisque cela sortira de la maison Payen.
+J'ai aperçu ces jours derniers une dame en chapeau; je n'en avais pas vu depuis que je suis au Mexique. La pauvre dame était suivie et regardée comme tu peux le penser, d'autant plus que cette mode est affreuse. Est-ce que tu portes un cabriolet semblable? Enfin cette pauvre dame est allée à l'Église; là le curé, ému du brouhaha que causait cet événement, a sans approuvé d'elle et lui a dit qu'il était inconvenant de se présenter dans une église avec une machine comme celle-là sur la tête, ouvrage de l'inventeur le Bon Dieu, et il a mise à la porte. — Les dames sortent toujours la tête nue, avec les cheveux pendant en deux tresses sur les épaules. A l'église, elles s'enveloppent la tête dans une écharpe ou *reboso* qui encadre fort bien la figure. Il n'y a pas de chaises ni de bancs dans les églises, toutes
 
 les femmes sont à genoux par terre, et quand elles sont fatiguées de cette posture, par un mouvement très gracieux, et impossible à exécuter si elles avaient un corset, elles se rejettent en arrière, et prennent une base de sustentation plus large. L'église présente alors un singulier aspect: toutes les crinolines se touchent et bouffent autour de chaque dame, qui a l'air d'être dans un nid. C'est un spectacle dont je jouis tous les dimanches, car il y a tant une concession à l'esprit de dévotion des femmes que ces populations pourtant bien peu morales; il leur faut des pratiques extérieures qui sembleraient bizarres en France; ainsi, lorsque le prêtre dit la messe, chaque jour à la cathédrale, au moment de la consécration, la grosse cloche sonne un coup; alors toute la ville, passants, marchands, voitures, tous enfin se mettent à genoux et ils se trouvent, et ne se relèvent qu'après un second coup de cloche. La même chose a lieu à l'heure de l'Angélus, à midi et le soir.
 Les personnes riches invitent souvent le Bon Dieu à passer la soirée chez elles. Elles préparent dans le salon un reposoir et dans la salle à manger des rafraîchissements. Puis, les amis et connaissances sont priés de se réunir. A huit heures, le curé monte avec le Saint-Sacrement dans une belle voiture. Il est précédé de torches et d'une musique qui joue des valses ou des contredanses; il se rend à la maison indiquée, place le Saint-Sacrement sur le reposoir. Alors on prend quelques rafraîchissements, à la suite desquels le curé donne sa bénédiction. Il reprend le chemin de son église avec ses torches, ses clochettes et sa musique; tout le monde se met encore à genoux, et comme les Français sont peu démonstratifs, les habitants prétendent que nous sommes des juifs...
-Maximilien est arrivé; (1) il est à Mexico. On avait soin d'envoyer des troupes françaises occuper les passages les plus dangereux du pays, où il aurait être enlevé.
+Maximilien est arrivé; (1) il est à Mexico. On avait eu soin d'envoyer des troupes françaises occuper les passages les plus dangereux du pays, où il aurait pu être enlevé.
 
-(1) Le 28 mai 1864. — le 6 juillet 1832, Maximilien n'avait pas encore 32 ans. Il avait épousé, le 27 juillet 1857, la princesse Marie-Charlotte, fille du roi des Belges.
+(1) Le 28 mai 1864. Né — le 6 juillet 1832, Maximilien n'avait pas encore 32 ans. Il avait épousé, le 27 juillet 1857, la princesse Marie-Charlotte, fille du roi des Belges.
 
 *M. de Tucé à madame Milliet*
 
 Le 13 de ce mois, j'ai reçu une lettre de vous à laquelle je ne comprenais pas grand'chose, lorsque je m'avisai de regarder la date; elle était du 31 décembre. Ce retard tient peut-être à ce que Henri a écrit sur l'adresse: par voie d'Angleterre.
 Je crois que nous allons nous mettre en route dans quelques jours pour aller faire une reconnaissance du côté de l'armée d'Arteaga qui se trouve à une quarantaine de lieues d'ici...
 Je ne vous dirai rien du Mexique, ni de ce qui s'y passe, car cela ressemblerait si peu à ce qu'on en dit dans les journaux que j'aurais l'air de parler avec un parti pris.
-C'est aujourd'hui la fête de la Signorita Mariana; la maison est pleine de jeunes demoiselles, la plupart fort jolies; elles font un tapage à ne pas s'entendre. Heureusement on les appelle pour se mettre à table. J'ai les apprêts, c'est bien frugal, comme dans toutes les familles mexicaines, où le luxe de la table est une chose inconnue. Ce sont les *tortillas* de maïs qui tiennent lieu de pain, même chez les plus riches; quatre ou cinq plats de dinde et de cochon accommodé avec du *chile*, espèce de piment très fort, et au dessert quelques *dulces* ou confitures sèches de coing ou de goyave très bonnes. On ne boit pas pendant le repas; à la fin, on passe de main en main un grand verre de cristal, où chacun boit à son tour. Pas de vin, café, liqueurs, gâteaux, rien; quelques fruits: bananes, grenades, mangos, tunas, et une cigarette.
+C'est aujourd'hui la fête de la Signorita Mariana; la maison est pleine de jeunes demoiselles, la plupart fort jolies; elles font un tapage à ne pas s'entendre. Heureusement on les appelle pour se mettre à table. J'ai vu les apprêts, c'est bien frugal, comme dans toutes les familles mexicaines, où le luxe de la table est une chose inconnue. Ce sont les *tortillas* de maïs qui tiennent lieu de pain, même chez les plus riches; quatre ou cinq plats de dinde et de cochon accommodé avec du *chile*, espèce de piment très fort, et au dessert quelques *dulces* ou confitures sèches de coing ou de goyave très bonnes. On ne boit pas pendant le repas; à la fin, on passe de main en main un grand verre de cristal, où chacun boit à son tour. Pas de vin, café, liqueurs, gâteaux, rien; quelques fruits: bananes, grenades, mangos, tunas, et une cigarette.
 
 ... En revenant vers Mexico, avec la brigade du général du Barail, j'ai traversé le Rio-Grande et suivi les rives du lac Chapala; il est aussi beau que le lac de Genève. Les canards sauvages, les flamants roses et mille espèces d'oiseaux aquatiques pullulent dans ces parages, pour la plus grande joie des chasseurs...
+
+Le soir,
 
 raconte M. du Barail,
 *dans toutes les marmites, il y eut des salmis variés dont le troupier se lécha les doigts. Mon cuisinier, Dargenson, dont l'importance avait grandi avec la mienne et qui maintenant était populaire dans toute l'armée, sous son costume de colonel mexicain, nous confectionna des pâtés de grue qui furent proclamés dignes de la table impériale.*
@@ -1220,6 +1260,8 @@ ajoute M. du Barail,
 ... Je n'avais pas encore fait de marches aussi pénibles et par des chemins aussi affreux. Nous sommes à la poursuite de l'armée d'Arteaga et il nous fait faire du chemin. Heureusement on dit qu'une de nos colonnes vient de l'atteindre et l'a tué avec trois autres de ses généraux. (1)
 J'ai reçu ici votre lettre, et une du général du Barail. Il voit tout en beau depuis qu'il a passé la mer et croit que
 
+Voir chapitre VII.
+
 l'expédition approche de sa fin. Il est plus éclairé que tous ceux qui sont ici. Il est difficile de deviner quand et comment nous pourrons quitter ce pays, il n'est pas encore le plus avancé qu'après la prise de Puebla.
 Nous allons quitter Guadalajara, passer dans l'État de Michoacan et nous établir dans sa capitale Morelia. C'est une grande ville, offrant des ressources, et qui a l'avantage d'être seulement à 70 lieues de Mexico.
 Nous avons parcouru un pays très curieux sous le rapport de sa constitution géologique, de ses habitants, végétaux et animaux. Parmi tous ces produits qui s'offraient à nous journellement, quelques-uns n'avaient rien d'agréable: c'étaient les nombreux serpents que nous trouvions, et le plus dangereuse espèce: serpents à sonnettes, coraux et autres. Heureusement, ils n'ont mordu personne, mais on ne repose pas tranquille en pareil voisinage. Les scorpions, tarentules, mille pattes, étaient aussi abondants, mais aucun, malgré qu'occasionnent souvent la mort des enfants, n'ont produit que des malaises passagers, facilement guéris par les médecins de la colonne.
@@ -1233,22 +1275,22 @@ Les routes sont moins sûres que jamais: le dernier courrier du général Bazain
 La ville de Morelia a l'avantage de n'être qu'à 70 lieues de Mexico. Elle est bien moins grande que Guadalajara, mais mieux bâtie; toutes les maisons ont un fer-à-cheval ou une porte de taille et de fort belle apparence. Il y a une quantité énorme d'églises et de couvents; ces derniers sont vides et servent de logement aux troupes, sous les noms d'argent et de vendus. Depuis notre expédition qui s'est appuyée sur ce parti, il prétend rentrer dans ses anciennes possessions. C'est la une des grandes difficultés que Maximilien rencontre.
 Pour moi, je suis fort bien logé chez un riche *hacendero*; la famille vient de partir pour la campagne, et j'ai à ma disposition un hôtel immense.
 
-Nous vivons fort bien; nous avons dans notre course nous approvisionner de vin, mais on le paie 5 à 6 francs la bouteille. Notre popote est assez agréable, elle se compose du colonel du Preuil qui est un homme charmant et très distingué; nous nous entendons parfaitement ensemble; du médecin qui est instruit et d'un commerce agréable; du vétérinaire, bon jeune homme un peu naïf; de l'officier payeur, brave garçon qui devrait diriger la maison, mais s'en occupe fort peu. Mon mois de novembre me coûte 497 francs, et l'État me fournit pain, viande, sel, sucre, café, eau-de-vie, légumes secs, — toutes ces dernières choses en quantité insuffisante, à la vérité. — Au Chasseurs d'Afrique nous vivions à meilleur marché.
+Nous vivons fort bien; nous avons pu dans notre course nous approvisionner de vin, mais on le paie 5 à 6 francs la bouteille. Notre popote est assez agréable, elle se compose du colonel du Preuil qui est un homme charmant et très distingué; nous nous entendons parfaitement ensemble; du médecin qui est instruit et d'un commerce agréable; du vétérinaire, bon jeune homme un peu naïf; de l'officier payeur, brave garçon qui devrait diriger la maison, mais s'en occupe fort peu. Mon mois de novembre me coûte 497 francs, et l'État me fournit pain, viande, sel, sucre, café, eau-de-vie, légumes secs, — toutes ces dernières choses en quantité insuffisante, à la vérité. — Au Chasseurs d'Afrique nous vivions à meilleur marché.
 Il y a longtemps que je n'ai reçu de vos nouvelles. Trois courriers de France et d'Angleterre courent après nous; cela arrivera tout à la fois, si les Chinacos les laissent passer.
-Donnez-moi des nouvelles de Fernand. Son régiment vient d'avoir une brillante affaire, à ce que j'ai dans les journaux.
+Donnez-moi des nouvelles de Fernand. Son régiment vient d'avoir une brillante affaire, à ce que j'ai vu dans les journaux.
 On publie à l'instant un décret de Maximilien qui confirme l'acte de vente des biens du clergé, sauf quelques restrictions, soumet les ecclésiastiques à la juridiction civile, établit la liberté des cultes. Le parti clérical est furieux. Sur qui l'empereur va-t-il s'appuyer maintenant?
 
 *M. de Tucé à madame Milliet*
 
-Je suis rentré hier d'une expédition de trois semaines dans le sud-ouest de la province de Michoacan. J'ai trouvé en arrivant plusieurs de vos lettres, mais pas le livre dont tu me parles. Il est probable qu'il y a d'autres lettres de vous que je n'ai pas reçues, car nous avons plusieurs courriers enlevés.
+Je suis rentré hier d'une expédition de trois semaines dans le sud-ouest de la province de Michoacan. J'ai trouvé en arrivant plusieurs de vos lettres, mais pas le livre dont tu me parles. Il est probable qu'il y a d'autres lettres de vous que je n'ai pas reçues, car nous avons eu plusieurs courriers enlevés.
 Nous venons de parcourir un fort beau pays, très riche sous le rapport minéral et très fertile. On y cultive la canne à sucre et les haciendas ont des revenus énormes.
 
 Nous avons parcouru aussi d'immenses forêts. Ce sont des sapins d'une hauteur démesurée et qui ne sont pas exploités, faute de moyens de transport. En se rapprochant des Terres-Chaudes, on trouve des arbres tropéens très variées, inconnues à nos climats, et beaucoup d'oiseaux aux couleurs les plus vives; les perroquets dominent; ils vont toujours en grandes bandes et nous suivaient dans notre marche en poussant des cris assourdissants. Je n'ai pas le don de vie visite du conte arabe qui comprenait la langue des oiseaux, mais à la façon violente et furieuse dont nous étions apostrophés, et malgré ses airs de joies et de rires. — Encore une portion de la population du Mexique qui ne comprend pas les bienfaits de l'intervention.
 Les Indiens ont une physionomie particulière et ils sont peu mélangés avec les conquérants. Ils ont cependant abandonné leur ancien costume et leur religion; presque tous parlent le castillan, mais entre eux ils se servent de leur ancien idiome, le *Tarasco*. Ils vivent dans des maisons qui ont la plus grande ressemblance avec les chalets de la Suisse. Ils sont très polis, très doux et, s'ils n'étaient pas si voleurs, ce seraient de bonnes gens.
-Nous avons passé par une petite ville nommée Uruapan. Je n'ai jamais rien d'aussi joli! Si en n'était pas si loin, ce serait un bonheur d'habiter un semblable pays. Chaque maison est entourée d'un bosquet de bananiers, d'orangers, etc., arrosé par un ruisseau d'eau vive; tout cela très propre et très coquet. Au bas, il y a une rivière furieuse qui, au milieu d'une végétation extravagante de gros rochers noirs et fait des cascades plus belles que celles qu'on voir dans les Pyrénées et les Alpes. Entre autres merveilles, il y un arbre qui ne croît en aucun autre endroit de la terre, dont les naturalistes, et une absolue qu'on ne trouve que; elle produit une espèce de cire dont les naturels font un vernis pour de jolis ouvrages, tasses, plateaux, etc. S'il y a par la suite des temps un train de plaisir pour Uruapan, ne le manquez pas.
+Nous avons passé par une petite ville nommée Uruapan. Je n'ai jamais rien vu d'aussi joli! Si en n'était pas si loin, ce serait un bonheur d'habiter un semblable pays. Chaque maison est entourée d'un bosquet de bananiers, d'orangers, etc., arrosé par un ruisseau d'eau vive; tout cela très propre et très coquet. Au bas, il y a une rivière furieuse qui, au milieu d'une végétation extravagante de gros rochers noirs et fait des cascades plus belles que celles qu'on va voir dans les Pyrénées et les Alpes. Entre autres merveilles, il y un arbre qui ne croît en aucun autre endroit de la terre, dont les naturalistes, et une absolue qu'on ne trouve que; là elle produit une espèce de cire dont les naturels font un vernis pour de jolis ouvrages, tasses, plateaux, etc. S'il y a par la suite des temps un train de plaisir pour Uruapan, ne le manquez pas.
 Comme la le présumes, la tenue du corps expéditionnaire n'est pas tout à fait conforme à l'ordonnance. J'espère joindre à cette lettre des portraits spécimens que je te
 
-prie de ne pas prendre pour des caricatures. Quant à moi, je suis moins excentrique, mais j'ai adopter comme tout le monde, les vêtements de cuir, pantalon et gilet. Le drap ne saurait résister aux courses que nous faisons et toute la troupe porte la culotte en cuir jaune, comme les peaux chamoisées, ce n'est pas laid.
+prie de ne pas prendre pour des caricatures. Quant à moi, je suis moins excentrique, mais j'ai dû adopter comme tout le monde, les vêtements de cuir, pantalon et gilet. Le drap ne saurait résister aux courses que nous faisons et toute la troupe porte la culotte en cuir jaune, comme les peaux chamoisées, ce n'est pas laid.
 Le régiment doit repartir dans le courant de la semaine, mais je crois que je resterai ici pour être président du Conseil de guerre. J'aurais autant aimé courir, cela ne me fatigue pas et ma santé ne s'en trouve que mieux.
 Le général Donay, qui commandait notre division, vient de nous quitter pour rentrer en France; il était ici depuis le commencement de l'expédition. Nous le regrettons; c'était un très bon chef et un brave homme, très intelligent et très droit. Il a prétexté sa santé, mais je crois que le vrai motif est l'embrouillamini dans lequel nous sommes.
 Le maréchal Bazaine est avec la moitié du corps expéditionnaire dans la province de Oajaca où il aura à faire un siège comme celui de Puebla. C'est dur, je le comprends, mais nous n'avons pas encore de détails.
@@ -1256,13 +1298,15 @@ J'ai reçu une lettre de Fernand qui s'ennuie un peu à Constantine. Je comprend
 
 *M. de Tucé à madame Milliet*
 
-... Partis de Guadalajara le 15 octobre, pour une expédition dans le Jalisco et Colima, nous sommes passés du Michoacan, où je suis resté à Morelia pendant une quinzaine de jours, comme président du Conseil de guerre. Le 13 de ce mois, après avoir passé par Léon, on nous a dirigés sur Aguas Calientes, pour combattre les forces de Zacatecas, Durango et Chihuahua, puis probablement la Sonora où nous avons déjà une partie du de ligne.
+mars 1865. ...
+
+Partis de Guadalajara le 15 octobre, pour une expédition dans le Jalisco et Colima, nous sommes passés du Michoacan, où je suis resté à Morelia pendant une quinzaine de jours, comme président du Conseil de guerre. Le 13 de ce mois, après avoir passé par Léon, on nous a dirigés sur Aguas Calientes, pour combattre les forces de Zacatecas, Durango et Chihuahua, puis probablement la Sonora où nous avons déjà une partie du de ligne.
 Le maréchal Bazaine doit venir nous rejoindre. Cette expédition me semble concorder avec les bruits qui circulent de la cession de la Sonora à la France pour la couvrir
 
 de ses frais d'expédition. (1) Ce serait une assez belle colonie, quoiqu'il y ait bien des déserts et des contrées sans eau, mais ce serait sûrement aussi la guerre avec l'Amérique.
 L'état du pays est toujours le même: Il y a encore du, côté où nous allons, une armée de 5 à 6 mille hommes; dans celui que nous quittons, nous avons laissé sans l'entamer une force d'environ 3 mille hommes. C'est comme cela de tous les côtés. C'est dit qu'on nous envoie des renforts; nous en avons grand besoin, car nous comptons 20 zouaves et d'infanterie, qui sont arrivées avec un effectif de 130 hommes, n'en mettent plus sous les armes qu'une cinquantaine. Nos chevaux aubades s'usent; nous en perdons beaucoup.
 Je lis les journaux qui viennent de France et parlent du Mexique. Il est bien rare qu'ils disent du moi de vrai, et ils se contredisent à chaque ligne. Je comprends très bien que cette expédition ne soit pas populaire, car elle n'a pas de but avouable ni avoué.
-A mesure que les Autrichiens et Belges arrivent, on fait rentrer les troupes françaises: le Zouaves vient d'être embarqué. Pendant qu'il passait la rivière Jamapa, le pont du chemin de fer s'est écroulé sous le train. Ce malheureux régiment, déjà si éprouvé, encore perdu une centaine d'hommes, a-t-on dit d'abord; maintenant on arrive à ce chiffre.
+A mesure que les Autrichiens et Belges arrivent, on fait rentrer les troupes françaises: le Zouaves vient d'être embarqué. Pendant qu'il passait la rivière Jamapa, le pont du chemin de fer s'est écroulé sous le train. Ce malheureux régiment, déjà si éprouvé, encore perdu là une centaine d'hommes, a-t-on dit d'abord; maintenant on arrive à ce chiffre.
 Les Autrichiens sont de belles et bonnes troupes, mais ils ne prennent pas avec les Mexicains. A Puebla, ils en sont venus aux mains avec les habitants, et il y a en des morts des deux côtés.
 Les traces d'anciennes civilisations sont des blagues pour donner un peu d'intérêt à cette expédition qui en a si peu. (2)
 D'ici à une dizaine de jours de marche, nous allons
@@ -1277,10 +1321,10 @@ sortir des tropiques; peut-être verrons-nous de ces côtés les Apaches et les 
 Je crois que ma dernière lettre était datée de Morelia; j'en suis bien loin maintenant. Nous dirigeons vers le nord, nous avons atteint Durango, puis Monterey, puis Cuencamé, dont je suis nommé Commandant supérieur. Je suis ici avec quatre compagnies d'infanterie, deux pièces de canon et un petit peloton de cavalerie. C'est un poste qui passe pour assez important. Il doit contenir des magasins pour ravitailler les colonnes et tenir le pays dans la soumission, en empêchant la jonction des troupes ennemies qui sont à sa droite et à sa gauche. Il est impossible de voir un pays plus triste et plus laid. Il n'y a pas de culture autour de ma résidence, la terre cultivée la plus proche est à deux lieues, c'est le désert. Vers l'Est, il faut faire dix à douze lieues pour trouver une goutte d'eau. Aucune ressource d'aucun genre.
 Mes administrés sont les plus grands coquins du Mexique, où il n'en manque cependant pas. Leur industrie consiste à assassiner et piller les convois de marchandises qui viennent de Monterey. Lorsque cette ressource leur manque, ils parcourent les montagnes et ramassent des pierres, puis les font griller et en tirent de l'argent. Le minerai est ici riche et abondant; il y a trois ou quatre fonderies où on l'exploite avec profit.
 Je crois que nous allons monter jusqu'à Chihuahua et aux frontières des États-Unis, pour descendre ensuite du côté de la Sonora. Ce sont des promenades de quatre à cinq cents lieues au moins.
-On dit que le maréchal Bazaine se marie avec une jeune Mexicaine et qu'il rentrer en France. M. Douay et celui qui le remplacera probablement. C'est il fait retourné en France dégoûté de ce pays et de cette expédition; il faut qu'on lui ait dit et promis de bien belles choses pour qu'il
+On dit que le maréchal Bazaine se marie avec une jeune Mexicaine et qu'il va rentrer en France. M. Douay et celui qui le remplacera probablement. C'est il fait retourné en France dégoûté de ce pays et de cette expédition; il faut qu'on lui ait dit et promis de bien belles choses pour qu'il
 
 y revienne. Quant à moi, si j'en sors, je crois bien qu'on ne m'y reprendra plus.
-Fernand viendra-t-il au Mexique avec les renforts qu'on envoyer? Les escadrons de son régiment doivent être actuellement en Sonora.
+Fernand viendra-t-il au Mexique avec les renforts qu'on va envoyer? Les escadrons de son régiment doivent être actuellement en Sonora.
 
 *M. de Tucé à madame Milliet*
 
@@ -1290,7 +1334,7 @@ Je m'ennuyais dans ce pays où l'on ne peut rien espérer que de longs efforts p
 arriver à un résultat durable, il faudrait y ajouter d'autres mesures.
 Par suite de la rentrée au Mexique du général Donay, sa division a été reconstituée à San Luis de Potosi, où je suis rappelé. Il me faut environ un mois pour m'y rendre et les chemins sont actuellement très mauvais, à cause des suites des pluies. Il nous a fallu passer à la nage deux rivières où, en temps habituel, il n'y a pas une goutte d'eau. On se trouve quelquefois forcé d'attendre sur le bord pendant plusieurs jours que la crue ait diminué. Tout cela n'est pas fort amusant, et ces marches incessantes n'avancent pas nos affaires. Il est impossible d'en prévoir le terme.
 Il paraît que les Américains se relâchent un peu de leur ardeur pour le Mexique, mais des bandes nombreuses d'aventuriers viennent ici chercher fortune les armes à la main. Les choses pourraient bien se compliquer d'une manière fâcheuse pour la France. On ne peut se figurer ce que coûte cette expédition. Pour avoir d'exercer le commandement que j'ai eu, je ne m'en faisais pas idée. La colonne du général Brincourt qui passe sur Chihuahua, se compose de 3 bataillons, 2 escadrons et une batterie d'artillerie, ce n'est pas une forte colonne; ses transports coûtent plus de six cent mille francs par mois. La petite colonne que je vais conduire jusqu'à San Luis coûtera plus de mille francs par jour de transports. Je crois être très modéré en n'estimant qu'à 2 francs cinquante le prix du pain de munition qu'on nous distribue. — « Mais la France est assez riche pour payer sa gloire! »
-Y a-t-il longtemps que vous n'avez reçu des nouvelles de Fernand? On fait actuellement une campagne en Kabylie, où le Chasseurs prend part; le escadron de son régiment vient d'avoir une très brillante affaire dans le Sinaloa; malheureusement un charmant officier, M. Torrebren, y a été tué.
+Y a-t-il longtemps que vous n'avez reçu des nouvelles de Fernand? On fait actuellement une campagne en Kabylie, où le 1er Chasseurs prend part; le escadron de son régiment vient d'avoir une très brillante affaire dans le Sinaloa; malheureusement un charmant officier, M. Torrebren, y a été tué.
 Je vous écrirai pas avant d'être arrivé à San Luis, on est peu disposé à barbouiller du papier lorsque, après avoir fait une étape par un soleil de plomb, il faut faire faire du pain, chercher du grain, de la paille, enfin faire vivre la colonne qu'on a à conduire.
 Ton frère et ami.
 
@@ -1300,24 +1344,26 @@ San Luis de Potosi, septembre
 
 Voici encore un chapitre de mon Odyssée terminé. Je suis parti de mon commandement de Santa Rosa le 22 juillet et suis arrivé ici il y a deux jours. J'ai fait un voyage très ennuyeux. Je conduisais un convoi de voitures avec des malades. Les routes sont très mauvaises, et les ravins, où l'on passait à pied sec il y a quelques mois, sont maintenant des rivières qui ont cent mètres de large et dix pieds de profondeur; il faut cependant passer. J'ai été très heureux de ne pas avoir d'accidents dans ces mauvais passages.
 Je suis fort content d'avoir quitté mes fonctions de commandant supérieur, et d'être rentré dans la première division que commande le général Donay. C'est un excellent chef avec lequel il est agréable de servir.
-Les affaires n'avancent pas et ne peuvent avancer, quoique le général Brincourt soit entré à Chihuahua et ait forcé Juarez à en partir pour passer, dit-on, aux États-Unis par Paso del Norte; il doit être à sa poursuite de ce côté. C'est moi qui devais prendre le commandement de la cavalerie de cette colonne, et je le regrette vivement, car c'est une belle excursion. Le général Brincourt m'avait demandé, mais cela n'a pas s'arranger; il a fallu revenir par ici conduire des infirmes.
-Tout le pays que j'ai parcouru est affreux... On y rencontre pourtant de belles haciendas, une entre autres, Salinas, qui appartient à un riche Mexicain habitant Paris, M. Errazu. On y exploite le sel dont les mines font une grande consommation pour le travail d'extraction de l'argent. Cette hacienda est tenue comme un beau château de France, et l'hospitalité, sans être bien large, vaut mieux que dans les autres: on m'y a donné un lit dans une jolie chambre avec un tapis, tandis que partout on vous donne une pièce dont on a soin de retirer tous les meubles. Les plus généreux allument le soir une chandelle dans cette pièce; c'est le *nec plus ultra* de l'hospitalité mexicaine.
+Les affaires n'avancent pas et ne peuvent avancer, quoique le général Brincourt soit entré à Chihuahua et ait forcé Juarez à en partir pour passer, dit-on, aux États-Unis par Paso del Norte; il doit être à sa poursuite de ce côté. C'est moi qui devais prendre le commandement de la cavalerie de cette colonne, et je le regrette vivement, car c'est une belle excursion. Le général Brincourt m'avait demandé, mais cela n'a pas pu s'arranger; il a fallu revenir par ici conduire des infirmes.
+Tout le pays que j'ai parcouru est affreux... On y rencontre pourtant de belles haciendas, une entre autres, Salinas, qui appartient à un riche Mexicain habitant Paris, M. Errazu. On y exploite le sel dont les mines font une grande consommation pour le travail d'extraction de l'argent. Cette hacienda est tenue comme un beau château de France, et l'hospitalité, sans être bien large, vaut mieux que dans les autres: on m'y a donné un lit dans une jolie chambre avec un tapis, tandis que partout on vous donne une pièce dont on a eu soin de retirer tous les meubles. Les plus généreux allument le soir une chandelle dans cette pièce; c'est le *nec plus ultra* de l'hospitalité mexicaine.
 Il y a dans les déserts qui forment ce pays des quantités
 
-effrayantes de serpents à sonnettes. A Espiritu Santo, ils ont fait mourir beaucoup de moutons; aussi paie-t-on 30 centimes par serpent tué. Il y avait à l'hacienda un grand mannequin plein de queues de ces serpents. Nous en tuions chaque jour, pendant l'étape, sur le chemin, ainsi qu'à Cuba. Un chien a été mordu, il n'en est pas mort, quoiqu'on n'ait pas fait de remède. Je ne crois pas que ce soit aussi dangereux qu'on le dit. J'ai aussi un Mexicain mordu, mais je ne sais s'il en est mort, nous sommes partis le lendemain.
-Beaucoup d'Américains du Sud ont émigré. Ils arrivaient en assez grand nombre à Durango et à San Luis, cherchant du travail. Il y a aussi les guérillas que nous avons à combattre, d'autres s'engagent de notre côté.
+effrayantes de serpents à sonnettes. A Espiritu Santo, ils ont fait mourir beaucoup de moutons; aussi paie-t-on 30 centimes par serpent tué. Il y avait à l'hacienda un grand mannequin plein de queues de ces serpents. Nous en tuions chaque jour, pendant l'étape, sur le chemin, ainsi qu'à Cuba. Un chien a été mordu, il n'en est pas mort, quoiqu'on n'ait pas fait de remède. Je ne crois pas que ce soit aussi dangereux qu'on le dit. J'ai vu aussi un Mexicain mordu, mais je ne sais s'il en est mort, nous sommes partis le lendemain.
+Beaucoup d'Américains du Sud ont émigré. Ils arrivaient en assez grand nombre à Durango et à San Luis, cherchant du travail. Il y a eu aussi les guérillas que nous avons à combattre, d'autres s'engagent de notre côté.
 
 *M. de Tucé à madame Milliet*
 
 San Luis de Potosi, nov.
 
-Je ne sais pas encore si Fernand est arrivé. Je le tiens à Vera-Cruz au bureau de la place, le colonel du Preuil, de mon régiment, à Mexico, où il doit prendre provisoirement les fonctions de général de brigade de cavalerie. Je m'occuperai de Fernand, et je peux qu'il pourra lui rendre facile son passage au Chasseurs. Pendant l'absence du colonel, je prends le commandement de ce régiment et je le garderai probablement longtemps, car il est plus que probable que M. du Preuil quitte Mexico avant d'être général. Sera-ce moi qui le remplacerai? On peut parfaitement envoyer quelque officier de France et cela ne me surprendrait pas beaucoup.
+Je ne sais pas encore si Fernand est arrivé. Je le tiens à Vera-Cruz au bureau de la place, le colonel du Preuil, de mon régiment, va à Mexico, où il doit prendre provisoirement les fonctions de général de brigade de cavalerie. Je m'occuperai de Fernand, et je peux qu'il pourra lui rendre facile son passage au Chasseurs. Pendant l'absence du colonel, je prends le commandement de ce régiment et je le garderai probablement longtemps, car il est plus que probable que M. du Preuil quitte Mexico avant d'être général. Sera-ce moi qui le remplacerai? On peut parfaitement envoyer quelque officier de France et cela ne me surprendrait pas beaucoup.
 Nos escadrons sont fort dispersés... Nous avons ramené des Terres-Chaudes un bataillon d'infanterie d'Afrique (zéphirs). Rien ne peut donner idée de l'état dans lequel ces malheureux hommes sont rentrés. On les a tous ramenés en voiture, depuis l'endroit où elles peuvent rouler. Sur environ mille hommes, dont se compose ce bataillon, il y en a 75 en état, je veux dire, de faire du service, tout le reste est à l'hôpital. Le bataillon de zouaves qui est seulement allé les chercher, laisse 118 hommes à l'hôpital, et nos chasseurs qui ont ramassés, en partie sur leurs chevaux, comptent 30 à 40 hommes par escadron atteints de fièvres; ils se remettent difficilement.
 Je ne sais pas ce que nous allons faire maintenant que le temps est beau. Pour marcher à l'ennemi on n'a que l'embarras du choix; il y a de tous les côtés des bandes qui pillent tout ce qui passe. Nous avons de temps en temps des courriers enlevés.
 Je n'entends plus parler des Américains; il paraît qu'ils se sont calmés. Il y a ici beaucoup de gens du Sud qui ont émigré et viennent fonder des établissements. Il y a également des gens de couleur qui prennent parti soit dans les guérillas, soit dans les contre-guérillas que nous avons organisées.
 San Luis est fort animé aujourd'hui, c'est la fête des Morts; sur la grande place, il y a une foule de boutiques et de cafés. Les Indiens affluent. On se fait des cadeaux de sucreries, qui consistent en petits cercueils, têtes de mort, ossements en sucre, des squelettes polichinelles et autres drôleries du même genre. Il y a des amas et des pyramides de fruits de toute espèce, venus des Terres-Chaudes.
 
 *M. de Tucé à madame Milliet*
+
+San Luis,
 
 Une lettre de Fernand m'a annoncé son départ sur *Le Jura*. Je ne pense pas qu'il puisse être déjà à Vera-Cruz, car il est probable qu'on aura relâché à la Martinique pour refaire un peu les chevaux. Ces transports d'animaux rendent la traversée bien pénible pour la troupe, mais Fernand en sera dédommagé en arrivant, puisqu'il fera la route à cheval jusqu'à Mexico et San Luis.
 Si les Américains se tiennent tranquilles, nous aurons peut-être un peu de repos; nous en avons besoin bêtes et gens; autrement il nous faudra retourner dans les États du nord qui sont des pays affreux.
@@ -1339,9 +1385,9 @@ Fernand Milliet ne put prendre part qu'à la fin de l'expédition. Ses lettres n
 
 San Luis de Potosi, 7 janvier
 
-Enfin, je viens de rejoindre mon oncle; tu ne saurais croire le plaisir que cela m'a fait de le revoir. Il est toujours le même, très bien portant, seulement ses cheveux et sa barbiche commencent à grisonner. Il m'a remis deux lettres de toi que j'aurais recevoir à Mexico, l'une contenait cent francs dont je te remercie bien, chère mère, et l'autre un portrait de Louise qui m'a fait grand plaisir. Je ne reconnaissais plus cette grande demoiselle.
+Enfin, je viens de rejoindre mon oncle; tu ne saurais croire le plaisir que cela m'a fait de le revoir. Il est toujours le même, très bien portant, seulement ses cheveux et sa barbiche commencent à grisonner. Il m'a remis deux lettres de toi que j'aurais dû recevoir à Mexico, l'une contenait cent francs dont je te remercie bien, chère mère, et l'autre un portrait de Louise qui m'a fait grand plaisir. Je ne reconnaissais plus cette grande demoiselle.
 
-Tu sais que je suis passé fourrier; j'ai que mon oncle le désirait et j'ai accepté de bonne grâce. J'ai un maréchal des logis-chef très gentil et très complaisant, qui m'a mis au courant de la besogne; les autres sous-officiers de l'escadron sont de charmants garçons, avec lesquels je ferai bon ménage. Notre capitaine passe pour être excessivement sévère, mais il est au mieux avec mon oncle. Manière (ordonnance de M. de Tucé) a été enchanté de me revoir, il m'aime beaucoup, il est très fier des lettres que tu lui écris. Nous allons partir pour Monterey.
+Tu sais que je suis passé fourrier; j'ai vu que mon oncle le désirait et j'ai accepté de bonne grâce. J'ai un maréchal des logis-chef très gentil et très complaisant, qui m'a mis au courant de la besogne; les autres sous-officiers de l'escadron sont de charmants garçons, avec lesquels je ferai bon ménage. Notre capitaine passe pour être excessivement sévère, mais il est au mieux avec mon oncle. Manière (ordonnance de M. de Tucé) a été enchanté de me revoir, il m'aime beaucoup, il est très fier des lettres que tu lui écris. Nous allons partir pour Monterey.
 
 Depuis que je suis au Mexique, je ne me suis pas encore arrêté, mais cette vie-là me plaît beaucoup.
 
@@ -1351,13 +1397,15 @@ Mes fonctions de fourrier me réclament, je te quitte; à bientôt une autre let
 
 *Fernand Milliet à sa mère*
 
-… Je continue mon métier de fourrier et, ma foi, ce n'est pas aussi difficile qu'on se l'imagine. Ce qu'il y a d'ennuyeux, c'est d'être obligé de travailler en route, sous la tente et d'écrire sur ses genoux.
+janvier 1866. …
+
+Je continue mon métier de fourrier et, ma foi, ce n'est pas aussi difficile qu'on se l'imagine. Ce qu'il y a d'ennuyeux, c'est d'être obligé de travailler en route, sous la tente et d'écrire sur ses genoux.
 
 Je ne vous ai pas dit qu'en arrivant à San Luis j'ai assisté à un bien curieux spectacle, la procession des Rois Mages: une foule énorme se pressait dans les rues et, quand la nuit fut tombée à fait noire, je vis sortir de la cathédrale une mystérieuse lanterne à feux changeants; c'était l'étoile qui devait guider les trois Rois. Ceux-ci se précipitaient à genoux sur son passage en marmottant des prières. Alors, musique en tête, une compagnie d'infanterie ouvrit la marche. Quel tintamarre infernal! tu n'as pas idée d'un pareil charivari. Puis les Apôtres s'avancèrent, majestueusement drapés. Ensuite un défilé de grands chariots portant des tableaux vivants; toute la vie de Jésus: La bonne Vierge tirait dans ses bras un gros bébé; mon Dieu sont enflés d'une auréole en carton doré; puis un beau ange qui regarde tendrement une belle fille à genoux devant lui, les cheveux épars, c'est le Christ et la Madeleine. Puis les Noces de Cana, le Jardin des Oliviers, etc., etc. Un grand gaillard maigre est attaché sur une croix, le sang ruisselle sur son visage. Un autre, suspendu, je ne sais comment, au-dessus d'un tombeau, fait mine de s'envoler au ciel, c'est la Résurrection. Mais ce qui est mon comble c'est la farandole furieuse que danse autour des chars une bande de diables enragés. Ils gambadent en agitant des chaînes et en poussant des cris aigus. Chemin faisant, ils empoignent et embrassent bruyamment les Vierges folles, qui crient aussi, mais sans avoir l'air de s'ennuyer.
 
 Enfin voici venir les Rois Mages, couronne en tête, escortés de leurs gardes richement vêtus et suivis d'un troupeau de mulets qui apportent dans de grands coffres des présents pour le petit Jésus. Ces caisses percées d'un trou sont des tirelires où les fidèles, à mesure qu'ils passent, jettent leur aumône. Ainsi, on m'assure que les recettes sont jolies, malgré les frais de costumes qui sont considérables.
 
-De cette éclatante représentation, j'ai omettre certains détails réalistes, les démons jouaient entre eux d'autres tours permise au pays des singes, mais qu'en France nos chastes municipaux n'auraient certes pas tolérée.
+De cette éclatante représentation, j'ai dû omettre certains détails réalistes, les démons jouaient entre eux d'autres tours permise au pays des singes, mais qu'en France nos chastes municipaux n'auraient certes pas tolérée.
 
 1864-1866
 
@@ -1369,6 +1417,8 @@ Je ne sais pas du tout ailleurs, mon oncle non plus; demain nous avons à faire 
 
 *M. de Tucé à madame Milliet*
 
+mars 1866.
+
 Tout finit par arriver: les lettres de février ont été promenées, Fernand, le bébé de 100 fr. que tu lui as envoyé, *La Famille Benoîton*, *Henriette Maréchal*, etc. Il n'y a que le livre de Flammarion qui n'est pas parvenu; espérons qu'il finira par arriver et qu'il en sera de même pour plusieurs choses qui se sont pas encore parties, comme une nomination de colonel et l'ordre de retour en France, ainsi patience.
 
 Fernand a très bien fait à son régiment; son capitaine l'aime beaucoup, il voulait le prendre de suite comme maréchal des logis-chef, grade que Fernand n'est pas encore capable de bien remplir. Je lui fais apprendre ce qui est nécessaire pour ses fonctions et dans quelques mois il s'en tirera à son honneur.
@@ -1377,7 +1427,7 @@ Nous sommes en marche vers le Nord, à travers un désert que je connais pour le
 
 *Fernand à sa mère*
 
-Nous venons de faire une tournée dans un pays infesté par les bandits. Nous étions très nombreux: d'abord les quatre escadrons du régiment sous les ordres de mon oncle, plus un escadron mexicain; ensuite de l'artillerie de montagne, du génie et onze compagnies d'infanterie; tout cela sous le commandement du général Douay. Nous n'avons pas rencontrer une seule fois l'ennemi, bien que nous ayons passé par des chemins impossibles, dans des montagnes effrayantes. C'est un pays affreux; partout de l'eau sulfureuse; à peine pouvait-on trouver du maïs pour les chevaux et pas un brin de paille ni d'herbe, aussi les pauvres bêtes ont-elles rudement souffert. Heureusement pour moi, j'ai un vieux routier de cheval qui se moque pas mal de tout cela et qui n'est jamais malade ni blessé.
+Nous venons de faire une tournée dans un pays infesté par les bandits. Nous étions très nombreux: d'abord les quatre escadrons du régiment sous les ordres de mon oncle, plus un escadron mexicain; ensuite de l'artillerie de montagne, du génie et onze compagnies d'infanterie; tout cela sous le commandement du général Douay. Nous n'avons pas pu rencontrer une seule fois l'ennemi, bien que nous ayons passé par des chemins impossibles, dans des montagnes effrayantes. C'est un pays affreux; partout de l'eau sulfureuse; à peine pouvait-on trouver du maïs pour les chevaux et pas un brin de paille ni d'herbe, aussi les pauvres bêtes ont-elles rudement souffert. Heureusement pour moi, j'ai un vieux routier de cheval qui se moque pas mal de tout cela et qui n'est jamais malade ni blessé.
 
 Nous avons pris une petite ville nommée Galiana, dont presque tous les habitants avaient fui à notre approche. C'était un repaire, aussi a-t-on autorisé le pillage. (1) Rien
 
@@ -1388,7 +1438,8 @@ Madame Milliet voyait avec tristesse s'endurcir le cœur d'un honnête garçon. 
 « On vient, on pille, on tue, on passe, et, sans effroi,
 On laisse des pays brûlés derrière soi…
 Et les choses qu'on fait dans le sang et les flammes
-Sont illustres, si non, elles seraient infâmes. »
+Sont illustres, si non, elles seraient infâmes.
+Victor Hugo »
 
 1864-1866
 
@@ -1400,9 +1451,9 @@ Demain, la colonne se divisera en deux, et je suis bien ennuyé d'être encore u
 
 Nous recevons bien rarement des nouvelles; la route est coupée par l'ennemi entre nous et San Luis; il ne passe aucun courrier; cette lettre n'arrivera qu'escortée par un très fort détachement.
 
-J'ai quitté Fernand depuis un mois, et je commande une forte colonne envoyée dans le Nord. Je devais recevoir un convoi de Matamoros et l'escorter jusqu'à Monterey, mais le convoi a été pris, l'ennemi a enlevé également toute l'infanterie mexicaine et un détachement d'Autrichiens. J'ai donc fait une course inutile et très fatigante, dans un pays où la chaleur est accablante. J'ai quelques hommes qui sont morts de chaleur.
+J'ai quitté Fernand depuis un mois, et je commande une forte colonne envoyée dans le Nord. Je devais recevoir un convoi de Matamoros et l'escorter jusqu'à Monterey, mais le convoi a été pris, l'ennemi a enlevé également toute l'infanterie mexicaine et un détachement d'Autrichiens. J'ai donc fait une course inutile et très fatigante, dans un pays où la chaleur est accablante. J'ai eu quelques hommes qui sont morts de chaleur.
 
-Je suis allé jusqu'à l'extrême frontière. En face de nous étaient les soldats nègres des États-Unis. Les Américains ont montré beaucoup de mauvaise volonté à notre égard, mais j'ai évité toute relation avec eux. S'il était survenu quelque difficulté, on m'aurait donné tort, quand même j'aurais mille fois raison.
+Je suis allé jusqu'à l'extrême frontière. En face de nous étaient les soldats nègres des États-Unis. Les Américains ont montré beaucoup de mauvaise volonté à notre égard, mais j'ai évité toute relation avec eux. S'il était survenu quelque difficulté, on m'aurait donné tort, quand même j'aurais eu mille fois raison.
 
 Fernand est détaché avec une partie de son escadron dans un poste situé à une journée de marche d'ici, il est en bon air et se porte bien.
 
@@ -1426,11 +1477,11 @@ Nous voici revenus à Mexico que j'avais quitté il y a trois ans et plus. Un es
 
 régiment, au moins, sera prêt en rentrant, soit pour aller en garnison à Paris, si nous avons la paix, soit, en cas de guerre, à aller sur le Rhin.
 
-Si tu te souviens des lettres que je t'écrivais au commencement de mon séjour ici, tu dois voir que je n'ai pas été trop mauvais prophète. Maximilien est parti de Mexico depuis plus d'un mois, il veut abdiquer et s'en aller; il s'est retenu que par les intrigues des gens inéptes de son parti qui n'ont pas rétablir ici. Je pense que ces hésitations vont avoir un terme; il y a de fortes raisons pour cela, ne serait-ce que le manque complet d'argent. Alors, lui parti, l'évacuation se fera d'une manière bien plus rapide.
+Si tu te souviens des lettres que je t'écrivais au commencement de mon séjour ici, tu dois voir que je n'ai pas été trop mauvais prophète. Maximilien est parti de Mexico depuis plus d'un mois, il veut abdiquer et s'en aller; il s'est retenu que par les intrigues des gens inéptes de son parti qui n'ont pas su rétablir ici. Je pense que ces hésitations vont avoir un terme; il y a de fortes raisons pour cela, ne serait-ce que le manque complet d'argent. Alors, lui parti, l'évacuation se fera d'une manière bien plus rapide.
 
 *Fernand à sa mère*
 
-J'ai été si occupé ces derniers temps que je n'ai pas vous écrire. Nous sommes partis pour Matehuala qui était attaqué, et nous y sommes allés à marches forcées; cinquante lieues en quatre jours. nous nous y sommes reposés mon oncle. Le lendemain nous sommes repartis à la poursuite de l'ennemi. Nous étions en deux colonnes, l'une sous le commandement du général Douay et dont faisait partie mon oncle, l'autre sous les ordres du commandant de la Hayrie, composée du bataillon d'Afrique, de mon escadron et des troupes mexicaines de Quiroga. Ma colonne rencontra la première l'ennemi, mais nous avions l'ordre d'attendre le général; en sorte que l'on ne borna à leur envoyer quelques coups de canon et à faire les tirailleurs. Enfin le général arriva et nous continuâmes la poursuite, la Quiroga en avant, puis mon escadron. Il faut se figurer que nous étions tout le temps au trot et au galop, et cela sur un terrain couvert de buissons de cactus et d'aloès; nos malheureux chevaux avaient les jambes tout en sang. Enfin la fusillade s'engage entre la troupe de Maranjo qui fuyait et les Quiroga. Notre capitaine, au lieu de nous faire dépasser les Mexicains et charger à fond, resta planté et nous fit manquer un bien belle affaire, car nous
+J'ai été si occupé ces derniers temps que je n'ai pas pu vous écrire. Nous sommes partis pour Matehuala qui était attaqué, et nous y sommes allés à marches forcées; cinquante lieues en quatre jours. Là nous nous y sommes reposés mon oncle. Le lendemain nous sommes repartis à la poursuite de l'ennemi. Nous étions en deux colonnes, l'une sous le commandement du général Douay et dont faisait partie mon oncle, l'autre sous les ordres du commandant de la Hayrie, composée du bataillon d'Afrique, de mon escadron et des troupes mexicaines de Quiroga. Ma colonne rencontra la première l'ennemi, mais nous avions l'ordre d'attendre le général; en sorte que l'on ne borna à leur envoyer quelques coups de canon et à faire les tirailleurs. Enfin le général arriva et nous continuâmes la poursuite, la Quiroga en avant, puis mon escadron. Il faut se figurer que nous étions tout le temps au trot et au galop, et cela sur un terrain couvert de buissons de cactus et d'aloès; nos malheureux chevaux avaient les jambes tout en sang. Enfin la fusillade s'engage entre la troupe de Maranjo qui fuyait et les Quiroga. Notre capitaine, au lieu de nous faire dépasser les Mexicains et charger à fond, resta planté là et nous fit manquer un bien belle affaire, car nous
 
 étions quatre-vingts cavaliers et il n'y avait que cinq cents Chinacos devant nous.
 
@@ -1474,13 +1525,15 @@ Il avait été convenu que l'effectif de l'armée française au Mexique serait r
 
 « *Si je ne montre pas mon mépris, c'est par égard pour mon meilleur ami, pour l'empereur Napoléon, par respect pour cette grande nation à laquelle nous devons tant. J'avale bien des injustices, bien des humiliations auxquelles je n'étais pas accoutumé… Du reste je me console de recevoir des rapports inexacts du quartier général, puisque le même malheur arrive à l'empereur des Français. On se joue de deux empereurs, voilà la situation; mais elle ne durera pas longtemps. Les deux empereurs commencent à voir clairement. Le Mexique et la gloire de l'armée française triompheront de toutes les intrigues méprisables.* »
 
-La situation était critique, mais non désespérée. Un conseil hardi fut donné à Maximilien par un homme qu'on ne s'attendrait pas à rencontrer dans cette désastreuse aventure guerrière, par Victor Considérant. Un profond sentiment de pitié et de justice inspirait notre éminent ami, lorsqu'il proposa des mesures de rénovation sociale qui auraient sauver le malheureux empereur.
+La situation était critique, mais non désespérée. Un conseil hardi fut donné à Maximilien par un homme qu'on ne s'attendrait pas à rencontrer dans cette désastreuse aventure guerrière, par Victor Considérant. Un profond sentiment de pitié et de justice inspirait notre éminent ami, lorsqu'il proposa des mesures de rénovation sociale qui auraient pu sauver le malheureux empereur.
 
 En quelques lettres adressées au maréchal Bazaine, Considérant exposait un plan de réformes qui n'avait rien de chimérique et que j'essaierai de résumer brièvement. (1)
 
 Sobre, douce et courageuse, la race indienne est très religieuse et bien crédule. Les promesses mensongères
 
 du clergé lui donnèrent un instant d'espoir. Ils étaient là, au Mexique, sept millions de travailleurs honnêtes et intelligents, tout prêts à se dévouer au nouvel empereur et rêvant déjà de faire revivre la magnifique civilisation qui avait autrefois étonné Cortez et les premiers conquérants. Ils ne demandaient qu'une chose: l'émancipation.
+
+Victor Considérant au maréchal Bazaine
 
 De la Conception, 15 mai 1865.
 
@@ -1490,7 +1543,7 @@ Il existe au Mexique une institution détestable, héritage de la convoitise eff
 
 La grande masse des péons d'ailleurs naît *péone*. — Comment cela, puisque l'esclavage a été supprimé au Mexique? — Si le péon meurt sans avoir acquitté sa dette, la famille répond pour le mort. — Mais c'est abominable! — Sans doute; mais cela procède de l'Espagne, des conquistadores et de la Sainte Inquisition. C'est pressurant, astucieux, prévoyant et féroce.
 
-Victor Considérant décrit quelques-uns des travaux répugnants auxquels il a employer « une chiourme de péons ». Le lendemain, c'était un dimanche et les péons étaient encore à l'ouvrage. Comme il s'en
+Victor Considérant décrit quelques-uns des travaux répugnants auxquels il a vu employer « une chiourme de péons ». Le lendemain, c'était un dimanche et les péons étaient encore à l'ouvrage. Comme il s'en
 
 1865-1867
 
@@ -1504,7 +1557,7 @@ L'état de barbarie de l'industrie au Mexique, la pauvreté de ce pays, plein de
 
 « Si l'on veut une armée, un gouvernement et un peuple au Mexique, il faut y supprimer le péonage. Si Maximilien veut des soldats, qu'il fasse des citoyens. »
 
-Considérant s'étonne que Juarez, un Indien, un représentant du droit et des idées modernes, n'ait pas accompli cette réforme. Il montre à Bazaine que l'intervention a déjà renoncer à ses principes.
+Considérant s'étonne que Juarez, un Indien, un représentant du droit et des idées modernes, n'ait pas accompli cette réforme. Il montre à Bazaine que l'intervention a déjà dû renoncer à ses principes.
 
 (1) Le général Niox confirme les observations de Considérant sur le dur servage imposé à cette population « si intéressante et si sympathique par sa soumission même ». Les Indiens des haciendas étaient de véritables serfs entièrement sous la dépendance d'un maître et n'avaient pas le droit de quitter les lieux de la prison ou du four; ils sont astreints à un pénible travail et ne reçoivent qu'un minime salaire (ordinairement deux réaux (1 fr. 30 par jour), à peine suffisant pour leur entretien et celui des familles. Une formidable conjuration des conditions sociales de toutes les couches monarchiques, charcutiers et savonniers, à Mexico même, faisait que les chefs du parti libéral et la vivacité avec laquelle il a attaqué le péonage été étrangères à l'établissement de cette odieuse institution.
 
@@ -1524,7 +1577,7 @@ L'empereur semble avoir été vivement frappé des idées de Considérant dont B
 
 faire passer au Conseil le projet préparé à l'insu des ministres. Elle mit au succès de cette entreprise toute l'ardeur de son caractère et réussit au delà de ses espérances. Elle écrivait: (1)
 
-« Je viens de remporter le triomphe sur toute la ligne, tous mes projets ont passé; celui des Indiens, après avoir excité un frémissement, a été accepté avec une sorte d'enthousiasme. Il n'y a qu'un seul avis contraire. Forte de ce succès, je leur ai développé des théories sociales sur la cause des révolutions au Mexique…, sur la nécessité de rendre à l'humanité des millions d'hommes,… les Indiens étant restés dans une abjection désastreuse.
+« Je viens de remporter le triomphe sur toute la ligne, tous mes projets ont passé; celui des Indiens, après avoir excité un frémissement, a été accepté avec une sorte d'enthousiasme. Il n'y a eu qu'un seul avis contraire. Forte de ce succès, je leur ai développé des théories sociales sur la cause des révolutions au Mexique…, sur la nécessité de rendre à l'humanité des millions d'hommes,… les Indiens étant restés dans une abjection désastreuse.
 
 « Tout cela a pris, à mon grand étonnement, et je commence à croire que c'est un fait historique. »
 
@@ -1566,6 +1619,8 @@ Les généraux Arteaga et Salazar, les colonels Diaz et Villagomez, et le comman
 
 Avant de mourir, les condamnés écrivirent à leurs mères des lettres qu'on ne peut lire sans une douloureuse émotion. Voici un passage de la lettre de Salazar:
 
+décembre 1865.
+
 *Mère adorée, il est sept heures du soir, et le général Arteaga, le colonel Villagomez, trois autres chefs et moi-même, nous venons d'être condamnés. Ma conscience est tranquille. Je vais descendre dans la tombe à trente-trois ans, sans tache dans ma carrière militaire, sans souillure sur mon nom. Ne pleurez pas, mais prenez courage, car le seul crime de votre fils est d'avoir défendu une cause sainte, l'indépendance de son pays. C'est pour cela que je vais être fusillé. Je n'ai pas d'argent, car je n'ai jamais rien mis de côté; je vous laisse sans fortune, mais Dieu vous aidera, vous et mes enfants, qui seront fiers de porter mon nom…*
 
 « Le soir même, grande fête au palais: l'empereur, avec madame Bazaine, faisait vis-à-vis à l'impératrice qui dansait avec le Maréchal. » (1)
@@ -1590,11 +1645,15 @@ San Luis de Potosi, le 4 janvier 1866.
 
 Je ne sais ce qu'il est advenu du différend de Brincourt avec le maréchal. C'est le second général après Lhériller dont le maréchal se défait. Tous deux étaient des hommes de valeur et de distinction. Ceux-là ne font pas son affaire, il préfère des incapacités notoires, mais sans caractère.*
 
+septembre 1866.
+
 *Le maréchal m'a révélé ce qu'il me cachait depuis trois mois: que le ministre m'avait désigné pour*
 
 (1) Allenet. *La Jeune France*.
 
 *prendre le commandement après lui… J'attends avec sérénité la décision qui sera prise à mon égard. J'espère que ce sera la licence de m'en aller et la désignation d'un autre général pour procéder à l'exécution de ces plans, que je m'abstiens de qualifier.*
+
+octobre 1866.
 
 Quant à l'aveuglement de Maximilien, il faut, pour s'en faire une idée, se représenter un des princes les plus idiots qu'on bafoue pendant les cinq actes et les trente tableaux d'une féerie de la Porte-Saint-Martin. Le voilà maintenant qui se jette dans les bras des cléricaux.*
 
@@ -1618,7 +1677,7 @@ Dès le 22 octobre 1866, Napoléon III envoyait à Maximilien M. de Castelnau, a
 
 (1) A. Allenet. *La Jeune France*, page
 
-comprendre que son abdication était devenue nécessaire. L'empereur semblait avoir déjà lui-même cette intention, lorsqu'il avait adopté le petit-fils d'Iturbide.
+comprendre que son abdication était devenue nécessaire. L'empereur semblait avoir eu déjà lui-même cette intention, lorsqu'il avait adopté le petit-fils d'Iturbide.
 
 Le 13 décembre, ordre est donné « de rapatrier la Légion étrangère et tous les Français qui désirent rentrer, ainsi que les Légions autrichienne et belge si elles le demandent ». C'était manquer à des engagements formels.
 
@@ -1628,9 +1687,11 @@ Il fallait une étrange impudence à Bazaine pour écrire dans sa proclamation d
 
 La mère de Maximilien, l'archiduchesse Sophie, qu'égarait un fol orgueil, n'en continuait pas moins à conjurer son fils « de ne pas compromettre son honneur par une abdication ».
 
-On s'étonne qu'à la conférence d'Orizaba, il ait se trouver dix conseillers sur dix-huit pour voter le maintien de l'empire. On s'étonne plus encore que les généraux Miramon et Marquez aient été assez aveuglés par l'ambition pour conseiller à l'empereur de continuer la lutte.
+On s'étonne qu'à la conférence d'Orizaba, il ait pu se trouver dix conseillers sur dix-huit pour voter le maintien de l'empire. On s'étonne plus encore que les généraux Miramon et Marquez aient été assez aveuglés par l'ambition pour conseiller à l'empereur de continuer la lutte.
 
 Lorsque l'infortuné monarque apprit que l'impératrice
+
+Niox.
 
 1865-1867
 
@@ -1656,7 +1717,9 @@ contient sa correspondance avec Juarez, dressait ainsi le bilan de l'expédition
 
 « Des promoteurs et des soutiens de l'empire mexicain, il en reste peu: MM. Gutierrez Estrada, le général Almonte, le ministre Ramirez, M. Manuel Escandon, sont morts. Généraux Miramon et Mejia, fusillés. Jecker, fusillé (comme otage, par la Commune). Le duc de Morny, Billault, Baroche, Corta, Dupin, morts. Saligny, disgracié. Le maréchal Forey, mort fou. Le maréchal Prim, assassiné. Maréchal Bazaine, condamné à mort. L'empereur Maximilien, fusillé. L'impératrice Charlotte, folle. Napoléon III, mort en exil.
 
-« Cette guerre d'intervention au Mexique a coûté neuf cents millions de francs au Trésor français, vingt-cinq mille hommes, deux maréchaux, deux sénateurs: marquis de Montholon, Corta. Cette funeste expédition a été le Waterloo de Napoléon III. Elle a amené Sadowa qu'il n'a empêcher. Sadowa nous a valu la guerre avec toute l'Allemagne, l'envahissement de la France et le siège de Paris. »
+« Cette guerre d'intervention au Mexique a coûté neuf cents millions de francs au Trésor français, vingt-cinq mille hommes, deux maréchaux, deux sénateurs: marquis de Montholon, Corta. Cette funeste expédition a été le Waterloo de Napoléon III. Elle a amené Sadowa qu'il n'a pu empêcher. Sadowa nous a valu la guerre avec toute l'Allemagne, l'envahissement de la France et le siège de Paris.
+
+TABLE DE CE CAHIER »
 
 une famille de républicains fouriéristes............
 VII. — Adrien de Tucé. — cinq ans au Mexique..
@@ -1677,6 +1740,8 @@ Expédition dans le Nord: Témascaltépec. — Toluca. — Célaya. — Saint-Ju
 Maximilien et Bazaine. — Un conseil de Victor Considérant. — Cruautés. — Lettres du général Douay. — Dénouement.
 
 *Nous avons donné le bon à tirer après corrections pour dix-sept cents exemplaires de ce dixième cahier et pour quatorze exemplaires sur whatman le mardi 20 juin 1911.*
+
+Le gérant : CHARLES PÉGUY
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 

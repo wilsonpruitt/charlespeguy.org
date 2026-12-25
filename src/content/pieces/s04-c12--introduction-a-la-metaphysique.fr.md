@@ -5,10 +5,11 @@ lang: fr
 title: Introduction à la métaphysique
 author: henri-bergson
 isAvertissement: false
-wordCount: 20686
+wordCount: 19582
 ---
 de paraître
 paraissant vingt fois par an
+à PARIS
 8, rue de la Sorbonne, au rez-de-chaussée
 
 Pour savoir ce que sont les Cahiers de la Quinzaine,
@@ -55,6 +56,8 @@ indispensable, et pour ces hommes, et pour ces œuvres.
 
 Sachons nous limiter, pour aujourd'hui:
 
+à Conclusion
+
 Il en est tout autrement si l'on s'installe d'emblée,
 par un effort d'intuition, dans l'écoulement concret
 de la durée. Certes, nous ne trouverons alors aucune
@@ -66,7 +69,7 @@ Mais de même qu'une conscience à base de couleur,
 qui sympathiserait intérieurement avec l'orangé au
 lieu de le percevoir extérieurement, se sentirait
 prise entre du rouge et du jaune, pressentirait
-même peut-être, au-dessous de cette dernière couleur, tout un spectre en lequel se prolonge naturellement la continuité qui du rouge au jaune, ainsi
+même peut-être, au-dessous de cette dernière couleur, tout un spectre en lequel se prolonge naturellement la continuité qui va du rouge au jaune, ainsi
 l'intuition de notre durée, bien loin de nous laisser
 suspendus dans le vide comme ferait la pure analyse,
 nous met en contact avec toute une continuité de
@@ -184,6 +187,7 @@ de notre connaissance sont donc entachées d'un
 pice originel: elles supposent, comme le dogmatisme qu'elles attaquent, que toute connaissance
 doit nécessairement partir de concepts aux contours
 arrêtés pour étreindre avec eux la réalité qui
+s'écoule.
 VI. Mais la vérité est que notre intelligence peut
 suivre la marche inverse. Elle peut s'installer dans
 la réalité mobile, en adopter la direction sans cesse
@@ -213,7 +217,7 @@ pour saisir le mouvement, non plus du dehors et
 dans son résultat étalé, mais du dedans et dans sa
 tendance à changer, enfin pour adopter la continuité mobile du dessin des choses. IL est vrai
 qu'elle s'en tient au dessin, n'étant que la science
-des grandeurs. IL est vrai aussi qu'elle n'a
+des grandeurs. IL est vrai aussi qu'elle n'a pu
 aboutir à ses applications merveilleuses que par
 l'invention de certains symboles, et que si l'intuition dont nous venons de parler est à l'origine
 de l'invention, c'est le symbole seul qui intervient dans l'application. Mais la métaphysique,
@@ -234,14 +238,15 @@ limite. Il est donc naturel que la métaphysique
 adopte, pour l'étendre à toutes les qualités, c'est-à-
 dire à la réalité en général, l'idée génératrice de
 notre mathématique. Elle ne s'acheminera nullement
-par à la mathématique universelle, cette chimère
+par là à la mathématique universelle, cette chimère
 de la philosophie moderne. Bien au contraire, à
 mesure qu'elle fera plus de chemin, elle rencontrera
 des objets plus intraduisibles en symboles. Mais
 elle aura du moins commencé par prendre contact
+avec la continuité et la mobilité du réel là où ce
 contact est le plus merveilleusement utilisable. Elle
 se sera contemplée dans un miroir qui lui renvoie
-une image très rétrécie sans doute, mais très lumipeuse aussi, d'elle-même. Elle aura avec une
+une image très rétrécie sans doute, mais très lumipeuse aussi, d'elle-même. Elle aura vu avec une
 clarté supérieure ce que les procédés mathématiques empruntent à la réalité concrète, et elle
 continuera dans le sens de la réalité concrète, non
 dans celui des procédés mathématiques. Disons
@@ -256,10 +261,11 @@ fois prise, doit trouver un mode d'expression et
 d'application qui soit conforme aux habitudes de
 notre pensée et qui nous fournisse, dans des concepts bien arrêtés, les points d'appui solides dont
 
-nous avons un si grand besoin. est la condition
+nous avons un si grand besoin. Là est la condition
 de ce que nous appelons rigueur, précision, et aussi
 extension indéfinie d'une méthode générale à des
 cas particuliers. Or, cette extension et ce travail de
+perfectionnement logique peuvent se poursuivre
 pendant des siècles, tandis que l'acte générateur de
 la méthode ne dure qu'un instant. C'est pourquoi
 nous prenons si souvent l'appareil logique de la
@@ -269,7 +275,7 @@ métaphysique d'où tout le reste est sorti.
 De l'oubli de cette intuition procède tout ce qui
 a été dit par les philosophes, et par les savants
 eux-mêmes, de la « relativité » de la connaissance
-scientifique. Æst relative la connaissance symbolique par concepts préexistants qui du fixe au
+scientifique. Æst relative la connaissance symbolique par concepts préexistants qui va du fixe au
 mouvant, mais non pas la connaissance intuitive
 qui s'installe dans le mouvant et adopte la vie même
 des choses. Cette intuition atteint l'absolu.
@@ -292,7 +298,7 @@ IX. Qu'il n'y ait pas deux manières différentes
 de connaître à fond les choses, que les diverses
 Sciences aient leur racine dans la métaphysique,
 c'est ce que pensèrent en général les philosophes
-anciens. ne fut pas leur erreur. Elle consista à
+anciens. Là ne fut pas leur erreur. Elle consista à
 s'inspirer toujours de cette croyance, si naturelle à
 l'esprit humain, qu'une variation ne peut qu'exprimer et développer des invariabilités. D'où résultait
 que l'Action était une Contemplation affaiblie, la
@@ -312,7 +318,7 @@ jour où Galilée, faisant rouler une bille sur un plan
 .. incliné, prit la ferme résolution d'étudier ce mouvement de haut en bas pour lui-même, en lui-même,
 au lieu d'en chercher le principe dans les concepts
 du haut et du bas, deux immobilités par lesquelles
-Aristote croyait en expliquer suflisamment la mobilité. Et ce n'est pas un fait isolé dans l'histoire
+Aristote croyait en expliquer suflisamment la mobilité. Et ce n'est pas là un fait isolé dans l'histoire
 
 de la science. Nous estimons que plusieurs des
 grandes découvertes, de celles au moins qui ont
@@ -345,7 +351,7 @@ qui aflirme la relativité de toutes nos connaissances.
 Mais la métaphysique y a travaillé également.
 Comment les maîtres de la philosophie moderne,
 qui ont été, en même temps que des métaphysiciens,
-les rénovateurs de la science, n'auraient-ils pas
+les rénovateurs de la science, n'auraient-ils pas eu
 le sentiment de la continuité mobile du réel? Commeni ne se seraient-ils pas placés dans ce que nous
 appelons la durée concrète? Ils l'ont fait plus qu'ils
 ne l'ont cru, beaucoup plus surtout; qu'ils ne l'ont
@@ -482,7 +488,7 @@ est incapable d'autre chose que de platoniser,
 c'est-à-dire de couler toute expérience possible
 dans des moules préexistants.
 
-est toute la question. Si la connaissance scientifique est bien ce qu'a voulu Kant, il y a une
+Là est toute la question. Si la connaissance scientifique est bien ce qu'a voulu Kant, il y a une
 Science simple, préformée et même préformulée
 dans la nature, ainsi que le croyait Aristote: de
 cette logique immanente aux choses les grandes
@@ -507,7 +513,7 @@ faits et les applications où elles ont, conduit, la
 clarté d'un concept n'étant guère autre chose, au
 fond, que l'assurance une fois contractée de le
 manipuler avec profit. A l'origine, plus d'une
-d'entre elles a paraître obscure, malaisément
+d'entre elles a dû paraître obscure, malaisément
 conciliable avec les concepts déjà admis dans la
 science, tout près de frôler l'absurdité. C'est dire
 que la science ne procède pas par emboîtement
@@ -530,8 +536,8 @@ un effort d'intuition, à l'intérieur de cette réalité
 concrète sur laquelle la Critique vient prendre du
 dehors les deux vues opposées, thèse et antithèse.
 Je n'imaginerai jamais comment du blanc et du
-noir s'entre-pénètrent si je n'ai pas de gris, mais
-je comprends sans peine, une fois que j'ai le
+noir s'entre-pénètrent si je n'ai pas vu de gris, mais
+je comprends sans peine, une fois que j'ai vu le
 
 gris, comment on peut l'envisager du double point
 de vue du blanc et du noir. Les doctrines qui ont
@@ -549,7 +555,7 @@ sent qu'il est allé toucher plus ou moins bas le fond
 d'un même océan, encore qu'il ramène chaque fois
 à la surface des matières très différentes. C'est sur
 ces matières que travaillent d'ordinaire les disci-
-. ples: est le rôle de l'analyse. Et le maître, en
+. ples: là est le rôle de l'analyse. Et le maître, en
 tant qu'il formule, développe, traduit en idées
 abstraites ce qu'il apporte, est déjà, en quelque
 sorte, un disciple vis-à-vis de lui-même. Mais l'acte
@@ -559,7 +565,7 @@ tout autre que celle d'analyser. Ce sera, par définition même, l'intuition.
 
 Disons-le pour conclure: cette faculté n'a rien de
 mystérieux. Il n'est personne parmi nous qui n'ait
-occasion de l'exercer dans une certaine mesure.
+eu occasion de l'exercer dans une certaine mesure.
 Quiconque s'est essayé à la composition littéraire,
 par exemple, sait bien que lorsque le sujet a été
 longuement étudié, tous les documents recueillis,
@@ -589,7 +595,7 @@ simplement de s'assimiler les faits marquants: ilen
 faut accumuler et fondre ensemble une si énorme
 masse qu'on soit assuré, dans cette fusion, de neutraliser les unes par les autres toutes les idées
 préconçues et prématurées que les observateurs
-ont déposer, à leur insu, au fond de leurs observations. Ainsi seulement se dégage la matérialité
+ont pu déposer, à leur insu, au fond de leurs observations. Ainsi seulement se dégage la matérialité
 brute des faits connus. Même dans le cas simple et
 privilégié qui nous a servi d'exemple, même pour
 le contact direct du moi avec le moi, l'effort définitif
@@ -612,24 +618,35 @@ du chemin parcouru par le mobile, comme la tension du ressort se distingue des m
 visibles dans la pendule. En ce sens, la métaphysique n'a rien de commun avec une généralisation
 de l'expérience, et néanmoins elle pourrait se définir l'expérience intégrale.
 
+BERGSON
+
 Revue de Métaphysique
 H. Berason. Introduction à la métaphysique.. 1-36
 E. Durkueim. Pédagogie et sociologie...... 37-04
+notion (d'énergie.
+ÉTUDES CRITIQUES
 L. CoururaAT. Le système de Leibniz d'après
 A. LAnpry.,. La superstition des principes... 121-137
 de doctorat.
+Librairie Armand Colin
 5, rue de Mézières, Paris
 Publication paraissant tous les deux mois. — Le
 Colonies et Union postale, 15 fr.
 Pour l'envoi de toute correspondance, valeurs, mandatsposte, libeller ainsi l'adresse: Librairie Armand Colin,
 5, rue de Mézières, Paris, 6°.
 
+BULLETIN
+
 Société française de Philosophie
+Administrateur : Secrétaire général :
+TROISIÈME ANNÉE
 
 Chaque année du Bulletin de la Société française de Philosophie comprendra huit numéros, paraissant de Janvier à Août, à
 raison de un numéro par mois.
 
 ABONNEMENT ANNUEL {du 1° janvier)
+UNION
+Le numéro :
 
 La Première Année (1901), commencée en mai, s'est terminée en
 août; le prix de celte première année est de 4 fr. pour la France et
@@ -648,11 +665,14 @@ Congrès international de Philosophie
 
 Philosophie générale et Métaphysique
 
+Morale /en préparation).
+
 II. Logique et Histoire des Sciences /paru). 25 fr.
 IV. Histoire de la Philosophie /paru/....
 
 Envoi franco, sur demande, d'une circulaire donnant les titres des
 Mémoires communiqués au Congrès et dont la réunion formera les
+quatre volumes annoncés.
 
 11 faut que tous ceux qui le peuvent lire utilement
 achètent ce numéro de la Revue.
@@ -665,6 +685,7 @@ librairie Gauthier-Villars. Nous suivrons autant que
 nous le pourrons dans ces cahiers mêmes les travaux
 si considérables de Perrin, à mesure que nous laisserons à elles-mêmes les vanités et les fureurs politiques
 pour les solidités, les constances et les modesties du
+travail.
 
 Dans le même numéro, un article notable de notre
 camarade Adolphe Landry: la superstition des principes.
@@ -686,6 +707,7 @@ le samedi à trois heures trois quarts il explique le
 second livre de la Physique d'Aristote.
 
 Enfin des articles de revue assez espacés, mais assez
+réguliers.
 
 la démocratie et l'organisation
 des partis politiques
@@ -716,8 +738,10 @@ dans l'erreur, dans le vice, et dans toute barbarie.
 L'historien n'avait pas à se poser ce problème
 formidable; c'est parce qu'il n'avait pas à se le poser,
 c'est parce qu'il ne se l'est pas posé, au moins formellement ainsi, que ces deux volumes laissent une
+impression si amère.
 
 C'est un livre à mettre dans toutes les bibliothèques
+publiques, bibliothèques municipales, bibliothèques
 
 populaires, bibliothèques scolaires, bibliothèques de
 groupes et d'universités populaires; plus il y aura de
@@ -809,7 +833,8 @@ cru le trouver dans la vie des partis politiques organisés.
 J'entends les partis organisés non seulement dans l'enceinte
 du Parlement, qui n'est désormais que la grande scène où
 se dénoue l'action préparée ailleurs, mais organisés dans
-le pays même, sur une base plus ou moins large et compréhensive. où cette vie des partis est développée, elle
+le pays même, sur une base plus ou moins large et compréhensive.
+Là où cette vie des partis est développée, elle
 canalise les sentiments politiques et les volontés agissantes
 des citoyens; elle est par définition l'application continue
 des méthodes d'action de la société politique. L'organisation
@@ -854,8 +879,9 @@ institutions politiques sont taillées sur le même patron, où
 les conditions sociales amenées par l'évolution économique
 se ressemblent, et où par conséquent les hommes subissent
 des influences semblables et se dirigent par des voies
+parallèles.
 ‘La nature de l'étude que j'ai entreprise a fait que la plus
-grande partie de ses éléments a être recueillie dans la
+grande partie de ses éléments a dû être recueillie dans la
 vie et non pas dans les bibliothèques. Si l'organisation des
 partis s'est épanouie dans le monde anglo-saxon avec
 abondance, il n'en était pas de même pour les documents
@@ -867,7 +893,7 @@ des historiens des penseurs politiques. Dans la presse,
 ils étaient relégués aux petites nouvelles sans importance,
 à moins qu'ils n'eussent trait à des scandales ou à des abus
 politiques. Les travaux d'ensemble sur le sujet manquaient
-complètement. Les informations qu'on aurait découvrir
+complètement. Les informations qu'on aurait pu découvrir
 dans les collections d'anciens journaux, dans des articles
 
 de revue, brochures, ou même dans des ouvrages plus ou
@@ -889,12 +915,13 @@ dans la revue finissait, parut l'ouvrage monumental de
 M. Bryce: The American Commonwealth, où fut donnée
 pour la première fois une description méthodique du
 système actuel des partis, qui fut une révélation, non seulement pour les lecteurs de l'ancien monde, mais pour les
+Américains eux-mêmes.
 
 En Angleterre, l'organisation des partis fondée sur une
 base populaire était de création très récente, et l'étude en
 présenta des diflicultés infiniment plus considérables que
 celle des partis américains. Pour en établir les éléments,
-j'ai me livrer à une longue et minutieuse enquête, poursuivie en Angleterre même et fondée en grande partie sur
+j'ai dû me livrer à une longue et minutieuse enquête, poursuivie en Angleterre même et fondée en grande partie sur
 des témoignages personnels et sur l'observation immédiate
 de la vie politique en général et du fonctionnement de
 l'organisation des partis en particulier. J'ai souvent
@@ -934,6 +961,7 @@ j'ai entreprise après avoir épuisé mon sujet en Angleterre.
 Maître de la méthode que j'avais éprouvée au cours de mes
 investigations anglaises, j'ai repris sur nouveaux frais
 l'enquête américaine, et je l'ai poursuivie selon cette
+méthode aux États-Unis.
 Ainsi je suis arrivé à élever un ensemble qui, sous la:
 forme d'une étude scientifique, historique et critique du
 régime des partis organisés, est en réalité une étude du;
@@ -950,7 +978,7 @@ dès notre jeunesse à entourer les noms de ceux qui ont
 marqué dans la pensée permettait de se servir couramment
 des formes du langage qu'ils employaient pour commenter
 leurs œuvres, s'il était licite d'appliquer leurs formules à
-un travail modeste, j'aurais rappeler le mot: Proles sine
+un travail modeste, j'aurais pu rappeler le mot: Proles sine
 matre creata. Je ne le dis pas pour m'en faire un mérite:
 investigateur de la vie politique, l'ayant observée sur le vif,
 au milieu du flux perpétuel de phénomènes aussi difliciles
@@ -967,7 +995,7 @@ par aucune considération étrangère, sans appréhender les
 procès de tendances qu'on pourrait me faire, sans craindre
 davantage d'être inconséquent en faisant ressortir le bien
 et le mal dans la même société, dans les mêmes milieux,
-dans le même ordre de conceptions ou d'aspirations politiques. La seule crainte que j'aurais éprouver à ce sujet
+dans le même ordre de conceptions ou d'aspirations politiques. La seule crainte que j'aurais pu éprouver à ce sujet
 était de me trouver ou au moins de paraître l'interprète
 d'un parti, le porte-parole d'une secte. Mais j'espère avoir
 échappé à ce danger, et c'est avec conviction que je
@@ -975,14 +1003,20 @@ m'approprie la parole d'un célèbre écrivain qui fut aussi
 un homme d'action: « J'envoie ce livre dans le monde avec
 l'espoir qu'il déplaira à toutes les sectes politiques. » (1)
 
+Band. 1835.)
+
 Pendant que je rédigeais les derniers chapitres de ce
 livre et qu'il s'imprimait, il s'est produit dans l'ordre politique et dans le domaine de la législation des événements
-qui n'ont être naturellement ni appréciés ici ni mentionnés. Mais comme ces faits nouveaux ne modifient pas
+qui n'ont pu être naturellement ni appréciés ici ni mentionnés. Mais comme ces faits nouveaux ne modifient pas
 les conclusions auxquelles je suis arrivé, il n'y a pas lieu,
 ni pour le lecteur ni pour moi, de s'en préoccuper.
+Paris, mars 1902
 Il nous faudrait quatre-vingts pages, que je n'ai
 pas, pour publier ici les 43 pages des deux tables des
 matières; nous ne pouvons donner que les titres des
+chapitres :
+TOME PREMIER (Angleterre)
+L'ancienne unité;
 Désagrégation de l'ancienne société;
 — Tentatives de contre-révolution;
 Triomphe définitif du nouvel ordre;
@@ -990,18 +1024,25 @@ Les origines des associations politiques;
 Les commencements des organisations de partis;
 L'établissement du Caucus;
 Le développement du Caucus;
-La crise de 1886 et les dernières phases de l'organi-
+Le Caucus au pouvoir ;
+La crise de 1886 et les dernières phases de l'organisation ;
 Le mécanisme du Caucus;
 L'action du Caucus;.
 
 Candidats et campagne électorale;
 Le gouvernement suprême dans le Caucus;
 Organisations auxiliaires et rivales;
+Le bilan.
+TOME SECOND (États-Unis d'Amérique)
 Les premières organisations de partis aux ÉtatsUnis;
 L'établissement du système des conventions;
 L'évolution du système des conventions;
+Les conventions ;
+La convention nationale ;
+La campagne électorale ;
 Les politiciens et la machine;
 Les luttes pour l'émancipation;
+Le bilan;
 Contribuons tant que nous pouvons, s'il en est
 temps encore, à l'éducation de la démocratie; et
 d'abord, sincèrement, par l'histoire de la démocratie.
@@ -1010,7 +1051,7 @@ et que le prix de ces deux volumes les empêchent de
 devenir un livre de circulation, de communication, un
 
 livre de bibliothèque pauvre. IL ne suffit pas que ce
-livre ‘soit par les professionnels de la politique et
+livre ‘soit lu par les professionnels de la politique et
 même des sciences politiques.
 
 Les professionnels et les techniciens des sciences
@@ -1031,6 +1072,7 @@ gros cahiers; ces trois chapitres sont le bilan de
 l'Angleterre, le bilan des Américains, et la conclusion.
 
 Voici, d'après la table des matières, la teneur de ces
+trois chapitres :
 tome premier, livre troisième, chapitre VIIL, le biian:
 
 Vue d'ensemble sur le rôle du Caucus. Son entreprise
@@ -1223,8 +1265,9 @@ y introduit; empiétements du Sénat sur les attributions de la Chambre ainsi qu
 l'exécutif; irresponsabilité que le Caucus lui
 assure. La Chambre devenue une place forte des
 intérêts privés. Le budget mis au pillage. Plus de
+discussion parlementaire au Congrès ; stérilité légis- -
 
-- lative; déchéance générale. Comment le caractère
+lative; déchéance générale. Comment le caractère
 des hommes installés au Congrès, grâce au Caucus,
 conspire avec les méthodes législatives en usage
 pour amener ces résultats et annuler les bénéfices
@@ -1317,6 +1360,7 @@ s'afirmer, d'autre moyen que la révolte ouverte
 contre les partis. Victorieuse, l'opinion ne pouvait
 toutefois s'affirmer que dans la répression, elle
 restait dépouillée de son pouvoir le plus essentiel, le
+pouvoir
 
 VI. Comment le parti, ayant failli à ses fonctions légitimes,
 servit de levier aux intérêts privés dans leurs entre-
@@ -1335,6 +1379,7 @@ la puissance de l'argent dans l'État, apparaissant
 comme une force irrésistible, aida à l'affaiblissement
 du sentiment civique. Comment l'alliance de la ploutocratie avec la Machine a fortifié le pouvoir de
 celle-ci et a contribué à avilir le gouvernement
+populaire.
 
 VII. Comment expliquer le fait que le peuple américain
 laissa échapper de ses mains le gouvernement? Il
@@ -1348,7 +1393,7 @@ désordres politiques menacent l'avenir; il n'envisage que les résultats imméd
 présents; il est maintenu dans ces sentiments par
 
 : l'optimisme sans limites qui est la foi nationale, et
-sans cesse stimulé par lui dans ses aspirations maté-
+sans cesse stimulé par lui dans ses aspirations matérialistes.
 
 VII. Comment l'esprit matérialiste assoupit la conscience
 civique à la faveur de l'idéalisme lui-même qui ne
@@ -1364,6 +1409,7 @@ la patrie /our country, right wrong}, et le patriotisme de deuxième degré, non
 du parti, tinrent lieu de conscience civique au citoyen
 et lui permirent de servir l'idéal et de se libérer de
 ses devoirs civiques, dans la vie de tous les jours, à
+bon compte.
 
 IX. Comment le culte du parti, qui convenait à la piété
 civique de l'Américain affairé, répondait aussi
@@ -1375,7 +1421,7 @@ société du nouveau monde, nivelée, dispersée et
 dépourvue de cadres fixes qui fournissent un appui
 à l'individu.
 
-X. Comment la république a-t-elle résister à l'action
+X. Comment la république a-t-elle pu résister à l'action
 dissolvante du Caucus? Conditions exceptionnelles
 qui ont atténué le fait que le gouvernement avait
 
@@ -1395,7 +1441,7 @@ peu favorable à l'éclosion d'une autocratie ou d'une
 oligarchie politique, et enfin grâce aux facilités matérielles pour échapper à l'oppression qu'offrait un
 continent vaste et peu peuplé. L'envahissement de
 
-l'État par la ploutocratie n'a pas non plus pour
+l'État par la ploutocratie n'a pas eu non plus pour
 objectif les libertés populaires, et n'a pas entravé,
 au moins jusqu'à ces derniers temps, la libre poursuite de la fortune par l'individu. L'abaissement de
 l'esprit civique agissant a été pallié par la foi du
@@ -1414,6 +1460,8 @@ sous celle du scepticisme religieux et du scepticisme
 politique qui envahissent son âme. L'œuvre destructive du Caucus ne pourra plus être tenue en échec
 par le jeu spontané des forces naturelles; il faudra
 lui opposer une résistance active sur toute la
+
+ligne.
 
 XII. La tâche qui consisterait à remonter le courant du
 Ê régime du Caucus est immense mais point désespérée. Promesses que donnent les progrès déjà réalisés dans ces vingt dernières années; réveil de la
@@ -1456,7 +1504,7 @@ place les organisations extra-légales leur a permis
 d'assumer également, en dehors de ces opérations, la
 tâche de former et de coordonner les opinions des
 citoyens, et elles la remplirent de manière à faire
-échouer le régime électif et le gouvernement démo-
+échouer le régime électif et le gouvernement démocratique.
 III. Les organisations extra-légales cherchent à asseoir le
 gouvernement démocratique sur le vieux système de
 
@@ -1544,6 +1592,8 @@ partis ne pouvant se maintenir que par une forte
 organisation, la société politique est enfermée par
 le système comme dans un cercle. Comment en
 
+sortir ?
+
 IX. Les partis groupant les citoyens pour l'action commune sont indispensables sous un gouvernement
 libre, mais doivent être limités à leur fonction
 propre. L'exercice du pouvoir par les partis, survi-
@@ -1593,6 +1643,7 @@ siècle sous la forme métaphysique de l'unité, et
 comment il annule les inconséquences auxquelles
 ces doctrines aboutissent chez Rousseau aussi bien
 que celles que leurs critiques ont cherché à leur
+imputer.
 
 XIII. Examen des principales objections contre la nouvelle
 méthode d'action politique: l'existence de plusieurs
@@ -1632,6 +1683,7 @@ le manque aux Chambres des porte-parole autorisés des « intérêts » est rée
 
 par l'introduction dans le Parlement, à titre accessoire, d'un certain nombre de représentants des
 grandes organisations économiques et des corps
+constitués.
 
 XVI. La représentation proportionnelle n'est pas capable
 davantage de résoudre le problème entier de l'organisation du sufirage universel, Les résultats que
@@ -1731,7 +1783,7 @@ plus importantes, les seules séances sincères que nous
 ayons eues depuis le commencement de cette législature, peut-être depuis le commencement de la troisième
 République, j'irais jusqu'à dire depuis le commencement du gouvernement parlementaire en France.
 
-Nous avons dans les journaux le compte rendu de
+Nous avons lu dans les journaux le compte rendu de
 ces mémorables et capitales séances.
 
 Pour la première fois depuis que nos pères ont institué, depuis que nous subissons le gouvernement des
@@ -1785,6 +1837,7 @@ le soutenons sans faiblesse, et nous nous maintiendrons
 sans aucune arrière-pensée; que l'alcool soit ou ne soit
 pas un aliment de laboratoire; qu'il soit ou ne soit pas
 un aliment d'usage, commun; qu'il soit un combustible
+et non un aliment, ou qu'il soit et un combustible et un
 aliment; il est acquis depuis longtemps, il est indéniable
 que l'alcoolisme est un empoisonnement et que l'empoisonnement alcoolique est devenu l'empoisonnement le
 plus menaçant, le plus dangereux pour l'avenir du
@@ -1802,6 +1855,7 @@ folie et dans le crime.
 Ainsi dans le pays nous luttons. Nous luttons et les
 
 empoisonneurs n'auront pas la bataille aussi aisée qu'ils
+s'en flattent.
 Dans le pays nous simples citoyens nous luttons pour
 et contre l'envahissement et le maintien de l'empoisondouzième cahier de la quatrième série
 nement alcoolique; nous en sommes au régime de la
@@ -1819,6 +1873,7 @@ parlementaires étaient vraiment la représentation du
 pays, si l'État était vraiment le représentant de la
 nation, cette bataille capitale engagée dans le pays
 pour et contre l'envahissement de l'empoisonnement
+alcoolique se représenterait en bataille parlementaire;
 il y aurait des députés qui seraient pour et il y aurait
 des députés qui seraient contre l'envahissement de
 “J'empoisonnement alcoolique. Il n'en est rien.
@@ -1848,7 +1903,7 @@ savoir si nous serions empoisonnés par un poison de
 pommes de terre, ou par un poison de vin, de bière, de
 cidre ou de poiré, ou par un poison de céréales.
 
-Nous avons dans les journaux le compte rendu de
+Nous avons lu dans les journaux le compte rendu de
 ces mémorables séances. Rien n'existait plus. Brusquement tous les partis politiques étatistes, qui en temps
 ordinaire font semblant de n'être pas du même avis
 pour amuser le peuple, brusquement tous les partis
@@ -1869,6 +1924,7 @@ depuis le commencement de la législature.
 Il n'y eut plus rien; tous les prétendus partis, brisés;
 deux grands partis seulement, mais deux grands partis
 vrais, disons-le, deux grands partis sincères, deux;
+grands partis profonds, deux grands partis réels :
 bouilleurs et anti-bouilleurs. Il n'y eut pas un seul antialcooliste. Quelle haute leçon d'histoire, de morale et
 de philosophie un antialcooliste, éloquent ou non, eût
 donnée à cette assemblée d'empoisonneurs; quelle
@@ -1888,6 +1944,7 @@ troisième, qui fut l'espoir des honnêtes gens, faisait
 récemment une démarche en commun avec M. Godefroy
 Cavaignac auprès de M. le général André, pour cette
 seule raison que M. Godefroy Cavaignac et lui sont
+deux anciens polytechniciens.
 Être ancien élève de l'École Polytechnique, être bouilleur ou anti-bouilleur, cela compte plus, cela compte
 seul dans la réalité des relations parlementaires; dès
 
@@ -1905,6 +1962,7 @@ siège d'une perturbation passagère, d'un trouble inattendu; on a dit qu'un ven
 au contraire la situation de ces jours qui était la situation vraie, la situation sincère, la situation réelle, exactement la situation normale, et c'est la situation habituelle qui est la situation feinte. C'est la situation de
 tous les autres jours qui est la situation trouble. La
 situation de trouble n'est nullement la situation
+trouble.
 
 Comme les jeux et les amusements des partis ont
 crevé sous l'impérieuse poussée de cette question:
@@ -1913,7 +1971,7 @@ peuple, comment plaire au Despote universel. Comme
 les apparences politiques ont crevé sous la poussée
 d'intérêts économiques, des plus sales intérêts économiques sans doute, mais d'intérêts économiques tout
 de même. Quelle grande leçon de marxisme un socialiste eût donnée à cette Chambre de bourgeois, s'il y
-eût dans cette Chambre un socialiste.
+eût eu dans cette Chambre un socialiste.
 
 De véritable marxisme; autant certains excès de
 
@@ -2030,6 +2088,7 @@ sa circonscription, mais se ruina pour toujours dans
 l'estime des honnêtes gens; comme une telle séance est
 précieuse pour l'historien; par quel admirable retour
 M. Rouvier seul faisait un peu de socialisme, contre tout
+le monde, si le socialisme est en un sens le souci et le
 maintien de l'intérèt commun contre la ruée des égoïsmes,
 contre les louches coalitions des appétits, des avidités,
 des intérêts individuels et particuliers; il est vrai qu'il
@@ -2058,6 +2117,7 @@ d'eux-mêmes comme pour que mon travail fût bien
 fait, bien composé. Mais j'ajoutai que j'y travaillais
 sans aucune joie, et que j'eusse aimé mieux que la
 matière füt moins prête et que la réalité fût moins
+laide.
 Je ne veux pas aujourd'hui anticiper sur le travail
 que je prépare. Pour dire comme ces messieurs, je
 ne veux parler que sur la date, et non pas sur le fond.
@@ -2065,7 +2125,7 @@ J'ai voulu noter sans retard une séance parlementaire;
 unique. Les députés parlaient formellement au nom
 des seuls intérêts électoraux, des plus bas intérêts
 électoraux. Et devant ces intérêts tout plia. Ce que
-n'avait faire ni la vérité, ni la justice, ni Le droit;
+n'avait pu faire ni la vérité, ni la justice, ni Le droit;
 ni la tolérance, ni la bonté, ni la facilité; ni les grèves,
 ni les retraites ouvrières; ni la liberté de la culture et;
 liberté de l'enseignement; ni la démagogie cléricale
@@ -2083,7 +2143,7 @@ le peuple, nous la nation, nous le pays.
 
 Dans le pays, nous nous battons pour et contre l'envahissement et le maintien de l'empoisonnement alcoolique; et nous voyons dans cet empoisonnement un
 vraiment capital. Nous considérons cet énorme événement avec effroi, avec du courage, avec résolution.
-L'État, lui, se demande combien que lui rapporte.
+L'État, lui, se demande combien que ça lui rapporte.
 Où nous voyons effroyablement en jeu la vie ou la
 mort d'un peuple, toute la vie ou toute la mort de l'Europe et du monde, toute la vie ou toute la mort de toute
 humanité, l'État, véritablement joyeux fossoyeur,
@@ -2120,6 +2180,7 @@ gros empoisonneurs des Charentes, aux moyens empoisonneurs du Midi, aux petits e
 
 « de la Normandie. Et c'est pour équilibrer le budget bourgeois de l'État bourgeois que Jaurès veut introduire en
 substitution ce qu'il croit être un commencement de
+réalisation socialiste.
 
 On sait comme il comptait introduire le monopole de
 l''empoisonnement; il escomptait le mécontentement
@@ -2127,7 +2188,7 @@ produit chez les bouilleurs de cru par la suppression de
 leur privilège; le jeu était simple, au moins sur l'échiquier parlementaire: premièrement vous anéantissiez
 les bouilleurs de cru; deuxièmement les bouilleurs
 de cru, furieux d'avoir été anéantis, se disaient
-Puisque c'est la vie, anéantissons aussi les grands
+Puisque c'est ça la vie, anéantissons aussi les grands
 distillateurs du Nord et votons le monopole de M. Jaurès.
 
 Et par cet anéantissement mutuel et volontaire, par
@@ -2145,7 +2206,7 @@ l'on voulait anéantir; et ils se porteront bien longtemps,
 
 étant données les mœurs politiques; le deuxième, — il
 est pénible d'avoir à le dire à un homme qui a fait de
-l'histoire, qui a Marx, et qui n'a pas toujours été
+l'histoire, qui a lu Marx, et qui n'a pas toujours été
 député, — le deuxième c'est que Jaurès combine en
 vain les imaginations d'une supercherie parlementaire
 à la fois grossière, astucieuse et naïve.
@@ -2200,7 +2261,7 @@ d'État, aussitôt qu'il se présentera comme' une éventualité réelle, fera c
 des rancunes psychologiques. Et si les intérêts capitulent, c'est qu'on les aura payés au moins leur prix.
 
 Où est l'avantage?
-Nous avons avec toute l'attention qu'elles méritaient les études, si poussées dans le détail, que
+Nous avons lu avec toute l'attention qu'elles méritaient les études, si poussées dans le détail, que
 
 M. Léon Blum a publiées dans la Petite République. Je
 
@@ -2234,6 +2295,8 @@ qu'un honnêle homme se permette.
 En face de l'empoisonnement alcoolique l'honnête
 homme, le simple citoyen ne se pose qu'une question:
 comment résister à l'envahissement de ce mal. Deux
+
+remèdes apparaissent.
 
 Premièrement une infatigable propagande morale. Infatigable, énergique, résolue, mais libertaire. Il ne s'agit
 pas de s'attaquer aux libertés individuelles respec-

@@ -5,7 +5,7 @@ lang: fr
 title: La tragédie d'Elektre et Oreste
 author: andre-suares
 isAvertissement: false
-wordCount: 28642
+wordCount: 30420
 ---
 .la tragédie
 -l'Elektre et Oreste
@@ -28,6 +28,7 @@ cahiers, il suffit d'envoyer un mandat de cinq francs à
 de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement: on recevra en retour le catalogue
 analytique sommaire, 1900-1904, de nos cinq pre-.
+mières séries.
 Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une image en bref, un raccourci,
 une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
@@ -51,14 +52,21 @@ la tragédie
 d'Elektre et Oreste
 
 JUPITER, sous la forme de TRÉSsÉE, roi d'Athènes.
+TANTALE, centenaire.
+UNE OMBRE.
+GLAIA, la nourrice.
+
+ŒNOPS, le chef du chœur.
 
 Vétérans d'AGAMEMNON, gardiens des tombeaux dans l'enRe. ceinte sacrée.
 L'Acropole de Mycènes.
 . A pic, on domine une vallée. Au fond, la ville, les rocs et
+la mer.
 È À droite, un bois sacré, un temple dans le lointain. Sourte.
 A gauche, le portique de la maison sanglante, élevé sur
 . des degrés.
-A l'orée du bois: un tombeau.
+LU A l'orée du bois: un tombeau.
+a Temps à
 Se L'action a lieu en été, à la fin d'un long soir. Lumière de
 ï Septembre. L'action commence une heure avant le couHé cher du soleil, ouvre tout le long crépuscule, et se termine
 14 dans la nuit.
@@ -71,6 +79,7 @@ Tout le côté droit occupé par un bois de pins. Au second plan,
 un petit temple dans la clairière. Une source; plus avant, face au
 palais, le tombeau d'Agamemnon. Derrière le tombeau, un olifs. _vier. Au pied de l'arbre, un homme couché: c'est Oresre. Il dort.:
 LE) Près de lui, entre le grand olivier et le tombeau, Œxors, qui le
+veille.
 Sur l'autre bord de la scène, dans langle du palais et des
 rochers à pic, Jupirer paraîtra, invisible pour tous ceux qui ne
 - sont pas dans ce retrait logé sur le précipice.
@@ -82,24 +91,36 @@ un. Ils cherchent,
 Un cri qui me fait peur.
 Un cri funèbre et clair.
 De ce côté! Halte, toi: ne fais pas de bruit.
+CASE
 
 Elektre et Oreste
-— Et moi aussi je frémis.…
+Jupiter ! Jupiter !
+Je frémis. —
+Et moi aussi je frémis.…
 Je ne sais que penser.;
 — Ilne faudra pas dire ce que nous venons “4
 D'entendre. ne.
 é — Tais-loi. Je veux encore écouter. PA.
 Où vont-ils?.. Ici donc!
 — D'où vient la voix?:
-— Non, de partout, des pierres. }te
+— D'ici.
+— De là. À DURS —
+Non, de partout, des pierres. }te
 Les pierres du précipice, les pierres ensanglantées
 Crient vers le ciel. La tombe du Roi À
 
 Appelle. Le sang inexpié
 Appelle. La terre ne veut pas de ce sang. La terre A
+Appelle.
 C'est le soleil qui fait parler le sang, mon fils. +53
+TUE
+
+Mais pourquoi ?
 
 SENS Le sang est le père.
+Jupiter ! Jupiter
+
+Encore, écoute.
 
 Ce lieu est maudit. Ce lieu d'outrage, ce lieu du trône,
 Ce socle du pouvoir scellé dans l'enction du meurtre.:
@@ -121,7 +142,11 @@ C'est le jour anniversaire du parricide.
 
 Plus bas! sois prudent à ton tour.: ) À
 
+Je sais.
+
 à Tout bas: Et chaque année depuis, quelque page de sang
+
+S'ajoute au livre.
 
 Malheur, malheur à-tous, )
 Amis, si jamais le Destin s'avise de le lire
@@ -134,12 +159,14 @@ Apollon frappe les pierres de ses flèches aiguës,
 : les pierres se plaignent.
 
 La clameur retentit comme la foudre.
-Mieux vaut quitter la place. )
+Mieux vaut quitter la place.
+Œnops pourtant, là-bas, )
 à Que fait-il, loin de nous, immobile et pareil au deuil bi,
 SA l'appelle pas. Il garde un homme qui dort:
 La royale Elektre, tantôt, l'a commis à veiller À
 ce triste étranger, un pâle fugitif qui tremble
 … Et qui se cache. Rae:
+De qui?
 De tout. Et d'abord garde-toi!
 Lis D'en rien dire: il ne faut pas que le palais soupçonne
 Sa présence. Ne me demande pas pourquoi: j'ignore
@@ -150,6 +177,7 @@ Elektre et Oreste A
 Venez. L'épouvante me chasse. Je reconnais la voix.
 Sachez-le: c'est Tantale qui hèle; Ne
 Déjà cette nuit, l'antique roi a maudit
+La terre et le ciel, du haut de sa tour.
 Souvent pourtant, on a dit qu'il est mort?
 IL vit, hélas; et il blasphème. Dans les ténèbres
 « Aujourd'hui, aujourd'hui, aujourd'hui même! »
@@ -171,7 +199,8 @@ Du fouet des flammes. «
 Tout est à craindre.
 Jevais chercher l'ombre du bois
 Etle frais de nos tombes.
-nous pourrons dormir.
+Là nous pourrons dormir.
+Jupiter ! Jupiter !...
 +4 Entre Jupiter. — Il est tout entier vêtu de blanc lamé d'or. — Il porte;
 Je pétase, et tient à la main un bâton d'olivier.
 1,
@@ -180,14 +209,15 @@ Mie suis ici, Tantale. J'arrive et tu ne le sais pas.
 Vous dormez. Au plus fort du jour, pour une nuit terrible
 Prenez des forces, malheureux. Je vous ai entendues,
 NT. Pierres brûülantes de Mycènes: me voici.;
-. Je viens pour délivrer ta race, mais non toi.
+VOIX DE TANTALE, elle s'éloigne .
+Je viens pour délivrer ta race, mais non toi.
 
 Elektre et Oreste
 N'appelle plus. Tu me retrouveras. Endormez-vous
 Pour un moment, voix haletantes. Pas une pierre, ici,
 Qui n'ait trempé dans quelque crime dont le remordslahante.:
 Comme Tantale est las de tout ce qu'il a fait, lassé
-De tout ce qu'il a le rocher penche sur l''abime.
+De tout ce qu'il a vu le rocher penche sur l''abime.
 Je ne viens ni punir ni absoudre. Je suis venu
 Tout achever. Quand la coupe de l'horreur sera pleine
 Ce soir, il faudra la faire boire à la terre,
@@ -200,7 +230,7 @@ L'orgueil de l'homme a tout fait, et l'aveugle passion #4
 De la femme pour le sang et l'amour, — l'amour,
 Rire du sang... Il ne faut plus, sur ce pays, que plane à
 Inapaisablement l'ombre de l'effrayant Tantale, À
-Celui que j'ai condamner à vivre, jusqu'ici,
+Celui que j'ai dû condamner à vivre, jusqu'ici,
 En châtiment d'une force sans lois, et de l'orgueil
 Qu'il a mis dans le crime, cette ivresse de l'énergie. À
 
@@ -214,6 +244,7 @@ Cette race s'effondre sous la paume du Destin:
 Ê 7 L'implacable joueur qui fait la partie de la mort
 À tant appesanti ses doigts sur le front des Atrides,
 Que le sang en jaillit et du même jet le délivre.
+Jupiter! nie.
 à Va, je veille. Et j'y vais mettre un terme;
 Car le destin leveut aussi. C'est son jeu de changer.
 …. Jaccomplirai la loi. Je paraîtrai. J'ai pris la forme
@@ -236,24 +267,33 @@ Il ne faut plus pourtant, qu'au fond de ce palais
 Nuptial pour elle, la Mort conçoive encor du crime Le
 à Pour engendrer la mort, éternellement. Car, telle est
 Telle est l'iniquité de l'exacte justice.
+Mais moi, À : : 1108
 Je suis égal comme le ciel, égal comme moi-même.
 Ù Un jour aussi la vie sera égale dans les cœurs. Me
+Exit Jupiter.
+RENE.
+
+SCENE
 
 “AE ELEkTRE sort du palais avec GLAIA, la nourrice. Elles parlent
 bas. A tout instant, ELEKTRE modère la bonne femme.
 Est-il possible? Oreste?
 442: Viens, tu vas le voir: là. C'est lui.
+GLAIA
 Béni soit-il, le jour qui me le rend.
 jrs Elle s'élance et appelle:
 (558 Elektre la retient avec colère et lui met la main sur la bouche.
+Care.
 Folle! Veux-tu le perdre, misérable? et le livrer?
 N'est-il pas déjà mort pour ceux qui sont ici?
 +12 S'ils savaient, les tyrans, que le fils dort là, au pied
 Du tombeau paternel, sous nos yeux ils nous le tueraient.
+DE: : GLAIA
 Ne me maltraite pas. La joie égare mon vieux cœur.
 « 5. « Elektre et Oreste Bee
 Pleure done, si tu veux;,regarde-le en joignant les mains; de
 Mais prends garde: n'oublie pas les vautours, maîtres de l'air.
+GLAIA À à
 Oreste, mon Oreste!
 Elle pleure. Œnops s'approche avec précaution.
 Le laisserai-je encore dormir?
@@ -266,21 +306,29 @@ Soyez tous aux écoutes.
 Ici, conduis-les tout à l'heure à leur maître: qu'ils viennent ni:
 Lui rendre hommage, le défendre, le sauver, s'il le faut.
 Mais pas un mot: craignez jusques au son de votre voix.
+GLAIA :
 Ne sois pas irritée.. Oreste, mon nourrisson, mon fils.
 Pourquoi me serres-tu la main, Elektre, à la briser?: LL:
 
+ACTE PREMIER
+
 Nourrice chère nourrice, il est là! Lui! Oreste.
+GLAIA
 Tu pleures aussi, ma fille...
 
 mou La joie, à dieux, la joie.
+GLAIA
 "3 1 C'est lui! Je l'aurais reconnu entre mille. C'est lui!
 À È ELEKTRE, avec orgueil
 Lui seul pourrait avoir cet air.
+GLAIA
 Il est beau comme l'or.
 
 10% Beau comme son père, nourrice, — beau comme le Roi
 Qu'ilest, — elle rit à demi
 Beau comme la vengeance. O jour, tu es venu!
+
+GLAIA
 
 Jamais je ne t'ai vue ainsi: Tu ris, Elektre.
 
@@ -293,16 +341,19 @@ Elektre et Oreste
 Ne le réveille pas: il a l'air rendu defatigue.
 
 Il est las de la route; il est las d'avoir attendu; à
-Mais le sommeil lui rendre des forces, pour agir. À
+Mais le sommeil va lui rendre des forces, pour agir. À
+secoue la tête
 
 Un songe douloureux l'oppresse; et qui sait s'il voudra
 Faire ce que tu en altends? D'abord, laisse-le vivre.
 ELEKTRE, avec fureur
 Indigne esclave que tu es! dans la moelle et les os!
 S'il le voudra? Mais pourquoi donc crois-tu qu'il soit venu?
-Tout sera fait ce soir, — ce soir, ce soir même, entendstu? -
+Tout sera fait ce soir, — ce soir, ce soir même, entendstu?
+GLAIA -
 
 Comment, ma fille?
+ELEKTRE, impérieuse
 
 Ne secoue pas la tête... Je dis,
 Tout sera fait ce soir, ou ne pourra jamais se faire.
@@ -311,13 +362,19 @@ Il le faut: l'action portera aide à l'action.
 ; Perdu, aussitôt donc que retrouvé! Mon pauvre enfant! à
 Hélas, Oreste devra-t-il prendre à son tour...
 
+ACTE PREMIER
+à La hache?
+
 Il la prendra, et le couteau de l'autre main; moi-même
 Au poing je lui mettrai les armes.
+GLAIA !
 ELEKTRE, avec mépris
 . Heureux plutôt d'être homme, et de revendiquer son droit.
+GLAIA
 ï Qu'allez-vous faire, cependant? Mille morts nous menacent...
 ELEKTRE, l'embrasse
 ._ Tu mourras avec nous, s'il le faut?
+GLAIA
 Avec mon Oreste?
 Avec mon fils? Ah! tu n'en doutes pas: j'ai de mon sang
 Dans ses veines; il a du mien, il s'est nourri de moi.
@@ -326,7 +383,7 @@ Mais où comptes-tu le cacher? Si sa mère le voit,:
 Accablés de chaleur, ils dorment tous dans le palais.
 
 . Les gardiens des tombeaux, eux aussi, dorment dans le bois;
-Mais tous, ils sont à nous. Œnops, tu l'as tout à l'heure,
+Mais tous, ils sont à nous. Œnops, tu l'as vu tout à l'heure,
 
 Elektre et Oreste À
 Est prévenu; pour Valler chercher, je lui ai laissé
@@ -337,11 +394,15 @@ Et il m'attend que le réveil du maître pour baiser
 
 Ses genoux, pour le servir et le faire reconnaître.;
 
+GLAIA
+
 Certes, ils sont tous fidèles, tous des braves, vieux soldats
 
 De la grande guerre... Mais comment vous cacher d'Ægisthe
 
 Plus dans ce palais, dès que le jour décline.
+
+Et pourtant,
 
 Ce soir tout sera fait, Il ne s'agit pas de les fuir,
 Mais de les. 2: à
@@ -350,27 +411,40 @@ Quoi? ce soir? Ni
 
 Tous kes deux! C'est aux dieux
 
+D'y pourvoir.
+
 Tous les. deux? Tu dis: tous les deux?
 
+ELERTRE
+
 Tous les deux.
+
+A ANRT ENS CE si
 
 bit Ce soir? Sans doute, il y aura fête;
 En l'honneur de Thésée, l'hôte d'Agamemnon, le roi:
 D'Athènes; il doit venir; son arrivée est attendue.
+ELEKTRE, calme
 C'est sur quoi j'ai compté: Oreste inaperçu pourra:
 Se glisser derrière la porte; je serai là,
 Outoi, pour le cacher, pour le défendre, pour l'aider.
 Puis. C'est à faire au Destin.
+GLAIA
 Oui... Hélas, ma fille,
 . Cesse de gémir.
 ê Toutes deux vont peu à peu près du tombeau.
-:. Dieux bons, que va-t-il se passer?
+GLAIA :.
+Dieux bons, que va-t-il se passer?
+Si tu as peur, va-L'en !
 Non; mais alors!
 Cesse de gémir.;
 
 Elektre et Oreste. on.
+GLAIA ;
 Ha, pourvu qu'il soit sauvé, qu'importe?
-O puisse-t-il l'être, puissent enfin les dieux le permettre! …
+O puisse-t-il l'être, puissent enfin les dieux le permettre!
+
+ELEKTRE, violente à …
 
 Parle-moi de mes dieux! ne parle pas des dieux:: ki:
 J'en ai trop d'ennemis; ils nous ont trop trahis. “4
@@ -378,10 +452,13 @@ Mais si Oreste vit, s'il est sauvé, s'il est ici,
 C'est le Destin qui la voulu: que le Destin achève à
 Ce qu'il a entrepris.
 
+GLAIA
+
 Prends garde, à fille violente, È À
 De révolter les puissances célestes.
 Le Destin qui règne sur les dieux; et j'adore
 Les dieux qui l''accomplissent.!
+GLAIA ES
 à Tu en sais plus que moi.
 J'obéirai, commande: il faut toujours qu'on l'obéisse. +4
 Ma fille, aie pitié, cependant, aie pitié de ton frère.
@@ -392,9 +469,12 @@ Il est grand, il est fort, — mais hélas, qu'il est pale!
 Elektre, écoute: il murmure... il rêve étrangement:
 Il souffre. Ha! comme il est défait.
 
+ACTE PREMIER
+
 ELEKTRE, le regarde, calme
 Tu ne peux pas savoir;
 C'est son devoir qui le travaille, et la sainte colère.
+GLAIA, à genoux
 Epuisé, épuisé, en vérité. Un front d'enfant,:
 Et la tristesse d'un vieillard: — Quelle souffrance!.…
 Pense à la mienne aussi, Glaïa: c'est le trésor commun
@@ -409,6 +489,7 @@ Je ne me tairai pas! tu pleures en agitant la main?...
 Je suis vierge: l'amour n'a pas amolli mon sein ferme.
 O nourrice, tandis que tu dormais dans la maison,
 Honteuse j'ai réfléchi, et j'ai longtemps pesé la honte.
+GLAIA, en larmes
 Il est tout baigné de sueur; les cheveux collent
 A son front; vois: certes, il rêve comme un malade.
 Injustes dieux! Frappé par l'un de vous sans doute, Oreste
@@ -420,23 +501,34 @@ n'achèvera son sillon que piqué par les taons,
 Et sous l'äpre aiguillon de la tristesse amère.
 Ainsi, l'acte pour lui n'aura pas le bonheur
 Qu'il eût fallu! Mais soit! Faisons d'abord ce qu'il faut faire!
+Glaïa embrasse Oreste.
+GLAIA
 J'éponge de baisers la cruelle sueur...
+Oreste, Oreste ! Chère tête.
 Ha, comme autrefois. À
 Fais venir Œnops, fais-lui signe.
 Là-bas il guette. Qu'il vienne! Et quand il sera là, voir
 Si personne n'a l'éveil au palais, si nul n'approche.
+GLAIA
 Quoi, tu veux m''éloigner?
 Va, Vai-je dit. Elle tourne la tête. Et reviens.
 
+GLAIA
+
 Laisse-moi l'embrasser.
 Elle l'embrasse et l'appelle tendrement. Oreste!.…
+Oreste se soulève hagard.
+
+NE PES à
+Qui m'appelle ?
 
 Il regarde à l'entour.
 . Les chiennes qui rôdent.…
 “14 GLAIA, l'embrassant
 Regarde: dis, ne me reconnais-tulpas, chère tête?
 ( C'est toi, nourrice, chère vieille? Je te reconnais.
-Frère chéri!.… Hâte-toi, Glaïa: où je t'ai dit.
+Frère chéri!.… Hâte-toi, Glaïa: Va où je t'ai dit.
+GLAIA
 Chère vie, Oreste, oh te revoir! Chaïr de mon lait,
 y Oui, c'est moi, et c'est toi ici!
 Je reconnais, je reconnais: le rêve n'est pas pire.
@@ -448,22 +540,30 @@ Plus le faire.
 
 Elektre et Oreste De
 Guetter dans la maison:
+Et veiller au péril.
 Veille done, et reviens. +4
 Tu as dormi longtemps, mon frère.
+Trop longtemps.
 Du moins es-tu remis de ta longue fatigue?
 - Ce n'est rien de marcher: le plus dur reste à faire.
 Tu haletais dans ton sommeil; et tu tremblais.
 Je tremble encore. J'ai vu... ce que je sais.
 Mais quoi?
+ORESTE,
 Terrible, le soleil sue du feu à Mycènes.
 
+LES, À
+
 La journée est brûlante.
+ORESTE
 La nuit est loin encore.:
 
 Que cherches-tu des yeux? La
 La chienne noire que j'ai vue.
 Où donc? en vérité, c'est un rève. à
+Oui, un rêve.
 Toute la race des vipères dardait.
+Que dis-tu ?
 1} Notre race, ma sœur, toute la race des serpents,
 L'infâme portée d'une mère infäme: écrasez-la.
 1%. ELEKTRE lui serre la main
@@ -476,17 +576,24 @@ D'un seul coup! Merci à vous, Ô dieux!
 Vous me l'avez rendu, celui que j'ai tant appelé, (4
 Après l'avoir perdu.
 
+Est-ce moi ?
+ELERTRE
+Qui serait?
+
 Toi seul, frère divin, présent unique du Destin.
 Es-tu seule à m'attendre?:
 Tous, tous n'espèrent qu'en toi.
-Et celui-ci qui vient te le dire.
+Et celui-ci qui vient va te le dire.
 Entre Œnops en toute hâte, à
 ; ŒNOPS, les mains jointes
 Oreste, fils d''Agamemnon, à présence sacrée,
 J'étends le bras vers Loi, mon maître: laisse-moi baiser
 Ton épaule et ta main. Non, je ne V'espérais plus;
 Dans ton sommeil, je te cherchais encore; mais maïntenant
-Tes yeux disent, comme Agamemnon lui-même: « C'est moi! »
+Tes yeux disent, comme Agamemnon lui-même: « C'est moi!
+Qui es-tu toi ?
+
+ACTE PREMIER »
 
 APE C'est le brave Œnops, l'écuyer
 D'Agamemnon, et depuis. Gardien de son tombeau.
@@ -494,6 +601,7 @@ Ta sœur royale te l'a dit: J'ai l'âge de ton père.
 - Il serait jeune encore.;
 ŒNOPS, plus bas
 Oui, les maudits l'ont tué
+pleine force : Ah depuis, depuis, Mycènes
 Est une nef sans mât, sans gouvernail, sans voile,
 Dont se joue la tempête sur une mer fangeuse
 à De forfaits et de maux: plus qu'un écueil et c'est l'abîme.
@@ -501,8 +609,10 @@ Un à un entrent les hommes du Chœur: d'abord un vieux, puis
 Fer tous les autres, hommes d'âge. Elektre les rassemble. Elle s'adresse
 4 +4 à tous, puis aux vieillards; par moments, ils parlent bas comme si
 tout d'un coup on les rappelait au silence.
+ELEKTRE, allant de l'un à l'autre
 Vous, hommes de Mycènes, vétérans d'Agamemnon,
 Dites vous souvient-il encore de votre Roï?
+MAL"
 lektre, en toi, nous honorons, nous chérissons sa fille;
 Et plût aux dieux que notre roi fût notre Roi.
 
@@ -511,17 +621,20 @@ Approchez donc. Haïssez-vous l'usurpateur immonde?
 Parle plus bas, de grâce: tu n'effraies. Hélas, il règne.
 Je te parlerai bas. Mais répondez, je vous conjure!
 Êtes-vous des hommes? Êtes-vous revenus de Troie
-Pour voir ce que vous avez? Nous restez-vous fidèles?
+Pour voir ce que vous avez? vu Nous restez-vous fidèles?
 Elektre, à qui? A toi?
 A moi, à la race, à mon frère.
+LOT
 Tu nous es chère à tous. Oreste? Ah, s'il était vivant!.…
 O mon maitre!
 Je baise tes deux mains.
 
 Laisse-moi te voir,
 Laisse-moi te reconnaitre.
+Quel dieu t'a conduit ?
 J'ai peur de me trahir; je veux crier ton nom: je n'ose.
 Silence, toi. Craignez les tyrans, mes amis.
+HAS à
 Mais est-ce lui, vraiment?
 En vérité, c'est lui! n'est-ce pas tout son père?
 … C'est lui-même, c'est lui! Que les dieux soient bénis!
@@ -531,6 +644,7 @@ Leur heure, leur heure vient.;
 à Elektre et Oreste;
 O Jupiter, je puis mourir. de
 Prince, mon royal Oreste que l'on pleurait déjà,
+Car le bruit de ta mort a couru, je pleure de te voir.
 Je vois mon roi, lui-même: Croyez-moi mes amis; À
 Non, jamais deux visages ne farent si pareils.
 C'est vrai. A
@@ -543,7 +657,10 @@ Calme-toi bon vieillard.
 Toi, Œnops, écoute et réponds: que suis-je venu faire
 Ici? le sais-tu? — Pour vous tous, soldats des tombes,
 Œnops peut-il répondre? a.
+Oui, oui,
 Baissez la voix.
+
+- ACTE PREMIER
 
 ne Oreste, ta vue seule est un châtiment pour nos cœurs.
 Car tu viens te venger: ne me défends pas de le croire.
@@ -558,7 +675,10 @@ Nomme-moi les vautours.
 ŒNOPS plus bas
 Dois-je l'oser?.. Ægisthe.
 
+AIR ORESTE
+
 3% C'est le mâle. Dis, à présent, la femelle.
+A — ŒNOPS, au chœur :
 Est-ce à nous de prononcer le nom de la Reine?
 
 Elektre et Oreste FOUR
@@ -566,6 +686,7 @@ Tu veux dire ma mère?
 ŒNOPS, comme malgré soi
 Et plus coupable encore À
 Que l'autre criminel peut-être: ta mère, en effet.
+ORESTE, sombre à
 Que vous a-t-elle fait? Vous n'êtes pas ses enfants...
 Qui te dénombrera leurs torts, à tous les deux?
 Que de hontes, ici, depuis la mort du Roi!
@@ -581,11 +702,15 @@ Pourquoi donc n'avez-vous pas secoué le joug?
 O hongres, attelés jusqu'à la mort! pas un cheval
 De volée entre vous tous, pas un qui sorte du brancard.
 
+ACTE PREMIER
+
 Ce n'est pas à nous de hennir, ni de ruer,
 Nous sommes entravés: ou le fouet ou l'avoine.
 Il faut manger; le peuple recoit le mors avec le pain.
+L'usurpateur, — Ægisthe..
 
 Tu oses à peine le nommer?
+- As-tu si peur?
 Certes, j'ai peur. Je n'ai que cette vie.
 Murmure donc ce que tu redoutes de dire.
 ŒNOPS, avec précaution
@@ -610,6 +735,7 @@ Reprends ton bien, mon Roi. Agis; nous vaiderons. 4%
 Reprends l'ilustre ville; tu le dois: reprends-la. )
 Que ferai-je de vous? Que ferez-vous pour moi? À
 Vois-tu, nous haïssons mortellement le couple impur;
+Il a fait le malheur de ta maison et de la ville, :
 Maïs ce n'est pas à nous, sache-le, de frapper.
 Les puissants sont puissants. Il nous faut respecter
 Le sceptre, sinon celui qui le tient: car s'il l'a;
@@ -623,6 +749,8 @@ Déjà? — Quoi, déjà C'est bientôt. Point de délai. À
 De toute éternité l'atroce loi pesait
 Sur ma tête. Il fallait donc que ce fût moi? Ha!
 
+ACTE PREMIER
+
 Le fallait-il vraiment, mon père? Tous cés crimes,
 à Pour un comble de crime; et tout l'arbre effrayant
 - De cette race infortunée pour que j'en sois le fruit,
@@ -630,6 +758,8 @@ Et qu'avec mon poison je l'accomplisse —
 Est-ce toi, mon frère, que accuses? Je m'étonne
 De ce que tu murmures; mais peut-être es-tu troublé
 Et par le rêve.
+Et par le rêve.
+Toi, Elektre, tu es calme; et tu ne songes pas.
 LE De toi, mon Oreste, bien souvent.
 (au chœur) Vous, cependant,
 Chers amis, notre seul rempart, soyez remerciés.
@@ -648,9 +778,10 @@ Elektre et Oreste
 Tu dois l'être: nous haïssons ce que tu hais,
 Et nous aimons ce que tu aimes: notre espoir À
 Est en toi. Les dieux ont annoncé ion retour..
-: Sans doute. Et tous te le diront.
+Les dieux? :
+Sans doute. Et tous te le diront.
 Oui, tous. à
-Le peuple est en suspens: il y a des présages.
+Le peuple est en suspens: il y a eu des présages.
 Le grand vieillard Tantale appelle Jupiter,
 Son inapaisable ennemi, sur la maison.
 Dans le silence de la nuit et le jour même,;
@@ -665,7 +796,7 @@ Réveillée ce matin par d'étranges menaces,
 S'est levée, le front lourd de soucis.
 
 4: ORESTE, tout bas
-Et moi, j'ai rôder la chienne noire.
+Et moi, j'ai vu rôder la chienne noire.
 Retirez-vous, je vous rappéllerai, quand il faudra.
 Le Chœur s'en va. — Chaque strophe est dite par le chef d'un
 La groupe, comme un adieu. -
@@ -678,6 +809,7 @@ O puisse-t-il venir le jour
 ; ne les épis nourrissent
 Le père et les enfants,
 La mère et toute
+La maison.
 Mais si le jour béni de l'abondance,
 La fête du nouveau froment,;
 S'il ne doit plus venir, le jour
@@ -686,6 +818,8 @@ J'en saurai perdre le bienfait
 Comme j'ai l'attendre:
 Car ce qui est — doit être: fre
 À tout, je dis:
+Ille fallait.
+SES
 
 Elektre et Oreste
 Il fallait que la race de mes rois
@@ -697,8 +831,11 @@ Desséchant ces cœurs forts,
 Brülâl jusqu'à la tige
 à Où rien ne reste
 
+Oui, j'ai dit : — Il le faut,
+
 A tout ce qui arrive.; À
 Il n'est pas de puissance,
+Il nest félicité,
 Il n'est rien de vivant qui puisse se soustraire
 A l'aiguillon percant du laboureur Destin, À
 tout porte le joug
@@ -707,6 +844,7 @@ Ainsi done, soumets-loi.
 Suis la loi qui l'est faite. -
 O roi, fils de mes rois,
 Toi qui portes le sceptre de l'acte justicier
+Et de la mort,
 Ha, je te plains! Je plains ton sort et ta jeunesse, À
 Je plains les heureux jours
 Que tu n'as pas vécus.
@@ -728,12 +866,15 @@ Le bonheur n'est pas fait pour le fils de la femme.
 Mais seulement pour ceux
 nus à Qui vivent dans le ciel,
 qui ne meurent pas:
+Il n'est de joie
 1 4! Que pour les dieux.
 Der Exit le Chœur:
 
 Entre GLaAïA. — ORESTE s'assied sur le bord d'une pierre
 Elle est encore dans la chambre, avec le roi.
+Le roi ?
 C'est le misérable que tu veux dire?
+GLAIA ;
 Oui. Elle le flatte avec des rires et des caresses. "1
 C'est l'heure où chaque jour elle cherche à le retenir.
 Tu l'entends? Silence d'Oreste.
@@ -741,6 +882,7 @@ Tu l'entends? — Comme les femmes À
 
 - A la fontaine rient en battant le linge,
 En riant elle a lavé ses vices dans l'impudeur.
+GLAIA
 Ne ferme pas les yeux ainsi, Oreste; tu m'effraies. À
 
 Tu ne sais: il découvre le dégoût et l'horreur.
@@ -751,9 +893,12 @@ A présent: car elle est belle encore; maïs elle vieillit:
 Voilà le pis.
 “1 ELEKTRE secoue la tête
 Le pis c'est ce on ne sait pas encore.
+GLAIA
 La vieille qui aime l'homme, meurt et tue pour aimer.
 ! Vous, femmes, sœur, nourrice, assez! de grâce, assez
 Tu dois tout savoir, frère chéri.
+Non, cessez.
+Il le faut : tu es l'homme, tu es l'honneur ?
 Le roi de la maison: le corps sacré du père mort,
 È C'est toi, toi qui dois être le père, à ton tour.
 Sache donc tout.
@@ -766,6 +911,8 @@ Tout en toi, tout l'a nommé le prince, le Roi,
 Le fils d'Agamemnon assassiné, son image
 Vivante: tu as ses yeux; tu as sa voix: lui, c'est toi..
 
+GLAIA
+
 C'est vrai. Si ta mère l'aperçoit seulement, la louve...
 Elle te prendra à la gorge, elle te saignera.
 Ne parlez plus de ses torts envers moi: qui sait ma sœur,' À
@@ -774,9 +921,14 @@ Oublier? Si tu le peux, moi, je ne puis pas: jamais,
 Je n'oublierai ses crimes, jamais! J'étais ici, moi!
 Tu la haïs donc?
 
+ES ACTE PREMIER
+
 Pour le père assassiné,
 . Qu'il t'en souvienne, à mon frère, — et pour toi.
+Laisse.
 Pour toi, sa fille, n'a-telle pas été bonne mère?
+Mon Elle? Elle ?
+À demi rire amer, farouche.
 Bonne mère? Oui, comme elle fat
 Bonne épouse. Oui. Bonne comme le tranchant
 Du couteau sur le col de la poule; bonne, bonne
@@ -803,15 +955,24 @@ Elektre, une fille parler ainsi? Non, je te bläme.
 Elle m'a mise au bas bout de la table, et m'a jeté à
 Comme à la chienne Takhys les restes de son mâtin. Si
 Elle l'a fait, il n'y a pas un mois, devant ces princes
+Étrangers.
+Elektre rougit violemment.
+
+ACTE PREMIER
+‘te. ELEKTRE, étouffant
 
 Moi, ta sœur; moi, la fille royale,
 Ne rougis plus, ma fille.
 3: Oui, le temps d'une autre pourpre
 Est venu, de la pourpre que donne l'arbre des veines.
-Ah, l'on se répétait: En vérité, est-ce bien
+GLAIA
+Ah, l'on se répétait: En vérité, est-ce bien là
 La fille de ce Roi qui commandait aux Rois? à
 Glaïa, je te défends.. Ha, j'ai frémi de rage.
+CElle m'a.
+ORESTE, bas
 ME Qu'a-t-elle fait encore?
+Elle m'a.
 Non, rien. tu ne sais pas, Oreste, ce que c'est
 Qu'une mère haineuse pour une fille qui grandit,
 Qui souffre — et qui la haït.
@@ -828,18 +989,28 @@ Je ne lui pardonnerai pas. Quelle est la mort, quel est
 Le coup qui venge tout le cours du passé? la mort
 Ne dure qu'un instant, et moi pendant près de dix ans,
 Cruelle, comme tu l'es! Elektre, et atroce.
+ELEKTRE, durement
+En ce cas je suis la fille de ta mère.
 Ils se regardent dans les yeux.
+GLAIA
 Ton âme est comme le couteau tiré.
+Mon fils
 Plonge le tien jusqu'à la garde au fourreau qu'il réclame.
 Ha, vierge, se peut-il que tu saches haïr ainsi?
 
+ANNE
+
 La haïne croît sous l'offense comme les joncs
 Du marais sous la pluie.
+Fi GLAIA
 La vierge n'a pas allaité.
+ELEKTRE, durement
 O esclave, la vierge a le tranchant amer
 É. Du roseau vieilli dans l'hiver empesté de la mare.
 Mais qu'as-tu donc, Oreste? Pourquoi te penches-tu?
+Nourrice!
 14. Quoi 2... faudra-t-il que je la tue? Moi?
+À GLAIA
 Hélas, hélas, jamais il ne pourra.
 Tu mens, c'est la fatigue; c'est la douleur. Va, cours
 À la source, puise de l'eau, fais vite.
@@ -857,23 +1028,29 @@ Que sommes-nous? des fourmis sous vos pieds méchants, des vers”
 Que vous vous amusez à écraser, un jeu pour vous...
 Me rendez-vous un frère et la vie pour me les ôter 2... ni
 Tu ne peux pas faiblir, et me trahir ainsi.
-Tu es fier; tu seras fort; tu es pour cet acte.:
+Tu es fier; tu seras fort; tu es né pour cet acte.:
 Reviens à toi, mon frère, il le faut.
 Glaïa rentre. Elle porte de l'eau dans une écuelle.*
+Donne !
+GLAIA
 Laisse-moi faire: sur le front... sur le cou... sur les tempes.
 Ha, il r'ouvre les yeux.
 C'est toi, Elektre? C'est donc vous?
 Mon enfant, mon enfant bien aimé, mon fils.
 Ne le dis pas. Un fils? Ne me rappelle pas ma mère.
+GLAIA
 La chèvre se réjouit de son chevreau. de
 J'ai cédé à la chaleur, au soleil.
+
+RUE ACTE PREMIER
 
 ÉE: Je l'avais dit!
 Mais tu es fort.
 Je suis fort. Tu baises mes mains, Glaïa?
+GLAIA
 Elles sont si froides!
 ELEKTRE, avec joie
-ne: Il les plonger dans le feu.
+ne: Il va les plonger dans le feu.
 4 9 GLAIA, triste, avec importance
 Laïsse-le se faire à l'idée terrible, Elektre.
 Vois-tu, il est tendre: c'est un enfant comme il y en a peu...
@@ -881,6 +1058,7 @@ Tu ne le connais pas comme moi.
 Je ne suis pas changé pour toi, bonne nourrice, dis,:
 a Nourrice douce comme le lait? Maintenant,
 Je suis homme.
+GLAIA
 (4 Homme, certes, et le plus beau de tous.
 ! C'est moi pourtant qui Lai fait que tu es, mon Oreste.
 Plus d'une fois, enfant, tu m'as mordu le sein,
@@ -896,14 +1074,17 @@ Vois-tu, il ne faut pas À
 Tais-toi.
 Je dis la vérité.
 Frère, à quoi songes-tu? peut-être, attends-tu l'heure?
+GLAIA ;
 Tout enfant, il était ainsi, lorsque je le lavais.
 Ne vas-tu pas cesser de bavarder, dis-moi, nourrice?
-Ne sais-tu pas qu'ici il y de la vie?
+Ne sais-tu pas qu'ici il y va de la vie?
 Aide-nous et tais-toi. à
 
 ORESTE, sombre et contraint
 
-; Que tout ce que je sais, que tout ce que j'ignore
+Va, chère vieille, obéis. ;
+
+Que tout ce que je sais, que tout ce que j'ignore
 M'enchaîne à l'action: je suis peut-être libre encore?
 Parle, Elektre: raconte-moi l'horreur après l'horreur.
 Je n'attends rien de mieux: j'écoute: ne me cache rien.
@@ -916,7 +1097,7 @@ Depuis sept ans, le flot de l''amertume monte.
 A J'ai cru perdre pied: pareille à celle qui se noie,
 à Alors je criais, — ah toujours vers toi, frère chéri.
 Tu ne sais ce qu'elle a fait.
-,
+Qui, elle? ,
 ni Elle. Le premier crime
 Tu ne l'ignores pas; pourtant tu ne sais pas la suite.
 Quand Agamemnon est tombé, elle n'a pas encore
@@ -930,12 +1111,14 @@ Avec l'autre?
 Avec lui, À
 L'imposteur couronné, le plus vil mendiant du sceptre.
 Ha, tu n'étais plus là, enfant, pour déplorer la mort;
-Du père; j'ai rendre pour toi, les honneurs au tombeau.
+Du père; j'ai dû rendre pour toi, les honneurs au tombeau.
 Tu n'étais pas là, toi, le fils; et moi seule ai tout fait
 En me cachant, comme autrefois elle-même, la nuit. à
+Tu rougis?
 J'ai rougi tant de fois. Désormais À
 J'ai honte d'être femme pour toute la vie: le soir,: à
 Je portais les offrandes, en pleurant, sur la terre.
+GLAIA à
 Jamais elle n'y a manqué. Sa mère riait d'elle. À
 je la hais. geste d'Oreste.
 Mais je te dirai tout.
@@ -952,26 +1135,36 @@ Jamais je n'en reçus la promesse d'amour,
 - L'espoir délicieux qui précède les noces.
 à Mon cœur s'est nourri de sanglots; j'ai dormi dans les larmes;
 À Et j'ai dù, sur mes lèvres, étouffer jusqu'à mes cris.
+GLAIA
 Elle a souffert, elle a beaucoup souffert; crois-le, Oreste.
+DU O, je la hais!
+GLAIA :
 D. Ta mère cependant.:
 Tune dois pas le dire, ma fille.
+Je la haïs, je la hais.
 Elle m'a fiancée à l'humiliation, moi,
 —. Moi, — elle a voulu me marier à un vassal.
+À Quoi?
 Oui, Dis-le-lui, nourrice.
 
 Elektre et Oreste
 Tous deux, elle vous a vendus à sa honte d'amour
 Comme deux chevreaux nouveau-nés à un berger galeux.
+ELERTRE
 Elle veut anéantir la race, — ou la rendre esclave.
 Dis, dis-moi son nom, dis-le. 71100
+Son nom ?
 Le nom du vassal.
 ELEKTRE, elle l'embrasse
 Plus tard. Ce n'est pas lui qu'il faut tuer, vengeur chéri.
 Et qui, tuer?
 
 Tu le sais bien: elle. Elle seule.
+GLAIA
 Elektre, tu as tort; tu parles mal, ma fille.
 O malheureuse. Et moi, malheureux que je suis. À
+
+ne ACTE PREMIER
 
 Mon fils, tu n'es donc revenu dans tes demeures,
 Que pour pâtir de plus grands maux? Certes, il est bien vrai:
@@ -979,6 +1172,8 @@ Que pour pâtir de plus grands maux? Certes, il est bien vrai:
 Vous êtes nés, pauvres enfants, mouillés de larmes,
 Et pour souffrir.
 Mouillés de sang, trempés.
+GLAIA
+Hé, s'il le faut,
 Saignez-le, le brigand; saignez-le comme un porc.
 je Punis-le, tu le peux: C'est lui qui t'a volé
 Ton père, ta inère, ton palais et tous tes trésors
@@ -997,21 +1192,27 @@ Goutte à goutte, des entrailles, tout le sang qu'il n'a pris
 
 Elektre et Oreste
 
+Et le sang de mon père, et le sang de mon or.
+
 je voudrais pièce à pièce lui retirer la chair À
 De mon pouvoir qu'il a volé, et jour à jour la chair
 De ma vie en exil, de mes douleurs, de tes douleurs
+Aussi, Elektre!
 
 ELEKTRE, l'embrasse avec passion À
 Sois béni, toi qui es le vengeur. À
 
 Mais pourtant, n'oublie pas; rappelle-toi, mon frère:
 Lui d'abord; mais elle, ensuite. Et elle, plus que lui.
+GLAIA, mécontente
 Crains ce crime.
 Non! Le crime suit le crime, comme une ombre.
 Tous les deux, qu'ils meurent.
 Elle montre le tombeau.
 Celui-là, qui seul a droit sur nous,
 Le veut: il le veut, lui, qui nous appelle sous le tertre
+
+Depuis sept ans, — sept ans, à constellations fidèles !
 
 Quand j'ai prié le mort pour les enfants qui l'aiment, à
 Il a dit: — Qu'ils meurent tous les deux!
@@ -1020,7 +1221,13 @@ Comme tu plis, à mon frère?
 ORESTE, voix rauque et faible:
 Ce n'est rien.
 
+GLAIA
+
 La sueur coule de son front. Laisse-le respirer.
+
+AIR ACTE PREMIER
+
+Dis tout.
 
 Vois ici la sueur rouge des pierres,
 
@@ -1035,6 +1242,8 @@ Il est venu: un assassin.
 Un assassin? Le très saint meurtrier, le fer sacré
 
 +. Que mérite le meurtre: point de crime contre le crime.
+
+GLAIA
 
 Elle dit vrai: tu viens au nom des immortels, c'est sûr.
 
@@ -1052,7 +1261,7 @@ Aux autels de cette maison, la honte et la terreur.
 Les morts, jour et nuit, gémissent à la porte. Tue-les..
 
 Elektre et Oreste
-Ou bien tue-moi, et toi-même te livrer.
+Ou bien tue-moi, et va toi-même te livrer.
 Aussi longtemps que l'immuable pôle
 Fera tourner le ciel sur le pivot de son doigt, elle
 « Et lui, tu devras les tuer tous les deux, — lui et elle.
@@ -1062,15 +1271,19 @@ Le bateau du malheur, avec sa cargaison de crimes,
 Va, mon fils, épargne ta mère.
 N'épargne pas la louve impure qui nourrit son loup À
 Avec la chair de ses petits..:10
+GLAIA, à regret
 
 Tu ne sais pas
 Ce que c'est que l'amour dans une femme qui vieillit. FE:
 Leur vilenie perd la couronne et la perdra,
 Sache-le: le saint respect d'autrefois n'est plus;
 On murmure: Mycènes gronde, esclave de deux femmes.;
+GLAIA
 On ne veut plus servir le bouc chargé de graisse.
 Égorge-le, reprends ton bien, sauve ta race.
 Mais respecte ta mère.
+
+ACTE PREMIER
 
 Misérable! Ils ne font qu'un.
 Ensemble, ils ont péché; ils triomphent ensemble;
@@ -1087,9 +1300,12 @@ A son... Elle s'arrête.
 Le misérable, un soir, a mis la main sur ma poitrine,
 Ivre, il a déchiré le lin sur mon épaule, et moi
 Je l'ai mordu au pouce.
+GLAIA
+Il a crié. Elle, non.
 Mais selon moi, ta mère n'y a été pour rien,
 
 Elektre et Oreste
+Il a osé ?
 Que n'oseraient-ils pas? Oh, mon Oreste,
 Si tu avais tout vu...
 Non, ne parle plus. ni crie. Et il vit!
@@ -1107,13 +1323,17 @@ Je la hais dans sa vie et même dans sa mort.
 Car, je suis pure, moi, que cette impure outrage,
 Ce tertre m'est témoin: je la hais sans remords,
 Ensuite, que je meure! Court silence. Et je rirai, alors!
+GLAIA, mécontente
 Une mère, une mère! Quoi qu'elle ait fait, pourtant,
 Que sa fille l''excuse avec bénignité.
 
 Mon cœur engourdi comme un rocher pèse à ma poitrine.
 Ensuite, que je meure! Et je mourrai heureuse,
 Faisant offrande de ma vie en dédicace
-… Ile peut! Mais enfin, que te faut-il de plus?
+- Au salut de la race, et à l'expiation.
+Avec colère.
+Oreste, tu la plains, je le vois... Oh, il la plaint ! …
+Ile peut! Mais enfin, que te faut-il de plus?
 Elle a les mains en sang; tout est impur en elle, tout.
 … Elle est l'affront vivant de la piété, un soufflet
 Sur la joue de la justice qui frappe et qui absout,
@@ -1142,16 +1362,20 @@ ORESTE, penché sur elle, comme un hurlement bas
 L'invincible horreur d'agir, —
 Et l'invincible élan à l'action.
 Ho, je te retrouve, séculaire épouvante
+De ma maison, de la contrée et de toute la race.
 Agamemnon, mon père, Loi, le chef des armées,
 Toi, si fort, toi, vaillant, le soir de ton retour, À
 Quand tu as reconnu la porte et les lions,:
 Quand tu as mis le pied sur la première marche
 Et fait le premier pas dans l'antre, au lieu terrible,?
+Tu es là maintenant, mon Oreste, Je l'ai!
 Tout sera réparé. Image sacrée de l'espoir,
 Tout, pour moi, tout revit depuis que je te vois: jeris,
 Je ris. Tout sera réparé. Réjouis-toi.
 Je tremble. Je dis, — je tremble.
-62 -
+62
+
+ACTE PREMIER -
 
 Arme-toi! À nous, à toi, la victoire et la vie,
 Oreste, le droit est pour toi: tu seras le plus fort.
@@ -1159,13 +1383,19 @@ Tiens, je ris... ha, laisse-moi rire de joie,
 Dans tes yeux terribles, mes yeux découvrent le bonheur.
 Sois de fer, seulement! Ton cœur soit de granit!
 ORESTE, la repousse avec violence
+Ma sœur? tu ne l'es pas.
+Elektre se relève au désespoir.
+Ha, il a peur. Malheur à moi.
 Non. Je n'ai pas peur de ce que tu crois.
 très bas.
-Maïs ne vois-tu pas comme je souffre? —
+Maïs ne vois-tu pas comme je souffre?
+Je me décide.
+Tu y avais pensé ? —
 Sans quoi serais-je ici?
 Je ai tant appelé.
 
 Elektre et Oreste
+Ah, si j'y ai pensé?
 Douceur de vivre, aurore! Enfant, je n'y songeais pas.
 Puis un jour s'est levé, où mon nom a sonné
 Dans mon âme, comme une pierre contre un bouclier.
@@ -1175,6 +1405,8 @@ Celui? Je ne t'entends pas.!
 Celui du père.
 Et depuis, tout a été dit.
 Je t'ai tant appelé...
+
+ORESTE, absorbé
 
 J'étais dans mon lit, et je ne pouvais dormir.;
 Ce soir-là, il pleuvait; le rouge vent du nord
@@ -1188,6 +1420,9 @@ Et à mon père mort,
 
 Puis, peu à peu, elle a crié, menaçante et si fort
 Qu'à jamais je l'entends: — Oreste! Oreste! Oreste!
+
+ELEKTRE
+O, tu m'as entendue.
 
 ORESTE, comme s'il écoutait
 
@@ -1203,7 +1438,9 @@ A Depuis, la tête me fait mal. Et j'écoutais
 
 Et tu hésites, aujourd'hui?
 
-._ Mais moi, Elektre, moi, je n'étais pas fait pour cette œuvre.
+Destin, destin cruel... ._
+
+Mais moi, Elektre, moi, je n'étais pas fait pour cette œuvre.
 
 Tu voudrais reculer? Tu ne le pourrais pas: Ou fuis!
 
@@ -1226,6 +1463,8 @@ Elle s'arrête interdite, Oreste s'est baissé. Il gratte la terre, et
 s'en met dans la bouche.
 Terre, qui sues le sang, pain de mort, je te mange.
 Empoisonne mon cœur, à froment de forfaits.::
+
+ACTE PREMIER
 
 Taris en moi la source de l'humanité; dessèche
 . Dans mes la moelle de la pitié; tourne en venin
@@ -1250,7 +1489,8 @@ Ke: Est toujours à l'abîme.
 Me ELEKTRE, l'entrainant
 
 . Le Chœur est rangé dans le fond, derrière le tombeau.;
-…. ELexTre et la nourrice portent des fleurs sur tertre.
+perdu au dernier rang. ….
+ELexTre et la nourrice portent des fleurs sur tertre.
 ÆGisrue s'avance, suivi de quelques esclaves chargés d'amphores.
 - Porte ces dons de vins, de froment et de viandes
 Aux prêtres de mes dieux: demain, j'irai moi-même au temple,
@@ -1262,8 +1502,9 @@ Vous,gardiens des tombeaux, ce soir, si le vieux roi d'Athènes
 Port sous mon toit, hôte de la maison, je ne dois pas
 Vous oublier: vous aurez part aussi à ce festin,
 É faut vous réjouir de ce qui réjouit vos maitres.
+MENT
 Vous savez comme moi ce qu'on dit: dans son exil,
-Le maladif Oreste est mort, ou bientôt mourir.
+Le maladif Oreste est mort, ou va bientôt mourir.
 Les dieux l'ont condamné, puisqu'ils lui refusent de vivre.
 Elektre, je m'étonne que tu ne pleures pas,
 
@@ -1274,6 +1515,7 @@ Non: mais je suis heureux du bonheur qui m'arrive.
 Ton cœur farouche est celui d'une fille qui n'a pas aimé.
 D'une fille orpheline. Et ton humeur joyeuse est celle
 De l'honnête homme à qui tout réussit: pense à la fin.
+à ÆGISTHE sourit
 Je pourrais te punir: je suis le maître; mais je ris
 De ta haine impuissante: j'admire même ta rancune.
 Car tu es belle, Elektre.
@@ -1299,9 +1541,13 @@ Soit! C'est à l'homme d'imiter les dieux très calmes,
 Et d'en suivre l'imperturbable exemple: Que sommes-nous,
 Si nous ne sommes pas capables de la joie?
 Œnops, tu porteras des libations au tombeau
+De l'ancien Roi.
 mi: De qui dis-tu?
+AU D'Agamemnon.
+tu es le souverain, et tu as le pouvoir.
 ais un tel acte est sacrilège.
-Devant son lit, la reine a passer une ombre
+Il ne l'est pas. Il me sert.
+Devant son lit, la reine a vu passer une ombre
 Arritée et sanglante: il convient donc de l'apaiser.
 
 Elektre et Oreste Ne
@@ -1310,10 +1556,17 @@ Tu ne le saurais pas; tu ne peux que la courroucer. à
 
 Pourquoi? — Si l'ancien roi n'est plus, c'est qu'il dut plaire
 
+aux dieux
+
 Qu'un autre en prit la place. Demain tu porteras l'offrande,
 Œnops; tu feras la libation pour nous.
+ŒNOPS, timide.
+
+Maître,
 
 Ne l'attends pas de moi.
+
+Je l'attends, et je te l'ordonne.
 
 Pourquoi me regardes-tu toujours avec tant de haïne,
 
@@ -1327,6 +1580,8 @@ Tes yeux m'auraient tué.
 
 ELEKTRE, entre ses dents ‘Al
 
+Ils te tueront.
+
 Mais tu es belle ainsi. Et tu me plais.
 
 N'approche pas.;
@@ -1339,6 +1594,7 @@ Peut-être aimeras-tu la main qui caresse en frappant.
 La main qui frappe, je l'aimerai. N'approche pas.
 Elle recule! Que crains-tu?
 Je ne te crains pas.
+Je te hais.
 
 D.: FRS Tu vas tomber sur le tertre. Moi, je aime —
 Je t'aime comme un père.
@@ -1365,6 +1621,8 @@ Tu es pàle comme l'aube et sombre comme la nuit.
 ; Souple et prête à bondir!
 Il fait un pas vers elle.
 
+ACTE DEUXIEME
+
 ELEKTRE, à voix basse, désespérée
 Père, père! A moi!
 Écoute, et vois ta fille, vois la malheureuse. Frappe,
@@ -1373,27 +1631,39 @@ Klytemnestre paraît sur le seuil. Elle ne descend pas les degrés. —
 À À sa vue, Ægisthe s'éloigne et prend un air dur. — Klytemnestre
 À parle à tous d'une voix impérieuse, cruelle avec Elektre, tendre
 è avec Ægisthe. — Aux autres avec mépris.
-Ægisthe, ainsi tu étais? A mon réveil
+Ægisthe, ainsi tu étais? là A mon réveil
 Je tai cherché des yeux, et de la main. En vain!
 — mon cœur battait pour toi, car je t'ai souffrir
 Au cours d'un triste rêve: O mon cher Seigneur, tu pleurais.
+Elektre rit brièvement.
 C'est toi, sans doute, Elcktre, qui oses rire, misérable?
 Je ris de colère et de douleur, ma mère.
 ._ Que fais-tu ici, fille détestable?
+Je déteste,
+Et me fais détester.
 ABE Que rôdes-tu encore
 Autour de ce tombeau où je l'ai cent fois défendu
 D'étaler l'insolence de tes larmes?
 
 Elektre et Oreste nn.
 
+J'y viens écouter à
+
 Une voix nocturne qui me parle de toi.
+Qui te l'a permis, qui ? Qui te l'a commandé ?
+ELEKTRE, à voix basse
+Mon père.
 Tu me défles! Je te. Rentre dans la demeure.
+
+Non.
 
 Ici, je suis venue. [ei je resterai.
 Je ne suis pas esclave. Je suis la fille de ton Roi. À
 KLYTEMNESTRE, elle fait un pas
 Ne le répète pas.
 ; De ton roi et du mien, ma mère.
+
+KLYTEMNESTRE, se domine
 
 Il a senti le poids de cette main, ton roi.
 C'est toi qui oses maintenant sourire?
@@ -1404,7 +1674,8 @@ Je souflle: elles ne me pèsent pas plus que le fardeau
 Que la poitrine chasse d'une haleine, — ainsi!
 La baïne ni l'amour ne ressuscite pas les morts.
 Il n'est que la vengeance, je le sais.
-; Consume-toi sur une pierre au haut d'un tertre,
+O malheureuse, ;
+Consume-toi sur une pierre au haut d'un tertre,
 : Si tel est ton plaisir. Que m'importe? ici,
 Tu n'es rien qu'une fille funèbre.
 
@@ -1449,11 +1720,15 @@ Mais qu'y gagnerez-vous? Vous jeünerez; vous aurez faim.
 Et quel espoir, pouvez-vous donc garder? Son père est mort
 A Et ne revivra pas. Quant au frère...
 
+Ton fils.
+
 Son frère ne vit plus, si j'en crois un message.
 
 à Il ne vit plus?
 
 Non, sans doute, pleure-le donc.
+
+Un Lest permis.
 
 Oreste ne vit plus?
 
@@ -1471,6 +1746,9 @@ Ne frémis pas pour si peu, Klytemnestre. Elle délire.
 Peut-être, elle veut t'effrayer.
 Te tairas-tu, maudite?
 Je me tais; mais tu trembles.
+Tu mens...
+
+CESSER Tu trembles, ma mère,
 
 Ettu baisses la voix. Tu as peur même de parler. il
 Je ne tremble pas...
@@ -1478,6 +1756,7 @@ Tu trembles, tous le voient.
 es KLYTEMNESTRE, avec peine
 Rebelle, il faudra que tu plies, à moins que tu n'espères
 Que ce soit moi.
+pie ELEKTRE ;
 Je plierai; mais tu trembles.
 . Ægisthe, chasse-la.….:
 Le Il n'en est pas besoin.
@@ -1485,7 +1764,10 @@ Je vais, je vois pleurer Oreste au tombeau de son père.
 Chasse-la. Vous tous, vous finirez bien par obéir.
 Vous finirez bien par aimer vos maîtres.
 
+PERS OR TRES
+
 Elektre et Oreste À
+Qu'importe?
 Pourvu qu'ils soient soumis”? Tu dois toi-même te soumettre. À
 
 La ville y a été réduite; vous le serez aussi.
@@ -1514,8 +1796,10 @@ Ainsi que tu l'as dit tout à l'heure: ta Reine —
 Mais l'as-tu dit?
 Sans doute: mon impérieuse Reine.
 : Tu le répètes avec ennui, et je sens même en toi
+De l'impatience. O, si tu devais me rejeter,
 Me négliger, ne plus m'aimer, faire avec moi
 Ce que j'ai fait à l'autre! O si jamais tu le devais!..
+Tu menaces ?
 Non, j'ai peur. Elle a dit vrai, la maudite,
 Elle appelle les dieux: moi, c'est toujours toi que j'invoque.
 Que veux-tu donc enfin?
@@ -1532,6 +1816,8 @@ Elektre et Oreste
 Je ne vis qu'en toi seul; je suis forte pour toi,
 Et sans toi je suis faible et vaincue, je suis lâche,
 Je tombe comme une morte.
+Les imprécations
+De ta fille te troublent ?
 Non: c'est l'idée de te perdre.
 Je dédaigne leur haine comme leurs calomnies.
 Mais toi! Je n'ai que toi, toi seul. O ne me prive pas
@@ -1543,7 +1829,7 @@ J'étais plus jeune alors.
 O puisses-tu périr, et moi, eux tous, et Mycènes Ne
 Et l'univers entier, avant que je te perde! À
 Est-ce ton amour?
-C'est lui: Que tu me doives tout,
+C'est lui: Que tu me doives tout, nu
 La vie et le bonheur, que tu me doives chaque soufile,
 
 Chaque goutte de sang que le cœur chasse dans tes veines,
@@ -1557,16 +1843,20 @@ Que tu n'aies que moi seule, à fin que je t'aie seul.
 ; Je t'aime comme la chair aime les os.
 Laisse ma main, Tu pleures?
 Tu balbuties, tu murmures, je n'entends pas...
+KLYTEMNESTRE, voix
 Ægisthe, je vieillis.
 
 il » Elle le saisit, lui faisant baisser la tête.
 LA Voilà ce qui me ronge,
+
+Laisse enfin.
 
 Ne t'en es-tu jamais douté?:
 
 Elektre et Oreste
 
 Tu ne m'aimes donc plus?
+Je vieillis.. O, si tu t'en apercevais.
 Elle se cache le visage dans sa poitrine.
 Je n'aurais pas le dire: tu ne me démens pas...
 “Hé, pourquoi l'as-tu dit? — femme, tu m'irrites.
@@ -1578,12 +1868,15 @@ S'ouvre par le milieu, et — s'abîimant nous abîme!
 Tu rêves ces dangers. Je n'en vois point; tout est à nous; À
 Et la maison est pleine d'or.
 Tu m'es plus précieux
-Le danger n'est pas; nous avons prospéré We.
+Le danger n'est pas; là nous avons prospéré We.
 Dans la haine, comme au bord de l'étang un double chêne.
 En est-ce fait pourtant des jours heureux? Sont-ils finis? "4
 Et m''aimes-tu? Court silence. Maimes-tu?
 
-4, Certes je t'aime...
+4,
+
+ACTE DEUXIEME
+Certes je t'aime...
 Alors, les jours heureux ne commencent qu'à peine!
 … Que les morts sortent de la tombe, et je leur tiendrai tête;
 Je ferais tête aux dieux.
@@ -1606,6 +1899,7 @@ Klytemnestre le suit des yeux. Elle parle lentement, d'un ton morne,
 en montant les degrés.
 Tu y cours! Silence. ne
 Il court à son esclave, il a de plaisir.
+Il n'a pas même su me le cacher, — O malheureuse!
 Soudain, je suis lasse; je suis brisée. Je m'abandonne.
 Je l'aime, et je lui pèse. Ha, pourvu que je l'aie,
 Ægisthe, pourvu que jamais je ne cesse de l'avoir,
@@ -1614,28 +1908,38 @@ Certes, Oreste est mort. Court silence. Le soleil aujourd'hui, À
 Mord la terre comme un lion boit le cœur de sa proie.
 Ægisthe, Ægisthe, parfois je eroirais qu'il me haït.
 Quelle hâte, quand il me quitte; qu'il est lent près de moi!
+Oui, je te défendrai, Ægisthe, si tu me défends ;
 Mais défends-moi, ou je cesse de me défendre.
 Je vieillis, je vieillis. Ha, — pourquoi lui ai-je dit
-Ce que jamais je n'aurais lui dire? te
+Ce que jamais je n'aurais dû lui dire? te
 Je ne sais. En vérité, je ne sais pas: une voix,
 Parle en moi pour moi-même, que je ne puis contraindre.!
 Accablante journée! Une étrange menace plane,
 Un nuage de feu. Court silence. Mais, pourquoi, lui ai-je dit.….? À
 Je ne me connais plus.
 Sur le seuil, elle se heurte à Glaïa qui entre.
+pas
 
 Je ne suis pas vaincue encore.
 à Elle parle à Glaïa avec une violence croissante et sur le ton de
 É plus dure raillerie.
 Où vas-tu, nourrice? Ton nourrisson est mort.
+Le sais-tu ?
+GLAIA
 S'il est vrai, alors aie pitié de ma peine.
 à On l'a dit... Elektre et moi rendrons les honneurs funèbres
 .__ Dùs à cette ombre encore, puisque l'homme n'est plus.
 
 Tu voudrais bien qu'il fût vivant?
 
+GLAIA
+
 Si sa mort n'est pas sûre,
 Est-il possible que tu l'espères?
+
+Et si je l'espérais ?
+
+fi ; GLAIA
 
 déchire-moi, si tu veux, mais je te le dirai
 
@@ -1643,11 +1947,15 @@ Amante plus que femme, amante plus que mère,
 
 à Et de toutes la plus impie.
 
+La brebis va au loup!
+
 Enhardis-toi! mais la mort s'enhardit aussi. -
 
 ! “73 Je te ferai, peut-être, mettre aux ceps, nourrice,
 
 Et je te renverrai, les bras liés, dans ton village.
+
+SENTE
 
 Elektre et Oreste nes je
 Fais-le. Non, non! Pardonne-moi!... Oreste,
@@ -1664,7 +1972,10 @@ Se délassant dans les parfums m'attend, le même bain,
 À la même heure où un autre, grâce à mon art,
 Tout de son long, jadis, s'est lavé dans la pourpre À
 Et s'en est revêtu à la mesure de son corps.
+GLAIA
 O misère, misère! Certes, c'est le sang.
+
+GLAIA
 
 C'est le jour! C'est le sang qui te travaille.
 Quand le vent de la nuit passe sur la chair morte ELA
@@ -1676,13 +1987,18 @@ La chouette hôle. C'est ainsi.
 Ne remue plus
 Ces lointaines histoires. Le passé est passé.
 Laisse à la nuit ce qui ne voit plus la lumière.
+GLAIA
 Qui le rappelle, à reine, sinon toi? d'ailleurs
 Tu ne peux oublier.
 Il le faut bien.
+GLAIA
 Non, surtout aujourd'hui. Le sang n'oublie pas.
 Vieille femme, tu rêves.
+GLAIA
+Je me rappelle...
 Qui ta chargée
 De me rendre la mémoire?
+GLAIA
 é Peut-on ne pas penser?
 
 Elekire et Oreste
@@ -1693,14 +2009,21 @@ Le souvenir de l'été te réchauffe-t-il?
 As-tu froid, s'il neige? Et le soir, as-tu sommeil? À
 Oui, mais moi je dors.
 Sais-tu bien ce que tu dis?
+GLAIA
 Moi? Je te plains, bien que tu sois la reine. Va, tu souffres
 Je le vois: s'il n'est plus, pleure ton fils.
+Jadis,
+J'ai trop pleuré.
+GLAIA
 Ce n'était pas un fils.
+m'aurait détestée.
+GLAIA
 Non. Tu n'avais qu'à l'aimer.
 N'en parle plus: ce n'était pas mon fils, c'était le sien. À
 
 . Tu pleurerais, pourtant, si le roi Ægisthe mourait.
 Je mourrais, misérable nourrice. O esclave!
+ORAN
 ‘al Mon amant, ma vie, n'es-tu done pas une femme?
 Mon amant! n'as-tu pas de cœur? n'as-tu que du lait?
 Es-tu pareille à la vache dans la prairie?
@@ -1725,20 +2048,26 @@ Non, je n'ai pas un cœur de fer. Silence.
 Destin, terrible est ta face nocturne.
 Court silence comme s'il écoutait.
 Tu hurles, hibou?.… tu gémis?.. Oui, je tentends..
-Et c'est moi, c'est moi qui suis pour te répondre!... “LV
+Et c'est moi, c'est moi qui suis né pour te répondre!... “LV
 C'est moi, c'est moi le dernier et le pire.
 Misère de la race, fatalité du temps,
+O misère ! Et tu en es, que tu le veuilles ou non!
 Le nid du meurtre, la chaude horreur m'y a couvé;
 Elle m'a réchauffé dans le duvet du sang,:.
 È appuie sa tête sur l'épaule d'Elektre, et à voix basse
+Je suis perdu.
 ELEKTRE, domine son impatience
 Quoi, tu désespères? Attends d'avoir joué.
+Je suis perdu.
 
 Perdu? Non, frère. Tu gagneras la partie,
 sa Ton royaume, tes trésors, Mycènes. Jette les dés.
 Il faut donc obéir au sang? ai
 14 (os; ELEKTRE, comme en chuchotant
+Ne Il le faut...
+“Qui parle ? Toi?
 C'est toi qui te réponds, toi seul.
+Il faut tuer.
 Il le faut. Le fils pour le père.
 Nos morts nous poursuivent comme une meute, la nuit,
 Ils aboïent dans le sommeil.
@@ -1750,23 +2079,31 @@ Nirepos, ni rachat...
 Ni repos, ni rachat. Non.
 Dès que vient le soir, Agamemnon est là, et il dit:
 N'oublie pas, n'oublie pas! et: pourquoi tardes-tu?
+ELERTRE
 Pourquoi tardes-tu?
 Ha, si j'obéis, je suis perdu.
 Et plus perdu, si je désobéis.
+Obéis.
 Car mon désir, ma pensée, tous mes mouvements
 Veulent que je frappe...:
+Frappe !
+Je veux régner.
 A moi seul, la maison; à moi le sceptre, à moi Mycènes!
 
 A toi, Mycènes.
+
+ORESTE
 
 1 2riReS A moi, mon père!
 Tuer, enfoncer dans la gorge...;
 Dre 1. Tuer! pour un père!
 Le mal, de tous côtés; la mort et la douleur.
-; à Silence. Il tombe dans une morne rêverie. — Elektre
+Je suis perdu. ;
+à Silence. Il tombe dans une morne rêverie. — Elektre
 300 l'embrasse, et lui relève la tête.
 ‘XS Éveille-toi. Soulève-toi. Rappelle-toi, écoute.
 Ni jte Elle lève un bras, et de l'autre serre Oreste contre elle.
+‘AN Sans crier : ;
 ‘#4 J'appelle Jupiter, je le conjure ici, sur nous!
 Sur la maison! Je ferai ce que tu n''oses pas faire, À
 Jupiter, toi qui venges, Jupiter, ciel profond,
@@ -1790,12 +2127,16 @@ Sauve-les.
 Jupiter, Dieu, Père de la Justice, toi qui frappes
 Avec la foudre, frappe, frappe à la porte du crime!
 
-- Frappe! J'adore la justice,
+Viens frapper, Jupiter. -
+
+Frappe! J'adore la justice,
 La justice qui ressuscile, la justice qui tue.
 
 Il faut que la justice règne, Jupiter,
+Ou tu n'es plus.
 
 Me 53: Il faut que la justice règne.:
+ALAN ELEKTRE
 Inattendu, surgis! Et surgisse avec toi
 Le voyageur nocturne, impatient du gîte, à
 DAS La mort qui entre au cœur.
@@ -1804,6 +2145,7 @@ Ne È. Surgis du fond des ténèbres, où l'âme se tourmente.
 Lève-oi, jour rouge, —
 Le glaive, soleil de la nuit.
 Et toi, Agamemnon, viens! Sois fidèle au rendez-vous,
+per
 Proclame, souverain, ta volonté irrésistible,
 Voix des morts, malédiction à ceux qui vivent, À
 à 4 Je sais ce que tu dis, et je Centends qui gronde.
@@ -1825,8 +2167,10 @@ Et lui qui fuit le jour,
 Pourquoi n'attend-il pas la nuit qui lui est chère? Le
 Le centenaire aux yeux de loup, au pas tournant de tigre,
 À la bouche amère qui brûle et qui ricane, À
-Nul ne peut l'abuser: Oreste, il te découvrir.
+Nul ne peut l'abuser: Oreste, il va te découvrir.
 Terrible par ce qu'il voit, terrible par ce qu'il sait.
+
+ART
 
 Enfants, prenez-y garde: s'il brave la lumière, Oreste,
 C'est, j'en ai peur, que son démon le presse.
@@ -1854,11 +2198,14 @@ Tantale paraît. Il tient le milieu de la place. On s'éloigne de lui.
 4 est très grand, très fort, vêtu de pourpre des pieds à latête.
 une crinière blanche et la face rouge. Il parle fort et dur, mais
 d'un ton un peu sourd.
+TANTALE
 Où est-il, celui qui m'attend — et ne me connaît pas?
+à voix basse
 Il regarde, il sourit, et du mème air cruel,
 Toujours il tend les bras, les deux mains en avant,
 Comme pour saisir un trésor qui lui échappe,
 Et que ses doigts se crispent de ne tenir pas.
+TANTALE
 L'odeur rouge de la curée tombe avec l'or du jour.
 Les labours affamés en aspirent la gloire.
 L''odeur rouge flotte sous le ciel tiède, je la sens:
@@ -1872,7 +2219,11 @@ L'arme qui découd, à la main. Je veux tapprendre À
 Comme la dent s'aiguise. silence
 J'ai faim, et je ne mange plus. — J'ai soif, et ne bois plus.
 
+Je contemple. silence, À
+
 de que suis repu de vie avec l'envie de me repaître.!
+
+Je te connais, toi! Tu as soif et tu as faim.
 
 Vieïllard, toi qui sais tout, de grâce, garde le silence.
 
@@ -1880,11 +2231,14 @@ Prends pitié de ton sang, qui te supplie.
 
 Ilna point de pitié: il la dédaigne.
 
-… Fort, fort je suis! Les dieux m'ont livré la force
+TANTALE …
+
+Fort, fort je suis! Les dieux m'ont livré la force
 
 En vain! Ils m'ont ôté le sceptre: En vain! Je vis!
 Et la race des fauves se mange sous mes yeux.
 Que cherches-tu, toi Tantale?,
+Mon lionceau.
 Je veux lui faire voir la vallée et la ville,
 Mon royaume et le sien: car à jamais ici je règne,:
 Condamné au désir par la haine des dieux.
@@ -1907,6 +2261,7 @@ Divin, tu es le délirant des dieux que tu rejettes.
 Tu nous fais peur, puissant: tu parles d'un autre âge!
 Le nôtre est trop petit et ce n'est rien qu'une ombre
 Dans le sillage inexpliqué de ta grandeur.
+TANTALE à
 Ici, les fleurs rouges: ici, les plus belles de toutes, À
 Mes filles, les sœurs fatales, jumelles de ma tige,
 Nées pour le désir éternel et la perte des hommes,
@@ -1918,19 +2273,23 @@ Vous fîtes bien, mes filles, beautés royalement cruelles;
 Et quel dieu, quelle déesse, fit plus de mal que vous?
 . O beauté, fleur qui tue et y a droit.
 vieux lion, mais toujours il montre les dents.:
+TANTALE,
 La grande race dégénère; les petits-fils de laigle
 - Ne sont plus dans l'aire qu'une nichée de corbeaux gras;
 … Gros comme les gras esclaves que le fouet courbe
 Dans la plaine, sur le sillon, là-bas.
 Que d'insultes, en toi! Que de mépris! En vérité,
 — Tu fais craindre la foudre, — à force de L'attirer.
-Je survis seul! Ici, les tigres ont leur repaire,
+TANTALE
+Je survis seul! Ici, les tigres ont eu leur repaire,
 .… En règle avec les dieux: eux chez eux, moi chez moi!
 … Que l'esclave plie l'échine, qu'il ait peur, qu'il supplie!
 à Que la race, sous le ciel, lève le front. Elle a osé:
 . Elle a agi. S'il le faut, qu'elleexpie après l'action!
 Ta bouche est un puits d'imprécations, tu ramènes
-É Un seau, plein jusqu'aux bords, de messages funestes. )
+É Un seau, plein jusqu'aux bords, de messages funestes.
+
+NON )
 
 Elekire et Oreste
 La pensée du plus fort brave toutes les ruines.
@@ -1940,6 +2299,7 @@ Je ris à chaque crime, à chaque insensé de mon sang.
 Je fais l'écho au choc de sa chute à la tombe noire.
 
 Je suis là, veilleur, pour l'y guider: s'il faut, je y pousse
+Arrive, Oreste, arrive!
 À ELEKTRE, s'élance avec colère
 Ah, ne dis pas son nom! à
 S'il te faut un élan, je suis là, cher parricide. FR.
@@ -1947,6 +2307,7 @@ Arrive. Je te le donnerai, de cette main,
 « Entre les deux épaules.
 De l'enfer souterrain.
 La maison sur le roc, et Tantale sur la maison,
+O blasphème vivant!
 Jamais l'Olympe n'est si loin, qu'il ne puisse écraser
 L'impie sous sa grande ombre. LE
 
@@ -1969,7 +2330,9 @@ Ce n'est pas comme vous, gardiens des tombes, vils esclaves.
 
 Ne sont pas des esclaves: tu les insultes.
 
-… Je te connais: je te nomme, je ne t'insulte pas.
+TANTALE …
+
+Je te connais: je te nomme, je ne t'insulte pas.
 
 . Lionceau de ma race, où es-tu? obéis,
 Réponds à ton destin, souffre et fais souffrir. Frappe et tue.
@@ -1987,10 +2350,12 @@ Bienvenu, malheureux, dans la place où tu dois périr,
 Et près de toi, ta sœur comme la louve au flanc du loup.
 ELEKTRE, avec rancune
 Toi aussi, tu es là, le fauve aïeul des fauves.
+TANTALE
 Je suis venu pour l'heure où la chasse commence. À
 Encore un, Jupiter, encore un qui t'est dévolu. à
 Oreste, je te vois tel que je l'attendais. Approche.
 N'est-ce point toi, la nuit, qui as crié à mon oreille?
+TANTALE ;
 Moi et tous. Chaque grain de ces pierres. Lève-toi.
 Marche, guette, et bondis. N'épargne rien.
 Mais toi,
@@ -1998,31 +2363,44 @@ Mais toi,
 Ne parle que trop fort: à désir que je ne puisse,
 Désir dénaturé, te rejeter de moil...;
 
+TANTALE
+
 Te séparer de ton désir? Veux-tu te retrancher
 De ta vie même? Ton désir palpite malgré toi,
 
 Comme le cœur de l'agneau, arraché de la poitrine,
 Oiseau plumé à vif, saute dans la main du boucher.
 De toi, je n'attends rien que du mal: tu es l'ancêtre.
+TANTALE
 Tu me fais honte: Vieux, bien plus vieux que tes ans,
 Plus vieux que ton visage, vieux comme ces dalles,
 Tu portes sur ton dos tout le passé; et tu faiblis
-Sous le fardeau. )
+Sous le fardeau.
+Il ricane.
+Accablante charge d'angoisses.
+TANTALE )
 Je ris de ton grand âge: tu es mûr pour la tombe,
 Ne gémis pas: Meurs ou agis.
 Mais je le sais, tu agiras: c'est à ton tour.
+Tu es l'héritier de la mort et du mépris
 Que la race a voué aux lois de Jupiter.;
 . N'hésite plus: en toi, c'est ma vie qui se poursuit:
+Hélas.
+III
 
 Elektre et Oreste
 Ne pleure pas d'avance: il sera toujours temps:
+Le destin y veille.
 ORESTE, avec douleur
 Il dit vrai. Que me resterait-il?
+
+TANTALE
 
 L'assassinat, te dis-je, l'arme des puissants,
 Le libre assassinat, la loi des dieux.
 
 Non, la vengeance.
+TANTALE À
 Les dieux se vengent, ma fille, et l'homme assassine.
 
 Impie entre tous les impies: fatal à tous.
@@ -2030,6 +2408,9 @@ TANTALE, avec mépris
 
 Oui, c'est moi qui ai osé mettre les dieux à l'épreuve:
 Les dieux outragent l'homme, ils méritent d'être outragés.
+Il faut oser.
+Impie !
+TANTALE
 Certes, impie: car j'ai osé..#
 
 Impie et redoutable.
@@ -2038,6 +2419,7 @@ Plus craintifs que les poules, ils fuiront si tu tombes.
 Ne les consulte pas. Agis, si tu veux qu'ils agissent.
 Le peuple est toujours lâche.
 Impie, qui ne respecte rien.
+TANTALE ;
 Esclaves, citoyens, à hommes de la plèbe,
 Soldats d'un maître, à qui prétendez-vous convaincre
 Que votre lächeté n'est pas votre vertu?
@@ -2047,6 +2429,8 @@ Mais regardez plutôt le ravin, le roc et la terre,?
 La joie de Tantale est un jeu de l''épouvante,
 rit hélas: comme un éclair, le sinistre présage
 Nous touche tous.
+Tantale s'éloigne peu à peu.
+TANTALE
 Pas de pitié, pas de pitié!
 Pitié, grandeur des läâches!
 
@@ -2060,6 +2444,7 @@ Et pourtant, ce ne sont que des crimes.
 Il éclate de rire.
 Exit Tantale. On entend l'écho de son rire.
 Ne frissonne pas ainsi des pieds à la tête.:
+Oser!
 Pas un n'est mort sans engendrer la mort pour qui à
 La lui donna: l'imprécation de la victime
 Est éternelle. Sur le dos, il regarde le ciel,
@@ -2070,11 +2455,14 @@ Le crépuscule est venu.
 Le Chœur se divise. Les uns et IV) conduits par Œnops, entourent
 Oreste et l'entraïnent peu à peu avec eux, sous les arbres.
 Les autres et III) conduits par Elektre, se groupent près du tom- #4
+beau. .
 
-. À l'œuvre, enfants! Et tentez la fortune.
+À l'œuvre, enfants! Et tentez la fortune.
 L'heure de l'action est là.
 C'est la partie suprême.
+Il s'agit d'emporter
 La victoire et la vie,
+d'y rester.
 L'heure de l'action est là.
 L'ombre tourne au cadran des faits inexorables.
 Comme le lion nocturne qui s'élire et qui bâille
@@ -2082,6 +2470,7 @@ Le moment capital s'éveille:
 Puis il bondü,
 Velouté de silence et glissant comme un glaive
 Dans le fourreau
+De la proie.
 Le fils a grandi: je vois luire,
 Brüûülant dans son œil, l'éclair nu,
 La flamme de la hache et l'incendie rapide
@@ -2091,6 +2480,7 @@ L'innocence du crime
 À sa paix endormie.
 
 Elektre et Oreste
+La vengeance altérée,
 Comme un lion à la fontaine,
 Relevant les babines et la griffe acérée
 Encore lourde de pourpre
@@ -2121,6 +2511,8 @@ Du moins cessons de combattre, l'un contre l'autre armés
 Du même mort, ce père qui commande à tous deux. Adieu!
 
 J'embrasse en toi toute ma vie.
+
+Adieu.
 
 Ai Séparez-vous.
 
@@ -2157,7 +2549,7 @@ Silence: les voici.
 
 Ægisthe et Klytemnestre sur le seuil. Ils descendent les degrés.
 Tandis qu'elle parle, la reine se frotte à Ægisthe. Elle le conduit,
-et vient sur les marches, suspendue à son bras. Crépuscule
+va et vient sur les marches, suspendue à son bras. Crépuscule
 rouge sur toute la scène.
 A Je suis inquiète, Ægisthe. Ne sors pas. Je crains pour toi.
 Est-ce bien toi qui parles? Toi qui portes la hache?
@@ -2189,17 +2581,20 @@ Le peuple est lâche: il nous déteste et il nous craint.
 Plus il est lâche, et plus il est à craindre: il ne lui faut:
 Qu'un moment et l'occasion... Reste au palais,
 Ce soir, crois-m''en, crois celle.
-J'enverrai les quérir. Ce soir, ne pas à Mycènes.
+Non. Mes amis m'attendent.
+J'enverrai les quérir. Ce soir, ne va pas à Mycènes.
 Je ne vais qu'aux étables. 1 rit.
 Jalousie! Je veux voir les chevaux,
 Qui me sont arrivés, hier, du pâturage.
-Attends, attends jusqu'à demain. Ne pas à Mycènes.
+Attends, attends jusqu'à demain. Ne va pas à Mycènes.
 Crains-tu que je ne rentre?
+Qui sait?
 Je serai de retour
 Avant la lune. Ou bien je coucherai dans la maison
 D'en bas, J'ai prévenu l'intendant,
 
 Elektre et Oreste
+Ah! trompeur !
 Tu veux encore m''abuser. N'ai-je pas assez fait:
 Pour toi? Je t'aime trop et tu ne m'aimes plus.
 Je suis homme et suis roi: je ne vis pas que pour l'aimer.
@@ -2216,9 +2611,10 @@ si tu me trompais. Chère tête. Encore. encore.
 si tu cessais de m'aimer.… Tu rentreras, ce soir?
 Je rentrerai. Mais laisse-moi aller. Adieu.:
 Encore! Elle le mange d'u baiser
+faim de toi. Ah! ne va pas à Mycènes.
 
 à Elle Le suit des yeux.
-Er: Elle pour rentrer, et trouve Glaia sur le seuil.
+Er: Elle va pour rentrer, et trouve Glaia sur le seuil.
 La nuit sera brûlante comme le jour, à Reine.
 . L'orage s'amasse dans le ciel.
 Le ciel est clair.
@@ -2233,9 +2629,11 @@ ni Vois-tu nourrice,
 
 Elektre et Oreste
 Je veux le voir. J'ai peur.
+GLAIA
 Je veillerai pour toi. Et peut-être une fois encore
 Les dieux me feront-ils voir mon Oreste. Tu frémis?
 Parleras-tu toujours de ceux qui ne sont plus?
+GLAIA
 Mais quoi? S'il est mort, je puis rencontrer son ombre. “4
 Folle! Rêves-tu? ‘sl
 
@@ -2246,6 +2644,10 @@ Montre-lui le chemin, et dis-lui que sa mère à
 L'attend; dis-lui qu'Ægisthe, son maître, le recevra
 S'il se présente en fils soumis. Demeure sur le seuil,:
 Jusqu'à ce que je vienne.
+Exit Klytemnestre.
+
+La chouette a
+Hélas !
 
 Dernières lueurs du crépuscule.
 Silence. Puis la nourrice appelle tout bas.
@@ -2256,15 +2658,19 @@ Es-tu résolu?
 Un seul cri, puis tout bas.
 Oui? Mieux vaut mourir que de vivre lächement ainsi
 Sous des maîtres infâmes. A l'œuvre, Oreste!
+Long silence.
 Mais quoi? Faudra-t-il que je la tue? Tout bas. Elle?
 Elektre ne répond pas. Impassible elle le regarde.
-Va-t-il falloir que — que moi — je tue —
+Va-t-il falloir que — que moi — je tue
+Tout bas.
+La mère? —
 Réponds, réponds-moi.
 J'ai tout dit.
 Tu as parlé, et moi
 Je dois agir. C'est moi qui dois frapper, moi. Mais pourquoi
 Moi? — O mon père, quel héritage tu m'as laissé.
 se tourne vers le tertre, et ne le quitte plus des yeux. Sombre et
+égaré.
 
 Elektre et Oreste à
 Guéris-toi de la pitié, si tu veux être juste.
@@ -2272,6 +2678,7 @@ Oui je suis l'héritier: je ne l'ignore pas, Ô roi,
 J'entends que tu m'appelles. Malheur, malheur, malheur sur moi,
 Malheur sur ma tête! Ma mère, moi du moins,
 Dis, que t'avais-je fait pour être condamné à faire
+Ce que je vais oser ? — Car, je le sais : je le ferai.
 Tu le feras, Oreste: c'est l'ordre du destin. À
 Père, père, éloigne-toi. Ne remonte pas si vite
 Des épaisses ténèbres où tu teites la terre,;
@@ -2279,11 +2686,13 @@ O pauvre nourrisson de la nourrice au cœur de roc!
 O déjà, il me semble que tu es là, mineur pâle, à
 ) Terrassier du sépulcre. j'ai peur de te voir.
 J'ai peur de toi, depuis que je pense à toi. Et,
+Tu viens.
 Je t'entends creuser, là! tu soulèves le dos humide
 Du tertre. Tu viens. Les écailles sanglantes de la poussière
 Vont tomber sous tes doigts. Oh, j'ai peur de te voir,
+Et je sais que je le dois : — tu es là!
 étend les bras devant sa face, comme pour se défendre.
-Plus qu'un instant, pas encore. Va-t-en!! tout à l'heure!
+Plus qu'un instant, pas encore. Va-t-en!! Va tout à l'heure!
 Demeure encore un peu dans ta prison, grande ombre.
 
 -. Reste, chère âme, reste à l'abri sous la terre.
@@ -2318,6 +2727,7 @@ N'insulte pas au châtiment, et détourne les yeux.;
 Frappe! Venge-moi: ne te venge pas. Sois juste.
 Tu es mon fils; tu es son fils, hélas, et tu es homme.
 Ici, il faut du sang, et ce soir même: frappe et tue.
+Adieu.
 L'ombre disparaît. — Silence, avant et après la réplique du Chœur.
 Je n'ose pas parler; je n'ose plus penser.;
 Je palpite de crainte: pareille au corbeau que les pas?
@@ -2326,12 +2736,14 @@ En battant lourdement de l'aile, s'élève dans mon âme. À
 Elektre, penchée, fouille au pied du tombeau. — Crépuscule rouge.
 — Elle droit sur Oreste; elle porte une large hache enroulée
 dans un linge sanglant.
+Elektre, princesse cruelle, noble vierge,
 Rouge pensée de la maison, voici que tu fais face
 A la blessure brülante du ciel, et tu t'avances,
 Ombre virginale, miroir du crépuscule,
 Pour quelle œuvre de nuit, fleur du roc noir,
 
 Qu'as-tu pris dans la tombe?
+GLAIA
 Je sais d'où elle vient. Elle a tout préparé,
 Dès la veille, comme la mère qui marie sa fille,
 Dispose tout pour le repas des épousailles.
@@ -2354,19 +2766,22 @@ Rouge de sang, et patiemment aiguisé par moi!
 Vois, les gouttes sur la garde.
 Elle baise l'arme ardemment.
 Ainsi, tant de fois, à
-Je les baisai en t'appelant: mes lèvres ont soin à
+Je les baisai en t'appelant: mes lèvres ont eu soin à
 De ne jamais les effacer; la nuit, à mon oreille,
 Chaque goutte a parlé: toutes ont dit ton nom.
 Oui, tu m'as beaucoup appelé.
 Et ce linge effraÿant,
 ORESTE, il recule
-Quelle pourpre est-ce?
+Quelle pourpre est-ce? là
+Pourpre royale, en vérité :
 La tienne, la même qui coule dans tes veines et les miennes.
 Ce linge d'or sépulcral est le dernier manteau
 Qu'a porté notre père, le drap de la couche traîtresse,
 Où la mort l'attendait: Il est teint de sa vie.
 Frère, il est fluide encore, ce sang, grâce à mes larmes:. À
 Bien. Donne. Et maintenant, aie le courage de mourir;
+
+Non ! de tuer!
 
 Et de mourir. Corps à corps, face à face,
 Avec la blème atrocité! Allons, assez vécu!
@@ -2376,7 +2791,8 @@ Je ne m'arrête plus.
 La nuit vient.
 Sur la ville rouge
 Le voile du deuil
-; En pluie de cendre noire
+Se tend. ;
+En pluie de cendre noire
 Sur la chaude journée à jamais abolie
 faisant face au soir,
 La vie attend.
@@ -2387,6 +2803,7 @@ La nuit terrible et sourde
 La nuit arrive;
 Et dans l'ombre qui s'ouvre
 Le fleuve de l'horreur couler à plein lit,
+À A pleines rives.
 
 Elektre et Oreste
 La nuit, toutes les nuits,
@@ -2395,6 +2812,8 @@ L'Acropole muette.et les rochers attendent
 L'acte sombre: ils épient
 Les faucheurs du destin et le coup de la faulx
 A travers la moisson funèbre de la haine,
+Lourde d'épis.
+À fond, lombre s'ouvre.
 La matrice du crime et des causes de sang
 bientôt enfanter le faix noir des ténèbres,
 Et des rouges veng'eances.
@@ -2407,7 +2826,8 @@ La dernière lueur du sublime soleil,
 Comme le cœur se vide, épanché par les veines,
 Fait une route d'or.
 Entre les arbres.
-; L'usurpaleur sans nom de la gloire et du lit,;
+Le misérable triomphant, ;
+L'usurpaleur sans nom de la gloire et du lit,;
 132,
 
 L'infâme est descendu pour jouir dans la ville
@@ -2439,8 +2859,11 @@ Et la victime est prête,
 
 A son insu.
 
+Le couteau aiguisé
+
 Sur un sépulcre
 _Luit dans la main
+Des fatales ténèbres.
 Le vin tiède de la libation,:
 Comme d'un foudre plein
 
@@ -2450,13 +2873,16 @@ Rompant les veines.
 Elektre et Oreste #3
 La nuit tombe,
 Et le ciel baisse la paupière.
+En suspens
 L'air est lourd sur le bois qui songe.
+La ville va dormir.
 Mais tu vas faire un rêve noir.
 Et maintenant, nous convient de garder le silence.
 C'est le moment.
 Pas encore; mais il ne tardera guère.
 Dans ce moment, toute ma vie.
 Toute la mienne.
+Un grand silence.
 Il nous sert. Il fait presque nuit.
 On ne voit plus personne, sur la route. À
 Enfants royaux, l'œuvre terrible vous attend.
@@ -2469,8 +2895,10 @@ Nous allons faire le guet; mais nous ne frapperons pas.
 un C'est bien.
 2. GLAÏA, tout bas
 htrs Avait-il ses esclaves avec lui?
+à Non : il n'en a pris que trois ; et le soir
 Quand il rentre, il se sépare d'eux, au haut
 Du chemin, à l'entrée du rempart.
+Tu dis vrai.
 Quand il en vaudrait trois, et trois autres, il mourra.
 ELEKTRE, lui baise la main
 0.......
@@ -2500,6 +2928,8 @@ Ma main s'irrite contre l'arme. Il se fait bien attendre.
 Oreste, où vas-tu te tenir? Il faut tomber sur l'homme.
 L'attendrai-je couché derrière le tombeau?
 
+ACTE TROISIÈME
+
 Non. Jamais il ne passe assez près, le lâche.
 Puis, il ne faut pas qu'il puisse fuir. Et toi,
 … Tu dois surgir debout, devant lui, larme haute.
@@ -2508,7 +2938,9 @@ Il est fort, le bélier; il fera tête au fer.
 À À Ici, mon frère. Là... derrière le pilier,
 Dans le pli d'ombre des colonnes. On ne peut y voir.
 Tiens-toi, nourrice, devant lui.
+GLAIA
 à Veux-tu le trahir?
+LE GLAIA
 Et si la Reine vient?
 É. Cache ton fils, aide-le
 A$se glisser alors derrière les battants.
@@ -2516,20 +2948,30 @@ Un fils soumis, at-elle dit! Un fils et une fille,
 . Un couteau tranchant, une hache docile.
 
 Elektre et Oreste
+Oui.
 Qu'il tombe où le père est tombé, que ce soit sur le seuil.
 Comme un voleur, au cours d'un attentat nocturne.
 Comme on égorge le porc, à la porte de la ferme.
+GLAIA
 Et si la Reine vient?
 Que faire alors, Elektre?
+Alors commence.
+Quoi?
 Commence alors par elle, Silence,
 Mais, je le sais: elle ne viendra pas.
+Pourquoi ?
 Il faut qu'elle soit la seconde. Écoute: ils parlent,;
 Trois hommes du chœur vont et viennent lançant la nouvelle à
 Œnops. D'abord à voix basse; à la fin ils chuchotent.
 
+ACTE TROISIÈME
+
 Il vient. Il vient. Bientôt il sera là..
+Je l'ai eu, il parait au creux de la route,
 Il renvoie son esclave, il se hâte,
 Ilest joyeux. — Plus que cent pas.
+ELEKTRE, à Glaïa
+maintenant.
 Le piège est prêt.
 . Comme la Parque passe le fil à la Parque,
 Prends la nouvelle de ma bouche, et porte-la:
@@ -2545,12 +2987,16 @@ roi, celui que tu n'espéraïs plus,
 Elektre et Oreste
 donner de son pied ténébreux
 Dans le temple insolent de ta prospérité.
+Frère?
 Que me veux-tu?
 Frappe à la gorge.
 porte toujours la tête haute: prépare
 Le couteau: Tu es plus haut que lui, mon bien aimé.
 Ou bien, au cœur! Un coup, un coup rapide,
+Et frappe à fond.
+Au cœur et à la gorge.
 Non pas un coup, mais deux, — trois, si je peux.
+Arrive, misérable.
 Frère dépèche-le, s'il parle.
 Jette-lui son manteau sur la bouche, fais vite,.
 Il ne faut pas qu'on entende ses cris.
@@ -2563,6 +3009,8 @@ Qu'il vienne! maintenant, je le déchirerai,
 S'il faut avec mes dents, je l'ouvrirai de mes ongles:
 S'il faut, au seuil de la maison, au même lieu,
 Le bain de sang, le lit nuptial et la pourpre
+De la luxure. Là! le couteau nu!
+Je le lève et le bras.
 2% Elektre s'agenouille et lui baise la main.
 . Béni sois-tu. O frère, tu es là, comme la mort
 Terrible: et taciturne, prêt à bondir, comme la vie.
@@ -2577,38 +3025,51 @@ Moi j'irai au devant de la bête. Silence! à
 C'est son pas.
 de #4 On entend marcher. Elektre descend un degré. Elle soufflé à
 11° A la gorge! c'est lui!
-Si À Ægisthe parañt. Elektre à sa rencontre.
+Si À Ægisthe parañt. Elektre va à sa rencontre.
+
+TERRE
 
 Elektre et Oreste SAT
 - ÆGISTHE, il s'arrête
 Qui parle? Qui es-tu, toi, Elektre?
+ELEKTRE, voix caressante
 Et c'est moi, sans doute, que tu attends?;
 C'est toi.
 Ton cœur s'adoucit, à ce que je vois?
+Peut-être.
 Pour le croire, il faudrait m'en donner une preuve.
 Il s'arrête encore À
-: Mais avec. toi, qui est là, sur le seuil? «
+: Mais avec. toi, qui est là, sur le seuil?
+La nourrice. «
 C'est toi, Glaïa? Parle.
 : O roi, c'est moi.
 
+ACTE TROISIÈME va
+
 En vérité, que faites-vous ici, toutes les deux? ES
 La reine m'a prescrit de guetter ton retour.:
+Fire ELEKTRE, léger rire ;
 As-tu peur de deux femmes?
 J'ai peur de toi, Elektre.:
 J'ai peur de t'aimer. Tu ris?
 Le, ELEKTRE, léger rire, réprimé 15608
 Pourquoi pas?
 Crains pourtant d'être entendu de Klytemnestre.
+GLAIA,
 La reine s'inquiète de ton retard, à roi.
 Dans la salle, tout est prêt pour le festin.
 Elektre, est-ce toi qui m'y mènes?
+ELEKTRE, grave
 Oui, donne-moi la main.
 Me - Prends-la.
 AIM Elektre l'entraîne. Ils montent les degrés. Glaïa s'efface. Oreste
 Elektre et Oreste
 : Meurs, chien. Meurs, infàâme. il frappe
+Le, Qui est là? Ha!
 amis! Ho! Malheur à moi. Ægisthe lutte.
 Oui, maiheur! Frappe encore.
+Qui donc...
+Agamemnon !
 Frappe une autre fois.
 ORESTE, la hache levée "417
 Non, attends. Écoute: je suis Oreste.
@@ -2617,9 +3078,14 @@ Ha! Oreste? — toi? Ou l'ombre...?
 .
 ORESTE, le frappe des deux mains
 à Meurs. Et du même couteau. Meurs, infàme.
+Ægisthe tombe.
+ÆGISTHE, à demi
 A moi! Klytemnestre... à moi! Ha! ils m'étouffent...
 ELEKTRE, le foule aux pieds #4
 : Meurs donc, meurs plus vite, lâche, et tais-loi.
+
+MAROC.: ACTE TROISIÈME
+Femme! À moi!
 
 Aid e-moi, Glaïa. Ton voile sur sa bouche. Tiens-le.
 Ha, il est mort.?;
@@ -2627,6 +3093,8 @@ Nourrice, traînons-le hors de la porte. — Là!: à
 Loin de l'entrée, loin du seuil, misérable!
 Loin de la demeure conjugale, souillée par toi.
 Bouc impur, adultère pourceau, cuve le vin sanglant
+Que tu as bu au flanc de notre père.
+ÆGISTHE, cri étouffé :
 Cette fois, il est mort. LA
 Le plus fort reste à faire.
 Bruit derrière la porte. La voix de Klytemnestre se fait entendre.
@@ -2638,26 +3106,37 @@ LA ï. Le chœur est revenu. 11 est près du tombeau. à
 Elektre et Oreste
 Comme Gorgone dans son antre,.
 Dans la nuit
-La face de l'épouvante montre les dents. -
-: À travers les ténèbres.
+La face de l'épouvante montre les dents.
+L'horreur luit -
+:
+À travers les ténèbres.
 Telle une immense chauve-souris sur les ruines
 À Ici plane le crime immense,
+Sur d'atroces délits.
 KLYTEMNESTRE, plus près à
 Nourrice! Plus près encore,
+Qui n'appelle ?
+ELERTRE, à demi voix
 C'est nous. Viens! — tes enfants.
 
 KLYTEMNESTRE, sur le seuil
-J'entends crier. J'ai entendu des plaintes. Qui est?.
+J'entends crier. J'ai entendu des plaintes. Qui est?. là
 Qui a poussé des cris? Ægisthe, Ægisthe! Est-ce toi?:
 Où es-tu, nourrice? À
 Elle paraît, une lampe à la main. Elektre, brusquement, passe derrière sa mère, lui arrache la lampe, la donne à Glaïa, et pousse la
+porte.
 Grand cri. Elle entrevoit Oreste.
+Qui est cet homme ? O ! Qui es-tu ?
 Elle voit Elektre à sa gauche.
+
+Las ACTE TROISIÈME
 
 Regarde-le bien, ma mère.
 PL. KLYTEMNESTRE, les mains en avant, à Elektre
 
 2:: Toi? Elle recule et crie.
+
+se Misérable,
 
 Tu veux donc me tuer? À moi, Ægisthe! A l'aide!
 
@@ -2665,6 +3144,7 @@ Elle descend les degrés. Oreste vient sur elle. Elle court à lui.
 Ægisthe, enfin c'est toi! A moi!
 
 Elle recule pétrifiée. Cri terrible; puis elle balbutie.
+Non, tu ne rêves pas.
 
 Ægisthe, Ægisthe! Elle veut fuir. Oreste la retient.
 
@@ -2672,6 +3152,8 @@ Der Je suis celui qui t'attends.
 
 C'est moi; ce n'est pas Agamemnon; c'est ton fils.
 Ton fils, ma mère: ce n'est pas ton amant, — Oreste,
+
+Et non Ægisthe.
 
 LENS Oreste? Lui? Je suis perdue,
 
@@ -2688,18 +3170,29 @@ Oreste la saisit. lui met la main sur la bouche.
 ; Je ne veux pas que tu cries: depuis longtemps,
 Je t'entends crier, chaque nuit: c'est l'heure de te taire.
 KLYTEMNESTRE, elle se débat
+O misérable.
+Misérable, tu l'es ; et je le suis.
 Oui, misérables tous les deux.
-: Le silence... la nuit... Et qu'a-t-il dit: C'est l'heure?.. à
-Bien dit: C'est l'heure: toi-même le sais. ‘TS
+Abominable ! :
+Le silence... la nuit... Et qu'a-t-il dit: C'est l'heure?.. à
+Bien dit: C'est l'heure: toi-même lu le sais. ‘TS
 ; Tigre, mangeur de chair, ton cœur de fauve... +4
-.
+
+LIRE ACTE TROISIÈME .
 
 Cest toi qui m'as fail ce cœur carnassier, ma mère.
+de KLYTEMNESTRE, pleure à demi
+‘te ORESTE ?
 Ton fils? Est-ce bien moi que tu appelles?
 Appelle aussi mon père: car, lui aussi, ce soir,
+Ici, m'a convoqué.
 ne 3 KLYTEMNESTRE, elle court
-Hest mort, je l'ai dit. #.
+"Va Ægisthe, au secours ! Ægisthe!
+Hest mort, je l'ai dit.
+Tu mens! #.
 a ELEKTRE, fort avec joie
+ne. Il est mort.
+Là! regarde.
 KLYTEMNESTRE, elle fait un pas et voit le corps. Grand cri à
 +114 Oui, là. Regarde ton complice.
 Je l'ai tué, moi. C'est à ton tour.
@@ -2710,6 +3203,7 @@ Est-il possible.?.
 : Il le faut, ce soir.
 Elle court sur les degrés. "4
 Elle court comme un rat. Rire rauque. Vite, laisse-toi faire.
+Au secours !
 Personne ne viendra. Tous sont avec nous.
 Tous vous haïssent.
 Je suis perdue. C'est fini.
@@ -2755,7 +3249,7 @@ Oui, tout à l'heure.
 
 On este, la folie de ta sœur t'égare.
 
-Comme toi devant moi, ici, devant je l'ai vu.
+Comme toi devant moi, ici, là devant je l'ai vu.
 
 Ha, ah, je suis perdue.
 
@@ -2768,6 +3262,8 @@ ee, Non, tu l'éveilles.
 Elektre et Oreste
 KLYTEMNESTRE, avec force
 Tu seras maudit, mon fils.
+Je le suis.
+Prends garde,
 Va, je le sais. Toi non plus, tu ne peux échapper.:
 : Je te maudis! Un fils! Mes entrailles, c'est toi.
 Tes entrailles haïssent tes entrailles. Aujourd'hui,
@@ -2779,6 +3275,7 @@ Frappe, ne tarde plus.
 Ne m'implore pas.
 Que les filles nées de ton ventre, un jour, te... SCFEEER
 à elle se traîne aux pieds d'Oreste
+Mon fils!
 Me déchirent les filles de mon ventre, si jamais
 Mes filles ont en moi une mère semblable à toi.
 
@@ -2786,9 +3283,13 @@ Mes filles ont en moi une mère semblable à toi.
 malheureuse que je suis! Malheureux fais-moi grâce!
 Ni à moi, ni à toi. Et qui peut faire grâce
 Quand le Destin dit Non!
+- Malheur!
 A ELEKTRE, comme malgré soi
+Oui, malheur.
 
 ÆElektre et Oreste
+Bourreau!
+Dis si tu ne l'attendais pas?
 Se peut-il qu'un tel forfait s'accomplisse?
 C'est autrefois qu'il fallait te le demander, ma mère. À
 Et tu me hais ainsi, mon fils?
@@ -2798,7 +3299,9 @@ Elle peut en douter!
 Naïître pour ceci.
 Assassin, tu n'oses pas dire quoi, 2040
 C'est vrai.
-Tu es de ton père aussi.
+Tu es né de ton père aussi.
+
+ES ACTE TROISIÈME
 
 De tous les deux.
 10 -
@@ -2810,19 +3313,22 @@ Ha, si c'était la, si c'était tout! Ne fuis pas.:
 Vipère, plût aux dieux que je t'eusse écrasée,
 Quand il était encore temps.
 ORESTE, la traînant
-…. Malheureuse, je la suis. Malheureuse, je l'ai été,
+Allons, viens, malheureuse. ….
+Malheureuse, je la suis. Malheureuse, je l'ai été,
 O malheureuse, malheureuse! Lui seul, lui seul,
 Il m'a aimée, celui que vous m'avez tué. à
 
 N'en parle pas: je vais te tuer sur lui.
 
-Elektre et Oreste -
+Elektre et Oreste
+Va, fais-le. -
 Car tu me tueras, brigand, je le sais. J'ai trop prié.
 Assez pleuré! Et d'ailleurs pourquoi vivre, désormais?
 : Elle s'arrache à Oreste, et court au cadavre d'Ægisthe.
 Elle se jette sur lui et l''embrasse,
 O toi, à mon amant, l'homme de mes jours et l'époux
 De mes nuits, Ô le seul qui m'ait aimée.
+Elle pleure.
 Oreste, tu la vois? Connaïs-la donc. Tue-la.
 Laisse-la pleurer. Pleure si tu veux, ma mère. Il tourne la tête.
 Comme elle pleure fort!
@@ -2850,7 +3356,9 @@ ni: ORESTE soupire
 . Le sang lève du sang. Il est mort, tu mourras.
 Loi de sang, loi de brute.
 
-Ne Allons, suis-moi, l'entraine. Elle crie.
+Loi du monde, et la tienne.
+
+Ne Allons, suis-moi, II l'entraine. Elle crie.
 DE - Que tous les dieux me vengent!
 Ne me tords pas le bras, parricide.:
 
@@ -2858,10 +3366,12 @@ Elektre et Oreste
 Tout est fini; je ne m'appartiens plus, mais à mon père,.
 . À toi, au meurtre, au châtiment. Il faut me suivre.
 Race horrible, et vouée au sépulcre.
-- Sur nous tous, c'est la même malédiction.,
+Maudits ! -
+Sur nous tous, c'est la même malédiction.,
 Que l'enfer, les supplices et tous les tourments du remords
 Que les chiennes et les dents de la nuit sans sommeil
 Et toutes les morsures du châtiment s'acharnent
+Sur ta vie !
 Je sais, je sais! — C'est déjà fait. à
 lève la hache. ‘*Ù
 Le crime! le crime!
@@ -2874,17 +3384,21 @@ Rôde sur mes talons, dans l'ombre. Elektre, chasse-le. À
 
 Non. C'est du sang tiède. Bas. Achève! NE sxc
 J'ai horreur de le faire. Je ne veux pas.
+KLYTEMNESTRE
 Le Misérable, tu ne sais pas — ce que c'est qu'une femme —
 Le ORESTE court sur elle
 Ce n'est pas moi qui ai frappé. -
 Meurs! s'arrête. Non... Je ne puis.
-- Frappe et ne la regarde pas.
+Var ELEKTRE, voix altérée
+Frappe done, frappe! -
+Frappe et ne la regarde pas.
 Klytemnestre crie, elle cherche à se relever.
 
 Elektre et Oreste
 « Hâte-toi: l'achever là-bas, sur l'autre.:
 O misérable. enfant! mon sang... est sur ta main.
 Oreste la traîne par les cheveux sur les degrés.
+Allons, meurs !
 KLYTEMNESTRE, avec force
 C'est bien, maudits! Cri. Tu me fais mal.
 Va. Ne regarde pas: j'éteins la lampe. “4
@@ -2893,33 +3407,55 @@ Que ma mort soit le tombeau de ta vie!.
 Ces entrailles, qui t'ont conçu dans la douleur,
 Tu les a déchirées.. La marque du lien,
 Elle est inscrite sur ton ventre: ainsi ta mort
+S'enchaîne à ma mort! à misérable — Ho!
 Impie. Où me jettes-tu? — prends garde, mon fils —
 Prends garde à toi, mon tourment — Oreste,
+Tu me devais la vie, — tu — Ha!
+Grand cri.
 Obscurité sur la scène. 1%
 On entend Oreste qui renverse un corps et qui trébuche, Re.
 
+SRE EME RES ACTE TROISIÈME De
+
 "1 ORESTE, entre ses dents il souffle à
 Assez. Meurs. Ne me parle plus...
+(à Ha, — Il appelle, ;
+Elektre, viens.
 Cependant elle vient près de lui.
+De Grand silence.
 En Arrivent sur le premier plan le Chœur, Œnops et Glaïa. Ils chu- a
 Une nuit étouffante. Pourquoi ne dis-tu rien, nourrice?
+GLAIA
 Tu n'oses pas parler, non plus.
+ŒNOPS
+J'attends. J'ai peur.
+Glaïa soupire.
+Quoi?
+1e GLAIA
 “0 Parle enfin. Non, ne parle pas.
 Ils ont éteint la lampe.
 
 Elektre et Oreste
+Une profonde obscurité.
 Sais-tu ce qu'ils font? Silence.
 voir.
 Je n'ose pas. J'ai une mère à la maison.
 Ce silence est effrayant. Silence. +4
+GLAIA :
 Ils traînent leur mère. Ils l'ont bâillonnée.
 Ils vont la tuer.
+GLAIA
 Tais-toi, il ne faut pas le dire.
 Ils le feront.
+GLAIA
 Laisse-les faire. À
+Soupirs, cris faibles.
 Je tremble. C'est elle, pourtant, qui les a...
+Ho, ho, je me bouche les oreilles.
 Mais qui pourra fermer les yeux à Jupiter? EN
 Et l'empêcher de voir? ou l'empêcher d'entendre?
+
+KLYTEMNESTRE, voix mourante
 
 Maudits, tous deux!... Oreste, sois maudit! Que... 9 TE
 
@@ -2948,6 +3484,8 @@ Le bonheur est pour nous, et la gloire est pour toi.
 Oui... Je n'ai plus rien à craindre, maintenant.
 ; Je ne sortirai plus d'ici, mes pieds collent au sol.
 
+La ACTE TROISIÈME ;
+
 Le sang coule: que de sang!.. Elle voulait vivre.
 4, Rentre Glaïa. Elle pose la lampe sur un pilier. On voit les corps:
 Klytemnestre morte est tombée sur le côté; sa tête touche à celle
@@ -2971,9 +3509,13 @@ Ne me quitte pas. Reste.
 
 Qu'est-ce donc?
 
+De: Voilà,
+
 Là... là... loin d'eux! le plus loin, loin des yeux.
 Il recule à mesure, en tirant à soi Elektre.
 Voilà ce que j'ai fait: c'est moi... Loin d'eux!.. Ici!
+
+(ARE Ne.
 
 Elektre et Oreste FRS ANNE
 Est-ce qu'elle me voit, ici? Elle se tait, 3 a
@@ -2983,8 +3525,12 @@ Un jour... un seul moment. Le soleil s'est couché, à
 Et comme s'il ne s'était jamais levé, c'est la nuit.
 La lampe illuminait et j'ai éteint la lampe.
 J'ai fait ce que je venais faire: mais où irai-je?
-; Tu es le roi, frère chéri. Ordonne, et tous ici
+ELEKTRE, ;
+Tu es le roi, frère chéri. Ordonne, et tous ici
 T'obéiront. Le palais t'attend. Fe.
+
+Quel palais ?
+Le tien.
 
 C'est l'heure d'y rentrer en maître. A
 
@@ -2994,7 +3540,11 @@ Loin, plus loin... Rien ne presse, mais où aller?..
 Ton devoir, par tous les dieux, et justice.
 Tu le crois?
 
+à ; ACTE TROISIÈME 50e
+J'en atteste la mort et le crime,
+
 Et l'outrage: tous les dieux sont témoins: ils t'ont conduit.
+Est-ce là ma maison?
 Et Oui, ton foyer héréditaire.
 Ha, j'ai retrouvé mon bien? a
 L'abomination, l'infamie séculaire.:
@@ -3014,6 +3564,8 @@ La lampe illuminait et j'ai éteint la lampe
 Jai fait ce que je venais faire: mais où irai-je?
 Tu es le roi, frère chéri. Ordonne, et tous ici
 T'obéiront. Le palais l'attend
+Quel palais?
+Le tien.
 C'est l'heure d'y rentrer en maître
 Non, plus tard.
 Loin, plus loin... Rien ne presse, mais où aller?..
@@ -3021,13 +3573,18 @@ Dis-moi, Elektre: sais-tu ce que j'ai fait?
 Ton devoir, par tous les dieux, et justice.
 Tu le crois?
 
+ACTE TROISIÈME
+J'en atteste la mort et le crime,
+
 Et l'outrage: tous les dieux sont témoins: ils V'ont conduit.
 Est-ce ma maison?
 Oui, ton foyer héréditaire.
 Ha, j'ai retrouvé mon bien?
+Mon royaume :
 L''abomination, l''infamie séculaire
 Il Que dis-tu? parle mieux du palais de ton père.
 A moi? Je n'y entrerai pas! loin d'eux, plus loin!
+GLAIA
 Malheureux enfant, il défaille. Sur ta vieille nourrice,
 Appuie-toi, viens. Immobile et debout, pourquoi
 
@@ -3041,12 +3598,16 @@ C'est moi.
 11 pleure comme celui dont le cœur se brise
 Quand, tombé sous la roue d'une charrette, elle le broie
 L'un sur l'autre, voilà les deux morts; et c'est moi! à
+se ELEKTRE, au chœur
 Entourez les cadavres, pour qu'il ne les voie pas.
 .. Non, restez, vous.
+GLAIA
 Ah, ma fille, qu'avez-vous fait?
 Race terrible, race trop forte, issue des dieux,
 Race cruelle aux hommes, race qui se déchire;
 La race de mes maitres... impitoyable, hélas.
+
+ACTE TROISIÈME Na
 
 Sans pleurs, qui pourrail voir un tel carnage?
 Heureux, le jour, de n'être plus; et la nuit d'être aveugle
@@ -3057,6 +3618,7 @@ Horrible, en vérité, horrible et nécessaire!:
 Mais pour la reine, je ferai moi-même ce qu'il faut.
 Sur elle je ramènerai d'abord sa robe ouverte;
 … Et je lui voilerai le visage.
+1140 ELEKTRE, au chœur
 Vous, fidèles, annoncez dans la ville
 Le retour d'Oreste, votre roi.
 
@@ -3071,7 +3633,10 @@ Telen juin, l'orage, qui féconde la terre, <00
 Épouvanie les cœurs. A
 : Oreste est couché sur le plus bas degré. Elektre et Glaïa viennent
 s'asseoir à ses côtés. es
+Il gémit.
 Ne regarde plus par là. De
+Ha, nourrice...
+GLAIA
 Une sueur glacée te coule sur les joues.
 Plus glacée dans mon cœur. J'ai froid; mais où aller? SE
 Tu as la fièvre, mon frère; viens, rentre avec nous,
@@ -3086,18 +3651,26 @@ Elle, elle me regarde.
 Voilà, Elektre, ce que tu as fait de lui. À
 Que me veux-tu? que mets-tu sur ma tête?:
 J'éponge la sueur sur ton front.
+CASE Rentre.
 
 Elektre et Oreste es. de
-: Qui le consolera jamais?
-; 5 ELERTRE, se précipite sur lui
+Non.
+GLAIA :
+Qui le consolera jamais?
+Dis-le, te fais-je horreur ? ;
+5 ELERTRE, se précipite sur lui
 A moi? tes
 Donne tes mains: vois, je les baise,
 Je les mets sur mes yeux, je mets ma bouche sur tes doigts, …
 Je les laverai de mes lèvres, si tu veux. PE:
+Arrière!
 è _Ne mens pas, nourrice: je te fais horreur, je le sais.
+GLAIA 5172
 Tu me fais tant pitié que je pleure sur toi.
 Horreur, à moi qui ai nourri?
 - Viens, la nuit te fait mal.
+
+Ne ACTE TROISIÈME Mer
 
 Non, ce n'est pas la nuit; ce n'est pas le silence.
 Mon tourment vient de ce que je sais et je pense.: ne
@@ -3107,12 +3680,18 @@ ne. Ferme les yeux.
 J'y vois encore; j'y vois toujours, et je revois_
 "4 Ce que j'ai vu. Je ne vois que trop bien, cette nuit. y
 O douleur! Que faire pour lui?
+Rien. Dis, nourrice.
+GLAIA
 Que montres-tu du doigt?
 Là, c'était là, dans la maison,
 Là, où l'étoile luit, c'était sa chambre, n'est-ce pas?
+GLAIA
+Où? quelle chambre ?
 
 Elektre et Oreste AE:
 Dans le lit de ma mère, criant et la faisant crier:
+Déjà.
+Infortuné!
 ù La lune a fui dans la demeure.
 Reviens à toi: la lune encore n'est pas levée.
 Rien ne brille, là-bas, que la clarté des lampes.
@@ -3125,8 +3704,11 @@ Le sang me connaît, va. Nous avons les pieds dans le sang..
 Nulle souiilure n'est sur toi, et c'est à peine qe.
 : Si le meurtre a taché tes doigts.
 
-: Rien que les doigts, crois-tu?
+SÉRIE ACTE TROISIÈME ; :
+
+Rien que les doigts, crois-tu?
 O triste, il délire. rit, bref et dur.
+Non, je vois.
 Ha, Elektre tu ne sais rien.
 be. Quoi? ne crie pas. À
 à Regarde à tes pieds; mais regarde enfin. Sais-tu
@@ -3142,6 +3724,7 @@ Il regarde fixement devant lui et frémit.
 
 Elektre et Oreste l'IE
 C'est une idée.
+ORESTE, petit rire sec
 disent toujours que c'est une idée.
 Une idée! La mort, est-ce une idée? et ces mains,.
 Une idée? Est-ce une idée que je sois là, ce soir?
@@ -3154,10 +3737,15 @@ Accepte donc ce que tu ne peux plus changer.
 
 Une idée?.… Comment tuer l'idée?
 11 se bat la tête sur les marches.
+ELEKTRE, en larmes à
 Les pierres pleureraient: que faire?
+ORESTE,
 Je voudrais être mort. Mort, profondément mort.
+ELEKTRE, irritée à
 Souhaite plutôt de vivre: la vie est douce
 Et glorieuse à présent; tu règnes: Sois homme, enfin.
+
+À ; ACTE TROISIÈME
 
 Cesse. Tu ne peux pas savoir, tu ne peux pas comprendre;
 Tu ne vois pas ce que je vois, tu n'entends pas la nuit,
@@ -3166,6 +3754,7 @@ Une vierge, mon frère.
 Une femme toujours.
 - Pourtant, tu étais là, et tu as frappé comme moi. à
 ù Ha, ténèbres, n'avoir plus à mourir!
+Oui, j'ai frappé;
 Je suis coupable, si tu l'es, et plus que toi;
 Je veux l'être; mais nous sommes sans crime, sache-le.
 - Elle le dit, elle le croit! Mais moi, Elektre,
@@ -3185,6 +3774,8 @@ Je ne me cache pas: c'est moi, furies hargneuses.
 Hypocrites, ne rôdez plus en silence; aboyez!
 Venez mordre: oui, c'est moi, Oreste, je vous apporte
 Ma provende de misère et de crimes.;
+GLAIA
+Hélas, hélas !
 Elektre te supplie. Je suis à tes genoux, mon frère.
 Que tes yeux dorment dans mes yeux, et tes mains dans mes
 Reviens à toi: nous voici les maîtres; tout est à nous,:
@@ -3193,16 +3784,22 @@ Viens manger, viens dormir dans La demeure, mon Oreste.
 Viens prendre place dans le trône, au haut bout de la table.
 Viens faire honneur à ta fortune. Viens boire aux dieux
 Le vin pur de la libation. Viens, Oreste.
--
+
+1800 ACTE TROISIÈME -
 
 Oreste? Elle m'appelle, entends-tu, dans la nuit? "5
 Odieux!... Non, c'est moi qui l'appelle.
+ORESTE se flairant
 Du boucher est sur mes mains, et la boucherie
 Lui Devant moi sur l'étal.
 Suis-moi: l'obscurité te trouble.
-- La clarté renaître: déjà, sous bois la lune monte.
+GLAIA -
+La clarté renaître: déjà, sous bois la lune monte.
+Agis en roi. Tu es roi.
+Me Oui, j'ai la livrée.
 nourrice, comment le secourir? Sois plus fort, frère.
 Redresse-toi, allons, je ne te reconnais plus.
+ni À Tu ne sais rien, à femme, tu es comme la nuit, :
 Tune me connais pas; et tu ne vois pas dans ton cœur.
 Ne me quitte pas, j'ai peur.
 
@@ -3220,12 +3817,17 @@ Il fallait! — Ces mots éternels tombent sur moi
 Comme des pierres, par monceaux et me lapident., a
 Arrière, tous! arrière.
 Où vas-tu? pourquoi te penches-tu en frissonnant?
-,
+ORESTE, mystérieusement (à ,
 Elektre, elle est là; elle le veut. #1
+Qui est là?
+
+ACTE TROISIÈME
+Elle!
 
 Je lui parlerai; elle me fait signe... Elle veut.
 …._ Queje lui parle. Bien.
 . Hélas, à qui parlerais-tu?
+- ORESTE, à demi voix
 Va-en, ou, j'y consens: ma mère, tiens, tue-moi.
 ._ Oublie, frère chéri: ce n'estrien, rien qu'une ombre coupable.
 Les hôtes des ténèbres aiment à errer sous les arbres,
@@ -3238,7 +3840,7 @@ Parricide! — fils parricide! — parricide!
 Finis, ma mère. — Tu as tué ta mère. — Oui.
 
 Mais de quoi devais-je donc te haïr, sinon
-- D'être ma mère? et pourquoi l'aurais-je tuée » Si tu n'étais ma mère? bien, tue-moi.
+- D'être ma mère? et pourquoi l'aurais-je tuée » Si tu n'étais ma mère? Hé bien, tue-moi.
 Des Il retombe épuisé sur les degrés.
 Visions! Oreste, c'est moi qui te tiens dans mes bras.
 Dors, ferme les yeux dans ma poitrine.
@@ -3247,15 +3849,16 @@ Dors, ferme les yeux dans ma poitrine.
 Elektre et Oreste
 ORESTE, il crie, puis de nouveau, à voix
 Tu mens! Mère, je n'ai pas ton sang. O dégoût.!
+O triste, triste soir, triste retour, triste victoire.
 Les ombres et les morts tourmentent les vivants.
 C'est leur plaisir souterrain d'empoisonner la terre.
-,
+Tu mens! ,
 avec horreur
 Ce n'est pas moi qui l'ai fait cette horrible blessure, À
 O dégoût! Que de sang! Ce n'est pas moi. pi:
 La plaie est de ma main, je l'atteste! n'y pense plus.
 
-Elektre, comprends-tu? Je suis dans le deuil,
+Elektre, comprends-tu? Je suis nu dans le deuil,
 J'ai perdu à jamais le manteau de la joie;
 Je ne suis plus vêtu que des haïllons souillés À
 De la détresse. A quoi bon vivre désormais? ne
@@ -3266,7 +3869,7 @@ Les hommes se succèdent: la mort les mène au pas;
 Et les crimes des fils chaussent les crimes de leurs pères;
 Le même pied, la même empreinte, la même boue,
 
-.
+des ACTE TROISIÈME .
 
 La même horreur, jusqu'au genou, — la même fin pour tous;
 Et sous l'äpre aiguillon, la même chute au même tas.
@@ -3286,7 +3889,7 @@ Oreste; je ne te comprends pas, aie pitié cependant,
 Épargne-moi, épargne mon espoir, je te supplie.
 Si cette œuvre terrible, ordonnée par les dieux,
 
-Achevée dans le sang comme elle a y naître,
+Achevée dans le sang comme elle a dû y naître,
 
 Ne fait que ton malheur, et consomme ta ruine,
 
@@ -3300,7 +3903,7 @@ L:. Sur le fait, sur le fait! Pris sur le fait de mort
 
 Elektre et Oreste
 Enfin, les voici tous, les fils et les parents.
-Un seul a les réunir au seuil de l'antre!
+Un seul a su les réunir au seuil de l'antre!
 Le pâtre au chien cruel qui ne mord qu'une fois, la mort
 A fait cette assemblée. La griffe a déchiré la trame,
 Et d'un fil rouge aux cœurs haïs a recousu les cœurs.
@@ -3308,15 +3911,16 @@ Et d'un fil rouge aux cœurs haïs a recousu les cœurs.
 Tu veilles, et tu fuiras le jour? ta sœur elle-même se cache;
 Elekire, bond de l'action sous le corps d'une vierge,
 Elektre tient la main devant ses yeux. O nuit,
-Tous t'écoutent: les deux qui sont couchés, et ces deux;
+Tous t'écoutent: les deux qui sont couchés, et ces deux; là
 Qui demeurent: le frère tremble, la sœur se tait
 Les fauves ont rugi, et maintenant ils font silence.;
 Si c'est.toi, tu viens pour l'ensevelissement, Tantale.
 Éteins la torche.
+TANTALE ;
 Je porte la clarté dans ces ténèbres.
 
 Eteins la torche.
-TANTALE, il aux morts
+TANTALE, il va aux morts
 Je veux les voir aussi, de près. de
 Je me penche vers vous, ainsi! — morts d'une double mort,
 Côte à côte, pareils au gibier dans la carnassière. #4
@@ -3326,16 +3930,23 @@ Le front, mais ce n'est plus de plaisir au bonheur de vivre. a
 Ettes lèvres, à toi, ma fille, ne disent plus: — Je t'aime...
 Je promène la torche sur vos abîmes d'yeux,
 Quatre gouffres jumeaux, où déjà l'éternel hiver
+À tendu sa toile de glace.
+Il rit ?
 Grand-père, je savais que tu viendrais aux funérailles.
 Mais attends: tout n'est pas fini: un peu de temps encore,
 - Etje te suis. A côté d'eux, ne m'omets pas troisième.
 
+nourrice, j'ai peur maintenant.
+
 En GLAIA secoue la tête
 est trop tard.
 Que vont-ils faire, ce vieillard sépulcral et cet enfant?
-._ nya plus qu'à pleurer, — et à l'aider, s'il est possible.
+GLAIA ._
+nya plus qu'à pleurer, — et à l'aider, s'il est possible.
+TANTALE
 La mort sur l'amour. La folie sur la mort, —
 à Toutes les morts. La mort appelait: Lionceau,
+se penche sur le ravin,
 
 Elektre et Oreste
 — ———.
@@ -3348,6 +3959,7 @@ Mais le songe est esclave en ces songeurs esclaves.
 Le bond retombe; le sommeil reprend; la rumeur s'apaise.
 À l'appel de la mort, tu réponds seul, Oreste. À
 Pas encore! n'approche pas le feu de mon visage.
+TANTALE À
 Tu recules? Le festin est servi dans le palais.
 près d'eux, ils t'attendent; et moi, je me suis assis
 En d'autres temps, à des banquets plus somptueux À
@@ -3357,6 +3969,8 @@ L'âme rauque du vent, le fou qui souffle le délire.
 Les pierres sur le roc, des crocs au crépuscule +4
 Dans la gueule des tigres: j'attends la meute qui déchire. LA
 L'âme atroce de cet atroce lieu, c'est toi, Tantale.
+
+ACTE- TROISIÈME
 
 TANTALE » O chiens, la profonde harmonie ne se définit pas.
 Où vais-je, si je vis, cacher ma honte et mes remords?
@@ -3368,10 +3982,12 @@ Va, pour être innocent, c'est bien assez d'être victime.
 Je suis roi de la peur, désormais.
 
 Ê Eh, que craindrais-tu?
+GLAIA
 Redoutes-tu le châtiment, mon fils? — Moi vivante,
 Nul ne te touchera, non! pas un cheveu, chère tête!
 ELEKTRE avec décision
 Lui, craindre? Et qui? tu es folle, nourrice.
+Les morts !
 En haine à tout le peuple, en haine aux morts et aux vivants,
 En haine à tous et à moi-même.
 
@@ -3381,18 +3997,22 @@ Il fallait me laisser frapper; je l'aurais dû,
 Moi seule; mais c'était ton office et je n'ai pas voulu
 L'usurper: au maitre de venger l'injure du maître.
 Le cœur des vierges est dur sous la gorge sans lait.
+ELEKTRE, profonde tristesse
 Le cœur des vierges est tel que leur mère l'a fait.
 Certes, cette femme n'a pas permis que je tonnusse
 La joie du jeune amour, ni l'orgueil d'enfanter.
 Crois-tu que je n'ai pas pleuré de vieillir solitaire
+Et dédaignée ?
 C'est pourquoi tu m'as appelé.
 Tu embrasses étroitement: à étouffer.
 Je n'ai pas d'autre enfant que toi: toi seul me restes.
 Un tigre à la tigresse: à la vengeance, le vengeur.
-J'étais pour moi-même, peut-être, et non pas À
+J'étais né pour moi-même, peut-être, et non pas À
 Pour servir un tombeau, non pas pour étancher la soif
 D'un sépulere au désert, ni pour remplir de sang De
 L'urne de la haine.
+
+ACTE TROISIÈME ;
 
 Homme, maudis et maudis-toi!
 Tu ne saurais trop maudire les dieux, Fhomme et la vie.
@@ -3400,6 +4020,7 @@ Les étoiles s'effacent. Le soleiïl pâle de la nuït,
 Qui éclaire sans bruit les loups en chasse dans la forêt,
 - La lune, qui poursuit les spectres, paraître.
 - Pourquoi, pourquoi ai-je horreur de moi-même? où me cacher?
+TANTALE ;
 Malheur à qui tarde d'agir! Et malheur à qui pleure.
 … Énigme de la peine, — et mystère du crime.
 La faute est effacée, — le justicier, victime.
@@ -3412,6 +4033,8 @@ Pourquoi n'est-ce pas moi? Non, tu n'étais pas fait
 C'est que je suis maudit.:
 Toi-même, Elektre, voici que tu doutes de ton droit,
 
+à eur
+
 Elektre et Oreste
 Tu n'oses plus tourner la tête du côté lugubre
 Où a sévi la terrible fatalité.
@@ -3421,7 +4044,8 @@ Je la referais! je la referais dix fois.
 Les mains ont éonsenti, mais en tremblant.… Ces mains,
 Ont-elles tant tremblé, alors? Pas assez, il me semble.
 Mon cœur seul a frémi, — le cœur source du sang,
-Tantale à Oreste, et étend les deux bras.;
+Tantale va à Oreste, et étend les deux bras.;
+TANTALE
 De quelle chair sans muscles et sans nerfs es-tu pétri?
 Voici la paume et les cinq doigts; voici l'autre, complice.
 La vengeance et les actes puissants y ont tenu à l'aise.
@@ -3435,18 +4059,22 @@ Ils ont jouï de leurs crimes, et c'est moi qui les paie.
 Moi seul, je ne puis vivre et dois mourir pour eux,
 
 Qui parle de payer? Nie la dette.
+O vieillard,
 dE Force sourde et sinistre, je n'ai pas ton àme d'airain:
 É Je suis de chair. Je suis celui que les dieux ont choisi,;
 Celui à qui ils ont pensé, — perdu, depuis!
 justice horrible des dieux!
+TANTALE
 Lâche, brave-la.
 Je vis! Arrache-leur la vie, si tu veux vivre.
 Destin, as-tu même connu les forfaits des ancêtres?
+TANTALE
 Cest toi qui les connais. Ils se sont réjouis.
 Réjouis-toi, à làche.
 Et toi, encore toi, ma mère?
-N'as-tu pas ton temps de joie, après le crime?
+N'as-tu pas eu ton temps de joie, après le crime?
 Laisse-moi le mien, à présent.
+TANTALE
 Läche, prends-le!
 « Tout est à prendre.
 
@@ -3460,7 +4088,7 @@ Qui t'embrasse les mains. Reviens à toi, mon frère.
 Que dis-tu? À jamais c'est la chose impossible.
 Retiens, si tu peux, le reflet du matin sur la mer.
 Adieu, la merveilleuse aurore. Adieu, la jeune joie! à
-Je suis pour le soir et pour l'expiation.
+Je suis né pour le soir et pour l'expiation.
 Les dieux, jamais, n'ont voulu que je leur résiste. A.
 Que faire? Je ne sais plus... Ce sanglot frappe à mon cœur
 Comme à la porte, la nuit, un porteur de nouvelles. 4 à
@@ -3471,6 +4099,7 @@ Tourne autour du piquet et à la fin s'étrangle,
 Tel, dans l'enclos du crime, au poteau de la mort,
 Entre des murs infranchissables, Jupiter
 .« M'a lié, jusqu'à ce que je tombe.
+à TANTALE
 Échappe-toi! Romps le licol. nrit.
 S'il le pouvait!
 Maïs le peut-il?
@@ -3485,7 +4114,8 @@ Je suis leur spectre, à tous, et je piétine tous ces moris;
 - Je ne peux plus faire un seul pas, qu'il ne m'enfonce
 Dans la boue de leurs traces et le sang de leurs voies.
 À. O maudits soyez-vous, vous tous, par qui je suis maudit!
-. Quoi? même le père?
+a” ELEKTRE, faiblement .
+Quoi? même le père?
 Même lui.
 
 Elektre et Oreste Ke:
@@ -3494,13 +4124,14 @@ Non, non, pas lui, l'infortuné, tombé au seuil
 De sa demeure et du retour rêvé, — pas lui!
 Pourtant que n'étais-tu, mon père, que ne suis-je.
 Celui qui pousse la charrue tranquille dans la plaine?
-La lune venir, silencieuse souveraine,
+Sanglot brusque.
+La lune va venir, silencieuse souveraine,
 Qui rend même à la nuit la très sainte sérénité. «
 Bientôt, mon roi, bientôt vas aussi goûter
 Le mol apaisement de la calme lumière.
 Je ne veux plus la voir, la clarté qui révèle
 L'horreur, — ni celle qui là-bas est couchée sur les dalles.
-se lève aussitôt et aux morts. à À
+se lève aussitôt et va aux morts. à À
 Comme elle est immobile et sévère...
 Assez, ne me regarde pas, morte! c'est moi, un mort
 Aussi, peut-être... O dégoût. Le palais, l'antre au bétail
@@ -3510,16 +4141,21 @@ Qui fait la lessive du sang dans le sang... Mais demain,
 
 … Qui sera mon fils? dis, Elektre, que sera ta fille?
 , Le clair de lune illumine la scène de côté.
+Pause.
+à J'appartiens au dégoût.
 Tantale lentement se dirige sur les rocs qui regardent le précipice.
+TANTALE
 à 7 Oreste, suis-moi! Oreste!
 Pareil à l'oiseleur, quillant son emblavure d'orge, -
 Après avoir tendu les rets, Tantale sur les rocs
 S'éloigne et semble surveiller La toile des ténèbres.
 Quel piège as-tu posé, 6 vieillard, pour la mort?
+TANTALE, à Oreste
 Le couteau d'or traîne à tes pieds, dans ses mailles de pourpre:
 Ramasse-le, et puisqu'il te fait peur, remets-le
 Au fourreau: cache-le, rentre-le dans sa gaine
 De chair, lâche, dans le manteau doré de ta poitrine.
+GLAIA
 Fou cruel, impie, de tous le plus dur et le pire,
 Crois-tu que j'ai nourri ce fils, pour qu'il meure?
 Tu n'es donc pas encore rassasié de désastres?
@@ -3528,24 +4164,32 @@ J'en finirai, j'en finirai! De vous tous et de moi.
 Elektre et Oreste
 Oreste, Oreste que fais-tu? pourquoi répondre? fuis
 Plutôt: l'oiseleur de la nuit tire sur le filet.
+TANTALE
 Oreste, ceux qui veillent, t'appellent: Arrive.
+ELEKTRE,
 Quelle sera la fin, à Jupiter?
+Tantale rit.
+TANTALE
 Quelle sera la fin? En doutes-tu? — La mort.
 Seule, la mort achève tout. Il faut l'attendre.
 : S'il n'est pas assez fort, qu'il aille la chercher.;
+GLAIA
 Roi Tantale, affreux vieillard, va, je Vai deviné::
 Tu voudrais voir mourir aussi cet enfant, méchant.
 Il le veut, tu dis vrai, nourrice, — l'aveugle assassin.
+GLAIA
 Ha, toi-même, ma fille, cruelle Pétais;
 Tout à l'heure et ne le fus que trop: et voici
 La mort de toutes parts, et ce tombeau de deuils.
 Va, laisse-moi pleurer.
 
 Je n'y tiens plus; mon cœur se brise.
+DE TANTALE
 N'hésite plus, Oreste; viens prendre possession
 Ni? De ton domaine: je le contemple d'ici.
 Le roc est droit comme le tranchant de la haine,
 Viens te dis-je, viens te précipiter.
+J'irai.
 Laissez-moi. Adieu, Elektre. Allons, laisse-moi.
 
 ELEKTRE, se jette sur lui et le retient
@@ -3553,13 +4197,16 @@ Non, non, tu ne le feras pas. Il n'a pas sa raison,
 Oreste, enfant. Écoute-nous!
 
 J'irai. Ne pleure pas, nourrice. Elektre, adieu.
+ELEKTRE, au chœur
 A l'aide, vous! Œnops! Et vous tous! Se peut-il
 - Que vous l'abandonniez à son délire?
+TANTALE
 
 Elektre et Oreste
 Je ne puis plus prêter les mains aux catastrophes
 De la maison fatale: Elektre, comme moi
 Laisse faire au destin: tu n'y peux rien changer.
+TANTALE
 Oreste, le profond précipice l'appelle.
 Noir, il a l'œil sur toi; large il ouvre les bras.
 Ils dorment là, tous les ancêtres: écoute, ils sont
@@ -3569,21 +4216,32 @@ Hâte-toi! Les tombes sont au fond, et le lit
 De la nuit séculaire. Un bond, et couche-toi.
 Hâte-toi! hâte-toi! Tu auras le sommeil;
 C'est l'heure du repos.
+ELERTRE et GLAIA, cris à
+Ha, il court !
 Demeure, écoute-moi, frère chéri! Oreste!
-; J'y vais. J'y suis. Je veux dormir avec vous tous, maudits,
+ORESTE, se débat À ;
+J'y vais. J'y suis. Je veux dormir avec vous tous, maudits,
 Cette nuit, hôtes noirs, rongeurs du sombre abîme.
 Vis, toi, si tu veux, Elektre, sœur de pierre.
+ELEKTRE, grand cri
 Arrête, arrête, je suis à tes genoux, je pleure!
 Aie pitié, à mon frère chéri, aie pitié de ta sœur, à
 Qui n'a que toi.
+
+RESTE :
 
 NUE Adieu, Elektre, adieu, très chère! de
 À Encore un peu de temps, et ce sera le jour, espère!:
 Bientôt paraître l'innocente lumière,
 Qui rend la vie au cœur. Bientôt, à malheureux,
+HIER Part.
 Bientôt l'aurore! Bientôt!
+TANTALE
 La mort, la mort!
 1 Il s'élance. Entre Jupiter.
+à », » « à TANT ;
+
+JUPITER parait.
 
 porte un bâton d'or que termine une main. Il passe entre
 TanraLe et OREsT£. Il fait reculer OREsTE devant lui.
@@ -3597,17 +4255,23 @@ Les vétérans d'un temps moins sombre, letemps des grandes guerres.
 Tu vois un carnage plus hideux que celui des batailles,
 Et la victime, enfin, qui veut encore se frapper.
 Viens à moi, fils d'Agamemnon: ton hôte te réclame,;
+TANTALE, rire frénétique ;
 Ha, dupe! Ah, misérable! Avant celui-ci, tu te dois
 La race est perdue; la race ne peut pas être sauvée. À
 Qu'elle périsse, à Jupiter, à ta face qu'elle périssel
 
 : Elle vivra, Oreste.
 
+TANTALE
+
 Et puisqu'il faut que je demeure,
 Puissé-je vivre pour la voir périr totalement.
 Roi d'Athènes, faut-il laisser ainsi à ses blasphèmes
+L'épouvantable vieillard ?
 
 (1 Il faut l'y laisser.
+
+TANTALE, au Chœur
 
 É Je vous défie, esclaves; aboyez, dans la niche.
 
@@ -3630,7 +4294,7 @@ Déjà, tu es à bien plus de la moitié du chemin.
 La puissance, l'amour, la gloire et les montagnes d'or,
 Au pied de l'Acropole et des remparts, elles s'écroulent
 Dans le tunnel lugubre et calme, au giron de la nuit,
-où la mort a ses relais, où pour les tuer
+où la mort a ses relais, là où pour les tuer
 L'auberge du forfait recoit les fils des roïs.
 À Périsse, périsse la ville! Que tous périssent!
 Entre dans la maison, Oreste, ou meurs. Moi, je demeure.
@@ -3638,13 +4302,17 @@ ORESTE, hors de lui
 Non, jamais! Je n'entrerai pas dans la maison sanglante.:
 ; Loin de moi, murs farouches, mâchoires de l'assassinat.
 Dormir et oublier!.…
+TANTALE
 Que la race périsse!
 Cours, lionceau; sus au bien que mes deux bras te montrent!
 Bondis! Ravis ce que je ne puis pas étreindre. Va.:
+J'irai.
 Arrête, Vai-je dit: Tu n'iras pas.
 Obéis-moi. Je viens au nom de Jupiter.:
 
-- Oreste, j'étais l'allié et l'ami de ton père;
+ACTE TROISIÈME -
+
+Oreste, j'étais l'allié et l'ami de ton père;
 
 É Tu l'as vengé, comme un fils; il voulait l'être: c'est bien.
 à Le crime est au destin, qui pour lui-même a toute excuse.
@@ -3664,7 +4332,7 @@ Et qu'a scellés la violence. Le mal a une fin,
 
 L'ancienne loi doit faire place à la nouvelle.
 
-Le crime du crime aura un terme; il est temps.
+Le crime né du crime aura un terme; il est temps.
 
 : Non, le sang ne veut plus du sang: le sang veut la pitié
 Et l'oubli. Se venger, c'est se mordre en mordant.
@@ -3695,6 +4363,7 @@ A prononcé l'arrêt: le sceau du mal, c'est la clémence.
 Ha, tu seras sauvé! L'épouvante, enfin, se dissipe.
 N'écoute plus les abois du remords: la meute est loin. A
 Le lit de ton père l'attend: tu dormiras, mon frère.
+TANTALE, farouche :
 
 Le rachat? La justice? La loi nouvelle et le pardon?
 O dieu menteur, en vérité, le roi des dieux!
@@ -3719,6 +4388,7 @@ A la fatalité, que la pitié humaine?
 Tu le seras, mon bien aimé, tu pourras vivre.
 Crois-en le Roi très sage.
 à Comme la chèvre broute l'herbe,
+Tel le lion se repaît de la chèvre et du chevreau;
 Ainsi, dévoré par les dieux, l'homme dévore l'homme.
 Car le plus fort se nourrit du plus faible: c'est la loi.
 
@@ -3738,6 +4408,7 @@ Et rends au cœur le calme?
 
 Je te l'ai dit: le roi d'Athènes,:
 Thésée, ton hôte, qui sait purifier les hommes.
+TANTALE
 Qui parle de Thésée? Je te connais, Ô Jupiter,
 Père au front immuable: mais moi, Tantale, je te brave. a.
 Tu es le roi des dieux et non le roi d'Athènes: si
@@ -3747,6 +4418,8 @@ C'est Jupiter lui-même qui te joue, mon lionceau. A
 - Pas soutenir ma vue. Oreste, repens-toi d'avoir
 Voulu mourir. Accepte-toi toi-même. Expie ta faute
 En t'y résignant: Il le fallait. Le Destin règne.
+
+TANTALE, s'en va
 
 J'éteins la torche, et je la foule aux pieds. Qu'elle aille au gouffre”
 Périssent, périssent tous les dieux! O nuit!
@@ -3758,6 +4431,7 @@ Ici même, dans le lieu capital du malheur.
 O Roi, — il pleure
 N'étouffe pas ce grand sanglot, mais parle,
 Et relève la tête.
+O Roi, tu parles en dieu,
 Et non en homme: j'ai tué ma mère...
 
 Elektre et Oreste
@@ -3778,8 +4452,11 @@ Plus tard, beaucoup plus tard. Sois patient.
 Aurai-je le repos? Aurai-je le sommeil, grand Roi?
 C'est à toi de les conquérir. Lutte, tu les auras.
 Pour vouloir le pardon, le Destin veut le crime.
+Penses-y.
 Qui élude la loi? Vois, les astres en sont le texte:
 Pour moi-même elle est faite, et non faite sans moi,
+
+A.- Che.
 
 Un tribunal divin, qui vient de Jupiter, te dis-je, À
 Après la longue guerre du mal contre le mal,
@@ -3793,7 +4470,8 @@ Ne L'absous pas: c'est aux dieux de t'absoudre.
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 . la rédaction ni sur l'administration; ces fonctions
-. Nos Cahiers paraissent par séries; une série paraît
+demeurent libres. .
+Nos Cahiers paraissent par séries; une série paraît
 ; dans le temps dune année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonne-
 à ment se prend pour une série.
@@ -3808,6 +4486,7 @@ l'abonnement recommandé est de vingt-cinq francs
 pour la série; tous les cahiers de l'abonnement recom4 mandé sont empaquetés à part et recommandés à la
 poste; la recommandation postale, comportant une
 transmission de signature, garantit le destinataire
+contre certains abus.
 
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
@@ -3822,6 +4501,7 @@ d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi depuis le premier
 
 - janvier 1905 la cinquième série complète se vend
+quarante-sept francs.
 
 M. André Bourgeois, administrateur des cahiers,
 …. reçoit pour l'administration et pour la librairie tous
@@ -3859,7 +4539,7 @@ importance; il signifie seulement, et au contraire, je le
 répète, que nous n'avons pas voulu faire, contre le
 à Comité central, une manifestation concertée; un très
 ; grand nombre de nos amis, de nos collaborateurs, de
-4 nos abonnés n'ont dit: Si j'avais que l'on préparait
+4 nos abonnés n'ont dit: Si j'avais su que l'on préparait
 : un cahier de la délation aux Droits de l'Homme, je vous
 aurais envoyé mon nom, ma signature, une lettre; notre
 3 collaborateur Daniel Halévy me le disait au moment
@@ -3870,12 +4550,13 @@ travaillaient à l'ancien Jean-Pierre; que tous nos amis
 4 le sachent bien; il n'a jamais été préparé un cahier de
 la délation aux Droits de l'Homme; il est sorti brusgs quement, sans aucune préparation, — et c'est ce qui
 : fait toute sa valeur morale, — un cahier non prévu de
-4 délation aux Droits de l'Homme; et ce cahier non
+4 là délation aux Droits de l'Homme; et ce cahier non
 1 prévu m'a forcé même à remanier tout le plan de cette
 
 la délation aux Droits de l'Homme
 Une lettre du docteur Amieux:
 ï Dimanche. Noisy-le-Grand, le 12 février 1905
+Mon cher camarade,
 Je suis de ceux pour qui le silence est d'or. Jai démissionné de la Ligue comme nos amis à propos de la délation.
 Je ne vous l'ai pas écrit. Mais en lisant Yves Madee, je ne
 puis plus m'empêcher de vous dire qu'en province comme
@@ -3908,21 +4589,24 @@ Pour le moment allons-nous-en, avec bonhomie, et laissons
 patauger nos bons apôtres.
 
 Croyez-moi votre bien cordialement
+Docteur en médecine.
 Une lettre du docteur Oyon, dont nous avons annoncé
 en son temps le Précis de l'Affaire Dreyfus, tiré à
 - trente mille exemplaires par nos voisins de Pages
+À libres.
 ne Le docteur Oyon est président de la section de
 Pont-à-Mousson de la Ligue des Droits de l'Homme;
 il est président honoraire de la section de Paris huitième;
-4 la lettre que l'on lire a été adressée par le docteur
+4 la lettre que l'on va lire a été adressée par le docteur
 Oyon à M. le Président de la Ligue des Droits de
 l'Homme; on verra qu'elle n'est elle-même qu'une
+réponse.
 Monsieur le Président,
 Votre circulaire aux présidents des sections appelle quelf ques réflexions.
-Une lecture attentive n'a me faire découvrir dans les
+Une lecture attentive n'a pu me faire découvrir dans les
 3 lettres d'un caractère si élevé qui ont été publiées ni dans
-À celles que j'ai l'honneur de vous adresser les accusations
-5 contre lesquelles vous vous défendez. Je n'y ai pas
+À celles que j'ai eu l'honneur de vous adresser les accusations
+5 contre lesquelles vous vous défendez. Je n'y ai pas vu
 ï notamment une provocation à des représailles contre des
 citoyens qui n'ont fait en somme que répondre, avec un zèle
 parfois intempérant, à des sollicitations venues de haut.
@@ -3939,7 +4623,7 @@ membres dont les principes, un peu flottants, ont besoin
 d'une direction, et qui oublient par exemple qu'on ne saurait user légitimement à son profit de procédés condamnés
 chez des adversaires.
 
-vous reconnaissez implicitement dans plusieurs passages de votre lettre le parfait accord — dont personne
+Or vous reconnaissez implicitement dans plusieurs passages de votre lettre le parfait accord — dont personne
 d'ailleurs ne pouvait douter — entre les protestataires et la
 majorité du Comité sur le fond même et le côté moral de
 l'affaire. C'est donc une simple question de méthode, de
@@ -3977,6 +4661,7 @@ qu'un vœu, provoqué sans doute par cet incident, a été for-
 sous cette forme générale est peut-être insuflisante pour
 rappeler aux pouvoirs publics l'existence d'une association
 destinée à signaler et réprouver tout attentat à la liberté
+individuelle.
 Puisque à propos du cas si spécial qui nous occupe, vous
 avez cru devoir embrasser l'histoire tout entière de la Ligue,
 vous me permettrez bien de jeter à mon tour un regard sur
@@ -3987,7 +4672,7 @@ La Ligue, dites-vous, lutte sans relâche « pour faire
 À Certes tous nous applaudirions de grand cœur à son ingérence dans une politique de réformes ayant pour objectif
 14 plus de justice, plus de liberté, Pouvons-nous vraiment
 dire que nous avons fait dans cet ordre d'idées tout ce que
-nous aurions pu.et faire? Je ne le pense pas. En dehors
+nous aurions pu.et dû faire? Je ne le pense pas. En dehors
 À de trois grandes questions à coup.sûr fort importantes,
 séparation des Églises et de l'Etat, arbitraire administratif
 . à l'égard des prostituées, pétition contre les conseils de
@@ -3997,7 +4682,7 @@ séparation des Églises et de l'Etat, arbitraire administratif
 Il y avait « des moralités » à tirer de l'affaire Dreyfus,
 1 j'entends des réformes d'une urgence évidente; je ne vois
 pas celles que la Ligue a fait présenter au Parlement. Sans
-doute il y a dans ce sens des initiatives particulières,
+doute il y a eu dans ce sens des initiatives particulières,
 À mais faute de l'appui qu'elles attendaient de l'AdministraF tion centrale, elles se sont découragées. Je ne vous citerai
 qu'un exemple, il est bien topique. Il s'agit de l'usage en
 : justice répressive de pièces non communiquées à la défense.
@@ -4079,6 +4764,7 @@ Pages libres, président de la section de Pont-
 le Président; commentaires.
 Nous avons donné le bon à tirer après corrections
 pour trois mille exemplaires de ce onzième cahier le
+Le gérant : CHARLES PÉGUY !
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
 Il est impossible de suivre honnêtement le mouvement littéraire, le mouvement d'art, le mouvement LE
@@ -4091,6 +4777,7 @@ il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième et de la quatrième :
 
 Pour savoir ce qui a paru dans les cinq premières
 séries des cahiers, 1900-1904, envoyer un mandat de;

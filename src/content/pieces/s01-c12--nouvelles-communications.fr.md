@@ -5,7 +5,7 @@ lang: fr
 title: Nouvelles communications
 author: charles-peguy
 isAvertissement: false
-wordCount: 16840
+wordCount: 15094
 ---
 Nous publions ces communications comme elles nous
 sont parvenues avant les vacances.
@@ -22,6 +22,8 @@ ici qui soit de taille. Ceux de nos camarades qui ont
 quelque instruction et quelque facilité de parole sont
 muselés par leur fonction. Il faut que nous dénichions
 à Paris un solide contradicteur. Pourriez-vous demander à quelqu'un du comité général.
+GusTAvE LEBLOND,
+Professeur d'histoire au Lycée d'ici.
 Nous recevons des communications de plus en plus nombreuses.
 Nous insérons toutes celles que nous pouvons. Nous n'attendons
 pas que nous puissions donner réponse. Il y aurait encombrement.
@@ -55,7 +57,7 @@ Vous avez déjà signalé, et c'est pour cela que je vous “1
 l'Aurore avaient insérée en faveur du panorama Marchand; mais il y a des faits beaucoup plus graves et
 qui vous révolteront sans doute autant que je l'aiété. ni.
 En voici un: a Petite République a l'habitude d'annoncer tout au long les peines encourues par les grévistes …
-arrêtés; elle s'est dispensée de le faire pour ceux de
+arrêtés; or elle s'est dispensée de le faire pour ceux de
 Chalon, bien que le total des peines distribuées ait dépassé vingt-sept mois de prison. Je lis dans les Temps
 Pozicr. — À Chalon-sur-Saône, les gendarmes chargeant
 brutalement la foule, un d'eux reçut une pierre. Immédias
@@ -67,7 +69,7 @@ SUR des fuyards: trois morts et de nombreux blessés.
 Ont comparu, la semaine dernière, dix des manifestants
 arrêtés au cours des désordres.
 Le premier des inculpés est Bonvois-Marinier, âgé de dix-
-PES huit ans, à Lille, sans domicile fixe, évadé de la colonie
+PES huit ans, né à Lille, sans domicile fixe, évadé de la colonie
 pénitentiaire de Boulogne en juillet 1898; il y était enfermé
 depuis 1896 pour vagabondage.
 Le procureur requiert une peine sévère.
@@ -84,7 +86,10 @@ Denis Gros, mêmes inculpations, et port d'armes prohi-
 de Marius Gros, mêmes inculpations, mêmes condamnätions.
 En à Caiïllet, violences et contravention, trois mois de prison,
 seize francs d'amende et cinq francs pour contravention.
-…_. d'amende, et cinq francs pour contravention.
+Bague, mêmes inculpations, deux mois, seize francs …_.
+d'amende, et cinq francs pour contravention.
+Merle, mêmes inculpations, condamné seulement à cinq
+francs d'amende.
 Matron, inculpé d'injures à la gendarmerie, dix jours de
 prison et cinq francs d'amende.
 EDR L'exagération de ces peines produit ici un effet déplo-
@@ -95,7 +100,7 @@ RES Note des Temps Nouveaux. ‘Re
 
 douzième et dernier cahier de la première série
 ! Et combien de faits semblables trouverait-on. Ne
-sont-ce pas de véritables procédés nationalistes, avec
+sont-ce pas là de véritables procédés nationalistes, avec
 cette circonstance aggravante que c'était au préjudice
 de leurs adversaires que l'Éclair et l'Écho de Paris Re.
 travestissaient les faits, tandis que c'est au préjudice SRb
@@ -106,6 +111,7 @@ abandonner à eux-mêmes ceux dont vous vous êtes.
 constitués les défenseurs, c'est, ce me semble, payerun
 peu cher l'entrée d'un socialiste au ministère. 2 2) APRES RER
 Salutations socialistes et de plus en plus révolution
+boulevard Émile Augier, Paris
 Un jour que votre ami Pierre Baudouin sera moins
 assommant que la dernière fois, récompensez-le en Lui ….
 ménageant un facile triomphe: demandez-lui qui
@@ -150,7 +156,7 @@ Au courant de la plume j'ai corrigé une faute d'ortho- #4
 corrigé les fautes de français, parce que dans les classes Que
 douzième et dernier cahier de la première série De
 de lettres je n'enseigne rien que les mathématiques. Je
-me suis demandé longtemps ce qui avait se passer 4]
+me suis demandé longtemps ce qui avait pu se passer 4]
 dans l'esprit du pauvre prolétaire intellectuel chargé
 de rédiger cette affiche. Ou bien il ne sait pas le français, car j'ai reçu au lycée une solide instruction litté- à
 
@@ -162,7 +168,8 @@ de sabotage, à rédiger en un vague polonais. Ou bien
 enfin, connaissant le français quand il s'intéresse à ce
 qu'il fait, il s'est laissé aller par ennui et découragement, par dégoût de la servitude et maladresse fade
 laisser passer toutes ces incorrections commerciales.
-Que s'il a voulu de lui-même corser son style, je le- te. »
+Que s'il a voulu de lui-même corser son style, je le- te.
+plains. »
 Remarquez bien que je n'en veux pas pour cela au
 livre ou à l'auteur du livre. Il se peut que ce Quo Vadis, “24
 annoncé aussi commercialement, men soit pas moins,
@@ -179,6 +186,8 @@ rait plutôt envie de ne pas aller voir ce qu'ily a dans 2"
 
 le livre.
 
+Latour À
+
 Mon cher Péguy je continue et je continuerai aussi
 longtemps que je le pourrai.
 Je lis dans Petite République du samedi 2 juin
@@ -190,6 +199,7 @@ que les superbes toiles du peintre Castellani qui constituent
 réalité, c'est également une œuvre d'un haut intérêt artis_ tique et le public ne se lasse pas de l'admirer.
 a lis dans Petite République du vendredi 8 juin
 Le … La société de cette attraction nous communique la note
+suivante :
 Le très retentissant et très légitime succès du Panorama
 - … dehors de l'enceinte de l'Exposition, des imitations de la
 » Saisissante reproduction des étapes de la mission Congo-Nil.
@@ -217,6 +227,7 @@ l'entrée gratuite à l'Exposition.
 Les sous-officiers non rengagés, les caporaux, brigadiers
 et soldats, qui demanderont à se rendre à Paris isolément
 et entièrement à leurs frais, pour visiter l'Exposition, pourront également obtenir les permissions nécessaires dans les Ex.
+conditions réglementaires.
 Je lis dans la Petite République du dimanche 10 juin
 Tous les jours, de neuf heures à onze heures du soir, sauf
 dimanche et jours fériés, les sous-officiers, caporaux et soldats des armées de terre et de mer, en uniforme, seront
@@ -231,6 +242,7 @@ Je m'étais imaginé que c'étaient les bourgeois qui
 avaient de ces élégantes. Je m'étais imaginé aussi que
 nous n'étions pas du monde qui s'amuse,mais du monde
 qui s'ennuie et qui s'impatiente en attendant la révolu
+- tion sociale.
 Je lis dans l'Aurore du dimanche juin:
 C'est un spectacle vraiment impressionnant et d'un réel er.
 caractère artistique que celui du Panorama Marchand, où
@@ -247,6 +259,7 @@ d'inévitables variations; znais au Panorama Marchand le
 nombre des visiteurs augmente régulièrement.
 
 Demain vendredi, jour select, le prix d'entrée est porté
+francs.
 Serions-nous devenus select?
 Je lis dans la Petite République du vendredi 22 juin
 Le nombre des entrées journalières à l'Exposition subit
@@ -254,6 +267,7 @@ d'inévitables variations, mais au Panorama Marchand, la
 grande attraction du Trocadéro, le nombre des visiteurs
 suit toujours une marche croissante. Il ne saurait en être
 autrement d'ailleurs étant donné le puissant intérêt du
+spectacle.
 Devant le succès toujours grandissant et à la demande
 d'un grand nombre de visiteurs, le Panorama Marchand
 adopte également à partir de demain un jour select, le vendredi, avec le prix d'entrée de 2 francs.
@@ -286,6 +300,7 @@ Mercier, pendant la journée de dimanche, a été de 6,793
 
 Quatorze mille guides ont été offerts aux visiteurs du}
 panorama représentant les célèbres caves de la maison 5 Se
+Mercier, à Épernay.
 
 Je croyais que nous ne combattions pas moins Pal.
 coolisme des riches que l'alcoolisme des pauvres. dedis
@@ -308,6 +323,7 @@ par le commissariat général. Chaque jour d'ailleurs, un
 public de plus en plus nombreux se presse devant les toiles
 de M. Castellani, le peintre de la mission Marchand.
 Je relis dans La Petite République du dimanche
+juillet
 La Compagnie des grands vins de Champagne est la plus
 importante de toute la région champenoise; située au
 centre même des vignobles, elle possède les caves les plus
@@ -320,9 +336,11 @@ cette curiosité naturelle; au Champ de Mars, au Pavillon
 4 - champagne admirer le magnifique « Panorama des caves
 de la maison Mercier, à Epernay ».
 je Je lis dans la Petite République du lendemain lundi
+juillet
 Le diorama de la Mission Marchand dit Fachoda ne se
 trouve pas dans l'intérieur de l'Exposition, mais au 16 de
 l'avenue de Suffren, tout à côté de la gare du Champ de.
+Mars.
 Res Ce qui explique l'immense succès qu'il remporte, c'est l'exacdouzième et dernier cahier de la première série
 titude absolue avec laquelle sont reproduites les scènes
 sauvages et les paysages des rives de l'Oubanghi et du
@@ -330,7 +348,7 @@ sauvages et les paysages des rives de l'Oubanghi et du
 
 Le succès de l'Exposition est toujours pour le Panorama
 à de Madagascar, si artistique et si fidèle pour le tapis roulant
-— le seul gratuit — qui y conduit et pour l'excellente et
+— le seul gratuit — qui y conduit et pour l'excellente et or
 ginale musique malgache qu'on y applaudit.
 J'attends quatre jours et je lis dans la Petite République du samedi 14 juillet: SITES
 Les visiteurs à l'Exposition, qui n'ont que quelques jours
@@ -359,6 +377,7 @@ See du moins on ne fait pas ou on ne laisse pas imprimer
 et: que c'est un roman social. Pourquoi pas de la sociologie? Toutes les tartufferies me dégoûtent. Au moins
 -. Vacher ne disait pas qu'il avait fait de la gynécologie.
 Je finis. Je lis dans la Petite République du jeudi
+juillet :
 FAN Au flot toujours montant des visiteurs au Diorama de
 NEER _Fachoda, 16, avenue de Suffren, on peut mesurer l'intérêt de
 cette attraction. Les dix immenses toiles qui racontent les
@@ -366,6 +385,7 @@ cette attraction. Les dix immenses toiles qui racontent les
 QE: des premiers plans nature qui imposent la parfaite illusion
 de la chose vécue.
 ne” Den ai oublié. Je ne suis pas infatigable.
+JEAN TERRIER
 Mon cher ami, tu sais ma profonde et déjà vieille ad-
 1 _miration pour Jaurès, dont les beaux articles m'ont ou- ni
 “RES vert autrefois à la vie socialiste, à la vie. Plus que perPA sonne j'ai applaudi à sa belle campagne dans l'affaire.
@@ -396,23 +416,26 @@ Pour cela il est bon de ne compter pas trop sur l'action
 gouvernementale ou plutôt il faut toujours s'en défier.
 Marchons parallèlement, et non à la remorque du minis
 tère. Soyons une force organisée, avec laquelle tous les
+ministères auront à compter.
 Je déteste l'étroitesse d'esprit des guesdistes, Mais
 je suis bien forcé de reconnaître que leur sectarisme
 du bon; il préserve jusqu'à un certain point le parti des ÂGE.
 fée compromissions bourgeoises, il maintient l'esprit LÉVO SE
+lutionnaire.
 Mais nous causerons de tout cela jeudi prochain, rue 7 Cyt
 des Fossés-Saint-Jacques. VER me
 
 Un républicain bourgeois d'Orléans, intelligent et
 à très conscient, ancien notaire, M. André Thouvet, nous
 écrit une longue lettre. Nous la reproduisons parce que
-sans doute elle nous servira de base quand nous répon-
+sans doute elle nous servira de base quand nous répondrons aux principaux arguments bourgeois
 Monsieur et cher concitoyen,
-J'ai vos cahiers avec intérêt, sans croire en aucune
+J'ai lu vos cahiers avec intérêt, sans croire en aucune
 façon à leur action sur le public.
 Le milieu où nous vivons est ainsi bâti que je ne
 vois pas du tout le ou les moyens de relever — selon
 les vues arrêtées et raisonnées d'un programme satisfaisant — les destinées le sort des prolétaires, à bref
+délai.
 Certes il est équitable qu'on y arrive, mais j'estime
 que les obstacles viennent bien plus des intéressés que
 ne de la classe dite bourgeoise, — classe qui n'existe pas
@@ -421,6 +444,8 @@ ne Il n'y a pas de lutte de classes, mais d'appétits.
 Et je trouve cette lutte d'appétits, si prosaïque qu'en
 soit l'image, absolument naturelle, légitime et nécesPa saire, en principe. De telle façon que je ne comprends
 pas pourquoi on parle plutôt de lutte de classes que de
+luttes d'appétits.
+Le Il n'y a point de classes, il n'y a que des appétits,
 a les uns satisfaits, les autres non.
 : Il n'y a point de classes, car je défie bien que l'on
 montre une ligne de démarcation.
@@ -502,15 +527,18 @@ douzième et dernier cahier de la première série
 de consommation, de secours et de retraites, les
 prolétaires accompliront le progrès en montant lentement mais sûrement à la possession du capital réel, #2
 le seul qui compte, et en se formant à leur nouveau
+rôle.
 Hors de là, il n'y a que trouble, division, confusion.
 Il vous est loisible de croire que le fonctionnement des
 institutions collectives dont je parle mènera l'humanité
+au socialisme collectiviste.
 En vérité je n'y trouverais pas à redire, je n'y crois
 pas, voilà tout; et c'est pourquoi j'ai la conviction que
 tous les moyens violents et rapides aboutiront à un
 échec en réaction, de façon à reculer les améliorations ne.
 que l'on peut déjà opérer — si l'ouvrier le veut.
 Une préparation est nécessaire, quelle que soit la fin
+dernière.
 Le mécanisme des sociétés de toute sorte sera aux
 - mains du prolétariat la meilleure des préparations.
 
@@ -531,9 +559,10 @@ solides et durables, nous serions déjà loin depuis trente À
 Et qu'avons-nous fait? moins que rien. Nous nous Fc:
 
 somme affaiblis et divisés, nous avons groupé nos
+adversaires.
 Le socialisme est un grand mal présent.
 souhaite, mais un parti socialiste, non.
-En 1848 le socialisme jeta les libéraux dans la réacA tion. Nous en sommes encore aujourd'hui et ce qui
+En 1848 le socialisme jeta les libéraux dans la réacA tion. Nous en sommes là encore aujourd'hui et ce qui
 nous attend c'est une république réactionnaire et cléri__ cale avec César.
 à en [Len serait tout autrement si le parti ouvrier, légitimement et légalement uni, fort de sa vraie force qui est
 le nombre, se contentait-de s'organiser pacifiquement
@@ -548,7 +577,7 @@ de systèmes de la vie sociale.
 Pourquoi venons-nous au monde non pas seulement
 msi différents, mais frappés de tant d'inégalités?
 Le problème est redoutable, il est effrayant et nous
-Le ôte tout moyen d'envisager clairement l'avenir de l'hu-
+Le ôte tout moyen d'envisager clairement l'avenir de l'humanité.
 Nous devons nous borner à travailler pour le progrès
 réel, scientifique et certain, nos descendants verront
 peut-être mieux que nous.
@@ -567,6 +596,8 @@ L'humanité sera toujours perfectible, elle ne sera
 jamais parfaite.
 
 Votre tout dévoué concitoyen,
+
+ancien notaire Su
 
 Bourgues-les-Eaux, dimanche 19 août 1900
 
@@ -591,6 +622,7 @@ ses exploits. Et j'en conclus que l'idée a fait peu de
 chemin, car elle s'est heurtée dès ses premiers pas à un
 terrible obstacle: c'est l'horrible amoncellement de ran-
 ‘cunes, de haines, d'amours-propres, d'intérêts person_ nels, de petitesses et de bêtises qu'on nomme la politi-
+si Mon cher ami,
 'Tn trouveras ci-inclus un mandat de cinq francs, qui,
 ai peur, ne pourra l'être payé qu'à la Poste centrale.
 te demanderas pourguoi je n'envoie pas huit francs.
@@ -618,6 +650,8 @@ ger — j'ai entendu cette expression un peu forte. Les
 Anglais ont le triomphe féroce. Et puis j'assiste à la
 fab ation des journaux: faussetés, faussetés, et à 12 À
 
+AAA AMOR RCE de:
+
 dousième et dernier cahier de la première série
 ‘Paris le public avale les dépêches anglaises — toutes à
 la gloire de l'Angleterre; naturellement on supprime les
@@ -625,7 +659,7 @@ autres. Si tu vivais un peu comme j'ai fait en Allemagne
 et surtout en Angleterre, je crois que tu finirais par
 devenir nationaliste. Plus je connais l'étranger, plus je
 trouve que les Français ne s'estiment pas ce qu'ils
-valent. Je t'expliquerai quand je te verrai; j'ai peur
+valent. Je t'expliquerai ça quand je te verrai; j'ai peur
 de ne pas pouvoir obtenir cette année le moindre congé,!
 à cause des affaires de Chine qui nous donnent beaucoup de travail. Je tiens à te dire que les cahiers mem
 pêchent de m'endormir dans l'abrutissement d'une vie
@@ -645,12 +679,13 @@ six mois que Mirbeau a commencé dans La reoue — à
 blanche à publier son immonde Journal d'une Femme
 de chambre, et tu was pas encore publié que C'était
 immonde. Jamais tu ne me feras croire que c'est parce 'ÉURR
-que tu n'as pas le temps. Seulement tu fais comme
+que tu n'as pas eu le temps. Seulement tu fais comme
 tout le monde. Les bons camarades avant tout. Tu tes
 
 aittardé à Lafargue. C'était moins comprometitant.
-Lafargue n'a pourtant pas tort de s'élever violemk ment contre les intellectuels qui se font des rentes en
+Lafargue n'a pourtant pas eu tort de s'élever violemk ment contre les intellectuels qui se font des rentes en
 vendant des cochonneries aux bourgeois. Si j'avais été
+là, aux Sociétés savantes, j'aurais vivement applaudi
 Lafargue à ce passage. Quand je suis devenu dreyfusard, après de longs entretiens avec toi et de très
 longues hésitations intérieures, je croyais vraiment que
 tu étais sérieux. Je m'imaginais que nous renoncions
@@ -679,6 +714,7 @@ mépriser tous ces journaleux qui ont réussi à être encore
 un peu plus dégoûtants que lui, par camaraderie et
 platitude professionnelle. On ne sait pas si vous êtes
 plus lâches que tartuffes ou plus tartuffes que lâches.
+Continuez. Serviteur.
 Thermes les Bourgues, samedi 5 mai 1900
 Je te dirai pour mémoire que je suis fort occupé. Je
 fais deux cours populaires, le soir, à un auditoire
@@ -693,9 +729,9 @@ Thermes les Bourgues, vendredi 25 mai 1900
 Je retrouve cette lettre, que je croyais partie. L'ordre
 n'a jamais été mon fort. — J'aurais beaucoup à y. kC:
 ajouter, mais le temps presse. Depuis un mois notre
-U. P. a pris forme. Elle se fonder sous le titre de: “4
+U. P. a pris forme. Elle va se fonder sous le titre de: “4
 Cercle laïque. Je crois que d'ici quinze jours ou trois
-semaines ce sera chose faite. J'ai une centaine de.
+semaines ce sera chose faite. J'ai vu une centaine de.
 bourgeois pour obtenir leur appui et leur argent. Par-. »
 tout on n'a fait bon accueil. — Nous cherchons en ce à
 moment un local. Nos statuts sont ceux de la circulaire
@@ -714,13 +750,15 @@ Cercle Edgar Quinet, 14, rue de la République, Bourgues.
 Très cordialement à toi
 Saint Pierre la Tourbe
 Lundi de Pâques 16 avril 1900
+‘Mon pauvre ami
 Je ne puis m'empêcher de te conter une histoire
 bien pénible qui vient de nvarriver. Nous avons fondé
 ici une espèce d''Université populaire, la Tourbière.
 Nous recevons quelquefois le soir et toujours le dimanche les hommes, les femmes et les enfants qui
 veulent bien venir. Nous faisons des lectures en com-
 (1) Ce billet portait en haut à gauche un admirable cachet bleu
-ovale: Cercle Edgar Quinet. — Université populaire de Bourgues. —
+ovale: Cercle Edgar Quinet. — Université populaire de Bourgues.
+Secrétariat. —
 
 douzième et dernier cahier de la première série
 mun. J'ai même appris à lire tout haut pour un public.
@@ -732,15 +770,16 @@ enseigner, je m'enseigne. Nous enseignons tout. Je me
 suis chargé de l'histoire et des sciences naturelles. Mon
 collègue d'allemand fait la géographie et la morale. Mon
 collègue M. Thomas, le dévoué professeur de gymnastique, enseigne avec moi les excursions botaniques. IL
-enseigne l'excursion, moi la botanique, le reste à Pave-
+enseigne l'excursion, moi la botanique, le reste à Pavenant.
 Nous nous sommes abonnés à toutes les revues avan- a
 cées. Hier jour de Pâques il y avait bibliothèque le y
 matin et grande excursion l'après-midi. Quand il y a »
 bibliothèque il y a permanence. Mon collègue d'anglais
 était de service. Mais par habitude j'allai voir. M. Tho- “44
-mas était aussi. Nous avions quinze lecteurs, ce qui
+mas était là aussi. Nous avions quinze lecteurs, ce qui
 est considérable. Il devait y avoir douze excursionnistes
 le tantôt, douze baladeurs, comme dit familièrement
+Thomas.
 Trois de nos lecteurs, deux gamins et une gamine, TU
 âgés de quinze, dix-huit et seize ans, lisaient en un. me
 coin de la table un peu longue. Ils continuaient leur lee
@@ -752,7 +791,7 @@ de La revue blanche.
 Il faut te dire que depuis trois mois que la revue
 blanche publie les saletés de Mirbeau, je suis de quinzaine en quinzaine envahi d'une rage intérieure qui AS )
 
-» croissait et me mangeait. Je suis rageur. Je suis
+» croissait et me mangeait. Je suis né rageur. Je suis
 devenu rageur. Je suis rageur. Si j'avais un mètre
 sta et les muscles que j'ai toujours!
 vainement souhaïtés, je ragerais moins. Mais je n'ai,
@@ -762,7 +801,7 @@ autoritaire. Donc je rage perpétuellement. Et depuis
 trois mois je rage perpétuellement contre Mirbeau.
 À Je me méfiais du coup. Nos trois élèves étaient atta-
 …_._ blés au Journal d'une Femme de chambre. Tu ne peux
-pas savoir quel effet m'a fait, quand j'ai que les
+pas savoir quel effet ça m'a fait, quand j'ai vu que les
 saletés de ce marchanc de littérature compromettaient
 des années entières de travail, de soins, de patience, “4
 me.. d'enseignement. C'est comme si au bateau-lavoir un
@@ -772,10 +811,10 @@ linge blanc péniblement rincé. J'avais des nausées de
 colère. Je leur enlevai brutalement le livre des mains.
 a lsme regardèrent vagues, parce qu'ils ne savaient pas
 
-Mr) que j'étais rageur. Pourquoi lisez-vous? — Parce que
+Mr) que j'étais rageur. Pourquoi lisez-vous? ça — Parce que
 ebnnnissez pas M. Mirbeau. — Si monsieur. Même qu'il
 ne est avec nous, puisqu'il est venu l'année dernière à la
-Tourbe-la-Grande avec le citoyen Pressensé faire une 1 VAN
+1e Tourbe-la-Grande avec le citoyen Pressensé faire une 1 VAN
 
 Qui conférence pour Dreyfus. — Vous mentez. M. Mirbeau
 
@@ -792,6 +831,7 @@ s'étant pas imaginé qu'un professeur se mît en colère.
 Il y eut un froid. Les ouvriers ne comprenaient pas très
 
 Ne bien. Mon collèguc d'anglais et M. Thomas vinrent,
+à RES
 
 douzième et dernier cahier de la première série
 s'approchèrent. M. Thomas voulut d'abord sauver la
@@ -826,11 +866,12 @@ monsieur Boisdenier, qui êtes un homme patient, vousmême vous auriez foutu la 
 M. Boisdenier ne répondait pas. — Tout de même,
 continua M. Thomas, vous n'allez pas vous faire malheureux pour toutes ces saletés. Allez déjeuner et venez
 tous les deux avec nous. Vous traiterez la question en
+marchant.
 Le tantôt M. Thomas ne nous laissa pas un instant de
 à. répit. Marche et contre-marche. Botanique et marche.
 - En rentrant le soir il nous dit d'un air innocent: Eh
 bien! et cette question? — Nous n'avons pas seulement
-Ne le temps de souffler. — C'est là, répondit-il, ce que
+Ne eu le temps de souffler. — C'est là, répondit-il, ce que
 Pas je nomme traiter les questions en marchant, c'est-à-dire
 par la marche. Nos anis n'y ont pas pensé plus que
 vous. Vous verrez que c'est la seule manière de traiter
@@ -853,7 +894,7 @@ ne È sur les passages interdits une épaisse et noire tar-
 douzième et dernier cahier de la première série
 qu'à la première occasion sérieuse mon premier
 mouvement, un mouvement profond, irrésistible, est.
-d'envoyer barboter le livre au fond de cheminée
+d'envoyer barboter le livre au fond de là cheminée
 accompagné de mes invectives. Comment sommes-nous
 faits? Je suis profondément, invinciblement décidé
 n'accepter pas que nos élèves lisent les ignominies de
@@ -878,11 +919,13 @@ monde répète partout. Je n'ai aucun goût pour les scènes
 et c'est en définitive une opération désagréable que de
 libérer sa conscience, comme on disait naguère. Enfin me
 je ne t'en veux pas trop. C'est le métier qui déteint.
+sur toi.
 L'abondance de ces communications nous force à en pres et.
 remettre la suite à un prochain cahier, Lau 4: (1
 
 ù Nous publions cette réponse comme elle était préte
 partir au commencement des vacances.
+Mon cher Lantier,
 
 Il est facile à toi de me raïller agréablement sur ce que
 je n'ai pas encore donné mon histoire projetée de la décomposition du dreyfusisme en France. Mais nous avons
@@ -904,7 +947,7 @@ plus. Le Congrès national des Organisations socidlistes françaises avait renon
 
 amis et connaissances, on à renoncé, on renonce, on
 
-renoncer. Notre camarade François Daveillans, —
+va renoncer. Notre camarade François Daveillans, —
 douzième et dernier cahier de la première série
 un collègue et même un successeur à moi, puisqu'il
 est devenu quinzenier à la revue blanche, — qui avaït
@@ -914,7 +957,7 @@ il renonçait. Notre ami le germaniste est venu me voir
 tout exprès pour me faire des remontrances et pour
 m'enseigner que l'on doit d'abord avoir la puissance.
 Nous pensions naguère que l'on doit d'abord tenir la
-vérité. Enfin j'ai causer quelques minutes avec un de
+vérité. Enfin j'ai pu causer quelques minutes avec un de
 nos meilleurs professeurs de philosophie et il ne m'a
 pas caché que nous devons de plus en plus abandonner
 aux nécessités de l'action, à la véritable solidarité les
@@ -944,7 +987,8 @@ Ajournée de semaine en semaine, la requête vint enfin
 le samedi 35 juillet dernier. (1) La séance du vénérable
 
 Comité s'annonçait comme une séance orageuse.
-11 yavait beaucoup de ministériels et beaucoup d'antiministériels. Mais il y avait peu de véritables socia-
+ne SRE CRT
+11 yavait là beaucoup de ministériels et beaucoup d'antiministériels. Mais il y avait peu de véritables socia-
 
 Listes et de véritables révolutionnaires. Il yavait des
 délégués titulaires et des délégués suppléants. Les guesdistes étaient tous venus, suppléants ou titulaires,
@@ -986,6 +1030,7 @@ douzième et dernier cahier de la première série
 ment aux moyens de consolider encore cette unité socialiste qui lui apparaissait fortement instituée.
 La prudence la plus élémentairé m'interdisait de laisser voir dans les parages de l'auguste Assemblée les
 traits importuns d'un visage défavorable et défavorisé.
+Je ne puis donc te donner du siège et du voisinage la
 description que tu attendais à bon droit. Je ne sais rien
 de cette rue Portefoin, sinon ce que ta sagacité a en
 deviner: qu'elle a un de ces vieux noms français qui …
@@ -993,7 +1038,7 @@ nous réjouissent au plus profond. Je vois sur mon plan
 de Paris que joignant la rue des Archives à la rue du
 Temple — encore un vieux nom bien français — elle est
 située presque en plein cœur du vieux Paris que nous
-aimons. est venue résider l'encéphale du Parti.:
+aimons. Là est venue résider l'encéphale du Parti.: Là nu
 s'exerce le commandement intercongressionnel. On se
 réunissait d'abord au 17, siège que le Comité général
 avait hérité de son antécédent le Comité d'entente.
@@ -1036,15 +1081,16 @@ des délégués présents avait décidé que la' requête vien-
 efet les guesdistes voyaient dans la querelle sémitique
 une bonne occasion d'embêter Jaurès. Les blanquistes ARTE
 faisaient la même chose que les guesdistes. Les allema- ete
-nistés étaient heureux d'affirmer tout ce que leur dreypis fusisme avait de profondément révolutionnaire. Les me
+nistés étaient heureux d'affirmer tout ce que leur dreypis fusisme avait eu de profondément révolutionnaire. Les me
 _broussistes n'étaient pas fâchés de prononcer ce que
-leur dreyfusisme avait de fructueusement républicain.
+leur dreyfusisme avait eu de fructueusement républicain.
 H'Le tiers des indépendants, radicaux assez peu socialis DRE
 tes, avant tout ne voulaient pas déplaire aux guesdistes,
 
 douzième et dernier cahier de la première série
 puisqu'ils étaient leurs ennemis. Les indépendants révolutionnaires sympathisaient aux allemanistes. Sur tout
 on avait un commun désir d'en venir aux mains une
+bonne fois.
 Jaurès parla longtemps. Jamais il ne fut plus beau.
 se donnait tout entier, comme s'il eût parlé devant les
 quinze mille hommes d'une immense assemblée révolutionnaire. Évidemment il ignorait l'assistance. Il parla
@@ -1057,7 +1103,7 @@ gravité de ce refrain: les Juifs sont des hommes comme.
 nous. L'orateur haletant touchait au seuil de sa péroraison quand le citoyen Ebers, animé d'une négligence: à
 mauvaise, laissa tomber, de cette voix grinçante et
 graisseuse de Montmartre que vous ne connaissez pas,
-vous qui n'avez pas le bonheur d'assister au pre
+vous qui n'avez pas eu le bonheur d'assister au pre
 mier Congrès général des Organisations socialistes
 françaises, le citoyen Ebers laissa tomber au seuil de
 ladmirable péroraison ces paroles non ailées: Allons,
@@ -1087,9 +1133,11 @@ citoyens qui se soient imaginé témérairement que nous
 
 — Il continua ainsi, mais négligea de donner sa première péroraison. Il sentait, et on sentait que cela était
 
+devenu impossible.
+
 Après le citoyen Jaurès le citoyen François Desmarais,
 
-à demanda la parole. Ce jeune citoyen, en Beauce et
+à demanda la parole. Ce jeune citoyen, né en Beauce et
 
 nommé dans le civil James Hendaye, est un précieux
 
@@ -1113,7 +1161,7 @@ bien réussir à faire des effets de tribune. Le malheur est
 
 qu'il est barré par une sauvage timidité naturelle. Alors
 
-“4 il a l'idée ingénieuse de s'exercer dans les séances
+“4 il a eu l'idée ingénieuse de s'exercer dans les séances
 
 du Comité général. Si favorable que soit le public des
 . réunions, il vient toujours un moment où le bafouillage
@@ -1152,6 +1200,7 @@ au Parti Ouvrier Français, que de traiter Jaurès comme
 un petit garçon qui revient de l'école. RARE #3) À
 Allemane écœuré ne disait rien. Albert Richard son
 geait romantiquement aux moyens de réaliser l'union
+socialiste.
 Après le citoyen François Desmarais, plusieurs délés 4: si
 gués parlèrent sur lutte de classe. Minuit était passé,
 la fatigue allait commencer quand le citoyer Édouard si 5"
@@ -1185,6 +1234,7 @@ avait pensé à présenter à l'approbation du Comité ES
 général cette motion:
 Considérant que déjà dans la barbarie bourgeoise le
 socialisme a charge de l'humanité; UNS:
+AVE au PUR UNE PAT
 douzième et dernier cahier de la première série
 Considérant que tous les Juifs sont des hommes en
 attendant que tous les Juifs soient des citoyens
@@ -1197,7 +1247,7 @@ d'abord présenter à l'approbation du Comité général.
 Mais pendant que Vaillant parlait, Jaurès eut limpression que l'interruption de Ebers avait lézardé samotion.
 Beaucoup de raisons d'ailleurs militaient, comme on
 dit, pour que Jaurès ne présentât pas la motion qu'il
-avait inconsidérément l'intention de présenter. La
+avait eu inconsidérément l'intention de présenter. La
 première de ces raisons était que Jaurès n'ignorait pas
 que sa motion serait mise en minorité, parce qu'elle
 
@@ -1245,7 +1295,7 @@ Le citoyen Vaillant inépuisable expliquait rapidement que le Parti n'avait à s
 qui étaient du Parti, et que tout le reste est contraire
 à la lutte de la classe ouvrière contre la classe capiDe taliste.
 
-il faut que je te dise qu'il y a deux Juifs qui font
+Or il faut que je te dise qu'il y a deux Juifs qui font
 partie du Comité général et que tous les deux assisfe. taient à la séance. L'un est un brave garçon, nullement
 
 douzième et dernier cahier de la première série
@@ -1332,9 +1382,12 @@ escamotage qu'il sentait venir. Il avait une indignation
 comparable à celle que nous lui avons connue à la fin (4
 du Congrès national, avant-dernière séance, quand il
 vit bien que l'on s'arrangerait d'un commun accord
-pour ne pas revenir sur l'affaire Dreyfus. Comme quelqu'un qui veut en finir, le vieux Longuet demanda la
+pour ne pas revenir sur l'affaire Dreyfus. Comme quelqu'un qui veut en finir, le vieux Longuet demanda la pu
 
-— Je dépose la motion suivante, vous savez bien
+parole : : Me. —
+
+Je dépose la motion suivante, vous savez bien
+pourquoi :
 
 avait oublié de rédiger sa motion sur un morceau À
 
@@ -1344,6 +1397,7 @@ fut-elle plus violente et plus incohérente qu'ilnevoulait:
 
 Considérant que tous les citoyens qui ne marchent
 pas délibérément contre l'antisémitisme font le jeu de la
+réaction; !
 le Comité Général décide que nous devons marcher
 résolument contre l'antisémitisme. RÉUMEST
 À Je laisse dans cette réponse la phrase comme elle était faite
@@ -1359,7 +1413,7 @@ ne pouvait pas voter contre: on aurait ainsi donné
 supposer qu'il y avait dans le Comité général des gens
 qui n'étaient pas décidés à marcher résolument contre
 .. … l'antisémitisme et la réaction. Mais on ne pouvait pas
-Le voter pour, parce qu'on aurait l'air d'emboîter le pas
+Le voter pour, parce qu'on aurait eu l'air d'emboîter le pas
 au citoyen Longuet et parce que cette formule: tous
 les citoyens qui ne marchent pas délibérément contre
 l'antisémitisme s'appliquait visiblement aux signataires
@@ -1389,15 +1443,17 @@ sultée, que telle motion qui nous serait présentée.
 
 La motion Dumanoir ne se fit pas attendre, car on
 
-l'avait rédigée à plusieurs pendant que Viviani com-
+l'avait rédigée à plusieurs pendant que Viviani commençait à parler. —
 
-— Je demande la parole, dit ce jeune citoyen au milieu
+Je demande la parole, dit ce jeune citoyen au milieu
 
 d'un brouhaha favorable.
 — J'ai l'honneur de soumettre au Comité général 4 à
 
 cette motion pour laquelle je demande la priorité.:
 — Vous l'avez de droit, dit un peu inconsidérément
+
+Viviani.
 
 Dès lors l'exécution fut rapide.
 
@@ -1436,7 +1492,7 @@ décide qu'il sera donné aide et protection à tout Juif qui
 sera du Parti;
 —. c'est-à-dire qui, — c'est-à-dire qui —
 Maiïsil s'arrêta, pensant, non sans raison, qu'il en
-57 avait assez pour commencer.
+57 avait assez lu pour commencer.
 En vain le citoyen Longuet, par un dernier effort,
 demanda-t-il qu'on votât par division sur chacun des
 considérants et sur le dispositif. On lui refusa bruyam-
@@ -1451,6 +1507,7 @@ _. quisera du Parti;
 A. Mais que le Parti sera forcé de négliger les Juifs qui
 . ne sont pas du Parti.
 Tee Une seconde rumeur favorable courut. La phrase fut
+votée. On se hâtait.
 douzième et dernier cahier de la première série
 — N'oublions pas, dit le citoyen Desmarais, que nous
 devons bien expliquer qui est du Parti, pour qu'il n'y
@@ -1468,17 +1525,19 @@ Entente et action internationales des travailleurs: organisation politique et é
 la conquête du pouvoir et la socialisation des moyens de
 production et d'échange, c'est-à-dire la transformation
 de la société capitaliste en une société collectiviste où
-— Je propose, dit le citoyen Nivet, que le Comité général remplace les mots fera une adhésion explicite par
+communiste. —
+Je propose, dit le citoyen Nivet, que le Comité général remplace les mots fera une adhésion explicite par
 les mots aura fait une adhésion explicite. Il ne s'agit
 pas que les Juifs ne donnent leur adhésion qu'au moment
 même où ils seront en danger.
 — semble que cette observation est fort judicieuse, dit le citoyen Dumanoir.
+— Adopté. —
 
-— Mais comment saurons-nous, dit le citoyen IsamEn … bert, comment saurons-nous que tel ou tel Juif aura
+Mais comment saurons-nous, dit le citoyen IsamEn … bert, comment saurons-nous que tel ou tel Juif aura
 fait ou n'aura pas fait l'adhésion explicite? Et comput. ment distinguerons-nous l'explicite et l'implicite?
 —Ilme paraît indispensable que chaque Juif signe
 une attestation ainsi conçue
-Se Je, soussigné,.… Jules Simon Weill,….. à Paris le
+Se Je, soussigné,.… Jules Simon Weill,….. né à Paris le
 à. du Temple, déclare que je fais une adhésion explicite
 +. au programme commun à toutes les fractions du Parti
 Entente et action internationales des travailleurs;
@@ -1490,10 +1549,12 @@ pouvoiret la socialisation des moyens de production et
 d'échange, c'est-à-dire la transformation de la société
 ne É capitaliste en une société collectiviste ou communiste.
 si. En foi de quoi j'ai signé le présent procès-verbal.
-— Je demande, répéta le citoyen Nivet, je demande
+Jules Simon Weill —
+Je demande, répéta le citoyen Nivet, je demande
 quel'on mette la date sur ces attestations et qu'il soit
 bien entendu qu'elles ne seront valables que six mois,
 après que le bénéficiaire les aura signées. Il y aurait
+trop d'attestations soudaines.
 
 dousième et dernier cahier. de la première série
 — Parfaitement, répondit le citoyen Dumanoir. Fait
@@ -1502,11 +1563,12 @@ La délibération commune était devenue un dialogue
 accommodant de plusieurs citoyens.
 — Ilne me semble pas, recommencça le citoyen Desmarais, que ceite attestation puisse avoir quelque valeur
 si elle d'esi pas contresignée par quelqu'un qui nous
-— Parfaitement, répondit le citoyen Dumanoir. Nous
+présente quelque garantie. —
+Parfaitement, répondit le citoyen Dumanoir. Nous
 aurons ou plutôt nous exigerons que deux signatures,
 que les signatures de deux socialistes notoires et
-notables nous garantissent la signature du bénéfi-
-— Il ne me semble pas, recommença le citoyen
+notables nous garantissent la signature du bénéficiaire. —
+Il ne me semble pas, recommença le citoyen
 Desmarais, que cette attestation puisse avoir la valeur
 que nous lui accordons si elle n'est pas officielle,
 — Parfaitement, répondit le citoyen Dumanoir, par- Le
@@ -1515,7 +1577,8 @@ la signature d'un membre du Comité général.
 — Si cette attestation nous est garantie par la signature d'un membre du Comité général, nous avons le
 droit et le devoir d'exiger qu'elle soit plus explicite et =.
 que l'autorité de ce Comité général y soit formellement
-— Parfaitement. Après les mots: collectiviste ou (4
+reconnue. —
+Parfaitement. Après les mots: collectiviste ou (4
 communiste, nous ajoutons cette phrase: Autorité souveraine incontestée du Comité général institué par les
 Congrès, avec pouvoir d'appel au prochain Congrès
 tous les ans pendant plusieurs jours.
@@ -1535,6 +1598,7 @@ demandes que nous aurons examinées en premier.
 _. — Alors, dit Desmarais, je demande que l'appel soit
 suspensif, c'est-à-dire que pendant tout le temps de
 Vinstance le Juif bénéficiaire n'ait pas le bout de
+— Parfaitement, répondit Dumanoir.
 A — Il serait préférable que cette attestation fût scellée
 si dun sceau officiel. Mais nous n'avons aucun sceau off-
 … — C'est vrai, dirent les assistants, effarés à la pensée
@@ -1563,13 +1627,15 @@ obtenu l'attestation? ina a
 dit froidement le citoyen Jacob Isaac. per
 — Bien. Les deux citoyens qui nous garantiront Ne
 signature du citoyen bénéficiaire?
-— Les citoyens témoins, bien. Le citoyen membre du
+1e — Les citoyens témoins ? —
+Les citoyens témoins, bien. Le citoyen membre du
 Comité général... n'ATR du.
 — Nous pouvons encore les nommer les citoyens parrains, dit froidement le citoyen Jacob Isaac. Han
 Il faut que je te dise que le citoyen Jacob Isaac avait
 conçu l'ingénieux dessein d'emmener, comme on dit, lei:
 citoyen Dumanoir. Et le citoyen Dumanoir, ner; Du
 réussite, écoutant sa propre parole, hâté de la hâte en-
+marchait infatigable.
 Pol — Les citoyens parrains, bien. Le citoyen membre du
 te — Quand il y aura une citoyenne, recommençafroi- 4 FAX
 dement le citoyen Jacob Isaac, nous aurons le citoyen
@@ -1577,7 +1643,8 @@ dement le citoyen Jacob Isaac, nous aurons le citoyen
 à — La citoyenne marraine. Entendu. Le citoyen membre du Comité général...
 — Il vaut mieux que ce soit toujours le même membre
 du Comité général qui soit préposé à la signature des,
-— Bien entendu. Comment nommerons-nous le citoyen membre du Comité général qui sera préposé
+attestations. —
+Bien entendu. Comment nommerons-nous le citoyen membre du Comité général qui sera préposé
 signature des attestations.
 à — Nous le nommons évidemment le citoyen garde
 des sceaux, dit Jacob Isaac.
@@ -1594,6 +1661,7 @@ Nous avons besoin d'un seul mot qui remplace profession de foi.
 — Confession, dit posément le citoyen Jacob Isaac.
 Nous nommons l'acte un billet de confession.
 « 1 Dumanoir soudain pâlit de colère. Il venait de s'aperA cevoir que tous les mots adoptés à l'instigation de
+Jacob Isaac, bénéficiaires, témoins, parrain, marraine,
 Ne g'arde des sceaux étaient des mots éminement bourdouzième et dernier cahier de la première série
 geois et cléricaux. Profondément humilié d'avoir marché, il dit vivement, balbutiant un peu:
 — Nous renvoyons à une séance ultérieure le choix +05
@@ -1647,11 +1715,13 @@ qu'un honorable militant, précieux au Parti, et dont la
 (Se perte serait irréparable, risque de se faire casser les
 reins pour subvenir à ce Juif. Ainsi vous penserez avec
 - moi que dans la motion que nous avons votée, après la
+phrase
 Autorité souveraine incontesiée du Comité général
 institué par les Congrès, avec pouvoir d'appel au proFA chain Congrès tous les ans pendant plusieurs jours;
 nous devons ajouter
 14 sous réserve que l'intervention exercée en faveur du
 bénéficiaire sera conforme aux intérêts du Parti
+socialiste,
 DE — Je vous laisse, messieurs, je vous laisse. Mais vous
 avez négligé de considérer que la fabrication de ces
 … billets nous reviendrait un bon prix et que nous avons
@@ -1669,7 +1739,8 @@ Juifs ce qui nous aura coûté à fabriquer.
 Il faut que je te dise ici que ce M. Loyal, connu
 comme antisémite, avait reçu et recevait quelque
 argent des grands Juifs, ce qui l'encourageait à leuren.
-— Nous ne pouvons pas donner à ces Juifs ce qui
+demander davantage. —
+Nous ne pouvons pas donner à ces Juifs ce qui
 nous aura coûté à fabriquer. Nous sommes des commerçants comme eux. Ils doivent nous payer au moins le
 prix de revient, où je compte les frais généraux. Ils
 doivent enfin nous payer l'efficacité de la protection
@@ -1685,6 +1756,7 @@ en nous envoyant des documents et renseignements.
 Nous prions ceux de nos abonnés qui nous envoient des noms et adresses de vouloir bien prévenir
 eux-mêmes les personnes à qui, sur leur indication,
 nous envoyons les cahiers. Rien ne vaut la propagande
+présentation personnelle.
 Nous prions ceux de nos abonnés qui nous envoient des documents et des renseignements de vouloir
 bien écrire très lisiblement et d'un seul côté de la page.
 Quand leurs études sont d'ensemble et un peu longues,
@@ -1692,18 +1764,28 @@ les rédiger. Mais toutes les fois qu'ils nous
 en voi ent des renseignements pour ainsi dire instantanés,
 mieux: vaut nous écrire privément et laisser au citoyen
 4 eur le soin d'exercer son métier..
+
+Nos cahiers ne sont pas mis séparément dans le commerce, nous ne les vendons qu'à nos abonnés.
+
 La rédaction et l'administration des cahiers sont trans_ Jérés 1 6, rue de la Sorbonne, au second.
 André Bourgeois. administrateur des cahiers,
 recevra pour l'administration tous les jours de la
 mar le dimanche excepté, — le matin de dix
+onze heures.
 M. Charles Péguy, gérant des cahiers, recevra pour
 la rédaction
 ( Eine le jeudi soir de deux heures à sept heures et de
+huit heures à dix heures,
 Le vendredi matin de huit heures à onze heures.
 Adres: à M. André Bourgeois, administrateur des Lee
 cal iers, 16, rue de la Sorbonne, Paris, la corr'esponfée d'administration: abonnements et réabonnements,
 rectifications et changements d'adresse, cahiers manquants, mandats, indication de nouveaux abonnés.
+N'oublier pas d'indiquer dans la correspondance le
+numéro de l'abonnement, comme il est marqué sur
+l'étiquette, avant le nom.
+
 Adresser à M. Charles Péguy, gérant des cahiers,
+de la Sorbonne, Paris, la correspondance de
 rédaction et d'institution. Toute correspondance d'administration adressée à M. Péguy pourrait entrainer pour
 la réponse un retard considérable.
 
@@ -1736,6 +1818,7 @@ aura installé nos nouveaux envois.
 Nous prions nos souscripteurs et nos abonnés de pouss
 loir bien nous envoyer des mandats de poste plutôt que
 des bons: le mandat est une pièce d'administration plus"
+complète.
 
 Nous avons donné le bon à tirer après correctionderce
 douzième cahier le vendredi 16 novembre. 4 à

@@ -5,11 +5,12 @@ lang: fr
 title: Les Intellectuels devant le socialisme
 author: hubert-lagardelle
 isAvertissement: false
-wordCount: 11577
+wordCount: 11469
 ---
 rue de la Sorbonne, au second
 
 Siège social: 23, rue de Pontoise (près le Square Monge)
+AUX ETUDIANTS
 Le socialisme est devenu dans l'évolution du monde moderne un
 facteur d'une importance trop considérable pour qu'aucun de vous
 veuille, systématiquement ou par négligence, continuer d'en ignorer
@@ -21,6 +22,7 @@ nouveau, plus profond et plus élevé à la vie
 Conception scientifique, il doit salisfaire tous les esprits anxieux?
 de vérité, puisqu'il donne la clé du devenir moderne et qu'il constitue, à l'heure actuelle, étant la conclusion naturelle de l'évolution
 industrielle et démocratique de ce siècle, la vérité historique et la
+vérilé économique :
 Parti de classe, enfin, il doit grouper tous les exploités de la
 société présente, aussi bien les intellectuels que les manuels, puisque
 le capitalisme a dégradé jusqu'à l'état de marchandise l'intelligence
@@ -66,16 +68,20 @@ envoient des renseignements pour ainsi dire instantanés,
 mieux vaut nous écrire privément et laisser au citoyen
 rédacteur le soin d'exercer son métier.
 
+Nos cahiers ne sont pas mis séparément dans le commerce, nous ne les vendons qu'à nos abonnés.
+
 La rédaction et l'administration des cahiers sont
 installées 16, rue de la Sorbonne, au second.
 
 M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration tous les jours de la
 semaine, le dimanche excepté, — le matin de dix
+onze heures.
 
 M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction
 le jeudi soir de deux heures à sept heures et de
+huit heures à dix heures.
 Adresser à M. André Bourgeois, administrateur des
 cahiers, 16, rue de la Sorbonne, Paris, la correspondance d'administration: abonnements et réabonnements,
 
@@ -100,9 +106,35 @@ Nos collections de la première série sont à peu près
 épuisées. Il ne nous en reste guère que cinq ou six
 exemplaires complets. Nous les vendons au prix d'un
 abonnement. Nous ne les vendons qu'à nos nouveaux
+abonnés.
 
-Nous avons donné le bon à tirer après correction de ce
+Nous
+qui n'ont pas tous les cahiers de la première série de
+vouloir bien nous demander sans aucun retard les
+cahiers qui leur manquent.
+Nos anciens abonnés n'ont pas oublié que « la lu-
+mière » de Jérôme et Jean Tharaud fut publiée dans les
+huitième et neuvième cahiers de la première
+série. Nous en avons fait pendant les vacances un très
+beau tirage à part en un volume. Ce tirage à part n'est
+pas mis dans le commerce. Nous le tenons à la dispo-
+sition de nos abonnés pour un franc.
+
+Nous tenons gratuitement à la disposition de nos abon-
+nés la « Jeanne d'Arc » de Marcel et Pierre Baudouin.
+Ajouter un franc pour les frais d'envoi. Nous devons
+le ferons aussitôt que notre nouvelle administration
+aura installé nos nouveaux envois.
+Nous prions nos souscripteurs et nos abonnés de
+loir bien nous envoyer des mandats de poste plutôt que
+des bons : le mandat est une pièce d'administration plus
+complète.
+avons donné le bon à tirer après correction de ce
 quatrième cahier le vendredi 18 janvier 1901.
+
+l'amnistie et les socialistes, article publié dans le Mouvement socialiste du premier janvier 1901 ;
+
+Camarades,
 
 La question du rôle des intellectuels dans le
 socialisme n'est qu'une partie du problème g'énéral de la situation de la classe intellectuelle dans la
@@ -125,7 +157,7 @@ vous savez aussi avec quelle âpreté les « anciens »
 intellectuels de notre parti ont dénoncé la venue de
 ces hommes nouveaux comme une source de corruption pour le socialisme.
 
-Si ce n'était qu'une querelle intérieure d'intellectuels, nous pourrions les laisser entre eux. Mais,
+Si ce n'était là qu'une querelle intérieure d'intellectuels, nous pourrions les laisser entre eux. Mais,
 quelque inexacts que soient les termes où il a été
 formulé, le problème s'impose à nous comme ayant
 un intérêt général et une importance extérieure.
@@ -149,12 +181,12 @@ et que ce plus vaste problème intéresse surtout la
 France, pas type de la petite bourgeoisie. Vous
 sentez bien, et nous reviendrons longuement sur ce
 point, que partout où existeun prolétariat nombreux
-et organisé, cette question n'a pas apparaître
+et organisé, cette question n'a pas pu apparaître
 avec une telle netteté, parce que partout le mouvement socialiste a été assez puissant pour conserver
 sa pureté, à mesure que la classe lettrée lui
-a envoyé des recrues nouvelles. Il n'y a que
+a envoyé des recrues nouvelles. Il n'y a eu que
 des espèces particulières à régler, comme la fixation des traitements attribués aux intellectuels dans
-le parti allemand, et le problème n'a pas prendre
+le parti allemand, et le problème n'a pas dû prendre
 ainsi le caractère d'un problème général. Au contraire, en France, la lenteur de l'évolution industrielle, le faible degré de concentration de la classe
 ouvrière, les divisions du parti socialiste, le développement rapide de la classe intellectuelle, ont fait
 se rencontrer les deux mouvements à un moment
@@ -174,14 +206,16 @@ particulière qui concerne la France, la position
 générale de la question. Je veux dire que nous
 essaierons de déterminer ce qu'il convient d'entendre par socialisme et par intellectuels, de suivre séparément l'évolution de ces deux facteurs sociaux,
 et de rechercher les causes et les résultats de leur
+rencontre.
 Il est nécessaire de rappeler brièvement les caractères spécifiques du mouvement socialiste, pour
 pouvoir déterminer ensuite les points de contact
 du socialisme et des intellectuels.
 
 On peut dire qu'à l'observer historiquement, le
 socialisme apparaît comme un mouvement à deux
+degrés : mouvement ouvrier, au premier degré
 mouvement humain, au second degré. Que faut-il
-entendre par?
+entendre par? là
 
 Il est, au premier degré, un mouvement ouvrier.
 Le prolétariat porte le mouvement socialiste, parce
@@ -200,11 +234,12 @@ condamné, dans les cadres du régime capitaliste, à
 conserver son double rôle de classe productrice et
 de classe exploitée, sans possibilité d'émancipation.
 Quelques-uns de ses membres peuvent isolément
-s'affranchir: l'ensemble est rivé à la chaîne. La transformation sociale peut seule le libérer, qui substituera la propriété collective à la propriété individuelle des moyens de travail. C'est le sens de la
+s'affranchir: l'ensemble est rivé à la chaîne. La transformation sociale peut seule le libérer, qui substituera la propriété collective à la propriété individuelle des moyens de travail. C'est là le sens de la
 lutte de classe. Vous vous rappelez la parole de
 Marx: c'est le mauvais côté de l'histoire qui fait
 l'histoire. Il n'y a que les classes opprimées par un
 régime donné qui puissent le remplacer par un régime supérieur. C'est pourquoi, dans la société présente, le prolétariat seul est à l'état permanent de
+grâce révolutionnaire.
 
 Il est aussi la seule force organique capable d'élaborer l'ordre nouveau. Si la classe ouvrière, la classe
 des producteurs, poursuit en définitive l'appropriation commune des instruments de production, fin
@@ -212,7 +247,7 @@ proposée du mouvement socialiste, en attendant elle
 se prépare à son action future. Elle travaille et lutte
 pour modifier à son avantage les relations économiques, juridiques et politiques existantes, elle s'organise dans des groupements à caractère très particulier, et elle crée des institutions nouvelles qui lui
 sont propres. Le prolétariat tend de plus en plus
-par même à se différencier du régime actuel, et
+par là même à se différencier du régime actuel, et
 former un État dans l'État capitaliste, un monde
 nouveau dans le monde bourgeois. C'est parce qu'il
 développe lentement dans son sein une organisation nouvelle, presque indépendante de l'organisation existante, et opposée à elle, c'est parce
@@ -247,7 +282,7 @@ l'humanité. La fin des classes sera la fin des luttes
 de classes. Par ses institutions particulières le prolétariat assurera le plein développement de la morale
 et de la justice.
 Et en attendant il est, dans le présent, le représentant autorisé de la civilisation, de la culture, le
-défenseur des faibles et des opprimés. La vieille
+défenseur né des faibles et des opprimés. La vieille
 Internationale déjà l'avait proclamé: ses traditions
 de justice ne sont pas mortes. En France, vous
 savez avec quel éclat la majorité des socialistes,
@@ -257,7 +292,7 @@ des atteintes de la réaction les conquêtes de
 la démocratie républicaine, et sauvegarder les
 droits essentiels de la personne. En Allemagne,
 
-vous avez avec quelle force la démocratie
+vous avez vu avec quelle force la démocratie
 socialiste s'est dressée naguère pour protéger la
 liberté de l'art et de la science menacée par la loi
 Heinze, et empêcher, comme l'a dit Jaurès, que la
@@ -277,6 +312,7 @@ ont quelque souci de comprendre leur temps, tous
 ceux qui veulent vraiment faire leur tâche d'homme
 et collaborer au mouvement des faits viennent au
 socialisme, et le socialisme les arrache au monde
+capitaliste.
 
 Qu'entend-on par intellectuels? C'est une expression vague, dont il est difficile de préciser le contenu, parce qu'elle s'applique à des catégories
 disparates d'individus, qui ne comportent pas une
@@ -303,6 +339,7 @@ a donc une valeur sociale qui s'impose à nous. Et
 tout à l'heure nous la retrouverons, comme l'a
 judicieusement fait observer Sorel, dans son Avenir
 Socialiste des syndicats, à la base de la hiérarchie
+contemporaine.
 
 Vous pouvez donc apercevoir dès à présent que la
 caractéristique dominante des intellectuels, c'est
@@ -352,6 +389,7 @@ instabilité. C'est une classe flottante. Elle oscille
 entre les autres classes, elle est en perpétuel tourbillonnement, et en cela elle a bien tous les caractères des classes moyennes. Ses membres sont
 rejetés tantôt vers le prolétariat, tantôt vers la
 bourgeoisie. Leur situation est particulièrement
+mobile.
 
 Comment cette classe des intellectuels s'est-elle
 développée? Quel a été son rôle historique? Quelle
@@ -372,7 +410,7 @@ idéologues de la Révolution Française.
 L'influence de l'idéologie se retrouve partout: il
 n'y a que la condition des intellectuels qui ait
 changé. Aristocratique et privilégiée jadis, la classe
-lettrée a son indépendance diminuer à mesure
+lettrée a vu son indépendance diminuer à mesure
 que s'est développé le mode de production capitaliste. Il est facile de suivre cette évolution.
 
 Au moment où la bourgeoisie ascendante est en
@@ -401,7 +439,7 @@ changent, et à mesure que les oppositions entre le
 capital et le travail s'accentuent, la classe intellectuelle devient de plus en plus dépendante de
 la classe bourgeoise. Débarrassée de ses autres
 préoccupations, la bourgeoisie se concentre toute
-sur ces oppositions de classes et cherche à les surmonter à son profit. Elle avait besoin de la classe
+sur ces oppositions de classes et cherche à les surmonter à son profit. Elle avait eu besoin de la classe
 lettrée pour asseoir sa domination, elle a besoin
 d'elle pour maintenir sa domination. Dans une certaine mesure, elle se débarrasse du soin de penser
 sur cette classe, et elle la développe prodigieusement. Des capacités techniques de toute sorte
@@ -411,6 +449,7 @@ de l'évolution industrielle. L'État se développe,
 l'administration publique et privée s'accroît, l'enseignement s'organise, le journalisme s'étend
 autant de causes d'une évocation prodigieuse de
 forces intellectuelles, qui se traduit bientôt par une
+véritable surproduction.
 Cette surproduction de capacités amène une
 baisse des salaires: traitements ou appointements. Le nombre des inoccupés, des déclassés,
 des ratés, des meurt-de-faim augmente sans cesse,
@@ -436,6 +475,7 @@ inférieures des intellectuels descendent à une position voisine de celle des p
 niveau de misère. Ce n'est plus seulement lorsqu'ils
 ne travaillent pas que ces intellectuels sont des
 prolétaires, c'est aussi — de plus en plus — lorsqu'ils
+travaillent.
 
 Mais d'où sort cette classe nouvelle, que les exigences économiques, politiques, administratives
 de la vie sociale augmentent sans cesse? Tout en
@@ -483,6 +523,7 @@ mains. Ils ont gouverné pour le compte d'autres
 classes, mais ils ont gouverné. La puissance publique appartient en somme aux professionnels de
 la politique. Ce sont de redoutables parasites, qui
 mettent la nation en coupes réglées. L'exemple est
+engageant !
 
 Mais laissons provisoirement ces considérations
 psychologiques. Nous avons essayé de déterminer les
@@ -495,7 +536,7 @@ Il est facile de comprendre comment à un moment
 donné les intellectuels allaient pénétrer dans le
 socialisme. Le double caractère de notre mouvement, son caractère prolétarien et son caractère
 la fois idéaliste et scientifique étaient les deux
-issues naturelles par lesquelles ils devaient forcé-
+issues naturelles par lesquelles ils devaient forcément passer.
 
 Une partie du prolétariat intellectuel est venue au
 mouvement socialiste parce que prolétariat. Il est
@@ -503,7 +544,7 @@ certain que les techniciens: ingénieurs, chimistes,
 agronomes, qui, sur le marché, vendent à bas prix
 leur force de travail intellectuel, et aussi qui sont en
 contact direct avec le milieu industriel et la classe
-ouvrière, ont arriver, dans une certaine mesure,
+ouvrière, ont pu arriver, dans une certaine mesure,
 
 à sentir la communauté d'intérêts qui les attache
 de plus en plus au prolétariat. La conscience de
@@ -524,7 +565,7 @@ arrivistes déçus, de tous ceux dont n'a pas voulu
 la société bourgeoise, et qui se jettent vers le mouvement nouveau parce qu'il est plein d'aventures
 et d'imprévu, parce qu'il est l'avenir, la force montante de demain. Ceux-là n'apportent pas avec eux,
 n'apportent pas en eux la moindre ‘parcelle de conscience de classe: ils viennent chercher dans le
-socialisme ce qu'ils n'ont trouver ailleurs, des
+socialisme ce qu'ils n'ont pu trouver ailleurs, des
 positions, des places, des emplois. Ils traînent dans
 notre mouvement leur mentalité peu prolétarienne
 et peu socialiste, dont ils ne peuvent pas, dont ils
@@ -535,7 +576,9 @@ l''émulation concurrentielle. Tels que le monde capitaliste les a vomis, tels a
 
 Si la conscience de classe ou l'intérêt personnel
 poussent dans le socialisme la partie des intellectuels qui tend à se prolétariser de plus en plus,
+d'autres motifs d'action déterminent à venir au
 mouvement de transformation sociale d'autres
+catégories d'intellectuels.
 
 Le sentimentalisme, la pitié pour les exploités, la
 charité, la sympathie, l'idéalisme, le sentiment ou
@@ -550,6 +593,7 @@ croissent en nombre chaque jour ces sympathiques
 
 Le sport, la mode ont aussi amené des recrues au
 mouvement socialiste. C'est un mouvement nouveau, curieux, qui entraîne tout le monde: on y
+court!
 
 Les cerveaux malades, les inventeurs méconnus,
 les découvreurs de plans de société, les pharmaciens
@@ -602,18 +646,19 @@ moins rendu à la pensée socialiste les plus éminents
 services. La conquête de ces intellectuels d'élite est
 en quelque sorte le rachat du danger de l'arrivisme.
 
-Il sans dire que ces divers mobiles et ces
+Il va sans dire que ces divers mobiles et ces
+diverses raisons d'adhérer au socialisme se
 dans la réalité. Un prolétaire intellectuel peut avoir
 été déterminé par des motifs scientifiques, et il est
 possible que l'intérêt personnel ou le sentimentalisme ou la mode ou la conscience de l'évolution
 historique se rencontrent dans le même individu.
 
 La différenciation des mobiles que nous avons
-essayée a pour utilité de faciliter l'analyse psychologique et de déterminer plus exactement quels
+essayée a eu pour utilité de faciliter l'analyse psychologique et de déterminer plus exactement quels
 sont les éléments complexes que la classe des intellectuels fournit au socialisme.
 Ces éléments complexes étant donnés, quel rôle
 jouent-ils dans l'organisation et dans la direction
-du mouvement socialiste? C'est le problème que
+du mouvement socialiste? C'est là le problème que
 nous nous sommes posé.
 
 Il convient de considérer, pour le résoudre, les
@@ -643,6 +688,7 @@ pour reconstruire le monde. Leur point de vue est
 supra-social. Ils se représentent la société comme
 un objet extérieur, qu'il est possible de modifier
 selon un plan préalable ou d'approprier à une fin
+préconçue.
 
 Ges socialistes venus de la classe lettrée agissent
 sous des impulsions diverses. Les Saint-Simoniens,
@@ -671,8 +717,9 @@ plupart des propagateurs du communisme: « Je
 dois faire remarquer, dit-il, que toutes ces tendances [communistes] n'étaient pas, tant s'en faut,
 le fruit de l'esprit populaire, et qu'il est fort douteux qu'elles se fussent accusées avec quelque
 énergie en l'absence d'excitations venues du dehors.
-J'ai assez bien connu le monde communiste, j'ai
+J'ai assez bien connu le monde communiste, j'ai pu
 suivre la filière de l'idée; j'ai observé de près le
+travail d'initiation et de propagande; et l'on me
 croira quand je dirai que ni les initiateurs ni les
 propagandistes n'étaient de la classe ouvrière. »
 Le rôle des idéologues dans la première phase
@@ -717,6 +764,7 @@ Ce qui favorise, au surplus, le succès de ces derniers intellectuels, c'est que
 cette phase, est divisé en fractions rivales, à la tête
 desquelles se trouvent des chefs puissants. Ces
 chefs ont besoin d'une clientèle, et ce sont naturellement ces intellectuels déclassés qui la leur
+fournissent.
 
 Il faut dire que d'habitude les chefs valent singulièrement mieux que les parasites qui leur font cortège. Leurs hautes qualités personnelles, le rayonnement de leur action, la puissance de leur parole,
 leur dévouement au socialisme, les élèvent d'ordinaire au-dessus des courtisans qui se servent d'eux
@@ -806,6 +854,7 @@ mais elle est fondée.
 De toutes les observations qui précèdent, remarquez bien que je ne tire pas de condamnation
 l'égard des intellectuels. Je ne conteste pas qu'ils
 ne soient dans cette seconde période utiles en
+quelque manière au mouvement. J'indique seule-
 
 ment leur psychologie et leur rôle dans cette phase.
 
@@ -871,7 +920,7 @@ n'est que la conscience collective de ce groupement
 à base prolétarienne que constitue l'organisation
 socialiste. La défense des intérêts communs et particuliers à la classe ouvrière, la protection contre
 toute modification imposée du dehors à la nature
-du groupement, ce sont les garanties que donne
+du groupement, ce sont là les garanties que donne
 une bonne conscience de classe. D'autant plus que
 le groupement socialiste est ou doit être le plus
 parfait des groupements démocratiques. C'est la
@@ -917,6 +966,7 @@ classe. Bien au contraire: comme le parti croît et
 se développe, il a besoin d'un personnel politique,
 journalistique, etc..…., toujours plus nombreux, et
 c'est dans les rangs des intellectuels qu'il peut le
+rencontrer.
 Ces intellectuels ainsi employés par le parti.
 
 comment le parti les traite-til, matériellement?
@@ -954,6 +1004,7 @@ théorie est forcée de revêtir une valeur objective.
 Elle traduit le sentiment des masses, elle « est la
 résultante du mouvement, elle se dégage des divers
 courants de la classe ouvrière mis en présence et
+combinés ensemble.
 
 Aussi le rôle du théoricien change-t-il singulièrement. Il ne s'agit plus d'imposer au prolétariat un
 plan d'action conçu en dehors de lui, mais de l'aider
@@ -1016,6 +1067,7 @@ contraire vers la science, c'est-à-dire vers la conscience des nécessités de 
 bourgeoise devient moins personnelle et que le
 
 développement des institutions économiques de la
+classe ouvrière donne naissance aux intellectuels
 du prolétariat.
 Nous avons examiné l'aspect général de notre
 question. Mais c'est en France que le problème a
@@ -1050,6 +1102,7 @@ parasites, à dissimuler les agissements de cette
 clientèle, par crainte de se déconsidérer ellesmêmes dans des divulgations compromettantes. La
 division socialiste est une prime à l'envahissement
 du parti par les éléments contestables du prolétariat
+intellectuel.
 
 Mais ce qui, plus encore que le fractionnement
 du parti socialiste, favorise, en France, la pénétration de toutes sortes d'intellectuels dans le socialisme, c'est son caractère essentiellement politique.
@@ -1078,7 +1131,7 @@ reçu exclusivement l'éducation gréco-latine, faite
 pour des hommes de loisir et non pour la vie moderne. Ils en ont retenu quelques idées générales et
 
 beaucoup de lieux communs. Produits de cette
-éducation purement idéologique, qui à l'encontre
+éducation purement idéologique, qui va à l'encontre
 des nécessités de la production moderne, ils restent
 inutilisables par la vie pratique. La politique les
 reçoit tous, et le socialisme — en partage avec les
@@ -1096,11 +1149,12 @@ a fait au socialisme de notables recrues: ce sont
 pour la plupart de très purs idéologues, qui n'ont
 des rapports sociaux que des notions vagues ou
 fausses, et qui se placent souvent à un point de
-vue uniquement idéaliste. C'est sans nul doute un
+vue uniquement idéaliste. C'est là sans nul doute un
 témoignage profond de la puissance d'attraction du
 socialisme, qui entraîne ainsi dans son cercle d'action les éléments les plus nobles de la classe intellectuelle. Mais ces éléments ont besoin d'être
 assimilés par le mouvement, et ils constitueraient
 un danger s'ils pouvaient prendre les premières
+places.
 Beaucoup d'entre eux ont des tendances à se
 figurer, en effet, qu'avant leur arrivée, le socialisme
 était incomplet. Leur hâte de bâtir à son usage —
@@ -1144,8 +1198,8 @@ ambitions personnelles seront canalisées dans l'intérêt du parti.
 
 Ce qui constitue aujourd'hui le danger fera la
 puissance du socialisme. Jamais notre mouvement
-n'a tant besoin des forces vives de la pensée; il
-falloir, à mesure que s'étend le domaine de son
+n'a eu tant besoin des forces vives de la pensée; il
+va falloir, à mesure que s'étend le domaine de son
 action pratique, qu'il ait à sa disposition des spécialistes compétents, qui le renseigneront sur toutes les
 questions qui exigent des connaissances techniques.
 La classe intellectuelle peut lui fournir ces spécialistes, comme elle lui donne déjà ses savants. Pour
@@ -1166,7 +1220,8 @@ socialisme. Leur intérêt, c'est d'étudier: ils ne sont
 pas entrés encore dans la vie, et ce n'est que du
 jour où ils ne seront plus étudiants que les rapports
 de classe s'imposeront à eux. Alors ils se placeront
-forcément dans les cadres sociaux: les uns —
+forcément dans les cadres sociaux: les uns
+parmi lesquels peut-être beaucoup d'étudiants —
 pauvres d'aujourd'hui — iront se souder à la bourgeoisie, les autres — parmi lesquels peut-être beaucoup d'étudiants riches ou aisés d'aujourd'hui —
 
 tomberont dans le prolétariat intellectuel. Ils n'ont
@@ -1190,22 +1245,26 @@ Il est une propagande plus haute et plus sûre.
 C'est celle qui consiste à leur donner la conscience
 du développement historique, à ruiner dans leur
 esprit les vieilles méthodes de penser, à leur montrer la rencontre du prolétariat et de la science.
-Par peuventse conquérir les intelligences désintéressées, les consciences avides de raison et de vérité.
+Par là peuventse conquérir les intelligences désintéressées, les consciences avides de raison et de vérité.
 Rappelez-vous les déclarations d'Enrico Ferri, au
 récent Congrès international des Étudiants et
 
 Anciens Étudiants Socialistes. Vous n'avez pas
 oublié avec quelle vigueur il a exposé les résultats
+de sa longue expérience de professeur.
 simple préparation des esprits, par la seule prédisposition des consciences, accomplies par une méthode
 d'enseignement purement scientifique, les conclusions socialistes s'imposent d'elles-mêmes aux intelligences qui veulent s'appliquer à l'étude des
+rapports sociaux.
 
 Je sais pourtant que ce sont plus souvent par des
 raisons d'ordre moral ou de simple enthousiasme
 que les étudiants sont gagnés au socialisme. L'idéalisme de leur jeunesse les pousse plus peut-être au
 premier abord que la conscience scientifique. Mais
+il n'y a rien là de contradictoire. Il faut susciter et
 nourrir ces élans de sentimentalisme, car ils sont la
 voie préparatoire aux adhésions réfléchies, le terrain qui portera les convictions raisonnées. C'est le
 point de départ, qui permettra d'atteindre au point
+d'arrivée.
 
 C'est bien ainsi d'ailleurs qu'a compris la propagande socialiste dans les milieux universitaires le
 dernier Congrès des Étudiants et Anciens Etu-.
@@ -1214,6 +1273,8 @@ vous vous souvenez: « Le Congrès considère que,
 tout en faisant appel aux intérêts de classe des
 
 futurs prolétaires intellectuels, la propagande s0cialiste dans les milieux universitaires doit s'adresser plus particulièrement à l'esprit scientifique, aux
+
+sentiments moraux etaux aspirations démocratiques
 
 des étudiants. »
 
@@ -1225,6 +1286,7 @@ socialistes d'aujourd'hui aient reconnu le danger de
 l'appel aux intérêts: c'est un réconfortant présage
 d'avenir. Puisse-t:il signifier que parmi les intellectuels qui pénétreront demain dans le parti, ils
 seront nombreux ceux qui auront de leur rôle une
+juste notion!
 Camarades, nous avons ainsi esquissé le rôle des
 intellectuels dans le socialisme. Pour un mouvement inorganique, ils sont un danger: pour un
 parti unifié, ils sont une force. Leur tâche consiste
@@ -1237,7 +1299,7 @@ ils ne peuvent avoir qu'un rôle secondaire dans
 l'œuvre d''émancipation du prolétariat.
 
 Comme je vous l'ai dit au début, notre problème
-a été très circonscrit. Nous n'avons à nous occuper que d'une face du problème général de la situation des intellectuels dans la société capitaliste. Et
+a été très circonscrit. Nous n'avons eu à nous occuper que d'une face du problème général de la situation des intellectuels dans la société capitaliste. Et
 nous n'avons envisagé que les intellectuels socialistes, et, parmi eux, ceux-là seulement qui entrent
 délibérément dans l'action.
 
@@ -1255,6 +1317,7 @@ au socialisme de n'avoir pas résolu d'une façon
 positive le problème du prolétariat intellectuel.
 Que va-t-on faire, dit-il, de cette masse grandissante de chômeurs du travail intellectuel, de cette
 armée de réserve croissante? Qui organisera leur
+droit au travail?
 
 Je ne sais dans quelle mesure le socialisme peut
 s'occuper d'éléments aussi inutilisables par le développement économique. Que faire des avocats sans
@@ -1281,6 +1344,7 @@ Sans compter que la division artificielle entre
 travail intellectuel et travail manuel disparaîtra par
 le triomphe du socialisme! Les parasites seront
 éliminés, il n'y aura plus que des travailleurs et du
+travail
 
 Mais cela nous entrainerait trop loin. J'ai tenu
 en finissant à vous signaler la portée du problème.

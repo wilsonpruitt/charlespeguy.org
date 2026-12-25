@@ -5,7 +5,7 @@ lang: fr
 title: La même consultation internationale
 author: charles-peguy
 isAvertissement: false
-wordCount: 8874
+wordCount: 9029
 ---
 
 La Petite République du dimanche 22 octobre publiait
@@ -15,10 +15,14 @@ signala par l'organisation de la grande grève des Docks en 1889,
 qu'il fit triompher de concert avec John Burns.
 C'est à la suite de cette grande victoire prolétarienne que
 s'ébauche le nouvel unionisme qui tente d'amener au socialisme les
+grandes organisations syndicales anglaises.
 Vers la même époque se constitue l'Independent Eabour Party
 (Parti ouvrier indépendant), qui groupe, dans le nord de l'Angleterre spécialement, des milliers de travailleurs. Tom Mann en est, avec
 Keir Hardie, le fondateur. Les militants qui ont assisté au Congrès
-de Londres ont apprécier le remarquable talent oratoire de
+de Londres ont pu apprécier le remarquable talent oratoire de
+Mann.
+Londres, septembre 1899,
+Chers camarades,
 En réponse à vos questions je tiens tout d'abord à
 déclarer que les circonstances politiques particulières de
 chaque pays doivent dicter au parti socialiste de ce pays
@@ -39,7 +43,7 @@ de la vie politique (la grande majorité des socialistes étant
 partisans de l'action politique) il est admissible et même il
 est souvent nécessaire que les socialistes consentent à lutter
 côte à côte avec les partis bourgeois, d'accord avec eux
-pour la réalisation de telle ou telle partie de leur pro-
+pour la réalisation de telle ou telle partie de leur programme.
 
 Quant à la deuxième question, je dois dire que l'entrée
 d'un socialiste dans un gouvernement constitué sur les
@@ -64,6 +68,8 @@ ainsi que Baudin, y rendre de grands services.
 
 Bien cordialement à vous.
 
+KEIR HARDIE
+
 Il est avec Tom Mann l'âme de l'Independent Labour Party qu'ila
 
 fondé, avec lui, en 1891. Il a depuis cette époque sans cesse été
@@ -74,18 +80,23 @@ Député de la circonscription de West-Ham à la Chambre des communes, Keir Hard
 scandaleuse des conservateurs et des radicaux.
 Keir Hardie, qui est comme Tom Mann un ancien ouvrier manuel,
 vit à Glasgow, en Écosse, où il dirige l'organe central de son parti,
+The Labour Leader.
+Glasgow (Écosse), septembre 1899,
+Camarades,
 Je viens de recevoir votre lettre et je regrette d'être obligé
 de vous envoyer ma réponse en anglais, mais le citoyen qui
 est chargé des traductions par notre parti est actuellement
+en vacances.
 Je veux avant tout vous dire que je crois qu'il est impossible à quelqu'un vivant en Angleterre de condamner ou
 d'approuver complètement l'action d'un camarade du parti
 en France, car dans chacun des deux cas que vous me soumettez, l'on doit juger d'après les circonstances. Ces réserves
 faites, je réponds.
 Il n'est pas à souhaiter que le parti socialiste se confonde
-avec les partis bourgeois, où on peut l'éviter. C'est pour
+avec les partis bourgeois, là où on peut l'éviter. C'est pour
 cela que l'Independent Labour Party (Parti Ouvrier Indépendant) d'Angleterre se tient strictement à l'écart des partis politiques vulgaires. Pour la même raison, le programme
 du Parti ne contient aucune réforme purement politique,;
 mais s'occupe exclusivement de réformes économiques et
+sociales.
 Mais aussi nous ne pouvons pas oublier ce fait qu'un socialiste est un homme et un citoyen et que des occasions
 peuvent se présenter à propos desquelles il est obligé de
 faire connaître ses opinions et d'agir, même lorsqu'en ce
@@ -94,7 +105,7 @@ bourgeois. L'affaire Dreyfus en France me semble être un
 de ces cas.
 Chez nous, en ce moment, nous sommes menacés de voir
 notre gouvernement déchaîner une guerre d'extermination si
-contre un pacifique petit peuple du Sud de l'Afrique.
+contre un pacifique petit peuple du Sud de l'Afrique. Là
 aussi nous sommes obligés de prendre parti et de protéster
 de toutes nos forces contre un crime tel qu'une guerre de
 ce genre.
@@ -104,10 +115,12 @@ politique, même si en agissant ainsi il semble se ranger avec
 un parti bourgeois contre un autre.
 Au sujet de la deuxième question je vous envoie plusieurs
 exemplaires du Labour Leader contenant mon opinion là-
+dessus.
 Autant que je puis juger de la situation politique en
 France et en Belgique il me semble que le mouvement socialiste, ayant en fait submergé dans ces pays un des
 grands partis bourgeois, occupe une position maîtresse et
 doit inévitablement, et cela avant peu, devenir le parti
+dominant.
 Les enseignements du passé nous montrent de la façon la
 plus évidente que les changements obtenus par des moyens
 purement révolutionnaires arrivent très rarement à se
@@ -118,21 +131,25 @@ et en Belgique, il n'est pas seulement admissible, mais
 absolument nécessaire pour les socialistes de commencer
 - prendre leur part de responsabilité dans le gouvernement.
 Nous ne pouvons pas raisonnablement espérer un passage soudain du gouvernement bourgeois au régime socialiste, pas plus au point de vue politique qu'au point de
+vue économique.
 Ici encore nous devons soigneusement distinguer suivant
-les cas. où le parti socialiste est faible et lutte diffcilement, son salut est dans une attitude de séparation absolue
+les cas. Là où le parti socialiste est faible et lutte diffcilement, son salut est dans une attitude de séparation absolue
 de tous les partis et ce serait de la part d'un socialiste un
 acte de trahison dans de telles circonstances que de devenir un instrument docile entre les mains des partis bourgeois, en acceptant le pouvoir dans un gouvernement dans
 lequel l'élément bourgeois serait tout puissant.
 
 Occupant le poste de président de l'Independent Labour
 Party, je crois qu'il est nécessaire que je dégage la position
-de mes camarades, en déclarant que c'est une opinion purement personnelle que j'exprime ici et que je n'ai aucune occasion de consulter là-dessus les membres du parti
+de mes camarades, en déclarant que c'est une opinion purement personnelle que j'exprime ici et que je n'ai eu aucune occasion de consulter là-dessus les membres du parti
 dont aucun ne peut être engagé par ces réponses.
 
 En vous adressant mes saluts fraternels et mes meilleurs
 vœux, je suis, chers camarades, bien cordialement vôtre.
 
+HARDIE
+
 La Petite République du samedi 28 octobre publiait
+deux réponses
 
 Un des chefs du socialisme en Suisse. Ancien ouvrier relieur, il
 s'est fait par son infatigable labeur et son intelligence un nom estimé
@@ -141,6 +158,8 @@ prolétariat suisse, notamment en qualité de chef du Secrétariat ouvrier suiss
 France et dont il a été, à proprement parler, le créateur. Depuis
 quelques années il est membre du Conseil cantonal et du Conseil
 municipal de Zurich.
+
+Zurich, septembre 1899,
 
 Je réponds très volontiers à vos deux questions, heureux
 de me mettre à la disposition des camarades français, ainsi
@@ -211,6 +230,8 @@ morcellement du parti nuit beaucoup plus à la cause du
 prolétariat que ne le ferait même un ministre socialiste qui
 renierait les principes du parti.
 
+HERMANN GREULICH
+
 Robert Blatchford est un littérateur de grand talent, qui fait, à
 côté de l'action nettement définie des organisations socialistes
 anglaises, une propagande individuelle spéciale avec ses moyens et
@@ -224,17 +245,21 @@ colossal. Plus de 800,000 exemplaires en furent vendus tant en Angleterre qu'aux
 Robert Blatchford est le directeur du journal le Clarion qui a lui
 aussi une physionomie bien particulière et dont le tirage, élevé
 surtout dans les comtés du Nord de l'Angleterre et en Écosse, atteint
+exemplaires.
 
 Cowes, Hilston Newford Road (Ile de Wight)
+Citoyens,
 
 Quoique ce soit vous qui me le demandiez, j'hésite
 m'immiscer dans vos affaires intérieures et à donner une
+que.
 
 opinion sur des questions que nos frères de France sont
 
 mieux à même de résoudre que moi.
 
 Si je ne me trompe, vous me posez dans votre lettre ces
+deux questions
 1° Les socialistes ont-ils le droit de se mêler des luttes
 politiques en dehors de la sphère immédiate du socialisme?
 
@@ -269,7 +294,7 @@ navire fût-il un ennemi et un tyran?
 Je ne suis pas un homme politique et n'ai aucune prétention de science profonde: mon opinion est de peu de poids.
 Mais puisque vous me la demandez, la voici: Je crois que
 nous, socialistes, nous sommes des citoyens et qu'en cas
-de bataille notre place est où est le danger.
+de bataille notre place est là où est le danger.
 
 Lorsque nous nous trouvons en présence d'un incendie,
 hésitons-nous à faire la chaîne avec un voleur à notre
@@ -288,6 +313,7 @@ Votre camarade de lutte,
 
 La Petite République du dimanche 29 octobre publiait
 cette réponse:
+VOLLMAR
 Le chef le plus en vue du parti social-démocrate en Bavière. Dé-
 puté de Munich au Parlement allemand depuis une vingtaine d'années, il a été élu aussi député au Landtag bavaroïis aux élections de
 1893. Son talent d'organisateur et de tacticien parlementaire est re- »
@@ -322,7 +348,8 @@ sont désignés d'une façon quelconque, ainsi qu'entre les
 mandataires à responsabilité générale. Mais, en fin de
 compte, toute désignation ou élective ou des socialistes est
 bien le résultat de la force croissante du socialisme. On ne.
-trouve donc que des différences de degré et non pas de
+trouve donc là que des différences de degré et non pas de
+fond.
 
 Par conséquent, je ne vois aucune raison pour le socialisme de maintenir précisément à l'égard de la prise de
 possession partielle du pouvoir ministériel le dernier reste
@@ -377,6 +404,8 @@ du fleuve de vie. Mais en réalité le socialisme est très!
 éloigné d'une telle absurdité.
 Rien d'humain ne doit être étranger à la politique de la
 classe ouvrière, elle doit vivre toute la vie de la nation et
+de l'humanité, la remplir de plus en plus de sa pensée et "à
+de son sentiment et s'efforcer de se mettre à la tête du
 mouvement dans toutes les questions qui agitent le pays.
 Une seule occasion, où elle réussit de la sorte à montrer
 à tous d'une manière saisissante la portée et la force civilisatrice du socialisme, favorise plus efficacemènt la propagande des idées socialistes qu'une poignée.de théorèmes
@@ -385,6 +414,7 @@ dans un pays ne comprend pas cette situation de prime
 abord et que des hommes perspicaces et courageux multiplient leurs efforts pour rattraper le temps perdu et
 mettre le socialisme à la place qui lui convient, ils méritent
 bien de la cause socialiste, de leur nation et de l'humanité et les socialistes de tous les pays ont toutes les raisons
+d'en être fiers.
 
 En exprimant le vœu que votre congrès général puisse
 créer l'unité si longtemps désirée du socialisme français,
@@ -417,7 +447,8 @@ résulte que le peuple ouvrier a pour devoir suprême de
 grouper tous les éléments prolétariens sans distinction de
 parti pour former un bloc de résistance contre le danger
 
-réactionnaire. La seule considération qu'il y d'une question vitale pour le développement politique et social du
+réactionnaire. La seule considération qu'il y va
+d'une question vitale pour le développement politique et social du
 
 pays suffit pour désapprouver toutes les tentatives de
 
@@ -446,6 +477,7 @@ tariat n'est pas encore mûr pour la prise définitive du pouvoir. La liberté, 
 tout crédit dans le pays est hors d'état de mener le peuple à
 la bataille sans les représentants de la classe ouvrière. tu
 Alors, dans ce cas spécial, la participation de la classe ouvrière au gouvernement serait peut-être désirable pour une De:
+tâche déterminée.
 
 En tous cas, cette décision ne pourrait être prise par les
 intéressés sous leur responsabilité individuelle. Le parti
@@ -458,6 +490,7 @@ En ce qui concerne Millerand, je crois que ni la situation 16)
 politique en France, ni la façon dont il est entré dans le
 gouvernement ne correspondent aux conditions spéciales
 qui viennent d'être exposées par moi.
+BRUNO SCHOENLANK
 Leipzig, le 21 août 1899
 La Petite République du dimanche 19 et celle du
 dimanche 26 novembre publiaient cette réponse: ARE
@@ -466,7 +499,7 @@ et les plus éminents du parti démocrate socialiste hollandais. Avec
 Van Kol et quelques autres militants il a arraché le prolétariat
 néerlandais à l'influence de Domela Nieuwenhuis qui l'orientait
 dans la voie de l'anarchisme antiparlementaire. Grâce à ses efforts,
-grâce à ceux de ses amis, il y a aujourd'hui un parti socialiste organisé en Hollande, parti qui lutte sur tous les terrains et a déjà
+grâce à ceux de ses amis, il y a aujourd'hui un parti socialiste organisé en Hollande, parti qui lutte sur tous les terrains et a déjà pu
 faire pénétrer trois des siens dans le parlement.
 Troelstra est lui-même député d'Utrecht à la seconde Chambre.
 Avocat de talent, il mit son éloquence et sa science au service des
@@ -474,32 +507,34 @@ camarades de son parti et en général de toutes les justes causes.
 ï C'est ainsi que dernièrement il comparaissait lui-même devant le
 tribunal de La Haye sous l'inculpation d'avoir accusé publiquement
 les magistrats de Leeuwarden de n'avoir pas conduit avec impartialité l'enquête concernant les frères Hogerhuis, victimes d'une
+erreur judiciaire.
 Le prolétariat socialiste peut-il sans manquer au principe
 de la lutte de classes intervenir dans les conflits des diverses
 fractions bourgeoises, soit pour sauver la liberté politique,
-soit, comme dans l'affaire Dreyfus, pour défendre l'hu-
+soit, comme dans l'affaire Dreyfus, pour défendre l'humanité?
 
 La lutte de classes a pour but la conquête du pouvoir
 politique par le prolétariat en ce sens que non seulement il
 arrache à la bourgeoisie autant que possible le pouvoir public, mais encore qu'il organise des unions ouvrières politiques syndicales et coopératives, au moyen desquelles il
 devient une personnalité sociale qui peut prendre en mains
 la direction de l'évolution historique de la Société vers la
+période socialiste.
 
 Il n'est pas nécessaire de démontrer qu'en vue de cette
 
 tâche grandiose, la liberté politique est pour le prolétariat
 une des premières nécessités. Conséquemment, nous voyons
 partout la classe prolétarienne devenir l'héritière du tiersétat, qui, après avoir conquis le pouvoir pour lui-même, a
-cessé toute lutte pour les droits politiques de la masse ouvrière (comme cela s'est en Hollande) ou bien comme en
+cessé toute lutte pour les droits politiques de la masse ouvrière (comme cela s'est vu en Hollande) ou bien comme en
 est redevenue l'esclave de l'absolutisme. Même en
 Allemagne, le prolétariat n'a jamais hésité à soutenir dans
-le Reichstag les classes moyennes où celles-ci défendaient
+le Reichstag les classes moyennes là où celles-ci défendaient
 la liberté politique contre les partis capitalistes réactionnaires. Les socialistes, dans leurs manifestations en faveur
 de Loubet contre les puissances réactionnaires militaires et
 cléricales, ne faisaient en cela que suivre la ligne historique,
 de même qu'en Italie les démocrates socialistes font agir le,
 tiers-état contre la monarchie, du moment que celle-ci veut
-sacrifier les droits de la classe moyenne à ses intérêts dynastiques — une répétition de ce qui a lieu en France
+sacrifier les droits de la classe moyenne à ses intérêts dynastiques — une répétition de ce qui a eu lieu en France
 sous le règne de Louis-Philippe.
 Le Kommunistische Manifest a prévu de longue date la
 nécessité de l'intervention du parti prolétaire dans les conflits bourgeois: « La bourgeoisie est continuellement en
@@ -508,7 +543,8 @@ la bourgeoisie des autres pays. Dans toutes ces luttes, elle
 se voit obligée de recourir à l'appui du prolétariat et de le
 faire participer au mouvement politique. » — Quelle est la
 signification de cette intervention du prolétariat dans la
-« La bourgeoisie elle-même, dit Marx, fournit ainsi au
+politique bourgeoise? «
+La bourgeoisie elle-même, dit Marx, fournit ainsi au
 prolétariat ses éléments de civilisation, c'est-à-dire les meil-.
 leures armes contre elle-même. Et tous ces conflits dans la
 société bourgeoise accélèrent de plus en plus la marche
@@ -549,7 +585,7 @@ ces idéals, du moment que cette lutte n'aurait pas un carac-
 ! tère économique ou prolétaire bien défini.
 
 Admettons que cette possibilité de s'abstenir peut être
-maintenue où le prolétariat n'a qu'une influence minime
+maintenue là où le prolétariat n'a qu'une influence minime
 sur les questions qui agitent le monde bourgeois et par
 conséquent n'en est pas responsable. Mais du moment que
 l'influence du prolétariat devient assez grande pour faire
@@ -563,13 +599,13 @@ Ce qui a fait jusqu'ici la gloire de la classe prolétaire,
 c'est que, dans tous les pays où elle se mélait aux questions
 publiques, elle luttait non seulement pour elle-même, mais )
 aussi pour cet idéal humanitaire qui, négligé par les grands
-de la terre, n'a jamais compter que sur l'appui des +48
+de la terre, n'a jamais pu compter que sur l'appui des +48
 petits et des opprimés.
 Loin de moi de vouloir nier la haute valeur de la doctrine marxiste, qui nous expose les grandes lignes de marche de notre armée; mais nous ne sommes pas seulement Se.
 
 des social-démocrates, nous sommes avant tout des hommes.
 Le Nihil humani a me alienum puto doit être notre de- “.
-vise; et où notre doctrine a le mérite de nous apprendre
+vise; et là où notre doctrine a le mérite de nous apprendre
 à garder une tête solide et un cerveau froid, malgré les
 entraînements du cœur, il peut y avoir des circonstances À À
 où nos sentiments les plus nobles, les plus élevés s'opposent si ardemment aux froides conclusions d'une politique
@@ -583,6 +619,7 @@ matiques. Si on l'y force néanmoins, on sera bien souvent,
 devant les surprises du moment, obligé de méconnaître la #.
 nature de l'homme, au lieu de tenir compte de toutes ses
 complications, de ses replis profonds, de ses beaux élans
+humanitaires.
 Voyons maintenant le côté pratique de la tactique de
 notre parti dans l'affaire Dreyfus: ce qui remue un monde
 entier ne peut pas laisser insensible un des partis politiques en France. Si les antisémites veulent assassiner le
@@ -608,7 +645,7 @@ sont encore ses adversaires.
 contre ceux qui sont au pouvoir et qui craignent de perdre
 
 leur prestige en reconnaissant leurs torts.
-Le Parti ouvrier, son antagonisme contre la classe dirigeante, sa critique générale du système, a l'occasion
+Le Parti ouvrier, vu son antagonisme contre la classe dirigeante, vu sa critique générale du système, a l'occasion
 de critiquer en même temps chaque cas spécial et de mener
 
 une opposition indépendante. C'est cette classe qui peut
@@ -617,9 +654,11 @@ lutter avec le plus d'énergie pour redresser les erreurs com-
 
 le système qui rendit ces crimes possibles et la classe qui
 s'en rendait coupable. Si d'un autre côté elle se résignait, elle
+deviendrait complice.
 
 Voilà les motifs qui m'obligent à donner à la première
 question, que vous avez bien voulu me poser, une réponse
+aflirmative.
 
 Dans quelle mesure le prolétariat socialiste peut-il participer au pouvoir bourgeois; et le principe de la lutte des
 classes s'oppose-t-il absolument, et dans tous les cas, à la
@@ -643,12 +682,12 @@ Nous voyons bien ce qui arrive. Non seulement les représentants de la classe ou
 les corps législatifs de l'État, de la province, de la commune,
 nous les voyons encore, comme maires, comme échevins,
 entrer dans les collèges administratifs. Même il arrive que
-où les fonctionnaires bourgeois sont élus par le peuple,
+là où les fonctionnaires bourgeois sont élus par le peuple,
 comme en Suisse, ils remplissent des fonctions judiciaires
-et policières. On peut conclure de que le peuple, plus son
+et policières. On peut conclure de là que le peuple, plus son
 pouvoir s'accroît, plus le suffrage universel acquiert de sigaification, plus la bourgeoisie sera obligée de céder en:
 partie son pouvoir au prolétariat. Le grand avantage d'un
-tel état de choses, la tâche du prolétariat dans la lutte
+tel état de choses, vu la tâche du prolétariat dans la lutte
 des classes, est que non seulement les hommes, dont il aura
 si grand besoin à l'heure définitive de la victoire, feront
 leur apprentissage dans l'école de la pratique, mais que,
@@ -658,7 +697,7 @@ collaboration de ces éléments également nécessaires.
 Jusqu'à quel point cette participation du prolétariat
 cialiste au pouvoir devra s'étendre, ceci dépend selon moi
 entièrement du cours des circonstances. Un parti dont la
-lutte consiste à prendre part à tout ce qui touche aux intérêts politiques et économiques du peuple est par même
+lutte consiste à prendre part à tout ce qui touche aux intérêts politiques et économiques du peuple est par là même
 obligé de pénétrer partout où ses intérêts pourront être
 sauvegardés. Une grève sur ce terrain-là équivaudrait à une
 trahison. D'ailleurs, je ne puis m'imaginer pour quelle raison les conséquences naturelles de nos efforts devraient
@@ -671,11 +710,12 @@ la petite bourgeoisie et des ouvriers, on peut gagner
 quelques courtes victoires pour les perdre bientôt après par
 suite du peu d'étendue de sa sphère d'influence, par suite
 surtout du manque de connaissances solides, du manque
+d'appréciation vraie de la situation, et de la tendance à se
 laisser entraîner par quelques phrases bien sonnantes..
 
 Il n'y a que ceux qui s'imaginent voir dans la tactique de
 sentiments d'une telle période une véritable force révolutionnaire, qui objectent à ce que les représentants du prolétariat socialiste pénètrent autant que possible dans les
-sphères du pouvoir bourgeois, afin de se vouer à un travail quotidien dépourvu de gloire, à un travail ardu qui leur
+sphères du pouvoir bourgeois, afin de se vouer là à un travail quotidien dépourvu de gloire, à un travail ardu qui leur
 est imposé. Le socialisme qui, dans le période de son enfance, se caractérisait surtout par sa tactique d'opposition
 et de critique, qui se contentait de prêcher une nouvelle
 foi et tàchait de soulever les masses du peuple, a depuis lors
@@ -689,7 +729,7 @@ négative, mais devient un travail de régénération sociale.
 
 Quoique sous ce rapport-là on ne puisse obtenir que de
 
-bien pauvres résultats aussi longtemps que le régime bourgeois se maintiendra, nous sommes obligés, le joug qui
+bien pauvres résultats aussi longtemps que le régime bourgeois se maintiendra, nous sommes obligés, vu le joug qui
 pèse sur le peuple et ses aspirations intellectuelles, de faire
 tous nos efforts pour obtenir ce qui peut être obtenu, sans
 cesser pour cela notre opposition et notre critique en face
@@ -724,7 +764,7 @@ production socialiste doivent se refléter dans les organes
 législatifs, c'est-à-dire nous montrer un déclin continuel du
 pouvoir politique de la bourgeoisie, et son remplacement
 continuel par l'autorité croissante du prolétariat.
-Et où dans la lutte des classes, comme dans chaque
+Et là où dans la lutte des classes, comme dans chaque
 lutte, plusieurs victoires partielles sont nécessaires en vue
 du triomphe définitif, il est évident que le parti socialiste,
 plus son autorité s'accroît, plus il se trouvera placé dans
@@ -739,7 +779,7 @@ lui accordant seulement en partie ce qu'il aurait voulu,;en -
 ce qu'il ne concerne pas seulement quelques points de tac-
 é tique législative, mais s'applique de fait aux tendances gouvernementales en général, au régime bourgeois tout entier.
 Le parti socialiste participant au pouvoir sous un régime
-bourgeois se déclare par homogène avec ce régime pour
+bourgeois se déclare par là homogène avec ce régime pour
 tout le temps que cette participation sera maintenue. Il n'a
 done plus toute sa liberté d'allures envers un système qu'il a
 pour mission de combattre et d'anéantir; à moins que la situation politique soit telle que le parti bourgeois doit se résigner à accepter toutes Les conditions posées parles socialistes.
@@ -762,8 +802,8 @@ universel pur et simple, surtout après les troubles populaires, amenés par les
 Surtout qu'on n'oublie pas que dans quelques pays le
 mouvement socialiste a pris des proportions telles que le
 parti peut être appelé à gouverner longtemps avant qu'il
-lui soit possible, la situation dans quelques pays de
-plus d'importance et les rapports internationaux en général, d'instituer un régime socialiste. Avant qu'on en soit
+lui soit possible, vu la situation dans quelques pays de
+plus d'importance et les rapports internationaux en général, d'instituer un régime socialiste. Avant qu'on en soit là
 les socialistes doivent-ils donc laisser la machine gouvernementale aux mains des partis progressistes, qui probablement voudront bien leur procurer les éléments prêts
 devenir les mannequins des socialistes? Ou bien voudrontils se charger eux-mêmes de la responsabilité de la situation donnée, en occupant la place qui leur est indiquée par
 
@@ -778,11 +818,14 @@ La Petite République du samedi 9 décembre publiait
 
 cette réponse:
 
+Paul Singer, député socialiste au Reichstag depuis 1884, représente
+
 la sixième circonscription de Berlin. Singer est un des porteparole les plus remarquables de la Social-Démocratie allemande,
 un de ses membres les plus influents. Il préside régulièrement tous
 les Congrès du parti avec un tact et une impartialité reconnus par
 tous, Ses discours au Reichstag sont toujours très remarqués par les
 coups adroits et décisifs qu'il porte à la réaction des Junkers et des
+bourgeois allemands.
 
 Appartenant par sa situation à la classe des riches commerçants,
 il a épousé la cause ouvrière à laquelle il consacre une activité
@@ -801,7 +844,7 @@ accord absolu avec le principe de la lutte de classes.
 A Aussi devons-nous encourager toute tentative ayant pour
 objet le bien de l'humanité et la liberté, sans nous demander
 d'où cette tentative vient.
-Il sans dire que nous avons l'obligation de soutenir le.
+Il va sans dire que nous avons l'obligation de soutenir le.
 parti bourgeois seulement en tant que cela n'entrave pas
 la propagation de nos idées politiques et économiques et
 sous la condition de rester pleinement fidèles à notre principe de la lutte de classes.
@@ -853,6 +896,7 @@ au ministère soit nécessaire pour cela.
 De par les considérations que je viens d'exposer, on peut
 dire que dans la société bourgeoise le principe de la lutte
 de classes est radicalement et dans tous les cas opposé à la
+participation au pouvoir ministériel.
 Recevez, chers camarades, des saluts fraternels de votre
 La Petite République du dimanche 31 décembre publiait ces deux réponses
 Le citoyen Belfort Bax est un des représentants les plus célèbres
@@ -880,7 +924,7 @@ fractions bourgeoises, mais qu'au contraire il peut être de
 son devoir de faire usage de sa force en faveur de la liberté
 politique ou de la justice bourgeoise. La liberté politique,
 c'est-à-dire l'élément qui suscite le plus généralement la
-lutte est, cela de soi, une question de vie, et si elle est
+lutte est, cela va de soi, une question de vie, et si elle est
 en danger, il faut mettre en mouvement tous les moyens
 et ne pas craindre de faire des alliances momentanées
 avec d'autres partis pour la sauver. Seulement, à mon avis,
@@ -896,6 +940,7 @@ erreurs. La vérité concrète ne se trouve que dans une synthèse, et cela est 
 pour toute autre chose. Dans les limites de la lutte de
 classes, nous restons quand même des hommes, quoique
 plus ou moins modifiés par la lutte, et dans ce sens la citation très connue de Térence: Homo sum, etc., garde sa
+pleine signification.
 
 La lutte de classes, quelle que soit sa puissance, ne suffit
 pas à la longue, n'arrive pas à nous dépouiller complètement de nos qualités humaines. Une participation dans
@@ -909,18 +954,20 @@ parti se trouvent lésés si on consent à devenir membre
 d'un gouvernement dont le but, quelque caché qu'il soit,
 est de maintenir le système capitaliste; en d'autres termes,
 si on accorde une collaboration active à un pouvoir de
+classe non socialiste.
 Mais, quelque arrêtées que soient mes opinions à ce
 sujet, je ne voudrais pas être taxé de juger sévèrement un
 camarade qui, dans cette question, a agi contrairement
 mon opinion; surtout étant donné que la question s'est
 présentée à lui d'une façon tout à fait imprévue et
 une époque où le parti, n'ayant jamais songé à l'examiner,
-n'avait naturellement la trancher.
+n'avait naturellement pu la trancher.
 
 Avec mes salutations fraternelles.
+LUDWIG MEYER
 
 Quoique de date récente, le mouvement socialiste dans les pays
-scandinaves a acquérir une importance telle qu'il y est devenu
+scandinaves a su acquérir une importance telle qu'il y est devenu
 un des facteurs les plus puissants de la vie sociale. Cela::e s'applique pas seulement au Danemark. En Norvège, d'où nous vient
 l'article qui suit, le parti socialiste, quoique moins fort qu'au
 Danemark, est une puissance avec laquelle tous les autr:s partis
@@ -936,7 +983,7 @@ Des circonstances imprévues et malencontreuses ont
 retardé cette réponse aux questions que vous m'avez fait
 l'honneur de me poser.
 
-Il sans dire, ce me semble, que la prise de possession
+Il va sans dire, ce me semble, que la prise de possession
 des pouvoirs publics est pour le parti socialiste d'une haute
 importance, encore qu'elle ne puisse être aujourd'hui que
 partielle. D'après moi, cette prise de possession partielle
@@ -961,7 +1008,7 @@ qui vous a fait poser la question, une chose est sûre: c'est
 que nous autres, socialistes du Haut-Nord, nous savons gré
 au citoyen Millerand de ce qu'il a déjà fait pour la cause
 du prolétariat socialiste depuis le peu de temps qu'il est
-ministre. Car la manière dont il a jusqu'ici exercer le
+ministre. Car la manière dont il a su jusqu'ici exercer le
 pouvoir gouvernemental fait déjà pressentir chez nous que
 son avènement au ministère servira d'exemple aux pays
 du Nord. Nous serions donc bien navrés, en Scandinavie, si
@@ -977,4 +1024,5 @@ Dreyfus. Ce qui aurait surpris dans un tel combat, ç'aurait
 l'énergie vitale du mouvement socialiste repose dans cette
 idée que nous combattons partout et toujours pour la justice.
 Recevez, chers citoyens, mes salutations fraternelles.
+Le Gérant : CnarLes PÉGuy
 Ce cahier a été composé par des ouvriers syndiqués

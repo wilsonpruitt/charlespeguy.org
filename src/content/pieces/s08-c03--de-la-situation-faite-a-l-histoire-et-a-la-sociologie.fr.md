@@ -5,7 +5,7 @@ lang: fr
 title: De la situation faite à l'histoire et à la sociologie
 author: charles-peguy
 isAvertissement: false
-wordCount: 19435
+wordCount: 15210
 ---
 de la situation faite
 dans les temps modernes
@@ -50,6 +50,7 @@ vai. contre un mandat de cinq francs
 tee aisse le catalogue analytiq
 AGE en attendant que ing Séries, I904-1909, on
 Doi de nos deuxièmes 4 la petite table Hs:
+— provisoirement, — la LA
 peut consulter, nous en avons établie'et me
 à ons ytique très somma du premier cahier de la 1148
 : nous avons publiée “00
@@ -104,6 +105,7 @@ de la méthode des cas rares, des cas uniques, des cas;
 
 éminents ou de représentation, des cas extrêmes, des
 cas suprêmes, plus particulièrement et proprement des SE
+cas limites.
 
 Ainsi linéaires, ainsi acheminées, nos recherches
 seront perpétuellement des recherches doubles, parce
@@ -164,8 +166,9 @@ soit la matière.
 
 Ainsi en ce qui concerne la certitude l'histoire est
 indépendante de la sociologie et la sociologie est indépendante de l'histoire; chacune des deux n'a que sa
+certitude à soi, s'il y en a; en ce qui au contraire con- :
 
-: cerne l'incertitude, l'histoire est indépendante de la
+cerne l'incertitude, l'histoire est indépendante de la
 sociologie, mais la sociologie est dépendante de l'histoire.:
 
 L'histoire a de l'incertitude et n'a point de certitude
@@ -200,6 +203,7 @@ que l'histoire soit incertaine pour que la sociologie soit
 incertaine; il suffit que l'histoire soit incertaine pour
 que la sociologie soit incertaine, et il ne suffit pas
 que l'histoire soit certaine pour que la sociologie soit
+certaine.
 Tout ce qui est gagné par l'histoire n'est gagné
 
 que pour l'histoire, et tout ce qui est perdu par l'histoire
@@ -208,10 +212,11 @@ Toute preuve de certitude administrée pour l'histoire
 n'est valable que pour l'histoire, et tout est à recommencer pour la sociologie superposée; toute preuve
 d'incertitude au contraire administrée contre l'histoire
 est automatiquement valable et rien n'est plus à recommencer contre la sociologie superposée.
+à Par un effet de ce mécanisme même et de ce jeu,
 toute recherche poursuivie sur l'histoire et sur la sociologie doit se poursuivre séparément sur lhistoire et
 séparément sur la sociologie, et elle doit commencer;
 par l'histoire, et n'entreprendre la sociologie que quand
-elle a épuisé ce qu'elle a obtenir de l'histoire.
+elle a épuisé ce qu'elle a pu obtenir de l'histoire.
 Comme il y a deux étages de difficultés, il doit y
 avoir aussi deux étages d'études.
 Dans un précédent travail, intitulé Zangwill, auquel
@@ -225,6 +230,7 @@ secours; parce qu'ils nous avaient été de quelque
 utilité; mais ce serait se ménager les déceptions les;
 plus graves que de s''imaginer qu'en général on à
 recevra des historiens beauéoup de secours dans cette
+recherche.
 
 J'entends des historiens qualifiés ou professionnels.
 Et c'est peut-être parce que Taine et Renan n'étaient
@@ -306,6 +312,7 @@ C'est pourtant cette ignorance qui paraît le plus Fee
 communément requise par le gouvernement de l'État Era,
 pour le choix des fonctionnaires qu'il nomme et
 qu'il prépose à l'enseignement d'État d'une histoire
+d'État.
 Combien plus intéressants, et combien plus utiles,
 En: généralement et encore beaucoup plus pour ce que
 nous voulons faire, ces jeunes professeurs des lycées
@@ -403,7 +410,7 @@ A quel point tous les instruments du monde, modernes, et tous les appareils, qua
 nulle, ne servent plus de rien, ne servent pas de rien,
 comme disait le vieux, à quel point en un mot, — en
 un mot d'un autre vieux, d'un plus vieux encore, —
-science sans conscience est la ruine de l'âme, on l'a
+science sans conscience est la ruine de l'âme, on l'a vu
 assez, récemment, par le scandale, d'ailleurs parfaitement inutile, provoqué par cet imposteur de Mathieu,
 ou Matthieu, un des plus grands imposteurs que la
 terre ait jamais porté. Je parle naturellement du
@@ -418,6 +425,7 @@ les professeurs. Pensez donc: s'ils allaient enseigner
 quelque atome de réalité, transmettre quelque atome
 
 de sens de la réalité. A leurs élèves. Il n'y aurait plus
+de gouvernement. Il sent bien qu'il y a là un ennemi, et
 l'ennemi le plus redoutable. Toute bureaucratie, rasse, à
 
 a en horreur et tient en persécution ce sentiment, ce.
@@ -510,7 +518,7 @@ le Babylonien et l'Assyrien; il connaît à fond les
 Égyptiens et leurs dynasties. Il n'a jamais Versailles;
 
 il en compte les degrés; il sait combien d'architectes
-; ont présidé à cet ouvrage; il sait le nom des architectes. Dirai-je qu'il croit Henri (Henri le Grand) fils
+; ont présidé à cet ouvrage; il sait le nom des architectes. Dirai-je qu'il croit Henri IV (Henri le Grand) fils
 de Henri III? Il néglige du moins de rien connaître aux;
 maisons de France, d'Autriche et de Bavière: quelles
 minuties! dit-il, pendant qu'il récite de mémoire toute
@@ -518,7 +526,7 @@ une liste des rois des Mèdes ou de Babylone, et que les
 noms d'Apronal, d''Hérigebal, de Noesnemordach, de
 Mardokempad, lui sont aussi familiers qu'à nous ceux,
 jamais été marié; mais personne ne lui apprendra que
-Ninus a deux femmes. On lui dit que le roi jouit
+Ninus a eu deux femmes. On lui dit que le roi jouit
 d'une santé parfaite; et il se souvient que Thetmosis,
 un roi d'Égypte, était valétudinaire, et qu'il tenait cette
 complexion de son aïeul Alipharmutosis. Que ne sait-il
@@ -576,6 +584,8 @@ sens et dans quelle mesure il peut connaître les dynasties
 allemandes et françaises. Dans quel sens et dans
 
 quelle mesure nous-mêmes pouvons dire que nous les
+
+connaissons.
 
 De cette étude, intitulée Zangwill, où pour partir
 
@@ -635,7 +645,7 @@ perdu dans le monde si tout le monde faisait de la métaphysique, et Descartes l
 fit que quelques heures par an; d'une manière générale À
 il vaut mieux qu'un historien commence par faire de
 l'histoire, sans en chercher aussi long. Autrement il n'y
-aurait jamais rien de fait. Il en de l'histoire comme
+aurait jamais rien de fait. Il en va de l'histoire comme
 de toutes. les autres occupations humaïnes. Un mathématicien qui resterait fasciné toute sa vie sur le postulat
 d'Euclide et sur les autres postulats et définitions
 mathématiques ne ferait peut-être pas avancer beaucoup
@@ -643,7 +653,7 @@ les mathématiques elles-mêmes, les sciences mathématiques. Et peut-être en o
 
 ne ferait-il pas avancer beaucoup la métaphysique non
 plus, s'il n'était point métaphysicien bien doué, s'il
-n'était pas philosophe. Un historien qui resterait A
+n'était pas né philosophe. Un historien qui resterait A
 . fixé sur une méditation de la situation faite à l'histoire
 ne ferait pas avancer beaucoup celte histoire. Et non
 plus la métaphysique, s'il n'était point doué, philo- À
@@ -655,7 +665,7 @@ ensemble au lieu des postulats, principes, définitions, DEL:
 conditions et limites, des situations faites, le savant;
 et l'artiste, s'accordant très libéralement tout cela, qui
 ( est demandé, considérant tout cela comme allant de
-soi, comme et entendu, partant de ce point précis
+soi, comme vu et entendu, partant de ce point précis
 redescendent incontinent le cours de leurs sciences a
 respectives et de leurs arts. Mais se situant également
 et ensemble avec eux à ce même point précis, à ce
@@ -663,7 +673,7 @@ point de difficulté, le philosophe s'y assied, et il n'en
 veut plus démarrer avant que d'avoir éclairei ces diff
 cultés, qui sont généralement inéclaircissables. De
 vient sa dignité, son prix, singulier, sa grandeur et sa à
-lamentable misère. De vient que -les autres le
+lamentable misère. De là vient que -les autres le
 méprisent et le redoutent, et quelquefois le haïssent, à
 haussent les épaules, mais quelquefois baissent les
 yeux. Et il en a pour sa vie entière, qui est une pauvre
@@ -680,7 +690,7 @@ sens, et presque par définition, puisque ce qu'il veut.;
 faire, c'est ce que l'on ne fera jamais, ce que nul ne
 réussira jamais bien ni tout à fait; et il n'aura jamais À
 une carrière, comme les autres, car il peut y avoir, il a
-y avoir des carrières de savants et d'artistes: il
+pu y avoir des carrières de savants et d'artistes: il
 aura jamais de carrières de philosophes et de métaphysicien. Et ces deux mots jurent d'être même imaginés ensemble. Il est donc, profondément, presque par
 définition, éternellement, un déclassé; je dirais un
 désœuvré, un gauche et emprunté, puisqu'il n'aura
@@ -690,6 +700,8 @@ essayer, partant de ce point, de remonter plus haut
 encore, tournant délibérément le dos aux autres qui
 descendent le courant, de remonter plus haut encore:
 dans des régions encore plus inaccessibles. Les autres
+suivent le fil de l'eau de l'art, et de la science, et de À
+la vie. Lui au contraire il a entrepris de remonter le ;
 courant de l'être. S'il peut. SE:
 Ce Telleest l'association provisoire précaire, plutôt apparente, et aussitôt après telle apparaît la dissociation
 profonde éternelle, réelle, de tout travail humain: au;
@@ -711,17 +723,19 @@ d'hommes à leur volonté montent et descendent. Mais "1
 les uns vont. Et les autres viennent. Les uns montent.
 Et ce sont les autres qui descendent. Et les véritable- LE
 ment très grands hommes ne sont peut-être que les très
-È rares génies qui ont le don d'aller et de venir comme
+È rares génies qui ont eu le don d'aller et de venir comme
 È des dieux par-dessus ce point de rupture humaine,
 d'aller et de venir en leur entière liberté par-dessus ‘Xe
 4 ce point de fatale divorsion, en leur entière unité par- À
 . dessus ce point de démembrement, d'une marche con- à
 à _tinue par-dessus ce point de capitale discontinuité. “4
-; Les autres prennent les occupations; les philosophes
+Ainsi Michelet. ;
+Les autres prennent les occupations; les philosophes
 se réservent, dans toute la force étymologique du mot, +28
 les préoccupations. Un homme comme Michelet cumule
 dans un courant et dans un tourbillonnement de vie “4
 d'une puissance insurmontable les occupations et la
+préoccupation.
 au Le jour que l'on voudra bien se demander un peu LA
 . … profondément ce qui fait un de ces hommes essentiels,
 un peintre essentiel comme Rembrandt, un musicien
@@ -757,6 +771,7 @@ reproches que l'on entend faire à Michelet, comme à
 Corneille, comme à Pascal, sont très précisément de;
 ceux que ferait à Beethoven quelqu'un qui ne serait
 pas musicien, à Rembrandt quelqu'un qui ne serait pas
+peintre.
 
 C'est-à-dire, ainsi que nous le démontrerons, quelqu'un
 dont il n'y a plus, absolument pas à s'occuper.
@@ -785,19 +800,23 @@ vont. Et les autres qui viennent. Ce sont les uns qui
 montent. Et les autres qui descendent. Et sans; #4
 doute vaut-il mieux qu'il en soit ainsi.:
 Nous savons par l'histoire des sciences, des arts et
+de la philosophie, surtout en ce que la troisième a eu
 de connexe aux deux premières, ou plutôt nous savons
 
 par l'histoire des savants, des artistes et des philosophes, #2
+surtout en ce que la troisième a eu de connexe A
 aux deux premières, que les savants et que les artistes il
 professionnels qui ont voulu se mêler de métaphysique
 y ont généralement fort mal réussi, et les savants, il
 faut leur faire cette justice, encore beaucoup plus mal, a
 s'il est possible, que les artistes. Il est fort heureux que
 les historiens professionnels n'aient généralement pas
+eu la pensée de se mêler de métaphysique, et même
 généralement de philosophie, car on ne voit pas de raïison pour qu'ils y eussent réussi davantage. Et ainsi.
 à nous aurions peut-être beaucoup plus de métaphysique
 et de philosophie, mais elle serait mauvaise; et nous
-é aurions, d'autant, beaucoup moins d'histoire, qui a
+é aurions, d'autant, beaucoup moins d'histoire, qui a pu
+être fort bonne.
 Les œuvres des autres sont telles qu'on voit fort bien
 comment un homme intelligent, à force d'intelligence,
 pourrait en faire autant. Il y suffirait, à la rigueur, d'un
@@ -826,6 +845,7 @@ pations d'historien et ses préoccupations de philosophe
 Tantôtilétait d'un côté, tantôt il était de l'autre. Tantôt ni
 il se mouvait dans ses occupations. Tantôt il se mouvaïit! DRE
 fe: dans ses préoccupations. Il était deux hommes. Mais ne
+jamais il ne passait de l'un à l'autre d'un mouvement
 continu. Tantôt il était d'un côté de ce point de discon- (oi
 tinuité. Tantôt il était d'un autre côté, de l'autre côté. DU
 Jamais il n'obtint, jamais il ne réalisa cette suppression
@@ -841,6 +861,7 @@ de nos historiens. Mais un Renan, justement par ce qu'il
 a de discontinué, de décontenancé, de désarticulé, nous
 sera particulièrement utile dans nos recherches. Il
 nous sera comme une planche anatomique préparée
+d'avance.
 
 Il faut bien se garder de confondre avec les génies
 véritables ces pseudo-génies qui ne font que nous en
@@ -875,7 +896,8 @@ analyse et se présente indissoluble.
 à C'est pour cela qu'un homme comme Renan nous « à
 apportera un concours presque uniquement précieux;
 ses incessantes plaisanteries, si souvent immodestes,
-. métaient pourtant que pour la modestie, et comme un
+. métaient pourtant là que pour la modestie, et comme un
+vêtement.
 Leurs habits sont aisés à faire; car, en ce doux AN
 … climat, on ne porte qu'une pièçe d'étoffe fine et légère, Hi:
 qui nest point taillée, et que chacun met à longs plis
@@ -1122,7 +1144,7 @@ du caractère même de cet homme: ici apparaît déjà,
 ici apparaît dans sa manifestation peut-être la plus
 grave cette prudence de Renan, qui empêche un homme
 de se mettre mal avec les puissants du jour, mais qui;
-le sauve aussi d'atteindre aux vérités, qui sont des per-
+le sauve aussi d'atteindre aux vérités, qui sont des personnes essentiellement compromettantes.
 Le caractère même de Renan apparaîtrait ici sous un à
 assez vilain jour. On me dit d'ailleurs que sans doute il
 ne faut pas traiter ce livre comme un livre de jeunesse, -
@@ -1133,6 +1155,7 @@ contestable, qu'il eût été jeune jamais. Il avait vingtcinq ans en 1848. Mais
 de tout le monde: c'étaient vingt-cinq ans de Renan; et
 les années de séminaire avaient compté double. Au moins
 comme avertissement, prétérition, timidité, méfiance,
+contrariété intérieure, analyse, pénétration, confession,
 retour sur soi-même, et sur les autres, défiance de soimême et des autres, désenchantement, enseignement de
 silence, leçon d'extrême prudence. Connaissance du
 monde et des dangers qu'il y a dans la vie. C'est-à-dire,
@@ -1154,9 +1177,10 @@ de la vérité, une fois connue, ce qui est le premier degré
 du courage. Il n'y a pour ainsi dire aucun homme qui,
 pour la même vérité, rompe derechef avec les amis politiques nouveaux qu'il s'est faits en rompant, pour cette
 vérité, avec ses anciens amis politiques. Ce qui serait le
-deuxième degré du courage. Mais je ne mets ce
+deuxième degré du courage. Mais je ne mets là ce
 
 deuxième degré que pour la symétrie, et je ne me dissimule point qu'il est proprement ce que les mathématiciens nomment un cas imaginaire. Nullement un €as
+historique, réalisé, réel.
 
 Je crois que l'on trouverait aisément dans l'histoire:
 du monde un très grand nombre d'exemples de
@@ -1169,7 +1193,7 @@ ayant accompli ce premier sacrifice, et s'apercevant
 ensuite, comme il arrive communément, que leurs
 nouveaux amis ne valent pas mieux que les anciens,:
 que leurs deuxièmes amis ne valent pas mieux que les:
-premiers, aient le deuxième courage de sacrifier
+premiers, aient eu le deuxième courage de sacrifier
 aussi délibérément leurs deuxièmes intérêts, leurs
 deuxièmes amitiés. Malheur à l'homme seul, et ce
 
@@ -1181,18 +1205,20 @@ retentissement, ils se font généralement des partisans
 4 de l'autre moitié du monde, qui ne demande pas mieux
 que d'être antagoniste à la première. Mais si, pour
 l'amour de cette même vérité, ils vont se mettre sottement à rompre avec cette deuxième moitié, qui sera
+À leurs partisans ?
 Ils ne sont point des amis du genre humain, non, cela
 à serait indigne d'eux. Et de leur courage. Mais ils vou-
 . draïent bien demeurer les amis de la moitié du genre
+À humain.
 De cette véritable loi historique, au seul sens que
 
 nous puissions reconnaître à cette insidieuse expression;
-si de loi historique, nous avons la plus récente et la
+si de loi historique, nous avons eu la plus récente et la
 plus éminente illustration dans cette affaire qu'à présent nous avons le droit de retenir, aujourd'hui qu'une
 . liquidation et qu'une réhabilitation générale définitive- à
 ment l'a fait entrer dans le domaine de l'histoire, défi- fe.
 4 nitivement l'a figée, l'a enterrée dans le passé; nous a
-1 en avons donc le plus illustre exemple, le cas
+1 en avons donc eu le plus illustre exemple, le cas
 exemplaire le plus illustre dans cette immortelle affaire
 Dreyfus, qui fournira sans doute à l'historien les illus-
 4 trations les plus éclatantes d'un très grand nombre de;
@@ -1212,9 +1238,10 @@ cesse qu'ils ne fissent à leur tour un gouvernement
 
 antidreyfusiste. Et le peuple naturellement les suivit.
 
-Parce que le peuple naturellement du côté de la
+Parce que le peuple naturellement va du côté de la
 
 puissance. Et non pas du côté de la justice ni de
+la vérité. Ou il ne va du côté de la justice ou de la vérité
 
 que pourvu qu'elles soient accompagnées de puissance,
 ou qu'elles promettent, qu'elles annoncent un très prochain accompagnement de puissance. Les intellectuels
@@ -1234,8 +1261,11 @@ très prochain accompagnement de puissance. Ils aiment
 bien, somme toute, ils aiment surtout avoir, exercer le
 gouvernement. Ils ont un faible pour le gouvernement, à
 mais particulièrement quand c'est le leur, et qu'il ne
-s'agit plus que de gouverner tout le monde. pour
+s'agit plus que de gouverner tout le monde. Or pour
 exercer le gouvernement, dans nos sociétés démocratiques, et même dans les autres, il vaut mieux,
+
+en principe, être du côté où il y a beaucoup de
+monde.
 
 Tel fut le mécanisme, schématisé, de cette immortelle;
 À affaire Dreyfus, tel est le mécanisme, schématisé, de
@@ -1291,6 +1321,7 @@ la moitié d'un monde s'était un instant réclamée, continuera comme elle pour
 qu'il y a de plus fort, depuis qu'elle chemine ainsi, c'est
 qu'il ne soit jamais arrivé que cheminant ainsi au
 hasard des routes humaines elle se soit complètement
+perdue.
 Ce qu'il y a d'inexplicable dans le monde, ce n'est
 point l'erreur, ce n'est pas tant la vérité, que cette singulière survivance et cet acheminement de la vérité.
 Je dis ennemis infiniment pius ennemis, parce que si
@@ -1314,6 +1345,7 @@ Ou plutôt quand une ancienne majorité d'hommes, suivant sa route politique, fa
 de celui que cette petite compagnie à son tour devenue
 À grande, cette minorité devenue majorité, quand à son
 tour elle fausse compagnie à la même misérable vérité
+voue aux quelques misérables solitaires à
 qui, rompant de nouveau, ne craignent point de continüer d'accompagner une vérité désormais solitaire. Il;
 : semble que cette deuxième rupture, dénonçant la de
 première, la remontant, la désavoue pour ainsi dire et
@@ -1344,6 +1376,7 @@ multipliaient infiniment l'une l'autre, l'une par l'autre.
 Ils pouvaient à la fois être heureux autant et plus que
 des conservateurs, que les autres conservateurs, et,
 comme révolutionnaires, mépriser les anciens conservateurs. Et voilà. qu'en deux ou trois ans tout serait à
+recommencer ?
 
 Juste au moment où ils commençaient à faire cette
 fin, où ils commençaient à réussir.
@@ -1360,15 +1393,16 @@ ensemble toutes les incommutables joies du vieil
 orgueil. Ils ont été des héros, peut-être authentiques, —
 une fois dans leur vie. Mais ils ne savaient pas ce que
 c'était, la première fois, quand ils ont entrepris d'être
-. des héros. Et ils ont tellement peur, cette fois-là,
-. quand ils ont ce que c'était, que d'être des héros,
-quand ils ont comme c'était fatigant, et dangereux,
+. des héros. Et ils ont eu tellement peur, cette fois-là,
+. quand ils ont vu ce que c'était, que d'être des héros,
+quand ils ont vu comme c'était fatigant, et dangereux,
 et qu'il pouvait vous arriver malheur, qu'ils se sont
 bien juré dans le fond de leur cœur, à eux-mêmes, qu'il Le
 
 n'y a pas de danger, qu'on les y reprenne. Mais pour
 . garder tout de mème l'orgueil, dans leur nouvelle situa- à
 tion, ils ont imaginé de faire de l'héroïsme à vie une 5 » fonction d'État, et ils se sont faits et ce sont eux les:
+fonctionnaires héros inamovibles.
 Ils ont ainsi gardé tout. à
 C'est pour cela qu'ils ne pardonnent point à ceux qui;
 . font la deuxième sortie, le deuxième saut. Juste au mo- À
@@ -1393,6 +1427,7 @@ confirment, et qui se marient dans le grand monde.
 Ils éveillent, ils réveillent vraiment de fâcheux souvenirs. Ils vous délégitiment, d'un geste, d'un rappel, une
 première opération qui ne demandait qu'à se légitimer.
 Ils sont les perpétuels parents pauvres, inévitables, des
+révolutions parvenues.
 
 Ils sont ceux que l'on nommait: ces espèces.
 
@@ -1444,6 +1479,7 @@ soit, en ce sens, une apostasie et une renégation perpé-
 . ment infidèle à toutes les incessantes, successives, infa-
 - tigables renaissantes erreurs. Et l'homme qui veut
 demeurer fidèle à la justice doit se faire incessamment
+infidèle aux injustices inépuisablement triomphantes.
 Cette perpétuelle infidélité est d'autant plus difficile à À
 tenir, — j'entends cette expression au sens où l'on dit:
 . tenir sa foi, — que les puissances modernes ont des
@@ -1501,9 +1537,10 @@ un accueil enthousiaste, à défaut même de la simple À
 bonté, à défaut d'un accueil simplement bienveillant,
 au moins un combat, une bataille, la guerre, le débat,
 tout plutôt qu'un de ces silences comme le monde
-moderne seul a en organiser autour des œuvres et pe.
+moderne seul a su en organiser autour des œuvres et pe.
 … des hommes qui auraient seulement l'air de faire sem-
 .… blant d'être capables d'être suspects de vouloir seulement commencer à marcher contre les superstitions
+modernes.
 Les haiïines intellectuelles modernes ont adopté, ont
 emprunté tout l'arsenal des haïnes politiques anciennes À
 et modernes, et notamment des haines politiques
@@ -1547,6 +1584,7 @@ mais ceci sera proprement, devant l'éternité, le chef- #2
 d'œuvre des temps modernes.
 , Au moins les anciennes sanctions n'étaient-elles point
 hypocrites. Elles désignaient celui qu'elles voulaient ni
+frapper.
 
 Ainsi ont commencé de nous apparaître au courant
 _de ce premier cahier; sous cette forme, sous cette figure
@@ -1556,6 +1594,7 @@ recherches les premiers linéaments du massif mon- il
 tagneux, les premiers profils, et ces dents, ces découpures, ces profilements bleus, par qui s'annoncent au 1"
 
 voyageur en marche, à l'homme de la plaine, les LS)
+ET à AUS
 4 mobiles montagnes; ainsi ont commencé -de se dessiner les premiers tracés de l'énorme question, du
 système, comme disent nos géographes, du problème "3)
 . puissant et statutaire qui fera comme le réduit central
@@ -1574,7 +1613,7 @@ Cette ancienne question, cet ancien problème, on peut
 dire qu'il est aujourd'hui à peu près complètement #4
 résolu. Pour cette question particulière de Renan, pour
 cette question critique et centrale, dans ces cahiers
-même nous avons la bonne fortune d'en lire et d'en A
+même nous avons eu la bonne fortune d'en lire et d'en A
 publier une solution, historique, sensiblement complète,
 un énoncé, historique, sensiblement parfait dans le
 cahier que nous avons fait de l'inauguration du monument de Renan à Tréguier, des mains de notre collaborateur et de notre ami René Litalien. A
@@ -1588,8 +1627,10 @@ parfaite qu'enfin elle est trop parfaite.
 Le problème n'a pas seulement cessé d'être intéressant,
 1 pour nous. Il a disparu. Il a été comme étouffé, comme
 sis sous la solution. La solution, trop grosse
-commère, s'était par mégarde assis sur le plat pro-
+commère, s'était par mégarde assis sur le plat problème.
+LASER
 Alors apparaît, dans le silence et dans l'aplatissement de l'ancien problème, dans l'effacement de cet
+ancien problème aujourd'hui épuisé, vidé, défait,
 passé, alors apparaît au loin le nouveau problème, le: Es.
 problème de la génération présente, infiniment plus
 difficile, quand ce ne serait que parce qu'il est un pro-
@@ -1620,7 +1661,11 @@ monde, quel qu'il fût, il aurait toujours été meilleur
 que ce monde moderne, les introducteurs, füt-ce très
 lointains et très perdus, de n'importe quel autre monde,
 à venir, d'un tiers monde, d'une tierce création, d'une
+tierce Rome.
 Tout eût mieux valu, et infiniment, que ce monde
+moderne, historique, scientifique, sociologique,
+blement bourgeois.
+Si Renan et à sa suite et par le ministère de sa
 représentation le monde moderne entier ne s'étaient
 pas engagés dans cette voie d'être le monde moderne,
 comme nous le connaissons, comme et tel que nous
@@ -1644,6 +1689,8 @@ fréquente. C'est la situation de beaucoup d'hommes
 et l'on pourrait presque dire aujourd'hui de beaucoup
 de peuples.
 
+Il n'y a de problème que, mais il y a un problème
+
 énorme, un problème de relation et de comparaison,
 parce que du même geste qu'ils quittaient l'Église, du
 
@@ -1662,6 +1709,8 @@ nous acceptons parfaitement que Renan se soil dés-
 
 14 cisme, de recevoir et de donner les enseignements chrétiens et particulièrement catholiques. Cela, c'est une
 
+à arles
+
 4 affaire classée. Ce qui est nouveau, ce qui fait un fait De
 (Or nouveau, ce qui fait le problème, ce qui fait nos étonnements, commencements, sinon de toute science, au
 moins de toute étude, ce n'est point ce désabonnement.
@@ -1676,6 +1725,11 @@ Il a été tiré de ce cahier treize exemplaires sur
 whatman ainsi distribués:
 premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de limdix exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement.
+
+et huit exemplaires d'auteur numérotés a,
+exemplaires d'auteur.
+
 Tous nos exemplaires sur whaiman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos à
 tirages d'exemplaires sur whatman sont rigoureuse- À Le
@@ -1691,6 +1745,7 @@ derie Mayeur (Allainguillaume et compagnie suecesseurs) 21, rue du Montparnasse,
 rez-de-chaussée, Paris, cinquième arrondissement. me
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît:
 dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonne- ne
@@ -1700,6 +1755,7 @@ l'année, mais l'abonnement ainsi souscrit est, de droit,
 valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle à
 pendant le cours de cette série
+Paris, départements, Alsace-Lorraine,
 maire........... Autres pays de l'Union postale universelle....... vingt-cinq francs
 Abonnement sur whatman... cent francs pour tous pays
 Les exemplaires sur whatman, tirage non réimposé,

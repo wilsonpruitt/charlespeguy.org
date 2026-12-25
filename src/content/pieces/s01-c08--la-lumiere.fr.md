@@ -5,7 +5,7 @@ lang: fr
 title: La lumière
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 5001
+wordCount: 4705
 ---
 *Jérôme et Jean Tharaud*
 
@@ -18,7 +18,8 @@ passent sur la lune si légers qu'ils se fondent dans
 sa clarté. Le ciel est profond et les étoiles semblent
 lointaines, lointaines comme les mages de l'Orient.
 — Et l'horizon, devant nous?
-— À notre droite, c'est la mer?
+— Une forêt. —
+À notre droite, c'est la mer?
 — La mer — à l'endroit où elie se confond avec
 le ciel, une trace lumineuse.
 ù — Assez, maître, assez: je ne puis pas vous comprendre. Vos paroles irritent ma douleur. Je suis
@@ -108,14 +109,15 @@ Mais le souvenir de ces paroles — l'amitié se
 rompt entre des êtres qui n'ont pas les mêmes pensées — abolit la joie de Clément.
 
 . la lumière
-L'étonnement triste qu'il avait dans son enfance à sentir Reims et Majorel ennemis s'expliquait.
+L'étonnement triste qu'il avait eu dans son enfance à sentir Reims et Majorel ennemis s'expliquait.
 1 se demanda avec tristesse
 — Si ces deux êtres sont devenus ennemis pour
 des idées, de qui suis-je l'ennemi?
 Ils furent dérivés par le mauvais temps et les courants très loin de la côte. Quandune accalmie arriva
 Braine et Majorel se mirent à la rame. Vers le matin
 ils aperçurent des falaises.
-— Vous tentez Dieu.
+Reims attendait au —
+Vous tentez Dieu.
 Debout dans le bateau Majorel lui tendit Clément
 à bout de bras.
 à Ils revinrent ensemble. Avant de frapper à la
@@ -127,7 +129,8 @@ Clément devina au frémissement de ses lèvres qu'il
 une inquiétude.
 — C'est parce que je t'aime que mon cœur est en
 peine. Je sens mourir en toi des choses que j'aurais
-— Je ne sais ce qui meurt en moi, mais je vous
+voulues éternelles. —
+Je ne sais ce qui meurt en moi, mais je vous
 garde tout mon cœur.
 
 L'abbé Reims se tut. Il aurait voulu parler de sa
@@ -137,18 +140,21 @@ compris. Il se décida enfin
 désirable si elle était morte depuis mille ans. Aime- À
 rais-tu les dieux païens si tu les savais vivants
 quelque part? Tu crois aimer la vie et tu n'aimes
-que la mort. Majorel n'a dans le monde que des
+que la mort. Majorel n'a vu dans le monde que des
 musiques, des tableaux, des statues, des paysages: à
 la réalité vivante de son âme et des âmes voisines
-lui a toujours été inconnue. Il n'a jamais de remords et n'a jamais voulu avoir de pitié. C'est lui
+lui a toujours été inconnue. Il n'a jamais eu
+de remords et n'a jamais voulu avoir de pitié. C'est lui
 le véritable, le seul aveugle. Clément, je t'en prie,
 ne sois pas cet aveugle.
 — Je ne puis croire aux promesses divines.
 — Le Christianisme est une vie. Si tes pensées et
 tes actes sont chrétiens ton Espérance deviendra
+chrétienne.
 Un jour, Majorel dit à Clément:
 — Quittons cette ville. Je veux t''emmener dans
 un pays où il reste des vestiges merveilleux de
+beauté passée.
 L'abbé s'opposa à ce voyage.
 — Cet enfant n'est pas le vôtre — sa mère me l'a
 confié comme à vous.
@@ -166,7 +172,8 @@ est le plus irrémissible des péchés.
 Clément écoutait tristement cette dispute.
 Majorel força son silence.
 — Il faut choisir entre les pensées de l'abbé et les
-— Vous êtes impitoyable et jaloux. Comment
+miennes. —
+Vous êtes impitoyable et jaloux. Comment
 choisirais-je entre vos deux amitiés? Puis-je partager mon cœur? Comment choisirais-je entre vos
 
 la lumière
@@ -174,10 +181,14 @@ pensées? Elles forment en moi une confuse harmonie. Quand je les isole, les vô
 m'effraient — celles de l'abbé me rassurent — elles
 sont d'accord avec mes plus lointains souvenirs.
 Majorel s'imagina que Clément cherchait des
-— Va, ne crois pas me tromper — je vois maintenant à qui ton esprit et ton cœur sont liés. De-
+détours —
+Va, ne crois pas me tromper — je vois maintenant à qui ton esprit et ton cœur sont liés. De-
 
 meure avec l'abbé — qu'il déforme ton cerveau à sa
 guise. Je ne le gênerai plus. J'aurais souhaité seulement que tu refusasses plus franchement de me
+suivre.
+
+sortit.
 
 Clément entendit ses pas sur le trottoir.
 
@@ -187,7 +198,9 @@ Par la fenêtre ouverte Majorel entendit ces paroles. Il répliqua
 — Si tu ne l'es pas, prends bien garde de ne pas
 le devenir.
 
-— Excuse un homme que la passion emporte.
+Reims: —
+
+Excuse un homme que la passion emporte.
 J'avais peur que tu ne m'abandonnes. Je te croyais
 très loin de moi.
 
@@ -207,10 +220,12 @@ aux stridences des ponts de fer, à l'écoulement.
 grave des écluses, les tranchées au déchirement de
 l'air, les tunnels au vacarme assourdi, aux bouffées
 de fumées humides, les plaines à la régularité du
+vent.
 
 La tombée du soir fut glorifiée par une harmonie
+d'eaux courantes. —
 
-— Où sommes-nous?
+Où sommes-nous?
 
 — Dans la montagne. Le train suit le fond d'une
 vallée étroite. Tu entends le torrent au-dessous de
@@ -224,8 +239,9 @@ _. — En plein travail. L'industrie moderne des
 hommes ne trouble pas le silence des monts.
 
 Le froid devint très vif. Ils ne perçurent plus de
+épars. —
 
-— La montagne s'élève à plus de mille mètres
+La montagne s'élève à plus de mille mètres
 dans la nuit. La neige qui la couvre est encore
 dure. Et c'est pour cela que les eaux se sont tues.
 
@@ -250,7 +266,7 @@ levé l'ancre la dernière. Des vierges et des enfants
 chantent à la proue. Des chevaliers veillent sur un
 calice, l'épée et la lance au poing. Combien de
 temps encore les gens de cette terre verront-ils fuir
-à l'horizon les voiles noires de la galère chré-
+à l'horizon les voiles noires de la galère chrétienne ?
 
 Clément n'écoutait plus Majorel — il murmura
 — La mer d'Ulysse et de saint Paul!
@@ -287,12 +303,14 @@ Mais si personne n'entend l'harmonie des Sphères, "OP
 c'est que leur musique est continue.
 — Ce fut lui qui créa, sous une discipline austère,
 ce collège de savants qu'une brutalité ignorant.
-— Socrate vint détourner les philosophes de
+dispersa. —
+Socrate vint détourner les philosophes de
 l'étude des phénomènes naturels pour les intéresser
 à de misérables cas de conscience. — IL fut l'ini__ tiateur imbécile au scrupule.…..
 ‘DH Ils s'entretinrent souvent ainsi d'hommes
 oubliés: émus d'entendre encore résonner à leurs
 oreilles l'écho de paroles prononcées il y avaitsi
+longtemps.
 
 la lumière
 Après avoir monté tout un jour, ils arriverent, le
@@ -311,10 +329,12 @@ les murs de la Chartreuse d'Emma.
 
 — La route qui descend parmi des orangers, des
 myrtes, des pins, des treilles, des cyprès, des
+platanes. —
 
-— D'où nous sommes, vous ne pouvez pas voir
+D'où nous sommes, vous ne pouvez pas voir
+Florence? —
 
-— Cela est impossible.
+Cela est impossible.
 
 Ils suivirent la crête des monts et ne traversérent
 pas la ville des musées. Majorel voulait éviter
@@ -328,6 +348,7 @@ l'étape quand la nuit tombe, du bon vin qu'ils
 buvaient dans les auberges, des mots sonores dits vue
 par les gens qu'ils croisaient sur les routes. Souvent
 s'arrêtait pour entendre, dans les bourgs, des
+paysans musiciens.
 
 Dans la solitude des cloîtres il suivit avec ses
 doigts, sur des pierres tombales, mainte efligie-en
@@ -337,6 +358,7 @@ d'une vierge ou d'un saint; ou bien il découvrit
 dans les herbes d'un théâtre antique, un tronc
 de colonne, un cippe abattu, la tête d'une déesse
 mutilée, le torse, les bras, les jambes éparses d'un
+athlète.
 
 Cette beauté qu'il comprenait par la caresse, le
 faisait rêver des mystères, des couleurs et des lignes.
@@ -349,6 +371,7 @@ et la reine intercédérent pour le misérable.
 Les Échevins répondirent brutalement
 . — Cet homme a mérité d'être pendu: ilsera pendu
 à moins que vous ne rachetiez sa vie pour cent
+ducats.
 
 la lumière
 Le roi et la reine fouillèrent dans leurs escarcelles, ils n'avaient que soixante-treize ducats. La
@@ -359,13 +382,16 @@ sa dirent
 Et l'on était en train de le hisser par les aisselles
 quand un page s'écria
 — Fouillez cet homme; il a peut-être l'argent sur
+lui.
 On le fouilla il avait juste dans la poche les trois
+ducats.
 Le soleil avait disparu derrière une bande de
 cyprès: Majorel poussa la porte de la chapelle. Il
 vit l'aveugle qui passait délicatement ses paumes et
 le bout de ses doigts sur le mur.
 Clément sentit, derrière lui, une présence. Il
-— Maître, est-ce vous?
+demeura immobile. —
+Maître, est-ce vous?
 — C'est moi.
 Clément se jeta dans les bras de Majorel et lui
 dit avec des pleurs de rage:
@@ -386,6 +412,7 @@ scintillaient des écailles, des coquillages, des
 varechs, apparaissait glacée d'argent et miroïtante
 sous le soleil.
 Clément écoutait l'âme abandonnée à la musique, sa tristesse muée en sérénité, sa sérénité en
+joie.
 Debout près de Majorel, les mains sur ses épaules,
 il ramena sa tête contre la sienne.
 — Maître vous ne m'aviez jamais joué cette symphonie. Comme elle est belle!
@@ -410,7 +437,8 @@ Quand la violence de sa passion fut tombée, il
 commença le début redoutable que tu as entendu,
 et que lui n'entendait pas, qu'il n'a jamais entendu.
 mesure qu'il créait la paix lui était revenue et la
-— Tu as entendu, à la fin, ce triomphe de bonheur.
+joie. —
+Tu as entendu, à la fin, ce triomphe de bonheur.
 — Vous avez raison, maître, il est vain de se
 plaindre. Mais Beethoven imaginait les sons: il se
 souvenait! Moi je n'ai la mémoire de nulle couleur.
@@ -424,6 +452,7 @@ pareil à un homme qui sortirait d'un sépulcre où on
 l'aurait enfermé vivant. Je n'avais jamais entendu
 un son, senti une fleur, tâté une forme heureuse.
 Tous mes sens s'ouvrent à la vie: ilme sembleque
+je vois.
 Zachée: Vous voyez bien. La nature l'enveloppe:
 de ses maléfices. Reims écrivit à madame Saint-Adjutory: « Revenez vite. La foi de Clément chancelle à
 comme une église où l'on ne dit plus la messe depuis
@@ -432,11 +461,15 @@ Majorel et Clément durent revenir.
 — Clément, ta mère arrive ce soir par le paques
 bot des Indes,:
 
+Ent Va CET
+
 la lumière
 Majorel et Clément rencontrèrent l'abbé sur le
-— Pourquoi m'avez-vous trahi?
+quai. —
+Pourquoi m'avez-vous trahi?
 , — Je n'ai pas voulu que tu t'endurcisses dans le.
-— Vous savez si j'aime cette terre? Par votre
+péché. —
+Vous savez si j'aime cette terre? Par votre
 à faute il faudra que je parte loin d'elle. Une lumière
 éclatante blessera mes yeux, une nature violente
 écrasera ma faiblesse, des spectacles que je sentirai
@@ -457,7 +490,7 @@ sur eux.
 souvenir du départ de sa famille et son désespoir
 [ne quand il avait envoyé son baiser d'adieu aux
 
-grants. Aurait-il penser alors que le retour de sa
+grants. Aurait-il pu penser alors que le retour de sa
 mère lui serait si indifférent, si hostile? Il essaya de
 RTE « s'entraîner à la tendresse, en rappelant des his- nu.
 toires de son enfance. — Une chute dans une cour “10
@@ -497,9 +530,11 @@ tu m'avais ménagé tes baisers.
 jamais été séparés. Tu es l'enfant que j'ai laissé,
 mon véritable enfant, n'est-ce pas l'abbé?
 Reims répondit après une seconde d'hésitation
-— N'est-ce pas Majorel?
+— Oui madame. —
+N'est-ce pas Majorel?
 Majorel ne répondit pas.
-— Pourquoi mentir! Vous l'abbé par des paroles
+Clément s'écria —
+Pourquoi mentir! Vous l'abbé par des paroles
 et vous maître par du silence! Vous savez bien l'un
 et l'autre que je ne suis plus chrétien.
 — L'abbé me l'avait écrit; mais je ne pouvais, je
@@ -512,10 +547,10 @@ pour moi.
 — Elles sonneront de nouveau pour toi quelque
 jour. Tu feras avec ton père, avec tes frères, avec bi:
 moi les prières du matin et du soir. Laissez-nous
-tous les deux, vous, qui n'avez pas défendre
+tous les deux, vous, qui n'avez pas su défendre
 l'âme que je vous avais confiée, et vous, qui me “al
 l'avez volée. Vous m'avez trompée tous les deux. Ma
-— Mère, ne soyez pas injuste pour ces deux hommes. Ils m'aiment de tout leur cœur. Ils m'ont peut-
+— Mère, ne soyez pas injuste pour ces deux hommes. Ils m'aiment de tout leur cœur. Ils m'ont peutêtre trop aimé.
 Reims et Majorel s'éloignèrent ensemble, et pour
 la première fois depuis le temps lointain où ils
 vivaient à l'Université, ils se sentirent l'un pour
@@ -544,18 +579,23 @@ tourbillonnantes autour du bateau..
 — Voit-on encore la terre?
 — On la voit toujours.
 À Le soleil se coucha que la terre n'était pas encare
+disparue. —
 
-— Je n'aurais jamais cru que la terre fût si longue
+Je n'aurais jamais cru que la terre fût si longue
+à disparaître. —
 
-— Elle est tout à fait disparue maintenant, —
+Elle est tout à fait disparue maintenant, —
 descendons dans les cabines — il se fait tard.
 
 — La nuit doit être pleine d'étoiles?
+
+Le Gérant : CHARLEs
 
 Ce cahier a été composé par des ouvriers syndiqués
 
 Suresnes. — Imprimerie G.-A. Riciann Compagnie, 9, rue du Pont, —
 en abonnant leurs amis et toutes personnes à qui ces
+cahiers
 en nous donnant des abonnements à servir à des personnes à nous indiquées d'ailleurs par nos correspondants ou par les « Journaux pour tous
 en nous donnant les noms et adresses des personnes
 qui nous servirions utilement des abonnements éventuels
@@ -573,6 +613,7 @@ Administration et rédaction le lundi et le jeudi, de
 Nous publions vraiment notre état de situation: nous
 avons tiré le septième cahier à Soo exemplaires;
 tuits et 29 exemplaires d'abonnements annuels gratuits
+payés d'ailleurs,
 rous l'avons envoyé à 146 abonnés ferme,
 et nous avons fait 5 1 services, dont 6 aux imprimeurs.
 
@@ -586,7 +627,7 @@ fermes et les abonnements gratuits payés d'ailleurs
 fous avions donc au 28 février un;
 L'établissement des cinquième et
 Nos recettes ont donc monté à environ
-A Nous avons donc en mars un.
+A Nous avons donc eu en mars un.
 égal à environ 33°, de nos dépenses.
 Au 31 mars les souscriptions et les abonnements
 nous dvaient donc donné...:..... 2.770 fr.

@@ -5,7 +5,7 @@ lang: fr
 title: Danton, trois actes
 author: romain-rolland
 isAvertissement: false
-wordCount: 26404
+wordCount: 25891
 sourceProvenance: "Wikisource (Danton_(Romain_Rolland), status=validated); pulled 2026-05-27"
 ---
 
@@ -1141,7 +1141,7 @@ Allons, et que la République épouvante le monde du fracas de sa chute !…
 
 La chambre de Robespierre, dans la maison Duplay. Une croisée. Deux portes. Les murs blancs et nus. Un lit de noyer, avec des rideaux en damas bleu à fleurs blanches. Très modeste bureau. Quelques chaises de paille. Casier servant de bibliothèque. Quelques fleurs dans un verre, sur l’appui de la fenêtre. Sur le devant de la scène, au milieu, un petit poêle, avec une chaise d’un côté, un escabeau de l’autre. La porte de gauche mène au cabinet de toilette des Duplay. La fenêtre donne sur une cour où travaillent des menuisiers. On entend le bruit des ouvriers qui clouent, rabotent et scient. Robespierre est seul, assis à son bureau.
 
-  
+SCÈNE PREMIÈRE
 
 MADAME DUPLAY, ROBESPIERRE MADAME DUPLAY, ouvrant la porte.
 
@@ -2594,7 +2594,11 @@ Vous êtes un aristocrate. Votre fortune date de vos relations avec la cour, et 
 
 HÉRAULT.
 
-Sauf un point : la divulgation des secrets d’État, que je nie formellement, et que je vous mets au défi de prouver, tout le reste est exact. Je le reconnais hautement.
+Sauf un point : la divulgation des secrets d’État, que je nie formellement, et que je vous mets
+a) UNE FILLE. — Ah! il est bel homme!
+UNE TRICOTEUSE. — C'est encore un faraud de l'ancien régime !
+
+au défi de prouver, tout le reste est exact. Je le reconnais hautement.
 
 LE PRÉSIDENT.
 
@@ -2642,7 +2646,11 @@ L’âge du sans-culotte Jésus, quand il fut sacrifié : trente-trois ans.
 
 LE PRÉSIDENT.
 
-Vous êtes accusé d’avoir diffamé la République. Vous avez calomnié les actes de l’État, comparé la gloire où nous vivons aux turpitudes des Césars romains. Vous avez réveillé les espérances des aristocrates, excité le soupçon contre la nécessité des répressions, entravé l’œuvre de la défense nationale. Avec une humanité simulée, que dément votre caractère passé, vous avez voulu ouvrir les prisons aux suspects pour submerger la République sous le flot des vengeances de la contre-révolution. — Qu’avez-vous à répondre ?
+Vous êtes accusé d’avoir diffamé la République. Vous avez calomnié les actes de l’État, comparé la gloire où nous vivons aux turpitudes des Césars romains. Vous avez réveillé les espérances des aristocrates, excité le soupçon contre la nécessité des répressions, entravé l’œuvre de la défense nationale. Avec une humanité simulée, que dément votre caractère passé, vous avez voulu ouvrir les prisons aux suspects pour submerger la République
+a) Murmures divers, de pitié et de mécontentement.
+UNE TRICOTEUSE, montrant le poing. — Calotin!
+
+sous le flot des vengeances de la contre-révolution. — Qu’avez-vous à répondre ?
 
 CAMILLE, très troublé, essaie de répondre, balbutie, porte la main à son front, avec angoisse. Ses amis le regardent, inquiets.
 
@@ -2802,7 +2810,11 @@ Vous connaissez la loi : répondez exactement.
 
 DANTON.
 
-Je suis Georges-Jacques Danton, âgé de trente-quatre ans, natif d’Arcis-sur-Aube, avocat, député à la Convention, domicilié à Paris, rue des Cordeliers.
+Je suis Georges-Jacques Danton, âgé de trente-quatre ans, natif d’Arcis-sur-Aube, avocat, député
+Une grande houle dans le public, quand Danton se lève. Un bourdonnement de voix. — Voilà... Voilà...
+Un frémissement général.
+UN HOMME, enthousiasmé. — Hein! crois-tu? Hein
+à la Convention, domicilié à Paris, rue des Cordeliers.
 
 LE PRÉSIDENT.
 
@@ -2834,7 +2846,10 @@ Toutes ces violences ne servent de rien. Je vous rappelle aux accusations préci
 
 DANTON.
 
-Est-ce d’un révolutionnaire comme moi qu’il faut attendre une réponse froide ? Mon âme est comme l’airain qui brûle dans la forge. La statue de la Liberté est en fonte dans mon sein. Et c’est moi qu’on veut enfermer dans une roue d’écureuil ! C’est moi qu’on veut astreindre à un questionnaire de catéchisme ! Je crèverai le filet dont vous voulez me lier ; mon torse brisera la chemise trop étroite. — On m’accuse, dites-vous ! Où sont-ils, ceux qui m’accusent ? Qu’ils se montrent, et je les couvrirai de l’opprobre qu’ils méritent !
+Est-ce d’un révolutionnaire comme moi qu’il faut
+a) Bravos.
+
+attendre une réponse froide ? Mon âme est comme l’airain qui brûle dans la forge. La statue de la Liberté est en fonte dans mon sein. Et c’est moi qu’on veut enfermer dans une roue d’écureuil ! C’est moi qu’on veut astreindre à un questionnaire de catéchisme ! Je crèverai le filet dont vous voulez me lier ; mon torse brisera la chemise trop étroite. — On m’accuse, dites-vous ! Où sont-ils, ceux qui m’accusent ? Qu’ils se montrent, et je les couvrirai de l’opprobre qu’ils méritent !
 
 LE PRÉSIDENT.
 
@@ -2866,7 +2881,10 @@ La preuve de vos rapines est dans la large vie que vous menez depuis deux ans, e
 
 DANTON.
 
-Avec le remboursement de ma charge d’avocat aux conseils, j’ai acheté quelque bien dans le district d’Arcis. J’ai assuré de petites rentes à maman, à mon beau-père, à la brave citoyenne qui m’a nourri. Ces sommes n’excèdent pas la valeur de ma charge avant la Révolution. — Quant à la vie que j’ai menée à Paris ou Arcis, il se peut que je ne me sois pas astreint à une ignoble économie. Je n’oblige pas mes amis, quand je les reçois, à la soupe aux herbes de la mère Duplay. Je ne sais pas plus lésiner pour moi que pour les autres. N’avez-vous point honte de chicaner Danton sur ce qu’il boit et sur ce qu’il mange ? Une méprisable hypocrisie menace d’infecter la nation. Elle rougit de la nature ; l’énergie lui fait peur, elle se voile la face devant un geste libre. Les vertus négatives lui tiennent lieu des autres. Pourvu qu’un homme ait l’estomac mauvais et les sens atrophiés, pourvu qu’il vive d’un peu de fromage et couche dans un lit étroit, vous le nommez Incorruptible, et ce mot le dispense de courage et d’esprit. Je méprise ces vertus anémiques. La vertu, c’est d’être grand, pour soi et pour la patrie. Quand vous avez le bonheur d’avoir un grand homme parmi vous, n’allez pas lui reprocher son pain. Les besoins, les passions, les sacrifices, tout chez lui est bâti sur un autre plan que chez les autres. Achille mangeait le dos d’un bœuf à son repas. S’il faut à un Danton de vastes aliments pour nourrir sa fournaise, jetez-les sans compter : ici est l’incendie, dont les flammes vous protègent contre les bêtes fauves qui guettent la République.
+Avec le remboursement de ma charge d’avocat aux conseils, j’ai acheté quelque bien dans le district d’Arcis. J’ai assuré de petites rentes à maman, à mon beau-père, à la brave citoyenne qui m’a nourri. Ces sommes n’excèdent pas la valeur de ma charge avant la Révolution. — Quant à la vie que j’ai menée à Paris ou Arcis, il se peut que je ne me sois pas astreint à une ignoble économie. Je n’oblige pas mes amis, quand je les reçois, à la soupe aux herbes de la mère Duplay. Je ne sais pas plus lésiner pour moi que pour les autres. N’avez-vous point honte de chicaner Danton sur ce qu’il boit et sur ce qu’il mange ? Une méprisable hypocrisie menace d’infecter la nation. Elle rougit de la nature ; l’énergie lui fait peur, elle se voile la face devant un geste libre. Les vertus négatives lui tiennent lieu des autres. Pourvu qu’un homme ait l’estomac mauvais et les sens atrophiés, pourvu qu’il vive d’un peu de fromage et couche dans un lit étroit, vous le nommez Incorruptible, et ce mot le dispense de courage et d’esprit. Je méprise ces vertus anémiques. La vertu, c’est d’être grand, pour soi et pour la patrie. Quand vous avez le bonheur d’avoir un grand homme parmi vous, n’allez pas lui reprocher son pain. Les besoins, les passions, les sacrifices, tout chez lui est bâti sur un autre plan que chez les autres. Achille mangeait le dos d’un bœuf à son repas. S’il faut à un Danton de vastes aliments pour nourrir sa fournaise, jetez-les sans compter : ici est
+a) Rires.
+
+l’incendie, dont les flammes vous protègent contre les bêtes fauves qui guettent la République.
 
 LE PRÉSIDENT.
 
@@ -2902,7 +2920,11 @@ Fais-les donc venir ; rien ne se fait sans tes ordres.
 
 FOUQUIER-TINVILLE.
 
-Je déclare donc permettre que les témoins soient appelés, — autres toutefois que ceux désignés par les accusés dans la Convention : car l’accusation émane de l’Assemblée tout entière, et il serait ridicule de prétendre faire concourir à votre justification vos propres accusateurs, surtout les représentants du peuple, dépositaires du pouvoir suprême, qui n’en doivent compte qu’au peuple.
+Je déclare donc permettre que les témoins soient appelés, — autres toutefois que ceux désignés par
+a) Oui! oui!
+PLusieurs voix. — Les témoins!
+
+les accusés dans la Convention : car l’accusation émane de l’Assemblée tout entière, et il serait ridicule de prétendre faire concourir à votre justification vos propres accusateurs, surtout les représentants du peuple, dépositaires du pouvoir suprême, qui n’en doivent compte qu’au peuple.
 
 HÉRAULT.
 
@@ -3038,7 +3060,10 @@ Trente-cinq ans.
 
 LE PRÉSIDENT.
 
-Vous avez tenté de paralyser la défense nationale, pendant votre mission en Vendée ; vous avez voulu jeter le discrédit sur le Comité de Salut public, par d’injurieux pamphlets ; vous avez fait partie de la conspiration de Danton et de Fabre pour rétablir la royauté.
+Vous avez tenté de paralyser la défense nationale, pendant votre mission en Vendée ; vous avez voulu
+a) Chut! Chut!
+
+jeter le discrédit sur le Comité de Salut public, par d’injurieux pamphlets ; vous avez fait partie de la conspiration de Danton et de Fabre pour rétablir la royauté.
 
 PHILIPPEAUX.
 

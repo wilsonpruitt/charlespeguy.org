@@ -5,7 +5,7 @@ lang: fr
 title: Affaire Dreyfus. Reprise politique parlementaire
 author: charles-peguy
 isAvertissement: false
-wordCount: 37554
+wordCount: 32226
 ---
 la Quinzaine
 
@@ -16,7 +16,9 @@ Pour savoir ce que sont les Cahiers de la Quinzaine,
 à M. André Bourgeois, administrateur des cahiers,
 4 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 4 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième et de la quatrième
 RSS Nous mettons ce cahier dans le commerce; nous le
+a vendons deux francs.
 Nos cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année”
 ne. ouvrière, d'octobre-novembre à juin-juillet.
@@ -31,8 +33,10 @@ nous avons publiés dans la série même; nous tâche-
 viennent pendant les vacances.
 Ces cahiers supplémentaires alourdiront encore le
 4 budget de notre quatrième série; je prie nos souscrip54 teurs, — souscriptions mensuelles régulières et souscriptions extraordinaires, — de vouloir bien nous en.
+tenir compte.
 Nous demandons à nos abonnés d'utiliser leurs
 déplacements de vacances pour nous trouver des.
+abonnés nouveaux.
 
 Je savais depuis longtemps que l'on préparait un; #4
 commencement, ou, comme on l'a nommée, une
@@ -47,6 +51,7 @@ net, plus fait, que Jaurès n'a sorti. Car le discours à
 Jaurès était fait; mais ses preuves n'étaient pas
 ites. Elles étaient à construire. Elles étaient des
 éments de preuve, matière à travailler, démonstra-
+à élaborer.
 Aux funérailles de Zola, aux obsèques de M. David
 adamard, beau-père de M. Dreyfus, des allusions fort
 aires, pour qui savait, avaient été faites au recommenment que l'on méditait. Dans notre vingt-et-unième
@@ -57,7 +62,9 @@ la loi et les congrégations, datée de Paris, 6 août
 éjà, et non moins clairement, pour qui savait, l'inten- à
 on du recommencement. Page 207: Je suis convaincu “ie
 
-: RON même, disait Bernard-Lazare, je suis convaincu même
+vingtième cahier dela quatrième :
+
+RON même, disait Bernard-Lazare, je suis convaincu même
 : que si nous constatons tant d'incohérence chez la plu
 part de ceux, et non des moindres, qui ont participé
 
@@ -71,7 +78,7 @@ a — Fait notoire, si nous faisons abstraction du Comité
 : 1 au nom de la liberté violée. Les fractions diverses
 L. À parti républicain ont approuvé au nom des droits de
 ENS! société civile et ont applaudi la légitimité de la forct
-mise au service de ces droits. C'est un fait grave
+mise au service de ces droits. C'est là un fait grave
 car il ne constitue rien moins que le renversement de:
 positions prises dans ces dernières années. Il per
 2 d'établir que attitude des politiciens dans une die
@@ -131,7 +138,9 @@ recommencement de l'affaire, la première chose que je
 
 ne me demandai pas fut de savoir si les cahiers marcheraient ou ne marcheraïent pas, pour parler comme
 
-: France. Nos anciens abonnés n'ont pas oublié, nos
+le faisait il y a quelques années le chef de la maison de :
+
+France. Nos anciens abonnés n'ont pas oublié, nos
 
 abonnés nouveaux ont peut-être entendu dire que
 
@@ -217,6 +226,8 @@ leur nouveau rôle et sur leur présence obsédante et sur
 
 l'autorité de commandement qu'ils veulent exercer dans
 
+leurs nouvelles attitudes.
+
 Peut-être avant Jaurès. Le grand orateur eut dès le
 ï tout premier commencement de affaire des hésitations
 politiques. Dès lors il s'imaginait que le plus utile était
@@ -255,8 +266,10 @@ petit vieillard, à l'œil vif, regard vivace, front serré,
 ménu, têtu, menton rasé, nez pincé, nez de procuréur, où
 
 d'avoué, favoris grisonnants où blancs, lèvres hori- ‘is
+serrées, pincées, mauvaises, volontaires,
 hargneuses, minces; l'air à la fois finassier et propret,
 fouinassier et guilleret; marchant menu à côté de quelqu'un. Jaurès dit: C'est Méline; il a encore de la vie, le
+vieux.
 
 Nous le conduisimes jusqu'à la Chambre par le bou-.
 levard Saint-Germain. Il était heureux de voir des jeunes
@@ -292,9 +305,10 @@ Quand je monte à la tribune, je suis déjà vidé, je suis
 creusé, je suis épuisé par ces dévoràtions intérieures, je
 
 suis exténué d'avance. L'autre jour, pendant que je parlais, contre cette Chambre lâche et hostile, c'était ke:
-comme si j'avais mille aiguilles qui me traversaient ni
+comme si j'avais eu mille aiguilles qui me traversaient ni
 le cerveau. Je crois que je vais tomber malade. Je ne AU
 sais pas si j'aurai la force de tenir jusqu'à la fin de la
+législature.
 
 Ainsi peut-être avant Jaurès. Nous n'en tirons nulle RER
 vanité. Nous étions peut-être mieux situés que lui pour
@@ -304,12 +318,13 @@ Déjà les députés n'étaient pas, à beaucoup près, les LE
 mieux renseignés des citoyens. Nous n'étions pas
 comme lui embarrassés dans les dificultés de parti.
 Nous n'étions pas retardés du retard parlementaire
+normal.
 
 Nous n'en voulons tirer aucune autorité de commandement. Nous avons souvent insisté auprès de Jaurès, Le
 
 _verbalement ou par écrit, vivement, fortement. Nous: A
 ne le regrettons pas. Mais nous n'avons jamais la
-pensée de le faire marcher. Nous n'avons jamais la
+pensée de le faire marcher. Nous n'avons jamais eu la
 pensée de faire marcher personne; en particulier Jaurès.
 Nous l'avons édité plusieurs fois dans toute la liberté
 de son texte. Nous respectons la liberté totale de tous
@@ -319,7 +334,7 @@ commandement. Nous faisons de la gérance et de
 ladministration; et nul gouvernement. Nous avons:
 respecté sa liberté tant qu'il était notre collaborateur;
 et nous ne l'avons pas moins respectée quand il n'était à
-pas notre collaborateur. On et vient dans ces
+pas notre collaborateur. On va et vient dans ces
 cahiers; on y entre, on en sort; et dans nos relations
 
 _n'interviennent jamais les sanctions économiques de
@@ -335,6 +350,7 @@ demandé à des radicaux, à des partisans du monopole,
 de nous faire des cahiers où ils nous présenteraient leur
 doctrine. C'est curieux, ils ne veulent jamais. Ils pré-
 à fèrent travailler dans le quotidien. Le broché leur est
+À suspect.
 Mais réciproquement nous n'admettons pas que
 : Jaurès exerce une autorité de commandement sur nous
 que nous ne demandons pas sur lui. Nous défendons
@@ -465,7 +481,7 @@ puissant, Jaurès devait naturellement et par préférence #0
 l''étendre aux autres situations de sa vie, aux situations
 moins spontanées, moins natives, plus ingrates. On
 est toujours tenté de faire en tout ce qui vous réussit
-le mieux où on réussit le mieux. C'est ainsi qu'il à
+le mieux là où on réussit le mieux. C'est ainsi qu'il à
 a peu à peu'et de plus en plus glissé dans le sens
 gouvernemental, dans le sens autoritaire, dans le sens
 d'une autorité de commandement. Ce glissement, cet
@@ -478,6 +494,7 @@ De tous les sujets comme des sujets oratoïres, comme
 ; vernement, tous les publics ainsi que des auditoires,
 é toutes les actions comme des actions oratoires. C'est
 par là, en un sens, que toute son action politique est
+peu à peu devenue gouvernementale, étatiste, jacobine,
 autoritaire. Il n'est pas tant devenu autoritaire par un
 effet de son radicalisme qu'il n'est au contraire devenu
 radical par un effet de son autoritarisme. comme
@@ -560,6 +577,8 @@ nature, ce n'est pas une vie de travail méthodique,
 
 continuité de l'enquête et la constance de la vie, c'est
 
+au contraire ce qu'il y a de plus contraire à l'esprit
+
 scientifique, c'est le merveilleux, le miraculeux fortuit,
 
 indéterminé, fatal, ou fataliste; c'est tout ce qu'il y a
@@ -567,6 +586,8 @@ indéterminé, fatal, ou fataliste; c'est tout ce qu'il y a
 en effet de non scientifique, d'artistique ou de naturel
 
 À dans le travail artistique ou scientifique, dans le génie
+
+se de l'invention ou de la découverte, dans le bonheur de
 
 À la découverte extérieure, ou dans le malheur de la
 
@@ -650,6 +671,7 @@ traditionnelle qu'elle soit et quand même elle se rattacherait au drame et à l
 aujourd'hui cette coutume, afin de rajeunir et de populariser l'éloquence de la chaire, pour stimuler lattention, pour corser les offices, pour exciter les fidèles,
 pour transformer, pour déformer une assistance en
 auditoire et en spectateurs, pour faire, elle aussi, de la #1
+de la vulgarisation et de la démagogie,
 quand l'Église introduit dans ses temples et dans ses “2
 offices le débat de contradictions outrées, criardes et factices, elle méconnaït ce qui fait sa véritable force et sa
 véritable grandeur. Ayant la grandeéloquence, l'ancienne
@@ -690,12 +712,14 @@ de l'éloquence, fomentent la contamination, l'envahissement de toute éloquence
 la chaire, et que l'Église au contraire, la grande maitresse d'antiquité, la grande maîtresse d'autorité de
 commandement, se disperse aux formes récentes et
 déjà vieillies, qu'en outre elle contrefait et feint, des
+polémiques politiques parlementaires.
 À Toutes ces réunions controverses que l'on organise
 dans le cinquième arrondissement de Paris pour la jeunesse des Écoles et un peu ailleurs ne prouvent pas
 . contre ce que nous avons dit du gouvernement oratoire; ou bien elles sont des entreprises d'argent ou de
 publicité; ou bien elles ne tiennent que par l'autorité
 morale ou par l'autorité commandement du président, du bureau, des orateurs ou des conférenciers; ou
-bien elles ne fournissent que des controverses de conférenciers: le talent du conférencier est tout à fait
+bien elles ne fournissent que des controverses de conférenciers:
+or le talent du conférencier est tout à fait
 distinct du génie oratoire; ou bien chacun des deux È )
 
 teurs gouverne une partie, moralement cloisonnée, de ‘#2
@@ -704,6 +728,7 @@ pour la représentation; dans ces conférences-controverses on peut dire que, sa
 exceptions, l'assistance, quand elle échappe au gouvernement oratoire unique, y échappe tantôt par un par- “3
 tage de gouvernement oratoire, tantôt par indifférence, ESS
 amusement et plaisir, et non pas par la véritable
+liberté.
 Plus que tout autre grand orateur parlementaire,
 Jaurès devait incliner à spécifier en autorité de com- +2
 mandement parlementaire son autorité de commandement oratoire. Les plus grands admirateurs de son
@@ -718,7 +743,7 @@ mesure de son génie oratoire. Il y perd beaucoup de
 ses moyens. Il y est gêné. Il y devient inférieur à ce
 qu'il vaut. La tribune yest trop petite pour lui, pour son
 ampleur, pour son geste, pour sa voix même, pour sa AR.
-lourdeur. y manque de cette souplesse, de cette
+lourdeur. II y manque de cette souplesse, de cette
 achemination, de cet accompagnement, de cette inces- Du
 sante adaptation qui fait le véritable orateur parlementaire. Il y devient ainsi l'égal et quelquefois l'inférieur
 de gens qui, absolument parlant, sont loin de le valoir,
@@ -829,12 +854,14 @@ cinquante hommes que d'en gouverner plus de cinq
 cents; dans l'assemblée on se heurte à des égaux, ou
 à des équivalents, aux autres chefs, aux autres
 maîtres; dans le groupe on ne se heurte qu'aux résistances et à l'envie des inférieurs; dans le groupe les
+autres chefs deviennent camarades, collègues, copains,
 complices, amis politiques; on s'entend entre soi; dans
 l'assemblée le grand nombre même des subordonnés
 À fait comme un grand flot, une grande vague d'indiftérence ou d'hostilité qui peut emporter tout; ici on est
 peu nombreux, on est entre amis; et il est doux
 d'exercer une autorité de commandement sur de
 véritables amis quand ces véritables amis sont de
+véritables amis politiques.
 C'est une raison pour quoi le gouvernement parlementaire a si rapidement dégénéré en. gouvernement:
 des partis parlementaires et pourquoi le gouvernement
 des partis parlementaires s'est aussi rapidement cristallisé, aggloméré, en gouvernement des groupes et
@@ -905,6 +932,7 @@ Il n'y a pas seulement dans la société bourgeoise pré- ee.
 sente le militarisme dogmatique, le militarisme à objet
 militaire. Il y a aussi et surtout un militarisme intérieur, de mœurs, d'habitudes, de vice et de besoin. Ce
 n'est pas en vain que tant de civils parlent tant de
+discipline.
 
 Jaurès, qui n'était pas un homme de groupe dans 2%
 l'ancienne législature, quand le groupe socialiste était tee À
@@ -932,7 +960,7 @@ ces groupes; cela pour son action extérieure; et inté- 1%
 
 , vingtième cahier de la quatrième série
 rieurement il a donné tout son effort pour que les
-députés dits socialistes se missent en un groupe parle-
+députés dits socialistes se missent en un groupe parlementaire.
 Ce n'est pas seulement par les moyens du gouvernement parlementaire, ce n'est pas seulement par les
 moyens du gouvernement de parti parlementaire, c'est
 très spécialement par les moyens du gouvernement de
@@ -941,6 +969,7 @@ groupe parlementaire que Jaurès a voulu introduire son
 É le chef du groupe socialiste parlementaire, le chef
 incontesté, miné mais incontesté, jalousé, envié, mais
 incontesté; délégué permanent de ce groupe auprès des
+autres groupes républicains ; représentant, porte-parole
 de ce groupe en ces comités officiels ou officieux d'entente et vraiment de gouvernement où s'exerce loin de
 toute publicité le gouvernement parlementaire du bloc,
 et ainsi tout le gouvernement parlementaire de toute la
@@ -1032,7 +1061,7 @@ ou les fonctionnaires ne sauront jamais tout ce que ces
 bellés formules apportent d'amertume. Je sais bien
 que ses collègues du ministère l'ont contraint à se
 décerner lui-même à lui-même la médaille militaire;
-il a subi cette violence, mais ne remplace pas la
+il a subi cette violence, mais ça ne remplace pas la
 jeunesse, et l'activité. Avant d'avoir passé la limite
 fatale, M. le général André, s'il descendait du ministère, — mettons pour cause d'affaire Dreyfus, — rece- de.
 vait régulièrement un commandement de corps d'armée.
@@ -1060,11 +1089,12 @@ M. Combes désobéit à ses propres circulaires. Il a À
 1 les faveurs gouvernementales aux combistes, et luite même on vient de noter qu'il réserve beaucoup de ces
 faveurs à des nationalistes. Il est vrai que c'est pour
 les acheter. — Le général André candidat sera comme
+tousles candidats,
 Re: Sur la coïncidence de Jaurès et du général André, sur
-guerre, je rappelle que je n'ai saisir, dans le dixhuitième cahier de la quatrième série, qu'un exemple, …
+guerre, je rappelle que je n'ai pu saisir, dans le dixhuitième cahier de la quatrième série, qu'un exemple, …
 ! parmi tant d'exemples, de la duplicité parlementaire,
-: et que j'ai tâché seulement que cet exemple fût culmi-
-; Rendons justice à Jaurès. Dans le soin qu'il eut de
+: et que j'ai tâché seulement que cet exemple fût culminant. ;
+Rendons justice à Jaurès. Dans le soin qu'il eut de
 ; prévenir publiquement ses collègues les chefs de groupe,:
 il entrait beaucoup de loyauté, de constance, envers
 ï soi-même, envers le public, envers ces collègues. Il persévérait ainsi dans un système de gouvernement dont
@@ -1098,6 +1128,7 @@ puisqu'il nous traite aussi poliment, trop poli pour être
 honnête, c'est qu'il prépare des machinations politiques
 et parlementaires contre nous. Et, prenant leurs précautions, ils répondirent aux combinaisons, aux machina- ta
 tions qu'ils supposaient par des combinaisons, par des
+machinations réelles.
 Jaurès avait voulu donner aux parlementaires politi- 4 2%
 ciens radicaux et radicaux-socialistes une impression?
 de sagesse et de fermeté politique; il ne réussit qu'à
@@ -1189,6 +1220,7 @@ politiques des confidences oratoires; il adressait aux
 
 adressa quelque chose d'oratoire à tout le monde. Mais
 à nous il n'adressa rien. Aux dreyfusistes il n'adressa
+rien.
 
 C'est que toute conversation lui était plus agréable Fe:
 que la nôtre. Les résistances du grand publie, les” 1 AS
@@ -1253,7 +1285,7 @@ Jusqu'alors, jusqu'après l'accomplissement, jusqu'a-
 
 près la consommation de la défaite politique parlemen-
 
-4 taire, il n'avait qu'une idée, qui était de faire étatde
+4 taire, il n'avait eu qu'une idée, qui était de faire étatde
 
 tout le monde, excepté nous. Lesdreyfusistes quiavaient
 
@@ -1271,7 +1303,7 @@ conseil; et non seulement on ne les appela jamais en
 
 quelque conseil, maïs on négligea de leur faire savoir
 
-( en temps voulu quels étaient les résultats des délibé-
+( en temps voulu quels étaient les résultats des délibérations.
 
 C'était une décision capitale, et de conséquence incal-
 
@@ -1310,7 +1342,7 @@ es mêmes raisons nous nous rendons compte qu'il faut on
 que cette critique dreyfusiste reste ouverte. Ce qui est
 constant, c'est que cette décision capitale fut prise avec
 ne une rapidité inquiétante, et même avec une certaine
-bâte. Un jour on nous dit: On marcher. Une amitié
+bâte. Un jour on nous dit: On va marcher. Une amitié
 “el particulière me permit seule d'avoir comme un rensei1:; gnement ce qui était aussi un renseignement pour mon
 12 ami, et ce qui nous fut communiqué à tous comme un
 ordre. Ainsi Jaurès, pendant toute la préparation du
@@ -1323,6 +1355,8 @@ dans les délibérations de leurs chefs que nous ne som-
 ; mes intervenus dans les délibérations de Jaurès, dans.
 la décision capitale. Je suis assuré que M. Doumer
 traite les colonialistes avec plus d'égards, avec plus de
+
+ménagements.
 
 C'est le grand secret de la politique, de faire ou de.
 faire semblant de faire une action avec tout le monde,'
@@ -1341,7 +1375,7 @@ fus marcheraït toute seule; sans vous l'injustice militaire et juridique se dis
 démagogique romprait les rangs. — France comparaït
 ces bons conseilleurs aux excellents historiens qui décou- A
 vrent que sans Luther et sans Calvin la Réforme aurait
-marché toute seule. ce fut exactement le défaut et
+marché toute seule. Or ce fut exactement le défaut et
 le contresens politique de Jaurès en son recommen- LE
 cement de l'affaire. Gêné depuis l'amnistie dans la fréqueniation des dreyfusistes, il conçut ingénieusement
 le plan de tout refaire le dreyfusisme sans eux.
@@ -1359,6 +1393,7 @@ faire de l'antimilitarisme avec les militaires, de préférence avec les génér
 de l'anticolonialisme avec l'ancienne infanterie de marine, et préparer la révolution sociale avec les radicaux
 réactionnaires, c'est très compliqué, c'est très malin,
 c'est de la politique. Et c'est ainsi que l'on devient grand 4]
+homme.
 C'est la pente naturelle des politiques, et des politiques parlementaires, que de procéder par autorité de sa
 commandement. Quand un homme libre parle à des di:
 hommes libres, quand un homme libre s'entretient avec
@@ -1425,7 +1460,7 @@ politique parlementaire, c'est savoir parler ce langage, A
 et les plus grands orateurs y succombent. Quand le pré-!
 sident du consei!, ministre de l'intérieur et des cultes, y
 s'écrie théâtralement que nous allons sauver les droits
-de la société moderne, chacun entend que veut dire tu
+de la société moderne, chacun entend que ça veut dire tu
 que nous allons sauver, ou simplement soigner les inté- #4
 rôts politiques de notre ministère. Car les habitués tra- En
 duisent immédiatement; ils font immédiatement la #4
@@ -1460,9 +1495,9 @@ pas en parlementaire; ils entendent le langage de
 M. Combes, le langage des réactionnaires, le langage
 de Jaurès comme si c'était du français et non pas
 comme étant du parlementaire. Ils ne font jamais la
-réduction, la traduction. De vient la perpétuelle et
+réduction, la traduction. De là vient la perpétuelle et
 
-inouïie confiance du peuple en ses mandataires. De ne “4
+inouïie confiance du peuple en ses mandataires. De là ne “4
 vient aussi le perpétuel et inouï abusement du peuple
 par ses mandataires politiques. {1
 Mais le peuple commence à s'éclairer un peu; et les bS:
@@ -1647,7 +1682,7 @@ cingiième cahier - de la quatrième. série
 entendre en français exprès même les discours politiques parlementaires, parce que c'est beau, parce que
 . c'est grand, parce que c'est rassurant, réconfortant,
 confortable, parce que c'est excitant, et, comme on dit,
-; enthousiasmant. Le peuple-se plaît à entendre en français. Il est ainsi victime et complice. Il y a une com-
+; enthousiasmant. Le peuple-se plaît à entendre en français. Il est ainsi victime et complice. Il y a là une com-
 . plicité trouble et obscure, une complaisance double
 ù envers les politiques parlementaires et envers soi-
 à même.
@@ -1676,6 +1711,7 @@ entière continuée inlassablement par le peuple aux
 politiques parlementaires. Cette confiance ne se meut
 pas dans le même ordre que les actes à qui elle est
 accordée. Elle est fondée sur un faux sens à qui rien En
+n'échappe.
 
 Les menus dreyfusistes sont beaucoup plus critiques, Hs,
 beaucoup plus avisés, beaucoup plus avertis que le
@@ -1690,6 +1726,7 @@ peuple des électeurs, de chercher la vérité des relations
 qui lunissent à son état-major politique parlementaire.;
 Il a peur, comme tout le menu peuple, de découvrir
 cette vérité. Il découvrirait qu'en effet les chefs politiques parlementaires prétendus dreyfusistes, que l'état- À
+major politique parlementaire soi-disant dreyfusiste “ci
 parle, comme tous les politiques parlementaires, le
 langage politique parlementaire, et que lui, menu
 . peuple pourtant véritable dreyfusiste, et véritable
@@ -1704,7 +1741,8 @@ et la recherche de vérité veulent que l'on sache avant
 
 vingtième cahier de la quatrième série
 tout en quel idiome se tient la conversation recommencée
-; La relation du langage politique parlementaire au
+récemment. ;
+La relation du langage politique parlementaire au
 Me langage français présente au lecteur avisé de telles
 0; constances et dans leur exagération même et dans les
 à accélérations de telles constances de surenchères que
@@ -1724,6 +1762,7 @@ accomplie. Ce n'est pas quand on parle ce langage
 politique parlementaire qu'il y a scandale, c'est quand
 
 1 on ne le parle pas, c'est quand un politique parlementaire omet pour un instant de le parler. Ce n'est pas à
+à quand on ment qu'il y a du scandale, c'est quand un
 politique parlementaire se trompe et dit vrai. On n'a
 
 5 pas oublié le scandale causé pendant la première
@@ -1794,7 +1833,7 @@ différence, pour faire l'appoint. La discipline est par
 ou subie, ainsi acceptée, ainsi entendue, fait, compense
 la différence du bon soldat imaginaire aux mauvais;
 soldats réels, pour autant que les mauvais soldats
-réels sont éloignés du bon soldat imaginaire. De
+réels sont éloignés du bon soldat imaginaire. De là
 ces commandements, ces encouragements, ces exhor6 tations, ces cris, ces gestes, ces jurons, ces grands
 coups de sabre en l'air, ces visages convulsés: en
 : avant! en avant! chargez. La discipline parlementaire,
@@ -1818,7 +1857,7 @@ tons, une parenté naturelle, avec ce qu'elle peut comporter de différence et d
 profondes. Il faut que le chef parlementaire, comme le
 chef militaire, entraîne ses hommes. Il ne s'agit pas de
 convaincre. Il ne s'agit pas de justice et de raison. Ilne Ne
-s'agit que d'entraînement. De ces cris, ces gestes, ces APS
+s'agit que d'entraînement. De là ces cris, ces gestes, ces APS
 exhortations et ces admonestations, ces menaces mêmes,
 — forcer l'obéissance, disent les militaires, c'est-à-dire du À
 casser à coups de revolver la tête à ceux qui sèmeraient He.
@@ -1826,9 +1865,10 @@ la panique], — ces appels répétés à la peur, —[les mili- 1:10
 taires font appel incessamment à la peur quand ils Lee
 disent: qu'en présence de l'ennemi, avec les armes (ai
 modernes, il est beaucoup plus dangereux de fuir que
+d'avancer
 
 vingtième cahier de la quatrième série:
-il est notoire que Jaurès est non seulement un à
+Or il est notoire que Jaurès est non seulement un à
 chef de groupe politique parlementaire, qu'il n'exerce à
 pas seulement une autorité de commandement poli
 tique parlementaire, qu'il ne parle pas seulement sur
@@ -1876,7 +1916,7 @@ amis politiques et ses ennemis, Jaurès lui-même s'accordait à lui-même cette
 d'oublier les bonnes habitudes qu'il avait commencé de
 recevoir, et la guérison provisoirement acceptée. Brus- {214
 quement il retomba dans cette inclination d'exercer
-une autorité de commandement politique parlementaire et militaire. Qu'on relise la série de ses articles
+une autorité de commandement politique parlementaire et militaire. Qu'on relise la série de ses articles pu
 et de ses discours: on aperçoit nettement la rechute. Le
 La tentation était grande. Il fallait redevenir le grand
 tribun. Il semble qu'impatient de respirer l'air politique Jaurès ait fait l'amnistie surtout pour que le recommencement de la vie politique devint possible. En
@@ -1948,7 +1988,7 @@ De le ton. Qu'on se reporte à nos anciens cahiers, ànos
 
 citations, à nos notes. Jaurès ne procédait que par
 
-À risquées ou formellement trompeuses. où il fallait
+À risquées ou formellement trompeuses. Là où il fallait
 
 honnêtement employer le mode conditionnel, un modeste
 
@@ -1970,7 +2010,7 @@ Et” comme d'une chose faite, à laquelle il manquait à
 peine quelques formalités. IL n'y avait plus ‘qu'à y
 
 mettre quelques sacrements. Lui-même Jaurès il ne
-pouvait pas s'en passer, de cette unité; si ne
+pouvait pas s'en passer, de cette unité; si ça ne
 se faisait pas, il ne vivrait pas. Le menu peuple mar-
 
 ( chaïit sur cette assurance. On sait dans quelle faillite,
@@ -2028,7 +2068,7 @@ qu'elle est inévitable; mais quand il n'y croit pas du
 à tout, c'est alors qu'il dit qu'elle est indubitable. Et
 au quand dit indubitablement, cela veut dire je le
 présume, et quand il dit infailliblement, cela veut
-dire: j'ai bien peur de me tromper. Il est inévitable que les justes revendications... Aïnsi la force
+su dire: j'ai bien peur de me tromper. Il est inévitable que les justes revendications... Aïnsi la force
 à du mot remplace la force de la chose; de l'idée, dunue fait, de l'hypothèse même; et plus la chose manque de
 réalité, plus il faut que le mot, pour compenser, aït
 à de violence artificielle. Beaucoup de difficultés seront
@@ -2066,12 +2106,13 @@ est fréquent parmi les mots que les fils atteignent à des;
 fortunes à jamais ignorées des pères. Mais il semble #1
 bien que dans ce cas particulier un autre élément
 d'accroissement soit intervenu. Il semble bien qu'il y a
-contamination du mot tribun, de tribune, par
+eu contamination du mot tribun, né de tribune, par
 Yancien mot tribun, par le vieux mot latin éribunus,:
 par le tribun des soldats et par le tribun du peuple.
 Ainsi le tribun moderne et contemporain, l'homme de
 la tribune, a été investi confusément de l'autorité
 romaine, et ici nous rejoignons ce que nous avons dit
+au commencement de ce cahier de l'autorité romaine et
 du commandement romain. Dans la confuse imagination populaire et dans l'inconsciemment populaire
 imagination de tant de gens d'études à qui les études
 n'ont rien appris, en qui les études n'ont pas pénétré, T#èl
@@ -2085,6 +2126,7 @@ a dans l'imagination populaire, parlementaire et politique de plus d'un professe
 À on dit un tribun, quand on répète un puissant tribun,
 NEA quand plus familièrement et plus communément on dit
 ESA le grand tribun, j'affirme qu'on ne se représente plus
+seulement un homme de la tribune. Il y a dans le tribun
 de nouveaux éléments, qui sont de beaucoup les plus
 0 considérables. Il y a dans le tribun toute une auréole,
 tout un halo qui n'est pas dans la tribune. Sans y
@@ -2174,7 +2216,7 @@ puissance tribunitienne qui, pendant tout ce temps,
 gisait amnistiée. Pour que la puissance tribunitienne
 revécüût, il fallait que l'affaire Dreyfus au contraire fût ne
 amnistiée. On l'amnistia. Et c'est elle aujourd'hui qui
-git amnistiée. La puissance bien. Sans doute il yeut
+git amnistiée. La puissance va bien. Sans doute il yeut
 à l'amnistie des causes nombreuses, politiques, sociales, A
 économiques; mais la cause la plus importante, celle
 où se résumaient, où se ramassaient la plupart des
@@ -2215,7 +2257,9 @@ de qui ne marchaïent pas du tout, et menaces conditionne nelles aux radicaux-so
 radicaux qui marchaient contre, et menaces conditionde nelles aux radicaux; entraînement contre les réactionA naires et menaces conditionnelles aux réactionnaires;
 4 tous entraînements qui étaient des entraînements de
 
-; Ce ne furent que paroles d'attaque et d'assaut, en
+tribun. ;
+
+Ce ne furent que paroles d'attaque et d'assaut, en
 
 :10 avant, en avant, chargez! sans aucun renseignement,
 sans aucune indication, sans aucune confidence. A aucun
@@ -2228,13 +2272,15 @@ les dispositions de l'ennemi, et, ce qui était malheureusement le plus importan
 et beaucoup plus assuré de la victoire qu'il ne l'était,
 ce qui est l'enfance de l'art de la guerre, mais ce qui
 
+est en vérité la mort de l'art de la justice et de la je
+
 science de la vérité, mais le lendemain du débat parlementaire il écrivit dans son journal comme s'il était
 content du résuliat. On sait pourtant quel était ce à
 résultat. Il continua la campagne dans son journal tout
 comme s'il eût été content du résultat commencé,
 assuré du résultat final, et que tout cela dût continuer.
-Tout d'un coup la campagne cessa, sans qu'on ait jamais.
-pourquoi, brusquement, comme elle avait commencé,
+Tout d'un coup la campagne cessa, sans qu'on ait jamais. Eu
+su pourquoi, brusquement, comme elle avait commencé,
 laissant en l'air les petites gens qui s'étaient mis en. “.
 route et continuaient de marcher etcomptaientmarcher
 jusqu'au bout. Le même arbitraire, la même autorité ji.
@@ -2280,8 +2326,8 @@ Fe. intérieure, plus redoutable, plus responsable d'autant
 obtient aujourd'hui confiance auprès de bien peu de
 a gens, mais ceux qui la lui ont gardée ou la lui ont
 Fe. rendue la lui ont gardée ou la lui ont rendue presque
-cite entière. Il a amnistier beaucoup de crimes et beaucoup de gens. Il a vouloir amnistier l'amnistie même. à
-. n'a pas amnistier dans certaines consciences
+cite entière. Il a pu amnistier beaucoup de crimes et beaucoup de gens. Il a pu vouloir amnistier l'amnistie même. à
+. n'a pas pu amnistier dans certaines consciences
 4 droites et bonnes sa gloire et sa grandeur passée.
 Au lieu de justifier cette confiance, comme il devait, À
 comme on doit, et ne rien faire pour l'exciter, Jaurès
@@ -2330,7 +2376,7 @@ volé ma fourchette. Il des propos qu'on ne tient pas.
 Rien ne pouvait nous être plus désagréable que cette
 es confusion fâcheuse. Ayant accoutumé de parler à des
 À politiciens, Jaurès continuait de nous parler comme à
-Léa des politiciens. Il avait par l'amnistie amnistier
+Léa des politiciens. Il avait pu par l'amnistie amnistier
 1 l'affaire. Il ne pouvait plus, en ce sens, par le recomri mencement de l'affaire, amnistier en lui-même l'amK nistie. Son langage demeurait politique dans le recommencement de l'affaire; et dans le recommencement de
 se l'affaire, plus en particulier il devenait ou demeurait …
 (50 politique envers nous. Jaurès gardaït envers nous son
@@ -2344,7 +2390,7 @@ culier sous la forme particulièrement odieuse de l'autorité d'encouragement. C
 
 à Prêts depuis la première heure, nous avons toujours
 
-4 continué d'être prêts. Sur le de nos listes, je réponds
+4 continué d'être prêts. Sur le vu de nos listes, je réponds
 
 que le personnel de nos abonnés, pour le nombre et
 pour la qualité, pour les noms et pour les situations, et
@@ -2436,7 +2482,7 @@ sociale aux intérêts et aux besoins de leur politique.
 Elles ne se posent pas pour ceux qui, résolus à n'entrer; Ne
 as même dans les considérations de la politique, À
 poursuivent modestement mais continuellement leur
-action morale. Nous n'avons pas un seul instant à
+action morale. Nous n'avons pas eu un seul instant à
 ous demander si nos cahiers contribueraient au recomnencement de l'affaire, pour cette bonneraison que nos
 cahiers, pour leur part de travail, pour leur part d'ac-
 
@@ -2444,7 +2490,7 @@ F. vingtième cahier de la quatrième série
 tion, pour leur part de responsabilité, n'avaient jamais
 4 ne pouvait pas y avoir pour nous de recommencement
 de l'affaire, parce que depuis le commencement de
-3 4 l'affaire il n'y avait jamais pour nous d'interruption
+3 4 l'affaire il n'y avait jamais eu pour nous d'interruption
 17 de l'affaire. Depuis le commencement de l'affaire il y a
 É l'affaire, sans nulle interception, sans nulle amnistie,
 sans nulle prescription. Depuis le commencement de
@@ -2463,7 +2509,7 @@ firent à l'affaire, et au dreyfusisme même, peut-être
 
 4 dement ce mal, et tout le dommage qui en résulte-
 
-à rait. Nous n'avons pourtant ni ni voulu décourager,
+à rait. Nous n'avons pourtant ni pu ni voulu décourager,
 
 34 refuser certains camarades qui nous revenaient.
 F. On l'a trop oublié: au moment où certains auteurs »
@@ -2478,7 +2524,7 @@ se poser pour nous. Tout recommencement nous
 cement entrait dans la continuation, dans notre conti- ne
 nuation. Ce n'était pas la continuation qui avait à entrer SUR
 ou à n'entrer pas dans le recommencement, mais le A
-recommencement qui avait à entrer dans la conti-
+recommencement qui avait à entrer dans la continuation. 1501
 Lesintéressés en furent avertis aussitôt. Je les prévins TRS
 moi-même qu'après comme avant le recommencement. 1 ‘"s
 de l'affaire les cahiers continueraient d'être à l'entière
@@ -2580,7 +2626,7 @@ Dans le premier de ces trois cahiers nous avons exaei miné, comme historiens, c
 A philosophes et comme moralistes les deux journées de
 a débats parlementaires qui furent l'incident le plus
 sie grave de ce recommencement; nous les avons examiSUR nées surtout au point de vue politique parlementaire;
-nous n'avons le dreyfusisme qu'autant que le jeu.
+nous n'avons vu le dreyfusisme qu'autant que le jeu.
 se politique parlementaire lui-même nous mettait en pré-
 A sence du faux ou du véritable dreyfusisme; nous n'étions
 SAR pas du côté du dreyfusisme; nous étions du côté poliMe te tique parlementaire.
@@ -2596,14 +2642,16 @@ Si politiques parlementaires, dans quelles situations poliFe: tiques parlementai
 même s'était présenté, s'était déroulé, s'était finalement
 En. compromis ou perdu le recommencement que l'on avait
 de voulu tenter de l'affaire Dreyfus par les moyens poliRe: tiques parlementaires. Aujourd'hui, et dans ce deuxième
-à cahier, nous n'avons le dreyfusisme qu'autant
+à cahier, nous n'avons vu le dreyfusisme qu'autant
 A que le jeu politique et parlementaire lui-même, annonétouffant ce recommencement de l'affaire, nous y mettait en présence du faux ou du véritable dreyfusisme;
 nous n'étions pas du côté du dreyfusisme; nous étions: il Re.
 pendant tout ce temps du côté politique parlementaire.
 Ayant à étudier le recommencement de l'affaire parles
 moyens politiques parlementaires, nous avons commencé par étudier les moyens politiques parlemen- eut
+taires.
 Cette méthode peut sembler inverse, mais cette inversion même était indispensable; j'ai annoncé depuis long-
 . Lemps que nous essaierions quelque jour de faire une
+histoire de la décomposition du dreyfusisme en France ;
 nous serons entraînés sans doute, par cet essai même, ‘71008
 à essayer de faire une histoire de tout Le dreyfusisme en
 France. Mais qu'on se rassure: nous ne commencerons
@@ -2614,14 +2662,17 @@ dela vérité; ces temps ne sont pas encore près d'arriver.
 Peut-être les hommes de notre âge ne pourront-ils procéder que par mémoires posthumes. A
 Je prévois que cette histoire du dreyfusisme en SE
 France ne comportera pas moins de quatre parties, qui
-— une histoire du fonctionnement, ou de l'exercice 1 ta
+‘seraient :
+France: —
+une histoire du fonctionnement, ou de l'exercice 1 ta
 du dreyfusisme en France;
 c)— une histoire de la décomposition du dreyfusisme 51°
 
 vingtième cahier de la quatrième série
 — une histoire du renversement, ou de la contrefa5 çon du dreyfusisme en France.
 Le récent recommencement serait évidemment dans la
-: Or, dans la première partie, dans une histoire de la
+contrefaçon. :
+Or, dans la première partie, dans une histoire de la
 formation du dreyfusisme en France, il faudrait justement faire le contraire de ce que nous avons fait,
 aujourd'hui et hier, dans ce fragment de la troisième
 ou de la quatrième partie, décomposition, renversement
@@ -2633,6 +2684,7 @@ nous avons été contraints d'aller de l'extérieur vers l'intérieur. C'est que
 ; trique dumouvement par qui s'était faitle commencement
 Et de l'affaire Dreyfus. Cette récente et presque posthume
 partie de l'affaire ne se meut pas dans l'histoire d'un
+mouvement symétrique au mouvement dont se meut
 3 pour et dans la grande histoire la grande et la première
 ., partie de cette grande affaire et de ce grand dreyfu-
 4 sisme. Il ne faut pas que l'identité de la victime et que
@@ -2642,14 +2694,15 @@ Dans la réalité du commencement, et ainsi dans une:
 histoire du commencement, puisqu'il faut qu'avant tout A
 l'histoire accompagne la réalité, nous assistons à un
 mouvement de l'intérieur, partant de l'intérieur, à
-un mouvement moral, dans le secret et dans la profondeur des consciences, à un mouvement de germina- LE
+un mouvement moral, né dans le secret et dans la profondeur des consciences, à un mouvement de germina- LE
 tion mentale et morale, et de végétation qui s'élargissait peu à peu et gagnait de proche en proche. Non pas
 que feignant un miracle nous voulions négliger les circonstances extérieures, les conditions d'histoire et de ‘FI
 géographie qui accueillirent, mal ou bien, qui entra- (
 vèrent ou fomentèrent la germination, la croissance et: À
+la végétation de l'affaire Dreyfus et du dreyfusisme.
 plante non plus ne vit pas dans le miracle et dans le
 vide; la plante non plus n'est pas totalement et absolument indépendante et libre du milieu où elle vit, du
-sol et du climat. Elle en dépend même considérable-
+sol et du climat. Elle en dépend même considérablement.
 
 Mais si considérable que soit la dépendance de la La
 plante, elle n'est pas entière; et aucune influence du
@@ -2804,6 +2857,7 @@ En attendant nous devons dès aujourd'hui, dans un
 dossier de l'affaire Dreyfus, publier l'importante communication que l'on lire:
 
 Le Temps daté du lundi 20 avril publiait la commu SE
+nication suivante: se
 Le comité catholique pour la Défense du Droit qui fut
 fondé, au cours de l'affaire Dreyfus, par quelques catho bte
 liques partisans de la revision, et ayant à leur tête M. Paul TA à
@@ -2843,9 +2897,10 @@ méritent-elles le nom de lois?
 : Veuillez agréer, monsieur le député, l'assurance de
 notre haute considération.
 Es Pour le comité:
+Épouarp VIOLLET, avocat; PAUL VIOLLET,
 te membre de l'Institut.
 Sur la situation des catholiques envers l'affaire
-Dreyfus, l'annonce que l'on lire devait passer dans le
+Dreyfus, l'annonce que l'on va lire devait passer dans le
 douzième cahier de la quatrième série, vient de paraître,
 à bon à tirer du mardi 17 février. Elle était composée à
 l'imprimerie depuis lors. Le livre ainsi annoncé
@@ -2857,7 +2912,7 @@ l'on nous a fait depuis. Ce livre a reçu, contrairement
 : presse en a beaucoup, et assez bien parlé. Il s'en est
 vendu un grand nombre d'exemplaires, cinq mille,
 nous écrit l'auteur, ce qui est énorme en France pour un
-livre honnête, et la deuxième édition paraître bientôt.
+livre honnête, et la deuxième édition va paraître bientôt.
 
 les catholiques français
 et leurs difficultés actuelles
@@ -2867,7 +2922,7 @@ qui n'avait jamais écrit de livre; mais les livres écrits par
 de tels auteurs ont souvent un attrait particulier. C'est
 un livre à lire. Il est impossible d'avoir une idée même
 approchée du dreyfusisme et du jeu des partis envers le
-dreyfusisme si l'on n'a pas ce livre, parce que l'attitude et l'action des catholiques dreyfusistes fait une
+dreyfusisme si l'on n'a pas lu ce livre, parce que l'attitude et l'action des catholiques dreyfusistes fait une
 partie essentielle de la situation dreyfusiste et de l'action
 dreyfusiste, en face de l'antidreyfusisme radical. Dans
 l'amoncellement des documents et des renseignements à
@@ -2882,6 +2937,8 @@ Vient de paraître chez Storck, Paris, en vente à la des
 librairie des cahiers. AICE CNET
 Léon CHAINE. — Les Catholiques français et leurs
 difficultés actuelles, un volume de 416 pages,
+trois francs cinquante
+Avant-propos ARE;
 La Lettre d'un Catholique lyonnais à un Évêque (x) sur RS,
 Vattitude de la grande majorité de ses coreligionnaires?
 . dans l'affaire Dreyfus a été publiée par La Justice Sociale TE
@@ -2893,6 +2950,7 @@ vivement prise à partie par la Vérité Française, dans son FLE
 . numéro du 9 avril et, de nouveau, dans celui du 19 avril.: STE
 La Revue Idéaliste, dans sa livraison du premier mai, a bien Et à
 voulu lui en emprunter un fragment pour l'insérer sous sa ne
+rubrique « Opinions à recueillir ».
 Le numéro de la Justice Sociale du 29 mars 1902 a été
 adressé à N.N. S.S. les Archevêques et Évêques de France à
 l'exception d'un, prélat auquel il nous a paru convenable et discret de ne point le faire envoyer), à Messieurs
@@ -2915,8 +2973,10 @@ t. Nous croyons devoir mettre sous les yeux du lecteur une partie
 fait l'honneur de nous écrire et à la publication de laquelle il a bien
 ! voulu ne pas s'opposer.
 ARCHEVÊCHÉ Bordeaux, le 7 juin 1902.
+BORDEAUX
 7: « Tout ce qui s'est dit et écrit sur l'affaire Dreyfus, m'étonne et
-« Dreyfus est-il innocent?
+à m'attriste. «
+Dreyfus est-il innocent?
 VEN « Il faut trouver le Tribunal authentique qui le proclame, et se
 réjouir de voir un criminel de moins dans ce monde.:
 « Est-il coupable?
@@ -2926,20 +2986,22 @@ dans toute l'indépendance et toute l'impartialité de la justice..
 les évêques? Est-ce que les questions de justice pendantes devant
 les tribunaux les regardent? Ont-ils reçu les témoignages? Ont-ils
 Au? étudié les documents? Ont-ils les éléments indispensables pour
+juger ?
 “oh « Que serait le respect de la justice, s'il était permis de suspecter
 gratuitement ou la perspicacité ou la bonne foi des Tribunaux?
 « Veuillez recevoir, Monsieur, l'assurance de mes sentiments
+à dévoués. »
 4 « CARDINAL LECOT, archevêque de Bordeaux.
 Mgr Lecot exprime ici l'opinion de la grande majorité du clergé
 ï français auquel, en effet on ne pouvait demander de faire une étude
 À spéciale de ce colossal procès dont il était impossible de prévoir
-l'importance politique, sociale et religieuse que par la suite il pren-
+l'importance politique, sociale et religieuse que par la suite il prendrait.
 Par contre, si nos prêtres n'avaient ni le devoir strict ni la possi-
 
 Ces envois de cartes ne comportent évidemment pas une
 adhésion formelle, pas même une adhésion tacite; mais,
 consentis par des membres du haut clergé, toujours si À
-résérvés et si prudents, ils n'en ont pas moins une indé-
+résérvés et si prudents, ils n'en ont pas moins une indéniable signification.
 L'an des évêques qui nous ont ainsi honoré de l'envoi de
 leur carte nous au surplus, écrit quelques jours plus
 tard pour préciser qu'il n'avait pas entendu par nous
@@ -2950,18 +3012,19 @@ ténèbres accumuléés à plaisir, mais qu'ils aient, au contraire, en
 accrédité cette opinion que l'on ne pouvait être bon catholique qu'à
 la condition d'être convaincu de la culpabilité de l'officier juif et
 surtout de l'impartialité bien connue de ses accusateurs si bien
+pensants.
 Un prélat, dont on comprendra que nous taisions le nom, de nn:
 la question qui nous préoccupe et de l'attitude prise dans l'affaire
 par la majorité de nos coreligionnaires, une conception un peu dif- QUES
 férente de celle de Mgr Lecot. Voici quelques lignes de la lettre
-qu'il nous a fait écrire par un haut dignitaire de son clergé diocé-
-« Monsieur Léon CHAINE, Lyon
+qu'il nous a fait écrire par un haut dignitaire de son clergé diocésain : «
+Monsieur Léon CHAINE, Lyon
 « Monseigneur me charge de vous dire qu'il a pris le plus vif
 intérêt à votre communication. Il est assurément regrettable que »
 l'attitude passive et effacée de la plus grande partie du clergé, pen- hd.
 dant que l'opinion était soulevée par l'affaire Dreyfus, ait paru
 encourager ou approuver les passions et la partialité de quelques per-
-Sonnalités plus ou moins autorisées à représenter les intérêts religieux, On n'a pas assez nettement et assez tôt distinguer l'aspect
+Sonnalités plus ou moins autorisées à représenter les intérêts religieux, On n'a pas su assez nettement et assez tôt distinguer l'aspect
 juridique et universel de ce cas, et, sans rien préjuger sur le fond, 4 à
 qui relevait des tribunaux, reconnaître au moins que les garanties
 du droit ne peuvent être violées pour personne, et qu'il n'y à pas
@@ -2990,6 +3053,8 @@ SRENES d'académiciens illustres, dont plusieurs sont des catholiques =.
 4 4 nature à réveiller les souvenirs de l'Affaire. Mais elle souhaïte vive- …
 À 2 don ment qu'une nouvelle expérience trouve FPopinion catholique plus
 « 170 préparée qu'elle ne l'a été, et elle approuvera vos efforts dans ce
+sens.
+« Personnellement, Monsieur, j'ai profondément regretté, à partir
 "1 A de l'heure où il n'a plus été possible de douter de certaines irrégu
 7 larités criminelles, que la conscience publique, en ses représentants
 13. AAER les plus autorisés, ne parlât pas plus haut. Il s'est constitué à Paris,
@@ -3012,6 +3077,7 @@ Le leur demander l'autorisation de publier ces lettres dont le carac-
 tère est purement confidentiel. Ne
 
 très orthodoxes. Mais où elle a été Ine avec une particulière sympathie, c'est dans les milieux universitaires catho- FRA
+liques.
 Enfin, n'oublions pas de mentionner que notre lettre a 5%
 reçu un accueil vraiment trop flatteur de la part du Comité De:
 catholique pour la Défense du Droit. Ce comité a pour CESR
@@ -3037,6 +3103,7 @@ En dehors de ce Comité, bien des prêtres, tels que les LAS.
 abbés Pichot, Russacq, Brugerette et tant d'autres, furent
 héroïques et essayèrent inutilement de faire luire devant
 des yeux aveuglés la double lumière de la raison et des
+principes évangéliques.
 C'est ainsi que l'abbé Frémont, théologien éminent et l'un
 des maîtres de la parole contemporaine, n'a pas craint, au EN
 cours de plusieurs sermons, de profiter de sa présencedans STRESS
@@ -3044,13 +3111,14 @@ la chaire de vérité pour faire comprendre, d'une façon "1408
 diserète mais très claire, quelle était, sur ce sujet, sa mâle
 et fière conviction. Nous nous souvenons d'avoir entendu À
 tomber de ses lèvres hardies la plus éloquente des protestations contre la violation criminelle des droits imprescriptibles d'un accusé.
-: Depuis que nous avons les diverses brochures éditées
+: Depuis que nous avons lu les diverses brochures éditées
 ! par le Comité catholique pour la Défense du Droit et
 A notamment La Conscience chrétienne et l'Affaire Dreyfus,
 de M. l'abbé Pichot (1), et divers opuscules de M. Quincampoix, le très distingué publiciste, nous nous étonnons que
-les partisans de la cause du prétendu traître n'aient pas
+les partisans de la cause du prétendu traître n'aient pas eu
 l'excellente idée d'en inonder le pays catholique. Combien
-étaient dans notre cas et n'en avaient pas la moindre
+étaient dans notre cas et n'en avaient pas eu la moindre
+connaissance !
 à Ces brochures sont très bien faites; mais, le seraient44 elles beaucoup moins, qu'elles auraient tout de même
 exercé une bien plus forte influence sur la plupart des
 catholiques que les démonstrations cependant si pressantes,
@@ -3060,6 +3128,7 @@ On dit que les coreligionnaires de Dreyfus ont dépensé
 beaucoup d'or pour la défense de sa cause. N'auraient-ils
 pas en employer un peu à propager ces excellents plaidoyers, faits par des catholiques et par des prêtres, en
 faveur de l'officier juif condamné dans des conditions si
+odieuses ?
 Le grand public n'a pas connu ces avocats catholiques
 de la cause de Dreyfus, parce que les journaux des deux
 À partis en présence leur refusaient obstinément et presque
@@ -3086,13 +3155,14 @@ sont des Juifs. En revanche, dans le même moment, on
 comptait dix-sept juifs au Gaulois du juif Meyer qui, au che
 nom de la France chrétienne, conduisait le bon combat
 contre son propre coreligionnaire et contre un homme de
+sa race.
 Pour les mêmes gens aussi, sont hors de l'Église ceux à
 qui n'admirent pas l'armée jusque dans ses verrues, comme
 aurait dit Montaigne, ceux qui ne professent pas le sentiment antichrétien et barbare si heureusement exprimé par
 le cri sauvage de À bas les juifs! ou encore ceux qui s'estimeraient patriotes sans vouloir considérer comme un être
 inférieur tout individu vivant en dehors de nos frontières.
 Et pourtant, remarquons-le, cette crise terrible qui a
-bouleversé tout le pays et qui a dans le monde entier
+bouleversé tout le pays et qui a eu dans le monde entier
 tant de retentissement, aurait été évitée à la France et au
 monde si, de bonne grâce, la Revision qui devait fatalement s'imposer plus tard avait été acceptée de suite.
 Au lieu d'équivoquer dans des communiqués à la presse,
@@ -3106,6 +3176,7 @@ lui ni à son défenseur. Me
 Si certains militaires avaient agi avec cette élémentaire
 franchise que leur demandaient des civils, que de calamités,
 que de hontes auraient été évitées à notre malheureux
+pays!
 Ne pouvoir être condamné qu'après avoir été mis à même A
 
 4 de se défendre, avait toujours été considéré comme de droit
@@ -3128,6 +3199,7 @@ intérêt très actuel et des plus pressants.
 préjugés ridicules ou dégradants, des superstitions, des
 ; pusillanimités qui végètent en parasites et en ennemis à
 l'ombre de l'idée religieuse, et à la disparition, à l'arrachement desquels la vérité catholique est au plus haut point
+(Hart intéressée.
 C'est pourquoi nous nous sommes modestement permis
 de porter la main sur ces mauvaises herbes.
 à L'affaire Dreyfus a révélé en effet chez un trop grand
@@ -3140,9 +3212,15 @@ soumis aux directions de la sainte Église et soucieux de
 14 l'honneur et du bon renom de sa patrie, de venir témoiF gner, sans autre considération personnelle que l'entière
 ; indépendance de son jugement et sa fière bonne foi, en
 faveur de ce qu'il estime être la Vérité.
-Et qu'il lui soit permis par de libérer sa pensée et son
+Et qu'il lui soit permis par là de libérer sa pensée et son
+âme.
+
+Table à
+Du Militarisme : ;
+Le Nationalisme ;
 
 La Ligue des Femmes françaises:;
+Antisémitisme :
 Les Catholiques et le libre Examen politique: à
 Les catholiques et le bon vieux temps:
 L'éducation historique des catholiques
@@ -3155,6 +3233,7 @@ Le christianisme social et les conservateurs;
 La loi du premier juillet 1901 et les Dreyfusards;
 Autour des décrets Combes;
 Du clergé séculier et des congrégations;;
+De la genèse de notre lettre et de ce livre.
 
 Dossier de l'affaire Dreyfus depuis son recommencement. Sans attendre ce recommencement nous avons
 annoncé en leur temps les volumes successifs de l'histoire de l'affaire Dreyfus, publiée aux éditions de la
@@ -3169,11 +3248,15 @@ librairie des cahiers: TRES
 Josspu REINACH. — Histoire de l'Affaire Dreyfis SE
 IT. — la Crise. — Procès Esterhazy. — Procès Fabre
 Zola, un gros volume octavo carré de 664 pages,
+sept francs Le ARS
 Table des matières, chapitres: FLN Ne
+le syndicat; a
 l'enquête de Pellieux; ACER
 l'acquittement d'Esterhazy;
 la crise morale; DURE
 procès de Zola;
+procès de Zola;
+le jury;
 mort de Lemercier-Picard;
 les idées contre-révolutionnaires; 1 TRES
 Appendice. — Procès-verbal d'autopsie de Lemercier- A
@@ -3181,16 +3264,18 @@ Les lettres du colonel Combe; 4 NES
 Les photographies de Carlsruhe. CRUE
 
 que Dossier de l'affaire Dre, vfus depuis son recommencement. Le colonel Picquart a publié dans la zette de
-ans 7 RENE l'article important que nous reproduisons
+ans 7 RENE l'article important que nous reproduisons ci Vi
 après. En tout état de la cause, l'article de M.. Picquart
 est important pour l'histoire de l'affaire Dreyfus, et non
 moins important pour une histoire du dreyfusisme, que
 nous ne confondons pas avec l'histoire del'affaire DreyFC fus. Ace double titre il doit entrer dans le dossier que
 RES nous formons. Les journaux français qui se disent
 DrUR tir dreyfusistes n'ont donné de cet article que des citations
+insuffisantes.
 NES Gazette de Lausanne et Journal suisse, fondée en
 AS 1798, numéro du mardi 2 juin. a
 Date à La collaboration du colonel Picquart à la Gazette de.
+LA TENTE PANNE ni PERS A
 “ae a Lausanne est mensuelle. Son article paraît générale-
 à 54 ment le premier ou le deux. Exceptionnellement au:
 À Nbr. mois d'avril, au moment du discours de Jaurès sur
@@ -3199,6 +3284,8 @@ Ne forme de lettre, en dehors de ses articles habituels. La
 Sas Gazette Le laisse absolument libre des sujets à traiter.
 a Ily a jusqu'ici parlé de questions militaires, histo- A
 riques, et autres.
+
+ANR Net
 
 Lausanne, le 2 juin - À non
 La première chambre de la cour d'appel de Paris; MES
@@ -3212,7 +3299,7 @@ Ce procès remonte à plus de quatre ans. Madame Henry A
 avait poursuivi d'abord M. Reinach devant la cour
 d'assises, mais l''amnistie arrêta l'action pénale dans
 cette affaire, comme dans toutes celles du même genre, 3 des
-et le procès avait être repris au civil, sur nouveaux se Ne
+et le procès avait dû être repris au civil, sur nouveaux se Ne
 On sait que M. Joseph Reïinach avait accusé Henry
 d'être un traître, complice d'Esterhazy. Dès le mois de net"
 novembre 1898, dans le journal Le Siècle, il avait émis AS
@@ -3233,6 +3320,7 @@ qu'elle est devenue une vérité.
 à dant cette année (1) que les deux traîtres et Schwarzkoppen
 firent leur plus belle récolte, Schwarzkoppen de rensei-
 .. gnements, Henry et Esterhazy d'écus, près de cent mille
+francs.
 
 è Les assertions de M. Joseph Reinach eurent d'abord
 un grand succès dans le camp dreyfusard. Les esprits
@@ -3242,7 +3330,7 @@ actuelle. Ils affirment qu'on ne saurait expliquer autrement le rôle d'Henry et
 raisonnement qui peut mener terriblement loin quand
 on la suit sans être suffisamment armé d'autre part.
 
-Cependant les dreyfusards auraient être mis en
+Cependant les dreyfusards auraient pu être mis en
 éveil, à défaut d'autres indices, par l'empressement
 avec lequel leurs adversaires aidèrent madame veuve
 Henry à traîner Reïinach, comme diffamateur, devant la
@@ -3251,6 +3339,8 @@ cour d'assises, et par l'ardeur avec laquelle ces poursuites ont été continué
 Ce n'est pas Esterhazy qui, même après son acquittement par le conseil de guerre, aurait osé poursuivre
 que celui-ci l'avait accusé publiquement, dans une
 lettre adressée au ministre de la guerre, d'être « lauteur de la trahison » pour laquelle Alfred Dreyfus avait
+été condamné !
+Je n'ai point assisté à la genèse du système de
 M. Reinach. Enfermé à la prison du Cherche-Midi et Re.
 mis au secret le 23 septembre 1898, j'ignorai totalement
 ce qui se passa au dehors jusqu'au 19 novembre, date
@@ -3266,6 +3356,7 @@ qu'avec plus de soin et d'attention les raisons fournies
 par M. Joseph Reinach à l'appui de ses dires. Je n'en ai
 jamais trouvé une seule qui fût de nature, je ne dis pas
 à entraîner ma conviction, mais même à donner quelque
+vraisemblance au système.
 Cela ne tient pas debout, me disait encore dernièrement
 un haut fonctionnaire, fort au courant des détails les
 plus secrets de l'Affaire. Cette expression est un peu
@@ -3286,6 +3377,7 @@ articulés et l'enquête demandée en 1902.
 considérer une circonstance initiale de la cause, créant,
 à elle seule, une objection formidable, à laquelle il est
 ; absolument nécessaire de répondre avant d'aller plus
+loin.
 Cette objection, la voici
 Le fameux bordereau attribué à Dreyfus a été livré à
 Henry par un agent subalterne, sans qu'aucun témoin
@@ -3299,16 +3391,17 @@ ait remis bénévolement à ses chefs une pièce qui pouF vait le perdre.
 (4 Je sais aujourd'hui que le bordereau n'a pas été reçu en
 1894 par Henry, qui n'était ni chef ni sous-chef du bureau
 7 des renseignements. Le bordereau a été reçu par Sandherr
-et par un autre officier. Henry ne l'a que plus tard,
+et par un autre officier. Henry ne l'a vu que plus tard,
 quand il était reconstitué. Il ne pouvait plus le détruire. Si
 ; l'écriture d'Esterhazy est reconnue, tout est perdu. Il faut
 done qu'un autre soit sacrifié. Dreyfus est dénoncéet Henry,
 devant le conseil de guerre, est le principal auteur de la
+condamnation.
 
 Voilà donc toute l'affaire Dreyfus expliquée en deux
 mots. Y a-t-il rien de plus clair? De
 Malheureusement pour le système de M. Reïnach, les
-enquêtes et les débats judiciaires qui ont lieu depuis
+enquêtes et les débats judiciaires qui ont eu lieu depuis
 lors ont prouvé surabondamment que c'est bien Henry
 qui a reçu le bordereau des mains d'un agent, hors la ce
 présence de tout témoin, et qui l'a remis le lendemain
@@ -3324,6 +3417,7 @@ bordereau serait arrivé par l'intermédiaire d'un autre
 agent, intelligent celui-là, qui se rendait compte de la
 valeur des pièces, et qui eût dénoncé Henry si celui-ci de.
 avait négligé de transmettre à ses chefs le précieux à
+papier. : 2000
 Il faudrait évidemment prouver, tout d'abord, que la Ù "4
 . remise du bordereau s'est faite comme le certifie main- ne
 tenant M. Reïinach. Il existe, il est vrai, contre cette
@@ -3333,7 +3427,7 @@ On pourrait néanmoins l'admettre, car elle n'a rien Le
 d'impossible, ni d'improbable en soi. Il serait néceë- À
 saire, toutefois, d'avoir, à l'appui, autre chose que ce
 
-qu'on a jusqu'ici, c'est-à-dire autre chose que des
+qu'on a eu jusqu'ici, c'est-à-dire autre chose que des
 propos en l'air qui sont attribués à l'agent « intelligent
 . personnage sujet à caution s'il en fût, et qu'il n'aurait
 d'ailleurs pas tenus spontanément.
@@ -3343,7 +3437,8 @@ Mais, même en supposant que le bordereau soit arrivé
 pour peu que l'on connaisse la manière dont les choses
 se passaient au bureau des renseignements et que l'on
 è veuille considérer à quel point la situation de ces
-ramasseurs de papiers était infime à côté de celle d'un -
+ramasseurs de papiers était infime à côté de celle d'un
+officier. -
 Henry, dont l'imagination était fertile, — il l'a montré quand il s'est agi de faire des faux, — avait toutes
 à les facilités possibles pour faire disparaître la pièce ou
 pour y substituer un autre papier. Et d'ailleurs M. Rei-
@@ -3363,13 +3458,14 @@ tout-puissant général Saussier qui n'aimait pas Sandherr, alors chef du servic
 
 ne négligeait aucune occasion de le dire. La situation
 d'Hepry lui permettait de faire ce qu'il eût voulu.
+D'ailleurs, quel mobile eût poussé Henry à trahir?
 Investi de la confiance de chefs tels que le général de
 Miribel, à la personne duquel il avait été attaché, connu
 du général Saussier qu'il voyait quelquefois et qui lui
 témoignait de‘la bienveillance, il m'a toujours produit
 Pimpression de l'homme aveuglément dévoué, qui est
 capable de tout pour obéir à un signe du « grand chef
-pour prévenir un désir qu'il a ou cru deviner.
+pour prévenir un désir qu'il a su ou cru deviner.
 Quelle que soit la part qu'aient eue respectivement “4
 l'intérêt et la conviction dans la manière d'être d''Henry, à
 ses services lui ont valu des satisfactions et des récompenses hors de toute proportion avec sa valeur. C'est <#e
@@ -3415,7 +3511,7 @@ en une seule année aurait touché pour sa trahison près
 de cent mille francs, de compte à demi avec Esterhazy!
 J'ai fréquemment demandé dans les milieux dreyfuà sards,nonsansironie, je l'avoue, sil'onavaitenfin trouvé
 à quoi Henry employait le prix de sa trahison. On m'a
-toujours répondu qu'il y avait d'excellentes pistes,
+toujours répondu qu'il y avait eu d'excellentes pistes,
 mais qu'elles s'étaient trouvées brusquement arrêtées, 3188
 sans doute par l'effet de quelque manigance. ES
 On m'avait dit exactement la même chose à l'étatmajor en 1894 et plus tard, lorsque je m'informais de ce SET
@@ -3425,13 +3521,15 @@ nous éclairer sur la persistance avec laquelle certains ES.
 esprits s'obstinent à vouloir que nous acceptions comme
 bonnes les raisons parfois changeantes et contradic-:
 toires qu'ils nous donnent pour prouver la trahison
+d'Henry.
 Quand une affaire a acquis une notoriété semblable
 à celle qu'a prise l'affaire Dreyfus, bien des langues se KES
 délient, bien des gens viennent raconter ce qu'ils savent
 ou ce qu'ils ont l'air de savoir. Quelquefois ce sont les;
 confidences d'un personnage important que l'on vous
 chuchote à l'oreille et il y aurait mauvaise grâce,alors, à
-tout le monde sait qu'une confidence de ce genre De
+à rester sceptique.
+Or tout le monde sait qu'une confidence de ce genre De
 a permis d'apprendre, que quand Esterhazy est allé
 vendre ses services à Schwarzkoppen, il lui a nommé À
 un informateur, et que cet informateur était Henry. IL
@@ -3451,19 +3549,21 @@ n'a été si longtemps un mystère que pour nous. Ilya
 des mois et des mois qu'elle est connue à SaintPétersbourg, à Berne, ailleurs encore. »
 Mais des propos de ce genre ont besoïn d'être étayés
 par des preuves solides. Ils ne signifient rien par mêmes.
-Qu'Esterhazy ait un informateur et même pluM: sieurs, conscients ou non, ce n'est pas douteux, et on
-à a grand tort de ne pas faire de recherches sérieuses
+Qu'Esterhazy ait eu un informateur et même pluM: sieurs, conscients ou non, ce n'est pas douteux, et on
+à a eu grand tort de ne pas faire de recherches sérieuses
 4 à ce sujet, du côté où il y avait de réelles probabilités.
 Quant à Henry, s'il avait voulu faire des affaires
 1 fructueuses avec Esterhazy, il l'aurait pu, sans danger
 Dire aucun, Car il avait à sa disposition le reliquat d'une
 à admirable collection de documents faux, fabriqués du
 temps du général de Miribel pour tromper l'espionFi nage étranger; s'en servir élait chose relativement
-( Le procès Henry-Reinach a pesé lourdement sur toute
+facile. (
+Le procès Henry-Reinach a pesé lourdement sur toute
 la dernière partie de l'Affaire. C'était comme un boulet
 
 que le parti dreyfusard trainait après lui, et dont la
 gêne fut particulièrement sensible à l'occasion de
+l'amnistie.
 
 M. Waldeck-Rousseau affectait de traiter cette amnistie comme une mesure ayant pour effet de renvoyer
 dos à dos les gens compromis des deux partis, les PAL
@@ -3520,6 +3620,9 @@ Quand on a pour la vérité un culte sincère, il faut la
 risque de la voir apparaître. C'est le souci d'aider à
 1100 rétablir la stricte vérité, qui imposé le devoir
 1 d'écrire ces lignes.
+GEORGES PICQUART
+
+lieutenant - colonel en réforme
 
 Cette lettre porte non seulement contre l'hypothèse
 de M. Joseph Reinach, mais contre plusieurs hypothèses de Jaurès, puisque Jaurès, avec son éloquence
@@ -3528,10 +3631,13 @@ République, numéro daté du mardi 9 juin, des rensei-;
 gnements sur la fin du recommencement de l'affaire, je
 n'y ai trouvé que cette annonce:
 
+DE CLIGNANCOURT En À
+
 Samedi 13 juin, à 8 heures 1/2 du soir
 Député de Carmaux
 Député de Paris
 Où en est l'Affaire Dreyfus?
+PRIX DES PLACES :
 On trouve des billets à l'avance.: à La Petite République; LA
 au café de la Mairie, 115, rue Ordener; à l'Université Populaire, 3 et 5, rue Jules-Jouy, de 9 heures à 10 heures du soir.
 
@@ -3553,7 +3659,8 @@ Quand je dis que l'agitation politique parlementaire
 trale, j'entends ces mots, représentation théâtrale,
 comme on voit, au sens premier. Ce n'est point par
 hasard que l'affaire Dreyfus, commencée hors des politiciens dans des meetings révolutionnaires, a été recomVe mencée par les politiques parlementaires dans des
-: La Petite République du matin même, datée du
+théâtres bourgeois. :
+La Petite République du matin même, datée du
 4 dimanche 14, ajoutait aux renseignements déjà donnés
 4 ces détails attendrissants:
 On peut se procurer des billets à l'avance:
@@ -3585,6 +3692,7 @@ Jaurès déplace aujourd'hui dans ses représentations
 oratoires n'a presque plus d'éléments communs avec
 l'ancien public d'ouvriers, d'hommes d'action qu'il
 déplaçait il y a cinq ou six ans pour l'action dreyfusiste A
+révolutionnaire.
 Il y avait un mot des comptes rendus que nous devons conserver. Je ne sais plus si c'est dans Petite
 République ou dans un journal ami de Jaurès que le
 
@@ -3594,6 +3702,8 @@ du ‘journaliste, ayant à faire son compte rendu, a com-
 Nous ne serons jamais aussi sévères pour Jaurès que
 ne sont féroces pour lui les journalistes amis.
 é Jaurès a déclaré qu'il avait toute confiance dans
+le général André. Il a de la santé. Il s'en remet aussi
+l'heure.
 Il faut que l'on sache que Jaurès parle pour soi-même
 : et pour son recommencement de l'affaire; il n'a nullement qualité pour parler pour toute l'affaire Dreyfus, -
 pour tout le dreyfusisme, pour tout le personnel dreyfusiste, en particulier il n'a pas qualité pour parler pour
@@ -3608,6 +3718,7 @@ si dangereux de s'embarquer sur les prétendus aveux ou
 : révélations d'anciens espions allemands qui se disent
 À convertis au culte de la vérité. Les Esterhazys allemands
 Ï ne sont pas moins méprisables que les Esterhazys
+à français. Soyons internationalistes.
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
 Dans le seizième cahier de la troisième série j'ai
@@ -3621,6 +3732,7 @@ vartiel de cette opération vient tout entier de ce que
 ious avons refusé formellement d'emboîter le pas à la
 lémagogie combiste. Une fois de plus notre liberté, À
 iotre justice, notre sincérité, notre vérité, notre santé
+aura coûté cher.
 Je ne veux pas faire aujourd'hui l'histoire de cette
 quatrième série, et j'espère que nous ne la ferons
 jamais. Je voudrais ne pas faire aussi l'histoire de cet #4
@@ -3630,7 +3742,7 @@ inventaire des cahiers, en forme de catalogue, un cahier
 de 72 pages, un franc, pour donner un sommaire de nos; À
 éditions, — éditions des cahiers antérieures à la fondaion des cahiers et cahiers des trois premières séries. -
 Il faudrait plusieurs cahiers pour faire une histoire des
-cahiers; il faudrait tout un cahier pour faire une histoire de l'emprunt et de la quatrième série. nous DL.
+cahiers; il faudrait tout un cahier pour faire une histoire de l'emprunt et de la quatrième série. Or nous DL.
 
 vingtième cahier de la quatrième série
 avons résolu depuis assez longtemps de vivre, tant que
@@ -3647,7 +3759,7 @@ entièrement; je prie les souscripteurs de vouloir bien
 81 parts n'ont pas été souscrites. mes comptes
 étaient bons. La somme totale était indispensable pour
 assurer la marche et le travail de nos cahiers. IlLy a
-donc pendant toute la quatrième série absence de
+donc eu pendant toute la quatrième série absence de
 8.100 francs, qui nous ont fait faute.
 - Je demande à nos abonnés de vouloir bien souscrire
 ces 81 actions ou parts. Pour des raisons que l'on conjt naît ou que l'on devine, et que je ne veux pas énumérer, puisque nous avons résolu de n'entrer pas aujourd'hui dans l'histoire de nos cahiers, je répète que nous

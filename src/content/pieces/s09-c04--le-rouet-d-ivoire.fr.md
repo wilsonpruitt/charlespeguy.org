@@ -5,7 +5,7 @@ lang: fr
 title: Le rouet d'ivoire
 author: emile-moselly
 isAvertissement: false
-wordCount: 39866
+wordCount: 31541
 ---
 paraissant seize fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -30,11 +30,13 @@ autant qu'il se pouvait, une imag'e en bref, un raccourci,
 une idée abrégée, mais complète, de nos éditions anté-
 “ic ne nos cinq premières tout y est classé un
 dans l'ordre; il suffit de le lire pour trouver, à leur
+As références demandées.
 Ce caialogue, grand jésus, forme un cahier 1 #0
 ESA très épais de XI1+/08 pages très denses, marqué cinq
 RCA, nes; ce cahier comptait comme premier cahier de la
 ème série et nos abonnés l'ont reçu à sa date, le,
-._ 2 octobre 1904, comme premier cahier de la sixième de.
+Rois: à. ._
+2 octobre 1904, comme premier cahier de la sixième de.
 série; toute personne qui jusqu'au 31 décembre 1905
 s'abonnait rétrospectivement à la sixième série le rece- ‘dé
 3 vait, par le fait même de son abonnement, en tête de la
@@ -43,10 +45,12 @@ toute personne qui nous en fait la demande. -
 
 aux Cahiers de la Quinzaine
 Le présent petit index donne automatiquement pour tout volume et pour tout
+cahier indiqué :
 
 le numéro d'ordre de ce cahier dans
 le classement général de nos collections
 complètes, le numéro d'ordre de la série
+étant naturellement composé en grandes
 capitales de romain et le numéro d'ordre
 du cahier lui-même, dans la série ainsi
 
@@ -54,12 +58,17 @@ du cahier lui-même, dans la série ainsi
 que par exemple doit évidemment se
 lire dix-septième cahier de la cinquième
 
+la date du bon à tirer, ou, à son
+
 faut, la date du fini d'imprimer, ou, à son
 
 défaut, la date du cahier même;
 
+le prix actuel; A ;
+
 quand il y a lieu, @est-à-dire pour nos
 éditions antérieures pour nos cinq premières séries, la page du catalogue analytique sommaire où ce cahier se trouve
+catalogué.
 Émile Moselly, — l'aube fraternelle, Yarrivée, au camp,
 — — Jean des Brebis ou le livre de la misère (V-15,
 mardi 26 avril 1904, un cahier épuisé, n'est plus mis en
@@ -75,8 +84,10 @@ sérieet ne sont plus mis en vente que dans ces collec-
 À À De l'annonce qui suit il résulte que le Jean des Brebis
 vient de paraître pour sa deuxième édition chez Plon-
 . Nourrit et Compagnie éditeurs; cette édition est désormais en vente à la librairie des cahiers et c'est la seule 1188
+qui y soit en vente; je me permets de recommander à
 ceux de nos abonnés nouveaux qui n'auraient pas le
-cahier de vouloir bien commander le volume à M. André »
+cahier de vouloir bien commander le volume à M. André
+Bourgeois. »
 A Je saisis avec empressement et avec beaucoüp de
 plaisir cette occasion de remercier personnellement -
 ne M. Mainguet dont j'ai apprécié, dans la préparation
@@ -89,7 +100,8 @@ Jeter vin fit
 
 en vente à la librairie des cahiers
 Évxe Moserzy. — Terres Lorraines, — chez Plon A
-— La vie Lorraine, — à la librairie nationale Ut,
+trois francs cinquante —
+La vie Lorraine, — à la librairie nationale Ut,
 Me — — Jean des Brebis ou le livre de la misère, —
 chez Plonet Nourrit........... trois francs cinquante de
 
@@ -99,6 +111,7 @@ A. à mon maître de littérature française
 suspendis ma bulle au cou des Lares familiers, à l'heure À
 où la vie hésite et s'assied aux carrefours, je vins me À
 réfugier vers toi: pour accueillir mes tendres années, A
+tu ouvris la robe de Socrate. »
 Ainsi parle le poète Perse philosophe Cornutus,
 É dans des vers encore tout vibrants d'une émotion que
 les ans n'ont point refroidie. Et moi aussi, 6 mon cher
@@ -109,12 +122,14 @@ L., brins, au jour sacré des Rameaux. Et je trouvai près Kw:
 de vous la même bienveillance et la méme douceur. “1
 ù Aubes délicieuses: jamais plus larges espoirs ne se le-
 1 vèrent à l'horizon. Vous compreniez si bien vos étu-
+En diants ! Audaces romantiques, naïfs paradoxes,
 É maladroits où se révélait l'admiration ingénue des
 E..: maîtres, vous accueilliez tout avec sympathie. Nul plus
 que vous, dans l'Université, ne sut étre un éducateur Le
 incomparable. Votre bonté ne connaissait pas l'ironie,!
 10 car vous saviez bien qu'il est des sensibilités adolescentes, À
 EN qui se brisèrent, comme un pur cristal, au seul bruit à À
+à d'un éclat de rire.
 A l'heure où une ombre, tombant des cimes inconnues,
 12.: voile lentement à mes yeux la joie du chemin, et la haie
 É 4: chantante, et le tumulte de la vie, je viens pieusement,
@@ -132,6 +147,7 @@ claire sur les quais, dans la maison lorraine qui enferme
 à dans ses racoïns des profondeurs ténébreuses, je marche
 avec ravissement à la découverte du monde. à
 J'avance à tâtons, si petit, dans l'immensité des terres 0%
+inconnues.
 Jamais matelot d'Ulysse, abordant au pays des Cimmériens, où tourbillonnent dans la brume les âmes
 avides de sang, ne ressentit plus de terreur. Les gerbes
 d'avoine et de blé, entassées sur le trézeau, découpent
@@ -141,7 +157,9 @@ espaces libres, où s'étale une mer de lumière.
 É Une trouble, un grand filet de pêche, tendu sur ti.
 une fourche de bois, semble le travail d'une araignée
 
-… Mon âme toute neuve s'effare, et goûte, dans ce frisson
+gigantesque. …
+
+Mon âme toute neuve s'effare, et goûte, dans ce frisson
 de terreur, l'enivrement de la vie. LE:
 
 Dans un coin dort une chose oubliée.
@@ -176,6 +194,7 @@ contre l'hiver. Un Christ de cuivre les surmonte, qu'on
 ne met jamais à l'encan. Elles sont si hautes qu'un
 homme tient aisément debout sous leur manteau. La De
 pierre se couvre d'un suintement humide quand le temps #10
+va changer.
 À Cheminées pauvres, dont l'âtre croule, où sifile un feu
 1 de bois vert; cheminées riches, qui étalent des chapelets: #3
 À Toute mon enfance a tenu sous la cheminée lorraine.
@@ -186,16 +205,20 @@ forteresse. On dit que les bœufs du voisin font ce
 mais j'aime mieux rêver de brigands, de prisonniers, “pal
 d'aventures, tandis que les chocs étranges semblent
 vibrer au cœur de la maison.
+J'ai peur.
 Au milieu de l'ombre qui grouille dans les coins, la 5%
 ( 6 cheminée projette sur le plancher un rond de clarté
 dansante. Éclairées par la réverbération, deux figures ‘oh
 surgissent, étrangement précises dans la grisaille des
+souvenirs.
 Le Le grand-père et la grand-mère.
+
+Deux vieux aux figures ratatinées, aux gestes lents,
 
 aux paroles sentencieuses. Grand-mère ticote: les NY" à.
 aiguilles vont et viennent, entre ses doigts. Parfois elle on
 .s'interrompt, pose son ouvrage sur ses genoux, et me va]
-44 coule un regard par dessus ses lunettes. Elle parle du
+44 coule un regard par dessus ses lunettes. Elle parle du 2e
 44 temps passé, de son village, des rondioli. Et le coupion, CARE
 la lampe lorraine, pendue à la cheminée par une cré-
 à À maillère de fer, jette sur la scène une lueur qui tremble. #1
@@ -209,6 +232,7 @@ grand-mère lève le doigt et dit tout bas: « Écoutez done
 de Première révélation du mystère qui bat de ses vagues
 la vie humaine.
 Dans l'âtre reposent des objets familiers: le cramail:
+où l'on pend la marmite du cochon, la taque de fonte
 10 historiée, le soufllet, un vieux canon de fusil. Grand- es
 père y sifflote des airs, promenant ses doigts sur le
 tube comme sur une clarinette. Les ustensiles parlent Hot
@@ -226,6 +250,8 @@ L'horloge aussi vit étrangement, tandis que le disque
 4 ronde. Elle parle, elle radote, elle chante comme un
 4 ù bon ouvrier qui fait sa tâche, éparpillant la poussière du temps sur les chaises de boïs et sur la maïe où
 
+l'on pétrit le pain.
+
 Mais grand-père se penche vers moi. À
 ; Bonne face de vigneron lorrain, dont les lèvres, rasées
 soigneusement, dessinent le modelé de leur bonté sou-
@@ -233,6 +259,7 @@ soigneusement, dessinent le modelé de leur bonté sou-
 À riante: sa chemise de toile est gaufrée de plis à l'ancienne mode. Il fume sa pipe à petits coups, et passant de
 
 sa main sur ma tête, murmure entre ses dents: la
+« Fins cheveux, fin esprit. »
 Il se baisse, prend un charbon, et le pose sur sa
 pipe. IL recommence le jeu, savourant ma stupeur
 comme une chose rare. Pauvre main de vieux, usée,
@@ -352,8 +379,10 @@ dans la nuit, poussiez des cris de terreur, sentant sur:
 votre' échine le souffle des grands fauves, j'éprouve
 quelque chose de vos terreurs ancestrales. À
 Ainsi la vie d'un enfant recommence la vie des
+hommes.
 un grand voyage
 Grand-père a dit: « Petit, viens tirer du vin à la
+cave. »
 La porte franchie, nous sommes dans la région
 d'épouvante. Les ténèbres retombent lourdement; l'air
 même semble épais, hostile, recélant dans ses pro-;
@@ -397,6 +426,7 @@ pas; d'autres, immobiles au centre de leurs toiles,
 DE: les pattes étendues, semblent projeter autour d'elles le
 1 merveilleux rayonnement de leurs fils, dont le réseau
 ténu s'irise, s'argente, et tremble doucement, quand un
+passe.
 Et ce travail, effrayant dans tout ce silence, devient
 ; plus effrayant encore, quand je vois de près une des à
 ouvrières, avec ses doigts crochus, ses yeux noirs, les
@@ -408,14 +438,15 @@ puissantes, hautes comme des tours. Les douves de
 
 - chêne ou de châtaignier portent des traits de craie, {4
 qu'on y a tracés jadis, pour marquer le nombre des
-Grand-père est triste.
+À charges.
+Grand-père est triste. LU
 D. Il s'approche des foudres, et, prenant un maillet,
 frappe leurs membrures puissantes. Des grondements
 : roulent en longs échos dans le ventre des futailles vides.,
 Il dit, avec un hochement de tête:
 À « J'ai tout rempli, moi qui vous parle. »
 Puis il ajoute, ironique
-si: « Maintenant, ne servira plus qu'à loger des
+si: « Maintenant, ça ne servira plus qu'à loger des
 1 pommes de terre.
 Il reste là, les mains pendantes, -et son regard rêveur
 suit le mirage évanoui des récoltes fabuleuses, les
@@ -425,6 +456,7 @@ suit le mirage évanoui des récoltes fabuleuses, les
 de raisin, buvant le vin à même les brocs.
 "1 L'âge d'or des vignerons qui ne reviendra plus!
 Il parle, et j'ai retenu jusqu'au dernier mot de sa
+lamentation :
 3 « Dur métier que le nôtre! On fait la misère. Les (AN
 - vieux sont bien heureux, car ils ne traineront pas la
 galère pendant des années, comme les jeunes.
@@ -444,7 +476,7 @@ mon jeune temps, un bêcheur se payaiït douze sous, et
 Ieux. Celui qui a quatre sous se-les met sur le dos.
 que Personne ne veut plus travailler la terre. »
 Il continue, entrecoupant sa rêvasserie de longues LA
-Emouvante contradiction! L'espérance a poussé des »
+Emouvante contradiction! L'espérance a poussé des va »
 
 11 racines profondes au Cœur du vieux vigneron, comme A
 du dans les ceps de verdunois qu'il provigne. Le voilà qui À
@@ -459,6 +491,7 @@ A perches, le long des murs, les mottes de mare sèchent
 À au soleil, les mottes qui servent à couvrir les feux dorla douceur du jour coulant sur les buis roussâtres,
 41 sur les groseilliers naïns, sur les plants de cinéraires RAS
 1 ‘Oh la joie du grand ciel où filent en tous sens des vols
+- aigus d'hirondelles !
 récit de guerre
 ta La saison du bêchage revient; les jours s'allongeñt; Ne
 
@@ -466,12 +499,13 @@ la porte reste entrouvérte sur le crépuscule bleu, où
 traînent des meuglements de vaches., À
 
 La cloche sonne l'Angélus. La vieille Babette s'en
-ï à la prière du soir, trottinant menu, si menu que
+ï va à la prière du soir, trottinant menu, si menu que
 4 son pas soulève à peine l'ourlet de sa robe. Elle tient "4
 4 son missel sur son ventre; la pointe de son fichu blanc
 …._ tombe entre ses omoplates pointues. Elle se coule le
 long des murs, sournoise, silencieuse, les yeux baïissés,
 comme pour porter à Dieu une âme blanche, toute
+À neuve.
 Avec la chaleur enfin revenue, un vague bien-être
 À envahit la maison, et les murs suintant l'humidité
 È Les vignerons descendent la rue, guëtres de coutil,
@@ -506,7 +540,7 @@ de Velaine. Nos gens, pris de peur, chassèrent les
 vaches dans les bois, et se réfugièrent dans les trous
 de Saint-Reine. “4/2
 « Moi, je dus rester au village, pour garder mon père,
-un vieux, tombé en enfance, qu'avait les cosaques.
+un vieux, tombé en enfance, qu'avait vu les cosaques.
 Je l'avais surpris un jour dans la bougerie, en train
 d'affiler sa serpe, pour couper la gorge aux Prussiens.
 « L'ancien mourut de saisissement, à la vue des
@@ -521,11 +555,13 @@ eau-de-vie. -
 de bête sauvage. Les nouvelles de nos désastres arri-
 1 vaient, et nous avions le cœur gros.
 « — Franzose capout, qu'y disaient avec de gros
-« Nous logions une compagnie, mais y nous laissaient,
+rires. «
+Nous logions une compagnie, mais y nous laissaient,
 tranquilles, rapport au feldwebel, comme qui dirait
 un sergent, qui restait chez nous, et qui matait ses
+hommes. «
 
-« Je l'vois encore; y s'appelait Fritz, un homme bien: à
+Je l'vois encore; y s'appelait Fritz, un homme bien: à
 corporé, moustachu, aux joues rouges. On buvait la
 goutte ensemble, des fois, car on ne peut pas toujours
 À se regarder comme des chiens de faïence. à
@@ -539,11 +575,14 @@ pour ton âge.
 à disait encore en plaisantant:
 « — Petit Parisien, très méchant, toujours la Révo-
 
-« Le Prussien disait ça, en pensant à la Commune,
+lation. «
+
+Le Prussien disait ça, en pensant à la Commune,
 qui mettait Paris sens dessusldessous à ce moment-là. je
 « Pour finir, y t'emportait dans le jardin. nous
 4 intriguait, la grand-mère et moi, et un jour nous l'avons à
 suivi, à pas de loups.
+« Comment imaginer pareille chose ?
 
 3 « Le Prussien, te tenant toujours dans ses bras, se
 promenait dans l'allée du fond, et y pleurait, cet
@@ -609,6 +648,7 @@ chin bianc, du chien qui se couche sur la poitrine des
 petits garçons endormis dans les champs, et les plonge
 dans une invincible somnolence ‘Al
 IL dit ces Jiaues, l'air convaineu, s'amusant de ma À
+crédulité.
 Précieux héritage du passé, ces récits sont le trésor
 des générations de paysans qui ont bèché la vigne et
 labouré la terre. Au penchant de l'âge, les vieux n'ont
@@ -678,6 +718,7 @@ petits garçons endormis dans les champs, et les plonge je
 dans une invincible somnolence. \18
 
 Il dit ces fiaues, l'air convaincu, s'amusant de ma
+crédulité.
 
 Précieux héritage du passé, ces récits sont le trésor
 
@@ -716,12 +757,13 @@ Autour de moi, comme une mer, le chuchotement
 inquiet des feuilles.
 
 Un geai s'envole, secouant le silence de son jacas-
+sement. —
 
-— Jacques! Jacques! crie mon grand-père.
+Jacques! Jacques! crie mon grand-père.
 
 — Jacques! Jacques! répond le geai.:
 
-Mais on n'est pas pour s'amuser. Grand-père me
+Mais on n'est pas là pour s'amuser. Grand-père me
 conduit par des sentes jusqu'à l'endroit où ses lacets
 sont posés. D'autres fois, il s'agit de cueillir les
 sorbes, les fruits rouges qui müûrissent dans l'épaisseur
@@ -731,6 +773,7 @@ remplissons nos bissacs. Solidement établi sur la
 branche, je porte mon regard sur le moutonnement des
 cimes, à perte de vue, sur toute l'étendue des combes, à
 où monte au loin la fumée bleue d'un feu de charbon- à
+nier.
 
 Et une joie s'empare de moi, orgueilleuse et puis- à
 sante, la joie du Jacques qui crie et secouê ses ailes
@@ -757,9 +800,11 @@ marche, environné de terreur, faisant des procès aux
 À vignerons qui coupent des macheuils dans les taillis
 4 pour faire des bretelles de tendelins, forçant les vieilles
 : qui ramassent du bois mort à dénouer la hart de leurs à
+fagots !
 à Les deux hommes s'abordent, polis, cérémonieux: À
 — Quoi qu'on fait de bon chez vous? demande le
-— Pas grand chose, dit grand-père. Des bricoles! Les
+garde. —
+Pas grand chose, dit grand-père. Des bricoles! Les
 pommes de terre n'ont pas donné, et y en a beaucoup
 
 ù de pourries. On aura bien du mal à nourrir les cochons,
@@ -778,6 +823,8 @@ les colères sont terribles.
 
 tranchée, grand-père se redresse, tout fier, l'œil luisant. Il rit tout seul, en pensant à l'autre qui se
 morfond maintenant, l'oreille basse, sous le sorbier
+
+dépouillé.
 
 37 le rouet d'ivoire.
 
@@ -803,10 +850,13 @@ montent jusqu'au toit, exhalant l'odeur de marc fer- À
 menté, et le serpentin déroule bizarrement ses anneaux
 de métal dans le tonneau empli d'eau bouillante. Au
 bout d'un tuyau de chanvre l'eau-de-vie perle en gouttes À
+cristallines.
 Par moments, grand-père ouvre la porte du foyer, et À
 jette une büche de hêtre dans la fournaise. À
 Nous suivons des yeux le tremblotement de la flamme il
 qui danse sur les cendres grises, comme un papillon.
+
+LORRAINES
 
 Grand-père monte sur l'alambic, et, saisissant une
 
@@ -833,6 +883,8 @@ a pris la rigidité cassante du cristal. Dans le ciel
 
 affole les loups et les fait galoper dans la eam-
 
+pagne.
+
 À Je cours avec ma charge de mottes, l'échine vibrante
 
 1 de frissons, n'osant regarder derrière moi, pourchassé
@@ -851,6 +903,8 @@ contact de son tricot de laine brune, une joie me monte
 
 au cœur, une joie qui vient de l'abri tiède, de la tendresse du grand-père, des émotions dont cette nuit est
 
+secouée.
+
 Alors, pour lutter contre la somnolence qui nous
 
 envahit, il me raconte une histoire effrayante, qui s'est
@@ -867,13 +921,15 @@ des échalas, une chopine le soir, quand il ‘avait rangé
 5 et si la Babette, sa femme, lui faisait des reproches,
 il emplissait son verre et le vidait d'un trait, avec un air
 « On lui aurait mis une mèche de chanvre dans la
-bouche, que aurait flambé comme un brülot.
-.: « — Femme, pour boire goutte, je reviendrais de
+bouche, que ça aurait flambé comme un brülot.
+« Il répétait : .: « —
+Femme, pour boire goutte, je reviendrais de
 cent pieds sous la terre. »
 ! « Un jour, la Babette le trouva mort au fond de la
 grange, une bouteille d'eau-de-vie à demi entamée à
 côté de lui.
-« Elle avait bien du mal, la pauvre Babette, avec ses
+à « On l'enterra et on n'y pensa plus. «
+Elle avait bien du mal, la pauvre Babette, avec ses
 4 vignes, ses prés, ses chènevières, et pas d'homme pour
 les travailler. Vint une fameuse année où on récolta tant
 de raisin, qu'on ne savait où le rentrer. Babette prit des
@@ -882,7 +938,8 @@ quand il fallut cuire les marcs, Babette se désolait, car
 c'est de l'ouvrage trop difficultueux pour une femme.
 Elle essaya de les vendre, mais on ne lui offrait pas
 un bon prix, parce qu'on voulait profiter de son
-« Tant et tant que son voisin, le Fan, lui dit:
+embarras. «
+Tant et tant que son voisin, le Fan, lui dit:
 « — Vous désolez pas, Babette, je mettrai la cuite
 « Le feu ronflait, la goutte tombait du serpentin, et la
 Babette, par une nuit d'hiver comme celle-ci, blottie
@@ -909,8 +966,9 @@ Et quand il traversa la cour pour aller chercher du
 bois dans le hangar, la vieille vit les étoiles qui
 
 luisaient à travers sa chemise, mince comme une toile
+d'araignée. «
 
-« La Babette demanda doucement:
+La Babette demanda doucement:
 
 « — Tisse, que fais-tu? »
 « Il répondit d'une voix terrible: il
@@ -922,7 +980,8 @@ Par moments, il prenait l'épreuvette pour mesurer
 
 le degré de la goutte. Tout marchait bien; il frottait ses
 mains, qui faisaient un bruit d'os — et il buvait des lampées de goutte chaude, en poussant des soupirs à lendre nt:
-« Au petit jour, il partit, et la Babette, qui se frottait
+l'âme. «
+Au petit jour, il partit, et la Babette, qui se frottait
 les yeux, aurait cru qu'elle avait rêvé, si elle n'avait
 
 4 le rouet d'ivoire bi,
@@ -930,9 +989,11 @@ les yeux, aurait cru qu'elle avait rêvé, si elle n'avait
 ses bêtes. Ses mains tremblaient, ses yeux pleuraient,
 et si la Babette, sa femme, lui faisait des reproches,;
 il emplissait son verre et le vidait d'un trait,avecun air
+de défi.
 MA On lui aurait mis une mèche de chanvre dans la
-bouche, que aurait flambé comme un brülot. à à
-« — Femme, pour boire la goutte, je reviendrais de
+bouche, que ça aurait flambé comme un brülot. à à
+« Il répétait : « —
+Femme, pour boire la goutte, je reviendrais de
 cent pieds sous la terre. » 4)
 « Un jour, la Babette le trouva mort au fond de la
 À grange, une bouteille d'eau-de-vie à demi entamée à. à
@@ -947,7 +1008,8 @@ quand il fallut cuire les marcs, Babette se désolait, car
 c'est de l'ouvrage trop difficultueux pour une femme. À
 : Elle essaya de les vendre, mais on ne lui offrait pas
 un bon prix, parce qu'on voulait profiter ‘de son
-« Tant et tant que son voisin, le Fan, Jui dit:
+embarras. «
+Tant et tant que son voisin, le Fan, Jui dit:
 « — Vous désolez pas, Babette, je mettrai la cuite.
 en route, et vous ferez le reste, à vous seule. » AU
 « Le feu ronflait, la goutte tombait du serpentin, et la (
@@ -962,7 +1024,8 @@ Alors, la flamme baissa, la goutte ne pleura plus au
 
 4 « Un petit bruit la réveilla à demi, elle ouvrit un œil,
 …—._ et ce qu'elle vit la rejeta, prête à crier, au creux des
-« Le Tisse était revenu! Le bougre avait senti dans la
+pierres. «
+Le Tisse était revenu! Le bougre avait senti dans la
 
 2 tombe l'odeur de la goutte, et il travaillait, il travaillait
 
@@ -979,7 +1042,10 @@ Et quand il traversa la cour pour aller chercher du
 À bois dans le hangar, la vieille vit les étoiles qui
 A luisaient à travers sa chemise, mince comme une toile
 
+d'araignée.
+
 “4 « La Babette demanda doucement
+« — Tisse, que fais-tu ? »
 
 4 « Il répondit d'une voix terrible:
 4 « — Tu vois, je fais ton ouvrage! »
@@ -993,7 +1059,7 @@ A « Au petit jour, il partit, et la Babette, qui se frottait «
 les yeux, aurait cru qu'elle avait rêvé, si elle n'avait
 
 le rouet d'ivoire AU
-pas le baril de goutte, et le grand brin de lierre qui
+pas vu le baril de goutte, et le grand brin de lierre qui
 4 traînait sur le sol... »
 Le récit effrayant fait pénétrer dans mes moelles un à
 frisson aigu, comme une lame d'acier.
@@ -1005,9 +1071,9 @@ se casse et tombe avec fracas. J'écarquille mes yeux:
 lourds de sommeil: il me semble que je vais voir, moi
 aussi, des apparitions, surgissant du fond de l'Invisible. "1
 Un rai de lune blanc glissant sur le mur paraît se
-mouvoir tout à coup, et fuir, comme une bête sur-
-Mais non: grand-père se lève, et les nocturnes fan-
-« Éclaire-moi, petiot. »
+mouvoir tout à coup, et fuir, comme une bête surprise.
+Mais non: grand-père se lève, et les nocturnes fans'évanouissent. «
+Éclaire-moi, petiot. »
 
 Je tiens la chandelle haute, pour qu'il voie bien clair.
 
@@ -1018,6 +1084,7 @@ brûlante de l'alambic, le liquide s'évapore doucement,
 et grand-père y met le feu.
 
 Une petite flamme bleue danse, comme une âme en
+peine.
 
 Et grand-père dit, satisfait:
 « Le vin sera bon, la goutte sera bonne. »
@@ -1027,6 +1094,7 @@ Il rit de ma grimace.;
 Et la saveur poivrée descend en moi, chauffe mon
 ventre, comme si dans la tête de cuivre rouge, dans le
 serpentin bizarrement enroulé, grand-père distillait du
+soleil.
 
 4.: nuit de Noël
 Le ciel est brillant. Les étoiles luisent avec cet éclat
@@ -1064,12 +1132,14 @@ Mais elle a trouvé! Triomphante, elle apporteun petit
 
 livre: c'est un cahier jauni, imprimé avec des têtes de
 clous, le livre des noëls patois qu'on chantait dans sa
+jeunesse.
 Elle lit et s'esclaffe toute seule. Elle veut chanter, et: à
 a tâtonne, cherchant les airs. Grand-père, qu'elle appelle « (ts
 ù ‘aàla rescousse, a tout oublié, la musique et les paroles!
 Alors ils se regardent tristement. Le cahier reste
 1 grand ouvert sur la table, incompris, inutile. À
 « Un grand fleuve d'oubli enserre le monde a dit le à
+Sage.
 l'eau de Pagney à
 Grand-mère a mis son chapeau lorrain, la capote
 à de paille à rubans moirés où son visage disparaît
@@ -1078,7 +1148,8 @@ dans une ombre souriante. Elle a passé son bras dans
 ou lanse de son panier et, serrant dans son poing le
 riflard de cotonnade bleue, dont les baleines sont ta
 4 grosses comme le pouce, elle se met en chemin, sans à
-( Des gens qui la croisent, l'interpellent:
+À hâte. (
+Des gens qui la croisent, l'interpellent:
 
 — Vous vlà partie, Marguerite.
 À Avenante, elle répond:
@@ -1099,13 +1170,14 @@ voie que vous avez de l'esprit!
 À leur nouveauté: les chalands trapus qui trempent dans
 l'eau du canal le reflet de leur proue vermillonnée, et la:
 locomotive qui souflle, siffle, crache sa vapeur sur les
-; rails luisants, comme un cheval monstrueux aux mem-
+; rails luisants, comme un cheval monstrueux aux membres d'acier.
 
 à Et voici qu'on a tourné la côte Saint-Michel.
 
 A perte de vue, des collines fuient en ondulations
 bleuâtres. Un ravissement s'empare de mes yeux,
 À et pour la première fois, je connais l'immensité du.
+monde.
 Mais un clocher pointe parmi les arbres. 1 à
 Grand-nière s'arrête, le temps de soufller un peu, et;
 1 pose son panier sur la borne.
@@ -1127,12 +1199,14 @@ Oh! les bons arbres arrondissant leurs têtes dans les
 au visage. Le village dégringole la pente, cahin-caha,
 : comme si le diable, dont on parle dans les fiaues,
 l'emportant dans sa hotte, l'avait vidée là, d'un seul A
+coup.
 Moi, j'aime surtout les ruisseaux!:
 Ils frétillent le long des sentiers comme des lézards,;
 ils glissent sur des lits d'herbes brillantes, ils éclaboussent les pierres plates qu'on dresse debout pour séparer
 les pièces de vignes. Et l'ombre est délicieusement
 rafraîchie de leur clapotement.
 Mais grand-mère dompte son émotion, et se remet en
+route.
 Et c'est jusqu'au soir la visite des parents, et les
 conversations interminables où l'on parle des mariages,
 des morts, des récoltes qui promettent. « La vigne n'a
@@ -1147,6 +1221,7 @@ maison. Et les gens la complimentent:
 Elle sourit silencieusement. à
 Des choses, dans ces logis de vignerons, me donnent
 l'impression d'être loin, très loin, dans quelque continent
+mystérieux.
 Le jour vertical, tombant des flamandes vitrées sur
 les toits, baigne les meubles d'une lumière crue, sans
 une ombre. Avec le soir qui tombe, le clapotement des
@@ -1155,12 +1230,14 @@ ruisseaux grand au fond des vergers.
 Et je me rappelle un vieux, assis au fond d'une chambre où les épis de maïs pendaient aux solives du plax fond, un vieux aux lèvres rasées, aux joues rondes,
 vêtu d'une houppelande et d'une culotte à pont, comme
 les bourgmestres qu'on voit dans l'almanach de Stras-
+bourg.
 Quelque arrière-grand-cousin, qui m'expliqua gravement nos liens de parenté.
 On apporta une bouteille de vin blanc, respectable
 sous sa poussière. Les verres tintaient avec des sons
 flûtés d''harmonica, et le vieux chanta une chanson à
 boire du temps jadis, d'une voix chevrotante, au timbre -
 fêlé, pareïl au tintement des verres de cristal.
+— Bois ça, petiot,
 J'avalai un grand verre; ma tête tournait. J'en avais
 tant d'autres au cours de la journée!,
 — C'est notre eau, la bonne eau de Pagney, qui:
@@ -1174,6 +1251,7 @@ que cette eau est une eau merveilleuse.;
 Grand-père reçoit ses amis du voisinage.
 Il les accueille cérémonieusement, avec une politesse
 -qui ne varie pas ses formes, qui fait partie des vieux
+usages.
 
 le rouet d'ivoire 40700
 Quand il s'attable avec le pêcheur, un vieux per-
@@ -1194,6 +1272,7 @@ il écrit, ayant devant lui un encrier de faïence décoré
 ( de fleurs bleues, que j'ai conservé. Les craquelures en
 sont semées d'une poussière émouvante de souvenirs.
 Mais parmi tous les autres, c'est Fanfan qui reçoit le!
+meilleur accueil.
 Un homme riche, ce Fanfan, dont la maison crépie à
 204 la chaux avec sa large grange, est la plus belle de tout
 le pays. Il a le teint rouge, avec de gros yeux à fleur de
@@ -1232,12 +1311,14 @@ D. tué le cochon: la bête suspendue à une échelle montre “4
 he. son ventre béant d'une large estafilade; un filet de sang
 4 coule de son groin et forme sur le plancher une petite
 Ne flaque qu'un chat lèche, à coup de langue précaution- À
+neux.
 S. es deux compères causent devant le feu, où, sur les
 charbons, rôtit une tranche de « grillade ».
 nager les bonnes grâces de Fanfan. a
 
 no: le rouet d'ivoire
 Car Fanfan a une grande fille, qu'on appelle Louise,
+et avec qui j'ai formé le projet de me marier.
 ù bien quelque obstacle venant de la différence de nos
 À âges, car elle a vingt ans et j'en ai six au plus; mais la
 ï volonté d'un enfant ne s'embarrasse pas pour si peu.
@@ -1332,7 +1413,7 @@ Kai — C'est le premier chagrin qu'elle me cause.
 Puis il courbe le dos, sous une résignation.
 Depuis la mort de grand-mère, il est devenu tout:
 drôle: il ne sanglote pas, il ne s'enferme pas dans une
-À chambre. Comme par le passé, il tailler ses ceps,
+À chambre. Comme par le passé, il va tailler ses ceps,
 4 bêcher la vigne, fauciller son champ d'orge. Seulement
 le cœur n'y est plus; la façon dont il accomplit ces
 actes trahit, par sa précision même, une pensée
@@ -1354,12 +1435,17 @@ fait indifférent.
 gel ne lui arrachent plus un cri de révolte. Il a accepté
 tout passivement; il a changé; c'est presque avec un
 À accent d'égoïsme qu'il répète::
+— Les jeunes se
 Et toujours ce refrain désolé, qui revient comme une à
 obsession: ne
 1 — Je ne recommencerais pas l'existence pour une pipe
+de tabac.
+Quand on essaie de le remonter, de le faire rire, de
 lui raconter les histoires qu'il aimait autrefois, il vous
-: regarde fixement, hébété, et on ne sait s'il se fâcher;
+: regarde fixement, hébété, et on ne sait s'il va se fâcher;
 . ou bien rire.
+Ni l'un, ni l'autre! Il regarde le vide à côté de sa
+chaise.
 Du reste, aucune peur de la mort. Il l'envisage avec
 1 fermeté, lui trouvant plutôt la physionomie souriante.
 Et cela aussi est triste quand on y songe: il faut que
@@ -1367,7 +1453,7 @@ Et cela aussi est triste quand on y songe: il faut que
 le rouet d'ivoire Le:
 
 l'existence ait été bien dure au pauvre vieux, pour Ne.
-qu'il accepte d'en sortir avec une résignation si mépri-
+qu'il accepte d'en sortir avec une résignation si méprisante.
 
 Plus tard, dans la vie, on la retrouvera, cette crainte
 de la mort, chez les riches, chez les heureux, chez ceux
@@ -1379,7 +1465,7 @@ dans leurs paroles, dans leurs silences, quand ils deviendront vieux, quand ils 
 chaque instant le compte de leurs années qui leur
 restent, quand les menus objets qu'ils manient, les
 
-"pièces d'argenterie massive, les brimborions en leur
+"pièces d'argenterie massive, les brimborions en or leur
 rappelleront du même coup la puissance de leur luxe et
 l'effort de quitter ces richesses.
 
@@ -1387,6 +1473,7 @@ Grand-père n'a rien dans les mains, rien que sa petite
 pipe, noire de cendre.
 
 Tout le monde sait qu'il mourra, parce qu'il veut se
+laisser mourir.
 Aussi l'événement n'a-t-il surpris personne.
 
 Un soir, il est rentré, ayant pris froid dans sa vigne
@@ -1448,6 +1535,7 @@ où rôdent des apparitions. Pourtant il déconcerte nos
 pas par l'ampleur de ses proportions; il enferme des
 ! clartés insondables, qui depuis se sont éteintes.
 C'est que nous vivons, comme les enfants, au ras de
+la terre.
 Rien de trivial: aucune chose n'est inerte. Le caillou du chemin avec ses veines bigarrées, le casson
 ! de vaisselle, qui luit là-bas, comme un soleil, tombé
 parmi les mauves, le morceau de ferraille arraché à un “4
@@ -1536,6 +1624,8 @@ obstruent les fenêtres. Seule, une rosace de vitrail surje monte la porte d'ent
 il clartés.
 Une ombre épaisse flotte dans le chœur, et le curé
 y passe devant l'autel, silencieux et blanc, comme une
+apparition.
+Il monte en chaire.
 Alors il lit longuement des récits qui font passer dans
 nos âmes le frisson de l'enfer. Il dit l'histoire du Juif
 qui perça d'un poignard la sainte hostie et la vit s'envoler, emplissant la chambre de sa palpitante blan-
@@ -1544,7 +1634,9 @@ Puis vient la mort d'un athée, promettant à un ami de;
 lui apporter des nouvelles de l'au-delà. L'ami lisait un:
 livre; sur la page s'était soudain marquée l'empreinte
 d'un doigt mystérieux dont le contact avait roussi le
+papier.
 Et l'ombre du curé, s'envolant sur le mur, gesticule,
+terrifiante.
 Les saisons tournent, ramenant les grandes fêtes: la
 Toussaint jette dans la nuit ses lamentations de cloches,
 et Pâques fleuries mêle au parfum de l'encens l'odeur
@@ -1554,7 +1646,9 @@ Une face de cire, effrayante de rigidité sous sa cornette. À la messe basse, q
 munié, un frémissement de ferveur court le long de son
 échine; elle baisse son voile noir pour mieux conserver 1]
 les délices qui l'inondent, et on ne voit plus que ses
+mains jointes, exsangues.
 Elle fronce les sourcils, quand un garçon remue sur
+son banc.
 Terrible est sœur Stanislas, statue de la dévotion,
 14 dont le profil se détache, très blane, sur le vitrail, àla
 messe basse du matin, tandis que le curé chuchote, que à
@@ -1567,7 +1661,7 @@ hi. que le vent ébouriffait. 9 À
 
 À ù Nous nous serrions l'un contre l'autre, pleins d'admi-
 1 ration pour notre travail. Elle avait une fenêtre et une
-8 porte, notre petite maison.
+8 porte, notre petite maison. Eu
 
 De magnifiques chimères traversaient nos esprits.
 
@@ -1584,6 +1678,8 @@ Une vieille passa, l'Annette, une mauvaise langue,
 ni Pendant huit jours, je vécus le cœur torturé, épiant y
 10 les allées et venues de la vieille, attendant une inter-
 
+La catastrophe m'anéantit.
+
 Il fallut comparaître devant sœur Stanislas.
 Penchée sur sa table, elle repassait un napperon
 . d'autel. Parfois elle approchaït le fer de sa joue pâle,
@@ -1593,14 +1689,20 @@ Elle ne parlait pas, toute à sa besogne, prolongeant
 mon anxiété.
 Enfin elle dit d'une voix blanche, sans que sa lèvre:
 — Vous avez embrassé Simone!
+Je protestai : —
 
-— possible, ma chère sœur? c'est elle qui a com- À
+possible, ma chère sœur? c'est elle qui a com- À
 
-— Mauvaise raison. L'Annette vous a vus.
+mencé. —
+
+Mauvaise raison. L'Annette vous a vus.
 
 ; Ma main levée esquissa dans l'air le: serment:
 « Boule de gomme, boule de fer, si jen ai menti, que
+j'aille en enfer. »
 Mais déjà la sœur cassait net dans ma bouche la protestation, me jetant un brutal:
+
+— Péché mortel!
 
 Je sanglotai, éperdument, épongeant mes larmes avec
 ma casquette.
@@ -1611,6 +1713,7 @@ rifié. Pressentant mon ignorance, sœur Stanislas À
 4 m'expliqua que javais « l'âme toute noire » et qu'une «
 4 bonne confession la lessiverait.:
 ‘Pour cela il fallait attendre que jaie lâge de ‘Ni
+raison.
 le rouet d'ivoire. — 4 À
 
 ses ges ar: res A
@@ -1618,7 +1721,8 @@ ses ges ar: res A
 Souvent, jouant à la marelle, je m'arrêtais le pieden:
 
 ! l'air, fou de terreur en songeant que j'avais l'âme toute
-noire et que « se voyait ».
+noire et que « se voyait
+premier maître ».
 La vendange sur les coteaux mosellans a la beauté
 po, d'une fête antique.
 Par les chemins s'avance le Silène pansu, à califourchon sur son âne qu'il fouette d'un pampre. Des enfants
@@ -1651,13 +1755,17 @@ au fond des logis une odeur vineuse.
 Ma mère allait et venait autour de l'âtre en feu, soulevant le couvercle des marmites, goûtant les sauces.
 Toute une affaire, de nourrir une armée de vendangeuses et de porteurs, les porteurs surtout qui ont
 bon appétit, car le tendelin pèse lourdement aux
-— Entrez, dit ma mère.
+épaules.
+On frappa. —
+Entrez, dit ma mère.
 La porte s'ouvrit sur un reste de jour traînant dans.
 la rue, et une longue silhouette s'encadra dans ce carré
-— Y a-t-il besoin de travailleurs dans cette maison?
+lumineux. —
+Y a-t-il besoin de travailleurs dans cette maison?
 demanda la voix.
 Ma mère répondit: « Nous avons tout not' monde. »
 Alors l'homme poussa un soupir contenu, une sorte à
+d'exclamation douloureuse.
 Ma mère était bonne. Un obscur instinct de sympathie 'attachait aux chiens errants, aux bêtes brutalisées,
 aux miséreux qui vont de porte en porte, un bissac sur « le dos, murmurant des paroles humbles. Elle se ravisa:
 — Entrez toujours; on verra à s'arranger.
@@ -1679,7 +1787,8 @@ cou s'allongeait, avec la pomme d'Adam très sailk
 
 1 lante, sortant de quelque chose de blanc qui ressem-;
 
-blait à un faux-col. Il avait à ses pieds des bottines (
+blait à un faux-col. Il avait à ses pieds des bottines
+éculées. (
 
 À On eût dit un employé de la ville. Toute sa personne #4
 exhalaït une misère décente qui vous serrait le cœur.
@@ -1720,11 +1829,13 @@ les paniers contenant le démel, les belles grappes noires
 des greniers. Les hommes, ayant passé leurs mains
 dans la flamme claire pour se réchauffer les doigts,
 allaient faire un tour dans la bougerie pour voir si la
+cuvée fermentait.
 La table fut mise en un clin d'œil. ne
 Une fumée odorante sortait de la soupière et montait;
 en fine vapeur autour de la lampe de cuivre. Les pommes "4
 de terre farineuses croulaient dans un grand plat, autour
 d'un morceau de lard qui tremblotait.
+— A table! A table!
 Les cuillers râclaient le fond des assiettes. Les mains
 s'allongeant saisissaient les tranches de pain bis, qu'un
 gaillard taillait à tour de bras dans la miche.
@@ -1732,6 +1843,7 @@ Faites comme nous, dit ma mère à l'étranger.
 Il s'approcha, hésitant, inquiet, sous les regards qui
 l'observaient. Mais quand il eut mangé une bouchée, il
 ; ne se contint plus, et il se mit à dévorer, comme une bête.
+Par moments, il soufflait, et jetait un regard à la
 1 robée sur l'assistance, honteux de son appétit.
 Ma mère trouva un mot pour l'excuser:;
 — C'est si dur de pâtir, quand on est jeune.
@@ -1745,7 +1857,7 @@ Après le souper, on faisait ordinairement un grand
 je cercle autour du feu. Les conversations allaient leur
 train, on supputait le rendement des'vignes vendangées
 ! dans la journée. On se récréait, car la récolte était
-ï bonne. L'homme prit sa place et nous raconta son his-
+ï bonne. L'homme prit sa place et nous raconta son histoire.
 Il dit la mort du père, éparpillant la couvée à tous
 les hasards de l'existence, la nécessité où il se trouvait
 de gagner son pain. Il raconta les jours de vagabondage, la vie erranie, les nuits passées dans le fossé, les
@@ -1755,7 +1867,8 @@ vous ferment les portes, et par intervalles, dans cette
 vie de misère, comme des jours lumineux dans une
 ombre infinie, les revenants-bons de cette existence, les
 1 braves gens hospitaliers, dont l'accueil réchauffait le
-— Comme ce soir, conclut-il!:
+cœur. —
+Comme ce soir, conclut-il!:
 .. Nous nous taisions, émus devant cette vie pantelante,
 battue de souflle, trouée de misère, comme un haïllon
 accroché à une loque. à
@@ -1793,7 +1906,9 @@ bottines éculées. Et les vendangeuses ébouriffées à qui
 il avait promis qu'il dessinerait leur portrait, ne riaient
 plus.
 É L'homme glissa son carnet dans sa poche, simplement, comme s'il ne s'apercevait pas qu'il portait des
+trésors.
 Puis il alla coucher sur le grenier avec les iravail-
+leurs.
 Le lendemain, on vendangea la vigne de Saint-Galas.
 ù Une brume ondoyait sur côte, un brouillard d'automne
 
@@ -1808,12 +1923,14 @@ cuisses. Et Karl, il nous l'avait dit, son nom, vêtu d'une
 . grande blouse de toile que mon père lui avait prêtée,
 l'estomac lesté d'une grande tasse de café au lait, Karl
 À riait et promenait un regard attendri sur la beauté des
+choses.
 3 ù Par moments, il clignait des yeux, pour mieux voir,
 comme font les peintres.
 Le premier tendelin rempli, il voulut le porter, on lui
 leva la lourde hotte de bois, emplie de grappes, et
 quand il eut passé les bretelles, il resta cloué sur place,
 comme si ses chaussures s'étaient soudain collées à la
+terre glaise.
 1 fit un pas, chancela, et manqua de s'affaler.
 À De gros rires montèrent derrière lui.
 Il fallut le débarrasser du tendelin, et comme il restait là, tout penaud, ma mère qui s'était approchée, lui
@@ -1831,7 +1948,7 @@ l'ombre courte d'un chariot, enveloppés des essaims
 bourdonnants de guèpes que l'odeur sucrée attirait, il
 commençait son enseignement.
 — Tu vois, petit, on prend un crayon et une feuille NE
-blanche! On fait ce qu'on voit, n'est pas difficile. On
+blanche! On fait ce qu'on voit, ça n'est pas difficile. On
 regarde bien, comme ça, en fermant à demi les yeux ‘il
 Mystérieux enchaînement de l'Art! La vie naissait
 sur ce papier, courait, frémissait, animant soudain sa
@@ -1870,12 +1987,14 @@ a grande blouse de toile que mon père lui avait prêtée,
 
 l'estomac lesté d'une grande tasse de café au lait, Karl
 , riait et promenait un regard attendri sur la beauté des
+choses.
 Par moments, il clignait des yeux, pour mieux voir,;
 comme font les peintres. (Fa
 Le premier tendelin rempli, il voulut le porter, on lui
 leva la lourde hotte de bois, emplie de grappes, et
 quand il eut passé les bretelles, il resta cloué sur place,
 comme si ses chaussures s'étaient soudain collées à la
+terre glaise.
 
 Il fit un pas, chancela, et manqua de s'affaler.
 De gros rires montèrent derrière lui.
@@ -1885,7 +2004,7 @@ De gros rires montèrent derrière lui.
 
 dit tout bas
 Bi. — Prenez un panier et une serpette, et vendangez.
-Puis elle ajouta: « On vous paiera comme les por-
+Puis elle ajouta: « On vous paiera comme les porteurs. »
 
 à L'homme eut encore son regard, de bête reconnais- 1 …
 1 sante. Dès lors une grande amitié se noua entre nous,.
@@ -1899,7 +2018,7 @@ l'ombre courte d'un chariot, enveloppés des essaims
 bourdonnants de guëpes que l'odeur sucrée attirai, il NE
 commençait son enseignement. à
 — Tu vois, petit, on prend un crayon et une feuille
-blanche! On fait ce qu'on voit, n'est pas difficile. On À
+blanche! On fait ce qu'on voit, ça n'est pas difficile. On À
 regarde bien, comme ça, en fermant à demi les yeux. À
 Mystérieux enchaînement de l'Art! La vie naissait
 
@@ -1910,7 +2029,7 @@ peu à peu, gardaient pourtant dans leurs contours Ka)
 quelque chose de son indécision, de son perpétuel à
 devenir. — Tantôt il dessinait un porteur de tendelins
 qui descendait la côte, pliant à demi sous le faix, les
-jambes écartées pour mieux se tenir d'aplomb, les
+jambes écartées pour mieux se tenir d'aplomb, les nu
 
 semelles solidement implantées dans la terre croulante
 des sentiers; tantôt il croquait la silhouette d'un saule,
@@ -1935,6 +2054,7 @@ la Beauté.
 Il l'aimait la vie, le camp-volant, — qui portait sur sa
 jaquette la poussière des grands chemins, mordait à
 pleines dents les grappes, et clignait les yeux, dans le.
+soleil.
 Il avait senti au creux de son estomac la brülure de
 la faim, il avait tendu le dos sous le cinglement de la
 rafale, il avait mangé des navets qu'il volait dans les
@@ -1947,14 +2067,19 @@ Il partit, par un soir d'octobre, à l'heure où des
 pourpres sanglantes agonisent dans le soir, à l'heure
 où des ombres endeuillent la plaine, sous le premier
 frisson de l'hiver.
-— Merci, bonnes gens, vous m'avez bien soigné. Je
+Il dit: —
+Merci, bonnes gens, vous m'avez bien soigné. Je
 reviendrai avec le bon temps, et je m'arrêterai chez
 vous. Je resterai longtemps, et je sculpterai un Dieu
 Faunus qu'on posera dans le jardin.
 Il s'animait, les mains dessinant des formes dans
-— Un Dieu Faunus, avec des cornes, des pieds de bouc,
+l'air. —
+Un Dieu Faunus, avec des cornes, des pieds de bouc,
 la lèvre courbée sur une flûte de roseaux.
 Il n'est jamais revenu.
+à Mer
+
+nuits lorraines
 
 Je me rappelle très bien les étranges terreurs qui
 
@@ -1966,6 +2091,8 @@ ténèbres rôdaient comme des bêtes. Les moindres
 
 bruits avaient un retentissement mystérieux, au cœur
 
+de la maison.
+
 O nuits lorraines, tour à tour briilantes de gelée ou
 
 balayées de rafales, quelle étrange fascination vous
@@ -1973,6 +2100,8 @@ balayées de rafales, quelle étrange fascination vous
 exerciez sur nos âmes d'enfants, avec vos enchante-:
 
 ments, vos sons de voix, vos apparitions effrayantes ou
+
+grotesques!
 
 Nuits de daillage.
 
@@ -1995,14 +2124,17 @@ Deux bribeurs, dans un coin, projettent d'aller pêcher
 
 à la trouble; la rivière a débordé: il fera bon surprendre les brochets embusqués parmi les herbes.
 
-Le feu peuple les silences de son crépitement mono-
+Le feu peuple les silences de son crépitement monotone.
 
 Soudain, un choc retentit: la vitre a sonné, frappée
 
 par une main: de la rue monte une voix bizarrement
+déguisée :
 A — Voulez-vous dailler? ne
+— Oui.
 ni — Mariez-nous.
 3 — Avec qui? A de;
+— Le grand Charles.
 1 — Il est trop petit.
 
 — Il est trop bête.
@@ -2073,7 +2205,8 @@ La cohue mettait dans la nuit le papillonnement léger
 des ors éteints, des soies passées, des galons défraîchis.
 faisaient trois tours dans la chambre, parlaient
 d'une voix bizarre, et s'évanouissaient dans la nuit
-; Et d'autres, d'autres, des apparitions de misère! A
+pluvieuse. ;
+Et d'autres, d'autres, des apparitions de misère! A
 Spectres lugubres de chemineaux, battus de vents! Ils
 se dréssaient dans l'encoignure de la porte, levant des
 faces terreuses. La boue des chemins s'écaillait sur
@@ -2131,6 +2264,7 @@ dans l'air comme des détonations de pistolet.
 IL était parti l'année d'avant, après les semailles …
 
 ; “1 d'automne, tourmenté par un désir secret de voir du À
+pays.
 Et voilà qu'il revenait.
 On lui fit place à table; il se décrocha de ses béquilles,
 
@@ -2139,6 +2273,8 @@ montait une fumée qui s'irisait sous la lampe. Il mangea: un flot de sang color
 nourriture absorbée, qui faisait couler en lui une chaleur
 ( insinuante, quelque chose réapparut dans cette créature
 affaissée, dans ce reste d'homme, quelque chose qui
+fi ressemblait à de la vie, à de l'espoir.
+Il parla : À
 
 à — Ah, mes pauv braves gens! Faut-y s'voir. Dire
 que j'ai été le Philippe, le Philippe qu'était fort, hardi,
@@ -2147,7 +2283,7 @@ osé rentrer chez le père Médard, rapport à des contes-
 À tations, quand je l'ai quitté. Et j'ai venu chez vous où
 À « d'jambes pour marcher. Forcé de mendier son
 
-pain au lieu de travailler, c'est qu'est dur.
+pain au lieu de travailler, c'est ça qu'est dur.
 
 ne « Le malheur-là m'est arrivé dans la Meuse; j'avais -
 
@@ -2158,7 +2294,7 @@ pas d'ouvrage et j'allais sur la route, comme les chemi-
 4 dans le fossé; le lendemain, on m'a conduit à l'hôpital
 
 de Bar-le-Duc, et on m'a coupé les deux jambes: les
-4 médecins ont bien du mal après moi.
+4 médecins ont eu bien du mal après moi.
 
 ï « J'peux pas m'habituer, j'ai des envies de marcher,
 
@@ -2170,11 +2306,13 @@ Nous ne soufilions mot, consternés.
 Philippe se raccrocha à ‘ses béquilles; son toc toc;.
 - lourd de nouveau s'éparpilla dans la chambre; on le
 conduisit à l'écurie, où il s'enterra jusqu'au cou dans la
+paille chaude.
 à Il repartit le lendemain, lamentable, nous comblant
 « de bénédictions. Sa grande besace de toile grise lui
 battait l'épaule. Ses pilons sonnaient sur les dalles des
 4 caniveaux. Des chiens aboyaient. De loin, il avait l'air
 d'un gros insecte, d'un hanneton monstrueux perché sur
+deux jambes grêles.
 Il partit du même cheminement, ce cheminement d'in- à
 firme qui met des heures à faire quelques mètres. à
 Impression ineffaçable! Pitié sinistre qui glaça mon
@@ -2183,9 +2321,10 @@ cœur! Elle m'apparut sacrée, la porte de la chambre
 … porte derrière laquelle rôdaient des créatures de misère,
 À qui tendaient des mains suppliantes, étranges larves A
 humaines, fantômes de détresse, qu'attire un rayon de
+clarté!
 D'où viennent-ils, où vont-ils, ceux qui passent der- à
 … rière la porte?..
-14 1 Depuis ce moment, jamais je n'ai la regarder sans à
+14 1 Depuis ce moment, jamais je n'ai pu la regarder sans à
 "4 un mouvement de pitié et d'effroi, tremblant qu'elle ne
 s'ouvriît sur une de ces apparitions, surgies du fond de
 …. O vous qui avez le souper, la nappe blanche, les rires. À
@@ -2195,6 +2334,7 @@ sit le rouet d'ivoire
 infirmes qui se traînent dans la boue d'automne, rôdent
 ï autour des maisons, murmurent des paroles craintives,
 et s'en vont rebutés, tendant le dos sous le cinglement
+de la rafale?
 ï Pieuse et sainte coutume de mon pays, de mon vil à
 4 lage, de ma vieille maison! Chez nous les portes n'ont
 pas de serrures, de défenses compliquées. La clanche
@@ -2206,6 +2346,7 @@ ouvrir facilement à leurs soirs de détresse! à
 J'ai un parrain à moi, qui habite un village, de l'autre
 ï côté de l'eau. Il est menuisier de son état, et de temps
 à autre, on m'emmène passer une semaine dans sa
+maison.
 Il est très droit malgré son grand âge; il a le teint
 rouge, coloré, les yeux rieurs; les mèches blanches de
 sa tignasse, s''ébouriffant sous sa casquette, lui donnent
@@ -2216,6 +2357,7 @@ d'un champ. Il me raconte une histoire de son jeune!
 — Alors le loup se jeta sur moi, la gueule. ouverte,
 mais j'enfonçai mon poing dans son ventre. J'ai attrapé
 , sa queue, crac, je l'ai retourné, comme une vieille
+moule, !
 
 Il fait le geste pour bien n'expliquer.
 Il dit ces énormités sans broncher, avec un clignement
@@ -2244,6 +2386,7 @@ Le coq du voisin répond: « Y doit beaucoup. » L'autre re-
 - prend: payera. »—Les canards qui vont à la mare
 . demandent: Quand? quand? quand? » Et la chèvre À
 delaLison qui passe son museau par la lucarne répond
+doucement : « Jamais. »
 Il imite le nasillemenf des canards et le bêlement,
 de la chèvre. Tout le village défile, avec ses ridicules
 
@@ -2254,6 +2397,8 @@ Tout en parlant, il travaille. Le bois s'amincit, s'al- Le.
 longe sous ses doigts, devient un manche de faulx ou
 une choyotte de laveuse. Et ce spectacle me ravit, car
 je sais combien il est difficile d'enfoncer une seule
+
+À pointe.
 
 Mais une voix bourrue secoue le silence.
 Petite, toute ronde, elle a le visage plissé de rides, si
@@ -2277,6 +2422,7 @@ où on lit, pêle-mêle avec desfremèdes pour la goutte,
 et la mercuriale des foires d'Alsace, des histoires, de
 
 kobolds et de sorciers, poétiques comme un clair de
+lune.
 Puis on sort dans le jardin.
 Il faut descendre trois marches de pierres branlantes,
 et on est au bord du Bouvade, le ruisseau qui tournoie:
@@ -2284,11 +2430,14 @@ sur un lit d'herbe. Des vaches paissent dans les prés,: )
 enclavés de landres.
 Par un matin de gelée, les alouettes se levaient, et
 frétillaient dans l'air, comme suspendues au bout d'un
-— L'alouette dit: « Mon Dieu, mon Dieu, élevez-moi
+fil.
+Parrain parla. —
+L'alouette dit: « Mon Dieu, mon Dieu, élevez-moi
 haut, je ne jurerai plus. » Et le bon Dieu, qui a pitié, lui
 donne la force de monter tout droit dans le ciel. Quand
 elle plane très haut, elle se remet à jurer: « Bigre bougre, bigre bougre et le bon Dieu lui casse les aïles, et
 elle tombe.
+bougre!
 Comme c'est vrai! L'explication s'impose par la force
 de son évidence. Le cri des oiseaux sonne sur les campagnes blanches de gelée, entrant comme un trou de
 
@@ -2383,7 +2532,8 @@ l'étal d'un fruitier, une courge qui trônait, énorme, jaune
 et ronde comme une pleine lune. Stupéfait, il s'arrêta:
 — Qu'est-ce que c'est? demanda-t-il au marchand.
 — Un œuf de jument, dit l'autre sans sourciller.
-— Un louis de vingt francs.
+— Ça vaut cher? —
+Un louis de vingt francs.
 Cadet donna le louis, et s'en fut, portant la courge
 ficelée dans son mouchoir à carreaux, suspendue à son
 bâton de cornouiller, qu'il tenait sur l'épaule. ER:
@@ -2405,7 +2555,7 @@ oreilles droites, et traversa en quatre bonds un champ
 de luzerne. à
 Et Cadet, navré, criait: Chouri, chouri, comme on:
 crie à Crépey, quand on secoue une corbeille d'avoine:
-pour appeler les poulains.
+nu pour appeler les poulains.
 
 bre Dans sa déconvenue, un espoir lui restait: beau
 temps. Il prit la précieuse fiole, et la déboucha. Une
@@ -2429,6 +2579,7 @@ des équerres, des rabots, des compas de bois dont les
 branches entravent ma marche, et il dit ces mots
 — Allez-vous-en chez vous. Vous savez votre métier.
 Un large rire secoue la rue sur mon passage.
+Il me joua un tour de sa facon.
 nr? Dans la maison voisine habitait un vieux, un ancien
 soldat. Assis dans l'ombre qui tombait de l'auvent de
 tuiles, son mouchoir à carreaux étalé sur ses genoux, il
@@ -2445,6 +2596,7 @@ trique de cornouiller comme pour chargeryles Tartares
 et les kaïserlicks. Les poules s'effaraient sur les fumiers.
 J'étais heureux et terrifié.
 Le vieux m'aimait, parce que je l'écoutais docile
+ment...
 
 Un jour il m'annonça mystérieusement qu'il allait me
 faire une surprise. Rentrant dans sa cahute, il rapporta?
@@ -2459,6 +2611,7 @@ des géants. La bretelle se prenait dans les ronces.
 J'essayai vainement de le mettre en joue.
 
 J'étais à la fois ravi et désespéré par l'ampleur du!
+présent.
 
 De guerre lasse, je vins échouer chez parrain.
 
@@ -2473,6 +2626,7 @@ canon, les garnitures de cuivre qu'il serrait dans un
 tiroir, et clouait sur le fût une grande latte.
 
 Ce fut une grosse déception, quand on me montra que À
+j'avais été dupe.
 
 Du canon de fusil parrain fit un souflet. Le vétéran
 des vieilles guerres passa des jours heureux, des jours
@@ -2489,10 +2643,12 @@ jaugeait d'un coup d'œil, évaluait le nombre des solives,
 et la vue du bon bois, attendant l'outil du menuisier, lui
 remuait le cœur.
 — a pas de meilleur bois disait-il, on fera des
+belles armoires.
 Puis il s'en retourna.
 Il passa l'eau dans la barque. La nuit roulait lourdement sur les têtes des roseaux. La lanterne posée à l'avant
 du bateau projetait des raies gigantesques sur l'eau noire.
-. — Portez-vous bien, dit parrain. À
+On aborda., . —
+Portez-vous bien, dit parrain. À
 Ses souliers sonnèrent sur le chemin de halage.
 — Hoop, cria mon père.
 — Hoop, répondit une voix, qui montait du fond de
@@ -2502,7 +2658,8 @@ coup de sang. On le retrouva près de son établi, couché
 dans les copeaux de hêtre.
 
 à le rouet d'ivoire (TRIER
-— Faudra mettre tes bottes de sept lieues, mon à
+deux vieux —
+Faudra mettre tes bottes de sept lieues, mon à
 petiot. Nous allons voir nos amis, les Grangier, des
 pauvres gens qui ont de la peine! SI
 Et nous voilà dans la campagne. Le vent aiguise la
@@ -2534,6 +2691,7 @@ plus solide.
 
 — arrache le cœur, dit mon père. À
 Les Grangier avaient perdu leur fils, un officier du,
+génie, mort au Tonkin.
 Nous entrâmes. Au bruit de nos pas, la petite vieille
 porta la main à son front, dans l'éblouissement du
 soleil, et nous vimes un visage menu, encadré de cheveux blancs, serrés sous la cornette. Il y avait tant de
@@ -2543,7 +2701,8 @@ Alors, elle nous reconnut
 — va-t-y bien, dit mon père, d'une grosse voix
 qui voulait être joyeuse.
 Elle eut un haussement d'épaules d'une lassitude
-— À notre âge, avec tout not malheur!
+infinie. —
+À notre âge, avec tout not malheur!
 Comme si ce simple mot avait brisé en elle quelque
 chose, soudain les traits fins et menus, les traits semés
 d'une poussière d'ans et de bonté se crispèrent, et silencieusement la petite vieille se mit à pleurer.;
@@ -2554,6 +2713,7 @@ temps où son garçon était vivant. Maintenant il portait
 des traces imperceptibles de négligence; par la brèche
 ouverte dans la haie, les poules du voisin entraient en
 caquetant: frappant dans les mains, la vieille les ne.
+chassa.
 1 — Que fait Grangier? demanda mon père.
 . Elle jeta un coup d'œil inquiet vers la maison, et dit
 tout bas, d'un ton de confidence
@@ -2594,6 +2754,7 @@ mort. Mais la femme alla pousser le volet, et le grand
 jour éclaira la face du père, ses yeux atones. IL ne
 remuait pas, ses mains crispées se nouaient à ses
 genoux, et toute son attitude exprimait un indicible
+affaissement,
 
 Pourtant la vieille s'empressait. Son trottinement menu
 glissa sur le plancher. Bientôt la flamme claire des
@@ -2650,6 +2811,7 @@ Bonne dame était la veuve d'un ancien officier aux
 Cent Gardes qui habitait le Château. La tombe du À
 baron Doucet, un lourd sarcophage de marbre, écrasait à
 de sa splendeur les croix de bois blanc, dans le cime- à
+tière.
 On ouvrait doucement la porte, sans faire sonner la
 cloche. La bande joyeuse pénétrait dans la cour, rongée à
 d'herbe. Des tilleuls versaient une ombre où flottait une je:
@@ -2658,6 +2820,7 @@ dans le vide en tournant comme un insecte aux ailes À
 blondes. Il fallait faire un crochet, pour éviter le chien,
 qui sommeillait dans sa niche, le museau sur les pattes.
 Les domestiques fermaient les yeux, ayant reçu des
+ordres.
 Bonne dame se tenait habituellement sur le perron,
 assise dans son fauteuil d'osier. Elle avait grand air,:
 gardant une certaine finesse dans les lignes empâtées
@@ -2672,12 +2835,16 @@ Elle avait été fort riche, mais l'argent fondait dans;
 ses mains. Elle donnait sans regarder, et entretenait
 dans son château des parasites qu'elle nourrissait par
 
+bonté d'âme.
+
 Le spectre de la misère, qui s'avançait dans le soleil,
 entre les mélèzes et les pins, emplissait son regard d'un
+indicible effroi.
 
 Elle songeait au passé, aux jours brillants de sa jeunesse, et elle se plongeait dans la mélancolie des
+regrets. :.
 
-:. Les choses autour d'elle retournaïent au néant. Les
+Les choses autour d'elle retournaïent au néant. Les
 dalles du perron, disjointes, oscillaient sous les pas;
 les portes-fenêtres pendaient à leurs gonds rouillés,?
 la couverture de chaume des vide-bouteilles, disséminés dans le parc, se creusait de larges trous. Et
@@ -2718,7 +2885,7 @@ La baronne s'alourdissait entre ces deux débris.
 Pourtant, elle leur parlait doucement, comme à des enfants; sa voix, nuancée d'ironie, quand elle s'adressait à à
 la mam'zelle, se mouillait de pitié quand elle parlait à à
 la malade.
-Quand nous avions couru dans le pare, et lancé l'escarpolette à toute volée, mam'zelle Annette nous emme-
+Quand nous avions couru dans le pare, et lancé l'escarpolette à toute volée, mam'zelle Annette nous emmenait danser.
 Bonne dame se mettait au piano dans le grand salon
 dont le parquet était soulevé par endroits. Des fêtes À
 galantes peintes au-dessus des portes montraient des
@@ -2772,12 +2939,14 @@ sur les pelouses, aux soirées de Saint-Cloud.
 
 le rouet d'ivoire DR.
 LA à La voix de, Catherine coupait ce recueillement.
-— Des rengaïines. Tout ne donne pas du pain à
+— Des rengaïines. Tout ça ne donne pas du pain à
+manger.
 Pauvre Bonne dame. Elle nous congédiait, un peu
 Dehors la nuit venait, marchant à pas de velours.
 Nous nous enfoncions dans le parc, dont les avenues à
 s'allongeaient! Sur nos têtes s'ouvraient les arceaux
 ténébreux des charmilles, que le couchant trouait de
+clartés innombrables.
 On arrivait au bout de la pièce d'eau. La balustrade »
 de pierre avait croulé, des déesses gisaient sur le fond
 vaseux, la face rongée de mousses verdâtres. Soudain
@@ -2786,7 +2955,7 @@ des arbres des bruits de voix, et toute la bande prenait la fuite.
 On disait aussi qu'il y avait dans cet étang un brochet
 monstrueux. Les remous qu'il soulevait en chassant les
 ! carpes auraient fait tourner un moulin. On lui avait tiré
-vainement des coups'de fusil.
+vainement des coups'de fusil. Ci
 Nous avions peur. à
 Bonne dame laissa couler sa vie, la musique tissant
 entre elle et les réalités son voile ondoyant où s'ébauchaïent des images. À mesure que le sort lui devenait, -
@@ -2815,8 +2984,10 @@ Tac, tac; le marteau d'ivoire sonnant aux mains du
 salle son bruit sec et menu. Il sonnait étrangement, ce
 bruit, dans le grand silence, tandis que les paysans
 en blouse bleue qui faisaient cercle, se regardaient
+effarés.
 Tac, tac. Personne ne soufflait mot.
 . Le commissaire alluma une à une des bougies
+microscopiques.
 Elles jetaient une lueur tremblotante, qui brillait un
 ! instant pour s'éteindre aussitôt. — Une lueur, deux
 lueurs, le marteau ponctuait. — Et les volutes de fumée
@@ -2836,6 +3007,7 @@ Les sons du piano arrivaient à la salle, étouffés par »
 l'épaisseur des murs. si
 Le château fut adjugé à un industriel, qui arracha les …
 ï vignes, fit curer la pièce d'eau, et coupa les char
+milles.
 Avant de quitter sa maison, Bonne dame voulut en
 faire le tour, une dernière fois. à
 C'était un dimanche d'octobre, après vêpres. Nous
@@ -2847,6 +3019,7 @@ geste d'une résignation infinie, et jetant sur ses épaules
 
 un fichu de laine, elle prit le bras d'Annette, et dit en
 — Allons, ma fille. Il faut dire adieu à notre pauvre
+jardin.
 Parmi des amoncellements de nuées grises, le soleil
 
 : agonisait. Les feuilles, glissant de branche'en branche,
@@ -2862,6 +3035,7 @@ Immobile, elle avait un hochement de tête désespéré,
 à la vue des bonnes terres défoncées, des ceps tordus,
 arrachés. Jadis les évêques de Toul promenaient sur ces
 terrasses la magnificence de leurs airs seigneuriaux, et
+- nostalgiques, venaient y rêver aux splendeurs entrevues
 de Versailles. Elle aussi aimait y causer avec ses
 vignerons, les années de récoltes fameuses. Ils levaient
 leurs fronts ruisselants de sueur, parmi les échalas,
@@ -2878,6 +3052,8 @@ Devant la charmille #dévastée, devant les grands
 dans l'air froid, pareils à des géants vaincus, son cœur
 saigna, et sa douleur creva dans un sanglot:
 
+— Ma pauvre allée!
+
 Un frémissement secouait ses épaules, et ses larmes,
 
 refoulées dans sa gorge, mouillaient sa voix.
@@ -2887,6 +3063,7 @@ Elle se pencha doucement, longuement, cherchant à
 surprendre parmi les ombres du soir le fantôme des
 anciens jours. L'air se peuplait d'invisibles présences,
 et des froissements de #feuilles semblaient des pas
+furtifs.
 
 Jadis elle marchaït sous cette charmille, au bras de?
 son mari, alors que les nuits d'été versaient dans leurs
@@ -2901,7 +3078,7 @@ le rouet d'ivoire
 à goutte dans le silence. Assis sur cette borne, il lui
 À. avait adressé ce soir-là, des mots si délicieux, que son à
 âme en était restée, pour la vie, palpitante….
-Le souffle même de l'au-delà n'avait glacer la
+Le souffle même de l'au-delà n'avait pu glacer la
 volupté ardente de ce souvenir.
 La baronne s'arracha à cette contemplation. Il fallut
 rentrer à pas lents, dans l'universel sanglotement des
@@ -2944,15 +3121,19 @@ noires cerclaient ses yeux comme une paire de lunettes.
 Ses griffes éraflaient doucement le mur. Il vint se coucher aux pieds de la Babette, avec un ronron voluptueux, à
 et se coucha sur le dos, les yeux clignotants, tandis
 que la vieille passait sa main dans le poil tiède de son
+ventre.
 À — Goureur! je t'ai entendu raouer, sur les toits, toute
 Il y avait de tout dans son accent, de l'admiration,
 de la tendresse, et un peu de cette rancune qu'elle por-:
+tait aux hommes.
 Misti prit son élan, et sauta au milieu ‘d'une platebande déjà bêchée. Il s'accroupit, les flancs au ras du
 sol; des souffles câlins soulevaient sur son dos des
 
 touffes de poils. Par moments il bondissait, giflait le.
 vide de sa patte, et attrapait quelque chose qu'il grignotait longuement, le museau entre deux mottes.
-— Le v'là encore qui mange des hannetons, des co-
+Babette s'exclama : —
+Le v'là encore qui mange des hannetons, des co-
+Quelle sale habitude!
 Et toute sa tendresse était remuée.
 Rentrant dans la cuisine, elle y prit une assiette
 A pleine de lait.:
@@ -2978,6 +3159,7 @@ ser des blessures. Quand un poulet avait la patte écrasée par un cheval, elle 
 bout de bois, et la bestiole courait, semant sur le plan
 cher son tic tac menu d'infirme.
 Nous restions là, blottis frileusement au coin du
+mur.
 Une grosse voix soudain nous fit tressaillir, tandis
 qu'une ombre se déroulait, gesticulant à nos pieds
 — Salutance à la compagnie!
@@ -2989,10 +3171,15 @@ un grand nez, une moustache retombant lourdement sur
 une bouche lippue. L'homme était coiffé d'une casquette
 
 de soïe dont le vent gonflait la coiffe, comme un ballon
+d'enfant. .
 
-. La femme dit:
+La femme dit:
 
-; — Y fait si soif.
+— Faut croire.
+
+— Tu n'as plus le sou. ; —
+
+Y fait si soif.
 
 — Tu viens te remplumer ici.
 
@@ -3018,6 +3205,7 @@ Authey il avait mangé des grives, et dans une auberge
 de la Woevre, il s'était régalé de matelotes de tanches,
 qu'on prenait dans le réservoir. On se léchaïit les doigts.
 quand on mangeait la sauce au vin épaisse, odorante,
+savoureuse.
 
 jLa vieille baïissaït la tête, tristement.
 
@@ -3029,7 +3217,7 @@ raconta ses peines, comme elle les aurait confiées au
 mur, au chat Misti, aiguisant ses griffes sur l'écorce
 d'un prunier.
 — C'est pas un mauvais homme, le Tourment, mais
-le caractère est trop faible. J'ai pas gros de contentement avec lui. Faut-y qu'on soye bête quand on est
+le caractère est trop faible. J'ai pas eu gros de contentement avec lui. Faut-y qu'on soye bête quand on est
 jeune. C'était sa carrure, ses belles façons qui m'avaient
 plu. J'étais si contente de l'avoir les premiers temps de
 not' mariage, que je me tenais à quatre pour ne pas
@@ -3056,12 +3244,17 @@ Mais le Tourment devenait triste. Une sorte de regret
 l'envahissait, lui mettant au cœur la nostalgie de la vie À
 errante, et des cuisines savourées dans les auberges. de
 
-— On fait comme les autres, disait Babette. On prend
+à Et il se plaignait de rester oisif. —
+
+On fait comme les autres, disait Babette. On prend
 une bêche ou une raclotte.
 
 Il haussait les épaules': « La terre est trop basse. »
 
 Elle se taisait, intérieurement flattée par ces airs de
+grand seigneur.
+
+Ça finit mal.
 
 Un soir je trouvai Babette en pleurs. Son homme
 était parti, mais en quittant le pays, il lui avait joué un
@@ -3070,9 +3263,11 @@ des commères à l'affûüt d'une bonne occasion. Vendue, à
 la maie de hêtre luisant, vendues les chaises de bois,
 vendu le plumon du lit, empli de duvet tout neuf. La
 vieille se tordait les mains à la vue de sa chambre mise
+au pillage. À!
 
 Cet été-là fut très chaud. Le soleil incendiait les +."
 chaumes moissonnés où grésillait la vibration des sauterelles. Le ciel était plein d'un crépitement de lu- A
+mière.
 
 Alors la vie des bêtes grouillait confusément dans la
 maison de la Babette. Des poules couvaient, arrondissant leurs ailes sur les corbeïlles remplies de paille.
@@ -3091,6 +3286,7 @@ Misti ayant cessé ses courses nocturnes sur les toits,
 le rouet d'ivoire
 un ronronnement. Mais il avait un frisson de l'oreille"
 quand un grignotement de souris courait derrière une;
+cloison.
 
 Babette prenait son ouvrage.
 
@@ -3117,6 +3313,8 @@ comme une lune. Elle essuyait ces objets du coin de
 son tablier, avec des mouvements précautionneux, et
 s'arrêtait parfois pour tomber dans une contemplation
 
+souriante.
+
 Mais j'admirais par-dessus tout un oiseau de verre
 filé, fragile et merveilleux. Une lumière irisée chatoyait
 dans sa queue. Ses yeux étaient noirs comme deux
@@ -3126,12 +3324,15 @@ au moindre choc, prenant au milieu des objets inanimés une apparence de vie.
 — Babette, donne-moi l'oiseau.:
 
 Elle disait non, jusqu'au moment où lassée, elle con-
+‘sentit.
 Mon émotion était telle que je laissai tomber le
 Alors Babette pleura, ramassant les morceaux de
 verre dans son tablier.
 Le Tourment lui avait rapporté ce cadeau, dans son
 jeune temps, quand il se mettait encore en frais de galanterie.
 Les jours diminuaient. On rentrait les pommes de
+terre.
+La porte s'ouvrit.
 La Babette s'écroula sur sa chaïse, à la vue du Tour-
 . ment qui revenait.
 Dans quel état! IL n'avait plus que la peau et les os;,
@@ -3140,7 +3341,7 @@ Il toussait, une toux rauque qui secouait son corps,
 le faisait vaciller sur ses jambes.
 Où était le large rire des retours d'antan, et la goguenardise de la trogne enluminée? Il pleurnichaït, comme
 un enfant qui ne sait pas dire où est son mal.
-Il avait prendre ce « mauvais mal expliquait-il,
+Il avait dû prendre ce « mauvais mal expliquait-il,
 dans un hangar ouvert à tous les venis, où iltravaillait.:
 Elle fut bonne, la pauvre Babette. Elle ne demanda
 pas de détails inutiles. Atteignant la bassinoire de
@@ -3161,7 +3362,7 @@ coquemar ne quittait plus le coin du feu, contenant des:
 tisanes de toute sorte, la mauve qui est bonne pour
 l'estomac, la bourrache qui fait suer, le bouillon blanc
 quiguérit les rhumes.
-ne traîna pas. Le Tourment mourut trois jours
+Ça ne traîna pas. Le Tourment mourut trois jours
 après, et le charron vint le clouer dans la grande boîte,
 avec de gros clous, pour lui ôter l'idée de revenir.
 La Babette fit bien les choses. Elle ne marchanda pas à
@@ -3193,7 +3394,7 @@ Babette avec des paroles bourrues
 Elles s'esclaffaient; la Babette secouait la tête.
 Elles fartirent. Alors elle se tourna vers moi:
 — Pour sûr qu'y ne valait pas grand chose, mais je
-voudrais bien qu'y soit tout d'même!
+voudrais bien qu'y soit là tout d'même!
 Quelques mois après, il arriva une chose étrange. Un
 vieux vagabond passait depuis quelque temps dans le
 pays. Personne ne le connaissait. Il ne ressemblait pas
@@ -3232,7 +3433,7 @@ ses jambes sur la taque chaude.
 Et le soleil pénétrait largement, par les vitres, jetant
 sa gaîté sur les murs. Le matin Hiver était lumineux
 et sonore comme un cristal.
-Sur la petite table où le Tourment avait si souvent
+Sur la petite table où le Tourment avait bu si souvent
 sa chopine, des assiettes contenaïient les restes d'un
 , repas confortable. Une tranche de gruyère s'étalait sur
 un papier, grasse, onctueuse; un litre de vin gris jetait
@@ -3261,7 +3462,8 @@ On entendit la béquille marteler le sol de terre battue
 du corridor, puis la porte se referma, et des chiens
 Et comme je restais là, bouche bée, la Babette se
 moucha, renifla bruyamment, et me dit tout sas en
-— C'est qu'y ressemble tant à mon pauvre homme!:
+manière d'explication : —
+C'est qu'y ressemble tant à mon pauvre homme!:
 ! la vie de l'eau
 Retent par un barrage, le fleuve contourne le village.
 Charriant des paquets d'herbes et des bois morts, le
@@ -3276,6 +3478,7 @@ J'aime la vie puissante que le fleuve charrie, les chalands trapus dont le borda
 maisonnette aux volets minuscules, peints en vert. Des
 enfants courent sur le pont goudronné; les sonnailles
 des chevaux s'égrènent sous les ormes du chemin de
+halage.
 A vivre ainsi au bord des eaux, il semble que leur
 limpidité pénètre votre âme.
 C'était jour de lessive; le cuveau avait coulé dans la
@@ -3295,6 +3498,7 @@ marche, allongeant sur l'eau sa coque de tôle percée
 de hublots où des chaînes coulaient. Un remorqueur:
 la traînait en haletant, et derrière venait un chapelet de
 chalands à l'avant bariolé de couleurs.
+Late ai
 
 Ce fut un événement dans ma vie.
 Alors un ravissement me monta au cœur, presque
@@ -3321,7 +3525,10 @@ couleur feu, tiraient un peu ses tempes et bridaient
 ses paupières. Son regard coulait, avec une ruse, par
 la rfente
 Je lui demandai:
+— D'où viens-tu?
 Elle montra la rivière et dit:.
+— De là-bas.
+— Tu n'as pas de maison ?
 Elle rit, haussa les épaules, et montra la cabine qui.
 sommeillait sur l'eau miroitante.
 
@@ -3330,13 +3537,17 @@ le rouet d'ivoire
 
 Elle répondit fièrement: A
 
+— Je sais nager.
+
 Et j'ouvris de grands yeux.
 
 L'instant après, la connaissance était faite, et, me
 
 prenant par la main, la fillette me conduisait dans sa
 
-( Il ne ressemblaït pas, ce logis, aux maisons de la
+maison. (
+
+Il ne ressemblaït pas, ce logis, aux maisons de la
 
 terre. Les meubles de sapin verni luisaient, pareils,
 
@@ -3364,8 +3575,8 @@ n'en savaient rien. J'étais à la fois heureux et torturé,
 et je savourais doublement l'obscure volupté du mystère
 et de la faute.
 
-Amarine me faisait peur, et par même elle m'attirait. Le charme de sa personne était fait de l'émoi
-qu'elle soulevait dans mon être. C'est le secret des
+Amarine me faisait peur, et par là même elle m'attirait. Le charme de sa personne était fait de l'émoi
+qu'elle soulevait dans mon être. C'est là le secret des
 amours vivaces. Elle savait accomplir des exploits dont
 la tranquille audace me stupéfiait, comme de détacher
 
@@ -3417,6 +3628,7 @@ leur contact: un sursaut d'horreur nous jeta galopant
 dans la prairie.
 
 Nous allions jouer sent dans le cimetière des
+bateaux.
 
 Ils étaient échoués sur la berge vaseuse, parmi des
 ancres rouillées et des débris de cabestan. Leurs tôles
@@ -3426,6 +3638,7 @@ coques se délayait au fil de l'eau.
 Il faisait bon se blottir dans les roufs d'arrière, fermer
 les yeux, entendre le bruissement de l'eau contre les
 planches, et rêver de voyages, de pirates, d'aventures. De merveilleuses inventions passaient par nos
+cerveaux.
 
 Un vieux marinier gardait le bateau des entreprises
 des maraudeurs. Il était perclus de rhumatismes et on
@@ -3437,6 +3650,7 @@ le voir inutile. C'était un beau bateau, à l'étrave tranchante, à la coque e
 
 aspect de force à la fois souple et robuste. L'eau avait
 envahi sa cale, et il se couchait sur le flanc, parmi les
+roseaux.
 Le vieux le plaignait longuement, avec des hoche_ ments'de tête, et il avait beau fourbir les cuivres et
 laver le pont à l'eau courante, la mort planaït sur le
 bateau, une mort ignominieuse, dans la vase.
@@ -3455,13 +3669,15 @@ La sirène hurlait, jetant sur le fleuve son cri enivré
 d'espace. Les chalands s'écartaient; le fleuve s'ouvrait
 comme une mer et la houle puissante, que nous soulevions derrière nous, détachait long des berges
 . des mottes de gazon, qui tombaient lourdement dans
-. Et le vieux, tenant la roue du gouvernail, savourait
+leau. .
+Et le vieux, tenant la roue du gouvernail, savourait
 la douceur de cette résurrection.
 Autour de nous, les aspects du pays se déroulaient
 1 comme un décor; des maisonnettes d'éclusiers mettaient
 1 la tache de leurs toits rouges sur le fond vert des
 prairies; des combes forestières s'ouvraient, laissant À
 errer sur leurs pentes la fumée bleue d'un feu de
+bûcherons.
 
 Le retour fut triste, dans la nuit noire... Ne
 Amarine allait partir, les travaux étaient terminés.
@@ -3494,6 +3710,7 @@ bien nourri.
 Sa voix sonnait dans le silence des campagnes: un
 
 vrai cr&, criant de misère, sur la haute branche d'un
+peuplier.
 
 Et le curé continua son chemin, tendant le dos sous
 
@@ -3515,13 +3732,14 @@ A l'auberge de la mère Marie, on formait cercle autour de lui, quand il raconta
 
 Sacré Colin! il aurait fait rire un tas de cailloux. Les
 joueurs de bourre lui assénaïent sur le dos des horions
+d'enthousiasme.
 
 Une amitié avait grandi entre nous. »
 À ‘Il avait beau me prodiguer les brocards, m'appeler
 Frise-Poulet, Plume-Patte et Riquiqui, je lui savais gré
 
 de sa tendresse injurieuse, et tout éclaboussé des éclats
-de sa verve, je me secouais joyeusement. J'ai depuis
+de sa verve, je me secouais joyeusement. J'ai su depuis
 qu'il avait appris ces appellations pittoresques des
 queues-rouges de la foire, et.s'il a perdu mon estime. 14 "1
 comme inventeur de vocables, je ne lui garde pas rancune. Pauvre Colin! Assis sur sa barque de passeur, à
@@ -3556,7 +3774,9 @@ d'ailes fauves. Autour des dômes de paille tressée flotte:
 un bourdonnement d'angoisse.
 — Écoute, dit Colin, qui lève le doigt.
 Un sourd grondement ébranle les profondeurs du;
-— Le tambour des Suisses!
+ciel.
+Il ajoute : —
+Le tambour des Suisses!
 Comme nous arrivons au Fond de Chandeleure,
 
 a l'orage éclate. Une trombe s'abat-sur la forêt, criblant
@@ -3591,7 +3811,9 @@ usages. Colin sifilotait, perçait les trous et taïllait
 les encoches, où viennent s'appuyer les cabillotes,
 les chevilles de bois léger qui sont un perchoir décevant pour les pattes des mésanges et des rohgesgorges.:
 
-— Gare-toi, petiot.
+Soudain Colin sursauta : —
+
+Gare-toi, petiot.
 
 Une vipère géante se dressait, déroulait ses anneaux
 sur la pierre chaude.
@@ -3623,6 +3845,8 @@ arrêtait les faucheurs et leur racontait son histoire;
 il concluait:
 — Sans la bonne Vierge, j'étais un homme mort
 
+passage d'automne
+
 Comme un Faune ivre de raisin, Colin Michelot émer-
 
 3 gea d'un fourré de vignes sauvages; les larges feuilles
@@ -3632,15 +3856,19 @@ trogne, trempée de rosée. Le petit bois des Quatre-
 Vents arrondissait ses masses de verdure sous le brouillard, un brouillard blanc d'octobre où le soleil déjà
 haut allumaït des transparences rosées.
 L'oreille tendue, les yeux écarquillés, Colin dit mys-
+— Écoute.
 Un son arriva dans le vent, un son triste et léger,
 plus triste que la plainte du vent s'engouffrant dans les
 granges, et qui s'enflait par intervalles.
+Colin ajouta :
+— Passage d'automne.
 Dans les profondeurs de la brume, une nuée grisâtre
 se déploya; elle oscilla quelque temps à la cime du pelit bois, puis soudain elle s'égrena en un vol de petits
 oiseaux qui s'abattirent sur les saules,
 Et le bois, le boïs profond se peuplait de sautillements.
 Des mésanges filaient ébouriffées, dans un tournoiement de plumes bleues. On distinguait la mélopée
 monotone des tarins et les notes vibrantes du rouge-
+gorge.
 Colin chuchota à mon oreille:
 — Bouge pas, la journée sera bonne.
 Crice, crac. À la lisière du petit bois, trempée de soleil
@@ -3680,7 +3908,7 @@ la maison d'école
 Ma mère me prit par la main et me conduisit à
 l'école.
 
-J'ai le bonheur d'aller à l'école primaire, à l'école
+J'ai eu le bonheur d'aller à l'école primaire, à l'école
 de mon village. Elle ne ressemblait pas aux bâtisses
 maussades qu'on voit dans les grandes villes, dont les
 
@@ -3705,6 +3933,8 @@ les foins, les larges voitures frôlaient les murailles,
 cahotant les faucheurs et les faneuses qui, couchés sur
 
 la masse odorante, nous faisaient des signes d'amitié au
+
+passage.
 
 L'hiver, quand on célébrait des mariages, le maître
 s'absentait un instant, et nous remettait à la surveillance
@@ -3767,7 +3997,7 @@ les remous.
 La vie lui avait été dure, car elle ne lui avait pas
 ménagé non pas les catastrophes qui haussent un
 caractère et l'incitent à la fierté, mais les vexations
-et les humiliations qui usent un homme en l'aplatissant. Il avait « ravaler bien des affronts comme
+et les humiliations qui usent un homme en l'aplatissant. Il avait dû « ravaler bien des affronts comme
 on dit en Lorraine, et faire toute sorte de besognes
 pour nourrir sa famille, Il avait chanté au lutrin,
 
@@ -3788,7 +4018,7 @@ Son expérience de la vie se résumait dans des apho- À
 rismes, des sentences, qui débordaïent intarissablement TE,
 dans sa conversation, car c'était un sage d'une espèce à
 supérieure, je veux dire ignorant sa sagesse, et de lui, à
-4 bien plus juste titre que de l'orateur ancien, on aurait
+4 bien plus juste titre que de l'orateur ancien, on aurait pu
 dire que la douce persuasion était assise sur ses lèvres.
 Il avait des traits que j'ai retrouvés chez d'autres
 instituteurs. Il parlait des beautés du système métrique
@@ -3808,11 +4038,15 @@ Il fallait voir monsieur Pierson dénombrant les beautés
 
 dont il menaçait nos épaules, et qui ne servait qu'à des À
 
+usages pacifiques.
+
 Pauvre vieux maître: de chaires illustres, j'ai entendu:
 
 tomber des paroles éloquentes. Mais rien ne m'émeut
 
 davantage que de me rappeler le son de votre voix aux
+
+rudes inflexions lorraines.
 
 Il faut avoir entendu les mères de chez nous adresser
 
@@ -3823,6 +4057,8 @@ de tendresse injurieuse!
 Petit brinquin. — 11 évoque toute mon enfance, ce
 
 mot dont la rusticité s'harmonise avec les façades crépies à la chaux et les poutrelles des toits où nichent les
+
+hirondelles!
 
 Petit brinquin. — La mère entraîne le marmot qui se:
 
@@ -3841,6 +4077,8 @@ d'oubliés et tant de morts, c'est ton fantôme que je
 poursuis, petit être naïf et charmant. Le
 
 J'ai peiné à te retrouver, Ô le meilleur de tous mes
+
+morts !
 
 Suprême leçon de l'expérience! Sagesse maternelle
 
@@ -3873,6 +4111,7 @@ jour le nombre de nos abonnés a augmenté et il est presque
 arrivé aujourd'hui au chiffre de neuf cents.:
 Collaborateurs du « Pays Lorrain »
 d'Avril, Em. Badel, Fernand Paul Damien, L. Davillé,
+Baptiste,
 ‘guitte, Charles Berlet, Bouil- G. Flayeux, Fourier de Baly, E. Bour, Félix Bouvier, court, J. Frœlich, G. Garnier,
 Pierre Boyé, P. Braun, Ch.-S. Louis Géhin, L. Germain,
 Brentano, A. Cabasse, Tatan L. Gilbert, Ch. Guérin, Ch.
@@ -3923,6 +4162,7 @@ en caractères fin dix-huitième siècle (Didot) de la fon-
 à M. André Bourgeois, administrateur des cahiers,?
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième, de la quatrième, de la
 a cinquième, de la sixième ou de la septième série.
 à à Pour savoir ce qui a paru dens les cinq premières
 séries des cahiers, 1900-1904, envoyer un mandat de
@@ -3950,7 +4190,9 @@ Nos Cahiers sont édités par des souscriptions men-
 
 la rédaction ni sur l'administration; ces fonctions
 
-« Nos Cahiers paraissent par séries; une série paraît
+demeurent libres. «
+
+Nos Cahiers paraissent par séries; une série paraît
 
 dans le temps d'une année scolaire, d'une année
 
@@ -3963,7 +4205,9 @@ valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
 
-LEO SERRES ) Autres pays de l'Union postale uni-
+Paris, départements, Alsace-Lorraine,
+
+LEO SERRES ) Autres pays de l'Union postale universelle....... vingt-cinq francs
 
 Abonnement sur whatman... cent francs pour tous pays
 
@@ -3984,7 +4228,10 @@ naturellement aux premières inscriptions; c'est ce numéro d'inscription qui de
 numéro du tirage réservé à chacun des souscripteurs:
 l'édition sur whatman est strictement limitée au
 nombre d'exemplaires à chaque instant souscrit.
-.
+
+LA à LCR
+
+à CARRE NE .
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes.

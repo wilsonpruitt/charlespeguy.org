@@ -5,7 +5,7 @@ lang: fr
 title: L'ami désabusé
 author: joseph-melon
 isAvertissement: false
-wordCount: 10278
+wordCount: 10390
 ---
 l'ami désabusé
 
@@ -24,7 +24,7 @@ Sur le terroir restreint qu'encercle le rempart,
 C'est la sécurité dont chacun a sa part,
 La vie attend la mort dans la maison transmise;
 Et l'âme attend le soir où le matin l'a mise..
-Je verrai le toit lourd du bâtiment carré,
+Je verrai le toit lourd du bâtiment carré, va
 Le si vétuste toit qui de mousse est paré, sa
 
 l'ami désabusé
@@ -120,6 +120,7 @@ Des soirs, des soirs viendront quand nous n'y serons plus
 Rôder dans les vallons où nos cœurs se sont plu.
 Tais-toi, la lune rêve et le jet d'eau l'appelle,
 Et la nuit a chassé la sifflante hirondelle.
+Oh! sanglots assourdis, séculaires sanglots,
 Indicible entretien des rayons et des flots!
 Dans son kiosque à minuit, je rejoindrai la lune
 Avec un cœur perdu d'amour et d'infortune;
@@ -188,6 +189,8 @@ La colombe roucoule au bord du minaret
 Tandis que le souffrant que le jour importune,
 
 Tend son front vers le ciel et boit du clair de lune!
+
+Les soleils, un à un, en défilé de rois,
 
 Sont venus occuper les hauts espaces froids;
 
@@ -350,6 +353,8 @@ Qui reflète les faits exacts, mais rétrécis,
 
 ! L'homme est un appareil et l'homme est une lyre,
 
+Et de la connaissance il fera du délire; :
+
 Il a pesé l'étoile et saura l'adorer,
 Et mesurant le vide, il voudra l'implorer.
 Pour ne point défaillir la nuit à sa fenêtre,
@@ -406,6 +411,7 @@ l'ami désabusé
 Sous le fil de ta pertuisane,
 Un mort qui conte son secret?
 Mob est pour toi la paysanne
+Qui se confie à l'indiscret.
 
 Tu pourras dire dans l'auberge,;
 Que tous les morts ne sont point morts,:
@@ -459,7 +465,9 @@ C'est un signal d'éveil, le choc
 
 D'Ariel passant contre la vitre;
 
-— On casse les fils du sommeil —
+— On casse les fils du sommeil
+
+Et tu ne vis rien de pareil! —
 
 La Mort, sous terre ouvre une trappe
 
@@ -489,7 +497,8 @@ Il est des fruits, il est des roses Ne:
 ù Fais-y des siestes et des poses:
 Ne gratte pas le sol du deuil!
 Le Ta grandeur est l'incertitude
-; C'est la recherche et c'est l'étude
+De l'avenir et du destin, ;
+C'est la recherche et c'est l'étude
 Dans l'inconnu jamais atteint. “3
 Dans la mer, tes sondes trop frêles
 ù Flottent. — Ton miroir se ternit. —
@@ -519,6 +528,7 @@ L'inconnaissable donne un prix
 A tes efforts vers un peut-être,
 Tu travailles dans l'incompris
 En attendant l'heure du Maître!
+Si tu savais ce qu'il advient
 De tes travaux et de tes peines,
 Que l'âme revit, se souvient
 De son passage dans nes plaines,
@@ -731,6 +741,7 @@ Ta chasteté naquit de cet enfantement
 Qu'il fallait racheter de ton renoncement,
 Et voici qu'on entend de tendres voix de femmes
 Te chanter dans le temps de longs épithalames:
+« Gloire au doux chevalier, au prince blanc, merci!
 Merci, beau roi subtil, roi comme en vit Vinci! #4
 Me Ce n'est point par mépris, mais bien mieux par tendresse à
 à Que tu dus éloigner de l'humaine caresse. a.
@@ -777,7 +788,7 @@ Les écoles n'auront que l'écho de nos voix,
 Et lorsque nous voudrons sortir de notre gangue,
 La naine Obscénité nous tirera la langue! de
 Aussi nous adorons nos destins rachetés,
-L'enfant miraculeux dans les chastetés;
+L'enfant miraculeux né dans les chastetés;
 Nous donnons notre cœur au dogme, à la légende
 Qu'on célèbre à l'église ou qu'on dit à la lande,
 Par qui dans la douleur, mais non dans le péché,
@@ -839,7 +850,7 @@ C'est le plus simple esprit qui rêva ton miracle,
 
 Et l'âne avec le bœuf gardent ton tabernacle.
 
-Or, d'autres dogmes sont où ne nul chemin,
+Or, d'autres dogmes sont où ne va nul chemin,
 
 Par qui s'aflirme un Dieu, mais non le cœur humain,
 
@@ -970,9 +981,11 @@ l'ami désabusé
 L'écroulement muet des épaisses murailles
 Et des hauts châteaux forts,
 Disperse des blocs noirs qui vont comme des pailles 54 à
+Se perdre à d'autres bords.
 C'est un silencieux désastre, une déroute Re:
 Des escadres de l'air, a.
 Et le vent bataïilleur qui descend sur la route,
+Chante fort, sifile clair.
 Mais les arbres, les joncs mêmes ont des racines à à
 Profondes dans le sol,
 Leurs pieds sont à l'abri dans de lourdes bottines, "4
@@ -980,6 +993,7 @@ Et le vent serait fol Et
 D'attaquer la maison qui s'incruste à la roche 1 À
 Et qui fait le gros dos, à
 C'est comme un jeune chien dont la patte s'approche
+Et tâte un escargot.
 Il ne peut que filtrer sa rage en la serrure, “1
 Tempêter sur le seuil À
 Et clamer dans la cour la mauvaise aventure,
@@ -1027,7 +1041,8 @@ Rien n'est souillé ni rouge en ce divin martyre,
 C'est un corps glorieux qui vers Dieu se retire.
 Saint Sébastien se meurt ainsi que l'outremer
 - Pâlit sur les hauteurs. Soir triste, non amer! ee:
-. Ne serait-ce qu'un lys que le vent tord à peine?
+On ne voit nulle part sa douleur ou sa peine; .
+Ne serait-ce qu'un lys que le vent tord à peine?
 Tout au fond, des lointains font un cirque bleuté ce
 : Sous un ciel de cristal et de limpidité;
 La campagne n'a plus ses splendeurs ordinaires,
@@ -1132,7 +1147,9 @@ Les Heures de la nuit te bercent sous leurs ailes!:
 Les villages tapis dans de l'obscurité,
 Dorment craintivement, sous l'insécurité.
 
-Beaucoup d'astres haut, mais plus rien sur la route,
+LES CARILLONS
+
+Beaucoup d'astres là haut, mais plus rien sur la route,
 Sinon les pas du Temps que le silence écoute.
 Le voyageur muet s'arrête sur nos seuils
 Afin d'y déposer des berceaux, des cercueils,
@@ -1172,6 +1189,7 @@ quels mots as-tu dits de l'aube du bapièmé
 O Jusqu'à ce soir d'hiver si froid, de quel problème
 Aurais-tu seulement entrevu l'énoncé,
 Ou quel dieu dans ton cœur se serait annoncé?
+Ce que j'ai fait ou vu, je ne saurais le dire,
 C'est vague, c'est confus, un chaos, du délire,
 Un amoncellement, des images sans lien,
 Un étrange spectacle où je ne comprends rien!
@@ -1183,7 +1201,7 @@ Apporte dans mes flancs les barques des aïeux,
 l'ami désabusé:
 Les radeaux pleins d'efforts que les peines assaillent,:
 Et les bateaux fleuris où des plaisirs défaillent:
-je suis plein de tout ce qu'on croyait perdu, À
+Or je suis plein de tout ce qu'on croyait perdu, À
 Et je connais ainsi ce que je n'ai point vu.
 L'humus de mon jardin est fait de feuilles mortes,
 Je vois venir mes jours par d'innombrables portes, À
@@ -1279,7 +1297,7 @@ Un éternel écho me précède et me suit
 Et je confonds ma voix avec celle qui fuit;
 C'est en vain que trompé par tant de choses feintes,
 Je cherche mon miroir au fond des labyrinthes,
-Le miroir clair et comme un ciel d'orient
+Le miroir clair et nu comme un ciel d'orient
 Où je pourrai me voir bien seul et conscient!
 Nous sommes ignorants des fins, des origines
 Pas plus que du démon qui gonfle nos poitrines;
@@ -1366,6 +1384,7 @@ Mélangeait à son gré le ciel avec la terre!
 Toute la fantaisie et la réalité
 S'ouvraient sous des désirs de sensualité,
 Et de doux éléments que le rève combine,
+Composaient ce qu'on voit et ce qu'on imagine!
 J'étais un créateur dont la forme dépend,
 La nature voulait mon vouloir, et grand Pan
 S'émerveillait de voir, sous l'arc de ses deux cornes,
@@ -1450,6 +1469,7 @@ Et quitter la cabane avant que le toit fume;
 Puis tu sangloteras en entendant parfois
 Un solitaire oiseau qui pleure dans les bois;
 Son chant désespéré plein de peine nocturne,
+S'envole attendrissant au dôme taciturne,
 
 l'ami désabusé
 Telle l'angoisse sainte et lourde de ton cœur
@@ -1541,7 +1561,7 @@ constitue en lui-même un tout, avec son introduction,
 ses tables, où tous les noms propres d'auteurs, d'artistes,
 de villes, où tous les sujets de dessins et de tableaux
 sont mentionnés, avec des reproductions de filigranes
-de papiers et de monogrammes d'artistes et de collec-
+de papiers et de monogrammes d'artistes et de collectionneurs.
 Dans le premier volume, après une introduction sur
 l'histoire de la collection de dessins français du Louvre,
 on trouvera la description des dessins d'Anguier,
@@ -1579,7 +1599,7 @@ La régularité avec laquelle la publication est menée
 - permet dès maintenant d'en prévoir la fin. Dans très
 peu d'années l'Inventaire de tous les dessins des
 Musées nationaux de France sera mis au jour et pourra À
-servir de modèle aux autres départements de nos col-
+servir de modèle aux autres départements de nos collections nationales.
 Plusieurs grandes galeries étrangères ont déjà adopté
 la méthode de publication proposée par MM. Jean
 Guiffrey et Pierre Marcel.
@@ -1588,6 +1608,7 @@ L'hôpital de province, à Philéas Lebesgue......
 Les funérailles du roi vierge, à Paul Hervieu,
 LES CAPHIONS das de insu eat
 Vers la porte d'ébène, à Jean Richepin, de
+Française!
 
 dixième cahier de la treizième série
 Inventaire général illustré des dessins du Musée

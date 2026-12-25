@@ -5,11 +5,11 @@ lang: fr
 title: Moines de l'Athos
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 15075
+wordCount: 14569
 ocrSource: "Extracted 2026-05-25 from conflated s05-c07--notes-sur-la-hollande.fr.md (lines 1125–3019; running header 'Lebeau et Tharaud' identifies these lines)."
 translationNotes: "OCR garble remains throughout. Le fichier original s05-c07--notes-sur-la-hollande.fr.md contenait par erreur la totalité du cahier : Notes sur la Hollande (Henri Michel), Moines de l'Athos (Henri Lebeau + Jérôme et Jean Tharaud), et un Bulletin de l'Office du travail sur la grève des tisseurs d'Armentières. Cette portion Athos est extraite ici."
 ---
-à Le courrier que l'on lire a été publié pour la,
+à Le courrier que l'on va lire a été publié pour la,
 : (1 mière fois, mais abrégé de plusieurs pages, dan
 Renaissance latine; aujourd'hui nous en publion
 AURONE texte entier; ce courrier a été rédigé en commun
@@ -61,7 +61,7 @@ pas longue, nous pouvions en attendant nous repose
 grand-duc ne s'annonçait toujours pas. Le patriarche
 donne l'ordre de nous introduire auprès de lui... Nous
 traversons une antichambre remplie de prêtres et de
-moines qui aurait sembler modeste si par les fenê:
+moines qui aurait pu sembler modeste si par les fenê:
 tres ouvertes toute la splendeur de la Corne d'Or,
 jour d'été éclatant, n'était entrée dans la pièce. Nous
 sommes introduits auprès de Sa Sainteté, qui se lève.
@@ -149,7 +149,7 @@ tout l'Orient. Ces ermites, comme la plupart des Russes
 mots de grec et nous causons, tandis que le Saratof
 nous regarde curieusement de ses yeux bleus et rieurs.
 Il nous fait dire par l'intermédiaire de nos interprètes
-qu'il est content de nous voir, qu'il n'avait jamais
+qu'il est content de nous voir, qu'il n'avait jamais vu
 de Français, et s'adressant directement à moi, dont
 le visage était rubicond d'un récent coup de soleil:
 
@@ -224,9 +224,9 @@ couvents apparaissent, sur cette côte, encore plus surprenants. On les voit de 
 à des forteresses. Juchés sur des fondations énormes,
 ils dominent presque à pic la mer d'une hauteur de
 à 300 mètres. Ils sont entourés de remparts et de tours
-crénelées. Dès le onzième siècle, les moines ont
+crénelées. Dès le onzième siècle, les moines ont dû .
 
-. fortifier ainsi leurs enceintes pour se défendre contre
+fortifier ainsi leurs enceintes pour se défendre contre
 les attaques répétées des pirates, qui les assaiïllaient
 encore au seizième siècle. Les couvents de Saints-Pierreet-Paul, de Saint-Grégoire, de Simopétra, resteront
 
@@ -248,12 +248,14 @@ mer est toute rose. Les montagnes à l'horizon baignent
 dans une lumière violette et dorée. Le débarquement,
 qu'éclaire toute la splendeur d'un soir d'été oriental,
 s'opère au milieu des cris; moines et pèlerins se bousculent. On voit sortir du fond de la cale d'étranges
+choses : vieux lits, vieilles glaces, cages à poulets,
 armoires démantibulées, tout un bric-à-brac poussiéreux qui dormait Dieu sait où, et que les moines
-apportent comme des trésors. Trois petits garçons
+apportent là comme des trésors. Trois petits garçons
 musulmans, conduits par un vieux maître d'école,
 achèvent gravement un repas composé en majeure
 partie de concombres et de pastèques, et considèrent
 ce spectacle avec une indifférence tranquille d'êtres
+A. supérieurs.
 Il est trop tard pour songer à gagner Karyès: il faut
 s'arranger pour passer la nuit à Daphni. Nous entrons
 
@@ -262,7 +264,7 @@ pour la première fois contact avec la saleté et la vermine de l'Athos. Le patr
 qui parle grec, nous mêne dans la chambre la plus
 confortable de sa maison: deux petites fenêtres, à travers un mur épais d'un mètre, ouvrent sur un verger en
 pente. Quatre lits. D'innombrables visiteurs ont couché
-dedans. Nous demandons des draps propres. L'hôte
+là dedans. Nous demandons des draps propres. L'hôte
 nous répond:
 
 — Impossible: je n'ai que ceux-là.
@@ -271,7 +273,7 @@ Nous nous installons pour dîner au bord de la mer.
 A peine assis, nous sommes rejoints par le kaïmakam,
 gouverneur ottoman du mont Athos, dont la résidence
 est à Karyès, le centre politique, religieux et commercial de la sainte montagne. A l'arrivée, il a visé nos passeports. Il parle français, sourit toujours et égrène un
-chapelet d'ambre entre ses doigts. Il est jeune; il a
+chapelet d'ambre entre ses doigts. Il est jeune; il a dû
 laisser.son harem à Salonique, — nulle femme n'a le
 droit de mettre le pied dans l'Aghion Oros, — il s'ennuie, il descend tous les quinze jours de Karyès à
 Daphni, cause avec les Européens, s'il y en a. Cela le
@@ -332,6 +334,8 @@ le pas de nos mulets, le scintillement de la mer audessous de nous, l'éclat du 
 d'un peu de vie primitive, tout concourt à nous assoupir
 doucement, nous fait fermer à demi les yeux de volupté.
 
+Matinée divine !
+
 Au fond d'une vallée nous nous arrêtons un instant
 sous l'ombre fraîche de gigantesques platanes, et nous
 recommençons de monter un sentier dallé de larges
@@ -368,6 +372,7 @@ hagard, un homme, qui se distingue des autres consommateurs par ses vêtements e
 l'oreille.
 — Mystère. tout est mystère... Les nuages amèneront
 une flotte Ah! les poules! ils ne veulent pas de
+poules !.…
 Et le bonhomme, en nous regardant, éclate de rire.
 Les yeux de Johann disent en nous regardant:
 — Encore un fou, bien sûr. Pays cocasse!
@@ -408,6 +413,7 @@ qui possèdent la terre de la sainte montagne. Ils n'en
 
 Lebeau et Tharaud
 aliènent aux Russes que des parcelles, et au prix de
+quelles luttes !
 
 Le Seraï est construit sur le type traditionnel des couvents de l'Athos: une enceinte de bâtiments, une cour.
 
@@ -498,6 +504,7 @@ partez-vous?
 Demain, nous devons revenir au protaton. Le secrétaire nous remettra une lettre pour les higoumènes et
 
 : épitropes des monastères grecs, russes, serbe, bulgare,
+roumain.
 
 Nous prenons congé des moines pour aller chez le
 kaïmakam. Le jeune fonctionnaire égrène toujours
@@ -589,14 +596,17 @@ Le fou continue de parler, intarissable comme l'eau
 
 . de la source qui s'égoutte derrière nous. Il parle de
 politique, vaguement. Il prévoit une apocalypse au
+mont Athos : —
 
-— Les nuages amèneront une flotte. Et alors, vous
+Les nuages amèneront une flotte. Et alors, vous
+devinez !
 
 Et il rit d'un rire convaincu et plein de sousentendus.
 
 Il accuse les moines de conspirer la chute de l'empire
+ottoman : —
 
-— Des négriers, je vous dis, les chefs de la jonction...
+Des négriers, je vous dis, les chefs de la jonction...
 précisément... Cela est mystérieux qu'on les laisse
 
 ici.! ha! les jongleurs de la Turquie. Prenez garde
@@ -643,6 +653,8 @@ aigrelette de bon petit vieux, en faisant le geste de
 
 balayer le plancher:
 
+— Cosaques... Cosaques.… Napoléon.… eh! eh!
+
 Dieu l'a voulu.
 
 é Simple et touchante philosophie!
@@ -673,6 +685,7 @@ de l'iconostase s'ouvre, laissant apercevoir, tout au
 fond de l'abside, les prêtres à l'autel, revêtus d'ornements sacerdotaux anciens d'une richesse inouïe.
 
 Pour sortir de l'église, il nous faut passer entre des
+corps, prosternés pêle-mêle, d'innombrables moujiks
 venus en pèlerins et qui assisteront, eux aussi, à l'office entier, priant et mélant leurs voix à celles des
 
 moines. Nous allons dormir, non sans qu'on nous ait
@@ -684,17 +697,19 @@ Dans l'église entrevue hier à la lueur des cierges tout
 est neuf, clair, verni, doré, rutilant et d'un goût plus
 détestable que celui des magasins de la rue SaintSulpice. Nous regrettons l'intimité de la vieille église
 du protaton au jour discret, imbibée d'encens et de
+prières.
 
 Sur de vigoureux chevaux cosaques, accompagnés
 du père Isaac, nous nous mettons en route pour le couvent de Saint-Pantéléimon. C'était autrefois un couvent
 grec. Dans le courant du siècle, les Russes l'ont envahi
-lentement. Les Grecs n'ont pas la force de s'opposer
+lentement. Les Grecs n'ont pas eu la force de s'opposer
 aux intrus. Quand les Russes ont été les plus nombreux,
 ils ont élu un higoumène de leur nationalité. Maintenant ils sont les maîtres du couvent. Le père Isaac
 nous fait le récit de cette conquête, tandis que nous
 chevauchons dans la montagne par des sentiers de fo- À
 rêts, précédés d'un agoyate macédonien au pas merveilleusement souple et rapide. Le père n'aime pas
 beaucoup le régime des monastères russes: toujours
+de la soupe et du poisson, du poisson et de la soupe !
 Au moins les Grecs se permettent-ils, à certains jours,
 de la viande, des liqueurs! Ils peuvent fumer! Par
 exemple, le couvent où nous allons gun caviar excellent! Ce moine botté, énorme, à cheval sur une énorme
@@ -706,13 +721,15 @@ Lebeau et Tharaud
 0 décor prodigieusement beau d'arbres, de rochers, de
 . montagnes et de mer, nous rejette très loin dans le
 “4 passé. Au neuvième siècle, les forêts d'Occident ont
-78 assurément passer ce moine réjoui et sensuel.
+78 assurément vu passer ce moine réjoui et sensuel.
 
 Le couvent de Saint-Pantéléimon est situé au bord
 de la mer, pareil à une forteresse. Les étroits couloirs
 : 04 où nous passons sentent la caserne, le réfectoire et
 létable. Nous nesommes pas depuis cinq minutes dans
 LE notre chambre qu'on frappe à la porte.
+
+— Entrez!
 
 C'est le père Anaximène, un grand seigneur russe de
 M. Toula, voisin de campagne de Tolstoï, Français par sa
@@ -729,12 +746,13 @@ Nous acceptons avecplaisir. Nous traversons la grande
 à sive et nous engageons dans une allée de cyprès, d'ifs
 et de lauriers-roses géants. Le père Anaximène paraît
 sincèrement gai de voir des hôtes. Il nous parle des
+moines en riant.
 
 1 — lis ne se lavent jamais. Ils considèrent la propreté
 comme un péché. Ainsi, tenez, moi, je suis un objet de
 ; scandale parce que je prends en hiver deux ou trois
 À bains chauds par semaine. Des moines m'ont dénoncé
-es au père supérieur. J'ai m'excuser sur ma santé.
+es au père supérieur. J'ai dû m'excuser sur ma santé.
 
 Nous arrivons à la plage. Le père Anaximène est le
 premier déshabillé, car il est sous sa robe.
@@ -743,8 +761,9 @@ En revenant au couvent, il nous parle de Tolstoï, de à
 son excommunication par le saint synode.
 — Cette excommunication, nous dit-il, est une folie.
 On ne s'attaque pas à un homme comme Tolstoi. Pour
-moi, je le crois sincère. Ah! quel bien il aurait,
+moi, je le crois sincère. Ah! quel bien il aurait, pu
 faire en Russie à la cause de la religion s'il avait
+voulu !
 Tout autour du couvent, une activité fiévreuse. On
 bâtit de toutes parts. Deux surveillants à vaste chapeau à
 de pailie plat, à face mongole, si pareils l'un à l'autre
@@ -755,12 +774,13 @@ l'esprit large, sont de religions et de rites différents,
 mais ils s'entendent très bien et sont faciles à mener,
 pourvu qu'on leur paie leur salaire.:
 Comme nous nous étonnons de l'étendue des con- +0
-— Oh! nous sommes riches, répond le père Anaximène, très riches. Les moines de l'Athos sont très
+structions neuves : —
+Oh! nous sommes riches, répond le père Anaximène, très riches. Les moines de l'Athos sont très
 vénérés en Russie. On nous y considère comme des
 saints. — Il rit d'un rire méprisant et ironique. —
 Quand un de nos moines passait dans un village, les
 paysans sortaient devant leurs portes, lui apportaient
-tout ce qu'ils avaient. Le gouvernement s'est ému.
+tout ce qu'ils avaient. Le gouvernement s'est ému. II
 est aujourd'hui plus difficile qu'autrefois d'obtenir un
 passeport pour faire un pèlerinage à l'Athos; il est surtout très difficile pour nos moines de retourner en
 Russie: ils doivent avoir une autorisation du saint
@@ -799,7 +819,7 @@ Venez, je vais vous montrer le suaire dont on enveloppe
 les morts.
 
 Il nous emmène dans la boutique où l'on vend les
-objets de piété fabriqués au couvent. Rien que nous « n'ayons déjà à Karyès: icones, images pieuses,
+objets de piété fabriqués au couvent. Rien que nous « n'ayons déjà vu à Karyès: icones, images pieuses,
 chromos, médailles, cuillers et fourchettes de bois « odorant sculptées au couteau et ornées d'oiseaux
 découpés à jour, de poissons, de petits cyprès.
 
@@ -813,6 +833,7 @@ un Christ en croix.
 
 — Aussi bien, répond le père, le cadavre du pèlerin
 n'est pas roulé dedans. On pose cette bande de toile
+sur SOn COrps nu.
 
 A la porte notre compagnon de voyage, le moujik
 de Saratof, nous écoute parler et nous regarde avec ses
@@ -833,6 +854,7 @@ soleil, seize cents chapelets. Oh! c'est une religiosité
 de sauvages!
 
 Sommes-nous au Tibet, au pays des moulins à
+prières ?
 
 Nous regardons le père Anaximène, étonnés. Ses
 jugements sur les moines sont toujours durs. Comment
@@ -851,7 +873,7 @@ ces livres, aussitôt arrivés à Paris.
 ; L'après-midi nous rendons visite à un vieux moine
 48 peintre, le père Benjamin, qui s'est construit un ermif tage à quelques centaines de mètres du couvent. Le.
 ; bonhomme, qui est très vieux, vit tout seul, avec.quel-
-, ques élèves. Pour nous souhaiter la bienvenue, il
+, ques élèves. Pour nous souhaiter la bienvenue, il va
 4 nous cueillir un bouquet de fleurs de la passion: les
 couleurs des pétales, la forme du pistil et des étamines
 rappellent les clous, le marteau, la couronne d'épines.
@@ -921,14 +943,17 @@ Anaximène. Je me souviens, il y a quelques années,
 
 : de Circassie. J'en ai même acheté trois pour mon
 
-— Vous les avez gardées longtemps, mon père?
+compte. —
+
+Vous les avez gardées longtemps, mon père?
 
 : — Non, quelques semaines. Je m'ennuyais à Constantinople, et je ne pouvais songer à emmener ces femmes
+en Europe. —
 
-— Et qu'en avez-vous fait? Vous les avez revendues?
+Et qu'en avez-vous fait? Vous les avez revendues?
 
 — Non. Je leur ai donné la liberté. Naturellement
-elles n'ont que faire de ce cadeau, et elles sont
+elles n'ont su que faire de ce cadeau, et elles sont
 retournées se vendre au même marchand qui me les
 avait procurées.
 
@@ -941,6 +966,7 @@ sa vie monogame.
 Quant à la polyandrie, elle ne lui semble pas le
 
 moins du monde contre nature. Il l'a rencontrée en
+Asie centrale.
 
 Les moines russes sont très hospitaliers, mais ils
 n'ont aucun souci de la liberté de leurs hôtes. Ils ne
@@ -969,6 +995,7 @@ au couvent, devait être à lui seul une formidable défense. Nous arrivons au Z
 ses immenses murailles en pleine montagne, au milieu
 des bois. Presque en même temps que nous arrive au
 couvent notre ami le kaïmakam, suivi de son soldat en
+bas roses.
 
 Le père Anaximène, très respectueux, le traite
 d''Excellence, ce qui nous étonne, étant donnée la façon
@@ -978,7 +1005,7 @@ Lebeau et Tharaud
 1 — Le kaïmakam est en tournée, nous a-t-il dit en le
 voyant venir. Son gouvernement ne le paie pas. Il faut
 
-bien qu'il vive, cet homme! Alors il ainsi de couvent
+bien qu'il vive, cet homme! Alors il va ainsi de couvent
 en couvent. Quand il est sur le point de partir, l'higoumène s'approche de lui et lui offre un mouchoir « pour
 à essuyer la sueur de son front ». Le kaïmakam sait ce
 que cela veut dire. Il prend le mouchoir et le glisse
@@ -990,7 +1017,7 @@ de couvent que nous ayons vues. Elle est bordée d'un
 côté par les hauts bâtiments monastiques; de l'autre,
 ; une montagne pelée la surplombe, plantée au sommet
 d'une ligne de cyprès hauts et minces, pareils à des
-lances. Un cloître court à l'étage inférieur des bâtiments. Deux immenses cyprès se dressent au centre de
+1e lances. Un cloître court à l'étage inférieur des bâtiments. Deux immenses cyprès se dressent au centre de
 la cour. Plusieurs édicules de brique rose s'y élèvent
 sans souci de la symétrie. De l'herbe pousse entre les
 pavés. L'église principale paraît s'écraser de vieillesse
@@ -1006,6 +1033,7 @@ pas l'œuvre d'un peintre, mais bien du saint lui-même,
 vertu de son pouvoir surnaturel. C'est l'origine
 
 du nom même du couvent: Zôgraphe, qui signifie
+peintre.
 L'église est riche aussi en reliquaires d'argent. Le à
 sacristain qui découvre les reliques est un jeune frère!
 au front bas, mangé par une toison de cheveux noirs, À
@@ -1018,12 +1046,14 @@ vénérables des saints. Le moine bulgare qui nous fait
 visiter Le couvent, le père Euphorion, est d'une timidité
 enfantine. Il n'a pas le courage de résister à cette jeune
 brute: il se contente de nous dire avec une grimace
-— C'est un fanatique!
+résignée : À —
+C'est un fanatique!
 Ensuite il nous fait visiter de haut en bas le couvent,
 confus assemblage des édifices les plus variés: tours,
+chapelles à coupoles, kiosques peints,
 appartements pour les moines et les étrangers. La
 cuisine, le réfectoire, les cours et le cloître sont de
-proportions colossales: le couvent a être autrefois
+proportions colossales: le couvent a dû être autrefois
 très peuplé. La polychromie, l'emploi des couleurs À
 vives, qui étonnent le visiteur dès son arrivée à l'Athos,
 sont ici plus frappants que partout ailleurs: murs,
@@ -1046,10 +1076,10 @@ toit, on voit luire les deux mers qui baïignent la pres-
 È qu'île, on embrasse tout le chaos de montagnes boisées
 À au milieu duquel s'élève le monastère. Tout autour,
 plus haut que les frêles balcons coloriés perchés et
-1% entre les lourds contreforts de pierre, des nuées
+1% là entre les lourds contreforts de pierre, des nuées
 ; d'hirondelles se donnent la chasse dans le jour finissant et crient.
 Le lendemain nous quittons le couvent, dont nous
-- n'avons visiter la bibliothèque, les moines ayant
+- n'avons pu visiter la bibliothèque, les moines ayant
 imaginé toutes sortes de prétextes pour nous empêcher
 ! d'y entrer. Bien des préjugés, bien des défiances à
 l'égard des Occidentaux subsistent encore dans l'esprit
@@ -1103,9 +1133,13 @@ son admiration, ce sont les cabinets:
 
 Il nous tarde d'arriver dans un aussi confortable
 
-- Le vin qu'on nous y a servi délie la langue du père
+couvent. -
+
+Le vin qu'on nous y a servi délie la langue du père
 
 Euphorion. Il devient même bavard. Il se lance dans la
+
+métaphysique.
 
 Lebeau et Tharaud
 
@@ -1132,7 +1166,7 @@ des moines:
 — Il y a des moines, nous dit-il, qui voudraient plus
 d'instruction dans les couvents. D'autres soutiennent
 qu'il faut vivre comme autrefois. Ils disent que si
-PAthos a subsister des siècles sans culture intellectuelle, si ses moines ont résisté aux attaques à main
+PAthos a pu subsister des siècles sans culture intellectuelle, si ses moines ont résisté aux attaques à main
 armée, et à la malveillance, parfois plus dangereuse, par
 la seule vertu des prières et de la foi, ils peuvent se
 contenter de suivre encore l'ancienne tradition.
@@ -1178,7 +1212,7 @@ fond par des plombs, dont une barque montée par deux
 moines vient de leur amener à la côte les deux extré-
 4 mités. Depuis combien de siècles les pêcheurs de
 Chalcidique font-ils cette pêche primitive, que nous
-À avons pratiquer toute pareille au Lido? A la nuit,
+À avons vu pratiquer toute pareille au Lido? A la nuit,
 1 nous retournons voir l'église à double portique, en-
 à tourée de lauriers. Elle renferme une des Panaghia les
 plus vénérées de l'Athos, tellement sainte que nous
@@ -1191,7 +1225,7 @@ Pantocrator, qu'un cap rocheux sépare de Vatopédi,
 ! vents où l'hospitalité est la plus digne, la plus courd toise. Le frère Alexis, un jeune moine de Syrie, beau
 À comme un dieu phrygien, nous apprend que l'année
 précédente deux peintres français ont fait à Pantocrator un séjour de quelques semaines. Ces voyageurs
-; ont le goût délicat. Le couvent s'avance sur une
+; ont eu le goût délicat. Le couvent s'avance sur une
 étroite falaise de rocs bruns. Quand la mer est un peu
 ; forte, la vague saute jusqu'aux murailles. De la sine, la vue est merveilleuse sur Thasos, qui semble
 toute proche, Samothrace, plus lointaine, la côte de
@@ -1228,7 +1262,7 @@ la montagne, au milieu de forêts, le skite russe de
 Saint-Élie. Ses murailles neuves, ses coupoles vertes,
 ses croix dorées, son air d'opulence font paraître le
 monastère grec plus humble, plus noir, plus décrépit.
-haut sûrement est la puissance, la richesse, mais
+Là haut sûrement est la puissance, la richesse, mais
 ici est le passé, la poésie, la beauté.
 
 Lebeau et Tharaud
@@ -1262,6 +1296,8 @@ marier. Mais après... après?
 
 Son imagination lui représente une éternité de
 
+délices.
+
 É Ce jeune homme nous donne, nous ne savons pour-
 ; quoi, une impression de chrétien des premiers temps
 du christianisme: un jeune Syrien, adorateur de
@@ -1270,6 +1306,7 @@ Mithra, qui se serait converti à la doctrine du Christ.
 Avec son teint chaud d'olive mûre, sa belle barbe
 frisée, ses traits réguliers, ses yeux d'une douceur
 féminine, on le verrait mieux prêtre d'une religion plus
+sensuelle.
 
 Le soir, nous l'admirons, dans l'église faiblement
 éclairée par les cierges, tandis qu'il chante de sa belle
@@ -1291,7 +1328,7 @@ empuantie; au-dessus, des rayons semblant attendre
 
 . un fourniment complétaient l'illusion. Au matin, Johann
 
-. affirma avoir se promener, sur les couvertures où il
+. affirma avoir vu se promener, sur les couvertures où il
 dormait, des poux, des poux à barbe rouge!
 
 Avec beaucoup de peine nous sommes admis à voir
@@ -1329,7 +1366,7 @@ et fin, où le bruit de la mer se mêle au bruit du vent
 ne. dans les arbres. Sur un escarpement rocheux qui
 s'avance en éperon dans la mer se dresse une tour
 
-carrée à baies en ogive; derrière, où cesse le rocher,
+carrée à baies en ogive; derrière, là où cesse le rocher,
 s'étend un vaste enclos où des bosquets d'oliviers, de
 cyprès, se mêlent aux prés fleuris et aux pièces
 d'avoine mûre; de grands espaces incultes parsemés
@@ -1353,7 +1390,7 @@ l'horizon surgit Thasos dans une lumière surnaturelle,
 tellement fantastique que l'on doute si Thasos est une
 véritable terre ou un jeu de lumière et de brume.
 Thasos que nous ne verrons pas! La barque que nous
-avons lancer à Iviron devait faire voile vers l'île.
+avons vu lancer à Iviron devait faire voile vers l'île.
 Nous avons été tentés d'y prendre passage. Mais qui
 sait quand nous serions revenus? En cette saison les
 vents sont si capricieux que la traversée demande
@@ -1378,6 +1415,7 @@ des lignes on aurait des mois de bonheur... La vie nocturne de la forêt s'évei
 glissent sous les branches; un renard en chasse glapit
 au loin; un oiseau plonge vers la mer d'un vol lourd.
 - Les eaux courantes changent de voix.
+Lavra!
 L'agoyate nous montre du bout de son bâton,
 au-dessous de nous, au milieu des oliviers, l'immense
 couvent qui domine la mer. L'allée qui mène à la
@@ -1471,7 +1509,7 @@ or, noircie par l'encens, les visiteurs attendent, debout:
 elle s'ouvre lentement et l'higoumène et ses deux
 acolytes, tous trois revêtus de l'étole, viennent à nous,
 tenant dans leurs mains la croix reliquaire Nicéphore Phocas et l'image en mosaïque du Baptiste,
-entourée d'émaux cloisonnés. Et aussi les yeux des
+entourée d'émaux cloisonnés. Et là aussi les yeux des
 schismatiques ne doivent pas s'arrêter longtemps sur
 les reliques vénérables.
 
@@ -1493,7 +1531,11 @@ qu'on nous a faites dans tous les monastères:
 
 — Vous venez copier des manuscrits?
 
-— Vous venez photographier, alors?
+— Non. —
+
+Vous venez photographier, alors?
+
+— Non.
 
 Nous avons ainsi souvent regretté de ne pas avoir
 
@@ -1504,6 +1546,9 @@ emporté une photo-jumelle quelconque. Pour ces esprits
 simples un appareil photographique est encore une
 
 machine mystérieuse, et qui confère de l'autorité à son
+porteur.
+
+premier juillet
 
 C'est de Lavra que l'on part pour faire, en deux
 
@@ -1521,7 +1566,7 @@ manières, leur étrange mentalité, tout en eux nous
 
 déconcertait. Mais cet épitrope de Kurrachee est le
 
-/plus invraisemblable de tous. On l'aurait mieux à la
+/plus invraisemblable de tous. On l'aurait mieux vu à la
 
 tête d'une bande de cosaques qu'à son banc d'église, ce
 
@@ -1535,17 +1580,19 @@ sans cesse menaçant et gesticulant. Il méprise les Turcs
 
 les méprise moins que les Grecs, parce que ceux-ci ont
 
-; peur des Russes. C'est un violent, qui a souvent
+; peur des Russes. C'est un violent, qui a eu souvent
 maille à partir avec le kaimakam. Dernièrement, quand
 il construisait son église, le kaïmakam est venu lui
 demander s'il avait une permission du sultan. L'épitrope a mis le fonctionnaire à la porte par les épaules
+en criant : —
 
-— Le sultan, c'est moi!
+Le sultan, c'est moi!
 
 ù Et ce sultan en soutane ajoute, en fermant à demi ses
 gros yeux bleus à fleur de tête, que traversent parfois
+d'inquiétantes lueurs : —
 
-— Ah! si vous saviez le russe, je vous en raconterais,
+Ah! si vous saviez le russe, je vous en raconterais,
 
 Oh grêle, l'occidental kaïmakam de Karyès! Cet
 épitrope l'aurait écrasé d'un coup de poing.
@@ -1560,12 +1607,15 @@ Il faudra se lever de bonne heure.
 
 — Vous trouverez là-haut, avant d'arriver au sommet,
 nous dit le père, un vieil homme, un vieil ermite barbu,
+noir, noir, noir, (mâvro, mâvro, mâvro).
 
 Le vieil homme doit évoquer à l'épitrope une vision
 des plus cocasses, car il se rejette en arrière sur sa
 chaise, un verre en main, les jambes en l'air, ses cheveux
 hérissés, en riant aux éclats et répétant d'une voix
 étouffée par les rires:
+
+— Ah! mâvro, mâvro, mâvro!
 
 Cet ermite s'impose sans doute des mortifications
 exagérées, pour qu'il le traite si irrévérencieusement.
@@ -1580,7 +1630,7 @@ le chemin monte à travers des bosquets où errent en
 4 liberté de robustes chèvres; bientôt toute végétation
 ; cesse, et l'on grimpe au milieu des éboulis calcaires
 jusqu'au cône dénudé qui, dès l'antiquité, portait le
-nom d'Athos et que les Grecs avaient l'idée de tailler
+nom d'Athos et que les Grecs avaient eu l'idée de tailler
 en statue d'Alexandre. On découvre du sommet toute
 la presqu'île orientale de Chalcidique, boisée et coupée
 de profondes vallées, jusqu'au canal creusé par Xerxès,
@@ -1615,7 +1665,8 @@ très correct:
 — A Karyès, nous apprend-il, pendant l'hiver, est
 ouverte une école grecque, où l'on enseigne la langue
 grecque et la théologie. Beaucoup de moiïnes grecs la
-fréquentent. C'est que j'ai appris ce que je sais de
+fréquentent. C'est là que j'ai appris ce que je sais de
+grec.
 
 Nous causons des écrivairis russes. Celui qu'il préfère, c'est Pouchkine. Le nom seul de Tolstoï lui est
 comme un épouvantail. Tolstoi l'excommunié, le mauvais patriote. Spontanément, il, lui oppose Pobiedonotseff.
@@ -1631,6 +1682,9 @@ Les sentiers de la côte méridionale sont plus escarpés
 encore que ceux de l'ouest. La montagne tombe presque
 à pic sur la mer. Même, pour aller du couvent de
 Saint-Denis à Simopétra, il est plus sûr de prendre une
+barque.
+
+Saint-Paul, Saint-Denis, Saint-Grégoire, perchés au
 
 sommet de rochers dominant des torrents furieux,
 évoquent le temps où les pirates écumaient cette côte.
@@ -1685,7 +1739,7 @@ mobile facile à retirer pendant l'assaut. Simopétra a
 une légende: lors de la fondation du monastère, l'architecte s'était refusé à construire une bâtisse à une
 pareille hauteur, mais le fondateur, le saint ermite
 Simon, exigea qu'il se mît à l'œuvre. Cemme les
-mages à la naissance du Christ, il avait briller audessus du rocher une nouvelle étoile à l'éclat radieux.
+mages à la naissance du Christ, il avait vu briller audessus du rocher une nouvelle étoile à l'éclat radieux.
 Le jour où il allait être terminé, le couvent entier
 s'écroula d'un coup. Mais le lendemain l'architecte
 stupéfait put le voir debout, miraculeusement redressé
@@ -1695,6 +1749,7 @@ Le moment du départ approche: nous devons repasser à Karyès pour remettre au 
 d'introduction qu'il nous a donnée voici quinze jours.
 Dans la salle du conseil, orageux débat... Un muletier
 a laissé vagabonder son mulet dans une propriété
+monastique.
 
 Le muletier s'humilie, demande pardon, s'agenouille
 à trois reprises devant le président du protaton, lui
@@ -1716,14 +1771,18 @@ _plus vite, lui et sa bête.
 
 ecclésiastique, autrefois, dût être plus douce que la
 
+laïque.
+
 Le kaïmakam a assisté au débat, roulant son chapelet
 d'ambre entre ses doigts, l'air distrait. Tout à coup les
+moines se signent. Quelques-uns tombent à genoux.
 Tous tremblent et deviennent livides. La veilleuse:
 
 allumée devant la Panaghia se met à danser.
 — Quoi? qu'y a-t-il? demandons-nous ahuris.
 — Vous n'avez pas senti? répond le kaïmakam, qui
 reprend péniblement ses esprits. Un tremblement de
+terre.
 Ê Un peu de café, en effet, s'est renversé dans nos
 Au Seraï, nous retrouvons une ancienne connaissance, le-père Anaximène, qui vient d'y accompagnét
 deux hôtes: il nous fait de grandes protestations d'aF mitié. Au diner, il s'amuse à faire raconter à un moine
@@ -1802,7 +1861,7 @@ accompagnés jusqu'au port, s'obstine à demeurer avec
 nous malgré l'approche de la nuit: il ne veut pas
 retourner au couvent avant de nous avoir embarqués
 lui-même. Mais bientôt nous le voyons s'esquiver dans
-un petit skite russe voisin de l'échelle. Il passe sa
+un petit skite russe voisin de l'échelle. Il passe là sa
 nuit à boire et à chanter avec des amis. Quant à nous,
 nous avons conservé un tel souvenir de l'auberge albanaise et de ses hôtes en robe de bure que nous préférons n'y pas remettre les pieds: roulés dans nos manteaux, le ventre creux, nous attendons le bateau toute
 la nuit, couchés sur les pierres de la jetée, parmi les
@@ -1817,13 +1876,14 @@ nous heurtons à... notre ami le médecin fou de Karyès.
 
 Pendant les quinze jours que nous sommes restés à
 
-lAghion Oros, il est allé à Constantinople, et maintenant il à Salonique. Il nous semble devenu plus
+lAghion Oros, il est allé à Constantinople, et maintenant il va à Salonique. Il nous semble devenu plus
 raisonnable depuis qu'il a quitté ce fantastique pays,
 merveilleux et baroque à la fois. Il parle des moines
 avec plus de liberté, moins d'amertume. Il répète sa
-— Ni femmes, ni poules, ni mules! Ah! ah! Ils sont
+phrase favorite : —
+Ni femmes, ni poules, ni mules! Ah! ah! Ils sont
 capables de tout!
 Étendus sur le dos, les yeux presque fermés, nous
 regardons la pointe de l'Athos s'éclairer des rayons du
 soleil levant. C'est à demi endormis que nous entendons notre voisin fou s'écrier, avec son étrange rire:
-— Et tout avec la devise: Tout pour le bon
+— Et tout ça avec la devise: Tout pour le bon

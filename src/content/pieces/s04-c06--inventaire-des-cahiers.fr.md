@@ -5,7 +5,7 @@ lang: fr
 title: Inventaire des Cahiers
 author: charles-peguy
 isAvertissement: false
-wordCount: 14396
+wordCount: 11839
 ---
 _de Courrier.
 paraissant vingt fois par an
@@ -25,22 +25,30 @@ vendons un franc
 Courrier de Paris
 
 Les cahiers possédaient, le 31 août 1902, les valeurs
+marchandes suivantes :
+MATÉRIEL ET FRAIS GÉNÉRAUX
+Deux lampes;
 un bougeoir;
 une table de 1 mètre 26 o mêtre
 une table de 2 mètres 20 o mètre
+quatre tréteaux ;
 une glace;
 une armoire;
 un appareil complet de cyclostyle;
 un cachet;
 un timbre dateur;
+sept timbres en caoutchouc, divers ;
 un pot à colle et quatre pinceaux plats;
 un verre;
 deux paires de ciseaux;
-: une balance et jeu de poids de 1 gramme à 5 kilos;
+quatre corbeilles à papier; :
+une balance et jeu de poids de 1 gramme à 5 kilos;
 six chaises cannées et une en bois;
 un tabouret bois:
 
 Inventaire des cahiers
+boîtes à fiches; !
+registres ;
 un Bottin étranger;
 un petit dictionnaire Larousse;
 un annuaire des communes;
@@ -52,6 +60,7 @@ papier d'emballage, lisse et ondulé;
 8 mètres 88 de planche à o mètre 63 de largeur;
 balai (un tiers, en commun avec Pages libres pour un
 tiers, Jean-Pierre et Œuvre du Livre pour tous pour un
+tiers);
 échelle double (un tiers, même répartition);
 une toilette de libraire
 une brosse à habits;
@@ -70,17 +79,22 @@ pour mémoire
 
 antérieures à la fondation des cahiers
 
+MARCEL ET PIERRE BAUDOUIN. — Jeanne d'Arc,
+
 drame en trois pièces: Domremy, les batailles, Rouen,
+fini d'écrire à Paris en juin 1897, fini d'imprimer en
 décembre 1897, un volume grand octavo de 752 pages,
 
 Pierre Baupoux. — Marcel, premier dialogue de la
 cité harmonieuse, un volume grand octavo, 228 pages,
+fini d'écrire à Paris en avril 1898, fini d'imprimer en
 juin 1898, éditions de Georges Bellais,
 
 un beau volume in-12, carré, de 116 pages, avec une
 lithographie de HENRY DE Groux, dédié à Lucile de
-Châteaubriand, qui mourut d'avoir aimé son frère, épisodes l'Échafaudage, la Merveille, sur les routes, la
+Châteaubriand, qui mourut d'avoir aimé son frère, épisodes l'Échafaudage, la Merveille, sur les routes, la lu
 Détresse; éditions de Georges Bellais, Paris, hiver 1898,
+fini d'imprimer en août 1898,
 
 de 96 pages; épigraphe: Qui perd les yeux perd la
 beauté de l'Univers et reste semblable à un homme qui
@@ -121,10 +135,14 @@ homo homini lupus, la scène à Mayence en
 éditions de Georges Bellais, un beau volume grand
 octavo, carré, de 128 pages, avec une lithographie
 de HENRY DE GRoUx, fini d'écrire à Paris fin mars 1898,
+fini d'imprimer en octobre 1898,
+
+JEAN JAURÈS. — Action Socialiste, première série,
 
 un fort volume in-18, carré, de 560 pages, éditions de
 
 Le Socialisme et l'Enseignement:
+Écoles municipales populaires :
 
 Aux instituteurs et institutrices;
 
@@ -157,12 +175,16 @@ L'Instruction morale à l'école;
 La Laïcité de l'Enseignement;
 
 Les libertés du personnel enseignant. — Znterpellation
+Thierry Cases;
 
 Inventaire des cahiers
 L'Enseignement laïque et l'enseignement clérical;
 La crise de l'Université;
 Le Socialisme et les Peuples:
-La Loi militaire égale pour tous;
+La
+Les Alliances européennes ;
+Les Écoles militaires;
+Loi militaire égale pour tous;
 En revenant du régiment;
 Paix et revanche;
 La Démocratie française en Europe;
@@ -173,14 +195,20 @@ La France et le Socialisme;
 Armée et diplomatie;
 Les marins russes à Paris;
 Aux pays annexés
+L'armée démocratique;
+Les compétitions coloniales ;
+Le tsar à Paris:
+Les massacres d'Arménie ;
 La guerre de l'Indépendance crétoise;
 L'alliance russe et la réaction;
 La guerre hispano-américaine;
 Fashoda, l'Angleterre et la paix;
+L'action internationale;
 
 Premier cahier, du 5 janvier 1900, un cahier de
 
 Lettre du Provincial;
+A. cembre 1899 :
 
 Le « Triomphe de la République
 
@@ -210,6 +238,7 @@ française, à l'Écho de Paris: une réponse de GéraultRichard à M. Henri Vau
 du dimanche 24 décembre; chez Liebknecht, troisième
 interview, dans l'Écho de Paris du dimanche 24 décembre, le général Mercier sénateur, — en France et
 en Allemagne, la situation en Allemagne, — Liebknecht
+à Paris: — commentaires ;
 Avant la première quinzaine: chronique financière
 de l'Aurore; départ de M. Clemenceau; l'affaire Zola,
 lettres de Zola au général de Gallifet et à M. WaldeckRousseau, la réponse de M. Waldeck-Rousseau; la
@@ -221,6 +250,10 @@ cahier marqué un franc cinquante; en dehors des
 collections complètes il n'en reste que
 
 Deuxième cahier, du 20 Janvier 1900, un cahier de
+
+Du second Provincial ;
+
+Réponse provisoire;
 
 La préparation du congrès socialiste national: un
 article de Jaurès dans Petite République du samedi
@@ -308,6 +341,7 @@ citoyen Guesde, adressée mon cher Guesde; dans La
 même Petite République, les démissions: une lettre de
 E. Degay, datée Paris, 17 juillet 1899, adressée mon
 cher Landrin, portant démission de membre du Parti
+socialiste révolutionnaire, à transmettre au Comité
 révolutionnaire central; une lettre de Louis Parassols,
 conseiller municipal de Sainte-Florine, adressée mon
 cher Landrin, portant démission de membre de la commission administrative du Parti socialiste révolutionnaire, à transmettre au comité révolutionnaire central;
@@ -403,6 +437,7 @@ République du samedi 12 août, une communication du
 Comité d'entente socialiste, portant lecture des propositions faites par le Parti Ouvrier Socialiste Révolutionnaire; dans la Petite République du lundi 21 août, une
 note du Comité d'entente socialiste; dans la Petite
 République du mardi 22 août, du Parti Ouvrier Socialiste Révolutionnaire, Secrétariat Général, un manifeste
+aux travailleurs ;
 
 Travail des enfants, suite de la discussion, à la
 Chambre, de la proposition de loi, adoptée par le Sénat,
@@ -412,6 +447,7 @@ Inventaire des cahiers
 le travail des enfants, des filles mineures et des femmes
 dans les établissements industriels; fin de la séance du
 officiel; amendement Lemire; le texte; amendement des
+amendement Walter ; amendement Dejeante;
 amendement Cadenat; amendement Colliard; amendement Dron; amendement Walter; sur l'article premier; sur l'article deux; sur l'ensemble; détail des
 scrutins pour les députés socialistes;
 
@@ -451,6 +487,7 @@ datée de Berlin, 16 septembre 1899, adressée chers
 camarades; Gans la Petite République du jeudi 21 septembre, notice, réponse de Émile Vandervelde, datée de
 dans la Petite République du vendredi 22 septembre,
 notice, réponse de George Plekhanov, datée de Genève,
+septembre 1899, adressée chers citoyens ; notice,
 réponse de Pablo Iglesias, datée de Madrid, 7 septembre 1899, adressée honorables citoyens GéraultRichard et Jaurès; notice, réponse de Andrea Costa,
 datée de Prison de Imola (Italie), septembre 99, adressée mes chers amis; dans la Petite République du lundi
 25 septembre, notice, réponse de Ænrico Ferri: dans
@@ -498,6 +535,7 @@ la même Petite République un article de Jaurès,
 La Consultation internationale ouverte à la Petite
 République sur l'Affaire Dreyfus et le cas Millerand,
 suite: dans la Petite République du dimanche 22 octobre, notice, réponse de Tom Mann, datée de Londres,
+septembre 1899, adressée chers camarades ; notice,
 réponse de Xeir Hardie, datée de Glasgow (Écosse),
 septembre 1899, adressée camarades; dans la Petite
 République du samedi 28 octobre, notice, réponse de
@@ -518,6 +556,7 @@ Paul Singer, adressée chers camarades: dans la
 Petite République du dimanche 31 décembre, notice,
 réponse de Belfort Bax, adressée chers camarades;
 notice, réponse de Ludwig Meyer, adressée chers
+citoyens ;
 
 Inventaire des cahiers
 
@@ -534,10 +573,12 @@ République du dimanche 15 octobre publiait du Comité
 d'entente la circulaire préparatoire au Congrès général
 des Organisations Socialistes Françaises; dans
 Petite République du dimanche 22 octobre, une note du
+Comité d'entente socialiste, congrès général socialiste ;
 dans la Petite République du vendredi 17 novembre,
 une note de Jaurès, avant le congrès, introduisant une
 communication de l'Agglomération bordelaise du Parti
 ouvrier français sur le Congrès général des Organisations socialistes françaises; {enue du congrès, un
+complément au compte rendu sténographique officiel ;
 dans la Petite République datée du jeudi 7 décembre,
 une note de Jaurès après son article; une protestation
 de députés et de membres du Parti ouvrier français;
@@ -550,9 +591,12 @@ complètes, il n'en reste que
 
 Huitième cahier, du 20 avril 1900, un cahier de
 72 pages, bon à tirer du mardi 24 avril et du samedi
+mai :
 
 Première annonce, groupe des Étudiants collectivistes
 de Paris;
+le groupe d'Étudiants Collectivistes de Paris; distinctions;
+commentaires ;
 
 Deuxième annonce, conférence de Jean Jaurès sur
 l'Art; l'Unité de l'Art, allocution prononcée par
@@ -566,6 +610,7 @@ suite: dans le Socialiste daté dimanche 20-27 août 1899,
 une lettre de Liebknecht adressée mes chers amis:
 notice inédite, réponse inédite du docteur Charles
 réponse inédite du docteur Boris Kritchewski, adressée
+chers citoyens;
 
 Jérôme et Jean Tharaud, la lumière, deuxième
 partie, le magicien;
@@ -579,6 +624,8 @@ Neuvième cahier, du 5 mai 1900, un cahier de
 Entre deux trains;
 
 Inventaire des cahiers
+
+Rectifications ;
 
 Le Socialisme et les intellectuels, conférence donnée
 par le citoyen Paul Lafargue à l'Hôtel des Sociétés
@@ -618,6 +665,8 @@ reproduisant une précédente rectification de Guesde au
 Temps; un article du Temps, vendredi 13 avril 1900,
 Nouvelles du Jour, enregistrant, reproduisant et commentant la rectification de Guesde;
 
+Annonce;
+
 Socialisme et collectivisme, conférence donnée par le
 citoyen Emile Vandervelde, député de Charleroi, professeur à l'Université Nouvelle de Bruxelles, sous la
 présidence du citoyen Albert Poulain, député des Ar-;
@@ -629,6 +678,8 @@ complètes, il n'en reste que
 
 Onsième cahier de la première série, un cahier de
 90 pages, bon à tirer du mardi 3 et du mercredi 4 juillet 1900:
+
+Réponse brève à Jaurès; à
 
 Le Socialisme et les Intellectuels, documents: dans
 
@@ -653,12 +704,14 @@ Comparaison: un article du Parti ouvrier, numéro du
 3 juin 1900, nouvel effort; et un article du Socialiste,
 numéro du 3 juin, l'affaire Dreyfus, le nouveau spectre
 rouge: dans la Petite République du dimanche 10 un
+article, Basile;
 
 La Consultation internationale ouverte à La Petite
 République sur l'affaire Dreyfus et le cas Millerand,
 fin: notice inédite, réponse inédite de Rosa Luxemburg; dans la Petite République du jeudi 3 août 1899,
 larticle de Jaurès auquel Rosa Luxemburg se réfère
 dans sa réponse à la consultation internationale,
+méthode socialiste ;
 
 cahier marqué un franc; en dehors des collections
 complètes, il n'en reste aucun exemplaire;
@@ -672,12 +725,16 @@ complètes, il n'en reste que
 Premier cahier de la deuxième série, un cahier de
 56 pages, bon à tirer du jeudi 29 novembre 1900:
 
+Ajournement ;
+
+Nouvelles communications ;
+
 Nos annonces; nos comptes rendus;
 
 École des Hautes Études Sociales, école de morale,
 école sociale, école de journalisme, 1900-1901, 16, rue
 de la Sorbonne, à Paris; programme pour l'année 19001901; extraits des statuts, diplôme de l'écoledes Hautes
-études sociales; discours par M. Boutroux, président
+études sociales; discours lu par M. Boutroux, président
 du Conseil de direction, épreuves relues sur le texte
 écrit de M. Boutroux, allocution prononcée par M. Duclaux, directeur de l'École, compte rendu sténographique, M. Duclaux n'a pas revu la sténographie, — le
 lundi 12 novembre 1900, pour l'inauguration des locaux
@@ -698,6 +755,14 @@ complètes, il n'en reste que
 76 pages, bon à tirer du vendredi 21 décembre 1900:
 
 Pour ma maison;
+
+Administration;
+
+Pages libres;
+
+Rectifications ;
+
+Matinée-conférence, Parti Socialiste, Comité général,
 
 dimanche 22 juillet 1900, à deux heures, au Théâtre de
 la République, — organisée avec le concours de la
@@ -723,6 +788,8 @@ complètes, il n'en reste que
 Cinquième cahier de la deuxième série, un cahier de
 80 pages, bon à tirer du lundi 28 janvier 1901:
 
+où il y a des renseignements et des avis de l'administration ;
+
 Pour moi;
 
 Contribution aux Preuves: dans la Petite République
@@ -744,16 +811,21 @@ Sixième cahier de la deuxième série, un cahier de
 
 Danton, trois actes de RomaAIN RoLLAND, datés de
 
+Paris, novembre 1898, donnés au Nouveau-Théâtre,
+
 le 29 décembre 1900, par le Cercle des Escholiers, et le
 30 décembre 1900, par le Théâtre Civique; la même
 pièce épuisée dans les éditions de la revue d'Art
 dramatique; aux cahiers fini d'imprimer le samedi
+février 1901 ;
 
 cahier marqué trois francs; en dehors des collections
 complètes, il en reste
 
 Septième cahier de la deuxième série, un cahier de
 72 pages, bon à tirer du samedi 2 mars 1901;
+
+Casse-cou;
 
 Librairie des cahiers;
 
@@ -770,6 +842,8 @@ complètes, il n'en reste aucun exemplaire;
 Huitième cahier de la deuxième série, un cahier de
 108 pages, bon à tirer du jeudi 28 février, fini d'imprimer du samedi 2 mars 1901:
 
+— Bacchus, drame en trois actes;
+
 Inventaire des cahiers
 
 cahier marqué deux francs; en dehors des collections
@@ -778,11 +852,15 @@ complètes, il n'en reste que
 Neuvième cahier de la deuxième série, un cahier de
 72 pages, bon à tirer du mardi 19 mars 1901:
 
+Procès-verbaux ;
+
 Intellectuels et socialisme: une contribution de
 M. Paul Mantoux, datée de Paris, ce premier février
 1901; une contribution de M. Charles Guieysse;
 
 Librairie des cahiers;
+
+André Bourgeois, quatre jours à Montceau:
 
 cahier marqué un franc: en dehors des collections
 complètes, il n'en reste que
@@ -791,6 +869,10 @@ du même, sans couverture,
 
 Dixième cahier de la deuxième série, un cahier de
 72 pages, bon à tirer du jeudi 4 avril 1901:
+
+Cahier d'annonces : :
+
+Procès-verbaux ;
 
 Pour les étudiants russes; appel aux étudiants français; meeting salle d'Arras, 3, rue d'Arras, le mercredi
 27 mars 1901 à huit heures et demie du soir, vote d'une
@@ -802,11 +884,19 @@ des universités russes;
 Aulard, Histoire politique de la Révolution française,
 République, 1789-1804, extraits de l'avertissement;
 
+Nos annonces ;
+
 Les Journaux pour tous;
+
+La Propagande socialiste;
 
 Société des Visiteurs;
 
+La Revue d'Art dramatique ;
+
 Société nouvelle de librairie et d'édition:
+
+École socialiste ;
 
 cahier marqué un franc, en dehors des collections
 complètes, il n'en reste que
@@ -823,6 +913,7 @@ Librairie des cahiers;
 Collège libre des Sciences sociales, fondé en 1895,
 sixième année: 1900-1901, rue Danton, à Paris (entrée:
 28, rue Serpente); programme des cours; certificat
+d'études sociales; statuts;
 
 cahier marqué un franc; en dehors des collections
 complètes, il n'en reste que
@@ -844,15 +935,19 @@ collections complètes, il n'en reste que
 Treizième cahier de la deuxième série, un cahier de
 72 pages, bon à tirer du samedi 22 juin 1901:
 
+un franc
+
 Librairie des cahiers;
 
 Compte rendu de mandat;
 
-Georges Sorel, quelques mots sur Proudhon; réfé-
+Jean Coste;
+
+Georges Sorel, quelques mots sur Proudhon; références ;
 
 Ludovic Marchand, Jean Grave et Urbain Gohier,
 dossier, daté de Paris, avril 19017; nous avons reçu
-de Jean Grave une réponse amicale à cet article, réponse que jusqu'ici nous n'avons pas lieu d'insérer;
+de Jean Grave une réponse amicale à cet article, réponse que jusqu'ici nous n'avons pas eu lieu d'insérer;
 
 Le Palais du Peuple, dossier: un article de M. Gabriel Séailles dans la Coopération des idées du samedi
 7 juillet 1900, le Palais du Peuple; une afliche de
@@ -872,7 +967,7 @@ la Coopération des idées du samedi 15 juin 1901,
 transformation de la Coopération des idées, signée
 Georges Deherme; nous avons reçu de M. Georges
 Deherme, en réponse, et en augment, à ce dossier, une
-lettre amicale, que nous n'avons pas encore l'occasion de publier;
+lettre amicale, que nous n'avons pas encore eu l'occasion de publier;
 
 cahier marqué un franc; en dehors des collections
 
@@ -889,7 +984,9 @@ décalquée mentionnée dans cette missive; du même
 Inventaire des cahiers
 auteur, dans Le Petit Sou du samedi 29 juin, une lettre
 ouverte au citoyen Jean Jaurès, adressée très honoré
-citoyen Jaurès: dans les journaux du lundi premier
+citoyen Jaurès:
+membre du Parti Ouvrier Démocrate-Socialiste de Russie;
+dans les journaux du lundi premier
 juillet, une protestation des réfugiés russes résidant à
 Paris, réunis le 30 juin;
 
@@ -898,11 +995,15 @@ Librairie des cahiers;
 Léon Deshairs, Boecklin chez les Français:
 
 Louise Lévi, Congrès de Lyon, 26-28 mai 1901,
+compte rendu analytique non officiel:
+
+Bibliothèque ouvrière socialiste ; ;
 
 Société pour l'enseignement supérieur populaire et
 l'éducation mutuelle, Société des Universités Populaires,
 statuts: but et composition de l'Association, administration, comité de propagande, ressources annuelles et
 fonds de réserve, assemblées générales, démission et
+radiation, dissolution ;
 
 Lionel Landry, courrier de Chine, un courrier daté
 de Tien-Tsin, 25 février 19017; et un courrier daté de
@@ -916,6 +1017,7 @@ Quinsième cahier de la deuxième série, un cahier de
 72 pages, bon à tirer du mardi 23 juillet 1901:
 
 Mémoires et dossiers pour les libertés du personnel
+enseignant en France :
 
 Préface du gérant;:
 
@@ -960,16 +1062,21 @@ complètes, il en reste
 43 exemplaires, à un franc, 28 francs
 
 Seizsième cahier de la deuxième série, un cahier de
-208 pages, bon à tirer du mardi 13 août 1901:
+IV 208 pages, bon à tirer du mardi 13 août 1901:
 
 Compte rendu sténographique non ofliciel de la version française du cinquième congrès socialiste international tenu à Paris du 23 au 27 septembre 1900;
 
 ; On à ici le texte même du cinquième congrès socialiste international, tenu à Paris en septembre 1900.
 MM. Corcos frères, sténographes habituels du Parti
 socialiste français, en avaient établi par nos soins la
+sténographie.
 
 Nous avons publié cette sténographie comme les sténographes nous l'ont fournie. M. Hubert Lagardelle a
-revu le texte. M. Sorel a bien voulu revoir les épreuves
+revu le
+
+une
+
+texte. M. Sorel a bien voulu revoir les épreuves
 et annoter. Mais ils ne se sont proposé que de rester
 fidèles à la sténographie, que nous avons voulu éditer
 en véritables historiens. Pour la même raison nous
@@ -1005,13 +1112,17 @@ cahiers de la deuxième série,
 Premier cahier de la troisième série, un cahier de
 72 pages, bon à tirer du mardi premier octobre 1901:
 Compte rendu de congrès;
+Bilan ;
 Attentats dans l'Yonne, suite:
 l'affaire du Pioupiou de l'Yonne,
+suite ;
 une mauvaise affaire pour les
+socialistes ministériels;
 où l'administration universitaire,
 ayant cru lever un lièvre, leva un sanglier; inclus un
 article de Sans-Patrie dans Le Travailleur socialiste, les
 droits politiques des fonctionnaires;
+Cahiers nivernais ;
 cahier marqué o frane 60; en dehors des collections
 complètes, il en reste
 654 exemplaires, à un franc, 392 francs
@@ -1023,11 +1134,13 @@ et le mouvement ouvrier:
 
 L'Université populaire institution ouvrière; la lutte
 de classe pour la liberté; l'Église et les U. P.; l'U.
+force ouvrière ;
 
 Les intellectuels dans les U. P.; l'enseignement;
 l'éducation artistique;
 
 rieure; lecercle et l'U. P.;
+rieure; le cercle et
 
 L'avenir des U. P.;
 
@@ -1062,15 +1175,23 @@ Inventaire des cahiers
 Quatrième cahier de la troisième série, un cahier de
 Gvi 276 pages, fini d'imprimer du jeudi 5 décembre
 
+JEAN JAURÈS. — Études Socialistes :
+
 Introduction, question de méthode, datée de Paris,
+
+novembre; :
 
 Préface, république et socialisme, datée du 13 octobre 1901;
 
 Études socialistes, le mouvement rural: lentes
+ébauches ;
+
+Revision nécessaire ;
 
 Évolution révolutionnaire: en cinquante ans; majorités révolutionnaires; paroles de Liebknecht; Liebknecht et la tactique; « élargir, non resserrer le
 socialisme et les privilégiés; les raisons de majorité;
 grève générale et révolution;
+Le but;
 
 Le socialisme et la vie;
 
@@ -1088,25 +1209,29 @@ des collections complètes, il en restait, au 31 août 1902,
 
 JEAN JAURÈS. — Études Socialistes, édition Ollendorff, un volume de LxXxvI 276 pages;
 
-L''avertissement que l'on a lire dans le quatrième
+L''avertissement que l'on a pu lire dans le quatrième
 cahier de la troisième série n'a pas été réimprimé dans
-l'édition Ollendorf; -
+l'édition Ollendorf;
+
+volume marqué trois francs cinquante ; -
 
 Cinquième cahier de la troisième série, un cahier de
 72 pages, bon à tirer du jeudi 19 décembre 1901:
 
 GEORGES DELAHACHE. — Juifs; introduction du
+gérant ;
 
 dans le même cahier, l'affaire Hervé, plusieurs articles de Hervé: à bas la guerre; nos intérêts en
 Chine; au conseil général de l'Yonne; à quoi servent
 les armées permanentes; deux cas de refus de service
+militaire en Hollande;
 
 cahier marqué un franc; en dehors des collections
 complètes, il en reste
 
 449 exemplaires, à un franc, 269 francs
 
-Nous avons par les soins de Léon Deshairs une
+Nous avons eu par les soins de Léon Deshairs une
 photographie de Tolstoi et Gorki se promenant en-
 
 Inventaire des cahiers
@@ -1127,6 +1252,8 @@ l'ouvrier Jean Allemane;
 
 dans le même cahier, introduction du gérant;
 
+Racine ;
+
 Une lettre de Maurice Bouchor;
 
 L'affaire Téry; une lettre à M. Gustave Téry, datée
@@ -1134,6 +1261,7 @@ L'affaire Téry; une lettre à M. Gustave Téry, datée
 Cahiers de la Quinzaine, 16, rue de la Sorbonne, au
 
 second, dimanche 24 mars 1901, adressée mon cher
+camarade :
 
 cahier marqué un franc; en dehors des collections
 complètes, il en reste
@@ -1146,6 +1274,7 @@ M. Gustave Téry, polémiques et dossiers; une
 réponse de Gustave Téry; réponses particulières à
 M. Gustave Téry; une lettre de M. Gallouédec, datée
 mercredi soir, 8 janvier 1902, adressée mon cher
+Pégur ;
 
 Gustave Hervé, l'Anniversaire de Wagram, article
 incriminé, publié dans le Travailleur Socialiste de
@@ -1153,8 +1282,13 @@ l'Yonne, numéro du samedi 20 juillet 1901; à nos amis de
 l'Yonne, article publié dans le même journal, numéro
 du samedi 14 décembre 1901;
 
+Bilan bref;
+
 Félicien Challaye, Courrier d'Indo-Chine; un courrier
 daté de novembre 1901; un deuxième courrier daté de
+novembre 1901 ;
+
+La Grève ;
 
 cahier marqué un franc; en dehors des collections
 complètes, il n'en reste aucun exemplaire;
@@ -1164,8 +1298,10 @@ Huitième cahier de la troisième série, un cahier de
 
 BERNARD-LAZARE. — L'oppression des Juifs dans
 l'Europe orientale, — les Juifs en Roumanie, daté
+Janvier-février 1902 ;
 
 dans le même cahier, Georges Sorel et Charles Péguy,
+Jean Coste;
 
 cahier marqué deux francs; en dehors des collections
 complètes, il en reste
@@ -1184,11 +1320,16 @@ complètes, il en reste
 1.390 exemplaires, à un franc, 834 francs
 Dixième cahier. de la troisième série, un cahier de
 48 pages, bon à tirer du jeudi 27 février 1902:
+un franc
 les Universités Populaires, 1900-1901, I. — Paris
 et banlieue;
+Gabriel Séailles, introduction :
+Notices :
 La Fraternelle, troisième arrondissement, datée
-les secrétaires: et approuvé en séance du comité
+les secrétaires: lu et approuvé en séance du comité
 d'administration, le 20 avril 1901;
+Voltaire, onzième arrondissement, avril 1901;
+Diderot, douzième arrondissement, mai 1901;
 Le Contrat Social, Université Populaire des quartiers
 48,
 
@@ -1197,12 +1338,16 @@ Le Contrat Social, Université Populaire des quartiers
 L'Éducation sociale de Montmartre, dix-huitième
 
 La Maison commune, dix-neuvième arrondissement,
+1901, signée madame
 
 Fondation Universitaire de Belleville, dix-neuvième
+arrondissement, signée A.
 
 La Semaille, vingtième arrondissement, avril 1901
 
 L'Émancipation de Vincennes, Vincennes, mai 1901;
+
+Germinal, Nanterre, mai 1901 ;
 
 L'Idée, Puteaux, mai 1901;
 
@@ -1232,11 +1377,14 @@ dédiée au peuple de Paris; en épigraphe: Pour qu'une
 
 Inventaire des cahiers
 nation soit libre, il suffit qu'elle le veuille, La Fayette,
+juillet 1789; fini d'écrire à Paris en juin 1901;
 cahier marqué trois francs cinquante; en dehors des
 collections complètes, il en reste
 
 Douzième cahier de la troisième série, un cahier de
 72 pages, bon à tirer du samedi 5 avril 1902:
+
+Monographies. — Personnalités ;
 
 cahier marqué un franc; en dehors des collections
 complètes, il en reste
@@ -1249,6 +1397,7 @@ du mardi 15 avril 1902;
 
 JÉROME ET JEAN THARAUD. — Dingley, l'illustre écrivain; dédié à la mémoire de Mr. Cecil Rhodes, mort
 avant la consommation de son injustice; fini d'écrire à
+Paris en mars 1902 ;
 
 cahier marqué un franc; en dehors des collections
 complètes, il en reste
@@ -1261,8 +1410,11 @@ de 72 pages, bon à tirer du mardi 22 avril 1902:;
 Une citation; du Mouvement Socialiste, numéro
 
 du samedi 15 février 1902, sous la signature de
+Vliegen, Amsterdam, premier février 1902,
 Etranger, Hollande, le Ministère et le militarisme;
 commentaires; citations de Jaurès, Action Socialiste;
+
+GEORGES SorEL, Socialismes nationaux ;
 
 Félicien Challaye, Russie vue de Vladivostock,
 journal d'un expulsé, daté vendredi 21 juin 1907,
@@ -1280,7 +1432,13 @@ La liberté par l'étude. discours prononcé par Anatole
 France à l'inauguration de l'Emancipation, université
 populaire du quinzième arrondissement, texte reproduit d'après les journaux du jeudi 23 novembre 1899;
 
+Histoire contemporaine :
+
 La loi est morte, mais le juge est vivant;
+
+Vol domestique;
+
+Les juges intègres ;
 
 Pensées de Riquet;
 
@@ -1293,6 +1451,25 @@ arrondissement), à l'assemblée générale extraordinaire, du 20 ayril 1902, de
 
 Ligue française pour la défense
 des Droits de l'Homme et du Citoyen;
+Citoyens,
+
+Il y a un petit conte de nourrice qu'on retrouve chez :
+
+tous les peuples. C'est celui du lutteur merveilleux. Dans
+une version lorraine, je crois, de ce conte, le lutteur, lorsqu'il est vaincu sous sa forme naturelle, se métamorphose
+en dragon ; puis, terrassé sous cette nouvelle forme, il se
+change en canard. /Rires) Je me suis rappelé le lutteur
+merveilleux en lisant les programmes affichés sur les murs
+par les nationalistes. /Rires et applaudissements) Nous les
+avions vus, dans les rues et les boulevards, ces nationa-
+
+listes, vomir des flammes par les yeux, la gueule et les
+et leurs griffes horribles. Pourtant ils furent vaincus, et
+voici qu'ils renaissent, pour une autre lutte, avec des
+plumes lisses, un air de familiarité, une voix domestique et
+paisible. /Rires prolongés) Quelle merveilleuse transformation !
+
+Sous leur première figure, il vous en souvient, citoyens,
 
 résolution votée à la même assemblée générale;
 
@@ -1304,11 +1481,14 @@ complètes, il en reste.
 Du même, second tirage, deuxième édition, bon à
 tirer du mardi 13 mai, fini d'imprimer du jeudi
 15 mai 1902; en dehors des collections complètes, il
+en reste
 
 1.890 exemplaires, à un franc, 1.134 francs
 
 Seisième cahier de la troisième série, un cahier de
 72 pages, bon à tirer du samedi 24 mai 1902:
+
+Les élections ;
 
 Emprunt des cahiers;
 
@@ -1341,6 +1521,8 @@ complètes, il en reste
 Dix-huitième cahier de la troisième série, un cahier
 de 72 pages, bon à tirer du mardi 10 juin 1902:
 
+Personnalités. — Monographies :
+
 l'Aurore; Consultation électorale, article de M. Vaughan dans l'Aurore du vendredi 11 avril 1902; dans
 l'Aurore du dimanche 13 avril, du même un article,
 intitulé le départ d'Urbain Gohier, où inclus une lettre
@@ -1353,12 +1535,14 @@ la Raison datée du dimanche 20 avril, sous la rubrique les actes; une réponse 
 
 Inventaire des cahiers
 article intitulé larmes d'assassins; post-scriptum de cet
+article ;
 
 Ligue française pour la défense des Droits de l'Homme
 et du Citoyen, rue Jacob, 1, Paris, sixième arrondissement, manifeste; le comité central;
 
 Élection Beauregard, dossier préparé par M. Émile
 Terquem: Paul Beauregard, à ses électeurs, mes chers
+concitoyens, signé Paul Beauregard, député sortant,
 texte emprunté à l'Union du seizième arrondissement,
 journal politique et littéraire, cinquième année, numéro
 27, du dimanche 20 avril 1902; une lettre ouverte à
@@ -1376,6 +1560,7 @@ Du Mouvement Socialiste; une lettre de M. André
 Morizet, datée du Mouvement Socialiste, revue hebdomadaire internationale, 10, rue Monsieur-le-Prince,
 Paris sixième, rédaction, Paris, le 30 avril 1902,
 adressée mon cher et intègre Péguy, signée ton bien
+cordial, André Morizet ;
 
 Au Mouvement Socialiste; citation de M. André
 Morizet; numéro 73, du samedi 4 janvier 1902; numéro
@@ -1383,9 +1568,11 @@ Morizet; numéro 73, du samedi 4 janvier 1902; numéro
 8 février 1902; numéro 80, du samedi 22 février 1902;
 numéro 81, du samedi premier mars 1902; numéro
 du samedi 29 mars 1902; numéro 87, du samedi
+Socialiste de France, Unité Socialiste Révolutionnaire,
 lettre du même, parvenue le 31 mai, même en-tête que
 la première, intitulée fiche rectificative à joindre au
 dossier du Mouvement Socialiste (lettre de l'inculpé
+Morizet) ; commentaires ;
 
 René Salomé, courrier de Belgique: grève dite génélundi 14, mardi 15, du mercredi 16 au vendredi
 envoi du 3 juin;
@@ -1400,6 +1587,9 @@ Dix-neuvième cahier de la troisième série, un cahier de
 du jeudi 26 juin 1902:
 
 PIERRE QuizLARD. — Pour l'Arménie, mémoire et
+dossier :
+
+Introduction ;
 
 Interdiction de circuler; perception des impôts; police
 
@@ -1418,6 +1608,8 @@ ou par les Russes; au reste les Arméniens se laissent
 ces arguments; où inclus expédition de Khannazor, coup
 de main d'Antranik, pendaison d'Andrinople;
 
+Documents annexes :
+
 Mémorandum du 11 mai 1895; réduction éventuelle
 du nombre des vilayets; nomination des valis, garanties;
 amnistie; rentrée des émigrés; règlement des procès;
@@ -1428,6 +1620,8 @@ de la Turquie d'Asie;
 
 Projet de réformes administratives à introduire dans
 les provinces arméniennes, vilayets actuels d'Erzeroum,
+mutessarifs ; kaïmakams; cercles communaux (nahiés);
+police ; gendarmerie ; prisons ; comité d'enquête
 
 minaire; contrôle des Kurdes; cavalerie hamidié; question des titres de propriété; la perception des dîmes;
 
@@ -1451,6 +1645,7 @@ numéro; note des ambassades, Blue Book, pièce
 
 Affaire de la banque ottomane,mercredi 14/26 août 1896;
 récit d'un témoin, signé Manasküitch; lettre circulaire du
+comité droschakiste aux ambassadeurs européens, datée
 Constantinople, le août 1896, adressée Excellences,
 signée le peuple arménien; manifeste du comité droschakiste (le Comité Central de Constantinople de la
 Fédération des Révolutionnaires Arméniens dite « Dachnaktzoutioun Blue Book, Turkey, numéro 1, 1897,
@@ -1459,8 +1654,10 @@ pièce annexe numéro 1 (lettre circulaire) et pièce
 Inventaire des cahiers
 
 des droschakistes enfermés dans la Banque, le comité
+révolutionnaire arménien au chargé d'affaires français,
 (les représentants du Comité Central de Constantinople
 de la Fédération Révolutionnaire Arménienne dite
+« Dachnaktzoutioun »), cinq signatures arméniennes,
 Blue Book, Turkey, numéro 1, 1897, pièce annexe numéro 3 au numéro manifeste de Tigrane Yergate,
 copie conforme à l'original du manifeste de Tigrane
 Yergate, transmis à monsieur Paul Cambon, ambassadeur de France, et à tous les ambassadeurs accrédités
@@ -1491,9 +1688,16 @@ complètes, il en reste
 Vingtième cahier de la troisième série, un cahier de
 156 pages, bon à tirer du mardi 22 juillet 1902:
 
-dant l'hiver 1900-1901 l'œuvre commencée l'année pré-
+Départements :
+
+Charles Guieysse, annonce, préface ;
+
+Notices :
+
+dant l'hiver 1900-1901 l'œuvre commencée l'année précédente ;
 
 Angers, 3 septembre 1901, Mercier, fondée du mois
+de mai 1901 ;
 
 Angoulême, 7 avril 1901, Jules Delvaille, président du
 comité de l'U. P., professeur de philosophie au lycée,
@@ -1507,6 +1711,7 @@ Beauvais, le Cercle laïque d'éducation morale de
 Beauvais était dans sa troisième année d'existence;
 
 Besançon, fondée au début de l'année 1900, Georges
+sieur, Martin, inspecteur d'académie ;
 
 Bourges, l'Éducation mutuelle, avait été fondée l'été
 
@@ -1514,18 +1719,26 @@ Brest, assemblée constitutive le premier décembre 1900,
 prit plus tard le nom de Solidarité, René Litalien,
 secrétaire de l'U.
 
+Calais, en germe depuis novembre 1899, a pris forme
+
 au mois de février dernier, le président Ledoux, le secrédernier, a inauguré ses conférences le 19 novembre sui-
 
 Épernay, l'Émancipation intellectuelle, C. Lœvwenguth,
 secrétaire général de l'U. P. d'Épernay (Marne);
 
 Firminy, 19 avril 1901, fondée au mois de novembre,
+Laporte, bibliothécaire ;
 
 Le Cateau, réunion en décembre dernier, cours ouverts
 
-Le Mans, inaugurée le 31 octobre 1900;
+Le
+
+janvier ;
+Mans, inaugurée le 31 octobre 1900;
 
 Lisieux, fondée le 20 novembre 1900;
+
+Lorient ;
 
 Lyon, Société de l'U. P. L., créée en décembre 1899,
 sous le nom de Société lyonnaise d'instruction et d'éduGo
@@ -1558,11 +1771,16 @@ conférence le 5 avril 1900, le secrétaire F. Millot;
 Saintes, 16 avril 1907, constituée, ne fonctionnera pas
 avant un mois, A. du Bouays;
 
+Saint-Quentin, a Mutualité intellectuelle ;
+
 Tarbes, 9 septembre 1901, née vers la fin de 1900,
 E. Récéjac, professeur de philosophie au lycée;
 
+comité formé, première conférence quelques jours
+
 Inventaire des cahiers
-après, l'Aurore, au début de 1901 l'Union, l'Émancipation sociale se forme au Mourillon, Le président
+après, l'Aurore, au début de 1901 l'Union, l'Émancipation sociale se forme au Mourillon, vu Le président
+mécanicien ;
 
 Tours, comité d'initiative au mois de juin 1809,
 l'Union populaire;
@@ -1572,6 +1790,9 @@ deux mois; compte ouvrir son local au mois d'octobre,
 le vice-secrétaire Maurice Gerson;
 
 Tulle, 8 avril 1901, les Veillées populaires, fondées en
+septembre dernier, Louis André, professeur au lycée,
+
+avril 1901, Société d'Éducation populaire
 
 Vannes, 12 mars 1901, monsieur et cher collègue,concours assurés dans le courant de l'année 1900, intention
 annoncée le 29 juillet dernier, conférences commencées
@@ -1582,11 +1803,15 @@ Vitry-le-François, l'Union fraternelle, régulièrement
 organisée dans les premiers mois de l'année 1900, autorisée arrêté préfectoral portant la date du premier août
 même année;
 
+Deux-Sèvres :
+
 Brioux-sur-Boutonne, Société d'instruction et d'éducation populaire, appel du 13 janvier dernier, Edouard
+Naudon;
 
 mois de mai 1896 trois conférences, au mois-de novembre 1899 idée de fonder une Université Populaire,
 
 non encore définitivement organisée, mais a donné sept
+conférences ;
 
 Chey, Coopération démocratique des idées et des
 bonnes volontés, seconde année d'existence, Édouard
@@ -1608,6 +1833,8 @@ sociale, dit: Université poitevine, Edouard Soulier;
 Commune de Lezay, enseignement des adultes, conférences, école publique de garçons du bourg, les trois
 années scolaires de 1898 à 1901, l'instituteur P. Braud:
 
+séminaire; Hippolyte Taine, sa vie et sa correspondance; Gustave Canton, Napoléon antimilitariste ;
+
 Dans le même cahier une rectification de notre collaborateur mademoiselle Louise Lévi, une lettre Paris, le
 19 juin 1902, citoyen Péguy; une deuxième lettre
 Paris, premier juillet 1902; je répondrai à ces rectifications aussitôt que je le pourrai;
@@ -1624,6 +1851,8 @@ JEAN DECK. — Pour la Finlande, mémoire et documents:
 
 Notes bibliographiques; généralités; le conflit finlandais;
 
+Introduction :
+
 Conquête de la Finlande;
 
 De 1890 à 1898; les premières tentatives contre la constitution finlandaise;
@@ -1632,9 +1861,14 @@ La question militaire; le manifeste de février 1899;
 
 La promulgation du manifeste; la grande adresse;
 
+La diète de 1899 ;
+
 L'administration intérieure de 1898 à 1900;
 
 1901; la loi militaire de 1907;
+
+a). — La restriction de la liberté de la presse et de
+réunion ;
 
 b). — Larussification des administrations finlandaises;
 
@@ -1647,6 +1881,12 @@ Les derniers événements; les questions prochaines;
 la question scolaire;
 
 la question douanière;
+
+la réforme de la diète;
+
+autres questions ;
+
+Conclusion ;
 
 Dans le même cahier, Le Livre pour tous, Émile Boivin secrétaire administrateur, 8, rue de la Sorbonne,
 Paris, cinquième arrondissement, une circulaire datée
@@ -1689,6 +1929,8 @@ collections complètes, il en reste
 
 De la troisième série complète, il nous reste
 
+collections ;
+
 du premier août au 31 décembre 1902 on peut encore
 avoir pour vingt francs les vingt et un cahiers de la troisième série; à partir du premier janvier 1903 la troisième
 série sera vendue trente-trois francs; a
@@ -1696,6 +1938,7 @@ série sera vendue trente-trois francs; a
 De la troisième série nous avons formé des collections
 incomplètes mais continues, complètes depuis le huitième cahier de la troisième série, inclus, comprenant
 par conséquent les huitième, neuvième, dixième, onzième,
+douzième, treizième, quatorzième, quinzième, seizième,
 dix-septième, dix-huitième, dix-neuvième, vingtième et
 vingt-et-unième cahiers de la troisième série,
 
@@ -1704,12 +1947,15 @@ de ces valeurs marchandes au 31 août 1902:
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
+demeurent libres.
+
+Nous servons :
 
 des abonnements de souscription à cent francs;
 des abonnements ordinaires à vingt francs;
 et des abonnements de propagande à douze francs.
 
-Il de soi qu'il n'y a pas une seule différence de
+Il va de soi qu'il n'y a pas une seule différence de
 service entre ces différents abonnements. Nous voulons seulement que nos cahiers soient accessibles à tout
 le monde également.
 
@@ -1729,6 +1975,7 @@ pour chaque série à l'achèvement de cette série; la
 troisième série ayant fini fin juillet dernier, on pouvait à
 jusqu'au 31 juillet inclus avoir au prix de propagande
 les vingt premiers cahiers de cette série énoncés
+ci-dessus.
 
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui-suit
@@ -1739,6 +1986,7 @@ les vingt et un cahiers de la troisième série énoncés cidessus.
 A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins au
 total des prix marqués; ainsi à partir du premier janvier 1903 la troisième série sera vendue au moins,
+trente-trois francs.
 
 M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous

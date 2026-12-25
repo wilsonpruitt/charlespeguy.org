@@ -5,7 +5,7 @@ lang: fr
 title: Première annonce, deuxième annonce. La même Consultation internationale
 author: charles-peguy
 isAvertissement: false
-wordCount: 11855
+wordCount: 11160
 ---
 Si tu étais encore à Paris, tu te serais fait un devoir À a
 et un plaisir d'assister à la conférence que le citoyen
@@ -13,6 +13,7 @@ Paul Lafargue a donnée à l'Hôtel des Sociétés Savantes, ‘ta
 rue Danton, le vendredi 23 mars, à huit heures du
 soir, sous la présidence du citoyen Édouard Vaillant
 et, comme on dit, sous les auspices du Groupe d'étu- È à
+diants collectivistes, adhérents au Parti ouvrier français.
 Tu connais, pour en avoir fait partie, le Groupe des
 Étudiants Collectivistes de Paris. Je ne t'en ferai pas
 l'histoire, parce que je ne la sais pas, parce que tu la
@@ -43,14 +44,14 @@ un berceau naturel, un entourage préalable, un laboratoire préparé, une clien
 
 pour le Mouvement ce berceau, cet entourage, donna au
 Mouvement ce laboratoire et cette clientèle. Or, il faudrait n'avoir soi-même jamais écrit une ligne ou corrigé
-une épreuve ou un imprimé pour ne pas apercevoir
+une épreuve ou lu un imprimé pour ne pas apercevoir
 toute l'utilité, toute l'efficacité, toute la difficulté, toute
 l'opportunité, toute la convenance d'une revue comme
 le Mouvement.
 
 Pareillement l'appel aux Étudiants Socialistes pour
 l'organisation d'un Congrès international des étudiants
-et anciens étudiants socialistes, que tu as dans le
+et anciens étudiants socialistes, que tu as lu dans le
 
 Mouvement du 1° avril, est signé pour la plus grande
 part de membres du Groupe.
@@ -62,6 +63,7 @@ des Facultés le programme du Groupe.
 Ce programme était ainsi disposé au recto
 Siège social: 23, rue de Pontoise {près le square Monge)
 Aux Étudiants de l'Université de Paris
+Camarades,
 Au lendemain de la redoutable crise que nous venons de
 traverser, alors que les conquêtes les plus essentielles de la
 - civilisation moderne ont été menacées par un retour offensif
@@ -77,7 +79,7 @@ contre les entreprises des réactions médiévales et les sauvageries du nationa
 à l'heure actuelle, comme le seul espoir de la démocratie et
 l'unique sauvegarde des idées de progrès et de liberté.
 
-Mais ne se borne pas l'action du socialisme: théoriquement, il substitue aux vieilles méthodes de raisonnement les méthodes réalistes de la science moderne. C'est )
+Mais là ne se borne pas l'action du socialisme: théoriquement, il substitue aux vieilles méthodes de raisonnement les méthodes réalistes de la science moderne. C'est )
 l'observation des phénomènes sociaux, c'est la logique
 même de l'histoire qui nous ont conduits aux conclusions
 communistes: la socialisation des moyens de production et
@@ -88,6 +90,7 @@ Vous viendrez à nous, Camarades, pour étudier librement
 la doctrine et l'histoire du mouvement socialiste. Vous y
 rencontrerez, au milieu du scepticisme universel, les dévouements les plus purs, et ceux d'entre vous qu'un pessimisme superficiel aurait atteints en tireront cette conclusion
 que la vie vaut tout de même la peine d'être vécue.
+Camarades,
 
 Le Groupe des Étudiants Collectivistes de Paris fétait
 l'année dernière son sixième anniversaire. Depuis sa fondation, il a pris l'initiative de toutes les manifestations qui
@@ -107,10 +110,12 @@ tous les vendredis soirs à son siège social, 23, rue de Pontoise (près le
 square Monge), pour discussions, conférences, causeries, élaboration
 d'articles et de brochures. Il est en relation permanente avec les
 groupes d'étudiants socialistes de Lille, Lyon, Montpellier, Toulouse,
+Rennes, Bruxelles, Liège, Genève, Zurich, Berlin, Vienne, Prague, etc.
 et s'associe à toutes les manifestations de l'action socialiste nationale
 et internationale. Te:
 Il portait au verso le tableau de l'emploi du temps
 Conférences publiques à l'Hôtel des Sociétés Savantes
+anglo-saxon
 la concentration capitaliste
 . JEAN JAURÈS Bernstein et l'évolution de la doctrine socialiste
 : FévRIER GASTON MOCH L'organisation des
@@ -122,6 +127,7 @@ Causeries à l'intérieur du groupe, à son siège social, 23, rue de
 Pontoise, près le square Monge
 N. — Chaque Causerie est suivie d'une discussion générale sur
 la question traitée par le Conférencier.
+— DOCTRINE
 professeur au Collège des Malthus et dans Marx
 membre du Groupe
 G. SOREL Les nouvelles conceptions sociaprofesseur à l'École de listes.
@@ -168,8 +174,10 @@ agrégé de philosophie magne
 membre du Groupe
 LOUIS RÉVELIN L'unité socialiste en France
 LOUIS DUBREUILH L'unité socialiste et les grandes
+rédacteur organisations ;
 à la Petite République
 ALBERT RICHARD Organisation politique et organidu Parti ouvrier socialiste sation syndicale
+révolutionnaire ;
 PAUL FAUCONNET Le parti démocrate socialiste alleagrégé de philosophie mand
 SZMÉRÉ Le parti socialiste autrichien
 membre du Groupe y
@@ -181,7 +189,7 @@ rieur. Je pense, d'après les précédents, qu'il fut exécuté
 à peu près régulièrement, un peu librement, comme on
 fait avec ces programmes, en réduisant au moins que
 l'on put le frottement, le retard, et le déchet inévitable.
-Je sais, pour avoir les affiches familières posées
+Je sais, pour avoir vu les affiches familières posées
 sur les murs du quartier, que les conférences publiques
 annoncées au programme ci-dessus furent organisées.
 La conférence du citoyen Francis de Pressensé, Le « Ne
@@ -215,12 +223,15 @@ en mieux réussies, ont lieu selon un cérémonial traditionnel de mieux en mieu
 et qui est annoncé presque invariablement sur l'affiche,
 
 Et non pas le 10, comme l'indique le Mouvement par une erreur
+typographique,
 
 dans les bulletins et dans les journaux. Voici le schème
 de cette annonce
 Lundi premier janvier 1900, à huit heures et demie du soir
+rue Serpente !
 par le citoyen
 Professeur au Collège des Sciences sociales, député socialiste
+au Parlement français
 sous la présidence du citoyen
 
 Entrée: cinquante centimes; places réservées: un franc.
@@ -247,23 +258,26 @@ habituels, Jaurès, Ferri, Vandervelde surtout, y reviennent périodiquement. Un
 et d'étude, et non pas ce que l'on est malheureusement
 forcé de nommer des réunions publiques. À plus forte
 raison n'ont-elles rien, mais rigoureusement rien de
-commun avec les réunions électorales. Toujours la discussion y est sérieuse et courtoise. Il n'y a jamais
+commun avec les réunions électorales. Toujours la discussion y est sérieuse et courtoise. Il n'y a jamais là
+aucun incident désagréable.
 
-Ou plutôt il n'y avait jamais aucun incident vraiment désagréable, quand le Groupe des Étudiants collectivistes résolut de sacrifier, lui aussi, à ce besoin de concorde qui travaille évidemment le monde socialiste. Ou
+Ou plutôt il n'y avait jamais eu là aucun incident vraiment désagréable, quand le Groupe des Étudiants collectivistes résolut de sacrifier, lui aussi, à ce besoin de concorde qui travaille évidemment le monde socialiste. Ou
 bien voulut-il faire à Jaurès le plaisir d'inaugurer avec
 lui aux Sociétés Savantes la méthode évangélique récemment instituée par le citoyen tribun. Toujours est-il
 que pour la conférence de Jaurès la présidence fut d'un
+commun accord attribuée au citoyen Marcel Sembat.
 
 Tu as dans Petite République du dimanche 18 février le compte rendu de Gaston Cagniard: « Un punch
 a lieu dans une salle voisine, (1) où plus de cinquante
 personnes sont réunies et font fête à Jaurès, à Allemane,
-à Sembat, à Anatole France, à Fournière, à de Pressensé. » Tu as dans le Mouvement le texte sténographié de la conférence. Tu as et entendu ces belles
+à Sembat, à Anatole France, à Fournière, à de Pressensé. » Tu as lu dans le Mouvement le texte sténographié de la conférence. Tu as lu et entendu ces belles
 paroles que je ne puis m'empêcher de citer
 « Donc, ou le prolétariat n'agira pas, ou il sera conslamment mêlé à l'action d'autres classes; l'essentiel
 
 Rectification peu importante: le punch a lieu ordinairement
 dans la même salle. Des citoyens garçons, s'il est permis de parler
 ainsi, passent après la conférence et distribuent des consommations
+aux citoyens consommateurs,
 
 c'est qu'à travers cette mêlée, ce tumulte des éléments il agisse toujours avec sa conscience de classe,
 avec sa force distincte et organisée, et si, parti distinct,
@@ -283,7 +297,7 @@ qui est le signe de la réconciliation. Pour moi, il ne me
 déplaît pas que, dans son mouvement, dans son développement, le parti socialiste et le prolétariat organisé
 coupent, rencontrent toutes les grandes causes. Je veux,
 nous voulons que le parti socialiste soit le lieu géométrique de toutes les grandes choses, de toutes les
-grandes idées, et par nous ne désertons pas le combat pour la révolution sociale, nous nous armons au
+grandes idées, et par là nous ne désertons pas le combat pour la révolution sociale, nous nous armons au
 contraire de force, de dignité, de fierté pour hâter cette
 heure révolutionnaire. » Et maintenant, camarades, laissez-moi vous le dire,
 tout cela n'est possible qu'à une condition, c'est que,
@@ -317,6 +331,7 @@ que les auteurs et que les signataires du manifeste le
 regrettaient, mais qu'ils étaient heureux et fiers et contents de le maintenir, que ce manifeste était bien
 
 fait. Telles furent à peu près les paroles du prince président. Elles jetèrent un froid, comme on dit. Jaurès dut
+répliquer quelques mots. Plusieurs citoyens laissèrent
 échapper plusieurs appréciations sévères: Il nous fait
 dire ce que nous n'avons jamais dit. C'est odieux. C'est
 infâme. Ainsi plusieurs jeunes citoyens sincères laissaient échapper des paroles dreyfusistes.
@@ -325,10 +340,11 @@ Un second témoin me donne un second récit du même
 incident: Non, me dit-il, ce ne fut pas aussi âpre que
 tu l'écris, seulement un peu embarrassé, au punch,
 mais si peu, que les personnes qui n'étaient pas au courant disaient: Tiens, c'est intéressant, un échange
-d'idées comme entre Sembat et Jaurès.
+d'idées comme ça entre Sembat et Jaurès.
 Un troisième témoin me dit: J'étais un peu au courant. Cet incident m'a fait beaucoup, beaucoup de
 peine. Seulement, il vaut mieux ne pas publier tout
 cela: c'est trop mince, pour la publicité. Puis la publication, en elle-même, et même fidèle, fausse toujours
+un peu.
 
 Et moi je dis: Tu départageras mieux que moi ces
 témoins. Mais je sais bien que ces incidents introduisent dans l'action des insincérités incessantes, et des
@@ -354,13 +370,14 @@ vaguement aperçu le Socidiste, Organe central du
 Parti Ouvrier Français, paraissant le dimanche (1); ils
 - pouvaient donc se nommer étudiants. Ils se nommèrent
 Étudiants. se nommèrent Collectivistes. Ils se nommèrent de Paris. L'assemblage fortuit de ces intitulés
+incontestablement légitimes pouvait presque donner
 Groupe des Étudiants Collectivistes de Paris. Mais par
 une heureuse intervention de la modestie habituelle aux
 citoyens guesdistes, l'assemblage ne donna que ces
 mots: Groupe Étudiants Collectivistes de Paris, adhérent à l''Agglomération Parisienne du Parti Ouvrier
 Français. J'ai conté cette histoire dans revue blanche
 du 15 septembre passé. Alors on m'assurait que c'était
-bien servir le socialisme. Sept mois intervinrent. Je
+là bien servir le socialisme. Sept mois intervinrent. Je
 la conte aujourd'hui. Je la conterai toujours. Plusieurs
 s'imagineront que je trahis le socialisme. Incohérence
 et tristesse des tactiques. — Saine solidité de l'histoire,
@@ -417,7 +434,7 @@ mars, au Bulletin social, cet avertissement
 Le groupe des étudiants collectivistes de Paris nous informe que la conférence de vendredi soir, à l'hôtel des
 Sociétés savantes, n'est point organisée par lui.
 
-Elle l'est, en effet, par le groupe des étudiants collecti-
+Elle l'est, en effet, par le groupe des étudiants collectivistes adhérent au Parti ouvrier français.
 Je résolus de t'envoyer une image fidèle de la conférence elle-même. Je ne pouvais y assister, car la situa- à
 tion géographique de ma maison et les interdictions
 médicales sont conjurées pour m'empêcher d'assister,
@@ -441,6 +458,7 @@ sténographes aux doigts diligents. Je te prie de n'oublier
 pas que la plupart des discours livrés par la sténographie à la mémoire des hommes sont avant l'impression revus, relus, amendés, corrigés, au moins éche- #4
 nillés par les orateurs. Il n'en est pas de même ici, et
 tu dois en tenir compte à l'avantage des intéressés. Je
+me suis permis d'ajouter quelques notes à peine, ayant
 à souligner, ou à éclaircir quelques passages. Mais ces
 notes ne passent pas l'expression des réflexions intérieures qu'aurait faites pendant la conférence un citoyen ordinaire, d'intelligence moyenne, simple, volontairement discret et muet. Je me suis permis d'attribuer
 .au citoyen sténographe les rectifications indispen-.
@@ -465,11 +483,14 @@ le Socialiste a donné la conférence toute seule, sans
 l'introduction du citoyen Vaillant, sans les interruptions et, sans doute, sans la discussion suivante. Nous
 avons, nous, à présenter une image de tout cela.
 
+Mon ami,
+
 Si tu étais à Paris, tu serais allé à la grande fête organisée pour le vendredi 13 avril, avant-veille de Pâques,
 par la Petite République.
 Dès le numéro daté du samedi 7, le journal avait annoncé cette fête. Les lundi 9, mardi 10, mercredi
 jeudi 12, vendredi 13, une grande annonce occupait tout
 le nord-est, presque jusqu'au milieu en hauteur, de la
+première page.
 L'annonce du jeudi 12 portait en outre l'avis suivant:
 Les citoyens dont les noms suivent sont invités à retirer,
 aujourd'hui ou demain, de 6 heures 1/2 du soir à 8 heures, à
@@ -477,7 +498,9 @@ LA PETITE RÉPUBLIQUE, leurs cartes de commissaires
 pour la soirée de vendredi, à la Porte-Saint-Martin
 Dutheil, E. Givort, Gourdeau, L. Jousseaume, Lecoint,
 Edgard Longuet, Jean Longuet, Massieu, Mauclair,
+Modé, Ollivier, Paul-Martin,
 L'annonce habituelle était à peu près disposée ainsi:
+THÉATRE CIVIQUE
 Représentation du vendredi 13 avril 1900
 Poèmes de Victor Hugo
 Mademoiselle LOUISE GRANDJEAN (de l'Opéra)
@@ -494,19 +517,22 @@ Un apologue d'Anatole France
 (avec chœurs)
 De GUSTAVE CHARPENTIER, dirigée par l'auteur
 On loue, dès maintenant, des places dans les bureaux de la Petite République,
+rue Réaumur.
 Pour les avant-scènes, baignoires, loges de première, on traite de gré à gré.
 S'adresser à la direction du journal.
 Fauteuils d'orchestre, fauteuils de balcon, 5 francs: deuxième balcon, 3 francs;
 
 Le dernier jour, samedi 14, la récapitulation des ar-
+présente quelques modifications.
 Tu connais beaucoup moins ces fêtes que tu ne connais les conférences données à l'Hôtel des Sociétés savantes par le Groupe des Étudiants Collectivistes. Elles
 sont beaucoup plus récentes. La première, à ma connaissance, remonte à peu près au temps où le socialisme avoisinait avec le dreyfusisme et où le dreyfucelle-ci à ton intention. Mais je ne le pouvais, pour la
 raison dessus dite. Heureusement que le camarade
 Émile Boivin, toujours ami des grandeurs, s'était fait
-nommer commissaire. J'ai ainsi quelques renseignements. Nul n'ignore que les commissaires sont des
+nommer commissaire. J'ai eu ainsi quelques renseignements. Nul n'ignore que les commissaires sont des
 citoyens qui organisent le service d'ordre et seréservent
+plusieurs fauteuils d'orchestre.
 Il y aurait beaucoup à dire et sans doute assez à critiquer sur et dans ces nouvelles cérémonies. Nous le ferons
-dès que j'y aurai assister. En attendant je veux et je
+dès que j'y aurai pu assister. En attendant je veux et je
 dois contribuer à ce que tu gardes une entière mémoire -
 de celle-ci.
 Sache donc, ami, que la salle était pleine et repleine:
@@ -514,17 +540,20 @@ en bas des messieurs, avec nos commissaires, en haut
 des citoyens, au milieu toutes les gradations indispensables. Disposition non pas voulue et d'élection, mais
 distribution automatique selon les gradations des prix
 des places. Contribution précieuse à la théorie ou,
-comme on dit, à la conception matérialiste, en attendant la théorie mathématique, de l'histoire des repré-
-. Au moment où le public, avant toutes les représentations, commence à s'impatienter, au moment où les spectateurs des galeries sublimes scandent rigoureusement
+comme on dit, à la conception matérialiste, en attendant la théorie mathématique, de l'histoire des représentations théâtrales. .
+Au moment où le public, avant toutes les représentations, commence à s'impatienter, au moment où les spectateurs des galeries sublimes scandent rigoureusement
 de la voix et des pieds, quelquefois dela canne, sur l'air
 et sur le rythme connu: les lampions, les lampions, cette
 expression technique: au rideau, au rideau, à ce
 moment les citoyens d'en haut entonnèrent en chœur
 l'Internationale.
 
+Onse fût d'abord imaginé quelque congrès national
+
 ou international. Mais bien loin que l'hymne socialiste
-refrain, par toute la salle enthousiasmée, loin de
-— couplets moins denses et refrain dense et large
+révolutionnaire fût chantée en chœur, au moins au
+refrain, par toute la salle enthousiasmée, loin de là —
+couplets moins denses et refrain dense et large
 
 ._. descendaïent des hauteurs sur le silence des plaines.
 On sait beaucoup plus et beaucoup mieux l'Internationale à présent qu'au temps où tu as quitté
@@ -541,19 +570,22 @@ d'un goût un peu douteux, et qui ne tardera pas à commencer à vieillir, comme
 malsain, et soulignant désagréablement l'incohérence
 morale de la fête, amusement douteux que de verser
 d'en haut sur les crânes inférieurs le refrain que l'histoire nous interdit malheureusement de ne pas prendre
+‘au sérieux : Le
 Tous les bourgeois à la lanterne!
 Tous les bourgeois on les pendra!
 Le rideau levé Anatole France lut une allocution que
-je relis dans la Petite République du dimanche 15, inti-
+je relis dans la Petite République du dimanche 15, intitulée
 l'Unité de l'Art
 et présentée ainsi
 Voici le texte de l'allocution prononcée par Anatole France à la
-représentation du Théâtre-Civique, qui a lieu hier soir à la Porte- -
+représentation du Théâtre-Civique, qui a eu lieu hier soir à la Porte-
+Citoyennes, citoyens, -
 Si je prends la parole, c'est pour la donner à Jaurès.
 Je ne suis pas moins impatient que vous de l'entendre.
-Il nous entretenir des destinées de l'art dans les progrès de la démocratie, et c'est un sujet qui devait attirer l'attention d'un esprit comme le sien, fortement
+Il va nous entretenir des destinées de l'art dans les progrès de la démocratie, et c'est un sujet qui devait attirer l'attention d'un esprit comme le sien, fortement
 occupé du juste et du beau. Un lien, parfois presque
 insensible, mais jamais rompu, subtil et fort, conduit
+de l'idée de la justice à l'idée de la beauté; et c'est de
 la constitution intime d'une société que résultent les
 expansions de l'art, comme la sève qui nourrit le tronc
 et les branches de l'arbre fait la fraîcheur du feuillage
@@ -598,6 +630,8 @@ multipliant autour de nous de belles formes, exprimant
 de belles pensées. L'artiste et l'artisan travaillent à la
 même œuvre magnifique; ils concourent à nous rendre
 agréable et chère l'habitation humaine, à communiquér
+un air de grâce et de noblesse à la maison, à la ville, au
+jardin.
 
 Ils sont semblables l'un à l'autre par la fonction. Ils
 sont collaborateurs. L'œuvre de l'orfèvre, du potier de
@@ -655,6 +689,7 @@ Le Socialiste ainsi daté: Dimanche 20-27 Août 1899,
 publiant le compte rendu officiel du dix-septième Con- EUX
 grès national du Parti ouvrier français, tenu à Épernay
 les 13, 14, 15 et 16 août, publiait en effet cette réponse
+Mes chers amis,
 Vous savez que je me suis fait une règle de ne pas me
 mêler des affaires des socialistes des autres pays. Mais
 puisque vous me demandez mon opinion sur les questions
@@ -664,6 +699,7 @@ socialistes qui ont des vues différentes des vôtres se sont
 aussi adressés à moi, je n'ai nulle raison de vous cacher ce
 que je pense. Et après tout, est-ce une affaire étrangère
 pour nous socialistes Allemands, ce qui vous occupe en
+France ?
 
 4: Vraiment, le socialisme est international, et chaque jour
 il le devient davantage. Nous sommes une nation pour nous,
@@ -705,6 +741,7 @@ assez naïf pour se prêter à ce jeu, est pris dans le gou- \4
 vernement. Il sert comme couverture et désarme ses amis, a
 qui ne peuvent pas tirer sur lui; comme, dans une ba- LOS
 taille, on ne peut pas tirer sur les otages mis en avant par
+- l'ennemi.
 Voilà ma réponse à la question relative à l'entrée d'un
 socialiste dans un gouvernement bourgeois. - AVE
 Je passe maintenant à l'autre question, à celle de l'unité. 1274
@@ -720,7 +757,7 @@ tous les éléments étrangers ou hostiles. Que penserait-on
 d'un général qui, dans un pays ennemi, remplirait les à fe"
 rangs de son armée de soldats pris au pays ennemi? Ne
 serait-ce pas le comble de la folie? Prendre dans notre
-organisation, qui est une armée pour la lutte de classe, des de
+organisation, qui est une armée pour la lutte de classe, des de va
 adversaires qui ont des buts et des intérêts opposés aux
 nôtres, serait plus qu'une folie, un suicide. 1088
 Sur le terrain de la lutte de classe, nous sommes invincibles; si nous le quittons, nous sommes perdus, parce que
@@ -740,13 +777,16 @@ Sans doute il y a des bourgeois qui, par justice et par
 humanité, se mettent du côté des socialistes, mais ce sont
 des exceptions; — la masse de la bourgeoisie a la conscience
 de classe — et de classe dominante et exploitante. Elle est
-plus consciente de ses intérêts que la masse du prolé-
+plus consciente de ses intérêts que la masse du prolétariat.
 
 Je conclus: vous m'avez demandé mon opinion; je vous
 l'ai donnée. A vous de faire ce que les principes et les intérêts de notre parti vous ordonnent de faire.
 
+Salut fraternel au Congrès d'Épernay.
+
 Vive la France ouvrière et socialiste!
 Vive le Socialisme international.
+WiLHELM LIEBKNECHT
 La Petite République a bien voulu nous communiquer
 ï les quelques réponses qu'elle n'a pas publiées
 
@@ -761,9 +801,12 @@ organisateurs de l'Union des Socialistes-Révolutionnaires-Russes, qui
 s'inspire à la fois du socialisme moderne et de la vieille tactique du
 Parti de la Volonté du Peuple{Narodnaja Vola), et dont il dirige, avec
 ses amis, l'organe l'Ouvrier Russe {Rousski Rabotschi), paraissant
+Genève.
 
 Il nous prie d'ajouter qu'il n'engage pas son organisation par son
 opinion sur la participation d'un militant socialiste au pouvoir ministériel, cette opinion lui étant personnelle.
+
+Chers camarades,
 
 La juste solution des questions posées par vous n'est
 possible, selon moi, qu'à la condition que l'on conçoive la
@@ -796,6 +839,7 @@ pouvoir dans la société actuelle. En effet, il n'y a pas
 d'action commune possible entre les socialistes, qui
 cherchent à détruire l'ordre existant, et les représentants
 de la bourgeoisie, qui ne songent qu'à conserver ce que les
+socialistes attaquent.
 tionaux, nous avons écrit son nom Schiflonski. Nous prions nos *°4
 lecteurs de vouloir bien faire la rectification. Nous faisons tout ce en.
 que nous pouvons pour éviter de semblables erreurs. Nous savons «
@@ -910,15 +954,20 @@ avec le prestige son influence sur les masses.
 Je comprends bien, chers camarades, que l'expérience
 d'un pays souvent ne s'applique pas à un autre. Néanmoins
 je suis convaincu que, sauf des conditions exceptionnelles,
-les socialistes doivent prendre part à tous les corps consitués, l'exécutif compris. IL de soi qu'ils doivent agir
+les socialistes doivent prendre part à tous les corps consitués, l'exécutif compris. IL va de soi qu'ils doivent agir
 dans l'esprit du programme socialiste et de notre fin propre.
 En agissant de la sorte, nous hâterons plus sûrement le
 jour de la délivrance définitive hors de l'ordre bourgeois
 déjà compromis.
 
+Salut fraternel.
+
+DOCTEUR BORIS KRITCHEWSKI
+
 Membre de la Rédaction de la revue Rabotcheïe Délo {la Cause
 Ouvrière), organe de l'Union des Socialistes-Démocrates-Russes
 l'étranger, et collaborateur des revues et journaux socialistes allemands.
+pris part au mouvement révolutionnaire russe, en
 
 Arrêté en décembre 1884, il a subi près de deux années de prison!
 « préventive et fut ensuite, par ordre administratif, mis, pour
@@ -930,6 +979,8 @@ Avant d'être élu membre de la rédaction du Rabotcheïe Délo, a
 publié, entre autres, des brochures de propagande socialiste pour
 les ouvriers russes.
 
+Chers citoyens,
+
 Les réponses déjà publiées ont fait ressortir, au sujet de
 votre première question, une rare unanimité du socialisme
 international. La question est jugée et bien jugée. Si je
@@ -937,8 +988,10 @@ crois cependant devoir en parler à mon tour, c'est qu'ayant
 observé les événements de près, je réussirai peut-être
 éviter des redites.
 
-L'affaire Dreyfus n'est pas la première crise que la République ait à traverser. C'en est, après le boulangisme,
+L'affaire Dreyfus n'est pas la première crise que la République ait
+eu à traverser. C'en est, après le boulangisme,
 après le Panama, la troisième. Cela fait trois crises en dix
+ans.
 
 Karl Marx a appelé la France la terre classique des luttes
 de classe. On peut dire aussi que la troisième République
@@ -976,7 +1029,7 @@ vigueur et n'a menacé la démocratie avec plus d'audace.
 
 L'affaire Dreyfus n'était pas, n'est pas seulement une
 question d'humanité et de droit, elle est aussi et surtout —
-et c'est son caractère distinctif à côté de tant d'autres
+et c'est là son caractère distinctif à côté de tant d'autres
 erreurs ou crimes judiciaires — un conflit aigu entre les
 forces réactionnaires coalisées et la démocratie, une lutte
 
@@ -1081,6 +1134,7 @@ tation et de la propriété individuelle des moyens de pro- 5"
 duction, l'ordre socialiste supprime toute exploitation et
 toute propriété individuelle des moyens de production.
 Aussi le seigneur féodal pouvait-il s'adapter à la société es
+bourgeoise en se transformant en propriétaire capitaliste,
 en s'embourgeoisant; le capitaliste, au contraire, devra tout
 simplement disparaître en régime socialiste, la socialisation
 des moyens de production ayant supprimé sa raison d'être
@@ -1102,7 +1156,7 @@ fâcheuses avec les nécessités soi-disant gouvernementales,
 
 expression vague et euphémique pour désigner Les exigences
 de la classe dominante, la sauvegarde des intérêts permanents de la bourgeoisie.
-On a bien en France même de simples radicaux, ainsi
+On a bien vu en France même de simples radicaux, ainsi
 que des cabinets radicaux homogènes, compromettre leur
 parti, une fois arrivés au pouvoir. Et pourtant les radicaux
 se placent sur le même terrain économique que les autres
@@ -1116,7 +1170,7 @@ jeu une cause générale et impersonnelle. C'est la domination
 maté les ministres radicaux, qui a fait enterrer ou qui a
 fait échouer toutes les réformes démocratiques, y compris
 l'anodin impôt sur le revenu, de récente mémoire. On peut
-juger par quelle serait la force de résistance bien autrement formidable opposée par la' classe capitaliste, par sa
+juger par là quelle serait la force de résistance bien autrement formidable opposée par la' classe capitaliste, par sa
 représentation parlementaire et gouvernementale, à des
 projets de réforme d'un ministre socialiste,
 
@@ -1154,6 +1208,7 @@ de la défense de la démocratie contre un péril réactionnaire, contre un coup
 hypothèse, la participation des socialistes au gouvernement
 bourgeois ne peut devenir nécessaire et, par conséquent,
 admissible, au point de vue du principe de la lutte de
+classe.
 
 Certes, le parti socialiste ne doit pas marchander son
 concours à un gouvernement de défense démocratique, il
@@ -1163,6 +1218,7 @@ périlleux, sous peine d'encourir des reproches mérités et de
 voir son prestige diminuer. Et d'ailleurs, la participation
 des mandataires du parti socialiste au pouvoir ne constitue-
 t-elle pas la meilleure garantie d'une défense démocratique
+efficace ?
 
 Les socialistes de tous les pays n'hésitent pas à marcher
 la main dans la main avec les partis d'opposition démocratique pendant les élections, bien que, dans la plupart des
@@ -1196,6 +1252,8 @@ jouissance du pouvoir aux principes ou renoncer librement,
 la tête haute, aux portefeuilles ministériels après avoir
 achevé une œuvre de salut démocratique. Dans l'un et
 l'autre cas, le parti socialiste sortira de l'épreuve ministérielle grandi et fortifié.
+Salutations socialistes.
+Boris KRITCHEWSKI
 
 Reims fit asseoir Zachée pendant qu'on emplissait
 sa besace.
@@ -1211,9 +1269,11 @@ délices de la vie.
 les royaumes de la Terre.
 — Nous lui demandions d'attendre la réalisation
 d'une Promesse.
-— Il a voulu jouir tout de suite. Il s'est laissé
+— Et quelle Promesse ! —
+Il a voulu jouir tout de suite. Il s'est laissé
 tenter par des sons, par des contacts — par des
-— Depuis dix-neuf siècles, ses ancêtres vivent
+parfums. —
+Depuis dix-neuf siècles, ses ancêtres vivent
 
 dans la foi — lui, s'est révolté contrela volonté du
 — Peut-être un jour abandonnera-t-il notre ami- 11008

@@ -5,7 +5,7 @@ lang: fr
 title: L'affaire Crainquebille, édition complète
 author: anatole-france
 isAvertissement: false
-wordCount: 15211
+wordCount: 11072
 ---
 LA paraissant vingt fois par an
 
@@ -15,12 +15,19 @@ l'AÈURE mettons ce cahier dans le commerce; nous
 
 1110 Du même auteur, Calmann-Lévy éditeur, volumes
 44 trois francs: cinquante, en vente à la librairie « des
+cahiers : Et
 é Le Crime de Sylvestre Bonnard.
 L''Etui de nacre.
+Le Jardin d'Épicure.
 “1 Jocaste et le chat maigre. +.
 de Le Livre de mon ami. ‘it
+La Le Puits de Sainte Claire.
 La Rôtisserie de la Reine Pédauque. SUCRE
-La Vie littéraire, quatre volumes. +.
+La Vie littéraire, quatre volumes.
+Le Mannequin d'osier.
+III. L'Anneau d'Améthyste.
+LEA Te : PUS ;
+« de RTE CAT +.
 Le Si Pierre Nozière, un volume à trois francs cinqua si A
 Poésies. — Les Poèmes dorés. Les Noces cos
 2 thiennes, un volume à six francs, dans la colle: SEE
@@ -56,7 +63,9 @@ Le. d'hui épuisé, n'existe plus que dans les collections complètes, d'après 
 se salle Wagram par Anatole France pour la Célébration
 de Diderot.
 
-; de l'Académie française
+FRANCE ;
+
+de l'Académie française
 63 compositions de Steinlen
 quarto et octavo jésus, tirage en rouge et noir sur les
 presses à bras de Lahure, limité à exemplaires
@@ -66,6 +75,7 @@ d'artiste, sur japon et sur chine;
 Un exemplaire — numéro 2 — sur whatman, avec un
 dessin original sur chacun des faux-titres, soit dix, plus
 une double suite d'épreuves d'artiste, sur japon et sur
+chine ;
 25 exemplaires — numéros 3 à 27 — sur japon ancien ou
 sur grand vélin, contenant un dessin original de Steinlen,:
 plus une collection d'épreuves d'artiste, sur chine, au prix
@@ -87,12 +97,14 @@ L. est l'œuvre de M. Édouard Pelletan, éditions d'art,
 de lire pour la première fois l'affaire Crainquebille dans à
 le Figaro en janvier 1901. L'édition que nous donnons
 aujourd'hui est la première édition complète en un;
+volume ordinaire.
 
 Nous avons publié du méme auteur:
 Cahiers de la Quinzaine, quinzième cahier de la
 troisième série, un cahier de 72 pages, un franc:
 La liberté par l'étude;
 hi. La loi est morte, mais le juge est vivant;
+Vol domestique;
 Pensées de Riquet;
 à. Discours pour la liberté, prononcé à l'assemblée générale
 extraordinaire, du 20 avril 1902, de la
@@ -115,6 +127,7 @@ du mardi 23 septembre 1902) JANTES
 
 La majesté de la justice réside tout entière dans
 chaque sentence rendue par le juge au nom du
+peuple souverain. Jérôme Crainquebille, marchand
 ambulant, connut combien la loi est auguste,
 quand il fut traduit en police correctionnelle pour
 outrage à un agent de la force publique. Ayant pris
@@ -139,20 +152,23 @@ Constitution de la République et au Code civil. Les
 Décrétales n'ont point été abolies, qu'on sache.
 L'Église du Christ enseigne comme autrefois que
 seuls sont légitimes les pouvoirs auxquels elle a
-donné l'investiture. la République française
+donné l'investiture. Or la République française
 prétend encore ne pas relever de la puissance
 pontificale. Crainquebille pouvait dire avec quelque
+raison : —
 
-— Messieurs les juges, le Président Loubet n'é-
+Messieurs les juges, le Président Loubet n'é-
 tant pas oint, ce Christ, pendu sur vos têtes,
 vous récuse par l'organe des Conciles et des Papes.
 
 Ou il est ici pour vous rappeler les droits de
 l'Église, qui infirment les vôtres, ou sa présence
+n'a aucune signification raisonnable.
 
 A quoi le président Bourriche aurait peut-être
+répondu : —
 
-— Inculpé Crainquebille, les rois de France ont
+Inculpé Crainquebille, les rois de France ont
 toujours été brouillés avec le Pape. Guillaume de
 Nogaret fut excommunié et ne se démit pas de ses
 charges pour si peu. Le Christ du prétoire n'est pas
@@ -161,8 +177,8 @@ le Christ de Grégoire VII et de Boniface VII. C'est,
 si vous voulez, le Christ de l'Évangile, qui ne savait
 pas un mot de droit canon et n'avait jamais entendu
 parler des sacrées Décrétales.
-Alors il était loisible à Crainquebille de ré-
-— Le Christ de l'Évangile était un bousingot. De
+Alors il était loisible à Crainquebille de répondre : —
+Le Christ de l'Évangile était un bousingot. De
 plus, il subit une condamnation que, depuis dixneuf cents ans, tous les peuples chrétiens considèrent comme une grave erreur judiciaire. Je vous
 défie bien, monsieur le président, de me condamner, en son nom, seulement à quarante-huit heures
 de prison.
@@ -199,6 +215,9 @@ Et elle rejeta la botte dans la charrette, avec un
 geste de dégoût.
 
 C'est alors que l'agent 64 survint et dit à Crain- à
+quebille :
+
+— Circulez.
 
 Crainquebille, depuis cinquante ans, circulait du
 matin au soir. Un tel ordre lui sembla légitime et
@@ -224,7 +243,9 @@ enfant, l'avait précédée.
 
 A ce moment l'agent 64 dit pour la deuxième fois
 
-— J'attends mon argent, répondit Crainquebille.
+— Circulez ! —
+
+J'attends mon argent, répondit Crainquebille.
 
 — Je ne vous dis pas d'attendre votre argent; je
 vous dis de circuler, reprit l'agent avec fermeté.
@@ -268,7 +289,8 @@ L'agent 64 se contenta de répondre: 87%
 En entendant ces paroles, Crainquebille haussa
 lentement les épaules et coula sur l'agent un regard
 douloureux qu'il éleva ensuite vers le ciel. Et ce.
-— Que Dieu me voie! Suis-je un contempteur
+regard disait : —
+Que Dieu me voie! Suis-je un contempteur
 des lois? Est-ce que je me ris des décrets et des
 ordonnances qui régissent mon état ambulatoire?
 A cinq heures du matin, j'étais sur le carreau des
@@ -277,6 +299,7 @@ mes brancards en criant: Des choux, des navets,
 des carottes! J'ai soixante ans sonnés. Je suis las.
 Et vous me demandez si je lève le drapeau noir de
 la révolte. Vous vous moquez et votre raillerie est
+cruelle.
 Soit que l'expression de ce regard lui eût échappé,
 soit qu'il n'y trouvât pas une excuse à la désobéissance, l'agent demanda d'une voix brève et rude si
 c'était compris.
@@ -292,7 +315,9 @@ héroïques, et les conducteurs d'omnibus, considérant Crainquebille comme la c
 l''appelaient « sale poireau ».
 Cependant sur le trottoir, des curieux se pressaient, attentifs à la querelle. Et l'agent, se voyant
 observé, ne songea plus qu'à faire montre de son
-— C'est bon, dit-il.
+autorité. —
+C'est bon, dit-il.
+Et il tira de sa poche un calepin crasseux et un
 crayon très court. à
 Crainquebille suivait son idée et obéissait à une
 force intérieure. D'ailleurs il lui était impossible
@@ -322,8 +347,9 @@ Crainquebille, dans l'excès de la stupeur et de la
 détresse, regardait avec ses gros yeux brûlés du
 soleil l'agent 64, et de sa voix cassée, qui iui sortait tantôt de dessus la tête et tantôt de dessous
 les talons, s'écriait, les bras croisés sur sa blouse
+bleue : —
 
-— J'ai dit: « Mort aux vaches Moi?.. Oh!
+J'ai dit: « Mort aux vaches Moi?.. Oh!
 
 Cette arrestation fut accueillie par les rires des
 employés de commerce et des petits garçons. Elle
@@ -334,7 +360,9 @@ populaire, un vieillard très triste, vêtu de noir et
 coiffé d'un chapeau de haute forme, s'approcha de
 l'agent et lui dit très doucement et très fermement,
 
-— Vous vous êtes mépris. Cet homme ne vous a
+à voix basse: —
+
+Vous vous êtes mépris. Cet homme ne vous a
 pas insulté.
 
 — Méêlez-vous de ce qui vous regarde, lui répondit
@@ -344,7 +372,9 @@ un homme proprement mis.
 Le vieillard insista avec beaucoup de calme et
 de ténacité. Et l'agent lui intima l'ordre de s'expliquer chez le commissaire.
 
-— Alors! que j'ai dit « Mort aux vaches! »
+Cependant Crainquebille s'écriait : —
+
+Alors! que j'ai dit « Mort aux vaches! »
 
 Il prononçait ces paroles étonnées quand madame
 Bayard, la cordonnière, vint à lui, les quatorze
@@ -355,8 +385,9 @@ sous dans la poche de son tablier.
 
 . Et voyant tout à coup sa voiture en fourrière, sa
 liberté perdue, l'abîime sous ses pas et le soleil
+éteint, Crainquebille murmura : —
 
-— Tout de même!
+Tout de même!
 
 Devant le commissaire, le vieillard déclara que,
 arrêté sur son chemin par un embarras de voitures,
@@ -371,7 +402,8 @@ passa la nuit au violon et fut transféré, le matin,
 dans le panier à salade, au dépôt. À
 La prison ne lui parut ni douloureuse, ni humiliante. Elle lui parut nécessaire. Ce qui le frappa en
 y entrant ce fut la propreté des murs et du carrelage.
-— Pour un endroit propre, c'est un endroit
+Il dit: —
+Pour un endroit propre, c'est un endroit
 propre. Vrai de vrai! On mangerait par terre.
 Laissé seul, il voulut tirer son escabeau:; mais il
 s'aperçut qu'il était scellé au mur. Il en exprima
@@ -381,7 +413,8 @@ S'étant assis, il tourna ses pouces et demeura dans +4
 l'étonnement. Le silence et la solitude l'accablaient.
 Il s'ennuyait et il pensait avec inquiétude à sa voiture mise en fourrière encore toute chargée de
 choux, de carottes, céleri, de mâche et de pissenlit.;
-— Où qu'ils m'ont étouffé ma voiture?
+Et il se demandait anxieux : —
+Où qu'ils m'ont étouffé ma voiture?
 Le troisième jour, il reçut la visite de son avocat,
 maître Lemerle, un des plus jeunes membres du
 barreau de Paris, président d'une des sections de la:
@@ -392,12 +425,14 @@ qui ne lui était pas facile, car il n'avait pas l'habi_ tude de la parole. Peut
 la tête d'un air méfiant à tout ce qu'il disait, et
 feuilletant des papiers, murmurait:
 — Hum! Hum! je ne vois rieu de tout cela au
+dossier.
 Puis, avec un peu de fatigue, il dit en frisant sa
-— Dans votre intérêt il serait peut-être préférable
+moustache blonde : ; —
+Dans votre intérêt il serait peut-être préférable
 d'avouer. Pour ma part j'es$time que votre système
 de dénégations absolues est d'une insigne maladresse. à
 Et dès lors Crainquebille eût fait des aveux s'il
-avait ce qu'il fallait avouer.
+avait su ce qu'il fallait avouer.
 .
 
 Le président Bourriche consacra six minutes
@@ -411,11 +446,13 @@ le silence et le président faisait lui-même les
 réponses; elles étaient accablantes. Il conclut:
 
 — Enfin, vous reconnaissez avoir dit: « Mort
+aux vaches! »
 
 Alors seulement l'inculpé Crainquebille tira de
 sa vieille gorge un bruit de ferraille et de carreaux
+cassés. —
 
-— J'ai dit: « Mort aux vaches! » parce que
+J'ai dit: « Mort aux vaches! » parce que
 
 M. l'agent a dit: « Mort aux vaches! » Alors j'ai
 dit: « Mort aux vaches! »
@@ -423,11 +460,14 @@ Il voulait faire entendre qu'étonné par l'imputation la plus imprévue, il ava
 répété les paroles étranges qu'on lui prêtait faussement et qu'il n'avait certes point prononcées. IL
 avait dit: « Mort aux vaches! » comme il eût dit::
 « Moi! tenir des propos injurieux, l'avez-vous
+croire ? »
 M. le président Bourriche ne le prit pas ainsi.
 — Prétendez-vous, dit-il, que l'agent a proféré ce
 cri le premier?
 Crainquebille renonça à s'expliquer. C'était trop À
-— Vous n'insistez pas. Vous avez raison, dit le;
+difficile. —
+Vous n'insistez pas. Vous avez raison, dit le;
+président.
 Et il fit appeler les témoins.
 L'agent 64, de son nom Bastien Matra, jura de À
 dire la vérité et de ne rien dire que la vérité. Puis
@@ -442,7 +482,9 @@ fois l'ordre de circuler, auquel il refusa d'obtem-
 
 . pérer. Et sur ce que je l'avertis que j'allais verba-
 
-, ce qui me sembla être injurieux.
+liser, ilme répondit en criant : « Mort aux vaches! » ,
+
+ce qui me sembla être injurieux.
 
 Cette déposition, ferme et mesurée, fut écoutée
 
@@ -450,13 +492,14 @@ avec une évidente faveur par le Tribunal. La
 défense avait cité madame Bayard, cordonnière,
 et M. David Matthieu, médecin en chef de
 l'hôpital Ambroise Paré, officier de la Légion
-d'honneur. Madame Bayard n'avait rien ni
+d'honneur. Madame Bayard n'avait rien vu ni
 entendu. Le docteur Matthieu se trouvait dans la
 
 . foule assemblée autour de l'agent qui sommait le
 marchand de circuler. Sa déposition amena un
+incident. —
 
-— J'ai été témoin de la scène, dit-il. J'ai remarqué
+J'ai été témoin de la scène, dit-il. J'ai remarqué
 que l'agent s'était mépris: il n'avait pas été insulté.
 Je m'approchai et lui en fis l'observation. L'agent
 
@@ -470,16 +513,18 @@ M. le docteur Matthieu ne vous a-t-il pas fait
 observer que vous vous mépreniez?
 
 — C'est-à-dire, monsieur le président, qu'il m'a
+insulté. —
 
-— Que vous a-t:il dit?
+Que vous a-t:il dit?
 
 — Il m'a dit: « Mort aux vaches! »
-Une rumeur et des rires s'élevèrent dans l'audi-
-— Vous pouvez vous retirer, dit le président
+Une rumeur et des rires s'élevèrent dans l'auditoire. —
+Vous pouvez vous retirer, dit le président
 avec précipitation.
 Et il avertit le public que si ces manifestations
 indécentes se reproduisaient, il ferait évacuer la
 salle. Cependant la défense agitait triomphalement
+les manches de sa robe, et l'on pensait en ce
 moment que Crainquebille serait acquitté.
 Le calme s'étant rétabli, maître Lemerle se leva.;
 Il commença sa plaidoirie par l'éloge des agents de
@@ -488,6 +533,7 @@ la Préfecture, « ces modestes serviteurs de la société,
 fatigues et affrontent des périls incessants, et qui
 pratiquent l'héroïsme quotidien. Ce sont d'anciens
 soldats, et qui restent soldats. Soldats, ce mot dit
+tout... »
 Et maître Lemerle s'éleva, sans effort, à des considérations très hautes sur les vertus militaires. Il
 était de ceux, dit-il, « qui ne permettent pas qu'on
 touche à l'armée, à cette armée nationale à laquelle
@@ -497,11 +543,13 @@ Maître Lemerle, en effet, était lieutenant dans la
 réserve. Il était aussi candidat nationaliste dans le
 quartier des Vieilles-Haudriettes. à
 
-« Non certes, je ne méconnais pas les services
+Il poursuivit : «
+
+Non certes, je ne méconnais pas les services
 modestes et précieux que rendent journellement les
 gardiens de la paix à la vaillante population de
 Paris. Et je n'aurais pas consenti à vous présenter,
-messieurs, la défense de Crainquebille si j'avais
+messieurs, la défense de Crainquebille si j'avais vu
 en lui l'insulteur d'un ancien soldat. On accuse
 mon client d'avoir dit: « Mort aux vaches! » Le
 sens de cette phrase n'est pas douteux. Si vous
@@ -533,8 +581,8 @@ trop fort, au délire de la persécution.
 dans sa bouche, le caractère d'un délit. Crain- À
 quebille est l'enfant naturel d'une marchande am-:
 bulante, perdue d'inconduite et de boisson, il est
-alcoolique. Vous le voyez ici abruti par soixante
-ans de misère. Messieurs, vous direz qu'il est irres-
+né alcoolique. Vous le voyez ici abruti par soixante
+ans de misère. Messieurs, vous direz qu'il est irresponsable.
 Maître Lemerle s'assit et M. le président Bourriche;
 lut entre ses dents un jugement qui condamnaïit
 Jérôme Crainquebille à quinze jours de prison et
@@ -549,6 +597,7 @@ dit qu'il m'arriverait ce qui m'arrive!.…
 Puis il fit cette réflexion:
 — Ils parlent trop vite, ces messieurs. Ils parlent
 bien mais ils parlent trop vite. On peut pas s'expliquer avec eux... Cipal, vous trouvez pas qu'ils
+parlent trop vite ?
 
 Mais le soldat marchait sans répondre ni tourner
 la tête.
@@ -572,7 +621,7 @@ laquelle ils ne songeaient plus. Seul M. Jean Lermite, graveur à l'eau-forte, q
 et d'entendre.
 Passant son bras sur l'épaule de maître Joseph
 — Ce dont il faut louer le président Bourriche,
-lui dit-il, c'est d'avoir se défendre des vaines
+lui dit-il, c'est d'avoir su se défendre des vaines
 curiosités de l'esprit et se garder de cet orgueil
 intellectuel qui veut tout connaître. En opposant
 l'une à l'autre Les dépositions contradictoires de;
@@ -599,7 +648,7 @@ travail, il pensait les avoir très bien observés.
 Mais le lendemain, ayant parlé de cette affaire à
 un de ses amis qui y avait été présent et qui même
 y avait pris part, il fut contredit par cet ami sur.
-tous les points. Réfléchissant alors à la difficulté. « de connaître la vérité sur des événements lointains, quand il avait se méprendre sur ce qui se
+tous les points. Réfléchissant alors à la difficulté. « de connaître la vérité sur des événements lointains, quand il avait pu se méprendre sur ce qui se
 passait sous ses yeux, il jeta au feu le manuscrit de
 son histoire.
 Si les juges avaient les mêmes scrupules que
@@ -619,13 +668,14 @@ ses jugements égalent en autorité les commandements de l'Église. Ses sentence
 J'entends qu'il les tire d'un certain nombre de
 sacrés canons. Voyez, par exemple, qu'il classe les
 témoignages non d'après les caractères incertains
+et trompeurs de la vraisemblance et de l'humaine
 vérité, mais d'après des caractères intrinsèques,
 permanents et manifestes. Il les pèse au poids des
 armes. a-t-il rien de plus simple et de plus sage à
 la fois? Il tient pour irréfutable le témoignage d'un
 gardien de la paix, abstraction faite de son humanité et conçu métaphysiquement en tant qu'un
 numéro matricule et selon les catégories de la
-police idéale. Non pas que Matra (Bastien), à
+police idéale. Non pas que Matra (Bastien), né à
 … Cinto-Monte (Corse), lui paraisse incapable d'erreur.
 
 Il n'a jamais pensé que Bastien Matra fût doué d'un
@@ -635,7 +685,7 @@ reuse. À vrai dire, il ne considère pas Bastien Matra,
 mais l'agent 64.— Un homme est faillible, pense-t-il.
 .Pierre et Paul peuvent se tromper. Descartes et
 Gassendi, Leibnitz et Newton, Bichat et Claude
-Bernard ont se tromper. Nous nous trompons
+Bernard ont pu se tromper. Nous nous trompons
 tous et à tout moment. Nos raisons d'errer sont;
 innombrables. Les perceptions des sens et les
 jugements de l'esprit sont des sources d'illusion et
@@ -713,13 +763,13 @@ humaine et sensible. On l'administre avec des;
 — règles fixes et non avec les frissons de la chair et
 les clartés de l'intelligence. Surtout ne lui demandez pas d'être juste, elle n'a pas besoin de l'être
 puisqu'elle est justice, et je vous dirai même que
-l'idée d'une justice juste n'a germer que dans la
+l'idée d'une justice juste n'a pu germer que dans la
 tète d'un anarchiste. Le président Magnaud rend,
 il est vrai, des sentences équitables. Maïs on les lui
 casse, et c'est justice.
 
 Le vrai juge pèse les témoignages au poids des
-armes. Cela s'est dans l'affaire Crainquebille, et
+armes. Cela s'est vu dans l'affaire Crainquebille, et
 dans d'autres causes plus célèbres.
 
 Ainsi parla M. Jean Lermite, en parcourant d'un
@@ -733,7 +783,7 @@ que M. le Président Bourriche se soit élevé jusqu'à
 une si haute métaphysique. A mon sens, en admettant le témoignage de l'agent 64 comme l'expression
 
 . dela vérité, il fit simplement ce qu'il avait toujours
-— faire. C'est dans limitation qu'il faut chercher
+vu — faire. C'est dans limitation qu'il faut chercher
 3 la raison de la plupart des actions humaines. En se
 conformant à la coutume on passera toujours pour
 ; un honnête homme. On appelle gens de bien ceux
@@ -756,7 +806,7 @@ sa pensée, un auguste mystère, un de ces articles
 de foi auxquels les croyants adhèrent sans les comprendre, une révélation obscure, éclatante, adorable et terrible.
 Ce pauvre vieil homme se reconnaissait coupable:
 d'avoir mystiquement offensé l'agent 64, commele
-petit garçon qui au catéchisme se reconnaît coupable du péché d'Ëve. lui était enseigné, par son
+petit garçon qui va au catéchisme se reconnaît coupable du péché d'Ëve. II lui était enseigné, par son
 arrêt, qu'il avait crié: « Mort aux vaches! » C'était
 donc qu'il avait crié « Mort aux vaches! » d'une
 . façon mystérieuse, inconnue de lui-même. Il était à.
@@ -780,16 +830,19 @@ Nous n'avons pas trop à nous plaindre.
 — Pour ça, on peut dire que ces messieurs ont été
 bien doux, bien polis; pas un gros mot. J'aurais
 pas cru. Etle cipal avait mis des gants blancs. Vous
-avez pas?
-— Tout pesé, nous avons bien fait d'avouer.
-— Crainquebille, j'ai une bonne nouvelle à vous
+avez pas? vu —
+Tout pesé, nous avons bien fait d'avouer.
+— Possible. —
+Crainquebille, j'ai une bonne nouvelle à vous
 annoncer. Une personne charitable, que j'ai inté-
 . ressée à votre position, m'a remis pour vous une
 somme de 50 francs qui sera affectée au payement
 de l'amende à laquelle vous avez été condamné.
 — Alors quand que vous me donnerez les
-— Ils seront versés au greffe. Ne vous en inquiétez
-— C'est égal. Je remercie tout de même la personne.
+5o francs ? —
+Ils seront versés au greffe. Ne vous en inquiétez
+pas. —
+C'est égal. Je remercie tout de même la personne.
 Et Crainquebille méditatif murmura:
 — C'est pas ordinaire ce qui m'arrive.
 — N'exagérez rien, Crainquebille. Votre cas n'est
@@ -816,15 +869,18 @@ son cri familier: Des choux, des navets, des
 carottes! Une vieille ménagère qui s'était approchée, lui disait en tâtant des céleris:
 — Qu'est-ce qui vous est donc arrivé, père Crainquebille? Il y a bien trois semaines qu'on ne vous
 a pas vu. Vous avez été malade? Vous êtes un peu
-— Je vas vous dire, m'ame Maiïlloche, j'ai fait le À
+pâle. —
+Je vas vous dire, m'ame Maiïlloche, j'ai fait le À
+rentier.
 Rien n'est changé dans sa vie, à cela près qu'il à
-chez le troquet plus souvent que d'habitude,
+va chez le troquet plus souvent que d'habitude,
 parce qu'il a l'idée que c'est fête, et qu'il a fait
 connaissance avec des personnes charitables. Il
 rentre, un peu gai, dans sa soupente. Étendu dans
 le plumard, il ramène sur lui les sacs que lui
 prêtés le marchand de marrons du coin et qui lui
 servent de couverture, et il songe: « La prison, il
+n'y a pas à se plaindre ; on y a tout ce qui vous
 faut. Mais on est tout de même mieux chez soi. »
 Son contentement fut de courte durée. Il s'aperçut vite que les clientes lui faisaient grise mine.
 — Des beaux céleris, m'ame Cointreau!
@@ -871,7 +927,7 @@ quebille qu'en simulant un haut-le-cœur. Et le vieux à
 marchand ambulant, ressentant l'affront, hurla
 Madame Laure en laissa tomber son chou vert
 — Eh! done, vieux cheval de retour! sort à
-de prison, et insulte les personnes!
+de prison, et ça insulte les personnes!
 Crainquebille, s'il avait été de sang-froid, n'au
 rait jamais reproché à madame Laure sa condition.
 Il savait trop qu'on ne fait pas ce qu'on veut dans À
@@ -923,11 +979,11 @@ Alors! parce qu'on avait été mis pour quinze
 vendre des poireaux! Est-ce que c'était juste?
 Est-ce qu'il y avait du bon sens à faire mourir de
 
-faim un brave homme parce qu'il avait des
+faim un brave homme parce qu'il avait eu des
 difficultés avec les flics? S'il ne pouvait plus vendre
 ses légumes, il n'avait plus qu'à crever.
 Comme le vin maltraité, il tournait à l'aigre.
-Après avoir « des mots » avec madame Laure, il à
+Après avoir eu « des mots » avec madame Laure, il à
 
 en avait maintenant avec tout le monde. Pour un
 rien, il disait leur fait aux chalandes, et sans mettre
@@ -961,7 +1017,8 @@ sobre, il s'émerveillait lui-même de ce changement.
 — J'ai jamais été fricoteur, disait-il. Faut croire
 : qu'on devient moins raisonnable en vieillissant.
 : Parfois il jugeait sévèrement son inconduite et sa
-— Mon vieux Crainquebille, t'es plus bon que
+paresse : —
+Mon vieux Crainquebille, t'es plus bon que
 pour lever le coude.
 
 Parfois il se trompait lui-même et se persuadait
@@ -991,7 +1048,7 @@ humain, qui, durant un demi-siècle, porta, sur son
 soucis, la fraîche moisson des jardins potagers. Et (0
 secouant la tête il soupira: 1} NE
 — Non! j'ai plus le courage que j'avais. Je suis
-le fini. Tant la cruche à l'eau qu'à la fin elle se 710)
+le fini. Tant va la cruche à l'eau qu'à la fin elle se 710)
 5 casse. Et puis, depuis mon affaire en justice, je
 n'ai plus le même caractère. Je suis plus le même AVES
 homme, quoi!
@@ -1023,6 +1080,7 @@ de marrons, il se rappela les deux semaines durant À
 lesquelles le gouvernement lui avait donné le vivre
 
 et le couvert. Il envia le sort des prisonniers, qui
+ne souffrent ni du froid ni de la faim, et il lui vint
 une idée:
 
 — Puisque je connais le truc, pourquoi que je
@@ -1061,6 +1119,7 @@ traits de son visage, encore grossis par l'ombre du
 4 sergot, un homme d'une quarantaine d'années.
 : Crainquebille s'approcha doucement de lui et,
 à d'une voix hésitante et faible, lui dit:
+— Mort aux vaches!
 Puis il attendit l'effet de cette parole consacrée.
 … Mais elle ne fut suivie d'aucun effet. Le sergot
 . resta immobile et muet, les bras croisés sous son
@@ -1088,7 +1147,7 @@ Le sergot secoua la tête sous son capuchon
 
 — S'il fallait empoigner tous les poivrots qui
 
-disent ce qui n'est pas à dire, y en aurait de l'ouvrage!.. Et de quoi que servirait?
+disent ce qui n'est pas à dire, y en aurait de l'ouvrage!.. Et de quoi que ça servirait?
 
 Crainquebille, accablé par ce dédain magnanime,
 demeura longtemps stupide et muet, les pieds.
@@ -1104,9 +1163,12 @@ Le sergot répondit avec une austère douceur:
 chose, ce n'était pas à dire, parce que quand un;
 homme fait son devoir et qu'il endure bien des À
 souffrances, on ne doit pas l'insulter par des paroles futiles.. Je vous réitère de passer votre
+chemin.
 
 Crainquebille, la tête basse et les bras ballants,
 s'enfonça sous la pluie dans l'ombre.
+
+TABLE
 
 CxaPrTRE IL. L'aventure de Crainquebille......
 CxaAPITRE ll. Crainquebille devant la justice....
@@ -1119,8 +1181,11 @@ première édition le jeudi 9 octobre 1902
 à l'Imprimerie de Suresnes
 à 9, rue du Pont
 
+Mets :
+
 Nous sommes heureux d'annoncer les œuvres d'Ana-
 A tole France éditées en éditions d'art par M. Pelletan:
+A mari
 
 Texte grec et traduction nouvelle de M. A. BELLESSORT
 précédée d'une
@@ -1165,6 +1230,7 @@ Un exemplaire — numéro 1 — sur peau de vélin, contenant
 tous les dessins originaux, avec une double suite d'é-
 preuves d'artiste signées, sur japon ancien et sur chine,
 plus une collection d'épreuves de toutes les gravures sur À
+parchemin ;
 Un exemplaire — numéro 2 — sur peau de vélin, avec une
 double suite d'épreuves d'artiste signées, sur japon ancien:
 . et sur chine, plus une collection d'épreuves de toutes les
@@ -1182,11 +1248,16 @@ Il a été tiré en outre
 17 collections d'épreuves de toutes les gravures, dont une
 sur parchemin, 6 sur japon ancien,.et 10 sur chine. “4
 
+CHARLES
+
 précédée d'une
 par M. Anatole France, de l'Académie française
 25 compositions de STEINLEN, dont 5 hors texte
+en couleurs
 
 Un volume quarto, tirage limité à 127 exemplaires
+
+numérotés.
 
 Établi spécialement pour l'Exposition Universelle
 
@@ -1213,6 +1284,8 @@ Il a été tiré en outre:
 
 15 collections d'épreuves d'artiste signées, de toutes les
 
+gravures, dont :
+
 5 sur japon ancien, au prix net de 125 francs
 
 10 sur chine, au prix net de 100 francs
@@ -1235,6 +1308,7 @@ tous les dessins originaux, avec une double suite « d'épreuves d'artiste, sur 
 Un exemplaire — numéro 2 — sur whatman, contenant une
 aquarelle sur chacun des faux-titres — soit cinq, — avec
 une double suite d'épreuves d'artiste, sur japon et sur
+chine;
 
 23 exemplaires — numéros 3 à 25 — sur japon ancien ou
 sur grand vélin des papeteries du Marais, contenant une à
@@ -1261,6 +1335,7 @@ sur bois par Florian
 98 illustrations de BELLERY-DESFONTAINES, gravées:
 è par Froment
 38 compositions dessinées et gravées
+par FRÉDÉRIC FLORIAN
 31 compositions de SxEINLEN, gravées
 par les deux Froment
 gravécs par Émile Froment
@@ -1283,18 +1358,36 @@ droits politiques des fonctionnaires; un cahier de
 
 CHARLES GuIEysse. — Les Universités Populaires et le mouvement ouvrier, deuxième cahier
 de la troisième série; l'université populaire institution
-ouvrière; les intellectuels dans les U. P.; vie et fonctionnement de l'U. P.; l'avenir des U. P.; un cahier de
+ouvrière;
+de classe pour la liberté; l'Église et les
+force ouvrière ;
+
+les intellectuels dans les U. P.;
+l'éducation artistique ;
+
+vie et fonctionnement de l'U. P.; l'avenir des U. P.; un cahier de
 72 pages, un franc
 
 Au commencement du même cahier, Charles Péguy,
+vraiment vrai.
 
 Cahiers de la Quinzaine 5 2%
 Gzorces Sorez. — De l'Église et de l'État,
 fragments, troisième cahier de la troisième série, un
 cahier de 72 pages, un franc
-question de méthode; préface, République et Socia- À
-lisme; le mouvement rural; revision nécessaire; évolu--
-knecht et la tactique; grève générale et révolution; le …
+JEAN JAURÈS. — Études Socialistes : introduction,
+question de méthode;
+
+novembre; :
+
+préface, République et Socia- À
+lisme; le mouvement rural;
+ébauches ;
+
+revision nécessaire; évolu--
+knecht et la tactique;
+socialisme et les privilégiés; les raisons de majorité ;
+grève générale et révolution; le …
 but; le socialisme et la vie; de la propriété individuelle
 les radicaux et la propriété individuelle; propriété individuelle et code bourgeois; la propriété individuelle.
 et l'impôt; la propriété individuelle et le droit succes
@@ -1318,15 +1411,33 @@ cahier de la troisième série, un cahier de 72 pages,
 - un franc
 Dans le même cahier: une lettre de Maurice Bouchor;:
 Charles Péguy, Racine, l'affaire Téry, une lettre
-; Septième cahier.— Polémiques et dossiers: M. Gus__ tave Téry: réponse de M. Gustave Téry; réponses
+Gustave Téry. ;
+Septième cahier.— Polémiques et dossiers: M. Gus__ tave Téry: réponse de M. Gustave Téry; réponses
 particulières à M. Gustave Téry; une lettre de M. Gallouédec; un cahier de 72 pages, épuisé,
 n'existe plus que dans les collections complètes.
 : Dans le même cahier: Gustave Hervé, l'Anniversaire
-de Wagram; à nos amis de l'Yonne; Félicien Challaye,
+de Wagram;
+incriminé, publié dans le Travailleur Socialiste de
+à nos amis de l'Yonne;
+
+Bilan bref;
+
+Félicien Challaye,
+Courrier d''Indo-Chine.
+daté de novembre 1901; un deuxième courrier daté de
+novembre 1901 ;
+
+La Grève ;
+
+complètes, il n'en reste aucun exemplaire ;
+
 BERNARD Lazare. — L'Oppression des Juifs dans
 ; l'Europe orientale, les Juifs en Roumanie, huitième
 cahier de la troisième série, un cahier de 116 pages,
+deux francs :
 Dans le même cahier: Georges Sorel et Charles
+Jean Coste;
+
 Tozsror. — Une lettre inédite, adressée à Romain
 Rolland, neuvième cahier de la troisième série, un
 cahier de 36 pages, un franc
@@ -1347,8 +1458,10 @@ Douzième cahier. — Monographies, Personnalités, un “4
 cahier de 72 pages, un franc
 écrivain, treizième cahier de la troisième série, un
 cahier de 88 pages, un franc
+Quatorzième cahier. — Georges Sorel, Socialismes ;
 nationaux; Félicien Challaye, la Russie oue de Vladi
 vostock, journal d'un expulsé, un cahier de 72 pages,
+à un franc
 la liberté par l'étude; la loi est morte, mais le juge est
 vivant; vol domestique; les juges intègres; discours “2
 pour la liberté, quinzième cahier de la troisième série,
@@ -1361,16 +1474,19 @@ troisième série, un cahier de 72 pages, un franc
 . Félicien Challaye.— Impressions sur la vie japonaise.
 Edmond Bernus. — La Russie vue de la Vistule.
 Jean Deck. — Courrier de Finlande.
+2e Dix-huitième cahier.— Personnalités, Monographies,
 un cahier de 72 pages, un franc
 ; Dossier Gohier; ligue française pour la défense des
 Droits de l'Homme et du Citoyen; élection Beauregard;
 à élections dans l'Yonne; René Salomé, courrier de
+Belgique.
 PIERRE QuirLarRD. — Pour l'Arménie, mémoire et
 dossier, dix-neuvième cahier de la troisième série, un
 fort cahier de 168 pages, trois francs
 Vingtième cahier. — Les Universités Populaires
 1900-1901, II, Départements, préface de Charles
 Guieysse, un cahier de 156 pages, deux francs
+départements.
 Dans le même cahier, Louise Lévi, Rectification.
 JEAN DECK.— Pour la Finlande, mémoire et docu-
 ; ments, vingt-et-unième cahier de la troisième série, un
@@ -1381,15 +1497,19 @@ Pour et contre les Congrégations, dossier: appel du
 
 Cahiers de la Quinzaine
 M. René Goblet à l'Éclair; une lettre de M. Goblet au
-Progrès de la Somme; une lettre de M. Gabriel Monod; à Le à
+Progrès de la Somme;
+tout dévoué; de Bernard-Lazare une consultation, La loi
+adressée mon cher Péguy, signée bien votre ; annexe :
+une lettre de M. Gabriel Monod; à Le à
 une importante consultation de Bernard Lazare: La loi RE:
 et les congrégations; une lettre de M. Gabriel Monod
 au Siècle: une lettre de M. Michel Bréal; un article de À
 Jaurès; une citation de M. Francis de Pressensé; deux
 citations de M. Ferdinand Buisson; une citation de
+Paul Guieysse.
 Les Cahiers servent des abonnements ordinaires à
 vingt francs et des abonnements de propagande à
-douze francs. Il de soi qu'il n'y a pas une seule A
+douze francs. Il va de soi qu'il n'y a pas une seule A
 différence de service entre ces différents abonnements.
 Nous voulons seulement que nos cahiers soient acces
 sibles à tout le monde également. à
@@ -1413,10 +1533,12 @@ Nos Cahiers sont édités par des souscriptions men-:
 suelles régulières et par des souscriptions extraordi-
 . naires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
+demeurent libres.
+ERA Nous servons :
 à des abonnements de souscription à cent francs;
 des abonnements ordinaires à vingt francs;
 et des abonnements de propagande à douze francs.
-Il de soi qu'il n'y a pas une seule différence de
+Il va de soi qu'il n'y a pas une seule différence de
 service entre ces différents abonnements. Nous vou-
 - lons seulement que nos cahiers soient accessibles à tout
 RS. le monde également.
@@ -1426,7 +1548,9 @@ propagande est donc sensiblement inférieur au prix
 de revient.
 Nous ne consentons des abonnements de propagande
 que pour la France.
-- Nous acceptons que nos abonnés paient leur abonne13 ment par mensualités de un ou deux francs.
+Nos cahiers étant très pauvres, nous ne servons plus
+d'abonnements gratuits. -
+Nous acceptons que nos abonnés paient leur abonne13 ment par mensualités de un ou deux francs.
 Pour savoir ce que sont les Cahiers de la Quinzaine,
 be. il suffit d'envoyer un mandat de trois francs cinquante
 1% à M. André Bourgeois, administrateur des cahiers,
@@ -1440,5 +1564,6 @@ M. André Bourgeois, administrateur des cahiers, +4
 reçoit pour l'administration et pour la librairie tous.
 les jours de la semaine, le dimanche excepté, — de
 huit heures à onze heures et de une heure à sept
+heures.
 M. Charies Péguy, gérant des cahiers, reçoit pour À
 la rédaction le jeudi soir de deux heures à cinq heures.

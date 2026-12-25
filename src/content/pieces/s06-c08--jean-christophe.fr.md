@@ -5,7 +5,7 @@ lang: fr
 title: Jean-Christophe. III. L'adolescent
 author: romain-rolland
 isAvertissement: false
-wordCount: 55582
+wordCount: 53778
 sourceProvenance: "Wikisource (L’Adolescent (Jean-Christophe)/I La Maison Euler; L’Adolescent (Jean-Christophe)/II Sabine; L’Adolescent (Jean-Christophe)/III Ada, status=validated); pulled 2026-06-19"
 ---
 
@@ -554,6 +554,8 @@ Elle courut à lui pour l'empêcher :
 Du premier coup, il ramena, triomphant, le bouton qu'il voulait. Il lui en fallait d'autres. Il voulut continuer de fouiller ; mais elle lui arracha la boîte des mains, et, se piquant d'amour-propre, elle se mit elle-même à chercher.
 
 Le jour baissait. Elle s'approcha de la fenêtre. Christophe s'assit à quelques pas ; la fillette grimpa sur ses genoux. Il feignait d'écouter son verbiage, et y répondait distraitement. Il regardait Sabine, qui se savait regardée. Elle se penchait sur la boîte. Il apercevait sa nuque et un peu de sa joue. --- Et tandis qu'il la regardait, il vit qu'elle rougissait. Et il rougit aussi.
+
+à ; À eu Nyse
 
 L'enfant parlait toujours. Personne ne lui répondait. Sabine ne bougeait plus. Christophe ne voyait pas ce qu'elle faisait : il était sûr qu'elle ne faisait rien, elle ne regardait même pas la boîte qu'elle tenait. Le silence se prolongeait. La petite fille inquiète se laissa glisser des genoux de Christophe :
 
@@ -1432,6 +1434,7 @@ Brusquement, au milieu de ces grogneries boudeuses, la gaieté reprenait, bruyan
 Et malgré tout, ils s'aimaient, ils s'aimaient de tout leur cœur. Ada était aussi sincère que Christophe dans son amour. Pour ne pas reposer sur une sympathie de l'esprit, cet amour n'en était pas moins vrai ; il n'avait rien de commun avec la passion basse. C'était un bel amour de jeunesse ; et si sensuel qu'il fût, il n'avait rien de vulgaire, parce que tout était jeune en lui ; il était naïf, presque chaste, lavé par l'ingénuité brûlante du plaisir. Bien que Ada ne fût pas, à beaucoup près, aussi ignorante que Christophe, elle avait encore le divin privilège d'un cœur et d'un corps adolescents, cette fraîcheur des sens, limpide et vive comme un ruisseau, qui donne presque l'illusion de la pureté, et que rien ne remplace. Égoïste, médiocre, insincère dans la vie ordinaire, --- l'amour la rendait simple, vraie, presque bonne ; elle arrivait à comprendre la joie que l'on pouvait trouver à s'oublier pour un autre. Christophe le voyait avec ravissement ; et il aurait voulu mourir pour elle. Qui peut dire tout ce qu'une âme aimante apporte, dans son amour, de ridicule et touchante illusion ! Et l'illusion naturelle de l'amoureux était encore centuplée chez Christophe par le pouvoir illusoire, inné à tout artiste. Un sourire de Ada avait pour lui des significations profondes ; un mot affectueux était la preuve de sa bonté de cœur. Il aimait en elle tout ce qu'il y avait de bon et de beau dans l'univers. Il l'appelait son moi, son âme, son être. Ils pleuraient d'amour ensemble.
 
 Ce n'était pas seulement le plaisir qui les liait ; c'était une poésie indéfinissable de souvenirs et de rêves, --- les leurs ? ou ceux des êtres qui avaient aimé avant eux, qui avaient été avant eux, --- en eux --- ?... Ils gardaient sans se le dire, sans le savoir peut-être, la fascination des premières minutes où ils s'étaient rencontrés dans le bois, des premiers jours, des premières nuits passées ensemble, ces sommeils, dans les bras l'un de l'autre, immobiles, sans pensée, noyés dans un torrent d'amour et de joie silencieuse. De brusques évocations, des images, des pensées sourdes, dont le frôlement les faisait secrètement pâlir et fondre de volupté, les entouraient comme d'un bourdonnement d'abeilles. Lumière brûlante et tendre... Le cœur défaille et se tait, accablé par une douceur trop grande. Silence, langueur de fièvre, sourire mystérieux et las de la terre qui frissonne aux premiers soleils du printemps... Un frais amour de deux corps juvéniles est un matin d'avril. Il passe comme avril. La jeunesse du cœur est un déjeuner de soleil.
+XII
 
 Rien n'était mieux fait pour resserrer l'amour de Christophe pour Ada, que la façon dont les autres le jugeaient.
 

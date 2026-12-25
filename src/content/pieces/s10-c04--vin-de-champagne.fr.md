@@ -5,7 +5,7 @@ lang: fr
 title: Vin de Champagne
 author: pierre-hamp
 isAvertissement: false
-wordCount: 37901
+wordCount: 32769
 ocrSource: "Moved 2026-05-25 from conflated s10-c04--la-peine-des-hommes.fr.md (entire cahier OCR; running headers alternate 'la peine des hommes' [series title] / 'VIN DE CHAMPAGNE' [volume title]). The cahier is in fact a single Hamp novel titled Vin de Champagne in the series La peine des hommes."
 translationNotes: "OCR garble remains throughout. Le cahier constitue le volume Vin de Champagne dans la série romanesque de Hamp La peine des hommes. La pièce sœur s10-c04--la-peine-des-hommes.fr.md est ramenée à un stub : c'est le titre de série, non une pièce distincte."
 ---
@@ -14,8 +14,10 @@ se paraissant seize fois par an
 rue de la Sorbonne, au rez-de-chaussée
 
 Nous avons publié dans nos éditions antérieures et
+à Ma : NOTA
 dans nos cinq premières séries, 1900-1904, un si
 grand nombre de documents, de textes formant dos
+siers, de renseignements et de commentaires; — un
 si grand nombre de cahiers de lettres, — nouvelles,
 romans, drames, dialogues, poèmes et contes; — un
 si grand nombre de cahiers d'histoire et de philo
@@ -53,6 +55,7 @@ NUE étant naturellement composé en grandes SUR
 y déterminée, en chiffres arabes, de sorte
 À que par exemple doit évidemment se
 4% lire dix-septième cahier de la cinquième RAS
+série ;
 Lea PAU faut, la date du fini d'imprimer, ou, à son
 : care quand il y a lieu, c'est-à-dire pour nos pes
 LEE à éditions antérieures et pour nos cinq pre- Vars
@@ -74,6 +77,7 @@ vendait à la lumière. Accroupis sur leur marche de
 … pierre ou assis devant leur vitrine, les boutiquiers dirent MePeoe
 bonsoir aux gens qui passaient.
 La rue de Charleville, route nationale 39 de
+Mann. »
 Montreuil-sur-Mer à Mézières, descendait vers l'Oise.
 Le maire d'Hornis, marchand de vins et liqueurs, la (
 _remontait, gagnant son entrepôt signalé par une grappe
@@ -132,9 +136,11 @@ REG frais de la tenue traditionnelle et servait ses clients tête à
 couverte, en bras de chemise.
 - Flapont gagnait sa demeure parmi cette déférence
 Lines gens établis que la fraîcheur gardait au pas des #0
-… Les forêts profondes autour de la ville chassaient une
+portes. …
+Les forêts profondes autour de la ville chassaient une
 brise humide. L'haleine divine des nymphes craïntives ne
 — venait, du lointain mystérieux, caresser les boutiquiers
+au repos.
 Trois couleurs enluminaient le paysage: le rougedes
 murs en briques, le bleu des toits d'ardoises et le vert
 perdu des arbres lointains. ANAL
@@ -146,6 +152,7 @@ de deuil commençaient les illustrations en couleur du CRIE
 … crépuscule, mais un voile gris tiré par la brise cacha les
 … belles images que le vent qui dessine et le soleil qui à
 Les peint recopient chaque soir depuis le commencement
+du monde.
 ne resta plus que, là-bas, derrière la masse d'arbres Fly
 
 noire sur la terre noire, une clarté de lac limpide. La
@@ -187,11 +194,12 @@ tu es maudit,
 “7 Je la nuit massive, une allumette flamba à un
 mètre du sol, éclairant deux faces d'enfants séparées
 per la longueur de leurs cigarettes bout à bout. Ils re-
-43% Partirent, silencieux comme des chats, étant nu-pieds.
+43% Partirent, silencieux comme des chats, étant nu-pieds. EU
 La braise de leur tabac dansait en luciole près de terre.
 Apprentis de treize ans, ils réveillaient les verriers de
 l'équipe de minuit.
 . Au coin de la rue de la République ils crièrent
+« Hé! Bourru! En route! »
 Tournant par la rue Henri-Martin, ils appelèrent
 Leboin, puis Charlet dans la rue de Vervins. D'autres UN
 0 appels d'enfants: « En route! » bien distincts dans le a
@@ -212,6 +220,7 @@ astre. Les bouches ouvraient sur une estrade circulaire
 en maçonnerie qu'ils occupaient formés en équipe de et
 trois hommes par feu; leur place — chacun sa place
 …. — marquée par un dallage en éventail, la poignée au au
+brasier.
 Les trente-six hommes et les vingt-quatre porteurs de MoUx
 sg. la coupe de quatre heures passaient le travail aux!
 A trente-six hommes et aux vingt-quatre porteurs de la
@@ -237,6 +246,7 @@ Serrer les mâchoires leur est une fatigue. Ils simplifient
 et donnent leur figure nue à la caresse des flammes. "4
 Les pommettes brûlent, une croûte rouge les cicatrise.
 De la viande au même point — « à point » — serait
+bonne à manger.
 A six mètres du four, au bord de la « place » tra
 vaillent les deux autres hommes de l'équipe: le souf
 fleur et son aide, le « grand garçon ». L'espace réduit "4
@@ -344,7 +354,8 @@ Pisi tait à l'offrir aux ménagères pour faire la soupe. Bon
 ouvrier, la poitrine creusée par quinze ans de métier,
 on comprenait chez cet homme desséché par le vent
 … éternel de ses poumons, le besoin de la pluie de.
-…. Elle passait en lui comme en un filtre; avalée fraîche,
+boisson. ….
+Elle passait en lui comme en un filtre; avalée fraîche,
 elle ressortait tiède par tous les pores.
 Onhi reprochait de porter plusieurs jours son tricot
 lessivé de sueur et, par cela, de sentir mauvais. Les
@@ -398,7 +409,7 @@ four, le directeur s'assurait de l'activité du travail au “20
 uit des coups de voix et de barres de fer de l'équipe
 en bataille avec le feu prisonnier. Ne
 Sur les têtes des trente-six hommes mouillés à grande À
-sueur gravitait l'univers des planètes élevé par les por-
+sueur gravitait l'univers des planètes élevé par les porteurs d'astres.
 A travers les claires-voies, la campagne humide
 oufflait sur les hommes épuisés la fraîcheur d'un beau Ni
 matin. Les enfants aux pieds usés accéléraient encore A
@@ -409,8 +420,8 @@ pâlies, comme peureuses à son approche. 1 NE
 Quatre heures du matin. Le travail cessa; vingt me
 nutes de repos coupaient les huit heures. Amoureux du
 froid, mais prudents, les ouvriers fermaient leur paletot: “ARE
-sur leur poitrine inondée avant de s'asseoir sous les ou-
-) Les souflleurs ne mangeaient pas: souffler après
+sur leur poitrine inondée avant de s'asseoir sous les ouvertures. )
+Les souflleurs ne mangeaient pas: souffler après
 avoir mangé fait vomir. Ils buvaient. Charlet renversait “RE
 dans sa bouche un litre où la boisson soulevée battait Root
 … le verre comme un torrent ses roches. Les enfants mor-
@@ -460,6 +471,8 @@ pour plusieurs jours. -
 
 Re. M. Berteaux, le chef de cour, distribuait du travail
 
+aux autres.
+
 ê p. La porte du directeur claqua. M. Brizet, maître ver-
 … rier, frais levé, bouclait la ceinture de son veston de
 NS: … chasse en haut du perron de quatre marches. Les embalDe leurs le saluèrent. Il toucha sa casquette de drap ornée
@@ -467,9 +480,11 @@ NS: … chasse en haut du perron de quatre marches. Les embalDe leurs le saluèr
 . apparent, un foulard au cou et des pinces de bicycliste
 Si, au bas du pantalon. Il était d'une activité bien récom-
 à pensée par M. Brizet qui, se réservant la partie commerciale, quittait souvent la verrerie, au grand bénéfice
+de la maison, car on le disait de première force à
 4 augmenter la clientèle. M. Tavaux parla d'embaucher
 des relais. La forte chaleur abatiait les équipes de jour:
-à la veille, la coupe de plein soleil, décimée, avaït laissé
+à va la veille, la coupe de plein soleil, décimée, avaït laissé
+À. six places blanches.
 Huit heures. Les mêmes ouvriers arrivaient, sans joie:
 . devant la tâche redoutable de travailler à un feu de
 . douze cents degrés sous le midi de juillet. y
@@ -480,12 +495,14 @@ We. craintif dans la maison dont l'inconnu les repoussait.
 NE la. peine des'hommes "PP
 ne — « Qu'est-ce que vous savez'faire? » à EURE
 a plus d'ouvrage. Li, c'est mon grand garcon. V'Ià les. Pau
+papiers. »
 Pal M. TavaËx tenait sur les deux hommes son regard las
 méfiant de fils de paysan. L'orgueil de l'instruction
 reçue chez Les frères de la doctrine chrétienne ennoblissait son visage au menton épais. 3: PAC
 Les deux nomades, dominés par son silence, détournèrent leur figure blémie au grand feu et regardèrent
 À longtemps la chaîne de montre de M. Brizet ornée d'une. a
-— €On vous prend, dit M. Tavaux, comme relais;? Se
+mignonne automobile en or. —
+€On vous prend, dit M. Tavaux, comme relais;? Se
 
 :. c'est quarante sous par jour et le logement. #1
 UN M. Berteaux, chef de cour, conduisit Lecat souffleur de
@@ -521,6 +538,7 @@ La trace du pied des marmaiïlles, égalant le cheval
 . d'Aitila, se voyait aux places où plus rien ne poussait.
 à Lecat regardait un lopin dont le précédent locataire
 ù avait arraché tout. La mauvaise herbe ne voulait pas y
+renaître.
 1 — « C'est votre jardin dit M. Berteaux.
 
 à — « Oh! Verat! dit Lecat, un jardin! »
@@ -556,6 +574,7 @@ souhaitaient le bonjour aux arrivants.
 une à glace.
 La coutume des verreries crée l'incurie du ménage.
 Elles garnissent le logement de l'ouvrier. Il vient les
+mains vides.
 Il fallait tout renouveler, l'ancien locataire laissait la
 maison dévastée comme le jardin.
 — « Verat! dit Lecat, en ouvrant le buffet de la cuisine; il se chauffait au bois. »
@@ -590,6 +609,7 @@ bouge plus? à
 5. deux brouettées de charbon par mois, trois en hiver, à
 vingt sous l'hectolitre. Si vous en prenez plus, c'est au 1534
 —.… prix de revient: trente-cinq francs la tonne. Vous en
+faut-il? »
 Des femmes guettaient son passage; la plus hardie
 vint droit lui parler; les autres jalouses accoururent et;
 È - toutes en même temps réclamèrent des réparations.:
@@ -664,6 +684,7 @@ gagnait six francs par jour. PAS
 4 »gar où l'on criblaït le sable. Le sang d'une écorchure
 coulait sur sa figure noircie dans la chute. Il dit: à
 le firent boire, puis coururent vite rattraper leur NE
+besogne en retard.
 De Le soleil brüûlait le toit au-dessus des ouvriers. Pris
 
 la peine des hommes
@@ -674,14 +695,16 @@ Dans les rues, les gens cherchaïent l'ombre.
 place et rejoignit dans la fraîcheur du sable le petit
 Mondrot qui buvait de l'eau froide.
 
-— mieux? dit Ronsin. C'est dur, hein, petit
-gars? Si tu avais entrer au Télégraphe, comme mon
-neveu que son père est cantonnier, tu aurais moins
-de mal... Tu peux marcher maintenant? t'en me
+Ça va — mieux? dit Ronsin. C'est dur, hein, petit
+gars? Si tu avais pu entrer au Télégraphe, comme mon
+neveu que son père est cantonnier, tu aurais eu moins
+de mal... Tu peux marcher maintenant? Va t'en me
 quèrre dix sous de genièvre, l'en auras une goutte. »
 
 Pourquoi Mondrot était verrier? Parce que son père
 était soufleur. Quel enfant choisit son métier? On leur
+en donne un, le plus proche de la maison et où l'on
+gagne en entrant.
 
 Un relais prenait la place de Ronsin. La nécessité de
 ces ouvriers de réserve prouve la grande dureté du
@@ -694,7 +717,10 @@ Les relais doivent pour deux francs par jour la présence au logis pendant la du
 Ceux de l'équipe de jour, en été, ne suffisent pas; le
 feu les abat après les souffleurs; il faut des relais de
 
+relais.
+
 Appelés, ils ajoutent à leurs deux francs le prix des
+pièces.
 
 Un porteur s'agenouilla devant le receveur de l'enregistrement et de sa casquette lui brossa les souliers.
 C'est la manière traditionnelle de demander le pourboire.
@@ -705,7 +731,8 @@ fraîche au sortir du four qu'ils ne cherchèrent pas
 
 l'ombre du bord des hangars. Ils évitèrent les wagons
 de charbon d'où les déchargeurs faisaient sortir des
-—. — « Vous recevez tout par chemin de fer, dit le rece-:
+poussières. —. — «
+Vous recevez tout par chemin de fer, dit le rece-:
 _veur. Le voisinage d'un canal vous libérerait du rail. »
 — « À la création de la maison, en 1662, par Henri
 “dé Lorraine, on fondait au bois. Les premières verreries;,
@@ -726,6 +753,7 @@ oufles que nos très vieux ouvriers ont connus. On appeles hommes dès la fusion
 à ouze heures. quinze heures. Il fallait marcher. On ne
 …_sait pas trop ce qui se passait. Quand les soufileurs
 finissaient, les fourniers revenaient et recommençaient
+à fondre.
 1 « Encore, il y a trente ans, on réveillait aussi bien les;:
 ouvriers à dix heures du soir qu'à trois heures du matin.
 L'homme venait prendre la canne pour un temps dont
@@ -761,6 +789,7 @@ par un tournis de délirium, se mit à faire des culbutes.
 On plaça Mondrot de garde pour lui garantir la tête: à
 L'enfant effrayé se garait des coups de pied et tendait,
 à bout de bras, des sacs vides sous le crâne de
+fou.
 La fatigue, menant sa lourde charrue sur le visage du
 
 petit, traçait dans la plaine de ses joues maigres un
@@ -807,6 +836,7 @@ pied de plomb. La chaleur de leur corps attirait les
 mouches. Ils se taisaient et léchaient sur leurs lèvres, à
 coups lents de leur langue épaisse, le sel de leur transpiration.
 Charlier rangeait ses litres multicolores derrière son
+comptoir d'étain.
 A quatre heures, les hommes de la coupe fraîche
 prirent la besogne. IL ne restait devant le four que
 quatorze ouvriers sur trente-six pour la leur céder.
@@ -834,7 +864,7 @@ assortis. Il n'assemblaït jamais à un souffleur le fils de
 IL entretint M. Brizet et M. Tavaux de la réparation annuelle du four, arrêtant huit jours la fabri_ cation.:
 Le moment est bon. Le travail ne rend pas. Il FER
 _fa trop chaud et il ne fera pas plus chaud; nous avons
-quarante-deux au soleil, la température maxima de
+eu quarante-deux au soleil, la température maxima de
 . l'année dernière. »
 ne Un ouvrier le cherchaït pour ouvrir un four à recuire.
 les fermait au cadenas, une aération maladroite ou
@@ -859,6 +889,7 @@ dues les mettait en brouettes roulées au magasin où
 a M. Rambaud vérifiait le poids et la contenance: trentedeux onces pour quatre-vingt-deux centilitres.
 Des ouvriers les miraient, mettant au premier choix:
 trente-six francs le cent, celles sans bulles ni plis; les
+autres aux choix inférieurs : quinze francs, douze
 francs, selon l'importance des défauts. a
 Le prix de revient étant le même, maître verrier
 cherche d'abord à vendre le stock de bouteilles riches
@@ -902,7 +933,8 @@ couchaient, en attendant d'éveiller les soufileurs, RSR
 dans un logis de briques meublé d'une planche inclinée. AN
 On y étalait des païllasses garnies de foin et de puces. À “4
 et leur litre de boisson, puis jouèrent au bouchon
-—. Derrière les claires-voies, l'éclat du four augmentait-
+à un sou la partie. —.
+Derrière les claires-voies, l'éclat du four augmentait-
 à la nuit tombante. SUR
 porte du dortoir. Défense de l'entrer, par crainte du feu ce.
 aux paillasses. Un tout petit perdit quatre sous et alla
@@ -910,7 +942,10 @@ dormir. Celui qui les gagnait les noua dans son mou- à
 choir. La lampe, épuisée, s'éteignit. Ne pouvant plus (re
 jouer, ils se couchèrent. AU
 
-ES Trois autres vinrent de Sougland par le train de neuf
+ES
+
+le FOR
+Trois autres vinrent de Sougland par le train de neuf
 heures. Génés pour poser leurs affaires, ils demances — « Qui c'est le vérat qu'a éteint l'électricité? »
 es A onze heures, le concierge Paillier mettait tout ce
 CAES monde debout, en le tirant par les pieds. Les enfants
@@ -963,12 +998,13 @@ chaïit sa petite tête ronde aux joues hâlées; lui allongeait
 les siennes dans le chemin de craie creusé de deux or- Eu.
 
 nières blanches. Il élargissait le bâillement de sa chemise ouverte comme une vallée sur une forêt de poils.
+noirs.
 Un chemineau venait, ceinturé de rouge. Par une bretelle de cuir tenait à son épaule un carnier de chasse, LE
 2 dont la frange de ficelle essuyait ses houseaux terreux.
 Il portait sous le bras gauche un parapluie de coton bleu À
 et, à la main droite, une trique. Un canotier de paille:
 abritait mal sa figure obstinée, forgée au soleil. Il dit ee.
-me — « Bonjour, les gens; c'est par les vignes de Hartmanon et celles de Moët? »
+me — « Bonjour, les gens; c'est par là les vignes de Hartmanon et celles de Moët? »
 Il pointa sa trique vers le haut de la côte où travaillait
 un moulin à six ailes. Te
 LE — « Si on veut, dit Minouflet:; Moët a des vignes par
@@ -986,18 +1022,18 @@ dépend où vous allez, » a
 
 les vignes. Le bois est perdu. On tirera pas dix litres
 de vin de quatre arpents. Il y en a qui travaillent encore
-pour garder la feuille et mûrir le bois. fera une année
+pour garder la feuille et mûrir le bois. Ça fera une année
 —_devingt-quatre mois. Ici, vous êtes chanceux. C'estheau,
 indiqua d'un coup de son menton osseux la vigne
 "dans le plant de Minouflet.
 a …. « paraît, dit le vigneron. Le vignoble est beau
 sur le bord du chemin, parce qu'il a deFair. Dans l'inté-;
-K. É rieur tout m'est pas comme ça. On n'a pas grand chose
+K. É rieur tout m'est pas comme ça. On n'a pas eu grand chose
 2: année dernière, mais si on pouvait en avoir autant
 cette année, on se dirait heureux. Il a fait chaud avant
 … le temps, la pousse est montée plus vite qu'on ne pouM vait travailler. On ne savait plus se reconnaître là-
 : dedans. C'est à ce moment-là qu'il fallait venir. »
-…. — « Tout comme là-bas, dit l'homme. Après, on a
+…. — « Tout comme là-bas, dit l'homme. Après, on a eu
 he. des nuits fraîches et de l'eau. La plante jeune a grillé.
 —Lrop chaud à midi; trop froid à minuit. La feuille fait:
 cornet et tombe comme en octobre...
@@ -1005,6 +1041,7 @@ Cestil vrai que Hartmann prend du monde? »
 — « Vous pouvez toujours aller voir. Il a déjà sulfaté
 “quatre fois. Passez par les chemins des vignes; on a le
 - pied moins leste que sur la route, mais c'est plus
+court. »
 0 1 Le trimardeur repartit à longues enjambées.
 Sur les collines piquées d'échalas, les bras de mises des hommes épars, blancs au plein soleil,
 tachaient l'immensité de verdure.
@@ -1050,16 +1087,19 @@ année; regardez Ça. »
 
 Elle fit pleuvoir, en les touchant, les grains d'une
 
-« C'est venu en une nuit. Au matin, tout était blanc, à
+grappe morte. «
+
+C'est venu en une nuit. Au matin, tout était blanc, à
 
 et depuis Cest la misère. On n'ose pas réclamer sa à
 
 paie au maître. Et quoi lui dire quand il vous demande:
 es « Y at-il du regain dans ma vigne? » On est maiheu-
+reux. »
 
 À — « L'année prochaine, ce sera meilleur. »
 
-— « Faut bien se dire ça. L'espoir fait vivre.
+— « Faut bien se dire ça. L'espoir fait vivre. Ça
 n'empêchera pas que beaucoup cet hiver vendront leurs à
 
 vignes. La culture vaut mieux que le vignoble, aujour-
@@ -1097,10 +1137,15 @@ de Pour se consoler, il alla comme tous les soirs, jouer
 
 uvigneaut qui prenaient de l''absinthe gommée, lui un de
 
+amer citron.
+
+ENTER
+
 la peine des hommes
 Le chemineau tenait sous ses coudes les gravures du
 supplément illustré du Petit Journal. Posier les regardait par dessus son épaule. Ces vives images les passionnaient. Maréchal, l''aubergiste, en affichait aux
-— « Vous n'êtes pas de par ici? » dit Posier. à
+murs. — «
+Vous n'êtes pas de par ici? » dit Posier. à
 — « De Maucourt, en Lorraine. Je m'appelle Picart.
 ; On m'a embauché ce soir pour suifater dans les vignes
 : de maison Hartmann. A refaire demain. Il pleut. »
@@ -1118,7 +1163,8 @@ Se Minouflet buvait sans rien dire. Il songeait à un charroi de pierres pour l'
 3 vaise année.;
 Tain et Moreau entrèrent ensemble, lavés et changés,
 sauf de leurs gros souliers, verdegrisés encore malgré
-— « Chien de temps, dit Tain. Voilà le grain pourri
+la pluie. — «
+Chien de temps, dit Tain. Voilà le grain pourri
 Ceux qui ont du vin en cellier gagneront de l'argent. »
 — « Pas tant, dit Posier. Les commissionnaires
 achètent déjà les réserves, par peur de la hausse après
@@ -1127,20 +1173,27 @@ m'achèteraient plus rien. On ne gagne pas à garder si
 5 son vin. fraye trop. On soutire, on remplit. De vingt
 
 pièces de quatre ans, il m'en reste dix-huit; du vin
-—. blondi, qui perd son bouquet. »
+—. blondi, qui perd son bouquet.
 
-« Pas cher. J'aurais plus gagné à le vendre aux
+— « Combien on te l'a payé? » »
+
+«
+
+Pas cher. J'aurais plus gagné à le vendre aux
+Allemands. »
 
 Lain et Moreau s'assirent à sa table et burent de
 
-. — « Eh, Minouflet, dit Tain, demande au curé qu'il
+2e l'amer. . — «
+
+Eh, Minouflet, dit Tain, demande au curé qu'il
 nous fasse un miracle. »
 — « T'es trop mécréant dit Minouflet.:
 Le vieux Moreau battit des mains:
 
 Ah! Ah! enverra à Lourdes avec eune médaille
 
-sur l'estomac. Les miracles, se passe là-bas, loin,
+sur l'estomac. Les miracles, ça se passe là-bas, loin,
 
 jamais cheux nous. Nous ons bien du mal à croire tout
 
@@ -1153,10 +1206,12 @@ jamais cheux nous. Nous ons bien du mal à croire tout
 et si avait eune bosse sur le dos, a serait point
 passée, mais en aurait peut-êt' ben eune autre sur le
 
+ventre. »
+
 T'as une langue de garce dit Minouflet.
 
 È 3 Les rouges riaient haut et renouvelaient leurs apé-
-— « Le vignoble est-il beau, d'où vous venez? »
+— « Le vignoble est-il beau, là d'où vous venez? »
 
 E. demandait Maréchal qui penchait la bouteille verte sur
 Pile verre du trimardeur.
@@ -1170,11 +1225,12 @@ pas bon pour louvrier cette année. »
 la peine des hommes AS
 
 — « On sauvera peut-être ce qui reste, dit Maréchal,
+et ça se vendra cher. »
 
 On en sauva peu. L'humidité chaude des orages continua l'œuvre des midis torrides et des minuits glacés.
 Le cochylis aidait le mildiou. “0
 
-A la fin août, on ne plus dans les vignes, jusqu'aux:
+A la fin août, on ne va plus dans les vignes, jusqu'aux:
 vendanges, par crainte d'ébranler les grappes mûrissantes.;
 
 Le vigneron désœuvyré avivait les vieilles disputes,
@@ -1191,18 +1247,21 @@ un dimanche après-midi.
 Il vint des vignerons de toute la montagne de Reims.
 Le maire présidant la réunion proposa comme assesseurs
 Minouflet et Neveux, mais les gens de Berny crièrent:
+« Posier ! »
 
 La foule des hommes tranquilles et curieux regardaient l'estrade où le député remuait des papiers. Il
 parla: « la délimitation avait été retardée par les récla-
 
 . mations des vignerons de l'Aube demandant à y être
 compris. Malgré les démarches des délégués de la Fédération des Syndicats de la Marne, le Conseil d'État se
+dérobait. «
 
-« La Commission enfin réunie à Châlons le 12 mai à
+La Commission enfin réunie à Châlons le 12 mai à
 repoussait les vignerons de l'Aube et bornaït la délimitation au département de la Marne, plus le canton de
 Condé-en-Brie et quelques communes du canton de À
+Château-Thierry. .
 
-. Après transmission du rapport au Conseil d'État,
+Après transmission du rapport au Conseil d'État,
 aucune décision ne fut prise, à cause des vacances,;
 mais on espérait bien qu'à la rentrée. »
 Un homme répliqua: de
@@ -1223,7 +1282,7 @@ de une lutte de marques qui profitera à ceux qui vendent
 —. l'étiquette, pas à vous qui cultivez le raisin.
 ET « Le gros négociant veut tuer le petit. Il prétend seul
 mettre « Champagne » sur son étiquette. Le publie …
-“saura ce qu'il boit. Qu'est-ce que peut vous faire?:;
+“saura ce qu'il boit. Qu'est-ce que ça peut vous faire?:;
 … Vous ne vendez pas au public mais au grand négociant
 —. qui vous achète votre raisin le prix qu'il veut. Il vous
 4 l'achètera toujours; il le lui faut pour son grand vin. Le:
@@ -1242,7 +1301,7 @@ vous, petits, et des gros qui vous mangent, en serezj vous moins exploités?:
 ; « C'est contre ces phylloxeras qu'il vous faut lutter.”
 . Et pour cela syndiquez-vous! » RES
 : Posier, sur l'estrade, applaudissait, à côté de Minouflet, tranquille, les doigts noués sur le ventre.
-Les gens de Berny les apostrophaient: Hé! Minou-.
+va Les gens de Berny les apostrophaient: Hé! Minou-.
 flet! vas donc point aux vêpres? » ras
 Ils traitaient Posier de: cul-terreux. Il se leva: RAR
 « Nous, vignerons de terre, on ne peut pas lutier
@@ -1260,6 +1319,7 @@ vin aux non syndiqués et nous, nous boirons le nôtre.
 Minouflet s'en met avec moi. Tope. » ne:
 a Il lui tendit la main. Minouflet ne bougea pas et à
 répliqua quelque chose que les sifileis et les bravos
+d'entendre.
 Le maire réclama le silence. Un vigneron, candidat
 contre lui aux élections municipales, le nargua:
 « Vous n'êtes pas digne de porter l'écharpe. Vous:1*0
@@ -1276,6 +1336,7 @@ pou nos charrettes, n'est pas fait. »
 Enfin, le député put lire l'ordre du jour « exprimant à
 le regret du retard inexplicable apporté par le Conseil
 d'État à fixer la délimitation de la Champagne et
+demandant aux pouvoirs publics d'accorder aux vigne
 rons ruinés par le mildiou l'exonération de l'impôt
 foncier et les plus larges indemnités. » Le PES
 Les discussions reprirent dehors. Posier, gris d'avoir
@@ -1293,7 +1354,9 @@ vin qu'il vend, et c'est lui qui a le profit! » …
 
 Les « blancs » ne se compromettaient pas à écouter. pas a
 
-.. — « Tiens ta langue, dit le vieux Moreau, tu vendras
+entraient aux auberges. .. — «
+
+Tiens ta langue, dit le vieux Moreau, tu vendras
 
 point ton vin. Te faudra le boire, mon gars!
 « Je le boiraï, dit Posier, j'aurai point le gosier sec
@@ -1311,7 +1374,8 @@ Cette évocation des puissances redoutées de tous
 mettait les prudents en fuite. Les gens reprenaïent la
 route de leurs terroirs.
 De loin, des hommes à l'âme basse injuriaient le
-« Eh! le fou... Anarchiste! »
+républicain : «
+Eh! le fou... Anarchiste! »
 L'heure de l'apéritif réjouissait l'âme simple des
 aubergistes, heureux de l'entrée de tout ce monde.
 Chez Maréchal, Tain mouillait lentement son absinthe
@@ -1323,8 +1387,8 @@ et joua la hausse pour tomber le marquis de Reims qui
 ne possédait pas un arpent. La pièce de cuvée monta
 à dix-huit cents francs. Le marquis de Reims résista et
 acheta des vignes. On les vendait au taux de production des dernières vendanges. Nous n'avions jamais
-tant d'argent. On a vendu les pressoirs, on a vendu
-tout. Quand ils ont assez de vignes pour ne plus se
+tant vu d'argent. On a vendu les pressoirs, on a vendu
+tout. Quand ils ont eu assez de vignes pour ne plus se
 battre, les négociants se sont entendus. Maintenant,
 c'est leur revanche: ils font le bas prix. C'est à prendre
 ou à laisser. Ils sont riches; nous, nous empruntons. Si
@@ -1344,6 +1408,8 @@ tion des Syndicats de la Marne, des essais de libération Es
 furent tentés dans plusieurs communes jusque-là sou-
 
 Le répondirent dans un grand journal par une
+
+menace droite :
 
 ES …. « Qu'arrivera-t-il; si en face du syndicat des vigne- À
 rons, plus exigeant et plus acerbe que jamais, se dresse
@@ -1381,6 +1447,7 @@ priétaire n'y mette assez de soin et fraude sur les con
 ditions exigées pour les cuvées: pressurage de quatre …
 cents kilogrammes de raisin trié par pièce de deux
 À cents litres; les tailles issues de la seconde foulée
+"à logées à part.
 Les pressoirs employés tiennent quatre mille kilogrammes de raisin. Les quinze mille petits vignerons “1
 ; de Champagne possédant entre un et trois arpents
 peu (trois arpents champenois font un hectare), ne peuvent
@@ -1388,12 +1455,14 @@ ne 6 entretenir ces grandes machines pour leur petite
 récolte. Acheter des tonneaux, construire pour les
 loger, travailler les moûts, coûte cher.
 à Le pressoir et le cellier en commun libéreraient les
+vignerons.
 Ils préfèrent se débarrasser du raisin même en n'y
 PES trouvant que le prix de leur vie. Trop individualistes
 LE pour s'associer, ces hommes de « chacun son bien ».
 1 se tiennent dans leurs arpents et s'y font écraser un
 par un. Tenant le pressoir, le grand négociant tient le
 vigneron qui doit céder au marché ou laisser pourrir
+sa récolte. : 5318
 Le 25 septembre la vendange commença dans la mon-
 
 -tagne d'Épernay. Elle précédait de quinze jours celle de
@@ -1418,6 +1487,7 @@ laboureurs qui venaient chaque automne après la mois-: si
 - son, restaient celte année chez eux, craignant de ne ini
 de. vien gagner en pays de misère, Les rôdeurs, accou- Sa
 “_tumés à suivre leur cure de raisins, ne manquaient Se.
+pas.
 Lis grappillaïent ou cherchaïent lembauchage pour se “HO
 - régaler plus tranquillement.
 On réclamait des mains à son de caisse: deux francs LA
@@ -1428,6 +1498,7 @@ feuille, vivait sur la grappe; sous les pampres touffus or.
 
 la peine des hommes SUR
 des ceps bas, les grains pauvres cachaïent leur laideur La
+honteuse.
 Au lieu des beaux fruits en pommes de pin du pineau
 noir, on trouvait des chapelets rongés, pourris par le
 mildiou et le cochylis repu remuant sa tête rouge.
@@ -1441,7 +1512,7 @@ Quelques groupes blancs de femmes en coifle et À
 d'hommes en bras de chemise, remplaçaient la foule de
 l'année d'avant.;
 — « C'est malheureux, disait Posier, de ne pas avoir à
-ce beau temps pour comméncer. Il y a quatre grains “4
+eu ce beau temps pour comméncer. Il y a quatre grains “4
 et ils sont pourris. On a pourtant fait tout ce qu'il fallait. On n'a pas de récompense. »
 Minouflet, sa femme et son fils, retardant la vendange de leurs trois arpents, cueillaient chez Hartmann
 avec le Lorrain revenu de lier des tonneaux à Reims,
@@ -1498,12 +1569,14 @@ Au bord du chemin, les femmes assises autour des
 vert et le pourri. Le beau grain rivé, bijou bruni, sur:
 la tige verte tombait sexl dans le panier de choix.
 Le vin de Champagne est soigné de la grappe à la
+coupe.
 Des parapluies liés par un mouchoir au plus proche
 Deux vendangeurs soutenant une caque de soixante
 kilos par une perche glissée dans les deux anses, afin
 de passer le lourd panier haut sur les ceps, sortirent de
 la vigne et atterrirent leur charge auprès des femmes
-— « Reposez vos langues, donc, dit le plus vieux. - “3%
+- bavardes. — «
+Reposez vos langues, donc, dit le plus vieux. - “3%
 À Vous aviez bien besoin de dire à c't homme ce que
 vous lui avez dit hier. Il en a pleuré. »
 — « Ce n'est point moi dit une femme.
@@ -1514,6 +1587,7 @@ On menait les paniers de tri au pressoir aussitôt
 pleins. Le vin blanc de raisins noirs exige le pressurage
 du fruit très frais, car l'échauffement des grappes:
 entassées communique à la pulpe le colorant de la
+peau.
 En fortes vendanges, les pressoirs fonctionnent la
 nuit, pour venir à bout de la cueillette du jour.
 
@@ -1570,6 +1644,7 @@ Une sirène sonnaït l'approche d'une automobile. La
 machine puissante frôla son sommeil, emportant à cent
 kilomètres à l'heure, la vision d'un homme à barbe
 blanche qui clignaït les yeux contre le vent de la
+marche.
 Les voitures de vendange roulaient vers les pressoirs À
 de M. Hartmann pour qui M.Dumesnil commissionnaire
 achetait la récolte du terroir de Berny à quatre-vingts
@@ -1589,6 +1664,7 @@ ses terres, commé ses concurrents, il installait des
 à négociant achetait livrable au cru'le plus coté. Les en
 à __raisins à cinquante centimes des terroirs obscurs don- À
 naient, sous le pressoir de Berny, du bon vin de
+Berny.
 Les rouliers de vendange au fouet de jonc tors,
 8 ‘garaient devant l'église les charrettes parfumées par la
 … blessure des grappes entassées.
@@ -1625,8 +1701,10 @@ les caves des négociants étant pleines, on achetait la.
 vendange par miséricorde. Dans ces conditions on ne
 pouvait pas la payer bien cher. à
 Sa commission variait entre cing et dix francs par
+pièce.
 Les vignerons le redoutaient, mais lui devaient bonne
 mine cer, à ne pas lui plaire, on risquait de mourir de del
+faim.
 Grâce à lui, le vin des républicains, répudié par les
 négociants, partait par trains complets pour l'Allemagne. Il plaçait, dans les années heureuses, deux
 mille pièces aux maisons du Rhin. 4 de
@@ -1635,10 +1713,12 @@ On lui demandait tellement de vin de Berny qu'il
 Berny du vin de n'importe où à quatre-vingt-dix francs
 la pièce et de le réexpédier à trois cent vingt francs
 avec Berny comme lieu d'origine. Mais cette opération
+commençait à devenir difficile.
 Cette année il manquait à gagner viogt-cinq mille
 francs, ayant à grand peine trouvé mille pièces dans le
 terroir. L'hiver le dédommagerait. Des vignerons ruinés
 - lui vendraient pour peu leurs vignes dépréciées par le
+mildiou.
 
 Les pièces de cuvée gagnaient les celliers de M. Hart- RATE De
 mann, par charroi; le transport sur route exigeait
@@ -1680,13 +1760,15 @@ astiqués des deux gendarmes.
 Un colporteur posait sa balle:: "al
 « Journée perdue, dit-il. L'année dernière, dans la à
 même tournée, aux vendanges, j'ai vendu pour cent
+francs. »
 L'arrivée du train coupa les répliques. Les femmes,
 sollicitées vers le quai par le poids de leur arrière-train,
 se hissaient vilainement sur le marchepied des wagons
 construits en pigeonniers: la porte étroite et haut à
 — « C'est une perte pour tout le monde dit une
 vieille dame qui gênait ses voisins par un grand panier:
-« Le commerce de Reims perdre. Après la ven-
+d'osier blanc. «
+Le commerce de Reims perdre. Après la ven-
 ; dange, les vignerons allaient se rhabiller, chercher ce à
 qui manque et s'amuser un peu... »
 A la lumière alanguie du soleil penché, on voyait les
@@ -1699,6 +1781,8 @@ Une paysanne, debout dans un champ lointain, posait
 l'Angelus de Millet.
 A l'horizon, l'apparition blanche de la cathédrale
 surgissait sur les fumées de Reims.
+
+Hartmann arriva à Reims en 1870 parmi
 
 M. les dragons qui entrèrent le 4 septembre par la
 4 porte de Cérès, devant l'armée allemande du général
@@ -1737,12 +1821,14 @@ par l'hiver: charpentiers, couvreurs, maçons, venaient
 abreuver et rouler les fûts. de]
 On recherchait, pour renforcer le personnel fixe, ces
 hommes durs à l'ouvrage, disciplinés par l'habitude du
+travail régulier.
 Après le dernier soutirage, « sur colle M. Neumann, -
 chimiste œnologue appointé huit mille francs par an,
 vérifia combien le vin gardait de sucre, calcul capital:
 une trop grande quantité créant un excès d'acide carbonique supérieur à la résistance des bouteilles.:
 Ces recherches précédaient l'assemblage des crus:
 donne la force, Cramant la mousse, Verzenay le à
+bouquet.
 M. P.K. Hartmann recoupait pour sa clientèle anglaise
 des vins parfaits. La dégustation décidaiït du mélange. …
 En cela, M. Pérignon, chef de cave, passait M. Neumann
@@ -1757,7 +1843,7 @@ placer ses lunettes à verres de télescope. à
 yeux clairs se troublaient vite, car il était 4 » facile à la colère. M. P. K. Hartmann l'appréciait haute- ne
 ent. Le vieux praticien ignorait l'analyse mais possé- +5
 dait la mémoire du goût. Il disait: 3 à
-langé avec du Cramant de 1900. a donné une cuvée fran -
+langé avec du Cramant de 1900. Ça a donné une cuvée fran -
 bien fruitée.
 Il connaissait le vin comme un vieil ami. ir.
 ES. Fournir un produit homogène établit le renom d'une br:
@@ -1832,9 +1918,11 @@ le dégagement explosif d'acide carbonique.
 Rostchild, embauché, éprouvait des convoitises ter-
 - ribles à l'odeur capiteuse du vin fin. Sa face maigre
 « s'ornait maintenant d'une cicatrice sur la pommette
+gauche.
 On l'employait à porter les paniers pour lui éviter la;
 k. peine de se sucer les doigts. Il lui restait la consolation
 des deux litres de rebèche distribués par la maison à ne
+chaque ouvrier.
 Auprès de chaque remplisseur, un boucheur manœuvraît la machine à mouton dont la broche appuyée:
 descente d'un poids de neuf kilogrammes enfonçait
 dans le goulot de seize millimètres de diamètre, un
@@ -1869,6 +1957,7 @@ leur fermentation sous verre les vins de petite carte. La.
 plus tôt. Les champenoises empilées sur lattes traçaient
 d'un bout à l'autre du cellier l'alignement parfait des
 cubes de goulots de tessons montés impeecablement
+droits.
 Les grandes cuvées prenaient leur mousse en cave, la
 température basse créait le grain plus fin et l'échappe- …
 ment plus long; les vins activés détonnent, éclaboussent, puis meureni.
@@ -1889,7 +1978,7 @@ crayère aux parois de quarante mètres tapissées de
 - champignons noirs. Le brouillard sué par la carrière PTE
 humide matait la lumière de l'orifice étroit. Cinq gale-
 « ries rayonnaient vers d'autres puits striés par l'outil des Se
-._ ancêtres qui taïllèrent les pierres de leurs maisons
+._ ancêtres qui taïllèrent là les pierres de leurs maisons
 É disparues. Dans les berceaux creusés aux parois vieil-
 … lissaïent les masses de bouteilles dont on ne voyait que des
 4 les premiers rangs vêtus d'une moisissure épaisse. Les et
@@ -1959,6 +2048,7 @@ A côté d'Ay et de Cramant tenaient quatre récoltes
 de Berny. Les commerçants dépourvus d'avance livrent À
 le vin de l'année, trop jeune, qui mousse jusqu'au plafond et manque de velours. M. Hartmann relevait les DER
 cuvées pauvres par son trésor, de crus des grandes
+époques : 1893, 1904.
 Le grattement de l'enfant dans le foudre vide cessa; À
 le petit, incommodé par l'acide carbonique, se reposait.
 Le bruit du travail d'entreillage des cuvées nouvelles
@@ -1986,12 +2076,16 @@ chargé de cette clarification saisit la champenoise par
 le fond, la soulève un peu dans l'encoche de bois, la -
 secoue rapidement, d'un mouvement très court — ses
 poignets seuls travaillent — et la laisse retomber,
+écartée d'un sixième ou d'un huitième de tour de sa
+
+sition première.
 
 Certains vins se remuent tous les jours, d'autres tous
 : les deux ou trois jours. Aucune règle n'est possible;
 l'ouvrier s'instruit sans cesse; des cuvées lui apprennent
 des difficultés qu'il ne connaissait pas après dix ans de
 pratique. Le remueur ne mène pas le vin, le vin le
+mène.
 Sur dix hommes cinq renoncent au métier, leurs poignets surmenés enflent; des contractions nerveuses détruisent la régularité nécessaire. On les emploie à
 d'autres besognes. Le remueur touche la plus haute
 paie: six francs, et travaille sans surveillance constante.
@@ -1999,6 +2093,8 @@ Il vit comme un rat dans les galeries désertes où rien
 ne s'entend que le bruit des bouteilles secouées par le
 
 . mouvement d'horlogerie de ses poignets. La chandelle éclaire sa figure grave d'homme qui vit dans le
+
+noir.
 
 Toujours sur pied, il se fatigue plus que les bou-
 
@@ -2059,7 +2155,8 @@ délation des coupables. Dix hommes furent congédiés. je
 AN ‘Le précédent des ouvriers vieillis dans la maison” #13
 donne une garantie d'avenir aux camarades jeunes,
 mais ces vieux, satisfaits, rebutent tout groupement
-« Association des tonneliers et ouvriérs de caves »
+libre. «
+Association des tonneliers et ouvriérs de caves »
 n'est qu'une société d'agrément docile aux négociants.;
 Moins pénétrés de servilité, les travailleurs calculeraïent
 qu'une maison qui réalise plusieurs millions de bénéfice
@@ -2076,20 +2173,25 @@ grandes maisons accordaient la liberté du dimanche et
 des fêtes religieuses..
 L'obligation votée, elles ne donnèrent plus à leurs
 ouvriers, lésés par le gouvernement, qu'un jour par
-« Ma maison, affirma un grand patron, ne sera pas
+semaine. «
+Ma maison, affirma un grand patron, ne sera pas
+conduite. »
 Ce négoce n'aime pas la République. Cela s'explique
 par les sentiments naturels aux ducs, comtes et marquis, possesseurs des marques françaises; par l'habitude de P. K. Hartmann sujet d'empereur, et aussi par
+raison économique :
 La Cour, lieu de gala et de magnificence, entretient
 le goût des produits de luxe. Le champagne est boisson
 
 MX, princes. Ses étiquettes portent: Impérial, Royal.
 Républicain Mousseux ferait rire. Royal Mousseux, on
+achète.
 Hartmann fournissait la cour d'Angleterre et
 . l'aristocratie anglaise. Mr. W. N. Balcombe représentait Ne
 sa marque à Londres. Il achetait ferme chaque année ire
 trois cent mille bouteilles et les revendait par l'inter- ai
 médiaire de sous-agents dans toutes les parties du
-- Il vint, en décembre, déguster les cuvées « goût
+monde. -
+Il vint, en décembre, déguster les cuvées « goût
 Le cabinet de M. Hartmann contenait trop de
 bronzes: des chevaux cabrés, des guerriers brandissant leur glaive, des femmes sérieuses, nues. Devant
 … une tenture de gros velours rouge luisait le buste du
@@ -2104,7 +2206,8 @@ un plaisir apparent. Ils conversèrent en anglais.
 - de vendre le vin cher. » NE
 Il cita des maisons de Reims et d'Épernay qui livraient
 k. Panco, Londres du champagne à quinze shillings la LE
-à. « Il falloir baisser vos prix. »
+douzaine.
+à. « Il va falloir baisser vos prix. »
 J'allais vous parler de les hausser, dit M. Hart-
 -mann. La délimitation de la Champagne donne à ma!
 marque une consécration qui vaut cher. »
@@ -2121,7 +2224,7 @@ Les Français de Londres? L'Angleterre est le premier pays du monde pour appréc
 On ne vous fera pas avaler de la limonade comme
 aux Français, qui aiment nos rinçures de füts, bien
 sucrées. Je revends les miennes aux maisons qui
-livrent franco gare Paris à un franc vingt-cinq la bou-
+livrent franco gare Paris à un franc vingt-cinq la bouteille. »
 
 La figure de W. N. Balcombe marquait cinquante
 
@@ -2152,7 +2255,7 @@ promenèrent avant de dîner ensemble.
 vendu par un duc, un comte ou une.veuve. Il ne sait
 pas boire. Le mousseux l'amuse; il veut que le bouchon:
 marque le plafond et que les femmes se bouchent les
-oreilles. le débouche, pour le bruit, à la fin du diner.
+oreilles. Ii le débouche, pour le bruit, à la fin du diner.
 … Alors, le goût fatigué de mangeaille, il avale nimporte quoi. »
 — « Le Français est frivole, dit W. N. Balcombe.
 … L'Anglais ne prend pas le champagne pour rire, avec
@@ -2165,11 +2268,12 @@ toits clôturaient les cours vastes où les cavistes en ta-
 . bliers blancs roulaient des tonneaux. Des capots vitrés;
 couvraient l'orifice ancien des crayères humides occu- » pées par trois cents hommes au travail sur le vin du
 maître. Les toits jumelés des hangars à bouteilles suivaient ceux des écuries pour quarante chevaux. Le
-bruit des maïllets assénés montait de l'atelier des tra-
+bruit des maïllets assénés montait de l'atelier des travaux accessoires.
 L'été, les amoureux gravaient leurs prénoms au canif
 sur le long mur en moellons de craie qui fermait le domaine sur la route de Châlons, puis tournait pour dé-
 … fendre sur le coteau la terre dont Hartmann disait, le
-« Ceci est à moi. »
+doigt tendu : «
+Ceci est à moi. »
 Une cavalcade du 16° dragons longeait la clôture, au
 
 ù la peine des hommes De.
@@ -2192,7 +2296,7 @@ Deux choisisseurs miraient les bouteilles de Berny.
 Une ampoule électrique pendaït entre eux, éclairant
 leurs gestes en relief sur l'épaisse obscurité du bercéau
 
-aux voûtes basses, noircies des végétations de Phumi- …
+aux voûtes basses, noircies des végétations de Phumidité. …
 La transparence du vin limpide dans les bouteilles
 
 vertes les faisait paraître vides. Le dépôt, formé en
@@ -2206,6 +2310,8 @@ ment installé dans une cave cimentée. Le fonctionne-
 
 3 ment des machines y produisait un cliquetis de métal
 dominé par la détonation des champenoises débou-
+
+chées.
 
 Depuis les berceaux lointains, les porteurs amenaient
 
@@ -2245,6 +2351,7 @@ fre dégorge par jour. HALLE
 Il est armé contre les éclatements, d'une grille de fer
 dont il couvre le corps de la champenoise; rien ne
 garantit ses mains nues contre la fente en long du
+goulot.
 Un peu de mousse suit le glaçon; il l'égoutte sur un
 ionneau où se recueille tout le déchet. Les grandes
 
@@ -2272,7 +2379,7 @@ Les boucheurs — chefs de chantiers — manœuvraient
 les machines à mouton sur des lièges d'Espagne valant
 trente centimes pièce, enfoncés d'un tiers pour le conti
 nent, plus profondément pour l'exportation. La solidité À
-de la fermeture prévoit les tribulations de la bou-
+de la fermeture prévoit les tribulations de la bouteille.
 Les bouchons marqués au feu Hartmann et Compagnie à
 entraient en trois coups de broche, de leur demi-longueur dans les goulots de la cuvée W. N. Balcombe. Un
 ficeleur les ployait sous la croix de deux brins de corde
@@ -2288,8 +2395,10 @@ Un chantier rend mille bouteilles par jour. Cent bouteilles passent en une heure
 Gette activité fatigue peu les hommes; ils travaillent
 assis devant la machine, répétant mille fois par jour le
 même geste. L'usure vient de l'atmosphère. La saturation aqueuse de l'air des souterrains détruit leur
+appétit.
 Les maisons sans installation frigorifique distribuent
 - les chantiers volants à pied d'œuvre, dans toute l'étendue des caves. Les cinq hommes: dégorgeur, doseur,
+installent leurs machines
 portatives devant la masse à finir. L'appareil à froid
 ne pouvant être déplacé groupe tous les chantiers, +5
 Trente hommes vivaient assis dans la fraîcheur du
@@ -2301,6 +2410,7 @@ quatre-vingts marches de l'escalier de sortie aux arêtes
 usées à chaque extrémité par le piétinement des
 hommes qui se tenaient aux rampes. Il ne passait
 au milieu que les apprentis encore amoureux de
+courir.
 Les remueurs, arrivant des galeries lointaines, sortaïent les derniers. Le personnel monté des caves ren-
 
 a peine des hommes EUR
@@ -2313,6 +2423,7 @@ foule en habits pauvres déparaïit le décor magnifique
 des bâtiments luxueux. Aucun vêtement corporatif
 
 ne signalaït les cavistes. La casquette seule leur était
+commune.
 
 Les femmes gagnaient deux francs cinquante à trois
 
@@ -2347,9 +2458,11 @@ laque par des capsules de métal à quatre-vingt dix francs
 
 le mille. ne.
 
+Ron: RAR: à
+
 La collerette tenait la devise: « Passe avant meil- a ù A
 
-. Hartmann avait défendre sa marque contreles ni
+. Hartmann avait dû défendre sa marque contreles ni
 imitateurs. de
 Un négociant avisé s'associa un commis nommé Hart
 man pour user de son nom sur des bouteilles achetées
@@ -2358,6 +2471,7 @@ ou franc cinquante à des chimistes d'Épernay qui ha-
 Quelques centaines de petits négociants exploitent A
 
 ainsi en chambre une raison sociale déposée qui n'existe
+qu'en publicité. ROUE
 Hartman ne connaissait ni vignes, ni caves: il ven- À
 dait deux syllabes sur du papier doré. À
 
@@ -2389,21 +2503,26 @@ bouteilles chemisées de papier rouge.
 Ils les couchaient par deux rangs de six dans des
 caisses sur lesquelles ils appuyaïent à pieds joints
 avant de clouer le couvercle inscrit au feu W. N. Bal
+combe. London.
 D'autres portaient des noms de pays lointains:
+Mexico.
 Des vanniers, maniant une alène d'acier, épaisse
 comme une corne de bœuf, liaient d'osier rouge les
 paniers blancs pour l'expédition continentale.
 L'odeur du bois roussi venait du fourneau où un
 — homme guidait sous la presse les planches à marquer à
+chaud.
 M. Erwing, employé à deux mille francs par an,
 contrôlait le départ de l'envoi Balcombe. Des ouvriers
 aux manches retroussées posaient les caisses, adresse
 en dessus, par cinq de hauteur, sur les camions à deux
+chevaux.
 Les lourdes voitures, sortant par la porte monumentale, gagnaïent au trot de leur fort attelage, la gare
 petite vitesse où la marchandise prenait le rail, par À
 Calais, pour Mr. W. N. Balcombe, 10, Saint Edwards
 
 à Es wagons étiquetés via Laon Tergnier, Amiens
+À arrivèrent en deux jours à quatre heures cinquante,
 matin, à Calais Triage par train 5.799. Débranchés en
 mpe, ils repartirent, attelés à la rame du quai ouest,
 otée sur les voies du port par le surveillant Martin,
@@ -2431,14 +2550,16 @@ une semblable importance par M. Darraidou qui lui -
 wagons de vins et de fruits confits, arrivés la veille,
 n'étaient pas encore placés:
 « Une maison comme la maison Darraïdou n'attend
+pas. »
 Le vieux Martin, sifflani sa manœuvre, ainsi qu'un
 « Chacun son tour. »
 et continuait méthodiquement ses aiguillages.
 L'approche de la retraite lui donnait une grande
-Ni force. Les gens pressés usaient leur fougue sur sa séré-
+Ni force. Les gens pressés usaient leur fougue sur sa sérénité.
 A hauteur du magasin où M. Darraïdou logeait son
 stock de vins en attente, deux grues travaillaient sur le
 ù vapeur « Cairnstrath » chargé de charbon pour le Gaz
+Parisien.
 Derrière lui, un petit voilier de Norvège amenait de
 la pâte de bois aux papeteries de Blendecques. Le
 Ù dos, des marchandises pour Londres: des légumes en
@@ -2465,6 +2586,7 @@ Martin ravitailla de wagons vides les bateaux pleins
 et de wagons pleins les bateaux vides.
 “Puis il accueillit sans amertume M. Leroux, entrepre- LICE
 neur du « Caiïirnstrath homme aimable, arrangeant, HER Eh
+élu récemment conseiller municipal.
 Il offrit un rafraîchissement à Martin qui le pria de le
 faire verser à l'estaminet ordinaire, en face le bassin Le
 … du Petit Paradis. Il l'y prendrait plus tard, après avoir HAE
@@ -2474,6 +2596,7 @@ au pas derrière le pilote, il retourna à Calais Triage,
 Les champagnes embarquaient dans l'avant-port, en NES
 face le hangar Paul Devot où s'effectuaient toutes les
 opérations et écritures de cette marchandise voyageant MA)
+en régie.
 Le bureau de la douane touchait celui du chemin de
 fer. M. Desvides entra prendre livraison de trois
 wagons de vin.
@@ -2481,10 +2604,12 @@ wagons de vin.
 commencèrent à se dire des choses déplaisantes, car.
 D. M. Desvides ne retirait pas un colis de soixante cen- eh
 times sans rugir contre la Compagnie dont il fut
+employé.
 
 la peine des hommes ANS
 Il confondait les gens du chemin de fer par sa grande
 connaissance des tarifs. M. Bélard subissait ses apostrophes avec la résignation d'un homme qui les saït
+inévitables.
 Son caractère, affaibli par dix-sept ans de discipline
 administrative, ne lui permettait pas la réplique vigou-
 -reuse. Maïs, aussitôt M. Desvides parti, il se soulageait
@@ -2498,8 +2623,10 @@ en emmurant six personnes, épargné à la Compagnie
 une construction neuve.
 M. Desvides dit, à sa manière habituelle, lentement Ni
 et la tête en arrière, offrant la vue sombre de ses
-« Mes wagons encore en retard... mes avis non hi!
+narines : «
+Mes wagons encore en retard... mes avis non hi!
 remis... ma marchandise avariée… Comment expliquer
+vous ça ?
 L'homme du guichet est tenu de donner du sourire
 . aux gens les plus déterminés à le pousser à bout, sous
 peine de se voir noter: « manque de souplesse ».
@@ -2514,6 +2641,7 @@ Le receveur justement de service: M. Labarre, se
 
 : aisait craindre même de ses collègues pour sa férocité
 au métier. Ancien préposé, il en connaissait tous les
+‘à tours.
 M. Vidal, son jeune commis, doué d'un plus heureux
 
 caractère, tenait la douane pour un petit jeu innocent;
@@ -2545,6 +2673,8 @@ cette manutention pour cinquante centimes par tonne. à
 
 M. Desvides retirait un bénéfice net de trois francs par
 
+mille kilogrammes.
+
 “Sur les trois wagons Hartmann chargés à dix tonnes,
 
 “ce vigilant intermédiaire encaissait quatre-vingt-dix
@@ -2557,6 +2687,8 @@ M. Desvides retirait un bénéfice net de trois francs par
 embauchaient un nombre égal d'hommes « à la
 
 semaine » et se répartissaient en équipes de jour et de
+
+nuit.
 
 Eh. On reconnaissait leurs maisons dans le Minck, au fil
 … d'appel tiré de la rue par le réveilleur. Astreints, par le
@@ -2572,12 +2704,15 @@ Pour le moment, les bras croisés, ils se morfondaient, 4}
 : dans l'attente du bateau de Douvres en retard.: ni
 « Est-ce qu'il vient? » demanda un brigadier rouleur
 au manœuvrier de la grue, haut perché dans son logis
+de fer.
+— « Rien. »
 La mer, très calme, coulait lisse depuis le bas du.}
-quai jusqu'à l'horizon du fond du port comme un fil
+quai jusqu'à l'horizon vu du fond du port comme un fil
 tendu entre les bras des jetées.
 Le brigadier Lambert, agacé par l'attente, demanda
 . au surveillant Martin si oui ou non on travaillerait
-— « Voilà tous mes hommes à rien faire. Si vous
+aujourd'hui : — «
+Voilà tous mes hommes à rien faire. Si vous
 nous donniez des wagons, nous pourrions toujours
 charger les paniers. »
 Il montrait sur le quai, l'entassement des emballages
@@ -2588,6 +2723,7 @@ Petit et gros, il rougissait en parlant, car tout effort
 le congestionnait.
 — « Chacun son tour dit Martin. à
 — « Ce n'est pas souvent le nôtre. » 118 à
+— « Tout à l'heure. »
 Le surveillant ôta sa casquette et obéit au üc.
 
 d'essuye: son crâne entre deux bourrelets de che- y
@@ -2597,15 +2733,16 @@ vite ses bras courts, signe d'une détermination farouche,
 mai rien qu'en apparence, car il était brave homme, Mit À
 toujours de bonne volonté au coup de main. a
 entra dans les bureaux du « South Eastern and
+représenté à Calais
 par M. Jim Batter, capitaine, qui recevait par câble l'annonce du départ de Douvres du cargo de sa compagnie. Ne
 .— « Voilà la dépêche, dit-il, le « Maidstone » être
 à. « Elle » est partie depuis deux heures. » "PATES
 
 . Méthodique, tranquille et têtu, mais serviable aussi de
 et très estimé, Jim Batter ne trouvait pas extraordinaire AU
-d'attendre le bateau. Il n'avait jamais rien d'extra- de au
+d'attendre le bateau. Il n'avait jamais rien vu d'extra- de au
 ord naire. Tous les événements se présentaient à lui
-le même plan et à considérer sans hâte les uns
+su le même plan et à considérer sans hâte les uns
 après les autres. ART
 Cet homme immobile accomplissait de rares gestes a
 dont le principal était d'allumer sa pipe.,
@@ -2636,6 +2773,8 @@ Harry Pimple poussa le: « How you do? puis
 coula un regard luisant vers les colis de champagne
 que les rouleurs sortaient des wagons. Il lisait les
 noms allemands, pyrogravés sur les caisses de bon vin
+de France :
+Piper. Hartmann.
 Il en tenait peu en cave, son budget alourdi par l'en- À
 tretien de trop de filles, toutes vêtues de bleu marin.
 On ignorait leur nombre exact. Il en cachait.
@@ -2646,6 +2785,7 @@ faux-col affinait son maintien. Sa pâle figure sortait
 comme une vapeur de ce tuyau blanc. À
 
 Il appréciait le Hartmann Impérial, dégusté dans les
+solennités officielles.
 Les trois captains goûtèrent encore un moment la À
 forte joie de se regarder sans rien dire, puis Mr. Harry
 Pimple et son secrétaire continuèrent leur route vers le:
@@ -2653,7 +2793,8 @@ bout de la jetée d'où ils pêchaïent leur repas dans le. A
 Un chien aurait sauté sous leur bras arrondi en cerceau, car ils marchaient à la manière « smart » de
 
 Londres, semblant porter sous chaque aisselle un très
-… Le jeune Stieven s'écartant de l'axe du captain
+gros paquet. …
+Le jeune Stieven s'écartant de l'axe du captain
 Pimple, démasqua le fond du pantalon noir de ce diplo-
 … mate, ravaudé d'un bout de jupe bleu marin.
 ! Il avait, comme on dit, la pièce au cul.
@@ -2705,7 +2846,9 @@ permis pour leur embarquement et on les remit à bord.
 La figure de M. Labarre prit un éclat magnifique.
 Ces prouesses le grandissaient. Il pouvait tout: appréhender les gens, les interroger, les déshabiller, après la.
 
-« Vous n'avez rien à déclarer? »
+question réglementaire : «
+
+Vous n'avez rien à déclarer? »
 
 Le travail allait bien, facile; les caisses de cham
 
@@ -2734,6 +2877,8 @@ L'honneur de cette organisation revenait à leur syndic, «
 dur de bras et fort de tête. Peu sont capables de gâcher
 
 le mortier d'intérêt qui unit aussi fortement les hommes.
+
+NE CAMPAGNE
 
 La prob é de leur main-d'œuvre profitait aux transitaires qui gagnaient leur vie à ne même pas regarder
 6 mettre à bord la marchandise. Ce travail consciencieux
@@ -2785,7 +2930,7 @@ attentif des dossiers confidentiels. Ses parapluies ne se
 retrouvaient jamais. KQl
 On ne lui connaissait pas d'auire distraction que de
 les perdre; ses appointements de deux cent cinquante
-francs n'auraient ajouter à tant de silésienne un peu
+francs n'auraient pu ajouter à tant de silésienne un peu
 de soie pour jupon. ni!
 M. Blanc lui demanda
 « Vous possédez la statistique de Boulogne? » “4
@@ -2801,6 +2946,7 @@ aboutir au soulagement du port de Boulogne.
 visionnaire bavard, détaché de l'existence immé-
 … diate par vingt irréparables années d'école, ne voyait
 Lula vie que comme un tableau noir où inscrire des for- A
+mules.
 10 « Le transport par wagons complets de la tonne de vai
 a champagne ‘d'Épernay à Calais est de 19 francs
 et de 21,85 plus 2,50 de droit fixe de Calais à Londres.
@@ -2816,9 +2962,11 @@ français, embarquement à Boulogne, transport par ba- À
 “. teau et par fer anglais, tout compris. Cela, sans leur À
 bénéfice, met la tonne à 41 francs 67, soit 11 franes
 … meilleur marché qu'au tarif régulier. Messieurs, je n'y
-—…. Cette roublardise confondait son jugement. Elle n'était
+comprends rien. » —….
+Cette roublardise confondait son jugement. Elle n'était
 3. point mathématique, homologuée, mais maligne et bien
 … rivante. Cela se passait dans la vie, de Fautre côté du je
+tableau noir.
 M. Alphonse Sirop zézaya des lieux communs:
 … « Les gros transitaires se tiennent à Boulogne et y
 a attirent le trafic. Le port de Calais n'a pas d'avenir.
@@ -2885,7 +3033,7 @@ trafic, non pas qu'il fût propre à rien, mais il savait se
 désintéresser du banal.
 ê La collaboration de cet homme de peu de foi et de
 DM. Lévêque, esprit rigoureux, ardent, créait des situa4 tions gaies. M. Sirop ricanaiïit de tout, M. Lévêque ne
-riait de rien. Ils se tenaient mutuellement pour complè-
+riait de rien. Ils se tenaient mutuellement pour complètement fous.
 M. Alphonse parcourait par sautillements de saltimbanque les divers chantiers du port où des hommes
 durs et graves regardaient, sans comprendre, parader
 ce figurant d'opéra-comique.
@@ -2893,9 +3041,12 @@ M. Lévêque le poursuivait à petits pas rapides,
 tortillant son arrière-train.
 Il affûtait son index pointu sur ses durs raisonne-
 
+« Or... donc. »
+
 Ces messieurs ne portaient pas grand soulagement
 
 au port de Boulogne, mais ils passaient le temps, si long
+- en province.
 
 la peine des hommes 17 1 TNA
 M. Blanc les quitta pour diriger le service des vieux
@@ -2954,6 +3105,8 @@ bordait de dentelle mousseuse l'éventail du sillage.
 et l'eau bleue, variait les dessins de son ombre sur la
 mer ensoleillée, où l'écume laissait une grande route:
 
+blanche.
+
 Quittant le relent âcre du port vaseux, on aspirait,
 ne: hors de l'étreinte des jetées, l'haleine pure de la mer
 fraîche. L'homme de quart retiraità l'avant le bastingage
@@ -2978,6 +3131,7 @@ noires du Minck. On l'enduisait, chaque année, au beau;
 temps, de couleur fraîche. La jeunesse de sa teinte
 accusait la noirceur des autres ‘édifices dominant à
 la ville: l'ancien phare et le beffroi bâti en pelote
+d'épingles.
 Le cou des canons, tendu sur le talus vert des batteries de la côte, visait la mer. À
 Entre l'eau et les cabines de la plage, l'éparpillement
 des baigneurs dégradait la blancheur du sable. descendaient de la morne rangée des boîtes à guignol. À
@@ -2989,7 +3143,7 @@ entouré de vols d'oiseaux dont les sifilements l'appe- à
 laient. Sur la couleur grise du bordage de fer éclataient
 . les cicatrices rouges des retouches au minium.
 Deux poules d'eau semblaient des perles noïres sur
-le satin bleu de Feau calme qu'elles trouèrent en plon-
+le satin bleu de Feau calme qu'elles trouèrent en plongeant.
 Les navires, nombreux à ce carrefour d'océans, dessinaient sur l'horizon la géométrie de leurs voilures ou
 leur paraphe de fumée.
 
@@ -3031,6 +3185,8 @@ Bombant la poitrine et l'arrière-train, ils battaient de 170088
 
 an 1 eur badine de parade, la mesure de leur marche À
 
+étudiée.
+
 grand peuple redoutait la soif. Presque toutes les ne
 
 petites maisons bâties en briques jaunes autour du A
@@ -3049,6 +3205,7 @@ la peine des hommes à
 Dans le « Cinque Port Bar mieux achalandé, mais
 plus triste, on buvait en silence.
 Chez le clergyman, on prenait soif en chantant des
+cantiques.
 La mélancolie des bars « Wines and Spirits » gran- »
 dissait à l'heure grise du jour mourant.
 Un matelot du « H. M. $S. Valiant souple dans le
@@ -3062,6 +3219,7 @@ Un grand policeman vêtu de bleu sombre, rôdait
 silencieux sur ses semelles de caoutchouc. Il passait
 par-dessus le rideau des devantures sa bonne tête casquée de noir et enviait l'intérieur des bars où les matelots des malles belges, anglaises et françaises utilisaient 4]
 les pourboires de la traversée. Ses boutons de métal
+aux carreaux.
 Par le bâillement de la porte sortit un pot bien plein.
 Très vite l'homme le rendit vide et, grandi de bien- à
 être, continua, imposant, sa ronde silencieuse.
@@ -3106,7 +3264,7 @@ Porter du linge et ne pas manquer de tabac distinguait “4
 . du besogneux en redingote et chapeau melon, mais un.
 foulard au cou et rien aux lèvres. À
 Tom Sheperd guida son cheval luisant vers un abreuvoir de pierre au bord du trottoir. Le respect des bêtes
-témoignait de la haute moralité du peuple.
+témoignait de la haute moralité du peuple. LU
 Une femme saoule s'accrocha aux roues de l'échelle
 de sauvetage rouge, en station au milieu de Fleet
 Street. Un policeman vint lui tenir le bras. Le peu qu'il
@@ -3119,6 +3277,7 @@ de mariés pour la cathédrale de Saint-Paul, toute
 proche. Mais le chapeau à plumes de la « lady »ne
 laissait aucune illusion; il ne tenait plus à elle que par À
 un cheveu et lui tombait sur la figure, puis dans
+le dos.
 Tom Sheperd prit la file dans la cité. Une discipline
 plus sévère régularisait le trafic énorme. Les voitures
 ne se dépassaient pas.
@@ -3127,15 +3286,18 @@ marquée au col des initiales L. C. (London City), …
 raflaient de leur pelle de bois ies ordures fumantes
 sur le pavé sec. Parmi les cabs vernis et les camions
 de transport passait une voiture postale aux armoiries du « Royal Mail E. R. » peintes en jaune sur fond
+noir.
 Une musique de fifres siffla dans East Cheap et un
 policeman déblayeur parut, précédant la garde montante de la tour de Londres.
 Le tambour-major rouge écaillé d'or balançait sa
+“canne à boule d'argent devant deux rangs
 ettrois rangs de fifres jouant la marche des « Coldstream
 — Guards » en tuniques écarlates. Le bonnet à poil, noir,
 ensanglanté d'un plumet pourpre, aggravait la figure -
 k. jeune des hommes coupée par la jugulaire massive en
 cuivre fourbi. Les soldats rouges marchaïent raides,
 Fée grandis par la masse sombre de leur coiffure en poil de
+bête.
 Un enfant de troupe, le bugle au flanc, portait, sur le
 bras gauche, le manteau de l'officier, qui tenait aussi
 droit qu'un cierge égouttant la cire chaude, la lame
@@ -3156,6 +3318,7 @@ Derrière la garde, Tom Sheperd arrivait dans Saint
 la peine des hommes du Hat
 
 Edward's lane (E. C.), la rue des boissons: « Wines
+and
 W. N. Balcombe and Co. Ld. y occupait une maison À
 à la façade ornée de colonnes de marbre noir veiné
 - de rose, soutenant les chapiteaux des fenêtres ogivales.
@@ -3169,7 +3332,9 @@ longs fils, pendaient en araignées sur la tête penchée "…h
 des gens de bureau. ni
 Cinq directeurs soignaient les intérêts de la firme
 fondée au capital de cent cinquante mille livres sterling:
+trois millions sept cent cinquante mille francs :
 Le nombre des dirigeants permettait à la maison un;
+rayonnement illimité.
 Cinq patrons voyageaient pour les affaires et y À
 réussissaient mieux, par la force du gros intérêt person
 nel, que des employés délégués par un directeur unique.
@@ -3190,6 +3355,7 @@ les murs dans le bureau du « clerk » réceptionnant le
 - chargement de Tom Sheperd: les Maraschino de Zara,
 “les Schiedam, les. Portos, les cognacs aux étiquettes
 … étoilées, les vieux whiskys patriotiques: « Dieu sauve
+a reine! »
 Les vins d'Australie signalaient leur infériorité
 des appels au sentiment national: « Support the Colo- ne
 La banderole de Hartmann:
@@ -3208,7 +3374,7 @@ Tom Sheperd reçut l'ordre de ramener au « London 10 #1
 Club » vingt caisses de Hartmann facturé 99 shillingsla ne
 « douzaine, plus. vingt caisses de G. H. Mumm 1900 à
 endre aux caves de 24, Dumpling Street (W.). à À
-MW. N. Balcombe storait les marchandises dédoua- Fes
+MW. N. Balcombe storait là les marchandises dédoua- Fes
 nées pour la livraison dans Londres et les réexpéditions à
 dans l'intérieur de l'Angleterre. à
 
@@ -3229,6 +3395,7 @@ poigne brusque la batterie des quatre leviers de pompe
 barman mêla un jet de bière douce à un jet de bière.
 . amère et posa devant le livreur la chope de nickel où
 la mousse bombaiït, puis il asséna la monnaie à rendre « d'un coup de plat de main comme s'il tuait une
+mouche.
 Des tonnelets en verre tendaient leurs robinets d'étain
 où il tira du « scotch whisky » pour deux femmes hissées sur le perchoir des tabourets..
 Un portier de banque, raide encore de ses années de
@@ -3255,6 +3422,7 @@ ouvrait dans ce tunnel de soixante mètres où six vaga-
 à … bonds habillés d'aumônes mangeaient des ordures mendiées aux cuisines proches du restaurant Gatti.
 …. Ils se portaient de préférence au bout du souterrain
 “vers « Crow Street » à cause des onze marches où l'on
+peut s'asseoir.
 
 Un homme à longue barbe grise vêtu d'une redingote
 
@@ -3295,6 +3463,8 @@ grands hôtels voisins (Gordon's Limited), où ne circulait A
 que le trafic d'alimentation. À
 Le déchargement du charbon marquait le trottoir re.
 d'une lèpre noire.
+
+PEER ess es
 
 les soupiraux des sous-sols, on voyait les vestes
 bla açhes des cuisiniers intercepter le flamboiïement des ni À
@@ -3374,7 +3544,7 @@ ne donnait pas son âge, mais cette apparence de fa-
 
 À tigue m'était encore qu'une distinction.
 
-Il aimait parcourir lentement le marché aux femmes
+LU Il aimait parcourir lentement le marché aux femmes
 
 de Piccadilly, une des plus grandes foires de la prostila peine des hommes
 Aucune formalité ne filtrant l'admission des étrangers
@@ -3423,6 +3593,7 @@ Un vieux gentleman, vêtu, sur l'habit, d'une sorte de en
 … couverture de cheval verte, flottant jusqu'à ses souliers ARTE
 . vernis, suivit l'adroite enfant. ta
 … Les conducteurs d'omnibus criaient: MAL
+King's Cross ! »
 Le yacarme des autobus empestant le pétrole cho- NE
 …quait dans la douceur de roulement des cabs.
 Entre la foule du trottoir et le trafic de la chaussée, ) rose
@@ -3433,10 +3604,12 @@ donnait des prospectus et criait des phrases AREAMES
 la peine des hommes à
 « On tombe sur les morts.
 « C'est à cause... des nombreuses prostitutions... de
+la prostituée. »
 Une très jolie anglaise, couverte d'un long manteau
 blanc galonné de soie bleue, fixa sur l'homme lugubre «
 le regard aîtirant de ses grands yeux verts. Un cha
 peau de bleuets augmentait la lumière de ses cheveux
+blonds.
 A voix basse, par crainte des policemen, elle lui dit: À
 « F... le camp! Sanglant cochon! » à
 Une brune française, finement vêtue de noir, son Et
@@ -3445,6 +3618,7 @@ blanche, dit des choses plus fortes, avec un accent
 étranger étonnant pour une connaissance de la langue
 menée aussi loin des premiers éléments.
 « Passe... habitante de Schaphir.. dans la nudité et
+la honte ! »
 Chaque fille lui envoyait son coup de gueule. Elles
 savaient combien sa présence nuisait à leur commerce
 et la puissance de cet épouvantail sacré sur l'esprit et
@@ -3465,16 +3639,21 @@ Elle tendit à Lord Pimkins, par dessus comptoir,
 ses mains blanches, sans bagues, mais une grosse
 gourmette d'or au poignet gauche, et s'enquit, à
 
-« Vous êtes bien? » LUE
+douce : «
+
+Vous êtes bien? » LUE
 — « Tout à fait bien. Merci! » dit Lord Pimkins, qui
 
 — pendit par sa crosse d'argent sa canne d'ébène au bord
 
 du comptoir d'acajou, puis entreprit l'ascension d'un
 
+haut tabouret.
+
 2 — « Que voulez-vous avoir? »
 . — « Champagne, doux ange. Voulez-vous avoir un
-- verre avec moi? »
+- verre avec moi?
+La — « Je veux certainement. » »
 Elle décoiffa une bouteille de « dry poussa, au.
 … départ du bouchon, un léger cri de fille embrassée, et,
 
@@ -3500,9 +3679,12 @@ la peine des hommes De
 Les deux jeunes gens réclamaient des pailles à sucer.
 Elle leur tendit les mains: tés LA
 : « Oh! je demande votre pardon de vous laisser seuls.
+Je suis si occupée! »
 L'un d'eux lui ayant baisé le poignet, elle l''appela: 4]
+— « Méchant garçon ! »
 Lord Pimkins offrait de nouveau:
-— « Voulez-vous avoir un verre avec moi? »
+— « Voulez-vous avoir un verre avec moi?
+— « Je veux. » »
 Un gentleman de taille superbe, mais un peu déparé.
 . par son ventre, entra droit s'accouder au comptoir.
 portait, sur les cheveux ras de sa grosse tête rouge, un #4}
@@ -3514,12 +3696,14 @@ bien ce soir? »
 Dans ce bar de luxe où ne venaient que des palefre
 niers et des lords, on estimait peu les boissons
 nationales: gin et bière.
-— « Voulez-vous avoir un verre avec moi? »
+— « Voulez-vous avoir un verre avec moi?
+— « Oh ! certainement. » »
 Elle prit une bouteille de « Hartmann brut » et
 retrouva le même joli cri de frayeur au départ du
 bouchon, puis le ramassa: six pence.
 Le gentleman crottin buvait le champagne comme
 eau minérale avec du brandy, dans une chope à
+bière.
 Elle lui versa le quart de la bouteille en demandant: "M$
 « Avez-vous le gagnant, cher? » no!
 Il s'abreuva puis lui parla à l'oreille pendant qu'elle.
@@ -3537,18 +3721,22 @@ des tonnelets à robinet d'argent, des liqueurs, des
 “les grands mousseux dont les marques illusionnaient
 les Anglais sur la nationalité de la Champagne. Ils la
 croyaient annexée en 1870 à l'empire allemand: G.-H.
+Hartmann.
 Un Moët et Chandon surprenait.
 La cloison de glace multipliait la lumière des appliques. Lord Pimkins approcha du visage frais de Miss
 … Mabel sa figure un peu tirée.
 AU — « Quand viendrez-vous, douce fille? » Il la tenait
 “d'un doigt croché dans la gourmette de son bras
+gauche.
 Les yeux agrandis, aussi clairs que la glace derrière
 À elle, elle le regarda avec une douceur d'enfant:
 « Oh! Monsieur! Je suis une respectable fille. Que
 dirait ma mère? Elle aurait son cœur brisé! »
 — « Chamm.…. pègne! » réclamait le gentleman
 
-— « Bonne nuit! dit Lord Pimkins.
+crottin. — «
+
+Bonne nuit! dit Lord Pimkins.
 
 Il traversa Piccadilly Circus.
 Assises sur les sept marches entourant la fontaine du
@@ -3574,6 +3762,8 @@ sombre des cabs capitonnés de cuir luisant.
 Lord Pimkins leva sa canne. Un cocher répondit du.
 fouet et approcha, rapide.
 — « Où mylord? » demanda-t-il, par la tabatière du
+plafond.
+— « London Club. »
 Le cheval au poil luisant, martelant du sabot le
 pavage uni, enleva la voiture légère qui fila douce sur
 ses roues larges et ses longs ressorts.
@@ -3581,9 +3771,11 @@ Dans une rue tranquille, des chanteurs de cantiques
 entouraient un missionnaire battant la mesure. Sa
 femme touchait l'harmonium. Deux fortes lanternes «
 éclairaient le cercle des figures aux bouches grandes
+ouvertes.
 Lord Pimkins craignait Dieu. Il ôta son chapeau
 
 …haute-forme, prit sa figure dans sa main droite et se
+recueillit.
 Le cab borda le London Club. La fraîcheur de la;
 … Tamise et le parfum des jardins du quai Victoria
 régnaient dans Parliament Avenue.
@@ -3597,11 +3789,13 @@ On ne s'entendait pas marcher sur l'épaisseur du tapis
 pourpre, sans dessin.
 … Les tambours des portes à frein pneumatique retom-
 à 1 baient sans bruit. Saufles froissements de papier, silence
-; Au-dessus des tables, deux lustres en bronze doré
+parfait. ;
+Au-dessus des tables, deux lustres en bronze doré
 tenaient, parmi leurs ornements compliqués, des grappes à
 — d'ampoules électriques dans des tulipes de cristal. à
 A un bout de la salle, sur la boiserie brune, le trait encadré d'or du roi en uniforme militaire, grandeur
 naturelle. En vis-à-vis, la reine dans la robe du couron- sh)
+nement.
 Sur la haute cheminée en marbre veiné, le buste en
 bronze de Napoléon, seul.
 . Lord Pimkins cherchait quelqu'un. Les gens assis de
@@ -3610,6 +3804,7 @@ face vers lui montraient une semelle et les bagues des
 Ilvoyait, de ceux posés de dos, les deux mains et les
 à … marges du journal dépassant de chaque côté du dossier.
 Il dut demander à l'huissier:,
+ANNEE
 
 la peine des hommes D. 14]
 L'homme indiqua un New-York Herald, édition euro
@@ -3618,7 +3813,8 @@ Lord Pimkins reconnut le révérend à ses souliers bas;
 à boucles d'acier, très épais de semelle. ‘#0 (1
 alla lui toucher l'épaule. Le liseur posa son journal
 grand ouvert par terre et suivit Lord Pimkins dans le MI}
-: Le révérend John Humdrum, Membre de la Société de E..
+salon. :
+Le révérend John Humdrum, Membre de la Société de E..
 était creux de poitrine et long de figure.
 ! Les sermons aux multitudes et les cantiques à la
 louange du Seigneur avaient agrandi sa bouche aux (0
@@ -3640,6 +3836,7 @@ doigts mous ‘dans la rude étreinte de Sir. John.
 Grands amis. Sir John Elsbooth, marchand de thé,
 
 conduisait ses affaires en Chine dans l'esprit de la. foi AU
+0e POS
 
 A leur habitude des samedis, ces messieurs s'assirent
 
@@ -3679,14 +3876,15 @@ la peine des hommes 0 (1
 bouchon libéré, le maître d'hôtel en pointa le tir vers
 la porte de service. L'expansion du gaz retenu par la
 température basse de la bouteille frappée réduisit ne
+l'explosion.
 
 La mousse fine vivait dans la liberté des coupes,
 montait blanche, bruissait, fondait en un vin aussi pur 4)
 que le cristal taillé. “4
 Angelo Bozzoni remit dans la glace la bouteille dont SA
 le goulot bavait doucement, en escargot, et laissant
-Hanz Becker en attente, alla surveiller le service d'au-
-; Lord Pimkins fit reculer la table et mit sa jambe
+Hanz Becker en attente, alla surveiller le service d'autres garçons allemands. ;
+Lord Pimkins fit reculer la table et mit sa jambe
 droite sur sa jambe gauche. Ils burent.….
 — « Connaissez-vous, dit Sir John Elsbooth, l'histoire
 du lord qui voulait se mettre dans la chemise d'un
@@ -3695,7 +3893,8 @@ dans le palais d'un roi parce qu'on dit: Heureux
 comme un roi. Mais ce roi tremblait que son fils ne
 le fit tuer pour prendre sa place. Il n'était pas heu- À
 reux. Le fils du roi craignait que son père ne le fit
-« L'homme au spleen quitta le palais. Il rencontra
+enfermer. «
+L'homme au spleen quitta le palais. Il rencontra
 l'évêque qui se désolait de vieillir sans passer cardinal, “4
 le lieutenant disait qu'à son âge il devait être au moins MM}
 capitaine. Le commerçant ne gagnait pas assez.
@@ -3754,15 +3953,20 @@ Sea la peine des hommes
 AS Galles, puis une couronne comme celle de la reine d'An:
 « Et alors, il lui demanda:
 noue — « J'espère que vous êtes tout à fait heureuse, il
-« Elle pleura et dit:
+maintenant, chérie? » «
+Elle pleura et dit:
 — « Non. Je voudrais vendre mes bijoux et sauver
 des âmes comme la maréchale Booth.
-« Quand elle eut bien sauvé des âmes, il lui de-
-— « Maintenant, chérie, votre bonheur est complet? »
-— « Hélas! Je regrette la bague comme avait mon
+« Quand elle eut bien sauvé des âmes, il lui demanda : — «
+Maintenant, chérie, votre bonheur est complet?
+« Elle soupira : me »
+— «
+Hélas! Je regrette la bague comme avait mon
+amie
 De Sir John Elsbooth riait très fort. Ils burent.
 — « Temptation! Temptetcheunne! » prêcha le Révé-
-« Cela me rappelle l'histoire de la Temptation dans “4
+rend : «
+Cela me rappelle l'histoire de la Temptation dans “4
 le Jardin d'Eden... planté du côté de l'Orient... où la
 femme perdit l'homme... car elle lui fit manger le fruit à
 de l'arbre qui est au milieu du jardin. »
@@ -3774,6 +3978,7 @@ Tirant aussi un couteau de Solingen offert par Hart
 mann, Karl Becker démuselait la seconde bouteilles
 — « Aimeriez-vous avoir des toasts? » demanda sir
 — « Toasts aux champignons feraient bien dit Lord
+NA Pimkins. Ils burent.
 Vous mettez de très fortes bottines remarqua
 
 Joh au révérend qui éleva, pour mieux la montrer,
@@ -3792,6 +3997,7 @@ qu'une pantoufle. » ART
 “Angelo Bozzoni renouvelait les bouteilles. La légère
 torsion de sa bouche inquiétante, aux lèvres épaisses,
 paraissait bien dans sa figure rasée. Rien ne le distingu ait d'un clubman que la flexibilité de son échine
+et la serviette de service.
 “Il gagnait deux livres par semaine. Ses pourboires
 
 dépassaient, en saison, cinquante francs par jour.
@@ -3854,6 +4060,9 @@ allongements prodigieux de sa figure et le jeu de ses NAS
 . mâchoires mordant le vide. USE
 … Oh! vous avez perdu votre monocle, dit Sir John MOT
 
+« Réellement ? »
+an Réellement, cher. »
+
 Woo « Alors, nous devons aller, dit le révérend Hum-
 
 “Il a été tiré de ce cahier treize exemplaires sur
@@ -3879,6 +4088,9 @@ il suffit d'envoyer un mandat de trois francs cinquante
 [Re M. André Bourgeois, administrateur des cahiers,
 rue de la Sorbonne, rez-de-chaussée, Paris, cinquième js:
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième, de la quatrième, de la
+cinquième, de la sixième, de la septième ou de la
+huitième série.
 
 Pour savoir ce qui a paru dans les cinq premières
 
@@ -3890,10 +4102,14 @@ cinq francs à M. André Bourgeois, même adresse; on:
 
 de la sixième série, un très fort cahier de XI1+-/08
 pag es très denses,in-1S grand jésus,marqué cinq francs.
-… Pour s'abonner à la neuvième série des cahiers, qui
+Pour s'abonner à la huitième série des cahiers, qui …
+
+Pour s'abonner à la neuvième série des cahiers, qui
 nest la dernière série, envoyer en un mandai à de
 MuuM. André Bourgeois, même adresse, le prix de l'abonnement; on recevra en retour les onze cahiers non
 épuisés de cette neuvième série.
+
+TRE) à
 
 Pour s'abonner à la dixième série des cahiers, qui
 est la série en cours, envoyer en un mandat à M. André
@@ -3906,6 +4122,7 @@ rez de-cl aussée, Paris, cinquième arrondissement. IRON
 “Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordi- La
 “naires; la souscription confère aucune autorité sur Fit
 la rédaction ni sur l'administration; ces fonctions #4 LCA
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année An
 ouvrière, d'octobre-novembre à juin-juillet: l'abonnemen se prend pour une série.
@@ -3915,6 +4132,7 @@ LA valable pour la série en cours. À
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
 Paris, départements, Alsace-Lorraine,
+À bonnement or- Algérie, Tunisie..... vingt francs ?
 dinaire nesses Autres pays de l'Union postale uni- - À
 “JR verselle........ vingt-cinq francs
 Abonnement sur whatman........... deux cents francs
@@ -3967,8 +4185,14 @@ appe iennent aux cahiers, du seul fait de cette publiation, en toute propriété
 et sans autre signification ni contrat; les manuscrits
 non insérés ne sont pas rendus.
 
+TABLE DE CE CAHIER
+
 Notre catalogue analytique sommaire............
+pu MÊME AUTEUR aux Cahiers de la Quinzaine..….
+0e Champagne...
 
 I. — A sept heures du soir, en juillet.......
+
+— Ce même jour, Minouflet.............
 
 A huït heures et demie du soir.......

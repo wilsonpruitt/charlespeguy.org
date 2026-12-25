@@ -5,7 +5,7 @@ lang: fr
 title: La politique cléricale et le socialisme
 author: edouard-berth
 isAvertissement: false
-wordCount: 14237
+wordCount: 14413
 ---
 la politique anticléricale
 et le socialisme
@@ -53,23 +53,26 @@ ministres, de tous les sénateurs, de tous les députés, de
 tous les conseillers généraux, de tous les conseillers
 municipaux, de tous les conseillers d'arrondissement,
 et dans les articles de tous les journalistes, sur les conflits primordiaux qui font l'objet de ces importants
+débats.
 
 Les beaux temps de l'anticléricalisme sont revenus. Toute la politique actuelle gravite autour du
 péril clérical, et la lutte contre l'Église reprend plus
 vigoureuse que jamais. L'affaire Dreyfus a mis à
-le travail souterrain accompli par le catholicisme pour reconquérir la société moderne. Comme
+nu le travail souterrain accompli par le catholicisme pour reconquérir la société moderne. Comme
 on l'a fait observer très justement, l'Église est en
 train de payer son attitude antirevisionniste; on n'a
 pas osé toucher à l'État-Major; les conseils de guerre
 sont encore debout; dans un pays aussi chauvin
-que le nôtre, aucun gouvernement n'oserait heurter
+que
+
+tu le nôtre, aucun gouvernement n'oserait heurter
 de front la religion patriotique, cette religion que
 la Troisième République, pour sa part, a si diligemment cultivée. Mais si le pays est ardemment
 patriote, il est non moins ardemment anticlérical,
-— M. Jules Lemaïître, qui a se séparer de
+— M. Jules Lemaïître, qui a dû se séparer de
 France un nationalisme radical et anticlérical
 aurait peut-être des chances de triompher, — et le
-ministère Waldeck-Rousseau a faire voter cette
+ministère Waldeck-Rousseau a pu faire voter cette
 
 loi de représailles et de « défense républicaine »
 qui s'appelle la loi sur les associations ou plutôt la.
@@ -102,7 +105,7 @@ de la Quinzaine, (x) et les observations dont Péguy
 la fait suivre, et où, du point de vue dreyfusiste,
 l'étrangeté de la conduite actuelle desex-dreyfusards
 est très justement mise en relief. Mais, à part ces
-deux articles, nous n'avons nulle part faire des
+deux articles, nous n'avons vu nulle part faire des
 
 réserves: et tous les journaux socialistes, y compris
 l'Aurore, sont unanimes pour accabler de leurs
@@ -137,6 +140,7 @@ du ventre ». Le monde regorge de gens chez qui le
 “sentiment et l'idéal débordent, et qui voudraient
 calquer l'univers entier sur le patron rêvé par leur
 cœur généreux. Tous nos braves idéalistes partent
+en guerre, au nom de la Vérité, de la Justice, de la
 Raison... et de la Liberté, et n'ont rien tant à cœur
 que d'opprimer les gens assez obtus pour ne pas
 concevoir à leur manière la Vérité, la Justice, la
@@ -166,7 +170,7 @@ le prolétariat se sera élevé à la capacité et qu'il aura
 économique, son droit deviendra le droit social
 général, puisque le droit n'a rien d'absolu, mais se
 réfère toujours au système dominant des relations
-économiques. Or, c'est une évolution toute objective, toute réaliste, où l'idéologie n'a rien à faire et
+économiques. Or, c'est là une évolution toute objective, toute réaliste, où l'idéologie n'a rien à faire et
 par où se concilient pratiquement des antagonismes
 théoriquement irréductibles. Et la révolution, qui en
 sera le terme, pourrait être pacifique, si le prolétariat accomplissait son devenir d'un mouvement
@@ -179,7 +183,7 @@ convie l'humanité, non à embrasser un credo nouveau, mais à vivre une nouvell
 sera parler plus exactement, le mouvement ouvrier
 crée des cadres nouveaux, des formes nouvelles de
 vie, où l'humanité pourra trouver plus de justice et
-- plus de liberté. Et c'est une création toute impersonnelle qui ne doit en rien violenter les volontés
+- plus de liberté. Et c'est là une création toute impersonnelle qui ne doit en rien violenter les volontés
 individuelles ou les croyances privées, en s'imposant du dehors par une force extérieure quelconque,
 étatiste ou autre, puisqu'elle sortira du jeu même
 des institutions modernes. Sans doute, à cette vie,
@@ -242,7 +246,7 @@ dogme! Mais vraiment, est-ce nous, socialistes, qui
 pouvons adopter une semblable façon de raisonner,
 nous à qui l'on reproche de créer un État socialiste
 dans l'État, d'opposer classe à classe, prolétariat à
-bourgeoisie, de diviser par la nation et de pousser à la guerre civile? Et n'avons-nous pas, en effet,
+bourgeoisie, de diviser par là la nation et de pousser à la guerre civile? Et n'avons-nous pas, en effet,
 l'ambition que le monde ouvrier se constitue à
 part du monde bourgeois, grâce à des organismes
 économiques, francs de toute tutelle civile ou religieuse, dressés aussi bien contre l'État que contre
@@ -347,6 +351,7 @@ fait de devenir socialiste il est peu d'autorités plus
 indiscutables. Oui, que les syndicats ouvriers éten-
 
 Voir: Marx, à propos d'unité (lettre sur le programme de
+Gotha). Jacques, éditeur.
 
 dent leurs attributions, créent tout un réseau
 d'œuvres sociales intéressant l'ensemble de la classe
@@ -378,6 +383,7 @@ universitaire que par celui de l'Église.
 
 .. Mais, dira-t-on, vous n'envisagez que la classe
 ouvrière; or, en France surtout, où, à côté de la
+classe
 une petite bourgeoisie et une petite paysannerie
 très considérables, — et l'on ne peut plus compter,
 pour amener leur réduction, sur la fameuse loi de
@@ -393,7 +399,7 @@ nécessaire à la réalisation du socialisme, et Sorel
 lui-même n'a-t-il pas reconnu qu'au moins sur le
 côté spirituel de la vie sociale, il y avait accord
 entre la démocratie et le socialisme, si sur le côté
-économique il y avait contradiction? l'anticléricalisme n'est-il pas fatalement la maîtresse pièce
+économique il y avait contradiction? Or l'anticléricalisme n'est-il pas fatalement la maîtresse pièce
 d'une politique républicaine? La lutte n'est-elle pas
 entre la Révolution et l'Église? Comment dès lors
 le socialisme garderait-il cette sorte de neutralité
@@ -408,13 +414,14 @@ même plan l'enseignement universitaire et l'enseignement congréganiste: c'est 
 guesdiste de a masse réaclionnaire, renvoyant dos
 à dos monarchie et république, réactionnaires et
 bourgeois. Que les syndicats ouvriers créent un
+enseignement spécifiquement ouvrier, destiné à
 compléter dans un sens nettement socialiste l'éducation ébauchée à l'école primaire, fort bien: mais
 cette ébauche n'est-elle pas meilleure à l'école primaire laïque qu'à l'école des Frères? C'est ici où
 vraiment la démocratie prépare le terrain au socialisme. D'autre part, n'est-ce pas l'intérêt du socialisme que la bourgeoisie soit à la hauteur de sa
 mission historique, et développe au plus haut
 degré les forces productives du pays? Une bourgeoisie hardiment révolutionnaire au point de vue
 économique, un prolétariat s'élevant librement à la
-capacité, ne sont-ce pas les deux conditions nécessaires à la réalisation du socialisme? Or, qui
+capacité, ne sont-ce pas là les deux conditions nécessaires à la réalisation du socialisme? Or, qui
 niera l'influence déprimante du cléricalisme sur
 l'énergie industrielle et économique d'un peuple?
 
@@ -439,7 +446,7 @@ convictions. Concevrait-6n une justice à la merci
 des opinions et des partis? De mième que le Juge
 dit le droit, dans une pleine indépendance, et sans
 acception de personnes, de même le professeur doit
-dire le Vrai, d'un esprit libre de toute préoccupation extérieure. c'est seulement dans les établissements de l'État que le professeur peut jouir de
+dire le Vrai, d'un esprit libre de toute préoccupation extérieure. Or c'est seulement dans les établissements de l'État que le professeur peut jouir de
 cette liberté intellectuelle: ailleurs, il est l'esclave
 d'une secte, d'une croyance, d'une coterie, d'intérêts privés; il doit faire plier la science devant
 mille considérations subjectives ou sociales. Il ne
@@ -453,7 +460,7 @@ appel, entre autres mobiles, aux motifs d'ordre
 
 élevé, qui devaient guider la bourgeoisie dans sa
 conduite vis-à-vis de la classe ouvrière? Sans doute
-l'État actuel n'enseigne pas la morale, ni la politique, ni l'économie socialistes; mais sont-ce matières entrées définitivement dans la science? ‘Au
+l'État actuel n'enseigne pas la morale, ni la politique, ni l'économie socialistes; mais sont-ce là matières entrées définitivement dans la science? ‘Au
 surplus, c'est trop lui demander: il nous suflit en
 somme qu'il forme des esprits assez critiques, assez
 libres, assez scientifiques, pour pouvoir s'élever
@@ -465,7 +472,7 @@ saurait être absolue; elle n'est qu'une délégation de
 la loi civile; celle-ci peut intervenir chaque fois
 qu'il y a abus, et en fait, elle intervient déjà de par
 les lois de fabrique et la loi de 1889 sur les enfants
-moralement abandonnés. n'y at-il pas un véritable abus de la puissance paternelle lorsque celleci attente à la liberté intellectuelle de l'enfant”? Et
+moralement abandonnés. Or n'y at-il pas un véritable abus de la puissance paternelle lorsque celleci attente à la liberté intellectuelle de l'enfant”? Et
 un enseignement aussi partial que celui de l'Église
 n'est-il pas, par définition, un attentat à la liberté
 de l'esprit? L'État ne saurait donc le supporter,
@@ -498,8 +505,8 @@ n'est nullement question de ravir aux catholiques
 les libertés essentielles: liberté de la presse, de réunion, d'association, liberté d'enseignement supérieur, toutes libertés, encore une fois, qui concernent des majeurs: ce qu'ils ne sauraient garder,
 c'est la liberté de l'enseignement primaire et secondaire: ici l'enseignement requiert, en définitive, La
 même sorte d'unité que la justice: on a aboli les
-justices locales et particulières; on doit abolir l'enseignement congréganiste. Il n'y aurait aucune
-atteinte à la liberté; il n'y aurait aucun jacobinisme; mais simplement l'affirmation du Droit révolutionnaire, devant qui, à peine de mort pour la
+justices locales et particulières; on doit abolir l'enseignement congréganiste. Il n'y aurait là aucune
+atteinte à la liberté; il n'y aurait là aucun jacobinisme; mais simplement l'affirmation du Droit révolutionnaire, devant qui, à peine de mort pour la
 
 civilisation moderne issue de 1789, le mysticisme et
 le subjectivisme chrétiens, dont l'essence est antijuridique et antisociale, doivent enfin s'incliner.
@@ -549,6 +556,7 @@ tant qu'il n'a pas brisé ces cadres: la liberté, pour
 lui, ce n'est pas l'Ariel descendant des cieux supérieurs pour tomber dans la prison terrestre, c'est le
 prisonnier qui, d'un rude effort, rompt les barreaux
 de sa cage et conquiert du même coup la liberté du
+ciel.
 
 Une semblable opposition de principes, et pour
 ainsi dire de tempérament politique, ne peut, on le
@@ -565,6 +573,8 @@ oublier qu'il est surtout cela, encore aujourd'hui.
 Et les influences, étrangères aux intérêts strictement
 capitalistes, qu'il peut subir, sont des influences
 
+petites-bourgeoises, peu favorables, en somme, au
+
 socialisme. La démocratie radicale, en France, a de
 telles traditions, est animée d'un tel esprit, que le
 concours du socialisme à une politique dite de
@@ -579,7 +589,7 @@ de l'enseignement primaire laïque dans la crise
 nationaliste. Les radicaux ont la prétention d'être
 plus patriotes encore que les nationalistes: lutter
 contre ceux-ci revient pour eux à battre le record
-du chauvinisme. On l'a bien à la rentrée des
+du chauvinisme. On l'a bien vu à la rentrée des
 
 Chambres: M. Léon Bourgeois, le grand homme
 de la démocratie radicale, n'a-t-il pas cru devoir
@@ -590,7 +600,9 @@ Le général André et Pelletan n'ont-ils pas prononcé dernièrement d'assez é
 chefs du radical-socialisme, dans la lettre que la
 Dépêche a publiée, (x) ne voit qu'un moyen de
 
-. lutter contre le nationalisme, c'est d'être plus nationaliste que lui.
+août 1902. .
+
+lutter contre le nationalisme, c'est d'être plus nationaliste que lui.
 
 Mais ce n'est pas seulement sur le terrain du
 patriotisme qu'il y a opposition entre le socialisme
@@ -667,6 +679,7 @@ même temps qu'on amputait le vieux pouvoir gouvernemental de ses organes pureme
 on arrachait à une autorité qui usurpait la prééminence et se plaçait au-dessus de la société ses
 fonctions utiles pour les rendre aux agents responsables de la société même... En réalité, la constitution communale eût restitué au corps social toutes
 les forces absorbées jusque-là par l'État parasite
+qui se nourrit de la substance de la société et en
 paralyse le libre mouvement. Par ce seul fait, elle
 eût été le point de départ de la régénération de la
 France. » (x) Et Sorel nous semble avoir dorné la
@@ -685,6 +698,7 @@ combattre cette tradition, et c'est ce qui rend, encore
 (1) La Commune de Paris, traduction Charles Longuet, Jacques
 
 une fois, le concours du socialisme et de la simple
+démocratie si périlleux, si délicat, si aventureux.
 
 Mais examinons le problème de plus près. L'avenir du socialisme, dit-on, est suspendu à deux conditions: il faut, d'une part, que la bourgeoisie soit
 au point de vue économique hardiment révolutionnaire, qu'elle développe à leur plus haut degré les
@@ -753,6 +767,7 @@ dans les milieux radicaux, le monopole universi-
 en tutelle du pays par une coterie politique. A la
 vérité, on peut faire de beaux discours sur l'enseignement créateur de liberté spirituelle; mais ce
 qu'il y a de plus sûr, c'est que la liberté ne s'enseigne pas; et c'est par dérision sans doute qu'on a
+pu parler d'un « enseignement de la liberté ».
 
 (1) Voir à ce sujet l'essai de Sorel sur l'Église et l'État, page
 
@@ -783,6 +798,7 @@ méthodes diverses et des enseignements divers, et
 plus il y aura de chances pour que les esprits soient
 libres. Le malheur, en France, c'est qu'il n'y a
 guère, pour distribuer l'enseignement, que deux
+grandes corporations, deux lourdes
 qui d'ailleurs se copient l'une l'autre: l'Église et
 l'Université. Prise ainsi entre ces deux énormes
 marteaux-pilons, qui brisent tous les cerveaux,
@@ -804,7 +820,7 @@ nous paraît bien peu probable. Ce n'est pas à l'heure
 politique, à surveiller de près tous les fonctionnaires; ce n'est pas à l'heure où le vent politique
 souffle au jacobinisme officiel, où l'on veut créer
 l'unité morale du pays par la récitation unanime
-d'un catéchisme civique, que la centralisation se
+d'un catéchisme civique, que la centralisation va se
 relâcher et laisser respirer un peu la France. Décentraliser, ce serait rendre aux influences locales,
 régionales, particulières, un libre jeu; et les catholiques, après avoir été chassés par la grande porte,
 pourraient rentrer par mille petites fenêtres dans
@@ -813,12 +829,13 @@ l'unité laïque serait de nouveau compromise. Non,
 c'est à choisir: ou la liberté d'enseignement pleine
 et entière, pour les catholiques aussi bien que pour
 les autres, ou le monopole universitaire dans toute
+Sa rigueur.
 
 Dire: l'État seul, par son indépendance des intérêts privés, locaux, des coteries et des sectes, peut
 donner un haut enseignement vraiment scientifique
 et assurer à ses professeurs toute la liberté intellectuelle dont ils ont besoïn; assimiler l'enseignement
 à la justice et donner pour fonction à l'enseignement public de proclamer le Vrai comme les tribunaux déclarent le Droit; et vouloir supprimer
-l'enseignement privé, comme on a aboli les juridictions ecclésiastiques, c'est une théorie très séduisante, mais un peu spécieuse, il nous semble.
+l'enseignement privé, comme on a aboli les juridictions ecclésiastiques, c'est là une théorie très séduisante, mais un peu spécieuse, il nous semble.
 L'impartialité de la justice, nous la connaissons,
 nous socialistes, pour qui la justice n'est encore le
 plus souvent que la plus partiale des justices de
@@ -907,7 +924,7 @@ adaptés aux luttes industrielles, plus dociles,
 malgré des révoltes et des soubresauts révolutionnaires: est-ce uniquement parce que le catholicisme a pétri leur âme? Il y a des catholiques en
 Amérique, il y en a en Angleterre; la Belgique est
 catholique. Le Nord de la France est catholique et
-pourtant c'est que se déploie la plus vive activité
+pourtant c'est là que se déploie la plus vive activité
 économique de tout le pays. N'est-ce pas plutôt une
 question de race, et ne faut-il pas distinguer, avec
 M. Le Bon, les Anglo-Saxons et les Latins? Les
@@ -980,7 +997,7 @@ invincible! Dira-t-on que la faiblesse du mouvement syndical en France ne permet
 augurer un si brillant avenir? Et qu'étant donné
 l'état inorganique, où végète encore la classe ouvrière française, un rôle aussi providentiel ne
 saurait lui être attribué? Nous répondrons qu'en
-Angleterre même le mouvement ouvrier a passer
+Angleterre même le mouvement ouvrier a dû passer
 
 par cette phase de faiblesse inorganique; et s'il y a
 
@@ -1016,14 +1033,15 @@ par les socialistes, est faite pour inspirer les plus
 vives inquiétudes à tous les vrais amis de la liberté.
 Et quel paradoxe! La politique de défense républicaine est née de l'affaire Dreyfus; c'est à la lumière
 de cet événement tragique, qui a secoué si violemment la société française, que le péril clérical est
+apparu et qu'on a vu la nécessité de reprendre
 l'offensive contre l'Église. Cependant, de quoi s'agissait-il, dans cette fameuse affaire? — De droit indi45 ni.
 
 viduel, supérieur à toute raison d'État; le dreyfusisme, c'est lanégation intrépide, héroïque, obstinée,
-farouche, de toute raison d'État. aujourd'hui,
+farouche, de toute raison d'État. Or aujourd'hui,
 — et Bernard-Lazare l'a parfaitement marqué dans
 sa consultation aux Cahiers de la Quinzaine, (1) —
 on ne parle plus que de raison d'État de la pensée
-moderne; il n'est plus question que d'intérêt supé-
+moderne; il n'est plus question que d'intérêt supérieur de la République, de la Démocratie, de la
 Raison. Et au nom de cet intérêt supérieur, on foule
 aux pieds tous les droits individuels, avec la même
 désinvolture, avec le même cynisme, qu'il y a quatre
@@ -1040,6 +1058,8 @@ complet: la haine domine, furieuse, grossière, impérieuse, terrible à tout em
 rond. Nous avons connu les débordements sauvages
 (4) Voir le vingt-et-unième Cahier de la troisième série (août 1902).
 
+PAR Ne
+
 de la rage nationaliste: nous connaissons aujourd'hui ceux de la rage anticléricale; ils ne nous
 changent guère: dent pour dent, œil pour œil; pour
 Jaurès lui-même, la justice, c'est le talion! Il semblait que, d'une lutte comme l'affaire Dreyfus, la
@@ -1049,7 +1069,7 @@ d'exemple d'une telle banqueroute. Il est vrai
 qu'une fois accaparé par les politiciens, si prudents,
 si circonspects au début, sinon hostiles, le grandiose et héroïque mouvement de justice devait
 avorter. La politique gâte tout ce qu'elle touche; les
-politiciens n'ont jamais ce que c'était que le
+politiciens n'ont jamais su ce que c'était que le
 Droit: ils ne connaissent que des forces, des majorités, des blocs. On pouvait espérer que Jaurès,
 Pressensé, qui jouèrent dans la tragique tourmente
 un rôle si grand et si noble, échapperaient à la
@@ -1069,7 +1089,7 @@ l'arbitraire gouvernemental contre des officiers
 coupables d'obéir à leur conscience de chrétiens!
 En tout cela, aucun sens de la justice, aucun souci
 de tolérance, aucun esprit de liberté; du pur sectarisme, du pur jacobinisme! Vraiment la conscience
-socialiste, depuis quelques années, s'est singulièrement adultérée. Est-ce sous l'influence des intellectuels socialistes? On a constater un retour au
+socialiste, depuis quelques années, s'est singulièrement adultérée. Est-ce sous l'influence des intellectuels socialistes? On a pu constater un retour au
 sentimentalisme trouble de 48; mais, comme le dit
 si finement Anatole France, le sentiment, c'est la
 musique de l'intérêt; il n'est pas étonnant que
@@ -1208,6 +1228,7 @@ puissance du siècle, mais vous tenez l'Église tout
 entière, révolutionnée dans son chef et forcée de
 marcher avec la liberté, et vous échappez à
 l'inconvénient de soulever contre vous l'univers
+catholique. »
 3° Proudhon nous indique aussi la troisième mesure générale à prendre, mesure, celle-là, tout à fait
 positive et décisive: joindre à la fédération politique la fédération industrielle, pratiquer une politique hardiment sociale. De quoi, en effet, s'agit-il
 en définitive? D'arracher le peuple à la domination
@@ -1217,6 +1238,8 @@ clérical. Mais, en fait, le peuple est déjà, spirituellement, détaché de l'
 croient plus, et s'ils pratiquent encore, s'ils mettent
 encore leurs enfants à l'école congréganiste, c'est
 que la crainte du seigneur... Capital est pour eux
+
+le commencement de la piété et de la... sagesse.
 
 L'Église a été très habile d'ailleurs; elle a multiplié les œuvres sociales, elle essaie de toute façon
 de demeurer une réalité rationnelle et pratique aux
@@ -1281,7 +1304,7 @@ ne leur disent rien qui vaille. Ce qu'ils demandent,
 dans leurs congrès, c'est la pleineliberté de réunion
 et d'association. Et de plus en plus, ils s'occupent
 de développer leurs œuvres de défense, de mutualité
-et d'enseignement; ils se créent par un véritable
+et d'enseignement; ils se créent par là un véritable
 monde nouveau, où, hors de l'Église comme de
 l'État, ils montent à un avenir de liberté et de justice. S'ils s'intéressent à la politique démocratique,
 c'est en tant qu'elle doit supprimer dans la société
@@ -1325,7 +1348,7 @@ Sixième cahier de la quatrième série, cahier de
 
 un cahier de 72 pages, un franc
 
-Le courrier que l'on lire laisse une impression
+Le courrier que l'on va lire laisse une impression
 
 pénible; mais nous savons de longtemps que la misère
 
@@ -1345,7 +1368,7 @@ La lettre est adressée à M. Émile Boivin, fondateur--
 
 gérant de lŒuvre du Livre pour tous, 8, rue de la
 
-Sorbonne, rez-de-chaussée, Paris, cinquième arrondis-
+Sorbonne, rez-de-chaussée, Paris, cinquième arrondissement.
 
 A peine ai-je besoin d'avertir que nous n'avons maincommune; écrasés entre la réaction des réactionnaires
 
@@ -1365,9 +1388,13 @@ cahiers; nous n'avons pas le droit de jouer la vie d'un
 
 homme pauvre; nous laissons aux politiciens ce jeu
 
+redoutable.
+
 Nous prions notre correspondant de vouloir bien nous
 
 continuer ses courriers.
+
+Cher Monsieur,
 
 C'est avec plaisir que je m'empresse de vous donner
 
@@ -1380,6 +1407,7 @@ histoires que l'on ressasse une grosse part d'exagération. La pêche de la sard
 le Finistère, aux ports de Douarnenez, Audierne, Penmarch, Guilvinec, Lesconil, l'Ile-Tudy et Concarneau.
 
 Elle a lieu pendant l'été, de mai en octobre généralement, époque de l'année où le poisson apparaît sur nos
+côtes.
 
 Depuis quelques années, cette pêche devenait de
 moins en moins rémunératrice, par suite de la rareté
@@ -1400,8 +1428,9 @@ pour capturer les crustacés et causent souvent des
 dégâts aux engins des langoustiers, nasses ou casiers.
 De plus, la pêche se faisant sur une plus grande
 échelle, il est tout naturel que les profits soient
+moindres.
 
-Le manque de sardines a donc une répercussion
+Le manque de sardines a donc eu une répercussion
 malheureuse sur tout le littoral.
 
 Néanmoins, c'est pour l'industrie de la sardine exclusivement que M. Le Bail et quelques autres députés de
@@ -1409,9 +1438,10 @@ la région bretonne ont sollicité un secours de la Chambre. Leur initiative a i
 le clan réactionnaire. Calotins et cléricaux de toute
 marque ont vu, dans cette réclamation, un danger pour
 leur influence politique. Avec la décision qui caractérise
-tous leurs actes, ils ont vite fait d'organiser des
+tous leurs actes, ils ont eu vite fait d'organiser des
 souscriptions, dans leurs journaux et dans les sacristies.
 Ils sont arrivés des premiers à fournir des secours aux
+marins.
 
 La Commission instituée à la Préfecture a également
 réparti 100.000 francs entre un certain nombre de commûnes. La nôtre n'a rien reçu et, naturellement, nos
@@ -1425,10 +1455,11 @@ leur attirera de sympathies.
 Vous avez sans doute vous demander ce qu'il
 pouvait y avoir de vrai dans les descriptions émouvantes
 de la misère de nos populations maritimes, descriptions faites de visu par les reporters des journaux
+parisiens.
 
 Pour moi, je tiens pour certain que les auteurs de ces
 
-articles n'ont trouver partout la situation vraiment
+articles n'ont pu trouver partout la situation vraiment
 navrante qu'ils dépeignent.
 
 Les logis de nos marins sont certes bien pauvres,
@@ -1443,6 +1474,7 @@ Donc, il y a une certaine misère, mais pas la détresse
 absolue qu'on se plaît à répéter sur tous les tons. Et
 
 les plus à plaindre ne sont pas surtout ceux qu'on
+pense.
 
 Nous étions bien calmes, bien tranquilles au pays
 breton avant que cet état. de famine fût officiellement décrété. Il y avait, certes, dans nos ports et sur le
@@ -1486,6 +1518,7 @@ Malheureusement, et vous le savez peut-être, nos
 marins sont loin d'être des modèles de tempérance.
 Quand la pêche donne, leurs stations aux cabarets sont
 longues et fréquentes. L'alcoolisme est le fléau des
+populations maritimes.
 
 D'autre part, sans vouloir calomnier les femmes de
 
@@ -1524,7 +1557,7 @@ A ce sujét, lon me racontait que certains quémandeurs, à Douarnenez, à Audie
 qu'on leur offre ou les bons de viande qu'on leur distribue: « Donnez-nous de l'argent, disent-ils; cet argent
 nous appartient! »
 
-C'est une réponse qui caractérise réellement la
+C'est là une réponse qui caractérise réellement la
 détresse des marins bretons, tant prônée par la presse.
 La population maritime, en général, crie, non pas la
 misère, mais le manque de superfiu.
@@ -1549,6 +1582,7 @@ En somme, la question politique reparaît avec l'entrée en scène des robes noi
 Que vous dirai-je encore? Ici, la question des
 secours et de la misère fait l'objet de toutes les conversations. Les uns exultent, les autres récriminent. C'est
 certes un événement qui fera époque dans la vie des
+marins.
 
 Si j'apprends quelques faits de nature à vous intéresser, je vous écrirai encore bientôt.
 
@@ -1568,6 +1602,8 @@ Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce onzième cahier
 le mardi 3 février 1903.
 
+Le Gérant : CHARLES PÉGUY
+
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 
 Sur les courriers des cahiers, courriers de Chine,
@@ -1575,6 +1611,7 @@ courriers d'Indo-Chine, courriers du Japon, courriers
 de Finlande, cahier de Finlande, courrier de Russie,
 cahier d'Arménie, cahier de Roumanie, courriers de
 France, publiés dans les trois premières séries des
+cahiers, se référer au
 
 Sixième cahier de la quatrième série, cahier de
 courrier, inventaire des cahiers, en forme de catalogue,
@@ -1582,6 +1619,10 @@ courrier, inventaire des cahiers, en forme de catalogue,
 un cahier de 72 pages, un franc
 
 Nous avons reçu de M. Urbain Gohier la circulaire
+
+suivante :
+
+Le Vieux Corde
 
 La première série du Vieux Cordelier s'est arrêtée au
 septième numéro, le 3 février 1794. Le premier rédacteur,
@@ -1594,21 +1635,24 @@ temps et pour les mêmes raisons, prêtera au Vieux Cordelier ressuscité le con
 Le Vieux Cordelier n'aura ni commanditaires, ni action-;
 naires. Il restera seul maître chez lui.
 Le Vieux Cordelier sera ce que les fripons appellent un
+pamphlet.
 Il dira ce qu'il jugera bon de dire en toute matière et sur « toute personne. Il dira particulièrement ce que les autres
 feuilles ne voudraient ou ne pourraient pas dire.
 Il criera les vérités que les « hommes d'ordre et de gouvernement » s'efforcent d'étouffer.
-Les citoyens qui l'ont déjà à l'œuvre savent s'il est À
+Les citoyens qui l'ont déjà vu à l'œuvre savent s'il est À
 capable d'amnistier un crime, de pardonner un mensonge
 ou de reculer devant un coquin.
 Ils savent aussi combien de parasites politiciens ont;
 gagné des places en exploitant ses idées, ou ramassé des
 mandats en récitant ses écrits. On le pille, on le gruge, on
 l'excommunie, on l'insulte. Maïs il a quelquefois son
+heure.
 Le Vieux Cordelier se moque des pharisiens et des tar-:
 
 tufes. Il suit les avis de sa sensibilité, les élans de sa passion, plus sage que la sagesse des pleutres.
 
 Le Vieux Cordelier paraîtra chaque semaine sur 16 ou
+pages.
 
 Il se vendra 15 centimes le numéro, 6 francs par an.
 
@@ -1644,15 +1688,20 @@ réponse qu'il recevoir.
 
 suelles ‘régulières et par des souscriptions extraordinaires; La souscription ne confère aucune autorité sur
 . la rédaction ni sur l'administration: ces fonctions;
+demeurent libres.
+Nous servons : ?
 a 4 des abonnements de souscription à cent francs;
 DE des abonnements ordinaires à vingt francs;
 et des abonnements de propagande à douze francs.
+à PAR »
+Il va de soi qu'il n'y a pas une seule différence de ; »
 service entre ces différents abonnements. Nous vouJ 1 lons seulement que nos cahiers soient accessibles à tout
 4. le monde également.
 Le prix de nos abonnements ordinaires est à peu près
 Le égal au prix de revient; le prix de nos abonnements de
 Der “propagande est donc sensiblement inférieur au prix
 de revient. Nous ne consentons des abonnements de
+tee
 propagande que pour la France.
 Nous acceptons que nos abonnés paient leur abonnement par mensualités de un ou deux francs.
 … Pour tout changement d'adresse envoyer soixante

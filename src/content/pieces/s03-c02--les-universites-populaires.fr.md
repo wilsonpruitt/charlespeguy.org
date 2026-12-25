@@ -5,7 +5,7 @@ lang: fr
 title: Les Universités Populaires
 author: charles-guieysse
 isAvertissement: false
-wordCount: 11669
+wordCount: 11683
 ocrSource: "Archive.org vision OCR 2026-05-25 (Round 8). Volume s3cahiersdelaquinz01pg, leaves 0096–0153. Performed by 4 parallel general-purpose subagents reading the IIIF JPGs."
 translationNotes: "GAP in the source scan: pp.18–23 (~6 pages) are missing from the Archive.org scan — leaves 0103–0104 are partial / obstructed by a hand and binding signature, and body text jumps from p.17 (end of leaf 0102) to p.24 (leaf 0105). The existing EN translation (s03-c02--les-universites-populaires.en.md, ~12,652 words) was prepared from a different / earlier source and likely contains the missing pp.18–23 content — useful for any future back-fill of the FR side. Colophon at leaf 0155 (bon à tirer 17 octobre 1901, 3000 exemplaires); the cahier's printed range is leaves 81–155 (the migration's 81–150 was short). Cahier also includes a Péguy avertissement *Vraiment vrai*, which already lives at s03-c02--vraiment-vrai. Light OCR garble preserved per project rule (don't invent)."
 ---
@@ -443,13 +443,13 @@ Ainsi que toutes les institutions coopératives, le Cercle, buvette ou restauran
 
 Il est fort délicat de parler de l'avenir des
 
-Que vont devenir les U. P. qui existent aujourd'hui tant à Paris que dans les départements? Un bon nombre mourront, c'est certain, soit parce que les ressources financières leur manquent et qu'elles ne peuvent payer le loyer du Cercle jugé nécessaire, soit parce que l'influence raisonnable des intellectuels ne se fait pas sentir. Cela n'a qu'une importance médiocre ici pour nous; examinant la formation d'une institution nouvelle dont on commence seulement à entrevoir le but et les destinées, nous ne pouvons nous étonner qu'il y ait des erreurs commises dans les organisations locales, et nous arrêter à les déplorer.
+Que vont devenir les U. P. qui existent aujourd'hui tant à Paris que dans les départements? Un bon nombre mourront, c'est certain, soit parce que les ressources financières leur manquent et qu'elles ne peuvent payer le loyer du Cercle jugé nécessaire, soit parce que l'influence raisonnable des intellectuels ne se fait pas sentir. Cela n'a qu'une importance médiocre ici pour nous; examinant la formation d'une institution nouvelle dont on commence seulement à entrevoir le but et les destinées, nous ne pouvons nous étonner qu'il y ait eu des erreurs commises dans les organisations locales, et nous arrêter à les déplorer.
 
 Car nous sommes en droit d'affirmer que l'institution même durera, parce qu'elle ne vient point du simple caprice de quelques hommes, parce qu'elle répond à un mouvement historique réel, celui de la classe ouvrière montant vers la direction de la société, vers la liberté.
 
 L'U. P. évoluera; elle achèvera de perdre les caractères que lui a donnés la bourgeoisie; elle s'adaptera mieux qu'aujourd'hui au mode de la vie ouvrière. Comment? l'expérience seule nous le montrera, et pour cette évolution interviendront un grand nombre de facteurs dont quelques-uns seulement
 
-ont été cités ici. On sait l'état lamentable du Parti socialiste aujourd'hui, sa poursuite d'une unité étroite, pour laquelle les individus les meilleurs comme les pires dépensent leurs forces, l'immoralité flagrante de la presse que lit la classe ouvrière; on sait aussi les tendances fédéralistes qui commencent à faire leur apparition, l'idée qui vient d'unir les institutions ouvrières d'une même ville, d'une même région, et la fondation de journaux ouvriers locaux. On comprend que la lutte qui se manifeste entre la centralisation et le fédéralisme, les vilenies des centralisateurs et les gaucheries et maladresses des fédéralistes, auront une influence considérable sur le développement et l'évolution des
+ont été cités ici. On sait l'état lamentable du Parti socialiste aujourd'hui, sa poursuite d'une unité étroite, pour laquelle les individus les meilleurs comme les pires dépensent leurs forces, l'immoralité flagrante de la presse que lit la classe ouvrière; on sait aussi les tendances fédéralistes qui commencent à faire leur apparition, l'idée qui vient d'unir les institutions ouvrières d'une même ville, d'une même région, et la fondation de journaux ouvriers locaux. On comprend que la lutte qui se manifeste là entre la centralisation et le fédéralisme, les vilenies des centralisateurs et les gaucheries et maladresses des fédéralistes, auront une influence considérable sur le développement et l'évolution des
 
 Vouloir en effet soustraire les U. P. aux influences diverses qui se manifestent dans le mouvement ouvrier, ce serait folie. Ce serait aussi une erreur grave, une faute lourde. Il faut que, au risque d'y périr, les diverses U. P. jouent leur rôle; que, au risque de se corrompre, elles cherchent à influer sur le développement des autres institutions ouvrières, politiques ou économiques. L'on a dit qu'au moment où il a fallu maintenir les principes de justice et de liberté individuelle, les intellectuels sont sortis de leur « tour d'ivoire et l'on a conçu de grandes espérances de leur participation
 
@@ -457,7 +457,9 @@ DONE: leaves 0128-0150, total words: ~7100, colophon leaf NONE (not this range �
 
 à la vie publique; il ne faudrait pas que les U. P. devinssent des tours nouvelles où des hommes de la classe ouvrière s'enfermeraient avec des intellectuels. Qu'au moment de leur naissance, leur vie soit tout intérieure, c'est nécessaire; mais, quand elles sont grandissantes, elles doivent témoigner de leur force en intervenant partout où il faut maintenir les principes de justice et de liberté, elles doivent avoir une vie extérieure; sans quoi, elles ne mériteraient aucun intérêt.
 
-Dans les départements, il semble bien qu'elles commencent à jouer ce rôle; à Paris, elles ont affirmer en plusieurs occasions leur force extérieure (campagne contre l'emploi du blanc de céruse, mouvement de sympathie vers les étudiants russes...).
+Dans les départements, il semble bien qu'elles commencent à jouer ce rôle; à Paris, elles ont su
+
+affirmer en plusieurs occasions leur force extérieure (campagne contre l'emploi du blanc de céruse, mouvement de sympathie vers les étudiants russes...).
 
 Pour agir ainsi extérieurement, elles ont à envisager quels liens les uniront entre elles, quels liens les uniront aux autres institutions ouvrières.
 
@@ -494,15 +496,15 @@ et la pratique de Jaurès, que la ruée odieuse des bar- À
 ationalistes et des antisémites, et des militaristes, des
 brutes et des rageurs, des ennemis et des faux amis se
 soit un peu apaisée.
-Enlin je m'inscris pour ceci: J'admire plus que personne l''ardeur de M. Gohier. Je déclare qu'il a un
-talent presque unique. J'ajoute qu'il a très souvent
+Enlin je m'inscris pour ceci: J'admire plus que personne l''ardeur de M. Gohier. Je déclare qu'il a eu un
+talent presque unique. J'ajoute qu'il a eu très souvent
 
 À raison. Il peut redevenir un des soutiens de la Répue
 blique. Mais s'il se met sur le pied de nous mener dans”
 marche pas.
 Je ne veux pas engager les cahiers dansune aussi grave
 déclaration personnelle. Mais on admettra qu'ayant
-sauvegardé ici autant que j'ai toutes les libertés,
+sauvegardé ici autant que j'ai pu toutes les libertés,
 et la parfaite liberté de tous nos collaborateurs, je
 sauvegarde aussi la mienne.
 Nous mettons ce cahier dans le commerce: nous le
@@ -519,9 +521,11 @@ complet: ainsi ses numéros sur la Grève de Montceau,
 4 contre la guerre de Chine, sur la Russie en révolte,
 avant le congrès de Lyon.
 Pages libres est administré par Édouard Dujardin,
+Charles Guieysse, Maurice Kahn, Georges Moreau.
 Demander un specimen à M. Georges Moreau, 8, rue
 de la Sorbonne.
 L'abonnement normal à Pages libres est de huit francs
+par an.
 
 Je prie ceux de nos abonnés qui connaîtraïent à Paris
 des leçons de' sciences — mathématiques; physiques,

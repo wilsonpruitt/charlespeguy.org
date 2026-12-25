@@ -5,7 +5,7 @@ lang: fr
 title: Intellectuels et socialisme
 author: paul-mantoux-charles-guieysse
 isAvertissement: false
-wordCount: 6921
+wordCount: 6637
 ---
 Le cahier de Lagardelle a déterminé chez nos abonnés un sérieux mouvement. Nous insérons aujourd'hui
 les communications que nous ont envoyées à ce sujet
@@ -58,7 +58,7 @@ du temps présent, de la réalité économique. Sa vue de
 l'avenir est une hypothèse raisonnable, appuyée sur des
 
 éléments scientifiques. Mais c'est tout, c'est tout. De'
-grâce, ne ressuscitons point l'économie politique ortho-
+grâce, ne ressuscitons point l'économie politique orthodoxe.
 Il y a des gens en habit noir et en cravate blanche —
 on les appelle MM. Anatole Leroy-Beaulieu, Paul LeroyBeaulieu, Paul Beauregard — gros comme le bras —
 qui répètent du haut de chaires plus ou moïns officielles
@@ -96,7 +96,7 @@ chose autre qu'une énonciation théorique, et sans quoi
 l'on n'agirait point. Être socialiste, c'est désirer que
 l'idéal socialiste se réalise le plus tôt possible et le
 mieux possible. Pourquoi le désirerons-nous?
-Je sais ce qu'on me répondre. Soyez socialiste ou
+Je sais ce qu'on va me répondre. Soyez socialiste ou
 non, medira-t-on, qu'est-ce queça peutbiennous faire?.
 Si c'est votre intérêt de l'être, vous le serez. La classe
 ouvrière l'est, ou le sera, parce que c'est son intérêt. Et
@@ -136,7 +136,7 @@ d'exploitation, et réduire les travailleurs au strict nécessaire de la vie. Pa
 aient accès à la pensée, et ne soient point réduits
 l'état de machines fournissant au loisir et aux jouissances d'un maître. Parce qu'il est juste de substituer,
 à l'âpreté animale de la concurrence naturelle, l'émulation fraternelle du travail social commun. Du jour où
-j'ai clairement tout cela, j'ai été socialiste. Je ne le
+j'ai vu clairement tout cela, j'ai été socialiste. Je ne le
 
 serais pas, si je ne croyais pas que c'est mon devoir de
 l'être. Allons-nous reculer devant ce mot-là, le devoir?
@@ -150,7 +150,7 @@ le sentimentalisme, un peu d'indulgence et beaucoup de
 dédain. Je suis d'accord avec lui, si par sentimentalisme
 il entend une sympathie vague et peu réfléchie, faite
 surtout de pitié instinctive pour des misérables, et d'admiration semi-littéraire pour l'éloquence de Jaurès. En
-effet, ce n'est qu'une première orientation, qu'un
+effet, ce n'est là qu'une première orientation, qu'un
 point de départ. Mais la notion claire et impérieuse du
 devoir en présence de l'iniquité sociale, l'appelleronsnous sentimentalisme et idéologie? « Les conclusions
 socialistes s'imposent d'elles-mêmes aux intelligences
@@ -187,7 +187,7 @@ convertir au socialisme. S'ils restent sourds, et qu'ils
 soient écrasés par l'écroulement de la cité d'injustice,
 ils auront mérité leur sort.
 Je n'ai pas voulu contredire Lagardelle, que jeregrette
-de ne pas connaître. me semble que je pense à peu
+de ne pas connaître. II me semble que je pense à peu
 près comme lui. Ses préoccupations sont, je crois, très
 voisines des miennes. La manière dont il définit le rôle
 des intellectuels, et s'élève contre ceux qui trafiquent du
@@ -195,6 +195,7 @@ socialisme, m'en est le meilleur garant. Mais il faut éviter certaines confusio
 leur danger. Pour moi, j'aime mieux me réclamer d'un
 devoir certain que d'une science hypothétique et incomplète. Et je ne saurais être soupçonné de médire méchamment de cette science prétendue: ce serait le fait
 d'un cordonnier décriant l'usage des chaussures, A toi
+cordialement.
 
 M. Charles Guieysse nous écrit:
 
@@ -221,6 +222,7 @@ nouveaux intellectuels ont dit: « Chassez les politiciens bourgeois, proclamez 
 
 ils se sont mis à la tête de la classe prolétarienne
 pour mener la lutte de classes. Et presque rien ez-
+core n'a été changé.
 
 J'ai peur que pendant longtemps rien ne soit toujours changé, si ce sont des intellectuels, socialistes
 ou non, qui veulent gérer les intérêts de la classe
@@ -235,6 +237,7 @@ qu'en résolvant séparément les deux problèmes suivants:
 l'aider à s'émanciper?
 
 Et ensuite, nous pourrons nous demander comment le mouvement ouvrier et le mouvement intellectuel se coordonneront, se composeront, se fondront, dans ce que très volontiers j'appellerai la cité
+socialiste.
 
 Remarquez bien qu'ainsi je dis que le mouvement
 socialiste n'est pas un mouvement nouveau, qu'il est
@@ -257,13 +260,13 @@ Et cette besogne incessante d'organisation et de
 réorganisation, de hiérarchies établies, brisées et
 rétablies, cette recherche constante d'une discipline
 sans autorité, seront particulièrement éducatives
-quand la classe ouvrière aura s'organiser, s'unifier, alors elle sera à la veille de remporter la victoire, et cette victoire ne coûtera pas une seule vie
+quand la classe ouvrière aura su s'organiser, s'unifier, alors elle sera à la veille de remporter la victoire, et cette victoire ne coûtera pas une seule vie
 humaine, n'amènera aucune misère, rendra toute
 réaction impossible; c'est la société nouvelle, fondée
 sur le travail créateur et non plus sur la propriété
 conservatrice, qui sera moralement établie.
 
-On croit trop facilement — et c'est selon moi
+On croit trop facilement — et c'est là selon moi
 la formidable erreur initiale des guesdistes — que
 tout le problème socialiste tient dans la « transformation de la société capitaliste en société collectiviste ou communiste ». Il y a bien autre chose!
 Dans les entreprises industrielles, agricoles et commerciales collectivistes, la division du travail sera
@@ -387,6 +390,7 @@ Toute tentative du prolétariat pour prendre la
 direction effective du mouvement intellectuel, serait
 aussi déplorable que les tentatives des intellectuels
 ont été déplorables pour prendre la direction du
+- mouvement ouvrier.
 
 Et c'est pourquoi on peut fort bien ne pas adhérer
 au Parti socialiste, tout en adhérant au principe de
@@ -396,6 +400,7 @@ de tendances aujourd'hui à prendre la direction
 la fois du mouvement intellectuel et du mouvement
 ouvrier, et ainsi faisant il nuit, selon moi, à la
 fois au mouvement intellectuel et au mouvement
+ouvrier.
 
 Le socialisme veut, avec raison, substituer l'administration des choses au gouvernement des hommes, assurer l'indépendance économique pour assurer la liberté de penser. Le Parti socialiste français,
 tel qu'il est aujourd'hui, me paraît s'éloigner de cet
@@ -410,8 +415,9 @@ contre les petits commerçants parisiens, lesquels
 sont nationalistes.
 
 J'ai reçu il y a quelques jours un petit papier
+portant en tête: Comité d'action socialiste contre -
 
-- la guerre de Chine. Que diable le socialisme a-t-il
+la guerre de Chine. Que diable le socialisme a-t-il
 à faire directement et exclusivement là-dedans?
 Faut-il donc adhérer au parti pour protester contre
 les massacres de Chinois et la ruine de la Chine?
@@ -419,10 +425,13 @@ Est-ce au nom de la lutte des classes qu'on proteste
 contre le militarisme? Pour faire partie de ce
 comité, faut-il montrer un brevet de bachelier
 
+ès sciences collectivistes ?
+
 Lagardelle fait remarquer que les socialistes
 prennent actuellement la tête dans les protestations
 généreuses; certes, c'est vrai; mais est-ce en tant
 que socialistes, ou en tant qu'hommes épris d'un
+noble idéal personnel ?
 
 J'ai peur du Comité général et des Comités
 locaux; au lieu de mener la lutte économique qui
@@ -450,6 +459,7 @@ la Propriété, pour leur faire connaître les phénomènes économiques, pour l
 de tout le travail humain des générations mortes,
 pour ajouter à leur expérience l'expérience des
 siècles vécus, et aussi pour rédiger ce que Lagardelle appelle des « systèmes juridiques et moraux
+nouveaux
 L'alliance amicale, affectueuse entre Intellectuels
 et Ouvriers, est indispensable; mais alliance ne
 veut pas dire soumission des uns aux autres, des
@@ -492,6 +502,7 @@ non seulement ils ne sont plus des aristocrates,
 mais encore que c'est librement, par conscience de
 leur vraie dignité, qu'ils rendent des services aux
 ouvriers, qu'ils les instruisent, qu'ils les aident
+s''éduquer.
 Et c'est parce que cette pénétration sera libre,
 c'est parce que les liens d'amitié s'établiront librement et pourront se rompre sans haïines, c'est parce
 que, dans le domaine intellectuel, les hommes inégaux de valeur ne se hiérarchisent pourtant pas,
@@ -522,6 +533,7 @@ Comité, quel qu'il soit, me dire quelles sont les
 vérités que je dois croire, et prendre la direction
 de ma pensée. Aucun parti ne détiendra jamais la
 science, l'art et la morale, pas plus qu'aucune
+Église.
 
 Je n'aime point les formules, les idées ne peuvent
 exactement tenir en quelques mots; mais s'il fallait absolument en donner une pour concentrer ce
@@ -529,6 +541,7 @@ exactement tenir en quelques mots; mais s'il fallait absolument en donner une po
 que je pense, je dirais que le mouvement socialiste
 
 devrait se définir ainsi: méthodique organisation
+économique, absolue liberté intellectuelle.
 
 Etant donné qu'à partir du septième cahier inclus
 nous avons cessé d'envoyer nos cahiers à tous ceux de
@@ -547,6 +560,7 @@ donc à nos abonnés de nous le dire. Toutes les fois qu'il
 y aura doute nous serons forcés d'interrompre l'envoi.
 Dans les nombres que nous donnons ci-dessus comptent plusieurs abonnés éventuels. Nous recensons en
 effet dans l'Aurore les citoyens qui ont naguère encouragé Vaughan et nous leur envoyons éventuellementnos
+Bacchus.
 cahiers. Sans doute iis souhaitent que la véritable propagande ne meure pas d'inanition. Nous prions ces der_ niers abonnés éventuels de vouloir bien nous manifester
 sans retard leurs intentions.
 
@@ -555,6 +569,7 @@ pas accepté nos reçus de réabonnement, ne nous ont pas
 au moins écrit pour nous manifester leurs intentions.
 
 Beaucoup de Parisiens n'ont pas renouvelé leur abonnement. Mais beaucoup plus de provinciaux s'abonnent.
+Heureuse mutation.
 
 Les quelques snobs, frivoles, complaisants, autoritaires et sectaires qui nous étaient venus par mégarde
 sont repartis. Le boycottage a presque épuisé ses effets.
@@ -571,7 +586,7 @@ précieuse, mais qui pourrait lui coûter cher le lendemain du jour où les soci
 
 Nous ne voulons pas qu'il y ait malentendu sur l'appel
 pressant que nous avons adressé à nos amis. Un de
-mes amis anciens, intime, ayant que je demandais
+mes amis anciens, intime, ayant lu que je demandais
 de l'argent, m'a envoyé des conseils. J'éprouve toujours
 une singulière souffrance quand un ami, au lieu de
 neuvième cahier de la deuxième série
@@ -581,6 +596,7 @@ inquiétude quand, par exception, cet ami est juif. Si
 donc j'en croyais cet ancien ami, nos cahiers ne diraïent
 pas la vérité, mais ils diraient ce qui, selon le choix.
 des journaux réactionnaires, serait favorable au parti
+socialiste nationalement constitué.
 
 Nous ne voulons pas qu'il y ait malentendu: nous ne
 demandons pas des conseils d'immoralité politique
@@ -606,6 +622,8 @@ cahier de Lagardelle, pas un seul groupe d'études ou
 d'étudiants ne nous en a demandé. Le Groupe des
 Étudiants Collectivistes de Paris, qui a fait des folies
 
+ne LIBRAIRIE DES CAHIERS !
+
 pour un citoyen quémandeur, ne nous a pas demandé
 un seul exemplaire de cette brochure.
 
@@ -617,6 +635,7 @@ boire. Mais les journaux, brochures, les revues et les
 livres sont négligés. Il faudra pourtant bien que l'on
 finisse par s'apercevoir que ce qui tient au livre est
 d'une action plus efficace profondément que ce qui tient
+au parloir.
 
 Nos aïnés ne nous ont pas gâtés. Sans doute GéraultRichard a'eu la bonne idée d'annoncer le Danton. Mais
 si Clemenceau avait produit dans le Bloc une contribution aux Preuves aussi sérieuse que celle que Pierre
@@ -674,14 +693,18 @@ livres pour tous nos abonnés. Le personnel en fonctions
 est librement et entièrement dévoué aux cahiers.
 L'administrateur ponctuel qui a si parfaitement organisé l'administration de nos éditions organise non
 moins ponctuellement l'administration de la librairie.
+Nous recevons sans frais les abonnements à toutes
+les repues. Et cette opération nous est fort avantageuse.
 
 Nous faisons dans nos bureaux les plus fortes réductions usuelles, c'est-à-dire que nous y vendonsles livres
 exactement aux prix de lOdéon.
 
 Nous envoyons franco à domicile à Paris aux mêmes
+conditions.
 
 Nous envoyons franco à domicile en province et
 l'étranger aux prix marqués pour toute commande
+inférieure à onze francs.
 Nous envoyons franco à domicile en province et
 l'étranger avec les plus fortes réductions usuelles, c'est-
 à-dire exactement aux prix de l'Odéon, pour toute commande égale ou supérieure à onze francs.
@@ -705,9 +728,11 @@ de fortes commandes pourront déposer à M. André
 Bourgeois des sommes qui seront ainsi en compte
 courant. Ils n'auront plus qu'à nous envoyer leurs
 commandes sur carte postale. Nos factures porteront le
+décompte à chaque envoi.
 
 Pour nous faciliter le travail, nous demandons à nos
 abonnés de nous envoyer des feuilles ou des fiches de
+commandes exactement énoncées.
 
 Pour leur faciliter certain choix, nous annoncerons
 les nouveautés. Nous ne pouvons pas penser à faire
@@ -719,6 +744,7 @@ honnête société doit avoir dans sa bibliothèque. Nous
 annoncerons ces honnêtes livres,non pas en les jugeant
 et en les absolvant, mais en disant en bref, du mieux
 que nous pourrons, toutes les fois que nous le pourrons, ce qu'il y a dedans. C'est dire que nous procéderons le plus souvent par voie de citations, tables et
+résumés.
 
 Nous attirons l'attention de nos abonnés sur ce qu'il y
 aurait de parasitaire à commander ailleurs que chez
@@ -733,6 +759,7 @@ Nous avons d'avance dans nos bureaux tous les livres
 
 à que nous annonçons. Nous avons en deux heures les
 livres français. Nous avons dans la semaine les livres
+étrangers.
 
 Ceux de nos abonnés qui demeurent à Paris nous
 feront plaisir en venant acheter leurs livres dans nos
@@ -779,5 +806,7 @@ libre jusqu'à cinq heures du soir, trouve un emploi littéraire ou commercial p
 - Nous sommes heureux de reproduire les notes que
 
 M. André Bourgeois, envoyé à Montceau par l'administration de Pages libres, a rapportées de son voyage.
+
+Bourgeois prit en outre vingt-quatre photographies,
 
 dont quatre ont passé dans Pages libres.

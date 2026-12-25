@@ -5,7 +5,7 @@ lang: fr
 title: Polonais et Prussiens. I
 author: edmond-bernus
 isAvertissement: false
-wordCount: 21987
+wordCount: 22363
 ---
 Polonais et Prussiens
 le paraissant seize fois par an
@@ -61,13 +61,16 @@ cahier de la huitième série. À
 aux Cahiers de la Quinzaine
 : 470 Le présent petit index donne automati-:
 ( 14 quement pour tout volume et pour tout
+cahier indiqué : :
 le classement général de nos collections
 SRE complètes, le numéro d'ordre de la série De à
+étant naturellement composé en grandes
 FER capitales de romain et le numéro d'ordre
 du cahier lui-même, dans la série ainsi
 déterminée, en chiffres arabes, de sorte HUE
 É dr: à que par exemple doit évidemment se 4"
 lire dix-septième cahier de la cinquième A
+la date du bon à tirer, ou, à son
 faut, la date du fini d'imprimer, ou, à son
 défaut, la date du cahier même;. MS.
 quand il y a lieu, c'est-à-dire pour nos (at
@@ -88,6 +91,7 @@ Dans cette étude, j'essaie de donner une idée d'en-
 les principales péripéties d'une lutte qui, pour n'être pas
 sanglante, n'en est pas moins vraiment dramatique. Le
 sujet est peu connu en France. Or, il doit attirer notre
+attention.
 D'abord, parce que toute question de justice mérite
 d'être étudiée; le moins-que l'on puisse faire pour une
 causejuste, c'est de ne pas l'ignorer. Ensuite, la politique
@@ -131,7 +135,7 @@ pression allemande, qui diffère essentiellement des op- ne
 pressions russe, turque ou anglaise. Ce n'est pas tant
 la brutalité qui en fait l'originalité; c'est son esprit
 pédantesque, mais en même temps méthodique, je dirais
-presque scientifique. Et c'est ce qui la rend particulière-
+presque scientifique. Et c'est ce qui la rend particulièrement dangereuse.
 La mentalité allemande actuelle mérite la plus grande
 attention. Nous croyons que dans aucun autre pays le
 nationalisme n'est devenu aussi étroit, aussi égoïste, à
@@ -148,9 +152,13 @@ contre les Polonais, (2) dans laquelle l'auteur regrette
 que la Prusse n'ait pas imité l'exemple de la Russie
 après 1863,on trouve une réclame en faveur d'un livre
 
+Leipzig. 1902.
+
 sur la guerre sud-africaine. Or, le premier chapitre de
 
 ce livre anti-anglais est intitulé « Le droit du plus à
+
+fort »!
 
 Cette contradiction flagrante dans l'appréciation de À
 
@@ -165,11 +173,15 @@ me gouvernement prussien cherche à extirper la langue
 « L'abbé Richard, desservant de Ploudaniel, est privé
 
 A de son traitement par le ministre des cultes pour l'emk 1 À ploi abusif de la langue bretonne dans l'exercice de son
+ministère. »
+LATIN » SCOR
 Je ne songe pas à comparer nos Bretons aux Polonais.
 Mais l'écrasement d'un idiome est partout une mesure à
 odieuse. Si les fautes des Allemands peuvent nous
 STE inculquer un peu plus de tolérance et de libéralisme, ce
 LUE sera tant mieux.
+
+CHAPITRE PREMIER
 
 Le temps est loin où les Slaves occupaient toute A -
 l'Allemagne orientale jusqu'à l'Elbe et au delà. Dans la.
@@ -193,7 +205,7 @@ qui v'intéresse plus que les savants. Et ce dialecte 4804
 même recule sans cesse devant la langue de l'envahis- Le:
 
 seur. Sa dernière retraite est l'église, car la religion est 2284
-éminemment conservatrice. Mais lorsque de aussi il se
+éminemment conservatrice. Mais lorsque de là aussi il se
 est chassé, c'en est fait: un peuple de plus est mort. Ne:
 
 y a une grande mélancolie dans la mort d'une
@@ -214,8 +226,8 @@ de la Saxe (autour de Bautzen) et de la Silésie
 (Hoyerswerda) sont séparés de leurs frères du Brandebourg par des villages entièrement germanisés. L'école
 et la caserne auront bientôt fait de remplacer complètement le wende par l'allemand. (4)
 
-Ces peuples, il faut bien le dire, ont les circonstances contre eux. Mais en outre, ils se sont laissé
-mourir. Aussi, depuis bien des siècles, n'y a-t-il pas
+Ces peuples, il faut bien le dire, ont eu les circonstances contre eux. Mais en outre, ils se sont laissé
+mourir. Aussi, depuis bien des siècles, n'y a-t-il pas eu
 de lutte. Lentement, sûrement, fatalement, la race
 
 ; wende est entrée dans la mort.
@@ -232,7 +244,7 @@ primaires qui ne parlaient que wende. Voir Statistisches Hand-
 
 . de grands écrivains, qui, bien que déchirée en trois
 lambeaux, est consciente de son unité morale. En
-Prusse, les Polonais n'ont pas voulu mourir; ils ont;
+Prusse, les Polonais n'ont pas voulu mourir; ils ont; su
 tirer parti de toutes les circonstances et ils ont profité
 des leçons de leurs rudes maîtres. C'est une dure école
 que l'oppression, mais on n'en trouverait peut-être pas -
@@ -246,11 +258,12 @@ est un des plus typiques. En Allemagne et en Russie,
 où les Polonais ont connu l'amère souffrance de l'esclavage, ils ont gagné en force. En Galicie au contraire,
 où ils sont les maîtres, le niveau moral et intellectuel
 de la population est resté bas. Les nobles y maintiennent le peuple dans un état de sujétion qui rappelle
-un mauvais passé. Enfin les politiciens n'ont pas voir
+un mauvais passé. Enfin les politiciens n'ont pas su voir
 combien il était à la fois illogique, injuste et néfaste de -
 refuser des droits nationaux aux Ruthènes, tout en
 se réclamant du droit des nationalités pour la Pologne.
 Tant qu'il en sera ainsi, la Pologne autrichienne fournira des arguments aux Allemands, qui essaient de
+légitimer leurs propres brutalités.
 Il suffit de jeter un coup d'œil sur une carte de
 la Prusse, pour se rendre compte combien redoutable
 est l'adversaire que le colosse germanique avait
@@ -265,21 +278,26 @@ ne à Cette partie de la Grande Pologne forme un bloc com-
 4 pact, où mille souvenirs rappellent les temps glorieux
 de l'histoire nationale. La ville de Posen est restée La
 capitale intellectuelle et morale des Polonais de la
+Prusse.
 À A l'ouest de la province, il est vrai, les vagues germaniques viennent battre le pays polonais et forment
 : une bordure de défense vers le Brandebourg. De même,
+à À dans la région de Bromberg et le district de la
 10 où s'était porté l'effort principal de la colonisation sous
 (4 Frédéric IL, l'élément allemand ronge le nord dela pro
-ni. vince, mais sans avoir réussir à intercepter les
+ni. vince, mais sans avoir pu réussir à intercepter les
 0 communications avec les Polonais de la Prusse Occi-
+dentale.
 (1) On trouvera des cartes linguistiques dans l'ouvrage de
 Tetzner déjà cité. On peut consulter en outre la carte de Petzet
 (HAE (Die preussischen Ostmarken), un peu trop favorable aux AlleAV mands. La meilleure carte pour la Posnanie et la Prusse Occi-
 A dentale est celle de Langhaus: Xarte der Tätigkeit der Ansiedlungsta: Voyez aussi la huitième édition de la carte publiée dans le
 cinquième numéro de Deutsche Erde, qui donne les résultats du
-(2) Les cercles suivants ont une forte majorité polonaise: à
+ATTE dernier recensement. (Gotha.
+eu (2) Les cercles suivants ont une forte majorité polonaise: à
 Gnesen, Witkowo, Samter, Obornik, Graz, Posen-Ville, Posen-Est,
 an Kempen, Wreschen, Pleschen, larotschin.
 Les cercles suivants ont une majorité allemande, mais avec une
+Bromberg-Ville, Bromberg-Campagne, Birnbaum, Meseritz, Bomst,
 AU! Seul, le cercle de Schwerin est presque complètement allemand.
 il Pour la statistique de 1890, voyez Gehre: Die neue deutsche
 à ASE Kolonisation Posen und Westpreussen, pages 7-16. de
@@ -288,14 +306,15 @@ n:, Le recensement linguistique du premier décembre ‘tt
 ? 1890 indiquait pour la province de Posen 692.172 Alle-
 ; mands contre 1.047.409 Polonais, auxquels il faut ajouter
 ï 636 Cassubes et au moins la moitié des 10.185 habitants où
-; Moins nombreux en Prusse Occidentale, (2) les Polo-
+ayant déclaré être bilingues. ;
+Moins nombreux en Prusse Occidentale, (2) les Polo-
 ( Pour la statistique, consulter les ouvrages suivants: TUE
 Freiherr von Fircks: Die preussische Bevülkerung nach ihrer LUE
 Muttersprache und Abstammung, dans Zeitschrift des Küniglichen "he
 preussischen statistischen Bureau, trente-troisième année (Berlin +0 » 1893), pages 189-296. “4
 Die deutsche Städtestatistik Beginne des Jahres 1903, dargestellt
 nach den Verôffentlichungen der statistischen Aemter deutscher 4%
-Städte. (Supplément au volume de l'Allgemeines statistisches
+Städte. (Supplément au volume VI de l'Allgemeines statistisches
 Docteur Zahn: Die Bevôlkerung des deutschen Reiches
 neunzehnten Jahrhundert auf Grund der deutschen'und internationalen Et
 é Pour le dernier recensement: Die Volkszählung ersten Tan
@@ -305,6 +324,7 @@ Reichs, volumes et CLI). Berlin. Puttkammer und Mühlbrecht.
 Géographie, numéro 74, quatorzième année, pages 118 et suivantes.
 Pour les statistiques antérieures, on peut aussi consulter: LA:
 (2) A consulter sur la Prusse Occidentale:
+Die Provinz Westpreussen. Thorn, 1879.
 Wegner: Kulturgeschichte des Schwetzer Kreises. Posen, 1872.
 dieses Jahrhunderts. Tübingen, 1873 (qui forme le quatrième volume
 des Beiträge zur Geschichte der Bevôlkerung Deutschland.) À
@@ -312,7 +332,8 @@ Voyez aussi Neumann: Germanisierung und Polonisierung dans Me.
 Pour la Prusse Occidentale et Orientale, il existe une excellente
 bibliographie de tous les articles parus sur ces deux provinces #50
 dans les revues allemandes jusqu'en 1896: Docteur Otto Rauten-
-. Pour la statistique ancienne, il est bon de se rappeler que, de BAS
+Leipzig, 1897. .
+Pour la statistique ancienne, il est bon de se rappeler que, de BAS
 1824 à 1877, la Prusse Occidentale et la Prusse Orientale étaient "44
 réunies en une seule province.
 
@@ -324,21 +345,28 @@ ouest (Deutsch-Krone, Schlochau) leur échappent. Mais, le
 par Tuchel et Karthaus, ils rejoignent la mer (vers
 Neustadt et Putzig), tandis qu'au sud-est, par Strasburg
 et Lôübau, ils tendent la main aux Masoures de la Prusse
+Orientale.
 Si l'on considère que la Prusse Occidentale échut à la
 Prusse dès 1772 (moins Dantzig et Thorn, acquis en à
-1793) et que Frédéric eut le temps d'y pratiquer la
+1793) et que Frédéric II eut le temps d'y pratiquer la
 colonisation allemande sur une vaste échelle, on est
 étonné que la population polonaise n'ait pas diminué
+davantage.
 Au premier décembre 1890, la statistique officielle À
 accuse 483.933 Polonais compris les Cassubes) contre
-! Une statistique scolaire de 1886 donne des chiffres
+Allemands. !
+Une statistique scolaire de 1886 donne des chiffres
 intéressants sur la langue maternelle des enfants des
 écoles primaires: sur 239.761 élèves, 143.190 (environ
 polonais et 13.771 (environ 6 o/o) savaient les deux
+langues.
 Il est à remarquer que beaucoup d'habitants de la
 Prusse Occidentale parlent le cassube. Les Allemands À
 (1) Les cercles suivants sont presque totalement ou en grande
+majorité allemands : Elbing-Ville, Elbing-Campagne, Danzig-Ville, ;
+Schlochau.
 Les Polonais sont en majorité dans les cercles de: Neustadt,!
+Schwetz,
 Ils représentent une minorité importante dans les cercles de:
 Stuhm, Marienwerder, Graudeuz, Thorn et Flatow.
 
@@ -349,13 +377,14 @@ feuilles de recensement. « Il n'y a pas plus de différence, disait-il, entre c
 qu'entre les différents dialectes allemands. » Le cassube est-il un dialecte nettement polonais? (1) Peu
 importe, car politiquement tous les Cassubes sont
 Polonais, et la cause nationale n'a pas de plus chauds
+partisans.
 A l'Ouest, les Polonais dépassent un peu la frontière
 provinciale et pénètrent en Poméranie. (2) Lors des élections pour le Reïichstag, en 1898 et en 1903, ils n'ont pas,
 craint de se compter dans les circonscriptions de StolpLauenburg et de Butow-Rummelsburg; leur candidat
 recueillit quelques centaines de voix. L'action nationale
 s'est fait sentir jusque-là: des sociétés polonaises ont
 surgi et des bibliothèques ont été créées, à la grande
-colère des Allemands. (3) IL sans dire que cette
+colère des Allemands. (3) IL va sans dire que cette
 bordure polonaise n'a pas grande importance; mais.
 elle sert du moins de parapet vers la frontière de
 l'Ouest.
@@ -364,6 +393,7 @@ polonaise avait vers la côte, les Slovinces des « Kluc-
 : (1) Un savant polonais, Ramolt, dans une statistique de la population cassube, en fait une langue slave particulière.
 M. Berka a publié un dictionnaire cassube (Varsovie, 1891).
 (2) Les cercles de Lauenburg et de Butew ne furent attribués à
+la Poméranie qu'en 1815.
 (3) Voyez Ostmark, IL, 4. Der polnische Anschlag auf Pommern.
 A luniversité de Greifswald, les étudiants polonais se sont
 
@@ -371,12 +401,13 @@ A luniversité de Greifswald, les étudiants polonais se sont
 30 guère en parler que pour mémoire. Séparés de leurs
 {4 frères de race, réduits à quelques centaines, ilsnepourPAPA:. 4 2 4:: Si
 À 118 ront maintenir leur langue. La dernière prédication en
-00 langue slave a lieu à Glowitz, en 1886. Le Renekol,
+00 langue slave a eu lieu à Glowitz, en 1886. Le Renekol,
 le mont sacré des Cassubes poméraniens, célébré dans
 10 mainte légende, ne voit déjà plus que des villages alle-
 : 11 mands autour de lui.
 Ru: La Prusse Orientale est en grande majorité alleJR mande. Pourtant elle renferme deux groupes polonais
 : 0 distincts: les Polonaïs catholiques de la Warmie et les
+protestants de la Masourie.
 La Warmie (Ærmeland en allemand) est un terri15 À toire qui faisait partie de la Pologneroyaleets'avançait
 1118 comme une presqu'île vers l'intérieur de la Prusse ducale.
 à Sous l'épiscopat du célèbre Hosius, la lutte contre la
@@ -387,15 +418,17 @@ JE errain. (3) Il a fallu des circonstances particulièrement
 favorables, pour qu'aux élections de 1893, le candidat
 olonaïs fût nommé au Reichstag. Depuis lors, le Centre
 “2 reconquis cette circonscription, qu'il est habitué à
-(1) Voyez Tetzner: Ouvrage cité, pagés 388-440, avec bonne à
+su (1) Voyez Tetzner: Ouvrage cité, pagés 388-440, avec bonne à
 bibliographie et carte. À
 À La traduction cassube du catéchisme de Luther a encôre été de
 1:10 (2) Voyez Tetzner: Ouvrage cité, pages 441-468, avec bibliographie
 ON) et carte. À
 4000 (3) Dans le cercle de Rôssel, on comptait, en 1861, 8.548 Polonais
 10 1 Dans le cercle d'Allenstein, il y avait, en 186x1, 35.391 Polonais et.
+MARAIS
 considérer comme un de ses fiefs. (1) Les Polonais n'ont
 du reste pas abandonné la lutte. Un journal paraissant à Allenstein, la Gazseta Olsztynska y défend leur
+cause.
 Si la Warmie n'est pour ainsi dire qu'un fort détaché, De
 la Masourie (2) pourrait au contraire devenir pour les
 Polonais un solide bastion de défense, auquel sa position donne une importance relativement considérable,
@@ -405,6 +438,7 @@ et de forêts, dont la nature sauvage et pittoresque con-:
 traste singulièrement avec la triste monotonie des provinces orientales. Les Masoures sont des Polonais protestants, qui parlent, il est vrai, un dialecte sans aucun
 avenir. Ce dialecte est fortement teinté de germanisme
 dans les environs de Lôtzen et d'Angerburg. Vers Sol-
+et à mesure qu'on se rapproche de la frontière
 À russe, on trouve un polonais plus pur. Du reste, la
 langue. écrite est le polonais littéraire, qui seul est à
 émployé pour les prédications. Il faut noter aussi
@@ -413,6 +447,7 @@ men obtenait plus que 3.862 contre 10.376 pour le Centre.
 (2) Sur la Masourie, voyez
 Tetzner: Ouvrage cité, pages 181-211, avec carte.
 Zweck: Masuren. Stuttgart 1900 (avec bibliographie complète).
+Land und Volk. Stuttgart, 1905.
 Statistik des Deutschen Reiches. Neue Folge. Band 39. Tome (Ber-
 Pour ce qui concerne les écoles primaires, voyez
 Kwiatkowski: Geschichtliche Entwickelung des Volkschulwesens dE
@@ -448,6 +483,8 @@ cercles d'Ortelsburg (82 0/0), de Johannisburg 0/0), de Neidenburg (37 0/0), de 
 
 : (2) A Weissuhnen (année scolaire 1897-98), sur 199 élèves primaires, 173 ne savaient pas l'allemand; les 24 autres parlaient les
 
+deux langues,
+
 était complètement polonais. Marggrabowa fut fondée,
 en 1560, comme ville purement slave. Ce n'est qu'en
 1584 que le sermon allemand fut introduit à Lyck à côté
@@ -472,7 +509,7 @@ d'Angerburg, atteignait presque 73 0/0; en 1885, elle
 
 En 1895, d'après Zweck, les Masoures ne forment
 plus que les 53 0/0 de la population de la Masourie. Il y
-a un grand danger pour la cause polonaise.
+a là un grand danger pour la cause polonaise.
 
 Si la germanisation de la Masourie est encore loin
 
@@ -490,7 +527,7 @@ je avait fait de la contrée un vrai désert. (1) Les animaux
 sauvages pullulaient dans les forêts. En 1741, on dut
 construire une école dans un hameau, parce que les®
 ours nombreux rendaient le chemin trop dangereux
-pour les enfants, forcés jusque d'aller à l'école de
+pour les enfants, forcés jusque là d'aller à l'école de
 Iokunowken. Le dernier ours ne fut tué qu'en 1804,
 dans la forêt de Wystemp, le dernier lynx en 1883,
 dans le cercle d'Ortelsburg. En 1855, dans le cercle de
@@ -566,14 +603,14 @@ d'agriculture à Marggrabowa (1887) et des écoles d'hiver
 Ce qui nuit surtout à la propagande slave, c'est la
 différence de religion entre Masoures et Polonais. Le
 catholicisme a été un élément si important de la résistance et de l'expansion polonaise, que celle-ci inspire
-une méfiance instinctive aux protestants. les Masoures sont en grande majorité luthériens. (1)
+une méfiance instinctive aux protestants. Or les Masoures sont en grande majorité luthériens. (1)
 
-Les Polonais catholiques n'ont pas toujours voir, -
+Les Polonais catholiques n'ont pas toujours su voir, -
 quel intérêt immense ils auraient à attirer à eux la
 population masoure. Ainsi, dans les districts industriels
 rhénans et westphaliens, où les ouvriers masoures sont
 nombreux, les sociétés polonaises les ont sottement
-repoussés, les contraignant par à former des sociétés
+repoussés, les contraignant par là à former des sociétés
 entre eux et à se laisser facilement germaniser. (2)
 
 1 (1) Il n'y a guère plus de 20.000 catholiques en Masourie. Le catholicisme y fait des progrès très lents par Pimmigration de Polonais
@@ -594,6 +631,7 @@ la même méthode, surtout avec la même persévérance
 qu'en Posnanie et en Silésie, le parti polonais pourra
 trouver dans le sud de la Prusse Orientale des alliés
 précieux, ce qui serait un coup sensible pour la germa-;
+nisation.
 S'ils le voulaient, ils pourraient trouver un autre
 allié, pour battre en brèche le germanisme dans cette
 province, qui est la citadelle des Allemands de l'Est.
@@ -608,6 +646,7 @@ Raskolniks russes établis en Masourie; ils s'abstiennent de toute
 politique. Voyez Zweck: Masuren, pages 180-189, et Tetzner:
 (3) Sur la population lithuanienne de la Prusse, voyez Tetzner:
 Girenas: Die litauische Frage (Tilsit, 1888), et Ueber einige Miss- “4
+griffe (Tilsit, 1894).
 (4) A Dubeningken, on prêche plusieurs fois par an en lithuanien et en polonais.
 
 Au la province. Ils sont encore une centaine de mille, (x)
@@ -619,7 +658,8 @@ russe. Cependant les points de contact sont nombreux.
 Depuis qu'après la terrible répression de 1863 par le
 Pendeur Mourawief, il fut interdit d'imprimer en Russie
 AN des ouvrages lithuaniens, presque tout ce qui se publie
-en cette langue sort des officines de la Lithuanie mande. C'est de que partent les journaux et les bro-
+en cette langue sort des officines de la Lithuanie mande. C'est de là que partent les journaux et les bro-
+révolutionnaires.
 Les liens qui ont uni la Lithuanie et la Pologne sont
 trop solides (2) pour que les Lithuaniens allemands ne
 ; puissent être amenés à sympathiser avec les Polonais. (3) Et. cela d'autant plus, que les Lithuaniens
@@ -632,7 +672,7 @@ de Memel-Heydekrug envoya au Reïichstag un député
 lithuanien. (4) Si la Lithuanie russe obtenaïit son auto-
 (1) D'après le recensement de 1900, ils ont un peu diminué. En
 (2) Malgré les tentatives du gouvernement russe d'opposer
-Lithuaniens et Polonais. Voyez Temps, 2 décembre 1905: Les reven-
+Lithuaniens et Polonais. Voyez Temps, 2 décembre 1905: Les revendications
 (3) 11 ne faut cependant pas oublier que les Lithuaniens allemands étaient dès 1422 sujets de l'Ordre Teutonique, et que leur
 histoire ne se sépare pas de celle de la Prusse.
 (4) Aux élections de 1903, il échoua avec 4.084 voix. Le parti
@@ -642,6 +682,7 @@ Niederung (1.537 voix), et Ragnit-Pillkallen (391 voix).
 nomie, le mouvement reprendrait sans doute en Prusse
 avec une vigueur nouvelle. En tout cas, il ne saurait
 être indifférent pour les Polonais d'avoir des alliés de
+ce côté.
 La province où la cause polonaise a obtenu les plus ne
 2 grands succès, succès presque inespérés, qui ont atterré
 les Allemands, c'est la Silésie. Aujourd'hui la Haute-
@@ -657,8 +698,8 @@ Kônigsberg, se trouverait isolée, détachée du corps de la
 (x) Les Polonais ont la majorité dans les cercles de Kreuzburg, FX:
 et Ratibor.
 Ils forment une minorité importante dans les cercles de Falkenberg, Neustadt, Beuthen-Ville et Leobschütz. Seuls, les deux
-cercles de Grottkau et de Neisse sont presque exclusivement alle-
-! (2) Cercles de Gross-Wartenberg, Namslau et Brieg.
+cercles de Grottkau et de Neisse sont presque exclusivement allemands. !
+(2) Cercles de Gross-Wartenberg, Namslau et Brieg.
 Il y a en outre de petites colonies polonaises dans plusieurs
 villes de la Basse-Silésie. En 1890, il y avait à Liegnitz 5.500 Polonais. A Breslau, il y a un centre relativement important. Les
 Polonais y ont fondé une société de chant, une société de Sokols
@@ -705,15 +746,16 @@ Bismarck, cherchant à terrasser son terrible adversaire par tous les moyens pos
 
 dans leur langue,: c'est-à-dire dans ce qu'une nationalité a de plus précieux. Il ne fit que déchaïner
 
-la lutte nationale en même temps que la lutte reli-
+la lutte nationale en même temps que la lutte religieuse.
 
-Ce qui suivit est au travail lent et patient du parti
+Ce qui suivit est dû au travail lent et patient du parti
 polonais, dont le centre est à Posen. Pourtant une dificulté particulière se présentait en Silésie. Les habitants
 n'y parlent pas le polonais littéraire, mais un dialecte, à
 que les Allemands appellent le Wasserpolnisch (mot à
 mot: le « polonais aquatique »). Mais à l'heure actuelle,
 le polonais pur a fait d'immenses progrès, si bien que
 le dialecte silésien n'est plus une entrave à l'action:
+nationale.
 
 La société Marcinkowski envoya systématiquement
 des boursiers dans les villes de Silésie. La presse fut
@@ -755,6 +797,8 @@ un mot, toute la savante organisation, qui donna de si
 
 fut transportée en Silésie et adaptée‘aux besoins
 
+ne locaux.
+
 À Toute cette peine ne fut pas perdue. L'idée nationale,
 
 celle de la Grande Pologne, comme disent les Alle-.
@@ -772,6 +816,8 @@ retentissantes. En 1900, on vit environ 1.500 Polonais de
 ï Gornoslonzak. La Gazeta Robotnicza, organe du parti socialiste
 
 polonais, jadis à Berlin, paraît à Kattowitz depuis le premier
+
+juillet 1907.
 
 (3) Voyez le Katolik du 28 février 1901.
 
@@ -792,8 +838,10 @@ Silésien parlant polonais est de nationalité polonaise;
 ce n'est que provisoirement qu'il est citoyen de l'État
 prussien. » (3) Aussi, dès 1896, le ministre Bosse
 jette un cri d'alarme et parle du péril national en SE
+Silésie.
 C'est en même temps un élément nouveau que la
 Pologne a gagné par cette annexion morale de la Haute-
+Silésie.
 En effet, la population, en grande partie industrielle,
 a un caractère beaucoup plus démocratique que celle
 des autres provinces. La noblesse n'y existe pas. Et
@@ -810,8 +858,10 @@ les Polonais à secouer la tutelle du Centre alle- Fe:
 
 Polonais et Prussiens
 ; mand, s'est manifesté avec le plus d'éclat justement en
-: Jusqu'ici les Tchèques de la Silésie n'ont guère fait
+Silésie. :
+Jusqu'ici les Tchèques de la Silésie n'ont guère fait
 ; parler d'eux. Il semble qu'une alliance entre eux et les
+positions respectives.
 Peut-être les Allemands ont-ils été moins impressionnés par les progrès stupéfiants du parti polonais en
 Silésie que par la constitution d'une forte agglomération
 slave en plein Ouest allemand, dans les districts industriels de la Prusse Rhénane et de la Westphalie. (3)
@@ -855,6 +905,7 @@ partielles, établies soit par la direction des mines, soit
 par l'Alldeutscher Verband. (2) Elles peuvent nous
 
 (1) Le recensement du premier décembre 1890 donne les chiffres
+suivants :
 District de Munster: 5.490 Polonais. at:
 
 District de Dusseldorf: 4.650 Polonais.
@@ -876,9 +927,11 @@ EN étaient polonais. D'après les calculs de l'Alldeutscher
 Verband, on arrive, en décembre 1899, au chiffre
 10: formidable d'environ 200.000 Polonais des deux
 sexes, établis dans les régions industrielles du bassin
+rhénan.
 À Les Polonais tendent non seulement à s'agglomérer
 dans les mêmes centres, (1) mais à se réuñir dans les
 mêmes mines, (2) ce qui rend leur germanisation plus
+difficile.
 Les Allemands reprochent âprement aux ouvriers
 (7 - polonais d'abaisser le niveau social de toute la région. (3)
 à Il est vrai que ces travailleurs slaves n'ont pas trop bon
@@ -887,6 +940,7 @@ ni de grosse toile. à
 ï Les localités industrielles, où ces ouvriers sont
 Ni (1) Le premier janvier 1900, on comptait dans Iles cercles
 ni de Recklinghausen. 10.060 ouvriers polonais, soit: 48.29 o/o
+du total.
 (2) Dix-neuf mines ont plus de 50 ojo d'ouvriers polonais. Dans la
 mine Ewald (cercle de Recklinghausen), les Polonais représentent
 le 85 o/o du total des ouvriers.
@@ -939,6 +993,8 @@ LA Polonais et Prussiens
 
 N'oublions pas que dans les cercles de GelsenkirchenCampagne et de Recklinghausen, il y a un Polonais sur
 
+cinq habitants.
+
 Ces Polonais ont jusqu'ici résisté énergiquement à la
 germanisation. Ne fréquentant guère qu'entre eux,
 constitués en sociétés nationales, ils tiennent surtout à
@@ -968,7 +1024,7 @@ et que cela sera. (3)
 
 Comme on le voit par ces deux citations, l'idée religieuse exerce encore son influence profonde sur cette
 grande colonie ouvrière. Le socialisme ne l'a pas encore.
-attirée dans son camp. Ce n'est pas par que se fera
+attirée dans son camp. Ce n'est pas par là que se fera
 la germanisation. Elle se fera sans doute peu à peu par
 le milieu ambiant.
 Jadis la plupart des Polonais, après avoir gagné un
@@ -1001,6 +1057,7 @@ Polonais et Prussiens Net
 18 aurons à parler plus loin. à à
 Il en est de même des colonies polonaises qui sont
 établies dans d'autres régions de l'Allemagne et qui
+eu contribuent aux différentes œuvres nationales.
 Ms. L'agglomération n'est véritablement importante qu'à
 à Berlin et dans sa banlieue. En 1890, il y avait environ
 12.200 Polonais dans le district de Berlin et 9.300 dans
@@ -1015,6 +1072,7 @@ que la position des Polonais est assez solide. Concentrés
 dans l'Est, ils se massent en un bloc cohérent d'environ
 Silésie et en Prusse Occidentale, ils forment le trait
 qu. d'union entre leurs frères de Galicie et les populations
+à ), soumises à la Russie. En Warmie et dans un coin de la
 Poméranie, ils ont des postes avancés. L'importante
 A colonie du bassin rhéno-westphalien ainsi que les îlots
 (1) A Dresde par exemple, la Société des industriels polonais À
@@ -1033,12 +1091,16 @@ leur puissance économique.
 Enfin, des alliés éventuels les attendent en Masourie
 et dans la Lithuanie prussienne. Réunis dans une \1
 volonté de résistance commune, ils constituent une
+puissance redoutable.
 Et ce n'est vraiment pas une vaine déclamation parlementaire que ce mot du comte de Bülow: « A mes
 yeux, la question des marches de l'Est est non seulement une des plus importantes de notre politique
 intérieure; c'est celle du développement de laquelle Ni
 dépend l'avenir immédiat de notre patrie. » (1)
 
 (1) Discours prononcé, le 13 janvier 1902, à la Chambre des
+députés prussienne.
+
+ES CHAPITRE
 
 Les Polonais augmentent-ils au détriment des Allemands? Telle est la question qu'il est nécessaire dese
 1 poser. S'il y a pour la Prusse un danger polonais, il
@@ -1046,6 +1108,7 @@ Les Polonais augmentent-ils au détriment des Allemands? Telle est la question q
 
 seules sont capables de nous donner à peu près le
 1 bilan des gains et des pertes dans les deux camps
+rivaux.
 y Il est indéniable que, dans le courant des cinquante
 dernières années, l'élément polonais de la province de
 Posen a augmenté sensiblement, et que cette augmentajé tion s'est faite au détriment de l'élément germanique.
@@ -1055,6 +1118,7 @@ recensement de 1890 ne peuvent être utilisées qu'avec
 
 (1) A consulter, outre les ouvrages déjà cités, le livre important
 ! de Leo Wegener: Der wirtschaftlliche Kampf mit den Polen die À
+Provinz Posen. Posen, 1903.
 Voyez aussi les chiffres indiqués par Dix: Die Vôlkerwanderung
 (2) Ainsi une statistique linguistique des enfants des écoles primaires indique pour la ville de Wreschen, en 1886, 55,9 d'élèves
 dont la langue maternelle serait l'allemand. Cinq ans après, il n'y
@@ -1070,10 +1134,11 @@ de 39,7 0/0. Quant aux Juifs, qui constituent un élément à
 important de germanisation, ils ont diminué de 46 0/0
 dans le même laps de temps. Dans le district de Posen,
 plus slave que celui de Bromberg, les Polonais ont
-augmenté de 22,8 o/o pendant la période qui de
+augmenté de 22,8 o/o pendant la période qui va de
 1871 à 1895, alors que les Allemands (Protestants et;
 Juifs) non seulement n'ont pas augmenté, mais ont
 diminué de 0,87 0/0. Ce fait est d'autant plus remarquable que, de 1825 à 1840, les Protestants enregistraient une augmentation bien plus grande que les
+Catholiques.
 Pourtant, à part la province de Posen, il semble bien
 que les Allemands aient exagéré le danger polonais,
 parfois intentionnellement, pour obtenir des mesures; à
@@ -1081,7 +1146,7 @@ de répression; souvent aussi à cause de l'inexactitude ee:
 des statistiques. (1) La
 La comparaison des statistiques de 1861 et de 1890,;
 (1) Il est certain que la statistique de 1861 donne des chiffres
-trop bas pour les Polonais, qu'elle compte comme Allemands
+trop bas pour les Polonais, vu qu'elle compte comme Allemands
 les nombreux domestiques polonais en service dans les familles
 allemandes. La statistique de 1890 étant plus exacte, il se trouve
 que la comparaison des deux recensements exagère l'augmentation des Polonais. Hi,
@@ -1090,6 +1155,8 @@ Polonais et, Prussiens 0000000
 AS sur laquelle il y a des réserves à faire, donne les résulk43 tats suivants: À.
 ce Augmentation Augmentation
 0% des des
+A Kônigsberg..:..:....,...:
+NA Marienwerder...........
 Les résultats, certainement plus exacts, du rapproche-
 EMA ment entre le recensement de 1890 et celui de 1900,.
 il prouveraient que le polonisme est en perte depuis dix
@@ -1107,12 +1174,14 @@ ménages allemands. (1) La statistique comparative, que ‘+8
 nous empruntons aux Annales de Géographie, (2) le
 Naissances compris les mortstnés) pour 1.000 habitants ne
 Mais si les provinces polonaises enregistrent le plus;.
-; de naissances, la mortalité infantile, malgré des progrès."#
+See A A ;
+de naissances, la mortalité infantile, malgré des progrès."#
 sérieux, y est aussi plus grande. (3)
 : En somme, les gains polonais en Posnanie ne contre-
 ; balancent pas les pertes dans les autres provinces. Ce
 n'est donc pas par l'accroissement du nombre que ne
 les Polonais paraissent si redoutables au gouvernement
+prussien.
 Leurs conquêtes sont avant tout morales. Elles
 consistent non dans la multiplication des habitants de
 langue slave, mais dans l'augmentation des Polonais: £10
@@ -1122,7 +1191,7 @@ et leur caractère ethnique. C'est cette victoire qui
 (2) Annales de Géographie, du 15 mars 1905; page 119. Cette
 revue emprunte ses chiffres au premier fascicule du Vierteljahrsheft zur Statistik des Deutschen Reiches, 1904; pages 54-168. TER
 (8) De plus, l'émigration est assez forte dans les provinces de”
-Occidentale forment 1/6 du nombre total des émigrants alle-
+Occidentale forment 1/6 du nombre total des émigrants allemands
 
 Polonais et Prussiens
 
@@ -1139,6 +1208,7 @@ pas fait des progrès rapides, si l'on songe aux moyens
 
 dont dispose le gouvernement: lois de circonstance,
 sévérité draconienne des tribunaux, armée de fonctionnaires chauvins, colonisation allemande à outrance,
+écoles, service militaire.
 
 C'est que les Polonais ont encore pour eux un allié
 
@@ -1146,6 +1216,7 @@ singulièrement puissant. Les conditions économiques
 des provinces de l'Est, comme nous allons essayer de
 
 À le montrer très brièvement, sont favorables à leur
+nationalité.
 Ce qui suit se rapporte avant tout à la Posnanie, où
 la position des Polonais s'est consolidée. En réalité,
 quelque bizarre que cela paraisse, c'est surtout la
@@ -1153,12 +1224,15 @@ pauvreté de la province qui a été la principale alliée
 des Polonais. La province de Posen est en effet une des
 plus pauvres parmi les pays prussiens.
 C'est une contrée agricole, dont le sous-sol ne renferme
-aucune richesse minière. L'industrie n'a s'y développer, car son débouché normal, la Russie, se trouve
+aucune richesse minière. L'industrie n'a pu
+
+s'y développer, car son débouché normal, la Russie, se trouve
 
 fermé par des tarifs protectionnistes. (2) La terre est
 A consulter surtout le beau travail déjà cité de Leo Wegener:
 (2) L'industrie peu importante de la contrée dépend presque
 entièrement des produits agricoles (alcool, sucre, bière) et ne
+répond qu'aux besoins locaux.
 
 plutôt maigre et peu propre à la grande culture. Pour
 l'année 1897 à 1898, l'impôt sur les revenus rapportait,
@@ -1172,7 +1246,7 @@ concurrent germain, a aussi moins de besoins et se tire
 plus facilement d'affaire sur un sol ingrat. Les statistiques prouvent en effet que l'élément polonais est surtout prépondérant dans les parties les plus pauvres et
 les moins fertiles de la province.
 Les Allemands sont tentés d'émigrer d'une contrée où
-il leur est difficile de faire des affaires vraiment rémunératrices. De plus, où ils se trouvent en minorité,
+il leur est difficile de faire des affaires vraiment rémunératrices. De plus, là où ils se trouvent en minorité,
 entourés de Slaves plus ou moins hostiles, ils se sentent
 . en quelque sorte exilés, s'ils ne veulent pas se poloniser,
 comme cela arrive assez fréquemment à ceux qui sont
@@ -1190,17 +1264,18 @@ ment 483 propriétés (environ 2.972 hectares) étaient ven.
 2 dues par des Polonais à des Allemands. 5 VC.
 Les propriétés allemandes sont très souvent morcelées
 par la vente, et ce sont surtout les Polonais qui en prosig fitent, parce que, n'ayant que des besoins restreints, ils
-4) peuvent vivre plusieurs, où un seul Allemand trouveraïit à gagner sa vie. D''ordinaire le paysan slave ne
+4) peuvent vivre plusieurs, là où un seul Allemand trouveraïit à gagner sa vie. D''ordinaire le paysan slave ne
 _. désire qu'un petit champ de pommes de terre, que sa
 femme ou ses vieux parents peuvent cultiver, pendant
-que lui-même chercher ses ressources principales …
+que lui-même va chercher ses ressources principales …
 :11 dans l'Ouest allemand.
-Nous verrons comment les Polonais ont se servir
+Nous verrons comment les Polonais ont su se servir
 de ces conditions économiques spéciales.
 
 Un rapide coup d'œil jeté sur le passé aidera à mieux
 comprendre le développement de la lutte entre les deux
 races, jusqu'à l'hostilité déclarée de ces dernières
+années.
 Ce serait une grave erreur de croire que l'influence
 allemande dans les provinces orientales ne date que
 des annexions de Frédéric II. Dès le moyen âge, les
@@ -1210,6 +1285,7 @@ paisibles sujets. Pour les attirer, on leur conférait des à
 privilèges. Les villes ainsi peuplées jouissaient de franchises copiées sur celles de Magdebourg (jus Teutonicum seu Magdeburgense). Au treizième siècle déjà,
 l'influence allemande n'était pas négligeable, même en
 Posnanie. (1) Au cours du quinzième siècle, cette
+fluence s'affaiblit considérablement en Grande Pologne ;
 les éléments étrangers sont absorbés par la nation.
 Dans les actes municipaux, l'allemand disparaît; les
 noms de famille sont traduits en polonais.
@@ -1250,6 +1326,7 @@ polonisée. Vers 1600, les noms allemands ont presque
 entièrement disparu, transformés soit par traduction,
 soit par une prise de titres polonais. Les villes résistèrent mieux; certaines restèrent presque absolument
 allemandes, Dantzig et Thorn en particulier. A Strasburg, les deux langues vivaient côte à côte, mais le
+polonais avançait lentement.
 
 Toutefois, et ceci est caractéristique, il n'y avait
 encore aucune opposition nationale. (1) Seule, la diftérence de religion créait une sorte d'antagonisme entre
@@ -1271,7 +1348,10 @@ privilèges importants. Ils étaient libérés du service
 
 ; voyez Schmoller: Die preussische Kolonisation des 17 und 18 Jahr-
 
+Leipzig, 1874.
+
 Id. Der Netzedistrikt zur Zeit der ersten Teilung Polens (dans
+VII et VII.
 
 Voyez aussi Rappolt: Von den Colonien, wodurch Preussen ist
 
@@ -1289,7 +1369,8 @@ les habitants de ces contrées. D'immenses travaux
 À nal qui relie la Brahe et la Vistule avec la Netze et
 
 ï la Wartha. La prospérité de Bromberg date de cette
-: Le deuxième et le troisième partage de la Pologne
+époque. :
+Le deuxième et le troisième partage de la Pologne
 
 3 (1793 et 1795) ne furent pas seulement des crimes (ce
 qu'avait déjà été le premier), mais encore des erreurs,
@@ -1298,7 +1379,7 @@ qu'avait déjà été le premier), mais encore des erreurs,
 ! ceau était beaucoup trop gros pour être digéré, et
 l'assimilation des Polonais devenait une tâche impos-
 4 _sible. La paix de Tilsit et la création du grand-duché de
-Varsovie arrétèrent du reste les progrès de la germani-
+Varsovie arrétèrent du reste les progrès de la germanisation.
 
 L'attitude de la population fut en même temps une
 ta leçon pour le gouvernement prussien. En effet, après
@@ -1314,11 +1395,13 @@ avances caractéristiques. Ainsi, le grand-duché reçut
 
 la princesse Louise de Prusse, comme gouverneur de
 Posen était un pas de plus vers la conciliation. Le rescrit royal de 1817, sur la langue, était animé du même
+esprit libéral.
 La Prusse Occidentale fut moins heureuse. Les propriétaires polonais du cercle de Kulm et de la Michelau
 pétitionnèrent pour que leur territoire fût réuni à la
 Posnanie, mais les Allemands exprimèrent un vœu Hs,
 opposé et obtinrent gain de cause. C'était le premier signe d'un antagonisme qui ne pouvait que
-: En réalité, le gouvernement prussien n'avait pas de à
+grandir. :
+En réalité, le gouvernement prussien n'avait pas de à
 . politique bien arrêtée sur la question polonaise. Il “4
 souhaitait la germanisation, mais hésitait à recourir
 aux mesures brutales, de crainte de se rendre ses sujets:
@@ -1345,6 +1428,7 @@ piqué à Berlin, émut le roi, celui-ci fut plus impressionné encore par l'att
 de Posen défendit aux futurs prêtres de son diocèse de
 suivre les cours des Universités prussiennes. Seules, les
 Universités de Prague, Vienne et Munich leur étaient
+permises.
 Le roi se décida alors à une politique plus énergique,
 4 et Flottwell (1) fut nommé gouverneur (Oberpräsident)
 de la province de Posen. Administrateur habile, caractère ferme et vigoureux, fonctionnaire scrupuleux, mais
@@ -1371,6 +1455,7 @@ province de Prusse (Prusse Occidentale et Orientale
 réunies), le gouverneur Schôn (2) suivait à peu près le
 même système, bien qu'avec moins de doigté. Sous
 son administration, plus de 400 écoles primaires furent
+créées.
 Le comte d'Arnim-Boitzenburg (3) succéda à Flottwell.
 Sa nomination coïncide avec une nouvelle ère de
 concessions aux Polonais. L'opinion libérale avait
@@ -1421,6 +1506,7 @@ trouvent pas dans le recueil de ses poésies. Ces pièces furent
 publiées séparément à Strasbourg, en 1839. Une seconde édition
 
 parut en 1841, également à Strasbourg; une troisième en 1849, à
+Francfort.
 
 Mutter. — Freiligrath: Xinderlied. — Hebbel: Die Polen sollen
 
@@ -1446,8 +1532,11 @@ Allemands, Vincke et Hansemann, et combattue par
 Bodelschwingh. Finalement elle fut écartée comme. Le
 étant hors de la compétence de l'Assemblée. Frédéric- à
 (1) Sur les mouvements révolutionnaires dans la Pologne À
+Berlin, 1880.
 Kunz: Die kriegerischen Ereignisse Grossherzogtum Posen LA
+April und Mai 1848. Berlin, 1899.
 Fischer: Der Polenaufstand von 1848. Graudenz, 1899. De
+Posen, 1905.
 Treitschke: Deutsche Geschichte. Volume IV.
 Paul Matter: La Prusse et la révolution de 1848. Alcan, 1903.
 (2) Mieroslawski est un des représentants les plus curieux de la
@@ -1455,7 +1544,7 @@ grande époque des luttes libérales; cest le type classique du
 Polonais, tel qu'on se le représentait de 1830 à 1860. Véritable che- À
 valier errant de la liberté, il combattit en Russie en 1831. A peine
 sorti de prison, après avoir commandé les faucheurs posnaniens
-en 1848, il rejoindre les Siciliens insurgés contre le roi de
+en 1848, il va rejoindre les Siciliens insurgés contre le roi de
 Naples. Blessé, le 6 mars 1849, et contraint de quitter l'Italie, il se
 met à la tête des révolutionnaires badois. Il vécut ensuite à Paris et
 fut en relations avec Garibaldi et Kossuth. Il participa encore à la
@@ -1489,14 +1578,17 @@ frontières. Des peuples libres ne peuvent que s'accorder À
 paisiblement. Entre des peuples libres il n'y a pas de fron-;
 tières, pas de murailles.
 Nous embrassons fraternellement nos frères allemands et
+juifs!
 
 Vive l'Allemagne libre!
 Vive la Pologne libre!
 Vive l'humanité libre, fraternellement unie! (1)
+certes.
 Cependant la seule solution réelle, complète, selon la
 justice, est là.
 L'unique moment où Polonais et Allemands semblèrent se comprendre ne dura pas longtemps. Les
 raisons en sont simples. C'est toujours la vieille et
+lamentable histoire.
 Pour s'assurer les fruits d'un crime, on commet
 d'autres injustices, qui rendent la réparation beaucoup
 plus difficile, parfois impossible. Après l'annexion scandaleuse d'une partie de la Pologne, la Prusse avait
@@ -1512,6 +1604,7 @@ arriva à Posen en qualité de commissaire royal. (2) Il "44
 s'aboucha avec le comité polonais et promit des concessions importantes: nomination de Polonais aux postes
 Très attaqué par les Allemands pour sa conduite polonophile,
 il chercha à se défendre dans un mémoire: Akten und Bemer- à
+1848. Berlin, 1849.
 
 1. administratifs, réorganisation de l'instruction publique
 
@@ -1654,6 +1747,8 @@ quelques députés allemands, en particulier par Venedey. (1) Malgré tout, le 2
 
 admis à siéger. Par là, le Parlement ratifiait le partage
 
+de la Posnanie.
+
 Ces débats sont intéressants, parce que l'idée d'un
 partage, dont actuellement ni les Polonais ni les
 Allemands ne veulent, sera peut-être reprise un jour.
@@ -1661,6 +1756,7 @@ Pratiquement, toute cette lutte passionnée, toutes ces
 
 4 longues discussions furent stériles. On sait comment:
 finit le Parlement de Francfort. L'échec du libéralisme enlevait à la population polonaise tout espoir
+immédiat.
 La nouvelle constitution prussienne du 5 décembre
 1849 s'appliquait au royaume entier, y compris la Posnanie. Les projets de partage et d'autonomie furent
 abandonnés. En réalité, la cause polonaise aurait peutêtre perdu à leur réalisation. Une autonomie précaire
@@ -1671,13 +1767,14 @@ ils auraient été beaucoup plus facilement germanisés..
 En 1851, le gouvernement accéda de lui-même à l'idée
 d'exclure la province de Posen de la Confédération,
 germanique. Une « Ligue polonaise qui s'était rapidement étendue, fut dissoute. Pour le reste, pendant la fin
-du règne de Frédéric-Guillaume ainsi que pendant
+du règne de Frédéric-Guillaume IV ainsi que pendant
 Venedey, libéral impénitent, défendit encore la cause polonaise au congrès de la paix, en 1869. Voyez Bulletin officiel du À
 Congrès de La Paix et de la Liberté. Lausanne, 1869, page
 (2) Voyez en particulier sur ces débats les lettres de Kerst, député allemand de Meseritz, publiées dans l'ouvrage de Meyer.
 
 les premières années de celui de Guillaume Premier, les
 choses restèrent en l'état. On ne tenta pas de mesures
+nouvelles.
 En 1863, alors que la Pologne russe et la Lithuanie li- à
 (1 vraient le dernier grand combat, Bismarck fit occuper la
 frontière, montrant une fois de plus, par tous les services
@@ -1725,7 +1822,7 @@ comme Polonais que le futur Préfet.de la Propagande à
 
 ? avait agi. Mais ce qui est bien plus important, ce que le
 
-gouvernement n'avait pas prévoir, c'est qu'en s'attaquant au catholicisme, on donnait à l'opposition polo- à
+gouvernement n'avait pas su prévoir, c'est qu'en s'attaquant au catholicisme, on donnait à l'opposition polo- à
 
 naise un merveilleux terrain de combat. La lutte
 religieuse enflamma le sentiment national non seule-
@@ -1739,6 +1836,8 @@ Bismarck n'était pas sans inquiétude devant le mouvement général qui faisait
 l'Est. Le 7 février 1872, il écrit au comte d'Eulenburg
 
 qu'il sent, dans ces provinces, le sol miné, prêt à
+
+s'écrouler.
 
 Mais dans cette question il avait la vue courte. pe)
 
@@ -1793,6 +1892,7 @@ crédits importants sont votés pour augmenter le
 nombre des écoles. En 1889, un décret ordonne de ne
 plus donner l'enseignement religieux qu'en allemand.
 Enfin en 1890, l'enseignement de la littérature polonaise est supprimé au gymnase catholique de Sainte-
+Marie, à Posen.
 Cette politique scolaire souleva de violentes protestations, tant à la Chambre des députés (1) que dans de
 nombreuses réunions populaires. Le décret sur l'enseignement religieux surtout, qui du reste ne put être
 intégralement appliqué, occasionna ‘une véritable
@@ -1823,7 +1923,7 @@ hi) morale. Et lorsque ses lourdes avancés sont repoussées,
 ne font naturellement qu'exaspérer les passions et
 rendent lassimilation désirée beaucoup plus impro-
 à bable encore.
-Nous verrons Guillaume s'adonner souvent à cette
+Nous verrons Guillaume II s'adonner souvent à cette
 politique du dépit, résultat d'une nervosité maladive et
 d'une grande ignorance psychologique. Maïs Bismarck
 lui-même y était sujet. C'est à un pareil accès que l'on
@@ -1874,7 +1974,7 @@ parti de la cour (Hofpartei), parla de loyalisme mone Polonais et Prussiens
 narchique, tandis que le gouvernement consentait à
 4 revenir sur quelques-uns de ses décrets les plus draco-
 À niens. C'est cette situation qui caractérise l'ère Caprivi.
-La personnalité de Guillaume joua naturellement
+La personnalité de Guillaume II joua naturellement
 un rôle prépondérant dans cette nouvelle politique. Ce
 loyalisme, qui s'adressait plus à sa personne qu'à la
 : Prusse, n'était pas pour lui déplaire. Et puis la no-;
@@ -1904,7 +2004,7 @@ Zedlitz, président supérieur de la Posnanie, fut nommé
 ministre des cultes et de l'instruction publique, son
 successeur dans l'administration de la province fut le
 baron de Willamowitz-Moellendorf, qui était assez bien
-de l'aristocratie polonaise. En avril, le nouveau ministre de l'instruction publique autorisait les professeurs de la Posnanie à donner des leçons particulières
+vu de l'aristocratie polonaise. En avril, le nouveau ministre de l'instruction publique autorisait les professeurs de la Posnanie à donner des leçons particulières
 . de polonais. En outre, l'enseignement religieux put de
 nouveau être donné en polonais « partout où les intérêts
 religieux justifieraient cette mesure ». (1) En mai, à la
@@ -1917,6 +2017,7 @@ de la surprise. Le Gouvernement est résolu à agir de
 nouveau amicalement à l'égard des Polonais, mais il
 veut rester prudent. »
 à En automne 1892, les recrues polonaises furent autorisées, par ordre de l'Empereur, à prêter le serment de
+fidélité au drapeau en langue polonaise.
 Le plus grand avantage que la politique d'entente,
 valut aux Polonais fut la nomination d'un des leurs,
 Stablewski, siège archiépiscopal de Posen (1891).;
@@ -1980,8 +2081,11 @@ passer leurs candidats dans dix-neuf circonscriptions
 : et arrachèrent au Centre la Warmie, effaroucha le
 parti catholique, qui ne cessa de conseiller aux
 3 députés polonais de ne pas voter les nouveaux crédits
+demandés.
 À Du reste, dans les couches populaires polonaises, un
 à Voyez entre autres la Germania du 27 juin 1893.
+
+contre le parti de la Cour, qu'on accusait de lächeté, ou
 
 tout au moins de compromission fächeuse. Le Goniec
 Wielkopolski demandait que les députés n'accordassent
@@ -1996,11 +2100,11 @@ n'étaient pas tous d'accord avec la politique de.
 Caprivi. (3) Dans une réunion de la fraction polonaise
 au Reiïchstag, Koscielski subit un grave échec; la majorité décida de s'abstenir dans la question des crédits À
 militaires. (4) Koscielski donna alors sa démission et
-en appela à ses électeurs; (5) encore il fut battu.
+en appela à ses électeurs; (5) là encore il fut battu.
 Les Allemands de leur côté voyaient d'un mauvais À
 (1) Voyez Germania du 13 juin 1893.
 (2) En somme, son point de vue, qui montrait peu de perspi- À
-1 cacité, pouvait cependant se défendre. Il y avait partie liée #4
+1 cacité, pouvait cependant se défendre. Il y avait eu partie liée #4
 entre Caprivi et le parti de la cour. Il semble que Caprivi ait fait
 des promesses écrites. Ce fait ne fut révélé que le 8 janvier 1898,
 dans une réunion électorale à Schroda, par le député Kubicki, qui
@@ -2011,6 +2115,7 @@ du parti national.
 (3) Ce point intéressant est encore mal élucidé. Il faudra encore (
 bien des années avant que l'on rende justice au comte de Caprivi
 et qu'on connaisse toutes les difficultés avec lesquelles il eut à
+lutter.
 Voyez Massow: Polennot, pages 75 et suivantes. À
 (4) D'après une coutume établie, la fraction polonaise vote toujours-en bloc. La majorité décide de son attitude.
 65) Il représentait la circonscription Inowrazlaw-Mogilno-Strelno.
@@ -2024,6 +2129,7 @@ six chevaux. Il était escorté par une troupe de cinquante
 lances ornées de banderoles aux couleurs polonaises.
 Dans les plus petits villages des arcs de triomphe étaient
 dressés; partout'on acclamait dans l'archevêque l'idée
+nationale.
 
 C'est alors que les Allemands de Posnanie, suivis à
 quelques jours de distance par ceux de la Prusse Occi- à
@@ -2033,10 +2139,11 @@ pouvoir à la fois manifester sa haine contre les Polonais et attaquer la politi
 Peu de temps après se fonda, sous ses auspices,
 lOstmarkenverein (Société pour la défense des Marches orientales), véritable machine de guerre créée
 contre la Pologne prussienne. Cet appel à la haïne fut
+entendu.
 
 De nombreux Polonais des provinces allemandes se
 
-trouvaient à l'exposition de Léopol (Lemberg), fraternisant avec leurs frères de Galicie. C'est qu'ils
+trouvaient à l'exposition de Léopol (Lemberg), fraternisant avec leurs frères de Galicie. C'est là qu'ils
 apprirent par la presse le discours violent adressé par;
 
 Bismarck à la délégation des Allemands de la Prusse
@@ -2052,20 +2159,24 @@ Polonais et Prussiens UNSS
 Le, cour, fit une déclaration patriotique, dans laquelle
 nent il affirmait partager l'espoir de tous les Polonais.
 Cette fois il brisait nettement avec la cour. Stablewski
+chercha en vain, en se faisant interviewer, à atténuer
 les choses. Ce fut la ruine définitive du parti de la
 conciliation. Du reste, la chute de Caprivi changea
 118 complètement la politique du gouvernement envers les
+Polonais.
 AU Les débris du parti de la cour cherchèrent un refuge.
 ni dans le « parti national parti d'opposition franche,
 mais de tendances plus conservatrices que le « parti
 (Li populaire ». Koscielski devint un des chefs de ce
+parti.
 SA Le 22 septembre 1894, l'empereur avait prononcé son
 ni Quos ego: « J'ai appris, disait-il, que malheureusement nos concitoyens polonais ne se comportent pas
 4 comme on doit l'attendre et le désirer. Qu'ils le sachent
 bien: ils ne pourront compter sur ma faveur et ma
 A sympathie royale au même degré que les Allemands,
 qu'autant qu'ils se sentiront absolument sujets: alle
-- Les couleurs de la Posnanie, qui avaient été jus-
+'mands. » -
+Les couleurs de la Posnanie, qui avaient été jus-
 ù Il est probable que Koscielski a réellement prononcé les À
 paroles que lui attribuaient les journaux. Il envoya des rectifica
 49 tions aux journaux allemands, mais non aux journaux galiciens.
@@ -2073,7 +2184,7 @@ paroles que lui attribuaient les journaux. Il envoya des rectifica
 de tortueuse.; à
 Depuis lors, il s'est montré défenseur courageux de la cause
 
-polonaise, Cest lui qui a été, en 1905, l'habile organisateur de
+polonaise, Cest lui qui a été, en 1905, l'habile organisateur de là
 (2) En 1896, il entra dans le conseil d'administration des Dsiennikt Le:
 
 Pozsnanski, organe principal du parti national.
@@ -2087,6 +2198,7 @@ de conciliation. Dans une série d'articles des Preus-
 la langue polonaise et l'œuvre de colonisation entreprise
 aux frais des contribuables. Ce champion attardé du
 libéralisme fit peu d'adeptes et s'attira des haïnes "4
+violentes.
 (1) Delbrück: Die Polenfrage. Berlin, 1894.
 (2) Voyez en particulier les attaqués dirigées contre lui dans le
 Deutsches Wochenblatt du avril et du 5 juillet 1394. Voyez aussi
@@ -2152,6 +2264,7 @@ Hardenberg avait répondu que la Prusse était prête
 à donner à la Posnanie une administration en harn monie avec l'esprit de la population. Il ajoutait que son
 16 gouvernement ne demandait qu'à prouver que l'existence
 nationale d'un peuple pouvait être respectée sous tout
+gouvernement.
 C'est à peu près dans cet esprit que fut conclu
 A cela les Allemands répondent que le Traité de
 Vienne ne lie que les parties contractantes entre elles et
@@ -2167,7 +2280,7 @@ A encore confirmé par la nomination d'un gouverneur
 ? "promesse formelle par sa proclamation du 15 mai 1815
 1 à la population de l'ancien grand-duché de Varsovie, qui
 contenait ces mots: « Vous aussi, vous avez une patrie,
-À ù et par une preuve de mon estime pour votre attachene ment à cette patrie, Vous êtes incorporés à ma mOnar4 chie, sans avoir besoin de renier votre nationalité. » (3)
+À ù et par là une preuve de mon estime pour votre attachene ment à cette patrie, Vous êtes incorporés à ma mOnar4 chie, sans avoir besoin de renier votre nationalité. » (3)
 ï (1) Au sujet des garanties dont se réclament les Polonais, voyez ne
 le point de vue allemand dans Noak: Die staatsrechtliche Stellung
 Ni der Polen Preussen. Berlin, Et Petzet: Die preussischen
@@ -2206,18 +2319,22 @@ la Chambre des députés, 21 avril 1861.
 A noter que les lois spéciales existent bel et bien, seulement
 elles sont contre les Polonais.
 (3) Discours de Bismarck à la Chambre des députés, 28 jan- "20
+vier 1856. .;
 
-.; Polonais et Prussiens ETS
+Polonais et Prussiens ETS
 rapetisser; c'est l'enfermer dans le cadre étriqué d'une
 discussion parlementaire, au lieu de lui laisser sa valeur
+humaine.
 À Ce n'est pas parce que Frédéric-Guillaume III a pris
 un engagement ou parce que des diplomates ont ajouté
 un article à tant d'articles de tant d'autres traités, à
 ce n'est pas pour cela que les Polonais ont raison
 de protester et que les Prussiens perpétuent une
+injustice.
 Le seul argument qui porte, parce qu'il est le seul
 . vrai, est d'ordre moral: Tout peuple, toute nationalité
 a droit à la liberté, c'est-à-dire à la complète expansion
+de sa personnalité et au plein épanouissement de sa
 vie. Violer ce principe, c'est violer la morale.
 Si nous admettons ce principe, il est évident que le
 programme politique des Polonais, tel que leurs députés À
@@ -2234,6 +2351,7 @@ prudence politique et par crainte de procès de haute
 1 trahison. Et pourtant, malgré les réticences, les équi- a
 voques, voire les dénégations, les preuves abondent. (1) À
 il Il suffit de parcourir les journaux polonais pour s'en (oh
+assurer.
 
 La Gazeta Grudzionska (1), se plaignant de ce que la
 Germania, appelle les Polonais des « Prussiens de
@@ -2261,13 +2379,16 @@ cherchons pas à réaliser notre idéal polonais, mais que
 nous ne voulons que défendre notre langue maternelle, se
 retourne contre nous. (7)
 (3) Numéro du 12 mars
+décembre 1901.
 (5) Allusion au céièbre poème de Mickiewicz.
+juillet 1900.
 
 ES Polonais ‘et Prussiens'* "SON
 Sur nos drapeaux, nous avons tous écrit le même mot
 d'ordre: Une Pologne libre et indépendante. (1) PEN
 N'est-ce pas un mensonge, lorsque nos grands politiciens,
 dans des réunions, font des discours pleins de déclarations
+de loyalisme?
 D'autres feuilles tiennent le même langage
 Le loyalisme est une trahison directe envers la cause
 nationale. Il doit être absolument condamné et détruit. (3)
@@ -2276,7 +2397,7 @@ Les Polonais prussiens regardent au delà de leurs À
 frontières. Les relations avec la Pologne russe sont difü-
 1 ciles. Mais chaque fois que l'occasion s'en présente,
 je Posnaniens et Silésiens vont manifester à Léopol ou à
-Cracovie, montrant par que si l'unité territoriale de
+Cracovie, montrant par là que si l'unité territoriale de
 la Pologne est détruite, son unité morale subsiste. (5)
 Ni En juin 1903, un grand congrès national, auquel assis-
 À taient des délégués des provinces russes et prussiennes,
@@ -2355,7 +2476,9 @@ contre les Polonais: « Puisse Dieu, qui n'abandonne A
 
 pas les Allemands, mener aussi ce combat-là à bonne
 
-. Cette lutte de dénationalisation paraît donc à un
+fin, » .
+
+Cette lutte de dénationalisation paraît donc à un
 
 Allemand chrétien du vingtième siècle non seulement
 
@@ -2387,9 +2510,10 @@ en harmonie avec ses limites politiques, à donner et à
 assurer au germanisme la place qui doit lui revenir sur
 
 tout le globe, enfin à triompher des puissances de
+l'ignorance, de la révolution et du matérialisme, en ;
 portant haut la lumière de la liberté intellectuelle et
 
-Avec de pareilles théories, on loin dans la voie de
+Avec de pareilles théories, on va loin dans la voie de
 
 la persécution.
 
@@ -2423,6 +2547,7 @@ d'être réfutés. Aussi bien, les Allemands intelligents
 expliquent plus franchement, plus logiquement et aussi
 è plus cyniquement la situation: « Dans le combat des
 ï À races et des peuples, il n'y a qu'une loi immuable, celle
+du droit du plus fort. »
 ‘US Osten, page 7) combat avec raison cet argument spécieux.
 6) E. Herr: Neue Bahnen der Polenpolitik. Berlin, 1908. Page 3. SA
 
@@ -2437,11 +2562,13 @@ ire députés prussiens: « Nous ne vivons pas à Néphélococcygie, et malheure
 plus dans le Paradis; mais nous vivons sur cette dure
 terre, où il faut être marteau ou enclume. » (2)
 Voilà qui est franc. Cette conception fataliste et pessi- Re:
+peut parfaitement se soutenir. Seulement ilne
 faut plus alors chercher des justifications dans le do-,
 ne maine idéal des lois morales: on n'a plus le droit.
 4 d'employer le mot de « justice qui ne correspond
 plus à rien. Cherchons tous à être des marteaux, mais (2
 ne nous fâchons pas si les autres ne veulent pas être
+À enclumes.
 faut toujours un peu d'héroïsme pour être parfaite-
 +4 ment logique, et les Allemands ne vont pas jusque-là.
 fs: L'écrivain bien connu, Félix Dahn, a composé quelques Me
@@ -2528,7 +2655,7 @@ que, pour les Polonais, il n'y a aucune aide effectiveà
 attendre de ce parti, très restreint du reste. Les temps
 de 1848 sont finis. CUS
 Il en est malheureusement de même du parti socialiste: À
-10 allemand. Ses chefs n'ont jamais assez de largeur de
+10 allemand. Ses chefs n'ont jamais eu assez de largeur de
 1 vue pour se prononcer en faveur de l'autonomie polo
 ‘ai naïse. Le problème du droit des nationalités ne semble
 40 pas exister pour eux. C'est une question qui ne se laisse
@@ -2563,12 +2690,13 @@ une lettre ouverte. Voyez Européen, 3 juin 1905, page
 Res Il a été tiré de ce cahier treize exemplaires sur
 …. whatman ainsi distribués: à
 premier exemplaire de souche, exemplaire du gérant;
-A deuxième exemplaire de souche, exemplaire de l'ad-
+A deuxième exemplaire de souche, exemplaire de l'administrateur ;
 (SP troisième exemplaire de souche, exemplaire de Pimde “54 primeur
 : dix exemplaires d'abonnement, numérotés de à
 Tous nos exemplaires sur whatman sont numérotés
 ne à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureuse
+ment limités au nombre d'abonnements à chaque
 stant souscrits; nous ne vendons point d'exemplaires
 sur whatman en dehors de l'abonnement; l'abonnement
 —. sur whatman à cette huitième série est de cent francs
@@ -2576,11 +2704,12 @@ sur whatman en dehors de l'abonnement; l'abonnement
 Les Cahiers de la Quinzaine sont composés à la main,
 : 41 en caractères fin dix-huitième siècle (Didot) de la fon
 à derie Mayeur (Allainguillaume et compagnie succes-
-à seurs) 21, rue du Montparnasse, à Paris, sixième se
+à or seurs) 21, rue du Montparnasse, à Paris, sixième se
 
 rez-de-chaussée, Paris, cinquième arrondissement. À
 Le Nos Cahiers sont édités par des souscriptions menEU suelles régulières et par des souscriptions extraordiad naires; la souscription ne confère aucune autorité sur
 4 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 228 dans le temps d'une année scolaire, d'une année
 4 ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
@@ -2588,6 +2717,7 @@ Nos Cahiers paraissent par séries; une série paraît
 : Le l'année, mais l'abonnement ainsi souscrit est, de droit,
 valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle » pendant le cours de cette série:
+Paris, départements, Alsace-Lorraine,
 ÉRAe 0.00 Autres pays de l'Union postale uni100 verselle....... vingt-cinq francs
 Abonnement sur whatman... cent francs pour tous pays
 Les exemplaires sur whatman, tirage non réimposé,
@@ -2598,10 +2728,13 @@ EX. souscripteur; le tirage à part sur whatman a commencé
 tout temps et reçoivent un numéro d'ordre déterminé À
 É 54 automatiquement par le rang même qu'elles occupent
 1 dans l'ordre de l'arrivée, les numéros les plus bas venant
-… naturellement aux premières inscriptions; c'est ce
+… naturellement aux premières inscriptions; c'est ce nu
 méro d'inscription qui devient automatiquement le
 numéro du tirage réservé à chacun des souscripteurs; Te
 … lédition sur whatman est strictement limitée au LE
+nombre d'exemplaires à chaque instant souscrit. 7208
+
+RENNES
 
 Pour tout changement d'adresse envoyer soixante
 É centimes, six timbres de dix centimes.

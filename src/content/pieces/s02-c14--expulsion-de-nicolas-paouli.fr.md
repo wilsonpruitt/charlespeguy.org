@@ -5,13 +5,14 @@ lang: fr
 title: Expulsion de Nicolas Paouli
 author: charles-peguy
 isAvertissement: false
-wordCount: 2618
+wordCount: 2524
 ---
 Le 16 juin dernier, le courrier du soir apporta
 nombre de réfugiés politiques russes la même lettre
 suivante, que je transcris textuellement en respectant
 l'orthographe de l'original
 Paris, le 15 juin 1901
+Monsieur,
 Au mois d'Avril de l'année dernière, nous soussignés,
 étions chargés de la surveillance de Paouly, demeurant.
 rue Gassendi, réputé comme un révolutionnaire russe
@@ -31,8 +32,8 @@ frontière, il pouvait faire passer des brochures en Russie,
 malheureusement pour nous, avec tous ces détours, nous
 l'avons perdu, et les agents russes qui étaient à la frontière, l'ont attendu inutilement pendant un mois.
 Nous avons appris que malgré cette surveillance, Paouly
-a pénétrer en Russie, et s'est rendu à Saint-Pétersbourg,
-où il a plusieurs entrevues, avec un Chef de la Police
+a pu pénétrer en Russie, et s'est rendu à Saint-Pétersbourg,
+où il a eu plusieurs entrevues, avec un Chef de la Police
 politique, par ordre duquel il est rentré à Paris en passant
 
 par Berlin et Zurich, dans cette dernière ville il y est resté
@@ -53,7 +54,7 @@ pour pouvoir mieux vous rouler. C'est dans ce but qu'il
 
 cherche à vous grouper autour de lui, pour mieux profiter
 de votre naïveté et de votre ignorance. En quittant notre
-service, nous avons obtenir de nos anciens collègues,
+service, nous avons pu obtenir de nos anciens collègues,
 la lettre adressée à notre Chef par Paouly et dont ci-joint
 une copie décalquée, qui vous prouvera la trahison de
 votre Cher Ami.
@@ -65,6 +66,7 @@ P.S.— Au dernier moment nous avons appris que c'est
 sur la plainte de Paouly, que nous avons été révoqués.
 
 Voici la traduction exacte de la lettre décalquée mentionnée dans la missive
+Monsieur,
 
 Hier je me suis adressé. à vous par une lettre anonyme, aujourd'hui je vous écris sous ma signature.
 Certes, je cherche quelque profit, mais je pense que les
@@ -74,6 +76,7 @@ quatorzième cahier de la deuxième série
 seront très considérables. C'est pourquoi j'espère que
 vous daignerez répondre à la présente lettre. Mon
 adresse: 15, rue Gassendi., Le
+Votre serviteur,
 La « dénonciation » était trop grotesque. Paouli est
 dans le mouvement révolutionnaire depuis plus de vingt
 ans. Il fut membre du glorieux partit Narodnaïa Volia »
@@ -89,6 +92,7 @@ fut encore pour combattre les bourreaux du peuple
 russe. Arrêté pour la troisième fois et envoyé denou
 veau en Sibérie, il s''évada et vint à Paris. C'est cet.
 homme qu'on voulait nous présenter comme une brebis
+galeuse.
 L'auteur de ce dossier publiait dans le Petit Sou du: -
 samedi 29 juin cette
 Très honoré citoyen Jaurès,
@@ -109,7 +113,7 @@ demanda au ministre, par télégramme, de lui donner un ou
 deux jours pour arranger ses affaires. Le ministre opposa
 un refus catégorique, et Paouli a été conduit et abandonné
 à la frontière sans argent pour pouvoir continuer son
-voyage, sans effets, et sans qu'il ait prévenir ses amis. *.
+voyage, sans effets, et sans qu'il ait pu prévenir ses amis. *.
 Pourquoi cette mesure? Pour donner au gouvernement
 russe la satisfaction de se venger du progrès énorme que
 fait, en Russie, la cause de la révolution; pour donner
@@ -122,12 +126,14 @@ a saisi tous ses papiers et toutes ses lettres qui, certaine- à
 ment, seront livrés à la police russe. Il y aura donc des
 victimes en Russie qui seront emprisonnées, jetées dans
 les forteresses de Pierre et Paul, de Schliesselburg, envoyées
-Ce n'est qu'un premier essai. S'il réussit, on continuera.
+en Sibérie.
+Ce n'est là qu'un premier essai. S'il réussit, on continuera.
 Mais vous pouvez prévenir votre ami, le socialiste « en
 congé que ses agents ne trouveront rien chez nous: nous
 ce avons tous passé la soirée d'hier à brûler nos papiers et les
 lettres de nos amis et de nos parents, ne voulant pas que
 des sales mains policières puissent souiller ce qui nous est
+à cher.
 
 quatorzième cahier de la deuxième série
 Ce n'est pas la première infamie que M. Millerand commet à l'égard de notre parti. Lorsque le tsar est venu
@@ -197,6 +203,7 @@ liberté du peuple russe, mais pour le socialisme international, qu'ils rempliss
 internationale. D'autre part on leur disait qu'en France le
 
 parti socialiste était si fort qu'un de ses membres est devenu
+ministre.
 Mais voici que ce ministre reçoit à table leur ennemi,
 Witte, qu'il s'incline bassement devant leurs bourreaux,
 qu'il accepte de leurs mains des décorations, que le ministère dont il fait partie arrête et expulse leurs camarades,
@@ -225,7 +232,7 @@ ouvrière? Le jour où le cas Millerand serait devenu un fait
 général, il faudrait dire adieu à tout internationalisme, et
 devenir les nationalistes que ni vous, ni moi, ne consentirions jamais à être. »
 Aujourd'hui, après tous les faits que je viens de raconter,
-vous devez convenir que Guesde a juste. Vous savez
+vous devez convenir que Guesde a vu juste. Vous savez
 que Millerand agit de cette sorte non seulement envers
 nous, mais aussi à l'égard d'autres partis étrangers.
 
@@ -268,6 +275,8 @@ Pour la réunion, et par ordre
 
 Nous avons publié dans le dixième cahier de cette
 série les premiers éléments d'un dossier du récent mouvement pour la liberté en Russie.
+
+LIBRAIRIE DES CAHIERS
 
 Nous renvoyons au treizième cahier de cette série
 pour tous renseignements sur la librairie des cahiers.

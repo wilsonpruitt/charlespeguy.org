@@ -5,7 +5,7 @@ lang: fr
 title: Les suppliants
 author: francois-porche
 isAvertissement: false
-wordCount: 1888
+wordCount: 1605
 ocrSource: "Extracted 2026-05-25 from conflated s07-c07--les-suppliants-paralleles.fr.md (lines 2965-3175 — Porché's poem, which appeared at the end of the cahier following Péguy's commentary)."
 translationNotes: "OCR garble remains. La portion poétique de Porché (Les suppliants) figurait à la fin du cahier après l'essai commentaire de Péguy (Les suppliants parallèles). Cette extraction préserve les sauts de ligne du poème."
 ---
@@ -37,6 +37,7 @@ Ses longs cris sourds. Alors, comme pour fuir ce mal, à
 ; Ils tournaient dans leur cage obscure et, las, pesants, A
 
 ; Semblaient courber le dos sous des ans et des ans
+De misère.
 Pitié! c'est un pauvre animal
 Qui souffre, c'est le froid qui prend la chair vivante
 Et la resserre et l'engourdit dans l'épouvante
@@ -48,7 +49,9 @@ Seule une lampe dans un coin, devant l'icône.
 Grain de feu, sauve-nous! petite étoile jaune,
 Élance-toi, grandis rose aux carreaux de givre,
 Sois l'Archange debout sur la neige, délivre
+DU L'orient.
 C'est le jour.
+O lumière d'hiver, :
 Pâle soleil blessé qui combattais dans lair
 Pour nous joindre, rayon d'espoir tombé des nues, »
 Entre, Seigneur à bout de forces, viens chez nous
@@ -67,6 +70,7 @@ L'autre été, dans la cour, un semblant de verdure
 Voulut vivre; une tige grimpante a cherché
 Longtemps, de tout son humble amour, le ciel caché.
 Croirait-on qu'une faible plante füt si dure
+À mourir ?
 O les soirs, quand notre corps allonge
 Ses jambes tristement pour le sommeil et songe:
 Dormir, oublier tout, dormir sans rêve. Heureux
@@ -78,6 +82,7 @@ Comme elle brille aux vitres d'or! la sainte messe
 ; N'est pas plus belle. O joie! est-ce pour aujourd'hui?
 Vois, soleil, nous croyons quand même en ta promesse.
 Les femmes, on entend leur silence:
+Nous sommes
 Où le ruisseau de fange aboutit et, si bas
 Dans l'asservissement que soient courbés les hommes,
 Plus bas encore. Ils vont, le soir, disputer, boire.
@@ -91,7 +96,7 @@ Tète, épuise à longs traits ses mamelles, afin
 ; Que sa douleur, ce soir, tout en lait nourrissant
 S'écoule, t''enveloppe et que la source amère,
 .. Tu l'entendes un jour se plaindre dans ton sang.
-Vierges nous n'avons de fraicheur, de jeunesse, LE
+Vierges nous n'avons eu de fraicheur, de jeunesse, LE
 Que ce qu'il faut à Dieu pour que le désir naïsse À
 Un matin: sur la joue un peu de rose; aux yeux
 Un éclat inaccoutumé, mystérieux.
@@ -130,7 +135,7 @@ Jésus, pour la dernière fois, lointain azur
 …_O Sanslimite, éclaircie entre les cheminées
 : Vers le silencieux infini, grand jour pur,
 Descends, force la nuit où vont nos destinées,
-Montre à le visage ancien de la douleur,
+Montre à nu le visage ancien de la douleur,
 “3 Les vices, fouille l'ombre en tous les recoins, lève
 Sur les monstres tapis dans la cave ton glaive.
 si Tue en nous le passé: nos cœurs ont tour à tour:

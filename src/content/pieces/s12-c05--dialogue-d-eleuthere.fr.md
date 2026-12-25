@@ -6,11 +6,11 @@ title: "Dialogue d'Eleuthère"
 author: julien-benda
 isAvertissement: false
 ocrSource: Archive.org vision OCR 2026-05-24 (see PROGRESS.md)
-wordCount: 22851
+wordCount: 20275
 ---
 Eleuthère trouva Paul Rodrigues au milieu d'un tas de paperasses... Il avait devant lui, au dos d'une carte postale, le portrait de madame Remy Salvator par La Gandara d'après le tableau du Luxembourg.
-— Cette icone, dit Eleuthère, est sans doute dans l'intérêt de la Philosophie?
-— Plutôt de l'Histoire, dit Rodrigues... J'estime que j'ai sous les yeux la femme moderne, du moins dans cette extraordinaire expression d'assurance, de croyance en son ésotérisme de mépris qu'ont tant de femmes d'aujourd'hui que laissèrent d'avoir toutes les femmes d'autrefois. Et je m'entraîne, en
+— Cette icone, dit Eleuthère, est là sans doute dans l'intérêt de la Philosophie?
+— Plutôt de l'Histoire, dit Rodrigues... J'estime que j'ai là sous les yeux la femme moderne, du moins dans cette extraordinaire expression d'assurance, de croyance en son ésotérisme de mépris qu'ont tant de femmes d'aujourd'hui que laissèrent d'avoir toutes les femmes d'autrefois. Et je m'entraîne, en
 
 la regardant, à la comprendre, c'est-à-dire à devenir sa conscience. (1)
 — Parlez, dit Eleuthère en s'asseyant, parlez! Je brûle d'entendre cette conscience...
@@ -38,11 +38,12 @@ Eleuthère souriait. Rodrigues s'en aperçut assez pour se croire encouragé, pa
 7. « *Je dispense la faveur. Car l'essence de mon corps est de se garder à soi: si bien que d'en laisser prendre la moindre part est une dérogation à ma définition,*
 
 « *proprement une faveur, quelque chose comme ce que fit le Seigneur en se montrant à Moïse...* » Mais je m'arrête, dit Rodrigues, car vous riez d'un tel air que je me demande si seulement vous m'écoutez.
-— J'avoue, dit Eleuthère, que ce qui m'amuse le plus dans votre dissection des femmes, c'est l'homme que vous y révélez... Que votre sujet soit une créature de grâce de faiblesse, ah! ce n'est pas qui vous empêche de disséquer!... Je songeais, en vous écoutant, à cet écrivain juif dont parle Renan, (2) qui, établi en face des merveilles de l'Archipel, ne regarda rien de ce qu'il avait devant lui ne s'occupa que d'organiser sa colère... Et si votre dissection découvre des choses vilaines, ce n'est encore pas la grâce du sujet qui vous empêchera de les dire... Et ça, c'est encore un des traits de votre race: l'horreur de l'impunité..., l'horreur de la galanterie, qui est en somme l'impunité de la femme,... l'horreur du Pardon, qui est au fond une galanterie de Dieu...
+— J'avoue, dit Eleuthère, que ce qui m'amuse le plus dans votre dissection des femmes, c'est l'homme que vous y révélez... Que votre sujet soit une créature de grâce de faiblesse, ah! ce n'est pas ça qui vous empêche de disséquer!... Je songeais, en vous écoutant, à cet écrivain juif dont parle Renan, (2) qui, établi en face des merveilles de l'Archipel, ne regarda rien de ce qu'il avait devant lui ne s'occupa que d'organiser sa colère... Et si votre dissection découvre des choses vilaines, ce n'est encore pas la grâce du sujet qui vous empêchera de les dire... Et ça, c'est encore un des traits de votre race: l'horreur de l'impunité..., l'horreur de la galanterie, qui est en somme l'impunité de la femme,... l'horreur du Pardon, qui est au fond une galanterie de Dieu...
 — Tout ça, c'est possible... Mais ces prétentions que j'attribue aux femmes, les ont-elles ou ne les ont-elles pas?
 Eleuthère comprit la leçon. Il remisa la fantaisie.
 — Eh bien! là, je crois qu'elles les ont... Seulement, je crois aussi (vous me permettrez bien de mettre une vérité à côté de la vôtre) qu'elles ont quelque raison de les avoir.
-— Quoi! vous allez me faire croire que leur sensibilité est « délicate Quand on voit combien elles sentent moins que nous la douleur physique? Comme leur perception est grossière? (3) Quand on voit quels hommes elles peuvent subir? Quand on voit qu'il leur suffit d'aimer pour donner — avec joie — les soins les plus rebutants?...
+Rodrigues sursauta. —
+Quoi! vous allez me faire croire que leur sensibilité est « délicate Quand on voit combien elles sentent moins que nous la douleur physique? Comme leur perception est grossière? (3) Quand on voit quels hommes elles peuvent subir? Quand on voit qu'il leur suffit d'aimer pour donner — avec joie — les soins les plus rebutants?...
 — Leur sensibilité native est en effet très rude; mais la vie qu'on leur fait est singulièrement douce. Les femmes n'ont peut-être pas le besoin des douceurs; mais elles en ont cer-
 (3) Allusion à certaines expériences peu galantes, où l'on a montré que la perception des changements (notamment la perception des différences de poids) est beaucoup moins aiguë chez la femme que chez l'homme. Certains encore osent proclamer ce que chacun sait, qu'elles ont moins d'odorat que les hommes.
 
@@ -107,7 +108,7 @@ Il lui parut que la principale c'était l'idée de ce fait, absolument extraordi
 Et il détaillait:
 *S'installer...*: prendre ses aises, se dilater, se mouvoir librement.
 *Dans...* Être au-dedans d'une chose. La gêner...
-*Dans un autre être...* D'abord, un *autre*; un être *qui n'est pas moi...* Me mouvoir librement dans un être qui n'est pas moi!... Quelle chose extraordinaire!... Et puis, dans un autre *être*, c'est-à-dire, non pas dans un corps (que serait-ce que mais dans le *sentiment* qu'un corps a de lui-même, c'est-à-dire dans cette chose qui semble le plus essentiellement inviolable: dans une conscience!... Car c'est ça, oui, c'est bien: c'est s'installer dans une conscience...
+*Dans un autre être...* D'abord, un *autre*; un être *qui n'est pas moi...* Me mouvoir librement dans un être qui n'est pas moi!... Quelle chose extraordinaire!... Et puis, dans un autre *être*, c'est-à-dire, non pas dans un corps (que serait-ce que ça mais dans le *sentiment* qu'un corps a de lui-même, c'est-à-dire dans cette chose qui semble le plus essentiellement inviolable: dans une conscience!... Car c'est ça, oui, c'est bien: ça c'est s'installer dans une conscience...
 
 Il se fit à cette idée.
 
@@ -127,7 +128,7 @@ Si la joie de posséder tient à l'idée que l'on s'installe dans une conscience
 
 remerciait d'échelonner, à partir du retrait de leur première épingle, comme une série de *plans de pudeur* à perte de vue... L'un de ces plans tombe-t-il qu'on croyait le dernier? Il en surgit un autre... A l'amant qui la soutient croit qu'il vient d'avoir toutes ses intimités, voilà qu'elle interdit l'entrée de son cabinet de toilette... Et l'amour se ravive à l'idée que derrière cette porte elle recommence de se garder à elle-même... Non, jamais l'on ne dira assez tout ce qu'elles font pour nous.)
 
-Et la joie de posséder doit s'aviver encore quand le milieu où l'on possède un être, étant le milieu même où cet être vit sent, fait comme un *prolongement* à la conscience où l'on s'installe... Et il considéra que l'on n'avait pleinement une femme que chez elle, que dans sa chambre, que dans son lit... Et n'arrivait qu'aux maris!...
+Et la joie de posséder doit s'aviver encore quand le milieu où l'on possède un être, étant le milieu même où cet être vit sent, fait comme un *prolongement* à la conscience où l'on s'installe... Et il considéra que l'on n'avait pleinement une femme que chez elle, que dans sa chambre, que dans son lit... Et ça n'arrivait qu'aux maris!...
 
 (Puis il songea que son regret de n'avoir point ces choses tenait peut-être à ce qu'il savait quel caractère sacré une femme confère
 
@@ -154,10 +155,11 @@ Et ce n'est pas seulement l'idée qu'on s'installe dans une conscience, c'est l'
 (Cela encore lui parut une joie réservée au mâle, refusée à la femme: lui seul *se sert* d'un être; lui seul contente une joie objectivement ignoble; lui seul la contente dans un corps dit précieux...
 
 Toutefois il lui semblait que certaines femmes (point jeunes) s'étaient *servies* de lui... Cette idée d'avoir été méprisé l'attachait au
+qui
 
 souvenir de ces femmes par les liens les plus bas, c'est-à-dire les plus profonds.)
 
-Et la possession de la femme, ainsi décomposée, lui semblait la forme entière de la domination. La seule forme. Auprès d'elle toutes les autres faisaient rire!... Qu'est-ce que c'est que de tenir un esclave sous son fouet, un vaincu sous son genou, un soldat sous sa botte..., qu'est-ce que c'est que tout auprès de clouer sur un lit un être tremblant nu, d'enserrer ses mouvements, de lui imposer son haleine, de s'installer en lui, de s'y mouvoir, de le souiller par la rieuse expansion de sa joie la plus basse? La femme qui hors de sa volonté, hors seulement de son désir, — par devoir, — a subi un tel sort a connu la dernière des hontes. La femme qui a se laver d'un homme qu'elle n'aime pas est proprement une loque humaine. Entre elle une âme libre, plus rien de commun.
+Et la possession de la femme, ainsi décomposée, lui semblait la forme entière de la domination. La seule forme. Auprès d'elle toutes les autres faisaient rire!... Qu'est-ce que c'est que de tenir un esclave sous son fouet, un vaincu sous son genou, un soldat sous sa botte..., qu'est-ce que c'est que tout ça auprès de clouer sur un lit un être tremblant nu, d'enserrer ses mouvements, de lui imposer son haleine, de s'installer en lui, de s'y mouvoir, de le souiller par la rieuse expansion de sa joie la plus basse? La femme qui hors de sa volonté, hors seulement de son désir, — par devoir, — a subi un tel sort a connu la dernière des hontes. La femme qui a dû se laver d'un homme qu'elle n'aime pas est proprement une loque humaine. Entre elle une âme libre, plus rien de commun.
 
 Puis il pensait que c'était le sort d'à peu près toutes les femmes... Il entendait
 
@@ -183,7 +185,7 @@ immédiatement dans l'exécution d'un acte compliqué inofficiellement enseigné
 
 Et encore cette idée que — toujours cause de vous* — une grande personne devient une enfant; que celle qui, ce matin encore, était une « dame qui « dirigeait » un intérieur enseignait des enfants, est maintenant elle-même une enfant, qui court après une joie de son corps aussi rageusement qu'une petite fille après un gâteau...
 
-Il en était de ses réflexions quand madame Camignani s'éveilla.
+Il en était là de ses réflexions quand madame Camignani s'éveilla.
 — Tu ne dormais pas, dit-elle. Tu pensais à moi?
 Il l'en assura. Puis, naïvement, lui conta ses idées.
 Elle l'écouta d'abord avec l'indulgence un peu malicieuse qu'elle eût eue pour un enfant compliqué... Bientôt, parmi les idées de son ami, elle en distingua deux plus nettement que les autres: la douceur de ses yeux l'agrément de sa bouche. Elle se rapprocha
@@ -192,6 +194,8 @@ pour mieux comprendre..., doucement il sentit son intelligence de l'amour se fon
 
 Mais, maintenant, dans la possession, il s'appliquait à prendre une pleine conscience des idées qu'il savait y être. Et cette conscience doublait sa joie en la conduisant... Le lendemain, dans le bois, comme la jeune femme adorait leur nuit, il songeait que la maîtrise en amour est la même qu'en art: discipliner son émotion sans la perdre.
 
+III
+
 Paul Rodrigues entra de bon matin chez Eleuthère. Il avait à lui dire des choses graves:
 
 — J'ai pensé toute la nuit, dit-il, à ce que vous me disiez l'autre jour: qu'il nous faut entretenir la très haute opinion que les femmes ont d'elles-mêmes, parce que cela décuple la joie qu'on sent à leur défaite... Eh bien, je viens vous dire que je trouve odieux. L'orgueil du mâle ne m'indigne pas moins que l'autre. Je hais toutes les glorioles que cause à l'un des sexes la basse posture où il met l'autre...
@@ -199,30 +203,45 @@ Eleuthère connaissait ces crises d'éternité,
 
 cette manie sémitique d'abolir la joie de vaincre.
 — Et vous rêvez, dit-il, d'un amour sans orgueil.
-— Où personne ne « triomphe ».
-— Où aucun « moi » ne s'impose.
-— Où au contraire la frontière des consciences tendrait plutôt à s'effacer.
+— Où personne ne « triomphe
+— Justement. ».
+—
+Où aucun « moi » ne s'impose.
+— Parfaitement. —
+Où au contraire la frontière des consciences tendrait plutôt à s'effacer.
 — C'est cela.
 — En somme, vous rêvez d'un amour sans individus.
-— Je rêve d'un amour où il n'y aurait que de l'amour.
+Rodrigues se méfiait : —
+Je rêve d'un amour où il n'y aurait que de l'amour.
 — C'est bien ce que je voulais dire... Car on le connaît cet amour-là. C'est celui de Tristan. Il mène directement à la mort.
 — Pardon. A l'Éternité.
 — Au regard des individus, c'est exactement la même chose.
-— Ah! est-ce que par hasard vous délaissez l'Éternité!
-— Je délaisse tout ce qui n'est pas à sa place.
+— Ah! ça est-ce que par hasard vous délaissez l'Éternité!
+laissez l'Éternité ! —
+Je délaisse tout ce qui n'est pas à sa place.
 
-Et l'Éternité n'est pas à sa place dans les affaires humaines. Et vous le savez comme nous; vous le dites; c'est bien la plus cynique des contradictions que votre perpétuelle prétention de nous induire en Éternité. Car vous êtes tous les mêmes. Vous commencez par vous retirer sur la montagne, vous n'avez pas assez de formules pour nous faire savoir qu'entre vous les nôtres il n'y a rien de commun; que votre Infini, votre Éternel, votre « amour divin » sont des produits d'essence extra-humaine; qu'aucun pont ne saurait conduire de l'humain le plus haut vers ces divinités: « entre le fini l'infini il y a une différence, non pas de degré, mais d'essence (1) « avec des arrêts si nombreux soient-ils on ne fera jamais de mouvement (2) « l'amour divin diffère de l'amour humain comme la constellation du Chien diffère de l'animal qui porte ce nom (3) &c., &c... Puis, un jour, vous vous ennuyez sur la montagne; l'Éternité ne vous suffit plus; vous voulez, comme les autres, exister, qu'on vous sente...
+Et l'Éternité n'est pas à sa place dans les affaires humaines. Et vous le savez comme nous; vous le dites; c'est bien la plus cynique des contradictions que votre perpétuelle prétention de nous induire en Éternité. Car vous êtes tous les mêmes. Vous commencez par vous retirer sur la montagne, là vous n'avez pas assez de formules pour nous faire savoir qu'entre vous les nôtres il n'y a rien de commun; que votre Infini, votre Éternel, votre « amour divin » sont des produits d'essence extra-humaine; qu'aucun pont ne saurait conduire de l'humain le plus haut vers ces divinités: « entre le fini l'infini il y a une différence, non pas de degré, mais d'essence (1) « avec des arrêts si nombreux soient-ils on ne fera jamais de mouvement (2) « l'amour divin diffère de l'amour humain comme la constellation du Chien diffère de l'animal qui porte ce nom (3) &c., &c... Puis, un jour, vous vous ennuyez sur la montagne; l'Éternité ne vous suffit plus; vous voulez, comme les autres, exister, qu'on vous sente...
+
+Bergson.
 
 Et vous descendez chez les hommes, y imposer vos dieux. Et alors on apprend cette chose étrange, c'est qu'on ne pouvait passer de notre terre à votre ciel, mais qu'on peut passer de votre ciel à notre terre; c'est qu'on ne pouvait passer de l'arrêt au mouvement, mais qu'on peut passer du mouvement à l'arrêt; en un mot on apprend cette chose étrange, c'est qu'il n'y avait pas de pont entre A mais qu'il y en a un entre A!...
 — Pardon, dit Rodrigues, c'est les infinitistes de salon qui disent ça, ceux qui font des cours d'Infini aux belles dames. (4) Allez donc faire un cours en restant dans l'Éternité!... Mais citez-moi donc un penseur solitaire...
 — Mais tous!... L'un (5) veut que l'Idée des choses contienne déjà les choses: elles « participent » de leur Idée! L'autre, qui croit le réfuter, (6) veut voir la chose « actuelle » dans
 
-(4) Allusion probable, d'une déplorable irrévérence, à une certaine Philosophie du jour fort goûtée en effet par les penseurs mondains, où il est dit par exemple: « Comme si le mystère ne tenait pas à ce que l'on prétend « aller des arrêts au mouvement par voie de composition, « ce qui est impossible, alors qu'il est si aisé de passer, « par simple dégradation, du mouvement au ralentisse- « ment à l'immobilité. »
+(4) Allusion probable, d'une déplorable irrévérence, à une certaine Philosophie du jour fort goûtée en effet par les penseurs mondains, où il est dit par exemple: « Comme si le mystère ne tenait pas à ce que l'on prétend « aller des arrêts au mouvement par voie de composition, « ce qui est impossible, alors qu'il est si aisé de passer, « par simple dégradation, du mouvement au ralentisse- « ment à l'immobilité.
+Platon.
+Aristote. »
 
-la chose « en puissance Ceux-ci (7) se tuent à chercher comment le Genre pourrait bien, tout en restant un lieu d'indiscernables, devenir cette chose-là, que je tiens, que je suis! Ceux-là (8) s'épuisent depuis deux mille ans à définir un Dieu tel que, sans qu'il cessât d'être éternel — c'est-à-dire qui ne choit pas sa chute fît cependant partie de sa définition! Celui-ci (9), qu'on disait mort au monde sensible dont l'Infini semblait honnête, ne vaut pas mieux que les autres: le Fini le tourmente, de son Infini il « déduit » la Passion! Cet autre (10) invente un Infini qui « s'achoppe » à ce qui n'est pas lui pour devenir les choses. Cet autre (11), un Infini qui « se revêt de matière qui « pénètre » le monde. Cet autre (12), un Infini qui « se sépare de soi » pour devenir la Nature!... Pas un n'accepte loyalement la solitude de l'Infini... Pardon. Les Éléates!... Ceux-là étaient fiers... Car date de Socrate cette prostitution du divin à l'humain. C'est lui qui porte le double poids
+la chose « en puissance Ceux-ci (7) se tuent à chercher comment le Genre pourrait bien, tout en restant un lieu d'indiscernables, devenir cette chose-là, que je tiens, que je suis! Ceux-là (8) s'épuisent depuis deux mille ans à définir un Dieu tel que, sans qu'il cessât d'être éternel — c'est-à-dire qui ne choit pas sa chute fît cependant partie de sa définition! Celui-ci (9), qu'on disait mort au monde sensible dont l'Infini semblait honnête, ne vaut pas mieux que les autres: le Fini le tourmente, de son Infini il « déduit » la Passion! Cet autre (10) invente un Infini qui « s'achoppe » à ce qui n'est pas lui pour devenir les choses. Cet autre (11), un Infini qui « se revêt de matière qui « pénètre » le monde. Cet autre (12), un Infini qui « se sépare de soi » pour devenir la Nature!... Pas un n'accepte loyalement la solitude de l'Infini... Pardon. Les Éléates!... Ceux-là étaient fiers... Car ça date de Socrate cette prostitution du divin à l'humain. C'est lui qui porte le double poids
+
+L'École.
+Les Chrétiens.
+Probablement Fichte.
+Schelling.
+Hegel.
 
 d'avoir souillé la métaphysique au service des choses humaines obscurci les choses humaines à la clarté métaphysique. (13)
-— En somme, c'est très simple: ce que vous reprochez à ces hommes, c'est qu'ils n'ont soutenir la pose parfaitement inhumaine qu'en effet ils avaient promise; c'est que, dans l'ivresse même du Concept, ils n'ont oublier l'humble monde de l'Amour, que leur cœur s'émeut toujours du sort des malheureux qui sentent qui agissent; ce que vous leur reprochez, au fond c'est leur grandeur...
+— En somme, c'est très simple: ce que vous reprochez à ces hommes, c'est qu'ils n'ont pu soutenir la pose parfaitement inhumaine qu'en effet ils avaient promise; c'est que, dans l'ivresse même du Concept, ils n'ont pu oublier l'humble monde de l'Amour, que leur cœur s'émeut toujours du sort des malheureux qui sentent qui agissent; ce que vous leur reprochez, au fond c'est leur grandeur...
 — C'est peut-être leur grandeur, mais c'est sûrement notre malheur... Car avec eux s'installent au gouvernement des choses terrestres avec quel prestige des valeurs qui, de leur propre aveu, ont été faites hors de l'humanité; en rupture d'elles; bien mieux, sont proprement des fruits d'anesthésie humaine... Naturellement, toute la fonction humaine en devient empêchée... Et les hommes consternés s'entre-regardent se disent: « Quel est donc aux sources de vie ce poison qui depuis
 
 (13) On sait que cette intention de faire servir la Métaphysique à la solution de problèmes pratiques fait le fond de l'œuvre de M. Bergson. A cette œuvre Eleuthère proposait comme sous-titre: *Cours de Métaphysique appliquée.*
@@ -239,14 +258,17 @@ Après les propos dits d'usage, avec tous les ménagements qu'on doit à la pré
 
 d'une femme, le comte fit tourner l'entretien à un jeu de la pensée. Il trouvait Eleuthère souverain pour les embarras d'esprit. Il lui exposait, cette fois, son embarras devant le projet d'impôt sur le revenu, c'est-à-dire l'impossibilité où il était, malgré le désir qu'il en avait, de n'y point voir une atteinte à la liberté.
 — Sans doute, dit Eleuthère, parce qu'il vous force à une déclaration de votre fortune.
-— Mais avez-vous songé quelle liberté vraiment est ici menacée?... Pour moi, je ne vois que deux sortes de gens qu'une telle déclaration puisse vraiment gêner: ceux qui veulent paraître plus riches qu'ils ne sont (pour éblouir), ceux qui veulent le paraître moins (pour ne pas faire ce qu'ils doivent)... Ceux qui consentent à paraître ce qu'ils sont, qu'est-ce que peut leur faire qu'on sache leur situation!... En somme, la liberté ici atteinte, c'est la liberté de mentir... Or, cette liberté-là, qu'on la réclame au nom de l'intérêt (il paraît que le commerce ne peut pas s'en passer), rien de mieux; qu'on la réclame même au nom d'un certain bluff nécessaire aux fonctions mondaines, mieux encore; mais qu'on la réclame au nom de la « morale c'est plutôt drôle.
+— Eh oui ! —
+Mais avez-vous songé quelle liberté vraiment est ici menacée?... Pour moi, je ne vois que deux sortes de gens qu'une telle déclaration puisse vraiment gêner: ceux qui veulent paraître plus riches qu'ils ne sont (pour éblouir), ceux qui veulent le paraître moins (pour ne pas faire ce qu'ils doivent)... Ceux qui consentent à paraître ce qu'ils sont, qu'est-ce que ça peut leur faire qu'on sache leur situation!... En somme, la liberté ici atteinte, c'est la liberté de mentir... Or, cette liberté-là, qu'on la réclame au nom de l'intérêt (il paraît que le commerce ne peut pas s'en passer), rien de mieux; qu'on la réclame même au nom d'un certain bluff nécessaire aux fonctions mondaines, mieux encore; mais qu'on la réclame au nom de la « morale c'est plutôt drôle.
 
 (Cependant la présidente relevait ses jupes à mi-jambe. Elle ne pouvait supporter qu'un homme ne s'occupât point d'elle. Et Eleuthère avait horreur des blondes petites.)
 
 — Il y a du vrai, dit le comte... Pourtant chez ceux-là mêmes qui, vivant loin des hommes, ne sauraient apprécier la liberté de mentir, il y a une liberté atteinte: c'est la liberté de garder pour soi ses affaires.
-— Nous y voilà. Car c'est au fond, pour les vôtres, la vraie question. Ce n'est pas une question d'argent. Vous consentiriez à payer trois fois plus, si on ne s'introduisait pas chez vous (1)... Ce que vous n'admettez pas, c'est qu' « on se mêle de vos affaires »... Eh bien, cela, laissez-moi vous le dire, c'est une preuve de plus de cette chose qu'on savait déjà, qui est que votre éducation sociale est toute entière à faire... Car enfin, qu'est-ce que la vie sociale, si l'un de ses traits essentiels — celui
+— Nous y voilà. Car c'est là au fond, pour les vôtres, la vraie question. Ce n'est pas une question d'argent. Vous consentiriez à payer trois fois plus, si on ne s'introduisait pas chez vous (1)... Ce que vous n'admettez pas, c'est qu' « on se mêle de vos affaires »... Eh bien, cela, laissez-moi vous le dire, c'est une preuve de plus de cette chose qu'on savait déjà, qui est que votre éducation sociale est toute entière à faire... Car enfin, qu'est-ce que la vie sociale, si l'un de ses traits essentiels — celui
 
-qui l'oppose le plus nettement à la vie sauvage — n'est pas qu'on s'y mêle constamment de nos affaires? Et qu'est-ce que le sentiment social, si ce n'est l'acceptation indolore — presque réflexe — de cette continuelle intrusion?... Tenez, c'est ce que les Juifs ont à un haut degré... vous, vous en êtes toujours, au fond, à l'idéal du château-fort, où l'on naissait, où l'on se mariait, où l'on mourait, où l'on jugeait, où l'on héritait..., sans qu'en effet personne s'en mêlât; vous vous insurgez aujourd'hui contre une déclaration de votre fortune, comme vous le faites contre une déclaration d'association, comme vous le faites contre une feuille de recensement, comme vos aïeux ont le faire contre la déclaration de la naissance de leur fils, du mariage de leur fille, de la mort de leur père... Car ils ont en faire une vie, vos aïeux, quand on leur demanda ces choses qui vous semblent maintenant toutes naturelles!... C'est ce qui fait penser que vous vous ferez aussi à celle-là... Mais, croyez-moi, hâtez-vous de vous faire une raison: car la vie sociale deviendra de plus en plus intense, on se mêlera de plus en plus de vos affaires...
+Eleuthère prête aux hommes beaucoup d'idéalisme.
+
+qui l'oppose le plus nettement à la vie sauvage — n'est pas qu'on s'y mêle constamment de nos affaires? Et qu'est-ce que le sentiment social, si ce n'est l'acceptation indolore — presque réflexe — de cette continuelle intrusion?... Tenez, c'est ce que les Juifs ont à un haut degré... Or vous, vous en êtes toujours, au fond, à l'idéal du château-fort, où l'on naissait, où l'on se mariait, où l'on mourait, où l'on jugeait, où l'on héritait..., sans qu'en effet personne s'en mêlât; vous vous insurgez aujourd'hui contre une déclaration de votre fortune, comme vous le faites contre une déclaration d'association, comme vous le faites contre une feuille de recensement, comme vos aïeux ont dû le faire contre la déclaration de la naissance de leur fils, du mariage de leur fille, de la mort de leur père... Car ils ont dû en faire une vie, vos aïeux, quand on leur demanda ces choses qui vous semblent maintenant toutes naturelles!... C'est ce qui fait penser que vous vous ferez aussi à celle-là... Mais, croyez-moi, hâtez-vous de vous faire une raison: car la vie sociale deviendra de plus en plus intense, on se mêlera de plus en plus de vos affaires...
 
 — Alors, intervint la présidente, il y a maldonne... Car enfin, la République avait promis la liberté.
 — Sa grosse faute, dit Eleuthère, ç'a été de ne point dire *quelle* liberté... Et, de vrai, ceux qui ont fait la République étaient bien incapables de tant de distinction... Depuis, ses ennemis n'ont pas cessé d'exploiter cette faute. Et c'est de bonne guerre. Mais, si on laisse la guerre, tout le monde reconnaît vite quelle liberté la République pouvait donner et quelle on n'en devait pas attendre... Il y a une liberté qui consiste à poser sa volonté contre l'ensemble dont on fait partie, ou du moins en dehors de lui, proprement à faire « ce qu'on veut cette liberté-là, il est clair que la République ne la donnerait pas, qu'elle la donnerait même moins que les régimes précédents... Et puis il y en a une autre qui consiste à fondre doucement sa volonté individuelle dans celle de l'ensemble... Il est vrai que cette liberté-là, on ne la donne pas, on la suggère, on l'éduque. Car elle n'est pas un droit, elle est un sentiment...
@@ -266,7 +288,9 @@ Les rues étaient pavoisées de drapeaux tricolores... Les deux promeneurs arriv
 
 — Donc, dit le comte, cette fête du 14 juillet, c'est par quoi l'humanité démocratique « s'enivre de sa propre image ». l'humanité, elle, ne voit que son instant; elle ne compare pas. Mais nous, ne pourrons-nous pas — évoquant l'homme des divers âges célébrant sa propre attitude — comparer les divers tons dont il le fit? Et n'y a-t-il pas lieu de sourire si l'on voit avec quel fracas la présente humanité célèbre une attitude dont le trait principal est que, sous un ciel gris, mille formes quelconques grouillent de cabarets en cabarets, si l'on songe d'ailleurs avec quelle discrétion une humanité ensevelie, dont les fêtes s'appelaient les Panathénées, célébrait une attitude qui consistait en ce que, sous le ciel de l'Attique, la procession des êtres qui posèrent pour Phidias montait à l'Acropole en franchissant les Propylées?
 
-— Pour beaucoup d'hommes, en effet, il y aurait lieu de sourire. Il est en effet des hommes qui ne sauraient déclarer beau que ce qui ressemble à un « phénomène c'est-à-dire ce qui, se détachant sur un fond monotone indéterminé — l'espace, le temps, le silence — y produit l'effet d'une rupture d'équilibre d'un contour délimité. Ces hommes-là préfèrent Hugo à Lamartine, le pittoresque à l'homogène, la surprise à la félicité. Pour ceux-là, naturellement, cette seule société peut être déclarée belle dans
+Alors Eleuthère : —
+
+Pour beaucoup d'hommes, en effet, il y aurait lieu de sourire. Il est en effet des hommes qui ne sauraient déclarer beau que ce qui ressemble à un « phénomène c'est-à-dire ce qui, se détachant sur un fond monotone indéterminé — l'espace, le temps, le silence — y produit l'effet d'une rupture d'équilibre d'un contour délimité. Ces hommes-là préfèrent Hugo à Lamartine, le pittoresque à l'homogène, la surprise à la félicité. Pour ceux-là, naturellement, cette seule société peut être déclarée belle dans
 
 laquelle un groupe, par son élévation au-dessus d'une immensité de misère, apparaît comme une éclatante saillie, tandis qu'elle manque à toutes les conditions du beau cette actuelle société dont le propre est précisément de naître d'heure en heure à plus d'in-différence.
 
@@ -282,11 +306,17 @@ cessant de concentrer sa conscience en quelques points isolés pour la distribue
 
 De ces deux éternelles esthétiques la première, en somme, accuse le sens exclusif du fini, elle prend l'homme pour mesure de toutes choses, elle réifie les concepts. Bien qu'elle soit l'esthétique d'un Nietzsche d'un Renan, elle relève, au fond, du mode de sentir propre aux hommes des cavernes... La seconde sait infinitiser, elle sait s'abstraire de l'Homme, elle sait vibrer à des idées qui restent des idées sans devenir des images. Que dans le développement du sentir elle soit le terme ultime, c'est ce dont tous conviendront: tous conviendront qu'un simple qu'on enseigne à sentir s'émouvra aux images d'un Praxitèle ou d'un Vinci bien avant qu'il s'émeuve aux idées d'infini ou de continuité... Sentir la plus grande beauté de la démocratie semble bien l'esthétique des seuls aristocrates: ô fidèles du « miracle grec avec non moins
 
-de droits que les plus fins des vôtres, j'ai, dès mes premiers pas dans ces bois populaires, j'ai été, moi aussi, écœuré par les paniers de viande froide par l'éternelle Valse Bleue; dans une détresse non moins juste que la vôtre, j'ai, moi aussi, tendu les bras vers la caresse des mondes injustes; mais je me serais trouvé un peu simple si, impuissant à m'évader de mes sens, je n'avais juger ce mouvement au-delà de ses rapports avec mon agrément; je me trouverais un assez pauvre cœur si, percevant alors le sens de ce mouvement qui est un soulèvement vers un peu plus de bonheur, je n'y trouvais de la beauté ne sentais soudain toutes les survies de mon éducation académique sombrer dans l'émotion de la sympathie sociale.
+de droits que les plus fins des vôtres, j'ai, dès mes premiers pas dans ces bois populaires, j'ai été, moi aussi, écœuré par les paniers de viande froide par l'éternelle Valse Bleue; dans une détresse non moins juste que la vôtre, j'ai, moi aussi, tendu les bras vers la caresse des mondes injustes; mais je me serais trouvé un peu simple si, impuissant à m'évader de mes sens, je n'avais su juger ce mouvement au-delà de ses rapports avec mon agrément; je me trouverais un assez pauvre cœur si, percevant alors le sens de ce mouvement qui est un soulèvement vers un peu plus de bonheur, je n'y trouvais de la beauté ne sentais soudain toutes les survies de mon éducation académique sombrer dans l'émotion de la sympathie sociale.
 
-LA présidente n'oubliait pas Eleuthère. Sa persistance à ne point voir les jambes qu'on lui montrait sa désinvolture à souffler sur les jugements qu'elle daignait porter le recommandaient assez à son attention. De plus, elle flairait une manière de penser tout autre que celles qu'elle accoutumait dont elle pourrait bien tirer parti... Quinze jours après leur rencontre, elle lui écrivit:
+O petit d'homme, tu es de
+jungle.
 
-*J'ai pioché le « panthéisme J'ai Plotin Spinoza! Mais je ne comprends pas tout... S'il vous plaisait un jour, vers cinq heures, de venir m'en éclairer, je vous en serais reconnaissante.*
+LA présidente n'oubliait pas Eleuthère. Sa persistance à ne point voir les jambes qu'on lui montrait sa désinvolture à souffler sur les jugements qu'elle daignait porter le recommandaient assez à son attention. De plus, elle flairait là une manière de penser tout autre que celles qu'elle accoutumait dont elle pourrait bien tirer parti... Quinze jours après leur rencontre, elle lui écrivit:
+
+Cher Monsieur,
+
+*J'ai pioché le « panthéisme J'ai lu Plotin Spinoza! Mais je ne comprends pas tout... S'il vous plaisait un jour, vers cinq heures, de venir m'en éclairer, je vous en serais reconnaissante.*
+Veuillez,
 
 En même temps elle lui envoyait ses deux derniers volumes: car, certainement, l'autre jour, il ne savait pas au juste à qui il parlait.
 
@@ -307,6 +337,9 @@ Vainement. Elle résolut alors de le croire insensible aux femmes. Puis de ne pl
 Au fond, elle sentait l'homme habitué aux faveurs dites précieuses pour qui le dévoilement d'une femme comme elle ne serait point une étonnante nouvelle. (De tels antécédents chez un philosophe! c'était déloyal.) — Elle sentait aussi qu'une longue tranquille possession de femmes avait ruiné en lui toute croyance en leur « mystère ». Elle lui en vouait de la haine de la considération. — Enfin elle sentait l'homme qui se laisse aimer ne se met pas en frais de conquête. Elle en avait pour lui de la colère (plus encore pour celles qui l'avaient gâté), du mépris cause du rôle passif qu'il prenait dans l'amour, surtout du renoncement qu'il consentait d'avance aux femmes dites difficiles), une certaine confiance, comme pour une âme qui vous ressemble.
 
 D'ailleurs il ne cessait de la déconcerter. Voilà qu'avec lui l'encensement ne « prenait » pas: cet homme-là avait toujours l'air de ne compter que sur lui pour bien s'évaluer... Et
+
+Eleuthère.
+Vire :
 
 puis, il ne semblait pas autrement flatté d'être reçu chez elle... Il n'y venait que convié, alors que maintenant il y avait ses entrées... Vraiment, entre elle lui, on eût dit que c'est lui qui maintenait les distances!
 
@@ -341,7 +374,7 @@ Un trait commun à tout ce monde, c'était une extraordinaire facilité de parol
 
 trop peu. — Bientôt il constata ce qu'il avait déjà constaté dans leurs écrits: qu'avec eux les mots les plus forts devenaient faibles.
 
-Ces gens-là, pensait-il encore, ont beaucoup trop de mots pour le nombre de leurs idées. (Cela encore n'était pas le cas de La Bruyère.) De vient que leur pensée danse dans leur style comme dans un vêtement trop large. De vient aussi que le développement de leur esprit s'arrête si tôt: comme ils savent donner à une même idée toujours d'autres formes, ils sont sujets à prendre ces autres formes d'une même idée pour d'autres idées.
+Ces gens-là, pensait-il encore, ont beaucoup trop de mots pour le nombre de leurs idées. (Cela encore n'était pas le cas de La Bruyère.) De là vient que leur pensée danse dans leur style comme dans un vêtement trop large. De là vient aussi que le développement de leur esprit s'arrête si tôt: comme ils savent donner à une même idée toujours d'autres formes, ils sont sujets à prendre ces autres formes d'une même idée pour d'autres idées.
 
 Ce que le monde appelle un homme intelligent, c'est un homme qui a beaucoup de formes de rechange pour peu d'idées.
 
@@ -349,7 +382,7 @@ Une chose encore le frappait, c'est que ces gens, si clairement condamnés aux l
 
 « direct — ce que l'Intelligence n'a pas encore « figé — de n'aimer que « la Vie » comme disaient leurs femmes en vous regardant dans les yeux avec des yeux de bacchantes appliquées. Beaucoup affectaient de dire des choses exemptes de toute pensée, des choses « comme tout le monde ». La voisine d'Eleuthère lui avait déjà signifié qu'une soirée au Cirque vaut toutes les méditations.
 
-Eleuthère notait encore qu'ils louaient assez peu leurs talents réciproques; que cette abstention paraissait même convenue entre eux. Était-ce bon goût?... N'était-ce pas plutôt le sentiment qu'ils étaient du monde où l'on crée non pas où l'on admire, qu'il y avait un autre monde pour cette besogne-là, dans les salons bourgeois, dans les halls des grands hôtels? N'était-ce pas aussi le sentiment que leur « génie entre eux, ne prenait pas? Loin du public, deux écrivains ne sauraient se regarder que comme deux augures.
+Eleuthère notait encore qu'ils louaient assez peu leurs talents réciproques; que cette abstention paraissait même convenue entre eux. Était-ce bon goût?... N'était-ce pas plutôt le sentiment qu'ils étaient du monde où l'on crée non pas où l'on admire, qu'il y avait un autre monde pour cette besogne-là, dans les salons bourgeois, dans les halls des grands hôtels? N'était-ce pas aussi le sentiment que leur « génie entre eux, ça ne prenait pas? Loin du public, deux écrivains ne sauraient se regarder que comme deux augures.
 
 D'ailleurs ils louaient peu. Gens d'affaires littéraires, il semblait que le Beau ne les regardât point... De temps en temps, toutefois, ils
 
@@ -358,7 +391,11 @@ se donnaient les airs d'une grande puissance admirative créaient un grand homme
 La conversation dévia vers la politique. Marcel Leleude méprisa lentement des ouvriers qui avaient dans la journée fait une manifestation antipatriotique... Il parlait à distance, tolérant tout au plus les approbations. Visiblement il agissait par influence non par sympathie.
 Eleuthère sentit qu'une partie de l'assistance ne demandait qu'à protester.
 — En somme, avança-t-il, ces gens-là sont comme tant d'autres: ils sont de leur classe avant d'être de leur patrie.
-Des regards interrogèrent. Des sourcils se froncèrent... Eleuthère se sentit « en représentation obligé à vaincre... Trouverait-il ses mots, lui?
+Des regards interrogèrent. Des sourcils se froncèrent... Eleuthère se sentit « en représentation obligé à vaincre... Trouverait-il
+
+à Dee
+
+ses mots, lui?
 — L'empereur allemand, dit-il assez ému, est empereur avant d'être allemand. Son peuple s'en plaint assez... Les rois, par-dessus les frontières, sont l'un pour l'autre des rois avant d'être des étrangers... Ils se
 
 marient entre eux par-dessus les haines séculaires de leurs patries, un roi de France à une fille d'Autriche, un roi d'Espagne à une fille d'Angleterre... Un roi vainqueur d'un roi songe bien moins à proclamer la victoire de son peuple qu'à sauvegarder la dignité de sa classe. Il dit au roi battu: « Mon cousin, vous êtes mon hôte... » (3)
@@ -367,14 +404,14 @@ Les « droitiers » ripostèrent que si, en effet, le sentiment de la classe ét
 (3) Il est tout à fait invraisemblable que des gens notoires aient laissé sans l'interrompre un inconnu prononcer une phrase si longue.
 
 que celui de la patrie, l'élévation morale consistait justement à faire taire un sentiment immédiat en faveur d'un autre plus complexe. Sur quoi on leur répondit que le manquement à cette « élévation » n'était pas le monopole de la classe ouvrière, non sans leur faire sentir quelle capitulation c'était pour eux de glorifier les sentiments complexes — c'est-à-dire intellectualisés — surtout d'y ranger le sentiment de patrie.
-Ils s'écrièrent alors qu'on les trahissait; qu'on savait très bien que, pour eux, « sentiment complexe » voulait dire sentiment d'un moi plus malaisé à percevoir, plus entortillé dans les racines de l'être, plus fondamental, plus « inconscient »... quoi on eût leur répondre que le sentiment d'un moi plus fondamental n'a rien à voir avec l'élévation morale, mais tout au plus avec une meilleure connaissance de soi-même). Et ils récitaient: la classe vous définit dans le Conscient, la Patrie dans l'Inconscient, &c... A quoi Eleuthère répondit que, d'abord, l'Inconscient de la classe, existait aussi: qu'il existait aussi un monde de sentiments inconscients dus à la *classe* de nos ascendants, par-delà leur *patrie
+Ils s'écrièrent alors qu'on les trahissait; qu'on savait très bien que, pour eux, « sentiment complexe » voulait dire sentiment d'un moi plus malaisé à percevoir, plus entortillé dans les racines de l'être, plus fondamental, plus « inconscient »... quoi on eût pu leur répondre que le sentiment d'un moi plus fondamental n'a rien à voir avec l'élévation morale, mais tout au plus avec une meilleure connaissance de soi-même). Et ils récitaient: la classe vous définit dans le Conscient, la Patrie dans l'Inconscient, &c... A quoi Eleuthère répondit que, d'abord, l'Inconscient de la classe, existait aussi: qu'il existait aussi un monde de sentiments inconscients dus à la *classe* de nos ascendants, par-delà leur *patrie
 
-qu'ensuite il fallait pourtant s'entendre une bonne fois sur l'importance de l'Inconscient: que, s'il était assez admissible qu'en temps de crise ce fût lui qui, refluant à la surface de l'être, nous fît agir, il fallait pourtant reconnaître qu'en temps normal plat c'est platement le Conscient qui détermine nos actes (on essaya de l'embrouiller en confondant le *conscient* avec le *vouloir libre* en l'accusant de prétendre que l'Homme fait ce qu'il veut, mais il ne se laissa pas faire); en sorte, continua-t-il, que, si l'on admet qu'il n'y a guère dans la vie d'un homme que deux ou trois crises tout au plus autant par siècle dans la vie d'un peuple, il faut bien admettre qu'en fin de compte c'est le Conscient qui mène les hommes... Seulement, on ne fera jamais admettre à des têtes romantiques... (4)
+qu'ensuite il fallait pourtant s'entendre une bonne fois sur l'importance de l'Inconscient: que, s'il était assez admissible qu'en temps de crise ce fût lui qui, refluant à la surface de l'être, nous fît agir, il fallait pourtant reconnaître qu'en temps normal plat c'est platement le Conscient qui détermine nos actes (on essaya de l'embrouiller en confondant le *conscient* avec le *vouloir libre* en l'accusant de prétendre que l'Homme fait ce qu'il veut, mais il ne se laissa pas faire); en sorte, continua-t-il, que, si l'on admet qu'il n'y a guère dans la vie d'un homme que deux ou trois crises tout au plus autant par siècle dans la vie d'un peuple, il faut bien admettre qu'en fin de compte c'est le Conscient qui mène les hommes... Seulement, on ne fera jamais admettre ça à des têtes romantiques... (4)
 
 La droite sentit la nécessité d'une revanche.
 (4) Une autre version veut que, dès ses premiers mots, Eleuthère ait été arrêté par Leleude qui lui aurait dit qu'avec un tel nom il ne pouvait pas parler de la patrie. Sur quoi Eleuthère eût dit à l'assemblée: « Ce penseur a une singulière méthode... En quoi n'avoir point de patrie empêcherait-il d'avoir des *idées* sur la patrie?... C'est comme si je l'empêchais, lui, à cause de sa figure, de parler de la beauté. » — Cette version est inadmissible: tant de cruauté n'entre pas au cœur des philosophes.
 
-Elle mit la conversation sur la récente disgrâce du général de L*** frappé pour communication à la presse. Lenfant soutint que le général était fautif mais qu'on n'eût pas le frapper, parce que les généraux étaient pour les soldats la tête de l'armée (le ministre de la guerre ne comptait pas) qu'il importait pour la discipline que la tête de l'armée apparût intangible. Un fougueux césarien, Raoul Léon, en profita pour développer ce thème que la possibilité de frapper des généraux coupables sans préjudice pour la discipline n'existait que sous un régime autocratique, parce qu'alors les généraux cessaient d'être la tête de l'Armée, laquelle était le Souverain qui, lui, demeure intangible. D'ailleurs, ajouta-t-il, la République sait bien son impuissance... Nous en avons des généraux qu'elle croyait coupables... Elle les a d'abord déclarés « au-dessus de tout soupçon ». Après quoi elle les a « amnistiés
+Elle mit la conversation sur la récente disgrâce du général de L*** frappé pour communication à la presse. Lenfant soutint que le général était fautif mais qu'on n'eût pas dû le frapper, parce que les généraux étaient pour les soldats la tête de l'armée (le ministre de la guerre ne comptait pas) qu'il importait pour la discipline que la tête de l'armée apparût intangible. Un fougueux césarien, Raoul Léon, en profita pour développer ce thème que la possibilité de frapper des généraux coupables sans préjudice pour la discipline n'existait que sous un régime autocratique, parce qu'alors les généraux cessaient d'être la tête de l'Armée, laquelle était le Souverain qui, lui, demeure intangible. D'ailleurs, ajouta-t-il, la République sait bien son impuissance... Nous en avons vu des généraux qu'elle croyait coupables... Elle les a d'abord déclarés « au-dessus de tout soupçon ». Après quoi elle les a « amnistiés
 Eleuthère sentit le coup la nécessité d'y répondre immédiatement.
 — Assurément, dit-il, l'impunité est assurée aux généraux bien mieux sous une République que sous une Monarchie militaire. C'est ce
 
@@ -383,14 +420,14 @@ qu'avait admirablement compris un des officiers les plus intelligents de ces der
 — Le commandant Esterhazy, dans sa déposition devant le consul de Londres.
 Léon allait bondir. Un regard de la présidente l'arrêta.
 
-Puis on causa quelque temps par groupes indépendants... Bientôt, à un bout de la table, une discussion attira l'attention générale. Il s'agissait de la « supériorité » de la peinture ou de la musique. Un vieil académicien, le général baron de B***, tenait pour la peinture; un littérateur avancé, George Félizay, pour la musique. Très vite, les partis se formèrent. Chacun jetait ses preuves avec d'autant plus d'affirmation que ce n'était que des préférences. Une dame versa aux débats qu'après la première audition de *Tristan* elle avait s'aliter trois jours. Une autre riposta que la visite des galeries de Florence ne l'avait pas moins éprouvée. On lui fit observer que c'était peut-être le piétinement... Il se disait aussi des choses sensées, tout le monde parlait à la fois.
+Puis on causa quelque temps par groupes indépendants... Bientôt, à un bout de la table, une discussion attira l'attention générale. Il s'agissait de la « supériorité » de la peinture ou de la musique. Un vieil académicien, le général baron de B***, tenait pour la peinture; un littérateur avancé, George Félizay, pour la musique. Très vite, les partis se formèrent. Chacun jetait ses preuves avec d'autant plus d'affirmation que ce n'était que des préférences. Une dame versa aux débats qu'après la première audition de *Tristan* elle avait dû s'aliter trois jours. Une autre riposta que la visite des galeries de Florence ne l'avait pas moins éprouvée. On lui fit observer que c'était peut-être le piétinement... Il se disait aussi des choses sensées, tout le monde parlait à la fois.
 Profitant d'une accalmie,
 — Je crois, dit Eleuthère, qu'en précisant un peu nous serons tous d'accord...
 Cette prétention la perspective d'une entente indisposèrent tout le monde.
 — Nous confondons nous comparons pêle-mêle deux ordres de choses absolument distincts: d'une part les *œuvres*, les *compositions* (de peinture ou de musique), d'autre part les *matières premières* qu'emploient ces deux arts, la *couleur* et le *son c'est-à-dire (se sentant écouté il dogmatisait) d'une part des choses qui veulent toucher notre sensibilité la plus organisée, la plus sublimée — la sensibilité esthétique d'autre part des choses qui tout simplement troublent notre système
 
 nerveux. Or, sur la différence de nos émotions esthétiques devant une symphonie ou devant un tableau, on peut discuter; mais sur la différence de nos troubles nerveux devant un son ou devant une couleur, je crois que nous serons tous d'accord qu'un son est une chose beaucoup plus troublante qu'une couleur.
-Le général sursauta: c'était une affirmation toute gratuite, une prétention d'infirmes auxquels manquait le sens de la couleur...
+Le général sursauta: c'était là une affirmation toute gratuite, une prétention d'infirmes auxquels manquait le sens de la couleur...
 Mais les autres, circonscrits maintenant dans leur attaque, trouvaient des preuves. (5)
 — On défend la musique aux neurasthéniques; on ne leur a jamais défendu les musées.
 — On fait tomber une femme avec des sons; on ne la fait pas tomber avec des couleurs.
@@ -401,7 +438,7 @@ Mais les autres, circonscrits maintenant dans leur attaque, trouvaient des preuv
 — Pendant que vous y êtes, dit le général, dites donc aussi qu'un son fait aboyer un chien, ce que ne fera jamais une couleur.
 — Certes nous le dirons, c'est bien une preuve.
 — Eh bien, je vous dis, moi, s'écria le militaire, qu'on peut compter les vibrations du son, tandis que celles de la lumière sont innombrables.
-— Quel rapport a-t-il? Il ne s'agit pas de ce que sont les choses, il s'agit de l'effet qu'elles nous font.
+— Quel rapport ça a-t-il? Il ne s'agit pas de ce que sont les choses, il s'agit de l'effet qu'elles nous font.
 Quelqu'un dit encore:
 — Un son est une chose qui se prolonge, il nous donne une sensation *qui s'accumule,* qui se multiplie par elle-même à partir de son commencement; tandis qu'une couleur épuise dans son apparition, dans la surprise qu'elle nous produit, la totalité de l'effet qu'elle peut nous faire.
 Et une autre:
@@ -416,13 +453,15 @@ Ici tout le monde s'insurgea. Qu'est-ce que c'était que cette distinction entre
 
 grand peintre ou qu'un grand musicien... Mais Eleuthère ne se laissa pas égarer.
 — Celui-là, dit-il, est un homme habile à sentir, rien de plus. L'art de la sensation ne sera jamais une sensation d'art.
-— Et puis, ajouta-t-il, la sensation n'est pas du tout la base de l'émotion d'art. La base de l'émotion d'art c'est une *idée* — une idée d'équilibre, de convenance, d'ordonnancement, de perfection, de vérité (6)... — que suscite en vous l'œuvre d'art: idée qui suscite ensuite, chez certains privilégiés fort exceptionnels, une émotion particulière, dite émotion d'art... (Cette doctrine aristocratique produisit un malaise, vite dissipé par la certitude qu'ils prirent tous d'être de ces « privilégiés ».) Et comme la musique, justement par sa toute-
+(Silence.) —
+Et puis, ajouta-t-il, la sensation n'est pas du tout la base de l'émotion d'art. La base de l'émotion d'art c'est une *idée* — une idée d'équilibre, de convenance, d'ordonnancement, de perfection, de vérité (6)... — que suscite en vous l'œuvre d'art: idée qui suscite ensuite, chez certains privilégiés fort exceptionnels, une émotion particulière, dite émotion d'art... (Cette doctrine aristocratique produisit un malaise, vite dissipé par la certitude qu'ils prirent tous d'être de ces « privilégiés ».) Et comme la musique, justement par sa toute-
 (6) Il ne faut pas confondre, disait-il souvent, la sensibilité à *l'idée de vérité* c'est-à-dire l'émotion provoquée par *l'idée* que l'on prend de la vérité d'un spectacle (plus précisément, de sa justesse d'imitation) avec la sensibilité à la *vérité* de ce spectacle, c'est-à-dire avec l'émotion provoquée par la vérité de ce spectacle subie non pensée. Ceux-là qui s'émeuvent des misères de Phèdre, qui en subissent la *vérité,* sans former la moindre *idée* de cette vérité de l'art qu'elle implique c'est presque tout le monde), ceux-là ont une émotion qui est exactement du même ordre que de s'émouvoir de n'importe quelle malheureuse qu'on trouvera dans la rue: ils ont une émotion, ils n'ont à aucun degré une émotion *esthétique.*
 
 puissance sur les nerfs, peut très bien empêcher la formation de toute *idée,* on peut très bien de ce point de vue y voir un art inférieur.
 — Et un Wagner alors, qui confisque tout notre jugement avec sa chromatique, serait le plus bas des artistes...
 — Pardon, le plus grand peut-être: parce que, maniant la matière la plus troublante, il n'a jamais perdu de vue les idées d'équilibre et d'ordonnancement... Quant à ceux qui aiment sa musique, c'est une autre affaire.
-— J'admets assez bien, dit Felizay, que le pouvoir de la musique sur nos nerfs ne soit pas son plus beau titre. Aussi n'est-ce pas par que je la trouve supérieure, mais bien par la nature des idées qu'elle suscite.
+(Nouveau silence.) —
+J'admets assez bien, dit Felizay, que le pouvoir de la musique sur nos nerfs ne soit pas son plus beau titre. Aussi n'est-ce pas par là que je la trouve supérieure, mais bien par la nature des idées qu'elle suscite.
 — Ah! ça, c'est bien contestable.
 — Voyons, la musique suscite des idées que les autres arts ne suscitent pas.
 — Assurément. Reste à savoir si ces idées sont « supérieures ».
@@ -430,9 +469,9 @@ puissance sur les nerfs, peut très bien empêcher la formation de toute *idée,
 
 Elle ne vous la donnera pas, puisqu'elle n'imite pas la nature, qu'elle n'en veut rien savoir.
 — Elle donnera, dit Felizay, l'idée d'une chose sortie toute entière du cerveau de l'homme.
-— ne lui est pas particulier, dit Eleuthère: celui qui fait un temple ou un sphinx donne aussi cette idée.
+Ça — ne lui est pas particulier, dit Eleuthère: celui qui fait un temple ou un sphinx donne aussi cette idée.
 — Elle donne l'idée d'un mouvement. Une phrase musicale est une chose qui se *déroule,* qui *se fait* devant nous, tandis qu'un tableau est une chose toute faite.
-— ne lui est encore pas particulier, dit Eleuthère. Une pièce de théâtre, un roman sont aussi des choses qui *se déroulent* devant nous... Non, l'idée propre à la musique, celle qu'elle donne que les autres arts ne sauraient donner, c'est l'idée d'existences « métaphysiques »... D'abord, une phrase musicale semble un être métaphysique, je veux dire exempt des principales conditions de l'existence matérielle: elle semble n'être pas dans l'espace, elle semble n'être pas — ou presque pas — extérieure à la conscience où elle apparaît, mais venir comme du fond même de cette conscience. En somme, elle offre cette
+Ça — ne lui est encore pas particulier, dit Eleuthère. Une pièce de théâtre, un roman sont aussi des choses qui *se déroulent* devant nous... Non, l'idée propre à la musique, celle qu'elle donne que les autres arts ne sauraient donner, c'est l'idée d'existences « métaphysiques »... D'abord, une phrase musicale semble un être métaphysique, je veux dire exempt des principales conditions de l'existence matérielle: elle semble n'être pas dans l'espace, elle semble n'être pas — ou presque pas — extérieure à la conscience où elle apparaît, mais venir comme du fond même de cette conscience. En somme, elle offre cette
 
 condition extraordinaire d'être un *être* sans être un *objet.* (7) [Voilà pourquoi les gens « positifs les gens « sérieux » n'aiment pas la musique. Ni les grands amants du monde extérieur (Gautier, Victor Hugo). Ni les grands orgueilleux, quoi qu'ils en disent (Sarah, Napoléon, les grands ténors): un goût trop prolongé pour cette chose irréelle leur semble une négation de l'existence concrète — au fond — de la leur. Ni les grands amoureux (oui, les grands amoureux), si l'on appelle ainsi ceux qui veulent dans l'amour surtout prendre un *objet,* non ceux qui surtout veulent goûter un *climat,* qu'on pourrait appeler les grands voluptueux qui eux, en effet, adorent la musique. (8) Voyons, il est certain que si Tristan aime la musique, don Juan, Valmont, Julien Sorel ne l'aiment pas.] (9) Et puis enfin
 (7) Comme les *êtres* de la mathématique. A cela tient peut-être cette affinité tant remarquée par les pédagogues entre le goût de la musique l'aptitude mathématique.
@@ -441,14 +480,16 @@ condition extraordinaire d'être un *être* sans être un *objet.* (7) [Voilà p
 
 la musique, outre qu'elle semble elle-même un être métaphysique, peut de plus exprimer des êtres métaphysiques, je veux dire des *genres*, que les autres arts ne sauraient exprimer qu'en les fixant encore dans un *objet*: elle dira, par exemple, la tristesse, le calme, le mouvement, tandis que la peinture ne dira que la tristesse *d'une figure*, le calme *d'un bois*, le mouvement *d'un ruisseau*…
 
-— Et voilà! exulta un jeune homme qui avait peu de manuels d'esthétique, la musique dit l'Inconditionné…
+— Et voilà! exulta un jeune homme qui avait lu peu de manuels d'esthétique, la musique dit l'Inconditionné…
 
 — Oui, arrêta le général, mais elle ne dit que cela. Demandez-lui donc de dire *ma* tristesse, *votre* tristesse — les choses qui *sont*, en somme elle ne le peut pas. Elle est incapable du Conditionné. (10)
 
 paroles: les paroles, en évoquant inévitablement des objets, leur volent pourrait-on dire de la métaphysique les forcent au concret. Pour la même raison, cette musique a pour paroles aura toujours les préférences de ceux qui au fond n'aiment pas la musique (presque tout le monde): les paroles les soulagent un peu de cette *absence d'objet* où les force la musique. — Mêmes réflexions pour la musique « à solistes ici c'est la forme extérieure du pianiste, du chanteur, surtout de la chanteuse, qui apporte la notion d'objet aide tant de gens à supporter la musique.
-(10) Moins vrai depuis certaine musique moderne, qui dit par exemple *Ce qu'a le vent d'Ouest* (Cl. Debussy, *Préludes*); mais pas encore *ce qu'a le vent du Sud-Ouest*…
+(10) Moins vrai depuis certaine musique moderne, qui dit par exemple *Ce qu'a vu le vent d'Ouest* (Cl. Debussy, *Préludes*); mais pas encore *ce qu'a vu le vent du Sud-Ouest*…
 
-— C'est sa supériorité.
+a Par —
+
+C'est sa supériorité.
 — C'est son infériorité.
 Mais tous, de sang théologien:
 — C'est sa supériorité.
@@ -471,10 +512,13 @@ Alors entrèrent en scène des jeunes personnes.
 (11) Il s'amusait, en bon byzantin, de ces « phrases » dans lesquelles le complément du verbe, du seul fait qu'il existe, sonne la mort du sujet. Dire: « l'eau contient l'oxygène c'est, disait-il, prononcer une phrase qui se suicide du fait qu'elle se développe.
 
 fera jamais connaître la *forme* d'un nombre, 3 ou 4 par exemple, avec ses propriétés particulières…] (12) D'ailleurs, M. Bergson vous dit aussi qu'entre l'arrêt le mouvement il n'y a pas de commune mesure.
-— Alors, comment y en aurait-il une entre le mouvement l'arrêt?
+— Certes. —
+Alors, comment y en aurait-il une entre le mouvement l'arrêt?
 Puis, les voyant songeuses, il ajouta:
 — La flèche, n'est-ce pas, n'est pas en mouvement puisqu'elle n'est à chaque instant qu'en un point déterminé…
 — Eh bien, il y a le contraire (il allait dire la « réciproque mais il épargna leur jeunesse) à quoi l'on ne songe pas qui n'est pas moins vrai…: la flèche n'est en aucun point déterminé… puisqu'elle est en mouvement.
+
+On passa au salon.
 
 Dès ce moment, les positions à l'égard du nouveau venu étaient prises: les gens faits —
 
@@ -506,7 +550,7 @@ Puis, disait-il encore, rester « l'ami » d'une femme, c'est lui supprimer l'oc
 
 A son tour, il consultait certains penseurs en vogue, français ou italiens, détenteurs officiels des questions d'amour, spécialistes en « féminités ».
 
-Un jour, il leur demandait de quand datait l'amour — j'entends l'amour moderne, l'amour-luxe, l'amour savant, l'amour que l'on conduit au lieu qu'il vous conduise, qui est au besoin sexuel ce qu'est la gourmandise à l'alimentation? Visiblement ils ne se l'étaient jamais demandé: ils croyaient qu'il y a toujours des « amants comme d'autres croient qu'il y a toujours des ouvriers, des banquiers… Ce serait pourtant intéressant de voir la naissance de cet amour, les conditions historiques de cette naissance, ses progrès, &c… Quel beau livre à faire: *l'Histoire de l'amour
+Un jour, il leur demandait de quand datait l'amour — j'entends l'amour moderne, l'amour-luxe, l'amour savant, l'amour que l'on conduit au lieu qu'il vous conduise, qui est au besoin sexuel ce qu'est la gourmandise à l'alimentation? Visiblement ils ne se l'étaient jamais demandé: ils croyaient qu'il y a toujours eu des « amants comme d'autres croient qu'il y a toujours eu des ouvriers, des banquiers… Ce serait pourtant intéressant de voir la naissance de cet amour, les conditions historiques de cette naissance, ses progrès, &c… Quel beau livre à faire: *l'Histoire de l'amour
 
 Il leur demandait encore pourquoi ce sont certaines lignes physiques, non pas d'autres, qui invitent à l'amour. Plus philosophiquement, quel est le caractère commun des lignes trouvées généralement « aimables chez les gens, chez les enfants, chez les animaux, chez les choses même Ils cherchaient… Il les aidait… N'est-ce pas surtout la courbe, en tant qu'elle est la négation de l'angle, c'est-à-dire de la séparation de directions, c'est-à-dire de la haine?
 
@@ -527,7 +571,7 @@ Il leur montrait comme toute l'esthétique moderne est femme: la haine qu'elle a
 
 clair, du défini, de l'intelligent, l'amour qu'elle a du trouble, du mobile, de l'instinctif… Ils voulaient fuir tous les ouvrages modernes, revenir aux classiques, rien qu'aux classiques… Gardez-vous-en, leur disait-il! A votre âge! — Qu'en faire donc, de cette littérature-femme? — Eh! ce que les maîtres font de la femme: s'en servir pour trouver des émotions, lui échapper ensuite pour les dire virilement.
 
-Ils déploraient souvent d'être nés dans ce monde dit brillant: si frivole, si pressé, tout asservi aux femmes… Il les blâmait de s'en plaindre. Ils pourraient toujours s'en retirer. Du moins ils échapperaient à ce respect du « monde » que gardent si souvent ceux qui n'y ont pas grandi… Gœthe est bien plus que Renan affranchi des belles dames: il était mondain; Renan l'était devenu…
+Ils déploraient souvent d'être nés dans ce monde dit brillant: si frivole, si pressé, tout asservi aux femmes… Il les blâmait de s'en plaindre. Ils pourraient toujours s'en retirer. Du moins ils échapperaient à ce respect du « monde » que gardent si souvent ceux qui n'y ont pas grandi… Gœthe est bien plus que Renan affranchi des belles dames: il était né mondain; Renan l'était devenu…
 
 Souvent on l'emmenait voir les pièces nouvelles. Comme il ne se croyait pas arbitre, il donnait sans marchander ses rires ses émotions. On le trouvait *province*… D'autres y voyaient un mépris du théâtre.
 D'ailleurs il déclarait ne demander au théâtre que des émotions très simples, les demander bien plus aux comédiens qu'aux auteurs… Une pièce, disait-il (loin des auteurs), c'est surtout une *occasion de gestes*. Le critérium de sa valeur *en tant que pièce* c'est qu'elle donne son maximum d'effet *par le fait qu'elle est jouée*. Il faisait remarquer qu'une des scènes les plus réputées du théâtre contemporain, c'était dans *Amants* la scène de la séparation, où le rôle de l'auteur n'avait guère consisté qu'à fournir à de grands comédiens une occasion de gestes touchants. Il souriait aussi du renom de « psychologue » fait à certain dramaturge; mais il disait-il, fourni aux comédiennes une admirable occasion de gestes d'« amoureuse Il observait aussi que le drame musical trouve son apogée dans la substitution du geste à la parole: il citait le réveil de Brünnhilde la scène du philtre de Tristan. (13)
@@ -566,15 +610,18 @@ Puis un malaise qu'il connaissait bien: qui était, dès qu'une femme voulait se
 
 de sentir fixément combien à tout jamais il était distinct d'elle, étranger au cœur de la femme, à sa mesure du monde… Mais jamais il ne l'avait senti comme cette fois.
 
-Comment la quitterait-il Il dirait qu'il ne l'aime plus Mais les grandes dames ne sont pas tenues d'être fières… Et elle viendrait souvent… Elle avait beaucoup de liberté… Tout n'était pas gai…
+Comment la quitterait-il Il dirait qu'il ne l'aime plus Mais les grandes dames ne sont pas tenues d'être fières… Et elle viendrait souvent… Elle avait beaucoup de liberté… Tout ça n'était pas gai…
 
 Puis il pensait qu'il se tirerait encore de là… Et il entendait ne point s'exagérer son malheur.
 
 Cependant, il faisait la toilette de son salon. Faire honneur à une femme l'amusait encore… Il jeta sur le divan un élégant coussin. C'était le don d'une amoureuse platonique. Les unes, pensait-il, nous font des coussins, d'autres s'y renversent! Division des fonctions Il cacha le portrait de madame Camignani, non sans en vouloir à celle qui l'y obligeait.
 
-Puis il se regarda dans la glace. Il arrangea sa coiffure… Hélas! le moindre baiser dérangerait tout ça… Comme la coiffure des femmes tient mieux dans l'amour! Quelle injustice Puis, il constata l'éclaircissement de ses cheveux, aussi sa complaisance à trouver que ne se voyait pas… Mais il ne trouva point de raisons à ce que les femmes eussent pour lui la même complaisance, il s'en attrista… Est-ce curieux, pensait-il: nous passons notre vie à prendre notre parti de leurs imperfections, nous ne trouvons pas autrement injuste qu'elles ne prennent pas leur parti des nôtres… Il est vrai qu'elles ne savent pas que nous prenons notre parti des leurs… Et il évoqua le soin que nous prenons à leur faire croire que nous n'avons pas leurs défectuosités, la tranquillité qu'elles ont à nous faire savoir qu'elles voient les nôtres Est-ce cruauté de leur part Manières d'enfants mal élevées Ignorance de nos susceptibilités C'est bien tout cela… C'est aussi le vague sentiment qu'il n'y a pas à avoir de ménagements avec les hommes. Ils sont les privilégiés
+Puis il se regarda dans la glace. Il arrangea sa coiffure… Hélas! le moindre baiser dérangerait tout ça… Comme la coiffure des femmes tient mieux dans l'amour! Quelle injustice Puis, il constata l'éclaircissement de ses cheveux, aussi sa complaisance à trouver que ça ne se voyait pas… Mais il ne trouva point de raisons à ce que les femmes eussent pour lui la même complaisance, il s'en
+far
+attrista… Est-ce curieux, pensait-il: nous passons notre vie à prendre notre parti de leurs imperfections, nous ne trouvons pas autrement injuste qu'elles ne prennent pas leur parti des nôtres… Il est vrai qu'elles ne savent pas que nous prenons notre parti des leurs… Et il évoqua le soin que nous prenons à leur faire croire que nous n'avons pas vu leurs défectuosités, la tranquillité qu'elles ont à nous faire savoir qu'elles voient les nôtres Est-ce cruauté de leur part Manières va
+d'enfants mal élevées Ignorance de nos susceptibilités C'est bien tout cela… C'est aussi le vague sentiment qu'il n'y a pas à avoir de ménagements avec les hommes. Ils sont les privilégiés
 
-On sonna. Il sentit qu'il eût préféré poursuivre cette analyse. Il alla ouvrir. Il fit bonne contenance. Il se réjouit qu'elle eût venir. Tant d'empêchements eussent surgir Il lui ôta sa fourrure.
+On sonna. Il sentit qu'il eût préféré poursuivre cette analyse. Il alla ouvrir. Il fit bonne contenance. Il se réjouit qu'elle eût pu venir. Tant d'empêchements eussent pu surgir Il lui ôta sa fourrure.
 
 Il lui disait « vous ». Elle en fut déçue. Elle comptait, s'il eût été tout de suite familier, le remettre à sa place.
 
@@ -586,18 +633,21 @@ Ils prirent du thé. Ils causèrent des journaux du matin. Ils feuilletèrent de
 
 Il était plus de cinq heures. La présidente décida qu'elle n'était pas venue pour cela…
 
-Elle ôta son chapeau, puis sa broche. Il s'approcha d'elle… Comme il l'embrassait depuis un temps, il sentit que les baisers qu'elle lui rendait ne lui apportaient pas l'effet qu'il trouvait pourtant auprès de toute femme jeune parfumée. Il s'inquiéta… Voilà qu'à mesure qu'elle se dévêtait, un mot de Nietzsche (de Nietzsche! si elle l'avait lui revenait ne le lâchait plus: « une femme petite n'est jamais belle » Alors il s'appliqua à penser combien elle était désirée, honorée, combien d'hommes voudraient être à sa place, &c… Enfin, l'obscurité aidant surtout l'obstination qu'il mit à ne pas regarder le visage de sa partner à s'enivrer des caractères les plus généraux de l'anatomie féminine, il réussit à se croire avec sa belle Italienne…
+Elle ôta son chapeau, puis sa broche. Il s'approcha d'elle… Comme il l'embrassait depuis un temps, il sentit que les baisers qu'elle lui rendait ne lui apportaient pas l'effet qu'il trouvait pourtant auprès de toute femme jeune parfumée. Il s'inquiéta… Voilà qu'à mesure qu'elle se dévêtait, un mot de Nietzsche (de Nietzsche! si elle l'avait su lui revenait ne le lâchait plus: « une femme petite n'est jamais belle » Alors il s'appliqua à penser combien elle était désirée, honorée, combien d'hommes voudraient être à sa place, &c… Enfin, l'obscurité aidant surtout l'obstination qu'il mit à ne pas regarder le visage de sa partner à s'enivrer des caractères les plus généraux de l'anatomie féminine, il réussit à se croire avec sa belle Italienne…
 
-Et la présidente se sentit aimée.
+LÀ Et la présidente se sentit aimée.
+
+VIII
 
 D'avoir accepté les faveurs de la présidente, Eleuthère avait du moins gagné de lui pouvoir dire quelques vérités.
 
-Un jour qu'elle réclamait plus fort que de coutume d'avoir dire « infini la chose « naissante la nuance « infiniment petite il prit une lettre de mariage qui était devant lui au verso il traça une petite ligne.
+Un jour qu'elle réclamait plus fort que de coutume d'avoir su dire « infini la chose « naissante la nuance « infiniment petite il prit une lettre de mariage qui était devant lui au verso il traça une petite ligne.
 — Penses-tu, dit-il, que cette grandeur soit *la plus petite possible
 
 — Bien sûr que non.
 — Et cette autre? (Il en fit une plus petite encore.)
-— Et cette autre?
+— Pas davantage. —
+Et cette autre?
 — Tu m'ennuies. Où veux-tu en venir?
 — A te montrer qu'il en sera ainsi tant que notre grandeur sera « déterminée c'est-à-dire telle que toute grandeur *plus petite* qu'elle sera en même temps *autre* qu'elle.
 Elle ne répondait plus. Elle commençait à se méfier. Il continuait:
@@ -605,6 +655,8 @@ Elle ne répondait plus. Elle commençait à se méfier. Il continuait:
 Elle le crut fou.
 — Je voudrais bien savoir, dit-elle, comment une chose peut devenir plus petite, c'est-à-dire changer, en même temps rester la même. (1)
 — En étant, *par définition*, une chose qui
+
+Rigueurs peu féminines.
 
 change. C'est précisément l'infini… Tu vois bien que tu ne le diras jamais, toi qui ne dis que des images, c'est-à-dire des objets, c'est-à-dire des choses fixes.
 
@@ -614,13 +666,13 @@ Elle se rebiffait. Elle avait dit le nuage, le clair-obscur, le rêve
 
 — Enfin, comment peut-on le dire, ton « infini
 
-— En mourant résolument à toute espèce d'image en s'installant dans la définition… Mais quelle femme fera cela! Quitter des choses qu'on voit, que l'on sent, que l'on touche, quitter tout pour un produit de l'esprit Mais ne te fâche pas, n'est-ce pas, ce que je te dis Puisque vous avez décidé que l'Instinct est au-dessus de l'Intelligence… Et puis ta part n'est pas petite… Tu as enrichi le sensible… Où les autres voyaient une nuance, toi tu en as vingt… Tu as de belles images…
+— En mourant résolument à toute espèce d'image en s'installant dans la définition… Mais quelle femme fera cela! Quitter des choses qu'on voit, que l'on sent, que l'on touche, quitter tout ça pour un produit de l'esprit Mais ça ne te fâche pas, n'est-ce pas, ce que je te dis là Puisque vous avez décidé que l'Instinct est au-dessus de l'Intelligence… Et puis ta part n'est pas petite… Tu as enrichi le sensible… Où les autres voyaient une nuance, toi tu en as vu vingt… Tu as de belles images…
 
 Elle restait boudeuse…
 
 — Tu ne peux pourtant pas, dit-il, être à la fois Victor Hugo Spinoza.
 
-Mais c'est justement qu'elle voulait être.
+Mais c'est justement ça qu'elle voulait être.
 
 Puis elle le faisait parler encore de l'Infini. L'œil attaché sur lui, elle le regardait mourir au monde sensible, s'abîmer dans cette chose qui « change en restant la même s'enivrer de la contradiction… Elle sentait que leurs « dionysiasmes » à elles étaient des choses bien sages auprès de ce vertige que c'est bien en effet l'apollinien le vrai érotique… Elle sentait aussi que ce jeu de l'Infini est le jeu des vrais patriciens, son magasin d'images lui semblait subitement de la verroterie pour nègres supérieurs…
 
@@ -637,7 +689,7 @@ Elle convenait que c'est en effet ce que font la plupart des gens.
 
 à son Italienne) savent mourir à leurs catégories prendre avec les choses un contact innommé, ceux-là sont grands.
 
-Elle prenait pour elle. Elle buvait ses paroles. Il ajouta:
+Elle prenait ça pour elle. Elle buvait ses paroles. Il ajouta:
 
 — Mais d'autres sont plus grands. C'est ceux qui, par-dessus ce naufrage voulu des formes, font des formes nouvelles… Trois grades dans le connaître: tout en bas, le croupissement dans les catégories héritées — c'est la mort; plus haut, le retour aux choses elles-mêmes — c'est la passion; plus haut encore, l'invention de catégories — c'est l'action…
 
@@ -651,9 +703,13 @@ Elle était curieuse qu'on lui montre ça. Pour elle, elle savait bien qu'il y a
 
 Souvent elle lui enviait les bases de ses pensers comme ils semblaient plonger au loin dans son esprit dans son cœur.
 
-— C'est que j'ai derrière moi quinze ans de pure vie… Quinze ans où je vivais, où je pensais, où j'aimais… pendant que, vous autres, vous faisiez des livres.
+Il répondait : —
+
+C'est que j'ai derrière moi quinze ans de pure vie… Quinze ans où je vivais, où je pensais, où j'aimais… pendant que, vous autres, vous faisiez des livres.
 
 Puis, laissant son cas:
+
+— En somme, deux sortes d'écrivains. Ceux
 
 qui, pendant des années, amassent des émotions sans songer à en rien faire qui un jour — souvent par hasard, parce qu'il faisait trop mauvais pour sortir, — en font quelque chose. Ils s'appellent Lamartine, Rousseau, Descartes. Ils écrivent tard. Ils ne refont jamais leur première œuvre parce qu'ils l'ont faite pour eux… Et puis ceux qui, ayant fait des vers au collège ou des nouvelles ou des pièces, continuent toute leur vie…
 
@@ -673,7 +729,7 @@ Il fustigeait aussi son besoin de succès. Il la voyait heureuse du moindre arti
 
 Parfois elle se vengeait…
 Un jour elle lui dit:
-— Sais-tu ce qu'ils disent chez moi Ils disent que ton désintéressement n'est qu'une façade… Qu'au fond tu serais tout aussi content que les autres d'avoir un nom, une cour, des interviews, des portraits dans *Je Sais Tout*… t'embête ça, hein Tu ne trouves rien à répondre…
+— Sais-tu ce qu'ils disent chez moi Ils disent que ton désintéressement n'est qu'une façade… Qu'au fond tu serais tout aussi content que les autres d'avoir un nom, une cour, des interviews, des portraits dans *Je Sais Tout*… Ça t'embête ça, hein Tu ne trouves rien à répondre…
 
 Il dit lentement, du fond de son fauteuil:
 
@@ -687,7 +743,8 @@ Souvent elle lui lisait une page qu'elle venait de faire, imprudemment lui deman
 
 Il y déplorait toujours une volonté visible continuelle d'être rare; les choses à quoi l'on compare dites plus longuement que les choses comparées; une savante impropriété de termes…
 
-Il lui conseillait d'apprendre les langues qui avaient formé la langue qu'elle employait; d'essayer de temps en temps de dire les choses dans le moins de syllabes possibles… Il l'engageait aussi à éviter les citations de trop bons auteurs.
+Il lui conseillait d'apprendre les langues qui avaient formé la langue qu'elle employait; d'essayer de temps en temps de dire les
+1e choses dans le moins de syllabes possibles… Il l'engageait aussi à éviter les citations de trop bons auteurs.
 
 Elle voulait que sa phrase fût « en désordre ». Il l'engageait à d'abord la bien ordonner, pour elle, puis à la déranger ensuite… Quel travail! disait-elle. Qui le saurait?
 
@@ -702,19 +759,19 @@ par la peinture de la vie qu'on peut être nouveau… En fait d'idées, tout est
 
 En vérité, son style, ses images, ses toilettes…, il trouvait tout cela d'un mauvais goût soutenu… Tout en elle le choquait dans son aristocratisme: sa furie d'étonner, son impolitesse, l'exploitation de l'impunité assurée à son sexe, son impudeur romantique, ses dons inorganisés, l'inorganisation montée
 
-en esthétique… Dans l'amour, elle l'exaspérait: ses gaucheries, ses minauderies, ses manières de « petite fille » qu'il eût trouvées charmantes chez d'autres, lui semblaient ridicules chez cette païenne patentée… Et puis, son manque de fierté passait la mesure. Elle s'imposait. Il ne lui demandait même pas si elle avait d'autres amants: que lui fallait-il donc pour qu'elle comprît qu'on ne l'aimait pas Enfin, il se fatiguait avec elle sans plaisir.
+en esthétique… Dans l'amour, elle l'exaspérait: ses gaucheries, ses minauderies, ses manières de « petite fille » qu'il eût trouvées charmantes chez d'autres, lui semblaient ridicules chez cette païenne patentée… Et puis, son manque de fierté passait la mesure. Elle s'imposait. Il ne lui demandait même pas si elle avait eu d'autres amants: que lui fallait-il donc pour qu'elle comprît qu'on ne l'aimait pas Enfin, il se fatiguait avec elle sans plaisir.
 
-Ce jour-là, il lui en voulait plus que d'habitude. (Il avait dû, pour elle, contremander madame Camignani.)
+Ce jour-là, il lui en voulait plus que d'habitude. (Il avait dû, pour elle, contremander madame Camignani.) eu
 
-Il ne cessait de la harceler, de la blesser où il la savait sensible. Pourquoi, l'autre jour, était-elle venue dîner à neuf heures, faisant attendre vingt personnes? Pourquoi recevait-elle sur une chaise longue, quand elle n'était pas malade? Pourquoi disait-elle « n'existe pas » d'ouvrages qu'elle n'avait même pas lus? Pourquoi refusait-elle le très bon portrait que venait de faire d'elle Pourquoi tout? Pour faire des « effets ». Parce qu'elle ne pensait qu'à « faire des
+Il ne cessait de la harceler, de la blesser où il la savait sensible. Pourquoi, l'autre jour, était-elle venue dîner à neuf heures, faisant attendre vingt personnes? Pourquoi recevait-elle sur une chaise longue, quand elle n'était pas malade? Pourquoi disait-elle ça « n'existe pas » d'ouvrages qu'elle n'avait même pas lus? Pourquoi refusait-elle le très bon portrait que venait de faire d'elle Pourquoi tout? ça Pour faire des « effets ». Parce qu'elle ne pensait qu'à « faire des
 
 effets Parce que c'était toute sa vie… Est-ce qu'elle croyait qu'il ne la voyait pas — en face d'un tableau, en face d'un paysage, en face des plus grandes choses — est-ce qu'elle croyait qu'il ne la voyait pas, au lieu de s'offrir à l'émotion, se demander ce qu'elle allait bien pouvoir dire de rare de mémorable Est-ce qu'elle croyait qu'il ne l'avait pas vue, l'autre jour, dans l'atelier de C…, pendant qu'ils étaient tous émus devant ces dessins de Rembrandt, préparer le truisme fleuri qu'elle leur avait servi Était-elle assez peu sincère? assez peu vraie? assez peu simple
 
 Elle était à bout:
 
-— Tu m'embêtes à la fin, avec ta « simplicité Ce n'est pas ma partie. Là. Tu devrais pourtant comprendre ça… Est-ce qu'on est simple quand on convie le monde entier à venir vous voir sentir Et puis tu parles sans savoir… Tu ne sais pas ce que c'est qu'une situation à soutenir… t'est commode, à toi, d'être simple… Tu as trois ou quatre types qui te font la première place, qui savent pourquoi, qui t'aiment Moi, j'ai vingt mille snobs qui n'ont pas une ligne
+— Tu m'embêtes à la fin, avec ta « simplicité Ce n'est pas ma partie. Là. Tu devrais pourtant comprendre ça… Est-ce qu'on est simple quand on convie le monde entier à venir vous voir sentir Et puis tu parles sans savoir… Tu ne sais pas ce que c'est qu'une situation à soutenir… Ça t'est commode, à toi, d'être simple… Tu as trois ou quatre types qui te font la première place, qui savent pourquoi, qui t'aiment Moi, j'ai vingt mille snobs qui n'ont pas lu une ligne
 
-de moi, qui m'admirent parce que je les *épate*, qui demain me casseront les reins si je ne les épate plus… Il faut que je soutienne leur épatement… Penses-tu que se soutienne avec de la « simplicité » Tu n'as pas encore compris que ces « effets fait partie de mes frais généraux Tu crois que m'amuse de me morfondre chez moi jusqu'à huit heures demie pour faire mon entrée à neuf? Tu crois que m'amuse de refuser ce portrait qu'il faudra tout de même que je paye? Tu crois que m'amuse d'être tout le temps en mal de pensées lapidaires Et avec tout ma situation baisse… Il y a des concurrences terribles… Je commence à avoir vidé mon sac d'images. Je n'ai pas de métier… Je ne sais même pas le français… Je ne peux plus tenir… Et puis l'étranger ne donne pas… J'ai de grands ennuis… Voilà ce que tu aurais si tu étais plus humain…
+de moi, qui m'admirent parce que je les *épate*, qui demain me casseront les reins si je ne les épate plus… Il faut que je soutienne leur épatement… Penses-tu que ça se soutienne avec de la « simplicité » Tu n'as pas encore compris que ces « effets ça fait partie de mes frais généraux Tu crois que ça m'amuse de me morfondre chez moi jusqu'à huit heures demie pour faire mon entrée à neuf? Tu crois que ça m'amuse de refuser ce portrait qu'il faudra tout de même que je paye? Tu crois que ça m'amuse d'être tout le temps en mal de pensées lapidaires Et avec tout ça ma situation baisse… Il y a des concurrences terribles… Je commence à avoir vidé mon sac d'images. Je n'ai pas de métier… Je ne sais même pas le français… Je ne peux plus tenir… Et puis l'étranger ne donne pas… J'ai de grands ennuis… Voilà ce que tu aurais vu si tu étais plus humain…
 
 Il allait s'attendrir. Elle le lui épargna. Elle reprit fièrement:
 
@@ -723,21 +780,23 @@ Il allait s'attendrir. Elle le lui épargna. Elle reprit fièrement:
 le raffinement, l'amour multiplié, toujours insatisfait, opulent, éperdu…, l'amour enfin!
 Alors il éclata:
 
-— Tu es l'amour? Toi Tu es le bavardage de l'amour. Oui. Tu es le désir de troubler par l'amour; de régner, d'humilier, de torturer par l'amour… Voilà comme tu es l'amour… Ton fameux « besoin de jouir » que tu nous cornes aux oreilles, c'est le besoin de te pâmer à renifler ta puissance. Voilà ce que c'est rien de plus… Hors de ça, tu es bien la créature la plus nettement dénuée de tout ce qui est l'amour… Qu'est-ce donc que ton acharnement à l'amour « compliqué » sinon l'affreuse misère de ta sensualité native Crois-tu que je n'ai pas que tous tes spasmes sont simulés Crois-tu que je n'ai pas ton souci qui ne te quitte jamais de ne pas te fatiguer, de ne pas vieillir tes formes, de ne pas compromettre ton teint pour le soir Et crois-tu que je n'ai pas que dans tes instants les plus « éperdus » ta préoccupation la plus farouche est de surveiller la prudence de ton amant Et tu es l'amour Ah! c'est autre chose que toi les femmes qui « sont » l'amour Elles
+— Tu es l'amour? Toi Tu es le bavardage de l'amour. Oui. Tu es le désir de troubler par l'amour; de régner, d'humilier, de torturer par l'amour… Voilà comme tu es l'amour… Ton fameux « besoin de jouir » que tu nous cornes aux oreilles, c'est le besoin de te pâmer à renifler ta puissance. Voilà ce que c'est rien de plus… Hors de ça, tu es bien la créature la plus nettement dénuée de tout ce qui est l'amour… Qu'est-ce donc que ton acharnement à l'amour « compliqué » sinon l'affreuse misère de ta sensualité native Crois-tu que je n'ai pas vu que tous tes spasmes sont simulés Crois-tu que je n'ai pas vu ton souci qui ne te quitte jamais de ne pas te fatiguer, de ne pas vieillir tes formes, de ne pas compromettre ton teint pour le soir Et crois-tu que je n'ai pas vu que dans tes instants les plus « éperdus » ta préoccupation la plus farouche est de surveiller la prudence de ton amant Et tu es l'amour Ah! c'est autre chose que toi les femmes qui « sont » l'amour Elles
 
-acceptent les risques de l'amour, celles-là… Elles ne s'occupent pas à humer leur puissance; leur volerait de l'amour… Et le don le désir sont inscrits dans leurs formes, dans leurs mouvements, dans leur moindre dévêtement, comme l'égoïsme l'impuissance sont inscrits dans les tiens… Et puis elles n'écrivent pas sur l'amour, celles-là… Crois-moi, c'est autre chose que toi…
+acceptent les risques de l'amour, celles-là… Elles ne s'occupent pas à humer leur puissance; ça leur volerait de l'amour… Et le don le désir sont inscrits dans leurs formes, dans leurs mouvements, dans leur moindre dévêtement, comme l'égoïsme l'impuissance sont inscrits dans les tiens… Et puis elles n'écrivent pas sur l'amour, celles-là… Crois-moi, c'est autre chose que toi…
 
 Elle ne répondit rien. Elle se rhabilla. Elle s'en alla sans dire quand elle reviendrait.
 
 Elle organisa une police. Elle apprit l'existence de l'Italienne. Au bout de deux jours, elle vit sortir de chez Eleuthère une grande femme onduleuse, à l'air noble heureux.
+AUS vu
 
-Elle la suivit quelque temps. Elle s'appliquait à la trouver mal habillée, à se répéter que les étrangères ne sont pas soignées… à prendre en dérision l'homme qui lui préférait cette femme obscure… Elle sentait combien cette femme était plus belle qu'elle comme Eleuthère devait l'aimer…
+Elle la suivit quelque temps. Elle s'appliquait à la trouver mal habillée, à se répéter que les étrangères ne sont pas soignées… à prendre en dérision l'homme qui lui préférait cette femme obscure… Elle sentait combien cette femme était plus belle qu'elle comme Eleuthère devait l'aimer… or
+a: ; DAS
 
 Elle se fit conduire chez Raoul Léon… Le lendemain paraissait dans une feuille à la mode une note injurieuse pour Eleuthère.
 
 Deux heures du matin. Ils étaient réunis autour d'une table de café. Eleuthère, silencieux, sur un canapé rouge; en face, les deux Félizay qui avaient voulu passer ces heures avec lui semblaient vouloir comme s'imprégner de son image, Paul Rodrigues.
 
-Paul Rodrigues dégouttait de bon sens. — Que ceux-là qui ne vivent que pour le monde, qui veulent ses voix ses hommages, aient perdu le droit de s'élever au-dessus de ses mépris, rien de plus juste… Et peut-être l'injure les blesse-t-elle réellement… Mais qu'un Eleuthère, qui toute sa vie avait dédaigné les suffrages des hommes, fût tenu tout d'un coup parce que leur convenait d'être sensible à leur insulte, voilà qui le dépassait…, &c…, &c…
+Paul Rodrigues dégouttait de bon sens. — Que ceux-là qui ne vivent que pour le monde, qui veulent ses voix ses hommages, aient perdu le droit de s'élever au-dessus de ses mépris, rien de plus juste… Et peut-être l'injure les blesse-t-elle réellement… Mais qu'un Eleuthère, qui toute sa vie avait dédaigné les suffrages des hommes, fût tenu tout d'un coup parce que ça leur convenait d'être sensible à leur insulte, voilà qui le dépassait…, &c…, &c…
 
 Eleuthère répondait avec l'aisance d'un homme qui a passé une nuit à se poser ces questions… Tout cela serait vrai s'il avait vécu comme Kant ou Pythagore… Mais il ne l'avait pas fait… En allant chez ces mondains, il avait tacitement accepté leur morale… Et puis, ajoutait-il, je n'ai pas à invoquer autant que vous le dites mon indifférence à l'opinion.
 
@@ -745,8 +804,9 @@ Eleuthère répondait avec l'aisance d'un homme qui a passé une nuit à se pose
 — Je ne dis pas ça.
 — Alors quoi? Le mépris que ces gens auraient de vous si vous vous dérobiez? Elle vous touche maintenant, l'opinion de ces gens-là?
 — Elle ne me touche pas. Je dis que je n'ai plus le droit de la dédaigner.
+— Et pourquoi ? —
 
-— Je l'ai trouvée bonne à prendre quand elle me flattait.
+Je l'ai trouvée bonne à prendre quand elle me flattait.
 
 Mais Rodrigues ne désarmait pas:
 — Vous n'avez qu'à ne plus voir ce monde-là à vivre avec vos amis… Et vous ne pensez pas, je suppose, que nos sentiments changeraient parce que vous auriez négligé de répondre à ce drôle?
@@ -757,7 +817,7 @@ Ils se mirent à flétrir l'immoralité d'une issue fatale… Ce serait trop « 
 
 n'est pas moins immoral qu'un accident malheureux… C'est l'*accident* qui est immoral.
 
-Ils passèrent au « courage » des provocateurs. Le cas de Déroulède provoquant Clemenceau qu'il savait redoutable leur parut singulier. Par contre le cas de don Annibal qui se défile dès qu'il sait à qui il avoir affaire leur parut symbolique… Ils remarquèrent qu'un italien « brave » veut dire « adroit Rodrigues rappela aussi le cas d'Hector. Son frère Helenus l'exhorte à provoquer Ajax. Hector hésite. « Ton heure de mourir n'est pas venue, lui dit Helenus. Les dieux me l'ont dit. » Là-dessus Hector se précipite; on ne peut plus le tenir (1)… — Puis ils envisagèrent cet effet des lois de l'honneur, à savoir qu'un habile escrimeur peut, avec des injures, supprimer tous ceux qui lui déplaisent…
+Ils passèrent au « courage » des provocateurs. Le cas de Déroulède provoquant Clemenceau qu'il savait redoutable leur parut singulier. Par contre le cas de don Annibal qui se défile dès qu'il sait à qui il va avoir affaire leur parut symbolique… Ils remarquèrent qu'un italien « brave » veut dire « adroit Rodrigues rappela aussi le cas d'Hector. Son frère Helenus l'exhorte à provoquer Ajax. Hector hésite. « Ton heure de mourir n'est pas venue, lui dit Helenus. Les dieux me l'ont dit. » Là-dessus Hector se précipite; on ne peut plus le tenir (1)… — Puis ils envisagèrent cet effet des lois de l'honneur, à savoir qu'un habile escrimeur peut, avec des injures, supprimer tous ceux qui lui déplaisent…
 
 — Assurément, dit Eleuthère, le souci qu'ont les hommes de ne point se montrer
 
@@ -768,25 +828,29 @@ incapables d'exposer leur vie favorise l'abus de la force… C'est une conséque
 — D'abord, fit Rodrigues, est-ce toujours aussi important? La capacité de s'exposer doit-elle être aujourd'hui une aussi grande valeur, alors qu'elle est en somme beaucoup moins *nécessaire* Voyons, ce que le courage pouvait apporter au bonheur de l'espèce est obtenu… La nature est domptée; les fauves sont relégués; le seul bienfait de la guerre, le triomphe des races supérieures, est chose faite… (2)
 — Le malheur, dit Eleuthère, c'est que la principale preuve qu'une race soit supérieure, c'est qu'elle a triomphé. En sorte qu'on pourra toujours se demander si une guerre n'est pas nécessaire, précisément pour amener le triom-
 
-(2) On reconnaît les atteintes d'une certaine morale dite évolutionniste.
+(2) On reconnaît là les atteintes d'une certaine morale dite évolutionniste.
 
 phe d'une race, laquelle, pour son triomphe, sera dite supérieure…
 
 — Eh bien! admettons que la capacité de s'exposer soit toujours nécessaire… Au moins n'érigerons-nous en valeur que la capacité de s'exposer pour une chose qui en vaut la peine.
 
-— « Courageux, mais seulement quand il le faut, » dit-il doucement. (3)
-— Mais sait-on toujours quand il le faut Ne risque-t-on pas de croire qu'il ne le faut pas, alors qu'il le faut Le plus prudent, n'est-ce pas encore de consentir à être courageux sans être tout à fait sûr qu'il le faut Et puis, dit-il tout bas, c'est peut-être une « valeur » encore pour autre chose: c'est une victoire sur soi-même…
+Eleuthère se souvint : — «
+
+Courageux, mais seulement quand il le faut, » dit-il doucement. (3)
+— Certainement. —
+Mais sait-on toujours quand il le faut Ne risque-t-on pas de croire qu'il ne le faut pas, alors qu'il le faut Le plus prudent, n'est-ce pas encore de consentir à être courageux sans être tout à fait sûr qu'il le faut Et puis, dit-il tout bas, c'est peut-être une « valeur » encore pour autre chose: c'est une victoire sur soi-même…
 
 — Ça, c'est bien contestable. Quand s'exposer ne paraît pas nécessaire, la victoire sur soi-même pourrait bien être de se priver du danger, au même titre que dans l'autre cas elle est de l'affronter.
 
 (3) Gobineau, portrait d'Ulysse. (*Essai sur l'inégalité des races humaines*, IV, 3)
 
 — Oui, je sais. Je sais même la démonstration. (4) C'est parce qu'alors on triomphe de la témérité, laquelle est une passion au même titre que la peur.
-— Seulement, en s'exposant à la légère on triomphe peut-être de l'amour immodéré de la vie.
+— Justement. —
+Seulement, en s'exposant à la légère on triomphe peut-être de l'amour immodéré de la vie.
 — Mais l'amour immodéré de la vie, ce n'est pas une passion, c'est la raison, c'est la raison même… En vérité, je me demande parfois pourquoi vous avez gardé votre nom d'Eleuthère?
 — C'est peut-être que je me suis libéré de la raison…
 Puis, comme ils se levaient:
-— Allons, dit Rodrigues! vous exposez votre vie sans être sûr que en vaut la peine, vous voilà tout à fait un « bon français »
+— Allons, dit Rodrigues! vous exposez votre vie sans être sûr que ça en vaut la peine, vous voilà tout à fait un « bon français »
 
 (4) Allusion à ce que Rodrigues vient de paraphraser un théorème de l'Ethique (IV, 69): *il y a autant de vertu à éviter les dangers qu'à en triompher*… Ah! disait Eleuthère, si l'*Action française* connaissait ce théorème, son corollaire! *(Lachès* ou *du Courage)*: on sait aussi que Platon soutient la même doctrine. — On sait que les Grecs sont des Juifs. (Voir Gobineau, *loc. cit.*, d'autres savants)
 
@@ -796,23 +860,29 @@ Ils sortirent. Ils continuaient sur le duel des propos raisonnables insexués au
 
 — Je songe au courage… En somme il ne consiste pas du tout à accueillir sans peur l'idée de danger, il consiste à masquer cette idée par une autre… Par exemple par l'idée de la *grandeur* qu'il y a à s'exposer, ou de la *gloire* qu'il y a à mourir, ou de la *joie* qu'il y a à se venger, ou encore par cette idée que la chance vous favorisera que vous ne serez pas atteint… Chez moi malheureusement ces idées ne réussissent pas à s'imposer, l'idée de danger subsiste, j'ai peur… Après quoi il arrive que ma volonté inhibe les mouvements de la peur: le tremblement la fuite. Et ça, c'est encore du courage: on a l'idée du danger, on a peur, on domine la peur… Mais ils
 
-parlent d'un autre courage, qui est le vrai, disent-ils: c'est d'avoir l'idée du danger point de peur… existe-t-il? L'idée claire nue du danger peut-elle ne point créer la peur Peut-être, après tout, chez des cœurs bien accrochés, qui n'ont pas de tendance à battre trop vite.
+parlent d'un autre courage, qui est le vrai, disent-ils: c'est d'avoir l'idée du danger point de peur… Ça existe-t-il? L'idée claire nue du danger peut-elle ne point créer la peur Peut-être, après tout, chez des cœurs bien accrochés, qui n'ont pas de tendance à battre trop vite.
 
-— Se *sauver*: signifie proprement « assurer son salut A fini par signifier « s'enfuir ».
+Il rêva : —
+
+Se *sauver*: signifie proprement « assurer son salut A fini par signifier « s'enfuir ».
 
 Il leur dit encore:
 
-— La fierté, l'honneur, l'orgueil, quelle est la volonté inscrite au fond de tout? Voyez: la tête s'élève au-dessus de l'entourage, les membres se raidissent, les muscles se contractent, tout l'être prétend à se créer une *différence* avec l'extérieur… C'est clair, la fierté c'est la *volonté d'être différent*… Or, cette volonté-là, c'est elle qui fait les chauvins les snobs, c'est entendu, mais c'est par elle aussi que quelque chose un jour se mit à *dif-*
+— La fierté, l'honneur, l'orgueil, quelle est la volonté inscrite au fond de tout? ça Voyez: la tête s'élève au-dessus de l'entourage, les membres se raidissent, les muscles se contractent, tout l'être prétend à se créer une *différence* avec l'extérieur… C'est clair, la fierté c'est la *volonté d'être différent*… Or, cette volonté-là, c'est elle qui fait les chauvins les snobs, c'est entendu, mais c'est par elle aussi que quelque chose un jour se mit à *dif-*
 
 *férer* du monde inanimé. C'est elle qui fait la Vie. L'homme ne lui fera jamais trop de place.
 
-— Une fois que la Vie est bien assurée par cette *volonté de différence*, nous paraissons nous autres — philosophes — qui nous mettons à tendre vers l'existence in-différente… Et les hommes s'arrêtent surpris, charmés, conquis… Allons! nous n'allons tout de même pas perdre le monde pour garder nos succès… Crions-le donc: ils n'ont attaché que trop d'importance à nos jeux.
+Puis : —
 
-— Une des forces des héros c'est le pouvoir qu'ils ont, au reçu d'un horion, de toujours s'indigner de ne jamais se demander s'il ne se pourrait pas qu'ils ne l'eussent pas volé… Un Diomède frappe quelque Lycaon; celui-ci riposte par un très mauvais coup; le Diomède s'élance *indigné Il a complètement oublié que c'est lui qui a commencé… C'est comme
+Une fois que la Vie est bien assurée par cette *volonté de différence*, nous paraissons nous autres — philosophes — qui nous mettons à tendre vers l'existence in-différente… Et les hommes s'arrêtent surpris, charmés, conquis… Allons! nous n'allons tout de même pas perdre le monde pour garder nos succès… Crions-le donc: ils n'ont attaché que trop d'importance à nos jeux.
+
+Il dit : —
+
+Une des forces des héros c'est le pouvoir qu'ils ont, au reçu d'un horion, de toujours s'indigner de ne jamais se demander s'il ne se pourrait pas qu'ils ne l'eussent pas volé… Un Diomède frappe quelque Lycaon; celui-ci riposte par un très mauvais coup; le Diomède s'élance *indigné Il a complètement oublié que c'est lui qui a commencé… C'est comme
 
 cette Chimène! Qu'est-ce qu'elle nous veut à réclamer « justice Son père n'avait qu'à ne pas gifler don Diègue… Et ces filles du Rhin! Qu'est-ce qu'elles ont à traiter Alberich de voleur? Il était convenu que celui qui maudirait l'amour aurait l'Or… Suis-je assez platement juste? Suis-je assez enjuivé
 
-Hélas! l'attaque de ces gens ne m'indigne pas… Je la trouve méritée… Je les ai gênés. J'ai plus d'esprit qu'eux; j'ai coupé leurs effets; j'ai plu à leurs femmes…
+Hélas! l'attaque de ces gens ne m'indigne pas… Je la trouve méritée… Je les ai gênés. J'ai eu plus d'esprit qu'eux; j'ai coupé leurs effets; j'ai plu à leurs femmes…
 
 … Et puis le philosophe n'a pas à plaire aux femmes… Si tu méprises leur chair, ne tente pas leur chair… Tu méritais ton sort, ô Jean-Baptiste! patron des philosophes jolis garçons…
 
@@ -833,6 +903,8 @@ Il se surprit à être convaincu que les choses extérieures existaient réellem
 
 (5) Souvenir d'un grand poète qu'il eût aimé connaître.
 
+me TETE AGEN CE PES
+
 Un moment il se crut redevenu un philosophe: il chérissait l'idée de la mort… C'était, tout humainement, — amenée par l'idée de jeune fille d'amour — l'idée d'échapper à la vieillesse.
 
 Il songeait à la fin de Socrate, au milieu d'hommes nombreux. Qui allaient devenir un monde… C'est qu'il avait enseigné, celui-là… Il avait consenti à de la gravité, à des évidences, à des redites, à des surabondances de preuves… Et il avait été social. Il avait voulu que d'autres fussent comme lui: il avait voulu créer de l'être semblable à lui: il s'était donné.
@@ -841,7 +913,7 @@ Il songeait à ceux qui avaient laissé un nom, une œuvre… Qu'il doive être 
 
 ne se sont pas enfermés dans ce qui les faisait distincts. Dans leur distinction. Ils ont consenti à dire beaucoup de choses communes. Communes à tous les hommes… Eux encore ils se sont donnés
 
-Et pourtant lui aussi s'était donné… Il mourait pour les hommes, pour un de leurs commandements… Il avait envie de leur crier qu'il les avait aimés, qu'ils s'étaient trompés sur son âme. Et peut-être eût-il un mouvement humain, mémorable… Il en fut empêché par son goût de la tenue, par un souci d'art, surtout par la certitude que ce qu'il sentait pour eux ils ne l'eussent pas appelé amour, qu'ils n'admettraient jamais qu'il y eût de l'amour où il n'y avait point de pleurs… Il se résigna alors il comprit une des nécessités de Dieu: c'est celui qui ne vous aura pas méconnu.
+Et pourtant lui aussi s'était donné… Il mourait pour les hommes, pour un de leurs commandements… Il avait envie de leur crier qu'il les avait aimés, qu'ils s'étaient trompés sur son âme. Et peut-être eût-il eu un mouvement humain, mémorable… Il en fut empêché par son goût de la tenue, par un souci d'art, surtout par la certitude que ce qu'il sentait pour eux ils ne l'eussent pas appelé amour, qu'ils n'admettraient jamais qu'il y eût de l'amour où il n'y avait point de pleurs… Il se résigna alors il comprit une des nécessités de Dieu: c'est celui qui ne vous aura pas méconnu.
 
 Puis il songeait à ceux qu'il avait fait souffrir, aux femmes qu'il avait quittées… L'une d'elles surtout. Elle était sur le quai de la
 
@@ -852,6 +924,9 @@ Ils étaient arrivés au lieu de la rencontre.
 *Nous avons donné le bon à tirer après corrections*
 *pour deux mille exemplaires de ce cinquième cahier*
 *et pour quatorze exemplaires sur whatman le mardi*
+janvier 1911.
+
+Le gérant : CHARLES PÉGUY
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 
@@ -863,14 +938,19 @@ III-1. — Charles Péguy. — *compte rendu de congrès* 1 »
 III-2. — Charles Guieysse. — Les Universités Populaires et le mouvement ouvrier. 1 »
 III-3. — Georges Sorel. — De l'Église et de l'État, fragments. 1 »
 III-4. — Charles Péguy. — *de la raison.* — Jean Jaurès. — Études Socialistes. épuisé
+— Charles Péguy. — Jean Hugo.
+— Jean Hugues. — En Grève. — trois actes.
 III-8. — Bernard-Lazare. — Les Juifs en Roumanie. 2 »
 III-9. — Tolstoï. — *une lettre inédite.*
 III-10. — Les Universités Populaires (suite) *Paris et banlieue.*
 III-11. — Romain Rolland. — Le 14 Juillet, action populaire, — *trois actes.* épuisé
+— Charles Péguy. — Monographies. — Personnalités.
 III-13. — Jérôme et Jean Tharaud. — Dingley, l'illustre écrivain.
+— Georges Sorel. — Socialismes nationaux.
 III-15. — Anatole France. — Cahiers de la Quinzaine.
 III-16. — Charles Péguy. — *les élections.*
 III-17. — *cahier de courriers.* — Félicien Challaye. — impressions sur la vie japonaise. — Edmond Bernus. — la Russie vue de la Vistule. — Jean Deck. — courrier de Finlande.
+— Charles Péguy. — Personnalités. — Monographies.
 III-19. — Pierre Quillard. — Pour l'Arménie. 3 »
 III-20. — Les Universités Populaires 1900-1901 *Départementales.*
 III-21. — Jean Deck. — Pour la Finlande.

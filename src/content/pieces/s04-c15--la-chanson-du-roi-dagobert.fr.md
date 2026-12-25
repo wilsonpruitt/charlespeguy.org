@@ -5,7 +5,7 @@ lang: fr
 title: La chanson du roi Dagobert
 author: pierre-baudouin
 isAvertissement: false
-wordCount: 4245
+wordCount: 4446
 ---
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -29,8 +29,12 @@ Orsay en Hurepoix, Ile de France, inclus aujourd'hui
 ! dans le département de Seine-et-Oise, pour les élections
 - dans la deuxième ou dans la troisième circonscription
 de Versailles, à moins que ce ne soit dans la quatrième,
+s'il y en a une quatrième,
 
 le dixième jour avant les calendes d'avril de l'an
+mil neuf cent trois,
+
+Mon cher Péguy,
 
 Voici le premier traité où je mets mon système du
 monde. Les vingt premiers couplets sont les couplets
@@ -97,6 +101,8 @@ Vos deux bas cadets
 — C'est vrai, lui dit le roi,
 Les tiens sont bons, donne-les moi.
 
+PREMIÈRE CHANSONNÉE ARRETE SES
+
 ‘RTS Le bon roi Dagobert
 NE Le grand saint Eloi -
 Lui dit mon roi,
@@ -145,10 +151,12 @@ te Le bon roi Dagobert
 Voulait s'embarquer sur la mer;
 Le grand saint Eloi
 Lui dit à mon roi,
+Se fera noyer;
 4 — C'est vrai, lui dit le roi,
 . On pourra crier: le roi boit.
 
 la chanson du roi Dagobert
+a LATE
 Le bon roi Dagobert “PAS a
 are Chassait dans la plaine d'Anvers: Mer
 Le grand saint Éloi ce
@@ -183,23 +191,27 @@ ne” — C'est vrai, lui dit le roi,
 la chanson du roi Dagobert
 
 Le bon roi Dagobert
-; Le grand saint Éloi
+Se battait à tort à travers; ;
+Le grand saint Éloi
 Lui dit à mon roi,
-— C'est vrai, lui dit le roi,
+Se fera tuer; —
+C'est vrai, lui dit le roi,
 Mets-toi bien vite devant moi.
 
 Le bon roi Dagobert
 Avait un grand sabre de fer;
 Le grand saint Éloi
 Lui dit ô mon roi,
-— C'est vrai, lui dit le roi,
+Pourrait se blesser; —
+C'est vrai, lui dit le roi,
 Qu'on me donne un sabre de bois.
 
 Le roi faisait la guerre
 Mais il la faisait en hiver;
 Le grand saint Éloi
 Lui dit Ô mon roi,;
-— C'est vrai, lui dit le roi,
+Se fera geler; —
+C'est vrai, lui dit le roi,
 Je m'en vais retourner chez moi.
 
 Le bon roi Dagobert
@@ -234,6 +246,7 @@ Quand tes gris, marches-tu plus droit.
 Le diable aussitôt accourut;
 Le grand saint Éloi FES
 HAE Lui dit à mon roi,
+Satan va passer,
 Faut vous confesser;
 04 — Hélas, dit le bon roi,
 Ne pourrais-tu mourir pour moi.
@@ -244,6 +257,7 @@ Es Lui dit à mon roi,
 Semble un perroquet;
 — Nous semblons, dit le roi,
 Nr: Les perroquets du coin du quai.
+Dre ne
 
 À la chanson du roi Dagobert
 
@@ -259,6 +273,7 @@ Lez les grandes eaux;
 Les perroquets du coin du quai.
 
 Le bon roi Dagobert
+en perroquet vert;
 Le grand saint Éloi
 Lui dit à mon roi,
 — Siégerons, dit le roi:
@@ -270,8 +285,10 @@ Lui dit Ô mon roi,
 — Parlerons, dit le roi:
 Parloir en cage au coin du quai.
 - Le bon roi Dagobert
+Semble académicien vert;
 Le grand saint Éloi
 Lui dit à mon roi,
+Veut se présenter ?
 4 — Je serai, dit le roi,
 Nommé par les quarante voix.
 
@@ -292,6 +309,8 @@ Lui dit Ô mon roi,:
 Ils sont trop verts, dit-il, et bons pour des goujats. (1).
 À (1) Fitil pas mieux que de se plaindre?
 
+PREMIÈRE CHANSONNÉE
+
 Le bon roi Dagobert
 Avait semé des blés d'hiver; à
 Le grand saint Eloi
@@ -300,8 +319,9 @@ Lui dit Ô mon roi,
 Le Blés qu'avez semés
 
 Ne seront comblés:
+Nos greniers à blés; —
 
-— C'est vrai, lui dit le roi,
+C'est vrai, lui dit le roi,
 Gelés sont morts transis de froid..
 
 Transis trempés tremblants gelés sont morts de froid.
@@ -312,6 +332,10 @@ Gant de velours et main de fer;
 Le grand saint Éloi
 
 Lui dit ô mon roi,
+
+Juste fermeté,
+
+Suprême bonté;
 
 à — Je sais, dit Dagobert,
 
@@ -329,8 +353,10 @@ Et comme aujourd'hui:
 Vos esprits sont lourds
 A toute altitude,
 À tout niveau d'air:
+De décrépitude,
 Et vos sens balourds,
 Et vos pensers gourds
+- De béatitude
 Été comme hiver;
 Bafouillez tous jours,
 De jour et de nuit,
@@ -359,7 +385,7 @@ la chanson du roi Dagobert À
 Les voyages de Gulliver:;;
 Le grand saint Eloi
 Lui dit à mon roi,
-N'a voir des hommes
+N'a pu voir des hommes
 Hauts comme trois pommes;
 — Trois pommes? dit le roi,
 En a vus hauts comme trois noix.
@@ -370,7 +396,8 @@ Dit: Je ne connais pas Abner;
 Le grand saint Eloi
 Lui dit Ô mon roi,
 C'est un général
-— C'est vrai, lui dit le roi,
+Gouvernemental; —
+C'est vrai, lui dit le roi,
 Nous le ferons nommer grand croix.
 
 Le vieux roi Dagobert
@@ -386,6 +413,7 @@ Adorait le soleil d'hiver;
 Lui dit à mon roi,
 Que le Créateur,
 Et tout rapporter
+Au premier auteur;
 ï Si Dieu l'eût voulu froid,
 Soleil vous glacerait d'effroi.
 
@@ -404,19 +432,24 @@ Le grand saint Éloi
 Lui dit à mon roi,
 Nous mettrons devise
 — Nous mettrons, dit le roi,
-Que vaut deux livres tournois.
+Que ça vaut deux livres tournois.
 
 Le bon roi Dagobert
 Le grand saint Éloi
 Lui dit Ô mon roi,
 Ce fut un féal
+Du grand Cardinal,
 Et sous le grand roi
-— Faber? lui dit le roi,
+Devint maréchal; —
+Faber? lui dit le roi,
 C'est un crayon numéro trois.
 
 Le bon roi Dagobert
+Méconnaissait Martin Luther;
 Le grand saint Éloi
 Lui dit à mon roi,
+Le roi, chantonnant :
+Qui se couchait tard
 Ne m'en conte pas tant:
 Ce fut un pasteur protestant.
 
@@ -441,11 +474,13 @@ Voyez dans la tige: À
 ‘RCD — Je sais, lui dit le roi,
 TE C'est où, dans un litige,
 Il ne faut pas mettre le doigt.
+ANS Le
 Le bon roi Dagobert TUE
 Fit tailler tapis de drap vert;
 Le grand saint Éloi
 Lui dit à mon roi,
 C'est pour ambassade
+Ne: Et parler maussade ; :
 au — Sauras-tu, dit le roi,
 Jouer au billard avec moi? à
 
@@ -458,7 +493,8 @@ Et d'être un vert galant:;
 Le grand saint Éloi
 Lui dit à mon roi,
 C'était un Bourbon,
-— C'est vrai, lui dit le roi,
+gascon ; —
+C'est vrai, lui dit le roi,
 Ce n'était pas même un Valois.;
 Moi, au moins, je suis un Mérovingien.
 
@@ -476,6 +512,7 @@ Le grand saint Éloi
 Lui dit Ô mon roi,
 C'est un personnage
 Feint par image;
+— Je l'ai vu, dit le roi,
 Barbe blanche et manteau de froid.
 
 L''apologue du pot de fer;
@@ -488,7 +525,8 @@ Voleurs ou volés;
 Sans aucun secours de
 Tueurs ou tués; Lars
 N'estil pas un tiers ‘TE
-— Je ferai, dit le roi,
+Acheminement ; A. —
+Je ferai, dit le roi,
 L'apologue du pot de bois. À
 
 Le bon roi Dagobert
@@ -498,6 +536,8 @@ Lui dit Ô mon roi,
 N'est pas argentée;
 — Je devais, dit le roi, à
 Bâtir un monument bourgeois.;
+
+Mate :
 
 Le bon roi Dagobert DUR::
 
@@ -512,6 +552,7 @@ Le bon roi Dagobert
 Voulait prêcher dans le désert a
 . #0 Le grand saint Eloi pue
 à Lui dit à mon roi,:
+Parlez à Paris an
 Le Emprès Saint-Denis;
 C'est le plus grand désert
 Qu'ayons au royaume de France. à
@@ -519,6 +560,7 @@ Qu'ayons au royaume de France. à
 la chanson du roi Dagobert Bee
 Le bon roi Dagobert à
 Avait aux cahiers compte ouvert; ME
+Le sage Bourgeois a.
 Lui dit Ô mon roi,
 Ne confondons pas à
 L'avoir et le doit; Si,
@@ -546,7 +588,8 @@ Dit le roi Dagobert:
 Il faudrait un nouveau Colbert;
 Le grand saint Éloi
 Lui dit Ô mon roi,
-— Bouffon du peuple roi,
+Est mal en balance; —
+Bouffon du peuple roi,
 Colbert ne tiendrait pas six mois.
 
 : la chanson du roi Dagobert
@@ -603,9 +646,14 @@ Dit le roi Dagobert
 Tu sais qui me tiendra sans vert;
 Le grand saint Éloi
 Lui dit Ô mon roi,
+La mort capitale,
 A tout corps fatale,:
+« Aux vivants vitale, À
 Un jour vous prendra;
+Expérimentale,
+Fondamentale,
 Tous jours vous tiendra;
+La monumentale :
 Mort vous aura;:
 Notre mort dotale
 
@@ -614,6 +662,7 @@ Cette mort dentale
 Amère sera;
 Avec nous naîtra;
 Non pas mort totale
+arrachera ;
 Non pas mort mentale
 
 la chanson du roi Dagobert
@@ -626,10 +675,14 @@ Sans vert et sans bois; À
 — Nulle mort, dit le roi,
 . Ne nous vient que Dieu ne l'envoie.
 
+ces.
+
 RUE Le bon roi Dagobert “LAN te
 ES Aimait le bois sec en hiver; CUS
 Le grand saint Eloi Eee
 Lui dit ô mon roi,
+SALE Des yeux;
+ASS. Des vieux;
 ME Rien ne vaut feu de bois, Re.
 “LES O mon beau feu de bois,
 (Te Feu plus cher que grégeois, TES
@@ -641,11 +694,15 @@ Le bon roi Dagobert
 Aimait le vin sec en hiver;
 Le grand saint Éloi: À
 Lui dit Ô mon roi,
+Des yeux,
 é Bouteille ma mie
 Est la joie
+Des vieux ;
 Est la joie À
-— Rien ne vaut le Blésois,
+Des dieux: —
+Rien ne vaut le Blésois,
 Le petit vin de Blois,
+Vin de sable et de bois,
 Rien ne vaut le Blésois
 Pour chauffer mon vieux cœur de roi.
 
@@ -656,6 +713,7 @@ Lui dit à mon roi,
 Vous remonte au cœur;
 Vous irez en chœur
 Vous serez traqueur
+De bête affolée ;
 Vous serez claqueur
 De biche aux abois:;
 
@@ -689,6 +747,7 @@ Ne — Rien ne vaut, dit le roi,
 la chanson du'roi Dagobert De
 
 Le bon roi Dagobert
+Eut à monter en chemin d'fer ;
 Le grand saint Eloi
 Lui dit Ô mon roi,:
 — Mieux aimais-je l'arroi
@@ -716,7 +775,7 @@ Le grand saint Éloi
 Lui dit ô mon roi,
 Il est mort à temps,
 Ne pleurez pas tant:
-N'a pas toutes fois
+N'a pas vu toutes fois
 Ses amis parjurer leur foi.
 
 RLn la chanson du roi Dagobert
@@ -725,11 +784,14 @@ Rotr Votait pour monsieur Paul Doumer:; se
 Le grand saint Eloi
 À Lui dit Ô mon roi, DEAR -
 : C'est un député De
-— C'est le grand vice-roi, PL.
+Plein d'activité; —
+C'est le grand vice-roi, PL.
 Soleil levant des Tonkinois. LES
 à J'ai connu beaucoup les Humbert;
 Le grand saint Eloi
+à Lui dit à mon roi, à de
 ce Füûtes-vous ministre Ne
+Ou bandit sinistre?
 be, — Eh non, lui dit le roi, US.
 se Je parle de ceux qui sont rois.
 Umberto, d'Italia: tu ne t'es donc jamais fait:
@@ -772,20 +834,25 @@ Le bon roi Dagobert
 Le grand saint Eloi #8
 Lui dit ô mon roi,
 Courez tant d'amis
-— Ami suis, dif le roi,
+Que semble fourmis; —
+Ami suis, dif le roi,
 Non de leur cœur, mais de leurs voix. Ru.
 
 Le bon roi Dagobert
 Devint ainsi parlementaire;
 ques Le grand saint Eloi,
 Lui dit Ô mon roi,.
+Votre Majesté,
+m'écouter;
 “5 — Je suis sourd, dit le roi;
 : 220 Il pleut sur ma profession d'foi.
 Le bon roi Dagobert
 Devint alors autoritaire;
 Le grand saint Éloi
 Lui dit à mon roi,
-— Aveugle, dit le roi,
+Votre Majesté,
+Veuillez regarder ; —
+Aveugle, dit le roi,
 Je fais, défais, refais la loi.
 ù Imitant un aveugle:
 Ayez pitié d'un pauvre aveugle!
@@ -811,6 +878,7 @@ Battre tant longtemps que beffroi.
 Vient de paraitre
 De l'Académie Française
 Avec 7 compositions dont un portrait d'Émile Zola
+par STEINLEN
 Gravées par FROMENT et PERRICHON
 Une plaquette petit quarto, tirage en noir et rouge,
 100 exemplaires sur vélin à la forme des papeteries du
@@ -831,6 +899,7 @@ Gravées par ERNEST FLORIAN
 Grand et petit quarto, imprimé en quatre couleurs par
 
 l'Imprimerie Nationale, tirage limité à 400 exemplaires
+numérotés.
 Un exemplaire — numéro 1 — sur whatman, contenant
 4 tous les dessins originaux, plus une double collection
 d'épreuves d'artiste, sur japon mince et sur chine;
@@ -887,5 +956,7 @@ série des cahiers. — S'adresser à M. André Bourgeois,
 
 pour deux mille exemplaires de ce quinzième cahier
 le mardi 24 mars 1903.
+
+Le Gérant : CuarLes
 
 À DePnMntE DE Suueswes (E. Paxex, administrateur), 9, rue du Pont. — 7312

@@ -5,7 +5,7 @@ lang: fr
 title: Et vous riez
 author: andre-spire
 isAvertissement: false
-wordCount: 7188
+wordCount: 7191
 ocrSource: "Archive.org s7cahiersdelaquinz08pg leaves 45-133 (printed p.3-89), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 translationNotes: "Le fichier s07-c08--louis-de-gonzague.fr.md contenait par erreur la poésie de Spire (lignes 10–657) et de la matière éditoriale de Péguy (lignes 660–1042), toute attribuée à Péguy. La portion Spire a été extraite ici. La vraie essai *Louis de Gonzague* (le saint) commençant au feuillet 19 du cahier n'est pas dans la source OCR existante et reste à récupérer."
 ---
@@ -1352,6 +1352,7 @@ Aulnes qui coquetez sur le miroir du fleuve,
 Nature reposante où les autres s’apaisent,
 Moi, je voudrais te prendre toute, par mes yeux,
 Je voudrais t’emporter toute, dans mon âme.
+AN à. SCOR)
 
 Ah ! ta sérénité, que peut-elle sur moi ?
 Quand tu veux te créer l’ombre d’une forêt,

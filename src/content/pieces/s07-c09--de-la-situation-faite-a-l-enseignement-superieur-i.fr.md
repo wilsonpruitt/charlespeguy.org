@@ -5,17 +5,22 @@ lang: fr
 title: De la situation faite à l'enseignement supérieur. I
 author: ferdinand-lot
 isAvertissement: false
-wordCount: 37318
+wordCount: 23862
 ---
 .._ Que des mains, que des mains légères............
+
+Ce n'est pas toi que j'attendais...........:........
 
 L'ÉSE _J'ai cueilli cette branche de saule fleurie.......... 40 FER
 
 Etvoici ce que je me suis souvent dit.................
+ROSES
 
-Rens Arrivée la campagne...
+Rens Arrivée la campagne... OR
+à... TOUS
 ne Dans vos longues robes flottantes..........:...... 55 Fe.
 Tenez-vous par la main, jillettes, et marchez...…… 77%
+ne Nuages, nuages,
 nos Ce doigt posé entre mes deux épaules............. 87 #6 À
 Ma barque, lentement descend le filde l'eau...
 
@@ -24,11 +29,16 @@ Nos cahiers sont édités prsseeseeses seen
 Carces PÉeuy. — Cahiers de la quinzaine...
 Éditions sur whatman, et particulièrement abonne- MAS à
 Romain Rolland. — La Montespan, — drame en me.
+prix de la Vie heureuse.
 Septième cahier, cahier de Noël de la septième De.
+Même cahier, page
+Les suppliants parallèles........................
 Nous avons donné le bon à tirer après corrections …
 pour deux mille exemplaires de ce huitième cahier
 et pour vingt-et-un exemplaires sur whatman le mardi
-- Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
+décembre 1905.
+dE Le gérant : CHARLES PÉGUY -
+Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 QUE Suresnes. — Imprimerie ERNEST PAYEN, 13, rue Pierre-Dupont. — 665 46)
 
 il est impossible de suivre honnêtement le mouvement littéraire, le mouvement d'art, le mouvement
@@ -42,6 +52,7 @@ il suffit d'envoyer un mandat de trois francs cinquante
 
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième, de la quatrième, et
 
 de la cinquième série.
 
@@ -64,10 +75,12 @@ le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
 huitième cahier de la septième série; un cahier blanc
 de XXXVI 116 pages; grand jésus; nous le
+vendons deux francs.
 
 de la situation faite
 à l'enseignement supérieur
-: - paraissant vingt fois par an
+en France. : -
+paraissant vingt fois par an
 rue de la Sorbonne, au rez-de-chaussée
 
 Nous avons publié dans nos éditions antérieures et
@@ -84,6 +97,7 @@ de plus succinct; pour savoir ce qui a paru dans les cinq
 dat de cinq francs à M. André Bourgeois, administraæ
 teur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée,: « Paris, cinquième arrondissement; on recevra en retour
 le catalogue analytique sommaire, 1900-1904, de nos Es
+cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une image en bref, un raccourci,
 une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
@@ -106,7 +120,7 @@ avons établi de ce catalogue analytique sommaire.
 Ce petit index alphabétique provisoire, grand
 jésus, forme un cahier très maniable de XII 60 pages
 3 très claires, marqué un franc; ce cahier comptait?
-- comme premier cahier de la septième série et nos
+va - comme premier cahier de la septième série et nos
 À abonnés l'ont reçu à sa date, le premier octobre 1905,
 ._ comme premier cahier de la septième série; toute
 personne qui s'abonne à la septième série, qui est la
@@ -125,9 +139,10 @@ Extrait de ce premier petit index alphabétique:
 É Cahier d'annonces, — un cahier en voie d'épuisement,
 Aulard, — Histoire politique de la Révolution frantas çaise, — extrait de l'avertissement, — un cahier en
 à Joseph Bédier, — sur l'œuvre de Gaston Paris......... #1
-Henri Bergson, — introduction à la métaphysique, —
+Henri Bergson, — introduction à la métaphysique,
+Morale... —
 Émile Boutroux, président du Conseil de direction, — se
-4 discours pour l'inauguration des locaux et pour «
+4 discours lu pour l'inauguration des locaux et pour «
 louverture des cours à l'École des Hautes Études RACE A
 Sociales, — un cahier en voie d'épuisement..........
 ê Collège libre des Sciences sociales, — une annonce, un
@@ -182,7 +197,9 @@ Affaire Hervé, — mémoires et dossiers pour les libertés
 
 ; — — un cahier épuisé, n'est plus mis en
 
-: vente que dans les collections complètes de la troi-
+— — un cahier épuisé, n'est plus mis en :
+
+vente que dans les collections complètes de la troi-
 
 Gustave Hervé, — Le droit des fonctionnaires..........
 
@@ -192,10 +209,13 @@ Hubert Lagardelle, — les Intellectuels devant le socia-
 4 lisme; l'amnistie et les socialistes, —un cahier en voie a
 
 Adolphe Landry, — annonce d'un article, la supersti-
+ton des principes... :..:.!.:.-.:........... un franc,
 Antonin Lavergne, — Jean Coste ou l'instituteur de
 108 village, — un cahier épuisé, n'est plus mis en vente RD:
 à que dans les collections complètes de la deuxième À à
 que - — — Jean Coste, édition Ollendorff............ LA
+
+— — la médaille, — la lettre de
 
 (1 Interpellation Laverlujon, — mémoires et dossiers pour
 
@@ -211,6 +231,7 @@ Paul Mantoux, — /ntellectuels et socialisme, — une à
 
 neuvième cahier é A la septième série
 Henry Michel, — Edgar Quinet........... deux francs 2 9 #4 ne!
+ne Le Palais du Peuple, dossier................. un franc
 TA Gaston Paris, — avec un portrait de Gaston Paris;
 Gaston Paris, Jaufré Rudel, une étymologie...
 Jean Perrin, — annonce d'un article Le principe d'équivalence et la notion d'énergie, annonce du livre Les
@@ -235,7 +256,10 @@ les Universités Populaires, 1900-1901, I. — Paris etban- er:
 En Textes ‘et documents, — congrès des U. P. mai 1904... à Ro!
 Albert Valès, — une bibliographie pour le cahier
 
+near ;
+
 Extrait de cette première table analytique très som- A
+maire :
 Deuxième cahier de la sixième série, un cahier jaune de
 XXXVI 152 pages, grand jésus, bon à tirer du mardi
 ALexIS BERTRAND. — L'égalité devant l'instruction,
@@ -246,6 +270,7 @@ un tableau de la correspondance partielle entre l'enseignement des Lycées et ce
 
 Quatrième cahier de la sixième série, un cahier jaunede LE
 LII 180 pages, grand jésus, bon à tirer du mardi
+novembre 1904..................... trois francs cinquante,
 RaouL ALLIER. — L'enseignement primaire des ind
 gènes à Madagascar; une erreur; vieillerie condamnée;
 alarme inutile; une originale tentative; changement de
@@ -258,6 +283,7 @@ organisant le service de l'enseignement des indigènes à
 
 Jex Dixième cahier de la sixième série, un cahier jaune de
 XII+276 pages, grand jésus, bon à tirer du mardi dus:
+février 1905........................ trois francs cinquante LE
 -BrenNN. — Yves Madec professeur de collège;
 Charles Péguy, — un nouveau Jean Coste;
 lation; Hôtel des Blés; premières classes; en garni; répétiteurs de collège; scènes d'intérieur; chez Têtu; un tri
@@ -282,13 +308,15 @@ je me permets d'attirer l'attention de toutes ces per- de:;
 sonnes sur ce que ces cahiers fonctionnent de plus en
 . plus comme une revue, comme un périodique, comme “4
 4 une collection, comme un organe d'enseignement supé- 1]
-1% rieur. Je veux dire notamment par que les questions te
+1% rieur. Je veux dire notamment par là que les questions te
 24 y sont traitées en elles-mêmes et pour elles-mêmes,
 sans aucun souci de vulgarisation. à
 Particulièrement aux bibliothécaires je demanderai
 ne: qu'ils fassent abonner à ces cahiers les bibliothèques
 dont ils ont la charge et la responsabilité. On peut
 nn. considérer une bibliothèque publique et même privée Wie
+
+ou comme un instrument de science ou comme un
 
 instrument, comme un organe d'enseignement.
 Comme instrument de science, au seul sens que nous
@@ -306,6 +334,7 @@ introuvables ou inaccessibles.
 Comme instrument de culture et comme organe d'enseignement et de renseignement, nos cahiers publient
 régulièrement des études qui n'ont jamais cessé d'être
 sérieuses, des œuvres qui n'ont jamais cessé d'être
+attentives.
 Une bibliothèque publique ou privée qui est abonné
 aux cahiers reçoit automatiquement, constituant une #3
 série annuelle, et recommençant pour chaque série
@@ -337,6 +366,7 @@ s'abonnaït rétrospectivement à la sixième série le
 recevait, par le fait même de son abonnement, en tête
 de la série; nous l'envoyons contre un mandat de
 cinq francs à toute personne qui nous en fait la
+demande.
 Pour le recevoir, il suffit donc d'envoyer un mandat
 3 de cinq francs à M. André Bourgeois, administrateur
 1 des cahiers, 8, rue de la Sorbonne, rez-de-chaussée,
@@ -369,6 +399,7 @@ de Lorraine, (954-991). Paris, Bouillon, 1891, un volume
 Études sur le règne de Hugues Capet et la fin du dixième
 
 ; siècle. Paris, Bouillon, 1903, un volume grand in-octavo,
+pages ; :
 
 Fidèles ou vassaux? Essai sur la nature juridique du lien He”.
 
@@ -382,6 +413,9 @@ ce qu'il devrait être. Paris, Welter, 1892, un volume
 
 de la situation faite LIENS
 à l'enseignement supérieur
+n'a mens
+
+À DU MÈME AUTEUR ne:
 
 en vente à la librairie des cahiers Un: je
 La Faculté de Philosophie en Allemagne et les Facultés
@@ -444,10 +478,13 @@ Ces études, qui paraissent aujourd'hui, étaient ache- TASSE
 vées depuis un an. Les sommes consacrées par l'État Mt:
 à l'Enseignement Supérieur n'ayant point été accrues,
 Les conclusions n'ont pas à subir de modifications ha:
+sérieuses.
 
 On a profité de cet ajournement pour ajouter une
 annexe sur le Budget du Matériel en France et en
+Allemagne.
 Un dernier mot. — Une bonne part de ce cahier, la (EURE
+ne RES,
 plus utile sans doute, est faite de chiffres. L'intérêt
 7 principal de cette étude est, je crois, de montrer que la
 méthode de la statistique comparée permet de révéler Di:
@@ -469,6 +506,7 @@ catholiques. C'est ainsi que Güttingen a en propre
 560.741 marks de revenu annuel, Leipzig 1.178.693
 Cela n'empêche pas l'État prussien de donner à Gôttingen un supplément de 634.954 marks, l'État saxon Ne
 d'ajouter 2.008.248 par an à la fortune colossale de:
+Leipzig.
 Mais ces Universités sont loin d'être les plus nombreuses. Celles qui sont récentes n'ont presque aucune
 fortune personnelle. La plus pauvre est Berlin avec
 12.000 marks de rente! Cet exemple devrait donner à
@@ -485,6 +523,7 @@ n'y peuvent vivre que par l'État.
 Déduction faite de ces deux sources de revenus, les
 Universités allemandes touchent annuellement des on
 différents Etats du « Bund
+à PIRE SE ;
 Mettons en regard ce que dépense l'État français, non:
 à seulement pour ses 15 Universités, mais pour tout seignement Supérieur: Le dernier Compte définitif du
 Budget du Ministère de l'Instruction publique qui ait
@@ -492,6 +531,7 @@ Budget du Ministère de l'Instruction publique qui ait
 ne Chapitre 10. Universités et Observatoires universitaires. TE
 ‘si — 11. Universités et Observatoires
 (1) 400.000 marks donnés par l'Empire, 610.000 par la province
+d'Alsace-Lorraine.
 (2) Dont 3.650.125 francs pour l'Université de Paris. Ainsi, notre à
 50 grande Université est, dès l'heure actuelle, serrée de près non seuD lement par Berlin (3.406.000 marks), mais par Leipzig (3.369.000
 marks). Enfin, Halle et Gôttingen réunis ont presque autant de
@@ -500,11 +540,13 @@ marks). Enfin, Halle et Gôttingen réunis ont presque autant de
 
 — 13. Facultés dont les dépenses don-;
 nent lieu à des comptes avec
-— 19. Ecole des Langues Orientales. à
+les villes —
+19. Ecole des Langues Orientales. à
 — 20. École des Langues Orientales.
 — 21. École des Chartes. Personnel... 60.482
 Le total de ce que consacre vraiment l'État en France
 à l'Enseignement supérieur atteint donc 16 millions
+en chiffres ronds.
 L'Etat Français distribue donc 10 millions de
 moins que les États Allemands à son enseignement
 supérieur, privé déjà des 5 millions et demi de revenus!
@@ -531,12 +573,14 @@ de l'Enseignement Supérieur. On y voit (pages 252 et
 ont accordé 1° aux quinze Universités, en général,
 342.137 francs de subventions, 2° en outre, aux Facultés,
 1° les revenus des Universités, droits d'études, d'inscriptions, de bibliothèques, de travaux pratiques, de
+droits d'examens purement universitaires, publications,
 
 etc., ont produit la somme de 2.699.091 francs, 2° les reve-
 … nus, publications, opérations de laboratoire, ont donné
 pour les Facultés, en particulier, la somme de
 Ces deux catégories de ressources ajoutées au budget
 de l'État donnent un total de revenus de 19 millions
+francs.
 
 Ce n'est pas tout: l'enseignement médical distribué
 (x) Noter que les 16 millions que coûtent les Universités, ete.,
@@ -552,6 +596,7 @@ Faisons état de ces subventions et aussi des rétribufie tions payées par les 
 : gelehrten Welt, chez K. Trübner à Strasbourg, année
 de "Marseille ELLES
 Ce qui, joint au total précédent, donne 21 millions
+francs.
 Ainsi, les divers établissements d'enseignement supé-?
 rieur Français ont, tout compris, en chiffres ronds à
 (1) Les villes qui ont l'astérisque sont sièges d'universités.?
@@ -568,6 +613,7 @@ de l'Allemagne. Mais pour la Prusse, qui compte
 moitié du total, je trouve 542.400 marks, soit 677.000
 francs (2) pour le traitement des professeurs. En évaluant pour tout l'Empire l'ensemble des traitements à
 1.500.000, on ne s'écartéra pas trop, je crois, de la réalité. Quant au matériel, il n'est pas très important et
+peut être négligé.
 C'est donc 1 million et demi à déduire du total allemand pour le comparer utilement au total français, soit
 35 millions et demi.
 La déduction de notre côté des 107.050 francs que
@@ -583,7 +629,7 @@ France, j'ai fait flèche de tout bois; pour l'Allemagne, je me suis
 presque tout l'enseignement supérieur allemand. Néanmoins, il Par
 178 reste des lacunes du côté allemand.
 au Ainsi j'ai omis les cours supérieurs de Francfort, Cologne, y
-; Hambourg, etc. les budgets de ces établissements ne sont pas
+; Hambourg, etc. Or les budgets de ces établissements ne sont pas
 insignifiants. A Francfort 1° l'Akademie für Sozial-und-Handelswis-
 À senschaften avait, en 1903, un budget annuel de 165.000 marks;
 
@@ -591,10 +637,10 @@ Ne nous étonnons plus de la langueur dont sont
 frappées chez nous presque toutes les branches de
 la Science. Parcourez un de ces Annuaires ou Jahrbücher où sont catalogués des travaux, livres et articles.
 parus dans un domaine spécial pendant l'année écoulée.
-Tout le monde est frappé de la rareté des noms fran-
+Tout le monde est frappé de la rareté des noms français.
 En Psychologie expérimentale vous n'en trouverez pas
 un sur dix.
-En Philologie classique un sur vingt ou sur cin-
+En Philologie classique un sur vingt ou sur cinquante.
 En Philologie orientale un sur cent (je n'exagère pas).
 Dans beaucoup de branches de l'histoire naturelle,
 la proportion des noms français est très faible. Pour
@@ -607,6 +653,7 @@ l'Histoire ancienne (gréco-romaine et orientalisme) toute
 comparaison devient impossible. Pour un livre ou un
 article français qui paraît, vous en trouverez cinquante
 en allemand (je ne parle, bien entendu, que de travaux
+scientifiques).
 2 l'Institut für experimentelle Therapie, 54.750 marks. A Cologne, le
 Zoologischer Garten a 300.000 marks par an. À Hambourg, lObservatoire dispose de 350.000 marks, l'Institut Municipal de Chimie,
 de 65.000; l'institut de Physique, de 50.000; l'Institut de Botanique,;
@@ -650,6 +697,7 @@ pays n'offre l'équivalent.
 
 Déduction faite de Berlin, les vingt Universités de À
 l'Allemagne possèdent un revenu annuel de 32 millions À
+francs.
 
 Retranchons 1 million et demi pour les Facultés
 de théologie, il n'en demeurera pas moins établi que,
@@ -702,6 +750,7 @@ appliquée, auprès des Facultés des Sciences de Nancy, À
 Lyon, Lille, Marseille, Bordeaux, Grenoble. Encore les:
 frais nécessités par ces créations ont-ils été supportés à
 en majeure partie par les Villes, les Universités, les
+particuliers.
 Qu'est-ce que cet effort, — si minime, — en comparaison des créations gigantesques de nos voisins?;
 On peut se féliciter que ce procédé ait valu à l'État
 français des économies. (1)
@@ -714,7 +763,7 @@ d'installation qu'eût entraînés le projet sur la Réforme
 du baccalauréat, si la Direction de l'Enseignement Supé-;
 L'État refusant de rien faire depuis la loi de juillet 1896, les
 Facultés se sont endettées. Leurs faibles ressources sont toutes
-engagées, — à la veille de la loi militaire qui les appauvrir.
+engagées, — à la veille de la loi militaire qui va les appauvrir.
 Est-ce si intelligent de la part de l'Etat? En Allemagne les Etats
 prennent presque tout à leur charge.
 
@@ -739,6 +788,8 @@ jusqu'au bout. Dans combien de nos Facultés les professeurs de zoologie, de bot
 seuls, sans maîtres de conférences pour les décharger de
 l'humble besogne du P.C.N. et leur permettre de
 
+vaquer à leurs occupations scientifiques !
+
 L'État français, ici encore, est resté fort au-dessous de
 son devoir.
 
@@ -747,6 +798,8 @@ On entend parfois au Parlement et dans les harangues
 É blique qui a rénové notre Enseignement Supérieur. La
 vérité c'est qu'elle est restée bien en arrière de ce
 É qu'ont fait, sans tant le crier, tous les royaumes et duchés germaniques.
+
+CHAPITRE
 
 Les Facultés des Lettres et des Sciences de.
 en France et en Allemagne
@@ -776,10 +829,11 @@ plus besoin. Il ne cesse jamais jusqu'à sa mort de à
 figurer sur l'affiche de la Faculté. Néanmoins, je me
 suis abstenu de compter dans ma statistique les vieux
 professeurs ordinaires qui « ne lisent pas comme
+-on dit.
 s'entend du professeur « extraordinaire ». Il complète, enrichit, l'enseignement du professeur ordinaire, -
 mais ce n'est pas un suppléant. Il a bien une chaire
 à lui, quoique celle-ci soit moins rétribuée et moins
-considérée, et dotée, d'ailleurs, de prérogatives moin-
+considérée, et dotée, d'ailleurs, de prérogatives moindres.
 s'entend des privatim docentes ou « privat-dozents
 jeunes savants qui obtiennent de la Faculté le droit de
 professer à leurs risques. Ils n'ont pas de rétribution.
@@ -850,6 +904,7 @@ Le « chargé de cours » occupe une chaire de professeur titulaire, mais il n'e
 jeune encore pour l'emploi, soit surtout parce que
 l'Administration juge commode de faire une économie
 en baptisant « chargé de cours » un titulaire qu'elle
+paye moins.
 
 Le « chargé de cours complémentaires » enseigne des
 
@@ -858,6 +913,7 @@ choses qui paraissent moins fondamentales (on ne sait
 généralement pas pourquoi). C'est vraiment un profes
 On voit que toutes les catégories précédentes re- A
 présentent des professeurs « extraordinaires ». C'est
+l'ensemble du personnel de la deuxième et de la troi-
 sième colonne du tableau français qu'il faut assimiler à..
 celui de la deuxième colonne (E) du tableau allemand,
 
@@ -868,6 +924,7 @@ mettent pas de pourvoir d'une chaire magistrale.
 Le principal avantage que confère le titre « adjoint »
 n'est pas d'ordre pécuniaire: il assure la sécurité. Le
 « maître de'‘conférences » n'est en effet nommé que pour
+un an. Il suffirait à un ministre de ne pas renouveler 2e
 cette sorte de délégation pour ruiner absolument lave
 nir d'un maître de conférences. (1) En fait, ce renouvel-
 (r) Pendant « Affaire se doute-t-on que les maîtres de conférences qui signaient les protestations de l'Aurore risquaient leur
@@ -900,7 +957,7 @@ même les « dozents » sont nommés par les Facultés et
 non par le ministre. Ils le sont pour cinq ans et leurs
 fonctions sont renouvelables indéfiniment. Il n'existe
 pas à Berlin de bureaux d'où des fonctionnaires inconnus
-puissent frapper sournoisement des gens qui leur déplaisent. En France, au contraire, on a un maître de
+puissent frapper sournoisement des gens qui leur déplaisent. En France, au contraire, on a vu un maître de
 conférences enlevé à une Faculté malgré les protestations indignées de ses collègues et replongé dans le
 « secondaire ». Impossible de savoir d'où venait cette
 mesure prise rue de Grenelle à l'instigation d'inconnus.
@@ -916,6 +973,7 @@ Je n'ai rien dit des « chargés de conférences ». Ce
 ; nant une rétribution très minime (1.500 à 2.000 francs,
 1 moins au besoin), ils aident le professeur titulaire dans
 É sa tâche purement scolaire. Aussi les utilise-t-on géné-:
+À ralement en latin, français, allemand, etc., à corriger
 les thèmes, versions, dissertations des étudiants peu:
 
 avancés. L'Administration aime à employer pour les
@@ -931,13 +989,13 @@ genre sont parfaitement misérables. Un professeur de
 Faculté doit tout son temps à la Faculté, sous la double
 forme d'enseignement et de travaux originaux.
 
-En bonne justice, je n'aurais pas compter à la
+En bonne justice, je n'aurais pas dû compter à la
 colonne 3 les « chargés de conférences dont l'activité
 scientifique est, par la force des choses, (2) inférieure à
 
 . celle d'un simple dozent allemand. Je l'ai fait pour ne
 pas sembler ignorer l'organisation française, mais j'ai
-marqué d'un astérisque, chaque fois que j'ai les
+marqué d'un astérisque, chaque fois que j'ai pu les
 reconnaître, les « chargés de conférences » qui, véritablement, ressortissent du « Secondaire » et non du
 « Supérieur ». Il ne faudra donc pas oublier que les
 chiffres de la troisième colonne du tableau français
@@ -950,6 +1008,7 @@ que celle d'un « rédacteur » dans une administration publique.
 
 (2) Ce n'est nullement leur faute. Je n'incrimine personne et ne
 critique pas des gens de valeur et de conscience. — Je n'en veux
+qu'au système.
 
 parmi le personnel de la Faculté en Allemagne, ne l'ont
 pas été davantage sur le tableau français.!
@@ -1002,6 +1061,7 @@ plus d'enseignement. Une exception doit être faite
 pour la « Psychologie expérimentale ». Aussi avonsnous joint le personnel qui traite de cette science dans
 la troisième section au professeur de la quatrième
 section qui enseigne la « Structure du système nerveux
+central ».
 Il fallait aussi, dans la répartition, ne pas se laisser
 tromper par des dénominations traditionnelles mais
 inexactes. Ainsi la « Géographie historique » n'est pas
@@ -1042,6 +1102,8 @@ aux Facultés des Lettres et des Sciences. Les autres conservent
 leur dénomination de « maîtres de conférences ». Nous avons tenu
 compte de ce décret en dressant notre tableau.
 
+assimilés respectivement aux professeurs titulaires,
+
 professeurs-adjoints, maîtres de conférences et chargés
 de cours complémentaires de la Faculté des Lettres.
 Mais, tandis qu'un professeur titulaire de celle-ci touche
@@ -1071,6 +1133,8 @@ aucun grade du premier et il n'a aucun avantage en
 
 É perspective. Enseignât-il trente ans, cela ne lui vaudrait pas la moindre faveur.
 Dernière remarque, la plus délicate de toutes: L'unité. À
+
+st à RES
 
 professorale française vaut-elle l'unité allemande?
 Scientifiquement oui, le plus souvent. Mais au point de
@@ -1120,6 +1184,8 @@ A Paris même, il n'y a absolument aucun lien entre les
 
 . plémentaire à Lyon et un cours libre de 12 leçons par an à
 
+Poitiers.
+
 professeurs qui l'enseignent, l'un au Collège de France, 8)
 
 l'autre à la Faculté, un troisième à la 4 section de
@@ -1154,6 +1220,8 @@ dont 65 « professeurs ». (1) Il y a donc une légère augmentation à la fois 
 
 France, je relève une petite augmentation à Paris (trois), » mais le total de la province (vingt-deux) n'a pas bougé.
 
+ANTIQUITÉS GRÉCO-ROMAINES
+
 ne En Allemagne on réunit sous le titre de Alterthums-
 
 wissenschaft l'étude des langues, littératures, institu-
@@ -1164,7 +1232,7 @@ Pour la langue et la littérature, la Philologie au
 
 . Sens strict, le total allemand 8% (dont 69 professeurs),
 
-Voyez la Reoue Internationale de l'Enseignement du 15 sep-
+Voyez la Reoue Internationale de l'Enseignement du 15 septembre 1896.
 
 n'a pas sensiblement varié. En 1896, on relevait un
 total de 82 (dont 65 professeurs). En France, le total
@@ -1223,12 +1291,15 @@ professeur d'archéologie. J'ai relevé pour 1903, en
 +. Collège de France, etc., dans l'Archéologie plutôt que dans l'Hisn.. toire. Nous avons mis sous ce dernier chef l'Épigraphie, qui est une
 science auxiliaire de l'Histoire et non une branche de lArt.
 
+HISTOIRE MÉDIÉVALE ET MODERNE
+
 J'ai signalé à la « Société d'histoire moderne »
 développement qu'a pris l'enseignement de l'histoire
 moderne et contemporaine dans les Universités allemandes en même temps que l'histoire du Moyen-Age
 conservait tout son éclat. Dans des Universités secondaires on trouve, pour l'époque qui s'étend du dixhuitième à la fin du dix-neuvième siècle, un professeur
 ordinaire, un extraordinaire, un ou deux dozents.
 L'histoire du Moyen-Age possède aussi toujours un ou à
+deux spécialistes.
 En 1896, l'Allemagne comptait déjà 104 maîtres (dont
 71 professeurs) pour l'histoire médiévale et moderne. À
 En 1904, ce total monte à 120 (dont 78 professeurs).
@@ -1249,16 +1320,17 @@ France aussi les professeurs demandaient de loin en loin des
 congés, que les professeurs et dozents en congé (dont mon contradicteur) n'avaient pas été portés dans ma statistique. Celle-ci
 subsiste donc.
 
-gnement celui de la Géographie et le professeur d'histoire médiévale celui de l'Antiquité! Enfin, deux Universités, Aix et Grenoble, n'ont pas de professeur d'his-
+gnement celui de la Géographie et le professeur d'histoire médiévale celui de l'Antiquité! Enfin, deux Universités, Aix et Grenoble, n'ont pas de professeur d'histoire médiévale.
 Combien plus grave est la situation de la France au
-( Déjà Paris est, — faute d'organisation, — fort inférieur
+point de vue de l'Histoire de l'Art! (
+Déjà Paris est, — faute d'organisation, — fort inférieur
 - à Berlin. Quant à la province, c'est lamentable. Deux à
 maîtres de conférences, l'un à Lille, l'autre à Lyon; à
 Toulouse une leçon hebdomadaire d'un professeur de
 lycée, — et c'est tout!
 Je relevais en 1896 pour l'Histoire de l'Art moderne
 compris l'art musical. Néanmoins il existait encore
-six Universités ne possédant point cet enseigne-
+six Universités ne possédant point cet enseignement
 Rostock). Toutes ont comblé cette lacune et celles
 même qui possédaient déjà cet enseignement l'ont déveN loppé. En sorte qu'en 1904 on trouve 38 maîtres (dont
 professeurs), non compris l'art musical.
@@ -1287,6 +1359,7 @@ madaires professés d'un bout de l'année à l'autre. Comture parez à ce que do
 ses trois professeurs extraordinaires fouillant méthodiquement l'histoire musicale de tous les payset detoutes
 les époques, à raison de cinq, six, huit heures par se
 maine! Il y a là-bas une organisation; chez nous on
+n'en trouve aucune.
 Inutile de parler de la province française, c'est le
 néant. Pas un cours, pas une conférence!;
 (1) J'avais dit vingt-six dans ma communication à la Société
@@ -1319,6 +1392,8 @@ dozent, enseignent l'histoire de l'art moderne.
 
 (4 Seules la France et l'Espagne font exception en Eu-
 
+rope.
+
 He. Cet enseignement s'est encore développé en Allemagne dans les dernières années, les deux seules Uni-
 13 versités qui ne le possédaient pas ont comblé la lacune.
 - Le nombre des professeurs a passé de 19 à 25 et les
@@ -1329,6 +1404,7 @@ LA (1) Dans le tableau on a compté un professeur à Dijon. Ce n'est
 ; du nue à laquelle se joint un enseignement artistique.
 
 pas avoir de professeur de géographie (Besançon, Cler-
+mont, Dijon, Grenoble, Poitiers).
 Langue et littérature allemandes. — Jusqu'àlafin
 du dix-neuvième siècle dans l'enseignement de la Philo-
 . logie germanique, l'histoire de la langue et l'étude de
@@ -1345,11 +1421,15 @@ Le total 74 n'a pas changé sensiblement depuis huit
 ans (75 en 1896) mais le nombre des professeurs a passé
 de 45 à 55, dix dozents ayant obtenu des chaires.
 ; En France, la langue et la littérature allemandes ne
+peuvent naturellement avoir autant d'extension qu'au
 delà des Vosges. Toutefois, on peut regretter que l'organisation soit encore défectueuse. À Paris, deux professeurs de la Faculté des Lettres ne peuvent suffire à
 la tâche de guider une masse de candidats à l'agrégation,
 (1) Le total français doit être augmenté de la chaire de géographie physique, bien que celle-ci soit placée à la Faculté des
+Sciences.
 
-( à la licence, au certificat; tandis qu'à l'École Normale
+Un à CRU (
+
+à la licence, au certificat; tandis qu'à l'École Normale
 le maître de conférences n'a affaire qu'à une poignée
 . d'élèves. Au Collège de France l'auditoire est irrégulier
 et disparate.
@@ -1400,10 +1480,12 @@ françaises » sont surtout littéraires.
 
 , Au point de vue « littéraire » Paris est suffisamment
 bien pourvu mais pas mieux que Berlin. La province
-française ne l'est pas si bien qu'on pourrait croire. À
+française ne l'est pas si bien qu'on pourrait croire. Vu À
 la richesse et l'importance de notre littérature il est
 impossible à un seul homme de l'embrasser toute
+entière. Chaque professeur aurait besoin d'être doublé
 d'un maître de conférences, ce qui n'a lieu ni à Caen,
+ni à Dijon, ni à Grenoble, ni même à Lyon. A Nancy, à
 Besançon, on n'a pas voulu faire les frais d'une maîtrise À
 de conférences et on fait appel à un professeur du lycée.
 
@@ -1432,6 +1514,7 @@ pour enseigner l'histoire de la langue française tandis
 ont été réalisés chez nous en ces dernières années.
 Néanmoins il reste encore à faire. Le dédoublement de la
 chaire anglo-italienne de Montpellier, — par exemple,
+a. — s'impose.
 À III. Signalons comme curiosité que l'enseignement de la
 
 langue et de la littérature provençales est plus développé
@@ -1468,6 +1551,7 @@ tous ces établissements se borne-t-on à enseigner les;
 en France (tandis qu'elle l'est à Leipzig, à Berlin, à Bonn, » à Breslau, etc), sauf à l'École des Hautes Études,
 les années où le professeur de grammaire comparée
 prend cette science comme objet de son enseignement.
+SANSKRIT ET LINGUISTIQUE COMPARÉE
 J'ai réuni sous ce titre commun les deux choses
 À pour me conformer à un usage suivi encore en Alle-
 ï magne même. Par économie on a confié longtemps ces
@@ -1499,6 +1583,7 @@ indianiste (au Collège de France), secondé par un
 1 opposer aux 30 indianistes de l'Allemagne. Il n'existe:
 (1) J'en relève une trentaine contre une vingtaine seulement de
 « grammairiens ». Ces chiffres sont naturellement approximatifs.
+LANCE TENT
 
 pas un pays au monde, j'entends un pays civilisé, où,
 dans ce domaine, l'on soit tombé aussi bas que chez nous. "1
@@ -1520,6 +1605,7 @@ même pas se douter de cette importante lacune. il
 La Philologie iranienne (Perse, Afghanistan) est
 enseignée en Allemagne par les indianistes et les indogermanistes. En France, cette science fait l'objet d'une
 heure de cours par semaine, professé par le directeuradjoint de linguistique comparée de l'école des Hautes
+Études.
 (1) Il y en outre, à Nancy et à Bordeaux, deux maîtres de conférences de « grammaire mais leur enseignement est, je-crois,
 plus philologique que linguistique; aussi les ai-je comptés parmi
 les philologues. Ki.
@@ -1549,20 +1635,24 @@ Constantine et d'Oran, on voit combien notre total est
 surtout dans les Facultés de théologie qui ne comptent pas moins
 de 39 maîtres (dont 32 professeurs) pour les langues sémitiques. Ces
 è Facultés de théologie enseignent non seulement l'hébreu et le
-syriaque, mais parfois aussi Varabe et l'assyriologie. Au total -
+1e syriaque, mais parfois aussi Varabe et l'assyriologie. Au total -
 PAllemagne compte dans son enseignement supérieur plus de
 1 80 professeurs pour les langues sémitiques.
 
+« : RME: à
+
 personnel, à tous les peuples d'Europe et d'Amérique(1)
 sans exception, inférieurs même à l'Espagne, car les a
-pauvres Universités espagnoles ont du moins leur pro-
+pauvres Universités espagnoles ont du moins leur professeur d'arabe.
 Et nous sommes les maîtres de l'Afrique du Nord et,
 en Syrie, la nation encore prépondérante! (2) Notre 1}
 infériorité n'est explicable, comme toujours, que par
 lexcessive ignorance de l'Administration de la rue de
+Grenelle.
 On lira plus loin qu'il paraît impossible d'introduire
 - d'une manière scientifique l'enseignement de l'Histoire
 de la Sociologie religieuse sans l'appui des langues
+orientales.
 l'Extréme-Orient. — Les trois langues principales
 sont le Chinois, l''Annamite, le Japonais, cette dernière;.
 totalement différente des deux premières. En dehors de;
@@ -1582,6 +1672,7 @@ jamais écrit, c'est un patois pour celui qui le parle. Quand il prend
 le roseau, fût-ce un marchand de dattes, l'Arabe écrit l'arabe littéraire. Ajoutons que l''Européen qui ne saurait que la langue vulgaire,
 sans posséder la languë savante et littéraire, ne jouirait d'aucune
 estime, pas plus que chez nous un paysan qui ne saurait que son
+patois,
 
 être la plus heureuse création de M. Doumer en Indo-
 
@@ -1600,9 +1691,11 @@ les autres branches de l'orientalisme. Paris compte un
 
 nombre très respectable d'égyptologues. La province
 a une conférence Lyon) et une autre se trouve à
+Alger.
 
 L'Allemagne n'a pas tout concentré à Berlin. Cette
 science est aussi représentée à Leipzig, Munich, Bonn,
+Strasbourg.
 
 Il est évident que notre école du Caire n'a point de
 débouchés suflisants et qu'il y aurait lieu de répandre
@@ -1627,6 +1720,7 @@ etcomme méthode, et comme programmes, et comme personnel. Pas d'enseignement de
 souvent en province non à un spécialiste mais à un
 éviter de payer un homme compétent. De même pour
 l'économie industrielle. La Science financière, la Statistique, mal enseignées en province, ou même pas du
+tout.
 
 Le résultat le voici: la province française n'a pas
 plus de 12 à 15 professeurs ou agrégés à opposer aux
@@ -1654,6 +1748,7 @@ les Sciences économiques.
 
 cernent, comme toujours, Paris. La province s'en tire
 <omme elle peut, c'est-à-dire fort mal.
+DIVERS
 On a omis, dans les deux tableaux, un certain
 nombre d'études parce que n'étant représentées que par
 un nombre très restreint de maîtres elles auraient obligé,
@@ -1684,11 +1779,14 @@ comparables, de faire abstraction des « lehrer » de
 seignement analogue se donne chez nous, bien qu'avec
 moins d'ampleur, dans les Facultés de Droit, — en retranchant de notre côté les trois ou quatre chaïires similairés
 du Collège de France et de la Faculté des Lettres de
+Paris.
 Ces précautions prises, on arrive à chiffrer, pour ce
 que nous appelons Faculté des « Lettres au total:
 Allemagne: 772 maîtres de tous ordres, dont
+rétribués.
 France: 363 maîtres de tous ordres, tous rétribués
 (tout compris, Facultés des Lettres, Collège de France,
+Ecoles Spéciales).
 On le voit, même en faisant abstraction des
 privat-dozents de l'Allemagne, il reste à nos voisins une
 supériorité numérique qui dépasse le chiffre de 200 professeurs.
@@ -1697,15 +1795,21 @@ L'augmentation dans ce faible espace de temps a
 dépassé le chiffre de 100 et il est remarquable qu'elle
 porte en entier sur le personnel rétribué.
 En France, en 1896, nous avions 318 maîtres de tous:
-Nous, qui aurions beaucoup à faire pour rattraper
+ordres.
+Nous, qui aurions eu beaucoup à faire pour rattraper
 nos rivaux, nous avons augmenté notre personnel dans
 des proportions sensiblement plus faibles. Il est clair
 qu'à marcher de ce train nous perdons notre rang de
+
+puissance scientifique.
+
+DEUXIÈME SECTION
 
 Les Facultés des Sciences françaises
 et les Philosophische Fakultaeten d'Allemagne;
 (Mathematisch-Physikalische Abtheïlung)
 La comparaison entre les deux pays est rendue
+malaisée :
 1° par le fait que chez nous les Facultés des
 Sciences servent d'écoles techniques, alors qu'en
 Allemagne il existe pour la chimie industrielle,
@@ -1730,10 +1834,15 @@ etc., dont la place est, chez nous, à l'École de Pharmacie
 ou dans les Facultés mixtes de médecine et pharmacie.
 On peut admettre que ces deux catégories d'enseigne-!
 ment (P. C. N. français, d'une part, enseignement pharmaceutique allemand de l'autre) s'équivalent à peu près
+numériquement.
 3° Bien plus délicate est la question de ce que nos
+voisins appellent Landwirthschaft, « Économie agraire
 On comprend sous ce nom quantité de choses: chimie
+agricole, zoologie technique, biologie végétale, élevage,
+- horticulture, forêts, exploitation, économie agricole,
 science de l'ingénieur, médecine vétérinaire, etc. Ces
 différentes branches s'étudient chez nous dans des
+écoles spéciales (Institut agronomique, écoles d'agriculture, écoles vétérinaires, etc.).
 Mais il existe aussi dans presque toutes les Universités
 une ou deux chaires de chimie agricole, de botanique;
 agricole, etc. Le plus simple sera de déduire ces enseignements du côté français et de ne tenir aucun compte
@@ -1783,7 +1892,7 @@ il est évident qu'elles n'ont pas un besoin, — du moins
 très urgent, — de chaires nouvelles. Un petit nombre
 (1) C'est du moins ce qu'on entend dire. Il me reste un doute.
 
-Es de maîtrises de conférences représente leurs deside-
+Es de maîtrises de conférences représente leurs desiderata.
 
 È - De 1896 à 1904, le total français (Paris et province) n'a
 
@@ -1791,7 +1900,9 @@ pas bougé d'une façon appréciable. Le total allemand
 
 (passant de 89 chaires à 95), s'est un peu plus élevé.
 
-; On voit que Paris ne l'emporte que de bien peu sur
+PHYSIQUE GÉNÉRALE ET APPLIQUÉE ;
+
+On voit que Paris ne l'emporte que de bien peu sur
 
 Berlin et lui est même inférieur si l'on fait entrer en
 
@@ -1812,7 +1923,9 @@ la comparaison n'apparaît pas désavantageuse pour
 de province, 13 se consacrent à la physique industrielle,
 représentée en Allemagne par un nombre infiniment plus élevé de chaïires dans les Technische Hoch-
 
-: Enfin, l'augmentation de 4 à 5 unités effectuée en
+schulen. :
+
+Enfin, l'augmentation de 4 à 5 unités effectuée en
 
 : France (Paris et province), depuis 1896, est, proportion-
 
@@ -1830,6 +1943,8 @@ particulièrement l'électrotechnique, nous avons encore
 
 : pas laisser s'élargir encore l'intervalle qui nous en
 
+sépare.
+
 La supériorité de l'Allemagne devient ici tout à fait
 écrasante. En 1896 déjà, elle possédait, rien que dans
 ses Universités (abstraction faite du copieux personnel
@@ -1842,12 +1957,16 @@ comme nos Facultés (surtout Nancy, Lyon, Lille) font
 fonction « Écoles techniques l'augmentation est
 encore insuffisante. La Chimie industrielle et agricole
 aurait besoin d'être plus vigoureusement développée en
+province.
+
+MINÉRALOGIE, GÉOLOGIE,
 
 En théorie on doit distinguer les Études minéralogiques (cristallographie, pétrographie) de la Géologie et
 de la Paléontologie. Dans la pratique cela est difficile, en Allemagne comme en France, ces sciences étant
-confiées par économie à l'enseignement d'un seul pro-
+confiées par économie à l'enseignement d'un seul professeur.
 
 Paris, par le nombre du personnel, l'emporte sur
+Berlin.
 
 La province, avec 24 professeurs de tous ordres, est
 visiblement inférieure à la province allemande, toutes.
@@ -1887,15 +2006,19 @@ La Géographie physique n'a en France qu'une seule
 chaire, à Paris. On est étonné de ne pas trouver même
 une simple maîtrise de conférences dans des localités
 comme Grenoble, etc., qui n'ont pas davantage de professeur de géographie générale à la Faculté des Lettres.
-On comprend très bien que où existe ce dernier:
+On comprend très bien que là où existe ce dernier:
 enseignement on juge d'un luxe dispendieux d'entretenir un maître de conférences à la Faculté des Sciences.
 Mais n'avoir pour la Géographie aucun enseignement
 
 (1) Le total allemand semble avoir baissé de 1896 à 1904 (62 au:
 lieu de 65) mais, en réalité, le personnel rétribué a augmenté: 47 au
 
+lieu de
+
 ni dans l'une ni dans l'autre Faculté, c'est vraiment trop à
 peu. C'est ce qui se produit cependant à Besançon, à ‘ES
+Clermont, à Dijon, à Grenoble, à Poitiers.
+ZOOLOGIE, ANATOMIE COMPARÉE
 Grâce au Muséum, Paris semblerait l'emporter de
 beaucoup sur Berlin pour la richesse du personnel.Mais:
 il faut remarquer que l'on n'a compté du côté allemand ni les 12 custodes, ni les 3 assistants du Zoologischer Museum, — qui ne figurent pas dans les cadres
@@ -1923,7 +2046,9 @@ est tellement étendu qu'on peut souhaiter sans témérité
 que dans des Universités importantes (Lille, Montpellier,
 par exemple) la chaire de Zoologie et Physiologie soit dédoublée, comme on a fait à Lyon, à Bordeaux, à Toulouse.
 On le voit, ici encore il y a à faire.
+BOTANIQUE ET BIOLOGIE VÉGÉTALE
 Paris paraît pour l'ensemble du personnel, du moins
+rétribué, fort supérieur à Berlin.
 La province française semble d'abord relativement
 moins pauvre: 25 contre les 34 professeurs allemands,
 auxquels s'ajoutent, il est vrai, 15 privat-dozents,
@@ -1947,6 +2072,8 @@ Enfin, étant donné que nos Facultés des Sciences
 jouent le rôle d'Écoles industrielles et agricoles, il est
 évident que 6 ou 7 chaires d'agronomie pour 14 Universités, c'est fort peu.
 
+ANTHROPOLOGIE ET ETHNOGRAPHIE
+
 Ces sciences sont bien représentées à Paris par
 l'École d'Anthropologie qui reçoit une petite subvention
 (son personnel est actuellement de 9 professeurs), par
@@ -1963,12 +2090,15 @@ aussi plus faible généralement qu'en Allemagne. Nous
 n'avons pas les dozents qui donnent à l'Université de
 Berlin une activité scientifique si intense. Paris tient
 encore son rang, mais il est menacé d'être sous peu
+dépassé.
 
 La Faculté des Sciences réduite à ses seules forces
 (Go professeurs et maîtres de conférences) ne saurait
 soutenir la comparaison avec la section équivalente de
 la Philosophische Fakultät de Berlin, dont le personnel
 (tout compris) monte au double. à
+
+Province.
 
 Il y a un progrès à signaler chez nous: 214 maîtres
 de tous ordres au lieu de 192 en 1896. Mais, pendant le,:
@@ -1985,12 +2115,13 @@ maîtrises de conférences en plus (pour les sciences
 physiques et naturelles), ces Facultés feraient bonne
 figure vis-à-vis de l'étranger.
 
-Nous avons qu'il n'en était pas de même de nos
+Nous avons vu qu'il n'en était pas de même de nos
 Facultés des lettres en province dont la situation est
+franchement mauvaise.
 Il est visible qu'on à fait, proportionnellement, beaucoup plus pour les unes que pour les autres. Leur perF sonnel est égal à deux unités près (214 contre 216). Or,
 le nombre des disciplines qu'une Faculté des Lettres a à
 distribuer est sensiblement plus considérable. Il y a
-donc chez nous un manque de justice à l'égard des
+donc eu chez nous un manque de justice à l'égard des
 Facultés des Lettres. Une dernière remarque achèvera
 de mettre ce fait en lumière:
 Tandis que l'Allemagne (déduction faite de Berlin)
@@ -2014,11 +2145,12 @@ Il manque pour: les Facultés des Lettres, approxi
 Langue et littérature anglaises............. 5.528
 
 Linguistique générale et comparée........
-Ce total semble élevé au premier abord. On a
+Ce total semble élevé au premier abord. On a vu
 pourtant que nos évaluations ont été des plus modérées.
 Les besoins des Facultés des lettres sont grands parce
 qu'elles ont été de toutes les facultés les plus négligées.
 La raison s'en comprend aisément. Quand on entreprit,
+il y a un quart de siècle, la réorganisation de notre en-
 seignement supérieur, il fallut aviser au plus urgent.
 Les Facultés des Sciences et de Médecine accaparèrent,
 ; — c'est bien naturel — l'attention du gouvernement,
@@ -2032,6 +2164,8 @@ restreint. Aussi, exception faite de trois ou quatre, elles
 furent et demeurent négligées.
 à La variété des enseignements qui doivent prendre
 place dans le cadre de cette Faculté exige cependant un
+personnel nombreux. Mathématiques, Astronomie,
+Chimie, Physique, Minéralogie, Zoologie, Botanique,
 Géologie, telles sont les branches d'études qui rentrent
 
 dans le cadre d'une Faculté des Sciences. Elles sont au à
@@ -2043,10 +2177,23 @@ Le nombre des enseignements qu'une Faculté des
 Lettres doit distribuer est sensiblement plus élevé. En
 élaguant tout superflu on trouve:
 
+Philosophie.
+
 Langue et Littérature grecques. À
+
+— — latines.
+
+— — allemandes.
+
+— —- anglaises.
+
+Littérature française.
+Philologie française.
 
 Langues et littératures romanes.
 Linguistique générale et comparée.
+Histoire.
+Géographie.
 Archéologie et histoire de l'Art..
 Langues et Littératures orientales.
 
@@ -2146,6 +2293,7 @@ l'ensemble des desiderata. Si aux 133 chaires à conférences nécessaires pour 
 La Science de l'Éducation est aussi beaucoup trop délaissée. On
 1: "08 ne trouve de spécialistes qu'à Lyon, Lille et Grenoble. Les langues
 a slaves ne sont enseignées qu'à Lille et à Dijon (cours bénévole).
+Cest insuffisant.
 
 4 chaires à la Sorbonne (scandinave, hongrois, portu-:
 gais), nous arrivons à un total de 151 créations nouvelles. *.
@@ -2170,6 +2318,7 @@ De la linguistique générale et comparée relèvent les
 Lettres. La philologie romane intéresse non seulement
 les étudiants qui s'adonnent à l'italien et à l'espagnol,
 mais ceux qui veulent connaître l'histoire de la langue
+française.
 Trois chaires enfin, celles de psychologie expérimentale, d'histoire de l'art, de sociologie religieuse, dépassent de beaucoup le cadre de la Faculté. L'une intéresse et le futur médecin et le futur magistrat et le
 futur professeur d'enseignement secondaire et primaire.
 
@@ -2198,6 +2347,7 @@ Dans les Facultés (Besançon, Clermont, Grenoble,
 SA Poitiers) on ne trouve pour la Zoologie et la Physiologie qu'un seul préfesseur, ce qui est fort insuffisant,
 Pour la Botanique et la, Biologie végétale des maîtres
 de conférences font défaut à Clermont, à Grenoble, à
+Dijon, à Poitiers.
 
 logie, Pétrographie, sont enseignées par un unique professeur, auquel on impose ainsi une tâche évidemment RU:
 fort lourde: ainsi à Besançon, à Caen, à Poitiers, à +470
@@ -2235,14 +2385,16 @@ Ni — — le Droit international
 
 Professeurs ou agrégés d'Économie politique théorique
 
+— — Science Financière,
+
 L'ensemble d'une Faculté de « Droit » ne saurait
 donc comporter un total inférieur à 16 maîtres. — Tout
 
 au plus pourrait-on admettre que le Droit interna-
 
-4 tional public et privé fût enseigné par le même pro-
+4 tional public et privé fût enseigné par le même professeur. .
 
-. A l'heure actuelle, seules trois Facultés dépassent ou
+A l'heure actuelle, seules trois Facultés dépassent ou
 à atteignent ce chiffre, ce sont Toulouse, Lyon, Bordeaux.
 
 Les neuf autres ont en moyenne dix à onze professeurs il
@@ -2256,7 +2408,7 @@ Comme il faut donner aux étudiants tous les enseigneqi! ments nécessaires, le 
 
 1 « histoire des doctrines économiques » est enseignée,
 
-ici par un civiliste, par un romaniste. Le « droit in-;
+ici par un civiliste, là par un romaniste. Le « droit in-;
 
 ! ternational la « législation industrielle par un criminaliste ou un civiliste, etc. Les combinaisons de ce genre
 sont innombrables. Le résultat c'est que certains enseignements (l'économie politique, le droit international
@@ -2279,6 +2431,7 @@ les autres peuples, — sauf de l'Espagne, bien entendu.
 Néanmoins, si le Parlement consentait à créer en province les 200 chaires ou conférences qui manquent à
 nos Universités, celles-ci seraient dans une situation
 convenable. La situation actuelle est misérable.
+Et il n'y a, si l'État ne vient pas au secours de nos
 Facultés des Lettres, aucun moyen d'en sortir.
 Compter sur les particuliers serait folie. Depuis 1806,
 date de la constitution de nos Universités, qu'ont-ils
@@ -2287,7 +2440,7 @@ de Facultés de Droit. Cela est regrettable, pour la première surtout, les étu
 
 4 donné? Rien, — ou à peu près. (1) Les instituts de chimie
 
-ou de physique appliquées ont dans quelques centres
+ou de physique appliquées ont pu dans quelques centres
 (ainsi à Nancy) recueillir des sommes importantes d'industriels de la région parce qu'ils fournissent leurs
 usines d'ingénieurs et de contre-maîtres. Les études
 désintéressées n'ont et n'auront jamais un sou de nos
@@ -2352,7 +2505,7 @@ Sur leurs ressources misérables nos Facultés des
 Lettres sont souvent obligées, — et c'est une honte, — de
 4 prélever l'argent nécessaire pour des conférences indis-
 3 pensables, d'anglais, d'allemand, de latin, etc., qu'en
-bonne justice l'État aurait prendre partout à sa
+bonne justice l'État aurait dû prendre partout à sa
 
 charge. Comment veut-on qu'elles trouvent les fonds nécessaires à cette multitude d'enseignements nouveaux?
 k. Seul l'État, encore une fois, peut y pourvoir. il
@@ -2385,6 +2538,7 @@ Il sans dire que toute absence non justifiée entrainerait le
 ‘at léquivalent, sinon d'une année pleine, du moins d'un semestre.
 J'ai soumis ce projet à quelques personnalités. qui ont bien »
 voulu déclarer qu'il était sans chance aucune parce que « assez
+a intelligent. »
 
 On a expliqué plus haut comment, par une entente
 avec les villes, on pourrait installer à peu de frais l'enseignement de l'art moderne et de l'art musical. Il ne
@@ -2406,17 +2560,19 @@ conférences dont les titulaires mettront des années
 avant de conquérir une chaire 6.000 francs d'abord)
 s'ils $en montrent dignes. Si bien que, sur les 145 desiderata, 100 environ seraient de simples maîtrises de
 conférences et le reste, — peut-être, — des chaires avec
+traitement minimum.
 
 Créés aujourd'hui, ces postes n'imposeraient donc à
 l'État qu'une charge annuelle de 650 à 700.000 francs,
 cinq, six, sept ans ou davantage.
 
 Dira-t-on que c'est au-dessus des forces du pays? Ceci
-serait une mauvaise plaisanterie. On a plus haut
+serait une mauvaise plaisanterie. On a vu plus haut
 que le revenu des Universités allemandes atteint presque 40 millions, tandis que l'ensemble des établissements français d'enseignement supérieur ne dépasse
 
 guère la moitié de ce chiffre, dont 13 millions (1) seule-
 , ment représentent la contribution de l'État pour les
+Universités.
 Inutile de parler de l'Amérique. Harvard a 8 millions
 de revenus; l'Université Columbia, à New-York, encore
 . de l'Amérique du Nord, on voit que leurs revenus, qui
@@ -2428,6 +2584,7 @@ expliqué plus haut pourquoi il était vain d'attendre
 chez nous des donations, même très minimes. Nous ne
 demandons pas, d'ailleurs, à l'État français, d'être
 4 magnifique, mais simplement de ne pas nous laisser
+croupir.
 Quand il s'agit de l'Armée et de la Marine, les
 dépenses les moins justifiées sont votées les yeux fermés. Le Parlement accorde sans sourciller la mise en
 chantier de cuirassés de 30 millions tout en éprouvant
@@ -2460,6 +2617,7 @@ moderne. (1) Je serais passablement embarrassé de à
 désigner quatorze professeurs de Sociologie religieuse.
 J'entrevois seulement cinq ou six jeunes savants en état
 d'enseigner avec l'éclat que réclame une chaire d'Uni-
+versité.
 
 De même pour la Psychologie expérimentale. Il nous
 faudrait une quinzaine de maîtres. En trouverait-on
@@ -2475,7 +2633,7 @@ En un mot, il faudrait établir, dès l'année 1905, un pro-
 ; gramme pour l'enseignement supérieur, tout comme on
 fait pour les constructions navales.;
 J'écarte naturellement la race des amateurs, la bande des
-journalistes critiques d'art. Ces gens-là sont à fusiller, — tout sim-
+journalistes critiques d'art. Ces gens-là sont à fusiller, — tout simplement.
 
 Cette année 1905 pourrait fournir, au surplus, une
 occasion financière inespérée. Si le Concordat est
@@ -2502,13 +2660,16 @@ K:: religieuse. La création des quatre ou cinq conférences de sociologie -
 religieuse, des huit ou dix conférences d'Indianisme, de Langues
 en province ne demanderait pas, en effet, de crédit supérieur à 60 Te
 KL: ou 70.000 francs par an. On sait que la suppression des Facultés de
-Ru. théologie catholique en 1885 avait ce résultat pour Paris en
+Ru. théologie catholique en 1885 avait eu ce résultat pour Paris en
 à): permettant de créer la 5* section de VEcole des Hautes Etudes.
+
+CHAPITRE
 
 Admettons que toutes les augmentations indiquées
 aux chapitres précédents aient été effectuées, que nos;
 Facultés provinciales soient renforcées de 150 à 200 professeurs nouveaux, seront-elles en état de produire
 autant que leurs rivales germaniques, — toutes propor-;
+Allemagne) ?
 Non certes. Et voici pourquoi: le mode de recrutement à
 
 des Universités allemandes tend à susciter une production scientifique énorme. On sait que le concours a été
@@ -2540,7 +2701,7 @@ pas le regretter. Le régime allemand est aristocratique,
 ressource. En France, l'enseignement supérieur se
 recrute surtout parmi les professeurs de l'enseignement
 - secondaire; en d'autres termes, les aspirants de l'enseignement supérieur trouvent dans un lycée l'emploi
-qui leur permet de vivre, en attendant qu'ils aient le
+qui leur permet de vivre, en attendant qu'ils aient eu le
 temps de faire leurs preuves comme savants. Ce régime,
 des conditions sociales, sans aucun dessein prémédité,
 est le plus démocratique qui existe dans le monde. IL
@@ -2565,11 +2726,13 @@ ne peut ou ne veut pas créer de chaires nouvelles, — #4
 exige sans cesse des heures supplémentaires. Nos pro-?
 fesseurs de lycée n'ont plus une minute à eux et c'est de
 ce personnel qui peut à peine suffire à sa besogne professionnelle que vous attendrez du travail scientifique?
-. ressort. L'auteur n'a donc jamais causé avec un
+Il n'en a pas le loisir, — et, d'ailleurs, n'a plus de .
+ressort. L'auteur n'a donc jamais causé avec un
 collègue de lycée? IL y a dix ou vingt ans, oui, le
 professeur pouvait travailler, — très peu. Aujourd'hui,
 c'est impossible dans ce bagne qu'on appelle l'enseignement secondaire où l'on ne rencontre plus que
 des gens surmenés, aigris, — ou ce qui est pire, à
+aplatis.
 Voilà une belle armée à opposer aux centaines de
 privat-dozents allemands dont tout l'effort est tendu
 vers la production scientifique!
@@ -2583,6 +2746,7 @@ chaire dans une Faculté, il y a grande chance pour que,
 
 du mots
 fourbu, il ne produise plus rien pendant le reste de sa
+carrière.
 
 Ce mode de recrutement est donc défectueux au point
 
@@ -2613,6 +2777,7 @@ serait d'instituer pour le recrutement de ces « docteurs
 A libres » un concours. On retomberait dans la galère
 
 des agrégations et mieux vaudrait ne rien faire du
+tout.
 Cette bourse serait valable quatre ou cinq ans. Si au
 bout de ce temps, le bénéficiaire n'avait trouvé ni une
 chaire ni une maîtrise de conférences, il pourrait continuer son stage, — mais sans traitement de l'État, — ou
@@ -2623,11 +2788,12 @@ un moyen de gagner leur vie. Ceux-ci préféreront toujours l'enseignement secon
 répétitions, une existence plus large. Seuls les jeunes
 gens ayant le feu sacré prendraient la voie du « privat-.
 dozentisme mais, en même temps, cette bourse,
-malgré sa modicité, en permettrait l'accès à la démo-
+malgré sa modicité, en permettrait l'accès à la démocratie
 Il ne faudrait pas que chaque Faculté eût droit à
 un nombre fixe de ces bourses: telle pourrait s'encombrer de médiocres pendant qu'une autre demeurerait sans ressources suffisantes. En outre, les petites Facultés courraient le risque d'être délaissées,
 alors qu'elles ont plus besoin d'être aidées que les
-: Je concevrais l'institution sous forme d'une caisse
+autres. :
+Je concevrais l'institution sous forme d'une caisse
 centrale dont le Ministre de lInstruction publique
 aurait naturellement la surveillance. Une Université
 signale au Ministre un ou plusieurs jeunes gens (pour-.
@@ -2747,6 +2913,7 @@ nutum. Cf. plus haut.
 4 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 à Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
@@ -2755,7 +2922,8 @@ l'année, mais l'abonnement ainsi souscrit est, de droit,
 valable pour la série en cours, et pour toute cette série.
 Heure Prix de l'abonnement, pour chaque série annuelle
 .. pendant le cours de cette série::
-nameru.l. ) Autres pays de l'Union postale uni-
+Paris, départements, Alsace-Lorraine,
+nameru.l. ) Autres pays de l'Union postale universelle....... vingt-cinq francs
 Abonnement sur whatman... cent francs pour tous pays;
 Les exemplaires sur whatman, tirage non réimposé,
 ; sont numérotés à la presse et imprimés au nom du
@@ -2768,6 +2936,10 @@ dans l'ordre de l'arrivée, les numéros les plus bas venant
 1 ce numéro d'inscription qui devient automatiquement le
 numéro du tirage réservé à chacun des souscripteurs; y
 : lédition sur whatman est strictement limitée au;
+
+nombre d'exemplaires à chaque instant souscrit.
+
+RER Et DATE
 
 Pour tout changement d'adresse envoyer soixante
 centimes, quatre timbres de quinze centimes.

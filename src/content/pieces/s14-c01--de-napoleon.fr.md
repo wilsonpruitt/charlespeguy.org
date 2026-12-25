@@ -5,7 +5,7 @@ lang: fr
 title: De Napoléon
 author: andre-suares
 isAvertissement: false
-wordCount: 6505
+wordCount: 6507
 ocrSource: "Archive.org s14cahiersdelaqui01pg leaves 17-78 (printed p.11-72), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
 I
@@ -58,7 +58,10 @@ Ligure, Corse, Napoléon a le génie punique dans toute sa puissance. C’est le
 
 IX
 
-Napoléon est l’homme du clan ; mais son clan est le noyau du monde. Égoïste comme la conquête, comme la possession de la toute-puissance, égoïste au point qu’il ne paraît plus l’être. Car il est seul de son bord ; et sur l’autre, tout le reste des hommes, la matière où travaille sa volonté. Il traite la Révolution, la France, et l’Europe comme un village allié, ou un village ennemi qu’il a conquis pour sa famille. Quand l’Europe lui échappe, il lui reste la France ; quand la France, les débris de la grande armée ; quand l’armée, l’île d’Elbe ; et quand l’île d’Elbe, ses geôliers dans l’enfer de Sainte-Hélène. Et là même, il fait main basse sur la postérité. Nature naïve dans l’amour de soi jusqu’à la simplicité. Cette simplicité nourrit la force. Maître du monde, le dieu du clan fait figure de grand bourgeois, tant il administre avec une parfaite économie son empire et son Olympe de gloire.
+Napoléon est l’homme du clan ; mais son clan est le noyau du monde. Égoïste comme la conquête, comme la possession de la toute-puissance, égoïste au point qu’il ne paraît plus l’être. Car il est seul de son bord ; et sur l’autre, tout le reste des hommes, la matière où travaille sa volonté. Il traite la Révolution, la France, et l’Europe comme un village allié, ou un village ennemi qu’il a conquis pour
+
+Suarès ai ;
+sa famille. Quand l’Europe lui échappe, il lui reste la France ; quand la France, les débris de la grande armée ; quand l’armée, l’île d’Elbe ; et quand l’île d’Elbe, ses geôliers dans l’enfer de Sainte-Hélène. Et là même, il fait main basse sur la postérité. Nature naïve dans l’amour de soi jusqu’à la simplicité. Cette simplicité nourrit la force. Maître du monde, le dieu du clan fait figure de grand bourgeois, tant il administre avec une parfaite économie son empire et son Olympe de gloire.
 
 X
 
@@ -219,6 +222,7 @@ XXXVII
 Napoléon a le plus profond mépris des Bourbons : un mépris sans violence, comme on l’a dès malades fanfarons, des mineurs, des imbéciles. Mépris légitime, si j’ose dire en riant. Et, à la vérité, les Bourbons ne se sont jamais lavés de ce mépris-là. Obscurément, le peuple les en accable. Le dernier terme du mépris qu’un peuple fait de ses rois : il les ignore, totalement.
 
 Napoléon a tué les rois.
+FAN Va VA
 
 XXXVIII
 

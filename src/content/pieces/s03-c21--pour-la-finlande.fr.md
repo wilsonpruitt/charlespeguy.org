@@ -5,11 +5,12 @@ lang: fr
 title: Pour la Finlande
 author: jean-deck
 isAvertissement: false
-wordCount: 66105
+wordCount: 55415
 ---
 , lité, Pressensé est l'auxiliaire conscient ou non du vaste
 mouvement tournant qu'on organise sur toute la France
 afin de former un « grand parti républicain » pour
+quelque « grand ministère
 Que fait pendant ce temps le « cher ami » de M. de
 Pressensé? Il appuie de son mieux le mouvement nant en question. Entre temps, pour mieux moraliser à
 les masses, il fait en deux colonnes l'apologie de la
@@ -44,6 +45,7 @@ qui ont besoin d'obéir. Le meilleur service que nous
 puissions rendre à l'humanité est de lui montrer ce que
 valent ces fameux chefs, de manière à chasser la vénération par le dégoût. Les idées seront mieux servies
 quand les hommes le seront moins.
+Louise Lévi
 Plusieurs de nos abonnés, de situation modeste, nous
 ont demandé S'il était utile d'envoyer à M. Pierre À
 sement, l'adhésion dont nous avons publié la formule
@@ -87,6 +89,7 @@ Nous prions nos abonnés de vouloir bien utiliser leurs
 déplacements de vacances pour nous trouver de nou-
 : veaux abonnés; nous sommes en mesure d'envoyer
 encore au prix de l'abonnement ordinaire des troisièmes
+séries complètes.
 
 Ce cahier, comme l'a dit Guieysse, et le dixième
 cahier ‘de la troisième série, ont été faits pour mettre
@@ -98,6 +101,11 @@ abonnés au courant, nous publierons des notices toutes
 
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
+
+à Pour savoir ce que sont les Cahiers de la Quinzaine,
+il suffit d'envoyer un mandat de trois francs cinquante
+rue de la Sorbonne, Paris, cinquième arrondissement.
+On recevra en spécimens six cahiers de la OUPS ARE.
 
 Nous mettons ce cahier dans le commerce; eyes RES
 
@@ -159,7 +167,11 @@ Enfin il faut faire une place à part à deux grands ouæ vrages écrits en coll
 
 ta: par une réunion d'écrivains et d'artistes finlandais. Deuxième; édition, Helsingfors, Edlund, 1900, un volume, 386 pages
 
+folio.
+
 13. D. Protopopoff [et autres]: Finijandja. Saint-Pétersbourg, Hopovoï, 1898, un volume, 480 pages [en russe].
+
+A. — Premières polémiques jusqu'en 1899.
 
 Le livre qui leur donna naissance est l'ouvrage russe de
 
@@ -176,9 +188,15 @@ Parmi les ouvrages ou pamphlets russes, il suffit de citer”
 
 à On trouvera en outre des renseignements sur l'action des: comités réunis à Saint-Pétersbourg pendant la période
 
+dans
+
 ô 18. Réponse à la brochure officielle « Le manifeste impérial du 3 février 1899 70 pages [non mis en vente].
 
 B. — Le manifeste de février 1899 et ses conséquences
+
+immédiates.
+
+à a) commentaires juridiques.
 
 Un grand nombre de juristes français et étrangers se
 sont prononcés sur cette question. On ne peut ici les citer
@@ -199,6 +217,7 @@ sur les événements eux-mêmes.
 24. RENÉ Puaux. Pour la Finlande, avec préface d'Anatole France. Paris, Stock, 1899 [avec une bonne introduction.
 résumant l'histoire de la Finlande, et le texte extenso du
 manifeste et des actes, pétitions et discours auxquels il
+donna lieu
 25. Madame BERNARDINI. Le droit des faibles: la Fin- À
 à lande. Revue de Paris, 1899.
 la conférence de la Haye. Revue des Revues, 1899.
@@ -219,6 +238,7 @@ D. — Sur l'ensemble des événements de 1899.
 Un exposé complet de ces événements, puisé à des
 sources sûres, se trouve dans un ouvrage suédois, (1)
 31. Finlands nyaste historia (les derniers événements en Finlande). Stockholm, Wahlstrôm et Widstrand,
+volumes.
 Un organe spécial fondé en Angleterre
 contient une foule de notices intéressantes et bien informées.
 En outre, de nombreux articles de revue parurent en
@@ -230,8 +250,11 @@ lorsqu'il existe des équivalents français, allemands ou anglais.
 Quand il m'arrive de le faire, c'est que ces ouvrages sont les seuls
 existants sur une question donnée.
 
+événements depuis 1900.
+
 Le recueil de faits le plus complet et en général le mieux
 a. informé est un journal rédigé en suédois, qui paraît à PAIE
+Stockholm :
 et suivantes, 66 numéros parus. [Deux séries à 20 numéros
 a. parues, la troisième en cours de publication.] Le journal
 LA n'a pas de périodicité fixe.;
@@ -240,11 +263,16 @@ is" de publication].
 À se publie en outre, à des dates encore plus irrégulières, à
 et depuis le printemps de 1900, trois journaux
 2 35. Chronique de Finlande, Paris, imprimerie Lhen, 15 nuë méros parus.
+Erlangen,
 5 °6 numéros parus. [Ces deux journaux non mis dans le
+commerce.
+The Finland Bulletin, Londres.
 ï [Ce journal est mis en vente.] a
 
 Parmi les articles de revue, il faut citer: À
 Dans Le Mouvement Socialiste, deux notices de JEAN Deck
+(août 1900 et mai 1902) et une de RENÉ PuAux (1901, un peu LE
+pessimiste);
 Dans Pages Libres, un article de RENÉ Puaux (4 janvier s;.
 Dans l'Effort de 1900 et 1901, plusieurs articles de RENÉ
 È Puaux et Jean DEcx (en particulier un article sur la presse, À
@@ -259,6 +287,7 @@ issue vers l'Europe, c'est-à-dire à l'ouest. Elle était Rte
 presque fatalement destinée à devenir l'objet des convoitises de ces deux empires, à être le champ clos où À
 se videraient leurs querelles, et finalement à rester la
 conquête du plus fort. C'est en effet le résumé de son
+histoire.
 Les circonstances historiques favorisèrent d'abord
 la Suède, qui, dès le douzième siècle, commença à s'emparer du pays, où s'étaient établies des tribus finnoises.
 La conquête, la colonisation suédoise et la conversion
@@ -285,6 +314,7 @@ Charles XII occupé en Pologne pour s'emparer de
 lIngrie et y fonder sa capitale (1705). Il était évident
 que la Russie serait amenée dès lors à conquérir les
 pays situés au bord du golfe de Finlande, pour rendre plus sûre la position de Saint-Pétersbourg. Un des
+ministres russes actuellement au pouvoir disait en juin
 1899 à un Français qui était allé étudier la question
 finlandaise: (Il nous est impossible d'avoir une frontière à 40 kilomètres de notre capitale. » La réponse est
 ; d'une justesse plus que douteuse pour cette date; mais
@@ -304,6 +334,7 @@ du gouvernement fut transporté à Helsingfors.
 … Nystad (1721) consacra la victoire de la Russie, qui,
 outre l'Esthonie, la Livonie et l'Ingrie, gagnait une partie
 de la Carélie (le sud et l'est de la province actuelle de
+Viborg).
 En 1741 la guerre reprit entre les deux pays. La Fin-
 ? lande fut encore envahie et ravagée, et le traité d'Abo
 (1743) céda à la Russie de nouveaux territoires à l'ouest
@@ -342,7 +373,7 @@ conscience finnoise; et, bien que la direction des affaires
 fat tout entière entre les mains de l'élément suédois,,
 on commençait déjà à demander que la connaissance
 du finnois fût exigée des candidats aux emplois publics
-en Finlande. Il y avait sans doute les indices d'une
+en Finlande. Il y avait là sans doute les indices d'une
 orientation vers l'autonomie administrative. Un souvenir de la dernière guerre pouvait encore nourrir ces
 idées. La tsarine Élisabeth avait en effet publié le
 18 mars 1742 une proclamation où elle offrait son appui
@@ -368,8 +399,8 @@ gager dans cette aventure. Sprengtporten quitta sa
 amis de Sprengtporten pour réaliser leurs projets. Des
 échecs survenus au début avaient irrité les troupes; une
 … sorte de conspiration se forma pour engager des négo-
-- ciations à l'insu du roi (conjuration d'Anjala). Le négociateur envoyé prit sur lui de proposer à Catherine
-- de reprendre et de mettre à exécution les intentions
+- ciations à l'insu du roi (conjuration d'Anjala). Le négociateur envoyé prit sur lui de proposer à Catherine II -
+de reprendre et de mettre à exécution les intentions
 d'Elsabeth. Malgré l'appui de Sprengtporten, il ne fut
 pas écouté. De leur côté, les conjurés l'abandonnèrent.
 Le seul résultat de cette conspiration fut la promulgation par Gustave IIL, le 3 avril 1789, d'un Acte d'union
@@ -401,7 +432,7 @@ L'histoire de la campagne de Finlande (1808-1809) a
 des Russes. L'intérêt de cette période réside surtout
 dans l'interprétation de l'attitude du tsar, de la diète
 finlandaise, et des actes qui ont créé le régime actuel.
-C'est en effet qu'est Le centre du débat; et la discussion soulève une foule de questions de droit public, …
+C'est là en effet qu'est Le centre du débat; et la discussion soulève une foule de questions de droit public, …
 et même de droit international. Je n'y entrerai pas. Je
 ne suis pas compétent en ces matières; un grand nombre
 de spécialistes se sont prononcés. De plus je crois
@@ -523,7 +554,7 @@ suédois ne convoqua pas les états finlandais à la diète
 
 Pour la Finlande ke.
 suédoise: convocation qui fût restée toute platonique,
-mais qui aurait la valeur d'une revendication formelle. C'était renoncer implicitement à la Finlande. —
+mais qui aurait eu la valeur d'une revendication formelle. C'était renoncer implicitement à la Finlande. —
 Du reste, dans l'article 14 du traité de Fredrikshamn,
 qui cédait la Finlande à la Russie, la Suède sanctionnait implicitement l'acte de Borgà en même temps
 qu'elle l'invoquait.
@@ -533,7 +564,7 @@ qu'ils font de la question juridique, nient que les promesses d'Alexandre aïent
 leur attribuentles Finlandais. (1)
 
 Sur le sens. — Les mots « constitution » et « lois
-fondamentales » ne sauraient avoir, et n'ont pas pour
+fondamentales » ne sauraient avoir, et n'ont pas eu pour
 Alexandre disent-ils, le sens de lois constitutionnelles dans l'acception moderne du mot. Le tsar n'aurait
 garanti que les lois déterminant la condition juridique
 des quatre classes ou ordres du pays.
@@ -542,7 +573,7 @@ La réponse a été souvent faite. — Reconnaissons franchement qu'Alexandre da
 employait volontiers le mot « constitution et qu'on
 pourrait, avec de la mauvaise foi, ergoter sur ce point.
 — On pourrait à la rigueur prétendre que le désir de
-ménager la transition a amener à exagérer certaines
+ménager la transition a pu amener à exagérer certaines
 expressions dans les actes et discours publics. Maison à a des actes secrets qui ne peuvent laisser aucun doute
 sur la signification des termes employés par le tsar.
 
@@ -559,7 +590,7 @@ date, Bernadotte avait été choisi comme prince royal
 de Suède; on pouvait le soupçonner de vouloir reprendre
 la Finlande, et le tsar indiquait au gouverneur (baron
 Steinheil) la ligne de conduite à suivre. Il disait entre
-En réglant la situation de la Finlande, J'ai l'intention
+En réglant la situation de la Finlande, J'ai eu l'intention
 de donner à ce peuple une existence politique, de telle
 sorte qu'il ne se regarde pas comme conquis par la Russie,
 mais comme attaché à elle par le lien de ses intérêts évidents: c'est pourquoi
@@ -591,7 +622,7 @@ une constitution propre, est singulièrement concluante.
 2° Que l'on ne peut soupçonner Alexandre et Speranski, dans les actes secrets qu'on vient de citer,
 d'avoir voulu jouer la comédie.
 3° Qu'il est grave, chez les défenseurs de lautocratie,
-d'arguer qu'un tsar a faire « des phrases ». Un souverain constitutionnel peut prononcer des discours qui,
+d'arguer qu'un tsar a pu faire « des phrases ». Un souverain constitutionnel peut prononcer des discours qui,
 faute de la ratification du Parlement, restent des
 phrases; un autocrate, par définition, légifère quand il
 parle officiellement. — Un régime autocratique ne peut
@@ -630,7 +661,7 @@ L'empereur raya de sa propre main sur le brouillon
 les mots « incorporé à Notre Empire ». (2)
 (1) Sur l'histoire économique de la province de Viborg, lire l'ouvrage cité de Frederiksen, pages 66-75. C'est une des meilleures CAF
 parties de l'ouvrage. ES
-Réponse des Etats, page 133. — J'ai le document: la rature
+Réponse des Etats, page 133. — J'ai vu le document: la rature
 4 est incontestable, et sûrement de la main de l'empereur.
 
 La Constitution de la Finlande avait été garantie par
@@ -657,7 +688,7 @@ Pour la Finlande Se
 Speranski était tombé en disgrâce, à la suite d'intrigues auxquelles prit part un Finlandais, Gustave
 Armfelt, ancien favori de Gustave III: faute grave et
 peut-être fatale. Armfelt, devenu ministre de Finlande, était conservateur, et ne paraît pas avoir beaucoup employé son crédit personnel en faveur d'une
-convocation de la diète. Le tsar semble avoir
+convocation de la diète. Le tsar semble avoir eu
 l'intention de faire codifier les dispositions constitutionnelles en un projet de loi qui fût soumis à la diète.
 Mais il n'y eut point de diète, et, bien entendu, pas
 davantage sous Nicolas
@@ -686,6 +717,7 @@ réforme législative décidèrent l'empereur, assez libéral
 de tendances, à convoquer la diète finlandaise. Le
 18 juin 1863 était publié l'édit de convocation; le 18 sep
 tembre, l'empereur en personne (1) ouvrait la diète par
+un discours prononcé en français, et où il annonçait
 tout un programme de réformes, en particulier une SES
 
 - codification des lois constitutionnelles: FAMONESS
@@ -777,8 +809,10 @@ Sénat, ainsi que les autres fonctionnaires publics du pays,
 ne sont responsables que devant l'Empereur de l'exercice
 de leurs fonctions et emplois
 9° Que les États du pays ont le droit de se réunir en Diète”
+ordinaire
 10° Que, désormais, aucun emprunt d'État ne sera fait
 sans le concours de la Diète, sauf le cas où une guerre ou
+quelque autre calamité générale imprévue rendrait nécessaire d'y avoir recours
 11° Que le droit appartenant déjà aux États au sujet des
 impôts sera élargi, en ce qui regarde les impôts extraordi-
 
@@ -803,6 +837,7 @@ réservée à l'Empereur seul; et.
 que tout chrétien, quelle que soit la confession spéciale
 - à laquelle il adhère, puisse obtenir le droit de citoyen
 en Finlande et y être admis au service publie, civil et
+militaire.
 Sa Majesté Impériale veut en outre charger la Commission de l'élaboration d'un projet de statut complet sur la
 Diète, en vue de quoi la Commission devra
 Insérer dans le projet les dispositions du statut sur la
@@ -828,7 +863,9 @@ autres la périodicité des diètes tous les cinq ans 2; DEF
 - tous les trois ans); des règles fixes pour le vote des Le
 lois 71-74); elle confirmait le principe que l'accord
 - du souverain et des états était nécessaire pour toute
+mesure législative.
 Le régime ainsi inauguré a fonctionné régulièrement
+jusqu'en 1890 et assez régulièrement de 1890 à 1899.
 permis le développement politique et économique de la
 Finlande, et a donné libre carrière aux partis poli: Les
 tiques. Dans son ensemble, il n'est pas douteux qu'il
@@ -843,6 +880,7 @@ qualité de grand-duc de Finlande. Il est représenté par
 un gouverneur-général qui, en fait, a toujours été un
 Russe. Il délègue son autorité administrative et son
 pouvoir judiciaire à un Sénat Impérial divisé en deux
+départements : département économique, subdivisé en
 (1) Voir Constitution, pages 73-106.
 
 Pour la Finlande LEO RAM
@@ -869,10 +907,10 @@ suédois ne constitue qu'un neuvième de la population; mais la position sociale
 A pour elle-même; mais les documents sont dispersés et difficiles à
 à 4 trouver; en outre, une grande partie est écrite en finnois, ce qui
 1 3 les rend pour un étranger encore moins accessibles.
-la majorité dans la noblesse et la bourgeoisie. 1% à
+LU la majorité dans la noblesse et la bourgeoisie. 1% à
 L'élément finnois a lutté pendant un demi-siècle pour PRE
 . obtenir la mise sur un pied d'égalité des deux langues. à
-Autant que j'aie voir et apprendre, ce résultat n'a
+Autant que j'aie pu voir et apprendre, ce résultat n'a
 
 pas été obtenu sans résistance, et c'est sans doute ce
 qui explique la formation, au sein de l'élément finnois,
@@ -885,15 +923,16 @@ jeune-finnois, moins exclusif, moins réactionnaire et
 clérical aussi, orienté plutôt vers des réformes sociales, à se
 et, sur ce terrain, se retrouvant aussi en lutte avec
 l'élément suédois, que sa situation sociale rend très
+souvent conservateur.
 
 Des progrès législatifs incontestables ont été accom- À
-plis, même dans l'ordre social. Mais il me semble difficile de nier qu'ils auraient être plus grands encore.
+plis, même dans l'ordre social. Mais il me semble difficile de nier qu'ils auraient pu être plus grands encore.
 Les partis dirigeants ont montré à l'égard des mesures ANNE
 sociales, en particulier des lois de protection des
 classes travailleuses, une réserve qui frisait souvent
 l'hostilité. La réforme pourtant timide de la loi sur les
 fermages, qui a été votée en 1900, aurait et l'être je
-plus tôt; le droit de suffrage aurait être étendu à des
+plus tôt; le droit de suffrage aurait pu être étendu à des
 classes plus nombreuses. Et l'on eût évité ainsi bien des
 fausses manœuvres et des dangers qui se sont manifestés dans la situation actuelle.
 Parmi les réformes de la période antérieure à 1890, je
@@ -925,7 +964,7 @@ hors des limites du Grand-Duché.
 
 à contre la constitution finlandaise
 Le régime sous lequel vivait la Finlande depuis 1809,
-a et surtout depuis 1863, avait d'heureux résultats, à -
+a et surtout depuis 1863, avait eu d'heureux résultats, à -
 fois pour le pays et pour les souverains. Le loyalisme À
 n'a peut-être été nulle part plus sûr qu'en Finlande; ta
 ; nulle part on n'a aussi vivement condamné les thodes révolutionnaires et nihilistes: on peut même AIT: trouver que dans cette voie, les Finlandais ont été plus
@@ -936,7 +975,8 @@ loin qu'il ne convenait. — On n'en est que plus étonné
 presse panslaviste, surtout les Moskovskja Vjedomosti,
 organe de Katkoff, la Novojé Vremja, et plus tard le
 . Svjet; les partisans de l'autocratie, poussés par une
-haine mystique contre tout régime constitutionnel, tels que Pobedonostseff, procureur du Saint-Synode et précepteur d'Alexandre et de Nicolas Il; et aussi les bureaucrates, ministres et fonctionnaires de tout genre.
+haine mystique contre tout régime constitutionnel, tels que Pobedonostseff, procureur du Saint-Synode et précepteur d'Alexandre
+II et de Nicolas Il; et aussi les bureaucrates, ministres et fonctionnaires de tout genre.
 
 Les mobiles qui les poussaient dans cette campagne;
 étaient muitiples. D'abord la tendance à la centralisa- tion unitaire, commune aux grands États, mais plus forte
@@ -950,6 +990,7 @@ Finlande ne fût un exemple contagieux et un argument
 toujours prêt sous la plume des libéraux russes; enfin,!
 et surtout, dans l'avide bureaucratie russe, le désir
 d'exploiter un domaine encore neuf et à l'abri de la
+corruption.
 De son côté, la Finlande se défendit mal; ou plutôt
 ses défenseurs naturels la soutinrent mollement. Contre
 les polémiques de presse, les journaux finlandais ne
@@ -1002,6 +1043,7 @@ La traduction russe des ouvrages de Danielsson fut
 interdite en Russie; d'autre part des avertissements et
 des censures prononcées par le gouverneur-général
 empêchaient la presse finlandaise de répondre à ses
+adversaires russes.
 
 Pour la Finlande
 Le moment arriva bientôt où l'on put commencer à
@@ -1042,8 +1084,10 @@ modification par la prochaine Diète. Les changements de:
 ; D'autres mesures suivirent. Le « comité pour les
 ; affaires finlandaises » qui siégeait au ministère de FinÀ lande fut supprimé par rescrit du 13 mai 1891; c'était
 un solide appui de juristes compétents qui disparaissait
+à un moment où les ministres, comme on l'a vu, ne
 s'entendaient guère aux questions de droit public.— Dès:
 : l'été de une ordonnance stipulait que la corresponà dance officielle entre le ministre etle gouverneur-général,
+et entre le gouverneur et le sénat se ferait en russe; en
 outre (nouvelle violation de la constitution), des fonctionnaires russes pourraient être nommés aux chancelleries du secrétariat d'État et du gouverneur-général. REA
 À Une nouvelle ordonnance du 7 décembre 1891 décidait
 que la connaissance du russe donnerait à un candidat #3
@@ -1062,8 +1106,9 @@ pourra se rendre compte alors de la puérilité des objections russes.
 Pour la Finlande: se
 de mesures plus ou moins illégales qui se suivaient
 en 1890 et 1891 avait provoqué de l'opposition dans la
+presse.
 En même temps, des comités nouveaux étaient institués pour traiter une question particulièrement impork tante, celle de la codification des lois constitutionnelles.
-On a plus haut que le projet datait d'Alexandre
+On a vu plus haut que le projet datait d'Alexandre II
 mais jamais il n'avait abouti. Il fut repris en 1885: un
 comité se réunit à Helsingfors. Après que le ministre de
 la justice russe et le président de la section de législation au conseil de l'empire se furent prononcés (1889)
@@ -1081,6 +1126,7 @@ demandé, et dans l'hiver de 1892 un comité mixte se
 réunit à Saint-Pétersbourg, présidé par le ministre russe
 des finances, Bunge. Il se composait de six membres
 russes (dont quatre ministres et le comte Heïden) et
+quatre Finlandais.
 La tactique adoptée par les Russes était de tirer
 parti d'un point laissé obscur dans la constitution finlandaise. Il pouvait y avoir des cas, assez rares du
 reste, où on pouvait avoir à prendre une mesure législative identique dans les deux parties de l'empire russe.,
@@ -1107,7 +1153,7 @@ put naturellement adopter le projet, et s'en tint à celui
 du sénat. — La commission se sépara au printemps de
 1893. Alexandre III vit les projets, et les fit remettre au 5 et
 secrétariat du conseil de l'empire, enjoignant que la
-question ne serait reprise que sur un ordre de l'em-
+question ne serait reprise que sur un ordre de l'empereur.
 Les travaux de la commission Bunge marquent le
 moment le plus critique de toute cette période. Le
 calme revint. Alexandre III mourut; les premiers actes
@@ -1116,6 +1162,8 @@ de son successeur témoignaient de meilleures intentions. Le comte Heïden se re
 
 Pour la Finlande CRÉCAUE
 libéral, comme le montre la statistique des censures de
+journaux de 1891 à 1898.
+Années supprimés Années supprimés
 On crut l'orage passé; et cette confiance aveugle n'est
 pas un des phénomènes les moins curieux de toute
 cette période.
@@ -1124,7 +1172,7 @@ personne ne les avertit. Le départ de Heiden tient peutêtre à ce qu'il savait
 Saint-Pétersbourg, desseins auxquels il ne voulait pas se
 prêter. En tous cas, quand on songe que la convocation
 à la Diète parut en juillet 1898, il semble bien invraisemblable qu'en juin le ministre von Dæhn r'ait rien
-de ce qui se préparait. C'est cependant le moment
+su de ce qui se préparait. C'est cependant le moment
 qu'il choisit pour prendre sa retraite; et en s'en allant
 devait savoir, à moins qu'il ne fût un incapable. Le
 rescrit de juillet 1898 produisit donc un effet de grande
@@ -1137,6 +1185,8 @@ la tactique adoptée depuis. Le manifeste de 1899 et
 celui de 1900 ne sont que des reprises. Le peuple finlandais s'était fié évidemment à la parole de ses souve- À
 rains; l'histoire des dernières années a montré combien
 cette garantie était illusoire.
+
+CHAPITRE
 
 La question militaire. — Le manifeste
 Tout était prêt depuis 1893 pour la campagne contre
@@ -1167,6 +1217,7 @@ réformer l'organisation des troupes. Le premier ne
 comptait qu'un Finlandais, le second deux; mais cette
 minorité se défendit vaillamment, et fit par écrit des
 réserves très fortes (1897), qui parurent enterrer la
+question.
 Ce fut Kouropatkine qui la reprit. Au début de 1898,
 le ministre présenta au tsar les projets des comités; le
 tsar répondit qu' « il n'était pas encore temps ». Mais il
@@ -1188,6 +1239,7 @@ des hommes d'Etat russes, et qu'ils l'aient fait partager au tsar.
 Finlande en harmonie avec les principes qui réglaient
 la matière dans l'Empire de Russie ». “LATE
 Un comité se réunit à Pétersbourg, pour préparer
+le projet de loi et discuter de la procédure à suivre.
 1% était présidé par Pobedonostseff, et ne comptait qu'un
 Finlandais, le ministre Procopé. Les Russes adoptèrent
 À les projets de 1897, et décidèrent de les renvoyer à la
@@ -1214,7 +1266,7 @@ ministre de Finlande se contenta de lui envoyer tous
 les actes, avec son avis, qui concordait avec celui du (RE
 
 sénat. Kouropatkine n'hésita pas à partir de sa personne pour Livadia; il gagna la partie. Le tsar annota le rapport du sénat de remarques qui montraient une à
-ignorance profonde de la constitution. En face d'un passage où il était question de « l'autonomie finlan4 daise il mit un point d'interrogation; où le sénat, y parlait des lois de 1772 et de 1789, le tsar mit en marge
+ignorance profonde de la constitution. En face d'un passage où il était question de « l'autonomie finlan4 daise il mit un point d'interrogation; là où le sénat, y parlait des lois de 1772 et de 1789, le tsar mit en marge
 
 Pour la Finlande PAT
 « qu'il était temps pour les Finlandais de commencer
@@ -1255,6 +1307,7 @@ qui peut gêner l'union dans ce grand empire... Dans KAE
 pour tous ceux qui vivent sous le sceptre puissant du tsar, le:
 
 ! qu'une seule qualité de sujets et un même amour pour la!
+patrie...
 
 C'est dans ces conditions qu'il fut procédé aux élec- {RES
 tions à la diète; et celle-ci s'ouvrit au jour fixé. La à
@@ -1269,6 +1322,7 @@ a été provoqué par l'attitude de la diète. nn:
 En réalité, depuis la fin de 1898 on songeait à sortir des cartons le vieux plan du comité Bunge (peut-être en À
 prévision d'une opposition de la diète). Dès le début de
 janvier, un comité se réunit à Pétersbourg. Il comptait
+huit membres, dont sept Russes : Pobedonostseff, trois
 membres du conseil de l'empire (Solsky, Astrovsky et
 Frisch)}, le secrétaire de l'empire von Plehwe, le ministre
 de la justice Mouravieff et le général Bobrikoff, et un
@@ -1339,6 +1393,7 @@ En conséquence de ce qui précède, Nous avons ratifié de à
 Notre propre main les règlements ci-joints devant servir
 4 à la rédaction, à l'examen et à la promulgation des lois KES 2$
 . rendues pour tout l'Empire, y compris le Grand-Duché de si
+Finlande.
 De même que Nos augustes Ancêtres, Nous voyons le
 - gage du développement de la Finlande dans son unification NÉE
 
@@ -1358,6 +1413,7 @@ la législation concernant leurs intérêts réciproques, constituera la meilleu
 de l'Empire de Russie.
 Donné à Saint-Pétersbourg, le 3 Février, en l'an de grâce
 mil huit cent quatre-vingt-dix-neuf et de Notre Règne le
+cinquième.
 Sa Majesté l'Empereur a inscrit de Sa propre main sur
 le texte des documents
 « Qu'il en soit ainsi. »
@@ -1380,7 +1436,7 @@ pays dans l'ordre indiqué par les présents règlements,
 3 communique au ministre de l'Empire compétent et au
 +0 ministre secrétaire d'État du Grand-Duché son avis à ce
 à sujet, pour la suite à y donner.
-4. Quand a lieu l'autorisation suprême pour la rédacJ tion d'une loi commune à tout l'Empire, y compris le Grand- à
+4. Quand a eu lieu l'autorisation suprême pour la rédacJ tion d'une loi commune à tout l'Empire, y compris le Grand- à
 Duché de Finlande, le ministre de l'Empire compétent se
 1 met en communication avec le gouverneur général de la À
 34) Finlande, avec le ministre secrétaire d'État du Grand-Duché
@@ -1433,6 +1489,8 @@ constitution. Tudeer refusa de le faire imprimer de
 suite dans les journaux officiels, (1) parce que le gouverneur n'en présentait qu'une copie; mais il les emporta
 pour les communiquer aux sénateurs.
 
+y en a deux, un en suédois et l'autre en finnois.
+
 Pour la Finlande
 Les sénateurs se trouvaient placés en face d'un grave
 : problème: devaient-ils promulguer ces actes illégaux?
@@ -1448,6 +1506,7 @@ des séances privées pour discuter de la question. On y
 . vit de suite se dessiner les deux partis opposés
 1° Sur le sens du manifeste, tous étaient d'accord: il
 était illégal, et du reste communiqué illégalement, puisqu'il y manquait le contreseing du ministre de Finlande.
+Sur la question de promulgation, on se partagea
 2° Un groupe de sénateurs conseillait de promulguer
 Pour des raisons pratiques: les documents seraient
 publiés au journal officiel russe; on ne pouvait espérer
@@ -1460,6 +1519,7 @@ corps de fonctionnaires; (1) de plus cette promulgation
 ne constituait pas une reconnaissance de la légalité du
 (1) Cette doctrine avait été exprimée, autant que je sache, déjà
 auparavant par le ministre Snellman, au moins dans des termes
+analogues.
 
 manifeste, ni une condition indispensable dans la pro- À
 cédure législative. Il suflisait d'adresser ensuite une Le
@@ -1489,7 +1549,7 @@ du 17; on envoya aux sénateurs une adresse signée
 Le soir, une nouvelle séance non oflicielle eut lieu, sans
 qu'on aboutit à une solution.
 L'attitude du procureur modifia pourtant celle du
-sénat. Le procureur avait le 17 l'idée de partir le
+sénat. Le procureur avait eu le 17 l'idée de partir le
 soir même pour Pétersbourg, de demander une audience
 . auprès du tsar, et de lui exposerla situation. Deux séna49
 
@@ -1516,8 +1576,10 @@ cette affaire, intrigua pour ramener la majorité au parti
 de la promulgation.
 
 On procéda alors au vote officiel. Les voix se partagèrent ainsi: nombre des votants, 20; majorité
+absolue,
 
 Pour: les sénateurs Bergbom, Borenius, Eneberg,
+Schauman,
 Sohlman, Tudeer et Yrjo-Koskinen, soit
 Contre: les sénateurs Cederholm, Charpentier, Clouberg, Gripenberg, Hornborg, Hougberg, Ignatius,
 
@@ -1526,9 +1588,10 @@ reculée de quelques jours; et tout fait croire que, même si le voyage
 du procureur avait échoué, le résultat du vote eût été différent.
 
 Le procureur dicta ses réserves au procès-verbal.
-Elles étaient ainsi conçues:
+Elles étaient ainsi conçues: Eu
 Le manifeste qui vient d'être envoyé au Sénat Impérial È #4
 - aux fins de promulgation n'est pas émané selon la procé- ERUES
+dure fixée par le 4o de la Forme de Gouvernement du
 13 avril 1869 pour la création des lois fondamentales en
 Finlande; d'autre part, aucun Finlandais compétent dans
 les questions de législation n'a pris part à la préparation de AS
@@ -1597,7 +1660,7 @@ toute valeur à une opposition ultérieure; il la rendait
 même pratiquement impossible; et de fait le sénat,
 depuis lors, a toujours cédé. Au contraire, que pouvaitil résulter d'un refus de promulguer? En mettant les a choses au pis, la suppression du sénat. Mais cette mesure eût presque mieux valu que l'état actuel; elle eût empêché la formation du parti de « conciliation à qui a été en pratique celui des concessions. D'ailleurs rien ne prouve qu'on en fût venu là. Le général Bobri- a koff était encore peu solide, peu assuré de la faveur
 impériale; d'autre part, une personne qui a étudié la se situation à Pétersbourg au mois de juin 1899 m'a dit en
-avoir emporté l'impression que le tsar avait été très tra- vaillé après la publication du manifeste, qu'il avait A
+avoir emporté l'impression que le tsar avait été très tra- vaillé après la publication du manifeste, qu'il avait eu A
 des hésitations; dans la lutte des influences qui se disputaient la faveur impériale, le refus du sénat pouvait être l'appoint décisif qui eût fait pencher la balance se de l'autre côté. Enfin le sénat, en donnant l'exemiple de la résistance, aurait indiqué aux fonctionnaires et au
 peuple la voie à suivre.
 Quoi qu'il en soit de ces considérations rétrospectives,
@@ -1608,7 +1671,7 @@ politiques. Soit qu'il le sentit, soit qu'il voulût déjà
 préparer son attitude ultérieure, Koskinen, à la séance.
 du 2 mars, donna sa démission. Mais il la fit suivre de
 réserves inscrites au procès-verbal contre la protestation
-du procureur à la séance du 18. Ces réserves sont restées fameuses en Finlande; leur importance, je les
+du procureur à la séance du 18. Ces réserves sont restées fameuses en Finlande; vu leur importance, je les
 Comme les déclarations de M. le procureur dans le procès-verbal du 18 février sont maintenant écrites et publiées
 aussi par les journaux, je me crois en droit de faire insérer
 au procès-verbal de ce jour les réserves suivantes
@@ -1618,12 +1681,12 @@ comme un conseil politique, car le procureur n'est pas qualifié pour en donner.
 une observation sur la légalité de la mesure prise par le
 Sénat, je suis obligé de la regarder comme défectueuse
 car M. le procureur n'a pas indiqué de motif légal en vertu à
-duquel le Sénat eût s'abstenir de promulguer immédia-
+duquel le Sénat eût pu s'abstenir de promulguer immédiatement
 Forme de Gouvernement de 1772, je me bornerai à rappeler À
 que l'on n'avait demandé ni l'avis du Sénat ni la signature
 des sénateurs. (1)
 Je ne veux pas envisager ici la question de savoir si
-M. le procureur, qui trois jours auparavant avait connaissance du contenu du manifeste impérial, ne pouvait Gpas se croire lui-même autorisé, en vertu des pouvoirs que
+M. le procureur, qui trois jours auparavant avait eu connaissance du contenu du manifeste impérial, ne pouvait Gpas se croire lui-même autorisé, en vertu des pouvoirs que
 lui confèrent ses instructions, à s'adresser directement à Sa LEE
 Majesté Impériale pour obtenir d'Elle, avant la séance plénière du Sénat, telle mesure qui lui eût paru possible. Je n'ai
 (1) Effectivement, le manifeste fut imprimé dans les journaux
@@ -1633,7 +1696,7 @@ la théorie fallacieuse que la promulgation n'implique pas reconnaissance de la 
 2 y en effet que le droit d'exprimer mon opinion sur la légitimité
 14 des remarques que M. le procureur a cru devoir formuler
 1 contre la décision du Sénat.
-: Cette protestation, qui n'était point faite pour modi-
+: Cette protestation, qui n'était point faite pour modi- eu
 à fier le sentiment public à l'égard de son auteur, paraît
 4 bien avoir été seulement une manœuvre politique, destie née à rejeter sur le procureur (il appartenait au parti RATES
 suédois) le blâme qu'on faisait retomber sur le parti de
@@ -1685,7 +1748,8 @@ Le droit séculaire du peuple finlandais à prendre part
 à la législation par l'intermédiaire de ses représentants,!
 les États, a été confirmé à perpétuité par l'empereur 3%
 Alexandre dont nous bénissons la mémoire. Ce droit a
-été développé et organisé sous le règne des défunts empereurs Alexandre et Alexandre III.
+été développé et organisé sous le règne des défunts empereurs Alexandre
+II et Alexandre III.
 Mais, au terme des réglements publiés à la suite du mani- KR:
 
 (1) L'histoire de la « grande adresse » de 1899 est l'événement le à
@@ -1702,7 +1766,7 @@ a ainsi menacée par le manifeste. Nous soussignés, citoyens
 PER finlandais, appartenant à toutes les classes de la société,
 venons exprimer devant le Trône notre profond chagrin du
 sort qui menace notre patrie, si le maintien de ses lois
-À fondamentales n'est plus assuré; et nous prions respeck tueusement Votre Majesté de prêter l'oreille à notre sup-
+À fondamentales n'est plus assuré; et nous prions respeck tueusement Votre Majesté de prêter l'oreille à notre supplique.
 Très gracieux Empereur!
 Sous le sceptre de monarques magnanimes et l'égide
 de ses lois, le peuple finlandais n'a cessé de faire des
@@ -1712,6 +1776,7 @@ pays a pendant les derniers temps compté en Russie des
 ennemis qui ont cherché par leurs calomnies à mettreen
 : suspicion la fidélité et la loyauté du peuple finlandais.
 Mais nous savons aussi que ces calomnies ne sont que le
+fruit du mensonge. Il n'y a pas de pays où le respect de
 l'autorité et de la loi soit plus profondément enraciné qu'en
 Finlande. Depuis les quatre-vingt-dix années que dure
 l'union de la Finlande avec la puissante Russie, jamais
@@ -1723,6 +1788,9 @@ de signer cette adresse de bourgeois préoccupés de défendre leur
 constitution bourgeoise. La phrase vise évidemment surtout les doctrines nihilistes; mais on peut l'appliquer aussi aux doctrines socialistes, et il est bien possible qu'elle s'y appliquât dans l'esprit de
 certains des rédacteurs. Mais le plan du directeur du Tyœæmies fut
 combattu par d'autres socialistes, et ne réunit qu'un nombre assez
+faible d'adhérents.
+
+à PAUL ENT. CAPTER
 
 Pour la Finlande; lande une partie inséparable de l'Empire Russe, tout en
 permettant à son peuple de conserver et de développer son?
@@ -1837,6 +1905,8 @@ Rundschau deux articles (Aus den Februar- und Märztagen des
 schwarzen Jahres) qui sont une adaptation des chapitres correspondants de Finlands nyaste historia. Sur l'adresse interpationale, le livre de M. Van der Vlugt. Il est assez probable que les
 adresses sont par voie indirecte parvenues à l'empereur en copie.
 
+ARMES LU RER Te
+
 Pendant que s'écoulaient tous ces événements, la diète
 poursuivait et achevait ses travaux.
 
@@ -1852,6 +1922,7 @@ Nous avons jugé qu'il serait bon de remettre à l'examen
 préparatoire des Etats la proposition de loi sur le service
 militaire et les principes fondamentaux d'une ordonnance
 relative à l'organisation à l'administration des troupes
+finlandaises..…….
 
 IL fut remis en effet à la diète deux « propositions »
 (c'est le terme consacré), accompagnées d'annexes: le
@@ -1870,6 +1941,7 @@ tout caractère propre et autonome. Les principes géné- raux en étaient les s
 1° Le ministre de la guerre aurait la haute main sur
 toute l'organisation militaire, qu'il fallait soustraire aux
 autorités civiles (sénat et diète); il rapporterait seul les
+questions militaires au souverain
 Le grand-duché disparaissait, en tant qu'unité militaire, pour faire place au district militaire finlandais,
 commandé par le gouverneur-général, avec un seul étatmajor (suppression par suite du commandement et de
 l'état-major finlandais);
@@ -1942,6 +2014,7 @@ la guerre (comte Milioutine) la demande faite par la
 diète au sujet de ces quatorze paragraphes, pour éviter À
 l'opposition du ministre, et arracher ainsi par tromperie la sanction impériale. Cette histoire, soulevée une
 première fois par le comité russe, fut portée par Koux [al opatkine à la connaissance de l'empereur (14 novembre a
+1898) et renvoyée par celui-ci à la diète.
 La diète nomma immédiatement deux commissions:
 lune dite de législation, qui se chargea d'examiner si
 les propositions étaient d'accord avec les lois déjà exis- the pie
@@ -1952,7 +2025,7 @@ les propositions étaient d'accord avec les lois déjà exis- the pie
 Les deux commissions se mirent aussitôt à l'œuvre. Les ES
 travaux durèrent jusqu'au commencement de mai. Pen- à
 dant tout ce temps, il n'y eut pas de séances publiques; Aie les discussions préparatoires eurent lieu dans les clubs Me des partis (suédois et finnois) en séances secrètes.
-Sur ces entrefaites survint le manifeste de février. La diète envoya une pétition à l'empereur; cette pétition “fe ne fut pas lue. Certains membres des commissions se
+Sur ces entrefaites survint le manifeste de février. La 7e diète envoya une pétition à l'empereur; cette pétition “fe ne fut pas lue. Certains membres des commissions se
 demandèrent alors si, devant la menace de voir la ques- … tion militaire résolue par la voie illégale du manifeste,
 
 la diète ne devait pas refuser d'examiner les projets
@@ -1974,7 +2047,7 @@ Pour la Finlande
 melles, qui se trouvaient dans les propositions russes
 elle se trouva ainsi amenée à reprendre d'ensemble la
 question constitutionnelle. Quant à la commission du
-service militaire, elle n'avait accepter le projet de
+service militaire, elle n'avait pu accepter le projet de
 loi, ni même le prendre pour base de ses travaux; maïs,
 pour ne pas opposer une réponse négative aux propositions, elle avait dressé un projet qui, partant de la loi
 de 1878, modifiait cette loi sur tous les points où des
@@ -1989,6 +2062,7 @@ qui à Pétersbourg préparaient la loi militaire; et le
 6 juillet 1898 l'empereur enjoignait aux comités de
 pousser activement leurs travaux. Les membres finlandais firent une vive opposition à ces projets dont ils
 montraient l'impossibilité; mais les membres russes
+trouvèrent leurs objections « à peine
 Comme ils étaient la majorité, ils l'emportèrent.
 Le principe des nouvelles propositions était de faire
 participer la Finlande aux dépenses militaires et au
@@ -2010,8 +2084,9 @@ sa propre autorité, décida qu'on suivrait la procédure pes
 législative nouvelle. Une tentative du sénat pour faire
 rentrer la question dans les voies légales échoua. Le
 26 avril, l'empereur sanctionnait définitivement les deux
+propositions.
 La commission de législation, appelée à se prononcer,
-proposa que, le caractère inconstitutionnel de ces
+proposa que, vu le caractère inconstitutionnel de ces
 projets, la diète refusät de les prendre en considération.
 Les discussions commencèrent le 19 mai et durèrent
 jusqu'au 29. La minorité de la commission de législa-
@@ -2030,7 +2105,7 @@ l'effectif maximum était porté de 5.600 à 12.000 hommes.
 2° La réserve était profondément modifiée. Elle ne
 comprendrait plus que les soldats sortis des troupes
 : actives; la durée du séjour y était fixée à sept ans. —
-Les conscrits qui, lors du tirage au sort, auraient un
+Les conscrits qui, lors du tirage au sort, auraient eu un
 bon numéro, seraient inscrits directement dans la mi-.
 lice, appelée seulement en temps de guerre. La milice
 comprendrait en outre les soldats ayant achevé leur
@@ -2049,7 +2124,8 @@ l'être partout. (x)
 Aux termes de la Constitution de la Finlande, une loi
 obligatoire pour le peuple finlandais ne peut être créée que.
 (1) Réponse des États, pages 168-170.
-: conformément à la procédure établie par les lois fondamen__ tales du pays, laquelle suppose, d'une part que le souverain
+pee ess LA DIÈTE DE 1899
+su : conformément à la procédure établie par les lois fondamen__ tales du pays, laquelle suppose, d'une part que le souverain
 est assisté dans ses fonctions législatives par des autorités
 nationales, et de l'autre que la loi, dans toutes les matières
 qui ne se rapportent pas aux questions dites administratives et économiques, doit être faite avec la connaissance et
@@ -2100,7 +2176,7 @@ La session de la diète fut close le 30 mai selon le
 les sentiments de la nation, et surtout l'irritation où elle
 était à la fois du manifeste de février et des accusations
 portées contre elle dans les actes qu'on lui avait soumis. Le discours du trône était très court et sec. Il fut
-par le gouverneur-général, que l'empereur avait
+lu par le gouverneur-général, que l'empereur avait
 désigné à cet effet.
 ! Le sénat envoya son avis sur la réponse des états le
 6 novembre 1899. Il proposait de sanctionner la loi
@@ -2159,8 +2235,14 @@ aux suppressions, elles allaient aussi leur train: en 1899 à
 suppressions et 27 suspensions atteignant 17 journaux
 pour une durée totale de 43 mois.
 
+Savo, Kuopio (quotidien), automne 1899
+
 Matti Meikäläinem, Helsingfors (illustré, hebdomadaire),
+automne 1899.
+Durée en mois
 "Titre, lieu de publication fois fois fois fois Total
+(Uleäborg).
+Sanomat (Viborg).
 Pour la première moitié de 1900, les chiffres sont relativement plus modérés: sept suspensions seulement et
 aucune suppression. Mais cela tient en partie à la sévé-
 
@@ -2247,7 +2329,7 @@ avait montré une grande indépendance de caractère.
 Le gouverneur-général l'accusa de négligence dans
 l'exercice de ses fonctions. Le gouverneur se défendit
 par un rapport adressé à l'empereur, où il disait que
-« s'il y a dans cette affaire quelque chose d'illégal,
+« s'il y a eu dans cette affaire quelque chose d'illégal,
 ce ne peut être que la tentative faite par le gouverneurgénéral pour franchir arbitrairement les limites de la
 justice et de la légalité ». Le gouverneur-général m'attendit pas que le rapport arrivât sous les yeux de
 à l'empereur; il fit révoquer le gouverneur, et lui fit après
@@ -2314,6 +2396,7 @@ apportés par le gouverneur et l'empereur, en se basant
 sur le manifeste de février, dans le système administra-
 
 (1) prit sa retraite en mars 1900, et fut remplacé par le comte
+Armfelt.
 tif. Les auteurs concluaient à ce que la diète demandât
 au souverain de prendre les mesures nécessaires pour Futs remettre l'administration finlandaise en accord avec les
 lois du pays et les intérêts du peuple.
@@ -2327,6 +2410,9 @@ L'empereur était déjà trop circonvenu pour que les
 
 . pétitions pussent produire de l'effet. Celle sur la présse fut rejetée. A la pétition sur l'administration, l'empereur fit une réponse encore moins favorable: il refusait de prendre la pétition en considération, comme violant le 51 de la Loi organique de la diète, et conte- nant un blâme insolent de mesures administratives prises selon la procédure en vigueur pour la haute adminis- tration; il faisait envoyer au général Bobrikoff une attestation déclarant que sa conduite avait été correcte et conforme aux instructions impériales; enfin il ordon- nait au sénat de procéder à une revision de la Loi organique, en vue de délimiter plus exactement la compétence de la diète et de compléter la procédure de discussion des affaires au sein de celle-ci.
 
+De nan dre La
+na ARS
+
 Les manifestes de 1900. — L'administration
 
 Le 6 juin, la diète de 1900 avait été close. Le sénat
@@ -2334,6 +2420,7 @@ allait prendre ses vacances, on ne s'attendait à rien de
 nouveau avant l'automne. Pourtant, le 26 juin, le sénat
 recevait trois actes législatifs qui étaient autant de nouvelles violations de la constitution. Le premier concernait l'introduction du russe, le second la restriction de
 la liberté de réunion, le troisième le commerce des
+colporteurs russes.
 
 La question de l'introduction du russe n'était pas
 
@@ -2370,7 +2457,7 @@ rapportant à l'administration ». Cette mesure « n'a pas
 est venu de donner à la langue russe « l'importance
 qui lui revient ». Le projet dressé par la commission
 vise à réaliser le programme d'Alexandre 1 « avec une
-continuité conforme à la nature des choses on a
+continuité conforme à la nature des choses on a eu
 égard aux particuliers, auxquels « on a assuré même
 pour l'avenir la possibilité de s'adresser dans leur
 propre langue aux services publics ».— L'ordonnance, de
@@ -2383,6 +2470,7 @@ département administratif avec le secrétariat d'État et
 le gouverneur-général, et les requêtes au souverain se
 
 feraient exclusivement en russe, les actes et documents
+annexes étant traduits en russe.
 A partir du premier octobre 1903, les procès-verbaux
 et actes du département administratif du sénat seraient: 5258
 rédigés en russe, et le russe serait la langue des délibé- te
@@ -2395,9 +2483,11 @@ emploieraient exclusivement le russe dans leur correspondance avec le gouverneur
 
 En outre, elles seraient tenues d'accepter toutes
 demandes et lettres émanées de particuliers et écrites
+en russe.
 Les deux langues nationales ne subsisteraient que je
 dans les tribunaux; les particuliers conserveraient
 toutefois le droit d'écrire dans leur langue leurs lettres
+aux administrations centrales.
 
 Il est à peine besoin de montrer lillégalité de ce
 décret. La situation des langues officielles est réglée
@@ -2451,6 +2541,7 @@ est procédé à l'évacuation par la force;
 sont stipulées contre les organisateurs, président,
 loueur du local, rédacteurs de journaux, au cas où,
 dans lannonce ou la tenue de la réunion, quelque
+illégalité se serait produite.
 
 Quant à l'ordonnance sur le commerce des colporteurs russes, elle n'était que l'application des mesures
 demandées dans la pétition au gouverneur-général, et
@@ -2476,6 +2567,7 @@ département économique seul. — Dans le département
 économique, une opposition se produisit. Mais la majorité n'eut pas le courage de se ranger à cet avis: pour
 la seconde fois, on décida de promulguer. Le 3 juillet,
 les deux ordonnances paraissaient dans les journaux
+ofliciels.
 
 Sur le manifeste, la décision fut plus lente à venir.
 Lors de la première séance, tenue le 30 juin, il fut décidé
@@ -2520,12 +2612,13 @@ tiplièrent, où l'on combattait l'idée même de la promulgation; après la pro
 pour le gouverneur-général l'occasion de nouvelles
 hécatombes. Dans l'espace de cinq semaines, deux suppressions, une suspension, huit avertissements et deux
 changements forcés de rédacteurs réduisirent la presse
+au silence.
 La promulgation des ordonnances de juillet 1900 fut
 suivie à bref délai du renouvellement du sénat. Les
 postes de sénateurs sont octroyés pour une période de
 
 Pour la Finlande
-trois ans, d'ailleurs renouvelable, Le dernier renouvellement avait lieu en 1897. De plus, à la suite
+trois ans, d'ailleurs renouvelable, Le dernier renouvellement avait eu lieu en 1897. De plus, à la suite
 des démissions, onze postes devenaïent vacants. Le
 ministre de Finlande saisit bien entendu l'occasion pour
 « épurer » le sénat. Le vice-président Tudeer fut chargé
@@ -2564,6 +2657,8 @@ contre les libertés et l'autonomie de la Finlande. Je ne
 puis la raconter par le menu, les incidents étant trop
 nombreux. Je me bornerai aux faits principaux, enles
 rangeant sous quelques rubriques.
+A. — La restriction de la liberté de la presse et de
+réunion.
 L'ordonnance sur le droit de réunion a été une arme
 précieuse pour combattre ce que le gouverneur-général
 appelle « l'agitation politique sous cette dénominafion il fait rentrer aussi les efforts faits pour répandre
@@ -2595,6 +2690,7 @@ même les jugements rendus à Helsingfors dans des
 procès où le censeur en chefétait partie. Non seulement
 la statistique des censures est interdite, mais le journal
 censuré n'a même pas le droit de le dire. Seule la formule « le journal a été en retard hier » a jusqu'ici
+échappé au crayon rouge.
 
 Les tableaux suivants indiquent les suppressions et
 suspensions depuis le premier janvier 1900 jusqu'à
@@ -2608,6 +2704,7 @@ Titre, lieu de publication suspensions mois
 Titre, lieu de publication suspensions Date mois
 
 En comparant les résultats pour 1899, 1900) 4907 etre
+1902, on a donc :
 1899 1900 1901 1902
 Nombre de journaux suspendus.
 Nombre des suspensions....
@@ -2628,7 +2725,10 @@ statistique du développement de la presse sous le
 régime du général Bobrikoff. De 1890 à 1899, le nombre
 des journaux s'était accru de 133 à 210. Voici ce qu'il est devenu
 
-Paraissant une fois ou
+Paraissant
+
+- Moins d'une fois.
+une fois ou
 
 Cette statistique, comme on le voit, accuse une diminution des journaux proprement dits. D'autre part le
 gouverneur-général se montre très avare d'autorisations
@@ -2636,6 +2736,7 @@ gouverneur-général se montre très avare d'autorisations
 Pour la Finlande
 pour les journaux nouveaux. Dans le cours de l'année
 1901, il n'a autorisé qu'un quotidien et des journaux ou
+revues techniques.
 
 B. — La russification des administrations finlandaises.
 
@@ -2653,6 +2754,7 @@ réservés à des fonctionnaires finlandais, qui seraient
 détachés de leurs services respectifs pour venir sur place
 apprendre le russe (juin 1900). La nomination et le remplacement de ces fonctionnaires n'a pas été facile. Mais
 il finit par se trouver toujours des ambitieux, et les
+postes se remplirent peu à peu.
 
 Cependant la politique du gouverneur et du ministre
 semble être encore plutôt d'implanter des Russes dans
@@ -2674,11 +2776,12 @@ tionnaire mort dans l'automne de 1901. Lorsque, après
 Vassassinat de Sipiaguine, von Plehwe fut nommé se
 ministre de l'intérieur, il conserva ses fonctions de POS a
 ministre de Finlande; Ohrstrôm expédie les affaires A
+courantes.
 Quant à la chancellerie du gouverneur-général, elle
 . Se vide aussi peu à peu de Finlandais. — A la suite des
 ordonnances de juillet 1900, le gouverneur du Nyland, 5 ANS
 le général de Pont, avait donné sa démission, déclarant taun
-qu'il voulait pas appliquer ces décrets illégaux. Il
+qu'il né voulait pas appliquer ces décrets illégaux. Il
 fut remplacé par le colonel von Minckwitz, chef de la A
 chancellerie du gouverneur-général. Le poste vacant
 fut attribué à un oflicier de l'état-major russe en Fin- ATCATESS
@@ -2732,7 +2835,7 @@ doute le véritable motif de sa révocation.
 En face de cette russilication systématique et de cette
 introduction de l'arbitraire dans l'administration, le sénat, qui devrait défendre les droits des fonctionnaires. à
 finlandais, ne proteste pas, et même il se place par
-faiblesse du côté du gouverneur-général. Aucune protestation ni objection n'a lieu, ni contre les nominations, ni contre les révocations illégales. Bien plus,
+faiblesse du côté du gouverneur-général. Aucune protestation ni objection n'a eu lieu, ni contre les nominations, ni contre les révocations illégales. Bien plus,
 au printemps de le sénat, questionné par le
 général Bobrikoff sur les mesures à prendre pour
 appliquer le manifeste du 20 juin 1900, répondit par
@@ -2762,10 +2865,11 @@ question de la gendarmerie russe. Quand le tsar eut repoussé la pétition, le g
 du jour resté fameux en Finlande, vanta les services que
 la gendarmerie avait rendus « pour le maintien de
 l'ordre et de la moralité ». Plus tard, il envoya au sénat
-une note où il proposait de faire payer cette gendarmerie par le budget finlandais (avril 1907). Ce plan a échoué »
+une note où il proposait de faire payer cette gendarmerie par le budget finlandais (avril 1907). Ce plan a échoué
+jusqu'à présent. »
 
 ni Enire autres tracasseries imaginées par le général Bo_brikoff, il faut signaler la remise en vigueur, pendant
-l'été de 1900, d'une vieille ordonnance d'Alexandre
+l'été de 1900, d'une vieille ordonnance d'Alexandre II
 sur l'obligation du passeport pour la sortie et l'entrée.
 L'ordonnance était, tombée en désuétude. Bobrikoff
 prétexta pour la reprendre que des émigrants russes,
@@ -2774,6 +2878,7 @@ En réalité, le gouverneur avait espéré trouver une occasion de faire servir 
 il n'a pas réussi.
 Ne pouvant introduire sa police en Finlande, le général Bobrikoff a du moins cherché à désorganiser celle
 qui s'y trouvait. Une manifestation assez inoffensive lui
+servit de prétexte. Le retour, en 1900 et en 1907, du EN
 18 février, date de la promulgation du manifeste, amena Ju;
 des démonstrations. La première fois, on s'était borné
 à laisser toutes les lumières éteintes dans les maisons.
@@ -2823,12 +2928,14 @@ décida de les supprimer. Au premier janvier 1900 ils
 devaient cesser d'être en usage dans le service extérieur, et à partir du premier juin 1900 dans le service
 intérieur. — Puis on n'avait plus entendu parler de cette
 mesure, que l'on croyait abrogée. Mais elle fut reprise
+au printemps de 1900.
 On décida que l'usage des timbres finlandais cesserait pour la correspondance extérieure le 14 août 1900 À
 (premier août vieux style), et pour la correspondance
 intérieure le 14 janvier 1901. — Cette nouvelle provoqua
 le dépôt à la diète, dans la séance du 2 juin, d'une pétition où les auteurs demandaient qu'en tous cas sur les,
 timbres employés se trouvât portée l'indication de la
-, Le 23 juin la pétition fut repoussée par l'empereur.
+valeur en monnaie finlandaise. ,
+Le 23 juin la pétition fut repoussée par l'empereur.
 Le timbre adopté pour l'extérieur resta le timbre russe “4
 de 10 kopecks. Mais on se ravisa pour les timbres du
 service intérieur, devant les difficultés qui en fussent à
@@ -2836,7 +2943,7 @@ résultées pour la comptabilité. On mit en service à La
 partir de 1901 des timbres en monnaie finlandaise, mais Re:
 identiques pour l'apparence aux timbres russes. On
 supprima ainsiles armes du Grand-Duché. Cette mesure
-d'ailleurs était superflue, depuis que le décret de 1890
+d'ailleurs était superflue, depuis que le décret de 1890 va
 avait décidé que les timbres russes auraient cours
 forcé dans le service intérieur finlandais.
 La diète avait voté la loi militaire de 1899 parce
@@ -2904,7 +3011,7 @@ Pour la Finlande
 mars, vieux style), le comité décida de soumettre
 Pavant-projet à l'empereur, avant de passer aux détails.
 La majorité compacte et résolue qui tenait tête à
-Kouropatkine commit une faute; car, peut-être
+Kouropatkine commit là une faute; car, peut-être
 sous l'influence de Bobrikoff et de ses partisans, l'empereur refusa de prendre une décision avant que le
 conseil de l'empire eût élaboré le projet tout entier. On
 se remit donc au travail, et on choisit un petit comité
@@ -2936,10 +3043,10 @@ contribution pécuniaire par la Finlande. L'examen du,
 projet fut renvoyé à plus tard.
 Le procès-verbal des séances fut présenté à l'empereur par le grand-duc Michel, président du conseil de
 l'empire. L'empereur réunit le 7 juin en une conférence
-secrète quelques ministres; le résultat fut que Nicolas déclara vouloir réfléchir encore avant de prendre
+secrète quelques ministres; le résultat fut que Nicolas II déclara vouloir réfléchir encore avant de prendre
 sa décision. — Dans l'intervalle, le parti antifinlandais
 (Bobrikoff, Plehwe, Kouropatkine) fit tous ses efforts
-pour regagner la partie. On avait soin d'entretenir
+pour regagner la partie. On avait eu soin d'entretenir
 les défiances du tsar envers l'armée finlandaise. Entre!
 le 21 juin et le 11 juillet, le général Bobrikoff alla deux
 fois à Pétersbourg. Le ministre de la guerre, à ce que
@@ -2950,7 +3057,7 @@ la minorité, et sanctionnait une loi à peine différente de
 la proposition gouvernementale à la diète de 1899.
 La loi fut publiée dans le Moniteur officiel russe. À
 Elie était précédée d'un manifeste, où étaient exposés he.
-les motifs de l'introduction de la loi nouvelle. L'empereur Alexandre avait sanctionné la loi militaire de
+les motifs de l'introduction de la loi nouvelle. L'empereur Alexandre II avait sanctionné la loi militaire de
 1878; mais une expérience de dix ans ayant montré la
 nécessité d'une réforme, celle-ci fut préparée par les -
 soins d'Alexandre IIL; les travaux préparatoires en
@@ -2965,6 +3072,7 @@ vigueur qu'en 1903. D'ici là, le bataillon finlandais de
 la garde et le régiment de dragons subsisteraient seuls,
 les huit bataillons provinciaux devant être graduellement supprimés: le contingent annuel se trouverait
 par suite réduit à environ hommes (un rescrit du « 12 juillet faisait déjà application de cette mesure à
+l'appel de 1902).
 Quant à la loi elle-même, et au régime nouveau
 qu'elle veut introduire, la seule concession faite à la
 Finlande est le maintien à trois ans de la durée du service. Pour le reste, elle reproduit essentiellement, par-!
@@ -3061,7 +3169,7 @@ furent révoqués « pour ne pas avoir obéi aux messages
 et aux ordres de Sa Majesté ».
 
 En même temps que le sénat décidait de promulguer
-la nouvelle ordonnance illégale, il envoyait à l'empereur une pétition. Il y était dit que le sénat avait
+la nouvelle ordonnance illégale, il envoyait à l'empereur une pétition. Il y était dit que le sénat avait vu
 
 dans ce manifeste « plusieurs preuves incontestables
 de la bienveillance impériale mais, comme la loi 1"
@@ -3157,13 +3265,14 @@ sénat, à être dispensés d'une obligation qui les plaçait - en face d'une cr
 Le sénat s'était informé en octobre auprès des gouverneurs de province pour savoir où en était la question.
 Les réponses donnaient les résultats suivants (1)
 
-: 275 paroisses où la lecture avait lieu (mais sans doute
+: 275 paroisses où la lecture avait eu lieu (mais sans doute
 souvent malgré les protestations de l'assemblée: c'était le
 
 -
 
 Pour la Finlande à
 cas pour 47 paroisses au moins dans le gouvernement de
+Vasa);
 
 29 où elle n'était que commencée;
 
@@ -3171,7 +3280,9 @@ cas pour 47 paroisses au moins dans le gouvernement de
 la lecture;
 
 41 où, malgré le départ des fidèles, on avait continué la
+lecture
 68 où les pasteurs avaient négligé ou refusé de lire
+la loi;
 
 26 d'où les renseignements manquaient.
 
@@ -3188,17 +3299,17 @@ suppression de traitement). Malgré cette pression offcielle intense, les résul
 tant chez les pasteurs que dans la population, ont été
 très satisfaisants. — Pourtant, il ne doit plus y avoir
 beaucoup de paroisses où la loi n'ait pas encore été lue.
-Dans beaucoup d'endroits, en effet, l'autorité ecclésiastique a trouvé des instruments dociles. où le pasteur
+Dans beaucoup d'endroits, en effet, l'autorité ecclésiastique a trouvé des instruments dociles. Là où le pasteur
 refusait, on s'est parfois servi du sacristain. Dans le
 diocèse de Borgà, l'archevêque mit la main sur un
 
 1 prêtre que tout le monde s'accorde à regarder comme
 … ‘un peu timbré. Ce pasteur, du nom de Halme, accepta
 de faire une tournée dans les églises où la publication
-n'avait pas lieu, et de lire le manifeste et la loi,
+n'avait pas eu lieu, et de lire le manifeste et la loi,
 moyennant une indemnité pour chaque tentative menée
 à bonne fin. — C'est ainsi qu'il arriva à Helsingfors les
-dimanches 16 et 23 février. comme partout, des protestations se produisirent dans les églises. Mais, à la
+dimanches 16 et 23 février. Là comme partout, des protestations se produisirent dans les églises. Mais, à la
 sortie, la foule se trouva en présence de la police,
 qui intervint avec brutalité pour disperser le public.
 Des arrestations furent opérées, et des procès intentés
@@ -3211,7 +3322,7 @@ peines de prison (l'un d'eux, Kaïitokangas, deux fois)
 et 15 mars). Trois jours après, le 18 mars, le gouverneur Kaigorodoff faisait réunir la police pour la
 complimenter de son attitude; se tournant vers les
 agents condamnés, il les engageait à en appeler à la
-cour d'appel, et de au sénat. Il se déclarait prêt à
+cour d'appel, et de là au sénat. Il se déclarait prêt à
 
 payer les frais; si le jugement était confirmé, il se
 faisait fort d'obtenir la grâce impériale. Dans un ordre à du jour daté du 12 (mais probablement antidaté, en tout cas publié le 16), le chef de police Carlstedt avait
@@ -3240,10 +3351,12 @@ insisté sur ce fait que les dernières ordonnances sur le service militaire, co
 comme une loi valable. Nous ajoutons que ce qui est surtout douloureux aux yeux des Finlandais, c'est moins le
 poids du service militaire en lui-même que la fin d'un
 régime fixé par la loi, et la perte de la sécurité qui en
+dépend.
 
 C'est pourquoi nous prions très humblement Votre
 Majesté Impériale qu'Elle daigne gracieusement accorder
 aux questions ici exposées toute l'attention que mérite leur
+caractère particulièrement grave.
 
 Le sénat fut très embarrassé. Il se décida pourtant à
 transmettre l'adresse, mais sans donner son avis. De
@@ -3300,6 +3413,7 @@ pas longtemps avant que, dans la caserne modèle,du
 bataillon de Nyland à Helsingfors, on vit entrer des
 troupes russes. Aucune indemnité ne fut payée par
 la Russie pour cette annexion de domaines publics
+finlandais.
 
 Il ne subsistait, aux termes du manifeste, que le régiment de dragons finlandais et le bataillon finlandais de
 la garde. Cependant on apprit à la fin de 1901 qu'en
@@ -3450,6 +3564,7 @@ le 17 mars, un projet de décret sanctionné le 24 mars
 et publié le 4 avril. En vertu de ce décret, le quorum
 était atteint quand la commission comprenait trois
 membres. Les délégués communaux devenaient donc
+inutiles.
 Mais les opérations de recrutement comprennent un
 examen médical, pour lequel la présence du médecin
 est de rigueur. Les médecins sont nommés par la direction du service médical. Si celle-ci refusait de les nommer, tous les plans du gouvernement se trouvaient déjoués. C'est pourquoi on se rappela tout à coup que les
@@ -3475,7 +3590,7 @@ une telle hâte que, quand il fallut télégraphier aux gouverneurs respectifs, 
 ces médecins.
 
 Comme on le voit, tout avait été préparé avec le plus
-grand zèle pour annihiler les résistances. où les
+grand zèle pour annihiler les résistances. Là où les
 assemblées communales avaient refusé de vérifier les
 tableaux de recensement des conscrits, on s'était passé
 de cette formalité légale. On se croyait sûr de recruter
@@ -3514,7 +3629,7 @@ travaillaient en sens inverse, avec autant de ténacité.
 On attendait avec impatience les résultats. — Les
 opérations commençaient le 15 avril. Les nouvelles reçues dès les premiers jours furent très encourageantes ne pour le parti de la résistance. Dans deux régions, celle d'Abo et celle de Viborg, on put constater que les
 
-efforts du parti adverse avaient un succès trop réek et dont la responsabilité doit retomber pour une part sur le clergé. Mais partout ailleurs la majorité, et dans
+efforts du parti adverse avaient eu un succès trop réek et dont la responsabilité doit retomber pour une part sur le clergé. Mais partout ailleurs la majorité, et dans
 beaucoup d'endroits la totalité des jeunes gens refusait à de se présenter à l'appel. Des incidents inattendus se é produisaient. Dans le district de Tavastehus, où l'on
 commençait par la commune de Sääksmäki, les, délégués communaux protestèrent et se retirèrent; le
 secrétaire de la commission se joignit à eux, et il fallut renoncer à terminer ce jour-là. Ailleurs, les jeunes gens se présentaient, déposaient une protestation en bonne
@@ -3522,13 +3637,15 @@ et due forme, et se retiraient. D'autre part, il se révélait
 que la plus grande partie des jeunes gens présents
 
 - étaient ceux qui étaient assurés d'être réformés ou à
-, Les résultats des premiers jours ne se modifièrent re]
+dispensés. ,
+Les résultats des premiers jours ne se modifièrent re]
 pas sensiblement par la suite.
 
 Pour la Finlande
 Voici, rangés par gouvernement et par commune, les
 résultats connus de l'appel de ce printemps (1)
 Gouvernement de Nyland
+campagne.
 (1) La statistique n'est pas complète. Elle est empruntée aux Fria
 premier juillet. J'ai rangé sous la rubrique « non classées » des communes dont les résultats sont donnés, mais sans que je sache à
 quelle province elles appartiennent. J'ai marqué d'une astérisque
@@ -3579,7 +3696,7 @@ la plupart dans le même cas. A Helsingfors, sur les
 ; Pour la Finlande
 on en réforma 31; à Viborg (ville), les 28 conscrits présents furent éous réformés à la visite médicale.
 On peut s'expliquer que ces jeunes gens n'aient pas
-le courage de risquer des poursuites. Cependant
+eu le courage de risquer des poursuites. Cependant
 leur attitude ne fut pas partout approuvée, et on sait
 qu'elle donna lieu en quelques endroits à des manifesÿ tations, en particulier à Helsingfors, les 17 et 18 avril.
 Je n'ai rien à changer au récit que j'en ai fait; mais je
@@ -3599,10 +3716,14 @@ journal de Bobrikoff en a publié une autre version,
 destinée évidemment au public et au gouvernement
 russes. Les différences des deux textes sont si caractéristiques de la manière d'administrer de Kaiïgorodoff et
 de ses deux chefs que les deux textes valent la peine
+d'être cités
 Texte des journaux officiels Texte russe dans la Finlet des affiches jandskaja Gazeta
 À l'occasion des désordres Pendant ces jours derniers,
-qui ont lieu ici pendant il s'est produit dans la ville
+qui ont eu lieu ici pendant il s'est produit dans la ville
 ces jours derniers, le gou- des désordres qui ont obligé.
+
+Lies L'APPEL DE 1902 à
+verneur de la province de à recourir à la troupe, la-
 
 Nyland fait savoir au public quelle est autorisée en pa- que, dans le cas où ces dé- reil cas par la loi à employer
 sordres viendraient à se re- ses armes, dont les effets,
@@ -3612,6 +3733,7 @@ continuer à appliquer les effrayants.
 6 du Code pénal général fices inutiles, j'invite les ci_ pourle Grand-Duchéde Fin- toyens à ne pas troubler
 lande et du Décret Impérial l'ordre public, et surtout à
 du 20 janvier 1896 concer- ne pas permettre aux ennant le recours à la force fants et aux femmes de se
+armée. joindre aux attroupements.
 Le gouverneur invite en La participation aux attrouconséquence les citoyens pements, comme constituant
 éviter toute participation une violation de la loi, conillégale à des attroupements stitue par elle-même un déinterdits, et surtout à empé- lit.
 cher les femmes et les en- Les désordres dans la rue
@@ -3623,6 +3745,7 @@ Signature que provoquer des conséquences très graves.
 Code pénal général pour le
 Grand-Duché de Finlande;
 Décret Impérial du 20 janvier 1896 sur le recours à la
+troupe.
 Helsingfors le 8/21 avril 1902
 Le gouvernement dut cependant être inquiet, à la
 fois de ces troubles et de la proportion considérable des
@@ -3646,23 +3769,25 @@ d'appel, pour permettre à la population de se convaincre
 que les bruits mis en circulation sont dénués de fondement.
 Nous avons jugé bon d'approuver cette proposition, et
 nous vous laissons le soin, sur avis du Sénat, de prolonger les délais d'appel au delà du terme prescrit par la loi
+juin).
 Nous attendons des citoyens de Finlande, quandils auront
-connaissance de Nos intentions réelles, qu'ils ne négligeront pas de remplir les exigences de la loi. L'insoumission au recrutement Nous amènerait à la conviction que
+eu connaissance de Nos intentions réelles, qu'ils ne négligeront pas de remplir les exigences de la loi. L'insoumission au recrutement Nous amènerait à la conviction que
 l'organisation du gouvernement intérieur de la Finlande
 qui a été sanctionnée au cours du siècle dernier est impuis- -
 sante à assurer la tranquillité de la vie publique et le
 respect de l'autorité.
 Les menaces de la fin cachent mal les craintes exprimées au début. L'effet attendu ne s'est du reste pas
 produit. La section des affaires militaires au sénat de
-Finlande a adressé le 24 avril des instructions. où le
-tirage au sort a déjà lieu, on ne peut procéder à un
-nouvel appel; mais où le tirage n'a avoir lieu
+Finlande a adressé le 24 avril des instructions. Là où le
+tirage au sort a déjà eu lieu, on ne peut procéder à un
+nouvel appel; mais là où le tirage n'a pu avoir lieu
 je (faute de médecins pour la visite, etc.), on devrait
-recommencer; On pourrait enfin surseoir aux opérations où on jugerait nécessaire de laisser à la population le temps de prendre connaissance de la volonté
+recommencer; On pourrait enfin surseoir aux opérations là où on jugerait nécessaire de laisser à la population le temps de prendre connaissance de la volonté
 de Sa Majesté Impériale. Le sénat demandait en même
 temps l'avis des gouverneurs. — On connaït la réponse
 de deux d'entre eux, le gouverneur de Vasa Bjôrnberg,
 et celui de Tavastehus Swertchkoff. Tous deux sont
+hostiles à la prolongation ou au renouvellement, le
 premier sûrement par fidélité à la constitution, le second
 parce qu'il rêve sans doute de mesures violentes.
 On a pourtant procédé en quelques endroits à de
@@ -3677,6 +3802,8 @@ unique les résultats de l'appel de 1902 tels qu'ils ont été
 Pour la Finlande
 publiés jusqu'à la date du premier juillet dans les Fria
 Ord. Voici les chiffres auxquels on aboutit
+Uleäborg.
+Vasa.
 
 Comme on le voit, (r) le taux général des absences est
 de près de trois cinquièmes; et à ce point de vue les
@@ -3685,10 +3812,10 @@ provinces se répartissent en trois groupes bien distincts: l'un (quatre provinc
 Fria Ord dans le numéro du 3 juin les résultats partiels parus
 depuis. Les nombres entre parenthèses dans les colonnes 2 et 6 sont!
 ceux qui sont relatifs aux communes où un second appel a déjà
-lieu. Dans la colonne 4, on a ajouté le nombre des présents au
+eu lieu. Dans la colonne 4, on a ajouté le nombre des présents au
 deuxième appel à celui des présents au premier; la colonne
-représente donc les absences des deux appels où il y en a deux.
-Il a se glisser un élément d'erreur dans le comptage des communes, parce que j'ai compté comme distinctes celles qui sont réunies
+représente donc les absences des deux appels là où il y en a deux.
+Il a pu se glisser un élément d'erreur dans le comptage des communes, parce que j'ai compté comme distinctes celles qui sont réunies
 sous un même chiffre dans les Fria Ord; mais l'erreur est en tous
 cas insignifiante. Le nombre total des communes est de
 
@@ -3719,14 +3846,15 @@ l'appel de leur classe;
 « Attendu d'autre part que l'application de la loi
 militaire du 27 décembre 1878 pour le Grand-Duché de
 Finlande a été rendue impossible par le licenciement
-des bataillons de tirailleurs et du régiment de dragons finlandais, où lesdits jeunes gens auraient
+des bataillons de tirailleurs et du régiment de dragons finlandais, où lesdits jeunes gens auraient dû
 accomplir leur service militaire; se
 « Attendu qu'aucune autre prescription émanée dans
 
 Pour la Finlande “4
 les formes légales et juridiquement valable n'existe en
 la matière
-« Décide que les accusés ne se sont point rendus
+« Le Tribunal, «
+Décide que les accusés ne se sont point rendus
 coupables d'un délit entraînant une peine ou toute
 autre conséquence déterminée par la loi militaire pour
 « Et les acquitte des fins de la poursuite ». (1)
@@ -3750,8 +3878,10 @@ Mais elle reste une manifestation très nette de l'opinion publique.
 En outre la thèse peut se fonder en droit: la loi de 1878 stipule!
 que le bataillon de la garde sera recruté par engagements volon-
 : taires ou en prenant lors du tirage les conscrits qui ont déclaré.
-vouloir y entrer. cette année il est question d'y incorporer, si
+vouloir y entrer. Or cette année il est question d'y incorporer, si
 besoin en est, même ceux qui ne l'auraient pas demandé.
+
+ai L'APPEL DE 1902
 
 résultats de l'appel de 1903 (le premier qui doive se
 faire selon la loi nouvelle). D'ici à ce qu'une procédure
@@ -3769,6 +3899,7 @@ on ne punit pas les insoumis de cette année. C'est le
 premier obstacle réel que rencontre la politique de
 russification: mais c'est aussi la première application
 réelle qui en est faite. Ce ne sera sans doute pas la
+dernière.
 
 Post-scriptum. — Ce chapitre était déjà composé
 quand j'ai vu, dans le numéro des Fria Orddu 24 juillet,
@@ -3778,9 +3909,9 @@ Gouvernements Inscrits Présents Absents des absences
 
 Les derniers événements. — Les questions prochaines
 Les incidents qui se sont produits durant l'hiver de
-l'appel de la classe, ont pour effet de préciser lattitude des partis. Le mécontentement croissant du peuple
+l'appel de la classe, ont eu pour effet de préciser lattitude des partis. Le mécontentement croissant du peuple
 a creusé entre lui et les principaux organes du gouver- te
-nement un fossé de plus en plus large. On a voir en
+nement un fossé de plus en plus large. On a pu voir en
 effet que le sénat, recruté en presque totalité dans le
 parti vieux-finnois, avait cherché, par des concessions
 de toute sorte au gouvernement russe, à poursuivre
@@ -3791,6 +3922,7 @@ de lutte contre l'élément suédois. Plusieurs des chefs ne
 reconnus du parti ont affirmé cette intention dans des
 discours ou des brochures. La situation actuelle, l'absence, au sénat, de représentants du parti suédois a
 paru une excellente occasion pour obtenir un avantage
+nouveau.
 
 Dès le début de 1902, le journal du parti menait une
 campagne en faveur de nouvelles ordonnances destinées
@@ -3834,13 +3966,14 @@ les affaires concernant les particuliers, les autorités et
 à en russe (ou de les faire traduire si ces autorités ou
 3 tribunaux ne sont pas tenus de savoir le russe). De
 4 même les communications faites à des communes de
+langue russe doivent être adressées en russe.
 Le préambule de la seconde ordonnance n'indique
 pas qui a soulevé la question. J'aime mieux croire que:
 ce n'est pas le sénat; et il est infiniment probable que Le
 2 c'est M. de Plehwe. Mais le sénat reste en tous cas Se
 coupable de l'avoir provoquée. Donnant, donnant: on:
 devait s'attendre à cette seconde ordonnance. C'est une
-"4 fois de plus le pays entier qui a payé les frais de la
+"4 fois de plus le pays entier qui a payé les frais de la 10e
 politique de parti. me
 Les ordonnances de juin 1902 sont le dernier événement notable survenu en Finlande. Mais on sait déjà
 que d'autres questions sont à l'étude, sur lesquelles je
@@ -3878,6 +4011,8 @@ maternelle et à vingt celui de la seconde langue du pays,
 et élève de vingt à vingt-sept heures l'histoire et la géographie (évidemment pour y mettre de l'histoire russe).
 La distribution des heures entre les classes est ainsi
 faite pour les trois langues fondamentales
+maternelle.
+Seconde langue nationale,
 
 La question, autant que je sache, en est encore restée
 à ce stade. Mais divers indices portent à croire qu'on en
@@ -3886,8 +4021,9 @@ Cette question a été déjà discutée et ajournée en 1901.
 
 Mais elle n'est vraisemblablement qu'ajournée; c'est
 pourquoi il ne sera pas inutile d'en faire un court
+historique. (
 
-( La Finlande possède depuis 1812 une administration
+La Finlande possède depuis 1812 une administration
 douanière propre et un tarif douanier spécial. Le premier tarif élaboré fut, conformément à l'esprit du
 temps, à peu près prohibitif; mais devant le développe-
 ; ment de la contrebande, dans un pays où l'étendue des
@@ -3898,7 +4034,7 @@ d'un tarif plus libéral, et l'on persévéra dans cette voie à
 jusqu'à la promulgation du tarif du 20 juillet 1869, qui
 est resté la base du tarif douanier finlandais.
 
-La réaction qui suivit la mort d'Alexandre se fit bientôt sentir sur le régime douanier finlandais. Le
+La réaction qui suivit la mort d'Alexandre II se fit bientôt sentir sur le régime douanier finlandais. Le
 29 décembre 1889, Alexandre IIT réunissait un comité
 mixte chargé de préparer une modification du tarif
 finlandais ayant pour but de le mettre en accord avec
@@ -4026,10 +4162,12 @@ Sur la liberté de parole au cours des débats, le
 sénat, après avoir montré qu'elle est déjà limitée par la
 loi actuelle, propose pourtant de nouvelles restrictions.
 En particulier les expressions déplacées touchant « des
-autorités ou institutions publiques » et les « déclarations de nature délictueuse » seraient interdites.
+autorités ou institutions publiques » et les « déclarations de nature délictueuse » seraient interdites. Là
 aussi, l'arbitraire peut vite se glisser. En outre les pouvoirs disciplinaires des ordres et du président seraient
 encore renforcés.
 La question sera vraisemblablement soumise à la
+Diète de 1904.
+Autres questions.
 Certains indices permettraient de croire que le
 gouvernement russe songe à se tourner vers l'église
 luthérienne. M. de Plehwe a envoyé dernièrement un
@@ -4047,6 +4185,9 @@ chargé d'étudier le régime de l'autonomie communale
 russe. Il n'est pas impossible que la question communale doive surgir un jour. — Enfin la dernière phrase
 du manifeste impérial du 20 avril 1902 laisse craindre
 une suppression pure et simple de la constitution
+finlandaise.
+
+RAR, NÉS ARE a
 
 Si quelque chose ressort nettement des derniers
 événements en Finlande, c'est la volonté bien arrêtée,
@@ -4065,7 +4206,7 @@ défense possible de la Finlande? Je crois bien qu'elle
 est aléatoire. Il n'y a rien à attendre du sénat: son attitude pendant ce printemps l'a démontré avec la plus
 criante évidence. D'autre part, le sénat est et restera
 soutenu par un groupe assez nombreux et influent du
-parti vieux-finnois. Sans doute, on a durant le printemps dernier un changement dans l'orientation du
+parti vieux-finnois. Sans doute, on a vu durant le printemps dernier un changement dans l'orientation du
 parti jeune-finnois, décidé à se rapprocher du parti
 
 Pour la Finlande
@@ -4085,6 +4226,7 @@ vingt-cinq ans. Mais dans ce quart de siècle, le courant a singulièrement vari
 c'étaient surtout des gens de lOstrobothnie qui par- taient, poussés par le goût des aventures, l'appât de
 salaires plus élevés en Amérique, le mauvais état des
 récoltes en Finlande, ou la difficulté d'y trouver du
+travail.
 
 Vers 1878, l'annonce de l'introduction du service militaire obligatoire provoqua une première recrudescence
 d'émigration, parce qu'on était mécontent de voir changer le système militaire, et qu'on redoutait le
@@ -4109,7 +4251,8 @@ d'autres statistiques montrent que l'année 1894 avait TRE
 1] été signalée par une reprise d'affaires, 1897 par une
 Le bonne récolte, et 1898 par une autre bonne récolte. On;
 be, pouvait donc normalement s'attendre en 1899 à une
-: Mais dès le mois de janvier, la réunion de la diète Lars
+émigration faible. :
+Mais dès le mois de janvier, la réunion de la diète Lars
 extraordinaire provoqua une certaine inquiétude, et le
 mois de janvier même présente un chiffre d'émigrants à
 pour le seul port de Hangü (le principal centre il est LA
@@ -4126,6 +4269,7 @@ gnie, furent transportés, en 1899, 12.065 individus, au lieu er,
 
 Pour la Finlande
 de 2.500 en 1898 et de 3.655 en 1897. La statistique mencaelle est du reste encore plus instructive
+Janvier.
 Ce chiffre de 12.065 individus ne représente d'ailleurs
 pas le total. Il faut y ajouter ceux qui sont partis par
 d'autres compagnies, par d'autres ports, et ceux qui
@@ -4134,6 +4278,9 @@ traversant le golfe de Bothnie sans passeports ni
 papiers réguliers. Officiellement on avoue 12.347 personnes, chiffre sûrement au-dessous de la réalité.
 La situation ne s'est pas améliorée depuis. Le chiffre
 annuel des émigrants pour le port de Hangôü reste toujours aussi élevé. Les données officielles sont en effet
+
+Janvier-mars 1902.
+avril 1902, environ.
 
 Ce qui frappe surtout pendant les dernières années,
 c'est la part plus grande prise à l'émigration par les
@@ -4147,6 +4294,8 @@ Un tableau comparatif de la proportion prise par
 les gouvernements de Nyland (celui où se trouve la
 . capitale), Kuopio, Vasa et Uleäborg (ces deux derniers
 . comprenant l'Ostrobothnie), montre clairement le chan_ gement qui s'est opéré en 1898 et 1809.
+Nyland.
+Kuopio.
 Voici, d'autre part, la proportion du chiffre des émigrations à celui de la population, pour chaque gouvernement. Cette proportion est calculée pour 100 habitants
 d'après le chiffre de la population au 31 décembre 1890,
 Pour la Finlande
@@ -4155,6 +4304,9 @@ d'une manière sensible sur les quotients.
 Enfin, la statistique de l'émigration par rapport à la
 superficie des terres cultivées et prairies naturelles, par
 gouvernement et par dix kilomètres carrés, donne le
+résultat suivant :
+Tavastehus.
+Viborg.
 Les effets de cette émigration énorme se font déjà
 sentir dans certaines régions. Il paraît qu'en Ostrobothnie certains villages sont déjà très dépeuplés,
 ; presque déserts. Ce sont des familles entières qui émigrent, et probablement sans espoir de retour. ILest certain qu'une bonne part des « absents » à l'appel de 1902
@@ -4202,6 +4354,7 @@ Telle est bien la situation. Les discussions juridiques
 n'ont dès lors plus de place; il faut résister, c'est-à-dire À
 lutter. Les résultats obtenus ce printemps montrent que
 la résistance n'est pas impossible.
+ANNEE
 
 Dans le cahier que l'on vient de lire un assez grand
 nombre de dates sont portées dans les deux styles; dans
@@ -4218,6 +4371,7 @@ le commencement de mars 1900.
 
 ) Conquête de la Finlande...........
 tentatives contre la constitution finlandaise,...
+ERREUR
 CaaAPITRE V. — L'administration intérieure de 1898
 d). — La suppression des timbres-poste finlandais
 
@@ -4250,7 +4404,9 @@ Liebknecht, présentées par Gérault-Richard dans La
 Petite République du mercredi 20 décembre; chez
 Liebknecht, interview de Liebknecht par M. Marcel
 Hutin, publiée dans l'Écho de Paris du vendredi
-22 décembre; chez Liebknecht, deuxième interview du
+22 décembre;
+l'opinion allemande, — si Liebknecht avait été à la place
+chez Liebknecht, deuxième interview du
 même au même, publiée dans l'Écho de Paris du
 . samedi 23 décembre; une lettre de M. Henri Vaugeois,
 directeur de l'Action française, à L'Écho de Paris; une
@@ -4259,6 +4415,7 @@ la Petite République du dimanche 24 décembre; chez
 
 Liebknecht, troisième interview, dans l'Écho de Paris
 du dimanche 24 décembre. — Premier cahier de la
+première série, épuisé,
 n'existe plus que dans les collections complètes
 Consultation internationale ouverte par La Petite
 République sur l'affaire Dreyfus et le cas Millerand
@@ -4268,10 +4425,13 @@ Vorwaerts; un article de l'Avanti; une lettre de
 Hyndman; une lettre de Napoléon Colajanni; une
 adresse des députés socialistes belges à Jaurès; la consultation; texte; une lettre de Bebel; adresse des
 députés socialistes italiens à Jaurès; les réponses à la
+Andrea Costa; Enrico Ferri; Wilhelm Liebknecht;
+Louis Bertrand; Karl Kautsky; Édouard Bernstein ;
 Léon Defuisseaux; Pierre Lavrov; Henry Hyndman; les
 cahier de la première série, épuisé,
 n'existe plus que dans les collections complètes;
 La Consultation internationale, suite: Tom Mann;
+Hardie; Hermann Greulich; Robert Blatchford ;
 de la première série, épuisé,
 n'existe plus que dans les collections complètes;
 La Consultation internationale, suite: lettre de
@@ -4285,11 +4445,13 @@ dixième cahier de la première série, épuisé,
 n'existe plus que dans les collections complètes
 La Consultation internationale, fin: Rosa Luxemburg;
 Jean Jaurès; onzième cahier de la première série,
+épuisé,
 r'existe plus que dans les collections complètes
 Lionel Landry. — Courrier de Chine, cinquième
 cahier de la deuxième série, épuisé,
 n'existe plus que dans les collections complètes
 La Crise des Universités russes, dixième cahier de la
+deuxième série, épuisé,
 n'existe plus que dans les collections complètes;
 Expulsion de Nicolas Paouli, dossier, quatorzième
 cahier de la deuxième série, un franc
@@ -4319,6 +4481,8 @@ René Salomé. — Courrier de Belgique, dans le dix-
 
 Pierre Quillard. — Pour l'Arménie, mémoire et
 
+Et FEU,
+
 Nous prions nos abonnés de vouloir bien acheter et
 Jaire relier leurs livres à la librairie des cahiers. #54
 AUS _Adresser les ordres à M. André Bourgeois, administra « 2° MRC:
@@ -4332,13 +4496,15 @@ domaines particuliers de l'activité inquisitoriale, un
 très fort volume de 900 pages très denses, À
 Les franciscains spirituels; Guillelma et Dolcino;les fraticelii à
 L'hérésie politique utilisée par l'Église, en particulier
+Jérôme Savonarole;
 L'hérésie politique utilisée par l'État, en particulier les
 Magie et arts occultes, en particulier le maréchal de Raïs;
 Les Sorcières, le Sabbat
 La raison et la foi, les aberrations intellectuelles considérées comme peu dangereuses; développement des subtilités
 . théologiques; Roger Bacon; nominalisme et réalisme; riva-.
-lité entre la philosophie et la théologie; l'averroïsme; tolé-
+lité entre la philosophie et la théologie; l'averroïsme; tolérance
 Raymond Lulle; évolution du dogme, la Vision Béatifique;
+Conception; censure littéraire ;
 à Conclusion; de quelques hérésies négligées par l'Inquisition; quaestuarii, ou vendeurs d'indulgences; simonie;
 ? démoralisation de l'Eglise; mœurs de la société laïque; éléments de progrès dans l'humanité; la Réforme inévitable; Ne:
 jugement d'ensemble sur l'Inquisition. +4
@@ -4360,7 +4526,18 @@ de la troisième série, un cahier de 72 pages, un franc
 
 Georces.Sorez. — De l'Église et de l'État, cahier de 72 pages, un franc
 
-question de méthode; préface, République et Socialisme; le mouvement rural; revision nécessaire; évolution révolutionnaire: majorités révolutionnaires; Liebknecht et la tactique; grève générale et révolution; le
+JEAN Jaurès. — Études Socialistes : introduction,
+
+question de méthode;
+
+novembre; :
+
+préface, République et Socialisme; le mouvement rural;
+ébauches ;
+
+revision nécessaire; évolution révolutionnaire: majorités révolutionnaires; Liebknecht et la tactique;
+socialisme et les privilégiés; les raisons de majorité ;
+grève générale et révolution; le
 but; le socialisme et la vie; de la propriété individuelle
 les radicaux et la propriété individuelle; propriété individuelle et code bourgeois; la propriété individuelle
 et l'impôt; la propriété individuelle et le droit successoral; la Révolution française et le droit successoral;
@@ -4377,7 +4554,12 @@ Ce cahier n'est pas mis dans le commerce.
 GEORGES DELAHACHE. — Juifs, cinquième cahier de
 la troisième série, un cahier de 72 pages, un franc
 Dans le même cahier: l'affaire Hervé, documents,
-articles de Hervé; Charles Péguy, lettre à M. Charles
+articles de Hervé;
+les armées permanentes; deux cas de refus de service
+militaire en Hollande;
+
+Charles Péguy, lettre à M. Charles
+Guieysse.
 
 JEAN Huaurs. — La Grève, trois actes, sixième
 
@@ -4386,10 +4568,19 @@ un franc
 Septième cahier.— Polémiques et dossiers: M. Gustave Téry, un cahier de 72 pages, un franc
 
 Dans le même cahier: Gustave Hervé, l'Anniversaire
-de Wagram; à nos amis de l'Yonne; Félicien Challaye,
+de Wagram;
+incriminé, publié dans le Travailleur Socialiste de
+à nos amis de l'Yonne;
+
+Bilan bref;
+
+Félicien Challaye,
+Courrier d'Indo-Chine.
 
 BERNARD LaAzaARE. — L'Oppression des Juifs dans
 l'Europe orientale, les Juifs en Roumanie, huitième
+
+deux francs
 
 Tozsror. — Une lettre inédite, adressée à Romain cahier de 36 pages, un franc
 
@@ -4417,10 +4608,12 @@ troisième série, un cahier de 72 pages, un franc
 Félicien Challaye.— Zmpressions sur la vie japonaise.
 Edmond Bernus. — La Russie vue de la Vistule.
 Jean Deck. — Courrier de Finlande.
+Dix-huitième cahier.— Personnalités, Monographies, À
 un cahier de 72 pages, un franc
 Dossier Gohier; ligue française pour la défense des
 Droits de l'Homme et du Citoyen; élection Beauregard
 élections dans l'Yonne; René Salomé, courrier de #4
+Belgique.
 PIERRE QuiccarD. — Pour l'Arménie, mémoire et à fort cahier de 168 pages, trois francs
 
 Vingtième cahier. — Les Universités Populaires
@@ -4432,7 +4625,7 @@ JEAN DECK. — Pour la Finlande, mémoire et docu- fort cahier de 240 pages, tro
 Les Cahiers servent des abonnements ordinaires à
 vingt francs et des abonnements de propagande à
 
-. huit francs. Il de soi qu'il n'y a pas une seule
+. huit francs. Il va de soi qu'il n'y a pas une seule
 différence de service entre ces différents abonnements.
 Nous voulons seulement que nos cahiers soient accessibles à tout le monde également.;
 
@@ -4440,6 +4633,7 @@ L'abonnement de propagande cesse de fonctionner
 pour chaque série à l'achèvement de cette série; la.
 troisième série ayant fini fin juillet dernier, on pouvait
 jusqu'au 31 juillet inclus avoir pour huit francs les
+vingt premiers cahiers sus énoncés.
 
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
@@ -4455,10 +4649,12 @@ total des prix marqués; ainsi à partir du premier janvier 1903 la troisième s
 restent, sera vendue au moins trente-trois francs. Nos Cahiers sont édités par des souscriptions men-
 ; suelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
+à demeurent libres.
+Nous servons
 des abonnements de souscription à cent francs;
 des abonnements ordinaires à vingt francs;
 et des abonnements de propagande à huit francs.
-Il de soi qu'il n'y a pas une seule différence de
+Il va de soi qu'il n'y a pas une seule différence de
 5 service entre ces différents abonnements. Nous voulons seulement que nos cahiers soient accessibles à tout
 le monde également.
 Le prix de nos abonnements ordinaires est à peu près
@@ -4468,6 +4664,7 @@ de revient.
 Nous ne consentons des abonnements de propagande
 que pour la France et pour la Belgique.
 Nos cahiers étant très pauvres, nous ne servons plus
+d'abonnements gratuits.
 Nous acceptons que nos abonnés paient leur abonnement par mensualités de un ou deux francs.
 Pour savoir ce que sont les Cahiers de la Quinzaine,
 il suffit d'envoyer un mandat de trois francs cinquante
@@ -4480,6 +4677,7 @@ M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous à
 les jours de la semaine, le dimanche excepté, — de
 huit heures à onze heures et de une heure à sept
+heures.
 M. Charies Péguy, gérant des cahiers, reçoit pour
 la rédaction le jeudi soir de deux heures à cinq heures.
 
@@ -4497,6 +4695,8 @@ pour irois mille exemplaires de ce vingt-et-unième
 cahier le samedi 16 août 1902. À
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués.
 
+RACE RAYON
+
 On nous prie de publier la circulaire suivante
 Le Livre pour Tous Jeudi 31 Juillet 1902
 8, Rue de la Sorbonne
@@ -4512,6 +4712,7 @@ le journal, et moins importants à envoyer.
 
 Nous sommes en mesure d'assurer pour la prochaine.
 rentrée le fonctionnement de cette œuvre plus large et plus
+solide.
 
 Non seulement nous expédierons gratuitement les journaux et les revues, mais nous enverrons en communication
 les brochures, les livres et même les collections.
@@ -4525,6 +4726,7 @@ secrétaire-administrateur du Livre pour tous, 8, rue de la À
 Sorbonne, Paris, cinquième arrondissement.
 
 : Le contrôle administratif de la nouvelle œuvre sera exercé
+par
 et Émile TERQUEM.
 
 Nota. — Nous enverrons sous peu à tous les adhérents
@@ -4557,6 +4759,8 @@ adresse, et disponibilités d'envoi; toute personne qui
 en province connaissait des adresses indiquait à
 
 M. Émile Boivin les noms, adresses, manques, demandes et dispositions connues ou supposées des destinataires éventuels. M. Émile Boivin donnait la commu- é nication.
+
+Ce qu'il y avait d'admirable, ce qu'il y avait de nou-
 
 A veau dans l'institution des Journaux pour tous, de défi- nitif, et de vraiment conforme aux institutions dont
 
@@ -4619,7 +4823,7 @@ V. dérober. Dans cette bataille opiniâtre il ne reçut pas toutes les aides qu
 : Occupé moi-même à éditer les cahiers si considérables
 
 À par qui nous avons achevé la troisième série, affrontant le plus furieux assaut de calomnies que nos cahiers
-; aient à subir depuis leur fondation, —il y eut quatre
+; aient eu à subir depuis leur fondation, —il y eut quatre
 cabales coalisées contre nous, — je le soutins tant que
 je pus. Par lui-même il connut la constance des hommes
 et ce que vaut dans l'adversité l'amitié prétendue des
@@ -4628,7 +4832,7 @@ Burés innombrables. Enfin il fut battu. Nos adversaires,
 
 politiciens inoccupés, pensaient à nous battre dans le même temps que nous pensions à travailler. Nos adversaires, politiciens sans scrupules, employaient à démo- lir l'œuvre l'argent de l'œuvre, qu'ils avaient en dépôt.
 
-À Il fut battu. Tout occupés de travail et de responsa- ï bilités, nous n'avons produire ce débat devant les
+À Il fut battu. Tout occupés de travail et de responsa- ï bilités, nous n'avons pu produire ce débat devant les
 
 ; nombreux degrés de la justice bourgeoise. Enlevés à
 
@@ -4657,14 +4861,15 @@ Le détournement des fiches ne peut avoir aucun effet
 désastreux pour les personnesintéressées; quand même
 ces fiches traîneraient dans quelque bureau clandestin
 du ministère de l'intérieur, elles n'apporteraient aux
+mouchards professionnels aucun renseignement nou-
 veau: mettre des journaux à la poste pour des destinataires habituels ne constitue pas en effet une opération LE LIVRE POUR TOUS
 secrète; tout au plus le travail des policiers serait-il
 facilité, en ce sens qu'ils auraient ici groupés des ren- seignements que l'administration des postes ne pourrait
 leur fournir que fragmentaires et péniblement rassemblés.
 La meilleure défensive n'est pas l'offensive; la meilleure défensive est la création, quand on peut; Boivin
-n'a pas tort d'abandonner à des bandits de grande
+n'a pas eu tort d'abandonner à des bandits de grande
 route les morceaux d'une œuvre qu'il avait défendue
-opiniâtrément; il est jeune, il a raison de garder sa
+opiniâtrément; il est jeune, il a eu raison de garder sa
 force de travail pour l'institution d'une œuvre neuve,
 plus large, plus solide, mieux bâtie.
 
@@ -4692,6 +4897,7 @@ Toutes les précautions, cette fois, sont prises pour
 
 ; que l'œuvre ne soit plus la proie d'un détournement.
 , Puisqu'il n'était besoin d'aucune autorité de gouvernement, on a bonnement supprimé les gouverneurs. Le
+gérant gère, simplement. Deux honnêtes gens assurent
 le contrôle administratif.
 
 Je suis confus d'avoir ici à nommer deux honnêtes
@@ -4722,7 +4928,14 @@ ne c'est ce que nous examinerons dans un des premiers
 des sottises; mais je ne pensais pas qu'il en ferait tant
 
 Dune; si vite. Nous devons dès aujourd'hui former un dossier
-46 du débat qui s'est ému pour et contre les congrégations
+46 du débat qui s'est ému pour et contre
+d'enseignement.
+
+BRAUN.
+
+DOSSIER le
+
+les congrégations
 
 Plusieurs journaux du mardi 22 juillet publiaient l'appel suivant
 
@@ -4739,6 +4952,7 @@ la déclaration des droits de l'homme et du citoyen, statut
 fondamental de la société moderne
 Renouvelle aujourd'hui ses protestations antérieures, Et dénonce comme contraire aux principes les plus certains de la justice et de l'équité la fermeture d'établissements
 catholiques auxquels plus de cent mille Français ont confié
+leurs enfants.
 
 Aux termes des déclarations expresses de M. WaldeckRousseau, ces établissements ne sont pas visés par la loi
 nouvelle. Si on prétend que l'auteur même de la loi en a
@@ -4754,6 +4968,7 @@ expirés (15 janvier 1902) lorsque apparut l'interprétation
 
 Le comité convie tous les citoyens sincèrement libéraux
 à user du droit de pétition que leur confère la Constitu-
+tion;
 
 Il engage les intéressés à se pourvoir devant les tribunaux compétents après examen attentif de chaque situation.
 Pour le comité
@@ -4769,6 +4984,7 @@ Monsieur le directeur de l'Éclair,
 Vous me demandez ce que je pense, au point de vue de
 l'application de la loi sur l'instruction obligatoire, des effets à
 de la circulaire ministérielle qui entraîne la fermeture de
+deux mille cinq cents établissements congréganistes.
 
 Il est certain qu'en principe l'État devrait avoir assez à
 d'écoles et de maîtres pour donner l'instruction à tous les
@@ -4776,6 +4992,7 @@ enfants. Mais la loi de 1886, en décrétant la laïcité du per- À
 sonnel enseignant dans les écoles publiques, n'a pas supprimé l'enseignement privé, même par les congréganistes.
 L'instruction seule est obligatoire, qu'elle soit donnée dans
 les écoles publiques, dans les écoles privées ou dans la
+famille.
 
 Pour répondre plus spécialement à la question que vous
 me posez, il me paraît tout à fait impossible que le gouver-.
@@ -4789,11 +5006,13 @@ et que, pour la plupart au moins, la réouverture aura lieu
 avant la rentrée des classes.
 RES Je me demande seulement comment on espère combattre
 - efficacement ainsi le cléricalisme.…..
+VA Veuillez agréer, etc.
 
 Le Temps du vendredi premier août publiait les deux
+communications suivantes :
 
 Une lettre de M. Goblet M. René Goblet vient adresser au Progrès de la Somme la très
-importante lettre qu'on lire
+importante lettre qu'on va lire
 ù Monsieur le Rédacteur,
 Au cours de l'article très bienveillant que me consacre
 1 votre numéro de samedi, vous dites que dans ma lettre au
@@ -4806,7 +5025,7 @@ tion de loi sur les associations que j'avais déposée et dont
 j'ai été le rapporteur dans l'avant-dernière législature. Et
 À puisque ce sujet vous intéresse sans doute aussi vos lecteurs, permettez-moi de résumer ici les idées dont je me
 suis toujours inspiré.
-: Il y selon moi, d'autres et de meilleurs moyens de » combattre le cléricalisme que ceux auxquels a recours
+: Il y selon moi, d'autres et de meilleurs moyens de » combattre le cléricalisme que ceux auxquels a eu recours
 À le gouvernement précédent par la loi de 1901 sur les asso- tal
 
 ciations et que ceux dont use le gouvernement actuel dans
@@ -4819,6 +5038,7 @@ cet esprit. Mais je ne crois pas qu'il soit profitable de supprimer les congrég
 jésuites, qui, ainsi que vous le dites, devraient être dispersés depuis longtemps en vertu des lois de la monarchie. Je parle de ces diverses et nombreuses congrégations
 qui se sont établies depuis des années sur notre territoire,
 et j'estime qu'aucun gouvernement ne serait en état de les
+expulser aujourd'hui.
 Ce sont des mesures que l'on peut prendre au lendemain
 d'une révolution. Elles me paraissent absolument impraticables après trente années d'un régime de liberté, tout au
 moins de complète tolérance. On en a vainement essayé en
@@ -4826,6 +5046,7 @@ moins de complète tolérance. On en a vainement essayé en
 pourrait-on en user aujourd'hui vis-à-vis de toutes les congrégations sans distinction? On risquerait de soulever un
 violent mouvement d'opinion. Ce qui se passe en ce
 moment, à propos de l'application de la dernière circulaire
+ministérielle, permet d'en juger.
 Je ne souhaite même pas la suppression complète des
 congrégations enseignantes, non seulement parce qu'il À
 n'existe pas actuellement assez d'écoles et de maîtres
@@ -4874,12 +5095,13 @@ en réservant le droit d'inspection de l'État, tel qu'il existe
 “4 commun et en limitant strictement leur capacité d'acquérir
 et de posséder, car c'est surtout, selon moi, par le développement de leurs biens que les congrégations sont un
 
-danger. IL de soi d'ailleurs que le gouvernement reste- rait armé vis-à-vis de ces congrégations du droit de dissolution qui lui appartient contre toute association dont les statuts ou les actes présenteraient un danger pour
+danger. IL va de soi d'ailleurs que le gouvernement reste- rait armé vis-à-vis de ces congrégations du droit de dissolution qui lui appartient contre toute association dont les statuts ou les actes présenteraient un danger pour
 l'État.
 
 Enfin, en ce qui concerne l'enseignement, j'exigerais de
 tous les membres des associations enseignantes, congrégations ou autres, les mêmes conditions d'aptitudes et
 les mêmes brevets que des instituteurs ou professeurs
+laïques.
 
 Et je persiste à penser que le régime de véritable liberté
 joint à l'exacte application des lois scolaires, servirait
@@ -4894,8 +5116,10 @@ Une lettre de M. Gabriel Monod
 M. Viollet, membre de l'Institut, président du « Comité catholique pour la défense du droit dont on connaît la protestation
 contre la circulaire Combes, nous communique la lettre suivante,
 qu'il a reçue de M. Gabriel Monod, maître de conférences à l'École
+normale supérieure : À
 
 Paris, le 29 juillet À
+Mon cher ami,
 
 Je n'ai connu qu'hier la déclaration du comité catholique
 pour la défense du droit, relative aux mesures prises contre
@@ -4918,7 +5142,7 @@ d'obéir à la loi.
 ._ Pour n'avoir pas observé ces règles, le gouvernement
 - actuel a pris des mesures contradictoires qui ont désorienté
 ses propres partisans et a soulevé dans toute la France
-une agitation dont il est difficile de prévoir les consé-
+une agitation dont il est difficile de prévoir les conséquences.
 Ceux qui, comme moi, sont partisans d'une liberté abso-
 … lue d'association et en même temps de la séparation de
 l'Église et de l'État, persuadés qu'alors c'est l'Église elle-
@@ -4930,7 +5154,7 @@ catholique des sentiments et des doctrines identiques à
 des protestants et des hérétiques de tout ordre. On lit
 ; aujourd'hui dans certains journaux qu'il n'est pas possible
 de laisser l'Église continuer à élever la jeunesse française
-dans lerreur; j'ai même qu' « il n'était pas possible
+dans lerreur; j'ai même lu qu' « il n'était pas possible
 d'admettre la liberté de l'erreur ». Comme si la liberté de
 ; l'erreur n'était pas l'essence même de la liberté! Et dire
 que ceux qui écrivent ces phrases protestent contre le syl-
@@ -4939,6 +5163,7 @@ perpétuellement ballottés entre deux intolérances, et le
 cri de « Vive la liberté! » ne sera-t-il jamais que le cri des
 oppositions persécutées au lieu d'être la devise des majo_ rités triomphantes?
 Votre tout dévoué
+à XIII
 L'attention des dreyfusards impénitents que nous
 sommes restés fut attirée sur ces deux communications
 importantes par le flot d'injures basses que la plupart
@@ -4991,6 +5216,7 @@ devaient être considérés comme une dépendance directe
 de la congrégation et ils ne s'étaient jamais mis en
 mesure de se pourvoir juridiquement contre cet avis.
 Aussi la position était-elle pour eux mauvaise, peu
+soutenable, et si le gouvernement s'en était tenu là, la
 très légère agitation produite se fût vraisemblablement
 calmée. Mais le 15 juillet, le président du Conseil
 adressait aux préfets la circulaire suivante:
@@ -5005,6 +5231,7 @@ tomber sous le coup des prescriptions du paragraphe
 
 : article 13 de la loi, pour ce motif qu'ils n'étaient pas
 installés dans des immeubles appartenant en propre à la
+congrégation.
 
 Sous le bénéfice de la même théorie erronée, un certain
 nombre d'établissements congréganistes enseignants qui
@@ -5015,6 +5242,7 @@ pour l'obtenir. D'autres ont été créés postérieurement à
 cette loi.
 
 . Le moment est venu de mettre un terme à cette situation
+illégale.
 
 Je vous invite en conséquence, monsieur le préfet, à
 faire savoir immédiatement aux directeurs ou supérieurs des établissements enseignants dont il s'agit, qui existeraient dans votre département, qu'un délai de huit jours
@@ -5041,11 +5269,12 @@ formé leur demande dans les délais.
 
 En un mot, et par suite de l'exécution tant du décret du
 27 juin que des présentes instructions, tout établissement!
-congréganiste devra pouvoir justifier soit d'un décret l'autorisant où il se trouve, soit d'un véritable récépissé à
+congréganiste devra pouvoir justifier soit d'un décret l'autorisant là où il se trouve, soit d'un véritable récépissé à
 souche, délivré par l'administration des cultes, constatant
 qu'il a demandé l'autorisation dans le délai de trois mois
 prescrit par l'article 18, ou, tout au moins, antérieurement
 au 15 janvier 1902, par application de la circulaire du
+décembre précédent.
 
 La loi pourra ainsi recevoir son exécution, c'est-à-dire
 
@@ -5175,7 +5404,7 @@ de M. Cavaignac à M. Aynard, ont protesté au nom
 de la liberté violée. Les fractions diverses du parti
 républicain ont approuvé au nom des droits de la
 société civile et ont applaudi la légitimité de la forcemise
-au service de ces droits. C'est un fait gravé, car il ne
+au service de ces droits. C'est là un fait gravé, car il ne
 
 , (1) Ordre au préfet de mettre en demeure les congréganistes.
 de se retirer dans un délai de huit jours au siège de leur maisonmére.
@@ -5214,6 +5443,7 @@ tumultes, ont tenu des réunions où la résistance aux lois
 En un mot, ils ont réalisé une série d'actes que nous -
 avons été habitués à louer, quand ils étaient accomplis
 par des démocrates, au nom de la République et du
+progrès.
 Pourquoi ne saurions-nous donc approuver les violents
 défenseurs des congrégations? Parce qu'en réalité ils à
 n'ont pas qualité pour agir ainsi; parce qu'ils ne se sont
@@ -5302,7 +5532,7 @@ Nous ne saurions en dire autant soit des radicaux,
 soit des radicaux-socialistes, soit des socialistes, à la
 ; seule exception de M. René Goblet. Mais nous pouvons À
 ne pas considérer l'opinion de ce dernier comme …
-valable, car il a s'accommoder facilement de tous les
+valable, car il a pu s'accommoder facilement de tous les
 attentats contre un citoyen et contre des citoyens,
 commis au cours de l'affaire Dreyfus. Quand, en 1897
 encore, je lui ai demandé s'il admettait qu'on aït con-
@@ -5407,7 +5637,7 @@ les arrêtés pris, dans les circulaires envoyées, ne pas
 rappeler le dispositif de la loi de 1825 et ne pas mettre
 en demeure les religieuses de s'y conformer, en les
 avisant que la tolérance en vertu de laquelle elles
-avaient développer leurs fondations ne pouvaitles
+avaient pu développer leurs fondations ne pouvaitles
 dispenser de se mettre en règle avec la loi ancienne
 comme avec la loi nouvelle.
 Tout ce que M. Buisson, par son argumentation, me
@@ -5425,6 +5655,7 @@ des républicains ou plutôt de celui d'entre eux quia
 - cru devoir se placer sur ce terrain. Qu'ont fait les
 autres pour approuver la circulaire Combes et en
 ï appuyer l'exécution? Ils ont invoqué l'intérêt supérieur
+de la République et de la démocratie, la nécessité de
 paralyser les forces redoutables de l'Église, et cela
 même par la contrainte. Mais c'est aussi en vertu de
 ; l'intérêt supérieur de la patrie qu'on justifiait les illégalités du conseil de guerre, c'est en faveur de ce même
@@ -5446,6 +5677,7 @@ Jaurès appelle « légistes ahuris » ceux qui, dans la
 plénitude de leurs droits de citoyens, contestent le
 4 mode d'interprétation et d'application d'une loi, que
 nous contesterons peut-être demain, quand un gouvernement rétrograde, antisocialiste ou militariste, voudra
+- appliquer aux associations internationales d'ouvriers,
 ou aux sociétés pacifiques, l'article 12 de la loi sur le
 
 contrat d'association. (1) Nous aussi on nous a accusés
@@ -5460,16 +5692,16 @@ Jaurès se présente devant nous pour soutenir une œuvre
 qu'il approuve, à laquelle il veut collaborer, il doit,
 parce qu'il est Jaurès, parce qu'il a été notre compagnon
 dans une bataille qui n'est pas finie, nous donner À
-d'autres raisons que des raisons théologiques. c'est
+d'autres raisons que des raisons théologiques. Or c'est
 une raison théologique que de nous dire: « Il y a des
 crimes politiques et sociaux qui se payent, et le grand
 crime collectif commis par l'Église contre la vérité,
-contre l'humanité, contre le droit et contre la République, enfin recevoir son juste salaire. Ce n'est pas à
+contre l'humanité, contre le droit et contre la République, va enfin recevoir son juste salaire. Ce n'est pas à
 en vain qu'elle a révolté les consciences par sa complicité avec le faux, le parjure et le trahison. Ce n'est
 pas en vain qu'elle a révolté les intelligences par
 sa complicité avec la sottise la plus bestiale ». Que
 les crimes politiques, sociaux ou moraux, reçoivent
-un châtiment, c'est le dogme judéo-chrétien des
+un châtiment, c'est là le dogme judéo-chrétien des
 
 , récompenses et des peines. Qu'il soit formulé par un
 des nôtres ou par l'Église, sa valeur n'en est pas plus
@@ -5483,8 +5715,8 @@ L'article 12 permet de dissoudre les associations composées en
 majeure partie d'étrangers si elles menacent la sûreté intérieure à ou extérieure de l'État (!).
 
 « Jaurès à joué si noblement sa partie, l'Église n'a pas
-“été la seule coupable. Si elle a violer le droit, elle ne À
-4 … la qu'avec la complicité de tous les pouvoirs, du
+“été la seule coupable. Si elle a pu violer le droit, elle ne À
+4 … la pu qu'avec la complicité de tous les pouvoirs, du
 pouvoir exécutif, du pouvoir législatif, du pouvoir judiciaire, du formidable pouvoir de l'opinion. Sans ces
 . auxiliaires elle eût été impuissante. Or, c'est presque
 4 … tout un parlement qui approuvait Méline disant: « Il
@@ -5586,7 +5818,7 @@ une autorisation; s'il s'agit de l'enseignement primaire, il suffit d'une simple
 mais l'autorisation d'ouvrir une école primaire ne peut!
 être réglementée que par la législation spéciale à
 laquelle je viens de me référer.
-« J'ai été appelé par même à anticiper sur une déclaration qui viendra plus utilement quand nous discuterons le deuxième paragraphe de l'article 13. J'établirai alors que les dispositions proposées n'ont absolument rien à voir avec la législation sur l'enseignement
+« J'ai été appelé par là même à anticiper sur une déclaration qui viendra plus utilement quand nous discuterons le deuxième paragraphe de l'article 13. J'établirai alors que les dispositions proposées n'ont absolument rien à voir avec la législation sur l'enseignement
 et, jusqu'à ce que celle-ci ait été modifiée, il est bien
 entendu qu'elle garde toute sa force et que la doi
 actuelle n'y touche même pas. » (1)
@@ -5670,6 +5902,7 @@ LA à la contrainte pour la faire triompher, nous serions
 . peu dignes de la servir, et nous serions vaincus. Car la
 Ne À raison est malhabile à employer la force, et le droit
 4 sait parfois s'en servir pour se défendre, jamais pour
+s'imposer.
 
 Tout ce que je vous ai écrit là, mon cher Péguy, drait d'être développé, je n'ai voulu qu'indiquer dement toutes les questions soulevées; peut-être les
 reprendrai-je en détail plus tard.
@@ -5685,7 +5918,7 @@ orateur continuait de se taire.
 Se taire n'était pas dreyfusiste, et tout ce qui n'est
 pas dreyfusiste est antidreyfusiste; mais dire ce qu'ils
 ont dit est formellement antidreyfusiste.
-Complétons d'abord le bref dossier des manifesta- -
+Complétons d'abord le bref dossier des manifestations dreyfusistes. -
 M. Yves Guyot, que nous sommes heureux de ne pas
 compter parmi les dreyfusistes, ayant commenté la
 lettre de M. Monod, celui-ci répondit par la lettre suivante, publiée dans Le Siècle du samedi 2 août:
@@ -5699,11 +5932,13 @@ En outre, j'ajoute que je voudrais, d'une part, mettre des a.
 …._… l'autre, ne créer aucun régime d'exception pour les asso- LES
 — ciations. Ce serait, je crois, facile avec la séparation de LES
 TÉglise et de l'État. Toutes les associations jouissant d'un “4
-régime identique de liberté réglé par la loi, c'est ce que
+régime identique de liberté réglé par la loi, c'est là ce que
 j'ai appelé: liberté absolue d'association. TES
 Veuillez publier cette lettre et me croire tout à vous.
 
 Ds. Le Temps du jeudi 7; août publiait la communication
+
+suivante :
 
 à M. Viollet, membre de l'Institut, président du « comité cathoi lique pour la défense du droit dont on sait la protestation contre
 4 la circulaire et les décrets Combes, nous communique la lettre (as
@@ -5719,6 +5954,7 @@ Mais vous savez que mes sentiments sont pareils aux
 sont la violation de cette liberté. J'ajoute que, politiqueFE ment, elles constituent une erreur et une faute, car le tre
 ne parti qu'on veut frapper en sera certainement fortifié.
 Recevez, mon cher confrère, l'assurance de mes senti-
+Le. ments sympathiques et dévoués.
 Les manifestations antidreyfusistes sont beaucoup a
 4 #. plus nombreuses; nous ne pouvons citer que les plus PL.
 
@@ -5774,7 +6010,7 @@ x. avec la sottise la plus épaisse et la plus bestiale.
 À IL dépend de nous, dans la période vraiment grande où
 nous allons entrer, d'achever dans l'ordre intellectuel
 l'œuvre de la Révolution française, en fondant définitive4 ment l'enseignement de la raison et de la liberté. Il n'y a
-à aucune violence contre aucune croyance: c'est au traire la libération de toutes les consciences et de tous les » esprits appelés à se diriger eux-mêmes.
+à là aucune violence contre aucune croyance: c'est au traire la libération de toutes les consciences et de tous les » esprits appelés à se diriger eux-mêmes.
 Ceux qui se déroberaient à cette grande tâche, ceux qui
 gaspilleraient le trésor de généreuses indignations et de
 généreuses espérances qui s'est amassé depuis quatre ans
@@ -5843,6 +6079,7 @@ Je suis sûr que dès la rentrée, la majorité républicaine,
 plus unie et plus résolue que jamais, portera à la servitude congréganiste des coups décisifs.
 Un scrupule me reste, Jaurès, et bien qu'il ne soitpas
 du jeu parlementaire, vous m'entendez. Si vraiment il
+n'y a là aucune violence contre aucune croyance, au
 contraire si c'est la libération de toutes les consciences
 et de tous les esprits appelés à se diriger eux-mêmes,!
 on recommence à demander pourquoi vous n'avez pas!
@@ -5867,6 +6104,7 @@ plusieurs semaines, si vous avez été libéral, ou si vous
 avez été faible, si vous avez laissé engager à faux les
 quelques amis qui vous restaient. Si vous introduisez
 — dans les familles de vos concitoyens ces interventions
+d'autorités gouvernementales, politiques, économiques,
 sociales, que vous avez répudiées de votre famille,
 vous aurez démontré en effet que non seulement vous
 4 avez été faible, mais que vous faites payer à vos conci-
@@ -5891,10 +6129,11 @@ L'Aurore du samedi 9 août reproduisait la conclusion
 Pressensé, dans l'Européen de la semaine. Européen
 s'occupe beaucoup des discordes françaises, et dans un
 certain sens, pour un certain parti. Je retiens cette “4
+phrase :
 De vrais amis de la liberté ont cru se joindre à ces Tartufes libérâtres pour devoir protester. Apparemment ils À
 n'ont pas daigné étudier la question. S'ils l'avaient fait
 autrement que dans les réquisitoires cléricaux ou les -
-factums nationalistes, ils auraient qu'il n'y a pas plus
+factums nationalistes, ils auraient vu qu'il n'y a pas plus
 lieu d'accuser M. Combes d'appliquer trop durement la loi
 Waldeck-Rousseau — à laquelle il obéit instinctivement —
 que de reprocher à cette loi de violer les principes.
@@ -5913,6 +6152,7 @@ lis comme elle mérite d'être lue. Que n'êtes-vous ici pour en
 causer longuement à l'ombre des mélèzes! Faute de mieux, À
 voulez-vous du moins me permettre de vous communiquer
 quelques-unes des réflexions que cette lecture m'a fait
+faire?
 Quand on passe, comme je le fais, dix ou douze
 heures par jour à l'imprimerie ou dans cet étroit bureau
 
@@ -5924,6 +6164,8 @@ reposer dans la paix de la grande nature
 
 Lettre de M. Guieysse, député du Morbihan, Aurore
 du jeudi 14 août
+
+Mon cher Directeur,
 
 Éloigné de Paris et prenant quelque repos dans le midi...
 « Que le gouvernement trouve un élément de faiblesse
@@ -5950,7 +6192,7 @@ mentd'une leçon ditàsesélèves: « Mes chers amis, j'ai fait
 
 hier dimanche un excellent tour à la campagne: il faisait
 beau; c'est très bon pour ma santé; j'avais laissé à la-.
-maison mes matériaux, textes et notes; je n'ai pré-.
+maison mes matériaux, textes et notes; je n'ai pu pré-.
 parer ma leçon; je vais vous la faire tout de même. ».
 Les mœurs parlementaires ontdes accommodements que,
 les mœurs professionnelles n'admettent pas; les députés

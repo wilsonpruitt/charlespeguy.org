@@ -5,15 +5,16 @@ lang: fr
 title: Réponse brève à Jaurès
 author: charles-peguy
 isAvertissement: false
-wordCount: 17507
+wordCount: 14832
 ---
 Quand je retournal chez Pierre Bodo 8 il
 triste. Il avait en mains, comme tout le monde, le ss.
 vement Socialiste, — numéros 33 et 34 du premier et du
-mai. Il avait et venait de relire attentivement le
+mai. Il avait lu et venait de relire attentivement le
 compte rendu sténographique de la conférence donnée
 par Jaurès à la Porte-Saint-Martin sur l'art et le socialisme. Sérieusement il marchait sous le vieux poirier
-— J'ai connu par les journaux, me dit-il, que ce!
+défleuri. —
+J'ai connu par les journaux, me dit-il, que ce!
 compte rendu paraissait aussi dans la Reoue Socialiste, DU
 numéro 185 du 15 mai 1900. Je ne suis pas heureux
 qu'un même compte rendu paraisse en deux publications — surtout socialistes — simultanément. Sans
@@ -55,6 +56,7 @@ aan sil Sinon j'ai peur que la conférence de Jaurès ne paraisse
 inon: le lecteur d'acheter la
 mise dans La Revue pour dispenser le fait de la peine
 sténographie du Mouvemeni. Cela
+laissé Me
 J'ai peur que quelqu'un de jaux que peut
 les avantages commerck ni!
 aller à considérer le tion d'une conférence
@@ -64,7 +66,7 @@ la rigueur j'admets, provisoirement et par con
 dance, qu'un journal, écrasé de charges financières,
 emporté par les mœurs quotidiennes, soigne sa vente
 ‘en proposant à sa clientèle bourgeoise des noms populaires. Je consens qu'on organise des conférences retentissantes et qu'on mette un nom populaire au programme::
-c'est satisfaire loyalement et modestement aux exigences de l'action journalière. Mais heureusement les …
+c'est là satisfaire loyalement et modestement aux exigences de l'action journalière. Mais heureusement les …
 révues sont encore les revues, — et les cahiers sont À il
 encore les cahiers. Les revues ont leurs mœurs, et heu- ce
 reusement les mœurs des revues'ne sont pas les mœurs à -
@@ -87,6 +89,8 @@ la vente au numé Parfai
 le ces mœurs. Si
 Si l'abonné ferme, éventuel ou gratuit n'.
 
+cahier
+
 e'aux noms à ne
 nous importe, alors. de ris Patronale, que
 ne. TRUE enance des calculs Commerciaux, qui sont:
@@ -105,6 +109,7 @@ difficile, non Patronalement, mais laborieusement Jen.
 sévérité autoritaire du patron pour son employé, mais
 à la libre et la mutuelle exigence de l'ouvrier pour son
 camarade et son compagnon l'ouvrier. Je suis chezmoi,
+Je reçois le Mouvement. Je lis la conférence de Jaurès.
 Première partie. J'attends une quinzaine. Et deuxième se
 partie. Jelis attentivement. J'ai relu. Elle m'a laissé une
 Cest un discours d'apparat, prononcé dans une céré
@@ -114,6 +119,8 @@ monie d'apparat. Vous savez combien ces luxueuses
 nouveau d'une socialiste éloquence. Mais passons pour
 si aujourd'hui. Tout ce que je retiens, c'est que le a
 est malheureusement fait pour l'assistance, et que
+
+a a ces
 
 spect du discours est conforme ma
 involontairement le discours s'ordonne sur l'O ‘ie
@@ -131,27 +138,29 @@ hommes et des événements, ce raide classement des
 . hommes lâches et des événements mous, des hommes
 _instables et des événements mystérieux, ce classement
 ni clair et faux des simples idées me rappelle un peu les
-“. "articulations de monsieur Brunetière. Enfin il y a des
+“. "articulations de monsieur Brunetière. Enfin il y a là des
 passages, mon ami, où j'ai peur Jaurès ne se soit ni.
 laissé aller à faire du Jaurès. Écoutez bien ceci:.
-j. J'ai quelquefois, dans nos chemins de campagne,
+j. J'ai vu quelquefois, dans nos chemins de campagne,
 de pauvres vieilles paysannes qui revenaient dela forêt;
 elles rapportaient non pas sur leurs épaules, mais sur
 leur dos, toute une charge de verts rameaux... (Braits
 divers, la voix d'un Protestataire est couverte des Me
+acclamations) per A
 Je suppose que ce protestatai à
 les” valut pour il protestait pas pour La:
 nuons.. Je vais protester. Conti-
 Et le vent qui passai
 éveillait, tout autour de la sun feuillage
 Paysanne, comme un
+onzième cahi
 sue de la première série
 a ce Koréts mais elle n'entendai point
 Pas automatique, sans Comprendr!
 cette chanson de rêve que murmurait à a
 qu'elle avait emporté... Eh bien, le prolétaire paysan marche ainsi, enveloppé du souffle de la
 nature, mais il ne l'entend pas.
-Vous avez bien écouté: il y a dedans au moins
+Vous avez bien écouté: il y a là dedans au moins
 deux représentations qui sont d'un grand poète, c'est-à-
 dire qui sont vues: les vieilles paysannes portent la
 charge non pas sur leurs épaules, comme les hommes,
@@ -185,6 +194,7 @@ prolonge et envoie de loin des adieux splendides à nil
 Yhorizon qu'il vient à peine de quitter. Il se peut que la
 révolution bourgeoise continue à illuminer encore les
 œuvres des hommes, même à l'heure où l'aurore d'une
+révolution nouvelle se lève ! (Applaudissements pro-
 Je ne prétends pas non plus résumer dans la brève ne:
 sécheresse d'une formule l'œuvre de création et de À
 beauté accomplie depuis cent vingt ans, sous l'inspiration de la pensée révolutionnaire bourgeoise; je reprends Dur)
@@ -303,8 +313,8 @@ d'art pouvaient surgir. « 3 il
 
 Malheureux parce que sans doute ils sont immoraux.;
 Singuliers dreyfusards, et dont je m'inquiète beau-
-à coup, mon ami, singulier dreyfusard que celui qui aurait -
-seulement le soupçon que ce drame épouvantable
+à coup, mon ami, singulier dreyfusard que celui qui aurait
+eu - seulement le soupçon que ce drame épouvantable
 pouvait donner matière à de la littérature. Moi aussi je
 as dreyfusard, et vous n'ignorez pas que je suis un des Le »
 que fut l'action dreyfusisti se Renpeles-vons me.
@@ -313,6 +323,7 @@ rable?Par reuves un monument incompa-
 ! qu'il n'est pas un mot de ces Preuves qui Var.
 ne tende uniment à la démonstration de la véri —
 la réalisation de la justi vérité, à.
+a justice. Quand
 les Preuves sont un mo: RON cunstatons que “4
 dons-nous: elles ne pis. perle: pan
 aucun ensemble, mais à Riel ne d'ensemble
@@ -324,7 +335,9 @@ elles sont. égards
 Partout elles nous présentent la brie
 la beauté de l'histoire, D'ensemble ï ete
 incomparables. Mais je le demande one
+lues si Passionnément, je vous le né
 nous donné aie Preuves cet assentiment sincère,
+si NOUS n'avions pas eu
 Impression que l'auteur ne pensait
 pes un seul instant à demander au conflit des forces
 sociales, au conflit du droit et de l'iniquité, du mensonge
@@ -334,6 +347,7 @@ réalité de l'action la matière du chef-d'œuvre qu'il a
 donné, Que l'auteur eût ces émotions à une intensité
 inouie et les communiquêt au lecteur, cela est incontestable, mais n'est pas la question. Je prétends que
 c'est justement parce que pas un mot du texte ne
+tendait sinon à la réalisation de la justice' et à là
 démonstration de la vérité que tout en nous, la raison
 eflicace et la passion nourricière, accompagnait l'opé-.. À
 ration. même était, en un sens, la vertu de l'opéra.
@@ -378,10 +392,10 @@ demande à Zola, je le demande à tous ceux qui sont
 api profondément Ou entièrement dans l'action
 reyfusiste: Y avons-nous vu, sinon en face de nous
 un tel amas de saletés et de laideurs qu'à moins de
-nous en faire les complices noys avons désirer de
-ioutes nos forces que cela n'eût jamais lieu dans
+nous en faire les complices noys avons dû désirer de
+ioutes nos forces que cela n'eût jamais eu lieu dans
 l'histoire du monde et de la déplorable humanité.
-est la première différence profonde qui se présente
+Là est la première différence profonde qui se présente
 à nous entre l'art et la vie: et il est immoral de détour.
 ner les actes de la vie, de séduire les actes aux fins de
 l'art, comme il est disconvenant de vouloir asservir les
@@ -433,6 +447,8 @@ Le citoyen Jaurès et le citoyen Zola ont tout fait pour si
 ni l'orateur l'orateur écrivain Zola ne
 sent les chefs-d'œuvre d'action qu'ils nous ont pro-
 
+à posés.
+
 Malheureux ceux qui ne cherchent pas uniment dans
 
 du modeste idéal, parce. que 7: an
@@ -467,10 +483,12 @@ inexactement le parti socialiste ne soit un jourenvahi
 par beaucoup de gens qui n'y chercheraient pas uniment l'arrachement de tout le monde aux servitudes
 économiques. On me dit qu'il y a des jeunes gens qui
 vont au peuple, C'est bien. Mais soyons du peuple,
+simplement. Cela vaudra mieux.
 Le À Ils ne se sont pas demandé, ils ne me demandent pas
 Le “4 de dire sous quelle forme, dans quelle mesure, par quels
 à moyens, les artistes seront rémunérés de ES efforts
 3 dans l'ordre socialiste que nous voulons fonder:
+Ils pouvaient le demander, s'ils ne le
 ifé É:: Il n'y a aucune honte à demander chemin, au
 un sergent de ville. Surtout il n'y a aucune
 demander son pain. a
@@ -518,7 +536,7 @@ deau des besoins matériels, AAA le far.
 des bourgeois Parasitaires, Que s'ils sont sont!
 Par leurs familles, ce que je ne sais pas, Je Dourris
 1% blème se pose au deuxième depré le même pro.
-à et puis Parce qu'ils ont qu'à travérs les formes sucpessites des sociétés, l'art trouvait toujours moyen de il
+à et puis Parce qu'ils ont vu qu'à travérs les formes sucpessites des sociétés, l'art trouvait toujours moyen de il
 se faire sa place. lis savent que, lorsqu'une société
 attache à l'idée de beauté le prix qu'elle y doit mettre,
 c'est-à-dire le prix souverain, elle trouve toujoms
@@ -531,7 +549,7 @@ moyen de se faire sa place. Il a bien fait, de ne pas le
 dire, parce que vraiment ce serait un peu fort. L'aues teur a dit seulement que:àtraversiafmemes
 ne e. sives de la société, des sociétés, l'art trouvait toujours
 à moyen de se faire sa place. Nous retombons ainsi de
-ô l'histoire, qui, ainsi affirmative, serait inexacte, à
+ô l'histoire, qui, ainsi affirmative, serait inexacte, à là
 sociologie, qui est, par définition, inexacte, Je ne suis pas
 2, hanté, comme l'était évidemment le poète Alfren de
 É Cia Vigny, par la légende et par l'histoire des cie
@@ -560,10 +578,10 @@ ont échappé au péril de la mer. Savons-nous pour cela
 combien de fidèles ont subi jusqu'au bout leur mauvaise
 fortune. Il est pénible que les vieux sophismes reparaissent aussi infatigables. Cela dénote une mauvaise
 économie du travail humain. Diagoras étant venu à ne
-Samothrace, Diagoras que l'on nomme 'Athée: Toi qui 4. Pre
+Samothrace, Diagoras que l'on nomme 'Athée: Toi qui 4. Pre eu
 penses, lui dit un ami, que les dieux négligent les 4 -
 affaires humaines, à tant de tableaux ne remarques-tu À à
-pas combien d'hommes ont à leurs vœux d'échapper “JS
+pas combien d'hommes ont dû à leurs vœux d'échapper “JS
 mer. Ce rest sa de qui ont véri dans la
 quelque respect hum que vous, qui avez gardé
 était déjà vieux du tenpa een de démonter.
@@ -589,7 +607,7 @@ gagner leur pain dans la présente société bourgeoise,
 comme Jaurès paraît se l'imaginer, à plus forte raison
 54 "4 les autres y réussiraient-ils. Et alors nous n'aurions pas!
 à préparer la révolution sociale. Dans tout ce discours
-de Jaurès paraît traiter la question de savoir comment
+de Jaurès paraît traiter la question de savoir comment là
 à à cité socialiste maintiendra aux artistes les avantages
 que leur a conférés la société bourgeoise. Tandis que la
 L'- seule question qui se pose est celle de savoir comment -
@@ -640,6 +658,7 @@ Ici une note mal intéressante, Je Continue le texte
 Toute complication, touté chose qui exigerait la
 moindre attention, serait un Vol fait à sa pensée, Le
 ï travail des manufactures serait même à cet égard bien
+moins avantageux.
 he. Croyez-vous qu'un homme, ‘dans cette position, ne
 serait pas plus libre pour philosopher qu'un avocat, un
 1 médecin, banquier, un fonctionnaire? Toute position
@@ -648,7 +667,7 @@ entrer, il faut briser et plier de force toute originalité.
 L'enseignement est maintenant le récours presque
 unique de ceux qui, ayant la vocation des travaux de
 l'esprit, sont réduits par des nécessités de fortune
-prendre une profession extérieure; l'enseignement est
+prendre une profession extérieure; or l'enseignement est
 très préjudiciable aux grandes qualités l'esprit, l'en54 seignement absorbe, use, occupe infiniment plus que ne
 32, 0 ferait un métier manuel.
 ù 4: Je passe plusieurs exemples historiques et quelques
@@ -657,8 +676,10 @@ apparemment, ne les abrutit pas: -
 
 eue onne un
 Ici une note intéressante, parce qu'elle à
+sentiment précis : ;
 
 La gymnastique, par exemple, est considérée par plusieurs
+travail intérieur. Orne serait-
 comme une utile diversion au irav:
 il pas plus utile et plus agréable d'exercer pendant deux À
 
@@ -689,6 +710,7 @@ les navettes tissaient toutes seules. si es dieux, si
 es, si l'archet jouait tout
 
 , la première série
+‘à seul
 4. de la cithare, les entrepreneurs se Passeraient don
 ers et les maîtres d'esclaves. »(1)
 spirituel, dit Renan, ne vit jamais de l'es-
@@ -700,6 +722,7 @@ l'enseignement, emploi social qui n'a presque rien de
 commun avec la science.
 
 Au risque de ne pas vous sembler moins ignorant que
+je ne le parais à la plupart de nos contemporains, je
 vous avouerai que je connais dans ces quelques morceaux sinon tout le socialisme au moins l'indication de
 tout le socialisme ainsi que je l'entends. Vous me dek mandez pourquoi M. Renan n'est pas devenu ou demeuré
 socialiste, ainsi que nous le sommes. Je vois à cela
@@ -730,7 +753,8 @@ que Renan sont devenus ce que je ne sais. Mais les per- LE;
 sonnages qu'ils nous ont légués sont encore vivants
 parmi nous, agissants parmi nous. Il me paraît incon- ou!
 testable que cette représentation du socialisme, que il
-cette approbation au socialisme, qui n'ont déterminer M. Renan à participer à l'action socialiste, ont
+cette approbation au socialisme, qui n'ont pu
+déterminer M. Renan à participer à l'action socialiste, ont
 déterminé beaucoup de ce que vous me permettez de
 nommer des vocations socialistes. Beaucoup de ces
 Ronnie que nous nommons socialistes le sont devenus
@@ -768,7 +792,7 @@ qu'il avait mal posé la question.
 nourriture et l'accueil dans la cité socialiste, Ilne s'agit
 1! pas du tout de savoir comment les artistes, comme
 artistes, auront de la cité les moyens de Jeur existence. ni
-Nous supposerions par seul qu'il y aurait des hom
+Nous supposerions par là seul qu'il y aurait des hom
 mes qui n'auraient pas de la cité les moyens de leur
 existence. Mais la cité dont nous préparonsla naissance
 et la vie aura soin de tous les hommes. Tous les
@@ -782,6 +806,7 @@ tout le temps de leur enfance et de leur adolescence,
 dant tout le temps de leur vieil âge, pendant toutle
 le plus considérable.
 temps de leur loisir, qui sera le
+nomme
 beaucoup près, mon ami rasétrez- VOUS où
 sera les citoyens mot de tranquillité, à peu
 près comme la saine jonissanc
@@ -800,6 +825,7 @@ Commandér aucune réquisition pour le travail de
 stfence où pour le travail d'art, qui, au sens où nous les
 entendons, ne sont nullement du travail social, mais du il
 travail humain. Nous retombons ici sur la confusion
+initiale.
 Sachons distinguer l'humanité de la société. Sachons
 considérer les hommes et les événements parfois sous 4] à ».
 l'aspect de la société, qui est particulier, et souvent Cf: "16
@@ -812,6 +838,7 @@ dont ils à voulü donner aux artistes ce
 .Sontils n'auront Pas besoin, puisqu'ils
 les citoyens de la cité seront uniment
 ans exils, Nous n'aurons pas à 4%
+eur
 onner des moyens d'existence, puisqu'il suffr
 nous les débarrassions des causes d'oppressi pue
 société bourgeoise qui les affame Can a
@@ -842,6 +869,7 @@ vants. Mais je retiens encore ces fragments
 intelligent. Droit ne
 tions n'ont de sens qu'avec un peuple intellig
 à la culture qui fait homme.
+donnez d'avoir
 Je m'arrête, mon ami. Vous ne pAROn tabs
 suspendu un instant mon commentaire pourlaisser
 à des préoccupations tristes non moins pose: il
@@ -851,7 +879,8 @@ cité donnera aux hommes. Je lis mon texte:
 Ils ne s'effraient point à l'idée que les œuvres d'art,:
 cessant d'être la propriété individuelle de quelques
 amateurs privilégiés, deviendront la propriété collective, commune, de tous les hommes admis à les contempler et à les admirer; ils ne s'en effraient point car
-c'est vers la propriété collective, vers la propriété commune, que naturellement l'œuvre de beauté. Un chef-
+c'est vers la propriété collective, vers la propriété commune, que
+va naturellement l'œuvre de beauté. Un chef-
 d'œuvre est diminué à n'être possédé que par quelquesuns! Comme un miroir qui ne réfléchirait éternellement
 qu'un même visage, et qui contracterait lui-même les
 rides de ce visage obstiné et importun, le chef-d'œuvre
@@ -871,7 +900,7 @@ es. Ne CrainS Pas que ceux qui rêvent de
 gloire aient peur du communisme, car la gloire est Je
 D. suprême! Elle est le communisme suprême
 puisqu'elle suppose que l'artiste, le créateur, sortant des
-limites étroites et misérables de son individualité, a
+limites étroites et misérables de son individualité, a su
 donner à son œuvre une valeur impersonnelle et étere
 nelle; elle est le communisme puisque par elle l''huma:
 nité tout entière S''approprie les plus hautes richesses
@@ -884,7 +913,7 @@ sais par où commencer. Je laisse comparaison du
 . miroir, qui est fausse: on n'a jamiais miroir contracter les rides d'un visage obstiné et importon. C'est
 même cela qui est extraordinaire: que tout vivant conDA Le tracte l'habitude, et qu'en un sens aucun non vivant ne
 mini contracte aucune habitude. Il est dommage que pour la
-Liconviendrait que mon commentaire fût ordonné ne
+Liconviendrait que mon commentaire fût ordonné su ne
 de protester contre l'inévitable invasion
 Malheur à l'artiste qui aime le gloire.
 Fhomme d'action qui aime la pop a
@@ -897,7 +926,7 @@ humaine s'est prostituée au viol de tous les Lee. » (hi
 Malbeur à l'artiste qui aime la gloire. Loin qu'elle soit EN 1 à
 Je communisme suprême, la gloire, an sens où nous la dits
 connaissons, n'est qu'une singulière combinaison
-tout ce que l''émulation bourgeoise a nous commu
+tout ce que l''émulation bourgeoise a pu nous commu
 niquer d'autorité jalouse et de servitude envieuse. Non,
 mon ami, entendez-moi bien: non, je ne demande pas
 que l'homme d'action fasse exprès de rester inconnu où Rite
@@ -911,7 +940,7 @@ bêtise, et quand l'artiste commence à devenir popu- J. À
 __laire, je le prie amicalement qu'il veuille bien come.
 mencer à se méfier, parce que sans doute il a dit ni
 quelque sottise, ce qui est sa manière à lui de faire des Tan
-Face de avez-vous que les grands philosophes,;
+Face de avez-vous vu que les grands philosophes,;
 es gran poètes, les grands artistes, les grands pen-
 : ne vous m'entendezbien, fussent
 Au siote. a. 6 pas des grands savants, parce Vs.
@@ -927,7 +956,7 @@ de la première série
 laires, furent glorieux. Ne me faites
 ne pense pas, Je sais que plusi P°S dire ce que je
 vraiment glori ne VrAÏS artistes furent
-que beaucoup d'artistes n'aient de leur
+que beaucoup d'artistes n'aient eu de leur
 accompagnement plus ou moins large de
 Mais quand VOUS aurez distingué de la gloire ne
 la gloire démagogique, de la gloire, que je nie, une
@@ -953,7 +982,7 @@ Le: cher que l'homme honnête soit élu ou qu'il soit:
 L'acheteur ne vaut pas mieux que l'électeur,
 c'est le même homme qui est acheteur a
 l'Odéon, ou qui achète un parterre, et qui temps' où
-voter. Nous savons surtout que dans le temp: à
+va voter. Nous savons surtout que dans le temp: à
 
 nous vivons, mon ami, On ne devient pas populaire
 un peu contribué. Nous en savons assez pOur
@@ -1023,6 +1052,7 @@ Je vous assure que la différence est capitale. Si je
 m'entends bien, je travaille à ce que les œuvres de Part,:
 cessant d'être la propriété individuelle de quelques La Il
 amateurs privilégiés, soient plus enfin l'objet à ‘hi
+d'aucune propriété, d'aucune possession sociale, d'au-
 cune propriété sociale. N'oublions pas que la propriété
 collective, commune, est encore de la propriété, sociale.
 Nous demandons le déclassement de Part et de la
@@ -1088,11 +1118,11 @@ sentiments de mes ennemis les Romains siégeant aux Mit
 bancs ovales des amphithéâtres. Et le monsieur qui Ni
 achète un journal d'un sou entend bien que ce journal t°{
 aussi lui plaise. Il faut que le journal soit amusant, a
-intéressant, excitant au moins pour un sou. De les
+intéressant, excitant au moins pour un sou. De là les
 iponunie des journaux que nous aimons le mieux. E-.
 à abonné, surtout l'abonné des grands journaux,
 des grandes revues, son abonnement lui
-a a avant toutun moyen de domination. L'expres-
+a a avant toutun moyen de domination. L'expression, la liberté de l'écrivain.
 
 ES Vous savez aussi bien À ES
 moi qu'elle est nulle, puisqu'elle n'est que
@@ -1132,6 +1162,7 @@ pe. encore assez, à mon sens. Tu de aies …
 ah ton public. Mais 67 m'intéresse beau-; je
 il servitude universelle, mon ami, tu peux faire
 coup plus que toutes Le ere
+insérer.
 
 Mais il ést une servitude encore, Mopneesr©
 auprès de quoi celle que nous niversellé:
@@ -1176,7 +1207,7 @@ Prudhomme, ayant vivement senti comme il estredou.
 table de fonder une race, n'a pas moins justement senti (
 comme il est redoutable de donner son temps, sa vie et
 sa force à l'œuvre d'art. Il est même admirable que ce
-soit justement à propos de ce Louvre, dont Jaurès
+soit justement à propos de ce Louvre, dont Jaurès va
 nous parler, que le scrupule de conscience le plus clai
 +0 rement vif soit venu au poète. Vous n'avez pas oublié
 Le ce poème où il s'émeut que les statues aient des palais
@@ -1184,9 +1215,10 @@ Le ce poème où il s'émeut que les statues aient des palais
 À climat injurieux. Un tel scrupule ne vientpas spontané
 ment aux optimistes. Mais il est impossible quil ne soit: (
 pas venu à tout profond artiste ayant un certain sens ME À
+de la vie et des antinomies morales.
 jamais parvenu à l'établissement des séules sat
 péremptoires, avait alors un sens critiqué:
-questions. Il n'a jamais les solutions, mais - 1 à
+questions. Il n'a jamais su les solutions, mais - 1 à
 guère ignoré de problèmes. Tout ce quil
 dans cet admirable poème de la Justice est la te:
 de la question sociale, de la question.
@@ -1221,11 +1253,13 @@ M. Sully-Pru dhittins Jeu Il ne me semble pas que Eitlu
 au sens où nous entendons Sos Renan dramatique,
 mot, c'est-à-dire qu'il ait
 de première série
+rte quelque Personnage indépendant dre
 serait plutôt un lyrique. M. Sully-Pr:
 
 finissement. Il attendait l'opposition a
 
 une opposition de la justic joti
+au patriotisme, ayant
 prudemment confondu la justice et le patriotisme au
 cœur l'action civique. Dans les vers que je vous ai
 FécieS résident les éléments d'un nationalisme, Enfin il
@@ -1249,7 +1283,7 @@ Jaurès ne répond qu'en donnant la réponse présente
 Dep: universalisée: les artistes seront de bons citoyens parce
 qu'ils seront de bons artistes. Cest parler avec Sully-
 Prudhomme. Je demande le déclassement, qui me parait
-à 2: nouveau, qui me paraît convenable, qui me paraît indispensable, qui me paraît: Les artistes seront de
+à 2: nouveau, qui me paraît convenable, qui me paraît indispensable, qui me paraît: dû Les artistes seront de
 bons citoyens comme tous les citoyens. Un point: Un
 
 tiret. — Les artistes seront librement des artistes.
@@ -1293,6 +1327,7 @@ iments qui suivent, et derrière ces sentiments je
 ne cahier de la première série
 ï la revoi
 ductiblé ‘nov que j'y aperçois Comme un irré.
+Noyau religieux correspondant au passage
 à qui inférieure à une supérieure, coran
 à l'initiation même à toute vie supérieure. Mais
 mystérieux sentiment de promotion dans l'être S'ap-
@@ -1305,7 +1340,7 @@ fidèle introduit, j'admirais, j'adorais, je priais, je!
 servais. Je ne voyais pas. S'il m'était resté à présent
 quelque respect humain, je rougirais en moi-même au
 seul souvenir de plusieurs de ces tableaux devant
-nous agenouillämes une admiration religieuse. est.:
+nous agenouillämes une admiration religieuse. Là est.:
 en. le danger des sentiments religieux. Le fidèle risque
 — d'adorer quelque dieu imbécile, et cela suffit pOur que
 BOMR l'adoration devienne un peu imbécile une ne
@@ -1352,6 +1387,7 @@ Cherchant l'impression du beau
 ou l'impression d'art, ou toute impression qu'il y'avait
 lieu, nous allions voir certaines œuvres et nous n'allions
 pas voir certaines œuvres. Un commerce proprement et
+humain d'admiration paire, d'estime égale, à
 d'intelligence, de compréhension, d'entente muttelle, de
 reconnaissance non inégale, d'acquiescement éclairé, de
 consentement libéré naissait de l'artiste à nous par la
@@ -1411,7 +1447,7 @@ la circulation aussi peu ris dans
 Vieux amis de province nomment encore des normaliens
 Nous assistions aux conférences, écoutant qui nôie
 plaisait, entendant ce qui nous convenait. Nous avions
-les deux livres de M. Henri Bergson. Heureux qu'il
+lu les deux livres de M. Henri Bergson. Heureux qu'il
 à eût enfin été nommé maître de conférences à l'école
 heureux d'avoir enfin cette impression personnelle que
 ï rien ne peut remplacer, nous entendions tout ce qu'il.
@@ -1528,10 +1564,13 @@ ane au commencement constituer la
 
 de ces Abel. Un malaise nous venait
 
+alors un
+
 Dos y aperçümes Réal ses de l'initiation,
 de ent certains éléments douteux
+plaisants,
 Mauvais. Dans l''initiale extase; AR,
-ait sans doute
+eu ait sans doute
 de faux orgueil et beaucoup de vanité,
 onzième cahier PEU "1 de
 beaucoup de sentim: Première série
@@ -1597,6 +1636,7 @@ rien. Moi non plus, Mais Plus. Vous ne savez
 ien que Michelet
 du à €la première série
 Es est fortement
+élevé quelque Part contre
 ourgeoise des musées, contre l'entass a
 talité de la cohabitation. Cette attitude
 deux raisons, dont l'une était que Michelet fut un
@@ -1632,7 +1672,9 @@ du même regard VO? ière que de se faire ac- à
 Ce serait une imagination grossiére ésent, qui
 (4: qui n'entendent rien au présent,
 croire que ceux qui sont comme afranchis
-inairement neufs parce qu'il avait des VUS LiÉ
+pour se représenter le futur.
+inairement neufs parce qu'il avait eu des VUS LiÉ
+a tait vive-
 exactement vieilles. Comme historien, il sen 4 Hal
 ment l'insuffisance artistique et historique des
 pour deux raisons. Il savait comment se sont faits les (É:
@@ -1681,9 +1723,10 @@ pas nous dissimuler que sans l'invasion des Romains
 barbares, des Chrétiens croisés, des Turcs, la Vénus de
 Milo ne serait pas à Paris. Nous. nous associôns donc
 en nous-même au vœu de Renan. Nous prévoyons les
+nations modernes, en cortège expiatoire, ayant désa-
 grégé leurs musées nationaux, reportant les œuvres de -
 l'art hellénique dans la région maternelle et dans le:
-climat. Il sans doute quelque remords dans
+climat. Il sans doute eu quelque remords dans
 récentes expositions régionales. Vous savez qu'elles
 ont se multiplier. Il ne faut pas que ce nom coms à -
 à d'expositions nous abuse. Il peut désigner jenr
@@ -1716,7 +1759,8 @@ traces criminelles de nos conquêtes. C'est en ce sens.
 aussi que nous sommes internationalistes. Nous n'aban- Ÿ'*
 donnons pas moins l'héritage national que nous n'avons
 abandonné l'héritage familial, Et il est intéressant que.
-- sat les droits de Fhéritage bourgeois, les droits: Le
+peut s'opposer aux premiers remaniements soient “à -
+sat les droits de Fhéritage bourgeois, les droits: Le
 me P'e que pourraient faire valoir les héritiers de ne
 *-#86aze, éxigeant que toutes les œuvres léguées
 ce collectionneur fussent perpétuellement ces
@@ -1735,7 +1779,8 @@ inerte qui fait voyager les œuvres. Mais je n'insiste pas,
 car nous serons conduits aux mêmes résolutions, et
 beaucoup plus largement, par le commentaire étendu
 que nous allons commencer à présent sur la fin dece,
-— Je voudrais bien m'en aller.;
+paragraphe. —
+Je voudrais bien m'en aller.;
 — Allez-vous en. Quand vous voudrez bien revenir,
 vous reviendrez. Quand vous voudrez bien recommencer,
 de nous recommencerons à l'endroit peine où nous en

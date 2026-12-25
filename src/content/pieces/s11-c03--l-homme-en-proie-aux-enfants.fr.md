@@ -6,7 +6,7 @@ title: "L'homme en proie aux enfants"
 author: albert-thierry
 isAvertissement: false
 ocrSource: Archive.org vision OCR 2026-05-24 (see PROGRESS.md)
-wordCount: 47033
+wordCount: 42553
 ---
 [s11-c03] Albert Thierry — L'Homme en proie aux enfants (roman)
 Troisième cahier de la onzième série. Cahiers de la Quinzaine, Paris.
@@ -28,9 +28,14 @@ des plus rares; et qu'on en peut dire ce que
 saint Grégoire dit du ministère pastoral, que
 c'est une tempête de l'esprit...
 
+A Robert, à Henri,
+aux deux Marcel,
+
 mes élèves à l'école primaire supérieure de Vosves,
 et à Jeanne,
 je dédie ce livre, qui leur appartient plus qu'à moi.
+
+LIVRE PREMIER
 
 Jeanne et moi nous étions songeant au pied du frêne.
 Le vent soufflait. Des nuages plombés parcouraient
@@ -46,9 +51,11 @@ Alors se rappelant un verset de Suarès, Jeanne leva
 ses yeux vivants et dit dans un sourire:
 — C'est toi Thanatos...
 « C'est toi le sculpteur ailé, qui sculpte avec la
+faulx ! »
 Ces nuages parcouraient ces pensées sur la face
 épouvantée du ciel. Qui donc était l'enfant, qui donc
 était l'homme? J'embrassai avec ravissement cette
+petite conscience.
 
 Au jeu de la Tombe
 
@@ -66,7 +73,8 @@ que l'enseveli résiste, se convulse, se relève, échappe,
 ils plantent dans l'air:
 — Dans la tombe! dans la tombe!
 Je les regarde un moment, sans pénétrer leur confuse notion rêvée de la vie; j'écoute la voix de la
-— Laissez-moi ces feuilles tranquilles. Elles sont
+Pédagogie : —
+Laissez-moi ces feuilles tranquilles. Elles sont
 humides, vous allez vous enrhumer.
 
 Obéi, je m'éloigne. Un vieux homme que j'ai connu
@@ -78,6 +86,7 @@ jardin triste où depuis quelque temps on l'exilait, il
 jouait encore à ce funèbre jeu lorsqu'on vint lui annoncer la mort de son père...
 Mes enfants dans leur coin, ne m'apercevant plus,
 à petit » qu'ils recouvrent ensuite, jusqu'à ce qu'il
+à leurs
 Au prix d'une grippe, je veux favoriser en eux le
 dépôt d'un étrange et beau souvenir. Je me détourne.
 Nous tous qui vivons... — vivre, c'est bien aussi
@@ -87,6 +96,8 @@ Par la poterne
 
 La cloche sonne, ils s'échappent; et tout de suite tons
 de vociférer:
+— Par la poterne ! Par la poterne !
+Or, il n'y a pas la moindre poterne dans la cour.
 a seulement, sur la gauche des classes et devant elles,
 deux portes de fer qui ouvrent, l'une sur quelque chemin, l'autre sur le préau réel. Et c'est à droite que
 se précipitent ces guerriers hurlants, et sons les beaux
@@ -96,7 +107,7 @@ miné par une lecture trop assidue de livres trop scolaires. Il brandit un écla
 poignarder une multitude d'ennemis qui l'assaillent:
 Jean et son frère Maurice; les deux Robert, l'un si franc,
 d'une si charmante paresse, l'autre hypocrite et malfaisant; les deux Pierre, le bleu et le rouge; un hargneux
-Alfred... Il succomber sous le nombre: Maurice alors
+Alfred... Il va succomber sous le nombre: Maurice alors
 se range brusquement de son parti. Par cette manœuvre,
 renouvelée de ceux des Saxons à Leipzig, il apporte
 un tel renfort que bientôt tons les deux, à longs coups
@@ -104,6 +115,8 @@ un tel renfort que bientôt tons les deux, à longs coups
 du couteaux de bois, à vifs coups de poing loin-tendus,
 se dégagent, puis fuient. Et toujours, mais cette fois
 vers la gauche, toujours ils crient:
+— Par la poterne ! Par la poterne !
+Et il n'y a pas de poterne.
 Cinq minutes plus tard, René, fatigué, s'éventant
 de son mouchoir comme une belle Espagnole, flûte à ses
 camarades une conférence explicative:
@@ -121,6 +134,7 @@ pavés, entre les racines de cet arbre, — un trou souterrain, une poterne myst
 Je suis certain qu'il déforme d'une manière analogue
 les leçons de morale que je lui fais à mon esprit défendant; et je ne m'étonnerai guère à l'entendre un jour
 parler, comme on sait bien que mystiques, des Châteaux du Peuple et des Altitudes sublimes de la
+Solidarité.
 S'éventé, il rentre au cou de la cloche, son grand
 poignard de bois à demi sorti de sa poche. — Quelle
 précision mathématique M. Fernand, mon collègue, pro-
@@ -161,6 +175,7 @@ l'homme en proie aux enfants
 
 l'amour de la vie; — toujours deux images grotesques
 Assis pour écouter, debout pour réciter, raides, ces
+à leurs gradins ressemblaient d'abord aux
 figures hideuses des jeux de massacre. Une attention
 équivoque affermissait leurs traits: un nez rouge, de
 lourdes paupières où jamais n'éclosaient les prunelles,
@@ -171,6 +186,7 @@ neigeux sous un cheveur souriré, la mariée.
 Moi, je discourais. Une idée tombait. Un sou la boule!
 Ils se précipitaient tous en avant pour l'écrire. Parfois,
 je punissais quelqu'un. Un sou la boule! grognant, il
+en arrière.
 L'heure passée, je voyais entouré de morts. Ces
 tables me rappelaient jusqu'à l'obsession les planches
 affreuses d'un ossuaire avidement contemplé à Salzbourg: blancs dans l'ombre du bois poli et des chevelures se rangeaient les tristes crânes: le front nu, les
@@ -200,7 +216,9 @@ Ou plutôt, car il est sans courage, il rêve d'imaginer
 tous ces exploits et de les écrire. Il me confie ceci, qu'il
 écrivait en se cachant très mal:
 
-« Le lendemain de cet entretien, trois hommes étaient
+« Quatrième chapitre : — Important achat. «
+
+Le lendemain de cet entretien, trois hommes étaient
 réunis chez le notaire. De ces trois hommes, nous en
 
 l'homme en proie aux enfants
@@ -217,7 +235,8 @@ sur la table, il s'éloigna le plus vivement possible;
 nous sans perdre une carte de fin bristol que dans sa
 précipitation Il avait laissé tomber. C'était ainsi son
 identité qu'il avait cachée. Le premier mouvement de
-Français fut d'aller ramasser cette carte... »
+Français fut d'aller ramasser cette carte...
+Le reste manque. »
 Pauvres enfants! — Leur plus nette caractéristique
 serait-elle la confiance? Croient-ils tout ce qu'on leur
 affirme, tout ce qu'ils voient, tout ce qu'ils lisent, et
@@ -259,7 +278,7 @@ Nous parlions d'une voisine que nous avions eue autrefois, et qui, depuis qu'ell
 avions froid à cause de cette fenêtre ouverte.
 « Il n'y avait pas d'arbres dans la campagne.
 « Nous vîmes un homme qui passa près de nous.
-C'était un homme tout couleur de cendre monté sur
+C'était un homme tout nu couleur de cendre monté sur
 un cheval couleur de terre... »
 Ici, Thomas, le brutal, aux traits inachevés d'hydrocéphale, éclata grossièrement de rire. Je le punis avec
 colère et tristesse, je continuais:
@@ -287,7 +306,8 @@ dans la seconde. Derrière l'angle qui faisaient les deux
 rues, il y avait un homme debout contre le mur. Je dis
 à cet homme: — Quel est ce pays? Où suis-je?
 L'homme ne répondit pas. Je vis la porte d'une maison
-« La première chambre était déserte. J'entrai dans la
+ouverte, j'y entrai. «
+La première chambre était déserte. J'entrai dans la
 seconde. Derrière la porte de cette chambre, il y avait
 un homme debout contre le mur. Je demandai à cet
 homme: — A qui est cette maison? Où suis-je? —
@@ -299,13 +319,15 @@ debout. Je dis à cet homme: — Quel est ce jardin? Où
 suis-je? — L'homme ne répondit pas. »
 
 C'était trop. Il y eut une nouvelle insurrection. Les
-— Ce que c'est bête! disait Marc.
+protestaient : —
+Ce que c'est bête! disait Marc.
 — Qu'est-ce qu'i faisaient, ces bonshommes? demandait Léon. Pourquoi qu'ne répondaient pas?
 — On n'y comprend rien, murmurait le second Marcel en s'arquillant ses yeux clairs.
 Mais les autres, remuant leurs grosses mâchoires,
 étouffant dans leurs gros poings, Thomas la brute et
 Marcel le discuteur, Georges, Paul le paria et Théododore, tous! — m'ont la cruauté impudemment de
-— Vous êtes bien intelligents! m'écriai-je. Pourquoi
+rire. —
+Vous êtes bien intelligents! m'écriai-je. Pourquoi
 ne pas chercher le sens de ces visions? Vous ne devinez
 
 l'homme en proie aux enfants
@@ -324,8 +346,8 @@ dans les rues, ne marchait dans les chambres ou ne se
 promenait dans les jardins. Mais il y avait derrière
 chaque angle de mur, derrière chaque porte, derrière
 chaque arbre, un homme debout qui se taisait. Je n'en
-voyait jamais qu'un à la fois. Ces hommes me regar-
-« Je sortis de la ville, et je me mis à marcher dans
+voyait jamais qu'un à la fois. Ces hommes me regardaient passer. «
+Je sortis de la ville, et je me mis à marcher dans
 les champs.
 « Au bout de quelque temps, je me retournai et je vis
 une grande foule qui venait derrière moi. Je reconnus
@@ -335,7 +357,7 @@ hâter, et cependant ils marchaient plus vite que moi.
 Ils ne faisaient aucun bruit en marchant. En un instant,
 cette foule me rejoignit et m'entoura. Les visages de
 ces hommes étaient couleur de terre.
-« Alors le premier que j'avais et questionné en
+« Alors le premier que j'avais vu et questionné en
 entrant dans la ville me dit: — Où allez-vous? Est-ce
 que vous ne savez pas que vous êtes mort depuis longtemps?
 « J'ouvris la bouche pour répondre et je m'aperçus
@@ -347,11 +369,14 @@ commentaire. Mais moi, je n'échappai pas au leur.
 A peine étaient-ils dehors que le Marcel aux yeux
 d'eau verte, cet ingénieux pitre, sautant sur le vaste dos
 de Thomas, se mettait à crier: — C'était un homme
-tout couleur de cendre... — Et aussitôt Marc se raidissait contre le tronc d'un tilleul, pour opposer le plus
+tout nu couleur de cendre... — Et aussitôt Marc se raidissait contre le tronc d'un tilleul, pour opposer le plus
 farouche silence à Léon et au deuxième Marcel qui
 l'interrogeaient: — A qui est ce jardin? Où suis-je? —
 Et tous pleuraient de rire.
 Moi, je souffrais; j'étais humilié, je plaignais la
+beauté.
+
+VII
 
 Je rencontre René à la porte du collège. Il tient un
 livre et il ne sais quoi. Il me salue en souriant en
@@ -360,7 +385,8 @@ C'est un de ces ouvrages qu'il faudrait brûler en place
 publique, — un « recueil de morceaux choisis ».
 (Ne nous privons pas de remarquer en route que,
 mieux les morceaux sont choisis, plus le recueil est
-— René, dis-je, vous lisez trop, parce que vous ne
+absurde.) —
+René, dis-je, vous lisez trop, parce que vous ne
 savez pas lire.
 — Oh, m'sieu, répond-il, ce sont de si belles maximes!
 Voulez-vous que je vous en récite?
@@ -368,8 +394,10 @@ Un sourire violet halafre ses traits jaunes. Il se tortille des cheveux aux orte
 droite et à gauche ses pattoches griffues qui semblent
 palmées, il fait à la révérence; — et déjà il déclame:
 — « L'homme n'est qu'un roseau, le plus faible de la
-nature, mais... »
-— signifie quoi?
+nature, mais...
+J'interromps : »
+—
+signifie quoi?
 
 Il ne peut s'arrêter:
 —... « Mais c'est un roseau pensant. »
@@ -377,6 +405,7 @@ Il ne peut s'arrêter:
 vous donnerai vingt fables de La Fontaine à copier à la
 prochaine occasion. Vous deviendrez idiot avant l'âge
 si vous continuez à vous bourrer de choses où vous
+n'entendez rien.
 Il se tait, salue, recule; puis, au moment de s'éloigner, avec un sourire irritant et humble qu'il croit subtil, il me décoche sa flèche:
 « Le temps et la mort sont nos remèdes. »
 Je frémis. Je hais une seconde ce galopin. Cette
@@ -389,6 +418,9 @@ son âme poussiéreuse?...
 Il a péché contre l'Esprit.
 ... Mais moi-même, quand je la prononce, cette phrase
 doublement sainte, quand je la pense, — qui donc
+m'assure...
+
+VIII
 
 La grâce était rare parmi ces enfants. Ils touchaient
 déjà l'âge où le teint se fripe, où la voix raucit, où les
@@ -398,6 +430,8 @@ Robert ressemblait à Jeanne. En somme, plutôt par
 la tolérance de mon souvenir que selon la réalité des
 couleurs et des formes. Il avait un visage menu, les
 joues minces et pâles, un blanc front étroit où ses
+cheveux miraculeusement peignés retombaient droit,
+et un à un. Il était doux, paresseux, ingénieux ; je me
 sentais de l'amitié à ma sœur Jeanne pour lui.
 Naturellement, je ne l'exprimais pas. La préférence
 est une injustice. Craignant avec passion d'être injuste,
@@ -406,25 +440,29 @@ attendrie un peu dédaigneuse. Il lui suffit toutefois
 
 d'un conseil sans doute plus instant, d'un coup
 d'œil ignoré de moi-même, pour la comprendre, pour
+y répondre.
 Il y avait alors deux « années il n'y en eut trois que
 plus tard. Quatre professeurs nous secondant pour y
 donner ce que la politesse officielle appelle les enseignetique, modelage, il arrivait que M. Fernand ou moi
 passions un après-midi sans rapatre à l'une ou à l'autre.
 Un matin où je quittais la première, Robert leva vers
 moi son front couvert de cheveux parallèles, et il
-— M'sieu, on vous verra pus aujourd'hui, c'est
-— Voulez-vous nous taire! répliquai-je.
+chuchota : —
+M'sieu, on vous verra pus aujourd'hui, c'est
+dommage ! —
+Voulez-vous nous taire! répliquai-je.
 Car la préférence est une injustice; et doublement dès
 qu'elle a été aperçue. Mais j'étais ravi d'une joie à
 laquelle je m'abandonnais tont en la sachant puérile.
 J'espérais encore pouvoir être heureux sans l'acquiescement d'une conscience clairvoyante et rogue. Et je
 me disais avec amitié entière:
 — Enfin, ils commencent à m'aimer: nous allons donc
+vivre ! ...
 
-... Aimer, Vivre: est-ce René qui parle? En style plus
+Aimer, Vivre: est-ce René qui parle? En style plus
 nu, c'est été remplacer par un mélange de sentiments
 entre eux et moi la distribution de notions qu'on m'ordonnait de faire à ces enfants.
-Si l'Inspecteur avait que telle était l'intention de
+Si l'Inspecteur avait su que telle était l'intention de
 mon instinct, il aurait plus souvent visité ma ruche.
 Mais il l'ignorait; je ne réjouissais en liberté de voir
 blondir ce miel au parfum incomparable.
@@ -466,10 +504,14 @@ fera mourir! Mais l'histoire, la géographie, la récitation,
 les rédactions, ah! j'aime tout ça, j'aime tout ce que
 vous faites!
 Il souriait doucement, humblement. Voulait-il confondre ce qu'on lui enseignait avec celui qui l'enseignait? Je le crus. Les notions se subordonnaient enfin
+aux sentiments, en esprit vivant allait s'ouvrir...
 Avec un bonheur qu'on ne peut exprimer, parce qu'il
 n'est analogue à rien, je devinais sa chétive pensée
 approcher affectueusement de ma pensée. Egoïsme?
 Orgueil? Il me semblait respirer une fleur pour moi
+seul fleurie.
+
+Ainsi j'aimais.
 
 Les grands principes établis par les Pères de la
 Pédagogie m'étaient inconnus.
@@ -494,7 +536,9 @@ qui vivaient, selon leur loi inconnue, de regarder les
 mouches voler; — j'espérais tout (mais quoi de leur
 amour qui finirait bien par répondre à mon amour.
 
-— Quand je suis arrivé à Francfort-sur-le-Mein...
+Sourires à vif —
+
+Quand je suis arrivé à Francfort-sur-le-Mein...
 Ils sourient de coin. Marcel, de ses yeux d'eau,
 m'épie: il glisse un mot à son voisin. Ne comprenant
 pas leur sentiment, j'achève ma phrase:
@@ -529,13 +573,15 @@ Rhin et le Danube; mais s'ils confondent la sincérité et
 la vantardise, à quoi bon?
 Je sais bien, hélas! que je suis plein d'infatuation; et
 pourtant je ne croyais pas en avoir découvert dans ces
+paroles. —
 
-— A Saint-Cloud, dis-je...
+A Saint-Cloud, dis-je...
 Les voilà souriant. J'exagère exprès alors:
 —... mes maîtres me l'ont assez reproché, ma déclamation. Je dois bien savoir ce que c'est.
 Cette phrase m'attriste. Je les haïssais alors, ces
 deux vieillards; je méprisais leur étroitesse et leur dogmatisme. Et maintenant, parce que c'est bien sincèrement que
 j'avoue qu'ils me tourmentaient pour mon progrès?
+J'en doute ; si j'en étais sûr, j'aurais davantage honte...
 Et ces gosses rient!
 A la sortie, Marcel, le discuteur, me regardant de ses
 — Vous étiez un bon élève à Saint-Cloud, m'sieu?
@@ -546,9 +592,9 @@ pas, pour le bon motif, qu'il s'intéresse à moi. Je confesse:
 
 — Oh! proteste-t-il, on nous a dit que vous étiez sorti
 le premier de tous!
-— Qui? demandé-je avec surprise. Ce n'est pas
+— Qui? ça demandé-je avec surprise. Ce n'est pas
 vrai, on s'est trompé. D'ailleurs (une pudeur me vient),
-n'a pas d'importance.
+ça n'a pas d'importance.
 Et je le renvoie jouer avec ses camarades.
 Huit jours passent, et j'aperçois la fleur de cette
 graine niaisement jetée. Henri geint parce que j'ai critiqué un peu durement la poésie journalistique d'un
@@ -580,6 +626,7 @@ voici affublé des défroques de l'expérience et de la
 modestie même. Dans dix ans, peut-être aurai-je acquis,
 je l'espère, le droit de mépriser mon Moi actuel; mais
 Avouons: — mes deux Marcel avaient bien sujet de
+sourire.
 Devrais-je alors leur accorder sans restriction que
 Moi est haïssable? Dire du mal de nous-même, nous le
 savons tous, c'est vanité, autant qu'en dire du bien.
@@ -624,6 +671,7 @@ dedans des joues pour ne pas mourir à la désastreuse
 grimace du bègue; — je dis avec brutalité:
 — Avez-vous fini? Vous ne voyez pas qu'il souffre?
 Ceux qui se moqueront de lui auront de la consigne.
+« Continuez, Lucien... »
 Mais déjà il pleurait, — il a vingt gonflés, la face toute
 rouge, un mouchoir violet à la main.
 Les indigents sont des infirmes; les infirmes. Deux
@@ -641,6 +689,7 @@ poings, dans la cour, au premier qui rit de lui.
 Mais l'autre, le plus âgé des Louis, maigre, souffreteux, si gauche qu'il semblait avoir un squelette en
 spirale, rageur et injurieux pour comble, ne pouvait
 avancer sans soulever un murmure. Ses vieux vêtements et sa vieille culotte sans couture étaient toujours
+quelque part, soit pendaient crasseux, froissés,
 sans cravate; ses chaussures dont les boutons se détachaient, bâillaient sur ses bas troués. Récitant, il
 entendait à deux mètres de lui ses voisins dire:
 — Oh, ce qu'il est sale! — m'arrange même pas ses
@@ -657,6 +706,7 @@ qu'ils croient soit aux frappante: c'est-à-dire, pensons
 les hommes, quand nous devrions nous exercer à mettre
 à ne la pas remarquer. C'est jusqu'au fond vraiment
 que les enfants nous sont incompréhensibles: ils sont
+trop primitifs.
 Paul s'éveilla un matin la face couverte d'une éruption jaunâtre et rougeâtre, presque horrible à voir.
 Autour des lèvres spécialement, elle s'épaississait en un
 magma de boutons saniaux, de pus et de fécule blanche
@@ -674,7 +724,7 @@ et même du travail, en feignant de vomir des qu'il
 ouvrait sa malheureuse bouche. Et, tandis qu'ils donnaient à ses pustules un nom plus malsonnant encore,
 ils ne lui épargnaient aucune injure, — ni galeux, ni
 lépreux, ni pestiféré...
-Enfant, j'ai qu'en des instants pareils sa une
+Enfant, j'ai vu qu'en des instants pareils sa une
 jeune péri toute confiance dans la justice et dans le
 monde; qu'elle se décide à haïr, — qu'elle pourrit.
 Homme, maître, je vois qu'on ne peut ni prévenir ni
@@ -685,6 +735,8 @@ Nous souhaitions un peu de pitié pour elles. Mais
 nous, cette tendresse, on nous interdit de la témoigner;
 et les enfants, ils la méprisent.
 
+La Trahison
+
 Charles était un garçon gentil, vêtu d'agréable bleu
 clair, la mine éveillée et les traits fins: je ressentais
 pour lui encore une vague sympathie physique. La
@@ -692,7 +744,8 @@ vanité l'intellectualisa, car il me parut bientôt fort
 subtil. Esprit souple plutôt que courageux, il subissait
 avec une remarquable bonne grâce les aiguillages
 hasardeux de mon socratisme; et par conséquent, je le
-— Et au-dessus du témoignage des hommes, éloges,
+croyais appliqué à me comprendre. —
+Et au-dessus du témoignage des hommes, éloges,
 décorations, demandais-je, que devons-nous placer?
 — La conscience, assurait Charles.
 — Où nous fournira-t-elle un refuge si nous sommes
@@ -722,6 +775,7 @@ leurs casquettes. Il accompagnait les derniers et les
 guignait de l'œil. Se jetant sur la porte qu'un
 rictus malin, il la poussa si fort contre le mur qu'elle
 faillait assommer Paul et Gabriel. Et lui se mit à
+rire.
 Il était vêtu de désagréable bleu clair, la mine astucieuse et les traits hypocrites. — Je l'eusse giflé avec
 délices. Le le consignai, il geignit, ma colère ne fit que
 croître; je lui criai de sortir.
@@ -733,6 +787,7 @@ dans son cerveau comme des boules de loto jusqu'à ce
 l'homme en proie aux enfants
 
 qu'ils eussent l'air de chiffrer des idées. Et moi, pauvre
+imbécile...
 Toujours depuis je lui fus dur et souvent injurieux.
 J'évaluai enfin juste l'inanité de ses discours redondants, le mensonge des abstractions dont il me ravissait
 jadis, et qu'il m'enseignait à haïr en moi. A la moindre
@@ -740,6 +795,8 @@ phrase de lui, je me sentais l'esprit raidir, et ma voix
 la plus libre me disait:
 — Écoute, le bafouillage primaire ronronne.
 ... Seulement, qui donc l'avait dressé?
+
+XII
 
 Cet âge est sans amour.
 
@@ -756,7 +813,7 @@ ne l'ai jamais dit; mais eux, témoins, comment ne le
 soupçonnent-ils pas que ce Marcel est le plus intelligent d'entre eux, celui qui le premier saisit les idées,
 celui qui le premier discerne sa moindre point de moindre
 résistance et les y attaque. Tout le bouffon:
-son courageux et loyal esprit ne lui attire point la ten-
+son courageux et loyal esprit ne lui attire point la tendresse.
 J'en suis irrité. Je ne puis être son ami: ce serait
 illégal et il se moquerait de moi; mais ne lui obtiendrai-je pas l'estime?
 
@@ -771,7 +828,7 @@ ses cheveux fins sur son front, n'importe quelle mère,
 j'imagine, n'importe quel frère ainé désireraient l'embrasser. Ses camarades n'en remarquent rien. Sa figure
 dit qu'il est trop fragile: personne ne le tourmente,
 mais personne ne le protège. La cour, qui devrait être
-le pays de l'amitié, où lui n'est que le pays du ha-
+le pays de l'amitié, où lui n'est que le pays du hasard.
 Les enfants sont sans amour!
 Ils n'aiment pas l'intelligence, ils n'aiment pas la
 beauté. Peut-on donc aimer autre chose? Si j'écoute ma
@@ -803,6 +860,7 @@ même les petits, Jean et Maurice, Robert, René, le
 Paul qui ne paraît pas, les deux Louis, les deux Pierre,
 le bleu et le rouge, et l'autre Robert, le Tartufe, jamais
 je ne les remarquais, pour les barres, la course, la ponterne ou même les billes, librement dans le camp des
+colosses.
 Et plus attentif encore, cherchant presque douloureusement si ne s'en trouverait aucun, aucun, qui aimât
 ceux que j'aimais de mon cœur d'homme, je commençai
 à distinguer une réalité plus cruelle.
@@ -811,6 +869,7 @@ Tous deux plus forts que faibles, c'était naturel. Mais
 leurs conversations calomniaient la nature: ils bavarmettre au courant, traductions ennemis et morale. Or, je
 savais l'Issue: j'y suis passé. Leur adolescence deviendra discutemse et livresque comme la mienne le fut,
 leur sympathie animée par l'intelligence déviera dans la
+cuistrerie.
 Et si Gérald se montre trop sensible à la fine grâce
 de Robert, s'il se promène avec lui toujours au long
 des colonnes du préau, s'il lui donne, beaucoup plus
@@ -830,6 +889,10 @@ Ainsi longuement, tristement, pensant à moi, pensant
 Et je me laisse avec un effroi de hibou ébloui par cette
 humble vérité qu'on m'avait cachée: les enfants ne
 ressemblent pas aux hommes.
+
+Pauvre petit amour !
+
+XIII
 
 Je ne dirai pas de mal de l'Administration: elle
 m'accueillit avec la charité la plus tendre.
@@ -852,7 +915,9 @@ maçonniquement. Plus expérimenté que je ne le serai
 jamais, il me pilota avec cordialité:
 — Vous savez, il y a des loupiaux là-dedans qui ne
 valent pas cher. S'ils vous embêtent, allez-y, servez-leur
-— Oui? dis-je. Je n'ai guère d'aptitudes au métier de
+la vis. —
+Oui? dis-je. Je n'ai guère d'aptitudes au métier de
+caporal.
 Il sourit, comme pour insinuer qu'elles me viendraient
 vite et infailliblement. Et tel était son avis de mon
 autre collègue, le professeur d'allemand intérimaire:
@@ -865,6 +930,7 @@ faudra pas manquer.
 — Naturellement, assurai-je.
 Et je pensais sans doute:
 — J'en ai assez reçu pour deviner la manière de les
+donner.
 Pourtant, au bout d'une quinzaine, on chuchota que
 je m'y étais mal pris. Le surveillant-général fit une
 enquête, le directeur fit un rapport. Il circula que je
@@ -890,6 +956,7 @@ s'emparait avec satisfaction de ce conseil inestimable.
 La pluie furieuse de décembre battait les vitres
 noires, les feuilles tourbillonnaient autour des arbres
 fouettés, on entendait le fleuve grossir...
+Illusions !
 
 Mais je tenais à mes idées pédagogiques. Selon un
 procédé recommandé par Léonard de Vinci, je me les
@@ -898,6 +965,7 @@ sur un mur; je veux dire que j'avais feuilleté le manuel
 si excellent, si complet et si libéral de M. Compayré.
 Sans savoir du mal de pédagogie, je n'ignorais pas qu'il
 fallait la détruire pour en instaurer une, la vraie, qui
+fût anarchiste.
 Je détestais les programmes, je détestais l'émulation;
 je détestais surtout ce qu'on appelle la discipline. Aussi
 était-ce sans la moindre conviction que je répétais de
@@ -924,7 +992,7 @@ air frais, sans chaleur, sans lumière et sans amour. »
 En ce moment même, il jouait avec un air vibration irritante.
 Ainsi cette face dispersée d'albinos, cette idée libertaire,
 ce sourire bavant aux lèvres détendues, cette âme de
-vermoulure; c'est Maxime qui m'obliger à me
+vermoulure; c'est ça Maxime qui va m'obliger à me
 renier! — Je lui criai avec une colère soudaine:
 — Maxime, la paix! Ou bien voici, je vais vous donne
 deux heures de consigne?
@@ -932,9 +1000,10 @@ J'en parle pour la première fois. Une minute encore,
 j'ai la sensation que toute la classe me guette, que tous
 m'éprouvent, que Maxime annet en cet instant serait
 satisfait du châtiment; que tous attendent la justice ou
-la force. Mais la minute passe; j'ai peur de mon
+la force. Mais la minute passe; j'ai eu peur de mon
+pouvoir.
 Ridicule émotion! On m'a trop puni moi-même au
-collège, j'ai trop longtemps en être déshonoré, je
+collège, j'ai trop longtemps eu en être déshonoré, je
 suis trop près de ces sayons en été par leurs
 esprit embryonnaire à des enfants de plisser leur
 front aux devoirs et aux liaisons abstraites des formules que
@@ -957,7 +1026,8 @@ j'ai chéri, au sourire rouge et dont les yeux brillaient
 d'émotions et de songes, s'est couché jusqu'à la mort
 dans une cau hideuse, par effroi des réprimandes de son
 père... — Maxime aussi a peut-être un peu de cette
-— Ce n'est pas vraisemblable; je vais le punir.
+passion morale. —
+Ce n'est pas vraisemblable; je vais le punir.
 Il le faut. Simple mesure d'ordre. Mon hésitation est
 sotte. Si je ne sévis pas contre celui qui le premier a
 désobéi, tous désobéiront. Et inadmissible que cet
@@ -977,6 +1047,7 @@ de les appliquer, je sache intéresser, j'aie une voix
 éveillée et éveillante, je ne repousse pas par une
 abstraite monotonie toute sympathie; — alors mon
 autorité sera légitime; et je manierai sans remords ma
+férule.
 Comme je ne puis donner ma démission, je n'examinerai pas ces hypothèses. Maxime discute les Axiomes?
 Réprimandes, consignes, expulsion! Du coin de l'œil,
 tout en menant ces réflexions dont le sérieux m'humilie,
@@ -987,7 +1058,7 @@ un grand calme. Je le punirai. Ce sera la première fois,
 ce ne sera pas la dernière.
 Ainsi parlent, dans les casernes, les hommes de classe
 aux bleus qui geignent, étreintes des journées du début:
-— donc, t'en as pus que ce qu'il t'en faut à faire!
+Va — donc, t'en as pus que ce qu'il t'en faut à faire!
 Le moment arrive, parce qu'il arrive toujours. D'un
 agilé coup de crayon, Maxime abat le plumier de son
 voisin, qui s'ouvre et se vide avec fracas; il rit en silence
@@ -1022,6 +1093,7 @@ La Balance à la queue du Chat
 
 Après la composition d'orthographe, je relevais paisiblement les notes des devoirs précédents pour établir
 les moyennes, belle occupation du reste, et intelligente,
+si l'on aime la pesée et le recensement.
 Les enfants se corrigeaient les uns les autres. Je
 calculais les notes sur le chiffre de fautes qu'ils
 m'avouaient: il était trop facile de le falsifier. Jamais
@@ -1063,14 +1135,17 @@ comprend ce que cela signifie. Ces messieurs ont triché.
 Ils ont pensé que j'aurais confiance en eux, ils ont comploté de se passer des fautes. Est-ce vrai, Maurice?
 Il messes ma colère dans mes yeux, calcule mal,
 hésite un quart de seconde, et puis il me répond de sa
-— Nom de Dieu! crié-je, perdant mon sang-froid,
+voix insolemment douce :
+— Non, m'sieu ! —
+Nom de Dieu! crié-je, perdant mon sang-froid,
 découvrant ma ignoble cynisme dans la peur de ce
 malabreit; c'est trop fort! Vous n'avez pas dit à Pierre
 de vous passer des fautes, hein?...
 
 Malgré ma grossièreté, les enfants n'ont pas osé rire.
 Tous entendent le souffle de Maurice répéter:
-— Si, si, msieu! dit Pierre précipitamment, si, si,
+— Non, m'sieu. —
+Si, si, msieu! dit Pierre précipitamment, si, si,
 on a communiqué!
 Un murmure monte. La poire d'angoisse s'amollit
 dans la bouche d'une douzaine de marmots cruels, qui
@@ -1082,7 +1157,7 @@ affaire à fonettre un chat.
 Les anciennes notes ne seront pas changées; mais pour
 avoir tiché, Pierre, un zéro de morale; Maurice, un
 zéro de morale.
-Maurice ne proteste plus: il certainement pleurer.
+Maurice ne proteste plus: il va certainement pleurer.
 J'en ai honte, mais par réaction ma fureur se ranime.
 Il a piqué ma conscience au point le mieux vulnérable,
 je me venge sur lui comme sur ma morale. A peine si
@@ -1111,19 +1186,25 @@ complète. La naïveté de cette escapade m'attirait à
 son niveau. Sous la suggestion morose de ma parole,
 les victimes se croyaient très coupables, et les innocents héroïques. Eux se haussaient, moi je dégringolais à cette extase vertueuse dont les hommes rient
 dans les enfants, — et dont Nietzsche a dans les
+hommes.
+
+Les Inconnus
 
 On m'eût demandé, au bout de deux mois, ce
-qu'étaient Raphaël ou Paul que, véritablement, je n'aurais pas le dire: je ne les avais jamais remar-
+qu'étaient Raphaël ou Paul que, véritablement, je n'aurais pas
+su le dire: je ne les avais jamais remarqués.
 Je connaissais leur figure, je me rappelais leur nom.
 Le premier long, l'autre rond; le premier rose, et un
 teint de faïence; l'autre pâle, et un teint de porcelaine;
 rien de plus. Ils n'existaient pas mieux pour moi que
+deux poupées.
 Ils n'étaient pas intelligents. L'intelligence est un feu
 charmant qui s'élance aux yeux et aux mains tendues.
 Mais ni Paul ni Raphaël ne demandaient jamais la parole, jamais ils ne risquaient un doute; jamais ils ne se
 réjouissaient d'une seule idée; et toujours leurs devoirs
 étaient d'une médiocrité si quelconque que rien ne
 m'en restait à la mémoire et que je les notais au
+hasard.
 Ils n'étaient pas stupides. Les stupides font saillie
 aussi. Pourvus de tous les certificats et de tous les brevets, ils ne savent d'abord ni lire ni écrire: ils ne com-
 
@@ -1132,16 +1213,17 @@ l'homme en proie aux enfants
 prennent rien, ils ne proposent rien à comprendre.
 D'ailleurs, ils ne s'étonnent point: nul truisme qui les
 reconnaissables. Ni naïveté, ni paradoxe, hausser le sourcil. Ni
-Raphaël ni Paul n'en étaient; mais s'ils étaient plus
+Raphaël ni Paul n'en étaient; là mais s'ils étaient plus
 loin, j'ignorais où.
 Ils n'étaient pas dissipés. L'indiscipline, le bavardage,
 l'incapacité de rester en place, ce sont des vertus bien
-reconnaissables. J'ai expérience dont j'ai la sorte du
-charme à les soixante élèves, le premier dont j'ai la
+reconnaissables. J'ai expérience dont j'ai eu la sorte du
+charme à les soixante élèves, le premier dont j'ai eu la
 sorte de Charles, qui avait plus tôt que tous les autres
 accepté la méthode socratique; et le second, ce Maxime
 que je dus punir au quatrième jour. Or, je ne m'apercevais pas non plus de la presence de Raphaël ni de Paul
-par le bruit qu'ils eussent faire: car ils ne s'y enhar-
+par le bruit qu'ils eussent pu faire: car ils ne s'y enhar-
+point.
 Ils n'étaient pas vaniteux. C'est la dernière flammèche
 du foyer. Le vaniteux est celui qui geindra, entendant
 parler ses camarades pour un mot heureux. — Vous ne
@@ -1168,7 +1250,9 @@ que je fus un long temps en doute sur l'existence, sur
 la réalité des enfants. Je ne me résignais à leur reconnaître à chacun son âmette que parce que l'un différait
 physiquement de l'autre.
 
-... — Pourquoi aimez vous vos parents? demandé-je.
+XVII ... —
+
+Pourquoi aimez vous vos parents? demandé-je.
 — Nous devons les aimer, répond Émile en clignant
 de l'œil, parce qu'ils nous punissent; car s'ils nous
 punissent, ce n'est pas pour nous faire de la peine;
@@ -1199,8 +1283,9 @@ dénonce son père, ses oncles, leurs amis, son milieu,
 peut-être sa race:
 — Dans les administrations, la mort, surtout prématurée, d'un chef profitera d'autant à son remplaçant.
 Quelle expérience sous la bouffissure de ces traits
+jaunes ! ... —
 
-... — Que désirez-vous pour vos étrennes, questionnéje, afin de bien employer vos vacances?
+Que désirez-vous pour vos étrennes, questionnéje, afin de bien employer vos vacances?
 — Je voudrais une carabine, avoue Fernand; je ferai
 tout mon possible pour me faire bon tireur, afin que si
 mon pays est en guerre avec personne; car j'ai aussi
@@ -1237,6 +1322,7 @@ d'aller au cabaret dépenser follement leur argent,
 s'adonnaient à la lecture, le monde ne serait pas si
 ignorant qu'il l'est; et une partie de leur argent pourrait
 leur servir à acheter des livres, et ainsi serait dépensée
+utilement.
 Traduites en langage à peu près enfantin, ce sont
 bien les idées que j'ai développées il y a quinze jours:
 elles sont justes; il les a comprises. Intelligente canaille,
@@ -1250,6 +1336,7 @@ Ainsi, parce que j'ai dicté du terrible duc une page
 
 puissante et confuse sur Marly, ce petit pédant se
 permet ces systématisations? Je dois le dégoûter de la
+moindre parole.
 
 Et le ramasseur Henri, triste môme à la face de
 lymphe, voici comme il ose déformer je ne sais quel
@@ -1259,7 +1346,7 @@ arrive au riche qui n'en a pas besoin, et le malheur au
 pauvre homme qui a sa famille à nourrir. Ainsi se
 passent la plupart des faits dans la vie des hommes.
 Oui; — c'est dans la Bible, et c'est dans le monde;
-mais Henri n'a pas la Bible et ne connaît pas le
+mais Henri n'a pas lu la Bible et ne connaît pas le
 monde: qu'a-t-il le toupet d'inventer?... — Hélas,
 j'oubliais que ce n'est pas lui le coupable.
 Fernand le réfute d'ailleurs avec finesse:
@@ -1273,7 +1360,7 @@ plus hardie; et des transformations bien plus extraordinaires s'accomplissent en
 Marcel enfin, mon cher discuteur, lui-même me trahit.
 Dans non amour désolé de la liberté, dans ma faiblesse
 à punir, dans cette indulgence où couvait la plus douloureuse, la plus vampirique curiosité de la vie, il n'a
-que de la lâcheté.
+vu que de la lâcheté.
 — Je puis l'avouer, écrit-il à l'un de ses amis, (et la
 lettre est une rédaction à corriger par moi), ma natenue avec le professeur de français n'est plus irrépro-
 
@@ -1289,20 +1376,27 @@ la voix des parents, des protecteurs, des anciens maîtres,
 ma voix me revient grotesque et insensée... Ah, toutes
 mes formules, tous mes songes, toutes mes idées même,
 au feu! — pour qu'une voix vierge, leur voix d'enfant,
+crie !
 
 Je crus l'entendre un jour, lorsque Richard, nain
 rouge et noir à la face aiguë, questionné pourquoi il
 venait en classe, me répondit avec une naïveté divine:
 — Nous allons à l'école pour nous distraire, c'est-à-
 dire pour ne pas rester sans travail, pour ne pas nous
+ennuyer.
 Mais dès le lendemain, il mentait comme les autres.
+
+XVIII
+
+Fin octobre, Arsène se présente. Assez grand,
 
 la mâchoire épaisse, la face longue et prismatique, il
 balance ses gros poings avec embarras.
 — Bon, dis-je, préparez-vous le brevet? voulez-vous
 entrer à l'École normale?
 — Oh, mais non, m'sieu! répond-il, mes parents sont
-— Oh, mais non, m'sieu! Vous avez bien raison. Vous
+cultivateurs. —
+Oh, mais non, m'sieu! Vous avez bien raison. Vous
 viendrez longtemps ici? un an, deux?
 — Oh, mais non, m'sieu! répète-t-il, je travaille aux
 champs, je viens seulement pour passer l'hiver.
@@ -1323,9 +1417,10 @@ rouge toute semée de son, il se promène les mains dans
 les poches, contemplant la cour enliassée de vieilles
 pluies et triste.
 — Eh bien, questionné-je, vous vous habituez, oui?
-Vous n'aurez pas trop de peine à vous mettre au cou-
+Vous n'aurez pas trop de peine à vous mettre au courant ?
 Il me regarde de ses yeux campagnards, sourit et répond d'une voix embrouillée:
 — Moi, oh non! m'sieu, je viens ici pour me dessaler
+un peu !
 
 Je voudrais bien qu'ils fussent sincères. Je ne suis
 guère humilié qu'ils me prennent pour un gardien de
@@ -1338,16 +1433,18 @@ Destruction des personnalités
 Je m'étais dit au deuxième jour:
 — Éveillons ces esprits! Sans individualités énergiques, la vie n'est que grouillement, la démocratie en
 particulier n'est que vermine.
+J'agis. ... —
 
-... — Gérald, il faut lutter contre votre sincérité pour
+Gérald, il faut lutter contre votre sincérité pour
 en acquérir une autre.
 Il est maniéré naturellement: toujours peigné avec
 un merveilleux soin, il se regarde à la dérobée dans un
 miroir, et remplit ses rédactions de phrases poétiques
 et languissantes.
 Il se corrige, et quittant l'afféterie, il retourne à la
+platitude. ... —
 
-... — Albert, je suis content que vous ayez du goût
+Albert, je suis content que vous ayez du goût
 pour la morale. Mais il ne faut pas en mettre partout,
 et surtout ambitieuse comme vous la faites. On vous
 demande une anecdote simple; vous n'avez pas besoin
@@ -1394,17 +1491,19 @@ qui choisissent dans la manne. J'ai mission de leur
 enseigner ce qu'a de la culture; ils l'avaleront, doivent-je appliquer
 la question de l'eau. S'ils ont un besoin d'une certaine
 culture particulière, est-ce que cela regarde les programmes? Nous travaillons pour l'humanité et pour
-la patrie; nous ne travaillons pas pour les indivi-
+la patrie; nous ne travaillons pas pour les individus. ... —
 
-... — Enfin, un autre livre, où nous pouvons lire la
+Enfin, un autre livre, où nous pouvons lire la
 pensée des Français du Moyen Âge, la pensée morale
 et religieuse des Français... Ce n'est pas un livre, ce
 sont des monuments. Qui est-ce qui me le dira?
 Ils ne soufflent mot. Je voudrais les faire songer aux
 cathédrales, mais cette petite charade socratique est
-— Allons, vous en avez tous vu. Où sont ces livres,
+trop difficile. J'insiste : —
+Allons, vous en avez tous vu. Où sont ces livres,
 ces monuments?
-— Dans la tête à monsieur Thierry!
+Robert chuchote : —
+Dans la tête à monsieur Thierry!
 J'entends. Les camarades entendent. C'est un rire
 infini. Je ris aussi, je me réjouis: quelle farce intelligente, et, naturellement involontaire, vient tout de
 même juste, instinctivement juste et profonde, quelle
@@ -1429,12 +1528,16 @@ classe ne sera pas une classe. La personnalité des
 enfants, engourdie depuis la naissance, opprimée dans
 la famille, ne s'éveille à l'école, semble-t-il, que par
 l'indiscipline, la vanité et des préférences impliquant la
+paresse.
 C'est moi qui la meurtris. Automatiquement, à
 chaque parole, chaque fois que j'accomplis mon « devoir
 d'éducateur je décaractérise mes victimes. On m'a
 confié de jeunes champs que je dois sarcler. — pousses
 comme ronces, et j'obéis.
 « Un seul maître pour un seul élève disait Jean-
+Jacques...
+
+La mort passe.
 
 Un matin de mars, Robert entre en retard, bien après
 tous ses camarades, qui écrivent les dernières lignes de
@@ -1445,7 +1548,8 @@ d'un coup profondément, tant sa lividité est saisissante.
 — M'sieu, murmure-t-il auprès de mon estrade, est-ce
 qu'on m'a envoyé vous dire que je ne viendrai pas aujour-
 d'hui ni la semaine prochaine, parce que ma sœur est
-— Qu'est-ce qu'il souffle quelqu'un.
+morte. —
+Qu'est-ce qu'il souffle quelqu'un.
 — Allez-vous-en, mon pauvre Robert, dis-je en lui
 flattant la joue, en luttant contre un désir moitié imaginaire moitié vrai de l'embrasser.
 Il part, pas si vite pourtant que ne l'atteigne la moquerie méchante de Julien.
@@ -1467,11 +1571,14 @@ aussi bien sincèrement. » J'aurait été ce que je pensais; mais je n'ai pas o
 l'avoue de son esprit, mon cœur à moi ne me conseille
 que dans l'escalier.
 Et puis, suis-je un professeur de douleur? Il n'est pas
-bon que les enfants sachent si bien souffrir. J'ai un
+bon que les enfants sachent si bien souffrir. J'ai eu un
 camarade fort amusant, renommé pour les calembours,
 qui eut en faire un huit jours juste après la mort de sa
 mère. Une quinzaine après ce triste matin, Robert
 revenait en classe, et il n'avait pas désappris de
+rire.
+
+Le Messie
 
 Un nouvel enfant nous arrive après Pâques, au temps
 où déjà les érables jaunissent comme d'immenses
@@ -1496,6 +1603,7 @@ jeune et inouïe, quand je l'entendrai, ébauchera-t-elle
 l'homme en proie aux enfants
 
 le rythme d'un mystère essentiel, d'une chanson enfin
+vierge ?
 J'ai peur, oui, peur, de le prier de la faire retentir.
 Aussi est-ce lui qui commence: il me demande les
 titres des livres dont il a besoin.
@@ -1505,6 +1613,10 @@ et puis la flûtent. Il s'écoute, ce garçon que j'espérais
 ignorant de nos verbiages; il soigne la correction, et la
 prononciation de ses phrases; et son sourire noircit sur
 ses dents cachées.
+
+Passe, — Avenir !
+
+XXII
 
 Je leur posais des questions concrètes et simples pour
 les mieux comprendre, non sans un demi-remords de
@@ -1536,18 +1648,21 @@ chose que le premier métier venu. » Et Léopold, d'un
 style parabolique, fnais clair encore, appuie: « J'ai
 remarqué en toi une intelligence vive; il faut bien
 malheureux de laisser s'évanouir dans l'ombre un bien
+si appréciable. »
 Conclusion? Entrez à l'École Primaire Supérieure. —
 D'autres, selon le rang social, diront: « Au collège, au
 lycée... Il y a des bourses: la République a tant fait
 pour l'Éducation du Peuple! » — Et pour quel avenir?
+Écoutez ceux-ci parler.
 Émest Ernest présauvour l'orgueil, la gloire,
 et une certaine ivresse vertueuse dans la noble carrière
 des armes. « Je choisis le métier d'officier, parce qu'on
 a le plaisir de remplir tous ses devoirs de bon Français.
+Et à la mort, on n'a rien à vous reprocher. En plus, un
 officier est comme un instituteur: mais il a plus de
 peine, car il instruit des hommes, non des enfants, qui
 apprennent plus facilement. Ce métier est aussi un
-plaisir, car lorsqu'on aux manœuvres, on respire le
+plaisir, car lorsqu'on va aux manœuvres, on respire le
 bon air des champs. » Aurais-je tort d'appeler cet
 Émile un parvenu de la morale?
 Voici un autre patriote. Ce cher Robert, si frivole,
@@ -1571,6 +1686,7 @@ stoïcisme complaisant son intention de devenir instituteur. « Cette profession
 exige beaucoup de dévouement, elle n'est pas rétribuée
 comme elle devrait l'être. Mais mes goûts sont tout
 modestes: j'aurai une maison d'école entourée
+d'un jardin. »
 Ernest, le même qui tout à l'heure se faisait officier
 pour respirer le bon air, se ravise. Versatilité de
 mon enquête. Lui aussi se résigne à l'enseignement, et
@@ -1589,7 +1705,7 @@ champs, je préfère à celui-ci: car un instituteur, tout
 l'homme en proie aux enfants
 
 en gagnant moins qu'un fermier, met plus d'argent que
-lui de côté; il a une place sûre; et la retraite est au
+lui de côté; il a là une place sûre; et la retraite est au
 bout des vingt-cinq ans de service. »
 Après l'idéal, j'ai presque honte de pousser la parole
 aux autres. Où trouver un meilleur compendium? Ernest
@@ -1597,6 +1713,7 @@ est si naïf, si vite de sol, qu'il semble plus un symbole
 qu'un être. En lui, sa race paysanne, puis ouvrière,
 aboutit: trois générations auront suffi pour élever sa
 lignée du servage à l'idéal. Admirable régularité du
+flux démocratique.
 Maurice, jeune idéaliste, nous détend par un doux
 aveu: « Sans ton certificat d'études primaires, écrit-il
 au fâcheux ami qui lui vante l'ignorance, tu ne peux
@@ -1604,6 +1721,7 @@ entrer en apprentissage; et comme tu ne trouves pas
 d'éducation, tu fais un voyou. Moi, qui continue de travailler, j'aurai une belle situation et je trouverai facilement à me marier avec une belle jeune fille. » Plein de
 ces songes, ce fils d'un professeur d'École Normale
 hésite pourtant, à ce qu'il dit, entre les vocations incohérentes de chimiste, de menuisier, de serrurier ou
+d'autre.
 Les petites espérances ferventes de ceux qui « n'ont
 pas d'ambition » m'émeuvent davantage.
 Victor est fils d'épicier. Ayant fondé et dirigé,
@@ -1616,6 +1734,7 @@ trouver une place de comptable ou une autre bonne;
 tandis que toi, tu seras toujours malheureux,
 
 et tu n'auras jamais une bonne place autre que celles
+de charretier, de berger ou de bouvier ; tu ne te lance-
 ras pas dans le progrès. » Cette intention qu'a Victor
 de se lancer dans le progrès en devenant comptable, — non,
 je ne puis pas dire comme elle me touche!
@@ -1636,7 +1755,7 @@ Et n'est-ce pas l'essentiel?
 métier. En entrant à l'École primaire supérieure, tu
 professeur même; comptable. »
 Louis, celui qui chastifiait son frère, a peur de
-la fatigue. Sa mère, pauvre journalière, a le porter
+la fatigue. Sa mère, pauvre journalière, a dû le porter
 aux lavoirs et aux glanages trop longtemps avant sa
 naissance. Il se geint doucement: « Grâce à l'instruction, on est heureux, on peut se trouver de bonnes
 places dans les bureaux. Au contraire, les gens ignorants
@@ -1684,6 +1803,7 @@ agriculteur: c'est trop pénible, et cela rapporte trop
 peu: j'en ai l'expérience sous les yeux. » — Qui osera
 leur dire, à lui, à ses camarades, au nom d'un morale
 cossue ou d'un révolutionarisme phraseur: — Mieux
+vaut souffrir.
 Aussi jouiront-ils. Parvenus « messieurs » grâce à son
 long effort, ils ne connaitront plus leur père. Telle est
 l'aristocratie républicaine, la suprême fleur de la démagogie: un peuple d'apostats.
@@ -1693,11 +1813,12 @@ L'autre Louis, traînant ses bottines sans boutons,
 rêve à la puissance: « Je voudrais être le directeur
 d'une belle et propre ferme; j'aurai de nombreux
 domestiques qui m'obéiront. »
-Lucien, le bègue, fils de cordonnier, décide, l'irrésolu: « Viens à l'École supérieure: tu fréquenteras
+Lucien, le bègue, fils de cordonnier, décide, vu
+l'irrésolu: « Viens à l'École supérieure: tu fréquenteras
 chaque jour les ateliers. Et alors, au lieu d'être un
 simple ouvrier, tu pourrais, en te présentant plus tard
 à l'Examen des Arts et Métiers, devenir contremaître
-dans un établissement industriel, ou bien encore ingé-
+dans un établissement industriel, ou bien encore ingénieur. »
 Et l'ami de Théodore, le plus intelligent des deux
 Mareean, fils d'instituteur comme l'autre, apporte le
 
@@ -1706,7 +1827,9 @@ l'homme en proie aux enfants
 même argument: « Si tu fais tout de suite ton apprentissage, tu ne seras pas ouvrier avant l'âge de seize
 ou dix-huit ans. Si tu passes, au contraire, à l'École
 des Arts et Métiers, tu peux sortir à dix-huit ou dix-neuf
+ans capable d'être chef d'atelier. »
 Fonctionnaires ou jaunes, voilà l'idéal de ces enfants
+d'ouvriers.
 Faut-il citer encore? C'est assez déjà, c'est un peu
 trop. Me soulagerai-je moi seulement, si j'inscris pour
 finir ce mot du fils d'un marchand de porcs, ce mot
@@ -1718,6 +1841,7 @@ On m'objectera que ces enfants ne savent ce qu'ils
 pensent; qu'ils se contredisent; qu'ils se trompent ou
 qu'ils mentent; qu'ils me trompent ou tous ainsi; qu'ils
 cachent, par pudeur ou par moquerie, leur personnalité
+vraie.
 Non, ils ne se dissimulent point, ils s'ignorent. En
 voici un qui c'est se connaître et qui, révolutionnaire,
 se révèle. Paul, le paria, fixe d'écrire cette lettre à ses
@@ -1732,18 +1856,20 @@ plus aller à l'École supérieure.
 « Malgré cela, j'ai acquis une idée que je croyais
 ne pouvoir jamais posséder. J'ai une autre idée sur la
 vie. Je suis maintenant ce que je ferai quoi qu'il en
-soit. Je ne suis pas bureaucrate ni industriel: je
+soit. Je ne suis pas né bureaucrate ni industriel: je
 serai explorateur, écrivain, malgré les railleries du
 monde... même de vous; et plus encore les vieux,
 impuissant, je reviendrai en France ou je cultiverai la
-« J'ai appris à connaitre la nature, et quoique j'aie
+terre. «
+J'ai appris à connaitre la nature, et quoique j'aie
 beaucoup ennuyé mes professeurs, il est resté quelque
 chose là, ce quelque chose, jamais on ne me l'enlèvera: — l'amour de la nature, je l'avais dit;
 je veux être électricien; mais c'était pour rassurer mes
 parents, qui voyaient que je ne pensais à rien.
-« J'ai de plus l'injustice des hommes, et combien
+« J'ai vu de plus l'injustice des hommes, et combien
 il est sera difficile de faire la justice, si toutefois c'est
-« Au revoir, chers parents! — pardonnez-moi si ma
+possible. «
+Au revoir, chers parents! — pardonnez-moi si ma
 lettre vous cause quelque douleur, mais ma résolution
 est inébranlable. Je ferai tout ce que vous voudrez
 jusqu'à ma majorité absolue (vingt-cinq ans), et puis je
@@ -1773,9 +1899,11 @@ Je n'ai pas le droit de les injurier. Moi non plus, je ne me suis pas rebellé c
 
 L'enseignement des écoles primaires supérieures, qu'on a voulu dresser contre celui des collèges et des lycées, est devenu comme lui instrument de la domestication du peuple. Si le secondaire est le préceptorat des exploiteurs, si le primaire est le préceptorat des exploités, le primaire supérieur est le séminaire des traîtres, le préceptorat des Jaunes.
 
-Mais ce faisant, il est essentiellement démocratique. « La démocratie, avoue quelque part M. Clemenceau, c'est le gouvernement des parvenus. » Un écrivain a publié voici quelque temps un Manuel de l'Arrivisme. Je n'ai pas son livre; mais tout ingénieux qu'il doive être, je ne sache pas qu'il ait cette épigraphe, la seule, et aussi bien la plus noble, la plus majestueuse qui lui convienne: « Article 6. — Tous les citoyens, étant égaux aux yeux de la loi, sont également admissibles à toutes dignités, places et emplois publics, et sans autre distinction que celle de leurs vertus et de leurs talents. »
+Mais ce faisant, il est essentiellement démocratique. « La démocratie, avoue quelque part M. Clemenceau, c'est le gouvernement des parvenus. » Un écrivain a publié voici quelque temps un Manuel de l'Arrivisme. Je n'ai pas lu son livre; mais tout ingénieux qu'il doive être, je ne sache pas qu'il ait cette épigraphe, la seule, et aussi bien la plus noble, la plus majestueuse qui lui convienne: « Article 6. — Tous les citoyens, étant égaux aux yeux de la loi, sont également admissibles à toutes dignités, places et emplois publics, et sans autre distinction que celle de leurs vertus et de leurs talents. »
 
 En effet, le meilleur Manuel de l'Arrivisme, c'est encore la Déclaration des Droits de l'Homme.
+
+XXIII
 
 Monsieur Père et Madame Mère
 
@@ -1801,6 +1929,7 @@ Enfin c'est M. Alfred, le libraire, qui, dans l'ombre verte de ses casiers, de s
 — Je ne m'occupe jamais des devoirs d'Alfred, déclarait-il, par principe. D'abord, j'ai autre chose à faire; mais je trouverais tout de même le temps si je voulais. Seulement, je ne veux pas. Je pourrais avoir une méthode, et vous une autre. Je pourrais m'y prendre comme ceci, dire comme ceci; tandis que vous, vous diriez comme cela, vous vous y prendriez comme cela… Je préfère vous laisser travailler librement.
 
 Théorie bien paresseuse. Je l'accepterais seulement au cas où elle viendrait d'un homme inintelligent. Mais en aucun cas, je ne voudrais en accepter les arguments.
+— Recommençons.
 
 Changeons la question: de disciplinaire, d'hygiénique, et trop facile ainsi, rendons-la intellectuelle.
 
@@ -1832,6 +1961,8 @@ Voici Henri encore, un nouvel Henri, sensibilité originale et douce de regardeu
 
 Auraient-ils gagné, ceux-là, les plus précieux de tous, à ce que nous nous entendissions, leurs parents et moi, pour leur présenter d'une façon analogue le vieil art, la vieille intelligence ou la vieille science, (elles vieillissent); — la vieille vie?
 
+Ils auraient perdu.
+
 Si le père et moi nous disons avec le même ton la même chose, c'est une vérité: c'est aussi un consentement universel; la sensation malfaisante du respect devant les idées; la servilité d'esprit; le dogmatisme livresque… — Si le père et moi nous disons d'un ton différent des choses différentes, c'est deux vérités: ou plutôt c'est la contradiction cruelle et utile du savoir et de l'expérience, de la formule et de la recherche; c'est la bataille du monde contre l'école…
 
 Je consens d'être vaincu, — pourvu que l'on me combatte!
@@ -1845,6 +1976,8 @@ Nous opprimerons sottement ainsi cette idée qui peut-être a déjà dressé que
 (L'initiation verbale est nécessaire aussi. Il faut apprendre à parler, à écrire, à lire: mais ce n'est pas le but. Et sans doute vaut-il mieux que cette initiation soit fausse).
 
 Mais si, parents et maîtres, nous nous conjurons pour unifier l'expérience, ce sera donner à nos enfants l'intelligence des signes, ou l'éloquence mécanique et caquetée des perroquets; — nous aurons peur un jour en voyant bâiller ces stériles âmes de papier mâché et de poussière.
+
+XXIV
 
 Le matin de novembre était doux et blême. Il n'y avait pas de soleil. Un vent tour à tour frais et tiède émouvait l'air et les nuées. Parfois des tilleuls et de l'érable, un essaim de feuilles jaunes tombait, lentement, faiblement, sur la terre molle. Et des arbres las comme des étendues boueuses, comme du ciel fermé, comme de mon esprit d'automne, s'exhalait une humide, pauvre mélancolie.
 
@@ -1868,7 +2001,7 @@ Je les aimerais. Ah! m'aimeraient-ils? Presque tous ceux que j'ai rencontrés su
 
 … Et pourtant, je ne puis renier ma complication!
 
-Je reconnais bien l'amour: son premier conseil est d'une lâcheté…
+Je reconnais bien l'amour: là son premier conseil est d'une lâcheté…
 
 Que dit donc à présent M. le Principal? Ma rêverie s'amuse, ébauche des formes. Là-bas des bonnes bedaines, là-bas des faces bilieuses de gratte-papier; là-bas de grasses joues jaunes et des corsages cocasses; là-bas des traits énergiques, de fins visages qui ne souriront point: — les parents de mes élèves! commerçants, fonctionnaires, ouvriers aisés, métayers, marchands de cochons, combien d'hommes? c'est la toute petite bourgeoisie et le prolétariat tourné; c'est le monde de ces pauvres qui n'osent pas être pauvres, républicains conservateurs, liseurs de journaux, gens de métier presque honteux de leur métier, collectionneurs de papillons ou de polissoirs préhistoriques; indispensables médiocres adaptés à la médiocrité, talents sacrifiés ou sottises gorgiases; — honnêtes gens aux honnêtes vies.
 
@@ -1908,7 +2041,7 @@ qu'un caillot de mauvaises actions, qu'un triste polypier de vanités, de duret�
 
 Aussi leur dicté-je avec un calme résolu les strophes d'une chanson de Thuringe.
 
-L'après-midi, — événement. Mon remords ne me quitte pas, j'ai toujours la nausée devant ma mémoire; toutefois j'ai promis une tâche, et je la fais. Julien, un laid sourire pâle sur sa face concave, lançant une boulette à l'un de ses camarades, nie insolemment l'acte au premier mot de ma réprimande. Je le consigne. Quoi, j'ose punir? Et moi, qui donc me punira? Tout alourdi, tout souillé d'injustice, j'agis au nom de la justice! S'il m'avait entendu prononcer la hideuse parole, s'il m'avait ébaucher le geste offensant, Julien, cet enfant, ne découvrirait-il pas jusqu'en son fond l'ignominie du monde Comment obéir à celui qui n'a pas obéi? Oui: il faut que je me confesse, que tous sachent que je me châtie en les châtiant.
+L'après-midi, — événement. Mon remords ne me quitte pas, j'ai toujours la nausée devant ma mémoire; toutefois j'ai promis une tâche, et je la fais. Julien, un laid sourire pâle sur sa face concave, lançant une boulette à l'un de ses camarades, nie insolemment l'acte au premier mot de ma réprimande. Je le consigne. Quoi, j'ose punir? Et moi, qui donc me punira? Tout alourdi, tout souillé d'injustice, j'agis au nom de la justice! S'il m'avait entendu prononcer la hideuse parole, s'il m'avait vu ébaucher le geste offensant, Julien, cet enfant, ne découvrirait-il pas jusqu'en son fond l'ignominie du monde Comment obéir à celui qui n'a pas obéi? Oui: il faut que je me confesse, que tous sachent que je me châtie en les châtiant.
 
 Mais non, j'inscris la retenue, et je poursuis ma leçon, une leçon où retentissent toutes les félonies féroces de l'histoire.
 
@@ -1929,6 +2062,8 @@ Comment l'oserais-je? Je me suis anéanti. Savais-je véritablement, quand j'ai 
 Et j'ai parlé à ces enfants comme un homme courageux, juste et sincère! Et parmi ceux qui leur parlent et leur parleront, il en est ou il en sera qui ne seront pas meilleurs que moi! Et eux-mêmes, ces larves, quand la barbe souillera leurs tendres joues, quand leur cœur sera tout taré par la vermine de l'ambition, de la sensualité ou de l'envie, ils me vaudront juste!
 
 … Malheureuse Vie, qu'est-ce donc que les hommes?
+
+LIVRE DEUXIÈME
 
 Je montais au collège par un suave crépuscule de juin. Les tilleuls agitaient leurs feuilles dans l'azur étincelant qui blondissait. En même temps que se coucher le soleil, on voyait se lever la lune, lui d'or, elle d'argent. La légère fièvre du soir était douce.
 
@@ -1966,9 +2101,9 @@ Commentant un récit de Marceline Desbordes-Valmore, Richard, sa petite face de 
 
 Pour lui montrer sa maladresse, je m'amuse d'une anecdote. Mais très vite, une confusion réunit dans mon esprit les enfants du Japon, dont les voyageurs nous disent qu'ils ne pleurent pas, et ces autres enfants, plus grands, que l'on n'a jamais vus rire, ces enfants de Rosmersholm qu'Ibsen a condamnés à une glaciale mort. Et je prononce, m'apercevant de mon erreur à mesure que je parle, et toutefois me laissant parler:
 
-— J'ai que les enfants du Japon ne savaient pas rire: c'est là-bas que votre abeille aurait aller. Seulement, ils ne pleurent jamais non plus…
+— J'ai lu que les enfants du Japon ne savaient pas rire: c'est là-bas que votre abeille aurait dû aller. Seulement, ils ne pleurent jamais non plus…
 
-— J'aimerais mieux! s'écrie Georges du milieu de ses lèvres pendantes.
+— J'aimerais mieux! ça s'écrie Georges du milieu de ses lèvres pendantes.
 
 — Tiens, dis-je.
 
@@ -1989,6 +2124,8 @@ Sur ordre administratif, et pour vérifier s'ils étaient dignes de participer �
 — Que savez-vous de la Révolution française? demandai-je à Marius sans le regarder.
 
 Il se tut. Je pris le loisir d'examiner sa tête toute ronde, ses oreilles cramoisies qui se rabattaient sur ses pommettes, sa peau couleur de coing et ses lèvres violescentes.
+
+— Eh bien ?
 
 Il haletait, grimaçait, avalait de la salive: il semblait tousser au-dedans de ses poumons.
 
@@ -2070,7 +2207,7 @@ L'automne est variable, mais languide en octobre et pesant en novembre. Certaine
 
 de pluie les orchestre: — pluie sur les tuiles, pluie sur les branches, pluie sur les vitres grises et blanches… Et ceux qui demeurent loin se font des signes, se taisent, et puis regardent aux murs leurs petits capuchons qui pendent.
 
-L'hiver est long. Naturellement, on récite les leçons, on les écoute, on corrige les devoirs. Mais l'hiver est bien long. Le vent sifflote en balayant la cour comme un vieil homme. Par les fenêtres, point de feuilles, point d'oiseaux: ni azur, ni lumière; à quoi bon se salir les yeux aux brumes qui s'immobilisent? Maurice, Jean, André, Guillaume, je ne sais pas si votre esprit a besoin de rêve; mais je sais très bien que votre corps a besoin d'inattention. Seulement, où la prendre? Le poêle n'est pas communicatif: par la toute petite grille, le beau feu rose a l'air méchant, il grince des dents et tire la langue. L'hiver est long. Parfois arrive un camarade en retard, comme s'il avait traversé toute la Sibérie. « Les trains se sont endormis en route, » dit Armand qui s'excuse. Ses pieds qui ont couru si loin poussent sur le parquet des feuilles de hêtre et de chêne. L'odeur douloureuse de la forêt à l'agonie le suit doucement. Et Louis qui l'accompagne murmure: « Msieu, y avait tant de brouillard sur la Seine que je ne voyais plus mon chemin. » L'hiver est long. Les enfants travaillent pour se consoler, pour se sécher et se réchauffer. L'hiver des arbres et du ciel, c'est le plein été des livres, au soleil fiévreux et roux des lampes.
+L'hiver est long. Naturellement, on récite les leçons, on les écoute, on corrige les devoirs. Mais l'hiver est bien long. Le vent sifflote en balayant la cour comme un vieil homme. Par les fenêtres, point de feuilles, point d'oiseaux: ni azur, ni lumière; à quoi bon se salir les yeux aux brumes qui là s'immobilisent? Maurice, Jean, André, Guillaume, je ne sais pas si votre esprit a besoin de rêve; mais je sais très bien que votre corps a besoin d'inattention. Seulement, où la prendre? Le poêle n'est pas communicatif: par la toute petite grille, le beau feu rose a l'air méchant, il grince des dents et tire la langue. L'hiver est long. Parfois arrive un camarade en retard, comme s'il avait traversé toute la Sibérie. « Les trains se sont endormis en route, » dit Armand qui s'excuse. Ses pieds qui ont couru si loin poussent sur le parquet des feuilles de hêtre et de chêne. L'odeur douloureuse de la forêt à l'agonie le suit doucement. Et Louis qui l'accompagne murmure: « Msieu, y avait tant de brouillard sur la Seine que je ne voyais plus mon chemin. » L'hiver est long. Les enfants travaillent pour se consoler, pour se sécher et se réchauffer. L'hiver des arbres et du ciel, c'est le plein été des livres, au soleil fiévreux et roux des lampes.
 
 Mars plaintif où gémissent des loups affamés dans la bise, le sournois Avril et Mai qui toujours pleure ramènent le printemps. Dix fois, on a cru le saluer.
 
@@ -2080,13 +2217,15 @@ Le surprenant été approchait. Les splendeurs fatigantes de Juillet dissipent o
 
 plus lourds, qu'ils se réjouissaient donc au bel éclair, aux nuages fuligineux, aux orgueilleuses averses! Dans la fraîcheur qui suivait, les esprits devenaient plus agiles, et l'odeur pensive de la terre les enivrait: Ils auraient compris du Renan ou du Goethe. L'intelligence alors se prolonge sur les choses en rayons paisibles, pareils à ceux de ces crépuscules infinissables qui visitent les plus lointains horizons du ciel et disséminent jusqu'au septentrion leurs tiédeurs infatiguées…
 
+VII
+
 Paupières battantes devant la Beauté
 
 Ces lecteurs de Jules Verne, de Louis Boussenard, d'Hector Malot; ces mioches qui se regardent comme de fiers malandrins pour avoir feuilleté quelques-uns de ces ineptes bouquinets pornographiques que l'on vend deux sous; — je les pousse sans les prévenir aux torrents de la beauté virile.
 Un proverbe allemand m'excite: « Ce qu'il y a de meilleur est juste bon pour les enfants la sincère joie de Jeanne à lire des subtilités m'encourage; pourquoi donc résisterais-je à mon propre instinct.
 Mais souvent ils le blessent.
 Je dicte du Verhaeren. La liberté du rythme froisse Charles, puriste inattendu. Il grogne: — Des vers comme ça, j'en ferais bien autant.
-Du Maeterlinck. Les deux Marcel, Thomas, Marc, si pédant, Léon, Frédéric, Théodore, toute la seconde année proteste: — On n'y comprend rien; les phrases sont trop longues; ne se suit pas. On voit bien que c'est pas un Français!
+Du Maeterlinck. Les deux Marcel, Thomas, Marc, si pédant, Léon, Frédéric, Théodore, toute la seconde année proteste: — On n'y comprend rien; les phrases sont trop longues; ça ne se suit pas. On voit bien que c'est pas un Français!
 Du Flaubert, certaines pages invincibles de l'*Éducation Sentimentale*. — Msieu, dit Jacques, qui la connaît,
 
 c'est pas la forêt de Fontainebleau, ça, c'est n'importe quelle forêt!
@@ -2094,7 +2233,7 @@ Du Victor Hugo, cette hallucinatoire description où l'herbe, l'arbre, le nuage,
 Du Stuart Merrill. « Notre mère la France, acceptez cette offrande! » — Qu'est-ce qu'il a à dire? ronchonne André, l'homme des grammaires, c'est pas sa mère, la France.
 Du Péguy. « Français, héritiers de nos pères, à celui qui fit les guerres d'Allemagne... » — Quel fouillis! s'écrient-ils avec une unanimité qui ne me trouble pas, a n'en finissent pas, ses phrases, répète tout le temps la même chose!
 Du Saint-Simon. «... Peu de dents et toutes pourries, dont elle riait et se moquait la première... une marche de déesse sur les nuées... » — Il aurait mieux fait de ne pas parler des dents pourries, dit Frédéric. — Le style est très embarrassé, dit Marc.
-Du Musset, une page de la *Confession d'un enfant du siècle*, si forte que pour nous expliquer le romantisme M. Paul Adam n'a que la délayer en trois volumes. — On ne comprend pas, gémit Louis, il y a trop d'images.
+Du Musset, une page de la *Confession d'un enfant du siècle*, si forte que pour nous expliquer le romantisme M. Paul Adam n'a pu que la délayer en trois volumes. — On ne comprend pas, gémit Louis, il y a trop d'images.
 
 Aucune imploration ne m'arrête. Leur dictant le charmant chapitre où Victor Hugo a dépeint le Luxembourg, je les prie de m'expliquer l'impression qu'il leur
 
@@ -2111,6 +2250,7 @@ Un hymne incohérent et doux qui est dans l'*Art d'être grand-père*:
 Et sa pensée, errante alors comme les proues
 Dans l'onde, et les drapeaux dans les noires mêlées,
 Est un immense char d'aurore avec des roues
+Ailées.
 
 Une ode si harmonieuse qu'il faut, parce qu'elle s'y trouve, pardonner à Paul Meurice d'avoir édité la *Dernière gerbe*:
 
@@ -2136,13 +2276,15 @@ Qui vibrent tristement, longuement dans ton cœur.
 Et j'ai bien connu alors, au religieux silence, au machinal battement des syllabes, au chuchotement
 
 répétitif qui accompagnait ma voix relisant, que j'avais enfin planté la fleur, et que ces enfants, sans la comprendre, sans la pouvoir expliquer, adoraient la Beauté.
-— Maîtres qui me l'avez dévoilée, à qui je n'ai jamais montrer ma gratitude, vous surtout qui lûtes *Eviradnus* à mes quinze ans enchantés, c'est vous, à travers moi, qu'ils remercieront plus tard, ces enfants, lorsque passant devant un café-concert où retentiront de sales rengaines et le dédaignant, ils se répéteront tendrement dans leur mémoire des vers dignes de l'amour:
+— Maîtres qui me l'avez dévoilée, à qui je n'ai jamais su montrer ma gratitude, vous surtout qui lûtes *Eviradnus* à mes quinze ans enchantés, c'est vous, à travers moi, qu'ils remercieront plus tard, ces enfants, lorsque passant devant un café-concert où retentiront de sales rengaines et le dédaignant, ils se répéteront tendrement dans leur mémoire des vers dignes de l'amour:
 
 Le lys s'ouvre ainsi qu'un précieux coffret;
 Les agneaux sont dans la prairie;
 Le vent passe et me dit: Ton souffle est embaumé.
 Mon bien-aimé! Mon bien-aimé! Mon bien-aimé!
 Toute la montagne est fleurie!
+
+VIII
 
 Toutes nos paroles, comme les étoiles sur l'infini de l'ombre, scintillent sur un vaste silence.
 Quelque chose existe au dehors, dans les rues, dans certains livres qu'on défend d'ouvrir, à certaines vitrines qu'il ne faut pas regarder, parmi telles conversations à voix basse; — quelque chose existe qu'ignore toujours l'école.
@@ -2166,7 +2308,7 @@ Pourtant, je suis prudemment. Voici ma morale à l'usage des dauphins du Peuple:
 
 c'est nécessaire à la vie. Bien boire, bien manger, avec plaisir, c'est utile au bon fonctionnement des organes. « Soyons d'abord de bons animaux, » a dit un grand philosophe. Mais n'oubliez pas que l'excès tue l'organe: non seulement il émoussera le plaisir que nous prenons à contenter nos besoins, mais encore il nous empêchera de les contenter. Vous connaissez les effets de l'alcool sur le cerveau, le cœur, les poumons; ceux de la trop bonne chère sur l'estomac...
 — Sur l'anus, dit Georges à mi-voix.
-D'abord (il eût si facilement trouver pis), je ne voulais pas entendre cette sottise. Mais je l'aperçois se propager sur les oreilles, sur les sourires, descendre les bancs, embourber tout.
+D'abord (il eût pu si facilement trouver pis), je ne voulais pas entendre cette sottise. Mais je l'aperçois se propager sur les oreilles, sur les sourires, descendre les bancs, embourber tout.
 — Georges, dis-je sans colère, vous aurez deux heures.
 Il baisse la tête. Je continue la leçon. Mais de banc en banc toujours, d'oreille en oreille, de sourire en sourire, — l'ordure voyage.
 
@@ -2195,6 +2337,7 @@ Il ment sans y penser, ou bien c'est qu'il ne donne pas au verbe « suivre » le
 C'est de l'allemand. Il articule mal.
 — Mettez le vrai sujet à la place du pronom.
 Essayant de parler, il pâlit. Il se trompe.
+— Le vrai complément ?
 Il se trompe encore. Il balbutie. Sa face égarée me peine, ses yeux troublés verdissent plus fort, ses lèvres gercées pendent.
 — Marcel, dis-je, voilà quelque temps que vous semblez ne plus vouloir travailler. Pourquoi?
 Il ne répond pas. Ses yeux ne sont plus visibles. Je reprends.
@@ -2207,7 +2350,7 @@ A la fin de la classe, il se lève le dernier. Il pleure: deux petites larmes tr
 C'est inexact. Je le lui affirme. Il ne cesse pas de pleurer. A son âge! Avec son intelligence courageuse! — Je suis également tenté de le gifler et de lui crier quelque stupidité pour l'obliger à rire.
 — Voyons, lui dis-je irrité et tendre, assez. Je ne suis pas mal disposé contre vous, mais je veux que vous travailliez.
 Il s'en va. Une de ses larmes tombe sur sa main.
-Et moi, pour l'avoir sottement affligé, je souffre du même repentir qui me poignit ce jour où, cherchant à vérifier l'étrange sensation d'un rêve, je tourmentai Jeanne, ma chérie, jusqu'à ce que j'eusse sur tout le pourtour de ses yeux naître, briller et bouillonner l'étincelante écume des larmes.
+Et moi, pour l'avoir sottement affligé, je souffre du même repentir qui me poignit ce jour où, cherchant à vérifier l'étrange sensation d'un rêve, je tourmentai Jeanne, ma chérie, jusqu'à ce que j'eusse vu sur tout le pourtour de ses yeux naître, briller et bouillonner l'étincelante écume des larmes.
 
 De l'amour
 
@@ -2233,24 +2376,27 @@ Il se tut enfin. Ses lèvres tremblaient, ses prunelles se ternirent, un peu de 
 
 ... — Lisez-moi ces vers-là...
 J'hésite à désigner quelqu'un. Ils crient pour se proposer:
-— Msieu, moi! — Moi! — Moi! — Moi, msieu, j'ai pas une seule fois! — Moi, msieu, je lis jamais.
+— Msieu, moi! — Moi! — Moi! — Moi, msieu, j'ai pas lu une seule fois! — Moi, msieu, je lis jamais.
 — Non, dis-je en imposant le silence, c'est de beaux vers qu'il ne faut pas massacrer. Quelqu'un qui lise bien, Maurice!
 — Ah, lit tout le temps, grogne André, l'anarchiste.
-— On devrait lire chacun son tour, insinue le géographe, Émile, serait pus juste.
+— On devrait lire chacun son tour, insinue le géographe, Émile, ça serait pus juste.
 Ils ont raison, mais ils me surprennent. Je les fais taire, quoique cette idée si épaisse du droit me réjouisse.
 
 ... Charles, encore plus irritable et malfaisant ce jour-là que d'habitude, pique d'une plume à la joue l'un de ses camarades. Deux heures de consigne.
 — Charles, vous ne travaillez pas et vous vous conduisez mal. Votre composition de morale est absurde. On peut ménager un bon élève, mais un paresseux comme vous, on ne doit pas le manquer.
-— On devrait punir les bons élèves plus que les mauvais. Si ont pas de facilité pour apprendre, c'est pas leur faute. Et ont plus de peine que les autes à se tenir tranquilles.
+Maxime chuchote : —
+On devrait punir les bons élèves plus que les mauvais. Si ont pas de facilité pour apprendre, c'est pas leur faute. Et ont plus de peine que les autes à se tenir tranquilles.
 — Maxime, dis-je, vous êtes trop intéressé dans la question pour la trancher.
 Mais je riais en moi-même de cette subtile parole, d'entendre maintenant affirmer l'inégalité comme une forme plus haute de la justice.
 
 ... Nous commentons, ainsi que l'Administration le conseille, la Déclaration des Droits de l'Homme. Charles encore, levant la main, demande un éclaircissement direct:
 — Alors nous, msieu, on est vos égaux?
-Question ridicule; mais elle profond. Après avoir laissé la classe rire, j'y réponds avec une aisance de bonneteur:
+Question ridicule; mais elle va profond. Après avoir laissé la classe rire, j'y réponds avec une aisance de bonneteur:
 — Vous êtes moins instruits et moins forts que moi, c'est tout. Vous aurez les mêmes devoirs et les mêmes droits que moi dès que vous serez des hommes. Les lois physiques et la loi morale s'exerceront sur vous comme sur moi. On s'arrangera, je l'espère, pour que les lois sociales non plus ne fassent pas de différence. Que vous deveniez ministres et que je reste instituteur, vous ne serez pas plus privilégiés que moi et je ne serai pas plus privilégié que vous.
 Ils sourient; ils ont si bien compris, c'était si compréhensible; ils me regardent avec orgueil et de haut comme un balayeur.
 Et moi, je caresse enfin ma définition dans mon esprit: l'Égalité, c'est l'accessibilité de tous à l'Inégalité.
+
+XII
 
 Plusieurs fois, j'avais senti le vent de l'épée. Un vertige léger, le silence, une surprenante indulgence; l'enfant menacé levait des yeux étonnés, sans se douter que j'avais tout à coup craint d'être injuste.
 « Injuste selon le vocabulaire des gosses. Qu'est-ce que la justice? dit Pilate. Elle n'existe pas, peut-être; mais celui qui n'aurait aucun préjugé serait un fou. J'éprouve du moins un double coup au cerveau et au cœur lorsque ma pensée ou mes instincts exercent une injustice.
@@ -2284,7 +2430,7 @@ Charles leva sa face infatuée et livide. Il dit:
 J'avais besoin de la réponse, je la provoquais: je voulais donner loyalement mon explication.
 — Vous l'avez bien ôtée à Louis, dit-il.
 — Ce n'est pas la même chose, assurai-je.
-Naturellement, ils reconnurent le ton de Tartufe. Les mauvais élèves murmurèrent. Les bons ne clignaient même pas de l'œil: leur lâcheté m'inquiéta. Ils semblaient s'étonner que je permisse la discussion. Si Marcel avait été là, il aurait bien ri. — Quant à Louis, mon complice, ma victime, il se tenait à sa table honteux et blême. Je poursuivis:
+Naturellement, ils reconnurent là le ton de Tartufe. Les mauvais élèves murmurèrent. Les bons ne clignaient même pas de l'œil: leur lâcheté m'inquiéta. Ils semblaient s'étonner que je permisse la discussion. Si Marcel avait été là, il aurait bien ri. — Quant à Louis, mon complice, ma victime, il se tenait à sa table honteux et blême. Je poursuivis:
 — D'abord, je ne vous ai pas puni pour le même
 
 motif. Et puis, Louis est un bon élève, alors que vous, vous êtes un paresseux. Je ne peux pas être aussi...
@@ -2316,6 +2462,8 @@ Face à face, justice et injustice se regardaient en moi. Un seul acte les expos
 
 ... Humble, je commençai à préparer avec soin mes leçons de géographie.
 
+XIII
+
 Jean et la Justice
 
 Jean était très remuant ce matin-là: il l'est toujours, mais il dépassait les bornes. Il se retournait constamment vers Maurice, son frère, pour lui confier quelque secret; ou vers Henri, le journaliste, pour emprunter un buvard, déranger un cahier, chiper et cacher un porte-plume.
@@ -2329,26 +2477,32 @@ Silence. Il se lève et rougit. Naturellement, il est incapable de prononcer un 
 La parole est à la Force. Mais distinguons! Il y a une force de coercition, qui ne fait que souffrir ceux qu'elle frappe; et une force de persuasion qui, si elle les convainc, les améliore. Essayons de celle-ci.
 — Jean, dis-je en brisant un pauvre bredouillage qu'il commençait, si je vous donnais à présent un zéro de conduite, trouveriez-vous cela injuste?
 Le silence s'embellit. Les enfants goûtent une surprise. Et moi, je repense avec un plaisir un peu niais une pensée de Guyau et de quelques criminalistes anarchisants: c'est seulement lorsque le coupable accepte sa peine qu'elle peut lui devenir salutaire.
-— Allons, serait-ce injuste?
+— Msieu... gémit Jean. —
+Allons, serait-ce injuste?
 Il est intelligent, il ose ceci:
 — Msieu, ça, c'est pas de la conduite...
 — Comment, protesté-je avec la joie du vrai discuteur, qui ne dédaigne aucun adversaire, — ce n'est pas de la conduite! Vous ne suivez pas, vous ne pouvez pas répéter: qu'est-ce que vous avez donc fait pendant toute la leçon, si vous ne vous êtes pas mal conduit?
 
-— Eh bien, je vous donne un zéro. Est-ce juste?
+Il se tait. J'insiste. —
+
+Eh bien, je vous donne un zéro. Est-ce juste?
 Je dois ajouter que, si le zéro d'application n'a pas de conséquence, le zéro de conduite entraîne automatiquement une retenue. Jean reste muet. Mais ses camarades lui suggèrent tout bas cette malice:
 — Dis donc oui, le marquera pas.
 Cela entendu, je comprends que mon expérience est manquée. Retirons-nous en bon ordre.
 — Allons, serait-ce juste?
-— Oui msieu, dit alors Jean, d'un petit air contrit, qui sent si fort la ruse, le mensonge, la sournoise espérance, toute l'hypocrisie par moi provoquée que je me trouve enfin sot; — oui, serait juste...
-Je sais bien qu'ils m'attendent: je m'y attendais moi-même. Mon devoir strict de maître et de moraliste, probablement, c'est de marquer le zéro. Mais les apparences seraient sinistres: à la punition, j'aurais ajouté l'humiliation. Le pauvre garçon, par soi-même condamné, n'aurait plus le droit de se plaindre: quel jeu d'inquisiteur! Il faut bien que je cède, que je me satisfasse, au lieu du châtiment légitime, d'une feinte amende honorable. Fort, je me laisse volontairement duper par le faible.
-— Eh bien, dis-je avec noblesse, me suffit. Je ne vous le marquerai pas, mais vous l'avez mérité. N'oubliez pas ce que c'est que la justice.
+— Oui msieu, dit alors Jean, d'un petit air contrit, qui sent si fort la ruse, le mensonge, la sournoise espérance, toute l'hypocrisie par moi provoquée que je me trouve enfin sot; — oui, ça serait juste...
+Silence.
+Je sais bien qu'ils m'attendent: là je m'y attendais moi-même. Mon devoir strict de maître et de moraliste, probablement, c'est de marquer le zéro. Mais les apparences seraient sinistres: à la punition, j'aurais ajouté l'humiliation. Le pauvre garçon, par soi-même condamné, n'aurait plus le droit de se plaindre: quel jeu d'inquisiteur! Il faut bien que je cède, que je me satisfasse, au lieu du châtiment légitime, d'une feinte amende honorable. Fort, je me laisse volontairement duper par le faible.
+— Eh bien, dis-je avec noblesse, ça me suffit. Je ne vous le marquerai pas, mais vous l'avez mérité. N'oubliez pas ce que c'est que la justice.
 Il y a un petit bruissement. Je crois que les enfants voudraient rire; mais ils ne s'y risquent pas; car ils ne sont pas sûrs que j'aie été entièrement mystifié; et peut-être se demandent-ils si je ne l'ai pas bien voulu.
+
+La Foule
 
 Comme si j'applaudissais à quelque spectacle invisible, je bats des mains au seuil en pierre de la porte. Et le battement se répétant, des cris l'accompagnant, les enfants s'arrêtent, regardent, comprennent le signal: de tous les coins de la cour, qu'ils jouent à la balle ou aux billes, aux papillons d'érable ou à la tombe, les voici qui se ruent.
 Il faut bien s'amuser une dernière petite seconde: ils se défient à qui arrivera premier: et jambes tendues, poitrines bombées, faces rejetées en arrière et rougissant, ils se précipitent sur le mur, sur la porte, sur moi. Quarante-cinq bambins de mauvais drap, de toile noire, de cheviotte, de velours marron ou vert; quarante-cinq bambins de chair vivante, de race confuse, de pensée plus étrange et plus diverse que la matière des rêves; quarante-cinq passés inconnus, quarante-cinq avenirs sans forme s'élancent vers leur maître comme de jeunes alouettes vers un miroir.
 J'en suis effrayé. Détestable force de l'habitude et de la parole! S'ils voulaient pourtant, s'ils le voulaient
 
-longuement et ferventement, ils ne rentreraient pas, ils resteraient à leur jeu, se moquant de moi et de toute l'Autorité. S'ils voulaient encore, tous ensemble, ils feraient à leurs tables un tel tumulte que ni mes menaces, ni mes punitions, ni mes brutalités ne le pourraient rompre.
+longuement et ferventement, ils ne rentreraient pas, ils resteraient là à leur jeu, se moquant de moi et de toute l'Autorité. S'ils voulaient encore, tous ensemble, ils feraient à leurs tables un tel tumulte que ni mes menaces, ni mes punitions, ni mes brutalités ne le pourraient rompre.
 Ils n'y songent pas. Ils sont une Foule et je suis un Individu.
 Détestable et bienfaisante force de l'habitude et de la parole! L'inertie des physiciens est une loi morale aussi. Je commanderai sans peine (on apprend) à cette petite cohue. Un mot sévère à celui-ci, un sourire à celui-là, une phrase tranquillement prononcée et qui d'un écho ou d'une musique occupe l'esprit de tous, voilà les vainqueurs vaincus, voilà le peuple esclave. Ils se taisent: ils écoutent, ils subissent et ils croient. Punir ou enchanter: nécessités impérieuses, auxquelles j'obéis maintenant sans les discuter, non sans souffrir.
 Les Républicains n'ont été purs que sous l'Empire: ainsi jamais je ne professai selon mon cœur qu'au temps où j'étais élève.
@@ -2391,7 +2545,8 @@ J'allais achever: — La Justice, c'est le néant; — quand j'aperçois à nouv
 Alors je m'interromps, effrayé de moi-même. A qui donc est-ce que je parle? Mes théories excitent mon nihilisme; mais le plus cher de mes amis, le seul que j'aime, il les ignore! Et c'est à ces inconscients, à ces innocents, à ces irresponsables que je les jette!
 Pour quels effets? Je vis un jour le Marcel brun souffrir sous ma pensée comme on souffre sous le fer rouge.
 — Rencontrer une amitié sincère et pure, disais-je, c'est le plus grand bonheur qui puisse étonner un homme. Plus grand que d'avoir un frère. Un frère, on l'aime par habitude.
-— Un ami, continué-je, on le choisit. Un frère, il faut l'accepter. Un frère rend des services, un ami n'en rend pas; on est désintéressé.
+— Ah, non ! proteste Marcel. —
+Un ami, continué-je, on le choisit. Un frère, il faut l'accepter. Un frère rend des services, un ami n'en rend pas; on est désintéressé.
 — Msieu, dit Marcel, j'ai un frère, et pourtant...
 Mais, le voulant à peine, je dois poursuivre:
 — Un jour vient où nous jugeons nos frères. Si leur caractère nous déplaît, nous les abandonnons; et si non, nous les adoptons comme des amis. Seulement alors...
@@ -2418,6 +2573,7 @@ Pauvre garçon! Le verbiage dont son crâne bourdonne assourdit jusqu'à son ins
 Sur les murs, gravées au clou ou au canif, s'allongeaient autant d'inscriptions au moins que dans les coins fréquentés par les soldats. Et chose bizarre, c'étaient les mêmes: — Encore 54 jours à tirer! — La fuite dans 35 jours! — Plus que 72 heures et la fuite!
 Qui niera que le travail des pioupious ne ressemble au travail des potaches? N'appelle-t-on pas « instruction » et « écoles » les premiers mois d'activité? Bara et Viala ont si bien joué à la guerre que j'ose à peine rire bas lorsque le plus libre de mes amis intérieurs me développe ses paradoxes sur le transport entre treize et dix-sept ans du service obligatoire. « Quelle admirable éducation physique! s'écrie-t-il. Comme leur esprit sortirait pur et mûr de cette longue jachère! Et, je ne veux pas m'en cacher, quel coup à ces deux complices inséparables, au militarisme et à la prostitution! »
 J'arrivais assez nerveux d'une caserne: j'en retrouvai une autre sans plaisir. Un matin de la première semaine, j'entrais suivant les enfants quand Valentin, roux, subtil, audacieux, cria pour me saluer:
+— Fixe !
 
 Je ne fus pas maître de moi, je m'exprimai plus militairement encore que lui:
 — Si tu recommences, menaçai-je, je te fous à la porte!
@@ -2435,6 +2591,8 @@ La cour dormait telle un lac au soleil. Le soir, comme dans les romans d'aventur
 
 ... Vive la classe!
 
+XVIII
+
 Et pourtant, ces matins en juillet étaient tissés de délices.
 Il ne venait plus que trois ou quatre élèves par année. Nous les laissions dans la cour, forts de la tolérance administrative; et tirant nos chaises de nos classes, nous nous asseyions, M. Fernand et moi, devant eux, de huit heures à midi, pour causer ou lire.
 La lumière et les arbres régnaient.
@@ -2445,7 +2603,7 @@ divine, leur beauté aussi noble que la beauté humaine. Ils affermissaient leur
 Des images se présentaient à moi, qui rapprochaient de mon cœur cette beauté inexprimable. L'érable était un géant à mille bras, qui fermait chacun de ses poings sur un morceau conquis de l'azur. Le tilleul chantait comme un charmeur heureux, entouré d'un tourbillon d'oiseaux émeraudés qui ne s'en iraient pas avant l'automne. Et tous se baignaient nus dans l'eau mauve de leur ombre.
 — Je voudrais bien renaître arbre, dis-je.
 — Évidemment, vous devriez croire à la métempsycose, constata M. Fernand avec une raillerie camarade.
-Nous nous taisions. Les enfants jouaient. Quelques-uns bousculaient un matériel de croquet: les arceaux chancelaient dans la terre friable, les coups précis des maillets et les cris embellissaient le silence. D'autres lisaient couchés. Il y en avait un qui, dans l'angle du mur, s'était installé au sommet d'un tas de pavés abandonné et surveillait la campagne. L'air léger nous enivrait.
+Nous nous taisions. Les enfants jouaient. Quelques-uns bousculaient un matériel de croquet: les arceaux chancelaient dans la terre friable, les coups précis des maillets et les cris embellissaient le silence. D'autres lisaient couchés. Il y en avait un qui, dans l'angle du mur, s'était installé au sommet d'un tas de pavés abandonné là et surveillait la campagne. L'air léger nous enivrait.
 — Qu'en pensez-vous? demanda M. Fernand tout à coup, est-ce assez absurde? Les vacances devraient
 
 commencer au quatorze Juillet: nous serions mieux chez nous et les gosses aussi.
@@ -2459,11 +2617,12 @@ Le ciel étincelait tant que les étoiles semblaient de partout vouloir pénétr
 La trop grande beauté de l'été me rendait toutes mes idées indifférentes.
 — Je vous donnerais des conseils, continuait mon collègue avec la même excitation sarcastique. Je serais votre Éminence grise: le père Fernand succéderait au père Joseph dans les chronologies.
 « Les programmes d'abord: on en jetterait la moitié dans la boîte à ordures. Plus d'allemand, vous me l'avez dit cinquante fois.
-— Ils ne savent même pas le français, approuvai-je.
+Son entrain m'éveillait. —
+Ils ne savent même pas le français, approuvai-je.
 — Plus de morale, c'est une foutaise; plus de lecture, plus de rédaction, plus d'histoire littéraire...
 Il souffla, je me remis à rire.
 
-— Vous allez bien! De l'histoire littéraire, où en avez-vous? Trois ou quatre classiques en réclament pour nous au Conseil Supérieur, mais ils n'en obtiendront pas. En morale, en lecture, en géographie, je me contenterais de réduire les programmes et de changer les méthodes.
+— Vous allez bien! De l'histoire littéraire, où en avez-vous? vu Trois ou quatre classiques en réclament pour nous au Conseil Supérieur, mais ils n'en obtiendront pas. En morale, en lecture, en géographie, je me contenterais de réduire les programmes et de changer les méthodes.
 — Oui, détailla-t-il, on irait du concret à l'abstrait, on ne les étoufferait pas sous les phrases. En géométrie, en physique, vous avez le Laisant, n'est-ce pas, vous avez le Le Bon? En histoire naturelle, on herboriserait: le père de Jean nous conduirait, il n'y a pas une broussaille qu'il ne connaisse. Et on ajouterait des utilités, de l'hygiène, de la législation, du travail manuel; on leur apprendrait à se défendre contre les Borgeois...
 « Mon cher, conclut-il, il faut vous présenter à la députation. »
 — Oui, protestai-je, je ne suis ni assez intelligent ni assez bête pour cela.
@@ -2471,7 +2630,8 @@ Il souffla, je me remis à rire.
 — Moi aussi, murmurai-je.
 Répliques cérémonielles: un peu de conscience surnageant sur notre logique, le rire de notre impuissance, la peur de nous être laissé duper par nous-mêmes, les imposent. Mais sitôt ces politesses échangées, nos idées nous ressaisissent. Je reprends:
 — Et ensuite, savez-vous ce qu'il faudrait faire?
-— Eh bien, laisser marcher. Après nous le déluge!
+Il s'étonne : —
+Eh bien, laisser marcher. Après nous le déluge!
 — Non, dis-je, supprimer l'enseignement primaire supérieur.
 
 Il ne réplique rien, attendant. Comme je réfléchis un peu, il se courrouce:
@@ -2516,7 +2676,7 @@ Ils rejouent. Les boules s'élancent un quart de seconde avant que j'entende le 
 Je comprends ma folie enfin. J'en ai appelé un *le Messie*. Pensais-je donc qu'ils étaient vers moi des envoyés de Dieu et des Anges? Oubliais-je qu'ils m'étaient simplement confiés par la grande imploration de l'animal, de la plante, de l'homme? — frémissements pâles au visage sans couleur de la vie.
 J'avais jeté en eux mes questions comme des sondes, et je n'avais jamais recueilli que des perles banales. Le même mot d'ordre émouvait leurs lèvres asservies. Leurs parents l'avaient prononcé, ou leurs maîtres, ou les bavards haïssables des livres. Quand je leur reprochais durement leur mensonge, ils se taisaient, ils écoutaient: et un jour vint où ce fut ma voix qu'ils me renvoyèrent répercutée.
 — Voilà le secret de la pédagogie, crus-je, mais les pédagogues ne veulent pas qu'on le dise: les enfants n'ont pas d'âme.
-Pourtant, certains hommes en ont une. Et ces mômes qui jouent devant moi, ce n'est plus mes phrases ni les phrases de leurs parents qu'ils répètent, il n'y a plus d'interposition entre l'immense vie autour d'eux et en eux leur faible vie: les étincelles qui bondissent de l'une à l'autre enfin sont libres!
+Pourtant, certains hommes en ont une. Et ces mômes qui jouent là devant moi, ce n'est plus mes phrases ni les phrases de leurs parents qu'ils répètent, il n'y a plus d'interposition entre l'immense vie autour d'eux et en eux leur faible vie: les étincelles qui bondissent de l'une à l'autre enfin sont libres!
 Tout à l'heure enveloppés d'imitation et de confiance, refaisant tout ce qu'ils voyaient faire, croyant tout ce qu'ils entendaient dire, les voici qui se dépouillent, qui discutent et qui innovent.
 Chères petites larves, hommes au cocon, — puissé-je ne pas vous blesser avant votre naissance!
 Mais leur leçon est si obscure! Jamais ils ne se plaignent: serait-il bon qu'ils mentent? ou bien faut-il que je disparaisse? L'énigme de leurs yeux frais et de leur sourire s'ouvre bien plus profonde.
@@ -2531,20 +2691,22 @@ Je ne l'ai trouvé du reste sur aucune liste ni sur aucun procès-verbal: j'ai p
 — Il est très mauvais, répété-je, et j'en suis bien content!
 Secousse. Les figures les plus endormies s'éclairent. Maurice lui-même retient sa langue et sa lèvre. Les deux Marcel m'épient avec une sournoiserie moqueuse. Aux yeux de Léon et d'Henri, rien n'est sensible encore qu'un peu de trouble. Je poursuis.
 — Qui expliquera pourquoi je suis content d'avoir reçu un mauvais devoir?
-— Il y en a un bon, celui d'Henri. (Le cher regardeur de nuages pâlit.) Je ne vous en lirai pas une ligne, et je ne vous en dirai pas un mot. Pourquoi?
+Silence. Je reprends. —
+Il y en a un bon, celui d'Henri. (Le cher regardeur de nuages pâlit.) Je ne vous en lirai pas une ligne, et je ne vous en dirai pas un mot. Pourquoi?
 
 Léon et Marcel le discuteur chuchotent ensemble:
 — Parce qu'y a dedans des choses trop personnelles.
 Et Marcel le pitre grogne en me fouettant de son regard vert:
-— C'est indiscret, des questions comme!
+— C'est indiscret, des questions comme! ça
 Tous sont d'accord. Je les observe quelques secondes. Henri blême, Léon rouge; les deux Marcel grimaçants; Léopold et Maurice attentifs... je sens tout à coup que je possède leur esprit, et qu'une belle minute est enfin venue.
 — Oui, dis-je avec une hypocrisie tranquille, cet examinateur est un indiscret. Savez-vous ce que nous allons faire? Notre conscience, notre cœur, notre effort pour nous perfectionner... de quoi se mêle-t-il, cet homme?
 — Nous refusons de traiter le sujet, s'écrie Henri.
 — Parfaitement, continué-je avec une sourde joie en écoutant le rire provoquant des autres. Notre personne est à nous: son développement, voilà notre plus beau secret. Nous refusons d'en parler. Seulement, il faut lui dire pourquoi, et d'une façon subtile, pour qu'il ne puisse pas se fâcher. Marcel, allez au tableau.
-— Oui msieu, mais, s'enquiert le discuteur en se levant, — est-ce qu'i faudrait répondre dans un examen?
-— Moi, assuré-je, je vous recevrais.
-— donc, souffle l'autre Marcel, on te demandera jamais!
-— Bah, concluent Henri et Léon en se relayant, servira toujours, — on le pensera si on le dit pas.
+— Oui msieu, mais, s'enquiert le discuteur en se levant, — est-ce qu'i faudrait répondre ça dans un examen?
+Cruelle question ! —
+Moi, assuré-je, je vous recevrais.
+Va — donc, souffle l'autre Marcel, on te demandera jamais! ça —
+Bah, concluent Henri et Léon en se relayant, servira toujours, — on le pensera si on le dit pas.
 Ce jaillissement libre des caractères m'enthousiasme;
 
 Je commence ainsi:
@@ -2556,20 +2718,22 @@ Je ne l'ai trouvé du reste sur aucune liste ni sur aucun procès-verbal: j'ai p
 — Il est très mauvais, répété-je, et j'en suis bien content!
 Secousse. Les figures les plus endormies s'éclairent. Maurice lui-même retient sa langue et sa lèvre. Les deux Marcel m'épient avec une sournoiserie moqueuse. Aux yeux de Léon et d'Henri, rien n'est sensible encore qu'un peu de trouble. Je poursuis.
 — Qui expliquera pourquoi je suis content d'avoir reçu un mauvais devoir?
-— Il y en a un bon, celui d'Henri. (Le cher regardeur de nuages pâlit.) Je ne vous en lirai pas une ligne, et je ne vous en dirai pas un mot. Pourquoi?
+Silence. Je reprends. —
+Il y en a un bon, celui d'Henri. (Le cher regardeur de nuages pâlit.) Je ne vous en lirai pas une ligne, et je ne vous en dirai pas un mot. Pourquoi?
 
 Léon et Marcel le discuteur chuchotent ensemble:
 — Parce qu'y a dedans des choses trop personnelles.
 Et Marcel le pitre grogne en me fouettant de son regard vert:
-— C'est indiscret, des questions comme!
+— C'est indiscret, des questions comme! ça
 Tous sont d'accord. Je les observe quelques secondes. Henri blême, Léon rouge; les deux Marcel grimaçants; Léopold et Maurice attentifs… je sens tout à coup que je possède leur esprit, et qu'une belle minute est enfin venue.
 — Oui, dis-je avec une hypocrisie tranquille, cet examinateur est un indiscret. Savez-vous ce que nous allons faire? Notre conscience, notre cœur, notre effort pour nous perfectionner… de quoi se mêle-t-il, cet homme?
 — Nous refusons de traiter le sujet, s'écrie Henri.
 — Parfaitement, continué-je avec une sourde joie en écoutant le rire provoquant des autres. Notre personne est à nous: son développement, voilà notre plus beau secret. Nous refusons d'en parler. Seulement, il faut lui dire pourquoi, et d'une façon subtile, pour qu'il ne puisse pas se fâcher. Marcel, allez au tableau.
-— Oui msieu, mais, s'enquiert le discuteur en se levant, — est-ce qu'i faudrait répondre dans un examen?
-— Moi, assuré-je, je vous recevrais.
-— donc, souffle l'autre Marcel, on te demandera jamais!
-— Bah, concluent Henri et Léon en se relayant, servira toujours; — on le pensera si on le dit pas.
+— Oui msieu, mais, s'enquiert le discuteur en se levant, — est-ce qu'i faudrait répondre ça dans un examen?
+Cruelle question ! —
+Moi, assuré-je, je vous recevrais.
+Va — donc, souffle l'autre Marcel, on te demandera jamais! ça —
+Bah, concluent Henri et Léon en se relayant, servira toujours; — on le pensera si on le dit pas.
 Ce jaillissement libre des caractères m'enthousiasme;
 
 l'homme en proie aux enfants
@@ -2583,6 +2747,9 @@ Nous fîmes le plan et le texte. Ce fut difficile, et l'allègre collaboration d
 — A personne, msieu? questionne Marcel, qui pense à son frère.
 Silence encore. D'un regard tournant, je recueille les lueurs diverses de tous les yeux. Confiance, sincérité, orgueil… Je réponds:
 — A deux ou trois hommes seulement que vous choisirez, et pour qui ce sera la plus grande preuve d'amour.
+Ils se taisent.
+
+Les Blessés
 
 Ces deux-ci vivront sans nom parmi les autres.
 
@@ -2604,7 +2771,7 @@ Il s'appliquait par à-coups, attentif, mais languide et l'air souffrant. Commen
 « Il y a encore une chose que je désire, la première de toutes, mais je ne veux pas la dire. »
 A treize ans, il apprenait donc la nécessité du secret, l'héroïque hypocrisie du stoïcisme. Il s'avançait jusqu'à ces profondeurs de la vie dont les écoles ne parlent pas, que les écoles veulent par une architecture ignoble de mensonges dissimuler. Mais trop faible encore, il ne goûtait pas la joie du nihiliste à son voyage; il allait tristement, avec des larmes cachées.
 Un matin de grammaire, pour dicter une analyse, je lui avais pris son livre. Un tout petit trèfle à quatre feuilles glissa d'une page, que je lui rendis avec des précautions un peu moqueuses. Il pencha dessus son fin visage pâle et dit en souriant des yeux:
-— Msieu, je vous le donne, vous portera bonheur!
+— Msieu, je vous le donne, ça vous portera bonheur!
 Je le regardai. Il tendait gentiment la brindille. Ses voisins riaient à mi-voix. Ses joues blanches rougissaient d'un pauvre sang. Comme Robert, il ressembla soudain à Jeanne.
 
 l'homme en proie aux enfants
@@ -2618,7 +2785,7 @@ Il repâlit, voulut interroger encore par respect humain, pour ne pas sembler co
 Éducation à l'Inquiétude
 
 Ces enfants m'ont dit ce qu'ils ont rêvé ou imaginé de faire; et ensuite ils ont fait ce que la vie a voulu. La vie: c'est leurs parents, les amis de leurs parents, les industriels et les commerçants du voisinage, le maire de la ville, le député de l'arrondissement. Niaiserie, de croire que c'était moi aussi!
-Trente-cinq de ces petits garçons, après un ou deux ans, ont quitté l'école, remplacés par d'autres, et se sont envolés vers différents pièges. Si j'étais un bon statisticien, je préciserais ce que tous sont devenus; mais je n'ai l'apprendre que pour quelques-uns rencontrés dans les rues, ou qui m'ont informé, ou dont j'ai connu depuis les camarades et les frères.
+Trente-cinq de ces petits garçons, après un ou deux ans, ont quitté l'école, remplacés par d'autres, et se sont envolés vers différents pièges. Si j'étais un bon statisticien, je préciserais ce que tous sont devenus; mais je n'ai pu l'apprendre que pour quelques-uns rencontrés dans les rues, ou qui m'ont informé, ou dont j'ai connu depuis les camarades et les frères.
 Plusieurs n'ont que changé de cage. Maxime, las de notre discipline, s'est réfugié dans la plus proche pension congréganiste. Paul, le paria, l'y a suivi: je ne sais s'il s'y maintiendra écrivain en dépit des railleries du monde. Jules, le futur notaire, l'aspirant à l'École Centrale; Henri, ce gaboriau du vingtième siècle; Édouard; François, qui se croyait anarchiste; ont émigré en des établissements mieux proportionnés à
 
 l'homme en proie aux enfants
@@ -2629,7 +2796,7 @@ Malgré tant de discours moraux, beaucoup des autres petites âmes n'ont pas ré
 Paperasserie universelle, romans-feuilletons lus à l'ombre dans les bureaux puant la poussière, dégoûtante torpeur: idéal sommeillant de la Démocratie — L'éveillera-t-il, par son marteau de chaudronnier, ce curieux Jacques, qui s'est mis en route pour cela avec une énergie emphatique? « La vie des bureaux, écrivait-il huit jours avant son départ, ce n'est pas une vie; c'est une manière de s'abrutir tout en étant pour ainsi dire nuisible à la société. Ce que je veux, c'est travailler manuellement, me rendre utile autant que possible par mes actes et par mes idées. »
 Et, le dernier matin, sa vieille casquette au poing, son profil âpre et jaune, aux cheveux drus, aux lèvres abaissées sous une toute jeune moustache verte, affirmant sa pensée, c'est lui qui, reniant son bon vieux fonctionnaire de père, acheva ma doctrine:
 — Msieu, j'ai pas été un très bon écolier, mais je vas tâcher d'être un bon ouvrier.
-— vaut mieux, dis-je.
+Ça — vaut mieux, dis-je.
 
 l'homme en proie aux enfants
 
@@ -2640,16 +2807,16 @@ Tous les autres enfin, trop pauvres pour demeurer trois ans à l'école, ou dés
 l'école: une seule, celle de Jacques, du fonctionnarisme au travail manuel; et huit, dont une bien précieuse, celle du second Henri, du travail manuel à l'explication professorale ou au parasitisme administratif.
 L'école primaire avait proposé aux plus intelligents de ces enfants cet idéal bien démocratique; l'école primaire supérieure les y a portés.
 On m'assure que des instituteurs et des commis sont indispensables, pour gérer la richesse et pour fonder en raison l'autorité. Sans doute: mais, parce que les bourgeois n'engendrent plus, faut-il aussi qu'ils se choisissent des défenseurs parmi les fils du peuple, cet éternel martyr, cet ennemi héréditaire de la richesse et de l'autorité?
-Ma petite pensée irritée n'a pas la force de combattre une si tranquille routine, ce si ancien, ce si lugubre mouvement des esclaves qui, ne sachant ce que sont les hommes libres, veulent d'abord devenir des tyrans. En avait-elle même le droit?
+Ma petite pensée irritée n'a pas eu la force de combattre une si tranquille routine, ce si ancien, ce si lugubre mouvement des esclaves qui, ne sachant ce que sont les hommes libres, veulent d'abord devenir des tyrans. En avait-elle même le droit?
 Le regardeur de nuages me l'a montré un jour: mon exemple démentait mes paroles. J'en étais un aussi, moi, descendant des pauvres, un de ces « arrivés » et de ces « parasites » que j'injuriais.
 Personne ne me l'avait dit à temps. Aucun maître fiévreux et triste n'avait jeté dans mon cerveau, dans mon cœur de quinze ans cette douleur qui les trouble, maintenant qu'ils ont vieilli, à comprendre et à plaindre ce suicide prodigieux des producteurs qui s'abolissent en enfantant.
 
-Je n'ai la cacher, cette inquiétude, et quelques-uns l'ont ressentie.
+Je n'ai pu la cacher, cette inquiétude, et quelques-uns l'ont ressentie.
 
 l'homme en proie aux enfants
 
 Jacques d'abord, le seul qui paraisse avoir appliqué mon vouloir sourd.
-En réalité, je ne lui en ai fourni que le vocabulaire: c'est de son instinct qu'il s'est surtout autorisé; et si quelqu'un a le déterminer, son professeur de travail manuel, notre collègue le plus maître de sa tâche, y a réussi bien plutôt que moi.
+En réalité, je ne lui en ai fourni que le vocabulaire: c'est de son instinct qu'il s'est surtout autorisé; et si quelqu'un a pu le déterminer, son professeur de travail manuel, notre collègue le plus maître de sa tâche, y a réussi bien plutôt que moi.
 Si ensuite Valentin, félicitant Jacques de son départ, lui écrit: « Tu as raison de vouloir prendre un métier; ton père aurait presque fait ton malheur en te plaçant à l'École supérieure, où tu serais devenu un bureaucrate, un parasite et un être nuisible à la société j'entends bien encore. Pure phrase, signes bien employés. N'ignorant pas que je pense ainsi, peine moins brutalement, et je regrette tout à coup ma force maladroite), Valentin épie un compliment que je lui refuse, mais qui lui eût suffi; il ne s'engage à rien.
 Lui et quelques autres ne font que parler: et leur parole, qui me répète seulement, qui ne m'apporte pas l'écho d'un milieu, est sans valeur. Mais en voici qui peinent à penser.
 Léopold, ce grand garçon prétentieux, longuement chapitré, lentement convaincu, avoue un jour en maudissant sa docilité: « J'aurais choisi le métier de cultivateur. Le travail des champs, m'objectèrent mes parents, est trop pénible maintenant; il faut chercher du travail exigeant moins de forces et plus rémunérateur. Mes parents m'ont refusé le but où j'aspirais, et m'ont ainsi lancé dans l'incertitude. »
@@ -2657,7 +2824,7 @@ Et le Marcel aux yeux bruns discute. Fils d'instituteur, futur instituteur, il n
 
 à moi, dit-il, un métier manuel me plairait beaucoup: je commence à trouver l'étude ennuyeuse, surtout l'étude forcée et réglée telle que nous la faisons. J'aimerais au contraire l'étude pratique, qui serait enseignée par la vie au contact des individus. Aussi c'est avec plaisir que je quitterais l'enseignement: si je continue à travailler, c'est surtout pour mes parents, qui seraient désenchantés si je leur annonçais brusquement ma résolution. »
 Il demeurera donc, mais souffrira; et Léopold, si on ne lui accorde pas le poste d'instituteur qu'il a demandé, conservera la nostalgie… — A quoi bon cette double inquiétude?
-Pour Marcel, il n'y avait pas de question. Fils d'instituteur, s'il devient instituteur, quoi de plus normal? La tranquille inertie de la caste joue. Mon syndicalisme, ici, eût sans remords agir comme un nationalisme conservateur. — Quant à Léopold, je l'aimerais certes mieux fermier, à la tête d'une association agricole, organisant une production rationnelle, que magister à onze cents francs, parmi cinquante gosses auxquels il ne saura faire faire que des dictées. De la batteuse au boulier, j'ignore s'il y a un aussi noir reniement que je le pensais autrefois; je persiste à juger qu'il y a déchéance.
+Pour Marcel, il n'y avait pas de question. Fils d'instituteur, s'il devient instituteur, quoi de plus normal? La tranquille inertie de la caste joue. Mon syndicalisme, ici, eût pu sans remords agir comme un nationalisme conservateur. — Quant à Léopold, je l'aimerais certes mieux fermier, à la tête d'une association agricole, organisant une production rationnelle, que magister à onze cents francs, parmi cinquante gosses auxquels il ne saura faire faire que des dictées. De la batteuse au boulier, j'ignore s'il y a un aussi noir reniement que je le pensais autrefois; je persiste à juger qu'il y a déchéance.
 Je le leur ai dit, ils l'ont cru. Ils réfléchiront, puis ils se soumettront à la vie. Mais ils souffriront.
 Je l'ai voulu. — C'était affirmer cette souffrance utile.
 — Me suis-je trompé?
@@ -2669,17 +2836,20 @@ travail de leurs mains, impossible l'activité industrielle. Je puis espérer qu
 Moi-même, c'est la même expérience qui m'a informé.
 J'ai lentement reconnu où l'on m'avait placé, et pourquoi. J'étais institué dans cette école, (le Directeur me l'eût dit s'il l'avait su), en Docteur de la Stabilité. Historien, géographe, il me fallait décrire le monde comme il est devenu et tel qu'il apparaît, sans laisser voir qu'il deviendra encore et qu'il ne sera plus. Cette vivante France, patriote, on m'invitait à la représenter comme éternelle, victorieuse aussi des agressions géologiques futures; républicain, comme achevée, incapable désormais de se dépasser en une plus stoïque déclaration des Droits de l'Homme. Moraliste, sous la dictée du Devoir et de la Solidarité, missionnaire d'un kantisme renouviériste et d'un socialisme édulcoré, les programmes m'imposaient (en toute liberté de conscience) de célébrer la Démocratie et de pavoiser, tournant sur elle-même aux feux de bengale d'un incessant Quatorze-Juillet intellectuel, l'absurde roue d'un Progrès immobile.
 Et grammairien enfin, regratteur de syllabes, la main à la manivelle d'un orgue de barbarie des idées, « professeur de littérature pour me donner tout mon nom, mon rôle exact était d'enseigner à utiliser les phrases toutes faites, les signes du style et de la réflexion, les formules commodes qui permettent de parler pour ne pas penser; (1) — toute la mimique de l'esprit.
-Distillateur de formules, tant que j'aurais j'aurais poursuivi en mes enfants la banalité, le beau style du roman-feuilleton et du journal, le mensonge. — Ardemment, avec une passion qui se fût répercutée à leurs yeux en flamme heureuse, j'aurais proposé à leur vie intérieure, par exemple, les modèles du père Tiennon, paysan, dont Guillaumin nous a raconté le laborieux effort ému en pleine ignorance; d'Eugène Carrière, peintre, tel que Séailles et Morice nous l'ont montré agissant au plus pur jour de sa vertu; et de Beethoven, grand comme l'humanité; — moi, immobilisateur juré des libertés, pitoyable éclusier de la vie morale! —
+Si j'avais refusé ?
+Distillateur de formules, tant que j'aurais pu j'aurais poursuivi en mes enfants la banalité, le beau style du roman-feuilleton et du journal, le mensonge. — Ardemment, avec une passion qui se fût répercutée à leurs yeux en flamme heureuse, j'aurais proposé à leur vie intérieure, par exemple, les modèles du père Tiennon, paysan, dont Guillaumin nous a raconté le laborieux effort ému en pleine ignorance; d'Eugène Carrière, peintre, tel que Séailles et Morice nous l'ont montré agissant au plus pur jour de sa vertu; et de Beethoven, grand comme l'humanité; — moi, immobilisateur juré des libertés, pitoyable éclusier de la vie morale! —
 
 (1) Proudhon dit: « Ce que les bourgeois veulent pour le peuple, c'est une première initiation aux éléments des connaissances humaines, l'Intelligence des Signes, une sorte de sacrement, de baptême intellectuel, consistant dans la communication de la parole, de l'écriture, des nombres, des figures; plus quelques formules de religion et de morale; — pour que les natures délicates puissent constater, en ces travailleurs voués à la peine, le reflet de l'âme, la dignité de la conscience; par respect pour elles-mêmes, pour n'avoir pas trop à rougir de l'humanité. » (De la capacité politique des classes ouvrières, page 286)
 Et M. Gréard, plus clairement encore: « L'enseignement primaire supérieur est un enseignement démocratique par excellence. Il élève le niveau de l'instruction et de la moralité de la petite classe moyenne; il appelle et il appellera de plus en plus l'élite de la population ouvrière. Ouvrant à tous l'accès des carrières où les études secondaires ne sont pas nécessaires, il donne toute satisfaction aux ambitions légitimes, sans surexciter les prétentions aveugles, aussi décevantes pour les individus que fatales pour la société. » (Éducation et Instruction, tome page 172)
 
 l'homme en proie aux enfants
 
-inébranlablement fidèle à la République, enfin, au patriotisme pacifique d'un temps déconcerté et bafouillant, au sommeil de la future Conscience Terrestre que j'eusse être, — si j'avais, m'aidant des Rosny, de Wells, de Daniel Halévy, déployé le tableau d'un univers pathétique, submergé par la corruption, disloqué par le stoïcisme, tel qu'il est, ébranlé par la révolte des pauvres et le tumulte des forces cosmiques vers une civilisation nouvelle ou un nouveau chaos
+inébranlablement fidèle à la République, enfin, au patriotisme pacifique d'un temps déconcerté et bafouillant, au sommeil de la future Conscience Terrestre que j'eusse dû être, — si j'avais, m'aidant des Rosny, de Wells, de Daniel Halévy, déployé le tableau d'un univers pathétique, submergé par la corruption, disloqué par le stoïcisme, tel qu'il est, ébranlé par la révolte des pauvres et le tumulte des forces cosmiques vers une civilisation nouvelle ou un nouveau chaos
 
 … J'aurais échoué sans doute; mais si j'avais essayé, j'eusse peut-être mal agi. Ils seraient nus, ces pauvres enfants. Sans formules, avec qui converseraient-ils? Révolutionnaires, oui, mais sans programme, quel groupe les accueillerait jamais? Ivres des spectacles du Devenir et ne croyant presque plus à l'Être, où trouveraient-ils le bonheur?
 Ah, qu'ils m'oublient! — Mais, si un seul se souvient?
+
+XXII
 
 L'Élan de la Vie
 
@@ -2714,12 +2884,12 @@ l'homme en proie aux enfants
 
 d'une impudique sincérité, Henri concluait à sa « trahison ». Apostat, parasite, jaune, il s'attribuait ces insultes dont j'avais brutalement frappé ses camarades inconscients. Jetées au visage d'une collectivité et d'une pensée, elles me semblaient proportionnées. Maintenant que je les voyais toutes, de tout leur poids, retomber sur celui qui les méritait le moins, qui promettait de devenir le meilleur, le plus utile instituteur de tous, leur énergie me parut déplacée et ridicule.
 Fallait-il consoler ce regardeur de nuages, même en me reniant? Ou bien, pour fortifier en lui ce scrupule, pour organiser cette féconde inquiétude, fallait-il le laisser souffrir?
-Hésitant, un matin pâle et bleu où bruissaient les tilleuls, je tirai Henri à part. Yeux brûlants d'une fièvre sérieuse, livides joues qui tremblaient, chères paroles qui se bousculaient entre les dents affaiblies et les lèvres tordues! Je l'observais à peine, je prononçais bas ces phrases où se juxtaposaient les nécessités, mais les devoirs; les devoirs, mais les nécessités; ces phrases logiques, ces phrases sèches que je n'aurais finir s'il avait pleuré. Il ne pleura pas: il me donna la promesse assourdie et rauque de réfléchir plus vaillamment.
+Hésitant, un matin pâle et bleu où bruissaient les tilleuls, je tirai Henri à part. Yeux brûlants d'une fièvre sérieuse, livides joues qui tremblaient, chères paroles qui se bousculaient entre les dents affaiblies et les lèvres tordues! Je l'observais à peine, je prononçais bas ces phrases où se juxtaposaient les nécessités, mais les devoirs; les devoirs, mais les nécessités; ces phrases logiques, ces phrases sèches que je n'aurais pu finir s'il avait pleuré. Il ne pleura pas: il me donna la promesse assourdie et rauque de réfléchir plus vaillamment.
 Je méditais de mon côté avec mélancolie. Cruel élan d'une colère indiscrète et maussade, mon exagération avait désolé ce rêveur confiant: et pourtant, devant ce visage indécis, déjà pâli par le reflet des livres, subitement je m'effrayais des stigmates qu'y creuserait une seule parole inconsidérée. Je sentais bien que je n'irais pas au bout de ma foi. Condamner cette ardente conscience au mécanisme de l'outil, et selon
 
 sa force soit aux vertiges de la fureur justicière, soit au progressif avilissement de la résignation; lui imposer d'un âpre précepte, moi qu'il avait fait reculer! l'héroïsme continu des militants ouvriers; — je ne l'oserais pas. Pourquoi donc, hélas, avoir suscité en lui cette angoisse inutile?
 Le hasard m'offrit sa collaboration. Henri tomba malade et dut quitter l'école un grand mois. Des amis charitables le tenaient au courant des quelques leçons et des lectures que je faisais alors: artifice que son inquiète imagination de convalescent complétait sans doute, et grâce auquel il ne nous oubliait pas.
-Vint l'examen: on le refusa à l'école normale. Il m'écrivit une lettre pleine de noblesse, pleine d'un chagrin humilié que pas un seul de ses camarades n'aurait la dignité d'avouer. Deux impératifs contradictoires le meurtrissaient: un devoir absolu, confirmé par cet échec, choisir un métier manuel; une nécessité absolue, que dicterait la faim, accepter une place dans une administration.
+Vint l'examen: on le refusa à l'école normale. Il m'écrivit une lettre pleine de noblesse, pleine d'un chagrin humilié que pas un seul de ses camarades n'aurait eu la dignité d'avouer. Deux impératifs contradictoires le meurtrissaient: un devoir absolu, confirmé par cet échec, choisir un métier manuel; une nécessité absolue, que dicterait la faim, accepter une place dans une administration.
 Comme il souffrait bien! « Je voudrais pourtant être utile et ne coûter rien à personne! s'écriait-il. (Qu'il me pardonne de le répéter.) Pourquoi ne m'ont-ils pas recalé moi seul? Puisque je suis destiné à souffrir, j'aurais bien souffert seul. Pour vivre, faut-il toujours prendre la place d'un autre? Papa ne veut pas que je sois ouvrier: je suis trop âgé pour commencer un apprentissage, et par suite je serais un mauvais ouvrier. Quelle existence! Je voudrais que l'on soit tous heureux, mais tout se continue: ce sont toujours les mêmes jours… »
 Non plus l'intelligence des signes, cette fois, mais
 
@@ -2740,11 +2910,13 @@ veuille! pour toujours, de doute, de clairvoyance; il s'y prépare, fils d'artis
 
 Je l'entends, moi indigne, la voix inouïe qui m'appelle. Je ne l'ai pas écoutée autrefois, elle était moins haute. Aujourd'hui, qui donc m'interdirait de la ménager pour qu'elle propose son énergie à ces enfants incertains? Qu'elle les guide à la douleur et à l'angoisse, ce sera à plus de vie aussi. Il y a ou il y aura, — que ma faiblesse s'y affermisse! — une nouvelle vertu dans la République, pour y répandre une inquiétude, pour y susciter une grandeur jusqu'ici inconnues; un patriotisme de la classe pour compliquer le patriotisme de la nation; et enfin, tourmenteur, grandisseur d'hommes, un stoïcisme ouvrier.
 
+XXIII
+
 Le visage et la parole
 
 Ainsi le Messie, René, Robert, ainsi Charles, ainsi Vincent avaient menti. Qu'est-ce que mentir? Ils parlaient, ils feignaient de penser avec les paroles, avec les pensées qu'on leur avait enseignées, et qui ne correspondaient à rien de leur expérience ni de leur sourire.
 Voici soixante enfants, dont il n'est pas deux qui aient le même visage, ni deux, dès qu'ils pensent, la même pensée. Cependant, pour communiquer avec moi et les uns avec les autres, ils ne possèdent que les mêmes paroles. Je conclus que leurs paroles mentiront à leur visage et à leur pensée.
-(Pour aujourd'hui, je n'irai pas plus loin. J'aurais dire: Voici quarante millions d'hommes. J'aurais dire: Voici quinze cent millions d'hommes. Je suis trop ignorant pour oser désespérer. J'admettrai que ce mensonge résulte d'une maladresse ou d'une mauvaise intention, non de la plus dure des lois de la vie. Je consentirai à croire qu'au bout d'un effort plus fin, qu'avec
+(Pour aujourd'hui, je n'irai pas plus loin. J'aurais pu dire: Voici quarante millions d'hommes. J'aurais pu dire: Voici quinze cent millions d'hommes. Je suis trop ignorant pour oser désespérer. J'admettrai que ce mensonge résulte d'une maladresse ou d'une mauvaise intention, non de la plus dure des lois de la vie. Je consentirai à croire qu'au bout d'un effort plus fin, qu'avec
 
 un courage plus fier, la sincérité, du moins une sincérité plus profonde, serait possible).
 Marcel et Léopold, qui tâchaient tant à ne pas mentir, se sont trompés. Pourquoi en suis-je certain? C'est qu'ils n'ont pas voulu assez souffrir. — Henri seul a dit la vérité.
@@ -2759,6 +2931,8 @@ Cent, deux cents jours, la nuit avait duré. Ma voix obscure, la voix incompréh
 Une grande renonciation enfin, une grande acceptation; le long soupir de l'enfant mort; puis le silence.
 Voici un homme.
 
+XXIV
+
 Complaisante au delà même du supposable, cette Administration supérieure dont je ne dirai jamais de mal m'offrit un jour un poste mieux rétribué que le mien et, insinuait-elle, plus digne de moi, en Franche-Comté. Je crus tout un matin que j'accepterais. Quatre heures durant, tandis que je parlais, un vertige tumultueux m'empêcha de penser à ma parole.
 C'était un samedi du troisième novembre. Comme deux ans auparavant, l'automne rudoyait les arbres. Droits dans les flaques dorées de leurs feuilles, les érables semblaient des guerriers versant un sang héroïque. Un vent s'élançait, puis s'arrêtait, propageant dans les tilleuls un chuchotement de source tarissante. La lumière grise chancelait dans les vitres, donnant aux enfants des traits plus forts et plus durs.
 J'allais les quitter. Je les épiais avec une attention exaspérée, voulant que jamais leurs physionomies n'échappassent à mon souvenir. Longs coups d'œil dévorants, nerveuse angoisse de ne rien oublier! Je m'efforçais de détacher l'une après l'autre chacune des caractéristiques de leurs visages pour les fixer sur les médaillons immobiles qu'emporterait au loin ma mémoire.
@@ -2766,7 +2940,7 @@ J'allais les quitter. Je les épiais avec une attention exaspérée, voulant que
 l'homme en proie aux enfants
 
 Chers enfants! Je me rappelais cette obscure minute où ils m'étaient apparus, et ce flux désireux qui m'avait soulevé tout entier vers leur amour. J'étais si seul: avidement, j'avais adopté leurs cinquante, leurs soixante vies pour enrichir et compliquer ma misérable vie; et maintenant que leur substance s'était épuisée en moi, je les abandonnais.
-D'un regard ferme, je les mesurais tous. Leur passé rejoignait leur présent en moi. Témoin et, pour une faible part, agent de leur développement, j'évaluais sans trouble son énergie, et je suivais son chemin sans surprise. Ils étaient encore, ces oiseaux illusoires du début, si purs, aux yeux si viergement entr'ouverts sur le monde, qui s'étaient transformés si vite en hideuses marionnettes avec des têtes de morts. Ils m'observaient encore, leurs prunelles tranquilles appuyées sur moi et me reflétant avec indifférence; ils m'écoutaient encore, qui leur exposais des idées à moi-même inconnues; ils écrivaient encore sous ma dictée capricieuse, ou, dans la répercussion tintante de mes questions, ils répondaient encore… Un calme singulier suspendait ma vie, le calme des adieux trop longs, quand tout l'exprimable de l'émotion s'est exprimé, et que les cœurs qui savent parler, se parlent. La hâtive docilité des plumes, piquant ma pensée à peine dite et l'écartelant sur les cahiers, je l'avais exécrée autrefois, je m'y résignais; tout me paraissait couler selon le flux d'une régularité heureuse.
+D'un regard ferme, je les mesurais tous. Leur passé rejoignait leur présent en moi. Témoin et, pour une faible part, agent de leur développement, j'évaluais sans trouble son énergie, et je suivais son chemin sans surprise. Ils étaient là encore, ces oiseaux illusoires du début, si purs, aux yeux si viergement entr'ouverts sur le monde, qui s'étaient transformés si vite en hideuses marionnettes avec des têtes de morts. Ils m'observaient encore, leurs prunelles tranquilles appuyées sur moi et me reflétant avec indifférence; ils m'écoutaient encore, qui leur exposais des idées à moi-même inconnues; ils écrivaient encore sous ma dictée capricieuse, ou, dans la répercussion tintante de mes questions, ils répondaient encore… Un calme singulier suspendait ma vie, le calme des adieux trop longs, quand tout l'exprimable de l'émotion s'est exprimé, et que les cœurs qui savent parler, se parlent. La hâtive docilité des plumes, piquant ma pensée à peine dite et l'écartelant sur les cahiers, je l'avais exécrée autrefois, je m'y résignais; tout me paraissait couler selon le flux d'une régularité heureuse.
 Même les révoltes prochaines, je les attendais, les prévoyant et les bénissant. Henri, Marcel haussaient leurs visages troubles, ébranlés encore par l'élan d'une résolution courageuse. Marceau, Théodore, le second
 
 Maurice cachaient leurs yeux où chacune de mes phrases creusait une onde. Je voyais, je croyais voir, sous les voiles de l'automne, des vêtements et de la chair, le fond des cœurs, où battaient les actions futures.
@@ -2791,7 +2965,7 @@ Théodore: — Moi, les droits de la femme.
 Dans l'étonnement songeur qui suivit, Paul crut devoir plaisanter avec finesse:
 — Ah ben alors, c'est vous qu'on paye, pourtant!
 Les autres le firent taire. Obscurément, ils sentaient que je n'exagérais pas: mais ni eux ni moi pourtant ne devinions jusqu'à quelle profondeur j'avais raison.
-Maintenant, je le sais, et ils me comprendront si je parle. Ils baisseront les yeux, ils ne diront rien; ils écouteront quelques phrases, resserrant leur gorge, descendre jusqu'à leur cœur et remuer la mémoire et la prescience.
+Maintenant, je le sais, et ils me comprendront si je parle. Ils baisseront les yeux, ils ne diront rien; ils écouteront quelques phrases, resserrant leur gorge, descendre jusqu'à leur cœur et là remuer la mémoire et la prescience.
 Leurs visages ne se sépareront plus de ma jeunesse. J'avais vécu deux ans dans le désert affreux de mon intelligence, perdu comme un atome au frénétique chaos de ces villes où jamais on ne rencontre deux fois la même figure. Et brusquement, soixante enfants s'étaient penchés sur moi, face à face, âme à âme, (lorsqu'ils eurent des âmes pour donner à mon cœur assombri l'illusion d'une innombrable vie… O divine matière humaine! Palpitantes joues; sourires qui s'ouvrent et se ferment, rougissent, noircissent, scintillent; pâleurs, roseurs, étendues par la pensée sur les fronts comme l'ombre d'un nuage par le soleil sur les prairies; pointants, tendons vibrants de la moquerie ou de la colère; délicieuses larmes! Crasseuses mains engourdies, qui traçaient sur les chiffons blancs des
 
 signes aussi anciens que la civilisation; lèvres, langues, gorges maladroites à refaire l'articulation de quelques mots nés avec l'homme; cerveaux où bouillonnaient des pensées plus vieilles que le chaos, plus futures que la fin du monde; ô chères, irremplaçables minutes de l'Éternité
@@ -2809,7 +2983,7 @@ l'autre pour l'usage. « Respectez vos parents intimait le premier; « s'ils son
 … Amour, disais-je; Justice, disais-je encore. Le petit pioupiou rose de Domela Nieuwenhuis émouvait mes songes, et je ne souhaitais que de le rendre libre ou de l'égayer. Robert s'amusa sans charité, René niaisa, Charles trahit. M'appliquant davantage, je rencontrai ces deux Marcel, dont l'un me méprisa, dont l'autre m'enseigna la force affreuse des larmes. Dur alors et pédagogiquant « avec le marteau j'exerçai de volontaires iniquités: — Enfants que je regarde, dont les yeux attentifs enfin m'éclairent, ce n'est pas de moi ni du monde que doivent vous venir l'amour et la justice, c'est de vous-mêmes. Je suis ici pour découvrir à votre
 
 présent la plénitude du passé, et ce vaste avenir vide où vous agirez: aguerris et rompus par moi au spectacle magnifique de l'action, vous choisirez: vous vous jugerez, si vous le pouvez; vous m'aimerez, si vous le voulez.
-Est-ce des phrases vaines? Partout au bout du fiévreux chemin, j'ai rencontré les larmes en même temps que les vies.
+Est-ce là des phrases vaines? Partout au bout du fiévreux chemin, j'ai rencontré les larmes en même temps que les vies.
 J'arrivais dans une maturité dogmatique et déclamatoire. Mes enfants s'en moquèrent: et d'abord, content de mon stoïcisme, je me soumis à leur raillerie comme à une souffrance féconde. Mais elle grandit en moi bientôt, pareille à un rongement de rêve: me trouvant mystérieusement complice, elle affaiblissait cette autorité à laquelle je ne croyais pas, elle minait avec douceur ce sérieux grossier dont j'avais honte.
 Je me refis avec humilité enfant parmi les enfants. Et c'était, pensais-je, pour mieux les aimer. Dès qu'ils furent en moi cependant, énergiques petites bêtes, consciences tremblantes, tranquilles hypocrisies, je sus qu'il me fallait les traiter comme je me suis traité à leur âge. Est-ce sans colère, est-ce sans mépris de moi-même que j'ai consenti, pour grandir, au doute, à l'erreur et au péché? Eux aussi, je les ai conduits dans les pas de mon vertige.
 Souffrir, faire souffrir: tel était le rythme. Éducation nouvelle d'un esprit qui ne voulait qu'évidence, d'un cœur qui ne voulait qu'amour: éducation révolutionnaire et déchirante!
@@ -2818,7 +2992,7 @@ C'est eux qui me l'ont imposée. De la discipline au jeu, des phrases à la sens
 l'homme en proie aux enfants
 
 côte fut rude. Mais de la douleur acceptée à la douleur imposée, ô Regardeur de Nuages, ô Critique des Morales; mais de l'intelligence à la sensibilité, Marcel, de la conscience à l'inconscience, quel élan ivre!
-Ils sont tous, ces enfants que j'aime comme je m'aime: sans pitié; le soleil de Novembre agite sa palme pâle sur leurs visages.
+Ils sont là tous, ces enfants que j'aime comme je m'aime: sans pitié; le soleil de Novembre agite sa palme pâle sur leurs visages.
 Ce moment que je craignais, où j'aspirais jadis, est-il venu? Ils me possèdent, je les possède. Je leur ai donné ma jeunesse: les livres lus, les pensées bondissantes, le Danube et le Rhin dans le printemps et dans l'automne, la parole indulgente ou tragique de mes maîtres, et le rire de Jeanne… Et mon enfance mystérieuse encore, que je supposais perdue, ce petit garçon timide et blême qui regardait le jour doré rétrograder sur des pavés mélancoliques, ce petit garçon sans péchés s'est éveillé dans ma mémoire où je le croyais mort, et il s'est avancé vers leurs auréoles…
 O chers Ressuscitateurs, vous l'avez accueilli. Ensemble, Messies sans Messages, vous abattiez les samares tournoyantes de l'érable. Rappelez-vous ce soir où nous souffrions tous de l'envie de pleurer pour n'avoir pas dans la guerre sainte accompagné les soldats de l'an II, et parce que nous n'avions pas « gardé nos sabots pour faire dans les villes des entrées triomphales — Mais ne m'avez-vous pas donné plus encore, plus précieux, plus incertain: votre prochaine jeunesse! Mes huit ans, disparus, vos vingt ans, qui sont à vivre, se rejoignent en moi et s'embrassent. Vous avez mes témoignages, j'ai reçu vos engagements: ainsi je suis votre mémoire.
 Il faut que je le leur dise. Comment m'y prendre?
@@ -2839,11 +3013,11 @@ O fou que j'étais, moi qui voulais encore remercier avec des paroles; moi qui t
 Ce ne sont plus des oiseaux, ce ne sont plus des pantins, ce ne sont plus des morts.
 
 … Dans les yeux, le secret; sur les lèvres, le silence… Ce sont des sources.
-De leurs yeux, de leurs lèvres, descend un torrent où leurs ancêtres passent, où passe et s'écoule cet univers qui les a produits et qu'ils vont reproduire, où moi tout entier je passe aussi, plus fragile qu'un reflet de nuage dans une écume. Absurde, absurde vanité qui ridiculise en moi mes vieilles angoisses. Avec la ferveur aveugle de ma logique, pour soumettre à mes digues ces libertés et ces fatalités inépuisables, j'ai deux ans durant tâché de « faire des âmes comme si jamais il n'y avait d'âmes avant les écoles!
+De leurs yeux, de leurs lèvres, descend un torrent où leurs ancêtres passent, où passe et s'écoule cet univers qui les a produits et qu'ils vont reproduire, où moi tout entier je passe aussi, plus fragile qu'un reflet de nuage dans une écume. Absurde, absurde vanité qui ridiculise en moi mes vieilles angoisses. Avec la ferveur aveugle de ma logique, pour soumettre à mes digues ces libertés et ces fatalités inépuisables, j'ai deux ans durant tâché de « faire des âmes comme si jamais il n'y avait eu d'âmes avant les écoles!
 Ainsi deux ans, pareil au serviteur imbécile de Faust,
 
 j'ai bourré de phrases et même d'idées les cornues où j'espérais voir se former la hideur repliée et fœtale d'Homunculus. Heureusement, le soleil de l'Ile-de-France ne s'est pas laissé discipliner, ni le corps ni la pensée des morts, ni le sourire charmant des sœurs et des amies: — acceptée, desséchée, absorbée, mon influence vit maintenant en ces enfants comme un seul jour de printemps dans un arbre de mille ans.
-Le voilà, cet avenir innombrable, serré entre ces lèvres muettes et clos sous ces paupières: il est qui ne parle pas, mille fois plus riche que les paroles; qui ne se découvre pas, plus complexe mille fois que toute image.
+Le voilà, cet avenir innombrable, serré entre ces lèvres muettes et clos sous ces paupières: il est là qui ne parle pas, mille fois plus riche que les paroles; qui ne se découvre pas, plus complexe mille fois que toute image.
 Droites, pures, un sourire léger d'arc-en-ciel mêlé à leur chevelure, les sources s'élèvent. Comme un bosquet de bouleaux en mai, la classe scintille de ces bruissantes lumières humaines…
 Je me tairai aussi, frères bien-aimés. J'ai compris. Pardonnez-moi mes brutalités et mon impudeur. Allez: vous êtes libres. Marcel, vous l'êtes; Henri, devenez-le: soyez ingrats pour mieux m'aimer. Oubliez-moi.
 Et toi aussi, Jeanne…
@@ -2893,6 +3067,8 @@ XV. — Impudeur de l'Intelligence............
 
 Nous avons donné le bon à tirer après corrections pour quatorze cents exemplaires de ce troisième cahier et pour vingt exemplaires sur whatman le mardi 2 novembre 1909.
 
+Le gérant : CHARLES PÉGUY
+
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 
 JULIEN CRÉMIEU, imprimeur, 13 et 15, rue Pierre-Dupont, Suresnes. — 4139
@@ -2904,7 +3080,9 @@ Sous le nom d'éditions antérieures, ou, plus complètement, d'éditions des ca
 Dans les neuf volumes et brochure de nos cahiers antérieurs, nos cahiers ont publié:
 
 MARCEL ET PIERRE BAUDOUIN. — Jeanne d'Arc. — Domremy; les batailles; Rouen............ 10 »
-PIERRE BAUDOUIN. — Marcel, — premier dialogue de la cité harmonieuse......................... 2 »
+PIERRE BAUDOUIN. — Marcel, — premier dialogue de la cité harmonieuse......................... 2
+JÉRÔME ET JEAN THARAUD. — le Coltineur débile..
+JÉRÔME ET JEAN THARAUD. — la Lumière.......... »
 ROMAIN ROLLAND. — Aërt, — trois actes........ ÉPUISÉ
 ROMAIN ROLLAND. — le Triomphe de la Raison, — trois actes................................. ÉPUISÉ
 ROMAIN ROLLAND. — les Loups, — trois actes... ÉPUISÉ

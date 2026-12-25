@@ -6,7 +6,7 @@ title: Le monde sans Dieu
 author: mangasarian
 isAvertissement: false
 ocrSource: Archive.org vision OCR 2026-05-24 (see PROGRESS.md)
-wordCount: 36777
+wordCount: 36896
 ---
 ## AVERTISSEMENT
 
@@ -206,12 +206,16 @@ CHARLES PÉGUY
 
 *Nous baptisons le vingtième siècle au nom de la Paix, de la Liberté et du Progrès. Nous le nommons — Le Siècle du Peuple. Nous demandons à ce siècle nouveau une Religion sans surnaturel; une Politique sans guerre; une Science et un Art sans grossièreté; et de la Richesse sans misère ni injustice
 
+épigraphes ;
+
 Notre pensée grandissante nous est une révélation grandissante.
 
-Croyez-le, mes bons amis, aimer la vérité pour l'amour de la vérité est la partie principale de la perfection humaine dans ce monde. De découlent toutes les autres vertus.
+Croyez-le, mes bons amis, aimer la vérité pour l'amour de la vérité est la partie principale de la perfection humaine dans ce monde. De là découlent toutes les autres vertus.
 
-L'auteur de ce livre, M. M. Mangasarian, Arménien d'origine, a l'honneur d'être le conférencier de la Société de Religion indépendante de Chicago, et chaque semaine, sa parole charme, paraît-il, une assemblée de deux mille personnes qui, pour leur qualité, constituent la plus nombreuse chambrée de fidèles qui soit connue dans aucun pays. Nous en avons de plus nombreuses en Angleterre, mais ce sont des enfants du Dogme qui s'y entassent. Les auditeurs de M. Mangasarian sont des fils de la Raison, qui cherchent l'Esprit et la Morale. C'est une race bien plus rare. La *Open Court publishing company,* (1) de cette cité vivante et tumultueuse qu'est Chicago, a publié plusieurs éditions de ce livre, pour la commodité des lecteurs américains. La *Rationalist Press Association* (2) a raison, je crois, de décider qu'elle donnerait aux lecteurs de Grande-Bretagne une pareille facilité pour posséder ce catéchisme original et nouveau.
+L'auteur de ce livre, M. M. Mangasarian, Arménien d'origine, a l'honneur d'être le conférencier de la Société de Religion indépendante de Chicago, et chaque semaine, sa parole charme, paraît-il, une assemblée de deux mille personnes qui, pour leur qualité, constituent la plus nombreuse chambrée de fidèles qui soit connue dans aucun pays. Nous en avons de plus nombreuses en Angleterre, mais ce sont des enfants du Dogme qui s'y entassent. Les auditeurs de M. Mangasarian sont des fils de la Raison, qui cherchent l'Esprit et la Morale. C'est une race bien plus rare. La *Open Court publishing company,* (1) de cette cité vivante et tumultueuse qu'est Chicago, a publié plusieurs éditions de ce livre, pour la commodité des lecteurs américains. La *Rationalist Press Association* (2) a eu raison, je crois, de décider qu'elle donnerait aux lecteurs de Grande-Bretagne une pareille facilité pour posséder ce catéchisme original et nouveau.
 La forme la plus difficile de composition littéraire,
+
+Société américaine d'édition.
 
 (2) L'association d'édition rationaliste (de Londres). La préface de M. George Jacob Holyoake a été écrite pour l'édition de new catechism* publiée par cette société.
 
@@ -220,7 +224,7 @@ L'auteur doit être expert à plonger dans l'océan profond des polémiques pour
 L'Esprit de Recherche, dont la curiosité a pour objet salutaire la vérification de la vérité, est l'instrument de savoir le plus efficace dont dispose l'humanité. Une question bien posée est comme le pic du mineur, — qui libère l'or du quartz qui l'environne. Des systèmes entiers d'erreur tombent parfois à terre sous l'effort de questions auxquelles il n'est pas de réponse.
 Toute erreur renferme une contradiction intérieure;
 
-celle-ci peut être révélée par une interrogation libératrice où une artillerie de contre-affirmations n'ouvrirait pas de brèche.
+celle-ci peut être révélée par une interrogation libératrice là où une artillerie de contre-affirmations n'ouvrirait pas de brèche.
 On peut éluder des arguments, tandis qu'une question loyale et pertinente ne crée pas d'animosité et exige une réponse, ou bien le silence est un aveu d'erreur ou d'ignorance.
 L'auteur du catéchisme a montré beaucoup de jugement dans le choix des questions. Les réponses sont simples et sans prétention; elles arrivent avec promptitude et décision, apportant souvent une documentation inédite qui a l'attrait de la surprise. Ces réponses ne se traînent pas comme un attelage surchargé, mais elles volent comme un message de télégraphie sans fil, rompant les entraves, franchissant les obstacles, par dessus l'océan de la pensée nouvelle. Comme il convient à la célérité de notre époque, ces réponses sont exprimées brièvement. La prodigalité des mots appauvrit celui qui les distribue et déprave le goût de ceux qui les acceptent.
 M. Mangasarian, comme Phocion, conquiert avec peu de soldats et convainc avec peu de paroles. Il n'est pas de meilleure définition, dit Landor, d'un capitaine ou d'un maître vraiment grands.
@@ -233,6 +237,10 @@ Les vieux catéchismes qui furent imposés à notre jeunesse — quand notre int
 Ils se rouillent à l'abandon. Les temps où ils furent conçus et composés sont morts — bien morts!
 Il faut un catéchisme nouveau pour exprimer ce que pensent les hommes, femmes et enfants qui vivent dans les temps nouveaux.
 Ce livre est un modeste effort dans cette direction.
+
+table ;
+
+CHAPITRE PREMIER
 
 Raison et Révélation
 
@@ -271,6 +279,8 @@ Raison et Révélation
 10. *Demande.* — La « Révélation » ou « parole de Dieu » ne nous enseigne-t-elle pas bien des choses que nous ne pourrions pas savoir sans elle?
 *Réponse.* — Comme on connaît plusieurs « révélations il faut d'abord décider de laquelle nous nous occupons.
 
+Demande. — Nommez-en quelques-unes.
+
 *Réponse.* — Celles de Zoroastre; de Brahma; de Buddha; des juifs; des chrétiens; des mahométans; des mormons...
 
 12. *Demande.* — Toutes ces « révélations » se réclament-elles d'une origine divine?
@@ -290,6 +300,8 @@ Raison et Révélation
 
 17. *Demande.* — Que veut dire « convertir (3)
 *Réponse.* — Amener les autres personnes à penser et à croire précisément comme nous.
+
+Buddha.
 
 (2) Évangile de saint Jean. Il est possible que ni Jésus ni Buddha n'aient jamais exprimé ces sentiments étroits.
 (3) « Cette vraie foi catholique hors laquelle nul ne peut être sauvé. » — *Credo* du pape Pie IV. — « Je déteste toute... secte opposée à la sainte Église catholique, apostolique et romaine. » — Paroles en usage pour la réception des protestants dans l'Église catholique. *Catholic Belief,* page 254. — Le même esprit prévaut dans les principales Églises protestantes; — voir le chapitre sur la Prière et le Salut.
@@ -354,6 +366,8 @@ j'obéis intelligemment et avec l'approbation de ma raison, alors c'est à ma ra
 36. *Demande.* — Que devons-nous faire dans ces circonstances?
 *Réponse.* — Suivre la meilleure lumière que nous possédions.
 
+Demande. — Laquelle ?
+
 *Réponse.* — Notre raison.
 
 38. *Demande.* — Mais notre raison peut-elle nous induire en erreur?
@@ -372,7 +386,7 @@ j'obéis intelligemment et avec l'approbation de ma raison, alors c'est à ma ra
 
 *le monde sans Dieu*
 
-des plus nobles esprits du monde n'ont jamais rien d'aucune Révélation. (1)
+des plus nobles esprits du monde n'ont jamais rien su d'aucune Révélation. (1)
 
 42. *Demande.* — Y eut-il toujours une Révélation dans le monde?
 *Réponse.* — Non. On croit que la première fut donnée il y a quelque cinq mille ans.
@@ -422,6 +436,8 @@ des plus nobles esprits du monde n'ont jamais rien d'aucune Révélation. (1)
 
 (1) Pour une définition de la loi, voir au dernier chapitre.
 
+CHAPITRE
+
 1. *Demande.* — Des révélations que vous avez citées, laquelle a exercé la plus grande influence dans le monde?
 *Réponse.* — Sans aucun doute, la révélation chrétienne.
 
@@ -448,6 +464,7 @@ des plus nobles esprits du monde n'ont jamais rien d'aucune Révélation. (1)
 *Réponse.* — De l'origine et des progrès du peuple juif, de ses lois et coutumes, de ses guerres et persécutions.
 
 9. *Demande.* — Ce récit diffère-t-il en rien de l'histoire d'aucun autre peuple primitif?
+Réponse. — Matériellement, non.
 
 10. *Demande.* — Y trouvons-nous une seule vérité intellectuelle ou morale de première main?
 *Réponse.* — Non. La Vérité ou le Savoir se conquièrent. Ils ne sont fournis par aucune Révélation.
@@ -618,6 +635,8 @@ d'Écritures saintes nous comprenons tous les livres canoniques du Vieux et du N
 22. *Demande.* — Les variations sont-elles importantes?
 *Réponse.* — Quelques-unes sont très importantes.
 
+Demande. — Lesquelles ?
+
 *Réponse.* — Le verset septième du chapitre premier de Jean: « Car ils sont trois qui portent témoignage dans le ciel, — le Père, le Fils et le Saint-Esprit et ces trois sont un seul. » Ce verset, qui a été cité à l'appui de la doctrine de la Trinité, n'apparaît pas dans la nouvelle version.
 
 (1) Une version anglaise en a été faite en 1609.
@@ -637,7 +656,7 @@ d'Écritures saintes nous comprenons tous les livres canoniques du Vieux et du N
 *Réponse.* — Que les traducteurs disposaient de plusieurs manuscrits parmi lesquels ils pouvaient choisir « la parole de Dieu ». (2)
 
 (1) Onze versets à omettre en tout.
-(2) La commission américaine n'ayant faire accepter ses observations par la commission anglaise, elle les publia en appendice à l'édition revisée... Parlant de l'auteur d'un des livres saints, Justin le martyr fait remarquer négligemment « un homme d'entre nous, nommé Jean, l'écrivit ». Et l'introduction de Luc à son évangile contient ces mots significatifs: « Pour autant que *plusieurs* ont entrepris d'avancer, etc..., il m'a semblé bon d'écrire aussi... » — Luc, chapitre versets 1-3. — Est-ce le langage infaillible de l'inspiration?
+(2) La commission américaine n'ayant pu faire accepter ses observations par la commission anglaise, elle les publia en appendice à l'édition revisée... Parlant de l'auteur d'un des livres saints, Justin le martyr fait remarquer négligemment « un homme d'entre nous, nommé Jean, l'écrivit ». Et l'introduction de Luc à son évangile contient ces mots significatifs: « Pour autant que *plusieurs* ont entrepris d'avancer, etc..., il m'a semblé bon d'écrire aussi... » — Luc, chapitre versets 1-3. — Est-ce là le langage infaillible de l'inspiration?
 
 28. *Demande.* — Ces traductions sont-elles les seules qui ont été faites?
 *Réponse.* — Non. Bien des savants ont fait des traductions indépendantes, croyant que les versions autorisées étaient inexactes.
@@ -683,7 +702,7 @@ d'Écritures saintes nous comprenons tous les livres canoniques du Vieux et du N
 41. *Demande.* — Ou sur la divinité de Jésus?
 *Réponse.* — Non; et cependant ils prétendent avoir une Révélation infaillible sur toutes ces matières disputées.
 
-42. *Demande.* — S'il n'y avait aucune Révélation infaillible sur ces questions, eût-il existé plus de divergences entre les Églises à leur sujet?
+42. *Demande.* — S'il n'y avait eu aucune Révélation infaillible sur ces questions, eût-il existé plus de divergences entre les Églises à leur sujet?
 *Réponse.* — Ce n'est pas probable.
 
 43. *Demande.* — Quel secours pourrait concilier les sectes en désaccord?
@@ -716,6 +735,8 @@ d'Écritures saintes nous comprenons tous les livres canoniques du Vieux et du N
 
 (1) « Il existe des personnes vulgaires et il faut qu'elles aient leur religion. » (James Martineau) — Mais ne laissons pas oublier qu'il existe aussi des hommes et des femmes cultivés, savants et raffinés, qui ont un droit égal à avoir une religion pour eux. — Voir les *James Martineau's Speeches*, etc., page
 (2) Quand l'Église était toute puissante, personne n'avait la permission de rejeter une partie quelconque de la Bible. Pour sanctionner les persécutions contre les savants et les philosophes, on citait les versets 18 et 19 du dernier chapitre de l'Apocalypse, qui menacent d'horribles fléaux tous ceux qui ajouteront ou retrancheront quelque chose à la Parole écrite. L'auteur d'un livre hérétique devait signer la rétractation suivante pour échapper au bûcher: « L'auteur a fait une soumission louable et réprouvé son livre. » *(Auctor laudabiliter se subjecit et opus reprobavit.)*
+
+CHAPITRE
 
 1. *Demande.* — Dites-moi quelque chose des idées courantes au sujet de Dieu.
 *Réponse.* — La plupart des gens considèrent Dieu comme la Personne qui a créé le ciel et la terre et tout ce qu'ils contiennent.
@@ -837,9 +858,9 @@ d'Écritures saintes nous comprenons tous les livres canoniques du Vieux et du N
 *Réponse.* — S'il pouvait exister sans cause, alors l'argument qu'il n'y a pas d'être sans cause devient sans valeur.
 
 37. *Demande.* — Et encore?
-*Réponse.* — Si Dieu a exister depuis le commencement sans cause, l'univers a exister de même.
+*Réponse.* — Si Dieu a pu exister depuis le commencement sans cause, l'univers a pu exister de même.
 
-38. *Demande.* — Qu'adviendrait-il si nous admettions que Dieu aussi a une cause?
+38. *Demande.* — Qu'adviendrait-il si nous admettions que Dieu aussi a eu une cause?
 *Réponse.* — Alors nous demanderions à connaître la cause de cette cause, construisant une chaîne éternelle sans commencement ni fin. (1)
 
 39. *Demande.* — Quel est l'argument suivant?
@@ -855,7 +876,7 @@ d'Écritures saintes nous comprenons tous les livres canoniques du Vieux et du N
 *Réponse.* — Si nous avons dans nos esprits l'image d'un être parfait, cet être doit aussi posséder l'existence, car, si elle lui manquait, il ne serait pas parfait.
 
 43. *Demande.* — Que s'ensuit-il?
-*Réponse.* — Il s'ensuit que notre idée de Dieu prouve que Dieu existe, car s'il n'existait pas un tel être, nous n'aurions pas penser à lui comme existant.
+*Réponse.* — Il s'ensuit que notre idée de Dieu prouve que Dieu existe, car s'il n'existait pas un tel être, nous n'aurions pas pu penser à lui comme existant.
 
 44. *Demande.* — Quelle est la valeur de cet argument?
 *Réponse.* — Il n'est pas considéré comme aussi fort que le précédent.
@@ -876,7 +897,7 @@ dans le sein de l'Océan ou flottant dans les nuages, sans qu'il existe aucune c
 48. *Demande.* — Quel est l'argument suivant?
 *Réponse.* — On l'appelle l'argument du plan de l'univers. (1)
 
-49. *Demande.* — Qu'est-ce?
+49. *Demande.* — Qu'est-ce? là
 *Réponse.* — De même qu'une montre dont les mécanismes sont combinés pour sonner l'heure prouve indubitablement l'existence d'un horloger, le monde, par ses rouages plus merveilleux encore, prouve l'existence d'un organisateur.
 
 50. *Demande.* — Quelle est la valeur de cet argument?
@@ -916,6 +937,8 @@ notre cœur et dont nous cherchons la possession avec toute notre volonté, celu
 *Réponse.* — Chaque homme fait son propre Dieu. (1)
 
 (1) On peut aussi à bon droit parler de Dieu comme représentant la constitution de l'Univers; cependant même alors elle ou il ne serait pour nous ni plus ni moins qu'une image dans notre esprit. C'est seulement avec un Dieu subjectif que nous pouvons avoir des relations quelconques.
+
+CHAPITRE
 
 1. *Demande.* — Quel est l'âge de la Terre?
 *Réponse.* — L'âge de la Terre se compte par millions d'années.
@@ -1031,7 +1054,9 @@ une organisation plus compliquée et on les appelle des animaux embryonnaires.
 36. *Demande.* — Quelle est la signification de ce fait?
 *Réponse.* — Que l'erreur ne peut être maintenue par force, et qu'aucun miracle inscrit dans les calendriers ou dans les bibles du monde ne peut empêcher le triomphe de la vérité. (1)
 
-(1) Le mahométanisme est aujourd'hui la religion de près de 200 millions d'hommes; mais nous devons penser à l'effusion de sang, aux longues périodes de persécution, et aux grandes sommes d'argent qui ont été nécessaires pour perpétuer l'Islam. On peut en dire autant du christianisme; il a coûté deux mille ans de guerre, de persécution, d'inquisition, et des océans de vies humaines et d'argent. Mais tournons nos yeux vers cet autre tableau: Il y a peu d'années, quelques savants, parmi lesquels au premier rang Charles Darwin, ont annoncé une nouvelle doctrine, — la doctrine d'Évolution, qui était aussi nouvelle, aussi radicale, aussi révolutionnaire que le mahométanisme et le christianisme, et cependant elle a surmonté l'opposition la plus déterminée et la plus fanatique, et elle est, à l'heure actuelle, acceptée et enseignée dans le monde entier. Et pourtant, pour achever ce stupéfiant triomphe, il a suffi d'un demi-siècle de temps, sans le moindre soupçon de persécution, sans seulement roussir un cheveu d'un seul être humain. Peut-on imaginer un plus grand hommage à la puissance de la vérité? Dans le cours de quelques années la science a établi un empire plus grand que ne l'ont faire toutes les Bibles du monde, malgré les mers de sang dont elles ont couvert la terre pendant des milliers d'années.
+(1) Le mahométanisme est aujourd'hui la religion de près de 200 millions d'hommes; mais nous devons penser à l'effusion de sang, aux longues périodes de persécution, et aux grandes sommes d'argent qui ont été nécessaires pour perpétuer l'Islam. On peut en dire autant du christianisme; il a coûté deux mille ans de guerre, de persécution, d'inquisition, et des océans de vies humaines et d'argent. Mais tournons nos yeux vers cet autre tableau: Il y a peu d'années, quelques savants, parmi lesquels au premier rang Charles Darwin, ont annoncé une nouvelle doctrine, — la doctrine d'Évolution, qui était aussi nouvelle, aussi radicale, aussi révolutionnaire que le mahométanisme et le christianisme, et cependant elle a surmonté l'opposition la plus déterminée et la plus fanatique, et elle est, à l'heure actuelle, acceptée et enseignée dans le monde entier. Et pourtant, pour achever ce stupéfiant triomphe, il a suffi d'un demi-siècle de temps, sans le moindre soupçon de persécution, sans seulement roussir un cheveu d'un seul être humain. Peut-on imaginer un plus grand hommage à la puissance de la vérité? Dans le cours de quelques années la science a établi un empire plus grand que ne l'ont pu faire toutes les Bibles du monde, malgré les mers de sang dont elles ont couvert la terre pendant des milliers d'années.
+
+CHAPITRE
 
 L'homme
 
@@ -1097,6 +1122,8 @@ naissance, traverse des phases de développement où il a des ouïes comme un po
 
 19. *Demande.* — Quelle est cette raison?
 *Réponse.* — Les conditions défavorables.
+
+Demande. — Veuillez expliquer ceci.
 
 *Réponse.* — Le progrès résulte de la nécessité. Animaux et sauvages restent stationnaires aussi longtemps qu'ils peuvent se maintenir à l'aise. Ils n'inventent et ne développent de nouvelles ressources que quand ils sont forcés ou menacés par le danger et la mort.
 
@@ -1187,7 +1214,7 @@ sayant de se rendre compte de l'existence de la lumière et des ténèbres, de l
 
 47. *Demande.* — Que devons-nous redouter par dessus tout au monde?
 
-*Réponse.* — Parce qu'elle paralyse à la fois notre esprit et notre corps, et par nous retire la capacité de nous défendre nous-mêmes; et quand nous ne pouvons nous défendre nous-mêmes, nous devenons le jouet des fantômes de la politique et de la religion.
+*Réponse.* — Parce qu'elle paralyse à la fois notre esprit et notre corps, et par là nous retire la capacité de nous défendre nous-mêmes; et quand nous ne pouvons nous défendre nous-mêmes, nous devenons le jouet des fantômes de la politique et de la religion.
 
 1. *Demande.* — Quelle est la croyance dominante relativement à Jésus?
 *Réponse.* — Qu'il était un Dieu et un fils de Dieu.
@@ -1216,15 +1243,16 @@ sayant de se rendre compte de l'existence de la lumière et des ténèbres, de l
 *Réponse.* — Ils proportionnent leur croyance à l'évidence.
 
 10. *Demande.* — Qu'y a-t-il à dire des miracles de Jésus?
-*Réponse.* — Comme nous n'avons par nous-mêmes aucun de ces miracles, ils ne peuvent avoir le même poids pour nous que pour ceux qui en ont été censément les témoins oculaires.
+*Réponse.* — Comme nous n'avons vu par nous-mêmes aucun de ces miracles, ils ne peuvent avoir le même poids pour nous que pour ceux qui en ont été censément les témoins oculaires.
 
 11. *Demande.* — Continuez votre argument.
-*Réponse.* — Et comme un petit nombre seulement parmi ceux qui ont les miracles les ont considérés comme probants, — car beaucoup hésitaient et demandaient plus de signes, — nous, qui ne les avons pas vus du tout, nous avons le droit de traiter l'élément miraculeux dans la vie de Jésus comme nous le traitons dans les vies de Buddha, de Moïse et de Mahomet.
+*Réponse.* — Et comme un petit nombre seulement parmi ceux qui ont vu les miracles les ont considérés comme probants, — car beaucoup hésitaient et demandaient plus de signes, — nous, qui ne les avons pas vus du tout, nous avons le droit de traiter l'élément miraculeux dans la vie de Jésus comme nous le traitons dans les vies de Buddha, de Moïse et de Mahomet.
 
 12. *Demande.* — Expliquez-vous davantage.
 *Réponse.* — Sans entrer dans la discussion des miracles en général, on peut dire que, en tant qu'ils sont un appel aux sens de ceux qui peuvent avoir été présents, il reste à établir, en premier lieu, que leurs sens ne les ont pas trompés, et en second lieu que leur témoignage est infaillible, avant que nous puissions les accepter comme des témoins.
 
 13. *Demande.* — Nous n'avons, par conséquent, que des affirmations humaines relativement aux miracles faits par Jésus?
+Réponse. — Rien d'autre.
 
 14. *Demande.* — Si un homme, affirmant être dieu, ressuscitait les morts en *notre* présence, cela prouverait-il la vérité de son assertion?
 
@@ -1292,7 +1320,7 @@ meilleur en grandissant, il est impossible qu'il ait été parfait depuis sa nai
 
 (1) Une tradition de l'Église primitive relatait que Jésus avait vécu jusqu'à près de cinquante ans.
 (2) « N'est-ce pas le charpentier, le fils de Marie, le frère de Jacques, de Joses, de Jude et de Simon? Ses sœurs ne sont-elles pas ici parmi nous? » — Marc, VI,
-(3) Plusieurs centaines d'années avant que Jésus fût né, Gautama, le Buddha, était adoré comme le Sans Péché. On racontait qu'il était sans avoir de père, et qu'il faisait des miracles. Les mêmes choses ont été dites de Sérafis, d'Apollonius, et de bien d'autres. Les Chinois croient que Lao-Tseu, le fondateur d'une des religions de cet empire, est à l'âge de quatre-vingt-quatre ans, avec des cheveux gris, afin qu'il pût posséder la sagesse dès sa naissance.
+(3) Plusieurs centaines d'années avant que Jésus fût né, Gautama, le Buddha, était adoré comme le Sans Péché. On racontait qu'il était né sans avoir eu de père, et qu'il faisait des miracles. Les mêmes choses ont été dites de Sérafis, d'Apollonius, et de bien d'autres. Les Chinois croient que Lao-Tseu, le fondateur d'une des religions de cet empire, est né à l'âge de quatre-vingt-quatre ans, avec des cheveux gris, afin qu'il pût posséder la sagesse dès sa naissance.
 
 33. *Demande.* — Eurent-ils eux aussi leurs fidèles?
 *Réponse.* — Oui, et leurs temples et leurs autels, et ils les ont encore aujourd'hui.
@@ -1310,6 +1338,8 @@ Les enseignements de Jésus
 
 1. *Demande.* — Quelles étaient les idées de Jésus?
 *Réponse.* — A peu près celles des gens de son temps et de son pays.
+
+Demande. — A quelle nationalité appartenait Jésus?
 
 *Réponse.* — C'était un Juif.
 
@@ -1374,7 +1404,10 @@ terre appartenaient au diable, mais qu'un jour il serait lui-même reconnu comme
 
 20. *Demande.* — Les enseignements de Jésus doivent-ils en être rendus responsables?
 
-*Réponse.* — Quand il dit que ceux qui ne croient pas en lui sont enfants du démon et seront damnés. (1)
+*Réponse.*
+
+Demande. — Par exemple? —
+Quand il dit que ceux qui ne croient pas en lui sont enfants du démon et seront damnés. (1)
 
 22. *Demande.* — Jésus souhaitait-il d'obliger les gens à croire en lui?
 *Réponse.* — Non. Mais s'ils ne croyaient pas, ils devaient être punis sévèrement.
@@ -1432,8 +1465,9 @@ terre appartenaient au diable, mais qu'un jour il serait lui-même reconnu comme
 *Réponse.* — Nos lois punissent des actes comme celui-là.
 
 (1) Nul doute que les moines et anachorètes du Moyen-Age qui cultivaient la malpropreté comme une vertu ne se rappelassent cette célèbre parole de Jésus.
+Matthieu, VIII,
 
-38. *Demande.* — Mais si Jésus était Dieu, n'a-t-il pas le droit de faire ce qu'il voulait?
+38. *Demande.* — Mais si Jésus était Dieu, n'a-t-il pas eu le droit de faire ce qu'il voulait?
 *Réponse.* — Si c'est la réponse, alors il est absurde que nous ayons une opinion quelconque en ce qui le concerne. Si Jésus pouvait faire tout ce qui lui plaisait, sans égard pour le bien ou le mal, tels que nous les comprenons, alors nous n'avons aucun étalon auquel nous puissions même juger qu'il était bon. Nous ne pouvons pas respecter ou aimer quelqu'un qui est purement une énigme.
 
 39. *Demande.* — Serait-il équitable de déduire de ce qui précède que Jésus était sévère et injuste?
@@ -1446,6 +1480,8 @@ terre appartenaient au diable, mais qu'un jour il serait lui-même reconnu comme
 *Réponse.* — Il est nécessaire de le faire. Nous ne pouvons pas comprendre la nature humaine si nous ne comprenons pas aussi ses contradictions.
 
 42. *Demande.* — Que fut l'enseignement de Jésus touchant le mariage?
+
+Ni MAT
 
 *Réponse.* — Il préférait le célibat (1) et recommandait l'exemple de ceux qui deviennent eunuques (2) pour l'amour du Royaume des cieux. (3)
 
@@ -1491,7 +1527,11 @@ bienheureux vous qui avez faim maintenant, parce que vous serez rassasiés. Vous
 53. *Demande.* — Dans l'ensemble, l'influence de Jésus a-t-elle été bonne ou mauvaise?
 *Réponse.* — Ses paroles d'amour et de bonté ont parfumé les siècles, mais ses doctrines théologiques ont causé beaucoup de haine et d'effusion de sang.
 
-1. *Demande.* — Définissez le mot « église ».
+1.
+
+CHAPITRE
+
+*Demande.* — Définissez le mot « église ».
 *Réponse.* — Il dérive du grec « ecclesia qui veut dire assemblée ou congrégation.
 
 2. *Demande.* — Définissez cette idée.
@@ -1585,7 +1625,9 @@ que nul ne pouvait avoir Dieu pour père, à moins qu'il n'acceptât aussi l'Ég
 *Réponse*. — Non. L'Église, qui jadis gouvernait à la fois les rois et les peuples, est maintenant partout subordonnée à l'État.
 
 de son influence pour empêcher le pape d'accorder le divorce. Henri se maria six fois, envoya trois femmes à l'échafaud, fit aussi décapiter sir Thomas Moore pour avoir refusé de le reconnaître comme le chef suprême de l'Église. Léon a appelé Henri VIII « le Défenseur de la Foi » pour avoir écrit contre Luther.
-(1) Henri VIII changea la formule du serment du couronnement qui devint comme il suit: « Le roi jurera alors de maintenir et garder les droits légaux et libertés du temps jadis accordées par les très justes Rois Chrétiens d'Angleterre à la Sainte Église d'Angleterre, sans préjudice à ses juridiction et dignité royales. » Nous avons ici la première affirmation formelle de la suprématie de l'État Séculier sur le Spirituel. Les théologiens de Westminster, qui ont formulé un des *credo* les plus autocratiques qui soient, l'ont présenté au Parlement comme « leur humble avis ».
+(1) Henri VIII changea la formule du serment du couronnement qui devint comme il suit: « Le roi jurera alors de maintenir et garder les droits légaux et libertés du temps jadis accordées par les très justes Rois Chrétiens d'Angleterre à la Sainte Église d'Angleterre, sans préjudice à ses juridiction et dignité royales. » Nous avons ici la première affirmation formelle de la suprématie de l'État Séculier sur le Spirituel. Les théologiens de Westminster, qui ont formulé un des *credo* les plus autocratiques qui soient, l'ont présenté au Parlement comme « leur humble avis
+
+Demande. — Quelle conséquence implique ceci ? ».
 
 *Réponse*. — Qu'une Église qui obéit au pouvoir séculier au lieu de lui commander ne peut pas être une institution divine. (1)
 
@@ -1599,7 +1641,8 @@ de son influence pour empêcher le pape d'accorder le divorce. Henri se maria si
 *Réponse*. — Non. C'était fréquemment leur sincérité qui les conduisait à persécuter. Croyant fermement que l'hérésie causait la damnation des âmes, ils employaient le fer et le feu pour l'exterminer. (4)
 
 (1) Autrefois l'Église s'arrangeait de cette objection en déclarant que le Roi était « l'oint du seigneur, délégué par le Christ au gouvernement de la terre et que l'obéissance au Roi était l'obéissance à Dieu ». Mais la valeur de cet argument s'est évanouie avec le « droit divin » des rois. L'État moderne exerce son autorité comme venant de l'Homme, — et non comme venant de Dieu.
-(2) George Washington, dans son message au Sénat, en 1776, constata que le gouvernement américain n'était « en aucun sens fondé sur la religion chrétienne ».
+(2) George Washington, dans son message au Sénat, en 1776, constata que le gouvernement américain n'était « en aucun sens fondé sur la religion chrétienne
+Schaff, ».
 (4) On a fait observer aussi que peut-être l'hérétique était brûlé au pilori parce qu'il était plus facile de le réduire au silence par le feu que par les arguments. L'Église dans ce temps-là revendiquait le droit de tuer tous ceux qu'elle ne pouvait pas convertir. Cf. *Story the Crusades, the Inquisition, etc.*
 
 *le monde sans Dieu*
@@ -1621,6 +1664,8 @@ de son influence pour empêcher le pape d'accorder le divorce. Henri se maria si
 36. *Demande*. — Comment appelle-t-on un objet investi de vertus imaginaires?
 
 (1) Il y a plus de foi vivante dans un doute honnête que dans la moitié des *credo*. (Tennyson.)
+
+CHAPITRE
 
 1. *Demande*. — En quoi les Églises libérales diffèrent-elles des orthodoxes?
 *Réponse*. — Les Unitariens et les autres Églises libérales soumettent dans une certaine mesure les doctrines de la religion au jugement de la raison.
@@ -1647,6 +1692,8 @@ de son influence pour empêcher le pape d'accorder le divorce. Henri se maria si
 
 8. *Demande*. — Comment les Églises libérales justifient-elles la position qu'elles ont prise?
 *Réponse*. — Généralement d'après la Bible.
+
+tE TES
 
 9. *Demande*. — Et les Églises orthodoxes?
 *Réponse*. — Exclusivement d'après la Bible.
@@ -1729,7 +1776,7 @@ témoignage d'hommes et de femmes actuellement vivants.
 31. *Demande*. — Cet enseignement nie-t-il Dieu et la vie future?
 *Réponse*. — Non; car il sait que nous n'avons pas encore de connaissances assez certaines sur ces questions pour en traiter d'une façon définitive et positive.
 
-32. *Demande*. — Est-ce une attitude convenable de l'esprit?
+32. *Demande*. — Est-ce là une attitude convenable de l'esprit?
 *Réponse*. — Oui, et c'est aussi celle qui est le plus pleine d'espérance, car jusqu'à ce que nous comprenions notre ignorance, nous ne chercherons pas à savoir. (1)
 
 33. *Demande*. — La connaissance de notre ignorance est-elle le commencement de la science?
@@ -1737,6 +1784,8 @@ témoignage d'hommes et de femmes actuellement vivants.
 
 (1) « Rien n'éloigne un homme de la science et de la sagesse comme de croire qu'il les possède toutes deux. » (Sir W. Temple.)
 (2) Comme ce catéchisme est écrit en partant de ce point qu'il n'existe pas de surnaturel, il est inutile de donner ici un exposé plus complet de la philosophie de ces Sociétés indépendantes.
+
+CHAPITRE
 
 1. *Demande*. — Qu'est-ce qu'un *credo*?
 *Réponse*. — Une règle de foi, c'est-à-dire une expression autorisée des doctrines d'une Église. (1)
@@ -1786,7 +1835,7 @@ témoignage d'hommes et de femmes actuellement vivants.
 *Réponse*. — Non, ils acceptent également les leurs.
 
 14. *Demande*. — Comment pouvons-nous savoir laquelle de ces doctrines admises est la vérité?
-*Réponse*. — La coutume générale a été d'admettre que le *credo* du pays dans lequel on est est le vrai.
+*Réponse*. — La coutume générale a été d'admettre que le *credo* du pays dans lequel on est né est le vrai.
 
 15. *Demande*. — Est-ce une bonne coutume?
 *Réponse*. — C'est une très mauvaise coutume, car elle nous prive du plus grand privilège de la vie, — la poursuite de la vérité; elle fait de la vérité la possession d'une dénomination d'Église ou d'une secte, et la créature du climat ou des limites géographiques; et elle nous fait croire que tandis que nous sommes nous-mêmes inspirés et élus par Dieu, tous les autres hommes sont damnés.
@@ -1819,6 +1868,7 @@ témoignage d'hommes et de femmes actuellement vivants.
 *Réponse*. — Elle peut seulement les empêcher d'enseigner ce qu'ils pensent.
 
 24. *Demande*. — Que sont des gens qui pensent une chose et enseignent une autre?
+Réponse. — Des hypocrites.
 
 25. *Demande*. — Que s'ensuit-il?
 *Réponse*. — Que le seul résultat de la coercition est de faire des hypocrites.
@@ -1833,7 +1883,7 @@ témoignage d'hommes et de femmes actuellement vivants.
 *Réponse*. — Comme un « décret de la justice de Dieu » par lequel « en raison de la faute d'Adam « il a plu à Dieu de condamner » d'autres hommes « à la honte et à la colère » — « à la mort éternelle « et leur nombre est si certain et défini qu'il ne peut être accru ni diminué ». (2)
 
 29. *Demande*. — Comment ce symbole recommande-t-il la force matérielle contre l'hérésie?
-*Réponse*. — Il dit: « Le pouvoir séculier a le droit et le devoir de prendre des mesures pour que l'unité et la paix soient maintenues dans les Églises, *pour que toutes les hérésies soient supprimées* et pour que les abus du culte soient empêchés; et l'article 4 du chapitre (3) porte: « Ils (les hérétiques) peuvent être valablement cités à comparaître et poursuivis par *le pouvoir séculier*. » Et le verset 109 du catéchisme porte que les
+*Réponse*. — Il dit: « Le pouvoir séculier a le droit et le devoir de prendre des mesures pour que l'unité et la paix soient maintenues dans les Églises, *pour que toutes les hérésies soient supprimées* et pour que les abus du culte soient empêchés; et l'article 4 du chapitre XX (3) porte: « Ils (les hérétiques) peuvent être valablement cités à comparaître et poursuivis par *le pouvoir séculier*. » Et le verset 109 du catéchisme porte que les
 
 (1) Les calvinistes modernes admettent la *probabilité* de salut pour *tous* les enfants. — Schaff, volume page
 (2) Le péché originel était considéré comme si grand qu'un des clergymen déclara: « Si un homme n'était jamais né, il serait néanmoins damné à cause de ce péché. »
@@ -1916,7 +1966,7 @@ appliqué aux apôtres et aux premiers prédicateurs pour marquer leur autorité
 *Réponse*. — C'est la faculté, en souscrivant au *credo* tel qu'il est, d'y lire le sens qu'on lui attribue personnellement, — de l'accepter comme vrai au point de vue théologique seulement et non au point de vue philosophique également. Le candidat peut répondre à la question: « Croyez-vous à ceci? » par les mots: « J'y crois en ajoutant à part lui: « non pas suivant l'interprétation commune, mais selon que je l'interprète moi-même ».
 
 14. *Demande*. — Expliquez ceci par un exemple.
-*Réponse*. — Le candidat peut dire: « Je crois dans la « parole de Dieu » mais entendre par non seulement les écritures chrétiennes auxquelles les *credo* limitent l'inspiration, mais tout ce qu'il considère comme vrai et
+*Réponse*. — Le candidat peut dire: « Je crois dans la « parole de Dieu » mais entendre par là non seulement les écritures chrétiennes auxquelles les *credo* limitent l'inspiration, mais tout ce qu'il considère comme vrai et
 
 pur partout où il le trouve. De la même manière il peut croire à la divinité du Christ, dans ce sens que tous les hommes bons et nobles sont divins.
 
@@ -1963,6 +2013,8 @@ Prière et Salut
 
 11. *Demande*. — Les prières de ce genre sont-elles quelquefois exaucées?
 *Réponse*. — Oui, parce qu'une sécheresse ne peut pas durer toujours.
+
+III
 
 *le monde sans Dieu*
 
@@ -2033,12 +2085,14 @@ louanges, des pénitences et des offrandes, nous pouvons influencer sa volonté.
 *Réponse*. — Il y a peu de différence entre un Dieu qui n'existe pas et un Dieu qui existe seulement en dehors des affaires humaines ou un Dieu qui peut être influencé par nous.
 
 31. *Demande*. — Quelle est la forme de prière la moins recommandable?
-*Réponse*. — La prière publique, parce qu'elle n'est pas silencieuse, mais bruyante; parce qu'elle n'est pas spontanée, mais forcée; parce qu'elle n'est pas personnelle, mais professionnelle; parce qu'elle n'est pas courte, mais longue; parce qu'elle n'est pas libre, mais obligatoire; et parce qu'elle est plus souvent adressée à l'assemblée des fidèles présents qu'à Dieu. Jésus a dit clairement que nous ne devons pas prier en public.
+*Réponse*. — La prière publique, parce qu'elle n'est pas silencieuse, mais bruyante; parce qu'elle n'est pas
+là spontanée, mais forcée; parce qu'elle n'est pas personnelle, mais professionnelle; parce qu'elle n'est pas courte, mais longue; parce qu'elle n'est pas libre, mais obligatoire; et parce qu'elle est plus souvent adressée à l'assemblée des fidèles présents qu'à Dieu. Jésus a dit clairement que nous ne devons pas prier en public.
 
 32. *Demande*. — Quelle est la vraie prière?
 *Réponse*. — D'apprendre diligemment quelles sont les lois de la vie et de leur obéir.
 
 33. *Demande*. — Que devons-nous apprendre aux gens au lieu de leur apprendre à prier?
+Réponse. — A penser.
 
 (1) Maistre de Balliol disait que plus il avançait dans la vie, moins il priait et plus il pensait. Lire aussi l'essai d'Emerson sur « la confiance en soi ». Les gens perdus, d'après Dante, sont ceux qui ne peuvent plus penser. Kant dit que « celui qui a fait un grand progrès moral cesse de prier, car l'humilité est une de ses maximes principales ». Il dit aussi que le désir de devenir les gens mis à crier appel à leur sensualité c'est-à-dire à « s'abaisser jusqu'à eux ».
 
@@ -2050,10 +2104,12 @@ louanges, des pénitences et des offrandes, nous pouvons influencer sa volonté.
 
 3. *Demande*. — Qui est?
 
+Réponse. — Le mouvement.
+
 4. *Demande*. — Qu'arrive-t-il du corps au moment de la mort?
 *Réponse*. — Il commence à retourner à la vie. Les molécules dont le corps est composé se délient, se séparent et reprennent la forme de leurs éléments d'origine, l'eau, la chaux, le fer, le phosphore, etc. Ainsi désagrégées, elles se mêlent au soleil et à l'air et ayant renouvelé leur jeunesse, elles rentrent en combinaison dans de nouveaux corps.
 
-(1) Ceci est vrai dans un sens général en tant qu'appliqué aux formes connues de la vie. Pour parler exactement, quelque chose a exister avant que rien pût mourir; tandis que quelques-uns des organismes les plus simples ne meurent pas mais se multiplient par scission en deux moitiés dont chacune devient un organisme entier.
+(1) Ceci est vrai dans un sens général en tant qu'appliqué aux formes connues de la vie. Pour parler exactement, quelque chose a dû exister avant que rien pût mourir; tandis que quelques-uns des organismes les plus simples ne meurent pas mais se multiplient par scission en deux moitiés dont chacune devient un organisme entier.
 
 *le monde sans Dieu*
 
@@ -2101,6 +2157,8 @@ louanges, des pénitences et des offrandes, nous pouvons influencer sa volonté.
 16. *Demande*. — Quels ont été les plus grands bienfaiteurs de l'homme?
 *Réponse*. — Ceux qui ont soulagé son esprit d'une frayeur et qui l'ont aidé à faire un pas en avant dans la voie de l'affranchissement de la pensée.
 
+CHAPITRE
+
 1. *Demande*. — Que signifie le mot: Immortalité?
 *Réponse*. — C'est l'état d'un être qui ne meurt pas, c'est-à-dire une vie sans fin.
 
@@ -2133,8 +2191,8 @@ ment dans le corps, mais qui, à la mort, retourne vers son auteur — Dieu.
 
 10. *Demande*. — A-t-on une connaissance scientifique à cet égard?
 
-11. *Demande*. — A-t-on jamais quelque chose qui n'avait un corps de quelque espèce?
-*Réponse*. — Non; quoique certains assurent avoir des esprits.
+11. *Demande*. — A-t-on jamais vu quelque chose qui n'avait un corps de quelque espèce?
+*Réponse*. — Non; quoique certains assurent avoir vu des esprits.
 
 12. *Demande*. — Pouvons-nous voir quelque chose qui n'a ni forme, ni couleur, ni étendue?
 *Réponse*. — C'est impossible.
@@ -2149,7 +2207,7 @@ ment dans le corps, mais qui, à la mort, retourne vers son auteur — Dieu.
 *Réponse*. — Oui, mais il n'est pas universel. Les anciens Juifs n'avaient évidemment aucune conception claire d'une autre vie; et les Chinois actuels ne l'ont pas non plus.
 
 16. *Demande*. — Exposez la doctrine admise sur l'immortalité.
-*Réponse*. — L'âme, à la mort, quitte le corps et dans un autre monde pour y vivre éternellement.
+*Réponse*. — L'âme, à la mort, quitte le corps et va dans un autre monde pour y vivre éternellement.
 
 17. *Demande*. — Comment nomme-t-on aussi l'autre monde?
 *Réponse*. — Le ciel, le Paradis, les Iles des Bienheureux et ainsi de suite.
@@ -2292,7 +2350,7 @@ son autorité que nous pouvons appeler la « conscience ».
 20. *Demande*. — Veuillez l'analyser et la définir.
 *Réponse*. — La conscience est faite du mélange des voix du Passé et de celles de l'Avenir dans chaque individu. L'homme est un foyer de vibrations où convergent les expériences collectives et les tendances du Passé avec les espérances, les intuitions et les idéals de l'Avenir. La *pression* de l'un et l'*aspiration* de l'autre trouvent une voix en lui; cette voix est la conscience. (1)
 
-21. *Demande*. — Est-ce la définition communément acceptée?
+21. *Demande*. — Est-ce là la définition communément acceptée?
 *Réponse*. — Non. Bien des gens croient que la conscience est « la voix de Dieu dans les âmes mais, comme cette voix n'est pas infaillible, on ne gagne rien à l'appeler « la voix de Dieu ».
 
 22. *Demande*. — Quelles autres théories de la conscience ont cours?
@@ -2337,7 +2395,9 @@ dements sont impératifs, (1) mais tout ceci est de la spéculation métaphysiqu
 32. *Demande*. — Quelle chose nous est le plus nécessaire pour que nous-mêmes et le monde devenions meilleurs?
 *Réponse*. — Le *savoir*; car nous ne pouvons rien faire que nous ne sachions comment le faire; et pour agir de la meilleure manière possible, nous devons savoir ce qui est conforme à notre bien suprême. (1)
 
-(1) Le but de la science est le savoir et le but de l'art est l'action; mais nous ne pouvons ni produire ni créer sans le savoir. Il est également sans intérêt d'insister sur ce qu'une philosophie exacte de la vie n'est pas nécessaire aux fins de la Vertu. Pensée ou Savoir sont la graine dont la Conduite est la fleur et le fruit. Il est vrai cependant que notre savoir s'améliore et s'accroît aussi souvent que nous « faisons » ce que nous « savons ». Charlemagne, dans une lettre à Sturm, abbé de Fulda, écrivait: « Quoique l'action soit meilleure que le savoir, cependant il est impossible d'agir sans savoir. »
+(1) Le but de la science est le savoir et le but de l'art est l'action; mais nous ne pouvons ni produire ni créer sans le savoir. Il est également sans intérêt d'insister sur ce qu'une philosophie exacte de la vie n'est pas nécessaire aux fins de la Vertu. Pensée ou Savoir sont la graine dont la Conduite est la fleur et le fruit. Il est vrai cependant que notre savoir s'améliore et s'accroît aussi souvent que nous « faisons » ce que nous « savons ». Charlemagne, dans une lettre à Sturm, abbé de Fulda, écrivait: « Quoique l'action soit meilleure que le savoir, cependant il est impossible d'agir sans savoir.
+
+À VIII à »
 
 *le monde sans Dieu*
 
@@ -2359,6 +2419,8 @@ Chapitre VIII. — Les enseignements de Jésus....
 Chapitre XVI. — La fin suprême de l'homme.....
 
 *Nous avons donné le bon à tirer après corrections pour deux mille exemplaires de ce onzième cahier le mardi premier mars 1904.*
+
+Le Gérant : CHARLES PÉGUY
 
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués.
 

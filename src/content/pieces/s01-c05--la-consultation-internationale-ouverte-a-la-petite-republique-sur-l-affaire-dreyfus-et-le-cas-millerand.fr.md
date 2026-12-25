@@ -6,7 +6,7 @@ title: La Consultation internationale ouverte à la Petite République sur l'aff
   Dreyfus et le cas Millerand
 author: charles-peguy
 isAvertissement: false
-wordCount: 20889
+wordCount: 20876
 sourceProvenance: "Archive.org s1cahiersdelaqui05pg leaves 7-80 (printed p.1-74), vision re-OCR (Opus 4.8) 2026-06-20 — 3-batch transcription; replaces noisy prior OCR"
 ---
 
@@ -157,6 +157,7 @@ Le Congrès national socialiste français, qui est en préparation, aura très p
 Il nous semble qu’il y a le plus haut intérêt à ce que ces questions soient examinées à fond par le prolétariat français, avant la tenue du Congrès, et nous avons projeté d’ouvrir là-dessus une libre et amicale consultation, auprès de nos amis de France et des autres pays.
 
 Il nous paraît, en effet, que les questions posées ont un intérêt international et qu’il serait bon, pour les résoudre, d’avoir les lumières du socialisme international. Nous vous serons donc très reconnaissants de nous adresser sur ce sujet une lettre ou un article que nous publierons intégralement dans *la Petite République*.
+blique.
 
 Nous adressons notre requête à nos excellents et éminents camarades :
 
@@ -393,7 +394,8 @@ La question se présenterait sous un aspect un peu différent au cas où la majo
 
 * * *
 
-Mais on peut encore imaginer le cas suivant. Un ministère se forme pour la solution d’une question spéciale, tel le ministère actuel, dont fait partie le camarade Millerand, et dont la tâche doit consister, comme on le sait, à liquider l’affaire Dreyfus dans le sens conforme à la justice et à la loi.
+Mais on peut encore imaginer le cas suivant. Un ministère se forme pour la solution d’une question spéciale, tel le ministère actuel, dont fait partie le camarade Millerand, et dont la tâche doit consister, comme on le sait, à liquider nu
+l’affaire Dreyfus dans le sens conforme à la justice et à la loi.
 
 Il faut reconnaître que, dans ce cas, la question se présente un peu différemment. Mais le même but ne pourrait-il pas être atteint sans que Millerand entrât au ministère ? Lorsque les socialistes déclarent à la Chambre : Nous soutiendrons un gouvernement qui promette d’intervenir pour faire respecter la justice et la loi dans l’affaire Dreyfus, le résultat cherché était pleinement atteint.
 
@@ -908,6 +910,7 @@ Car c’est de cette manière — et peut-être même uniquement de celle-là �
 * * *
 
 Mais c’est un cas trop simple et, à ce qu’il me paraît, trop évident. Il y en a de plus difficiles ou, au moins, de plus compliqués. Dans tel pays, il y a une lutte entre un parlement bourgeois ou agrarien et un semi-absolutisme militariste. L’un et l’autre sont ennemis du socialisme. Une alliance avec l’un ou avec l’autre serait une trahison, non seulement au principe de la lutte des classes, mais encore au principe du socialisme prolétarien. Cependant, il me semble que le parti socialiste n’a pas à se désintéresser de cette lutte et à laisser indifféremment triompher, selon l’occasion, l’un ou l’autre parti politique. Toute opposition à un absolutisme, même mitigé, est une meilleure préparation à l’avènement du socialisme que le triomphe de l’absolutisme.
+tisme.
 
 Donc, au nom des intérêts *socialistes*, il n’y a pas à s’abstenir, mais à voter, dans le sens d’une opposition au parti le plus dangereux. Il est encore plus évident, à ce qu’il me paraît, que dans un empire franchement absolu et réactionnaire les socialistes non seulement n’ont pas le droit, au nom de leurs principes, d’ignorer la question politique et de s’occuper uniquement de la lutte contre le capitalisme, mais que c’est leur devoir *socialiste* de prendre l’initiative du mouvement politique et révolutionnaire contre l’absolutisme.
 

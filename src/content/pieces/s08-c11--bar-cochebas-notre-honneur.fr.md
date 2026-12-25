@@ -5,7 +5,7 @@ lang: fr
 title: Bar-Cochebas, notre honneur
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 20495
+wordCount: 15934
 ---
 139928
 paraissant seize fois par an
@@ -45,7 +45,7 @@ Pour la septième série, année ouvrière 1905-1906, et
 154 en attendant que paraisse le catalogue analytique som-
 1 maire de nos deuxièmes cinq séries, 1904-1909, On,
 4 peut consulter, — provisoirement, — la petite table
-ne analytique très sommaire que nous en avons établie et
+ne analytique très sommaire que nous en avons établie et va
 que nous avons publiée en fin du premier cahier de la
 A huitième série. ni
 Pour amorcer tout travail que l'on aurait à commencer.
@@ -58,7 +58,9 @@ cahier de la huitième série.
 aux Cahiers de la Quinzaine
 ; pe: y Le présent petit index donne automati-
 4 4], quement pour tout volume et pour tout
-|. le classement général de nos collections « 7 13 complètes, le numéro d'ordre de la série.
+cahier indiqué :
+à a) le numéro d'ordre de ce cahier dans |.
+le classement général de nos collections « 7 13 complètes, le numéro d'ordre de la série.
 « 00 étant naturellement composé en grandes
 LA 1 capitales de romain et le numéro d'ordre a
 du cahier lui-même, dans la série ainsi À
@@ -87,6 +89,7 @@ Dame Sainte Marie; du cierge qui vint se poser sur la viole
 de Pierre de Syglar; du clerc qui priait Notre Dame pour
 sa luxure (IV-7, samedi 20 décembre 1902, un cahier épuisé,
 : n'est plus mis en vente que dans les collections complètes
+de la quatrième série.
 Henri Lebeau, Jérôme et Jean Tharaud, — Moines de
 l'Athos mardi 5 janvier 1904...... deux francs
 Jérôme et Jean Tharaud, — Les hobereaux, — histoire
@@ -97,9 +100,16 @@ Vierge aux colombes, — ou la Vierge ennemie d'orgueilleuse vertu; les trois du
 Vierge aux oiseaux; celui qui fit pleurer la rose; la jongle
 resse qui fut en danger d'être noyée; la statue de Dionysos
 — — les frères ennemis (VIl-10, mardi 23 janvier 1906,
-— — Éditions d'art. — Voir dans l'index complet larticle Edouard Pelletan.
+deux francs — —
+Éditions d'art. — Voir dans l'index complet larticle Edouard Pelletan.
 
-De ce petit index il résulte que le Dingley est complè- à
+De ce petit index
+ment épuisé dans les éditions des Cahiers; les quelques
+a exemplaires quien restent sont incorporés aux quelques
+« fi collections complètes qui nous restent de la cinquième
+ne sont plus mis en vente que dans ces collec-
+tions complètes. à.
+il résulte que le Dingley est complè- à
 tement épuisé dans l'édition des cahiers, qui en est la
 première édition; cette édition des cahiers n'est plus
 mise en vente que dans nos collections complètes de la
@@ -118,6 +128,7 @@ dix exemplaires d'abonnement, numérotés de à
 Tous nos exemplaires sur whatman sont numérotés
 à. à la presse et imprimés au nom du souscripteur; nos
 à tirages d'exemplaires sur whatman sont rigoureuse- #1
+ment limités au nombre d'abonnements à chaque
 stant souscrits; nous ne vendons point d'exemplaires
 sur whatman en dehors de l'abonnement; l'abonnement
 sur whatman à cette huitième série est de cent francs
@@ -136,7 +147,8 @@ AVR exotiques. J'appris à connaître la vanité d'une
 pareille entreprise dans le séjour que je fis en quais
 « A lité de lecteur à l'Université d'une de ces tristes
 capitales des régions du Moyen-Danube où la vie est
-108 si terne qu'on n'y peut que choisir entre les femmes €.
+108 si terne qu'on n'y peut que choisir entre les femmes
+et le désespoir. €.
 Certes ce n'étaient pas mes compatriotes qui "4
 0 auraient pu, là-bas, me défendre de l'ennui! Un
 À Français à l'étranger, c'est un Français défleuri.
@@ -170,6 +182,7 @@ changer de lieu et de maison, un instinct de gyrovague, et, pour tout dire, l'â
 
 4 jouent là-bas dans la vie intellectuelle leur rôle his-:
 à torique d'intermédiaires entre l'Occident et l'Orient,
+de colporteurs de sentiments et de pensées.
 à. stinguai l'un d'entre eux comme le type le plus
 É achevé de cette brocante spirituelle.
 Sa curiosité s'étendait des tragédies de Racine
@@ -216,6 +229,7 @@ tombait chez moi, et déclarait ne pouvoir m'accom-
 2 pagner. Je n'eus pas de peine à pressentir les rai-
 4 sons de son refus: il redoutait d'être ridicule. Après
 une heure de bataille je le convainquis de me
+suivre.
 Nous rencontrâmes chezle Consul quelques Fran-
 4 çais de passage. L'impression que mon Juif pro- ne
 4 duisit sur eux et en particulier sur les femmes, je
@@ -280,7 +294,7 @@ nos admirables chansons, et le violon, et le cymba-
 ici qu'un voyageur et un passant! Mais vous avez ù “4
 ne. vécu assez longtemps chez nous pour savoir ce He:
 qu'est un Juif dans nos villages, combien indispensable et haï le cabaret qu'il y ouvre invariablement.
-Làest l'alcool et aussi l'usure, et s'en l'argent
+Làest l'alcool et là aussi l'usure, et s'en l'argent
 du paysan. Mon père est un de ces Juifs-là. Il est
 1 avare, impitoyable, lâche et cupide. Il me répugne
 à moi-même... Si bas qu'il soit tombé, puis-je souf- « frir qu'on le batte et qu'on l'injurie? Un revolver
@@ -330,7 +344,7 @@ pour qu'un sale paysan ivre vienne cracher au
 visage de mon père, et qu'il ne soit pas châtié…
 Ne serais-je pas ridicule de brandir l'épée de Rodrigue au milieu de tant d'inconscience? IL me
 semble pourtant que, si j'avais ce courage, je vous
-témoignerais par que j'ai bien compris le sens
+témoignerais par là que j'ai bien compris le sens
 des explications de Racine et de Corneille qu'à
 l'Université vous nous avez données. Vous me direz:
 « Fuyez cette auberge. » Cela est-il une solution?
@@ -399,6 +413,7 @@ un soir entrer mon ami, un revolver à la main
 le braqua sur l'un d'eux, mais au moment de à
 faire feu, saisi d'on ne savait quel scrupule, tour
 nant son arme contre lui-même, il s'était fait sauter
+la cervelle.
 Je L'aimable consul ajoutait: non:
 « La fin de votre ami ne me surprend pas. Quand
 ces Juifs ne sont pas les plus abominables coquins,
@@ -411,6 +426,7 @@ est mort pour avoir voulu jeter sur sa souquenille
 de Juif la livrée de notre honneur.
 
 Rue Mardi 11 décembre 1906. — De la situation faite à (14
+l'histoire et à la sociologie et de la situation faite au Va
 parti intellectuel dans le monde moderne. — Les re- À
 cherches que nous avons commencées sous cetitresont à
 Li: si difficiles par elles-mêmes et si longues, la réalité où
@@ -441,7 +457,7 @@ forte et nombreuse série non indigne déjà de tant de
 
 à Notamment je ne veux pas taire ni ajourner à une
 4 date qui serait par trop ultérieure, comme disent les
-gendarmes, cette lettre que je viens de recevoir de
+1e gendarmes, cette lettre que je viens de recevoir de
 1 notre ancien et, j'en suis assuré, de notre futur collabo4 rateur M. Jean le Clerc de Pulligny. Je dis: futur. Mais
 à quand aurons-nous son cahier des Poisons industriels?
 Et n'est-il pas singulier, mais n'est-il pas usuel, qu'ayant
@@ -455,24 +471,30 @@ k. beaucoup de métaphysique, je le crois, de tout excepté
 0 justement ce cahier des Poisons industriels à qui j'ai
 à réservé une place pour la neuvième série dans le
 programme de cette neuvième série avant qu'il ne fût
+définitivement clos. :
 
-: #4 Notre collaborateur, —et je crois en effet me rappeler
+#4 Notre collaborateur, —et je crois en effet me rappeler
 a 11 qu'à la fin de l'un des précédents cahiers je lui avais
+
+en AAA
 
 touché comme on dit quelques mots, — notre collaborateur m'a répondu par une si bonne lettre que je ne puis;
 me retenir, — et que je ne le dois, — de la publier sans
 plus attendre. Car si j'attendais outre son tour passerait, des événements viendraient, il en vient toujours,
 elle passerait, comme tout passe, et ce serait une grande
+perte.
 Cette lettre est un peu familière. Mais c'est un des
 plus grands avantages de ces cahiers que les conversations les plus familières, c'est-à-dire, de ce chef, les
 À plus exactes, les plus réelles, et aussi les plus poussées,
 les plus profondément poussées, s'y peuvent poursuivre
 et conduire, entre gens avertis, et ainsi définitivement
+s'y achever.
 Après quelques commandes de librairie, qui regardaient M. Bourgeois, notre collaborateur écrivait ceci,
 qui me regardait:
 J'ai avec intérêt de la situation et je fus touché À
 d'être l'objet de votre finale prosopopée. Mais êtes-vous
 ! sérieux quand vous accusez le bloc d'avoir une méta-:
+physique officielle ?
 Je m'interromps tout de suite, à peine commencé,!
 pour faire observer, une fois pour toutes, une fois pour
 4 toute cette citation, combien cette lettre est heureuse, 3%
@@ -521,11 +543,14 @@ sique. Tout le monde a la sienne, inconsciente ou consciente, intellectuelle ou 
 ‘#4 qui serait difficile, et ce qui est même rigoureusement
 impossible, ce serait de n'avoir pas, ce serait que quel-
 "4 qu'un n'eût pas sa métaphysique ou du moins de la. (4
-métaphysique. La métaphysique est comme ces vieilles
+métaphysique.
+Tout le monde a sa métaphysique ou au moins de la A
+La métaphysique est comme ces vieilles
 gens disaient qu'était le vin. On porte sa métaphysique à
 tout de même qu'on disait sous l'ancien régime et dans vil
 4 1] l'ancien langage que les vignerons portaient le vin. Je
 1 dis l'ancien régime et l'ancien langage, car de même
+qu'il y a un monde moderne et qu'il y avait un monde a
 3 ancien précédent, tout de même, ou plutôt par une “1
 application particulière, en un cas particulier, il y avait. (
 une ancienne ivresse, qui était l'ivresse du vin de la
@@ -569,6 +594,7 @@ sociologie, qu'une telle tentative de connaissance intellectuelle n'aboutit pas,
 Le ordre, en ce sens, qu'elle ne donne et qu'elle n'apporte
 
 et qu'elle ne peut apporter que des renseignements d'un
+ordre particulier, eux-mêmes classés d'avance, essen-
 à tiellement faux, essentiellement et toujours incomplets,
 . essentiellement et toujours à côté, juxtalatéraux.
 
@@ -579,6 +605,7 @@ sera la nôtre, est naturellement précédée d'une thèse
 1 en cause dans cette réponse, ou du moins dans ce
 1 paragraphe, et qui sera évidemment qu'il y a une thèse À
 métaphysique du parti intellectuel dans le monde
+moderne.
 Quand donc je dis qu'il y a une thèse métaphysique y
 , du parti intellectuel dans le monde moderne, je supplie
 1 qu'on n'entende pas que pris d'une sorte de frénésie,
@@ -590,6 +617,7 @@ ne nous l'imposer. Seulement on a toujours la métaphy-
 4 sique, — et la religion, — que l'on mérite. Parce que l'on
 4 n'a que la métaphysique, — la religion, — de ce que
 NW: l'on est, ou, pour parler tout à fait exactement, que l'on
+est.
 Mais êtes-vous
 sérieux quand vous accusez le bloc d'avoir une méta- À à
 “3 physique officielle? Hélas il Jen] est bien incapable!:
@@ -601,6 +629,7 @@ Je n'accuse pas le bloc ni le parti moderne intellec- A
 logie, par un abus de l'histoire et par un usage de la
 173 sociologie, pour assurer leur domination dans le tem- a
 porel en l'ayant assurée dans le spirituel.
+Ne En un mot et en définitive j'accuse en effet le bloc, et
 à dans le bloc j'accuse capitalement le parti intellectuel
 1 moderne assez récemment aggloméré de vouloir assurer
 7100 et d'avoir commencé d'assurer par les moyens de la
@@ -619,6 +648,7 @@ renient, qui ne se veulent point donner pour ce qu'elles LA
 12 sont, qui se veulent donner pour des physiques.
 Hélas il [en] est bien incapable! quant
 à ceux de ses membres qui pensent à remonter aux
+causes premières (combien peu!)
 Ne pas remonter aux causes premières, mon cher
 
 à collaborateur, et même ne pas penser à remonter aux
@@ -644,7 +674,7 @@ Le sieurs belles propositions bien alignées, qui nous servi- 1}
 1 plusieurs qui admettent les propositions suivantes
 De. 1° les métaphysiques des diverses religions sont des
 contes de fées pour bébés sauvages
-hi. C'est ce que je nomme un raccourci de l'histoire
+hi. C'est là ce que je nomme un raccourci de l'histoire
 des religions. Nous ne sommes pas près de finir d'en
 7 entendre parler quand dans nos recherches de la situa-;
 tion faite à l'histoire nous en viendrons particulièrement
@@ -678,6 +708,8 @@ anciennes mythologies physiques et métaphysiques. Je
 5 dis les articles et les fractions d'articles qui nous sont
 à 1 directement apportés non point par les savants les plus
 
+égale done elLe à à
+
 1 notoires, je ne dis pas par les savants les plus renom-
 ; més, les plus célèbres, les plus glorieux: cela ne prouve
 généralement rien, sinon que généralement ce ne sont
@@ -695,7 +727,7 @@ qui sait lire, car naturellement il faut savoir lire, un
 et encore. — Mais il suffit de savoir lire un peu et ce
 n'est au plus qu'une question de langage. Pour mapart,: à
 
-; j'ai avec beaucoup d'intérêt un assez grand nombre
+; j'ai lu avec beaucoup d'intérêt un assez grand nombre
 Ù d'articles théoriques et de science pure sur l'élec- Ai
 tricité, ou peut-être faut-il dire sur les électricités,
 1 notamment sur les électricités nouvelles, articles con- (
@@ -718,6 +750,7 @@ comme ils disent, intégralement, c'est qu'ils ne se
 méfient pas des transpositions et qu'ils ne connaissent
 ‘point les langages et qu'ils n'ont pas appris à distinguer
 ï ce qui vient, dans une différence, totale, de la différence
+de langage, et de la différence de la réalité.
 tu Pour moi personnellement je me fais fort et je me
 chargerais, pourvu que j'eusse trente ou quarante ans
 devant moi, et que l'on voulût bien me rendre mon premier clerc, de répérer dans toutes ces théories moox dernes ou prétendues telles et d'en sortir notamment
@@ -771,7 +804,9 @@ pas qu'on a beau nier, qu'on fait tout de même de la
 1 tout de même de la religion, — que généralement ne
 À pas prendre certaines positions, ne pas occuper certaines situations, c'est infailliblement en prendre et en
 
-;. Je prends une comparaison, ce que l'on ne devrait
+occuper d'autres. ;.
+
+Je prends une comparaison, ce que l'on ne devrait
 4 jamais faire, parce qu'une comparaison altère toujours
 
 un peu la raison. Je prends une comparaison qui sem-
@@ -796,8 +831,9 @@ cinquante ans que je n'y ai pas goûté. Il se trompe. IL
 « en pense très exactement ceci. IL en a très exactement
 À cette opinion: Qu'il y a cinquante ans qu'il n'y a pas
 goûté. Cela me suffit. Ce monsieur est un végétarien
+endurci. Et il en va de même de la métaphysique. :
 
-: Ce qui résulte au contraire des admirables travaux de a
+Ce qui résulte au contraire des admirables travaux de a
 M. Duhem publiés dans la même Revue générale
 1 des mêmes Sciences pures et appliquées, entre tant
 1 d'autres enseignements capitaux, c'est que la marche
@@ -807,11 +843,13 @@ s'embranchent sur des physiques, n'est nullement ce”
 
 : 4 que les modernes veulent se la représenter et on ou.
 nous la représenter. En somme on nous dit qu'il y
-A aurait dans l'histoire du monde, au seuil du monde"
+A aurait eu dans l'histoire du monde, au seuil du monde"
 
 È moderne, et constituant comme l'introduction de ce,
 monde, une sorte d'explosion qui aurait été l'invention, (Ye
 l'imagination, réalisée, de la science moderne. Soudainement. Tout à coup. Et tout d'un coup. Disons le mot: à
+miraculeusement.
+Car ce qu'il y a de plus fort, je ne dirai point dans ce à
 débat, qui est si vaste, mais dans cette partie du débat,
 ce qu'il y a de plus singulier et soi-même de plus pro-: Ni
 digieux, c'est que l'idée moderne, exposée, affichée,
@@ -837,7 +875,7 @@ tendaïent introduire, à ce qu'ils étaient introduits ou
 prétendaient être introduits. Il semble bien qu'à cet en
 - égard au moins, à cet égard en particulier ils aient ni
 
-raison, contre eux-mêmes, qu'il n'y a pas un miracle,:
+raison, contre eux-mêmes, qu'il n'y a pas eu un miracle,:
 que l'introduction du monde moderne a été comme les
 modernes veulent que soient les introductions, que l'in- à
 troduction du monde et de l'esprit scientifique a été ce À
@@ -851,7 +889,7 @@ nommons des hypothèses, scientifiques, et des théories
 ou hypothèses métaphysiques au sens et dans la mesure
 où elles s'embranchent sur des théories ou hypothèses
 physiques, est, comme d'ailleurs le demandent expressément les physiques et les métaphysiques scientifiques
-modernes, une marche, une tradition, une légation sen-
+modernes, une marche, une tradition, une légation sensiblement continue.
 La seule difficulté qu'il y aurait peut-être serait seulement de trouver, dans la plupart des théories modernes,
 notamment dans celles qui nous sont contemporaines,
 sinon dans toutes, d'en trouver qui soient justement
@@ -890,7 +928,7 @@ appliquées, de la science et de l'industrie, serait non
 À pas que l'industrie serait de la science descendue, mais
 à que la science au contraire serait de l'industrie non pas ‘il
 tant montée, mais théorisée.
-Le monde a bien renoncer à ces « physiques » (hi
+Le monde a bien dû renoncer à ces « physiques » (hi
 malgré l'estime qu'il a conservée à leurs illustres
 auteurs, o Péguy, et il fait bien de renoncer, malgré
 1 leur autorité, à leurs « métaphysiques » aussi. Ils n'en
@@ -899,9 +937,9 @@ sont diminués en rien car ils avaient de bonnes raisons
 d'expliquer toutes choses comme ils le faisaient et nous
 en avons de meilleures pour /de] les expliquer différemment. Un homme n'a pas à rougir d'avoir été enfant
 une science non plus.
-Dans quel sens le monde a bien renoncer aux
+Dans quel sens le monde a bien dû renoncer aux
 physiques, en quel sens et dans quelle mesure nous-
-: mêmes y avons renoncé, ou renoncer, c'est ce que
+: mêmes y avons renoncé, ou dû renoncer, c'est ce que
 je viens d'essayer de dire assez faiblement, c'est ce que À
 nous essayerons de montrer quand nous en serons
 venus suivant le courant de nos recherches. Peut-être
@@ -921,7 +959,7 @@ ns. bénéfice, il faut bien se garder de faire ici une confu-
 à sion, téméraire, et de croire que, quand même nous
 (IE perdrions sur ce point particulier des physiques, les
 4 métaphysiques seraient liées au même sort et perdues,
-4 pour nous, par même. Le sort des métaphysiques
+4 pour nous, par là même. Le sort des métaphysiques
 n'est nullement lié au sort des physiques. Ce serait
 commettre l'erreur la plus grossière, et la plus barbare,
 — j'entends ce dernier mot très techniquement au sens
@@ -929,7 +967,7 @@ commettre l'erreur la plus grossière, et la plus barbare,
 À où l'entendaient les anciens Hellènes, — ce serait être
 inintelligent de cette sorte particulière qui se contrarie
 assez justement, — au sens de ajusté, — à la sorte dont
-les anciens Grecs étaient intelligents, — c'est ne pas
+les anciens Grecs étaient intelligents, — c'est ne pas pu
 entendre ce que parler veut taire que de s'imaginer
 qu'il y aurait une espèce de succession des métaphysiques, une tradition, une transmission linéaire, un progrès, un perfectionnement linéaire des métaphysiques
 défini ainsi que chaque métaphysique suivante ou bien ni
@@ -943,7 +981,8 @@ traiterait très exactement comme elle-même aurait traité
 sa précédente. De:
 Ce serait commettre l'erreur la plus grossière et pro- a
 prement la plus barbare que de s'imaginer que, en
-! que, une succession linéaire des métaphysiques ainsi pet
+matière de métaphysiques, il y aurait, et il n'y aurait ‘A !
+que, une succession linéaire des métaphysiques ainsi pet
 définie, soit linéaire discontinue en ce sens que chaque
 métaphysique précédente, la mettrait à zéro, elle-même
 absolue, totale et définitive jusqu'à l'heure du temps, à
@@ -966,6 +1005,7 @@ tive s'anéantirait instantanément, à un moment donné,.
 laissant la place parfaitement vide, et libre, devant la a
 métaphysique suivante, qui occuperait absolument tout,
 elle-même pour un temps totale et définitive. Et ainsi
+suite.
 Au contraire et de même, dans l'hypothèse du progrès linéaire continu, contraire comme continu, mais
 identique au titre de linéaire, chaque métaphysique À
 présente et présentement plus réellement définitive,
@@ -1077,7 +1117,7 @@ s'aller imaginer qu'une métaphysique moderne puisse
 ainsi remplacer totalement, suppléer bout pour bout
 une métaphysique antique dans le chœur universel, où
 aussi et aussi bien qu'une métaphysique antique
-païenne eût suppléer totalement la longue monodie
+païenne eût pu suppléer totalement la longue monodie
 hébraïque. Dans cet ordre ce qui vient est toujours
 unique, et ce qui manque, manque. Ce qui ne vient pas
 manque éternellement. Une race, un art, une œuvre,
@@ -1148,7 +1188,9 @@ d'Israël. Quiconque voudra parler de dieux et de beauté
 
 temporelle, de sagesse et de santé, d'harmonie et de
 
-; cité, temporelle, éternellement il faudra qu'il parle le il
+divine intelligence, de la destination de la fatalité, de la ;
+
+cité, temporelle, éternellement il faudra qu'il parle le il
 
 langage antique du peuple de Hellade. Quiconque
 
@@ -1181,13 +1223,17 @@ réelle, de temps et d'espace, de leur non homogénéité
 
 1 daire, d'un temps spatial, des données immédiates
 de la conscience, — généralement de toute réalité,
+d'action et de contemplation et de la relation de l'une A
+à l'autre, de matière et de mémoire et de la relation de à
 l'une à l'autre, particulièrement du corps et de l'esprit.
+et de la relation de l'un à l'autre, de l'effort enfin, et
 particulièrement de leffort musculaire, pour m'en
 1, référer au cours de cette année même, et aux leçons de
 ‘ces semaines mêmes, et aux leçons qui paraîtront pour
 
 ainsi dire en même temps que ce cahier, éternellement
 il faudra qu'il parle le langage nommé philosophie
+bergsonienne.
 
 C'est ce qui fait, c'est une des causes et des raisons
 essentielles pour laquelle on peut dire qu'il n'y a jamais
@@ -1226,11 +1272,11 @@ passer pour une métaphysique, pour une philosophie,
 , comme les autres, au même titre que les autres. Pour
 une métaphysique et pour une philosophie autonome,
 
-C'est pour cela, premièrement qu'il y a des étoiles, et
-deuxièmement que l'on peut dire qu'il n'y a jamais
+C'est pour cela, premièrement qu'il y a eu des étoiles, et
+deuxièmement que l'on peut dire qu'il n'y a jamais eu
 d'étoiles doubles au ciel de la philosophie. De même
 qu'aucun remplacement n'est admis, de même il n'a
-jamais été délivré de duplicatum. Il n'y a point de À.
+jamais été délivré de duplicatum. Il n'y a point là de À.
 chargés de cours et de suppléants. Il y a des airs qui À
 n'ont pas été joués; mais on n'a jamais joué deux
 fois le même air à l'humanité. Une voix qui donnerait une résonance, et que vous supposez n'exister pas, (
@@ -1359,6 +1405,7 @@ proposition que par une assimilation indue, qui esttrès
 D. ticiens du parti intellectuel moderne, — il ne suit
 : 0 nullement a priori, peut-être au contraire, qu'il y ait un
 0 progrès des théories, et surtout que ce progrès soit un
+progrès linéaire.
 Une métaphysique, une philosophie, un art, un peuple,
 40 une race, une culture est au contraire de l'ordre de
 si 11 l'événement. C'est un événement, qui arrive, ou qui
@@ -1388,7 +1435,7 @@ distinction réelle n'est aussi redoutable, — n'est aussi.
 redoutée, plus ou moins confusément, plus ou moins #4
 obscurément, plus ou moins inconsciemment ou con
 sciemment, — pour et par les fortifications imaginaires à
-et pour et par les trop réelles dominations du parti mo-
+et pour et par les trop réelles dominations du parti moderne intellectuel.
 
 Ce que je veux noter seulement pour aujourd'hui, ce à
 
@@ -1435,10 +1482,12 @@ De facto des techniques et des pratiques, mais qu'il y a des
 ‘El qui à pris particulièrement un sens tout particulier dans:
 un jeu, et dans le jeu qui est devenu comme le représen-
 +0 tant éminent et comme le symbole essentiel du jeu,
+comme le symbole même de la passion et de la tenta-
 14 tion du jeu, ce même jeu y étant appliqué, n'y servant
 à souvent que d'instrament à des superstitions de devineresse et à des essais de calculs de la destination, iln'y
 A a qu'un mot à dire: une métaphysique, une philosophie,
 412408 un art, une race, un peuple, une œuvre est une réussite.
+Va « NES
 
 Je n'emploie pas seulement ce mot dans son sens de
 4 jeu. Maïs je l'emploie dans son sens de jeu. Et ce n'est
@@ -1451,7 +1500,7 @@ ne peut faire le service d'une autre.
 Les quelques recouvrements que l'on pourrait signaler
 ou bien ne sont que des recouvrements apparents, ou
 bien n'intéressent pas la métaphysique et la philosophie.:
-Dans l'un et l'autre cas, ils n'établissent ni ne permettent aucunement d'établir qu'il y ait ni qu'il y ait
+Dans l'un et l'autre cas, ils n'établissent ni ne permettent aucunement d'établir qu'il y ait ni qu'il y ait eu
 un plwgrès linéaire des métaphysiques et des philosophies. Deux exemples pour aujourd'hui nous sufliront.: (ir
 Il est expressément vrai, comme on me l'opposera, que
 les arguments des Eléates helléniques ont attendu jusk qu'à ce jour pour trouver une réfutation, mettons pour
@@ -1502,20 +1551,21 @@ faiblesse, comme le défaut de l'armure, presque initial,
 (TA trouvé, sinon de tout le kantisme, au moins de toutle
 kantisme critique, ou de tout le criticisme kantiste, que
 cette assimilation et que ce parallélisme a été nié, cri-;
-à tiqué lui-même, qu'ainsi le critique a été critiqué, luimême, et qu'enfin nous sommes donc en présence
+à tiqué lui-même, qu'ainsi le critique a été critiqué, luimême, et qu'enfin nous sommes donc là en présence
 d'un fait nouveau, d'un fait acquis, une fois pour toutes,
 d'un progrès, comme il y en a dans la science.
 
 Mais c'est qu'en effet il ne s'agit plus ici de philosophie et de métaphysique: il s'agit, en effet, d'une
 science. Il s'agit de la science nommée psychologie. Il
 est vrai qu'une partie notable de l'Esthétique a été
-1 ruinée, surprise, déboutée, dépassée par une partie no-
+1 ruinée, surprise, déboutée, dépassée par une partie notable de l'Essai sur les données, et qu'il y a eu, qu'il y
 a en ce sens un fait acquis. Mais ce dépassement est un
 dépassement scientifique. C'est presque un dépassement
 . technique. Ce progrès linéaire est un progrès linéaire
 discontinu scientifique, ininterrompu si l'on veut. Ce
 1 n'est pas une théorie qui chasse une théorie. Car il ne \“UR
-1 s'agit point de théorie, mais de savoir en fait, en
+1 s'agit point là de théorie, mais de savoir en fait, en
+événement, comment jouent, comment fonctionnent,
 résultats, déterminés, de la connaissance psychoW logique. Et pour la part où il y aurait peut-être intercalation de théories, nous démontrerons en son temps
 AU qu'il ne s'agit plus d'un dépassement linéaire, mais,
 comme dans le cas précédent, comme dans le premier
@@ -1548,6 +1598,7 @@ LA d'avoir dépassé Platon. Je vais plus loin. J'ajoute
 qu'un homme cultivé, vraiment cultivé, ne comprend
 pas, ne peut pas même imaginer ce que cela pourrait
 bien vouloir dire que de prétendre, avoir dépassé
+Platon.
 11: Platon est, comme les autres. S'il n'était pas, ce n'est
 DU pas vous qui l'inventeriez. Vous pourriez y mettre tout
 11108 l'apparatus criticus que vous voudrez, assaisonné de
@@ -1572,6 +1623,7 @@ caires. La grande Renaissance, la Renaissance des
 quinzième et seizième siècles, celle enfin que nous nommons la Renaissance, sans plus, fut une véritable merveille dans l'histoire de l'humanité. Elle n'en était pas
 moins fort incomplète. Et nous pouvons voir aujour- LA
 d'hui, nous pouvons mesurer combien elle aura été À
+précaire.
 
 C'est pour cela que hous ne pouvons absolument pas
 compter sur les renaissances. Nous n'avons absolument
@@ -1579,6 +1631,7 @@ pas le droit de tabler sur elles pour précipiter les Mr:
 chutes, pour précipiter, pour souffrir, pour souhaiter
 les ruines et les pertes ni les morts. On sait ce que
 l'on perd. On ne sait jamais ce que l'on rattrapera. Ou
+plutôt on sait de certain premièrement qu'il y a un Au
 risque et que l'on n'est jamais assuré de retrouver rien,
 deuxièmement que ce que l'on retrouvera, que ce que
 
@@ -1602,7 +1655,7 @@ si la Grèce antique n'avait point prononcé une fois
 pour toutes la parole antiqué, par quelles misérables
 mixtures prétendues scientifiques, par quelles pauvres A
 combinaisons, scientifiques même véritablement, qui
-eût rien faire de comparable à cette invention merveilleuse.
+eût rien pu faire de comparable à cette invention merveilleuse.
 Ainsi des autres. Ainsi de tous les autres, du cartésien, du kantien, du bergsonien. Et ainsi, infiniment
 plus, du chrétien. Et infiniment autrement.
 De telles pertes sont irréparables. Une diminution
@@ -1621,7 +1674,7 @@ la grandeür et la force et la moelle de l'humanité, aura
 , commencé de ruinér dans les consciences un christianisme quinze et vingt fois séculaire (on peut compter
 : sommairement vingt siècles, parce que s'il y à la
 
-1 préparation de l'établissement, il y avait aussi une
+1 préparation de l'établissement, il y avait eu aussi une
 sotte d'incubation) alors nous verrons, et nous pourrons
 
 à mesurer ce que nous aurons perdu.
@@ -1690,6 +1743,7 @@ Remontons d'un siècle encore. Et pénétrant au cœur
 de la Renaissance française, et détendant un peu en
 tendresse de vers la sévérité de notre prose, nous obtiendrons d'un poète, comme il sied, et d'un autre gentilhomme, et d'un Vendômois, la formule admirable et
 plus belle que le grec, la formule française et Renaissance française, et qui porte son âge avec une admirable justesse, une formule de la Pléiade enfin, la formule je ne dirai pas autant définitive qu'initiale:
+Le temps s'en va, le temps s'en va, ma Dame,
 ï Las! le temps, non, mais nous, nous en allons.
 ï Quand les métaphysiques et les religions, quand les
 philosophies nous quittent, nous nous flattons de la
@@ -1731,7 +1785,7 @@ En catastrophe allant jusqu'à une espèce d'anéantissement
 peut-être total, ce n'est point seulement parce que cette
 
 fidélité au malheur est peut-être le plus beau spectacle
-1 que la pure humanité ait jamais présenter. C'est
+1 que la pure humanité ait pu jamais présenter. C'est
 4 peut-être, encore plus, et techniquement, ceci: Ce que
 Le nous admirons, et ce que nous aimons, ce que nous
 honorons, c'est ce miracle de fidélité, mais de fidélité

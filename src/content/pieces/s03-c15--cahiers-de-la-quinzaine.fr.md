@@ -5,19 +5,22 @@ lang: fr
 title: Cahiers de la Quinzaine
 author: anatole-france
 isAvertissement: false
-wordCount: 9863
+wordCount: 8592
 ---
 de Quinzaine
 
 8, rue de la Sorbonne, au rez-de-chaussée
 
 Nous mettons ce cahier dans le commerce. nous ASS
-FETES vendons un franc =".
+FETES vendons un franc
+
+eh ne LEE ONE =".
 
 Du même auteur, Calmann-Lévy éditeur, volumes à
 trois francs cinquante, en vente à la librairie des
 Le Crime de Sylvestre Bonnard.
 L'Étui de nacre.
+Le Jardin d'Épicure.
 Jocaste et le chat maigre.
 Le Livre de mon ami.
 Les Opinions de M. Jérôme Coignard.
@@ -34,6 +37,7 @@ d'après les journaux du jeudi 23 novembre 1899, le
 discours prononcé par Anatole France à l'inauguration
 de l'Émancipation, université populaire du quinzième
 arrondissement. Nous reproduisons aujourd'hui ce
+discours
 
 Citoyennes et citoyens,
 
@@ -63,7 +67,7 @@ et c'est en recherchant les causes de cette dépendance que nous pourrons imagin
 la rendre plus facile et plus douce. C'est parce que
 les découvertes des grandes lois physiques qui régissent les mondes ont été lentes, tardives, longtemps renfermées dans un petit nombre d'intelligences, qu'une morale barbare, fondée sur une
 fausse interprétation des phénomènes de la nature,
-a s'imposer à la masse des hommes et les soumettre à des pratiques imbéciles et cruelles.
+a pu s'imposer à la masse des hommes et les soumettre à des pratiques imbéciles et cruelles.
 Croyez-vous, par exemple, citoyens, que, si les
 savants avaient connu plus tôt la vraie situation du
 globe terrestre tournant en compagnie de quelques
@@ -71,9 +75,10 @@ autres globes, ses frères, autour d'un soleil qui nage
 lui-même dans l'espace infini, peuplé d'une multitude d'autres soleils, pères ardents et lumineux
 d'une multitude de mondes, pensez-vous que, si
 dans les siècles anciens un grand nombre d'hommes
-avaient cette juste idée de l'univers et y avaient
+avaient eu cette juste idée de l'univers et y avaient
 suffisamment attaché leur pensée, il eût été possible de les effrayer en leur faisant croire qu'il
 sous terre un enfer et des diables? C'est la science
+dit tu
 
 qui nous affranchit de ces grossières imaginations et
 
@@ -101,6 +106,7 @@ et accrue la force capitaliste, vous jugerez mieux des moyens qu'il faut employe
 
 lexemple de ces grands inventeurs qui n'ont
 asservi la nature qu'après l'avoir parfaitement
+observée.
 
 Vous étudierez les faits de bonne foi, sans parti pris ni système préconçu. Les vrais savants — et
 j'en vois ici — vous diront que la science veut garder son indépendance et sa liberté, et qu'elle ne se
@@ -131,6 +137,7 @@ le point où finit l'utile et où commence l'agréable?
 Une chanson, est-ce que cela ne sert à rien? La
 Marseillaise et la Carmagnole ont renversé les armées des rois et des empereurs. Est-ce qu'un sourire
 est inutile? Est-ce donc si peu de plaire et de
+charmer.
 
 Vous entendez parfois des moralistes vous dire
 qu'il ne faut rien accorder à l'agrément dans la vie.
@@ -155,13 +162,15 @@ nous offre du plaisir, nele refusons pas. Votre asso-
 avec des pensées utiles, des pensées agréables, qui
 sont utiles aussi. Elle vous fera connaître les grands
 
+poètes : Racine, Corneille, Molière, Victor Hugo,
+
 Shakespeare. Aïnsi nourris, vos esprits croîtront
 en force et en beauté.
 
 Et il est temps, citoyens, qu'on sente votre force,
 et que votre volonté, plus claire et plus belle, s'impose pour établir un peu de raison et d'équité dans
 un monde qui n'obéit plus qu'aux suggestions de
-l'égoïsme et de la peur. Nous avons ces derniers
+l'égoïsme et de la peur. Nous avons vu ces derniers
 temps la société bourgeoise et ses chefs incapables
 de nous assurer la justice, je ne dis pas la justice
 idéale et future, mais seulement la vieille justice
@@ -192,7 +201,7 @@ France pour la Célébration de Diderot.
 
 Nous publions ci-après, sur la copie de l'auteur, et
 avec son assentiment très bienveillant, plusieurs fragments de l'Histoire contemporaine. Les fragments que
-l'on lire n'ont jamais été réunis en volume.
+l'on va lire n'ont jamais été réunis en volume.
 
 — C'était au printemps de 1895, j'avais vingt ans.
 Nouveau venu à Paris, je traversais des temps difficiles. Cette nuit-là je m'étais étendu dans un taillis
@@ -206,8 +215,9 @@ avait les yeux tendres et le regard dur. Il examina
 minutieusement Jean Marteau et lui dit avec plus
 de surprise que de sympathie:
 — Vous dites que vous n'aviez pas mangé depuis
+trente-six heures ? —
 
-— C'est vrai, répondit Jean Marteau; je n'avais
+C'est vrai, répondit Jean Marteau; je n'avais
 pas mangé depuis trente-six heures. Mais j'avais
 tort. Il n'est pas convenable de manquer de pain.
 C'est une incorrection. La faim devrait être un
@@ -218,6 +228,7 @@ six mois de prison les gens qui n'ont pas de moyens
 Anatole France de subsistance. Le vagabondage, dit le Code, est
 l'état des vagabonds, des gens sans aveu, qui n'ont
 ni domicile certain ni moyens de subsistance et qui
+n'exercent habituellement aucun métier, aucune
 profession. Ce sont de grands coupables.
 — Il est remarquable, dit M. Bergeret, que l'état
 de ces vagabonds, passibles de six mois de prison
@@ -242,7 +253,7 @@ d'assurer à chacun ce qui lui revient, au riche sa
 richesse et au pauvre sa pauvreté.
 
 — J'ai médité la philosophie du droit, dit M. Bergeret, et j'ai reconnu que toute la justice sociale
-reposait sur ces deux axiomes: Le volest condamnable. Le produit du volest sacré. Ce sont les
+reposait sur ces deux axiomes: Le volest condamnable. Le produit du volest sacré. Ce sont là les
 principes qui assurent la sécurité des individus et
 maintiennent l'ordre dans l'État. Si l'un de ces
 principes tutélaires était méconnu, la société tout
@@ -277,8 +288,9 @@ qu'une action punie est une action punissable. J'ai
 ou en Cour d'assises, que le coupable et le juge
 s'accordent parfaitement sur les idées de bien et de
 mal. Ils ont les mêmes préjugés, et une morale
+commune. » —
 
-— Il n'en saurait être autrement, dit Jean Marteau. Un malheureux qui a volé à un étalage une
+Il n'en saurait être autrement, dit Jean Marteau. Un malheureux qui a volé à un étalage une
 saucisse ou une paire de souliers n'a pas pour cela
 
 pénétré d'un regard profond et d'un esprit intrépide
@@ -288,8 +300,9 @@ l'origine des Codes, ceux-là sont incapables de voler
 un centime.
 
 — Mais enfin, dit M. Goubin, il y a des lois
+justes. —
 
-— Croyez-vous? demanda Jean Marteau.
+Croyez-vous? demanda Jean Marteau.
 
 — M. Goubin a raison, dit M. Bergeret. Il y a
 des lois justes. Mais la loi, étant instituée pour la
@@ -334,7 +347,7 @@ compter que s'il fait paraître une morale supérieure
 et soulèvera l'indignation générale, Car nous appelons immoralité toute morale qui n'est point la
 nôtre. Tous ceux qui ont apporté un peu de bonté
 nouvelle au monde essuyèrent le mépris des honnêtes gens. C'est bien ce qui est arrivé au président
-Magnaud. » J'ai ses jugements réunis en un petit volume
+Magnaud. » J'ai là ses jugements réunis en un petit volume
 et commentés par Henry Leyret. Ces jugements,
 quand ils furent prononcés, indignèrent les magistrats austères et les législateurs vertueux. Ils témoignent de l'esprit le plus élevé et de l'âme la plus
 tendre. Ils sont pleins de pitié, ils sont humains,
@@ -355,8 +368,9 @@ infiniment plus faciles à pratiquer quand on ne
 manque de rien, que lorsqu'on est dénué de tout. »
 
 « Ce qui ne peut étre épité ne saurait être
+uni. » «
 
-« Pour équitablement apprécier le délit de l'indigent, le juge doit, pour un instant, oublier le
+Pour équitablement apprécier le délit de l'indigent, le juge doit, pour un instant, oublier le
 bien-être dont il jouit, afin de s'identifier autant
 que possible avec la situation lamentable de l'être
 abandonné de tous. »
@@ -372,7 +386,7 @@ sa santé ou sa vie au profit exclusif du patron, lequel ne peut compromettre qu
 
 Il y a environ dix ans, peut-être plus, peut-être
 moins, je visitai une prison de femmes. C'était un
-ancien château construit sous Henri et dont les
+ancien château construit sous Henri IV et dont les
 hauts toits d'ardoise dominaient une sombre petite
 ville du Midi, au bord d'un fleuve. Le directeur de
 cette prison paraissait toucher à l'âge de la retraite;
@@ -395,6 +409,7 @@ caractéristiques, que le strabisme était fréquent
 parmi elles, que c'étaient des dégénérées, et qu'il
 s'en trouvait bien peu qui ne fussent marquées
 des stigmates du crime, ou tout au moins du
+délit.
 
 Le directeur secoua lentement la tête. Je vis bien
 qu'il n'était guère accessible aux théories des médecins criminalistes et qu'il demeurait persuadé
@@ -419,8 +434,9 @@ meilleurs en les faisant souffrir, il épargnait le plus
 qu'il pouvait les souffrances à ces malheureuses.
 Je ne sais s'il avait des sentiments religieux, mais
 il n'attachait aucune signification morale à l'idée
+d'expiation. —
 
-— J'interprète le règlement, me dit-il, avant de
+J'interprète le règlement, me dit-il, avant de
 l'appliquer. Et je l'explique moi-même aux détenues. Le règlement prescrit, par exemple, le silence
 absolu. Or, si elles gardaient absolument le silence,
 elles deviendraient toutes idiotes ou folles. Je pense,
@@ -459,7 +475,9 @@ affolées dontles plateauxse choquaient comme des
 cymbales. Cette déesse tournait la pointe de son
 glaive contre une petite malade couchée dans un
 lit de fer, sur un matelas aussi mince qu'une serviette pliée. On eût dit un enfant.
-— Eh bien! cela mieux? demanda le docteur
+— Eh bien! cela va mieux? demanda le docteur
+Cabane.
+— Oh ! oui, monsieur, beaucoup mieux.
 
 Et elle sourit.
 
@@ -475,6 +493,9 @@ Et nous passâmes.
 — Pour quel délit a-t-elle été condamnée?
 
 — Ce n'est pas pour un délit, c'est pour un
+crime.
+
+— Infanticide.
 
 Au bout d'un long corridor, nous entrâmes dans
 une petite pièce assez gaie, toute garnie d'armoires,
@@ -484,7 +505,7 @@ une autre, très bien faite, cherchait une clef dans
 un trousseau pendu à sa ceinture. J'aurais cru volontiers que ce fussent les filles du directeur. IL
 m'avertit que c'étaient deux détenues.
 
-— Vous n'avez pas qu'elles ont le costume de
+— Vous n'avez pas vu qu'elles ont le costume de
 la maison?
 
 Je ne l'avais pas remarqué, sans doute parce qu'elles ne le portaient pas comme les autres.
@@ -496,8 +517,9 @@ plus petits, laissent voir leurs cheveux.
 bien difficile d'empêcher une femme de montrer
 ses cheveux, quand ils sont beaux. Celles-ci sont
 soumises au régime commun et astreintes au
+travail. —
 
-— Que font-elles?
+Que font-elles?
 
 — L'une est archiviste et l'autre bibliothécaire.
 
@@ -528,7 +550,7 @@ surveillant l'ordre de lui amener la détenue
 que je n'ai point préparé, je vous prie de le croire,
 et qui vous inspirera sans doute des réflexions
 neuves sur les délits et les peines. Ce que vous allez
-voir et entendre, je l'ai et entendu cent fois
+voir et entendre, je l'ai vu et entendu cent fois
 
 . dans ma vie.
 
@@ -561,12 +583,14 @@ Je demandai ce qu'elle avait fait, celle-là.
 — 503. Elle était servante chez des cultivateurs…
 Elle a volé un tablier à ses maîtres... Vol domesti-
 . que. Vous savez, la loi punit sévèrement le vol
+domestique.
+RUN an Lis es AN —
 
-— J'ai vu, dit Jean Marteau, des juges intègres.
+J'ai vu, dit Jean Marteau, des juges intègres.
 Ce fut en peinture. J'avais passé en Belgique pour
 échapper à un magistrat curieux, qui voulait que
 j'eusse comploté avec des anarchistes. Je ne connaissais pas mes complices et mes complices ne me
-connaissaient pas. Ce n'était pas une difficulté
+connaissaient pas. Ce n'était pas là une difficulté
 pour ce magistrat. Rien ne l'embarrassait. Rien ne
 l'instruisait et il instruisait toujours. Sa manie me
 parut redoutable. Je passai en Belgique et je m'arrétai à Anvers, où je trouvai une place de garçon
@@ -579,7 +603,7 @@ juges, chevelus et barbus, portent, comme les rois
 des vieilles Bibles flamandes, une coiffure bizarre
 et magnifique qui tient à la fois du bonnet de nuit
 et du diadème. Leurs robes de brocart sont toutes
-fleuries. Le vieux maître a leur donner un air de
+fleuries. Le vieux maître a su leur donner un air de
 
 Anatole France gravité, de calme et de douceur. Leurs chevaux sont doux et calmes comme eux. Pourtant ils n'ont, ces juges, ni le même caractère ni la même doctrine.
 
@@ -602,11 +626,14 @@ du scribe est lente et l'esprit des hommes est agile
 et leur destinée mouvante. É du
 
 Et ces deux bons vieillards poursuivirent leur
+entretien
 PREMIER JUGE. — La loi est stable.
 
 SECOND JUGE. — En aucun moment la loi n'est
+fixée.
 
 PREMIER JUGE. — Procédant de Dieu, elle est
+immuable.
 
 SECOND JUGE. — Produit naturel de la vie
 sociale, elle dépend des conditions mouvantes de
@@ -647,6 +674,7 @@ permis et de ce qui nous est défendu, le savetier de
 
 PREMIER JUGE. — Les premières lois nous furent révélées par la Sagesse infinie. Une loi est
 d'autant meilleure qu'elle est plus proche de cette
+source.
 SECOND JUGE. — Ne voyez-vous point qu'on en
 fait chaque jour de nouvelles, et que les Constitutions et les Codes sont différents selon les temps et
 selon les contrées?
@@ -713,6 +741,7 @@ quand nous serons libres d'agir à nos guises, nous
 vivrons sous des lois comme des hommes, et nous
 nous donnerons le plaisir d'emprisonner, de pendre
 et de rouer nos semblables. Nous serons des êtres
+moraux. Cela se connaîtra aux prisons, aux
 et aux estrapades qui se dresseront dans nos villes.
 Il y aura des chevaux législateurs. Qu'en penses-tu,
 
@@ -727,8 +756,9 @@ police des villes. Je voudrais qu'alors les lois des
 chevaux fussent chevalines, je veux dire favorables aux chevaux, et pour le bien hippique.
 
 — Comment l'entends-tu, Roussin? demanda
+Blanchet. —
 
-— Je l'entends comme il faut. Je demande que
+Je l'entends comme il faut. Je demande que
 4 les lois assurent à chacun sa part de picotin et sa
 
 place à l'écurie; et qu'il soit permis à chacun d'aimer à son gré, durant la saison. Car il y a temps
@@ -746,7 +776,8 @@ devront maintenir cet ordre adorable.
 
 — Mais es-tu bien sûr, ami, demanda Roussin, que ces maux viennent du cheval céleste qui
 nous a créés, et non pas seulement de l'homme, sa
-— Les hommes sont les ministres et les anges
+créature inférieure ? —
+Les hommes sont les ministres et les anges
 du cheval céleste, répondit Blanchet. Sa volonté
 est manifeste dans tout ce qui arrive. Elle est bonne.
 Puisqu'il nous veut du mal, c'est que le mal est un
@@ -758,8 +789,11 @@ par édits, arrêts, décrets, sentences et ordonnances,
 pour complaire au cheval céleste. » Il faut, Roussin, ajouta Blanchet, il faut que tu
 aies une tête d'onagre, puisque tu ne comprends
 pas que le cheval a été mis au monde pour souffrir,
-que s'il ne souffre pas, il en sens contraire de.
+que s'il ne souffre pas, il va en sens contraire de.
 ses fins, et que le cheval céleste se détourne des
+chevaux heureux. »
+
+LA MORALE
 
 Ayant pénétré plusieurs pensées de mon chien (.
 
@@ -771,7 +805,7 @@ en s'approchant et deviennent énormes quand ils
 sont sur moi. Moi non. Je demeure toujours aussi
 grand partout où je suis.
 
-Quand le maître me tend sous la table sa nourriture, qu'il mettre dans sa bouche, c'est pour me
+Quand le maître me tend sous la table sa nourriture, qu'il va mettre dans sa bouche, c'est pour me
 tenter et me punir si je succombe à la tentation.
 Car je ne puis croire qu'il se prive pour moi.
 
@@ -792,6 +826,7 @@ deviner la pensée du maître.
 Manger est bon. Avoir mangé est meilleur. Car
 l'ennemi qui vous épie pour prendre votre nourriture est prompt et subtil.
 Tout passe et se succède. Moi seul je demeure.
+VIII
 Je suis toujours au milieu de tout, et les hommes,
 les animaux et les choses sont rangés, hostiles ou
 favorables, autour de moi.
@@ -808,6 +843,7 @@ qu'il est puissant et terrible.
 Une action pour laquelle on a été frappé est une
 mauvaise action. Une action pour laquelle on a
 reçu des caresses ou de la nourriture est une bonne
+action.
 
 A la tombée de la nuit des puissances malfaisantes rôdent autour de la maison. J'aboie pour que
 le maître averti les chasse.
@@ -837,6 +873,7 @@ qu'un petit nombre. Les portes sont de grands fétiches qui n'obéissent pas vol
 La vie d'un chien est pleine de dangers. Et pour
 éviter la souffrance, il faut veiller à toute heure,
 pendant les repas, et même pendant le sommeil.
+XVIII
 On ne sait jamais si l'on a bien agi envers les
 
 hommes. Il faut les adorer sans chercher à les comprendre. Leur sagesse est mystérieuse.
@@ -856,13 +893,19 @@ Je n'aime pas les enfants qui, se cherchant, se
 fuyant, courent et poussent de grands cris dans les
 rues. Le monde est plein de choses hostiles et redoutables.
 
+« ARR RTE Le ARR ARR
+
+een ERA AU Un Aire
+
 Enfin nos abonnés seront heureux d'avoir en ce format
 de volume le discours prononcé par M. Anatole France,
 membre de l'Académie française, Président de la Section du quartier de la Porte-Dauphine (seizième arrondissement), à l'assemblée générale extraordinaire, du
 Ligue française pour la défense
 des Droits de l'Homme et du Citoyen.
-Comme le porte le procès-verbal de la méme assemblée, le discours que l'on relire a été affiché par les
+Comme le porte le procès-verbal de la méme assemblée, le discours que l'on va relire a été affiché par les
 soins de la Ligue.
+
+Citoyens,
 
 Il y a un petit conte de nourrice qu'on retrouve
 chez tous les peuples. C'est celui du lutteur merveilleux. Dans une version lorraine, je crois, de
@@ -878,6 +921,7 @@ griffes horribles. Pourtant ils furent vaincus, et
 voici qu'ils renaissent, pour une autre lutte, avec
 des plumes lisses, un air de familiarité, une voix
 domestique et paisible. (Rires prolongés) Quelle
+merveilleuse transformation !
 
 Sous leur première figure, il vous en souvient,
 citoyens, c'étaient des Hippogriffes et des
@@ -912,7 +956,7 @@ disait-on, n'a plus que la ressource de se loger dans
 la dent creuse de l'ogre. » (Rires)
 
 Comment, en si peu de temps, les nationalistes
-ont-ils changer si complètement de mœurs et de
+ont-ils pu changer si complètement de mœurs et de
 langage? Ils ne sont plus reconnaissables; ils ne
 veulent plus tuer personne; ils ne parlent plus
 
@@ -922,6 +966,7 @@ les chapeaux. (Rires) Lisez leurs affiches. Vous
 serez bien surpris: il n'y est question ni de guerres,
 ne parle là-dedans que de liberté, de tolérance,
 d'économies et de réduction du service militaire.
+On se contente de souhaiter un changement de
 ministère. Et ce n'est pas là, sans doute, une profonde pensée. (Rires et applaudissements) On ne
 dit pas du tout dans ces placards qu'on renversera
 la République, on y dit même qu'on la réformera.
@@ -930,6 +975,8 @@ les nationalistes sont devenus républicains. Il en
 est de radicaux pour les électeurs radicaux, de
 socialistes pour les électeurs socialistes, de libertaires pour les électeurs libertaires. (Applaudissements répétés) En cherchant bien, on découvrirait des candidats qui se disent impérialisies
 nationalistes républicains et des candidats qui se
+
+disent monarchistes nationalistes républicains.
 
 (Applaudissements et rires)
 
@@ -962,8 +1009,10 @@ liberté, c'est la liberté pour les moines d'échapper
 les enfants dans la haine et le mépris de la société
 laïque, et s'ils vantent la tolérance, c'est qu'ils prétendent obliger la République à tolérer les attentats
 des moines. (Applaudissements enthousiastes et
+répétés)
 
 Ils sont les candidats des moines de toute robe,
+noirs, blancs,
 etraisins secs. Leur liberté a un nom. C'est la
 liberté Falloux. Ils sontles candidats de ces moines
 qui ont dévoré l'Italie, dévoré l'Espagne, et que la
@@ -979,6 +1028,7 @@ civile dans la nation qui les avait accueillis.
 Ils sont les candidats des moines qui, pour payer
 
 les frais des pieuses candidatures, mendient à leur
+manière antique, amplement, universellement,
 catholiquement. Ils sont les candidats de la Pairie
 Romaine. (Applaudissements répétés et rires) Ils
 sont les candidats de ce cléricalisme violent et
@@ -1010,6 +1060,7 @@ première cité. Il faut plaindre le parti politique
 qui n'a pas ses utopistes. Des rêves généreux.
 sortent les réalités bienfaisantes. L'utopie est le
 principe de tout progrès et l'esquisse d'un avenir
+meilleur. (Applaudissements répétés)
 
 Vous voterez pour les candidats de la raison et
 de la science, de la paix et de la justice, des nobles
@@ -1050,12 +1101,15 @@ première édition le jeudi premier mai 1902
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
+demeurent libres.
+
+Nous servons
 
 des abonnements de souscription à cent francs;
 des abonnements ordinaires à vingt francs;.
 et des abonnements de propagande à huit francs.
 
-Il sans dire qu'il n'y a pas une seule différence
+Il va sans dire qu'il n'y a pas une seule différence
 de service entre ces différents abonnements. Nous voulons seulement que nos cahiers soient accessibles à tout
 le monde également.
 
@@ -1068,6 +1122,7 @@ Nous ne consentons des abonnements de propagande.
 que pour la France et pour la Belgique.
 
 Nos cahiers étant très pauvres, nous ne servons plus
+d'abonnements gratuits.
 
 Nous acceptons que nos abonnés paient leur abonnement par mensualités de un ou deux francs.
 
@@ -1081,6 +1136,7 @@ M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous
 les jours de la semaine, le dimanche excepté, — de
 huit heures à onze heures et de une heure à sept
+heures.
 
 M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction le jeudi soir de deux heures à cinq heures.

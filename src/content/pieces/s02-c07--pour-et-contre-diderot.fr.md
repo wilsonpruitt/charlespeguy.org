@@ -5,11 +5,12 @@ lang: fr
 title: Pour et contre Diderot
 author: charles-peguy
 isAvertissement: false
-wordCount: 2440
+wordCount: 2369
 ---
 La Petite République datée du mardi 31 juillet donnait le texte du discours prononcé l'avant-veille à la
 salle Wagram par Anatole France pour la célébration
 de Diderot
+Citoyens,
 
 Des maîtres, qui sont nos amis, viendront ici nous
 parler de Diderot philosophe et de Diderot savant. Ce
@@ -48,10 +49,16 @@ dresser des tables et de les définir, de converser avec
 ceux de qui on avait obtenu des mémoires, et (précaution presque indispensable) de rectifier dans de longset
 fréquents entretiens avec les uns ce que d'autres avaient
 imparfaitement, obscurément et quelquefois infidèlement
+exprimé.
+
+Et Diderot ajoute
 
 On enverra des dessinateurs dans les ateliers; on
 prendra l'esquisse des machines et des outils; on
 n'omettra rien de ce qui peut les montrer distinctement
+aux yeux.
+
+Citoyens,
 
 l'heure où les ennemis coalisés de la science, de la
 paix, de la liberté s'arment contre la République et
@@ -64,6 +71,7 @@ la mémoire de ce philosophe qui enseigna aux hommes
 le bonheur par le travail, la science et l'amour et qui,
 tourné tout entier vers l'avenir, annonça l'ère nouvelle,
 l'avènement du prolétariat dans le monde pacifié et
+consolé.
 
 Son regard pénétrant a discerné nos luttes actuelles
 
@@ -85,7 +93,7 @@ qu'on paye au jour la journée. Cette espèce d'hommes
 
 forme la pius grande partie d'une nation; c'est son sort
 qu'un bon gouvernement doit avoir principalement en
-vue. Si le journalier est misérable, la nation est misé-
+vue. Si le journalier est misérable, la nation est misérable. »
 
 Est-ce trop de dire après cela que Diderot dont nous
 célébrons aujourd'hui la mémoire, Diderot mort depuis
@@ -104,6 +112,7 @@ Le Socialiste (1) du 5 août publiait dans sa Semaine
 le commentaire suivant
 Les journaux « socialistes » ont fait les honneurs de leurs +4
 colonnes au panégyrique de Diderot prononcé par le
+« socialiste » Anatole France.
 Le discours est joli. IL s'y trouve une belle citation, où
 l'auteur du Supplément au voyage de Bougainville définit
 le « journalier » de son temps, celui qui devait bientôt
@@ -123,6 +132,7 @@ Quand c'est précisément l'essor de l'industrie, à
 prise de possession du pouvoir politique par le Tiers, qui
 a achevé de dégager du milieu économique le type de
 « l'ouvrier libre entièrement séparé des moyens de production et ne vivant exclusivement que du travail de ses
+bras.
 
 Confondre avec le mouvement « socialiste » la préparation de la victoire de la bourgeoisie révolutionnaire, qui seule
 a fait naître les conditions où pouvait plus tard se produire le socialisme, c'est ce qui vraiment n'est pas permis
@@ -132,6 +142,7 @@ Le prospectus est de novembre 1750.
 
 Nous lisons de d'Alembert dans le Discours préliminaire des éditeurs à l'Encyclopédie
 — Tout nous déterminait donc à recourir aux
+ouvriers.
 
 Mais il est des métiers si singuliers et des manœuvres
 si déliées, qu'à moins de travailler soi-même, de mouvoir une machine de ses propres mains, et de voir
@@ -141,9 +152,12 @@ main à l'œuvre; se rendre, pour ainsi dire, apprenti et
 faire soi-même de mauvais ouvrages pour apprendre
 aux autres comment on en fait de bons.
 
+Plus loin
+
 On a envoyé des dessinateurs dans les ateliers. On a
 pris l'esquisse des machines et des outils; on n'a rien
 omis de ce qui pouvait les montrer distinctement aux
+yeux.
 
 septième cahier de la deuxième série
 Mais ce travail, — celui de d'Alembert lui-même
@@ -163,7 +177,7 @@ et dont il s'est acquitté avec beaucoup de soin, ilena
 joint un autre qui ne l'est pas moins, —
 Enfin les noms de ces amateurs et ouvriers
 .. M. Le Romain, ingénieur en chef de l'île de la Grenade, a donné toutes les lumières nécessaires sur les
-sucres, et sur plusieurs autres machines qu'il a
+sucres, et sur plusieurs autres machines qu'il a eu
 occasion de voir et d'examiner dans ses voyages, en
 philosophe et en observateur attentif.
 M. Venelle, très versé dans la physique et dans la
@@ -176,19 +190,23 @@ de l'Encyclopédie qu'il a toutes revues et presque
 toutes dessinées; de la lutherie en général, et de la
 facture de l'orgue, machine immense qu'il a détaillée
 sur les mémoires de M. Thomas, son associé dans ce
+travail.
 M. Rogeau, habile professeur de mathématiques, a
 fourni des matériaux sur le monnayage, et plusieurs
 figures qu'il a dessinées lui-même ou auxquelles il a
+veillé.
 
 On juge bien que sur ce qui concerne l'imprimerie et
 
 la librairie, les libraires associés nous ont donné par
 eux-mêmes tous les secours qu'il nous était possible de
+désirer.
 
 M. Prevost, inspecteur des verreries, a donné des
 lumières sur cet art important.
 
 La brasserie a été faite sur un mémoire de M. Longchamp, qu'une fortune considérable et beaucoup d'aptitude pour les lettres n'ont point détaché de l'état de ses
+pères.
 
 M. Buisson, fabricant de Lyon, et ci-devant inspecteur
 des manufactures, a donné des mémoires sur la teinture, sur la draperie, sur la fabrication des étoffes
@@ -222,6 +240,8 @@ M. Fournier, très habile fondeur de caractères d'imprimerie, en a fait autant 
 
 M. Favre a donné des mémoires sur la serrurerie,
 taillanderie, fonte des canons, etc., dont il est bien
+instruit.
+Mallet, potier d'étain, à Melun, n'a rien laissé
 désirer sur la connaissance de son art.:.
 
 M. Hill, Anglais de nation, a communiqué une verrerie
@@ -246,11 +266,15 @@ ils peuvent les rédiger. Mais toutes les fois qu'ils nous
 erwoient des renseignements pour ainsi dire instantanés,
 Res mieux vaut nous écrire privément et laisser au citoyen
 rédacteur le soin d'exercer son métier.
+
+Nos cahiers ne sont pas mis séparément dans le commerce, nous ne les vendons qu'à nos abonnés.
+
 La rédaction. et l'administration des cahiers sont
 installées 16, rue de la Sorbonne, au second.
 a M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration tous les jours de la
 semaine, le dimanche excepté, — le matin de dix
+onze heures.
 M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction
 le jeudi soir de deux heures à cinq heures et de pa.
@@ -264,6 +288,13 @@ Adresser à M. Charles Péguy, gérant des cahiers,
 rue de la Sorbonne, Paris, la correspondance de
 rédaction et d'institution. Toute correspondance d'administration adressée à M. Péguy peut entraîner pour
 la réponse un retard considérable.
+
+Nous prions instamment ceux de nos abonnés qui
+demeurent à Paris de vouloir bien venir nous voir,
+quand ils ont affaire à nous. La correspondance écrite
+est beaucoup plus onéreuse, moins commode et moins
+exacte que l'entretien le plus bref.
+
 Nos collections de la première série sont toutes
 épuisées. Nous prions ceux de nos abonnés qui ont des
 exemplaires en double ou qui ne tiennent pas à garder.
@@ -278,8 +309,10 @@ Nous faisons dans nos bureaux les plus fortes réductions usuelles, c'est-à-dir
 
 exactement aux prix de l'Odéon.
 Nous envoyons franco à domicile à Paris aux mêmes
+conditions.
 Nous envoyons franco à domicile en province et à
 l'étranger aux prix marqués pour toute commande
+inférieure à onze francs.
 Nous envoyons franco à domicile en province et
 l'étranger avec les plus fortes réductions usuelles, Me
 c'est-à-dire exactement aux prix de l'Odéon, pour toute 2: 2808

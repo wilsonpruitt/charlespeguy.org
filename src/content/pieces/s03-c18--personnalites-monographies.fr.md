@@ -5,14 +5,16 @@ lang: fr
 title: Personnalités. Monographies
 author: charles-peguy
 isAvertissement: false
-wordCount: 18599
+wordCount: 17631
 ---
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
 
 Nous avons publié dans le treizième cahier de la
+deuxième série .:
 
-.: Dossier.— Jean Grave et Urbain Gohier, par Ludovie
+Dossier.— Jean Grave et Urbain Gohier, par Ludovie
+Marchand.
 
 Ce dossier nous fit avoir une rectification, brève,
 d'Urbain Gohier, que nous avons publiée dans le
@@ -38,10 +40,13 @@ laïques et aux trahisons qui s'ensuivent. Il estindispensable que socialistes n
 
 parmi nous les aventures des radicaux.
 
-« M. Urbain Gohier a quitté l'Aurore. Ce départ est
+DOSSIER «
+
+M. Urbain Gohier a quitté l'Aurore. Ce départ est
 moraiement un événement considérable. M. Gobhier
 représentait tout un esprit, toute une méthode. Les
 circonstances de ce départ sont particulièrement
+instructives.
 À Nos anciens abonnés n'ont pas oublié que nos cahiers
 sont des cahiers d'enregistrement. Nous reproduisons
 ci-après, pour mémoire, plusieurs pièces de ce procès
@@ -61,6 +66,7 @@ venais de collaborer à l'Emancipation.
 : Malon m'encouragea et me promit fraternellement son
 
 concours pour les cas — à prévoir — où ma maigre science
+sociologique se trouverait en défaut.
 
 Il mit, toutefois, à ce concours, une condition dont j'appréciai la justesse et à laquelle, depuis cette époque, je me
 suis conformé du mieux que j'ai pu.
@@ -108,11 +114,13 @@ ses positions plus tard — des colères et des rancunes?
 La République tirée du danger que le nationalisme lui
 fait courir, il sera temps, si l'on en éprouve le besoin, de
 se redire, plus ou moins gentiment, en famille, ses quatre
+vérités.
 
 Pour faire échec au scandaleux succès d'un Drumont,
 d'un de Solages et de cent autres pétris de même farine,
 il n'est pas même nécessaire de connaître le degré de
 républicanisme de leurs concurrents: ils ne peuvent être
+pires.
 
 Je ne voudrais pas, pour ma part, qu'on püt me reprocher
 d'avoir contribué — n'eüt-ce été que par mon abstention—
@@ -125,6 +133,7 @@ idées. Loin de là! Je le juge avec moins de sévérité que
 d'autres, voilà tout. Je suis le juré que sa responsabilité
 effraie, que son droit de vie et de mort épouvante et quia
 plutôt tendance à chercher et à trouver les circonstances
+atténuantes.
 
 Jaurès manque de caractère; c'est un improvisateur plus
 éloquent que profond et qui se grise lui-même au vin capiteux de sa parole; c'est le contraire d'un homme d'action;
@@ -139,6 +148,8 @@ pour Jaurès que je vote. C'est contre de Solages.
 - Et ce que je ferais dans le Tarn, je le ferais ouvertement
 dans toutes les circonscriptions où la situation est pareille.
 Ce qui ne m'empécherait pas de souhaiter et d'attendre
+
+mieux.
 
 Voilà ma petite consultation donnée — pour ce qu'elle vaut. Il n'est pas mauvais que chacun dise ce qu'il pense.
 -
@@ -162,8 +173,10 @@ sur le personnel socialistes, nous nous mettions tout
 d'un coup à publier des avis contradictoires.
 Après votre article de vendredi matin, si vous aviez
 été le rédacteur et moile directeur, je vous aurais donné
+congé.
 
 C'est vous le directeur et moi le rédacteur: je m'en
+vais.
 
 Pas un de nos lecteurs ne comprendrait une autre
 décision de ma part; et tous ont senti que votre article
@@ -175,6 +188,7 @@ Urbain Gobhier, s'il avait été le directeur, m'aurait donné
 mon congé.
 
 C'est une manière peu banale de respecter la liberté
+d'autrui.
 Urbain Gohier ne croit pas pouvoir me permettre de dire
 ce que je veux dans le journal que j'ai créé et où je lui ai
 laissé dire tout ce qu'il a voulu.
@@ -186,13 +200,15 @@ plus conciliante.
 
 Urbain Gohier parle « avis contradictoires ». De qui
 done est venue la contradiction? C'est ce qu'il importe
+d'examiner.
 
 Le 15 juillet 1907, sous ce titre: « Liberté de Conscience
 j'appréciais, le premier ici, la conduite de Jaurès au sujet
 de la première communion de sa fille et je concluais en ces
+termes
 Eh bien! voilà qui est entendu: Jaurès a été trop
 faible; Jaurès a manqué de volonté et de caractère;
-Jaurès n'a pas avoir cet héroïsme obscur de tous les
+Jaurès n'a pas su avoir cet héroïsme obscur de tous les
 instants que je vous souhaite comme je me le souhaite
 à moi-même; Jaurès a tort!
 
@@ -205,7 +221,7 @@ Il me semble bien que je ne parle pas très différemment
 aujourd'hui et que si je suis en contradiction avec quelqu'un,
 ce n'est pas avec moi-même.
 
-J'aurais demander qu'on s'entint à cette note. Je nele
+J'aurais pu demander qu'on s'entint à cette note. Je nele
 voulus pas. Urbain Gohier vint après moi et fit la question
 sienne: on sait dans quelle mesure.
 
@@ -224,11 +240,12 @@ temps qui vient à bout de tout.
 Urbain, Gohier a peu à peu et, je n'en doute pas, dans les
 meilleures intentions du monde, transformé le journal dont
 j'avais rêvé de faire une tribune idéale de liberté, d'humanité, de vérité, de justice, en une chaire de violence et de
+haine.
 
 Si je n'ai pas rompu avec mes affections les plus chères,
 on ne peut pas le lui reprocher,
 
-J'ai beau expliquer à maintes reprises que les articles
+J'ai eu beau expliquer à maintes reprises que les articles
 publiés dans l'Aurore n'engageaient que leurs signataires
 on a persisté à nous solidariser tous.
 Combien de fois ai-je essayer de raccommoder les
@@ -274,6 +291,7 @@ Gohier se trompe; j'étais précisément en train de chercher
 à consolider un terrain dont il sentait tellement lui-même
 la fragilité qu'il avait envisagé la nécessité de se chercher
 une situation plus rémunératrice et plus stable. C'était tout
+naturel.
 
 Je prétends, moi, que l'heure n'est pas venue de désespérer, au contraire! Je voulais demander à Urbain Gohier
 —et je l'aurais obtenu, j'en suis sûr — de se consacrer aux
@@ -281,6 +299,7 @@ belles et nobles campagnes qu'il sait mener avec tant
 de talent contre les abus et les crimes de notre misérable
 société, en en retranchant les iavectives propres seulement
 à éloigner de nous bien des sympathies, sans compensation
+d'aucune sorte.
 
 Je n'ai rien à désavouer de ce que j'ai dit d'Urbain
 Gohier; ce que je pensais de lui, je le pense encore et
@@ -294,6 +313,7 @@ le puis. Mais il a tort de donner à sa juste réclamation un dix-huitième cahi
 ton comminatoire. Je ne renie pas mes dettes et, jusqu'à
 présent, je les ai toujours payées. Il a tort surtout de dire
 et de penser que ma « conversion » « en facilitera les
+moyens
 
 Ou cela n'a pas de sens ou cela signifie que je me suis
 vendn à la « Sociale-Lucullus ».
@@ -316,8 +336,11 @@ Veuillez agréer, mon cher Vaughan, mes hommages
 
 très humbles et très attristés.
 
-On a voir par ces articles que M. Vaughan reprochaïit à M. Gohier d'avoir fait des personnalités. Nous
+Dont acte.
+
+On a pu voir par ces articles que M. Vaughan reprochaïit à M. Gohier d'avoir fait des personnalités. Nous
 ne reprocherons pas à M. Gohier d'avoir fait des personnalités. Nous lui avons reproché d'en avoir fait
+injustement.
 
 Ces deux articles nous donnaient la version de M. Vaughan. Conformément à notre institution, nous avons
 
@@ -326,6 +349,7 @@ lui-même.
 
 Dans la Raison datée du dimanche 13 avril M. Gohier
 avait publié un long article d'intérêt général, intitulé
+Bilan.
 
 Dans la Raison datée du dimanche 20 avril, sous la
 rubrique les actes, sous ce titre Gohier et « Aurore
@@ -341,7 +365,10 @@ fer, de fermer un peu leurs blessures. Et l'on recommencera.
 En attendant, Urbain Gohier est de La Raison.
 
 M. Gohier nous a fait parvenir peu après la réponse
+suivante
 Ce que j'aurais à répondre?
+
+Le voici.
 
 M. Vaughan me fait un grief de mon « intolérance »
 et de la « violence » de mes polémiques.
@@ -366,11 +393,14 @@ la dignité d'un journal, et suspect, dans un journal
 politique, de recommander chaudement, à la veille des
 élections, les candidatures et les candidats. officiels
 qu'on a violemment et constamment combattus depuis
+six mois.
 
 Enfin, je l'airedit cent fois au cours de mes polémiques,
 la tolérance doit s'appliquer aux questions de doctrine
 ou de tactique. En fait de probité pure et simple, elle
 est inadmissible. Elle prend le nom de complicité.
+
+Quant à la « violence » qu'on me reproche, on la
 
 trouvait digne d'admiration et surtout fort utile pendant
 la grande bataille. On disait alors, dans la rédaction de
@@ -403,6 +433,7 @@ le pamphlet condamné par M. Vaughan que dans le
 pamphlet où M. Vaughan faisait sa partie.
 
 M. Vaughan donne, de ma violence et de ses résultats,
+deux exemples.
 cite une attaque assez vive contre Kropotkine. Ce
 n'était pas une attaque, mais une riposte. C'est mon
 habitude de relever de mon mieux mes détracteurs, et
@@ -445,6 +476,8 @@ allures inquiétaient nos collaborateurs, et l'un d'eux
 peut témoigner qu'il laissa échapper en pleine rédaction
 des paroles significatives.
 
+Vaughan touche, en terminant, certaines questions
+
 d'ordre matériel. J'aurai la générosité de ne pasle suivre
 sur ce terrain. Tout enessayant de noiïrcir mon caractère,
 il faut que le directeur de l'Aurore en aït une excellente
@@ -454,6 +487,7 @@ opinion, pour s'exposer gratuitement aux réponses que
 situation désagréable; je n'insiste pas: sa promesse
 nouvelle de tenir une foule d'engagements causera, chez
 . de nombreux intéressés, une joie qu'il serait cruel de
+troubler aujourd'hui.
 
 Le livre de M. Urbain Gohier, à bas la caserne, a été
 publié dans les éditions de la revue blanche; un volume
@@ -489,7 +523,9 @@ de l'Homme et du Citoyen; nous reproduisons ci-après
 ce manifeste; nos abonnés verront lequel vaut le mieux,
 quand on veut faire dire quelque chose, de le demander
 à quelqu'un, à un grand écrivain, — ou de le faire
-élaborer par un comité composé des gens les plus émi-
+élaborer par un comité composé des gens les plus éminents.
+
+MANIFESTE
 
 Lorsque, au mois de juin 1898, peu de temps après la nomination de la Chambre dont les pouvoirs vont prochainement expirer, la Ligue pour la Défense des
 Droits de l'Homme et du Citoyen s'est fondée, bien peu
@@ -502,6 +538,7 @@ Il fallut plusieurs années d'efforts ininterrompus, une
 propagande sans trêve sur tous les points du territoire
 pour faire clairement apparaître le but social de son
 programme, et le haut intérêt politique dont elle
+s'inspirait.
 
 Aujourd'hui nul ne peut nous contester l'honneur
 d'avoir été des premiers à discerner, derrière une crise
@@ -517,7 +554,7 @@ moment où le pays se prépare à faire connaître ses
 sentiments sur l'issue des crises que nous avons
 traversées, et nous avons, nous aussi, à arrêter notre
 ligne de conduite au cours de la période électorale qui
-s'ouvrir et où seront si gravement engagées les destinées de la République.
+va s'ouvrir et où seront si gravement engagées les destinées de la République.
 
 Nous avons toujours déclaré, sans doute, que, pour
 garder toute l'intégrité de nos doctrines et conserver
@@ -555,6 +592,7 @@ s'éloigne d'un écueil où l'on a déjà risqué sa vie. Non
 pas seulement même pour la sécurité, mais pour
 
 l'honneur de la Patrie, nous ne saurions les aider à
+revenir au Pouvoir.
 
 Pour les autres, chacun se laissera guider par ses
 sympathies individuelles ou par les solidarités de
@@ -584,29 +622,45 @@ les fidèles disciples de notre inviolable Déclaration des
 Ligue française pour la défense
 Droits, qui cherchent sincèrement comme nous, en toute
 matière, le Droit, la Justice, la Lumière et la Vérité.
+LE COMITÉ CENTRAL
 
 Lupovic TRARIEUX, sénateur, ancien ministre de la
+Justice, président.
 
 Louis Haver, membre de l'Institut, professeur au Collège
 de France, vice-président.
 
 Pauz Meyer, membre de l'Institut, directeur de l'Ecole des
+Chartes, vice-président.
 
 Marurias MorHARDT, homme de lettres, secrétaire général.
 
 GEorGEs Bourpon, homme de lettres, secrétaire général
+adjoint.
+LuciEN FONTAINE, industriel, trésorier général.
 
 ÉMILE BourGxotis, maître de Conférences à l'École normale
+supérieure.
 
 E. BrissaAu professeur à la Faculté de médecine, médecin
 des hôpitaux.
 
+ouvrier électricien.
+
 FERDINAND Buisson, directeur honoraire de l'Enseignement primaire, professeur à la Sorbonne.
 
+sénateur.
+
+sénateur.
+
 E. Duccaux, membre de l'Institut, directeur de l'Institut
+Pasteur.
+
+HENRI FONTAINE, industriel.
 
 Docteur Gzey, professeur agrégé à la Faculté de médecine
 de Paris.
+PAUL GUIEYSSE, ancien ministre, député.
 
 Yves Guyor, directeur politique du Siècle.
 
@@ -623,15 +677,25 @@ Médecine de Paris.
 
 Docteur Louis LAPICQUE, maître de conférences à la
 
+Sorbonne.
+
 A. Mounier, professeur à l'Ecole des Chartes.
 
 THADÉE NATANSON, rédacteur en chef de La Revue Blanche.
+
+FRANCIS DE PRESSENSÉ, publiciste.
 
 Eucène PRÉvosT, avocat à la Cour d'appel de Paris.
 
 JEAN PsicxaRr, directeur d'études à l'École des Hautes-
 
+Etudes.
+
+A. RANG, ancien sénateur, rédacteur au Radical.
+
 Pauz Reczus, membre de l'Académie de Médecine.
+
+Josepx REINACH, ancien député.
 
 CHARLES RicneT, professeur à la Faculté de médecine, membre de l'Académie de Médecine.
 
@@ -644,18 +708,19 @@ D'un côté un assemblage nombreux des noms les plus
 central, mais le simple président de la section du
 quartier de la Porte-Dauphine, seizième arrondissement.
 Et cependant insister sur la comparaison des deux
+textes serait féroce.
 
 Beaucoup de gens, qui lisaient péniblement sur les
 murs le manifeste, justifié d'un seul tenant, au lieu
 d'être disposé sur deux colonnes, inertie typographique,
 demandaient ce que cela voulait dire; je le demande
-aussi; on voit bien que veut dire quelque chose, mais
+aussi; on voit bien que ça veut dire quelque chose, mais
 on ne voit pas bien quoi.
 
 On me répond que ce n'est pas le comité qui a fait le
 
 manifeste: il n'avait donc pas qu'à le signer. Je suis
-trop bête pour comprendre ces substitutions de respon-
+trop bête pour comprendre ces substitutions de responsabilités.
 
 Que l'auteur signe son œuvre, et pas un autre.
 Je vais plus loin: l'auteur ou les auteurs du manifeste écriraient peut-être bien s'ils'écrivaient librement, sous
@@ -664,20 +729,25 @@ Mais on écrit toujours mal quand on est asservi et mal
 responsable, quand on écrit pour trente qui signeront
 sans lire.
 
+Administration. — En pleine période électorale, ayant
+
 peur de compromettre les candidats, ou de se fairé
 comprometire par eux, en tout cas ne voulant ou ne
 pouvant pas faire voir ses affiches parles candidats, la
 Ligue a trouvé moyen de timbrer les afliches quireproduisaient le précédent manifeste. Chaque affiche portait
 un timbre de vingt centimes plus deux dixièmes, en
 tout vingt-quatre centimes. En tout, avec les frais industriels et commerciaux et les faux frais, l'affiche revenait
-à six sous, pièce. c'est justement à ce prix que
+à six sous, pièce. Or c'est justement à ce prix que
 reviendrait, pour un tirage égal, un cahier ordinaire,
 de soixanté-douze pages, en 8, broché, couvert, chemisé,
 livré à domicile en province. Encore une comparaison
 qui s'impose; et avis aux citoyens qui ont six sous à
+dépenser.
 
 Nous ne pouvons publier tous les documents et renseignements que nos abonnés nous ont envoyés sur les
 dernières élections. Je retiens d'abord l'élection Beauregard, et la proclamation suivante
+
+à Mes cHErs CONCITOYENS,
 
 Je me représente à vos suffrages.
 C'est mon devoir.
@@ -707,6 +777,7 @@ d'élever leurs enfants comme il leur convient;
 
 Je veux la France forte au dehors et s'imposant au res-.
 pect de tous, l'Armée encouragée dans son œuvre de défense par l'affection des bons Citoyens et des pouvoirs
+publics.
 
 Je veux la propriété respectée, la liberté des Contrats
 assurée, la justice impartiale pour tous les Citoyens.
@@ -728,17 +799,20 @@ l'invasion cosmopolite qui risque de nous être funeste.
 La conscience publique exige impérieusement l'effacement des iniquités commises au nom du Dreyfusisme, dans
 ces dernières années. L'amnistie pour tous les condamnés
 de la Haute-Cour est une œuvre de réparation nécessaire et
+urgente.
 
 Le Service militaire peut être allégé, les Études de la
 Commission de l'armée le démontrent. — Mais c'est sous la
 condition que l'on crée au préalable les cadres sérieux indispensables pour assurer la solidité d'une armée moins
 
 , exercée qu'aujourd'hui. Sur ce point, nous devons être
+irréductibles.
 
 Il n'est que temps de prendre des mesures énergiques
 pour arrêter le déficit, rétablir l'équilibre de nos finances
 et faire des économies. Ces dernières sont indispensables
-pour arriver à une meilleure répartition de l'impôt. —
+pour arriver à une meilleure répartition de l'impôt.
+Secrétaire Général de la LIGUE des CONTRIBUABLES, je —
 demande avec elle qu'il soit interdit aux Députés de prendre
 l'initiative de dépenses nouvelles.
 
@@ -752,6 +826,8 @@ au gaz, — sans parler d'incidents blessants pour le Conseil
 Municipal, ni de la visite du Tsar — sont autant de causes
 d'un ressentiment légitime contre lui.
 
+NE. ÉLECTION BEAUREGARD
+
 Aux premiers rangs de l'opposition dépuis que le Ministère WALDECK-MILLERAND est au pouvoir, fort de ma
 conscience, appuyé sur mes actes, je méprise les insinuations d'adversaires qui, pour expliquer leurs candidatures,
 sont bien obligés de trouver quand même quelque chose à
@@ -760,7 +836,9 @@ dire.
 Mes chers Concitoyens, vous me connaissez. Je compte
 sur yous.
 
-. “Nous empruntons ce texte à l'Union du seizième
+VIVE PARIS! VIVE LA RÉPUBLIQUE ! .
+
+“Nous empruntons ce texte à l'Union du seizième
 arrondissement, journal politique et littéraire, cinquième année, numéro 27, du dimanche 20 avril 1902.
 Il est particulièrement intéressant parce que M. Paul
 Beauregard, député sortant, alors candidat dans la
@@ -780,11 +858,12 @@ dans mon esprit. Vous avez dit: « Les francs-maçons et les
 juifs doivent être ramenés à n'occuper dans les fonctions
 publiques qu'une part proportionnelle à leur nombre. »
 
-Je veux bien que ce soit le député ou plutôt le candidat
+Je veux bien que ce soit là le député ou plutôt le candidat
 
 . qui parle et non le professeur. Mais est-il permis à un élève respectueux de supposer chez son maître un dédoublement tel de la personnalité, que l'homme politique
 puisse affirmer un certain programme d'action que le pro-
 - fesseur et le juge aux concours doit répudier avec
+indignation.
 
 Je n'interrogerai pas l'homme politique; il appartient à
 ses électeurs, et je n'ai pas l'avantage d'être inscrit dans
@@ -811,6 +890,7 @@ vous voulez: « les Français libres de croire à leur gré ».
 Ne craignez-vous pas d'atteindre ainsi beaucoup de vos
 amis de la Patrie française, qui ont du sang juif, authentique, mais honteux, dans les veines? Jusqu'à quel degré
 de parenté ou d'alliance poursuivrez-vous l'assimilation
+juive ?
 
 Si au contraire, répudiant vos déclarations libérales, vous
 suivez la seconde version antisémitique, si, laissant les
@@ -862,11 +942,14 @@ Reconnaissez, monsieur le Professeur, que voilà des
 êtes ne voudra pas laisser mettre en suspicion légitime la
 neutralité confessionnelle et la valeur scientifique de son
 
+enseignement.
+
 Vos amis ont poursuivi avec une ardeur implacable le
 professeur Hervé, parce que, soûs le couvert d'ailleurs d'un
 anonymat fort discret, il avait, disiez-vous, révélé une mentalité incompatible avec ses fonctions de professeur, en
 
 s'élevant, dans journal socialiste, contre l'ordre social
+établi.
 Pourquoi voulez-vous que vos élèves acceptent, sans plus
 ample informé, l'enseignement d'un professeur qui met hors
 le droit commun une partie de la nation. M. Hervé, professeur comme vous, n'était pas comme vous juge à des
@@ -878,9 +961,10 @@ appuyer vos professions de foi électorales.
 
 Permettez-moi donc, monsieur le Professeur, de vous
 demander ce que, en toute conscience, vous pensez du cas
-du professeur BEAUREGARD, égard au cas du professeur Hervé.
+du professeur BEAUREGARD, eu égard au cas du professeur Hervé.
 
 Comptant sur la réponse loyale que vous devez à la dignité de votre chaire, je vous prie d'agréer mes salutations empressées.
+Emile Terquem
 Ancien élève de l'École
 
 On nous communique en même temps cette circulaire
@@ -895,6 +979,7 @@ La circulaire que nous reproduisons est écrite à la
 Organe des Intérêts
 ici l'adresse du destinataire
 Abonnement: 42 fr. par an
+Monsieur,
 
 J'ai l'honneur de vous informer que nous venons de faire
 paraître sous le titre « La France Economique et Financière » un journal hebdomadaire comprenant, encartés dans
@@ -928,6 +1013,8 @@ d'idées, et je vous adresse aujourd'hui un exemplaire-
 
 Veuillez agréer, monsieur, mes salutations distinguées.
 
+à Le Directeur-Administrateur
+
 [ici la signature]
 
 Il est particulièrement grave qu'un professeur à la
@@ -943,7 +1030,7 @@ de leur titre, de leur charge. Voir plus haut la liste
 officielle des membres du comité central de la Ligue
 française pour la défense des Droits de l'Homme et du
 Citoyen. Il est vrai que c'était pour le droit, non pour
-le faux. Mais il n'y en a pas moins une difficulté de
+le faux. Mais il n'y en a pas moins là une difficulté de
 forme assez importante que pour ma part j'essaierai
 d'éclairer dans le témoignage que je veux contribuer
 à l'éclaircissement du cas Hervé.
@@ -1006,6 +1093,7 @@ large veste électorale, ouatée, doublée et fourrée, en!
 son domicile à Sens, au siège du COMITÉ NATIONALISTE
 
 face le Musée aux corbeaux, à l'âge des illusions envolées.
+MUNIE DE TOUS LES
 
 Lesquels auront lieu dans la basilique de Marie la
 
@@ -1062,6 +1150,7 @@ chanson, vendue aussi par les socialistes au bénéfice de
 leur propagande: à
 
 Nous avons un chic candidat, à
+C't ami Fillot y s'pose,
 Y'en a pas deux comme celui-là
 Car n'vaut pas grand'chose,
 Y vend des bonnets d'coton,
@@ -1099,7 +1188,7 @@ Y faut pas croire qu'les électeurs
 S'laisseront conduire à la baguette,
 Faudra qu'ces belles sœurs
 Pour ne plus faire la retape
-On les marier
+On va les marier
 Avec les curés,
 Pour faire l'armée du Pape. /bis/
 
@@ -1135,6 +1224,7 @@ Et tous les corbeaux, À
 Lui tiendront sa queue de pie. {bis}
 
 Nous avons reçu la lettre suivante. Elle n'est pas de
+Lagardelle.
 
 Mouvement Socialiste Paris, le 30 avril 1902
 
@@ -1195,7 +1285,7 @@ socialiste révolutionnaire, maintient intacte son unité et efficace son activi
 esprit de compromissions politiciennes.. a une attitude
 flottante et une activilé peu socialiste ».
 
-Ce sont constatations de faits, appuyées sur des exem- ples nombreux. Les mots que tu me prêtes, au contraire,
+Ce sont là constatations de faits, appuyées sur des exem- ples nombreux. Les mots que tu me prêtes, au contraire,
 « monceau de courages — ramassis de lâches sont des
 
 épithètes vides de sens, d'une polémique assez analogue à celle de l'Intransigeant.
@@ -1205,6 +1295,7 @@ de nos faussaires nationaux?
 
 Et tu t'en prends à Vliegen, dont toute la faute se borne
 à citer une phrase de Jaurès sans y joindre l'article entier?
+Dieux Vengeurs, quel cynisme !
 Jusques à quand, terrible censeur, passeras-tu ton temps à
 requérir à tour de bras? Tu ferais pourtant de bonne
 besogne, si tu laissais à ces bons singes le soin de se chercher les poux.!
@@ -1213,7 +1304,8 @@ nous serons dans quinze ou seize ans d'ici? Il est fort probable que nous serons
 seras-tu? Tu seras comme aujourd'hui, Péguyste. C'est très
 : dangereux, méfie-toi. L''orgueil est péché capital, et poussée
 à un certain point, l'hypertrophie du moi relève de la
-Toi aussi, tu deviendras inutile, qui aurais être si bon.
+pathologie.
+Toi aussi, tu deviendras inutile, qui aurais pu être si bon.
 Ton bien cordial,
 J'ajoute, ce qui n'est passuperflu, que je ne me désabonne
 pas: si je dois figurer au pilori des Cahiers, ce ne sera pas
@@ -1257,7 +1349,7 @@ que « la fraction la plus avancée » du « grand parti répu- blicain ».
 Numéro 75, du samedi 18 janvier 1902
 Page 110 et suivantes
 Au Comilé Général. — Il est certain que le manque de
-tenue d'un certain nombre d'élus socialistes est en notable partie au défaut d'organisation des militants; et il est
+tenue d'un certain nombre d'élus socialistes est dû en notable partie au défaut d'organisation des militants; et il est
 incontestable aussi que dans un parti solidement consti-
 
 _tué de tels écarts de conduite ne seraient pas possibles: il y aurait un contrôle permanent qui ne pourrait être qu'efficace.
@@ -1266,7 +1358,7 @@ Mais, ce contrôle — pour les députés du « groupe socialiste parlementaire 
 __n'existe-t-il pas, par l'institution même du Comité Général, dont ils relèvent théoriquement? Loin de nous de contester
 que le Comité Général ne contrôle ni ne blâme! Mais ce
 contrôle et ce blâme n'ont jamais fait peur à personne en
-général, et aux députés du « groupe socialiste parlemen-
+général, et aux députés du « groupe socialiste parlementaire » en particulier.
 Et c'est cette tactique qui est coupable, cette indifférence
 qui est insensée. Que les fédérations dont nous parlons
 aient jugé sévèrement Millerand et ses amis, soit. Cela
@@ -1295,6 +1387,7 @@ Si étrange que puisse paraître notre confiance, il devient,
 situations se précisent, que l'union socialiste, entre tous les
 socialistes fidèles au socialisme, et entre ceux-là seulement
 sera possible, dans un délai qui pourrait ne pas être très
+long.
 Numéro 78, du samedi 8 février 4902
 page 259 et suivantes
 
@@ -1313,6 +1406,7 @@ Seine, de la municipalité de Montmartre et des représentants des divers minist
 peut le « socialisme de gouvernement A la vérité, le
 gouvernement, deux jours après, ne pouvait s'alarmer
 beaucoup d'interpellations et questions à lui faites par un
+« ami » si cher!
 
 De l'interpellation de M. Georges Berry sur le conflit anglotransvaalien, nous ne dirions rien — le nationalisme anglophobe n'ayant rien de commun avec la solidarité internationale des socialistes pour tous les opprimés — si précisément
 un député du « groupe parlementaire socialiste le citoyen
@@ -1326,6 +1420,7 @@ la rougeole était anglaise cette année ». Est-ce pour de telles
 
 - fadaises que le Bureau Socialiste International a invité tous
 les groupes parlementaires socialistes à interpeller leurs
+gouvernements respectifs ?
 Le ministère de « défense républicaine » — si intraitable
 pour les socialistes — n'a vraiment trouvé contre lui que
 les paroles enflammées de Zévaès, qui, répondant aux
@@ -1339,6 +1434,7 @@ d'élus se réclamant du socialisme nous avait, depuis longtemps, déshabitués!
 Contre ces aflirmations, aussi vaines que retentissanies,
 se dresse, chaque jour davantage, la conscience de classe
 du prolétariat organisé, d'accord avec le socialisme national
+international.
 
 Numéro 80, du samedi 22 février 4902
 
@@ -1382,7 +1478,7 @@ le combat, c'est une attitude démoralisante (au moment
 même surtout où les socialistes de Roubaix venaient de
 choisir Guesde pour lutter à nouveau contre le grand patron
 Motte) que de laisser éclater un désaccord, qui auraït
-attendre avant de s'affirmer, qui aurait surtout se produire à des heures moins dangereuses pour le socialisme
+attendre avant de s'affirmer, qui aurait pu surtout se produire à des heures moins dangereuses pour le socialisme
 et moins propices aux ennemis de classe du prolétariat.
 Deux faits aggravent encore la scission de Roubaix. Ce
 sont d'abord les termes mêmes du manifeste qui attaquent
@@ -1393,7 +1489,7 @@ besognes à d'autres, a consacré à cet événement, douloureux pourtant pour l
 des socialistes. Mais du moins le prolétariat conscient à
 apprendra tous les jours à quoi s'en tenir, et, si l'on
 continue, il finira bien par s'apercevoir que le sectarisme
-est ailleurs que où l'on nous avait dit.
+est ailleurs que là où l'on nous avait dit.
 Numéro 85, du samedi 29 mars 1902
 page 590 et suivantes
 Nous aurons une nouvelle représentation de la comédie
@@ -1425,10 +1521,12 @@ certain, dès maintenant, qu'au moins en ce qui concerne le
 : Parti Socialiste de France, un effort sérieux à été fait. Une
 affiche-type, imposée à tous les candidats qu'il présente,
 résume ainsi les principes du Parti
+Citoyens,
 
 Le Parti Socialiste de France déclare qu'obligation est faite à tous
 les candidats présentés au nom de l'Unité socialiste révolutionnaire
 par les organisations et groupes qui la composent de souscrire à la
+formule ci-dessous
 Le Parti Socialiste de France (Unité socialiste révolutionnaire),
 fraction du prolétariat international organisé, poursuit l''émancipation du travail et de la société sur les bases suivantes
 Entente et action internationales des travailleurs; organisation
@@ -1455,7 +1553,7 @@ dans la circonscription de............. et qui a souscrit à la
 
 formule ci-dessus énoncée est le citoyen.........
 {Ici le nom du candidat)
-le candidat.
+Vu le candidat.
 
 On peut, sur cette déclaration, avoir des réserves à faire;
 ne pas croire, par exemple, que le refus systématique du
@@ -1511,6 +1609,8 @@ de réunions, les communiqués de la Petite République: la
 Défense Républicaine y fleurit, la démocratie y coule à
 pleins bords; de socialisme, il n'est pas question.
 
+PRE AU à
+
 J'ai dit ici comment M. Rouanet, à Montmartre, conférenciait sous la présidence de M. Waldeck-Rousseau. Dans
 la circonscription voisine, M. Heppenheimer parle à la fin
 d'un banquet, sous le patronage de M. Mascuraud, président
@@ -1550,6 +1650,7 @@ teute la démocratie. L'élection socialiste et républicaine de
 À (2) La Dépêche de Toulouse du 23 août 1901.
 
 Chalon, est un grand signal d'action, d'union et de
+victoire. »
 
 Cette belle leçon de méthode socialiste s'est malheureusement perdue.
 
@@ -1563,10 +1664,11 @@ décidé de soutenir exclusivement la candidature de notre
 éminent ami Jaurès et même de combattre toute candidature républicaine, füt-elle radicale, qui pourrait mettre en
 suspens l'élection du leader socialiste. On se souvient,
 ajoutait non sans ironie l'auteur, que le Parti Socialiste,
-par l'organe de M. Jaurès, nous notilia ici même son intention de susciter ici et des candidatures socialistes, même
+par l'organe de M. Jaurès, nous notilia ici même son intention de susciter ici et là des candidatures socialistes, même
 et surtout dans les circonscriptions à tendances radicales.
 
 Il n'y avait rien à redire... nous ne pümes que souscrire à cette décision... Mais l'exemple de Carmaux vient à son heure. Les radicaux ont commencé. Aux socialistes de
+suivre. »
 
 Les socialistes ont suivi; pas de radicaux contre les socia- listes, pas de socialistes contre les radicaux. (2) « Gette union de tous les républicains s'est faite étroite et loyale,
 et depuis trois années, le gouvernement, composé de citoyens
@@ -1578,7 +1680,9 @@ Action commune, programme commun: « Je demanderai
 pour vous, si je suis élu, dit Jaurès, la réforme dans un
 sens plus équitable et plus démocratique du système actuel
 d'impôts, l'établissement de l'impôt général et progressif
+mars 1902.
 (2) Sauf dans une circonscription où cela ne peut avoir grande
+importance.
 
 (3) Discours prononcé à Monestiès (Tarn), par Jaurès. La
 Dépêche de Toulouse du 23 mars 1902.
@@ -1595,7 +1699,7 @@ dire que la solution de ces problèmes, seule, la République
 peut la donner. Défendons donc ensemble la République;.
 que chacun fasse son devoir de républicain. » (1)
 Certes, nous ne faisons pas à M. Jaurès l'injure de croire
-que de basses préoccupations électorales ont le guider
+que de basses préoccupations électorales ont pu le guider
 dans cette évolution; mais nous avons droit d'y voir une
 marche progressive et ininterrompue vers un but et par des
 sentiers qui sont peut-être ceux des républicains bourgeois,
@@ -1607,6 +1711,7 @@ bourgeoise en tire seul aujourd'hui de chatoyants reflets.
 Fraternellement unis dans la lutte, les candidats du
 
 « Parti Socialiste » et radicaux seront sans doute à la
+Chambre fraternellement unis.
 
 Seront-ils nombreux au Parlement? Faut-il croire à une
 énorme majorité réformatrice, comme on le dit dans les
@@ -1616,6 +1721,8 @@ nouveau « syndicat des mécontents La vérité, sans doute,
 est entre les extrêmes. Mais s'il nous est permis d'exprimer
 un vœu, nous souhaitons que les candidats républicainssocialistes obtiennent de très grands succès. » Il y a tout intérêt pour tous à ce que l'équivoque se
 dissipe, et cela ne peut se faire que par la constitution
+
+Même discours.
 
 définitive du parti de démocratie réformiste en formation,
 Le sogialisme aura à traverser des jours difficiles. Ce qu'il
@@ -1630,6 +1737,7 @@ grand progrès; il n'y aura sans doute pas non plus d'éclatante défaite. En to
 de France et de quelques fédérations sauveront l'honneur.
 Ensuite, toute obscurité dissipée, on pourra recoudre et
 fondre les morceaux du socialisme en une véritable
+unité.
 Numéro 90, du samedi 3 mai 1902
 page 843 et suivantes
 Nous y gagnerons, espérons-le, d'être enfin débarrassés
@@ -1637,16 +1745,18 @@ du spectre nationaliste, qui fut si souvent agité, et de cette
 rage de défense républicaine à laquelle nos camarades se
 4 laissaient si souvent entraîner. Enfin la République est hors
 de danger, si tant est qu'elle en eùt couru. « Nous nous en
-réjouissons franchement, car il y a tout profit pour
+réjouissons franchement, car il y a là tout profit pour
 (1) Si désireux que je sois de n'engager pas un grand débat sur
 une incidence, et de ne pas méler le commentaire au texte, on
 m''accordera la joie de relire cette phrase
+Ensuite,
 toute obscurité dissipée,
 on pourra recoudre
 et fondre ai
 : les morceaux
 du socialisme
 en une véritable
+unité.
 Il y avait à Orléans un poète lauréat à qui nous devons ces vers:
 Je voudrais forger des idées
 Dans le fer, le marbre ou l'airain.
@@ -1665,12 +1775,14 @@ trop exposé à prendre la proie pour l'ombre. »
 C'est en ces termes que le citoyen Dubreuilh, dans Le
 Petit Sou du 30 avril, donne très justement la conclusion
 des élections du 27 et résume leur portée au point de vue
+républicain.
 Les socialistes rentreront à la Chambre sans que leur
 nombre se soit très fortement accru. Mais le nombre de
 voix qu'auront groupé leurs candidats marquera sans
 doute, lorsqu'on en aura fait le recensement exact, une
+assez forte augmentation.
 Il faut regretter les échecs survenus. Mais surtout il est
-pénible que Guesde n'ait remporter, dans le Nord, une
+pénible que Guesde n'ait pu remporter, dans le Nord, une
 victoire, d'ailleurs inespérée; mais deux de ses meilleurs
 lieutenants, les citoyens Delory et Ghesquière, augmenteront sans doute le nombre des élus révolutionnaires, si la
 discipline des républicains est autre chose qu'un mot. A
@@ -1711,7 +1823,9 @@ ne portait pas seulement sur les articles de Moriset,
 mais sur la conduite politique de tout le Mouvement;
 si un autre signataire nous écrit, nous reproduirons les
 fragments intéressants des articles publiés sous sa
+signature.
 Si Lagardelle intervient au débat, je répondrai sur le
+fond.
 Pour que nos abonnés s'y reconnaissent, on me permettra de rappeler en bref quelle est ma thèse
 Les politiciens qui sont, tout à fait nombreux, dans
 l'Unité Socialiste Révolutionnaire ne valent pas mieux
@@ -1737,8 +1851,11 @@ d'accusation. le prie en même temps de croire que, le
 jour où partira la charrette, le seul souci qu'il emportera,
 récidiviste impénitent, en y montant avec ses camarades,
 sera d'avoir obscurci un instant l'inaltérable pureté d'une
-« Nous y avons tous les huit jours avec stupeur que
+belle âme...
+chef d'accusation «
+Nous y avons lu tous les huit jours avec stupeur que
 M. Zévaës tous les jours sauvait l'honneur du socialisme
+français. »
 Le nom du citoyen Zévaëès est encore une fois mentionné
 dans le numéro du 17 mai. C'est la seconde!!!
 L'auteur d'une chronique sur les élections a cru devoir
@@ -1787,10 +1904,13 @@ témoignages qui viennent ci-après, ainsi que tous les
 documents et tous les témoignages qui pourront étre
 produits ultérieurement dans les Cahiers ou ailleurs.
 
+à CHOSES VUES. — DOCUMENTS
+
 Jeudi 10 avril. — J'entends à la Monnaie le Crépuscule des Dieux. Après le premier acte, souper aux Mille
 Colonnes. Puis je rentre dans le théâtre et m'arrête à
 causer devant le contrôle avec un wagnérien. Au moment où nous allons monter, des cris éclatent sur la
 place. Le wagnérien regagne son perchoir et je me
+risque dehors.
 Une soixantaine de manifestants sont groupés devant
 la Grande Poste, sifilant et braillant. Je distingue dans
 le nombre beaucoup de gamins. Cinq ou six agents, les
@@ -1805,19 +1925,23 @@ la vitrine du magasin de cigares dont l'éclairage flamboie tout à côté des M
 
 — Ils ont démoli la vitrine à coups de revolver pour
 forcer le patron à fermer boutique.
+Fiacres bruxellois.
 
 Je vais constater les dégâts: la vitrine est trouée de
 cinq trous; les glaces des Mille Colonnes ont également
+recu deux balles.
 
 L'affolement règne parmi les badauds, et les esprits
 battent la campagne.
 
 — Les balles sifflaient dans toutes les directions,
 dit un vieux monsieur; on a tiré au moins vingt coups
+de feu. —
 
-— Beaucoup plus, corrigent d'autres badauds.
+Beaucoup plus, corrigent d'autres badauds.
 
 Dans la même soirée du 10 avril, le fait suivant se
+produisit aux galeries Saint-Hubert.
 
 Ce n'est pas moi qui parle, c'est un honorable israélite, voyageur de commerce.
 — Je passais aux Galeries, vers dix heures du soir,
@@ -1843,6 +1967,7 @@ roués de coups, les députés catholiques Woeste et Hoyois
 menacés dans leurs demeures, par ces mêmes groupes ou
 par d'autres semblablement composés, cependant que
 des manifestants pacifiques se promenaient le long des
+boulevards.
 
 Il résulta de ces faits la confusion la plus fâcheuse; le bruit courut le lendemain que les manifestants
 avaient tout saccagé sur leur passage: les petits bourgeois et les boutiquiers, favorables auparavant à la
@@ -1860,8 +1985,8 @@ et mœurs. Les curés délivrent ces certificats à des
 brutes illettrées qui seront toujours à la dévotion du
 prêtre. Ces gendarmes vont venir ici comme à une sorte
 de Croisade.
-Il se peut qu'il y ait quelque exagération. Mais j'ai
-constater le lendemain que les gendarmes flamands.
+Il se peut qu'il y ait là quelque exagération. Mais j'ai
+dû constater le lendemain que les gendarmes flamands.
 étaient d'épouvantables brutes.
 
 Le soir, je ne sortis pas, loin de me douter qu'il y
@@ -1876,7 +2001,7 @@ rencontré d'autre part des gardes civiques bien résolus
 à ne pas tirer ou à tirer en l'air.
 Samedi 12.— Je cause avec un professeur d'histoire,
 ennemi féroce du gouvernement catholique. Il a été de
-service hier dans la garde civique, maïs loin des bagarres. Sa compagnie a rester une partie de la nuit
+service hier dans la garde civique, maïs loin des bagarres. Sa compagnie a dû rester une partie de la nuit
 à Ixelles, rue du Champ de Mars, dans la remise d'un
 loueur de voitures, pour se porter au besoin rue de
 Naples où habite M. Woeste, avocat, ancien ministre,
@@ -1900,6 +2025,8 @@ rayonnent par les grandes baïes du hall et tout en
 haut par la cage vitrée de la Salle des fêtes.
 Alors, j'enfile une petite rue parallèle à la rue Alfred
 
+DU Tes,
+
 Stevens et je débouche place de la Chapelle au-dessous
 de la Maison du Peuple. Même déception qu'en haut:
 ici également la rue Alfred Stevens est barrée. Dans
@@ -1911,6 +2038,7 @@ les rues étroites qui y débouchent: peu de femmes,
 beaucoup de jeunes ouvriers en veston et en melon,
 rien que des gens du quartier parlant cet affreux flamand du centre de Bruxelles, qui foisonne de mots
 wallons, français et espagnols à préfixes et suflixes
+germaniques.
 (Les ouvriers des faubourgs restent dans les faubourgs. Ici chaque faubourg est une commune indé-
 : pendante. Quelques faubourgs pauvres ont une Maison
 du Peuple. Les habitués de la grande Maison du Peuple
@@ -1922,6 +2050,8 @@ Mais ce n'est rien encore.
 à Je descends en ville. Beaucoup de monde sur le boulevard Anspach, maïs rien que des bourgeois qui commentent avec placidité les faits de la veille. La Bourse
 est pleine de gardes civiques qui fument leurs pipes,
 jouent aux cartes ou mangent des pistolets (1) au
+jambon.
+Petits pains bruxellois.
 
 Je remonte vers la Maison du Peuple. Maintenant la
 : physionomie du quartier est tout autre. Comme j'arrive
@@ -1936,7 +2066,7 @@ Tranquille, il m'explique qu'au lieu derefouler la foule
 petit à petit, comme on avait commencé à le faire, on a
 lâché sur elle des gendarmes à pied et à cheval qui
 piquent dans le tas. Et il ajoute:
-— pas là-haut, monsieur; mauvais pour toi,
+Va — pas là-haut, monsieur; mauvais pour toi,
 sais-tu?
 Malgré ce sage conseil, je grimpe la rue d'Or, je!
 tourne à gauche dans la rue Haute pour retourner sur
@@ -1948,20 +2078,22 @@ sévissent au rez-de-chaussée de tous ces logis minables.
 quasi silence; les hommes ragent et vont les dents serrées. Des gamins sifflent furieusement. Tout à coup des
 cris de terreur, une ruée aveugle: les gendarmes chargent de nouveau. Je me colle contre un murpour laisser passer le torrent. Voici les terribles bonnets à poil.
 Deux jeunes ouvriers me poussent dans un estaminet.
+L'orage s'éloigne.
 Redescendant en ville, je croise lesgendarmes, géants
 massifs, qui s'en reviennent vers la Maïson du Peuple.
 Aucune lueur d'intelligence sur ces machines à cogner. à
 Un bon bourgeois m'a dit le lendemain:
 — Hier soir, j'étais de garde près de la Maison du
-Peuple. nous a mis dans une petite école. on
-amenait les blessés. J'ai deux hommes qui avaient
+Peuple. nous a mis dans une petite école. Là on
+amenait les blessés. J'ai vu deux hommes qui avaient
 reçu des balles dans le dos, un vieillard à demi tué d'un
-coup de sabre sur la tête. Nous sommes restés toute
+coup de sabre sur la tête. Nous sommes restés là toute
 la nuit.
 Il semble donc que M. De Mot, bourgmestre de
 Bruxelles, chef de la police urbaine, (1) sénateur libéral, ayant à sa disposition une milice citoyenne, composée d'êtres généralement sensés et calmes (ne pas
 confondre Bruxelles avec Louvain) ait préféré, le ven_ dredi 11, le samedi 12 (et aussile dimanche 13) opposer aux manifestants et aux curieux ces animaux féroces
-qui (j'en ai juger de visu), avaient à peine l'appa- À
+qui (j'en ai pu juger de visu), avaient à peine l'appa- À
+rence d'êtres humains.
 Dimanche 13. — Mon ami le professeur d'histoire
 me donne une brochure intitulée Constitution revisée de à
 . la Belgique, publiée à Bruxelles par la Société belge
@@ -1971,6 +2103,7 @@ Article 47. ) — Les députés à la Chambre des représentants sont élus dire
 . Un vote est attribué aux citoyens âgés de vingt-cinq ans
 L'état de siège n'ayant pas été déclaré, M. De Mot est seul resté
 chargé d'organiser les services d'ordre pendant toute la durée des
+troubles.
 (2) L'article 47 ancien était conçu en ces termes
 AS Article 47. — La Chambre des représentants se compose de
 . députés élus directement par les citoyens payant le cèns déterminé
@@ -2012,13 +2145,14 @@ sans distinction entre les établissements publics ou privés.
 (1) On nomme ici enseignement moyen ce que nous nommons en
 France enseignement secondaire. On distingue l'enseignement
 moyen du degré supérieur (enseignement de nos Lycées et Collèges) et l'enseignement moyen du degré inférieur (enseignement
+commercial, agricole, industriel, etc...)
 
 B.— Remplir ou avoir rempli une fonction publique,
 occuper ou avoir occupé une position, exercer ou avoir
 exercé une profession privée qui impliquent la présomption que le titulaire possède au moins les connaissances de l'enseignement moyen du degré supérieur. La
 loi détermine ces fonctions, positions et professions, ainsi
 que, le cas échéant, le temps pendant lequel elles auront
-être occupées ou exercées.
+dû être occupées ou exercées.
 Nul ne peut cumuler plus de trois votes.
 On a parlé d'agents provocateurs. Il est manifeste
 que la police n'a point paru soucieuse d'arrêter ceux
@@ -2038,7 +2172,7 @@ a négligé de baisser le rideau en temps voulu.
 Lundi 14.— Le soir, pour la dernière fois, on garde
 les alentours de la Maison du Peuple. Rien que des
 gardes civiques. Hier soir, me dit-on, ils ont protesté
-vivement contre la brutalité des gendarmes. Tout
+vivement contre la brutalité des gendarmes. Tout va
 
 mieux depuis qu'on les emploie seuls. Ils forment et
 
@@ -2058,9 +2192,10 @@ francs, mais qui sont bors catholiques. Sans ces fraudes
 électorales, M. Béthune (1) ne serait pas député
 Mardi 15.— Je retrouve dans mes notes certains
 chiffres que M. Vandervelde cite parfois dans les
+meetings. Les voici
 Il y aurait en Belgique 930.000 électeurs simples et
 
-473.487 électeurs pluraux disposant de 1.300.000 suf-
+473.487 électeurs pluraux disposant de 1.300.000 suffrages.
 
 Aux Marolles (faubourg de Bruxelles) 100 ouvriers
 (1) Il fut prouvé aux avant-dernières élections, en 1900, que
@@ -2074,7 +2209,7 @@ négociants et boutiquiers qui trafiquent dans ce désert.
 La frontière idéale de la zone neutre coupe la rue de
 Namur un peu au-dessus de la maison où je loge,
 au numéro 19. Vers 4 heures, du balcon de ma
-chambre, j'ai contempler chaque jour les gardes
+chambre, j'ai pu contempler chaque jour les gardes
 civiques adossés aux maisons ou bien assis sur le bord
 des trottoirs. Ces défenseurs de l'ordre catholique À
 achètent aux petits porteurs l'édition spéciale du Petit;
@@ -2088,10 +2223,11 @@ raire, retentissant. M. Max Hallet, bel homme et de
 D''aucuns lui reprochent ces changements d'uniforme.
 ù — Mais puisqu'il aime à changer de vêtements, me
 disait une dame, pourquoi refuser de s'habiller en ni
-garde civique? ne lui aurait pas coûté beaucoup,
-puisqu'il a l'habitude, et aurait augmenté le nombre a
+garde civique? Ça ne lui aurait pas coûté beaucoup,
+puisqu'il a l'habitude, et ça aurait augmenté le nombre a
 : des bons gardes civiques. Il n'y a jamais trop de bons
 (1) Les deux autres furent M. Deswarte, avocat, et M. Spaak,
+avocat.
 gardes civiques pour assagir les mauyais gardes civiques et surtout ceux qui ne sont ni bons ni mauvais.
 Finie, la séance du 18, si fiévreusement attendue,
 malgré la certitude où l'on était du résultat. Le bloc
@@ -2101,6 +2237,7 @@ représentants, tous trois socialistes, ont parlé pour le
 S. U. et pour la revision. Ce sont MM. Smeets et Demblon, députés de Liège, et M. Anseele, député de Gand.
 
 Nous reproduirons extenso le discours de
+Anseele.
 
 Salomé m'écrivait le 3 juin de Bruxelles:
 Les événements d'avril dernier se sont terminés si
@@ -2126,7 +2263,7 @@ que nous avons déjà de la récente grève générale et
 de nouveaux documents et renseignements que nous
 aurions des récentes élections entreraient dans ce
 cahier. J'avoue que le courrier parfaitement sobre que
-lon a plus haut ne me satisfait pas; il me donne
+lon a lu plus haut ne me satisfait pas; il me donne
 envie d'en savoir beaucoup plus. Salomé oublie un peu
 que nous sommes ignorants; il ne faut jamais nous
 parler par allusions, mais toujours comme à des gens

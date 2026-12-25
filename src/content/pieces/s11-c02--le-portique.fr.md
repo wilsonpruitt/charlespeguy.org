@@ -5,7 +5,7 @@ lang: fr
 title: Le portique
 author: gabriel-trarieux
 isAvertissement: false
-wordCount: 21988
+wordCount: 11264
 ---
 : périodique paraissant tous les deux dimanches
 ndons 8, rue de la Sorbonne, au rez-de-chaussée
@@ -16,17 +16,23 @@ scolaire 1908-1909, nos cahiers ont publié:;
 PrRrRE Hamp. — dix contes écrits dans le
 — Pierre HAMP. — la peine des hommes. —
 — marée fraiohs 5"... 21 cdd ÉPUISÉ
-— Pierre Hamp. — la peine des hommes. —
-— Suarès. — le portrait d''Ibsen........... ÉPUISÉ
+— Pierre Hamp. — la peine des hommes.
+IL. — vin de Champagne........................... ÉPUISÉ —
+—
+Suarès. — le portrait d''Ibsen........... ÉPUISÉ
 — RENÉ SALOMÉ. — plus près des choses... ÉPUISÉ
 — MAxIME VUILLAUME. — mes cahiers rouges.
 ? — IV. — quelques-uns de la Commune........... ÉPUISÉ
 — MaAxIME VUILLAUME. — mes cahiers rouges.
 — Roman RoLLAND. — Jean-Christophe à
-— Romain RoLzLanp. — Jean-Christophe à
-— MAXIME VUILLAUME. — mes cahiers rouges.
+Paris. — Il. — dans la maison. —
+Romain RoLzLanp. — Jean-Christophe à
+Paris, — Il. — dans la maison. —
+MAXIME VUILLAUME. — mes cahiers rouges.
+— CHARLES PÉGUY. — à nos amis, à nos
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
+Paris, départements, Alsace-Lorraine,
 dinaire....... Autres pays de l'Union postale universelle........ vingt-cinq francs
 Abonnement sur whatman........... deux cents francs
 pour tous pays SERA
@@ -63,6 +69,7 @@ Ce catalogue, grand jésus, forme un cahier ne
 très épais de XII+408 pages très denses, marqué cinq me
 francs; ce cahier comptait comme premier cahier dela ous
 sixième série et nos abonnés l'ont reçu à sa date, le
+Rois: à.
 2 octobre 190%, comme premier cahier de la sixième
 série; toute personne qui jusqu'au 31 décembre 1905
 s'abonnaït rétrospectivement à la sixième série le recevait, par le fait même de son abonnement,en tête dela
@@ -73,10 +80,13 @@ LA à toute personne qui nous en fait la demande. RÈSRREN
 aux Cahiers de la Quinzaine
 
 Le présent petit index donne automatiquement pour tout volume et pour tout
+cahier indiqué
 
 le numéro d'ordre de ce cahier dans
 le classement général de nos collections
 complètes, le numéro d'ordre de la série
+
+étant naturellement composé en grandes
 
 4 capitales de romain et le numéro d'ordre
 
@@ -85,6 +95,8 @@ déterminée, en chiffres arabes, de sorte
 que par exemple doit évidemment se
 lire dix-septième cahier de la cinquième
 
+la date du bon à tirer, ou, à son
+
 faut, la date du fini d'imprimer, ou, à son
 défaut, la date du cahier même;
 
@@ -92,6 +104,7 @@ le prix actuel;
 
 quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq premières séries, la page du catalogue analrtique sommaire où ce cahier se trouve
+catalogué.
 
 é Gabriel Trarieux, — Émile Zola, homme d'action ({V-5,
 — — les Vaincus, — Joseph d'Arimathée, — trois actes
@@ -101,6 +114,8 @@ quand il y a lieu, c'est-à-dire pour nos
 . — — les Vaincus, — Savonarole, — cinq actes (VII-14,
 
 en vente à la librairie des cahiers
+ane des de ON ONE
+Drames modernes :
 Sur la foi des Étoiles................... un volume
 La Guerre au Village.......:............ un volume
 Elie Greuze (Histoire d'un jeune homme) un volume
@@ -195,6 +210,8 @@ Qui se fût dissipée on ne sait où sans eux,
 Logis dont la charpente est de chêne noueux,
 Propice tour à tour à nos deuils, à nos fêtes,
 Humble comme un vieillard, sacré comme un prophète!
+
+PESTE ETRE
 
 Je n'ai pas négligé vos humbles dieux agrestes,
 Horizons nus, sol gris par le chaume attristé,
@@ -324,9 +341,12 @@ Mais les Nonnes passaient comme aveugles, cachant
 Sous leurs voiles de lin leurs yeux purs de pervenches.
 Troupeau mystique, elles prièrent humblement
 Dans le vieux cimetière où le sable dormant
+en coquilles marines.
 Puis, en procession pâle, les Bernardines
 S'en allèrent, psalmodiant leur chant divin...
 Le chant se tut. Les monts pâlirent. La nuit vint...
+
+La Grande Chartreuse
 
 Vers quoi vins-tu? Pourquoi délaissas-tu le monde”?
 Ces mots sont inscrits là, sur le couloir de ronde
@@ -356,7 +376,7 @@ Tant qu'aux lèvres rira le clair parler de France,
 Saura qu'il est sur terre un asile où guérir.
 Chacun de nous, Les fils, qu'enserrent mille entraves,
 Reprend force en ces lieux solitaires et graves
-Où des cœurs de sa race ont vivre et mourir.
+Où des cœurs de sa race ont su vivre et mourir.
 
 La Cité des Ombres
 O Versailles, cité des rois, cité des ombres,
@@ -371,6 +391,7 @@ Qu'il se répand sur tes perrons, sous tes ramures,
 Qu'il égrène, aux charmilles brunes, ses murmures,
 Et, sous le dôme vaporeux du ciel pli,
 Que tes seigneurs, que tes abbés, que tes marquises,
+en gestes lents leurs mains exquises,
 Ï Dansent en chœur quelque pavane de Lulli!
 
 le portique
@@ -388,6 +409,8 @@ Où l'eau se décolore aux vasques de granit,
 Et nargue, fête heureuse ondulant sous les arbres,
 Le Passé, Faune triste en sa gaine de marbre,
 Des grelots de son rêve, où tinte l'infini!
+
+Le Régiment
 
 Le Régiment, avec ses clairons, ses fanfares,
 Ses appels brefs par trente bouches de métal,
@@ -429,7 +452,7 @@ Nous avons trop erré sous les grands arbres verts,
 Quand l'Aube triomphale illuminait les rives
 Du monde, noces d'or de l'antique Univers!
 Éperdus de désir comme le phalène ivre,
-Nous avons trop rêvé, nous n'avons pas vivre,
+Nous avons trop rêvé, nous n'avons pas su vivre,
 Butinant toutes fleurs, sans songer au miel roux.
 Le soir vient, le four meurt aux vitres taciturnes,
 Nous sommes sans couronne en la chambre nocturne...
@@ -467,7 +490,7 @@ Sont leurs illusions à tout jamais fauchées!
 
 Dante, le noir troupeau des amantes illustres
 Qu'emporte l'éternel tourbillon des damnés,
-Sans descendre aux enfers, je l'ai promener
+Sans descendre aux enfers, je l'ai vu promener
 Dans la salle aux relents fétides et lacustres;
 Là, des snobs en frac noir se mélaient à des rustres;
 Un orchestre égrenait des flons-flons surannés;
@@ -477,7 +500,7 @@ Je songeais: il y quelque part, des verdures,
 
 L'eau courante, le vent sur les bois, l'herbe pure...
 
-Elles ont le lait d'une femme... Aujourd'hui,
+Elles ont bu le lait d'une femme... Aujourd'hui,
 La luxure les tient, mouches d'or, dans ses toiles...
 L'une d'elles soudain m''accosta. Je m'enfuis.
 Dehors, au ciel d'hiver, scintillaient les étoiles.
@@ -520,7 +543,7 @@ Lorsque je la croisai pour la seconde fois,
 Sa robe était couleur de sang, et sa paupière
 Baissée; elle évita ma route coutumière..
 Un archange en pleurant m'a suivi dans les bois!
-a Depuis, j'ai quitter tes collines, Florence,
+a Depuis, j'ai dû quitter tes collines, Florence,
 La croix sainte, le Dôme et mon San Giovanni
 Pour les rives d'exil, et, aux routes de France,
 J'ai connu l'amertume et le pain du banni...
@@ -528,7 +551,8 @@ O Florence, j'ai fui ton beau fleuve et tes portes,
 : Et mon corps est errant comme les ombres mortes.
 
 le portique
-; Jadis, j'appareillai sur la mer en délire
+Odyssée : ;
+Jadis, j'appareillai sur la mer en délire
 Vers l'île d'émeraude et l'azur argenté
 Où, triste, noble et nue en sa captivité,
 La Princesse attachée au roc sombre soupire,
@@ -548,11 +572,11 @@ L'Amour est ceint de myrte, et la Mort de cyprès.
 L'Amour folâtre rit à l''Aurore indulgente,
 La Mort penche son front dans le soir qui l'argente.
 L'un porte l'urne d'or, l'autre l'urne de grès.
-. « L'Amour chante, et s'en vers la Mort par degrés.
+. « L'Amour chante, et s'en va vers la Mort par degrés.
 C'est, sous les bois profonds, une invisible sente;
 Les pas du dieu ne marquent point sur la descente,
 Et, peu à peu, l'ombre enténèbre la forêt.
-Nul n'a de ses yeux voir le baiser farouche:
+Nul n'a pu de ses yeux voir le baiser farouche:
 Que l'Amour et la Mort se donnent sur la bouche,
 Ou nul n'est revenu pour le dire aux Vivants;
 C'est le secret des eaux, de la terre et du vent,
@@ -581,16 +605,17 @@ Artiste, il était faible, il a trahi sa foi.
 Mais il me revenait plus frémissant; et comme
 J'adorais sa musique, il en a fait pour moi.
 Célèbre, adulé, fier, s'il est de ceux qu'on nomme,
-Il m'a sa grandeur, sa gloire et son émoi;
+Il m'a dû sa grandeur, sa gloire et son émoi;
 Si j'ai pleuré par lui, si j'ai souffert, en somme
 Souffrir pour ce qu'on aime est doux: ce fut ma loi.
 Lorsque je vis mon charme et ma fraîcheur de femme
 S'éteindre, je mourus, suprême effort de l'âme.
 Devant mon lit de mort lui vint son plus beau chant. » Vers d'autres est allé son léger cœur d'artiste,
-À Non sans remords, peut-être — il n'était point méchant. —
-lui dire, Passant, que je ne suis pas triste.
+À Non sans remords, peut-être — il n'était point méchant.
+Va — lui dire, Passant, que je ne suis pas triste.
 
 le portique:
+Départ à
 Encore un jour, un pauvre jour, et c'est fini!
 Le temps, pour l'astre bref, de terminer sa course,
 Nos lèvres, qui buvaient à la divine source,
@@ -637,6 +662,8 @@ La mort n'est pas toujours la suprême détresse;
 J'adore une Vivante, et n'ai plus sa caresse...
 L'Erèbe n'est pas mieux défendu que son seuil!:
 
+La Chute
+
 Vous avez traversé le ciel clair de ma vie
 Comme une étoile d'or les soirs calmes d'été,
 En laissant dans l'air tiède un sanglot de clarté,
@@ -670,7 +697,7 @@ Tant que Dieu gardera le souci de deux âmes...
 Puisque tu m'as aimé, je suis sûr de la gloire.
 Le monde est à celui qui s'empare d'un cœur.
 Parmi les malheureux c'est peu d'être un vainqueur;
-Avoir ton sourire est une autre victoire!
+Avoir eu ton sourire est une autre victoire!
 Cerzx-là peuvent descendre seuls dans la nuit noire,
 Sans cortèges sacrés, sans palmes et sans chœurs,
 Le Ceux-là peuvent périr tout entiers, sans mémoire.::
@@ -699,6 +726,8 @@ Et me couche, leur sang à mes doigts, sans remords;
 Mais parfois, dans la Nuit expiatrice, en rêve,
 Je suis environné d'ombres qui se soulèvent...
 O mon Amour, tu as exigé bien des morts!
+
+Le Cheveu Blanc
 
 Le léger cheveu blanc que sur ta chère tête
 Tu surpris ce matin, penchée à ton miroir,
@@ -743,6 +772,7 @@ L'azur vide, anxieux qu'y surgisse la terre
 Où leur songe édénique enfin doit aborder.
 ; Ces conquérants naïfs, ces fuyards chimériques,
 Leur œuvre, hélas! nous la voyons: C'est l'Amérique,
+Enfer de l'or et de la force, à Fleur de Mai!
 Parfois pourtant, dans cette race, aux yeux des femmes,
 Quelque chose subsiste encore de leurs âmes.
 ; Je crois qu'en toi d'abord c'est elles que j'aimai.
@@ -751,7 +781,7 @@ heureuse, soupir des artistes, Athènes,
 Où, sous un casque d'or, fulgurait la Raison,
 Où les dieux, qui protégeaient l'homme en sa maison,
 Chœur suave, peuplaient les montagnes lointaines,
-Ah! nous n'aurons pas danser, près des fontaines,
+Ah! nous n'aurons pas vu danser, près des fontaines,
 Les Grâces et l'Amour sur le tendre gazon,
 Ni, sur l'Océan glauque au sphérique horizon,
 Les trirèmes d'Hellas, balancer leurs antennes!
@@ -778,7 +808,8 @@ Qu'importe? Ris tout haut, si ta chair est blessée!
 Car la brève beauté des Vivantes, les dieux
 La rendront immortelle, Enfant, dans tes pensées.
 
-.
+A Madame Segond-Weber. .
+
 Nos drames sont pareils aux fantômes d''Homère
 A qui manquent la force et la chaleur du sang,:
 Peuple obscur et mystérieux et frémissant
@@ -809,6 +840,8 @@ Et conversent avec une noble indolence,
 Et quand tu rentreras, sous la pluie et le vent,
 Dans la ville de boue où rampent les vivants,
 Ton cœur sera tout parfumé de leur silence.
+
+Eau Forte
 
 L'Une est tombée au seuil de la route funèbre
 A genoux, mais le buste en révolte, et dressant
@@ -852,6 +885,7 @@ Musique, des joyaux scintillent sous tes vagues!
 Ma Fantaisie, enfant aux doigts chargés de bagues,
 Qui, le soir, vient danser sur les sables, pieds nus,
 Se pare des trésors que tes houles apportent,
+Coquilles d'or, lichens argentés, algues mortes,
 Arrachés par le rythme au cœur de l'Inconnu...
 
 le portique
@@ -903,16 +937,18 @@ Je veux que votre ronde insolente flamboie,
 Et redise, à tous ceux dont le temps fait sa proie,
 La Vie, et son étrange et forte volupté!
 
+Le Chardon Bleu
+
 Ma vie est un désert étincelant et plat
 Que charme le sanglot de la houle marine
 Où, chaque soir, ouvrant ses veines purpurines,
 Un dieu vermeil se couche et meurt dans leur éclat.
-Mes travaux? Je m'assieds sur les sables, et
+Mes travaux? Je m'assieds sur les sables, et là
 Je vois passer au loin les vaisseaux. J'imagine
 Leurs voyages charmants vers l'Inde ou vers la Chine,
 En songeant qu'il faudra mourir, comme ceux-là.
 Les jeux de mon esprit sont les seuls où j'excelle; -
-J'aurais été martyr si j'avais la foi,
+J'aurais été martyr si j'avais eu la foi,
 Si le tragique flux de l'ombre universelle
 M'inspirait moins d'angoisse exquise, et plus d'effroi….
 — Mais j'ai cueilli pour vous, les Amants de la terre,
@@ -936,7 +972,7 @@ Triste comme une Amante, hélas! parmi les hêtres,
 
 Qui pleure ton enfance et qui pleure sur toi.
 
-vers Elle, prends-lui la main, parlez ensemble,
+Va vers Elle, prends-lui la main, parlez ensemble,
 
 Regarde, en ses yeux clairs, l'azur des vieux pays,
 
@@ -963,6 +999,8 @@ Et, prenant dans le coin de sa tente un rouleau À
 Frustement relié d'écorce de bouleau,
 Marc Aurèle poursuit la page commencée.
 
+a Tolstoi
+
 Tu fus chasseur, tu fis l'amour, tu fis la guerre. CAES
 Tu fus maître des champs, des villes et des bois;
 Tusus forcer le cerf et la femme aux abois; {348
@@ -974,6 +1012,7 @@ Etla gloire te vient. Tu la trouves vulgaire.
 Alors, ayant vidé le vin jusqu'à la lie, DRE +. »
 ; De. Tu fis appel à la merveilleuse folie: ME
 Des saints; et tu devins un prêtre, presque un dieu... Fes
+MONS Les :
 NE « Ton soir, à grand Moujick, est splendide d'étoiles.
 Mais, détail suggestif, la comtesse par jeu,
 RES Mis des sachets d'iris dans tes blouses de toile...
@@ -1078,7 +1117,7 @@ Et dont l'âme eut le son limpide du cristal,
 En regardant les flots déferler sur le sable
 Tu songeais au ressac du gouffre sidéral,
 . Et cherchais à saisir le rythme insaisissable
-.
+À Qui se joue et se meut de l'Homme au minéral. .
 Tel tu vécus, bercé par ta sublime fièvre;
 Un peu de miel attique avait doré ta lèvre,
 Ton doute fut le jumeau triste de la foi.
@@ -1143,7 +1182,7 @@ Je me rassasierai de leur pulpe éclatante!
 J'hésite. Une terreur vague suspend mon geste,
 Je ne sais quel ennui subtil m'émeut... Je reste
 Immobile en ce jardin clair comme l'espoir...
-Ah! sous les fruits vermeils, j'ai poindre un fruit noir,
+Ah! sous les fruits vermeils, j'ai vu poindre un fruit noir,
 La Mort!.. faudra-t-il mordre aussi ce fruit funeste?;
 Je ne peux pas croire à la mort, par ce beau soir...
 
@@ -1163,6 +1202,8 @@ Dehors, c'est le printemps, sans doute, où chaque front
 Rayonne.. Ah! cueille vite, à peuple qui les cueilles,
 Toutes les roses de l'Éden: l'automne est prompt!
 
+Le Médecin
+
 Bon Médecin, qui vas palpant les chairs gâtées,
 Les cœurs usés, les fronts pâles, les corps aigris,
 Toi qui te meus parmi les râles et les cris
@@ -1177,6 +1218,8 @@ Le miel et les parfums suaves, l'art sacré,
 - Sous mes pas qu'un insecte meure, je m'attriste!
 Je ne sais trop quelle est la folie, à mon gré,
 De ton flegme, à Savant, ou de mes pleurs d'artiste...
+
+RTE Are ou se ME SOIN TUE
 
 La Douleur, c'est comme une bête haletante
 ; Dont un rude aïguillon pique les naseaux fous, De
@@ -1209,6 +1252,7 @@ Par qui l'ombre des nuits fait l'éclat des étoiles, ET
 le portique
 ; Deviendrai-je cette ombre horrible de moi-même
 Qu'est un vieillard? fantôme ankylosé, ventru,
+Dieu Terme emprisonné vivant au marbre brut,
 Roi sans trône, qui pleure en vain son diadème?
 Accepterai-je de voir fuir tous ceux que j'aime,
 Les yeux tendres, les cœurs profonds auxquels j'ai cru,
@@ -1253,6 +1297,8 @@ Aveugle, il tätonnait, comme au sortir d'un somme;
 Ce n'était plus le singe, et ce n'était pas l'homme:
 Car la douleur avant la pensée apparut.
 
+La Greffe :
+
 On a greffé sur une guenon l'avarie,
 
 Poison de la débauche, invincible fléau.
@@ -1278,6 +1324,8 @@ Ta sœur, la libertine et blonde pécheresse,
 
 Épuise sans péril le trésor des caresses.
 
+Tous A
+
 Dans la Nature, où les vieux Poètes, naguère,
 LA Chantaient la Cérès blonde au lait rajeunissant,
 Le Savant voit la nécropole où l'innocent
@@ -1291,6 +1339,7 @@ Vous avez poursuivi ces luttes minuscules, ai
 ait Metchnikoff, où frémit l'antique jeu du sort; SRE
 Et vous dites à l'Homme: « Éduque ces cohortes!
 : « Si tu sais vaincre l'une, et fais l'autre assez forte,
+« Tu seras maître de la Vie et de la Mort, »
 
 Lorsque l'Homme aura fait, selon sa fantaisie,
 De la vie une fête et du travail un jeu,
@@ -1313,6 +1362,7 @@ Surhomme vers qui tend notre espèce, enfanté
 Par les pleurs et le sang de l'humble humanité
 Qui ne sait pas encor de quel songe elle est mère,
 Pourras-tu, sans frémir, toiser la route amère
+Qui va de ta splendeur à notre infirmité,
 Captif entre la double et morne éternité
 D'aïeux vils et de fils déchus, Maître éphémère?
 Si, jeune, beau, riant, insulte à la Nature,
@@ -1335,7 +1385,7 @@ J'ai passé coudoyant des fantômes en pleurs,
 
 Mais ils ne m'ont pas dit le secret de leur peine.
 
-Done, la terre et le ciel sont muets, et l'on
+Done, la terre et le ciel sont muets, et l'on va
 
 De l'aurore sereine à l'ombre ensanglantée
 Sans comprendre ce qu'on vécut, ce qu'on rêva...
@@ -1359,6 +1409,8 @@ Et, dans l'immensité glaciale et pâlie,
 Voici qu'ayant vaineu l'univers frémissant
 La Nuit farouche prend son essor, et délie
 Sa chevelure sombre où reluit le croissant...
+
+Le Crucifix me à
 
 Le Crucifix de bois érige son symbole jun
 À Sur la colline heureuse où le pampre fleurit;,
@@ -1386,11 +1438,11 @@ Il n'a pas accueilli le prêtre et son message;
 Du beau blé de l'an neuf; alors il s'assoupit,
 . Le serrant dans sa main, sans parler davantage.
 Il a serré si fort l'épi vert dans ses doigts
-Qu'il a l'emporter dans son cercueil de bois.
+Qu'il a dû l'emporter dans son cercueil de bois.
 O prodige! la plante a germé dans la bière!
 L'épi jaillit du sol, il est mûr, le voilà.
 Le poing d'un Mort tendant du blé vers la lumière,
-Qui sait si le secret du Monde n'est point?
+Qui sait si le secret du Monde n'est point? là
 
 Ce soir naquit un dieu, parmi les fils de Sem.
 Et mon âme t'appelle, à toi qui l'eus guidée
@@ -1429,7 +1481,9 @@ Imprévu scarabée, envahisseur de l'air,
 Flattait l'obscur orgueil de la foule, Homme ou femme,
 Tous les fronts rayonnaient d'un insolite émoi.
 « L'homme a conquis le ciel, me disais-je à part moi,;
-« Quel gouffre encor lui reste à connaître? Son âme! »
+« Quel gouffre encor lui reste à connaître? Son âme!
+
+Le Miroir »
 
 Pensée, es-tu la loi du monde, qui balance
 Les pôlés sur leur axe, et, dans l'éther du ciel,
@@ -1470,6 +1524,8 @@ Ai-je donc habité tant d'écorces, jadis? rai en
 Verrai-je refleurir des iilas et des roses
 Plus beaux, en des jardins fraîchement reverdis? Le
 
+Ou bien, de monde en monde, enfers ou paradis,
+
 +8 M'en irai-je, phalène aux ailes jamais closes? à
 , Évoque des aspects évanouis du monde:
 Mon œil d'enfant n'est pas le seul qui la peupla, te, se
@@ -1478,7 +1534,7 @@ Je sens bien que la voûte étroite de la vie PER
 Offusque le splendide Archange qui dort là... LEUR
 
 le portique
-J'ai naître et j'ai mourir: c'est aussi beau!
+J'ai naître et j'ai vu mourir: c'est aussi beau!
 C'est la même blessure affreuse et qui délivre.
 Le même chant sacré, la même terreur ivre
 S'exhalent de la crèche et montent du tombeau.
@@ -1498,6 +1554,11 @@ Il a été tiré de ce cahier douze exemplaires sur
 premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de limprimeur;
 et neuf exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement.
+
+et huit exemplaires d'auteur numérotés a,
+exemplaires d'auteur.
+
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 : tirages d'exemplaires sur whatman sont rigoureusement limités au nombre d'abonnements à chaque instant souscrits; nous ne vendons point d'exemplaires
@@ -1514,6 +1575,7 @@ rez-de-chaussée, Paris, cinquième arrondissement.
 Le suelles régulières et par des souscriptions extraordi-;
 LE: naires; la souscription ne confère aucune autorité sur
 1 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 3 ouvrière, du premier septembre de chaque année au A
@@ -1526,6 +1588,7 @@ Et Prix de l'abonnement, pour chaque série annuelle.
 34 pendant le cours de cette série: EF;
 Paris, départements, Alsace-Lorraine, LACS
 dinaire........ Autres pays de l'Union postale unis
+verselle....... vingt-cinq
 DE Abonnement sur whatman........... deux cents francs De,
 4: pour tous pays
 Les exemplaires sur whatman, tirage non réimposé, ni
@@ -1555,6 +1618,8 @@ exemplaires sur whatman sont tous recommandés et
 , L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
 l'achèvement de cette série.
+1907 on pouvait encore avoir pour vingt francs les seize
+cahiers de la huitième série complète.
 A partir du premier janvier qui suit l'achèvement à
 ; d'une série, le prix de cette série est porté au moins
 au total des prix marqués.

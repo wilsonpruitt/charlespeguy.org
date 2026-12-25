@@ -5,7 +5,7 @@ lang: fr
 title: Le Théâtre du Peuple
 author: romain-rolland
 isAvertissement: false
-wordCount: 40334
+wordCount: 40935
 sourceProvenance: "Wikisource (Le_Théâtre_du_peuple_(Romain_Rolland), status=validated); pulled 2026-05-27"
 ---
 *Au moment où paraît ce cahier, se font les premiers efforts sérieux pour fonder à Paris le Théâtre du Peuple. Déjà, depuis septembre, un* Théâtre Populaire *régulier est ouvert, à Belleville. Un autre, cette semaine même, vient de s’ouvrir à Clichy. On y tâche, sans fracas, sans représentations extraordinaires, par un travail modeste et régulier, d’établir entre l’art et le peuple un courant ininterrompu. D’autres tentatives analogues doivent être faites, cette année, sur divers points de Paris. À côté de ces essais loyaux, des contrefaçons prétentieuses, qui attestent du moins la puissance du mouvement populaire, tentent de s’emparer du beau nom de Théâtre du Peuple, pour le dénaturer. Il importe de distinguer impitoyablement la plante populaire des parasites qui s’efforcent de vivre à ses dépens. Le Théâtre du Peuple n’est pas un article de mode et un jeu de dilettantes. C’est l’expression impérieuse d’une société nouvelle, sa pensée et sa voix ; et c’est, par la force des choses, en cette heure de crise, sa machine de guerre contre une société caduque et déchue. Les années qui viennent seront décisives pour le Théâtre du Peuple de Paris. Non que rien puisse* *l’empêcher maintenant de s’établir. Il est nécessaire, et il sera. Mais il ne faut point d’équivoque. Il ne s’agit pas d’ouvrir de nouveaux vieux théâtres, dont le titre seul est neuf, des théâtres bourgeois qui tâchent de donner le change, en se disant populaires. Il s’agit d’élever* le Théâtre par et pour le Peuple*. Il s’agit de fonder un art nouveau pour un monde nouveau.*
@@ -37,7 +37,17 @@ Je dirai plus loin ce que je pense de l’entreprise des *Trente ans de Théâtr
 
 La vie ne peut être liée à la mort. Or, l’art du passé est plus qu’aux trois quarts mort. Ce n’est pas là un fait particulier à notre art français. C’est un fait général. Un art passé ne suffit jamais à la vie ; et souvent il risque de lui nuire. La condition nécessaire d’une vie saine et normale, c’est la production d’un art incessamment renouvelé, au fur et à mesure de la vie.
 
-Je ne sais si la société qui s’élève créera son art nouveau comme elle. Mais ce que je sais, c’est que si cet art n’est pas, il n’y a plus d’art vivant, il n’y a plus qu’un musée, une de ces nécropoles où dorment les momies embaumées du passé. Nous avons été élevés dans le culte des souvenirs ; il nous est difficile de nous en dégager. Une poésie les enveloppe, et leur donne ces teintes adoucies et fondues des horizons lointains. Mais de ces belles formes qui palpitèrent jadis, la vie s’est retirée, ou se retire de jour en jour. Si même quelques chefs-d’œuvre, plus robustes que les autres, ont gardé jusqu’à nous une partie de leur puissance, il n’est pas sûr que cette puissance soit bonne aujourd’hui. Rien n’est bien qu’à sa place et en son temps. On peut croire que le bien et le beau existent de façon absolue, qu’ils sont d’éternelles idées. Mais leurs expressions varient selon les formes des esprits humains ; et telles qui firent le charme et la noblesse d’un siècle, risquent, dépaysées dans un autre, d’y être monstrueuses et blessantes. Un des dangers de l’art signalés par Tolstoy vient peut-être de ce que ces forces du passé, détournées de leur emploi, transportées dans un milieu auquel elles ne sont pas accommodées, causent de graves désordres. Ce n’est pas seulement en morale qu’ « un méridien décide de la vérité », et qu’ « une rivière la borne ». Il en est de même dans l’art. Des siècles ont proscrit le nu, au nom de scrupules, non seulement moraux, mais esthétiques. Les statuaires du Moyen-Âge l’écartaient connue difforme, pensant que « le vêtement est nécessaire à la grâce du corps ». Les peintres de l’école de Giotto ne trouvaient dans le corps de la femme « aucune mesure parfaite ». Les hommes du dix-septième siècle qui connaissaient le mieux l’architecture gothique, la condamnaient précisément au nom des raisons qui nous la font aimer. Un génie du dix-huitième siècle s’indignait comme d’une injure d’être comparé à Shakespeare. Un grand peintre italien traite la peinture flamande d’art de sacristie, « bon pour les femmes, les moines et les dévots ». Et le moujik, dont parle Tolstoy, regarde avec dégoût la Vénus de Milo. Il est possible que le beau pour l’élite soit le laid pour la foule, qu’il ne réponde pas à ses besoins, aussi légitimes que les nôtres. N’imposons donc pas, sans examen, au peuple du vingtième siècle l’art et la pensée de sociétés aristocratiques et passées. D’ailleurs le théâtre populaire a beaucoup mieux à faire qu’à ramasser les restes du théâtre bourgeois. Nous ne tenons pas à étendre la clientèle des théâtres actuels : ce n’est pas pour eux que nous travaillons ; nous n’avons à prendre en considération que le bien de l’art ou le bien du peuple. Il faudrait un fier optimisme pour croire que l’un ou l’autre soit intéressé à la diffusion de notre culture artistique, prise dans son ensemble.
+Je ne sais si la société qui s’élève créera son art nouveau comme elle. Mais ce que je sais, c’est que si cet art n’est pas, il n’y a plus d’art vivant, il n’y a plus qu’un musée, une de ces nécropoles où dorment les momies embaumées du passé. Nous avons été élevés dans le culte des souvenirs ; il nous est difficile de nous en dégager. Une poésie les enveloppe, et leur donne ces teintes adoucies et fondues des horizons lointains. Mais de ces belles formes qui palpitèrent jadis, la vie s’est retirée, ou se retire de jour en jour. Si même quelques chefs-d’œuvre, plus robustes que les autres, ont gardé jusqu’à nous une partie de leur puissance, il n’est pas sûr que cette puissance soit bonne aujourd’hui. Rien n’est bien qu’à sa place et en son temps. On peut croire que le bien et le beau existent de façon absolue, qu’ils sont d’éternelles idées. Mais leurs expressions varient selon les formes des esprits humains ; et telles qui firent le charme et la noblesse d’un siècle, risquent, dépaysées dans un autre, d’y être monstrueuses et blessantes. Un des dangers de l’art signalés par Tolstoy vient peut-être de ce que ces forces du passé, détournées de leur emploi, transportées dans un milieu auquel elles ne sont pas accommodées, causent de graves désordres. Ce n’est pas seulement en morale qu’ « un méridien décide de la vérité », et qu’ « une rivière la borne ». Il en est de même dans l’art. Des siècles ont proscrit le nu, au nom de scrupules, non seulement moraux, mais esthétiques. Les statuaires du Moyen-Âge l’écartaient connue difforme, pensant que « le vêtement est nécessaire à la grâce du corps ». Les peintres de l’école de Giotto ne trouvaient dans le corps de la femme « aucune mesure parfaite ». Les hommes du dix-septième siècle qui connaissaient le mieux l’architecture gothique, la condamnaient précisément au nom des raisons qui nous la font aimer. Un génie du dix-huitième siècle s’indignait comme d’une injure d’être comparé à Shakespeare. Un grand peintre italien traite la peinture flamande d’art de sacristie, « bon pour les femmes, les moines et les dévots ». Et le moujik, dont parle Tolstoy, regarde avec dégoût la Vénus de Milo. Il est possible que le beau pour l’élite soit le laid pour la foule, qu’il ne réponde pas à ses besoins, aussi légitimes que les nôtres. N’imposons donc pas, sans examen, au peuple du vingtième siècle l’art et la pensée de sociétés aristocratiques et passées. D’ailleurs le théâtre populaire a beaucoup mieux à faire qu’à ramasser les restes du théâtre bourgeois. Nous ne tenons pas à étendre la clientèle des théâtres actuels : ce n’est pas pour eux que nous travaillons ; nous n’avons à prendre en considération que le bien de
+Fénelon.
+Gluck.
+Michel-Ange.
+
+l’art ou le bien du peuple. Il
+Fénelon.
+Gluck.
+Michel-Ange.
+
+faudrait un fier optimisme pour croire que l’un ou l’autre soit intéressé à la diffusion de notre culture artistique, prise dans son ensemble.
 
 Osons secouer l’orgueilleuse superstition de notre précieux art, dont nous sommes si fiers. Examinons franchement s’il y a rien pour le peuple dans le bagage dramatique du passé. — Et s’il n’y a rien, disons-le, sans souci des préjugés.
 
@@ -50,7 +60,10 @@ Osons secouer l’orgueilleuse superstition de notre précieux art, dont nous so
 
 * * *
 
-Je commencerai par convenir qu’il semble que nous ayons les éléments d’un théâtre comique populaire : Molière en est la pierre angulaire. Par certains côtés, il appartient même plus, en apparence, au peuple qu’à la bourgeoisie. Notre classe n’est plus toujours en parfaite harmonie avec les idées et les sentiments de Molière. Si nous étions francs, nous avouerions parfois des mouvements de révolte, presque d’antipathie, que retiennent et qu’étouffent aussitôt la puissance d’un grand nom et la peur du ridicule. La vie animale s’est trop appauvrie chez nous, pour que nous trouvions un plaisir bien vif aux Scapins et aux Sbriganis, aux coups de bâton et aux clystères, aux grasses gaillardises, et surtout à l’âpreté brutale d’une verve souvent cruelle, qui s’attaque indifféremment aux faibles et aux forts, et ne ménage ni l’âge, ni les infirmités, ni tout ce qu’il y a de pitoyable dans la nature humaine. Le Grand Roi riait aux éclats, quand Lulli, costumé en mufti, sautait par dessus la rampe, et enfonçait un clavecin à coups de pied et à coups de poing. Saint-Simon raconte de Versailles et de l’entourage de la duchesse de Bourgogne des farces énormes et méchantes, qui montrent la sauvagerie de la Cour. Les comédies de Molière sont accordées au diapason de son temps. Aujourd’hui, le peuple est plus au point que nous pour en jouir à son aise. Encore faut-il distinguer entre les peuples, si j’en crois ce qu’on m’a conté d’une représentation populaire de *Georges Dandin* en Russie. La pièce indigna les paysans, qui prirent violemment parti pour Dandin, contre la coquinerie de sa femme. — Nous n’en sommes pas là ; et *le Mariage forcé* est un des gros succès de nos Universités populaires. J’ai vu jouer à Gérardmer, sous la direction de Maurice Pottecher, *le Médecin malgré lui ;* et bien que les acteurs fussent des garçons et des fillettes du village, sans habitude du théâtre et même de la récitation, la pièce m’a semblé mieux à sa place qu’au Théâtre Français. Les essais qu’on a faits à *la Coopération des idées*, et dans les théâtres des faubourgs, du *Bourgeois gentilhomme* et du *Malade imaginaire* n’ont pas moins réussi. Ce sont œuvres populaires, semble-t-il, par la largeur du dessin, la robuste allégresse, le souffle d’épopée rabelaisienne. — Ne nous hâtons pourtant pas de conclure de notre idée de peuple au peuple tel qu’il est. Je voyais récemment *le Malade imaginaire* dans une des représentations populaires des *Trente ans de Théâtre ;* et certes le succès fut grand, — bien qu’on ait applaudi davantage dans la même soirée des déclamations sentimentales de Musset ; — mais jamais l’énormité de la farce ne me parut si énorme, non seulement parce que certains acteurs avaient cru devoir outrer encore leur comique naturellement outré, mais parce que brusquement on remarquait, en la voyant au grand jour, quelle part de convention classique se cache dans cette pitrerie de génie. On y est habitué à la Comédie française ; on n’y prend plus garde. Mais le peuple l’ignore, et il en est surpris. Plus d’une fois, j’ai senti chez mes voisins cette gêne que j’ai souvent observée dans le public des universités populaires : le soupçon que leurs amuseurs bourgeois ne les traitassent en enfants, qu’ils ne voulussent se mettre à leur portée. Cette crainte gâtait leur plaisir, — plaisir réel d’ailleurs ; car qui peut résister au rire de Molière ?
+Je commencerai par convenir qu’il semble que nous ayons les éléments d’un théâtre comique populaire : Molière en est la pierre angulaire. Par certains côtés, il appartient même plus, en apparence, au peuple qu’à la bourgeoisie. Notre classe n’est plus toujours en parfaite harmonie avec les idées et les sentiments de Molière. Si nous étions francs, nous avouerions parfois des mouvements de révolte, presque d’antipathie, que retiennent et qu’étouffent aussitôt la puissance d’un grand nom et la peur du ridicule. La vie animale s’est trop appauvrie chez nous, pour que nous trouvions un plaisir bien vif aux Scapins et aux Sbriganis, aux coups de bâton et aux clystères, aux grasses gaillardises, et surtout à l’âpreté brutale d’une verve souvent cruelle, qui s’attaque indifféremment aux faibles et aux forts, et ne ménage ni l’âge, ni les infirmités, ni tout ce qu’il
+et la reine d'Italie, en est un indice frappant.
+
+y a de pitoyable dans la nature humaine. Le Grand Roi riait aux éclats, quand Lulli, costumé en mufti, sautait par dessus la rampe, et enfonçait un clavecin à coups de pied et à coups de poing. Saint-Simon raconte de Versailles et de l’entourage de la duchesse de Bourgogne des farces énormes et méchantes, qui montrent la sauvagerie de la Cour. Les comédies de Molière sont accordées au diapason de son temps. Aujourd’hui, le peuple est plus au point que nous pour en jouir à son aise. Encore faut-il distinguer entre les peuples, si j’en crois ce qu’on m’a conté d’une représentation populaire de *Georges Dandin* en Russie. La pièce indigna les paysans, qui prirent violemment parti pour Dandin, contre la coquinerie de sa femme. — Nous n’en sommes pas là ; et *le Mariage forcé* est un des gros succès de nos Universités populaires. J’ai vu jouer à Gérardmer, sous la direction de Maurice Pottecher, *le Médecin malgré lui ;* et bien que les acteurs fussent des garçons et des fillettes du village, sans habitude du théâtre et même de la récitation, la pièce m’a semblé mieux à sa place qu’au Théâtre Français. Les essais qu’on a faits à *la Coopération des idées*, et dans les théâtres des faubourgs, du *Bourgeois gentilhomme* et du *Malade imaginaire* n’ont pas moins réussi. Ce sont œuvres populaires, semble-t-il, par la largeur du dessin, la robuste allégresse, le souffle d’épopée rabelaisienne. — Ne nous hâtons pourtant pas de conclure de notre idée de peuple au peuple tel qu’il est. Je voyais récemment *le Malade imaginaire* dans une des représentations populaires des *Trente ans de Théâtre ;* et certes le succès fut grand, — bien qu’on ait applaudi davantage dans la même soirée des déclamations sentimentales de Musset ; — mais jamais l’énormité de la farce ne me parut si énorme, non seulement parce que certains acteurs avaient cru devoir outrer encore leur comique naturellement outré, mais parce que brusquement on remarquait, en la voyant au grand jour, quelle part de convention classique se cache dans cette pitrerie de génie. On y est habitué à la Comédie française ; on n’y prend plus garde. Mais le peuple l’ignore, et il en est surpris. Plus d’une fois, j’ai senti chez mes voisins cette gêne que j’ai souvent observée dans le public des universités populaires : le soupçon que leurs amuseurs bourgeois ne les traitassent en enfants, qu’ils ne voulussent se mettre à leur portée. Cette crainte gâtait leur plaisir, — plaisir réel d’ailleurs ; car qui peut résister au rire de Molière ?
 
 Au reste, si le peuple ne goûtait dans le répertoire de Molière que la bouffonnerie, l’avantage serait médiocre ; il apprendrait peut-être une meilleure langue, mais son intelligence ni son cœur n’y gagneraient guère. Et je crains que ce ne soit le cas jusqu’à présent : les chefs-d’œuvre classiques de Molière le laissent assez froid ; je l’ai vu s’ennuyer poliment au *Misanthrope*, admirable psychologie de salon, ou aux *Femmes savantes*, où la comédie emprunte à la tragédie sa dignité d’allure et son noble maintien. Je sais qu’on a fait à *Tartuffe*, lors de sa représentation en novembre 1902, à Ba-ta-clan, un succès retentissant ; mais ce succès ne s’adressait pas à Molière ; il s’adressait à M. Combes, ou à son porte-parole, le journaliste anticlérical, qui crut bon de faire intervenir la pièce dans l’affaire des Congrégations, et « dénonça dans Tartuffe l’éternel ennemi, concluant que la guerre devait continuer, plus nécessaire à l’heure actuelle que jamais ». Comme le dit alors naïvement un critique, « c’était jouer sur le velours. L’homme noir est en horreur à tout public français. On ne se lasse jamais, chez nous, de le dénoncer et de le haïr ». Mais dans ces conditions, il ne s’agit plus d’art, et j’ai quelque raison de croire que Tartuffe livré à lui-même eût été moins populaire. Si savoureux qu’il soit et d’une si robuste carrure, la forme est trop peu libre ; elle sent son siècle ; les longs discours abondent, sans parler du langage spécial de la dévotion, dont le sens échappe à la foule. Le peuple méprise l’hypocrisie religieuse ; mais je doute qu’il la comprenne, surtout sous la forme qu’elle avait revêtue au temps des *Provinciales*.
 
@@ -80,7 +93,8 @@ M. Faguet l’a bien senti, et dans une de ses pages les plus dégagées de tout
 
 Suit un projet de dénouement à la Diderot, pour représentations populaires : le couronnement d’Andromaque. « Qu’elle monte sur le trône, et que Céphise lui apporte son enfant, et qu’Andromaque le prenne sur ses genoux, et l’embrasse avec sensibilité. La toile tombe. »
 
-« Mais, continue M. Faguet, examinez combien de tragédies classiques renferment un mélodrame avec ses éléments suffisants et nécessaires : personnage sympathique, personnage sympathique en péril, péripéties, personnage sympathique triomphant à la fin, vertu récompensée et vice puni ?… — J’ai vu jouer *Phèdre, Athalie*, devant un public très populaire, respectueusement, mais froidement. Dans *Phèdre*, on ne s’intéressait qu’à l’innocent persécuté, à Hippolyte… On n’était véritablement remué qu’à la scène de discussion d’Hippolyte avec Thésée, au quatrième acte, et à celle du récit de Théramène. — Pour *Athalie*, c’était bien autre chose. L’effet produit par *Athalie* était un effet d’*étonnement*, et rien autre. Le public populaire était étonné, et puis il était encore étonné, et ce fut cela jusqu’à la fin inclusivement. Et cela est naturel. Que faisait le public populaire à toute cette représentation d’*Athalie ?* Et que vouliez-vous qu’il fît ? Il cherchait le personnage sympathique, et naturellement il ne le trouvait pas. Racine ayant négligé ou dédaigné de l’y mettre. Il se disait : « Bon ! Joad est une vieille canaille, très forte du reste ; Athalie est une vieille canaille, qui devient gaga ; Abner est un pur et simple imbécile. Mais celui à qui l’on veut que je m’intéresse, où est-il ? Quand sortira-t-il de la coulisse ? Je l’attends pour m’émouvoir. » — Le public populaire l’a attendu jusqu’à la fin du cinquième acte ; et du reste, qu’Athalie fût égorgée, Joad vainqueur, et Joas couronné, cela lui était bien égal. *Moi-même*… Parfaitement !… J’étais devenu un peu peuple par communication, et j’en arrivai peu à peu à cette impression : « Elle est admirable, cette pièce ; mais admirable et intéressante sont deux choses extrêmement différentes ; et pour ce qui est de l’intérêt dramatique, *ils ont raison : ce n’est pas une pièce intéressante*. »
+« Mais, continue M. Faguet, examinez combien de tragédies classiques renferment un mélodrame avec ses éléments suffisants et nécessaires : personnage sympathique, personnage sympathique en péril, péripéties, personnage sympathique triomphant à la fin, vertu récompensée et vice puni ?… — J’ai vu jouer *Phèdre, Athalie*, devant un public très populaire, respectueusement, mais froidement. Dans *Phèdre*, on ne s’intéressait qu’à l’innocent persécuté, à Hippolyte… On n’était véritablement remué qu’à la scène de discussion d’Hippolyte avec Thésée, au quatrième acte, et à celle du récit de Théramène. — Pour *Athalie*, c’était bien autre chose. L’effet produit par *Athalie* était un effet d’*étonnement*, et rien autre. Le public populaire était étonné, et puis il était encore étonné, et ce fut cela jusqu’à la fin inclusivement. Et cela est naturel. Que faisait le public populaire à toute cette représentation d’*Athalie ?* Et que vouliez-vous qu’il fît ? Il cherchait le personnage sympathique, et naturellement il ne le trouvait pas. Racine ayant négligé ou dédaigné de l’y mettre. Il se disait : « Bon ! Joad est une vieille canaille, très forte du reste ; Athalie est une vieille canaille, qui devient gaga ; Abner est un pur et simple imbécile. Mais celui à qui l’on veut que je m’intéresse, où est-il ? Quand sortira-t-il de la coulisse ? Je l’attends pour m’émouvoir. » — Le public populaire l’a attendu jusqu’à la fin du cinquième acte ; et du reste, qu’Athalie fût égorgée, Joad vainqueur, et Joas couronné, cela lui était bien égal. *Moi-même*… Parfaitement !… J’étais devenu un peu peuple par communication, et j’en arrivai peu à peu à cette impression : « Elle est admirable, cette pièce ; mais admirable et intéressante sont deux choses extrêmement différentes ; et pour ce qui est de l’intérêt dramatique, *ils ont raison : ce n’est pas une pièce intéressante*.
+ressante. » »
 
 Je prie qu’on note ces dernières lignes, si lucides et si libres. Elles sont vraies, non seulement d’*Athalie*, mais d’une bonne partie des chefs-d’œuvre classiques. Que le théâtre de Racine ne soit pas populaire, c’est un fait que ne prouve ni contre le peuple, ni contre Racine. Ce sont deux mondes différents : il n’y a aucun intérêt à les vouloir rapprocher. Le grand art de Racine est d’une impersonnalité sereine, au fond de laquelle transparaissent, comme d’une eau limpide, les âmes et leurs émotions, — surtout des âmes faibles et des émotions féminines. L’auteur ne prend point parti ; à peine semble-t-il se passionner pour ou contre les événements où vont se briser ses héros ; il ne fait rien pour les violenter, il les subit passivement. On ne sent point en lui une force supérieure qui cherche à s’imposer : le Maître, dont une foule, surtout une foule française, aime à sentir au théâtre la domination de la volonté, de la pensée, ou simplement du verbe, — ce qui fit, de notre temps, la popularité plus ou moins justifiée de Dumas fils. — Le théâtre de Racine est l’œuvre d’un dilettante de génie, qui fait de l’art pour l’art, que l’action n’intéresse guère, et qui par suite n’en peut guère exercer, sinon sur les artistes comme lui, — aristocratie dont le nombre sera toujours restreint.
 
@@ -198,7 +212,18 @@ Le tarif des places était le suivant :
 
 Orchestre  3 » Balcon  2 50 Première galerie  2 » Banquettes  1 »
 
-Et je ne prétends pas que ces prix soient exagérés ; mais je rappelle, en passant, que les dernières places, au Théâtre Français, sont à 1 franc, et qu’à l’Odéon, elles sont à 0 franc 50, au tarif ordinaire. Que si l’on prend pour terme de comparaison le tarif des prix réduits à l’Odéon, on trouve même qu’il est moins élevé, l’orchestre étant à 2 francs 50, — le balcon, — deuxième et troisième rangs, — à 2 francs, et les galeries à 1 franc 50, 1 franc 25, 0 franc 70 et 0 franc 50.
+Et je ne prétends pas que ces prix soient exagérés ; mais je rappelle, en passant, que les dernières places, au Théâtre Français, sont à 1 franc, et qu’à l’Odéon, elles sont à 0 franc 50, au tarif ordinaire. Que si l’on prend pour terme de comparaison le tarif des prix réduits à l’Odéon, on trouve même qu’il est moins élevé, l’orchestre étant à 2 francs 50, — le balcon, — deuxième
+
+Dans quelques articles de la Petite République, parus en 1857,
+il proposait que l'on fit jouer les troupes des théâtres subventionnés sur les scènes des faubourgs parisiens; — un examen plus
+approfondi de cette idée lui en démontra d'ailleurs l'insuffisance,
+et il chercha, depuis, à réaliser un projet plus complètement
+présentait au ministre Fallières un projet de théâtre populaire, où il à
+aux troupes et aux répertoires des quatre théâtres subventionnés, délégués plusieurs jours par semaine, et des deux grands
+théâtre. — Cette idée fut développée en 1902, à la Chambre, par ;
+Couyba, rapporteur des Beaux-Arts.
+
+et troisième rangs, — à 2 francs, et les galeries à 1 franc 50, 1 franc 25, 0 franc 70 et 0 franc 50.
 
 D’après le plan du théâtre Trianon, que j’ai sous les yeux, il y avait environ 350 places à 3 francs, 180 à 2 francs 50, 190 à 2 francs, et 100 à 1 franc. Au total, environ 530 places au-dessus de 2 francs, et une centaine au-dessous. Ce ne sont pas là, il me semble, des prix bien populaires. Je ne parle pas de l’extrême inégalité des places, si blessante dans un théâtre du peuple, dont la première condition doit être le mélange des classes.
 
@@ -329,7 +354,20 @@ Il est une foule d’auteurs alertes à guetter l’ordre du jour ; ils connais
 
 La hauteur superbe d’un tel langage montre à quelles nobles mains était alors confiée la direction de l’art. Malheureusement, le temps manqua à ces hommes ; Payan ne put même pas écrire le travail qu’il annonçait, dans son arrêté du 29 juin, sur la régénération du théâtre. Il fut balayé le 10 thermidor, — 28 juillet, — dans l’ouragan qui emporta, avec Robespierre et Saint-Just, le génie de la Révolution. — Il est affligeant d’ajouter qu’à la grandeur des chefs répondait bien mal la médiocrité des artistes, surtout des écrivains ; — car la peinture eut du moins un David ; la musique, un Méhul, un Lesueur, un Gossec, un Cherubini, — la Marseillaise. — Cette médiocrité consternait le Comité, et inspira d’âpres paroles à Robespierre et à Saint-Just. « Les hommes de lettres en général, dit Robespierre dans son discours du 18 floréal an II, — 7 mai 94, — se sont déshonorés dans cette Révolution, et, à la honte éternelle de l’esprit, la raison du peuple en a fait seule tous les frais. » De 1793 date, comme l’ont montré Eugène Maron et Eugène Despois, le développement extraordinaire du vaudeville !
 
-Pour moi, je le comprends. Tout l’héroïsme de la nation s’était jeté dans la mêlée, aux assemblées et aux armées. Qui aurait eu le dilettantisme d’écrire, quand les autres se battaient ? Il ne restait dans l’art que les lâches. — Mais quelle tristesse de penser que cette sublime tempête s’est dissipée, sans avoir laissé de traces dans aucune œuvre qui traverse les siècles !
+Pour moi, je le comprends. Tout l’héroïsme de la
+
+Histoire littéraire de la Convention.
+
+Le Vandalisme révolutionnaire.
+
+D'après un écrit du trop illustre Hervé, l'auteur de
+
+le premier exemple connu en serait le Petit Orphée, représenté le
+juin 1792, sur le théâtre des Variétés; les auteurs en étaient
+pour le poème, Deshayes pour la musique, et
+Brisson, Promenades et visites.
+
+nation s’était jeté dans la mêlée, aux assemblées et aux armées. Qui aurait eu le dilettantisme d’écrire, quand les autres se battaient ? Il ne restait dans l’art que les lâches. — Mais quelle tristesse de penser que cette sublime tempête s’est dissipée, sans avoir laissé de traces dans aucune œuvre qui traverse les siècles !
 
 ⁂
 
@@ -343,7 +381,11 @@ C’est de la main de Michelet que l’idéal artistique de la Révolution et de
 
 L’étranger nous avait devancés. En 1889, un théâtre populaire, le *Volkstheater*, était inauguré à Vienne, avec une pièce d’Anzengruber : *la Tache sur l’honneur*. En 1894, le *Schiller Theater* était ouvert à Berlin par M. Loewenfeld. Un an après, il avait 6.000 abonnés. Une troupe d’une trentaine d’artistes y jouait le répertoire ancien et moderne : de Calderon et de Shakespeare jusqu’à Ibsen, à Dumas fils, et aux contemporains français et allemands ; et la situation en fut si prospère qu’on créa à Berlin un second théâtre Schiller.
 
-À Bruxelles, la section d’art de la *Maison du Peuple*, qui, depuis 1892, donnait des soirées littéraires et musicales, s’unissait en 1897 avec le *Toekomst*, — l’Avenir, — cercle choral et dramatique flamand, fondé dès 1883, et organisait des représentations dans la belle salle des fêtes de la Maison du Peuple, où 3.000 personnes peuvent prendre place, On y jouait *les Tisserands* d’Hauptmann, *la Puissance des Ténèbres* de Tolstoy, *l’Ennemi du Peuple*, et *Solness le constructeur* d’Ibsen, *Au delà des forces humaines* de Bjoernson, *les Aubes* de Verhaeren, *Philaster* de Beaumont et Fletcher, traduit par G. Eekhoud, etc. — À Gand, le *Vooruit* donnait des concerts de musique classique, et organisait, en 1897, une représentation du *Tannhäuser*, le jour du mardi gras, pour réagir contre les orgies du carnaval.
+À Bruxelles, la section d’art de la *Maison du Peuple*, qui, depuis 1892, donnait des soirées littéraires et musicales, s’unissait en 1897 avec le *Toekomst*, — l’Avenir, — cercle choral et dramatique flamand, fondé dès 1883, et organisait des représentations dans la belle salle des
+
+— et les articles d'Adrien Bernheim dans le Temps (1902).
+
+fêtes de la Maison du Peuple, où 3.000 personnes peuvent prendre place, On y jouait *les Tisserands* d’Hauptmann, *la Puissance des Ténèbres* de Tolstoy, *l’Ennemi du Peuple*, et *Solness le constructeur* d’Ibsen, *Au delà des forces humaines* de Bjoernson, *les Aubes* de Verhaeren, *Philaster* de Beaumont et Fletcher, traduit par G. Eekhoud, etc. — À Gand, le *Vooruit* donnait des concerts de musique classique, et organisait, en 1897, une représentation du *Tannhäuser*, le jour du mardi gras, pour réagir contre les orgies du carnaval.
 
 En Suisse, la tradition des grands spectacles populaires n’avait jamais été perdue, et elle était reprise avec plus d’éclat dans ces dernières années.
 
@@ -361,7 +403,12 @@ Tous ces efforts avaient le défaut d’être isolés, épars, sans liens entre 
 
 Le 5 novembre 1899, la *Revue d’art dramatique* publia une lettre au ministre de l’instruction publique, le priant d’appuyer ses efforts pour fonder un théâtre populaire à Paris, en nommant un délégué, chargé d’étudier à l’étranger, surtout à Berlin, le fonctionnement des théâtres populaires existants. En même temps, la *Revue* ouvrait un concours, dont le prix, de 500 francs, devait être donné à l’auteur du meilleur projet de théâtre du peuple ; elle constituait, pour l’examen des manuscrits, un jury composé de Henry Bauer, Lucien Besnard, Maurice Bouchor, Georges Bourdon, Lucien Descaves, Robert de Flers, Anatole France, Gustave Geffroy, Jean Jullien, Louis Lumet, Octave Mirbeau, Maurice Pottecher, Romain Rolland, Camille de Sainte-Croix, Édouard Schuré, Gabriel Trarieux, Jean Vignaud, Émile Zola. Le Comité eut une douzaine de réunions à la *Revue d’art dramatique*, de novembre 1899 à février 1900. Une délégation se mit en rapport avec le ministre Leygues. Celui-ci se rendit parfaitement compte de l’importance d’un théâtre populaire parisien ; mais tout en prodiguant les promesses aux membres du Comité, tous ses efforts tendirent à empêcher que le théâtre du peuple fût l’œuvre d’un parti avancé, comme celui de la *Revue d’art dramatique*, et à l’exécuter à leur place, et à sa façon. Il désigna, comme ils le demandaient, un délégué pour étudier les théâtres populaires à l’étranger ; et ce délégué fut M. Adrien Bernheim. M. Bernheim assista à une séance du Comité, en décembre 1899 ; mais on ne réussit pas à s’entendre : les intentions du gouvernement étaient trop évidentes pour tous. M. Bernheim partit pour Berlin, et le Comité de la Revue continua ses travaux. Il eût fallu être très uni dans le sein du Comité pour pouvoir lutter contre l’ingérence de l’État. Le Comité se sépara au bout de trois mois, après avoir rendu compte du concours qu’il avait institué. Une vingtaine de manuscrits avaient été reçus, dont cinq ou six présentaient un réel intérêt ; un, celui d’Eugène Morel, était tout à fait remarquable. Trois prix furent décernés. Le travail de Morel fut publié par la *Revue d’art dramatique* en décembre 1900. Il reste encore aujourd’hui l’ouvrage le plus complet et le plus original, pour tout ce qui regarde les conditions matérielles et pratiques du nouveau Théâtre du Peuple. Dans la même Revue, Romain Rolland écrivait une étude sur les conditions morales de ce théâtre, et sur son répertoire ; et, le 30 décembre 1900, le *Théâtre civique* de Louis Lumet donnait, au Nouveau Théâtre, une représentation populaire de *Danton*, au profit des tullistes grévistes du Nord ; la pièce était précédée d’un discours de Jaurès. Un an plus tard, le 21 mars 1903, l’auteur de *Danton* faisait jouer, au théâtre de la Renaissance-Gémier, *le 14 Juillet*, « action populaire », qui se réclamait de l’idéal artistique et civique des hommes du comité de Salut public. « Ressusciter les forces de la Révolution, disait la préface, ranimer ses puissances d’action, rallumer l’héroïsme et la foi de la nation aux flammes de l’épopée républicaine, afin que l’œuvre interrompue en 1794 soit reprise et achevée par un peuple plus mûr et plus conscient de ses destinées : tel est notre idéal. »
 
-Les tentatives de la *Revue d’art dramatique* avaient eu un retentissement à la Chambre, dans le rapport de M. Couyba, pour le budget des beaux-arts en 1902, et dans son discours du 5 mars 1902. Mais on a vu comment le ministre Leygues, et son habile délégué, M. Bernheim, travaillèrent à canaliser le courant populaire de l’art au profit de l’État. Le procédé est classique, — comme leur répertoire. Mais malgré la complicité de la presse bourgeoise, je doute qu’il réussisse contre la force irrésistible d’un mouvement qui va droit à son but, sans se laisser détourner par rien. On n’escamote plus le peuple à notre époque. Aucun de ceux qui ont la conscience profonde de l’art populaire n’a été dupe de cette bruyante diversion ; et les efforts pour élever à Paris un théâtre vraiment du Peuple ont continué sans relâche. Ils semblent sur le point d’aboutir cette année à toute une floraison de théâtres populaires. Quatre œuvres me semblent particulièrement intéressantes : l’essai de la *Coopération des idées ;* le *Théâtre populaire* de Belleville ; le *Théâtre du Peuple* de M. Beaulieu ; et le projet d’organisation d’un groupe de théâtres populaires par M. Camille de Sainte-Croix et M. Turot.
+Les tentatives de la *Revue d’art dramatique* avaient eu un retentissement à la Chambre, dans le rapport de M. Couyba, pour le budget des beaux-arts en 1902, et dans son discours du 5 mars 1902. Mais on a vu comment le ministre Leygues, et son habile délégué, M. Bernheim, travaillèrent à canaliser le courant populaire de l’art au profit de l’État. Le procédé est classique, — comme leur répertoire. Mais malgré la complicité de la presse bourgeoise, je doute qu’il réussisse contre la force irrésistible d’un mouvement qui va droit à son but, sans se laisser détourner par rien. On n’escamote plus le peuple à notre époque. Aucun de ceux qui ont la conscience profonde de l’art populaire n’a été dupe de cette bruyante diversion ; et les efforts pour élever à Paris un théâtre vraiment du Peuple ont continué sans relâche. Ils semblent sur le
+
+— Cahiers de la Quinzaine. Onzième cahier de la troisième série.
+Danton forme le sixième cahier de la deuxième série.
+
+point d’aboutir cette année à toute une floraison de théâtres populaires. Quatre œuvres me semblent particulièrement intéressantes : l’essai de la *Coopération des idées ;* le *Théâtre populaire* de Belleville ; le *Théâtre du Peuple* de M. Beaulieu ; et le projet d’organisation d’un groupe de théâtres populaires par M. Camille de Sainte-Croix et M. Turot.
 
 ⁂
 
@@ -595,7 +642,16 @@ Il n’en est pas de même pour un genre où nous trouvons encore marqués les p
 
 L’Épopée nationale est toute neuve pour nous. Nos dramaturges ont négligé le drame du peuple de France. Il y a là un trésor de pensées et de passions, dont il faut ouvrir l’accès aux artistes et à la foule, qui ne le connaissent point ou qui le connaissent mal. Notre peuple a peut-être la plus héroïque histoire du monde, depuis Home. Rien d’humain ne lui est étranger. D’Attila à Napoléon, des champs Catalauniques à Waterloo, des Croisades à la Convention, les destinées du monde se sont jouées sur son sol. Le cœur de l’Europe a battu dans ses rois, ses penseurs, ses révolutionnaires. Et si grand qu’ait été ce peuple dans tous les domaines de l’esprit, il le fut par dessus tout dans l’action. L’action fut sa création la plus sublime, sa poésie, son théâtre, son épopée. Il accomplit ce que d’autres rêvèrent. Il n’écrivit pas une Iliade ; il en vécut une dizaine : celle de Charlemagne, celle des Normands, celle de Godefroi de Bouillon, celle de saint Louis, celle de la Pucelle, celle d’Henri IV, celle de la Marseillaise, celle de l’Alexandre corse, celle de la Commune. Ses héros ont fabriqué du sublime plus abondamment que ses poètes. Nul Shakespeare n’a chanté leurs actions ; mais le Béarnais, à la tête de ses cornettes blanches, ou Danton sur l’échafaud, ont parlé, ont agi, ont vécu du Shakespeare. La vie de la France a touché le sommet du bonheur et le fond de l’infortune. C’est une prodigieuse Comédie humaine, un ensemble de drames, où de claires volontés dirigent des armées de passion. Chacune de ses époques est un poème différent. Et pourtant, à travers toutes, on sent la persistance de quelques traits indestructibles, d’un destin mystérieux de la race, qui fait l’unité grandiose de l’épopée.
 
-Tant de forces n’ont encore été d’aucun emploi pour l’art français. Car on ne peut compter pour quelque chose les drames-feuilletons de Dumas père, les faits divers de Sardou, — ou *l’Aiglon !* — Les seuls qui, comme Vitet, ont eu l’intelligence du Drame de l’Histoire, sont des esprits tranquilles et contemplatifs, qui n’étaient point faits pour le théâtre, et ne songeaient pas d’ailleurs à travailler pour lui. — « Il y a quelque chose de faux et de blessant pour l’intelligence, dans la place disproportionnée qu’ont prise aujourd’hui l’anecdote, le fait divers, la menue poussière de l’histoire, aux dépens de l’âme vivante. Il ne s’agit pas d’offrir à la curiosité de quelques amateurs une froide miniature, plus soucieuse de la mode et du costume que de l’être des héros. Il faut ressusciter les forces du passé ; ranimer ses puissances d’action. » — « Le théâtre de nos jours, écrivait Schiller, est obligé de lutter contre l’inertie, la torpeur, l’absence de caractère, la vulgarité intellectuelle de l’esprit de l’époque ; il doit donc montrer du caractère et de la force : il doit chercher à ébranler le cœur et à l’élever. La beauté pure est réservée aux nations heureuses ; quand on s’adresse à des générations malades (ou troublées), il faut les secouer par des émotions sublimes. » Il faut leur offrir un art héroïque.
+Tant de forces n’ont encore été d’aucun emploi pour l’art français. Car on ne peut compter pour quelque chose les drames-feuilletons de Dumas père, les faits divers de Sardou, — ou *l’Aiglon !* — Les seuls qui, comme Vitet, ont eu l’intelligence du Drame de l’Histoire, sont des esprits tranquilles et contemplatifs, qui n’étaient point faits pour le théâtre, et ne songeaient pas d’ailleurs à travailler pour lui. — « Il y a quelque chose de faux et de blessant pour l’intelligence, dans la place disproportionnée qu’ont prise aujourd’hui l’anecdote, le fait divers, la menue poussière de l’histoire, aux dépens de l’âme vivante. Il ne s’agit pas d’offrir à la curiosité de
+
+(décembre 1588). — La mort de Henri III (août 1589).
+
+On ne connaît pas assez ces trois suites de Scènes Historiques,
+pages atteignent presque à l'intensité d'évocation de Shakespeare:
+Elles n'ont pas peu servi à Dumas et à Hugo, qui jamais n'en ont
+égalé la vérité et la vie.
+
+quelques amateurs une froide miniature, plus soucieuse de la mode et du costume que de l’être des héros. Il faut ressusciter les forces du passé ; ranimer ses puissances d’action. » — « Le théâtre de nos jours, écrivait Schiller, est obligé de lutter contre l’inertie, la torpeur, l’absence de caractère, la vulgarité intellectuelle de l’esprit de l’époque ; il doit donc montrer du caractère et de la force : il doit chercher à ébranler le cœur et à l’élever. La beauté pure est réservée aux nations heureuses ; quand on s’adresse à des générations malades (ou troublées), il faut les secouer par des émotions sublimes. » Il faut leur offrir un art héroïque.
 
 Cette épopée héroïque de la France, que le théâtre populaire l’accomplisse. Les poètes aristocrates y ont piteusement échoué, malgré leurs grands efforts. — Échec prévu ; car il faut à de telles œuvres la flamme populaire ; et sans elle, on ne peut écrire que des poèmes alexandrins, faits pour la distraction érudite de quelques académies.
 
@@ -605,7 +661,23 @@ La plupart de ceux qui cherchent à se faire les éducateurs du peuple se croien
 
 Mais il n’y a pas seulement des leçons de tolérance dans la vue du passé, et le scepticisme indulgent n’est que la première étape des âmes qui rebâtissent leur conscience sur des bases moins fragiles. Ce qui varie rend plus sensible ce qui demeure. C’est le grand bienfait de l’histoire, qu’elle dégage le roc indestructible du sable qui le recouvre. À l’unité factice d’une foule, troupeau que réunissent des instincts aveugles, elle substitue l’unité morale d’une famille, liée par le triple lien du sang, des épreuves et des pensées fraternelles. Elle assied la personnalité individuelle sur une existence séculaire, d’une solidité à toute épreuve. Il ne s’agit point de réveiller le fanatisme chauvin, mais la solidarité fraternelle de tous les hommes d’un même peuple. Que chacun sente les liens qui l’attachent à la communauté, que sa vie s’enrichisse de toutes les vies antérieures, présentes et futures de sa nation. Dans une telle conscience, il trouvera des raisons plus vigoureuses d’agir, d’être ce qu’il est. L’esprit qui s’élève sur les siècles s’élève pour des siècles. Pour faire des âmes fortes, nourrissons-les de la force du monde.
 
-Le monde : — car la nation n’y suffit pas. — Déjà, il y a 120 ans, le libre Schiller disait : « J’écris comme citoyen du monde. De bonne heure, j’ai perdu ma patrie pour l’échanger contre le genre humain. » Déjà, il y a près d’un siècle, Goethe au regard serein disait : « La littérature *nationale*, cela n’a plus grand sens aujourd’hui : le temps de la *littérature universelle (die Weltlitteratur)* est venu, et chacun doit aujourd’hui travailler à hâter ce temps. » Et il ajoutait : « Si je ne me trompe, ce sont les Français qui tireront les plus grands avantages de cet immense mouvement. » À nous de réaliser sa prophétie. Ramenons les Français à leur histoire nationale, comme à une source d’art populaire ; mais gardons-nous bien d’exclure la légende historique des autres nations. Sans doute, la nôtre nous est plus immédiatement sensible, et notre premier devoir est de faire valoir le trésor que nous avons reçu de nos pères. Mais que les hauts faits de toutes les races aient place sur notre théâtre. Comme Cloots et Thomas Paine, faits membres de la Convention, comme Schiller, Klopstock, Washington, Priestley, Bentham, Pestalozzi, Kosciusko, nommés citoyens français par décret de Danton, — que les héros du monde soient aussi les nôtres. Surtout, qu’ils aient chez nous une seconde patrie, ceux qui furent les héros du peuple, dans les autres siècles et les autres pays. Que le Théâtre du Peuple recherche par tout l’univers les lettres de noblesse du Peuple. Élevons à Paris l’Épopée du Peuple européen.
+Le monde : — car la nation n’y suffit pas. — Déjà, il y a 120 ans, le libre Schiller disait : « J’écris comme citoyen du monde. De bonne heure, j’ai perdu ma patrie pour l’échanger contre le genre humain. » Déjà, il y a près d’un siècle, Goethe au regard serein disait : « La littérature *nationale*, cela n’a plus grand sens aujourd’hui : le temps de la *littérature universelle (die Weltlitteratur)* est venu, et chacun doit aujourd’hui travailler à hâter ce temps. » Et il ajoutait : « Si je ne
+
+« L'histoire est au peuple ce que la faculté du souvenir est aux
+
+individus, le lien d'unité et de continuité entre notre être d'hier et
+notre être d'aujourd'hui, la base en nous de toute expérience, et,
+par l'expérience, le moyen de tout perfectionnement. »
+LAMARTINE (1864)
+
+plutôt un citoyen du monde qu'un citoyen de Paris. Je vois venir
+
+« Il est évident que, depuis longtemps déjà, c'est en ayant devant
+les yeux l'ensemble de l'humanité, que travaillent les meilleurs
+génies de toutes les nations. Dans toutes les œuvres, toujours on
+
+le théâtre nouveau :
+me trompe, ce sont les Français qui tireront les plus grands avantages de cet immense mouvement. » À nous de réaliser sa prophétie. Ramenons les Français à leur histoire nationale, comme à une source d’art populaire ; mais gardons-nous bien d’exclure la légende historique des autres nations. Sans doute, la nôtre nous est plus immédiatement sensible, et notre premier devoir est de faire valoir le trésor que nous avons reçu de nos pères. Mais que les hauts faits de toutes les races aient place sur notre théâtre. Comme Cloots et Thomas Paine, faits membres de la Convention, comme Schiller, Klopstock, Washington, Priestley, Bentham, Pestalozzi, Kosciusko, nommés citoyens français par décret de Danton, — que les héros du monde soient aussi les nôtres. Surtout, qu’ils aient chez nous une seconde patrie, ceux qui furent les héros du peuple, dans les autres siècles et les autres pays. Que le Théâtre du Peuple recherche par tout l’univers les lettres de noblesse du Peuple. Élevons à Paris l’Épopée du Peuple européen.
 
 Enfin, il ne suffit pas de nous faire les chantres du passé. Quand nous y aurons puisé des énergies nouvelles, ce n’est pas pour les garder inactives. L’action doit surgir du spectacle de l’action. Chacune de nos pensées doit tendre à l’action ; chacune de nos actions doit tendre à l’avenir. Une fois toutes nos forces ramassées en nous, et conscientes, marchons. Armés de tout ce qui fut grand autrefois, travaillons à créer l’homme nouveau, la morale nouvelle, la vérité nouvelle. L’Histoire héroïque, telle que je l’imagine, n’est pas une lanterne à l’arrière d’un train, dont la lueur tremblotante éclaire confusément la route parcourue. C’est un phare au milieu de l’océan, qui montre d’un seul jet de flamme la place du navire au milieu de l’océan, d’où il vient, où il est, où il va. Le présent n’a pas de consistance, séparé du passé. Le passé n’a pas de réalité, séparé du présent. Que tout concoure à l’œuvre unique : la vie. Que la vie de tous les temps ne forme qu’un tout indissolublement uni, une montagne en mouvement, un seul Être qui vit par des millions de poitrines, et, par des millions de voies, monte de toutes parts à l’assaut de l’univers, qu’un jour il dominera.
 
@@ -741,9 +813,16 @@ La danse se perd en France, et, surtout à Paris, réservée à des établisseme
 
 ⁂
 
-« Est-ce donc à ce bel objet que doit aboutir l’effort grandiose de notre civilisation ? », diront dédaigneusement les artistes ; « et le terme du théâtre et de l’art populaire est-il l’anéantissement du théâtre et de l’art ? » — Peut-être. Mais qu’ils se tranquillisent : c’est là un idéal, où il est douteux que nous arrivions jamais, car il supposerait un bonheur dans la vie, que nous ne pouvons nous flatter d’atteindre. Le plus grand des artistes de notre temps, Wagner, n’a pas craint de dire avec une amère franchise, que « si nous avions la vie, nous n’aurions pas besoin d’art. L’art commence exactement au point où finit la vie. Quand elle ne nous offre plus rien, nous crions par l’œuvre d’art : « Je voudrais ! » Je ne comprends pas comment un homme vraiment heureux peut avoir l’idée de faire de l’art… L’art est un aveu de notre impuissance… L’art n’est qu’un désir… Pour ravoir ma jeunesse, ma santé, pour jouir de la nature, pour une femme qui m’aimerait sans réserve, pour de beaux enfants, je donne tout mon art ! Le voilà ! donne-moi le reste. » — Si seulement nous arrivions à donner un peu de « ce reste » aux malheureux, à mettre un peu de joie dans la vie, et que ce fût aux dépens de l’art, nous ne le regretterions pas.
+« Est-ce donc à ce bel objet que doit aboutir l’effort grandiose de notre civilisation ? », diront dédaigneusement les artistes ; « et le terme du théâtre et de l’art populaire est-il l’anéantissement du théâtre et de l’art ? » — Peut-être. Mais qu’ils se tranquillisent : c’est là un idéal, où il est douteux que nous arrivions jamais, car il supposerait un bonheur dans la vie, que nous ne pouvons nous flatter d’atteindre. Le plus grand des artistes de notre temps, Wagner, n’a pas craint de dire avec une amère franchise, que « si nous avions la vie, nous n’aurions pas besoin d’art. L’art commence exactement au point où finit la vie. Quand elle ne
 
-Je sais de quels liens le cœur est enlacé par le charme du passé. Mais faut-il s’hypnotiser dans la contemplation vaine de la beauté qui fut, et dans l’effort inutile pour la ressusciter ? Ne soyez pas si timorés. Ne tremblez pas autour de vos Louvres et de vos bibliothèques, dans la crainte de les perdre. Regardez moins derrière vous, et davantage devant. Tout passe. Qu’importe ? Ayons le courage de vivre et de mourir, et de laisser les choses vivre et mourir comme nous, autour de nous, sans vouloir immortaliser les choses mortelles, et sans attacher l’avenir au cadavre des siècles morts. Ce qui a été, a été ; et nous cherchons en vain à en réchauffer l’ombre. Les œuvres meurent comme les hommes. Œuvres écrites ou œuvres peintes, tragédie de Racine ou campanile San Marco, elles s’effritent et croulent. Même ce qui dure le plus : les génies, disparaissent. Ils pâlissent peu à peu. Ce sont comme de grands mondes, qui dans la nuit de l’Espace se refroidissent et s’éteignent. Il est vain de le déplorer et plus vain de le nier. Pourquoi Dante et Shakespeare même échapperaient-ils à la loi commune ? Pourquoi ne mourraient-ils pas comme de simples hommes ? Ce qui importe, ce n’est pas ce qui fut, c’est ce qui sera ; ce n’est pas que la mort s’arrête, mais que la vie éternellement renaisse. Et vive la mort, si elle est nécessaire à fonder la vie nouvelle ! Loin de la retarder, hâtons-la plutôt. Puisse l’art populaire s’élever sur les ruines du passé !
+Eugène Morel : Projet de théâtres populaires.
+
+nous offre plus rien, nous crions par l’œuvre d’art : « Je voudrais ! » Je ne comprends pas comment un homme vraiment heureux peut avoir l’idée de faire de l’art… L’art est un aveu de notre impuissance… L’art n’est qu’un désir… Pour ravoir ma jeunesse, ma santé, pour jouir de la nature, pour une femme qui m’aimerait sans réserve, pour de beaux enfants, je donne tout mon art ! Le voilà ! donne-moi le reste. » — Si seulement nous arrivions à donner un peu de « ce reste » aux malheureux, à mettre un peu de joie dans la vie, et que ce fût aux dépens de l’art, nous ne le regretterions pas.
+
+Je sais de quels liens le cœur est enlacé par le charme du passé. Mais faut-il s’hypnotiser dans la contemplation vaine de la beauté qui fut, et dans l’effort inutile pour la ressusciter ? Ne soyez pas si timorés. Ne tremblez pas autour de vos Louvres et de vos bibliothèques, dans la crainte de les perdre. Regardez moins derrière vous, et davantage devant. Tout passe. Qu’importe ? Ayons le courage de vivre et de mourir, et de laisser
+
+au delà du théâtre :
+les choses vivre et mourir comme nous, autour de nous, sans vouloir immortaliser les choses mortelles, et sans attacher l’avenir au cadavre des siècles morts. Ce qui a été, a été ; et nous cherchons en vain à en réchauffer l’ombre. Les œuvres meurent comme les hommes. Œuvres écrites ou œuvres peintes, tragédie de Racine ou campanile San Marco, elles s’effritent et croulent. Même ce qui dure le plus : les génies, disparaissent. Ils pâlissent peu à peu. Ce sont comme de grands mondes, qui dans la nuit de l’Espace se refroidissent et s’éteignent. Il est vain de le déplorer et plus vain de le nier. Pourquoi Dante et Shakespeare même échapperaient-ils à la loi commune ? Pourquoi ne mourraient-ils pas comme de simples hommes ? Ce qui importe, ce n’est pas ce qui fut, c’est ce qui sera ; ce n’est pas que la mort s’arrête, mais que la vie éternellement renaisse. Et vive la mort, si elle est nécessaire à fonder la vie nouvelle ! Loin de la retarder, hâtons-la plutôt. Puisse l’art populaire s’élever sur les ruines du passé !
 
 Mais pour que cet art populaire triomphe, ce n’est pas assez des seuls efforts de l’art. — « Un jour, » raconte Mazzini, — il était tout jeune encore, et voulait se consacrer aux lettres, — « un jour, je pensai que pour qu’il y eût un art, il fallait qu’il y eût un peuple ; et l’Italie d’alors n’en était pas un. Sans patrie et sans liberté, nous ne pouvions pas avoir d’art. Il fallait donc se vouer d’abord au problème : Aurons-nous une patrie ? et tâcher de la créer. Ensuite, l’art italien fleurirait sur nos tombes. » — À notre tour, nous disons : Vous voulez un art du peuple ? Commencez par avoir un peuple, un peuple qui ait l’esprit assez libre pour en jouir, un peuple qui ait des loisirs, que n’écrase pas la misère, le travail sans répit, un peuple que n’abrutissent pas toutes les superstitions, les fanatismes de droite et de gauche, un peuple maître de soi, et vainqueur du combat qui se livre aujourd’hui. Faust l’a dit :
 
@@ -803,6 +882,7 @@ Monsieur Badin de Courteline. — En novembre 1901,
 le spectacle comprenait Blanchette de Brieux, et Un
 Client sérieux de Courteline. — Leur programme
 annonçait encore l'Ennemi du Peuple d'Ibsen, les Remplaçantes de Brieux, Poil de Carotte de Jules Renard,
+Danton, etc.
 
 Cette œuvre semble s'être arrêtée en chemin; mais
 il convenait de signaler une initiative aussi originale.
@@ -810,17 +890,23 @@ il convenait de signaler une initiative aussi originale.
 ALLA. — Projet de théâtres populaires. Revue d'art dramatique. Avril, mai, juin, juillet 1907.
 
 AULARD. — Études et leçons sur la Révolution française.
+1893. Alcan.
 
 ADRIEN BERNHEIM. — Trente ans de Théâtre. 1903.
+Charpentier.
 
 E. BerNy. — Le Théâtre populaire de Belleville. Revue
+d'art dramatique. Juin 1903.
 
 LucIEN BESNARD. — Deux essais en France de théâtre
+populaire. Revue d'art dramatique. Septembre 1897.
 
 Lucrex BEsxARD. — Lettre au Ministre de l'Instruction
 publique sur le théâtre populaire. Revue d'art dramatique.
+Novembre 1899.
 
 Lucien BEsNARD. — Le Théâtre populaire en 1900. Revue
+d'art dramatique. Janvier 1901.
 
 GEORGES Bourbon. — Le Théâtre du Peuple. (Enquête de
 la Revue Bleue. 25 janvier, 15 et 22 février, 5 et 12 avril,
@@ -829,13 +915,20 @@ Mante-Josepn CHÉNIER. — Discours de La liberté du
 
 CLouzor. — Le Théâtre populaire de Doué en
 Anjou, aux seizième et dix-septième siècles. Revue d'art
+dramatique. Juin 1902.
 
 le théâtre du peuple
 
-ComiTÉ DE SALUT PuBLic {Recueil des Actes du), publiés
+ComiTÉ DE SALUT PuBLic {Recueil des Actes du),
+Aulard.
+
+Procès-verbaux du Comité d'Instruction publique de la Convention
+publiés
 et annotés par AULARD. Imprimerie Nationale.
 
 Concours de Théâtre populaire. Revue d'art dramatique.
+
+Décembre 1899.
 
 CoxsTANT PIERRE. — Musique des fêtes et cérémonies de
 la Révolution. 1900. Imprimerie Nationale.
@@ -846,23 +939,34 @@ Henrt DARGEL. — Le Théâtre du Peuple à la Coopération
 
 des Idées. Revue d'art dramatique. Avril 1903.
 Henrr DARGEL. — Le Théâtre du Peuple. Le Volume.
+septembre 1903.
 
 J.-L. Jures Davin. — Le peintre Louis David. Souvenirs;
 et documents inédits. 1880. Havard. 2 volumes in-folio.
 
 Eucène Despois. — Le vandalisme révolutionnaire. 1885.
+Alcan.
 
-esthétiques et morales dans le parti ouvrier belge. Mouvement Socialiste. Premier et 15 septembre 1902. =.
+JuLes DESTRÉE. — Les préoccupations intellectuelles,
+
+esthétiques et morales dans le parti ouvrier belge. Mouvement Socialiste. Premier et 15 septembre 1902.
+
+Juzes DESTRÉE. — Renouveau au théâtre. Bibliothèque =.
 
 de propagande socialiste. —Bruxelles, au journal Le Peuple.
 
 Dinerot. — Second entretien sur le Fils naturel. 1757.
 
 AUGUSTE ExrHARD. — Le Théâtre populaire en Autriche.;
+Revue d'art dramatique. Juillet, août, septembre 1897.
 
 Enquête sur la question sociale au théâtre. Revue d'art
+dramatique. Février-mars 1898.
+
+BIBLIOGRAPHIE
 
 JEAN Jaurès. — Le Théâtre et le socialisme. Revue d'art
+dramatique. Décembre 1900.
 
 GeorGes Jugix. — Le Théâtre populaire et le mélodrame.
 
@@ -871,10 +975,13 @@ faire du théâtre. Revue d'art dramatique. Septembre 1903.
 
 Léoporr LAcour. — Au Théâtre d'Orange. Le présent et
 l'avenir. Revue de Paris. Premier septembre 1902, premier
+septembre 1903.
 
 Louis LASTRET. — Gustave Charpentier et le Théâtre du
+peuple. Revue d'art dramatique. Novembre 1902.
 
 Cx. Le Gorric. — Le Théâtre populaire breton. Revue
+d'art dramatique. Octobre 1898.
 
 A. LB. — La presse révolutionnaire et la censure théàtrale sous la Terreur. La Révolution française. Octobre
 
@@ -884,13 +991,14 @@ Juzes Micmecer. — L'Étudiant. Cours de 1847-1848.
 
 Moxrreur /Réimpression de l'ancien). 1840.
 
-Jean Morez.— Le Théâtre alsacien. Revue d'art drama-
+Jean Morez.— Le Théâtre alsacien. Revue d'art dramatique. Octobre 1902.
 
 Eucène Morez. — Projet de Théâtres populaires. Couronné au concours institué par la Revue d'art dramatique.
 
 Eucèxe MoreL.— Discours pour l'ouverture d'un théâtre
 
 H. Parry.— Le Théâtre populaire protestant en Guyenne
+au seizième siècle, Revue d'art dramatique. Juin 1902.
 
 Maurice PorTrEcuEr. — Renaissance et destinée du
 
@@ -898,16 +1006,23 @@ le théâtre du peuple
 
 MAURICE POTTECHER. — Un Théâtre populaire à Paris.
 
+Ollendorff.
+
 MAURICE PoTTECHER. — Théâtre classique et Théâtre
+populaire. Revue d'art dramatique. Février 1903.
 
 Maurice PorTEcHER. — Le Théâtre du Peuple. Revue des
+Deux Mondes. Premier juillet 1903.
 
 Résurrection du Théâtre populaire en France. Revue d'art
+dramatique. Octobre 1898.
 
 RomaAIN RoLLanp. — Les origines du théâtre lyrique
 moderne. {Histoire de l'Opéra en Europe avant Lulli et
 
 du Peuple. Revue d'art dramatique. Décembre 1900.
+
+RoMaIN RoLLanp. — Les Précurseurs du Théâtre du
 
 Romaix RozLanp. — L'Œuvre des Trente ans de Théâtre
 les galas populaires. Revue d'art dramatique. Juillet 1903.
@@ -919,22 +1034,28 @@ ALPHONSE Sécr. — À propos du Théâtre populaire.
 Théâtres en plein air (les). L'Art du théâtre. Octobre 1903:
 
 JuLrEN Trersor. — Les Fêtes de la Révolution française.
+Ménestrel.
 
 GABRIEL TRARIEUx. — La lanterne de Diogène {notes sur
 
 Le théâtre). 1902. Librairie Molière.
 
+BIBLIOGRAPHIE
+
 Henri Turor. — Le Théâtre et le socialisme. Revue d'art
+dramatique. Octobre 1898.
 
 Gustave TÉRyY. — L'éducation du Peuple.
 
 JEAN ViGNAu »D. — Dimanches populaires de poésie.
 
 JEAN VicnAuD. — Un Théâtre populaire à Berlin. Revue
+d'art dramatique. Octobre 1899.
 
 Maurice Wozrr. — Les doctrines de l'éducation révolutionnaire Œuvre sociale de la Révolution française).
 
 Voir aussi les chroniques de MM. HENRY BAUER, LUCIEN
+JuLLIEN, OcTAVE MIRBEAU, CAMILLE DE SAINTE-CRoIx, — etc.
 
 GEORGES HanTz. — La légende d'Anniviers à Vissoye
 (une fête populaire). Revue d'art dramatique. 15 novembre
@@ -944,6 +1065,7 @@ de la Revue félibréenne, 1903.
 
 ; — Le, théâtré bourgeoise nee et A
 V. — Le répertoire étranger. Les tragiques
+grecs. Shakespeare. Schiller. Wagner.
 Sophocle; Lope et Calderon; Shakespeare;
 Henri de Kleist; Schiller; Raimund, Anzengruber; Tolstoy et Gorki; Hauptmann; Wagner.
 VI. — Il n'existe dans le passé qu'un répertoire
@@ -951,8 +1073,12 @@ de lectures populaires, non de théâtre
 populaire. — Les lectures ne suflisent
 point. Le théâtre est nécessaire...
 
+ES SORTE
+
 le théâtre du peuple Ér:
 VIL — L''Œuvre des Trente ans de Théâtre et les à
+galas populaires.
+DEUXIÈME PARTIE
 
 I. — Les précurseurs du théâtre du peuple:
 Rousseau, Diderot, la Révolution fran- À
@@ -961,6 +1087,7 @@ théâtre de Bussang. ce à
 Rousseau, lettre à d'Alembert sur les spectacles; Diderot, paradoxe sur le comédien,
 deuxième entretien sur le Fils naturel; les
 Shakespeariens allemands de la Siurm und
+adolescent; Louis-Sébastien Mercier, nouvel
 essai sur l'Art dramatique, nouvel examen de;
 la Tragédie française; Bernardin de Saint- +4
 Pierre, treisième Étude de la Nature; Marie-
@@ -973,6 +1100,7 @@ de Couthon; décret de la Convention; novembre “4
 1793, après discours de Marie-Joseph Chénier
 sur les fêtes populaires, Fabre d'Églantine fait
 adopter l'idée de créer des théâtres nationaux;
+commission spéciale; Bouquier, plan général 2e
 d'Instruction publique; 4 pluviôse an II, la Con- “#4
 an Il, recommandation du comité de Süreté
 générale; 25 pluviôse an II, demande de Boissy
@@ -984,6 +1112,8 @@ Théâtre du Peuple; 5 floréal an II, appel du
 comité de Salut public; 25 floréal, arrêté; 27 floréal, appel du Comité, pour assurer un répertoire; 18 prairial, arrêté, tâche transmise à la
 commission de l'Instruction publique; 5 messidor, circulaire de cette commission; Joseph
 Payan; 11 messidor, un arrêté de la commission; résultats dérisoires;
+
+Michelet, leçons aux étudiants ;
 
 Le Volkstheater à Vienne; à Berlin le Schiller
 Theater; deuxième théâtre Schiller; à Bruxelles, section d'art de la Maison du Peuple;
@@ -1003,12 +1133,14 @@ Danton au Théâtre civique, précédé d'un discours de Jaurès; Le 14 Juillet,
 à la Renaissance-Gémier; à la Chambre, dans
 le rapport de M. Couyba, pour le budget des
 beaux-arts en 1902, et dans son discours du
+mars 1902 ;
 
 La Coopération des Idées; le Théâtre populaire' de M. Berny à Belleville; le Théâtre du
 Peuple de M. Beaulieu à Clichy; M. Camille de
 Sainte-Croix propose de former un groupe de
 
 . le théâtre du peuple RS.
+quatre grands théâtres populaires parisiens, :
 projet qui sera présenté au Conseil municipal » “4
 par M. Turot et à la Chambre par M. Sembat;
 Les campagnes de presse.
@@ -1017,6 +1149,7 @@ Le projet d'Eugène Morel; la première condition d'un théâtre populaire, c'es
 délassement; que le théâtre soit une source
 d'énergie, c'est la seconde loi; le théâtre doit
 être une lumière pour l'intelligence; avec ces
+conditions morales, plusieurs conditions maté-
 rielles, architecture de la salle, organisation de
 la scène, les décors; les acteurs; Grétry,essai sur
 la musique; le théâtre du peuple pour et par le
@@ -1024,6 +1157,9 @@ peuple. Ebauche d'un art dramatique nouveau.
 III. — Quelques genres de théâtre populaire. —
 Souci d'émotions variées; souci de réalisme
 “vrai;-souci de moralité simple; souci de pro-
+commerciale.
+— L'épopée historique.
+Shakespeare. — Épopées françaises vécues;
 Vitet; histoire nationale et histoireuniverselle.:
 V. — De quelques autres genres. — Drame
 social. — Drame rustique. — Cirque.
@@ -1035,23 +1171,31 @@ sur la fête de la réunion républicaine du:
 10 août; du même, autres projets de fêtes;
 ; Marie-Joseph Chénier, discours à la Convention, 15 brumaire an Il; Danton, 6 frimaire;
 Anacharsis Cloots; Condorcet; Lakanal; Robes-
-; pierre, discours du 18 floréal an sur les rapports des idées religieuses et morales avec les
+; pierre, discours du 18 floréal an II sur les rapports des idées religieuses et morales avec les
 à principes républicains, et sur les Fêtes nationales; décrets; 20 prairial, fête de l'Étre
 Suprême; 26 messidor, fête du 14 Juillet; 11 et
 13 messidor, arrêté de la commission d''Instruction publique et du comité de Salut public
 interdisant aux théâtres la reproduction de ces
 fêtes; les Fédérations;
+Conclusion.
+DOCUMENTS
+— Textes dela Révolution relatifs
 Séance de la Convention nationale du 2 août
+président Danton ; décret;
+
 Discours prononcé à la Convention nationale par Marie-Joseph Chénier, député du
 département de Seine-et-Oise, le 15 brumaire
 Rapport et projet de décret formant un plan
 général d'instruction publique, par G. Bouquier,
 membre de la Convention nationale et du
 publique; section IV, du dernier degré d'in-;
-Écrit d'Anacharsis Cloots, cultivateur et député du département de l'Oise, — nivôse an LU, —
+struction.
+Écrit d'Anacharsis Cloots, cultivateur et député du département de l'Oise, — nivôse an LU,
+à décembre 1793. —
 
 le théâtre du peuple
 Séance de la Convention nationale, du:
+Vadier; décret.
 Afliche des spectacles du même jour.
 Comité de Salut public. — 20 ventôse an
 Comité de Salut public. — 5 floréal an
@@ -1059,19 +1203,25 @@ Séance de la Convention nationale, du 18 floréal
 an — 7; mai 1794, — discours de Robespierre
 sur les rapports des idées religieuses et morales
 avec les principes républicains et sur les fêtes
+nationales.
 Dans ce discours, proposition de décret sur
 les fêtes populaires.
 Comité de Salut public. — 21 floréal an II,
+(De la main de Robespierre)
+
 Comité de Salut public. — 25 floréal an II,
 Comité de Salut public. — 27 floréal an
 Comité de Salut public. — 18 prairial an II,
-Commission d'instruction publique. — 5 mes-
+Commission d'instruction publique. — 5 messidor
 Commission d'instruction publique.— 11 messidor an II, — 29 juin 1794; — Fêtes à l'Etre Suprême; pièces dramatiques; rapport et arrêté
 (approuvé par le Comité de Salut publie, le
+messidor).
 Commission d'instruction publique.— 19 messidor an Il, — 3 juillet 1394. — Rapport et
 projet d'arrêté au Comité de Salut public
 pour la fête du 26 messidor, époque anniversaire du 14 Juillet.
-et approuvé le 21 messidor.
+Vu et approuvé le 21 messidor.
+
+TABLE
 
 I. — Rapport et décret sur la fête de la réunion républicaine du 10 août, présenté à la
 Convention nationale, le 11 juillet 1793.
@@ -1091,6 +1241,7 @@ Le Théâtre du Peuple de Neuvy-sur-Loire (Nièvre).
 
 le théâtre du peuple
 Séance de la Convention nationale, du
+Vadier ; décret.
 Affiche des spectacles du même jour.
 Comité de Salut public. — 20 ventôse an
 Comité de Salut public. — 5 floréal an II,
@@ -1098,16 +1249,18 @@ Séance de la Convention nationale, du 18 floréal
 an — 7 mai 1794, — discours de Robespierre
 sur les rapports des idées religieuses et morales
 avec les principes républicains et sur les fêtes
+nationales.
 Dans ce discours, proposition de décret sur
 les fêtes populaires.
 Comité de Salut public. — 21 floréal an
 Comité de Salut public. — 25 floréal an II,
 Comité de Salut public. — 27 floréal an II,
 Comité de Salut publie. — 18 prairial an Il,
-Commission d'instruction publique. — 5 mes-
+Commission d'instruction publique. — 5 messidor
 Commission d'instruction publique.— 11 messidor an II, — 29 juin 1794; — Fêtes à l'Etre Su-
 prême; pièces dramatiques; rapport et arrêté! À
 (approuvé par le Comité de Salut public, le
+messidor).
 Commission d'instruction publique.— 19 messidor an Il, — 7 juillet 1794. — Rapport et
 projet d'arrêté au Comité de Salut public
 pour la fête du 26 messidor, époque anniversaire du 14 Juillet.
@@ -1130,18 +1283,22 @@ Le Théâtre du Peuple de Neuvy-sur-Loire (Nièvre).
 
 Nous avons donné le bon à tirer après corrections
 HAT pour deux mille exemplaires de ce quatrième cahier le
+a Le Gérant : CnarLes PéGuy
 "4 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués.
 
 Nos Cahiers sont édités par des souscriptions men:
 suelles régulières et par des souscriptions extraordi.
 naires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
+demeurent: libres.
+
+Nous servons :
 
 des abonnements de souscription à cent francs;
 des abonnements ordinaires à vingt francs;
 et des abonnements de propagande à douze francs.
 
-Il de soi qu'il n'y a pas une seule différence de
+Il va de soi qu'il n'y a pas une seule différence de
 service entre ces différents abonnements. Nous voulons
 seulement que nos cahiers soient accessibles à tout le
 monde également.
@@ -1182,6 +1339,7 @@ A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi à partir du premier
 janvier 1904 la quatrième série sera vendue au
+moins trente-cinq francs.
 
 M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous
@@ -1190,6 +1348,9 @@ heures à onze heures et de une heure à sept heures. À
 
 M. Charles Péguy, gérant des cahiers, reçoit pour la
 rédaction le jeudi soir de deux heures à cinq heures.
+
+Nous avons donné le bon à tirer après corrections
+pour deux mille quatre cents exemplaires de ce premier
 
 Adresser à M. André Bourgeois, administrateur des
 cahiers, 8, rue de la Sorbonne, Paris, toute la correspondance d'administration et de librairie: abonnements et À
@@ -1206,7 +1367,8 @@ réponse un retard considérable.
 
 Collège de France. — Premier semestre 1903-1904—
 ne MM. les lecteurs et professeurs ouvriront leurs cours le
-, Philosophie grecque et latine. — M. Bergson, membre
+lundi ; décembre 1903. ,
+Philosophie grecque et latine. — M. Bergson, membre
 de lInstitut, Académie des Sciences morales et
 politiques, étudiera l'Évolution des théories de la
 mémoire, les Vendredis, à quatre heures trois quarts;
@@ -1234,11 +1396,13 @@ rez-de-chaussée, Paris, cinquième arrondissement.
 Vient de paraître la deuxième édition, tirée à tro
 mille exemplaires, de: NRA
 de la quatrième série, un cahier de 104 pages dans la LA
+deuxième édition, deux francs
 Romain Rolland. — Vies des hommes illustres.
 Masque de Beethoven, moulé par Franz Klein en 1812,
 dans les quatre cents premiers exemplaires de cette
-À seconde édition, qui ne sont en vente que dans nos col-
-. Romain Rolland. — Beethoven.
+À seconde édition, qui ne sont en vente que dans nos collections complètes. .
+Romain Rolland. — Beethoven.
+TEXTES à
 Beethoven. — testament d'Heiligenstadt, pour mes frères …
 Carl et (Johann) Beethoven, Heiligenstadt, le 6 octobre
 Beethoven. — testament d'Heiligenstadt, pour mes frères

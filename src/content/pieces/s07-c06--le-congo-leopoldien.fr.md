@@ -5,7 +5,7 @@ lang: fr
 title: Le Congo léopoldien
 author: morel-et-pierre-mille
 isAvertissement: false
-wordCount: 58378
+wordCount: 47339
 ---
 : 4 paraissant vingt fois par an
 
@@ -26,6 +26,7 @@ premières séries des cahiers, il suffit d'envoyer un man- à
 dat de cinq francs à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée, à
 Paris, cinquième arrondissement; on recevra en retour LE
 le catalogue analytique sommaire, 1900-1904, de nos
+cing premières séries.
 Ce catalogue a été justement établi pour donner,
 ; autant qu'il se pouvait, une imag'e en bref, un raccourci,
 une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
@@ -50,7 +51,7 @@ avons établi de ce catalogue analytique sommaire.
 Ce petit index alphabétique provisoire, grand
 …. jésus, forme un cahier très maniable de XII 60 pages
 très claires, marqué un franc; ce cahier comptait
-comme premier cahier de la septième série et nos
+va comme premier cahier de la septième série et nos
 a bonnés l'ont reçu à sa date, le premier octobre 1905,
 comme premier cahier de la septième série; toute
 sonne qui s'abonne à la septième série, qui est la
@@ -63,9 +64,13 @@ peut consulter, — provisoirement, — la petite table
 analytique très sommaire que nous avons publiée en fin
 de ce cahier index.
 
+DU MÈME AUTEUR
+
 en vente à la librairie des cahiers
 Prerre Mie. — De Thessalie en Crète, — impres-”
 sions de campagne avril-mai 1897,— avec 16 gravures.
+
+hors texte,
 
 PIERRE Mie. — Au Congo belge, — avec des notes
 et des documents récents relatifs au Congo français,
@@ -79,13 +84,18 @@ rope orientale, — les Juifs en Roumanie, deux francs TA A
 — — une lettre adressée à monsieur Th. Delcassé, ministre des affaires étrangères, — de Buda- Me
 — Juifs de Roumanie, —une lettre à mon- ne
 sieur Anatole Leroy-Beaulieu...............un franc °3%0
+— — cinq brèves rectifications au courrier a
 Edmond Bernus, — la Russie vue de la Vistule, — his …
 André Bourgeois, — quatre jours à Montceau, — un
+Félicien Challaye, — Courrier d'Indo-Chine, — épuisé,
 n'est plus mis en vente que dans les collections com- RES
 plètes de la troisième série.....:7..04.
 : — — la Russie vue de Vladivostock, journal
-— — impressions sur la pie japonaise......... A
+d'un. expulsé... — —
+impressions sur la pie japonaise......... A
 — Second courrier d''Indo-Chine, un franc
+
+Pere.
 
 Kélicien Challaye, — impressions sur Java, — fragments
 
@@ -124,12 +134,15 @@ Gaston Raphaël, — le Rhin allemand......... un franc
 Pour les étudiants russes, — un cahier en voie d'épuisement.:...}........1...442 4.00 Ace JOUER à
 René Salomé, — courrier de Belgique......... un franc
 Tolstoi, — une photographie de Tolstoi et Gorki se
-— — une lettre inédite, adressée à Romain DE
-— — trois lettres, traduction établie pour les TA
+- promenant ensemble à Iasnaia Poliana, deux francs — —
+une lettre inédite, adressée à Romain DE
+Roland. — —
+trois lettres, traduction établie pour les TA
 
 cahiers par les soins de Romain Rolland, dans le
+Avenard. — a. ._
 
-._ Et simple extrait de cette première table analytique
+Et simple extrait de cette première table analytique
 très sommaire:
 Sixième cahier de la sixième série, un cahier jaune de
 XXXII 164 pages, grand jésus, bon à tirer du mardi
@@ -141,6 +154,7 @@ morales du mouvement révolutionnaire parmi les Juifs
 russes; le mouvement ouvrier juif avant la création du
 « Bund le « Bund » et son activité, ses rapports avec le
 Re. parti Social-Démocratique russe; le Sionisme; conclusion;
+ne. GEORGES DELAHACHE. — Un voyage d'études;
 VzapimIR KoroLENKo.— La maison numéro 13; — traduit
 Ft: par Elie Éberlin; Elie Éberlin, Vladimir Korolenko;
 Treisième cahier de la sixième série, un cahier jaune de
@@ -152,7 +166,7 @@ en Russie; — traduction J.-W. Bienstock; le premier, in-
 …._ dans le même cahier:
 Cahiers de la Quinzaine, — les œuvres de Tolstoi.
 
-De Le cahier que l'on lire fait une contribution de plus
+De Le cahier que l'on va lire fait une contribution de plus
 
 “4 à l'effort incessant que nous devons donner pour tenir
 
@@ -169,8 +183,9 @@ auront pas réduit au silence de la mort et de la servi-
 D. tude, nous devons nous élever de toutes nos forces et
 
 . inlassablement contre les envahissements de toutes les
+barbaries. -
 
-- Je n'ai pas besoin de présenter à nos abonnés notre
+Je n'ai pas besoin de présenter à nos abonnés notre
 Bar nouveau collaborateur M. E. D. Morel, secrétaire de la
 Congo Reform Association. Il se recommande, il se
 présente, lui-même, par ce cahier, par la préface qu'il a
@@ -233,18 +248,19 @@ dans ces cas de chevauchement, est de faire confiance
 
 A monsieur Pierre Mille, aux Cahiers de la Quinzaine
 E. Hawarden, le 20 octobre 1905
+Mon cher ami, :
 Voici déjà de longues années que je lutte contre
 le régime institué, dans l'Afrique centrale, par le
 4 souverain de l'État du Congo, et appliqué par ses agents
 4 ouses associés; et il faut enfin que je le dise: à l'amer_ tume que j'éprouve du torrent d'injures déversé contre
 moi par les bureaux de l'administration centrale de ce
 F. singulier État, se mêle un étrange sentiment de recon_ naissance. Non seulement ces calomnies, qui outrageaient parfois la décence la plus élémentaire, n'ont pas
-À le résultat cherché par leurs auteurs, mais par leur
+À eu le résultat cherché par leurs auteurs, mais par leur
 exagération même elles m'ont attiré de précieuses sym-
-… pathies, où je n'en attendais guère. Dans la confiance de mes amis connus et inconnus, j'ai puisé des
+… pathies, là où je n'en attendais guère. Dans la confiance de mes amis connus et inconnus, j'ai puisé des
 . forces nouvelles. Je ne puis que leur exprimer chaleureusement ma gratitude.
 Vous êtes un de ceux qui n'ont jamais douté de la
-4 4 sincérité de mes motifs, et, dans les moments d'abatte_ ments vous avez trouver des paroles généreuses,
+4 4 sincérité de mes motifs, et, dans les moments d'abatte_ ments vous avez su trouver des paroles généreuses,
 …._ quoique vous hésitassiez, je pense, dans les premiers
 k. temps et malgré votre expérience des choses d'Afrique,
 
@@ -281,7 +297,7 @@ personnelle et privée. Cette masse de témoignages
 antérieurs, de rapports, de révélations (1) a été publiée
 en son temps et constitue une accumulation de charges
 terribles telles qu'aucun gouvernement, sauf peut-être la
-Turquie (et encore!) n'en a jamais dresser contre lui.
+Turquie (et encore!) n'en a jamais vu dresser contre lui.
 . Si l'on s'en est ému d'abord et principalement en Angleterre, cela provient de plusieurs circonstances » bien naturelles. Le public anglais suit les questions
 coloniales avec une attention toute particulière; l'influence philanthropique et l'influence commerciale en
 . Angleterre ont contribué puissamment en 1884-1885 à
@@ -480,7 +496,7 @@ vingt dernières années (années de prodigieuse activité,
 l'Afrique noire.
 Faut-il se borner aujourd'hui à faire comprendre à
 l'opinion qu'il se passe dans l'État du Congo des choses
-monstrueuses? Ce n'est seulement qu'une partie de
+monstrueuses? Ce n'est là seulement qu'une partie de
 notre tâche; la plus facile, étant donné les preuves
 É abondantes et accablantes que nous possédons. Il s'agit
 À aussi de convaincre le public que ces massacres, ces
@@ -556,7 +572,7 @@ tielles sur les produits imposés dans une colonie déter-
 ; minée. Dans le débat qui nous occupe, ni la doctrine de
 
 Cobden ni celle de M. Méline ne sont engagées. A
-part la politique esclavagiste de l'État du Congo, inaugurée par le décret précité, il n'y a jamais en
+part la politique esclavagiste de l'État du Congo, inaugurée par le décret précité, il n'y a jamais eu en
 Afrique tropicale, depuis la disparition de la vieille
 traite outre mer, qu'une politique seulement, la politique économique commerciale. Quelles sont les bases
 de la politique économique commerciale en Afrique tropicale?
@@ -568,6 +584,7 @@ les récoltent, qui seuls peuvent l'es récolter:les indigènes.
 L'Européen reconnaît donc à l'indigène, d'abord le droit
 aux fruits de son labeur; ensuite et par conséquent, il
 doit lui acheter aux prix courants les produits de son
+sol, soit en marchandises d'Europe, soit en numéraire,
 selon les circonstances dans telle ou telle localité.
 Comme l'indigène a le sens commercial très développé,
 
@@ -627,13 +644,14 @@ peuvent physiquement mener à bonne fin une tâche
 aussi exorbitante, en saisissant leurs femmes et leurs
 enfants comme otages, en apostant dans leurs villages des soldats armés sans contrôle, eux-mêmes
 rendus responsables et punis si les contributions sont
+en retard ?
 
 Le roi Léopold a rétabli la traite en lui donnant le
 . nom « impôt en nature On ne veut qu'une chose,
 au Congo: le caoutchouc, — et pour l'obtenir on franf chit des rivières de sang humain.
 à Si l'on vient m'objecter, — et pour ceux qui commenL cent seulement l'étude de cette terrible affaire, c'est
 4 une réflexion naturelle, — « Une nation civilisée ne tolé-
-4 rerait jamais un pareil état de choses; il y de son
+4 rerait jamais un pareil état de choses; il y va de son
 1 honneur et de ses intérêts matériels les plus élémenF taires je réponds ainsi: Vous avez parfaitement
 4 raison. Mais qui a parlé de « nation L'État du Congo
 1 n'est pas une nation, mais un homme; il n'est pas
@@ -649,8 +667,9 @@ la Belgique a prêté ses millions, est « un état étranger
 4 — font preuve de piètre courage ou de piètre logique.
 J'ai dit que les paroles telles que « les indigènes n'ont
 droït à rien » (1) et bien d'autres encore sont compa1 rables à celles dont se servaient les défenseurs de l'an-
-À cienne traite. Tout ceci je l'ai dit, et je le répète jourd'hui. Mais de à attaquer le peuple belge, il y a
+À cienne traite. Tout ceci je l'ai dit, et je le répète jourd'hui. Mais de là à attaquer le peuple belge, il y a
 (1) M. de Smet de Naeyer. Annales parlementaires de la Belgique
+en juillet 1905.
 
 loin, Cette nation a un bandeau posé étroitement sur
 les yeux. Il tombera un jour sans doute. Je pense qu'il
@@ -684,6 +703,8 @@ Depuis que j'ai écrit les lignes ci-dessus, le rapport
 
 an Congo, — par suite de la pression exercée par l'opi-
 
+À nion publique anglaise, — a été publié.
+
 Je constate que la totalité des dépositions faites devant
 
 É la Commission d'enquête a été supprimée pour des
@@ -700,9 +721,13 @@ Par conséquent il est du plus haut intérêt que les
 
 4 gnages sont les seuls, je me hâte d'ajouter, que nous
 
+possédons.
+
 Le rapport est la justification complète de la lutte que
 
 NL. mes amis et moi nous avons entreprise contre le régime
+
+léopoldien en Afrique.
 
 Aucun honnête homme ne peut dorénavant le nier.
 
@@ -730,7 +755,7 @@ Il admet le fréquent usage de la chicotte.
 Il admet que des agents de l'État ont toléré que leurs
 soldats leur apportassent des mains et les membres
 sexuels coupés comme preuves de leurs prouesses, et
-j'affirme, contre les commissaires, que ce n'était pas
+j'affirme, contre les commissaires, que ce n'était pas là
 un usage ancien dans les régions dont il s'agit.
 C'est, — avec les ménagements voulus et inévitables,
 — la condamnation de la politique de l'État depuis les;
@@ -744,7 +769,7 @@ sans la présence de ces sentinelles, la récolte du
 caoutchouc par travail forcé est impossible,
 Le système actuel implique la sentinelle dans le
 
-Le lage; fatalement, nécessairement; il implique les expé-
+Le lage; fatalement, nécessairement; il implique les expéditions
 
 En admettant que les impôts en nature soient exagérés,
 le rapport omet de déclarer explicitement que la loi des
@@ -762,9 +787,9 @@ l'Administration de la justice, le rapport omet d'en
 4 citer des exemples flagrants et récents. C'est ainsi qu'il
 omet d'expliquer comment le lieutenant Mazy, auteur
 À des massacres dénoncés à la Commission par le sionnaire Weeks (dénonciation prouvée exacte par
-1 l'enquête Grenade) a s'embarquer pour l'Europe par
+1 l'enquête Grenade) a pu s'embarquer pour l'Europe par
 ordre supérieur. Il omet d'expliquer comment le commissaire général Mardulier, dont la responsabilité
-morale était engagée dans cette affaire, a en faire
+morale était engagée dans cette affaire, a pu en faire
 +4 autant. Il omet d'expliquer comment la Commission a
 1 laissé partir pour l'Europe M. Albert Longtain, directeur de l'A. B. I. R. en Afrique, alors que des atrocités
 sans nom ont été commises par ses agents blancs ou
@@ -775,7 +800,7 @@ Commission a laissé partir pour l'Europe M. Spéllier,
 ‘que des atrocités sans nom ont été également commises
 par ses agents blancs ou noirs contre les indigènes. Il
 omet d'expliquer comment il se fait que M. Hannotte,
-M. Longtain, a s'embarquer pour l'Europe alors
+M. Longtain, a pu s'embarquer pour l'Europe alors
 qu'une instruction était ouverte contre ses agissements,
 et sur les lieux mêmes, par l'officier judiciaire Voght.
 Je choisis ici quelques cas seulement. Il y en a bien
@@ -792,11 +817,13 @@ ainsi que les fractions publiées des jugements passés
 en 1903, que les agents poursuivis ne faisaient que
 d'accomplir la tâche que leur imposaient les instructions
 de leurs supérieurs: ces supérieurs n'ont jamais été
+punis.
 Je maintiens que la justice congolaise peut se traduire
 en ces termes: summum. jus summa injuria; et au surplus j'affirme hautement que le Gouvernement de l'État
 du Congo n'ose pas publier intégralement ses archives
 judiciaires des sept dernières années, durant lesquelles
-la politique du roi a le résultat le plus fatal pour la
+la politique du roi a eu le résultat le plus fatal pour la
+population.
 En concluant, malgré les abus constatés par la
 
 mission, à la nécessité du travail forcé au Congo, le
@@ -863,7 +890,7 @@ Congo est unique au monde.
 
 Pour conclure; nous sommes invités aujourd'hui à
 mettre notre confiance dans la conduite future d'un
-Gouvernement, dont la politique, dans les treize dernières années, est mise à même par la Commission
+Gouvernement, dont la politique, dans les treize dernières années, est mise à nu même par la Commission
 qu'il a nommée, et dont le dirigeant suprême, en
 Afrique actuellement, a lui-même violé la loi en autorisant une société, soi-disant commerciale, à faire des
 otages. Après toutes les dénégations des années écoulées, après toutes ces promesses de réformes, qui n'ont
@@ -877,7 +904,7 @@ Pour ma part, je refuse d'admettre une telle argumen-
 ( Il ne faut pas que le Congo français devienne une nouvelle galla. ai
 
 (Dernières paroles de Savorgnan de Brazza, rapportées y
-4 par Félicien Challaye, 25 sep-
+4 par Félicien Challaye, 25 septembre 1905.)
 Avant d'expliquer le sens et la valeur des témoignages que nous publions, il est indispensable que je
 dise, en quelques mots, dans quel esprit est rédigé ce
 : Il n'y a guère, en France, que deux façons d'envisager
@@ -906,14 +933,14 @@ eh bien, nous ne voulons pas qu'on le dise!
 Nous connaissons très bien les pauvres gens qui
 ; tiennent ce langage. Ce sont les mêmes qui crurent que
 c'était compromettre l'honneur de toute l'armée française, que de laisser supposer un instant qu'un conseil
-de guerre avait de fort bonne foi se tromper. Hor-
+de guerre avait pu de fort bonne foi se tromper. Hor-
 ï rible danger des généralisations à la française! Pour
 s'être refusés à une enquête rapide et impartiale sur un
 fait particulier, ils ont en effet compromis non pas
 l'honneur, mais la solidité de l'armée tout entière. Vain- À
 cus, ils l'ont laissée, par leur faute, livrée aux lâches et
 aux bêtes. Et quand un crime, malgré leurs efforts,
-s'avère aux colonies, il en de même: ils laissent les
+s'avère aux colonies, il en va de même: ils laissent les
 colonies livrées aux lâches et aux bêtes.
 En face de ces nationalistes coloniaux se dressent les
 socialistes. Leur opinion est aussi simpliste, aussi
@@ -924,7 +951,7 @@ guerre, soit pour faire des esclaves, soit pour manger
 ; leurs semblables, — c'est le cas au Congo, — se révolk
 tent contre une règle qui gêne ces habitudes; ou quand
 
-on se trouve en compétition avec un autre État qui désire également ces terres. la guerre extérieure, colo-
+on se trouve en compétition avec un autre État qui désire également ces terres. Or la guerre extérieure, colo-
 ù niale ou non, absorbant les forces de la nation, réveillant son patriotisme, — écrivons, si vous voulez, « une
 
 à vieille forme de patriotisme — l'empêche de penser
@@ -951,7 +978,7 @@ disent que toute œuvre de colonisation porte avec elle
 
 le massacre, aussi naturellement qu'un arbre porte un
 
-… fruit. Et ils concluent qu'il faut renoncer à toute coloni-
+… fruit. Et ils concluent qu'il faut renoncer à toute colonisation.
 
 Il est humiliant qu'il faille rappeler aux Français, aux
 
@@ -987,7 +1014,7 @@ pour leurs transactions, et il est nécessaire que l'État à
 dont ils sont citoyens crée cette sécurité si elle fait
 défaut. Voilà pourquoi la colonisation, et même la
 colonisation administrative, est un phénomène naturel!
-Je regrette d'avoir à l'expliquer; mais il paraît,
+Je regrette d'avoir eu à l'expliquer; mais il paraît,
 lire certains écrits, que cela n'était pas inutile.
 Comme tous les phénomènes naturels, la colonisation
 produit de bons et de mauvais effets. C'est un phéno- À
@@ -1068,8 +1095,9 @@ individus isolés ou affolés, et qui finissent toujours par.
 à rétablissement de l'esclavage, a donné, momentanément, des résulêtre châtiés, plus ou moins sévèrement, mais de cen
 taines d'agents qui ne peuvent pas faire autrement, qui à
 sont automatiquement forcés à l'assassinat par le
-régime commercial et administratif même dont ils sont
-: les instruments. Je devrais me borner à publier ces
+régime commercial et administratif même dont ils sont nu :
+les instruments. Je devrais me borner à publier ces
+dépositions formidables en ajoutant seulement ceci : À
 Il y à un peu plus d'un an, causant avec l'employé MAX
 d'une société belge de l'État indépendant du Congo, je a
 lui demandai s'il était content de ses affaires.
@@ -1102,13 +1130,15 @@ influence dans le territoire formant le bassin conventionnel
 15 du Congo déclarent que ce territoire ne doit servir ni de
 14 marché, ni de terrain de passage pour le commerce des
 esclaves de quelque race qu'ils soient. Chacune des puisLà é sances s'engage à employer tous les moyens à sa disposition
-pour mettre fin à ce commerce et pour punir ceux qui s'y
+eu pour mettre fin à ce commerce et pour punir ceux qui s'y
+se engagent.
 à L'article 6 précise que
 Les puissances exerçant des droits souverains ou une
 influence sur les territoires susdits s'engagent à veiller à la
 8 conservation des races indigènes.
 ne Un autre article interdit de vendre des armes à feu
-: Or, aujourd'hui, les deux tiers au moins du Congo
+aux indigènes. :
+Or, aujourd'hui, les deux tiers au moins du Congo
 ; léopoldien, grand comme quatre ou cinq fois la France,
 sont déclarés « domaine privé » ou « domaine de la coude ronne » de cet État qui s'arroge seul le droit d'en ré-
 ; colter tous les produits, soit par lui-même, soit par
@@ -1125,7 +1155,7 @@ Aujourd'hui, la population presque entière du Congo,
 c'est-à-dire plusieurs millions d'hommes, est réduite
 exactement au même état que les Indiens d'Amérique à
 sous la domination espagnole: c'est-à-dire que ces millions d'hommes sont devenus les esclaves de l'État, —
-ou des sociétés privilégiées, — les esclaves et les martyrs. Une des dépositions qu'on lire le dit: « Leurs
+ou des sociétés privilégiées, — les esclaves et les martyrs. Une des dépositions qu'on va lire le dit: « Leurs
 terreurs et leurs supplices n'ont guère été surpassés parles
 horreurs des Arabes, marchands d'esclaves. » Et c'était
 pour mettre fin aux horreurs commises par ces marchands d'esclaves que la Conférence de Berlin avait
@@ -1143,6 +1173,7 @@ désirs de son fondateur. » Il est vrai aussi que malgré
 ce servage universel, il se vend encore beaucoup d'esclaves au Congo: mais ce sont les agents de l'État qui
 les achètent, je dirai tout à l'heure comment. Ce ne sont
 ; plus des Arabes. Cela ne suflit-il pas à notre souci
+d'humanité ?
 Aujourd'hui, enfin, on tue chaque année, en pleine
 paix, non pas en état de guerre, plusieurs milliers de
 
@@ -1164,7 +1195,9 @@ Cahier, le résumé que j'en ferai, prouveront que je suis
 
 3 quer pourquoi ils sont restés si longtemps inconnus en
 
-Car nous avons ignoré tout cela en France, et la première réflexion qui venir à l'esprit du lecteur est-
+France.
+
+Car nous avons ignoré tout cela en France, et la première réflexion qui va venir à l'esprit du lecteur est-
 : que, si l'administration politique et commerciale du
 ) Congo léopoldien donne des fruits si amers, comme on
 dit, « se saurait ». Mais si nul n'en sait rien, c'est
@@ -1177,7 +1210,7 @@ Belges une formidable campagne de calomnies. Quant
 bien. Une seule citation eût donné au public le désir de
 savoir s'il y avait quelque chose de vrai dans ces
 déplorables récits. A proprement parler, d'ailleurs, la
-presse française n'a jamais connaissance des affaires
+presse française n'a jamais eu connaissance des affaires
 ; du Congo que par la presse belge. Et le Congo belge
 
 est pour l'immense majorité des Belges ce que fut
@@ -1187,7 +1220,7 @@ qui, dès les premiers jours adoptèrent cette opinion
 
 que je reproduisais tout à l'heure, et s'y attachèrent:
 
-« Supposer que sept officiers avaient se tromper,
+« Supposer que sept officiers avaient pu se tromper,
 
 c'était faire outrage à l'armée française et ils considé- A
 rèrent que ceux qui osaient admettre cette supposition
@@ -1199,13 +1232,13 @@ Pool, crevant la panse énorme du bassin du Congo,
 fermée depuis les premiers âges du monde par les
 monts de Cristal; la merveilleuse intuition, l'ingéniosité,
 — et, pourquoi ne pas dire, le génie financier, — qui
-firent distinguer à Léopold les ressources immenses!
+firent distinguer à Léopold II les ressources immenses!
 que recélait ce Congo, entièrement ignoré de l'Europe
 il y a vingt ans; tout cela est digne d'admiration. Et il
 faut même ajouter une chose: le système d'exploitation
 inventé par le roi Léopold est meurtrier pour l'indigène
 et contraire à l'humanité, mais il est admirablement
-conçu; il donne provisoirement le maximum de rendement, en et en morts. Le Congo léopoldien est plus
+conçu; il donne provisoirement le maximum de rendement, en or et en morts. Le Congo léopoldien est plus
 qu'un grand crime, c'est une immense et affreuse tragédie. Mais la façon dont la France s'est reprise, après 1850,
 l'esprit de suite qu'elle a montré dans son œuvre de
 réparation militaire, sont également dignes d'être admirés, et sans qu'il faille faire les mêmes restrictions: il
@@ -1235,7 +1268,7 @@ affreux de la politique commerciale de l'État Indépen-
 
 2 dant. Les défenseurs de l'État en ont pris raison pour
 
-!. prétendre que l'Angleterre versait des larmes de croce codile, que les négociants de Liverpool n'avaient
+!. prétendre que l'Angleterre versait là des larmes de croce codile, que les négociants de Liverpool n'avaient
 
 d'autre objet que de faire supprimer par une nouvelle
 
@@ -1267,7 +1300,8 @@ l'administration du Congo belge dans le procès qui lui
 est fait actuellement; et nous n'avons pas à le blâmer;
 puisque c'est son devoir en même temps que son
 intérêt; d'autre part, des sociétés commerciales, jouis-;
-— les actions de l'Abir, émises à 500 francs, ont valu
+sant d'extraordinaires privilèges, excessivement riches, —
+les actions de l'Abir, émises à 500 francs, ont valu
 plus de 25.000 francs, celles de l'Anversoïise, du Kassaï, etc., ont approché de ce chiffre, — et un gouvernement qui fait lui-même le commerce du caoutchouc et
 de l'ivoiré, avec un très grand succès! Dans ces conditions, quelle est celle des deux parties qui dispose des
 capitaux les plus considérables, quelle est celle qui à
@@ -1280,10 +1314,11 @@ tout à perdre, rien à gagner dans cette campagne.
 Je dirai qu'il a entamé la lutte tout seul, sans argent,
 sans soutien, voici des années, et qu'il a fallu, pour
 résister à tant de calomnies, qu'il fût soutenu par une
-foi indomptable; j'ajouterai que j'ai les comptes de
+foi indomptable; j'ajouterai que j'ai vu les comptes de
 la Congo Reform Association dont M. Morel est secré-
 y taire: elle est alimentée chichement, par des souscriptions de 10 shillings recueillies dans toute l'Angleterre
 et de quelques dons rares et chiches. Voilà l'exacte
+vérité.
 J'ai essayé de poser, de situer les adversaires. Mainte-
 ï nant j'arrive aux accusations portées contre l'adminis-
 
@@ -1300,8 +1335,9 @@ les méthodes administratives de l'État Indépendant, un
 ï ouvrage dont je suis l'auteur. (1) J'y rends pleinement
 justice, dit, ce journal, à l'œuvre de Léopold II. Voilà
 ù qui est bien vrai! On y trouve en effet ceci, dans un
-chapitre intitulé: Les points faibles du Congo léopol- -
-.… Ces conquérants si vigoureux n'avaient pas assez
+chapitre intitulé: Les points faibles du Congo léopoldien : -
+.…
+Ces conquérants si vigoureux n'avaient pas assez
 songé à se faire aimer.
 On montre, dans les magasins qui sont sur les bords du
 ; Stanley Pool, du caoutchouc qu'on nomme le caoutchouc
@@ -1314,8 +1350,9 @@ caoutchouc; et l'on dit qu'il tint parole!
 des faits aussi graves, et cette fois celui qui parlait était un
 missionnaire baptiste, d'origine norvégienne, dont il n'y a
 aucune raison de soupçonner la véracité. Il avait, disait-il,
-traversé quarante-cinq villages incendiés, vingt-huit abandonnés, il avait des cadavres flottant au fil de l'eau, ou
+traversé quarante-cinq villages incendiés, vingt-huit abandonnés, il avait vu des cadavres flottant au fil de l'eau, ou
 gisant au bord des chemins, la main droite coupée. C'étaient
+Au Congo Belge, Paris. Armand Colin, 1899.
 
 les victimes de la levée de l'impôt. En février 1895, tandis
 
@@ -1345,7 +1382,7 @@ d'hommes, de femmes et d'enfants.
 
 Voilà ce que j'ai dit, en effet, et l'on voit qu'on n'a pas
 
-tort de dire que j'ai rendu « pleinement justice » à
+eu tort de dire que j'ai rendu « pleinement justice » à
 
 Léopold IL et à son œuvre. J'ajoute cependant avec
 
@@ -1399,6 +1436,7 @@ le droit d'entretenir un très grand nombre de soldats,
 parmi les races les plus sauvages du Congo, et souvent À
 anthropophages. Ce régime, qui accorde à une Compagnie privée le droit d'avoir une armée, droit qui ne À
 devrait appartenir qu'à l'Etat, entraîne les plus mons-;
+abus.
 Quelques-uns sont avoués par des circulaires même
 des directeurs de la Société. Le premier soin de ces
 (1) Et cela seulement en théorie, trop souvent: les villages de
@@ -1408,10 +1446,12 @@ lianes à caoutchouc. Les terres du village d'Irébou ont été confisquées pou
 soldats est de se procurer des femmes. Voilà ce
 qu'avoue une circulaire:
 
+limitée à
+
 Malgré toutes mes recommandations, certains chefs de
 factorerie ont autorisé des sentinelles ou gardes licenciés à.
 rentrer chez eux avec plusieurs femmes; on m'en signale "4
-même qui en ont emmené cinq et six. Il y a des abus qui;
+même qui en ont emmené cinq et six. Il y a là des abus qui;
 doivent cesser de suite.;
 En effet, il est hors de doute qu'un garde ne peut gagner
 en un an de quoi acheter cinq femmes. Donc ils se les procurent par le vol ou la menace, et certains agents ont la
@@ -1443,7 +1483,7 @@ férable que les blancs, au Congo, possédassent des
 à cinquante ans les planteurs d'Amérique. Ces esclaves
 avaient une valeur marchande, comme un bœuf ou un
 âne, on avait des raisons pour ne pas les molester qu'à la mort. Ici, il y a plus.
-à Le roi Léopold et les sociétés dont il est le principal actionnaire possèdent le sol, les produits de ce sol,
+à Le roi Léopold II et les sociétés dont il est le principal actionnaire possèdent le sol, les produits de ce sol,
 : et par conséquent les indigènes qui vivent sur le sol.
 C'est toute la population qui est esclave! Ils n'ont même À
 à pas payé pour l'avoir; ils ont purement et simplement
@@ -1465,6 +1505,7 @@ blement d'affreux ravages sur ces prisonnières. Ce
 58 internées dans notre poste de Bangui! On verra, par
 4 les témoignages publiés, qu'au Congo léopoldien, de
 4 pareils « accidents » ne sont plus des accidents, mais;
+un événement de la vie, ou de la mort courante.
 
 Le troisième est l'expédition militaire, avec capture À
 des chefs, massacre des habitants, mutilation des
@@ -1480,6 +1521,7 @@ paye pas, dans beaucoup de cas. On donne au chef du
 village (rapport du consul Casement) ure brassée de
 cotonnade et une poignée de sel par chaque panier,
 contenant plusieurs kilogrammes. Les récolteurs ne
+touchent rien.
 Le résultat, c'est le dépeuplement d'immenses régions.
 Les premiers Européens qui visitèrent les tribus Bolobo
 estimèrent qu'ils étaient au moins 40.000: il en reste
@@ -1496,8 +1538,9 @@ pendus par les blancs. Quant aux simples villageois,
 
 Ne ils avaient subi un traitement plus affreux. Ici, je dois
 4 produire l'interrogatoire même que leur fit subir M. Ca- +4
+à sement.
 Demande. — Comment savez-vous que ce sont les blancs
-(Re qui ont ordonné ces cruautés. Elles ont être commises!
+(Re qui ont ordonné ces cruautés. Elles ont pu être commises!
 5 par leurs soldats noirs, sans leurs ordres?
 Réponse. — Les blancs ont dit à leurs soldats: Vous tuez À
 seulement les femmes. Vous ne tuez pas les hommes.
@@ -1509,6 +1552,7 @@ aussi des hommes. »
 Demande.— Voulez-vous dire que des blancs ont ordonné
 ces mutilations?
 Réponse. — Oui! Beaucoup d'hommes blancs, D. E., entre à
+autres.
 Demande. — Est-ce vrai? Combien d'entre vous ont été
 ainsi mutilés après leur mort?
 , Mais ce n'est pas tout: Je ne saurais trop le répéter,
@@ -1598,7 +1642,8 @@ Nous avons décrété et décrétons::
 Article premier. — Il est institué une commission spé-;
 ciale, composée de trois membres, pour procéder à ladite
 enquête, conformément aux instructions de notre Secrétaire
-Article 2, — Sont nommés pour faire partie de cette com-
+d'État.
+Article 2, — Sont nommés pour faire partie de cette commission :
 (Suivent les noms.)
 Il sera pourvu par notre Secrétaire d'État à la nomination
 du secrétaire de la commission..
@@ -1614,10 +1659,11 @@ tout acte ou tentative de subornation de témoin, ou toute
 atteinte à leur personne ou à leurs biens dont les témoins »
 seraient l'objet de la part de ceux contre lesquels ils auEE raient déposé. Elle pourra requérir la production de tous
 documents administratifs ou judiciaires se rapportant à
-l'objet de sa mission et qu'elle jugerait utiles à ses investi-
+l'objet de sa mission et qu'elle jugerait utiles à ses investigations.
 Article 4. — En cas d'empêchement de l'un des membres,
 l'enquête se continuera valablement par les deux autrés
-: Article 5. — Il sera fait par la Commission à Notre Secrétaire d'Etat rapport sur ses opérations et les résultats deses »
+commissaires. :
+Article 5. — Il sera fait par la Commission à Notre Secrétaire d'Etat rapport sur ses opérations et les résultats deses »
 travaux, en signalant éventuellement les améliorations
 utiles, et en formulant, au cas où l'enquête aurait constaté …
 des abus, les propositions sur les meilleurs modes
@@ -1636,6 +1682,7 @@ pouvait donc la limiter. De plus « les pouvoirs de la
 commission étaient ceux conférés par la loi au ministère public ». Or, d'après la loi belge du 27 avril 1889, le
 ministère public exerce sa mission sous la haute surveillance du directeur de la justice, et il ne connaît que
 des faits délictueux. L'instruction est secrète et non à
+contradictoire.
 Il résultait de ce second paragraphe que l'enquête
 porterait sur les faits délictueux qu'on ferait (peut-être)
 connaître aux commissaires, mais non pas sur les méthodes administratives dont ces faits délictueux étaient
@@ -1643,6 +1690,7 @@ la conséquence. Et l'on ne promettait même pas la
 publication de l'enquête!
 Un honnête homme s'émut en Belgique, M. A.-J. Wauters, directeur du Mouvement géographique. Il avait
 rendu de tels services, non seulement à la science, mais
+à la cause de la colonisation et du commerce en Bel-
 gique, que sa parole avait une autorité incontestable,
 et que ses motifs ne pouvaient guère être soupçonnés.
 Il proteste le 7 août dans le Mouvement géographique.
@@ -1655,6 +1703,7 @@ faire, dans les territoires visés et au sujet des faits allégués,
 une enquête que le décret voudrait à la fois complète et
 impartiale. La commission pourra signaler éventuellement,
 à côté des maux qu'elle aura constatés, les remèdes qu'elle
+jugerait utiles.
 La décision prise par l'État indépendant a reçu le meilleur
 accueil. Certains journaux l'ont félicité d'avoir compris le
 
@@ -1665,6 +1714,7 @@ sophismes peuvent satisfaire ses amis, dans aucun pays du
 4 monde l'élite intellectuelle, qui guide et dirige l'opinion
 348 publique, ne pourrait comprendre et admettre qu'ayant
 raison, l'État du Congo parüt redouter l'occasion de le
+à prouver.
 Ces premières appréciations que la nouvelle de la mesure
 prise par l'État a provoquées ont certainement été inspi-!
 rées, non point par les dispositions du décret, mais par
@@ -1675,11 +1725,13 @@ aux yeux, à la simple lecture de ce décret, qu'il organise
 celles que nous avons d'abord indiquées, d'après des ren
 seignements pourtant autorisés. L'explication de cette divergence est fort simple. Le gouvernement du Congo paraît-
 ; il, jusqu'au dernier moment, hésité entre deux partis à
+prendre.
 Deux projets avaient été préparés. L'un organisait une
 enquête large, publique, contradictoire et définitive, des-
 4 tinée à établir aux yeux du monde la fausseté des accusations portées contre l'administration congolaise. L'autre ne
 prévoyait qu'une enquête plus restreinte et tout autre dans
 son but. Les préférences ont finalement été à ce dernier
+projet.
 Le projet d'enquête à l'usage externe a été écarté. Le décret
 que nous reproduisons plus haut n'ordonne qu'une enquête
 à l'usage interne. à
@@ -1688,6 +1740,7 @@ deux principes généraux dans lesquels sa nature est enve- à
 1° L'enquête se fera conformément aux instructions du
 Les pouvoirs conférés à la commission sont ceux
 qui sont attribués par la loi aux officiers du ministère
+à public.
 
 Le premier principe a été inscrit au décret pour marquer,
 en termes nets, la dépendance de la commission, sa subordination au pouvoir exécutif. Le gouvernement a visible-
@@ -1700,6 +1753,7 @@ Quant au second principe, il ne précise pas moins nettement, quoique en termes 
 la commission.
 Quels sont, en effet, les pouvoirs attribués par la loi au
 ministère publie? L'article 18 du décret du 27 avril 1889 les
+définit:
 Les officiers du ministère public veillent à l'exécution des » décrets, arrêtés, ordonnances et règlements en matière
 pénale, recherchent les infractions qui y sont commises sur
 tout le territoire de l'État, reçoivent les dénonciations, font
@@ -1726,10 +1780,11 @@ Le cadre de l'activité de la commission, tel qu'il vient
 
 opérations. La publication complète des procès-verbaux de
 la commission n'est pas ordonnée. La publication du rapport de la commission n'est même pas certaine. Le secrétaire d'État appréciera librement s'il conviendra de le publier
+et ce qu'il conviendra d'en publier.
 Les observations que nous venons de faire montrent
 clairement que l'enquête sur la situation des indigènes, à
 décrétée par l'État du Congo, n'est pas destinée à apaiser
-la soif de vérité et de certitude qui angoisse tant d'es-
+la soif de vérité et de certitude qui angoisse tant d'esprits.
 Cette protestation causa sans doute quelque émotion,!
 car, le 5 septembre, le secrétaire d'État publia des
 instructions aux magistrats enquêteurs, instructions qui
@@ -1802,7 +1857,7 @@ les parties sexuelles. Comme elle respirait encore, on la
 tua d'un coup de fusil. Pour la même raison Ekila, de
 Bokoungou, eut la joue et le nez traversés d'une balle,
 la main droite et le pied gauche coupés. Elle ne mourut
-pas, et devenir mère.
+pas, et va devenir mère.
 Ce n'est pas tout encore, et voici d'autres faits cités
 par M. Padfeld: Quarante femmes travaillaient à
 Bogenkala. Elles étaient vêtues. Quand le soir vint,
@@ -1829,7 +1884,9 @@ compte du régime commercial et administratif imposé
 
 … dans la seule région du Haut-Congo. Mais ce qui a été
 
-… Nous avons gagné largement, je pense, le droit de
+- découvert suffit ! …
+
+Nous avons gagné largement, je pense, le droit de
 . quitter cet enfer, que tout à l'heure vous ne retrouverez
 - que trop tôt. Que répondent les partisans du régime?
 …. D'abord, comme je l'ai déjà dit, qu'après tout ce sont
@@ -1840,7 +1897,7 @@ compte du régime commercial et administratif imposé
 … fait autant. Ce n'est pas vrai, parce que c'est impos-
 
 - sible! Et quand ce serait vrai, ce ne serait pas une
-excuse. On cite, dans ce sens, les rapports de « voyageurs impartiaux. » Qu'ont ces voyageurs, qui n'ont » fait que passer? Ils n'ont voir que ce qu'on leur
+excuse. On cite, dans ce sens, les rapports de « voyageurs impartiaux. » Qu'ont vu ces voyageurs, qui n'ont » fait que passer? Ils n'ont pu voir que ce qu'on leur
 
 3% montrait. Que vaut, après tout, leur témoignage, en
 
@@ -1855,10 +1912,11 @@ n'était que dans le territoire de certaines sociétés qu'ils
 subissaient de mauvais traitements et étaient empri3: sonnés: ce qui, d'ailleurs, est le contraire de la
 À Il faut que je résume l'interview d'un autre, le docteur
 italien Polidori. Il a visité le Katanga, dit-il dans cette
-interview, publiée par la Dépêche Coloniale, et il n'a
+interview, publiée par la Dépêche Coloniale, et il n'a vu
 que ce qui se passe partout, dans toutes les colonies;
 quant à la lettre de M. Harris, ajoute-t-il avec mépris,
 il n'y faut attacher aucune importance, car elle est
+tee rédigée en termes vagues.
 Il n'y a qu'un malheur, c'est que le docteur Polidori
 n'a visité que le Katanga et qu'il n'y a guère de caoutchouc dans le Katanga, partant pas d'exploitation de
 ï lindigène pour recueillir du caoutchouc. Quant aux
@@ -1866,25 +1924,27 @@ n'a visité que le Katanga et qu'il n'y a guère de caoutchouc dans le Katanga, 
 lettre qui rapporte ce qui s'est passé à l'audience où
 à plusieurs chefs noirs étalèrent devant la commission
 À des baguettes et des feuilles, représentant chacune un
-homme, une femme, un enfant massacré, dont ils donnèrent les noms. Si ce sont des termes vagues, je
+homme, une femme, un enfant massacré, dont ils donnèrent les noms. Si ce sont là des termes vagues, je
 demande ce qu'on appelle précision!
 Il faut résumer et conclure. Si ces faits sont rares,
 insignifiants, excusables, si l'administration commerciale du Congo,même en dehors des territoires concédés
 aux sociétés, est sans reproche, alors qu'on réponde
 aux questions suivantes:
-plus de trente agents incarcérés dans les prisons de
+de Depuis le passage de la commission d'enquête, il y a
+eu plus de trente agents incarcérés dans les prisons de
 Boma. Mais la plupart n'ont même pas passé devant les
 tribunaux: on les a laissé fuir. Pourquoi?
 Le directeur de l'Abir, après avoir été interrogé
 à trois fois par la commission, a disparu à la quatrième
 audience, et est parti subitement pour l'Europe. Pour-
+quoi ?
 Un jour, on a annoncé la mort du commissaire géné-
-ï ral, M. Costermans, et on a déclarer publiquement
+ï ral, M. Costermans, et on a pu déclarer publiquement
 1 qu'il s'était suicidé. Pourquoi?
 Le gouvernement italien avait autorisé un assez grand
 nombre d'officiers de l'armée italienne à se faire mettre
 en congé et à prendre du service au Congo léopoldien.
-Lors d'une récente interpellation qui a lieu à Rome,
+Lors d'une récente interpellation qui a eu lieu à Rome,
 à la Chambre des députés, le ministre interpellé a
 annoncé que cette autorisation ne serait renouvelée
 ; pour aucun de ces officiers après l'expiration de leur
@@ -1933,6 +1993,8 @@ Si on les déserte ils retomberont dans une barbarie pire
 4 que celle où ils se trouvaient auparavant, une barbarie
 
 3 souillée par le passage des barbares civilisés: la plus
+
+horrible.
 
 Je ne parle pas du droit de préemption que possèdela
 France, sila Belgique, après le roi Léopold, renonçait À
@@ -2027,12 +2089,13 @@ quence de la courte durée de cette visite. M. Billington HEAR
 14 femmes amarrés, etc.; confirmant d'une manière générale ce » les rapports qu'il avait déjà envoyés au quartier général de
 sa mission, aux États-Unis, rapports qui furent incorporés Het
 … dans un mémoire présenté au Congrès des Etats-Unis
+d'Amérique.
 La Commission arriva à Bolobo le 5 novembre, et quitta à
 … cette localité le 12 novembre, pour remonter le fleuve. Elle
 … tint six séances le matin et une l'après-midi. MM. Scri-
 …. vener, (1) Grenfell et Clark, de la British Baptist Missio-
 … nary Society, furent invités à faire leurs dépositions.
-… Celle de M. Clark a peu d'importance.
+… Celle de M. Clark a eu peu d'importance.
 M.Grenfell, qui a souvent été cité comme étant en faveur
 du régime actuel, supposition basée probablement sur des
 
@@ -2053,6 +2116,7 @@ ne puisque les témoins devaient faire le long voyage à Léopold1% ville ou à 
 M. Scrivener traita longuement des conditions épouvantä-
 bles qu'il avait découvertes dans le territoire spécial du souen verain, le Domaine de la Couronne, au cours d'un voyage à
 pied de 150 milles à travers un coin de ce district, en
+automne 1903.
 Ce rapport fut publié dans la West African Mail de l'année
 dernière, et fut le sujet d'interpellations dans la Chambre
 è des Communes. Il est reproduit dans « King Leopold's Rule
@@ -2069,6 +2133,7 @@ Baringa, — à un millier de milles de distance, — en août 1904, ne
 ï revinrent chez eux qu'en avril 1905, plusieurs d'entre eux étant
 4 morts dans l'intervalle. Une telle administration de justice semble
 plutôt devoir contrecarrer que d'aider le fonctionnement de la
+justice.
 4 (2) Par E. D. Morel. W. Heinemann, éditeur, 20, Bedford Street,
 
 un officier judiciaire envoyé à Bolobo par suite des révélations de la West African Mail. “CARE
@@ -2137,9 +2202,10 @@ par suite des persécutions. Leur récit navrant est publié dans le
 Livre Bleu Africa 1, 1904. Ce n'est que quelque temps après avoir
 . accompagné M. Casement dans ce district que M. Scrivener fit un
 long voyage dans la partie du Domaine de la Couronne habitée
+à Pal à
 
 J'étais présent aux entretiens; je n'ai pas pris de notes,
-mais quand j'ai le rapport de M. Casement j'ai l'impresF sion qu'il relatait d'une manière exacte et fidèle ce qui nous
+mais quand j'ai lu le rapport de M. Casement j'ai eu l'impresF sion qu'il relatait d'une manière exacte et fidèle ce qui nous
 il avait été déclaré par les indigènes. mes
 Le lendemain matin nous partîimes et nous retournâmes
 à Bongendé en passant par des villages Basengélé et Batito,
@@ -2152,13 +2218,14 @@ voyage à l'intérieur.
 anglais que vous me mettez sous les yeux sont des-extraits
 4 de lettres que j'ai écrites à M. Casement.
 Les faits qui y sont relatés m'ont été racontés par
-M. Dooms et nous avons ici des témoins qui vous en parle-
-. Après le dernier voyage que j'ai fait dans la région du
+M. Dooms et nous avons ici des témoins qui vous en parleront. .
+Après le dernier voyage que j'ai fait dans la région du
 Lac Léopold II, je puis dire que la situation est meilleure,
 Le mais je ne puis cependant déclarer qu'elle est tout à fait
 satisfaisante. On n'a plus parlé d'actes de cruauté ou de
 4 sévices, mais, bien que les prestations en caoutchouc
 ï aient été diminuées, on s'en plaignait encore d'une manière
+générale.
 A mon avis, ces plaintes sont fondées. La quantité de
 caoutchouc réclamée à titre d'impôt n'est pas exagérée,
 +. mais la façon dont on perçoit cet impôt est tout à fait vexaN toire. Non seulement les indigènes doivent souvent faire
@@ -2178,14 +2245,15 @@ A apporter leurs prestations que tous les trois mois, par
 +3 exemple, et que le transport ne füt fait que par le nombre
 d'hommes nécessaire, sans qu'on imposàt à tous de longs
 3 et inutiles déplacements qui les arrachent à leurs travaux
-La région du Lac Léopold que j'ai visitée est encore
+domestiques.
+La région du Lac Léopold II que j'ai visitée est encore
 Er) actuellement troublée à la suite des faits qui se sont passés
 autrefois; les habitants sont inquiets, et je crois pouvoir
 affirmer qu'il en est de même dans les autres régions du trict que je n'ai pas visitées. Je pense que le seul moyen de
 ï remédier à cette situation, de faire rentrer le calme et la
 tranquillité dans la région, serait de supprimer momentaWe nément le travail du caoutchouc à titre d'impôt.
 Il serait désirable que la division politique du distriet du
-Stanley Pool et du district du Lac Léopold fàt en harmoIR nie avec les divisions ethnographiques des diverses tribus.
+Stanley Pool et du district du Lac Léopold II fàt en harmoIR nie avec les divisions ethnographiques des diverses tribus.
 On éviterait ainsi certaines particularités qui paraissent
 des anomalies. On voit certains villages de Mpama obligés
 de porter du caoutchouc à Mbongo tandis que les autres
@@ -2215,7 +2283,7 @@ A Lors de mon premier voyage au Lac Léopold II, j'ar-
 « M. Dooms me reçut d'une façon très hospitalière, et après
 … avoir changé de costume, sans que je lui eusse posé la
 1 moindre question, il me fit une foule de confidences sur
-la situation de la région quand son prédécesseur y com-
+la situation de la région quand son prédécesseur y commandait.
 Il semblait très ému et très troublé à la suite des récits
 que lui avaient faits les soldats, et il me dit qu'un jour, en
 entrant dans la prison, il avait été sur le point de défaillir
@@ -2232,6 +2300,7 @@ taient le caoutchouc, ou qu'il faisait placer à la file les uns
 des autres pour les tuer d'un coup de fusil.
 Dooms était aimé, et venant après Massard, il était
 considéré comme très bon. Il était cependant extrêmementstrict, on peut même dire méticuleux; il avait beau_ coup d'ordre et de ponctualité et il en exigeait autant des
+autres.
 Grâce a sa manière d'agir, il en était arrivé à recueillir
 . une quantité de caoutchouc supérieure à celle de Massard,
 et le caoutchouc était de meilleure qualité. Il savait encou-
@@ -2250,6 +2319,8 @@ plaintes étaient fondées, mais je dois constater qu'aujour-
 12 le Congo léopoldien
 d'hui on leur demande moins de travail et qu'on les paie
 
+mieux.
+
 Fe! Après lecture, le témoin ajoute: « J'ai manifesté ma surEL À prise à M. Dooms de ce qu'il n'avait pas révélé à la justice
 les faits dont il m'avait entretenu. Il m'a répondu qu'il n'y
 
@@ -2263,24 +2334,29 @@ si de devoir obliger les indigènes à travailler outre mesure.
 
 ENT, J'attendais toujours les révélations de M. Dooms, et c'est
 
-‘ls quand j'ai qu'elles tardaient à paraître que j'ai donné de
+‘ls quand j'ai vu qu'elles tardaient à paraître que j'ai donné de
 
 Je la publicité aux faits qui m'avaient été révélés.
 
 Les témoins ci-dessous furent interrogés par la Commis-
 É sion à Bolobo. Il est bon de remarquer que plusieurs des
 endroits énumérés sont à très grande distance les uns des
-Mpetempoko, a Maloumalou (Massard) tuer un homme
-À liangaekounda, a Maloumalou (Massard) tuer trois
+autres :
+Mpetempoko, a vu Maloumalou (Massard) tuer un homme
+À liangaekounda, a vu Maloumalou (Massard) tuer trois
 
-: Iya, sous-chef du district de Ngongo, a des sentinelles
+hommes à trois différentes occasions. :
+
+Iya, sous-chef du district de Ngongo, a vu des sentinelles
 à tuer des gens à Ngongo.
 À Bilenoualé, son fils, a confirmé la déposition de son père.
-ne Nkouabalé a faire la guerre à cause du caoutchouc,
+ne Nkouabalé a vu faire la guerre à cause du caoutchouc,
 : tuer ses parents et amis, les organes sexuels des hommes
 
 au étant exposés sur des cordes. à
 Ni Wengé, divers massacres, etc., à Ngongo.
+divers massacres, ete., à Ngongo.
+divers massacres, etc., à Ngongo.
 
 C'est-à-dire depuis les révélations de M. Scrivener et leur
 publication dans la West African Mail.
@@ -2288,22 +2364,24 @@ publication dans la West African Mail.
 Nkoi, divers massacres, etc., à Ngongo. NAT
 
 Bokélombé, divers massacres, etc., à Ngongo. - L'EES
-Nzou, a une incursion dans le village de Pili, ses
+Nzou, a vu une incursion dans le village de Pili, ses
 
 parents et amis ayant été massacrés ou emprisonnés pour
 
 4 s'être trouvés à court de vivres (daims, etc.), destinés au
 . poste de l'Etat à Ibalé, sur les bords du lac Mantoumba.
 
-Ntoloémi, id., id., dit aussi avoir le cadavre de son
+Ntoloémi, id., id., dit aussi avoir vu le cadavre de son
 
 père parmi les morts. #.,
 
-Mpotobouoto, a des sentinelles commettre un mas-
+Mpotobouoto, a vu des sentinelles commettre un mas-
 
 Léké, a deux meurtres commis par les sentinelles à
 
-Bontoma, a un meurtre commis par une sentinelle à
+différentes occasions.
+
+Bontoma, a vu un meurtre commis par une sentinelle à
 
 ; Territoire: Domaine privé et concessions dans les régions
 : Loulanga et Ikélemba.
@@ -2333,7 +2411,7 @@ l'humidité de la saison des pluies, plutôt que de rester dans
 a leurs propres villages pour y être harassés et maltraités
 par les agents de la Société. Je leur parlai aussi du régime
 des sentinelles et de leur cruauté, et de ce que M. Bond et
-moi nous avions en revenant de l'Ikélemba, de leurs
+moi nous avions vu en revenant de l'Ikélemba, de leurs
 RUE opérations de traite humaine dans les villes contiguës au
 ! « quartier-général de Mompoko. Ils me demandèrent si je
 savais s'ils avaient le consentement ou le secours de l'État
@@ -2342,7 +2420,7 @@ n'ayant pas les moyens de l'apprendre. Je les priai de
 s'adresser à nos frères à Bonginda pour plus de détails, ces
 derniers étant installés au centre de la sphère d'activité de
 0 la Société.
-Je leur dis aussi ce que nous avions sur lIkélemba;
+Je leur dis aussi ce que nous avions vu sur lIkélemba;
 ; les signes de désolation dans tous les districts, les récits
 lamentables que les habitants nous avaient faits, les mas-
 É sacres commis par les blanes de l'État et des Sociétés qui y
@@ -2362,7 +2440,9 @@ commissaire, qu'étant données des conditions favorables, À
 
 1 la liberté surtout, il y aurait bientôt une grande population À
 4 dans ces villes de l'intérieur, Mgombé et Mongo.
+Causes de la Dépopulation
 À à Demande. — Quelles sont d'après vous les causes de la
+dépopulation ?
 Réponse. — 1) La maladie du sommeil. Ce n'est pas une
 ; épidémie dans notre district. Il n'y a que des cas isolés.
 À 2) La petite vérole. Très peu en sont morts.
@@ -2373,7 +2453,7 @@ n'ont pas assez de confiance pour bâtir leurs maisons solidement. S'ils soupço
 4 emportent beaucoup. Les indigènes se réfugient dans les
 îles, vivent en plein air, exposés à toutes les intempéries,
 à prennent froid, et il s'en suit de graves maladies, souvent
-fatales. Depuis des années nous n'avons pas une seule:
+fatales. Depuis des années nous n'avons pas vu une seule:
 maison neuve, tant la population est devenue nomade. Ils
 
 ont une peur terrible des soldats. Dans beaucoup de cas,
@@ -2385,6 +2465,7 @@ du fleuve.
 perception des impôts de l'Etat, après quoi il ne restait aux
 À indigènes que des feuilles à manger.
 D. — Est-ce que le manioc n'est pas suffisant pour les
+nourrir ?
 R. — Non, à lui seul, il est insuffisant.
 adressée aux autorités à Boma, et demanda si les représen1 tations qui y étaient faites se rapportaient à des cas exceptionnels ou à toute la région.)
 R. — A toute la région.
@@ -2404,7 +2485,7 @@ D. — En êtes-vous sûr?
 R. — Oui, par exemple, le capitaine Rimini vint il;
 ) quelque temps et s'en fit apporter. La taxe est perçue tous
 ! les mois. Celle de Ouala est de 18 par mois.
-D. — Avez-vous quelque chose à ajouter? « 4 R. — Le système favorise la polygamie, et par consé-- à
+Va D. — Avez-vous quelque chose à ajouter? « 4 R. — Le système favorise la polygamie, et par consé-- à
 À quent l'esclavage. Chaque personne dans le village est -
 forcée de fournir à l'État.
 Ê à D. — Est-ce pour cette raison que la valeur des femmes,
@@ -2432,9 +2513,12 @@ Quant à Ouala, la peuplade allait autrefois à la chasse, She
 maintenant il lui fauts'occuper des impôts. A cette époquelà, ils avaient de la chair d'éléphant à manger et à vendre. Y
 Une autre chose qui peut causer ou expliquer la dépo__ pulation, cest que l'impôt est perpétuel. Cela aigrit le À
 peuple. La population se sent privée de tout intérêt per-;
+sonnel.
 D. — Y a-t-il des villages ou des villes qui soient exemptés:
-; R. — Pas que je sache. Je n'en connais pas.
+de l'impôt? ;
+R. — Pas que je sache. Je n'en connais pas.
 D. — Avez-vous d'autres remarques à faire contre le sy-
+À stème actuel ?
 R. — Je désire seulement rappeler au souvenir de ces
 messieurs les fortes amendes dont j'ai parlé plus haut.
 D. — Vous parlez des amendes comme étant la consé-
@@ -2443,7 +2527,9 @@ R. — Comment se peut-il que la population et nous sachions
 cela? Les indigènes ne le savent pas. Les mitakos (1) ne
 sont pas rendus!
 à D. — Si ces faits étaient connus, la justice ferait des
+poursuites.
 R. — Ces amendes ont été imposées depuis mon rapport
+au Gouverneur-Général.
 D. — C'est absolument illégal. (3)
 qui a appauvri le peuple.
 (1) Monnaie qui a cours dans le pays.
@@ -2453,6 +2539,7 @@ qui a appauvri le peuple.
 … capitaine Rimini, tous occupant de hautes positions, ont agi d'une
 manière « absolument illégale ». Mais que leur a-t-on fait? M. de "4
 Bauw est l'officier du gouvernement en contrôle suprême de la
+région.
 
 pie R.— Non, je crois que c'était pendant que M. de Bauw;
 se! était responsable. Ce sont de telles choses qui font perdre
@@ -2468,7 +2555,7 @@ Dar vant, et une amende de 5.000 depuis.,
 D. — Pouvez-vous citer un exemple de villages mis à
 ne lamende après que vous avez écrit votre lettre?
 R. — Une amende de 40.000 mitakos, dont Ouala dut payer
-D. — Avez-vous le rapport de M. Casement?
+D. — Avez-vous lu le rapport de M. Casement?
 D.— Vous confirmez ce rapport en tant qu'il traite de
 Ouala et des environs?
 D. — Avez-vous quelque chose à suggérer?
@@ -2483,7 +2570,7 @@ RUN! mentionnés dans le rapport de M. Casement. à
 D. — Votre lettre parle de vingt hommes. Or, à Ouala, hier,
 on nous a dit vingt-cinq?
 2: R. — J'ai donné le nombre que je savais alors. Les habiLD tants de cette ville sont prêts à déposer sur les mauvais
-5 traitements, si vous le désirez.
+5 traitements, si vous le désirez. LÀ
 
 D.— Combien de témoins, autres que ceux que nous
 avons entendus hier?
@@ -2493,7 +2580,7 @@ les indigènes rapportent leur propre cas. La seule chose
 
 dont j'aie à me plaindre à cet égard, c'est que les autorités Et
 ajoutent invariablement foi aux témoignages des sentinelles
-plutôt qu'à ceux du peuple. Il n'y avait alors pas de tri-
+plutôt qu'à ceux du peuple. Il n'y avait alors pas de tribunal.
 D. — Vous ne parlez pas du juge?
 R. — Non, je parle des Autorités militaires. Les cas ne
 sont probablement pas rapportés à l'officier civil de
@@ -2506,12 +2593,13 @@ visité la scène de ces atrocités.
 S'avoue incapable de confirmer les lettres de M. Bond
 qui parurent dans la West African Mail, se rapportant aux
 atrocités commises sur le haut-fleuve, n'ayant pas accompagné M. Bond à cette occasion. Il dit avoir fréquemment
-entendu les indigènes en parler et cita les noms des villages et offrit d'envoyer chercher des témoins pour dé-
+entendu les indigènes en parler et cita les noms des villages et offrit d'envoyer chercher des témoins pour déposer.
 Territoire: Concession de la Société A.B.LR. (1)
-; Comme introduction aux témoignages de MM. Harris et
+; Comme introduction aux témoignages de MM. Harris et eu
 À Stannard, le lecteur fera bien de se rappeler les faits sui-;
 vants, ainsi que la circonstance que les révélations des
 (1) L'administration de l''A.B.LR. a été exposée dans une bro_ chure intitulée Red Rubber, par E. D. Morel, prix 1 schelling, chez
+Smith et Son, Londres.
 
 A le Congo léopoldien?
 atrocités commises par cette société ont commencé en 1901,
@@ -2521,12 +2609,14 @@ Congo a exercé une juridiction sur la Société A.B.ILR. Le
 Gouvernement pendant tout ce temps, été porteur de la
 moitié des actions de la Société. Le Gouvernement au
 ; bescin, mis à la disposition de l'A.B.I.R. ses troupes sta-
-Pendant toutes ces années, le Gouvernement a connaissance du fait que l'A.B.LR. a fait la traite, autrement
+Pendant toutes ces années, le Gouvernement a eu
+connaissance du fait que l'A.B.LR. a fait la traite, autrement
 dit, a forcé les indigènes, — l'A.B.LR. est, de nom, une;
 société commerciale, — à apporter des quantités fixes de
 À caoutchouc, sous peine d'incarcération comme ôtages. Le;
 1 gouverneur-général a autorisé la « prise d'ôtages » par la
 À Société A.B.LR., afin d'augmenter le rendement du caoutchouc, coutume qui a été, — et il en est de même aujourd'hui,
+régulièrement en vogue.
 À Le Gouvernement a été pendant toutes ces années en
 : possession de renseignements complets sur la vaste quantité
 : de cartouches et de munitions importées par la Société, et À
@@ -2536,6 +2626,7 @@ Le Gouvernement pendant toutes ces années, pleine
 capsules, possédés par la Société, pour lesquels le Gouvernement du Congo exige un permis. À
 Le Gouvernement, ayant alloué une concession à la
 Société, lui a permis, de plus, d'exploiter certains territoires du Domaine Privé, situés en dehors de la dite con-;
+cession.
 Le Comité d'administration de la Société A.B.LR. com-
 A prend les personnages suivants: président, M. A. Van den
 Nest, Sénateur; conseil, M. le comte Jean d'Oultremont,
@@ -2543,6 +2634,7 @@ Nest, Sénateur; conseil, M. le comte Jean d'Oultremont,
 (1) Voir les révélations au cours du procès de M. Van Caelcken, à
 6 en décembre 1904; les témoignages devant la Commission denquête; les témoignages de M. Ruskin devant le substitut Rossi
 en 1902, dont le rapport ne fut pas publié par l'Etat; les circulaires
+Société en Afrique, etc.
 
 ex-Gouverneur Général de l'État du Congo; M. Edmond Si
 Van Eetevelde, secrétaire d'État du Congo.
@@ -2574,7 +2666,7 @@ Plus tard, nous parlâmes des irrégularités communes à
 +778 tous les agents, faisant remarquer et prouvant, par des
 y exemples spécifiques, les fustigations publiques que subis-
 À sait pour ainsi dire tout le monde; déclarant, par
-exemple, avoir de mes propres yeux six hommes de
+exemple, avoir vu de mes propres yeux six hommes de
 Ngombé recevoir cent coups de chicotte, chaque coup appli-
 …._ qué simultanément par deux sentinelles.
 - ù De plus, la condition normale a toujours été l'emprisonnement des hommes, femmes et enfants, tous parqués
@@ -2595,7 +2687,8 @@ Les conditions normales comprennent aussi le chantage
 et la perception des impôts. Nous leur avons aussi fait
 remarquer que-les meurtres et le cannibalisme des gardes-
 : forestiers n'étaient après tout qu'une exagération de leur
-! Il fut ensuite question du transport de prisonniers, de ceux
+conduite générale. !
+Il fut ensuite question du transport de prisonniers, de ceux
 qui ne pouvaient ou ne voulaient pas travailler le caoutchouc, d'une région à l'autre de la concession de l'A. B.I.R.
 Puis, de la mutilation de la femme Baoji, parce qu'elle
 À voulait rester fidèle à son mari, et refusait de se soumettre
@@ -2625,7 +2718,7 @@ Les relations subsistant actuellement entre l'A. B. I. R. et
 l'État font qu'il est presque impossible que les indigènes
 rapportent jamais ces irrégularités. Je dis ensuite que je
 croyais fermement que, sans notre aide, ces irrégularités
-n'auraient jamais le jour.
+n'auraient jamais vu le jour.
 Après cela, nous parlâmes des difficultés rencontrées par
 ; les missionnaires, remarquant que l'A. B. I. R. a le pouvoir
 (et s'en sert du reste) de nous imposer toutes sortes de difficultés si nous osons souffler un mot de ces irrégularités.
@@ -2688,6 +2781,7 @@ dit aussi qu'il avait reçu la chicotte et avait été emprisonné pot
 . livrer aux travaux les plus serviles. Il parle aussi du nombre ne?
 de femmes volées et ravies, et des nombreux bracelets, des
 lances, des boucliers, etc., qu'il a été forcé de livrer aux
+sentinelles.
 Ici Bonkoko s'approcha et raconta comment il avait
 accompagné les sentinelles de l'A. B. I. R. quand elles
 allèrent assassiner Isékéfasou, avec ses femmes et ses enfants;
@@ -2695,9 +2789,11 @@ comment ils les trouvèrent tranquillement assis à leur
 repas du soir; comment ils en avaient tué autant que possible et coupé et mangé les cadavres du fils d'Isékéfasou et
 des femmes de son père; et comment ils avaient écrasé la
 tête à un enfant, coupé son corps en deux et transfixé
+chaque moitié.
 Il dit encore qu'au retour de l'expédition, M. Forcie avait
 fait donner de la chicotte aux sentinelles parce qu'elles à
 n'avaient pas tué un assez grand nombre des gens de a
+Bolima.
 Ensuite Bongoualanga s'approcha et confirma le récit de
 … Borkoko; ce jeune homme était allé « regarder ». Après
 quoi un chef apporta dans ses bras la femme mutilée de
@@ -2713,6 +2809,7 @@ femmes et enfants, avaient été massacrés à Ekérongo. Il
 à avoua que les gens du village avaient percé d'un coup de
 - lance une sentinelle, Iloko, mais que, comme toujours en
 À pareil cas, c'était parce qu'Iloko avait d'abord tué leurs
+à gens.
 Lomboto montre son poignet mutilé, et sa main rendue
 1 inutile, ceci fait par un garde. Isékaosou montre le moignon
 de son avant-bras, témoin muet d'un acte semblable.
@@ -2720,7 +2817,7 @@ Tous les témoins parlent de fustigations, de viols, de
 1 mutilations, de meurtres et d'emprisonnement d'hommes,
 
 de femmes et d'enfants, d'amendes illégales, d'impôts irré-
-La Commission essaie de traverser cette mare d'iniquités,
+pu La Commission essaie de traverser cette mare d'iniquités,
 1:; cette rivière de sang, mais trouvant la tâche impossible,
 demande combien de temps je pense continuer. Je leur dis
 que je puis continuer jusqu'à ce qu'ils soient persuadés que
@@ -2747,6 +2844,8 @@ multitudes de témoins. » Et quel spectacle pour madame
 PEL French-Sheldon, Sir Alfred Jones, Lord Mountmorres, Ni
 M. Head, etleurs adhérents qui nous ont traités de « menteurs et qualifiés de tous les adjectifs qu'ils pouvaient
 
+trouver:!
+
 Témoignage de M. Stannard À
 
 Les séances de la Commission furent tenues en publie, à
@@ -2757,19 +2856,20 @@ de poser des questions, et de faire comparaître des témoins.
 
 est vrai qu'on n'examina qu'un petit nombre de ces derniers, simplement parce que la Commission trouva que les
 
-accusations contre l'A. B. I. R. étaient entièrement fondées.
+accusations contre l'A. B. I. R. étaient entièrement fondées. Eu
 
 les témoignages, mais tout ce qu'il put faire fut d'essayer
 de donner de vagues explications, d'invoquer l'ignorance,
 ce à quoi il ne réussit guère.
 Après que M. Harris eut longuement harangué les Commissaires, madame Harris confirma les témoignages de son:
 mari, et cita plusieurs faits concernant les outrages de
+Nsongo.
 Quand je fus appelé à déposer, je me déclarai prêt à confirmer entièrement la déposition de M. Harris, à l'exception
 des faits dont il avait été témoin en mon absence. Je fis
 remarquer que lui et moi nous avions préparé ces dépositions, afin d'éviter des répétitions.
 Il y avait en outre plusieurs faits que je désirais citer.
 Je pouvais certifier que des fusils Albini (1) avaient été
-employés dans les outrages de Nsongo, car je l'avais de
+employés dans les outrages de Nsongo, car je l'avais vu de
 mes propres yeux. Je citai comme exemple le cas d'Isékoloumbo, qui mourut le jour de mon arrivée à Ouala. Il avait
 été tué par une balle d'Albini, dont je vis la plaie. La balle
 avait traversé le bras droit, le fracturant, et ayant pénétré
@@ -2816,10 +2916,10 @@ puis les porteurs de caoutchouc, jeunes et vieux, encadrés
 par des soldats, puis enfin une arrière-garde de soldats pressant les retardataires. Il y avait en moyenne 250 porteurs nul
 de caoutchouc venant de ces villages, ressemblant à
 méprendre à une chaîne de prisonniers. Entre la Mission et
-VA.B.IR. le sentier est large, et c'est que les hommes
+VA.B.IR. le sentier est large, et c'est là que les hommes
 ï faisaient halte et, sous la surveillance des sentinelles, parta-
 à geaient le caoutchouc, avant de le porter à l'agent. à
-J'ai des travailleurs de caoutchouc portés par leurs
+J'ai vu des travailleurs de caoutchouc portés par leurs
 à compagnons, à leur retour de l'A.B.LR., après avoir été
 cruellement chicottés. Je me souvins de deux cas qui eurent y
 lieu vers mars 1903. Je me trouvais une fois avec Bongolé,
@@ -2859,6 +2959,7 @@ perçus sur un grand territoire aïllent remplir les poches
 des actionnaires d'une société commerciale.
 4 3) Que bien qu'il soit juste que les indigènes travaillent,
 il devrait leur être démontré que le travail leur est profiil table..
+Il n'y en a pas eu d'autres depuis la fondation de la Société
 A.B.IR. sous la loi congolaise en 1898, et aucun de ces juges
 4 visité l'intérieur de la Concession. Tous deux furent les hôtes des
 4 agents de l'A.B.LR. pendant tout le temps de leur séjour.
@@ -2885,7 +2986,7 @@ Un autre témoin déposa avoir trouvé les cadavres de sa
 mère, de son oncle et de sa sœur, qui avaient été tués par
 les gardes-forestiers. Tous avaient à raconter des histoires
 navrantes sur le meurtre brutal de leurs parents. Les uns
-1 les avaient tuer sous leurs yeux, les autres s'étaient
+1 les avaient vu tuer sous leurs yeux, les autres s'étaient
 4; enfuis dans la brousse, et en revenant avaient trouvé leurs
 "12 On tuait sans distinction les femmes inoffensives et les
 enfants, les témoins indiquant ces derniers en mettant la
@@ -2898,19 +2999,23 @@ témoins racontèrent qu'ils étaient constamment battus avec
 collègue principal, M. Delvaux, fut promu directeur!
 
 : (2) Pendant ce temps les actionnaires de la Société ont réalisé
+d'énormes bénéfices.
 
 la chicotte et que leurs femmes et leurs enfants étaient
 continuellement emprisonnés, beaucoup de gens mourant,
+
+soit en prison, soit immédiatement après avoir été libérés.
 
 Pendant que les hommes étaient dans la forêt récoltant le
 caoutchouc, leurs femmes étaient outragées, maltraitées ou
 enlevées par les sentinelles. D'habitude les sentinelles attaquaient un village, soit la nuit, soit de grand matin, et
 tuaient de sang-froid tous ces malheureux qui ne pouvaient
 leur résister. Leurs terreurs et leurs supplices n'ont guère (148
-être surpassés par les horreurs des incursions des
+pu être surpassés par les horreurs des incursions des
 traitants Arabes. L'histoire de l'A.B.LR. dans ces régions-ci
 est une histoire d'oppression, de sang versé et d'iniquité. Il;
 lui sera bien difficile d'expier ses torts envers la popula- 1%
+tion.
 
 Lontoulou, le premier chef de Bolima, vint avec vingt je
 
@@ -2997,17 +3102,18 @@ On en cherche, mais il est épuisé, maintenant. Lorsqu'on À te
 apporta ce qu'on pouvait trouver à la station, certains
 furent mis en prison, les femmes comme les hommes. Ils
 furent battus avec la chicotte, étendus sur le sol. Lui-même
+:a été
 Je pourrais ajouter bien des faits, mais il me semble que
 les cas que j'ai cités sufliront à démontrer la nature des
 témoignages des indigènes et les souffrances indescriptibles
 qu'ils ont subies, depuis la fondation de l'A.B.LR.
 Territoire: Régions contrôlées par la Société A. B. IL.
-La Commission d'enquête arriva à Bongandanga le 17 dé-
+La Commission d'enquête arriva à Bongandanga le 17 décembre 1904.
 Témoignage de M. Ruskin
 Il y a dix ans que je suis dans cette station, et pendant
 cette période j'ai été témoin des faits suivants: à
 1 1895-1901 et commencement de 1902. — Surtout en mars;
-1899, j'ai des hommes traverser la station, le sang leur
+1899, j'ai vu des hommes traverser la station, le sang leur
 coulant de la tête, après avoir reçu la chicotte pour avoir
 apporté une quantité insuflisante de caoutchouc.;
 1895-1901. — Expédition de gardes-forestiers et sentinelles
@@ -3017,6 +3123,7 @@ armés de lances et de boucliers, ceux-ci suivis, à leur tour,
 terson en particulier (nom indigène, Elonga) mena de pa- reilles expéditions, principalement le dimanche.
 il Un grand nombre de femmes, mises en prison, ont été for-
 à cées de travailler au soleil, quelques-unes allaitant leurs
+À enfants.
 18 juin 1899. — Quatre hommes sortis de prison, origi-
 À paires de Nsoungamboyo. Un vieillard vint à la mission.
 Nous lui donnâmes à manger et à boire, ce qu'il fit avec
@@ -3033,7 +3140,7 @@ dont les enfants étaient nés en prison. Quelques-uns étaient
 Ê de véritables squelettes et leurs gens furent obligés de les
 transporter chez eux. Il y en a qui moururent en route.
 À Prisonniers mis en liberté au son de la sirène, (x) le
-À 26 septembre 1904. — J'ai neuf femmes détenues à Ba- À
+À 26 septembre 1904. — J'ai vu neuf femmes détenues à Ba- À
 vaka pour le caoutchouc. Elles furent mises en liberté aussitôt que l'agent en fut informé. Je ne crois pas que l'agent
 ait ordonné la détention de ces femmes.
 ; 1895. — J'ai visité la rivière Bolombo avant que l'A. B.I.R.
@@ -3044,6 +3151,7 @@ ait ordonné la détention de ces femmes.
 les sentinelles, et dans leur frayeur perpétuelle, étaient con- À
 traints de vivre dans la forêt. À Bosinga et Eala, autrefois
 villes florissantes, je n'y pus voir une seule hutte; les habitants étaient tous dans la forêt.
+1899. — J'ai vu des pieux à la factorerie de l'A.
 auxquels quatre hommes avaient été attachés, nus, la tête
 rasée, pendant un jour et une nuit sans nourriture et sans
 eau. Le matin, les yeux leur sortaient de la tête, ils avaient
@@ -3081,8 +3189,9 @@ lui-même reste. D'après mes observations personnelles, je
 Témoignage de M. Gamman
 4 « Après avoir prêté serment je dis que je regrettais que
 … les Commissaires ne fussent pas arrivés quelques heures
-… plus tôt, car le « marché » au caoutchouc avaït lieu le;
+… plus tôt, car le « marché » au caoutchouc avaït eu lieu le;
 … jour avant leur arrivée, et le suivant n'aurait lieu que dans
+à dix jours.
 J'ajouti que les gens des villes éloignées étaient venus À
 
 ï le Congo léopoldien
@@ -3109,7 +3218,7 @@ Coquilhatville à propos d'un palabre datant d'il y a six
 1 mois, concernant une autre villeet ne le concernant en rien.
 sa Voilà, dis-je, des « faits significatifs ». On prit note de
 toutes ces dépositions. à
-On me demanda alors s'il y avait des troubles les six
+On me demanda alors s'il y avait eu des troubles les six
 il derniers mois, et si nous avions à nous plaindre de l'agent
 actuel, M. Delvin. Je pus dire avec plaisir qu'autant que le
 système le lui permettait, M. Delvin avait tâché d'être juste
@@ -3127,14 +3236,16 @@ consul Casement et ce que j'en pensais. J'expliquai que
 j'étais chez moi en congé lors de la visite de M. Casement,
 mais je décrivis l'état de choses déplorable que nous trouvàmes à notre retour en novembre 1903.
 J'expliquai pourquoi nous ne pouvions plus recevoir nos:
+vivres par l'intermédiaire de l'agent de l'A.
 nous avions pris cette décision huit jours après notre arrivée, c'est-à-dire vers le 20 novembre 1903. (1) Je citai la A
 ville de Dilangé, comme exemple de l'état de toutes les
-villes: l'impôt que les indigènes ne pouvaient payer, les
+villes: l'impôt que les indigènes ne pouvaient payer, les eu
 femmes garrottées, les chèvres et les poules confisquées, le
 ; peuple terrifié, et tout cela par les ordres d'un agent de
 VA. B. IL R., M. Lejeune. Je fis comparaître comme témoins
 de ces faits Ikamba, chef de Basékoiya; Iyoké, chef de Bosiléla; Iséilolé, chef de Bavaka. J'avais d'autres témoins,
 mais les commissaires déposèrent qu'ils en avaient entendu A
+assez.
 Ces témoins déposèrent clairement; ils furent honorablement traités, et les Commissaires nous donnèrent leur as- À
 surance, qu'en cas de persécutions à cause de ce témoignage les coupables seraient rigoureusement punis.
 Ces dépositions durèrent de huit heures du matin à midi
@@ -3147,7 +3258,7 @@ aux indigènes. Lorsqu'ils constatèrent la pression exercée sur les À
 : indigènes pour en obtenir des vivres, ils refusèrent de prendre
 part, même innocemment, à ces pratiques. La difficulté de leur
 - position forma le sujet d'une protestation écrite de la part de à
-M. Casement et adressée au Gouverneur-Général. La lettre du
+M. Casement et adressée au Gouverneur-Général. La lettre du 1e
 1 consul est publiée dans « King Leopold's Rule Africa ».
 
 le Congo léopoldien À
@@ -3160,7 +3271,9 @@ ces chefs sont morts, soit tués par les gardes, soit en prison.
 Je dis: « Les chefs sont privés de tout leur pouvoir, qui est
 transmis aux sentinelles armées de fusils, et malgré cela, le
 chef est responsable, et c'est lui qui est le premier à souffrir si la quantité de caoutchouc est insuffisante, ou la qualité inférieure. » Je donnai des détails sur la mort de trois
+chefs.
 Un enfant fut saisi par M. Lejeune, contre son gré, pour
+le forcer à travailler à la station de l'A.
 tigé à diverses reprises, et s'échappa. Il fut repris, attaché
 un poteau, les mains étendues au-dessus de la tête, au soleil pendant un jour entier. Quelque temps après, il à
 s'échappa de nouveau, et cette fois se cacha si bien qu'on
@@ -3189,6 +3302,7 @@ quelle cause devait être attribuée la mort de ces chefs. Je;
 répondis que c'étaient les longs et fréquents emprisonne- AS
 ments, le dur labeur qui leur était imposé, la mauvaise
 nourriture qui leur était donnée, et par dessus tout, la dou-
+- leur.
 Iyalika (père du jeune garçon) témoigna à ce sujet, et,
 quoique d'autres témoins fussent prêts à faire leur déposition, la Commission déclara que ce n'était pas nécessaire.
 Je citai ensuite un meurtre commis par les sentinelles, au
@@ -3200,6 +3314,7 @@ A nos yeux, ceci fut simplement un cas d'extorsion. Je;:
 donnai les noms des témoins de ce fait, mais ils ne furent à
 pas appelés. J'informai aussi la Commission que Boloungia
 (un des meurtriers) était actuellement employé ici comme
+sentinelle de l'A.
 Le Président me demanda alors si j'avais une déclaration
 générale- à faire. Je répondis-que je trouvais l'impôt du
 caoutchouc exorbitant. (1) Le caoutchouc des environs
@@ -3219,6 +3334,7 @@ le Congo léopoldien
 "ACTES requise. Il ne restait donc aux indigènes que quatre jours à #4
 passer chez eux par mois. Je ne connaissais aucun village où.
 il fallût moins de dix jours sur quinze pour satisfaire aux
+demandes de VA.
 4% En second lieu, la plus grande iniquité était le pouvoir
 Ê remis aux mains des gardes-forestiers, recrues armées qui
 : abusaient de leur position fréquemment et atrocement, et
@@ -3241,6 +3357,7 @@ leurs maris étaient en train de le transporter à Bongan-
 et Botono. La sentinelle ne le nia même pas, et bien que À
 M. Delvin eût promis de le faire révoquer, cet hommene
 fut détenu qu'une nuit, et il est en ce moment garde-forestier
+à Nsoungamboyo.
 A Nsoungamboyo les gardes réclament la moitié de la:
 viande préparée par les indigènes. C'est depuis longtemps
 la région favorite des gardes qui y ont saisi un nombre
@@ -3249,7 +3366,7 @@ lages autour de ce district. Un jeune homme reçoit son
 fusil, devient garde-forestier à Nsoungamboyo et dans
 quelques mois possède plusieurs femmes: « Mon témoin,
 dis-je, pourrait vous expliquer comment ils s'en emparent.
-Il vous parlera aussi de meurtres et de toutes sortes d'atro-
+Il vous parlera aussi de meurtres et de toutes sortes d'atrocités. »
 
 Lokungu, mon témoin, fut alors appelé. Il avait une
 . corde avec 42 nœuds, chacun indiquant une personne tuée:
@@ -3282,6 +3399,8 @@ M. Lower fut le témoin principal, et remit la liste suivante des assassinats co
 comparaître de nombreux témoins indigènes pour prouver
 … les faits.
 
+de RAPPORT DE MEURTRES ET
+
 dans les districts de Bassanko
 district de à
 maines de
@@ -3298,6 +3417,7 @@ née par sentiagent Nina, qui
 cohabita avec
 elle pendant
 trois ou quatre
+mois.
 1) Juge d'instruction qui visita le district avant l'arrivée de la
 2) Nom indigène d'un agent européen.
 
@@ -3306,11 +3426,13 @@ o (oncle) Rapporté peu de temps après à M. Bosco. (Qi Battu
 avec un fusil dans un canot; en mourut le soir
 même. Iseambo mis en prison, à Dilange et Bassan-
 a kusu, après son rapport, et pour en avoir parlé
+au juge.
 ver (Ikau) Envoyé par l'agent Botalatala avec fardeau à Dilange.
 (père) Tomba épuisé en revenant; transporté chez lui par
 ses parents; mourut un ou deux jours plus tard. ÉESAI
 ils) par lagent ci-dessus porter fardeau à Dilange;
 s'échappa au village, laissant le fardeau; mourut
+quaire jours après.
 la Battu par sentinelles pendant séjour de deux semaines à
 1 en prison; renvoyé au village, où il mourut deux
 jours plus tard.
@@ -3325,6 +3447,8 @@ Alla avec Lokoka (voir ci-dessus) rapporter l'état de:
 &. choses au juge et souffrit en conséquence comme
 5 nous venons de le dire.
 pports ont été supprimés par le Gouvernement du Congo.
+
+AUOT RSR Se
 
 de Congo léopoldien
 LEE avant larrivée district de Bompolenge (sa Boembi
@@ -3341,9 +3465,13 @@ Le Pendant le séjour idem Bolombo Efufola
 idem idem Mpukulu Bosenga Joko et
 (1) Nom indigène de l'agent européen. ME
 
+REMARQUES Se”.
+
 (frère) Indigènes apportèrent du caoutchouc à Bassankusu, ETES
 (sœur) et retournèrent au village, où, deux jours ils De,
 (mère) furent attaqués avant le lever du jour par des sen- à L'NENE
+
+armées.
 
 frère) Habitants de deux villages de Nsongo se battaient
 (frère) avec des bâtons à propos d'un palabre de femmes SEE
@@ -3352,17 +3480,22 @@ de la localité. Dia envoya deux sentinelles
 (frère) Palabres de caoutchouc; sentinelles armées envoyées
 ) par Njunju. MAUR.
 ann (frère) Tué dans un arbre bafoli. AN
+ibid Fusillé. ,
 
-, blessé au Sentinelles envoyées de Dilange; le peuple s'enfuit; ÉRRE °1
+blessé au Sentinelles envoyées de Dilange; le peuple s'enfuit; ÉRRE °1
 spa balle mais la victime et le témoin rencontrèrent les senti- "Fi
+nelles accidentellement.
 mba (frère) Sentinelle réclama la femme de Bonkeji. Sur son
 fusillé. Le cadavre fut détaché par Sefoso, témoin.
 (sa femme) fut arrêté et conduit à Nina (1) par la sentinelle, et à
 
 battu en route avec un fusil; mis en prison, où il
 mourut, poor la nuit, de ses blessures. Enterré A
+près de la prison.
 (père) La balle, destinée au père, tua le fils. de
 Hintère) Sentinelles envoyées par Nina.
+
+Done VILLAGES TUÉS SENTINELLE
 
 Pendant le séjour Bomati Bocindu Inconnue
 trict Ntumba Bocki et deux a
@@ -3386,6 +3519,7 @@ ce La battu par les sentinelles. Libéré. Mourut
 le lendemain. La sentinelle Iseowaka réclama
 1.000 mitakos aux parents de la victime comme à
 prix du cadavre.
+Caoutchouc insuffisant. Emprisonné quatre jours à À
 Dilange. Gardes-forestiers (1) creusèrent une fosse
 et l'y placèrent à plat-ventre. Ils lui sautèrent plusieurs fois dessus, le à coups de crosse
 jusqu'à ce qu'il fût mort. Ils portèrent le cadavre à
@@ -3396,6 +3530,7 @@ battu par les sentinelles. Mourut de ses blessures et
 de faim et fut enseveli près de la prison.
 Refusa de donner des bananes aux sentinelles de en
 réclamaient, fut menacé par Bôngwalanga, et fusillé
+peu après.
 ngo Sentinelles envoyées par Nina au village, les habila tants s'enfuirent, laissant un garçon, Mpota, malade
 (sa femme) dans une hutte. Sentinelles le découvrirent, le jetèrent dans le feu et l'y laissérent périr.
 Caoutchouc à Bassankusu; sept hommes emRE pendant environ trois semaines.*Le déunt fut battu par les sentinelles, et après avoir été
@@ -3408,6 +3543,7 @@ pour se taire. Fut empêchée de comparaître comme
 témoin par Capita (2) Bompongo.
 uettés ou si le caoutchouc des villages qu'ils contrôlent
 (voir plus haut).
+III
 
 le Congo: léopoldten MONNIER
 ; Novembre- Nsongo Bofijwa Bompongi et Los
@@ -3457,6 +3593,7 @@ DnAnelle) son départ. Rapporté à M. Bosco.
 le Congo léopoldien #4
 1902-1903 Boswlongi et Bokôla
 (femme) et deux
+enfants
 Agent de lEtat district de Lomboto
 Peu de temps Lokombo, Boledza
 après district de Bolefo ne
@@ -3480,10 +3617,12 @@ M. Longtain, qui était présent, fit les objections habi-
 à tions contre les missionnaires, mais cet essai de mettre en
 controverse la nature accablante des témoignages fut aussi
 futile à Ikau qu'aux autres stations de la Congo Balolo
+Mission.
 Territoire: Actuellement contrôlé par la Société La Lulonga
 è Ce qui suit est, en substance, le témoignage rendu devant
 la Commission d'enquête à Bonginda, territoire de la So-
 ciété La Lulonga, par M. Charles Padfield, de la Mission
+du Congo.
 Témoignage de M. Charles Padfield
 Vers le mois de juin 1904, l'agent européen (nom indigène
 Ekotolongo) contrôlant la station Boyeka ordonna à sept
@@ -3559,6 +3698,7 @@ trente. (3) Il refusa, et envoya la sentinelle Ekolelo punir le il
 peuple, si la quantité de caoutchouc récolté était insuflisante. Les indigènes ne purent apporter la quantité voulue,
 et là-dessus, la sentinelle tua le chef Bombambo, la balle
 pénétrant dans l'abdomen du côté droit et ressortant par le
+dos.
 
 Le fils du chef assassiné, accompagné d'un autre homme
 
@@ -3568,6 +3708,7 @@ Le fils du chef assassiné, accompagné d'un autre homme
 
 (3) Chaque village est censé apporter, toutes les quinzaines, tel
 nombre de corbeilles remplies de caoutchouc. Cest le système
+universellement suivi.
 
 nommé Bosolo, amena le corps à l'agent européen « Ekoto- AU
 longo » et porta plainte. Mais l'agent leur dit que le chef No)
@@ -3627,23 +3768,26 @@ village, et, trouvant que la plupart des habitants étaient
 partis, il demanda à ceux qui restaient de lui donner
 500 mitakos, disant que si on ne les lui donnait pas, ilirait
 à Boyeka chercher d'autres gardes pour leur livrer
+bataille.
 Vers la même époque, un autre garde fut envoyé dire au
 peuple d'amener le sanglier qu'ils devaient fournir au Blanc
 comme partie de « l'impôt et que les gens du village,!
-cette fois-ci, n'avaient réussir à attraper. Cela leur valut
+cette fois-ci, n'avaient pu réussir à attraper. Cela leur valut
 ; une amende de 4.000 mitakos. Le lendemain, les indigènes
 attrapèrent un sanglier, mais ils ne reçurent aucune com-
 Afin de démontrer l'énormité de l'amende, (4) il suffit
 d'ajouter que ce village ne comptait que quarante hommes
+francs.
 
 et cinquante femmes, d'après le recensement officiel fait en LITE
+automne 1904.
 Le Blanc (nom indigène Lokoka) ordonna (date inconnue): il se:
 aux hommes de Bokenyola de récolter de la gomme copal, Mae
 d'apporter des arbres et des matériaux pour faire un toit,
 et de fournir des ouvriers pour construire une maison. Ils LATE
 ne reçurent aucun dédommagement. Une autre fois, il les FETE
 envoya couper des arbres, et comme ils ne revenaient pas 4 A
-aussi vite qu'ils auraient le faire suivant son avis, il fit Den:
+aussi vite qu'ils auraient dû le faire suivant son avis, il fit Den:
 attacher tous les hommes et les femmes qu'il trouva dans
 la ville, et les garda ainsi jusqu'à ce qu'ils fussent rachetés Poires
 au prix de 4.000 mitakos. sa
@@ -3669,6 +3813,8 @@ qui ne leur furent pas payées.
 En septembre 1904, les gens de Bojinga allèrent demander
 Moniongo, Ngombele et Eloko.
 (2) Mbangu, Lolo et Mgalla.
+Récemment acquitté après enquête judiciaire à Boma. Actuel- :
+lement en Belgique.
 
 à « Ekotolongo l'agent blanc à Boyeka, pourquoi ilne
 leur payait pas le caoutchouc. Pour toute réponse le Blane
@@ -3706,13 +3852,14 @@ corps et lui coupèrent la main droite. Deux indigènes (5)
 
 allèrent porter plainte à l'agent blanc « Bomba » (nom indigène) à Mampoko, emportant avec eux le cadavre d'une des
 victimes. L'agent leur dit de s'en aller et de jeter le cadavre
+à l'eau.
 Vers la même époque, lorsque les gens de ce village
 étaient en train de porter le caoutchouc à l'agent blanc
 « Loboka celui-ci leur dit de lui apporter aussi dix poules,
 et envoya un garde (1) avec eux pour faire exécuter ses
 ordres. Comme le peuple faisait des objections, le garde
 tua un indigène nommé Maloko. Un des parents (2) de ce
-dernier porta le corps à l'agent, qui se contenta de le congé-
+dernier porta le corps à l'agent, qui se contenta de le congédier.
 
 Au printemps de 1903, pendant que le garde (3) attaché
 au village de Busanbongo était allé à Mampoko porter l'impôt de caoutchouc, deux autres vinrent piller le village de
@@ -3748,7 +3895,9 @@ FANS La troisième fois qu'ils apportèrent le caoutchouc après
 Le:: le meurtre rapporté ci-dessus, les agents blancs donnèrent
 ÉNTES aux indigènes un petit miroir. Ceux-ci demandèrent des
 1 mitakos. La réponse des agents fut de saisir l'homme Bore kéétu, et de le battre si vigoureusement avec la chicotte,
-. Afin de pouvoir apprécier pleinement la gravité du témoignage de M. Weeks, et l'acceptation de ce témoignage par
+qu'il en mourut.
+Territoire : Domaine privé .
+Afin de pouvoir apprécier pleinement la gravité du témoignage de M. Weeks, et l'acceptation de ce témoignage par
 la Commission d'enquête, il serait désirable de reproduire
 Au ici les lettres adressées par M. Weeks à M. Morel et aux
 Sat; autorités du Congo en 1903 et 1904, lettres qui ont paru dans
@@ -3774,6 +3923,7 @@ et qui fut menée par M. Grenade, officier judiciaire, démontra pleinement l'ex
 culpabilité du lieutenant Mazy, et au moins la grave res- MEN
 ponsabilité morale du Commissaire général, M. Mardulier.
 Cependant tous deux sont rentrés en Europe sans être HUE
+inquiétés. Nombre d'autres individus, inculpés d'actes es
 odieux, et que nous pourrions nommer si notre but était BRAY
 de concentrer nos accusations sur des individus, sont ren- a à
 trés et rentrent encore par chaque steamer.?
@@ -3819,7 +3969,7 @@ exemple le cas de soixante-sept hommes, femmes et enfants
 dans les villes de la Crique, qui payaient autrefois 4.000 mitakos tous les quinze jours et qui n'en paient plus que
 Ils trouvèrent que mon action était pleinement justifiée par
 le résultat, et que si mes lettres n'avaient pas été publiées,
-il n'y aurait pas de réduction. Le président fit remarquer
+il n'y aurait pas eu de réduction. Le président fit remarquer
 que le Gouverneur avait dit que lestaxes étaientexcessives.
 Ils acceptèrent, comme étant prouvées, mes accusations
 concernant les impôts exorbitants. Je fis remarquer que
@@ -3840,6 +3990,7 @@ pouvoir payer les impôts inexorables de l'État. Ils ne (
 peuvent cultiver que la banane dans ce district. Le
 président dit qu'on n'avait évidemment pas considéré la
 nature physique et géographique du pays en évaluant les
+impôts.
 Le sujet suivant fut la dépopulation. Je leur donnai mes
 chiffres, montrant qu'en 1890 il y avait plus de 7.000 habitants dans une certaine région comprenant les villes de
 Nkunya IL, Bombala, Monsembe, les villes de la:Crique,
@@ -3864,17 +4015,18 @@ après notre arrivée dans le district, et que peu de cas
 furent signalés avant la perception des lourds impôts; depuis;
 lors les décès ont augmenté à cause du manque de nourriture et de la façon dont les indigènes sont pourchassés; je:
 Pourquoi, alors, M. Mazy se trouve-t-il en villégiature en
+Europe!
 
 “SE a le Congo léopoldien
 leur dis aussi que l'éternel impôt bi-mensuel était un véritable cauchemar écrasant le peuple, qui devenait la proie « de toutes les maladies.
-: 4 Il y avait autrefois des épidémies de maladie du sommeil, dont le peuple s'était guéri, et comme preuve je citai
+: 4 Il y avait eu autrefois des épidémies de maladie du sommeil, dont le peuple s'était guéri, et comme preuve je citai
 : les deux mots voulant dire « maladie du sommeil » en 1892
 (luwa, makwata); les indigènes n'auraient pas connu ces!
 mots si l'épidémie de 1892 avait été la première. Je parlai il
 ; aussi du traitement de cette maladie par les médecins indi-;
 gènes, — traitement bien connu en 1892. D'après l'opinion de "5?
 la Commission, la maladie du sommeil n'était pas, à elle "SF
-seule, la cause du décroissement inquiétant de la popu-
+seule, la cause du décroissement inquiétant de la population.
 Nous arrivâmes alors à la question du travail. Je fis
 observer qu'il y avait ici des gens comparativement riches
 qui n'avaient pas plus besoin de travailler que les gens « riches d'Europe; que d'autres allaient à la pêche, fabriquaient
@@ -3895,6 +4047,7 @@ c'était une division de travail; que les hommes coupaient le
 bois dans les forêts et l'apportaient aux îles, et que les
 femmes le transportaient de la pile au bateau.:
 Les Commissaires demandèrent: « Est-ce que les indigènes
+aiment à travailler ? »
 Je répondis: « Qui donc aime à travailler? »
 
 Ils demandèrent s'il fallait forcer les indigènes à travailler.
@@ -4023,7 +4176,7 @@ les frais.
 par l'État et recevoir un certificat constatant leur position,
 Ô de manière que les employés de l'État ne pussent pas leur
 ; porter atteinte. Exemple: Moiïla, notre instituteur à LiRe binza.
-ne La Commission me demanda si je trouvais la taxe excessive et s'il y avait des razzias. Réponse: comparées aux
+ne La Commission me demanda si je trouvais la taxe excessive et s'il y avait eu des razzias. Réponse: comparées aux
 É taxes d'autrefois, les taxes actuelles sont légères, et autant "4
 que je sache elles ne sont pas oppressives; je n'ai pas entendu parler de razzias dernièrement.
 Je donnai alors à la Commission une copie de la lettre au
@@ -4034,10 +4187,11 @@ M. Morel, dans laquelle j'affirme que je crois, après investigation sur les lie
 était véridique. Le 30 octobre 1903, M. Faris envoya à M. le
 capitaine-commandant Stevens une lettre déclarant que Are
 Epondo lui avait dit que Ikabo, un garçon de son village,
-et deux garçons d'Ikakata, avaient la main coupée par de
+et deux garçons d'Ikakata, avaient eu la main coupée par de
 des soldats de l'État. Je montrai à la Commission une copie
 de l'original, et après lecture, les Commissaires désirèrent
 la garder, car les employés de l'État ne la leur avaient pas
+donnée.
 Moins de trente heures après la séance, on dressa un résumé de ma déposition devant la Commission. Sans vouloir
 garantir l'exactitude textuelle de ces paragraphes, je crois
 pouvoir dire que ce sommaire représente ce qui se passa
@@ -4089,7 +4243,7 @@ citoyens de l'État libre du Congo, et, comme tels, nous avons
 le droit d'en appeler à notre Gouvernement; s'iln'en résulte
 ni réparation ni investigation, à mon avis, nous avons le
 droit d'en appeler au seul pouvoir qui reste, c'est-à-dire à
-la Presse. Pendant son séjour ici, le Président de la Commission d'enquête a dit que j'avais raison de faire de
+la Presse. Pendant son séjour ici, le Président de la Commission d'enquête a dit que j'avais eu raison de faire de
 la publicité, et que les résultats, — la réduction des impôts,
 — avaient pleinement justifié mon action.
 
@@ -4127,16 +4281,18 @@ Si l'État du Congo avait écouté nos plaintes, fait une
 enquête sur nos accusations, remédié aux méfaits qui ont été
 commis, ou nous avait prouvé que nos plaintes n'étaient
 pas fondées, nous ne nous serions jamais adressés à la
+Presse européenne.
 
 Témoignages non communiques à la Commission
 : pendant les séances
 ; Les communications suivantes sont intéressantes, démontu trant abondamment les atrocités commises dans le voisi-!
 nage de Baringa, seul, et que la Commission aurait pucon-
-1} stater si sont séjour avait plus de durée.
+1} stater si sont séjour avait eu plus de durée.
 
 Baringa, mais non pas du Congo, M. Harris communiquait »:.
 au Président les nouveaux faits suivants. Voici un extrait.
-: Pendant que vous étiez à Baringa, un chef de Boendo
+de sa lettre : :
+Pendant que vous étiez à Baringa, un chef de Boendo
 échappa aux sentinelles gardant son village, traversa le
 Lomako et se fraya un passage dans la forêt afin de pou- en
 voir faire sa déposition devant vous. (1) nn.
@@ -4175,6 +4331,7 @@ cette manière; j'ai trouvé le pieu enfoncé dans son corps. »
 Il cita beaucoup d'autres cas de terrible brutalité, de torture et de meurtre, que je ne veux pas répéter, non par
 manque de preuves (il n'y en a que trop) mais parce queles
 Européens refuseraient absolument de croire à des actes si
+inhumains.
 Les autres détails des tortures infligées aux indigènes sont:
 trop horribles pour être reproduits. M. Harris continue en
 faisant de nombreuses observations sur divers sujets, y
@@ -4187,6 +4344,7 @@ J'espère que la Commission pourra déposer cette lettre dans
 son dossier. »
 Le secrétaire de la Commission accusa réception de la
 lettre ci-dessus par la communication suivante, (1) que les
+Communication écrite en anglais.
 
 le Congo léopoldien PUR TITRE
 personnes qui ont attaqué les missionnaires britanniques,
@@ -4205,7 +4363,7 @@ informations, etilne partira pas immédiatement pour Bassankusu. En attendant, l
 prie de lui rapporter tous les cas de cruauté, d'oppression, etc., dont vous avez connaissance.
 Quant à la déclaration publiée dans le Times, et se rap
 portant aux « missionnaires commercants je dois avouer
-ne rien avoir de semblable dans un journal anglais.
+ne rien avoir vu de semblable dans un journal anglais.
 D'après certains journaux belges, c'est M. Malfeyt, le Haut
 Commissaire, qui est censé avoir découvert que les missionnaires « font le commerce ». Naturellement cecin'estqu'une
 rumeur ridicule; selon les lois de l'État, « le commerce est
@@ -4216,8 +4374,11 @@ Quant au système des gardes-forestiers et au docteur
 Dorman, (1) j'avoue que certaines déclarations faites par ce
 monsieur étaient quelque peu étonnantes.
 Veuillez agréer, cher monsieur, l'assurance de mes meil-?
+leurs sentiments.
+III
 Congo Balolo Mission, Baringa, le 17 janvier 1905
 A Son Excellence le Vice-Gouverneur-Général
+Monsieur,
 J'ai l'honneur de répondre au désir de Votre Excellence,
 qui n'est parvenu par l'intermédiaire du Consul délégué de
 Sa Majesté britannique, nous priant d'informer les autorités des irrégularités (2) dont elles devraient avoir connaissance. Nous l'avons fait pendant les quelques derniers mois,
@@ -4252,7 +4413,7 @@ de notre employé sortit de la forêt. C'est alors, Excellence,
 qu'eut lieu un spectacle qui nous remplit d'émotion; l'employé, un homme mür, se mit à sangloter; nous nous attendions naturellement à le voir heureux de retrouver sa mère.
 Je lui demandai pourquoi il pleurait. « Oh, Bondélé, (1)
 comment puis-je être heureux? Mes parents ont tous été
-massacrés pour le caoutchouc; mes amis n'ont plusnimaisons ni nourriture; ma sœur a le pied gauche etla
+massacrés pour le caoutchouc; mes amis n'ont plusnimaisons ni nourriture; ma sœur a eu le pied gauche etla
 main droite coupés. » Ceci était amplement prouvé; ilnese
 ! trouvait pas une seule maison pour nous donner refuge, et
 . même en offrant un prix fabuleux, il me fut impossible d'obtenir une poignée de manioc pour mes hommes; les gens
@@ -4294,12 +4455,13 @@ trouve toujours là, enceinte.
 
 Comme dans les autres villes, je trouvai que l'amusement
 des sentinelles était l'inceste publie forcé, les noms donnés
+étant de :
 
 Lokugi avec sa sœur Lokomo,:
 Lokilo avec sa fille Efire.
 
 Après avoir passé quelque temps avec les gens, écouté
-leur histoire navrante et de mes propres yeux bien des
+leur histoire navrante et de mes propres yeux vu bien des
 preuves, je me mis en route, mais avant mon départ un
 jeune chef s'avança et me dit: « Dis-leur (aux agents de la
 Société) que nous ne pouvons et par conséquent ne voulons pas trouver le caoutchouc; nous voulons bien utiliser
@@ -4341,11 +4503,13 @@ Ekom-boto (homme)..... Imenema
 Bofaka (enfant).......... Belio
 Bokilo (homme)......... Efongi
 Bofumbo (femme)........ Efulama
+(chef)........:
 Boonga (homme)......... Sentinelle inconnue à
 (1) Il est étonnant d'avoir à écrire une pareille phrase au com- À
 mencement du vingtième siècle.
 
 Nom le meurtre pare
+(chef)..............
 Iyambi (homme)......... Bofolodza 28 NEA
 Neïkela (homme)........ Efulama He)
 Eluga (mère et deux en- PAL
@@ -4388,7 +4552,7 @@ Isekasumbu (enfant)..... Inconnue.
 
 : 1 Ces noms me furent donnés sans hésitation et avec toute;
 
-À apparence de vérité par les indigènes. D'après mon expérience, il me semble que ce village n'a pas autant de tués
+À apparence de vérité par les indigènes. D'après mon expérience, il me semble que ce village n'a pas eu autant de tués
 que d'autres dans la région.:
 
 Je désire faire valoir à Votre Excellence l'importance,
@@ -4400,6 +4564,7 @@ un voyage de six mois, les indigènes refusent de donner les
 informations nécessaires, de crainte qu'un pareil voyage ne
 leur soit imposé. Il y a déjà une tendance à considérer cela
 comme étant une punition pour avoir témoigné contre
+leurs oppresseurs.
 
 Nous profitons de cette occasion pour assurer à Votre
 Excellence que notre seul désir est le bien-être de ces gens,
@@ -4418,6 +4583,8 @@ milles afin de déposer à Boma. Voir note précédente.
 
 Règlements établis par la Commission, visite de;
 0) M. Malfeyt, Haut Commissaire Royal, et ce qui en
+résulta.
+LUXE LES RÈGLEMENTS ET LA VISITE À
 Le 16 mars 1905, M. Malfeyt, Haut Commissaire Royal,
 ne arriva à Baringa. Le Gouvernement britannique avait reçu
 l'assurance, l'année dernière, que la visite de ce haut fonc-
@@ -4426,7 +4593,9 @@ pire nécessaires. Avant l'arrivée de M. Malfeyt, les Commissaires enquêteurs,
 À MM. Harris, Stannard et d'autres missionnaires dans la À
 Concession, établirent l'interprétation suivante de la « loi »
 ; Avant de fixer un impôt, il sera fait un recensement du
-Je Aucun indigène ne devra travailler plus de 40 heures par »
+peuple.
+Je Aucun indigène ne devra travailler plus de 40 heures par
+mois. »
 nue Les indigènes auront le choix de certaines commodités
 comme paiement de leurs impôts. Le fait qu'une soi-disant
 ; « Compagnie commerciale » ait le pouvoir de percevoir des
@@ -4441,21 +4610,27 @@ Contraire aussi au jugement prononcé par la Cour d'Appel de
 Boma dans l'affaire Caudron.
 
 la manière dont ces lois et règlements sont exécutés en
+pratique.
 Tels étaient donc les règlements établis par la Commis-
+sion d'enquête.
 Il fut entendu que la visite de M. Malfeyt aurait l'effet de ne
 conformer ces « impôts en particulier celui de la loi de
 heures, selon les règlements établis par la Commis-
+sion.
 Maïs M. Malfeyt annonça qu'il « n'avaït aucun pouvoir es
 d'agir, et n'était venu que pour voir et écouter dar
 Le « rajustement des impôts » fut donc laissé aux mains
+des représentants de
 Comment cela fut fait, et se fait actuellement, et jusqu'à )
 quel point étaient justifiés les avis envoyés par M. Harris je.
 au Président de la Commission d'enquête après son départ
 de Baringa, les informations suivantes nous donneront une
+idée.
 
 Extrait d'une lettre de M. Stannard à M. Morel, à la date
 du 4 avril, décrivant une entrevue avec M. Delvaux, Direc-
-« IL parla avec mépris de la Commission d'enquête, et se Mes
+teur en Afrique de l'A. «
+IL parla avec mépris de la Commission d'enquête, et se Mes
 montra fort contrarié de ce que nous avions dit à la Commission. Il déclara que l'A. B. I.R. avait l'autorité et le pou- À
 voir d'envoyer des sentinelles armées, de forcer le peuple à
 fournir du caoutchouc et de mettre en prison les récalci- -
@@ -4486,6 +4661,7 @@ impôts selon leurs moyens. Tout cela fut dit en présence:
 non, ne le contredit certainement pas, et ne fit aucune protestation. Des avis semblables ont été reçus de la part de
 M. Harris. Leur compte rendu de la manière dont M. Delvaux répudia la Commission est appuyé par les événements
 qui suivirent.
+ET DES MASSACRES
 A. — Lettre de M. Harris au Commissaire de district,
 La situation actuelle dans ce district me force à vous soumettre ce qui suit: Pendant la visite de la Commission
 d'enquête les affaires de cette localité furent examinées si
@@ -4495,6 +4671,7 @@ la visite de M. Delvaux, accompagné du Haut Commissaire
 Royal, une tranquillité relative, ou tout au moins expectative, a régné. Nous regrettons fort de dire que Y'A.
 est en train d'en revenir à ses anciens procédés. Bien qu'à
 notre avis l'agent soit en partie responsable, nous considérons que la responsabilité première appartient au Directeur de l'A. B. I. R., à cause des déclarations qu'il a faites
+ici.
 Il y a nombre de choses illégales (en jugeant d'après le
 Code civil et le Bulletin officiel), mais nous n'attirons votre
 attention que sur les principales. Vous savez, sans doute,
@@ -4517,10 +4694,12 @@ Le résultat de cette razzia fut que Luali, un chef, et Ilua,
 un jeune homme, furent tués par des balles d'Albinis et
 que les prisonniers suivants furent menés, attachés par le
 cou, à l'agent européen à Bamo, le nouveau quartier-général
+del A:
 L'homme Lingendi et les femmes et filles suivantes:
 Lifumbwa et son enfant, Besenda et son enfant, Etongo,
 Besuka, Bongele, Iwawa, Ekila, Ifasu; les femmes furent
 mises en liberté après avoir travaillé six ou sept jours dans
+la prison.
 
 des le Congo léopoldin
 Le Capita Elisi dit aux indigènes: « Nous vous tuons
@@ -4534,8 +4713,11 @@ d'enquête, le devoir des « gardes-forestiers » était de pro-
 AS, téger les vignes, et non de forcer les indigènes à aller dans
 ! la forêt à la recherche du caoutchoue,
 2.— Qu'il était illégal d'envoyer des sentinelles arméesde
+fusils Albinis.
 3. — Qu'il était illégal d'emprisonner les femmes et les
-1 sans dire que nous savions par le « Code Civil » et”
+1
+enfants.
+sans dire que nous savions par le « Code Civil » et”
 les « Bulletins Officiels » que ces choses étaient illégales
 1 avant la visite de la Commission d'enquête, mais elles se
 commettaient si souyent que nous eommencions à eroire
@@ -4555,7 +4737,10 @@ dans ce district. Elles sont:
 2, — La loi de quarante heures.
 : 3, — La loi de la taxe alternative au choix des indi-
 
-M. Delvaux nia avec emphase que la loi de la taxe alter- AAC
+M.
+gènes.
+
+Delvaux nia avec emphase que la loi de la taxe alter- AAC
 native s'appliquât aux indigènes; elle signifiait que l'A.
 I. R. pouvait prendre par force ce qu'elle-même voulait. La int
 seule interprétation de la loi de quarante heures était 4 kilos SIMS
@@ -4618,12 +4803,13 @@ Le 10 avril je vous ai écrit que les femmes et les enfants
 pris à Esanga et jetés dans la prison de l'A. B. I. R. à Bamo!
 par M. Weyn, afin d'obtenir la récolte du caoutchouc,
 avaient été mis en liberté; il paraît que c'est une erreur et;
-qu'aucune relaxation n'a lieu. Les 18 et 19 avril j'ai fait
+qu'aucune relaxation n'a eu lieu. Les 18 et 19 avril j'ai fait
 
 une visite d'évangélisation à Nsongo, mais avec peu de
 succès car les villages étaient dénués de femmes et d'enfants
 et les quelques hommes qui restaient étaient en train de
 construire une palissade pour défendre leur village pour la
+raison suivante :
 
 Dans ma lettre du 10 avril je vous ai dit qu'on avait
 donné huit fusils se chargeant par la bouche aux fils de
@@ -4645,9 +4831,10 @@ Ngundo traitassent son fils comme ils le voudraient, à la
 condition qu'on lui rendît le fusil, car il craignait un
 « grand palabre » de la part de l'A. B. I. R. Ceci fut fait et
 Mpombo rendit le fusil; le sort de son fils Elanga est
+inconnu.
 
 Au bout de 14 jours, c'est-à-dire il y a 4 jours, Mpombo
-envoya tout le caoutchouc qu'il avait se procurer de force
+envoya tout le caoutchouc qu'il avait pu se procurer de force
 à l'agent de Bamo, accompagné de six gardes armés d'Albinis.
 Il y avait en outre une autre bande d'hommes, de femmes
 et d'enfants, qui allèrent au bord du fleuve échanger des
@@ -4687,11 +4874,13 @@ encore combien, parce que le plus grand nombre se cache
 encore dans la brousse; mais il est certain que les personnes suivantes sont actuellement en prison à Bamo,
 outre les captifs pris au marché indigène:
 Hommes: Nsala, Lofiko, Elisi, Esengi, Bompendu,:
+mana ;
 Femmes et filles: Inungo, Longundo, Bokeni, Bompenju,
-J'ai trouvé un enfant dont la mère Lolula avait été;
+J'ai trouvé là un enfant dont la mère Lolula avait été;
 mise en prison. Nous tâchons de lui sauver la vie jusqu'à
 ce que sa mère puisse venir le nourrir à sa sortie de
-: On saisit toutes les volailles, — trente ou quarante, ainsi
+prison. :
+On saisit toutes les volailles, — trente ou quarante, ainsi
 que quatre chiens, pour nourrir la suite de Bompasu, et on
 démolit complètement la maison du chef pour en faire du bois à
 à brûler. Tous les « objets de valeur » furent saisis, y com-
@@ -4703,11 +4892,12 @@ Afin de montrer qu'on surveille peu les munitions, je vous
 ferai remarquer qu'en entrant dans le village les sentinelles
 firent feu dans toutes les directions, afin d'effrayer les habitants. On ramassa une cartouche neuve dans la maison où
 je dormis (je lai donnée à un officier de police). J'ai aussi y
-un chien qui avait reçu deux balles d'Albini.
+vu un chien qui avait reçu deux balles d'Albini.
 
-J'ai la femme Loko qui, étant boiteuse, refusa de marcher à la prison de Bamo. Boni lui fit des entailles au bras!
+J'ai vu la femme Loko qui, étant boiteuse, refusa de marcher à la prison de Bamo. Boni lui fit des entailles au bras!
 et à la cuisse comme punition, puis la relàâcha; ces entailles
 ont trois ou quatre pouces de long, celle du bras est très 4 LEA
+profonde.
 
 Je vous ai écrit tout ce que l'on sait actuellement. On;
 craint qu'il n'y ait d'autres indigènes dans la brousse, morts
@@ -4715,6 +4905,7 @@ ou mourants, et beaucoup d'autres femmes et enfants en
 prison à Bamo. Il est plus que probable qu'on envoie de (
 pareilles expéditions dans d'autres districts, mais il est ne
 impossible d'avoir des détails véridiques en dehors de notre
+section.
 
 Avant de quitter Nsongo, le 19 courant, un jeune homme
 arriva de Bamo, disant aux gens du village que leurs
@@ -4729,7 +4920,7 @@ armés sous les ordres de Bompasu, mais je n'ai pas encore ET
 de détails. Nous croyons à bon droit que le chef de factorerie actuel a demandé d'être transféré dans un district où ses
 actes ne seraient connus que des indigènes. D'ordinaire,
 
-(r) Des massacres semblables ont lieu au mois de mai. de
+(r) Des massacres semblables ont eu lieu au mois de mai. de
 
 le Congo léopoldien
 c'est dans de tels endroits qu'on envoie de tels hommes;
@@ -4743,7 +4934,7 @@ toujours se présenter en grand nombre afin de ramer
 30 ou 40 rameurs conduisirent un agent d'ici à Bamo, et
 comme ils n'arrivèrent pas avant le coucher du soleil, ils
 furent fouettés et enfermés dans la prison de l'A. B.I.R.
-Depuis lors, ils ont transporter de la terre à des milles
+Depuis lors, ils ont dû transporter de la terre à des milles
 de là, par bandes, afin de bâtir une maison au blanc. Est-il
 donc étonnant que les chefs cherchent en vain à persuader
 aux hommes de ramer?
@@ -4753,6 +4944,8 @@ ne pouvait persuader à ses hommes de ramer dans ces conditions. Il y a près de
 ce temps, ses affaires se font comme elles peuvent. Tous les
 faits qui précèdent ont été communiqués à M. le lieutenant
 Veuillez agréer, Monsieur, l'assurance de mes meilleurs
+sentiments.
+Harris À
 P.-S.— Je puis ajouter que la cartouche ramassée à Nsongo
 contenait une balle molle fendue, probablement pour blesser grièvement.
 A Monsieur le Commissaire de District à
@@ -4777,6 +4970,7 @@ encore en prison, malgré les protestations de M. le lieutenant Otterly, officie
 On continue à nier que l'A.B.I.R. a coutume de prendre
 des otages contre caoutchouc. Les témoignages devant la
 Commission d''Enquête rendent désormais superflues ces
+dénégations.
 
 Ce qui est peut-être plus important, ce sont les faits
 incontestables que ce système est: 1° Connu et approuvé
@@ -4786,6 +4980,7 @@ approuvé par l'administration d'Europe de cette Société.
 poste de l'A.B.LR. un cahier de « Contrainte par corps ».
 5° Que les dirigeants de l'A.B.I.R. en Afrique demandent aux
 agents la fourniture mensuelle d'un « état » de contrainte en
+double expédition.
 
 Ci-dessous la copie textuelle d'un de ces « états ».
 
@@ -4796,6 +4991,7 @@ du Commissaire général M. de Bauw, qui les tenait du Gouverneur général auto
 
 Si l'on se réfère au témoignage des missionnaires devant a
 la Commission, on verra l'effet de ces pratiques sur les indi- A
+gènes.
 Ces pratiques continuent, même dans le voisinage des sta-?;
 tions missionnaires, — et l'on peut juger jusqu'à quel point Dre.
 dans les endroits éloignés, à l'abri des regards curieux,
@@ -4804,8 +5000,10 @@ sous les ordres du représentant de la Société à Boma. De À
 plus, il paraît que, quoique des agents inférieurs soient fréquemment poursuivis et condamnés à des punitions légères lorsque les circonstances de cas déterminés sont
 mises entre les mains des autorités judiciaires, les cireulaires du Gouverneur général et du Commissaire général
 . n'ont pas été annulées.
+LOIS ET FAITS ;
 Sous ce rapport, M. Harris, dans une lettre à M. Morel
-« Un des traits les plus étranges de l'administration du
+mars 1905), dit : «
+Un des traits les plus étranges de l'administration du
 Congo consiste dans les relations qui existent entre les offciers judiciaires et le Pouvoir Exécutif. Par exemple, un
 officier judiciaire déclare que telle action est absolument
 illégale, mais cela ne fait aucune différence en pratique.
@@ -4848,7 +5046,7 @@ Consul ou voyageur étranger, la curiosité embarrassante
 à de quelque missionnaire. Il est également de toute évidence,
 pour ceux qui ont étudié dans toutes leurs phases le mélange
 de tyrannie, de coercition impitoyable, d'hypocrisie prévoyante qui caractérisent le régime de l'État du hauten
-,
+Jugement Caudron. ,
 
 bas, que ces circulaires constituent un effort assez habile
 pour sauvegarder la réputation des dirigeants. Le jour des
@@ -4856,7 +5054,7 @@ révélations, on invoquerait ces documents afin de mettre
 à couvert les véritables responsabilités.
 
 « Vous voyez, dirait-on, nous faisons notre possible pour
-éviter les abus: S'il s'en produit, cela s'explique par la brutalité d'agents individuels. » ces malheureux agents subalternes, victimes eux aussi d'un système sans pitié pour les
+éviter les abus: S'il s'en produit, cela s'explique par la brutalité d'agents individuels. Or » ces malheureux agents subalternes, victimes eux aussi d'un système sans pitié pour les
 noirs ou pour les blancs de rang inférieur, on les aiguille
 dans un sens tout contraire. D'une part, tracasseries interminables, gros mots, blâmes, si le caoutchouc ne vient pas
 en quantités suflisantes; d'autre part, pourcentages proportionnels au rendement, paroles flatteuses, et, glissés à
@@ -4893,7 +5091,10 @@ d'au moins 30.000 récolteurs; que l'on peut évaluer à 3.000
 au moins les travailleurs, pagayeurs, porteurs, etc., etc,
 employés (avec un salaire quasi-fictif) par la Société par an,
 on arrive au résultat que voici: "4
+Nombre d'indigènes
 soumis à la contrainte
+par l'A.
+tapes.
 Soit 43.500 indigènes hommes et femmes! — assujettis à
 un esclavage féroce.
 millions environ. Dans les cinq années 1898-1903 les bénéfices nets de la Société se sont élevés à 15.078.505 francs!
@@ -4920,8 +5121,9 @@ exister dans tous les postes de la Société. a
 Je les engage à se eonformer serupuleusement à ees pres- Ris,
 criptions, car j'ai reçu avis de l'autorité que toute contrainte
 par corps faite et non inscrite sur les états et registre
-sera rigoureusement poursuivie dans la personne des cou-
+sera rigoureusement poursuivie dans la personne des coupables.
 Je rappelle que les otages doivent être convenablement
+traités.
 Pour le Directeur en Afrique,
 Contrainte par corps
 Je constate que, malgré toutes mes recommandations,
@@ -4931,6 +5133,7 @@ Je vous confirme les circulaires numéros 93 et 98 et vous
 prévient que tout agent qui à l'avenir ne tiendra pas çconvenablement ses pièces sera révoqué.
 A chacune de mes visites, les Agents auront à me présentier un cahier de la contrainte par corps. NE
 o Pour les faits, voyez témoignage de la Commission d'ente.
+Actuellement Directeur!
 
 le Congo léopoldien
 Contrainte par corps à
@@ -4944,6 +5147,7 @@ concernant la comptabilité
 La Direction en Afrique prescrit par la circulaire numéro
 46 en date du 27 octobre 1902: qu'à dater du 1* janvier 1903, À
 les factoreries et postes supprimeraient à la comptabilité les
+trois rubriques :
 1) Achat de vivres pour blancs. À
 2) Entretien et nourriture des otages.
 3) Achat d'huile de palme. É À
@@ -4960,9 +5164,11 @@ intitulée « Manquants de caoutchouc »
 Le caoutchouc manquant sera porté au compte personnel à
 de l'agent responsable, au prix d'achat en Afrique augmenté du bénéfice net réalisable sur les marchés d'Europe.;
 bassankusu, le 26 janvier 1902
+A messieurs les Agents de l'A.
 Nous sommes très heureux de vous annoncer l'acquittement pur et simple par la Cour d'Appel de Boma, de notre
 agent M. Lejeune, qui avait été condamné à 6 mois de prison
 et à 1.000 francs d'amende par jugement du tribunal territorial de Coquilhatville en date du 14 novembre 1901. (1)
+Les Directeurs en Afrique,
 (1) Extrait d'une lettre personnelle expliquant cette circulaire:
 Ce M. Lejeune était inculpé d'avoir fait couper des mains et d'avoir
 fait la guerre aux indigènes sans autorisation, alors qu'il était
@@ -4995,7 +5201,7 @@ d'exercer la plus grande surveillance à ce sujet et de mettre
 pris chez eux. Dès qu'un chef de factorerie ou chef de poste
 a constaté d'une façon certaine que des indigènes de son
 secteur sont passés dans un autre, il doitles réclamer àson
-confrère qui a pour devoir de les lui renvoyer immédiate-
+confrère qui a pour devoir de les lui renvoyer immédiatement.
 Bassankusu, le 25 mai 190%
 ; Le rapport sur la contrainte par corps adressé au chef à
 de poste de Bassankusu (2) doit me parvenir ouvert. Je ne
@@ -5017,6 +5223,7 @@ d'une situation critique, mais nous avons le ferme espoir À
 que tous, nous aurons l'occasion de vite l'oublier; mais il
 faut que chacun y mette du sien. La Société a du reste toujours, dans la limite de ses moyens, reconnaître le mérite a
 à chacun, surtout si la bonne volonté n'a pas manqué.
+LAVER
 16° J'espère, messieurs, que vous vous conformerez tous
 aux instructions que je vous donne et que bientôt, grâce à
 votre travail, nous aurons ramené l'A. B.I. à la situation
@@ -5026,6 +5233,7 @@ rez-de-chaussée, Paris, cinquième arrondissement.
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
@@ -5037,6 +5245,8 @@ valable pour la série en cours, et pour toute cette série.
 
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
+
+Paris, départements, Alsace-Lorraine,
 
 HU. 52. Autres pays de l'Union postale universelle....... vingt-cinq francs
 
@@ -5052,6 +5262,7 @@ dans l'ordre de l'arrivée, les numéros les plus bas venant
 naturellement aux premières inscriptions: c'est ce numéro d'inscription qui deviendra automatiquement le
 numéro du tirage réservé à chacun des souscripteurs;
 l'édition sur whatman sera strictement limitée au
+nombre d'exemplaires souscrit à chaque instant.
 
 à Pour tout changement d'adresse envoyer soixante
 … centimes, quatre timbres de quinze centimes.

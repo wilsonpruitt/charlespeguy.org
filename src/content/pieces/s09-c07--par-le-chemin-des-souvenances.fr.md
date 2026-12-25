@@ -5,7 +5,7 @@ lang: fr
 title: Par le chemin des souvenances
 author: rene-salome
 isAvertissement: false
-wordCount: 10745
+wordCount: 5045
 ---
 Qu'il avait mis pour-le ménager, sans doute,;
 Etpour avoir le front plus léger sur la route. ere à
@@ -23,7 +23,7 @@ Il marchait vaillamment de Paris à Épône
 . Pour fleurir de jasmins l'enfant chère à son cœur;:
 Du temps jadis où il était restaurateur A NOR
 Sur la place Saint-Georges ourlée de vieux hôtels NUE Le
-Et préparait les escargots sacramentels Se
+Et préparait les escargots sacramentels Se eu
 Avec l'art minutieux et lent des cuisinières, Dao
 ù Et connaissait la vie privée de Monsieur Thiers;
 Du temps jadis où l'on circulait dans des rues SARA
@@ -112,7 +112,7 @@ Plus de joie; la volière a perdu les oiseaux.
 Qu'un oncle voyageur vous rapporta des Iles,
 
 par le chemin
-L'oncle qui avait nager des crocodiles
+L'oncle qui avait vu nager des crocodiles
 Et qui portait des anneaux d'or sous les oreilles,
 Et dont la peau tannée par l'air et le soleil
 Semblait un parchemin de la bibliothèque,
@@ -156,6 +156,7 @@ Monique, Agnès et vous, Sylvie, sœurs d'autrefois
 tte Vous n'avez fait songer aux dandys Pur En
 
 JOUS m'avez fait songer aux dandys romantiques 3 MER
+y ques,
 Beaux ténébreux comme on en voit dans les boutiques
 D'estampes, sur les dessins de Tony Johannot, MAN
 Ils s'appelaient Gaspard, lidefonse où Renaud; roue n'a
@@ -186,7 +187,7 @@ on, le ciel est transparent. Tout s'y profile, CAPES RES
 polecilesttr Tout fil
 Ï Tout s'y étale et tout s'y meut d'un air facile. de
 bon coteaux sont tracés d'un crayon ferme et sûr;;
-Qui sait bien où il et qui craint les fissures CE A
+Qui sait bien où il va et qui craint les fissures CE A
 Ou les crochets dont d'autres lieux sont coutumiers; DES
 Leurs beaux flanes sont piqués de bouquets de pommiers
 Dont les ombres bleuies s'arrondissent en dômes
@@ -233,7 +234,7 @@ Et les yeux malicieux et la lèvre finaude
 Des gens d'ici du moins de ceux des temps jadis,
 Car aujourd'hui leurs fils et les fils de leurs fils,
 Sont des messieurs en noir qui font des écritures.
-Pour moi enfant, c'est que se tient la nature,
+Pour moi enfant, c'est là que se tient la nature,
 . Et non pas dans les prés ni aux bois ni aux champs;
 C'est là, sur le vieux banc fendu et trébuchant,
 Que je vois s'épanouir aux parfums de la messe,
@@ -242,6 +243,8 @@ Les fleurs des chapiteaux, leurs pampres et leurs grappes,
 
 Les œillets délicats brodés sur l'or des chapes
 Et les rinceaux qui sont des lauriers et des lierres
+
+à SAT « A a Ce se a
 
 ù Et les rosiers miraculeux sur les verrières RER
 Me montrent le secret des courbes végétales.
@@ -284,7 +287,7 @@ Doucement infléchis, vont de la noble allure
 . D'un grand voilier qui fend la mer, le vent en poupe,
 . Etles petites haies et le lacet des routes
 ._ Et le ruisseau qui chante au sein de la pâture,
-à Tout est dessiné d'un crayon ferme et sùr,
+à Tout est dessiné là d'un crayon ferme et sùr,
 Et l'âme illuminée y trouve, sans analyse,:
 . Les contours effilés de la petite église.
 
@@ -310,6 +313,7 @@ On l'utilisai gens y viennent.
 FER 1; matin; j'étais très petite; ne
 LEE ee. peur de me piquer aux orties FAR
 RUE; rre et des clé
+clématites.
 
 C'était une sœur du couvent d'en haut
 Qui guidait mes pas le long des tombeaux:
@@ -320,13 +324,14 @@ Mais on y mettra, la saison prochaine,
 - Sans doute un concierge et des locataires. »
 Vous parliez ainsi de vos lèvres minces
 Avant de longer les taudis anciens
+De la ruelle où l'on se croit en province;
 
 Ce sont les plus vieux taudis de la butte.
 Nous y entendions tinter des pendules
 
 Et par accident pleurnicher des flûtes.
 
-Et vous me disiez: « Peut-on vivre? »
+Et vous me disiez: « Peut-on vivre? là »
 Un frisson passait dans quelque vieil arbre;
 Votre bras s'était blotti sous mon bras.
 
@@ -336,6 +341,7 @@ Ne m'embrassez plus, je rentre bien vite. » AY: PR:
 me Nous faisions durer longtemps nos adieux. 2: RES
 Sous le réverbère un chien doux et vieux à
 LE Nous examinait de ses tristes yeux. N'ES
+ROSE Ne.
 
 Le vieux Monsieur revient
 per. vieux Monsieur revient du fin fond des années
@@ -345,6 +351,8 @@ Me font fuir au passé toujours viril et vert
 Qui retourne vers nous ses petits yeux narquois.
 Le vieux Monsieur vivait aux champs pour être coi
 
+en pre.
+
 Et grignoter en paix sa pension deretraite. ROC
 revient Ce sont bien sa canne et ses lunettes,
 2, 4 Sa petite barbiche argentée, son manteau gris,
@@ -352,7 +360,7 @@ Son haut chapeau de soie, ses guêtres de coutil TAEES
 : Et, bien qu'il soit rhumatisant, son pas égal "LL
 De vieux soldat pour qui c'est un point capital Per
 Ceci est très ancien, de sorte que je doute
-SE Si vraiment je l'ai passer, causer et vivre, "7
+SE Si vraiment je l'ai vu passer, causer et vivre, "7
 Ou si c'est quelque image échappée d'un vieux livre
 : Illustré avec des personnages d'autrefois.
 Il revient C'est à la maison. Je Le revois.
@@ -366,6 +374,7 @@ Un Annibal ressemblant à lord Palmerston
 É nan an coffret que des lauriers festonnent,
 AR: lui-même est mondain, courtois, complimenteur, eiel
 Ce qui lui a valu d'être vainqueur à Cannes.; ÉÉSE a
+si « RES
 Le visiteur est fort galant. Il offre aux dames PRET à
 Des bonbons et des fruits confits qu'il fut chercher À
 Tout exprès à Paris, au Fidèle Berger; SEX
@@ -429,7 +438,7 @@ lei le temps se laisse avec docilité Fans res
 par le chemin
 Mettre en petits carrés d'émail par les aiguilles;
 C'est un temps de jardin clos de murs et de grilles,
-Et ces temps sont rarement des révoltés.
+Et ces temps là sont rarement des révoltés.
 Le balancier jamais pressé, disque de cuivre,
 Semble trancher dans le présent et l'avenir,
 D'un mouvement facile à comprendre et à suivre
@@ -523,7 +532,7 @@ ki, Elle a de fortes joues et des lèvres charnues,
 par le chemin
 Des yeux bovins, couleur d'élang, jamais émus,
 Et le teint reposé que l'on trouve aux béguines.
-On dirait qu'elle est pour couver des gélines
+On dirait qu'elle est là pour couver des gélines
 Ou des pintades. Sa tâche en sa calme maison à
 Fut de pondre et couver tout le long des saisons;
 Mais le travail d'enfantement lui fut facile, )
@@ -543,11 +552,12 @@ Et l'on dirait un troupeau de poussins qui viennent
 De s'arrêter devant des bœufs à l'abreuvoir,
 S'étouffant presque et levant au ciel, pour mieux voir,
 Leur bec inquisiteur et leurs yeux qui clignotent.
-la plus jeune, au lieu de joindre ses menottes,
+Or la plus jeune, au lieu de joindre ses menottes,
 Tend vers le haut du cadre un rose œillet gantois,
 Pour attirer les yeux du petit Enfant-Roi,
 
 Tout nu, blondin, frisé, joufflu, le nez en l'air,
+De Assis sur un genou de la Vierge sa mère,
 Montrant d'un doigt le ciel à ces humains fragiles AS NDS
 Et désignant, de l'autre doigt, son Évangile TASER
 es Qui gît ouvert, livre blanc, sur l'autre genou. MCE SE
@@ -556,13 +566,14 @@ Sont gens de chair et d'os qui boivent et qui mangent. DE
 due Mais ils ont rencontré des saintes et des anges FRE
 - Etles voici Lout près de Marie et Jésus A
 Sans être intimidés ni surpris ni émus, TEDNEE
-Carils ne voient pas de redoutables juges,
+Carils ne voient pas là de redoutables juges,
 Mais deux bons habitants de la cité de Bruges
 LE Dont, par la porte ouverte à droite, on aperçoit PE,
 Deux tours, un petit pont de pierre et quelques toits a
-Dont les pignons font des escaliers qui s'affrontent.
+Dont les pignons font des escaliers qui s'affrontent. OR
 Et, parmi ces logis pointus, la Vierge blonde,
 Aux humbles yeux presque à fleur de tête, aux traitsfins
+y presque à
 l'artisan brugeois avec amour a peints
 Malgré que le nez soit un peu charnu des ailes, AVES
 a À sa maison de brique où chantent avec elle on
@@ -601,6 +612,7 @@ il suffit d'envoyer un mandat de trois francs cinquante
 PAU à M. André Bourgeois, administrateur des cahiers,
 1 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 Per arrondissement. On recevra en spécimens six Cahiers
+de la deuxième, de la troisième, de la quatrième, de la
 Le cinquième, de la sixième ou de la septième série.
 Pour savoir ce qui a paru dans les cinq premières
 
@@ -609,6 +621,7 @@ Bree cinq francs à M. André Bourgeois, même adresse; on
 recevra en retour le catalogue analytique sommaire,
 Net 1900-1904, de nos cinq premières séries, premier cahier
 , de la sixième série, un très fort cahier de XII+408
+grand jésus, marqué cinq francs.
 Pour s'abonner à la huitième série des cahiers, qui
 ES est la dernière série, envoyer en un mandat à M. André
 Bourgeois, même adresse, le prix de l'abonnement; on
@@ -620,6 +633,7 @@ recevra les cahiers parus, et de quinsaine en quinsaine,
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers Paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
@@ -645,6 +659,9 @@ dans l'ordre de l'arrivée, les numéros les plus bas venant
 naturellement aux premières inscriptions; c'est ce nu_ méro d'inscription qui devient automatiquement le
 . numéro du tirage réservé à chacun des souscripteurs;
 . l'édition sur whatman est strictement limitée au
+nombre d'exemplaires à chaque instant souscrit.
+
+PARTNER ES : à
 
 Pour tout changement d'adresse envoyer soixante
 06 ntimes, six timbres de dix centimes.:

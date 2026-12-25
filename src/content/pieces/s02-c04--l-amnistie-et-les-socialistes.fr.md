@@ -5,7 +5,7 @@ lang: fr
 title: L'amnistie et les socialistes
 author: hubert-lagardelle
 isAvertissement: false
-wordCount: 2280
+wordCount: 2048
 ---
 Le ministère Méline avait dit: Il n'y a pas
 d'Affaire Dreyfus. Le ministère Waldeck-Rousseau
@@ -15,6 +15,7 @@ Dos à dos, le général Mercier et le colonel Picquart,
 Esterhazy et Zola se trouvent ainsi renvoyés: les
 uns et les autres ont été « amnistiés les uns
 d'avoir commis des crimes, les autres de les avoir
+dénoncés.
 
 Pour les socialistes qui ont pris part à l'Affaire
 Dreyfus, l'amnistie est une faillite. Le but par eux
@@ -23,6 +24,7 @@ l'Affaire, à découvrir jusqu'au bout les grands chefs
 militaires compromis, pour retourner ensuite contre
 le militarisme, par des exemples vivants que la
 foule simpliste n'oublie jamais, leurs scandales et
+leurs hontes.
 
 Qu'on s'en souvienne: c'est sur ce point précis
 que les socialistes se sont divisés. Guesde, Vaillant
@@ -34,6 +36,8 @@ moral du socialisme international, se sont portés
 au secours des éléments bourgeois libéraux, pour
 donner à l'Affaire son plein développement et la
 pousser jusqu'à ses conséquences dernières.
+
+Or il n'y a eu que le côté purement individuel de
 
 l'Affaire qui ait reçu sa solution: le côté social en
 vient d'être obscurci à jamais par l'amnistie. Les
@@ -51,6 +55,7 @@ de la masse sera troublée, elle se trouvera désorientée, elle ne comprendra p
 
 même niveau et les accusateurs et les accusés, alors
 que toute la périté et toute la justice lui avaient été
+solennellement promises.
 
 L'histoire a d'étranges ironies. C'est le même
 ministère, produit paradoxal d'une heure de trouble,
@@ -61,6 +66,7 @@ le sens de la justice et de la loi qui réédite
 aujourd'hui l'antique politique de Ponce-Pilate, et
 se lave les mains. Et de cette contradiction inouïe,
 bien peu, parmi les socialistes engagés dans l'Affaire
+Dreyfus, paraissent s''émouvoir.
 
 On a invoqué les « nécessités politiques ». L'immortelle Raison d'État, avec son cortège d'hypocrisies et de mensonges, est réapparue. Il semblait
 que l'Affaire Dreyfus dût la tuer, et c'est elle qui
@@ -94,6 +100,7 @@ Le gouvernement a espéré aussi enlever tout
 aliment de vie au nationalisme, du moins au nationalisme tapageur de la rue et des démonstrations
 populaires, qui ne vit que de démagogie et de confusion. Il a cru en finir avec l'agitation césarienne,
 d'autant plus qu'il laissait rêver sur la terre espagnole, loin du pavé parisien, Déroulède et ses
+compagnons d'exil.
 Toutes ces raisons expliquent l'attitude du ministère si elles ne l'excusent. On comprend bien aussi
 la conduite des radicaux et des modérés de gouvernement qui l'ont suivi, et dont il servait parfaitement les intérêts électoraux. Mais comment nos
 camarades socialistes de la Chambre se sont-ils
@@ -113,6 +120,7 @@ Méline, les socialistes ont senti que la situation
 
 politique était grave et que la réaction allait tout
 tenter pour mettre le ministère en mauvaise
+posture.
 Pris par les préoccupations parlementaires, ils
 ont cédé à la volonté ministérielle. Et c'est ainsi
 que dans la presse comme au Parlement, ceux de
@@ -132,7 +140,7 @@ Quoi qu'il en soit des raisons d'ordre politique
 qui expliquentila défaite des socialistes engagés dans
 V'Affaire Dreyfus, il n'y en a pas moins défaite.
 C'est d'ailleurs naïf de croire que l'Affaire Dreyfus
-finir, parce que M. Waldeck-Rousseau, faisant
+va finir, parce que M. Waldeck-Rousseau, faisant
 violence à une Chambre facile, l'a voulu ainsi: toutes
 les affaires Cuignet et autres qui peuvent surgir n'en
 rouvriront pas moins le débat, qui ne restera définitivement clos que pour les Mercier et semblables
@@ -165,6 +173,7 @@ concours de ceux qui ont suivi Guesde et Vaillant,
 ils ont été impuissants à résister à leurs alliés bourgeois, qui les ont absorbés. De plus, ils se sont
 laissé paralyser par l'obsession ministérielle, et ont
 tout oublié devant la fragilité d'un gouvernement
+peu solide.
 
 L'amnistie a ainsi une double signification: elle
 prouve d'abord que la bourgeoisie libérale en France
@@ -174,7 +183,7 @@ socialisme, en l'état actuel de désorganisation, n'est
 pas une force sociale décisive, qui puisse influencer
 les événements dans son sens propre. Et si les éléments d'extrême-droite ne s'étaient pas trouvés isolés
 des éléments d'extrême-gauche, peut-être que les
-intrigues parlementaires et les exigences momentanées de la politique n'auraient pas raison du
+intrigues parlementaires et les exigences momentanées de la politique n'auraient pas eu raison du
 grand élan donné au début de l'Affaire.
 
 De quelque côté que l'on se tourne, quelque point
@@ -218,6 +227,8 @@ A Jaurès, auteur des Preuves, nous proposerons,
 dans le même cahier, une sérieuse contribution à la
 continuation de ces Preuves.
 
+Le Gérant : CHARLES PÉGUY
+
 Ce cahier a été composé par des ouvriers syndiqués
 L'{PRIMERIE DE SuResNes (G. Ricæarp, administrateur), 9, rue du Pont.—3817
 
@@ -245,6 +256,10 @@ Publié en commun avec le « Théâtre Civique »
 
 N=B°=ÆEnoutre,les Conférences suivantes du Groupe ont paru
 A. MirrerAnD: L'Evolution Socialiste, dans la Revue Socialiste
+
+de juillet 1895.
+
+EmiLe VANDERVELDE : Le Cinquantenaire du Manifeste du Parti
 
 Communiste, dans Revue Socialiste de mars 1898.
 

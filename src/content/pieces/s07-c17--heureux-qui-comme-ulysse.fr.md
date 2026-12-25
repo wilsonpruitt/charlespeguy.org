@@ -5,7 +5,7 @@ lang: fr
 title: Heureux qui comme Ulysse
 author: jean-schlumberger
 isAvertissement: false
-wordCount: 20028
+wordCount: 15019
 ---
 Jeureux qui comme Ulysse...
 
@@ -30,7 +30,8 @@ dat de cinq francs à M. André Bourgeois, administraæ=
 Le teur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée,
 Paris, cinquième arrondissement; on recevra en retour Fu)
 Ne le catalogue analytique sommaire, 1900-1904, de nos
-: Ce catalogue a été justement établi pour donner, LE
+cinq premières séries. :
+Ce catalogue a été justement établi pour donner, LE
 autant qu'il se pouvait, une image en bref, un raccourci,
 une idée, abrégée, mais complète, de nos éditions arté-
 à rieures et de nos cinq premières séries; tout y est classé
@@ -73,6 +74,7 @@ Heureux qui comme Ulysse...
 en vente à la librairie des cahiers
 Le Mur de Verre, roman;
 Poèmes des Temples et des Tombeaux.
+en préparation
 Idylles et Épigrammes romaines.
 
 OURQUOI t'aurais-je fait des confidences? dit
@@ -83,7 +85,7 @@ de traversée, nous nous sommes regardés fumer nos
 pipes. Je me rappelais bien Renaud, un camarade
 de lycée. Mais tu n'es pas seul à porter ce nom.
 
-— Toi, reprit l'autre, j'aurais te reconnaître
+— Toi, reprit l'autre, j'aurais dû te reconnaître
 rien qu'à ta sauvagerie. Je me disais: Ce hâle est
 celui d'un marin. Tu m'intriguais. Hier, par hasard,
 je cause avec un homme du bord. Il connaît bien les:
@@ -98,21 +100,26 @@ Installé sur un banc, Renaud poursuivit:
 prétends avoir un garçon de quinze ans?
 — Dame, je me suis marié jeune!
 
-— En tant d'années, tu n'as faire qu'un seul A
+L'autre reprit : —
+
+En tant d'années, tu n'as su faire qu'un seul A
+enfant ?
 Cyrille enleva sa casquette humide de matinale. LUE
 
 buée; il l'essuyait sans hâte, ce qui fit dire à Renaud
+À — Moi, j'en ai trois!
 Puis, tirant un portrait de son, portefeuille
 — Tiens, si tu veux les voir? À
 Cyrille tenta de ne point paraître indifférent.
-— Montre quel air a ton gamin. (
+L'autre ajouta : à —
+Montre quel air a ton gamin. (
 — Gelui qu'ils ont tous à son âge.;
 — Tu veux te faire prier. Tu as bien quelque
 part une photographie.
 Le marin parut mal à l'aise.
 Dieu sait où je l'aurai fourrée! é À
 Il ajouta pour se justifier:
-, — D'ailleurs les portraits, jamais n'est ressemblant.:
+, — D'ailleurs les portraits, jamais ça n'est ressemblant.:
 Mais l'excuse ne porta point.
 — Faut-il que tu sois mauvais père! dit Renaud.
 
@@ -121,6 +128,8 @@ un ton qu'il eût voulu calme:;
 — Tu te trompes: j'aime les enfants. Dans les À
 ports, j'en laisse rôder sur mon brick, même des:
 : petits. Ils viennent jouer jusque dans ma cabine.
+
+Renaud répondit:
 
 —Je me flatte d'être paternel, mais je n'irais pas
 4 jusqu'à m'amuser avec les enfants des autres. C'est Hi.
@@ -136,17 +145,22 @@ Mais Cyrille coupa court.
 — Laissons tout ça.
 Renaud, mortifié, voulut se taire, pourtant sa
 curiosité l'emporta
+de : — Tes sentiments ne me concernent point, et je ne y
 ù ai pas questionné. C'est toi-même qui parles de ton ne
 … fils dans des termes...
-— Ce n'était qu'une plaisanterie.
+— Quels termes?
+— Mon Dieu, tantôt.
+— Tu m'as traité de mauvais père. —
+Ce n'était qu'une plaisanterie.
 
 — Ne retire donc pas, à mesure, tout ce qu'il peut
 t''échapper d'intelligent? Tu as peur d'avoir touché
 juste. A voue que tu as peur!
-— Mais qu'est-ce qu'a te faire ton garçon? -
+— Mais qu'est-ce qu'a pu te faire ton garçon? -
 — Qu'est-ce que les tiens t'ont fait pour que tu les
 aimes? L'antipathie ou l'amour ont-ils des raisons?
 Mon pauvre ami, naît ou ne naît pas, sans qu'on
+s'en mêle.
 Sentant se trahir son agitation, il s'arma d'inso-:
 lence, examina chaque traït de son compagnon, le
 nez, les oreilles, la pomme d'Adam:
@@ -166,24 +180,30 @@ frappé; mais Cyrille éclata d'un rire ingénu:
 théories, mais Rémy m'appartient, — autant qu'on
 peut répondre de telles choses.
 
-— Dans ce cas, tu l'aimes!
-Mais Cyrille passionnément dépouilla toute ré-
-; montre intelligent ou affectueux... Mais sitôt qu'il
+Aussitôt, Renaud crut devoir prononcer : —
+
+Dans ce cas, tu l'aimes!
+Mais Cyrille passionnément dépouilla toute réserve :
+— Non, je ne l'aime pas, je le tolère.. quand il se ;
+montre intelligent ou affectueux... Mais sitôt qu'il
 est sale, qu'il est faux, qu'il crie.
 — Tu timpatientes, — comme chacun de nous!
 — Non point. Jamais je ne l'ai frappé... Mais
 c'est pis. Il n'est, du coup, plus rien pour moi, plus
+rien…
 Ses lèvres et ses mains tremblaient.. Effrayé
-d'un pareil épanchement, Renaud tenta de l'ar-
-— Je n'exagère pas, cria Cyrille. J'atténue au
+d'un pareil épanchement, Renaud tenta de l'arrêter —
+Je n'exagère pas, cria Cyrille. J'atténue au
 contraire. Je ne parle pas de dégoût, je ne parle
+pas.
 Renaud, s'indigna pour de bon:
 — Ce sont des mots qu'on ne prononce pas!
 — Et que gagne-t-on à les taire?
 L'autre répliqua vivement:
 — Il n'y a que malentendu. Tu ne vois pas ton fils
 assez souvent. Tu dis trois ans d'absence?
-— Et les fois précédentes?
+— Trois ans. —
+Et les fois précédentes?
 
 — Mais de tout le mal! Vous n'avez pas le “4
 
@@ -200,9 +220,11 @@ Il réfléchit, puis dit avec découragement:
 ce que je dis, vous levez les bras. — Au moins là-bas
 41 je suis forcé de me taire... J'écris souvent, autant à
 Rémy qu'à ma femme. Je puis peser les mots mieux
-— Si tu te laissais bonnement aller au premier à
+qu'en parlant. —
+Si tu te laissais bonnement aller au premier à
 mouvement de ton cœur...
-— Mais ces mouvements, je ne les ai pas. C'est
+Cyrille bondit : ; —
+Mais ces mouvements, je ne les ai pas. C'est
 . tout le malheur... Je ne les ai pas!
 Renaud dit
 ï es On se met en tête qu'on n'est point père; mais À
@@ -227,20 +249,25 @@ a je n'avais pas perdu la tête; je ne me roulais pas
 à terre; je me souvenais très lucidement qu'avec A
 deux robustes santés on refait tant qu'on veut des
 à enfants. C'est, pour la femme, neuf mois de travail Du
-Le à recommencer. Rien de plus. ne vaut pas qu'on
+Le à recommencer. Rien de plus. Ça ne vaut pas qu'on
 risque sa vie. “ER
 Il s'arrêta, le souffle court, puis, lentement, parut on
 . revenir à lui, s''apercevoir combien cette scène était
 .… indécente. Il semblait sur le point d'offrir des excuses. #21
 Ê a Renaud, décidément mal à l'aise, ne savait com- ) Te
-- — Je te disais bien l'inutilité des explications,
-— Nous aurons, pour les oublier, le reste de notre ira
+ment sortir d'embarras. - —
+Je te disais bien l'inutilité des explications,
+murmura Cyrille.
+Renaud répliqua : —
+Nous aurons, pour les oublier, le reste de notre ira
 
 ANs le désordre de l'arrivée, Cyrille crut
 éviter de se laisser rejoindre. Maïs, comme
 on contournait déjà le môle, il s'entendit interpeller. Renaud semblait avoir recouvré sa placide
-— L'heureux homme, chez lui ce matin même!
+humeur : —
+L'heureux homme, chez lui ce matin même!
 Mon train ne part qu'après midi et j'arrive à la nuit
+close.
 Le bassin s'élargit. Cyrille, penché, regardait
 la ville émerger des mâtures. Mais dès qu'elle
 fut toute apparue, il se retourna, puis brusquement:
@@ -262,11 +289,14 @@ Quel cancre tu faisais pour le grec et l'arithmétique! Je me rappelle tout, nos
 d'un certain Germain.
 Le marin sourit. Il semblait que ce fût à ce souve- À
 nir. Mais comme il ne répondait point, Renaud
+demanda :
 ï — N'était-ce pas Germain?;
 — Si, dit Cyrille.
 — sont mes premiers souvenirs de toi. Ou si, À
 plus tôt, je te connaissais?
-— J'en douie. Avant cette année-là, j'étais un si
+Cyrille murmura : —
+J'en douie. Avant cette année-là, j'étais un si
+gamin...
 À Il prenait par des ruelles écartées.
 
 4 — Je te mène dans un bouge, dit-il. Nous y mangerons mal, mais en paix.
@@ -283,8 +313,10 @@ blocs de mieetsans cesse tiraitsa montre, — Renaud
 … crut quelques prévenances opportunes, mais n'ob- (
 tint que de maussades réponses. Il fit un dernier et;
 craïntif effort, revint une fois de plus aux souvenirs
-— Et qu'est devenue cette dame qu'on voyait
-— Tante Lucrèce? Elle vit avec ma femme. » — Et tu avais ton père, des oncles?:
+bu d'école : —
+Et qu'est devenue cette dame qu'on voyait
+au parloir ? —
+Tante Lucrèce? Elle vit avec ma femme. » — Et tu avais ton père, des oncles?:
 Cyrille dit sèchement::
 — Mieux vaut ne pas parler d'eux!
 . Renaud comprit qu'il avait dit quelque sottise et
@@ -300,7 +332,9 @@ Il paraissait ne plus tenir en place. à
 
 — Et qu'as-tu donc à regarder l'heure?
 
-— J'en conclus qu'il faut m'en aller. Tu es impatient d'être chez toi, — ou autre part.
+— Ça te gêne ? fit Cyrille. —
+
+J'en conclus qu'il faut m'en aller. Tu es impatient d'être chez toi, — ou autre part.
 
 Il se leva. Une angoisse imprévue attacha Cyrille
 à sa manche.
@@ -328,7 +362,7 @@ de lycéens se bouscula sur le trottoir. Tous descendaient du côté de Cyrille.
 
 l'un après l'autre, les deux mains nouées au dossier
 
-d'une chaise, immobile, sauf l'anxieux et vient
+d'une chaise, immobile, sauf l'anxieux va et vient
 du regard.
 
 Par groupes pressés ou fläneurs, les enfants
@@ -355,6 +389,8 @@ les troncs.
 
 Cyrille s'arrêta, montra un banc:
 
+— Là, si tu veux.
+
 Comme Renaud attendait autre chose:
 
 — Plus loin, si tu préfères.
@@ -363,7 +399,7 @@ Comme Renaud attendait autre chose:
 — Puisque nous y voici, pourquoi te plaindre? À
 Ce sont les seuls beaux arbres de la ville.
 Ses approches éludées, Renaud brusqua
-— Tu n'as donc pas ton garçon?
+— Tu n'as donc pas vu ton garçon?
 La réponse tardait. Cyrille avalait sa salive. Enfin
 d'une voix mate
 — Je ne suis pas sûr.
@@ -373,7 +409,9 @@ Renaud, du pied, dispersa le sable amassé par
 quelques fourmis. Il dit enfin:
 — Rien ne serait plus aisé que de sortir de doute.
 Cyrille eut un mauvais sourire
-— Renirer chez moi? Des choses de cette force, à
+— Parbleu !
+Il continua : —
+Renirer chez moi? Des choses de cette force, à
 je suis encore à même de les trouver tout seul. Et
 pourquoi donc sortir de doute? Laisse-moi, par: à
 miséricorde, me leurrer du peu qu'il m'en reste. fi:
@@ -384,33 +422,38 @@ Je te dis: tout l'enfantvicieux et menteur que j'étais
 alors!... Dommage que tu ne m'aies pas connu! SE
 
 Tu n'aurais pas oublié, certes! Pour un sou je à
-faisais tout le pitre, — et tout ce qu'on pouvait
-misère! Et comme s'il ne suflisait pas d'avoir me:
+faisais tout nu le pitre, — et tout ce qu'on pouvait
+misère! Et comme s'il ne suflisait pas d'avoir dû me:
 Le tirer moi-même hors de ce dégoûtant marmot, voilà
 ist que j'en refais un tout pareil!..
 L'émotion de Cyrille était trop manifeste pour que
-— Voyons, mon pauvre ami; c'est beaucoup de
+Renaud s'en pût complètement défendre : —
+Voyons, mon pauvre ami; c'est beaucoup de
 ï chagrin pour des doigts tachés d'encre.
 Cyrille regardait obstinément le sol.
 — Mon Dieu, dit encore Renaud, si tu fus sale et
-— Facilement, non. Il a fallu que quelqu'un m'en
+paresseux, tu ne l'es plus. Tu t'es facilement tiré de là.
+Cyrille répondit à contre-cœur : —
+Facilement, non. Il a fallu que quelqu'un m'en
 — Eh bien, à ton tour, tu aideras ton fils.
 — Ma parole, tu es naïf pour ton âge! N'as-tu
 jamais ouvert les yeux? Chacun le sait: un père
 n'a qu'à diriger en un sens pour que l'enfant se jette
 de l'autre. — Mon père, n'en parlons pas; j'avais
 horreur de lui. Mais celle qui prit soin de moi et
-qui m'aïmait, tante Lucrèce: elle a me forcer
-d'aller à l'école, jamais de travailler. J'ai besoin
+qui m'aïmait, tante Lucrèce: elle a pu me forcer
+d'aller à l'école, jamais de travailler. J'ai eu besoin
 d'une affection jeune, imprévue, que je pouvais
 croire inventée par moi-même. ne
 — Ton cas, dit vivement Renaud, peut se répéter.
 
 Tel vaurien s'est épris d'une fillette ou d'une
 femme. À
-— Pardon. Tu me racontes tes déboires. Je
-ne m'en informais pas. Rends-toi du moins compré-
-— À quoi bon? Nous allons répéter la scène
+— Tu es stupide!
+Renaud blessé : —
+Pardon. Tu me racontes tes déboires. Je
+ne m'en informais pas. Rends-toi du moins compréhensible. —
+À quoi bon? Nous allons répéter la scène
 d'hieæ soir. Une fois sufiit.
 Ils marchèrent jusqu'au bout du quinconce. Mais
 on entendit l'heure à quelque église. Renaud dut
@@ -422,22 +465,31 @@ voulais-tu venir?
 C'est inutile... je t'assure que c'est inutile.;
 Tu n'as pas assez bien connu celui que je veux dire,
 et ton imagination ne suflirait pas.
-— Sans avoir soupçonné sa valeur.
+— Je l'ai connu ? —
+Sans avoir soupçonné sa valeur.
 Renaud s'arrêta, doutant d'avoir compris. Puis il
+murmura stupéfait :
+— Germain!
 
 Dans cette bouche, un nom si cher exaspéra
 Cyrille. Pour ne point répondre il doublait le
+pas.
 À Mais Renaud de s'écrier:
+À — Je ne l'ai pas connu? Je l'ai vu journellement
 l'année avant sa mort.
 Cyrille du coup se retourna:
-— Nous étions ingénieurs dans la même affaire.
+— Tu l'as vu, toi? Où donc? —
+Nous étions ingénieurs dans la même affaire.
 A vrai dire, ce n'est pas moi dont il était l'intime. Il
 m'eût trouvé trop. ordinaire. Nous avions un ami
+commun, Sylvestre.
 Cyrille avait pris Renaud par le coude:
 - — Tu vas tout me conter. Je te conduis à la
+gare.
 Il tourna vers la rue voisine.
 — Germain faisait cas de Sylvestre. Je sais qu'ils
-; — Souvent, surtout les derniers temps. Sylvestre
+s'écrivaient. ; —
+Souvent, surtout les derniers temps. Sylvestre
 lui survécut peu. J'ai recueilli ses papiers; les lettres
 de Germain s'y trouvent.
 — Tu as ces lettres?
@@ -449,7 +501,7 @@ dans une caisse.
 — Une passion de Sylvestre?
 — Non, de Germain.
 — Je l'aurais! Vous êtes étonnants: toujours,
-partout, imaginer des femmes! Dis ce que tu as
+partout, imaginer des femmes! Dis ce que tu as vu
 toi-même. Comment vivait Germain?!
 Renaud ne pouvait libérer son bras.
 — Il projetait une machine. Est-ce qu'il y travaillait toujours? Qui voyait-il? Tout m'intéresse.
@@ -489,7 +541,7 @@ haussa Cyrille aux barreaux de la clôture. N'eût-il
 aperçu qu'une épaule ou qu'une boucle de cheVEUX
 — Mon petit Rémy, dit la mère, il est temps.
 — J'aime mieux partir plus tard et courir. Quel
-mal fait-il que je coure.
+mal ça fait-il que je coure.
 Il y eut un débat.
 — Je n'aurai pas congé, dès son arrivée! Il sait
 : bien, lui, qu'on ne fait rien le dernier mois. Plus
@@ -503,9 +555,10 @@ soyeux. Avant qu'affolé de se sentir. poursuivi
 l'enfant se retournât, il était pris à bras-le-corps.
 — Embrasse-moi, là! mieux que ça! Ce n'est
 
-donc pas toi que j'ai ce matin?.. Et pourtant...
+donc pas toi que j'ai vu ce matin?.. Et pourtant...
 he. Ah, mon garçon, comme tu as grandi!,
-— Tu n'as pas peur de moi, voyons. J'arrive avec
+Ahuri, Rémy se taisait. —
+Tu n'as pas peur de moi, voyons. J'arrive avec
 huit jours d'avance.;
 Il hésita, puis voyant que l'enfant restait intimidé,
 il lui dit dans l'oreille:
@@ -533,8 +586,10 @@ Il courut la prendre en ses bras. Elle portait les
 yeux sur sa robe, sur les meubles, sur le plancher,
 dans la crainte, on eût dit, que tout n'y fût point en:
 ordre. Et comme il l'embrassait, joyeux, elle fondit a
+en larmes.
 Au même instant une vieille femme descendit
-— Ah, méchant garçon! criat-elle. Il l'a toute
+l'escalier : —
+Ah, méchant garçon! criat-elle. Il l'a toute
 effrayée. Quelle farce tu nous joues! Mon petit, de
 que te voilà bonne mine!
 On l'entraîna. Il dut s'asseoir entre les femmes.:
@@ -550,18 +605,22 @@ Claire se ramassant sur elle-même balbutia:
 changée. J'espérais que tu ne remarquerais pas.
 Cyrille eut son mauvais sourire:
 — Je puis repartir pour une semaine.
-— Ce n'est pas Claire qui estchangée, c'est Rémy.
+Mais se reprenant : —
+Ce n'est pas Claire qui estchangée, c'est Rémy.
 — Chaque jour, dit tanie Eucrèce, nous nous
 étonnons. Claire veut qu'il te ressemble toujours
 
 ni plus; moi, je prétends qu'il tient surtout de Claire.
 Sauf les yeux: moins les tiens que ceux de ton
-— Ces yeux qui rient, ces yeux de chat? L'oncle
+oncle Simon. —
+Ces yeux qui rient, ces yeux de chat? L'oncle
 : avait ceux d'un certain poisson...
-— Quand je vous le disais! Comment n'êtes-vous
+s'empara : —
+Quand je vous le disais! Comment n'êtes-vous
 pas malades d'avoir à regarder ce museau de...
 — Cyrille! dit sévèrement la vieille dame.
-— Je sais ce que je dis. Quand au Cap on connut
+Il riposta : —
+Je sais ce que je dis. Quand au Cap on connut
 mon nom...
 — N'oublie pas que Rémy t'écoute, supplia Claire.
 Et la tante ajouta
@@ -573,7 +632,8 @@ de chez nous, puisque, à vous croire, voilà ses yeux.
 Et ces cheveux-là, sont-ce les siens?
 — Ce sont absolument les tiens à cet âge, dit
 Claire. J'en. ai la mèche que m'a donnée tante
-Lucrèce. — Rémy, chercher dans ma chambre la
+Lucrèce. — Rémy, va chercher dans ma chambre la
+boîte en laque rouge.
 L'enfant partit à contre-cœur.
 
 — En sa présence, dit tante Lucrèce, comment
@@ -581,16 +641,18 @@ peux-tu parler aïnsi? Il ne saït rien. Inutile, n'est-ce
 pas, qu'il ait honte devant les autres? Ici, l'on oublie
 à peu près nos malheurs. Nous nous sommes
 : presque refait une réputation honnête...
-— n'a pas être commode!
+Ça — n'a pas dû être commode!
 — Nous ne pouvions plus vivre, dit Claire. Pendant combien d'années nous osions à peine sortir?..
 Voilà Rémy. — Donne-moi la boîte.
 Elle tira d'une enveloppe une houppe de cheveux
 — Tu vois bien qu'ils sont raides comme des
 ficelles, dit Cyrille. C'est la même couleur, mais
 ceux de Rémy, bien que plats, font des manières de
-— Non, dit l'enfant, c'est qu'ils ne sont pas brossés.
+ruisseaux. —
+Non, dit l'enfant, c'est qu'ils ne sont pas brossés.
 Il se les lissa d'un revers de manche:
 — Les voilà comme les tiens.:
+— Peut-être
 Et, se détournant, le marin marcha les mains dans
 les poches.
 Rémy eut une idée:
@@ -608,8 +670,10 @@ avec quoi c'est fait.
 Puis elle disparut, sous prétexte d'aider Rémy.
 — Mauvaise tête! dit tante Lucrèce. Je suis sûre
 que tu l'as peinée.
-— Je n'en sais rien. Mais pourquoi serait-elle
-— Qu'ai-je dit d'extraordinaire? Qu'il ne faut pas
+— Et comment? —
+Je n'en sais rien. Mais pourquoi serait-elle
+partie ? —
+Qu'ai-je dit d'extraordinaire? Qu'il ne faut pas
 examiner de quoi se compose un enfant? Qu'il m'est
 déplaisant d'en avoir fait un où a collaboré ma famille
 entière? Je sais bien que tout père en est là; mais
@@ -632,14 +696,16 @@ de fer. Sans se retourner elle se laissa rejoindre. À
 — Comment l'aurais-tu fait? dit-elle, — on eût
 croire négligemment, les yeux toujours vers Rémy.
 — Apparemment par mes paroles de tout à
-— Qu'est-ce que tu as donc dit?
-Et imperceptiblement, elle commença de s'aban-
-— J'en étais sûr, fitil: tante Lucrèce a une
+l'heure. —
+Qu'est-ce que tu as donc dit?
+Et imperceptiblement, elle commença de s'abandonner contre Cyrille. —
+J'en étais sûr, fitil: tante Lucrèce a une
+imagination
 Elle se retourna, prudente, puis brusquement lui
 enlaça le cou:
 — Ah, mon Cyrille, Cattendre pendant trois
 années, sans savoir si tu m'aimeras encore à ton
-ù retour! J'avais patienter deux ans, mais trois!
+ù retour! J'avais pu patienter deux ans, mais trois!
 Et en t'apercevant, me remettre à trembler comme
 144 une petite fille! — Et songer que toute ma vie tu me
 feras peur ainsi...
@@ -679,34 +745,44 @@ l'arrivée, une secrète volupté surprenaitses oreilles.
 concluait: La belle affaire, c'est le soleil de là-bas!
 — déjà l'émotion s'était évanouie.
 
-— Que vas-tu faire aujourd'hui?
+demanda : —
+
+Que vas-tu faire aujourd'hui?
 
 — Les camarades sont en classe. Il y auraït bien
 Martin... un mousse qui doit partir à la fin de l'été.
 C'est lui qui m'a montré la chasse aux taupes et la
 pêche à la fourche.;
 
-! car sans plus de questions:
+Cyrille paraissait redouter d'en trop apprendre, !
 
-— Pêchez si vous fait plaisir.
+car sans plus de questions:
+
+— Pêchez si ça vous fait plaisir.
 
 Mais les yeux de Rémy brillèrent d'une si clandestine intelligence, que Cyrille détourna les siens
 et regarda le mur.
 
 — Il y avait un portrait, là, au lieu de cette
+affiche japonaise ? —
 
-— Un jeune homme qui rame, une pipe à la
+Un jeune homme qui rame, une pipe à la
 bouche, dit Rémy. Je me rappelle. Il y a longtemps, …
 
 quand tu m'as envoyé ces images, maman l'a retiré
 
 pour leur faire de la place.
 
-— Au grenier, je crois, derrière l'armoire.
+— Je tenais beaucoup à ce dessin. Où l'a-t-on
+mis ? —
 
-— Sais-tu qui représentait?
+Au grenier, je crois, derrière l'armoire.
 
-— Maman n'a jamais me le dire.
+— Sais-tu qui ça représentait?
+
+— Maman n'a jamais pu me le dire.
+
+Cyrille parut embarrassé.
 
 à — C'est Germain... le seul véritable ami que j'aie
 
@@ -714,18 +790,27 @@ pour leur faire de la place.
 
 À c'était. Je crois qu'il lui faisait peur.
 
-… —Iln'y a pas d'homme auquel je souhaite davan-
+Rémy écoutait gravement, intimidé d'être pris au
+
+sérieux. …
+
+—Iln'y a pas d'homme auquel je souhaite davan-
 
 ; tage que tu ressembles. Aussi j'avais placé ce por-
 
 À trait dans ta chambre. Jamais je ne m'en étais
 
-— C'est toi qui l'avais dessiné?
+séparé.
+
+Rémy demanda : —
+
+C'est toi qui l'avais dessiné?
 
 — Moi, non... mais une jeune femme qui s'était
 éprise de Germain.
 
 Il s'arrêta, n'osant plus. Les yeux de Rémy inter-:
+passionnément.
 
 1 — Plus tard, mon petit, tu sauras cette histoire.
 et bien d'autres. Je ne m'habitue pas encore à te
@@ -737,7 +822,8 @@ Rémy le retint par la manche.
 
 en a qui font de l'embarras parce que leur père La
 est ceci ou cela. Je pourrai leur fermer le bec.;
-— Où donc Rémy pêche--il d'habitude?
+Cyrille en sortant croisa tante Lucrèce. —
+Où donc Rémy pêche--il d'habitude?
 — Au coude de la rivière; mais assuret'en. A
 — Non, fit Cyrille, je veux qu'il aille et vienne à
 sans se douter que je l'observe. Devant un père on.
@@ -745,7 +831,8 @@ sans se douter que je l'observe. Devant un père on.
 se surveille, même s'il se montre camarade. Tout ce
 
 petit est pour moi neuf, m'étonne.
-à — Claire devrait t'entendre, dit-elle. )
+à — Claire devrait t'entendre, dit-elle.
+— Pourquoi ? )
 si — Mon Dieu, elle se tourmente. C'est dans son
 caractère. On la trouve relisant dix fois tes lettres. “4
 1 « Pourquoi écrit-il cette phrase... et celle-là? »
@@ -768,8 +855,10 @@ Ils luttèrent de grimaces. Le mousse s'étrangla.
 
 — Pour sa punition, qu'il roule jusqu'au bas du
 
+talus!
+
 Martin refusait; mais Rémy l'entraîna:
-— Je roule avec toi.
+Là — Je roule avec toi.
 Ils se couchèrent l'un contre l'autre, mêlèrent
 
 leurs bras, leurs jambes, et déboulèrent, en une seule
@@ -784,7 +873,8 @@ s'asseoir. On poursuivit de goûter, le mousse à À
 È attrape-la sans mordre.
 
 je Et dans saignée de son bras, elle fixa une AN
-. La rondeur lisse du fruit n'offrait point de prise.
+cerise. .
+La rondeur lisse du fruit n'offrait point de prise.
 Rémy se fatiguait les lèvres et la langue. Alors il
 empoigna Brigitte. Elle se débattait, maintenue par
 les genoux du garçon. Il y eut lutte, cri, et Rémy se
@@ -792,9 +882,12 @@ les genoux du garçon. Il y eut lutte, cri, et Rémy se
 dressa debout, la bouche noire du jus de la cerise.
 Une motte de terre vint s'écraser à son épaule.
 
-Mais Cyrille, hors de lui, franchit la haïe qui le
+— Ça t'apprendra, sale gosse, à mordre.
 
-— La garce! la garce!
+Mais Cyrille, hors de lui, franchit la haïe qui le
+dissimulait : —
+
+La garce! la garce!
 
 Il comptait apparaître en promeneur détaché, mais
 se trahit rien qu'à rompre la broussaille. IL héla
@@ -817,17 +910,23 @@ enfants trouvés. Ils ont beau dire que ce n'est pas
 vrai, Brigitte ne peut pas obtenir de place.
 
 L'indignation de l'enfant fit fléchir celle de
+Cyrille : —
 
-— Vois Martin tant que tu voudras. Je me moque
+Vois Martin tant que tu voudras. Je me moque
 de ces potins. Pour la sœur, c'est une autre affaire.
 
-— Tu ne peux rien lui reprocher d'autre... Tu as
+Rémy, rougissant davantage : —
+
+Tu ne peux rien lui reprocher d'autre... Tu as
 
 l'air de croire.
 
 ï — Quoi donc?
-— Il ne manquerait plus que cela. Tu oublies ton
-— Je ne l'oublie pas, dit avec dignité l'enfant.
+— Il
+— Des choses.
+ne manquerait plus que cela. Tu oublies ton
+âge. —
+Je ne l'oublie pas, dit avec dignité l'enfant.
 Et il continua sans regarder Cyrille:.
 — Au contraire, je sais bien qu'il ne faut pas
 commencer trop jeune... Alors, tu vois bien... que
@@ -847,6 +946,7 @@ Rémy ne disait rien.
 veux-tu que je réponde?
 — Tu me donneras les torts. Voilà tout!
 — Tu n'as pourtant pas peur que j'imite ses
+manières ?
 
 La rudesse du marin s'énervait:
 — Ta mère le craint certainement.
@@ -877,7 +977,7 @@ en plus. L'affaire est devenue grave. Sans Germain
 Re: complice. Et note-le bien: à peine si nous nous
 connaissions.. C'est un de ces coups de générosité
 2 dont il était, lui seul, capable. Cela t'explique qu'on Le
-… n'ait plus m'arracher de lui.
+… n'ait plus pu m'arracher de lui.
 Rémy semblait gèné par l'émotion de son père
 4 et ne savait que répondre. Cyrille au bout d'un
 temps se fit violence pour ajouter
@@ -904,8 +1004,9 @@ homme qui défend son droit. Par dépit de s'être
 découvert et vainement humilié, Cyrille riposta
 
 — Je m'en moque! Qu'ils te poussent à ceci ou;
+à cela... —
 
-— Alors pourquoi me permettre Martin, si tu
+Alors pourquoi me permettre Martin, si tu
 trouves que Brigitte.
 
 Une brusque chaleur piqua Cyrille à la nuque:
@@ -944,11 +1045,13 @@ jardinier. Je lui racontais presque tout, — bien:
 plus qu'à toi. Nous étions amis.
 
 — Dame! C'est que pour obtenir tant soit peu
+d'obéissance… —
 
-— Il faut renoncer à tout le reste!
+Il faut renoncer à tout le reste!
 Je ne pouvais pourtant pas te laisser
 couper des trous dans tes vêtements ou tremper
 ta langue dans le sucre en poudre!
+— Évidemment. évidemment.
 
 11 changea de place, pétrit une pelote de laine,
 la rejeta:
@@ -961,8 +1064,10 @@ calme. Rémy, de nature, est droit. Et puis, je t'ai
 vu, toi, mon petit, parmi de bien autres chenapans!
 
 . — Mais n'oublie pas que c'est miracle si je me
+suis mis au travail. —
 
-— Il n'a pas été comme toi entouré de terribles
+Il n'a pas été comme toi entouré de terribles
+exemples.
 
 Cyrille se leva, culbutant sa chaise:
 
@@ -985,7 +1090,8 @@ Mais Rémy fut tout autre à table.
 — Il a l'air fatigué, remarqua Claire.
 Tout de suite, il affecta de l'entrain: NS:
 — C'est que nous avons fait du chemin, papa et à
-« Est-ce pour me narguer? » se demanda Cyrille.
+moi. «
+Est-ce pour me narguer? » se demanda Cyrille.
 Mais à un inquiet regard de l'enfant, il reconnut
 que c'était parade, tremblante hardiesse pour ne pas
 ï perdre aux yeux des femmes un allié. — Ce manège
@@ -1028,19 +1134,23 @@ apparut. C'était bien le menton carré, encore imberbe, dont de plus récentes 
 brouillé le souvenir. C'étaient bien les belles lèvres
 avides. D'un nouveau coup de manche il frotta le
 verre, puis en un bond fut à la lucarne.
-encore, le jour n'était que douteux. La targette
+Là encore, le jour n'était que douteux. La targette
 
 rouillée résistait. Il secoua si rudement la croisée de
 
 qu'un carreau fêlé sauta dans le vide.
 Alors, sous la matinale lumière, le détail du dessin sortit. Cyrille absorbaïit des yeux, jusqu'à
 plus voir, un fouillis de traits au crayon. Il s'écar-
+A tait, se rapprochait.….
 Quand il descendit de ce grenier, un seul souvenir ne.
-lui demeurait: l'étrange son qu'avait sa propre
+lui demeurait: l'étrange son qu'avait eu sa propre
 parole, quand pènché sur la rampe, il tentait à
+d'appeler Rémy.
 
 découvrit l'enfant couché sur le perron, la tête À
 entre les poings.
+— Que lis-tu?
+— Gulliver.
 Il s'assit sur une marche, l'haleine courte.
 — C'est donc bien passionnant. que tu ne puisses À
 plus... lever la tête 2... À
@@ -1054,13 +1164,17 @@ Il ferma le livre et s'assit
 — Mais tu nas rien; seulement, mon petit. À
 Mets-toi en plein soleil... 1...: À
 
+— Tu n'as pas fini de te moquer ?
+
 Le mouvement de Cyrille tomba court. Ses mains à
 restèrent à plat sur la pierre. Il murmura, dans une
-— Répète cette phrase que tu viens de dire?
+appréhension extraordinaire : —
+Répète cette phrase que tu viens de dire?
 Je ne voulais pas te fâcher.
-— Tues sot. C'est pour l'accent. Redis seule-
+— Tues sot. C'est pour l'accent. Redis seulement : « Tu n'as pas... »
 L'enfant répéta. Cyrille l'écoutait, le regardait.
 Rémy finit par dire
+— Est-ce que tu as peur, à cause de ce que tu
 m'as promis? Je crois que décidément c'est le fusil,
 mais.
 L'enfant n'y comprenait plus rien:
@@ -1069,7 +1183,7 @@ nuit... au moins jusqu'à quatre heures.
 Cyrille lui saisit à deux mains la figure:
 — Voilà pourquoi tes yeux sont battus. C'est stupide!
 — Je n'en mourrai pas.
-— C'est stupide quand même. ne valait pas la
+— C'est stupide quand même. Ça ne valait pas la
 peine. Je n'ai qu'à te les donner... tous les deux!.…
 Rémy d'ébahissement n'avait pas dit merci, que (
 déjà Cyrille était remonté.
@@ -1091,6 +1205,7 @@ chambre, ferma sur le dessin les pages d'un dictionnaire. De la fenêtre, il sif
 — Pas non plus.
 Il se jeta dans l'escalier: À
 — Qu'on ne m'attende pas; je reviendrai peut-être
+tard.
 Il rentra vers deux heures.
 — Mon Dieu, dit tante Lucrèce, où donc t'es-tu
 crotté de la sorte?
@@ -1119,8 +1234,8 @@ n'allait pas... J'avais des blancs. A la fin j'ai
 cru retrouver... Mais je n'étais pas sûr. Et je
 recommençais, je vérifiais….
 — C'était donc important? +4
-— Tu sais comme sont les souvenirs... vous
-obsède… vous tracasse.. Puis, quand peu à peu
+— Tu sais comme sont les souvenirs... ça vous
+obsède… ça vous tracasse.. Puis, quand peu à peu
 revient, quand les indices se complètent. alors,
 je ne sais pas. on éclate... — Je me suis mis à
 courir. je pataugeais. Ah, tante Lucrèce, je ne
@@ -1134,15 +1249,19 @@ oui, tu pleures!... Tu as du chagrin!
 — Je te jure que ce n'est pas du chagrin... Saït-on
 pourquoi vous prend tout à coup?.. Et d'abord À
 c'est fini... Puisque je te dis que c'étaient des vieux À
-— De mon mariage, des deux premières
+souvenirs.
+— Mais lesquels ? —
+De mon mariage, des deux premières
 années... Est-ce que c'est triste? Là, tu vois bien...
 Ce n'est pas après quinze années qu'on se repent.
 — Pour sûr, je ne vois pas de quoi tu te plain-
-— N'est-ce pas? Tu connais Claire presque mieux
+drais. —
+N'est-ce pas? Tu connais Claire presque mieux
 que moi. Tu sais que son rôle n'était pas facile...
 Elle l'a vaillamment tenu?.. N'est-ce pas?..
 — Avec beaucoup de tact. On la croït de peu de;
 ressource, mais dès qu'il est besoin, elle devient
+énergique, ingénieuse.
 Cyrille à deux mains lui tenait le bras: À
 — N'est-ce pas, je n'ai pas à me plaindre d'elle?
 Chacune a ses défauts. Dis qu'à tout prendre c'était!
@@ -1150,14 +1269,18 @@ de la chance que de tomber sur celle-là... et sur le
 petit qu'elle m'a donné!
 — Mais, mon garçon, tu le sais mieux que moi.
 
-— Ce n'est pourtant pas ce qui t'a mis à l'en
+— Ce n'est pourtant pas là ce qui t'a mis à l'en
 ; — Mais, sil... d'y repenser, de m'en rendre
 compte... Tu crois que seules les choses tristes. 4 a
 
-— Tu es sûre?... Ce n'est pas possible... Tu n'as
-jamais pleuré pour... autre chose?!
+Font pleurer? dame...
+Cyrille parut déconcerté : —
 
-— Une fois... lors de l'abordage du Goëland,
+Tu es sûre?... Ce n'est pas possible... Tu n'as
+jamais pleuré pour... autre chose?!
+Elle réfléchit: —
+
+Une fois... lors de l'abordage du Goëland,
 quand je tai parti sur un autre paquebot.
 
 — Tu as pleuré? Et c'était... dis, c'était?
@@ -1188,16 +1311,19 @@ Elle se débattait, confuse.
 Et timide, sans oser d'autre geste, il la retenait
 par les poignets.
 — Tiens, vous êtes rentrés tous les deux, dit
+Rémy.
 Il montrait un éclat de vitre:
 — C'est de la lucarne. Qui donc l'a cassée?
 Cyrille était déjà debout:
 — Moi, ce matin. Je voulais ouvrir.
 Tout d'abord l'enfant ne comprit pas.
 — Cest vrai, tu cherchais le dessin!
-— Quoi donc? Non... dans des malles.… de
+Cyrille balbutia : —
+Quoi donc? Non... dans des malles.… de
 vieux livres. des choses à moi...
 Quand il osa tourner les yeux vers Claire, elle
 avait son visage habituel, si mat qu'aucune nouvelle
+pâleur n'aurait pu s'y marquer.
 Il tâta, dans son gousset, la clef de la mansarde:
 — Je vais au télégraphe... Tu viens, Rémy?.. Je
 te dis que je suis pressé.
@@ -1205,7 +1331,8 @@ te dis que je suis pressé.
 matin, tandis qu'à sa table, feignant
 JL: d'écrire, il réfléchissait, Claire vint s'accouder au dossier de sa chaise. Il demanda: à
 — Où done Rémy s'estil fourré? Je le cherche
-— Je ne lai pas non plus.
+partout. —
+Je ne lai pas vu non plus.
 Et doucement, lui passant un bras sous le menton,
 elle jui releva la tête. Au même instant, affectant de
 regarder l'heure, elle lui retira la montre du à
@@ -1230,6 +1357,7 @@ retenait à lui dénouer et renouer la cravate.
 
 — Imagine-toi qu'il vient du lycée! à
 Distrait, Cyrille se mit à table et dit::
+— Cest étonnant.
 La vertu de Rémy s'indigna: si
 — Et pourquoi, étonnant? Tu sais très bien ce
 que nous disions hier, devant la poste. Quand
@@ -1242,34 +1370,41 @@ Rémy. Il y en a qui bisquent! On a voulu me faire
 asseoir sur un cornet d'encre... Si tu savais comme
 
 tout est changé depuis que tu es là... Même le pro-
+devient poli.
 Chacun levé, la vieille femme prit Cyrille à
-— Tu ne vois donc pas que la tête lui tournel à
+part : —
+Tu ne vois donc pas que la tête lui tournel à
 ._ — Comment, puisqu'il travaille?
 — Pour se vanter de tes cadeaux. Tu crois que je
 ten aurais donné de pareils?
-— Je sais ce que je fais. Rémy et moi, n'est À
+— Je sais ce que je fais. Rémy et moi, ça n'est À
 pas la même chose. a
 Il retrouva l'enfant.
 — Qu'est-ce que ta mère te demandaït, tout à
 l'heure, au jardin?
 — A qui tu as télégraphié hier. à
-— Que c'était à un nommé... quelque chose
+— Et tu as dit ? —
+Que c'était à un nommé... quelque chose
 comme Renaud.; à
 — Et elle t'a demandé... le texte? “00
-— Tu ne m'avais pas dit que fût secret!
+— Tu ne m'avais pas dit que ça fût secret!
 — Mais en quels termes”... Quels mots as-tu
-— Je ne sais plus... Qu'il fallait t'envoyer, le.
+employés, — au juste! —
+Je ne sais plus... Qu'il fallait t'envoyer, le.
 jour même, la correspondance de Germain... avec...
 je ne sais plus...
 
 — Et alors qu'a-t-elle dit?
 
-: Comme les sourcils de son père se serraient:
+— Rien. :
 
-— Je assure que je n'ai pas par-dessus
+Comme les sourcils de son père se serraient:
+
+— Je assure que je n'ai pas lu par-dessus
 ton épaule. Mais c'était mal écrit. On ta prié
+d'épeler. —
 
-— Et c'est tout?
+Et c'est tout?
 
 — Non, elle m'avait d'abord fait des recommandations.
 
@@ -1283,7 +1418,7 @@ ton épaule. Mais c'était mal écrit. On ta prié
 Souvent tu pourrais m'en vouloir, sans le paraître.
 
 Je te le répète parce que... je ne suis pas inquiet.
-Mais ne pas le lui redire.
+Mais ne va pas le lui redire.
 
 Ils s'installèrent sur des pliants. Cyrille cachaït
 _mal son agitation.
@@ -1314,6 +1449,7 @@ petit, m'en vouloir. J'avais honte, au point que je
 fuyais d'ici. Mais quand je t'ai aventureux.…
 de bonne race.
 — Si seulement, dit Rémy, tu n'étais pas si
+longtemps loin !
 Cyrille, penché vers lui, reprit avec une extraordinaire animation:
 — J'ai beaucoup pensé depuis hier. J'ai des projets. Pas pour tout de suite... Tu peux finir seul tes à
 études. Mais alors, qui m'empêcherait de liquider
@@ -1333,12 +1469,14 @@ collés. Elle l'aperçut, parut ne pas savoir de quel
 côté fuir, finit par se jeter dans la maison. Il demanda, repris d'angoisse
 — Qu'avait-elle affaire à La poste?
 Et il ramassa une feuilie de timbres qu'elle avait
-— La receveuse était gravement souffrante, dit
+laissé choir. —
+La receveuse était gravement souffrante, dit
 la vieille dame. Mais je la croyais guérie. — Vastu cesser de chiffonner ces timbres!
 ‘as — Encore une malade que Claire a soignée!
 — Parfaitement. Et qui lui doit la vie, fit tante
 Lucrèce avec humeur. Qu'est-ce que tu trouves à y
-— Je ne veux pas que par reconnaissance cette
+redire ? —
+Je ne veux pas que par reconnaissance cette
 femme lui montre à regarder dans les enveloppes...
 — comme font toutes ses pareilles. — ou à lire les
 dépèches des particuliers.
@@ -1391,10 +1529,12 @@ unique tourment, désir éperdu d'une voix, d'un
 regard jeune, de la fraîche présence de l'enfant. —
 Sa tardive protestation fut plus pitoyable que son
 silence même:
-— Si je ne te parlais pas ainsi... c'est que l'occasion manquait. Je vais voir si plairait à
+— Si je ne te parlais pas ainsi... c'est que l'occasion manquait. Je vais voir si ça plairait à
+Rémy.
 
 Il le découvrit, dans sa chambre, assis sur sa
-— Je t'appelle de tous les côtés. Pourquoi ne
+couchette. —
+Je t'appelle de tous les côtés. Pourquoi ne
 réponds-tu rien?
 Rémy ne bougeait pas.
 — Qu'est-ce que tu as donc?
@@ -1407,9 +1547,12 @@ Cyrille restait immobile dans la porte.
 que nous sommes venus ici parce qu'on ne nous y
 connaissait pas?
 — Mon pauvre enfant, qui est-ce qui t'a dit 2...
-— Alors ce n'était pas la peine... de me forcer à
+Rémy se détourna, tête basse : —
+Alors ce n'était pas la peine... de me forcer à
+chasser Brigitte.
 Cyrille l'avait rejoint
-— Il fallait bien lui dire que j'avais changé de
+— Tu l'as revue! —
+Il fallait bien lui dire que j'avais changé de
 projets. Elle s'est fâchée.…. J'ai dit: Si tu le prends
 si mal, bonsoir! d'ailleurs à l'avenir, je travaille.
 Alors elle s'est mise en fureur... Elle en a dit!
@@ -1417,26 +1560,36 @@ Alors elle s'est mise en fureur... Elle en a dit!
 semaine. et qu'il s'est servi d'un faux testament.
 Elle le tient d'un de ses cousins qui est de chez
 
-nous. Et sur l'oncle Simon! C'est donc pour
+nous. Et sur l'oncle Simon! C'est donc pour ça
 que maman te faisait taire l'autre jour... Brigitte
+prétend...
 
-— Ah, elle est propre ta Brigitte! Qu'y peux-tu à
+Cyrille éclata : —
+
+Ah, elle est propre ta Brigitte! Qu'y peux-tu à
 toutes ces saletés, qu'elle te les jette à la figure!
 
 La colère, l'humiliation ramassaient l'enfant sur
 lui-même. Cyrille s'assit à côté de lui, gauche
 
-— Là, tu vois bien ce que vaut la gueuse! Qu'on
-m'ait fait souffrir de toutés ces misères, se comprenait... mais t'en tourmenter, toi! Ne leur laisse
+d'anxiété. —
+
+Là, tu vois bien ce que vaut la gueuse! Qu'on
+m'ait fait souffrir de toutés ces misères, ça se comprenait... mais t'en tourmenter, toi! Ne leur laisse
 pas la joie de t'avoir découragé. J'ai bien fait mon
 chemin quoiqu'on m'ait roulé dans la crotte! Mais:
 toi, tu es au-dessus de ces ordures. Nul n'a rien
 à te dire, à toi... Qu'est-ce que la banqueroute d'un
 vieil avare a de commun avec ta santé, avec tes
+bonnes joues
 
-— Vous, vous mentez... Les autres m'en veulent.
+Rémy murmura : —
+
+Vous, vous mentez... Les autres m'en veulent.
 Je ne peux plus compter sur personne.
 Cyrille se planta devant lui:
+
+— Sur moi!
 
 Et il reprit presque humblement:
 
@@ -1462,13 +1615,15 @@ A tante Lucrèce. Au lieu de déjeuner, tu te
 4! promènes autour de la table et voilà Claire sortie
 4 et sa tasse encore pleine!
 — Je n'avais pas remarqué. Son chapeau n'est
-- Un regard dans l'antichambre, —etilétait dehors
+plus là? -
+Un regard dans l'antichambre, —etilétait dehors
 - Jui-même. — « Pardi! les lettres. » Il traversa le
 . jardin, ouvrit la grille en maintenant la sonnette: es
 Claire se tenait au coin de la rue, guettant plus loin.;
 Caché derrière un char de foin, il put la dépasser,
 gagner le premier tournant. Déjà le facteur s'avan-
 ; çait de porte en porte.
+— Mon courrier!
 Il saisit lui-même, dans la boîte, un paquet ficelé:
 à — C'est ceci; gardez le reste.
 
@@ -1494,6 +1649,7 @@ paquet les lettres, puis, de nouveau, n'en pouvant
 D'un coup ferme on frappa la porte.
 — Ouvre, dit tante Lucrèce.
 — Qu'est-ce que tu veux?
+— Je veux entrer.
 
 à — Je travaille. Laissez-moi tranquille; je des_ cends dans un moment.
 — Je veux tout de suite.
@@ -1515,7 +1671,9 @@ Et comme elle pâlissait davantage:
 
 — Quelle fureur a pris Claire de te mêler à cette
 
-— Plût à Dieu qu'elle m'en eût parlé. alors qu'il
+histoire! —
+
+Plût à Dieu qu'elle m'en eût parlé. alors qu'il
 
 était temps!
 
@@ -1533,6 +1691,8 @@ A suis tourmenté, c'est avant de savoir avec certitude.
 Ah, je comprends maintenant tes bizarreries et tes
 
 humeurs contre Rémy! Vieille sotte que j'étais,
+
+vieille sotte!.…
 
 Il dit gêné:
 
@@ -1552,7 +1712,7 @@ Elle s'assit, le front courbé:
 — Peut-être es-tu plus généreux ou le coup t'a-t-il
 moins surpris. Moi-qui depuis quinze ans me crois
 grand mère!.. Et brusquement. il y a plus que
-toi et moi. Il n'y à jamais que nous deux... Nous
+toi et moi. Il n'y à jamais eu que nous deux... Nous
 croyions avoir refait une famille... Elle n'est pas
 plus réussie que l'autre! La chance est contre nous,
 mon garçon, décidément!
@@ -1577,21 +1737,26 @@ parce qu'elle déchirait ma robe et que j'étais bouleE:
 
 versée autant qu'elle. Je ne voyais pas encore,
 . comprends-tu, toute sa faute. Mais, maintenant...
+— Où est-elle ?
 de:._ — Chez une amie qui veut bien la recevoir. J'ai de
-lui préparer sa valise, car elle restait par terre. ne
+dû lui préparer sa valise, car elle restait par terre. ne
 — et ramène-la.
 pile le regarda stupéfaite:
 — Sans avoir seulement décidé.
-— Grand Dieu, comme tous les jours!
-— Que par toi ni par moi, aucune allusion ne
+— Comment agir! —
+Grand Dieu, comme tous les jours!
+2e — Tu prétends.…. —
+Que par toi ni par moi, aucune allusion ne
 … soit faite. C'est compris? Dépéche-toi. Rémy pour-
 … rait revenir. Et ce n'est pas la peine, pauvre femme, A
 w'elle se tourmente plus que de raison. a
 … fallut un moment pour que tante Lucrèce commençât de comprendre. se
 Je me donnerais, moi, des airs de passer sa
+faute au torchon !
 28 — Tu parles comme une vieille fille. J'imagine
-qu'en seize ans sa faute a le temps de sécher!
+qu'en seize ans sa faute a eu le temps de sécher!
 Il crut qu'elle allait étoufter.
+TRES Je m'en vais... je m'en vais... Ça finirait par
 une paire de calottes…
 Se Il la retint:
 …._ — Tu vas la chercher?
@@ -1599,15 +1764,19 @@ ne. 79 Jean Schlumberger.
 
 : — Vas-y toi-même. Ah, tu crois m'enseigner la "24
 vie, l'abnégation!.…., Re.
-— J'agis comme mon cœur m'y pousse!
+Il s''emporta : De. —
+J'agis comme mon cœur m'y pousse!
 — Tu mens. Tu ne veux faire comme personne, pe.
 voilà tout!; ne
 Il se planta devant la vieille femme
 de — En rien elle ne m'est moins chère aujourd'hui
+qu'autrefois. Est-ce net ? D'ailleurs je n'ai qu'à te
+lire deux pages.
 Il ouvrit un tiroir:
 — Je ne veux pas! Gi:
 — Il faudra bien que tu comprennes! “0
-— C'est de Germain. Comme son ami l'ennuyait
+Elle se rassit. —
+C'est de Germain. Comme son ami l'ennuyait
 d'objections, il écrit: « Si je ne t'aimais comme je
 fais, rien ne pourrait m'induire à expliquer encore. À
 Comment ne comprends-tu pas? J'allais chez eux:
@@ -1624,36 +1793,49 @@ moi-même, — et davantage! » Et comme je me
 . fâchais: « Ah vieux, dit-il, les femmes sont sottes,
 … sans quoi je sais de qui toutes s'éprendraient.. »
 C'était une vieille taquinerie qu'il accompagnait de!
-— Tu entendras jusqu'au bout!
+bourrades. »
+— Assez! cria tante Lucrèce. —
+Tu entendras jusqu'au bout!
 Ke” Pour la seconde fois l'autorité du ton la fit.
-. « Donc je vis souvent Claire. C'est le contraire
+s'asseoir. . «
+Donc je vis souvent Claire. C'est le contraire
 qui nous eût semblé louche. Elle ne fut coquette, ni
 moi pressant. Nous n'écartions même pas l'image de
 Cyrille. Aussi, quand il revint, ne me sentis-je ni
 gêne ni honte. Libre d'agir, j'eusse avoué. Mais elle
 50 était trop scrupuleuse pour le mensonge et trop
 faible pour la franchise. Ce fut tout son malheur, — ne
-—. Gette fois la vieille femme éclata:
+Net le mien. » —.
+Gette fois la vieille femme éclata:
 — Me voilà édifiée! Tu lis ça. tranquillement!
 Je ne sais où me cacher, tant j'ai honte!
-— Tu mens. Tu crânes. Tu fais l'homme supérieur... qui n'a pas de chagrin.
+1e — Moi pas. —
+Tu mens. Tu crânes. Tu fais l'homme supérieur... qui n'a pas de chagrin.
 ; À Je n'en ai pas! Finiras-tu par comprendre!
 Je suis content de ce qui est arrivé. — Non, le
-afond ne pas te crouler sur la tête. — Tu veux
+afond ne va pas te crouler sur la tête. — Tu veux
 
 tout? Tu veux 2. La fierté de ma vie, c'est Germain. et ce sera Rémy, peut-être. Et si ce matin
 je suis rompu par un excès de bonheur, c'est que je Se.
 le sais son fils, non le mien, — tu entends!— sorti
 de son sang, non de ma malpropre race! De.
 La vieille lui arracha des mains la poignée de la:
+porte :
+— Ah, malpropre, en effet!
 Il la suivit dans l'escalier:
 — Puisque nous nous valons, Claire et moi,
+ramène-la.
 Elle descendait, les mains sur les oreilles. à
 — Si tu ne veux pas, dis-moi l'adresse.
 La sonnerie de la grille d'entrée le précipita vers
 la porte.
-— C'est Rémy... Vite... Il remarquer....
+— C'est Rémy... Vite... Il va remarquer....
 Elle dit:
+— J'y vais.
+Mais s'arrêtant : :
+— Regarde.
+— Quoi ?
+— La figure qu'a Rémy.
 Il balbutia, blanchissant jusqu'aux lèvres
 — Elle lui a parlé!
 Ils comptèrent ses pas aux marches du perron.
@@ -1668,11 +1850,14 @@ bruit d'un pas que fit Cyrille, ilse retourna d'un tel À
 Se L'émotion agitait sa bouche, ses narines.
 — Eh bien? haleta Cyrille.
 — Elle a tout raconté aux camarades!
+Cyrille bondit : à
 Elle est donc folle! C'est ta faute, tante
 [Lucrèce. Il ne fallait pas la laisser sortir!
 La vieille femme cria
 C'est toi qui perds la tête. De quoi oses-tu
+user ?
 classe... A la récréation ils m'ont jeté dehors.
+Cyrille comprit enfin :
 Mais ce n'est pas Claire! C'est cette rouleuse:
 — Quoi? fit la vieille.
 . — La fille Martin. Elle sait toutes nos histoires,
@@ -1688,30 +1873,33 @@ Rémy, visiblement, attendit qu'elle fût partie.
 sa violence. Ils t'ont tout écorché la figure.
 — Alors Maman s'en mêle aussi. Je t'avais pro
 mis d'obéir, mais si tu ne parlais de Brigitte à
-— Aussi n'ai-je rien dit... Mon petit, c'est
+personne. —
+Aussi n'ai-je rien dit... Mon petit, c'est
 gâchis d'où moi-même je ne sors pas. Nous parlions
 d'autres embarras.. plus graves.
 — Mais qu'a-t-elle affaire à ces imbéciles? “#4
-— Elle n'a personne. Elle a d'autres soucis.
-— Que disiez-vous donc tout à l'heure? 4 À
+— Elle n'a vu personne. Elle a d'autres soucis.
+Me crois-tu ? —
+Que disiez-vous donc tout à l'heure? 4 À
 — Encore une fois, nous parlions d'autre chose.
 Je ne sais pas ce qui m'a pris de confondre... Elle
-n. est chez une amie. Tante Lucrèce la rejoindre. Et
+n. est chez une amie. Tante Lucrèce va la rejoindre. Et
 même à ce sujet nous nous sommes chamaillés...
 Est-ce que tu me crois?
 — Elle est en visite?.. le matin?..
 .… Oui... Je te dis que oui... Maintenant raconte ce que t'ont fait ces brutes.
-— Ils t'ont rossé?
+— Rien d'extraordinaire: —
+Ils t'ont rossé?
 
 L'enfant haussa d'impatientes épaules.
 me plaît que tu ne veuilles pas l'avouer. Me,
 Mais je prétends, moi, porter plainte.
 ne Découragée, la voix mal mûre remontait au fausset d'enfant:
 LA — À quoi servirait-il?... Un traître que nous
-avions mis en quarantaine. On a beau punir ee:
+avions mis en quarantaine. On a eu beau punir ee:
 toute la classe... il a bien fallu qu'il parte... Je ne
 pourrai pas rester non plus...
-De: — Il n'y a pas de rapport. On leur fera com-
+De: — Il n'y a pas de rapport. On leur fera comprendre.
 Il dit, repris de colère:
 Et si je rentre. chacun pourra me tourmenter... sans que j'ose toucher personne. #4
 … Ses mots s'enrouaient. Il cachait d'un de ses
@@ -1720,17 +1908,21 @@ poings sa figure détournée.
 Ce n'est pas vrai!
 - Mais de sa paume mouillée, une larme glissa le
 long de son poignet.
-: _te boude ici, il ne manque pas d'écoles. meilleures!
+— Ça, non!il n'y a pas de quoi se désoler ! :
+_te boude ici, il ne manque pas d'écoles. meilleures!
 ne. Ces paroles ne portaient pas. Rémy s''enfermait
 dans son irritation. Il dit en repoussant du pied ses
-;. — était encore plus facile. de ne pas s'attirer
+livres: ;. —
+était encore plus facile. de ne pas s'attirer
 4 cette affaire.
 
-Jean Schlumberger 70 de
+Jean Schlumberger va 70 de
 La réponse de Cyrille fut mal assurée:
 — Ne la regrette pas. elle ta prouvé ton éner- à
 Ce mot tombé dans le silence, l'audace de l'enfant
-— Qu'on doit laisser en paix ceux qui vous
+s'en accrut : ; Fi —
+Qu'on doit laisser en paix ceux qui vous
+lent.
 C'en fut trop.
 : — Te valoir! Cette fille peut-être? Ab, ïls ontsu Me
 te démoraliser! Te voir si peu fier me fait mal. Si
@@ -1747,6 +1939,7 @@ pas le droit.
 — Je ne sais plus qui croire... On complote de;
 tous les côtés. Depuis que tu es ici, chaque jour;
 il sort une autre histoire. Voilà déjà qu'il me fau-
+changer d'école.
 
 Il ajouta plus bas:
 — Et tout cela pour Brigitte.:
@@ -1766,25 +1959,34 @@ point et disparut au coude de l'escalier.
 Les femmes ouvrirent. Cyrille balbutia quelque
 phrase inintelligible. Ni Claire ni tante Lucrèce
 m'essayèrent de comprendre. he.
+ARE : à :
+
+Rte, :.
 
 nt. À URANT trois ou quatre heures, farouche au
+à Fes
 moindre attendrissement, il empêcha les
-. Mais Claire finit par le surprendre seul, en un Ds.
+VER allusions de poindre. .
+Mais Claire finit par le surprendre seul, en un Ds.
 coin de pièce d'où s'échapper fut impossible. Il ne
 s'aperçut de sa présence qu'au cri qu'elle jeta
 s'abattant autour de ses jambes. Il la brusqua:
-…_._. — Pas avant que tu saches.….
-__. C'est une vieille histoire. Je n'en garde rancune à 8 personne... Je le jure... Làâche-moi. Elle gémit: Le
+— Lâche-moi! …_._. —
+Pas avant que tu saches.….
+— Pas de scènes ni de larmes, je t'en supplie. __.
+C'est une vieille histoire. Je n'en garde rancune à 8 personne... Je le jure... Làâche-moi. Elle gémit: Le
 15 — Une vieille histoire!.… depuis quinze ans. qui
 neme laisse pas vivre. quine veut pas disparaître. pe.
 Et je lutte... et maintenant que presque je méritais a
+De Loubli.:, ; —
 
-— Jamais tu n'aurais oublié, comme tu vas le -
+Jamais tu n'aurais oublié, comme tu vas le -
 pouvoir... Ton mal est sorti... écoulé.
 A peine, en l'excès de son abattement, elle tenta Me Be.
 de plaider: TE à
 — Si tu pouvais comprendre! Tout s'est allié ES.
 contre moi...
+— Je le sais, j'ai lu ses lettres. RCE.
 Elle cria passionnément:
 — Jette-les! Jette-les!.. Elles mentent….
 
@@ -1801,9 +2003,9 @@ Cyrille l'interrompit. durement: à
 Quand à peine devant toi je pouvais me tenir de- à
 
 bout, il avait, lui, l'air content de te retrouver... Il 4%
-passait son bras sous le tien. Vous paraissiez d'ac-
+passait son bras sous le tien. Vous paraissiez d'accord. —
 
-— Et quel mensonge y avait-il?..
+Et quel mensonge y avait-il?..
 
 : Elle s'écarta, stupide, et dit: +3
 Pourquoi fais-tu semblant...?
@@ -1815,9 +2017,11 @@ devait tant lui peser? Allons lève-toi. LE
 
 Cette fois elle obéit, mais avec un pénible sourire:
 
+— Il m'a pesé, à moi... il m'a écrasée...
+
 à Cyrille reprit, inquiété d'un croissant malaise:
 
-14 — Ma pauvre femme, si j'avais plus tôt! Mais
+14 — Ma pauvre femme, si j'avais su plus tôt! Mais
 
 je t'en prie, qu'il n'en soit plus question. C'est fini.
 
@@ -1839,46 +2043,65 @@ Alors elle chuchota:
 
 suis ressaisie… j'ai juré que s'il revenait.
 
-- — Je saurais bien me délivrer. de lui. et de mes
+Cyrille cria :
+
+— S'il revenait ? - —
+
+Je saurais bien me délivrer. de lui. et de mes
+
+misères…
 
 à Il fonça sur elle:
+
+— Raconte !
 
 ï — Il n'y a rien à raconter. Il est parti.
 — C'est pour cela qu'il m'évitait, qu'il quittait la
 
 France à chacun de mes retours. Et moi qui l'accu-.
 
-. Elle dit, affolée:
+sais d'indifférence ! .
+
+Elle dit, affolée:
 
 — Mais que pouvais-je faire d'autre?.….
 
 Il s'essuya le front:
 
-— Va:-t-en, je ten supplie... Comme tante Lu- #4
+DAS Se ES —
+
+Va:-t-en, je ten supplie... Comme tante Lu- #4
 crèce, tu veux me pousser à bout. A
 Elle répéta, agressive:
-— Alors, dis ce que j'aurais faire!
+— Alors, dis ce que j'aurais dû faire!
 — N'importe quoi, mais pas cela. IL était le père::
+du petit.
 Cette fois, elle le regarda, terrifiée.
 — Cyrille! ne me force pas à comprendre.
 Cyrille! quoi que j'aie fait... tu n'as pas le droit
-— Je n'ai rien dit. À
-— Tu as eu... l'idée. que nous aurions vivre!..….:
+de supposer !.… —
+Je n'ai rien dit. À
+— Tu as eu... l'idée. que nous aurions pu vivre!..….:
 Elle leva des bras insensés
 — Tu savais la vérité!.…
-— Et si tu l'avais sue 2...
+— Malheureusement non ! —
+Et si tu l'avais sue 2...
 — Je n'aurais pas fait d'embarras.
 Elle n'eut qu'un balbutiement
 — Cyrille!.. Tout ce que j'ai souffert... toute ma;
 vie détruite. des embarras!
-— Est-ce que je les demandais, ces souffrances?
+Alors dans la fureur de sa gêne et de sa pitié, il à
+cria : —
+Est-ce que je les demandais, ces souffrances?
 Elle hocha la tête, abrutie par le coup, aspira plusieurs fois, puis, d'une voix lointaine, glissante,
-— Si je l'ai fait du mal... nous voilà quittes…
+dissimulée : —
+Si je l'ai fait du mal... nous voilà quittes…
 
 Moi qui tremblais.. d'être chassée. C'était moins
 La voix faiblit encore: “44
 — Je comprends maintenant l'indignation de nt:
 tante Lucrèce.. et au lieu de revenir... j'aurais
+la croire.
 Elle reculait, perdue, les prunelles papillotantes. «
 . Il voulut la conduire, mais elle fit un furieux écart.
 . Il:dut se borner à lui ouvrir la porte. 2%
@@ -1908,17 +2131,20 @@ la première fois et dit gauchement:
 Cyrille se mit du côté de la porte
 — Elle fait sa malle?
 - Il parvint à demander encore:
+— Tu sais. pourquoi ?
 Alors il murmura, pris d'une crainte si horrible
 qu'il n'osait plus questionner droit:
 — Quelles malles est-ce qu'elle a fait descendre?
-— La sienne et la mienne.
+Distinctement, Rémy prononça : —
+La sienne et la mienne.
 L'ombre lui cachant le visage de Rémy, il chancelait dans un doute éperdu:
 — Est-ce que tante Lucrèce le sait?
 — Et elle approuve. ce départ?
 Le souffle lui manquait.
 — Je ne vois pas de nécessité. à ce que tu
 Le silence de l'enfant le souleva d'un furieux
-— Mon petit... monpetit!.. On nete laissera done
+espoir : —
+Mon petit... monpetit!.. On nete laissera done
 pas tranquille! Une fille, des gamins... maintenant
 
 ta mère, ta tante!.… Est-ce que nous ne nous enten-
@@ -1939,6 +2165,7 @@ qu'ici tu dépéris... On te reproche soit ma famille,
 soit ta naissance... Nous nous embarquerions
 - demain... tout de suite!.. Dans trois ou quatre ans,
 tes projets à toi... quand tu seras un gars solide...
+Tu veux ?.. Tu veux!
 L'enfant dit tristement:;
 — Je n'ai plus envie de rien... Je ne sais plus.
 Alors Cyrille, pantelant:?
@@ -1947,7 +2174,8 @@ Si je temmenais... je jure qu'après huit jours, tu
 serais gai, ambitieux... Si tu voulais... rien qu'esrsayer?
 
 — Et Maman, murmura Rémy.
-— Elle t'a quinze ans; moi, même pas une
+— Elle t'a eu quinze ans; moi, même pas une
+semaine.
 Etce ne fut plus qu'une sanglotante imploration: à
 Ne sommes-nous plus les mêmes... qu'il y à “#5
 deux jours?.. Je n'ai donc pas le droit de t'aimer,
@@ -1965,8 +2193,10 @@ l'instant où il ouvrait, une voix rompue se forçait
 pour dire:
 — Envoie-moi tante Lucrèce.
 Elle vint, portant une lampe et de quoi manger.
+— Cyrille !
 Il dit, comme effrayé: #7
 — Qu'est-ce que tu veux?
+— Tu m'as demandée.
 
 Alors il se rappela::
 
@@ -1975,7 +2205,8 @@ quelle heure partent-ils ce soir?
 Elle dit: TA
 4.— Non, mon pauvre garçon, il est juste que ce soit à à
 Iltint sa manche devant ses yeux, bien que la
-— Juste? … Ils ne seraient plus chez eux... je
+lumière fût voilée : À —
+Juste? … Ils ne seraient plus chez eux... je
 ne serais pas chez moi...
 ne — Pourquoi at-elle parlé au petit?
 — Elle s'est vengée, comme elle a pu. Elle a De
@@ -1988,54 +2219,71 @@ Il secoua faiblement la tête
 PEER Je ne comprends pas...
 Puis un instant après:
 qu'à rester dans sa chambre.
-— Tu veilleras avec moi 2... Re:
+craintif : —
+Tu veilleras avec moi 2... Re:
 
 Quand sonnèrent onze heures, elle lui toucha à
+l'épaule :
+— Il faut partir.
 Il ferma les yeux, les rouvrit: SA
 — Tu crois que je peux embrasser Rémy?
 Elle dit: a
 — Je vais voir. 4 SA.
 ï Le moment d'après, elle revint: “42
 — Il n'est ni dans sa chambre, ni chez Claire. La
-bonne croit qu'elle l'a sortir. +.
+bonne croit qu'elle l'a vu sortir. +.
 Il prit son front entre ses paumes: Me #4
 — Je ne peux pas. tante Lucrèce, je ne peux pas.
 Rien qu'une fois l'embrasser… "AC
 — Tu n'as pas trop de temps.
-— Tant pis! Il passe un train de très bonne heure. SA
-; — C'est tout de même singulier... je n'ai fait
-— Mon pauvre enfant, tu veux toujours
+Il dit : ES —
+Tant pis! Il passe un train de très bonne heure. SA
+La veillée continua. ; —
+C'est tout de même singulier... je n'ai fait
+de mal ni à Claire, ni à Rémy...
+Elle répondit : —
+Mon pauvre enfant, tu veux toujours
 marcher qu'à ta tête.
-— Je le sais bien... Je suis mieux à ma place de
+Il murmura : ; —
+Je le sais bien... Je suis mieux à ma place de
 parmi des brutes de coolies…
 Au bout d'un long temps, quelque chose remua,
 dehors, dans le gravier. — Ils écoutèrent, ramassés
+
+été NES ST à.
 
 55 sous la lampe. — Le clandestin bruissement se rap-
 Chacun remarqua la pâleur de l'autre.
 La vieille femme chuchota:
 —Il a ôté ses souliers.
+— Tu crois?
 Elle écoutait entre chaque mot:
+— Je connais ce bruit-là.. Tu m'y as habituée
 À quand je te savais en mauvaise compagnie. et que
 de mon lit je guettais ton retour.
 Le pas atteignait le perron.
 — C'est la première fois qu'il sort?
 Elle dit:
+— Je le crois.
 Avec des précautions de malfaiteur, la porte
 4 d'entrée fut ouverte, puis refermée. Un pas cau-;
 teleux glissa dans l'antichambre. Ils se tenaient
 tous deux contre la porte. Tante Lucrèce avait la
 4 main sur la poignée. Elle regarda Cyrille. Il retint
 =. du dos le battant et, les yeux fermés, secoua la
+Le: tête.
 Ils entendirent un dernier craquement aux mar- à
 ….. ches de l'escalier. — Alors vite, sans un mot, dans à
 le noir, Cyrille prit sa valise et son manteau, à
 tâtonna jusqu à la porte et se coula dans le jardin.
 
-…. rez-de-chaussée, Paris, cinquième arrondissement. ds.
+à RAP! ….
+
+rez-de-chaussée, Paris, cinquième arrondissement. ds.
 Nos Cahiers sont édités par des souscriptions menun suelles régulières et par des souscriptions extraordi- He.
 naires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres. ESS.
 È FÉ: Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonne- a
@@ -2045,8 +2293,9 @@ ment se prend pour une série.
 valable pour la série en cours, et pour toute cette série. 1513
 Prix de l'abonnement, pour chaque série añnuelle
 - pendant le cours de cette série: LE
+Paris, départements, Alsace-Lorraine,
 
-44 à HEC. Autres pays de l'Union postale uni-
+44 à HEC. Autres pays de l'Union postale universelle....... vingt-cinq francs
 EE. Abonnement sur whatman... cent francs pour tous pays:
 Les exemplaires sur whatman, tirage non réimposé,
 sont numérotés à la presse et imprimés au nom du
@@ -2093,7 +2342,7 @@ lachèvement de cette série; ainsi du premier octobre
 
 au 31 décembre 1905 on pouvait encore avoir pour vingt
 
-francs les dix-sept cahiers de cette sixième série com-
+francs les dix-sept cahiers de cette sixième série complète.
 
 A partir du premier janvier qui suit l'achèvement;
 

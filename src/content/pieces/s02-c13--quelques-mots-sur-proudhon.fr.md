@@ -5,7 +5,7 @@ lang: fr
 title: Quelques mots sur Proudhon
 author: georges-sorel
 isAvertissement: false
-wordCount: 12198
+wordCount: 11515
 ---
 Dans la Petite République du mardi 22 janvier Jaurès
 nous a signalé « un très substantiel et très pénétrant résumé de toute l'œuvre du puissant penseur et écrivain »
@@ -44,17 +44,19 @@ l'œuvre pourrait bien être incomplet.
 Pourquoi dans l'analyse des Contradictions économiques avoir supprimé le célèbre chapitre VIII sur la
 Providence? Ce chapitre est cependant essentiel, car
 Proudhon ne cessera pas de développer ses idées sur
+l'opposition du divin et de l'humain, de l'autorité et de
 la liberté, du droit de la force et du droit économique;
 sans cette dualité il n'y a pas moyen de faire entrer
 l'étude de l'histoire dans des cadres permettant d'utiliser les théories du droit naturel. La manière dont
 M. Bourgin a parlé du livre sur la Guerre et la Paix me
-fait soupçonner qu'il a peur de soumettre en entier
+fait soupçonner qu'il a eu peur de soumettre en entier
 à ses lecteurs les idées de Proudhon, qui lui semblent
 surprenantes, parfois « sans liaison et sans système ».
 Pourquoi nous avoir présenté d'une manière si peu
 intelligible et si tronquée la solution du problème de la
 population? En général, M. Bourgin supprime tout ce que
 Proudhon a écrit sur la chasteté; c'est pour cette raison
+qu'il n'a presque rien dit du Principe de l'Art et qu'il
 n'a point exposé ce que Proudhon pensait du divorce.
 Pourquoi ne pas nous avoir fait connaître la conception
 de la vie que Proudhon a tant de fois développée? Le
@@ -68,7 +70,7 @@ du Concordat? C'est peut-être à cause de cette justification qu'en donnait Pro
 point été préparée au régime de la pure morale par une
 préparation protestante, et, si l'on veut éviter une re-.
 chute en mysticisme et même en superstition, le moyen
-le plus efficace est de conserver, autant que les principes de la Révolution le permettent, le ministère ecclé-
+le plus efficace est de conserver, autant que les principes de la Révolution le permettent, le ministère ecclésiastique.
 
 Je ne relève pas d'autres omissions de détail; il y
 en aurait trop; mais je me demande pourquoi M. Bourgin n'a pas analysé la fameuse brochure: La révolution sociale démontrée par le coup d'État. Les partis
@@ -121,6 +123,7 @@ qui se manifestèrent dans l'Internationale, auraient
 se produire en dehors de lui, car elles avaient des origines historiques; — mais l'influence de Marx n'a pas
 été bien notable non plus.
 Je crois que le moment est venu où les idées proudhoniennes, après avoir exercé une grande action sur la
+pensée bourgeoise contemporaine, vont devenir con-
 sidérables pour l'avenir du socialisme. La question
 fondamentale qui est posée actuellement, celle qui se
 cache sous les apparences des querelles des écoles, est
@@ -129,6 +132,7 @@ Waldeck-Rousseau (1) sont les représentants de cette
 doctrine, qui a pour elle la tradition monarchique de la
 France. On a déjà signalé ici le danger que présente le
 réveil de l'esprit saint-simonien parmi les intellectuels
+venus au socialisme
 Les réformes qui se font partout peuvent aboutir
 des résultats bien différents les uns des autres suivant
 les idées que le prolétariat se fera de son rôle; elles
@@ -145,6 +149,7 @@ M. Millerand se proclame le fidèle et modeste collaborateur de l'œuvre
 sociale poursuivie par le Président du Conseil (Débats, 19 janvier 1901).
 A Lens il avait fait un pompeux éloge des œuvres de paix sociale des
 patrons; il y aurait tout un catéchisme de paix sociale à tirer de ses
+improvisations.
 (2) Voir le quatrième cahier de la deuxiéme série.
 
 Vin: lution, armé pour la révolutionnaire, il lui est [4
@@ -158,7 +163,7 @@ ment sur les intellig mpétente. Tout
 rance des opinions et la faire au temps (ui
 et de s'abstenir de tot Des brouillons menacent la Papauté de sel rotestantisme;
 quelques-uns, flatter 1 à Napo l'A
-léon de se déclarer 1 aussi bien que
+léon II de se déclarer 1 aussi bien que
 du temporel. On peut du désarroi À {14
 des esprits. Le schisn dire s'il
 avait réellement pour ser ligieux, l'idée 1 (le
@@ -193,8 +198,9 @@ l'idée de patrie, ilne sera pas inutile de relire Proudhon,
 qui s'est tant préoccupé des questions de politique
 étrangère, qui, dans un intérêt national, lutta vigoureusement contre l'unification italienne, et qui défendit
 si ardemment l'équilibre européen créé par les traités
-de 1815. — Je n'ai trouver aucune indication sur ces
+de 1815. — Je n'ai pu trouver aucune indication sur ces
 questions si graves dans le résumé de M. Bourgin.
+RÉFÉRENCES
 Proupnox. La Fédération et l'Unité en Italie. — Œuvres
 - Quelle que soit l'opinion d'un homme d'État en matière
 de foi, à moins qu'il ne serve un gouvernement de révo- »
@@ -219,7 +225,7 @@ chrétienne, serait le triomphe de la Papauté, en montrant A
 combien est solide encore la pierre sur laquelle est édifiée a
 l'Église. Le protestantisme est mort: il n'y a que des fagoteurs germaniques qui puissent se dire chtétiens en niant
 l'autorité de l'Église et la divinité du Christ. Quant à faire 1}
-de Napoléon le chef du spirituel, à l'imitation des premiers Césars: c'est que je l'attends. Ce jour-là, la Révolu-;!
+de Napoléon II le chef du spirituel, à l'imitation des premiers Césars: c'est là que je l'attends. Ce jour-là, la Révolu-;!
 tion lui dirait, comme saint Remi à Clovis: « Courbe la
 tête, fier Sicambre; adore ce que tu as brülé et brüle ce
 que tu as adoré ». Mais ce n'est pas l'empire des Gaules
@@ -240,7 +246,7 @@ c'est l'affaiblissement des consciences qu'aucune idée ni d'en
 haut ni d'en bas ne soutient plus; c'est le matérialisme de
 
 notre enseignement; c'est l'abandon de la pensée révolutionnaire remplacée par le plus détestable pharisaïsme
-c'est notre impur romantisme et notre libertinage voltai-
+c'est notre impur romantisme et notre libertinage voltairien.
 
 À Je crois et j'attends la fin de la papauté temporelle puisque je crois et j'attends la justice absolue et la pure morale
 de l'humanité, dont la Révolution française a été, selon
@@ -309,7 +315,7 @@ qui prie est sublime (1): homme à genoux est presque « aussi ridicule que celu
 Rien de tout cela cependant ne constitue la mission de
 la femme: son véritable lot est d'être préposée à la garde
 de nos mœurs et de nos caractères, chargée de nous représenter incessamment dans sa personne notre conscience
-idéale. Quel rapport, dites-moi, entre une semblable destinée et le plaisir? Plus d'un homme a à la présence de
+idéale. Quel rapport, dites-moi, entre une semblable destinée et le plaisir? Plus d'un homme a dû à la présence de
 sa femme de ne pas faillir; plus d'une femme, après avoir
 rêvé en son époux l'assemblage des vertus viriles, s'est
 consumée en se voyant attachée à un lâche, à un cadavre.
@@ -325,7 +331,7 @@ Je fus longtemps à comprendre ce précepte, absolu dans
 son énoncé, et qui proscrivait jusqu'à l'excuse du bon
 motif. Comment l'amour, cette chose si douce, pouvait-il
 être réprouvé par la bouche d'une femme? D'où tenait-elle
-cette morale austère? Jamais, je le déclare, je n'ai ni
+cette morale austère? Jamais, je le déclare, je n'ai lu ni
 
 ._ entendu rien de cette force. Prétendait-elle que des époux
 ne dussent pas s'aimer?.. Eh! non: elle avait deviné, par
@@ -339,6 +345,8 @@ même entre fiancés, même entre époux, est messéanie,
 4, destructive du respect domestique, de l'amour du travailet
 de la pratique du devoir social.
 - (1) Madame Ackermann fut, un jour, scandalisée de voir un crucifix suspendu dans la chambre de madame Proudhon.
+
+DOSSIER
 
 Tu m'as demandé de mettre au point le différend
 qui s'est élevé entre Jean Grave et Urbaiïn Gohier? Je
@@ -372,13 +380,13 @@ La querelle commença à propos de réunions faites en
 vait être fondé, car il est trop facile à des agents de
 toutes sortes de prendre un masque anarchiste. Dans la
 circonstance, il semble que Gohier s'était trompé.
-avait affaire à des anarchistes qui n'étaient pas de
+avait eu affaire à des anarchistes qui n'étaient pas de
 
 son avis, et qui envoyèrent à Grave une lettre de protestation. Grave l'inséra, ajouta des commentaires où
 il constata que Gohier gagnait trois cents francs par
 semaine. Comme il le fit ensuite remarquer lui-même,
 ce n'était pas diffamatoire: c'était au moins inutile et il
-est évident qu'il y avait une petite malveillance.
+est évident qu'il y avait là une petite malveillance.
 La polémique continua quelque temps par des insinuations dans Aurore et dans les Temps Nouveaux,
 par des lettres échangées. Vaughan voulut arrêter la
 querelle et demanda aux deux adversaires de s'expliquer devant lui. Voici comment Grave raconte l'entrevue, dans les Temps Nouveaux du 5 au 11 janvier 1901
@@ -390,7 +398,7 @@ exposämes nos mutuels griefs et Vaughan conclut: Mais
 certainement nous sommes d'accord, il faut arrêter cela;
 nous profiterons d'une occasion pour nous rendre mutuel-
 - lement justice. Envoyez-nous un article, nous l'insérerons;
-ne sera pas la première fois du reste.
+ça ne sera pas la première fois du reste.
 
 Il faut avouer que l'attitude de Vaughan paraît ici
 très louable. Grave eut sans doute tort de ne pas envoyer l'article promis; il expliqua qu'il ne trouva dans
@@ -401,9 +409,12 @@ lui-même, que l'article de Grave aurait été le prétexte
 choisi par Gohier pour lui rendre justice. Au lieu done
 
 d'un article, Grave envoya la lettre suivante
+Mon cher Vaughan,
 
 Dans son article de jeudi, Gohier parle d'industriels de
 l'anarchie. Voudriez-vous lui demander d'éclairer sa lanterne, et de nous dire qui il entend désigner par là?
+
+Bien cordialement
 
 Cette lettre causa la rupture définitive. L'Aurore la
 
@@ -418,7 +429,7 @@ son mépris à Vaughan et à Gohier. Dans le numéro du
 
 au 8 mars, il compara Gohier à un tas d'ordures dont
 
-on s'écarte. Ce sont des expressions fâcheuses, mais
+on s'écarte. Ce sont là des expressions fâcheuses, mais
 
 qui ne tirent pas à conséquence, étant donné le ton
 
@@ -454,8 +465,11 @@ la parole. Au nom de l''Anarchie, c'est Jean Grave.
 , Voilà fixé, pour l'Histoire, un point important.
 Anarchiste respectueux de la voie hiérarchique, Jean
 Grave me pose une question par l'intermédiaire de mon
-— Qu'est-ce que j'entends par les industriels de l'Anarchie?
+Directeur.
+De Directeur à Directeur. —
+Qu'est-ce que j'entends par les industriels de l'Anarchie?
 ASE — Les mots l'indiquent. J'entends ceux qui font de l'anarchie une industrie, une lucrative industrie, et qui ont quitté
+dure ; :
 le petit métier dont ils vivaient très mal, pour vivre très
 bien de la propagande anarchiste.
 
@@ -474,7 +488,7 @@ Autorités anarchistes. Les gens malintentionnés m'ont
 quelquefois représenté comme un anarchiste. On voit bien
 que je n'en suis pas un, puisque j'ai contre moi les personnes qui décernent le diplôme.
 
-Il n'y a encore que des insinuations, de petites
+Il n'y a encore là que des insinuations, de petites
 méchancetés, rien d'irréparable. Je remarque simplement qu'il était assez naturel de la part de Grave de
 s'adresser à Vaughan et non à Gohier, puisque Vaughan était un arbitre accepté; il était bien inutile à ce
 propos d'accuser Grave de respecter la hiérarchie. — Je
@@ -494,7 +508,7 @@ article de Gohier qu'il est nécessaire de reproduire
 
 Pendant deux années de bataille, depuis la première réunion dreyfusarde jusqu'à la grande journée de Longchamp,
 
-nous avons des compagnons anarchistes dans le camp
+nous avons eu des compagnons anarchistes dans le camp
 
 de la vérité. C'est eux qui ont supporté le premier choc
 des bandes nationalistes, quand les masses socialistes demeuraient encore incertaines. À Chalon, ces jours derniers,
@@ -502,8 +516,10 @@ les compagnons anarchistes offraient, avec une sombre
 énergie, leurs poitrines aux baïonnettes de la Défense
 républicaine. Cinq anarchistes ont été empoignés dans
 leur domicile, au saut du lit, par les estafiers du ministère
+Waldeck-Millerand.
 
 Ces hommes sont des braves, qui paient toujours de leur
+personne.
 
 Ily en a d'autres qui prennent le nom d'anarchistes et
 qui s'en font des rentes: les cabotins, les industriels de
@@ -527,6 +543,7 @@ l'état-major de la rue Mouffetard et le pape de la Montagne
 Sainte-Geneviève ne m'effraient pas plus que l'état-major
 de la rue Saint-Dominique ou le pape du Vatican. Voyezvous que j'aie chassé Boisdeffre du ministère et bravé la
 Société de Jésus pour subir les. sévérités de M. Jean Grave,
+ci-devant savetier, « tombé » journaliste ?
 Ce publiciste éminent nous reproche de manquer d'artuments. Nous devons en avoir, puisqu'il les prend et fabrique
 son « canard » à coups de ciseaux dans notre journal. En
 voici quelques autres qu'il ne nous empruntera sûrement
@@ -578,6 +595,8 @@ Qu'il soit prince, balayeur, évêque, général ou tondeur
 de chiens, l'homme qui pense ainsi ne peut être qu'une
 ._ créature méchante et vile.
 
+J'ajouterai deux faits.
+
 En février 1894, M. Jean Grave figurait parmi les accusés
 du procès des Trente. Dans une affaire politique, on ne
 confie jamais sa cause qu'à un ami politique. M. Jean Grave
@@ -588,7 +607,9 @@ effréné. La conclusion me paraît limpide. On l'aurait tirée
 pour moi si, dans le procès de l'Armée contre la Nation,
 j'avais demandé le secours de M. Joseph Ménard ou de
 
-. Depuis que je lutte sans reläche et sans merci contre les
+Auffray. .
+
+Depuis que je lutte sans reläche et sans merci contre les
 prétoriens et contre les jésuites, je n'ai pas été insulté dans
 un seul journal ouvertement réactionnaire, y compris la
 
@@ -614,7 +635,7 @@ des oppresseurs, avait la frousse. Il se sauvait. Il tenait
 rentra dans Paris, pour savoir si les hommes qu'il vilipende
 - avaient sauvé sa liberté et son commerce.
 Voilà le Pape anarchiste, le Rochefort de la dynamite.
-C'est qui fait peur aux bourgeois!
+C'est ça qui fait peur aux bourgeois!
 Drôle de temps tout de même, où l'on appelle socialistes
 les gens qui fusillent les grévistes, qui envoient des armées
 à la croisade, qui vendent des Légions d'honneur, qui banquettent avec Schneider et s'agenouillent au saint sacrifice
@@ -623,10 +644,11 @@ du roi d'Espagne, clients de la Société de Jésus et de la
 Patrie française, chasseurs de grouses en Ecosse, habitués
 de la Côte d'Azur et pique-assiettes des châtelains!
 Comme il serait beau, le socialisme, sans les repus et les
+exploiteurs !
 Comme elle serait séduisante, l'anarchie, sans les saltim-,
 banques et les ventrus!
 Tel est l'acte d'accusation. Les abonnés des Cahiers, EE,
-qui ont le Danton de Romain Rolland, y retrouveront,
+qui ont lu le Danton de Romain Rolland, y retrouveront,
 le système de Fouquier-Tinville. Je veux reprendre et
 examiner tous les griefs. Je constate d'abord que la
 flatterie initiale à l'adresse des anarchistes dreyfusards,
@@ -659,14 +681,14 @@ on a dit la même chose de Guesde et j'ai entendu un
 admirateur de Gohier comparer Guesde au Bouddha qui
 se contemple le nombril.
 
-Gobhier a raison, d'ailleurs, de relever l'épithète de
+Gobhier a eu raison, d'ailleurs, de relever l'épithète de
 bâtard échappée aux Temps Nouveaux; j'ai déjà dit
 là-dessus mon sentiment. Je n'approuve pas non plus
 ces paroles: Protégeons-nous de ceux qui se sacrifient
 pour nous autant que de nos ennemis. Je ne parviens
 pourtant pas à démêler ce qu'elles décèlent de méchant
 et de oil dans une âme. — Pourquoi encore traiter
-Grave de faussaire? Parce qu'il ne met pas l'orthographe? Cela je n'en sais rien, n'ayant jamais une
+Grave de faussaire? Parce qu'il ne met pas l'orthographe? Cela je n'en sais rien, n'ayant jamais vu une
 
 ligne manuscrite de Grave, et cela m'est égal, parce que
 j'ai peu de considération pour l'orthographe: on la met
@@ -679,7 +701,7 @@ sérieux. Ajalbert m'a devancé pour une réponse; car je
 
 - savais, et beaucoup de camarades savaient que Grave
 n'avait choisi de Saint-Auban comme avocat dans le!
-Procès des Trente que sur la recommandation d'Ajalbert, avocat ordinaire de la Révolte. Gohier a en
+Procès des Trente que sur la recommandation d'Ajalbert, avocat ordinaire de la Révolte. Gohier a dû en
 convenir dans l'Aurore du 4 mars. Je veux lui faire
 noter encore qu'Émile Henry fut défendu, très mal ilest
 vrai, par Hornbostel. Ce qui tend à démontrer que
@@ -691,7 +713,7 @@ le public très souvent de sa détention à Clairvaux. Quand
 il en sortit, par l'avant-dernière amnistie politique, il
 ne laissa pas organiser de manifestations pour fêter son
 retour: il savait peut-être que beaucoup d'amis actuels
-de Gobhier, beaucoup de socialistes, n'auraient y
+de Gobhier, beaucoup de socialistes, n'auraient pu y
 prendre part, fatigués qu'ils étaient d'avoir acclamé la
 veille cet autre grand proscrit, le marquis de Rochefort.
 . Ce n'était d'ailleurs pas comme gérant de La Révolte?
@@ -709,7 +731,7 @@ ne regarde pas Gohier, cela ne regarde personne. L'hiver,
 ilest vrai que Grave se rend quelquefois à Nice, ou au
 moins dans les environs. Ce n'est pas un privilège à son
 
-seul usage; d'autres compagnons ont profiter de la
+seul usage; d'autres compagnons ont pu profiter de la
 même hospitalité, sans toutefois que la jouissance de
 la villa incriminée soit un commencement de communisme; la personne qui en est propriétaire la réserve
 ses seuls amis. Il est vrai encore que pour atteindre la
@@ -749,13 +771,15 @@ prouverait? Gohier refuserait-il d'entrer dans une
 société faite pour combattre la peste ou la tuberculose
 si, par hasard, le Sultan rouge en faisait partie? En tout
 cas une circonstance pareille est insuffisante pour faire
-ou laisser dire que Grave a moucharder quelqu'un
+ou laisser dire que Grave a dû moucharder quelqu'un
 Montjuich. On ne prononce pas de ces paroles sans avoir
 en main des preuves irréfutables.
 
 Je ne vois pas davantage que Grave puisse être rendu
-responsable de la mort des guillotinés. Je n'ai pas
+responsable de la mort des guillotinés. Je n'ai pas lu
+tout ce qu'il a écrit; mais dans ce que j'en ai lu, je ne
 merappelle pas avoir trouvé une provocation précise
+au meurtre. Grave a pu se prononcer autrefois en faveur
 de la propagande par le fait, des moyens violemment
 révolutionnaires. Mais Gohier, moins que personne,
 peut le lui reprocher. Tous les jours, en effet, il nous
@@ -772,7 +796,7 @@ N'accusons pas non plus aussi facilement le voisin de
 - lâcheté. Grave n'était pas à la journée de Longchamp,
 c'est vrai. Je ne crois pas qu'on en puisse conclure,
 comme l'a fait Gohier dans l'Aurore du 8 mars, qu'il ne
-se trouverait pas dans toute autre occasion où il faudrait payer de sa personne. Je soutiens d'abord qu'il
+se trouverait pas là dans toute autre occasion où il faudrait payer de sa personne. Je soutiens d'abord qu'il
 n'y a pas un militant, dans un parti quelconque, qui ne
 
 se soit trompé, au moins une fois, sur l'importance probable d'une manifestation, qui n'ait cru pouvoir sacrifier
@@ -793,6 +817,7 @@ instinctivement réunis dans le quartier des journaux,
 prêts à organiser la lutte. De l'Aurore on envoya vers
 prit des mesures et le complot n'eut même pas un commencement d'exécution. Mais il subsiste ceci, que, sans
 tergiverser, un certain nombre de camarades se trouvèrent prêts à assumer toutes les responsabilités: Grave
+était là.
 Grave pouvait répondre lui-même à Gohier; ilnela
 pas voulu. Deux jours avant le grand article de Gohier,
 Charles Albert, dans les Temps Nouveaux, commençait
@@ -803,12 +828,14 @@ qu'il paraisse des calomnies dans l'Intransigeant ou
 dans la Libre Parole. Je ne me résigne pas à trouver
 autre chose que la vérité dans le journal où Zola a
 dénoncé des crimes et où moi aussi, grâce à vous, j'ai
-attaquer de vrais coupables. — Après l'article de
+pu attaquer de vrais coupables. — Après l'article de
 Gohier, Grave déclara que ceux qui le connaissaient
 savaient à quoi s'en tenir, que l'opinion de ceux qui
 pouvaient croire Gohier sur parole lui semblait négli- À
+geable.
 Gohier cependant ne s'arrêta pas. Le 4 mars parurent
 dans l'Aurore les lignes suivantes:
+MYSTÈRE ÉCLAIRCI
 Tout finit par se découvrir. On sait que les grands
 événements de l'Histoire ont toujours été provoqués par
 de petites causes.;
@@ -836,7 +863,7 @@ un correcteur en plus.
 S'il s'était installé à l'Aurore, le gras intellectuel de la
 rue Mouffetard eùt fait un mauvais marché. Son ventre
 aurait fondu. Et, pour ses voyages à Nice, il n'aurait pas
-de permis de circulation gratuits sur les rapides: nous
+eu de permis de circulation gratuits sur les rapides: nous
 ne faisons pas chanter le bourgeois.
 
 , Comme la Société de Jésus, les Grandes Compagnies
@@ -868,7 +895,7 @@ le droit d'écrire serait un apanage? Ce qui me choque
 surtout c'est ce persiflage féroce et meurtrier. Gohier a
 
 dépassé les bornes, si large que l'on conçoive le
-champ de la polémique. Si Grave a les premiers
+champ de la polémique. Si Grave a eu les premiers
 torts, — et je n'ai pas hésité à le montrer, — ces torts
 furent légers en eux-mêmes, effacés presque par ceux
 que Gohier s'est attribués, de propos délibéré. Devant
@@ -890,7 +917,7 @@ fait le plus d'impression sur les lecteurs de M. de
 Rochefort, ce ne sont pas les accusations importantes,
 ce sont les accusations de ridicule, celles qui signalent
 à la foule les imperfections physiques, les défauts de
-manières, les maladresses. Ce sont aussi les accusations démagogiques. nous avions cru que le grand
+manières, les maladresses. Ce sont aussi les accusations démagogiques. Or nous avions cru que le grand
 serviçe rendu par l'agitation des années dernières avait
 été de débarrasser le socialisme de tous les éléments
 démagogiques qui l'avaient encombré jusque-là. Ces
@@ -918,6 +945,8 @@ est un dossier pour servir à l'histoire intérieure de la
 Coopération des idées. Nous n'avons mis dans ce dossier
 que les documents qui marquent pour la Coopération
 des idées le commencement et la fin de cette année
+ouvrière.
+DOSSIER
 La Coopération des idées du samedi 7 juillet 1900
 publiait cet article de M. Gabriel Séailles
 Deherme poursuit son œuvre: les résistances et les
@@ -928,6 +957,7 @@ impuissants, il exalte la volonté des forts. Je me garderai d'opposer à l'homm
 sagesse timide, hésitante: il faut sans doute qu'il )
 tienne compte des circonstances, qu'il prévoie les diffi-
 ! cultés, mais il est seul à savoir ce qu'il peut mettre d'intelligence, d'énergie, de courage au service de son
+œuvre.
 La Coopération des Idées était une bien petite chose,
 alors que nous l'inaugurions dans notre petite salle de
 la rue Paul-Bert; non seulement elle a grandi, mais elle
@@ -1034,6 +1064,8 @@ lutte contre le mal sous toutes ses formes. Elle doit » donner au prolétariat 
 
 chose pour lui-même. Sans direction commune, ses
 
+forces se perdent, se dispersent, se contrarient; com-
+
 posées en une même résultante par l'association, elles
 
 deviendraient irrésistibles. Mais l'association ne se.
@@ -1083,7 +1115,7 @@ beaucoup de volonté, beaucoup d'amour.
 
 Des gens intéressés prédisent qu'avec la démocratie
 
-l'art disparaître, ils pleurent l'exil prochain de la
+l'art va disparaître, ils pleurent l'exil prochain de la
 
 beauté qu'ils se croient seuls à retenir encore parmi
 nous. Rassurons-nous. L'art s'abaisse quand il ne sert
@@ -1108,6 +1140,7 @@ pourront inspirer aux artistes des formes nouvelles
 de la beauté, s'ils sont autre chose que des magasins
 et des bazars, s'ils répondent à un idéal nouveau, et
 s'ils le manifestent: la volonté de réaliser la justice
+ici-bas.
 Mais n'allons pas imaginer que cela sera parce que
 à cela doit être en vertu des lois de la sacro-sainte évoluj tion. Ilest d'autres possibles. Des esclaves ne fonderont
 pas la société libre. De la laideur des âmes jamais ne
@@ -1163,6 +1196,7 @@ ne constituons plus alors qu'un amas confus, amorphe,
 d'individus en lutte, ouverte ou sourde, les uns contre les
 autres, où la victoire n'est même pas assurée aux plus
 forts, aux plus vaillants; mais presque toujours aux moins
+généreux, aux moins scrupuleux.
 
 Mais les victimes, à mesure qu'elles deviennent plus nombreuses, élèvent leurs voix. Leurs clameurs se font plus
 
@@ -1178,20 +1212,21 @@ tort, ou à raison, elles se sentent en dehors de la société,
 dégénérescence, la criminalité latente, tout le déchet pitoyable de nos civilisations centralisées, sont le coefficient
 redoutable de la misère en révolte.
 
-. Nous en sommes de cette période tragique de transition
+. Nous en sommes là de cette période tragique de transition
 entre la phase de l'instinct et celle de la conscience.
 
 L'humanité a épuisé toutes les conséquences désagrégeantes de la phase critique. Elle s'est saturée d'analyse. Elle
-a le calice du doute et de la négation jusqu'à la lie. Noblement, elle a immolé tout ce qui faisait sa joie et sa force.
+a bu le calice du doute et de la négation jusqu'à la lie. Noblement, elle a immolé tout ce qui faisait sa joie et sa force.
 
 Des sentiments, des croyances, des concepts nouveaux
 vont germer et converger. Une conscience collective autre
-s'affirmer intensément. Il faut que l'homme se sente en
+va s'affirmer intensément. Il faut que l'homme se sente en
 communion avec l'homme pour reconstituer, avec une solidarité plus grande des éléments et une complexité plus
 riche de l'ensemble, tout ce qui était épars, dissous; pour,
 aussi, harmoniser ce qui était antagonique.
 
 Le Palais du Peuple est un premier effort d'organisation
+sociale.
 
 Ce sont des pierres qui marquent les étapes successives
 de l'humanité. L'antiquité a dit son rève de beauté par ses
@@ -1226,6 +1261,8 @@ fera l'éducation physique, on travaillera joyeusement au
 développement harmonique du corps (1).
 Enfin, au fond de ce rez-de-chaussée, on installera un hall
 pour la récréation des enfants et des jeunes gens et une
+
+salle d'escrime.
 
 Au premier étage, ce seront d'abord des petits et grands
 bureaux et salons qu'on louerait à différentes sociétés ouvrières: cercles d'amis, mutuelles, syndicats, coopératives,
@@ -1270,6 +1307,7 @@ dans les Palais du Peuple, qui donneront une âme à la démocratie et une raiso
 Nous convions tous les hommes de bon vouloir à se
 joindre à nous:il n'y a pas d'œuvre plus urgente, plus
 essentielle, plus belle, plus féconde que celle que nous
+allons entreprendre.
 Puis La Coopération des idées donnait la composition du
 
 à MM. Pierre BAuDIN, ministre des travaux publics (1).
@@ -1281,18 +1319,25 @@ Maurice Boucuor, homme de lettres.
 et des hommes on y reconnaît aisément, mêlés aux hommes
 qui travaillent, les hommes-décorations, les noms qui représentent. La même remarque s'impose pour les témoignages dont nous voyons que les signataires ont accompagné l'envoi de leur signature.
 
+- ; tué: ce
+
 treizième cahier de la deuxième série
 MM. Ferdinand Buissox, professeur à la Sorbonne.
+Eugène CARRIÈRE, artiste peintre.
 Victor CHARBONNEL, homme de lettres.
 Georges CLEMENCEAU, homme de lettres.
+Docteur DELBET, député.
 Hector DEpasse, homme de lettres.
 Lucien Descaves, homme de lettres.
 Docteur Paul Duguissox, médecin-chef de l'asile
+Sainte-Anne.
 Émile Ducraux, membre de l'Institut, directeur
 de l'Institut Pasteur.
 A. Esrivas, professeur à la Sorbonne.
 D'EsrourNELLES DE CONSTANT, ministre plénipotentiaire, député.
 Arthur FONTAINE, directeur du Travail au Ministère du Commerce.
+Lucien FONTAINE, industriel.
+Eugène FoURNIÈRE, député.
 Gustave GEFFROY, homme de lettres.
 Charles GDE, professeur à la Faculté de droit.
 Charles GuIEYSsE, secrétaire général de la So-

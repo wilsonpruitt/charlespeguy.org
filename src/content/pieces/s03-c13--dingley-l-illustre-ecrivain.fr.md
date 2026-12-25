@@ -5,14 +5,18 @@ lang: fr
 title: Dingley, l'illustre écrivain
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 15121
+wordCount: 14214
 ---
 ; paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
 
 Les Cahiers publieront des mêmes auteurs
 
+à (a RME SE:
+Des mêmes auteurs
+
 Ales Are en vente à la librairie des cahiers
+4e Date
 
 A la mémoire de Mr. Cecil Rhodes,
 mort avant la consommation de son injustice.
@@ -23,7 +27,7 @@ Partout où l'on parle anglais, personne n''ignore
 le nom de l'illustre écrivain Dingley. Les enfants
 eux-mêmes le connaissent: maint d'entre eux
 apprend à lire dans ses livres. C'était un homme
-d'une gaieté, d'une fantaisie, d'une fraîcheur d'imagination incomparable. Il semblait à l'aurore du
+d'une gaieté, d'une fantaisie, d'une fraîcheur d'imagination incomparable. Il semblait né à l'aurore du
 monde, dans un temps où les sens des hommes
 rivalisaient avec ceux des bêtes. Qu'il décrivit une
 forêt vierge de l'Inde, un oflice de commerce dans
@@ -38,9 +42,9 @@ de l'homme a poussé des fleurs merveilleuses: les
 plaines du Gange, témoins de l'effort le plus désespéré des penseurs pour découvrir un sens à la vie.
 Du contraste entre les préoccupations mesquines
 des Européens émigrés là-bas et une civilisation
-indigène saturée par les rêves des philosophes morts il y a des milliers d'années Dingley avait
+indigène saturée par les rêves des philosophes morts il y a des milliers d'années Dingley avait su
 tirer les effets les plus saisissants. Car lui, dans sa
-cervelle d'artiste sur cette terre, il unissait
+cervelle d'artiste né sur cette terre, il unissait
 l'esprit pratique, concret, des hommes de race
 anglaise à l'âme insatisfaite de la vie et passionnée
 pour le rêve d'un Hindou: il avait l'ardeur d'un
@@ -69,7 +73,7 @@ villes. Et tout ce monde des bois vit d'une vie à la
 fois réelle et fantastique. Cette œuvre était un jeu
 merveilleux dont le succès dépassa les limites de la
 langue anglaise. Dingley connut la gloire: il fut
-l'homme le plus de l'univers. Sa photographie
+l'homme le plus lu de l'univers. Sa photographie
 était partout: dans les revues, les magazines, les
 journaux. Elle s'étalait aux boutiques de tous les
 libraires du nouveau et de l'ancien monde. Sur les
@@ -86,7 +90,7 @@ Quand la guerre du Transvaal fut déclarée il
 enfant le cinquième étage d'un hôtel immense,
 d'où il pouvait voir la vie de la Tamise. Quand le
 vent soufflait et que la brume cachait les toits, il
-aurait se croire dans un phare.
+aurait pu se croire dans un phare.
 
 La guerre changea l'aspect de la rue: elle devint
 plus hâtive, plus inquiète, plus nerveuse. Dingley
@@ -128,6 +132,7 @@ admirables les unes que les autres. IL s'était battu
 contre les Afridis, dans l'Inde, contre le Mahdi, en
 Égypte, contre les Birmans..… Le nombre de ses
 conquêtes grandissait avec la pile de soucoupes
+empilées.
 
 La porte s'ouvrit: un homme entra; à peine un
 homme, un grand enfant à l'air vieillot: le troisième héros. Ses yeux passèrent, sans se fixer, sur
@@ -165,17 +170,18 @@ reconnut la qualité de sa joie. Tout de suite, sans
 enlever son manteau, le corps légèrement penché
 en avant, les mains appuyées au pommeau de sa
 canne, il lui raconta quelle inspiration lui était
-— Comprenez-vous, Jeanne, un jeune homme
+venue —
+Comprenez-vous, Jeanne, un jeune homme
 pareil à celui que je viens de voir — des
 yeux faux — des cheveux rares — chlorotique —
 la dernière misère. Il s'engage au service de la
 Reine, non par patriotisme — pour quelques gui- nées. — Par la vertu de la guerre il redeviendra
-un homme nouveau... Si vous l'aviez avec son
+un homme nouveau... Si vous l'aviez vu avec son
 long corps souple, sa figure imberbe, ses gestes
 mous. Il éveillait l'idée d'une fille! Imaginez cet
 être resté encore quelque temps à Londres, il
 tombe dans la plus basse crapule. Mais la guerre
-le prendre, en faire un homme sain et vigoureux.
+va le prendre, en faire un homme sain et vigoureux.
 
 — Et vous l'appelez?
 
@@ -229,6 +235,7 @@ du pillage comme celles qui furent conquises jadis
 par nos aïeux danois. Les formes du pillage seules -
 sont différentes aujourd'hui de ce qu'elles étaient il
 y a dix siècles. L'échange pacifique est un rêve de
+fous.
 
 à — J'aime comme vous la guerre, répondit Jeanne
 appuyée elle aussi le front à la vitre, mais je suis triste de penser que des hommes de votre pays
@@ -242,9 +249,10 @@ laids et vieux.
 riches, moins laids et moins vieux?
 
 La femme de Dingley avait hérité de ses aïeux
+français émigrés au dix-septième siècle en
 un sentiment juste des caractères. Sa très grande
 admiration pour son mari ne l'avait pas aveuglée
-sur les limites de son génie: il était pour
+sur les limites de son génie: il était né pour
 enchanter l'imagination des hommes, non pour
 moraliser, fût-ce sur la guerre.
 
@@ -280,7 +288,7 @@ signé mon article de mon nom.
 Et il montrait du doigt à sa femme sur la feuille
 encore humide son nom écrit en toutes lettres.
 
-— C'est vrai. Je n'avais pas encore un leader
+— C'est vrai. Je n'avais pas encore vu un leader
 du Times signé. Je vous félicite, mon ami.
 
 — Je ne l'avais pas demandé.
@@ -312,6 +320,7 @@ homme grand, sec, rouge, habillé d'écarlate, avec
 une petite baguette à la main et une calotte ronde
 sur la tête. les mêmes voyous auxquels la misère et le vice donnait un air de famille. Et c'était toujours le même bar avec ses tasses ébréchées, Le gin
 et le papier que les gueux finissaient toujours par
+signer.
 
 Dans la salle du War-Office où étaient affichés
 chaque jour, sur plusieurs colonnes, les noms des
@@ -320,7 +329,7 @@ inoubliables. Un chapitre de son roman devait
 porter ce nom si tragiquement banal: salle
 d'attente. En vérité le sombre royaume de l'Attente,
 cette salle ordinairement vide et nue! Dingley ne se
-rappelait avoir nulle part de pareïlles expressions
+rappelait avoir vu nulle part de pareïlles expressions
 de désespoir; dans la foule qui attendait chaque
 jour l'apparition des listes, il reconnaissait des
 visages. Quelques-uns séduisaient plus particulièrement son œil d'artiste; il les observait à la dérobée.
@@ -329,13 +338,14 @@ faces humaines les effets de l'appréhension! La
 lumière avait peine à percer la couche de crasse
 ancienne épaissie sur les vitres; dans ce jour sale
 les teints les plus éclatants de jeunes filles semblaient livides. Avant l'affichage des noms, pour
-tromper l'angoisse, les gens rassemblés chuchotaient très bas, très bas comme s'ils avaient peur
+tromper l'angoisse, les gens rassemblés chuchotaient très bas, très bas comme s'ils avaient eu peur
 de réveiller, dans une salle voisine, quelque bête
 redoutable. La distinction entre les classes était
 abolie; Dingley vit des gentlemen aux cylindresles plus reluisants causer avec des gens à casquettes
 des femmes de la plus fine aristocratie en confidences avec des femmes vêtues de haillons. Ces
 instants d'égalité parfaite duraient jusqu'à l'apparition des listes. Alors c'était une poussée; à
-qui verrait! Ceux qui n'avaient au tableau
+qui verrait! Ceux qui n'avaient lu au tableau
+aucun nom ami s'en allaient, furtifs. Dingley
 les revoyait le lendemain, à la même place,
 avec la même physionomie d'angoisse que la
 veille. Après la grande poussée, quand la foule
@@ -379,7 +389,7 @@ les soirs
 — Mort, répondit-il avec un sourire pénible.
 
 — Pauvre Crook! Il ne recevra pas les friandises
-de Archie!... Vous avez sa mère?
+de Archie!... Vous avez vu sa mère?
 
 Dingley répondit « oui d'un signe de tête. Après
 un assez long silence sa femme murmura
@@ -414,8 +424,9 @@ détaillait l'agonie de Cronje et de son armée.
 
 Le cinquième jour, pendant le diner, le téléphone
 sonna impérieusement. Dingley avait posé le récepteur sur sa table, près de son assiette. Il écouta
+— Ça y est. —
 
-— On l'a pris? demanda Jeanne.
+On l'a pris? demanda Jeanne.
 
 — Non. Il s'est rendu, répondit-il avec mépris.
 
@@ -479,6 +490,7 @@ sa femme, il eût éprouvé la puissance évocatrice
 de la musique, la vie de bord avait été le meilleur
 stimulant de son génie. Il avait espéré, pendant
 cette traversée, recréer en lui l'état divin d'une
+inspiration soutenue.
 Dingley se mit au travail: sa femme, dans une
 chambre voisine, jouait — assez mal — une suite
 de banalités musicales: des valses, des chansons de
@@ -512,7 +524,7 @@ Le dîner était l'heure la plus gaie du jour.
 Beaucoup des gens rassemblés autour de la longue
 table, qui pelaient une poire ou râclaient un
 chester, avaient parcouru le monde les uns en quête d'aventures, les autres par devoir professionnel. Il
-y avait Ted Cox, le plus fameux reporter du
+y avait là Ted Cox, le plus fameux reporter du
 Royaume-Uni, assis en face de Thibert, un dessinateur français envoyé par l'Illustration dans
 l'Afrique du Sud. Le vagabondage par toutes les
 terres, sur toutes les mers, n'avait pas affaibli chez
@@ -525,6 +537,7 @@ et les imbéciles!
 — C'est dommage, répondit Mrs. Dingley en
 regardant tour à tour le dessinateur et le journaliste;
 vous avez réalisé, messieurs, le type le plus moderne
+d'héroïsme : le dévouement à la Nouvelle et à
 l'Image.
 
 — Oh! nous, répondit Cox, qui faisait avec ses
@@ -537,8 +550,9 @@ News, ne me contredira pas. Celui-là, Mrs. Dingley,
 était, comme vous dites, un vrai héros de la Nouvelle et de l'Image! La dernière photographie qu'il
 a prise est celle où l'on voit un canonnier blessé à
 mort à l'instant où il tire la ficelle de la pièce: la chute du soldat fait partir le coup. Il vous souvient,
+Thibert? —
 
-— Parfaitement. Quand Kurrachee prit ce cliché,
+Parfaitement. Quand Kurrachee prit ce cliché,
 il était assis à dix mètres du canonnier sur la roue
 d'un caisson renversé. Le même obus qui démolit le canonnier envoya le pauvre Kurrachee dans
 l'autre monde.
@@ -546,11 +560,15 @@ l'autre monde.
 — Ainsi, s'écria Dingley éclatant de rire, votre
 mulâtre fut tué par le dernier obus qu'il photographia?
 
-— Impossible de pousser plus loin le dévouement à l'Image!
+— Précisément. —
+
+Impossible de pousser plus loin le dévouement à l'Image!
 
 — Vous n'avez jamais été blessé, monsieur Thibert? demanda Mrs. Dingley.
 
-— La Providence veille sur vous!
+— Mon Dieu non. —
+
+La Providence veille sur vous!
 
 — La Providence? c'est possible. Je n'y crois
 pas pour les autres, maïs j'y crois pour moi...
@@ -568,6 +586,7 @@ pouce de leur main gauche levé perpendiculairement au canon du fusil?
 
 — C'est vrai, répondit Harvey. Mais, en somme,
 ce sont des brutes, qui ignorent même l'usage d'une
+brosse à dents.
 
 Thibert aimait cet aimable garçon de lieutenant.
 
@@ -575,7 +594,7 @@ Quelles raisons il avait de hasarder sa vie dans le
 Sud de l'Afrique. Il était riche et pouvait fort bien
 rester chez lui, près d'un vieil oncle très riche
 dont il était l'unique héritier. Un jour que le dessinateur le poussait, Harvey avait répondu
-— Je suis dans une société qui m'a inspiré
+— Je suis né dans une société qui m'a inspiré
 des sentiments propres à favoriser sa conservation.
 Cette communauté, je crois sincèrement qu'elle en
 vaut une autre, et je la défends. Voilà tout.
@@ -600,8 +619,11 @@ quand le bal sera fini! dit Ted Cox.
 de plaques Lumière sans emploi.
 — Et une occasion perdue, ajouta Cox, de voir
 autre chose que des mitraillades de nègres, des
-jaunes ou des cuivrés: enfin on voir des Blancs
+jaunes ou des cuivrés: enfin on va voir des Blancs
 contre des Blancs!
+
+Dingley pensa
+— Si Barr allait arriver trop tard!
 
 Elle ne marchait pas son histoire de Barr.
 
@@ -641,21 +663,24 @@ coin il y en avait qui luttaient.
 
 Dans l'étroit espace où tous ces hommes étaient
 entassés, trois cents auraient été mal à leur aise.
+Ils descendirent.
 
 Dans la cale, quarante mulets étaient au fond.
 Leurs litières n'étaient séparées que par une
 barrière de bois des paillasses où couchaïent les
+hommes. —
 
-— Ce sontles plus malheureux qui habitent ici,
+Ce sontles plus malheureux qui habitent ici,
+remarqua Dingley. —
 
-— Au contraire, répondit le capitaine, ils demandent tous à descendre là-dedans. pue le mulet,
-mais tient chaud. « Les gens du peuple sont frileux. »
+Au contraire, répondit le capitaine, ils demandent tous à descendre là-dedans. pue le mulet,
+mais ça tient chaud. « Les gens du peuple sont frileux. »
 
 Dingley fit la grimace. Du côté des cuisines il
 aperçut un boulanger qui puisait l'eau dans le
 réservoir des latrines pour éviter d'aller à la pompe.
 
-Le capitaine haussa les épaules. Après tout, les
+Le capitaine haussa les épaules. Après tout, ça les
 regarde, n'est-ce pas?
 
 Dingley revint dans le salon des officiers peiné
@@ -692,7 +717,7 @@ refrain. La chanson s'abattait sur la mer, comme
 les ailes d'un gigantesque oiseau. Elle sortait des
 poitrines de ces jeunes hommes si pleine, si vigoureuse qu'elle semblait l'improvisation des soldats et
 des marins... Dingley se rappelait le moment où il
-avait l'idée de cette chanson, l'endroit où il
+avait eu l'idée de cette chanson, l'endroit où il
 l'avait écrite, la peine qu'elle lui avait coûtée.…
 
 Il revint sur son bateau. Des brins de paille et de
@@ -707,8 +732,9 @@ son fils.
 
 — Voulez-vous ne pas jouer, et vous dépécher,
 dit gaiement Jeanne, qui passa dans la porte entrebâillée le bout du nez et son bras nu. Elle s'habillait. Dingley la surprit dans sa chambre en jupon
+court. —
 
-— Vous sentez l'âne, mon ami.
+Vous sentez l'âne, mon ami.
 
 — Jmaginez sept cents hommes dans un immonde
 sabot, pêle-mêle avec les mulets, abrutis par la vie
@@ -716,7 +742,9 @@ de bord. Quand j'ai quitté le bateau, ils se sont
 réveillés pour entonner l'hymne que j'ai composé.
 Vous n'avez rien entendu.
 
-— Non, nous n'avons rien entendu. Dingley fut
+Jeanne répondit : —
+
+Non, nous n'avons rien entendu. Dingley fut
 contrarié que cette rumeur de gloire n'eût pas dépassé deux cents yards.
 
 Dingley avait l'habitude de peindre ses compatriotes physiquement propres; il ne pouvait les
@@ -746,6 +774,7 @@ que s'il se fût adressé à une princesse. Elle
 était pour lui une Scheherazade hindoue, une
 légende vivante... Dans l'esprit simple, rempli de
 contes de nourrice, soumis à la fatalité, Dingley aimait l'esprit le plus pareil au sien qu'il eût jamais
+rencontré.
 
 Pour la vêtir, nulle étoffe assez précieuse, assez
 rare. Dingley cherchaït pour elle les tissus les plus
@@ -791,8 +820,9 @@ enfants trépassèrent. Alors fut résolue la construction du canal que tu as vu
 montagnes dans le pays de Chamba.
 
 — Ce canal, interrogea Dingley, ombragé de ces
+grands arbres ? —
 
-— Précisément. En deux années le fossé fut
+Précisément. En deux années le fossé fut
 achevé. Mais l'eau des lacs qui devaient l'emplir,
 
 enchantée par les Dragons, refusa d'y couler. La
@@ -813,7 +843,8 @@ Dingley, le menton étayé sur ses poings fermés, les
 coudes au genoux, levait les yeux sur l'Hindoue qui
 se tenait assise le buste droit, les mains à plat sur
 les cuisses, dans l'attitude d'une déesse d'Égypte.
-— Trois jours et trois nuits les Brahmanes hésitèrent. Ils n'auraient peut-être jamais le courage de
+Elle disait —
+Trois jours et trois nuits les Brahmanes hésitèrent. Ils n'auraient peut-être jamais eu le courage de
 paraître devant le roi Djehangir, si la foule ameutée
 devant le temple ne les avait contraints par sa clameur. Ils sortirent derrière le grand-prêtre, et s'en
 allèrent vers le palais, la tête basse, comme des
@@ -828,8 +859,11 @@ n'en finissait plus.
 
 — Eh bien! Seigneur, les Dragons veulent que
 ta fille, la belle, la noble Harribakti, remonte le
+canal jusqu'aux lacs.
 
 Djehangir fronça le sourcil.
+
+—.…. toute nue...
 
 Le roi se leva violemment de son trône.
 
@@ -840,8 +874,10 @@ Le roi se leva violemment de son trône.
 — Ce n'est pas tout, continua le Brahmane.
 
 — Qu'exigent-ils donc encore d'Elle? interrogea
-— Sa vie. Ils veulent qu'au terme de sa route
+anxieusement Djehangir. —
+Sa vie. Ils veulent qu'au terme de sa route
 elle plonge au fond du lac où l'attend le prince des
+Eaux.
 Les jours suivants le roi épia désespérément le
 Ciel, vers l'Ouest, pour voir si quelque nuage n'arrivait pas. Maïs le ciel restait d'un bleu impassible
 et la famine ravageait la ville. Le peuple contraignit Djehangir comme il avait contraint les Brahmanes. Il dut expliquer à sa fille ce que les Dragons voulaient d'elle. La belle Harribakti était
@@ -853,8 +889,9 @@ yeux de la multitude: elle devint plus blanche que
 le marbre de son trône quand elle sut qu'elle devait
 rejoindre, au fond du lac, le Génie des eaux. Après
 un long silence, elle répondit
+— J'irai. —
 
-— Arrête ici ta légende, interrompit Dingley. Tu
+Arrête ici ta légende, interrompit Dingley. Tu
 me raconteras la suite plus tard, plus tard. Le reste
 du jour et toute la nuit, il écrivit l'histoire du roi
 Djehangir et de la belle Harribakti. Le lendemain il
@@ -866,8 +903,9 @@ je vous prie. Je l'illustrerais volontiers...
 
 Il tendit la main pour recevoir les feuillets couverts de l'écriture menue de Dingley. Mais celui-ci
 les jeta dédaigneusement par dessus bord. Les
+pages s'envolèrent. —
 
-— Gh! dit Thibert stupéfait de ce geste, c'est de
+Gh! dit Thibert stupéfait de ce geste, c'est de
 la belle joie que vous jetez au vent!
 
 Jeanne regarda avec regret les feuilles envolées
@@ -920,6 +958,7 @@ Le soir même Dingley racontait à Thibert sa visite
 au camp des prisonniers.
 
 — Tout à fait la même race, remarqua le dessinateur, que les gueux de Hollande ou les Huguenots
+français.
 
 Ce soir-là une douce clarté était sur la mer, au
 ciel, dans l'air de la nuit. Tous les éléments semblaïent favorables à l'homme. Dingley vintappuyer
@@ -931,6 +970,7 @@ femme ne pensait à rien, enveloppée dans la caresse
 de cette nuit, si douce qu'elle faisait oublier l'heure.
 Le bateau s'avançait, sans roulis, sans tangage,
 presque sans bruit: les étoiles pâlirent jusqu'à la
+mort...
 
 Encore étonné de la première humiliation qu'on
 eût osé infliger au nom anglais, devant lui, Dingley
@@ -953,13 +993,13 @@ d'une tête. Sous le feu, une vache avait mis bas.
 Enfin ils virent la vraie guerre, en accompagnant
 les colonnes. Thibert eut La chance de se trouver,
 maintes fois, à peu de distance des points de chute
-des obus. De ces photographies, parues dans
+des obus. De là ces photographies, parues dans
 l'Illustration, aussi dramatiques que scientifiquement intéressantes: obus tombant au milieu d'une
 formation en ordre dispersé — obus éclatant sur
 une voiture de munitions — cheval sans cavalier
 
 éventré par la mitraille. Jamais on n'avait encore
-reproduits d'une manière aussi saisissante des
+vu reproduits d'une manière aussi saisissante des
 hommes et des bêtes immobilisées par l'effroi ou
 éparpillées aux quatre vents du ciel.
 
@@ -967,6 +1007,7 @@ Thibert était désolé de ne photographier que des
 Anglais. Les Boers ne se laissaient pas approcher.
 Et il regrettait de ne pas avoir encore assisté à une
 de ces déroutes si riches pour les amateurs de ces
+mouvements tragiques, imprévus,
 auxquels se livre une humanité affolée.
 
 Cox, lui, employait toute l'ingéniosité de son
@@ -974,6 +1015,9 @@ esprit à déguiser par des phrases habiles les échecs.
 Quand un régiment était repoussé, se retirait sur
 une position inexpugnable; quand une colonne
 battait en retraite, elle opérait un mouvement de
+concentration en arrière.
+
+Dingley regardait.
 
 Archie était heureux dans la grande villa: il
 s'était ennuyé à Londres et sur le paquebot. Il
@@ -1003,7 +1047,7 @@ intervalles, vers un kopje où s'était fortifié l'ennemi.
 
 Nous mettons pied à terre, tous les trois. En avant
 de la première ligne il semblait qu'il n'y eût pas un
-homme vivant. nous savions tous que l'ennemi,
+homme vivant. Or nous savions tous que l'ennemi,
 abrité derrière les rochers, nous regardait venir,
 attendant pour tirer que nous fussions à quatre
 cents yards. Le soleil levant découpait au ras de
@@ -1023,6 +1067,7 @@ venaient derrière. Tout près de moi, Thibert profita
 de ce répit pour prendre une vue panoramique de
 la bataille: des petits bonshommes épars sur les
 collines, dans la plaine; de ci, de là, des nuages de
+poussière...
 Quand les Irlandais eurent rejoint, l'assaut fut
 relancé. J'arrivai sur la crête avec les premiers
 
@@ -1050,8 +1095,10 @@ balle ne l'atteint. Il revient vers nous, toujours courant, un paquet sous le br
 
 Et ce diable d'homme me répond
 — Je n'en sais rien. Mais j'ai ses clichés. Les
+voici.
 
 Les fifres et les cornemuses se mettent à jouer l'air: Écosse, verte Écosse, nous nous soufenons
+de toi.
 
 Le lendemain j'ai retrouvé Cox étendu sur une
 paillasse dans la cour d'une ferme, légèrement
@@ -1059,7 +1106,7 @@ blessé et toujours gai. Je lui demandai s'il avaitdes
 nouvelles de Thibert.
 
 — Thibert! Je crois bien. On l'a ramené ici hier
-au soir, à demi mort. Ce matin il a être réveillé
+au soir, à demi mort. Ce matin il a dû être réveillé
 par le bruit des caissons qui roulaient devant la
 ferme. Le pauvre diable avait le délire: il s'estlevé
 pour aller voir. On l'a retrouvé contre la porte, son
@@ -1067,17 +1114,22 @@ appareil sur ses genoux, accroupi comme une bonne
 femme qui vend des pommes au marché. On l'a
 poussé: il est tombé sur le nez.
 
-— Vous pouvez le voir: il est la-bas dans la
+— Mort? —
+
+Vous pouvez le voir: il est la-bas dans la
+grange.
 Notre ami était couché sur la terre battue: sa fine
 figure caprine toute barbouillée de boue, les yeux
 grands ouverts... Cette mort m'a beaucoup ému;
 mais à la guerre comme à la guerre! Sait-on qui À
+vivra demain ?
 
 La femme de Dingley sentit qu'elle pleuraït: elle À
 
 4 aimait la gaieté gamine du dessinateur. Elle sou
 
 — Pauvre Thibert, il-ne sera pas enterré en
+Beauce !
 Lord Kitchener avait imaginé de brûler les fermes
 du Veldt et de réunir dans de vastes camps les
 enfants et les femmes des combattants boers. Il
@@ -1117,6 +1169,7 @@ seraient morts de faim. Que la responsabilité du
 sang versé retombe sur ceux qui s'obstinent à continuer la guerre avec un entêtement féroce et
 stupide... Dites à Archie que je lui rapporterai un
 grand fouet boer long de neuf pieds et des boîtes
+à mitraille
 Quand la femme de Dingley reçut cette lettre,
 Archie était déjà très malade; il ne descendait plus
 au jardin; le docteur redoutait la dysenterie.
@@ -1141,17 +1194,21 @@ Les officiers s'inclinèrent et lui serrèrent la
 main, sans mot dire.
 Le journaliste le suivit:
 
-— Archie, très mal. Il faut revenir. Pourvu que
+— Mauvaises nouvelles? —
+
+Archie, très mal. Il faut revenir. Pourvu que
 je n'arrive pas trop tard, répondit Dingley d'une
+voix mal assurée.
 
 Le reporter ouvrit les bras, sans plus témoigner
-d'émotion. Il en avait tant mourir d'enfants
+d'émotion. Il en avait tant vu mourir d'enfants
 depuis quelques mois que la mort, même du fils
 d'un ami, ne le touchait guère.
 
 É — Vous prendrez mon cheval, dit obligeam_ ment le journaliste. Il est plus frais que le vôtre.
 . C'est une bête boer échappée qu'un cavalier vient
 de me vendre.
+— Merci, j'accepte.
 Les deux hommes allèrent aux piquets où les
 chevaux étaient attachés. Cox reconnut le sien, un
 alezan éborgné par une balle et sans queue.
@@ -1160,7 +1217,8 @@ il est bon.
 Dingley se mit en selle.
 — Reconnaîtrez-vous votre route? demanda le
 reporter. À votre place, je demanderais un guide
-— Inutile. Les chevaux crevés marquent la route.
+au colonel. —
+Inutile. Les chevaux crevés marquent la route.
 Dingley s'élança de toute la vitesse de son petit
 cheval, sur le Veldt, dans la direction de Bloemfontein. La nuit était assez claire. Autour du cavalier, aussi loin que la vue pouvait s'étendre, une
 vaste plaine, sans un arbre, sans une maison.
@@ -1178,7 +1236,7 @@ Un lourd silence écrasait le Veldt. Dingley ne voyait,
 n'entendait plus rien. Son cheval s'arrêta net et
 refusa d'avancer. Il mit pied à terre. Le sol fraîchement remué s'enfonçait sous ses pas. Sa botte
 découvrit la face d'un homme enfoncé dans la boue.
-Un combat récent s'était livré: on avait enterré,
+Un combat récent s'était livré: là on avait enterré,
 à la hâte, les morts dans ce champ. Il était tombé
 sur un charnier. Il allait, traînant son cheval par la
 bride. Il avait l'impression de patauger dans une
@@ -1186,12 +1244,12 @@ sanglante bouillie, d'écraser des têtes, des bras,
 des poitrines. Ses pieds se décollaient difficilement de la terre humide, comme si les morts le
 tiraient par les bottes. Dans un éclair, il se souvint
 de toutes les maisons qu'il avait habitées et où il
-aurait être à l'abri cette nuit: les cabines de
+aurait pu être à l'abri cette nuit: les cabines de
 transatlantiques, les bungalows de l'Inde, son
 appartement de Londres, la villa où vivait Jeanne
 et l'enfant malade. Lentement, à la peur vague qui!
 l'avait envahi, succédait l''étonnement d'être, lui,
-l'homme le plus du monde, à cette heure, seul,
+l'homme le plus lu du monde, à cette heure, seul,
 dans un charnier, au milieu du Veldt, halant son
 cheval par la bride. En ce moment que faisait
 Archie? S'il allait mourir? Il ne s'émouvait guère
@@ -1221,7 +1279,9 @@ auprès de son fils, que Archie pouvait mourir sans
 
 . qu'il en fût même averti, il répondit avec une brusquerie impolie à un jeune Boer qui lui demandait, dans l'anglais le plus élégant, qui il était et comment il passait si tard dans ces parages.
 
-. — Vous nous permettrez de visiter vos poches, répondit le Boer: c'est l'usage de la guerre.
+— Un reporter égaré ! . —
+
+Vous nous permettrez de visiter vos poches, répondit le Boer: c'est l'usage de la guerre.
 
 Dingley lui remit son calepin, ses notes et la dépêche de Jeanne.
 
@@ -1237,16 +1297,18 @@ chef, qui emmena Dingley dans un coin de la
 maison en ruines, où pendait un débris de toit.
 Quelques brins de paille humide ne réussissaient
 pas à cacher la terre battue. Le Boer invita Dingley à
+à s'étendre là. —
 
-— Je vous prends votre lit?
+Je vous prends votre lit?
 Vous êtes mon hôte. Désolé de ne pasen avoir
 un meilleur à vous offrir. Si vous étiez venu hier,
 la maison était encore très confortable. Mais on l'a
 fait sauter ce matin après un petit combat.
 — Qui s'est livré non loin d'ici
-A cinq ou six milles. Vous avez passer
+A cinq ou six milles. Vous avez dû passer
 ttpar la
 On a tué beaucoup de monde? J'ai traversé un
+véritable charnier.
 N...on: Un petit engagement, une dizaine de
 morts, tout au plus. Dingley fut surpris. Sous l'empire de l'effroi et de la nuit, il avait cru patauger
 dans une bouillie de chair et de sang, quand ilmarchaït dans une terre détrempée.
@@ -1275,12 +1337,12 @@ comment s'y prendre pour engager l'entretien.
 — Me permettez-vous, sir, dit-il enfin en s'adressant à son compagnon, de vous demander votre
 pays d'origine. L'excellence de votre anglais...
 
-— Je suis près d'Abrahamskraal, pas loin
+— Je suis né près d'Abrahamskraal, pas loin
 d'ici. Je m'appelle Villiers, et je suis ancien élève
 
 d'Oxford... A mon tour, vous me permettrez de
 vous demander si vous êtes pressé de revenir à la
-Côte? La dépêche que j'ai l'indiscrétion de parcourir.
+Côte? La dépêche que j'ai eu l'indiscrétion de parcourir.
 — Oui, répondit Dingley avec une angoisse qu'il
 ne parvint pas à dissimuler, un enfant malade.
 — Vous pourrez partir à l'aube, interrompit le
@@ -1306,7 +1368,7 @@ cordon de lumière dorée.
 Le guide de Dingley était un enfant d'une quinzaine d'années, monté à cru sur sa bête, les jambes
 ballantes. Il semblait ne faire qu'un avec son cheval,
 qu'il excitait seulement de la voix. Son corps
-souple suivait tous les mouvements de l'animal.
+souple suivait tous les mouvements de l'animal. II
 était d'une souveraine élégance.
 
 Dingley songeant à Archie pensait qu'il serait heureux s'il acquérait, un jour, cette maîtrise de cava- lier. Tout en galopant, il adressa plusieurs fois la
@@ -1321,6 +1383,7 @@ arbre grêle qui ressemblait à un peuplier.
 Dingley remercia son guide: il allait repartir au
 galop. Mais l'enfant saisit son cheval par la bride
 — Excusez, sir; c'est un de nos chevaux que vous
+montez.
 
 Dingley le regarda Stupéfait: il montait le cheval
 que Ted Cox lui avait prêté. Et c'était bien en effet
@@ -1329,8 +1392,9 @@ un cheval boer.
 — Vous serez à la station dans une heure, si vous
 
 . marchez bon train, dit l'enfant avec un malicieux
+sourire. —
 
-— Après tout, il a raison, pensa Dingley, cette
+Après tout, il a raison, pensa Dingley, cette
 bête n'est pas à moi.
 
 descendit de cheval, très dépité.
@@ -1376,6 +1440,7 @@ auprès du major. La figure de sir John Carey avait la couleur de la lie d'un vi
 
 — Une minute. je n'ai qu'une minute à vous
 donner, dit-il en invitant Dingley à s'asseoir. Nous
+sommes débordés, littéralement débordés.
 
 Il levait ses bras gros et courts, emmanchés
 dans une tunique rouge, comme pour surnager au
@@ -1394,6 +1459,7 @@ Le plancher brûlait les pieds de Dingley. Tout ce
 que lui disait sir John irritait son impatience.
 
 Enfin il reçut son laissez-passer et il prit aussitôt
+congé.
 Le major le rattrapa dans le couloir
 Vous di... di... dînez au mess, ayec nous, ce
 soir? Le train ne part qu'à onze heures. Vous avez
@@ -1431,6 +1497,8 @@ qui allaient et venaient autour de lui, s'interposait
 une chambre d'enfant malade... Il sortit de Bloemfontein: des soldats étaient occupés à tendre des
 grillages pour rendre plus efficace la besogne des
 
+sentinelles.
+
 De dix yards en dix yards une sonnette tintait à
 toute tentative d'escalade. Dingley montra son
 laissez-passer. Il se promena dans la plaine défoncée
@@ -1447,7 +1515,7 @@ des rues grouillantes de soldats faisaient une diversion à son inquiétude. Il 
 ligne des sentinelles.
 
 , L'heure du dîner approchaiït. A la porte du mess,
-il rencontra un médecin militaire qu'il avait connu aux Indes: Mr. Colgrave. Ce vieillard avait,
+il rencontra un médecin militaire qu'il avait connu aux Indes: Mr. Colgrave. Ce vieillard avait, vu
 mourir un grand nombre d'hommes et il avait toujours à raconter quelque significative histoire. Il
 marchait cassé, en s'appuyant sur un jonc blanc,
 à pomme d'ivoire. Au War-Office, on le tenait pour
@@ -1456,13 +1524,15 @@ l'armée se moquaient de sa science surannée.
 — Enchanté de vous voir, mon bon ami, dit-il
 en tendant à Dingley ses doigts tourmentés par la
 goutte. Sir John Carey m'assure que vous revenez
-— Je pars ce soir. Mon fils est malade.
+à la Côte ? —
+Je pars ce soir. Mon fils est malade.
 Mr. Colgrave fit la grimace:
 — Mauvaise affaire pour les enfants d'être à
 malades en ce moment, dans ce pays! Imaginezvous, ils meurent comme des mouches.
 Dingley connaissait les dernières statistiques: la
 mortalité infantile était terrifiante. Maïs tant que À
-Archie avait été bien portant, il n'en avait pas
+Archie avait été bien portant, il n'en avait pas eu
+souci.
 Le Major avait bégayé à tous les officiers qu'il
 avait vus que Dingley dinait, ce soir-là, au mess.
 Aussi la salle était pleine quand le romancier entra.
@@ -1478,8 +1548,9 @@ aller à lui, lui parler. De quoi, il ne savait pas au
 juste, mais lui parler de maladies, d'enfants, de
 ceux qu'il soignait à l'hôpital. Une pitié subite
 l'attendrissait sur le sort des petites victimes de la
+guerre. —
 
-— La guerre est finie, affirmait le major.
+La guerre est finie, affirmait le major.
 
 Ce n'était pas l'opinion de Mr. Colgrave qui voyait
 affluer les blessés.
@@ -1496,7 +1567,7 @@ intérêt passionné qu'il avait à voir, à entendre. Le
 pittoresque des choses et des êtres ne l'intéressait
 plus. Il devinait qu'il y avait des réalités profondes
 qu'il n'avait jamais soupçonnées; il entrevit le
-monde de la douleur... Ces ofliciers qui étaient et dont quelques-uns étaient ses amis lui parurent
+monde de la douleur... Ces ofliciers qui étaient là et dont quelques-uns étaient ses amis lui parurent
 d'une puérilité ridicule. La plupart, en somme,
 étaient de ces professionnels abêtis, comme il en
 existe danstoutes les armées du monde... Pour la première fois de sa vie Dingley jugeait impartialement des hommes de son pays. Il s'était toujours contenté
@@ -1507,12 +1578,16 @@ pas le loisir de réfléchir à cet état nouveau de sa
 sensibilité, qui pouvaitavoir une si grande influence
 sur son talent: l'heure était venue de partir.
 A ce moment le major bègue se leva et portant à
+sa flûte de champagne à la hauteur de sa tête — à
 travers le verre plein Dingley aperçut son nez d'i-.
 vrogne démesurément grossi par la réfraction:
 — Messieurs, à la santé de l'illustre écrivain qui...
+qui... qui a eu le courage de laisser sa famille à la À
 Côte pour suivre les opérations de la guerre.
 — L'imbécile! murmura Harvey. On n'est pas
 plus maladroit!
+Dingley répondit presque à voix basse : À
+— Monsieur, à la santé de la Reine et de sa vaillante armée!
 Harvey monta près de Dingley dans le cabriolet
 qui attendait à la porte. Ils franchirent sans mot
 dire la distance qui les séparait de la gare. Le lieu- y LEUR
@@ -1522,8 +1597,10 @@ Dingley et qu'il voulait du silence.
 
 — Vous me télégraphierez, n'est-ce pas? dit Harvey en descendant de la voiture.
 
-— Non. A Pretoria. Je viens de recevoir l'ordre
-de rejoindre French. J'aime mieux que de rester
+— À Bloemfontein ? —
+
+Non. A Pretoria. Je viens de recevoir l'ordre
+de rejoindre French. J'aime mieux ça que de rester
 ici dans la crotte.
 
 — Sans doute, sans doute, répondit distraitement
@@ -1535,7 +1612,10 @@ provisions bourré à éclater et d'où sortait le goulot
 d'une bouteille, une cruche meublaient cette manière
 de cabine.
 
-— Vous me télégraphierez, n'est-ce pas? répéta
+Le train siffla. —
+
+Vous me télégraphierez, n'est-ce pas? répéta
+Harvey.
 
 Dingley, appuyé contre la porte du fourgon, salua
 de la main le jeune homme debout sur le quai,
@@ -1547,6 +1627,7 @@ French avec les troupes de Botha.
 
 Le train n'avançait qu'avec une désespérante
 lenteur. Une pluie fine et inlassable ajoutait sa
+tristesse à la monotonie du paysage. De la tête à la
 queue du train, du chauffeur aux soldats employés
 à la litière des bêtes embarquées, la même inquiétude: une surprise de l'ennemi. Dingley se serait
 estimé heureux, il y avait seulement quelques jours,
@@ -1572,6 +1653,7 @@ brutale de trente milles les aurait écrasées.
 voie serait plus sûre. On avancerait plus vite... Il
 espérait trouver là-bas une dépêche de Jeanne: il
 fut déçu. Aucune dépêche ne l'attendait. Son
+inquiétude grandit.
 
 Une nuit — il somnolait, étendu sur la chaise
 longue — il fut éveillé par des jurons et des cris, et
@@ -1587,6 +1669,7 @@ fallait ramasser tous Les blessés.
 — Alors! Faut-il qu'il crève comme un chien,
 contre la voie, s'écrièrent des hommes furieux.
 Nous ne pouvons l'emporter: il ne peut se teniren
+selle.
 
 Dingley mit la tête à la portière. Devant lui une
 immense étendue déserte: un peloton de soldats
@@ -1605,6 +1688,8 @@ n'avait été touché qu'un cheval et le pauvre diable
 étendu là. Le blessé regardait de tous ses yeux,
 écoutait de toutes ses oreilles.
 Ses regards étaient épouvantés. Dingley lui
+demanda :
+— Où es-tu blessé ?
 Il ouvrit la bouche. Aucun son n'en put sortir.
 — Sir, répondit un cavalier, il comprend tout
 ce qu'on lui dit, mais il ne peut pas parler. La balle,
@@ -1623,12 +1708,12 @@ Dingley demanda au chef de train
 — Ne voyez-vous aucun inconvénient à ce. qu'on
 l'étende sur ma chaise longue.
 
-— vous regarde, sir, vous êtes maître chez
+Ça — vous regarde, sir, vous êtes maître chez
 vous.
 
 Dingley fit coucher sur sa chaise longue le blessé,
 qui lui envoya un regard tel que l'artiste n'en avait
-jamais de plus émouvant jaillir d'une prunelle
+jamais vu de plus émouvant jaillir d'une prunelle
 humaine: un regard chargé de toute la reconnaissance que ne pouvaient traduire ni les gestes du
 blessé ni sa voix.
 
@@ -1646,6 +1731,7 @@ aurait mieux valu pour lui rester dans un faubourg
 de Londres et y crever de misère.
 
 Il lui versa entre les dents quelques gouttes de
+champagne.
 
 Il devait être un bon compagnon, puisque ses
 camarades l'avaient si vaillamment défendu contre
@@ -1654,6 +1740,7 @@ le mécanicien...
 Dingley fut repris, un instant, par son désir de
 faire parler les gens incultes, de recueillir leurs
 impressions toutes nues, dépouillées de littérature; il aurait voulu l'interroger, lui demander qui il
+était, ce qu'il avait vu, ce qu'il regrettait.…
 Mais cet homme était aussi muet que s'il avait été
 mort. Couché raide sur la chaise longue, les yeux
 attachés aux planches noires du plafond, il était
@@ -1674,8 +1761,8 @@ l'écrivain fit une comparaison mélancolique:
 JIl aurait mieux fait de rester à Londres, de ne
 connaître pour décrire la guerre que les nouvelles
 - données par les journaux. Il y avait, décidément,
-des choses capables de troubler la vision de l'artiste le mieux trempé. Ainsi, il avait souvent des gens mourir, sans. en ressentir le moindre effroi.
-Mais il n'avait pas encore de blessé pareil à ce
+des choses capables de troubler la vision de l'artiste le mieux trempé. Ainsi, il avait souvent vu des gens mourir, sans. en ressentir le moindre effroi.
+Mais il n'avait pas encore vu de blessé pareil à ce
 singulier camarade de chambre — un mort vivant.
 Et Archie se porterait bien.
 
@@ -1693,9 +1780,11 @@ doucement la main du blessé et lui dit sans conviction: « Au revoir mon ami, a
 pas le courage d'achever ce mot: le regard du soldai le dispensait de la banalité de ce souhait. Au
 médecin qui le reconduisait à la porte de la salle
 d'attente qui servait d'infirmerie, Dingley demanda
-— Il mourir, n'est-ce pas?
+— Il va mourir, n'est-ce pas?
 
-— Hélas! non. Il est fort possible qu'il vive!
+Le médecin répondit —
+
+Hélas! non. Il est fort possible qu'il vive!
 
 Le jour suivant il arrivait au Cap. Une légère
 voiture conduite par un cocher noir et attelée de
@@ -1709,7 +1798,9 @@ noir: elle semblait déserte.
 Dingley escalada le perron. Sa femme avait
 entendu grincer la voiture sur le sable de l'allée.
 Elle demanda penchée sur la rampe de l'escalier
-— (est moi!
+— Qui est là?
+Il répondit : —
+(est moi!
 Déjà il était près d'elle, sur un large palier où
 s'ouvraient trois portes: deux étaient sombres; la
 troisième éclairée par des bougies brûlant au fond
@@ -1719,6 +1810,7 @@ d'une chambre.
 — Mort? cria Dingley d'une voix rauque.
 
 Elle tomba dans ses bras: étroitement enlacés ils
+pleurèrent.
 L'Hindoue sortit de la chambre éclairée, au fond
 
 de laquelle luisait la tête pâle de Archie entre les
@@ -1757,9 +1849,11 @@ sur sa nuque, COMME les fines branches du saule.
 Or, à mesure qu'elle avancçait, le long du canal, sur
 les deux rives poussaient de grêles bambous plus
 serrés que la trame d'un châle de cachemir. Personne ne vit ainsi la Vierge nue. Mais la Déesse
+ou le Dieu...
 Jeanne descendit le perron- Dingley accroupi sur
 les marches, la tête dans ses mains, ne la vit pas.
 L'Hindoue la regarda passer sans interrompre Sa
+légende.
 Jeanne n'entendit pas la fin du conte: elle erra
 dans le parc une demi-heure. Quand elle revint,
 
@@ -1788,6 +1882,8 @@ sur les genoux de l''Hindoue en murmurant, dans
 le patois de Calcutta
 — Des contes, dis, raconte-moi des contes.
 
+Hate A NES
+
 Jérôme et Jean Tharaud
 
 le mardi 15 avril 1902
@@ -1796,12 +1892,15 @@ le mardi 15 avril 1902
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
+demeurent libres.
+
+Nous servons
 
 des abonnements de souscription à cent francs;
 des abonnements ordinaires à vingt francs;
 et des abonnements de propagande à huit francs.
 
-Il sans dire qu'il n'y a pas une seule différence
+Il va sans dire qu'il n'y a pas une seule différence
 de service entre ces différents abonnements. Nous voulons seulement que nos cahiers soient accessibles à tout
 le monde également.
 
@@ -1814,6 +1913,7 @@ Nous ne consentons des abonnements de propagande
 que pour la France et pour la Belgique.
 
 Nos cahiers étant très pauvres, nous ne servons plus
+d'abonnements gratuits.
 
 Nous acceptons que nos abonnés paient leur abonnement par mensualités de un ou deux francs.
 
@@ -1827,5 +1927,6 @@ M. André Bourgeois, administrateur des cahiers, à
 reçoit pour l'administration et pour la librairie tous
 les jours de la semaine, le dimanche excepté, — de
 huit heures à onze heures et de une heure à sept
+heures.
 M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction le jeudi soir de deux heures à cinq heures.

@@ -5,7 +5,7 @@ lang: fr
 title: Communications. Les Petits Teigneux
 author: charles-peguy
 isAvertissement: false
-wordCount: 13436
+wordCount: 11459
 ---
 Le compte rendu sténographique qui a reproduit les
 quelques paroles que j'ai prononcées à la RRQ
@@ -16,8 +16,10 @@ mes paroles, et je vous serai fort obligé de faire la cor- ne.
 rection nécessaire dans votre prochain cahier
 Vous verrez que, dans la bourgeoisie française, il a cette #4
 double caractéristique: esprit critique et désir de servir la
+J'ai dit:
 Vous trouverez chez les intellectuels de la bourgeoisie à
 qui ont pris la défense d'une certaine
+caractéristique: esprit
 de servir la cause d'un déshérité. Fr) crue et désie
 serait tout à fait absurde d'attribuer en bloc à la
 rgeoisie française, — pins routinière et plus égoïste à -
@@ -31,7 +33,7 @@ Rien de bien intéressant à te conter. Navrement des
 surprise pour moi, mais la réalisation des craintes que
 concevoir les renseignements que j'avais et
 Far esprit des gens que j'avais vus à Pâques, si peu
-que j'en aie voir. Ici nous restons dans le plus vil
+que j'en aie pu voir. Ici nous restons dans le plus vil
 è mélinisme; les quelques radicaux du conseil sortant se
 à sont concentrés avec les sortants mélinistes et ont passé
 ! en queue de liste, laissant les radicaux qui n'en étaient
@@ -47,9 +49,9 @@ qu'ils ne l'avaient faite que parce qu'ils n'étaient pas
 assez forts pour marcher seuls, qu'ils s'empresseraient
 de lâcher les radicaux dès qu'il y aurait une force cialiste suffisante. Ce n'a été qu'un cri dans les milieux en
 À intelligents et libéraux de Brest: Quel maladroit! quel
-L”" gaffeur! ne se dit pas! — Et le bon Probae, es
+L”" gaffeur! ça ne se dit pas! — Et le bon Probae, es
 nous avons été à peu près seuls à le défendre.
-Pendant ces mêmes élections, le député radical de
+Eu Pendant ces mêmes élections, le député radical de
 ee: Brest — qui en réunion m'a fait Pefee d'un
 F. Isnard, a trouvé le moyen de se faire déshonorer
 pie journal méliniste, la Dépêche de avis à
@@ -81,6 +83,8 @@ des Universités populaires;:
 Et dire que j'ai
 Fine J'ai commencé cette lettre avec le parti
 Pris de t'écrire une laconique demi:!
+Solides amitiés
+Mon cher Charles,
 he. Je vais mieux. — Dans un de tes cahierstuas pourtant
 parlé des égards que l'on doit aux malades: sans vouloir
 insister, un mot de réponse m'aurait fait plaisir dansme
@@ -92,7 +96,7 @@ LAS Baudouin, je crains que tes cahiers continués dans es
 conditions ne répondent pas aux promesses. Hoi De
 à Le Progrès du Loiret (1) a été battu à plate couture
 Le Progrès du Loiret — je l'annonce aux quelques lecieurs à
-dinés et attardés qui n'en auraient pas connaissance par la.
+dinés et attardés qui n'en auraient pas eu connaissance par la.
 renommée universelle — est un journal assez récemment institué
 seule fin de faire à Orléans et aux environs ce que nousnomimons
 la défense de la République. J'ajoute — à l'usage de ces quelques à
@@ -113,11 +117,13 @@ bons de pain. Je de résonne mie
 dans les élections municipales et je crains que ce ne soit
 pour lui le coup de la mort. J'en serais tout à fait désolé.
 Enfin tout n'est peut-être pas perdu.
-Nous avons hier une conférence de Briat sur les )
+Nous avons eu hier une conférence de Briat sur les )
 bourses du travail. Il y avait environ soixante ouvriers
 dans notre immense Salle des Fêtes: vois comme c'est
+encourageant.
 Je ne sais si on t'a dit qu'HalmaGrand avait été odieusement combattu comme dreyfusard. Malheureusement
 les ouvriers n'ont pas marché pour lui et il a échoué
+piteusement.
 vieax républicains sans épithête. rédig
 gate la région lui tirent dans le dos. Je dans le Socialiste du 8 avril a
 été surpris de ratltude du Pro one orléanais n'ont guère
@@ -137,6 +143,7 @@ mor fe, dois encore, ajouter que c'est an Jane Le
 .| mier a odérés conservateurs clérieur doux PR" de vagues répn- De
 à avaient poissé pag és, trabissant leurs ctionnaires. Dès le Ylonnaires. masséez appoint formidable à collègues républicains,
 ‘. heureusement. Au'second tour les quatre mille voix réac.
+vriers s'abstinrent mal.
 
 avons à faire
 volontiers frondeur, indiscipli Orléans!L'ouvrier est
@@ -163,16 +170,17 @@ Loiret par une rivière bourgeoise, par des arbres bourgeois, par
 Ê Le des propriétaires bourgeois, par des locataires bourgeois, par des
 0 restaurateurs bourgeois, par des promeneurs bourgeois, par des
 pécheurs bourgeois, par la nature et l'homme aussi ennuyeusement
-à bourgeois. fut organisé l'horizon fait à souhait pour le plaisir
+à bourgeois. Là fut organisé l'horizon fait à souhait pour le plaisir
 des yeux. Pour ces fantaisies conventionnelles bourgeoises les
 À Orléanais contemporains ont naguère délaissé les vieux horizons
-larges et la plane beauté dela Loire ancienne. les ouvriers Care » sont encore plus accommodés aux bourgeoiseries d'Olivet que
+larges et la plane beauté dela Loire ancienne. Or les ouvriers Care » sont encore plus accommodés aux bourgeoiseries d'Olivet que
 AT. bourgeois de classe, pour ainsi dire. Aucun militant ne me dément!
 l'immense majorité des ouvriers orléanais,
 me. moins bourgeois que les bourgeois, le ner cons pour aller
 ne pensent à préparer leurs lignes et ‘enr Mara a Révolution
 ins pêcher à Olivet, et ne pensent nullement à préparer à bout à fait
 4) Sociale. On voit pourtant que cette révolution n'est
+achevée à Orléans.
 
 organisé par le Groupe des Li!
 avons nommés, dansant Se De nous avons relaté à la page
@@ -195,13 +203,13 @@ même à résumer le second moyen, car les droits du Tiers citoyen
 sont unanimement sauvegardés. Enfin nous ferions au besoin valoir
 ce moyen troisièmé: que la réponse des citoyens poursuivants, composée en sir, qui est le caractère intéressé, dépasserait de beaucoup
 le sextuple de la longueur de l'article incriminé, — Note de la Ré-
-Mon cher Péguy, j'ai avec beaucoup de plaisir la
+Mon cher Péguy, j'ai lu avec beaucoup de plaisir la
 note que tu as mise ingénieusement sur la couverture du
 . cahier, page troisième de cette couverture. à
 pie lautoritaire que nous avons toujours connu. ) LEROY
 ais il serait équitable d'exercer ton autorité sur toi- SA
 Il n'est pas
-For que nous n'ayons personne le
+For que nous n'ayons vu personne le
 saint. Tu avais annoncé à la troisièm
 ete au septième cahier que par exception
 : vacances de Pâques, du lundi 16 au samedi
@@ -211,14 +219,16 @@ Saint était le samedi
 de Pâques de ceux qui en avaient 4. Les vacances 1{
 lundi 9 au samedi 21, C'est ce de allaient du
 n'est pas ce que tu as dit. Mon camar. A dire. Ce:!
+Justin Latour,
 professeur de mathémati
 me l'a fait remarqué pis dans les classes delettres,
+On arrivée ici.
 Plains les personnes exactes qui auront
 c'est que j'avais fait de moi-même la
 plutôt qu'ayant commis l'erreur inverse de la tienne
 comme il devait avoir et non comme il y avait.
 aux ton cahier neuvième, page 32, il est question du
-samedi 21 juillet 1896. il suffit de consulter le calendrier perpétuel de l'almanach Hachette pour s'aperce
+samedi 21 juillet 1896. Or il suffit de consulter le calendrier perpétuel de l'almanach Hachette pour s'aperce
 voir qu'en 1896 le juillet tombait un mardi et que le
 à samedi était le 25. Lequel des deux doit-on lire? À la
 Cela fait mauvais effet, On sent venir la négligence, et
@@ -229,16 +239,18 @@ Aussitôt que les cloches de Saint-Germain-l'Auxerrois
 à auront commencé à sonner, si mal que soit fait ton
 service de renseignements, quelque abonné passant sur
 “4: les quais s'en apercevra bien et t'en informera. D'ailleurs
-Le: se saura: se sait toujours. Aussitôt que les cloches
+Le: ça se saura: Ça se sait toujours. Aussitôt que les cloches
 à de Saint-Germain l'Auxerrois auront ainsi recommencé
 à sonner, préviens-nous, et nous verrons Ce que nous a
 Mon cher Péguy, ne penses-tu pas que les à se
 unicipales, surtout les élections parisiennes, SOR® PRE
 me de matière à ton histoire projetée
+sérieuse contribution
 n'est pas une raison pour que tuajournes les docum
 les renseignements et les commentaires que tu nous
 sur ces élections jusqu'aux temps improbables où tu
 aborderas cette histoire. Quand nous parleras-tu des
+élections municipales ?
 Que faites-vous à Paris? A Castelréactionnaire nous Ne
 nous préparons tout doucement à la prochaine Saint- NE
 Barthélémy. J'ai peur que le gouverneur de Bayonne et
@@ -253,7 +265,7 @@ l'affairé Dreyfus qu'il
 qui! y avait enfin quelque chose de
 changé. Je ne suis pas!
 Pas Dien sûr que nous n'ayons
-tort. Mais il me semble à YOnS pas
+tort. Mais il me semble à YOnS pas eu
 de changé. L'éminent “veau qu'il y a quelque chose ms.
 frère du banquier am-Isaac, beau- à
 saac-Jac qui
@@ -272,6 +284,7 @@ n'a pas manqué.
 Que faites-vous là-bas? Ici nous nous préparons tout
 oucement à le Saint-Barthélemy. Voici ce que j'ai
 décidé pour moi-même et aucun général comité ne me
+fera changer d'avis.
 
 Le 24% août au matin je prierai tous ceux de mes amis,
 tous ceux de mes camarades, et aussi tous ceux de
@@ -282,7 +295,7 @@ bien se transporter, en masse, dans ma maison familiale,
 
 sise en campagne, à la Croix des Chaffauds. Excel.
 
-lente position militaire. Nous commanderons de une
+lente position militaire. Nous commanderons de là une
 
 route nationale, un chemin de grande communication,
 
@@ -313,9 +326,11 @@ teront leurs armes respectives. les meilleures
 
 à prix d'or, et par des amis Comm
 
+enlevées aux mémorables Sono
+
 une capitulation honorable. Nous taillerons. - tal
 dans mes murs au dommage de mes tuiles
-percerons des meurtrières au dommage des sie
+percerons des meurtrières au dommage des 1e sie
 Nous ferons des épaulements derrière mes vieux abricotiers. Nous creuserons des tranchées-abris dans mes;
 artichauts. Puis nous guetterons l'ennemi. Et si l'ennemi
 antisémitique tarde à nous attaquer, nous gagnerons du
@@ -339,9 +354,12 @@ orienter le De préliminaires destinés
 Tant que les avant-garde ses sa liberté d'action.
 commandement doit tee à es sont en présence, le
 
+Paris,
+
 ndré des Arts (même maison à ne. militaire, 11, Place
 naires. négliger peu ces prélimi.
 Une fois engagé, le
+combat a
 Vache: la préparation, — l'action décisise
 achèvement, — où résulte naturellement répartition
 des forces, dont le Principe peut se résumer ainsi
@@ -355,11 +373,12 @@ violent et concentré sur le point décisif — est l'acte principal de la lutte
 émotions de la lutte, jnsqu'à la solution définitive de l'af.
 faire, pour compléter le succès ou limiter l'insuccès — c'est
 la poursuite à outrance ou le rétablissement de l'ordre,
-Ces phases n'ont pas toujours la même importance rela-
+Ces phases n'ont pas toujours la même importance relative :
 Nous serons sans doute forcés de simplifier un peu À
 les pratiques cérémonieuses conseillées par la théorie;
 ( mais, devenus par cette action militaire partisans de
 l'émulation, nous saurons opportunément nous rappeler
+que ;
 viction qu'elle
 troupe engagée doit aller au feu avec la con
 D-- 4 Nous nous conformerons à ces indications plus brèves:
@@ -374,6 +393,7 @@ la débordant en arrière, à A qu'ils ne aient appuy
 me se dérouleront comme dans le combat offensif; ear si la défensive est destinée à attirer l'ennetpi
 sur un terrain où l'on eroit pouvoir lutter dans de bonnes
 conditions, elle doit, comme le combat offensif, avoir pour
+but de battre l'adversaire et, il y a lieu de le répéter, de
 briser par la force sa volonté. ne
 Nous briserons ainsi par la force la volonté antisémi- A
 tique. Mais des'imaginer que je vais recommencer comme
@@ -408,11 +428,13 @@ aux jours. Les bourgeois et les socialistes
 mentaires ne s'aviseront plus que le Rae
 accueillis dans leurs boutiques y font en
 ; page et
+à l'exercice de la marchandise.
 andes antisémitiques recommenceraient, je ferai tout
 Se que je pourrai pour aller vous voir. Nous ne pouvons
 pas faire défaut à Zola, ni au colonel Picquart. Eux,
 au moins, ils ne sont pas lâches. Tu me tiendras au
-à Monsieur, — Vous avez certainement à l'Exposition
+courant.
+à Monsieur, — Vous avez vu certainement à l'Exposition
 à la Frise du Travail, — porte monumentale. Si les reproductions que j'ai sont exactes, c'est une très belle œuvre.
 Il s'agirait de la faire copier par un scrupuleux et habile
 dessinateur. Je ne crois pas que l'on puisse utiliser la
@@ -426,6 +448,7 @@ we, L. petit dont les étudiants orneraient leurs chambres, qui
 è leur rappellerait à tout instant ce que nous nommons
 avec Jaurès l'étrange solidarité du genre humain. sers
 vous si un tel projet conviendrait à l'Union pour l'Action
+morale?
 Montpellier, 32, boulevard du Jeu de Paume.
 
 Un professeur de l'enseignement secondaire, Pas;!
@@ -459,6 +482,7 @@ Communiquent ou discutent les discours des chefs
 Le E. parti ou des groupes socialistes, ou quand ils publient
 les opinions des sommités socialistes de tous pays sur Le
 la justice universelle et sur les droits et devoirs du:.
+socialisme.
 à Je ne comprends toujours pas les divergences d'idées
 qui éclatent entre les divers groupements Parti, et
 encore moins les discussions qui en résultent.
@@ -476,6 +500,7 @@ tes les bonnes volontés, cultiver toutes les ‘aspirations,
 si tellectuellés ou non, vers un avenir meilleur. Est-ce que le
 socialisme tolérer chez lui des subtilités de casuistes
 min! sur des mots et sur
+sion A Don, besoin de définie à.
 fomire pour A à développer? lui qui est
 tant de formules pour ice, de l'amour et du tra: ne:
 la synthèse de mme étant la meilleure
@@ -487,6 +512,7 @@ jstianisme, telque l'a conçu l'aristotre
 me une marque d'infériorité,
 à ne aies infligée par un Dieu vengeur, plein de “ruse Hs:
 s. au pauvre bougre qui aima le premier et à tous ses descen:
+dants.
 on Et les socialistes révolutionnaires, qui veulent au plus vite
 s'emparer des pouvoirs publics par la force, sont-ils moins Le.
 raisonnables que les socialistes temporisateurs qui révent ne
@@ -507,7 +533,7 @@ ure intellectuelle, que tous les États SA
 è passés et présents, qui
 maintenu l'ignorance que par
 L'État bourgeois prépare-t-il mieux le je tale? —
-du collectivisme que ne le préparerait, tas soci Se: à
+du collectivisme que ne le préparerait, tas soci Se: va à
 
 rand, ni Jaurès, ni pose Lafarge, ni France, ni Mie.
 sur le socialisme et les nove Jene connais pas lenps idées
@@ -563,10 +589,11 @@ peut-être longue, car tous les esprits ne sont pas encore pré-
 ne universelle. Il faudra détruire les superstitions et:
 je travail à nous maîtres d'école, et aux
 rs. eureusement, quantité de ceux qui ensei- à
-même au nom de l'État républicain, sont encore
+pu même au nom de l'État républicain, sont encore
 de préjugés superstitieux, rie É à
 la collectivité, s'effraient même one
 Ils sont tous plus à plai
+plaindre qu'à
 ont cherché ou rêvé une, surtout ceux qui
 et ingrate. Et c'est encore une rai qu'une mission ardue
 contre le découragement et. raison pour les protéger
@@ -602,6 +629,7 @@ quoique étant plus instruits: que n'importe lequel des derniers élus ou réél
 ta pendant deux ou trois périodes et a obtenu 150 voix sur
 si votants et 1,200 inscrits. Constatez que les abstentions
 ne sont dues qu'à l'absence des électeurs merins, pour la
+plupart actuellement en
 Mon cher Péguy, tu as passé par lExposition, ou du
 moins tu as des amis qui ont le temps d'y aller. Jetede
 mande un renseignement sans importance: Le panorama
@@ -614,6 +642,7 @@ f. Nous n'entendons pas dense te à vingt-quatre
 . 0 ans, et j'ai été passer quai circulaire ministérielle m'a rappelé
 ) 9 rieà Paris. Puis, en 188, un mmerce de la librairie a des grâces.
 tion et à la visitation des foules. Ou bien
+Marchand : ;
 un panoram; rres colo- NE
 qu'il nous rappelle toutes les atrocités des gue
 niales, de nos guerres coloniales. Sur ce panorama, per, à
@@ -640,6 +669,7 @@ te comment les officiers colonisent et civilisent. C'est
 rendue avec une vie, un De scène de mœurs, une Jecon de ch,
 ris, une a dle choses
 de la réalité, Vigueur donnant l'impression
+à Sur ce
 Fes deuxième et dernier panorama Marchand, dif.
 ." Premier, s'exercerait l'inventive écon
 nos camarades, 1 Omie de » les administrateurs économes,
@@ -654,6 +684,7 @@ l'Exposition
 Hier, à deux heures, inauguration, avec le plus grand succès, du
 à Panorama de Madagascar, au Trocadéro, sous la présidence de
 M. Decrais, ministre des colonies, assisté de MM. Galliéni et Charles
+Roux.
 M. Louis Tinayre, auteur du Panorama, donnait lui-même la description de ses différents tableaux qui ont obtenu un vif succès,
 Le Panorama sera ouvert au public dés aujourd'hui dimanche;
 Le, nul doute que la foule ne se presse devant cette œuvre très intéresFE sante qui retrace les principaux événements de cette campagne de
@@ -722,12 +753,14 @@ combattu assez animeusement depuis le commencement
 pour avoir et droit à quelque repos et besoin de quelque
 A Par télégramme réponse à Marc Meunier.
 À dre DIT é tout
+ait insupportables. Lettre suit.
 
 Sans renoncer à l'intention que nous avons de présenter plus tard à nos lecteurs les documents et les rensei- “1
 gnements que nous aurohs recueillis sur le Parti
 Ouvrier Français et sur son histoire contemporaine et l'E
 récente, il nous semble que nous pouvons donner dès à
 présent quelques documents qui forment un petit
+ensemble :
 Le Socialiste du 11 mars 1900 publiait cet article en:
 pousse des universités populaires depui La
 puis quelque huit
@@ -746,6 +779,7 @@ siasmé de ans l'enthousiasme; il est touj
 anti ce que font les philanthr jours enthou4 à à dans la Petite République, opes. Il me prend
 as ans une conférence au Grou: ne nommer, parce
 sur Socialisme et les étudiants collectintellectuels, je m'étais
+me le RER ENT
 Permis de ne pas prendr
 de la bourgeoisie libérale « On Cette dernière marotte
 y a des socialistes qui voient que écrit Jaurès, qu'il
@@ -766,6 +800,7 @@ s'occuper de questions scientifiques qu'ils n'ont ni le temps,
 ture décadente de cette seconde moitié du siècle et pour
 s'empoisonner avec la morale.et l'économie bourgeoises.
 Mais les universités populaires flamberont comme feu de
+paille, tôt allumé, tôt éteint.
 Un ouvrier qui a appartenu successivement à notre orgs-
 ! nisation et à celle des blanquistes, est venu, il y à trois
 h. semaines, me demander nos brachurés et nos publications
@@ -779,6 +814,7 @@ sur les questions sociales et rétorquant leurs arguments: À
 Var. A on dirait qu'ils se croient d'une autre espèce, æquis
 7. 3 pensent que les ouvriers sont des brates àfacæhumane,
 privés « du bien de l'intelligence selon le mot de Dent
+me parla aussi de la méfiance, mêlée de
 avaient pour Vaillant, Guesde et les militants MAarxs"
 Un mme mener que le cation de Lanrgue ste
 elle était si éveillée que, pour ne pas les En
@@ -827,7 +863,7 @@ des sociétés humaines; on s'explique donc pourquoi il at.
 tribue à des doctrines théologiques les souffrances et les
 dégradations qui blessent son esprit et révoltent son cœur;!
 mais, dût Jaurès m'accuser d'interprétations venimeuses, je
-me vois forcé de déclarer à M. Anatole France que n'est
+me vois forcé de déclarer à M. Anatole France que là n'est
 pas la cause du mal et que tant que la propriété individuelle subsistera, les intellectuels, qu'ils appartiennent au
 politique, continueront à fabriquer des systèmes de morale,
 de philosophie et de politique pour cacher aux opprimés la
@@ -854,7 +890,9 @@ de êcher la fondation des cités.
 ouvrières et d'autres ŒUVrEs radis, mais de bons reils ne devaient pas
 cinq pour cent au leu de
 are du cinq pour cent aus sa à
+de l'Art et de la Scien
 présentent avec leur orviétan et: leur onguent chlorofor
+misé.
 L'ouvrier mal nourri, que dix et onze heures d'atelier
 épuisent, ne peut avoir qu'une très petite somme
 gie de reste pour organiser des syndicats, des coopérativ es à
@@ -867,6 +905,7 @@ Il n'y a qu'une science que les travailleurs doivent acquérir, même en se serr
 leur sommeil, c'est le socialisme, la seule science dont l'application supprimera leurs misères et leurs souffrances et
 ouvrira les portes d'un monde où tous les êtres humains
 pourront librement développer leurs facultés physiques et
+intellectuelles,
 Dans la Coopération des idées (1) du samedi 7 avril
 suivant, M. G. Deherme publiait cet article:
 Le Correspondant et le Socialiste contre l'Université populaire
@@ -901,6 +940,7 @@ a. Mais les faits sont là. Nos programmes mensuels de conLe à férences sont l
 “0 clairemént nos intentions claires.
 — nice Qu'à cela ne tienne. Tout le monde ne peut en avoir conD naissance. Et M. Delorme s'est dit: « Nos vieilles crapules
 de commanditaires nous en sauront gré et nos bons nigauds
+d'abonnés n'y verront goutte, allons-y ! »
 ù Ce mot historique était de circonstance: Il évoquait les
 trucs qu'il fallait.
 se M. Delorme sait que la Coopération des Idées a sept
@@ -912,12 +952,13 @@ Français, a sa rédaction et sôn administration à Paris, 5, rue ne
 Administrateur-délégué: Jean-Bertrand: Abonnement pour ni
 six franes. Le Socialiste est dans sa seizième année. Forma
 très petit journal. Paraît le dimanche.
+mieux, en mentant, en Là
 tronquant des tex es. ï etils
 faciles pour de telles consciences — de ses amis,
 citera les noms des conférenciers juifs et REF
 il oubliera les autres. Il dira que M. Sabatier, oye;
 Faculté de théologie protestante, que je n'ai je MA Le
-n'a jamais fait partie de la Coopération des Idées, en est'un
+n'a jamais fait partie de la Coopération des Idées, en est'un pu
 des fondateurs. à
 Il écrira: « Un aven, surpris à son fondateur, nous laissait
 entrevoir la cause efliciente de ce mouvement: « L'Affaire À
@@ -933,7 +974,7 @@ la vérité.
 implique nécessairement les mêmes procédés tortueux et
 mesquins. Les guesdistes, plus dupes des mot -
 être plus sincères: mais
-. À res: mais n'est pas la question. Pour la Te -
+. À res: mais là n'est pas la question. Pour la Te -
 ême raison, ils ne peuvent accepter l'éducati: For
 ; é pter l'éducation populaire:
 a lumière qu'elle fait, et Paction énergique qu'elle détermi; “16
@@ -949,6 +990,7 @@ trompé. ropes. » M. Lafargue s'est
 Nous avons osé. Aussi
 $on ticle, je lui ai écrit pour
 l'inviter à
+venir expo : à
 que MM. Guesde et Valse Songe 865 idées, ing
 OSé! — On ne m'a pas sont eux qui n'ont pas
 Ainsi, ce n'était Pondu. (1)
@@ -964,7 +1006,7 @@ Waldeck-Rousseau sur les syndicats et les Socialistes,
 
 l'article suivant que nous reproduisons pour mémoire
 et en lui en laissant toute la responsabilité (2), n'ayant
-assister en personne à l'entretien ici rapporté
+pu assister en personne à l'entretien ici rapporté
 il Nous avons publié dernièrement l'opinion de quelques
 Es. intéressés sur le projet de loi Waldeck-Rousseau, accordant
 Fes aux syndicats la personnalité civile. Notre enquête n'a
@@ -1002,6 +1044,7 @@ socialisme, autrement dit des chefs d'écoles socialistes.
 L'opinion de M. Jaurès nous était connue. Le leader des An
 socialistes indépendants, en plusieurs articles parus dans
 la Petite République, s'est montré un partisan résolu du LE
+projet Waldeck-Rousseau.
 Les exploités s'aperçoivent de plus en plus, a-t-il sa
 écrit, que, s'il est nécessaire d'affirmer et de propager te
 l'idéal souverain d'expropriation et de communisme, il
@@ -1017,6 +1060,7 @@ sation économique et de croissance juridique du prolétariat qui précédera l'
 le syndicat ouvrier est Le
 instrument décisif de progrès
 paratoire où il sembl its périnds pre
+semble, à
 entrions. nn: symptômes, que nous
 de Passant à l'étude des dispositions criti
 édération des Bourses du travail, PRE par la
@@ -1110,6 +1154,7 @@ Di. ne s'y laisseront pas prendre.
 An 4 le contraire pourrait se produire et que ce: projet est
 susceptible de réaliser l'unité ouvrière en attirant les
 ouvriers dans les syndicats dont ils retireraient plus de
+profits personnels qu'autrefois ?
 4 — Où sont-ils ces profits, ces avantages? Je ne les
 LT" vois pas.
 à Nous soumettons alors à M. Guesde certaines
@@ -1126,7 +1171,7 @@ citoyen d'une ville. La majorité déciderait et individu
 devrait s'incliner. Les conditions du travail délibérées
 par le syndicat seraient obligatoires pour vous Où
 voyez-vous cela dans ledit projet? Il accorde, dit-on, le
-droit au syndicat de contracter au nom de ses membres. Mais il l'a toujours ce droit, quand le patron a LE À
+droit au syndicat de contracter au nom de ses membres. Mais il l'a toujours eu ce droit, quand le patron a LE À
 bien voulu. Ce sera dans l'avenir comme dans le passé, TA!
 puisque cette clause est soumise à l'agrément patronal. +41
 Certains socialistes prétendent que ce projet oblige le 6 ne
@@ -1166,7 +1211,7 @@ Au reste, M. Jules Guesde condamne, au nom du dogme,
 be. bien d'autres choses que les socialistes indépendants, ses
 alliés d'hier, soutiennent, Il ne peut admettre que des somt cialistes se rendent solidaires d'un ministre appartenant
 un gouvernement bourgeois, ce ministre eût-il été des leurs.
-tte. Il leur reproche de n'avoir pas l'énergie de rompre,
+tte. Il leur reproche de n'avoir pas eu l'énergie de rompre,
 à comme il l'a fait, avec M. Millerand: « Ils voient mainte-
 à nant, dit-il en parlant d'eux, où les conduit leur pusillanimité. Mais il est trop tard, ils sont pris dans l'engrenage,
 Ne a et, après la loi sur le travail des enfants, les voilà con:
@@ -1210,8 +1255,9 @@ Nous en faisons la rainone Populaires nous étonne un peu.
 de souverain mépris: %. Jules Guesde nous répond d'un ton
 tance que. l'œuvre me ont autant d'impor-!
 reilles inventj Igneux. C'est
+SAtions qu'on amuse le peuple. —
 
-— Pourtant n'est-il é La
+Pourtant n'est-il é La
 ne faut-il pas fo: A d'instruire le peuple et
 : rmer d'abord des es pra cons
 républicains... Pris émancipés, des
@@ -1221,7 +1267,7 @@ ES cains, nous sommes des socialistes!
 É. Et cette boutade met fin à notre entretien.
 Hélas, cette boutade, comme dit le Temps, est une parole
 à que nous avons souvent entendue, (r) et il nous est cruel de
-constater que encore nous sommes en désaceord avec le
+constater que là encore nous sommes en désaceord avec le
 citoyen Guesde et ses amis.
 Nous proclamons, nous autres, notre foi républicaine et
 socialiste; nous sommes persuadés que la forme républicaine est nécessaire au développement normal des doctrines
@@ -1244,9 +1290,13 @@ aveugle, c'est à la raison que nous voulons nous
 Et je prétends que l'instituteur qui Lens
 l'enfant fait autant pour le triomphe de nos idées 4°
 IL est incontestable que cetie parole est où
+Guesde.
+
+EUX à
 
 crée Un groupe, une
 propagandiste le plus actif lorsqu'il crée groupe, A À
+organisation politique.
 Instruire le peuple, c'est la tâche la plus urgente qui ris
 s'impose à qui veut l'émanciper. Henri TuroT LA
 La Petite République du samedi 14 publiait la rectification suivante: Fil
@@ -1258,9 +1308,10 @@ la plus large hospitalité. #4:
 D'autant qu'il eût été intéressant de connaître les résultats
 de l'inventaire dont il réclame le bénéfice et que nous
 serions tout à fait enchantés de voir dissiper complètement
-la fâcheuse impression qu'a produire sur beaucoup de
+la fâcheuse impression qu'a pu produire sur beaucoup de
 socialistes les paroles qui lui furent attribuées par le
 rédacteur du Temps.
+‘Citoyen Turot, PER
 La lettre ci-jointe que j'ai adressée dès mercredi soir À
 au le Temps est une réponse suffisante à votre ï. y
 article de ce matin pour que je me borne à vous en où
@@ -1277,10 +1328,12 @@ A propos de l'interview que nous avons publiée, hier,
 À nous recevons de M. Jules Guesde la lettre suivante
 Paris, le 11 avril,
 Monsieur le directeur du journal le Temps.
+Monsieur,
 Sans mettre en doute la bonne foi de votre collaborateur, je ne
 ù puis accepter que sous bénéfice d'inventaire les paroles que me
 prête le Temps de ce soir, inexactes (1) notamment en ce qui concerne les éléments de division ouvrière que contient le projet de loi
 ê Waldeck-Millerand, les universités populaires et la « boutade » de
+à la fin.
 Nous maintenons l'exactitude des paroles que nous avons
 9 prétées à M. Jules Guesde, notamment en ce qui concerne
 les universités populaires et la « boutade » de la fin.
@@ -1289,7 +1342,10 @@ contenus, d'après M. Jules Guesde, dans le projet de loi
 ù Waldeck-Rousseau, nous ne croyons pas avoir trahi le sens
 de ses paroles.
 ï era que larectification insérée à la Petite Républig
+mot inexactes.
 fil ne comporte pas ce
+
+Mon ami,
 
 T'ayant communiqué la conférence du citoyen Lafargue, je suis heureux de pouvoir te communiquer la du
 conférence donnée par le citoyen Émile Vandervelde, sel

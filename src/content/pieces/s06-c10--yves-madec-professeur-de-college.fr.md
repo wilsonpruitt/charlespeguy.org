@@ -5,7 +5,7 @@ lang: fr
 title: Yves Madec professeur de collège
 author: brenn
 isAvertissement: false
-wordCount: 66867
+wordCount: 68109
 ---
 Du paraissant vingt fois par an -
 , rue de la Sorbonne, au rez-de-chaussée
@@ -49,6 +49,7 @@ hors d'état de tenir ma promesse.;
 . Présenter n'était pas le mot; une telle œuvre se présente toute seule; en réalité je me proposais, au conrte aire, et insidieusement, de me présenter moi-même en
 compagnie de Brenn; je ne pouvais trouver meilleure
 compagnie; je me proposais, m'appuyant sur ce fragment de réalité qu'est Yves Madec, de dire un peu de
+ce qu'il y aurait à dire du collège, de l'enseignement
 au collège, de l'enseignement secondaire, des petites
 villes, des arrondissements, des chefs-lieux d'arrondissem ent, de la politique dans les chefs-lieux d'arrondissement, de la vie locale, des U. P. locales, des sections
 locales de la Ligue française pour la défense des Droits
@@ -67,6 +68,7 @@ on me le permet, nous allons profiter de ce que ces
 quinze ou dix-huit cents pages m'interdisent d'écrire un
 peu pleinement pendant trois mois pour mettre au pair
 un certain nombre de travaux qui restaient en souf-;
+france.
 Demandant à nos abonnés comme auteur ce congé de
 trois mois, je pourrai consacrer entièrement ces trois à
 mois aux devoirs de ma gérance; il faut que j'assure la. À
@@ -79,13 +81,13 @@ Pendant le commencement de cette sixième série
 
 même, et sans qu'il en soit résulté aucun dommage pour
 
-À la fabrication nous avons procéder à une réinstallation
+À la fabrication nous avons pu procéder à une réinstallation
 industrielle complète, à une définitive installation industrielle; avant la fin de cette sixième série, et sans que
 
 notre institution première en subisse aucun dommage,
 nous aurons achevé une réinstallation commerciale et
 statutaire complète, une définitive installation commerwe ciale et statutaire.
-: Je ne crains pas de le déclarer, le cahier que l'on
+: Je ne crains pas de le déclarer, le cahier que l'on va
 lire est un nouveau Jean Coste; j'entends qu'il est pour
 la vie du professeur de collège exactement ce qu'était
 … je Jean Coste pour la vie de l'instituteur de village.
@@ -126,10 +128,11 @@ Lemieux était certainement,
 0 une vraie école de science,
 ARE école laïque, gratuite, qui en-
 : seignât pour tous, librement,
+en pleine lumière, à portes
 ouvertes! et fit déserter peu
 TE à peu le nid des chauvesTS souris.
 ue” Rien n'indique que le roi
-wait bien ni bien compris
+wait bien vu ni bien compris
 — un but tellement élevé.
 0 (Histoire de France —
 : et en Angleterre —
@@ -165,18 +168,18 @@ trois « Boîtes ». — Boissy, d'abord, où le censeur lui avait;
 reproché, comme une faute, d'avoir une discipline trop
 personnelle, toute d'autorité morale:;
 
-— Oui, monsieur! vous faites de bel ouvrage! Et
+— Oui, monsieur! vous faites là de bel ouvrage! Et
 vous pouvez vous vanter qu'on ne vous remplacera
 pas! avait grasseyé le gros homme, dans sa fureur.
 
 C'est qu'il avait connu Toiron, bi-licencié de sciences,
 dix-sept ans de service, dont une douzaine de dortoirs,
 l'homme à la barbe baveuse, aux yeux et au cerveau
-noyés d'ivresse. Mais aussi il avait rencontré ce frère
+noyés d'ivresse. Mais là aussi il avait rencontré ce frère
 d'âme, Hoiste, l'ardent révolutionnaire, au beau visage
 blond, aux yeux de divin songe, qui sans cesse donnait
 tout de lui, si doux envers les petits, si fier devant ses
-supérieurs hiérarchiques. aussi il avait connu l'excellent Devaiges, au bon visage toujours épanoui, à la
+supérieurs hiérarchiques. Là aussi il avait connu l'excellent Devaiges, au bon visage toujours épanoui, à la
 belle humeur généreuse, qui, aux heures où Madec
 avait le cœur déchiré encore entre le vieux mysticisme
 breton et le jeune athéisme, assis à table, devant une
@@ -225,10 +228,10 @@ menacer de le « rosser » après le baccalauréat, parce
 les avait montrés tous deux assis l'un près de l'autre À
 sur une même pierre, dans la cour de récréation, objet à
 de scandale, de rires, de chuchotements pour les camarades. Monsieur le proviseur n'avait jamais osé “4
-intervenir, et Madec avait tolérer le spectacle de “4
+intervenir, et Madec avait dû tolérer le spectacle de “4
 cette ignominie chaque heure de sa vie, durant toute
 une anpée.
-Mais son plus hideux souvenir était celui qui lui restait de Bourdes. c'était l'enfer vraiment et son cœur y
+Mais son plus hideux souvenir était celui qui lui restait de Bourdes. Là c'était l'enfer vraiment et son cœur y
 avait saigné comme au martyre. Plus d'un millier
 d'élèves, dans une immense maison, où, à vrai dire, ne
 manquait ni l'air, ni la lumière. Mais dix-huit études de
@@ -258,7 +261,7 @@ désordre des autres garçons de service, montant et descendant pour les élève
 
 - renversés; des assiettes se brisaient, des verres, des
 bouteilles. Le vin, les sauces giclaient. En deux mois
-Yves avait cinq garçons se succéder pour le service
+Yves avait vu cinq garçons se succéder pour le service
 de leur réfectoire. Les malheureux étaient si brutalement traités par les uns et les autres, et leur tâche
 était si dure, que la plupart s'en allaient, aimant mieux
 les hasards de la rue. D'autres étaient mis à la porte,
@@ -287,8 +290,9 @@ vinet l'eau, dans un charivari épouvantable, au milieu
 de cris féroces. Parfois le censeur, grand, gros, rouge,
 le haut de forme sur le front, paraissait, haletant
 — Ignoble! messieurs. Dégoûtant!.. On appelle le
+quatre !.…
 Et la porte claquait derrière lui. Après un demisilence, les hüurlements recommençaient:
-— Brute! donc, eh! jésuite!
+— Brute! Va donc, eh! jésuite!
 C'était toute leur rancœur contre l'imbécile métier,
 tout leur chagrin d'hommes quotidiennement humiliés
 par les élèves ou les supérieurs, contrariés dans leurs
@@ -297,6 +301,7 @@ humains, qui se soulageaient ainsi!
 Un seul collègue encore, — mais ses élèves surtout,
 avaient été sa consolation. Il avait une étude de trente
 cinq « grands ». Philosophes, vétérans pour Normale- à
+mathématiciens.
 Le proviseur l'avait prévenu que c'était « une collection de mauvaises têtes! » Yves y était entré anxieux.
 Plus tard il avait compris ce que M. le Proviseur voulait dire: l'Affaire avait influencé ces jeunes cerveaux.
 Les deux études d'à côté étaient composées de quelque
@@ -388,11 +393,15 @@ plus qu'aux strictes heures de service.
 
 … exceptions, — que des âmes aveulies, que des volontés
 
+abattues…
+
 Le train, fuyait, et Yves, engourdi un peu, se frottait
 
-… les mains comme un homme de bonne humeur qui
+… les mains comme un homme de bonne humeur qui va
 
 mettre tout son cœur à la besogne..
+
+CHAPITRE
 
 Bien qu'il plaisantät et rit très haut avec son ami
 Camille Devaiges, professeur dans collège des en- À
@@ -427,13 +436,17 @@ inquiéter plus d'une tranquille bourgeoise, et faire songer
 
 : à « quelques commis-voyageurs ou touristes, pour le
 
+pays
+
 Yves, qui effrontément inspectait toutes les maisons
 
 d'allure vaguement académique, toujours un peu
 
 « fiévreux, dans sa hâte de trouver son collège, s'arrêta,
 
-— Ah! Si c'était le collège! Regarde-moi cette mer-
+soudain : —
+
+Ah! Si c'était le collège! Regarde-moi cette merveille!
 
 Camille pouffa, égouttant le parapluie au-dessus de
 
@@ -457,7 +470,9 @@ la chaussée.
 
 +1 campagne! Je crois que tu peux te vanter d'en avoir de
 
-— Pas si vite, reprit Yves; voilà une rue; attention!
+la veine ! —
+
+Pas si vite, reprit Yves; voilà une rue; attention!
 
 È Une des trouées qui, de l'autre côté, leur avait semblé
 
@@ -499,13 +514,14 @@ Ils traversèrent ainsi la ville par le milieu sans le
 savoir, et se retrouvèrent sur un point d'un de ces
 boulevards circulaires qu'ils avaient aperçus à l'issue
 
-à de l'avenue de la gare. ils délibérèrent un instant.
+à de l'avenue de la gare. Là ils délibérèrent un instant.
 La pluie tombaït toujours abondamment; ils songeaient
 à entrer dans quelque auberge.
 — Eh bien? Que faisons-nous?
-— Je m'en moque! Filons par la gauche! Il faudra;
+Yves, en bon breton, s'obstinait : —
+Je m'en moque! Filons par la gauche! Il faudra;
 bien que nous dénichions ce collège! Allons par ici jusqu'à ce que nous retrouvions l'endroit d'où nous sommes
-partis. Si nous n'avons pas ce sacré collège en
+partis. Si nous n'avons pas vu ce sacré collège en
 - route, eh bien nous chercherons un abri!
 
 Et ils s'engagèrent sous les marronniers roussis et
@@ -523,7 +539,7 @@ Tous deux levèrent les yeux, remercièrent d'un air
 ; embarrassé, et repartirent:
 
 à — Ah! non! ne put s'empêcher de s'écrier Yves.
-—._ Quelle mauvaise farce! ne peut tout de même pas
+—._ Quelle mauvaise farce! ça ne peut tout de même pas
 . être cette boîte?
 
 , Devaiges lui-même, sans doute accoutumé à plus de
@@ -541,11 +557,11 @@ d'ardoises, près d'un long pavillon sans ouverture,
 
 d'une hauteur de premier étage, coiffé de tuile; semblable à une grosse ferme flanquée d'une longue étable
 
-plutôt qu'à un établissement d'enseignement secon-
+plutôt qu'à un établissement d'enseignement secondaire.
 
 Plus ils approchaient, et moins ils pouvaient se convaincre. Le cœur d'Yves se serrait, comme s'il pressen-!
 tait un gros chagrin. Rien à l'extérieur n'annonçait que “04
-ce fût le collège. Une fenêtre au premier étage était!
+ce fût là le collège. Une fenêtre au premier étage était!
 entr'ouverte; et ils voyaient une femme en tablier blanc!
 étreignant un linge. Ils s'avancèrent jusqu'au trottoir.
 
@@ -557,28 +573,34 @@ Ils arrivèrent devant une porte cochère dont les bat- à
 tants d'épaisse boiserie grossière et fendue, badigeonnés en rouge brique, boulonnés comme ceux d'une;
 prison, étaient soigneusement clos. Ils se reculèrent
 pour inspecter l'entrée. Sur les pierres molles du linteau roman, des mots étaient peints en noir, à demi
+effacés : « Collège municipal
 
 Il n'y avait plus à douter. Résignés, ils allèrent à
 une porte étroite et basse, ouverte, celle-là; toute
 proche du portail, et au-dessus de laquelle une plaque
 carrée très noire portait des mots qu'ils ne distinguèrent
+point. —
 
-— Il y a tout de même bien un concierge, dit Yves.
+Il y a tout de même bien un concierge, dit Yves.
 
 Il entra résolument dans une petite pièce ouverte
 tout de suite devant eux, à jour louche, à pavés de
-briques, avec une fenêtre donnant sur une cour inté-
+briques, avec une fenêtre donnant sur une cour intérieure.
 
 Cette pièce était meublée d'une table de bois noir,
 
 au-dessus de laquelle s'étageaient des planchettes à
 petits casiers étroits portant les noms des fonctionnaires, comme il s'en trouve chez les concierges des
+lycées.
+
+— « Personne? interrogea Devaiges.
 
 Non! attendons un moment... Pas de sonnette? »
 
 — Non! n'a pas l'air gai, songea Yves dont
 
 toute l'excitation fiévreuse de l'arrivée commençait à
+tomber.
 Il appela du pied, puis sortit, s'avança dans le large
 couloir, où donnait aussi accès le portail fermé. Un
 bac de jardin était là, et, devant lui, il découvrait
@@ -588,7 +610,9 @@ doute qu'ils avaient aperçue à la fenêtre du dehors, se
 présenta en s'essuyant les mains, par une petite porte
 de gauche du couloir:
 
-— Ah, pardon! Il n'y a personne chez le concierge,
+— Monsieur demande ? —
+
+Ah, pardon! Il n'y a personne chez le concierge,
 
 s'il vous plait?
 
@@ -632,9 +656,12 @@ aux plis profonds du vaste gilet, et toute la large face
 s'épanouissait dans un sourire de brave homme.
 Ils parlèrent du pays qu'Yves quittait, du répétitorat,
 : ils parlèrent encore des élèves, du collège, de la
+ville.
 Yves s'était levé
 — Eh bien, monsieur le principal, je ne vous dérangerai pas plus longtemps.
 — Ah! mon cher monsieur, vous m'entendez bien!;
+
+à INSTALLATION
 
 Familièrement déjà la grasse menotte s'était posée
 sur l'épaule de Yves:
@@ -648,12 +675,14 @@ Paris, la Sorbonne, l'Angleterre, les études, les dortoirs?
 les courtes vacances au bord de la mer. Les longues
 
 . heures de méditation solitaire, une foi cherchée, une
+foi perdue. —
 
-— Non, monsieur le principal!
+Non, monsieur le principal!
 
 — Tant pis, tant pis! Car au moins il y a du gibier...
 Pour le reste, c'est pas même une mare; vous m'entendez bien? pas même une mare. sauf celle de
 … devant chez nous! Vous l'avez vue? et si vous aimez
+pêche!
 
 Les mains plongées dans les poches de son pantalon
 noir, sous le ventre, le père Binelle tanguait sur ses
@@ -661,13 +690,14 @@ il courtes jambes, et sa grosse tête rebondissait sur ses
 épaules trapues. Yves éprouvait déjà quelque peine
 secrète, à la vue de son supérieur hiérarchique. Il y
 13 avait dans cet homme tant d'indices d'épuisement et
-d'impuissance. Le fonctionnarisme avait pétrir cette
+d'impuissance. Le fonctionnarisme avait dû pétrir cette
 chair blême, avait gonflé ces paupières exsangues,
 È creusé ces larges plis des joues blanchâtres, donné à ce
-bonasse lourdaud, pour la vie rustique, pour le
+bonasse lourdaud, né pour la vie rustique, pour le
 ) grossier labeur du plein air, pour les mangeailles bien
 4 gagnées à la sueur du corps, des prétentions d'intellec1% tuel. Le fonctionnarisme avait usé ce cerveau, détraqué
 ; ce système nerveux, fait d'un paysan du midi, un épais
+neurasthénique.
 
 Pauvre diable, songeait Yves, en dégringolant l'escalier en bigorneau, il me fait mal quand il rit! Il n'y a
 que sa peau qui rit; ses yeux sont morts, son cœur à
@@ -675,7 +705,8 @@ aussi. Il souffre de n'avoir pas une blouse bleue sur le
 dos et une trogne au nez bourgeonné! »
 Quand il reprit le bras de Devaiges, impatient dans;
 un pâle soleil sur le pavé brillant et fumant, il l'entraîna tout de suite vers le haut de la rue qui menait
-— Eh bien quoi? lui demanda son ami. Tu m'as l'air À
+au centre. —
+Eh bien quoi? lui demanda son ami. Tu m'as l'air À
 bien décidé. Te plaît-il, ton principal?
 Yves rapidement lui conta ses impressions: à
 — Pour le moment nous allons vers un certain hôtel
@@ -713,8 +744,10 @@ l'air déconfit d'Yves amusait.. Ce que tu vas tembêter
 — Mais non, mais non, mon cher! Tu sais bien, le
 silence, la solitude, la campagne. Je ne demande que
 ça. Ah! comme j'y rêvais, dans le hideux métier de
+pion!
 Ils évoquaient le passé, cette année de début, où
 Devaiges et lui s'étaient connus, les matins où ils s'amue
+- saient à traduire Heine, Wilhelm Meister…
 Un homme corpulent, à face pleine et vermeille, si
 raide dans sa démarche qu'il semblait porter son ventre
 devant soi avec orgueil, avec ostentation, avec délice,
@@ -722,13 +755,15 @@ parut tout à coup, et, s'adressant à Yves
 — Pardon, messieurs... Monsieur est le nouveau professeur, sans doute?
 — Oui, monsieur, dit Yves, sans dissimuler le plaisir
 tout frais que lui faisait cette appellation de pro
-— Monsieur arrive. Monsieur ne connaît pas la
+fesseur. —
+Monsieur arrive. Monsieur ne connaît pas la
 ville... Monsieur le Professeur prendra-t-il pension ici?
 Monsieur le Professeur n'est pas marié, je crois?
 — Ah diable! dit Yves, attendez un peu! Je vous
 dir@i tout cela plus tard... Laissez-moi descendre du
 train. Vous me donnerez tout de même à dîner pour ce
-— Je demande pardon à Monsieur, dit la face ven
+soir ? —
+Je demande pardon à Monsieur, dit la face ven
 
 meille, s'illuminant encore, comme le ventre semblait
 saillir davantage. Mais je crois bien faire de prévenir
@@ -736,6 +771,7 @@ tout de suite Monsieur le Professeur. Monsieur le Professeur peut s'informer. Mo
 trouverait pas d'autre pension. Monsieur le Professeur
 est sans doute habitué aux grandes villes. Mais ici
 c'est un vrai désert. Il n'y a pas de choix, et... je penDevaiges poussait du pied Yves, sous la table, le nez
+en l'air.
 Yves se sentait agacé de cette prévenance intéressée
 de l'hôte. Mais le personnage n'avait aucune humilité
 dans son maintien, il parlait lentement, posément, sur
@@ -749,6 +785,7 @@ ES peut-être pas facilement. Quel est le prix de votre penD ion?
 4 — Ah ça! vous perdez la tête? Non, merci. Merci.
 —. Vraiment je ne puis pas. Tant pis. Que voulez-vous. Je
 — ne m'entendrai jamais pour un prix aussi fabuleux.
+— Fabuleux!
 Cette fois le digne amphitryon s'enflamma. Ilse recula
 Br, en inclinant la tête sur son bedon, et avec un léger ac-
 … cent de raillerie méprisante:
@@ -763,10 +800,10 @@ ton ironique de l'hôtelier avait échauffé un peu. À
 — Qu'est-ce qu'il nous fiche! éclata Devaiges, qui,
 pendant toute la scène, se mordait les lèvres pour ne à
 
-Il t'en paie, du Monsieur le Professeur! ne lui coûte
+Il t'en paie, du Monsieur le Professeur! Ça ne lui coûte
 pas cher!
 
-— Au contraire, conclut Yves. C'est à moi que À
+— Au contraire, conclut Yves. C'est à moi que ça À
 peut coûter, pauvre pion à peine dégrossi, et professeur
 
 Les deux amis continuaient à plaisanter, attendant
@@ -806,14 +843,16 @@ Monsieur sera chez lui, chez nous. Il s'inclina, comme
 prévenir Madame, n'est-ce pas?
 Et comme Yves déclarait, tout surpris encore de
 Vaplomb de son marchand de soupe:
+— Soit.
 Celui-ci tourna le dos, et fila vers la cuisine.
 — Épatant! cria Devaiges. Épatant! un toupet! Ficelé,
 mon vieux!
 
 — Oui, ficelé! répéta Yves, décontenancé de voir
 qu'il s'était déjà laissé faire par le premier gargotier
+venu. —
 
-— C'est pas long”? hein?
+C'est pas long”? hein?
 
 — Oh! mais, il ne me tient pas le bonhomme! Après
 
@@ -856,6 +895,7 @@ avait retenue pour la nuit.
 
 Il se recueillit un instant avant de se mettre au lit...
 Son voyage, les émotions de la journée l'avaient fatigué. Mais de rombreuses appréhensions le tenaient
+éveillé.
 
 Allait-il enfin pouvoir « vivre sa vraie vie comme il
 avait dit plaisamment à Devaiges. Était-ce enfin l'heure
@@ -873,10 +913,12 @@ de, il s'était laissé violenter par ce vulgaire hôtelier.
 aonÇait-il donc du premier coup à l'un des premiers
 es iicles de la Loi lentement élaborée de sa vie nouvelle:
 endre mes repas seul, —les confectionner moi-même,
-ou avec des ouvriers? »
-s'endormit, résolu à être frais et plein de force,
+ou avec des ouvriers?
+Ii » s'endormit, résolu à être frais et plein de force,
 
 pour les classes qu'il commençait le lendemain. (8
+
+à LEA LU
 
 Le lendemain matin, à sa grande stupéfaction, le
 Principal, — dont la grosse tête blanche s'agitait dans
@@ -884,7 +926,7 @@ le soleil d'octobre de la cour, parmi les feutres de ces
 . messieurs, et tandis que les écoliers allaient et venaient
 en grande bruyance, — lui dit:
 — Ah! Monsieur Madec! Voici vos élèves; vous commencez justement par une classe d'allemand.
-— D'allemand? interrogea Yves, croyant à une mé-
+— D'allemand? interrogea Yves, croyant à une méprise.
 Le bonhomme eut un sourire d'enfant:
 — Mais oui, d'allemand! Comment? Est-ce que vous
 ne savez pas? Mais vous avez l'allemand, avec l'anglais, huit heures pour chaque langue.
@@ -900,11 +942,12 @@ la cloche, menaient chacun son troupeau, et disparaissaient dans les couloirs. L
 autrement, très jovial, prenait câlinement Yves par le
 bras, lui faisant signe de baisser la voix, à cause des
 élèves, une quinzaine, qui, groupés à quelque distance,
+attendaient. —
 
-— Allons donc! Bah! Qu'est-ce que fait! Vous en
+Allons donc! Bah! Qu'est-ce que ça fait! Vous en
 savez toujours assez, allez! On ne vous a donc pas
-averti? Ah, fichtre! ne m'étonne pas, allez! J'en ai
-bien d'autres! Déjà il contait des histoires: « Tenez!
+averti? Ah, fichtre! Ça ne m'étonne pas, allez! J'en ai
+vu bien d'autres! Déjà il contait des histoires: « Tenez!
 Je me rappelle Un Tel. Il était licencié de philosophie,
 vous m'entendez bien? Savez-vous ce qu'on lui donna,
 comme poste? Une chaire de dessin! mon cher monsieur! Il s'en est tiré tout de même... Une chaire de
@@ -932,7 +975,7 @@ lemand à un débutant. Or, voici que, de but en blanc,
 et sans qu'il pût se défendre, on lui confiait huit heures
 de classes, une cinquantaine d'élèves peut-être, dont:
 combien? dix, douze, à préparer pour le baccalauréat
-que lui-même n'aurait affronter? C'était trop fort!
+que lui-même n'aurait pu affronter? C'était trop fort!
 
 — Monsieur le Principal, il doit y avoir erreur... Il
 n'est pas possible.;
@@ -972,11 +1015,11 @@ La tâche lui apparut d'une amertume intolérable.
 — Quels livres aviez-vous l'an dernier?
 C'étaient heureusement Halbwachs et Weber, puis
 Jeanne d'Arc, de Schiller. — Qu''allait-il faire, dire,
-À durant deux mortelles heures? Si seulement il avait
-— Je temps de refeuilleter cette grammaire. S'il avait
+À durant deux mortelles heures? Si seulement il avait eu —
+Je temps de refeuilleter cette grammaire. S'il avait su
 seulement la veille au soir! Il y aurait passé la nuit, il
 . se serait présenté avec quelque décence devant ses
-… élèves. Mais comment aurait-il songer 2...
+… élèves. Mais comment aurait-il pu songer 2...
 Les deux heures cependant s'écoulèrent sans trop de
 — peine pour Yves. [Il passa une partie du temps à ba-
 … varder avec chacun d'eux. Il estimait en effet qu'avant
@@ -1052,8 +1095,9 @@ A petite classe du pavillon neuf, au fond de la cour. Ils
 
 grands que lui, forts garçons, doni lun,, plus fluet “4
 cependant, l'air gamin et malin, semblait déjà le
-sonder. Yves lisait dans les yeux moqueurs cette ques-
-- — Es-tu calé en allemand? Vas-tu faire de moi un
+sonder. Yves lisait dans les yeux moqueurs cette question : - —
+Es-tu calé en allemand? Vas-tu faire de moi un
+bachelier ?
 
 F. Il retrouva dans la troisième année de Halbwachs le …
 petit poème de Goethe, Mignon, qu'il savait par cœur,
@@ -1075,13 +1119,15 @@ Il sortit de sa classe un peu honteux de son bonheur,;
 qu'il ne devait, pensait-il, qu'à une supercherie.
 Eh bien? lui dit le père Binelle, toujours tête nue,
 et roulant de droite à gauche.
-— a marché à peu près! J'ai la veine de « savoir par cœur...
+Ça — a marché à peu près! J'ai eu la veine de « savoir par cœur...
 Binelle tapa sur ses cuisses: n..
 — Quand je vous le disais! C'est pas plus malin que
-! Vous n'entendez bien!:
+ça ! Vous n'entendez bien!:
 Puis, se rapprochant de Yves, qu'il heurta du coude,
 les yeux de gamine gaîté levés vers les yeux graves de;
 — Sont pas forts! hein?
+
+CHAPITRE
 
 Yves passa le reste de l'après-midi, jusqu'au diner,:
 avec Arverne, à la recherche d'un logement. Il avait
@@ -1104,8 +1150,8 @@ grand argent, commence à être regardée de travers...
 n'y a qu'elle dans la maison et la petite servante qui
 
 n'en fiche pas lourd, vous verrez... Mais c'est une
-bonne fille, une de ces filles de la campagne, honnête, vous savez... ne danse pas encore le rigodon,
-Mais commence à aller au bal... Petite rosse! Ah!
+bonne fille, une de ces filles de la campagne, honnête, vous savez... Ça ne danse pas encore le rigodon,
+Mais ça commence à aller au bal... Petite rosse! Ah!
 
 Tout en bavardant ainsi, il ramenait Yves par un
 couloir, une chambre de débarras, un palier, qu'ils
@@ -1123,7 +1169,8 @@ plein d'oiseaux, — non loin d'un autre arbre, mince et
 élancé, qu'Yves ne connaissait point. Par delà le jardinet, obstruant la vue, un pavillon d'allure neuve, qui
 paraissait être un entrepôt, et, dans l'angle renversé
 formé par deux toitures voisines, un coin de lointaine
-me va, cria Yves. Si seulement on pouvait faire « sauter cet entrepôt!:
+campagne.
+Ça me va, cria Yves. Si seulement on pouvait faire « sauter cet entrepôt!:
 
 Il se retourna vers la chambre où le soleil entrait à
 plein: elle était familiale, — comme avait dit Arverne:
@@ -1135,15 +1182,18 @@ commode bourrée entre le lit et la fenêtre.
 — Pas mal! dit-il à Arverne qui, appuyé à la cheminée, attendait patiemment: Pas mal! mais.….on
 
 n'est pas chez soi, et... c'est tout de même un peu
+bourgeois !
 Arverne, atrabilaire, ouvrit de grands yeux:
 — Eh! bon Dieu! mon cher! Je ne vous comprends
-— Je suis stupide, pensa Yves. Je sais bien qu'il ne
+pas... —
+Je suis stupide, pensa Yves. Je sais bien qu'il ne
 peut pas comprendre.
 - Des pas lourds résonnèrent dans la spirale étroite de
 l'escalier:
 - — Tiens, réfléchit Arverne, c'est monsieur Louis!..
 le second fils de la propriétaire. Entrez done, voilà
 monsieur qui cherche une chambre, et comme je sais
+que...
 Monsieur Louis, petit, trapu, rouge, congestionné, de
 gros yeux vides de bouledogue, vêtu de drap grossier,
 “la cravate mal nouée, botté en propriétaire de campure, faisait déjà _—.:
@@ -1151,7 +1201,8 @@ gros yeux vides de bouledogue, vêtu de drap grossier,
 Re: Yves aurait voulu être au diable; il se sentait pris. IL
 … fit effort pour se dégager:
 4 — Eh bien, je reviendrai... Je ne crois pas trouver
-- Arverne et Yves firent le tour de Villetaupier par les
+mieux en effet, cependant. -
+Arverne et Yves firent le tour de Villetaupier par les
 … boulevards. Yves ne voulait pas entendre parler d'une
 chambre à l'intérieur de la ville. Ils s'entretinrent inépuisablement de leurs souvenirs du répétitorat, et, chemin faisant, il était hanté de l'impression de modeste
 . intimité que lui avait donnée la petite chambre entrevue
@@ -1237,6 +1288,7 @@ qui il s'ouvrit presque aussitôt, pressentant quelqu'un
 qui le comprenait. Yves lui proposa ses services, en Copain — Je louant de ses beaux cheveux, bien lisses et
 luisants, que le surveillant général, en pleine cour de
 récréation, par n'importe quelle température, ne couvrait jamais d'aucun chapeau, crainte d'en déranger
+ordonnance.
 
 Filon, — ainsi se nommait l'important et désolé fonctionnaire, — prit tout de suite Yves pour confident, et
 Yves ne tarda pas à constater comme déjà cet adolescent — blond et dodu — était aigri et déçu, méprisant
@@ -1257,7 +1309,9 @@ m'essayez-vous pas le certificat de professeur élémentaire?
 
 et de ses beaux yeux clairs et purs, regardait Yves en
 
-— On n'arrive à rien dans l'enseignement primaire.
+déclarant : —
+
+On n'arrive à rien dans l'enseignement primaire.
 
 … C'est un métier à crever de faim; et pour le certificat,
 je n'ai pas le temps de travailler!
@@ -1277,11 +1331,12 @@ ou de simple bleu, très amateur de blanchisseuses ou
 
 … vivait sa vie sans bougonner, en ricanant, et sans espé-
 
-; rance. Il pensait bien que — nom de Dieu! finirait
+; rance. Il pensait bien que — nom de Dieu! ça finirait
 
 2 un jour ou l'autre — et qu'il coucherait alors ailleurs
 qu'entre vingt-cinq ou trente bipèdes sans plumes; —
 mais il ne semblait pas en faire dépendre le bonheur de
+- sa vie.
 L'autre, Piray, était à peine sorti du collège où il
 avait fait ses études. Il n'avait pas vingt ans; et, bachelier, il préparait des examens pour entrer aux
 Ponts-ei-Chaussées. Grand, blond, robuste, sans un poil
@@ -1340,7 +1395,7 @@ comparée à celle-ci. Il regardait ces misérables réduits,
 ces deux jeunes gens pleins de force et de gaieté, et ne
 savait s'ils n'étaient pas d'admirables stoïques.;
 Non. Leur bonne humeur, si loyale qu'elle fût, n'était
-pas admirable. Il les en blâmait intérieurement. Ils n'auraient pas tolérer un tel état de choses; ils se
+pas admirable. Il les en blâmait intérieurement. Ils n'auraient pas dû tolérer un tel état de choses; ils se
 devaient à leur caractère d'êtres humains, d'individus
 éduqués et libres, de s'indigner, de se révolter, de faire
 respecter leurs droits — connaïssaient-ils seulement les
@@ -1396,6 +1451,8 @@ l'éducation des hommes!
 
 Car enfin tout cela participe de l'éducation des
 
+hommes.
+
 Tout cela n'est pas corvées, choses sales ou pénibles,
 pourvu que tout cela ne soit pas mal compris, mal
 traité, traité en tas, par quintaux, par tonnes impo-
@@ -1408,6 +1465,7 @@ cinq récréations par mois, une, deux promenades
 seraient pas des corvées, mais même peut-être des;
 fonctions intéressantes. En tous cas, si fous les par-:
 tageaient, tous auraient conscience de l'équité de cette à
+solution, de la nécessité et de la valeur de l'œuvre, et :
 ils s'y donneraient en toute fierté.
 Mais non! au lieu de cela, du plâtrage. On allait
 replâtrer encore, paraît-il! Toujours le vieux, l'antique,
@@ -1418,7 +1476,7 @@ quand même, vieille Université! Ce ne sont pas tes
 pédants décorés, tes praticiens à déductions fleuries,:
 ni tes doctes volumineuses enquêtes qui te sauveront.
 Bien plutôt tout ce tas de faquins et de bouquins te;
-tueront-ils! On replâtrer! Logique éblouissante,
+tueront-ils! On va replâtrer! Logique éblouissante,
 solution merveilleuse du noir problème: on garderait
 les dortoirs, promenades, bains de pieds, récréations—
 toutes les corvées — oui, on les garderait et cependant
@@ -1448,9 +1506,10 @@ recevoir tous les petits. Tous universitaires! Tu penses
 ê joindre les deux bouts, et tu leur offres ce dont
 tes fils orgueilleux, enrichis, luxueux sans doute, ne
 veulent plus. Tu exonères ceux-ci, et tu honores
+ceux-là.
 Et le système est à l'essai, se disait Yves outré. Ce
 m'est pas un rêve, un cauchemar de cervelle hébétée,
-une hantise de pédagogue ivre. C'est fait, s'essaie
+une hantise de pédagogue ivre. C'est fait, ça s'essaie
 dans des grands lycées, à deux pas d'ici! Voilà donc
 l'éducation des consciences, des esprits, des cœurs.
 … L'Université de France enseignait aux jeunes Français;:
@@ -1462,6 +1521,7 @@ avait prétendu avoir choisis et elle payait ces corvées,
 elle les vendait à l'encan, comme un tas de saletés dont
 
 pour sa part, elle était heureuse et fière de se laver les
+mains.
 
 Pions? Ah! qu'on eut donc raison de vous blaguer,
 de vous mépriser, de vous honnir! Il y en a parmi
@@ -1469,6 +1529,7 @@ vous qui crurent à un sacerdoce! Pions! oui. Bien bêtes;
 de somme puisque vous ne faisiez que cela, que n'importe qui — venu de n'importe où — pour un peu plus
 de beurre sur son pain — ou tout simplement pour un:
 peu plus d'absinthe — est jugé digne de faire! Honte,
+honte, trois fois honte!
 
 Les graves et doctes messieurs, d'âme si haute et si
 éclairée, ignorent donc que ces corvées sont la moitié de
@@ -1542,7 +1603,9 @@ Brrr! Je ne l'aime guère!
 au bois. Je l'disais justement c'matin, à mame Guiraud!
 - — C'est vrai; mais je compte sur vous pour cela?
 Vous savez, je ne m'y connais pas?
+— Faudra t'y m'en occuper dès demain, monsieur
 4 — Oui, bien sûr, le plus tôt possible!
+— Bon! Entendu!
 La jeune fille reprit son broc, et rentra avec un petit
 — salut amical de la tête.
 D'une timidité sauvage, comme tout bon Breton, Yves
@@ -1584,9 +1647,11 @@ une maisonnette nue, dans un quartier pauvre et populaire; j'aurais fait mon mé
 mon plancher, vidé mes eaux sales! J'aurais mangé
 avec les ouvriers; j'aurais donné toutes mes heures de
 loisir aux ouvriers. Je les aurais aidés à s'éduquer en
+liberté, en beauté, en sagesse, en énergie sociale.
 rais reçu chez moi leurs enfants, gamins, fillettes, en
 haïllons, sales, mal nourris, picorant toutes les ordures
 des ruisseaux; je les aurais décrassés; je leur aurais
+appris à lire, à écrire, à penser, à vouloir, à s'indigner,
 à revendiquer la justice sur la terre! Oui, oui! Ah!
 ah! comme c'était beau tout cela! Même dans ses
 classes, avec ses élèves, il devait parler, il devait dire
@@ -1611,12 +1676,12 @@ fortement encore et les multiplie! Quel traquenard! Que
 è puis-je dire dans mes classes? Ces enfants, des petits
 aux grands, sont plus nuls, plus ignorants les uns que
 …. les autres. Je ne puis rien faire d'autre que leur enseid gner les éléments de grammaire anglaise et allemande.
-; Depuis un mois et demi je n'ai moi-même penser à
+; Depuis un mois et demi je n'ai pu moi-même penser à
 rien de plus qu'à me mettre en état d'accomplir comme
 il faut cette tâche insipide et nécessaire! Si encore je
 5 pouvais leur enseigner quelque littérature? Oui, un peu.
 À Cinq, dix minutes d'histoire anglaise et allemande
-1 chaque classe! Je leur lirais des traductions de Shakes3 peare, de Heïine, etc. Par un instant au moins de
+1 chaque classe! Je leur lirais des traductions de Shakes3 peare, de Heïine, etc. Par là un instant au moins de
 1 temps à autre je pourrais approcher de leur être intérieur, — les forcer à voir que, par délà la Manche, par
 LE: delà le Rhin, des hommes comme nous ont vécu, vivent,
 pour de la Beauté, de la Justice, de la Vérité! — les
@@ -1630,7 +1695,7 @@ Il n'y a que mon voisin... et il me blague! et il est con- Ée:
 scient que sa vie est inique, et il continue à la vivre en
 s'en moquant! Mais les instituteurs! les ouvriers! Connais pas! je ne sais rien d'eux! C'est honteux! faut à
 que je les voie au plus tôt. Et ici? Eh bien j'oserai! Ce
-soir, quand « la petite » venir faire ma couverture,
+soir, quand « la petite va » venir faire ma couverture,
 elle la trouvera faite... Je ferai mon lit dès le lever; je;
 viderai mon vase; j'époussetterai; … nous verrons! Il
 faut que je commence, que je devienne un homme! je
@@ -1640,15 +1705,17 @@ révolution personnelle. Je ferai ma révolution, coûte
 que coûte!
 Il leva la tête, raffermi un peu par l'espérance d'un;
 plus grand effort. La nuit était tout à fait tombée, il
+frissonna.
 Soudain la porte s'ouvrit. Quelque chose de blanc se
 montra. Un petit cri d'émoi, puis un franc rire:
 — Oh! je vous demande pardon, monsieur Madec! Je
 vous croyais sorti. Je ne voyais plus de lumière dans
-votre chambre... Mais vous devez geler d'être sans
+votre chambre... Mais vous devez geler d'être là sans
 bouger à la fenêtre!
 C'était Lina. Il s'était levé, s'étirait:
 — Pardon aussi, mademoiselle! Je crois que j'ai
-— Mais ce n'est pas prudent! voyons! Je venais chercher votre broe. Vous n'avez pas d'eau ce matin, la
+dormi. —
+Mais ce n'est pas prudent! voyons! Je venais chercher votre broe. Vous n'avez pas eu d'eau ce matin, la
 pompe était fermée. Ils ont un tuyau de crevé, je ne sais
 quoi.
 
@@ -1676,34 +1743,39 @@ _. — Si, monsieur Madec! Il faut que je fasse mon
 - Elle marchait vers la porte.
 — Oui, après ce tas-là!
 Il montrait une poignée de copies. Elle se rapprocha, » se pencha sous la lampe:
-— C'est-y des devoirs?
-… Oui, mon enfant! c'est des devoirs! répéta-t-il,
+— C'est-y ça des devoirs?
+… Oui, mon enfant! c'est ça des devoirs! répéta-t-il,
 imitant plaisamment le ton de la jeune fille... — Et de
 C'est-y des fautes, toutes ces marques rouges?
 
-— Oui, c'est des fautes, vous voyez que ne manque
+— Oui, c'est des fautes, vous voyez que ça ne manque
 — C'est-y de l'anglais?
 — Non, c'est de l'allemand!
 — Vous savez donc l'allemand aussi?
 — Non! rugit Yves. Mais il paraît qu'on peut apprendre aux autres ce qu'on ne sait pas soi-même!
 Lina ne comprit pas; elle soupira:
 — J'aurais tant voulu savoir l'anglais!
-— Vous voudriez savoir l'anglais! Fichtre! Rien de
+Yves tressaillit… —
+Vous voudriez savoir l'anglais! Fichtre! Rien de
 plus simple! Asseyez-vous là, je vais vous donner une
+première leçon !
 Lina se sauva jusqu'à la porte:
 — Ah ben! Est-ce que j'ai le temps! Et mon diner!
 — Votre diner?.. Non, mais sérieusement, parlezmoi deux minutes... Avez-vous été à l'école? Qu'est-ce
 que vous avez appris? Qu'est-ce que vous savez?
 — Bien sûr, j'ai été à l'école! Jusqu'à quatorze ans!
 — Quel âge avez-vous?
-— J'ai vingt ans à la saint Jean passée!
+— J'ai eu vingt ans à la saint Jean passée!
 — Il y a donc six ans que vous avez quitté l'école; et
 vous ne faites rien depuis?
 — Qu'est-ce que vous voulez que je fasse, monsieur
 Madec? Je ne m'appartiens pas, je n'ai pas une minute
 à moi. C'est toute la journée: Lina par ci, Lina
-— Quoi? pas un moment pour lire?
-— Écoutez, mademoiselle Lina. Demain nous en
+- par là! » —
+Quoi? pas un moment pour lire?
+Yves écoutait, songeur.
+— Lire ?.. —
+Écoutez, mademoiselle Lina. Demain nous en
 reparlerons. Il faut, si vous le voulez, — et vous devez
 
 le vouloir, — que vous trouviez ne serait-ce qu'une
@@ -1718,15 +1790,17 @@ Lina, bravement, prit la main du jeune homme:
 — C'est! à bientôt, monsieur Madec! Mais vous
 savez. Je ne peux pas compter.
 La voix du dehors montait encore:
+— Lina !
+— Oui ! cria celle-ci.
 Et elle se sauva.…
 — Entendu! se dit Madec; voilà de la bonne ouvrage
 toute prête!.… C'est le commencement! Ce sera bien
 le diable si je ne trouve pas le moyen de faire quelque
 chose pour cette petite! Elle a l'air bien gentille, pas
 . idiote du tout!.. C'est inouï de penser qu'elle ne lit
-… rien, jamais! que n'a pas le temps de penser, de
+… rien, jamais! que ça n'a pas le temps de penser, de
 devenir une personne! reste une chose; une chose!
-à cela, de par le monde! Qu'est-ce qu'elle devenir?
+à cela, de par le monde! Qu'est-ce qu'elle va devenir?
 quelle est sa destinée?.. La tâche quotidienne, l'éternel balayage, cuisinage, échaudage, époussetage! Et
 comme distractions: les commérages aux portes; les
 échappées rares au bal du mastroquet; quelque ouvrier
@@ -1739,10 +1813,11 @@ garçons, qui serviront aussi; les garçons un jour ou
 l'autre se feront casser la tête pour un patron, oules
 patrons — à la mine, ou au fameux « champ d'honneur — Les filles Dieu sait! Et puis voilà encore
 des « choses »!.… — Ou bien. elle n'épouse pas.
-Alors c'est peut-être pis!.. Et puis c'est le monde!.
+Alors c'est peut-être pis!.. Et puis c'est ça le monde!.
 Pouah! l'immonde saleté!.…
 En rentrant du restaurant, ce même soir, il fit sa couverture, et se remit au travail, résolu à interroger plus à
 longuement la jeune fille sur son passé dès qu'elle vien-;
+drait.
 Vers neuf heures et demie, il reçut la petite visite attendue. Sans embarras, mademoiselle Lina lui dit sa vie.
 Elle était fille de paysans des environs. Elle avait servi
 d'abord chez un horloger en qualité de bonne et de factrice à la fois. Elle gardait souvent la boutique. Il y
@@ -1752,7 +1827,8 @@ et monsieur plaisantait trop.
 — Un soir, pris de vin sans doute... C'est pas rare
 dans c'pays-ci, monsieur Madec... Tout le monde ne
 boit pas de l'eau, comme vous... Il voulut m'embrasser. Justement madame arrive comme je courais en
-Elle avait quitter la maison, après avoir exigé et
+criant !
+Elle avait dû quitter la maison, après avoir exigé et
 obtenu des excuses de madame et de monsieur.
 Ensuite elle avait été à la Poste... enfin chez madame
 Guiraud depuis un an. C'était sa meilleure place.
@@ -1785,7 +1861,7 @@ courts et étroits, — et monotones; — un brave garçon,
 rien qu'à entendre sa voix nette, cependant roulante en
 la gorge, comme des Cra » de tambour. Têtu était
 radical-socialiste; il avait combattu le maire actuel
-aux élections; il était mal en haut lieu pour des
+aux élections; il était mal va en haut lieu pour des
 crimes politiques dont assurément il était incapable,
 mais dont il pouvait se rendre complice, à cause de sa;
 sincérilé à penser, et de son obstination à dire ce qu'il!
@@ -1801,7 +1877,7 @@ Un soir, Madec s'en fut chez Têtu. Têtu était marié.
 : mais toute pleine de bons efforts pour de la grâce, lui
 poussa Jean-Pierre dans les bras. Jean-Pierre était un
 gamin de sept ans, fort et grave, de visage obstiné
-- comme celui de son père. Périer était déjà quand
+- comme celui de son père. Périer était déjà là quand
 - Yves arriva. L'ouvrier, ajusteur aux chemins de fer de
 J'État, se leva du coin de la cheminée où il était assis
 - fumant la pipe. Il toucha son béret béarnais, qu'il avait
@@ -1832,7 +1908,7 @@ Een train le café, montait coucher Jean-Pierre. Yves
 
 É — Parce que d'abord je ne mets pas les pieds au
 
-café... Jamais je n'accepte un verre de vin blanc:
+café... Jamais je n'accepte un verre de vin blanc: ça
 me fait mal, et puis je n'en ai pas envie.
 Ensuiteil travaillait beaucoup, et sa tâche l'intéressait:
 — J'ai apporté deux ou trois modifications aux cylindres et à la chaudière; — et c'est en essai — tou
@@ -1848,13 +1924,15 @@ travaillait pas pour de l'avancement, ni même pour:
 des récompenses quelconques, ou de la gloire. Il travaillait parce qu'il aimait travailler, voilà tout; et
 bien sûr que personne ne pouvait l'empêcher..
 Têtu, le torse cambré sur la chaise, la cigarette entre
-— Ah! sacré Périer! Il n'a pas peur, lui!
+deux doigts, approuvait plaisamment ; —
+Ah! sacré Périer! Il n'a pas peur, lui!
 Et il se pencha en avant, se frottant les mains en
 riant. — Madec s'abstenaïit de tout commentaire, surpris d'une muette admiration pour ce très simple ouvrier sans ambition, sans vanité, qui disait sa vie:
 pénible et joyeuse, toute absorbée en la mâle énergie
 du quotidien labeur. La causerie s'élargissait maïintenant. Madec revint sur la phrase de Périer
 — Je ne mets pas les pieds au café.
-— Ah! bon Dieu! Si tous étaient comme vous! C'est
+Il s'exclamait, soucieux : ; —
+Ah! bon Dieu! Si tous étaient comme vous! C'est
 
 bien cela, c'est beau! savez-vous? Je ne parle pas seulement des ouvriers; moins que les autres ils sont pables quand ils boivent jusqu'à la soûlerie. — J'aime
 . beaucoup ces bons bourgeoïs, ceux de mon genre, par
@@ -1883,9 +1961,10 @@ avec du loisir.et tant de soin au milieu des plus beaux
 - principes, des plus grandes maximes!
 
 — Oui, affirma Têtu, c'est bien vrai ce que vous
-… dites; c'est les bourgeois qui, pouvant plus, devraient
+… dites; là c'est les bourgeois qui, pouvant plus, devraient
+plus! … —
 
-… — Et bien sûr, parbleu! Tu dois ce que tu peux!
+Et bien sûr, parbleu! Tu dois ce que tu peux!
 
 - — Voyez-vous, je ne fais partie d'aucun groupe, d'au-
 
@@ -1929,13 +2008,21 @@ plus penser; d'où nécessité de quelque passion qui lui
 de tout, n'ayant pas le temps de penser à autre chose,
 voyant la folie hilare et bruyante du bourgeois, n'ima_gine pas d'autre jouissance!
 
-— Abolissez la propriété privée, et vous vous libérerez de toutes folies, de l'alcoolisme entre autres!
+Madec conclut : —
+
+Abolissez la propriété privée, et vous vous libérerez de toutes folies, de l'alcoolisme entre autres!
 
 à Têtu tapa sur ses genoux:
 
 à — Eh! l'ami Madec! C'est un communard! Tiens,
 
+tiens!
+
 Périer, secouant la cendre de sa pipe sur le chenetne
+
+disait rien.
+
+Madec reprit :
 
 à moi comme vous voudrez! Je m'en fiche! Ce sont des
 
@@ -1985,16 +2072,19 @@ ou elle ne sera pas! »
 … bas toute politique! La politique, voilà vraiment l'en_ nemi!::
 Bravo! cria derrière lui madame Têtu, qui, une petite
 à lampe à globe à la main, rentrait après le coucher de
+Jean-Pierre.
 ne — Bravo, M. Madec! vous faites bien, allez! de dire
 
-à mon mari. Ab! si vous pouviez le convaincre!.…
+ça à mon mari. Ab! si vous pouviez le convaincre!.…
 
 …—._ Le visage de Têtu s'était rembruni. Il eut l'air d'un
 … gros Dee ennuyé qui Il LE: regardant
 
 — Tais-toi donc, toi! Tu ne sais pas de quoi il est
 
-- Agacée tout de suite, madame Têtu, posant la lampe
+question! -
+
+Agacée tout de suite, madame Têtu, posant la lampe
 
 - sur la table, ripostait:
 
@@ -2014,7 +2104,9 @@ Têtu, le sourcil froncé, haussa les épaules en mouil-
 
 ._ malaise, et, d'un air plaisant, essaya de donner le
 
-—. — Parfait, chère madame! vous parlez d'or! Plus de
+change. —. —
+
+Parfait, chère madame! vous parlez d'or! Plus de
 
 Chambre des Députés, je la supprime!
 
@@ -2022,23 +2114,27 @@ Chambre des Députés, je la supprime!
 
 tristesse. Madame Têtu affecta de rire et soufila la
 ù lampe. Elle servit le café et la conversation devint
+banale.
 A la fin, comme Madec et Périer se levaient pour se
 retirer, on conclut
 Alors, dit Tétu, vous consentez? à la Ligue?
 — C'est le docteur Pirault qui prendra la présidence
+de la section; et on se réunira ici jusqu'à ce qu'on
 trouve un local?;
 — Entendu, dit Madec — à bientôt!
 Et il sortit avec Périer. à
 
 Le mois de décembre fut pluvieux et doux comme en
 Bretagne. Yves, déchargé maintenant du gros travail
-du début était moins soucieux de la tâche profession_ nelle. s'habituait à ses élèves. Il commençait à les
+du début était moins soucieux de la tâche profession_ nelle. Ii s'habituait à ses élèves. Il commençait à les
 . connaître tous, et il osait espérer qu'à force de patience
 … et de soin, il parviendrait à leur apprendre quelques
 sûrs éléments des deux langues qu'il avait à leur enseigner. D'autre part, il avait un peu apaisé sa conscience.
 Il était lié maintenant avec quelques ouvriers, et avec
 deux instituteurs. Enfin il avait parlé aux collègues et à
 . ses nouveaux amis de l'œuvre des Universités Popu_ laïires. Le cœur battant, il escomptait déjà les joies de
+l'avenir.
+maintenant quelques promenades, cela
 d'ailleurs entrait dans son plan de vie. IL voulait que
 . chacun eût assez de loisir, pour, à défaut d'autre exer-
 . cice physique, se permettre une marche d'au moins une
@@ -2076,7 +2172,7 @@ dans sa sauvagerie, que Madec s'y trouvait toujours
 seul. Il y passait maintes fois pour se rendre au collège.
 
 Il y montait encore pour se choisir d'en haut, un but de
-promenade. De il dominait le pays à l'est, au sud, où
+promenade. De là il dominait le pays à l'est, au sud, où
 
 la plaine s'abaissait, et à l'ouest. La « contrée » était
 
@@ -2085,7 +2181,7 @@ arbres, et tout à fait sans eau. Du nord au sud Yves
 aïmait à suivre des yeux, à sa droite, la ligne maigre
 des peupliers, et il évoquait le mystère fuyant d'une
 source imaginaire qu'ils auraient dérobée. Il se plaisait
-surtout aux jours de tempête. Il aimait la tiède
+là surtout aux jours de tempête. Il aimait la tiède
 humidité du vent d'ouest. Enveloppé de sa pèlerine, il
 marchait sur le gravier trempé dont on avait semé les
 … allées de l'esplanade. Aux rumeurs du vent qui soufflait par la plaine et frémissait dans les ramures dénu_ dées des vieux tilleuls bossués et tordus comme d'immenses ceps au-dessus de sa tête, il se souvenait du
@@ -2129,14 +2225,15 @@ Ne dites pas cela! Vous reveniez de prendre du bois.
 sous le hangar, et madame Guiraud vous appelait!
 Je n'ai pas voulu avoir l'air d'intervenir!;
 Et mademoiselle Lina, avec son balai et sa nouvelle
-Un jeudi par mois Yves faisait la promenade à
+leçon s'en.allait bientôt.
+Un jeudi par mois Yves faisait la promenade à là
 place du répétiteur de service. Il trouvait maintenant
 autant de plaisir à errer par la campagne avec les
 trente où quarante pauvres diables en uniforme, pendant trois heures, qu'il y avait trouvé de peine autrefois, quand cette tâche lui était régulièrement imposée
 
 deux fois par semaine. Cependant le répétiteur qu'il
 Jibéraït ainsi, avait une après-midi par mois pour faire
-de son temps ce qui lui plaisait. À quatre heures il rentrait, et retrouvait un répétiteur qui, frais et dispos,
+de son temps ce qui lui plaisait. À quatre heures il rentrait, et retrouvait là un répétiteur qui, frais et dispos,
 gardait les élèves en cour de récréation, tandis qu'Yves
 Le retournait vivement chez lui pour soufller un peu,;
 en prenant une tasse de thé; puis il revenait au collège
@@ -2150,7 +2247,7 @@ semaine. Il y faisait venir les externes, et, afin que
 _ce heure ne leur fût pas comme une punition, il les
 . laissait bavarder ensemble, plaisantait même avec eux,
 — Lout en exigeant qu'ils réparassent leurs fautes. Il les
-— prenait chacun à son tour, tâchait d'obtenir leur aveu
+— prenait là chacun à son tour, tâchait d'obtenir leur aveu
 de ce qu'ils n'avaient pas compris de ses explications,
 et leur développait tel ou tel point de grammaire qui
 avait embarrassé les moins intelligents. Durant l'heure
@@ -2165,7 +2262,7 @@ trois heures. Madec lisait à haute voix aux
 . quait à simplifier, à commenter, — à causer, de façon à
 ne pas faire durer une heure entière sa lecture. Le
 choix des ouvrages présentait toujours quelque difficulté, car cette étude réunissait presque tous les élèves à
-internes du collège, de tous âges. IL y avait quelques a
+internes du collège, de tous âges. IL y avait là quelques a
 philosophes et rhétoriciens, de dix-sept et dix-huit ans;
 mais la majorité était faite de moyens et de petits, de
 seize à douze ans. Il lui fallait rendre intéressantes à
@@ -2184,11 +2281,15 @@ gamin de treize ans peut-être, s'écria
 dire la vérité, puisque papa est obligé quelquefois de
 plaider pour quelqu'un qu'il sait être coupable!
 
-— M'sieur, comment donc faire alors, puisque papa
+Et le fils d'un marchand de chevaux : À —
+
+M'sieur, comment donc faire alors, puisque papa
 fait souvent arranger ses vieux chevaux pour les vendre
 comme s'ils étaient de jeunes étalons!.
 
-— Mes amis, je n'ai pas à juger des personnes! Vous
+Madec se tirait d'embarras loyalement : —
+
+Mes amis, je n'ai pas à juger des personnes! Vous
 voyez bien, par ce beau drame norvégien, que seule la
 vérité est sacrée, et doit être dite, au risque de notre
 bien être et de notre vie. Vous-mêmes vous l'avez
@@ -2201,7 +2302,7 @@ toute votre raison, et toute votre énergie, à les faire
 disparaître, en y employant les moyens les plus dignes
 d'hommes généreux et vaillants, et aimants!
 Un des grands dit même en riant, à moitié sûr seulement de sa réflexion
-— Mais, m'sieur, l'Ennemi du Peuple est-ce que
+— Mais, m'sieur, l'Ennemi du Peuple est-ce que ça
 west pas un peu l'affaire Dreyfus?
 Un autre jour de la semaine Yves était parvenu à
 amener chez lui un gamin de quatorze ans, le fils d'un
@@ -2211,6 +2312,7 @@ Têtu de lui laisser deux quarts d'heure par semaine son
 gros garçonnet, Pierrot, pour le préparer à jaboter
 … quelques mots d'anglais. À ce propos, une scène avait
 failli éclater dans le ménage Têtu. Madame Têtu enten-
+— dait qu'Yves acceptât quelques honoraires : :
 Tout travail doit être rétribué.
 à Et Yves dut se rendre chez madame Têtu un soir,
 pour lui exposer ses principes:
@@ -2221,7 +2323,7 @@ pour moi, d'apprendre le « how you do? » à votre
 Sa vous fait? Si je crevais de faim ce serait une autre
 affaire! Mais puisque je suis payé au collège d'une façon
 4 satisfaisante en somme; puisque mon travail me laisse
-À du temps de libre et-que je n'ai aucune charge par leurs? Dites, est-ce que n'est pas un devoir pour
+À du temps de libre et-que je n'ai aucune charge par leurs? Dites, est-ce que ça n'est pas un devoir pour
 4 nous, et une joie, de donner, pour la joie même, et sans
 — salaire, l'activité qui nous reste à dépenser? — Si
 . vous étiez millionnaire, bien sûr que je ne ferais pas ce
@@ -2234,6 +2336,7 @@ trouvez pas encore d'âge à avoir de très sérieuses a
 leçons — qui d'ailleurs le fatigueraient. Tout en s'amusant avec moi, il trouve le moyen d'éviter d'avance les
 difficultés qui pourraient le décourager ensuite. Pourquoi allez-vous empêcher cela par un faux-orgueil bour- à
 geois? Eh, que diable! habituez-vous donc à penser;
+aux échanges d'actions, non aux équivalents en argent.
 Le service que je vous rends, ou à votre gamin, si tant À
 est qu'il vaille quelque chose, eh bien rendez-le donc,!
 non à moi, bien sûr, puisque je n'en ai pas besoin, à
@@ -2272,7 +2375,8 @@ plus tard pour eux du seul fait de cette « leçon gra_… tuite Quand Pierrot s
 et parce qu'il m'a fait ce cadeau, il se détournera sans
 scrupule ni remords d'une tâche désintéressée qui s'of-
 … frira à lui! Bougre de sacrés bourgeois!
-…._ — Bougre de sacré apôtre! Vous me faites tordre...
+- Arverne pouffait : …._ —
+Bougre de sacré apôtre! Vous me faites tordre...
 — Pourquoi diable semez-vous vos « marguerites » devant
 des porcs! Et pourquoi diable ne foutez-vous pas la
 paix aux gens! Est-ce qu'on vous demande quelque
@@ -2291,7 +2395,9 @@ Jes bas quartiers de la ville:
 — Je viendrai à votre rencontre avec une lanterne,
 avait dit Périer; sans cela vous ne vous reconnaîtriez
 
-(C'était une joie pour Yves d'avoir accepter l'invitation de Périer. Celle de Têtu était venue un peu plus
+(C'était une joie pour Yves d'avoir pu
+accepter l'invitation de Périer. Celle de Têtu était venue un peu plus
+tard.
 
 2. — J'en ai assez des soirées bourgeoises, murmurait-
 — il, en s'acheminant au rendez-vous, avec un saint4 honoré à la crème sous le bras. — Je ne suis pas fâché
@@ -2299,7 +2405,7 @@ avait dit Périer; sans cela vous ne vous reconnaîtriez
 
 —._ Madec avait déjà fait connaissance avec madame
 … Périer, une après-midi de jeudi que Périer, indisposé,
-avait garder la chambre. C'était une grosse, rouge,
+avait dû garder la chambre. C'était une grosse, rouge,
 … fraîche petite femme de vingt-sept à trente ans, qui
 avait de fort beaux yeux, et un grand front intelligent
 … et doux. Elle lui avait plu, dans la simplicité de son
@@ -2311,6 +2417,7 @@ maison de la ville.
 — Halte au falot! cria Yves, dans la nuit des ruelles,
 dès qu'il aperçut la lueur trouble de la lanterne.
 — Avance au ralliement! répliqua en riant le bon “4 Ki.
+Périer.
 Ils se trouvèrent, et aussitôt, sautant un large ruisseau débordé qui encombraïit le milieu de la rue, ils À
 entrèrent. Périer était seul locataire de la maisonnette
 proprette, pauvrette, blanchie à la chaux, d'une fraicheur de linge.
@@ -2332,38 +2439,47 @@ monsieur Madec! A-t-on idée aussi de venir dans des
 maisons comme celle-ci? À
 Elle parlait toujours ainsi, avec une ironie sans amertume, qui dilatait légèrement ses narines.;
 — Non, madame! Vous me prenez toujours pour un si
+bourgeois !
+
+CHEZ PÉRIER
 
 Périer, le poing sur la hanche où se plissait la blouse
 bleue, se grattait la tête sous son béret béarnais, en
 riant simplement, avec une vraie joie dans ses beaux
-— Tu sais bien, Valentine, qu'y dit comme qu'il a
+yeux noirs. —
+Tu sais bien, Valentine, qu'y dit comme ça qu'il a
 toujours mal au cœur, ou envie de vomir chez les
 bourgeois. Tâche donc voir que ton thé soit pas de la
 mélasse, et ta conversation aut' que d'chiffons!
 Périer et Madec s'étaient revus quelquefois, depuis
 leur rencontre chez Têtu, et ils avaient senti naître
 entre eux une fraternelle amitié.
-… — C'est-y qu'y pas venir, Boulon? Y s'fait déjà
+… — C'est-y qu'y va pas venir, Boulon? Y s'fait déjà
+tard!
 Périer avait fait asseoir Yves:
 É — J'sais pas! Probab' que si! — Attends un peu!
 — Et Périer s'assit, tandis que Valentine retournait à sa
-— Faiït-y assez chaud, monsieur Madec! cria-t-elle de
+cuisine : —
+Faiït-y assez chaud, monsieur Madec! cria-t-elle de
 Vautre pièce. J'ai pas fait de feu. C'est si petit ici
 — qu'avec le fourneau de cuisine chauffe trop... Mais si
 vous voulez un'chaufferette!
 - Elle s'esclaffait, la moqueuse.
-—. — Allez-y! y est! Vous ne cesserez jamais de me
+—. — Allez-y! Ça y est! Vous ne cesserez jamais de me
 “prendre pour une poule mouillée!
 —. Périer bourrait sa pipe et riait aussi:
 — Vous êtes qu'un bourgeois! qu'voulez-vous y
 — faire? Ma femme vous traite en p'tit m'sieur
 …—…. — Dites donc en p'tite femme!
 Et on entendait le gloussement de rire de Valentine,
-— Boulon doit venir? Chouette alors!.. Et son
+Yves demanda : —
+Boulon doit venir? Chouette alors!.. Et son
+épouse ? —
 
-— Y z'ont dit qui viendraient, toujours, déclara
+Y z'ont dit qui viendraient, toujours, déclara
 Périer. Je leur z'ai dit que vous veniez!
 Périer, à demi levé, allumait sa pipe au verre de. 2€
+lampe.
 Boulon était un instituteur dont Yves tentait de se
 rapprocher. Deux ou trois fois, à la sortie des classes,
 ils s'étaient rencontrés et avaient fait une promenade
@@ -2383,7 +2499,8 @@ la crème offrant sa neige à la lumière de la lampe:
 une surprise. Sacré Périer!
 Des voix, des pas s'approchaient dans le couloir,
 avec un froufroutement d'étoffes mouillées. Yves se
-— Il pleut donc? Bonsoir monsieur, madame
+leva : —
+Il pleut donc? Bonsoir monsieur, madame
 — J'vous crois, qu'il pleut!
 Et Boulon, le menton encadré d'une barbe noire
 d'Assyrien symétriquement taillée, la bouche ouverte
@@ -2393,6 +2510,7 @@ tandis que Périer, fermant les portes, criait derrière
 4 — Msieur Madec apporte de quoi boulotter, et
 sauf vot'respect, Boulon apporte de quoi boire pour
 m'sieur Madec, dans son pépin, puisqu'il ne boit que
+de l'eau.
 
 Alors on s'assit autour de la table, et tout de suite
 Valentine apporta une grosse théière de faïence, au
@@ -2401,6 +2519,8 @@ thé fumant et d'or brun fut versé dans les grands verres
 où plongeaient de petites cuillers d'étain.
 
 - Boulon dit aussitôt:
+
+— Eh bien ? ça va toujours pour la Ligue ?
 
 réunit chez Têtu dans huit jours, vous savez?
 
@@ -2420,19 +2540,20 @@ jeta l'ironie:
 4 — Encore une bonne histoire, allez, c'te ligue! Est-ce
 4 que vous croyez à ça, m'sieur Madec? C'est ben tou-
 … jours la même chose, allez! un'affaire d'élection! J'ai
-beau dire à Périer!
+beau dire ça à Périer!
 
 : Cet air de sainte raison ravit Madec.
 
 4 — vous croyez que j'ai aucune illusion, vous vous
+trompez, chère madame ! . —
 
-. — Pourtant, interrompit Boulon convaincu, s'il y a
-- jamais une occasion de se grouper contre la calotte,
+Pourtant, interrompit Boulon convaincu, s'il y a
+- jamais eu une occasion de se grouper contre la calotte,
 
 il me semble que la voilà! Je pense bien que, malgré; ".
 tout, vous êtes anticlérical, vous? es
 — Je ne suis anti-rien du tout, répliqua Yves en souriant. À moins que ce ne soit anti-anti, si je puis dire;
-non pas même anti-alcoolique! Hein? vous épate?
+non pas même anti-alcoolique! Hein? ça vous épate?
 Boulon rit en toussant, dans la fumée de sa pipe:
 — Eh bien, alors, cher monsieur, je ne vous com- “#4
 prends pas! — Antialcoolique encore, je ne dis pas;
@@ -2461,28 +2582,34 @@ ma chère?
 
 Mais Valentine suivait ce que disait Madec:
 
-— Allons! bien! Vous aussi? Vous croyez
+— Allons! ça va bien! Vous aussi? Vous croyez
 donc que le gouvernement y changera quelque chose?
 Jamais, entendez-vous! jamais aucun gouvernement
 n'a rien fait de bien qui ne tournât au pire. C'est le
 châtiment des peuples... qui doivent être libres.
+
+Boulon s'indigna :
 
 Il y a tout de même des réformes indéniables!
 Vous ne pouvez pas nier que les ouvriers n'aient tiré
 bien du bénéfice de la loi contre les accidents du tra-
 - vail, par exemple! et pour les syndicats, les grèves.
 È Tenez, pour le chemin de fer, Périer lui-même vous
-— Eh! reprit Boulon, je sais bien que tout n'est pas
+dira.
+— Ah ça, non ! décida brusquement Périer. —
+Eh! reprit Boulon, je sais bien que tout n'est pas
 parfait; mais m'sieur Madec, lui, c'est la perfection
 …—._ tout de suite. Je m'en doute; il ne veut aucun moyen
-— Allez-y encore, mon cher, vous m'amusez, répliqua
-Madec. Appelez-moi donc utopiste! vous brûle la
+pratique —
+Allez-y encore, mon cher, vous m'amusez, répliqua
+Madec. Appelez-moi donc utopiste! Ça vous brûle la
+gorge de me le dire. Il y a longtemps que ça se chante
 4 aux oreilles de tous les gens qui voient jusqu'au bout
 : de leur nez!.. Ne nous emballons pas. Revenons à nos
 .. moutons. je veux dire aux gens de la Ligue. Ayez la
 ï bonté de me dire ce qu'elle a fait, votre Ligue des
 Droits de l'Homme et du Citoyen! Savez-vous que c'est
-un beau nom ça, fichtre! et que oblige bougrement?
+un beau nom ça, fichtre! et que ça oblige bougrement?
 …. Or, à part l'Affaire, où il s'agissait d'un gros tas de
 4 galette, d'un officier, et d'une classe sociale puissante,
 - juiverie; où voyez-vous se remuer, cette fameuse
@@ -2516,11 +2643,13 @@ vous crève les yeux? Criez-la sur les toits! Mais non,
 c'est toujours la mème histoire! La manie des enré-;
 gimentements, des hiérarchies, des matriculations,
 des bouts de carton rouges, verts, jaunes, pré- )
-sidents, vice-présidents... etc., etc. On appelle:
-s'organiser! moi j'appelle « se mécaniser » — à
+sidents, vice-présidents... etc., etc. On appelle: ça
+s'organiser! moi j'appelle ça « se mécaniser » — à
 parce que, voyez-vous, quand un bonhomme quel-:
 conque a pris un numéro de ces baraques, et a reçu un
 bout de carton, il croit qu'il n'a plus rien à faire. C'est à
+
+en à RATE ANNE
 
 comme l'hostie avalée, le Bon Dicu se charge du
 — C'est le principe même sur lequel repose la Ligue,
@@ -2528,7 +2657,8 @@ que je trouve immoral, inéducatif. — Non seulement
 . elle a le tort pour moi, d'être par son président et son
 comité central un ménage gouvernemental, mais même
 - par son fonctionnement, elle n'est rien qu'une formé
-— C'est faux, cria Boulon très animé. Les sections sont
+nouvelle d'action autoritaire. —
+C'est faux, cria Boulon très animé. Les sections sont
 - ioutes absolument libres et indépendantes; et chacun
 de des membres a autant de liberté que le président qui est
 . (lu librement par les membres et n'a aucune autorité
@@ -2542,11 +2672,13 @@ Compagnie: Piault est le candidat blackboulé des der-
 . nières élections. Je vous dis que Piault, président de
 . la Ligue, en fera un instrument d'autorité pour les pro-
 - chaines élections. Droits de l'Homme et du Citoyen;
-— C'est vrai, hasarda Périer, que, au dépôt, on a
+quelle farce! —
+C'est vrai, hasarda Périer, que, au dépôt, on a
 assez la frousse du docteur Piault, et qu'on ne peut pas
 ne pas voter pour lui!
 ._ — Et d'une! triompha Yves! Voilà un aveu tou_ chant; il faut être sourd et aveugle pour ne pas com_ prendre ça!
-— Selon vous, qu'est-ce qu'il faudrait donc?
+Boulon, irrité, demanda : —
+Selon vous, qu'est-ce qu'il faudrait donc?
 — Oh! selon moi, vous verrez petit à petit... Mais
 
 en attendant, puisqu'il s'agit de la Ligue, si vous voulez —
@@ -2562,15 +2694,20 @@ Bon! Je vousavertis que j'y dénoncerai toute atteinte faite
 dont je serai témoin, ou dont j'aurai connaissance...
 Je vous parie que président et membres, en grande ma-:
 jorité, vont me prendre pour un toqué, un être sub-
+— Dame!
 Et Boulon riait très fort — pour dissimuler son
-— Si vous ne venez que pour jeter des bombes! Ilne
+embarras. —
+Si vous ne venez que pour jeter des bombes! Ilne
 faut pas y entrer, si votre but est de désorganiser. Vous.
 comprenez il n'y a pas moyen de rien faire dans ces
 conditions-là. Pour moi, je vois dans la Ligue un bon
 moyen de se connaître entre Libres-Penseurs, de faire
 marcher la propagande anticléricale, et d'obliger le À
-— Parfait, conclut Yves; c'est bien ce que je constate. Si c'est ça, je n'y resterai pas longtemps. Au fond, À
-— Anticléricalisme! Si seulement tous ces gens-là ne se
+gouvernement à agir! —
+Parfait, conclut Yves; c'est bien ce que je constate. Si c'est ça, je n'y resterai pas longtemps. Au fond, À
+j'en suis certain!
+Il rêva.… —
+Anticléricalisme! Si seulement tous ces gens-là ne se
 mariaient pas à l'église! Enfin! J'y entre cependant,
 parce que, pour moi, c'est un moyen en eflet de connaître, de rencontrer des ouvriers, et de voir si, avec
 
@@ -2584,13 +2721,15 @@ que ni les ouvriers n'étaient assez libres ou nombreux
 ._ comprendre et débourser.
 — Peu importe, affirma Yves. Il suffit de nous trouver
 … à une douzaine; instituteurs, professeurs de collège et
-- ouvriers, pour que soit possible et que marche.
+- ouvriers, pour que ça soit possible et que ça marche.
 Je suis patient, allez, et pratique, malgré ce que vous
 en dites. Tenez! si j'étais sûr d'ouvrir les yeux pour la
 vérilé, et la main pour l'action, à un seul, ouvrier pen_— dant un an ou deux que je serai ici, je me déclarerais
-…—._ — Bon Dieu! Vous êtes modeste, vous! Et ne se
+satisfait ! …—._ —
+Bon Dieu! Vous êtes modeste, vous! Et ça ne se
 fera pas tout de suite, votre société meilleure! ricana
-. — Mon cher, nous avons l'avenir sans limite!.… Mais
+Boulon. . —
+Mon cher, nous avons l'avenir sans limite!.… Mais
 - que disiez-vous donc, ou plutôt qu'alliez-vous dire, pour
 le chemin de fer, tout à l'heure? Et Madec se tourna
 vers Périer.
@@ -2605,7 +2744,7 @@ Est-ce que c'est pas ignoble? 2}
 Et Périer s'animait; ses bons yeux deyenaient rouges
 et noirs, et ses pommettes pâles de fin artisan se colo
 raient un peu. Le
-— Eh, Boulon! attention! se passe sous un ministre
+— Eh, Boulon! attention! ça se passe sous un ministre
 — J'attendais quelque chose au premier de l'an, continua Périer, après une lettre, que j'ai écrite y a deux
 mois au directeur pour lui rappeler mon nom et mes
 . services. Mais v'là que les commissionnements sont
@@ -2613,10 +2752,11 @@ faits, et j'ai encore rien pour ct'année... Ce qui m'dégoûte, c'est que je vo
 qu'envoie ses filles chez les sœurs! Il n'a rien fait ct'animal-là, que pelotter tout le monde! Il lèche les pieds
 du patron tout le temps! Il n'a pas autant de service
 que moi et le v'là commissionné!.. Maintenant, c'est du
-député que vient, tout le monde sait ça, mais n'en
+député que ça vient, tout le monde sait ça, mais ça n'en
 est que plus dégoûtant. À
 Périer s'indignait. Boulon déclara avec un hoquet de
-— Et M. Madec dit qu'il faut laisser les curés tranquilles!
+mépris : —
+Et M. Madec dit qu'il faut laisser les curés tranquilles!
 Yves sourit en haussant les épaules.:
 — Savez-vous ce que je vas faire, Madec? — le front
 de Périer s'illumina bardiment — j'vas leur-z y dire
@@ -2625,19 +2765,20 @@ fantaisie! J'vas torcher un' lettre pour l'directeur,
 jvous dis qu'ça! J'vas lui demander si c'est qu'y
 
 _s'fout de moi, que j'dois aller à la messe et p'lotter le
-— Non, mon cher, pas encore, conseilla doucement
+député! —
+Non, mon cher, pas encore, conseilla doucement
 Yves. Prenez donc une permission de deux jours, allez
 voir votre directeur à Paris. Peut-être même n'a-t-il pas
 . votre lettre! Et ne connaït-il pas votre affaire! C'est
 É indigne, mais ces bureaux sont des traquenards!
 Adressez-vous toujours à celui à qui vous avez affaire
-directement, et puis parlez-lui tranquillement, humaiTM sincèrement, et attendez. Si éhsuite ne
+directement, et puis parlez-lui tranquillement, humaiTM sincèrement, et attendez. Si éhsuite ça ne
 —. marche pas, alors on emploiera les grands moyens, sans
 — remords. Nous ferons donc intervenir notre fameuse
 Ligue; c'est le cas ou jamais — ou bien vous écrirez
 . une lettre pommée... je me chargerai de la rédiger.
 — Et Piriou?.….. dit soudain Périer, sans réponse!
-Savez-vous c'qui arrive à Piriou! c'est encore pas à
+Savez-vous c'qui arrive à Piriou! ça c'est encore pas à
 : 3 — Qu'est-ce qui arrive donc à Piriou? demanda Va-
 -lentine, interrompant les discours de madame Boulon.
 — Eh bien, dit Périer, il a été nommé tout à coup
@@ -2651,32 +2792,35 @@ femme, qu'est blanchisseuse ici depuis dix ans — qu'a
 - cations. — On lui a répondu qui n'avait qu'à rejoindre
 son poste tout de suite... alors il est parti, fou de
 - colère. lâchant sa femme et ses gosses! maintenant
-qu'est-ce qui se passer, qu'est-ce qu'on voir, car
+qu'est-ce qui va se passer, qu'est-ce qu'on va voir, car
 vous savez, Piriou, c'est un sacré type! Dame!
 
 Madec! j'crois qu'il a un peu vos idées. Il ne veut rien
-à savoir d'aucun gouvernement! Avec il a une tête. Les
+à savoir d'aucun gouvernement! Avec ça il a une tête. Les
 près du bonnet! chauffer. D'autant plus qui faut
 bien avouer que ce qu'on lui fait est dégoûtant! Y à
 pas à chercher loin. On lui a fait ce coup-là pour faire
-— Non! dit Valentine avec indignation! Non! Onn'a
-pas ce toupet-là!
+plaisir au collègue —
+Non! dit Valentine avec indignation! Non! Onn'a
+pas eu ce toupet-là!
 — Qu'est-ce donc réellement? interrogea Boulon.…
 — Eh bien, v'là l'histoire! Figurez-vous que Montion
+— qu'estun lèche-derrière, celui-là, si y en a un — et un À
 poltron! Et qui ne rate jamais la messe non plus!
 Montion avait demandé d'aller à Châteauneuf, y a deux
 mois. Il a donc déménagé à Châteauneuf avec toute sa
-clique — à c'qui paraît, il avait un'sœur religieuse,
+clique — à c'qui paraît, il avait là un'sœur religieuse,
 j'sais pas quoi — ou un oncle curé! Mais vlà qu'il a
 demandé à revenir ici, tout d'un coup. et il est
 renommé ici — et c'est à sa place qu'on envoie mon
 Piriou, sans s'épater!.…
-— c'est raide! exclama Boulon! mais si je connais mon Piriou, vous avez raison de dire que
+Ça — c'est raide! exclama Boulon! mais si je connais mon Piriou, vous avez raison de dire que ça va
 chauffer... Celui-là n'aime pas les curés... ni même les
-députés. faut avouer que c'est un sacré bougre, Il
+députés. faut avouer que c'est un sacré bougre, Il va
 faire tout sauter. À
 La petite Boulon s'était levée
 — Est-ce que vous n'allez pas bientôt penser à aller
+s'coucher?... Monsieur Périer doit se lever demain à
 cinq héures et demie encore pour aller au dépôt!
 Valentine, debout aussi, dit:
 — On a seulement pas trinqué à la bonne année!
@@ -2688,7 +2832,8 @@ verre à la main:
 — Merci, dit Yves. Et bonne année à la Ligue, à
 YU. P. que nous ferons. Bonne année surtout aux gens
 de bonne volonté.
-— Moi j'dis comme vous, monsieur Madec, fit ValenM tine, avec un sourire très doux et un peu moqueur à la
+me Les verres se —
+Moi j'dis comme vous, monsieur Madec, fit ValenM tine, avec un sourire très doux et un peu moqueur à la
 et fois: il ne faut plus de politique nulle part, ni penser
 - même aux sales curés. Faut faire chacun tout ce qu'on
 Dr. peut de propre, sans distinction d'opinion, pour tous
@@ -2701,13 +2846,15 @@ seule ouvrière l'avait compris, et il l'aima vraiment
 … parole autoritaire et froide de l'instituteur, et l'inquié-
 . tante faiblesse du bon Périer.
 
+CHAPITRE
+
 Maisons de gros
 Dès le premier mois du second trimestre, Madec
 sentit qu'il avait l'esprit plus libre qu'aux mois du pre-.
 mier trimestre, pour étudier gens et choses autour de
 lui, particulièrement au collège, les conditions de l'enseignement et de l'éducation universitaires.
 Antérieurement, en qualité de répétiteur divisionnaire
-de lycée s'il avait connaître l'internat, il considérait
+de lycée s'il avait pu connaître l'internat, il considérait
 que son rôle de policier muet, ou de chien de garde -
 aboyeur, en serre-file autour des élèves ou derrière eux,
 ne lui avait permis de ne juger que de l'extérieur, et
@@ -2719,6 +2866,7 @@ professeur, l'éducateur; il vivait parmi des professeurs,
 des éducateurs. Ils étaient le « canal » des ordres d'en:
 haut, et les esprits et les cœurs des élèves s'ouvraient -
 à eux comme les sillons à l'ondée fécondante et au
+soleil.
 Déjà il avait fait cent menues observations, et des
 faits, comme impatients d'être formulés, criés sur les
 toits, s'étaient imposés à son attention. Le moment lui
@@ -2747,6 +2895,7 @@ derniers jours de janvier, Lina frappa à sa porte: )
 — Monsieur Madec? y a l'père Pigeoïre qui vient vous
 voir Faut-y qui monte?
 : — Zut! exclama Madec! Allez-y! Bien sûr! qu'il
+monte!
 Pour l'instant Madec fut fâché de renoncer forcément
 à sa promenade; mais il se consola vite. Rien ne pou-
 . vait au fond lui faire plus de plaisir qu'une visite de
@@ -2767,7 +2916,7 @@ des auxiliaires précieux, avaient endommagé, gâté la
 plupart des facultés de leur enfant, et, soit par leur indifférence, soit par leur défaut absolu d'éducation personnelle, rendu la tâche plus ardue encore. Agir; mieux:
 agir avec l'aide des parents sur la nature de l'enfant, et
 par l'enfant même, ou par des rapports directs avec les
-parents, agir sur les parents eux-mêmes, c'était un
+parents, agir sur les parents eux-mêmes, c'était là un
 des soucis les plus constants de Madec.
 
 Mais Pigeoire entra, face épaisse, bourgeonnée, teint
@@ -2792,6 +2941,7 @@ aura cassé sa pipe. J'sais ben qui voudrait savoir l'allemand, l'petit, et p't�
 bachot, mais pas d'ça, Lisette! J'veux pas en faire un
 bourgeois qui voudra pus r'garder sa mère! Pour c'qw'il
 aura à voir avec les vignes et les champs, n'a pas
+— Voyons, monsieur Pigeoire, interrompit Madec,
 pourquoi l'avez-vous mis au collège?
 — Oh! ma foi! J'Yai mis au collège parce qu' j'avions
 un peu de sous et que j'voulions pas que l'gosse soye
@@ -2801,14 +2951,14 @@ un peu de sous et que j'voulions pas que l'gosse soye
 personne n'en veut! Faut s'faire mousser, mon cher
 4 monsieur, dans c'monde-ci. Faut s'faire accroire. Et j'ai
 dit à ma bourgeoise: « Vois-tu, c'petit, avec deux ou
-trois ans de collège par-dessus l'école, fera dans le
+trois ans de collège par-dessus l'école, ça fera dans le
 - bourg un lapin qui saura dire son mot, et qu'en bouchera
 . un coin à des tas de braiïlleurs qu'en savent peut'ét'
 « moins qu'moi, mais qu'ont appris dans l'temps au collège
 quéque chose qui savent blaguer aujourd'hui, comme
 qui dirait des députés, quoi! V'là donc qu'ilai mis
 au collège; et pis vlà qui y travaille, c'gosse-là! à
-. s'éreinter l'tempérament! alors y arriver qu'y voudra
+. s'éreinter l'tempérament! alors y va arriver qu'y voudra
 - pus rien savoir de la vigne et de la charrue. Y voudra
 gratter du papier quèque part et faire le bourgeois! N'a
 pas besoin d'savoir un mot d'allemand! ni même tant
@@ -2856,6 +3006,7 @@ chaque jour accumule sur elle, on précipite comme autant de tombereaux de caill
 de connaissances; les plus compacts matériaux de la
 science humaine! — Un cerveau d'enfant de douze ans
 est condamné à subir au moins dix espèces de sciences
+- Arithmétique-géométrie, Histoire, Géographie, Langues
 vivantes, Physique, Chimie, Dessin (d'imitation et gra-
 ; phique), etc., etc. On ignore, on veut ignorer si toutes
 - ces sciences seront comprises, aimées, assimilées par
@@ -2869,12 +3020,13 @@ t'arrêtes, ou fais mine de reculer, il y a une brute galonnée derrière, qui a
 - dire: la stupidité, l'abrutissement probable à venir,
 Vabrutissement certain derrière. La brute galonnée ici
 . c'est le répétiteur, le professeur, ou tel officier d'administration: surveillant général, censeur, proviseur, ete.,
-. etc. Sans doute ici, comme là, il y a des progrès:
+. etc. Sans doute ici, comme là, il y a eu des progrès:
 
 plus de torture physique, plus de mise aux fers; c'estàdire, plus de séquestre ou de cellule; plus de coups,
 plus même de piquets (au moins officiellement). Mais le FER
 principe, l'esprit est resté le même: « Punir priver de
 récréation (retenue) ou de promenade (consigne); « pen- Br:
+appelés aujourd'hui : « devoirs supplémentaires
 etc. Naturellement les choses sont ainsi faites que les
 galonnés sont les premiers à les subir, à en souffrir;
 mais doivent, sous peine d'être notés comme « mauvais
@@ -2886,6 +3038,7 @@ des autres, sous peine d'être brisée, en enrayant le mé- « canisme tout enti
 heures sont réglées de sa vie, et de la vie des enfants;
 toutes ses occupations ettoutes les leurs ont leurs places.
 -J'une avec l'autre, et s'emboîtent solidement. Il n'a rien
+à déranger, rien à modifier, rien à améliorer. Cela doit
 marcher ainsi.
 « Dès l'âge de dix ans le collégien, été comme hiver,
 a une moyenne de dix heures de travail par jour; de;
@@ -2910,8 +3063,10 @@ autre deux heures le soir, pour se donner le lendemain,
 non aux mémes matières, mais à trois nouvelles matières, et à trois autres nouvelles encore le surlendemain. Tel est cependant l'ordre des choses à quoi sont
 soumis les enfants, et pour quoi nous les torturons
 de privation d'air, de liberté, de jeu, s'ils ne subissent
+volontiers. N'importe quel adulte se «
 
-« Mais cela est plus grave encore en réalité qu'en
+Mais cela est plus grave encore en réalité qu'en
+apparence. J'accepterais volontiers d'étudier trois, six,
 neuf sortes de sciences dans une semaine, si du moins,
 j'étais à même de comprendre l'intérêt, la valeur, la
 portée, la beauté de chacune d'elles et de toutes, en
@@ -2924,14 +3079,16 @@ où le cœur et le cerveau vibrent aux moindres mouve-
 murs durant des heures, avec quinze, vingt, trente autres
 
 - écoliers de son âge, et un seul et même personnage, de
+trente, quarante, cinquante ans, rompu aux difficultés -
 
-- de ce qu'il enseigne, et qui n'en a plus conscience, parle,
+de ce qu'il enseigne, et qui n'en a plus conscience, parle,
 +. va, vient, menace, écrit au tableau, etc. Et ce qu'il dit, » dont la plupart du temps lui-même ne goûte pas l'intérêt, soit parce qu'à vrai dire il ne l'a jamais goûté,
 soit parce qu'il est convaincu de l'inanité de la matière,
 doit par soi-même être entendu, compris, aimé par
 toutes ces jeunes cervelles occupées seulement de jeux
 
 et de rires; qui n'ont pas la moindre idée, la moindre
+impression d'ensemble de la vie, de la science, de
 tion humaine! Quel intérêt trouveraient-ils à de tels
 discours? Il faut donc procéder avec eux comme on
 procède avec les animaux qu'on engraisse: on les
@@ -2967,26 +3124,29 @@ besoïn d'une âme!
 : « Ah oui! le « Bazar comme disent les potaches.
 ; Bazar, en eflet! à quatre sous, à treize sous! tout à
 4 treize sous! Éducation, instruction, sciences, lettres,
-. de toutes sortes! Allons! Entrez voir! Le tout à quatre
+philosophie, histoire ; nourriture, logement, distractions .
+de toutes sortes! Allons! Entrez voir! Le tout à quatre
 sous! En gros, en tas, par masses! on instruit, on
 éduque, on élève, on nourrit, on loge, on discipline, on
 amuse, on moralise! De six ans, même de quatre ans,
 ne:. à dix-huit ans, à vingt ans, et au-delà! Grands, petits,
-; … bons, ardents; fous, idiots; spirituels, naïfs… toutes les
+— tendres ; mélancoliques, joyeux; turbulents, ; …
+bons, ardents; fous, idiots; spirituels, naïfs… toutes les
 catégories de caractères, de cœurs, de corps, d'instincts,
 … d'âmeset de non-âmes; tout cela dans le même tas,
 Le: empilé dans les mêmes cours, les mêmes classes, les
 mêmes études, tout cela dans les mêmes murs. Tout
-. lavé, nourri, lâché, coffré, aux mêmes heures. Tout
+cela levé aux mêmes heures, couché aux mêmes heures, .
+lavé, nourri, lâché, coffré, aux mêmes heures. Tout
 Ù Sous la même règle, traité comme un Unique, Abstrait,
-Incolore. Tout condamné aux mêmes leçons, aux
+Incolore. Tout ça condamné aux mêmes leçons, aux
 mêmes devoirs, coulé dans le même. moule, meurtri de
 4 la même férule, assourdi de la même voix, dressé au
 même son de cloche, aux mêmes fayots, aux mêmes
-… épices, aux mêmes viandes. Tout inondé, noyé,
+… épices, aux mêmes viandes. Tout ça inondé, noyé,
 étoufé, asphyxié du même déluge de mots, de mots,
 4 de mots, du matin au soir, pendant des années, si bien
-ï pre tout qui a tant vécu, végété, dormi, bu, mangé,
+ï pre tout ça qui a tant vécu, végété, dormi, bu, mangé,
 
 reposé dans une telle atmosphère surchauffée de pensées et d'idées, de lois scientifiques, de problèmes
 moraux, mathématiques, de lumière spirituelle, —
@@ -3097,7 +3257,8 @@ aime, et qu'il aime ce qui lui apparaît comme aimable.
 c'est-à-dire qu'il cesse de chercher à obtenir par la force
 ce qui ne déplaît que parce qu'il est impuissant à le
 - EE: rendre aimable. Mais pour cela, encore un coup, qu'il
-« — Mais, me direz-vous, à la réflexion, votre « re-
+ait peu d'élèves ! « —
+Mais, me direz-vous, à la réflexion, votre « re-
 — mède » suppose, implique un bouleversement complet
 du système actuel d'enseignement, et vous ne semblez
 à pas vous en douter! A la place de la Règle, une, universelle, absolue, vous mettez l'Éducateur. A cet Éducateur, il faut toute liberté. Évidemment vous rejetez
@@ -3109,6 +3270,7 @@ du système actuel d'enseignement, et vous ne semblez
 
 pour apprendre aux hommes à tuer des hommes, de
 peur d'être tués; et vous ne savez pas trouver de quoi
+apprendre aux hommes à se respecter mutuellement?
 s'aider, à s'aimer? — Ne me parlez donc plus d'Éducation! De tous les mots menteurs, perfides, fourbes,
 monstrueux, je n'en connais pas de pire! Car tout est À
 dans l'Éducation, tout, absolument tout! Et vous souillez tout, si vous souillez l'éducation. Tout le reste
@@ -3119,7 +3281,7 @@ Hommes venus, que d'économies ils sauraient faire! »
 
 La réunion eut lieu chez Têtu pour la fondation d'une
 - section de la Ligue. Il devenait urgent, à trois mois des
-élections législatives, qu'on eût à Villetaupier un centre
+4e élections législatives, qu'on eût à Villetaupier un centre
 d'action décisive contre la horde cléricale et nationa_ — liste, contre la bande réactionnaire.
 À Depuis quelque temps, le nom du curé, Théodore,
 était sur toutes les lèvres, à l'hôtel entre commensaux,
@@ -3137,7 +3299,7 @@ le faisait le héros lunaire, aux antiques terrasses, fleu-
 croisé deux ou trois fois, dans les ruelles à pavés
 pointus, le grand vieillard sec, à cheveux blancs, au
 
-nez en bec d'épervier, et il n'avait s'empêcher d'admirer la blancheur des manchettes et du col qui rehaussaient le deuil riche et fin de la douillette noire, ni de;
+nez en bec d'épervier, et il n'avait pu s'empêcher d'admirer la blancheur des manchettes et du col qui rehaussaient le deuil riche et fin de la douillette noire, ni de;
 frémir légèrement au heurt de ce regard ardent qui,
 d'un éclair rapide, l'avait toisé des pieds à la tête.
 
@@ -3204,7 +3366,7 @@ avait des airs informés; mais ils ne le blaguaient que
 par derrière, ayant l'air de le prendre très au sérieux en
 face, car le docteur était puissant.
 
-Quant aux ouvriers, ils étaient sept ou huit, et
+Quant aux ouvriers, ils étaient là sept ou huit, et
 Yves les considérait, d'après ce que Têtu, Périer etBoulon lui en avaient dit, comme les seuls éléments sérieux,
 encore qu'ils fussent bien las et ignorants. Parmi
 eux, hélas! Charbonnard, homme d'équipe, espèce de
@@ -3235,12 +3397,15 @@ Nous allons, si vous le voulez bien, procéder tout de
 suite à cette double élection. Comme nous sommes peu
 nombreux, la chose sera facile; il suffit que nous proposions un nom d'abord pour la présidence, et nous voterons à mains levées. »
 Tout de suite Têtu décida, quoique d'une voix un peu
-« Je crois qu'il est déjà tacitement convenu que c'est
+hésitante : «
+Je crois qu'il est déjà tacitement convenu que c'est
 à vous, docteur, que mes camarades rassemblés ici ont
 pensé pour la présidence? N'est-ce pas, messieurs? » Il
 mit la main en l'air, et tous l'imitèrent sans aucune
+abstention.
 Alors le docteur Piault, le binocle à la main, se leva,
-« Messieurs, je suis très touché de l'honneur que vous
+et dit : «
+Messieurs, je suis très touché de l'honneur que vous
 me faites en me jugeant digne de présider notre section
 —._ de la Ligue, je m'efforcerai de mériter cet honneur...
 Mais, j'y vois plus que de l'honneur, j'y vois un devoir,
@@ -3266,6 +3431,7 @@ sa liberté. Il se voyait confondu dans ses votes avec
 des satisfaits de tout un ordre social contre lequel il ne
 cessait point de s'armer et de combattre. Il se sentait
 pris comme en un tout où sa volonté propre allait se
+perdre.
 
 Le docteur parlait de nouveau. Il exprimait nettement
 le but de la Ligue; il exposait son programme d'action.
@@ -3284,8 +3450,9 @@ conquise à la faveur de nos égoïsmes et de nos divisions passionnées. Ne soy
 chacun de nous garde en soi sa foi politique, sa
 croyance religieuse; qu'il se donne à l'œuvre que nous
 entreprenons, en bon, en vrai républicain, qui se souvient seulement de la devise de ses ancêtres: « Liberté,
+Égalité, Fraternité! » — «
 
-— « Gros malin! » murmura Arverne. Et Yves ne dit
+Gros malin! » murmura Arverne. Et Yves ne dit
 rien, mais il n'en pensait pas moins. Si ces mots pourtant étaient autre chose que des mots! Si ces hommes
 
 s'unissaient vraiment contre la tyrannie, contre le despotisme, contre la violence, pour la liberté, pour la raison, pour la justice... Maïs en fait ne s'unissaient-ils
@@ -3323,6 +3490,8 @@ d'heures, deux, trois peut-être au maximum. Je prétends que le livre et la par
 non le verre de vin, ou d'alcool sous aucune formel »
 On adopta avec grand élan, tandis qu'Yves, un peu
 confus de son ton de violence, se rasseyait déjà en rou- « gissant, et que Charbonnard, encore debout, marmot-
+tait :
+— Oh! Oh! Ça va bien, camarade!
 On parla de fixer des heures et des jours de réunion.
 Yves demanda qu'on se réunît au moins une fois par
 semaine. Arverne bondit, et, d'un air outragé scanda;
@@ -3336,7 +3505,7 @@ passionnées. Les ouvriers, et Périer en tête, déclaraient
 qu'il leur était impossible de compter sur une soirée
 régulière par mois.
 — C'est déjà joli, dit Périer, que nous puissions être
-huit ensemble ce soir! ne se retrouvera peut-être
+huit ensemble ce soir! Ça ne se retrouvera peut-être
 jamais. Il y a d'autres camarades du chemin de fer
 qui seraient bien venus, mais qui sont empêchés par le
 service. On nous prend n'importe comment et n'importe
@@ -3393,7 +3562,7 @@ nous sont empêchés d'assister à toutes les séances si;
 elles sont hebdomadaires! » Je réponds: « Il n'importe LE
 pas que, une fois la semaine, et régulièrement par toute
 l'année, tous, nous nous retrouvions toujours ensemble.
-Ce serait l'idéal, évidemment, mais puisqu'il ne peut 3 à
+Ce serait là l'idéal, évidemment, mais puisqu'il ne peut 3 à
 être atteint, songeons à en réaliser tout ce qu'il contient
 de réalisable. Ce qui importe, c'est que six ou huit, ou
 seulement trois ou quatre d'entre nous, les mêmes, nous ni
@@ -3455,13 +3624,15 @@ par groupes. Boulon vint à Madec et lui dit:
 
 — Maïs, mon cher, vous ne voulez pas seulement pécher une U. P. dans la Section, vous voulez transformer
 
+— Précisément, fit Yves, non seulement en
+
 d'études, mais en U. P. d'action! Je ne comprends pas:
 la Ligue autrement!
 
 Périer était venu s'asseoir à côté de Boulon et de
 
-— Je crois, argua-t-il, presque à voix basse, en s'adressant à Madec, que vous avez tort de lancer tout
-de suite. Vous auriez attendre. Faut pas essayer
+— Je crois, argua-t-il, presque à voix basse, en s'adressant à Madec, que vous avez eu tort de lancer tout
+de suite. Vous auriez dû attendre. Faut pas essayer
 deux choses à la fois ici, surtout dans c'genre-là. Si on
 
 pouvait faire une section de la Ligue d'abord, serait
@@ -3510,7 +3681,7 @@ Périer avait souri mélancoliquement.
 …. — Parlez donc de coopératives à tous les types qui
 - sont ici, et puis vous verrez! Mais mon cher, rien qu'à
 - ce mot-là, tout le monde fichera le camp et ne voudra
-plus rien savoir!... Il y en a une ici, pendant deux
+plus rien savoir!... Il y en a eu une ici, pendant deux
 ans, et puis ils ont fait faillite, parce quele gérant a filé
 - avec la caisse... Depuis ce temps-là, j'vous dis, n'es-
 . sayez plus d'en parler!.….
@@ -3518,14 +3689,15 @@ ans, et puis ils ont fait faillite, parce quele gérant a filé
 coopératives. les principes communistes.
 
 — On r'parlera de ça, dit Boulon.. v'là le président
-qui parler. et,
+qui va parler. et,
 Le docteur Piault, en effet, avait résolu de faire finir 4 +4
 ce brouhaha, ces discussions qui ne menaient à rien.
 frappa deux fois du poing sur la table, et dit
 — Messieurs, je mets aux voix la question dunombre
 de nos réunions... D'abord celle qui me semble en de- « voir réunir plus... Deux réunions mensuelles?.…
 Il leva la main en même temps qu'une dizaine des.
-— Messieurs, la majorité est acquise pour deux réunions mensuelles. L'ordre du jour étant épuisé, je
+membres présents. —
+Messieurs, la majorité est acquise pour deux réunions mensuelles. L'ordre du jour étant épuisé, je
 déclare la séance levée..
 — Avec deux réunions par mois, gémit Yves, en sortant avec Périer, il n'y a pas grand chose à espérer
 d'ici longtemps pour une
@@ -3548,6 +3720,7 @@ Madec développait sa thèse favorite.
 À pas pour un apôtre de miséricorde. Les sentiments et
 actes de justice sont-ils devenus si étranges qu'on ne les
 . reconnaît plus? Je n'ai pas pilié, je m'indigne, c'est différent!.… J'ai assez fait ce métier-là; je sais ce que
+c'est.
 
 Madame Binelle eut l'air distraite tout à coup; puis: à
 
@@ -3558,6 +3731,7 @@ d'avoir l'air d'une intermédiaire... Voyons... connaissezvous mademoiselle V..?
 Madec fut interloqué.
 
 — Mademoiselle V...? Non, madame. C'est pour des À
+leçons ?
 
 Madame la principale rougit encore.
 
@@ -3568,8 +3742,10 @@ Voyons... Connaissez-vous madame T...?
 soie bruissante, et qui sent l'héliotrope? Humph!
 
 — Humph? Pourquoi? Est-ce qu'elle ne vous plaît
+pas ? —
 
-— Me plaire, me plaire? Qu'est-ce que cela peut lui
+Me plaire, me plaire? Qu'est-ce que cela peut lui
+faire ?
 
 À — Ah! voilà! C'est que vous lui plaisez beaucoup!
 
@@ -3579,6 +3755,7 @@ soie bruissante, et qui sent l'héliotrope? Humph!
 
 Elle est abonnée, ou plutôt un de ses amis est abonné
 à l'Idée Nouvelle. Et elle sait que vous y écrivez sous un
+pseudonyme !
 
 Madec eut l'air un peu effaré.
 
@@ -3593,6 +3770,7 @@ pensez bien!
 vois venir avec ses gros sabots.
 Et son cœur lui battait à se rompre.
 — Donc madame T.…. rêve de marier sa nièce.
+Halte-là, Seigneur !
 Et Yves se levait comme vacillant légèrement.
 — Où diable voulez-vous m'amener, chère madame?
 — Mais voyons! Asseyez-vous donc! Est-ce que...?
@@ -3603,13 +3781,15 @@ ayez confiance. Êtes-vous promis?
 Yves se rassit, résigné et peureux.
 É — Comptez-vous rester vieux garçon? Vous voilà
 maintenant avec une situation, une...
+— Ah oui! Parlons-en! J'ai dix-neuf cents francs
 1. d'appointements. Madame! Pourquoi me faites-vous
-penser à cela! Pensez que l'Université a été assez malpropre pour proposer le honteux marché que j'ai
-- accepter! J'avais deux mille cinq cents francs comme
+penser à cela! Pensez que l'Université a été assez malpropre pour proposer le honteux marché que j'ai dû -
+accepter! J'avais deux mille cinq cents francs comme
 -. répétiteur licencié, avec une promotion, — pour cou-
 - cher au dortoir tous les soirs. Il m'a fallu payer six
 : cents francs par an le droit d'être à peu près un homme
-- — Dix-neuf cents francs, oui! Mais vous allez être à
+libre. - —
+Dix-neuf cents francs, oui! Mais vous allez être à
 - deux mille cinq cents dans quelques mois... à la ren_ trée prochaine. Mon mari dit qu'on ne vous laissera pas
 longtemps de deuxième classe.
 — Je ne serai pas le premier, madame... j'en connais
@@ -3618,8 +3798,9 @@ quelques-uns qui ont payé pendant cinq, six, sept ans
 chez eux, de manger où il leur plairait, et d'enseigner,
 
 comme moi l'allemand, des choses qu'ils ignoraient À
+absolument. —
 
-— Enfin, ça, on verra, monsieur Madec! Je ne dis à
+Enfin, ça, on verra, monsieur Madec! Je ne dis à
 pas que ce soit bien. Mais la question est: êtes-vous
 disposé à vous marier?
 
@@ -3627,8 +3808,9 @@ disposé à vous marier?
 
 Yves s'installa, les coudes aux genoux, les mains
 jointes, la tête penchée, comme un homme qui fait
+d'importants calculs. —
 
-— Je ne suis pas ennemi du mariage, certes. Au contraire, c'est pour moi un des grands devoirs sociaux,
+Je ne suis pas ennemi du mariage, certes. Au contraire, c'est pour moi un des grands devoirs sociaux,
 s'ilen est, pour un homme ou une femme, de se marier. …
 Mais actuellement, la société est ainsi faite que. Eh! à
 parbleu! c'est la femme qui manque leplus!
@@ -3647,10 +3829,12 @@ D'ailleurs j'ai cherché... j'ai cru trouver... et j'en ai
 encore les meurtris. Je ne suis pas près de recommencer.
 
 Yves avait frémi, et son front s'était douloureusement
+contracté. —
 
-— Et comme elle eut raison, celle-là, de m'obliger à
+Et comme elle eut raison, celle-là, de m'obliger à
 tout lâcher! Voyez-vous c'est déjà dur pour un homme,
 la vie comme je la veux... C'est tout à fait au-dessus des
+forces de la femme... Et cependant je sais qu'il y a
 
 quelques femmes ainsi. Mais il faut croire que je ne les
 mérite pas. Tant pis! je resterai seul.
@@ -3690,15 +3874,16 @@ cents francs d'appointements, vous ne pouvez avoir de À
 domestique, la vie est si cher! Cependant vous ne
 vous figurez pas...
 — Bon! interrompit Madec. Je sais que vous me persuaderez qu'une femme de professeur n'est pas une
-femme d'ouvrier, etc... dommage! n'est pas mon
+femme d'ouvrier, etc... dommage! Ça n'est pas mon
 idée... et vous ne m'ôterez pas de la tête...;
 — Mais vous le voyez bien vous-même! vous voulez
 une femme qui soit une femme de ménage et une artiste
-en même temps... Est-ce que vous avez des femmes
-d'ouvriers comme?.. Mais le pire c'est que vous ne
+en même temps... Est-ce que vous avez vu des femmes
+d'ouvriers comme?.. ça Mais le pire c'est que vous ne
 voulez pas de prêtre! Ça, voyez-vous! à moins d'épouser une rien du tout, une fille qui vous voudra pour se
 faire une situation, jamais vous ne trouverez!
 Yves qui savait d'avance toutes les objections bourgeoises, s'était levé de nouveau, le chapeau à la
+main.
 Madame Binelle restait assise, les bras croisés:
 — Ne vous en allez pas, voyons! J'ai à vous parler
 de mademoiselle V... Vousréfléchirez.. Elle a peut-être
@@ -3712,7 +3897,8 @@ beaucoup de questions sociales. et, je crois qu'elle
 n'est pas très dévote. Enfin, chez elle, elle aide beaucoup au ménage. D'ailleurs ils ne sont pas riches: elle
 n'a que son père avec qui elle vit à la campagne, à
 quelques lieues d'ici. Je sais qu'elle a une toute petite
-— C'est juste quinze mille francs de trop, madame. À
+francs peut-être... —
+C'est juste quinze mille francs de trop, madame. À
 Je ne veux pas épouser une dot, si petite soit-elle. Je
 veux une femme qui n'ait pas le sou, etquisoit capable
 -de se tirer d'affaire toute seule dans la vie. Car je ne
@@ -3756,11 +3942,13 @@ se peut que j'aie quelque influence sur son esprit. Les
 avec uùe éducation inepte! Peut-être celle-là veut-elle
 de tout son cœur quelque vie plus vraie et est-elle lasse
 des jours bourgeois? — Voyez ce que vous pouvez faire. À
-Puisqu'elle a les deux ou trois pages que j'ai envoyées:
+Puisqu'elle a lu les deux ou trois pages que j'ai envoyées:
 à l'Idée Nouvelle, vous pouvez lui aflirmer que cen'est
-pas de la littérature, maïs bien de la vie; que si elle;
+pas là de la littérature, maïs bien de la vie; que si elle;
 trouve cette vie désirable, je suis tout prêt, sans l'avoir
-vue, à l'appeler pour la vivre avec moi... +.”
+vue, à l'appeler pour la vivre avec moi...
+
+CHAPITRE +.”
 
 Chefs de rayons
 
@@ -3822,6 +4010,7 @@ travailler. Ils continuèrent à causer devant la table.
 Yves avait parlé en philosophe à un philosophe. Insistant sur le fait que l'U. P. ouvrait ses portes aux catholiques, aux prêtres mêmes, s'ils consentaient à y venir
 parler, à y venir vivre parmi les travailleurs, il avait
 essayé de donner à son exposition la forme la plus
+objective possible.
 
 Avec une volubilité méridionale, trop contenue sans
 doute pendant le discours qu'Yves lui avait tenu en
@@ -3830,8 +4019,9 @@ sans répondre directement, à parler de ses lectures, de
 ses études, de ses propres idées. Yves aurait donné
 beaucoup pour sentir un ami en Pillard. Mais Pillard
 parlait vite, il avait des gestes très vifs, des regards
+trop changeants. ._ —
 
-._ — Mon cher, comme vous voyez, je m'intéresse à
+Mon cher, comme vous voyez, je m'intéresse à
 toutes les questions, et je lis tout ce qui peut me tomber
 ê sous la main... Tenez, voilà le Jésus du père Didon
 - à côté du bouquin de Jean Grave: La Société Mourante
@@ -3839,8 +4029,8 @@ et l'Anarchie. — Et vous pouvez les ouvrir; vous les
 trouverez, l'un ou l'autre, annotés de ma main. Je bouquine et j'écoute ce que chacun me dit, en vrai philo1 sophe; mon cher, c'est mon métier, c'est mon devoir!
 « Mais je laisse les gens bien tranquilles! je ne me mêle
 de personne! jamais je ne me suis mêlé de personne.
-Que chacun ait les opinions qu'il veut, le regarde,
-J'ai aussi les miennes et me regarde. Il n'est pas
+Que chacun ait les opinions qu'il veut, ça le regarde,
+J'ai aussi les miennes et ça me regarde. Il n'est pas
 prudent d'ailleurs de les dire au dehors; surtout dans
 une petite ville comme celle-ci. Pas d'histoire! Je n'en
 eux pas! Je ne dérange personne, qu'on me laisse
@@ -3848,6 +4038,7 @@ tranquille! Vous n'avez pas idée, mon cher, de ce qu'on
 
 est espionné ici. Les murs ont des oreilles, et la ville esi
 pleine de cancans. Je ne sors jamais que dans mon
+jardin, et je ne parle à personne. Si je sors ou si je dis.
 quelque chose, je suis sûr de m'entendre retourner tout. à
 ; cela d'une façon ou d'une autre le lendemain. Au collège
 même... Avez-vous remarqué comme je suis circonspect
@@ -3873,6 +4064,7 @@ il est certain que si une action est tentante, c'est celle …
 que vous dites là... et je crois qu'on peut faire beaucoup
 de bien. Je ne suis pas socialiste ni réactionnaire, et
 d'ailleurs que chacun garde ses idées, je ne dérange
+personne
 Il recommençait sa ritournelle. IL parlait si vite
 qu'Yves ne pouvait l'interrompre. Il finit par désespérer et le laisser débiter son répertoire. Il lui posa
 cependant nettement la question:
@@ -3909,6 +4101,7 @@ partisans. Il entra donc à ce propos en relations plus
 étroites avec ses collègues, chez la plupart desquels il
 ne s'était point présenté encore, son état de célibataire
 ne l'obligeant point à des visites. « Cette tournée apostolique comme il l'appela, lui fut d'un enseignement
+cruel.
 Il y apprit que non seulement la plupart d'entre eux
 avaient sur les grandes questions qui lui étaient tout
 l'intérêt de la vie, des informations trop vagues, des
@@ -3939,6 +4132,8 @@ de ses enfants qui étaient mariés, et qu'il allait voir
 chaque jeudi et chaque dimanche, dans la grande ville,
 à trois heures de chemin de fer.
 
+Les professeurs de gymnastique, de septième, et un
+
 des professeurs de mathématiques (Arverne étant
 l'autre), s'offrirent à lui en bons paillards, qui se sou-:
 ciaient surtout de grands « gueuletons » et qu'un amour
@@ -3955,6 +4150,7 @@ disait-on, des dettes criardes, qui assuraient à son
 
 Villetaupier se lèverait pour l'empêcher de partir.
 Le professeur de dessin, « le père Fusaiïn était un
+doux petit vieillard à barbe blanche, aux grands yeux
 bleus très naïfs, et que tout étonnait comme un enfant. » Son salaire de seize cents francs annuels depuis dixhuit ans qu'il enseignait au collège, venait d'être
 menacé d'une diminution de deux cents francs annuels
 par les nouveaux traités en projet. Il en tremblait
@@ -3971,6 +4167,7 @@ la vie du ménage sans enfant.
 Le professeur de physique, chimie, histoire natula peau blanche comme une femme, à la démarche « molle et à la voix flûtée, vivait seul avec sa vieille
 
 3 mère, dans une grande maison à une extrémité de la
+ville.
 
 Innombrables et invraisemblables étaient les histoires
 ; que l'on contait sur Chamaïn, qui passait pour fou. Le « dos courbé légèrement, bien qu'il eût à peine quarante
@@ -4014,8 +4211,9 @@ Pour jamais, sans raison connue. La maison de Cha-
 —. main était un château fort, et les collègues disaient
 —. quonn'y pouvait jamais pénétrer. Le fait est que deux
 on trois fois dans la suite Yves sonna en vain à la
+porte.
 En quelques jours Yves avait achevé sa « tournée
-3 apostolique » et il en avait le cœur navré. Il avait
+3 apostolique » et il en avait eu le cœur navré. Il avait
 — presque « forcer » des portes; celle de Chamain;
 celle du vieux professeur de seconde; et celle de
 … l'émule inconscient de Faust. Tous ces gens vivaient
@@ -4028,6 +4226,7 @@ qu'associaient le goût et la durée de quelque agape.
 Quelques-uns se détestaient ouvertement: Pillard et
 Têtu, par exemple; puis Têtu encore, décidément trop
 franc sans doute, et le second professeur de mathéma- 5%
+tiques.
 Parfois, sous l'influence occulte de leurs femmes,
 leurs dissensions croissaient. Les uns se jalousaient
 pour une palme académique, une admissibilité à l'agré-: à
@@ -4072,11 +4271,12 @@ cyniquement pour en rire, ou bien ils les voilaient
 . raît étrangère que les lettres ou sciences qu'ils ensei-
 . gnaient r'étaient sans doute que des moyens d'émanci4 pation de l'esprit et de la volonté humaine. Lettres ou
 - sciences avaient été pour les plus intelligents des fins,
-. dont ils chérissaient surtout qu'elles avaient être en
+. dont ils chérissaient surtout qu'elles avaient pu être en
 même temps des moyens de gagner de l'argent pour
 subsister. Quant aux médiocres, ils vendaient lettres et
 
 sciences, comme d'autres font n'importe quel autre
+commerce.
 
 L'état des choses au collège et parmi les professeurs
 témoignait trop clairement en faveur de ces observations. Dans quel milieu ouvrier, dans quel autre milieu:
@@ -4095,14 +4295,14 @@ aux professeurs à être aujourd'hui ce que furent les
 
 prêtres, les héros, les poètes!
 Qu'après cela Yves constatât que si peu de ses collègues eussent cure de l'éducation hors de l'école, de
-l'éducation de ceux qui n'avaient pas les moyens de
+l'éducation de ceux qui n'avaient pas eu les moyens de
 s'instruire, de l'éducation ouvrière et populaire, quoi
 d'étonnant pour lui?
 
 Parlant à eux, à des professeurs de l'enseignement
 
 secondaire, de l'œuvre des U. P., souvent il avait conscience d'avoir parlé de sons à des sourds, de couleurs
-à des aveugles. Ceux qui avaient entendu ou quelque
+à des aveugles. Ceux qui avaient entendu ou vu quelque
 chose dans ses beaux discours lui avaient répondu que
 des « cours d'adultes » existaient déjà dans la ville;
 que les instituteurs étaient payés pour les faire, et que
@@ -4118,8 +4318,8 @@ ne prendrait pas à Villetaupier... — Ces arguments
 cynisme, qui dissimulait à peine un aveu d'égoïste paresse, ou de misanthropie féroce. Seul donc Têtu lui
 restait, peut-être Pillard. Mais il s'avouait que Têtu
 agirait plus par haine du cléricalisme que par véritable amour de la liberté. Rude déesse! qui demande
-aux intelligences tant de désintéressement et d'énergie, aux cœurs tant de raison et d'audace. Yves voulait la liberté; au moins son âme s'y offrait-elle pleinement. Mais saurait-il l'aimer encore, la comprendraitil, dans le contact avec les hommes, seulement où
-… elle est? Peut-être le rêve d'elle flattait-il seul son ima-
+aux intelligences tant de désintéressement et d'énergie, aux cœurs tant de raison et d'audace. Yves voulait la liberté; au moins son âme s'y offrait-elle pleinement. Mais saurait-il l'aimer encore, la comprendraitil, dans le contact avec les hommes, là seulement où
+… elle est? Peut-être le rêve d'elle flattait-il seul son imagination?
 Me Éducation! En vérité les professeurs y prétendent-ils
 plus que les autres? De quel droit exigerait-on qu'ils la
 donnent? Un homme s'éduquet-il parce qu'il vit parmi les
@@ -4137,6 +4337,7 @@ elles vivent, et, étant des âmes, elles se mêlent à l'âme;
 monte vers la lumière. L'homme en qui rayonne cette
 lumière la répand au dehors; elle éclaire ses sentiments
 et ses actions. » Ainsi raisonne On, belle âme. On se À
+trompe.
 Dans la plupart dés esprits les idées des livres ne
 vivent point; elles s'y impriment parfois comme sur?
 les pages du livre; elles s'y amalgament étrangement
@@ -4147,7 +4348,7 @@ qu'il porte en sa mémoire et qu'il enseigne à ses élèves,
 qu'un bottier, par exemple, ne connaît la structure interne, la qualité des tissus des pieds que chausseront
 ses bottes, ou la direction des chemins que prendront
 ces pieds chaussés en sortant de chez lui. Neuf sur dix
-des professeurs sont professeurs par hasard. Iis auraient aussi bien être n'importe quoi autre, et ils
+des professeurs sont professeurs par hasard. Iis auraient aussi bien pu être n'importe quoi autre, et ils
 ont vécu parmi les idées comme ils auraient vécu parmi
 n'importe quoi autre: ils ont traité les idées comme ils
 auraient traité n'importe quoi autre. Comment les idées
@@ -4166,9 +4367,9 @@ qui a éduqué ces éducateurs? Si aucune des grandes
 idées dont leurs beaux livres d'études sont remplis ne
 les a frappés, ne les a éveillés, les nécessités de la vie
 ont ouvert les yeux des plus obstinés dormeurs. Internes ou externes dans les lycées ou collèges, ils ont
-des camarades, et dans leurs familles, leurs papas
+eu des camarades, et dans leurs familles, leurs papas
 et mamans les ont contraints à songer à gagner leur à
-croûte. Mais est-il rien qu'ils n'aient en commun
+croûte. Mais est-il rien là qu'ils n'aient eu en commun
 avec tous les gens de leur classe sociale? Ni chez eux,
 ai au dehors, ils n'ont été choisis, élus, pour la noble
 tâche. Du moiïns s'y sont-ils sentis appelés? Est-ce par
@@ -4197,9 +4398,10 @@ ment, mais plutôt d'en vivre: c'est-à-dire d'en faire:
 commerce; d'être assez habile pour se les approprier À
 un instant, pour les entasser dans les entrepôts de la!
 mémoire, et pour les débiter à l'estampille en honneur à
+ou à la mode.
 
 Hors des livres, c'est la vie. Qu'elle soit médiocrement À
-éducatrice hors des maisons d'éducation, cela de soi.
+éducatrice hors des maisons d'éducation, cela va de soi.
 Mais au moins dans ces retraites de la pensée, de la À
 critique, de la science? Là, du haut en bas, en tant
 qu'élève, déjà, externe ou interne, en tant que répétiteur
@@ -4223,6 +4425,7 @@ d'exemples supérieurs à ceux de la plus vulgaire honnêteté, réalisée en l'
 scrupuleuse de la lettre. En effet, proviseurs, censeurs,
 principaux, professeurs, répétiteurs font leur devoir,
 strictement, et ceux pour qui un rappel à l'ordre est nécessaire sont évidemment la très grande exception. La
+machine administrative fonctionne quotidiennement
 sans heurt, et tout y est bien, dans le meilleur des
 mondes. Mais le proviseur, le principal ne sont point
 ces patriarches doux et fermes qu'espérerait un naïf, à
@@ -4233,6 +4436,7 @@ veillent à ce que parmi les professeurs, répétiteurs ou
 écoliers ne s'élève aucune « mauvaise tête ». Proviseurs
 et principaux sont des officiers du Gouvernement, chargés par lui de la garde du complexe instrument de
 domination qui leur est confié, et qui est l'École qu'ils
+dirigent.
 Qui jamais vit un proviseur, un principal, — barrica-
 è dés avec leur famille dans une aïle du grand bâtiment,
 — convier à quelque repas amical ses répétiteurs? Qui
@@ -4243,6 +4447,7 @@ offrir à ces exilés du monde vivant, à ces prisonniers À
 une allée, une charmille, un carré, à leurs répétiteurs,
 
 pour que ces dépossédés y aient un endroit où se pro=
+mener ?
 
 Loin de là! Tous se fuient les uns les autres, et mont
 d'autres rapports que les rapports inévitables du service.
@@ -4256,7 +4461,7 @@ répétiteurs; et il est aisé de vérifier que, dans les lycées
 ou collèges où l'on a enfin établi cette « chambre com-
 
 à mune tant demandée, celle-ci n'est due qu'à une dure
-victoire des professeurs ou répétiteurs qui ont la
+victoire des professeurs ou répétiteurs qui ont eu la
 constance de lutter jusqu'au bout contre la mauvaise
 volonté de l'Administration Supérieure.
 
@@ -4316,10 +4521,13 @@ même félonie, quels que soient d'ailleurs les progrès des
 méthodes d'enseignement, des lumières, de la science,
 et de ce qu'on est convenu d'appeler la civilisation.
 
+CHAPITRE
+
 Un matin de mars Yves eut à signer une circulaire au
 collège. Messieurs les Professeurs étaient invités à se
 rendre individuellement pour dix heures du matin le
 lendemain jeudi à la Sous-Préfecture, où ils souhaiteraient en corps la bienvenue à Monsieur le Sous-Préfet
+arrivé depuis peu.
 Le lendemain à dix heures, en redingote, chapeau de
 soie et pantalon clair, Yves entrait dans le vestibule de
 la Sous-Préfecture bourré de redingotes, de chapeaux
@@ -4349,12 +4557,13 @@ différents groupes officiels, et les notabilités de Villetaupier. Il lui indiq
 chemins de fer, des contributions indirectes, de l'enregistrement, des ponts et chaussées, où luisait, comme un
 astre, le conducteur Choute, « marquis de la Gironde
 
-: leur commensal. Il y avait encore un lieutenant de
+: leur commensal. Il y avait là encore un lieutenant de
 gendarmerie, un officier de police, des instituteurs, des
 notaires, etc. Tout à coup les deux amis furent interrompus dans leurs rires et leurs raïlleries par une grosse
 voix qui, derrière eux, clamaït:
 
 «.… le Collège marchera ensuite, puis après le
+Clergé! »
 
 Dans la salle d'antichambre où, par les hautes vitres
 ouvertes, le jeune soleil de mars entrait, il faisait une
@@ -4405,6 +4614,7 @@ grands gestes braques. Yves entendit seulement que
 « les Professeurs du collège par la bouche de M. le
 Principal, « protestaient — euh! vous m'entendez bien!
 — de leur fidélité et de leur dévouement aux institutions
+républicaines
 
 Après quoi le sous-préfet souriant enfin dans son
 argenture, serra chaleureusement la main du principal,
@@ -4427,11 +4637,12 @@ les notions de vérité, et d'élever des citoyens libres et
 conscients, dignes de cette grande France, dont nous
 sommes les fils, et de cette grande République dont
 nous sommes les fiers soldats, et les serviteurs
+ardents. »
 
 M. le Sous-Préfet sourit alors avec condescendance et:
 commençant par la gauche, il vint sur le front en demicercle, serrer les mains des professeurs. Yves s'étonna
 que sa main se tendit, reçût la poignée de main officielle, sans crispation. Il éprouva de l'humeur contre
-soi, d'avoir ainsi faire ce geste d'amitié et de confiance, alors que dans son cœur, il n'avait qu'indifiérence ou dégoût d'une telle mascarade... Car, que
+soi, d'avoir ainsi pu faire ce geste d'amitié et de confiance, alors que dans son cœur, il n'avait qu'indifiérence ou dégoût d'une telle mascarade... Car, que
 signifiait tout cela!
 
 Le groupe des professeurs s'était reformé. La grasse
@@ -4458,11 +4669,11 @@ Il n'avait pas le courage de quitter la chambrette
 qu'il avait louée chez la mère Guiraud, où ilne pouvait
 cependant recevoir des gens mal mis, et où il était,
 malgré qu'il en eût, prisonnier des habitudes et des
-préjugés de sa vieille brave bonne femme de proprié-
+préjugés de sa vieille brave bonne femme de propriétaire.
 
 Du moins il pouvait quitter l'hôtel où il avait pris
 
-pension jusque-là. Il avait le faire dès le premier
+pension jusque-là. Il avait dû le faire dès le premier
 mois, puis il s'était laissé aller, non parce que la table
 
 était bien servie et qu'il tenait à satisfaire les « plaisirs
@@ -4513,12 +4724,13 @@ pavoisait. Ses cartes de visite répandaïient au loin qu'il
 vétérans de 1870, qui devaient offrir au Tsar une épée
 d'honneur, il pensait flatter l'orgueil des pensionnaires
 de l'hôtel en leur lisant, en manuscrit, des odes d'une
-de ses tantes Çau grand ami Nicolas que publiait
+de ses tantes Çau grand ami Nicolas II que publiait
 en première page, ornementées d'un liseron, la Gazette
 Libre, et que sa tante faisait signer « Jehanne la Française ». Yves en avait des nausées; penser que de telles
 feuilles, de tels journaux tiraient à huit cents exemplaires! étaient lus par au moins huit cents honnêtes
 gens! commentés par eux, et vraiment exprimaient
 l'âme de leur âme! et cela plus d'un siècle après la
+Révolution française.
 M. de la Gironde n'entrait jamais qu'en ouvrant
 brusquement le battant de la grande porte de la salle
 à manger, un quart d'heure après la cloche du repas,
@@ -4530,6 +4742,8 @@ mode. Sa main gauche gantée jouait avec un élégant
 stick, et il portait sa main droite, gantée également, à
 la hauteur de ses yeux, en s'inclinant légèrement:
 
+— Messieurs !
+
 Il affectait toujours l'air d'un homme qui, avec tant
 de préoccupations, et d'une telle importance, cependant
 reste maître de lui, et sourit avec courtoisie. Il entrait
@@ -4538,7 +4752,8 @@ alors, suspendait son chapeau à la plus voisine patère,
 posait sa canne près du piano non loin; d'un coup
 d'épaule gracieux dépouillait son pardessus, et enfin,
 marchait avec élasticité jusqu'à sa chaise en se dégantant, le visage épanoui maintenant et souriant à cha-
-— Le menu pour le capitaine! clamait-il au garçon
+en particulier. —
+Le menu pour le capitaine! clamait-il au garçon
 d'un ton d'aimable commandement.
 Il essuyait son assiette et son verre avec sa serviette,
 js" plongeait un coin du linge dans son gilet, et, les poi-
@@ -4573,6 +4788,8 @@ bagages, des parapluies, quand il allait en voyage, il
 exigeait d'eux qu'ils lui parlassent le chapeau à la
 
 main (alors qu'il gardait le sien sur la tête), à une
+
+distance respectueuse.
 
 En quittant l'hôtel, au regret d'Arverne et de de Passagne, qui déploraient la « lubie » de leur ami, Madec
 
@@ -4613,7 +4830,8 @@ devait passer pour servir, entre sa chaise et le mur, —
 car la salle à manger était fort humble et étroite, — ne
 “Ja manquait pas. Un bon garçon, assurément, ce Gus-
 ….tave, et pas mal, de physionomie-et de tournure: brun,
-. Vair d'un homme de trente-cinq ans, quoiqu'il n'en eût » que vingt-cinq. Il plaisantait la fille, entre ses heures
+visage plein, fortes moustaches noires, menton rasé, .
+Vair d'un homme de trente-cinq ans, quoiqu'il n'en eût » que vingt-cinq. Il plaisantait la fille, entre ses heures
 - d'absurdes besognes à l'étude, qui emplissaient monohi.
 
 tonément ses jours. Il lui faisait de doux yeux, lui
@@ -4648,8 +4866,9 @@ Si bien que sur la petite place tranquille, derrière
 lui, par la fenêtre ouverte, on voyait les chiens endormis lever brusquement la tête en grognant. Cependant
 Bernard frappait son verre en cadence avec sa pipe ou
 son couteau, ou tapait la table d'un grand coup de
+poing : —
 
-— Quelle rosse, elle ne peut pas me servir à l'heure!
+Quelle rosse, elle ne peut pas me servir à l'heure!
 
 Le plus terrible était peut-être le jeune commis quincaillier, assis auprès de Yves, éternellement riant, pouffant dans son assiette, pour la moindre mouche posée
 sur quelque nez, et sans cesse en quête d'allusions
@@ -4662,7 +4881,9 @@ savait qu'un amant de la pauvre Nicole s'appelait
 
 gamin lançait tout à coup au milieu du silence, d'un air
 
-— Tiens, dis donc, Gustave, à ce qui paraît que Michel est parti!
+grave : —
+
+Tiens, dis donc, Gustave, à ce qui paraît que Michel est parti!
 
 Une œillade aiguë suivait, sur le visage de Nicole,
 soudain défiante, pour y rencontrer son regard à elle,
@@ -4674,25 +4895,28 @@ Tirez-lui donc les oreilles, monsieur Madec!
 — Ben quoi! disait-il en se tordant.. On peut-y pas
 parler des amis? J'ai donc pas le droit de connaître un
 Michel? Y a plus d'un âne à la foire qui s'appelle
+De Michel !
 
 Et tout le monde de rire. Parfois la bonne Nicole
 ES rougissait, pâlissait, et finissait par sortir avec de
 grosses larmes sur les joues:
 
 — V'là qu'elle pisse de l'œil encore! disait quelqu'un.
-Des ouvriers maçons, plâtriers, mangeaient aussi,
+Des ouvriers maçons, plâtriers, mangeaient là aussi,
 à qui prenaient part à ces agapes spirituelles. Il y vint
 
 aussi des acteurs d'une troupe foraine. Un matin, quand
-4 la salle était encore vide, Nicole, qui avait un billet
+4 la salle était encore vide, Nicole, qui avait eu un billet
 
 .… de parterre pour le « théâtre la veille, lui conta ses
 
-— C'est-y joli, les Deux Gosses, monsieur Madec!
+impressions : —
+
+C'est-y joli, les Deux Gosses, monsieur Madec!
 
 - Cesty beau! Faut-y avoir un'tête, pour faire des
 
-choses comme!
+choses comme! ça
 
 Nicole, la serviette sur l'épaule, les mains jointes sur
 le ventre, avait de gros yeux humides.
@@ -4704,6 +4928,7 @@ de monde, voyez-vous; alors on était trop pressé, on;
 ‘Ft Mais le quincaillier entrait:;
 4 — Qué quias encore, Nicole 2... Cest-y encore
 — Quel sale gosse! J'vous d'mande un peu si c'est
+ça un homme
 Yves compatissait de tout son cœur. Certes ils
 n'étaient pas méchants. Mais par manque de réflexion,
 à force d'insouciance, du besoin de frivolité qui les
@@ -4776,6 +5001,9 @@ doute; celles de la solitude farouche, où les maîtres l'en-
 hommes chantaient pour lui leurs plus beaux poèmes,
 où son âme s'emplissait de reflets des flambeaux de
 gloire dont la lumière n'éclairait point une humanité de
+cendre...
+
+CHAPITRE XVII
 
 Yves demeura à Villetaupier pendant les vacances de
 Pâques. La Bretagne était trop loin pour songer à y aller
@@ -4816,8 +5044,10 @@ dans sa misère de loque, l'étable du collège universitaire et municipal.
 Plein air ici, plein ciel. Grande cour où braillaïent et
 se bousculaient, riaient et sautaient cent vingt gamins
 de tous âges; jeunes rustres aux airs endimanchés, et
+bourgeois en herbe aux allures aristocrates. Parmi eux,
 criant et gesticulant, les soutanes relevées aux hanches,
 des prêtres aux faces pleines et rouges, aux encolures
+viriles.
 Un coup de cloche, et en quelques secondes tout se
 taisait, tout se rangeait. Trois longues files se formaient
 de grands, moyens, petits; les prêtres s'étaient groupés,
@@ -4829,6 +5059,7 @@ instants et des sons d'orgue émouvaient le silence des
 vieux tilleuls où pépiaient des oiseaux. Puis des can- “4
 ._ tiques, et les voix des enfants vibraient harmonieuses
 par les vasistas étincelants des vitraux glorieux de la
+chapelle.
 Yves était surpris du charme mélancolique, doux,;
 presque pieux qui s''épanouissait en lui. Ces hymnes
 religieux qui, de ces jeunes poitrines, s'en allaient mou-
@@ -4878,6 +5109,7 @@ intime, auraient donc les hommes de quarante ans qui
 furent élevés aux collèges, aux lycées?
 
 On ne joue pas au collège! combien de fois, dans ses
+longues excursions solitaires à travers champs, autour
 des grandes villes, Yves n'avait-il pas rencontré « les
 élèves des Jésuites avec leurs répétiteurs ou professeurs-abbés, armés d'instruments de jeux de toutes
 espèces, pour le plein air. Combien de fois ne s'était-il
@@ -4885,12 +5117,15 @@ pas arrêté à les voir courir tous, maîtres et élèves, en
 tel grand pré à eux réservé. Ils revenaient le teint
 animé, bruyamment causeurs, chargés de feuillages et
 defleurs. Les élèves des Jésuites avaient foot-balls,
+canots,
 
 n'était point de « pré réservé » aux collégiens, aux
 lycéens de province, ou bien rarement; on n'avait point
 de foot-ball, point de canot, point de croquet, — ou si
 rarement! On se promenait… le long des routes, et le
 répétiteur ne pouvait pas jouer.
+
+Quels souvenirs? Sombres, maussades : discipline
 
 plus lâche et brutale que sévère; retenues, (pensums),
 chahuts, les pions, les professeurs. Associations d'anciens élèves? que manifestent-elles? que quelques-uns,
@@ -4906,7 +5141,7 @@ Il leur paraît que les Écoles congréganistes ne sauraient
 
 être pires, qu'elles sont peut-être supérieures au point
 de vue de l'éducation morale. Ici du moins on sait où
-Von: la mystique sacrée n'est point dangereuse à
+Von: va la mystique sacrée n'est point dangereuse à
 notre époque, et il y a des chances pour qu'elle enveloppe des semences morales qui prendront racine et
 préserveront les caractères de l'ignominie ambiante.
 
@@ -4942,7 +5177,7 @@ les répétiteurs doivent leur céder la place, et les « répétiteurs en profi
 demi-heure, une heure de plus, ou, quand M. l'aumônier n'est pas capable d'autorité évangélique et divine,
 les répétiteurs doivent demeurer, et suppléer à ses
 défaillances par l'appui des sanctions policières et …
-temporelles. L'Église ici encore a recours au bras sé-
+temporelles. L'Église ici encore a recours au bras séculier.
 
 Mais depuis quelque cinq ou six ans des professeurs …
 de grammaire, de lettres, d'histoire se sont vus à leur
@@ -4997,7 +5232,7 @@ traîtresse, puisque, pouvant prévenir contre le mensonge et l'erreur, l'enseig
 Pourquoi ne fait-on point tout au moins en classe de
 philosophie, l'histoire humaine du christianisme, lhistoire humaine des textes évangéliques, l'histoire
 humaine des églises, des conciles?... Il ne peut être
-question de violation de la conscience religieuse, de
+question là de violation de la conscience religieuse, de
 prendre parti pour ou contre telle ou telle forme de
 religion positive; il ne s'agit que d'exposer, en toute
 impartialité scientifique, l'histoire de ces formes, etees
@@ -5009,6 +5244,7 @@ la science qui importe le plus à la vie des individus et
 des sociétés, sous prétexte d'on ne sait quelle imbécile
 neutralité, puisqu'on ne leur enseigne point les vérités
 que lon sait, on les sacrifie d'avance à toutes les
+folies.
 
 En fait donc l'enseignement secondaire, loin d'être
 
@@ -5030,7 +5266,7 @@ quinze ans ne l'est pas? Cependant ç'eût été un crime
 horrible d'agir au nom d'une telle morale. IL restait
 linique vérité qui ne l'est point, qui est force, qui se
 croit péremptoire, la vérité policière, la vérité de l'au-
-… torité, de l'arbitraire. « Voilà bien l'âme de notre édu-
+… torité, de l'arbitraire. « Voilà bien l'âme de notre éducation universitaire » concluait Yves.
 Ah! l'Université laïque, démocratique! La maison
 d'éducation d'un peuple libre! Quelle utopie! Bien plus
 13 facile, électoral, routinier, commode et traditionnel,
@@ -5039,6 +5275,7 @@ d'éducation d'un peuple libre! Quelle utopie! Bien plus
 d'entreprendre la tâche silencieuse et humble, qui veut
 tant de constance et d'énergie, celle de fonder un enseignement vraiment libre, d'établir un système d'éduca-
 . tion en harmonie avec les exigences de la conscience
+moderne!
 
 Yves se plaisait à évoquer la beauté, la joie d'une
 œuvre d'émancipation vraie des intelligences et des
@@ -5081,23 +5318,34 @@ hommes. En dix ans, rêvait Yves, en vingt ans au plus,
 paraîtrait ce qu'elle est au fond, une ridicule mesure.
 d'impuissance et de tyrannie...
 
+CHAPITRE XVII
+
 Bientôt les murs s'illuminèrent d'affiches aux couleurs
 Yves en fut halluciné. Malgré lui il lisait; jusqu'aux
 ruines d'enclos dans la campagne, tout luisait de ces
 teintes. Des mots énormes le poursuivaient à travers
 champs, et des titans bariolés, hagards, le hantaiïent
 dans ses promenades, débusquaient aux. angles des
+routes. —
 
-— Pas d'abstention! Tous aux urnes! Vive le Canton! Vive la République! Vive la France! Mes chers
+Pas d'abstention! Tous aux urnes! Vive le Canton! Vive la République! Vive la France! Mes chers
 Concitoyens!.. Il y a quatre ans par 6810 voix... Mes
 intérêts sont les vôtres, — je serai au milieu de
 
-— Que monsieur Tel veuille bien nous dire cequis'est
+vous!
+
+Des insinuations malveillantes : —
+
+Que monsieur Tel veuille bien nous dire cequis'est
 passé dans la soirée du.
 
-— Il ment! chers concitoyens, c'est une infamie!
+Des insultes : —
 
-— Mes amis, vous ne le croirez pas; Vous voterez
+Il ment! chers concitoyens, c'est une infamie!
+
+Des supplications : —
+
+Mes amis, vous ne le croirez pas; Vous voterez
 pour moi! vous voterez pour le candidat de la loyauté et
 de la République! Vous ne vous laisserez pas duper!.…
 
@@ -5108,16 +5356,19 @@ de la République! Vous ne vous laisserez pas duper!.…
 vous fais pas l'injure de penser.
 Citoyens, mes actes sont des paroles, et mes
 paroles sont des actes!
-._ — Je veux du pain pour tous, du loisir pour tous, du
+Au paradis terrestre : ._ —
+Je veux du pain pour tous, du loisir pour tous, du
 bien-être, de la liberté pour tous! Je veux garder sauve
 l'arche sacrée; je veux le salut de la France et des
 Français. Je veux la gloire de mon pays: Vive
+l'armée!
 Et des invectives virulentes aux gens du pouvoir:
 — Vous les chasserez comme les chiens hideux, ces
 vendeurs du Temple! Vous les flagellerez de votre
 haine; vous les écraserez de votre mépris; à bas
 ; Dreyfus, à bas les Traîtres! A bas les Sans-Patrie! Vive
 … liberté de conscience!
+- Des dénonciations exaspérées :
 54 …—. — Le masque est arraché! Voici l'homme qui a voté
 pour que vos enfants soient la proie de tous les vices!
 C'est un franc-maçon! Il a arraché Dieu de l'École!
@@ -5129,6 +5380,7 @@ traître! Condamné par cinq ministres de la guerre, con-
 . damné par ses pairs! Si vous l'élisez, Citoyens, c'en est
 “fait! Il ouvre à l'Étranger le sol sacré de la Patrie! Si
 - vous l'élisez, Citoyens.
+Des justifications éloquentes :
 Monsieur Chose ne répond pas! Donc ce que j'ai
 
 dit était vrai. Il insulte, au lieu de discuter! Il me -
@@ -5147,7 +5399,10 @@ République. La France n'atteindra ce but que si les
 Électeurs envoient siéger au Parlement des hommes
 actifs et dévoués à la cause du peuple, des Républicains en conformité d'opinion avec monsieur M...
 c'est-à-dire des hommes sérieux et sensés, non des
-— Citoyens, à bas la calotte! — A bas toutes les
+utopistes !
+Des cris farouches : —
+Citoyens, à bas la calotte! — A bas toutes les
+calottes
 5 — Mes amis, Sabre et le Goupillon s'unissent et
 s'embrassent pour engendrer, pour enfanter …
 — Défi! Manœuvres de dernière heure... Scélé
@@ -5155,7 +5410,11 @@ Yves s'amusait à noter les nuances des opinions, et
 se perdait à les discerner dans l'étrange mixture qu'en
 faisaient les pots de colle!
 
-— Démocrate — Républicain démocrate — Républicain
+socialiste — Socialiste démocrate — Socialiste chrétien —
+
+Démocrate — Républicain démocrate — Républicain
+
+niste.
 
 Mais ce qui lafiligea, ce fut de voir de ses élèves,
 grands et moyeïs surtout, s'arrêter devant ces affiches,
@@ -5169,9 +5428,11 @@ vint droit à ce dernier, qui s'extasiait devant une affiche
 
 Que diable faites-vous là, mon pauvre Cimérou?
 Allez donc faire vos devoirs! Allez! laissez ces
+saletés! …._ —
 
-…._ — Mais, m'sieur! C'est pas des saletés; c'est les
-… Et Cimérou s'en allait, scandalisé…
+Mais, m'sieur! C'est pas des saletés; c'est les
+élections! …
+Et Cimérou s'en allait, scandalisé…
 
 —…. Yves était outré de penser que c'était là, dans ces
 “rues, devant ces affiches, bien plus qu'au collège, plus
@@ -5214,11 +5475,13 @@ ce que vous le connaissez, vous? à
 — Non! Mais c'est pour le principe! Il faut voter!
 pour le principe:
 
-— Ah oui! Je la connais! Elle est bonne, celle-là! Le
+à, ÉLECTIONS —
+
+Ah oui! Je la connais! Elle est bonne, celle-là! Le
 principe! Ce qu'on s'asseoit dessus! Je vous demande
 un peu ce que devient le meilleur, le plus haut principe
 entre les pattes d'un gredin! Vous ne connaissez pas ce:
-Miraire! il suffit qu'il s'intitule socialiste, et y est!
+Miraire! il suffit qu'il s'intitule socialiste, et ça y est!
 vous allez en faire un des cinq cents tyrans dont nous
 a pas de danger, allez! s'écria Périer en riant;
 je vous dis qu'il ne passera pas!
@@ -5236,7 +5499,7 @@ ne vaudrait pas mieux que cinq cents pantins députés
 . quels que soient ses principes, — les principes d'un
 Homme vrai peuvent-ils être faux? — je voterai pour
 é lui! Le principe n'est rien; c'est l'homme qui est tout.
-Un mauvais homme est un homme qui, même s'il en
+Là Un mauvais homme est un homme qui, même s'il en
 —. professe d'excellents, n'a que de mauvais principes; et
 1 un homme probe, même s'il se trompe de formules, est
 un homme en qui vous pouvez mettre toute confiance.
@@ -5279,7 +5542,7 @@ le Peuple Souverain qui est aujourd'hui le Roi Fainéant,
 _et les Maires du Palais sont ses Ministres et Cie qui
 
 — Mais enfin, interrogea Périer anxieux, comment
-voudriez-vous donc que se passat? vaut tout de
+voudriez-vous donc que ça se passat? Ça vaut tout de
 même mieux qu'un Empereur ou un Roi?
 
 — Un empereur, un roi, — ou les libres fantaisies de
@@ -5317,7 +5580,7 @@ soi? Allons donc! Rien n'y peut rien! ni dieux, ni députés! L'individu reste �
 il ne peut pas ne pas agir tout de même, et il faut bien,
 : en définitive, que ce soit lui qui juge les dieux et les
 députés, qui escalade le ciel et envahisse les Chambres,
-qui détrône les uns et renverse les autres! Il a beau.
+qui détrône les uns et renverse les autres! Il a eu beau.
 faire pour n'avoir rien à faire, c'est encore lui, toujours
 lui, qui fait tout. Mais au lieu d'avoir un tranquille, raisonnable, et constant effort à accomplir quotidiennement
 pour cette paix en lui-même et avec ses voisins, il
@@ -5328,21 +5591,21 @@ autres, inquiets, fous, pour se garder sain et saufcontre
 il n'y réussit point, ilest harcelé, rossé, martyrisé; il en.
 a les reins rompus, la tête brisée, le cœur sanglant!
 — Il faut croire aussi, reprit Périer, que c'est dans la
-nature de l'homme, et qu'il n'y peut rien, puisque
+nature de l'homme, et qu'il n'y peut rien, puisque ça
 toujours été ainsi?
 — Qui sait? Il y a encore des peuplades sauvages qui à
 vivent mieux, qui sont plus vraiment humaines. Et j'ac- À
 corde d'ailleurs que, dans la bêtise native de l'homme,
-: dans l'ignorance des premiers âges, il ait s'épouvanter de sa misère, s'étonner de la douleur de la vie,
+: dans l'ignorance des premiers âges, il ait pu s'épouvanter de sa misère, s'étonner de la douleur de la vie,
 et de cette guerre incessante en lui et autour de lui,…
-qu'il ait croire alors à des puissances supérieures”
+qu'il ait pu croire alors à des puissances supérieures”
 qui lui auraient inspiré l'ardent désir de cette paix et
 de ce bonheur dont il ne voyait aucune image autour
 de soi. J'accorde qu'il ait d'abord cru raisonnablement,
 que ces puissances supérieures étaient seules capables de
 
 “4 réaliser pour lui le rêve étrange dont il était tourmenté.
-En un mot je consens que les premiers hommes, ignok: rants, aient foi en des dieux, et qu'ils leur aient fait
+En un mot je consens que les premiers hommes, ignok: rants, aient eu foi en des dieux, et qu'ils leur aient fait
 - des invocations et des sacrifices. Même aujourd'hui,
 je comprendrais que les individus reconnussent la supériorité morale de quelques-uns d'entre eux, leur dissent:
 ; « Vous êtes meilleurs que nous; vous êtes plus-forts
@@ -5363,7 +5626,8 @@ cyniques compromissions de consciences; c'est à ceuxDs qui ont toutes chances d
 NE nable droit d'être libres, d'agir en hommes! C'est fan_ tastique! C'en est sublime à force d'être idiot!.….
 Périer gravement regardait fuir un frisson de lumière
 4 blonde et verdâtre le long des frêles peupliers qui bordaient la ligne de chemin de fer, à droite, dans la plaine
-? — Ah bien sûr! dit-il enfin, si tout le monde s'enten74 dait!.…
+au-dessous d'eux. ? —
+Ah bien sûr! dit-il enfin, si tout le monde s'enten74 dait!.…
 — Tout le monde, reprit Yves! Mais qu'est-ce que
 
 tout le monde? à chaque instant on entend parler de.;
@@ -5381,15 +5645,19 @@ j'ai déjà commencé. Je me soucie du Tout le monde qui
 est lâche et sale, comme de ma première culotte. A ce
 métier-là je sais bien ce que je risque: au moins de me
 faire fourrer au bloc pour n'avoir pas assez fait mon
-« devoir de citoyen français ». Car il paraît que n'est à
+« devoir de citoyen français ». Car il paraît que ça n'est à
 pas faire son devoir de citoyen français, que de s'efforcer de toute l'âme d'être aussi « Homme » que lon
+peut!
+
+CHAPITRE
 
 Comment on ne se marie pas
 
-—Ehbien, monsieur Madec; j'ai la jeune per_ sonne... Naturellement je ne lui ai rien dit en votre nom.
+—Ehbien, monsieur Madec; j'ai vu la jeune per_ sonne... Naturellement je ne lui ai rien dit en votre nom.
 Je ne lui ai pas dit non plus que j'avais causé d'elle
-É avec vous. Maïs j'ai bavarder un peu de ce que nous
-— Ahlet alors?
+É avec vous. Maïs j'ai pu bavarder un peu de ce que nous
+avions discuté. —
+Ahlet alors?
 
 . Madec s'assit dans le petit salon où il était venu quel-:
 —_._ ques mois auparavant, à la même place, sur le canapé,
@@ -5434,22 +5702,24 @@ Chez elle on lui trouve des airs de « protestante ainsi
 vous voyez!
 — Mais, madame, ne vous ai-je pas dit que pour moi
 . je détestais toute Église, toute secte, tout cercle fermé?
-Vous avez donc la rassurer aussitôt sur ce
-— Je vous avoue que j'avais mal entendu cela. Moi
-aussi — j'ai cru tout bonnement que vous étiez francmaçon; seulement comme je sais que ne se dit
+Vous avez donc pu la rassurer aussitôt sur ce
+point-là? —
+Je vous avoue que j'avais mal entendu cela. Moi
+aussi — j'ai cru tout bonnement que vous étiez francmaçon; seulement comme je sais que ça ne se dit
 — Si j'étais franc-maçon, madame, je vous le dirais
 sans scrupule. Mais je ne le suis pas... et je vois bien
 
 qu'il vous sera difficile de nous faire comprendre l'un à
 À l'autre. Voyons, n'y aurait-il pas un moyen?.….
-. — Rien de plus simple! Cette demoiselle venir avec
+. — Rien de plus simple! Cette demoiselle va venir avec
 sa tante passer quelques jours chez des amis dans cette
 ville. Ces amis sont liés intimement avec madame
 - Guiraud, votre-propriétaire.. Parlez-en donc à madame
 Guiraud. Elle est très bonne, chez elle vous vous rencontreriez facilement... Mais je me demande comment
 5 vous ne la connaissez pas! Elle était au bal de la Sous__ Préfecture. Elle était au bal des Employés du chemin
 a de fer. Elle était au concert de la Jeunesse de
-— Dieu, madame! Elle est partout... où je ne saurais
+France. —
+Dieu, madame! Elle est partout... où je ne saurais
 être. madame Binelle, vous ignorez donc que je ne
 4 mets jamais les pieds dans aucune soirée officielle de ce
 genre, bal ou concert?.…
@@ -5461,9 +5731,11 @@ d'ours mal léché ne serait pas ma femme, voilà tout,
 même si j'étais amoureux fou d'elle!…
 à - — Allons, allons!-vous êtes un enfant! Si vous étiez
 amoureux, on vous ferait bien faire ce qu'on drait!
-À — Ouais? Crois pas! On a déjà essayé... et n'a
+À — Ouais? Crois pas! On a déjà essayé... et ça n'a
 pas mordu... Je n'engage pas votre protégée à
-— C'est vraiment dommage, monsieur Madec! Un
+essayer.
+Une pause. —
+C'est vraiment dommage, monsieur Madec! Un
 bon garçon comme vous, et si sérieux, avoir des idées...
 
 comme ça! Eh bien, que voulez-vous? Je ne vois pas
@@ -5506,7 +5778,7 @@ ceci: à quelques nouveaux articles traitant de la question du mariage à mon po
 vous m'en direz son jugement définitif. Si ces idées lui
 vont, assurez-la que je suis le plus grave du monde. Je
 _consens à faire certains petits sacrifices de mes goûts
-pour lui être présenté. Si non, il n'y a rien de fait.
+pour lui être présenté. Si non, il n'y a rien de fait. Ça
 Madec se leva pour sortir, et madame Binelle se:
 leva aussitôt, Mais d'un air câlin et apitoyé, elle prononça:
 — Ah! monsieur Madec! Comme vous êtes absolu,
@@ -5531,11 +5803,14 @@ Leurs volontés doivent se rencontrer unies, vers le
 même but! A
 
 Tous deux étaient maintenant sur le seuil de la porte Et
+de la rue.
+— Oui, certes! monsieur Madec, soupira madame
 Binelle, avec un air un peu ironique. Tout cela est très
 beau. Maïs, tenez! si seulement vous pouviez être une
 heure en tête à tête avec elle. Je suis convaincue que
 , vous feriez des concessions. Vous vous en feriez l'un
 à l'autre... La présence matérielle est aussi quelque
+chose.
 Madec eut un léger haut-le-cœur, en entendant ces:
 mots qu'accompagnait un petit rire sensuel. Il
 regarda la grosse madame Binelle appuyée au chambranle de la porte: ses yeux brillaient. Il la salua très
@@ -5585,16 +5860,18 @@ Celle-là aussi ne songera qu'à « tenir son rang » dans
 un duvet de pissenlit! À d'autres! — Madec haussa les
 épaules et descendit vers la ville.;
 
+CHAPITRE
+
 Madec allait, au coup de cloche, entrer en classe,
 quand il sentit à l'épaule une tape amicale. Il se
 retourna. C'était Pillard, martial et pressé comme toujours:;
 — Mon cher, j'ai deux mots à vous dire?
-Madec laissa ses élèves, et le suivit un instant dans
+Madec laissa là ses élèves, et le suivit un instant dans
 la cour, vers l'ombre du grand tilleul.
 — Il y a déjà quelque temps que je voulais vous le
 dire. mais je n'ai pas trouvé occasion. Voilà: ne
 comptez pas sur moi pour une U. P.!...
-— Ah! pourquoi? s'écria Yves, comme blessé.
+— Ah! pourquoi? ça s'écria Yves, comme blessé.
 — Mon cher, ‘je n'ai guère le temps de vous expliquer...;
 mais, écoutez. Je crois que vous êtes de bonne foi...
 Cependant prenez garde... Je causais dernièrement de. à
@@ -5682,8 +5959,9 @@ pas escamoter entre les pattes de la bande de charlatans. Et quant à l'argent, 
 qu'il faille recourir aux municipalités. Ce serait nous
 vendre! Quelles que soient les couleurs affichées par
 les municipalités, les U. P. doïvent demeurer indépendantes d'elles, et vivre des seules cotisations de leurs
+membres ! —
 
-— Eh bien, déclara Boulon, nous avons le temps! Où
+Eh bien, déclara Boulon, nous avons le temps! Où
 est-ce que vous trouverez de quoi louer une salle pour
 nous réunir, de quoi acheter des bouquins? Il nous fau-
 
@@ -5736,6 +6014,7 @@ c'qui m'fichent en réponse 2. Une révocation!
 On s'exclama de nouveau.
 — Qu'allez-vous faire maintenant? lui cria-t-on de à
 toutes parts.
+— Maintenant, j'suis libre. J'm'en vas filer à Paris ;
 voir un député. J'vas voir aussi l'Président d'not Ligue,:
 et j'vas leur demander non pas d'me faire réintégrer, à
 — j'n'en veux plus rien savoir d'leur boîte, — j'vivrai;
@@ -5775,7 +6054,7 @@ le rayon de la lampe, parlait avec éloquence.
 È — Ah! nom de Dieu! Vous parlez d'éducation popu-
 
 ; laire; vous parlez de s'réunir, de Ligue des Droits de
-l'Homme, d'Universités populaires et de tout c'qui s'ensuit? J'vas vous dire: tout c'est d'la foutaise! N'y a
+l'Homme, d'Universités populaires et de tout c'qui s'ensuit? J'vas vous dire: tout ça c'est d'la foutaise! N'y a
 
 … qu'un chose de vrai, voyez-vous; un' seule chose
 
@@ -5793,27 +6072,27 @@ d'saletés où il croupit; c'est les actes, les actions d'tous
 
 touche, marcheraïit autrement qu'ça marche, et on
 f'rait caler les gros bonnets plus vite que ça! Et je n'dis
-pas qui faille pour tant d'histoire qu'on en fait.
+pas qui faille pour ça tant d'histoire qu'on en fait.
 
 ; a qu'une seule chose à faire, c'est à être propre, à vouloir être propre, et à obliger ces messieurs à respecter
 vol propreté. — J'faisais mon service à hauteur, jamais demandais de permission, jamais j'demandais
 d'augmentation. J'demandais rien. Pourquoi qui sont LA
 
-venus m'embêter? S'figuraient comme qui z'avaient
+venus m'embêter? S'figuraient comme ça qui z'avaient
 à faire à une moule comme il en pullule. Y s'sont dit:
 v'là un zigue qui dira rien. Ils n'disent jamais rien. On
-l'halläder ailleurs, bronchera pas! — Dame! Ils ont
-déjà fait cent mille fois, et ç'a toujours pris! — Ouais,
+va l'halläder ailleurs, bronchera pas! — Dame! Ils ont
+déjà fait ça cent mille fois, et ç'a toujours pris! — Ouais,
 mais y a un' fois qu'ça prend pus! Eh bien supposez qui
 z'aient toujours à faire à des types qui s'laissent pas
 faire, à des types propres, en un mot, car y a d'types
-propres que ceux qui s'laissent pas faire. C'est qui
+propres que ceux qui s'laissent pas faire. C'est ça qui
 changeraïit les choses! Je l'ai dit à Périer, dont ils se
 paient la tête. Je lui ai dit: mon vieux, fiche-leur donc:
 ta démission au nez. Ton invention ils t'la chiperont,
 ! ils tl'ont déjà chipée. Si t'as seulement vingt sous
 d'augmentation par mois, c'est tout c'que t'en auras. Et
-c'est pas qu'nous voulons! C'est pas d'l'argent! C'est
+c'est pas ça qu'nous voulons! C'est pas d'l'argent! C'est
 qu'on nous traite en hommes et en citoyens! Mais pour EL.
 faut qu'on s'conduise soi-même en homme! Faut pas
 avoir peur d'crever de faim. Faut s'foute de tout, et savoir cracher son mépris à leur gueule. J'vous l'dis,
@@ -5831,7 +6110,7 @@ sous l'abat-jour de la lampe, restaient inquiets et comme
 
 humiliés. Têtu parla le premier: -
 
-— Vous savez, dit-il à Piriou, que Périer faire marcher la Ligue aussi pour son affaire?
+— Vous savez, dit-il à Piriou, que Périer va faire marcher la Ligue aussi pour son affaire?
 
 — Oui, fit Piriou, resté debout. J'espère que la Ligue
 marchera. Si elle ne marche pas pour lui, comme pour
@@ -5842,7 +6121,7 @@ Il regarda sa montre, et tendit la main autour de lui.
 … On se leva et on vint avec émotion prendre cette main
 Quand il fut sorti, la séance reprit avec agitation. On
 commenta ses paroles et son acte. La plupart furent
-contre lui. Boulon déclara qu'il avait tort: Piriou
+contre lui. Boulon déclara qu'il avait eu tort: Piriou
 . était un violent, un anarchiste. Ces gens-là cassent tout,
 il a rien à faire avec eux.
 - Il était déjà plus de dix heures. Arverne qui, contrai-
@@ -5857,16 +6136,16 @@ vos sacrées blagues. Mais j'avoue que je trouve votre
 -Piriou très fort. C'est un homme, il n'y a pas à dire, et
 
 voilà des histoires que vous devriez raconter à vos
-pèdes pour les éduquer, comme vous dites. les tou-;
+pèdes pour les éduquer, comme vous dites. Ça les tou-;
 cherait plus que les affaires de Brutus et Ci. Te
 
 Puis le sens de l'ironie prévalant tout à coup de not
 veau, il poursuivit: #8
 
 — Seulement chez Piriou, c'est qu'il se figure, lui à
-aussi, que peut servir à quelque chose, son affaire!
+aussi, que ça peut servir à quelque chose, son affaire!
 Ce que le monde s'en fout de vos idées! Si vous croyez;
-que peut empêcher de pareilles histoires de recom-"
+que ça peut empêcher de pareilles histoires de recom-"
 mencer demain! — Piriou est un, deux, cent, si vous
 voulez! Mais Piriou ne fera pas un million de Piriou, et.
 c'est ce qu'il faudrait pour changer quelque chose —les « hommes comme lui seront l'infime minorité, et des gens
@@ -5874,6 +6153,7 @@ comme moi, pires que moi, seront toujours l'immense,
 l'innombrable, l'invincible majorité. Que voulez-vous y « faire?
 
 Eh! mon cher, les hommes seront toujours les
+hommes !
 
 Il achevait toujours son sarcasme sur un ton d'amer-:
 tume telle qu'il était évident pour Yves qu'il en souffrait
@@ -5897,7 +6177,9 @@ se l'avouaient d'ailleurs franchement, du moins avaientils l'un pour l'autre la 
 - comme ces professeurs de la Sorbonne et de l'Institut,
 qui n'ont pas hésité, depuis l'Affaire, à se ranger du
 parti du Peuple, soient des ambitieux, ou des naïfs?
-— Je ne dis pas cela, protesta Arverne. Vous me parlez de gens que je respecte infiniment. Je ne crois pas
+— Je ne dis pas cela, protesta Arverne. Vous me parlez
+
+là de gens que je respecte infiniment. Je ne crois pas
 qu'aucun d'eux ait aucun profit personnel à tirer de
 leurs courageuses aventures, si ce n'est peut-être
 quelque popularité pour leur nom, et j'accorde que, à
@@ -5913,6 +6195,8 @@ moquer. C'est autre chose quand il s'agit de pauvres
 vous crois pas ambitieux, mais je vous trouve un peu
 
 naïfs. Vous savez que je dis toujours à vous tout ce que
+
+À je pense.
 
 Et, sautant tout de suite à d'autres idées, comme il
 lui arrivait fréquemment:
@@ -5936,10 +6220,11 @@ Arverne ricanait dans la nuit tranquille des ruelles
 sonores. Madec fut humilié aux larmes. Il eut honte et
 
 -. horreur de lui. Comme ici se fourvoyait la coutumière
-clairvoyance d'Arverne! Lui un martyr! c'était l'in
+clairvoyance d'Arverne! Lui un martyr! Or c'était l'in
 cessant reproche qu'il se faisait, d'être lâche, d'être en:
 tout comme le vulgaire, de dire et de ne point faire!
 Serait-il jamais capable d'un acte comme celui de:
+Piriou ?
 
 Il se confessa à Arverne. Il lui étala sa misère intérieure, sa faiblesse d'âme
 — Est-ce que moi, qui suis conscient de tous les mensonges au milieu desquels nous vivons, au collège, dans
@@ -6011,12 +6296,12 @@ Less de
 
 È Cependant on était aux plus beaux jours de juin, et
 Yves n'allait plus au collège qu'avec ennui. Il s'étonnait:
-ù de sentir une telle torpeur l'envahir au bout de la première demi-heure de classe. Aucune classe ne l'intéressait plus; ni les petits comme autrefois par leur turbulence perpétuelle, où il avait l'impatience de l'être
+ù de sentir une telle torpeur l'envahir au bout de la première demi-heure de classe. Aucune classe ne l'intéressait plus; ni les petits comme autrefois par leur turbulence perpétuelle, où il avait vu l'impatience de l'être
 jeune à accueillir toutes impressions et à y répondre;
 ni les moyens ou les grands, dont les langueurs ou les
 gamineries lui montraient l'adolescent déjà affec
 secrètement des puissants instincts qu'atrophie ou dénature l'atroce discipline.
-Il avait cesser de jouer avec les gamins, de santer avec les aînés, car il ne pouvait, dans cette prison, être leur camarade à une heure moins cinq, pour
+Il avait dû cesser de jouer avec les gamins, de santer avec les aînés, car il ne pouvait, dans cette prison, être leur camarade à une heure moins cinq, pour
 devenir leur ennemi à une heure sonnant. Il traversait
 donc leurs groupes sans plus répondre à leurs enfantines
 interpellations. Il entrait en classe en sabreur. A l'anglais il trouvait encore sa vie supportable: quelquesuns commençaient à bavarder pas trop maladroitement,
@@ -6041,6 +6326,7 @@ l'autre les stupides sentences: « Le jardin — der Garten:
 de mon oncle — meines Onkels ». Et cela aurait une
 heure, puis une autre heure... Les mêmes petites inepties revenaient éternellement, et éternellement les
 mêmes voix se buttaient aux mêmes fautes: « Vous
+oubliez l's ou le, de la deuxième personne.
 rejet, s'il vous plait! » C'était tellement la même
 chose qu'il entendait et répondait, et parlait presque
 sans conscience, la tête appesantie d'un invincible som-.
@@ -6087,9 +6373,11 @@ indiscutable. A ces énergies molles, relâchées, il fallait,
 songeait-il, ce perpétuel aiguillon d'une volonté résolue,
 inébranlable, cet exemple d'une constante fermeté, et
 qui jamais ne manque d'accomplir ce qui a une fois
+été décidé.
 Quant aux bons, il les laisserait agir absolument à
 leur guise, leur passant même toutes sortes de manquements. Ils pourraient aller et venir, causer en classe,
 “omettre un devoir, une leçon, sans qu'il en tint
+compte.
 Puis il songeait: rêve, que tout cela! En fait, il y
 rarement un seul élève bon, un seul nul, tout est médiocre.. Agir comme j'imagine, sans intervention de
 l'administration, c'est volontairement aller contre elle,
@@ -6134,6 +6422,7 @@ corrigeait un thème allemand. Les mainsdans lespoches,
 Au fond de la classe, il resta dans la même position,
 
 tandis que, avec quelque bruyance d'étonnement, ses
+élèves se levaient.
 
 Le grand personnage était en civil; très correct,
 redingote, chapeau de soie, col droit, Yves le recon-.
@@ -6151,15 +6440,19 @@ principal tanguait comme une tonne vide dans l'eau. Il à
 se haussait sur ses pieds, le brave homme, comme sous
 la poussée soulevante de son éloquence, car, d'un air
 jeunet et rieur, il parlait, scandant ses mots avec
+force : —
 
-— Ils apprennent ici la langue, vous entendez bien,
+Ils apprennent ici la langue, vous entendez bien,
 la langue des ennemis! Et les Prussiens, monsieur
 le Préfet, n'ont qu'à bien se tenir, vous entendez
 
-— Vous êtes content d'eux? interrogea monsieur le
-sous-préfet, en s'adressant à Yves. Celui-ci fit la à
+bien ! —
 
-— Pas absolument. Mais je ne les rends pas res-.
+Vous êtes content d'eux? interrogea monsieur le
+sous-préfet, en s'adressant à Yves. Celui-ci fit la à
+moue : —
+
+Pas absolument. Mais je ne les rends pas res-.
 ponsables tout à fait. Pour qu'ils apprissent sérieusement
 une langue vivante, il faudrait qu'ils pussent sortir des
 quatre murs de la classe.
@@ -6179,8 +6472,10 @@ Le Déjà le sous-préfet se dirigeait vers la porte. Yves,
 .—Je suis sûr que les élèves sont reconnaissants à
 QUE monsieur le Sous-Préfet, très reconnaïssants. Les vabi. cances, vous entendez bien.
 pie 5 Le sous-préfet se retourna avant de toucher la porte
+a: et il s'inclina, puis il sortit.
 En revenant à sa chaire Yves fut accueilli par vingt
-- — M'sieur, plus de d'voirs supplémentaires. M'sieur,
+questions faites presque à haute voix : - —
+M'sieur, plus de d'voirs supplémentaires. M'sieur,
 … pas de thème à refaire?..
 …._ Yves frappa sa table d'un livre pour rétablir le
 — Non, mes amis, non! Je n'enlèverai pas mes punitions. Monsieur le sous-préfet peut lever celles qui
@@ -6204,8 +6499,9 @@ tout; car cet âge, qui est sans pitié, a un sens très sûr
 de la vérité, et la vérité est toujours bonne à contempler.
 
 La classe finie, Yves s'en donna à cœur joie avec ses
+collègues. —
 
-— Est-ce assez idiot, ce don de joyeux avènement?
+Est-ce assez idiot, ce don de joyeux avènement?
 Est-ce assez malpropre au fond? Dès l'enfance ces genslà veulent qu'on associe à leur présence, à leur personne, quelque souvenir de plaisir! Ils se gagnent ainsi,
 malhonnêtement, des sympathies qui outragent la raison
 et la justice. Dès l'enfance, ils vous habituent à la pensée d'un être qui peut tout; d'une puissance supérieure,
@@ -6224,7 +6520,8 @@ vacances à la mer. Dans ces deux lettres, il trouva l'expression de leurs fatig
 de Crillon, professeur de mathématiques dans un collège de l'Ouest. Crillon, de l'âge de Yves, nature restée
 
 ï simple et rude, voyait les choses avec précision, et les
-« Mon principal, — disait Crillon, — est avant tout
+notait mathématiquement : «
+Mon principal, — disait Crillon, — est avant tout
 4 un marchand de soupe. C'est un être souple, sans scru-
 è pules, n'ayant qu'un but, garder les élèves qu'il menter leur nombre. — Flatteur et doucereux avec tout
 48 le monde, distribuant des bonbons à tout moment aux
@@ -6260,8 +6557,9 @@ réunies, je suis obligé de scinder ces cours en deux parties, afin que tous en
 pendant une heure, des autres pendant une autre heure:
 double travail pour moi, car il me faut assurer la surveillance pendant que je fais classe — et j'ai ces jourslà quelque quarante-cinq bipèdes! Perte de temps pour
 les élèves qui n'ont que la moitié du temps pour les
+cours «
 
-« Ici comme ailleurs le répétiteur est le plus exploité.
+Ici comme ailleurs le répétiteur est le plus exploité.
 Son service lui permet environ quatre heures de liberté
 par jour, et il en passe encore deux là-dessus à faire
 classe (pour quinze francs par mois!) Aussi quelles
@@ -6270,7 +6568,7 @@ en lui surveillant de temps à autre quelques études,
 cours, etc. Le maître primaire interne partage avec lui
 le service jeudis et dimanches.
 
-« Je ne te parlerai pas des prof. dont un ou deux,
+« Je ne te parlerai pas des prof. dont un ou deux, vu
 leur âge et leur nullité, devraient être mis à la retraite
 ou employés à tout autre besogne.… »
 
@@ -6293,7 +6591,7 @@ Et avait ce soir-là de la morue et des haricots. L'inspecteur
 ï fait une grimace en goûtant les haricots, deux en goûtant la morue, trois en goûtant le vin. Il interroge des
 potaches ici etl à. Ils déclarent qu'ils avaient tous refusé
 … La morue. L'inspecteur leur demande si on changeait les à
-… assiettes Cette question les ahurit; jamais ils _raient pensé que pouvait se faire! Pendant ce temps,
+… assiettes Cette question les ahurit; jamais ils _raient pensé que ça pouvait se faire! Pendant ce temps,
 ._ Poupoule avait une tête que j'imagine avec délices.
 Chaque fois qu'il voulait dire un mot, il paraït que l'in-
 … specteur le faisait taire doucement. Un énorme silence
@@ -6304,7 +6602,8 @@ régnait dans le réfectoire, et on l'aurait dit vide. Enfin
 }. scientifique, un commercial, se levèrent. Dans le cabinét du principal, où l'inspecteur était étalé dans le teuil du principal, et le principal debout, en rang avec
 
 les trois potaches, on vit se précipiter la mère Poupoule. te
-« — M'sieur l'inspecteur! Il faut chasser ces élèves!
+en ouragan : « —
+M'sieur l'inspecteur! Il faut chasser ces élèves!
 « ce sont des meneurs! de grossiers individus! Il faut A
 « choisir entre eux et nous! » Le
 « L'inspecteur ne cessait pas de sourire:
@@ -6324,7 +6623,7 @@ extraordinaire, rien n'avait transpiré! Ils avaient
 soin de ne rien dire aux petits. Je te laisse à juger, mon
 cher Madec, de ce que des histoires pareilles ont de
 hautement éducatif! Vois-tu ce principal, mis en accusation par ses élèves, pris en flagrant délit d'escamotage, et du reste, par eux? Quelle autorité morale
-penses-tu qu'il puisse avoir sur son armée de bi-
+penses-tu qu'il puisse avoir sur son armée de bipèdes
 
 Nouvelles et dernières scènes d'intérieur
 Les jours de juillet furent pour Yves extrêmement
@@ -6371,9 +6670,10 @@ autour de la fenêtré, vint palpiter sur le grand front
 blême. Une autre palpitation de vie attira l'attention de à
 Yves: sur le plancher, à deux pas de lui, une souris;
 grignotait furtivement, hâtivement, quelque ouate de
--. Le silence était déjà lourd, comme en plein après
+pansement tombée là. -.
+Le silence était déjà lourd, comme en plein après
 midi. Il avait toute la nuit médité tant d'actes de bonté,
-d'héroïsme chez les pauvres gens qu'il avait affairés
+d'héroïsme chez les pauvres gens qu'il avait vu affairés
 autour du lit de la malheureuse accouchée. Sa petite à
 avait été recueillie aussitôt par des sabotiers qui:
 vivaient dans une hutte prochaine. Des voisins de pauvreté sordide, d'aspect minable: depuis le vieil homme, à
@@ -6398,7 +6698,7 @@ tant de siècles de luttes, de foi, de doute, de révolu-
 Ù de sacrifices des plus petits; pourquoi encore tant de
 pauvres gens, de vie si sordide, — et comment chez
 … eux tant de divins joyaux? Valentine était morte,
-3 avait dit Périer, parce qu'il wavait pas les moyens
+3 avait dit Périer, parce qu'il wavait pas eu les moyens
 de payer un grand médecin spécialiste qui l'eût sauvée.
 - Piault avait avoué son insuflisance. Mais, et l'argent
 . pour consulter l'autre? Valentine était morte. Fallait-il
@@ -6445,6 +6745,8 @@ Vous souffrez de la tyrannie de votre maîtresse? Ré-
 
 voltez-vous, mais à bon escient. Faites d'abord votre
 
+tâche diligemment, joyeusement. Soyez respectueuse,
+
 soyez serviable, — mais non servile; soyez fière. Ne
 vous accoutumez pas à la servitude. C'est être servile
 que de bâcler sa tâche, que de la saboter, et de bougonner derrière le dos de votre maîtresse. Faites de
@@ -6454,6 +6756,7 @@ Vous pouvez ici devenir une vraie femme, comme il est
 donné à peu de bourgeoises de l'être. Affranchissez
 ainsi votre esprit, vos énergies. Devenez digne d'être
 la femme d'un ouvrier sérieux. Ils ne manquent pas;
+regardez Périer, regardez Piriou !
 
 Mais Madec s'aperçut à la fin que tant de paroles, de
 conseils n'avaient de prise sur cette nature médiocre
@@ -6467,7 +6770,8 @@ y prenait appui secrètement pour se révolter contre la
 - condition. Elle était digne d'un autre rang social. Elle
 rêvait d'amours qui la libéreraient. Cependant elle
 demeurait effrayée et probe devant les actes qui la
-; Avec crainte Yves se demandait si, au lieu de la sauver, il ne l'avait pas plutôt pervertie. De nouveau un
+tentaient. ;
+Avec crainte Yves se demandait si, au lieu de la sauver, il ne l'avait pas plutôt pervertie. De nouveau un
 grande défiance naïssait en lui de ses plus chères pensées, de ses meilleurs efforts.
 Lina le trouva affalé dans son fauteuil.
 — Eh bien? Quoi donc? Fatigué?.. Et puis c'est si
@@ -6484,8 +6788,10 @@ Elle avait placé la carafe sur la table. Debout devant « lui, elle glissa lég
 jeune homme. Il tressaillit d'une étrange tristesse non
 sans douceur, à l'insensible caresse. Il prit cette main,
 dont il souffrit, la lächa, se leva résolument et riten
-— Lina, je vais me faire curé!.. Cependant j'hésite
-entre le tablier des francs-maçons et la soutane des …
+disant mille bêtises : —
+Lina, je vais me faire curé!.. Cependant j'hésite
+entre le tablier des francs-maçons et la soutane des
+curés ! …
 Dehors, dans le jardinet, un pas de cheval, et puis la …
 voix de M. Louis, l'homme botté, vêtu de velours, tot
 jours affairé, ne faisant rien
@@ -6493,9 +6799,12 @@ jours affairé, ne faisant rien
 bien que les ouvriers viennent!
 Et le goguenardisme de M. Laviteur, un gros richard
 des environs, ami intime de Louis, appuyait d'un ton
-— Parfaitement! Mais que voulez-vous, on ne peut …
+paterne : —
+Parfaitement! Mais que voulez-vous, on ne peut …
 
 plus rien obtenir des ouvriers! Foutent plus rien, ces
+
+rosses-là !
 
 Puis un grincément de porte, sous une lourde brise
 
@@ -6519,7 +6828,7 @@ tout un rêve de beauté et de bonheur s'évoquait là.
 
 … Lina prit la carte, la regarda longuement, soupira:
 
-— Comme on doit être heureux!.. Je ne connaïitrai jamais ces endroits-là!.…
+— Comme on doit être heureux!.. là Je ne connaïitrai jamais ces endroits-là!.…
 
 … Madec, gêné d'une pitié qui montait en lui, voulut
 — Moi non plus, allez! Jamais je n'irai à Nice! J'ai
@@ -6536,6 +6845,7 @@ Il allait s'y délasser, oublier infiniment toutes les blessu es, les luttes, le
 comme il y vivrait avec béatitude; paysan, dans quelque champ voisin, paissant des chevaux, — ou tassant
 les goémons, — si seulement l'atroce problème social,
 humain, n'était là, qui le ramènerait aux villes, à la
+tâche!
 
 Mais elle? Indéfiniment les journées lui étaient -
 pareilles, et les heures de sa vie s'écoulaient à décrotter
@@ -6543,6 +6853,7 @@ des souliers, à marmitonner des plats, entre l'évier
 le fourneau, à balayer, épousseter, cirer. jusqu'aux.
 épousailles d'un quelconque du troupeau, pour qui elle …
 recommencerait la tâche jamais finie de cirer, épous-
+balayer.
 Pourquoi n'ont-ils pas de vacances, eux aussi, domestiques, ouvriers, tous ceux à qui les autres doivent leur
 loisir, leur bien-être?
 Que pouvait-il, lui, pour elle? Il la regardait. Blanche
@@ -6555,25 +6866,33 @@ entre elle et lui, qui interdisaient de pareilles frater- »
 nités, qui voulaient que rien de lui pour elle ne fût
 autre que crime, rien d'elle pour lui autre que douleur.
 Il se leva brusquement, saisit son chapeau et dit:
-— Pardon, Lina, je pense que j'ai oublié une course! «
+— Pardon, Lina, je pense que j'ai oublié une course!
+
+CHAPITRE XXII «
 
 Secondaire et Primaire
-— Accompagnez-moi donc jusqu'au collège, lui
+Dehors, Yves trouva Boulon. —
+Accompagnez-moi donc jusqu'au collège, lui
 
-. L'instituteur Clavaud était souffrant. Il ne venait plus
+dit-il. .
 
-. que le service à l'École fût surchargé.
+L'instituteur Clavaud était souffrant. Il ne venait plus
+
+au restaurant depuis quelques jours. Boulon se plaignit .
+
+que le service à l'École fût surchargé.
 — Pensez donc, Clavaud a cinquante-deux gosses!
 . Nous avons chacun nos quarante ou cinquante aussi,
 - et six heures de classes par jour! sans compter l'étude.
 . Et il faut que nous trouvions le moyen de faire marcher
 les cinquante-deux mômes de Clavaud en plus! Pour
-- peu que dure encore huit jours, et promet, — je -
+- peu que dure encore huit jours, et ça promet, — je -
 me demande ce que nous allons devenir!
 ._ Bonne âme, Yves proposa de les aider. Depuis long_ temps d'ailleurs il était curieux de mieux connaître
 l'enseignement primaire. En outre, il lui paraissait
 . naturel que, le cas échéant, un professeur d'enseigne_ ment secondaire et un instituteur se rendissent de
-— C'est bien simple. Je suis libre deux après-midi
+mutuels services. —
+C'est bien simple. Je suis libre deux après-midi
 ._ par semaine, et toute la journée du vendredi, en outre
 
 du jeudi et du dimanche. Il m'est facile de prendre la
@@ -6582,25 +6901,26 @@ dredi prochain à huit heures du matin. OR:
 
 Boulon ne put s'empêcher de rire dans sa barbe assy>,
 — Merci! Vous êtes bien gentil. Mais si vous croyez
-que se passe comme ça!
-— Comment? fit Yves. Qu'y a-t-il de bizarre? Der:
+que ça se passe comme ça!
+— Comment? fit Yves. Qu'y a-t-il là de bizarre? Der:
 — Il y a de bizarre, mon cher, que vous agissez tou- ME
 jours comme si n'existaient pas un tas de formalités
 qui barrent la route! Voyons d'abord. Croyez-vousque
 le père Rolland, directeur, vous permette de faire la
 ; classe de Clavaud? Il est rudement trop froussard pour
-prendre sur Ini! ne s'est jamais qu'un profes
+prendre ça sur Ini! Ça ne s'est jamais vu qu'un profes
 seur de collège fasse une classe d'instituteur! Quand il
 n'y a pas de précédent...
 — On en crée! imposa Yves. #4
 — Ouais! C'est pas le père Rolland qui essaiera!
 voudra demander l'autorisation à l'inspecteur primaire.
-l'inspecteur primaire est un chic garçon, pas banal
+Or l'inspecteur primaire est un chic garçon, pas banal
 même, et qui ne manque pas d'initiative. Mais tout de
 même il n'ira pas jusque-là, sans en prévenir le Recteur. qui aura peut-être à en aviser le ministre. et
-je ne dis pas que n'amènerait pas une interpellation
-à la Chambre! En tout cas, vous voyez que demandera du temps. Clavaud aura le temps de mouxir et de
-— Je comprends, poursuivit Yves, qu'on ne puisse
+je ne dis pas que ça n'amènerait pas une interpellation
+à la Chambre! En tout cas, vous voyez que ça demandera du temps. Clavaud aura le temps de mouxir et de
+ressusciter ! —
+Je comprends, poursuivit Yves, qu'on ne puisse
 pas, sans tant d'histoire, pour un temps considérable,:
 permettre à un professeur de remplacer un instituteur.;
 Chacun a sa compétence, et pas plus qu'un menuisier
@@ -6610,7 +6930,8 @@ un primaire ne se peuvent remplacer dans leurs fonctions respectives. Mais quand
 cement de quelques jours seulement, pour alléger une
 . besogne toute matérielle, pourquoi s'embarrasser de
 tant de démarches quand on peut si aisément faire les À
-— Ah! mon cher, dit Boulon, vous êtes curieux, vous!
+choses? —
+Ah! mon cher, dit Boulon, vous êtes curieux, vous!
 Vous figurez-vous que ce soit une question de compétence, proprement, qui puisse justifier ces démarches?
 La vérité est qu'il faut s'appeler Madec, et être le sale
 anarchiste que vous êtes, pour vouloir ainsi tout mêler
@@ -6647,7 +6968,7 @@ l'autre, est une leçon publique, sociale, dictée par la
 
 loi, patentée, d'iniquité, d'immoralité, de division, d'envie et de mépris, de jalousie et d'orgueil! Petit pauvre,
 entre ici; petit riche, entre là! Par le seul fait que l'enfant est au lycée, ou à l'école communale, il sait
-d'avance toute la blague, le mensonge de toute l'éducation qu'il recevoir. Il sait d'avance que ce ne sont
+d'avance toute la blague, le mensonge de toute l'éducation qu'il va recevoir. Il sait d'avance que ce ne sont
 que des mots, qu'on lui apprendra, puisque ceux qui
 sont ses maîtres, qui lui prêchent la justice, l'égalité et
 la fraternité, sont, à ses yeux, ceux qui maintiennent
@@ -6673,6 +6994,7 @@ haiïines à nos enfants. Qu'ils croissent libres, harmo-
 À qui fleurit, toutes ces vieilles murailles impitoyables
 qui séparent les maîtres des domestiques, le patron
 des ouvriers, les riches des pauvres, les hommes des
+fi hommes !
 A la porte du collège, Boulon et Madec se quittèrent.
 M. Madec trouva Binelle dans sa cour, tête nue, les yeux
 1 levés vers son gros tilleul, admirant un coq d'Inde de
@@ -6682,7 +7004,7 @@ enfantine, comme il lui arrivait, par explosion. Il lui
 … tendit les deux mains:
 4 — Je vous demande pardon de vous avoir fait de-
 . mander, monsieur Madec, mais tenez, venez donc! J'ai
-. votre discours qui m'est revenu de chez M. le Recteur, avec quelques observations.
+là . votre discours qui m'est revenu de chez M. le Recteur, avec quelques observations.
 Il y avait deux mois environ que Madec avait été
 … prévenu qu'étant le dernier arrivé au collège, l'honneur
 … grand lui était réservé de faire le discours de distribu-
@@ -6721,7 +7043,7 @@ ce n'est pas tant la différence des langues ou des
 mœurs qui sépare les peuples, que certains vices humains, tels que l'égoïsme, l'ambition, l'ignorance. Parlant à des enfants, il s'était exprimé avec autant de
 
 hardiesse qu'il était possible. Mais, refroidi par le
-. souci d'être par un administrateur qui sans doute
+. souci d'être lu par un administrateur qui sans doute
 m'irait point chercher sous ses paroles l'âme qu'il aurait
 
 voulu y faire passér, sauf pour la dénaturer, il avait
@@ -6734,6 +7056,7 @@ son discours, le bonhomme soupirait. Le recteur trou_ ait que ce discours n'éta
 ou même incorrectes. Il terminait en traitant le tout
 É dédaigneusement de « pathos mystique ». Yves fut sou-
 lagé de voir que le recteur ne lui demandait pas de le
+recommencer.
 
 Il parcourait des yeux, rêveusement, les bouquins
 
@@ -6742,24 +7065,33 @@ scolaires étalés sur le bureau du principal, quand celuicise tournant vers lui
 — Tenez, monsieur Madec. Voyez donc cette pape-
 - rasse-là; et dites-moi ce que vous en pensez?
 
-Il lui tendait une feuille, ornée au coin d'un « imprimé « Université de France — Académie de... —
+Il lui tendait une feuille, ornée au coin d'un « imprimé « Université de France — Académie de...
+Collège municipal. » —
 
-— C'est ce rapport officiel que vous voulez dire?
+—
+
+C'est ce rapport officiel que vous voulez dire?
 
 — Oui, c'est moi qui ai écrit cela. Vous reconnaissez
+ma main ?
 
 à Sympathiquement Binelle s'était approché derrière
 … Madec, tandis que celui-ci lisait. C'était vingt lignes
 
 …. d'une belle écriture « sergent-major tout à fait admi-
 
+en français correct, incolore.
+
 À — Eh bien? dit Madec.
 
 — Trouvez-vous quelque chose à redire?
 
-Binelle s'en retournait au fond de la chambre, les
+— Moi? Non! Je ne vois rien!
 
-— Mon cher monsieur, c'est la troisième fois, vous
+Binelle s'en retournait au fond de la chambre, les
+deux bras levés, gémissant : —
+
+Mon cher monsieur, c'est la troisième fois, vous
 entendez bien, que M. l'Inspecteur d'Académie me renvoie cette pièce, sans me dire pourquoi! Je l'ai refaite
 trois fois déjà, d'un bout à l'autre, soignant l'écriture,
 l'orthographe, le style! tout, quoi! Vous m'entendez
@@ -6768,6 +7100,7 @@ bien, je ne comprends pas! N'est-ce pas honteux de
 ; traiter un homme qui a trente ans de service comme un
 gamin? Car c'est ainsi neuf fois sur dix, depuis six ans
 que je suis principal ici! Ah! encore quatre ans de ce à
+métier-là, et je m'en vais !.…
 
 Pesamment il reconduisait Madec. Il soupirait encore, à
 sa large face plus blanche et plus flasque que jamais: À
@@ -6785,24 +7118,24 @@ qui allait le quitter, et, à voix presque basse:
 — Ah! dites donc... Cet enterrement civil, de cette
 femme d'ouvrier..… Vous y avez assisté, avec Têtu,
 Arverne, etc... Je sais bien que vous connaissiez cet
-ouvrier. Mais, dites donc, savez-vous que fait déjà
+ouvrier. Mais, dites donc, savez-vous que ça fait déjà
 du bruit? — Vous m'entendez bien. C'est un enterrement Crviz? Si arrive aux oreilles du recteur,
-demande si il n'va pas voir comme une manifestation?.… Je suis très embêté, vous entendez bien? très
+demande si il n'va pas voir ça comme une manifestation?.… Je suis très embêté, vous entendez bien? très
 embêté!.… Est-ce que vous êtes parent de cet ouvrier?
-Il y a beaucoup de personnes qui vous ont par le
+Il y a beaucoup de personnes qui vous ont vu par le
 bras avec lui souvent, et qui m'ont demandé ça... Dans
 les petites villes, vous m'entendez bien... un ouvrier et
 un professeur du collège, étonne toujours un peu.
 . On a l'esprit étroit, ici... Enfin, j'aimerais mieux que le
 recteur... Vous entendez bien?..
 
-.
+CHAPITRE XXIV .
 
 L'année scolaire était achevée. La veille au soir du
 jour de la distribution des prix, Arverne et Madec
 furent invités à diner chez Têtu. Ils devaient tous deux
 partir en vacances dès la fin de la cérémonie, et ilsne
-savaient point s'ils se retrouveraient l'année suivante. C'était le diner des adieux. Yves aurait voulu
+savaient point s'ils se retrouveraient là l'année suivante. C'était le diner des adieux. Yves aurait voulu
 refuser; il se sentait triste et malade. Mais il craignait
 de contrarier madame Têtu et ses collègues qu'il
 grettait de quitter. En leur compagnie, près d'eux, il À
@@ -6816,18 +7149,23 @@ Têtu, qui allait, venait, plaisantait.
 — À quand le mariage? fit-elle soudain.;
 exclama Yves. Est-ce à moi, s'il vous plaît?.…
 Cette madame Têtu savait donc tout? Qui diable À
-avait lui conter l'histoire qu'il avait eue avec ma-:
+avait pu lui conter l'histoire qu'il avait eue avec ma-:
+dame Binelle. Madame Binelle peut-être, parbleu !
 
-— Té, té, mon bon! Qu'est-ce que cette histoire?
+Madame Têtu riait; Têtu riait; Arverne souriait,
+étonné : —
+
+Té, té, mon bon! Qu'est-ce que cette histoire?
 — Comment, vous ne savez pas, monsieur Arverne?
 C'est donc des histoires entre femmes?..
 — Si tu crois, dit Têtu avec importance, qu'on parle
-de au cercle!
+de ça au cercle!
 — Je puis bien le supposer, repartit vivement madame Têtu, puisque partout où je vais on me demande:
 ; Est-ce vrai que M. Madec se marie avec mademoiselle
 — Allons, répliqua Madec à son tour, je vois qu'il est
 ù temps que je fasse mon discours, et que je me sauve,
 sans ça,on me marierait ici avant que j'aie le temps de
+me garer
 Il se mit à raconter tout au long ses entrevues avec
 
 madame Binelle. La compagnie en fut intéressée. Mais
@@ -6835,6 +7173,8 @@ madame Binelle. La compagnie en fut intéressée. Mais
 ï madame Têtu ne put s'empêcher de se moquer de ce
 
 3 « drôle de monsieur Madec, qui était si entier dans ses
+
+idées
 
 1 — Madame Binelle n'a pas tout à fait tort. Permettez-
 
@@ -6844,12 +7184,14 @@ ferez rien avec vos idées, si vous n'êtes pas marié!
 
 Vous vivez trop seul; vous vous exaltez. Vous êtes
 
-. triste, vous vous découragez. Un intérieur, un peu d'affection chez soi, vous retrempe, pas, mon vieux?
+. triste, vous vous découragez. Un intérieur, un peu d'affection chez soi, ça vous retrempe, pas, mon vieux?
 
 : Elle eut un geste caressant pour Têtu, qui dodelina
 
-. — À Madec, plus qu'à aucun autre peut-être, il fau-
-. drait un intérieur. C'est seulement, mon cher, que
+Arverne ajouta, pensif : . —
+
+À Madec, plus qu'à aucun autre peut-être, il fau-
+. drait un intérieur. C'est là seulement, mon cher, que
 vous pourrez appliquer vos idées, les essayer librement.
 
 Tenez, moi, je l'avoue, je ne suis plus aussi jeune que
@@ -6859,8 +7201,8 @@ fichtre pas à quoi sert cette sacrée existence! Mais
 quel but, quelle joie, de faire passer en quelqu'un de À
 nouveau, qui grandit chaque jour, qui chaque jour devient plus fort, plus ardent, alors que chaque jour on
 s'affaiblit, on baïsse, on s'éteint, — les grandes idées
-qu'on n'a pas s'assimiler soi-même, parce qu'on a
-été mal élevé, parce qu'on n'a pas nous élever!
+qu'on n'a pas pu s'assimiler soi-même, parce qu'on a
+été mal élevé, parce qu'on n'a pas su nous élever!
 — Tiens, tiens! monsieur Arverne! Comme vous
 parlez, dit madame Têtu. Vrai, vous me pardonnerez,
 mais je ne vous croyais pas ces idées. des idées aussi.
@@ -6880,18 +7222,18 @@ viens à mourir avant elle, elle aura toujours ce qu'elle
 aura, et je ne la laisserai pas sur le pavé!
 Au café, madame Têtu se leva pour aller coucher
 Jean-Pierre. Quand elle fut sortie, Têtu dit aussitôt: À
-— Vous savez que y est! Le renouvellement des
-traités être signé pendant les vacances. Je n'ai pas
+— Vous savez que ça y est! Le renouvellement des
+traités va être signé pendant les vacances. Je n'ai pas
 
 ! voulu en parler devant ma femme, parce qu'il y a une
 
-À clause qui nous gêner.
+À clause qui va nous gêner.
 
-— Ah! contez-nous! dirent en même temps Madec
+— Ah! contez-nous! ça dirent en même temps Madec
 
 et Arverne.
 
-— D'abord, il faut tout vous dire: le Collège avoir
+— D'abord, il faut tout vous dire: le Collège va avoir
 
 deux chaires supprimées. En outre il y aura une chaire
 
@@ -6902,7 +7244,7 @@ fait pas absolument partie du Renouvellement, mais
 il y a un tel embrouillamini là-dedans, que je crois bien
 que les plus malins n'y voient goutte. Le père Fusain a
 dix-buit ans de service; mais il a le malheur de n'avoir
-pas le brevet. n'empêche pas que depuis dix-huit ans
+pas le brevet. Ça n'empêche pas que depuis dix-huit ans
 le bonhomme enseigne fort honnêtement le dessin au
 collège. Il touchait 1.600 jusqu'ici, et on lui prélevait la
 taxe légale et proportionnelle sur 1.600 pour sa retraite.
@@ -6913,7 +7255,7 @@ L'Université, en récompense de ses bons et loyaux services, ne le paiera plus 
 
 — Eh bien? dit Arverne. Et ce qu'il a versé sur 1.600,
 
-pendant dix-huit ans; on le lui restituer?
+pendant dix-huit ans; on va le lui restituer?
 
 — Non pas, cria Têtu, je me suis informé. C'est fichu!
 
@@ -6933,12 +7275,15 @@ d'étrangler ainsi tout doucement les petits, parce qu'on
 officiers soient toujours plus payés, plus considérés, —
 
 quant aux professeurs, c'est sur eux qu'on réalise des
+économies ! —
 
-— À mourir de rire! éclata Yves. Quand on pense
-qu'on est mieux et mieux payé pour enseigner à tuer,
+À mourir de rire! éclata Yves. Quand on pense
+qu'on est mieux vu et mieux payé pour enseigner à tuer,
 que pour enseigner à vivre!
 
-— Les deux chaires supprimées sont cellesdu profes.
+Têtu continua : —
+
+Les deux chaires supprimées sont cellesdu profes.
 seur de seconde qu'on met à la retraite (on joindra une
 partie de son enseignement à la chaire de philo)... et
 puis la mienne, probablement, celle d'histoire.., à
@@ -6965,19 +7310,19 @@ aussi lugubre.
 
 — Vous n'avez pas l'air de croire? Vous verrez...
 Mais de quoi vous étonnez-vous? Vous ne savez donc
-pas que tout s'est fait entre le Recteur (qui a des
+pas que tout ça s'est fait entre le Recteur (qui a des
 ordres, et n'y peut rien), notre conseil municipal, (et
 
 vous savez combien d'intellectuels il compte), avec le
 maire en tête, l'exquis Raffiard; le conseil d'administra_ tion (dont Binelle, le pharmacien Biron, l'ancien vigne-;
 ron Château, qui ne sait même pas l'orthographe, le
-vieux bonnetier Pittal, font partie; sans omettre Chantal, ex-vidangeur, futur conseiller général! Tout
+vieux bonnetier Pittal, font partie; sans omettre Chantal, ex-vidangeur, futur conseiller général! Tout ça
 s'est fait parmi tout çà. Et où, et comment, et avec qui
 encore, Dieu sait!
 — Maïs, demanda Madec, pour quoi comptons-nous
 là-dedans? Comment tout cela s'est-il fait sans que,
 nous autres, professeurs, nous en ayons jamais entendu
-à parler? Il me semble qu'on aurait au moins nous
+à parler? Il me semble qu'on aurait pu au moins nous
 4 consulter? Qui peut savoir mieux que nous nos Compétences, et les mesures à prendre pour certaines modifications à apporter dans l'ordre de l'enseignement et
 dans celui de l'éducation?
 — Ah, mon pauvre Madec, s'écria soudain Arverne,
@@ -6993,7 +7338,7 @@ discours à lire le lendemain.
 En cette veillée dernière, seul, dans sa chambrette,
 Yves rêvait à cette inouïe affaire du renouvellement des
 traités, dont il aurait pouflé, s'il n'en avait senti tout le
-tragique. Il y avait de quoi convaincre l'âme la plus
+tragique. Il y avait là de quoi convaincre l'âme la plus
 naïve, de la vénalité du tout. C'était vraiment le coup
 
 de pied de l'âne. Etil se prit à rire de mépris pour son
@@ -7007,13 +7352,14 @@ rêve pour en être dévoré dans la fièvre de l'action impossible. Dans cette 
 il pour qui il n'avait rien pu, sauf du mal peut-être; elle,
 emmurée dans sa condition de domestique, lui dans
 celle de bourgeois. Au collège il s'était heurté à toutes
-les cloisons, à toutes choses établies; et par quelles fissures rares avait-il glisser son action? — De Périer
+les cloisons, à toutes choses établies; et par quelles fissures rares avait-il pu glisser son action? — De Périer
 il avait fait un ami sûr. Mais Périer s'était fait francmaçon. Ainsi des murs s'étaient dressés entre les
 esprits, entre les cœurs les plus pareils, et ses efforts
 n'avaient point prévalu. Il n'avait pas fait d'U.
 
 Il avait trouvé des sympathies. Il s'en était créé. Il se
 savait estimé, aimé de ses élèves, de ses collègues,
+d'instituteurs, d'ouvriers.
 
 Il se plut à y songer. Il n'avait pas absolument
 échoué, peut-être, dans toutes ses tentatives, puisqu'on
@@ -7029,11 +7375,15 @@ d'ambition, de mensonge, et d'aller toujours droit au
 cœur, à l'âme, à la peine! de forcer la bonté, la sympathie,
 l'amour, à sortir du mystère d'épouvante où il se terre!
 
+CHAPITRE
+
 Il y avait huit jours à peine qu'Yves Madec était en
 vacances, quand il reçut une leitre fort émue de Pillard.
 - Il lui disait:
 
-- « Je suis effrayé de la stupidité de l'événement. Je ne
+« Mon cher collègue, : - «
+
+Je suis effrayé de la stupidité de l'événement. Je ne
 doute pas un instant, si quelque bruit des racontars dont
 je suis la victimé vous est parvenu là-bas, ou même
 ici, avant votre départ, que vous n'en ayez fait promptement justice, selon votre loyauté qui m'est bien
@@ -7044,7 +7394,7 @@ ici, avant votre départ, que vous n'en ayez fait promptement justice, selon vot
 haussé les épaules pendant votre discours. Le recteur
 n'assistait pas à la distribution, comme vous le savez.
 
-. Comment aurait-il mon geste! IL faut qu'il ait écouté
+. Comment aurait-il vu mon geste! IL faut qu'il ait écouté
 le rapport de quelques méchantes gens. — Je ne me
 rappelle pas avoir haussé les épaules. Si je l'ai fait, je
 vous conjure de croire que je n'avais pas, comme l'a cru
@@ -7052,6 +7402,7 @@ le recteur, comme on a voulu le lui faire croire, l'ombre
 - de raison de me moquer de vos paroles. J'ai entendu
 
 votre discours. Il m'a paru être d'un philosophe et d'un
+poète. Je l'ai aimé, et en le lisant, j'y ai trouvé plus de
 qualités rares que je n'en avais aperçues à l'entendre.
 Monsieur le recteur n'avait aucune raison de penser que
 je me permettais de manifester publiquement mon mépris pour les idées que vous y formuliez, et qui sont
@@ -7062,13 +7413,15 @@ doute n'écoutait pas, me désigna une personne de l'auditoire dans la salle, et
 qui provoqua chez moi le rire, et sans doute ce haussement d'épaules involontaire, purement réflexe. Je ne
 vois pas d'autre fondement au blâme durecteur.Je vous:
 demande pardon d'ailleurs de cette distraction dont je
-« Mais ce n'est pas tout. Mon pauvre ami! Quand je
+n'ai pu me défendre. «
+Mais ce n'est pas tout. Mon pauvre ami! Quand je
 vous parlais des honteux cancans des petites villes! Le
 recteur me blâäme encore pour avoir osé assister à la « distribution solennelle des prix (où il n'était point; ila « donc encore fallu qu'on le lui racontât), avec un pantalon
 gris, et des souliers jaunes, sous ma robe de licenrez-de-chaussée, Paris, cinquième arrondissement.
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année « ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
@@ -7089,6 +7442,7 @@ pour la série; tous les cahiers de l'abonnement recom- )
 mandé sont empaquetés à part et recommandés à la
 poste; la recommandation postale, comportant une
 transmission de signature, garantit le destinataire
+contre certains abus.
 
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
@@ -7101,12 +7455,14 @@ d'une série, le prix de cette série est porté au moins
 
 au total des prix marqués; ainsi depuis le premier
 janvier 1905 la cinquième série complète se vend
+quarante-sept francs.
 M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous
 les jours de la semaine, le dimanche excepté, — de huit
 heures à onze heures et de une heure à sept heures.
 M. Charles Péguy, gérant des cahiers, reçoit pour la
 . rédaction le premier mercredi du mois de trois heures
+à quatre heures.
 Adresser à M. André Bourgeois, administrateur des
 13 cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris,
 cinquième arrondissement, toute la correspondance
@@ -7145,14 +7501,15 @@ Monsieur le directeur des Cahiers,
 … Cahiers d'une lettre absolument personnelle adressée par
 moi à M. Bouglé, publication faite sans mon autorisation et
 que vous n'aviez pas le droit de faire, comme vous le reconnaissez vous-même. Dans cette lettre intime, écrite à la hâte
-. et dont vous n'avez donné qu'une partie, j'avais le tort
+. et dont vous n'avez donné qu'une partie, j'avais eu le tort
 . de critiquer des hommes que j'aime et j'estime entre tous,
 
 dixième cahier de la sixième série
 dans des termes dont je déplore la vivacité et qui dépassent:
-de beaucoup ma pensée. Vous avez raison de penser que
+de beaucoup ma pensée. Vous avez eu raison de penser que
 je n'en aurais jamais autorisé la reproduction. En les
 reproduisant, vous m'avez fait commettre, malgré moi, une?
+mauvaise action.
 
 Je compte sur votre loyauté pour publier cette protestation dans votre plus prochain Cahier, et je vous prie de
 croire à mes sentiments dévoués. à
@@ -7171,6 +7528,8 @@ vers le 20 décembre 1904
 
 à monsieur de Pressensé
 
+Monsieur,
+
 La lecture de votre lettre, au dernier Bulletin, apportera
 à beaucoup d'anciens dreyfusards une profonde tristesse.
 
@@ -7181,6 +7540,7 @@ entrer à la Chambre, — vous et F. Buisson, — convaincus à
 lavance que votre action de justice y serait annihilée ou
 détournée. Aujourd'hui nous le constatons pleinement, et le
 sentiment de notre clairvoyance n'adoucit pas notre amer
+regret.
 
 Il y a dans votre lettre des mots inacceptables pour « ceux
 
@@ -7197,6 +7557,7 @@ prétexte de demeurer purs entre les purs des républi-
 salut public, des moyens cléricaux; ce sont ceux-là, et leurs
 défenseurs. Dussions-nous être vaincus, si nous n'avons
 +. combattu que la Justice et le Droit, c'est nous qui en fin de
+compte aurons triomphé.
 Membre de la Ligue presque dès les premiers mois d'exis__ tence, je lui ai recruté à Crest, aux Ollières, à Privas, à
 Loches, à Laval, à Montbrison, des membres qui en ont
 amené d'autres; j'ai distribué abondamment des brochures,
@@ -7209,11 +7570,14 @@ Comte, dont j'approuve entièrement la lettre sévère, âpre et
 … juste, digne de lui, je vous adresse ma démission de membre
 de la Ligue. Quand celle-ci redeviendra en toutes circonL: stances, et sans souci des conséquences politiciennes, le
 . porte-parole du droit, nous pourrons reprendre la propa-:
-— (1) Allusion à la lettre de Pressensé, Bulletin, page 1575, ligne
+gande interrompue. —
+(1) Allusion à la lettre de Pressensé, Bulletin, page 1575, ligne
 
 dixième cahier de la sixième série
 J'adresse mes salutations respectueuses et mes ardents
 souhaits de réveil à l'admirable Pressensé de 1897-99. à
+Professeur d'École normale À ;
+à Privas.
 Cahiers de la Quinzaine, 8, rue de la Sorbonne, rez-de-chaussée,
 Monsieur le Secrétaire général de la Ligue française pour
 la défense des Droits de l'Homme et du Citoyen, 1, rue
@@ -7225,8 +7589,10 @@ du recouvrement postal. HEC
 Vous aurez, à cette date, reçu les neuf premiers cahiers;
 de cette sixième série.
 Recevez, monsieur, nos meilleures salutations.
+L'administrateur
 Ligue Française pour la Défense #1
 des Droits de l'Homme et du Citoyen
+Monsieur,
 J'ai l'honneur de vous accuser réception de votre lettre
 Le Comité central par mesure d'économie, décidé de
 
@@ -7234,8 +7600,10 @@ supprimer les abonnements qu'il avait souscrits aux journaux et aux revues.
 É Je vous prie en conséquence de vouloir bien supprimer.
 désormais l'abonnement des Cahiers de la Quinzaine.
 Agréez, Monsieur, l'assurance de mes meilleurs senti_ ments.
+Le Trésorier général
 A Monsieur A. Bourgeois, administrateur des Cahiers
 de la Quinzaine, 8, rue de la Sorbonne, à Paris.
+Mon cher ami,
 Je envoie — avec un retard involontaire causé par la
 … grippe — l'adhésion que je t'avais promise oralement. Je
 … regrette et blâme l'attitude prise par le comité directeur de
@@ -7250,15 +7618,16 @@ des professeurs de morale. La ligue avait pour devoir de
 .- le renouvellement. Et il est lamentable que notre ligue, qui
 … se réclame de principes, se soit laissé devancer et remplacer
 … par une association purement politique, comme l'Alliance
-- républicaine qui a bien voir qu'ici encore l'intérêt poli-
+- républicaine qui a bien su voir qu'ici encore l'intérêt poli-
 … tique était d'accord avec la justice.
 Cordialement à toi,
-À Je n'ai retrouver la formule exacte de ton adresse: ce
+À Je n'ai pu retrouver la formule exacte de ton adresse: ce
 pourquoi j'ai cru devoir développer mon sentiment.
 A signé la déclaration: )
 …. Juzxs Capouar, professeur de l'Université de Caen.
 
 dixième cahier de la sixième série
+Sections : Petit Montrouge, Montparnasse, Santé :
 
 Paris, le 15 janvier 1905 LES
 
@@ -7307,17 +7676,19 @@ dans deux réunions qui furent tenues, l'une chez Trarieux,
 . seule défense de Dreyfus, mais pour rapprendre au peuple
 3 les droits « naturels, inaliénables et sacrés » (2) de l'homme
 et du citoyen, — ses propres droits.
-4 « Le dégoût du peuple eùt nous venir de tant d'abomi4 nations et de sottises qu'il applaudissait; au contraire, ce
+4 « Le dégoût du peuple eùt pu nous venir de tant d'abomi4 nations et de sottises qu'il applaudissait; au contraire, ce
 fut une profonde pitié, la ferme volonté de l'éclairer, de le
 2 sauver de lui-même.
 4 « Le vieux Grimaux n'avait pas relu, depuis le collège, la
 24 fameuse déclaration. Une grande émotion le prit quand
 Trarieux donna lecture de ces lignes du préambule, sorties
+il y a un siècle, de dix siècles de misères et de servitude, et
 si terriblement prophétiques, éternellement vraies: « Consi4 dérant que l'ignorance, l'oubli ou le mépris des Droits de
 3 l'Homme sont les seules causes des malheurs publics et de
 la corruption des Gouvernements... »
 (1) 24 et 25 février 1898. — Les promoteurs de la Ligue furent
 à principalement des « intellectuels selon la formule du jour:
+Maurice Bouchor, Séailles, Émile Bourgeois, Lucien Herr, Georges
 Hervé, Héricourt, Richet, Paul Reclus, Psichari, Porto-Riche, ges Lyon, Stapfer, Réville, Salomon et Théodore Reinach; quatre
 É listes: Vaughan, Francis de Pressensé, Morhardt, Thadée Natan-
 : son, Georges Moreau; quelques industriels: Arthur et Henri taine. — La réunion qui eut lieu chez Scheurer comprit seulement
@@ -7332,7 +7703,7 @@ ruines du vieux droit français et en avait dégagé les Propylées, les Établi
 profondément catholique. Rien qu'à son maintien, on reconnaissait en lui l'un de ces « Port-Royalistes attardés pour
 qui « le nom de janséniste était moins le signe d'une dissidence dogmatique que l'indice d'une profession de gravité à
 et de religion austère ». (1) Ce sérieux du janséniste, triste,
-mais fortifiant, ne pas sans une haute moralité, qui est
+mais fortifiant, ne va pas sans une haute moralité, qui est
 elle-même inséparable du courage. Viollet convenait qu'il. sx)
 avait été conduit, « comme malgré lui à la conviction que
 Dreyfus était innocent; mais, d'autant plus, il se croyait le +.
@@ -7350,8 +7721,10 @@ amitié date de l'Affaire; elle ne fit que croître jusqu'à ses
 derniers jours, ou je pus lui témoigner encore mon douloureux dévouement; il n'eùt pas confondu l'histoire avec le
 panégyrique; et je puis dire que l'amitié et l'histoire ne se
 sont jamais trouvées en conflit, dans mon livre, à son
+propos.
 Agréez, Monsieur le Directeur, l'assurance de mes sentiments les plus distingués. ‘al
 (1) Sainte-Beuve, Port-Royal, 593; Renan, Essais de morale et
+de critique,
 (2) Courrier du Pas-de-Calais du 29 avril 1898. Es
 (3) Dans cette même note, il faut lire 20 au lieu de 24 février,
 ainsi qu'il résulte d'une communication que j'ai reçue, il y a ES
@@ -7359,9 +7732,15 @@ quelque temps, de M. Jean Psichari. à
 
 À Ont signé la déclaration:
 ; L. Gardez; Denys Louis;
+Jules Soulier;
 Paul Alibert; Albert Vesson;
 Ducros Armand, père; Ducros Armand, fils;
+Raisin ;
+Adolphe;
+Bertrand Louis;
+Marius;
 Le - David Claude; Noc Léon;
+Lucien;
 De Tous ces signataires appartiennent à la section Saint-
 - Hippolyte-du-Fort de la Ligue des Droits de l'Homme.
 - (M. le pasteur B. Grawitz, un des signataires, est le président de la section.)
@@ -7379,8 +7758,10 @@ dixième cahier de la sixième série
 répondu, comme je l'ai fait dans toutes les circonstances de
 ce genre: « Publiez avec la signature. »
 Croyez, je vous prie, à mes meilleurs sentiments.
+ALBERT
 J'ai passé tout à l'heure pour vous dire ceci personnel-;
 lement. Ne vous ayant pas trouvé, je vous l'écris sans
+tarder.
 L'Est républicain, « seul organe du Parti républicain ES
 radical et radical socialiste de la Banlieue Est de Paris »
 Lettre ouverte à M. Cholet, membre de la Ligue
@@ -7423,7 +7804,7 @@ Pour qui reconnaît à la Ligue cette fonction très noble
 et très haute, qui la met au-dessus des combinaisons de
 partis qui passent, et qui la constitue la gardienne d'un
 4 idéal immuable, pour celui-là il ne saurait faire de doute
-que le Comité central aurait intervenir dans l'affaire
+que le Comité central aurait dû intervenir dans l'affaire
 des fiches secrètes.
 Car, si je souscris entièrement aux définitions concises
 É et heureuses que vous donnez de l'armée, de son rôle et du
@@ -7497,10 +7878,10 @@ soi-même, travailler pour son pays, et par delà nos frontières, pour l'humani
 . duels ou des intérêts de groupe, c'est, avant tout un patrimoine moral, que nous devons sauvegarder à tout prix; car
 …. iln'y a rien de supérieur à lui surtout dans une démocratie,
 et particulièrement dans la France de 1789.
-Non, ne passons jamais l'éponge où la conscience morale
+Non, ne passons jamais l'éponge là où la conscience morale
 
 dixième cahier de la sixième série
-inscrit une condamnation. C'est un système détestable et
+inscrit une condamnation. C'est là un système détestable et
 qui n'est bon qu'à faire des satisfaits, des indifférents ou des
 esclaves, mais non des hommes, ni des citoyens capables de
 se gouverner et de vivre dans la société d'avenir que nous
@@ -7510,6 +7891,7 @@ C'est sur ces mots que je dois vous quitter. J'aurais encore
 bien des choses à vous dire mais je ne veux pas abuser plus
 longtemps de votre attention ni de l'hospitalité très géné
 reuse de ce journal. Dans l'espoir qu'en faisant appel du Co-
+mité central mal informé au Comité central mieux informé,
 telle mesure sera prise par lui qui satisfasse à mes scrupules de conscience, je me dis encore votre collègue, très
 
 Notre catalogue analytique sommaire.............
@@ -7520,7 +7902,7 @@ dixième cahier de la sixième série
 Cahiers de la Quinzaine. — La Délation aux Droits
 Commentaires; une lettre de M. Gabriel Monod,
 Paris, le premier février 1905, monsieur le directeur des Cahiers; Privas, 3 février 1905, cher
-monsieur, une lettre de M. Elie Reynier, profes-
+monsieur, une lettre de M. Elie Reynier, professeur d'École normale à Privas, portant copie
 d'une lettre du même, adressée, vers le 20 décembre 1904, à monsieur de Pressensé, monsieur; Cahiers de la Quinzaine, 8, rue de la
 Sorbonne, Paris, cinquième arrondissement, une
 lettre de M. Bourgeois, administrateur, vendredi
@@ -7534,6 +7916,7 @@ le 2% janvier 1905, monsieur, une réponse de
 Quinzaine, 8, rue de la Sorbonne, à Paris; une
 É lettre de Beaulavon, Caen, 13 janvier 1905;
 Jules Cabouat, professeur de l'Université de
+Caen; sections Petit Montrouge, Montparnasse,
 Santé, Paris, le 15 janvier 1905, mon cher Collègue, le Président, Jean Mascart; Paris, le 5 féorier 1905, monsieur le Directeur, une lettre de
 M. Joseph Reinach, portant citation de son livre,
 É Histoire de l'Affaire Dreyfus, tome II, pages

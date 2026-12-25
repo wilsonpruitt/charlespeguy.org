@@ -5,13 +5,15 @@ lang: fr
 title: Administration
 author: charles-peguy
 isAvertissement: false
-wordCount: 757
+wordCount: 701
 ---
 Nous publions sur ceaverdure tous les renseignements que l'on peut demänder sur le détail de
 l'administration.
 
 Ces cahiers sont édités ‘ar des souscriptions mensuelles régulières et par souscriptions extraordinaires; la souscriplion ne co! ère aucune autorité sur
 la rédaction ni sur l'admin. ‘ration: ces fonctions
+demeurent libres.
+Nous servons :
 des abonnements de souscriptior: à cent franess
 des abonnements orainaires à vin, francs; te
 des abonnements de propagande à huit francs,
@@ -47,6 +49,7 @@ récemment tenu à Paris, puisque je suis le seul éditeur,
 - officiel ou nor, qui ait en mains et puisse et veuille
 donner cette sténographie. Mais pas plus que l'année -
 dernière nois ne parlerons cette année un langage
+nouveau.
 
 La seuxième série de ces cahiers comportera vingt
 cahiers sans doute, espacés à peu près de quinzaine en
@@ -73,7 +76,7 @@ cahiers auront de quatre-vingts à cent vingt pages.
 Dans ces cahiers nous continuerons à dire entièrement
 la vérité.
 Nous dirons entièrement vrai. Nous continuerons à En
-donner des documents et des renseignements impartialement choisis de ce que nous aurons et de ce que Re:
+donner des documents et des renseignements impartialement choisis de ce que nous aurons vu et de ce que Re:
 nous saurons qui intéresse la révolution sociale au sens a
 où nous la préparons quand nous préparons la naïs- 2108
 sance et la vie de la cité harmonieuse. Les hommes.
@@ -83,7 +86,7 @@ France, — incluse du premier congrès national au
 deuxième. La Société nouvelle de librairie et d'édition,: """h
 rue Cujas, Paris, nous a donné le compte rendu
 sténographique officiel de ce premier congrès. La même.
-Société nous prépare et nous donner le compte
+Société nous prépare et va nous donner le compte
 rendu sténographique officiel de ce deuxième congrès.
 Mais les congrès ne sont que les manifestations céré- ÉNe
 à monielles de mouvements profonds et durables. Et s'il

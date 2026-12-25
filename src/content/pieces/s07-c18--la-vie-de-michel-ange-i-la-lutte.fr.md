@@ -5,7 +5,7 @@ lang: fr
 title: La vie de Michel-Ange. I. La lutte
 author: romain-rolland
 isAvertissement: false
-wordCount: 26381
+wordCount: 25799
 sourceProvenance: "Wikisource (Vie_de_Michel-Ange, status=proofread); pulled 2026-05-27"
 ---
 
@@ -40,7 +40,9 @@ Romain Rolland
 
 * * *
 
-C’était un bourgeois florentin, — de cette Florence aux palais sombres, aux tours jaillissantes comme des lances, aux collines souples et sèches, finement ciselées sur le ciel de violettes, avec les fuseaux noirs de leurs petits cyprès et l’écharpe d’argent des oliviers frissonnant comme des flots, — de cette Florence à l’élégance aiguë, où la blême figure ironique de Laurent de Médicis et Machiavel à la grande bouche madrée rencontraient la *Primavera* et les Vénus chlorotiques de Botticelli, aux cheveux d’or pâle, — de cette Florence fiévreuse, orgueilleuse, névrosée, en proie à tous les fanatismes, secouée par toutes les hystéries religieuses ou sociales, où chacun était libre et où chacun était tyran, où il faisait si bon vivre et où la vie était un enfer, — de cette ville aux citoyens intelligents, intolérants, enthousiastes, haineux, à la langue acérée, à l’esprit soupçonneux, s’épiant, se jalousant, se dévorant les uns les autres, — cette ville, où il n’y avait pas de place pour le libre esprit d’un Léonard, — où Botticelli finissait dans le mysticisme halluciné d’un puritain d’Écosse, — où Savonarole au profil de bouc, aux yeux ardents, faisait danser des rondes à ses moines autour du bûcher qui brûlait les œuvres d’art, — et où, trois ans plus tard, le bûcher se relevait pour brûler le prophète.
+C’était un bourgeois florentin, — de cette Florence aux palais sombres, aux tours jaillissantes comme des
+tous ;.
+lances, aux collines souples et sèches, finement ciselées sur le ciel de violettes, avec les fuseaux noirs de leurs petits cyprès et l’écharpe d’argent des oliviers frissonnant comme des flots, — de cette Florence à l’élégance aiguë, où la blême figure ironique de Laurent de Médicis et Machiavel à la grande bouche madrée rencontraient la *Primavera* et les Vénus chlorotiques de Botticelli, aux cheveux d’or pâle, — de cette Florence fiévreuse, orgueilleuse, névrosée, en proie à tous les fanatismes, secouée par toutes les hystéries religieuses ou sociales, où chacun était libre et où chacun était tyran, où il faisait si bon vivre et où la vie était un enfer, — de cette ville aux citoyens intelligents, intolérants, enthousiastes, haineux, à la langue acérée, à l’esprit soupçonneux, s’épiant, se jalousant, se dévorant les uns les autres, — cette ville, où il n’y avait pas de place pour le libre esprit d’un Léonard, — où Botticelli finissait dans le mysticisme halluciné d’un puritain d’Écosse, — où Savonarole au profil de bouc, aux yeux ardents, faisait danser des rondes à ses moines autour du bûcher qui brûlait les œuvres d’art, — et où, trois ans plus tard, le bûcher se relevait pour brûler le prophète.
 
 ⁂
 
@@ -132,7 +134,15 @@ Il adressait à Dieu des appels désespérés :
 *…… O Dio, o Dio, Dio !*  
 *Chi piu di me potessi, che poss’ io ?*
 
-Ô Dieu ! Ô Dieu ! Ô Dieu ! qui peut plus en moi, que moi-même ?
+Ô Dieu ! Ô Dieu ! Ô Dieu ! qui peut plus en moi, que moi-même
+les Strozzi: : de
+« Quant au reproche qu'on me fait d'avoir été reçu et soigné,
+pendant ma maladie, dans la maison des Strozzi, je considère que
+— je n'étais pas dans leur maison, mais dans la chambre de Luigi a
+vice des Strozzi.) — Il y avait si peu de doute que Michel-Ange eût a
+été l'hôte des Strozzi, et non de Riccio, que lui-même, deux ans
+auparavant, avait envoyé Les Deux Esclaves (maintenant au Louvre), ;
+Clément VII, et ses avances à Valori. ?
 
 S’il était affamé de la mort, c’est qu’il voyait en elle la fin de cet esclavage affolant. Avec quelle envie il parle de ceux qui sont morts !
 
@@ -146,7 +156,16 @@ Ah ! faites, faites que je ne retourne plus à moi-même !
 
 J’entends ce cri tragique sortir de la face douloureuse, dont les yeux inquiets nous regardent encore, au musée du Capitole.
 
-Il était de grandeur moyenne, large d’épaules, fortement charpenté et musclé. Le corps déformé par le travail, il marchait, la tête levée, le dos creusé et le ventre en avant. Tel nous le montre un portrait de François de Hollande : debout, de profil, vêtu de noir ; un manteau romain sur les épaules ; sur la tête, une chappe d’étoffe, et sur cette chappe, un grand chapeau de feutre noir, très enfoncé. Il avait le crâne rond, le front carré, renflé au-dessus des yeux, sillonné de rides. Les cheveux étaient noirs, peu fournis, ébouriffés et frisottants. Les yeux, petits, tristes et forts, étaient couleur de corne, changeants et mouchetés de taches jaunâtres et bleuâtres. Le nez, large et droit, avec une bosse au milieu, avait été écrasé par le coup de poing de Torrigiani. Des plis profonds se creusaient, de la narine au coin des lèvres. La bouche était fine ; la lèvre inférieure avançait un peu. De maigres favoris, une barbe de faune, fourchue, peu épaisse, et longue de quatre à cinq pouces, encadraient les joues creusées aux pommettes saillantes.
+Il était de grandeur moyenne, large d’épaules, fortement charpenté et musclé. Le corps déformé par le travail, il marchait, la tête levée, le dos creusé et le ventre
+
+a voi non
+
+Ibid.,
+
+La description qui suit s'inspire des divers portraits de
+médaille à son efligie.
+
+en avant. Tel nous le montre un portrait de François de Hollande : debout, de profil, vêtu de noir ; un manteau romain sur les épaules ; sur la tête, une chappe d’étoffe, et sur cette chappe, un grand chapeau de feutre noir, très enfoncé. Il avait le crâne rond, le front carré, renflé au-dessus des yeux, sillonné de rides. Les cheveux étaient noirs, peu fournis, ébouriffés et frisottants. Les yeux, petits, tristes et forts, étaient couleur de corne, changeants et mouchetés de taches jaunâtres et bleuâtres. Le nez, large et droit, avec une bosse au milieu, avait été écrasé par le coup de poing de Torrigiani. Des plis profonds se creusaient, de la narine au coin des lèvres. La bouche était fine ; la lèvre inférieure avançait un peu. De maigres favoris, une barbe de faune, fourchue, peu épaisse, et longue de quatre à cinq pouces, encadraient les joues creusées aux pommettes saillantes.
 
 Dans l’ensemble de la physionomie, la tristesse, l’incertitude domine. C’est bien une figure du temps de Tasse, anxieuse, rongée de doutes. Ses yeux poignants inspirent, appellent la compassion.
 
@@ -167,7 +186,11 @@ Alors, il abdiqua. L’orgueil de la Renaissance, le magnifique orgueil de l’�
 … *Volta a quell’ amor divino*  
 *C’aperse a prender noi ’n croce le braccia.*
 
-Le cri fécond de l’*Ode à la Joie* ne fut pas poussé. Ce fut, jusqu’au dernier souffle, l’Ode à la Douleur et à la Mort qui délivre. Il fut vaincu tout entier.
+Le cri fécond de l’*Ode à la Joie* ne fut pas poussé. Ce
+
+Poésies,
+
+fut, jusqu’au dernier souffle, l’Ode à la Douleur et à la Mort qui délivre. Il fut vaincu tout entier.
 
 ⁂
 
@@ -302,8 +325,7 @@ J’ai voulu étaler ce sang aux yeux de tous, j’ai voulu faire flotter, au-de
 
 *Davide cholla fromba*  
 *e io choll’archo,* *Michelagniolo.*
-
-  
+Michelagniolo.
 
 Il naquit, le 6 mars 1475, à Caprese, en Casentin. Âpre pays, « air fin », rochers et bois de hêtres, que domine l’échine de l’Apennin osseux. Non loin, François d’Assise vit sur le Mont Alvernia paraître le Crucifié.
 
@@ -361,7 +383,9 @@ On conte que le gonfalonier Pier Soderini, venant voir la statue dont il avait d
 
 — Maintenant, dit Soderini, il me plaît beaucoup mieux. Vous lui avez donné la vie. »
 
-« Alors Michel-Ange descendit, et il rit silencieusement. »
+« Alors Michel-Ange descendit, et il rit silencieusement.
+
+sement. » »
 
 On croit lire ce mépris silencieux dans l’œuvre. C’est une force tumultueuse au repos. Elle est gonflée de dédain et de mélancolie. Elle étouffe dans les murs d’un musée. Il lui faut le plein air, « la lumière sur la place », comme disait Michel-Ange.
 
@@ -423,7 +447,13 @@ Michel-Ange s’entêtait. Il posait ses conditions. Il exigeait que Jules II lu
 
 Enfin, il fallut céder ; et, dans les derniers jours de novembre 1506, il se rendit en rechignant à Bologne, où Jules II, vainqueur, venait d’entrer par la brèche.
 
-« Un matin, Michel-Ange était allé entendre la messe à San Petronio. Le palefrenier du pape l’aperçut, le reconnut et le conduisit devant Jules II, qui était à table au palais des Seize. Le pape, irrité, lui dit : « C’était à toi de venir Nous chercher (à Rome) ; et tu as attendu que Nous vinssions te trouver (à Bologne) ! » — Michel-Ange s’agenouilla et demanda pardon à haute voix, disant qu’il n’avait pas agi par malice, mais par irritation, parce qu’il n’avait pu supporter d’être chassé, comme on avait fait. Le pape demeurait assis, la tête baissée, le visage enflammé de colère, quand un évêque, que Soderini avait envoyé pour prendre la défense de Michel-Ange, voulut s’interposer, et dit : « Que Votre Sainteté veuille bien ne pas faire attention à ses sottises : il a péché par ignorance. En dehors de leur art, les peintres sont tous de même. » Le pape, furieux, cria : « Tu lui dis une grossièreté, que Nous ne lui avons pas dite. L’ignorant, c’est toi !… Va-t-en, et que le diable t’emporte ! » — Et comme il ne s’en allait pas, les serviteurs du pape le jetèrent à coups de poing dehors. Alors, le pape, ayant déchargé sa colère sur l’évêque, fit approcher Michel-Ange, et lui pardonna. »
+« Un matin, Michel-Ange était allé entendre la messe à San Petronio. Le palefrenier du pape l’aperçut, le reconnut et le conduisit devant Jules II, qui était à table au palais des Seize. Le pape, irrité, lui dit : « C’était à toi de venir Nous chercher (à Rome) ; et tu as attendu que Nous vinssions te trouver (à Bologne) ! » — Michel-Ange s’agenouilla et demanda pardon à haute voix, disant qu’il n’avait pas agi par malice, mais par irritation, parce qu’il n’avait pu supporter d’être chassé, comme on avait fait. Le pape demeurait assis, la tête baissée, le visage enflammé de colère, quand un évêque, que Soderini avait envoyé pour prendre la défense de Michel-Ange, voulut s’interposer, et dit : « Que Votre Sainteté veuille bien ne pas faire attention à ses sottises : il a péché par ignorance. En dehors de leur art, les peintres sont tous de même. » Le pape, furieux, cria : « Tu lui dis une grossièreté, que Nous ne lui avons pas dite. L’ignorant, c’est toi !… Va-t-en, et que le
+Fin d'août 1506.
+Condivi. — Michel-Ange avait eu déjà l'idée d'aller en Turquie, en 1504; et, en 1519, il fut en relations avec « le seigneur
+d'Andrinople », qui lui demandait de venir exécuter pour lui des
+Turquie.
+
+diable t’emporte ! » — Et comme il ne s’en allait pas, les serviteurs du pape le jetèrent à coups de poing dehors. Alors, le pape, ayant déchargé sa colère sur l’évêque, fit approcher Michel-Ange, et lui pardonna. »
 
 Malheureusement, pour faire sa paix avec Jules II, il fallut en passer par ses caprices ; et la toute-puissante volonté avait de nouveau tourné. Il ne s’agissait plus du tombeau, mais d’une statue colossale de bronze, qu’il voulait se faire élever à Bologne. Michel-Ange en vain protesta « qu’il n’entendait rien à la fonte du bronze ». Il lui fallut l’apprendre ; et ce fut une vie de travail acharné. Il habitait une mauvaise chambre, avec un seul lit, où il couchait avec ses deux aides florentins, Lapo et Lodovico, et avec son fondeur Bernardino. Quinze mois se passèrent en ennuis de toutes sortes. Il se brouilla avec Lapo et Lodovico, qui le volaient.
 
@@ -482,6 +512,7 @@ Enfin le troisième frère, Buonarroto, employé à la maison de commerce des St
 Je voudrais bien savoir de ton ingratitude, lui écrit Michel-Ange, d’où tu tiens ton argent ; je voudrais bien savoir si tu tiens compte des 228 ducats que vous m’avez pris à la banque de Santa Maria Nuova, et de bien d’autres centaines de ducats que j’ai envoyées à la maison, et des peines et des soucis que j’ai eus pour vous entretenir. Je voudrais bien savoir si tu tiens compte de tout cela ! — Si tu avais assez d’intelligence pour reconnaître la vérité, tu ne dirais pas : « J’ai dépensé tant du mien », et tu ne serais pas venu me relancer ici, pour me tourmenter de tes affaires, sans te souvenir de toute ma conduite passée, à votre égard. Tu aurais dit : « Michel-Ange sait ce qu’il nous a écrit ; s’il ne le fait pas maintenant, c’est qu’il doit en être empêché par quelque chose que nous ne savons pas : soyons patients. » Quand un cheval court autant qu’il peut, il n’est pas bon de lui donner de l’éperon, pour qu’il coure plus qu’il ne peut. Mais vous ne m’avez jamais connu, et vous ne me connaissez pas. Dieu vous pardonne ! C’est lui qui m’a accordé la grâce de suffire à tout ce que j’ai fait pour vous aider. Mais vous ne le reconnaîtrez que quand vous ne m’aurez plus.
 
 Telle était l’atmosphère d’ingratitude et d’envie, où Michel-Ange se débattait, entre une famille indigne qui le harcelait et des ennemis acharnés qui l’épiaient, escomptant son échec. Et lui, pendant ce temps, accomplissait l’œuvre héroïque de la Sixtine. Mais au prix de quels efforts désespérés ! Peu s’en fallut qu’il abandonnât tout et s’enfuît de nouveau. Il croyait qu’il allait mourir. Il l’eût voulu peut-être.
+Lettres, août 1512.
 
 Le pape s’irritait de ses lenteurs et de son obstination à lui cacher son travail. Leurs caractères orgueilleux s’entrechoquaient comme des nuées d’orage. « Un jour, dit Condivi, Jules II lui ayant demandé quand il aurait fini la chapelle, Michel-Ange lui répondit, selon son habitude : « Quand je pourrai. » Le pape, furieux, le frappa de son bâton, en répétant : « Quand je pourrai ! Quand je pourrai ! » Michel-Ange courut chez lui et fit ses préparatifs pour quitter Rome. Mais Jules II lui dépêcha un envoyé, qui lui apporta 500 ducats, l’apaisa aussi bien qu’il put, et excusa le pape. Michel-Ange accepta les excuses. »
 
@@ -716,8 +747,9 @@ Enfin elles arrivèrent : va-t-il se mettre au travail, cette fois ? — Non. 
 Tant de peines ne réussissaient même point à assurer le transport des marbres. Sur six colonnes monolithiques envoyées à Florence, quatre se brisèrent en route, une à Florence même. Il était la dupe de ses ouvriers.
 
 À la fin, le pape et le cardinal de Médicis s’impatientèrent de tant de temps précieux, inutilement perdu au milieu des carrières et des chemins boueux. Le 10 mars 1520, un bref du pape délia Michel-Ange du contrat de 1518 pour la façade de Saint-Laurent. Michel-Ange n’en reçut avis que par l’arrivée à Pietrasanta des équipes d’ouvriers envoyés pour le remplacer. Il en fut cruellement blessé.
+lement blessé. «
 
-« Je ne compte pas au cardinal, dit-il, les trois ans que j’ai perdus ici. Je ne lui compte pas que je suis ruiné par cette œuvre de Saint-Laurent. Je ne lui compte pas le très grand affront que l’on m’a fait, en me donnant cette commande, et puis en me la retirant : et je ne sais pas seulement pourquoi ! Je ne lui compte pas tout ce que j’ai perdu et tout ce que j’ai dépensé… Et maintenant, cela peut se résumer ainsi : le pape Léon reprend la carrière avec les blocs taillés ; il me reste l’argent que j’ai en main : — 500 ducats ; — et l’on me rend ma liberté ! »
+Je ne compte pas au cardinal, dit-il, les trois ans que j’ai perdus ici. Je ne lui compte pas que je suis ruiné par cette œuvre de Saint-Laurent. Je ne lui compte pas le très grand affront que l’on m’a fait, en me donnant cette commande, et puis en me la retirant : et je ne sais pas seulement pourquoi ! Je ne lui compte pas tout ce que j’ai perdu et tout ce que j’ai dépensé… Et maintenant, cela peut se résumer ainsi : le pape Léon reprend la carrière avec les blocs taillés ; il me reste l’argent que j’ai en main : — 500 ducats ; — et l’on me rend ma liberté ! »
 
 Ce n’étaient pas ses protecteurs que Michel-Ange devait accuser : c’était lui-même, et il le savait bien. C’était là la pire douleur. Il se débattait contre lui-même. De 1515 à 1520, dans la plénitude de sa force, et débordant de génie, qu’avait-il fait ? — Le fade *Christ* de la Minerve, — une œuvre de Michel-Ange où Michel-Ange n’est pas ! — Encore ne put-il même pas l’achever.
 
@@ -1025,7 +1057,15 @@ Il était dans une convulsion d’esprit. Il tomba malade en juin 1531. Clément
 
 Il le protégea contre les importunités des Valori et des riches mendiants, qui venaient, selon l’habitude, quémander des œuvres d’art et imposer à Michel-Ange des commandes nouvelles. « Quand on te demande un tableau, lui faisait-il écrire, tu dois t’attacher ton pinceau au pied, faire quatre traits, et dire : « Le tableau est fait. » Il s’interposa entre Michel-Ange et les héritiers de Jules II, qui devenaient menaçants. En 1532, un quatrième contrat fut signé entre les représentants du duc d’Urbin et Michel-Ange, au sujet du tombeau : Michel-Ange promettait de faire un nouveau modèle du monument, très réduit, de le terminer en trois ans, et de payer tous les frais, ainsi que 2.000 ducats, pour tout ce qu’il avait reçu déjà de Jules II et de ses héritiers. « Il suffit qu’on trouve dans l’œuvre, écrivait Sébastien del Piombo à Michel-Ange, un peu de votre odeur » *(un poco del vostro odore)*. — Tristes conditions, puisque c’était la faillite de son grand projet, que Michel-Ange signait là, et qu’il lui fallut encore payer pour cela ! Mais d’année en année, c’était en vérité la faillite de sa vie, la faillite de la Vie, que Michel-Ange signait dans chacune de ses œuvres désespérées.
 
-Après le projet du monument de Jules II, le projet des tombeaux des Médicis s’écroula. Le 25 septembre 1534, Clément VII mourut. Michel-Ange, pour son bonheur, était alors absent de Florence. Depuis longtemps, il y vivait dans l’inquiétude ; car le duc Alexandre de Médicis le haïssait. Sans le respect qu’il avait pour le pape, il l’eût fait tuer. Son inimitié s’était encore accrue, depuis que Michel-Ange avait refusé de contribuer à l’asservissement de Florence en élevant une forteresse pour dominer la ville : — trait de courage, qui montre assez, chez cet homme craintif, la grandeur de son amour pour sa patrie. — Depuis ce temps, Michel-Ange s’attendait à tout de la part du duc ; et il ne dut son salut, quand Clément VII mourut, qu’au hasard qui fit qu’il se trouvait à ce moment hors de Florence. Il n’y retourna plus. Il ne devait plus la revoir. — Ce fut fini de la chapelle des Médicis, elle ne fut jamais achevée. Ce que nous connaissons sous ce nom n’a qu’un lointain rapport avec ce que Michel-Ange avait rêvé. À peine s’il nous en reste le squelette de la décoration murale. Non seulement Michel-Ange n’avait pas exécuté la moitié des statues, et les peintures qu’il projetait ; mais quand ses disciples s’efforcèrent plus tard de retrouver et de compléter sa pensée, il ne fut même plus capable de leur dire quelle elle avait été : tel était son renoncement à toutes ses entreprises, qu’il avait tout oublié.
+Après le projet du monument de Jules II, le projet des tombeaux des Médicis s’écroula. Le 25 septembre 1534, Clément VII mourut. Michel-Ange, pour son bonheur, était alors absent de Florence. Depuis longtemps, il y vivait dans l’inquiétude ; car le duc Alexandre de Médicis le haïssait. Sans le respect qu’il avait pour le pape, il l’eût fait tuer. Son inimitié s’était encore accrue, depuis que Michel-Ange avait refusé de contribuer à l’asservissement de Florence en élevant une forteresse pour dominer la ville : — trait de courage, qui montre assez, chez cet homme craintif, la grandeur
+ne s'agissait plus que de livrer pour le tombeau, qui de-
+à non finies. (Sans doute, Moïse, la Victoire, les Esclaves, et les figures
+Maintes fois, Clément VII dut prendre la défense de Michel- ni:
+à Ange contre son neveu, le duc Alexandre. Sébastien del Piombo
+raconte à Michel-Ange une scène de ce genre, où « le pape parla
+avec tant de véhémence, de fureur et de ressentiment, en termes
+
+de son amour pour sa patrie. — Depuis ce temps, Michel-Ange s’attendait à tout de la part du duc ; et il ne dut son salut, quand Clément VII mourut, qu’au hasard qui fit qu’il se trouvait à ce moment hors de Florence. Il n’y retourna plus. Il ne devait plus la revoir. — Ce fut fini de la chapelle des Médicis, elle ne fut jamais achevée. Ce que nous connaissons sous ce nom n’a qu’un lointain rapport avec ce que Michel-Ange avait rêvé. À peine s’il nous en reste le squelette de la décoration murale. Non seulement Michel-Ange n’avait pas exécuté la moitié des statues, et les peintures qu’il projetait ; mais quand ses disciples s’efforcèrent plus tard de retrouver et de compléter sa pensée, il ne fut même plus capable de leur dire quelle elle avait été : tel était son renoncement à toutes ses entreprises, qu’il avait tout oublié.
 
 ⁂
 

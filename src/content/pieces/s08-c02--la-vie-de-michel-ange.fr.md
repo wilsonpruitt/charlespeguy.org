@@ -5,7 +5,7 @@ lang: fr
 title: La vie de Michel-Ange
 author: romain-rolland
 isAvertissement: false
-wordCount: 24524
+wordCount: 24423
 sourceProvenance: "Wikisource (Vie_de_Michel-Ange, status=proofread); pulled 2026-05-27"
 ---
 
@@ -49,6 +49,7 @@ Tommaso dei Cavalieri, gentilhomme romain, jeune et passionné pour l’art ; i
 Varchi ajoute :
 
 Quand je vis à Rome messer Tommaso Cavalieri, il avait non seulement une incomparable beauté, mais tant de grâce de manières, un esprit si distingué et une si noble conduite, qu’il méritait bien d’être aimé, d’autant plus qu’on le connaissait davantage.
+naissait davantage.
 
 Michel-Ange le rencontra à Rome, dans l’automne de 1532. La première lettre, par laquelle Cavalieri répondit aux déclarations enflammées de Michel-Ange, est pleine de dignité :
 
@@ -58,7 +59,16 @@ Votre tout dévoué, Thomao Cavaliere.
 
 Cavalieri semble avoir toujours gardé ce ton d’affection respectueuse et réservée. Il resta fidèle à Michel-Ange jusqu’à sa dernière heure, à laquelle il assista. Il conserva sa confiance ; il était le seul qui passât pour avoir de l’influence sur lui, et il eut le rare mérite d’en user toujours pour le bien et la grandeur de son ami. Ce fut lui qui décida Michel-Ange à terminer le modèle en bois de la coupole de Saint-Pierre. Ce fut lui qui nous conserva les plans de Michel-Ange pour la construction du Capitole, et qui travailla à les réaliser. Ce fut lui enfin, qui, après la mort de Michel-Ange, veilla à l’exécution de ses volontés.
 
-Mais l’amitié de Michel-Ange pour lui était comme une folie d’amour. Il lui écrivait des lettres délirantes. Il s’adressait à son idole, le front dans la poussière. Il l’appelle « un puissant génie,… un miracle,… la lumière de notre siècle » ; il le supplie « de ne pas le mépriser, parce qu’il ne peut se comparer à lui, à qui personne n’est égal ». Il lui fait don de tout son présent, de tout son avenir ; et il ajoute :
+Mais l’amitié de Michel-Ange pour lui était comme une folie d’amour. Il lui écrivait des lettres délirantes. Il s’adressait à son idole, le front dans la poussière. Il l’appelle « un puissant génie,… un miracle,… la lumière de notre siècle » ; il le supplie « de ne pas le mépriser, parce qu’il ne peut se comparer à lui, à qui personne
+vier 1533).
+Voir surtout la réponse que fit Michel-Ange à la première
+lettre de Cavalieri,le jour même où il la reçut (premier janvier 1533).
+On a de cette lettre trois brouillons fiévreux. Dans un post-scriptum
+à un de ces brouillons, Michel-Ange écrit : « Il serait bien permis
+de donner le nom des choses dont un homme fait présent à celui
+qui les reçoit; mais par égard aux convenances, cela n'arrive pas À
+
+n’est égal ». Il lui fait don de tout son présent, de tout son avenir ; et il ajoute :
 
 Ce m’est une douleur infinie de ne pouvoir vous donner aussi mon passé, pour pouvoir vous servir plus longtemps ; car l’avenir sera court : je suis trop vieux… Je ne crois pas que rien puisse détruire notre amitié, bien que je parle d’une façon très présomptueuse ; car je suis infiniment au-dessous de vous.… Je pourrais aussi bien oublier votre nom que la nourriture dont je vis ; oui, je pourrais plutôt oublier la nourriture dont je vis, et qui soutient seulement le corps, sans plaisir, que votre nom qui nourrit le corps et l’âme, et les remplit d’une telle douceur, qu’aussi longtemps que je pense à vous, je ne sens ni souffrance, ni crainte de la mort. — Mon âme est dans les mains de celui à qui je l’ai donnée… Si je devais cesser de penser à lui, je crois que je tomberais mort sur-le-champ.
 
@@ -66,13 +76,25 @@ Il fit à Cavalieri de superbes présents :
 
 D’étonnants dessins, des têtes merveilleuses au crayon rouge et noir, qu’il avait faits dans l’intention de lui apprendre à dessiner. Puis, il dessina pour lui un Ganymède porté au ciel par l’aigle de Zeus, un Tityos avec le vautour se nourrissant de son cœur, la Chute de Phaéton dans le Pô, avec le char du Soleil et une Bacchanale d’enfants : toutes œuvres de la plus rare beauté et d’une perfection inimaginable.
 
-Il lui envoyait aussi des sonnets, admirables parfois, souvent obscurs, dont certains furent bientôt récités dans les cercles littéraires et connus de toute l’Italie. On a dit du sonnet suivant qu’il était « la plus belle poésie lyrique de l’Italie, au seizième siècle » :
+Il lui envoyait aussi des sonnets, admirables parfois, souvent obscurs, dont certains furent bientôt récités
+Lettre de Michel-Ange à Sébastien del Piombo.
+Vasari.
+
+dans les cercles littéraires et connus de toute l’Italie. On a dit du sonnet suivant qu’il était « la plus belle poésie lyrique de l’Italie, au seizième siècle » :
 
 Avec vos beaux yeux je vois une douce lumière, que je ne peux plus voir avec mes yeux aveugles. Vos pieds m’aident à porter un fardeau, que mes pieds perclus ne peuvent plus soutenir. Par votre esprit, au ciel je me sens élevé. En votre volonté est toute ma volonté. Mes pensées se forment dans votre cœur, et mes paroles dans votre souffle. Abandonné à moi-même, je suis comme la lune, que l’on ne peut voir au ciel qu’autant que le soleil l’éclaire.
 
 Plus célèbre encore est cet autre sonnet, un des plus beaux chants qu’on ait jamais écrits en l’honneur de l’amitié parfaite :
 
-Si un chaste amour, si une piété supérieure, si une fortune égale existe entre deux amants, si le sort cruel qui frappe l’un frappe aussi l’autre, si un seul esprit, si une seule volonté gouverne deux cœurs, si une âme en deux corps s’est faite éternelle, emportant tous les deux au ciel avec les mêmes ailes, si l’amour d’un seul coup, de sa flèche dorée, perce et brûle les entrailles de tous deux à la fois, si l’un aime l’autre, et si aucun ne s’aime soi-même, s’ils mettent tous les deux leur plaisir et leur joie à aspirer à la même fin tous deux, si mille et mille amours ne seraient pas la centième partie de l’amour, de la foi qui les lie, un mouvement de dépit pourra-t-il rompre jamais et dénouer un tel lien ?
+Si un chaste amour, si une piété supérieure, si une fortune égale existe entre deux amants, si le sort cruel qui frappe l’un frappe aussi l’autre, si un seul esprit, si une seule volonté gouverne deux cœurs, si une âme en deux corps s’est faite éternelle, emportant tous les deux au ciel avec les mêmes ailes, si l’amour d’un seul coup, de sa flèche dorée, perce et brûle les entrailles de tous deux à la fois, si
+tous : « Ah! mon ami Donato! Noire Cecchino est mort. Tout
+lettre consolante : mon chagrin m'a perdu l'esprit. Patience!
+vis avec mille et mille morts en chaque heure. O Dieu! Comme la
+1544) — « Dans mon sein, je portais mille âmes d'amants », fait
+dire Michel-Ange à Cecchino dans une de ses épigrammes funé-
+raires. (Poésies, édition Frey,
+
+l’un aime l’autre, et si aucun ne s’aime soi-même, s’ils mettent tous les deux leur plaisir et leur joie à aspirer à la même fin tous deux, si mille et mille amours ne seraient pas la centième partie de l’amour, de la foi qui les lie, un mouvement de dépit pourra-t-il rompre jamais et dénouer un tel lien ?
 
 Cet oubli de soi, ce don ardent de tout son être qui se fond dans l’être aimé, n’eut pas toujours cette sérénité. La tristesse reprenait le dessus ; et l’âme, possédée par l’amour, se débattait en gémissant.
 
@@ -113,7 +135,12 @@ Elle appelait la mort, comme une délivrance. — Elle mourut, le 25 février 15
 
 ⁂
 
-Ce fut à l’époque où elle était le plus pénétrée du libre mysticisme de Valdès et d’Ochino qu’elle fit la connaissance de Michel-Ange. Cette femme, triste et tourmentée, qui avait toujours besoin d’un guide sur qui s’appuyer, n’avait pas moins besoin d’un être plus faible et plus malheureux qu’elle, pour dépenser sur lui tout l’amour maternel dont son cœur était plein. Elle s’appliqua à cacher son trouble à Michel-Ange. Sereine en apparence, réservée, un peu froide, elle lui transmit la paix qu’elle demandait à d’autres. Leur amitié, ébauchée vers 1535, fut intime à partir de l’automne de 1538, et toute construite en Dieu. Vittoria avait quarante-six ans : il en avait soixante-trois. Elle habitait à Rome, au cloître de San-Silvestro in Capite, au-dessous de Monte Pincio. Michel-Ange habitait près de Monte Cavallo. Ils se réunissaient le dimanche dans l’église San-Silvestro au Monte Cavallo. Le frère Ambrogio Caterino Politi leur lisait les épîtres de saint Paul, qu’ils discutaient ensemble. Le peintre portugais François de Hollande nous a conservé le souvenir de ces entretiens dans ses quatre *Dialogues sur la Peinture*. Ils sont le vivant tableau de cette amitié grave et tendre.
+Ce fut à l’époque où elle était le plus pénétrée du libre mysticisme de Valdès et d’Ochino qu’elle fit la connaissance de Michel-Ange. Cette femme, triste et tourmentée, qui avait toujours besoin d’un guide sur qui s’appuyer, n’avait pas moins besoin d’un être plus faible et plus malheureux qu’elle, pour dépenser sur lui tout l’amour maternel dont son cœur était plein. Elle s’appliqua à cacher son trouble à Michel-Ange. Sereine en apparence, réservée, un peu froide, elle lui transmit la paix qu’elle demandait à d’autres. Leur amitié, ébauchée vers 1535, fut intime à partir de
+
+1543). — Voir sur Vittoria Colonna l'ouvrage d'Alfred de
+et le second volume du Michelangelo de Thode.
+
+l’automne de 1538, et toute construite en Dieu. Vittoria avait quarante-six ans : il en avait soixante-trois. Elle habitait à Rome, au cloître de San-Silvestro in Capite, au-dessous de Monte Pincio. Michel-Ange habitait près de Monte Cavallo. Ils se réunissaient le dimanche dans l’église San-Silvestro au Monte Cavallo. Le frère Ambrogio Caterino Politi leur lisait les épîtres de saint Paul, qu’ils discutaient ensemble. Le peintre portugais François de Hollande nous a conservé le souvenir de ces entretiens dans ses quatre *Dialogues sur la Peinture*. Ils sont le vivant tableau de cette amitié grave et tendre.
 
 La première fois que François de Hollande alla à l’église San-Silvestro, il y trouva la marquise de Pescara, avec quelques amis, écoutant la lecture pieuse. Michel-Ange n’était point là. Quand l’Épître fut finie, l’aimable femme dit, en souriant, à l’étranger :
 
@@ -157,13 +184,29 @@ Puis, l’entretien passe aux plus hauts sujets de l’art, que la marquise trai
 
 Ainsi le jour s’écoule, en ces conversations vraiment sacrées, d’une sérénité majestueuse, dans le cadre de l’église San-Silvestro, à moins que les amis ne préfèrent continuer l’entretien dans le jardin, que nous décrit François de Hollande, « près de la fontaine, à l’ombre des buissons de lauriers, assis sur un banc de pierre adossé à un mur tout tapissé de lierre », d’où ils dominaient Rome, se déroulant à leurs pieds.
 
-Ces beaux entretiens ne durèrent malheureusement point. La crise religieuse par laquelle passait la marquise de Pescara les rompit brusquement. En 1541, elle quitta Rome, pour s’enfermer dans un cloître, à Orvieto, puis à Viterbe.
+Ces beaux entretiens ne durèrent malheureusement
+
+Troisième partie. — Le jour de cet entretien, Octave Far- ;
+neveu de Paul III, épousait Marguerite, veuve d'Alexandre à
+de Médicis. A cette occasion, un cortège triomphal, — douze chars
+
+point. La crise religieuse par laquelle passait la marquise de Pescara les rompit brusquement. En 1541, elle quitta Rome, pour s’enfermer dans un cloître, à Orvieto, puis à Viterbe.
 
 Mais souvent elle partait de Viterbe, et elle venait à Rome, uniquement pour voir Michel-Ange. Il était épris de son divin esprit, et elle le lui rendait bien. Il reçut d’elle et garda beaucoup de lettres, pleines d’un chaste et très doux amour, et telles que cette âme noble pouvait les écrire.
 
 Sur son désir, *ajoute Condivi*, il exécuta un Christ nu, qui, détaché de la croix, tomberait comme un cadavre inerte, aux pieds de sa sainte mère, si deux anges ne le soutenaient par les bras. Elle est assise sous la croix ; son visage pleure et souffre ; et, les deux bras ouverts, elle lève les mains au ciel. Sur le bois de la croix, on lit ces mots : *Non vi si pensa quanto sangue costa*. — Par amour pour Vittoria, Michel-Ange dessina aussi Jésus-Christ en croix, non pas mort, comme on le représente d’habitude, mais vivant, le visage tourné vers son Père, et criant : « Eli ! Eli ! » Le corps ne s’abandonne pas, sans volonté ; il se tord et se crispe dans les dernières souffrances de l’agonie.
 
-Peut-être Vittoria a-t-elle également inspiré les deux dessins sublimes de *la Résurrection*, qui sont au Louvre et au British Museum. — Dans celui du Louvre, le Christ herculéen a rejeté avec furie la lourde dalle du tombeau ; il a encore une jambe dans la fosse, et, la tête levée, les bras levés, il se précipite vers le ciel, dans un élan de passion, qui rappelle un des *Captifs* du Louvre. Retourner à Dieu ! Quitter ce monde, ces hommes, qu’il ne regarde même pas, et qui rampent à ses pieds, stupides, épouvantés ! S’arracher au dégoût de cette vie, enfin, enfin !… — Le dessin du British Museum a plus de sérénité. Le Christ est sorti du tombeau : il plane, son corps vigoureux flotte dans l’air qui le caresse ; les bras croisés, la tête renversée en arrière, les yeux fermés, en extase, il monte dans la lumière, comme un rayon de soleil.
+Peut-être Vittoria a-t-elle également inspiré les deux dessins sublimes de *la Résurrection*, qui sont au Louvre et au British Museum. — Dans celui du Louvre,
+fuir le tumulte de Rome, pour s'abriter dans ce port tranquille
+Condivi.
+Ce ne sont pas, à dire vrai, les lettres que nous avons conservées
+de Vittoria, et qui sont nobles sans doute, mais un peu froides.
+dons plus que cinq lettres, d'Orvieto et de Viterbe, et trois lettres,
+de Rome, entre 1539 et 1541.
+Reproduit dans le Michel-Ange de la collection des Maitres
+de PArt.
+
+le Christ herculéen a rejeté avec furie la lourde dalle du tombeau ; il a encore une jambe dans la fosse, et, la tête levée, les bras levés, il se précipite vers le ciel, dans un élan de passion, qui rappelle un des *Captifs* du Louvre. Retourner à Dieu ! Quitter ce monde, ces hommes, qu’il ne regarde même pas, et qui rampent à ses pieds, stupides, épouvantés ! S’arracher au dégoût de cette vie, enfin, enfin !… — Le dessin du British Museum a plus de sérénité. Le Christ est sorti du tombeau : il plane, son corps vigoureux flotte dans l’air qui le caresse ; les bras croisés, la tête renversée en arrière, les yeux fermés, en extase, il monte dans la lumière, comme un rayon de soleil.
 
 Ainsi Vittoria rouvrit à l’art de Michel-Ange le monde de la foi. Elle fit plus encore : elle donna l’essor à son génie poétique, que l’amour de Cavalieri avait réveillé. Non seulement elle l’éclaira sur les révélations religieuses, dont il avait l’obscur pressentiment ; mais, comme l’a montré Thode, elle lui donna l’exemple de les chanter dans ses vers. C’est dans les premiers temps de leur amitié que parurent les premiers *Sonnets spirituels* de Vittoria. Elle les envoyait à son ami, à mesure qu’elle les écrivait.
 
@@ -171,7 +214,17 @@ Il y puisait une douceur consolante, une vie nouvelle. Un beau sonnet, qu’il l
 
 Bienheureux esprit qui, par un ardent amour, retiens en vie mon vieux cœur, près de mourir, et qui, parmi tes biens et tes plaisirs, me distingues seul entre tant de plus nobles êtres, — telle tu apparus autrefois à mes yeux, telle maintenant à mon âme tu te montres, afin de me consoler… C’est pourquoi, recevant ce bienfait de toi qui penses à moi dans mes soucis, je t’écris pour te remercier. Car ce serait grande présomption et grand honte, si je prétendais te donner de misérables peintures en échange de tes créations belles et vivantes.
 
-Dans l’été de 1544, Vittoria revint habiter à Rome, au cloître Santa Anna, et elle y resta jusqu’à sa mort. Michel-Ange allait la voir. Elle pensait affectueusement à lui, elle cherchait à mettre un peu d’agrément et de confort dans sa vie, à lui faire en secret quelques petits cadeaux. Mais l’ombrageux vieillard, « qui ne voulait accepter de présents de personne », même de ceux qu’il aimait le mieux, refusait de lui faire ce plaisir.
+Dans l’été de 1544, Vittoria revint habiter à Rome, au cloître Santa Anna, et elle y resta jusqu’à sa mort. Michel-Ange allait la voir. Elle pensait affectueusement à lui, elle cherchait à mettre un peu d’agrément et de confort dans sa vie, à lui faire en secret quelques petits cadeaux. Mais l’ombrageux vieillard, « qui ne voulait
+
+1544. Venise.
+« Je possède un petit livre en parchemin, dont elle m'a fait
+présent, il y a quelque dix ans, écrit Michel-Ange à Fattucci, le es
+mars 1551. Il contient cent trois sonnets, non compris les
+quarante sur papier, qu'elle m'envoya de Viterbe: je les ai fait relier à
+dans le même petit livre. J'ai aussi beaucoup de lettres qu'elle à
+d'Orvieto et de Viterbe. Voilà ce que je possède d'elle. »
+
+accepter de présents de personne », même de ceux qu’il aimait le mieux, refusait de lui faire ce plaisir.
 
 Elle mourut. Il la vit mourir, et il dit ce mot touchant, qui montre quelle chaste réserve avait gardée leur grand amour :
 
@@ -183,7 +236,15 @@ Elle mourut. Il la vit mourir, et il dit ce mot touchant, qui montre quelle chas
 
 Il écrivit sur cette mort deux sonnets. L’un, tout imprégné de l’esprit platonicien, est d’une rude préciosité, d’un idéalisme halluciné ; il semble une nuit sillonnée d’éclairs. Michel-Ange compare Vittoria au marteau du sculpteur divin, qui fait jaillir de la matière les sublimes pensées :
 
-Si mon rude marteau façonne les durs rochers tantôt à une image et tantôt à une autre, c’est de la main qui le tient, le conduit et le guide, qu’il reçoit le mouvement ; il va, poussé par une force étrangère. Mais le marteau divin qui dans le ciel se dresse, crée sa propre beauté et la beauté des autres par son unique force. Aucun autre marteau ne peut se créer sans marteau ; celui-là seul fait vivre tous les autres. Et parce que le coup qu’il frappe sur l’enclume est d’autant plus fort que le marteau se lève plus haut dans la forge, celui-là s’est levé au-dessus de moi, jusqu’au ciel. C’est pourquoi il mènera mon œuvre à bonne fin, si la forge divine lui prête maintenant son aide. Jusqu’ici, sur la terre, il était seul.
+Si mon rude marteau façonne les durs rochers tantôt à une image et tantôt à une autre, c’est de la main qui le tient, le conduit et le guide, qu’il reçoit le mouvement ; il va, poussé par une force étrangère. Mais le marteau divin qui dans le ciel se dresse, crée sa propre beauté et la beauté des autres par son unique force. Aucun autre marteau ne peut se
+chers amis, Luigi del Riccio, parce que celui-ci lui faisait des pré-
+sents, malgré lui :
+« Je suis plus oppressé, lui écrit-il, par ton extrême bonté, que
+et l'autre moins, alors on en vient au combat; et si l'un est vain-
+queur, l'autre ne le pardonne pas. »
+Condivi.
+
+créer sans marteau ; celui-là seul fait vivre tous les autres. Et parce que le coup qu’il frappe sur l’enclume est d’autant plus fort que le marteau se lève plus haut dans la forge, celui-là s’est levé au-dessus de moi, jusqu’au ciel. C’est pourquoi il mènera mon œuvre à bonne fin, si la forge divine lui prête maintenant son aide. Jusqu’ici, sur la terre, il était seul.
 
 L’autre sonnet est plus tendre, et proclame la victoire de l’amour sur la mort :
 
@@ -209,7 +270,19 @@ Heureusement pour lui, après sa chute, maître Baccio Rontini de Florence, son 
 
 Comme autrefois Jules II, Paul III venait voir peindre Michel-Ange, et donnait son avis. Il était accompagné de son maître des cérémonies, Biagio da Cesena. Un jour, il demanda à ce dernier ce qu’il pensait de l’œuvre. Biagio, qui était, dit Vasari, une très scrupuleuse personne, déclara qu’il était souverainement inconvenant d’avoir représenté en un lieu aussi solennel tant de nudités indécentes ; c’était là, ajoutait-il, une peinture bonne à décorer une salle de bains, ou une auberge. Michel-Ange, indigné, portraitura de mémoire Biagio, après qu’il fut sorti ; il le représenta dans l’Enfer, sous la forme de Minos, avec un grand serpent enroulé autour des jambes, au milieu d’une montagne de diables. Biagio se plaignit au pape. Paul III se moqua de lui : « Si encore, lui dit-il, Michel-Ange t’avait mis au Purgatoire, j’aurais pu faire quelque chose pour te sauver ; mais il t’a placé en Enfer ; et là, je ne peux rien : en Enfer, il n’y a aucune rédemption. »
 
-Biagio ne fut pas le seul à trouver indécentes les peintures de Michel-Ange. L’Italie se faisait prude ; et le temps n’était pas loin où Véronèse allait être traduit devant l’Inquisition pour l’inconvenance de sa *Cène chez Simon*. Il ne manqua pas de gens pour crier au scandale, devant *le Jugement Dernier*. Celui qui cria le plus fort fut l’Arétin. Le maître pornographe entreprit de donner des leçons de décence au chaste Michel-Ange. Il lui écrivit une lettre de Tartuffe impudent. Il l’accusait de représenter « des choses à faire rougir une maison de débauche », et il le dénonçait pour impiété à l’Inquisition naissante ; « car ce serait un moindre crime de ne pas croire, disait-il, que d’attenter ainsi à la foi chez autrui ». Il engageait le pape à détruire la fresque. Il mêlait à ses dénonciations de luthéranisme d’ignobles insinuations contre les mœurs de Michel-Ange ; et, pour achever, il l’accusait d’avoir volé Jules II. À cette infâme lettre de chantage, où tout ce qu’il y avait de plus profond dans l’âme de Michel-Ange : — sa piété, son amitié, son sentiment de l’honneur, — était sali et outragé, — à cette lettre, que Michel-Ange ne put lire sans rire de mépris et sans pleurer de honte, il ne répondit rien. Sans doute en pensa-t-il ce qu’il disait de certains ennemis, dans son dédain écrasant : « qu’il ne valait pas la peine de les combattre ; car la victoire sur eux n’a aucune importance ». — Et quand les idées de l’Arétin et de Biagio sur son *Jugement Dernier* eurent gagné du terrain, il ne fit rien pour répondre, rien pour les arrêter. Il ne dit rien, quand son œuvre fut traitée d’ « ordure luthérienne ». Il ne dit rien, quand Paul IV voulut jeter à bas la fresque. Il ne dit rien, quand, sur l’ordre du pape, Daniel de Volterre « culotta » ses héros. — On lui demanda son avis. Il répondit sans colère, avec un mélange d’ironie et de pitié : « Dites au pape que c’est là une petite chose, qu’il est bien facile de mettre en ordre. Que Sa Sainteté veille seulement à mettre le monde en ordre : arranger une peinture ne coûte pas grand peine. » — Il savait dans quelle ardente foi il avait accompli cette œuvre, parmi les religieux entretiens de Vittoria Colonna, et sous l’égide de cette âme immaculée. Il eût rougi de défendre la chaste nudité de ses pensées héroïques contre les sales soupçons et les sous-entendus des hypocrites et des cœurs bas.
+Biagio ne fut pas le seul à trouver indécentes les peintures de Michel-Ange. L’Italie se faisait prude ; et le temps n’était pas loin où Véronèse allait être traduit devant l’Inquisition pour l’inconvenance de sa *Cène chez Simon*. Il ne manqua pas de gens pour crier au scandale, devant *le Jugement Dernier*. Celui qui cria le plus fort fut l’Arétin. Le maître pornographe entreprit de donner des leçons de décence au chaste Michel-Ange. Il lui écrivit une lettre de Tartuffe impudent. Il l’accusait de représenter « des choses à faire rougir une maison de débauche », et il le dénonçait pour impiété à l’Inquisition naissante ; « car ce serait un moindre crime de ne pas croire, disait-il, que d’attenter ainsi à la foi chez autrui ». Il engageait le pape à détruire la fresque. Il mêlait à ses dénonciations de luthéranisme d’ignobles insinuations contre les mœurs de Michel-Ange ; et, pour achever, il l’accusait d’avoir volé Jules II. À cette infâme lettre de chantage, où tout ce qu’il y avait de plus profond dans l’âme de Michel-Ange : — sa piété, son amitié, son sentiment de l’honneur, — était sali et outragé, — à cette lettre, que Michel-Ange ne put lire sans rire de mépris et sans pleurer de honte, il ne répondit rien. Sans doute en pensa-t-il ce qu’il disait de certains ennemis, dans son dédain écrasant : « qu’il ne valait pas la peine de les combattre ; car la victoire sur eux n’a aucune importance ». — Et quand les idées de l’Arétin et de Biagio sur son *Jugement Dernier* eurent gagné du terrain, il ne fit rien pour répondre, rien pour les arrêter. Il ne dit rien, quand son œuvre fut traitée d’ « ordure luthérienne ». Il ne dit rien, quand Paul IV voulut jeter à bas la fresque. Il ne dit rien, quand, sur l’ordre du pape, Daniel de Volterre « culotta » ses héros. — On lui demanda son avis. Il répondit sans colère, avec un mélange d’ironie et de pitié : « Dites au pape que c’est là une petite chose, qu’il est bien facile de mettre en ordre. Que
+
+Ce chantage s'étale impudemment. A la fin de cette lettre de ;
+menaces, après avoir rappelé à Michel-Ange ce qu'il attendait,
+de lui : — des présents, — l'Arétin ajoute ce post-scriptum :
+« A présent que j'ai un peu déchargé ma colère, et que je vous
+Par un Florentin, en 1549.
+En 1596, Clément VII voulut aussi faire effacer le Jugement.
+Michel-Ange. Un autre de ses amis, le sculpteur
+condamna le scandale de ces représentations nues. — Michel-Ange
+ne fut donc même pas soutenu en cette occasion par ses disciples.
+
+Sa Sainteté veille seulement à mettre le monde en ordre : arranger une peinture ne coûte pas grand peine. » — Il savait dans quelle ardente foi il avait accompli cette œuvre, parmi les religieux entretiens de Vittoria Colonna, et sous l’égide de cette âme immaculée. Il eût rougi de défendre la chaste nudité de ses pensées héroïques contre les sales soupçons et les sous-entendus des hypocrites et des cœurs bas.
 
 Quand la fresque de la Sixtine fut terminée, Michel-Ange crut enfin avoir le droit d’achever le monument de Jules II. Mais le pape insatiable exigea que le vieillard de soixante-dix ans peignît les fresques de la Chapelle Pauline. Peu s’en fallut qu’il ne mît la main sur quelques-unes des statues destinées au tombeau de Jules II, afin de les faire servir à l’ornement de sa propre chapelle. Michel-Ange dut s’estimer heureux qu’on lui permît de signer un cinquième et dernier contrat avec les héritiers de Jules II. Par ce contrat, il livrait ses statues achevées, et payait deux sculpteurs pour terminer le monument : moyennant quoi, il était déchargé de toute autre obligation pour toujours.
 
@@ -431,8 +504,12 @@ Il s’y trouva aux prises avec de nombreux ennemis : « la secte de San Gallo
 Une coalition se forma contre lui. Elle eut pour chef l’effronté Nanni di Baccio Bigio, un architecte, que Vasari accuse d’avoir volé Michel-Ange, et qui visait à le supplanter. On répandit le bruit que Michel-Ange n’entendait rien à l’architecture, qu’il gaspillait l’argent et ne faisait que détruire l’œuvre de son prédécesseur. Le Comité d’administration du bâtiment, prenant lui-même parti contre son architecte, provoqua en 1551 une enquête solennelle, présidée par le pape ; les inspecteurs et les ouvriers vinrent y déposer contre Michel-Ange, avec l’appui des cardinaux Salviati et Cervini. Michel-Ange daigna à peine se justifier : il refusa toute discussion. — « Je ne suis pas obligé, dit-il au cardinal Cervini, de vous communiquer, à vous, ou à qui que ce soit, ce que je dois ou veux faire. Votre affaire est de surveiller les dépenses. Le reste ne regarde que moi. » — Jamais son orgueil intraitable ne consentit à faire part de ses projets à personne. À ses ouvriers qui se plaignaient, il répondait : « Votre affaire est de maçonner, de tailler, de menuiser, de faire votre métier, et d’exécuter mes ordres. Quant à savoir ce que j’ai dans l’esprit, vous ne l’apprendrez jamais : car ce serait contre ma dignité. »
 
 Contre les haines, que de tels procédés soulevaient, il n’eût pu se soutenir un instant sans la faveur des papes. Aussi, lorsque mourut Jules III, et que le cardinal Cervini devint pape, Michel-Ange fut sur le point de quitter Rome. Mais Marcel II ne fit que passer sur le trône ; et Paul IV lui succéda. De nouveau assuré de la protection souveraine, Michel-Ange continua de lutter. Il se fût cru déshonoré, et il eût craint pour son salut, s’il avait abandonné l’œuvre.
+A la fin de l'enquête de 1551, Michel-Ange, se tournant vers
+mon gain! Si les ennuis que j'endure ne servent pas à mon âme,
+je perds mon temps et ma peine. » — Le pape qui l'aimait, lui mit
+à pour ton âme et pour ton corps. Sois sans crainte! » (Vasari) «
 
-« Contre ma volonté, j’en ai été chargé, dit-il. Voici huit ans que je m’y épuise en vain, au milieu de tous les ennuis et de toutes les fatigues. Maintenant que la construction est assez avancée pour que l’on puisse commencer à voûter la coupole, mon départ de Rome serait la ruine de l’œuvre, un grand affront pour moi, et, pour mon âme, un très grand péché. »
+Contre ma volonté, j’en ai été chargé, dit-il. Voici huit ans que je m’y épuise en vain, au milieu de tous les ennuis et de toutes les fatigues. Maintenant que la construction est assez avancée pour que l’on puisse commencer à voûter la coupole, mon départ de Rome serait la ruine de l’œuvre, un grand affront pour moi, et, pour mon âme, un très grand péché. »
 
 Ses ennemis ne désarmaient point ; et la lutte, un moment, prit un caractère tragique. En 1563, l’aide le plus dévoué de Michel-Ange à Saint-Pierre, Pier Luigi Gaeta, fut jeté en prison, sous la fausse accusation de vol ; et le chef des travaux, Cesare da Casteldurante, fut poignardé. Michel-Ange répondit, en nommant à la place de Cesare, Gaeta. Le Comité d’administration chassa Gaeta, et nomma l’ennemi de Michel-Ange, Nanni di Baccio Bigio. Michel-Ange, hors de lui, ne vint plus à Saint-Pierre. On fit courir le bruit qu’il se démettait de ses fonctions ; et le Comité lui donna pour suppléant Nanni, qui trancha aussitôt du maître. Il comptait finir par lasser le vieux homme de quatre-vingt-huit ans, malade et moribond. Il ne connaissait pas son adversaire. Michel-Ange, sur-le-champ, alla trouver le pape ; il menaça de quitter Rome, si justice ne lui était faite. Il exigea une nouvelle enquête, convainquit Nanni d’incapacité et de mensonge, et le fit chasser. C’était en septembre 1563, quatre mois avant sa mort. — Ainsi, jusqu’à la dernière heure, il eut à lutter contre la jalousie et contre la haine.
 
@@ -442,9 +519,25 @@ Ne le plaignons pas. Il savait se défendre ; et, mourant, il était capable, �
 
 En dehors de la grande œuvre de Sant-Pierre, d’autres travaux d’architecture occupèrent la fin de sa vie : le Capitole, l’église Santa Maria degli Angeli, l’escalier de la *Laurenziana* de Florence, la Porta Pia, et surtout l’église San Giovanni dei Fiorentini, — dernier de ses grands projets, avorté comme les autres.
 
-Les Florentins l’avaient prié d’élever l’église de leur nation à Rome ; le duc Cosme, lui-même, lui écrivit une lettre flatteuse, à ce sujet ; et Michel-Ange, soutenu par son amour pour Florence, entreprit l’œuvre avec un enthousiasme juvénile. Il dit à ses compatriotes « que s’ils exécutaient son plan, ni les Romains, ni les Grecs n’auraient jamais rien eu de semblable : — paroles, dit Vasari, telles qu’il n’en sortit jamais de sa bouche, ni avant, ni après ; car il était extrêmement modeste ». Les Florentins acceptèrent le plan, sans rien y changer. Un ami de Michel-Ange, Tiberio Calcagni, exécuta, sous sa direction, un modèle en bois de l’église : — « c’était une œuvre d’un art si rare, qu’on n’a jamais vu une église pareille, pour la beauté, la richesse et la variété. On commença la construction, on dépensa 5.000 écus. Puis, l’argent manqua, on en resta là, et Michel-Ange en éprouva le plus violent chagrin. » L’église ne fut jamais construite, et même le modèle a disparu.
+Les Florentins l’avaient prié d’élever l’église de leur nation à Rome ; le duc Cosme, lui-même, lui écrivit une lettre flatteuse, à ce sujet ; et Michel-Ange, soutenu par son amour pour Florence, entreprit l’œuvre avec un enthousiasme juvénile. Il dit à ses compatriotes « que s’ils exécutaient son plan, ni les Romains, ni les
+mort de Michel-Ange, de lui faire donner la succession de Michel-
+Ange à Saint-Pierre.
+Michel-Ange ne put voir élever que les escaliers et la place.
+Les édifices du Capitole n'ont été terminés qu'au dix-septième
+siècle.
+De l'église de Michel-Ange, il ne reste rien aujourd'hui. Elle
+bois, comme il voulait.
 
-Telle fut la dernière déception artistique de Michel-Ange. Comment eût-il pu avoir l’illusion, en mourant, que Saint-Pierre, à peine ébauché, serait jamais réalisé, qu’aucune de ses œuvres lui survivrait ? Lui-même, s’il eût été libre, peut-être les eût-il brisées. L’histoire de sa dernière sculpture, la *Déposition de Croix* de la cathédrale de Florence, montre à quel détachement de l’art il était arrivé. S’il continuait encore de sculpter, ce n’était plus par foi dans l’art, mais par foi dans le Christ, et parce que « son esprit et sa force ne pouvaient s’empêcher de créer ». Mais quand il eut fini son œuvre, il la brisa. « Il l’eût détruite entièrement, si son serviteur Antonio ne l’avait supplié de la lui donner. »
+Grecs n’auraient jamais rien eu de semblable : — paroles, dit Vasari, telles qu’il n’en sortit jamais de sa bouche, ni avant, ni après ; car il était extrêmement modeste ». Les Florentins acceptèrent le plan, sans rien y changer. Un ami de Michel-Ange, Tiberio Calcagni, exécuta, sous sa direction, un modèle en bois de l’église : — « c’était une œuvre d’un art si rare, qu’on n’a jamais vu une église pareille, pour la beauté, la richesse et la variété. On commença la construction, on dépensa 5.000 écus. Puis, l’argent manqua, on en resta là, et Michel-Ange en éprouva le plus violent chagrin. » L’église ne fut jamais construite, et même le modèle a disparu.
+
+Telle fut la dernière déception artistique de Michel-Ange. Comment eût-il pu avoir l’illusion, en mourant, que Saint-Pierre, à peine ébauché, serait jamais réalisé, qu’aucune de ses œuvres lui survivrait ? Lui-même, s’il eût été libre, peut-être les eût-il brisées. L’histoire de sa dernière sculpture, la *Déposition de Croix* de la cathédrale de Florence, montre à quel détachement de l’art il était arrivé. S’il continuait encore de sculpter, ce n’était plus par foi dans l’art, mais par foi dans le Christ, et parce que « son esprit et sa force ne pouvaient s’empêcher de créer ». Mais quand il eut fini son œuvre, il la brisa. « Il l’eût détruite entièrement, si
+de toutes ses œuvres: car elle est la plus intime: on sent qu'il
+parle que pour lui, il souffre, et s'abandonne à sa souffrance.
+visage douloureux, qui soutient le corps du Christ.
+
+FOI : à
+
+son serviteur Antonio ne l’avait supplié de la lui donner. »
 
 Telle était l’indifférence que Michel-Ange, près de la mort, témoignait à ses œuvres.
 
@@ -484,7 +577,15 @@ Cela est vrai,
 
 répond Michel-Ange,
 
-je le désire : cela est bon, pour que notre race ne finisse pas avec nous. Je sais bien que le monde n’en serait pas ébranlé ; mais enfin chaque animal s’efforce de conserver son espèce. C’est pourquoi je désire que tu te maries.
+je le désire : cela est bon, pour que notre race ne finisse pas avec nous. Je sais
+Et ailleurs :
+« Tu n'as pas à chercher l'argent, mais seulement la bonté et la
+bonne renommée... Tu as besoin d'une femme qui reste avec toi,
+et à qui tu puisses commander, une femme qui ne fasse pas des
+embarras et n'aille pas tous les jours en noces et en festins; car là
+où on leur fait la cour, il leur est facile de se débaucher
+(Lettres,
+bien que le monde n’en serait pas ébranlé ; mais enfin chaque animal s’efforce de conserver son espèce. C’est pourquoi je désire que tu te maries.
 
 Enfin Michel-Ange lui-même se lasse ; il commence à trouver ridicule que ce soit lui qui s’occupe toujours du mariage de Lionardo, et que celui-ci ait l’air de s’en désintéresser. Il déclare qu’il ne s’en mêlera plus :
 
@@ -494,7 +595,10 @@ Juste à ce moment, il apprend que son neveu vient de se fiancer avec Cassandra 
 
 « Allons !… Et maintenant, tâche de vivre ; et penses-y bien, car le nombre des veuves est toujours plus grand que celui des veufs. »
 
-Deux mois après, au lieu du collier promis, il envoie deux bagues à Cassandra, — l’une ornée d’un diamant, l’autre d’un rubis. Cassandra, en remerciement, lui envoie huit chemises. Michel-Ange écrit :
+Deux mois après, au lieu du collier promis, il envoie
+sain, alors il est mieux de te résigner à vivre, sans mettre au
+
+deux bagues à Cassandra, — l’une ornée d’un diamant, l’autre d’un rubis. Cassandra, en remerciement, lui envoie huit chemises. Michel-Ange écrit :
 
 Elles sont belles, surtout la toile, et elles me plaisent fort. Mais je suis fâché que vous ayez fait cette dépense ; car il ne me manquait rien. Remercie bien Cassandra pour moi, et dis-lui que je suis à sa disposition pour lui envoyer tout ce que je pourrai trouver ici, en fait d’articles romains ou autres. Cette fois, j’ai envoyé seulement une petite chose ; une autre fois, nous ferons mieux, avec quelque objet qui lui fasse plaisir. Avertis-moi seulement.
 

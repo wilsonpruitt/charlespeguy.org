@@ -46,17 +46,19 @@ No translation has run since v2. `translate-batch.ts` is not built.
 6. **G5 done** (main = origin). **G6 done** (`raw/` ignored). Deployed 2026-12-24 with the
    Ève English, which carries a visible provisional note (`readerNote`).
 
-7. **NEW GATE, B1: restore French lost to our own cleanup (found by the pilot, 2026-12-24).**
-   `denoise-fr-pieces.py` (May) deleted short lines with no common French word (last lines of paragraphs, speaker
-   names, signatures) and most two-letter words outside its safe list. Against the first import
-   (`17f32a1`): roughly 19,000 plausible real lines gone (this count includes some running heads), 191 of 253
-   pieces missing 20 or more; *pu* 2,088 → 716, *dû* 663 → 245, *eu* 2,711 → 965. Restore from `17f32a1` before the
-   full run. Never run that script again as it stands.
+7. **B1, restore French lost to our own cleanup: DONE 2026-12-24** (`scripts/restore-dropped-french.py`; do not
+   rerun). `denoise-fr-pieces.py` (May, now disabled) had deleted short lines and two-letter words. 20,835 lines and
+   8,278 words are back in 237 pieces, taken from the first import (`17f32a1`) only where the May cleanup made the
+   gap; no existing text was removed. Checked against an independent scan of three volumes: 97% of the words and 86%
+   of the lines confirmed (many line misses are the check's own mismatches). Some page headings and scraps came
+   back too, and losses beside garbled text were left alone. Ève was not touched.
+   **Totals now: 143 pieces to translate, 3.49M FR words** (one piece fell under the 80% line; Péguy 38 / 726k,
+   others 105 / 2.77M). At the pilot's rate, about $107.
 8. **Pilot: ran 2026-12-24** (`scripts/translate-batch.ts`, run `pilot`). 12 of 12 sections passed the checks; $1.03
    for 33.6k French words, so about $105 for 3.43M. 160 `[illegible in source]` marks, mostly caused by item 7.
    Not assembled into the site: re-run it on the restored French.
 
-**Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → B1 restore French → re-run pilot, Wilson reads → Péguy slice →
+**Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → re-run pilot, Wilson reads → Péguy slice →
 other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
 
 ---

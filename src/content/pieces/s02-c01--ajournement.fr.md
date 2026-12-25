@@ -5,7 +5,7 @@ lang: fr
 title: Ajournement
 author: charles-peguy
 isAvertissement: false
-wordCount: 1203
+wordCount: 1183
 ---
 Je voulais parler pour ma maison au commencement
 de ce premier cahier. Mais le cahier est déjà plein. Il
@@ -60,14 +60,14 @@ un libre accès à la philosophie, à la science et à l'art.
 
 est vrai que déjà nous avions abandonné (les
 abstractions vaines et les disputes vaines. Jamais nous
-n'avons entendu abandonner par rien de ce qui fut la
+n'avons entendu abandonner par là rien de ce qui fut la
 passion ou le travail de l'ancienne humanité. Personnellement je déplore que plusieurs de nos anciens camarades n'aient fait que substituer des vanités nouvelles
 à de vieilles vanités, donnant une importance qu'elles
 n'ont pas, en premier lieu à la spéculation sociologique,
 en second lieu à l'action politique parlementaire inaugurée parmi les socialistes français.
 
 Enfin nous n'avons jamais pensé que nous apporterions au peuple aucune intelligence et volonté généreuse. Nés du peuple et peuple nous-mêmes, pauvres et
-pour la plupart fils de pauvres, nous n'avons jamais
+pour la plupart fils de pauvres, nous n'avons jamais eu
 à nous transporter auprès du peuple. Cette volonté que
 nous avons eue, que nous avons, que nous aurons
 toujours de faire de l'action morale socialiste ainsi et
@@ -77,6 +77,7 @@ sens que nous sommes assurés que les devoirs qui sont
 le plus souvent considérés comme étant des devoirs de
 
 charité généreuse ne sont en réalité que des devoirs de
+stricte justice.
 
 Puisque les jeunes essais dont ces cahiers sont enfin
 nés ont aussi donné naissance au rassemblement dont
@@ -97,11 +98,13 @@ d'un degré plus haut en grade, il ne m'a jamais méprisé, il ne me
 
 premier cahier de la deuxtème série
 que je le pourrai je donne en bref l'histoire de ma
+maison.
 
 Je n'aurai pas la parole dans le prochain cahier. Nos
 abonnés savent qu'il sera tout entier constitué, texte et
 couverture, par le roman de René Salomé, vers l'action.
 Ce roman nous promet un fort beau cahier de plus de
+cent vingt pages.
 
 Nous supprimons pour la deuxième série les nombreux
 services de presse que nous avions consentis. Nous ne
@@ -114,8 +117,8 @@ salles de rédaction.
 méprise pas. Je ne sais pas s'il est d'une école formée autour de
 M. Lucien Herr. Je sais qu'il n'était pas avec M. Lucien Herr de l'ancienne compagnie dessus dite. Je le vis un peu aux récents congrès
 socialistes. Il me demanda ce que je pensais de ses articles. Si je le
-voyais aujourd'hui je lui dirais: Mon ami méfie-toi. Je n'ai lire
-tes premiers articles, parce que j'en fus empêché. Mais j'ai les
+voyais aujourd'hui je lui dirais: Mon ami méfie-toi. Je n'ai pu lire
+tes premiers articles, parce que j'en fus empêché. Mais j'ai lu les
 derniers. Prends garde. Ils ne sont pas d'un universitaire. Quand tu
 signes un universitaire, tu te désignes au public par un accident et
 non par ton caractère même — on peut parler ce langage à un

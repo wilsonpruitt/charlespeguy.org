@@ -5,12 +5,14 @@ lang: fr
 title: Mes cahiers rouges
 author: maxime-vuillaume
 isAvertissement: false
-wordCount: 18904
+wordCount: 15554
 ---
 un peu de vérité sur la mort des otages
 la fusillade
 
 Quand on eut aiteint le fond de l'allée, le peloton
+
+s'arrêta.
 
 Sicard se plaça à l'angle du mur.
 
@@ -20,7 +22,7 @@ fond, François, qui avait rejoint le groupe sans avoir
 suivi le cortège, et Genton.
 
 Les six otages étaient allés, sur un signe de Sicard,
-se placer au bas de la muraille qui faisait face aux exé-
+se placer au bas de la muraille qui faisait face aux exécuteurs.
 
 Tout près de Sicard, le premier du rang, le pompier
 casqué. Puis un fédéré, Lolive, (1) et, un peu plus loin,
@@ -29,8 +31,9 @@ Mégy, le mécanicien du Creusot.
 Les hommes avaient chargé leurs armes dans la cour
 de l'infirmerie. Ils mirent en joue, attendant le commandement.
 
-encore, je voulus savoir si quelque exclamation,
+Là encore, je voulus savoir si quelque exclamation,
 injure, protestation, avait été remarquée. Rien. Le
+silence.
 
 Sicard leva le bras. Mais le commandement de
 « Feu! » ne sortit pas de ses lèvres. Il s'était rappelé
@@ -47,8 +50,10 @@ mort. Fusillé à Satory le 18 septembre 1872.
 Fortin tira son sabre du fourreau — le sabre que lui
 avait donné Ferré l'avant-veille. Il le tendit à Sicard,
 qui, sans lever l'arme — les exécuteurs étaient tellement
-pressés les uns contre les autres qu'il eût blesser
+pressés les uns contre les autres qu'il eût pu blesser
 quelqu'un d'eux — cria:
+
+Le peloton tira.
 
 Tous tombèrent, excepté l'archevêque.
 
@@ -62,7 +67,7 @@ Quelques coups isolés éclatèrent encore.
 L'horloge de la prison sonna à ce moment huit heures.
 
 Les hommes du peloton abandonnèrent le lieu de
-l'exécution, laissant les cadavres qui furent conduits
+l'exécution, laissant là les cadavres qui furent conduits
 la nuit au Père-Lachaise et ensevelis avec leurs vêtements, tout près du mur, qui devait devenir fameux,
 lui aussi, et s'appeler le mur des Fédérés.
 
@@ -71,6 +76,8 @@ lui aussi, et s'appeler le mur des Fédérés.
 la mairie du onzième arrondissement, pour y rédiger le
 
 : procès-verbal de l'exécution, comme le leur avait prescrit Ferré.
+
+Sur le seuil de la mairie se tenaient à ce moment
 
 plusieurs membres de la Commune, Vermorel(2) qui
 
@@ -91,7 +98,7 @@ devait être grièvement blessé le lendemain, Jourde, (1)
 
 — Eh bien! c'est fait, leur dit Genton, en s'approchant. Nous venons de fusiller l'archevêque!
 
-— Vous avez fait une jolie besogne, reprit vivement
+— Vous avez fait là une jolie besogne, reprit vivement
 Vermorel. Nous n'avions peut-être qu'une dernière
 
 chance d'arrêter l'effusion du sang... Vous venez de
@@ -109,14 +116,17 @@ voudra franchir la porte de Vincennes?
 
 La nouvelle de l'exécution de l'archevêque s'était
 répandue rapidement dans la foule qui encombraït les
+abords de la mairie et de la prison.
 
 Les hommes du peloton avaient raconté les détails
 du drame. L'odeur de sang qui flottait depuis le matin
 
-(1) Jourde (François), membre de la Commune (einquième arron-
+(1) Jourde (François), membre de la Commune (einquième arrondissement
 
 (2) Theïsz (Albert), membre de la Commune (douzième arrondis-;
 sement); délégué aux postes et télégraphes (6 avril).
+
+ARMES
 
 enivrait les combattants, sûrs désormais que la mort
 les attendait à brève échéance, la pire mort, celle des
@@ -133,15 +143,18 @@ s'approche de Jourde.
 — Eh bien! lui crie-t-il insolemment au visage, on
 vient de lui en foutre dans la peau, à larchevèque!
 — Taisez-vous, riposta Jourde. Vous feriez mieux
+d'aller au feu.
 Le nain pâlit. Ses yeux s'allumèrent, fit mine d'épauler son arme.
-— Ah! c'est comme ça! vous déplaïit, à vous
+— Ah! c'est comme ça! Ça vous déplaïit, à vous
 autres, qu'on fusille les curés!
 Et, plus menaçant encore, pendant que le groupe se
 resserrait autour de Jourde et de ses amis:
 — Est-ce que vous voudriez par hasard qu'on leur en
 foute aussi, aux membres de la Commune!
 Un rassemblement se formait. Les trois amis s'éloignèrent sans mot dire, poursuivis par les injures du
+nain féroce.
 (1) Privé (Francis), membre de la municipalité du sixième arron-;
+dissement (Saint-Sulpice).
 
 un peu de vérité sur la mort des otages À
 
@@ -172,21 +185,24 @@ je voulais faire préciser.
 à la sortie de l'audience.
 
 Elle, naïve et hébétée, ne sut que pleurer, comme elle
-avait pleuré devant Beaufort, quand elle l'avait acculé au mur de la place Voltaire.
+avait pleuré devant Beaufort, quand elle l'avait vu acculé au mur de la place Voltaire.
 
 — Mais, puisque c'est la vérité, répétait-elle entre
+deux sanglots.
 
 (eo) La femme, la « compagne » de François, eut une attitude très
 Ene était aux derniers jours de sa grossesse. Elle devint mère
 au cours des débats.
 
 A June des audiences, en parlant de François, elle dit: « Mon;
+mari
 
 Le commissaire du gouvernement, le commandant Rustant, crut
 
-On a plus haut lincident du sabre avec lequel
+On a lu plus haut lincident du sabre avec lequel
 Sicard commanda le feu, sabre remis par Fortin à
 Sicard, à l'instant même où ce dernier devait faire le
+geste suprême.
 Cet incident était ignoré du président du conseil de
 guerre, le colonel De la Porte, et du commissaire du.
 gouvernement, le commandant Rustant.
@@ -214,8 +230,9 @@ le restaura et on l'amena à la barre du conseil.
 
 L'apparition de ce cadavre aux joues hâves, d'une
 maigreur effrayante, produisit sur les accusés et sur le
-conseil une impression poignante. Était-ce donc celui
+conseil une impression poignante. Était-ce donc là celui
 qui, un pied déjà dans la tombe, allait faire jaïllir la
+vérité ?
 
 Sicard est assis dans un fauteuil qu'ont apporté deux
 
@@ -252,13 +269,15 @@ dans une enceinte fortifiée (16 septembre 1871).
 Fortin s'est approché. Il touche presque le moribond.
 — Sicard, dit le colonel, vous avez juré de dire toute
 la vérité. Vous connaissez Fortin?
+Sicard reste muet.
 Il est comme accablé. On dirait qu'il cherche à rassembler des souvenirs lointains, confus, dans son pauvre
 cerveau déjà figé par la mort toute proche.
 Il ne quitte pas Fortin du regard. Il fait un effort qui
 secoue dans le fauteuil trop large son corps débile. Il
 tourne enfin la tête avec un signe de dénégation.
 Non. Il ne connaît pas Fortin.
-Le président adjure Sicard. Il voit qu'il y a un mystère terrible, et que ce mort l'emporter dans sa
+Le président adjure Sicard. Il voit qu'il y a là un mystère terrible, et que ce mort va l'emporter dans sa
+tombe.
 Sicard penche la tête. IL semble se rendormir, lassé
 de l'effort qu'on lui a imposé. Il fait un nouveau et dernier signe de dénégation. C'est fini.
 Les deux hommes qui ont apporté le malade à la
@@ -270,6 +289,7 @@ Des personnages mis en scène au cours de ce récit,
 aucun ne survit.
 Ferré, qui signa l'ordre d'exécution; Genton, qui le
 porta à la Roquette; François, qui livra les prisonniers:
+fusillés à Satory.
 Fusillé aussi Lolive, qui tira deux fois sur l'archeun peu de vérité sur la mort des otages
 vêque, et qui, après sa condamnation, disait à un de
 ses camarades de prison: « Je ne l'ai pas volé. »
@@ -277,7 +297,8 @@ Morts: Sicard, qui commanda le feu; Fortin, qui lui
 prêta son sabre pour faire le geste fatal; Mégy, qui
 faisait partie du peloton.:(1)
 Morte la cantinière du 66° décimé à la Madeleine,
-On n'a jamais le nom du pompier qui s'offrit place
+Lachaise.
+On n'a jamais su le nom du pompier qui s'offrit place
 Voltaire, et qui se plaça, le premier, bien en vue, tout
 ; près de Sicard, pour « venger son frère ».
 (1) Un de nos amis a connu à Londres l'un des hommes du
@@ -294,6 +315,7 @@ Le vendredi 26 mai, peu après le lever du jour, la
 pluie se mit à tomber, fine et serrée, une pluie à traverser les os.
 
 A la barricade de la place du Trône, les fédérés
+attendaient.
 
 Seuls, quelques hommes, conduits par un lieutenant,
 s'étaient portés en avant, vers Mazas.
@@ -335,6 +357,7 @@ mort et son frère Théophile aux travaux forcés à perpétuité, (1) le capita
 Polonais, Mizgier de Turzina, accusé lui aussi, se
 présenta devant le Conseil, se soutenant sur des
 béquilles. IL n'était pas encore guéri d'une terrible
+blessure reçue en combattant au Trône.
 
 Les derniers préparatifs de défense étaient terminés.
 
@@ -363,6 +386,7 @@ les points élevés des dix-huitième, dix-neuvième et vingtième arrondissemen
 dans un terrain vague que l'on atteignait en montant;
 le chemin, aujourd'hui rue des Partants, qui part de la A
 rue des Amandiers et finit sur les hauteurs de Ménil-:
+montant.
 Les six amis, Clavier, Liberton, Géresme, G... B... et
 M... descendirent le boulevard Voltaire. Adolphe Bau-:
 doin retourna place du Trône.
@@ -383,6 +407,9 @@ fusiller Jecker. C'est une erreur. Clavier n'est pas monté à la
 un peu de vérité sur la mort des otages
 ; Le nom du banquier mexicain (x) est prononcé pour la;
 première fois par Clavier, on ne sait à la suite de quelle
+association d'idées.
+
+Est-ce le voisinage de la Roquette où on a fusillé
 
 lavant-veille, le mercredi soir?
 
@@ -415,7 +442,7 @@ Jecker pour le fusiller.
 Géresme protesta et quitta le groupe.
 
 Dans tout ce récit, nous désignons Jecker sous l'appellation
-de banquier mexicain. J.-B. Jecker, dont le nom était devenu célèbre à la suite de ses opérations financières au cours de la campagne du Mexique, était d'origine suisse, en 1810 à Porrentruy
+de banquier mexicain. J.-B. Jecker, dont le nom était devenu célèbre à la suite de ses opérations financières au cours de la campagne du Mexique, était d'origine suisse, né en 1810 à Porrentruy
 (canton de Berne).
 
 (2) Lissagaray, si bien renseigné d'habitude, se trompe, lui aussi,
@@ -439,6 +466,7 @@ le mercredi soir Genton et Fortin, porteurs de l'ordre
 Le Ce fut Clavier qui sonna à la porte.
 
 — François est-il là? demanda-til aux hommes du
+poste.
 À Sur une réponse aflirmative, tous cinq entrèrent dans
 . à la cour et ensuite au greffe, où était François.
 Après échange de poignées de main, tous étant de
@@ -460,6 +488,7 @@ François donna l'ordre d'extraire Jecker de sa cellule,
 dit-il à demi-voix. Hier encore, il me proposait un million pour s'évader. (1)
 La porte de l'escalier qui conduisait au corridor du
 premier étage du pavillon Ouest, où était Jecker, s'ouvrit.
+Le condamné parut.
 La redingote serrée à la taille, boutonnée jusqu'au
 menton, les cheveux coupés ras, la barbe grisonnante
 soigneusement taillée, correct, Jecker avait le visage
@@ -499,8 +528,9 @@ tenter la fortune que je voulais retourner à Mexico. (1)
 que vous faisiez hier encore à François?
 — Mais, répondit brusquement Jecker, je n'ai jamais
 fait d'offres à personne, pas plus à M. François qu'à
+quiconque. —
 
-— François vient de me dire à l'instant que vous lui
+François vient de me dire à l'instant que vous lui
 
 aviez offert un million pour vous faire évader.
 Jecker haussa les épaules.
@@ -528,6 +558,7 @@ LIRE Le commandant Liberton, revolver au poing, précédait le groupe.
 — Où allons-nous? demanda quelqu'un.
 — Allons aux Partanis! répondit Clavier. Comme cela,
 nous verrons si l'on a envoyé nos canons au Trône!
+La montée
 Après avoir suivi la rue de la Roquette, $usqu'au
 Père-Lachaise, et longé ensuite le boulevard de Ménil- -
 montant, on s'engagea dans la rue des Amandiers,
@@ -536,12 +567,16 @@ sur le Paris des faubourgs, vitrages d'ateliers pauvres,
 cheminées d'usines, jardins entourés de murs galeux.
 Malgré l'heure matinale, des fédérés, des femmes,
 des gamins, sont sur le pas des portes, à l'entrée des
+allées.
 On dévisage le prisonnier, dont la tenue correcte,
 l'attitude sévère, augmentent la curiosité,
-— Où allez-vous? -
+— Qui est-ce ? —
+Où allez-vous? -
 Et quand ils apprennent que cet homme, entouré si
 étroitement, est « l'homme du Mexique celui dont le
 nom a si souvent frappé leurs oreilles, Jecker, le fameux
+Jecker :
+— Nous en sommes !
 Et üls suivent, le fusil sur l'épaule.
 — ]1 nous fallait, me disait G..., refuser du monde!
 Augmenté des hommes « de bonne volonté le cortège arriva au coin du chemin des Partants.
@@ -595,7 +630,7 @@ un peu de vérité sur la mort des otages
 contre-bas, où s'élevaient de rares constructions et où
 campait une compagnie de fédérés.
 
-— Mettons-le! dit Liberton.
+— Mettons-le! là dit Liberton.
 
 On fit quelques pas, deux ou trois.
 
@@ -611,14 +646,19 @@ per. Liberton se plaça à deux pas du prisonnier, le revolver braqué sur la te
 
 Une quinzaine d'hommes se mirent en face, l'arme en
 
+joue.
+— Feu ! commanda Liberton.
+Seuls, quelques-uns tirèrent.
+
 à Les autres relevèrent l'arme.
+Jecker tomba.
 
 Une bande de gamins, affreuse vermine de la rue,
 s'abattit sur le cadavre. (1)
 
 — Qué qui faut en faire? demanda de sa voix trainarde un des horribles mômes.
 
-— Laissez « cette charogne (2) dit Clavier,
+— Laissez là « cette charogne (2) dit Clavier,
 
 3 courroucé, chassant du geste la horde des gamins.
 
@@ -650,16 +690,22 @@ Et, fixant le cadavre:
 — C'est Jecker,
 — Jecker!.. Où l'avez-vous été prendre?
 — A la Roquette.
+Gois sembla réfléchir.
+— Ah! à la Roquette.…..
 
 un peu de vérité sur la mort des otages
-— Mais, si nous allions en chercher d'autres, à la
+Puis brusquement : —
+Mais, si nous allions en chercher d'autres, à la
 Roquette!… Des curés... Des gendarmes... (1)
 Personne ne répondit.
-— Nous prendrions avec nous une compagnie d'Enfants Perdus... y est-il? Et puis, j'ai aussi mon
+poursuivit : —
+Nous prendrions avec nous une compagnie d'Enfants Perdus... Ça y est-il? Et puis, j'ai aussi mon
+peloton d'exécution.
 Ce que Gois appelait son peloton d'exécution, était
 une compagnie, formée par lui, composée d'hommes
 choisis, triés parmi les plus violents et destinés à
 exécuter les sentences de la cour martiale qu'il présidait, Ces hommes portaient au képi une large bande
+rouge.
 Les Enfants Perdus, placés sous les ordres d'Eudes,
 se reconpaissaient à leur costume vert foncé, pantalon
 à la zouave du même ton, serré au bas dans des guêtres
@@ -671,7 +717,7 @@ Il doit être au secteur.
 condamnés, François, de remettre à qui de droit les gendarmes
 détenus à la Grande Roquette et tous les otages que le peloton d'escorte pourrait emmener ».
 Cet ordre vague n'a jamais existé que dans l'imagination de
-M. Maxime du Camp. aussi, comme dans ses récits de la mort
+M. Maxime du Camp. Là aussi, comme dans ses récits de la mort
 maintes fois faussé compagnie à la vérité. « Gois monte à cheval. »
 (page 307) Ranvier dit à Gois à la mairie de Belleville: « me
 fusiller tout cela aux remparts. » (page 310) Autant d'inventions,
@@ -687,8 +733,10 @@ mois du siège, un petit pavillon y avait servi de bureau
 Nombre d'ofliciers fédérés, C.…, entre autres, étaient
 venus au rapport dans la salle basse de cette bicoque
 grise, sur le bord d'un grand jardin tout en arbres et en
+friche.
 
 A ce secteur, s'étaient donné rendez-vous, ce vendredi 26 mai, divers membres de la Commune et du
+Comité central. Eudes devait se trouver là.
 
 Rue Haxo, Eudes écouta ce que lui dirent Gois et G...,
 l'un des cinq de Jecker, qui l'avait accompagné. Mais
@@ -719,15 +767,19 @@ un peu de vérité sur la mort des otages
 en tout, il redescendit avec G. vers le Père-Lachaïse et
 la Roquette, où l'attendaient depuis de longues heures
 ses compagnons.
+Il m'en faut cinquante.
 Ces préparatifs avaient pris toute la matinée. Il était
 déjà deux heures quand les cinq exécuteurs de Jecker,
 Goiïs, C... et leur troupe armée, se présentèrent à la
+prison.
 
 La scène du matin se renouvela.
 
 A François, qui se présenta, Goïis dit brusquement:
 
 — Nous venons chercher les otages! à
+
+— Tu as un ordre? interrogea François.
 
 livrerai personne sans ordre. C'est déjà assez de Jecker.
 Qu'en avez-vous fait?
@@ -761,6 +813,7 @@ attaché à une table, derrière laquelle, assis, écroulé,
 cherchant à dissimuler son visage, était un homme, l'un
 des quatre.
 Cet homme s'appelait Greffe. IL était ami de Fran-
+çois.
 0 — Ajoute donc à la liste, dit Gois à François, les
 quatre noms que tu connais bien: Largillière, Ruault,
 Greffe et Dereste.
@@ -771,6 +824,7 @@ n'échappera plus... Assez de paroles. Fais descendre
 tout cela.
 — Mais, objecta encore François, où les conduis-ta?
 — Que t'importe! Allons! fais vite copier la liste. Et
+en marche!
 La liste recopiée au greffe, Goïs la parcourut, la confronta avec celle qu'il avait dressée, compta encore une
 fois les noms. Un quart d'heure après, les otages voués À
 à la mort étaient réunis dans le préau central.
@@ -794,10 +848,12 @@ un ordre bref de Goïs, se dirigèrent vers l'entrée de la
 prison. Placés sur les deux côtés de l'allée d'arbres où
 se trouvaient, avant leur enlèvement, les cinq pierres
 de la guillotine, (1) les Enfants Perdus attendaient,
+armes chargées.
 Le cortège, qu'avait entouré, dès la sortie, une foule
 menaçante, prit la direction du Père-Lachaise.
 — Où allez-vous? criait-on à ceux qui avaient pris la
 tête de la colonne?
+— A Belleville!
 Conversation à la prison
 Il s'en était fallu de peu que la Roquette vît se renouveler la scène tragique du mercredi.
 Pendant que les gardiens faisaient l'appel des victimes, Gois et ses compagnons discutaient dans la cour.
@@ -809,7 +865,8 @@ y Celui qui venait de poser cette question continua:
 — Que veux-tu dire?
 — Je dis qu'il faut fusiller les curés ici, ainsi que les
 quatre de la police.
-— Parce qu'ils nous gêneront plutôt quand nous serons
+— Pourquoi ? —
+Parce qu'ils nous gêneront plutôt quand nous serons
 (x) Les dalles, encastrées dans le pavé, sur lesquelles s'appuyaient
 les bois de justice au jour des exécutions capitales, avaient été
 arrachées le 6 avril 1871. François les avait fait transporter chez
@@ -817,7 +874,7 @@ lui, 17, rue de Charonne, où il avait sa boutique d'emballeur. Elles
 s'y trouvaient encore à la date du 14 janvier 1872. François fut
 fusillé à Satory le 24 juillet 1872.
 
-dehors. Nous pouvons, en effet, dire à la foule qui
+dehors. Nous pouvons, en effet, dire à la foule qui va
 nous entourer, que les militaires — les gardes de Paris —
 que nous escortons sont des prisonniers faits à l'armée
 de Versailles. Cela pourra produire quelque impression
@@ -833,6 +890,7 @@ en finir avec eux ici même, avant de quitter la prison.
 Les autres écoutaient sans mot dire.
 
 — Bah! dit Gois, il vaut bien mieux leur régler leur
+compte ensemble.
 
 Quelques minutes après, on se dirigeait vers le PèreLachaise et Belleville.
 
@@ -849,11 +907,12 @@ lequel ils seront adossés, on ne les quittera pas un seul
 instant du regard. C'est le revolver braqué sur la tempe
 qu'ils seront accompagnés. Quand les derniers coups de
 feu auront éclaté, on fouillera le bloc sanglant pour
-s'assurer qu'ils sont bien et que pas un n'a échappé.
+s'assurer qu'ils sont bien là et que pas un n'a échappé.
 
 un peu de vérité sur la mort des otages
 
 Quels étaient ces hommes? Pourquoi cette haïne
+implacable ?
 
 Pour ceux qui les menaïent à la mort, le crime des.
 
@@ -866,6 +925,7 @@ trois d'entre eux, Largillière, Ruault et Greffe, qu'ils
 étaient accusés d'avoir trahi leurs compagnons de luttes
 
 politiques en s'enrôlant parmi les agents de la police
+impériale.
 
 On n'avait certes aucune trahison à reprocher à l'officier de paix Dereste. Son crime était « d'avoir fait son
 devoir ». Il avait été mêlé à toutes les affaires politiques
@@ -935,9 +995,11 @@ Quelles mystérieuses et atroces misères ont conduit ce fier combattant aux inf
 
 (2) Giffault (Emile), commissaire de police attaché au cabinet du
 délégué à l'ex-préfecture de police. Condamné aux travaux forcés
+à perpétuité.
 
 un peu de vérité sur la mort des otages
 avoir laissés dans son cabinet le chef de la police
+secrète impériale, Lagrange.
 
 Le cabinet de Lagrange était situé dans les vieux bâtiments, assez loin du bureau du délégué de la Commune.
 
@@ -958,24 +1020,34 @@ Rigault. Elles devaient dévoiler quelques secrets.
 Quand on les dépouilla, on trouva d'abord plusieurs
 
 lettres au bas desquelles on crut reconnaître la signature de Largillière. Ces lettres paraissaient être entièrement de sa main. l'une d'elles était une demande
+d'argent, adressée à Lagrange.
 
 Raoul Rigault signa immédiatement un mandat
+d'amener contre Largillière.
 
 Mais où le rencontrer? Aucune nouvelle de lui depuis
 le 4 septembre. On savait seulement qu'il habitait
+Belleville.
 
 On eut l'idée de chercher sur les états de la garde
 nationale, qui révélèrent son inscription dans une compagnie sédentaire du 47° bataïllon. La compagnie était
 de garde au ministère des finances.
 
+Lorsque Giffault, chargé d'arrêter Largillière, entra
+
 dans le poste du ministère, il vit Largillière, qu'il connaissait pour lavoir souvent rencontré dans les réunions
 de l'Empire, étendu sur un lit de camp, fumant tranquillement sa pipe.
 
 Giffault fit un signe. Largillière se leva. Les deux
+hommes sortirent. —
 
-— Rigault te demande à la préfecture.
+Rigault te demande à la préfecture.
 
 Largillière avait pali.
+
+— Pourquoi ?
+
+— Un renseignement.
 
 Deux agents en bourgeois s'étaient approchés. Largillière comprit.
 
@@ -994,8 +1066,10 @@ Pas une parole ne fut échangée pendant le trajet. )
 cabinet de Rigault.
 
 Rigault était assis devant son bureau, la lettre de
+Largillière ouverte. —
 
-— Tiens, lis, dit Rigault au prisonnier. C'est bien ton
+Tiens, lis, dit Rigault au prisonnier. C'est bien ton
+écriture.
 
 Largillière ne trouva pas une parole. Il était livide.
 
@@ -1011,6 +1085,7 @@ Giffault fut encore chargé de l'exécuter.
 Ruault habitait Montmartre. On le retrouva comme
 on avait retrouvé Largillière. Il était inscrit, malgré
 son âge, dans un bataillon de marche, détaché à
+Clichy.
 Lorsque Giffault le rejoignit, après s'être muni de nouveaux renseignements à l'état major de la place, Ruault
 était à la barricade d'Asnières, proche de l'imprimerie
 Paul-Dupont, le long du chemin de fer.
@@ -1050,7 +1125,7 @@ de police et ensuite à Mazas.
 
 Quand Greffe fut amené, le 22 mai, à la Roquette,
 en même temps que Largillière et Ruault, François le
-prit avec lui comme employé aux écritures, avec le projet de le faire évader. Déjà, à Mazas, il avait s'échapper. Fortin, le même qui reçut de Ferré l'ordre de faire
+prit avec lui comme employé aux écritures, avec le projet de le faire évader. Déjà, à Mazas, il avait pu s'échapper. Fortin, le même qui reçut de Ferré l'ordre de faire
 fusiller l'archevêque, apprit que Greffe était retourné
 chez lui. Il alla le reprendre et le réintégra à la prison.
 
@@ -1061,11 +1136,12 @@ injonctions menaçantes de Gois.
 Jusqu'à la Mairie de Belleville
 
 A peine les cinquante otages avaient-ils franchi la y
-porte de la Roquette, que la foule se répandit en malé-
+porte de la Roquette, que la foule se répandit en malédictions.
 
 Le cortège n'avait pas fait les premiers pas dans la
 direction du Père-Lachaise, qu'il fallait déjà protéger:
 les prisonniers contre les femmes qui leur jetaient des
+immondices.
 
 Quand on tourna le coin du boulevard Ménilmontant,
 la rage qui couvait dans cette masse désordonnée,
@@ -1086,12 +1162,13 @@ Une barricade fermait la route. Elle arrêta la foule.
 Les quelques Enfants Perdus d''Eudes, une trentaine
 avec les hommes du peloton de Gois, pris le matin au
 secteur, cherchaient en vain à apaiser les colères.
-— J'ai bien cru qu'on allait les tuer tous! me disait
+— J'ai bien cru qu'on allait les tuer tous! là me disait
 l'un de ceux qui les accompagnaïient.
 Les hommes de la barricade, une cinquantaine du
 74° bataillon, sous les ordres du capitaine Dalivous, (1)
 s'étaient rangés contre les pavés.
 — Peux-tu nous donner des hommes de renfort?
+demanda Gois au capitaine.
 à — Je viens avec vous, répond Dalivous.
 Grossis d'une vingtaine de gardes et de l'officier, le
 cortège s'engagea sur la chaussée. Sur toutes les portes,
@@ -1109,6 +1186,7 @@ Couvrant les vociférations, ils sonnent à plein cuivre
 la marche populaire du siège:
 
 Y a la goutte à boire là-bas.
+Y a la goutte à boire
 
 En tête, marche Goiïs, en costume de colonel fédéré,
 à pied. Ceux qui l'ont accompagné à la Roquette sont
@@ -1119,10 +1197,14 @@ de fédéré, la taille ceinturée de rouge, un képi sans
 galons sur la tête.
 
 A côté de lui, marche une cantinière, toute jeune,
+brune.
 
 Viennent ensuite les gardes de Paris, en veston d'uniforme, pantalon de treillis gris et képi. Quelques-uns
+en casquette.
 
 Les dix prêtres suivent, jésuites ou picpussiens, en
+
+soutane.
 
 A la queue, les quatre otages civils. Largillière, gros,
 de taille moyenne, en capote verte de garde national,
@@ -1131,6 +1213,8 @@ ministère des finances. Ruault, petit, trapu, en pantalon
 de velours bleu clair, blouse bleue, gilet de laine rouge,
 son costume de tailleur de pierre. L'oflicier de paix
 Dereste, droit, correct, pantalon et paletot noirs.
+
+Près d'eux, surveillant leurs moindres mouvements,
 
 l'un de ceux qui les ont pris à la prison, C., le revolver
 
@@ -1154,6 +1238,8 @@ Par la rue des Rigoles, on arriva à la mairie, alors
 Ranvier (2) était sur le seuil, le fusil sur l'épaule.
 Il vit venir de loin le cortège.
 Ù — Où les conduisez-vous? dit-il à ceux qui marchaient en tête, dès qu'ils furent arrivés près de lui.
+— Au secteur !
+quelques minutes à peine.
 la place et s'engagea dans la rue de Paris, aujourd'hui
 la rue de Belleville.:
 Rue de Paris
@@ -1166,22 +1252,26 @@ dissement. Membre du Comité de Salut public (2 mai).
 Une après-midi, je parcourais ces quartiers, à la recherche des souvenirs des inoubliables jours, quand
 j'avisai une pauvre boutique de brocanteur, s'ouvrant,
 sur le trottoir étroit, à mi-chemin environ de la rue
+Haxo.
 Dans cette humble boutique, dont la porte grande
 ouverte laissait voir un amoncellement de vieilles
 choses, datant peut-être d'un demi-siècle, il me sembla
 que devait flotter encore, au milieu des paperasses et
 des détritus, le souffle des terribles jours de la semaine
+de Mai.
 Une femme était sur le seuil.
-Qui sait? Jeune, déjà là, elle avait peut-être passer
+Qui sait? Jeune, déjà là, elle avait peut-être vu passer
 les otages!
 — Vous navez rien sur le Siège? dis-je, sur la Commune? Des gravures, des insignes.
 Et, comme elle m'offrait, dans un carton, des caricatures de l'époque.
 — Vous étiez à Paris. du temps de la guerre?
 — Ah! oui, monsieur. Et je m'en souviens comme
-— Et sous la Commune?
+d'hier. —
+Et sous la Commune?
 — Oui, c'est sous la Commune que je veux dire.
-— Alors, vous avez voir bien des choses ici. C'est
+— Alors, vous avez dû voir bien des choses ici. C'est
 dans cette rue précisément que sont passés les otages
+fusillés rue Haxo.
 La langue de la boutiquière se délia. Je la guidais
 dans ses souvenirs, l'interrogeant par-ci par-là sur un
 fait douteux, une légende, un racontar, que j'avais l'occasion d'éclaircir.
@@ -1205,13 +1295,17 @@ piétinement comme si un régiment avait passé en courant.….
 « Nous entendions, tremblantes, collées derrière nos
 
 « Et les clairons sonnaïent, sonnaient à casser les
+vitres. «
 
-« Je hasardai un regard en dérangeant les volets. Je
+Je hasardai un regard en dérangeant les volets. Je
 les vis à une vingtainé de pas.?
 
-La dame s'était tue, sous l'impression du souvenir
+« Ah! monsieur... »
 
-— Il y avait une cantinière, en tête, lui demandai-je,
+La dame s'était tue, sous l'impression du souvenir
+terrible. —
+
+Il y avait une cantinière, en tête, lui demandai-je,
 une cantinière à cheval, avec un filet blanc sur sa coitfure? Vous savez... C'est ce qu'on raconta.
 
 La dame reprit, sans répondre à ma question:
@@ -1233,12 +1327,15 @@ La dame rassembla ses souvenirs.
 à cheval... Non... Mais je vois encore, comme je vous -
 vois, un grand diable qui criait: Rentrez vos têtes ou
 je tire dessus. Vous pensez si je fermai le volet que
-« Pendant un quart d'heure j'entendis encore des À
+j'avais entr'ouvert.…. «
+Pendant un quart d'heure j'entendis encore des À
 cris, des sonneries de trompettes. Des gens passaient,
 courant après le cortège.
 « Le soir, on nous dit qu'ils avaient tous été fusillés à
-la Cité de Vincennes. »
+la Cité de Vincennes.
+Rue Haxo »
 Quand on arriva rue Haxo, il était six heures.
+— En ligne! cria Gois.
 Obéissant comme à la parade, les gardes de Paris
 s'alignèrent en silence. Le premier, dominant les autres
 de sa haute taille, un brigadier, la médaille militaire
@@ -1265,6 +1362,8 @@ A peine avait-il levé son arme, que dans cette foule
 désordonnée et hurlante, un silence se fit.
 
 Tous les regards se dirigèrent vers la fenêtre.
+
+L'oflicier parlait.
 
 Il s'adressait à Eudes, qui était là, coiffé du chapeau
 mou de ses Enfants Perdus.
@@ -1301,6 +1400,8 @@ Quelque chose lui disait-il, à cette foule exaspérée
 par la déroute, qu'une vengeance terrible allait lui
 être offerte, et qu'au pied de ce mur qu'elle regardait
 depuis l'arrivée du cortège, les otages allaient être
+massacrés ?
+le mur
 Un quart d'heure avant la fusillade, trois hommes,
 dont un membre de la Commune, Avrial, et deux journalistes, Lissagaray (2) et Alphonse Humbert (3) se
 trouvaient dans la salle du premier étage d'un petit
@@ -1308,9 +1409,11 @@ cabaret — le cabaret Debêne — au numéro 78 de la rue
 Haxo, face à l'un des angles du jardin sinistre, le coin
 de la rue du Borrego.
 L'un d'eux souleva le rideau, vit le jardin plein
+d'hommes armés.
 Dans la rue, les femmes, féroces, hurlaient.
 — Taisez-vous, leur criait Édouard Roullier (4) — un
 vieux de Juin et de Décembre — vous nous en ferez
+peut-être autant demain!
 On pénètre aujourd'hui dans le jardin par une porte située
 au numéro 79 de la rue; allée est au numéro 85, en face de la rue
 des Tourelles.
@@ -1353,7 +1456,7 @@ lui ferme le chemin:
 — Voilà huit jours qu'on fusille les nôtres en tas! crie
 
 (1) Cournet (Frédéric), député démissionnaire, membre de la
-Commune (quinzième arrondissement), délégué à la Sûreté géné-
+Commune (quinzième arrondissement), délégué à la Sûreté générale
 
 Varlin (Eugène), membre de la Commune (sixième arrondissement), membre de la Commission des finances (30 mars), adjoint
 à la Commission de la guerre (6 mai).
@@ -1366,6 +1469,7 @@ de lImprimerie Nationale.
 (5) Arnold (G.), membre de la Commune (dix-huitième arrondissement).
 
 le vieux combattant. Et vous voulez qu'on épargne ces
+gens-là !
 Et, sortant son revolver, il le braque sur Alavoine.
 
 Le spectacle que présente la rue Haxo est terrifiant.
@@ -1383,17 +1487,20 @@ Les otages sont entrés au secteur. Tout effort pour
 les arracher à la mort serait désormais vain. Il n'y
 plus, pour ceux que révolte cette inutile hécatombe,
 qu'à se rejeter dans la bataille, et à fuir loin du
+forfait.
 
 Alavoine, qui a reconnu dans les groupes de la rue
 
 ‘quelques hommes de son arrondissement, le quatrième,
 trace à la craie sur le volet d'une boutique les mots:
+« Quatrième Légion
 
 Quelques hommes en armes, appartenant aux bataillons du quartier, s'y réunissent et se dirigent vers les
 barricades qui entourent les Buttes-Chaumont.
 
 Varlin s'était remis à signer des ordres, à délivrer des
 bons et de l'argent pour les réquisitions, calme en
+apparence.
 
 Soudain, les coups de feu éclatent.
 
@@ -1408,8 +1515,9 @@ que nous lui avions commandé pour notre repas, un
 plat de lapin sauté. Elle s'arrêta, pâle comme une
 morte. Les larmes mouillaient ses yeux. Elle posa vivement sur la table le plat que ses mains tremblantes ne
 soutenaient plus. Elle se cacha la figure et se mit à
+sangloter.… «
 
-« Les coups de feu continuaient. Nous restions là,.
+Les coups de feu continuaient. Nous restions là,.
 muets, atterrés.. Enfin, nous n'entendîimes plus qu'un
 bruit confus, comme la fuite d'un régiment en déroute.
 
@@ -1425,6 +1533,7 @@ le massacre
 Je sus plus tard comment s'était consommé le massacre.;
 
 L'un des acteurs du drame, l'un de ceux qui conduisaient le cortège, me détailla, devant le mur même, la
+scène sanglante.
 
 Debout sur un petit mur bas, à quelques mètres dela
 haute muraille du fond, le capitaine Dalivous, sabre au
@@ -1444,11 +1553,15 @@ L'officier fédéré qui me décrit la scène, C..., est là. IL
 montre du doigt le mur.
 Sans prononcer une parole, les gardes s'avancent, se
 placent face à la foule, en ligne.
-— Jamais! crie un maréchal des logis. -
+— Face au mur! crie Goiïs. —
+Jamais! crie un maréchal des logis. -
 Maïs la foule a déjà trop attendu. Les fusils sont mis
+en joue.
 Cent coups de feu partent ensemble. Les dix prisonniers s'affaissent.
 A peine. sont-ils tombés, que dix aütres, appelés,
-- On tire de tous les coins du jardin, au hasard, sans
+poussés, se présentent. -
+On tire de tous les coins du jardin, au hasard, sans
+aucun commandement.
 La fusillade est si désordonnée que les tireurs sont
 eux-mêmes blessés. Près de G., un homme a l'oreille
 entamée, un autre-le pouce emporté.
@@ -1468,6 +1581,7 @@ un peu de vérilé sur la mort des otages
 Quand tout fut fini, quand le tas ne remua plus, les
 Enfants Perdus, qui s'étaient placés au premier rang,
 remirent leurs fusils en bandoulière et quittèrent le
+jardin.
 
 La besogne était terminée.
 
@@ -1496,8 +1610,9 @@ Deux hommes étaient restés dans l'enclos désert,
 Goiïis et l'autre officier, C...
 
 Le jour commençait à s'assombrir. Le ciel était
+pluvieux. —
 
-— Plus personne! dit Goiïs. Ah! ïls ont peur, maintenant, les lâches! Pas un n'oserait rentrer ici.
+Plus personne! dit Goiïs. Ah! ïls ont peur, maintenant, les lâches! Pas un n'oserait rentrer ici.
 
 Le spectacle était bien fait pour terrifier.
 
@@ -1506,6 +1621,7 @@ Ce tas de morts, au bas du mur, dans la terre rougie!
 Gois sortit de sa poche un papier plié qu'il ouvrit lentement, et qu'il déposa sur le rebord du petit mur.
 
 C'était la liste des cinquante otages qu'il avait pris à
+la Roquette.
 Les deux officiers s'approchèrent du tas des morts,
 À les soulevèrent, comme s'ils cherchaïent à les recon-
 : naître, à les identifier.
@@ -1513,6 +1629,7 @@ Les deux officiers s'approchèrent du tas des morts,
 C. Ils étaient bien là! Nous reconnûmes aussi le grand
 brigadier, mutilé, l'œil sorti de l'orbite... Ma parole, il
 avait été brave, et c'est le seul que j'aurais voulu voir
+s'échapper !
 Lorsque les morts furent étendus, ils les comptèrent.
 — Cinquante-et-un! tu as bien compté, toi aussi?
 — Oui, cinquante-et-un.
@@ -1520,7 +1637,9 @@ Lorsque les morts furent étendus, ils les comptèrent.
 Et ils recomptèrent, un à un, craignant de se tromper
 encore.
 — Voilà bien, dit Gois, dix curés. quatre de la police. trente-six militaires. Cela ne fait pourtant que
+- cinquante.
 Gois reprit sa liste, compta encore.
+— Décidément ! il y en a un de trop!
 celui qui est de trop
 Les deux hommes se regardèrent.
 Pendant la fusillade, lorsque, du coin du pavillon, à
@@ -1572,6 +1691,9 @@ C. quittèrent le jardin lugubre.
 
 Ils passèrent la nuit dans un garni voisin.
 
+blessé au pied depuis deux jours, pouvait à peine
+marcher.
+
 Au petit jour, Gois vint le chercher dans sa chambre.
 
 — Si nous retournions à la Roquette? lui dit-il.
@@ -1585,6 +1707,7 @@ Ce jour de samedi, pris de terreur à l'approche de
 Varmée envahissante, redoutant des représailles terribles, si les vainqueurs butaient, dès l'arrivée, contre
 cette montagne de cadavres, des habitants du quartier
 résolurent de cacher le crime, au moins pour quelques
+jours.
 
 C'est ainsi que les morts furent précipités dans une
 fosse creusée pendant le siège au pied du mur.
@@ -1598,6 +1721,7 @@ Devant les juges
 
 Sept condamnations à mort furent prononcées par
 le sixième conseil de guerre qui jugea l'affaire de la rue
+Haxo :
 
 François, qui avait refusé de livrer les otages; Dalivous, un de ceux qui avaient commandé le feu;
 Bénot, (1) qui n'avait même point assisté au massacre
@@ -1626,18 +1750,20 @@ Quoi! Tant de dépositions, d'enquêtes et de témoins,
 et pas une lueur de vérité!
 
 Et les condamnations pleuvent quand même, frappant innocents et comparses, quand les vrais acteurs
+restent ignorés !
 
 François fut fusiilé à Satory, le' 24 juillet 1872, en
 même temps que Dalivous, Aubry et Saint-Omer. Bénot
 
 devait attendre encore six mois avant de s'adosser, le
+janvier 1873, au poteau d'exécution.
 
 Trouvé et Racine, plus heureux que leur camarade
 Aubry, virent la peine de mort, à laquelle les avait condamnés le conseil de guerre, commuée en celle des travaux forcés à perpétuité. Un de nos amis les connut au
 bagne calédonien de l'île Nou.;
 
 Gois, Clavier, Liberton sont morts. Ceux que nous
-n'avons désigner que par une initiale vivent.
+n'avons pu désigner que par une initiale vivent.
 
 (1) A Paudience du 21 mars 1872 (la dernière), François se lève et
 fait la déclaration suivante:
@@ -1685,7 +1811,9 @@ de Satory!
 
 un peu de vérité sur la mort des otages
 « — Moi fusillé? clamait-il. Mais comment pourrait-on
-5 me condamner. Je n'avais que ma canne à la maïn! »
+5 me condamner. Je n'avais que ma canne à la maïn!
+Pauvre Omer!
+Émile Gois »
 Dans ce récit du massacre, une silhouette se détache,
 d'une allure brutale, celle d'Émile Gois.
 Le président de la cour martiale de la Commune,
@@ -1729,6 +1857,7 @@ coupé d'allées bien entretenues. La vasque du milieu est
 ornée d'un jet d'eau, sur lequel se jouent les arcs-en-ciel,
 
 - et où s'ébattent, en secouant leurs plumes, de graves
+canards.
 
 Les grilles en bois qui fermaient l'enclos ont été remplacées par des murs en maçonnerie. Les arbres ont
 grandi. Le site est plein de fraîcheur et de vie.
@@ -1740,6 +1869,7 @@ les cinquante otages attendirent la mort.
 
 Le grand bâtiment à un étage, surmonté d'un cloche-
 (x) Écrit en 1898. Voir pour la disposition du jardin en 1851, à défaut de photographie de l'époque, une gravure de l'{Uustration Au
+avril 1872.
 
 un peu de périlé sur la mort des otages
 ton, est toujours là, avec son balcon, d'où regardaient
@@ -1747,13 +1877,14 @@ les officiers fédérés.
 
 Le mur sinistre est tout noir. Le terhps a effacé les
 marques blanches qui étaient les éclaboussures des
+balles.
 
 Le jour où nous visitions, l'officier fédéré et moi, ce
 théâtre du massacre, le jardin était désert.
 
 A peine la gardienne avait-elle ouvert la porte, que
 
-nos regards à tous deux se portèrent sur le mur. Fentrais pour la première fois. L'officier revoyait, lui
+nos regards à tous deux se portèrent sur le mur. Fentrais là pour la première fois. L'officier revoyait, lui
 aussi, pour la première fois depuis 1871, ces lieux qui
 devaient lui rappeler de si poignants souvenirs.
 
@@ -1776,9 +1907,10 @@ fleurissent des géraniums rouges.
 
 Je jette un regard au fond de la fosse.
 
-C'est qu'ils furent entassés, tout sanglants.
+C'est là qu'ils furent entassés, tout sanglants.
 
 Sur la haute muraille, nous cherchons la trace des
+balles.
 
 L'oflicier fédéré me retrace la scène.:
 
@@ -1793,7 +1925,7 @@ arbres, étaient derrière nous. -
 
 Avaient-ils entendu? Avaient-ils compris qu'ils se trouvaient en face de l'un des exécuteurs de la terrible journée?
 
-Lorsque nous quittâmes le jardin de la rue Haxo,
+Lorsque nous quittâmes le jardin de la rue Haxo, nu
 et dévasté au jour du drame, aujourd'hui ombragé et
 fleuri comme une nécropole italienne, avant que la porte
 se refermât sur nous, je me retournai une dernière fois
@@ -1814,8 +1946,10 @@ Page 125. — L'Histoire qui. se trompe)
 M. Maxime du Camp n'est pas le seul qui, volontairement ou non, ait travesti les faits. Certains membres
 de la Commune eux-mêmes, dans les ouvrages qu'ils
 ont publiés, un peu hâtivement peut-être, se trompent
+parfois étrangement.
 
 C'est ainsi que Lefrançais (Étude sur le mouvement
+communaliste à Paris en 1871. — Neuchâtel, 1871)
 écrit, page 334, à propos de l'exécution de l'archevêque:
 
 Le mercredi 24 mai, vers cinq heures, nous apprîmes,
@@ -1836,11 +1970,11 @@ concernant cette exécution.
 ; un peu de périté sur la mort des otages?
 Autant de phrases, autant d'erreurs.
 - Comment M. Lefrançais, si véritablement il s'est renseigné auprès de tous, si seulement il a été présent à la
-mairie, n'a-t-il aucune connaissance des pas et démarches de Genton et de Fortin, ses amis, non plus que
+mairie, n'a-t-il eu aucune connaissance des pas et démarches de Genton et de Fortin, ses amis, non plus que
 des deux ordres signés de Ferré?
-Monseigneur Sura au nombre des six otages du mer-
+Monseigneur Sura au nombre des six otages du mercredi!
 Lefrançais dit encore que c'est vers cinq heures qu'il
-apprit l'exécution, qui, d'après lui, aurait donc lieu
+apprit l'exécution, qui, d'après lui, aurait donc eu lieu
 entre quatre et cinq. Or, les otages, nous l'avons
 montré, furent exécutés un peu avant huit heures.
 Malon n'est pas plus exact dans sa Troisième
@@ -1852,7 +1986,7 @@ fut fusillé rue de la Chine. Les cinquante otages de
 l'après-midi furent conduits rue Haxo.
 Lissagaray dans son Histoire de la Commune,
 Costa dans sa Commune Vécue, semblent ignorer les
-circonstances dans lesquelles Beaufort se mêla au mou-
+circonstances dans lesquelles Beaufort se mêla au mouvement insurrectionnel.
 Costa, parlant de Beaufort, dit: «.… le comte de #4
 
 Beaufort, élégant et vigoureux jeune homme, venu, on
@@ -1864,11 +1998,13 @@ membre du Comité central.
 Dans ses Souvenirs d'un Communard, Lefrançais,
 cette fois bien renseigné, avait déjà raconté les incidents qui précédèrent la mort de Beaufort.
 Lorsque nous arrivàmes au onzième, vers midi, une grande
+animation y règne.
 Nous rencontrons Delescluze sur l'escalier. Il interpelle
 vivement un homme d'une trentaine d'années, à la physionomie très intelligente, mais l'air très abattu.
 — Je vous en conjure, dit-il à Delescluze, tentez encore une
 fois de le sauver.
 — Nous venons de faire l'impossible, vous l'avez vu, sans
+y pouvoir parvenir.
 Presque en même temps retentit une décharge non loin
 L'homme tressaille et se couvre le visage, éperdu.
 — Entendez-vous, répond Deleseluze. Voilà le résultat de
@@ -1877,7 +2013,8 @@ venez de tuer votre beau-frère.
 Le citoyen auquel s'adresse notre collègue s'éloigne atterré.
 - — Qu'est-ce done? demandai-je. Quel est ce citoyen?
 — Vous ne le connaissez pas?
-— C'est Moreau, du Comité Central. Les hommes du 166°
+— Non. —
+C'est Moreau, du Comité Central. Les hommes du 166°
 viennent de fusiller de Beaufort, son beau-frère.
 - Beaufort était donc, d'après Lefrançais, propre beaufrère d'Édouard Moreau. Gouhier (voir note page 146)
 dit qu'il n'était que cousin du membre du Comité cenun peu de vérité sur la mort des otages.
@@ -1892,6 +2029,7 @@ Voici l'épisode des journées de juin 1848 auquel je fais
 allusion à propos de la lutte autour du Panthéon. Il est
 consigné dans le Prologue d'une Révolution de Louis
 à Ménard (page 162. Édition des Cahiers de la Quinzaine
+juin 1904):
 L'insurrection s'était concentrée pendant la nuit dans le
 quartier Saint-Jacques, dans la Cité, dans les faubourgs
 Saint-Antoine, Saint-Denis et dans le quartier du Temple.
@@ -1933,6 +2071,7 @@ Je n'ai pas voulu dire autre chose.
 
 Voici ce que raconte M. E. Ledrain, dans un article
 intitulé: « M. Émile Ollivier et le Pape » (Éclair du
+octobre 1904) :
 
 Je ne crois pas être indiscret en répétant ce que m'a dit
 un jour M. Hyacinthe Loyson. Mandé à Rome pour s'expliquer sur certaines accusations de libéralisme et sur certains
@@ -1943,6 +2082,7 @@ un peu de vérité sur la mort des otages
 (Pie IX), qui le congédia avec ces mots: « Regardez-moi
 bien. Vous pouvez dire à votre empereur et à l'archevêque
 de Paris (considérés comme ennemis), que le pape se porte
+bien. »
 
 M. Hyacinthe Loyson a confirmé ce grave propos …
 dans un article, paru dans le Siècle du 22 janvier 1906,
@@ -1954,6 +2094,7 @@ principaux entretiens avec Pie IX.
 
 « Vous retournez à Paris, me dit-il, vous verrez votre archevêque, vous verrez votre empereur. Dites-leur que le
 pape se porte bien, qu'il n'en veut à personne, mais qu'il;
+prie
 
 Je répondis: « Très-Saint-Père, je ne fréquente pas les
 Tuileries, mais quant à l'archevêque de Paris, je crois à
@@ -1962,23 +2103,26 @@ pouvoir assurer Votre Sainteté qu'elle ne le trouvera jamais
 parmi les ennemis de l'Église. » — « Speramio répliqua le
 pape en italien, puis il ajouta en français: QIl eût été
 beaucoup mieux ambassadeur à Londres qu'archevèque de
+Paris. »
 
-Monseigneur Darboy — parole de Pie le confirme
+Monseigneur Darboy — parole de Pie IX le confirme
 avec une singulière rudesse — était alors « l'ennemi »
 
 - dans le monde ciérical.;
 
 Au sujet des dissentiments bien connus qui s'élevèrent,
-entre Monseigneur Darboy et le Saint-Siège, lire la fameuse lettre du 26 octobre 1865: « Le Pape Pie au
+entre Monseigneur Darboy et le Saint-Siège, lire la fameuse lettre du 26 octobre 1865: « Le Pape Pie IX au
 Vénérable Frère Georges, Archevêque de Paris reproduite par M. Emile Ollivier dans son livre Le 19 Janvier partir de la 3° édition).
 ; Lire encore l'étude très documentée parue dans la
 Revue d'Histoire et de Littérature religieuses, numéro de
 
 Paris) intitulée: Monseigneur Darboy et le Saint-Siège.
+Documents inédits.
 (Page 159. — Sur deux lanternes)
 Costa, dans sa Commune Vécue (IL, 8), au sujet
 des lanternes que tiennent, dans mon récit, deux hommes du cortège des otages, me reproche d'avoir voulu,
 par une « invention de journaliste, dramatiser mon
+tableau
 Costa ajoute que mes deux lanternes eussent été
 bien inutiles, car il était à peine six heures et demie.
 Je crois, moi, qu'il était, non six heures et demie,
@@ -1989,6 +2133,7 @@ Certainement le sinistre cortège ne mit pas plus d'une
 demi-heure à se rendre, par le chemin de ronde, du
 perron de l'escalier de secours par où étaient descendus les otages, au lieu de l'exécution.;
 L'heure de l'exécution est confirmée par plusieurs
+témoignages.
 A l'audience du 8 août 1871 du troisième conseil de
 guerre (Procès des membres de la Commune), Trinquart,
 pharmacien de la prison, dépose: « J'ai entendu
@@ -2029,12 +2174,12 @@ par la tourelle, il a dû, comme moi, s'aider d'une;
 lumière quelconque, d'une lanterne.
 
 Et puis, voici encore un témoin du troisième conseil,
-de guerre, qui venir à mon secours.
+de guerre, qui va venir à mon secours.
 
 A l'audience du 9 août 1871, Vattier, détenu de droit
 commun à la prison, dépose: « Quelques instants après
 l'entrée du ‘peloton à la prison, on m'a fait éclairer le:
-corridor qui conduisait à l'escalier de secours. J'ai
+corridor qui conduisait à l'escalier de secours. J'ai vu
 passer les otages, etc. »
 
 Ce Vaitier, qui éclairait le corridor sur lequel s'ouvraient les cellules, a certainement éclairé l'escalier,.
@@ -2042,8 +2187,9 @@ plus obscur encore.
 
 Mes lanternes sont ainsi expliquées. Elles ne sont
 donc pas, comme l'écrit Costa, une « invention de
+journaliste
 
-(Page 180, — Laissez « cette charogne
+(Page 180, — Laissez là « cette charogne
 
 Comme le fait remarquer notre note en bas de
 page, nous enregistrons le mot, tel qu'il nous a été
@@ -2051,11 +2197,14 @@ rapporté par l'un des acteurs du drame.
 
 Il est entendu qu'il est loin de notre pensée de nous
 associer à cette suprême et bien inutile injure à celui
-dont on peut incriminer les actes, mais dont le courage, en face de la plus affreuse des morts, fut indé-
+dont on peut incriminer les actes, mais dont le courage, en face de la plus affreuse des morts, fut indéniable.
 
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce onzième cahier
 et pour vingt exemplaires sur whatman le mardi
+
+février 1908.
+Le gérant : CHARLES PÉGUY
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 
@@ -2080,6 +2229,7 @@ il sufjit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième, de la quatrième, de la
 cinquième, de la sixième ou de la septième série.
 
 Pour savoir ce qui a paru dans les cinq premières
@@ -2088,6 +2238,7 @@ cinq francs à M. André Bourgeois, méme adresse; on
 recevra en retour le catalogue analytique sommaire,
 1900-1904, de nos cinq premières séries, premier cahier
 de la sixième série, un très fort cahier de XI1+408
+grand jésus, marqué cinq francs.
 
 Pour s'abonner à la neuvième série des cahiers, qui
 
@@ -2100,6 +2251,7 @@ recevra les cahiers parus, et de quinzaine en quinzaine,
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur:
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
@@ -2108,7 +2260,11 @@ l'année, mais l'abonnement ainsi souscrit est, de droit,
 valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
-HÉHENPANISRME ) Autres pays de l'Union postale uni-
+
+Paris, départements, Alsace-Lorraine,
+
+Abonnement ordi- Algérie, Tunisie.... vingt francs
+HÉHENPANISRME ) Autres pays de l'Union postale universelle....... vingt-cinq francs
 Abonnement sur whatman... cent francs pour tous pays
 Les exemplaires sur whatman, tirage non réimposé,
 sont numérotés à la presse et imprimés au nom du
@@ -2120,6 +2276,9 @@ dans l'ordre de l'arrivée, les numéros les plus bas venant
 naturellement aux premières inscriptions; c'est ce numéro d'inscription qui devient automatiquement le
 numéro du tirage réservé à chacun des souscripteurs;
 l'édition sur whatman est striciement limitée au
+nombre d'exemplaires à chaque instant souscrit.
+
+PARTNER ES : à
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes.

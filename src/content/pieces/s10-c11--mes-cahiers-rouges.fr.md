@@ -5,7 +5,7 @@ lang: fr
 title: Mes cahiers rouges
 author: maxime-vuillaume
 isAvertissement: false
-wordCount: 6316
+wordCount: 5801
 ---
 Nous sommes vaincus; et nous sommes vaincus de la
 défaite la plus ingrate. Premièrement, au premier degré,
@@ -40,6 +40,8 @@ une certaine impureté, au moins métaphysique, un reliquat, un résidu d'impure
 
 dans la fortune; et qu'ainsi et pour la même cause et
 
+du même mouvement il n'y a de véritablement, de
+
 totalement pur, et ainsi de totalement grand, que la
 
 défaite, pourvu qu'elle soit vaillamment, glorieusement
@@ -56,23 +58,24 @@ désastres; et l'histoire ici, une fois dans son ordre, et
 son ordre admis, et mise à sa place, qui est grande, ne
 s'yest jamais trompée); — mais d'une défaite la plus mal;
 venue que l'on puisse imaginer; la plus disgracieuse, et
-disgraciée, la plus petites gens que l'on ait jamais
+disgraciée, la plus petites gens que l'on ait jamais pu
 faire et que l'on ait jamais faite et réussi à faire. Être
-vaincus, ce n'est rien. Ce ne serait rien. peut même être
-beaucoup au contraire. peut être tout; le suprême.
+vaincus, ce n'est rien. Ce ne serait rien. Ça peut même être
+beaucoup au contraire. Ça peut être tout; le suprême.
 Être vaincu n'est rien: (mais) nous avons été battus.
 Nous avons même été rossés. En quelques années la
 . société, cette société moderne, avant que nous ayons
-même le temps d'en esquisser la critique, est tombée
+même eu le temps d'en esquisser la critique, est tombée
 à un état de décomposition tel, à une dissolution telle
 que je crois, que je suis assuré que jamais l'histoire
-n'avait rien de comparable. Je ne crois pas que
+n'avait rien vu de comparable. Je ne crois pas que
 l'égoïsme notamment et les préoccupations de l'intérêt
 soient jamais tombés à ce degré de bassesse. Cette
 grande décomposition historique, cette grande dissolution, ce grand précédent que nous nommons littérairement la pourriture de la décadence romaine, la dissolution de l'empire romain, et qu'il suffit de nommer
 avec vous, cher monsieur Sorel, ruine du monde
 antique, n'était rien en comparaison de la dissolution
 de la société présente, en comparaison de la dissolution
+et de la déchéance de cette société, de la présente
 société moderne. Il y avait sans doute alors beaucoup
 plus de crimes et encore un peu plus de vice(s). Mais
 il y avait aussi infiniment plus de ressources. Cette pour:
@@ -80,8 +83,9 @@ il y avait aussi infiniment plus de ressources. Cette pour:
 _rituré était pleine de germes. Ils n'avaient pas cette
 sorte de promesses de stérilités que nous avons aujour-
 . d'hui, si l'on peut dire, si ces deux mots peuvent aller
+ensemble.
 Nous sommes des vaincus. Je crois, je suis assuré
-que jamais l'histoire n'a enregistré, n'a à enregistrer
+que jamais l'histoire n'a enregistré, n'a eu à enregistrer
 des vaincus comme nous, des vaincus autant que nous.
 ‘En moins de cent vingt ans l'œuvre non pas de la Révolution française, mais le résultat de l'avortement de la
 Révolution française et de l'œuvre de la Révolution
@@ -155,6 +159,7 @@ qui ravale sa défaite, celui qui est vaincu, sa salive
 qu'il ravale n'a pas le même goût que celui qui est
 vainqueur ou que celui qui n'est ni l'un ni l'autre. C'est
 un goût irrévocable, jusqu'à ce que la défaite elle-même
+ait été révoquée.
 
 Non seulement le vaincu ne peut irrévocablement.
 plus parler au monde le même langage que le vain-;
@@ -175,7 +180,7 @@ langage ancien régime, l'Europe bientôt entière s'intercala, finit par s'inte
 - à partir, Nos moins grands contemporains s'en apercevront peut-être bientôt, si, comme tout permet de le
 supposer, ils ont l'intention de changer encore une fois
 de langage, de substituer encore une fois un langage à
-un autre, un nouveau à un ancien, le langage syndicaliste au langage parlementaire. Nos pères n'ont pas
+un autre, un nouveau à un ancien, le langage syndicaliste au langage parlementaire. Nos pères n'ont pas pu
 se parler eux-mêmes pourtant) le langage révolutionnaire, le langage nouveau régime sans qu'intervint
 la guerre, et la victoire ou la défaite. Et il fallut choisir.
 Nos moindres contemporains (et quand je dis moindres
@@ -222,7 +227,7 @@ presque purement une Révolution politique, il y a
 qu'un résidu, qu'une épaisseur, qu'une difficulté: le
 monde; le reste du monde; l'autre monde; savoir
 
-seulement ce que le monde dira, comme on a ce
+seulement ce que le monde dira, comme on a su ce
 
 qu'il a dit. Savoir ce que feront les autres. Comment
 
@@ -253,7 +258,7 @@ Rousseau l'était sensiblement. Jamais on ne fut tant
 aux larmes, et au bélement de la paix. Quelques années
 ne s'étaient point écoulées que ce peuple inscrivait la
 plus merveilleuse épopée militaire que le monde aït.
-jamais à enregistrer. Aujourd'hui nous sommes
+jamais eu à enregistrer. Aujourd'hui nous sommes
 reconduits à la même situation, à une situation très analogue. Dieu veuille qu'elle ait au moins la même grandeur, à défaut de la réussite, qui temporelle n'estjamais
 
 15 donnée définitive. La même situation se reproduira: la
@@ -282,7 +287,7 @@ de la même considération, de la même définition dans
 . cette même création, naturelle, nous ne connaissons
 pas naturellement d'idée, d'esprit politique ou social,
 — j'oserai dire, religieux, — d'esprit historique enfin
-qui se soit réalisé, qui ait même apparaître sans un
+qui se soit réalisé, qui ait même pu apparaître sans un
 certain corpus, sans un corps de peuple, sans un appui,
 
 |. sans un soutien, Sans un mécanisme, sans un support
@@ -349,6 +354,7 @@ coin de la cheminée. A ce coin de cette vieille cheminée
 secrète. Nous avons été vaincus personnellement.
 D'autres, tout le monde, tous nos maîtres, se sont con_solés de cet échec; plus que de cet échec, infiniment
 plus; infiniment plus que d'une défaite: de cet avorte_ ment frauduleux de l'affaire Dreyfus. A force de s'en
+consoler, quelques-uns, hélas, bientôt s'en réjouissent;
 
 secrètement. Presque publiquement. Mais je ne m'en.
 consolerai jamais. Parce que je tiens à être ridicule, et
@@ -357,7 +363,7 @@ j'en parlerai toujours. Une occasion unique (s') était
 offerte de régénérer ce peuple. Une fortune. Un coup de
 fortune. Une occasion qui ne se représentera jamais.
 Comme il n'y en a pas deux, dans la vie d'un homme.
-; Dans la vie d'un peuple. Comme n'arrive pas deux
+; Dans la vie d'un peuple. Comme ça n'arrive pas deux
 fois. Comme il n'en est pas donné deux à la même per_ sonne, homme ou peuple. A la même. histoire. A la
 à même aventure. Ce crime a inauguré notre vie publique,
 notre vie civique. En réalité il a inauguré toute notre -
@@ -369,6 +375,7 @@ atteintes, une atteinte charnelle, une inscription physique de tous les anciens 
 et ensemble, et d'ensemble, de déchéance en déchéance,
 de démagogie en démagogie il a commandé, il a fait
 cette déchéance où nous sommes; il nous a mis où nous
+sommes.
 Je ne m'en tairai jamais. J'en resterai, j'en demeurerai, je m'en laisserai toujours inconsolable. Je n'ai
 jamais tant senti, aussi nettement, ce que c'est qu'un
 événement historique, qu'une fois, et que c'est toujours
@@ -385,9 +392,10 @@ ma classe. me répondait fort honnêtement. Je continuais, j'allais, j'allais. J
 … viens d'écrire ici, et de ce que j'espère bien que je finirai
 d'écrire un jour ou l'autre. J'allais toujours mon grand
 bonhomme de chemin. Quand une fois il me répondit si
+poliment, si honnêtement, si petitement, si soumis; si
 plein, si porté de respect, si porté de bonne volonté:
-Oui monsieur; que tout d'un coup, tout d'un ressaisisse_ ment je vis; je mesurai que n'y était pas du tout et
-que n'y serait jamais; qu'il n'y était pas du tout et
+Oui monsieur; que tout d'un coup, tout d'un ressaisisse_ ment je vis; je mesurai que ça n'y était pas du tout et
+que ça n'y serait jamais; qu'il n'y était pas du tout et
 qu'ils n'y seraient jamais, que tous ils n'y seraient temporellement éternellement jamais, eux autres, la postérité, posteri, et posteri posterorum.
 IL était si docile. IL avait son chapeau à la main. Il
 tournait son chapeau dans ses doigts. Il m'écoutait,:
@@ -421,6 +429,7 @@ on peut toujours remplacer la rosace abolie, dans le
 besoïn, par quelques carreaux de plâtre. Cela tient la
 même place; et même, pour qui veut s'en contenter, par
 la substitution même cela a sensiblement la même
+forme.
 Seulement cela ne fait pas le même office.
 La réalité, l'événement de la réalité, l'événement réel
 est cette rosace réelle aux fleurs de rose infiniment
@@ -442,7 +451,8 @@ carreaux de plâtre que dans le besoin, dans l'universel;
 besoin, dans la pauvreté nous mettons sensiblement au
 même lieu.:
 Je lui donnaïis du réel, il recevait de l'histoire. Dans RUES
-- s'obtenait la déperdition; la disparition; la défection;s
+quel mystérieux abîme intercalaire se faisait, s'opérait, -
+s'obtenait la déperdition; la disparition; la défection;s
 dans quel abime de la mémoire même; dans quel abîme
 sombrait le vaisseau précieux entre tous, le vaisseau
 qui ne fait qu'un voyage; dans cet abîme intercalé partout; (partout) entre la demande et la réponse; entre
@@ -452,12 +462,14 @@ mystérieux abîme où l'on y met quelque chose, du réel:
 et sans rupture apparente, sous des apparences de contiou il en sort tout autre chose; une imitation; une
 . conire-façon; presque toujours une parodie; une substitution; un substitut; un remplaçant; une chose tout
 ; à fait étrangère: une opération intellectuelle: une
+histoire.
 Je lui donnais du réel, comme à moi, comme avec
 moi, comme devant un cœur ami du même âge, comme
 . devant quelqu'un qui en eût été, comme devant quelqu'un du dedans, (et c'est exactement le sens de la
 communion, de toute communion), comme avec et à un:
 contemporain. Incontinent et comme;immédiatement,
 3 comme instantanément dans la même forme, dans les
+amis.
 
 mêmes paroles, dans le même moule il entendait ceci
 de l'histoire. Dans le même temps il m'entendait déjà
@@ -467,6 +479,7 @@ pour moi, pour lui au contraire, pour lui étrangèrement
 s'analysait aussitôt, se décomposaiït en un temps autre,
 en un temps étranger; en un langage autre, en un langage étranger.) IL m'entendait en un langage étranger.:
 C'est dire, hélas, qu'il ne m'entendait pas du tout.
+Et même moins. Et ce qu'il y a de merveilleux; et
 qui fait qu'on n'en sortira jamais, c'est que ce langage
 aussi parfaitement étranger correspond naturellement
 jusque dans ses moindres éléments. Au langage du
@@ -478,6 +491,7 @@ même mieux, et on le joue dans le langage de l'histoire.
 Ce que je nommais l'affaire Dreyfus, avec une certaine
 intonation, lui aussi le nommait l'affaire Dreyfus, non;
 d'un autre mot, vous pensez bien, avec la mêmeintonation, mais transportée seulement dans le registre du
+respect.
 De sorte que ce qu'il y a de merveilleux, c'est que la;
 conversation peut continuer tout le temps, sans qu'on à
 s'entende jamais, et qu'en fait toutes les conversations
@@ -498,9 +512,12 @@ et par cela même aussitôt on s'est déjà condamné, dans
 cette attitude mentale et par cette seule attitude mentale même, à ne jamais la savoir; j'entends à ne plus
 jamais savoir l'événement du réel.
 Jamais je ne mesurai dans un tel éclair, dans un tel
+saisissement, qu'il y a le réel, et qu'il y a l'historique ;
+qu'il y a la réalité, l'événement de la réalité, et qu'il y
 a l'histoire.
 Ils sont décalés l'un de l'autre, décalés de l'un sur
 l'autre. Entre l'événement réel de la réalité et l'événement feint, imaginé, imité de l'histoire un abîme se
+creuse instantanément partout, à chaque instant, à
 mesure, automatiquement, une fissure, intercalaire, une
 intercalation court partout. Un frémissement, un fris-
 - sonnement, un frisson de rupture secrète court partout.
@@ -573,10 +590,13 @@ Toute amitié, pour chaque homme, est comme une
 promotion. Elle s'obtient en coupant une certaine race,
 une certaine histoire, qui monte, à chaque fois par un
 certain temps, par une certaine date, qui barre.
+Et quand on la manque et dans la mesure où on la
 manque (et on la manque toujours en quelque mesure,
 comme toute opération humaine) on ne la recommence
 pas davantage; compte pour joué; on n'a tout de
 même que cette fois-là.
+
+lee
 
 Il est donné plusieurs fois à l'homme de faire son
 salut parce que ce n'est ni essentiellement, ni. surtout
@@ -594,11 +614,11 @@ recommencer ou changer du temporel. Rien du temps
 et du lieu ne se déplace. L'amitié est une opération
 d'une fois. Tout le temporel est une opération d'une fois.
 Une opération non inventée, non imaginaire. Ce n'est à
-pas qu'on peut rien rattraper, qu'un éclair de génie
+pas là qu'on peut rien rattraper, qu'un éclair de génie
 ou de la grâce paye pour toute la longueur d'une vie. Le
 plus grand génie du monde ne remplace pas d'avoir
 tel berceau, telle patrie, d'être sorti de telle race terrienne. Le plus grand génie du monde aussi ne remplace
-pas d'avoir telle amitié, à telle date, en ce lieu, tel
+pas d'avoir eu telle amitié, à telle date, en ce lieu, tel
 berceau d'amitié. Tout homme par sa naissance temporelle, par sa situation temporelle, par son lieu, par
 son temps temporel, par sa prise de date, une certaine
 zone d'amitié, et nulle autre, une certaine zone où il à
@@ -609,11 +629,13 @@ l'amitié que dans une seule génération, dans une seule
 promotion, dans une seule zone. Le reste est autre. Il
 n'est pas donné à l'homme de se faire un autre berceau,
 
-. de quelque sorte, ni de prolonger outre mesure, au delà
+à ni de se refaire le même, enfin de s'en faire un deuxième .
+
+de quelque sorte, ni de prolonger outre mesure, au delà
 . du temps marqué, l'usage de cet osier.
 à Je profitai aussi de la grande clarté qu'il y avait pour
 
-voir aussi et par cela même que comme j'ai l'hon-
+voir aussi et par cela même que comme j'ai eu l'hon-
 - neur de l'exposer nous autres de l'affaire Dreyfus nous
 ne serons jamais pour ceux qui viennent après nous
 . que des vieilles bêtes. Et ceux qui viennent après nous,
@@ -627,8 +649,9 @@ comme les coupes sombres et claires, qui repartiront,
 
 qui repousseront du pied. Contrairement à ce qui se
 passe dans les autres ordres, dans les ordres de la vie
+et de la végétation et de la fécondité de foisonnement, -
 
-- dans l'amitié nous n'avons pas à garder les places de
+dans l'amitié nous n'avons pas à garder les places de
 
 ceux qui disparaissent. Elles se gardent bien toutes?
 seules. Nul ne vient remplacer ceux qui manquent. Ce

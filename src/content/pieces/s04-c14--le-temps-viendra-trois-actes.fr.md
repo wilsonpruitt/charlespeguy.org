@@ -5,9 +5,10 @@ lang: fr
 title: Le temps viendra, trois actes
 author: romain-rolland
 isAvertissement: false
-wordCount: 20230
+wordCount: 21808
 ---
 Nous demandons à nos abonnés de distribuer autant qu'ils pourront le faire utilement ces vient de
+paraitre.
 
 Nous leur demandons de les publier et de les faire
 publier autant qu'ils pourront dans les périodiques,
@@ -15,6 +16,7 @@ journaux et revues; les périodiques reçoivent plus
 volontiers de la copie toute faite que des indications,
 même circonstanciées, pour de la copie à faire; en ce
 sens nos vient de paraître fonctionneront comme des
+prières d'insérer.
 
 Mais ni le ton ni le texte n'en seront jamais celui qui
 est devenu, sauf de rares et d'honorables exceptions,
@@ -39,6 +41,7 @@ ne vaut et rien ne peut remplacer la propagande personnelle. Mais nous espérons
 propagande personnelle un appui, une base, un moyen,
 — la base économique indispensable à tout mouvedixième cahier de la quatrième série:
 ment d'idées, la base matérielle indispensable à tout,
+travail intellectuel.
 Ces vient de paraître seront publiés selon la méthode
 suivante, qui est celle où nous publions tous nos
 cahiers. Le texte en sera établi par la rédaction des
@@ -58,6 +61,7 @@ départementale n'est pas moins importante que la;
 presse parisienne; personnellement je crois qu'elle est;
 plus importante et que, toutes proportions gardées,
 elle représente un beaucoup plus grand nombre de
+lecteurs sérieux.
 Pour la même raison nous demandons à nos abonnés
 de publier et de faire publier nos vient de paraître
 dans la presse que l'on peut nommer particulière ou
@@ -69,6 +73,7 @@ soit d'agronomie; — cette presse forme pour ainsi dire
 des départements intellectuels; comme la presse
 
 départementale proprement dite, et plus encore peutêtre, elle représente un grand nombre de lecteurs
+sérieux.
 
 Enfin et surtout nous demandons à nos abonnés, à
 ceux du moins qui sont qualifiés pour le faire, de
@@ -86,10 +91,12 @@ travailler. C'est ici un fait, et je dois au public de
 reconnaître que ce fait désormais n'est contesté par
 
 Paraîtront du même auteur dans la même collection:
+Michel Ange
 
 Sur les œuvres et les travaux de Romain Rolland axe
 publiés dans les éditions des cahiers, antérieures à la
 fondation des cahiers et dans les trois premières séries,
+se référer au :
 
 Sixième cahier de la quatrième série, cahier de courrier, courrier de Paris, inventaire des cahiers, en:
 forme de catalogue, un cahier de 72 pages, unfran
@@ -109,6 +116,7 @@ il suffit d'envoyer un mandat de trois ancs cinquant
 à M. André Bourgeois, administrateur des tiers,
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième et de la troisième série.
 RCE à Nous mettons ce cahier dans le commerce; nous le
 
 É Ce drame met en cause, non un peuple européen,
@@ -125,17 +133,18 @@ Sixième cahier de la quatrième série, cahier de
 courrier, courrier de Paris, inventaire des cahiers, en
 Jorme de catalogue, un cahier de 72 pages, un franc
 
-Le drame que l'on lire fut écrit dans le méme
+Le drame que l'on va lire fut écrit dans le méme
 temps que le Dingley de Jérôme et Jean Tharaud,.
 treizième cahier de la troisième série. Romain Rolland
 et les Tharaud ont travaillé séparément.
 
-.
+PERSONNAGES .
 
 LAWRENCE, aide de camp de lord Clifford, 25 à 30 ans. (
 CLODDS, aide de camp de lord Clifford, 25 à 30 ans.
 
 DAVID, fils de Debora, 6 ans.
+SOLDATS ANGLAIS, PRISONNIERS, FEMMES, ENFANTS BOERS
 La scène, en 1902, à Christburg, en Afrique
 
 Grande salle aux larges fenêtres. De robustes meubles:
@@ -148,29 +157,39 @@ Bible ouverte sur ses genoux. Elles parlent à mi-voix, avec
 de brusques éclats, où l'on sent la terreur, la haine, l'exaltation religieuse. — Au dehors, des fifres et des tambours
 jouent une marche militaire.
 
-— Voilà les païens, les Babyloniens!
+LES FEMMES, regardant à la fenêtre —
+
+Voilà les païens, les Babyloniens!
 
 — Ecoute leur diabolique musique!
 
 — Dieu nous a abandonnés! Dieu s'est retiré de
 nous!
 
+DEBORA
+
 Non, non! C'est une épreuve. Le Seigneur des
 armées visite notre ville au milieu des foudres et
 des tremblements de terre. Maïs la multitude ennemie disparaîtra comme une vision de nuit.
 
+UNE DES FEMMES
+
 Dieu nous a mis en butte à ses flèches. J'ai peur
 de sa colère.
 
-« Ne craignez point, ô vous, Jacob mon serviteur,
+LA VIEILLE NOËMI «
+
+Ne craignez point, ô vous, Jacob mon serviteur,
 n'ayez point de peur, à Israël. Car je suis avec
 vous ». Le miracle viendra.
 
 Un moment de silence.
+LES FEMMES, regardant
 
 Regarde ces conquérants! Ils ont l'air de mendiants, hâves et déguenillés. A peine tiennent-ils
+debout. —
 
-— Et celui-là, qui est jaune, gras et tremblant,
+Et celui-là, qui est jaune, gras et tremblant,
 comme Agag, roi d'Amalec! Il s'appuie sur son
 fusil. 11 grelotte de fièvre.
 
@@ -178,37 +197,59 @@ fusil. 11 grelotte de fièvre.
 
 — Crève, chien, que la peste te dévore!
 
+LE PETIT DAVID
+
 Je veux voir.
 DEBORA, saisissant son fils des bras de la servante,
 et lui appuyant la figure contre la vitre
 Regarde ceux qui ont tué ton père!
+LA SERVANTE
 Dis: qu'ils meurent!
+Mourez!
 
-« Ils seront mangés des vers comme un vêtement:
+De LA VIEILLE NOËMI «
+
+Ils seront mangés des vers comme un vêtement:
 ils seront consumés par la pourriture, comme la RAS
 à La mort les tient déjà.
+DEBORA
 Et c'est devant cet hôpital, ces cadavres qui se
 traînent, que notre peuple a fui! Pourquoi a-t-il
 abandonné, sans la défendre, la ville? de
 Ils n'ont pas fui. Ils les laissent s'entasser dans la dre:
 fosse. Après, ils les cerneront. Ils allumeront le feu: TER
 aux quatre coins de la ville, et tout sera brûlé! #4
-« Nous aussi, s'il le faut. As-tu peur?
+Et nous?
+DEBORA
+rar ; à «
+Nous aussi, s'il le faut. As-tu peur?
+brûlé! AU.
+DEBORA
 Que je meure comme Samson avec les Philistins! de.
 Que je meure aussi! LE
 Roulement de tambour.: #0
+
+LES FEMMES
 
 Que font-ils?
 — Ils font cercle autour de la place.
 — Ils abaïssent notre drapeau! Ils vont hisser le
 leur.
+DEBORA
 Cela ne sera pas. Dieu, fais que cela ne soit pas!
+NOËMI, se levant
 Le miracle! Je le sens.
+DEBORA
 Prions. Elles s'agenouillent toutes. Nous vous attendons,
 Seigneur! Mon âme vous appelle dans la nuit!
-Le pauvre ne sera point trompé dans son espé-
+UNE FEMME
+Le pauvre ne sera point trompé dans son espérance!
+UNE AUTRE FEMME
 C'est le Seigneur qui blesse, et c'est lui qui
+guérit!
+DEBORA
 Écrase tes ennemis! Efface-les de la terre!
+Frappe!
 Elies se taisent, frémissantes, les unes les mains jointes et
 levées, les autres couchées de tout leur corps à terre. —
 Debora, les bras en croix serrés sur sa poitrine, toute
@@ -220,10 +261,12 @@ la vieille Noëmi tremble. Debora a fermé les yeux; des
 larmes coulent le long de ses joues.
 
 van UNE FEMME s'approche craintivement de la fenêtre et regarde
+Le drapeau flotte!
 LA VIEILLE NOËMI, que ses servantes aident à se relever Le
 Ce sera pour plus tard.
 - Elles se relèvent avec découragement. à
 Qu'attends-tu done, 6 Dieu?
+DEBORA
 Que nous agissions pour lui! où
 Elle se relève, indomptable.
 ,.
@@ -233,15 +276,22 @@ Elles disparaissent en silence.:
 Lord Clifford entre, suivi du docteur sir Thomas Miles et
 du soldat Owen.
 MILES, jetant, du seuil, un regard autour de la pièce "0
+Personne.
+CLIFFORD
 La porte se referme. Ils viennent de disparaître.
+ATOS La
 
-En traversant la cour, j'ai leurs silhouettes à
+En traversant la cour, j'ai vu leurs silhouettes à
 cette fenêtre. Ils nous épiaient.
+CLIFFORD
 Ils nous épient toujours. En ce moment encore,
 derrière les murs, les portes... 11 s'assied. A Owen:
 Demandez madame Erasmus de Witt. Dites que
 lord Clifford désire avoir l'honneur de lui parler.
+MILES, s'asseyant
 Eh bien, nous y voici enfin dans cette fameuse
+capitale!
+CLIFFORD
 Belle capitale! Des fermes, des hangars. Personne
 dans les rues, que des chiens hargneux, des poules
 maigres, quelques drôles, des Juifs qui crient:
@@ -250,46 +300,69 @@ voler; et derrière les vitres, ces faces blêmes de
 femmes, et ces regards haineux. Personne ne résiste.
 Pas un soupçon de défense. Un insaisissable ennemi
 qui s'éloigne toujours.
+MILES
 Batailleur! Vous ne rêvez que plaies et bosses. A
 défaut d'ennemis, nous avons assez à faire avec cette
 nature meurtrière, et ces espaces, qui semblent
 reculer à mesure qu'on avance.
 
 Heureusement! S'il n'y avait pas le plaisir dela
+difficulté vaincue!.… En.
 Vous n'avez pas l'air enthousiaste de votre
 Je suis honteux, mon cher. Toute cette force ES
 gigantesque, pour déposséder de leurs champs
 quelques fermiers! Il n'y a aucun honneur à être les
 plus forts. Le plaisir est de vaincre un adversaire PA:
 de son rang et de sa trempe. Quand cela seratil
+fini?
+
+À MILES
 
 Bah! c'est toujours ainsi. Si les forts ne mangeaient pas les faibles, il n'y aurait pas de civili- NE.
+Dee"
+sation.
+CLIFFORD
 à C'est bien possible. 2 NE
+Il bâille.
+à MILES 1108
 Cette grande maison vide est lugubre. Invitons
 les camarades à venir pendre la crémaillère. Voulez- Sas
 vous que j'aille le leur dire? BEA.
 
+CLIFFORD
+
 C'est cela, Miles, faites ainsi. Ce sera plus convenable.
+OWEN, rentrant ;
 Maréchal, madame de Witt venir.;
 Quelle mine vous avez, Owen!
+OWEN
 Ah! maréchal, elles étaient, toutes les femmes,
 debout dans la cuisine, appuyées contre les murs
 tout autour, et au milieu madame de Witt, avec la
 vieille madame, assises dans la cheminée sans feu.
 Elles ne bougeaient pas, elles ne parlaient pas, et
 elles me regardaient.
+CLIFFORD
 Eh bien, Owen, les femmes vous font peur maintenant?
+OWEN
 Ce n'est pas peur; mais cela fait mal de voir
 comme on est haï.
+CLIFFORD
 Vous n'êtes pas habitué encore à cela?
+OWEN
 Non, maréchal, je ne peux pas m'y faire.
+
+CLIFFORD :
 
 Vous vous y ferez, mon garçon. Vous en verrez
 bien d'autres.
+OWEN
 Quand on n'est pas d'accord, je comprends qu'on
 se boxe; mais pourquoi s'en vouloir après? — S'ils
 croient qu'on est ici pour son plaisir!
 La porte s'ouvre. Debora paraît, avec son enfant. Elle
+s'arrête, immobile.
+CLIFFORD, se présentant gravement
 Lord Clifford, généralissime de S. M. B. s'incline.
 — Debora ne bouge point. Je tenais, madame, à m'excuser
 de la nécessité où je suis de prendre logement chez
@@ -304,20 +377,27 @@ autant qu'il se peut, la gène de ma présence. Cette
 grande pièce et l'antichambre voisine serviront à
 mon usage personnel et à celui des bureaux de:
 mon état-major. Tout le reste vous est réservé.
+DEBORA
 Vous disposez de qui ne vous appartient pas.
 
 Cette maison est à moi; la force vous en fait maître,
 mais elle ne vous donne aucun droit. Je n'accepte
 rien d'elle.
 
+CLIFFORD
+
 Vous vous trompez. Je ne vous demande pas
 d'accepter de moi ce qui est votre bien; je vous
 demande de m'y accorder l'hospitalité.
 Vous savez bien que je ne puis refuser. Passezvous donc de ma permission.
+CLIFFORD
 Madame, quand je disposerais de toute la force
 du monde, elle ne saurait me dispenser de courtoisie. Votre ville m'appartient; mais ici je ne me
 regarderai jamais que comme votre hôte.
+DEBORA ;
 Je méprise les mots. Je juge les actes. Je vous
+hais.
+CLIFFORD
 Je ne vous demande pas de distinguer, en moi,
 l'homme, de la tâche qu'il accomplit. Ma dignité me
 défend de rejeter la responsabilité de mes actes.
@@ -326,7 +406,8 @@ détester. Je m'incline devant votre douleur, avec
 
 un ce passion profonde pour les malheurs que
 j'ai malgré moi apportés.
-_. mencer, vous recommencerlez. 118440
+DEBORA _.
+mencer, vous recommencerlez. 118440
 Se Oui. Depuis le commencement de la scène il regarde avec
 attention le petit David. Votre enfant? Debora fait signe que
 oui. — Clifford se penche vers l'enfant, qui se cache. Restez,
@@ -336,48 +417,81 @@ Jene me sauve pas. ‘NS
 CLIFFORD le regarde avec attention
 Il ressemble. à mon petit garçon.
 Il se passe la main sur le front.
+DEBORA SEINE
 Vous avez un enfant? Dieu vous l'enlève!
+CLIFFORD
 Madame!... Après un court silence. Il ne vous à que … Pia
+trop écoutée.
+DEBORA :
 Pardon. — Quel âge avait-il?
+CLIFFORD
 Huit ans. — Et celui-ci? 008)
 
+DEBORA
+Six ans.
+CLIFFORD
+
 Il est plus fort que le mien.
+DEBORA
 Quand l'avez-vous perdu?
+CLIFFORD
+Il y a trois semaines.
+DEBORA
 Ici? Clifford fait signe que oui. Sa mère vit-elle encore?
+CLIFFORD
 Elle est morte avec lui.
 DEBORA remue les lèvres, semble pleine de pitié, et prête;
 à l'exprimer; puis elle se reprend
 Dieu est juste. Dieu est juste.
+CLIFFORD
 Vous êtes plus cruelle que nous, madame.
 Elle se tait. Avez-vous d'autres fils?
+DEBORA
 Deux autres plus âgés, de douze et quatorze ans.
+CLIFFORD ;
 Où sont-ils?
 
-- Ils se battent contre vous. NE
+AU Nate rte HSE -
+
+Ils se battent contre vous. NE
 Je me battrai aussi!
+CLIFFORD BU.
 Vous avez encore du bonheur.
+DEBORA se.
 Ou du deuil pour l'avenir. — Je ne me plains
 pas. J'ai fait le sacrifice de leur vie et de la mienne.
 Mais nous aurons la vôtre. à
 Puisque vous nous haïssez tant, pourquoi êtes- Rs.
 vous restées? que n'avez-vous suivi les hommes?
-Nous les eussions gênés. Nous aurions manger
+DEBORA y
+Nous les eussions gênés. Nous aurions dû manger
 leur pain. Ici, c'est le vôtre que nous mangeons.
 C'est pour vous que nous sommes une gêne.
+CLIFFORD
 Et si nous vous maltraitions?
+DEBORA
 Tant mieux! Nous vous ferons agir contre l'humanité. Nous vous déshonorerons. Persécuteznous!:
+Elle sort.
 Clifford reste les yeux fixés sur la porte qui vient de se
 fermer, hausse les épaules, et soupire.
+Miles rentre.
+MILES à
 C'est convenu; ils me suivent. — Eh bien, vous
-avez la dame? Est-elle belle, comme on dit?
+avez vu la dame? Est-elle belle, comme on dit?
 Vous a-t-elle joué la tragédie? — Qu'est-ce que
 vous avez?
+CLIFFORD
+Rien.
+MILES
 Égayez-vous, mon ami, prenez une figure moins:
 soucieuse. Nos amis vont venir. Vous savez quelle
 influence ont les traits d'un chef sur tous ceux qui
 l'entourent.
+CLIFFORD, sèchement
 Je sais mon devoir, je vous remercie.
+MILES
 Que s'est-il donc passé depuis que je vous ai
+quitté
 Voyez-vous, docteur, je ne me suis jamais leurré
 sur le mensonge de cette civilisation, qui s'arroge
 le droit de dépouiller de leurs patries les races dites
@@ -386,20 +500,26 @@ inférieures. Mais jamais ce mensonge ne s'est étalé
 plus grossièrement que dans cette campagne où
 l'adversaire est une vieille race européenne, égale
 ou supérieure à son vainqueur.
+MILES
 Oh! supérieure, vous aimez à rire?
+CLIFFORD
 Je ne plaisante pas. Quelle grandeur morale dans
 cette femme que je viens de voir! Et quelle tristesse
 de penser que nous réduisons au désespoir des,
 êtres que, mieux que personne, nous sommes faits
 pour apprécier! Owen le disait tout à l'heure: il y
 a des moments où la haïne des autres est insupportable.
+MILES
 Les autres! Si l'on devait s'occuper de ce que
 pensent les autres! Vous ne vous en souciiez guère
 autrefois; vous suiviez votre idée, et vous aviez:
+raison.
+CLIFFORD
 J'ai aimé la guerre, oui, je l'ai beaucoup aimée;
 c'était un grand bonheur pour moi, quand j'étais
 plus jeune. Mais à notre époque, Miles, et à notre
 âge, un homme qui réfléchit ne peut pas ne pas
+sentir ce qu'il y a d'archaïque dans la guerre; et on
 a honte un peu de s'y mêler.
 
 MILES qui, pendant qu'il parle, lui a pris la main et lui tâte
@@ -420,12 +540,15 @@ tendances à la sensiblerie est simplement un individu ou un peuple qui donne de
 sénilité, diminution de vie. — Et pour parler france,
 au fond, voulez-vous que je vous dise ce que vous
 avez: vous êtes fatigué, voilà tout.
+CLIFFORD
 Cela est vrai, je suis exténué de corps et d'âme.
+MILES
 
 Cette entérite du mois passé vous a rongé jusqu'aux moelles. Vous avez encore un peu de fièvre
 en ce moment.
 
-J'ai toujours la fièvre depuis... depuis ces évé- FAR
+ESS à
+va J'ai toujours la fièvre depuis... depuis ces évé- FAR
 Oui, oui, n'y pensez pas. — Ah! c'est un climat
 terrible, et vous étiez fortement atteint. Une consti
 
@@ -434,25 +557,47 @@ tution moins robuste n'y eût pas résisté. Mais nous
 en sommes venus à bout; ce n'est plus qu'une
 
 affaire de jours.
+CLIFFORD SANTE
 Je suis bien usé. Je ne m'intéresse plus à ce que er:
 
 je fais. J'ai envie parfois de partir.
+MILES
+Partir? Où cela ?
+CLIFFORD
 
 Pour l'Angleterre.
 
+MILES LITE
+
 Vous n'y pensez pas.
+CLIFFORD
+J'y pense beaucoup au contraire.
+
+Quelle folie ! — Réfléchissez…
+
+CLIFFORD "A
 
 Ne discutons pas. Je ne vous dis pas que jele
 
 ferai; mais si je voulais le faire, vos arguments
 seraient inutiles. Je me décide seul, moi-même.
+MILES
 Bien. — Vous donneriez votre démission?
+CLIFFORD
+Peut-être.
+MILES
 Qui vous remplacerait? — Ah! Graham, naturellement.
+CLIFFORD
 Graham? Il est incapable de diriger une armée.
+MILES
 Il vient de gagner une assez jolie bataille à
+Bethléem.
+CLIFFORD
 Une charge de cavalerie. C'est un sabreur; il
 n'est pas un commandant d'armée.
+MILES
 Il a un fort parti pour lui.
+CLIFFORD
 Je sais. Il serait bien aise de me supplanter. Mais
 cela, jamais, jamais, Miles! — Il ne cesse de critiquer la modération que j'essaie d'apporter aux
 nécessités de la guerre. Avec lui, ce serait une politique implacable. Je nelui céderai pas la place. Je
@@ -461,19 +606,26 @@ Bravo! On ne doit jamais laisser son poste, même:
 si on le croit mauvais. On peut toujours y faire
 quelque bien, et on empêche en tout cas un autre
 d'y faire plus de mal.
+CLIFFORD
 Graham! J'aurais travaillé pour Graham! Et
 c'est vous, Miles, mon meilleur ami, c'est vous qui -
 venez me parler de cela! On frappe à la porte. Entrez!
+Entrent deux jeunes officiers. Clodds, Lawrence, bonjour.
 Eh bien, vous avez parcouru la ville?
-Maréchal, nous avons les principaux quartiers.
+LAWRENCE
+Maréchal, nous avons vu les principaux quartiers.
 On ne rencontre personne. Tout est fermé; les
 portes sont verrouillées; les volets sont clos. On
 dirait que tout est mort. Quand on enfonce une
 porte, on trouve à l'intérieur des femmes, des vieillards, des enfants, assis dans l'obscurité, sans parler.
+CLODDS
 Ce silence est écrasant. On a envie de les faire
+crier.
+CLIFFORD
 Vous ne vous attendiez pas à ce qu'on nous fit
+fête ?
 
-,
+LAWRENCE ,
 
 Non, maréchal; mais ils pourraient comprendre
 que nous ne sommes pas leurs ennemis, que nous
@@ -483,7 +635,12 @@ Que voulez-vous? Il faut se faire à ce que les
 bonnes intentions ne soient jamais comprises. —
 Continuons malgré tout à faire ce que nous voulons
 faire, et tâchons de les rassurer. — Clodds, avezvous rédigé cette proclamation que je vous avais
-« Proclamation aux habitants de la République
+dictée ?
+CLODDS
+Oui, maréchal.
+CLIFFORD
+Voyons. «
+Proclamation aux habitants de la République
 S. A.— Aittendu que les forces de S. M. le Roi qui
 sont sous mon commandement sont entrées sur le
 territoire de la République S. À., et que des bruits
@@ -499,6 +656,9 @@ connaître ce qui suit:
 toute vexation sont garanties à la population non
 
 Le général Graham entre sans frapper.
+MILES, se retournant
+Graham.
+GRAHAM
 
 Pardon si je vous interromps. Des nouvelles
 graves. J'entends les derniers mots de votre lecture.
@@ -516,9 +676,13 @@ l'intention évidente de faire sauter l'édifice. — Ce
 
 n'est pas tout.
 
+CLIFFORD
+
 Je ne sais comment vous faites, Graham: les
 
 mauvaises nouvelles naissent sous vos pas.
+
+GRAHAM
 
 C'est sans doute que je récolte ce que d'autres ont
 semé. — Je continue: Un gueux vient d'insulter le
@@ -526,16 +690,26 @@ drapeau et a tenté d'assassiner un soldat. J'ai tout
 lieu de croire que c'est lui que l'ennemi avait
 chargé de faire sauter l'Hôtel de Ville. Voyez-le,
 jugez-le. Si la ville n'est pas courbée sous la terreur, la révolte éclatera de toutes parts.
+CLIFFORD
 Vous avez donc bien envie, monsieur, de faire des
 martyrs? — 11 hausse l'épaule. Faites amener l'homme.
 Entre sir Lewis-Brown.
+MILES
 Qu'y a-t-il, sir Lewis? Vous n'avez donc pas de
 mauvaises nouvelles à nous apporter, vous?
-De mauvaises nouvelles? D''excellentes au contraire. — Permettez que je m'asseye. Je suis exténué! — Tout le mieux du monde.
+LEWIS-BROWN :
+De mauvaises nouvelles? D''excellentes au contraire. — Permettez que je m'asseye. Je suis exténué! — Tout
+va le mieux du monde.
+MILES
 Le général nous disait à l'instant qu'une conspiration.
+
+LEWIS-BROWN ;
 
 Ils peuvent faire ce qu'ils veulent maintenant.
 Nous sommes arrivés à temps.
+CLODDS
+Où cela ?
+LEWIS-BROWN où
 Aux mines. Ah! il s'en est fallu de peu. Quand
 je suis arrivé aux puits de Guld-Fontein avee le
 détachement que vous m'aviez confié, nous avons
@@ -546,14 +720,18 @@ machine n'est endommagée. C'est un résultat inespéré de la marche magnifique
 pas le rêver. J'ai placé tout autour de l'entrée un
 cordon de sentinelles, et j'accours télégraphier la
 nouvelle à nos actionnaires. Quelle joie pour la
-nation! Quelle fierté pour nous! — Où est le télé-
+nation! Quelle fierté pour nous! — Où est le télégraphe ?
+CLODDS
 Le télégraphe est coupé.
-Par Dieu! — faut envoyer un exprès. — Marc-
+LEWIS-BROWN
+Par Dieu! II — faut envoyer un exprès. — Marc-
+chal!...
 CLIFFORD, tournant le dos à Lewis-Brown
 Occupez-vous de cela, Clodds.
 
 LEWIS-BROWN, distribuant avec effusion, à droite et à gauche,
 des poignées de main, que les autres acceptent sans cordialité
+Merci, messieurs, merci !
 
 Il sort avec Clodds, qui revient aussitôt. — Ils se taisent,
 et évitent de se regarder. Clifford mâche sa moustache;
@@ -561,24 +739,34 @@ Miies a un petit rire ironique; et Graham réprime un
 geste violent, en regardant la porte par où Lewis est sorti.
 — Ils restent un instant ainsi, humiliés et honteux.
 Eh bien, ce prisonnier?
+LAWRENCE
+Le voici.
 Des soldats amènent un paysan, sale et déguenillé, aux
 vêtements déchirés, à l'air idiot. Lord Clifford le considère
+quelques instants.
 Richard Carnby entre, après avoir frappé.
+RICHARD CARNBY
 Il paraît que vous allez faire fusiller ce drôle? Je
 vous demande la permission d'assister à l'interrogatoire, et de prendre quelques notes.
+CLIFFORD
 Écrivez, monsieur, écrivez, si le cœur vous en
-dit. 11 vers le prisonnier, C'est vous qui avez voulu
+dit. 11 va vers le prisonnier, C'est vous qui avez voulu
 tuer un de mes soldats? L'homme balance lourdement la
 tête, en le regardant, ricane et tremble. Qu'a-t-il? — Qui
 êtes-vous? Votre nom? Méme jeu. Est-ce qu'il ne
 comprend pas? L'homme dit des paroles inintelligibles.
 Quelle langue parle-t-il? Ce n'est pas le hollandais.
 
+MILES
+
 C'est un patois, mêlé de cafre et de hottentot; je
 n'arrive pas à y rien démêler.
+GRAHAM
 Il fait exprès de ne pas répondre: Qu'a-t-on
 besoin de ce qu'il dit? On l'a pris sur le fait.
+CLIFFORD, aux soldats
 Racontez ce que vous avez vu.
+UN SERGENT
 Nous arrivions à l'Hôtel de Ville; il était couché
 devant la porte, sur les marches. En nous voyant,
 il s'est levé et il est venu à nous; il agitait un
@@ -589,34 +777,50 @@ dans le ventre, et nous tous nous nous sommes jetés
 sur lui. Le lâche s'obstinait: il a fallu l'assommer
 coups de crosse pour lui arracher le drapeau; mais
 il l'a mis en pièces.
+GRAHAM
 C'est clair.
 CLIFFORD, haussant les épaules
+Un stupide fanatique.
+GRAHAM
 Que vous faut-il de plus?
 
+CLIFFORD
+
 Ils n'ont laissé ici que les infirmes et les idiots.
+GRAHAM
 Celui-là est resté pour faire sauter l'Hôtelde Ville:
 il n'y a aucun doute là-dessus. Le paysan continue àse
 balancer, suivant des yeux les officiers qui parlent; il semble
 approuver Graham: Voyez, il en convient, le bandit.
+CLIFFORD
 ne comprend pas. Il est fou.
+GRAHAM
 Ce serait trop facile de s'en tirer avec cette
+excuse.
 CLIFFORD, interrogeant Miles du regard
+Docteur.
 MILES, examinant négligemment l'homme
-Peuh! il comme vous et moi. C'est un exalté.
+Peuh! il va comme vous et moi. C'est un exalté.
 À ce compte, nous serions tous fous. Et nous savons
 bien, à vrai dire, que chacun est fou plus ou moins.
 Celui-là est normal. Bon pour ce que vous en voulez
 faire.
+CLIFFORD
 C'est ridicule. Ce sont les condamnations de ce
 genre qui alimentent le fanatisme.
 
+De NET à : CRT FETE
+
 Tant mieux! Je préfère un franc incendieäun
 feu qui couve.
-Belle politique, et humaine!
+Belle politique, et humaine! EU
 La meilleure politique, et la façon la plus LA
 humaine de faire la guerre est de la faire impitoyable: on en finit plus vite.
-C'est votre avis? «
+C'est votre avis?
+MILES «
 C'est mon avis.
+us Les autres approuvent.
+CLIFFORD
 Soit. — Fusillez-le. Ke.
 RUE: Les soldats emmènent le prisonnier. Celui-ci, qui n'a cessé ce
 4 de suivre des yeux les gestes et les mouvements des lèvres pue
@@ -628,26 +832,35 @@ traits subitement décomposés. On l'emmène à reculons.
 ne résiste pas, il ne parle pas, il profère quelques Qu:
 a sons inarticulés; il tremble et ne quitte pas des yeux
 É Clifford jusqu'à ce que la porte se referme sur lui.
+LEUR
 Damnée brute! Rien à en tirer. — Avez-vous
-remarqué que les moutons aussi, quand on leur Dot
+remarqué que les moutons aussi, quand on va leur Dot
 
 couper la gorge, tremblent, comme s'ils se doutaient
 de la chose?
+LEWIS-BROWN, rentrant
 
 Voilà qui est fait. Ils auront la nouvelle demain
 pour l'ouverture de la Bourse. On illuminera dans
 la Cité. — Et vous avez condamné un homme, à ce
 qu'on dit? C'est cet individu avec qui je me suis
+croisé ?
+
+CLODDS, à Clifford
 
 Maréchal, dois-je continuer la lecture de la pro-
 
 Elle n'a plus de sens. Elle parlaït d'amnistie. Les
 
 faits la démentent déjà.
+LEWIS-BROWN
 
 Raison de plus pour la publier! — Vous me pardonnez, maréchal, de dire mon humble mot en
 passant? — Il faut pallier par des discours l'impression produite par les actes de rigueur auxquels
 nous sommes obligés. A Graham. Ne croyez-vous pas,
+général?
+
+GRAHAM
 
 Nous gardons toujours trop de ménagements avec
 ces rebelles. On n'en peut venir à bout qu'en les
@@ -656,12 +869,14 @@ quand la force la devance; et je ne vois aucun
 
 inconvénient à ce qu'on parle d'indulgence, pourvu
 qu'on ne l'applique pas.
+CLIFFORD
 Vous moquez-vous, monsieur? Croyez-vous que
 j'engagerais mon nom à des promesses que je serais
 Vous ne faites de promesses à l'ennemi, que sous
 certaines conditions. S'il viole ces conditions, — et
 nous sommes sûrs d'avance que ces conditions
 seront violées, — vous êtes délié de vos promesses.
+LEWIS-BROWN
 C'est évident. Il n'y a qu'à introduire dans le
 texte quelques formules simples, qui nous laissent
 la liberté d'agir à notre gré. — Voyons la proclamation. Vous permettez, maréchal? la prend des mains;
@@ -678,7 +893,7 @@ nous serait loisible d'user de notre victoire sans
 : aucun ménagement. Nous ne le faisons pas; au
 moins faut-il qu'on le sache. Si nous ne nous
 vantons pas nous-mêmes, personne ne le fera pour
-nous. Ils sont tous en Europe à calomnier jalouRé sement nos actes, quand nos actes sont un modèle
+nous. Ils sont tous là en Europe à calomnier jalouRé sement nos actes, quand nos actes sont un modèle
 pour tous. « Je ne crois pas que dans l'histoire du
 monde on ait conduit une guerre avec autant d'humanité. » (1) Y a-t-il rien de plus beau que les
 sacrifices que nous faisons, pour ouvrir à la civilisation ces terres qui lui étaient fermées par la
@@ -687,6 +902,7 @@ de force le commerce, l'industrie et la religion, pour
 mettre en valeur enfin les richesses inestimables
 que Dieu y avait placées en dépôt, et qu'il y a une
 sorte d'impiété à ne pas faire fructifier!
+RICHARD CARNBY
 Voilà une belle conception, Lewis! L'Angleterre,
 banquier de Dieu!
 Elle en est bien le soldat. Le fer et l'argent vont
@@ -697,40 +913,62 @@ nos intentions humanitaires?
 
 Cela me paraît légitime. ne -
 C'est politique. RU.
+LAWRENCE
 Et c'est la vérité même.
+RICHARD CARNBY, faisant la grimace Mer a
 Pour moi, je n'en suis pas.
 Maréchal, qu'en pensez-vous? “4
+CLIFFORD
 Allez, messieurs, allez. Je serai curieux de voir Se:
 votre projet. Je vous répondrai ensuite. pis
 Écrivez donc, Clodds: « Considérant que... la
 civilisation. l'humanité. » enfin, le plus éloquent Le
 que vous pourrez. Vous arrangerez cela de votre
 Je sais, j'ai déjà écrit cela vingt fois. — « … que $1%
-nous sommes venus défendre les droits de l'humanilé et la justice violés. »
+nous sommes venus défendre les droits de l'humanilé et la justice violés.
 
-; Parfait. 11 parcourt la proclamation. La suite est excellente. « … garantissons la sûreté et l'immunité
+LEWIS-BROWN »
+
+;
+
+Parfait. 11 parcourt la proclamation. La suite est excellente. « … garantissons la sûreté et l'immunité
 de toute vexation.…. respectons toute propriété
+privée... »
+À GRAHAM
 Attention! « Autant que cela est compatible
-avec les opérations de la guerre. »
+avec les opérations de la guerre.
+LEWIS-BROWN
+Naturellement.
+GRAHAM »
 6 « Et pourvu que les habitants, de leur côté,
 s'abstiennent de tout dommage malveillant à la
+propriété. »
 Quelle propriété? La leur?
+LEWIS-BROWN
 La nôtre. Enfin celle de l'Etat. Vous comprenez
 bien.
+GRAHAM
 Cet article vise les destructions de chemins de
 fer, de télégraphes, tout ce qui est de nature à
 entraver le service public, et la marche des troupes.
 
+MAN Le à MILES, de même :
+
 Il ne s'agit que de s'entendre. Enfin nous leur
 défendons de se défendre.
+LEWIS-BROWN :
 Sans doute. Et c'est ici qu'il s'agit de leur inspirer
 une crainte salutaire.
 « Si toutefois des dommages malveillants sont
 causés à la propriété, les coupables immédiats de
 ces actes, et tout individu y impliqué... » “4
-« … directement ou indirectement... »
-.… directement ou indirectement, seront pas- +5
-sibles des peines les plus sévères, dans leurs personnes et dans leurs biens. »
+LEWIS-BROWN à « …
+directement ou indirectement...
+GRAHAM »
+.…
+directement ou indirectement, seront pas- +5
+sibles des peines les plus sévères, dans leurs personnes et dans leurs biens.
+LEWIS-BROWN »
 Ceci n'atteint que ceux qui peuvent être convaincus de complicité plus ou moins directe dans ces
 actes de vandalisme. IL est quelquefois difficile
 d'établir cette complicité. En réalité, les popula-
@@ -741,17 +979,24 @@ _des forfaits. LE
 C'était mon intention. Mettez, Clodds: « Non
 seulement les coupables immédiats de ces actes, ete.,
 etc., mais encore toutes les personnes, munies
-d'autorité ou non, qui auront permis. »
-« ou qui n'auront pas fait leur possible pour
-prévenir ces dommages malveillants. »
-destruction de tous leurs biens. »
+d'autorité ou non, qui auront permis.
+LEWIS-BROWN »
+«
+ou qui n'auront pas fait leur possible pour
+prévenir ces dommages malveillants.
+GRAHAM
+« seront passibles de la confiscation ou de la »
+destruction de tous leurs biens.
+CLODDS »
 Il faudrait être armé aussi contre cette population
 de femmes, qui reste dans les villes pour nous
-nuire. Il y a tout un système d'espionnage organisé, dont nous avons les preuves.
+nuire. Il y a là tout un système d'espionnage organisé, dont nous avons les preuves.
+LEWIS-BROWN
 Attention, messieurs, attention! Ici il faut de la
 délicatesse; de la délicatesse, je vous en supplie!
 Dès qu'il s'agit de femmes, on risque de mettre …
 contre soi toute l'opinion publique.
+RICHARD CARNBY
 Des femmes, allons donc! Des femelles.
 
 LEWIS-BROWN, avec dignité À
@@ -761,15 +1006,18 @@ servante. — Au reste, messieurs, comprenez-moi:
 il ne s'agit pas d'être dupes de notre galanterie;
 il ne faut jamais être dupe. C'est une question de
 tact. Avec du tact, on peut tout faire.
+CLODDS
 On ne tient pas à leur faire du mal. On tient à ce
 qu'elles ne fassent point de mal”
 Il suffit de les parquer en tels lieux, où la surveillance soit aisée. Nous en avons déjà parlé souvent.
 Le maréchal y répugnait. Après les nouvelles
 preuves que nous avons des informations incessam_ ment transmises à l'ennemi par l'espionnage féminin, il est impossible de ne pas adopter ces mesures
 nécessaires. L'intérêt de l'armée l'exige.
+LEWIS-BROWN
 L'intérêt même de ces femmes et de leurs enfants.
 Ne seront-ils pas beaucoup mieux dans nos camps
 que dans leurs maisons? Voyons, docteur.
+MILES
 Beaucoup mieux? il ne faut rien exagérer. Pas
 beaucoup plus mal, peut-être. Laissés dans leurs
 
@@ -778,8 +1026,12 @@ beaucoup plus mal, peut-être. Laissés dans leurs
 qui, d'un moment à l'autre, peuvent être attaquées,
 les provisions sont constamment arrêtées. Il est très
 difficile de les nourrir.
+GRAHAM
+Absolument impossible.
+MILES
 Il est vrai que ces agglomérations dans les
 camps ne peuvent manquer de produire de fortes
+épidémies.
 Ceci dépend de Dieu: ceci ne dépend pas de
 nous. Et nous pouvons du moins leur donner des
 secours plus efficaces, les ayant près de nous, que
@@ -788,7 +1040,8 @@ vrai, docteur? Miles hoche la tête d'un air de doute. Enfin,
 tout nous commande, n'est-ce pas, notre intérêt,
 comme le leur, de les mettre en lieu sûr?
 Si vous voulez.
-Voilà justement ce qu'il faut dire: « la façon
+LEWIS-BROWN
+Voilà justement ce qu'il faut dire: Vu « la façon
 irrégulière, et contraire aux lois de la guerre, dont
 l'ennemi conduit les hostilités en arrêtant les provisions destinées aux habitants paisibles, nous se
 n'avons pas d'autre recours et nous sommes obligés
@@ -799,24 +1052,35 @@ sincère sympathie pour les souffrances de ces
 pauvres gens, dont la responsabilité retombe sur
 les révoltés et leur conduite inqualifiable, et nous
 tâcherons de notre mieux d'atténuer ces malheurs. » (1)
+LAWRENCE
 Bravo, sir Lewis! C'est juste, énergique et plein:
 de cœur.
+MILES
 On dirait que vous avez fait la guerre toute votre
 vie. Vous avez le style de ces proclamations.
+LEWIS-BROWN
 Rien de plus facile à attraper. J'ai appris cela
 dans les grèves, que nous avons à combattre. —
 La première chose en pareil cas, c'est de retourner;
 l'opinion publique contre les grévistes, au nom de
 l'intérêt des grévistes eux-mêmes et de l'humanité.
-C'est un jeu d'enfant.
+C'est là un jeu d'enfant.
+GRAHAM
 Avec cela, je crois qu'ils comprendront.
+
+LEWIS-BROWN
 
 Ainsi, toute la portée humaine de notre œuvre
 est mise en pleine lumière, sans que nous soyons
 victimes toutefois d'un sentimentalisme exagéré.
 
+MILES, légèrement ironique
+
 Assurément. La première partie de la proclamation est faite pour nous gagner les sympathies, et
 la seconde pour ne leur permettre pas de se
+reprendre.
+
+LEWIS-BROWN
 
 Voyez-vous, on peut tout dire à demi-mot; c'est
 une question de nuance. En tout, il faut du doigté.
@@ -825,8 +1089,9 @@ une question de nuance. En tout, il faut du doigté.
 CLIFFORD, se levant et allant vers Clodds
 
 Ce que j'en pense? — Vous permettez, messieurs? Il prend la proclamation des mains de Cloäds et la
+déchire. — A Clodds : Écrivez : «
 
-« 1° Tous ceux qui causeront quelque dommage aux télégraphes et chemins de fer, tous ceux
+1° Tous ceux qui causeront quelque dommage aux télégraphes et chemins de fer, tous ceux
 qui par quelques moyens que ce soit, directs ou
 indirects, tenteront de s'opposer aux communications, aux subsistances, à la marche de l'armée,
 seront fusillés, et leurs biens confisqués.
@@ -836,26 +1101,42 @@ seront fusillés, et leurs biens confisqués.
 attentats précités, seront tenus pour responsables;
 
 les notables emmenés prisonniers, leurs maisons hi:
+leurs biens confisqués. «
 
-« 3° Les familles, femmes et enfants, demeurées à
+3° Les familles, femmes et enfants, demeurées à
 dans les villes, villages et fermes des révoltés qui
 n'auront pas effectué leur soumission, dans un;
 délai de dix jours, seront internées dans des camps,
 sous la surveillance militaire, jusqu'à la fin des
+hostilités. «
 
-« Dieu sauve le Roi.
+Dieu sauve le Roi.
 
 « Sous ma signature et mon sceau, à Christburg
 
 d'Afrique, ce 31 mai.
+« CLIFFORD, à
 Lewis-Brown et les officiers se regardent et regardent lord
 Clifford avec stupéfaction, mais ils ne répliquent pas.
+LEWIS-BROWN, bas à Miles
+Ilest terrible.
+MILES à
 
 Il passe d'un extrême à l'autre.
 
+LEWIS-BROWN, bas à Lawrence ;
+
 Et c'est lui qui soutient d'ordinaire les mesures
+de douceur !
+
+LAWRENCE, bas à Lewis-Brown
 
 Au fond, il est plus impitoyable que qui que ce
+
+soit.
+
+MER
+à À GRAHAM, à part
 
 Il exagère, mais j'aime mieux cela.
 RICHARD CARNBY, allant à Clifford et lui serrant la main
@@ -897,6 +1178,7 @@ par plaisir, ils parlent beaucoup de beauté: mais
 c'est ce qu'ils connaissent le moins.:
 LAWRENCE, regardant par la fenêtre À
 Voici le commandant et Mrs. Simpson.
+CLIFFORD
 Bien. Laissons les affaires. En voilà assez pour À
 aujourd'hui. Je suis fatigué. 21: PANNES
 à Entrent Simpson et Mrs. Simpson.
@@ -905,10 +1187,15 @@ retard. Il y avait si longtemps que l'on n'avait
 trouvé une installation confortable. — Ah! que À
 c'est ravissant ici! - 257280
 Faites le thé.
+PRES :
+
+SIMPSON
 
 Laissez, je vous prie, je le préparerai moi-même.
+LAWRENCE
 Eh bien, mrs. Simpson, comment trouvez-vous
 le pays?
+SIMPSON
 Délicieux, oh! vraiment délicieux! Nous sommes
 ravis, Georgie et moi. Ces petites maisons, ces
 jardins, ces fleurs, ces poules!... Mais comme c'est
@@ -917,22 +1204,35 @@ ces grandes fenêtres. Chez nous, nous avons de la
 glycine qui monte autour des croisées, et, dans le
 jardin, un amour de puits enguirlandé de campanules. Georgie, savez-vous, demain, je veux en
 faire un tableau.
+SIMPSON
 Faites cela, ma chère, c'est une magnifique idée.
+CLODDS
 Et les gens du pays, corament les trouvez-vous?
+SIMPSON
 Oh! ils sont si gentils!
+LEWIS-BROWN À
 Vos hôtes vous ont bien accueillis?
+
+SIMPSON TES à
+Admirablement.
 
 Qu'est-ce qu'ils vous ont dit? à
 
 Oh! ils n'ont rien dit; ils ne sont pas très eau
 seurs. Mais ils se sont retirés dès que nous sommes
 arrivés, pour ne pas nous gêner. Ils sont très
+convenables.
+MILES LA
 Et dans la rue, avez-vous rencontré quelqu'un?
+SIMPSON
 
 Oui. Ils ont l'air, tous, de si bonnes gens; ils:%Æ
 semblent contents de nous voir.
+MILES
 
 Vous leur avez parlé?
+
+SIMPSON
 
 Non.— C'est-à-dire, j'ai voulu parler à une jeune
 femme, qui était sur sa porte. Elle avait des yeux
@@ -942,20 +1242,30 @@ tait que je fisse son portrait. Mais elle ne m'a pas
 comprise. Elle est rentrée, et elle a fermé la porte.
 Ils sont un peu sauvages. Je les aime beaucoup.
 
+LAWRENCE :
+
 Et miss Simpson, est-ce que nous n'aurons pas
+
+à le plaisir de la voir ?
+SIMPSON
 
 Oh! à peine arrivée, elle est allée à l'hôpital.
 Elle aime tant à soigner ces pauvres gens! C'estsa
 passion. Je crois qu'elle voudrait que nous fussions
 tous malades, afin de nous soigner.
 En parlant, elle sert le thé, aidée par Lawrence.
+RICHARD CARNBY “A
 
 Peu! quelle idée de soigner les blessés!
 
+SIMPSON
+
 Fi, quelle horreur dites-vous là!!
 
+GRAHAM à
+
 Ma foi, si vous parlez des blessés ennemis, vous
-n'avez pas grand tort. C'est de ces gentillesses,
+n'avez pas grand tort. C'est là de ces gentillesses,
 qui éternisent la guerre. À peine l'ennemi à terre,
 
 on n'a plus qu'un souci: le guérir, pour qu'il
@@ -967,6 +1277,9 @@ comme un frère. Le meilleur des ressources de
 l'armée est absorbé par eux. Ils ont le meilleur
 É lait, de bons lits, des abris confortables, et les
 2 caresses des dames par dessus le marché. Cest
+De se moquer du monde.
+
+PAGE
 
 Autrefois, on était logique: on exterminait tout. FAT
 Vous protestez? Faites-vous la guerre, ou non?
@@ -985,6 +1298,7 @@ taux et d'ambulances. On brise l'élan de la guerre;
 et ce n'est même pas un service que vous rendez à
 ces malheureux: un homme estropié n'est plus un
 homme; mieux vaudrait pour lui être mort.
+SIMPSON
 Ah! quel vilain paradoxeur vous faites toujours!
 Tenez, buvez, pour vous empêcher de parler.
 La porte s'est entr'ouverte. Le petit David a paru sur le seuil,
@@ -996,21 +1310,31 @@ lentement, sans perdre son air sauvage, ni sortir son doigt
 de sa bouche. Clifford le prend entre ses jambes, lui,
 donne du sucre, le caresse, le regarde.
 
+LEWIS-BROWN
+
 Eh! voyez donc, mrs. Simpson. FFE ENS
 Et Ah! l'amour, qu'il est joli! quels beaux cheveux!
 Donnez-le moi.
 Tous s'empressent autour de l'enfant, qui se débat. me
+Non! — pas vous!
 Mt: Vous êtes son favori. 25 GNT
 Parbleu! il lui donne des bonbons.
+LEWIS-BROWN :
+l'intrigant !
+SIMPSON
 Tenez, mon petit ange.;
 Le. bourrent l'enfant de gâteaux.
 Comment vous appelez-vous?
+
+SIMPSON
 
 Ah!'c'est un beau nom, un beau nom. Savez-vous
 qui était David? L'enfant fait signe que oui. Oui? — C'est
 bien, vous êtes un joli enfant. — Dites un peu qui
 était David. Non? vous ne voulez pas? — Je pense
 que vous ne savez pas qui était David.
+Si, je sais.
+SIMPSON
 Récitez alors.
 «.… David dit au Philistin: Tu viens à moi
 avec l'épée, la lance et le bouclier; mais moi, je à
@@ -1029,11 +1353,14 @@ elle s'aperçoit du silence des autres, se tait, comprend
 vaguement, mais ne veut pas comprendre.
 
 qui L'enfant s'en à reculons, puis se sauve. Le
+52e Vermine !
 Il est charmant, ce petit. Elle ne trouve pas d'écho.
 ven Détournant la conversation. Oh! je me réjouis d'êtrevenue
 ici. Nous allons faire tant de bien!:
 me Nous en faisons déjà.
+SIMPSON
 TE Nous avons tant de choses à leur apprendre!
+LAWRENCE
 Ce n'est pas le choix qui manque. Ils sont ignopor rants en diable.. 30 SRR
 Tant mieux. C'est délicieux d'apporter à de »
 pauvres peuples arriérés la culture, la morale, la
@@ -1042,6 +1369,7 @@ Oh! je crois que pour la Bible, ils la savent assez
 De bien. SI CEUE
 
 Oui, mais ils ne la comprennent pas. ne
+me LEWIS-BROWN
 À Nous la leur expliquerons. L'ATSES
 : Nous leur apprendrons à regarder tous les #3
 hommes comme des frères. N'est-ce pas indigne de
@@ -1049,6 +1377,8 @@ voir comme ils traitent les pauvres nègres? Les
 officiers semblent faire des réserves sur la justesse de cette 4 "1
 critique. N'êtes-vous pas de mon avis? Sir Lewis.
 Sans doute, sans doute. C'est pour cela que nous
+sommes venus.
+CARNBY
 Apprenez-leur d'abord la propreté; ils en ont
 bien besoin. 3500
 Et le confort.
@@ -1061,22 +1391,31 @@ Comme on est heureux de se sentir au service d'une
 grande cause! N'est-ce pas? comme on sent que
 « l'Angleterre est l'Israël moderne, chargée d'une
 mission spéciale par le Seigneur! » (1)
+LEWIS-BROWN
 Il est vrai que « nulle nation n'a autant d'occasions d'enseigner la vérité aux autres pays ». (2)
+SIMPSON
 Ils sont souvent bien ingrats pour nous.
+CLODDS
 On se heurte à leur fanatisme stupide.
+SIMPSON
 N'importe. Il faut faire son devoir. Nous avons
 avec nous la conscience du Christ.
 LEWIS-BROWN, se levant, son verre de liqueur à la main
 A sa victoire!
+CARNBY
 A la nôtre!
 Ils lèvent leurs verres.
+SIMPSON
 Oh! voyez! un piano! — Lawrence, vous qui
 (1) Discours du docteur Watson, du culte évangélique écossais.
 (2) Discours de l'archevêque de Canterbury.
 
 jouez d'une façon si ravissante, faites-nous entendre
 quelque chose, voulez-vous, pour célébrer cette
+grande journée ?
+LAWRENCE
 Avec plaisir. Mais vous chanterez.
+SIMPSON
 Oh! non, pas aujourd'hui. Je suis affreusement
 Lawrence s'assied au piano, et commence.
 MRS. SIMPSON, battant des mains
@@ -1084,10 +1423,14 @@ Du Haendel! — Oh! c'est si émouvant! — Du
 Haendel ici! c'est comme... comme la colonne de
 feu, qui marchait devant le peuple d'Israël, et
 éclairait sa route dans le désert.
+SIMPSON
 Au triomphe de la lumière!;
+LEWIS-BROWN
 A la civilisation!
 Au loin, feu de peloton. On fusille le condamné.
+SIMPSON
 Qu'est-ce que ce bruit?
+CLIFFORD
 C'est l'écho.
 
 creuse de
@@ -1098,6 +1441,7 @@ troupe de prisonz
 marcher plus vite
 
 LAN Quoi donc? 1 2 NSP RES
+Rien.
 Une autre tasse, maréchal? 11:10
 MA la patrie!
 FES La terre — six pieds de terre. SEE
@@ -1114,17 +1458,28 @@ pain. Des officiers et des reporters viennent, au sommet du
 kopje, regarder avec leurs jumelles. Des soldats poussent une
 troupe de prisonniers par le sentier qui descend du kopje au
 
+camp.
+
 SOLDATS, poussant les prisonniers
 Allons, dépêchons-nous! Rien ne peut les faire
 marcher plus vite, ces stupides bestiaux.
+OWEN
 Encore des prisonniers. Où les menez-vous, camarades?
+SOLDATS
 Au camp de la famine, naturellement.
 
+OWEN :
+
 Il est plus que rempli.
+SOLDATS
 
 se produit chaque jour autant de vides que
 
+d'entrées.
+ALAN
+
 D'où viennent-ils, ceux-là?
+SOLDATS
 
 Des fermes au nord de la ville. On a échenillé les environs. Ces gredines tenaient l'ennemi
 au courant de tout; elles le ravitaillaient. Sans
@@ -1134,11 +1489,13 @@ télégraphe, en train de scier un fil. On a brûlé
 les fermes. Ils se tiendront tranquilles maintenant.
 
 C'est qu'on voit flamber là-bas?
+UN SOLDAT DU-POSTE
 
-Pourquoi ne les fusille-t-on pas? serait plus
+Pourquoi ne les fusille-t-on pas? Ça serait plus
 
 tôt fait.
 SOLDATS, poussant les femmes prisonnières
+Avance !
 
 UNE FEMME, tenant un enfant, et lui montrant les soldats
 Souviens-toi!
@@ -1148,25 +1505,38 @@ femme, et lui met dans la main le pain qu'il mangeaïit.
 S'il vous plaît, voulez-vous prendre, madame.
 LA FEMME, jetant haineusement par terre le morceau de pain
 Je ne veux pas de ton pain!
+UN SOLDAT, à Alan
 Es-tu fou? Donner ton pain à ces gueuses!
+OWEN
 Ce n'est pas défendu. S'il n'a pas faim?
+à LE SOLDAT
 mangerai. Faut être imbécile pour donner son pain
 à l'ennemi, au lieu de penser aux camarades. On se
-serre assez le ventre déjà. La moitié de la mangeaille s'en aux prisonniers. Bon Dieu! si c'était
+serre assez le ventre déjà. La moitié de la mangeaille s'en va aux prisonniers. Bon Dieu! si c'était
 moi, je me chargerais de les nourrir!
+ALAN, à Owen
 J'ai pensé, en la voyant, à ma pauvre vieille
 
 maman. Elle n'a peut-être pas non plus de quoi
+manger, aujourd'hui.
+OWEN
 Comme elles sont enragées contre nous!
-; Je ne lui faisais pourtant pas de mal.
+ALAN ;
+Je ne lui faisais pourtant pas de mal.
 LE SOLDAT, qui a ramassé le pain
 Tu ne le manges pas?
+ALAN
+Non.
+LE SOLDAT
+Merci.
 È Il l'essuie et le mange voracement,
 ! Lawrence et Clodds sont venus regarder, du sommet du Kopje.
-: Ils sont hors d'eux. Tout le pays est soulevé,
+LAWRENCE :
+Ils sont hors d'eux. Tout le pays est soulevé,
 depuis les proclamations.
 CLODDS, montrant le camp, en bas
 : Quel silence! que font-ils?
+CLODDS
 Ils prient, ils dorment, ils meurent.
 
 Hum! — La nourriture est insuflisante, l'hygiène
@@ -1185,16 +1555,25 @@ On pouvait les laisser quelques jours encore
 dans leurs maisons.
 
 : maman. Elle n'a peut-être pas non plus de quoi
+manger, aujourd'hui.
+OWEN
 Comme elles sont enragées contre nous!.
+ALAN
 Je ne lui faisais pourtant pas de mal.
 LE SOLDAT, qui a ramassé le pain
 Tu ne le manges pas?
-! Il l'essuie et le mange voracement.
+ALAN
+Non.
+LE SOLDAT
+Merci. !
+Il l'essuie et le mange voracement.
 Lawrence et Clodds sont venus regarder, du sommet du kopje.
+LAWRENCE
 Ils sont hors d'eux. Tout le pays est soulevé,
 depuis les proclamations.:
 CLODDS, montrant le camp, en bas
 Quel silence! que font-ils?
+CLODDS
 Ils prient, ils dorment, ils meurent.
 
 Hum! — La nourriture est insuflisante, l'hygiène
@@ -1214,11 +1593,15 @@ dans leurs maisons.
 
 Dès qu'on a le dos tourné, ils communiquent
 avec l'ennemi.
+LAWRENCE
 Je sais; mais en les surveillant?
+CLODDS
 Il faudrait surveiller tout le pays. Avec les
 distances qui séparent leurs fermes, l'armée serait
 dispersée sur un secteur de plusieurs lieues. L'ennemi aurait beau jeu pour nous surprendre.
+LAWRENCE
 C'est juste.
+MILES
 Je fais de mon mieux. Je viens d'y passer mon
 après-midi. On les nourrit comme on peut, et on les
 soigne, comme si c'étaient les nôtres. — Seulement
@@ -1227,6 +1610,7 @@ Laissez donc. Ils sont beaucoup mieux que chez
 eux, (1) Savez-vous bien, Lawrence, que chacun de
 ces drôlés nous coûte 10 shillings par semaine? En
 six mois, nous avons dépensé 480.000 livres pour
+septembre 1901.)
 
 40.000 femmes et enfants, répartis entre les divers
 camps, pourvus de tout: nourriture, logement,
@@ -1237,15 +1621,22 @@ nous épuisons à leur venir en aide. Nous dépensons
 plus pour les femmes et les enfants de nos ennemis,
 que pour les bons loyalistes Anglais. Ces drôles se
 gobergent à nos dépens.
+CLODDS
 
 Le fait est que l'Angleterre est le premier peuple
-qui ait nourri les femmes et les enfants de ses ennemis. On n'a jamais cela dans l'histoire.
+qui ait nourri les femmes et les enfants de ses ennemis. On n'a jamais vu cela dans l'histoire.
 
-« Nous sommes trop modérés. Tout le monde
+SIMPSON «
+
+Nous sommes trop modérés. Tout le monde
 nous trouve trop modérés. Notre bonté nous rend
+ridicules.
+LAWRENCE
 
 Vous avez raison. Pourtant, c'est par centaines
 qu'ils meurent.
+
+SIMPSON
 
 Oh! vous exagérez!... — D'ailleurs la mortalité a
 toujours été très forte chez eux. Ils sont si sales!
@@ -1256,16 +1647,22 @@ Le Les mendiants de nos bouges européens sont des
 gentlemen auprès d'eux. Les enfants pourrissent
 dans l'ordure. Ilfaudrait les baigner de force comme
 des chiens.
+MILES
 L'hygiène à coups de canon.
+CLODDS
 C'est la guerre après tout. S'ils ne sont pas contents, ils n'ont qu'à faire la paix: nous ne demandons pas mieux. C'est le moyen d'en finir.
+MILES, voyant venir Carnby
 A moins de recourir au principe de notre ami
 Carnby: l'extermination en masse.
 RICHARD CARNBY, arrivant avec un autre reporter
 Assurément; c'est très biblique: tuer les hommes,
 violer les femmes.
+MILES
 Ma foi, pour une prochaine guerre, on pourra
 organiser un régiment de poètes. Il n'y a plus
 qu'eux aujourd'hui pour renouveler les exploits
+d'Attila.
+RICHARD CARNBY
 Je viens de passer deux heures dans le camp. On
 dirait l'Enfer de Dante. Voyez donc. Avec Flag, nous
 avons pris quelques instantanés.
@@ -1276,6 +1673,8 @@ parant les clichés. Celui-là est superbe. é FA.
 Allons-nous-en, Clodds. Je ne sais comment
 ne: ils font pour trouver du plaisir à ces ordures. Ils
 me font l'effet de corbeaux qui se posent sur les
+charognes.
+FREE CLODDS
 Ce petit chauve rachitique, voûté, myope, névrosé, qui parle de viols et de massacres!
 “4 Ce serait monstrueux, si ce n'était ridicule. ê SEA
 : Dites, Lawrence, pour se secouer, si l'on faisait
@@ -1283,39 +1682,65 @@ un temps de galop à travers le veld? RS;
 Je sais bien. N'importe. Savez-vous, nous devons ne
 organiser un rallie-paper.
 
+LAWRENCE
+
 Nos chevaux ne tiennent plus sur leurs jambes.
+CLODDS
 Bah! Voulez-vous parier...?
+LAWRENCE
 Bon. Arrangeons cela avec ces dames.
+CLODDS
 À propos. Vous savez que le pauvre Parker ne se
 remettra pas de sa blessure.
-Vous l'avez?
+LAWRENCE
+Vous l'avez? vu
 Non, je n'ai pas le temps. Mais Miles m'a dit qu'il
 était perdu.
 Qui sera nommé à sa place?
+CLODDS
 Je ne sais. — Ah! si l'on pouvait se battre enfin!
 Patience, jeunes gens. Vous serez bientôt satisfaits.
 
+CLODDS
+Du nouveau, colonel ?
+
 SIMPSON, de même
 Le maréchal leur prépare un plat de sa façon, un
+bon petit traquenard.
+LAWRENCE
 Peut-on savoir?
+SIMPSON
 Vous verrez, vous verrez.
+CLODDS
 Voilà une bonne nouvelle!
 Ils se serrent la main tous trois.
+Cris au dehors.
 LAWRENCE, regardant le camp
 Voyez donc, Clodds. Tous ces morts qui revivent,
 ces fantômes qui se dressent. Que regardent-ils?
 CLODDS, venu près de Lawrence, et regardant
 C'est le maréchal qui vient. Il traverse le camp.
 Tempête de voix au dehors.
+VOIX DU CAMP
 Ils l'invectivent.
 
-Il n'aurait pas se montrer là.
+Ne Du TAPER
+
+Il n'aurait pas dû se montrer là.
+CLODDS
 Il marche à petits pas au milieu des mains menaçantes, et des hurlements.;
+LAWRENCE
 Il est inaccessible à la pitié.
-Ce n'est pas convenable. Ce n'était pas sa place.
+SIMPSON, mécontent
+Ce n'est pas convenable. Ce n'était pas là sa place.
+MILES
 Elles vont le déchirer.
-Ah! la gueuse! avez-vous? Elle lui a jeté dela
+RICHARD CARNBY
+Ah! la gueuse! avez-vous? vu Elle lui a jeté dela
+boue !
+SOLDATS
 Un des soldats met son fusil en joue.
+RICHARD CARNBY
 Tire donc!
 
 Au milieu des vociférations, Clifford paraît au fond de la
@@ -1323,16 +1748,27 @@ scène, montant la pente du kopje. Il relève de sa canne le
 bout du fusil braqué. Impassible, il s'essuie la figure et
 les bras maculés de boue. Les soldats présentent les armes.
 
+salue.
+
+CLIFFORD, allant à Miles
+
 Vous avez visité le camp, docteur. Qu'y a-t-il à
 faire?
+MILES
 Il y aurait trop à faire.
+CLIFFORD
 Le plus pressé.
+MILES
 Tout est pressé.
+CLIFFORD, à Lawrence
 Faites creuser des rigoles pour canaliser l'eau.
 qui entre sous les tentes. Vous réquisitionnerez
 tous les bras valides parmi les prisonniers.
-; Jamais ils ne consentiront à travailler, même
+SIMPSON ;
+Jamais ils ne consentiront à travailler, même
 pour leur bien. Ils mettent leur point d'honneur à
+souffrir.
+CLIFFORD :
 En ce cas, vous prendrez une équipe de soldats.
 Vous entendez. Signes de mécontentement parmi les soldats.
 Quant aux rations, elles sont insuflisantes; je vous
@@ -1340,13 +1776,20 @@ ai déjà dit d'acheter de mon argent tout ce que
 vous pourrez trouver.
 
 Tout pour eux.
+MILES
 Le pire est l'entassement de cette multitude.
+CLIFFORD
 Toujours l'application absurdement outrée des
 ordres que je donne. — Qui a fait amener ce nouveau convoi de femmes et d'enfants?
+SIMPSON
+Le général Graham.
 CLIFFORD, fait un geste de colère, qu'il réprime
 J'ai dit de n'enfermer que ceux qui ont ouvertement agi contre nous.
+SIMPSON
 Tous nous sont hostiles. Ils ne se cachent même
 plus. Ils s'ingénient à nous provoquer, depuis la
+proclamation.
+CLIFFORD
 Oui, ils se sacrifiént tous à me rendre odieux.
 Les misérables! Je l'avais prévu. — Soit. Que
 m'importe? Une nouvelle troupe de prisonniers passe sur la
@@ -1355,97 +1798,148 @@ prisonniers qui le dévisagent insolemment. Ceux-ci ne sont
 
 pas du pays. A un jeune homme, très brun, à la figure fine,
 imberb aux yeux intelligents et ardents. Qui êtes-vous? +4:
+LE PRISONNIER BAPE
 Italien. De la légion de Ricciotti. 6)
 Que venez-vous faire ici? Que ne restez-vous 1588
+chez vous ?
+LE PRISONNIER, impertinent SES
+à Et vous?
+CLIFFORD
 De quoi vous mélez-vous? L'Italie n'est pas enpor de l'Angleterre.
+Le - LE PRISONNIER LA
 Tout ce qui est injuste est mon ennemi.
 Vous avez assez à faire chez vous..°E
 J'ai combattu aussi chez moi. Proscrit par mon
 pays, je le sers en défendant pour lui les opprimés.
 Ma patrie est partout où la liberté est violée. “4
+CLIFFORD
 D'où êtes-vous?
+FER
 
 Je connais votre pays. — J'étais là, il y a bien
 des années, avec votre Garibaldi.
+LE PRISONNIER
 Vous”? — Vous étiez des nôtres? — Et maintenant!
+CLIFFORD
 Les temps sont passés. C'était une folie d'espérance en la régénération du monde. Le monde ne
 change pas et ne changera jamais. Vous retardez
 d'un demi-siècle. Maintenant les nations se disputent l'univers. Malheur à qui désarme, et qui cède
 un instant au sentimentalisme!
+LE PRISONNIER
 Que me font vos nations! Je suis citoyen du
 monde. Guerre à votre Europe sanglante et caduque! Et mort à la civilisation, plutôt que d'en
 supporter les crimes!
+CLIFFORD
 On n'arrête pas une si lourde machine en se
 jetant sous les roues.
+
+LE PRISONNIER
 
 Qu'elle m'écrase! Mais on ne me verra pas,
 renégat comme vous, porter un jour les armes
 contre ma foi.
+CLIFFORD
 Parlez plus posément. Vous êtes un enfant. La
 tâche vous est facile. Vous n'avez aucun lien, vous
 ne reconnaissez aucune loi. Vous ne vous embarrassez pas de savoir les conséquences de vos actes,
 ni si vos équipées sont de quelque utilité à la
 cause que vous servez. J'ai été comme vous jadis.
 Vous serez un jour comme moi.
-Le temps égalise tout. Le temps plie, use, efface
+Le
+Jamais!
+CLIFFORD
+temps égalise tout. Le temps plie, use, efface
 tout. — Donnez-moi votre parole que vous ne vous
 échapperez pas. Vous êtes libre.
+LE PRISONNIER
 Je vous donne ma parole que je chercherai tous
 les moyens de m'échapper.
+CLIFFORD
 Vous serez donc conduit au Cap, où l'on disposera
 de vous. 11 le salue.
 On emmène le prisonnier.
 
+SIMPSON
+
 Qu'est-ce que ces étrangers viennent faire en
 Afrique? C'est incroyable, cette manie de se mêler
 des affaires des autres!
+CLIFFORD, à Miles
 Il est heureux. J'ai été ainsi, Miles. Peu m'importait d'être d'accord avec l'intérêt du pays, ou
 avec la raison. Je n'écoutais que mon instinct. IL
 est bien facile d'obéir à son cœur. Mais le difficile,
 c'est d'agir sans aucune passion. Comment haïr
 sans jeunesse? Et comment combattre sans haine?
+MILES
 C'est un métier.
+CLIFFORD
+faut être né bureaucrate.
 Debora et son enfant se présentent devant le maréchal.
+CLIFFORD
 Que venez-vous faire ici, madame?
+DEBORA
 Je viens demander ma place parmi mon peuple;
 é je demande à être enfermée dans le camp, avec les
+autres.
+CLIFFORD
 Je n'ai aucune raison d'accéder à votre désir.
 
+DEBORA
+
 J'ai droit à être traitée comme les autres.
+CLIFFORD
 A Dieu ne plaise! Je suis votre hôte. Je vous
 protégerai, autant qu'il me sera possible, des
 injures de la guerre.
+DEBORA
 Je ne veux pas de privilège. C'est un déshonneur
 d'être à l'abri, quand les autres soufirent.
+CLIFFORD
 Ce serait un déshonneur pour moi, de consentir
 à votre requête. Vous ne savez pas ce que vous
 demandez. Êtes-vous désireuse d'exposer la vie de
 votre enfant?
+DEBORA
 Vous avouez donc que vous avez envoyé ces
 innocents à une mort certaine?
+CLIFFORD
 Je n'ai pas à vous expliquer ma conduite. Faveur
 ou défaveur, je veux, cela suffit. La volonté du
 vainqueur est la Loi du vaincu.
+DEBORA
 Que cette loi d'airain se retourne un jour contre
+vous!
+
+CLIFFORD
 
 Nous sommes toujours prêts à subir les vicissitudes de la fortune. Puisque vous ne pouvez changer
 le destin, résignez-vous.
+DEBORA
 Jamais nous ne supporterons l'odieuse force qui
 détruit nos droits.
+CLIFFORD
 N'avez-vous jamais abusé vous-mêmes de la force?
 Cette terre est-elle à vous? Quand vous y êtes
 venus, n'appartenait-elle pas à d'autres? Avez-vous
 été plus respectueux des droits de ses possesseurs?
+DEBORA
+Quels possesseurs ?
+CLIFFORD
 Ces nègres, que vous avez asservis ou écrasés.
+DEBORA
 Et que me font ces esclaves? Quel rapport entre
 eux et nous?
+CLIFFORD
 Ce sont aussi des hommes.
 DEBORA, haussant les épaules
+Quelle sottise !
 
 Ils ont souffert aussi.
+y DEBORA Ne
 Il ne s'agit pas de ce que souffrent les autres. Il
 É. s'agit de ce que nous souffrons. La
 Tout vient de Dieu. Inclinez-vous.
+de: DEBORA
 C'est en Dieu que j'espère, c'est lui qui nous à
 Me C'est lui qui vous a frappés.:
 Jamais! Dieu est avec nous. SRE
@@ -1457,14 +1951,22 @@ Dieu est persécuté par vous. Mais il sera le plus
 fort, il vous écrasera sous lui, comme les pailles #4
 sous la roue d'un chariot.
 
+CLIFFORD
+
 Et si votre foi se trompe? Si Dieu vous a abandonnés?
+DEBORA
 Cela ne se peut. Il n'y aurait pas de Dieu.
+CLIFFORD
+Qui sait?
+DEBORA
 
 Alors, il resterait nous. Bombardez nos villes,
 ravagez notre terre, exterminez, si Vous pouvez,
 tous les mâles de notre race, violez les femmes et
 les filles. Leurs enfants, vos enfants exécuteront
 contre vous la vengeance. (1)
+
+CLIFFORD
 
 Madame, ne mêlez pas, de grâce, à notre haïne
 ces êtres innocents. Gardez leurs cœurs à l'abri de
@@ -1477,7 +1979,8 @@ massacrér les jeunes gens, les vieillards et les enfants. Vous pacifierez l'Afr
 l'Irlande. Ce sera le silence, mais ce ne sera pas la paix. Exterminez,
 si vous le pouvez, toute la population mâle. Pourvu qu'il reste
 cinq mille femmes africaines enceintes, elles reconstitueront un
-peuple semblable à celui que vous croirez avoir détruit. » —
+peuple semblable à celui que vous croirez avoir détruit.
+OLIVE » —
 
 FirNe le touchez pas. Vous avez tué son père. a
 Ne soyez pas si dure: c'est un malheureux qui
@@ -1485,20 +1988,24 @@ embrasse un malheureux.:
 ee, Il s'est assis sur un talus, et prend l'enfant sur ses genoux. 7%
 La conversation a lieu à l'écart des autres. Les
 ‘hi DEBORA, après un silence, d'une voix plus basse
-k. De quoi votre enfant est-il mort?
+k. De quoi votre enfant est-il mort? nu
 De la diphtérie. es
 Votre femme aussi? Clifford fait signe que oui. Elle est
 morte avant lui?
+CLIFFORD
 Elle a vécu après. TES ENS
 Pauvre femme! Clifford embrasse l'enfant. Monsieur,
 vous avez connu la souffrance; comment pouvezvous avoir la cruauté de la causer autour de vous? b.-
+CLIFFORD
 Nous ne faisons pas ce que nous voulons. On
 nous attribue nos actions, parce que nous sommes
 
 les chefs. Plus haut nous sommes dans le comman-
 ; dement, plus nous devons servir.
+DEBORA
 Je n'admets point ces tristes excuses. Chacun est
 responsable de ce qu'il fait. Vous l'avez dit vousmême. J'aime mieux vous haïr que vous mépriser.
+CLIFFORD
 J'accepte la responsabilité de mes acies; mais
 l'ordre ne vient pas de moi, il vient de la patrie. Je
 suis soldat, j'obéis.
@@ -1509,6 +2016,7 @@ Qu'il lui plaise de faire massacrer leurs frères,
 les soldats d'Europe n'hésitent point, dit-on. Et
 c'est vous qui prétendez nous apporter la civilisation? Nous sommes plus libres que vous. Nous ne
 reconnaissons qu'un maître: notre conscience.
+CLIFFORD
 Le monde est moins simple que vous ne croyez.
 Votre vue est bornée à ces espaces déserts, où
 l'individu règne, sans que rien contrôle son action,
@@ -1516,6 +2024,7 @@ que Dieu. Vous ne connaissez pas ces fourmilières »
 
 0) aines, ces grands États d'Europe, où l'homme Re.
 disparaît au milieu des hommes. Au dessus des lois À
+de l'individu, il y a les lois de la nation ; et c'est en de
 vain qu'il tenterait de résister. Il serait broyé, et
 
 d'autres assumeraient sa tâche. Si je n'étais point À
@@ -1523,14 +2032,22 @@ d'autres assumeraient sa tâche. Si je n'étais point À
 4 là, un autre aurait ma place, et en userait peut-être
 plus impitoyablement que moi.;
 
+DEBORA
+
 On autorise toutes les lâchetés, sous ce prétexte
 qu'on empêche un peu de mal, qu'on fait un peu de
 . bien. Cette médiocre bonté est le pire des vices; car
 elle corrompt les faibles. Tout ou rien! Ennemis
 De ou amis! Il y a des degrés dans le crime; mais le
-- moindre est le crime. (
+- moindre est le crime.
+
+CLIFFORD
+
+Adieu, madame. (
 
 4; Il la congédie froidement.
+
+DEBORA
 
 Non, ce n'est pas possible. Vous valez mieux que
 
@@ -1539,16 +2056,24 @@ Dieu! vous n'accomplirez pas cette tâche abominable, vous ne détruirez pas un 
 - qu'il dépend de vous de réduire au silence les
 dernières voix qui crient pour la justice, de tuer la
 
+dernière armée libre.
+
+CLIFFORD
+
 Pensez-vous que ce soit moi qui anime ces
 masses en mouvement”? Je les dirige, mais elles
 m'entraiînent. Quand j'aurais la déraison de penser
 comme vous, il n'y aurait qu'un soldat de changé
 dans mon armée.:
+DEBORA
 Au moins, si vous ne pouvéz empêcher ce crime,
 ne l'exécutez pas, vous!
+CLIFFORD
 Assez, madame, nous ne pouvons nous comprendre.
+DEBORA
 Si, vous comprenez, vous comprenez... Elle lui
 prend la main. Ils se regardent en silence. AU nom de vos
+morts !
 Clifford se détourne sans parler.
 DEBORA, saisissant son enfant, et approchant sa figure
 de celle de Clifford
@@ -1563,12 +2088,17 @@ pu: Clifford, assis, muet, fait signe à Clodds. A
 ne. Prenez garde: il vaudrait mieux pour vous queje
 fusse prisonnière dans ce camp. Enfermez-moi!
 1° Clifford regarde d'un autre côté. Des soldats s'approchent
+de Debora.
+A la volonté de Dieu!
 110408 On l''emmèéne avec l'enfant.
 LEWIS-BROWN, arrivant tout affairé
 Oùest le maréchal? IL faut que je lui parle. —
-À Ah! 1 voit Clifford et à lui. Maréchal...
+À Ah! 1 voit Clifford et va à lui. Maréchal...
+À as CLIFFORD, se levant brusquement et regardant, - :
 sa à Lewis-Brown avec une froide colère
 Ah! vous voilà, vous! Qu'est-ce que vous
+
+Mie voulez ?
 
 Re. 1 LEWIS-BROWN, sans prendre garde au ton de Clifford mere
 Maréchal, il y a urgence. L'eau envahit les puits.
@@ -1578,16 +2108,22 @@ donner des ordres.
 
 CLIFFORD, les lèvres serrées
 Je ne donnerai aucun ordre.
+LEWIS-BROWN. stupéfait :
 Je pense que vous ne m'avez pas bien compris.
+CLIFFORD
 Je pense que vous, vous m'avez compris. Je ne
+donnerai aucun ordre.
+LEWIS-BROWN, consterné
+Mais pourquoi ?
+CLIFFORD
 Parce que mes soldats sont harassés, et que je
 réserve leurs forces pour d'autres tâches.
-.
+LEWIS-BROWN, irrité .
 Maréchal! Je vois que je me suis mal expliqué.
 Je ne demande pas, j'exige.
 Vous exigez!... Etes-vous le maître? Est-ce à vous
 que l'armée obéit? Ah! ça, croyez-vous que c'est
-pour l'amour de vous et de votre que mes soldats
+pour l'amour de vous et de votre or que mes soldats
 se font tuer, que je compromets mon honneur, — je
 ne parle pas de ma vie. C'est bien assez que le
 monde le croiïe. C'est bien assez que vous ayez
@@ -1604,7 +2140,11 @@ pas. Nous mourons pour effacer la tache imprimée
 
 Maréchal... ces paroles. je ne tolérerai pas.
 
-: Vous tolérerez. Ce qui est dit, est dit.
+À CLIFFORD :
+
+Vous tolérerez. Ce qui est dit, est dit.
+
+LEWIS-BROWN
 
 Mais c'est la ruine!... Considérez, je vous prie,.…
 froidement.,.… ne vous fàchez pas. Les mines
@@ -1612,18 +2152,27 @@ froidement.,.… ne vous fàchez pas. Les mines
 année avant de pouvoir reprendre les travaux...
 Comment voulez-vous que je fasse?
 
+CLIFFORD
+
+Que m'importe ?
+
+LEWIS-BROWN
+
 Cela n'est pas admissible! Vous oubliez que les
 intérêts de la Compagnie que je représente ne
 
 sont pas distincts de ceux du gouvernement... L'or
 aussi est une partie de la grandeur du pays... C'est
 agir en séditieux.… Prenez garde. Je me plaindrai…
+CLIFFORD
 Le télégraphe est là. Écrivez au gouvernement.
 Répétez mes paroles. Dites que tant que je commanderai ici, j'ÿ commanderai seul, et que la première
 fois qu'un général de la Bourse s'avisera de me
 donner des ordres, je le ferai reconduire sous
 escorte à la côte; — et s'ils ne sont pas contents,
 voilà ma démission!
+LEWIS-BROWN, atterré
+Maréchal.
 Les assistants écoutent, stupéfaits. Le docteur fait signe.
 à Lewis-Brown de se taire, et aux autres de s'écarter.
 — Silence écrasant. — Lewis-Brown, à qui le docteur
@@ -1632,26 +2181,35 @@ MILES, s'approche de Clifford, dont la surexcitation tombe tout
 d'un coup, après le départ de Lewis-Brown
 Je vois bien que le mal augmente, mon pauvre
 ami. Que s'est-il donc passé? Je ne vous ai jamais
-ainsi. Vous, si maître de vous! Il y a bien des
+vu ainsi. Vous, si maître de vous! Il y a bien des
 années que nous vivons ensemble; et nous avons
-passé par des moments difficiles. En Inde, en Afghanistan, en Egypte, nous avons de mauvais jours.
+passé par des moments difficiles. En Inde, en Afghanistan, en Egypte, nous avons eu de mauvais jours.
 Rien n'atteignait pourtant votre impassibilité. Et
 c'est ce malheureux Lewis, qui a le privilège de
 
 vous mettre hors de vous! Que vous a fait cet imbé-
 4 cile? Prenez garde, mon ami.
 
-; Oui, je le sens, c'est ridicule. On ne devrait pas
+CLIFFORD ;
+
+Oui, je le sens, c'est ridicule. On ne devrait pas
 faire à ces canaiïlles l'honneur de s'émouvoir de
 leurs paroles. Mais j'étouffais; je ne peux plus me
+contraindre. En voilà assez, Miles, en voilà assez.
+
+MILES
 
 Qu'y a-t-il de nouveau? Rien n'est changé. Tout
 
 1 est aujourd'hui ce qu'il était hier.
 
+CLIFFORD
+
 Oui, c'est justement cela.
 
-: Voyez-vous, Clifford, le mal vient, pour une
+MILES :
+
+Voyez-vous, Clifford, le mal vient, pour une
 bonne part, de la manie que vous avez depuis quel-
 …. que temps de vouloir vous analyser, analyser tout
 
@@ -1674,6 +2232,7 @@ adversaire? Parbleu! on sait bien que tout a des
 raisons. Si l'on voulait en tenir compte, on finirait
 par ne plus pouvoir remuer le bout du doigt. Je ne
 connais qu'un remède pour vous: ne pas penser.
+CLIFFORD
 Ne pas penser, cela vous est aisé à dire! — Mais -
 non, mon cher, vous vous trompez; ce ne sont pas
 leurs raisons qui me troublent. Toutes les raisons
@@ -1682,15 +2241,20 @@ cher. C'est autre chose que je ne puis supporter. Le
 reste, vous l'avez vu, je puis passer par dessus, —
 si déplaisant qu'il soit de faire une guerre à laquelle
 on ne croit pas. Mais cela, c'est trop.
+MILES
 Qu'y a-til donc, mon ami?
+CLIFFORD
 Rien. C'est quelque chose qui s'est passé tout à
 l'heure.
+MILES
 Tout à l'heure? — Est-ce que ce serait? —
-Voyons, — j'en avais le soupçon l'autre jour; je
+Voyons, — j'en avais eu le soupçon l'autre jour; je
 
 ne pensais pourtant pas... Est-ce que cette femme
 vous aurait tourné la tête?
+CLIFFORD
 Quelle femme?
+MILES :
 Belle question. Celle qui était là.
 CLIFFORD, après avoir cherché un instant -
 ( Vous êtes stupide, Miles. — Non, non, c'est fini
@@ -1701,50 +2265,82 @@ avez-vous croire?
 n'ont jamais fait obstacle à ce genre de folie. Qu'y
 a-t-il d'impossible? Elle a bien un sentiment pour
 vous, elle.
+CLIFFORD
 Vous êtes fou. Elle dont j'ai fait mourir le mari,
 : elle qui m'invective de ses menaces haïneuses!
+MILES
 Oui, oui, ce sont leurs façons. Les paroles d'une
 femme ne veulent rien dire. Croyez-moi, je m'y
 connais. Je l'ai bien regardée. Elle met trop de passion à sa haine.
 
+CLIFFORD, sèchement
+
 Tant pis pour elle. Et que m'importe? — Non,
 j'ai pitié d'elle, voilà tout, j'ai pitié d'elle; et ce
 n'est même pas pour elle.
+MILES
 Pour qui donc? À
-Vous avez cet enfant?
+Vous avez vu cet enfant?
+MILES
 Ce petit qu'elle traîne partout avec elle?
+CLIFFORD
 Avez-vous remarqué?.…
+MILES
 Remarqué quoi?
+CLIFFORD
 En voilà assez! Je ne puis le supporter.
+MILES
 Quoi? cet enfant? Je ne comprends pas.
+CLIFFORD
 Tout le reste, voyez-vous, tout le reste, mais pas
 cela! — Assez là-dessus. J'ai trop lutté contre moimême. Je m'arréte-enfin.
 
+MILES
+
 C'est-à-dire que vous voulez?
+CLIFFORD
 Me démettre du commandement, oui.
+MILES
 Attendez encore.
+CLIFFORD
 Attendre, toujours attendre. De jour en jour, je
 suis entraîné par ce mot. J'ai passé ma vie à
 remettre au lendemain, pour vivre.
+MILES
 Nous sommes à la veille du dénouement.
+CLIFFORD
 Non, je vois mieux que vous combien cette guerre
 . exigera encore de souffrances et de sang. Et quand
 - ce serait la fin, j'en cède l'honneur à d'autres.
+MILES
 faut que vous soyez bien hors de votre état
 normal, pour ne pas aller jusqu'au bout du chemin,
 où vous avez accepté d'entrer.
+CLIFFORD
 Eh bien, oui, je suis malade, Miles, en vérité.
 Vous le savez bien. Qu'un autre prenne ma place.
 
 Suis-je indispensable à l'armée? Ne peut-on me
+suppléer ?
+
+MILES
 
 Assurément. Le successeur est tout désigné:
+Graham.
+CLIFFORD
 Lui ou un autre. L'Angleterre ne manque pas de
-; En attendant son choix, c'est lui qui achèvera
+bons officiers.
+MILES ;
+En attendant son choix, c'est lui qui achèvera
 votre œuvre.
+CLIFFORD
 Qu'il ait donc la triste gloire d'y attacher son
+nom !
+UN AIDE DE CAMP, apportant un message
+Maréchal.
 Je les tiens! — Simpson! Lawrence! — Eh bien,
 je l'avais parié. Ils s'enferrent d'eux-mêmes.
+MILES
 Qu''avez-vous encore inventé?
 , CLIFFORD, de même:
 Voyez-vous, il ne sert de rien, quand on veut
@@ -1757,22 +2353,37 @@ parfois, quoi que vous en disiez, d'avoir la manie
 de chercher à lire dans l'esprit d'autrui.
 
 Il écrit sur son genou des ordres qu'il donne à Lawrence.
+L'ennemi vient.
 CLIFFORD, très froid
+Je sais.
+GRAHAM
 Il a fait brusquement volte-face, et marche sur la
 division de Harcourt. Je pensais bien que c'était le
 point faible, et qu'il était dangereux de le dégarnir,
 en lançant la cavalerie à la poursuite des fuyards.
+CLIFFORD
 Ê C'est bien. Laissez-les faire.
+GRAHAM
 Harcourt demande des renforts.
+CLIFFORD
 Qu'il se replie.
+GRAHAM
 Ils seront maîtres du passage.
+CLIFFORD
 Qu'ils passent.
 
-Il faut qu'ils aient des espions partout. Qui a
+GRAHAM
+
+Il faut qu'ils aient des espions partout. Qui a pu
 les prévenir aussi vite que la route était libre?
-; Vous? — Ah! c'est différent.
+CLIFFORD ;
+Vous? — Ah! c'est différent.
+CLIFFORD
 Ils veulent forcer le passage. A leur aise. Je le
 veux aussi. — Qu'ils y entrent. Mais ils y resteront.
+GRAHAM
+Leur retraite.
+CLIFFORD
 est coupée. Je savais qu'ils seraient ici cette
 nuit. La cavalerie de Harcourt, après une feinte
 poursuite, a l'ordre de se replier derrière eux à
@@ -1782,6 +2393,7 @@ sur le passage, où vous vous engagerez à leur suite.
 Les crêtes des collines sont occupées. Pour nous,
 nous n'avons qu'à attendre, à l'affût. Le gibier vient
 de lui-même.
+LES OFFICIERS
 Hurrah! — Ils n'en réchapperont pas cette fois.
 
 Le président, dit-on, est avec eux. RES
@@ -1792,6 +2404,10 @@ C'est l'extermination.
 
 Je vois avec plaisir que vous savez, quand il faut,
 user des grands moyens. — Mes compliments. #5
+CLIFFORD
+
+Il frissonne.
+MILES
 
 Vous claquez des dents. Prenez un manteau
 La pluie est glacée. Ce maudit pays souflle la
@@ -1799,19 +2415,30 @@ La pluie est glacée. Ce maudit pays souflle la
 prever votre mal? 1 ni
 
 Je vais bien, monsieur, je vais bien. — Allons!
+Ils sortent.
 MILES, les sæivant
 Donner sa démission? — Serment d'ivrogne ou
+de chasseur. Qui a bu boira. Qui a tué tuera.
 plaint le gibier; mais il ne s'en porte pas mieux.
+« Il sort.
 Les soldats du poste restent seuls. La nuit vient. Owen et
 Alan sont assis près d'un feu. — Un silence.
+ALAN
 Quand cela sera-t-il fini?
-Je vois bien qu'on leur faire encore quelque
+OWEN
+Je vois bien qu'on va leur faire encore quelque
 vilain coup, cette nuit, à ces pauvres diables.
+ALAN
 Pourvu seulement que ce soit vite fini! Puisqu'il
 faut les tuer, qu'on se dépêche.
+OWEN
 Bien sûr. Quand on tue une bête, il ne faut pas la
 faire souffrir.
+Un silence.
+ALAN
 Comme le maréchal était irrité!
+
+OWEN
 
 Depuis que nous avons perdu madame et le petit
 garçon, il est tout changé. Encore, dans la journée,
@@ -1822,51 +2449,85 @@ seul. Il ne dort pas. Lui qui est si poli et si doux
 d'habitude, il se met en colère contre moi, pour la
 moindre chose. Je l'ai écouté l'autre nuit. Il parlait
 de son petit.
+ALAN
 Pauvre homme! Pourquoi le bon Dieu permet-il
 qu'on ait des enfants, si c'est pour les reprendre
 tout de suite?
+OWEN
 Ah! c'est toujours bon de les avoir eus à soi,
 quelques années, ces petits êtres.
+ALAN
 Cela fait trop de peine après, quand ils s'en vont.
+OWEN
 On sait bien que tout finit par de la peine. Il faut
 prendre le monde comme il est.
+ALAN
 S'il n'y avait que sa peine à soi! maïs on les fait
 souffrir, eux aussi.
 
+OWEN
+
 Il vaut mieux soulirir et avoir été, — pas vrai?
+ALAN
 Peut-être bien. Mais je ne sais pas pourquoi.
+OWEN
 Moi non plus. Mais je sens ça.
+ALAN
 Comme tout est difficile à comprendre, tout!
 Il montre machinalement le ciel et la plaine.
+Un silence.
+OWEN
 Il ne faut pas laisser éteindre le feu. remue le
 brasier. On est trempé par la pluie, tout le jour. Et
 quand le soleil vient de se coucher, il vous tombe
 une glace sur les épaules.
+ALAN
+Regarde là-bas, Owen.
+OWEN
 Des feux sur les collines. C'est l'ennemi.
+ALAN
 Des feux comme chez nous. Ils se faisaient signe,
 de montagne en montagne.
 
 Etles cornemuses se répondaient dans la nuit.
 Etles cloches des vaches, tu te rappelles, Owen? +4
+OWEN !
 On croyait les entendre passer autour de soi.
 Elles sortaient des lacs et des herbes de la prairie.
+ALAN
 Les lacs! Les étoiles fourmillaient dedans.
 C'était comme des poissons. MR:
+OWEN
 Comme on est loin, Alan! — Et pourquoi eston
+venu?
+ALAN
+Pourquoi?
+UN SOUS-OFFICIER, appelant
 Alan! Alan se lève sans répondre, +0
 C'est mon tour de faction. ME,
 
+ter"
+
 Allons! — Heureusement, voilà la pluie quia
+cessé.
+ALAN
 Je ne sais pas ce que j'ai. Je suis triste.
+OWEN
 Moï aussi. Cela n'est pas gai.
+ALAN
+Enfin!
+s'éloigne.
+OWEN
 Aïe l'œil ouvert. L'ennemi est loin. Mais on n'est
 jamais sûr.
 Alan rejoint une patrouille qui s'éloigne. D'autres soldats
 reviennent de faction, et s'approchent du feu. Ils se
 chauffent, mangent et fument.
+SOLDATS
 Je suis glacé jusqu'aux os. — Chien de temps!
 — Regarde-moi ça. 11 montre ses souliers. Des semelles
 trouées. Plus rien ne tient.
+— Et le soir, pour se refaire, voilà ce qu'on a à
 manger! Juste de quoi ne pas crever!
 — Et après, on ira se coucher dans la boue et
 ; dans l'eau!
@@ -1882,20 +2543,22 @@ mauvais, qu'on fasse ceci ou cela, je m'en fiche. Au
 bout du compte, on est toujours des héros.
 — Jolis héros! Si seulement on se battait! Mais
 il n'y a pas moyen. Dès qu'on arrive, ils décampent.
-. On devant, ils passent derrière. On derrière,
+. On va devant, ils passent derrière. On va derrière,
 ils passent devant. On ne les voit jamais, même
 quand ils sont là; on se promène tranquillement,
 on reçoit un coup de fusil; impossible de dire d'où
-vient. Ils filent dans l'herbe comme des serpenis.
+ça vient. Ils filent dans l'herbe comme des serpenis.
 Ce n'est pas des hommes. C'est des fantômes.
 — Il paraît qu'on les tient, cette fois.
-— Oui, oui, je connais la chanson. fait la
-— C'est peut-être la bonne.
+— Oui, oui, je connais la chanson. Ça fait la
+vingtième fois. —
+C'est peut-être la bonne.
 EBENEZZER. — Ah! si c'était! Ah! les cochons!
 nous ont-ils fait assez souffrir! Bon Dieu! Si on les
-tient cette fois, fera du bien de se venger, de
+tient cette fois, ça fera du bien de se venger, de
 leur casser les reins, de leur piler la cervelle.
-— Peuh! je ne les hais pas tant que ça, moi.
+Chameaux ! —
+Peuh! je ne les hais pas tant que ça, moi.
 
 — Bien sûr. Mais c'est sans rancune.
 — Oui, comme la cuisinière qui ne haït pas le
@@ -1909,34 +2572,42 @@ avec leur diabolique entêtement! — Il faut être
 fous, fous furieux, pires que des chiens enragés!
 Résister, résister à l'Angleterre! Gredins!
 — Dis donc, c'est pourtant assez naturel, ce qu'ils
+font là.
 EBENEzZZER. — Quoi! quoi! c'est naturel?
 — Dame! un peuple qu'on attaque!
 ns. Esexezzer. — Ce n'est pas un peuple. Ce sont
 des rebelles. Pour être un peuple, il faut être nombreux. Mais une poignée, des bandes en guenilles!
 — Ils n'ont même pas d'uniforme. Ce n'estpas une
-— Ce sont des sauvages anthropophages. Est-ce
+armée. —
+Ce sont des sauvages anthropophages. Est-ce
 que tu ne sais pas qu'un jour ce vieux monstre de
 Paul Krüger a fait mettre une demoiselle toute nue
 entre deux morceaux de bois, et l'a fait scier
 vivante, parce qu'elle ne voulait pas lui livrer un
-— Allons donc!
+secret ? —
+Allons donc!
 
 . — C'est le révérend Alsopp qui l'a dit. (1)
-— Ouat! Il a filé, le drôle, avec tout son magot.
+— Ah ! le scélérat ! si je le tenais! —
+Ouat! Il a filé, le drôle, avec tout son magot.
 — Moi, ce qui me révolte le plus, c'est leur hypocrisie à tous ces cafards-là, qui tiennent leur Bible
 
 d'une main, et leur mauser de l'autre.
-— Qu'est-ce que tu cherches?
+— Sapristi! —
+Qu'est-ce que tu cherches?
 — J'ai perdu mon Nouveau Testament!.
 — Je te prêterai le mien.
 — Non, c'est le mien que je veux.
 
 Mrs. Simpson. Ils en ont des paquets.
-— C'est crânement beau, ces histoires.
+— J'irai demain. —
+C'est crânement beau, ces histoires.
 — Pour ça, c'est bien écrit.
 — Moi, ce que j'aime le mieux, c'est la préface de
 
-— Et l'Union-Jack qui est gravé dessus. (2)
+lord —
+
+Et l'Union-Jack qui est gravé dessus. (2)
 
 : EBENEZZER, entêté dans son idée. — De quel droit
 est-ce qu'ils se défendent? C'est indigne. Il faut
@@ -1947,7 +2618,10 @@ les tuer avec aussi peu de pitié, que des rats empestés!
 ; un exemplaire du Nouveau Testament, décoré de l''Union-Jack, et
 précédé d'une préface de lord Wolseley {Hobson: ibidem)
 
+OWEN
+
 Écoute un peu pourtant, si on venait chez nous
+aussi...
 
 EBENEZZER. — Je n'écoute rien. IL faut être un
 damné coquin pour résister aux soldats du Roï.
@@ -1960,6 +2634,8 @@ monde.
 — Tout de même, il peut ne pas bien comprendre.
 Il faudrait lui expliquer.
 
+— On se tue à leur expliquer.
+
 font exprès de ne pas comprendre. Ils sont entêtés
 comme des bourriques. — Et puis, il ne faut pas
 tant d'explications. L'Angleterre a droit à l'empire
@@ -1969,8 +2645,12 @@ bien qu'il faudra en venir à tout prendre, pour la
 gloire de Dieu, et parce que les plus forts doivent
 commander aux plus faibles: c'est la morale.
 
+Un grand silence.
+
 SOLDAT, à mi-voix, montrant l'espace autour d'eux. —
 Comme c'est grand, tout ça! On est perdu.
+Silence.
+À OWEN, gravement
 Les plus forts, camarade? Qui est le plus fort?
 
 11 ne faut pas dire ça. On est toujours plus faible
@@ -1983,34 +2663,54 @@ voix appelle au secours. Au premier cri, les hommes se
 sont jetés sur leurs fusils, et courent, sans parler, avec
 des jurons. Au dehors, une voix crie: « Par ià, cama-
 - rades! » — Ils reviennent, rapportant Alan, blessé.
+SOLDATS
 Ah! nom de Dieu!
-Il est blessé aussi. Je l'ai tomber.
+Il est blessé aussi. Je l'ai vu tomber.
 ; Quelques soldats retournent sur leurs pas, et reviennent
 avec le jeune prisonnier italien, blessé.
 — Il vit encore.
+EBENEZZER
 Il veut l'assommer d'un coup de crosse.
+ALAN
+À Non!
+OWEN
 Il arrête le bras d'Ebenezzer. — On met les deux blessés
 près du feu.
+LE JEUNE ITALIEN, insolent
 
 Un peu de patience, donc. Je m'en vas. Le temps
 
 de prendre congé. Je ne file pas à l'anglaise, moi.
 
 — C'est ce petit Italien qui causait avec le
+maréchal.
+— Il voulait s'évader.
 Les soldats ne s'occupent que d'Alan.
+ALAN, à Owen
 Tu vois, tu vois, je le pressentais! Ah! mon Dieu!
+à SOLDATS
 Où est-il blessé?
 — Portons-le à l'ambulance.
+ALAN
 Ah! ne me remuez pas, au nom du Christ!
+UN SOLDAT
 On ne peut pas. Il mourrait en route.
 OWEN, au soldat qui vient de parler
 Tais-toi donc! pas si fort!
+ALAN
 Non, pas à l'hôpital! ne m'abandonnez pas!
+OWEN
 Oui, tu resteras. Ne t'agite pas. Ce n'est rien.
+ALAN
 Non, je sens bien que c'est fini.
 
+OWEN
+Mais non.
+
 ALAN, pleure. — Après un moment
+Et lui ?
 Moi aussi. Attends-moi, nous ferons route ensemble.
+ALAN
 Où est-il blessé?
 ! c'est bien le pire de tout. Au dos. C'est une
 fatalité. Cette guigne s'acharne à me jouer des
@@ -2019,11 +2719,17 @@ de chance! Enfin, c'est fini. — Je m'en moque.
 Quand le destin nous persécute, il faut rire de lui;
 cela le vexe. On a beau être vaincu, on lui est
 supérieur. Alan gémit. Tu as mal?
+ALAN
+Naturellement.
+ALAN
 Pourquoi est-ce que tu m'as tué?
+
+VII
 
 Tu es bon, toi. Pourquoi as-tu tiré d'abord? Je
 n'ai fait que me défendre. Je voulais me sauver.
 Est-ce que tu ne pouvais pas me laisser vivre?
+ALAN
 Je ne sais pas pourquoi je l'ai fait. Il m'ont
 obligé! — J'ai froid! — Owen, où est Le pays?
 Mets-moi la figure du côté où il est. — Ah! ce ciel,
@@ -2036,7 +2742,9 @@ seuls. Des milliers de camarades resteront avec
 nous. Peut-être bien vous aussi, eh? Pendant des
 années encore, nous entendrons sonner sur cette
 terre le pas de nos frères Européens.
+ALAN
 Comment vivais-tu là-bas? as-tu des parents qui
+t'attendent ?
 J'ai une vieille maman, à Caltanisetta; mais elle
 ne m'attend pas. J'ai aussi une ribambelle de frères
 et de sœurs, des petits et des grands; court, Dieu
@@ -2051,23 +2759,31 @@ faire autrement. » J'ai fait comme elle a dit. Je ne
 pouvais vivre heureux, j'ai choisi de mourir de la
 meilleure façon: je ne suis pas mécontent. Cela fait
 - du bien de mourir en ayant raison.
-. Ah! pourquoi suis-je venu? pour quoi faire?
+ALAN .
+Ah! pourquoi suis-je venu? pour quoi faire?
 . pour quoi faire?
 C'est vrai, ça; ce n'est pas beau, ce que vous
 avez fait, camarades, de venir prendre le pays des
 
+- autres.
+
 LES SOLDATS, prenant part peu à peu à la conversation
 ; n'est pas notre faute. C'est la fatalité.
-… nous. Vous êtes des enfants. Vous croyez à un
+« Des bêtises. Il n'y a pas de fatalité. …
+nous. Vous êtes des enfants. Vous croyez à un
 ; rien que nous. Faisons ce que nous devons, et tout
 ira bien.
 
+OWEN
+
 Non, le monde est mauvais, tout est mauvais.
 Si le monde est mauvais, c'est que nous le faisons
+mauvais.
+OWEN
 Ah! tout est trop difficile à comprendre!
 Qu'est-ce qu'il y a de difficile? — Si vous nous
 aviez vus dans notre camp, comme tout était simple
-chez nous! Il y en a des centaines qui sont comme
+chez nous! Il y en a là des centaines qui sont comme
 moi, venus de partout: il y en a de France, d'Allemagne, d'Autriche, d'Amérique; il y en a qui se
 sont battus les uns contre les autres; on n'a ni la
 même race, ni la même religion; il y en a des
@@ -2081,11 +2797,14 @@ défendre, quand ïls souffrent pour la justice. à
 — Cela fait tant de bien! On sent qu'on est tous « frères, et qu'il n'y a pas de races, pas de religions, pas de couleur de peau ou de pensée, qu'il
 n'y a que des hommes qui s'aident et qui s'aiment:
 et c'est le paradis sur terre.
+à OWEN
 Mais, frère, vous faites aussi du mal: vous nous
+tue.
 On n'arrive pas du premier coup à réformer le
 ._ monde. Notre petite Europe est forcée de se dé-
 . fendre. Patience. Tout s'arrangera.
-! j'ai fait le mal, j'ai fait le mal!
+ALAN !
+j'ai fait le mal, j'ai fait le mal!
 Ah'!les cochons, les cochons de banquiers, de
 ministres, de généraux, de salauds, qui font tuer et
 damner les pauvres gens pour leur ambition et pour
@@ -2093,7 +2812,11 @@ Ah! mon Dieu! Est-ce que Dieu me pardonnera?
 Laisse donc Dieu tranquille, et pardonne-toi toik même. Ce n'est pas ta faute, va. Pauvre diable, tu
 
 as fait pour le mieux, bien sûr, en faisant le plus
+mal.
+Alan pleure silencieusement.
+OWEN :
 Tu souffres? Alan ne répond pas.
+ALAN, à voix presque basse
 Craigie, est-ce que tu voudrais jouer une dernière fois: « Auld lang syne. »
 Sans dire un mot, un des soldats écossais prend sa cornemuse, et commence à jouer un chant plaintif. Tous se
 mettent peu à peu à chanter d'une voix assourdie l'air
@@ -2109,28 +2832,53 @@ Un roulement de tambour bat la retraile au loin. Les voix
 s'arrêtent brusquement au milieu du chant; la cornemuse
 ; gémit sur une note, sans terminer sa phrase.
 EBENEZZER, regardant les deux morts
+Fini.
 veut les séparer.
+OWEN
 Laisse-les ensemble.
 Les soldats restent encore assis en silence, songeurs, arec
 leur pipe allumée. — La lune brille sur la plaine.
 Un sous-officier arrive.
 
+LE SOUS-OFFICIER
+Rassemblement !
+
 Ils se lèvent tous passivement, sauf Owen.
+UN SOLDAT
+Du nouveau, sergent ?
+LE SOUS-OFFICIER
+Il vient.
 Les soldats se préparent sans hâte, sans parole. Owen
 reste assis, réfléchit. Un camarade lui touche l'épaule.
+OWEN
 Où allons-nous?
+UN SOLDAT
 Qui sait où? Où ils veulent, ces diables. Nous
+battre probablement.
+OWEN
+Encore ?
+LE SOLDAT
 Que faire? Il faut obéir.
+- Owen se lève.
 
 Les soldats se mettent à leurs rangs. Au moment de partir,
 dans le silence général, Ebenezzer montre furieusement
 le poing on ne sait à qui, et crie:
 
+EBENEZZER
+Canailles ! canaïlles !
+
 Éote A qui en as-tu? — Silence. Marche!
 Ils se mettent en marche. Owen s'arrête brusquement, +0
 détache des rangs, revient sur ses pas, dépose tranqu
 ) lement son fusil, et se rassied près des deux morts, devant
+le feu.
+1448 LE SOUS-OFFICIER A
+PAU Eh bien, toi, tu es malade ?
 Owen secoue la tête négativement.
+“ES - LE SOUS-OFFICIER
+Alors, debout!
+Je n'assassine plus.
 
 La nuit. Grand clair de lune. — Dans la cour d'une ferme,
 devant la maison de Debora. Une citerne au milieu. De grands
@@ -2146,14 +2894,18 @@ sont en faction à l'entrée de la grande porte. — Quelques
 jeunes aides de camp causent entre eux, debout, dans la
 cour, au bas de l'escalier, attendant que le maréchal leur
 - fasse donner des ordres.
-Ils y sont bien, cette fois. Ils ont mordu à l'ha-
-— Ils sont entrés dans le sac.
+LES JEUNES OFFICIERS
+Ils y sont bien, cette fois. Ils ont mordu à l'hameçon. —
+Ils sont entrés dans le sac.
 — Graham tient une issue, nous l'autre. Simpson
 - et l'artillerie occupent les hauteurs. D'un coup de
 filet, nous les ramassons tous.
 Montrant Clifford. — Qu'attend-il pour en finir?
 
-— Je ne sais. Soyez tranquille. Il agira au bon
+A De de ner À, —
+
+Je ne sais. Soyez tranquille. Il agira au bon
+moment.
 Un officier descend l'escalier, et donne un ordre écrit à un
 des jeunes aides de camp, qui part aussitôt. À
 — Est-ce l'ordre enfin?!
@@ -2164,13 +2916,15 @@ tour familier et cassant.
 LES OFFICIERS, entre eux
 C'est un coup de maître. Le maréchal couronne
 sa carrière.
+CLIFFORD
 Eh! messieurs, ne m'enterrez pas si vite! Ce
 n'est pas mon dernier mot.
 L'OFFICIER, qui vient de parler:
 Oh! je n'ai jamais voulu dire... Mais si ce n'est;
 pas votre dernier mot, c'est en tout cas le leur, à
 ces brigands. Voilà la guerre finie.
-« Et le combat finit faute de combattants.?
+CLIFFORD «
+Et le combat finit faute de combattants.?
 C'est cela qui vous inquiète? Soyez tranquille. La
 guerre ne finit jamais. Quand elle cesse d'un côté,
 elle reprend de l'autre. On ne chôme pas dans notre;
@@ -2181,11 +2935,17 @@ sur la bestialité, sur toutes les mauvaises passions,
 est bien sûr de durer autant que l'humanité! ont
 commencé par rire, puis continuent de façon forcée, et se taisent;
 un peu gênés.
+UN OFFICIER
 Quand en finissons-nous avec eux?
+CLIFFORD
+Patience.
+UN AUTRE
 Tout est prêt?
+CLIFFORD
 Tout est prêt.
 Qu'attendons-nous?
 Qu'il me plaise.
+UN OFFICIER
 Le curieux, c'est que l'ennemi aussi sait qu'il est
 pris, et qu'il attend. Si on écoutait bien, on entendrait battre le cœur des deux armées.
 CLIFFORD rit, — puis sèchement
@@ -2195,6 +2955,7 @@ LES OFFICIERS, entre eux
 ; Il est comme un chat, qui joue avec une souris.
 — Quel silence! qui croirait qu'on est si près
 d'une bataille?
+Ils sortent.
 CLIFFORD, à lui-même -
 
 Silence. Silence. Beauté de la nuit, la pluie apaisée,
@@ -2209,20 +2970,29 @@ Le misérable! — Comme si ce n'était pas assez
 d'avoir à combattre ces enragés! Il faut qu'on aït à
 fusiller ses propres soldats! — Il se permet de discuter les ordres de la patrie! C'est bien assez des
 chefs! Si les soldats s'en mêlent! — Amenez-le! À
+L'officier sort.
+Clifford boit.
 On entend passer des troupes derrière le mur de la maison, à
+Le docteur arrive.
 CLIFFORD, un peu excité À
 Ah! vous voilà, docteur! Vous attendez votre
 heure, pour achever ce que nous aurons com
 
 Quand commencez-vous?
 Vous êtes bien pressés, tous.
+MILES
 On dirait que vous vous plaisez à prolonger l'attente.
+CLIFFORD
 Je l'avoue, il y a une jouissance à sentir la destruction suspendue dans l'air, à penser qu'il suffit
 d'un signe pour la déchaïîner.
+MILES
 Le vieil homme de guerre se réveille.
+CLIFFORD
 C'est le meilleur moment de la bataille, quand
 la bataille est gagnée, avant d'être livrée.
+MILES
 Alors, ils sont bien pris, cette fois?
+CLIFFORD
 Ils sont dans ma main. Je n'ai qu'à vouloir. —
 rit. C'est curieux, dites donc, Miles, que je pourrais ne pas vouloir... Buvez donc.
 Il lui verse et se verse à boire.
@@ -2233,11 +3003,16 @@ un peu plus nerveux qu'il ne faut.
 CLIFFORD, laisse son verre et continue son raisonnement
 Je pourrais... Non, je ne puis rien. Ils sont pris.
 Mais moi aussi. Je ne suis plus libre.
+MILES ;
 Tant mieux. C'est un grand bien de n'être pas trop
+libre.
 Un aïde de camp apporte un message. Clifford le lit. Miles
+veut s'éloigner.
+CLIFFORD
 Attendez, Miles, je voudrais vous dire.
 Il achève de lire, écrit quelques mots sur le verso du à
 papier, et le rend à l'aide de camp qui repart.
+CLIFFORD
 Ecoutez, Miles. Vous êtes mon ami, mon vieux et
 fidèle ami. Vous me rappeliez aujourd'hui que nous
 avions traversé ensemble bien des moments diff- À
@@ -2248,15 +3023,25 @@ les attendaient. Nous nous étions promis, si l'un de
 nous deux tombait, que l'autre l'achèverait. Vous
 vous souvenez?
 
+MILES
+
 Et par Dieu, je l'aurais fait.
+CLIFFORD
 Je pense bien. Moi aussi. Nous avions promis. —
 - Eh bien, Miles, c'est à peu près la même chose aujourd'hui. C'est-à-dire, ce n'est pas l'ennemi que je
 crains; c'est bien pis; — enfin, — en un mot,.… prenez ceci.
 Il lui tend un revolver.
+MILES
+Quoi ?
+CLIFFORD
 Vous tenez à mon honneur, n'est-ce pas?
+MILES
+Comme au mien.
+CLIFFORD
 Eh bien, s'il était nécessaire pour le garder, usez
 de ceci, et ne me manquez pas.
-Mon pauvre ami, en est-ce vraiment?
+MILES
+Mon pauvre ami, en est-ce là vraiment?
 CLIFFORD, dans un état de surexcitation anormale qui augmente
 à mesure qu'il parle, avec de brusques alternatives d'emportement et d'affaissement.
 Ne craignez rien. J'accomplirai mon devoir, mon
@@ -2264,7 +3049,7 @@ devoir de soldat. Mais c'est une chose honteuse,
 
 honteuse, Miles. Vous le savez bien. Nous n'osons.
 pas nous le dire. — Vous me demanderez alors
-pourquoi je le fais? C'est le plus terrible. A
+pourquoi je le fais? C'est là le plus terrible. A
 côté de ma conscience, j'entends une autre voix qui
 me crie: « Marche! qu'importe ce que tu penses? »
 Je suis un champ de bataille entre deux volontés
@@ -2272,6 +3057,7 @@ ennemies. Dans mon état normal, j'eusse fait et
 exécuté mon choix, quel qu'il fût, sans permettre
 à ma pensée de le discuter. Maïs je suis affaibli
 d'une façon ridicule; je me fais honte. Vous avezeu
+tort de m'empêcher de me retirer, Miles.
 mois, je le pouvais. A présent, il est trop tard.
 Revenir sur ses pas, ou simplement s'arrêter, ne
 serait pas seulement la perte de ce pays, mais de la
@@ -2289,9 +3075,16 @@ Voilà pourquoi, Miles, je vous ai demandé; il faut
 me promettre. Surveillez-moi; et si ma volonté fléchissait une minute, rendez-moi ce service, brûlez
 moi la cervelle. Vous m'avez compris?
 
+MILES
+Oui.
+CLIFFORD
+Vous promettez ?
+
 MILES, après un court silence
+Parfaitement.
 Ils se serrent la main.
 Nous n'en viendrons pas là.
+CLIFFORD
 J'espère bien. Mais je veux montrer à cette
 gueuse de pensée, qu'elle ne me dominera pas, que
 je l'écraserai. Ah! c'est une chose grotesque que
@@ -2301,7 +3094,9 @@ si las, Miles. Vous ne pouvez savoir quelle fatigue.
 Je ne dors pas. Et j'ai des troubles. Je pense, vous
 savez, à mon petit. Cette nuit, j'ai rêvé qu'il me
 reprochait de le faire mourir encore une fois.
+MILES
 Ne parlons plus de cela, Clifford.
+CLIFFORD
 Oui. — Quelle brute ridicule je fais! L'ab-.
 surde machine que la nôtre! cela tient à un fil. —
 Dites-moi, Miles, je compte bien ne pas vous donner cette peine. Mais enfin, au cas où arriverait
@@ -2309,93 +3104,138 @@ Dites-moi, Miles, je compte bien ne pas vous donner cette peine. Mais enfin, au 
 cette sottise, je veux vous écrire un papier, pour;
 que vous puissiez attester que c'est par ma volonté
 que vous aurez agi.
+MILES
 Oui, je pense, ce sera plus correct.
+CLIFFORD
 Merci, vieux camarade.— Poignée de mains. — Je me
 sens plus calme déjà.;
+MILES
 Vous le serez tout à fait, quand la bataille sera
 engagée, et que vous n'aurez plus le temps de revenir sur vos décisions.
+CLIFFORD
 Oui, c'est bon de n'avoir plus à vouloir. Que les
 choses veuillent pour nous. J'envie ceux qui ne
 pensent jamais, comme cette canaïlle. —1 montre les À
 soldats en sentinelle à l'entrée de la porte. — Deux soldats amènent
+Owen. Miles s'éloigne. — Clifford se verse machinalement à boire.
 Te voilà, imbécile! Qu'est-ce qui t'a pris? Tu fais le;
 rebelle? Crois-tu que j'aie le loisir de m'occuper À
 de toi? Es-tu ivre, fou, malade, ou quoi? boit.
 Non, maréchal, je vous demande pardon. Je suis À
 dans mon bon sens, et je ne veux plus me battre.
 
+CLIFFORD
+
 Tu ne veux plus? Tu as peur?
+OWEN
 Si j'avais peur, je risquerais moins à me battre
 qu'à faire ce que je fais.
+CLIFFORD
 Alors, quoi?
+OWEN
 On souffre trop, on fait trop souffrir. Je ne peux
 plus continuer.
+CLIFFORD
 Qu'y veux-tu faire? Tuer, ou être tué.
+OWEN
 J'aime mieux être tué. Si je suis tué, je ne souffrirai plus. Sije tue, je fais souffrir, et je souffre.
+CLIFFORD
 Où as-tu été pêcher cela? Voilà trois mois que tu
 te bats sans protester. As-tu reçu une inspiration du
+ciel?
+OWEN
 n'y a qu'à réfléchir. C'est pour comprendre ce
 qu'on fait maintenant, qu'il faudrait une autre
 
 intelligence que la mienne. Moi, je n'y parviens
+pas.
+CLIFFORD
 Tu n'as pas besoin de comprendre. Obéis. Tes
-chefs sont pour penser à ta place.
+chefs sont là pour penser à ta place.
+OWEN
 Je sais bien que vous pensez beaucoup mieux que
 moi. Si vous disiez ce que vous pensez!
+CLIFFORD
 Comment! gredin! ce que je pense. J'essaie de
 te sauver, et tu fais l'insolent!
-; Non, je ne voulais pas dire... mais j'ai bien vu,
+OWEN ;
+Non, je ne voulais pas dire... mais j'ai bien vu,
 des fois, que vous n'êtes pas très heureux non
 plus... Pardon.
 Que veux-tu, mon pauvre garçon? La vien'estpas
 gaie. Cela ne sert à rien de se révolter. Ce n'est pas
 nous qui avons fait le monde. Il ne vaut pas cher.
+OWEN
 Vous êtes bon; mes camarades sont de braves
 3 gens; je ne suis pas méchant non plus. Et pourtant,
 - nous faisons tant de mal.
 
+CLIFFORD
+
 Si les meilleurs se retiraient comme toi, le
 monde serait aux pires.
+OWEN
 Si les meilleurs font le mal, ils sont pires que les
 méchants; car ils savent ce qu'ils font.
+CLIFFORD
 Vas-tu raisonner longtemps”? Je ne discute pas
 avec toi. — Tu refuses d'obéir: c'est la mort. —
 Mon garçon, tu n'y penses pas. Tu es de mon comté,;
 de ma maison. Nous sommes solidaires. Tu ne vas
 pas nous déshonorer? On dira que tu es un lâche.
+OWEN
 Vous ne le direz pas, maréchal.
+CLIFFORD
 Si, par Dieu.
-; Je te dis que je te tiens pour un misérable, si tu.
+OWEN
+Non.
+CLIFFORD ;
+Je te dis que je te tiens pour un misérable, si tu.
+OWEN
 Vous ne le pensez pas.
+CLIFFORD
 Tète de mulet! — Tu ne vas pourtant pas
 
 m'obliger à te faire fusiller, voyons, Owen, mon
 ! Ne m'en veuillez pas, milord. Je ne peux pas
 faire autrement. à
 Clifford frappe du pied, tourne le dos, hésite. — La fusil- à
+lade éclate au dehors.
+UN OFFICIER, accourant
 Maréchal. ils se décident enfin. ils attaquent.
-Ils veulent forcer le passage. -
+Ils veulent forcer le passage.
+CLIFFORD, monte à cheval. — A Owen à
+Tu seras fusillé. -
 Il part au galop, avec ses officiers. À
 Owen reste avec les deux soldats qui le gardent.;
 L'UN DES SOLDATS, après qu'ils se sont parlé tout bas,
 s'approche de Owen, et lui dit à mi-voix
 Owen... On ne fait pas attention à toi. File.
+OWEN, ébranlé ;
 Tu crois que je puis?.;
 LE SOLDAT, sans le regarder, sans avoir l'air de lui parler;
 On ferme les yeux. Dépêche.
 Owen fait un mouvement pour gagner la clôture du jardin.
 Puis il revient.
+OWEN
 Non. C'est mieux que je reste. À
 3,
 
 Mais, malheureux, tu n'y couperas pas.
+OWEN
 Je sais bien. Mais si je fuyais, on dirait que j'ai
 fait cela par lâcheté, comme le maréchal disait.
-Qu'est-ce que te fout? Tu ne tiens donc pas à
-Qu'est-ce que te coûterait de fiche un coup de
+LE SOLDAT
+Qu'est-ce que ça te fout? Tu ne tiens donc pas à
+vivre ?
+OWEN
+Si, beaucoup, surtout maintenant.
+LE SOLDAT
+Qu'est-ce que ça te coûterait de fiche un coup de
 fusil ou deux à ces sauvages?
 Pas même besoin de viser. On tire en l'air.
 Owen secoue la tête.
+LE PREMIER SOLDAT
 Sacrée bourrique! — il faudra donc te fusiller!
 tu n'as pas honte?
 Le bruit de la bataille redouble.
@@ -2403,16 +3243,22 @@ Entends-tu?
 
 Ils les tiennent. Ils vont y passer jusqu'au dernier. — Avoir été à toutes les peines, et n'être pas.
 au plaisir: c'est bien ma guigne.
+LE PREMIER SOLDAT :
 Je n'y tiens plus. J'y vas.
+OWEN À
 William, qu'est-ce que tu vas faire? Tu vas aller
 tuer, toi aussi?
+LE PREMIER SOLDAT
 Et pourquoi est-ce que je m'en priverais? — La;
 seule occasion qu'on ait dans sa vie de faire cet
 amusement! Et c'est glorieux, par dessus le
+marché !
+Il sort en courant.
 OWEN, à l'autre soldat À
 Jamie, tu es un père de famille, toi, tu n'iras
 pas, voyons? à
 C'est pour voir seulement.
+Il se sauve.
 
 L'odeur du sang: cela rend ivre. Deux bonnes
 . gens pourtant. Il n'y a plus moyen de les tenir.
@@ -2423,15 +3269,22 @@ Noëmi, l'enfant, les servantes, se pressent sur la véranda,
 écoutent anxieusement, descendent l'escalier, viennent
 dans la cour. Mrs. Simpson se montre ensuite. Elle se
 tient sur la véranda, quand les autres femmes sont descendues dans le jardin.
+LES FEMMES
 Mon Dieu! — C'est près d'ici! ils se battent à la
+porte d'Utrecht.
 UNE D'ELLES, regardant Owen, qu'elle a heurté
 en descendant les marches
 Qu'est-ce que celui-là?
+UNE AUTRE
 C'est un lâche, qui refuse de se battre.
 MRS. SIMPSON, causant avec un officier
 Ah! comme c'est émouvant, ces cris dans le lointain, ce clair de lune! C'est si poétique!
+DEBORA
 Chacun de ces coups tue un des nôtres. Dieu!
 pourquoi les as-tu laissé envelopper par l'ennemi?
+à VIII
+
+pÉRE :
 
 Ne doute pas! Il sait ce qu'il veut. Prions-le,
 obligeons-le par nos prières à nous sauver! Situ
@@ -2446,21 +3299,30 @@ pas Dieu de vos prières blasphématoires. C'est lui
 qui vous frappe. Tàâchez d'être humbles et de profiter de la leçon. à
 Ce n'est pas Dieu qui frappe, c'est le démon qui
 est avec toi!
+SIMPSON,
 Comment osez-vous parler ainsi, misérables
 pécheresses? C'est une fausseté. Rappelez-vous ce …
 qui est écrit: « Pourquoi dites-vous: nous sommes
 sages, et nous sommes les dépositaires de la loi du
 Seigneur? La plume des docteurs de la loi est vraiment une plume d'erreur, et elle n'a écrit que le
+mensonge. »
 
 C'est toi qui mens, chienne! Ne parle pas de
 Dieu, tu n'en as pas le droit.
+SIMPSON
 Dieu est avec la force et avec la vertu.
+DEBORA
 Dieu est avec ceux qui souffrent pour la justice.
+SIMPSON
 Dieu est avec nous.
 Dieu est à nous!
+SIMPSON
 Mon Dieu! — à moi, à moi!
+DEBORA ET LES FEMMES
 A moi, à moi, — mon Dieu!
+SIMPSON
 Broie-les! broie leur orgueil!
+DEBORA
 Venge-nous! Brûle-les dans ta flamme éternelle.
 « Qu'ils soient aussi forts et aussi nombreux
 qu'ils voudront, ils tomberont comme les cheveux
@@ -2476,13 +3338,22 @@ détruisez tout ce qui est à lui, ne lui pardonnez
 point. Tuez tout, depuis l'homme jusqu'à la femme,
 jusqu'aux petits enfants, jusqu'à ceux qui sont
 encore à la mamelle, jusqu'aux bœufs, aux brebis,
-aux chameaux et aux ânes! »
-- Fais le miracle!
+aux chameaux et aux ânes!
+DEBORA »
+-
+Fais le miracle!
+SIMPSON
+Le miracle !
+DEBORA
 Tu peux tout. Quand il le faudrait, ne peux-tu
 bouleverser l'univers, pour faire triompher tes
+élus ?
 LES FEMMES, Debora, Noëmi, Mrs. Simpson, tendant
 les mains au ciel
 A nous! A nous!
+Lawrence accourt, entouré d'autres officiers.
+
+LAWRENCE
 
 Ils sont pris! Le président est pris! tous leurs;
 chefs! Ils sont pris!
@@ -2505,8 +3376,9 @@ en redingote, nu-tête, — et plusieurs autres prisonniers,
 de seize à soixante ans, — en redingotes, en vestons mal
 boutonnés, en bras de chemise, — nu-tête ou avec des
 chapeaux mous, ou des chapeaux melons défoncés. — Les
+officiers
 Ah! bon Dieu! laissez voir! — ha! ha! comme
-ils sont faits! — Voilà une tenue! — Et c'est qui
+ils sont faits! — Voilà une tenue! — Et c'est ça qui
 nous tenait tête! N''est-il pas humiliant de forcer
 
 des gentlemen à se battre aveccetteespèce! Sont-ils;
@@ -2519,6 +3391,7 @@ bras vers eux: « Père, père! — mon homme! — mon
 . pauvre petit gars! » — Les soldats anglais les repoussent. À
 Les prisonniers, très froids, se taisent, l'air indifférent.
 MRS. SIMPSON, exultant, montre les prisonniers
+aux femmes
 Eh bien, le voilà, le miracle! Etes-vous satisfaites?;
 NOËMI, se frappant la tête contre la terre
 « J'ai regardé la terre, et je n'ai trouvé que néant.
@@ -2535,11 +3408,15 @@ Le petit David, debout auprès de sa mère, tressaille, regarde
 autour de lui, d'un air sombre et buté.
 Au milieu des huées des officiers anglais, qui rient au nez
 des prisonniers, le maréchal paraît. Un grand silence se
-fait. Le maréchal se découvre, au président, et luitend
+fait. Le maréchal se découvre, va au président, et luitend
+la main.
+
+CLIFFORD
 
 Monsieur, votre héroïsme a retardé, autant qu'il
 était possible, un dénouement que l'inégalité des
 forces rendait inévitable. Je vous souhaite la bienvenue, et je me réjouis de recevoir un aussi noble
+adversaire.
 
 Le président regarde de ses gros yeux mornes le maréchal,
 et la main qu'il lui présente; il fourre ses mains dans ses
@@ -2553,11 +3430,16 @@ ressentiments, et de s'entretenir avec moi.
 
 Clodds s'approche du président, qui continue à tourner le
 
+dos.
+
 LE PRÉSIDENT, entre ses dents, comme s'il parlait à un autre
 Je ne le connais pas.
-; Je suis lord George Lindsey, baron Clifford,
+CLIFFORD ;
+Je suis lord George Lindsey, baron Clifford,
+généralissime de l'armée de
 LE PRÉSIDENT, parlant de côté, tournant à peine la tête
 Eh bien, que faites-vous ici? Allez-vous-en.
+CLIFFORD
 Monsieur, il ne sert de rien de nier les faits. Vous
 êtes nos prisonniers. Votre cause est vaincue. Votre
 
@@ -2570,6 +3452,7 @@ suis prêt à vous accorder une capitulation aussi
 honorable que le permettent les instructions de
 
 ‘mon gouvernement.
+LE PRÉSIDENT
 
 Qui croyez-vous donc que je sois, pour donnercet
 ordre à ces garçons? Pensez-vous qu'ils se battent
@@ -2578,10 +3461,19 @@ battront tant qu'il leur plaira, tant qu'il plaira à
 Dieu, jusqu'à ce qu'ils meurent, ou qu'ils vous
 
 Les laisserez-vous massacrer?
+LE PRÉSIDENT
 
 Je n'ai plus part à l'action. J'attends.
 
+à CLIFFORD à
+
+Quoi ?
+
+LE PRÉSIDENT à
+
 La victoire de Dieu.
+
+CLIFFORD ;
 
 Vous n'avez plus deux milliers d'hommes.
 « Le Seigneur dit à Gédéon: Ce peuple est encore
@@ -2590,15 +3482,27 @@ en trop grand nombre. C'est par les trois cents
 . mettre les genoux en terre, que je vous délivrerai. »
 CLIFFORD, haussant l'épaule
 Vos généraux sont pris. Votre peuple n'a plus de
+chefs.
+LE PRÉSIDENT
 Le chef ne peut être pris. Le chefest Dieu.
-« Après nous avoir afiligé six fois, le mal ne nous
-touchera pas une septième. »
+CLIFFORD
+Dieu a parlé.
+LE PRÉSIDENT «
+Après nous avoir afiligé six fois, le mal ne nous
+touchera pas une septième.
+CLIFFORD »
 La septième fois, votre peuple ne sera plus.
+LE PRÉSIDENT
 On ne tue pas un peuple qui ne veut pas mourir.
+CLIFFORD
 Vous savez bien que l'Angleterre ne cède jamais.
 
+LE PRÉSIDENT
+
 Vous ne pouvez rien.
+CLIFFORD
 Vous voulez me pousser à bout?
+LE PRÉSIDENT
 Vous ne pouvez rien. S'il plaît à Dieu, vous nous
 tuerez. S'il ne lui plaît point, vous vous démenez
 en vain. Nous sommes en sa main. Peut-être at-il
@@ -2606,23 +3510,31 @@ disposé de vous déjà. J'attends.
 CLIFFORD, hors de lui, à ses officiers
 Finissons-en! C'est trop de patience enfin. Sonnez la charge! Ecrasez ces fous! que leur sang retombe sur eux! Je suis vainqueur. Je suis... Coup de
 feu. Clifford, surpris, porte la main à sa poitrine. Je suis
+mort... Il tombe.
 Pendant la conversation du maréchal avec le président, le à
 petit David, inaperçu de tous, s'est approché de la table,?
 où le docteur a laissé le revolver que Clifford lui a donné.
 Il l'a pris furtivement; il le tâtonne, comme sans but, —
-puis, brusquement, sans qu'on ait s'y attendre, il
+puis, brusquement, sans qu'on ait pu s'y attendre, il
 tire sur le maréchal. — Il reste, l'arme tombée à ses
 pieds, stupéfait et atterré de ce qu'il a fait. — Stupeur gé- à
 nérale, suivie de clameurs confuses. Tous les yeux se portent vers le maréchal. Seule Debora regarde l'enfant, glacée d'effroi, sans pouvoir parler ni bouger.
-— Le maréchal est blessé! "400
+LES OFFICIERS ET LES SOLDATS
+On a tiré. —
+Le maréchal est blessé! "400
 142 -
 
-« L'épée du Seigneur et de Gédéon! »
+« L'épée du Seigneur et de Gédéon!
+
+LES PRISONNIERS, se découvrant, et répétant »
 
 L'épée du Seigneur!
 
+LES OFFICIERS
+
 Damnation! qui a tiré?
 — Regardez ce petit!
+— Vipère!
 Les officiers se retournent contre l'enfant, en vociférant.
 Une grande brute, le sabre levé, se jette sur lui. Un camarade lui arrête le bras.:
 
@@ -2634,8 +3546,9 @@ sous notre botte, cette engeance!
 
 DEBORA, se jetant devant l'enfant, qui est resté comme pétrifié
 Vous ne le toucherez pas!
+LES OFFICIERS, hors d'eux
 Le voilà, l'assassin! C'est elle qui l'a poussé au
-meurtre! Laisse-moi! n'y a plus ni femmes, ni
+meurtre! Laisse-moi! II n'y a plus ni femmes, ni
 enfants. Il faut tuer la bête et ses petits.
 CLIFFORD, se soulevant, avec effort
 
@@ -2646,14 +3559,20 @@ Les officiers reculent, frémissants. Le tumulte se change en À
 un murmure violent. — Debora, raïidie et crispée comme
 une bête qui défend son petit, se détend brusquement, et
 regarde l'enfant avec effroi.
+DEBORA ;
+Qu'as-tu fait!
 DAVID, épouvanté, regardant ses mains
 Je ne sais pas.
+SIMPSON
 Ah! infâme, c'est vous, avec vos provocations,
 c'est vous qui avez fait de cet innocent un assassin!
+DEBORA
 Un assassin! Ô mon petit David!
 Elle l'embrasse en pleurant.
+LE PRÉSIDENT ET LES PRISONNIERS ;
 Misérables, taisez-vous! Osez-vous vous vanter
 de ce lâche assassinat?
+LE PRÉSIDENT
 Le meurtre est méprisable, quand le meurtre
 vient des hommes. Mais celui-ci vient de Dieu. Cet
 être sans raison ne fut que son instrument.
@@ -2662,21 +3581,29 @@ autour de Clifford.,
 
 J'ai tué! Mon enfant a tué. Le crime est entré,
 par moi, dans le cœur de mon enfant!
+LES OFFICIERS
 Comment l'a-t-on laissé approcher?
 — Le maréchal avait donné l'ordre de le laisser
 venir à toute heure.
 Debora se lève brusquement, et veut s'approcher de Clifford
+blessé.
 MRS. SIMPSON, la repoussant
 Allez-vous-en! Etes-vous sans pudeur?
 DEBORA, joignant les mains
 Oh! je vous en prie, je voulais, … je voudrais le
+soigner.
+MILES
 Il est bien temps!
 Laissez-la.
 
 De la toile.
+DEBORA
+Je vais en chercher.
 Elle court dans la maison.
 Apportez-moi l'enfant.
 On apporte le petit David, qui a peur, se débat, et pleure.
+
+DAVID
 
 Ne pleure pas: ce n'est pas ta faute. — Docteur,
 je vous le recommande. Vous veillerez sur lui. Je
@@ -2686,17 +3613,21 @@ Pauvre martyr de nos ambitions et de nos haines,
 tu es venu ici souffrir et mourir.
 
 LES OFFICIERS, entre eux
+Il délire...
 Je t'ai fait souffrir dans tous les petits enfants de
 ce peuple, que j'ai persécuté. Je voulais l'empêcher.
-Je n'en ai pas la force. Pardon, innocentes
+Je n'en ai pas eu la force. Pardon, innocentes
 victimes! Nous sommes tous victimes. Il fallait être
 plus grand que nous pour résister. Je n'étais pasun
 héros. Debora est revenue, et panse la blessure de Clifford.
 Merci. Vous ne me haïssez donc plus? Debora fait signe …
 farouchement que si. Ne haïssez plus. Ceux qui font
 le mal sont assez malheureux.
+DEBORA
 Que nous resterait-il, si nous n'avions plus la
 force de haïr nos oppresseurs?
+
+MILES, à Debora
 
 Imbécile! — Vous avez frappé celui qui vous protégeait.
 Elle a bien fait. Le plus coupable de tous, est celui
@@ -2704,33 +3635,49 @@ qui fait le mal par faiblesse, sachant qu'il le fait, et
 en ayant le regret.
 Owen s'est agenouillé devant Clifford, et lui baise la main.
 Clifford lui donne une petite tape amicale sur la tête.
-: Il meurt. — On se presse autour de lui. — Debora se lève,
+UN OFFICIER, accourant
+Ils se rendent! — Vainqueurs!
+Il n'y a pas de vainqueurs, il n'y a que des
+vaincus. :
+Il meurt. — On se presse autour de lui. — Debora se lève,
 regarde autour d'elle, avec une expression de folie désespérée, puis court vers la citerne, repoussant ceux qui sont
 sur son passage.
+LES OFFICIERS
+Qu'a-t-elle ?
 DEBORA, avec désespoir
 Je ne peux plus... je ne peux plus haïr!
 Elle se jette dans la citerne.
-: « Criez et hurlez, vaisseaux de la mer! Elle sera
+LE PRÉSIDENT ET LES PRISONNIERS, impassibles au milieu
+du tumulte : «
+Criez et hurlez, vaisseaux de la mer! Elle sera
 détruite, Tyr, reine des villes, dont les marchands
 
 4 étaient des princes, dont les vendeurs étaient les
 maîtres éclatants de la terre! Criez et hurlez, …
 vaisseaux de la mer, car toute votre force sera
+détruite ! »
 GRAHAM arrive avec un groupe d'officiers, couverts de poussière
-et de sang. Il droit à Clifford mort, se découvre, le regarde,
+et de sang. Il va droit à Clifford mort, se découvre, le regarde,
 un instant très bref, se retourne vers les autres officiers, et
 montre les prisonniers.
 Sur un rang. On aligne les prisonniers, — à l'exception du à
 président. — Graham les compte, en désigne un par cinq. — Aux
 
+officiers. Fusillez.
+
 UN DES PRISONNIERS DÉSIGNÉS, se jette äterre,etlabaiss
 Ma terre! on ne me séparera pas de toi! “4
+GRAHAM
 Arrêtez ces femmes, ces enfants. Tous sont complices. Brûlez les fermes. Cette canaille partira
 demain sous escorte pour la côte. Ce peuple veut
 être exterminé. le sera. À
 On emmène la foule des prisonniers.
-« Tout finira bien. » (1)
+LE PRÉSIDENT, tranquille «
+Tout finira bien. » (1)
+GRAHAM, regardant Owen à
 Et celui-là, qui est-il?
+
+CLODDS
 
 Il refuse de se battre.
 GRAHAM, indiquant le groupe des condamnés
@@ -2739,7 +3686,8 @@ Il monte l'escalier de la maison, suivi de ses officiers. — On
 emporte le corps de Clifford. — Les prisonniers s'éloignent,
 chantant un psaume. — Owen se dirige à leur suite,
 poussé par deux soldats. — Il est calme et serein.
-« Le temps viendra, quand tous les hommes
+OWEN «
+Le temps viendra, quand tous les hommes
 sauront la vérité, quand ils fondront les piques
 pour des faux, les sabres pour des herses, et quand
 le lion s'étendra près de l'agneau, — Le temps
@@ -2759,15 +3707,24 @@ autant-que les prix des cahiers qui leur manquent leur
 sont restés abordables. Je me permets d'insister en particulier pour qu'ils nous demandent les œuvres de Rolland qu'ils n'ont pas. La plupart de ces œuvres s'épuisent rapidement. À la date d'aujourd'hui mardi
 10 mars, il ne nous reste plus que
 
+exemplaires d'Aërt;
+
+du Triomphe de la Raison;
+
 73 — de Danton, sixième cahier de la
+deuxième série;
 
 279 du 14 Juillet, onzième cahier de la:
+
+troisième série ;
 
 355 — de Beethoven, dixième cahier de la
 
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce quatorzième cahier
 le mardi 10 mars 1903.
+
+Le Gérant : CHARLES PÉGUY
 
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 

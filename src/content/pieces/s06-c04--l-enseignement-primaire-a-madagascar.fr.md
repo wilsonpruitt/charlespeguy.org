@@ -5,7 +5,7 @@ lang: fr
 title: L'enseignement primaire des indigènes à Madagascar
 author: raoul-allier
 isAvertissement: false
-wordCount: 38587
+wordCount: 38697
 ocrSource: "Archive.org s6cahiersdelaquinz04pg leaves 61-228 (printed p.3-168), vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 translationNotes: "Cahier de Raoul Allier signé en partie ANDRÉ CHAZEL; comprend les annexes (lettre Groult, observations Chazel) et l'arrêté gouvernemental du 25 janvier 1904 en back-matter, suivi de la table des matières du cahier."
 ---
@@ -190,7 +190,14 @@ Cette organisation était si neuve chez nous qu’elle dut subir plusieurs retou
 
 « *Article 79.* — En ce qui concerne les avantages à accorder aux écoles privées, et afin de diriger l’enseignement dans la voie indiquée par l’article 6 ci-dessus, ces écoles sont divisées en plusieurs catégories :
 
-« La première catégorie comprend les écoles dirigées par des maîtres européens, installées avec ateliers et jardins d’essais et dans lesquelles le programme des écoles régionales nales d’apprentissage industriel et agricole doit être enseigné.
+« La première catégorie comprend les écoles dirigées par
+
+principe qui domine, disait le général Gallieni, est la
+nécessité de continuer à étendre et à mettre en honneur
+il la plus essentielle à remplir est que l'instruction de la
+ment jeunesse malgache réponde aux besoins actuels, — qui
+
+des maîtres européens, installées avec ateliers et jardins d’essais et dans lesquelles le programme des écoles régionales nales d’apprentissage industriel et agricole doit être enseigné.
 
 « La deuxième catégorie comprend les écoles dirigées par des maîtres européens et où doit être enseigné le programme de la section agricole des écoles régionales.
 
@@ -324,7 +331,16 @@ Mais, s’il n’y avait dans l’arrêté du 25 janvier que cette suppression u
 
 Le 25 janvier 1904, un arrêté du général Gallieni a réorganisé l’enseignement à Madagascar. Un article qui affecte des allures très officieuses vient de paraître dans *la Nouvelle Revue* du premier juin et prétend expliquer la révolution scolaire qui s’est accomplie dans l’île. Il va sans dire que ce mot de « révolution » ne se trouve pas dans l’article. Le rédacteur enthousiaste de cette étude s’applique à donner l’impression que, depuis les débuts de la colonisation jusqu’à maintenant, tout s’est développé avec une admirable logique, toujours dans le même sens, sous la main ferme et souple de gens qui, dès le premier jour, ont eu la vue claire de ce qu’ils voulaient et de ce qu’ils poursuivaient. (1)
 
-(1) Dans les premiers jours de mars 1904, une dépêche officieuse de Tananarive était communiquée à la presse : « Les mesures prises récemment en France au sujet des congrégations et de leurs écoles ont amené le gouverneur général à modifier la réglementation de l’enseignement à Madagascar conformément à l’orientation donnée par le gouvernement de la métropole. Un arrêté récent pris à ce sujet supprime désormais aux associations religieuses toute subvention. »
+(1) Dans les premiers jours de mars 1904, une dépêche officieuse de Tananarive était communiquée à la presse : « Les mesures prises récemment en France au sujet des congrégations et de leurs écoles ont amené le gouverneur général à modifier la réglementation de l’enseignement à Madagascar conformément à l’orientation donnée par le gouvernement de la métropole. Un arrêté récent pris à ce
+
+moins avec un contentement naturel et auquel il me
+serait doux de m'associer de grand cœur. Il n'était pas
+commode de se reconnaître dans le dédale de ses
+arrêtés. Il lui arrivait à elle-même de s'y embrouiller
+mesures qui ont eu quelquefois l'air de se contredire
+se complétaient avec élégance. Ce sont choses qu'il est
+toujours agréable d'apprendre.
+sujet supprime désormais aux associations religieuses toute subvention. »
 
 L’historiographe de *la Nouvelle Revue* a tenu à présenter les choses sous un jour un peu différent : « Les dispositions de ces derniers arrêtés, le général Gallieni a dû évidemment tenir compte de l’état de l’opinion en France et des mesures législatives qui en ont été la conséquence. Mais c’est là une coïncidence plutôt qu’une relation de cause à effet et il faut envisager d’une manière beaucoup plus large, plus haute et plus posée les déterminations mûrement réfléchies qu’il a été amené à prendre au sujet de l’enseignement depuis son arrivée à Madagascar. En cela, comme au point de vue de l’occupation du pays, de son organisation politique et administrative, et de l’institution de l’assistance médicale indigène, il a préparé et poursuivi une évolution progressive en rapport avec la situation générale, appropriée aux besoins sans cesse croissants du pays, et enfin, à cette nécessité capitale d’affermir de plus en plus dans la Grande Ile l’influence et les idées françaises. Il a créé, en un mot, sans renverser brusquement, et il s’est attaché à ne rien supprimer de ce qui existait sans le remplacer de la façon la plus avantageuse pour l’intérêt de la colonie et pour le but national à poursuivre. »
 
@@ -694,6 +710,8 @@ Non seulement il n’a point de collaborateurs, mais le bâtiment dont il dispos
 
 Il y a enfin une autre difficulté matérielle. Supposons l’obligation décrétée dans un canton où les écoles libres n’auraient pas de maîtres diplômés ; elles ne pourraient plus recevoir d’enfants au-dessus de huit ans. L’école officielle fonctionnerait seule. Pour s’y rendre, les enfants seraient obligés, dans bien des cas, de faire une marche d’au moins deux heures le matin et deux heures le soir. Dans bien d’autres cas, ils auraient à traverser des torrents qui, au moins dans la saison des pluies, sont presque infranchissables même pour des adultes. C’est pour obvier à ces obstacles que l’on a multiplié dans la campagne des écoles qui ne répondent qu’aux premières nécessités, mais qui y répondent. Le décret établissant l’obligation aurait pour effet voulu de les fermer, sauf aux tout petits enfants.
 
+vaut,
+
 Il est clair que, dans des conditions pareilles, l’obligation serait tout simplement inscrite sur le papier. Elle ne serait pas observée dans la pratique. Les enfants n’iraient pas dans les écoles voisines, qui n’auraient plus le droit de recevoir des élèves au-dessus de huit ans. Ils n’iraient pas, non plus, à l’école officielle, parce que celle-ci serait trop éloignée ou inabordable. Et ce serait, dans ce « faritany », l’ignorance par ordre. Voilà ce que peut devenir, dans une colonie française, l’obligation entendue de façon trop subtile.
 
 Sarcey aimait à répéter, après Molière, qu’il y a fagots et fagots. Il y a de même des laïcisations de plusieurs sortes, et il importe de ne pas s’y méprendre. Celle que nous poursuivons chez nous consiste à faire peu à peu de l’instruction un service public dont l’État laïque se charge et qu’il veut assurer à tous les enfants. Comme il tend à instruire tous les fils et toutes les filles d’un même peuple, il est naturel et il est nécessaire qu’il se place en dehors de toute considération confessionnelle et qu’il ait dans la pratique un égal respect pour toutes les convictions religieuses ou irréligieuses.
@@ -713,7 +731,8 @@ Il y a un malentendu qui, entre tous, me serait infiniment désagréable. C’es
 
 Non seulement je n’essaie pas de m’opposer aux progrès de l’enseignement laïque à Madagascar ; mais je désire que ces progrès soient réels, qu’ils consistent, non pas à détruire ce qui est, mais à construire quelque chose de positif et de bon. Mon dessein aujourd’hui est précisément de dire comment ils pourraient être très rapides.
 
-J’ai la conviction que, dans un temps très court, l’enseignement officiel aurait, si on le voulait bien, une prédominance incontestable. Si certaines conditions étaient réalisées, il ne rencontrerait bientôt, devant lui, aucune concurrence. Ce n’est point par des tracasseries et des vexations qu’on y arrivera le plus vite. Il y a des Français qui ne sont disposés ni à subir leur bon marché de leurs droits ni à cesser de défendre les droits des indigènes. Mais ces mêmes Français ne demandent nullement à rester, en face du gouvernement général, je ne dis pas dans une attitude d’hostilité qui n’a jamais été la leur, mais dans une simple position défensive. Leur désir non dissimulé, c’est de diriger sur les écoles officielles tous les enfants malgaches sur lesquels ils ont quelque autorité morale. Je le dis parce que je le sais, et je le sais parce que je suis de ces Français-là. Je fais partie d’un comité qui n’a qu’un désir : c’est de passer la plus grande partie de son œuvre scolaire à l’administration de la colonie. Mais il ne le fera que le jour où il aura trouvé des garanties suffisantes.
+J’ai la conviction que, dans un temps très court, l’enseignement officiel aurait, si on le voulait bien, une prédominance incontestable. Si certaines conditions étaient réalisées, il ne rencontrerait bientôt, devant lui, aucune concurrence. Ce n’est point par des tracasseries et des vexations qu’on y arrivera le plus vite. Il y a des Français qui ne sont disposés ni à subir leur bon marché de leurs droits ni à cesser de défendre les
+1e droits des indigènes. Mais ces mêmes Français ne demandent nullement à rester, en face du gouvernement général, je ne dis pas dans une attitude d’hostilité qui n’a jamais été la leur, mais dans une simple position défensive. Leur désir non dissimulé, c’est de diriger sur les écoles officielles tous les enfants malgaches sur lesquels ils ont quelque autorité morale. Je le dis parce que je le sais, et je le sais parce que je suis de ces Français-là. Je fais partie d’un comité qui n’a qu’un désir : c’est de passer la plus grande partie de son œuvre scolaire à l’administration de la colonie. Mais il ne le fera que le jour où il aura trouvé des garanties suffisantes.
 
 Il lui en faut de deux sortes. La première, c’est que la conscience des familles malgaches soit absolument respectée ; c’est que des maîtres d’instruction en somme médiocre, dont la science apprise par cœur est de trentième main, ne prétendent pas trancher toutes les questions philosophiques et autres, et, parce qu’ils s’imagineraient plaire ainsi à quelque chef de bureau, partir en guerre contre les croyances des familles. Si ce contrat n’est pas observé, à qui s’en prendre du mécontentement des pères et des mères ? A qui s’en prendre dans le cas où ceux-ci veulent des écoles libres ? Dans ce cas, les adversaires de l’enseignement laïque sont ceux qui le comprennent d’une certaine manière. Ce sont eux qui développent l’enseignement libre en le rendant nécessaire.
 
@@ -833,7 +852,10 @@ Ce sont là les tendances naturelles de l’écolier malgache. L’instituteur i
 
 Le but à atteindre n’en est pas moins certain. Il faut, malgré toutes les difficultés, et la plus grande est peut-être le manque de livres convenant à l’étude du français, tendre sans cesse à donner à notre enseignement le caractère objectif, direct, animé, évocateur de la réflexion, qui le met à l’antipode de celui des Jésuites et des Frères.
 
-Ce qui me paraît faire l’intérêt de la tentative que représente l’École Paul Minault, c’est que là, plus qu’ailleurs, par l’âge des élèves, par leur petit nombre et la liberté des programmes, il est possible et même facile d’orienter franchement l’enseignement dans cette voie si féconde. J’essayerai un jour de donner à ceux qui s’intéressent à notre œuvre une idée des expériences que j’ai déjà pu faire dans ce sens et des résultats obtenus. J’ai voulu seulement aujourd’hui faire toucher du doigt les difficultés spéciales auxquelles on se heurte dans l’enseignement des Malgaches.
+Ce qui me paraît faire l’intérêt de la tentative que représente l’École Paul Minault, c’est que là, plus qu’ailleurs, par l’âge des élèves, par leur petit nombre et la liberté des programmes, il est possible et même facile d’orienter franchement l’enseignement dans cette voie si féconde. J’essayerai un jour de donner à ceux qui s’intéressent à notre œuvre une idée des expériences que j’ai déjà pu faire dans ce sens et des résultats obtenus. J’ai voulu seulement aujourd’hui faire toucher du doigt les difficultés
+
+(a annexes SRE
+spéciales auxquelles on se heurte dans l’enseignement des Malgaches.
 
 L’extrême facilité de leur mémoire n’est pas la moindre. Autant il leur est difficile de s’assimiler réellement des connaissances et de s’en pénétrer, autant il leur est facile de les retenir. Le manque de curiosité en est une autre ; enfin l’esprit d’émulation, ressource dont il ne faut pas abuser, mais cependant précieuse, est sensiblement plus faible que dans nos écoles. En somme nos élèves reçoivent docilement, et avec plaisir, avec une très réelle application, l’enseignement qu’on leur donne ; ils comprennent des choses vraiment difficiles dans les délicatesses de notre langue comme dans les abstractions ou les enchaînements logiques des sciences ; ils font avec soin et d’une manière satisfaisante tous les devoirs qui ont le caractère d’exercices. Mais les questions qui dénotent un certain travail de l’esprit sont trop rares ; dans les devoirs où l’élève est en peu laissé à lui-même, l’imagination paraît assez pauvre, le sens du pittoresque presque absent. Les idées générales sont difficilement saisies, et la sensibilité esthétique elle-même est peu éveillée.
 
@@ -859,7 +881,9 @@ Considérant qu’en raison des progrès réalisés dans ces deux dernières ann
 
 Considérant, d’autre part, la nécessité de continuer à imposer aux écoles de l’enseignement privé l’obligation de ne pas appliquer d’autres programmes que ceux des écoles officielles ;
 
-Vu les instructions ministérielles en date du 8 décembre 1903 ;
+Vu les instructions ministérielles en date du 8 décembre 1903
+
+à annexes STORE ;
 
 Sur la proposition du chef du service de l’enseignement ;
 Le conseil d’administration entendu,
@@ -952,7 +976,10 @@ ARTICLE 17. — Les cours théoriques et d’enseignement général seront profe
 
 ARTICLE 18. — Le directeur de l’école est chargé de toute la correspondance administrative de l’établissement. Il correspond, suivant le cas, soit avec le chef du service de l’enseignement, soit avec l’inspecteur de la circonscription scolaire dont l’école fait partie, et, dans tous les cas, sous le couvert du chef de la province.
 
-Il soumet à l’avis de ce dernier toutes les questions concernant la construction des locaux, leur emplacement, leur aménagement intérieur et extérieur, l’hygiène de l’établissement ; il soumet de même à l’avis du chef de la province les programmes détaillés d’enseignement professionnel, visés par l’article 27 ci-après, qui doivent toujours être établis en tenant compte de la situation économique particulière de la région.
+Il soumet à l’avis de ce dernier toutes les questions concernant la construction des locaux, leur emplacement, leur aménagement intérieur et extérieur, l’hygiène de l’établissement ; il soumet de même à l’avis du chef de la province les programmes détaillés d’enseignement professionnel, visés par l’article 27 ci-après, qui doivent toujours être
+
+annexes RAS »
+établis en tenant compte de la situation économique particulière de la région.
 
 ARTICLE 19. — La durée des études dans chacune des sections des écoles régionales est de trois ans.
 
@@ -1008,7 +1035,9 @@ Marolambo . . . . . . . . . . . . . . . . 15 francs
 Beforona . . . . . . . . . . . . . . . . . . 15 —
 Fetraomby . . . . . . . . . . . . . . . . . 15 —
 
-ARTICLE 32. — Les professeurs assistants des écoles régionales sont répartis en cinq classes, dont le traitement mensuel est fixé ainsi qu’il suit :
+ARTICLE 32. — Les professeurs assistants des écoles régionales sont répartis en cinq classes, dont le traitement
+Let A.
+mensuel est fixé ainsi qu’il suit :
 
 5ᵉ classe . . . . . . . . . . . . . . . . . . . 7o francs
 4ᵉ — . . . . . . . . . . . . . . . . . . . 85 —

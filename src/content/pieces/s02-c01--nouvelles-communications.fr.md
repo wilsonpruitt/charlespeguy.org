@@ -5,17 +5,18 @@ lang: fr
 title: Nouvelles communications
 author: charles-peguy
 isAvertissement: false
-wordCount: 6426
+wordCount: 6177
 ---
 Nous publions ces communications comme elles nous
 
 sont parvenues avant et pendant les vacances.
 
 Largentière, le 19 août 1900
+Au camarade Péguy,
 J'ai reçu la collection des Cahiers de la Quinzaine,
 que vous m'avez envoyée escortée d'une traite de huit
 francs. Celle-ci a été payée. Aujourd'hui je vous envoie
-à francs 5, parce que ne me gêne pas et je vous ferai
+à francs 5, parce que ça ne me gêne pas et je vous ferai
 d'autres envois jusqu'à ce que j'aie parfait la somme
 de vingt francs. J'approuve votre œuvre, sinon toutes
 vos idées, car j'estime qu'il est bon que chacun puisse
@@ -58,7 +59,7 @@ l'usage des commencants.
 d'applaudir bruyamment à ce qui me paraît bien. Sinon
 j'applaudirais à l'heureuse idée qu'a eue l'Aurore de
 nous donner Zadig, puis le Père Goriot. Je n'avais
-pas Zadig. Je n'avais pas le Père Goriot. Tout le
+pas lu Zadig. Je n'avais pas lu le Père Goriot. Tout le
 monde en parle. Mais qui les a lus? De même la Petite
 République a fort bien fait de nous donner l'Égalité, de
 Bellamy et même À Perpétuité, roman australien. Cela
@@ -69,6 +70,7 @@ contre la licence des rues, M. Octave Mirbeau pourra
 se vanter d'y avoir contribué pour une somme considérable. JEAN TERRIER.
 Je ne puis me tenir de t'envoyer cet article que je lis
 dans l'Aurore de ce matin, et qui est exactement de
+méthode dreyfusiste
 Nous croyons volontiers les nationalistes capables de
 tout. Nous nous refusons, jusqu'à preuve de leur responsabilité, à les proclamer coupables de tout, et nous
 regrettons la hâte de certains de nos confrères à chercher parmi les membres de la Ligue de Coppée et
@@ -97,6 +99,7 @@ Il y a des bandits, des faussaires et des assassins
 dans le clan nationaliste. Mais cela n'empêche pas que
 les responsables de la panique d'avant-hier sont,
 peut-être, tout simplement des pickpockets rêvant d'un
+grand coup.
 
 L'enquête a-t-elle porté de ce côté? Pour nous, chaque
 fois que nous verrons un de ces donneurs d'alarme circuler dans la foule, nous croirons qu'il en veut plutôt
@@ -108,8 +111,10 @@ Si c'est un électeur de notre Conseil municipal, nous
 n'en serons ni surpris ni attristé. Mais, avant de qualifier le misérable de « nationaliste nous attendrons
 qu'un commencement d'enquête ait prouvé qu'il méritait une telle épithète. TAARCELION
 
-J'ai vraiment un très grand bonheur quand j'ai
+J'ai eu vraiment un très grand bonheur quand j'ai vu
 que nos amis revenaient aux méthodes saines. Je suis
+
+Monsieur,
 
 Vous, et les amis dont vous vous plaisez à rapporter
 les propos, avez tous un souci évident de la propriété du
@@ -122,7 +127,7 @@ pardon, six pages — enfin le commentaire d'une page
 de texte donne lieu à une véritable autobiographie.
 
 Autre remarque. Votre ami s'indigne de l'expression
-verts rameaux. Il est vrai que c'est un vieux cliché
+verts rameaux. Il est vrai que c'est là un vieux cliché
 de romance poétique; mais il ajoute que ce sont tout au
 plus des rameaux verts, ce qui est un peu chou vert et
 vert chou. Eh bien non ce ne sont pas tout au plus, ce
@@ -136,10 +141,11 @@ la critique essentielle à formuler, si on tenait à critiquer
 un détail dans le bel ensemble que forme cette image.
 
 Excusez ces deux réflexions, faites en courant, par
-une personne qui, ayant peu de loisirs, a lire en
+une personne qui, ayant peu de loisirs, a dû lire en
 deux fois la réponse brève en question.
 
 Perbose, par Verdun (Meuse), le 25 juillet 1900
+Citoyen,
 
 Je crois que vous faites bien de vous adresser en
 particulier aux instituteurs, — à condition de choisir,
@@ -155,17 +161,20 @@ cahiers fussent repris sous une forme populaire pouvant
 
 les mettre à la portée de tous. Ah! cela est bien difficile.
 — Pourtant c'est cela qu'il faut faire et personne n'a
-le faire. J'ai songé à cela bien souvent, et vos cahiers
+su le faire. J'ai songé à cela bien souvent, et vos cahiers
 
 m'ont fait penser: Voilà qui est fait pour quelques-uns,
+il n'y a qu'à transposer pour le peuple. Il se trouvera,
 j'espère, quelqu'un pour transposer. Ah! qu'il est urgent
 de remplacer par cette propagande sérieuse la mauvaise propagande des journaux, j'entends des journaux
 même les meilleurs.
 
+Voici deux adresses
+
 Le premier de ces amis n'a parlé d'un sien voisin qui
-a l'idée suivante: il achète un bon livre et le prête
+a eu l'idée suivante: il achète un bon livre et le prête
 à condition que l'emprunteur s'engage à prêter le livre
-son tour, et ainsi de suite. C'est une excellente application de la simple idée bien connue de Franklin. Je
+son tour, et ainsi de suite. C'est là une excellente application de la simple idée bien connue de Franklin. Je
 regrette de ne pas savoir le nom de ce bon citoyen;
 mais il vous connaîtra par l'ami dont je vous donne
 l'adresse, si vous pouvez envoyer les cahiers à ce dernier. COMBEROUGIER, instituteur
@@ -190,9 +199,13 @@ Toute votre sentimentalité déplacée — puisqu'elle doit
 forcément rester sans effet et que vous vous occupez d'affaires
 qui n'ont pas d'intérêt immédiat pour votre pays — n'y
 
+Lu fera rien.
+
 Si vous désirez tant la liberté des races opprimées, commencez done par donner l'exemple vous-même et évacuez
+Madagascar,
 trois possessions où vous n'avez réussi qu'à implanter des
 douaniers, des fonctionnaires et des dévoyés, lie de votre
+population.
 Je vous salue bien.
 
 Le Matin a commencé à donner souvent, en particulier sous cette rubrique, des consultations interindividuelles où le pour et le contre étaient honnêtement
@@ -201,6 +214,7 @@ proposés. La méthode gagnerait-elle de proche en proche? Ton
 
 ! premier cahier de la deuxième série
 rue du Lac, Ixelles Bruxelles, 16 juillet 1900
+Cher monsieur Péguy,
 Nous trouvons dans vos cahiers des parties intéressantes, les lettres des abonnés de province — instituteurs et autres jeunes gens — désireux de nous débarrasser de l'ignorance et du cléricalisme. Maïs nous sommes déçus de trouver dans ces cahiers une deuxième
 et même une troisième édition du Mouvement Socialiste.
 Le parti et l'organisation du parti et l'opinion des
@@ -209,7 +223,7 @@ nous voulons détruire. Le militarisme civil nous fait
 peur autant que l'autre.
 Bien cordialement Dumesniz RECLUS
 Monsieur et cher camarade
-Nous avons ici la conférence nationaliste dont je
+Nous avons eu ici la conférence nationaliste dont je
 vous ai parlé, conférence privée naturellement: huis
 clos parfait. Nous l'avons regretté vivement, car Gaston Méry et Georges Berry en ont lâché de bien drôles:
 Non, il n'y aura jamais de paix durable entre la
@@ -220,6 +234,7 @@ Paris demander ïinstamment à Jaurès une conférence (1); les militants d'ici 
 M. Gustave Leblond paraît ignorer que Jaurès néglige habituellement de donner des conférences parmi les militants qui ne
 le calomnient pas. Il réserve son temps et son éloquence pour les
 groupements et agglomérations guesdistes. — Note antérieure aux
+derniers congrès.
 
 son grand cœur et sa largeur d'idées, autant qu'ils
 détestent la raideur et l'intolérance de Guesde: malgré
@@ -278,10 +293,12 @@ quatorzième fois. J'ajoute, pour l'intelligence de ce qui
 suit, que l'éclatante ignominie du commandant comte
 
 avait le plus fortement contribué à cet ébranlement de
+conscience.
 
-j'attendais serein le mercredi demain matin habituel quand hier lundi M. Bourdieu vint me trouver
+Or j'attendais serein le mercredi demain matin habituel quand hier lundi M. Bourdieu vint me trouver
 après sa classe à la maison, triomphant. Je pressentis
 un malheur. Lisez, me disait-il, me tendant un carré de
+journal soigneusement découpé en deux morceaux
 puis recollé. Je lus, stupide, cette annonce
 — Collection Orchidée nous donne cette semaine un
 roman ultra-parisien d'Ernest La Jeunesse: Demi-Volupté.
@@ -305,6 +322,7 @@ Demi-Volupté, d'Ernest La Jeunesse, devient donc toute
 volupté, volupté infinie, grâce à l'objectif un tantinet
 polisson. L'auteur ne peut hélas! compter que pour moitié
 dans le succès du roman, bien qu'il n'ait pas ménagé les
+grâces de son esprit... et il en a, ce coquin de La Jeunesse!
 Mais une bonne pose plastique vaut plus qu'un beau chapitre, de même qu'un sonnet vaut un long poème.
 
 En résumé, la tentative des frères Ollenstadt est
@@ -335,11 +353,13 @@ qu'exercent non moins fructueusement cette collection
 Orchidée, ce M. Ernest La Jeunesse, les frères OHenstadt et même ce memento bibliographique.
 
 me quitta sur ces paroles menaçantes. Je cherche
-depuis lors, mais je n'ai trouver une seule différence.
+depuis lors, mais je n'ai pu trouver une seule différence.
 Faudra-t-il que je fasse mon discours moi-même”? Aidemoi de ta subtilité. Fais appel au besoïin à notre fameux ami don Ruy le Subtil. Moi je suis vidé. (1)
 
-(1) Notre ami Anselme Legourd a faire et prononcer lui-même
+(1) Notre ami Anselme Legourd a dû faire et prononcer lui-même
 son discours, qui fut excellent, sur le souci de la vérité dans l'histoire de la littérature française.
+
+Cher camarade,
 
 En jetant les yeux sur le Socialiste que reçoit un de
 mes amis, je viens de m'apercevoir qu'il contient une
@@ -396,6 +416,7 @@ dans l'un plutôt que dans l'autre, de telle sorte que
 notre foi socialiste elle-même risque presque de sombrer; je vous assure qu'une telle situation est fort
 pénible. Si les cahiers pouvaient nous en tirer, ils nous
 rendraient un grand service. (1)
+boulevard Émile Augier, Paris
 
 (1) Ces cahiers ne peuvent et ne veulent tirer personne, si intéressant soit-il, d'aucune situation, si pénible soit-elle. Nous collaborons
 seulement avec nos abonnés. Des hommes libres se tirent d'affaire eux-mêmes librement. Comme collaborateurs nous prions nos
@@ -403,6 +424,7 @@ seulement avec nos abonnés. Des hommes libres se tirent d'affaire eux-mêmes li
 Je profite de la même occasion pour vous signaler les
 poursuites dirigées par le gouvernement contre DuboisDesaulle, et contre lesquelles La Petite République n'a
 pas protesté; — je ne crois même pas qu'elle les ait
+signalées.
 
 Dans le numéro du Socialiste que je vous envoie, j'ai
 aûssi souligné un article intitulé Pleurs et Regrets, et
@@ -448,6 +470,7 @@ collaboré à l'Aurore en lui fournissant un nombre assez
 considérable de points de suspension. Je ne sais si
 M. Octave Mirbeau est ami de l'Aurore.Je me demande
 en quoi ceroman, qui n'est pas un livre, est courageux:
+Mirbeau ne risque là ni sa fortune bourgeoise, ni si
 aucune situation, ni aucune estime, — car il y a longtemps que le Jardin des Supplices lui avait enlevé
 l'estime des honnêtes gens. 11 y gagne sans doute assez
 d'argent et beaucoup d'une certaine gloire bourgeoise
@@ -457,7 +480,8 @@ Mais j'aime encore moins un livre sale qui fait semblant d'avoir une portée soc
 la tartufferie sur tout. Enfin les lecteurs de l'Aurore ne peuvent juger le roman sur le morceau
 qu'on veut bien leur en donner, parce que ce morceau
 a été habilement choisi parmi les rares morceaux
-Mirbeau a faire son roman pour éprouver jusqu'où
+propres.
+Mirbeau a dû faire son roman pour éprouver jusqu'où
 irait la platitude et la moutonnerie de ses bons camarades les journalistes. Il est déplorable que tu en sois
 devenu un. Au moins par le silence.
 
@@ -498,6 +522,7 @@ Enfin et surtout, il est extraordinaire qu'on ne puisse
 
 publier un volume ignoble sans qu'aussitôt un imbécile
 fasse appel au grand Flaubert, à Maupassant, et au
+grand Rabelais.
 
 Le procureur impérial qui poursuivit madame Bovary
 rendit un fameux service aux journalistes futurs. Je
@@ -511,22 +536,25 @@ d'être orde pour devenir un des bons auteurs.
 
 Notre ami Bertrand Lesourd m'a envoyé de Semoy,
 le même jour, ces quelques mots au dos de sa carte de
+visite
 Si j'étais antisémite, je ferais des romans comme le
 Journal d'une Femme de chambre et je les mettrais
 dans toutes les bibliothèques populaires.
 
 Le lendemain je recevais une carte postale et une
+lettre.
 
 La carte postale portail ces simples mots
 Si j'étais candidat à la dictature, au lieu d'être un
 candidat malheureux à l'agrégation, je ferais des romans comme {le Journal d'une femme de chambre et je
 les ferais vendre sur les boulevards pour deux sous.
 
-Bien entendu on reparle de Flaubert, on reparler
+Bien entendu on reparle de Flaubert, on va reparler
 de Maupassant, on reparle de Rabelais. Je sais que les
 amis littéraires sont faits à seule fin de jeter des pavés.
 Mais M. Mirbeau ferait bien d'avoir des amis qui lui
 lanceraient d'une main non moins sûre des pavés un
+peu moins lourds.
 
 La lettre était plus longue
 Je lis dans l'Aurore d'hier matin
@@ -541,6 +569,7 @@ la perspicacité nécessaire et choqua énormément tous les
 « enfer » richement peuplé. On entendit évoquer l'ombrerasoir du terrible marquis de Sade, que l'on ne connaît généralement que de nom, et rappeler, à propos de Célestine,
 Juliette ou les bonheurs du vice, Justine ou les malheurs de
 la vertu, les tristes héroïnes de deux mauvais livres que
+personne n'a pu lire jusqu'au bout.
 
 Il est assez amusant que le monsieur journaliste se
 soit obstiné à nommer ce roman les Mémoires d'une
@@ -551,6 +580,8 @@ grand, plus historique. M. Gaston Méry n'a:t-il pas, autant
 
 que je me rappelle, publié les Mémoires de Vacher?
 Bonne réclame en passant pour le roman de Pou-
+
+villon.
 
 Mais on ne fut pas unanime à proclamer le superbe!
 talent de l'auteur. Qu'est-ce qu'un superbe talent?
@@ -622,6 +653,7 @@ les éditions, mais les comptes rendus des journalistes
 sont jésuitiquement faits pour que les salauds s'en arrachent les éditions. C'est facile à voir. Les journalistes
 présentent la défense des saletés avec insistance pour
 que l'aitention des clients qui savent lire soit fructueusement appesantie. Voir le milieu du paragraphe où nous
+en sommes.
 
 Qu'on nous laisse donc tranquille avec la pathologie
 sociale et la sociologie. M. Mirbeau seul et ses lecteurs
@@ -637,7 +669,7 @@ Je passe œuvres — fortes — enseignements — jaillissent — ligne — en t
 seigneur de lettres.
 Car, en ces Mémoires d'une femme de chambre, Mirbeau,
 Surmontant tous les dégoüts — tel le chirurgien de quelque
-sombre Saint-Lazare — a mis patiemment à la plus
+sombre Saint-Lazare — a mis patiemment à nu la plus
 
 hideuse de nos plaies sociales: la domesticité avec toutes
 
@@ -660,15 +692,18 @@ Je passe la suite, littérature provocante et mauvais
 - français. Je passe les citations fades ou nauséeuses.
 
 - Nous arrivons à la partie sérieuse de l'article, aux
+grandes considérations
 La corruption n'est jamais totale; il y a partout des gens
 Tocqueville ou Pailleron, je ne sais plus lequel. Elle est totale dans les Mémoires d'une femme de chambre, et Mirbeau, admirablement documenté, nous a dépeint, d'après
 
 nature,un sale monde, un monde sans mélange de gens de
-bien, et il a juste. Les Mémoires d'une femme de chambre,
+bien, et il a vu juste. Les Mémoires d'une femme de chambre,
 je le répète, ne sont pas une œuvre d'imagination, mais
 l'histoire — mettons l'histoire naturelle pour ne froisser
 
 personne — d'une classe de la société française à la fin du
+
+- dix-neuvième siècle.
 
 De ces attestations métahistoriques nous retombons
 
@@ -685,7 +720,7 @@ premier cahier de la deuxième série
 Mais qu'on ne s'y trompe pas: Les Mémoires d'une femme
 de chambre ne seront jamais fauteurs de corruption, et
 donneront au contraire l'horreur des vices que célèbrent
-quotidiennement certains académiciens rédacteurs des maisons Tellier de Paris. Mirbeau a et observé un monde
+quotidiennement certains académiciens rédacteurs des maisons Tellier de Paris. Mirbeau a vu et observé un monde
 atroce mais réel; et il a mis tout son génie à nous faire
 partager le dégoût qu'il lui inspire. Son livre aura une
 grande portée sociale. C'est le terrible constat de la faillite,
@@ -704,5 +739,6 @@ Bauer, Clovis Hugues, Lucien Descaves, et de madame
 Séverine, pour ne citer que ceux qui nous intéressent.
 J'oubliais: si j'étais candidat à la dictature, ou
 simple soldat de l'antisémitisme, je ferais aussi distribuer sur les boulevards des bouteilles d'absinthe
+deux sous. DANIEL DE LA
 L'abondance des matières nous force à remettre à un
 prochain cahier les communications qui nous sont parvenues pendant et depuis les vacances.

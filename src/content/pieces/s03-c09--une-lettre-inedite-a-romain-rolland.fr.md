@@ -5,7 +5,7 @@ lang: fr
 title: Une lettre inédite à Romain Rolland
 author: leon-tolstoi
 isAvertissement: false
-wordCount: 6072
+wordCount: 6124
 ---
 paraissant vingt fois par an
 
@@ -36,12 +36,13 @@ quand elle veut tomber sur les œuvres véritables,
 contrefaçons; mais les politiques ont trouvé ingénieux
 d'utiliser Tolstoi aux fins de leur fausse propagande.
 
-Si Tolstoi était parmi nous, il n'eût pas de plus
+Si Tolstoi était né parmi nous, il n'eût pas eu de plus
 
 grands ennemis que le troupeau des snobs tolstoïsants.
 
-Mais si ce grand chrétien était parmi nous, il n'aurait À
+Mais si ce grand chrétien était né parmi nous, il n'aurait À
 pas de plus grands ennemis, de détracteurs plus acharnés, d'envieux plus mangeurs que la foule de nos
+démagogues anticléricaux.
 Il est permis d'être antichrétien, et je crois bien qu'en
 : un sens nous sommes inchréliens. Mais c'est par un
 singulier malentendu, criminel s'il est volontaire, et
@@ -51,7 +52,7 @@ voulu, et béte surtout, que nos antimilitaristes militaristes, nos anticlérica
 autoritaires vont chercher dans Tolstoi des excitations
 qui n'y sont pas, vont voler dans Tolstoi des encouragements qui ne sont pas faits pour eux, des exhortations
 chrétiennes, et qui ne sont pas faites pour eux.
-Si ce grand chrétien était parmi nous, si nous
+Si ce grand chrétien était né parmi nous, si nous
 avions sur nous l'inépuisable poussée de son génie, si
 dans nos affaires mêmes, au cœur de nos passions, dans
 ù nos peines et dans nos misères nous avions non pas son.
@@ -63,12 +64,13 @@ parmi les envies et la jalousie envieuse la présence
 encombrante, la présence réelle de sa paix réelle, de sa À
 paix morale, de sa paix avertie, de sa paix première,
 : antérieure, savante et naïve, désabusée mais pleine et
+grosse d'espoir, si Tolstoi vivait à Paris, allait se pro-
 mener au Luxembourg, avait affaire à la Chambre et
 au Sénat, comme il aurait affaire à Antoine et à
 Mounet-Sully, d'abord nous saurions ce qu'est un
 chrétien véritable, et nous saurions que c'est beaucoup
 “plus fort que monseigneur l'archevêque de Paris, et
-nous saurions que ne se mange pas aussi facilement
+nous saurions que ça ne se mange pas aussi facilement
 
 dans les banquets gras des vendredis redevenus saints,
 mais n'aurait pas d'ennemis plus ennemis que ceux
@@ -98,10 +100,11 @@ et des armes, contradictoires, M. Gohier, dans sa précipitation fiévreuse, a d
 situation intenable. C'est un maniaque, nous dit-il, un
 maniaque religieux. Il croit en Dieu, au Dieu chrétien.
 A part cela, ses arguments sont fort bons, et je m'en
+sers.
 Mais on ne peut pas ainsi décortiquer un homme. On
 
 n'a pas le droit de le désosser. Toute la morale et tout
-le progrès des sciences naturelles contre un tel jeu
+le progrès des sciences naturelles va contre un tel jeu
 d'hypothèse. Le christianisme est au fond de Tolstoi.
 C'en est la charpente et la moelle. Écarteler cet homme,
 ) tronquer sa pensée, distribuer ses actes, pour usurper
@@ -132,6 +135,7 @@ plutôt contre l'art, qu'il considère dans son ensemble
 comme un vaste système de corruption, un culte du
 plaisir, une superstition intéressée de l'élite européenne
 dans la jouissance égoïste.
+Mais si, en 1887, ni a Sonate à Kreutzer, ni Qu'est-
 ce que l'Art? n'avaient paru, la violente antipathie de
 È Tolstoy pour l'art moderne n'en perçait pas moins au
 É travers de tous ses écrits.
@@ -145,7 +149,7 @@ qu'avec aucune des grandes œuvres françaises. La:
 . l'anarchie morale de notre temps. À no:
 Mais, d'autre part, j'aimais l'art avec passion; depuis
 l'enfance, je me nourrissais d'art, surtout de musique;
-je n'aurais m'en passer; je puis dire que la musique
+je n'aurais pu m'en passer; je puis dire que la musique
 . me semblait un aliment aussi indispensable à ma vie.
 
 que le pain. — Aussi, combien fus-je troublé, en lisant
@@ -182,7 +186,7 @@ d'hui, — bien plus encore qu'au moment où je reçus je
 cetie lettre, — pleinement d'accord avec sa pensée. Si je
 regrette que Tolstoy se soit trompé souvent dans l'appréciation de tel ou tel grand homme, comme Beethoven
 
-Es ou Wagner, qu'il a le tort de juger sans les connaitre, ou du moins sans les connaître suffisamment, — si
+Es ou Wagner, qu'il a eu le tort de juger sans les connaitre, ou du moins sans les connaître suffisamment, — si
 
 3 je regrette aussi qu'il ait jugé de l'art français d'après a une poignée de décadents ridicules de très rares
 exceptions près), — ce qui s'explique d'ailleurs par
@@ -191,6 +195,8 @@ le fait qu'il était assassiné de leurs poèmes préten-
 
 ; tieux et de leurs revues malsaines, — en revanche, je
 trouve son jugement général sur l'art d'une vérité
+
+absolue.
 
 Oui, « Les produits de la vraie science et du vrai art sont les produits du sacrifice et non des avantages
 
@@ -209,8 +215,8 @@ L'art ne doit pas être une carrière, il doit être une
 vocation. « La vocation ne peut étre connue et prouvée
 que par le sacrifice que fait le savant et l'artiste de son
 
-repos et de son bien-être pour suivre sa vocation. » —
-dans la civilisation actuelle, il n'y a que les artistes
+repos et de son bien-être pour suivre sa vocation.
+Or » — dans la civilisation actuelle, il n'y a que les artistes
 vraiment grands, qui fassent de réels sacrifices; ils
 sont les seuls qui se heurtent à de rudes obstacles,
 
@@ -243,6 +249,7 @@ artistes de faire leur art par surcroît; mais elle suffirait!
 à enlever aux faux artistes tout désir de prendre
 leurs heures de loisir pour se livrer à une occupation
 intellectuelle. — Et combien l'art y gagnerait en
+santé !
 
 Goethe a dit quelque part: « À force d'écrire ou de lire des livres, on devient soi-même un livre. » — Le
 caractère factice, morbide, étiolé de notre art d'aujourd'hui vient de ce qu'il n'a plus de racines dans la
@@ -250,7 +257,7 @@ vie de la terre; il n'est plus l'œuvre d'hommes vivants,
 mais de fantômes d'hommes, d'ombres d'êtres, de
 larves, nourries de mots, de couleurs de tableaux, de
 
-sons d'instruments de musique, d'extraits de sensations.— Combien de vrais artistes ont déjà, doivent
+sons d'instruments de musique, d'extraits de sensations.— Combien de vrais artistes ont dû déjà, doivent
 encore, pour ne pas vendre leur art, vivre d'un autre
 à métier intellectuel à côté de leur art! Et combien ce
 métier intellectuel est plus gênant pour l'imagination
@@ -314,7 +321,7 @@ conditions essentielles du vrai bonheur? Faut-il se
 priver volontairement de l'activité intellectuelle des
 sciences et des arts qui vous paraissent incompatibles avec le travail manuel?
 
-A ces questions j'ai répondu comme je l'ai
+A ces questions j'ai répondu comme je l'ai pu
 
 dans le livre intitulé Que faire? qui, à ce qu'on
 m'a dit, a été traduit en français. Je n'ai jamais
@@ -342,6 +349,7 @@ commence par les soins de sa propre personne.
 Je ne croirai jamais à la sincérité des convictions
 chrétiennes, philosophiques ou humanitaires, d'une
 personne qui fait vider son pot de chambre par une
+servante.
 
 La formule morale la plus simple et courte, c'est
 de se faire servir par les autres aussi peu que pos
@@ -367,6 +375,7 @@ scientifiques et artistiques le travail manuel: l'ouvrage que j'écris, pour leq
 des imprimeurs; la symphonie que je compose, « pour laquelle j'ai besoin des musiciens; les expériences que je fais, pour lesquel j'ai besoin du
 travail de ceux qui fontles instruments de nos labo-
 Raturé: « Et voilà l'avantage qu'a sûrement un homme
+moral... »
 
 ratoires:; le tableau que je peins, pour lequel j'ai
 besoin de ceux qui font les couleurs et la toile: —
@@ -408,6 +417,7 @@ l'élève d'un Conservatoire, un étudiant, dont le seul
 devoir est d'étudier ce qu'on leur enseigne, ne sont
 même pas en état de faire preuve de leur vocation
 ils profitent simplement d'une position qui leur
+paraît avantageuse.
 Le travail manuel est un devoir et un bonheur
 pour tous; l'activité intellectuelle est une activité
 exceptionnelle, qui ne devient un devoiret un bonheur que pour ceux qui ont cette vocation. La vocation ne peut être connue et prouvée que par le
@@ -424,6 +434,7 @@ sciences et les arts, s'arrange (1) une vie de parasite,
 ne produira jamais que de la fausse science et du
 Les produits de la vraie science et du vrai art
 sont les produits du sacrifice, mais pas de certains
+avantages matériels.
 
 Mais que deviennent les sciences et les arts?—
 Que de fois j'ai entendu cette question, faite par
@@ -570,6 +581,7 @@ superstition dans laquelle il se trouve, quoiqu'elle
 lui soit avantageuse. C'est une condition sine qua
 non. Il est inutile de discuter avec un homme qui
 tient à une certaine croyance, ne fût-ce que sur un
+seul point.
 Si le champ du raisonnement n'est pas complètement libre, il aura beau discuter, il aura beau
 raisonner, il n'approchera pas d'un pas de la vérité.
 
@@ -611,6 +623,7 @@ Pour connaître la vérité de la vie qui est telle-
 . ment simple, il ne faut pas quelque chose de positif
 — une philosophie, une science profonde; — il ne
 faut qu'une qualité négative: — ne pas avoir de
+superstition.
 Il faut se mettre dans l'état d'un enfant, ou d'un
 Descartes, se dire: — Je ne sais rien, je ne crois
 rien, et je veux pas autre chose que connaître la
@@ -636,7 +649,7 @@ Le raisonnement me dit que dans l'ordre du
 monde où tous les êtres ne désirent que leur bien à
 eux, moi, un être désirant la mème chose, ne peux
 avoir de bien: je ne peux vivre. — Mais malgré ce
-raisonnement si clair, nous vivons et nous cher- chons le bonheur. Nous nous disons: Je n'aurais?
+raisonnement si clair, nous vivons et nous cher- chons le bonheur. Nous nous disons: Je n'aurais? pu
 avoir le bien, être heureux, que dans-le cas où tous
 les autres êtres m'aimeraient plus qu'ils ne s'aiment
 eux-mêmes. C'est une chose impossible. Mais malgré cela, nous vivons tous; et toute notre activité,
@@ -674,7 +687,7 @@ et s'entr'aident. La vie n'est pas soutenue par la
 destruction, mais par la réciprocité (1) des êtres,
 qui se traduit dans mon cœur par le sentiment de
 
-— l'amour. Depuis que j'ai entrevoir la marche du monde, je vois que ce n'est que le principe de la à
+— l'amour. Depuis que j'ai pu entrevoir la marche du monde, je vois que ce n'est que le principe de la à
 
 , réciprocité qui produit le progrès de l'humanité.
 Toute l'histoire n'est autre chose que la conception
@@ -690,6 +703,7 @@ sonnement dans son sentiment intime. Le plus
 plus libre, le plus heureux, est celui de l'abnégation
 val et de l'amour. La raison découvre à l'homme la
 seule voie du bonheur possible, etle sentiment l'y
+pousse.
 Si les idées que je tâche de vous communiquer
 ne vous paraissent pas claires, ne les jugez pas trop
 sévèrement. J'espère que vous les lirez un jour
@@ -699,7 +713,7 @@ exposées d'une manière plus claire et précise. J'ai
 Nous mettons ce cahier dans le commerce; nous le
 
 TRS vendons un franc.:
-}'Nous avons par les soins de Léon Deshairs une
+}'Nous avons eu par les soins de Léon Deshairs une
 13 photographie de Tolstoi et Gorki se promenant ensemble.
 à lasnaia Poliana. Cette photographie a été prise par
 une des filles de Tolstoi. Elle a été communiquée à

@@ -5,7 +5,7 @@ lang: fr
 title: La lumière
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 3854
+wordCount: 3673
 ---
 *Jérôme et Jean Tharaud*
 
@@ -23,10 +23,12 @@ mains étrangères, je serai séparée de lui par des
 milliers de lieues. Je ne saurai à aucune minute de
 
 - Madame Saint Adjutory se penchant hors de la
+— Clément !
 
 L'enfant répondit d'en bas
+— Maman. —
 
-— Monte ici que je te voie.
+Monte ici que je te voie.
 
 Clément courut vers la maison, les mains en
 avant, la tête rejetée en arrière, levée vers le ciel.
@@ -41,9 +43,13 @@ l'escalier, revint à la fenêtre, aperçut le corps
 porta sur son lit, lava son visage. L'évanouissement
 dura peu. Clément rouvrit sur sa mère ses immuables yeux; un filet de sang avait rougi le blanc des
 
-— Tes yeux sont crevés. —
+— Tes yeux sont crevés.
 
-— Crevés mes yeux? —
+Clément frissonna. —
+
+—
+
+Crevés mes yeux? —
 Il glissa la main sur ses cils tremblants, étonné
 
 de ne sentir aucune douleur. Sa mère souleva délicatement ses paupières, le sang essuyé par des larmes avait disparu.
@@ -58,25 +64,29 @@ tels qu'ils sont. Une blessure aurait rayé leur limpidité.
 Madame Saint Adjutory serra le front de Clément
 avec un bandeau. Il se sentait entouré par sa mère
 d'une continuelle pitié dont il s'étonnait, n'ayant
-jamais le regret d'une lumière qu'il ne connaissait pas.
+jamais eu le regret d'une lumière qu'il ne connaissait pas.
 
 Quand le pansement fut fini, il s'assit sur un tabouret, et demeura là, orienté vers sa mère, royal
 et prophétique, avec son diadème de linge blanc.
 
 — Des souffrances l'attendent au loin, assises
 à tous les carrefours de la vie — Pourquoi était-il
-? Qui l'avait désiré? La maison était déjà pleine
+né ? Qui l'avait désiré? La maison était déjà pleine
+d'enfants
 
 Des heures tintèrent. Dans l'escalier des pas et
 des voix. Cinq garçons entrèrent à la file, avec des
 sarraux noirs d'écoliers, gais et heureux de vivre.
 
-— Clément s'est blessé?
+Ils demandèrent —
+
+Clément s'est blessé?
 
 — Clément s'est heurté à une bûche et est tombé.
 
 L'infirme répliqua violemment
 — Si j'y voyais clair la bâche ne m'aurait pas fait
+tomber.
 
 Ses frères se regardèrent mystérieusement émus.
 
@@ -95,6 +105,7 @@ dans le vide quelques secondes. Il frémit d'avoir
 — Jei tout près de toi; tu as peur?
 
 Par économie, la lampe était tardivement allumée. Les enfants restèrent dans la pénombre d'un
+soir désolé.
 
 Poussés par le vent, des nuages s'avançaient d'un
 mouvement lent et invincible sur toute l'étendue de
@@ -114,7 +125,7 @@ remplacer le soleil?
 
 Leur père entra. On servit la soupe.
 
-— J'ai Brix pour les Schiedam. Ils se méfient tous de moi, tous, tous. Il faudrait vivre pourtant.
+— J'ai vu Brix pour les Schiedam. Ils se méfient tous de moi, tous, tous. Il faudrait vivre pourtant.
 
 — Dieu ne voudra pas —
 
@@ -122,6 +133,7 @@ Leur père entra. On servit la soupe.
 
 Le couteau de Clément grinça sur son assiette.
 Tiens donc ton couteau, imbécile! — Qu'as-tu au
+front? Tu es tombé?
 
 Madame Saint Adjutory recommença l'histoire
 de la chute. Son mari avait peu de tendresse pour
@@ -166,12 +178,13 @@ Elle soutint son regard.
 
 Entends ses appels vers la haute mer. Nous trouverons la nature plus indulgente ailleurs loin de
 l'Europe impitoyable aux vaincus.
-— Je ne veux pas laisser ici un Être qui est
+— Je ne veux pas laisser ici un Être qui est né
 de toi et de moi.
 — Nous ne pouvons pas emmener Clément. Que
 ferions-nous là-bas de ses inutiles yeux. Timor est
 une île redoutable. Il faut des sens aiguisés et toujours en éveil pour échapper à la traîtrise de ses
-— Nous défendrons l'enfant contre la forêt.
+forêts. —
+Nous défendrons l'enfant contre la forêt.
 — Le défendras-tu contre le soleil?
 — Contre le soleil?
 — On ne défend pas contre le soleil celui qui
@@ -184,7 +197,8 @@ Les enfants dorment dans une chambre trop étroite;
 ils ne mangent pas à leur faim.
 — Qu'importe la misère, et pourquoi te révoltes-tu contre elle? — Ne peux-tu nous aimer
 sans nous vouloir heureux?,
-— La misère abime les Êtres et je veux que mes
+Il répondit : —
+La misère abime les Êtres et je veux que mes
 enfants deviennent de beaux humains.
 
 la lumière bi:
@@ -195,10 +209,13 @@ faible, de Celui qui a le plus besoin de notre tendresse!
 — La vie de Clément est assurée. Majorel m'a
 supplié, si nous partons, de lui laisser cet enfant.
 
-— Jamais! C'est un homme sans religion.
+— Oui Majorel —
+
+Jamais! C'est un homme sans religion.
 
 — Personne après toi n'aime cet enfant plus que
-— Il l'aime trop. Je haïs les étrangers qui aiment
+lui. —
+Il l'aime trop. Je haïs les étrangers qui aiment
 mes enfants presque autant que je les aime.
 
 — C'est par lui que l'esprit de Clément commence
@@ -238,7 +255,8 @@ d'ici! Sur le pont d'un navire écouter le bruissement
 de l'eau contre la carène! —
 Son mari sentit que sa résistance était à moitié rompue.
 — Le mépris des hommes se lève sous nos pas.
-— Voir des terres, des mers, des cieux nouveaux.
+— Partir. —
+Voir des terres, des mers, des cieux nouveaux.
 — Pitié ne me tente pas!
 — Oublier notre sinistre destinée!
 — Regarder les marins manœuvrer les cordages!
@@ -247,6 +265,7 @@ Son mari sentit que sa résistance était à moitié rompue.
 
 la lumière -
 — Dépenser sa force en liberté, défricher des
+bois.
 Madame Saint Adjutory écarta avec ses mains
 ces images tentatrices.
 — Pitié ne me tente pas!
@@ -260,8 +279,10 @@ avec de longues rames qu'ils manœuvraient à deux
 mains. Pour cadencer leur effort, du fond de leur
 gorge, il sortait des sons rauques. Passées les antennes des digues, la barque fut enlevée sur les
 grandes vagues, et quand ses voiles, son mât, sa
+- coque eurent disparu, madame Saint Adjutory vit
 une minute encore étinceler la pipe de l'homme qui
 était à la barre. — Au loin la mer passait la navette de ses lames paisibles sous la lumière changeante des phares plantés à l'extrémité de la double
+jetée.
 Les hommes de cette contrée partent sur cette
 mer depuis des siècles! Nous sommes d'une race de
 
@@ -269,7 +290,8 @@ commerçants hardis. La terre maternelle n'est pas
 pour nous. Les îles lointaines nous désirent — ne
 l'ivresse de la mer. Elle dit sans énergie:
 — Mais nous ne pouvons pas abandonne
-— Dieu ne nous pardonnerait jamais! — Un
+Clément ! —
+Dieu ne nous pardonnerait jamais! — Un
 cri strident s'élança derrière eux. L'homme et la
 femme se retournèrent. L'enfant aveugle, en chemise
 était debout, les yeux grands ouverts, les mains
@@ -337,9 +359,10 @@ broyée par l'hélice écuma, le navire trembla et se
 mit silencieusieusement en route par l'éclaircie.
 d'une après-midi pluvieuse, sous la menace des
 nuages et le calme présage d'un arc-en-ciel rose et
+vert.
 Clément avait couru à l'extrémité de la digue,
 
-où s'élève l'antique tour des Pleureurs, ainsi
+là où s'élève l'antique tour des Pleureurs, ainsi
 nommée parce que de temps immémorial sur les
 dalles de ses degrés ceux qui restent envoient à
 ceux qui partent l'adieu lamentable des mouchoirs.
@@ -367,12 +390,13 @@ Clément était seul. On apporta pour lui une
 lettre. Il dut garder toute une après-midi entre ses
 doigts le papier où il y avait écrit des paroles
 d'amour qu'il ne pouvait pas lire.
+Enfin Majorel arriva.
 La lettre était très longue et de toutes les écritures.
 Le père exhortait l'enfant au courage.
 Sa mère lui disait sa désolation d'être partie.
 Ses frères contaient leur voyage. Dans un port
 d'Espagne où le bateau s'était arrêté quelques
-heures, ils avaient des arbres qui portaient des
+heures, ils avaient vu des arbres qui portaient des
 oranges et sur la plage des matelots qui jouaient
 piquer des couteaux dans le sable entre les doigts -
 de leurs mains.
@@ -404,7 +428,7 @@ la plus forte: l'abbé Reims.
 A Greifswald autrefois ils avaient écouté ensemble un professeur qui enseignaïit à sa manière
 la pensée de Hegel: l'enchaïnement des causes et
 des effets dans l'Univers était la raison même. Et
-pourquoi le bonhomme n'aurait-il pas cet optimisme? Son gouvernement avait toujours pour
+pourquoi le bonhomme n'aurait-il pas eu cet optimisme? Son gouvernement avait toujours eu pour
 lui les attentions les plus délicates? — Un même sentiment de dégoût pour l'enseignement de ce cuistre
 avait rapproché les deux jeunes gens. Ils remplacèrent l'étude par le canotage sur la rivière.
 Reims n'avait rien alors d'un ascète; il ne portait
@@ -422,7 +446,8 @@ insensiblement de la rivière. Il oublia le rire, il
 abandonna sa maîtresse, il se désola de la vie humaine qu'il avait menée. Les actions les plus naturelles évoquèrent en lui des scrupules.
 Un matin, comme ils déjeunaient devant une
 table de brasserie, Reims lui dit sans émotion
-— Un curé! toi, un curé! C'est une honte, une
+— J'ai décidé d'entrer au séminaire bientôt. —
+Un curé! toi, un curé! C'est une honte, une
 véritable honte. Les superstitions de ton enfance
 sont mortes en moi, elles sont presque mortes en toi.
 Ce sont des charbons à demi éteints qu''attise un
@@ -444,7 +469,8 @@ na. fantôme de son rêve avait pris forme, et le chassait
 ne devant lui, vivant, palpable, invincible.
 Il tomba à genoux demandant grâce.
 — Clément — c'est moi, ton ami — reconnais-
-: Clément s'élança vers lui.
+moi. :
+Clément s'élança vers lui.
 4 4 — Ah oui, maître, c'est vous, des gens horke ribles étaient là, défendez-moi si vous m'aimez.
 SE Majorel prit Clément dans ses bras et pendant
 longtemps, dans la nuit, il le promena en le berEN çant.
@@ -465,13 +491,16 @@ n'essuyaient jamais ses yeux, deux boules de sang 15 »..
 coagulé blasonnées par des raïes noires.
 — Zachée dis-nous ton histoire?
 — Je suis aveugle depuis dix-huit cents ans,:
-pour avoir Notre Seigneur. C'est moi qui étais
+pour avoir vu Notre Seigneur. C'est moi qui étais
 monté sur le figuier le jour de son entrée à Jérusalem. Mes yeux trop faibles ne purent supporter ne
 l'éclat du fils de Dieu. J'étais dans la lumière, je fus
 précipité dans la nuit. — Je criai vers Lui éperdûment. Il mit sa main sur mon visage et me Me
 
+demanda : Zachée, quelle chose te blesse ?
+
 Seigneur, vous le savez: guérissez-moi. — Vis mn.
 plutôt éternellement et conserve dans la nuit la ne!
+Fes ne
 
 la lumière
 vision de ma forme périssable. — Tous les chrétiens
@@ -488,6 +517,7 @@ Suresnes. — Imprimerie G.-A. Ricmarp Compagnie, 9, rue du Pont. — 2226
 Nous publions vraiment notre état de siluation: ROUS
 avons tiré le sixième cahier à 800 exemplaires. de
 tuits et 25 exemplaires d'abonnements annuels gratuits
+payés d'ailleurs,
 ee" nous l'avons envoyé à 135 abonnés ferme, (124.
 Le et nous avons fait 22 services, dont 5 aux imprimeurs.
 DUR. Nous continuerons dans le prochain cahier à publier

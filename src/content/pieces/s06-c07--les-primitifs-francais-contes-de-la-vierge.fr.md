@@ -5,7 +5,7 @@ lang: fr
 title: Les primitifs français, contes de la Vierge
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 36463
+wordCount: 17991
 ---
 … les primitifs français
 - contes de la Vierge
@@ -38,6 +38,8 @@ nous l'envoyons contre un mandat de cinq francs à toute personne
 qui nous en fait la demande.
 
 OMPRENDS-MOI, j'ai rêvé qu'en hiver je frappais,
+
+A l'heure où va finir ta veillée, à ta porte.
 
 J'arrive par un train du soir, de loin, j'apporte
 Le trouble en ta maison de prière et de paix.
@@ -91,12 +93,12 @@ jugement et toute mon érudition non seulement pour tout ce qui
 pour tout ce qui tient à l'histoire de l'art; je lui demanda donc
 tout uniment: Qu'est-ce qu'il faut que je prenne, pour le cahier
 de Noël; je fais le cahier avec l'exposition des Primitifs; et il me
-faut un texte; — je ne lui dis pas, car cela de soi, qu'il me
+faut un texte; — je ne lui dis pas, car cela va de soi, qu'il me
 fallait le meilleur texte; il me faut toujours le meilleur texte; —
 il me répondit d'un seul trait: Prenez ce que Gillet a fait dans
 le Correspondant.
 
-Le texte que l'on lire est exactement celui qui fut publié
+Le texte que l'on va lire est exactement celui qui fut publié
 dans le Correspondant, numéro du 25 avril 1904; ni Gillet ni
 moi nous ne l'avons ni remanié ni relouché; à ces textes qui sont
 nés à une certaine date, dans l'ardeur et dans l'émoi de la
@@ -146,13 +148,13 @@ Primitifs; elle avait édité le catalogue même de cette Exposition:
 . Les Primitifs Français exposés au Pavillon de Marsan et à la
 Bibliothèque Nationale du 12 Avril au 14 Juillet 1904: — catalogue illustré; — prix: deux francs net; les personnes qui demeu-
 
-; rant à Paris ou passant par Paris ont l'élé dernier se donner
+; rant à Paris ou passant par Paris ont pu l'élé dernier se donner
 le bonheur de visiter celte Exposition unique savent de quelle
 utilité leur fat ce catalogue; elles se rappellent aussi quel succès
 de vente il obtint; la Gazette en fit deux éditions; il est
 aujourd'hui complètement épuisé; les exemplaires commencent à
 s'en vendre un assez bon prix; quinse ou dix-sept francs, je crois;
-nous avons en mains, pour préparer ce cahier de Noël, un
+nous avons eu en mains, pour préparer ce cahier de Noël, un
 
 ; exemplaire de l'édition définitive.
 
@@ -160,7 +162,7 @@ nous avons en mains, pour préparer ce cahier de Noël, un
 
 14 juillet qui avait été primitivement fixée; le catalogue illustré
 
-4 forme un beau volume octavo de XXXH+154+X+78+ pages,
+4 forme un beau volume octavo de XXXH+154+X+78+ VI pages,
 
 5 avec de nombreuses reproductions; administration de l'exposition;
 
@@ -169,7 +171,8 @@ nous avons en mains, pour préparer ce cahier de Noël, un
 conservateur des Peintures au Musée du Louvre; œuvres exposées
 au Palais du Louvre, peintures, dessins, émaux, tapisseries;
 œuvres exposées à la Bibliothèque nationale, manuscrits à
-Nous avons également en mains le deuxième ouvrage édité
+peintures.
+Nous avons eu également en mains le deuxième ouvrage édité
 sur la même Exposition des Primilifs par la même Gazette des
 Beaux-Arts; il se nomme l'Exposition des Primitifs Français, par
 Georges Lafenestre, membre de l'Institut; il forme un très beau
@@ -182,7 +185,7 @@ choix et pour le traitement des clichés, qui a bien voulu
 meltre à mon entière disposition et loute sa compétence technique,
 et toute son érudition.
 Pour ceux de nos abonnés qui demeurant à Paris ou passant
-par Paris ont visiler celle Exposilion unique, ce cahier de
+par Paris ont pu visiler celle Exposilion unique, ce cahier de
 Noël constliluera un moyen de souvenir, un moyen modesle, mais
 le moyen le plus exact; il aidera au rappel des souvenirs;
 Jixera les souvenirs; il peuplera, il repeuplera la mémoire; il
@@ -193,7 +196,7 @@ frottement des préoccupations journalières et modernes émousserail peut-être
 Pour ceux de nos abonnés qui demeurant en province n'ont
 pu, dans les soucis de la vie ouvrière, se découper le temps
 
-nécessaire au voyage, le cahier que l'on lire et que l'on
+nécessaire au voyage, le cahier que l'on va lire et que l'on va
 regarder fera plus encore, puisqu'il fera tout, puisqu'il apportera
 pour la première fois, puisqu'il créera les images mêmes.
 
@@ -210,7 +213,7 @@ ces éternelles images.
 Nos abonnés nous pardonneront d'avoir introduit dans les
 séries de nos cahiers un format double du format ordinaire;
 il ne fallait point songer à diminuer ces images; quel avare eût
-le courage de rogner sur la blancheur des marges; et quel
+eu le courage de rogner sur la blancheur des marges; et quel
 barbare, sur la beauté de la reproduction; mais qu'on se rassure;
 sur les modestes planches que je connais, et où les cahiers
 s'alignent régulièrement depuis cinq ans, ce n'est point un trouble
@@ -235,10 +238,11 @@ inauguré par ce cahier de Noël; ainsi nos deux grandeurs,
 autant que nous le pourrons, demeureront respectivement constantes, et nos deux rangées demeureront homogènes.
 
 une surprise et c'est un charme. C'est un ravissement,
+une fête. Qui s'y füt attendu? On y va et l'on y retourne.
 Depuis l'ouverture, au pavillon de Marsan, de cette Exposition des
 Primitifs français, il y a cohue autour de ces antiques choses devenues soudain si nouvelles. L'art d'il y a des siècles fait tort à
 l'actualité. Les salons, cette année, risquent d'être un peu délaissés.
-; N'est-ce qu'un caprice? Non: c'est une amende honorable, un
+; N'est-ce là qu'un caprice? Non: c'est une amende honorable, un
 retour, un besoin de faire oublier une trop longue injustice. On
 sent, dans cet emportement, quelque chose d'affectueux, de tendre
 comme une effusion, un mouvement du cœur. Quoi! semble-t-on
@@ -258,6 +262,8 @@ France les richesses qu'elles doivent à la France. Le Palais de
 Justice lui-même s'est dessaisi de son mystérieux Calvaire.
 Chacun, par une sympathie honorable également pour tous, à
 voulu nous aider à récrire une page de notre histoire.
+
+ou, si l'on veut, l'audace, vint, il y a deux ans, à
 
 Bruges. On se rappelle de quel éclat l'Exposition organisée
 alors dans la cité défunte illustra l'art primitif flamand. Ne pouvaiton en France tenter quelque entreprise semblable? Réunir tout ce
@@ -358,7 +364,7 @@ comme plus tard Louis XIV, pensionne un artiste à Rome? "4
 On le voit donc, la France au quatorzième siècle, loin d'être
 grossière ou barbare, est pour les arts en pleine fleur. Il faut
 même que la plante eût des racines bien profondes pour résister
-à la tempête qui menace et mettre la patrie en danger.
+à la tempête qui menace et va mettre la patrie en danger.
 
 A première œuvre inscrite au catalogue de l'Exposition en
 effet, un sens tragique. Ce portrait de Jean le Bon, fait à
@@ -375,13 +381,13 @@ et les années noires, la famine, les chevauchées, l'Anglais en Bretagne, en Gu
 guerre étrangère, les trahisons, les émeutes, les « effrois le
 tocsin, les Jacques massacreurs, massacrés, cette chaine de malheurs inouïs et d'épouvantables revers à laquelle l'histoire d'aucun
 peuple n'offre d'exemple comparable. Cette crise de cent trente
-ans, cette maladie de croissance effroyable n'a venir à bout de
+ans, cette maladie de croissance effroyable n'a pu venir à bout de
 notre lempérament. Pendant tout cet horrible temps, les artistes
 continuent de voir et d'aimer, les sculpteurs sculptent, les peintres
 : peignent. Et si le génie se déplace, déserte certaines provinces
 trop misérables, toujours l'opiniätre est quelque part présent,
 actif, vivant, serein, et travaille pour l'avenir. L'existence de la
-nation étant chaque jour en péril, l'artiste, pour la sauver, en
+nation étant chaque jour en péril, l'artiste, né pour la sauver, en
 
 fixe l'âme dans son ouvrage en traits impérissables. L'héroïque
 Hollande a-t-elle plus patiemment et mieux peint pendant les
@@ -451,8 +457,8 @@ ouvrages de M. Eugène Carrière?
 Dans le dessin, même recherche. Le trait, d'une pureté
 exquise; les finesses, les longueurs excessives, les statures trop
 élancées, toutes ces grèles figures à l'air de roseaux, trahissent à
-ne pas s'y tromper un pinceau qui, dans l'élégance, jusqu'aux
-préciosités. Rien n'est moins ignorant. Il y a ‘out un langage,
+ne pas s'y tromper un pinceau qui, dans l'élégance, va jusqu'aux
+préciosités. Rien n'est moins ignorant. Il y a là ‘out un langage,
 un vocabulaire des lermes très étudié, très sûr dans ses emplois.
 Les bourreaux du Christ ont des têtes de brutes: fronts écrasés
 et chauves, yeux saillants, épatement des nez, mâchoires en
@@ -485,7 +491,7 @@ communs de la peinture. Ce Jean Bandol ou de Bandolf, souvent
 ; appelé Jean de Bruges, est-il Flamand? est-il Français? La question, ainsi posée, est mal posée. D'abord, dans la géographie du
 temps, pleine de hasards et de surprises, Burgos, Bruges, Bourges,
 tout cela s'exprime d'un seul mot: Bruges. Ensuite, pour qui
-Bandol travaille-t-il? où vit-il? Où sont ses clients, ses habitudes, ses attaches? est sa vraie patrie. La France, Paris surtout, ont de tout temps été une forge incomparable de talents.
+Bandol travaille-t-il? où vit-il? Où sont ses clients, ses habitudes, ses attaches? Là est sa vraie patrie. La France, Paris surtout, ont de tout temps été une forge incomparable de talents.
 en venait de partout, il en vient encore: aucun ne sort de la
 fournaise tel qu'il y était entré. Il en reste à chacun comme la
 marque commune d'un alliage dont nous avons seuls le secret,
@@ -497,6 +503,8 @@ fait autre chose que de former chez nous tant de talents étrangers,
 sans en avoir donné une foule d'originaux, il suffirait à notre
 4 gloire d'avoir su, seuls depuis les Grecs, faire de la vie une œuvre
 d'art, et de notre sociélé un chef-d'œuvre.
+
+AS TE Een RENE RAA
 
 inst définie, quel est l'esprit de notre école? Qu'y chercheA ton? et qu'y fait-on? Les choses seront plus claires à
 considérer la statuaire, où nous excellons, toujours comme les
@@ -524,7 +532,7 @@ prière que l'on donne aux gisants des tombes. L'expression est si
 
 générale qu'elle s'applique sans distinction à un vivant ou à des
 
-morts. Toute la différence est dans les yeux, ici ouverts et À
+morts. Toute la différence est dans les yeux, ici ouverts et là À
 
 fermés. La vie dont il s'agit ici est d'une nature si épurée, qu'elle:
 
@@ -586,11 +594,12 @@ d'autrefois et les souffles de l'avenir, est pleine de grâce dans
 cette indécision. L'Assomption du Louvre, ce beau dessin si
 contesté, est-elle de Beauneveu pour une chapelle de Bourges, où
 de Jean de Beaumetz pour une église de Bourgogne? La composition est d'un peintre; malgré le négligé des mains et l'uniformité
-des têtes, on a la prendre longtemps pour un ouvrage de
+des têtes, on a pu la prendre longtemps pour un ouvrage de
 Giotto. La confusion fait honneur à l'auteur inconnu. C'est un
 
 4 témoignage sans prix sur la grandeur et la noblesse que nous
 savions atteindre en un genre déclaré jusqu'alors tout italien: la
+décoration murale.
 
 Peu personnel, voilà pourtant le mot qui convient à cet art
 ou à l'art un peu antérieur, soit du Nord, soit du Midi, tel qu'il
@@ -660,7 +669,7 @@ recours. On envoya partout des peintres pour rapporter au roi,
 dont on lui parlait ». C'est ainsi qu'il aima Ysabeau de Bavière.
 Le fils de Jean sans Peur, pour soulever l'horreur publique contre
 les meurtriers de son père, fait répandre à profusion les traits du
-mort. L'Exposition avait espéré, mais n'a obtenir, le fameux
+mort. L'Exposition avait espéré, mais n'a pu obtenir, le fameux
 diptyque de lord Pembroke, avec son portrait de Richard en
 oraison devant la Vierge. Mais on y pourra voir une image comparable aux plus belles: ce profil de Louis d'Anjou, en houppelande écarlate à fleurs d'or, à fourrure de lynx, et dont le
 dédaigneux visage, affligé d'un immense nez, éclate d'une pâleur
@@ -679,19 +688,20 @@ de Paris, la disette, les factions, l'assassinat de Jean sans Peur,
 labourent, bouleversent le pays, brusquement le déchirent et,
 pour ne parler que de l'art, anéantissent Paris en créant du
 même coup, de l'un de ses débris, ce qu'on appelle l'École
+flamande.
 
 La Flandre, en effet, depuis 1384, appartient par mariage au
 duc de Bourgogne. Ce prince fastueux, ami des arts comme ses
-frères de France et de Berry, a son Louvre à Dijon. C'est que
+frères de France et de Berry, a son Louvre à Dijon. C'est là que
 
 : Claus Sluter seulpte son prodigieux Puits de Moïse, dans le
 cloître de cette Chartreuse que le duc fait construire pour être la
 
 nécropole de son orgueilleuse maison. Une école rayonne autour
 de ce maitre inspiré. Le grand centre, toutefois, est toujours à
-Paris. C'est que Melchior Broederlam, le plus ancien des vrais
+Paris. C'est là que Melchior Broederlam, le plus ancien des vrais
 Flamands, fait marché pour les célèbres volets du retable de
-Dijon. C'est que les artistes vont s'instruire, attendre des
+Dijon. C'est là que les artistes vont s'instruire, attendre des
 faveurs, des commandes, des appels. Tout à coup la fortune
 change, le schisme se déclare, Paris est écrasé, les arts, effarou-
 ï chés, émigrent: vers le Nord, ils féconderont l'École de Cologne;
@@ -711,6 +721,7 @@ demande pas tant: que seulement on le dégrève, il est si besoigneux! On le sui
 pouvait-il, le malheureux, avec son style roide et sauvage, que
 pouvait-il contre ses rivaux? IL avait fait son temps. Il ne lui
 reste qu'à mourir. Celui qui l'avait détrôné s'appelait Jean van
+Eyck.
 
 L'origine des frères van Eyck est une de ces énigmes, un de
 ces problèmes mille fois retournés avec acharnement, toujours
@@ -720,6 +731,7 @@ de Pise, le grand portail de Chartres en sont de tout semblables.
 On croit, peut-être avec raison, éclaircir celui-ci, assurément
 
 insoluble en Flandre, en changeant le terrain du débat et en le
+transportant en France.
 Une des nouveautés les plus extraordinaires de l'œuvre des
 deux frères, c'est l'importance soudaine, la perfection et la splendeur du paysage. On dirait une aurore, plus encore, une illumination: des yeux, qui jusqu'alors n'avaient rien vu, aveugles,
 bandés, s'ouvrent. L'œuvre d'art n'avait qu'un héros: l'homme.
@@ -731,7 +743,7 @@ Suivant cette poétique, le monde n'est plus qu'un théâtre où les
 choses ne figurent qu'à l'état d'accessoires et de purs hiéroglyphes:
 Un arbre résume un paysage. Un rocher, voilà une montagne. Un
 minuscule mur, une maison, une tour, représentent une ville. Ce
-n'est pas un art, c'est une écriture, presque une algèbre. Affaire
+n'est pas là un art, c'est une écriture, presque une algèbre. Affaire
 au spectateur de suppléer aux signes les choses signifiées. On
 pense à la comédie de Shakespeare, où l'acteur monte en scène,
 tenant une lanterne, et dit: « Je suis le clair de lune. »
@@ -745,7 +757,7 @@ Paris. On sait encore, chose plus importante, qu'ils travaillent
 pour le due de Berry. Enfin, ce qui vaut mieux que tout, nous
 possédons un de leurs ouvrages: c'est le chef-d'œuvre de l'enluminure, les Très Riches Heures de Chantilly. Au reste, qui sontils? d'où viennent-ils? Mystère. Voici les quelques bribes qu'on a
 
-arracher aux textes: ils s'appelaient Paul, Hermann et Jean
+pu arracher aux textes: ils s'appelaient Paul, Hermann et Jean
 Malouel, et ils étaient les neveux du premier Jean Malouel, de qui
 l'on croyait le saint Denis du Louvre.
 L'essentiel est que leur œuvre, ce livre incomparable, gloire
@@ -772,6 +784,7 @@ peint le Jugement dernier de l'hôpital de Beaune, on conçoit que
 les Italiens, qu'émerveillaient ces beaux ouvrages, les considérassent comme Français; et la France peut s'enorgueillir de cette
 renaissance des Flandres, dont l'école a été Paris, et dont la gloire
 ne lui fut ravie que par les désastres des armes et la trahison du;
+destin.
 
 RUSTRÉS du fruit de nos travaux, dont le profit désormais
 passe en Flandre, Paris étant en mal de mort, c'est à l'autre
@@ -806,12 +819,13 @@ y à peu d'années, il était d'une conservation parfaite: un admirateur trop z�
 devine comme au travers d'une vapeur, mais ce voile a son
 ï charme: à force d'attention, on croit le voir se relever et le chefd'œuvre apparaît à l'esprit dans toute sa jeunesse antique.
 C'est moins un tableau qu'un poème, un poème qui serait un
-monde. Il y a tout le sujet d'une Divine Comédie: le ciel et l'enfer, les démons et les anges, Rome et Jérusalem, la croix au milieu
+monde. Il y a là tout le sujet d'une Divine Comédie: le ciel et l'enfer, les démons et les anges, Rome et Jérusalem, la croix au milieu
 comme trait d'union des deux mondes; au-dessus, le Christ dans
 sa gloire; dans un coin, son lombeau et celui de sa mère; dans
 l'autre, le buisson ardent, figure anticipée de son incarnation;
 près de là, le miracle de saint Grégoire, où le Crucifié se révèle
 dans l'hostie et immortalise sa mort dans le sacrifice de la messe.
+Sur le Calvaire, il y a un donateur en prières. Au fond, la ligne
 de la mer tendue dans l'échancrure d'une falaise comme la corde
 d'argent d'une lyre. À gauche du tableau, dans noir souterrain, des diables tisonnent et enfourchent les carcasses de damnés;
 un de ces malheureux s'échappe par le soupirail, un démon le tire
@@ -844,7 +858,7 @@ pour son Fils. Entre eux plane le Saint-Esprit: les extrémités de
 ses ailes reposant sur leurs bouches, animées de leur souflle,
 montrent l'accord de leurs pensées.
 
-Enguerrand, quoique à Laon, a peut-être, de tout son
+Enguerrand, quoique né à Laon, a peut-être, de tout son
 siècle, sans excepter les Italiens, le caractère le moins flamand.
 Il n'emporte du Nord que la mysticité. Et pourtant sans lui ressembler, sans l'avoir sans doute connu, il rappelle l'Angelico.
 
@@ -972,7 +986,7 @@ effet, la hardiesse de faire trois portraits dans le même cadre et de
 montrer le pontife en conférence avec deux de ses dignitaires.
 On a supposé dans la suite une nouvelle visite de l'artiste au delà
 des monts. C'est une conjecture inutile. Son voyage lui avait
-montré les ouvrages de Masaccio; il avait à l'œuvre Gentile
+montré les ouvrages de Masaccio; il avait vu à l'œuvre Gentile
 Fabriano, Viliore Pisano, surtout Angelico de Fiesole, qui habitait à la Minerve, où ses restes reposent, et il allait s'en souvenir.
 
 Cest par ses miniatures qu'il est chez nous célèbre. Les
@@ -1001,7 +1015,7 @@ dans les lignes fuyantes. Des champs, deux arbres, une colline,
 une muraille de ville qui joue son rôle dans l'histoire, voilà tout.
 J'oubliais un ciel d'un bleu exquis dans les hauteurs, d'un blanc
 laiteux sur l'horizon: ciel adorable, ciel d'ambre et d'argent, le ciel
-de France sur la Loire. Comparez à ces simples données, si
+de là France sur la Loire. Comparez à ces simples données, si
 vraies, si justes, et d'un effet si poétique, le paysage énorme qu'on
 admire dans la Vierge Rolin de Jean van Eyck: vous y verrez la
 nature pêle-mèle, l'entassement de l'univers, un fleuve avec ses
@@ -1022,7 +1036,7 @@ mot ne tourne à la formule? On ne peut s'empêcher, devant les
 Alpes de van Eyck, de frémir en pensant à celles de Berghem:
 rien n'est plus affreux que l'italianisme mâché par ces bouches
 
-flamandes. Fouquet aussi a les Alpes, l'Italie: elles ne lui ont Et
+flamandes. Fouquet aussi a vu les Alpes, l'Italie: elles ne lui ont Et
 appris qu'à bien voir sa Touraine. Son sentiment exquis des choses
 naturelles, en limitant sa poétique, lui a permis de l'enrichir d'une:
 foule d'expréssions heureuses. Ses paysages de son pays sont
@@ -1138,6 +1152,8 @@ grande et sérieuse, sur ces lèvres d'un pauvre dessin qui devaient
 rarement s'ouvrir, se lit le mot de toutes les grandes œuvres:
 la bonté.
 
+NEA ES RAR et
+
 A PRÈS Fouquet, l'art tendu à l'extrême n'a plus qu'à se:
 détendre, et se détend. On distingue déjà une recherche
 
@@ -1211,11 +1227,11 @@ genre, où il s'agit cette fois d'un chanoine patronné par saint Victor,
 au lieu d'une dame présentée par sainte Madeleine, et qui est le
 joyau du musée de Glasgow. L'œuvre, d'une force tranquille,
 d'un éclat souverain, embarrasse par sa splendeur même. Est-ce
-le dernier effort du maitre? Est-ce le chef-d'œuvre d'un autre?
+là le dernier effort du maitre? Est-ce le chef-d'œuvre d'un autre?
 Je le rapproche malgré moi du Donateur au saint Jérôme, de la
 collection Morell, dont la peinture n'est pas d'une moindre
 richesse. Le dessin, il est vrai, en est trop rigoureux; mais l'auteur
-a l'adoucir plus aisément que le maitre de Moulins n'aurait
+a pu l'adoucir plus aisément que le maitre de Moulins n'aurait
 poussé le sien à tant d'énergie.
 
 La fin du quinzième siècle est marquée par cette douceur
@@ -1250,6 +1266,7 @@ Pandore, qui fut célèbre comme une nouvelle Joconde. Son
 Arlémise de l'Exposition vaut juste autant que vaudront, sous
 Louis XIIT, les œuvres d'un Simon Vouet. Son Calvaire est
 tourmenté, exagéré mol. Le reste ne vaut pas l'honneur d'être
+nommé.
 Le portrait, que dédaigne Michel-Ange, et que nous nous
 efforçons de dédaigner à son exemple, est, dans ce temps stérile,
 notre meilleure, notre seule recommandation. Cousin lui-même,
@@ -1258,15 +1275,17 @@ figures bourgeoises exposées près de l'Artémise. Mais c'est dans
 
 l'œuvre des Clouet, des Corneille de Lyon, flamands ou hollandais vivant en France; c'est dans leurs peintures, surtout les plus
 petites, dans ces crayons que nous prenons pour des œuvres définitives et qui n'en sont que les brouillons: si légers et si décisifs,
+parfois supérieurs à la peinture, où il n'y a rien et où rien ne
 manque, subtils comme une vapeur, une haleine devenue visible, et
 qui sont en effet des âmes; c'est enfin dans l'émail de Limosin,
 dans son dessin où l'art retrouve, comme le verrier du moyen âge
-l'éprouvait pour son vitrail, cet instinct du trait fort et dur, nécessaire à toute œuvre qui passer au feu; c'est dans toutes ces
-figures charmantes, aux noms de roman ou d'histoire; c'est
+l'éprouvait pour son vitrail, cet instinct du trait fort et dur, nécessaire à toute œuvre qui va passer au feu; c'est dans toutes ces
+figures charmantes, aux noms de roman ou d'histoire; c'est là
 que se conserve sur nous-mêmes le meilleur témoignage de
 l'art. C'est le seul dont on puisse dire encore ce qui pouvait
 se dire de toutes œuvres du passé, qui semblait leur devise et
 qui sera le mot des Zssais de Montaigne: « C'est une œuvre de
+bonne foi. »
 
 Ce règne de François Premier, dont on avait coutume de dater
 notre Renaissance, parait donc en réalité une véritable décadence.
@@ -1293,7 +1312,7 @@ Et dans toutes ces œuvres d'il y a tant de siècles, est sensible une
 comprend sans peine, qui est d'hier et d'aujourd'hui, et qui est;
 l'âme de la France. à
 
-L. — Portrait du roi Jean dit le Bon, par Girard d'Orléans
+L. — Portrait du roi Jean II dit le Bon, par Girard d'Orléans
 
 IL. — Téte de femme, pierre, école française, treizième siècle,
 collection de M. Pol Neveux, Paris.
@@ -1302,6 +1321,7 @@ HI. — Tête de roi. pierre, école française. milieu du treizième siècle,
 collection de M. Albert Maignan. Paris.
 
 IN. — Vierge de l'Annonciation.
+statue en marbre, école française. quatorzième siècle,
 collection de M. Doistau. Paris.
 
 V. — La fuite en Égypte, volet d'un tabernacle,
@@ -1463,6 +1483,7 @@ Les deux plateaux de la balance s'arrètèrent au même niveau.
 La Vierge dit à l'archange:
 — Renaud a grandement honoré mon fils. Il a défendu son
 tombeau contre les païens. Ta balance n'ose pas le juger. Rendslui son épée et sa cuirasse: qu'il se batte avec les mauvais anges.
+Renaud tressaillit d'espoir.
 L'archange fut son page: il le vêtit de son pourpoint, de sa
 cotte de mailles, lui mit dans la main sa bonne épée.
 Quelle ardeur et quelle vaillance! Renaud se rue à la bataille,
@@ -1471,8 +1492,9 @@ des mauvais anges est infinie; ils accourent en troupe du fond de
 l'enfer. Renaud lutta dix heures. Quand son épée lui tomba des
 mains, il se réfugia près de l'archange.
 — Vois, Renaud, lui dit la Vierge, ton épée ne peut te
+sauver. —
 
-— Pitié, pitié, mère du Sauveur!
+Pitié, pitié, mère du Sauveur!
 
 1 — Gabriel, donne-lui ce cierge, dit Notre Dame. Défends-toi
 avec, Renaud.
@@ -1508,6 +1530,7 @@ mais pour épier sur la route le passage de la fille aux oies.
 Félicien lui représenta qu'il se damnait. Gilles répondit qu'il
 
 aimait mieux mourir que de renoncer à la joie de voir la
+paysanne.
 
 Pour le sauver des embüches du démon, Félicien dénonça
 son ami au prieur. Gilles fut condamné à une étroite prison jusqu'au jour où l'esprit du mal ne le dominerait plus.
@@ -1558,15 +1581,18 @@ ce pauvre homme, de 850 ducats?
 Tous les seigneurs de la suite vidèrent leurs poches dans les
 mains des magistrats:
 — 997 ducats! annoncèrent les Consuls. Il manque encore
-— Pour trois ducats, cet homme sera-t-il pendu? s'écria la
-— Cet homme sera pendu, répondirent les Consuls inflexibles;
+trois —
+Pour trois ducats, cet homme sera-t-il pendu? s'écria la
+reine indignée. —
+Cet homme sera pendu, répondirent les Consuls inflexibles;
 et ils firent signe au bourreau.
 — Arrêtez! s'écria la reine. Qu'on fouille ce malheureux! Il
 a peut-être sur lui trois ducats.
 Le bourreau fouilla la culotte du pendu: il en retira trois
+ducats.
 Les Consuls saluèrent la reine:;
 — Madame, cet homme est libre!
-Chrétiens! l'homme qu'en ce conte vous avez en péril
+Chrétiens! l'homme qu'en ce conte vous avez vu en péril
 d'être pendu, c'est vous, c'est moi, c'est l'humanité pécheresse:
 au jour du Jugement rien ne nous sauvera, ni la miséricorde de
 Dieu, ni l'intercession de la Vierge, ni les mérites des Saints, si
@@ -1607,21 +1633,25 @@ L'alouette demande à la Vierge:
 — Je fuis les soldats d'Hérode.
 L'alouette a caché la Vierge dans une touffe de sauge.
 Les soldats d'Hérode ont demandé à la colombe:
-— As-tu passer la Vierge avec l'enfant?
+— As-tu vu passer la Vierge avec l'enfant?
 
 Jérôme et Jean Tharaud
 
-— Elle a passé par ici.
+La colombe a répondu : —
+
+Elle a passé par ici.
 
 Les soldats d'Hérode ont demandé à la caille: à
 
-— As-tu passer la Vierge avec l'enfant?
+— As-tu vu passer la Vierge avec l'enfant?
 
-— Elle a passé par ici.
+La caille a répondu : —
+
+Elle a passé par ici.
 
 Les soidats d'Hérode ont demandé à l'alouette:
 
-— As-tu passer la Vierge avec l'enfant?
+— As-tu vu passer la Vierge avec l'enfant?
 
 L'alouette les a conduits loin de la sauge, de la Vierge et de
 l'enfant.
@@ -1630,6 +1660,7 @@ La Vierge a condamné la colombe à roucouler la plainte d'un
 amour sans espoir.
 
 La Vierge a condamné la caille à raser la terre d'un vol
+lourd.
 
 La Vierge, en récompense de sa merci, envoie l'alouette,
 chaque matin, saluer pour elle le soleil.
@@ -1660,12 +1691,14 @@ Jérôme et Jean Tharaud
 Or, un jour que le roi et la reine regardaient jouer leur enfant
 dans le jardin, ils la virent s''évanouir tant qu'il ne resta d'elle,
 sur le sable, qu'une rose, qui s'envolant, se greffa sur un
+rosier.
 
 Épouvanté, le roi prit dans ses doigts la fleur et voulut l'arracher de sa branche. La tige meurtrie laissa tomber quelques gouttes
 de sang mais tint bon.
 
 La reine se jeta, dans son oratoire, aux pieds de Notre Dame,
-pour s'humilier d'avoir recours aux oflices d'une femme
+pour s'humilier d'avoir eu recours aux oflices d'une femme
+d'enfer.
 
 Quand le roi parut dans la chapelle, il entendit la Vierge qui
 disait à la reine:
@@ -1736,6 +1769,7 @@ Ave! dans votre sein pour nous s'est hébergé
 Celui qui dans le ciel a la plus riche auberge.
 
 Accoudés aux terrasses du ciel, Notre Dame et les anges
+écoutaient.
 
 Saint Genest, patron des comédiens errants, à genoux devant
 la mère du sauveur, lui fit cette prière:
@@ -1754,17 +1788,22 @@ Notre Dame dit à Gabriel:
 
 — Bel Archange, allez demander à notre Seigneur le Vent
 qu'il emporte jusqu'en Bretagne cette fille plus légère que folle
+avoine.
 
 L'archange alla trouver le vent:
 
 — Beau sire, voici le message que la reine des cieux vous
 envoie: soutenez jusqu'en Bretagne le corps de cette femme qui
+se noie.
 
-— Jamais je ne le pourrai, bel archange.
+Le vent répondit : —
+
+Jamais je ne le pourrai, bel archange.
 
 Gabriel redit à Notre Dame les paroles du vent: la Vierge se
+mit à sourire : —
 
-— Notre ami le vent n'est plus jeune!
+Notre ami le vent n'est plus jeune!
 
 La jongleresse au ras des flots continuait de chanter:
 Ave chantaient les anges quand Dieu se maria,
@@ -1804,6 +1843,7 @@ s'ouvr ntiment de La beauté. Quand nous approcl -
 de Cés rappelles-tu, — c'était déjà le soir, à peu près
 À l'heure sommes en ce moment. Rien n'a changé que
 nous-mêi a vie était belle alors le mondk vait
+ce temps, il me semble qu'il a vieilli.
 l'âme de es sont ainsi liées que le vieillard emporte -
 la tombe d'un monde fané comme lui. Te souviens-tu?
 Quand 1 ivâmes près des murs de Césarée une thé de
@@ -1841,6 +1881,7 @@ agenouiller ses dévots devant la mort. Vivent nos dieux de la vie:
 le puissant Jupiter, Vénus glorieuse, Dionysos gonflé des sèves
 de l'automne, Apollon à la lyre d'or.
 L'empereur courroucé et soucieux ne dit plus une parole jusqu'au moment où son cheval entra dans l'ombre des murailles de
+Césarée.
 Un grand vieillard mitré tenant d'une main une crosse, de
 l'autre un plateau d'argent sortit de la ville. Derrière lui venaient
 des prêtres. L'empereur éclata d'un rire contraint.
@@ -1851,12 +1892,15 @@ branlant du chef!
 
 Basile et ses compagnons s'inclinèrent devant l'empereur:
 l'évèque de Césarée leva vers lui dans une corbeille trois pains
+d'orge : —
 
-— Accepte ce pain, Julien, et sois le bienvenu dans notre
+Accepte ce pain, Julien, et sois le bienvenu dans notre
+cité.
 
 L'empereur saisit la corbeille, et, la jetant par terre avec les
+pains : —
 
-— Un cadeau en appelle un autre, s'écria-t-il; tu m'as donné
+Un cadeau en appelle un autre, s'écria-t-il; tu m'as donné
 un peu d'orge; Libanius, qu'on lui apporte du foin…
 
 L'évèque sourit comme un homme insensible à l'ironie.
@@ -1871,6 +1915,7 @@ malheur à vous, malheur à Césarée, malheur à toi, Basile! Jamais
 plus tu ne mangeras de croûte ni de mie!
 
 L'empereur défila avec ses troupes sous les murs de la
+ville.
 
 Libanius s'attarda quelques instants avec l'Évèque.
 
@@ -1879,7 +1924,7 @@ que Jésus ne fut pas vraiment crucifié, mais qu'au moment
 suprème de la passion, l'esprit de Dieu attaché à sa personne
 humaine, remonta vers les hautes régions du ciel?
 
-— Je reconnais les imaginations de Basilide et de Valentin.
+— Je reconnais là les imaginations de Basilide et de Valentin.
 Si l'Église était indulgente pour ces dogmatiseurs orgueilleux, la
 doctrine du Christ ne serait bientôt plus un enseignement d'amour,
 mais un système plus informe qu'une nuée.
@@ -1894,7 +1939,8 @@ l'humanité ne sera plus qu'un troupeau de bêtes humiliées…
 — Le troupeau sous la main du Christ sera bien gardé.
 — On dit, Basile, que tu as des lumières sur ce qui se passe
 dans les profondeurs du ciel. Que fait en ce moment le fils du
-— Un cercueil, répondit l'évêque de Césarée.
+charpentier ? —
+Un cercueil, répondit l'évêque de Césarée.
 Le grammairien, piquant sa mule, rejoignit l'empereur.
 Saint Basile, rentré dans la ville, commanda de sonner les
 cloches, et, quand tout le peuple fut assemblé, l'évêque fit cette
@@ -1905,6 +1951,7 @@ Le lendemain, Libanius, blanc de poussière, entrait dans
 Césarée. Il annonça que Julien César était mort, au milieu de son
 armée, le cœur traversé d'une flèche lancée par un bras invisible.
 — Notre Dame a frappé l'impie! s'écria le peuple d'une seule
+Voix.
 Libanius haussa les épaules:
 — Votre Dieu n'a fait aucun miracle: un soldat mécontent!
 s'est vengé.
@@ -1936,6 +1983,7 @@ recommandé est de vingt-cinq francs pour la série; tous les
 cahiers de l'abonnement recommandé sont empaquetés à part et
 recommandés à la poste; la recommandation postale, comportant
 une transmission de signature, garantit le destinataire contre
+abus.
 
 L'abonnement ordinaire cesse de fonctionner pour chaque
 série au plus tard le 31 décembre qui suit l'achèvement de cette
@@ -1945,10 +1993,12 @@ avoir pour vingt francs les vingt cahiers de la cinquième série
 A partir du premier janvier qui suit l'achèvement d'une
 série, le prix de cette série est porté au moins au total des prix
 marqués; ainsi à dater du premier janvier 1905 la cinquième
+série complète se vendra quarante-sept francs.
 
 M. André Bourgeois, administrateur des cahiers, reçoit pour
 l'administration et pour la librairie tous les jours de la semaine,
 le dimanche excepté, — de huit heures à onze heures et de une
+heure à sept heures.
 
 M. Charles Péguy, gérant des cahiers, reçoit pour la
 rédaction le premier mercredi du mois de trois heures à quatre

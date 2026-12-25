@@ -5,7 +5,7 @@ lang: fr
 title: Les frères ennemis
 author: jerome-et-jean-tharaud
 isAvertissement: false
-wordCount: 25727
+wordCount: 19475
 ---
 Beta Histoire de Pantone oise LEQue et
 Langue et littérature allemandes................
@@ -20,9 +20,13 @@ Langues et littératures slaves....................
 Indianistes et indo-germanistes....................
 
 É Philologie celtique; archéologie préhistorique; antiquités mexicaines; phonétique générale et expé-
+philologie byzantine...............:...
 
 Deuxième section. — Les Facultés des Sciences Rs.
 5 françaiseset les Philosophische Fakultaeten d'Alle- TÉREATE
+— Remarques préliminaires...............
+
+français et enseignement
 
 Landwirthschaft et Économie agraire..............\ 56 à
 Doubles emplois à Paris, et assimilations............ 56, 20%
@@ -32,13 +36,22 @@ de philosophie; section des sciences mathématiques,
 physiques et naturelles; personnel enseignant. 58et59
 à France 190%. — Tableau statistique. — Facultés des
 Sciences et Écoles spéciales; personnel enseignant. 6oet6r #0
+et » Mathématiques et astronomie.................
+Physique générale et appliquée.......:............
 Chimie. 21/25..22- nice vien ace miel nee ere
 ne 5° Minéralogie, géologie, paléontologie................
+Zoologie, anatomie comparée, physiologie com; ;
+Botanique et biologie végétale......................
+Anthropologie et ethnographie.....................
+
+ni TABLE toi
 
 enseignant des Facultés des Lettres et de
+caler.
 es Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce neuvième cahier
 et pour seize exemplaires sur whatman le mardi
+janvier 1906.
 en Ce cahier a été composé et tiré au tarif des ouvriers syndiqués LAS
 
 Il est impossible de suivre honnêtement le mouve- …
@@ -50,6 +63,7 @@ il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers:
+de la deuxième, de la troisième, de la quatrième, et
 de la cinquième série.
 
 Pour savoir a paru dans les cinq premières ES
@@ -81,6 +95,8 @@ Nous avons publié dans nos éditions antérieures et
 nes dans nos cinq premières séries, 1900-1904, un Si;
 : grand nombre de documents, de textes formant dos-. à du
 
+siers, de renseignements et de commentaires; — un.
+
 si grand nombre de cahiers de lettres, — nouvelles,; PRE
 romans, drames, dialogues, poèmes et contes; — un
 
@@ -99,6 +115,7 @@ plus succinct; pour savoir ce qui a paru dans les cinq
 Paris, cinquième arrondissement; on recevra en retour
 
 le catalogue analytique sommaire, 1900-1904, de nos
+cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 
 2 autant qu'il se pouvait, une image en bref, un raccourci,; #4
@@ -144,7 +161,9 @@ Jérôme et Jean Tharaud, — Le Coltineur débile: 41130
 VÉchafaudage, la Merveille, sur les routes, la PPT Par
 
 de Détresse>. 11700000 2% deux francs
+ne — — la Lumière : le navire, le magicien, Rue
 ces RTC Dingley, Yillustre écrivain... un franc
+— — La légende de la Vierge, dans le
 te premier Cahier de Noël; cinq contes: du moine ‘Te
 qui voulut voir Notre Dame; l'image; les trois
 roses de Notre Dame Sainte Marie; du cierge qui ETS
@@ -188,13 +207,15 @@ Comme si d'avoir été dépossédée de son fils avait
 tari en elle la source de la vie, la femme du Padouan
 n'enfanta plus. Cependant le banquier faisait de
 fréquents voyages loin de Genève, et quand il rentrait à la maison, il ne manquait guère de dire:
-— Barbe, j'ai votre fils: il est beau et gaillard.
+— Barbe, j'ai vu votre fils: il est beau et gaillard.
 On ne peut voir plus bel enfant.
 Avec une curiosité insatiable elle s'informait de
 la couleur de ses yeux, et s'il ressemblait à un enfant de Fribourg ou de Padoue.
 — Il ressemble à un ange, répondait messer
+Guido.
 Maisil remarquait non sans tristesse que jamais et
-elle ne s'inquiétait du garçon qu'il avait de son:
+elle ne s'inquiétait du garçon qu'il avait eu de son:
+premier lit.
 Souvent elle suppliait son mari de l'emmener dans
 un de ses voyages; il refusait toujours, alléguant
 
@@ -211,19 +232,20 @@ Messer Guido revint à la tombée de la nuit. Deux à
 petits garçons l'accompagnaient. De quel regard RS:
 Barbe Moroni les enveloppa tous les deux! Lequel
 était son fils? Ils ressemblaient l'un et l'autre au
-Padouan et on eût les croire nés de la même ne
+Padouan et on eût pu les croire nés de la même ne
 femme. Elle interrogea des yeux son mari, qui se (or
 contenta de sourire.
 — Merci, dit-elle, d'avoir tenu votre promesse;
 mais, je vous prie, lequel de ces beaux garçons est VERS
-— Je m'étonne, répondit le banquier, que vous
+le mien ? —
+Je m'étonne, répondit le banquier, que vous
 n'ayez pas encore deviné les raisons de ma conduite..
 Si je vous ai sevré de votre fils, ce n'est ni cruauté,
 ni fantaisie, mais plutôt prudence et bonté. Savez- es
 
 Jérôme et Jean Tharaud à
 vous rien de plus triste qu'une enfance sans caresses?
-Je n'ai pas voulu que le premier de mes fils à
+Je n'ai pas voulu que le premier né de mes fils à
 ignorât la douceur des baisers maternels. Donc,
 votre amour, s'il vous plaît, ne distinguerapasentre,
 nos deux enfants. Ils sont, au même'titre, vôtres.
@@ -268,18 +290,22 @@ déjà quatre ans passés que vous m'avez présenté;
 4 nos garçons. Dieu vous bénisse pour la joie que
 vous me fites! Je les chéris, sur mon âme, autant
 l'un que l'autre, et vous me rendrez cette justice
-que j'ai toujours partagé entre eux, par égale moitié,
+que j'ai toujours partagé entre eux, par égale moitié, eu
 la brioche. Ne me ferez-vous pas enfin la grâce de
 me dire qui, de Jean-Baptiste ou d'Ami, est mon
 fils? Je vous jure, par mon salut éternel, que je
 continuerai de ne pas les distinguer dans mon
+cœur.
 Messer Guido arrêta sur sa femme son regard ni
-— Puisque vous ne vous lassez point, lui dit-il,
+clairvoyant. —
+Puisque vous ne vous lassez point, lui dit-il,
 de me tourmenter nuit et jour, vous allez être satis-
+à faite.
 A ce moment la porte s'ouvrit et Jean-Baptiste
-— Voici votre fils, dit messer Guido.
+parut. —
+Voici votre fils, dit messer Guido.
 Elle se jeta sur l'enfant, le dévora de baisers.
-Comment n'avait-elle pas que Jean-Baptiste était
+Comment n'avait-elle pas vu que Jean-Baptiste était
 sa vivante image? N'avait-il pas ses dédains, ses
 colères muettes, cet amour natif des prières, des
 méditations et des choses de l'âme? Ami était le fils
@@ -290,7 +316,7 @@ cette sensualité italienne qui éclatait déjà dans ses
 yeux. Jean-Baptiste eut toute son âme, toutes ses
 pensées, tout son cœur.
 En apparence, Barbe Moroni avait, pour les
-enfants, les mêmes soins; un étranger aurait
+enfants, les mêmes soins; un étranger aurait pu
 croire qu'elle ne distinguait pas entre eux, mais
 le banquier sentait une différence infinie dans les
 baisers qu'elle donnait à ses fils. Ami souffrit de ne
@@ -392,6 +418,7 @@ autant que dans le ventre de la bienheureuse Vierge
 Marie et sur l'arbre de la vraie Croix; ils suppliaient
 qu'on les laissât vivre dans le service où ils avaient
 été ci-devant, et, s'ils avaient commis des fautes, ils
+en demandaient pardon à Dieu.
 
 Alors tout le. monde s'écria:
 
@@ -514,11 +541,12 @@ pa: de la tyrannie, il courait les rues, rossant quelqu'un
 à la pâle lueur de la lampe de Calvin, il chantait::
 Vers toi, Marion, mon cœur monte!
 en dérision du psaume de Marot:
+à : PAPE
 “4 Vers toi, mon Dieu, mon cœur monte!. “4
 
 Sa mère redoutait pour lui les châtiments que
 à la Seigneurie réservait aux libertins.
-à Le conseiller Pierre Ameau avait faire amende à
+à Le conseiller Pierre Ameau avait dû faire amende à
 À honorable devant la maison de ville, à genoux, tête
 4 nue, une torche au poing, et confesser à claire
 À et haute voix que, contre Dieu, vérité et raison,
@@ -619,6 +647,7 @@ Du mort ou du vivant, lequel avait-elle porté?
 Mais lorsque le Padouan voulut lui révéler son
 secret, elle refusa de l'entendre, disant
 0 — Je veux bien pleurer, mais je ne veux pas ES
+Barr.
 
 EAN-BAPrisTE fut l'apôtre des Cévennes désolées. La prière qui monta vers Dieu des landes
 cévenoles et des bois de châtaigniers, les psaumes;
@@ -629,6 +658,7 @@ murmurait aux oreilles des bergers dans le vent:
 A toi, mon Dieu, mon cœur monte!
 Toujours fuyant devant les gens du roi de France,
 les pâtres le cachaient dans leurs huttes, les charbonniers dans leurs ventes, les paysans dans leurs
+étables.
 Un soir, les archers du Roi entourèrent la ferme
 qui lui donnait asile; il put s'enfuir dans un champ
 d'avoine, et, un moment, il se crut sauvé; mais un À
@@ -639,6 +669,7 @@ dessus de sa tête, des cercles d'un vol étouffé. Ils
 
 ; entrèrent dans le champ: on le prit au gîte, comme
 un lièvre, le hardi Annonciateur de la parole de
+Dieu !
 
 Guido Moroni et sa femme ignoraient le destin de
 leur fils. Le jour de Noël, ils se rendirent au prêche
@@ -652,6 +683,7 @@ On crut qu'il avait épuisé le martyrologe; un
 soupir sortit de toutes les poitrines; mais après un
 long accès de toux il reprit sa lecture et il raconta le
 supplice de Jean-Baptiste Moroni, brûlé vif aux
+Cévennes.
 Dans les derniers rangs des fidèles, une femme
 
 poussa un cri. Une sombre terreur saisit la foule
@@ -677,6 +709,7 @@ in-8°, imprimé par Lahure, tirage à la presse à bras,
 Deux exemplaires, — 1 et 2, — sur whatman, contenant
 Yun tous les dessins originaux; l'autre un dessin original Es
 sur chacun des faux titres, plus une double suite d'épreuves
+d'artiste.
 12 exemplaires, — de 3 à 14, — sur japon ancien, contenant; a
 une collection d'épreuves d'artiste de toutes les gravures, ne
 25 exemplaires, — de 15 à 39, — sur chine, au prix net à #4
@@ -692,18 +725,34 @@ Paraît en outre régulièrement chez Pelletan, et en
 vente à la librairie des cahiers, sa:
 
 Bibliothèque sociale et philosophique
+à soixante centimes
+Volumes parus :
 
 Came MoniEr. — Résumé de Sociologie.
 
 Emize CoRRA. — La Philosophie positive.
 
 — Les Devoirs naturels de l'homme.
+— La Morale sociale.
 
-— Pour le Prolétariat, 2 volumes.
+ANATOLE FRANCE. — L'Église et la République. —
+
+Pour le Prolétariat, 2 volumes.
+
+— La Femme et le Positivisme.
 
 Pour paraître successivement:
 
+ANATOLE Francs. — L'Impérialisme.
+
 Emice CorrA. — L'Education positive.
+
+— L'Humanité.
+
+— La Religion.
+
+— La République occidentale.
+— La Patrie.
 
 CAMILLE MonIER. — Exposé populaire du Positivisme.
 
@@ -715,12 +764,15 @@ AuGustTe ComTte. — Discours sur l'Esprit Positif.
 
 D:° Pauz Duguisson. — La Morale théorique.
 
+— Herbert Spencer.
+
 Il est tiré, de chaque ouvrage, quelques exemplaires
 à réimposés et numérotés, sur papier de Hollande.
 
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur À
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonnement se prend pour une série.
@@ -729,7 +781,8 @@ l'année, mais l'abonnement ainsi souscrit est, de droit,
 valable pour la série en cours, et pour toute cette série.
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
-naire........... Autres pays de l'Union postale uni-
+Paris, départements, Alsace-Lorraine,
+naire........... Autres pays de l'Union postale universelle....... vingt-cinq francs
 Abonnement sur whatman... cent francs pour tous pays
 Les exemplaires sur whatman, tirage non réimposé,
 sont numérotés à la presse et imprimés au nom du
@@ -743,7 +796,11 @@ ce numéro d'inscription qui devient automatiquement le
 numéro du tirage réservé à chacun des souscripteurs;
 l'édition sur whatman est strictement limitée au
 
-, Pour tout changement d'adresse envoyer soixante
+nombre d'exemplaires à chaque instant souscrit.
+
+RER Et DATE ,
+
+Pour tout changement d'adresse envoyer soixante
 centimes, quatre timbres de quinze centimes.:
 Nous engageons nos abonnés de certains pays à nous
 demander un abonnement recommandé; tous les cahiers
@@ -763,6 +820,7 @@ A partir du premier janvier qui suit l'achèvement
 d'une série, le prix de cette série est porté au moins
 au total des prix marqués; ainsi à dater du pre-;
 mier janvier 1906 la sixième série complète se vend
+soixante-treize francs.
 Adresser à M. André Bourgeois, administrateur des
 cahiers, 8, rue de la Sorbonne, rez-de-chaussée, Paris, à
 cinquième arrondissement, toute la correspondance
@@ -779,12 +837,14 @@ appartiennent aux cahiers, du seul fait de cette publication, en toute propriét
 Si j'avais quelque souci de ma réputation littéraire, je à
 me garderais de mettre de ma prose après un conte des
 Tharaud. Mais je n'ai aucun souci de ma réputation
+littéraire.
 Il faut d'ailleurs que je me dévoue. Les contes et velles ont toujours, par leur nature même, une certaine
 incompatibilité de voisinage. Mais les contes et les nouvelles de Tharaud ont une sorte de force brève et de
 , - brièveté forte telle qu'elle ne supporte absolument plus
 : aucun voisinage. Ou plutôt c'est le voisinage qui ne la
 4 supporte pas. Parce qu'elle est mortelle pour ce voisinage. Toute prose paraît faible et plate ou plutôt
 devient réellement faible et plate après la prose de ces
+contes.
 à Ces contes et nouvelles sont même si marqués, ils ont
 chacun une force brève, une brièveté forte si personnelle et si originale qu'ils ne peuvent pas même voisiner
 , entre eux. L'une fait tort à l'autre, et je préviens les
@@ -824,6 +884,8 @@ gérant qui fait honnêtement et petitement son métier de
 quinzenier. Ceux qui écrivent mal, ce sont les perpétuels
 hommes de talent, les taximètres. à
 
+RER CNE En,
+
 Nos abonnés ont reçu, tous et sans aucune exception,
 sous leur étiquette même des cahiers, l'annonce de
 l'Union pour la vérité, association déclarée, siège social:
@@ -860,8 +922,8 @@ bleu d'annonce que cette nouvelle Union éditera des
 publications non périodiques et une correspondance
 
 régulière imprimée. J'en suis très heureux et ne m'en
-effraye aucunement. On n'a jamais ici, on n'a jamais be:
-dans ces cahiers Fidée mesquine de quelque concur-
+effraye aucunement. On n'a jamais eu ici, on n'a jamais be:
+eu dans ces cahiers Fidée mesquine de quelque concurrence.
 D'une manière générale on se réjouira que nos relations confraternelles avec tous nos confrères soient
 aussi excellentes. On y verra une preuve que nous
 n'avons jamais été, comme un certain nombre de nos
@@ -886,6 +948,7 @@ d'épuisement. Et ils vaudront un prix infini, révérence
 garder et mathématiquement parlant, quand ils seront
 définitivement épuisés, en langage ordinaire quand il
 n'y en aura plus, en mathématique langage quand il y
+en aura zéro.
 M. Gabriel Monod, dont je m'honore d'être un ancien
 élève dans l'ancienne école normale, était, je pense, un;
 
@@ -914,6 +977,7 @@ davantage avec les prix de nos exemplaires. Pareillement en effet nous n'avons j
 douze, de huit, de seize, et peut-être de vingt francs, le:
 prix marqué d'épuisement des exemplaires qui nous
 venaient en épuisement, quel que fût le degré de cet
+épuisement.
 
 Sous cette réserve, sous cette seule réserve que nous
 ne jouons pas à la Bourse, que nous ne spéculons pas, -
@@ -978,6 +1042,7 @@ faux-pensants, avantageux des deux ordres, joueurs ou
 étourdis, ceux qui font semblant d'y avoir ainsi échappé
 sont en réalité ceux qui préliminairement, en principe,
 et par définition, ceux qui y sont le plus irrévocablement
+asservis.
 
 Et ce sont aussi ceux qui plus ou moins délibérément
 rejettent sur les épaules des autres leur part individuelle, leur part d'homme du commun fardeau.
@@ -994,7 +1059,8 @@ budget familial, d'un budget d'institution privée, bien
 connue, familiale et familière, analysé sincèrement,
 entièrement, sans aucun masque et sans aucune cache,,
 ni aucun détournement et sans aucun mensonge et sans
-. Le jour où l'on voudra obtenir quelque éclaircisse
+aucune fiction. .
+Le jour où l'on voudra obtenir quelque éclaircisse
 ; ment de réalité dans les inextricables matières politiques, économiques et sociales, ce n'est point en manipulant fiévreusement et sans fin des statistiques frelatées,
 fausses, officielles, inépuisables, que l'on aboutira
 jamais à quelque aboutissement, mais c'est en prenant
@@ -1014,7 +1080,7 @@ Prendre par exemple une simple journée d'ouvrier, sa
 paye, son budget de ménage, et décomposer tout cela.
 Décomposer notamment sa paye, et voir en détail d'où
 vient cet argent. Décomposer notamment son budget de;
-dépense et se demander où exactement, dans le
+dépense et se demander où va exactement, dans le
 détail, cet argent.
 Je suis assuré, Lagardelle, par exemple, que s'il nous;
 donnait une étude complète et aussi approfondie qu'il
@@ -1070,6 +1136,7 @@ frelatées, inconnues, inintelligibles. Mais c'est en pre- à
 nant tout bonnement l'exemple de ces cahiers que je me
 charge de mettre au jour de ces résultats. Parler de ce
 que l'on a fait et que l'on connaît, de sa propre expérience, de cette expérience personnelle en un sens
+incommunicable,
 geable, au lieu d'aller quémander pitoyable des exemples
 étrangers, inconnus, ce n'est pas seulement la grande
 règle de modestie, c'est encore, et bien plus essentielle-;
@@ -1079,6 +1146,8 @@ ment, la grande règle de méthode, de toute méthode. Je
 prendrais uniquement les cahiers, l'exemple de ces
 cahiers, je conterais leur histoire politique, économique
 et sociale, je procéderais, autant que je le pourrais, par
+approfondissements successifs, approfondissements
+d'analyse, approfondissements d'intuition; rien qu'en :
 prenant le prix de cet abonnement ordinaire, vingt
 francs, et en essayant de le décomposer de proche en
 proche, de montrer ce que signifie cette somme, ce
@@ -1173,6 +1242,9 @@ ensemble et indivisément ceux du Mouvement Socia-
 É liste et ceux de l'Humanité, qui se rejoignent ici et
 
 coïncident, indivisément reposent sur ce postulat universel inavoué: que perpétuellement il y a un perpétuel
+miracle économique.
+
+Or, j'ai le regret de le dire, — et je prends en bref le
 
 temps de le leur dire, ce temps que je vole à nos démagogies bimensuelles, — d'une expérience personnelle
 
@@ -1199,6 +1271,7 @@ la France dans le monde soit diminuée, ou, autant que
 possible, supprimée, à la limite, et que pour autant la
 liberté grandisse dans le monde: c'est que nous sommes
 ici en plein dans le grand miracle économique politique
+socialiste internationaliste parlementaire professionnel ;
 c'est que tous également, députés, conseillers municipaux, Lagardelle et Jaurès, Jaurès et Lagardelle, tous
 également ils sont, au fond, de la même race, ils ne
 
@@ -1215,8 +1288,10 @@ exploite l'idée du miracle, une croyance plus ou moins
 consciente en quelque miracle plus ou moins inavoué.
 Tous ces politiciens parlementaires démagogues exploitent plus ou moins confusément le postulat plus ou
 moins inavoué, — inavouable, — de quelque miracle
+économique.
+Or, j'ai le regret de le dire, et je prends encore le
 temps de le leur dire, il n'y a pas d'exemple que l'on ait
-un miracle économique; c'est peut-être la seule
+vu un miracle économique; c'est peut-être la seule
 matière du monde où la célèbre loi de la conservation
 de la matière fonctionne hermétiquement, où il n'y ait
 absolument aucun merveilleux; du moins, où l'on en
@@ -1246,8 +1321,8 @@ tard, si tard que ce dût finir par être dans l'autre
 monde. Les militants surtout se dépassaient dans cette
 émulation de zèle. Une conversation avec un militant
 commençait généralement ainsi: bien, mon pauvre
-Péguy, comment que marcher, ces cahiers. Un
-temps, puis: Alors tu penses vraiment que marcher. Un temps, puis: Tu crois vraiment que tu as les
+Péguy, comment que ça va marcher, ces cahiers. Un
+temps, puis: Alors tu penses vraiment que ça va marcher. Un temps, puis: Tu crois vraiment que tu as les
 qualités d'un bon administrateur. Un temps bref, puis:
 tu diras à Bourgeois que je ne peux pas payer mon
 abonnement. Le parti. La caisse du parti. Cotisations.
@@ -1360,6 +1435,7 @@ d'amis; un bon administrateur, un bon gérant, comme
 un bon ministre, est un être essentiellement désagréable et impopulaire qui défend les intérêts communs
 
 durables d'une institution contre la ruée infatigable des;
+précaires intérêts particuliers.
 J'ai mis la dernière main à ma réputation d'adminis- À
 
 trateur au commencement de cette septième série quand
@@ -1438,13 +1514,14 @@ première édition feront donc bien de s'abonner aux
 
 Au moment où nous mettons sous presse, M. Bourgeois
 
-nous rend justement compte qu'il a récemment, par
+nous rend justement compte qu'il a pu récemment, par
 
 le complément de quelques rentrées individuelles,
 
 É reconstituer une première série complète. Conformément à ce que j'écrivais ci-dessus, nous mettons en
 vente cette première série complète au prix de cent
 francs, qui est le prix fixe de l'épuisement pour les
+séries venues en voie d''épuisement.
 
 La dernière première série qui nous restait avait été
 vendue il doit y avoir huit mois, en mai je pense, à
@@ -1464,9 +1541,10 @@ quelques détails de fabrication industrielle à propos
 d'une vraie coquille sans glisser malgré moi à toute une
 théorie, à tout un commencement d'analyse de la production, du travail et de la fabrication industrielle, de
 même aujourd'hui, ayant à répondre à notre maître
-M. Gabriel Monod et à lui donner un simple renseignement de l'administration de ces cahiers, je n'ai le
-faire, je n'ai lui donner un commencement de renseignement sans glisser malgré moi à toute une théorie, à
+M. Gabriel Monod et à lui donner un simple renseignement de l'administration de ces cahiers, je n'ai pu le
+faire, je n'ai pu lui donner un commencement de renseignement sans glisser malgré moi à toute une théorie, à
 tout un commencement d'analyse de la consommation,
+du travail et de la fabrication, de la répartition, de la
 communication, de la relation économique. C'est que
 
 tout se tient en pareille matière et qu'il est véritablement pénible d'entendre partout autour de soi parler et
@@ -1509,7 +1587,8 @@ ne pouvait naturellement pas être mis en cause.
 Avant toute réponse de ma part et toute rectification
 nouvelle à cette ancienne rectification, je dois commencer par mettre hors de cause notre collaborateur
 M. Bouglé. Le seul tort de M. Bouglé fut de ne pas faire
-lui-même son cahier, de ne pas établir son dossier luimême, auquel cas il de soi que je me fusse interdit;
+lui-même son cahier, de ne pas établir son dossier luimême, auquel cas il va de soi que je me fusse interdit;
+rigoureusement d'y introduire aucune.collaboration
 d'aucune sorte. La mienne moins que toute autre. C'est
 
 une règle, c'est un principe d'institution absolu dans ces
@@ -1539,6 +1618,8 @@ contre lequel il fallait s'inscrire, — une lettre, — personnelle? — de M. 
 publiai, sans aucune hésitation, cette lettre, à sa place
 non concertée dans un dossier que l'on m'avait apporté
 
+Vrac.
+
 Préalablement je pourrais opposer ici à M. Gabriel
 Monod, je pouvais lui répondre que pendant une affaire
 qu'il n'a sans doute pas oubliée nous ne nous sommes
@@ -1563,6 +1644,7 @@ dreyfusistes notoires, anciens membres de notre ancien
 naturellement lente, — ne m'étaient venus, —bien tard,
 — sur la correction de plusieurs de nos démarches, de?
 plusieurs des démarches que nous fimes pendant cette à
+inoubliable affaire.
 Je dirai donc deux mots de la question en elle-même,
 et sans m'en référer à cet illustre précédent. Quelquesuns de nos plus anciens abonnés se rappellent peut-être
 encore un certain nombre de démonstrations que je
@@ -1576,7 +1658,7 @@ de m'y heurter dès le commencement du déblaiement de
 toutes sortes, déblaiement intellectuel et moral, qui fut,
 entre autres, la raison d'être toute première de ces
 Je ne me rappelle pas jusqu'où je poussai alors ma
-démonstration; — nous avons depuis à faire face à
+démonstration; — nous avons eu depuis à faire face à
 tant de démagogies successives, incessamment nouvelles, incessamment renaissantes; — mais enfin c'est à
 ces précédentes études, à ces précédentes recherches, que
 je demande que l'on rattache aujourd'hui les quelques
@@ -1646,7 +1728,7 @@ vous diminuez d'être, à mesure que vous cessez de
 comprendre, de voir, de savoir même regarder, publique
 ou privée votre lettre devient de moins en moins personnelle, ou, si vous préférez parler le langage contraire,
 elle devient de plus en plus impersonnelle, mais ce ne
-sera que le commencement du progrès de votre grandeur. Quand enfin vous ne comprendrez plus rien du tout,
+sera là que le commencement du progrès de votre grandeur. Quand enfin vous ne comprendrez plus rien du tout,
 quand vous ne serez plus, rien, quand vous n'existerez
 plus, quand vous n'aurez plus ni aucun nom ni aucune
 forme, quand vous ne saurez plus ni entendre, ni voir,
@@ -1670,6 +1752,7 @@ Voilà ce que c'est que la personnalité.
 Br; Mais si vous êtes membre ou fondateur d'un comité
 2" de la Ligue française pour la défense des Droits de
 Homme et du Citoyen et que vous écriviez à un délégué 8}
+important de la Ligue dans le Midi, à un secrétaire eu
 président de section, à Toulouse, et, ce qui est plus
 important, à un délégué moral important et responsable, qui répond pour vous, garantie et autorité,
 grande autorité morale, comme vous un des véritables:
@@ -1698,7 +1781,7 @@ comme était cette question capitale de la délation gouvernementale organisée,
 homme public, il ne peut pas y avoir de communication
 : qui ne soit une eommunication publique. Tout au plus
 pouvez-vous dire qu'elle n'était pas officielle, et vous
-introduisez par un nouvel ordre de distinction.
+introduisez par là un nouvel ordre de distinction.
 Nous sommes ainsi conduits, par vous-même et par
 la réalité, nous sommes ainsi conduits à reconnaître, à
 ; cet égard, au moins trois ordres de distinctions, trois
@@ -1717,6 +1800,7 @@ et de l'impersonnel. Ni ces distingués ni ces distinctions;
 ; ne se recouvrent. Chacune de ces distinctions fonctionne
 pour son compte, joue dans son ordre et sur son plan,
 Le. sans commander le jeu, le fonctionnement des deux
+autres.
 Nous sommes ainsi conduits, par vous-même et par la
 réalité, nous sommes ainsi conduits à considérer séparé-
 4 ment trois ordres de distinctions qui jouent séparément,
@@ -1746,7 +1830,7 @@ premières distinctions de distingués, distinguons bien
 les distingués antagonistes, distinguons bien que ni
 l'impersonnel ne coïncide avec le public, ni que nilun
 ni l'autre ne coïncident avec l'officiel; et par voie de
-conséquence distinguons enfin, et tenons-nous-en
+conséquence distinguons enfin, et tenons-nous-en là
 pour aujourd'hui, que ni la distinction du personnel
 d'avec l'inpersonnel ne coïncide avec la distinction
 du privé d'avec le public, ni que ni l'une ni l''autrene
@@ -1776,8 +1860,9 @@ définitions; je ne sais pas, je ne veux pas savoir ce que
 
 c'est qu'une définition, que la définition, scolaire; la
 définition qui s'interdit d'employer, de faire intervenir
+le défini ou quelqu'un de sa famille, un rejeton de la
 même souche, de la même race, un mot de la même
-racine, se condamne automatiquement par même à
+racine, se condamne automatiquement par là même à
 remplacer le mot juste par une injuste périphrase, le
 mot propre par des circonlocutions impropres. Tel n'est,
 tel ne saurait être ni le sens, ni l'objet, ni la forme d'une
@@ -1835,9 +1920,10 @@ distinction acquise, il n'importait pas que les mots à ne
 ils se comportaient, à présent.
 à Je ne prétends pas épuiser en si peu de mots cette à
 1 question difficile de la définition et de la distinction;
-; mais j'en ai dire assez pour me permettre d'avancer 54%
+; mais j'en ai pu dire assez pour me permettre d'avancer 54%
 4 un peu dans l'examen des exemples qui se sont trouvés; 0%
-, En résumé la question de personnalité est une ques- ER:
+sur le chemin de ma réponse. ,
+En résumé la question de personnalité est une ques- ER:
 tion d'auteur; publique ou privée, oflicielle ou non-off-
 ? cielle, une opération est personnelle au sens et dans la
 ; mesure où l'auteur de cette opération est une personne
@@ -1886,6 +1972,9 @@ paires, que nos considérations élémentaires marchent
 
 par paires, en forme de paires, qu'elles se décomposent
 
+uniformément chacune en deux hypothèses, en deux
+thèses contradictoires inconciliables complémentaires
+
 entre elles deux, — une réserve étant faite seulement
 sur et pour l'officieux, qui s'intercale subsidiairement
 entre l'officiel et le non-ofjiciel; — et a vaut 3, puisque
@@ -1904,6 +1993,8 @@ obtenons immédiatement, mais astucieusement, que
 dans cet exemple particulier, par le jeu de trois paires
 venues de trois ordres de considérations, nous obtenons
 - huit cas particuliers, huit combinaisons tout élémentaires.
+
+MERS: Charles Pégay LE RES
 
 ou première combinaison élémentaire: opération
 personnelle publique officielle; exemples: quand
@@ -1929,6 +2020,8 @@ pus officieuse: quand un chef de gouvernement, qui est une
 8 culier la distance qu'il y a du Journal officiel aux jour
 4 naux officieux, aux journaux inspirés, représente et
 
+mesure assez bien la distance qu'il y a de l'officiel à
+
 “4 lofficieux; ou, si l'on veut, cette distance apparaît dans
 un exemple encore plus resserré, par la distance qu'ily
 
@@ -1940,6 +2033,7 @@ et la partie non-officielle; plus simplement ily a opéra-
 
 ê qui n'est pas une bête fait en matière publique une opé-
 Es ration de forme officieuse, comme de fonder un journal
+politique ;
 
 ou troïsième combinaison élémentaire: opération
 personnelle privée officielle: quand un père de famille,:
@@ -1968,6 +2062,8 @@ une action officieuse; plus simplement un électeur, qui
 
 est une bête, — il y en a toujours, — fonde un journal
 
+- politique;
+
 ou septième combinaison élémentaire: opération
 
 impersonnelle privée officielle: un père de famille, qui
@@ -1976,6 +2072,8 @@ n'existe pas, envoie à son fils, pour son mariage, dans;
 
 les formes consacrées, son consentement; ou ce père de
 famille, étant le même, fait son testament; ou il écrit
+
+officiellement au proviseur ;
 
 ou huitième combinaison élémentaire: opération
 
@@ -1991,6 +2089,8 @@ ou combinaison subsidiaire à la huitième combi- À
 officieuse: un père de famille, qui n'existe pas, engage Ne.
 
 avec son fils, en matière privée, une conversation de
+
+forme officieuse.
 
 La formule que nous avons développée n'est elle-même
 
@@ -2008,7 +2108,7 @@ qui vient en tête de notre formule; si nous avions
 
 affaire à des combinaisons triples ou quadruples, et
 ainsi de suite à volonté, inégalement, à des tri- et quadripartitions et ainsi de suite irrégulières, nous eussions
-à multiplier à chaque fois, pour chacune des combinaisons données de plus, par le nombre de thèses
+eu à multiplier à chaque fois, pour chacune des combinaisons données de plus, par le nombre de thèses
 possibles incluses dans cette combinaison, puisqu'elles
 jouent séparément, les combinaisons; ainsi généralement une combinaison donnant alternatives, une
 combinaison donnant alternatives, et une combi.
@@ -2017,7 +2117,7 @@ de combinaisons élémentaires ou de cas particuliers
 
 N=nn n': si nous avions envisagé en outre la
 
-distinction du singulier et du pluriel, nous eussions
+distinction du singulier et du pluriel, nous eussions eu
 ù déjà seize combinaisons élémentaires ou cas particuliers; si la distinction de l'individuel et du collectif,
 : trente-deux; si la distinction du propre et du commun,,
 soixante-quatre; et ainsi de suite.
@@ -2048,7 +2148,7 @@ ment au même.— Si l'on fait entrer en ligne de compte
 les officieuses au même titre que les deux autres du
 même ordre, on arrive à une formule beaucoup plus
 DE compliquée que la plupart de nos abonnés établiront
-sans peine; j'avoue que je n'ai pas y parvenir; j'ai
+sans peine; j'avoue que je n'ai pas pu y parvenir; j'ai
 même quelque inquiétude pour ma précédente formule SAS
 et je serais heureux que quelqu'un de compétent me
 rassurât; il est vrai que je ne me suis pas chargé pendant un interim d'enseigner la logique mathématique
@@ -2064,13 +2164,14 @@ publié cette lettre que je publiais. C'est un grief qui fait
 toujours beaucoup d'effet. Ma réponse n'en fera pas
 autant. Il dit vrai. Je n'ai pas entièrement publié cette;
 lettre. Je pourrais me le reprocher. Mais ce n'est pas à
+lui à me le reprocher. Car la seule phrase de la lettre À
 que je n'ai pas publiée, une toute petite phrase, était
 une phrase qui lui eût paru beaucoup moins publiable
 encore que le reste de la lettre, puisqu'il y s'agissait
 d'une candidature que l'on posait de M. C. Bouglé à ne
 une chaire de Sorbonne, je crois, une chaire existante,
 ou une chaire qui était à créer, je ne me rappelle plus.
-: nous sommes dans une situation d'esprit malheureusement à laquelle je me conforme par faiblesse, mais
+Or : nous sommes dans une situation d'esprit malheureusement à laquelle je me conforme par faiblesse, mais
 à laquelle je ne souscris pas dans le fond de ma
 conscience, par laquelle nous sommes de plus en plus
 tentés de considérer l'attribution des charges publiques
@@ -2102,6 +2203,7 @@ renoncé à toute qualité civique, à moins de perdre lui-
 lui-même de sa tête de citoyen, nul citoyen, nul simple
 citoyen ne peut se dérober, ne peut se soustraire à la
 responsabilité civique de prendre publiquement une
+situation publique.
 
 Si nul citoyen, nul simple citoyen ne peut se soustraire au rigoureux devoir de prendre une situation
 civique dans les grands débats de la cité, quel ne sera
@@ -2133,7 +2235,7 @@ de magistère oflicieux, on ne peut plus, jamais, sous
 ; On peut entrer ou n'entrer pas dans la vie publique,
 attirer sur soi l'attention du public, s'imposer à l'atten- …
 tion du public; — je dis qu'on peut entrer ou n'entrer
-pas pour simplifier, parce que aussi il y aurait à voir,
+pas pour simplifier, parce que là aussi il y aurait à voir,
 mais mettons pour aujourd'hui qu'on peut entrer où Se
 n'entrer pas; — mais une fois que l'on s'est, aussihonorablement, imposé à l'attention du public, on n'est plus
 libre; on n'est pas libre de s'en aller; de continuer ou
@@ -2193,6 +2295,7 @@ confusémentimpersonnelles, publiques, officielles, — car
 ces trois caractères ne se distingueraient pas, — seraient
 des lettres où on ne dirait pas sa pensée, soit qu'on la
 masquât, soit qu'on l'altérât; ou simplement que les
+lettres indistinctement personnelles, privées,
 cielles seraient des lettres où on dirait le fond desa
 ; pensée tandis que les lettres indistinctement imperson-
 ; nelles, publiques, officielles seraient des lettres où on A
@@ -2209,7 +2312,7 @@ sait-on plus enfin ce que c'est que l'amitié.
 
 Pour moi je ne sais point ce que c'est qu'une amitié
 qui se poursuivrait dans l'erreur et dans le crime; je
-suis assuré que ce ne serait point une amitié véritable; je crois au contraire que tout l'effort d'une amitié
+suis assuré que ce ne serait point là une amitié véritable; je crois au contraire que tout l'effort d'une amitié
 digne de ce nom doit porter à disputer, fût-ce violemment, à arracher un ami à ce que l'on croit être l'erreur
 ou le crime.
 Dans l'autre de ces parties l'auteur marque, un peu
@@ -2229,6 +2332,7 @@ derrière nous; on nous fait voir, on nous fait savoir
 aujourd'hui qu'il n'en avait pas été de même pour les
 grands seigneurs de nos armées; c'est toujours la même
 histoire, l'histoire de toutes les guerres; les simples
+meurent.
 Je ne pouvais imaginer et j'ai, comme on dit, été
 
 5 péniblement impressionné d'apprendre que pendant ce
@@ -2236,7 +2340,7 @@ si temps nos grands chefs, comme tous les grands chefs
 de tous les temps, songeaient encore à ménager des
 a relations académiques et mondaines; on a bien tortde
 se dire que les États-Majors ne pensent pas aux communi-
-à cations. Ils ne font que cela, d'assurer leurs communi-
+à cations. Ils ne font que cela, d'assurer leurs communications.
 Silencieusement je pense à cette affaire où nous avons
 laissé les cadavres défigurés de quelques-unes des ami-.
 tiés qui nous étaient les plus chères; dans le désastre de
@@ -2258,7 +2362,7 @@ nouveau n'apportera les anciens yeux; les yeux qui ont à
 vu, en un temps que nul ne refera, les mêmes paysages
 . ensemble; j'avais, comme tout le monde j'avais de ces
 è amis éternels; quelques-uns s'engagèrent dans la voie
-; qui était selon nous la voie de la tentation; et par
+; qui était selon nous la voie de la tentation; et par là
 4 voie de la tentation la voie de la perdition éternelle; je
 2 fis pour les arracher de cette voie de la tentation, qui
 ; était pour nous la voie de l'erreur et du crime, des
@@ -2283,9 +2387,10 @@ politiques étaient toujours nos collègues.
 SES Notre catalogue analytique sommaire; notre
 sut petit index alphabétique provisoire du catalogue:%4
 analytique sommaire; notre petite table analytique a
-provisoire très sommaire de notre sixième série..
+nu provisoire très sommaire de notre sixième série..
 Le Pdnadame Sonia Darbell 2350 Teens
 Du même auteur, en vente à la librairie des
+prie Quelque temps, Barbe Moroni.....................
 Or/lesrens de (fenêpé:s 12 20 AR:
 “HTTNES Seule, de toutes les religieuses................... 93 DRE
 
@@ -2296,4 +2401,6 @@ Saint-Germain, Paris, vient de paraître: Jérôme
 ne Chez le même, Almanach du Bibliophile et Biblio-
 18 thèque sociale et philosophique à soïxante cenes Vannonce de l'Union pour la vérité; M. Paul Des-
 RER jardins; l'ancienne Union pour l'action morale;:
-: Une rectification de M. Gabriel Monod............
+échange d'abonnements.........................
+Romain Rolland. — Jean-Christophe.............. :
+Une rectification de M. Gabriel Monod............

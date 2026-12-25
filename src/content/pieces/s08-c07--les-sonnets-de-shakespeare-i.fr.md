@@ -5,7 +5,7 @@ lang: fr
 title: Les sonnets de Shakespeare. I
 author: marie-garnier
 isAvertissement: false
-wordCount: 12690
+wordCount: 9902
 ocrSource: "Moved 2026-05-25 from s08-c07--untitled.fr.md (mis-slugged by migration parser as 'untitled'; the OCR content is Marie Garnier's French translation of Shakespeare's Sonnets, which is the labeled piece of this cahier)."
 translationNotes: "OCR garble remains throughout. The untitled sister file is now reduced to a stub since its content was the labeled piece all along."
 ---
@@ -38,6 +38,8 @@ Si tu pouvais répondre: « Il est, ce fils, à moi; #1
 A — Fils dont la beauté veut qu'il soit sorti de toi!
 Ah! ce serait renaître et sentir aussitôt;
 Dans le gel de ton cœur refluer un sang chaud!
+
+III ne
 
 Regarde en ton miroir; réponds à sa prière
 Que le temps est venu de refondre tes traits
@@ -102,8 +104,9 @@ Tu renaîtras vivant en ta postérité,
 Quand viendra te faucher la mortelle Faucheuse. à
 Ne fais pas l'obstiné: ne prends pas, toi si beau,
 Pour héritiers la Mort et les vers du tombeau!
+AVE Le. ._
 
-._ Vois! quand à l'Orient la lumière dorée es.
+Vois! quand à l'Orient la lumière dorée es.
 Lève son front brûlant, le regard des mortels 4 AN
 Monte pour saluer sa majesté sacrée
 Et rendre un humble hommage au jeune dieu du ciel. 17102
@@ -152,6 +155,7 @@ Qui contre soi descend au meurtre le plus bas. “is
 NE Avoue, ingrat, que c'est avoir aucun amour
 
 1100 Que de montrer pour soi si mince prévoyance; a
+On t'adore à la ville, on t'adore à la cour,
 
 HAS Mais il est clair que toi, tu n'es qu'indifférence. Si À
 Que tu tournes sur toi l'effort de ta folie
@@ -211,6 +215,8 @@ pal D'autres, du même pas, commencent le voyage. )
 Contre la faux du Temps rien ne peut nous défendre
 
 Seuls la bravent nos fils quand elle vient nous prendre.
+
+TIRER
 
 O cher! tu ne l''appartiens pas: tu n'es ton roi
 
@@ -327,12 +333,14 @@ Qu'en l'œil pur des saisons, les rires et les pleurs
 é Passent quand passe, à Temps, ta grande aile rapide; LE
 Rad: Chasse de l'univers les parfums et les fleurs: “4
 Soit, mais je te défends crime de régicide!
-Point ne laboureras le front de mon ami; à
+VA Point ne laboureras le front de mon ami; à
 Point ne le rayeras de ta plume alouvie;
 Tu laisseras intact et toujours raffermi; À
 Ce moule de beauté renaissante et de vie!
 Frappe à ton gré, Vieillard, épuise ta rancœur
 Mon Amourpar mes vers sera toujours vainqueur!
+
+“CHAR : un: !
 
 La Nature t'a peint un visage mignard
 : De femme, à toi, mon maître et ma maîtresse aimée;
@@ -345,7 +353,7 @@ Roi qui sais ravir l'homme et fasciner la femme. \.
 À Femme au premier projet de Nature en travail, ah
 à S'éprenant de son œuvre, elle te voulut prince:
 Elle t''enlève à moi, t'ornant d'un mâle émail, à
-Et le trait, qui parfait son chef-d'œuvre, m'évince.
+or Et le trait, qui parfait son chef-d'œuvre, m'évince.
 ù Puisqu'elle t'a moulé pour le plaisir des femmes,
 Le De ton amour j'ai la lumière, elles les flammes.
 
@@ -362,13 +370,15 @@ Sincère en mon amour, oh! que ma voix sincère
 Qui rit au sein laiteux que décache une mère; —
 Mais moins qu'un cierge d'or dans le ciel triomphant.
 je Qu'il chante, ce chanteur qui de ses vers s'enivre: de
+Il convient de flatter ce qu'on vend à la livre.
 
 En mon miroir comment lirai-je ma vieillesse il
 VAN: Tant que Jeunesse et Toi vous serez frère et sœur? HE::
 (0 Mais, quand le Temps te creusera de sa tristesse,
 La beauté radieuse, Ami, qui illumine
 PLUMES Est aussi le manteau visible de mon cœur,
-: Et, si tu vaines le Temps, je serai son vainqueur.
+Car si tu vis en moi j'habite en ta poitrine, :
+Et, si tu vaines le Temps, je serai son vainqueur.
 Pour te garder à mon amour, veille toi-même, CPR:
 pur Comme, en ton nom chéri, je veille aussi sur moi;
 Vois, je berce ton cœur sur mon souci qui aime,
@@ -391,6 +401,7 @@ de Qu'il plaide l''amoureux objet de sa requête! À
 Entends ce que t'écrit l'amour silencieux:;
 C'est d'un amour subtil d'entendre avec les yeux.
 (1) Les sollicitations dont l'ami est déjà en butte de la part de la
+maîtresse.
 
 ONE les sonnets de Shakespeare
 IEP Mon œil, jouant au peintre, a fixé radieuse!
@@ -409,6 +420,8 @@ Le soleil amoureux descend pour se repaître.
 Ah! si l'œil possédait ce pouvoir serutateur! —
 À Mais il peint ce qu'il voit sans connaître les cœurs.
 
+Rare"
+
 à. Laissons tous les heureux que leur étoile enchante FFÈR
 Se targuer de leur rang et d'honneurs peu discrets
 A Le Sort me refusant ces clameurs triomphantes,
@@ -419,6 +432,8 @@ Au grand soleil, comme un souci, son juste emblème,
 Le favori d'un prince étend ses feuilles d'or;
 
 Mais, au moindre nuage, il crispe son cœur blême RUE:
+
+Et trouve en sa faveur la ruine et la mort.
 
 Avec deuil, le héros fameux de cent victoires
 Voit, au premrier échee de son bras affaibli, De.
@@ -479,6 +494,7 @@ SA Et que tu l'éclairas quand le ciel l'assombrit:;
 Tous les astres éteints, tu redores la nuit.
 Ainsi, chaque journée allonge ma torture “4
 Et chaque nuit remet au vif l'âpre blessure.:
+Eu 4o Let
 
 En disgräce avec tous, les hommes et les dieux, LAON
 +4 Tout seul parfois pleurant ma fortune proscrite,
@@ -491,9 +507,12 @@ Ce qui me plaît le plus alors le plus me lasse. “8
 Pourtant, dans ces pensers d'universel mépris,
 - (4 S'il se tourne vers toi, mon cœur chante Noël! à
 A l'aube, l'alouette, ainsi, des chaumes gris,
-5. Monte et s'en chanter à la porte du ciel!
+5. Monte et s'en va chanter à la porte du ciel!
 L'appel de ton amour n'est parfait réconfort:
-._ Je me rirais d'être monarque au sceptre d'or.
+CARE a ._
+Je me rirais d'être monarque au sceptre d'or.
+
+à a APR
 
 ‘2/0 ‘Quand je fais comparoir les images passées À
 Au tribunal muet des songes recueillis,:: “4
@@ -507,8 +526,11 @@ tir Au réveil sépulcral des intimes remords.
 ‘AUS Je compte d'un doigt las, de douleur en douleur,
 RUE, Le total accablant des blessures rouvertes: de
 Et j'acquitte à nouveau ma dette de malheur.
-Mais alors si mon âme, Ami, vers toi se lève,
-Tout mon se retrouve et tout mon deuil s'achève.
+Vu Mais alors si mon âme, Ami, vers toi se lève,
+Tout mon or se retrouve et tout mon deuil s'achève.
+
+put a ;
+res
 
 1.3 Ton sein s'est enrichi des amours abolies +4
 Que l'absence ruine aussi bien que la mort: à
@@ -523,6 +545,7 @@ Suspendent les drapeaux de leur gloire au linceul:
 Chacune a livré sa part de ma pensée AE.
 Et mon amour total esi acquis à toi seul. « 43 » Les traits que j'adorais se prennent à renaître, #3
 Et toi qui les as tous possèdes tout mon être!
+DENTS
 
 VIT Si jamais, survivant au jour très satisfait, Mer:
 à Tu viens à retrouver ces jaunissants feuillets,
@@ -564,12 +587,14 @@ Pour sécher l'eau du ciel qui vient battre ton front
 Qui guérit la douleur, mais sans guérir laffront?
 ne Tes regrets ne sauraient refermer ma blessure. 21%
 DE Tu te repens, c'est vrai; mais je souffre toujours; me
+dues,
 Pour qui geint sous la croix d'une intime torture,
 Dal TU Le remords du coupable est un faible secours.
 À ( Oui; mais tes pleurs d'amour sont perles précieuses, “1
 À Richissime rançon des heures douloureuses.
 
 Ne pleure plus, Ami, sur ta faute passée:
+‘OR La fontaine a sa boue et la rose a son
 Comme le fier soleil, la lune est éclipsée A
 Et le chancre hideux mord le bourgeon mignard.
 Tout homme est criminel et je le suis moi-même, 1 ÇSR
@@ -582,6 +607,7 @@ Qui change en avocat ton plus rude adversaire,
 La guerre est telle entre l'amour la colère, 1 LE
 Qu'en ces discords civils, je suis pour le voleur, À (gi
 L'amer et doux bandit qui n'a pillé mon cœur.
+Le PAR
 
 AISSE-MOr confesser qu'il nous faut rester deux (54
 Bien qu'unis en un seul d'une amour indivise:
@@ -591,17 +617,20 @@ Ils ont, nos deux amours, la même dignité,
 {1288 Encor que séparés de volontés fatales
 Qui, sans changer en rien leur aimante unité, à
 5) Dépouillent leur bonheur des minutes vitales.
+VERRE
 LOIR! Il ne m'est plus permis de te connaître au jour,
 De peur que mon péché ne te soit une honte; De,
 Cesse en public aussi d'honorer ton amour,
 Que cet honneur ne soit pour ta gloire un mécompte.
 Ne le fais plus: c'est mon désir expiatoire: mn,
 nn: Tout ton être étant mien, mienne est aussi ta gloire. Ki:
+ALORS
 
 4 3 Un père prend plaisir, anémié par l'âge,
 A voir son fils bondir sous le flux du sang fort; +102
 Ainsi, rendu boiteux par le Sort et sa rage,
 À Je puise en ta vigueur mon plus cher réconfort.
+à L'esprit et la beauté, le rang et l'opulence, TON
 Tous ces dons, anoblis de servir sous ta loi, ta
 à Siégeant, couronnés d'or, au front de ta puissance, je
 “0 Je greffe mon amour au tronc de l'arbre-roi. ï ma.
@@ -610,6 +639,7 @@ Dès lors, je marche droit, j'ai rang, force et richesse AU
 Qui vient de tous tes biens enrichir ma détresse SIA
 Et faire sur ma nuit rayonner ta splendeur.
 : Pour toi, le don suprême est le don que je veux
+- Mais tu l'as! et je suis au faîte de mes vœux.
 
 De toute invention ma Muse est dispensée met.
 ; Tant que vivra l''Ami qui verse à mon esprit
@@ -627,6 +657,7 @@ te Et donne à ton poète aimé, pour le défendre
 1} Des embüches du Temps, les nombres éternels. Ni
 À Si mon humble vers plaît à ces jours curieux,
 mA) A moi la peine, à toi le laurier glorieux!
+MARNE
 
 Comment ai-je le front de chanter ta valeur
 Puisque tu es, Ami, le meilleur de moi-même?
@@ -656,6 +687,8 @@ Et pourtant l'Amour sait combien plus empoisonne
 Le venin de l'Amour que la Haine au fiel noir. Dr.
 Par la grâce lascive, où l'horreur même est belle,
 (4 Tue un cœur que ta loi sait n'être pas rebelle.
+Aura À
+a ENTRER
 
 Tous ces mignons péchés que commet le caprice:
 Quand je me trouve absent de ton cœur oublieux
@@ -686,6 +719,8 @@ Si je les perds tous deux, ils se trouvent tous deux, Ne.
 Et tous deux par amour sur cette croix me clouent.
 Mais nous ne faisons qu'un, à flatterie extrême:
 a En aimant mon Ami c'est toujours moi qu''Elle aime. A
+
+due
 
 y Ù ( EST quand mes yeux sont clos qu'ils regardentlemieux, +3
 Car ils ne voient au jour qu'objets dont ils n'ont cure;
@@ -735,6 +770,7 @@ Ils viennent d'arriver, me font le conte heureux UN
 ; De l'heureuse sdhté qui me comble de joie! Se
 Joyeux enchantement qui par trop peu subsiste, 6°
 ‘TS Car je te les renvoie et redeviens tout triste … ARE:
+De SEE
 
 Et mon œil et mon cœur sont en lutte mortelle Let
 
@@ -743,10 +779,11 @@ L'œil veut au cœur cacher le profil qu'il cisèle,: mer
 à ani Le cœur ravir à l'œil l'usage de sa part.
 Mon cœur prétend qu'en lui tu fixas ta demeure,
 Coffret que ne força jamais œil déloyal;
-Mais l'accusé soutient que ce n'est qu'un leurre
+Mais l'accusé soutient que ce n'est là qu'un leurre
 Et qu'en lui peignis ton visage royal.
 a Le Pour juger ce procès, convoquant les Pensées, Eau
 Tenanciers de mon cœur, j'en formai le jury
+!TRE : A Ce
 Dont le verdict fixa les parts controversées
 Et de l'œil lumineux et du cœur attendri. à
 Et mon œil eut pour part ta forme et ta couleur, An.
@@ -779,7 +816,7 @@ Toi, je te laisse en proie aux plus abjects voleurs! ITR
 mt. Sauf en celui qui, sans t'avoir, te tient pourtant,
 Le tiède et doux coffret que ma poitrine t'offre RM:
 CIRE D'où tu sors à ta guise, en tous lieux, en tous temps.
-J'ai peur qu'en cet écrin même ne sois pris: *.
+J'ai peur qu'en cet écrin même lu ne sois pris: *.
 je.. L'Honneur fait le larron pour ravir un tel prix! à
 
 Contre le temps, s'il doit venir, où mes défauts
@@ -797,6 +834,8 @@ Et je veux contre moi dès maintenant marcher
 Toi, pour m'abandonner, peux invoquer les lois;
 Pour t'aimer, je ne puis trouver de raison, moi!
 
+Ne Pre eu FRE CRU
+
 les isonnets de Shakespeare 0000
 Je traîne en route un cœur pesant comme un plomb vil
 DU Et quand mon lent effort à l'auberge m'amène, le
@@ -804,8 +843,9 @@ DU Et quand mon lent effort à l'auberge m'amène, le
 en « Loin de l'Ami, chaque mille franchi Ceñtraine! »
 Accablé de mon deuil, mon cheval douloureux
 Succombe pesamment sous ma lourde tristesse:
+Nour à
 ù à » Un sympathique instinet murmure au malheureux
-Qu'en n'éloignant de toi j'abhorre la vitesse.
+or Qu'en n'éloignant de toi j'abhorre la vitesse. su
 L'éperon que ma rage enfonce dans ses flancs Fate
 De son sang les rougit sans presser son allure;
 Et le pauvre y répond de sourds gémissements FUI
@@ -835,6 +875,7 @@ AN Grâce au retour discret de leur vol coutumier, À
 É Pareilles à ces feux espacés qui ruissellent
 Des rubis souverains d'un opulent collier. ‘.
 Le temps, qui loin de moi vous garde, est ma cassette
+a, Et le coffre où se cache un manteau d'apparat,
 
 Orgueil emprisonné qu'on étale et qu'on fête
 
@@ -881,6 +922,7 @@ En un métal sauvé des souillures du temps. ".<
 Le brandon de l'émeute a brûlé les cités,
 Mais le feu qui détruit, ni le glaive qui tue
 à Jamais n'entameront ton immortalité.: je:
+En dépit de la mort, de l'oubli, de la haine,
 où Calme tu marcheras, et ton nom résistant Les
 Passera tout entier aux mortels qui s'enchainent
 |. Es Pour mener l'univers jusqu'à la fin des temps.
@@ -916,7 +958,7 @@ L'amour est fou: le mien à ce point vous révère
 Qu'en vos actes obscurs il ne voit que lumière. à a
 
 dat les sonnets de Shakespeare
-11 me défend, le dieu qui me fit votre lige,
+11 me défend, le dieu qui me fit votre lige, VI
 De peser en esprit le temps de vos loisirs,
 LIN De demander raison des heures qui m'affligent,
 a Moi, le vassal soumis à votre bon plaisir.
@@ -930,6 +972,7 @@ De tout ce qui vous plaît: assez il vous protège “5
 où Pour vous pardonner mème un crime contre vous.
 Je dois attendre, alors qu'attendre est un enfer,
 wi). Sans vous blâmer de ces plaisirs, bons ou pervers.
+à ET TAN
 
 n'est rien de nouveau, si tout est renaissance, À
 Nos cerveaux en travail, dupés et condamnés, “4
@@ -994,7 +1037,7 @@ De cet indigne amour inique et rebutant.
 C'est un autre moi-même, Ami, que j'adorais!
 
 Sur mon amour comme sur moi la main perfide ne
-Du Temps s'alourdir, l'écraser, le meurtrir, (
+Du Temps va s'alourdir, l'écraser, le meurtrir, (
 L'Heure draïner son sang, herser son front de rides,
 Et son jeune matin, d'un souple élan, gravir
 Les sommets escarpés de la nuit vieillissante;
@@ -1042,6 +1085,8 @@ Et crie au ravisseur du Beau: « Je te défends! » je
 — Personne, à moins que par miracle une encre noire #4
 Ne rende à mon amour la vie avec la gloire!
 
+de tout j'aspire au repos de la mort;
+
 500, 15 Las de voir la vertu vivre déguenillée, (ES )
 La nullité drapée en ses oripeaux d'or, Ne
 ; Et la plus pure foi méchamment violée;
@@ -1065,7 +1110,7 @@ Des fantômes de fleurs, et non fleur qu'il porte? Et
 Pourquoi vivre en un monde épuisé de son
 “34 Et vidé du sang pur qui rougit les artères? PAS
 “oh La Nature en faillite en lui trouve un trésor,
-Et, fière d'autres gains, vit sur son aumoniére.
+Et, fière d'autres gains, vit sur son aumoniére. LU
 Ne - L'opulente beauté des anciens jours heureux,
 DL. VPar lui seul se conserve en ces temps désastreux. sie
 
@@ -1080,17 +1125,19 @@ Pour, sur un second chef, revivre transplantés de
 
 Et, de leur toison morte, embellir un visage. HSE
 Lui, montre ce qu'étaient ces saints jours abolis,
-: 1240 Lui seul, par l'éclat de sa seule richesse,
+: 1240 Lui seul, par l'éclat nu de sa seule richesse,
 A 4 Sans fleurir son printemps de sacrilèges lis,
 
 Sans ravir aux vieillards un masque de jeunesse. à
 a Grâce à lui, la Nature en un tableau précis
 Révèle à l'art menteur sa beauté de jadis!
 
-Ce que les yeux du monde ont de ton image
+Ce que les yeux du monde ont vu de ton image
 Semble parfait aux plus chers vœux des cœurs amis: #7
 Toutes les voix de l'âme ont rendu cet hommage
-Au front qui courba tant de fronts ennemis. +0
+Au front nu qui courba tant de fronts ennemis. +0
+
+Par le dehors, on a couronné de louanges
 
 à Tes dehors séducteurs en te payant ton dû; )
 
@@ -1199,6 +1246,7 @@ rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions men-
 1 suelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 Nos Cahiers paraissent par séries; une série parait
 À dans le temps d'une année scolaire, d'une année
 ouvrière, d'octobre-novembre à juin-juillet; l'abonne4 ment se prend pour une série. jee
@@ -1207,7 +1255,9 @@ l'année, mais l'abonnement ainsi souscrit est, de droit,
 valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle
 4 pendant le cours de cette série:
-4 naire........... Autres pays de l'Union postale uni-
+Paris, départements, Alsace-Lorraine, ;
+4 naire........... Autres pays de l'Union postale universelle....... vingt-cinq francs
+
 Abonnement sur whatman... cent francs pour tous pays
 Les exemplaires sur whatman, tirage non réimposé,
 4 sont numérotés à la presse et imprimés au nom du
@@ -1219,6 +1269,10 @@ automatiquement par le rang même qu'elles occupent!
 naturellement aux premières inscriptions; c'est ce méro d'inscription qui devient auiomaiiquement le
 4 numéro du tirage réservé à chacun des souscripteurs;
 ‘#4 l'édition sur whatman est strictement limitée au
+
+nombre d'exemplaires à chaque instant souscrit.
+
+RER Et DATE
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes.

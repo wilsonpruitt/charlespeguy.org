@@ -5,7 +5,7 @@ lang: fr
 title: Juifs
 author: georges-delahache
 isAvertissement: false
-wordCount: 18828
+wordCount: 17341
 ---
 slt dires Per left Base. Le
 
@@ -28,11 +28,13 @@ Comme rien ne peut remplacer un aussi beau poème,
 il n'y aura pas de cahier de Noël dans la troisième
 
 Nous mettrons en vente le 10 janvier, jour de sa
+publication
 JEAN Jaurès. — Études Socialistes, un volume de
 LXXVI 276 pages, édité par la Société d'Editions
 liltéraires et artistiques, librairie Paul Ollendorff, un
+volume à trois francs cinquante.
 
-L'avertissement que l'on a lire dans le quatrième l'édition Ollendorfr.
+L'avertissement que l'on a pu lire dans le quatrième l'édition Ollendorfr.
 
 Le numéro du premier décembre de la Coopération
 
@@ -47,6 +49,7 @@ René Salomé: la Clairvoyance automatique.
 Le sixième cahier sera la Grève, de Jean Hugues.
 Nous avons reçu de Félicien Challaye deux courriers
 d'Indo-Chine que nous publierons le plus tôt que nous
+pourrons.
 Pour savoir ce que sont les cahiers, on peut envoyer
 soixante centimes à M. André Bourgeois, administrateur des cahiers, 8, rue de la Sorbonne. On recevra en
 
@@ -57,13 +60,14 @@ Je serai aux cahiers le jeudi 2 janvier 1902 de une
 heure à sept heures et le vendredi 3 de huit heures à
 ; onse heures.; sa.
 
-Le mémoire que l'on lire a été publié pour la pre-
+Le mémoire que l'on va lire a été publié pour la pre-
 : mière fois chez Ollendorff, en 1901. L'auteur l'avait à
 écrit en 1900, quand l'affaire battait son plein, quand
 A elle finissait en effet. L'auteur est un Juif. Il a même un
-beau nom juif. Mais il a garder ici un pseudonyme
+beau nom juif. Mais il a dû garder ici un pseudonyme
+habituel.
 Cette seconde édition est complètement refondue.
-Mais nous n'avons pas lui enlever cette marque particulière d'une affaire qui reste ineffaçable, et qui dans
+Mais nous n'avons pas pu lui enlever cette marque particulière d'une affaire qui reste ineffaçable, et qui dans
 la mémoire de l'humanité sera grande longtemps après
 que les États-Majors constitués pour elle et par elle
 auront fini de se décomposer. Les dreyfusards modestes, qui forment le fond de nos abonnés, seront heu-
@@ -108,10 +112,10 @@ ne l'Europe orientale.
 ne Mais il n'a pas lui-même un caractère historique. Iln'a
 jamais été que polémique.
 Après dix-neuf cents années, malgré les Révolu4 tions, le peuple errant poursuit sa course in-:
-Sur le quai de la gare presque désert, ils attendent. Le train qui les emporter, à la nuit tom- bante, les jettera demain matin, après huit heures
+Sur le quai de la gare presque désert, ils attendent. Le train qui va les emporter, à la nuit tom- bante, les jettera demain matin, après huit heures
 de roulis monotone à travers les petites stations
 interminablement échelonnées sur la ligne, dans
-le Paris houleux, dans l'Inconnu. Ils sont tous
+le Paris houleux, dans l'Inconnu. Ils sont là tous
 les cinq, serrés l'un contre l'autre, seuls: lui, la
 barbe en pointe, légèrement recourbée, grisonnante, les pommettes roses, les yeux clignotants
 de myopie, de fatigue et d'émotion; elle, autrefois
@@ -121,6 +125,8 @@ gamins, la petite, aquilins et crépus. Groupe de
 Juifs, facilement grotesque. Au bout du quai, trois malles vieillottes, qui depuis longtemps dormaient
 sans serrures dans la poussière du grenier, et qu'on
 a fait sortir en hâte, ficelées à la diable, pour le
+
+triste exil.
 
 Voici le train... La dernière fois qu'ils avaient
 
@@ -160,7 +166,7 @@ la tiédeur des conversations papelardes, les pires
 citoyens se mettent en règle avec l'Honneur et le
 Devoir, avec la Patrie et la Religion.
 On fait le vide autour du bonhomme Lévy, on
-craint d'être entrant dans sa boutique, les
+craint d'être vu entrant dans sa boutique, les
 - dames, dans la rue, n'osent plus s'arrêter avec sa
 femme, les hommes lui font grise mine au café, la
 maîtresse de pension néglige la fillette, les garçons rentrent du collège, chaque soir, avec un
@@ -176,12 +182,12 @@ Georges Delahache en éclats, les grosses pierres s'abattent sur les
 comptoirs, le père Lévy proteste, défend ses volets,
 joue de la barre de fer... et, le lendemain, le commissaire lui fait dire, pour son bien, d'être prudent. Plus même le droit de se défendre! Allons!
 « on n'y peut plus tenir On « vend l'affaire »
-n'importe comment, on « réalise » le plus vite possible, on chercher fortune ailleurs... Le train
+n'importe comment, on « réalise » le plus vite possible, on va chercher fortune ailleurs... Le train
 glisse, trépidant à petits coups monotones et
 sourds; la ville disparaît dans la brume, et, pâles, ils n'osent pas se regarder les uns les autres, de
 peur de fondre en larmes et de perdre leur reste de
 courage... Mais ce soir les petits-maîtres de la
-petite ville seront contents: les bonnes âmes rôdaient autour de la gare, on a « les Juifs » se
+petite ville seront contents: les bonnes âmes rôdaient autour de la gare, on a vu « les Juifs » se
 presser au guichet, sur le quai, dans le wagon,
 avec armes et bagages, et la nouvelle se répand
 aussitôt: les Lévy sont partis!
@@ -191,15 +197,17 @@ Pourtant ces Juifs sont des hommes...
 
 Il ést vrai que ces hommes sont les maîtres du monde. Voyez! Regardez! Ils se sont mis partout, partout ils sont les premiers!.….
 
-: Au Parlement. — Parmi les députés, il y en a
+Je regarde. :
+
+Au Parlement. — Parmi les députés, il y en a
 deux, dont l'un est un vieux philanthrope qui vote
 quelquefois et ne parle jamais, et l'autre, un jeune
-élégant qui, pour se faire élire, a jouer avec ses
+élégant qui, pour se faire élire, a dû jouer avec ses
 origines et ses opinions tout comme un élève des
 Bons Pères. — Au Sénat, trois Juifs, si je ne me
 trompe, dont deux ne seront plus ministres, et dont
 le troisième l'aurait sans doute été déjà s'il n'était
-pas israélite. Un homme de talent, juif, qui veut
+pas né israélite. Un homme de talent, juif, qui veut
 participer activement aux affaires politiques du
 pays, a cent fois plus d'efforts à faire et d'obstacles
 4 à vaincre ponr être élu dans une circonscription
@@ -223,13 +231,14 @@ rien. — Feuilletez tous les autres annuaires' ciaux: Agriculture, Finances, Co
 4: constatations partout: on peut dire, d'une façon
 Le presque absolue, qu'il n'y a pas de Juifs parmi
 01 les « grands chefs ni même immédiatement
+à au-dessous d'eux. — Si vraiment trente-huit
 millions de Français catholiques et protestants
 Le: étaient gouvernés par quatre-vingt mille Français
 4 israélites, on pourrait se demander par l'effet de
 à quels sortilèges cette minorité infime « gouverne »
 cette écrasante majorité.
 Il y a bien, je le sais, l'Institut, et les Universités.
-Mais ce ne sont pas des fonctions administratives,
+Mais ce ne sont pas là des fonctions administratives,
 puissantes et dorées, à propos desquelles, pour le
 1 moindre incident de service intérieur, l'inférieur
 “4 « aryen » puisse gémir d'être sous la main d'un
@@ -313,6 +322,7 @@ encore, s'avisaient de jeter dans les traditions
 de cette arme, où l'on a pour essentielle mission
 d'être chics, un peu de leur esprit sérieux, de
 leur application constante, de leur ténacité au
+travail.
 Reste le monde des affaires. Je ne voudrais pas
 
 rappeler l'argument trop banal: les Juifs, installés
@@ -362,6 +372,7 @@ de leurs organes, c'est par une loi toute naturelle.
 Leurs adversaires n'ont pas à s'étonner de leur
 souplesse, de leur énergie et de leur ténacité, et,
 partant, de leur richesse même: c'est eux qui les
+condamnent à être riches.
 Douce condamnation sans doute, si elle avait
 À toujours son plein effet! Mais de ce que les Rothschild sont juifs, et les Cahen d'Anvers, et les Furtado, il serait d'un raisonnement trop simpliste ou
 trop perfide de conclure au « millionnariat » de
@@ -378,7 +389,7 @@ en moyenne deux francs par semaine, les autres
 sont réduits à la mendicité ».
 Je ne dis pas que si l'on pouvait faire la même
 enquête sur la population juive de la métropole, on » constaterait exactement les mêmes proportions. Il
-n'en est pas moins vrai que comme partout les de
+n'en est pas moins vrai que là comme partout les de
 5 très riches sont les moins nombreux, et ceux qui
 : (1) Revue socialiste, numéro 173, de mai 1899, DORE
 
@@ -472,7 +483,7 @@ réussi, il y a vingt-cinq ou trente ans, à sortir du
 monde commerçant, étaient encore en nombre très
 restreint, et ils n'avaient acquis cette situation
 exceptionnelle que grâce à « aristocratie » relative
-d'une famille qui avait déjà leur donner l'éducation nécessaire pour y parvenir: premier motif
+d'une famille qui avait déjà pu leur donner l'éducation nécessaire pour y parvenir: premier motif
 de vanité. Ajoutez que la grande ambition de ces
 parvenus devait être naturellement d'échapper à la
 suspicion générale, de se détacher le plus nettement
@@ -522,24 +533,26 @@ en poche, ont fait à Paris leur apprentissage de
 fortune, tout comme de simples Auvergnats cathoRE liques, et, âgés aujourd'hui, sont restés fidèles aux
 goûts, aux habitudes, aux mœurs simples, aux amitiés du début; d'autres, peut-être plus misérables
 encore à l'origine, sans le moindre appui dans la
-capitale, ont s'expatrier, courir les Amériques
+capitale, ont dû s'expatrier, courir les Amériques
 pour y tenter la fortune, passer de longues années
 TRE dans les hasards et les périls, avant de revenir en À
 France, d'y établir la « maison de commission
 à d'y vieillir dans le contentement du pays retrouvé
 “4 et de l'aisance conquise. Ils se nomment Lévy, À
+Dreyfus.
 L'autre catégorie est beaucoup moins autochtone.
 É 4 Originaires d'au delà du Rhin et du Danube, nés
 de familles qui avaient pour la plupart acquis
 déjà quelque fortune dans les Bourses de Francfort
 ou de Vienne, ils ne sont venus en France qu'assez
-tard: leur arrivée a coïncider avec la grande
+tard: leur arrivée a dû coïncider avec la grande
 extension des affaires financières sous le second
 Empire. Plus riches dès l'origine, partant plus
 répandus dans la haute société, beaucoup portaient
 des noms plus étrangers peut-être, mais moins
 spécialement juifs, et ainsi, quoique étrangers,
 ils ont parfois rencontré moins d'obstacles que les
+autres.
 Entre ces deux éléments de la société israélite
 parisienne, Les relations étaient plutôt correctes que
 vraiment cordiales, on se classait réciproquement,
@@ -728,6 +741,7 @@ contre lui, celui-là a quelque chance d'être aussi
 du nationalisme militant, ne vont pas jusqu'à
 renier le cardinal Giulio Mazarini, et que les impérialistes qui en forment l'autre moitié ne refusent
 pas la qualité de Français au lieutenant d'artillerie
+Buonaparte…
 
 L'illustre compositeur à propos duquel on a usé
 les épithètes les plus « françaises esprit mousseux
@@ -757,8 +771,8 @@ se défendre. Cela n'est pas juste, et cela n'est
 pas français. L'autre, accusé d'avoir donné communication de certaines pièces aux juges hors la présence du prévenu ou de son défenseur, nie d'abord
 énergiquement, puis, acculé, intimidé, tremblant,
 en une phrase monstrueuse dont les commentateurs
-illustreront les éditions futures des Provinciales, avoue: « … Je n'ai qu'une pièce, mais je
-n'ai pas dit: il n'a été qu'une pièce... Après cette
+illustreront les éditions futures des Provinciales, avoue: « … Je n'ai lu qu'une pièce, mais je
+n'ai pas dit: il n'a été lu qu'une pièce... Après cette
 pièce lue, j'ai passé le dossier à mon voisin en
 disant: « Je suis fatigué. » Cela n'est pas frane,
 et cela n'est pas français. Celui-ci, dans son journal,
@@ -866,6 +880,7 @@ baïssant la voix, il s'exprima de la sorte: « Et moi,
 « pour aller travailler à Nancy, à Épinal, à Paris. —
 « Eh bien! après? Ces jeunes gens font bien de
 « s'en aller... A Paris, le Juif est l'égal de tout le
+- « monde... »
 Et en fait, je sais de ces Israélites d'Alsace des
 traits de délicatesse patriotique et de fidélité tenace
 
@@ -876,7 +891,7 @@ frontière nouvelle, quand ils revoient les villages
 de leur enfance, inconnus au bon temps d'alors, À
 aujourd'hui lugubrement célèbres, les Froeschwiller?
 ou les Wissembourg, — car la botte ennemie est
-figée et des ossements français ont durci cette
+figée là et des ossements français ont durci cette
 glèbe. Et je sais des pèlerinages touchants qu'ont
 faits les jeunes pour revoir, guidés par les souvenirs
 des pères, ces coins de village, ces vieux quartiers
@@ -947,7 +962,7 @@ le plaisir également facile d'y crier Vive l'armée!
 en préparantses examens, à la gloire d'être un jour officier français ou ingénieur français, celui-là se
 fait de la France une idée plus haute, plus conforme à son rôle traditionnel, plus digne d'elle,
 que les massacreurs des tramways d'Alger...
-J'ai montrer que la « suprématie des Juifs »
+J'ai pu montrer que la « suprématie des Juifs »
 n'est qu'un mot, qu'on exagère en parlant de leur
 
 solidarité, qu'on calomnie en niant leur patriotisme, — et je n'ai peut-être convaincu personne,
@@ -1070,6 +1085,7 @@ k. mais qui n'était pour rien dans la débâcle, une
 À chasse, un domaine, des collections précieuses,
 
 avouez que l'injure est trop tentante, et qu'il faudrait, pour observer la dignité du silence, une trop
+belle âme.
 
 Voilà par quel processus psychologique et quelles
 modifications sociales les « aristocrates » ont été
@@ -1173,6 +1189,7 @@ sûreté, quittant la séance, rencontra M. Gustave Téry.
 — Eh bien il est condamné, et vous pouvez vous.
 vanter d'y avoir contribué pour beaucoup.
 — Tant mieux, répondit Téry, c'est ce que nous
+voulions.
 Puisque nos États-Majors continuent à nous faire
 battre d'un cœur léger, puisque dans cette affaire, où
 à tant et de si grosses libertés se jouaient, M. Gustave
@@ -1190,7 +1207,7 @@ a été reçue à la Bourse du travail de Paris par plusieurs milliers de travai
 anglais venaient déclarer à leurs camarades français que
 malgré les excitations de la presse chauvine d'outre-
 
-Manche il y a bas, de l'autre côté du détroit, bon
+Manche il y a là bas, de l'autre côté du détroit, bon
 
 +. nombre de travailleurs qui détestent la guerre et qui n'éprouvent pour le reste du prolétariat que des senti-
 
@@ -1198,7 +1215,7 @@ Manche il y a bas, de l'autre côté du détroit, bon
 
 paroles ont été acclamées comme elles le méritent.
 
-C'est un signe des temps nouveaux, qui sont proches,
+EU C'est un signe des temps nouveaux, qui sont proches,
 
 A que cette nausée de sang qui saisit la partie la plus
 saine et la plus consciente du prolétariat universel, au
@@ -1224,11 +1241,13 @@ des nègres, sur leur route, à chaque station du chemin
 . à de fer, jusque sur le quai du port d'embarquement, les à travailleurs organisés et conscients leur crieront à la
 
 face: « A bas la guerre! Vivent les Chinois! Vivent les
+Boers ! »
 Un jour viendra où les travailleurs, au lieu de faire
 seulement la grève pour défendre leurs salaires, la proclameront pour entraver le départ de ces expéditions
 de flibustiers, et où les chauffeurs et mécaniciens des
 à paquebots refuseront de conduire sur les champs de
 bataille asiatiques ou africains cette triste chair à
+canon.
 Un jour viendra où, à la menace d'une déclaration de
 - guerre en Europe, dans tous les pays le prolétariat se
 dressera et criera à la face de ses maîtres: « Si vous
@@ -1242,6 +1261,7 @@ Et quand ce jour arrivera-t-il?
 Il arrivera, prolétaires des champs et des villes,
 quand vous le voudrez, quand une minorité énergique
 se trouvera parmi vous qui le voudra résolument.
+NOS INTÉRÊTS EN CHINE
 Ouvrier français, les journaux et les gens bien pen-
 — Allons en Chine; obligeons les Chinois à nous
 - laisser construire chez eux des voies ferrées, et exploi- À
@@ -1279,12 +1299,15 @@ par des emprunts et des augmentations d'impôts. Ne te
 trouves-tu pas déjà assez chargé? Paysan français,
 5 veux-tu que la France fasse la guerre aux Chinois?
 
+EMBARQUEMENT POUR LA CHINE
+
 En Ouvrier français, paysan français, les journaux et les
 gens bien pensants te diront
 — La France, seule des grandes nations, ne peut pas
 se désintéresser de la question de Chine; si les autres
 s'agrandissent là-bas, elle doit aussi réclamer sa part;
 la France doit tenir son rang dans le monde: noblesse
+oblige.
 Et moi je vous dis: À
 — Quand les troupes européennes auront vaincu les
 Chinois, les gouvernements anglais, russe, allemand,
@@ -1295,8 +1318,9 @@ sûrs, peut-être bientôt, ces affaires de Chine amèneront
 de terribles guerres en Europe, et c'est vous qui, à votre
 tour, serez conduits à la boucherie? Ouvrier français,
 paysan français, voulez-vous que la France fasse la
+guerre aux Chinois ?
 Donc, dimanche, on embarquait à Marseille de la
-chair à canon pour l'abattoir chinois. Ils étaient
+chair à canon pour l'abattoir chinois. Ils étaient là
 quatre cents malheureux à qui, dès leur bas âge, dès
 école primaire, on a dépravé le sens moral en exaltant
 devant eux tous les traineurs de sabre, genre Napoléon, qui ont ensanglanté l'Europe sous l'uniforme français; à dix-huit ans, ils se sont enrôlés comme engagés
@@ -1308,7 +1332,7 @@ moins une pitance régulière. A leur tête, quelques
 5 zaines d'officiers, tous plus décorés et plus empanachés:
 7 les uns que les autres, qui ont embrassé la noble profes-
 1 sion des armes, pour les mêmes motifs, ou plus souvent
-encore pour avoir un métier honoré, un uniforme brilà lant et bien des femmes.
+encore pour avoir un métier honoré, un uniforme brilà lant et bien vu des femmes.
 Vous croyez peut-être qu'on les a embarqués dis-
 4 « crêtement, sans bruit, de nuit, comme des bourreaux
 qui vont exécuter la sale besogne de mettre à la raison
@@ -1333,12 +1357,16 @@ besoin d'être excités à la violence. « Ils ne reviendront Es
 D. exemplaire. » Seul, au milieu de tous ces égarés,le
 à maire socialiste de Marseille, le citoyen Flaissières, est
 +10 venu faire entendre quelques paroles de vérité et d'huP à manité, mais avec quelle discrétion et quelle timidité
+Dur encore!
+
+à EMBARQUEMENT POUR LA CHINE
 
 Avec la candeur immense et la grosse naïveté que nos
+lecteurs doivent commencer à me connaître, j'avais
 rêvé autre chose, j'avais rêvé, dans la bouche du premier magistrat de la République française, un langage
 autre que celui de l'empereur allemand. J'avais rêvé
 qu'il tiendrait aux troupes à peu près celangage: « Mes
-enfants, nos pères ont de graves torts envers les?
+enfants, nos pères ont eu de graves torts envers les?
 Chinois; ils ont commis contre eux de grands crimes;
 ils se sont introduits chez eux avec effraction, à main
 armée, et ils les ont violentés. Les Chinois ont fini par
@@ -1384,6 +1412,7 @@ lequel de vos camarades en grève.
 paraître dans le cortège officiel.
 « Elle invite les socialistes marseillais à crier sur le
 passage des soudards: « Vivent les Chinois! A bas la
+« guerre ! »
 Hélas! ce n'était que desrêves! J'oubliais que M. Flaissières, qui est un homme arrivé, devait parler et agir
 avec toute la réserve et toute la prudence des gens
 arrivés, et qu'il n'aime pas l'esclandre. J'oubliais que
@@ -1394,6 +1423,7 @@ nationalistes par ses avances; j'oubliais qu'il n'allait
 baron Christiani qu'il respecte désormais son chapeau,
 pour obtenir surtout des officiers de Montélimar qu'ils
 3 ne recommencent pas à pisser en corps contre sa
+maison.
 
 Notre Conseil général est composé de radicaux pour
 qui toute la question sociale se confond avec la question cléricale. Un radical, par le temps qui court, c'est
@@ -1437,10 +1467,11 @@ parfois martyrisés, sans que jamais l'ancienne monar-
 LA que c'est en notre siècle d'incrédulité croissante que les ns. gouvernements modernes auraient volé au secours des
 
 pauvres martyrs! Allons donc! c'est une mauvaise
+plaisanterie.
 
 La protection des missionnaires n'a été pour eux
 
-qu'un prétexte d'intervention: si on n'avait pas
+qu'un prétexte d'intervention: si on n'avait pas eu
 
 celui-là on en aurait trouvé dix autres. La vraie cause si de cet enthousiasme subit des gouvernants de l'Europe
 
@@ -1512,6 +1543,10 @@ contre qui les mêmes soldats tireront demain si on leur
 
 Ch. à Pékin l'expression de son affection et de son admi-
 
+LE ration. Pouah!
+
+A QUOI SERVENT LES ARMÉES PERMANENTES
+
 Nous connaissions déjà bien des façons d'employer
 
 Nous connaissions l'armée que nos maîtres lancent
@@ -1547,6 +1582,8 @@ mieux que ne l'ont fait nos professionnels en 1814,
 en 1815, en 1870, mais impossibles à utiliser contre les
 travailleurs, soit pour les fusiller, soit pour les affamer?
 
+EN HOLLANDE
+
 Le journal anarchiste Les Temps Nouveaux conte
 à l'histoire de deux conscrits hollandais qui refusèrent
 d'entrer à la caserne et de servir la patrie.
@@ -1559,6 +1596,8 @@ sacré, que le métier de soldat soit un « métier de Christ
 ; il croit au contraire, comme j'avais l'honneur dele soutenir récemment avec preuves à l'appui à M. le Curé-
 Archiprêtre de Sens, quele Christ a formellement défendu
 de tuer et qu'on ne saurait à la fois être un vrai chrétien et exercer le métier de tueur d'hommes. ConséFe. quent avec lui-même, Wendt refusa de se laisser dresd ser à tuer ses semblables. Pour lui prouver qu'il avait
+tort, un conseil de guerre le condamna à un an de
+prison.
 à Sa peine commencée, son pasteur — Wendt est protesgi tant, je crois — vint le trouver et lui expliqua — ce que
 j'ai aussi l'honneur d'expliquer ici même à M. l'abbé
 .. Olivier — qu'il y a deux façons d'interpréter le sermon
@@ -1617,8 +1656,8 @@ Se souffert dans leur chair ou dans leur cerveau, des vices
 4 de notre société, qui avaient trouvé cette société partine culièrement marâtre, sont sortis de la vie en claquant
 1" les portes et en brisant les vitres. Mais les procédés
 terroristes ne sont pas spéciaux aux anarchistes: tous
-. les partis, les catholiques, les royalistes, les républicains ont des exaltés qui y ont recours à l'occa-
-. Ce qui est propre à l'anarchie, c'est la confiance
+. les partis, les catholiques, les royalistes, les républicains ont eu des exaltés qui y ont eu recours à l'occasion, .
+Ce qui est propre à l'anarchie, c'est la confiance
 : qu'ont ses adeptes dans l'action individuelle, c'est leur
 passion à conformer leurs actes à leur idéal: « N'atten-
 , dez pas votre salut, disent les théoriciens de l'anarchie,
@@ -1699,6 +1738,7 @@ parmi les paysans, les cahiers n'intéressent rigoureusement que lui.
 Est-ce une raison pour qu'il interrompe un abonnement commencé au cours de la deuxième série? J'ai
 peur qu'il ne s'abuse, comme la plupart de nos amis
 communs, sur l'extension possible de la véritable
+propagande.
 Que dans un petit village il y ait un homme à qui les
 cahiers profitent, c'est un résultat que ma modestie
 trouve déjà considérable. Et s'il y avait beaucoup de
@@ -1725,9 +1765,10 @@ déjà considérable. Nous ne sommes pas des grands
 capitalistes d'esprits et de consciences. Nous ne sommes
 pas des grands propriétaires d'hommes. Sachons procéder par élaboration laborieusement lente. Sachons
 nous adresser aux esprits individuels, aux consciences
-; Notre abonné commun ne peut donner ses cahiers
+personnelles. Soyons modestes. ;
+Notre abonné commun ne peut donner ses cahiers
 "WA à lire aux paysans. D'abord il peut, il doit leur donner
-à lire le Jean Coste. I-a leur donner à lire les
+à lire le Jean Coste. I-a pu leur donner à lire les
 Courriers de Chine, l'histoire d'Hervé, le Danton même, À
 ; en les y aidant un peu, au besoin en les y aidant
 beaucoup. Il peut leur donner à lire nos Mémoires et
@@ -1821,6 +1862,7 @@ Bernard Lazare, avec Deshairs ou Lionel Landry, avec
 Jean Deck ou Pierre Quillard, avec Jaurès ou les
 adversaires de Jaurès.
 Il ne faut pas qu'il y ait de malentendu parmi nous
+sur ce qu'il y a d'urgent. Ce qu'il y a d'urgent, c'est
 de savoir ce que l'on dit. Ne recommençons pas le
 bourgeois pressé qui crie à son cocher: Allons, roulez,
 cocher, ventre à terre. — Mais monsieur, où allons-nous?
@@ -1848,7 +1890,7 @@ le trois cinquante. N'oublions pas qu'un sou de journal
 par jour fait dix-huit francs vingt-cinq au bout de
 ; l'année. Surtout ne laissons pas dire que les livres
 sérieux ne sont bons que pour les bourgeois, car alors,
-mon cher docteur, il faudrait être bourgeois, que
+mon cher docteur, il faudrait être bourgeois, vu que
 l'humanité n'est pas faite afin de réaliser le socialisme,
 et que c'est nous au contraire qui faisons le socialisme
 afin de réaliser l'humanité.
@@ -1904,17 +1946,21 @@ faits pour traiter, autant qu'on traite les questions.
 Mais nous serions peinés, vous et nous, que l'entente
 amicale si heureusement instituée entre nos deux
 administrations n'eût pas comme un reflet parmi nos
-: Nous publierons dans un prochain cahier la réponse
+amis communs.
+Je demeure :
+Nous publierons dans un prochain cahier la réponse
 ouverte que j'ai reçue de M. Gharles Guieysse à la
 3 » distinction que j'ai reconnue entre l'enseignement
 primaire et l'enseignement supérieur.
-Nous avons par les soins de Léon Deshairs une
+Nous avons eu par les soins de Léon Deshairs une
 à photographie de Tolstoi et Gorki se promenant ensemble
 Es. à Iasnaia Poliana. Cette photographie a été prise par
 *. une des filles de Tolstoi. Elle a été communiquée à
 Deshairs par le docteur Schlepianoff. Nous l'avons fait —
 reproduire à trois cents exemplaires. Nous la vendons
+deux francs.
 Nous publierons bientôt une lettre inédite de Tolstoi,
 Fe. adressée à Romain Rolland.
+Le Gérant : CnanLes
 Ce cahier a été composé et tiré au tarif des ouvriers syndiqués
 7 unes DE Sourses (E. PAYEN, administrateur), du Pont. —

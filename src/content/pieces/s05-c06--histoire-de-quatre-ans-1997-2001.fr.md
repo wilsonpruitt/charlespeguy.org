@@ -5,7 +5,7 @@ lang: fr
 title: Histoire de quatre ans, 1997-2001
 author: daniel-halevy
 isAvertissement: false
-wordCount: 25239
+wordCount: 25233
 ocrSource: "Archive.org s5cahiersdelaquinz06pg leaves 15-149, vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
 — Entrez ! répondit une voix grave.
@@ -62,7 +62,12 @@ Alors les démagogues trouvèrent autre chose : ils réclamèrent pour chaque jo
 
 Alors les foules signifièrent un désir nouveau : *L’Albumine gratuite !* crièrent-elles ; et deux usines sautèrent en une même nuit. Les socialistes commentèrent ce cri obscur. *Nationalisons l’albumine*, dirent-ils. Et ils déposèrent un projet de loi que la Chambre et le Sénat votèrent aussitôt. Le trust de Siméon Kohnson fut dépossédé sans indemnité, et l’albumine largement distribuée aux indigents.
 
-La mesure eut un succès heureux. Les distributions atténuèrent la férocité de la concurrence. L’État, directement intéressé à restreindre le nombre des indigents, utilisa les bénéfices du monopole pour tripler le corps des inspecteurs du travail, et appliquer avec rigueur la loi des six-six. D’autre part, les syndicats ouvriers reprirent quelque force et certains d’entre eux obtinrent les cinq-six ou les quatre-six. (1) La situation économique retrouva un peu de stabilité, et la vie devint tolérable.
+La mesure eut un succès heureux. Les distributions atténuèrent la férocité de la concurrence. L’État, directement intéressé à restreindre le nombre des indigents, utilisa les bénéfices du monopole pour tripler le corps des inspecteurs du travail, et appliquer avec rigueur la loi des six-six. D’autre part, les syndicats ouvriers reprirent quelque
+désignait le nombre des heures occupées, le deuxième le taux du
+
+salaire.
+
+force et certains d’entre eux obtinrent les cinq-six ou les quatre-six. (1) La situation économique retrouva un peu de stabilité, et la vie devint tolérable.
 
 (1) Telles étaient les abréviations courantes. Le premier chiffre désignait le nombre des heures occupées, le deuxième le taux du salaire.
 
@@ -393,8 +398,9 @@ Le malheureux semblait, effectivement, très effrayé. Il serrait un journal dan
 — Le personnel est presque toujours tempérant, interrompit Herdey. Il semble que le mal frappe exclusivement les dégénérés.
 
 — Les symptômes, poursuivit Tillier : chaleur interne, soif, gangrène des extrémités annoncée par des taches bleues sous les ongles... c'est singulier ! Cela me fait songer au travail de Vermorel. Monsieur de Bruyère, pour moi, je ne sais rien. Mais procurez-vous un ouvrage du docteur Vermorel, paru voici quinze jours, et intitulé : *Observations sur quelques cas récents de pathologie anormale.* Tout ce que vous y lirez concorde étrangement, et dans une certaine mesure annonce vos nouvelles d'aujourd'hui.
+jourd'hui. —
 
-— Mais n'avez-vous pas une appréciation générale ?
+Mais n'avez-vous pas une appréciation générale ?
 
 — Je peux seulement vous indiquer ce que Vermorel n'a pas écrit, mais ce qu'il dit en conversation : il croit possible qu'une maladie inconnue apparaisse et élimine durement les affaiblis que nous traitons dans nos hôpitaux. Un tel événement, monsieur, ne serait pas tout à fait un mal. La mort est une bonne éducatrice, — plus exactement, la peur de la mort.
 
@@ -673,6 +679,7 @@ Ainsi le fléau enveloppa toute l’humanité. Les trains ne circulèrent plus q
 Les tempérants valides travaillèrent pour sauver de la faim leurs camarades et les masses. Ils ne réussirent pas à prévenir les famines.
 
 Les habitants de Bellevue s’étaient dispersés ; Claire et Jean avaient été rejoindre Herdey à la cité hygiénique de Port-Royal. Vittoria était partie pour l’Auvergne, où elle était tombée malade. Peut-être elle était morte : Tillier, Marie ne savaient pas.
+vaient pas.
 
 Tillier ressentit les malaises qu’il avait éprouvés l’autre année, et reconnut les premiers symptômes du mal. Il voulut s’arracher à cette torpeur où il fonçait. Il essaya d’aider dans leur travail les quelques militants dont l’énergie et la santé faisaient vivre les habitants de Meudon. En peu de jours, il s’épuisa et dut se renfermer chez lui. Alors il tenta de fixer sa pensée sur les fins générales qu’il se souvenait avoir tant aimées : la culture de l’esprit et du caractère, honneur de la pauvre race des hommes. Il s’imposa de relire quotidiennement cinq pages de Marc Aurèle. La voix du grand empereur le toucha d’abord, puis cessa de le persuader. En vain il relisait : « Regarde au dedans de toi ; c’est au dedans de toi qu’est la source du bien, une source intarissable, pourvu que tu fouilles toujours. » Au dedans de lui-même il ne découvrait que le frémissement de ses hérédités malsaines, sa tête encombrée, ses fonctions difficiles, son haleine fétide. Tillier, renonçant à toute résistance, se laissa prendre par le mal. Pendant quelques semaines, sa sœur Marie le soigna. Puis elle fut elle-même atteinte.
 
@@ -1178,7 +1185,11 @@ Les gens lisaient quand le canon derechef tonna. La foule poussa une profonde ru
 
 L’adhésion de l’Espagne vint à une heure et demie ; celle de la France fut connue à deux heures. Les chants, les cris, étaient incessants ; la multitude prodigieuse. Tous les quarts d’heure, et par milliers, les trains amenaient des provinciaux, des Anglais, des Belges, qui aussitôt couraient vers les Champs-Élysées où ils accroissaient la joie en s’y mêlant.
 
-Claire et Vittoria, sorties pour un instant de la salle du Congrès, marchèrent sur l’avenue. Elles allaient, bras dessus bras dessous, avec une allure légère, et leurs physionomies étaient dilatées par un continuel sourire.
+Claire et Vittoria, sorties pour un instant de la
+
+nue
+
+salle du Congrès, marchèrent sur l’avenue. Elles allaient, bras dessus bras dessous, avec une allure légère, et leurs physionomies étaient dilatées par un continuel sourire.
 
 — Madame Schrader ! fit une voix.
 

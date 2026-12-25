@@ -5,25 +5,36 @@ lang: fr
 title: Mes cahiers rouges. I
 author: maxime-vuillaume
 isAvertissement: false
-wordCount: 13851
+wordCount: 10777
 ---
 4 3106
 
 Dans les dix-neuf cahiers de la septième série, année
 scolaire 1905-1906, nos cahiers ont publié:
 
+— CHARLES PÉGuy. — petit index alphabé-
+
 tique du catalogue analytique sommaire et table
 analytique très sommaire de la sixième série....... 1 »
 
 VII-3. — CnarLes PÉGUY. — notre patrie.......... 1 »
 
-VIl-7. — CHARLES PÉGUY. — les suppliants parallèles. — FRANÇOIS PorcHÉ. — les suppliants......... 92 »
+VIl-7. — CHARLES PÉGUY. — les suppliants parallèles. — FRANÇOIS PorcHÉ. — les suppliants......... 92
 
-l'enseignement supérieur en France. — 1......... 2 »
+— ANDRÉ SPIRE. — et vous riez............. »
 
-à l'enseignement supérieur en France. — II1...... 3 »
+l'enseignement supérieur en France. — 1......... 2
+
+— JÉRÔME ET JEAN THaRAuD. — les frères »
+
+à l'enseignement supérieur en France. — II1...... 3
+
+— GEORGES PicquART, lieutenant-colonel en »
 
 réforme. — de la situation faite à la défense militaire dela France....:..#102.1100b0 8 Rens
+
+— GABRIEL TRARIEUX. — Les Vaincus.
+Savonarole....
 
 VII-15. — les cahiers d''Arnold Scherer......... 2 »
 
@@ -41,6 +52,7 @@ et le prix de l'abonnement.
 . Nous mettons le présent cahier dans le commerce:
 neuvième cahier de la neuvième série: un cahier blanc
 de 84 pages; grand jésus: nous le vendons
+deux francs.
 
 Ï. — une journée
 à la cour martiale
@@ -66,6 +78,8 @@ sommaire, 1900-1904, de nos cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une image en bref, un raccourci,
 
+ne me RER
+
 une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
 dans l'ordre; il suffit de le lire pour trouver, à leur
 place, les références demandées.:
@@ -87,7 +101,7 @@ envieraient la concision.
 Oui, du moment que sa présentation au lecteur s'impose, ou du moins que nous la lui imposons, je crois
 bien qu'il se contenterait parfaitement de brèves indi-;
 cations comme celles-ci:
-« à Saclas, en Beauce, vingt-cinq ans avant la
+Né « à Saclas, en Beauce, vingt-cinq ans avant la
 guerre, d'un père franc-comtois. Fut l'élève, à SainteBarbe, d'Eugène Despois, l'auteur du Vandalisme révolutionnaire. Bachelier. Court passage à l'Ecole des
 Mines, puis, en 1869, débuts dans la petite presse d'opposition à l'Empire... »
 Mais cette manière expéditive, bonne pour les dictionnaires et les encyclopédies, convient moins à un
@@ -100,12 +114,15 @@ crête et battant des aïles!:
 Qu'elle était belle, cette pension Laveur, où fréquen_ tait Gambetta, où chantait Courbet, où grognait le père
 Toussenel, embêté par Vallès..., où buvaient les autres!
 Et brasserie de la rue Saint-Séverin, vous en souvenez-vous? Toute la Commune y germaït en Rigault,
+Ferré, Eudes, Longuet, Chardon, Lucipia, Lullier,
 Paget-Lupicin. Qui encore? Une barbe, Benjamin
 Flotte, qui s'emploiera en vain pour échanger les otages
 contre son vieil ami Blanqui; une figure de rhétorique,
 Rogeard, l'auteur des Propos de Labiénus; un futur
 député, Ordinaire, que sauvera de loubli, dix ans plus
 tard, son apostrophe à la Commission des grâces:
+Commission, d'assassins!….
+À Et le cabaret de la rue Dauphine, où Vermersch et
 Verlaine accordaient leurs violes...; car le terrible auteur des Incendiaires n'était, au fond, qu'un Rossel du
 Parnasse, impatient de gloire littéraire, comme l'autre
 l'était d'avancement au choix. Et la brasserie Müller,
@@ -128,12 +145,15 @@ avec Vallès encore, avec Courbet toujours, avec
 Vermersch, bien entendu, les poètes Glatigny, Lemoyne, Mérat et d'Hervilly, le dessinateur Félix Régamey, le graveur Cattelain, chef de la sûreté sous la
 Commune, Castagnary, le critique d'art, et Pierre
 Dupont, de la bouche de qui les chansons ne sortaient plus que comme des louis d'or d'un cofire en
+ruine.
 Et nous terminerons même, si vous voulez, la tournée, par une mention aux cafés, à tous les cafés du
 
 Rhin, Jeune-France, Salamandre enfin, dit Café des
 
 politiques, où venait parfois Vermorel. À
 Un autre lieu de rendez-vous mémorable était l'imprimerie de la rue du Jardinet, d'où partaient les brülots,
+
+d'où partaient La Rue de Vallès et Le Père Duchéne (le
 
 premier) de Maroteau (décembre 1869) dans lequel
 
@@ -158,7 +178,7 @@ l'étudiant d'à présent n'aspire qu'à se gourmer... C'est
 la jeunesse des Écoles. d'apprentissage du pouvoir.
 Deux ou trois autres torpilleurs de Maroteau, ayant -
 
-à le sort du Père Duchéne, Vuillaume fondait avec
+à eu le sort du Père Duchéne, Vuillaume fondait avec
 Passedouet, au mois de février 1870, la Misère, quoti-:
 dienne comme il convenait, comme il convient toujours,
 et qui vécut une semaine. Nous y retrouvons Sornet,
@@ -181,6 +201,7 @@ l'Empire de touché. Par exemple, il l'était bien. Il ne lui
 restait qu'une alternative: saigner Paris qui, au plébiscite, avait voté non en majorité, — ou saigner la
 
 - France. Il saigna la France. Mais ce fut lui qui en
+mourut.
 Maxime Vuillaume endosse l'uniforme comme tout le
 monde et, comme tout le monde, il est lieutenant d'em-
 ‘blée au 248°, le bataillon de Longuet. Actions d'éclat:
@@ -189,6 +210,7 @@ pressé, qui était de défendre Paris contre un gouvernement de la Défense nat
 jour son incapacité.
 C'est entre la capitulation et le 18 mars que Vuillaume
 fonda le Père Duchéne, avec Vermersch et Alphonse
+Humbert.
 Je n'ai pas à raconter l'histoire de ce brandon
 fameux: Vuillaume le fera mieux que moi. Et puis,
 mon amitié pour lui ne m'aveugle pas. Autant les excitations du Père Duchéne à la guerre civile me paraissent concevables, autant m'est insupportable le
@@ -200,6 +222,7 @@ le devoir de s'écorcher la bouche en parlant un
 langage que Blanqui, Delescluze, Pyat, Vallès, Varlin,
 Vermorel, Kilourens et tant d'autres, n'auront pas )
 besoin d'appeler à leur aide pour se faire entendre des
+faubourgs.
 L'expression: descendre au peuple, m'agace. Elle
 évoque à mes yeux des amateurs passant une blouse et
 chaussant de grandes bottes, pour pénétrer dans les
@@ -207,6 +230,7 @@ chaussant de grandes bottes, pour pénétrer dans les
 
 bien mis, et le père Delescluze prenant un bain avant.
 d'aller mourir, en redingote, chapeau de soie et bottines;
+vernies, ;
 Son verbe encanaillé prête aux vitupères du soi-;
 disant marchand de fourneaux quelque chose de factice,
 de complaisant, de ravalé, un déguisement puéril.
@@ -220,6 +244,7 @@ Ce qui irritait Barbey d'Aurevilly, quand il entendait
 la Bordas chanter La Canaille, c'était surtout que celleci fût chantée par une femme en robe de velours noir à
 traîne et en torsade d'or. La discordance l'offusquait
 beaucoup plus que le refrain. J'en pense autant du Père
+Duchéne renouvelé.
 Entendez-moi bien, mon cher Vuillaume: renouvelé.
 Car je vous vois venir avec vos références. Vous allez
 me donner le change en me citant l'opinion qu'à deux
@@ -243,7 +268,8 @@ on ne se rappellera plus quelles mains ont tenu les
 plumes, — où l'on reconnaïîtra esprit, originalité, éloquence même, peut-être la seule véritable éloquence de
 la Révolution, aux Père Duchêne et surtout à Hébert. »
 Et dans leur Journal, après un diner-de Magny, lès!
-« Il nous vient un dégoût, presque un mépris des
+Goncourt redoublent : «
+Il nous vient un dégoût, presque un mépris des
 dineurs de Magny. Penser que c'est la réunion des
 esprits les plus libres de France, et cependant, en dépit
 de l'originalité de leur talent, quelle misère d'idées bien
@@ -252,20 +278,21 @@ sensations propres, et quelle absence de personnalité,
 de tempérament! Chez tous, quelle peur bourgeoise de
 excessif! Ce soir, nous avons failli nous faire lapider
 pour soutenir que Hébert, l'auteur du Père Duchéne —
-que du reste personne de la table n'a — avait du
+que du reste personne de la table n'a lu — avait du
 talent. Sainte-Beuve a professé que la preuve qu'il n'en
 avait pas, c'est que ses contemporains ne lui en avaient
 pas reconnu. »
-Je souscris, cela de soi, au jugement des Goncourt, mais ne vous hâtez pas d'inférer de ma sévérité pour les petits-fils d'Hébert, qu'elle me met en
+Je souscris, cela va de soi, au jugement des Goncourt, mais ne vous hâtez pas d'inférer de ma sévérité pour les petits-fils d'Hébert, qu'elle me met en
 contradiction avec moi-même,
 L'apologiste des Hébertistes, Gustave Tridon, de
 
 son côté, fort bien répondu aux détracteurs de son
+héros : «
 
-« Que voulez-vous? Il avait vendu des contremarques
+Que voulez-vous? Il avait vendu des contremarques
 sur le boulevard! »
 
-Lequel d'entre vous trois, Vuillaume, eût faire
+Lequel d'entre vous trois, Vuillaume, eût pu faire
 admettre en sa faveur les mêmes circonstances atténuantes? Aucun. Voilà le grief. Il eût été préférable de
 laisser au geai sa plume, qui n'était ni la vôtre, ni celle
 de Vermersch, ni celle d'Humbert, fils du Tiers comme
@@ -294,6 +321,8 @@ lamnistie, alla, peu de temps après, en Russie, explorer
 (1) Liberté (de Bruxelles), 25 mai au 29 juin 1875.
 
 le bassin houiller du Donetz, pour une Société de dynamite, et, rentré définitivement à Paris, en 1887, devint
+le secrétaire de rédaction de Clemenceau, à La
+Justice.
 
 Il n'a pas quitté la presse depuis. Il collabore au
 Radical, et c'est à l'Aurore, lannée dernière, qu'il
@@ -304,7 +333,7 @@ substance dans les pages qui suivent. (1)
 Il y a longtemps que j'insistais auprès de Maxime
 Vuillaume pour qu'il réunît et complétât ses souvenirs
 d'un témoin militant de la Commune. J'insistais depuis
-que j'avais l'épisode de la cour martiale, cette émouvante déposition d'un condamné qui vit la mort d'aussi
+que j'avais lu l'épisode de la cour martiale, cette émouvante déposition d'un condamné qui vit la mort d'aussi
 près que Dostoïewsky, mais commua lui-même, par
 l'évasion, sa peine en celle de dix années d'exil. Et j'insistais encore quand Un peu de vérité sur la mort des
 otages m'eut confirmé dans l'estime que j'avais pour un
@@ -355,6 +384,7 @@ récits de Vuillaume, la fâcheuse initiale suivie de points,
 désignant un personnage auquel l'auteur croit devoir
 faire la charité de l'anonymat, mais ce scrupule est
 insuffisant pour imprimer un caractère provisoire à des
+documents passés au crible.
 ce que Vuillaume a entendu, noté, contrôlé, plus tard.
 Je connais sa méthode de travail. Il ne donnerait pas le
 témoignage direct de l'homme sincère qui lui dit:
@@ -370,16 +400,18 @@ Vous auriez tort également de chercher dans ces
 Souvenirs une peinture à la brosse de l'insurrection.
 Voyez-la plutôt exprimée par cet enragé, resté seul,
 accroupi dans un kiosque à journaux de la rue de
-Rennes, et tiraïllant de sur la gare de Montparnasse
+Rennes, et tiraïllant de là sur la gare de Montparnasse
 au pouvoir des Versaillais. Et considérez, par ailleurs,
 cet étonnant Paget-Lupicin pêchant tranquillement à la
 ligne dans les cagnards » de l'ancien Hôtel-Dieu, tandis que la Préfecture de police flambe et que l'armée
 de l'ordre, meute excitée, chasse aux alentours.
 La pêche à la ligne semble être, de toutes les oceupations, celle qui permet le mieux à l'amateur de
+s'isoler.
 
 Dans les papiers d'elle que je possède, une femme de
 lettres et d'action que Vuillaume a bien connue et qui
 partagea volontairement le sort des proscrits, André
+raconte ceci :
 
 Le 4 septembre, emportée avec Louise Michel par
 des vagues humaines vers le Corps législatif, elle apercevait, sur le quai des Tuileries, une rangée de pêcheurs
@@ -452,6 +484,7 @@ Et, montrant sa vareuse trouée et souillée:
 une journée
 nous sommes foutus. Plus de chefs. La mère et les
 petits pleurent à la maison. J'en ai assez, je vous
+dis.
 
 Tristement, l'homme baisse la tête. Il arrache à la
 hâte la large bande rouge de son pantalon, qui peut
@@ -471,9 +504,10 @@ sombre. Je crois bien qu'il m'a parlé de Saint-Sulpice,
 d'où quelqu'un arrive, et où l'on a tout passé par les
 armes: prisonniers réfugiés dans la cour du séminaire,
 blessés cloués sur leur lit d'ambulance, pêle-mêle avec!
+le médecin.
 
 La fusillade a cessé. Le quai est toujours à nous. Si
-nous nous reposions? Depuis deux jours je n'ai pas
+nous nous reposions? Depuis deux jours je n'ai pas eu
 une minute de sommeil. Le matin, j'ai voulu m'étendre
 sur le balcon d'une maison amie, rue Gay-Lussac. Les
 balles m'en ont délogé. Je me suis assis à l'intérieur sur
@@ -489,8 +523,10 @@ reliure d'un livre de la bibliothèque. IL m'a semblé que
 cela venait du clocher de léglise Saint-Jacques.
 Méfiez-vous, en ces jours de lutte, des clochers.
 
+pantalons rouges
+
 Si nous entrions dans ce petit hôtel, proche de la
-fontaine Cuvier.… Nous sommes cinq ou six qui avons
+fontaine Cuvier.… Nous sommes là cinq ou six qui avons
 fait le même projet. A dix heures, tout est toujours
 silencieux. Certainement la troupe elle aussi, besoin
 de bivouaquer après la bataille. Nous avons la nuit devant nous.
@@ -554,9 +590,10 @@ Et mon képi au double galon d'argent! Il me faut
 une autre coiffure. Ma foi, sonnons le garçon. Il n'y a
 pas autre chose à faire.
 Brave homme de garçon! Il a déjà deviné, avant
-même que je l'aie interrogé. Vite il me chercher
+même que je l'aie interrogé. Vite il va me chercher
 son chapeau rond à lui.
 — Monsieur, ils sont descendus toute la nuit, me ditil rapidement, étouffant sa voix. Il y en a plein le jardin. Moi, j'ai déjà jeté ma vareuse et tout le reste.
+dort.
 Nous sortons, l'ami qui est venu me retrouver dans
 ma chambre, et moi. Le cœur me bat certainement
 ; quand je mets le pied sur la première marche.
@@ -566,10 +603,12 @@ rient, et qui me barrent le chemin, j'avise, en attendant qu'ils m'aient fait pl
 blondinette de trois ou quatre ans dont je caresse
 les boucles folles, comme si j'étais un habitué de la
 maison. Allez donc me prendre avec cela pour un
-Tridon A à membre de la Commune (5° arrondissement). Auteur des Hébertistes. à Dijon en 1841, député (démissionnaire) à l'Assemblée de Bordeaux. Mort à Bruxelles (1891).
+insurgé.…
+Tridon A à membre de la Commune (5° arrondissement). Auteur des Hébertistes. Né à Dijon en 1841, député (démissionnaire) à l'Assemblée de Bordeaux. Mort à Bruxelles (1891).
 
 1 une journee
-— Nous remontons au quartier, hein? dis-je à l'ami
+pavés maudits —
+Nous remontons au quartier, hein? dis-je à l'ami
 qui m'accompagne.
 Au tournant de la rue Lacépède, nous jetons un regard à l'intérieur de la Pitié dont le portail est grand
 ouvert. Je voudrais bien revoir l'interne, lui demander
@@ -584,15 +623,18 @@ Partout des lignards, des chasseurs, ceux que j'ai vus
 
 4 la veille, avant l'attaque du Panthéon, derrière les grilles
 du Luxembourg et devant la barricade de la rue
+Soufflot.
 
 Les débits en sont pleins. Ils trinquent bruyamment
 sur le zinc, faisant sonner le fusil sur le parquet, jetant:
 les pièces blanches, la ceinture bourrée de revolvers.
 
-à Nous arrivons à la rue de la Vieille-Estrapade.
+à Nous arrivons à la rue de la Vieille-Estrapade. Là
 une barricade. Deux ofliciers à brassard et capote
+grise. —
 
-— Allons! allons! crient-ils aux passants, qu'on me
+Allons! allons! crient-ils aux passants, qu'on me
+ça. Et vite.
 Il faut prendre son pavé, le jeter dans le fossé plein
 d'armes et d'uniformes.
 — Faut-il aussi que je prenne le mien! dit subitement
@@ -615,13 +657,14 @@ poudre, rouges de sang, trottoirs semés de mille choses
 diverses jetées la nuit par les fenêtres. Il faut se hâter
 de se débarrasser de tout ce qui pourrait rappeler, aux
 yeux des perquisitionneurs, que l'on a touché, de près
+ou de loin, à la Commune.
 Un coup d'œil sur la place du Panthéon. Debout,
 devant pilier de la mairie, deux officiers lisent
 l'affiche de Delescluze (1) appelant le peuple aux armes.
 Je suis assez près du groupe pour la reconnaître. Je
 voudrais m'avancer encore, entendre ce qu'ils disent.
 Mais je recule d'horreur. Dans l'encoignure, qui se dé-
-Delescluze (Charles). Membre de la Commune (19° arrondissement). Délégué à la guerre (11 mai). Tué à la barricade du boulevard Voltaire (25 mai). à Dreux en 1809. Député (démissionnaire)
+Delescluze (Charles). Membre de la Commune (19° arrondissement). Délégué à la guerre (11 mai). Tué à la barricade du boulevard Voltaire (25 mai). Né à Dreux en 1809. Député (démissionnaire)
 à l'Assemblée de Bordeaux.
 
 ù une journée
@@ -633,13 +676,17 @@ Sur les marches du Panthéon, des soldats. Sur la
 place des soldats encore. Au milieu, un marin qui crie
 et chante en brandissant je ne sais quoi dans son bras
 levé. Il me semble que c'est un corsage déchiré de
+femme...
 
 De la petite rue qui longe la bibliothèque SainteGeneviève débouche un détachement de lignards. Une
 cinquantaine de prisonniers au milieu d'eux. Des
+femmes suivent.
 
 Rue Saint-Jacques, adossé à la devanture de cet établissement de liquoriste connu sous le nom de « Académie le cadavre d'un vieux à barbe blanche, encore
 
-Il est depuis la veille — ou depuis la nuit. Ses jambes
+revêtu de sa vareuse de fédéré.
+
+Il est là depuis la veille — ou depuis la nuit. Ses jambes
 étendues sont rouges de sang,
 
 Je redescends vers le boulevard. Il est tout pavoisé de
@@ -650,10 +697,12 @@ parlant haut, le visage allumé.
 La chaussée déborde de militaires de toutes armes.
 
 Rue des Écoles, beaucoup de monde devant le grand
-terrain vague où s'élève maintenant la nouvelle Sorbonne. J'ai plus tard qu'on y fusillait.
+terrain vague où s'élève maintenant la nouvelle Sorbonne. J'ai su plus tard qu'on y fusillait.
 
 Je croise un fourgon qui marche au pas. La porte
 d'arrière est ouverte. Il est plein de cadavres.
+
+Au coin de la rue Racine et de la rue de l'École-de- à
 
 Médecine, les deux barricades qui défendaient l'entrée
 du boulevard Saint-Michel, sont éventrées. Au fond du
@@ -667,6 +716,7 @@ Le café Soufflet est dévasté. La veille, lors de lattaque de la rue des Écol
 canon. Il a fallu, pour le pointer sur la barricade qui
 fermait la rue Saint-Jacques, crever la devanture. Le
 canon est encore là, au milieu des tables empilées, des
+murs écorchés.
 
 Les trottoirs sont jonchés de feuillage et de branches,
 coupés net par les projectiles.
@@ -682,6 +732,7 @@ la mort, on a planté des goulots de bouteilles, des
 Les estafettes se succèdent à tout instant, filant au
 grand galop de leur monture. Un fusilier marin passe,
 à cheval, le fusil en travers de la selle, portant, accroché à sa ceinture, un képi de commandant fédéré, au
+quadruple galon d'argent.
 
 Je me sens saisir le bras. C'est un ami, Henri Bellenger, rédacteur au Cri du Peuple de Vallès. (1)
 
@@ -710,7 +761,9 @@ Le soldat à son revolver levé. Il continue:
 
 — Alors, tu te rends, c'est bien vrai.
 
-— Allons, c'est bien, tourne-toi.
+— Oui, oui. —
+
+Allons, c'est bien, tourne-toi.
 
 Le vieux se tourne et tombe pour ne plus se relever.
 
@@ -722,10 +775,11 @@ grilles. Contre la grande barricade de la place, y
 en a des tas. Il y en a aussi en bas des escaliers
 de pierre qui mènent à la rue Jean-de-Beauvais. Après
 la prise de la rue Saint-Séverin, les fédérés, réfugiés dans l'église, ont tous été fusillés. Ils sont encore
-au carrefour. En passant rue Saint-Jacques j'ai
+au carrefour. En passant rue Saint-Jacques j'ai vu
 dans un angle deux femmes fusillées, dont l'une avait
 
 encore, fichée dans sa chevelure brune, une cocarde
+rouge.
 
 Et, baïssant la voix:
 
@@ -757,11 +811,12 @@ Nous longeons la rue de Tournon et ensuite la rue
 de Vaugirard, filant vite et sans trop regarder autour de
 nous.
 
-(1) Longuet (Charles), membre de la Commune (seizième arrondissement). à Caen (1841). Mort à Paris (1903). Sous le Siège,
+(1) Longuet (Charles), membre de la Commune (seizième arrondissement). Né à Caen (1841). Mort à Paris (1903). Sous le Siège,
 chef élu du 248° bataillon (cinquième arrondissement).
 
 (2) Rogeard (Auguste), membre de la Commune (na pas siégé,
 démissionnaire après son élection). Auteur des Propos de Labiénus
+(1865). Né à Chartres (1820). Mort à Paris (1896).
 
 une journée
 A peine avons-nous dépassé la porte du Petit Luxembourg, aujourd'hui l'hôtel de la présidence du Sénat,
@@ -771,9 +826,12 @@ de nous:
 — Où allez-vous comme ça?
 — Mais, nous allons... nous allons nous promener.
 — C'est bien, c'est bien. Entrez d'abord ici avec
+nous.
 Et deux hommes de police, porteurs du brassard tricolore, nous poussaient dans la cour déjà grouillante
 de prisonniers.
 Nous étions à la Cour martiale.
+
+Citoyen !
 
 La cour du Sénat — la petite cour qui s'ouvre sur la
 rue de Vaugirard, et non la grande cour d'honneur qui
@@ -787,6 +845,7 @@ sergent-major, auxquels il semble donner des ordres.
 Du doigt, il indique les bosquets qui font, à l'extrémité
 de la cour, comme un grand rideau vert. Je ne saurai
 que tout à l'heure quel effroyable spectacle cache ce
+rideau infâme.
 
 Un feu de peloton éclate à droite. J'ai la sensation
 rapide que cela a été tiré tout près de moi, peut-être
@@ -796,7 +855,8 @@ sens pousser par l'épaule, d'une main solide et pesante,
 
 une journée
 certainement cette même main qui m'a empoigné ilya
-— Allons, allons! Qu'on ne traîne pas...
+deux minutes. —
+Allons, allons! Qu'on ne traîne pas...
 Nous sommes tous deux dans une petite salle obscure,
 où, confusément, je sens que s'agitent des choses mystérieuses et cruelles. Je n'ai pas besoin d'ouvrir longtemps les yeux pour que, rapidement, se détache, pour
 . ne jamais plus me quitter désormais, une vision d'horreur et de sang.
@@ -808,7 +868,7 @@ Je suis debout, attendant je ne sais quoi. L'homme au
 brassard nous a quittés. Il ne nv'a rien demandé. A mon
 ami non plus. Pourquoi diable nous at-il donc mis la
 main au collet? Certainement nous n'étions pas dénoncés d'avance. Il ne nous connaissait ni l'un ni l'autre.
-C'est une erreur, et bien sûr, dès que nous allons donner nos noms — de faux noms comme de juste — on
+C'est une erreur, et bien sûr, dès que nous allons donner nos noms — de faux noms comme de juste — on va
 nous rendre à la liberté.
 Devant moi, j'aperçois mon homme au brassard qui
 revient. Il se dirige vers nous. Il est seul. Un autre, porteur comme lui du ruban tricolore, le rejoint. Ils entrent.
@@ -818,18 +878,19 @@ L'un d'eux a même une bonne grosse face réjouie,
 avec une tignasse brune toute frisée, et de gros yeux
 noirs de caniche. L'autre, blond, est plus dur de visage,
 avec une moustache en croc, qui le fait ressembler à un
+gendarme déguisé.
 
 Ce gendarme, je ne lui parlerai jamais. Mais l'autre?
 Si j'essayais? Précisément, il s'approche. C'est lui qui
 prend la parole
 — Qu'est-ce que vous avez là, au bras?
 — C'est un brassard de la Convention de Genève.
-— Qu'est-ce que c'est que? Connaïs pas ce brassard.
+— Qu'est-ce que c'est que? ça Connaïs pas ce brassard.
 Pour lui, bien sûr, il n'y a pas d'autre brassard, que.
 celui qu'il porte fièrement à la manche de sa redingote
 noire, une redingote ample, toute neuve, qui lui donne
 l'air pacifique et cossu d'un compagnon du devoir. Ce
-mot de Genève l'a du reste embêté. Je l'ai à son
+mot de Genève l'a du reste embêté. Je l'ai vu à son
 froncement de sourcils. Genève? Genève? Il ne doit
 pas être bien ferré sur la géographie.
 — Allons, décidément, qu'est-ce que c'est que ça?
@@ -843,9 +904,12 @@ Ah, ce qu'il bondit, mon homme!
 rage qui le fait presque écumer. Ah! tu es de l'Internationale! Ah! nom de Dieu!
 Et il se retourne, triomphant, vers les gendarmes, que
 je vois, assis sur les banquettes, donner des signes
+d'approbation.
 Et il gueule:
+— L'Internationale !
 Je veux répliquer. J'essaye de plaider ma cause. De
-— Mais, citoyen, dis-je doucement, l'Intern…
+quelle façon, hélas! —
+Mais, citoyen, dis-je doucement, l'Intern…
 — Citoyen! citoyen! Ah! nom de Dieu! ça, c'est Luxembourg.
 
 une journée
@@ -855,7 +919,7 @@ Et d'une formidable poussée de sa large patte, le bon
 caniche de tout à l'heure, subitement enragé, m'assied
 sur la banquette, où je m'écrase, vaincu, atterré.
 D'un geste violent l'homme au brassard ajoute:
-— Et soignez-le, celui-là. doit être un bon!:
+— Et soignez-le, celui-là. Ça doit être un bon!:
 entre les deux gendarmes
 À cette apostrophe, deux gendarmes se détachent de
 la longue banquette où ils font comme une grosse tache
@@ -871,9 +935,11 @@ pointe un semblant de moustache, pas l'air d'un insurgé
 du tout, qui diable n'eût reconnu! Mais maintenant c'est
 une autre affaire. Me voici signalé. J'ai appelé cet à
 homme « citoyen ». Je ne puis être autre chose qu'un
+dangereux coquin... Citoyen ! Quelle mauvaise habitude
 nous avons prise vraiment pendant le siège! Sapristi!
 Pourquoi ma langue a-t-elle fourché... Et dire que ma
 peau se trouve compromise par un seul mot, trois
+simples syllabes.
 Comment sortir de 2...
 Il est à peu près dix heures. Je n'ai rien pris depuis
 
@@ -881,6 +947,7 @@ la veille. Voici quatre grandes heures que je cours les:
 rues. Et avec quelles émotions! Je revois un instant
 : devant moi le cadavre du fédéré de la barricade de la
 rue Racine, et, alignés, les cadavres insultés de la place
+Saint-Michel.
 
 Un feu de peloton coupe mes rêveries.…
 
@@ -911,8 +978,10 @@ retrouverait ce nom:
 
 « Langlois, arrêté rue de Vaugirard, neuf heures du
 matin, jeudi 25 mai, interrogé à une heure. Envoyé à la
+queue. »
 
 J'expliquerai plus loin cette expression: « Envoyé à
+la queue
 
 A la cour martiale du Luxembourg, c'était la mort,
 
@@ -921,12 +990,14 @@ ma montre
 Je ne puis encore prévoir la sentence. Tout ce que je
 puis faire, c'est de bâtir dans ma cervelle un plan de
 sauvetage. Ai-je sur moi quelque chose qui puisse me
+dénoncer? Car on va me fouiller. Et je repasse dans
 ma mémoire le contenu de mes poches. Mes cartes de
 la Commune, je les ai déchirées ce matin même avant
 de sortir l'hôtel de la rue Cuvier, où j'ai passé la nuit.
 Je n'ai point d'autres papiers. De ce côté je suis tranquille.
 Subitement, je sens comme un fer rouge me brûler à
-— Ma montre! ma montre de cuivre, que j'ai dans
+la gorge. —
+Ma montre! ma montre de cuivre, que j'ai dans
 ma poche de gilet! C'est toi qui vas me dénoncer,
 montre de malheur...
 Huit jours auparavant, j'ai acheté une montre, une
@@ -938,6 +1009,7 @@ Commune, foutre! C'est ma condamnation certaine.
 Qui me délivrera de cette montre?
 Comme je l'arracherais avec joie de mon gousset!
 Comme je l'écraserais sous mes pieds! Comme je la
+en mille morceaux !
 Mais, je suis pris entre mes deux gendarmes, prison-
 ; nier, réduit à limmobilité. Allez donc mettre la main à
 la poche, tirer cette montre? Et où la jeter? On la ramasserait. On lirait l'inscription dénonciairice.
@@ -948,6 +1020,7 @@ dans ma main, je passe le bras derrière le dos, je
 lallonge jusqu'à la banquette, et, avec un battement
 de cœur, lentement, silencieusement, j'ouvre la main.
 La montre s'échappe. Elle est tombée... Moi seul ai entendu un petit bruit sec... Personne n'a sourcillé autour
+de moi...
 
 Oh! la brave, l'excellente montre, que je maudissais
 tout à l'heure! Elle ne m'en a pas voulu d'avoir bossué
@@ -1033,9 +1106,12 @@ frissonner et rire en même temps...
 — Ah! monsieur l'aumônier, monsieur l'aumônier,
 cria l'homme en brandissant l'hamecçon, les salauds,
 voilà ce qu'ils voulaient cependant nous foutre dans le
+ventre !
 
 Le prêtre eut un sourire. Approbation ou dédain de
 la grotesque sortie du mouchard imbécile. Il sortit
+
+je le vis traverser la cour.
 
 le Prévôt
 
@@ -1056,6 +1132,7 @@ s'assit de nouveau à terre, et, déboutonnant son corsage, offrit le sein à so
 en silence, sans un cri, heureux dans cet enfer.
 
 Midi. Les douze coups de l'horloge du Luxembourg
+se détachent. Je songe à ma montre. J'ai envie de la
 ramasser, de voir si elle est à l'heure. Cela me donne un
 
 É éclair de gaieté. Vrai, je les ai bien foutus dedans, mes
@@ -1074,7 +1151,8 @@ siège. C'est le général de Cissey. (1) Gras, court, les.
 cheveux gris en brosse, il sangle son ceinturon, et, se
 
 (1) Cissey (Courtot de), général de division (1871), commandant le
-2° corps de l'armée de Versailles. Ministre de la guerre. à Paris
+2° corps de l'armée de Versailles. Ministre de la guerre. Né à Paris
+en 1810. Mort en 1882.
 
 retournant, fait un signe de la main à un groupe qui
 franchit le seuil.
@@ -1122,7 +1200,8 @@ pas encore, je l'avoue, à la fusillade.
 Le bras appuyé sur leur arme, indifférents, les soldats
 nous regardaient l'un après l'autre. A... était près de
 moi. Nous avions tous deux conservé nos brassards
-— Tu sais, me dit tout bas A..., nous sommes médecins.… étudiants. Je dirai les noms de mes professeurs,
+blancs à croix rouge. —
+Tu sais, me dit tout bas A..., nous sommes médecins.… étudiants. Je dirai les noms de mes professeurs,
 si l'on voulait aller aux renseignements.
 — Oui répondis-je, mais moi... Je ne suis pas étudiant
 en médecine... Tes nrofesseurs ne me connaîtront pas.
@@ -1130,9 +1209,12 @@ Et je sentis que l'espérance s'envolait. Cet officier de
 gendarmerie devant qui j'allais passer m'avait pas Pair
 d'un imbécile. Il verrait bien tout de suite que je ne suis!
 Mini médecin, ni même étudiant en médecine. Et alors?
+Alors ?
 Les soldats avaient fait demi-tour. Ils se dirigeaient
 avec nous vers la salle du jugement.
 Quelques pas encore, et j'allais être en face du tribunal.
+
+III
 
 devant le tribunal,
 
@@ -1144,6 +1226,7 @@ capitaine, ce qui ne l'empêche pas de tenir entre ses
 mains notre liberté et notre vie. Je le regarde tout à
 mon aise, le prévôt. Le signalement que j'en donne ici
 est exact, je le jure. Je l'ai tracé un mois à peine après
+avoir échappé au peloton d'exécution.
 
 Le prévôt du Luxembourg — celui du moins qui remplissait cet office dans la journée du jeudi 25 mai 1891 —
 était un homme d'une quarantaine d'années, haut sur
@@ -1164,6 +1247,7 @@ l'oreille.
 Subitement, abaïssant son regard sur notre groupe, et
 fixant un homme en vareuse de fédéré, dont les galons
 ! et les passementeries avaient été arrachés:
+— Qu'on l'emmène !
 Et après une courte pause, s'adressant au voisin:
 — Allons, à vous... Où avez-vous été arrêté?
 — Rue Saint-Jacques, ce matin...
@@ -1172,10 +1256,12 @@ Et après une courte pause, s'adressant au voisin:
 — Rien? repartit le prévôt. Vous ne travailliez pas?
 Entendu... Allons, emmenez-le.
 C'était tout linterrogatoire.
-— Videz vos poches.
+Quelquefois : —
+Videz vos poches.
 Et deux agents s'approchaient, l'un tenant le bras du
 prisonnier, l'autre fouillant, jetant sur la table du tribunal ce qu'il rencontrait, un couteau, une clef, un
 portefeuille ou un livret, de la menue monnaie, un
+journal.
 Cette table du jugement était encombrée d'objets
 disparates, pêlé-méle. Deux ou trois képis d'officiers
 fédérés, des revolvers, des livres.
@@ -1199,7 +1285,7 @@ et aveuglant, je venais de reconnaître le sabre de commandant de mon ami Gustav
 quitté la veille au Panthéon.
 
 — Cest bien le sabre de Maître, me dis-je. Je l'ai
-quitté hier, vers quatre heures. Il a être cerné avec
+quitté hier, vers quatre heures. Il a dû être cerné avec
 ses hommes en faisant le dernier coup de feu... Fusillé
 contre le mur le plus voisin... Quelque soldat aura pris
 son sabre et l'aura apporté ici comme un curieux trophée, pour en faire hommage à l'un de ses chefs, le
@@ -1218,7 +1304,8 @@ bataillon des Enfants du Père Duchéne. Ce bataillon était caserné à
 la Cité, aujourd'hui la préfecture de police.
 
 un sabre de gendarme ou de cavalier tué pendant la
-- Mais non, c'est bien le sabre du chef de notre bataillon des Enfants du Père Duchéne. C'est bien sa
+bataille. -
+Mais non, c'est bien le sabre du chef de notre bataillon des Enfants du Père Duchéne. C'est bien sa
 coquille dorée, sur laquelle se détache une large et
 bautaine fleur de lys. Si je pouvais tirer du fourreau la
 lame richement gravée, je ferais lire au prévôt cette
@@ -1248,7 +1335,7 @@ que je vois encore, dans la cour de la caserne, étalant
 sur sa poitrine la rangée de médailles attestant ses glorieux services. Samson avait été pris à la Croix-Rouge
 et fusillé.
 
-Un soldat du peloton avait s'emparer du sabre,
+Un soldat du peloton avait dû s'emparer du sabre,
 et l'apporter à la Prévôté militaire du Luxembourg.
 
 Les condamnés défilaient. J'écoutais les interrogatoires. Toujours les mêmes, rapides, inexorables.
@@ -1258,13 +1345,18 @@ Les condamnés défilaient. J'écoutais les interrogatoires. Toujours les mêmes
 — Chez moi. Cette nuit. Je ne sais pourquoi.
 
 Le prévôt levait les yeux. Invariablement, sans autres;
+explications : —
 
-— Qu'on lemmène à la queue!
+Qu'on lemmène à la queue!
 
 Ou, plus simplement, avec un regard vers la porte où
+quatre soldats se tenaient.
+
+— A la queue!
 
 Une femme fut poussée à la barre de cet effroyable
 tribunal. La barre était une barrière hâtivement installée, quelques planches neuves et nues où les clous
+brillaient.
 
 La femme resta droite en face du prévôt. Elle fixa le
 capitaine de ses yeux largement ouverts:
@@ -1286,8 +1378,9 @@ resté dans ma mémoire) et vous demeurez rue Malebranche!
 Je ne sais pas.
 — Il s'est battu?
 Je ne sais pas, monsieur... Je ne sais pas... répondait de plus en plus bas la jeune femme.
-: — Enfin, vous ne l'avez pas depuis ces jours
-; La jeune femme sentait s'enfoncer de plus en plus le:
+: — Enfin, vous ne l'avez pas vu depuis ces jours
+derniers ! ;
+La jeune femme sentait s'enfoncer de plus en plus le:
 fer dans plaie. Le prévôt ne la quittait point du regard.
 — Allons! Avouez, avouez, disait le greffier.
 — Je ne sais pas, reprenait toujours Faccusée. Je ne
@@ -1299,8 +1392,8 @@ On emmena la jeune femme. Je la vis partir, s'en
 aller entre les soldats. C'était à mon tour de m'accouder à la barre du tribunal.
 à la queue
 — Ce sont deux étudiants, dit l'homme au brassard
-tricolore, qui se tenait près de nous. J'ai ce qu'ils
-avaient au bras. m'a paru suspect. Et puis, ils m'ont
+tricolore, qui se tenait près de nous. J'ai vu ce qu'ils
+avaient au bras. Ça m'a paru suspect. Et puis, ils m'ont
 semblé tout effrayés quand je les ai abordés.
 — Où les avez-vous pris? demanda le prévôt.
 
@@ -1322,7 +1415,11 @@ l'armée et ceux de la Commune.
 
 — Vous n'êtes point médecin de l'armée?
 
-— Vous êtes resté à Paris sous la Commune?
+— Non... Mais. —
+
+Vous êtes resté à Paris sous la Commune?
+
+— Oui...
 
 Le prévôt se pencha à l'oreille de l'assesseur en manchettes. Ils semblèrent se concerter un moment. Et le
 capitaine, s'adressant toujours aux agents:
@@ -1344,18 +1441,19 @@ environ une heure. Le désordre y était encore plus
 bruyant que lorsque je l'avais traversée pour la preune journée
 mière fois, après notre arrestation. Des soldats débraillés, des officiers en tenue de campagne, des agents à
 brassard, des groupes d'inconnus lamentables, parqués
-et là, et dont on entrevoyait les faces hâves derrière
+ça et là, et dont on entrevoyait les faces hâves derrière
 les faisceaux des fusils.
 
 Nous tournâmes à gauche. Un spectacle inoubliable
+m'apparut brusquement.
 
 Parqués entre un long mur et la limite des bosquets, une masse d'hommes qu'entouraient des soldats.
 
 A notre arrivée, les rangs s'ouvrirent et se refermèrent aussitôt sur moi.
 
-C'était ce que le prévôt appelait la queue.
+C'était là ce que le prévôt appelait la queue.
 
-J'avais à peine le temps de me ressaisir, qu'un
+J'avais à peine eu le temps de me ressaisir, qu'un
 peloton arrivait d'un pas tranquille, le fusil sur l'épaule.
 Les quatre lignards s'arrêtèrent à la tête du groupe,
 parlementèrent rapidement avec les soldats qui formaient barrière, et j'entendis distinctement, à deux pas
@@ -1371,6 +1469,7 @@ J'entendis un ricanement sonore.
 
 , nom de Dieu de Commune, elle vous a tout de même
 foutu dans la mélasse, comme dirait votre Pèére
+Duchéne….
 
 Il me sembla que l'homme avait jeté les yeux sur
 moi... Serais-je reconnu. Mais non...

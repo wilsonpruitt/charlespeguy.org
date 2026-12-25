@@ -5,10 +5,11 @@ lang: fr
 title: Courriers de Macédoine
 author: maurice-kahn
 isAvertissement: false
-wordCount: 31484
+wordCount: 25564
 ---
 courriers de Macédoine
 paraissant vingt fois par an Ro.
+PARIS
 8, rue de la Sorbonne, au rez-de-chaussée
 
 Pour savoir ce que sont les Cahiers de la Quinzair
@@ -16,6 +17,7 @@ Et il suffit d'envoyer un mandat de trois francs cinquar
 à à M. André Bourgeois, administrateur des ahiers,
 Ce 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième.
 4 arrondissement. On recevra en spécimens six cahier
+de la deuxième, de la troisième et de la
 ARE Nous mettons ce cahier dans le commerce; nous le
 
 … HÉSARR ENS Sur les courriers des cahiers, courriers e. Chine,
@@ -60,6 +62,8 @@ adéquat, et que je n'avais pas choisi, de à travers la Macédoine.:
 quatre. » MORaAviTz, les Finances de la Turquie. — Définition
 admirable de justesse.
 
+Kahn a
+
 En débarquant à Salonique, je ne connaissais rien de
 la Macédoine, rien de la Turquie, rien de la question
 d'Orient. J'exagère un peu, mais pas beaucoup. J'avais
@@ -68,7 +72,7 @@ d'Orient. J'exagère un peu, mais pas beaucoup. J'avais
 macédonienne, fait d'une façon si claire, si complète et
 cie si impartiale par M. Georges Gaulis dans Pages
 
-Libres. (1) J'avais du même auteur un article intitulé
+Libres. (1) J'avais lu du même auteur un article intitulé
 Bulgarie et Macédoine. (2) Je connaissais le Livre
 
 Jaune (3) publié par M. Delcassé. Enfin j'avais entendu
@@ -94,7 +98,7 @@ F. celui de la découvrir.
 
 Désireux avant tout d'exposer des faits précis, j'ai
 
-1114 nécessairement limiter le champ de mes investiga118 tions. Je me suis occupé fort peu de la politique des
+1114 dû nécessairement limiter le champ de mes investiga118 tions. Je me suis occupé fort peu de la politique des
 1! Puissances. (4) Je ne me suis pas occupé du tout de la
 
 (2) Revue de Paris, du premier novembre 1902.
@@ -114,7 +118,11 @@ aussi obscures, entre les bandes bulgares et la troupe
 turque. Il en était invariablement de toutes ces affaires
 comme de l'affaire d'Ichtip, que j'ai choisie pour
 toutes deux « officielles émanant la première des
-autorités turques, la seconde du consulat ou de l'évêché
+autorités
+
+Documents diplomatiques, Affaires de Macédoine.
+
+turques, la seconde du consulat ou de l'évêché
 bulgares, et entre lesquelles on ne pouvait discerner la
 vérité. on
 J'ai concentré mon attention sur ce que je pouvais
@@ -126,6 +134,7 @@ crevé les yeux. J'ai transcrit les propres paroles qui
 m'ont été dites. J'ai fort peu jugé et ne suis intervenu
 que pour restituer l'indéfinissable, pour essayer de à
 conserver aux choses leur couleur, aux paroles leur Y
+sonorité vécue.
 Je ne me flatte point d'avoir atteint à la vérité. Mais.
 le mécontentement général que j'ai provoqué m'a été
 
@@ -169,6 +178,7 @@ terre lointaine et si atrocement malheureuse.
 Le Temps du jeudi 12 mars, sans titre: "1
 
 L'opinion et les réformes. — Les bandes et l'action des,
+comités. — Lenteurs administratives. — Conversation
 avec Riza pacha.
 Le mouvement de l'opinion publique, quant aux
 réformes, n'est pas encore absolument net. On attend.
@@ -208,6 +218,7 @@ Quant aux comités, il est clair que les réformes ne
 font point du tout leur affaire. Les bandes, qui s'étaient
 tenues tranquilles dans le vilayet de Monastir depuis
 une vingtaine de jours environ, ont recommencé leurs
+exploits.
 de Presba, — une bande ayant été signalée, la gendarmerie vint l'attaquer, sous le commandement du capitaine Osman-Aga. La bande se réfugia dans deux
 maisons se faisant vis-à-vis, tandis que les habitants,
 bulgares, du village voisin, — Prototchina, — occupaient
@@ -273,8 +284,8 @@ se croiront-ils pas dupés une fois de plus? Et si les
 4 comités exploitent habilement les maladroites lenteurs
 de l'administration, le recrutement des bandes ne se à
 trouvera-t-il pas facilité de nouveau par le découragement et la colère des populations? À
-C'est un très grave danger, car les comités ont À
-parfaitement le parti qu'ils pouvaient tirer de la
+C'est là un très grave danger, car les comités ont À
+parfaitement vu le parti qu'ils pouvaient tirer de la
 L'événement a prouvé que cette inquiétude n'était pas vaine. À À
 L'amnistie a été pratiquée d'une manière trop « large » et surtout
 trop inconsidérée. 1 ne
@@ -295,13 +306,14 @@ L'administration eût été bien avisée en trouvant un
 moyen quelconque d'affirmer, avec quelque éclat, sa
 bonne volonté, son intention ferme d'exécuter à très
 bref délai les réformes promises. Au contraire, soit
+mauvaise volonté réelle, soit simple maladresse,
 ladministration donne l'impression de lanterner et
 d'agir peu. On reproche au vali de n'avoir, dans les
 conseils d'administration du vilayet, pas fait la moindre
 allusion à l'iradé impérial. L'évêque bulgare et l'évêque
 grec siègent dans ce conseil: l'occasion était bonne
 pour une déclaration significative.
-Cependant, Riza pacha, que j'ai aujourd'hui, m'a
+Cependant, Riza pacha, que j'ai vu aujourd'hui, m'a
 affirmé que les réformes seraient exécutées. « Déjà,
 ; m'a-t-il dit, sept agents de police chrétiens ont com-
 (1) Ce renseignement m'a été donné par Riza pacha, vali de.
@@ -374,6 +386,7 @@ On m'affirme qu'il travaille quatorze heures par
 jour. Un de ses secrétaires me disait: « Il en fait plus
 à lui tout seul que nous tous ensemble. » Cela ne me
 surprend pas: d'abord, parce que les secrétaires travaillent peu, — en Turquie; — mais surtout parce que j'ai
+vu l'inspecteur à la besogne. Je l'ai vu, assis devant
 une table chargée de dossiers, de cigarettes, de boissons chaudes et froides, sans cesse offertes et sans à
 — recevoir, pendant que nous causions, dix visites en À
 deux heures de temps, donner des ordres à dix secrétaires ou officiers, leur distribuer ou leur expliquer le
@@ -393,7 +406,7 @@ quelqu'un peut agir en Macédoine, c'est Hilmi pacha ».
 
 Hilmi pacha est arrivé à Uskub le 13 décembre 1902.
 Depuis trois mois, qu'a-t-il fait? Qu'a-t-il l'intention de
-faire encore? Il sans dire que si, sur le second point, à
+faire encore? Il va sans dire que si, sur le second point, à
 je me suis contenté de lui demander à lui-même ses
 projets, sur le premier point, au contraire, j'ai soigneusement contrôlé les renseignements de l'inspecteur, en m'adressant de préférence aux personnes les
 plus directement intéressées et les moins disposées à
@@ -427,15 +440,18 @@ Si vous préférez aller vous constituer prisonniers, libre
 à vous! » Et tous se rendirent chez le chef de la police
 et se constituèrent prisonniers, persuadés qu'avec
 Hilmi pacha ils n'avaient aucune chance d'échapper à
+la justice.
 Ce récit n'étant connu que de source turque, il m'a
 été impossible d'en vérifier l'exactitude. Quoi qu'il en -
 soit, il ne semble pas que la répression ait été aussi
 terrible qu'on veut bien le dire. Un fait certain et significatif est le remplacement du caïmacam de Kalkan- À
 delen, peut-être sur l'ordre du Palais, pour avoir trop à
+énergiquement poursuivi quelques Albanais.
 La mission de Hilmi pacha comprenait « le droit de
 révoquer, après s'être concerté avec les valis, les fonctionnaires dont la destitution serait considérée nécessaire et de faire traduire devant les tribunaux compétents ceux qui auraient commis des actes exigeant leur
 mise sous jugement ». Hilmi pacha n'a pas usé de ce
 droit: quelques fonctionnaires, dont deux valis, ont été.
+déplacés, plusieurs destitués; aucun n'a passé en juge-
 ment. (1) La permutation est un trompe-l'œil dont il ne
 faut pas être dupe: c'est ainsi que le président de la
 cour d'appel d'Uskub a permuté simplement avec son
@@ -472,6 +488,7 @@ M. Rostkowsky, consul de Russie à Monastir; il a été tenu pour
 hiérarchiquement responsable; on signale son arrivée à Tripoli. Il
 
 ne faut pas désespérer de le voir revenir. Il recevra de l'avance- à
+ment.
 
 courrier de Macédoine, lundi 16 mars 1903
 layets: Uskub, 118; Monastir, 395; Salonique, 274. Il
@@ -492,7 +509,7 @@ jamais pressée. Voici ces deux propositions, dont
 Hilmi pacha m'a communiqué le détail.
 Le passage de la note austro-russe concernant les À
 gardes-champêtres, — begichis, — est ainsi rédigé: « Les À
-gardes-champêtres seront chrétiens où la majorité
+gardes-champêtres seront chrétiens là où la majorité
 de la population est chrétienne... » Hilmi pacha n'avait
 à se préoccuper que du mode de nomination de ces À
 fonctionnaires. Il propose la création, dans chaque À
@@ -501,6 +518,8 @@ d'une commission de six personnes, présidée, dans le
 chef-lieu de caza par le caïmacam, dans le chef-lieu de
 sandjak par le secrétaire général du sandjak. Outre
 ces présidents de droit, feront partie de la commission:
+
+le commandant de la gendarmerie, le chef de la police, le
 
 cadi, — juge religieux, — et deux membres, l'un musulman, l'autre chrétien, appartenant au conseil administratif du sandjak ou du caza. Chaque village aura le;
 droit de choisir son garde-champèêtre. Une fois d'accord, les villageois feront connaître aux autorités
@@ -521,6 +540,7 @@ point à s'entendre, la commission choisira un garde- À
 champêtre chrétien. Dans les villages assez importants
 pour nécessiter la nomination de plusieurs gardeschampêtres, si la population est partagée entre
 chrétiens et musulmans, il pourra y avoir gardeschampêtres chrétiens et gardes-champêtres musulmans,
+proportionnellement aux deux populations. Conformé-
 ment aux nouvelles mesures, l'autorité procédera au
 
 courrier de Macédoine, lundi 16 mars 1903
@@ -622,10 +642,12 @@ paysan n'en serait donc que plus malheureux.
 L'inspecteur me dit encore: « Le paysan n'est pas si:
 
 malheureux qu'on le prétend. Que paye-t-il? Une quarantaine de piastres pour un revenu de deux mille
+piastres ! »
 
 Je me demande comment Hilmi pacha fait son:
 compte: la dîme seule représente 12,60 0/0 de la récolte;
 une récolte de 2.000 piastres payerait 252 piastres de
+et il y a d'autres impôts ; et le paysan n'a de
 revenu que sa récolte, quand il la!
 
 « Et même, ajoute Hilmi pacha, voyez comme mon
@@ -674,6 +696,7 @@ des ressources du vilayet n'entrait pas en ligne de compte.
 Je n'avais pas compris. Aucun sacrifice ne coûterait à Sa —
 Majesté Impériale du moment qu'il s'agissait du bonheur
 de ses sujets. Mais ses sujets n'étaient pas si malheureux
+que ça...
 2 3° Sur la situation du paysan (page 26). — J'avais travesti la pensée de l'inspecteur. J'avais rapporté comme
 siennes des paroles qui n'étaient pas exactement les siennes
 ou tout au moins je leur avais donné une signification
@@ -690,6 +713,8 @@ remarque ingénue: « Vous reconnaissez que je suis un
 homme de bonne volonté. Mais qui est-ce qui m'a choisi?
 Sa Majesté me connaît. Son choix prouve qu'elle veut
 que les réformes soient exécutées. » EJ'avais répondu par avance, LL:
+
+A Ce De ET RAR RAR MARCEL ERA a LES
 
 Le Temps du samedi 28 mars::
 Ce que l'on dit en Serbie
@@ -710,6 +735,7 @@ banie, aucun changement; les différentes commissions à
 chargées de négocier l'acceptation des réformes sont
 revenues sans avoir rien obtenu: peut-être d'ici huit à
 jours la question se présentera-t-elle sous un aspect À
+nouveau ?
 La route d''Uskub à Belgrade est longue: treize heures
 et demie. C'est d'abord les plaines riches et délaissées, semées de villages albanais, aux maisons carrées,
 et jusqu'à la frontière, la lenteur exaspérante des trains
@@ -724,6 +750,7 @@ coupent la monotonie des heures de wagon. Puis, de
 Ristovatz à Nisch, la lenteur, dans la nuit, d'un train
 de marchandises auquel on a accroché. quelques voi- À
 tures de voyageurs. À Nisch, enfin, l'express Constantinople-Budapest nous cueiïlle et nous dépose assez
+rapidement à Belgrade.
 Coquettement nichée sur une éminence au bas delaquelle souritune large boucle du majestueux Danube,(1)
 la capitale du royaume de Serbie est une ville moderne d'aspect propre, soigné, hygiénique. Une division « très nette: le long du fleuve, la ville basse, ouvrière
 et populaire; des chantiers de bois, nombreux, et de
@@ -757,7 +784,7 @@ parti que les Turcs!
 me disait dernièrement un Parisien qui connaît bien la
 Serbie, on croit vivre avec des singes. » Je dois avouer;
 que, pendant les quarante heures que j'ai « vécu » à
-Belgrade, je n'ai pas ressenti une minute cette impression. Voici ce que j'ai et entendu
+Belgrade, je n'ai pas ressenti une minute cette impression. Voici ce que j'ai vu et entendu
 
 Des hommes d'intelligence très moyenne, mais assez
 
@@ -775,8 +802,9 @@ programmes mais par des différences de clientèles; un
 - courrier de Macédoine, dimanche 22 mars 1903
 « radical » n'est souvent qu'un personnage dont le parti
 n'est pas à ce moment au pouvoir. À Belgrade plus
-; encore qu'à Athènes les hommes sont rares: jen ai
-deux à Athènes; on n'a pas m'en signaler autant à
+; encore qu'à Athènes les hommes sont rares: jen ai vu
+deux à Athènes; on n'a pas pu m'en signaler autant à
+Belgrade.
 Les Serbes et les Grecs ont d'ailleurs plus d'un trait
 de caractère commun: même patriotisme mêlé de
 vanité; mais comme la dose de vanité est sensiblement
@@ -803,7 +831,7 @@ gagnent la sympathie.
 Leur politique est prudente et, semble-t-il, encore
 hésitante. Ils se réjouiraient des réformes si elles à
 
-étaient complétées par deux mesures qui touchent particulièrement leurs frères de Macédoine: 1° le désarmement des Albanais; 2° la reconnaissance de la natio-
+étaient complétées par deux mesures qui touchent particulièrement leurs frères de Macédoine: 1° le désarmement des Albanais; 2° la reconnaissance de la nationalité serbe.
 Ce sont des Serbes en effet qui peuplent presque
 entièrement toute la Vieille-Serbie. Or, la Vieille-Serbie “4
 est mise en coupe réglée par les Albanais, dont les à
@@ -812,6 +840,7 @@ défectuosités de l'administration turque. Si l'on se contente de réformer l'a
 Albanais, les Serbes seront seuls en Macédoine à ne
 pas profiter des réformes. Il n'est pas facile de désarmer les Albanais, Hilmi pacha en sait quelque chose.
 Muis les revendications des Serbes sont sur ce point
+parfaitement justifiées.
 Elles ne le sont pas moins sur le second point. Les
 noufous, — actes d'état-civil de l'Empire Ottoman,
 classent les raïas selon leur religion, mais non selon leur
@@ -866,7 +895,7 @@ Elle se contente de demander, — et elle a obtenu, à
 Uskub et à Prizrend, — des évêques serbes dans les
 pays de race et de langue serbe. L'affaire Firmilian, à
 Uskub, prouve que cette reconnaissance progressive ne
-pas sans difficultés. En tout cas elle est insuffisante.
+va pas sans difficultés. En tout cas elle est insuffisante.
 Et la Serbie a recours au second moyen, qui consiste à réclamer l'introduction, sur les noufous, de la
 rubrique: nationalité. Ce serait extrêmement simple,
 si la Turquie n'était pas une société religieuse pour
@@ -892,6 +921,7 @@ courrier de ‘Macédoine, dimanche 22 mars 1903
 française, de cinquante mille manteaux? Non. La
 Serbie est pacifique. Elle est trop sage pour s'engager
 : dans une aventure qui ne saurait manquer de lui être
+désastreuse.
 Mais, en cas de guerre, quelle serait son attitude?
 La formule officielle dit: « Nous agirons au mieux de
 nos intérêts. » Sans doute. Mais encore comment se
@@ -904,7 +934,7 @@ marcherait, mais on ne peut prévoir contre qui. Il
 commun. Puis, on a parlé d'une entente serbo-bulgare..
 à Je puis vous dire, à cet égard, que rien n'est fait et « É même que rien de sérieux n'a été tenté: l'intermédiaire
 tout indiqué de cette entente, connu à Sofia et à Belgrade pour en être un très ardent partisan, m'affirme
-a qu'il n'a pas à s'occuper d'une pareille affaire, et
+a qu'il n'a pas eu à s'occuper d'une pareille affaire, et
 4 qu'aucun bruit la concernant n'est venu à sa connaissance. Que me dira-t-on à Sofia? (1)
 Si vraiment les deux gouvernements semblent peu
 4 occupés d'une entente, il est certain toutefois qu'une
@@ -912,13 +942,14 @@ bonne partie de l'opinion publique, dans l'un et l'autre
 pays, n'y serait pas défavorable. Mais sur quelles
 bases se réaliserait l'accord?
 
-(1) On m'a dit à Sofia qu'il n'y avait rien de fait, qu'on en parlait, mais que l'entente n'était pas mûre. J'ai d'autre part que
+(1) On m'a dit à Sofia qu'il n'y avait rien de fait, qu'on en parlait, mais que l'entente n'était pas mûre. J'ai su d'autre part que
 la question commençait à être agitée. Toutes tendances au rapprochement ont été suspendues par lès événements de Belgrade.
 
 Le Temps des vendredi 3 et samedi 4 avril
 Chez les révolutionnaires bulgares
 L'Organisation intérieure et les comités macédoniens.
 — Sarafof et Tzontcheff. — Trois dangereux personnages: Mikhaïlowski, Tatartcheff, Radeff. — Y aura-t-il
+une insurrection ? — Des garanties,
 
 Il y a une dizaine d'années, un mouvement curieux
 se dessinait dans plusieurs villages bulgares de la
@@ -934,13 +965,14 @@ qui lui avait été donné jadis par intelligence »
 russe: elle « allait au peuple ». Il n'est pas indifférent Te
 de constater que ces premières démarches furent l'origine des premiers rêves de liberté. #4
 (1) Peut-être de la part des fondateurs; mais il ne faut pas
-oublier, et j'aurais le rappeler, que le mouvement scolaire luimême était de la part de la Bulgarie un acte de propagande nationale très net. La propagande scolaire des Bulgares en Macédoine 15500
+oublier, et j'aurais dû le rappeler, que le mouvement scolaire luimême était de la part de la Bulgarie un acte de propagande nationale très net. La propagande scolaire des Bulgares en Macédoine 15500
 s'est surtout développée depuis la reconnaissance de l'Exarchat (1870)
 et d'une manière particulièrement active depuis 1885. #4
 
 courrier de Macédoine, samedi 28 mars 1903
 Dix années de propagande ont suffi à rendre la révolution imminente, d'aucuns disent inévitable. Les deux
-comités macédoniens ont être dissous. L'Organisation intérieure subsiste, sur laquelle le gouvernement
+comités macédoniens ont pu être dissous. L'Organisation intérieure subsiste, sur laquelle le gouvernement
+bulgare n'a aucune prise.
 Un Haut comité macédonien siégeait à Sofia. Son rôle
 devait être et au début était de pure propagande;
 humanitaire en Europe. Ayant dépassé ces limites, ila
@@ -996,12 +1028,13 @@ grande valeur militaire. Ses allures démagogiques l'ont
 
 courrier de Macédoine, samedi 28 mars 1903
 rendu très populaire dans l'armée. Le général Tzontcheff
-n'est pas en Macédoine. Egalement démissionnaire.
+n'est pas né en Macédoine. Egalement démissionnaire.
 ! Il fut un temps où Sarafof et Tzontcheff marchaient
 d'un commun accord. Cette entente ne dura pas. Deux
 Le tendances ne tardèrent pas à se manifester: l'esprit
 démocratique, avec Sarafof; l'esprit militaire, avec
 Tzontcheff. C'est ce que leurs détracteurs appellent des
+« rivalités personnelles
 Les partisans de Sarafof se défient des militaires;
 démocrates, ils ne veulent pas d'une révolution maeé-;
 donienne dirigée par des militaires; ils redoutent
@@ -1025,6 +1058,7 @@ ments des deux dernières années.
 Sarafof et ses amis se séparèrent de Tzontcheff,:
 
 — mars 1901, — et fondèrent un second comité, sous la
+près Salonique, quarante ans environ,
 mocrate, d'une honnêteté réputée, habitant Sofia où il;
 dirige les travaux du monument « au tsar libérateur ».
 — L'Organisation intérieure et le comité dissident - à
@@ -1043,12 +1077,14 @@ avec plus d'inquiétude sur la question macédonienne,
 et que le Sultan promulgua ses fameuses /nstructions
 concernant les vilayets de la Turquie d'Europe. On
 sait comment la Russie exigea la dissolution des
+comités.
 Sarafof est en Macédoine. Le général Tzontcheff, en
 domicile forcé et surveillé à Drenova. M. Stanicheff a à
 quitté momentanément Sofia pour affaires person- ue.
-nelles. Je n'ai voir ici que M. Mikhaïlowski, président du comité Tzontcheff, le docteur Tatartcheff,
+nelles. Je n'ai pu voir ici que M. Mikhaïlowski, président du comité Tzontcheff, le docteur Tatartcheff,
 ancien membre de l'Organisation intérieure, le pu- à
 bliciste Radeff, et quelques personnages moins en
+vue.
 
 A courrier de Macédoine, samedi 28 mars 1903
 À Au fond d'un jardin, dans une petite rue paisible, la
@@ -1068,7 +1104,7 @@ poète et comme philosophe, est moins inquiétant qu'un
 ; à Mikhaïlowski, tandis qu'il se reléguait lui-même à la
 1 vice-présidence, Tzontcheff savait ce qu'il faisait.
 Mikhaïlowski a gardé de son récent voyage en.
-Europe un souvenir plein d'amertume: il a partout
+Europe un souvenir plein d'amertume: il a vu partout
 É l'égoïsme et l'intérêt seuls moteurs de l'action politique.
 Des grandes puissances européennes, les unes ont des
 prétentions avouées dans les Balkans, les autres n'ont
@@ -1081,6 +1117,7 @@ Oh! celles-là, c'est encore pis: elles s'abstiennent
 d'agir précisément parce qu'elles n'y ont aucun intérêt “1
 matériel et parce qu'elles ne comprennent pas leurs:
 intérêts moraux, auxquels elles sont d'ailleurs parfai- à
+tement indifférentes.
 L'Allemagne surtout semble à Mikhaïlowski un “5
 monstre d'égoïsme et de cruauté: les intérêts allemands
 sont « de misérables intérêts financiers il faut à
@@ -1121,7 +1158,7 @@ affaire aussi grave, il ne peut pas aisément tirer son
 épingle du jeu. On doit réfléchir avant de se lancer
 3 dans l'action; mais quand on y est on doit marcher
 jusqu'au bout. Le voudrais-je, je n'aurais pas le droit
-d'abandonner à l'heure décisive les amis qui ont
+d'abandonner à l'heure décisive les amis qui ont eu
 1 confiance en moi. Je marcherai, chef ou simple soldat,
 jusqu'au bout. J'ai fait cependant une déclaration
 : publique, parce que je la croyais nécessaire et favorable à notre cause. J'ai conseillé à mes amis de « patienter. Les grandes puissances, leur ai-je dit, ont
@@ -1186,6 +1223,7 @@ dans le Pirée, une foule attendait sur le quai: le docteur Tatartcheff, dès qu
 septembre-octobre 1902. — Libéré enfin, car on ne put
 trouver aucun prétexte pour le garder, le docteur
 Tatartcheff est revenu à Sofia, à l'abri des Turesetdes
+Grecs.
 Doux, timide, d'une énergie calme, le docteur Tatartcheff n'a rien de sanguinaire. Il sait qu'uneinsurrection,
 dans les circonstances actuelles, n'a pas grande chance
 de réussir. Il sait que la Turquie, suivant le conseil
@@ -1204,11 +1242,12 @@ que ne le désire la Turquie, le docteur Tatartcheff se
 demande avec anxiété si l'Europe n'aura pas la tenta-
 
 ; tion d'objecter qu'elle a tout fait pour prévenir le conflit,
-qu'elle a obtenu des réformes, et que les révolutionnaires ont le tort d'agir avant que l'inefficacité des
+qu'elle a obtenu des réformes, et que les révolutionnaires ont eu le tort d'agir avant que l'inefficacité des
+- réformes fût certaine, prouvée.
 Et malgré ces réflexions, l'insurrection lui paraît
 probable. IL ne la conseille pas. IL constate: « Les
 populations sont désespérées. Les réformes sont le il
-dernier mot de l'Europe: les réformes sont insignifiantes, et fussent-elles suffisantes elles ne seront pas a
+dernier mot de l'Europe: or les réformes sont insignifiantes, et fussent-elles suffisantes elles ne seront pas a
 exécutées. Quelle confiance peut-on avoir dans un
 gouvernement qui, depuis vingt-cinq ans, nous berne de
 promesses? L'insurrection échouera? Et son seul résultat à
@@ -1222,7 +1261,7 @@ raisonnement: et quand on sait que ces gens-là n'ont À
 plus à proprement parler que leur vie, — et quelle
 vie! — on ne s'étonne pas qu'ils en fassent si bon marché! »
 Mêmes appréhensions chez le publiciste Radeff. Celuiest un type intéressant et profondément sympathique.
-Il est en Macédoine, à Resné, près Monastir, et pour;
+Il est né en Macédoine, à Resné, près Monastir, et pour;
 ses vingt-sept ans occupe à Sofia une situation brillante. Il a fait ses études à Genève, où il a séjourné
 cinq ans. Il a vécu à Paris, par périodes intermittentes,
 un total de trois ans et demi. En 1899, le comité macédonien fondait à Genève une revue bi-mensuelle intitu- À
@@ -1286,6 +1325,7 @@ après qu'un délai de six mois laissé à la Turquie pour appliquer à
 les réformes a prouvé l'impuissance du gouvernement ottoman et
 sa mauvaise volonté, l'idée du contrôle reparaît: et c'est la Russie à
 qui la met en avant dans un ultimatum présenté à la Porte le jeudi
+août 1903.
 Que les partisans du contrôle ne se hâtent point de se réjouir.
 . Que sera ce contrôle? Comment s'exercera-t-il? Le mot ne signifie:
 rien. Il faut définir. On parle d'un contrôle exercé par les consuls.
@@ -1304,6 +1344,7 @@ consuls de Russie et d'Autriche-Hongrie seulement? On parle aussi
 d'augmenter le nombre des consuls. Des consuls russes sans doute?
 Il y a dans le seul vilayet de Kossovo trois consulats russes: à
 À Uskub, à Mitrovitza, à Prizrend. C'est beaucoup, étant donné que la
+naux à protéger.
 M. Steeg ne semble pas partisan du contrôle par les consuls. Il.
 proposait la nomination d'inspecteurs européens pour un terme fixe
 et avec le consentement des ambassades.
@@ -1315,6 +1356,8 @@ macédo-andrinopolitain, y expose la thèse de l'autonomie.
 Le Temps du mardi 7 avril: #4
 
 Le village d'Ichtip est situé dans le vilayet de Kossud-est d'Uskub, près de la limite du vilayet de Salo-
+
+nique.
 
 Le village bulgare de Karabintzi se trouve à deux
 
@@ -1371,12 +1414,13 @@ sous-lieutenant du nom de Pando ne serait pas un officier bulgare mais un homme 
 nommé Pando, et qui aurait endossé l'uniforme de souslieutenant pour se donner du prestige. Des différences
 beaucoup plus importantes sont à relever, et des détails;
 très précis nous sont fournis dans ce rapport dutémoin
-« Le mercredi 25, à midi, le village de Karabintzi a été
+bulgare : «
+Le mercredi 25, à midi, le village de Karabintzi a été
 cerné par une troupe d'un millier d'hommes grossie
 d'environ cent cinquante bachi-bouzouks d'Ichtip et des
 levo, etc.). Dans la maison du villageois Dane Dambeffse
 trouvait une bande d'une vingtaine de personnes. La
-troupe ayant la présence de cette bande a attaqué la
+troupe ayant su la présence de cette bande a attaqué la
 
 maison; la bande a riposté: la fusillade a duré dix-huit
 heures; entre temps la bande a fait usage d'une bombe
@@ -1384,7 +1428,7 @@ qui a mis le feu à la maison. On ignore ce qui est PU.
 advenu de la bande.
 « Les troupes ont attaqué ensuite les villageois dans
 leurs maisons et tué plusieurs individus. Plusieurs ont
-été torturés avant d'être tués: Monaco Oftchara a
+été torturés avant d'être tués: Monaco Oftchara a eu
 les yeux crevés; Sando Terzi a été attaché et jeté au à
 feu; Gioro Kitanof a été coupé en morceaux. Les autres
 ont réussi à prendre la fuite avec leurs femmes et leurs à
@@ -1405,7 +1449,8 @@ quatre greniers de blé appartenant à ce dernier. Egalement brûlées, les mais
 Stoian Domazetof, d''Ephrem Serebren, de Spaso Taran-;
 Il n'est pas indifférent de remarquer que chaque mai- il
 son abritait les membres de toute une famille de vingt
-« Tout le bétail, sauf celui du bey, a été enlevé par les Es
+à trente personnes. «
+Tout le bétail, sauf celui du bey, a été enlevé par les Es
 bachi-bouzouks. La troupe se trouve dans les environs
 
 ; courrier de Macédoine, premier avril 1903
@@ -1439,6 +1484,8 @@ provoquée par la bande: la troupe ignorait la présence
 de la bande. Selon la version bulgare, c'est la troupe.
 qui aurait attaqué la bande: la troupe serait venue,;
 
+sachant la présence de la bande et dans le but de la
+
 chasser. Les Turcs se plaignent des bandes qui, disentils, continuent leurs menées. Les Bulgares se plaignent.
 
 En des Turcs qui, disent-ils, provoquent les bandes et font
@@ -1452,7 +1499,7 @@ Le. J'ai songé à me rendre à Ichtip. Mais j'apprends que (
 deux « Européens — l'un d'eux était un journaliste
 
 américain, — y sont arrivés dimanche pour faire une
-enquête et n'ont mettre leur projet à exécution parce
+enquête et n'ont pu mettre leur projet à exécution parce
 que l'autorité les en a empêchés.
 
 ; Il est probable que je ne serais pas plus heureux.
@@ -1461,8 +1508,8 @@ Le Temps du jeudi 9 avril: 1 a
 Entre Sofia et Nisch, j'ai voyagé, l'autre jour, avec
 un Français établi à Constantinople et un commerçant à
 bulgare de Sofia. Comme par hasard, il fut question
-de la Macédoine. Et la conversation vaut d'être rap-
-— Vous venez de Sofia, me dit le Bulgare. Je ne sais:
+de la Macédoine. Et la conversation vaut d'être rapportée. —
+Vous venez de Sofia, me dit le Bulgare. Je ne sais:
 quelle impression vous a faite notre ville. Il est bien certain qu'à côté de Paris c'est une toute petite ville. Mais
 réfléchissez qu'il y a vingt-cinq ans à la place de cette
 petite ville s'élevait un ignoble village aux maisons
@@ -1474,9 +1521,9 @@ pas les trous, les imperfections, l'inachevé qui choquent ‘is
 de toutes parts: mais nos rues sont propres, larges,
 aérées, nos maisons sont habitables, et vous avez
 en voir qui ne manquent ni de confort, ni même de LE.
-luxe. Vous avez voir aussi quelques palais qui n'ont “2
+luxe. Vous avez pu voir aussi quelques palais qui n'ont “2
 rien de somptueux, mais qui sont convenables. Vous 5 À
-avez constater que nous n'avons rien négligé pour
+avez pu constater que nous n'avons rien négligé pour
 
 ; courrier de Macédoine, dimanche 5 aoril 1903
 à. doter notre capitale de tous les moyens de communicaLt tion désirables: télégraphe partout, téléphone par-
@@ -1484,22 +1531,28 @@ avez constater que nous n'avons rien négligé pour
 s. — Je suis très renseigné sur ce point: voici les chifBi fres qui m'ont été communiqués au ministère de l'instruction publique, d'après le rapport officiel de 1902
 à Budget total de l'instruction publique: 8 millions et demi,
 per — ce chiffre représente la part de l'État; les communes par-
-à ticipent, en outre, pour un tiers dans les dépenses de l'en-
+à ticipent, en outre, pour un tiers dans les dépenses de l'enseignement primaire.
+à ENSEIGNEMENT PRIMAIRE : Se
 2.883 écoles, dont 2.776 mixtes, 103 de garçons, 4 de filles.
+filles.
 Instituteurs — des deux sexes 5.639.
 : Écoles du soir: avec 15.000 auditeurs.
+ENSEIGNEMENT SECONDAIRE :
 4 gymnases de garçons, réunissant les deux sections:
 classique et moderne: 3.381 élèves, 160 professeurs.
-4 6 gymnases de jeunes filles: 4.668 élèves, 209 professeurs. à
+4
+professeurs.
+6 gymnases de jeunes filles: 4.668 élèves, 209 professeurs. à
 Plus l'enseignement supérieur, les écolesmaternelles,
-— Eh bien, reprit mon interlocuteur, n'est-ce pas
+pédagogiques, etc. —
+Eh bien, reprit mon interlocuteur, n'est-ce pas
 considérable? Et croyez-vous qu'un pareil résultat
 puisse être obtenu sans efforts et sans sacrifices?
 — Incontestablement. En vingt-cinq ans de liberté, le
 
 peuple bulgare a fait des prodiges; il a donné la preuve 4 à
-d'une vitalité, d'une énergie, d'une intelligence étonnantes. Et c'est pourquoi nous attendons de lui beau-
-— Oui, monsieur; mais ici une question se pose, à à
+d'une vitalité, d'une énergie, d'une intelligence étonnantes. Et c'est pourquoi nous attendons de lui beaucoup. —
+Oui, monsieur; mais ici une question se pose, à à
 laquelle précisément je voulais vous amener. Après
 vingt-cinq ans d'efforts, après vingt-cinq ans de sacrifices, après les dépenses colossales et ruineuses qu'il
 s'est imposées, le peuple bulgare se trouve aujourd'hui
@@ -1517,11 +1570,13 @@ voilà pourquoi, monsieur, la question macédonienne est
 pour la Bulgarie d'un intérêt vital. Voilà pourquoi nous
 réclamons le règlement de cette question, selon la justice, et d'une manière définitive, qui nous mette à l'abri
 des révolutions. Je ne suis, moi, ni un révolutionnaire,,
+ni un chauvin, ni un idéaliste; je suis un commerçant;
 je suis un esprit pratique; je veux le bien de mon pays,
 non par des conquêtes, mais par le seul moyen eflicace,
 le développement économique. Je ne crains pas de le
 répéter, la question macédonienne est une question
-— Je vous demande la permission de: corriger votre Le:
+économique. —
+Je vous demande la permission de: corriger votre Le:
 
 à courrier de Macédoine, dimanche 5 april 1903
 formule: disons que la question macédonienne est aussi
@@ -1531,8 +1586,8 @@ l'influence des idées humanitaires. Mais je dis que jamais
 4 ni le patriotisme, ni l'idéalisme humanitaire n'auraient
 rallié à leur cause les esprits positifs, les commerçants,
 4 les financiers, les gens pratiques, comme moi, si le fond
-à de la question n'était pas une question purement pra-
-: Le Français établi à Constantinople intervint alors et,
+à de la question n'était pas une question purement pratique. :
+Le Français établi à Constantinople intervint alors et,
 à s'adressant au Bulgare, lui dit:
 4 — Il me semble, monsieur, qu'il y a dans votre thèse
 une grande part de vérité. Je vois cependant, quant à
@@ -1567,25 +1622,32 @@ Mes deux compagnons paraissaient ravis de se trouver d'accord. Ils rirent longue
 Ils échangèrent des cigarettes: le Bulgare fuma du #1
 tabac turc, le Français du tabac bulgare. Puis ils restèrent quelque temps silencieux.
 Le Français, se tournant vers moi, me demanda tout
-— Êtes-vous allé à Constantinople?
+à coup : de —
+Êtes-vous allé à Constantinople?
 — Pas encore. En
-— Vous verrez que encore ce sont des intérêts
+— Il faut y aller.
+— Certainement. —
+Vous verrez que là encore ce sont des intérêts
 économiques et surtout financiers qui dominent la ni
 question. L'Europe ne veut pas de réformes, c'est bien
 clair, et elle sait pourquoi. Allez faire un tour dans les
 ambassades; interrogez les commerçants de Constantinople; et vous verrez. Je ne vous en dis pas plus.
 
 courrier de Macédoine, dimanche 5 avril 1903
-É:: Vous êtes un idéaliste, se voit, rien qu'à vous garder. Les Français de France sont tous comme vous.
+É:: Vous êtes un idéaliste, ça se voit, rien qu'à vous garder. Les Français de France sont tous comme vous.
 (3 Quand on a voyagé, surtout quand on a séjourné à
 : l'étranger, on change, on voit clair. Allez à ConstanLe tinople, on y soigne très bien l'idéalisme!
+te Je ne crus pas nécessaire de protester, ni de
 4 tromper mon compatriote. Son discours d'ailleurs me
 semblait parfaitement raisonnable. Et je regrettai de
 +4 constater que, le train arrivant à Nisch, il me fallait
+Là descendre.
+Je descendis.
 
 Le Temps du mardi 14 avril: a
 Une après-midi à Mitrovitza à
 Doux pays. — M. Chtcherbina. — Mitrovitza. — La troisième commission. — Un tour dans le quartier serbe. — Ce.
+L'hôtel
 Le train qui d'Uskub conduit à Mitrovitza part à
 d'Uskub tous les deux jours seulement, — lundis, mer- 7%
 credis, vendredis, — et de Mitrovitza tous les deux jours
@@ -1596,7 +1658,7 @@ six heures de trajet. On monte à plus de 500 mètres; +22
 il neige: les wagons ne sont pas chauffés. Et comme
 Mitrovitza fut, la semaine dernière, le théâtre de
 graves événements, le voyage prend des proportions à
-épiques: ce n'est pas une promenade; c'est une expé-
+épiques: ce n'est pas une promenade; c'est une expédition.
 En temps ordinaire il m'aurait sufli de faire viser
 mon teskéré. [On appelle ainsi le passeport que l'auto- Ne
 rité exige à l'intérieur de l'empire. Les sujets ottomans “4
@@ -1631,6 +1693,8 @@ Hilmi pacha. L'inspecteur général m'accorde fort
 
 è taient le même jour que moi pour la même destination: deux Autrichiens et un Russe. Nous fimes route
 
+ensemble.
+
 À Par le même train voyagent une demi-douzaine de
 personnages considérables et bizarres, les uns chamarrés, coiffés du fez, les autres d'un âge vénérable,
 
@@ -1643,6 +1707,8 @@ Impériale de rétablir la paix en Albanie. A chaque ne
 station, de nombreux citoyens à fez et à turban viennent
 
 présenter leurs devoirs à Leurs Excellences: salama-
+
+cigarettes, cafés.
 
 A Orhanié, — une heure et demie d''Uskub, — le quai
 
@@ -1709,7 +1775,7 @@ Notre première visite est pour le consulat de Russie.
 Nous n'y voyons pas le blessé, mais les médecins
 nous reçoivent et nous donnent des renseignements
 précis. Il résulte de leurs déclarations que l'état de
-M. Chicherbina reste stationnaire, et que les complications sont toujours redoutables: « Pronostics absolu-
+M. Chicherbina reste stationnaire, et que les complications sont toujours redoutables: « Pronostics absolument réservés. »
 (1) Le consul russe est mort quatre jours plus tard. À
 
 Quittant le consulat, nous nous rendons au point #3
@@ -1763,6 +1829,7 @@ modeste, Baïram-Tsour, Albanais, ancien brigand dont « À on a fait un colonel
 11 de l'Autriche; on affirme qu'il a rompu avec cette Puis-
 ; sance et qu'il est maintenant en rapports avec la
 Russie. Baïram-Tsour a déjà fait partie de la deuxième
+commission; il arrive de Constantinople où il a,
 paraît-il, été reçu en audience par le Sultan. Voici,
 enfin, assis à la turque, les jambes croisées et sa taba- À
 tière à la main, Youssouf effendi, uléma, un des aumôniers du Palais et chef de la commission. À
@@ -1809,7 +1876,7 @@ les assurances du Sultan sont de nature à donner aux
 Cinq heures et demie: c'est bien tôt pour rentrer.
 Nous marchons, toujours escortés, jusqu'au pont.
 Nous voyons, sur des arbres, les traces de la fusillade.
-; Nous contemplons, sur le pont, un endroit où il y a
+; Nous contemplons, sur le pont, un endroit où il y a eu
 du sang. Nous constatons, encore une fois, mais d'en -
 3 bas, combien la position d'en haut est difficile à
 ; enlever. Et nous revenons par le quartier serbe.
@@ -1835,13 +1902,14 @@ retourner à Ipek. Je connaissais ici- un jeune garçon
 qui désirait se marier. Elle avait quinze ans et demi.
 
 C'est une jolie fille, fraiche, gentille. Je réussis. Ils
-sont parfaitement heureux et ont déjà le temps
+sont parfaitement heureux et ont déjà eu le temps
 d'avoir une petite fille. »
 Sur l'invitation d'un paysan, nous regardons une
 église serbe en construction; et nous entrons cinq minutes dans la chapelle actuelle: c'est une sorte de
 hangar, froid, humide et sombre, qui rappelle les cata-:
 combes. Les murs sont garnis d'images saintes qu'il
 est impossible de distinguer. Quelques cierges sont
+allumés.
 Nous rentrons enfin à l'hôtel, fatigués et mourant de “ee
 faim, et nous trouvons, — c'était prévu, — pour nous restaurer un maigre repas; pour dormir, une misérable
 couchette. L'hôtel Risto, ainsi nommé par nous du
@@ -1875,21 +1943,23 @@ que, malgré sa bonne volonté, il était impuissant à.
 . l'empêcher. Des mesures sévères et habiles ont été Ge.
 . prises: des colonnes volantes de soldats, habillés en
 . paysans, ont été organisées à la frontière; si une
-. bande paraît, la contre-bande à elle et lui propose jet
+. bande paraît, la contre-bande va à elle et lui propose jet
 de passer ensemble par un chemin qu'elle connaît; et Le
 . elle emmène la bande dans les lignes des soldats. Mais
 … il arrive parfois que la contre-bande et la bande pas-
 . sent réellement de compagnie. IL arrive aussi qu'une:
-bande ayant vent du manège imagine d'enyoyer,
+bande ayant eu vent du manège imagine d'enyoyer,
 
 À courrier de Macédoine, dimanche 12 avril 1903
 avant son passage, une fausse bande, une contre-contrebande chargée d'occuper la contre-bande à droite tan-
 à dis que la bande file à gauche. Que peut faire le gouvernement contre une pareille ingéniosité sans cesse
+renouvelée ?
 On sait d'autre part que parmi les officiers, même
 bulgares, un bon nombre, sinon la totalité, sont favorables à la cause macédonienne. Parmiles sous-officiers:
-- il en est de même. Si les chefs des postes installés à
+- il en est de même. Si les chefs des postes installés à là
 frontière ferment les yeux, par qui le gouvernement …
 bulgare peut-il faire surveiller les officiers et les sous-
+officiers ?
 Dans l'intention évidente de dégager la Bulgarie du
 mouvement insurrectionnel macédonien, les chefs de
 l'Organisation intérieure ont décidé que le point central
@@ -1898,7 +1968,7 @@ des opérations serait porté le plus loin possible de la
 le vilayet de Monastir. Aussi les trois vilayets sont-ils
 inégalement travaillés par les menées révolutionnaires.
 Le vilayet de Kossovo est le moins agité des trois.
-J'ai déjà occasion de signaler cette tranquillité rela-
+J'ai déjà eu occasion de signaler cette tranquillité rela-
 1 tive, due au voisinage redouté des Albanais. J'ai fait
 remarquer également que l'affaire d'ichtip s'est;
 produite sur les confins du vilayet de Salonique. Il y a
@@ -1924,13 +1994,14 @@ fer et par télégraphe soient interrompues. Il est exagéré
 de dire que les actes de violence dont les Turcs sont
 victimes de la part des partisans des comités tendent à
 aggraver la situation. Hilmi pacha, interrogé par moi,
-n'a me citer aucun cas précis concernant le vilayet
+n'a pu me citer aucun cas précis concernant le vilayet
 de Kossovo. De même, pour ce qui est de l'importance
 des bandes, le chiffre de cent hommes lui paraît audessus de la vérité. L'inspecteur n'est pas suspect de tendresse pour les Æomitadjis. Ses dénégations me confirment dans l'opinion que le consulrusse d'Uskub — ou
 le Messager officiel — a confondu le vilayet de Kossovo avec celui de Salonique et surtout avec celui de
+Monastir.
 Dans la région de Salonique, les « affaires » sont
 plus fréquentes. Elles ont toujours le même caractère:
-une bande est signalée; la troupe à sa rencontre;
+une bande est signalée; la troupe va à sa rencontre;
 découverts, les bandits sont obligés de se défendre; à
 la troupe riposte. Ces affaires se répètent et ne ns.
 sont pas intéressantes en leur monotonie, parce#que
@@ -1994,13 +2065,14 @@ les chrétiens, d'une manière officielle, (2) que le gouvernement impérial rus
 . a été adressée aux membres des comités qui ont été
 . invités à cesser leur activité criminelle et à ne pas
 entraver l'application des réformes proposées par les
+Puissances. »
 Le consul de Russie jouit à cet égard d'un privilège
 . que tous ses collègues doivent lui envier et dont il est
 … permis de s'étonner; car de deux choses l'une: ou les À
 relations proclamées par le Messager officiel entre le À
 ; consulat de Russie et les chefs des comités sont
 . récentes, et dans cette hypothèse on ne s'expliquerait
-pas qu'elles eussent naître à l'occasion d'une eom- ‘ei
+pas qu'elles eussent pu naître à l'occasion d'une eom- ‘ei
 1 peu bienveillante; ou ces relations sont
 (1) Le consul de Russie à Monastir était M. Rostkowsky; on sait
 … qu'il a été tué le 8 août dernier, a
@@ -2008,7 +2080,7 @@ pas qu'elles eussent naître à l'occasion d'une eom- ‘ei
 
 courrier de Macédoine, dimanche 12 arilrgoanciennes, et dans ce cas on est endroit de se demander
 
-sielles n'ont pas dans le passé un caractère très
+sielles n'ont pas eu dans le passé un caractère très
 NAS différent de celui qu'elles affectent aujourd'hui.
 Quoi qu'il en soit, les consuls des autres Puissances
 g. Le sont placés vis-à-vis du consul de Russie dans un état
@@ -2030,6 +2102,7 @@ a Grande et petite propriété. — Trois modes d'exploitation. 5.0 CRE
 — Un bail entre propriétaire et ouvriers, Monastir. — RATÉ
 Concurrence et émigration.— Transformation de la pro-:
 tées. — Les charges d'un village. — Le budget d'une ER.
+famille. — Conclusion. A?
 Le Parisien qui arrive en Macédoine éprouve, dès
 … labord, une déception: il est venu pour voir des mas- CU.
 sacres, des « atrocités et il ne voit pas de massacres. Déjà satisfait de sa déception, il est tenté de
@@ -2067,6 +2140,7 @@ mille autres cas. On sait qu'il suffit de donner une.
 arme à l'individu le plus paisible pour lui inspire
 immédiatement le désir de s'en servir. Pourquoi les
 Turcs, malgré leur douceur, échapperaient-ils à la
+règle ?
 Je reconnais que les accidents sont rares. Encore
 est-il qu'il y en a. Et c'est trop qu'ils soient possibles.
 On m'a dit à Mitrovitza que M. Chicherbina « n'écou- 1 à
@@ -2078,13 +2152,14 @@ vitza, un très gros personnage d'Uskub m'adressa ces.
 paroles triomphantes: « Vous voyez qu'on exagère
 et que la situation, dans la partie la plus troublée de à
 l'empire, n'est pas aussi grave qu'on le dit! » Comment À
-donc? Parce que j'ai passer une après-midi à
+donc? Parce que j'ai pu passer une après-midi à
 Mitrovitza sans recevoir une balle dans le dos? C'est À
 admirable, en effet! Et j'en viens à me demander si
 
 l'officier de police et les douze gendarmes qui nous Y
-accompagnaient étaient bien nécessaires. Mon amourpropre me persuade aisément que c'était une escorte
+accompagnaient étaient bien nécessaires. Mon amourpropre me persuade aisément que c'était là une escorte
 d'honneur tout simplement, dont on a voulu flatter nos
+personnes !
 Parlons sérieusement. Il n'est pas impossible de
 1 rétablir la sécurité dans ce pays, tout au moins d'y
 - diminuer l'insécurité. Que, dans les montagnes, tant que
@@ -2104,6 +2179,7 @@ des Albanais. Les cent mille hommes actuellement
 groupés en Macédoine peuvent se charger de cette
 1 double besogne. A condition toutefois qu'on veuille les
 4 y employer, au lieu de les laisser vagabonder, armés,
+dansles rues.
 
 courrier de Macédoine, mercredi 15 avril 1903
 
@@ -2128,6 +2204,8 @@ boue; la toiture formée par trois poutres; une poutre
 maîtresse au centre, deux poutres en avec des poutres:
 transversales: le tout recouvert de tuiles de granit et
 de chaume fumé. La fenêtre? Un trou de vingt-cinq à
+
+trente centimètres carrés, pratiqué en enlevant deux
 
 pierres du mur. La cheminée? Un cadre de pierres, -
 
@@ -2181,7 +2259,7 @@ places, dans les rues, paysans et paysannes des environs. Ils descendent de leur
 courrier de Macédoine, mercredi 15 avril 1903
 à la ville fromages, œufs, volailles, cochons et fleurs. J'ai
 
-les mâles robustes, les femmes gaïllardes, avec
+vu les mâles robustes, les femmes gaïllardes, avec
 
 d'énormes bras rouges bronzés au soleil. Leur mise
 
@@ -2202,22 +2280,27 @@ de Macédoine.
 J'ai essayé de m'expliquer les raisons de cette
 misère. Je me suis efforcé d'en mesurer l'étendue.
 
-J'ai cherché à en voir clairement la cause et les conséquences. Et sans avoir pousser mon enquête aussi:
+J'ai cherché à en voir clairement la cause et les conséquences. Et sans avoir pu pousser mon enquête aussi:
 loin que je l'aurais désiré, j'ai cependant recueilli
 des renseignements intéressants et des documents
+significatifs.
 
 Une enquête sérieuse sur la situation du paysan macé- À
 
-1° La valeur et la distribution de la propriété fon-
+devrait étudier :
+
+1° La valeur et la distribution de la propriété foncière ;
 
 Le revenu brut du travail agricole selon les diffé:
 rentes régions et selon les différents modes d'explois
+tation ; ;
 
 3° La répartition de l'impôt, en droit et en fait, par LA
 villages, par familles, par individus. ET
 . Ces trois points éclaircis, on obtiendraït aisément le de
 revenu net du travail agricole. Mais ce n'est pas chose
 facile que d'éclaircir ces trois points.:
+La valeur et la distribution de la propriété foncière ne (à
 sont établies qu'approximativement par des semblants!,
 . de cadastres qui servent à fixer pour chaque propriété à
 la taxe de l'impôt foncier. Les brigades chargées de
@@ -2233,6 +2316,7 @@ des sommes perçues par le dimier. A plus forte raison
 ne trouvera-t-on dans les documents officiels aucune
 indication concernant la répartition de l'impôt, la
 - charge de l'impôt sur le travail, le rapport du revenu
+au travail.
 Les renseignements précis ne peuvent être recueillis es
 que par une enquête directe, faite sur place, portant sur
 un très grand nombre de villages et une très grande
@@ -2243,7 +2327,8 @@ l'interrogation personnelle des villageois, la connaïissance du ture, du bulgar
 courrier de Macédoine, mercredi 15 avril 1903
 disposer de plusieurs mois, être assuré du beau temps
 et pouvoir, en toute sécurité, se hasarder à l'intérieur
-Je n'ai faire cette enquête, comme je conçois qu'elle
+du pays.
+Je n'ai pu faire cette enquête, comme je conçois qu'elle
 devrait être faite. Mais qui le pourrait, surtout en ces
 temps troublés? C'est profondément regrettable: une;
 enquête de ce genre est le travail Le plus intéressant qui
@@ -2270,18 +2355,20 @@ extraits de ses notes, dans lesquels j'ai puisé une partie des renseignements q
 . Cette observation nous amène à dire un mot des trois;;
 . modes d'exploitation en usage. Ce sont:;:
 lexploitation directe de la terre par le propriétaire;.
+le métayage ;
 l'exploitation par le travail d'ouvriers. à
 L'exploitation directe n'existe que pour la petite pro- a
 priété. Le plus souvent elle est faite en commun par 3]
 plusieurs ménages associés dans la propriété, associés.
 ; dans le travail, associés dans le partage de la récolte. à
-Le nombre de ces petits propriétaires sans cesse
+Le nombre de ces petits propriétaires va sans cesse
 en diminuant. La mauvaise irrigation, le médiocre
 outillage et la quasi-impossibilité de le remplacer, la
 lourdeur de l'impôt aggravée par les exactions et les à
 irrégularités du dimier, l'insécurité, le pillage, ont sensiblement diminué, depuis plusieurs années, la valeur
 de la propriété foncière. Pour payer ses impôts, pour à
-continuer à cultiver son champ, pour vivre, le petit propriétaire a emprunter sur son champ ou chez les
+continuer à cultiver son champ, pour vivre, le petit propriétaire a
+dû emprunter sur son champ ou chez les
 usuriers à des taux fantastiques, constituant une nouvelle charge. D'hypothèque en hypothèque, il se trouve
 acculé à la vente. Ou prévoyant le résultat final d'une
 série d'emprunts désastreux, il se décide immédiatement à vendre, et devient métayer ou ouvrier, quelquefois métayer, puis ouvrier après de nouvelles pertes et
@@ -2303,11 +2390,13 @@ lors, il n'a plus rien à lui, que ses bras. Il travaille pour
 le compte du propriétaire. Il ne paye plus la dîime. Et
 il touche, pour prix de son labeur, un salaire en espèces
 ou en nature.
-J'ai me procurer le texte d'un bail conclu récem-!
+J'ai pu me procurer le texte d'un bail conclu récem-!
 ment aux environs de Monastir entre un propriétaire et
 les quatre chefs de famille qu'il engageait. Pour le travail de quatre hommes, et à leur volonté celui de leurs À
 femmes et enfants, pendant un an, le propriétaire
-1 kilé de blé, le kilé représente environ 30 kilos, éva-;
+1
+donnait :
+kilé de blé, le kilé représente environ 30 kilos, éva-;
 kilés de maïs, à 12 piastres le kilé... 480 —.
 une somme en espèces de 55 piastres.... 55 — Si
 55 kilos de sel, à 30 paras, soit 3/4 de
@@ -2329,6 +2418,7 @@ rarement le cas du paysan macédonien. Conséquence:
 la dette usuraire ou la dette envers le propriétaire,
 dont on n'arrive jamais à se libérer; et, par suite,
 éternité de l'esclavage aux maigres conditions qu'on a
+vues.
 [Ces conditions tendent à devenir de plus en plus
 maigres à cause de la concurrence. Ce n'est pas en;
 à Macédoine que l'agriculture manque de bras. Tout le;
@@ -2352,12 +2442,14 @@ main-d'œuvre, si légère soit-elle, et le capital nécessité
 par le matériel d'exploitation font tomber le rendement -
 Ainsi l'intérêt des propriétaires réclame l'extension
 du métayage. Mais le métayage tend à disparaître,
-tandis que, d'autre part, le nombre des petits propriétaires en diminuant. La transformation actuelle de
+tandis que, d'autre part, le nombre des petits propriétaires
+va en diminuant. La transformation actuelle de
 la propriété aboutira nécessairement à la concentration
 de toutes les terres entre les mains de grands propriétaires et des banques, quand tout ce qui est aujourd'hui
 petit propriétaire ou métayer sera devenu ouvrier.
 Ce résultat sera-t-il favorable ou préjudiciable à l'agriculture? Cela dépend. Si les nouveaux propriétaires
 à en restent aux procédés actuels d'exploitation, le ren- à
+à dement continuera à rester inférieur au rendement
 obtenu par le métayage. Si, au contraire, les procédés
 d'exploitation sont renouvelés et perfectionnés, si les
 travaux indispensables d'irrigation et d'assainissement
@@ -2383,7 +2475,9 @@ tenté une exploitation meilleure: elles n'ont pas échoué; si
 mais l'expérience est restreinte à une région, et subit le:
 contre-coup d'une situation générale déplorable que les
 réformes projetées ne me semblent pas de nature à À
-,
+modifier sensiblement.
+
+III ,
 
 En dehors des réformes administratives et financières,
 
@@ -2393,7 +2487,7 @@ succursales, — qui prêterait sur gage de cheptel mort ou
 vivant, et sous garantie de la mairie; il est question #1
 également d'organiser des expositions agricoles et
 d'instituer des fermes modèles, dirigées par des spécialistes sortant de l'école supérieure de Constantinople.
-Ce sont de beaux projets qu'il faudrait songer à réaliser: il est à croire que les moyens matériels et... le
+Ce sont là de beaux projets qu'il faudrait songer à réaliser: il est à croire que les moyens matériels et... le
 temps feront défaut.
 
 . courrier de Macédoine, mercredi 15 avril 1903
@@ -2429,6 +2523,7 @@ qui représente une population d'environ sept cents habitants. Le total des imp�
 — 2.837 francs 50, — pour l'impôt foncier, et 185 livres,
 Ajoutez à ce total la charge de sept Albanais, qui se
 font payer leur indulgence entre 8 et 20 livres par an,
+en espèces ou en nature. PAR.
 Et notons une manière originale de percevoir la dîme
 sur le foin. Le dîmier déclare vouloir être payé en espèces: il prélèvera une oque sur 7 oques 3/4, — ce qui,
 déjà, est abusif; — et, pour le règlement en espèces,
@@ -2436,12 +2531,14 @@ l'oque sera évaluée 20 paras, — une demi-piastre, —
 alors que le prix réel de l'oque de foin est de 6 paras. -
 Si l'adjudication est calculée sur la base de 12.60 0/0,
 l'adjudicataire doit réaliser à Mavrovo un assez coquet;
+bénéfice.
 Tous ces chiffres me sont fournis par un Bulgare. Je
 ne les présente pas comme une moyenne, ni même
 comme un cas courant; répétons que le village de
 Mavrovo est parmi les plus tristement grevés; mais gardons-nous de penser qu'il soit seul de son espèce..
 ; Le document suivant me paraît, en revanche, très
 significatif. C'est le budget d'une famille habitant un
+village situé à quatre kilomètres d'Uskub, jouissant
 par conséquent des avantages que confère la proximité; à
 d'un grand centre: sécurité, chemin de fer, débouché.
 La famille est composée de onze personnes: trois ménages et cinq enfants dont un de trois ans, deux de six
@@ -2453,8 +2550,11 @@ courrier de Macédoine, mercredi 15 april 1903
 ; frères cadets travaillent en outre comme salariés dans
 : une ferme voisine.
 Voici le budget de cette famille:
+- RECETTES
 Exploitation des champs, vignes, arbres fruitiers,
-Salaire du travail des deux frères........ 690 »
+Salaire du travail des deux frères........ 690
+Autres travaux divers.
+DÉPENSES »
 Nourriture, — dont 581 francs pour la farine,.. 896 »
 Nourriture des animaux >. 0.7 LE. SE
 : Voilà donc un revenu de 1.816 francs qui paye
@@ -2498,6 +2598,7 @@ avons préféré le réserver, puisqu'il trouvera sa place dans
 ces Impressions de Constantinople. À
 
 SE. ( es] 28 mat et mardi 2 Juin Hier
+je Les responsabilités. — La répression.
 Il y a quinze jours quese sont produits ici les effroya- (ANNEE
 bles attentats à la dynamite; et, bien qu'on voie un vas
 peu plus clair que le premier jour dans la situation, il
@@ -2541,6 +2642,7 @@ seuls de leur espèce. Dans les rencontres des bandes
 ; bombes étaient employées comme accessoires; ailleurs, à
 des ponts avaient sauté, mais la dynamite n'avait pas
 encore joué le grand premier rôle dans la tragédie
+macédonienne.
 
 De ce début éclatant, les Bulgares infèrent qu'aucune relation n'a jamais existé entre le groupe anarchiste de Salonique et l'Organisation intérieure, dont
 la tactique insurrectionnelle est, en général, différente.
@@ -2553,7 +2655,7 @@ aussi entachée de partialité que l'affirmation turque.
 La vérité me semble être, comme elle est presque +6
 toujours, entre les deux extrêmes. Le groupe installé à
 Salonique, partisan d'une action violente, aurait travaillé sous une inspiration étrangère à celle de l'Organisation intérieure, mais avec, sinon l'appui, tout au
-moins l'approbation de cette dernière. Et l'affaire du
+moins l'approbation de cette dernière. Et l'affaire du 1e
 Guadalquivir, — 28 avril, — et la tentative de déraillement faite le soir du même jour sur le train de Constantinople à son arrivée à Salonique, tendent à prouver
 cette entente. Depuis longtemps, d'ailleurs, l'Organisation intérieure annonçait son dessein de faire sauter
 quelques monuments. Il n'avait pas été question de
@@ -2566,10 +2668,11 @@ selon toute apparence, des Bulgares arrivés de Bulgarie à Salonique depuis l'a
 
 et non bulgares, avaient été signalés dans la ville, à
 plusieurs reprises. Il y a deux ans, par exemple, deux
-anarchistes venus de Genève ont passer ici quelques:
+anarchistes venus de Genève ont pu passer ici quelques:
 semaines; ils recevaient de l'argent tantôt de Genève, je
 : tantôt de Vienne; lors de la scission entre les deux À
-comités bulgares, Sarafof aurait avec eux des rela- à
+comités bulgares, Sarafof aurait eu avec eux des rela- à
+tions restées obscures.
 Je suis loin d'attacher à ces faits une importance
 très considérable. J'y vois cependant une indication, peu 1}
 nette, mais qu'on ne saurait négliger, et d'oùÿgconclus,
@@ -2626,15 +2729,15 @@ recours aux moyens illégaux: les handjis, — propriétaires
 È d'auberges, — et la police sont là; le bakchich fait son
 œuvre. D'où, conséquence dernière et essentielle,
 impossibilité de surveiller à Salonique le mouvement à
-de la population bulgare, les {eskérés portant des indi-
+de la population bulgare, les {eskérés portant des indications fausses.
 La police. — Coupable de complaisances irréfléchies,
 la police turque se distingue par une imprévoyance
 dont elle vient de donner une preuve incontestable. Les
 
 … courrier de Macédoine, vendredi 15 mai 1903
 dynamiteurs ont pu, six mois durant, travailler tran__ quillement à deux souterrains dont l'un ne mesure pas
-moins de treize mètres de long; tout un travail minutieux a être accompli, dont les récentes fouilles ont
-permis d'admirer l'habileté; des kilos de terre ont
+moins de treize mètres de long; tout un travail minutieux a pu être accompli, dont les récentes fouilles ont
+permis d'admirer l'habileté; des kilos de terre ont pu
 être enlevés; des kilos de dynamite apportés; et la
 police n'a rien soupçonné, rien vu, rien entendu. Le
 voisinage de la Banque ottomane était visé de longue
@@ -2649,7 +2752,7 @@ gardât la Banque, et conseillait des perquisitions; le
 à chefde la police lui répondit que la ville était tranquille,
 ; la police bien faite.
 J'ai entendu soutenir l'opinion suivante: « IL est
-impossible que la police n'ait pas vent de la machi-
+impossible que la police n'ait pas eu vent de la machi-
 . nation; peut-être a-t-elle voulu laisser les choses se!
 gâter pour avoir prétexte à répression violente. »
 Je me refuse à croire à un pareil machiavélisme, bien À
@@ -2664,9 +2767,10 @@ de la douane? )
 
 Le caractère flottant de la population bulgare de ETS
 
-Salonique n'est pas la seule raison qui a déterminer Me.
+Salonique n'est pas la seule raison qui a pu déterminer Me.
 les dynamiteurs à choisir Salonique pour champ de A
 leurs exploits, de préférence à toute autre ville macé-.
+donienne.
 Salonique est un grand centre européen. On y parle
 beaucoup la plupart des langages européens; le français
 surtout, et l'espagnol, mais aussi l'italien et l'allemand.:
@@ -2684,6 +2788,7 @@ generale italiana, — ont ouvert un bureau. Les intérêts;
 ; attentats des 28 et 29 avril étaient dirigés non contre la KE.
 Turquie, mais contre l'Europe. Ils signifient, non une
 révolte contre l'autorité ottomane, mais une protestation contre la politique européenne. J'ai signalé depuis #4
+Relativement.
 
 Ai courrier de Macédoine, vendredi 15 mai 1903.
 à longtemps que la note austro-russe, et les anodines
@@ -2692,6 +2797,7 @@ Ai courrier de Macédoine, vendredi 15 mai 1903.
 A européenne une action plus énergique. Ils considèrent
 "1 que l'Europe, après avoir semblé s'intéresser à leur
 « sort, s'est jouée d'eux. L'explosion de la Banque ottomane marque leur colère et quelque chose comme la
+vengeance d'individus exaspérés.
 à On interprète généralement d'autre façon le « plan
 ; infernal ». Il se serait agi de provoquer des massacres
 afin d'attirer l'attention de l'Europe, et, si possible,
@@ -2716,6 +2822,7 @@ cependant une minorité certaine, et infime par rapport au total. À
 ment mauvais, qu'on ne rencontre ni à Salonique nià 3 à
 Monastir: les mohadjirs, qui remplissent tout un
 quartier d'Uskub. On désigne sous ce nom les musulmans qui habitaient autrefois les provinces turques
+devenues européennes, — Bosnie-Herzégovine, Bulgarie
 et Roumélie orientale, Serbie, — et qui, plutôt que de
 vivre sous la domination d'un peuple infidèle, ont préféré
 émigrer: ils se sont arrêtés naturellement dans la province turque la plus voisine de leur ancienné résidence, me
@@ -2741,12 +2848,14 @@ douteux. En tout cas ils ne sont point groupés comme à Uskub.
 M. Bérard parle d'un quartier mohadjir. Je n'ai jamais entendu
 parler d'un quartier mohadjir à Salonique. Des consuls que j'ai
 interrogés sur ce point m'affirment également p'eu avoir jamais Se
+entendu parler.
 
 courrier de Macédoine, vendredi 15 mai 1903
 tement échoué. Il n'y a pas eu, à Salonique, de ces
 redoutables massacres, qui se seraient certainement
-excès, inévitables, la panique, et qui n'eussent être
-évités nulle part, — qu'aurions-nous en Europe,
+produits, en pareille circonstance, à Uskub. Quelques
+excès, inévitables, vu la panique, et qui n'eussent pu être
+évités nulle part, — qu'aurions-nous vu en Europe,
 
 ! l'alcoolisme aidant? — quelque peu de lourdeur, assurément, dans la répression, sont à regretter; mais
 somme toute, les choses se sont passées aussi bien qu'il
@@ -2794,12 +2903,15 @@ l'idée de déporter en Asie Mineure tous les Bulgares
 suspects. Cette mesure aurait l'avantage d'éviter le massacre de la population bulgare en Macédoine. (1) Mais
 est-il assuré que les Bulgares, du seul fait de se trouver À
 
+en Asie Mineure, renonceront à leurs
+
 menées? Et pourquoi un conflit ne se produirait-il pas
 en Anatolie aussi bien qu'en Vieille-Serbie? Hilmi
 pacha, homme de bon sens, et de toute sincérité en son
 désir de pacifier la Macédoine, n'a point conçu son je
 projet pour favoriser l'extermination des Macédoniens
 Cette mesure a été adoptée, puis partiellement exécutée, puis Hu.
+rapportée.
 
 courrier de Macédoine, vendredi 15 mai 1903
 à un peu plus loin des regards de l'Europe. Mais a-t-il
@@ -2819,6 +2931,8 @@ l'opération. Je crains que Hilmi pacha n'ait conservé
 
 quelques illusions que j'ai perdues.
 
+Et pourtant, je n'ai pas eu, personnellement, à me
+
 É plaindre de la police turque. J'ai pu, au cours de mon
 
 ï voyage, apprécier la bonne grâce de plusieurs agents.
@@ -2826,16 +2940,16 @@ quelques illusions que j'ai perdues.
 ; Et j'ai été arrêté, ici, l'autre jour, dans des conditions
 qui ne me permettent aucune critique.,
 
-J'avais été sortant de l'agence de Bulgarie, ce
+J'avais été vu sortant de l'agence de Bulgarie, ce
 
 4 qui, dans les circonstances présentes, est grave. J'ai
 
 4 passé une bonne demi-heure au poste, en compagnie
 
 ne d'un policier qui paraissait charmant, qui m'a offert
-des cigarettes, et avec lequel j'aurais plaisir à
+des cigarettes, et avec lequel j'aurais eu plaisir à
 m'entretenir si la langue turque m'était familière où
-s'il eût parler français. Ne pouvant échanger des
+s'il eût su parler français. Ne pouvant échanger des
 idées, nous nous contentâmes de nous regarder avec
 une sympathie mitigée de quelque méfiance. Bientôt le -
 cavass du consulat de France arrivait. Il avait été
@@ -2846,6 +2960,7 @@ attendait des ordres qui n'arrivaient pas, obtint l'au-
 PAR de m'emmener au konak chez le chef dela 4. à
 police. Après nos explications et quelques mots de. Es
 protestation, ce haut fonctionnaire me faisait mettre
+en liberté, en s'excusant de la méprise. SPAM
 Un journaliste américain fut, pendant la journée du
 30 avril, arrêté, conduit au poste, attaché et légèrement 5-0
 passé à tabac. Il riait, paraît-il, et s'exclamait: Funny!
@@ -2865,9 +2980,13 @@ pour les raïas ottomans qui, à cet égard, sont vraiment bien partagés.
 Fab e. Je cite seulement les ouvrages les plus récents se
 rapportant directement à la question macédonienne et LEN La
 qui renseignent sur la situation actuelle.
+— Documents à “y?
 Livre jaune, affaires de Macédoine. — Paris, 1903.
+Livre bleu. — Londres, 1903.
+— Études si
 Max CnougLier. — La question d'Orient depuis le traité
 de Berlin. — octavo, Arthur Rousseau. Paris, deuxième de
+édition, 1899.
 Voir les chapitres net de la deuxième partie, ù à
 intitulés: Le développement de la nation bulgare, se
 Et. La Turquie d'Europe (question macédonienne); et
@@ -2879,28 +2998,38 @@ son existence?: EURS
 
 courriers de Macédoine
 me Évouarp DrrAuLr. — La question d'Orient depuis ses origines jusqu'à nos jours. — octavo, Alcan. Paris, deuxième
+(let) édition, 1900.
 Cet ouvrage est une compilation un peu rapide:
 La question d'Orient et la question d'Extrême-Orient
 y sont traitées depuis leurs origines en 400 pages.
 ! On y trouve cependant des renseignements. Sur
 la question macédonienne, voir la troisième partie,
-Vicror BéRarDp. — La Turquie et l'Hellénisme contem-
+chapitre' VIII, paragraphe
+Vicror BéRarDp. — La Turquie et l'Hellénisme contemporain.
 Vrcror BérArD. — La Macédoine. — In-18, Colin. Paris,
+— Les finances de la Turquie.
+octavo, Guillaumin. Paris, 1902.
 Contient des renseignements intéressants sur l'administration turque.
 GrorGes GAuzis. — La question de Macédoine. — Pages
 Gzorces GAuLIS. — Bulgarie et Macédoine. — Revue de
 É Paris, du premier novembre 1902.
 Geonces GauLis. — En Albanie. — Revue de Paris, du
+premier mars 1903.
 Vicror BérArRD. — La note austro-russe. — Revue de
 Vicror BérarD. — La Macédoine. — Revue de Paris, du
+juin 1905.
 P. ARMINJON. — La protection religieuse dans l'empire
 ottoman, — Revue de Paris, du 15 avril 1903.
+
+Feet Thèse autonomiste.
 
 Oréicorr. — La Macédoine au point de vue ethnogra-
 Be, phique, historique et philologique. — In-16, Constantinople,
 Point de vue bulgare. {1 ne à
 à GorcEvIcz. — Makedonien und alt-serbien. — quarto. ne
+Vienne, 1889.
 eo: #3 Point de vue serbe. LLC
+à Ne À A nat
 à Point de vue grec.
 
 Ce cahier de courriers n'est pas un livre.......
@@ -2910,8 +3039,11 @@ l'action des comités. — Lenteurs adminis- (SET
 tratives. — Conversation avec Riza pacha, "NA
 
 L'Organisation intérieure et les comités #4
-macédoniens. — Sarafof et Tzonicheff. —
+macédoniens. — Sarafof et Tzonicheff.
+Trois dangereux personnages :
+Tatartcheff, Radeff. —
 une insurrection? — Des garanties s. v.p.
+L'affaire d'Ichtip. — Uskub, mercredi premier avril ;
 Doux pays. — M. Chtcherbina. — Mitrovitza.
 — La troisième commission. — Un tour dans
 - le quartier serbe. — L'hôtel Risto.....

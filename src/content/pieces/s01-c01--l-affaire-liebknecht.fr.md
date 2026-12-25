@@ -5,7 +5,7 @@ lang: fr
 title: l'affaire Liebknecht
 author: charles-peguy
 isAvertissement: false
-wordCount: 30087
+wordCount: 30417
 sourceProvenance: "Archive.org s1cahiersdelaquinz1pg leaves 56–150 (printed p.50–144), vision re-OCR (Opus 4.8) 2026-06-20 — 4-batch transcription; replaces noisy prior OCR (CARET/BRKT:48)"
 ---
 
@@ -29,7 +29,10 @@ Voici le compte rendu officiel de cet incident :
 >
 > Au nom du bureau, nous vous proposons de voter une adresse de félicitations et de sympathie à la démocratie allemande et en particulier à son vénéré doyen Liebknecht. (*Vifs et unanimes applaudissements. — Nouveaux cris : Vive Liebknecht!*)
 >
-> J’ai reçu la proposition suivante du citoyen Delory et de plusieurs de ses collègues : « Nous demandons l’expulsion de l’insulteur de Liebknecht. » (*Applaudissements prolongés*)
+> J’ai reçu la proposition suivante du citoyen Delory et de plusieurs de ses collègues : « Nous demandons l’expulsion
+Groussier.
+
+de l’insulteur de Liebknecht. » (*Applaudissements prolongés*)
 >
 > — Je pense qu’avant de voter cette proposition, comme vous allez être des juges, vous voudrez entendre celui que vous voulez expulser. (*Mouvements divers. — Cris : Oui! Oui!*)
 >
@@ -140,7 +143,7 @@ Cela venait jour pour jour, semaine pour semaine, mois pour mois, — si ponctue
 
 Mais les coups d’État eux-mêmes ne prenaient plus à la fin, et peu de temps avant le commencement du procès de Rennes les nerfs des lectrices et des lecteurs étaient tellement émoussés et tellement martelés par les superlatifs les plus forts et les expressions les plus violentes n’avaient plus aucun charme; et, comme un des musiciens les plus zélés l’avouait en soupirant, le public devenait *indifférent*. Plus exactement : abruti. Ceux dont les nerfs supportaient encore tout cela en venaient à un tel état de nervosité, que, s’il leur arrivait de causer de l’*Affaire* avec une personne d’opinion opposée, l’entretien se terminait infailliblement par une violente dispute ou même par un échange de coups. C’était une vraie épidémie, un délire. Et il n’y a pas de quoi s’étonner. La science médicale a établi que le bourdonnement et la trépidation des machines dans les grandes fabriques surexcite les hommes jusqu’à les rendre malades. Et que l’on songe maintenant à ce spectacle infernal, à ces clameurs folles et à ces cris qui durèrent deux ans et demi sans interruption et sans autre diversion que des coups d’État toujours annoncés et jamais apparaissant. Le seul miracle, c’est que *tous* les gens ne soient pas devenus fous.
 
-Avant d’aller plus loin, je veux traiter un point qui m’échappera peut-être plus tard. Avec quels cris d’hystériques n’a-t-on point attaqué le gouvernement français, parce qu’au premier procès Dreyfus il avait interdit la publicité, et qu’il voulait l’interdire de même au second! Mais quel est le gouvernement qui juge le procès d’espionnage publiquement, hors le cas où il veut exciter l’opinion publique contre un État étranger, comme ce fut en plusieurs procès d’espionnage le dessein formé par le prince de Bismarck. De ce que le gouvernement français n’a pas eu l’intention d’exciter les passions, on ne peut vraiment pas lui faire un grief. Et qui peut loyalement contester, en présence de ce qui nous a été révélé à Rennes, que l’on n’ait en France de bonnes raisons nationales et *internationales* pour s’opposer à la publicité? On peut facilement et à bon compte railler les angoisses de Mercier; mais il faut une présomption stupide pour nier qu’en 1894 la guerre d’espions entre la France et l’Allemagne ait créé une situation critique et dangereuse. La seule utilité de la *campagne* a été de mettre en lumière combien est dangereux et nuisible pour tout le monde l’*espionnage militaire international*; et encore n’était-ce pas là le but que poursuivaient les faiseurs de la campagne. Espérons du moins que la leçon ne sera pas perdue.
+Avant d’aller plus loin, je veux traiter un point qui m’échappera peut-être plus tard. Avec quels cris d’hystériques n’a-t-on point attaqué le gouvernement français, parce qu’au premier procès Dreyfus il avait interdit la publicité, et qu’il voulait l’interdire de même au second! Mais quel est le gouvernement qui juge le procès d’espionnage publiquement, hors le cas où il veut exciter l’opinion publique contre un État étranger, comme ce fut en plusieurs procès d’espionnage le dessein formé par le prince de Bismarck. De ce que le gouvernement français n’a pas eu l’intention d’exciter les passions, on ne peut vraiment pas lui faire un grief. Et qui peut loyalement contester, en présence de ce qui nous a été révélé à Rennes, que l’on n’ait eu en France de bonnes raisons nationales et *internationales* pour s’opposer à la publicité? On peut facilement et à bon compte railler les angoisses de Mercier; mais il faut une présomption stupide pour nier qu’en 1894 la guerre d’espions entre la France et l’Allemagne ait créé une situation critique et dangereuse. La seule utilité de la *campagne* a été de mettre en lumière combien est dangereux et nuisible pour tout le monde l’*espionnage militaire international*; et encore n’était-ce pas là le but que poursuivaient les faiseurs de la campagne. Espérons du moins que la leçon ne sera pas perdue.
 
 Et maintenant, poursuivons.
 
@@ -340,7 +343,9 @@ La formule conventionnelle couvrait le Gouvernement allemand, non pas Dreyfus. E
 
 Cette opinion de Liebknecht est en somme, sous une autre forme, celle qu'a donnée Maurras dans la *Gazette de France,* et à laquelle nous nous sommes arrêtés nous-mêmes. Liebknecht va-t-il donc se voir traiter lui aussi de faussaire par Jaurès ou par Millerand ?
 
-En tous cas, si Clemenceau et Yves Guyot ne le traitent pas de Jésuite, c'est aura vraiment de la chance, car il a eu beau se livrer aux enquêtes les plus minutieuses, il lui a été impossible de surprendre la main du Père Dulac dans le complot militariste. « Je n'ai pu arriver, déclare-t-il, à découvrir ce que le jésuitisme avait à voir avec l'*Affaire,* ni quel profit il pourrait tirer de la condamnation d'un innocent... »
+En tous cas, si Clemenceau et Yves Guyot ne le traitent pas de Jésuite, c'est aura vraiment de la chance, car il a eu beau se livrer aux enquêtes les plus minutieuses, il lui a été impossible de surprendre la main du Père Dulac dans le complot militariste. « Je n'ai pu arriver, déclare-t-il, à découvrir ce que le jésuitisme avait à voir avec l'*Affaire,* ni quel profit il pourrait tirer de la condamnation d'un innocent...
+
+TROT ST en AIS NERO »
 
 Voulez-vous maintenant un tableau de ce qu'aurait été l'*Affaire,* d'après Liebknecht, si elle s'était produite en Allemagne ?
 

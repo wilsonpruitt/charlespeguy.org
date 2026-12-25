@@ -5,7 +5,7 @@ lang: fr
 title: Plus près des choses
 author: rene-salome
 isAvertissement: false
-wordCount: 23578
+wordCount: 16357
 ---
 plus près des choses
 paraissant seize fois par an
@@ -14,7 +14,8 @@ Er: rue de la Sorbonne, au rez-de-chaussée
 Nous avons publié dans nos éditions antérieures et
 dans nos cinq premières séries, 1900-1904, un
 grand nombre de documents, de textes formant dos-
-; si grand nombre de cahiers de lettres, — nouvelles,
+- siers, de renseignements et de commentaires; ;
+si grand nombre de cahiers de lettres, — nouvelles,
 romans, drames, dialogues, poèmes et contes; — un
 si grand nombre de cahiers d'histoire et de philo-
 À sophie; et ces documents, renseignements, textes,
@@ -37,6 +38,7 @@ Ce catalogue, grand jésus, forme un cahier:
 rès épais de XI14+Z08 pages très denses, marqué cinq (
 fran es; ce cahier comptait comme premier cahier de la
 sixième série et nos abonnés l'ont reçu à sa date, le
+Rois: à.
 2 octobre 1904, comme premier cahier de la sixième
 série; toute personne qui jusqu'au 31 décembre 1905
 s'abonnait rétrospectivement à la sixième série le recevai, par le fait même de son abonnement, en tête de la:
@@ -48,19 +50,23 @@ Le présent petit index donne automatiquement pour tout volume et pour tout
 7 le numéro d'ordre de ce cahier dans
 3 le classement général de nos collections
 É complètes, le numéro d'ordre de la série
+étant naturellement composé en grandes
 capitales de romain et le numéro d'ordre
 du cahier lui-même, dans la série ainsi
 - déterminée, en chiffres arabes, de sorte
 que par exemple doit évidemment se
 1 lire dix-septième cahier de la cinquième
+la date du bon à tirer, ou, à son
 faut, la date du fini d'imprimer, ou, à son
 « défaut, la date du cahier même;
 le prix actuel;
 quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures pour nos cinq pre-
 ; mières séries, la page du catalogue analytique sommaire où ce cahier se trouve
+catalogué.
 René Salomé, — Vers l'action 17 décembre 1900...
-— — courrier de Belgique (I-18, mardi 10 juin 1902.
+ÉPUISÉ — —
+courrier de Belgique (I-18, mardi 10 juin 1902.
 — — Monsieur Matou et les circonstances de sa vie,
 …—. avec le portrait authentique de M. Matou (IV-8, samedi
 È — — par le chemin des souvenances (IX-7, mardi 24 dé-
@@ -126,6 +132,7 @@ Tu vis poindre, avec des ailes en lilas tendre,
 Une nef aux formes d'oiseau, travail humain, ire
 La première des nefs qui suivit ce chemin,
 Le long du continent lointain dont tu es née, DE
+Due.
 
 Elle glissait, quêteuse et fine, ayant glané
 
@@ -176,7 +183,7 @@ Les torches remuées dans la nuit; les espaces
 : … De cuivre où les cheveux brülent, où les gosiers:;
 Durcissent, où la poix comme au feu d'un brasier é LA
 Coule en nappe sur le bois qui roussit et craque;
-Et, lorsqu'on le long des fleuves et des lacs, NE”
+Et, lorsqu'on va le long des fleuves et des lacs, NE”
 … Les arbres parfumés qui endorment ou grisent;
 Etles piliers des Iles de l''Étain, balises » LA
 De l'extrême Océan, et les dunes de chanvre;
@@ -203,6 +210,8 @@ Dans la nuit où les dieux répandus murmuraient
 Parmi les branches et les fins ruisseaux qui gravent
 Leurs dessins onduleux au porphyre et au grès;
 Sur les nocturnes flancs de la colline agreste,
+
+à PTE y
 
 Issue des monts, et qui d'un lent et noble geste -
 plonger dans les flots sa tunique de pourpre; à
@@ -255,6 +264,8 @@ Tendent la toile humide aux angles d'un rocher
 Du fleuve qui circule en son âme tranquille,
 Ce potier fait tourbillonner la molle argile,
 
+La bombant de la paume et la creusant du pouce,
+
 Et l'eflile, et l'évase en calice, et retrousse:
 
 ; 14 Les bords déchus et effondrés et — la nuit douce
@@ -294,6 +305,7 @@ RoR Et accueillir les visiteurs légers, les songes
 : 5 De bonheur qui cherchent un asile et qui plongent À
 Leur frais visage dans l'eau fraîche des cœurs purs.
 Mais des dieux ignorés la fixent au seuil dur.
+DANCE ;
 Sur la colline qui de noble et fière allure:
 ‘fi Se détache des monts et chevauche l'azur,
 La fille du potier déploie son äme fine,!
@@ -355,6 +367,8 @@ Ges soupirs d'un hiver qui gèle en son étreinte
 Mais laisse aux Lumineux dont la nocturne course » Déjà s'incline à l'Occident, laisse à ces dieux
 La vision des êtres fauves et des lieux that
 
+« : René Salomé :
+
 Hérissés dont les monts te dérobent la brume.
 Ils voient, ces dieux, tout ce qu'a tissé la fortune,
 Et ne frémissent pas et suivent leur chemin
@@ -411,6 +425,7 @@ Et ils n'ont de penchant que pour l'autorité, ('IALeS #0
 Surtout ceux-là qui recherchent et qui expliquent
 
 Le (Car tout dans leur esprit s'enchaîne avec rigueur).
+PENSE
 
 Mais l'enfant persévère en sa damnable erreur a
 … Et n'entend point leurs critiques et leurs murmures. on
@@ -550,7 +565,7 @@ Et iout cela ondoie sans que l'écolier craigne
 De se voir submergé parmi ces flots vivants
 De nature imprégnée de parfums et d'aromes,
 Et où dans la feuillée que hante un léger vent
-Pointent ici et les oreilles d'un Faune.
+Pointent ici et là les oreilles d'un Faune.
 
 Ce parchemin bruni et ridé
 
@@ -679,8 +694,11 @@ aurore, qui vont indolemment se poser
 Sur les rameaux jaillis de la terre du rêve
 Et la liseuse sent des bras qui la souièvent!
 
+Fille entrevue.
+
 ExILLE entrevue sur des feuillets de parchemin
 Remplis de votre apport et de vos hoirs futurs,
+en mots d'ancienne procédure
 Et noircis d'un grimoire touffu, par la main
 De certain clerc pressé d'aller joindre sa mie,
 Vous n'éliez pas si bien dissoute et endormie
@@ -776,6 +794,7 @@ En l'église Saint Nicolas du Chardonnet, Eur
 Et que je suis requis de n'être point un ladre.
 
 On rit. Je vous contemple, à ma mie, dans le cadre en
+Cas:
 vous font les étains, les émaux de Limoges,
 Les pampres sculptés et les cuivres de lhorloge
 Dont le lourd balancier cadence votre vie. FAN
@@ -806,7 +825,7 @@ Car son histoire sans événements ni dates,
 Son histoire sans dieux, ni héros, ni martyrs,
 Sans larmes ni sanglots, sans rire ni sourire,
 Sans révolutions, sans hasards, sans idées,:
-d'un pas traînant de Rossinante guidée
+Va d'un pas traînant de Rossinante guidée
 Par la main d'un Sancho goutteux et maniaque.
 
 Le porte-carte en crocodile s'enfle et craque
@@ -827,6 +846,9 @@ Un trio de prescriptions médicinales,
 Puis la carte (sur bristol fin) d'un pédicure
 Et l'avenir qui germe chez nous aura cure
 Des confidences de ce précieux paquet.
+
+À ; « a Let
+en PRE
 
 O porte-carte en peau rugueuse, tu craquais:
 Autrefois de métaphysique et d'aveux FOR
@@ -921,7 +943,7 @@ Tant de bouts de rubans, flore d'anciens atours, a.
 De cordons, de galons, de fils, d'anneaux, d'agrafes,
 N'ont plus leur fonction précise et délicate
 Au costume de nos souvenances pàlotes.
-ces disparus ne se plaignent ni ne sanglotent
+Or ces disparus ne se plaignent ni ne sanglotent
 Ni n'exhalent des fantômes et des soupirs;
 Dans les coins d'âme ou dans l'ombre d'un meuble empire
 Ou dans un musée noir de ville de province.
@@ -930,9 +952,11 @@ L'outillage vieillot d'hier et d'autrefois.
 Et le relègue dans un mystère où les doigts
 Fureteurs des petits ne jouent ni ne se posent
 Et ces choses, dans l'inconnu brumeux encloses,
-Ne sont plus pour te raconter les vieux ans,
+Ne sont plus là pour te raconter les vieux ans,
 Les fileuses, les brodeuses, les artisans
 Minutieux qui des ciseaux et de la lime
+
+SOU NES es et CRE ;
 
 _Taïllaient les membres fins de l'outillage infime
 Dont le maniement s'accompagne de légendes,
@@ -993,6 +1017,7 @@ Be: Déchiquètent, le diaphane et vaste pré
 Du ciel où les tempêtes sans merei chevauchent.
 ; 5 Elles ont pris jadis un élan roide et gauche,
 +4 Jadis au fond des temps où croissaient leurs aïeules
+Et ont de degré en degré, de seuil en seuil,
 Laissant les frêles et les blessées à mi-pente,
 Atteint la roche austère et glacée dont les fentes Les
 Lie Abritent leur pelit corps nerveux et tassé. à
@@ -1079,7 +1104,7 @@ Fait son crachotement sous sa guimpe en papier À
 
 Et aussi m'élevant sur la pointe des pieds,
 
-Je tai dans le grand fourneau de la cuisine, à
+Je tai vu dans le grand fourneau de la cuisine, à
 
 Au temps des fruits pendus sous les branches voisines,
 
@@ -1166,7 +1191,7 @@ Et les dates de mystérieux faits intimes
 Dont ces pages sont les discrètes confidentes. se
 Le feu craque, la soie filtre l'or, le thé chante,
 La fugue dit son héroïsme calme et fort
-Le petit livre janséniste est qui dort, À
+Le petit livre janséniste est là qui dort, À
 Mais les âmes dont il est imbu se réveillent
 Et tiennent, près de nous, un suprême conseil
 Dans ton salon d'accorte et fine ménagère.
@@ -1181,6 +1206,8 @@ La joie d'aller sur un àänon paisible et sage
 Dès l'aube visiter les pauvres des villages,
 Sourit à la beauté des petiles mésanges
 Et prend dans son bissac un pain de chien, qu'il mange À
+
+de non ne
 
 D'un cœur humble et joyeux, en admirant la grâce
 Qu'il a reçue de réparer ses forces lasses..
@@ -1248,6 +1275,8 @@ Et l'ouvrage ruisselle et jaillit, et des flots
 De gaîté par accès montent du sein des femmes.
 Le grave marronnier semble étaler des palmes
 
+à Pre NE à ci ME
+
 tuellement sur des têtes de sultanes, Le
 Car son bois est hanté d'une âme orientale, “AS Ne
 etqre dieu hindou y continue son rève
@@ -1288,6 +1317,7 @@ Dont les filles ont le secret et la cadence. à
 Et tout cela frémit de sourires et danse
 Une danse étouffée de Naïade entrevue.:; À
 Au loin, ce sont les vêpres des champs qui remuent
+À peine, et la respiration du village.
 Ici près, le jardin aux arbustes bien sages
 Qui méditent les actions du jardinier,
 Et la cuisine où le murmure coutumier:
@@ -1315,7 +1345,7 @@ Languissamment tu t''éveilles dans Faube pure;
 Où passent les appels répétés des arondes. £ee
 O chambre bleue, où, long voilés, tournent en ronde
 Les souvenirs de l'âme enfantine et hardie À
-Qui gîtait dans un tissu de rêve, ourdi
+Qui gîtait là dans un tissu de rêve, ourdi
 Par d'invisibles fées venues avec les branches.
 Tous les matins semblent des matins de Dimanche
 Dans cet azur et la mélopée des bois proches,
@@ -1331,6 +1361,8 @@ Péniblement les gros et ronds chiffres arabes
 Comme accablées de paralysie et de goutte,
 Poursuivent néanmoins d'un pas constant la route
 Qu'elles firent pour nos aïeux et nos aïeules.
+
+LA CRÉe ; que
 
 chambre bleue qui sens la sauge et le tilleul
 Et le camphre et la désuète bergamote
@@ -1424,6 +1456,7 @@ Le meus dans le temps d'une âme paresseuse » Vers le temple des dieux qui peig
 … Des oiseaux confiés à ton doux crépuscule.
 Tu souffres, dans le voile étendu par tes mains,
 Les différents travaux des différents humains.
+Leurs différents loisirs, leurs morales diverses,
 Et sur tout sur Lous, ton ombre se déverse
 - Avec la mème paix et la même bonté.
 Je Le vois somnolent auprès d'une cité
@@ -1431,7 +1464,7 @@ Qui mire le tissu fin de ses pierres blanches
 
 En des flôts ciselés et bombés d'où s'épanche
 Le chœur léger des voix de déesses qui jasent.
-C'est que tu poursuis tes premières extases
+C'est là que tu poursuis tes premières extases
 Devant un seuil orné de bœufs taillés en marbre.
 Une source a creusé sa vasque près de l'arbre
 Étranger qui gouverne et tamise le jour;
@@ -1465,7 +1498,7 @@ ne Devant ta forme et tes manières étrangères,; Te
 Des gens venus de loin trafiquer à la foire À 4 je
 Et présenter leurs vœux à quelque saint notoire A
 Les petites maisons pointues et discourtoises Fit
-Rient de tes airs béats de chanoine et se serrent à
+Rient de tes airs béats de chanoine et se serrent à su
 ‘#2 À s'étouffer en un mystérieux concert
 à De pignons gradués, de clochetons et d'angles.:
 Les enfants haillonneux se gourment et s'étranglent ere
@@ -1515,7 +1548,7 @@ _._ Ettrois nonnains pinçant du luth et du théorbe
 : Car dans les vers sonnants que la musique avive,
 ._ Elle se reconnait sous le feint nom d'Olive
 ; Enveloppé de vœux, de regrets, de prières
-C'est que tu poursuis tes extases premières
+C'est là que tu poursuis tes extases premières
 Dans le cloître égayé d'arceaux et de gargouilles.
 O voyageur, tu muses longtemps, tu te rouilles
 à Dans les cloitres, le long des avenues sournoises,
@@ -1611,6 +1644,7 @@ Qui peuvent féconder les faits et les discours.
 Aux filles, aux garçons elle apprend le retour
 Dans les mêmes instants des mêmes disciplines.
 Son geste, selon qu'il se relève ou s'incline,
+Dit la Loi de l'effort, du manger, du repos,
 Soit qu'il faille pousser au pâtis les troupeaux,
 Soit qu'il faille rogner les pousses des arbustes,
 Soit qu'il faille arracher les herbes qui s'incrustent
@@ -1698,6 +1732,7 @@ Te salnent en princesse et te font les yeux doux;
 Les rameaux d'un laurier s'approchent de ton cou +4
 Et huchotent des compliments en madrigal; FIM à
 "La petite maison basse et fourbue s'égale
+Par l'ampleur et le style au palais de Versailles.
 Au jardin clos sont un Amour et des rocailles,:
 Elles et lui moussus, mutilés et noircis,
 Mais tout se régénère au miracle précis;! dei
@@ -1731,7 +1766,7 @@ Tu choisis d'aller te promener dans l'air moite
 Pendant qu'il rôde encore des clartés de chandelles
 Et que les gens de qualité vont aux nouvelles
 Sur le mail ou le long des berges du canal.
-tu disserteras sur les causes finales
+Là tu disserteras sur les causes finales
 Avec M. Marphurius le philosophe;
 Le poète Tircis modulera des strophes;
 Et l'on conversera des tragédies que lut
@@ -1763,6 +1798,7 @@ a vec des visions l'enfant et les trois bêtes, EN
 Le plus sage, le plus calme, le plus honnète
 En sa façon d'écouter et d'être courtois, - ANT LE
 Celui qui rend le plus simplement ce qu'il doit Per
+À l'âge et à l'expérience de l'album,
 Le plus homme du monde et le plus galant homme, une
 Le plus grave sans aucun air impertinent, "FUN
 me est classique, il est correct, on a soigné Ne!
@@ -1806,13 +1842,14 @@ Le chien, de son enfance et de ses origines
 Garde un balancement houleux, pesant et rude.
 
 Les meubles du salon sont pris d'inquiétude
-Quand il les toucher de sa tête de phoque,
+Quand il va les toucher de sa tête de phoque,
 Surtout le guéridon, fantôme sans époque,
 Sans style, sans confort et sans stabilité.
 Mais l'album n'ose point gémir ou s'irriter
 à Contre le Terre-Neuve aux bourrades lourdaudes,
 Il souffre doucement son museau qui maraude
 À Tout près du fin bristol et des portraits jaunis,
+y Car il connaît la Surhumaine et l'infinie
 Bonté du chien nageur à la tête de phoque.
 Et les meubles tassés dans le salon baroque
 N'osent pas critiquer les avis de l'album.
@@ -1845,6 +1882,7 @@ L'ombre moite et fleurie des chambres à ramages,
 Les greniers, les placards, les armoires normandes.
 L'album auprès de lui parfois se documente
 Ou voudrait se documenter, mais le chat blane,
+Chasseur insidieux, artiste en faux-semblants,
 Agile aux bonds elliptiques parmi les plantes,
 Ne sait que ronronner d'une voix indolente,:
 Somnoler, cacher son nez rose en sa fourrure,
@@ -1867,6 +1905,7 @@ Qui s'érigent silencieux dans les cartons,;
 Si grêles, si fanés, si päles avortons,
 Si loin du monde où chiens et chats vivent leur vie. » à
 L'enfant qui ne sait rien des chemins qu'ont suivis.
+Ces fantômes de la monarchie de Juillet,
 Les explique, les commente, les étiquette,
 Dit leur âme d'un geste ou d'un mot qui s'envole.
 {2 Et l'album goûte sa mimique et ses paroles
@@ -1995,7 +2034,7 @@ Et, avec le limon, la résine ou la cire,
 O figuier, quel passé gémit sous ton étreinte
 À la venue du soir et quand souflle l'Automne?
 Tes voisins caquetants et murmurants s'étonnent
-D'être côte à côte, avec toi réunis,
+D'être là côte à côte, avec toi réunis,
 Sans que règne dans leur cité plus d'harmonie,
 Sans être visités des Faunes et des Muses.
 Les femmes lessivant, les colombes qui musent
@@ -2095,7 +2134,7 @@ Du dieu par qui la joie universelle éclate.
 
 Ou façonnées avec l'argile du potier
 Le long des jours qui rient et des heures chantantes.
-les suspendre aux pins taciturnes que hantent
+Va les suspendre aux pins taciturnes que hantent
 Les craintes et les soins de nos cœurs sans vertu.
 Attache-les parmi les aiguilles pointues
 Au bout de cheveux d'or cueillis sur tes épaules.;
@@ -2112,7 +2151,7 @@ Du bouc mangeur de notre dieu pour les griller
 Suspendues aux scions du Ksse coudrier.
 
 17 vignoble a tendu ses grappes de lumière:
-Nous avons la joie et la flamme guerrières
+Nous avons bu la joie et la flamme guerrières
 . Du raisin fait de notre joie, de notre flamme:
 . L'hiver n'a point glacé la flore de notre âme;
 … La tiédeur des maisons n'a point rompu nos forces.
@@ -2148,8 +2187,11 @@ Il a été tiré de ce cahier seize exemplaires sur
 éarnan ainsi distribués:
 premier exemplaire de souche, exemplaire dugérant;
 deuxième exemplaire de souche, exemplaire de l'adtroisième exemplaire de souche, exemplaire de lim
+primeur;
 dix exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement ; :
 et trois exemplaires d'auteur numérotés
+exemplaires d'auteur.
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureusestant souscrits; nous ne vendons point d'exemplaires
@@ -2163,6 +2205,7 @@ en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allaingu
 rez-de-chaussée, Paris, cinquième arrondissement.
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordi3 naires; la souscription ne confère aucune autorité sur
 La rédaction ni sur l'administration; ces fonctions
+- demeurent libres.
 Nos Cahiers paraissent par séries; une série paraît
 4 dans le temps d'une année scolaire, d'une année
 … ouvrière, d'octobre-novembre à juin-juillet; l'abonne_ ment se prend pour une série.
@@ -2171,8 +2214,10 @@ Nos Cahiers paraissent par séries; une série paraît
 valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle
 4 pendant le cours de cette série:
+Paris, départements, Alsace-Lorraine,
 Abonnement or- Algérie, lunisie..... vingt francs » dinaire....... Autres pays de l'Union postale uni-
-. Abonnement sur whatman........... deux cents franos
+‘À verselle........ vingt-cinq francs .
+Abonnement sur whatman........... deux cents franos
 4 ù pour tous pays;
 Les exemplaires sur whatman, tirage non réimposé,
 sont numérotés à la presse et imprimés au nom du
@@ -2184,6 +2229,11 @@ automatiquement par le rang même qu'elles occupent
 … naturellement aux premières inscriptions; c'est ce nu_ méro d'inscription qui devient automatiquement le
 —._ numéro du tirage réservé à chacun des souscripteurs;
 b. l'édilion sur whatman est strictement limitée au
+nombre d'exemplaires à chaque instant souscrit.
+
+LA à LCR
+
+à CARRE NE
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six timbres. de dix centimes.

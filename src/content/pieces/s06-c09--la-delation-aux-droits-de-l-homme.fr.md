@@ -5,7 +5,7 @@ lang: fr
 title: La délation aux Droits de l'Homme
 author: charles-peguy
 isAvertissement: false
-wordCount: 32920
+wordCount: 32904
 sourceProvenance: "Archive.org s6cahiersdelaquinz09pg leaves 53-162 (printed p.47-156), vision re-OCR (Opus 4.8) 2026-06-20 — 5-batch transcription; replaces noisy prior OCR"
 ---
 
@@ -419,7 +419,10 @@ Je tiens tout d’abord, à l’exemple de l’honorable M. Lavertujon lui-même
 
 L’honorable M. Lavertujon s’exprimait en ces termes :
 
-« L’armoire aux fiches existe à la préfecture de Limoges. Dès son arrivée dans le département, M. Edgar Monteil a réclamé le concours de policiers officiels ou volontaires qui ne le lui ont pas marchandé. On est allé partout, on a interrogé les voisins, les domestiques, les ordonnances des officiers; on a suivi les enfants se rendant à l’école. » C’est l’espionnage véritable que M. Monteil est accusé. Avec tous ces potins, avec tous ces cancans, M. Edgar Monteil a constitué ses dossiers. Il parait — mais je n’en sais rien — qu’il y en aurait déjà une dizaine de mille; mais ce n’est pas sans une certaine irritation que les braves gens de Limoges se savent ainsi catalogués, mensurés par ce Bertillon politique et qu’ils savent qu’ils ont à la préfecture des dossiers les concernant, fabriqués avec les éléments que je viens de vous indiquer et qui peuvent contenir ou bien d’énormes sottises ou bien les pires infamies. »
+« L’armoire aux fiches existe à la préfecture de Limoges. Dès son arrivée dans le département, M. Edgar Monteil a réclamé le concours de policiers officiels ou volontaires qui ne le lui ont pas marchandé. On est allé partout, on a interrogé les voisins, les domestiques, les ordonnances des officiers; on a suivi les enfants se rendant à l’école. » C’est l’espionnage véritable que M. Monteil est accusé. Avec tous ces potins, avec tous ces cancans, M. Edgar Monteil a constitué ses dossiers. Il parait — mais je n’en sais rien — qu’il y en aurait déjà une dizaine de mille; mais ce n’est pas sans une certaine irritation que les braves gens de Limoges
+
+renseignements ou délation ?
+se savent ainsi catalogués, mensurés par ce Bertillon politique et qu’ils savent qu’ils ont à la préfecture des dossiers les concernant, fabriqués avec les éléments que je viens de vous indiquer et qui peuvent contenir ou bien d’énormes sottises ou bien les pires infamies. »
 
 J’ai répondu à l’honorable M. Lavertujon en ces termes non moins clairs :
 
@@ -577,7 +580,10 @@ Un mot encore, messieurs, et j’ai terminé.
 
 Qu’est-ce donc qu’on critique dans les notices individuelles que M. Monteil a fait imprimer et dont il a fait l’usage que j’ai précisé ?
 
-Ce n’est pas le fait de demander à quel culte appartiennent des candidats ? Ce n’est pas une recherche indiscrète, car la même demande figure dans les bulletins de recensements. J’ajoute que lorsqu’il s’agit de remplir une fonction, il est utile de savoir quelle est la religion du candidat, non pas pour le blâmer d’appartenir plutôt à l’une qu’à l’autre, mais parce qu’il y aurait inconvénient à ce qu’une personne appartenant à une certaine religion fût envoyée dans un département plutôt que dans tel autre.
+Ce n’est pas le fait de demander à quel culte appartiennent des candidats ? Ce n’est pas une recherche indiscrète, car la même demande figure dans les bulletins de recensements. J’ajoute que lorsqu’il s’agit de remplir une fonction, il est utile de savoir quelle est la religion du candidat, non pas pour le blâmer d’appartenir plutôt à l’une qu’à l’autre, mais parce qu’il y aurait inconvénient à ce
+
+renseignements ou délation ?
+qu’une personne appartenant à une certaine religion fût envoyée dans un département plutôt que dans tel autre.
 
 Mais M. Lavertujon n’insiste pas; il passe également condamnation sur la fortune.
 
@@ -1789,6 +1795,7 @@ J’ai le regret de vous envoyer ma démission de membre de la section de la Lig
 Dès les premiers jours de sa fondation, j’étais entré joyeusement dans les rangs de la Ligue, pour la défense du droit, en butte alors aux attaques dont vous vous souvenez, par des moyens odieux que vous connaissez.
 
 Aujourd’hui, les mêmes motifs qui m’y avaient fait entrer me font un devoir d’en sortir. Car la Ligue ne saurait, à mes yeux, sans choir lamentablement de son haut idéal, trahir son programme, faillir à toutes ses raisons d’exister, se solidariser, fût-ce tacitement, avec des procédés qui me semblent jurer avec son œuvre de lumière et de justice et qui ont porté gravement atteinte aux plus sacrés des droits, aux droits de l’homme, dans la personne de citoyens français.
+çais.
 
 Veuillez agréer, etc.
 

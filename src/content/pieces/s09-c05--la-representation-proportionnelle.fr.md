@@ -5,7 +5,7 @@ lang: fr
 title: La représentation proportionnelle
 author: von-wendt
 isAvertissement: false
-wordCount: 25403
+wordCount: 18623
 ---
 la représentation proportionnelle
 et la récente loi électorale
@@ -51,6 +51,7 @@ toute personne qui nous en fait la demande.:,
 aux Cahiers de la Quinzaine,
 ES 4 Le présent pelit index donne automati- à
 (ae De Le quement pour tout volume et pour tout
+cahier indiqué :
 (RU MATUR DOM le classement général de nos collections MAT:
 (AE RANCE complètes, le numéro d'ordre de la série
 RUE AN du cahier lui-même, dans la série ainsi
@@ -89,6 +90,7 @@ le moment, il me suffira de rappeler que, devant les
 entre autres la convocation d'une diète chargée de
 réformer le régime parlementaire, sur la' base du
 suffrage universel direct, égal et sans distinction de
+sexes.
 Le manifeste ne disait rien du régime électoral. Les
 discussions commencèrent aussitôt dans la presse, libérée
 de toute censure. Parmi les publicistes qui firent campagne en faveur de la représentation proportionnelle,
@@ -106,6 +108,9 @@ questions), le professeur de mathématiques E. Lindelôf,
 le professeur de littérature scandinave W. Vasenius et
 l'ancien sénateur J. Serlachius. Ce dernier était le seul
 Juriste; d'autre part le comité ne comprenait pas un
+seul bureaucrate, circonstance sûrement heureuse.
+
+ME AVANT-PROPOS
 
 Le comité modifia, compléta et perfectionna le projet
 du docteur von Wendt; ce nouveau projet, adopté par
@@ -140,7 +145,8 @@ Sous couleur sans doute de simplicité, il est habilement
 
 aménagé pour perpétuer la tyrannie des partis politiques et de leurs comités, dont souffre la vie politique
 en France, et qui a produit les beaux résultats que nous
-… Il serait donc plus nécessaire que jamais que le système finlandais fût connu en France. Les élections du
+connaissons. …
+Il serait donc plus nécessaire que jamais que le système finlandais fût connu en France. Les élections du
 15-16 mars 1907 ont montré que les optimistes avaient
 raison dans leurs appréciations. D'autre part on ne sau-;
 . raît se faire d'illusions sur nos parlementaires. Ils ont, CRE.
@@ -153,7 +159,7 @@ n'était que du battage. Quelques semaines après,
 - donner quelques détails sur les élections finlandaises, (4
 ! appeler son attention sur ce système électoral, et demander à être entendu par la commission parlementaire
 lors d'un prochain voyage en France. Je n'ai pas reçu
-un mot de réponse, et un ami du parlementaire en question m'a dit depuis qu'il était probable que le destinataire n'avait même pas ma lettre. Maintenant je suis
+un mot de réponse, et un ami du parlementaire en question m'a dit depuis qu'il était probable que le destinataire n'avait même pas lu ma lettre. Maintenant je suis
 fixé. Les parlementaires ne marchent que la botte au
 derrière, comme l'ont montré les événements du Midi.
 Ne gardons pas d'espoir de voir en France un bon système de représentation proportionnelle.
@@ -179,10 +185,11 @@ de cette sorte,;
 
 Il n'est donc pas là. Il est trop loin pour que nous
 pussions lui envoyer utilement des épreuves. Il m'a
-donné le bon à tirer sur sa copie. J'ai lire ce cahier
+donné le bon à tirer sur sa copie. J'ai dû lire ce cahier
 en premières et en mise, sous ma responsabilité; et:
 c'est même pour cela qu'il faudrait m'attribuer;, et non
-à l'auteur, les fautes qui auraient passer dans cette
+à l'auteur, les fautes qui auraient pu passer dans cette
+fabrication.
 En échange et pour compensation je demande la permission de dire combien j'ai été effrayé de cette vio-
 .. lence de langage de notre collaborateur. Il faut que les
 abus du gouvernement parlementaire aient été poussés
@@ -266,6 +273,7 @@ dit à l'article 55.:
 utile, avant les élections à la diète, un comité central de cinq
 membres, qui se réunit dans la ville où se trouve la direction provinciale du gouvernement. Le comité central du
 quinzième cercle est cependant aussi comité central du
+seizième.
 Le président et deux membres du comité central, ainsi:
 qu'un suppléant, sont nommés par le sénat, et deux
 membres avec un suppléant par le conseil municipal de la
@@ -289,18 +297,21 @@ Une commune comptant moins d'habitants qu'il n'est dit
 . ci-dessus peut aussi, quand la commission communale ou se
 
 le magistrat le juge nécessaire, être divisée en districts de
+vote.
 La division faite par la commission communale ou le )
 magistrat sera valable, même en cas de contestations, jus- À
 : qu'à ce que l'arrêt intervenu à l'occasion des contestations
-La commune fournit un local de vote chaque di-
+ait acquis force légale.
+La commune fournit un local de vote chaque district.
 Dans chaque commune rurale, la commission communale
 doit, au commencement de janvier dans l'année au cours de
 . laquelle le terme de trois années s'écoulera depuis les nières élections à la diète, constituer un comité électoral …
 ; composé d'un président et de quatre membres, pour effec-
 . tuer les opérations électorales dans la commune. Pourtant,
-4. si de nouvelles élections ont lieu par ordre de l'Empereur ‘to
+4. si de nouvelles élections ont eu lieu par ordre de l'Empereur ‘to
 et Grand-Duc, (1) un nouveau comité électoral sera nommé. …
-dans le mois de janvier de l'année qui suit celle où ont
+dans le mois de janvier de l'année qui suit celle où ont eu
+lieu lesdites élections.
 Dans les communes divisées en districts de vote, il est
 constitué un comité par district.;
 Le président et les membres du comité électoral, ainsi que
@@ -328,11 +339,13 @@ liste électorale, une liste, dressée par village et numéro de
 propriété, ou, dans les villes, par quartiers et îlots de maisons, de toutes les personnes domiciliées dans le distriet de #4
 vote d'après le rôle des impôts pour l'année précédente, et
 qui au commencement de l'année ont atteint l'âge de vingt-
+quatre ans.
 Le Outre cette liste, le greflier dressera trois listes complé-
 _mentaires, une pour la première, une pour la seconde et. Ke:
 4 une pour la troisième des trois années suivantes, compre
 nant, chacune dans le même ordre, les personnes domiciliées dans le district de vote qui, pendant l'année précédant
 L:. "œelle pour laquelle la liste est faite, ont atteint vingt-quatre
+ans.
 Les listes sont rédigées sur des formulaires fournis aux à
 grefliers par les soins du sénat.
 Silya un motif connu qui prive du droit de vote une
@@ -359,6 +372,7 @@ Si quelqu'un estime qu'il a été indûment exclu de la liste
 1 électorale ou qu'un autre y a été indûment porté, et qu'il
 veuille demander correction, il doit remettre au président
 du comité électoral, au plus tard le 16 mars avant midi, une à
+réclamation écrite adressée au comité.
 Les demandes reçues sont rapportées au comité électoral
 le 16 mars après midi.
 Si une réclamation vise la radiation d'une personne
@@ -366,6 +380,7 @@ inscrite sur la liste électorale, le comité en avisera le même
 . jour l'intéressé, lui indiquant qu'il peut prendre part de la
 réclamation à un endroit indiqué, et remettre au comité
 des explications écrites au plus tard le premier avril avant
+midi.
 Cei avis, placé sous pli fermé avec le nom et le domicile
 
 du destinataire, est remis au bureau de poste le plus
@@ -383,6 +398,7 @@ Après que les demandes parvenues, et, si des avis ont été À
 envoyés conformément à l'article 10 paragraphe 2, que les
 explications données ont été rapportées, les pièces, pourvues de l'avis du comité, sont envoyées au gouverneur, qui à
 doit sans retard prononcer son arrêt sur les réclamations à
+faites.
 Les explications provoquées par les réclamations mentionnées dans l'article 10 paragraphe 2, peuvent cependant à
 être envoyées aussi au gouverneur, tant que celui-ci n'a pas
 encore tranché l'affaire.;
@@ -392,10 +408,13 @@ touchant la liste électorale est transmis au comité électoral,:
 indiquant le jour où cette publication a lieu.
 Le comité doit communiquer l'arrêt aux parties perdantes, Le
 par un avis déposé à la poste sous pli fermé/avec l'adresse
+et le domicile du destinataire.
 L'arrêt doit pendant sept jours à dater de la publication “al
 être déposé à la disposition de chacun, en ville dans les;
 
 bureaux du magistrat et à la campagne chez le président Le
+
+du comité.
 
 Celui qui veut en appeler de l'arrêt du gouverneur doit le
 
@@ -413,7 +432,7 @@ Le tribunal suprême fait parvenir au comité électoral, par#
 l'intermédiaire du gouverneur, son arrêt dans la cause.
 Si aucune demande de changement à la liste électoraie
 n'a été remise au comité électoral dans les délais prescrits,
-celui-ci doit inscrire sur la liste qu'elle a acquis force lé-
+celui-ci doit inscrire sur la liste qu'elle a acquis force légale.
 Si des demandes de changement ont été faites, le comité, …
 après que les réclamations auront été tranchées parun arrêt
 À devenu légal, introduira dans la liste les changements nécessaires, ajoutant en face de chaque changement l'arrêt
@@ -441,11 +460,14 @@ qui suivent le terme fixé dans le paragraphe
 Il est ensuite procédé selon les prescriptions de l'article
 et le gouverneur doit d'urgence soumettre l'arrêt rendu par CE
 lui dans l'affaire à l'examen de l'autorité judiciaire suprême!
+du pays.
 
-L'année qui suit celle au cours de laquelle ont lieu
+L'année qui suit celle au cours de laquelle ont eu lieu
 les élections indiquées dans l'article 15, une nouvelle liste;
 électorale complète avec des listes complémentaires pour
-deux ans sera dressée selon la procédure stipulée dans ce (
+deux ans sera dressée selon la procédure stipulée dans ce
+chapitre.
+CHAPITRE (
 Des unions d'électeurs et des alliances électorales
 Si, dans un cercle électoral, des électeurs au nombre d'au
 moins cinquante se sont, par une déclaration écrite portant
@@ -460,6 +482,8 @@ Lagéclaration constituant une union d'électeurs indiquera
 - le domicile de l'union, et contiendra l'autorisation pour au
 moins un de ses membres d'être son délégué; elle sera Ve.
 
+loi électorale :
+
 également datée. La liste des candidats doit comprendre
 distinctement les noms des personnes, trois au plus, qui
 sont proposées comme membres de la diète, avec leurs profession et domicile. Elle peut, pour les cas prévus dans les
@@ -471,6 +495,7 @@ désigne l'opinion de l'union dans une question générale.
 La demande de publication de la liste des candidats est
 faite par écrit au nom de l'union par son délégué. Si deux
 ou plusieurs délégués ont été choisis, ils ne peuvent représenter qu'ensemble l'union; ce qui est dit ci-dessus du
+délégué s'applique à chacun d'eux.
 La demande doit être accompagnée de la déclaration
 constituant l'union d'électeurs et d'une copie spéciale de sa
 liste de candidats. Dans sa demande le délégué doit donner
@@ -523,6 +548,7 @@ sur la constitution d'une alliance électorale, et un avis donné À
 au comité central du cercle électoral.
 Le nombre total des candidats d'une alliance électorale ne
 peut dépasser le nombre des députés à élire par le cercle,
+électoral.
 
 La déclaration mentionnée à l'article 23 sera faite par
 M. écrit et désignera toutes les unions avec lesquelles il est
@@ -579,6 +605,7 @@ par des lignes nettement visibles.
 
 à Si, dans le cas prévu par l'article 30 paragraphe 2, une
 …. union d'électeurs a remis dans un délai de sept jours une
+demandé -nouvelle, corrigée quant aux remarques faites,
 
 mais par ailleurs intacte, cette demande sera rapportée et
 examinée le vingt-deuxième jour avant les élections à la
@@ -586,7 +613,7 @@ diète. Le même jour sont examinées aussi les demandes parvenues en retard san
 Si la demande est trouvée acceptable, la liste des candidats
 sera publiée à part comme il est prescrit ci-dessus.
 
-Dès que l'impression prescrite dans l'article 32 a lieu,
+Dès que l'impression prescrite dans l'article 32 a eu lieu,
 la feuille contenant les listes de candidats, et, dans le cas
 mentionné à l'article 32 paragraphe 2, la liste spéciale de
 candidats seront envoyées à toutes les unions d'électeurs,
@@ -597,8 +624,9 @@ du public. À
 A la réunion qui a lieu le quinzième jour avant le scrutin
 sont rapportés et examinés les avis de modifications aux
 listes de candidats publiées et les déclarations d'alliances
+électorales parvenues au comité.
 Si une déclaration ne peut être acceptée, il est procédé
-comme il est dit à l'article 30, paragraphe
+nu comme il est dit à l'article 30, paragraphe
 ; Puis la liste imprimée doit être corrigée en tenant compte
 des déclarations aëceptées; toutes les listes de candidats À
 appartenant à une même alliance électorale y sont réunies À
@@ -619,15 +647,18 @@ un espace vide, destiné à être rempli par l'électeur, et por- De.
 tera toutes les listes de candidats publiées par le comité
 4 central en conformité exacte avec les prescriptions des
 articles 32 et 33; pourtant il ne peut plus être désigné de
+Lu suppléant.
 Les bulletins de vote doivent être disposés de telle sorte
 qu'on voie nettement de quelle manière ils doivent être pliés
 et fermés, et ne doivent porter rien d'autre que ce qui est RU:
+Le stipulé ci-dessus.
 ‘ER En même temps que les bulletins de vote, il est envoyé « Tease
 aux commissions électorales un nombre suflisant d'exemplaires de la feuille rectifiée comprenant les listes de; #48
 candidats et un timbre électoral avec accessoires. La feuille 4@
 rectifiée est en outre distribuée comme il est dit à l'ar- LE
 Le timbre électoral doit être identique pour tous les di-; Fr.
 stricts de vote dans le cercle électoral.
+HA CHAPITRE
 Le premier juillet de l'année au cours de laquelle expire » 4008
 de délai de trois ans depuis les dernières élections à la
 diète, les opérations du serutin commencent dans chaque
@@ -636,10 +667,12 @@ jusqu'à huit heures du soir, et le lendemain également de
 meuf heures à huit heures, chaque jour avec une suspen- “+4
 
 sion de deux heures au plus d'après la décision du comité
+électoral.
 Si l'Empereur et Grand-Duc a décrété de nouvelles élec
 tions, le scrutin commencera le premier jour du mois qui (il
 commence après soixante jours à dater de la publication
 : du'‘décret, et se continue comme il est dit dans le premier
+paragraphe.
 Il appartient au comité électoral de prendre toutes les dis-:
 positions nécessaires pour les opérations du scrutin.
 En particulier des mesures seront prises pour éviter que
@@ -664,10 +697,12 @@ Il est remis aux soins du comité électoral de faire afficher
 et tenir à la disposition de tous, dans le local du vote, la )
 chambre et lantichambre voisines, la feuille publiée par le
 comité central et portant le groupement des listes de can- de.
+didats définitives.
 
 Aux élections à la diète assistera une personne choisie
 par le comité électoral, et chargée, sur la demande des
 électeurs, de les aider à mettre sur le bulletin de vote les
+indications nécessaires.
 Ce mandataire suivra consciencieusement les indications
 de l'électeur, et gardera le secret sur tout ce qu'il apprendra
 à l'occasion du scrutin. S'il trahit ce secret, il sera puni
@@ -677,10 +712,12 @@ de ses fonctions.
 Lors du scrutin le président du comité électoral montrera
 aux personnes présentes, immédiatement avant le commencement du vote, que l'urne est vide, et ouvrira ensuite l'enveloppe dans laquelle sont placés les bulletins de vote.
 L'électeur qui veut exercer son droit de vote doit s'annoncer au comité électoral pour retirer un bulletin de
+vote. !
 
-! Lors du scrutin chaque électeur aura le droit de voter
+Lors du scrutin chaque électeur aura le droit de voter
 pour trois personnes au plus; il doit indiquer, comme
 il est dit à l'article 45, l'ordre dans lequel il désire les voir
+élus.
 Si un électeur veut donner sa voix à la liste de candidats
 d'une union d'électeurs inscrite sur le bulletin de vote, il
 marquera cette liste d'un trait rouge. S'il veut modifier
@@ -735,6 +772,7 @@ Dès que le scrutin est clos, les bulletins sont retirés de
 l'urne et comptés sans être ouverts. De même on compte le
 nombre des personnes qui, d'après les annotations à la
 liste électorale et au procès-verbal, ont exercé leur droit de
+suffrage.
 Tous les bulletins de vote émis sont ensuite placés dans
 une enveloppe solide, que trois au moins des membres du
 comité scellent de leurs sceaux placés de manière que l'enveloppe soit soigneusement fermée.
@@ -763,6 +801,7 @@ marquée sur le procès-verbal.
 Les opérations se terminent par la lecture du procèsverbal et l'annotation faite par le président du comité que
 le procès-verbal est exact. Ensuite le procès-verbal est placé
 dans une enveloppe adressée au comité central du cercle
+électoral.
 Des formulaires imprimés de procès-verbaux sont fournis
 au comité électoral par les soins du sénat.
 
@@ -774,6 +813,7 @@ scrutin, placés sous enveloppes séparées.
 Dans le cercle électoral de Laponie chaque électeur ne
 votera que pour une personne, et pourra employer le bulletin qu'il veut. On se conformera par ailleurs, pour les
 élections à la diète dans le cercle de Laponie, aux dispositions de la présente loi dans leurs parties applicables.
+CHAPITRE
 Des principes pour le caloul des voix "114
 
 Celui pour qui l'électeur a voté en première ligne reçoit une
@@ -792,11 +832,14 @@ ou, à la liste marquée par lui, apporté une autre modifi-
 . cation que celle de l'ordre des noms,
 ? ou écrit sur son bulletin de vote plus de trois noms,
 ou pourvu son bulletin d'un signe particulier ou de sa
+signature,
 ou employé un bulletin autre que celui fourni par le
+comité électoral,
 ou si le bulletin de vote n'est pas timbré,
 le bulletin est nul.
 Les bulletins de vote émis pour la liste de candidats d'une
 mème union d'électeurs comptent ensemble comme un groupe
+de voix.
 Les candidats à l'intérieur d'un même groupe de voix se
 classent d'après la grandeur des chiffres de voix obtenus
 par chacun dans le groupe d'après l'article 54, et sont
@@ -807,7 +850,8 @@ Chaque candidat dans le groupe reçoit ainsi, pour déter-
 . groupes, un chiffre de comparaison, qui, pour le premier
 du groupe, est égal au nombre total des bulletins du groupe,
 … pour le second la moitié et pour le troisième le tiers de ce
-- Si deux ou plusieurs groupes de voix appartiennent à une
+nombre. -
+Si deux ou plusieurs groupes de voix appartiennent à une
 … alliance électorale, ils forment un groupe de voix composé,
 dans lequel les candidats se classent d'après la grandeur
 - des chiffres de comparaison obtenus par chacun d'après
@@ -833,6 +877,7 @@ Si, dans un autre cas que celui spécifié par Varticle 58, un
 candidat est commun à deux ou plusieurs groupes de voix,
 simples ou composés, la somme des chiffres de comparaison
 4 qu'il a obtenus dans ces groupes constituera son chiffre de
+comparaison définitif.
 IL en sera de même, si quelqu'un a un chiffre de comparaison dans un groupe de voix et en même temps un chiffre
 de comparaison d'après l'artiele
 Le chiffre de comparaison résultant de l'addition définie
@@ -841,12 +886,15 @@ serait échu au candidat si tous les groupes de voix envisagés
 avaient constitué un groupe de voix composé. (
 En cas d'égalité du chiffre de voix ou du chiffre de comparaison, le sort décide du classement.
 
-: De la fixation des résultats du sorutin
+EIRE va à :
+
+De la fixation des résultats du sorutin
 et de la rédaction des mandats
 
 Dès que les bulletins de vote d'un district sont parvenus
 au comité central, les enveloppes doivent être ouvertes et
 les bulletins comptés en présence de tous les membres. du
+comité.
 Puis les bulletins de vote doivent être ouverts et rangés
 d'après les groupes de voix simples qu'ils constituent; les
 bulletins de chaque groupe et les voix obtenues par les
@@ -939,16 +987,19 @@ nouvelles élections devront avoir lieu sans retard. Le gouverneur fixera par vo
 
 Le mandat de député à la diète aura la teneur suivante:
 
-« Aux élections à la diète, qui le... ont lieu
+« Aux élections à la diète, qui le... ont eu lieu
 dans le cercle électoral de; N. N., domicilié à à été élu membre de la diète du
 Grand-Duché de Finlande, à dater de ce jour jusqu'à la elôture des prochaines opérations électorales. La présente
 attestation servira de mandat de député à la diète. » Lieu et
+
+date.
 
 Ù En cas de vacance le comité central expédie un mandat
 
 pour celui qui d'après l'article 67 doit entrer à la place du
 ; député sortant. En ce cas le mandat doit avoir la teneur
-« Attendu qu'aux élections à la diète qui ont lieu le:
+suivante : «
+Attendu qu'aux élections à la diète qui ont eu lieu le:
 “1 À “1 dans/le cercle électorale "Rene
 N. N. a été élu député à la diète du Grand-Duché de Fin-
 : lande, à dater du.: jusqu'à la clôture des prochaines élections à la diète; mais que cette place est devenue
@@ -960,8 +1011,8 @@ attestation servira de mandat de député. » Lieu et date.
 lis dans une enveloppe qui est scellée des sceaux du comité
 central et du président, et conservée jusqu'à la fin des élections suivantes. et
 Tous les calculs doivent être reliés ensemble, placés de
-ï même sous pli scellé et conservés comme annexe au procès-
-; En cas d'interruption dans les opérations de scrutation,
+ï même sous pli scellé et conservés comme annexe au procèsverbal. ;
+En cas d'interruption dans les opérations de scrutation,
 tous les bulletins de vote et calculs doivent être conservés
 le de telle sorte que personne n'y puisse avoir accès.
 ah Il est tenu un procès-verbal des séances du comité central.
@@ -995,6 +1046,9 @@ vote et fixés les résultats du scrutin.
 
 Les expéditions sortant du comité central sont signées au
 nom du comité par le président et contresignées par le
+secrétaire.
+
+CHAPITRE VIN
 
 Celui qui veut contester une élection de député à la diète
 doit le faire par écrit, et remettre sa plainte au gouverneur,
@@ -1013,6 +1067,8 @@ ci: par les communes; le prix des bulletins de vote et toutes
 les dépenses des comités électoraux centraux sont payés
 Mic sur le budget de l'état. st:
 <RR Les comités centraux et les comités électoraux ont lafran
+chise postale.
+à ARE:
 1148 Si un jour fixé dans cette loi tombe un jour férié, les dis- Le
 1 positions de la loi s'appliqueront au premier jour nonférié
 14 qui suivra. De:
@@ -1024,6 +1080,7 @@ a pourtant le droit de dissolution, défini par la loi (articles 3 et
 18). Mais il doit prescrire en même temps de nouvelles élections
 (voir article 37 de la loi électorale); la nouvelle diète se réunit au
 plus tard 90 jours après la dissolution de la précédente, et ses
+pouvoirs durent trois ans, sauf nouvelle dissolution.
 (2) Le « magistrat composé du bourgmestre et des échevins,
 est l'autorité administrative et judiciaire de la ville. Ses fonctions
 sont plus étendues que celles du maire et des adjoints. La commission communale a des fonctions assez analogues dans les communes rurales.
@@ -1034,6 +1091,8 @@ peut être libéré de cette charge à moins qu'il n'invoque une excuse
 légale ou une autre raison approuvée par la diète. » C'est ce qui
 explique qu'on lui demande son acceptation avant l'élection, ou
 avant de le proclamer élu (article 66 de la loi électorale).:
+
+A anis FAN Ho
 
 de Cercles électoraux LE
 Ce qui frappe quand on étudie les divisions électorales fixées par la loi, c'est leur grandeur.
@@ -1097,6 +1156,7 @@ qu'elle puisse être représentée dans la proportion exacte
 . de sa force, il faut un cercle élisant 12 41 — 53 sièges.
 Toute réduction du nombre des sièges nuira dans la
 plupart des cas aux minorités prises en bloc, et toujours
+à quelques-unes.
 
 Il ne suffirait donc pas, si on voulait établir en France
 
@@ -1113,7 +1173,7 @@ on voit souvent aux élections plusieurs candidats,
 n'est pas nécessaire de croire partout à des rivalités de
 personnes. Ensuite il est certain que le système français
 a pour conséquence d'empêcher, même pour le premier
-tour, la libre expansion des partis. où on est sûr
+tour, la libre expansion des partis. Là où on est sûr
 qu'il y aura ballottage, un parti peut se résigner dès le
 premier tour à se grouper autour d'un seul candidat
 pour prendre la première place parmi les partis qui
@@ -1124,6 +1184,7 @@ On peut donc, pour un pays comme la France, poser
 comme exigence minima: 1° que les cercles électoraux
 ne comprennent jamais moins de quinze mandats, et
 que par suite on réunisse en un même cercle trois ou
+quatre petits départements;
 
 2° que les départements qui ont un nombre de députés
 
@@ -1159,7 +1220,7 @@ de toutes les opinions. Toute délimitation géographique
 des cercles a en effet pour conséquence d'empêcher
 l'union de ceux qui sont parqués des deux côtés de la
 frontière; et il peut toujours arriver que deux moitiés de
-parti soient trop faibles pour réussir où le parti entier
+parti soient trop faibles pour réussir là où le parti entier
 réussirait. A la limite, on arrive à poser comme idéal:
 la situation électorale la plus favorable est celle où le
 pays entier forme un seul cercle géographique, dans
@@ -1179,6 +1240,7 @@ tandis que d'autres n'ont qu'une population clairsemée.
 Dans les régions moins peuplées le vote est plus difficile que dans les autres; les régions moins peuplées se-
 : raient proportionnellement moins représentées que les
 autres. Il est donc nécessaire de leur assurer une représentation en attribuant à des régions déterminées des
+mandats déterminés.
 Mais cette objection n'a plus de sens dans un pays
 comme la France, où la densité de population est plus
 uniforme, et où les distances à parcourir pour aller
@@ -1207,6 +1269,7 @@ Dans le cas envisagé plus haut d'une répartition de
 mandats mobiles, il faut naturellement, outre les
 comités de cercles, un comité central recueillant l'ensemble des données du scrutin pour procéder à la
 répartition. De mème si le pays ne forme qu'un seul
+cercle.
 et listes de candidats
 Le système idéal de représentation proportionnelle
 serait évidemment celui-ci. Étant donnés la population
@@ -1231,6 +1294,7 @@ Mais le scrutin de liste pur a deux inconvénients principaux: 1° l'électeur n
 élus; et à
 2° on ne peut attendre de lui qu'il connaisse tous les
 . candidats, surtout si la liste est longue; il est obligé de
+voter au hasard.
 C'est la direction du parti, un comité souvent inconnu
 de l'électeur, qui décide et du choix des candidats et de,
 leur place; cette direction à ainsi un pouvoir despotique. Plus la liste est longue, plus lés dangers de cette
@@ -1250,6 +1314,7 @@ parti peut allier toutes ses listes fragmentaires. ais
 Le système le plus remarquable dans ce genre est
 celui proposé par Siegfried lors de la réforme constitutionnelle en Wurtemberg. (1) Ce projet, dont le seul
 défaut est le trop de complication, a servi de base au “+0
+système finlandais.
 D'après la loi électorale finlandaise, les électeurs
 peuvent se grouper, au nombre de cinquante au moins,
 dresser et présenter une liste de trois candidats; cette à
@@ -1267,6 +1332,7 @@ auront peu à peu pour effet de décentraliser la direction
 des partis. Les nuances d'opinion qui naissent à l'inté- "44
 il rieur d'un parti peuvent se donner libre carrière sans
 troubler le parti, mais sans que la direction les étouffe
+arbitrairement.
 4. Mais on est en droit d'en attendre un effet autrement
 important: la dissolution même des partis politiques. CE
 Chaque union d'électeurs est autorisée à mettre en tête
@@ -1283,6 +1349,7 @@ ou la tendance n'a pas besoin d'être empruntée à un
 
 parti politique, mais peut désigner ou des intérêts très
 généraux, ou des intérêts particuliers, matériels ou
+autres.
 Or, dès qu'on se groupe autour d'intérêts matériels,
 
 les idéologies plus ou moins abstraites qui constituent
@@ -1345,14 +1412,16 @@ fonction se crée un organe, il est permis d'espérer que,:
 inversement, l'organe pourra susciter la fonction, Qu'on
 applique ce système; la logique de son fonctionnement
 sn. amènera les électeurs à se grouper au mieux de leurs “4
+intérêts.
 Ainsi qu'en peut le voir en lisant le texte de la loi, de:
 
 celle-ci laisse à l'électeur toute la liberté désirable.
 Celui-ci peut choisir sa liste; s'il n'en approuve aucune,
 il peut voter pour trois noms isolés. Pour se déterminer
 dans son choix, il lui suffit de se rendre clairement
+compte : ;
 
-; 1° Qu'en votant pour une des listes proposées, il sou-
+1° Qu'en votant pour une des listes proposées, il sou-
 
 118 tient de son vote non seulement les trois noms qu'elle
 
@@ -1377,6 +1446,8 @@ la scrutation. Mais une fois ces principes exposés et:
 : à suivre selon le degré de force numérique des partis.
 
 Il paraît donc inutile de développer spécialement ce
+
+point.
 
 Sur l'organisation électorale et la confection des listes;
 le projet français est inférieur au système finlandais.
@@ -1409,6 +1480,7 @@ plus loin (Calcul des voix et Manœuvres électorales). ME
 . La limitation obligatoire des listes a encore un autre y
 c'est de rendre le suffrage égal. Le projet à
 français le rend inégal. L'électeur y dispose d'autant de, #3
+voix qu'il y a de sièges dans le cercle. Pourquoi un à a
 électeur de la Seine aura-t-il 10 suffrages, tandis que ‘(h
 celui des Basses-Alpes n'en aura que 3? Le fait d'ha- à
 _biter dans une circonscription plus peuplée ne constitue
@@ -1433,7 +1505,7 @@ de personnes que leur situation sociale oblige parfois à
 se trouver le jour du vote hors du territoire de leur liste
 électorale. Je n'ai pas seulement en vue les commisvoyageurs; tous les salariés (ouvriers, employés, domestiques, fonctionnaires) rentrent dans cette classe. Pour
 être électeur, il faut en effet remplir certaines conditions
-de domicile: le salarié peut être obligé de quitter la
+de domicile: or le salarié peut être obligé de quitter la
 région où il est inscrit comme électeur et de se transporter dans une autre où il ne pourra pas le devenir. Il
 est donc contraint ou de perdre sa voix, ou de faire de fortes dépenses pour voter. La loi finlandaise lui conserve son droit de suffrage. Il lui suffira de se faire
 délivrer une carte d'électeur et de la présenter le jour
@@ -1478,6 +1550,7 @@ de ce système. Dans ce cas, la combinaison ci-dessus
 1 produirait un accroissement du nombre des bulletins
 A émis pour te! cercle électoral, et cet accroissement amènerait une augmentation correspondante du nombre de
 ses représentants, à la faveur duquel le candidat ainsi
+poussé serait élu.
 Calcul des voix
 Le Le calcul des voix échues aux candidats, le classe- +.
 ment de ceux-ci et la répartition des sièges se font
@@ -1492,10 +1565,12 @@ suffrages la totalité, la moitié, le tiers, etc. Les chiffres
 
 ainsi obtenus sont rangés par ordre de grandeur décrois-,
 sante, et les sièges à pourvoir sont affectés aux
+premiers nombres.
 Supposons donc un cercle élisant 7 députés et 3 partis
 ! présentant 7 candidats chacun. Le parti A réunit:
 
 En opérant les divisions indiquées, on. forme les
+séries :
 
 Comme on le voit, le parti obtient 4 sièges, À en a
 il serait tiré au sort.
@@ -1516,7 +1591,7 @@ présentation des candidats; chaque candidat prenant
 sur les différents bulletins de vote une valeur différente,
 
 de la représentation proportionnelle
-il fallait trouver un symbole de cette valeur. De la
+il fallait trouver un symbole de cette valeur. De là la
 règle formulée dans l'article
 Le système des groupements d'électeurs présentant
 une certaine complexité, les calculs à effectuer lors du
@@ -1527,7 +1602,8 @@ en les suivant attentivement; d'autre part je ferai
 remarquer que ces longs calculs, inséparables de toute
 représentation proportionnelle, sont faits par des
 comités spéciaux, et que l'électeur point à s'en
-: On a soulevé, il est vrai, l'objection que, dans ces
+occuper. :
+On a soulevé, il est vrai, l'objection que, dans ces
 : conditions, l'électeur ne peut contrôler la scrutation.
 à Cette objection n'a aucun sens. Le scrutin tel qu'il est
 pratiqué en France offre encore moins de garanties de
@@ -1577,6 +1653,7 @@ suflrages qui doit servir de base: sinon, on ferait pâtir
 les candidats des erreurs de classement commises par
 l'union qui les propose, et on avantagerait injustement
 les candidats dont l'union aurait, plus ou moins accidentellement, rencontré la résultante des opinions des
+électeurs.
 Pour déterminer le rang des candidats par rapport à
 ceux d'autres listes, on part donc de la totalité des suffrages recueillis par la liste; conformément à la règle
 générale, le premier candidat a pour symbole ce chiffre,
@@ -1601,6 +1678,7 @@ que le parti non divisé mettrait en ligne. Dans la con
 currence avec les autres partis, on se basera donc sur
 la somme des suffrages recueillis parles diverses listes. Ra.
 Le premier candidat de l'alliance aura pour symbole
+de sa valeur ce chiffre même; le second la moitié, le
 à troisième le tiers, etc. Ce sont de nouveaux chiffres de (108
 comparaison, que nous pourrons appeler secondaires
 par rapport aux précédents. AUS
@@ -1629,7 +1707,7 @@ tique. — Mais, ne voulant ici que donner une applica- à
 de la représentation proportionnelle
 tion concrète des règles citées "plus haut, nous nous
 contenterons à moins de frais.
-Soit donc un cercle élisant 9 députés. Il y a en pré-
+Soit donc un cercle élisant 9 députés. Il y a en présence : ;
 1° Une alliance électorale (parti comprenant 3 unions
 HIER A;, A+, A>, dont les listes de candidats sont respectivement
 1 {4° Une union isolée avec les candidats Da, Db, Dec;
@@ -1668,6 +1746,7 @@ La liste a 1.500 suffrages; passe avant, Æb. il
 Chiffres de comparaison
 Supposons en outre des candidats isolés, dont les
 chiffres de voix sont en même temps chiffres de com
+paraison : ;
 
 Il ne resterait plus qu'à ranger tous ces candidats
 d'après les chiffres de comparaison obtenus. Mais nous:
@@ -1697,6 +1776,7 @@ Il se trouve ou peut toujours se trouver dans une
 … société donnée des personnes d'un mérite assez éminent
 …. pour que plusieurs partis désirent avoir leur concours.
 Le cas se présentera certainement souvent dans des
+organisations analogues au système finlandais :
 
 1° des listes, alliées, fragments d'un parti, peuvent
 
@@ -1768,7 +1848,8 @@ primaires qu'il obtient dans chaque liste isolée. — Supsons que, dans l'exemp
 _Bc et de l'alliance soient une seule et même per- si
 sonne. Dans le classement, ce candidat aura pour Le
 chiffre primaire la somme des chiffres de'Be et Be,
-… Lorsqu'un candidat est commun à plusieurs groupes
+n'a que …
+Lorsqu'un candidat est commun à plusieurs groupes
 
 de la représentation proportionnelle
 de voix non alliés, on additionne de même les chiffres
@@ -1808,6 +1889,7 @@ problème; c'est celle que, dans son projet primitif, À
 M. von Wendt avait indiquée. Cependant, comme il le En
 fait maintenant remarquer, on peut en concevoir une À
 autre peut-être meilleure, (pour le cas des candidats
+communs aux listes non alliées). Puisque, en définitive,
 on les sort des groupes où ils figurent, il est plus simple Ne
 1 ne pas même les y faire entrer. Au lieu d'additionner ni
 leurs chiffres de comparaison, on prendrait simplement ‘AR
@@ -1847,10 +1929,11 @@ de suffrage compliqué, quoï qu'on fasse. La complication
 doit se trouver quelque part. Le système finlandais la
 place dans les opérations de scrutation, qui sont faites
 par des techniciens. Le rôle de l'électeur est au contraire
-simple: il chercher, dans l'alliance de son parti, la
+simple: il va chercher, dans l'alliance de son parti, la
 liste qui lui plaît le plus, la marque, change, s'il le veut,!
 
 .. l'ordre des noms et dépose son bulletin: son rôle est
+fini.
 
 Dans le projet français la scrutation et l'aspect des
 listes sont simples; mais l'électeur hérite de la complication inévitable, dès qu'il veut s'affranchir des pures
@@ -1876,6 +1959,7 @@ sait qu'il ne saura user avec discernement, et dont le
 sorte que, ces candidats une fois élus, celui qui les
 suit sur la liste passe aussi grâce à l'excédent de voix,
 tout en ne recueillant lui-même qu'un nombre de suffrages ridiculement petit. On aura alors une caricature
+d'élection.
 
 de la représentation proportionnelle
 En fait le projet français enlève à l'électeur sa voix
@@ -1884,7 +1968,7 @@ une liste ayant un candidat commun avec une autre
 ï alliance forme néanmoins, pour les autres noms, une
 voix de parti. La loi finlandaise permet du reste le panachage comme le veut le projet français (par l'inscription de noms dans le cadre vide). Mais ces suffrages
 sont en réalité perdus; et c'est justice, car ou bien
-l'électeur aurait trouver 49 autres personnes pour
+l'électeur aurait pu trouver 49 autres personnes pour
 présenter la liste, et il est coupable de négligence, ou
 bien il est seul à vouloir cette combinaison, qui n'a aucune raison électorale d'être.
 Dans un article de la Revue des Deux Mondes,
@@ -1900,7 +1984,8 @@ sans tâter le terrain, la direction court le risque de voir!
 beaucoup de membres du parti voter dans le cadre vide
 ou présenter des listes non alliées aux siennes: le résulktat serait une perte de sièges pour le parti. Le nombre
 des candidats du parti ayant une limite supérieure in-
-: s'orienter pour savoir les noms qui ont les plus grandes
+il y a un intérêt de premier ordre à :
+s'orienter pour savoir les noms qui ont les plus grandes
 à chances de succès. Les nuances ressortent d''ellesmêmes, puisqu'on au-devant d'elles.
 
 Les combinaisons de noms, sauf la réserve cidessus, n'ont pas de limite. Le parti a intérêt à en
@@ -1909,6 +1994,7 @@ plaisent aux différents groupes d'électeurs: elles se De.
 manifestent dans ces votes préliminaires. On ne voit ‘.
 pas de place pour une pression du comité central.
 À Au contraire l'expérience des élections finlandaises
+À de lui.
 Glassement définitif des candidats à
 Revenons à l'exemple de scrutin étudié plus haut.
 soient les mêmes personnes; de même dans l'alliance! À
@@ -1923,13 +2009,15 @@ l'alliance disparaît, et passe au second rang
 3.425, tandis que prend le chiffre secondaire 2.283 Le
 devient 4° et a le chiffre secondaire 1.712 ‘/,.
 Les candidats communs à une alliance et à une liste
+Deck.
 
 1 isolée, ete., sont séparés des autres. Pour ces candidats,
 les chiffres de comparaison deviennent ape
 til Le classement général des candidats, en combiil nant les résultats de la page 91 avec ceux de ce:
 cune, n'a pas de siège en propre, mais est
 aussi son représentant, de même que est aussi
-S'il n'y avait pas de candidats communs, le résultat
+S'il n'y avait pas eu de candidats communs, le résultat
+aurait été :
 4 soit pour À quatre sièges, pour deux, pour deux et
 pour un. Trois candidats seraient différents.
 4 » Les dispositions prises pour le remplacement de députés sortant avant la fin de la législature n'ont pas
@@ -1954,7 +2042,7 @@ soit, donnera l'assurance que des manœuvres ne
 seront pas tentées, ni même qu'elles ne pourront pas
 quelquefois réussir. La seule question importante est
 celle-ci: ces manœuvres seront-elles aïisées, et par
-suite fréquentes? il semble que la loi finlandaise
+suite fréquentes? Or il semble que la loi finlandaise
 donne de solides garanties à cet égard.
 La possibilité de trafics résultera surtout de ce que la
 loi autorise des candidatures communes. Dans ces conditions, on peut concevoir deux cas:;
@@ -1985,7 +2073,7 @@ A voit élire également son premier candidat; la manœuvre à échoué, et a pe
 
 n'aura aucun représentant, au lieu qu'il était sûr d'en
 avoir un restant honnête.
-il faut se rappeler que les cercles électoraux fin- ne:
+Or il faut se rappeler que les cercles électoraux fin- ne:
 landais sont très grands. Il est en fait impossible d'évaluer les forces des adversaires et les siennes proprés à
 une centaine de voix près, et encore plus de calculer le
 quotient d'élection avec cette précision; car ce quotient
@@ -2010,6 +2098,11 @@ premier exemplaire de souche, exemplaire du gérant;
 deuxième exemplaire de souche, exemplaire de l'administrateur;
 troisième exemplaire de souche, exemplaire de l'imprimeur;
 neuf exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement.
+
+et huit exemplaires d'auteur numérotés a,
+exemplaires d'auteur.
+
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureusement limités au nombre d'abonnements à chaque instant souscrits; nous ne vendons point d'exemplaires
@@ -2019,12 +2112,16 @@ pour tous pays.
 Les Cahiers de la Quinzaine sont composés à la main,
 . en caractères fin dix-huitième siècle (Didot) de la fonderie Mayeur (Allainguillaume et compagnie succes-
 . Seurs) 21, rue du Montparnasse, à Paris, sixième
+arrondissement.
+
+A TARA se te
 
 à Me savoir ce que sont les Cahiers de la Quinzaine,
 à _ül suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 &,rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième, de la quatrième, de la
 cinquième, de la sixième ou de la septième série.
 Pour savoir ce qui a paru dans les cinq premières en.
 séries des cahiers, 1900-1904, envoyer un mandat de
@@ -2032,10 +2129,11 @@ cinq francs à M. André Bourgeois, même adresse; on
 recevra en retour le catalogue analytique sommaire,
 ï 1900-1904, de nos cinq premières séries, premier cahier
 15 de la sixième série, un très fort cahier de XI+408
+grand jésus, marqué cinq francs.
 Pour s'abonner à la huitième série des cahiers, qui
 . est la dernière série, envoyer en un mandat à M. André
 ni Bourgeois, même adresse, le prix de l'abonnement: on
-recevra en retour les seise cahiers parus de cette hui-
+recevra en retour les seise cahiers parus de cette huitième série.
 Pour s'abonner à la neuvième série des cahiers, qui
 est la série en cours, envoyer en un mandat à M. André
 Bourgeois, même adresse, le prix de l'abonnement; on
@@ -2043,10 +2141,12 @@ recevra les cahiers parus, et de quinzaine en quinsaine,,
 à leur date, les cahiers à paraître de cette neuvième sA
 
 (4 rez-de-chaussée, Paris, cinquième arrondissement.
+Dur an
 À Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordi- ‘Ce
 7 naires; la souscription ne confère aucune autorité sur
 1% la rédaction ni sur l'administration; ces fonctions )4
-« Nos Cahiers paraissent par séries; une série paraît À
+demeurent libres. «
+Nos Cahiers paraissent par séries; une série paraît À
 dans le temps d'une année scolaire, d'une année Ne.
 ouvrière, d'octobre-novembre à juin-juillet; l'abonne- en.
 ment se prend pour une série.
@@ -2069,6 +2169,10 @@ naturellement aux ‘premières inscriptions; c'est ce numéro d'inscription qui
 numéro du tirage réservé à chacun des souscripteurs; nn,
 l'édition sur whatman est strictement limitée au
 rombre d'exemplaires à chaque instant souscrit.
+
+LA à LCR
+
+à CARRE NE
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes. “4

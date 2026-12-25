@@ -5,7 +5,7 @@ lang: fr
 title: Courrier de Chine
 author: lionel-landry
 isAvertissement: false
-wordCount: 2046
+wordCount: 2070
 ocrSource: "Extracted 2026-05-25 from conflated ~/charlespeguy.com/raw/s02-c14-expulsion-de-nicolas-paouli.txt lines 2994–3279; identified by running headers 'Lionel Landry / COURRIER DE CHINE' and Tien-Tsin datelines."
 translationNotes: "OCR garble preserved (e.g. 'fé^Tier' → février, 'Landrj-' → Landry, page-number artifacts). The trailing editorial note (lines 281–286) is Péguy's notice that Landry's letters arrived in time and a full cahier on the expedition will follow in series III. The migration parser had dumped the entire cahier into s02-c14--expulsion-de-nicolas-paouli; this portion is reattributed here."
 ---
@@ -59,7 +59,7 @@ Un certain nombre d'officiers, plus nombreux que
 je n'aurais pensé, ont la conscience et le raisonnement de leurs idées (analogues aux nôtres ou différentes), l'intelligence des idées des autres. Et je n'ai
 pas été étonné de trouver ces derniers parmi ceux
 
-qui ont le plus et le plus agi. En fait, il y avait
+qui ont le plus vu et le plus agi. En fait, il y avait
 distinction bien trancliée entre la masse et l'élite,
 hétérogénéité dans l'ensemble.
 
@@ -95,6 +95,7 @@ tête leur programme de pillage lorsqu'ils arrivent à
 un village; les uns doivent aller aux chevaux, les
 autres aux fourrures, etc. Je crois que leur puissance
 militaire est un grand blufl*: la guerre de 1877 le
+laisserait croire.
 
 Les individualités les plus intéressantes se rencontreraient, je crois, parmi les Américains. C'est aussi
 chez eux que j'ai trouvé le plus d'idée, le plus de
@@ -131,7 +132,7 @@ donné le tort de raconter avec force détails tragiques la prise de je ne sais 
 observée de deux jours de marche en arrière.
 
 Depuis quelques semaines, le stationnement et
-l'inaction ont de déplorables cfTcts sur les troupes. Il se forme des compromissions extraordinaires
+l'inaction ont eu de déplorables cfTcts sur les troupes. Il se forme des compromissions extraordinaires
 entre les souteneurs et cambrioleurs chinois et les
 troupiers. Ils vont piller, boire et fumer l'opium
 ensemble. Le rapatriement ou la marche en avant
@@ -165,6 +166,7 @@ travaillent exclusivement à leur profit. Ils se font
 Chinois, portent la natte, le costume, parlent la
 langue, apprennent à leurs élèves un latin de cuisine invraisemblable, mais point le français: donc
 leur but n'est pas de développer en Chine l'influence
+occidentale.
 
 Ce but, certains le proclament, disant quïls ont été
 parfois près d'y atteindre. C'est la conversion de la
@@ -180,6 +182,7 @@ et se fortifient. Certes, les réclamations excessives,
 peut-être même les exactions des Pères ont surexcité
 les Chinois: mais quand les troupes partiront ils
 seront armés. Je me demande s'ils n'ont pas l'intention de réaliser la conversion de la Chine par une
+action militaire.
 
 L'exemple du Paraguay est toujours intéressant
 à étudier. Les Jésuites ont formé, d'un peuple qui
@@ -195,7 +198,7 @@ leur était très nuisible et qu'ils ne la souhaitaient
 J'ajoute que je crois la question des missions différente à Madagascar, au Soudan, en Chine, en
 Syrie, etc. Je crois que pour apporter une réponse
 motivée aux questions que vous m'avez posées au
-départ, il faut l'impartialité, que j'ai tâché de conserver, et le long séjour, que je n'ai faire. J'ai
+départ, il faut l'impartialité, que j'ai tâché de conserver, et le long séjour, que je n'ai pu faire. J'ai
 cherché les avis de ceux qui connaissent le pays, et
 tâché d'éliminer ce que pouvaient leur suggérer
 leurs préjugés ou leurs intérêts. Des gens de bonne
@@ -205,11 +208,12 @@ des conclusions analogues.
 Gomme toujours, je vous écrirai au hasard des
 
 circonstances et sur le point qui me paraîtra le plus
+intéressant.
 
 Salut et fraternité.
 
 Depuis que ces lettres nous sont parvenues, nous avons
-dans les Journaux que les corps expéditionnaires
+lu dans les Journaux que les corps expéditionnaires
 étaient rassemblés et rembarques. Aussitôt que notre
 ami nous sera revenu, nous lui demanderons tout un
 cahier sur cette expédition. — Ce cahier passera dans
@@ -240,10 +244,13 @@ le Mystère de la Justice
 cahier a été composé par des ouvriers syndiqués
 
 Nous tenons gratuitement à la disposition de nos
+abonnés
 Marcel et Pierre Baudouin: Jeanne d'Arc, drame en
+trois actes;
 
 Jérôme et Jean Tharaud: la lumière
 Pierre Baudouin: Marcel, premier dialogue de la
+cité harmonieuse.
 
 Envoyer un franc pour les frais d'envoi.
 
@@ -285,6 +292,8 @@ Monsieur Henri Turot, du
 JOURNAL, fait le tour du monde
 à l'envers.
 Qui des deux arrivera le plus
+vite ?
+NOTES POUR LES IGNORANTS
 Monsieur Gaston Stiegler est bien celui qui
 a fourni régulièrement des chroniques théä-
 trales à la Revue Socialiste.
@@ -305,5 +314,7 @@ Depuis Philéas Fogg l'endroit pour un tour
 
 du monde consiste à marcher de l'ouest
 a l'est, et l'envers de l'est à l'ouest.
+
+MÉMOIRES ET DOSSIERS
 
 rue de la Sorbonne, au second

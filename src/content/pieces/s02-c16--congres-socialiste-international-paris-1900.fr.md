@@ -5,11 +5,12 @@ lang: fr
 title: Congrès socialiste international Paris 1900
 author: charles-peguy
 isAvertissement: false
-wordCount: 61859
+wordCount: 58116
 ---
 Congrès socialiste international Paris 1900
 
 M. l'abbé Olivier, l'impression que l'éminent curéarchiprêtre pouvait bien ne pas être l'aigle qu'on avait
+cru jusque-là.
 Pour comble d'impertinence, deux mois durant, la
 polémique une fois finie, le Sans-Patrie dédia tous ses Se
 articles à M. l'abbé Olivier et il les faisait précéder BR”
@@ -25,6 +26,7 @@ s'il vient à mourir, ce n'est pas une
 victime simplement, c'est un mar- RCE.
 tyr, car il a combattu pour les
 à foyers et les autels.
+(Évangile selon SAINT... OLIVIER)
 Enfin, depuis, il ne se passe guère de semaine sans de
 que dans le corps du journal on voit à tout propos
 apparaître et comparaître celui que la feuille socialiste
@@ -59,7 +61,8 @@ avait présenté la messe dela façon la plus orthodoxe,
 telle que l'Église la présente elle-même dans ses cathé=
 chismes. L'abbé Talva connaissait les sacrés canons
 peu près comme l'abbé Olivier le sermon sur la
-- Les feuilles de sacristie donnèrent à leur tour: ne
+montagne. -
+Les feuilles de sacristie donnèrent à leur tour: Pu ne
 ù d'elles alla mênie jusqu'à conseiller aux élèves de
 chahuter leur professeur. Ils ne bougèrent pas.
 . Enfin deux pères de famille, chefs du parti clérical et"
@@ -73,12 +76,14 @@ professeur n'étant nullement critiqué, le professeur
 … n'avait aucune réponse à leur faire; mais que le citoyen
 se ferait un plaisir de les recevoir à son domicile parti-
 . Culier, où il leur donnerait les explications qu'il jugerait
+convenable.
 Quant à l'autorité universitaire, elle n'avait pas
 attendu si longtemps pour se mettre en branle: Le
 proviseur de Sens et le recteur de Dijon passent pour
 des cléricaux et des conservateurs; en outre, en bons -
 fonctionnaires qu'ils sont, ils détestent les histoires,
-d'où qu'elles viennent, et M. Hervé leur en attirait de -
+d'où qu'elles viennent, et M. Hervé leur en attirait de
+fort désagréables. -
 Ils n'ignoraient point que le professeur d'histoire ne
 faisait pas de politique en classe; qu'il avait conservé
 sur tous ses élèves, au milieu de tous ces incidents, une
@@ -118,6 +123,8 @@ pas, par peur d'une histoire avec les cléricaux, s'en
 attirer une autre plus grave avec les anticléricaux.
 L'affaire en resta là, on attendit une meilleure occa- b:.
 
+sion.
+
 L'affaire du Pioupiou de l'Yonne
 L'occasion s'offrit bientôt et on ne la laissa pas échapper cette fois.
 Les groupes de jeunesse socialiste de l'Yonne avaient
@@ -138,6 +145,7 @@ membres de l'enseignement, habitués à parler aux Se
 à enfants et aux jeunes gens.
 Il y avait-même quelques gravures parlant aux yeux;
 à rien n'y manquait, pas même des vers: SE
+à En voici un échantillon : FRS
 be: Je poussais gaiment la charrue;
 "tes Sous le soleil cuisant:
 Ou les bises bourrues,
@@ -148,14 +156,19 @@ J'ai le beau pantalon garance, FES
 Et mon fusil.
 Fusil que je caresse, -
 Que je fourbis avec tendresse,
+- J'en fais ici serment :
 Jamais, bons et compatissants,:
 Nous ne ferons couler le sang
-: Si tu lances des balles
+Des pauvres gens. :
+Si tu lances des balles
+Brutales,
 Elles seront, mon bon ami,,
 LEE Je sais pour qui!
 
 Nous ne ferons couler le sang
+Des pauvres gens.
 Si tu lances des balles
+Brutales,
 Elles seront, mon bon ami,
 Je sais pour qui!
 Aimez-vous mieux ces dix commandements du soldat?
@@ -185,7 +198,8 @@ avait reproduit un de ses articles parus récemment dans le.
 le Travailleur et qu'il trouva sans doute assez édifiant -
 pour être mis sous les yeux des conscrits. L'article était
 écrit d'ailleurs en leur intention, comme l'indique son:
-— Petit conscrit, enfant du peuple, pourquoi vas-tu
+AUX CONSCRITS —
+Petit conscrit, enfant du peuple, pourquoi vas-tu
 la caserne?
 — Par peur des gendarmes qui m'enverraient à Biribi
 en cas de refus de service.;
@@ -199,7 +213,7 @@ servir de larbin, de groom, de cocher, de palefrenier,
 de cuisinier, de déménageur ou de bonne d'enfant à mes
 officiers et à leurs femmes; parce qu'il me déplaît d'èts #1
 le dindon qui fait trois ans, tandis que les fils des riches,
-qui ont les moyens d'user leurs fonds de culotte
+qui ont eu les moyens d'user leurs fonds de culotte
 jusqu'à vingt-six ans sur les bancs des écoles, ne nt.
 qu'un an; parce que.je sais qu'à nos portes, en Suisse, par
 une organisation intelligente, économique et démocratique, on a réussi à organiser une solide armée de
@@ -243,7 +257,7 @@ ruine et à l'invasion; je penserais que ces deux expériences suflisent; que le
 
 ses troupes pour tenter une troisième expérience se
 
-à mettrait par même hors la loi; je penserais que mon
+à mettrait par là même hors la loi; je penserais que mon
 
 quinzième cahier de la deuxième série Ra:
 devoir est de le coucher respectueusement en joue et
@@ -255,7 +269,8 @@ quelques pierres que les grévistes affamés pourront
 nous lancer à la tête et je dirai à mes camarades qu'en
 cas de commandement de faire feu le devoir des polirons est de tirer en l'air, celui des hommes de cœurde
 refuser de tirer sur leurs frères, les travailleurs en
-— Petit conscrit, enfant du peuple, que feras-tu sites
+blouse. —
+Petit conscrit, enfant du peuple, que feras-tu sites
 chefs demandent des volontaires pour aller à Madagascar, au Tonkin, en Chine ou ailleurs défendre « nos.
 — Je tâcherai d'abord de ne pas leur éclater de rire au He.
 nez quand ils viendront nous débiter leurs tirades
@@ -281,7 +296,8 @@ alors, dans la ville où tu tiendras garnison, tu vois des
 milliers de travailleurs, républicains et socialistes, parcourir les rues en criant: « A bas la guerre! » Que
 feras-tu si on veut te mener contre ces gens, qu'on te
 représente comme des traîtres, vendus aux Prussiens et
-— Je dirai à mes camarades que ces hommes ont
+aux Anglais ? —
+Je dirai à mes camarades que ces hommes ont
 raison de ne pas vouloir être menés à la boucherie pour
 les beaux yeux du Tsar ou pour lui conserver une
 grosse part du gâteau chinois; qu'ils ont raison, de refuser de tirer, pour des intérêts pareils, contre les travailleurs anglais ou allemands, nos frères de travaii et
@@ -294,10 +310,14 @@ IV. — Où l'administration universitaire, ayant cru
 lever un lièvre, leva un sanglier.
 La suite à la troisième série.
 
+JEAN GRAVE ET URBAIN GOHIER
+
 ES Nous avons reçu la lettre suivante: Ta
 Paris, le 4 juillet.
+Monsieur,
 Dans votre « Treizième cahier vous usez de votre droit
 de journaliste comme il me plaît d'user du mien: cest
+parfait.
 LES Je vous ferai cependant observer que, sous prétextede
 déplorer une querelle déjà lointaine, vous la tirez de l'oubli:
 ce qui est une ingénieuse façon de mettre de l'huile sur le feu.
@@ -313,18 +333,21 @@ et ne me procure aucun avantage. Mais j'ai une mère qui
 ne se soucie pas d'un malentendu de cette espèce, et c'est
 assez pour que je vous envoie la présente rectification.
 Recevez, Monsieur, mes salutations.: ME:
+URBAIN GOHIER
 Cette rectification intéresse entre autres
 le gérant de ces cahiers; ES De
 Se et Jean Grave lui-même.
 Le Depuis qu'elle nous est parvenue, nous avons reçu de
 Jean Grave une lettre à Ludovic Marchand, où iléclaire
 are plusieurs points du débat.
+Le Gérant : CHARLES PÉGUY
 Ce cahier a été composé et tiré au tarif syndical Be.
 
 SHECR Nous tenons gratuitement à la disposition de nos Has
 es Marcel et Pierre Baudouin: Jeanne d'Arc, drame en
 Jérôme et Jean Tharaud: la lumière: TA
 ERA" Pierre Baudouin: Marcel, premier dialogue de la
+cilé harmonieuse.
 Envoyer un franc pour les frais d'envoi.
 Adresser à M. André Bourgeois, administrateur des
 cahiers, 16, rue de la Sorbonne, Paris, la correspon- ÉsR”
@@ -348,9 +371,13 @@ le jeudi soir de deux heures à cinq heures. es
 k. Ainsi que nous l'avons annoncé, le seizième et dernier
 cabier de la deuxième série sera le compte rendu sténographique non officiel du cinquième congrès socialiste
 international, tenu à Paris en septembre 1900. Non seulement ce compte rendu est un monument unique, mais
+instrument indispensable. -
 
-- Nous avons donné le bon à tirer après corrections
+Nous avons donné le bon à tirer après corrections
 à pour deux mille exemplaires de ce quinzième cahier
+
+tes As
+ante bataille socialiste
 
 Nous lisons dans Réveil du Nord, journal socialiste,
 numéro daté du mardi 9 juillet: -
@@ -359,7 +386,7 @@ couvert, douze à quinze mille personnes coup, tenté par Valentin, est très ma
 torodrome de Roubaix. couche et le puntillero l'achève aussi- A
 
 La présidence de la lidia est dévolue tôt.
-à M. Bouzanquet de Balestrier, président 3° toro. — Voïci Ballerio, une bête
+à M. Bouzanquet de Balestrier, président 3° toro. — Voïci Ballerio, une bête su
 de lU. T.=V: perbe, qui, au lieu de mettre toute la
 
 Le toro Quincaillero, ayant péri assas- fougue des autres, se promène en cusiné par ses congénères, la lidia ne com- rieux, l'air très calme. Il fuit les picaportera que cinq bichos. dores, et prend néanmoins deux sutoro. — Le premier toro Rumbon, perbes piques qui le rendent quelque
@@ -401,7 +428,7 @@ cion de France. rieusement.; SÉRSS
 Les deux premiers coups de Spada A ce moment, le soleil, qui bon dait,
 sont mal donnés, l'épée saute hors de la fait une rapide apparition qui on: ere
 blessure. Le troisième coup est bien ap- aux arènes une apparence méridion e..
-pliqué; mais le toro, courant encore, C'est un véritable coup de féerie: le
+pliqué; mais le toro, courant encore, C'est un véritable coup de féerie: le pu
 Note pour les lâches: Flatter les vices du peuple' est encore
 plus lâche et plus sale que de flatter les vices des grands.
 
@@ -412,7 +439,10 @@ SRE Dans leur première série les Cahiers de la Quinza ne
 ù consultation internationale ouverte à la Petite Répu-
 à blique sur l'affaire Dreyfus et le cas Millerand:
 dans le cinquième cahier les réponses de Van Kol — « “CS _Bebel — Vandervelde — Plekhanov — Iglesias — Andre:
+Costa — Enrico Ferri — Louis Bertrand — Kautsky
 dans le sixième cahier les réponses de Tom Mann
+
+Ludwig Meyer :
 
 dans le huitième cahier les réponses de Liebkne ‘ht -
 dans le onzième cahier la réponse de. Rosa Luxe
@@ -420,10 +450,16 @@ dans le onzième cahier la réponse de. Rosa Luxe
 Antonin Lavergne. — Jean Coste ou l'Ins! jituter
 
 1418 On a ici le texte même du cinquième congrès socia- Le
+liste international, tenu à Paris en septembre 1900.
 De MM. Corcos frères, sténographes habituels du Parti
 socialiste français, en avaient établi par nos soins la
+sténographie.
 Nous publions cette sténographie comme les sténographes nous l'ont fournie. Hubert Lagardelle a revu
-le texte. M. Sorel a bien voulu revoir les épreuves et
+le
+
+une
+
+texte. M. Sorel a bien voulu revoir les épreuves et
 annoter. Mais ils ne se sont proposé que de rester
 fidèles à la sténographie, que\nous avons voulu éditer
 en véritables historiens. Pour la méme raison nous
@@ -438,6 +474,7 @@ introduction fera un cahier de la troisième série.
 Le Congrès de Londres, en 1896, dans sa dernière
 séance avait voté la résolution suivante
 Le bureau du Congrès est chargé de rédiger l'invitation
+au prochain Congrès en faisant exclusivement appel
 1° Aux représentants des groupements qui poursuivent la
 substitution de la propriété et de la production socialistes
 ? à la propriété et à la production capitalistes et qui considèrent l'action législative et parlementaire comme un des
@@ -450,6 +487,7 @@ La vérification du mandat des délégués sera faite par
 leurs nationalités respectives, sauf recours devant une Commission spéciale, élue par toutes les nationalités représentées au Congrès. Les mandats de toutes les nationalités
 représentées par moins de cinq délégués seront soumis au
 comité de vérification des mandats ainsi que les mandats
+douteux.
 É. Le Congrès décide que le prochain Congrès aura lieu en
 k. Allemagne pendant le courant de l'année 1899. En cas d'empêchement à la tenue du Congrès en Allemagne, il est
 résolu que le Congrès se réunira à Paris en 1900. (1)
@@ -474,6 +512,7 @@ politique bourgeois; qui se soumettent enfin à l'autorité de
 « A la majorité.
 L'autre texte, signé par Liebknecht, Singer et beaucoup de délégués allemands, autrichiens, danois, polonais, hollandais, etc., était énoncé ainsi: à
 Le prochain Congrès international socialiste aura lieuen
+l'année 1900.
 è Y auront accès les représentants des parlis socialistes
 et des organisations ouvrières, qui se tiennent sur le terrain de la lutte de classe, reconnaissent la conquête du
 pouvoir politique par la classe ouvrière comme nécessaire
@@ -487,6 +526,7 @@ glais étaient encore plus rigoureux et le dernier paragraphe portait: « Les an
 s'ils s'appellent communistes anti-parlementaires où
 toute autre dénomination... »
 (1) Cette formule était dirigée contre les amis de Domela Nieuwenhuis et de Cornelissen en Hollande.
+a PRÉPARATION DU CONGRÈS
 Le Comité général du Parti socialiste français adressa
 4 en mai 1900 l'appel suivant aux organisations ouvrières: DE
 et socialistes des deux mondes, en vue du Congrès
@@ -544,7 +584,7 @@ les décisions du Congrès de Londres et en aboutissant
 ensuite aux résolutions résultant de la transaction intervenue à la conférence de Bruxelles entre les organisations
 socialistes françaises et les organisations socialistes des
 autres pays:
-Le Congrès de Londres a donné mandat à son bureau de convoquer le prochain Congrès à Paris, en 1900, en faisant appel exclu-
+Le Congrès de Londres a donné mandat à son bureau de convoquer le prochain Congrès à Paris, en 1900, en faisant appel exclusivement
 1° Aux représentants des organisations qui se proposent
 pour but de substituer à la propriété et à la production capitalistes la propriété et la production socialistes et qui considèrent l'action législative et parlementaire comme un des
 moyens nécessaires pour atteindre ce but;
@@ -553,6 +593,7 @@ moyens nécessaires pour atteindre ce but;
 En exécution de ce mandat, nous soussignés, membres du bureau
 de Londres, nous avons transmis nos pouvoirs aux membres du -
 À Comité d'entente socialiste français, avec mission d'inviter au Con-
+grès
 4 1° Toutes les associations qui adhérent aux principes
 essentiels du socialisme: socialisation des moyens de production et d'échange; union et action internationales des
 - travailleurs; conquête socialiste des pouvoirs publics par le
@@ -561,6 +602,7 @@ prolétariat organisé en parti de classe;
 sur le terrain de la lutte de classe et déclarant reconnaitre
 la nécessité de l'action politique, donc législative et parle-
 …. menlaire, ne participent cependant pas d'une manière
+directe au mouvement politique.
 
 é Cette solution transactionnelle a été adoptée unanimement par les onze nations représentées à Bruxelles, à
 
@@ -568,7 +610,9 @@ l'exception de la France, qui a réservé sa réponse après
 
 consultation des cinq organisations adhérentes au Comité
 
-. Avec la même unanimité, la conférence préparatoire a
+d'entente. .
+
+Avec la même unanimité, la conférence préparatoire a
 
 décidé qu'après avoir entendu les déclarations du bureau
 de Londres et pris connaissance de la circulaire du Comité
@@ -598,6 +642,7 @@ Expropriation politique et économique de la bourgeoisie; c/Socialisation des mo
 7: La lutte pour le suffrage universel et la législation directe par
 le peuple;
 9° La conquête des pouvoirs publics et les alliances avec les partis
+bourgeois;
 
 Depuis, le Parti Ouvrier Socialiste Révolutionnaire a proposé aux diverses nations l'amendement suivant dont Vinseription à l'ordre du jour est dès aujourd'hui acceptée par %.
 
@@ -609,6 +654,7 @@ dre économique, irréductible par des moyens politiques, résultant ne
 de leur concurrence, et, par suite, l'aggravation incessante dela
 sifuation des travailleurs, ne rendent-ils pas inévitable un confit
 direct entre le travail et le capital, qui prendra la forme d'une
+générale?
 Nous vous invitons donc à vous rendreau Congrès socialiste international de Paris.
 Une circulaire subséquente vous fera connaître les dispositions prises par le socialisme français, unitoutentier dans
 une même pensée d'entente et d'action commune, pour.
@@ -618,10 +664,12 @@ grandeur de la cinquième manifestation internationale de
 La classe ouvrière et du Parti socialiste.
 Prière d'adresser votre réponse au secrétaire du Comité (TL
 général du Parti socialiste, le citoyen Louis Dubreuilh,
+rue Portefoin, Paris.
 
 Le Congrès fut convoqué par la circulaire suivante:
 Le Congrès s'ouvrira le dimanche 23 septembre 1900, salle
 Wagram, avenue Wagram, à dix heures précises du
+matin.
 La première séance sera consacrée à la vérification des
 mandats des nationalités étrangères; la séance de l'aprèsmidi, à partir de deux heures précises, à la vérification des
 mandats de la nationalité française.
@@ -629,6 +677,7 @@ Il est bien entendu que la validation des mandats au
 Congrès international ne préjuge pas de celle qui aura lieu
 pour le deuxième Congrès général des organisations socialistes, les conditions d'admission n'étant pas les mêmes
 pour l'un et pour l'autre Congrès.
+Louis DUBREUILH
 Séance du dimanche 23 septembre 1900
 Avant l'ouverture du Congrès, les délégués français
 se réunissent dès dix heures un quart pour élire leur
@@ -673,6 +722,7 @@ mains. (La droite seule lève les mains. — Tumulte du
 côté du P. O. F. et du P. S. R. — Deux noms sont prononcés pour la présidence: ceux des citoyens Jaurès
 — Les deux parties de la section s'invectivent.— Jaurès
 est élu et prend place au bureau.— La droite l'acclame.
+— Tumulte à gauche)
 Le citoyen JauRÈs invite les délégués français à nommer deux assesseurs. On désigne les citoyens Allemane
 et Vaillant. Le citoyen Vaillant refuse de prendre place
 au bureau, la validité de cette réunion étant contestée
@@ -715,6 +765,8 @@ contradiction à ce que j'affirme, ne saurait se produire
 
 et je demande que la section française se déclare con-
 
+- stituée. (Applaudissements à droite. Protestations
+
 Le citoyen ALLEMANE. — Citoyens, il ne faudrait pas
 oublier que depuis longtemps déjà les camarades étrangers attendent avec impatience que les délégués francais aient bien voulu constituer leur section. Ils insistent auprès de vous pour que vous ne retardiez plus
 l'ouverture du Congrès international.
@@ -732,16 +784,35 @@ La section française se rend dans la salle du Congrès.
 Il est onze heures un quart. Le bureau de la section
 française, composé des citoyens JAURÈS, ALLEMANE,
 HEPPENHEIMER et BRIAND, prend place sur l'éstrade. Les
+congressistes étrangers applaudissent longuement.
 Le citoyen JAURÈs. — Au nom des socialistes de
 France, je salue les délégués du prolétariat socialiste de
 l'univers, réunis ici pour leur cinquième Congrès international. Et j'invite immédiatement chaque nationalité
 déléguer ses représentants au bureau du Congrès.
 Le bureau du Congrès international est ainsi constitué
 pour la première séance
-Section de Bohême. — NEeMEC, président.
+Section
+secrétaire.
+Section anglaise. — Pete CurRAN, président;
+secrétaire.
+secrétaire.
+secrétaire.
+de Bohême. — NEeMEC, président.
 Section bulgare. — Lepexskt et MARIO GUESDE.
 
-Section suédoise. — MENANDER et ANDERSSON.
+Section
+taire.
+secrétaire.
+Section française. — JEAN JAURÈS, président; ALLEMANE,
+HEPPENHEIMER, assesseurs ; ARISTIDE BRIAND, secrétaire.
+secrétaire.
+italienne. — ANDREA CosrA, président; Enrico
+Ferri, secrétaire.
+secrétaire.
+
+secrétaire.
+
+suédoise. — MENANDER et ANDERSSON.
 
 La citoyenne CLARA ZETKIN est traductrice pour
 
@@ -809,7 +880,7 @@ briser le joug du capitalisme et arriver à l'expropriation économique de la bo
 triomphé de ces dissensions en s'inspirant de cette idée
 que, malgré les différences apparentes, tous nous sommes d'accord quant au but final. Voilà ce qui a amené:
 l'unité socialiste allemande et voilà ce qui a fait que la
-démocratie allemande a atteindre une forcé et une
+démocratie allemande a pu atteindre une forcé et une
 vitalité telles qu'aucun parti socialiste d'Europe ne peut
 en montrer de semblables.
 
@@ -835,6 +906,8 @@ Le citoyen Pere Currax, président de la section
 anglaise. (1) — La section anglaise est unanime à approuver les paroles de Jaurès et de Singer sur la soli-
 ù (1) De Independent Labour Party (parti de Keir Hardie).
 
+dE EPSON ES à
+
 darité et la paix internationales. La députation anglaise
 est absolument opposée à la politique impérialiste du
 gouvernement. (Applaudissements) Trade-unionistes et
@@ -857,6 +930,7 @@ Le citoyen Jaurès. — Tout le Congrès international
 socialiste s'associe aux sentiments exprimés par Hyndman. (Applaudissements) Liebknecht avait une sorte
 de sympathie particulière pour la France, il l'a affirmée
 devant le tribunal de Leipzig, aussi les socialistes français se joignent-ils de grand cœur aux paroles de notre
+camarade Hyndman.
 
 SE Le Congrès témoigne également toute sa sympathie
 aux camarades russes pour cet autre grand militant de
@@ -881,6 +955,7 @@ autres, socialistes italiens, comme l'a montré notre
 récent Congrès, nous sommes unis. Chez nous il peut y «
 avoir des discussions entre nous, mais grâce à l'unité
 du parti, il ne peut y avoir de divisions. (Applaudisse-
+ments prolongés)
 C'est donc avec la conscience d'avoir fait leur devoir
 que les socialistes italiens vous tendent la main et
 s'apprêtent à lutter avec vous. (Applaudissements una
@@ -888,7 +963,7 @@ Le citoyen Aprer, président de la section autr=
 chienne. — J'apporte à tous les socialistes étrangers le. Le
 salut fraternel des socialistes autrichiens. Nous autres,
 
-qui avons constituer, en Autriche, une petite Internationale, nous connaissons mieux que personne les
+qui avons dû constituer, en Autriche, une petite Internationale, nous connaissons mieux que personne les
 difficultés à surmonter. Nous venons ici, comme nous y
 vinmes en 1889 et que nous dîmes au prolétariat inter_ national que tous les prolétaires d'Autriche, de toutes
 les langues, seraient unis dans le socialisme, dans la
@@ -901,6 +976,7 @@ durables du prolétariat au-dessus de petites différences
 d'opinion, de doctrine et de théorie (Applaudissements - SE
 prolong'és) … partout où il y a des socialistes résolus
 donner leur sang, déterminés à sacrifier à la cause du so- Es
+cialisme leurs caprices, leurs vanités, leurs préventions.
 (Vifs applaudissements) Je parle par expérience. Ces
 enseignements, nous les avons payés de notre sang. Le
 meilleur de notre œuvre est dans cette unification du
@@ -920,12 +996,14 @@ voyant le spectacle de l'union des premiers chrétiens,
 disaient: « Comme ils s'ainfent! » Cet amour des premiers chrétiens a constitué la force de leur doctrine. En
 Belgique, actuellement, les bourgeois disent des socialistes: « Gomme ils s'aiment! » C'est la constatation de
 notre union et de notre force. Notre exemple doit vous
+servir, camarades français. (Applaudissements répétés)
 
 En 1880, il y avait dans la même ville deux Congrès
 qui semblaient être ennemis. (1) Pourtant l'unité fut
 réalisée l'année suivante. (Applaudissements) Cama- à
 rades, nous sommes unis et cette union est notre seule
 force. Qu'il me soit permis d'espérer que l'unité du parti
+socialiste français soit réalisée prochainement. (Applau-
 
 Socialistes français, unissez-vous. (Applaudissements)
 En dépit des apparences, l'union socialiste est en marche
@@ -951,22 +1029,25 @@ au Japon du Monde socialiste. « Dites bien au Congrès,
 pauvre compagnon qui travaille à la même cause que
 vous, socialistes européens. Il aurait bien voulu venir
 au Congrès international de Paris, mais la pauvreté l'en
+empêche. »
 Le citoyen Jaurès, après avoir terminé la lecture de
 cette lettre dont tous les passages ont été applaudis
 avec enthousiasme, ajoute: A l'heure même où l'Extrème-Orient est le théâtre de la guerre, il est consolant
 de voir que même là, l'esprit internationaliste s'éveille.
 Le citoyen TROELSTRA, secrétaire de la section hollandaise. — Je suis heureux de saluer, au nom des socialistes hollandais, les compagnons de lutte de tout le
+prolétariat international.
 Au Congrès de Londres, une scission s'est produite
 parmi les socialistes hollandais. (1) Mais à l'heure actuelle, ils se sont guéris de la maladie des individus et
 de l'influence nuisible de l'esprit sectaire. (Vifs applaudissements) Ils sont unis. (Applaudissements) Il faut
 que vous soyez unis, camarades français; l'ennemi est
-- et vous vous querellez! C'est un crime de lèse-prolétariat! (Applaudissements enthousiastes) Si nous
+là - et vous vous querellez! C'est un crime de lèse-prolétariat! (Applaudissements enthousiastes) Si nous
 n'étions pas les hôtes des socialistes français, nous
 serions allés tout à l'heure dans la salle où ils étaient
 réunis avec le- drapeau rouge et nous leur aurions
 (1) À la séance du 30 juillet, Domela Nieuwenhuis quitta le Con- à
 grès, en déclarant qu'il ne voulait pas participer à des discussions
 oiseuses. (Cf. Mouvement Socialiste: 1” et 15 septembre et 15 décembre 1900, les articles de Vliegen et de Cornelissen sur le socialisme
+en Hollande.)
 
 montré l'inscription qu'il porte: « Prolétaires, unissez
 vous! » (Applaudissements répétés sur tous. les
@@ -1022,7 +1103,8 @@ laccomplissement de la grande œuvre révolutionnaire,
 c'est-à-dire à l'écrasement définitif et irrévocable du
 Moloch capitaliste et à la fondation de nouvelle société
 de liberté, d'égalité et de fraternité. (Applaudissements
-- Le citoyen Daszynski, secrétaire de la section polonaise. — J'apporte le salut de la Pologne écrasée et
+répétés) -
+Le citoyen Daszynski, secrétaire de la section polonaise. — J'apporte le salut de la Pologne écrasée et
 meurtrie, où commence enfin de s'aflirmer la conscience
 de classe du prolétariat. Nous voulons la paix inter__ nationale. Et nous la voulons au moment même où
 ! les capitalistes illustrent leurs phrases en faveur des
@@ -1049,6 +1131,7 @@ d'une unité parfaite, malgré la différence des langues,
 des usages, des différents cantons qui composent notre
 pays. Vous pouvez avoir confiance en nous! Nous
 marcherons, toujours et d'un commun accord, avec les
+socialistes étrangers ! (Applaudissements)
 
 nom de mes camarades de Suède, je m'associe aux
 paroles et aux souhaits qui ont été adressés du haut
@@ -1062,9 +1145,11 @@ parallèlement, et prend place dans le grand mouvement
 
 Le citoyen Icresras, président de la section espagnole. — Je salue l'Internationale des ouvriers. Nous
 devons opposer notre unité à l'unité du Capital. Le
+capitalisme international cherche à opposer prolétaires
 à prolétaires et à les jeter dans des conflits aussi criminels qu'odieux. Vous n'avez pas oublié, camarades, les
 actes du capitalisme espagnol aux Philippines et vous
 voyez ceux du capitalisme anglais en Afrique. Que la
+classe ouvrière internationalement organisée réponde
 ces monstruosités! (Vifs applaudissements)
 
 Le citoyen CAMBIER, de la République argentine. —
@@ -1077,13 +1162,13 @@ Le citoyen SAntrar, président de la section _américaine. — Les socialistes a
 modeste dans le mouvement socialiste international;
 mais ils sont appelés aujourd'hui à jouer un des rôles les
 - plus importants. A l'occident commence à luire le grand
-soleil capitaliste qui modifiera les conditions économiques et précipitera l'avènement du socialisme. La concentration capitaliste américaine, qui chercher
+soleil capitaliste qui modifiera les conditions économiques et précipitera l'avènement du socialisme. La concentration capitaliste américaine, qui va chercher
 lutter contre le capitalisme européen et va‘mettre aux
 prises les prolétaires d'un pays Contre les prolétaires
 
 d'un autre pays, nécessite l'organisation internationale
 socialiste qui rappellera aux ouvriers quels sont leurs
-devoirs et évitera des luttes meurtrières dont les capi-
+devoirs et évitera des luttes meurtrières dont les capitalistes
 
 L'idée socialiste a déjà fait des progrès dans notre
 pays. Aux élections de 1876 nous n'avions obtenu que
@@ -1107,6 +1192,7 @@ au nom de la délégation française
 Le Parti Ouvrier Français, le Parti Socialiste Révolutionnaire, l'Alliance communiste, la Fédération des syndicats
 de Saône-et-Loire, la Fédération autonome de Saône-etLoire, les Fédérations autonomes de la Haute-Saône, du
 Doubs et du Haut-Rhin protestent auprès de tous les partis
+socialistes, représentés au Congrès international.
 le secrétaire, Guesde. Pour l'Alliance communiste: le secrétaire, Marchand. Pour la Fédération des syndicats ouvriers
 Saône-et-Loire: le secrétaire général, Chalot. Pour la
 Fédération autonome de Saône-et-Loire: le secrétaire
@@ -1114,6 +1200,8 @@ général, Journoud. Pour les Fédérations du Doubs, Haute-
 Saône et Haut-Rhin: le secrétaire général, Perrin.
 4 - La séance est levée. IL est deux heures et demie. Lés
 — délégués quittent la salle au chant de l'Internationale.
+
+DEUXIÈME JOURNÉE
 
 Séance du lundi 24 septembre 1900
 
@@ -1130,6 +1218,8 @@ _. sentes, je les invite à rester dans cette salle et à désigner immédiateme
 Congrès. Je les invite après cette séance de pure Ee.
 forme, qui ne durera que quelques minutes à peine, à se
 réunir dans cette salle, pendant que les autres nationalités se réuniront également dans leurs locaux respectifs, pour désigner également leurs délégués aux
+
+commissions.
 
 l'issue de cette séance plénière, chaque nationalité
 
@@ -1159,6 +1249,7 @@ bureau du Congrès a reçues::
 La première est de Nîmes
 Citoyens réunis nombre cinq cents pour fêter Maison du
 Peuple socialiste de Nimes adressent salut fraternel témoignage sympathie aux représentants du monde socialiste
+réunis Congrès international.
 Le second télégramme de Carmaux
 du prolétariat international leurs salutations fraternelles.
 Font des vœux pour unité socialiste internationale, pour
@@ -1167,6 +1258,7 @@ pour qu'enfin justice et égalité règnent par société commu-
 Je propose que le Congrès admette en bloc l'ordre du
 jour provisoire et que les questions soient discutées et
 mises aux voix au fur et à mesure que les différentes
+commissions auront fini leurs travaux.
 contre la méthode de travail proposée par le bureau:
 il est inadmissible qu'une commission nous apporte ici
 une opinion de quelques hommes, que nous aurons
@@ -1218,7 +1310,7 @@ Dubreuilh. (Exclamations sur certains bancs. — Voix
 nombreuses: Dubreuilh à la tribune)
 m'occuper, pour mon compte, de la partie matérielle
 de l'organisation du Congrès; c'est le citoyen Boutié,
-trésorier du Comité général, qui a loué la salle, et il
+trésorier du Comité général, qui a loué la salle, et il va
 vous fournir des explications à cet égard.
 Le citoyen Bourié. (P. O. F.) — Quand nous sommes
 venus traiter, au nom de la commission d'organisation,
@@ -1228,7 +1320,7 @@ matin, j'avais demandé par faveur au propriétaire de
 la salle qu'il veuille bien consentir à nous louer la
 grande salle, afin que, quand nous sommes réunis avec
 les camarades étrangers, nous soyons tous plus à l'aise.
-Mais quand nous avons que la section française,
+Mais quand nous avons vu que la section française,
 qui avait pour devoir de se réunir ici, allait dans la
 grande salle voisine et en somme usurpait un droit
 qu'elle n'avait pas. (Violentes protestations sur un
@@ -1238,9 +1330,11 @@ propriétaire autre chose que ce qui était convenu. 7%
 La séance plénière. est levée à onze heures. Eee
 
 Le La séance est ouverte par le citoyen Allemane.
+citoyen Delory.
 autres nationalités nous ont invités à accomplir deux
 actes; pour prendre part d'une façon régulière au Congrès international, nous avons à désigner un bureau
 définitif et à élire des membres pour les différentes
+- commissions.
 Quelques camarades et moi, — qui pensons que si
 nous avions des explications à échanger, elles ne
 devraient l'être que quand nous aurons terminé l'œuvre
@@ -1274,8 +1368,10 @@ nom. Cela donne, par conséquent, la certitude, à chacune des deux tendances qu
 d'avoir un représentant. (Applaudissements) Dans ces
 conditions et pour éviter toute prolongation de lutte, je
 me rallie très volontiers, pour ma part, à la pro--
+position Delory.
 Le citoyen GuEspe. — Voici la motion que je suis
 et d'un certain nombre de fédérations départementales
+socialistes-révolutionnaires : “à
 
 Décidés à remplir jusqu'au bout notre devoir international, nous proposons à la délégation française de suspendre
 tout conflit pendant la durée du Congrès international, et, FR:
@@ -1310,10 +1406,11 @@ que nous ne fassions pas perdre de temps à nos camarades étrangers. (Applaudis
 
 - aura accepté le principe, que les camarades qui constituaient le bureau provisoire d'hier organisent le scrutin,
 afin de montrer que nous n'élevons à leur égard aucune
+suspicion.
 
 Le citoyen JAURËS. — Il n'est pas étonnant qu'une
 proposition relative à un mécanisme de vote, qui se
-produit sans avoir être examinée par les diverses
+produit sans avoir pu être examinée par les diverses
 et quelque hésitation. Pour moi, je tiens à répéter que
 j'adhère à la proposition Delory, parce qu'elle permet
 
@@ -1345,8 +1442,10 @@ Une voix. — Il ne doit pas être dit avant le vote qu'il
 existe des fractions du socialisme: il n'existe pas de
 fractions du socialisme français.
 Le citoyen PRÉSIDENT. — Je mets aux voix la proposition Delory, sans modification.
-_Le citoyen Decoryx. — Nous nous rallions très volontiers, pour en finir, à la proposition Gérault-Richard. —
-- Le citoyen Camérivar. (F. S. R.) — Nous voulons
+_Le citoyen Decoryx. — Nous nous rallions très volontiers, pour en finir, à la proposition Gérault-Richard.
+Adoptée. —
+-
+Le citoyen Camérivar. (F. S. R.) — Nous voulons
 tous aller rapidement. Je suis partisan de la proposition
 Delory, mais j'estime que, pour aller rapidement, il
 faut, non pas voter comme l'indiquait le citoyen
@@ -1373,10 +1472,12 @@ prolétariat organisé en parti de classe; expropriation
 politique et économique de la bourgeoisie; socialisation
 des moyens de production. — LAFARGUE et PoxARD,!
 risme, suppression des armées permanentes. — VAILLANT PRES
+et ALLEMANE.
 Cinquième commission. — La politique coloniale, —.
 Rozpes et LAGROSILLIÈRE.
 Sixième commission. — Organisation des travailleurs
-. Septième commission. — La lutte pour le suffrage universel et la législation directe par le peuple. — LePAGEe et
+maritimes, — LAVIGNE et BRUNELLIÈRE. Dis. .
+Septième commission. — La lutte pour le suffrage universel et la législation directe par le peuple. — LePAGEe et
 . Huitième commission. — Socialisme communal, — DeLORY et FLAISSIÈRES.
 Neuvième commission. — La conquête des pouvoirs publics et les alliances avec les partis bourgeois. — GUESDE » … et Jaurès.
 2} Dixième commission. — Le Premier Mai. — Jourxoup et
@@ -1443,7 +1544,7 @@ les bataillons français luttent à côté des autres, dans
 à l'armée socialiste internationale. (Applauà issements
 Nous nous réunissons aujourd'hui dans des circon
 stances tout à fait caractéristiques: jamais, depuis qu'il
-y a des Congrès internationaux, nous n'avons la
+y a des Congrès internationaux, nous n'avons vu la
 ne bourgeoisie si bas et jamais les circonstances n'ont
 Dre mieux caractérisé son impuissance politique et écono4 mique, sa déchéance, tandis qu'au contraire jamais le
 parti socialiste international n'a été aussi puissant,
@@ -1463,6 +1564,7 @@ ee". que pour les mandats contestés.
 "4 Le citoyen Delory, rapporteur de la commission de
 vérification des mandats pour la France, a la parole.
 Le citoyen DELory. (P. O. F.) — Je prie les camarades français de ne pas trouver, dans les quelques exEx plications que je serai obligé de fournir, une idée de
+critique.
 (on Nous nous sommes réunis hier, dans l'après-midi (1),
 et les organisations présentes ont accepté la proposition
 suivante: puisqu'il était diflicile dans l'état actuel de
@@ -1474,11 +1576,13 @@ déposés par tous, nous avons décidé de nous en rapporter à la commission de
 faite de ceux réservés; les mandats acceptés par cette
 première commission étaient considérés par nous
 comme valables. Voici les résultats pour les organisations présentes hier
+communiste.
 Fédération autonome de Saône-et-Loire.
 Fédération des syndicats ouvriers de
 mandats représentés par 473 délégués.
 
 Nous consentons même à ne pas discuter sur les
+mandats réservés.
 
 Nous avons fait le même travail pour les organisations non représentées hier, avec les chiffres du Comité général; mais nous pourrions nommer une commission composée de deux délégués par association pour
 examiner les mandats réservés; ou alors, afin d'aller
@@ -1500,6 +1604,8 @@ dions pas à ce que notre camarade Delory fitunrap
 ne port d'ensemble, dans lequel il semblerait, après avoir
 à formulé une déclaration de conciliation, à laquelle nous
 adhérons pleinement, faire devant le Congrès certaines
+réserves.
+se Nos camarades de la section française, du
 de la Fédération des travailleurs socialistes, d'un certain nombre de Fédérations autonomes, de syndicats
 et de coopératives ont compris que dans la section fran-
 à ù çaise l'accord s'était fait ce matin, complet et sans
@@ -1515,6 +1621,7 @@ la section française, nous avons été unanimes à choisir
 nos délégués en commun, sans réserve. Nous nous étonnons simplement que notre camarade Delory vienne en
 formuler à cette tribune: nous nous rangeons à la décision du Comité général, et nous disons: Tous nos man
 dats sans exception sont portés au Congrès international; ils ont été acceptés par anticipation, par une déciju sion du Comité général. (Vifs applaudissements
+droite) ‘à
 Le citoyen PRÉSIDENT. — Après délibération avec mes
 camarades du bureau, je déclare que tous les mandats
 français ont été reconnus valables par le Congrès. (ApNe plaudissements)
@@ -1527,6 +1634,7 @@ deux autres femmes déléguées. La fraction parlementaire du parti socialiste e
 délégués; les syndicats ouvriers par huit. En somme,
 la délégation allemande comprend cinquante-sept
 délégués, dont les mandats ont été reconnus valables,
+vérification faite.
 
 Le délégué de l'Angleterre Lee. (1) — Je constate que
 les fédérations" socialistes d'Angleterre, ainsi que les
@@ -1538,13 +1646,13 @@ je suis désireux de faire remarquer au Congrès que la
 délégation anglaise aurait été beaucoup plus nombreuse si le gouvernement n'avait pas dernièrement
 dissous la Chambre des Communes, et si nous n'étions,
 en ce moment, en période d'élections générales. Ceux
-qui auraient être délégués à ce Congrès sont des
+qui auraient pu être délégués à ce Congrès sont des
 candidats qui font la guerre contre la guerre. (Vifs
 
 Le délégué de l'Autriche KarPeLEs. — J'indique que
 pour l'Autriche, c'est la même chose que pour l'Angleterre: on vient de dissoudre le Parlement; le Parti
 socialiste doit se préparer à la campagne électorale qui
-bientôt s'ouvrir, et il a été dans la nécessité de retenir
+va bientôt s'ouvrir, et il a été dans la nécessité de retenir
 
 De la Social-democratic Federation (parti de Hyndman).
 
@@ -1554,14 +1662,14 @@ une certaine partie de ses forces dans le pays. La délé
 gation autrichienne est composée de dix délégués les
 organisations politiques en comptent cinq, les syndic: ET
 ouvriers deux, les groupes ouvriers des différentes
-An industries en comptent trois. Il n'y a pas de con
+An industries en comptent trois. Il n'y a pas eu de con
 testations en ce qui concerne leurs mandats, qui ont
 tous été acceptés. (Applaudissements)
 Le délégué de l'Italie Enrico FERRI. — En ce qui
 à concerne l'Italie, le Parti socialiste se trouve dans la
 nécessité de se réorganiser dans tout le pays, après
 à deux ans de réaction sanglante, réactionnaire et jésuitique ensuite. (Applaudissements) C'est pour cette 4 À
-raison que le Parti socialiste italien n'a envoyer que a
+raison que le Parti socialiste italien n'a pu envoyer que a
 dix Deus des Bronpes poRtiques des rome au
 nomiques, les syndicats, en Italie, n'ont pas la liberté
 d'adhérer au parti socialiste, quoi qu'ils y adhèrent
@@ -1597,7 +1705,8 @@ valables et pour remplir toutes les formalités.
 Conformément aux décisions du Congrès de Londres,
 je ferai connaître les mandats contestés, qui seuls
 devront venir en discussion. Il y a en tout vingt délégués avec vingt-quatre mandats. La section a validé les
-confiés à trois délégués ont été contestés. n'y a aucun
+mandats confiés à dix-sept délégués; cinq mandats
+confiés à trois délégués ont été contestés. II n'y a aucun
 doute à émettre sur l'honnêteté et la sincérité des sentiments socialistes de ces délégués, mais leurs mandats
 ne sont pas faits selon les formes prescrites.
 
@@ -1620,7 +1729,7 @@ soumettre encore les plaintes de mes camarades contre
 (1) La citoyenne Rosa Luxemburg a parlé en français.
 
 mar la majorité des délégués polonais. Ce n'est. ailleurs Go.
-NE! pas la première fois qu'on scandaliser un Congrès
+NE! pas la première fois qu'on va scandaliser un Congrès
 pre international socialiste, par le spectacle des discordes
 et des animosités qui existent au sein de la délégation
 polonaise. Vous avez certainement tous, citoyens, gardé
@@ -1673,6 +1782,7 @@ quele but consacre et légitime les moyens, ils cherchent
 les porte-parole de la politique germanisatrice du gouvernement,; ils cherchent à venir aux Congrès socialistes
 en nombre assez grand pour former la majorité et mettre
 à la porte, de la façon la plus simple et la plus commode,
+leurs adversaires politiques.
 
 D'ailleurs, citoyens, il ne s'agit point ici de donner la
 possibilité à mes deux amis et moi, dont les mandats
@@ -1717,6 +1827,7 @@ de mandats qui divise les deux fractions polonaises;
 décision antérieure; etille fera dans leplus large esprit
 de conciliation.
 Exceptionnellement ce' discours a été traduit par le citoyen.
+Vandervelde,
 
 Si j'ai demandé la parole, c'est parce qu'au sujet d'une
 vérification de mandats, la citoyenne Rosa Luxemburg
@@ -1757,7 +1868,7 @@ mandats pour des raisons sérieuses n'avaient as été
 validés. Je n'ai pas de phrases à faire pour prouver » Et
 nous sommes de bons internationalistes qu'on a calomAR niés; notre travail de quinze années, incessant et paci
 fique, avec les socialistes de tous les pays, le prouve. Je
-suis membre du groupe parlementaire socialiste autrix, chien et j'ai l'honneur d'être élu président de cette
+suis membre du groupe parlementaire socialiste autrix, chien et j'ai eu l'honneur d'être élu président de cette
 fraction par des socialistes de plusieurs nationalités.
 à (Les délégués anglais se lèvent et protestent à nouveau
 énergiquement contre cette discussion.)
@@ -1785,7 +1896,7 @@ Le délégué de la Suisse. — Le Parti socialiste suisse
 
 et d'autres organisations cantonales et locales sont
 représentés par onze mandats et dix délégués; tous
-les mandats sont en règle, et il n'y a aucune contestation.
+les mandats sont en règle, et il n'y a eu aucune contestation.
 
 Le délégué du Danemark Knupsex. — Le Parti socialiste danois est représenté à ce Congrès par dix-neuf
 délégués: trois représentent les sections de l'organisation politique socialiste; trois représentent les organisations syndicales; trois représentent deux autres
@@ -1794,7 +1905,7 @@ boulangers et bouchers, deux délégués pour les ouvriers
 auxiliaires; les autres mandats sont pour les mouleurs
 et chauffeurs, la marine, les ouvriers du port. Alors que
 nous n'avions envoyé que neuf délégués au Congrès de
-Londres, nous avons en envoyer cette fois-ci dixneuf; vous voyez que malgré le récent lock-out nous
+Londres, nous avons pu en envoyer cette fois-ci dixneuf; vous voyez que malgré le récent lock-out nous
 avons fait des progrès en fait de socialisme international.
 
 Le délégué de la Hollande Vax Koz. — Le Parti démocrate-socialiste de la Hollande est représenté par neuf
@@ -1847,11 +1958,15 @@ ainsi que je l'indiquais, nous avons été dans l'obligation
 
 de répudier certaines personnes qui avaient des prin-\
 
+cipes opposés au socialisme...
+
 Le citoyen Hynpmax. — Cette discussion regarde le
 
 bureau. Nous ne pouvons admettre qu'elle dure plus
+longtemps.
 
 Le citoyen PRÉSIDENT. — Je déclare close cette
+discussion.
 
 Parti argentin est représenté pour la première fois dans
 un Congrès international; ses ressources sont trop
@@ -1868,6 +1983,7 @@ Le Dérécué. — Et nous poursuivons cette transformation par tous les moyens,
 Bulgare a tenu cette année son premier Congrès socialiste national. Il compte soixante et un comités; le
 Parti a organisé pendant l'année qui vient de s'écouler
 deux cent quatre-vingt-une conférences socialistes et
+réunions publiques.
 
 Le citoyen JAURÈS fait savoir que trois mandats lui
 ont été confiés pour le Portugal.
@@ -1880,17 +1996,20 @@ Dublin (il a été un des fondateurs de la Société fabienne); quand la
 France fut divisée en deux sections, il demanda en riant « à former
 la section nationale d'Irlande ». (Hamon. Op. cit., page 142.) La séparation de l'Irlande n'est pas fondée sur les mêmes raisons que celles
 
-ne. trois délégués, et c'est l'indication d'un grandpr ogrès,
+ne. trois délégués, et c'est là l'indication d'un grandpr ogrès,
 de voir que dans un pays aussi malheureux, aussi
-“160 retardataire, un pays d'agriculture, dépourvu de resLe sources comme l'Irlande, aient se développer et
+“160 retardataire, un pays d'agriculture, dépourvu de resLe sources comme l'Irlande, aient pu se développer et
 se former des associations socialistes.
+a Le délégué de la NorvèGE. — Au nom de l'Extrême-
 À Nord de l'Europe, je viens vous exprimer nos senF timents de solidarité. Aux élections générales, il
-quelques jours, nous avons obtenir un nombre élevé
+quelques jours, nous avons pu obtenir un nombre élevé
 de voix, et l'idée socialiste se propage partout. Nous
 à espérons acquérir quelque chose de l'esprit pratique et
 d'organisation que l'on trouve en Angleterre et quelque
 chose de l'esprit vif et brillant qu'on trouve en France! « Le citoyen PRÉSIDENT. — Nous avons reçu le télé-.
+gramme suivant :
 Les socialistes roumains regrettant de ne pouvoir participer au Congrès international des socialistes, envoient aux
+camarades congressistes fraternelles salutations. — Vive
 É Nous avons également reçu des télégrammes de féli-
 "citations et d'adhésion du Conseil de la Social-démo-"
 cratie d'Écosse et de l'Union générale des travailleurs
@@ -1900,10 +2019,12 @@ Jeunesses qui sont ici que le Congrès international des
 Jeunesses socialistes s'ouvrira, ce soir, à la Maison du
 Peuple, rue Ramey. (Applaudissements) Les commis=
 de” sions vont se réunir pour arrêter leur méthode de
+À travail.
 8 1 La séance est levée. A la sortie, une quête est ite
 Li. pour les grévistes de Giromagny.
 de A Londres, la Roumanie était représentée; mais depuis cette
-époque il y a beaucoup de divisions dans le parti roumain.
+époque il y a eu beaucoup de divisions dans le parti roumain.
+TROISIÈME JOURNÉE
 Séance du mardi 25 septembre 1900
 
 La séance est ouverte à dix heures un quart sous la
@@ -1942,6 +2063,7 @@ Congrès. Comme la lutte devient de plus en plus
 é Si l'on veut agiter les masses profondes qui restent
 encore loin du socialisme, si on veut faire une propagande gigantesque dans tous les pays, pour arriver
 à » faire dominer la volonté du prolétariat, il faut créer cet
+organe permanent.
 È Nous avons, comme première obligation, à créer un
 comité qui fera son possible pour arriver à une meilHe leure organisation des Congrès afin de faire un bon
 travail et de donner plus de facilité aux nombreux
@@ -1953,6 +2075,7 @@ voulant passer par des chemins divers, composé de
 délégués de tous les pays; ce comité formulera l'ordre
 du jour des Congrès et demandera des rapports, pour
 chaque question à l'ordre du jour, à chaque nationali!
+adhérente aux Congrès.
 Avec la création du comité (r) s'imposera la charge
 d'un secrétaire général salarié, ayant pour mission de
 1% procurer à chacun les renseignements nécessaires, de
@@ -1972,7 +2095,7 @@ publier un manifeste sur les questions politiques importantes pour le mouvement 
 prendre toutes les mesures d'action et d'organisation
 internationale du prolétariat.
 
-Sur la question théorique, il n'y a pas diversité
+Sur la question théorique, il n'y a pas eu diversité
 d'opinions; mais sur la manière de choisir les délégués,
 sur l'endroit où se réunira le comité international, sur
 la question financière, nous avons beaucoup discuté.
@@ -1996,6 +2119,7 @@ Cette création ne sera que l'embryon d'une organisation plus puissante que nous
 
 voulez bien accepter de prendre la résolution suivante,
 Par qui a été formulée à l'unanimité des membres de la
+première commission :
 Le Congrès international socialiste de Paris, considérant
 qu'il importe aux Congrès internationaux, destinés à deveEt nir le Parlement du prolétariat, de prendre les résolutions -
 qui guideront le prolétariat du monde entier dans sa lutte
@@ -2006,6 +2130,7 @@ tiendra le prochain Congrès; à
 2° Un comité permanent international, ayant un délégué
 pour chaque pays, sera formé et disposera des fonds nécessaires. Il arrêtera l'ordre du jour du Congrès suivant et
 demandera des rapports sur les questions à l'ordre du jour
+à chaque nationalité adhérente au Congrès;
 3° Ce comité choisira un secrétaire général] salarié, chargé:
 de procurer les informations nécessaires; de rédiger
 un compte rendu explicatif des résolutions prises aux Con-…
@@ -2020,7 +2145,7 @@ favoriser l'action et l'organisation internationale du pro Lé-
 ù tariat dans tous les pays.
 Voilà, citoyens, la résolution que la première commis=
 sion vous propose; j'espère, de tout mon cœur, que
-l'accepterez; vous créerez le germe d'une forte orgæ
+l'accepterez; vous créerez là le germe d'une forte orgæ
 nisation qui est appelée à un grand avenir; vous plans
 terez ainsi l'arbrisseau qui grandira et deviendra
 chêne grand et robuste, à l'ombre duquel se rencontre
@@ -2034,7 +2159,7 @@ du prolétariat mondial, pour lequel tant des nôtres ont
 déjà combattu et sont tombés! (Vifs applaudissements)
 
 En bon socialiste et en mauvais financier, j'allais oublier la chose principale; j'ai parlé de la question théorique, mais je n'ai pas traité la question pratique
-la question d'argent. A cet égard, nous avons de
+la question d'argent. A cet égard, nous avons eu de
 longues discussions. Finalement, nous avons pensé que
 pour créer ce comité permanent, il nous suflirait, pour
 commencer, d'une somme de dix mille francs pour avoir
@@ -2076,6 +2201,7 @@ la question de principe. Le Congrès veut-il le secréta=
 par les différents pays? Troisième vote: Quel sera
 pays où devra siéger le secrétariat?
 Nous pourrons ainsi passer plus rapidement à une
+autre question.
 a Le citoyen WAGxEr (France).— J'appuie le camarade
 qui vient de vous proposer de scinder le travail pour
 aller plus vite; j'estime qu'il faut d'abord arriver à une
@@ -2102,6 +2228,7 @@ taire, pour les frais de locaux qui seront très petits, de
 traduction et de correspondance, ainsi que pour les
 imprimés, qui pourront être payés aussi par les organisations. Je crois donc pouvoir soutenir que dix ou douze
 mille francs seront suflisants pour le début de cette
+organisation.
 Le citoyen QueLcx (Angleterre). (1) — Il faut nous
 mettre d'accord sur le principe de la création du comité
 international, et puis, nous discuterons la somme.
@@ -2129,9 +2256,11 @@ même dans mon syndicat; mais j'estime que la même
 personne donnera très volontiers dix centimes toutes
 les semaines, quand même cinquante-deux fois deux
 sous font plus de trois francs; c'est donc une affaire
+d'organisation.
 Il faut que le Congrès décide que dans une période
 déterminée une somme doit être fournie par toutes les
 É organisations socialistes; ce sera au secrétaire de
+chaque syndicat, coopérative, organisation politique,
 de recueillir à chaque réunion du groupe les dix centimes par tête de chaque membre. On donne à la porte
 
 de toutes les réunions; il n'est personne qui ne mettela
@@ -2163,7 +2292,7 @@ Le citoyen Enrico Ferri (Italie). — Comme président
 de la première commission, je désirerais dire quelques
 mots: Van Kol vous a indiqué le chiffre qu'après
 longue discussion nous avons décidé de proposer au
-Congrès. Nous avons qu'il faut distinguer entre les
+Congrès. Nous avons vu qu'il faut distinguer entre les
 envolées platoniques et les réalisations pratiques. D'un
 autre côté, comme nous sommes dans un Congrès international, comme nous avons le bonheur de constater
 qu'il y a au moins dix pays dans lesquels le Parti socialiste est solidement organisé, avec une caisse centrale,
@@ -2194,6 +2323,7 @@ commune avec le parti politique. Il faut voter le prinRe cipe d'une certaine som
 à nationalités; et qu'ensuite celles-ci soient libres de
 réclamer de leurs adhérents la cotisation nécessaire
 comme elles l'entendront, et de la façon qui conviendra
+- au pays.
 Le citoyen Vax Kor. — Toutes les objections indiquées ici, nous les avons traitées, notamment celle
 “ayant trait aux syndicats. Il est certain que chaque
 nation sera libre de trouver les moyens les pluspropres
@@ -2216,6 +2346,7 @@ merie notamment, qui permettra d'éviter certains frais,
 présente de grands avantages. Je serais heureux que
 
 l'on donnât ce témoignage de sympathie aux vaillants
+camarades belges.
 
 Le citoyen PRÉSIDENT. — Bien que quelques orateurs
 soient inscrits sur cette question, je demande à l'assemblée de voter cette proposition par acclamation. —
@@ -2272,11 +2403,14 @@ tendant à la nomination de deux délégués par nationalité au comité interna
 Die (1) L'idée d'une grève militaire avait été soumise au Congrès
 Op. cit., page 164.) La proposition Barrat ne donna lieu à aucune
 
+discussion.
+
 Le citoyen Van Kor. — Nous voyons que nos cœurs
 battent à l'unisson les uns des autres. Camarades, il
 faut achever votre œuvre: après avoir créé une commission d'entente internationale, nous devons créer une
 commission interparlementaire pour faciliter l'action
 commune sur les grandes questions économiques et
+politiques internationales.
 
 Nous devons, en effet, lutter sur le terrain parlementaire contre l'impérialisme qui bat en ce moment son
 plein, alors que nous voyons en Chine toutes les
@@ -2331,6 +2465,7 @@ des différentes délégations, j'ai l'honneur de proposer
 au Congrès une résolution dont notre ami Vinck avait
 déjà pris l'initiative au Congrès international des
 étudiants socialistes et qui me paraît être le complément nécessaire des résolutions qui viennent d'être
+votées.
 ù Nous proposons, en effet, de donner mandat au secrétariat ouvrier siégeant à Bruxelles d'établir une biblio-.
 thèque du socialisme, des archives internationales qui »
 centraliseraient les livres, les brochures, les rapports et
@@ -2341,6 +2476,7 @@ l'Italie, Hyndman, pour l'Angleterre, Singer, pour
 l'Allemagne, et, j'en suis convaincu, de nombreux
 
 parmi les camarades français, je propose la résolution
+suivante
 Le secrétariat international siégeant à Bruxelles sera
 chargé de constituer les archives internationales du socialisme en centralisant les livres, documents, rapports qui
 concernent le mouvement ouvrier des différentes nations
@@ -2350,12 +2486,13 @@ présidence du citoyen Andrea Costa (Italie), assisté
 du citoyen Hyndman (Angleterre). (1)
 Le président annonce que les troisième, quatrième,
 cinquième et dixième commissions se réunissent; la
+troisième se réunira à trois heures.
 n'est représentée que par un seul délégué; ce n'est certainement pas par manque d'esprit de solidarité, mais
 parce que les ouvriers socialistes sont aussi pauvres et
 persécutés que dans aucun pays. J'ai déposé un rapport imprimé sur le mouvement socialiste hongrois.
 Vous pourrez y voir que des centaines de militants ont
 été fusillés ou sont encore en prison; et notre parti a
-payer de fortes amendes; en sorte qu'il se trouve
+dû payer de fortes amendes; en sorte qu'il se trouve
 dans une situation très difficile. Malgré cela, il a fait
 tous ses efforts pour envoyer ici un délégué, qui vient
 travailler en commun avec ses frères socialistes des
@@ -2391,6 +2528,7 @@ prises ce matin, les Américains ont nommé leurs délégués au bureau permanen
 Sanial, pour le Parti Ouvrier Socialiste, et Jacob
 Rombro, pour la Social-démocratie.
 de Le citoyen SEcRÉTAIRE. — Nous avons reçu la lettre
+suivante, adressée au citoyen Gérault-Richard :
 Le club internationaliste de Sydney (1), dans la colonie »
 
 ? de la Nouvelle-Galles du Sud, envoie ses vœux au Congrès.
@@ -2440,6 +2578,7 @@ Congrès nos fraternelles salutations. {Applaudissements)
 Le PRÉSIDENT. — Un nouveau délégué italien est arrivé
 de Reggio; son mandat a été validé par la section
 italienne, qui est composée actuellement de quinze
+membres.
 Le citoyen Furxémowr (Belgique). — Le Congrès a … à
 pris une résolution pratique de la plus haute impor- « De tance, en instituant une commission internationale
 chargée de diriger la propagande du Parti socialiste et
@@ -2469,12 +2608,16 @@ de: Oui! Longues acclamations) Au sujet de l'heure de
 cette cérémonie, nous prendrons une décision ulté- LA
 rieure. Comme la délégation anglaise rentre en Angleterre vendredi, cette réunion pourrait peut-être avoir
 lieu jeudi; le Congrès aura à prendre une décision à cet
+égard.
 Comme nous n'avons pas actuellement de rapport
 achevé, nous proposons une suspension de séance de
+quelques minutes. — Adopté.
 La séance est suspendue jusqu'à trois heures et
+demie.
 la reprise de la séance, le citoyen WurM (Allemagne) a la parole pour lire un rapport sur la première
 question de l'ordre du jour examinée par la deuxième
 commission: Législation internationale du travail par
+la limitation de la journée de travail.
 Le citoyen Wurm. — La commission s'associe à la
 résolution prise par les Congrès précédents; mais il faut
 déclarer que si le Congrès se prononce aujourd'hui en
@@ -2560,6 +2703,7 @@ fait le tour du monde; elle a été discutée et appréciée
 partout. Je désirerais en dire quelques mots. Il.me
 semble, étant donnés le développement du machinisme
 appliqué à l'industrie et le concours de la science, qu'on
+peut arriver à produire autant en huit heures qu'en
 dix heures. On pourrait aujourd'hui faire la même
 réforme qui a été faite autrefois: on a porté la journée
 de douze heures à dix heures, ce qui est assez généralisé en France. Eh bien, étant donnés les nouveaux
@@ -2569,16 +2713,21 @@ nous puissions profiter des progrès qui ont été réalisés
 par le progrès moderne et démocratique, il est utile et
 il serait possible d'abaïsser cette journée de travail à
 huit heures. De grands exemples ont été donnés déjà
+en Australie, en Angleterre, en Amérique, en Belgique
 et dans d'autres pays; des entrepreneurs, des capitalistes même ont avoué qu'avec un peu de bonne volonté,
 en améliorant leur outillage, ou en faisant usage de
 leurs capitaux pour soulager la main-d'œuvre, on
+pouvait arriver à produire autant en huit heures qu'en
+dix heures.
 Et puis, alors même que l'on produirait moins, il ne
 faudrait que s'en féliciter, puisqu'il y a trop de travail
 leurs et surproduction; en diminuant le nombre d'heures
 de travail, on réaliserait donc un progrès, puisqu'On
 éviterait du chômage pour un grand nombre d'entre
+nous.
 (1) Il y aïici une petite erreur; la question est plus ancienne:
 (Cf. Gabriel Deville, Historique du Premier Mai, Devenir Social
+avril 1896.)
 
 Il faut réaliser dans ce sens des réformes urgentes.
 y a des industries, en province, où les hommes et les
@@ -2595,7 +2744,8 @@ Nous devons faire de la propagande, comme jadis, en
 nous en faisions pour renverser l'Empire et établir
 la République; il faut relever un peu l'esprit et le
 caractère français, et développer le sentiment de la
-Un récent congrès bourgeois (1), pour la réglementation internationale du travail, a déclaré que les travailleurs de certaines industries avaient s'affranchir
+solidarité.
+Un récent congrès bourgeois (1), pour la réglementation internationale du travail, a déclaré que les travailleurs de certaines industries avaient pu s'affranchir
 à eux-mêmes en ne travaillant que huit ou neuf heures.
 C'est un aveu précieux à retenir... (Ces dernières
 observations se produisent au milieu du bruit, un grand
@@ -2606,6 +2756,7 @@ L'orateur fait ici allusion à un Congrès tenu à Paris du 35 au
 juillet 1900 /Circulaire du Musée Social, août 1900). Les congressistes étaient presque tous des catholiques sociaux; les socialistes
 belges, anglais, allemands qui avaient participé à une réunion du
 même genre à Zurich en 1897 /Circulaire du Musée Social, 15 octobre
+1897) s'abstinrent en 1900 ; quelques socialistes français y assistèrent,
 notamment le citoyen Champy;, qui s'éleva avec violence contre la
 résolution, qui fut adoptée, de demander au pape d'envoyer un
 délégué au comité permanent fondé à la suite du Congrès.
@@ -2615,6 +2766,8 @@ quelques mots sur ce qui nous tient à cœur... Je dis
 donc, citoyens, qu'il faut demander la réglementation
 légale du travail, mais cela ne doït pas nous empêcher
 de tâcher d'y arriver au moyen des syndicats.
+
+Plusieurs voix. — Concluez!
 
 Le citoyen CHamPpy. — Nous insistons pour la limitation de la durée du travail à huit heures. (Plusieurs
 délégués demandent la limitation de la durée des
@@ -2641,12 +2794,13 @@ Le citoyen Gxeupe (Belgique). (1) — La seconde
 commission a examiné la question du minimum de
 salaire. L'ordre du jour était ainsi fixé: Examen de
 la possibilité d'un minimum de salaire dans les divers
+pays.
 
 La discussion qui est intervenue entre les membres
 (1) Le compte rendu analytique officiel porte à tort le citoyem
 Gheude comme étant allemand,
 de la commission a été assez animée et — je dois le
-déclarer — un peu embrouillée. Elle a été surtout caractérisée par ce fait essentiel que nous avons se déterminer deux courants bien distincts en ce qui concerne
+déclarer — un peu embrouillée. Elle a été surtout caractérisée par ce fait essentiel que nous avons vu se déterminer deux courants bien distincts en ce qui concerne
 la possibilité d'arriver à ce minimum de salaire: d'une
 partles Allemands et d'autre part les Anglais. Alors que
 nos camarades anglais voudraient voir la loi fixerleminimum de salaire nos camarades allemands ont soutenu cette idée que d'un côté, l'on ne pouvait admettre,
@@ -2664,6 +2818,7 @@ impossible d'arriver à ce qu'un minimum de salaire
 sérieux fût fixé d'une façon durable, sans qu'il y eût
 dans les différents pays des syndicats ou des associations ouvrières puissamment organisées et pouvant
 maintenir ce qui aurait été une fois acquis grâce
+à eux.
 
 Nous avons en outre déterminé ce que nous entendions
 
@@ -2697,8 +2852,11 @@ que de la province, du département, de la Commune, et
 qu'il fallait tâcher que ces pouvoirs publics établissent
 le minimum de salaire, soit en le payant directement
 aux ouvriers employés aux travaux publics, soit en l'imposant dans les cahiers des charges des travaux adjugés
+aux entrepreneurs. ( Applaudissements) En conséquence,
 nous avons l'honneur de vous proposer le vote de la
-Le Congrès déclare que le minimum de salaire n'est possible que où il peut être fixé par des syndicats fortement
+résolution suivante :
+Le Congrès déclare que le minimum de salaire n'est possible que
+là où il peut être fixé par des syndicats fortement
 s'agirait plutôt du living wage des Anglais (de Rousiers,
 question ouvrière en Angleterre, pages 280-281) que d'un vrai minimum: Mie
 La différence est grande; car il semble que parfois en fixant Un Mi=
@@ -2722,7 +2880,7 @@ minimum, ce n'est pas parce que je ne souhaite pas un
 salaire élevé aux ouvriers; c'est parce que j'ai la conviction que l'État ne peut pas régler cette question et
 
 - que nous ne pouvons pas non plus avoir la réalisation
-de cette question par la voie internationale. Je vous rappelle qu'il y a un essai fait dans ce sens à Paris il y a
+de cette question par la voie internationale. Je vous rappelle qu'il y a eu un essai fait dans ce sens à Paris il y a
 un siècle: on a voulu fixer un prix maximum pour ce
 qui servait de nourriture: on voulait arriver à la suppression de la misère; mais on n'a pas réussi; et en ce
 moment, nous sommes encore moins en situation de
@@ -2734,6 +2892,7 @@ pouvons faire, c'est d'arriver à ce que les organisations
 syndicales se fassent partout de plus en plus fortes et
 que les syndicats cherchent à conquérir des conditions
 de vie et de travail meilleures, et aussi le salaire le plus
+élevé possible.
 
 Nos camarades anglais ont résisté et ont proposé de
 fixer quand même un minimum de salaire. Nous avons
@@ -2781,6 +2940,7 @@ de Hongrie, ainsi conçu
 La Social-démocratie de Hongrie souhaite aux différentes
 nations de tâcher d'obtenir l'émancipation aussi bien dans
 les rapports économiques que politiques et le plus grand
+succès au Congrès.
 
 Le second, des associations ouvrières de Saôûne-etLoire, Gueugnon, le Creusot
 Le Comité d'action appelle l'attention du Congrès international socialiste de Paris sur les camarades de Gueugnon
@@ -2895,6 +3055,7 @@ coopératives. Mais ce qu'il faut surtout, c'est que les
 (1) La troisième question étaitainsi posée: « Des conditions nécessaires de l'affranchissement du travail; constitution et action du
 prolétariat organisé en parti de classe; expropriation politique et )
 économique de la bourgeoisie; socialisation des moyens de pro=
+duction. »
 
 différents groupements du prolétariat marchent la
 main dans la main.
@@ -2925,6 +3086,7 @@ sociale actuelle met entre ses mains et que sa conception
 supérieure de la justice lui suggère.
 
 Au nombre de ces moyensle Congrès indique l'action politique, le suffrage universel et l'organisation de la classe
+ouvrière en groupes politiques, syndicats, coopératives,
 caisses de secours, cercles d'art et d'éducation, etc. IL engage les militants socialistes à propager le plus possible
 ces moyens de culture et d'éducation qui augmentent la force
 de la classe ouvrière et la rendent capable d'exproprier
@@ -2936,6 +3098,7 @@ votée à la majorité
 Les socialistes de tous les pays s'engagent à intervenir
 afin que les étrangers, dans leur pays respectif, jouissent
 du même droit de coalition que les nationaux, et à se servir à cet effet de tous les moyens à leur disposition. /Ap-
+plaudissements)
 Le citoyen HarrImaN (États-Unis). — Cette question
 touche de près l'Amérique et c'est justement à cet égard
 que les socialistes américains se sont divisés. Il y a en
@@ -2995,6 +3158,7 @@ si grand rôle) voir: Vigouroux, la concentration des forces ouvrières
 dans l'Amérique du Nord, pages 318-320.
 
 faire imprimer les résolutions, mais on n'a pas le sou.
+(Exclamations diverses)
 
 Une voix. — Je demande une quête à la porte... (Wives
 protestations. Le citoyen Delory essaie de prendre la
@@ -3022,6 +3186,7 @@ pas cette proposition. Si un Congrès socialiste inter- à
 national n'a pas les moyens de faire publier ses réso- à
 
 lutions, je vous demande qui est-ce qui le fera? (Vive
+approbation)
 Le citoyen VANDERvVELDE (Belgique). — La seule
 objection pour l'impression des rapports est la question Le.
 d'argent. Un de nos camarades français, dont le dévouement infatigable est connu de tous, me déclare qu'en
@@ -3071,18 +3236,23 @@ de tout le socialisme français. (Longues protestations)
 La question de la publication des résolutions est sans
 importance, vous le savez bien. (Nouvelles _pro lestase Le citoyen Présinexr. — Le bureau se mettra ‘accord
 avec le camarade français dont on a parlé, afin quelle:
+archives soient données au secrétaire. Demain
 nous devons discuter les résolutions relatives à la
 à tactique, au socialisme communal, etc. Si nous ne.
 de sommes pas prêts au commencement de la séance pour
 ne la résolution dont il a été parlé, nous serons prêts plus
 à. tard. Mais les propositions seront publiées, le bureau
 se mettra d'accord sur ce point. La question est donc
+renvoyée à demain.
 Le citoyen Egers. — Le Comité général se réunit ce
 soir et parlera de cette question. ne
 La séance est levée à six heures trois quarts.
 
+QUATRIÈME JOURNÉE
+
 Séance du mercredi 26 septembre 1900
 La séance est ouyerte à dix heures, sous la présidence du citoyen Vandervelde (Beïgique), assisté du
+citoyen Adler (Autriche).
 Le citoyen PRÉSIDENT. — Camarades, l'ordre du jour
 a été ainsi fixé: Nous terminerons la discussion commencée hier, c'est-à-dire la discussion sur le rapport de
 la troisième commission; puis, nous entamerons, immédiatement après, la discussion du rapport de la
@@ -3099,7 +3269,7 @@ groupes; les guesdistes étaient alors les alliés de Jaurès contre les
 blanquistes, les allemanistes et les délégués des syndicats, qui
 formaient la majorité de la délégation; les deux courants furent
 regardés comme équivalents et la France fut neutralisée, comme
-elle l'être encore au Congrès de 1900.
+elle va l'être encore au Congrès de 1900.
 J'ai le plaisir d'annoncer au Congrès que le Comité
 général du Parti socialiste français s'est réuni hier soir
 et a pris les mesures d'organisation nécessaires pour la
@@ -3154,6 +3324,7 @@ résolution a été votée par la commission à l'unanimité,
 les citoyens français y compris, et que c'est le citoyen
 Lafargue qui a fait ressortir qu'il fallait prendre une
 résolution où il n'y eût pas de différence d'opinion quant
+aux moyens.
 
 Je crois qu'on ne devrait pas discuter pour le moment
 sur les différents moyens d'éducation politique, étant
@@ -3193,6 +3364,7 @@ succès, nous repoussons cette théorie; ce n'est pas un
 moyen d'expropriation de la classe capitaliste; c'est
 simplément un moyen de recrutement socialiste; c'est
 le moyen d'avoir un budget socialiste au service de la
+cause.
 
 Quand est venue cette question de la coopération,
 nous avons dit: Il y a deux formes de coopératives: les
@@ -3224,6 +3396,7 @@ débat... (Bruit et exclamations)
 Je vous rapporte ce qui s'est passé dans la commission pour que nos amis ne craignent pas de voter la
 résolution proposée, malgré le mot de « coopération
 qu'ils rejettent comme une duperie, comme un piège
+tendu aux travailleurs ! (Protestations violentes à droite
 et sur les bancs de la délégation anglaise)
 
 Le citoyen HynpmaAN (Angleterre). — J'ai cédé mon
@@ -3253,6 +3426,7 @@ taliste, et non pas d'appliquer les principes de la SOCIété
 socialiste de l'avenir. Je vous demande adopte la
 à voter la résolution; j'engage les orateurs à ne pré- Éne.
 senter que de très brèves observations. (Voixnom—
+La clôture!)
 La clôture, mise aux voix, est prononcée.
 Je donne la parole à Xrüchevsky, qui était inscrit “4
 avant la clôture. ea.
@@ -3285,8 +3459,9 @@ autre usine pour fabriquer des canons. Il est d'autant
 plus défendu au citoyen Lafargue d'affirmer cela, que
 dans le comité d'action qui était chargé d'ériger cette
 usine, il y avait des représentants du Parti Ouvrier
-Français; en sorte que s'il y a duperie comme la dit
+Français; en sorte que s'il y a eu duperie comme la dit
 Lafargue, le Parti Ouvrier Français doit en prendre sa
+part. (Interruptions diverses)
 Le citoyen PRÉSIDENT. — Je vais mettre aux voix la
 proposition faite, en y joignant l'amendement Xritchevsky qui ne peut donner lieu à aucune discussion.
 amendement serait ajouté par un membre de la com
@@ -3295,6 +3470,7 @@ acceptée; il n'est pas admissible d'agir ainsi.
 L'amendement est rejeté.
 Le citoyen PRÉSIDENT. — Nous votons maintenant sur
 le texte de la résolution. — Adopté à l'unanimité moins
+trois voix.
 commission (2) a désigné le citoyen Vandervelde pour
 faire le rapport de la majorité et le citoyen Enrico Ferri
 pour le rapport de la minorité. Certains membres dela
@@ -3323,7 +3499,7 @@ question de la participation éventuelle d'un socialiste
 à un gouvernement bourgeois.
 Sur la première question, question des alliances, le
 débat a été extrêmement bref et il devait l'être, car il
-n'était que la continuation et la confirmation des discussions qui avaient déjà lieu dans les Congrès
+n'était que la continuation et la confirmation des discussions qui avaient déjà eu lieu dans les Congrès
 internationaux précédents. Sur ce point, je me plais
 le souligner (car c'était une question fondamentale},
 tous les membres de la commission, à quelque fraction,
@@ -3337,6 +3513,7 @@ membres du Congrès, je rends l'assemblée attentive au,
 texte dont je vais lui donner lecture:
 Le Congrès rappelle que la lutte de classe interdit toute
 espèce d'alliance avec une fraction quelconque de la classe
+capitaliste.
 Étant admis même que des circons ances excep tionnelles
 +50 à rendent nécessaires par endroits des coalitions (bien
 15 entendu, sans confusion de programme et de tactique),ces
@@ -3344,6 +3521,7 @@ espèce d'alliance avec une fraction quelconque de la classe
 te minimum, jusqu'à complète élimination, ne sauraient être
 tolérées qu''autant que leur nécessité aura été reconnue par
 l'organisation régionale ou nationale dont relèvent les
+groupes engagés.
 Tel est donc, compagnons, le résumé de la décision
 F. prise: de coopération, d'alliance avec les partis bourgeois, il ne peut pas être question d'en faire d'une
 manière durable et permanente, car ce serait aller
@@ -3373,6 +3551,7 @@ que dans des circonstances nécessairement exception-.
 nelles et temporaires.
 
 Telle est la première résolution qui, je le répète, a été
+unanimement admise.
 
 Sur la seconde question — que, quant à moi, je
 considère comme étant d'intérêt local et.secondaire —
@@ -3410,10 +3589,11 @@ bourgeois ne peut être considérée comme le commencement
 normal de la conquête du pouvoir politique, mais seule- à
 ment comme un expédient forcé, transitoire et exceptionnel.
 Si dans un cas particulier, la situation politique nécessite
-cette expérience dangereuse, c'est une question de
+cette expérience dangereuse, c'est là une question de
 tactique et non de principe: le Congrès international n'a
 point à se prononcer sur ce point.;
 (Vifs applaudissements sur un grand nombre de
+bancs. Violentes protestations à gauche.)
 Je ne comprends pas que, lorsque le rapporteur se
 borne à lire une résolution sans même donner son sentiment personnel, vous fassiez preuve de cette excitation,
 qui n'est vraiment pas à sa place!
@@ -3565,6 +3745,7 @@ C'est dans ces conditions qu'à côté d'un certain
 nombre d'entre nous, qui peut-être adopteraient la tactique qui a été inaugurée en France par certains de nos
 camarades, le plus grand nombre s'est trouvé d'accord
 pour voter par espit de conciliation l'ordre du jour
+Kautsky.
 Et maintenant, pour finir, chers camarades, laissezmoi vous dire qu'autant nous considérons la question
 des coalitions comme fondamentale — parce qu'elle
 intéresse tous les pays ici représentés, parce qu'elle se
@@ -3600,7 +3781,7 @@ Français, dans ce rude combat pour la justice, sur
 ce pénible chemin qui pour tant des nôtres a été un.
 1% calvaire, il en est qui tomberont peynt-être, succombant
 Me” à l'épuisement de la fatigue ou sous les balles de nos
-ennemis; mais le prolétariat vainqueur, qui aura,
+ennemis; mais le prolétariat vainqueur, qui aura, su
 Re. conquérir un jour intégralement les pouvoirs publics,
 devra être composé d'hommes forts physiquement et
 moralement, conscients de leur intérêt de classe, ayant
@@ -3624,7 +3805,9 @@ Du posteur, acte IV, scène 7, Tartuffe: De.
 C'est à vous d'en sortir, vous parlez en maître; nn.
 , La maison m'appartient, je le ferai connaître.
 La séance est ouverte à deux heures, sous la présidence du citoyen Vandervelde (Belgique), assisté du
+citoyen Adler (Autriche).
 Le citoyen PRÉSIDENT. — La parole est au camarade
+Ferri.
 Le citoyen Exrico FErri (Italie). — Officiellement, je
 suis le rapporteur de la minorité; mais je dois commencer par un aveu, c'est que si, hier soir, après la
 votation qu'on a faite dans notre neuvième commission,
@@ -3645,6 +3828,8 @@ vingt-deux voix contre quatre ont accepté cette motion
 Kautsky pour la participation au pouvoir, qui est tort
 à fait défendue en principe, mais qui est tout à fait
 permise en tactique; (Nouveaux applaudissements sur
+
+citoyen Kautsky a retiré la moitié de sa
 
 48 concernaït les alliances et les coalitions; et alors la
 commission, qui avait voté en majorité la participation
@@ -3679,7 +3864,7 @@ tion Bebel, la question de participation aux élections
 du Landtag. Eh bien, j'estime qu'il serait inutile d'avoir
 fait des milliers de kilomètres pour venir à Paris aux
 assises internationales du socialisme et pour y prendre
-une résolution à l'instar de Ponce-Pilate qui se laver
+une résolution à l'instar de Ponce-Pilate qui va se laver
 les mains. (Applaudissements à gauche)
 Lorsqu'on dit que le cas Willerand n'intéresse pas le
 socialisme international, on dit du vrai et on dit de
@@ -3751,7 +3936,7 @@ contemporaine. Nous avons envisagé sans aigreur, sans
 envie, sans jalousie personnelle, la portée des actes
 socialistes qui se sont produits.
 
-Nous avons donc d'un côté le Parti Ouvrier
+Nous avons donc vu d'un côté le Parti Ouvrier
 Français lutter contre cet esprit de malonisme,
 accomplissant parfois une besogne utile en précisant la
 conscience de classe, en guidant le prolétariat parmi le
@@ -3783,6 +3968,7 @@ Cette consultation a été publiée dans les cinquième, sixième,
 huitième et onzième cahiers de la première série.
 
 à admiré l'attitude de Jaurès dans laffaire Dreyfus.
+(Vifs applaudissements. Longues acclamations à Jaurès
 à droite. Protestations sur certains bancs à gauche)
 
 Mais, camarades, c'est pour l'union que je plaide, et
@@ -3826,6 +4012,7 @@ répand sur la mer pour avoir un instant de calme
 fugitif, pour voir ensuite l'orage se déchaïîner avec plus
 de violence — au Congrès national. Vous devez, camarades français, oublier, je le répète, les questions de
 personnalités et prendre un bain de santé et de régénération dans la masse profonde et collective du prolétariat
+français. (Nouveaux applaudissements)
 
 Voilà pourquoi la neuvième commission a voulu faire
 l'inverse du jugement de Salomon, et au lieu de couper
@@ -3874,8 +4061,9 @@ hardi deviendra un mari apprivoisé et prédestiné.
 (Rires et applaudissements)
 à la Millerand!
 Le citoyen Enrico FErRRI. — Camarade Guesde, je
+parle en général.
 AS Le citoyen PRÉSIDENT. — Je prie les camarades de ne
-pas souligner les paroles de l'orateur; elles me paraissent suffisamment énergiques.
+va pas souligner les paroles de l'orateur; elles me paraissent suffisamment énergiques.
 Re. Le citoyen Juces Guespe. — Je retire ce que j'ai dit.
 Le citoyen Enrico FErri. — Eh bien, voilà l'état »
 54; d'âme général: en France, un ministre socialiste est
@@ -3926,8 +4114,8 @@ en 1870, cette bourgeoisie libérale sent la nécessité de
 l'appui du socialisme, de cette jeune sève, qui est venue
 donner la victoire à la civilisation contre le MoyenAge! (Applaudissements)
 
-La classe bourgeoise a alors le parti socialiste
-d'un œil moins sévère qu'autrefois;, elle a un nouveau moyen d'éviter le danger de l'infection socialiste,
+La classe bourgeoise a alors vu le parti socialiste
+d'un œil moins sévère qu'autrefois;, elle a vu un nouveau moyen d'éviter le danger de l'infection socialiste,
 en pratiquant le phagocytisme: elle a pris le symbole
 de cette force étrangère; elle la mis dans l'organisme
 bourgeois; mais elle l'a englobé; elle l'a empêché
@@ -3961,20 +4149,21 @@ fermé la porte.
 Il faut agir avec beaucoup de prudence, dit la motion
 Kautsky; il faut faire de la tactique prudentielle; il faut
 la pratiquer dans des cas très exceptionnels. Oui, c'est
-bien, mais ce sont des lisières en caoutchouc; car qui
+bien, mais ce sont là des lisières en caoutchouc; car qui
 jugera les cas où la prudence exige telle ou telle tactique, alors que la pancarte des principes doit planer
 au-dessus du monde réel et de la pratique quoti- à
+dienne?.…
 
 Je voyage beaucoup en Italie pour la propagande;
 eh bien, il arrive que dans tous les villages, dans toutes
 les petites villes, où le Parti socialiste est à ses débuts,
-la besogne est plus difficile; il y a des compagnons
+la besogne est plus difficile; il y a là des compagnons
 qui disent toujours qu'il y a une occasion très exceptionnelle pour laquelle il faut avoir une tactique
 d'alliance et d'union avec les partis bourgeois, parce
 que, disent-ils, on se trouve dans un cas exceptionnel.
 Cela revient, en somme, à dire qu'il est prudent de
 réserver les principes pour le ciel et d'appliquer la
-tactique sur la terre. (Rires) C'est ce que nous ne
+tactique sur la terre. (Rires) C'est là ce que nous ne
 pouvons approuver dans la motion Xautsky.
 La neuvième commission a pris une dout le résolu tion ge.
 qu'elle vous propose; et la deuxième, comme et san on
@@ -3988,7 +4177,7 @@ terdiction de toute alliance du Parti socialiste avec une “4
 à approuvé, dans sa majorité, la résolution Kautsky, qui
 dit que dans un cas particulier, lorsque la situation à tique l'exigera, on pourra faire cette expérience « dannu: gereuse ».. L''adjectif s'y trouve, mais l'adjectif n'empêche pas le substantif... Tout le monde s'accordera
 dire que c'est dangereux, mais que l'on a pour se pro- à
-téger le courage et la foi socialistes! (Rires et applaudissements à gauche) C'est une question de tactique
+téger le courage et la foi socialistes! (Rires et applaudissements à gauche) C'est là une question de tactique
 ne et non de principe, dit la motion Xautsky, alors que je
 ne dis que, pour nous, la tactique et les principes ne sont
 que le droit et le revers de la même médaille, et que
@@ -4038,8 +4227,8 @@ place sur un terrain dont le plan est incliné, on sait d'où
 
 lon part, mais on ne sait pas où on s'arrêtera. J'ai déjà
 parlé du phénomène de la participation au Landtag;
-c'est le même plan incliné. En Italie, l'autonomie a
-ce résultat qu'il y a quelques socialistes qui sont
+c'est le même plan incliné. En Italie, l'autonomie a eu
+ce résultat qu'il y a eu quelques socialistes qui sont
 allés aux funérailles officielles du roi Umberto. (Excla=
 mations) Quant à nous, nous avons flétri le régicide; À
 car c'est un acte antihumanitaire:; mais nous avons dit
@@ -4060,12 +4249,13 @@ mais la formule de la résolution d''Ivry est assez.
 d'alliance, mais coalitions exceptionnelles; on demande
 qu'elles soient réduites à leur minimum possible...
 Le citoyen Jures GuEspe. — Jusqu'à élimination
+complète.
 Le citoyen Enrico FerrI. — Il y a une digue à cela
 c'est vrai; c'estl'approbation, le consentement préalable
 du Parti organisé et sa direction; et je crois justemer
 que tous les malheurs qui arrivent à nos amis dela
 France c'est de ne pas avoir un parti organisé, 0 me
-aurait autoriser ou non l'entrée de Müllerand au
+aurait dû autoriser ou non l'entrée de Müllerand au
 ministère. C'est pour cela que nous adjurons nos amis
 français de faire l'unité socialiste. (Applaudissements à ne
 
@@ -4087,11 +4277,12 @@ méthodes de propagande et de lutte politique et économique adoptés par le Par
 pouvoirs publics et pour imposer à la classe dominante des
 réformes partielles, qui sont d'utiles conquêtes graduelles
 dans la marche et pour l'élévation physique et morale du!
+prolétariat.
 Seulement dans les pays où l'organisation du prolétariat
 en parti conscient de classe est assez développée et sûre et
 se trouve sous le contrôle de la direction du Parti socialiste
 dans chaque pays, on pourra faire des alliances transitoires et exceptionnelles avec des fractions de la bourgeoisie pour l'extrême défense des libertés publiques ou
-des principes élémentaires de la civilisation contempo-
+des principes élémentaires de la civilisation contemporaine.
 
 Quant à la participation des socialistes au pouvoir politique ou administratif, elle ne sera admise que lorsqu'elle
 est l'effet de la majorité acquise par le Parti socialiste dans
@@ -4117,7 +4308,7 @@ contre les forces réactionnaires. (1)
 longueur de mes observations au bureau du Congrès et
 au Congrès lui-même. Nous sommes donc, nous, les présentants de la minorité, d'accord avec la majorité,
 pour l'interdiction des alliances, avec permission exceptionnelle et transitoire d'une coalition pour une « extrême défense. Nous restons à l'état de minorité, au
-contraire, en ce qui concerne la motion Xautsky, qui
+contraire, en ce qui concerne la motion Xautsky, qui va
 
 avoir certainement la majorité dans notre Congrès, car
 
@@ -4132,6 +4323,7 @@ porte cependant que certains journaux conservateurs italiens ont
 examiné cette éventualité comme possible après le Congrès de
 
 d'acier, à Xautsky lui-même, que tous nous aimons et
+admirons.
 
 Au prochain Congrès international, nous ferons la
 balance des avantages et des inconvénients qu'aura
@@ -4149,6 +4341,7 @@ international sera que les Français socialistes des deux
 côtés s'entendront, à cause du besoin d'unité dont ils
 sont pénétrés, pour marcher ensemble à la conquête de
 l'avenir, avec cette fierté joyeuse qui est le propre de
+lâme socialiste.
 
 C'est dans cet espoir que le prolétariat italien,
 sanglant et douloureux, sous le joug de la tyrannie
@@ -4180,6 +4373,7 @@ proclamé que, dans l'affaire Dreyfus, le prolétariat aurait suivi des conseils
 pas confondre son action avec celle de la bourgeoisie,
 il avait laissé précisément à une fraction bourgeoise le
 monopole et l'honneur exclusif de la bataille contre le“
+mensonge. (Applaudissements) s'
 De même pour la loi Heinze, en Allemagne, les socia
 listes n'ont pas refusé de défendre la liberté de l'art, de
 la science, de la pensée, d'accord avec les savants etles
@@ -4194,7 +4388,7 @@ directe et obligatoire. Ferri nous rappelait la coalition
 électorale des socialistes italiens avec les républicains
 et les radicaux. En Belgique, contre le projet de loi qui
 menaçait, non pas même le suffrage universel, mais le
-suffrage plural, il y a coalition de résistance entre le
+suffrage plural, il y a eu coalition de résistance entre le
 prolétariat et la bourgeoisie libérale belge.
 Par conséquent, nous nous épuisons en discussions
 vaines lorsque nous cherchons des formules ingénieuses
@@ -4215,7 +4409,7 @@ j'adhère pour ma part à la motion Kautsky, parce
 qu'elle réalise ou qu'elle exprime un équilibre d'opinion, un peu instable peut-être, mais qui est le seul
 possible à l'heure présente.
 Au camarade Vandervelde, je veux simplement opposer une remarque; il a dit que la question Müillerand -
-était purement locale, purement française; et il a
+était purement locale, purement française; et il a eu
 
 En raison en ce sens qu'en effet aujourd'hui la question à
 
@@ -4279,7 +4473,7 @@ entrer en action, et où, comme hier à la commission un
 camarade de la Social-democratic Federation en faisait
 l'hypothèse, les prolétaires anglais seront appelés, pour
 lutter contre l'impérialisme, à joindre leur force de résistance à ce parti libéral et à la prêter ainsi à un gouvernement condamné sans cela à l'impuissance. Je dis
-même qu'elle aurait se poser aux élections dernières!
+même qu'elle aurait pu se poser aux élections dernières!
 en Belgique, si les libéraux et les socialistes belges
 avaient battu la majorité cléricale, qu'ils ont simple
 Ab! il n'y aura pas en Italie une question Ferri, il n'y
@@ -4292,7 +4486,7 @@ impersonnelle se posera en Belgique, comme elle s'est
 posée en France. (Applaudissements)
 Eh bien, je n'entends pas — ce n'est pas le lieu
 la traiter ici à fond; je me borne à dire que si j'adhère
-à la motion Kautsky, c'est qu'en déclarant que c'est
+à la motion Kautsky, c'est qu'en déclarant que c'est là
 non pas une question de principe, mais une question de
 tactique, elle laisse juge le Parti socialiste dans le
 monde de trancher la question en tenant compte chaque
@@ -4312,7 +4506,7 @@ au nom de la lutte de classe, interdit la participation
 aux élections du Landtag, on est obligé ensuite de la
 permettre; puis, on est obligé de la commander; et on
 - se donne ainsi l'apparence d'être infidèle à la lutte de
-classe, uniquement parce qu'on l'a fait intervenir où
+classe, uniquement parce qu'on l'a fait intervenir là où
 elle n'avait rien à faire.
 La lutte de classe nous oblige à affirmer que, puisqu'il s'agit de substituer la propriété communiste à la
 propriété capitaliste, c'est la classe qui a un intérêt
@@ -4324,14 +4518,14 @@ au Congrès des souverains assemblés à Aix-la-Chapelle de sauver la classe ouv
 nous oblige à dire que le prolétariat est majeur pour
 conduire lui-même ses affaires. Mais c'est précisément
 parce qu'il est majeur qu'il ne faut pas, pour son action )
-dans l'avenir, lui lier les mains par des formules de tac-
+dans l'avenir, lui lier les mains par des formules de tactique universelle.
 Maintenant, il y a une autre raison pour laquelle
 j'adhère à la motion Xautsky, c'est qu'elle prévoit qu'en
 aucun cas l'entrée d'un socialiste dans un ministère ne
 pourra être un acte de volonté individuelle et que le
 Parti organisé seul donnera le signal de l'entrée, du dé- à
 part et exercera entre ces deux dates son contrôle souverain.
-J'ajoute que est la véritable garantie contre les
+J'ajoute que là est la véritable garantie contre les
 (1) En 1818; il s'agissait d'obtenir une législation destinée à « pro=
 téger la santé des ouvriers ». (Métin, le Socialisme en Angleterre,
 reuse, en effet, de la collaboration gouvernementale du
@@ -4371,6 +4565,7 @@ divisions pour que nous tenions à aflirmer devant les
 camarades de tous les pays qu''ilest un point sur lequel
 nous n'avons jamais été désunis c'est dans la lutte
 contre le chawvinisme, et dans l'affirmation de nos
+principes internationalistes. (Vifs applaudissements
 sur la plupart des bancs)
 
 Nous avons toujours et tous fait notre devoir et vous
@@ -4394,6 +4589,8 @@ destiné à la mission du Haut-Nil (mission Marchand) expédition
 qui devait accroître l'influence française et servir une œuvre de
 haut intérêt national, la fraction socialiste parlementaire fit taire
 ses scrupules et le crédit fut voté sans discussion. » (Socialisme d'opposition, socialisme de gouvernement et lutte de classe, page 69.)
+
+VII
 
 Quant au fond de la question en discussion, le toy en
 : Jules Guesde, qui portera la parole au nom du P. O.F.
@@ -4502,6 +4699,8 @@ Saint-Mandé présidé par Joindy après son expulsion; on remarquera.
 Ds. 1%, parmi les citoyens qui protestèrent contre Joindy le conseiller
 municipal marseillais Quilici, que l'on a plus tard accusé d'être un.
 
+a ; agent nationaliste.
+
 citoyens; il faut se représenter l'état d'esprit dans
 lequel la France et Paris se trouvaient lors de la forma- À
 tion de ce ministère. Le citoyen Auer disait: Il ne
@@ -4525,13 +4724,14 @@ peuple se précipiter dans la rue demandant qu'on chasse
 ce ministère. Au contraire, le peuple sentait que
 l'action était tellement révolutionnaire dans cette intervention qu'il descendait dans la rue pour le défendre et
 pour défendre la République. (Applaudissements
+droite. Tumulte prolongé à gauche)
 
 Je termine, je ne voulais pas passionner l'assemblée.
 La présence d'un révolutionnaire était nécessaire pour
 affirmer, d'une façon nette, les raisons pour lesquelles
 nous nous rallions à la résolution Xautsky. J'aflirme
 que le prolétariat était avec nous et que si vous aviez
-abandonné cette conduite, vous ne l'auriez plus
+abandonné cette conduite, vous ne l'auriez plus eu
 avec vous.
 
 Ah! certes, lorsqu'on en veut faire une question purement doctrinale, la difficulté est grande: on veut comparer des situations qui ne sont pas pareilles; on veut
@@ -4604,7 +4804,8 @@ Bt: qu'il est difficile d'organiser ces Congrès internationaux; bien, c'est par
 
 pas assez souvent; avec l'habitude, on les fera mieux.
 : J'estime que trois ans, c'est bien assez long.
-l'occasion de discuter la question avec mes amis
+de Le citoyen VANDERVELDE (Belgique).
+eu l'occasion de discuter la question avec mes amis
 
 “2 belges, pour appuyer la proposition de nos camarades
 
@@ -4621,7 +4822,7 @@ la majorité cependant s'est prononcée pour ce long intervalle. Cette fois, il 
 de cinq ans; si la progression continue, les Congrès se
 réuniront tous les dix ans ou même tous les vingt ans.
 (Rires) J'estime, quant à moi, que des réunions comme
-celles qui ont lieu à Zurich, à Londres et à Paris,
+celles qui ont eu lieu à Zurich, à Londres et à Paris,
 ayant pour résultat de resserrer lesliens entre militants
 de tous les pays, ce serait un véritable désastre pour la
 démocratie socialiste que de voir remettre à cinq ans
@@ -4669,7 +4870,7 @@ proposition anglaise, d'autant plus qu'étant donnée la
 constitution du comité international, nous sommes sûrs
 qu'en deux ans, comme l'a dit Vandervelde, on aura
 tout le temps d'organiser le Congrès.
-Jusqu'à présent, on a se plaindre que les Congrès
+Jusqu'à présent, on a pu se plaindre que les Congrès
 internationaux ne donnaient pas les résultats que le
 prolétariat en attendait; mais pourquoi? Parce qu'il
 n'y avait pas un bureau qui pût les organiser, parce
@@ -4700,6 +4901,7 @@ une de trois ans, autrichienne et hollandaise.
 La proposition de deux ans, mise aux voix, est
 repoussée par vingt et une voix contre dix-neuf. La
 proposition de trois ans est adoptée par trente-deux
+voix contre huit.
 Le citoyen Pocak (Hollande). — Au sujet du lieu
 du prochain Congrès, je tiens à déclarer, au nom de
 la section hollandaise, que nous serons très heureux
@@ -4708,6 +4910,7 @@ réunir en 1903 à Amsterdam. Nous ferons tout notre
 possible pour le bien organiser, avec l'aide du bureau: à
 central de Bruxelles, et tout notre possible aussi pour
 vous accueillir tous fraternellement et de la meilleure
+façon. (Applaudissements)
 
 tons bien cordialement le Congrès international ne
 réunir, la prochaine fois, à Vienne. Vienne est une
@@ -4718,6 +4921,8 @@ aussi joyeux que possible. Il est vrai que l'Autricheest
 un État policier; mais les socialistes autrichiens sont
 ner convaincus qu'ils parviendront à écarter du Congrès
 A toutes les tracasseries policières qu'on voudrait y
+
+mettre.
 
 Soyez certains aussi que nous ferons de notre mieux
 Le pour préparer le Congrès international d'une manière
@@ -4746,18 +4951,21 @@ même dans le monde policier en Autriche; et je crois
 ‘os Ne que les Autrichiens peuvent prendre l'engagement et
 4 12 4 promettre qu'il aura pas de tracasseries, d'expul-
 “140 sions et de dangers pour les délégués russes qui vien
+dront au Congrès international.
 Du reste, au point de vue des difficultés policières,
 YAutriche n'en a pas le privilège; et sous la République
 même, avec un gouvernement où il y a un ministre socialiste, on a créé des difficultés sérieuses à Plekhanoff et
 à Bebel pour leur permettre d'assister à ce Congrès. Je
 dois reconnaître que l'Autriche est encore plus policière
 que la France (1).
+Hollande aux voix. — Adopté. (Applaudissements)
 
 Le citoyen PoLak. — Je vous remercie, au nom de la
 délégation hollandaise, cordialement du vote que vous
 venez d'émettre; la Hollande est un petit pays; le parti
 socialiste y est très jeune, il s'efforcera d'autant plus
 de faire honneur au mandat et à la confiance dont vous
+investi. ( Vifs applaudissements)
 
 Le citoyen PRÉsIDENT. — Nous allons reprendre l'ordre
 du jour, la discussion de la neuvième question; la
@@ -4794,7 +5002,7 @@ isolé dans un gouvernement bourgeois ne peut être
 considérée comme le commencement de la conquête des
 pouvoirs publics par le prolétariat organisé. Cette
 déclaration est considérée par nous comme étant d'une
-extrême importance, parce qu'au point de vue international, elle séparer ce qui doit être séparé: la prise
+extrême importance, parce qu'au point de vue international, elle va séparer ce qui doit être séparé: la prise
 du pouvoir central par le prolétariat, agissant comme
 ennemi, et l'aumône d'un portefeuille, acceptée par un
 socialiste. La prise du pouvoir ne pourra être confondue
@@ -4853,6 +5061,7 @@ comme un accident.
 Eh bien, non! la lutte de classe ne saurait aboutir
 la collaboration des classes; ou alors cet accident risquerait d'être mortel pour la classe ouvrière, pour le
 Parti socialiste, dupe d'une pareille réconciliation, même
+momentanée.
 Un socialiste — c'est Liebknecht qui parle — qui
 entre dans un gouvernement bourgeois, cesse, par ce
 fait même, d'être socialiste; il peut se croire encore ne
@@ -4863,7 +5072,7 @@ capitaliste de l'autre; et on ne peut pas, en un mot,
 
 être à la fois l'agent dela conservation sociale et l'agent
 
-a une incompatibilité, une contradiction que ne fera
+a là une incompatibilité, une contradiction que ne fera
 pas disparaître l'autorisation donnée par un Parti
 socialiste à un de ses membres d'entrer dans un ministère.
 La même contradiction, la même incompatibilité
@@ -4880,7 +5089,7 @@ gouvernement bourgeois, endossés non plus seulement
 individuellement par un socialiste égaré sur les bancs
 ministériels; il y aura la responsabilité endossée par le
 Parti socialiste lui-même, c'est-à-dire la faillite, la banqueroute, décrétée par lui-même, du Parti socialiste
-vis-à-vis du prolétariat, qui a confiance en lui, qui a
+vis-à-vis du prolétariat, qui a eu confiance en lui, qui a
 marché derrière lui et qui, encore une fois, les veux
 ouverts par les éclairs des fusils, comme par des éclairs
 d'orage, voyant que la chair ouvrière est également
@@ -4893,6 +5102,7 @@ Voilà les raisons qui, au point de vue national, excluent, selon nous, absolume
 socialiste à un gouvernement bourgeois. Mais il y a un
 autre côté, c'est le côté international; et puisque nous
 sommes ici des frères internationaux réunis en Congrès, laissez-moi apporter cet argument absolument
+décisif.
 
 Vous représentez-vous cette participation socialiste,
 ce socialiste entré dans un gouvernement bourgeois et
@@ -4905,7 +5115,7 @@ ta; encore produite, lorsque la bourgeoisie impériale alleER mande, la bourgeoi
 constitutionnelle anglaise déposent ces mêmes crédits,
 É les socialistes répondent: Vous n'aurez pas un kilo
 de poudre, pas un boulet, pas un soldat “2
-y a la destruction de l'Internationale que vous
+y a là la destruction de l'Internationale que vous
 ; êtes en train de créer ici: avec un Müillerand prussien,
 avec un Millerand italien, avec un Millerand français, À
 +1 avec un Willerand anglais il n'y a plus d'Internationale
@@ -4970,6 +5180,7 @@ jusqu'au mur, jusqu'aux exécutions sommaires, aujourd'hui il faut être dévou�
 d'un portefeuille; il faut avoir l''héroïsme de retremper
 le socialisme moderne dans des espérances de portefeuilles!
 Je m'arrête, je crois que j'ai dépassé la limite.
+Voix à gauche : Parlez!
 Je n'ai plus qu'un mot à ajouter, c'est que notre réso- À
 lution nous paraît présenter touteespèce de praticabilité,
 même au point de vue des pays qui se trouvent soumis
@@ -5005,8 +5216,10 @@ prolétariat la mission qui lui incombait de s'affranchir,
 parce que de son affranchissement résulterait l'affranchissement général, que cela avait été utile dans le
 passé, mais qu'on pouvait recoudre ce que nous avions
 -décousu, confondre ce que nous avions séparé... (Bruit,
+protestations nombreuses)
 En dehors de la lutte de classe, en dehors de ceterrain, il n'y a place que pour la duperie, que pour la
 conservation sociale! (Applaudissements prolongés et
+acclamations à gauche)
 Le 14 juillet 1899, le citoyen Anseele écrivait à Millerand
 « Laissez-moi, mon cher Millerand, vous féliciter pour votre
 courage d'avoir accepté le poste de combat au ministère dans les
@@ -5027,6 +5240,7 @@ intérêts nouveaux dans ce nouveau moyen de lutte dont
 la classe ouvrière en France pourrait s'emparer. Je crois
 que j'ai posé alors très nettement la question, pour ce
 qui me concerne. Et maintenant, voyons la résolution?
+Kautsky.
 On a dit au Congrès qu'elle est vague; c'est vrai; je.
 l'aurais aimée plus nette; mais après réflexion, je dois
 convenir qu'elle ne peut être que ce qu'elle est; d'abord
@@ -5078,6 +5292,7 @@ nombre de bancs)
 cette phrase de Schiller: « Qu'elle ose donc paraître ce qu'elle est »
 {Op. cit., page 238), et dans le dernier chapitre il s'élève contre le cant
 des révolutionnaires qui veulent mettre les faits « au diapason des
+tirades familières »
 
 Le citoyen DergsaLce. (P. O. F.) — C'est ce que fait
 tous les jours le Parti Ouvrier Français! (1)
@@ -5115,6 +5330,7 @@ tion d'une politique de transaction. {Compte rendu sténographique,
 cette dernière force est peut-être plus gigantesque que
 la première. Si, un jour, la grande industrie du Creusot,
 les mines d'Anzin, les établissements Cockerill en Belgique, des usines de pétrole en Amérique, ou une grande
+industrie anglaise quelconque, se sentant trop faible
 pour diriger elle-même sa propre entreprise, s'adressait
 à un homme intelligent des syndicats, un socialiste
 appartenant à la même industrie, qui donc oserait dire
@@ -5130,11 +5346,13 @@ tout entier des défaillances... Je proteste, au nom du
 Congrès, contre ce mot de « défaillance » qui est
 inexact! (Applaudissements) Le mouvement socialiste
 grandit; et s'il y a des défaillances en France, je vous
+assure qu'il n'y en a pas en Belgique, où nous
 ployons tous les moyens de lutte, ceux mêmes que
 quelques-uns d'entre vous ne veulent pas employer...
 ({nterruptions sur certains bancs)
 
 Le citoyen PRÉSIDENT. — Je prie l'orateur de
+conclure.
 
 Le citoyen ANsEELE. — Au point de vue de la théorie,
 je suis aussi rigoureux que Guesde, dont je suis l'élève;
@@ -5162,6 +5380,7 @@ Je mets aux voix la proposition tendant à clore les
 discussions sur cette question à une heure, en laissant
 la possibilité à un délégué de l'une des nationalités
 étrangères, qui n'a pas parlé, de s'expliquer, au citoyen
+Costa. — Adopté.
 Le citoyen VAILLANT. (P. S. R.) — J'aurai bien peu
 de choses à dire, après le discours de notre excellent
 ami Guesde; toutes ses paroles sont l'expression directe
@@ -5184,16 +5403,18 @@ son usine?.. Nous répondrons que s'il le fait, c'est
 pour soutenir son intérêt; qu'il fait de ce syndiqué un
 agent du patronat et que le jour où il s'apercevra que
 celui-ci, au lieu de servir ses intérêts, les trahit, il le
+aux gages.
 
 Eh bien, il en est de même d'un socialiste dans un
 ministère; il doit avec ses collègues faire œuvre gouvernementale bourgeoise, ou sinon, il disparaîtrait.
 C'est ainsi qu'il arrive ce fait auquel vous avez assisté,
 que nous déclarons être un malheur pour le prolétariat,
-qu'un ministre socialiste a être renduresponsable de
+qu'un ministre socialiste a pu être renduresponsable de
 fusillades d'ouvriers à la Martinique et à Chalon. Eh
 bien, si, comme on le demande, le ministre socialiste
 était délégué par son parti, ce serait le Parti socialiste
 tout entier qui serait rendu solidaire et complice de ces
+fusillades.
 
 C'est ce que nous ne voulons pas, à cause de cette
 grande bataille dont a parlé Anseele, qui doit terminer
@@ -5207,12 +5428,13 @@ l'avons découragé, si nous lui avons montré que le
 Parti socialiste ne représente plus ses intérêts, ne re- as
 présente plus la guerre de la classe ouvrière contre la
 ne classe capitaliste. Que pensera-t-il donc, lorsqu'il nous
-aura collaborer avec la bourgeoisie, défendre le
+aura vu collaborer avec la bourgeoisie, défendre le
 capitalisme, par l'intermédiaire de notre délégué? C'est
 pourquoi nous disons que la participation au pouvoir
 central de la bourgeoisie, même d'un délégué du prolétariat, dans n'importe quelle circonstance, est une
+impossibilité.
 Nous concevons que le citoyen Xautsky, dont nous
-admirons tous la profondeur de pensée, ait rédiger
+admirons tous la profondeur de pensée, ait pu rédiger
 sur ce sujet un article et qu'à cet article il ait donnéla
 forme d'une résolution; mais nous nous demandons
 comment lui, qui a lutté si victorieusement en Allemagne contre la tactique de Bernstein, vient aujourd'hui pour ainsi dire capituler devant l'opinion de « Bernstein (1)... (Violentes protestations sur un grand
@@ -5224,6 +5446,7 @@ sur cette question-là une résolution nette et ferme; mais
 par le fait même qu'il y avait l'examen de circonstances
 particulières, cela a permis aux discussions de s'établir,
 et d'ergoter pour savoir quelles étaient ces circonstances
+particulières.
 Eh bien, il faut que le Congrès international parle
 (1) A ce moment Bernstein dit en riant à un de ses voisins que le à
 citoyen Vaillantse trompait et que la majorité des délégués allemands
@@ -5231,7 +5454,7 @@ penchait de son côté. On remarquera que l'avis du Comité directeur
 allemand fut donné par Auer qui adopta les mêmes principes que
 Jaurès et qu'Anseele et considéra comme secondaires les restrictions
 de la proposition Kautsky. Ceux qui ont observé ce qui se passait.
-parmi les délégués allemands ont facilement que les paroles
+parmi les délégués allemands ont facilement vu que les paroles
 d'Auer traduisaient bien l'idée générale de ce groupe. Ha:
 
 franchement. Les Français se soumettront à ses décisions; mais, comme le demandait Sembat, il faut?
@@ -5253,11 +5476,12 @@ des Anglais, et pour gagner du temps, il a été convenu
 que ce discours ne serait pas traduit.
 
 Le citoyen AuEr (Allemagne). — J'ai trop de confiance
-dans la politesse et l'hospitalité française pour avoir
+dans la politesse et l'hospitalité française pour avoir pu
 penser un seul moment que les Français seuls discuteraient, et que les délégués étrangers n'auraient pas la
 
 parole. Je remercie les camarades français pour la
 manière toute cordiale dont ils laissent enfin la parole
+aux étrangers.
 
 On a beaucoup discuté, mais malgré l'admiration que
 j'ai éprouvée pour les belles choses et les choses justes
@@ -5301,7 +5525,8 @@ n'en voit jamais! (Rires prolongés) C'est la situation
 où nous nous trouvons.
 ‘Mais la question se présente encore à nous par un
 autre côté. Quelles circonstances ont fait, en Franceÿ…
-qu'un socialiste a devenir ministre? Il s'agissait de
+HONTE
+qu'un socialiste a pu devenir ministre? Il s'agissait de
 savoir qui allait triompher de la République ou de la
 réaction, et si cet immense mouvement de libération
 humaine, pour lequel vous avez, vous autres Français,
@@ -5322,18 +5547,18 @@ Mais, d'un autre côté, s'il s'était présenté en Allemagne
 une affaire Dreyfus, je crois pouvoir affirmer qu'on
 n'aurait pas dit: C'est une querelle de bourgeoisie qui
 ne nous regarde pas! (Applaudissements) Et si on
-avait à se demander si on devait être pour ou contre
+avait eu à se demander si on devait être pour ou contre
 Loubet, après un moment de réflexion on aurait répondu: Nous sommes pour Loubet!
 Ainsi que je l'ai dit dans la commission, chez nous
 autres, Allemands, la question Millerand n'aurait pas
-se présenter à un autre point de vue; c'est qu'il
-n'aurait entrer dans le cabinet bourgeois sans s'être
+pu se présenter à un autre point de vue; c'est qu'il
+n'aurait pu entrer dans le cabinet bourgeois sans s'être
 entendu au préalable avec son Parti; mais le cas n'est
 pas le même pour la France, et en présence de cette
 confusion, de cette Tour de Babel qui se produit
 en France et dont nous sommes témoins, on se
 
-demande vraiment à qui Millerand eût s'adresser
+demande vraiment à qui Millerand eût pu s'adresser
 pour savoir quelle attitude prendre! (Rires et applaudissements)?
 C'est pour cela qu'il y a grand intérêt à ce que vos
 querelles cessent et à ce que vous deveniez un parti fort
@@ -5351,7 +5576,7 @@ pour trouver, dans des situations difficiles, la vraie
 route qu'il doit prendre; j'estime que nous, socialistes,
 nous ne devons pas être des fanatiques, des dogmatiques, car nous ne possédons pas toute la vérité, mais
 nous aspirons à la vérité; c'est pour cela que nous
-devons avoir notre liberté d'action dans les cir-
+devons avoir notre liberté d'action dans les circonstances à venir.
 J'espère qu'à l'avenir les camarades français parviendront à régler leurs questions de famille en famille et £.
 qu'ils penseront que l'on ne doit laisser aux congrès
 internationaux que la solution de questions générales:
@@ -5366,7 +5591,7 @@ main dans la main avec leurs frères de tous les pays.
 (Vifs applaudissements sur un grand nombre de
 Le citoyen PRÉSIDENT. — La discussion de cette
 question est close; mais je donnerai encore la parole
-cet après-midi au citoyen Andrea Costa pour une dé-
+cet après-midi au citoyen Andrea Costa pour une déclaration.
 La séance est levée à une heure.
 La séance est ouverte à deux heures et demie, sous la
 présidence du citoyen VAN Koz (Hollande), assisté des
@@ -5421,6 +5646,7 @@ confirmant sa foi dans les principes fondamentaux du.
 parti: la lutte de classe, la socialisation des moyens de
 production, de travail et d'échange, déclare la pleine auto- à
 nomie des organisations. La
+(Bruit. Protestations nombreuses)
 Le citoyen PRÉSIDENT. — La discussion étant close,
 le citoyen Costa a demandé la permission de faire une
 déclaration et il fait un discours! (Approbation) à
@@ -5437,7 +5663,7 @@ observations, à la suite desquelles le président lui
 accorde la parole.)
 Le citoyen Présipenr. — Camarades, je vous demande
 d'entendre encore quelques minutes le citoyen Costa,
-en raison de sa vive insistance et de sa situation parti-
+en raison de sa vive insistance et de sa situation particulière.
 Le citoyen AnpREA Cosra. — Le Congrès de Rome a
 donc affirmé l'autonomie des organisations régionales, à
 comme nous aflirmons ici l'autonomie des organisations
@@ -5460,10 +5686,11 @@ de l'autonomie. +.
 protestent violemment contre la longueur du discours
 du citoyen Andrea Costa.)
 A). Le citoyen PRÉSIDENT approuve cette protestation et
-À È prie le citoyen Costa d'arrêter ses observations.
+À È prie le citoyen Costa d'arrêter là ses observations.
 résoudre les difficultés que nous avions à vaincre. Il se
 1 25 trouve en présence de deux résolutions qui se com
 battent, et la règle générale, dans tous les Congrès, est
+qu'on donne la priorité à la proposition de la majorité
 de la commission. Le citoyen Vaillant, qui avait proce posé de mettre aux voix la résolution de la minorité,
 acquiescé à cette manière de faire. Maïs il a dit que
 , la résolution Guesde constituerait alors un amendement -
@@ -5483,6 +5710,7 @@ Guesde et la résolution Xautsky, nous voterions simplement pour la majorité, o
 Ceux qui voteront pour la proposition de la majorité
 de la commission voteront: « majorité ceux qui sont
 pour la minorité, voteront: « minorité c'est-à-dire la
+proposition Guesde.
 
 commission, je me rallie au mode de votation proposé
 par le président. Nous aurions le droit de réclamer, en
@@ -5511,6 +5739,7 @@ dite motion de la majorité, est adoptée.
 respectivement un rapport sur la situation syndicale,
 ainsi que les chiffres comparatifs de la progression ou
 de la dégression des membres et des cotisations et
+avantages obtenus.
 
 Nous avons reçu de l'Avant-Garde de la Social-démocratie d'Australie, une délégation pour que notre camarade Hyndman la représente à ce Congrès.
 
@@ -5531,6 +5760,7 @@ laquelle ils se trouvent actuellement engagés.
 Le citoyen VANDERVELDE. — J'appuie cette proposition de notre camarade Vinck. (Vive approbation) —
 
 Le citoyen PRÉSIDENT. — Nous passons à la question
+suivante, et je prendrai la parole, en ma qualité de la
 cinquième commission, sur la politique coloniale.
 
 Le citoyen Koz. — Camarades, je suis heureux
@@ -5550,6 +5780,7 @@ créé qu'ilest par le capitalisme colonial; qu'on orga1h 3 nise partout, dans l
 et pour mener plus vigoureusement encore la lutte de
 classe. Telles sont les mesures pratiques quenousavons
 à vous soumettre. Je me place maintenant au point de
+air vue théorique : à
 amène à l'expansion coloniale; on a besoin de marchés
 De. nouveaux, pour l'évolution du capitalisme et du commerce; cela est inévitable et fatal, car sans celale
 si monde serait acculé à une révolution prochaine. Cela a
@@ -5566,6 +5797,7 @@ puissante, comme l'a compris l'Allemagne, des armées
 nouvelles, et l'on dépense des millions de plus par
 ne c'est ainsi qu'agissent toutes les nations européenne
 qui veulent prendre leur part au butin des contrées
+lointaines.
 
 Fe. L'Europe n'est qu'une araignée gigantesque qui, pot
 
@@ -5588,7 +5820,7 @@ cette politique une conséquence plus grave et plus
 désastreuse encore.
 
 On brise en ce moment à coups de canon la muraille
-de la Chine; on s'attaquer à quatre cents millions de
+de la Chine; on va s'attaquer à quatre cents millions de
 Chinois, producteurs en majorité, qui n'ont presque
 
 pas de besoins, qui ne connaissent pas le socialisme,
@@ -5604,7 +5836,7 @@ Et quant au sort de nos camarades des lointaines
 populations conquises, qui sont d'une autre race et
 d'une autre couleur, quel est-il donc, sous notre domination? )
 
-Moi qui ai voyagé dans ces contrées, j'ai voir leur
+Moi qui ai voyagé dans ces contrées, j'ai pu voir leur
 
 sort misérable. Ai-je besoin de vous rappelerles crimes
 
@@ -5627,6 +5859,7 @@ Aussi devons-nous élever une voix de protestation
 en entendant les cris de douleur qui partent des déserts
 de l'Afrique, des plaines de l'Australie, qui partent de
 partout où s'est abattue la main hideuse du capita
+lisme !
 Le prolétariat doit faire entendre la voix de la solidarité humaine, lui qui ne connaît pas de différences de
 couleurs, de religions ou de nations, qui sait que tous
 les êtres, quelle que soit la couleur de leur peau, ont
@@ -5666,8 +5899,10 @@ question coloniale partout où les conditions économiques
 le permettront;
 
 2° Encourager d'une façon spéciale la formation de partis
+socialistes coloniaux adhérents aux organisations métropolitaines;
 
 3° Créer des rapports entre les partis socialistes des
+différentes colonies.
 
 Le citoyen HyxpMax (Angleterre). (1) — Nous tenons
 à dire ici bien haut que, comme socialistes anglais,
@@ -5678,6 +5913,7 @@ poursuit notre nation en Afrique, que nous la haïssons,
 
 me et que nous offrons notre sympathie et nous xpli_ quons notre honte à nos camarades hollandais, pource
 quise passe dans l'Afrique du Sud. (Vifs applaudisse- A
+a ments) LES
 Nous sommes le plus grand pouvoir colonial
 monde; trois cent cinquante millions d'êtres humains
 a peu près sont opprimés par notre joug. Je déclare que
@@ -5712,6 +5948,7 @@ besogne d'un homme normal et bien nourri. Cest
 ainsi qu'en soixante ans nous avons détruit la prospérité des indigènes; et nous ferons la même chose en
 Chine, avec les Allemands, les Français et les Russes
 Ce sera la même politique de domination et de saigne-
+ment à blanc.
 
 En ce qui concerne les Indes, je vous demande de
 voter une résolution condamnant le gouvernement
@@ -5724,7 +5961,7 @@ Le citoyen Quercx (Angleterre). (1) — C'est la Hollande qui a le plus colonis�
 l'Angleterre. Je tiens à dire, comme délégué anglais,
 qu'il n'y a pas de querelle entre les ouvriers anglais et
 les ouvriers hollandais; au contraire, cette guerre qui
-lieu dans l'Afrique du sud, est en opposition
+eu lieu dans l'Afrique du sud, est en opposition
 l'opinion et au désir de la grande majorité de la classe
 ouvrière anglaise; et je fais appel à ce congrès pour
 nous soutenir dans notre protestation contre la guerre.
@@ -5734,7 +5971,7 @@ bien, je suis convaincu que la classe ouvrière du continent n'a pas de querelle
 (Applaudissements) et qu'elle se souvient que dans les
 temps de trouble et de révolution sur le continent, c'est
 en Angleterre que viennent les réfugiés politiques de
-l'Europe; car c'est qu'ils trouvent le meilleur asile.
+l'Europe; car c'est là qu'ils trouvent le meilleur asile.
 
 Ainsi donc, comme socialistes anglais, nous ne craignons
 
@@ -5757,8 +5994,9 @@ propriétaires de mines d'or du Transvaal. Vous autres,
 camarades, qui voulez la justice, vous reconnaîtrez que
 la presse est un moyen précieux d'éducation du peuple,
 et qu'il faut en créer une indépendante du joug capi- à
+taliste (Applaudissements).
 Le citoyen Pere Curran (Angleterre). (1) — Comme
-il a pas beaucoup d'orateurs anglais ayant pris
+il a pas eu beaucoup d'orateurs anglais ayant pris
 la parole à ce congrès, je crois que c'est une occasion
 pour nous de faire acte de présence devant toute l''Europe et le monde civilisé.
 Je ressens une humiliation profonde de me trouver ici
@@ -5781,9 +6019,9 @@ Expansion coloniale, cela veut dire: l'ouvrier tué sur
 les champs de bataille, ou taxé et grevé d'impôts formidables, afin que les capitalistes qui ont des actions
 dans les mines d'or aient les plus gros dividendes.
 Vous avez fait en France la triste expérience de cette
-expansion; vous avez un empereur, un Napoléon,
+expansion; vous avez eu un empereur, un Napoléon,
 qui s'imaginait qu'il allait conquérir le monde. Il a été
-tellement loin qu'il a reculer. Eh bien, en Angleterre,
+tellement loin qu'il a dû reculer. Eh bien, en Angleterre,
 nous passons par la même phase: nous allons trop loir
 et nous devrons reculer. (Nouveaux applaudissements)
 Si vous assistiez aux réunions électorales en Angleterre, vous entendriez presque tous les orateurs
@@ -5802,6 +6040,7 @@ encore unanimité de la part du prolétariat antillais,en
 à ce qui concerne la misère et les actes de piraterie qui
 s'accomplissent au Transvaal, il y a dans les îles
 françaises, comme dans les îles anglaises, unanimité de
+réprobation.
 En ce qui concerne les rapports qui peuvent exister
 entre les prolétaires coloniaux des divers pays, de ce (3
 côté l'on peut dire qu'ils ont des tendances à s'étendre
@@ -5818,7 +6057,7 @@ c'est l'organisation méthodique de classe du prolétariat
 colonial; c'est la création d'un programme colonial,
 d'abord avec des considérants internationaux, et d'un
 programme de revendications minima qui peuvent être
-fixées par chacune des nations. Il y a des revendica- ni
+fixées par chacune des nations. Il y a là des revendica- ni
 tions qui ne peuvent pas nous échapper, d'autant plus
 que le problème colonial est de plus en plus imminent
 dans sa solution, et qu'il ne se posera pas seulement au
@@ -5850,14 +6089,16 @@ délégation russe a refusé de donner aux socialistes révoluj tionnaires et au
 Peuple » /Narodnaja Volia), réunis hoc, un délégué, les
 délégués de l'Union socialiste révolutionnaire n'ont pas
 pris part au vote de cette délégation et demandent au
+Congrès d'en donner acte.
 Nous déclarons en même temps que des organisations
 existantes en Russie et représentées au Congrès, les socialistes démocrates seuls seront représentés au secrétariat
+RaPPoPORT,
 La citoyenne Rosa LuxemBurG (Allemagne). — Les
 membres de la quatrième et de la cinquième commissions sont tombés d'accord pour fusionner les deux -
 commissions en une seule: le militarisme et la politique
 é à coloniale de l'impérialisme étant le même courant
 Ne réactionnaire du monde bourgeois.
-Les militants socialistes ont toujours pour principe
+Les militants socialistes ont toujours eu pour principe
 essentiel de combattre le militarisme, qui est avant. -
 tout le grand ennemi de la classe ouvrière, qui tend
 nous écraser, à nous affamer, à nous démoraliser.
@@ -5900,10 +6141,11 @@ l'Europe unie contre la Chine. Jamais, citoyens, des
 événements d'une plus grande importance historique ne
 s'étaient succédé avec tant de rapidité; jamais la
 marche du développement capitaliste n'avait été si
+furieuse !
 Vraiment, la société bourgeoise est entrée dans une
 phase nouvelle de son évolution; le monde capitaliste
 prend un nouvel élan dans son développement; mais il
-épuise son dernier effort et il précipite le moment
+épuise là son dernier effort et il précipite le moment
 fatal de sa débâcle!
 Cette politique coloniale commençant à dominer toute
 la politique intérieure et extérieure du monde capitaliste, il est nécessaire que la défense s'organise, dans la
@@ -5918,6 +6160,7 @@ citoyens, la solidarité internationale socialiste consistait
 surtout dans des déclarations de principes et dans des -
 délibérations périodiques des représentants socialistes
 aux Congrès; quant à l'action propre, elle se bornait
+jusqu'à présent surtout au terrain économique, au
 
 à terrain syndical. Et ce n'est pas sans raison que la
 
@@ -5927,7 +6170,7 @@ que ce caractère: tandis que les conditions économiques
 du prolétariat sont dans tous les pays presque les
 
 mêmes, les conditions politiques y varient beaucoup.
-Maïs c'est encore cette même politique mondiale qui
+Maïs c'est encore cette même politique mondiale qui va
 changer les conditions politiques de tous les pays.
 
 Depuis le commencement de cette ère nouvelle,
@@ -5937,10 +6180,10 @@ l'ancienne Angleterre comme dans le jeune empire
 allemand, partout la même domination du militarisme,
 la même politique coloniale, la même réaction et dans
 tous les pays un état permanent de guerre. Or, c'est
-précisément cette uniformité de réaction qui créer
+précisément cette uniformité de réaction qui va créer
 dans tous les pays une base nouvelle et une uniformité
 d'action et de propagande socialistes; c'est cet état
-permanent de guerre qui engendrer une uniOn per
+permanent de guerre qui va engendrer une uniOn per
 manente des prolétaires, pour le maïntien de la paix!
 Mais ce n'est pas seulement pour donner un nouvel
 élan à notre lutte quotidienne, mais aussi au point de
@@ -5958,8 +6201,9 @@ probabilité (1); mais il devient de plus en plus probable
 (1) Le changement de point de vue est dû, pour une très grande
 partie, aux écrits de Bernstein. (Cf. Op. cit., pages 115-144.) La citoyenne:
 Luxemburg avait été l'un des adversaires les plus fougueux des
+Bernstein.
 que ce sera au contraire une vaste crise politique
-mondiale qui sonner l'heure de mort du capita-
+mondiale qui va sonner l'heure de mort du capitalisme.
 Done, citoyens, si le Marlborough capitaliste s'en va-
 
 ? t-en guerre, de laquelle peut-être il ne reviendra plus,
@@ -5973,6 +6217,7 @@ esclavage sera encore plus long et plus pénible que,
 nous le pensons (1); mais l'heure en viendra cependant,
 et que notre Congrès sonne le tocsin, en appelant tous
 les prolétaires à l'union, à l'alliance pour l'action
+politique !
 Prolétaires de tous les pays, l'heure de l'action commune est venue; marchons ensemble la main dans la
 main, formons une armée qui soit prête à combattre
 l'ennemi commun! (Applaudissements prolongés. —
@@ -6014,6 +6259,7 @@ mais pour mon sexe; il est un gage de l'action et de
 Pénergie des femmes socialistes; nous avons la conviction que l'émancipation intégrale de l'humanité sera
 l'œuvre du prolétariat; et c'est pour cela que nous
 luttons avec le prolétariat universel partout où il semet
+en lutte.
 
 Le prolétariat international peut être sûr que les
 femmes socialistes d'Allemagne seront toujours fidèles
@@ -6025,7 +6271,7 @@ Le citoyen PRÉSIDENT. — Je donne à nouveau la parole
 à la citoyenne Rosa Luxemburg, pour lire la résolution
 de la quatrième commission.
 
-La citoyenne Rosa LuxemBurG. — Voici cette réso-
+La citoyenne Rosa LuxemBurG. — Voici cette résolution :
 
 Le Congrès déclare qu'il y a lieu de redoubler, dans tous
 les pays, de zèle, d'énergie, de vigueur dans la lutte quotidienne contre le militarisme, qu'il y a lieu surtout d'opposer, à l'alliance de la bourgeoisie et des gouvernements
@@ -6045,10 +6291,10 @@ la paix comme celle de la Haye, qui, dans la société actuelle,
 ne peuvent aboutir qu'à des déceptions fâcheuses, comme
 l'a démontré dernièrement la guerre du Transvaal. (1)
 Le citoyen VozKkAERT (Belgique). — Pour la première
-fois, un Congrès international socialiste prendre des
+fois, un Congrès international socialiste va prendre des
 résolutions pratiques pour combattre le militarisme.
 La première résolution est l'organisation de la jeunesse
-en vue d'une propagande antimilitariste où elle
+en vue d'une propagande antimilitariste là où elle
 (1) Les résolutions de Londres étaient plus radicales: suppression
 simultanée des armées permanentes et armement général du peuple
 — création ibunal arbitral nommé par le peuple afin de régler
@@ -6059,6 +6305,7 @@ des milices; mais, sur la demande du citoyen Allemane (P. O. S. R.),
 on avait voté l'armement du peuple.
 Dans la Petite République du 16 juillet 1901, le citoyen Cipriani
 accuse les députés socialistes italiens d'avoir voté le budget de la
+guerre
 pas nous acquitter envers elle de toutes les peines
 qu'elle a prises. Quand on défend sa cause, on n'attend
 de reconnaissance de personne. (Applaudissements)
@@ -6083,6 +6330,7 @@ mais pour mon sexe; il est un gage de l'action et de
 Pénergie des femmes socialistes; nous avons la conviction que l'émancipation intégrale de l'humanité sera
 l'œuvre du prolétariat; et c'est pour cela que nous
 luttons avec le prolétariat universel partout où il se met
+en lutte.
 Le prolétariat international peut être sûr que les
 femmes socialistes d'Allemagne seront toujours fidèles
 à leurs convictions et à leurs promesses! (Nouveaux
@@ -6091,7 +6339,7 @@ ban enthousiaste en l'honneur du camarade Smith) à
 Le citoyen PRÉSIDENT. — Je donne à nouveau la parole
 à la citoyenne Rosa Luxemburg, pour lire la résolution
 de la quatrième commission.
-La citoyenne Rosa LuxeMBurG. — Voici cette réso-
+La citoyenne Rosa LuxeMBurG. — Voici cette résolution : à
 Le Congrès déclare qu'il y a lieu de redoubler, dans tous
 les pays, de zèle, d'énergie, de vigueur dans la lutte quotidienne contre le militarisme, qu'il y a lieu surtout d'op- Ne
 poser, à l'alliance de la bourgeoisie et des gouvernements
@@ -6112,10 +6360,10 @@ la paix comme celle de la Haye, qui, dans la société actuelle,
 ne peuvent aboutir qu'à des déceptions fàcheuses, comme
 l'a démontré dernièrement la guerre du Transvaal. (1)
 Le citoyen VozkAERT (Belgique). — Pour la première
-fois, un Congrès international socialiste prendre des
+fois, un Congrès international socialiste va prendre des
 résolutions pratiques pour combattre le militarisme.
 La première résolution est l'organisation de la jeunesse
-en vue d'une propagande antimilitariste où elle
+en vue d'une propagande antimilitariste là où elle
 (1) Les résolutions de Londres étaient plus radicales: suppression
 simultanée des armées permanentes et armement général du peuple; À
 — création d'un tribunal arbitral nommé par le peuple afin de régler
@@ -6128,6 +6376,7 @@ des milices; mais, sur la demande du citoyen Allemane (P. O. S. R.), y
 on avait voté l'armement du peuple.
 Dans la Petite République du 16 juillet 1901, le citoyen Cipriani
 accuse les députés socialistes italiens d'avoir voté le budget de la
+guerre.
 
 n'existe pas. En Belgique, nous prenons les jeunes gens
 à l'âge de seize ans, nous en faisons des socialistes
@@ -6159,6 +6408,7 @@ transports. Comm deux sections de travailleurs
 par la nature de leurs emplois, sont mises plus direcles salariés employés dans d'autres sections ou brar
 d'industrie, la mission est d'avis organisat
 de cette se le remède à leurs griefs immédiats
+socialistes unis internationalement
 Les mauvaises conditions dans lesquelles deux
 sections de travailleurs exercent leurs emplois n'ont
 En même temps, il est nécessair de 1: trer que les
@@ -6221,6 +6471,7 @@ les salariés employés dans d'autres sections ou branches
 d'industrie, la commission est d'avis que l'organisation
 de cette section, le remède à leurs griefs immédiats par
 voie législative doivent recevoir l'attention des partis
+socialistes unis internationalement.
 
 Les mauvaises conditions dans lesquelles ces deux
 sections de travailleurs exercent leurs emplois n'ont
@@ -6246,6 +6497,7 @@ insister sur tous les syndicats ouvriers et les partis
 socialistes pour qu'ils aident les marins à s'organiser
 dans les contrées où, jusqu'à présent, il n'y a pas d'organisation séparée de marins, les syndicats d'ouvriers
 de transports devraient essayer de décider les marins
+se joindre à eux.
 Le citoyen Ocrors (Belgique). — J'aurais voulu présenter quelques observations relativement à la rédaction de la résolution; seulement, respectueux de la
 décision prise, je ne la discuterai pas.
 En ce qui concerne ce qu'on doit entendre par travailleurs maritimes, la grande majorité a décidé qu'il
@@ -6282,6 +6534,7 @@ de l'indiquer. (Applaudissements)
 
 Les revendications immédiates des marins, sur lesquelles
 - on devrait presser les divers parlements d'aboutir, sont les
+suivantes
 1° Abolition des placeurs maritimes et établissement de
 bureaux d''embauchements gratuits dans tous les ports de
 mer, sous le contrôle des organisations ouvrières;
@@ -6292,7 +6545,7 @@ pas influencés d'aucune façon;
 
 3° Etablissement de tribunaux spéciaux comprenant des
 travailleurs comme juges, en vue de régler les différends
-qui ont s'élever pendant le voyage
+qui ont pu s'élever pendant le voyage
 Le pouvoir des officiers marins d'infliger des punitions et
 des amendes sera réduit
 4° Fixation d'un maximum d'heures pour la journée de
@@ -6304,6 +6557,7 @@ jours de fête
 accidentelle, il sera complètement pourvu à l'existence de,
 ceux qui dépendent de La victime;
 6° Fixation d'un minimum de salaire pour tous les marins
+naviguant
 7° Vote d'une législation qui assurera une inspection complète et impartiale en vue de prévenir les accidents spécialement; qu'un cahier des charges convenable sera adopté
 pour tous les navires naviguant; que ceux-ci seront équipés d'une façon suffisante tant au point de vue du nombre
 et de la capacité des hommes embarqués qu'à celui de la
@@ -6312,6 +6566,7 @@ comprendre les commandements
 8° Législation assurant un traitement convenable des
 marins, en ce qui concerne la nourriture, les aménagements pour le logement et spécialement pour que toutes les
 précautions sanitaires et d'hygiène désirables soient
+prises
 9° Aucun marin ne pourra contracter d'engagement en
 dehors de ces lois, sous n'importe quels contrats ou conventions Spéciaux;
 10° Il sera nommé un nombre suffisant d'inspecteurs visiteurs en vue de visiter complètement chaque navire quit- à
@@ -6348,10 +6603,12 @@ le suffrage universel, les rapporteurs se sont entendus
 pour ne lire que la résolution de la commission. Je
 donne la parole au citoyen Pernerstorfer.
 Le citoyen PERNERSTORFER (Autriche). — Voici cette
+résolution
 I. — Le suffrage universel direct unique et secret dans le
 choix des dépositaires de la puissance publique constitue
 pour la démocratie ouvrière l'un des moyens essentiels et
 la condition primordiale de l'émancipation politique et
+sociale.
 IL. — Le Congrès invite les peuples privés de représentation parlementaire ou chez lesquels cette représentation
 repose encore sur les fondements de principes quelconques
 à entreprendre la lutte pour la conquête du suffrage
@@ -6367,6 +6624,7 @@ les deux sexes.
 IV. — Le Congrès déclare que dans les pays de suffrage
 universel, le devoir des socialistes est d'en régulariser
 l'exercice par l'application du système de la représentation
+proportionnelle.
 V.— Considérant que le peuple est souverain et que la
 législation directe par le peuple est un attribut de cette
 souveraineté, le Congrès proclame la nécessité de garantir
@@ -6382,6 +6640,7 @@ de toutes ces résolutions (1).
 Le citoyen PRÉSIDENT. — S'il y a une chose sur
 laquelle nous sommes d'accord, c'est la lutte à outrance
 pour le suffrage universel. Je mets la résolution aux
+voix. — Adoptée.
 Je donne la parole au citoyen Vinck, rapporteur sur
 la question du socialisme municipal. Je lui demande de
 donner l'exemple en montrant qu'en peu de mots On
@@ -6396,7 +6655,7 @@ Londres on avait voté que le peuple devrait être appelé à se pro=
 noncer sur la déclaration de guerre; le citoyen Belfort-Bax avait
 montré cependant le danger possible d'une pareille procédure:
 
-commission: nous avons d'abord à déterminer le
+commission: nous avons eu d'abord à déterminer le
 sens doctrinal du terme socialisme municipal. Vous
 savez qu'en effet des compagnons avaient proclamé que a
 le socialisme municipal n'existe pas, et nous voulions
@@ -6417,7 +6676,7 @@ doivent utiliser pour préparer et faciliter l'avènement de
 cette société
 Après avoir dit ce qu'il n'est pas, nous avons cru
 devoir déterminer ce qu'il est et quelle peut être, dans
-la société actuelle, son utilité. Nous avons que
+la société actuelle, son utilité. Nous avons vu que
 l'activité municipale s'exerce dans deux domaines: le
 domaine économique et le domaine politique. La résolution continue de la façon suivante
 Considérant que la commune peut devenir un excellent
@@ -6434,6 +6693,7 @@ communales l'importance que leur donne leur rôle « d'em- de
 a bryons de la société collectiviste » et de s'appliquer à faire
 He: des services communaux: transports urbains, éclairage, a
 ï eaux, distribution de la force motrice, bains, lavoirs, ce
+alimentaire, enseignement, service médical, hôpitaux,
 communaux, etc., de faire donc, de ces services, des institutions modèles, tant au point de vue des intérêts du public
 1 que de la situation des citoyens qui les desservent;
 ; que les communes trop faibles pour procéder à elles Des
@@ -6451,8 +6711,10 @@ Le Congrès socialiste international de Paris décide qu'il
 y a lieu de convoquer un Congrès international des »
 
 1 #3 conseillers municipaux socialistes. Ce Congrès aurait un
+double but :
 Faire connaître toutes les réformes réalisées sur le.
 terrain municipal et les avantages moraux et financiers.
+obtenus;
 Constituer un bureau national dans chaque pays et,
 un bureau international chargés de centraliser tous les
 
@@ -6490,6 +6752,7 @@ Le citoyen WigaurT (Hollande). — Voici le texte du.
 rapport présenté par la commission
 Les trusts partiels sont les coalitions des exploitants de
 l'industrie et du commerce dans l'intérêt de leur profit
+individuel,
 Ces coalitions sont la conséquence inévitable de la concurrence dans un système de production et de distribution
 dont le but n'est point de produire mais exclusivement le
 profit pour les maîtres de la production. L'extension des
@@ -6504,6 +6767,7 @@ Ainsi les trusts sont inévitables. Ils sont en partie une
 forme plus haute de la production pour autant qu'ils renpd dent la production avec le profit pour but et la distribua tion plus rationnelle, plus économique, évitent le gaspillage de la surproduction, mènent à une réduction des
 frais de production, réalisent une diminution des frais de
 transport, des frais de réclame et de vente, en général des
+frais d'intermédiaires.
 Mais, d'un autre côté, les trusts ont la tendance de faire
 à la longue la hausse des prix partout et toujours où
 l'intérêt des capitalistes coalisés le demande, d'empêcher la « baisse de prix qui proviendrait d'une production améliorée.
@@ -6515,6 +6779,7 @@ Les pools et les coalitions n'ont absolument pas le caractère d'une organisatio
 mais opèrent uniquement l'élévation des prix des nécessités
 de la vie, sont tout spécialement désastreux pour l'intérêt
 général de la population et méritent d'être rigoureusement
+dénoncés.
 Toutefois, en démontrant aux travailleurs la pression
 laquelle les trusts les assujettissent, le Congrès socialiste
 international ne recommande pas d'essayer d'empêcher la
@@ -6533,6 +6798,7 @@ liorer une organisation de classe politiquement et Éécon0=
 miquement, ces deux actions étant renforcées par l'action
 coopérative, afin de préparer et de rapprocher de l'expropriation publique des grandes branches de production,
 complètement organisee par les trusts, sera devenue pos- Ge:
+sible.
 Ainsi se transformera graduellement la production privée;
 ayant le profit comme but, en production sociale qui aura
 pour objet le produit.
@@ -6548,6 +6814,7 @@ Seulement, il mettait dans une conclusion plus courte
 ce que nous avons indiqué dans notre exposé.
 
 La résolution, mise aux voix, est adoptée à l'unani-.
+mité.
 Le citoyen Présipexr. — Nous avons, comme dernier
 article à l'ordre du jour une question très grave, celle
 de la grève générale, et il ne nous reste pas beaucoup
@@ -6555,7 +6822,9 @@ de temps.
 Le citoyen Legien, rapporteur de la majorité de la
 douzième commission, aura la parole pendant
 dix minutes, et nous donnerons ensuite la parole pen- à
+dant dix minutes au citoyen Briand, membre dela
 commission, qui désire combattre la résolution de la
+majorité.
 Le citoyen LEGIEN (Allemagne). — La discussion sur
 la grève générale n'a pas été longue, et par une raison
 fort simple, c'est que la plupart des membres de cette

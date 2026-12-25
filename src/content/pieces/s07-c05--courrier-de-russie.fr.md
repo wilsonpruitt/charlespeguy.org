@@ -5,7 +5,7 @@ lang: fr
 title: Courrier de Russie
 author: charles-peguy
 isAvertissement: false
-wordCount: 8115
+wordCount: 6995
 ocrSource: "Trimmed 2026-05-25; Avenard's 22 janvier narrative (lines 882-8943) extracted to sister file."
 translationNotes: "Cette portion conserve l'introduction éditoriale de Péguy au cahier Avenard, plus la matière administrative de fin de cahier. Le titre 'Courrier de Russie' était le titre de la rubrique sous laquelle Péguy publiait Avenard."
 ---
@@ -27,6 +27,7 @@ plus succinct; pour savoir ce qui a paru dans les cinq
 premières séries des cahiers, il suffit d'envoyer un manl dat de cinq francs à M. André Bourgeois, administra1 teur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée,
 Paris, cinquième arrondissement; on recevra en retour
 À le catalogue analytique sommaire, 1900-1904, de nos
+cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 es autant qu'il se pouvait, une image en bref, un raccourci,
 A une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
@@ -100,7 +101,10 @@ Edmond Bernus, — la Russie vue de la Vistule, — his- Nr:
 André Bourgeois, — quatre jours à Montceau, — un o à
 Félicien Challaye, — Courrier d'Indo-Chine, — épuisé, PUTEE
 n'est plus mis en vente que dans les collections comeu: — — la Russie vue de Vladivostock, journal
-— — Second courrier d'Indo-Chine, un franc
+d'un expulsé............................. un franc
+— — impressions sur la vie japonaise.........
+un franc — —
+Second courrier d'Indo-Chine, un franc
 
 cinquième cahier de la septième série
 Félicien Challaye, — impressions sur Java, — fragments;
@@ -130,10 +134,12 @@ DES Pour les étudiants russes, — un cahier en voie d'épui-:
 coment 0. ni douze francs 311 4/00
 René Salomé, — courrier de Belgique.........unfranc
 Tolstoi, — une photographie de Tolstoi et Gorki se Dre A
-— — une lettre inédite, adressée à Romain "OR
+- promenant ensemble à Iasnaia Poliana, deux francs — —
+une lettre inédite, adressée à Romain "OR
 Ne Roland ete uni franc 193 0 RUCRA
 Les — — trois lettres, traduction établie pour les A. ta
 cahiers par les soins de Romain Rolland, dans le A
+Avenard. — a.
 
 Et simple extrait de cette première table analytique
 très sommaire:
@@ -157,9 +163,10 @@ dans le même cahier:
 Cahiers de la Quinzaine, — les œuvres de Tolstoi.
 
 Le courrier que l'on lire fait, comme tous les
-courriers des cahiers, dont on a lire ci-dessus un
+courriers des cahiers, dont on a pu lire ci-dessus un
 énoncé beaucoup trop succinct, un témoignage direct.
 Comme son titre l'indique, il est et il forme un témoignage direct sur cette précédente reprise de la Révolution en Russie que furent les événements du 22 janvier
+dernier.
 
 Mon vieux camarade, condisciple et ami et notre collaborateur Étienne Avenard était parti à SaintPétersbourg comme correspondant de l'Humanité. Je
 dois rappeler ici, avant toute considération, cette circonstance, et je ne puis la rappeler sans une certaine
@@ -170,6 +177,8 @@ secret en rapportant que Jaurès alors venait de loin en
 loin me voir à l'imprimerie. De Passy à Suresnes, parle
 bois, la route est belle. Jaurès qui en ce temps-là travaillait beaucoup, beaucoup trop, à ses articles de
 Petite République, et surtout à son énorme Histoire socialiste de la Révolution française, Constituante, LégisXIU
+
+Convention, quatre énormes volumes au moins,
 
 si j'ai bon souvenir, quarto, sang-de-bœuf, ne portait
 pas toujours très bien tant de travail. Qui l'eût porté, à
@@ -216,7 +225,7 @@ je n'étais point en reste avec lui. A titre de collabora-
 4 teur il nous avait fourni de la très bonne copie. A titre
 de gérant je lui en avais fait des éditions comme il n'en
 
-avait jamais eu, comme il n'en a jamais depuis,
+avait jamais eu, comme il n'en a jamais eu depuis,
 
 comme il n'en aura jamais d'autres. Au demeurant, par!
 
@@ -228,7 +237,7 @@ bons offices qui lient, un honnête homme. Éternellement.
 Mais j'avais toujours conduit nos relations de librairie,
 et toutes autres, j'avais toujours administré mes sentiments mêmes de telle sorte que mon compte créditeur
 débordât toujours mon compte débiteur d'une assez
-large marge. Il y dans la vie, de ces profonds pres-
+large marge. Il y dans la vie, de ces profonds pressentiments.
 
 Comme alors les pressentiments me venaient, anticipant les tristesses ultérieures, ainsi aujourd'hui, et.
 réciproquement, par le ministère de cette collaboration
@@ -289,8 +298,8 @@ qui regorgent d'explications.
 J'ai connu un Jaurès poétique. Une admiration commune et ancienne, en partie venue de nos études universitaires, nous unissait dans un même culte pour les
 classiques et pour les grands poètes. Il savait du latin.
 Il savait du grec. Il savait énormément par cœur. J'ai
-cette bonne fortune, — et cela n'a pas été donné à
-tout le monde, — j'ai cette bonne fortune de marcher
+eu cette bonne fortune, — et cela n'a pas été donné à
+tout le monde, — j'ai eu cette bonne fortune de marcher
 aux côtés de Jaurès récitant, décläamant. Combien
 d'hommes ont connu les poètes par la retentissante
 voix de Jaurès? Racine et Corneille, Hugo et Vigny,
@@ -339,6 +348,7 @@ gloire. Mais qu'on le connût, ou qu'on ne le connût pas,
 de — et puisque aussi bien nous en sommes au chapitre des
 confessions, — dans ma sotte vanité de jeune homme,
 5 de jeune socialiste, de jeune dreyfusiste, j'étais secrèteke ment flatté d'être publiquement le public, l'hommeWe public, d'un homme aussi célèbre et d'un aussi grand
+orateur.
 
 “4 Envoyé de l'Humanité, correspondant de ce journal à
 Saint-Pétersbourg, Avenard tenait beaucoup à ce qu'il
@@ -354,6 +364,7 @@ plissant un voyage de retour vers un passé qui fut heureux. S'il faut dire du b
 le fera mieux que moi. Nul autant que moi n'en a l'habitude et n'en sait la manière. Ce fut mon premier, et:
 longtemps mon seul métier. Ce fut mon métier pendant À
 plusieurs années, pendant toutes les années de mon
+apprentissage.
 
 En ce temps-là, au temps de Ronsard, et même de
 Hérédia, Jaurès avait accoutumé de me dire: Vous,
@@ -426,13 +437,14 @@ Au moment de lui serrer la main pour cette dernière
 fois, revenant sur ce qui était ma pensée depuis la
 veille, et depuis le commencement de ma visite, je lui
 dis: Je croyais que vous étiez venu me voir hier à l'imprimerie pour me parler de votre journal. — Un peu
+précipitamment : non. — Quelques instants auparavant :
 il m'avait dit d'un ton épuisé: Je fais des courses, des
 démarches. — Il était et paraissait fatigué. — Les gens
 ne marchent pas. Les gens sont fatigués. Les gens ne
 valent pas cher. Il était lassé, voûté, ravagé. Je n'ai
-jamais rien ni personne d'aussi triste, d'aussi
+jamais vu rien ni personne d'aussi triste, d'aussi
 
-: désolant, d'aussi désolé, que cet optimiste profes-
+: désolant, d'aussi désolé, que cet optimiste professionnel.
 Avait-il dès lors, et depuis quelque temps, par ces
 ni: démarches mêmes, un pressentiment de la vie atroce où
 :. il allait entrer. Ce jour, ce temps avait dans sa vie une
@@ -457,6 +469,7 @@ Et ils ont la vertu qui est devenue la plus rare dans les
 ( teurs ne m'a lâché. Cela vaut encore mieux que tout ce
 que j'ai publié. C'est sans doute la première fois que ce
 ; fait se produit depuis le commencement de la troisième
+République.
 a 11 était embarrassé. J'insistai: Croyez-vous, par
 : 4 exemple, que si vous débutiez par donner en feuilleton
 ê ï 1.20 à le Coste de Lavergne, cela n'aurait pas un sens? Alors
@@ -469,12 +482,12 @@ Je le savais de reste. Une dernière poignée de mains.
 11 monta, lourd, écroulé, dans ce fiacre baladeur. Je ne
 l'ai jamais revu depuis.
 
-Je n'ai donc jamais savoir pourquoi soudain la
+Je n'ai donc jamais pu savoir pourquoi soudain la
 veille, après un long intervalle et sans crier gare, il
 était venu me voir à l'imprimerie. Peut-être, au moment
 de sauter le pas, un regret obscur, et comme un remords
 sourd. Au moment de quitter à jamais un pays où il
-avait quelque bonheur, et quelque tranquillité de
+avait eu quelque bonheur, et quelque tranquillité de
 conscience, avant d'entrer dans les marais de la politique, dans les marécages, dans les plaines saumâtres,
 un dernier regard, une santé dernière, un dernier voyage
 aux anciens pays de la véritable amitié.
@@ -517,6 +530,8 @@ accusée, campagne poussée à fond, on n'a jamais
 pourquoi, la seule campagne que Jaurès ait jamais
 poussée à fond, odieuse et insensée, ou odieuse et criminelle, ou bien d'avoir été faite, ou de n'avoir pas été
 
+continuée.
+
 ‘ju De cette même distance et dans ce même esprit,
 hr: d'aussi loin j'ai regardé son journal. Je ne dis pas que
 
@@ -541,7 +556,7 @@ Son personnel, ce personnel dont il était plein avant
 
 même que d'avoir commencé ses premières démarches,
 et dont lui-même il n'était pas si fier, à l'œuvre nous
-avons ce que c'était, son personnel. Pour la partie
+avons vu ce que c'était, son personnel. Pour la partie
 d'articles et de renseignements, cette horde affamée
 de petits agrégés normaliens qui ayant découvert le
 socialisme cinquante-cinq ans après Proudhon et quarante-cinq ans après Marx lui-même se précipitèrent à
@@ -550,6 +565,7 @@ qu'ils eurent acquis l'assurance qu'elle ne courait réellement plus aucun dange
 Albert Thomas, prince des incompétences. Et avec,
 Thomas le vidame du socialisme toulousain, le célèbre,
 le joyeux, le faraud, l'enfariné, le bon moralisateur
+Gabriel Ellen-Prévost, présentement, provisoirement,
 momentanément professeur au lycée de Cahors, qui n'a
 point attendu de longues années, celui-là, pour pêcher
 dans le marécage politique sa candidature aux élections
@@ -561,9 +577,12 @@ avec les réactionnaires à seule fin d'embêter les radicaux de la Dépéche.
 
 [On me pardonnera de ne pas savoir s'il faut écrire
 Gabriel-Ellen Prévost ou Gabriel Ellen-Prévost. Je ne
+sais pas où il y a le trait d'union, ou même s'il n'en
 faut pas deux. Je ne sais pas même s'il faut écrire Prévost ou Prévôt. Les journaux et revues orthographient
 différemment le nom de ce grand homme. Et je n'ai plus,
 malheureusement, le temps de remonter aux sources.]:
+
+Avenard.
 
 Il y a deux espèces de normaliens et d'agrégés: ceux
 24 à métier équivalent; c'est-à-dire ceux qui de quelque
@@ -575,7 +594,7 @@ DE indignes même du nom même d'ambitieux, qui ne
 à à. demandent à leurs titres universitaires que le privilège
 : ï d'entrer les premiers dans la politique, les mains basses.
 à Jaurès me reprochaït de disposer des autres et de la
-A vie des autres. Je n'ai jamais l'impression d'une vie
+A vie des autres. Je n'ai jamais eu l'impression d'une vie
 Ne manquée, d'une destinée manquée, comme en voyant
 MAD ce pauvre minable fiacre s'éloigner en boitillant, désormais engagé dans la mauvaise voie, qui était, je pense,
 4) É la rue Boissière:;
@@ -593,7 +612,9 @@ commandites, avec un appétit insatiable, et d'un mou-
 ù Le vement si régulier qu'il semblait un mouvement d'horA loge, et que nonobstant il ne peut trouver aucuns lecMia teurs, que sans doute il a baissé ou qu'il baisse, en
 admettant qu'il soit ou qu'il ait été jamais en situation
 
-. de baisser, aujourd'hui la situation est la suivante: que
+OR ne en PAPE DAS: .
+
+de baisser, aujourd'hui la situation est la suivante: que
 - Léon Blum le bon apôtre donnerait volontiers onze ans
 ._ de la vie du patron pour être ailleurs. Il a bien voulu
 - entrer dans l'Humanité pour se faire un nom. A présent Pour
@@ -601,6 +622,7 @@ admettant qu'il soit ou qu'il ait été jamais en situation
 ce nom. Et la situation est aujourd'hui la suivante, que
 tout le monde à Paris sait, et que tout le monde dit que
 Léon Blum a depuis de longs mois posé sa candidature
+à la critique, ou à la chronique littéraire du Temps,
 qui pourtant n'est point vacante, succession qui n'est à
 pas même ouverte, et qu'il ne dépend heureusement pas; à
 de lui de faire ouvrir. De sorte que la situation de.#
@@ -609,12 +631,12 @@ Jaurès en dernière analyse est devenue celle-ci: qu'il a {:6420 » mis et qu'i
 - enthousiasme, le seul enthousiasme qu'on lui ait jamais
 connu, le violent désir qu'il aurait d'être aïlleurs, un
 . homme qui fait jouer ses influences, qui fait marcher ses
-amis, un homme enfin qui au et au de tout Paris
+amis, un homme enfin qui au vu et au su de tout Paris
 donnerait quinze ans et quart de la vie de son patron RTS
 - pour monter de l'Humanité au Temps. Belle situation ne
 pour un journal, et point démoralisante.
 sont d'ailleurs d'immenses quantités, dans le parti
-._ socialiste que l'on nous a fait, qui n'ont jamais dans Le
+._ socialiste que l'on nous a fait, qui n'ont jamais vu dans Le
 leurs situations socialistes que des marchepieds pour {VS
 4 atteindre à des situations bourgeoises, beaucoup plus
 sérieuses, qui, pour passer dans l'autre camp, n'attendent qu'un moment favorable, qui vendraient toutes
@@ -638,7 +660,7 @@ Et quand on pense que l'on s'est amusé à les laisser
 Voilà un accident, enfin, que ni Herr ni Jaurès
 n'avaient à redouter avec un homme comme était notre
 collaborateur Avenard. Et je ne puis pas m'empêcher de
-noter que l'Humanité a deux fois des correspondances qui ont attiré l'attention. Et aux deux foisles auj teurs de ces correspondances étaient des hommes qui
+noter que l'Humanité a eu deux fois des correspondances qui ont attiré l'attention. Et aux deux foisles auj teurs de ces correspondances étaient des hommes qui
 n'étaient point d'ailleurs, qui étaient de ce pays-ci, qui
 tenaient à nous de quelque façon. La première de
 à ces deux fois ‘fut, presque aussitôt après la fondation du journal, quelques semaines après, je crois,
@@ -678,15 +700,18 @@ _dois pas oublier que Jaurès, la veille de mon départ,
 comme je lui demandais des explications sur ce que;
 j'aurais à faire, m'a dit simplement: « Arriver d'abord,
 — et puis, tâcher de débrouiller ce qui se passait, enfin
+XXIX Avenard.
+
+le rendre de la façon la plus claire et la plus vivante
 
 run possible. » J'ai eu, continue notre collaborateur, j'ai
-TUE avec le journal d'excellents rapports. J'étais parti
+TUE eu avec le journal d'excellents rapports. J'étais parti
 412 pour un mois. La grève éclatant, on m'a envoyé des
 fonds pour pouvoir y rester le double...
 Moi aussi je présenterai donc ce cahier comme un
-exemple éminent de ce que nous eussions faire
+exemple éminent de ce que nous eussions pu faire
 ai 1 ihe ensemble, ceux de Jaurès et de Herr, et ceux qui sont
-devenus ceux des cahiers, si nos voies étaient demeurées unies. Le courrier que l'on lire ne se compose
+devenus ceux des cahiers, si nos voies étaient demeurées unies. Le courrier que l'on va lire ne se compose
 pas seulement des correspondances qu'Avenard put
 . envoyer à l'Humanité. Maïs les correspondances
 2 qu'Avenard put envoyer à l'Humanité en forment la
@@ -714,6 +739,7 @@ bureaucratique. Et tout à coup ce mouvement révolutionnaire, ce soulèvement p
 inouï, tout au travers de tout, non attendu, non prévu,: A
 non préparé, non organisé, pas même et surtout pas ï EE,
 par les partis révolutionnaires professionnels, quel A.
+enseignement, quel symbole, quelle réalité.
 Voilà, entre autres, ce que Avenard a marqué admirablement. Et l'enquête personnelle qu'il a faite sur place
 sur les événements du 22 janvier demeurera comme un à
 . modèle du genre, du genre historique, entendu saine-
@@ -756,6 +782,7 @@ rez-de-chaussée, Paris, cinquième arrondissement.
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
@@ -768,7 +795,9 @@ valable pour la série en cours, et pour toute cette série.
 Prix de l'abonnement, pour chaque série annuelle
 pendant le cours de cette série:
 
-naire........... Autres pays de l'Union postale uni-
+Paris, départements, Alsace-Lorraine,
+
+naire........... Autres pays de l'Union postale universelle....... vingt-cinq francs
 
 Abonnement sur whatman... cent francs pour tous pays
 
@@ -782,6 +811,7 @@ dans l'ordre de l'arrivée, les numéros les plus bas venant
 naturellement aux premières inscriptions; c'est ce numéro d'inscription qui deviendra automatiquement le
 numéro du tirage réservé à chacun des souscripteurs;
 l'édition sur whatman sera strictement limitée au
+nombre d'exemplaires souscrit à chaque instant.
 
 Pour tout changement d'adresse envoyer soixante
 centimes, quatre timbres de quinze centimes.

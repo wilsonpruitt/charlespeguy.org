@@ -5,7 +5,7 @@ lang: fr
 title: Le Congo français
 author: felicien-challaye
 isAvertissement: false
-wordCount: 23025
+wordCount: 23048
 ocrSource: "Archive.org s7cahiersdelaquinz12pg leaves 19-122, vision re-OCR (Opus 4.8) 2026-06-23 — replaces noisy prior OCR"
 ---
 ## PIERRE SAVORGNAN DE BRAZZA
@@ -202,7 +202,11 @@ Le succès des Compagnies, triomphant de l'État dans l'affaire des *concessions
 
 Constatant, à juste titre, les ressemblances des deux colonies, on eut le tort d'oublier les profondes différences des métropoles. L'État Français, occupé à administrer et à exploiter un immense domaine colonial, ne pourrait consacrer à son Congo autant d'argent qu'au sien le roi de Belgique, capitaliste richissime, souverain absolu et propriétaire de l'*État* dit *Indépendant*. Surtout la démocratie française ne tolérerait pas, (quand elle serait informée), qu'on employât dans sa colonie les procédés sanglants par lesquels les Belges, dans leur Congo, se procurent le *caoutchouc rouge*... (1) Les réalistes au cœur étroit se trompent parfois dans leurs calculs parce qu'ils méconnaissent l'importance de ces réalités idéales : les sentiments généreux qui animent les peuples fiers; le besoin d'estime internationale, l'amour de la justice, la passion de la liberté...
 
-Ce ne fut pas seulement, dit-on, par l'exemple du Congo Léopoldien que la Belgique agit sur les politiciens français pour les décider à créer un régime de grandes concessions congolaises. D'autres influences s'exercèrent, efficaces et mystérieuses. — Le roi et les financiers belges, exploitant la rive gauche du Congo et de l'Oubangui, désiraient étendre leurs opérations sur la rive droite. La Compagnie du Chemin de fer belge souhaitait que les exportations et importations du Congo Français s'accrussent, ce qui augmenterait son trafic. Enfin le souverain de l'*État Indépendant*, ayant supprimé, en fait, la liberté du commerce à l'intérieur de son vaste domaine, avait intérêt à ce que la France suivît son exemple, pour qu'elle fût obligée de défendre devant les autres nations la thèse juridique du Congo Belge, au cas où se réunirait une nouvelle conférence internationale africaine. (1)
+Ce ne fut pas seulement, dit-on, par l'exemple du Congo Léopoldien que la Belgique agit sur les politiciens français pour les décider à créer un régime de grandes concessions congolaises. D'autres influences s'exercèrent, efficaces et mystérieuses. — Le roi et les financiers belges, exploitant la rive gauche du Congo et de l'Oubangui, désiraient étendre leurs opérations sur la
+Pierre Mille, le Congo Léopoldien, Cahiers de la quinzaine,
+sixième cahier de la septième série.
+
+rive droite. La Compagnie du Chemin de fer belge souhaitait que les exportations et importations du Congo Français s'accrussent, ce qui augmenterait son trafic. Enfin le souverain de l'*État Indépendant*, ayant supprimé, en fait, la liberté du commerce à l'intérieur de son vaste domaine, avait intérêt à ce que la France suivît son exemple, pour qu'elle fût obligée de défendre devant les autres nations la thèse juridique du Congo Belge, au cas où se réunirait une nouvelle conférence internationale africaine. (1)
 
 En juillet 1898, M. Trouillot, successeur de M. Lebon, nomme une Commission administrative des concessions, pour étudier le mode de constitution des futures Compagnies concessionnaires.
 
@@ -214,7 +218,11 @@ Le titulaire de la concession est autorisé à s'établir dans un territoire dé
 
 Toute terre mise en valeur par les soins de la Société concessionnaire devient sa pleine et entière propriété. *(Décret,* article 7) Seront considérées comme mises en valeur et attribuées en toute propriété à la Société concessionnaire les terres occupées au moins sur un dixième de leur surface par des constructions; les terres plantées au moins sur le cinquième de leur surface en cultures riches (cacao, caoutchouc); les terres cultivées au moins sur le dixième de leur surface en cultures vivrières (manioc, mil, riz); les pâturages sur lesquels seront entretenus pendant au moins cinq ans des bestiaux à l'élève et à l'engrais à raison de deux têtes de gros bétail ou de quatre têtes de petit bétail par dix hectares; les parties de forêts d'une superficie d'au moins cent hectares d'un seul tenant dans lequel le caoutchouc aura été récolté régulièrement depuis au moins cinq ans, à raison de vingt pieds au moins d'arbres ou de lianes en moyenne par hectare (ce nombre minimum devant être maintenu après l'attribution de la propriété); enfin cent hectares de terres choisies par la Société concessionnaire par tête d'éléphant domestiqué et entretenu. *(Cahier des charges,* article 8)
 
-En échange de ces avantages, la Société est tenue à verser, pour prix de la concession, une redevance fixe annuelle et quinze pour cent de ses bénéfices. *(Décret,* article 6) Elle doit déposer un cautionnement. *(Décret,* article 18) Elle doit participer à la création des postes de douane rendus nécessaires par ses opérations *(Cahier des charges,* article 19), et à la construction des lignes télégraphiques traversant son territoire (c'est le cas de quatre compagnies). Elle doit enfin construire et entretenir des bateaux à vapeur soumis à un droit de réquisition, transportant gratuitement la poste et à tarif réduit les fonctionnaires et le matériel des constructions. *(Cahier des charges,* articles 11-18)
+En échange de ces avantages, la Société est tenue à verser, pour prix de la concession, une redevance fixe annuelle et quinze pour cent de ses bénéfices. *(Décret,*
+
+ni SE HIER
+
+article 6) Elle doit déposer un cautionnement. *(Décret,* article 18) Elle doit participer à la création des postes de douane rendus nécessaires par ses opérations *(Cahier des charges,* article 19), et à la construction des lignes télégraphiques traversant son territoire (c'est le cas de quatre compagnies). Elle doit enfin construire et entretenir des bateaux à vapeur soumis à un droit de réquisition, transportant gratuitement la poste et à tarif réduit les fonctionnaires et le matériel des constructions. *(Cahier des charges,* articles 11-18)
 
 Le décret constituant les Sociétés leur accorde la concession « sous la réserve des droits résultant pour les tiers et des obligations résultant pour les concessionnaires des stipulations des actes généraux de Berlin et de Bruxelles en date des 26 février 1885 et 2 juillet 1890 »; puis sous la réserve des droits acquis antérieurement par des tiers, et des droits des indigènes. *(Décret,* article 1) Les indigènes conservent les villages occupés par eux, et les terrains de forêts, de pâturages ou de cultures qui leur sont nécessaires. Leurs mœurs, coutumes, religion et organisation doivent être respectées. *(Décret,* article 10) Le cahier des charges prévoit dans quelles conditions l'État pourra racheter la concession, la retirer totalement ou partiellement, prononcer la déchéance de la Société. *(Cahier des charges,* articles 30-34)
 
@@ -471,6 +479,7 @@ L’impôt de trois francs par tête n’est pas, en lui-même, excessif; il n�
 vainqueur, et s’étonnent d’être obligés de le payer chaque année. Ils ne conçoivent pas la nécessité de contribuer aux dépenses de l’État : comment la comprendraient-ils, puisque l’État ne leur rend aucun service appréciable ?
 
 L’impôt de capitation est perçu très irrégulièrement : ici c’est seulement les hommes adultes qui le paient, là les hommes et femmes adultes, ailleurs tous les habitants; tel administrateur, se heurtant au refus de villages qui paient mal, le réclame deux fois aux villages qui paient bien. D’autres administrateurs, à la suite d’une simple circulaire du commissaire général annonçant qu’il étudie le projet d’élever l’impôt à cinq francs, réclament tout de suite cinq francs; ce qui est parfaitement illégal; pourtant les rôles de l’impôt basés sur cette taxe illégale sont approuvés en conseil d’administration.
+nistration.
 
 La perception de l’impôt indigène occupe presque tout le temps des administrateurs, ne leur laisse souvent presque aucun loisir pour leurs autres fonctions, justice, instruction publique, reconnaissance du pays, étude des langues indigènes, surveillance des Compagnies concessionnaires, etc. Cette circulaire du commissaire général (19 mars 1903) a produit sur eux tous une profonde impression :
 
@@ -493,6 +502,8 @@ Ce commis, accompagné d’un agent de la Compagnie concessionnaire, (1) fait en
 
 avantage à tous les points de vue, car si le chef a un bénéfice quelconque, il est immanquable que ça rejaillira sur ses agents. » M. de Brazza écrit, dans le rapport qu’il a consacré à cette affaire : « Cette note fait bien ressortir l’état d’âme de ce fonctionnaire : faire de l’impôt, voilà chez lui le souci prédominant. Et cet état d’âme ne peut être que *la résultante des exigences de ses supérieurs.* » (Le rapport de M. de Brazza a été publié dans un article intitulé : *Histoire de la dernière Mission Brazza, d’après le registre de correspondance inédit de P. Savorgnan de Brazza et les communications de sa famille,* par M. Amédée Britsch. *Correspondant,* 10 janvier 1906.)
 (1) L’administrateur de Bangui avait soumis son plan pour la perception de l’impôt au Directeur Colonial de la Compagnie des caoutchoucs et produits de la Lobaye. M. de Brazza écrit à ce propos : « Ce fait a son importance, car il montre la liaison étroite qui existait alors entre les représentants de l’administration et cette société, liaison qui n’est pas sans danger quand il s’agit de la perception de l’impôt en nature. » (Rapport précédemment cité)
+
+À CRT à
 
 cette prison infâme, proteste et exige la libération des survivants, il ne reste plus que 21 otages sur 68, 13 femmes et 8 enfants; 47 otages (45 femmes et 2 enfants) sont morts en prison, de faim, de manque d’air. Alors on renvoie les survivants dans leurs villages : tous sont d’une maigreur squelettique, plusieurs meurent encore après leur libération. Une femme rentre dans sa famille allaitant l’enfant d’une autre : son petit à elle est mort, elle a adopté l’enfant d’une morte... En cet horrible drame, ce sont les femmes d’anthropophages qui donnent aux blancs cruels une leçon d’humanité...
 
@@ -531,7 +542,7 @@ C’est surtout dans la région du Haut-Chari que s’est fait sentir la nécess
 (1) Les Compagnies de l’Abir et de la Mongalla, autorisées par l’État à percevoir l’impôt en nature, ont contraint des indigènes à la récolte du caoutchouc par tous les moyens, emprisonnement, mutilations, mort. Les horreurs commises à cette occasion sont innombrables. Voir Pierre Mille, *le Congo Léopoldien.*
 (2) M. de Brazza a écrit :
 « Je rentre avec le sentiment que l’envoi de ma mission était nécessaire. Autrement, dans un laps de temps court, nous aurions eu des scandales pires que ceux de l’Abir et de la Mongalla belges. Nous en avions pris carrément le chemin. » (Lettre du 24 août 1905. — *Temps,* 27 septembre 1905)
-(3) Par exemple les pagayeurs, sur la Tomi, de Fort-de-Possel à Fort-Sibut, reçoivent pour salaire o franc 50 par jour à la montée, o franc 25 à la descente, soit 6 francs 50 par homme pour un voyage de 15 jours.
+(3) Par exemple les pagayeurs, sur la Tomi, de Fort-de-Possel à Fort-Sibut, reçoivent pour salaire o franc 50 par jour à la montée, o franc 25 à la descente, soit 6 francs 50 par homme pour un voyage de 15 jours. là
 
 aller de l’un à l’autre de ces bassins. On est obligé de faire passer par là les vivres et les munitions destinés aux troupes du Tchad, qui protègent la colonie contre les attaques et les razzias de belliqueuses populations musulmanes. (1) Or, il n’y a dans le pays ni bêtes de somme, ni moyens mécaniques de transport. Tous les transports se font à tête d’homme. Le porteur doit faire 25 à 30 kilomètres par jour, avec une charge de 25 à 30 kilogrammes sur la tête.
 

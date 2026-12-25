@@ -5,7 +5,7 @@ lang: fr
 title: Les Vaincus. Hypathie
 author: gabriel-trarieux
 isAvertissement: false
-wordCount: 21924
+wordCount: 21936
 ocrSource: "Archive.org s4cahiersdelaquinz11pg text layer, 2026-12-24"
 ---
 AVERTISSEMENT
@@ -138,9 +138,13 @@ Quand Dieu même, mon Dominique, m'ouvrirait ces régions brûlantes, où ton c�
 
 Encore un prodige pourtant avant le dernier sommeil. Sandro Botticelli et Francesca, qui s'aiment et qui vont vivre, se prennent, devant ce bûcher, à douter de la vie, de l'amour, et c'est le vaincu lui-même qui leur rend l'espérance de vivre.
 
-... La vie! oui, je vous rends à elle. Je vous donne à elle tous deux. Je vais mourir et vous allez vivre, apprendre ce que je n'ai pas su. Malade, j'ai voulu guérir les autres. J'ai voulu étouffer la nature sous une discipline féconde. Elle triomphe et je suis vaincu. Mais vous me restez, vous, ma revanche. Soyez l'aube qui naît de la nuit, le printemps qui sort de l'hiver, l'arc-en-ciel qui jaillit de l'orage, la fleur qui germe de la tombe. Soyez l'espérance de la terre qui repousse immortellemenl...
+... La vie! oui, je vous rends à elle. Je vous donne à elle tous deux.
+touche vos têtes... que je vous réunisse enfin.
+Je vais mourir et vous allez vivre, apprendre ce que je n'ai pas su. Malade, j'ai voulu guérir les autres. J'ai voulu étouffer la nature sous une discipline féconde. Elle triomphe et je suis vaincu. Mais vous me restez, vous, ma revanche. Soyez l'aube qui naît de la nuit, le printemps qui sort de l'hiver, l'arc-en-ciel qui jaillit de l'orage, la fleur qui germe de la tombe. Soyez l'espérance de la terre qui repousse immortellemenl...
 
 Restons-en là. Sur cette parole d'espérance, je veux fermer le beau livre de M. Trarieux. C'est une grande pensée de ce jeune homme de nous avoir offert, à l'heure précise où nous sommes, de hautes méditations sur les grands vaincus de l'Histoire. D'autres s'offraient en foule. J'aurais voulu montrer le lien profond des âmes dans les trois drames qu'il a choisis. Le lecteur se lasserait de tant d'articles sur le même sujet. Je saurai me borner. Il me suffit d'avoir fait entrevoir que toutes ces accumulations de défaites sont des victoires en devenir et qu'il n'y a jamais de vaincus historiquement que ceux qui ont tort. Que M. Trarieux, surtout, soit remercié de nous avoir donné la forte joie de sa poésie, de sa pensée. Il y a encore une jeunesse en France. Espérons.
+GEORGES CLEMENCEAU
+épigraphe ;
 
 Je suis née, non pour une haine mutuelle, mais pour un mutuel amour.
 

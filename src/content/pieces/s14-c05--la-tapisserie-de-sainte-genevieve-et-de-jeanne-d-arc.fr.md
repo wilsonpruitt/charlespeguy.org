@@ -5,7 +5,7 @@ lang: fr
 title: La tapisserie de sainte Geneviève et de Jeanne d'Arc
 author: charles-peguy
 isAvertissement: false
-wordCount: 10714
+wordCount: 10055
 sourceProvenance: "Wikisource (La_Tapisserie_de_sainte_Geneviève_et_de_Jeanne_d'Arc, status=validated); pulled 2026-05-27"
 ---
 
@@ -140,7 +140,7 @@ La plus grande beauté de tout son parentage.
 
 CINQUIÈME JOUR POUR LE MARDI 7 JANVIER 1913
 
-‌
+a pis ; : FRERES ‌
 
 Comme la vieille aïeule au fin fond de son âge  
 Se plaît à regarder sa plus arrière fille,  
@@ -519,8 +519,8 @@ Et le dessin fidèle de l’image bien peinte ;
   
 Les armes de Satan c’est la cloche qui tinte  
 Pour le feu de l’enfer, c’est la ville contrainte  
-À passer par le sort, c’est toute âme repeinte  
-  
+À passer par le sort, c’est toute âme repeinte
+ne : VER) ; ?
 Avec un faux pinceau, c’est toute règle enfreinte  
 Au nom de quelque règle et toute foi restreinte  
 Au nom de quelque maître et toute ville ceinte
@@ -1007,7 +1007,8 @@ Le percepteur de Rome et le fieffé coquin
 Qui berne l’honnête homme et qui fait le faquin ;  
   
 L’avare péager, le servile sequin,  
-L’infidèle berger, le manteau d’Arlequin  
+L’infidèle berger, le manteau d’Arlequin
+VERT À a.
 De vice et de vertu, le grossier mannequin  
   
 Qui fait peur aux moineaux, le rude casaquin  
@@ -1027,7 +1028,8 @@ Les armes de Satan c’est toute hyperbolique,
 Le masque de Satan c’est toute bucolique  
 Modulant sous le hêtre une pure idyllique ;  
   
-Les armes de tous deux c’est le mélancolique,  
+Les armes de tous deux c’est le mélancolique,
+De que,
 Soit qu’il soit descendu du vieux cèdre biblique,  
 Soit qu’il soit remonté de jeune république ;  
   
@@ -1119,7 +1121,8 @@ De maille et c’est aussi le regard qui clignotte
 Sous la lourde visière et sous la bourguignotte ;  
   
 Les armes de Jésus c’est la race future,  
-C’est le riche missel, c’est la miniature,  
+C’est le riche missel, c’est la miniature,
+serie ?
 Et le ciel et l’enfer et la terre en peinture ;  
   
 Les armes de Satan c’est la mésaventure,  

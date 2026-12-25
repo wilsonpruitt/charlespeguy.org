@@ -5,7 +5,7 @@ lang: fr
 title: Casse-cou
 author: charles-peguy
 isAvertissement: false
-wordCount: 14227
+wordCount: 13917
 ---
 Quand mes amis me revinrent, ils me trouvèrent
 alité. Une attaque un peu sérieuse de la grippe habituelle m'avait surpris par le mauvais temps dans un
@@ -24,7 +24,7 @@ incendié votre maison.
 — Point. Je me suis couché de mon long dans mon
 lit et tenu tranquille.
 
-— Comment serait-ce cette fameuse méthode révolutionnaire?
+— Comment serait-ce là cette fameuse méthode révolutionnaire?
 
 — Quand le samedi matin je me réveillai malade je
 reconnus la grippe. Il me restait à choisir entre la
@@ -42,17 +42,19 @@ grossièrement les aspects de la vie. La méthode révolutionnaire consiste à c
 de vie sociale.
 
 — Tu parles beaucoup pour un malade, interrompit
-Pierre Deloire. me semble que tu retombes aux
+Pierre Deloire. II me semble que tu retombes aux
+moyens bourgeois. —
 
-— Nous y retombons souvent. Mais cela ne sera rien.
+Nous y retombons souvent. Mais cela ne sera rien.
 Quand j'eus reconnu la grippe solennelle je me couchai
 de mon long dans mon lit bien chaud. Le médecin vint.
 Je suivis ponctuellement ses ordonnances. Il me commanda de cesser tout travail. Je reposai pendant deux
 jours, dormant ou sommeillant, la tête aussi débarbouillée de soucis que si je ne dusse plus jamais fournir de copie et n'eusse pas signé pour des échéances
 mensuelles des traites lourdes. Je vais mieux. Laissezmoi dormir. Demain je me lèverai. Après-demain je
 travaillerai. Ne bravons pas. Suivons les méthodes
+révolutionnaires. —
 
-— Puisque je suis venu, dit Pierre Baudouin, permets
+Puisque je suis venu, dit Pierre Baudouin, permets
 que je travaille ici. Mets à ma disposition tes collections de journaux et de revues. Il y a longtemps que
 j'ai envie d'écrire deux mots à Jaurès. Il finira bien par
 me lire sérieusement et j'espère qu'il me répondra justement, aussitôt qu'il aura donné réponse à tous les
@@ -64,6 +66,7 @@ impatient que tu es, et grand amateur des phrases parlées, qui vont plus vite.
 — Assieds-toi là, répondit Pierre Baudouin. Puisque
 
 tu es historien, tu découperas et tu colleras les fragj ments dont je ferai citation.
+à Mon cher Jaurès,
 Dans la Petite République datée du mardi 8 janvier
 6 1907, vous avez publié un article que je vous demande
 la permission de vous reproduire en entier
@@ -84,6 +87,7 @@ des dirigeants, contre les violences des privilégiés; et la
 bestiälité que le nationalisme « décerveleur » déchaîne dans
 s. les « hautes » classes et les classes moyennes ne permet
 guère l'idyllique espérance d'une évolution pleinement
+pacifique.
 Mais, et c'est ici surtout qu'il convient d'insister, il s'en
 faut que le citoyen Vaillant conçoive la révolution sous la
 forme soudaine et théâtrale qu'on lui donne trop souvent,
@@ -128,6 +132,7 @@ vérité que le citoyen Vaillant anime la classe ouvrière
 l'infatigable action, à l'effort continu de révolution.
 
 Cette philosophie politique et sociale du citoyen Vaillant
+se rattache à sa philosophie générale de l'univers et de la
 vie. Il déclare souvent qu'il est matérialiste et athée, et
 
 c'est bien, en effet, la traduction la plus populaire, et dans
@@ -185,6 +190,7 @@ par des degrés continus. Il y a perpétuelle transformation,
 perpétuel effort, et sous les fausses apparences des formes
 figées, éternelle fluidité, incessante aspiration de la vie. De
 là, dans l'ordre social, la philosophie à la fois profondément évolutionniste et hardiment révolutionnaire du
+citoyen Vaillant.
 Il n'y a pas de forme sociale immuable et nécessaire qui
 
 puisse arrêter la poussée des forces économiques et l'élan
@@ -206,6 +212,7 @@ avant de se perdre enfin dans le communisme, la petite pro-
 
 par les approches du communisme; c'était de la poser
 comme une pierre au bord du flot, hors du courant des
+transformations.
 
 Cette philosophie profonde et subtile lui donne le sens
 très délié de toutes les réformes de transition, de toutes les
@@ -259,10 +266,12 @@ la dépendance absolue du patronat au travailleur pleinement affranchi de la cit
 décisives peuvent être marquées. Mais ce que je retiens,
 c'est l'idée même de ce mouvement, de cette progression.
 ? Et je dis qu'à l'heure présente notre effort passionné doit
+tendre à assurer, à hâter celte marche méthodique. Trois
 conditions, à mon sens, sont nécessaires, que je ne puis.
 aujourd'hui qu'indiquer d'un mot
 1° Il faut qu'une philosophie générale, à la fois révolutionnaire et évolutionniste, se communique peu à peu à l'élite
 consciente du prolétariat, et de proche en proche au prolétariat tout entier. C'est cette Encyclopédie socialiste et prolétarienne dont je parlais plus haut, et sur laquelle je
+reviendrai.
 2° Il faut que le prolétariat s'organise en un parti poli
 tique de classe unifié, ayant une conscience très nette de son
 but suprême, et sachant marquer, aussi, dans toutes les
@@ -335,7 +344,7 @@ de loin, la possibilité de cet organisme.
 
 Lagardelle, par le docte intermédiaire d'une citation de
 Marx, nous accuse tranquillement de « crétinisme parlementaire ». Non, je me trompe; nous n'y sommes pas tout
-à fait arrivés encore. aussi il y a évolution, et nous sommes seulement en marche vers cet état fächeux. Ah! qu'il
+à fait arrivés encore. Là aussi il y a évolution, et nous sommes seulement en marche vers cet état fächeux. Ah! qu'il
 est donc cruel d'avoir doublé le cap de la quarantaine! Les
 hommes entre deux âges ont toutes les infortunes. Nos
 aînés nous accusent formellement d'intrigue ambitieuse, et
@@ -452,8 +461,8 @@ d'inanités par quoi il maintient son autorité soupçonneuse. Mais sa philosoph
 la vie Les mots me manquent. Je voulais vous demander raison. Mais les mots me manquent.
 Cette simple phrase embrasse tant d'impudence
 naïve sous sa facilité bénévole ou tant d'ignorance voulue que j'en reste idiot.
-Il donc falloir à présent que l'on soit matérialiste
-et athée. IL falloir que moi Baudouin, que Deloire,
+Il va donc falloir à présent que l'on soit matérialiste
+et athée. IL va falloir que moi Baudouin, que Deloire,
 que Péguy et tous ses abonnés nous soyons matérialistes et athées avec le citoyen Vaillant. Comme si le
 matérialisme n'était pas une métaphysique, etl'athéisme
 une théologie. Quand un bourgeois français inculte et
@@ -476,7 +485,7 @@ de la métaphysique. Permettez-moi de le caractériser
 d'un mot en disant qu'il tend à réduire tout à la matière,
 comme le spiritualisme tend à réduire tout à l'esprit.
 Beaucoup de gens aimeraient que tout fût réduit à la
-matière. Ils ne savent pas ce que veut dire, mais
+matière. Ils ne savent pas ce que ça veut dire, mais ça
 leur ferait plaisir tout de même. On ne sait pas pourquoi, mais ils aimeraient ça. Non seulement beaucoup
 de vieux-bourgeois en seraient contents pour embêter
 les moralistes, mais beaucoup d'intellectuels, ayant
@@ -499,6 +508,7 @@ immatériels de l'univers, c'est-à-dire la plupart de la
 réalité. Ou bien, placé devant cette idée stérile, sèche,
 le matérialiste y réintroduira sournoisement les qualités
 et le contenu des immatériels: ce sera, si vous permettez d'employer ce mot, un coup de jésuitisme métaphysique, puisque le matérialiste ne pourra effectuer la
+réduction demandée qu'en insinuant frauduleusement,
 sans les nommer et sans en avouer l'origine, les qualités
 des immatériels dans l'idée confuse que nous pouvons
 avoir de la matière.
@@ -518,6 +528,7 @@ philosophie française la plus exacte, vous sautez rapidement du matérialisme, 
 en général. Cet empiétement n'est pas plus justifié que
 
 celui qui consisterait à sauter du monisme spiritualiste
+au monisme en général.
 Pareillement l'athéisme est une métaphysique et
 une théologie. autant nous entendons ce que nous
 disons quand nous aflirmons que nous ne croyons pas
@@ -527,6 +538,7 @@ l'athéisme absolument, c'est-à-dire indifféremment parlant. Un athéisme supp
 dieux que l'on nie, et la définition de ce que l'on nie. Au
 moins en ce sens un athéisme est ou suppose une théologie métaphysique. Réduisant au monisme en général,
 après le matérialisme de Vaillant, l'athéisme de Vaillant, vous faites une opération de métaphysique théologique, et sans doute une opération de métaphysique
+théologique arbitraire.
 Laissant l'opération, je m'en tiens provisoirement au
 résultat. Nous en sommes au monisme, et vous tenez
 ce que ce monisme soit le grand esprit de la philosophie
@@ -554,7 +566,7 @@ Serait-ce comme l'unité socialiste? Que nommez-vous
 principe? Que nommez-vous substance? Que nommezvous loi? Que nommez-vous forces? Que nommez-vous
 apparence? Que nommez-vous diverses? Que nommezvous contraires? Quelle définition hâtive, incomplète.
 
-Et surtout quelle définition dangereuse. Par si vous
+Et surtout quelle définition dangereuse. Par là si vous
 entendez qu'au moment que Deniel tenaille Dreyfus,
 au moment que le Boxeur tourmente le missionnaire, et
 le soldat le Chinois, au moment que les bourgeois de
@@ -589,10 +601,11 @@ sous la forme que vous nous proposez. A la place de la
 Providence chrétienne allons-nous instituer la Providence laïque, sous les espèces du monisme métaphysique. La Providence religieuse, la Providence chrétienne supposait le monisme religieux, le seul Dieu
 chrétien, tout puissant, créateur du ciel et de la terre et
 souverain seigneur de toutes choses. Inversement un
-certain monisme laïque emporte une institution de Providence laïque. ne croyez pas que nous ayons reS noncé à l'hypothèse de la Providence religieuse pour
+certain monisme laïque emporte une institution de Providence laïque. Or ne croyez pas que nous ayons reS noncé à l'hypothèse de la Providence religieuse pour
 substituer l'hypothèse de la Providence laïque, du moseptième cahier de la deuxième série
 nisme optimiste, ou de l'optimisme moniste. Vous savez
 pour quelles raisons. Permettez-moi de vous les rappeler à mesure que je relis le texte que vous nous avez
+proposé.
 
 Le citoyen Vaillant n'admet pas la dualité et l'opposition de ce qu'on appelle matière et de ce qu'on appelle
 esprit; — moi je veux bien, pourvu que le citoyen commence par définir ce qu'il entend par matière, ce qu'il
@@ -640,6 +653,7 @@ pour exercer l'autorité que pour la subir. C'est même
 la raison pour laquelle un orateur qui veut lancer la
 foule des grévistes à la queue d'un drapeau noir, ou
 qui, armé d'un fusil, monte la garde auprès de ce drapeau, est tout ce que l'on voudra, mais non pas un
+véritable anarchiste.
 
 Qui dit dualité dit oppression; car des deux forces
 opposées l'une doit dominer l'autre, à moins que ces
@@ -658,7 +672,7 @@ l'honneur de croire que cet article travaillé vous exprime profondément, expri
 longtemps commandent votre politique et toute votre
 action. Je crois que vous êtes profondément moniste en
 métaphysique et profondément unitaire en politique.
-Je crois que de viennent les hésitations et les inconstances, les déviations, les faillites et les amnisties
+Je crois que de là viennent les hésitations et les inconstances, les déviations, les faillites et les amnisties
 récentes. Je dois donc saisir avec empressement la
 révélation profonde que vous nous faites cette fois. Vous
 croyez profondément que l'unité est la condition de
@@ -702,6 +716,7 @@ que vous rêvez dans l'installation du parti socialiste.
 Ne peut-on dire, dans l'état des hommes et des événements, que, voulant unifier le parti socialiste, vous ne
 voulez rien que substituer aux haïines extérieures les
 déchirements intérieurs, aux envies extérieures les
+ressentiments domestiques.
 
 Il faut que je vous presse en politique sur le sens de
 
@@ -874,7 +889,7 @@ qu'ils furent nos précurseurs, il est probable que nous
 les avons dépassés. Les mépriser serait d'une imbécile
 ï fatuité. Mais les imiter servilement serait d'une admiration docile un peu niaise. Croyez bien que s'il revenait
 parmi nous Diderot serait le premier à n'imiter pas
-Diderot, qu'il était peu imitateur.
+Diderot, vu qu'il était peu imitateur.
 J'entends bien que vous n'imiteriez pas servilement
 l'Encyclopédie. Vous avez de plus hautes ambitions
 Ô Il faudra reprendre le mouvement de la pensée humaine
@@ -999,7 +1014,7 @@ n'a pas été la simple continuation d'une épargne ancienne. Sans doute les év
 les expériences, les faits se capitalisent — en capitaux
 parfois écrasants pour le savant ou l'historien mais
 l'interprétation ou la simple pénétration de la matière
-ainsi capitalisée peut avancer par soubresauts. une
+ainsi capitalisée peut avancer par soubresauts. Or une
 attentive analyse laisse voir que l'interprétation et la
 pénétration font partie des faits mêmes, qu'en un
 
@@ -1030,7 +1045,7 @@ Car c'est ici que vous jouez de male chance: les formes de la pensée, les forme
 
 de la pensée humaine sont justement celles qui sont
 
-exactement révolutionnaires. La science n'est pas révolutionnaire. Quand Zola répète que la science est révolutionnaire, il entend par qu'elle fournit aux
+exactement révolutionnaires. La science n'est pas révolutionnaire. Quand Zola répète que la science est révolutionnaire, il entend par là qu'elle fournit aux
 révolutionnaires les moyens les plus puissants de la
 révolution, et il entend que l'application des résultats
 scientifiques souvent conduit à des pratiques ou à des
@@ -1110,14 +1125,14 @@ le nom s'impose à la plus jeune enfance. Vous verrez ça.
 Le nom de l'Encyclopédie ne vous a-t-il pas abusé?
 Fut-elle en son temps un monument de la pensée humaine, un répertoire de l'humanité? Ne fut-elle pas
 plutôt une machine de guerre, lourde et redoutable? Je
-n'ai jamais l'Encyclopédie. Mais j'ai entendu attentivement sur l'Encyclopédie les leçons soignées d'un
+n'ai jamais lu l'Encyclopédie. Mais j'ai entendu attentivement sur l'Encyclopédie les leçons soignées d'un
 
 septième cahier de la deuxième série
 maître consciencieux. L'impression qui en ressortait
 n'était pas que ce dictionnaire d'articles fût un monument universel du savoir humain, de la pensée ou de la
 
-philosophie. J'ai le discours préliminaire: c'est la
-pauvreté même. Il n'y a d'intéressant que la répartition des articles et les noms des collaborateurs. Les
+philosophie. J'ai lu le discours préliminaire: c'est la
+pauvreté même. Il n'y a là d'intéressant que la répartition des articles et les noms des collaborateurs. Les
 exemples que vous citez se retournent contre vous.
 Les grandes philosophies ou les grandes œuvres dont
 vous faites les chaînons de votre unité humaine sont
@@ -1132,7 +1147,7 @@ Pour faire cette Encyclopédie nouvelle vous deman-.
 derez des Encyclopédistes. Nous savons qni vous répondra. Si l'Universitaire avait quitté sa classe pour enseigner la vérité au peuple, s'il avait cessé d'enseigner
 les fils de bourgeois pour aller enseigner les fils du
 peuple, s'il avait quitté sa classe trop petite pour un
-auditoire plus vaste, nous lui eussions souhaité la bienvenue parmi nous. Mais dans la Petite République datée du vendredi 26 octobre 1900, nous avons avec
+auditoire plus vaste, nous lui eussions souhaité la bienvenue parmi nous. Mais dans la Petite République datée du vendredi 26 octobre 1900, nous avons lu avec
 beaucoup de peine cet article démagogique
 Dans les universités populaires. — A propos d'une conférence de
 l'abbé Denis. — Notre tactique envers les cléricaux
@@ -1148,11 +1163,12 @@ ont mis le « curé » à la porte.
 J'étais là. Tout s'est passé très honnêtement. J'étais venu
 pour entendre l'abbé Denis, curieux de savoir ce qu'il oserait nous dire sur le « rôle social du christianisme ». Et je
 me proposais de lui donner la réplique, de l'inviter en termes courtois à nous commenter deux ou trois articles du
-Syllabus. Mais j'ai me rendre compte, dès l'abord, qu'un
+Syllabus. Mais j'ai pu me rendre compte, dès l'abord, qu'un
 débat contradictoire n'élait pas nécessaire pour éclairer la
 religion des fidèles de l'Université populaire. Et je me suis
 réjoui de les entendre crier: « À bas la calotte! » Quand il
 s'agit de réfuter la doctrine du bayado, je goûte fort les objections présentées sous cette forme vigoureuse et sÿnthé-
+tique.
 
 Je sais bien ce que vont nous dire les gazettes bourgeoises,
 ce que nous a dit Deherme avant-hier, lorsqu'il nous a présenté le citoyen-curé
@@ -1166,7 +1182,7 @@ que nous devions écouter religieusement l'homélie de
 M. Denis. Je ne serais pas éloigné de croire que Deherme
 s'est mépris quelque peu sur la pensée de M. Séailles; si
 l''éminent professeur avait entendu les commentaires dont
-la citation fut accompagnée, j'imagine qu'ils auraient
+la citation fut accompagnée, j'imagine qu'ils auraient pu
 lui paraître indiscrets. Quoi qu'il en soit, n'est-il pas très
 affligeant de voir que M. Deherme s'est laissé prendre aux
 sophismes des prétendus libéraux, et que son erreur risque
@@ -1204,8 +1220,9 @@ Qu'il ouvre largement sa porte à ceux qui viennent lui apporter ou lui demander
 à ceux qui viennent pour souffler sur le flambeau. « A bas
 
 Sans doute il n'eût pas été sans élégance de dire à l'abbé
+Denis: —
 
-— Admirez notre tolérance. Jamais vous n'auriez permis
+Admirez notre tolérance. Jamais vous n'auriez permis
 à un libre penseur de prendre la parole dans votre église.
 Mais nous autres, nous sommes d'esprit plus large et plus
 généreux: nous consentons à vous écouter. Reconnaissez
@@ -1214,7 +1231,7 @@ de bonne grâce que c'est nous qui mettons en pratique le
 précepte de votre Christ: C'est nous qui rendons le bien
 pour le mal ».
 
-N'est-ce pas ce qu'a voulu Deherme? Je suppose que
+N'est-ce pas là ce qu'a voulu Deherme? Je suppose que
 s'il a sollicité ou accepté le concours de cet ecclésiastique,
 c'est moins par faiblesse que par coquetterie. Mais le moment est-il bien choisi pour flirter avec l'Église? Ce n'est pas
 à l'heure où les cléricaux rôdent autour des universités populaires et cherchent à s'y glisser sournoisement « afin d'en
@@ -1223,8 +1240,9 @@ d'essuyer leur baiser Lamourette.
 On a crié, l'autre soir: « Il ne faut pas introduire le loup
 dans la bergerie ». N'exagérons rien: Je suis tout disposé
 pour ma part à considérer l'abbé Denis comme un loup très
-redoutable; mais j'ai me convaincre, avant-hier, que nos
+redoutable; mais j'ai pu me convaincre, avant-hier, que nos
 camarades du faubourg ne sont pas prêts encore à se laisser
+dévorer.
 Il ne saurait y avoir d'équivoque sur le sens de leurs protestations. Le peuple n'a pas assez de loisirs pour écouter
 les théologiens. Il est un petit nombre de vérités acquises,
 de postulats qu'il est inutile de remettre sans cesse en question. En venant à l'Université populaire, l'abbé Denis perd
@@ -1239,6 +1257,9 @@ permettre d'aller chez eux leur donner la réplique, s'ils invitent Jaurès ou P
 nous serons charmés de leur rendre leur politesse. D'ici là,
 que les cléricaux ne s'étonnent point si dans nos rapports
 avec eux nous leur faisons l'honneur d'adopter la politique
+cléricale.
+
+UNIVERSITAIRE
 
 Je ne veux pas traiter incidemment l'incident Deherme. Je crois que cette affaire, oubliée aujourd'hui,
 
@@ -1349,7 +1370,7 @@ complicité de faux, falsification de dossiers judiciaires, collusion, etc., don
 de conseils de guerre. C'est assez dire. Faut-il ajouter qu'en
 lespèce ces « tribunaux » seraient d'autant plus suspects
 qu'ils se composegaient d'ofliciers plus élevés en grade?
-D'autre part, il nous répugnerait (car nous avons et nous
+D'autre part, il nous répugnerait (car nous avons eu et nous
 aurons de ces délicatesses), de faire abolir la compétence
 des conseils de guerre-en matière de droit commun, par une
 loi qui, pour être justifiable en équité et applicable en
@@ -1380,9 +1401,10 @@ Cet homme, je vous le dis, a peur de se sentir reconnu, reconnu de ces passants,
 simples citoyens, de notre propre et légitime autorité, nous
 pouvons à nous tout seuls décider, et, par des portraits répandus, par des conférences, par une vaste publicité édificatrice, nous pouvons à nous tout seuls faire exécuter ce
 châtiment du général Mercier: que partout, que toujours il
+soit reconnu.
 3° Les questions, ainsi qu'elles sont posées actuellement,
 le sont-elles au mieux de notre cause? Les dreyfusards qui,
-dans l'affaire Dreyfus, n'ont que Dreyfus ne comprendront pas ce doute. Je m'adresse aux autres. Il est entendu
+dans l'affaire Dreyfus, n'ont vu que Dreyfus ne comprendront pas ce doute. Je m'adresse aux autres. Il est entendu
 que le capitaine Dreyfus ne peut être dépouillé de son droit
 d'homme, du droit de se démontrer innocent et se réhabiliter légalement. Dès lors, avons-nous lieu de consacrer une
 ou plusieurs années de lutte, à démontrer que le colonel
@@ -1395,7 +1417,8 @@ l'œuvre de cette conversion impossible, la masse républicaine du pays? — Par
 position de la question: Des jésuites et de nous, eux sont de
 trop, ou bien nous, dans le même pays, pour la même
 « république ». Ici le terrain est large, ici il est solide, ici
-nous serons suivis. « Allons-y! »
+nous serons suivis. « Allons-y!
+FrANÇoIs DAVEILLANS »
 Je ne m'attarde pas à vous commenter cette note.
 Vous savez encore lire. Je vous l'ai reproduite parce
 qu'elle représente exactement la mentalité de vos prochains encyclopédistes. L'auteur est un homme imporL
@@ -1427,13 +1450,14 @@ Les députés peut-être nuancent un peu davantage leur
 jugement, et peut-être s'arrêtent un peu plus à des scrupules de doctrine, par conscience illusoire de législateurs
 dont le grossier empirisme s'imagine volontiers être et développer un système rationnel de principes. Mais, en gros,
 les députés représentent assez exactement le simplisme des
+électeurs.
 
 septième cahier de la deuxième série
 
 Que nous en ayons regret ou non, il ne dépend pas de
 M. Waldeck-Rousseau que la volonté démocratique, dont,
 en cette affaire, il tire sa force et son élan, soit soucieuse
-et ravie de fonder une belle construction juridique. n'est
+et ravie de fonder une belle construction juridique. Là n'est
 pas son œuvre. Elle est d'abattre le jésuitisme et de fortifier la démocratie. C'est affaire aux avocats de trouver les
 
 raisons de parade derrière lesquelles l'intérêt de conservation, ayant encore des timidités à affirmer purement et

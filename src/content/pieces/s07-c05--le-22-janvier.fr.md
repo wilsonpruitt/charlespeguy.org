@@ -5,7 +5,7 @@ lang: fr
 title: Le 22 janvier
 author: etienne-avenard
 isAvertissement: false
-wordCount: 70524
+wordCount: 65903
 ocrSource: "Extracted 2026-05-25 from conflated s07-c05--courrier-de-russie.fr.md (lines 882-8943; Avenard's narrative from 'à la frontière russe' through the appendix documents)."
 translationNotes: "OCR garble remains throughout. Le fichier original contenait l'introduction éditoriale de Péguy (lignes 10-881), le récit d'Avenard sur le 22 janvier 1905 à Saint-Pétersbourg avec ses pièces annexes (lignes 882-8943), et la matière administrative de fin de cahier (lignes 8944+)."
 ---
@@ -19,7 +19,9 @@ amis russes. — « C'est le moment de partir, m'a dit
 
 quelqu'un. Vous arriverez peut-être à temps pour la voir
 
-- Voilà pourquoi je suis dans un train qui roule entre
+naître. » -
+
+Voilà pourquoi je suis dans un train qui roule entre
 
 Eydtkuhnen et Virballen, entre la station frontière alle-
 
@@ -61,7 +63,7 @@ scandale du théâtre Michel, où le public a sifflé et injurié
 mademoiselle Baletta, première étoile de danse, et il
 explique comment le grand-duc Alexis, prenant coura-
 : geusement, — et légitimement, — ces sifflets et injures
-3 pour son propre compte, a s'esquiver d'une loge où il
+3 pour son propre compte, a dû s'esquiver d'une loge où il
 ne se sentait pas tout à fait en sûreté. Il ne faut pas
 songer à faire passer cela non plus. Décidément tout
 me paraît dangereux. Il est impossible de vaincre une
@@ -86,6 +88,7 @@ notes manuscrites. C'est mon grand souci. Je le sais:
 elle sera examinée par la censure et on me la rendra à
 Pétersbourg, — si elle ne contient rien de suspect. Mon
 Allemand m'a assuré que je n'avais rien à craindre. Je à
+crains pourtant.
 
 J'ai tout à fait tort. Ni le facteur ni l'inspecteur ne:
 veulent voir ma serviette qui leur crève les yeux.
@@ -112,10 +115,10 @@ Dans la même salle et au même moment, autre
 “Al autorités de la douane, les officiers de service. Au
 milieu d'eux, debout, souriant, allant de l'un à l'autre
 et leur tapant familièrement sur l'épaule, je reconnais
-2030 un voyageur que j'ai déjà dans le train. C'est un
-: Russe; j'ai m'en assurer à son air, à ses manières, à
+2030 un voyageur que j'ai déjà vu dans le train. C'est un
+: Russe; j'ai pu m'en assurer à son air, à ses manières, à
 sa parole. Mais, à n'en pas douter aussi, c'est un per-
-à sonnage de marque: dans le train allemand, il se ren- -
+à sonnage de marque: dans le train allemand, il se rendait -
 À ne après le repas ordinaire, pour éviter la promiscuité des
 autres voyageurs; et nous le voyions passer dignement,
 É. entraînant dans son sillage un secrétaire fluet et respecF tueux. Le voici maintenant qui parle aux autorités.
@@ -123,6 +126,7 @@ Entendu: on ne visitera pas ses malles. On ne vérifiera
 pas non plus son passeport; on sait sans doute trop
 À bien à qui on a à faire. Un détail que je n'avais pas
 remarqué: cet homme si important est décoré de la
+Légion d'honneur.
 Deux poids et deux mesures: l'oppression et le favoritisme, tous deux, j'en conviens, ouvertement pratiqués. Somme toute, c'est moi qui ai reçu un traitement
 ô à peu près juste, par inadvertance, peut-être, ou, comme
 LE on me l'a dit, par suite d'un relâchement momentané
@@ -145,6 +149,7 @@ heures le banquet des écrivains comme d'avoirmanqué de
 quelques jours la réunion à Saint-Pétersbourg des représentants des zemstvos de province dont les résolutions Ni
 ont fait tant de bruit jusque dans la presse européenne.
 D'ailleurs je prendrai demain ma revanche en allant aux
+renseignements.
 le banquet des écrivains sie
 Il n'est question aujourd'hui que de la réunion d'hier
 soir. Ce banquet « des écrivains » était, à parler plus
@@ -156,8 +161,9 @@ un peu le gouvernement, et il a pour l'instant fait avec
 la société une sorte de compromis qui satisfait, paraît-il,
 l'un et l'autre: le premier voulant que les apparences
 soient sauves, la seconde demandani que la discussion
-soit possible et libre. De les banquets. « Eh bien!
+soit possible et libre. De là les banquets. « Eh bien!
 . dis-je, il n'est rien de tel que de s'entendre; les choses
+vont bien, à ce qu'il me semble. — Oui, me répond un
 libéral optimiste. Elles vont si bien que nous croyons
 ; au succès prochain de nos revendications, maintenant
 que nous pouvons les exprimer. Vous connaissez les
@@ -206,6 +212,7 @@ tants du banquet, et qu'il y avait parmi eux les noms
 le mouvement libéral constitutionnel
 6 les plus illustres ou les plus connus de la littérature et
 4 de la pensée russes contemporaines: Léonid Andréiev,
+Maxime Gorki, Korolenko,
 nov, lakoubovitch, un grand nombre de professeurs
 d'universités, de médecins, d'avocats, d'ingénieurs, etc.
 Et c'était Vladimir Korolenko qui présidait. Toutes ces
@@ -215,7 +222,7 @@ se assistants; elle est sensationnelle pour le public; elle
 sera certainement un appui à la politique libérale du
 ministre de l'intérieur. D'ailleurs l'effet en sera centuplé
 à quand on connaîtra les résolutions votées aux banquets
-à qui ont lieu hier, pour le même anniversaire, dans
+à qui ont eu lieu hier, pour le même anniversaire, dans
 4 toutes les grandes villes de province. »
 à Cet optimisme ma réconforté. Je ne demandais pas
 mieux que d'assister à la pleine éclosion de ce fameux
@@ -288,7 +295,7 @@ sans le désastre de Liao-Yang, nous serions aussi muets
 
 qu'impuissants. Nous ne sommes plus muets, vous avez
 
-vous en convaincre; mais, que nous Soyons puissants, à
+pu vous en convaincre; mais, que nous Soyons puissants, à
 
 j'en attends encore la preuve. »
 
@@ -331,11 +338,12 @@ vescence générale ne se manifestât pas avec une intensité particulière dans
 constituent l'élément le plus actif du parti libéral. Et,
 involontairement, je pense au rôle que jouèrent les
 avocats pendant les premières années de la Révolution française, à une époque où il était aussi question d'arracher une constitution à une monarchie
+absolue.
 
 D'ailleurs, me fait-on observer malignement, Les avocats sont les premiers intéressés à l'établissement d'un
 régime constitutionnel où ils savent qu'ils auront beaucoup à gagner et peu de chose à perdre.
 
-J'ai causer avec quelques-uns d'entre eux. Cela ne
+J'ai pu causer avec quelques-uns d'entre eux. Cela ne
 veut pas dire que j'aie mis les pieds au Palais de Justice.
 En ce moment, c'est aïlleurs que l'on rencontre ceux
 qui politiquement sont le plus actifs. Ils collaborent
@@ -344,9 +352,10 @@ dans les rédactions de Nacha Jizn (Notre Vie) ou de
 Syn Otetchestva (le Fils de la Patrie). Plusieurs sont
 conseillers municipaux ou membres de zemstvos, et ils
 sont des plus assidus, — des plus influents aussi, — aux
+assemblées.
 
 2: le mouvement libéral constitutionnel
-, J'en ai quelques-uns chez eux. L'un, dont la culture
+, J'en ai vu quelques-uns chez eux. L'un, dont la culture
 et les sympathies sont très françaises, m'a montré dans
 son cabinet de travail trois grands portraits de Jaurès,
 Combes et Louise Michel... Tous parlent sans gêne
@@ -372,6 +381,7 @@ comité des banquets (rattaché au bureau permanent
 des zemstvos qui siège à Moscou) prononça un discours
 si vigoureux qu'il obtint le succès, — très rare en
 pays russe, — de se faire applaudir après chaque
+phrase.
 J'apprends en même temps qu'il y a quinze jours,
 À lorsque le prince Mirski déclara aux représentants des
 zemstvos convoqués à Saint-Pétersbourg que leur
@@ -412,17 +422,17 @@ me venger et pour me donner à moi-même une convicton. J'insiste près de lui s
 
 le mouvement libéral.constitutionnel
 qui viennent de province. Autant et plus que moi, il est
-au courant de ce qui se passe. Il me raconte, par exemple, qu'à Odessa, à Nijni Novgorod, il y a samedi
+au courant de ce qui se passe. Il me raconte, par exemple, qu'à Odessa, à Nijni Novgorod, il y a eu samedi
 des banquets libéraux où l'on a reçu avec enthousiasme
 des délégués du parti ouvrier, et où des orateurs ont
-réclamé la liberté de grève. A Saratov, il y a deux
+réclamé la liberté de grève. A Saratov, il y a eu deux
 banquets, l'un de la noblesse, l'autre des démocrates
 socialistes et socialistes révolutionnaires. Ceux-ci ayant
 
 5 envoyé aux nobles une députation pour leur communiquer les résolutions qu'ils venaient de voter, les nobles
-ont eux-mêmes adopté ces résolutions avec enthou-
+ont eux-mêmes adopté ces résolutions avec enthousiasme. «
 
-« Est-il possible, lui dis-je, que le gouvernement résiste
+Est-il possible, lui dis-je, que le gouvernement résiste
 à une pression si générale et chaque jour plus forte de
 l'opinion publique
 
@@ -465,13 +475,14 @@ préalable des zemstvos de districts, les résolutions des
 délégués des zemstvos de gouvernements, et tant de réunions, tant de banquets, tant d'articles de journaux et
 de revues n'ont pas encore amené à un seul résultat
 pratique, à une seule conquête politique reconnue par
+le gouvernement et par la loi. Il n'y a eu d'acquis, de
 conquis, que cette faculté même de faire entendre tout
 haut ces réclamations. Cela, n'est-ce rien qui compte?
 Les gens qui acclament « le printemps » disent que
-c'est un progrès inappréciable. La phrase qui leur
+c'est là un progrès inappréciable. La phrase qui leur
 revient toujours sur les lèvres, c'est: Jamais nous
-n'avons parler, écrire ainsi. » Si j'avais assisté à
-quelque banquet politique, j'aurais se manifester dans
+n'avons vu parler, écrire ainsi. » Si j'avais assisté à
+quelque banquet politique, j'aurais vu se manifester dans
 toute leur force les aspirations, la foi, les espérances qui
 les animent. Mais on m''assure que les banquets ne
 
@@ -525,7 +536,7 @@ général d'un pouvoir inconstitutionnel sans contrôle, et;
 qui fut la cause du trouble profond des dernières
 années: action violente du gouvernement sous forme
 d'arrestations et d'expulsions, réaction non moins violente de la nation, dont le mécontentement etla douleur
-se traduisirent en août dernier par l'assassinat du gou-
+se traduisirent en août dernier par l'assassinat du gouverneur général
 Le discours du trône a été accueilli respectueusement
 et froidement, — sauf par le maréchal de la Diète,
 Linder, qui y a répondu en phrases d'une humilité emphatique. Mais le tsar sera-t-il informé du genre de
@@ -556,7 +567,7 @@ vraies paroles d'apaisement. Et, dans ce décor magnifique de la rade d'Helsingf
 septentrional où un soleil flamboyant trouait presque
 au ras de l'horizon de lourds nuages de neige, j'aurais
 alors assisté à l'acclamation bruyante et joyeuse de la
-liberté politique retrouvée. — Je n'ai que des visages
+liberté politique retrouvée. — Je n'ai vu que des visages
 graves, sceptiques ou soucieux, des mains qui froissaient avec dépit ou pliaient silencieusement la grande
 feuille, au lieu de l'agiter triomphalement. Et je pense
 qu'elle exprimait l'opinion de beaucoup de Finlandais,
@@ -595,7 +606,7 @@ peintre, et nous allons pouvoir nous remettre tranquillement au travail. » Les 
 jours, la Finlande reprend sa vie normale. Les premiers
 actes de justice et de libéralisme du gouvernement lui
 font espérer à son égard une politique,qui en sera la
-continuation. Ce que j'ai et entendu donne bien la
+continuation. Ce que j'ai vu et entendu donne bien la
 certitude que le tsarisme peut renoncer sans crainte non
 seulement à ce que le discours du trône appelle des
 « mesures temporaires mais aussi à ces « lois fondamentales » dont le manifeste de dictature fut l'expression
@@ -628,6 +639,8 @@ Yan L'illustre Linder n'est pas moins bien protégé, et on raconte que,
 Le par surcroît de précaution, il ne couche jamais dans la même -
 a chambre. Et tous les sénateurs finlandais se sentent si bien en
 
+à one,
+
 est aujourd'hui à son comble, après la journée d'hier, qui
 fut sanglante. Toute la semaine, paraît-il, on avait parlé
 d'une manifestation démocrate-socialiste pour dimanche, #4
@@ -647,6 +660,7 @@ central de Pétersbourg, du côté de la place de Kazan.
 Les mesures de la police furent telles qu'il est difficile
 sûreté, au milieu de leurs compatriotes, qu'ils ne vont jamais à une
 réunion publique, et ne s'aventurent dans la rue qu'en voiture
+fermée.
 
 Un soir je me rendis à la gare, pour assister à la réception d'un
 professeur de physique de l'Université, qui revenait d'un exil de À
@@ -670,7 +684,7 @@ le mouvement libéral constitutionnel
 
 aujourd'hui encore de se rendre compte exactement de
 ce qui se passa. Les renseignements les plus précis que
-j'ai recueillir n'ont été fournis par un spectateur
+j'ai pu recueillir n'ont été fournis par un spectateur
 que je ne puis nommer, mais qui est certainement l'un
 des témoins les plus dignes de foi des événements de la
 journée. Grâce à son titre de médecin et à sa voiture il
@@ -682,7 +696,7 @@ comme il sortait de déjeuner chez des amis, près la
 place de Kazan, il aperçut des cosaques qui chargeaient
 la foule. Il les vit, par un rapide mouvement enveloppant, cerner un groupe d'hommes qui furent arrêtés;
 parmi eux étaient bien des étudiants, mais aussi nombre d'ouvriers du quartier usinier d'Alexandrovskaïia.
-La manifestation n'était donc pas uniquement universitaire, comme on l'avait tout d'abord supposé ou pré-
+La manifestation n'était donc pas uniquement universitaire, comme on l'avait tout d'abord supposé ou prétendu.
 
 Vers trois heures, rue Michel, près du grand marché
 de Gostinny Dvor, et juste en face de la Douma (hôtel de
@@ -701,14 +715,15 @@ aperçoit de loin la tête bouffie et sanglante. Il a reçu
 
 des coups de plat de sabre qui l'ont à demi assommé,
 et il ne se soutient qu'avec peine, ou plutôt il est soutenu par ceux qui l'entourent. Sur cet homme meurtri,
-sans défense et qui s'évanouir, les brutes se ruent
+sans défense et qui va s'évanouir, les brutes se ruent
 coups de poing et à coups de bottes. Un officier de police sort du poste. Il fait signe d'arrêter cette scène sauvage. Il n'arrête rien. Il assiste impuissant aux excès
 de ses hommes ivres de fureur. À
 
 On a dit, — les journaux sont étrangement brefs ce
 matin sur la journée d'hier, — on a dit qu'il n'y eut aucun mort pendant toute la manifestation. J'apporte ici
 le témoignage d'un médecin qu'il y eut au moins un étudiant de laissé pour mort dans l'une des maisons transformées en postes de police. Et cet exemple ne préjuge
-pas de ce qui a se passer à d'autres moments ou sur
+pas de ce qui a pu se passer à d'autres moments ou sur
+d'autres points.
 
 Le Journal de Saint-Pétersbourg parle de « quelques
 personnes légèrement contusionnées il n'y eut, dit-il,
@@ -741,12 +756,13 @@ dimanche soir, ce qui était faux et archifaux. Mais le
 c'était un champ de bataille pareil à Moukden! » Une
 ; couturière de mon voisinage avait vu, disait-elle,
 30 blessés près d'un poste de police, et comme on lui à
-8 objectait qu'elle avait se tromper sur le nombre, elle
+8 objectait qu'elle avait pu se tromper sur le nombre, elle
 4 répondit: « Non! car ils étaient rangés trois par trois
 sur des traîneaux Or, il faut savoir qu'en temps
 ordinaire, on a grand peine à se caser deux dans un
 me traîneau, et, même à Saint-Pétersbourg, il y a des
 à moyens plus pratiques et plus sûrs de transporter les
+blessés.
 
 Ces témoignages ne montrent pas moins que la manifestation de dimanche a été plus qu'une promenade de
 300 étudiants à travers la perspective Nevski, et qu'on
@@ -793,9 +809,11 @@ Et dvorniki pour renseigner avec précision la police sur les
 locataires étudiants. Ces circulaires sont ainsi formuf lées:
 1° D'où l'étudiant est-il arrivé?
 1 3° A-t-il une fortune personnelle? Sinon, d'où tire-t-il ses
+ressources ?
 4° Dans quelles conditions vit-il? Dans sa famille? Avec
 ses connaissances, ses camarades, ou tout seul?
 5° Quel est son nom de famille?
+Son prénom ?
 Dans quel établissement suit-il les cours ou doit-il subir
 son examen?
 9° Quel est son genre de vie? Retiré ou dissipé? A-t-il des
@@ -818,6 +836,7 @@ cours du centre de la ville. A cette heure-là, au moins,
 
 le public ne les voit pas venir. Après quoi on les a laissés, à jeun, se griser d'eau-de-vie toute la matinée. Et
 l'après-midi, on les a lancés sur leurs pires ennemis, les
+étudiants. »
 
 Ce témoignage m'a été confirmé par plusieurs personnes. J'apprends aussi que les étudiants n'ont pas été
 seuls à souffrir de la fureur des dvorniki. Des gens qui À
@@ -835,7 +854,7 @@ soirées de Saint-Pétersbourg
 Il y a un côté de la vie russe qui est très sympathique:
 c'est la facilité et la simplicité dans les relations. Même
 à Pétersbourg, le formalisme et les conventions sont
-réduits au minimum. C'est ainsi que j'ai assister hier
+réduits au minimum. C'est ainsi que j'ai pu assister hier
 soir à un souper où pas un des très nombreux assistants
 n'était invité... Souper d'anniversaire, comme c'est la
 coutume d'en faire pour les fêtes de nom et de naissance;
@@ -848,6 +867,7 @@ VIRE “le mouvement libéral constitutionnel
 4 h. Une famille modeste, qui comprend 3 ou 4 personnes,et
 Fées qui habite un appartement de 3 ou 4 chambres, se laisse
 très bien, et sans étonnement, envahir par 60 ou
+invités.
 
 LATE Hier c'était chez une femme écrivain bien connue à
 à “1 Pétersbourg. Elle appartient à la société libérale; elle
@@ -898,10 +918,11 @@ ce sont des démocrates socialistes ou des socialistes NI
 révolutionnaires. Ils ne nient pas qu'il n'y ait des démocrates parmil es libéraux, mais ils se défient en même
 temps de certains membres de zemstvos qui, tout en es
 s'intitulant libéraux, n'acceptent pas le suffrage universel et se contenteraient facilement de la conquête d'une
+Chambre haute...
 Les jeunes sont d'une intransigeance très passionnée.
 A les entendre discuter, je me rends compte que la polile mouvement libéral constitutionnel
 tique fait en ce moment toute leur vie. À côté d'eux il y
-! a des hommes qui, eux, ont été des victimes de la
+! a là des hommes qui, eux, ont été des victimes de la
 . politique, — mais victimes en un sens où nous ne sommes
 he. pas accoutumés à le prendre en France. Ce sont d'anciens
 : exilés qui sont revenus de Sibérie ou des provinces les
@@ -909,13 +930,15 @@ he. pas accoutumés à le prendre en France. Ce sont d'anciens
 a vécu pendant dix ans à l'île Sakhaline; je rencontre
 1) la femme d'un autre qui a été enfermé pendant un an
 ï dans la forteresse de Schlusselbourg et qui en a passé
+cinq en Sibérie, à mille kilomètres au nord
 vivant dans une cabane faite de branchages sur lesquels
 il jetait des seaux d'eau pour se faire un toit de glace.
 (Ve Celui-ci a été relégué à Réval, cet autre à Arkhangelsk.
-Je sens que je touche des réalités terribles. Ces homfi mes ont agi en un temps où l'autocratisme était moins
+Je sens que je touche là des réalités terribles. Ces homfi mes ont agi en un temps où l'autocratisme était moins
 menacé mais non pas moins féroce qu'aujourd'hui. il
 On discute beaucoup sur la politique probable du
 gouvernement. Aujourd'hui, on a de vives appréhenl sions. Quelqu'un me montre le texte suivant, imprimé
+en français :
 En vertu d'un arrêté du ministre de l'Intérieur portant
 À È la date du 25 novembre (8 décembre), le journal le Fils de
 1 la Patrie ayant fait preuve de tendances malsaines qui se
@@ -1017,6 +1040,7 @@ vue. Un ordre supérieur, — du ministre de l'Intérieur,
 partisan de réformes libérales, comme nul n'en ignore, (
 — invita le président à annoncer à l'assemblée qu'elle
 avait à se renfermer strictement dans ses attributions
+municipales. Cinquante membres se retirèrent aussitôt
 en signe de protestation, mais ce n'était pas une majorité, ce n'était pas l'assemblée. Celle-ci ne chercha pas
 de salle du Jeu de Paume pour y délibérer librement.
 
@@ -1038,7 +1062,7 @@ Encore une fois, il ne s'agissait vendredi que d'un conseil municipal, mais quan
 : par les résolutions hardies de la municipalité de Mosif. cou, on peut se faire une idée de l'impression désasa treuse causée par les hésitations du conseil municipal
 Le de Saint-Pétersbourg. Il eût sans doute mieux valu pour
 le parti constitutionnel que la séance secrète de mer-
-À credi soir n'eût pas lieu, si elle ne devait pas songer et
+À credi soir n'eût pas eu lieu, si elle ne devait pas songer et
 pourvoir à ce qui est advenu. C'est un exemple singulier
 qui vient de la capitale aux conseils municipaux de
 province. Les zemstvos trouveront sans doute que Saint-
@@ -1067,7 +1091,7 @@ anniversaire du nouveau régime judiciaire et réclamer
 une Constitution, les déclarations des différents États à
 la Diète de Finlande, la séance de mardi au conseil municipal de Moscou, toutes ces démonstrations n'ont rien
 perdu de leur signification, mais comment prévoir avec
-certitude ce qui se produire, puisque le gouvernement ne s'est encore décidé ni à adopter franchement
+certitude ce qui va se produire, puisque le gouvernement ne s'est encore décidé ni à adopter franchement
 labsolutisme défiant et réactionnaire, ni à se déclarer
 et se montrer catégoriquement libéral. Aujourd'hui encore la question est entière: la parole est demain au
 
@@ -1114,7 +1138,7 @@ condamnation formelle du régime actuel au nom des
 
 valeur au fait que la protestation est suivie de cinq cent
 
-une signatures d'ingénieurs de toutes branches: ingénieurs des mines, des ponts et chaussées, des construc-
+une signatures d'ingénieurs de toutes branches: ingénieurs des mines, des ponts et chaussées, des constructions civiles, etc.
 
 Les actes de cette nature et de cette gravité ne sont
 pas rares au moment présent, et, comme on l'a vu, ils
@@ -1132,6 +1156,7 @@ mettent sous les yeux ou font parvenir à mes oreilles.
 11 seraient occupées des affaires politiques. Nous serions
 ainsi, pour quelque temps, sans nouvelles de la pro-
 “. vince, — ce qui ne veut pas dire qu'il ne s'y passerait
+rien.
 
 Nous avons déjà les premiers renseignements sur ce
 qui représente en quelque sorte le mouvement constituL,, tionnel par voie légale. Les assemblées provinciales
@@ -1159,7 +1184,9 @@ adresse d'assemblée de zemstvos, celle de Tchernigov.
 Elle paraît-il, été télégraphiée à l'empereur par le
 président de l'assemblée. Elle est à la fois plus hardie
 dans la pensée, dans le ton et dans l'expression que les
-précédentes. Elle est ainsi conçue: -
+précédentes. Elle est ainsi conçue:
+
+Sire, -
 
 En ces jours pénibles que traverse notre patrie, en ces
 
@@ -1168,12 +1195,13 @@ devoir exprimer à Votre Majesté la conviction qui l'anime,
 à savoir qu'un fonctionnement régulier des organes sociaux
 et du mécanisme gouvernemental tout entier est impossible
 tant que dureront les conditions dans lesquelles la Russie
+vit depuis longtemps.
 
 Le système bureaucratique de l'administration qui isole
 complètement de la nation le pouvoir suprême, qui interdit
 toute participation du peuple au gouvernement et qui rend
 l'administration tout entière intangible et exempte de toute
-responsabilité effective, a pour conséquence de réduire
+responsabilité effective, a eu pour conséquence de réduire
 le pays à une situation extrêmement pénible. La personne
 du citoyen russe est livrée à l'arbitraire du pouvoir; il est
 privé de la liberté de conscience, et il lui est interdit de publier, dans des réunions ou par le moyen de la presse, les
@@ -1198,6 +1226,7 @@ elle, à cet effet, des représentants librement élus par le
 
 — zemstvo et de leur donner mission de tracer, en toute indépendance, pour le lui soumettre directement, le projet de
 …—. réformes que réclament impérieusement les besoins du
+peuple russe.
 Le moment présent est donc étrangement critique. Il
 y a des forces en mouvement, qu'il y aurait probable__ ment moyen de canaliser, mais non d'arrêter. Les
 - petites mesures de répression font la joie de ceux qui
@@ -1227,13 +1256,15 @@ On lit dans le Messager officiel
 a soumis à S. M. l'Empereur par voie télégraphique une
 requête émanant de cette assemblée et touchant à toute une
 série de questions qui concernent l'organisation générale
-« S. M. l'Empereur a daigné inscrire de sa propre main
+de l'État. «
+S. M. l'Empereur a daigné inscrire de sa propre main
 sur le télégramme en question:
 « Je trouve que la démarche du président du zemstvo de
 « Tchernigov est impertinente et sans tact. Ce n'est pas aux
 « assemblées provinciales qu'il appartient de s'occuper de
 « questions concernant l'organisation générale de l'Empire;
 « leur activité et leurs droits sont clairement définis par les
+« lois. »
 Une phrase de Stepniak me revient en mémoire:
 Le mouvement libéral russe a affaire à la dynastie la plus
 entêtée que le monde aït jamais vue, et qui atoujours montré une incapacité désespérante à comprendre et ses propres
@@ -1245,7 +1276,7 @@ en attendant le manifeste
 C'est par les feuilles de télégrammes publiées le soir
 dans les rues de Pétersbourg qu'on a appris la réponse
 dutsarà l'adresse du zemstvo de Tchernigov. L'émotion
-a été grande. J'ai des gens stupéfaits et consternés;
+a été grande. J'ai vu des gens stupéfaits et consternés;
 d'autres ne cachaïient pas leur irritation; quelques-uns
 déclaraient qu'on ne pouvait pas attendre autre chose
 d'un Romanov et que, du reste, mieux valait, pour la
@@ -1259,13 +1290,14 @@ lesquels des hommes connus et estimés de toute l'Europe: écrivains, savants, p
 .. cins, ingénieurs |. Ce jugement, dicté par l'orgueil et
 …._ colère, fait pressentir ce qué contiendra le manifeste
 du tsar, — à supposer qu'il paraisse jamais. Car, pour
-le moment, on en est: on s'est demandé toute la semaine si ce fameux manifeste paraîtrait. Le tsar devait
+le moment, on en est: là on s'est demandé toute la semaine si ce fameux manifeste paraîtrait. Le tsar devait
 
 le mouvement libéral constitutionnel
 l'offrir en cadeau à son peuple lundi dernier, jour de sa
 fête. Avec un ami, j'avais donc toute la journée couru
 Pétersbourg dans tous les sens, à la recherche du manifeste, — et d'une manifestation qu'on annonçait également depuis huit jours. Nous n'avions trouvé nilunni
 l'autre. Le désappointement avait été le même pour tout
+le monde.
 On avait cherché le manifeste dans les journaux du
 4 matin, puis dans le Messager Officiel, enfin dans les
 à journaux du soir. Et, dans les agences officielles, on:
@@ -1278,10 +1310,11 @@ mardi était une date trop proche: le tsar n'eût pas
 choisi précisément le lendemain de la Saint-Nicolas
 pour publier son manifeste. Mais, le mercredi, on se
 reprenait à conjecturer et à espérer; le soir, à la rédaction d'une importante revue, on ne parlait guère d'autre
-chose. Le bruit courait même que quelqu'un avait le
+chose. Le bruit courait même que quelqu'un avait vu le
 manifeste. Le document existait si bien qu'on en pouvait citer les articles!
 Le premier traiterait de l'instruction publique obligatoire.
 Le troisième, d'une augmentation de droits pour les
+Juifs.
 Le quatrième, de réformes utiles aux paysans.
 Le cinquième, de la nomination de trente membres de
 zemstvos près du Conseil d'État.:
@@ -1305,7 +1338,11 @@ le manifeste si impatiemment attendu!.… »
 de Tsarskoïé-Sélo ou prétendait avoir des accointances
 avec le monde de Tsarskoïé-Sélo. Le tsar est inquiet de
 
-… solution qu'il ait trouvée, ç'a été... de partir pour la
+- ce qu'il a fait, et il a peur d'agir. Il se dérobe. L'unique …
+
+solution qu'il ait trouvée, ç'a été... de partir pour la
+
+chasse ! »
 
 Malgré ces dires, la plupart étaient d'avis que le
 … manifeste allait paraître; seulement, il annoncerait que
@@ -1313,13 +1350,13 @@ discussion d'une constitution était renvoyée... à la
 … fin de la guerre!
 
 - Puis il y eut de nouvelles fluctuations. Un instant, à
-. la suite d'un bruit racontant qu'on avait se rendre
+. la suite d'un bruit racontant qu'on avait vu se rendre
 près de Nicolas Witte, Mouraviev, Pobiédonostsev, la
 crainte reparut que le manifeste n'eût pas lieu. En effet,
 ï les trois ministres étaient sortis rayonnants du palais,
 … tandis que Nicolas II, resté seul, s'abimait dans une
 on méditation douloureuse... N'était-ce pas clair?
-Ensuite, un nouveau bruit avait couru: on avait
+Ensuite, un nouveau bruit avait couru: on avait vu
 à le tsar et douze personnes, réunis en conférence extraordinaire, signer un grand papier. Cette fois, c'était le
 
 le mouvement libéral constitutionnel
@@ -1333,9 +1370,13 @@ pour cette date. Mais j'ai des scrupules de quitter
 Pétersbourg en ce moment. Un rédacteur du Pravo m'a
 
 « Restez. Il faut être ici quand paraîtra le manifeste
-et il paraîtra incessamment. »
+et il paraîtra incessamment.
 
-« La publication du manifeste est vraiment trop incertaine pour vous en faire une raison d'ajourner votre
+D'autres me disent : »
+
+«
+
+La publication du manifeste est vraiment trop incertaine pour vous en faire une raison d'ajourner votre
 voyage. D'ailleurs, si l'oukase paraît, il sera aussi intéressant d'en constater l'effet à Moscou qu'à Pétersbourg. La surexcitation des esprits n'y est pas moindre;
 les étudiants y ont eu, eux aussi, dimanche dernier,
 leur journée de manifestation brutalement réprimée
@@ -1367,6 +1408,7 @@ seulement après que l'assemblée eut envoyé à l'empereur, par l'intermédiair
 l'Intérieur, une adresse qui revendique résolument pour
 le pays des garanties constitutionnelles. A un court
 intervalle il était suivi d'un bref communiqué qui en
+définissait mieux lesprit. J'ai, naturellement, voulu
 éprouver aussitôt comment certaines personnes autorisées jugeaient ces deux documents et ce qui leur parais_ sait devoir résulter de l'attitude adoptée par le gouvernement en face du mouvement constitutionnel.
 Le manifeste était attendu avec scepticisme à
 Moscou comme à Pétersbourg. Je dois à la vérité de dire
@@ -1389,8 +1431,9 @@ où les zemstvos sont aujourd'hui constitués. Mieux vaut
 ; mort-née. L'oukase n'arrête rien, dans aucun des sens
 4 du mot: il n'arrête pas ce que le gouvernement veut
 1 faire, et il arrête encore bien moins l'œuvre que l'oppoS sition libérale a entreprise. Cette œuvre se fera plus
-large, plus profonde, quand le zemstvo aura été trans- -
-« Vous savez que le zemstvo est constitué actuellement selon le régime de la réforme réactionnaire
+large, plus profonde, quand le zemstvo aura été transformé. -
+«
+Vous savez que le zemstvo est constitué actuellement selon le régime de la réforme réactionnaire
 d'Alexandre III. La noblesse y jouit de droits si exclusifs qu'elle compose presque à elle seule toutes les:
 assemblées. Il faut espérer maintenant, il faut attendre,
 il faut réclamer inlassablement que le zemstvo admette
@@ -1398,6 +1441,7 @@ non seulement les nobles et les paysans, mais aussi le
 « troisième élément les gens sans propriété foncière.
 à Nous avons le zemstvo de gouvernement, et, auNes: dessous, le zemstvo de district. Nous avons besoin d'une
 unité de zemstvo encore plus petite, un zemstvo pri-:
+maire, en quelque sorte, groupant seulement quelques
 4 communes, mais surtout un zemstvo où seront repré-
 : sentés, avec les nobles et les paysans, les médecins de
 ! campagne, les maîtres d'école, etc., les intellectuels, si
@@ -1407,7 +1451,7 @@ vous voulez, jusqu'à présent tenus à l'écart de toute participation au gouve
 « Le paragraphe 2 du présent oukase nous promet une
 constitution du zemstvo primaire sur cette base. C'est
 la réforme radicale et primordiale à obtenir. Nous
-avons le principe du suffrage universel; au lieu d'une
+avons là le principe du suffrage universel; au lieu d'une
 constitution boiïiteuse et caduque que le gouvernement
 pouvait nous offrir et dont la société eût peut-être
 accepté le piège, nous pourrons fonder, sur le suffrage
@@ -1423,7 +1467,7 @@ une législation fondée sur le principe de l'égalité de
 tous les citoyens devant la loi. Vous savez que les
 paysans forment en Russie 80 o/o de la population. Eh
 bien! jusqu'à présent, 80 o/o des citoyens russes sont
-soumis à une juridiction spéciale, au pouvoir administratif des chefs de districts. Le manifeste d'Alexandre
+soumis à une juridiction spéciale, au pouvoir administratif des chefs de districts. Le manifeste d'Alexandre II
 
 avait pourtant proclamé que les paysans, en même
 
@@ -1457,8 +1501,9 @@ lo, de l'opposition libérale auquel l'oukase fait allusion
 dans ses points principaux, encore que ce soit en termes
 
 fort discrets et sans nous donner de constitution toute
+faite. «
 
-« Chacun me dira que je me contente à peu de frais,
+Chacun me dira que je me contente à peu de frais,
 que l'oukase impérial, avec ses promesses vagues, et
 après tant de promesses vagues, est une pure dérision
 au moment critique que nous traversons. Je réponds
@@ -1480,9 +1525,9 @@ qui doit nous élever jusqu'à la constitution.
 de paroles vagues. Si elles y sont vraiment enfermées,
 
 soyez certain que presque personne ne voudra les y
-voir. Etje serai heureux d'avoir tort, parce que nous
+voir. Etje serai heureux d'avoir eu tort, parce que nous
 arriverons à un résultat identique ou meilleur par d'autres moyens. L'opposition prononcera les mots que le
-gouvernement n'a pas trouver. »
+gouvernement n'a pas su trouver. »
 
 J'ai résumé ici une opinion que les événements confirmèrent presque immédiatement: Deux heures après
 l'entretien que je venais d'avoir, les zemtsi de la
@@ -1492,11 +1537,12 @@ résolution est d'autant plus significative que l'assemblée de Moscou avait ét
 plutôt conservatrice. Le régime de réaction semble bien
 avoir affermi en elle le parti constitutionnel, et, à consulter l'opinion publique à Moscou, il paraît encore bien
 davantage que la journée d'hier y a fait beaucoup de
+libéraux.
 
 la réponse des zemstvos
 L'oukase du 14/27 décembre était attendu avec une
 curiosité défiante par les constitutionnels. Il a donné
-raison aux sceptiques, qui ont la satisfaction de le
+raison aux sceptiques, qui ont eu la satisfaction de le
 4 trouver et de le déclarer aussi creux que le manifeste
 de février 1903. Cependant, il arrivait en pleine session
 de zemstvos, et la grosse question était de savoir quelle
@@ -1516,6 +1562,7 @@ avait suivi l'oukase, qu'ils ne pouvaient présentement
 continuer leurs travaux. Et là-dessus, la séance fut
 levéé au milieu d'une émotion intense. Les 45 venaient
 de relever hardiment le défi jeté par le gouvernement
+au parti constitutionnel.
 Que représentent exactement ces glasnys dans le
 zemstvo provincial de Moscou? L'assemblée comprend
 au total 93 membres dont il est nécessaire de connaître
@@ -1544,7 +1591,7 @@ ne se dérangerait pas facilement pour venir au cheflieu du gouvernement; il acc
 affaires l'intéressent plus directement. Par suite de la
 réforme réactionnaire d'Alexandre III, la noblesse a
 partout la majorité dans les assemblées du district,
-! sauf où il n'y a pas de noblesse, comme dans les gouvernements de Perm, Viatka, Vologda. Autrefois, au
+! sauf là où il n'y a pas de noblesse, comme dans les gouvernements de Perm, Viatka, Vologda. Autrefois, au
 contraire, il y avait beaucoup de paysans dans les as-
 “4 semblées, et il y avait même des assemblées unique-
 -._ ment composées de paysans.
@@ -1563,10 +1610,11 @@ ne pouvait lui faire plus de tort que de manquer le coup
 qu'il voulait porter. Il comptait peut-être attirer à lui et
 stimuler le parti conservateur, terroriser au contraire à
 les libéraux.
-S'il a cette illusion, la désillusion pour lui doit être
+S'il a eu cette illusion, la désillusion pour lui doit être
 grande. L'oukase prometteur le communiqué restrictif font naître partout des libéraux qui s'ignoraient.
 L'effet non voulu, mais immédiat et certain, de ces deux
-documents, être de rendre l'opposition irréconciVa liable, et, sans doute, le parti révolutionnaire plus
+documents, va être de rendre l'opposition irréconciVa liable, et, sans doute, le parti révolutionnaire plus
+actif.
 Qui profitera définitivement de l'excitation actuelle
 des esprits? Le prince Mirski voit déjà tomber la con
 fiance qu'on avait mise en lui; il eût été un héros s'il
@@ -1592,6 +1640,7 @@ privé où chaque gouvernement enverrait 4 délégués de
 glasnys. La journée du 14 à Moscou aura été une journée historique à plus juste titre que celle où fut élaboré à
 Tsarskoïé-Sélo l'oukase impérial, et les libéraux peuvent
 rendre cette justice aux 45, qu'ils ont bien mérité du
+parti constitutionnel.
 l'assemblée de la noblesse de Tver
 De Moscou je suis parti pour Tver. Le zemstvo de la
 province ne doit s'y réunir qu'en février, mais je savais
@@ -1599,13 +1648,14 @@ qu'hier devait s'y ouvrir préalablement l'assemblée de
 la noblesse. Cette assemblée joue depuis longtemps
 dans l'histoire politique intérieure de la Russie un rôle
 De considérable, les nobles de Tver ayant de tout temps
-marché à la tête du mouvement libéral. J'avais me
+marché à la tête du mouvement libéral. J'avais pu me
 convaincre à Moscou et à Pétersbourg que non seulement dans le gouvernement de Tver, mais dans toute la
 Russie on suivrait avec une particulière attention cette
 année les débats de cette assemblée.
 
 le mouvement libéral constitutionnel
 5, On savait que les deux partis, libéral et conserva-:
+teur, allaient s'y trouver aux prises, en forces à peu
 pee près égales. Mais l'intérêt était surtout éveillé par la
 1 rentrée en scène des victimes de la période réactionnaire des dernières années, comme les frères Ivan et
 Michel Pétrounkévitch, Roditchev, Eugène et Serge de
@@ -1642,6 +1692,7 @@ proclamaient la victoire des libéraux.
 La séance de l'après-midi avait été consacrée aux discussions et aux discours. Un membre avait fait adopter
 la division de la question d'une adresse de félicitations
 au tsar pour la naissance du prince héritier et celle des
+résolutions relatives aux réformes politiques. Après
 
 quoi, sur une déclaration significative des orateurs des
 deux partis que l'anarchie et la désorganisation régnaient du haut en bas de la société russe les censervateurs avaient conclu qu'il fallait s'en remettre à l'empereur du soin de rétablir la tranquillité politique par
@@ -1654,6 +1705,7 @@ avec véhémence, en quelques très beaux discours, dont
 le dernier et le plus magistral fut celui de Ivan Pétrounkévitch, que le mal serait seulement conjuré désormais.
 par l'infusion d'un sang nouveau dans les organes politiques du pays, par une satisfaction enfin accordée aux
 demandes impérieuses de la société: représentation et
+constitution.
 
 A sept heures, les membres avoués du parti libéral se
 réunissaient en un diner à l'Hôtel Central, pour y discuter le texte des propositions qu'ils devaient soumettre
@@ -1682,7 +1734,7 @@ résolut cependant de réduire les propositions à deux:
 
 éluder, mais aussi brève que possible, et une seule réso-
 
-) lution exprimant catégoriquement le vœu d'une repré-
+) lution exprimant catégoriquement le vœu d'une représentation nationale.
 
 A dix heures, en séance, la première bataïlle s'en-
 
@@ -1783,6 +1835,7 @@ roi proche en proche, qu'il est désormais possible, et
 où Tver; dans tous les zemstvos de province, de par leur
 : composition, c'est elle qui aura à la soutenir contre
 1 une fraction absolutiste. Le problème est maintene nant nettement posé, et la solution ne saurait en être
+lointaine.
 
 A mon retour à Pétersbourg, on parle beaucoup de
 l'adresse au tsar et de la résolution votées à Tver. On
@@ -1815,11 +1868,13 @@ exprimés, et avais-je rêvé en entendant, à Tver même,
 
 le mouvement libéral constitutionnel
 1 libéraux au tsar, réellement votée dans la séance du
+Je l'ai, et en voici le texte exact :
 L'assemblée provinciale de la noblesse de Tver est heu-
 4 reuse d'apporter à Votre Majesté Impériale et à L. L. Ma-:
 jestés les Impératrices, ses loyales félicitations à l'occasion
 à de la naissance du prince héritier, événement joyeux pour
 toute la Russie, et exprime son désir que l'illustre nouveaugrandisse pour la prospérité et le bonheur de notre
+chère patrie.
 Il y on le voit, de la marge entre les deux textes.
 Celui qui nous avait été communiqué par l'agence est
 tout simplement le texte présenté par le parti conservade teur, et qui n'a point été voté.
@@ -1831,7 +1886,7 @@ le Banquet des Décabristes à Saint-Pétersbourg
 É nis dans un lieu public, nous
 nous regardons avec méfiance... Si.quelqu'un veut parler politique, il baisse la voix à
 en prenant un air mysté- de
-.
+rieux. » .
 Je pense à cette phrase de Dostoïevski. J'y pense
 parce qu'il est très naturel d'être frappé du contraste
 Dostoïevski. Ma Défense (1849), mémoire écrit pour se disculkper après son arrestation lors de la prétendue « conspiration de
@@ -1844,7 +1899,7 @@ mieux sentir, rien ne donne une image plus vivante et
 plus caractéristique de l'effervescence actuelle que le
 spectacle d'un de ces grands banquets politiques où À
 s'exprime dans toute sa violence l'opposition acharnée
-au régime autocratique; et aucun banquet n'a être
+au régime autocratique; et aucun banquet n'a pu être
 
 aussi significatif que celui qui fut donné il y a quelques
 
@@ -1862,8 +1917,8 @@ La salle: longues rangées de tables servies. Rien dans
 4 la décoration générale qui se rapporte à la réunion de ce
 soir. Dans le fond, une scène, dont le rideau est fermé, Au
 bout de la première table, à gauche de la porte d'entrée,
-un pupitre sur un degré. C'est que parleront les orateurs.
-Près de s'asseoient le président du banquet (Kédrine,
+un pupitre sur un degré. C'est là que parleront les orateurs.
+Près de là s'asseoient le président du banquet (Kédrine,
 avocat, conseiller municipal) et les membres du bureau. La
 salle se remplit rapidement. Le président frappe quelques
 
@@ -1881,7 +1936,9 @@ même sort. Il faut s'étonner surtout que des arrestations n'y aient
 1) pas été opérées. C'était le matin même, en effet, qu'avaient paru
 
 loukase et le communiqué de l'empereur. « Mais où donc était la
-police? » disent les réactionnaires. Elle m'était pas dans la salle, —
+police? » disent les réactionnaires. Elle m'était pas dans la salle,
+
+au moins en uniforme ! —
 
 le mouvement libéral constitutionnel
 coups. Il dit qu'à la porte se trouvent beaucoup d'étudiants
@@ -1899,7 +1956,9 @@ appétit. Le banquet commence. On sert du thé à volonté.
 
 Quelques-uns prennent du soda. Mais d'autres se font servir du champagne. Je pense aux étudiants debout contre
 
-les murs, et qui n'ont payer l'écot de trois roubles.
+les murs, et qui n'ont pu payer l'écot de trois roubles.
+
+Il y a naturellement des incidents. Il nous en arrive un à
 
 nous-mêmes. Une dame avait gardé deux places pour une
 
@@ -1939,12 +1998,13 @@ Roi veux blancs, air sympathique. Il confirme les résolutions
 Sa Après lui, le correspondant d'un journal russe en Mand- (
 chourie vient raconter ce qu'il a vu. Il lit une interminable
 : correspondance littéraire sur les événements d'Extrème-
+Orient.
 
 Une femme écrivain déclare qu'il y a dix mois elle avait
 prévu, prédit, écrit tout ce qui est arrivé; on l'aurait bien
-si son livre n'avait pas été interdit par la censure. Elle À
+vu si son livre n'avait pas été interdit par la censure. Elle À
 
-. trouve parfait qu'il y ait des milliers de tués, parce que
+. trouve parfait qu'il y ait eu des milliers de tués, parce que
 cela ouvrira les yeux aux autres.
 
 Un écrivain parle contre la guerre « criminelle ».
@@ -2006,17 +2066,20 @@ agitent l'opinion. À
 : On m'a fait remarquer que beaucoup d'écrivains qui assis
 taient au banquet du 3 décembre ne sont pas venus au banquet des Décabristes. Par exemple Vladimir Korolenko,
 Gorki. Peut-être n'est-ce pas fortuit. Peut-être désapprouventils au point de vue tactique une manifestation contre la
+guerre.
 Le lendemain du banquet j'ai appris que, peu après mon
 départ de la salle, l'assemblée, comprenant 780 écrivains,
 avocats, médecins, étudiants, etc., avait voté à l'unanimité
 un ordre du jour demandant la cessation de la guerre,
 ; et, à cet effet, la convocation immédiate d'une assemblée
+constituante.
 l'esturgeon du gendarme
 J'ai rencontré aujourd'hui un ami russe que je sais
 à généralement bien renseigné. La première chose que je
 
 ! lui demande, c'est si l'on n'a encore arrêté personne
 après le banquet des Décabristes.
+me dit-il,
 mais il ne faut plus s'étonner de rien. Le
 gouvernement est si indécis, si affoléqu'il persécute un peu
 au hasard. Et puis, il a peut-être d'autres soucis que nous
@@ -2065,7 +2128,7 @@ ne qu'il n'en est pas un maintenant qui ne demande un mini-
 de réformes. Parmi les premiers on ne s'étonne pas
 È trop de voir les zemstvos faire de hardies réclamations ponee litiques. Mais n'est-il pas significatif que les maréchaux de
 la noblesse même, réunis à Moscou il y a quelques semaines,
-aient envoyé eux aussi à l'empereur une adresse condamnant la bureaucratie et réclamant des garanties poli-
+aient envoyé eux aussi à l'empereur une adresse condamnant la bureaucratie et réclamant des garanties politiques ?
 Ce ne sont pas seulement, vous le voyez, les corps professionnels qui font de l'agitation. Le trouble, le mécontentement se manifestent partout, dans tous les organes, dans
 toutes les classes de la société. Tout ce qui ne vit pas du
 régime actuel est contre le régime actuel. Vous parliez du
@@ -2083,7 +2146,7 @@ médecins sur l'état sanitaire de Saint-Pétersbourg, un orape teur s'est fait 
 
 listes ont été dépassées. Les trois cents médecins présents
 : ont bien voté une résolution contre l'état politique actuel
-qui est l'expression de l'opinion libérale. Mais il y a aussi
+qui est l'expression de l'opinion libérale. Mais il y a eu aussi
 … un discours violent d'un médecin démocrate socialiste, et
 un autre d'un ouvrier qui demandait la République. A la fin
 du banquet, les démocrates socialistes sont entrés dans la;
@@ -2103,7 +2166,7 @@ russe que de se croiser les bras.
 la méthode des avertissements aux journaux, mais timide-
 … ment, avec une sorte de honte. On ne distingue pas toujours
 très bien pourquoi un article vaut à son journal un avertisN sement, pourquoi tel autre, aussi hardi, passe inaperçu. Tel
-. journal libéral a été puni de l'interdiction de vente au numéro, mais cette mesure n'a pour lui comme conséquence
+. journal libéral a été puni de l'interdiction de vente au numéro, mais cette mesure n'a eu pour lui comme conséquence
 … qu'une recrudescence fantastique d'abonnements. Tel autre
 Ron été suspendu, mais il a reparu sous un autre titre, rédigé
 … par les mêmes écrivains, acheté par le même public. Le système des demi-mesures est sans effet, et celui des mesures
@@ -2138,6 +2201,7 @@ poisson en vente au profit des prisonniers politiques.
 La livre coûtait un bon prix, mais tous les libéraux
 voulurent goûter au poisson du gendarme libéral. On
 À vendit la queue et la tête. Ce poisson devenait un symbole de la pénétration des idées libérales parmi le
+peuple russe.
 
 l'impression à Saint-Pétersbourg après la chute
 de Port-Arthur
@@ -2180,7 +2244,7 @@ Ils ne croyaient pas, et dans leur quartier on ne croyait
 a pas aux lignes imprimées. Ils avaient une raison très
 forte de se défier: les dépêches annonçaient que la for-
 
-ù teresse se serait rendue; « des Russes ne se rendent
+ù teresse se serait rendue; or « des Russes ne se rendent
 
 - pas, et s'ils l'ont fait une fois, s'ils ont abandonné
 
@@ -2202,7 +2266,7 @@ noter, c'est que la capitulation n'a provoqué de joie
 
 chez personne, même chez ceux qui la souhaitaient.
 
-: Sans doute, chacun y a bien immédiatement ce qu'y
+: Sans doute, chacun y a bien vu immédiatement ce qu'y
 gagnait la cause de la paix et ce qu'y perdaïît legouvernement, mais ce qui a impressionné davantage, c'est le
 
 4 récit des souffrances atroces des assiégés pendant les
@@ -2224,13 +2288,13 @@ pour le bien relatif qu'apporte la capitulation. Elle
 
 sauve 20.000 vies russes, elle met fin à des souffrances
 infernales; c'est le raisonnement et le sentiment très
-simples que j'ai tout d'abord exprimer par tous,
+simples que j'ai vu tout d'abord exprimer par tous,
 quand on a connu la vérité. Chez ceux même qui ne
 voulaient pas croire à la reddition, le sentiment a
 changé dès que le doute ne leur a plus été possible et
-qu'ils ont de quelles illusions on les abusaiït en leur
+qu'ils ont su de quelles illusions on les abusaiït en leur
 assurant que Port-Arthur pouvait tenir encore trois
-mois, peut-être six. Nulle part je n'ai de consternation pour l'atteinte portée au prestige de la Russie,
+mois, peut-être six. Nulle part je n'ai vu de consternation pour l'atteinte portée au prestige de la Russie,
 d'appréhension pour les conséquences pratiques immédiates de la chute de la forteresse. La simple compassion humaine a vraiment été chez tous plus forte que
 tout sentiment politique ou patriotique.
 
@@ -2281,6 +2345,7 @@ d'une pareille accusation; les témoignages manquent.
 , ù puisque les officiers survivants vont revenir de Port:
 Arthur; nous aurons alors l'explication de ce mystère
 le sur lequel il est, jusque-là, moralement interdit de se
+prononcer.
 Un autre mystère qui commence à préoccuper l'opi-
 Ê nion, ce sont les intentions prochaines de l'armée japonaise. On est mal renseigné sur ses mouvements. Un"
 officier me déclarait récemment qu'il était peu vraisemdé: blable que les Japonais s'aventurassent au-delà de”
@@ -2306,13 +2371,17 @@ ont accepté la continuation vigoureuse parce qu'il y
 Mavait à soutenir ou à venger l'honneur de la Russie,
 sentent leur foi fortement ébranlée. Je ne parle pas de;
 ceux qui voient dans la guerre une bonne action ou une EUR
-. A tout prendre, donc, il n'y a pas à se dissimuler com-
+affaire ; je n'ai pas eu l'occasion d'en rencontrer. .
+A tout prendre, donc, il n'y a pas à se dissimuler com-
 . bien la guerre est impopulaire et quelles angoisses elle a.
-… Quelqu'un m'a dit: « Jusqu'ici nous n'avons pas remporté une victoire! A qui la fante? Nous, nous disons: "4
+crée en Russie. …
+Quelqu'un m'a dit: « Jusqu'ici nous n'avons pas remporté une victoire! A qui la fante? Nous, nous disons: "4
 “Aux ministres! Mais le peuple commence à dire: A
-Empereur, qui fait une guerre injuste. »
+Empereur, qui fait une guerre injuste.
+Un paysan de la campagne de Moscou disait, il y a »
 quelques jours: « Oui, oui... On a bâti la maison surla #4
 terre du voisin. Et on s'étonne, après, qu'il y ait des
+es alentour! »
 MACA cela il faut ajouter les souffrances pitoyables, le 2 A
 méco ntentement, les témoignages accablants des solle mouvement libéral constitutionnel « dats blessés qu'on renvoie dans leurs foyers. On leur
 donne 20 kopeks par jour, et une de pain coûte
@@ -2368,7 +2437,7 @@ faits vous donneraient un démenti assez inquiétant.
 
 Vous apprendriez que les désertions se sont multipliées,
 et vous verriez peut-être comment on emprisonne préalablement, à plusieurs, dans des cachots trop étroits,
-ceux qu'on bientôt envoyer soutenir en ExtrêmeOrient l'honneur des armes russes. Les Polonais ne
+ceux qu'on va bientôt envoyer soutenir en ExtrêmeOrient l'honneur des armes russes. Les Polonais ne
 tiennent nullement à la gloire qu'on leur impose, d'avoir
 fourni jusqu'à présent 24 o/o des troupes mobilisées,
 quand ils représentent au plus 5 o/o de la population
@@ -2378,7 +2447,7 @@ Il n'y a pas si longtemps que Moscou elle-même a le
 
 ni;'upiat le mouvement libéral constitutionnel
 De spectacle d'un régiment révolté qui battit ses officiers,
-et qu'on dut cerner dans la gare à grand renfort de
+or et qu'on dut cerner dans la gare à grand renfort de
 1 ï troupes de police pour venir à bout de la rébellion. Il y
 Le: Ne eut, dans l'affaire, un soldat tué et plusieurs blessés.
 Ces exemples, et d'autres qu'on pourrait citer, en disent
@@ -2406,6 +2475,8 @@ Le problème constitutionnel inquiète tellement les
 1 - Russes à l'heure actuelle qu'ils s'attarderont moins que
 
 nous, on peut en être sûr, à l'épisode de Port-Arthur, si RAR
+
+douloureux et si grave qu'il soit.
 
 ils 7" S'y Drorent déjà que y trouver une à
 
@@ -2465,11 +2536,11 @@ pas complètement. Il touche assez souvent du doigt la
 réalité pour que sa défiance soit peu à peu mise en
 éveil. La mobilisation vide peu à peu les villages; les
 ‘ie jeunes partent et ne reviennent pas.
-Mais ce qu'ils écrivent de Mandchourie est singulière-
+VA Mais ce qu'ils écrivent de Mandchourie est singulière-
 À ment significatif; là-bas, mieux que dans leurs cam-
 ‘re pagnes, ils comprennent l'inutilité de cette guerre. Ils
 voient que la Mandchourie est un pays peuplé, qui ne
-peut admettre de nouveaux habitants; ce n'est pas
+peut admettre de nouveaux habitants; ce n'est pas là
 qu'on pourra leur donner des terres. Ils demandent
 alors à ceux qui sont restés en Russie de les renseigner
 sur la guerre intérieure; eux aussi sont inquiets de la
@@ -2521,7 +2592,7 @@ A la mort de Plehve laissa la Russie pendant quatre mois.
 : M. Witte a lutté pour l'oukase; M. Witte a obtenu l'ou-
 
 1% kase. Très bien. De résulte que M. Witte est devenu
-la figure dominante du moment, le maître de la poliNi tique qui se faire. « Qu'est le comité des ministres?
+la figure dominante du moment, le maître de la poliNi tique qui va se faire. « Qu'est le comité des ministres?
 ‘Fe Rien. Que doit-il être? Tout s'est-il dit pendant les
 mois où il rongeait son frein, supportant mal d'être muni
 Le d'un beau titre inutile et investi d'une sinécure à ses
@@ -2548,11 +2619,11 @@ D. de vouloir et de réagir en face de lui. M. Witte a une
 : 10 même du ministre. Mais aujourd'hui les circonstances
 sont telles que l'empereur ne peut pas se dérober:.en
 
-face des partis qui s'organisent et qui élèvent la voix, il
-… faut agir. Il faut au gouvernement un ministre de l'Intérieur qui, par son initiative et son énergie, ramène dans nALt » politique une stabilité fort compromise. Le système si
+face des partis qui s'organisent et qui élèvent la voix, il pu …
+faut agir. Il faut au gouvernement un ministre de l'Intérieur qui, par son initiative et son énergie, ramène dans nALt » politique une stabilité fort compromise. Le système si
 Plehve ayant fait banqueroute, l'empereur a été entraîné
 fatalement à accepter le système Witte.
-Pendant l'entr'acte, nous avons sur la scène le
+Pendant l'entr'acte, nous avons vu sur la scène le
 prince Sviatopolk-Mirski. Qu'on ne s'y trompe pas: ce À
 passage au pouvoir d'un honnête ministre libéral a fait
 le jeu de M. Witte. CÇ'aura été une transition que celuici jugeait nécessaire pour transformer en certitude la
@@ -2564,6 +2635,7 @@ Vilna, il fit venir à sa rencontre, en wagon, le gouverneur
 a de cette ville, le prince Mirski. Il obtint son acceptation, et quelques jours après c'était lui qu'il présentait
 comme candidat à l'empereur. Le prince Mirski avait
 une réputation excellente et pas d'ennemis; l'empereur
+accepta.
 Si le prince Mirski prit son rôle au sérieux, il doit
 à être amèrement désillusionné. On me rapporte que
 M. Witte aurait dit lui-même dans une conversation que
@@ -2573,7 +2645,7 @@ peut être certain qu'il l'a pensé; et puisqu'il avait le
 choix au mois d'août pour désigner le successeur de
 : Plehve, on peut supposer sans lui faire injure que, s'il
 il ne s'est pas proposé lui-même immédiatement, il ne s'est
-pas non plus oublié et a proposer un candidat qui ne
+pas non plus oublié et a su proposer un candidat qui ne
 Dour pas à l'avenir ses propres services inutiles,
 
 le mouvement libéral constitutionnel
@@ -2582,7 +2654,7 @@ M. Witte, qui a fait en un seul jour le crédit du prince.
 Mirski à la cour, a mis ensuite quelques mois àleruiner!
 insensiblement. En réalité, le jeu s'est trouvé plus dangereux que M. Witte ne s'y attendait. La poussée libé-
 
-: rale a tout d'un coup été si forte en Russie, qu'il a
+: rale a tout d'un coup été si forte en Russie, qu'il a pu
 craindre de la voir donner au prince Mirski une force
 
 À suffisante pour se maintenir. Il fallait à M. Witte une:
@@ -2615,6 +2687,8 @@ se laissa quelque temps ballotter entre toutes les influ-
 échapper au problème. Il retrouvait au milieu de sa
 famille les mêmes divergences d'opinion que parmi ses
 
+ministres.
+
 S'il faut en croire un adjoint personnel de l'empereur,
 la question fut même discutée dans une sorte de conseil
 
@@ -2635,7 +2709,7 @@ le sort de Louis XVI. »
 L'empereur écouta, — et ne résolut rien. Il entendit:
 ensuite le conseil des ministres et il consulta en outre
 chacun d'eux séparément. Le plus habile devait être le
-plus fort. Ce fut Witte. Soutenu par lui, Nicolas finit
+plus fort. Ce fut Witte. Soutenu par lui, Nicolas II finit
 par retrancher du paragraphe 2 le principe constitutionnel défendu par le prince Mirski.
 
 Les choses en sont là. La conclusion de tout le mouvement constitutionnel des trois derniers mois, c'est qu'il
@@ -2668,6 +2742,7 @@ a vous propose.
 ministres à élaborer cette loi.
 à — À qui cela revient-il donc?
 a — À des représentants élus par le peuple, par les à
+zemstvos.
 ù — L'idéal est le même, et nous y atteindrons plus à
 — Vous n'y atteindrez pas. Ce ne sont pas des indi-;
 vidus, ministres ou autres, qui réaliseront l'idéal constide — Ne pensez-vous pas que d'autres acceptent ce que
@@ -2712,7 +2787,7 @@ A Ainsi, attendons ce que feront, d'une part le comité
 le mouvement libéral constitutionnel
 laisse à prévoir, nous pourrions bien être à la veille de
 graves événements. On annonce que le prince Mirski
-se retirer d'un gouvernement où il n'a plus que faire,
+va se retirer d'un gouvernement où il n'a plus que faire,
 et que, s'il ne l'a pas fait plus tôt, c'est qu'on a voulu
 sauver les apparences, et qu'on n'a point voulu le présenter comme une victime de l'oukase. M. Mouraviev,
 malade, — et déçu, — briguerait un poste d'ambassadeur dans le Midi. M. Witte serait et resterait maître
@@ -2735,7 +2810,10 @@ n'imagine pas combien un correspondant est tenté d'ac-
 événements dont ils sont le signe.:
 On arrive à se persuader que les événements existent
 pour les télégrammes, et non les télégrammes pour les
+événements.
 Aujourd'hui, en vertu de la vitesse acquise, je me
+
+à LOISIRS DE FIN D'ANNÉE
 
 suis encore laissé aller à expédier un télégramme qui
 n'était pas bien nécessaire. Ne trouvant pas dans le
@@ -2770,13 +2848,14 @@ ceinture claire à broderies. Dans les rues, en temps orle mouvement libéral co
 5 dinaire, on ne les voit qu'assis en avant de leur léger traipa peau, nonchalamment accoudés sur le large rebord en
 : cou de cygne. La nuit, on les trouve souvent endormis
 ! dans cette pose, sous la neige qui tombe et les recouvre
+doucement.
 Leur figure est généralement claire et maigre, avec
 des yeux transparents, un nez mince, droit et court, une
 barbe fine et souple. Tous ces caractères sont accentués
 
 FES par une énorme toque de fourrure à large bord et à fond
 
-de cuir ou d'étoffe de couleur. Ils vous apostrophent
+pu de cuir ou d'étoffe de couleur. Ils vous apostrophent
 
 1 14 vivement en vous lançant des œillades interrogatives.
 
@@ -2796,6 +2875,7 @@ qui peut les renvoyer à leur village, car presque tous
 Ê bourg. Ils sont pauvres et ils ne s'enrichissent pas, car
 il n'est pas nécessaire d'être riche pour prendre un trai-
 ) neau et on leur fait faire une longue course pour vingt
+kopeks.…
 Ô Mon isvochtchik a pris par la Ligovskaïa qui coupe la à
 APE perspective Nevski à la gare de Moscou. Je vois l'éter-
 4 nelle file de trente ou quarante gros traîneaux, chargés
@@ -2843,7 +2923,7 @@ De l'autre, emprisonnés dans la glace, des chalands
 imposantes. Bien qu'il y en ait par endroits une
 vingtaine amarrés côte à côte, cette flotte n'occupe
 qu'une insignifiante partie de la largeur du fleuve. C'est
-qu'on rassemble et qu'on débite une grande partie
+là qu'on rassemble et qu'on débite une grande partie
 ‘du bois de chauffage nécessaire à l'énorme consommation de Pétersbourg. Au milieu du fleuve il y a des
 É scieurs de glace au travail: les uns sont montés sur une
 petite banquise détachée qu'ils fragmentent; les autres,
@@ -2851,13 +2931,16 @@ petite banquise détachée qu'ils fragmentent; les autres,
 champ de glace des blocs transparents d'un mètre
 d'épaisseur qui étincellent au soleil...
 Notre traîneau a couru près de deux heures. Je n'ai pas
-la fin de Pétersbourg. Il me reste dans l'esprit la
+vu la fin de Pétersbourg. Il me reste dans l'esprit la
 grande et impressionnante image de cette Néva dont
 j'ai traversé à trois ou quatre reprises les bras gigantesques. Mon isvochichik me reconduit à la perspective
+veux entrer.
+Il n'y a pas de service religieux, mais il y a du monde,
 des dévots et des visiteurs, et plus de dévots que de
 visiteurs. Les icônes de Kazan sont célèbres et véné-
 ; rées. Je vois comme on leur brûle des cierges. Les gens;
 3 s'en vont doucement, humblement, les allumer et les
+poser.
 Une femme du peuple, les yeux fermés, fait des révérences d'une amplitude inquiétante, s'inclinant d'abord
 presque jusqu'à terre, puis renversant la tête en ar-
 : rière; ensuite, elle se jette à genoux et, à plusieurs
@@ -2871,7 +2954,7 @@ celle-ci joue un mauvais tour à son chapeau, dont le
 large bord se prête mal au baisement des icônes. La
 jeune dame ne s'en émeut point. Elle se place derrière
 un pilier, enlève les épingles de son chapeau et se
-Maintenant, vient vers la vierge un général. Je l'ai;
+Maintenant, vient vers la vierge un général. Je l'ai; vu
 entrer, il y a un quart d'heure, avec un énorme paquet
 de petits cierges à la main. IL a fait lentement le tour
 de l'église, n'oubliant aucune icône, ne faisant tort à aucune ni d'une révérence, ni d'un baiser, ni d'un cierge.
@@ -2904,6 +2987,7 @@ Eat un avertissement, une suspension ou une interdiction -
 LES de vente au numéro; il a vu, dans la journée, différentes
 44 personnes qui l'ont renseigné, l'une sur ce qui se passe
 UNS à la cour ou dans les ministères, l'autre sur ce que l'on
+Dur, a dit à la Douma, au Palais de Justice ou à l'Université,
 “4 À une troisième sur ce qui se fomente dans les milieux
 Lie révolutionnaires. Jusqu'à quatre heures du matin, il
 1° pourra échanger les résultats de son expérience per-
@@ -2956,6 +3040,8 @@ rien tenir. Il donne sa démission.
 
 — Mais sans doute. Il devient gouverneur du Cau-
 
+case. »
+
 On vous a dit, avec la même assurance, qu'au fameux
 
 - conseil de Tsarskoïé Sélo, Mouraviev avait présenté lui
@@ -2965,6 +3051,7 @@ On vous a dit, avec la même assurance, qu'au fameux
 le mouvement libéral constitutionnel
 jour même où se tint le conseil, mais huit jours auparavant. Puisqu'on ne voulait pas appliquer franchement;
 le principe autocratique, le ministre de la Justice se
+retirait.
 Et lui aussi, que devenait-il? Le savait-on?
 Mais parfaitement! Mouraviev était nommé ambassadeur à Vienne, poste qu'il avait toujours ambitionné,
 et où beaucoup le voyaient partir sans regret. Quant à
@@ -2972,8 +3059,9 @@ son successeur au ministère de la Justice, c'était le
 sénateur Koni, un des hommes les plus éclairés de la
 4 société pétersbourgeoise, et en même temps un homme
 bon, humain, intègre, — ce qui ferait une appréciable et
+agréable diversion.
 Notez maintenant que le conseil de Tsarskoïé Sélo a
-, lieu, que l'oukase a été publié malgré Mouraviev et
+eu , lieu, que l'oukase a été publié malgré Mouraviev et
 ; que Mouraviev est tout de même, aujourd'hui encore, le
 ministre très puissant de la justice russe. « Il voulait
 me manger, et c'est moi qui l'ai mangé aurait dit un
@@ -2981,7 +3069,8 @@ me manger, et c'est moi qui l'ai mangé aurait dit un
 ajouté devant moi: « En réalité, c'est Witte qui a
 mangé tous les autres! » C'est possible; mais les uns
 et les autres, mangeurs et mangés, sont toujours au
-« Il paraît. On dit. Le bruit court... » Oui, les bruits
+pouvoir. «
+Il paraît. On dit. Le bruit court... » Oui, les bruits
 courent et il en court tant, et ils courent si vite, qu'ils
 se chassent les uns les autres. Les événements sont
 noyés dans un océan de « on dit ». Comment faire la
@@ -3075,15 +3164,17 @@ pyrotechnie. IL est temps que la pyrotechnie entre en
 commenté. Le tsar vient de faire un voyage dans le
 Sud. On a fait sauter, par erreur, le train qui suivait le
 sien, et sur la ligne on a trouvé, en plusieurs endroits, ne
-… des paquets de dynamite. » Un troisième ajoute: «
-mal, même dans l'armée, même dans la garde, où
+… des paquets de dynamite. » Un troisième ajoute:
+va « mal, même dans l'armée, même dans la garde, où
 … l'on est très mécontent dela capitulation de Port-Arthur.
 Une révolution de palais est très possible. L'impératricemère préfère à l'empereur son frère le grand-duc Mi-
 chel; et puis, elle n'aime pas sa belle-fille. C'est comme
 en Serbie. Il faut tout craindre, surtout les pires évé-
+‘à nements. »
 Tels sont les bruits qui courent, sinistres ceux-là. »
 … Fondés jusqu'à quel point? C'est bien difficile à dire.
 Mais ils se répandent, et l'opinion en a absolument
+besoin.
 je Il y en a qui sont plus gais en même temps que plus
 ._ imprévus. Je note celui-ci, qui est bien propre à carac-
 . tériser un état des esprits en ce moment: La demande
@@ -3110,7 +3201,7 @@ style télégraphique? Ceux qui en lisent à Saint-Pétersbourg le texte intégr
 
 , Rojdestvenski. Eux aussi, voudraient bien s'en tirer par
 
-; un: « Compris. tout bien! » maïs c'est en vain
+; un: « Compris. tout va bien! » maïs c'est en vain
 
 à qu'ils se cassent la tête: de la confusion prétentieuse
 
@@ -3154,6 +3245,7 @@ Vladimir de construire un édifice. Quand il sera prêt,
 la nation aussi sera prête pour la Constitution. » (1)
 Ainsi, bonne nouvelle! Le tsar songe à construire un
 palais des Représentants! La Constitution n'est pas
+loin.
 
 En l'attendant, nous subissons la trêve de Noël. Pen-
 
@@ -3172,6 +3264,7 @@ A se ere l'ordre du jour. Les zemstvos ne font plus parler d'eux;
 Wie le comité des ministres ne fait pas encore beaucoup
 parler de lui. Dans huït jours, on discourra sans doute
 au tout autant, mais on agira, espérons-le, un peu plus.!
+RAA 7e.
 Tout est si indécis pour le moment dans la conduite
 A du gouvernement, qu'on ne sait trop à quoi s'attendre. À
 ‘Le Quelqu'un m'a dit: « J'aimais mieux Plehve; avec lui,
@@ -3186,11 +3279,15 @@ Les ouvriers de l'usine Poutilov, prenant fait et cause;
 pour quatre des leurs récemment congédiés, se sont mis
 aujourd'hui en grève. L'usine, — une fonderie d'acier, — LE
 occupe 12.500 ouvriers. Le travail y est complètement "0
+suspendu.
+autre grève.
 Le. Les ouvriers de la Société franco-russe, au nombre de
 3.000, se mettent en grève à leur tour, par solidarité:
 … avec les ouvriers de l'usine Poutilov, et sous l'influence?
 . de l'Union russe ouvrière, dont les uns et les autres;
-. Les démarches des grévistes près de la direction de
+font partie.
+autres grèves à .
+Les démarches des grévistes près de la direction de
 … l'usine Poutilov étant restées infructueuses, les ouvriers
 … ont tenu lundi et mardi des réunions très agitées. Toujours sous l'action de l'Union russe ouvrière, le mouvement gréviste prend des proportions inattendues. Au- à
 jourd'hui se joignent à la grève les ouvriers de plusieurs
@@ -3239,6 +3336,7 @@ de l'empereur, ni Witte, n'assistaient à la cérémonie. À
 Michel est très aimé dans la garde et limpératrice ï ion.
 douairière le préfère à son frère, comme plus énergique.
 _L'attentat est peut-être le résultat d'une intrigue de
+palais. »
 Attentat ou accident, l'impression a été profonde sur SA
 l'esprit de l'empereur. C'est la première fois de la
 saison que le tsar venait à Saint-Pétersbourg. Il se A
@@ -3258,7 +3356,7 @@ de manifestants ont parcouru les faubourgs en fermant;
 toutes les usines; cet après-midi ils se sont répandus
 par groupes dans la ville, entraînant ou contraignant LA
 les ateliers à se mettre en grève.
-Je n'ai que des gens pleins de stupéfaction ou à
+Je n'ai vu que des gens pleins de stupéfaction ou à
 d'angoisse. Qui donc s'attendait, en quelques jours,
 à une grève générale? Qui parlait de l'Union russe
 ouvrière? Qui connaissait ce Gapone dont tout le
@@ -3266,16 +3364,18 @@ ouvrière? Qui connaissait ce Gapone dont tout le
 avertis ont commencé à s'inquiéter de lui avant-hier;
 quelques-uns se demandaient hier s'il ne fallait pas aller
 l'entendre; et aujourd'hui, beaucoup se sont rendus aux.
-meetings des faubourgs, où l'on sait qu'est le centre
+meetings des faubourgs, là où l'on sait qu'est le centre
+de la mystérieuse et formidable agitation.
 soir un rédacteur de journal qui revenait d'une de ces
 réunions. Il ne me cache pas son émotion et son
-enthousiasme. Il me dit qu'il a les ouvriers très
+enthousiasme. Il me dit qu'il a vu les ouvriers très
 calmes, mais pleins de résolution. Ils ont une foi
 entière en Gapone. Ils veulent aller dimanche avec
 lui présenter au tsar une pétition. « IL est certain
 qu'ils iront. Ils seront 100.000, 150.000, je ne sais pas.
 Ce soir il y a 87.000 grévistes. Demain toutes les
 usines, tous les ateliers seront fermés, tous, absolument
+tous. »
 J'ai rencontré une jeune femme qui organisait pour!
 lundi une conférence clandestine d'un avocat sur les
 troubles anti-juifs de Homel, dont le procès, actuelle- 1]
@@ -3284,7 +3384,7 @@ il y a quelques jours. Elle n'y songe plus. Elle me dit:
 « Comme cela paraît insignifiant aujourd'hui, n'est-ce
 pas? Qui sait ce qui se passera d'ici lundi? »
 
-J'ai voulu voir un ami russe qui, lui aussi, a se renk dre aux faubourgs. Je suis allé chez lui vers neufheures,
+J'ai voulu voir un ami russe qui, lui aussi, a dû se renk dre aux faubourgs. Je suis allé chez lui vers neufheures,
 mais il n'était pas encore rentré. J'ai trouvé sa femme
 très inquiète, se demandant à quelle heure de la nuit il
 reviendrait, — ou s'il reviendrait, car, en de pareilles
@@ -3293,7 +3393,7 @@ A dix heures du soir, j'ai traversé en traîneau tout Pé-
 tersbourg pour aller, dans le lointain faubourg de
 Péterbourgskaia, voir des étudiants démocrates socialistes que je connais et pour qui, je le sais, les questions
 ouvrières sont le plus grand intérêt de leur vie. Deux
-d'entre eux sont mariés et habitent ensemble un appartement et modeste, comme il convient à des hommes
+d'entre eux sont mariés et habitent ensemble un appartement nu et modeste, comme il convient à des hommes
 quine veulent s'attacher à rien, qui prévoient la possibilité d'être arrachés brutalement à leur milieu. Il faut
 toujours être prêt à partir m'a dit un jour l'un d'eux. Ce
 n'est pas pure hypothèse. Il y en a un qui revient de Sibérie où il a été exilé trois ans à la suite des troubles de
@@ -3306,6 +3406,7 @@ graves, très sympathiques. D'ailleurs, ils ne sont pas le
 moins du monde indécis. Ils connaissent leur devoir.
 …_. Un mouvement gréviste, d'où qu'il vienne, n'est pas
 pour les effrayer. Dimanche ils accompagneront le
+peuple.
 Nous travaillons ensemble une bonne partie de la
 nuit.
 
@@ -3347,6 +3448,7 @@ solidarisant avec leurs camarades, ils cessèrent complètement le travail lundi
 celle-ci qui organisa le mouvement, conduite par son
 président, le prêtre Georgi Gapone, déjà très influent
 . près des ouvriers, et aujourd'hui très populaire et très
+puissant.
 
 Sous la présidence de Gapone, une délégation de dix
 ouvriers vint trouver, lundi, la direction de l'usine, pour
@@ -3364,6 +3466,7 @@ besoins des ouvriers, sincèrement, sans donner de fausses
 2° Une commission se réunira, formée à nombre égal pour
 
 les deux parties, de délégués ouvriers et de représentants
+de l'usine ;
 
 3° Les délégués seront inviolables et assurés contre toutes
 les représailles de l'administration;
@@ -3376,13 +3479,15 @@ Vinspecteur du travail;
 5* Personne n'aura à souffrir en raison de la grève, ni
 à présentement, ni après la reprise des travaux, et tous les
 . ouvriers toucheront leur salaire intégral.
+III .
 
-. le soulèvement ouvrier
+le soulèvement ouvrier
 Quant au programme des réclamations des ouvriers,
-voici les points principaux qui étaient soumis à la com-
+voici les points principaux qui étaient soumis à la commission :.
 1° Travail de huit heures par jour; À Les prix pour les produits nouveaux seront débattus
 entre le contremaître et les délégués des ouvriers;
 Les prix des produits anciens seront revisés aux mêmes
+conditions ;
 Une commission permanente sera instituée pour
 Ur. résoudre les cas de renvoi et autres malentendus entre les
 ouvriers et l'administration; À
@@ -3394,6 +3499,7 @@ nécessité, doublement du prix de l'heure ordinaire;:
 fautif, c'est l'administration qui devra payer;
 7° Les ouvriers recevront 70 kopeks (1 franc 85) au lieu de
 kopeks franc 05), et on créera à l'usine un asile pour
+leurs enfants; à
 8° Le personnel médecin doit être poli avec les ouvriers
 malades, les traiter avec soin, et non en ivrognes, comme
 ç'a été le cas bien souvent. Le traitement à domicile sera À
@@ -3425,6 +3531,7 @@ ouvriers de l'usine Poutilov: huit heures de travail par
 
 - jour; suppression des heures supplémentaires. En outre,
 renvoyer un ingénieur et un contremaître dont on est
+fort mécontent.
 
 Quant au mode des négociations, les ouvriers
 demandent: 1° Création d'une commission mi-adminisgués ouvriers; 3° Promesse de la part de l'administration de ne pas appeler la police. Ces trois points sont
@@ -3451,11 +3558,11 @@ A huit heures et demie, les grévistes arrivent aux
 chantiers de la Néva (construction de machines et de
 coques de bateaux) et ils éteignent l'électricité. Les 8 à
 10.000 ouvriers que l'usine occupe quittent les ateliers
-et déclarent la grève. La police n'avait même pas le
+et déclarent la grève. La police n'avait même pas eu le
 
 temps de paraître.
 
-De le mouvement s'étend aux deux usines de
+De là le mouvement s'étend aux deux usines de
 
 Chtiglitz, qui emploient surtout des femmes (8.000
 
@@ -3479,7 +3586,7 @@ représentants des sections rédigent une pétition dont
 
 certains paragraphes sont nettement politiques. Dans
 
-les rues on quête toute la journée en faveur des gré-
+les rues on quête toute la journée en faveur des grévistes.
 
 Le jeudi soir, au village de Smolensk, dans le faubourg de Schlusselbourg, il y a une réunion à l'École
 des ouvriers de la Société technique. Cette réunion avait
@@ -3499,7 +3606,7 @@ furent d'avis que, dans les circonstances présentes, il
 fallait la faire sans armes.
 
 Jeudi soir également, le ministre des finances convoquait au ministère une réunion des patrons des principales usines. Comment voulaient-ils répondre aux
-demandes et aux menaces des grévistes? Il y avait
+demandes et aux menaces des grévistes? Il y avait là
 quarante assistants, portant la plupart des noms étrangers. L'un fut pour les moyens de conciliation, mais le
 
 représentant d'une fabrique de noir animal ayant dit
@@ -3554,13 +3661,15 @@ matin, aucun journal ne paraît, sauf le Journal officiel
 
 répétition de ceux d'hier) et un journal allemand publié
 à Pétersbourg, la Petersburger Zeitung, qui paraît en
+édition réduite.
 
 La grève est déjà partielle dans les Compagnies de
 tramways et de chemins de fer. Sur les lignes de Varsovie et de la Baltique, notamment, le trafic est suspendu. Nous saurons demain si la grève est générale,
 
 mais dès ce moment nous sommes tout proches d'une
+grève générale.
 On prétend que lors de l'envahissement des usines
-parles grévistes, il y a distribution de proclamations
+parles grévistes, il y a eu distribution de proclamations
 bi: qui étaient signées du parti socialiste révolutionnaire.
 Il est certain aussi que le parti social-démocrate aide
 
@@ -3591,6 +3700,8 @@ souvent en dialogues entre l'orateur et les assistants.
 « Êtes-vous prêts à la lutte pour vos droits? — Oui,
 
 oui. — Jurez-vous que vous combattrez jusqu'à la mort
+
+pour la liberté? — Oui, la liberté ou la mort! »
 
 beaucoup d'endroits les assistants juraient sur la croix
 qu'ils faisaient de tout leur cœur le sacrifice de leur vie.
@@ -3639,6 +3750,7 @@ Mouraviev répondit seulement que « lui aussi avait
 . son devoir ». Et son devoir lui disait sans doute de ne
 pas intervenir. Du reste, aucune nouvelle d'aucune part:
 ni du tsar, ni de l'un quelconque des ministres. La
+journée aurait lieu.
 Dans les milieux libéraux on était fort inquiet.
 Gapone avait promis de venir au journal Nachi Dni
 après sa visite chez Mouraviev. Il ne vint pas. Enfin on
@@ -3652,6 +3764,8 @@ des ouvriers au tsar. Il était allé porter ces deux documents au ministère. L
 la pétition. Peu après on téléphonaït, en effet, du.« ministère à Nachi Dni, que les deux pièces avaient été
 remises au ministre. La lettre au prince Mirski était
 conçue en ces termes:
+
+Haute Excellence,
 
 Les ouvriers etles habitants de Pétersbourg des différentes
 classes désirent et doivent voir le tsar le 9/22 janvier à
@@ -3692,6 +3806,8 @@ vérité sur la situation actuelle. Le peuple entier a confiance
 en toi; il a résolu de se présenter demain, à deux heures de:
 Vaprès-midi, devant le Palais d'Hiver, pour t'exposer ses
 
+besoins,
+
 Si, irrésolu, tu n'apparais pas devant le peuple, tu brises
 le lien moral qui existe entre toi et ton peuple. La confiance
 qu'il a en toi s''évanouira. Et en ce lieu coulera du sang
@@ -3726,6 +3842,7 @@ la manifestation des étudiants. Mais la seconde vient
 
 le soulèvement ouvrier
 compléter la première, c'est la même poussée qui continue, — avec des forces centuples…
+Dans la fièvre où l'on vit on ne se sent maître ni de
 son raisonnement ni de ses sentiments. On a peine à
 tenir compte de ce qu'on sait pourtant par les témoi-!
 gnages les plus dignes de foi sur l'attitude résolue,
@@ -3741,7 +3858,8 @@ moyen que la révolution sera victorieuse. Mais si elle
 l'est, où s'arrêtera-t-elle? « Alors nous sauterons tous!
 m'a dit tout à l'heure un constitutionnel, ironique et un
 peu inquiet. Tous les libéraux, tous les bourgeois à la
-« Qu'est-ce que nous savons jusqu'à présent? me dit
+lanterne ! » «
+Qu'est-ce que nous savons jusqu'à présent? me dit
 un autre. Le caractère de ce soulèvement populaire
 surprend les hommes de tous les partis. Les ouvriers
 veulent des réformes politiques, oui, mais avant tout ils
@@ -3749,6 +3867,7 @@ veulent des réformes politiques, oui, mais avant tout ils
 les directeurs d'usines, ni avec les ministres; — qui
 veut parler au tsar directement. Pour les socialistes,
 comme pour les libéraux, Gapone est une figure étrange,
+incompréhensible. »
 circule jusqu'à cinq biographies de Gapone.
 
 1. Quelques-uns racontent qu'il a une garde d'ouvriers
@@ -3761,6 +3880,7 @@ J'entends dire que les ouvriers iront demain se faire
 tuer comme à la boucherie. Quelqu'un raconte que
 dans certains quartiers ils ont chassé les intellectuels en disant: « Nous n'avons pas besoïn de vous;
 nous autres nous n'avons rien à perdre; nous saurons mourir. » Ailleurs au contraire ils ont réclamé des
+orateurs.
 
 certains endroits des scènes de violences. Un ouvrier
 qui n'avait pas voulu cesser le travail aux ateliers
@@ -3769,6 +3889,7 @@ avait voulu s'opposer aux grévistes, aurait été saisi
 par ceux-ci et poussé dans une machine qui lui aurait
 broyé la tête. On ne peut ajouter foi à tous les bruits,
 mais on peut encoré moins se défendre d'une curiosité pleine d'angoisse dès que quelqu'un apporte une
+nouvelle.
 Dans une famille où je vais, il se passe une scène
 poignante, qui doit se répéter ailleurs. Une bonne est
 mariée à un ouvrier qui travaille dans une manufacture
@@ -3789,6 +3910,8 @@ a porté la lettre au ministère de l'intérieur est présent.
 On lui demande: « Vos intentions sont-elles tout à fait
 pacifiques? Si le tsar ne veut pas vous répondre, ne
 commettrez-vous pas de violences?
+
+— Non. Il n'a qu'à se montrer, à nous dire de venir
 
 une autre fois.
 
@@ -3848,7 +3971,7 @@ les faubourgs. Ils reviennent l'un après l'autre et font
 le récit de ce qu'ils ont vu.
 Lorsque j'arrive, l'un d'eux, en phrases hachées fait
 son rapport:
-Dès sept heures, il y a des coups de feu à Schlus-
+Dès sept heures, il y a eu des coups de feu à Schlus-
 , selbourg. Les manifestants se sont armés de ce qu'ils
 : ont: couteaux, haches, pierres. Un instant ils vou-
 à lurent mettre leurs enfants en avant de la colonne. Les
@@ -3882,6 +4005,7 @@ ouvriers qui se font tuer pour la cause ouvrière; il y a un
 soulèvement général du peuple qu'on réprime à coups
 
 de fusil. Qu'est-ce dans cette affaire que la question
+libérale ?
 
 Le mouvement constitutionnel du mois de décembre
 est débordé. Et les libéraux sont anxieux. Ils n'étaient
@@ -3905,13 +4029,14 @@ clameurs. La foule parle à haute voix. C'est très impressionnant pour qui conn
 rue en Russie. Des détachements de cosaques et de
 uhlans passent. Les manifestants sont maintenant dans
 la ville. La Bibliothèque impériale se trouvant près de
-la perspective Nevski, nous sommes au centre des
+la perspective Nevski, nous sommes là au centre des
 
 le soulèvement ouvrier
 événements. On envahit la grande salle de travail de
 la Bibliothèque, qui, le dimanche, reste ouverte jusqu'à
 trois heures. Les gardiens n'en peuvent mais; ils n'ant
 pas reçu d'ordre, et d'ailleurs ils ne sont pas en
+nombre.
 Il se passe les mêmes scènes qu'à la réunion du mak tin. On écoute des orateurs qui, montés sur des tables,
 font des récits émouvants. Ce sont des émissaires qui
 ont été aux renseignements; mais, cette fois, ils ne viennent pas des faubourgs. A deux pas de nous, sur la
@@ -3922,6 +4047,7 @@ fait, dit-on, 27 tués et 150 blessés.
 Gorki est là. Il monte, lui aussi, sur une table. Grand,
 mince, très pâle, la tête un peu inclinée, et se tenant le
 menton de la main gauche, il dit quelques mots d'une
+voix sourde.
 Dans la salle, une femme, une lectrice de hasard,
 crie furieusement aux assistants: « Rebelles! » On est
 sur le point de lui faire un mauvais parti. Le tumulte
@@ -3937,6 +4063,7 @@ et qui n'hésitent pas.;
 La police n'est pas intervenue. A trois heures seule-
 
 - ment, quand on ferme la Bibliothèque, un agent arrive,
+— trop tard.
 
 Avec un ami j'entreprends de suivre la Nevski jusqu'au:
 Palais d'Hiver. Nous marchons difficilement au milieu
@@ -3951,6 +4078,7 @@ fait autour de nous. Des ouvriers répondent aux questions que nous posons. Les 
 
 , qu'un public s'offre à eux pour flétrir les actes de brutalité commis par les troupes, pour parler contre l'armée
 et la guerre. « Nos soldats se font battre en Mandchourie, mais ils veulent remporter ici des victoires sur des
+gens désarmés ! »
 
 A ce moment, sans que nous puissions nous rendre
 compte de ce qui arrive, nous sommes emportés dans
@@ -3972,7 +4100,7 @@ le soulèvement ouvrier:
 de la foule cherche à gagner une rue transversale. Nous
 nous y réfugions.
 Nous cherchons à nous rendre compte de la cause de
-cette panique. Il n'y avait pas près de nous de charge
+cette panique. Il n'y avait pas eu près de nous de charge
 de cosaques, mais nous apprenons peu après que c'est
 : le moment où l'on a fait la première décharge meurtrière au Pont de Police et que la panique est venue delà..
 Nous sommes revenus jusqu'aux bureaux du journal
@@ -3982,16 +4110,17 @@ anglais. On est très inquiet sur le sort de Gapone. Le
 qu'il marchait, en portant une bannière, à la tête des
 manifestants du faubourg de Narva. Mais il n'y a là,
 naturellement, aucun témoin oculaire du fait ni même
-personne qui ait Gapone aujourd'hui.
+personne qui ait vu Gapone aujourd'hui.
 On me raconte qu'à deux heures un cortège d'ouvriers
-a gagner la place du Palais d'Hiver. On les a refoulés
+a pu gagner la place du Palais d'Hiver. On les a refoulés
 près du Jardin Alexandre où on les a massacrés.
 À trois heures vingt, sur la perspective Nevski, la
 troupe veut refouler le public dans la rue Koniouchenaia. Les soldats tirent. Quelques blessés. À
 A quatre heures un quart, près de Gostinny Dvor, il y
-a des coups de feu. À
+a eu des coups de feu. À
 À quatre heures et demie une charge de uhlans par- à
 court à fond de train la perspective Nevski vers la gare
+Nicolas.
 Il est impossible d'avoir des données précises sur le
 nombre des morts et des blessés. A deux heures un
 avocat qui revenait de l'hôpital Pétropavlovsk, racontait
@@ -4027,6 +4156,7 @@ Un détachement de fantassins passe, baïonnette au
 (gardes d'Ivan le Terrible). Krovopütsi! (buveurs de
 sang) » Les ofliciers impatientés font des commencele soulèvement ouvrier
 ments de charges dans des rues transversales par où la
+foule se sauve.
 Vers sept heures, comme nous revenons, nous croisons un groupe d'ouvriers qui emmènent sur un traîneau
 les corps de deux des leurs tués près du Pont de
 Police. Les ouvriers chantent les prières des morts et
@@ -4046,6 +4176,7 @@ Dans la salle, grande agitation. On a élu un bureau
 qui siège au milieu, autour d'une grande table, à la
 lueur de bougies. On vote une adresse grave et noble, à
 de la société aux ofliciers, et l'on fait circuler la liste de
+souscription.
 Le bruit court à ce moment que Gapone estsainet sauf.:
 Gorki apparaît à une petite tribune très élevée. Il lit;
 une lettre brève de Gapone aux ouvriers: « Donc, nous « n'avons plus de isar. Le sang des' innocents l'a séparé
@@ -4053,6 +4184,9 @@ de son peuple. Je vous bénis, camarades, dans la lutte
 que vous avez entreprise pour la liberté. »
 Cette lecture produit une grande impression. Gorki
 ajoute que c'est un ouvrier qui vient d'apporter cette
+
+lettre. Il est là et a quelques mots à dire de la part de
+Gapone.
 
 En effet, un homme grând, pâle, la figure rasée,
 l'air fatigué, paraît à une tribune voisine. Il se penche
@@ -4098,10 +4232,11 @@ de je renseigné sur ce qui se passe dans certains faubourgs.
 te Si les soldats ne tirent plus, cela ne veut pas dire néanDr 1 moins que les violences aient cessé. À
 si Lundi matin, il y avait comme une accalmie, après la
 à journée sanglante de dimanche. A la première heure je
-Qu: suis allé à la Nevski, et de aux faubourgs de Vassili
+Qu: suis allé à la Nevski, et de là aux faubourgs de Vassili
 Le Ostrov et Péterbourgskaia.
-Sur la Nevski j'ai des vitres brisées au palais du
-Dans les deux faubourgs tout était calme où je suis
+Sur la Nevski j'ai vu des vitres brisées au palais du
+grand-duc Serge.
+Dans les deux faubourgs tout était calme là où je suis
 A passé, mais il n'était que neuf heures du matin. Partout
 LE des troupes. Assis sur des bûches, des soldats se chauf-
 Pa: faient autour de grands feux. De très fortes patrouilles
@@ -4109,7 +4244,7 @@ dans tous les quartiers; tous les ponts étaient toujours
 très fortement gardés. On craignait évidemment de
 dus nouvelles manifestations pour l'après-midi. La bataille
 1 était loin d'être regardée comme finie. Des ouvriers
-4 avaient parlé la veille au soir d'exercer le lundi de ter-
+4 avaient parlé la veille au soir d'exercer le lundi de terribles représailles.
 NE Dans l'après-midi les troubles ont repris un peu par-;
 
 tout. La perspective Nevski était noire de monde. On
@@ -4128,13 +4263,14 @@ un air tragique, le dernier notamment, où l'on apercevait dans la cour des lumi
 pans de murs. Il y avaitsur toute la Nevski des rumeurs
 qui, parfois, se transformaient en clameurs stridentes.
 
-J'approchais de la cathédrale de Kazan, quand j'ai
+J'approchais de la cathédrale de Kazan, quand j'ai vu
 tout à coup la foule, prise de panique, rebrousser chemin précipitamment. Elle était chassée par une ligne de
 cosaques qui s'avançaient en balayant toute la perspective, trottoirs compris. Je me jetai avec les autres dans
 une rue transversale; après un instant d'hésitation,
 Vofficier qui commandait les cosaques donna l'ordre de
 nous y poursuivre; mais 100 mètres plus loin il y avait
 une petite place d'où rayonnaient plusieurs rues. La
+foule put se disperser.
 
 Je revins sur la Nevski en faisant un détour. On ne
 pouvait plus aller vers Kazan. Je suivis alors la perspective vers la gare Nicolas, mais je venais à peine
@@ -4201,7 +4337,7 @@ attaques contre des passants désarmés et trop peu
 
 des témoignages dignes de foi qui confirment parfois
 
-tragiquement ce que j'ai voir de mes propres yeux.
+tragiquement ce que j'ai pu voir de mes propres yeux.
 
 C'est ainsi que dans une rue de Vassili-Ostrov, un
 
@@ -4216,7 +4352,7 @@ cosaques et dit à une personne qui l'accompagne:
 lève le sabre sur lui. Le vieillard se jette dans une boutique. Le cosaque réclame qu'on le lui livre; mais le
 vieillard peut s'enfuir par une porte donnant sur une
 autre rue. Alors le cosaqué menace de tuer le marchand
-puis s'en en proférant des menaces.
+puis s'en va en proférant des menaces.
 
 A Vassili-Ostrov un étudiant passe, sur l'impériale
 d'un tramway, près d'un piquet de soldats qui gardent
@@ -4237,7 +4373,7 @@ pieds de l'institutrice.
 Devant l'Académie des Sciences, un employé du
 Musée Ethnographique, sort du musée et passe près
 d'un piquet de soldats établi à cet endroit. Un officier
-le frappe du sabre. Le directeur du musée, qui a la
+le frappe du sabre. Le directeur du musée, qui a vu la
 scène, ferme immédiatement le musée, et écrit une
 lettre de protestation indignée au grand-duc Constantin,
 président de l'Académie des Sciences.
@@ -4283,6 +4419,7 @@ de servantes sachant pétrir et cuire le pain. Malgré nos À
 recommandations, Katia, qui est naturellement insouciante, n'a consenti que lundi soir à se méttre en quête,
 et c'est pourquoi, le pétrole manquant décidément tout
 à fait, je suis contraint d'écrire à la lueur triste d'une ES
+chandelle.
 
 Plus que jamais, on le conçoit, couraient des bruits
 sinistres, — ou absurdes: les conduites d'eau auraient
@@ -4296,7 +4433,7 @@ enlevé des rails sur la ligne de Varsovie...; ils se disposeraient maintenant �
 détruire une moitié de Pétersbourg.…; le tsar, depuis le
 coup de canon du 6/19 janvier, serait devenu complète-;
 ment fou; il se croirait sans cesse poursuivi et se cacherait successivement dans les chambres les plus reculées
-de son palais; c'était pour cela qu'il n'avait paraître
+de son palais; c'était pour cela qu'il n'avait pu paraître
 dimanche devant le peuple.; enfin, à la nouvelle qu'on
 tirait sur les ouvriers, les grands-ducs auraient éprouvé
 une telle joie qu'ils se seraient réunis pour boire le
@@ -4331,7 +4468,7 @@ Hessen, directeur de la revue Pravo (le Droit), les pro-
 ‘HAE Péchékonov:; Miakhotine. Deux des délégués seulement
 4 n'étaient pas incarcérés, le délégué ouvrier et Arséniev.
 On arrêtait en outre un autre conseiller municipal,
-Chnidtnikov, mais son arrestation n'a pas été main-
+Chnidtnikov, mais son arrestation n'a pas été maintenue.
 à comment le gouvernement se défend
 Les troupes du gouvernement ont pris, dimanche
 dernier, dans Pétersbourg, une offensive qui les a
@@ -4339,7 +4476,7 @@ dernier, dans Pétersbourg, une offensive qui les a
 entendue. Les ouvriers ne bougeront plus. L'épouvan-
 é table souvenir des fusillades, la misère, la famine les
 ramèneront à la raison, c'est-à-dire au silence.
-C'est maintenant le tour des libéraux. Le gouvernement lance contre eux ses troupes policières et administratives. encore, victoire complète; vraiment, les
+C'est maintenant le tour des libéraux. Le gouvernement lance contre eux ses troupes policières et administratives. Là encore, victoire complète; vraiment, les
 temps sont heureux pour le tsarisme! En Mandchourie,
 l'armée japonaise n'avance plus, et voici que les ennemis intérieurs sont massacrés ou emprisonnés. Par
 ï centaines on a emporté les morts dans les cimetières,
@@ -4376,7 +4513,7 @@ chaque coup de sonnette. Prestement on faisait disparaître une lettre de Gapone
 qui, selon la coutume familière aux Russes, se présentaient jusqu'à une heure très avancée de la nuit. L'alerte
 passée, on se remettait à la conversation et au travail.
 
-Il y avait un écrivain qui racontait avec feu des
+Il y avait là un écrivain qui racontait avec feu des
 
 le soulèvement ouvrier.
 scènes du dimanche, un conseiller municipal à qui ses
@@ -4396,7 +4533,7 @@ Je suis allé jeudi soir dans une famille où, le dimanche,
 ; on avait transporté des blessés. Le mari est un fidèle
 fonctionnaire. La femme est acquise aux idées libérales..
 Et quant aux enfants, s'ils n'étaient par principe hostiles au gouvernement, ils le seraient devenus après ce
-qu'ils ont dimanche. L'un des blessés portés chez eux
+qu'ils ont vu dimanche. L'un des blessés portés chez eux
 avait le bassin traversé d'une balle. L'escalier,
 l'appartement ont été inondés de son sang. La jeune
 fille qui me raconte cette scène en a gardé un souvenir
@@ -4436,6 +4573,7 @@ chambre de la mère, dans celles des enfants, et jusque
 dans celle d'une jeune fille française que la famille a
 prise pour institutrice. La répugnante opération dure de
 cinq heures à dix heures. A dix heures on arrête la mère
+et la fille et on les emmène à la prison de la Croix.
 Je connais une femme qui est sous le coup d'une
 arrestation imminente. Ce n'est pas assez de dire qu'elle
 s'y attend; elle ne comprend pas que ce ne soit pas déjà
@@ -4459,6 +4597,7 @@ Elle-même travaille jour et nuit. Le soir elle transporté
 ? chez des amis sûrs les documents importants qu'on
 à pourrait saisir à son domicile pendant la nuit. On dis-
 ; cute chez elle jusqu'à deux, trois, quatre heures du
+À matin.
 Elle reçoit maintenant des émissaires venus de la
 province pour se concerter avec les révolutionnaires de
 Pétersbourg. C'est ainsi que j'ai rencontré hier chez elle à
@@ -4526,7 +4665,7 @@ sont croyants.;
 Cela, il faut bien que le gouvernement s'en con:
 vainque, comme il a bien fallu que tous les partis en.
 fissent l'aveu. Libéraux, social-démocrates, socialistes
-ni: révolutionnaires, ont reconnaître qu'ils ont été
+ni: révolutionnaires, ont dû reconnaître qu'ils ont été
 d'un coup dépassés par une force mystérieuse qu'ils new
 4 soupçonnaient pas. Ce qu'ils ont laborieusement pré
 paré pendant des années, cette révolution dont ils ont.
@@ -4537,8 +4676,9 @@ qu'ils eussent le temps de s'orienter dans la tempête,
 
 sans qu'ils pussent faire autre chose que de joindre au
 dernier moment leurs efforts à un mouvement qu'ils
-n'avaient pas prévoir. Comme eux, le gouvernement a
-mouvement de grève ouvrière générale a pour cause
+n'avaient pas su prévoir. Comme eux, le gouvernement a
+commence peut-être à se rendre compte quele menaçant
+mouvement de grève ouvrière générale a eu pour cause
 très profonde, très simple, non une agitation théorique,
 sincère ou factice, créée par des partis organisés qui
 poursuivent un but politique ou social, mais l'indignation spontanée des gens que le capital exploite, qui ne
@@ -4546,12 +4686,12 @@ veulent pas crever de faim et qui, avec le vingtième
 siècle, arrivent à la conscience de leur solidarité comme
 de leur force et de leur nombre.
 Les premières mesures de défense du gouvernement
-ont sauvé momentanément la situation; le tsar a se
+ont sauvé momentanément la situation; le tsar a pu se
 dispenser de recevoir la délégation ouvrière qui venait
 au Palais d'Hiver lui présenter une pétition; les balles
-des fusils ont raison de la colère du peuple qui n'a
-mettre le feu à aucun palais ni écharper aucun des
-augustes personnages. Mais est-ce une conclusion?
+des fusils ont eu raison de la colère du peuple qui n'a
+pu mettre le feu à aucun palais ni écharper aucun des
+augustes personnages. Mais est-ce là une conclusion?
 Le travail reprenant dans les usines aux mêmes conditions que par le passé, les mêmes raisons de révolte
 économique subsistent, et il s'y ajoute maintenant un
 sentiment de haïne frémissante qui ne s'apaisera point
@@ -4568,11 +4708,13 @@ seuls sentiments que connaisse la société russe bouleversée. Le mouvement ré
 du 22 janvier auront été instruits par une expérience
 douloureuse qui les maintiendra dans une haïne irréconciliable envers leurs exploiteurs, et qui les jette
 : dans une opposition politique résolue en face de leurs
+gouvernants.
 Ce péril est évident, imminent; l'assemblée des
 zemstvos de Novgorod, réunie quelques jours après les
 massacres, le déclare net au gouvernement dans une
 résolution qui fut votée à l'unanimité.
 Mais sans doute le gouvernement n'a pas besoin d'être
+prévenu.
 Le plus pressé, lui semble-t-il, c'est de désagréger
 la masse prolétarienne. Et dès maintenant il emploie
 pour cette besogne les agents les plus louches et les
@@ -4588,8 +4730,9 @@ colère populaire! Les agents de la police secrète répandent parmi les ouvrier
 été tout disposé à recevoir leur pétition au Palais
 d'Hiver, et qu'il n'en a été détourné que par la déco
 verte d'un complot machiné contre sa vie par les étu
+diants. «
 
-« Ce sont les étudiants qui sont les seuls coupables:
+Ce sont les étudiants qui sont les seuls coupables:
 ils ont voulu exploiter le mouvement ouvrier; ils sont
 les auteurs responsables des paragraphes révolutionpaires de la fameuse pétition! Les ouvriers n'auraient
 jamais voulu présenter de revendications politiques;
@@ -4663,6 +4806,7 @@ caché les premiers jours, et il est possible qu'il soit
 maintenant à l'étranger. En tout cas, il faut ruiner son
 prestige en salissant sa réputation. Et, comme ici également l'autel est l'ami du trône, ce sont les prêtres qui
 se chargent de répandre sur Gapone de venimeuses
+calomnies.
 
 Naturellement, une part de l'argent japonais allait à
 lui; mais ce n'est pas tout; Gapone aurait été méprisable dans son passé comme dans le présent. Il aurait
@@ -4688,7 +4832,7 @@ qui choisissait naguère Gapone pour être le président
 de « Union russe ouvrière ». On voulait conjurer le
 péril socialiste en organisant les ouvriers sous les auspices de l'État; si Gapone eût été l'homme chargé de
 toutes les souillures que les popes charitables nous
-dépeignent aujourd'hui, il est probable qu'on aurait « un peu plus de défiance à son égard. C'est pourquoi je
+dépeignent aujourd'hui, il est probable qu'on aurait eu « un peu plus de défiance à son égard. C'est pourquoi je
 croirais plus volontiers au témoignage d'un aumônier à
 d'une école de Pétersbourg qui fut autrefois camarade
 de Gapone à l'Académie ecclésiastique, et qui déclarait à
@@ -4717,11 +4861,12 @@ Les ouvriers sont rentrés aux usines.
 11 n'y a plus de banquets: le gouverneur général
 Trépov a interdit aux hôteliers de louer leurs salles.
 
-La force a-t-elle raison d'un seul coup de l'agitation constitutionnelle et du soulèvement des ouvriers?
+La force a-t-elle eu raison d'un seul coup de l'agitation constitutionnelle et du soulèvement des ouvriers?
 Instruite par les fautes des rois découronnés, la monarchie russe a-t-elle recouru à temps à la brutalité pour
 mater la révolution?
 
 La lutte est si peu terminée que la vraie lutte au contraire semble dater du dimanche soir. Les proclamations, résolutions et adresses se multiplient en réponse
+aux massacres.
 
 C'est d'abord un appel rédigé par Gorki et adressé
 aux officiers. Il fut dès le dimanche soir à la réunion
@@ -4815,7 +4960,8 @@ toujours prêts à verser le sang, ou est-elle avec le peuple
 ; des hommes d'honneur, ne levez pas la main sur des hommes
 désarmés, n'acceptez pas l'argent du peuple en échange deson
 sang, que vous versez. Jetez vos uniformes, jetez vos armes!
-, Le même soir Gapone adressait « à l'armée, aux ou-
+Quatre cent cinquante-sept signatures. ,
+Le même soir Gapone adressait « à l'armée, aux ou-
 À vriers, aux hommes de bonne volonté » la lettre sui-.
 vante, répandue depuis par milliers d'exemplaires à
 Saint-Pétersbourg et dans toute la Russie:
@@ -4824,6 +4970,7 @@ Nous sommes allés, le 9, paisiblement vers le tsar pour
 trouver la vérité. Nous avons prévenu ses sbires les minis
 tres d'éloigner les troupes, de ne pas nous empêcher d'aller.
 chez notre tsar. J'ai écrit moi-même une lettre au tsar que
+j'ai envoyée à Tsarskoïé Sélo. Je l'ai prié de venir, de se
 à montrer à son peuple avec le cœur ouvert, avec l'âme
 vaillante. Nous lui avons garanti au prix de notre propre
 vie l'intégrité de sa personne et quoi! le sang innocenta
@@ -4873,15 +5020,17 @@ de mille ouvriers honnêtes. Luttez jusqu'à ce que soit convoquée par le suffr
 droits qui étaient exposés dans votre pétition au tsar traître.
 Vive la liberté du peuple russe!
 
-; le soulèvement ouvrier
+Prêtre Gapone ;
+
+le soulèvement ouvrier
 NAS; De son côté, le parti démocrate socialiste lançait
 3 l'appel suivant:
 ù Prolétaires de tous les pays, unissez-vous!
 puis Citoyens, À
-Hier, vous avez les sauvageries de la monarchie. Vous
-1 avez le sang couler dans les rues. Vous avez des cen-
+Hier, vous avez vu les sauvageries de la monarchie. Vous
+1 avez vu le sang couler dans les rues. Vous avez vu des cen-
 à taines de combattants tués pour la cause ouvrière. Vous
-a avez la mort. Vous avez entendu les gémissements des
+a avez vu la mort. Vous avez entendu les gémissements des
 3 femmes blessées et des enfants sans défense. Le sang et la
 pi: cervelle des ouvriers ont été répandus sur le pavé qui était
 fait de leurs mains. Qui donc a dirigé les troupes, les
@@ -4920,6 +5069,7 @@ besoins du peuple et de cette manière amène des effusions
 de sang. La société russe a le devoir, au moyen de toutes
 ses forces vives, de venir au secours des ouvriers qui
 périssent pour leur foi en la réalisation pacifique de leurs
+idées.
 Jeudi lesingénieurs technologues ont tenu une grande:
 réunion où ils nommèrent une commission chargée, dit
 l'ordre du jour:
@@ -4933,6 +5083,7 @@ ingénieurs se trouvent les plus exposés;
 députation du samedi soir; à
 … 5° De montrer la fausseté des publications du gouvernement sur les événements du 9-11/22-24 janvier;
 … 6° De déclarer que les esprits sont plus irrités après le
+qu'auparavant.
 
 le soulèvement ouvrier
 Enfin, à l'Institut Polytechnique, vient de se tenir
@@ -4976,6 +5127,7 @@ d'indignation de la société en présence des massacres.
 C'était samedi la Rouss et hier Nacha Jizn, — qu'un
 avertissement frappe, du reste, dès aujourd'hui. Ce
 matin, c'est, enfin et surtout, Nachi Dni, qui a le courage d'écrire dans le premier article de son premier
+numéro :
 
 Voici qu'il nous est de nouveau possible de paraître et
 de parler. Mais de quoi parler, comment parler? Des centaines de blessés sont là, devant nous, et forment un mur
@@ -4983,6 +5135,7 @@ sanglant... et ces victimes réclament de nous un cri, un
 sanglot. — Et il faut que nous nous taisions ou que nos
 paroles soient « prudentes » et « mesurées — Ah! si
 nous pouvions seulement nous taire, en attendant les jours
+meilleurs
 
 Ce dimanche, ce 22 janvier, non, ce ne fut pas un accident, une catastrophe. Ce fut le dernier argument de l'ancien
 ordre de choses contre l'ordre nouveau... Mais le système
@@ -4991,6 +5144,7 @@ perd la dernière apparence d'une base morale, il n'est plus
 qu'une survivance arbitraire, que rien ne justifie. Les
 méthodes de lutte les plus illégales prennent dans les
 masses une popularité redoutable. Les masses s'agitent…
+La civilisation s'arrête.
 
 Il faut voir la réalité. L'ordre règne à Pétersbourg.…;
 mais sous l'ordre apparent, rien n'est modifié, rien ne
@@ -5000,6 +5154,7 @@ changera tant que le système moralement ruiné de la
 bureaucratie n'aura pas cédé la place, tant que des repré- ne
 ne sentants du peuple, librement élus, librement assemblés,
 LA n'auront pas fondé les bases élémentaires d'une société
+civilisée.
 
 Es … Non, rien ne saurait affaiblir les couleurs de cauchemar de cette vision devant laquelle la pensée reste interdite, de cette vision d'hommes sans armes tombant morts,
 en plein jour, en pleine capitale. Et notre unique consolation, c'est le travail solidaire et passionné, le travail repris
@@ -5058,8 +5213,10 @@ le soulèvement ouvrier à ne
 libéraux, modérés ou radicaux, sont partout disposés à
 poursuivre la lutte.
 On peut s'en faire une idée par la lecture du document
+suivant :
 Résolution adoptée à l'unanimité par l'assemblée des zemstvos
 à Novgorod après les événements du 9 janvier. (Président maréchal de la noblesse du gouvernement, prince
+Galitsine) :
 1° Le régime actuel a amené la Russie en même temps aux à
 crises extérieures et intérieures et aux événements horribles à
 des derniers jours qui ont suivi le mouvement ouvrier à
@@ -5078,7 +5235,8 @@ pour mettre, par leur moyen, notre patrie sur la voie du développement pacifiqu
 Les députés du zemstvo du gouvernement de Novgorod
 prient instamment le président de l'assemblée, prince Gali-.
 tsine, de présenter la déclaration actuelle au Ministre de
-. Signature du président et de trente-huit membres. À
+Intérieur. .
+Signature du président et de trente-huit membres. À
 
 Ce n'est pas seulement par des proclamations, réso-
 : lutions ou articles de journaux, c'est aussi par des actes
@@ -5100,6 +5258,7 @@ l'usine Poutilov introduisirent tout bonnement des allumettes au travers et mire
 Un symptôme plus impressionnant de l'état de l'opinion publique, ce sont les scènes qui se sont passées
 toute la semaine dernière dans les cimetières aux enterrements des victimes. Les assistants se comptaient le
 plus souvent par milliers, et, près des tombes, ils écoutaient des discours violents ou chantaïent des chants
+révolutionnaires.
 
 Une des scènes les plus émouvantes a été celle des
 funérailles de l'étudiant Savinkine, élève de l'Institut
@@ -5156,7 +5315,7 @@ exercée sur les ouvriers par le prêtre Gapone. C'est à
 les sentiments et à cette cohésion dans l'action qui les
 groupèrent le dimanche 9 janvier en une grandiose manifestation convergeant à la même heure, de tous les
 faubourgs ouvriers, vers le centre de Pétersbourg. Un
-pareil résultat n'a être obtenu que par une solide
+pareil résultat n'a pu être obtenu que par une solide
 organisation et par une active propagande pendant les
 mois qui précédèrent, mais il a fallu surtout que le chef
 démocrate eût, au moment de l'action choisi par lui, un
@@ -5183,7 +5342,7 @@ revint à la charge. Gapone finit par se laisser ébranler
 et par dire: « Eh bien! oui, peut-être, mais le moment
 . n'est pas favorable. Attendez que Port-Arthur soit
 tombé. » Port-Arthur tomba, et Gapone commença,
-. comme il l'avait dit, à mêler la politique à sa propa-
+. comme il l'avait dit, à mêler la politique à sa propagande économique.
 On peut être sûr qu'il ne s'y décida qu'après mûre
 +1 réflexion. Bien plus, on peut être sûr qu'il ne se laissa
 pas entraîner par une idée nouvelle sans en avoir étudié
@@ -5275,7 +5434,7 @@ sont précieuses et qu'il faut se concerter pour l'action
 du lendemain. Ils ne seraient pas restés debout la nuit
 du samedi, si çela n'avait été nécessaire pour être prêts;
 le dimanche. Mais le dimanche ils ont agi; ilsn'ontpas
-peur des balles; ils ne regrettent pas le sang versé.
+eu peur des balles; ils ne regrettent pas le sang versé.
 Gapone leur écrit aussitôt après le massacre, qu'il faudra
 venger les morts, que le sang est le prix de la liberté.
 Les libéraux frémissent d'horreur en présence des massacres; malgré toutes les persécutions, malgré tous les
@@ -5403,7 +5562,8 @@ pour nous, qu'ils luttent contre le gouvernement. On dit
 que dans la rue il y a quelques personnes qui excitent
 les ouvriers contre les étudiants. Ne les croyez pas. Ce
 sont des mouchards ou des gens qui ne comprennent
-« Puis, une femme monte à la tribune, une intellectuelle, pas jeune. Elle s'adresse aux femmes: « Mères
+rien. » «
+Puis, une femme monte à la tribune, une intellectuelle, pas jeune. Elle s'adresse aux femmes: « Mères
 et femmes, ne conseillez pas à vos maris et à vos frères À
 de ne pas aller à la recherche de la justice. Allez avec À
 eux. Si on nous attaque, si on tire sur nous, ne criez
@@ -5415,7 +5575,9 @@ groupe de quelques jeunes filles et de femmes âgées.
 « Tout le monde doit aller. Donnez-nous les croix. » Et
 les mains se tendent de tous côtés. Une jeune fille, près
 
-de moi, s'adresse à son amie dans une grande excitation et lui dit: « dire à ma mère que j'y vais. Cela
+es LA FOULE
+
+de moi, s'adresse à son amie dans une grande excitation et lui dit: Va « dire à ma mère que j'y vais. Cela
 à m'est égal si on me tue. Comment donc: les uns seraient
 tués et les autres en profiteraient! Ce n'est pas juste.
 Tous, tous doivent marcher. » Une vieille aux yeux
@@ -5455,7 +5617,8 @@ cœur harmonieux, chante la prière en faisant le signe
 AU « Ce n'est pas encore bien le temps de chanter cette
 1 prière. Il ne faudrait la chanter que si le tsar nous
 1 reçoit. » On sort dans la rue pour donner place à un
-« L'autre auditoire entre. De nouveau on chante le
+nouvel auditoire. «
+L'autre auditoire entre. De nouveau on chante le
 Pater Noster avec le même sentiment pieux, avec une
 pensée secrète à la mort. A tous les moments on voyait
 la foule regarder par les fenêtres avec une grande exci-
@@ -5501,7 +5664,8 @@ la petite rue de l'Académie. L'ouvrier blond, qui a la
 Un deuxième escadron lui succède; mais, cette fois, la
 È - charge est faite sur le trottoir en même temps que sur
 la chaussée. La foule effrayée recule, mais point de
-« Les cosaques commencent à brandir les sabres. En
+cris. «
+Les cosaques commencent à brandir les sabres. En
 … reculant moi-même à la hâte, je vois des corps tombés
 
 enquête sur les journées révolutionnaires
@@ -5525,6 +5689,8 @@ d'un coup de sabre. Deux étudiants le relèvent et l'em-
 me semble, l'orateur principal de la réunion. Confusément, la foule avance ou recule. On veut revenir à la
 
 À réunion, mais on ne s'y décide pas, par crainte d'une
+
+« De la fenêtre de la salle de réunion on jette à ce
 
 4 ment des proclamations des social-démocrates. La foule
 
@@ -5558,7 +5724,8 @@ LA arrachent leurs armes.
 L. sa grosse figure! » Je m'arrête. On me dit que cet
 homme a dénoncé un étudiant aux soldats en montrant
 que l'étudiant portait un revolver. La foule se jette sur
-« À un autre endroit, il y a une foule nombreuse et
+Le le dénonciateur et le chasse. «
+À un autre endroit, il y a une foule nombreuse et
 quelques cavaliers. Je remarque de loin que les soldats
 parlent paisiblement avec la foule. Je m'approche. Les
 ouvriers sont en train de reprocher aux soldats de les
@@ -5612,6 +5779,8 @@ est celui d'un officier de réserve qui est sur le point der
 partir en Mandchourie. Il est venu faire ses déclarations à un journal en disant qu'on peut en faire usage.
 Il est disposé à donner son nom, son adresse, à crier la
 vérité, parce que, quoi qu'il risque, il paieraïit volontiers
+de sa vie sa déclaration, tant ce qu'il a vu était
+horrible.
 
 Il arrive vers une heure à la porte du Jardin Alexandre,
 qui donne sur la place du Palais d'Hiver. La grille est
@@ -5627,15 +5796,15 @@ les arbres. Il veut sortir par une autre porte. Celle-là
 parqués dans le jardin. Il insiste près du gendarme qui
 
 … garde la porte. Celui-ci refuse de le laisser sortir. Il se
-rend alors à une autre porte, fermée aussi. Mais il y
+rend alors à une autre porte, fermée aussi. Mais là il y
 a un officier. Il parlemente; on le laisse passer, mais on
 refuse de laisser sortir les autres.
 
-Il vers les bâtiments de l'État-Major, sur la place
+Il va vers les bâtiments de l'État-Major, sur la place
 du Palais d'Hiver; il voit, de côté, le premier rang des
 
 … soldats se mettre à genoux, puis mettre en joue. Pas de
-. sommations. Il pense qu'on tirer à blanc. Mais non,
+. sommations. Il pense qu'on va tirer à blanc. Mais non,
 on commande feu, et immédiatement des personnes
 tombent, sur le trottoir, dans le jardin. Les gamins sont
 jetés à bas des arbres comme des oiseaux à la chasse.
@@ -5646,7 +5815,7 @@ L'AES quatre pattes. On tire de nouveau sur eux. Plusieurs
 - tombent. Le monsieur au cigare aussi. A demi-fou
 
 enquête sur les journées révolutionnaires
-d'horreur, l'officier s'enfuit vers le coin de la perspective Nevski. Il rencontre deux officiers qui ont eux
+d'horreur, l'officier s'enfuit vers le coin de la perspective Nevski. Il rencontre deux officiers qui ont vu eux
 aussi. Tous trois s'appuient contre un mur etsanglotent!
 
 comme des enfants. à
@@ -5668,14 +5837,16 @@ avait renoncé à poursuivre des études libérales déjà avancées, pour entre
 frère cadet, mieux doué, de faire lui-même ces études.
 Sacrifice aujourd'hui inutile. On a prévenu immédiatement la mère de Savinkine. Elle a fait violence à sa douleur, et a dit simplement: « Je suis fière que mon fils
 ait reçu huit balles. Il a sauvé sept de ses camarades. »
-Les étudiants de l'Institut technologique ont se procurer le paletot de Savinkine, criblé de balles. Ils garderont précieusement cette relique funèbre.
+Les étudiants de l'Institut technologique ont pu se procurer le paletot de Savinkine, criblé de balles. Ils garderont précieusement cette relique funèbre.
 
 Voici maintenant, à propos de la naïveté et du calme
 des manifestants, le témoignage non moins caractéristique d'un jeune homme qui se rendit au faubourg de
 Schlusselbourg, le dimanche matin. Il arrive à la maison
 de réunion des ouvriers, dès six heures et demie.
 
-; « Allez, allez, camarade! lui dit le gardien. Soyez tranquille. Nous arriverons. La police ne dira rien. » Les
+ne LA FOULE ; «
+
+Allez, allez, camarade! lui dit le gardien. Soyez tranquille. Nous arriverons. La police ne dira rien. » Les
 ouvriers se rassemblent peu à peu; ils prennent du thé;
 ils sont gais. Survient l'un d'eux qui dit: « Je suis allé
 hier soir chez mon frère qui est gendarme. IL m'a dit
@@ -5688,7 +5859,7 @@ parmi les ouvriers une grande espérance d'aller au
 Palais d'Hiver, de voir le tsar; et malgré tout, il y a
 quelque inquiétude. On cherche à se démontrer qu'elle
 n'est pas fondée. L'un dit: « Mais non, non! Voyons!
-Les soldats, ce sont nos frères, nos camarades! Ils sont
+pu Les soldats, ce sont nos frères, nos camarades! Ils sont
 nôtres! Ils ne tireront pas! Quand nous les rencontrepi rons, nous leur taperons sur l'épaule et nous leur
 dirons: « Frères, camarades. » Cependant le témoin
 en question et un ouvrier vont chercher des médica_" ments. Il n'y aura pas de tués, c'est entendu; mais des
@@ -5710,9 +5881,9 @@ des Chanteurs et du Pont de Police.
 L'épisode du faubourg de Narva, où Gapone, vêtu
 d'une pelisse, marchaït en tête du cortège en portant
 une croix, est le mieux connu. Je n'y insiste pas. Là,
-comme ailleurs, l'attitude de la foule était calme et religieuse, mais plus que partout aïlleurs, les troupes
+comme ailleurs, l'attitude de la foule était calme et religieuse, mais là plus que partout aïlleurs, les troupes
 firent un horrible massacre, — en souvenir, peut-être,
-de ce que le mouvement gréviste était dans ce faubourg, et qu'il y avait là, parmi les manifestants, les
+de ce que le mouvement gréviste était né dans ce faubourg, et qu'il y avait là, parmi les manifestants, les
 ouvriers de l'usine Poutilov.
 
 Un témoignage auquel j'accorde une importance particulière est celui d'un ancien officier, franchement impérialiste, qui se trouvait au pont de Police le dimanche
@@ -5727,13 +5898,15 @@ au même instant, j'ai le témoignage suivant, qui en dit
 long sur la manière dont les troupes firent usage de
 leurs armes: une jeune fille s'était réfugiée avec deux
 ouvriers dans une encognure du palais Strogonov. Sé-
-parés du reste de la foule, ils semblaient en sûreté.
+parés du reste de la foule, ils semblaient là en sûreté.
 On n'en tira pas moins sur eux; la jeune fille vit un des
 ouvriers, frappé d'une balle à la tête, tomber raide
 mort à ses côtés, pendant qu'elle-même en recevait une
 qui lui traversait la main.
 
 Les soldats avaient évidemment été assez bien stylés
+
+à L'ARMÉE
 
 pour qu'ils se fissent un jeu de massacrer; il ne s'agissait pas de savoir si à certains moments la foule devenait un danger ou une menace; le fait seul de se trouver dans la rue ce jour-là était un crime et le passant le
 plus inoffensif était un ennemi qu'il était permis de
@@ -5797,6 +5970,7 @@ C'est Gouriev, un cornette de uhlans, qui, peu satis-
 pousse sous le porche d'une maison privée et d'un
 coup de baïonnette le blesse grièvement près du cœur.
 Le gamin était envoyé faire une commission par un
+médecin militaire !
 Et il n'est que trop certain que les officiers ne se sont
 pas contentés de commander les massacres de dimanche
 ; ou d'y prendre part personnellement. Beaucoup se sont
@@ -5807,11 +5981,13 @@ Bolotov, colonel de la garde, passe le mardi sur la
 Lu. perspective Nevski; un ingénieur qui le croise fait un
 écart et dit:
 À « Voilà un des vainqueurs des Japonais de la
+Nevski! »
 Le colonel appelle immédiatement la police, et fait
 emmener l'ingénieur au club des officiers. Là, il le fait
 fouiller par les soldats du magasin coopératif militaire,
 qui se trouve au rez-de-chaussée. L'ingénieur avait sur
 lui la carte d'une personne dont il ne voulait pas livrer
+le nom; il a le temps de, Je saisir, de la mâcher et de
 l'avaler. Bolotov, hors de lui, commande qu'on le conu duise à la police secrète. Avant de partir, l'ingénieur
 « L'armée est-elle donc une police ou au service de la
 police? C'est la première fois que je vois venger l'honje neur d'un officier par de honteuses mesures policières.
@@ -5881,10 +6057,11 @@ de comprendre et plus agréable de suivre l'ordre féroce
 (4 enquête sur les journées révolutionnaires
 À du grand-duc que de se rappeler les articles de la loi
 concernant les circonstances où les forces militaires
+peuvent être employées : : «..
 
-: «.. Ce ne sont pas les autorités militaires, mais les
+Ce ne sont pas les autorités militaires, mais les
 autorités civiles, qui doivent décider quand il faut se
-servir des armes; on ne doit en venir que lorsque les
+servir des armes; on ne doit en venir là que lorsque les
 autorités civiles ont épuisé tous les moyens d'apaiser
 la foule. Les autorités militaires ne peuvent agir sans
 ordres des autorités civiles que dans le cas où la foule
@@ -5893,6 +6070,7 @@ attaque les troupes ou quand il faut sauver des personnes attaquées à main arm
 quand les troupes entrent en action, elles ne peuvent
 tirer qu'après avoir fait les trois sommations légales...
 Elles ne peuvent tirer que lorsque les autres moyens ont
+été employés. »
 
 Oui, la loi russe dit cela; le journal Nachi Dni citait
 
@@ -5948,7 +6126,8 @@ téléphone du ministère. Stupéfaction! C'est M. Witte
 
 rend à l'invitation.
 
-ï « Il m'est revenu, commence M. Witte, qu'on m'accuse, dans certains milieux, d'avoir part aux événe_ ments du 9 janvier. C'est faux, abominablement faux.
+ï « Il m'est revenu, commence M. Witte, qu'on m'accuse, dans certains milieux, d'avoir eu part aux événe_ ments du 9 janvier. C'est faux, abominablement faux.
+Je tiens à ce qu'on le sache ; je tiens surtout à ce qu'on
 le sache parmi les jeunes gens. Dites-le aux étudiants,
 je sais que vous avez de l'autorité sur eux. Leur opi_ nion m'importe beaucoup. Je puis tout vous dire... mais
 4 croyez-vous que tout ce que je dirai est la vérité?
@@ -5978,12 +6157,13 @@ de s'y présenter et me réclamaient d'urgence. J'arrive.
 
 une délégation d'ouvriers, parce que j'avais été en rela-”
 tion avec eux pendant mon passage au ministère des
+Finances. «
 
-« Je trouve en effet chez moi dix personnes et parmi
+Je trouve en effet chez moi dix personnes et parmi
 elles Arseniev, Karéiev, Hessen, etc., que je connaissais.
 
 Je leur demande ce qu'ils veulent. Ils me conjurent
-d'empêcher la collision qui se produirele lendemain.
+d'empêcher la collision qui va se produirele lendemain.
 — Que puis-je faire? Je puis tenter un coup hardi, aller
 trouver le tsar à Tsarskoïé Sélo. Mais il est minuit.
 serai à deux ou trois heures du matin. Je réveillerai le
@@ -6015,7 +6195,8 @@ comme coupable par abstention, non commeinstigateur. »
 A ces mots, Witte devint tout rouge et s'écria:
 È « Pourquoi cette rigueur injuste? Est-ce que la société
 ne sait pas que le président du comité des ministres n'a
-— Nous savons bien que cette fonction tient lieu à
+aucune force ? —
+Nous savons bien que cette fonction tient lieu à
 l'ordinaire de retraite honorable... mais nous vous conai naissons comme un homme sage et un homme d'esprit,
 et nous pensions que, dans cette situation, vous pourriez
 influer sur la politique. »
@@ -6030,7 +6211,7 @@ enquête sur les journées révolutionnaires.,
 — Alors, comment expliquer que, tout en la supprimant, on ait nommé le général Trépov, gouverneur
 général de Pétersbourg? Comment expliquer ces provocations des agents de la police qui excitent le peuple
 contre les intellectuels, contre les étudiants? N'y a-t-il
-pas une contradiction?
+pas là une contradiction?
 — C'est vrai. Maïs c'est par le journal, comme vous,
 7 que j'ai appris la nomination du général Trépov! Je
 n'en suis pas responsable, comme je ne suis pas responsable des événements du 9 janvier. Croyez-le. Dites-le. »
@@ -6059,9 +6240,10 @@ encore, il est impossible de donner un nombre exact, et
 1 il est probable que ce nombre ne sera jamais connu.
 Il semblerait que les rapports des médecins des
 à hôpitaux dussent être une base certaine pour le calcul.
+J'ai cherché de ce côté et je me suis appliqué à recueillir
 1 et à additionner les chiffres. Ils dépassaient à peine les
 1 données officielles. Le gouvernement disait-il donc la
-4 vérité, à quelques cadavres près? Sans parler de l'opipion publique, des témoignages sûrs étaient pour
+4 vérité, à quelques cadavres près? Sans parler de l'opipion publique, des témoignages sûrs étaient là pour
 1 crier le contraire.
 Une doctoresse, en relations directes avec les médecins des hôpitaux, me déclare: « Les chefs de services
 À ont reçu des instructions formelles de ne pas livrer le
@@ -6086,22 +6268,22 @@ Un correspondant de la Rouss s'y présente pour visiter la morgue. On l'y condui
 qu'une salle. Comme il connaît la disposition des lieux,
 en sortant il pousse vivement la porte d'une autre salle
 qu'il sait faire partie de la morgue. Celle-ci aussi est
-pleine de cadavres qu'il n'aurait pas voir.
+pleine de cadavres qu'il n'aurait pas dû voir.
 D'ailleurs, quel que soit le nombre des cadavres recon_ nus par les médecins en chefdes hôpitaux, quel que soit
 même le nombre réel des cadavres reçus aux hôpitaux,
-ce n'est qu'une indication vague relativement à la seule
+ce n'est là qu'une indication vague relativement à la seule
 chose qui importe: la vérité sur le nombre total des
 victimes (morts et blessés) de la journée des massacres.;
 En effet, les morts recueillis dans les hôpitaux le
 22 janvier ne sont pas tous les morts. Beaucoup de cadavres furent jetés dans les commissariats de police et
 les casernes et emportés de là, pendant la nuit, non
 aux hôpitaux, mais aux cimetières. Le public est unanime à affirmer cette soustraction de cadavres et les
-médecins ne nient pas qu'elle ait se faire.
+médecins ne nient pas qu'elle ait pu se faire.
 J'ai recueilli à ce sujet deux témoignages caractéristiques:
 Suivant l'un, des ouvriers ayant cherché, sans pouvoir
 les trouver, dans tous les hôpitaux de Pétersbourg, les
 corps d'amis ou de parents qu'ils n'avaient pas vus revenir le dimanche, se rendirent dans les cimetières et
-creusèrent la terre où elle portait des traces d'avoir
+creusèrent la terre là où elle portait des traces d'avoir
 été fraîchement remuée. Ils découvrirent des corps
 qu'on avait enterrés sans cercueils.
 
@@ -6159,16 +6341,17 @@ aussi, ils ont déchaïîné contre eux une juste haïne si violente qu'elle pro
 Une ouvrière, une femme mariée de trente-cinq ans,
 employée dans une fabrique de chaussures, déclare
 
-qu'elle a tirer deux coups de canon contre le cortège
+qu'elle a vu tirer deux coups de canon contre le cortège
 des ouvriers de Narva, dont elle faisait partie. Elle est
 sincère. Il est certain qu'elle l'a vu. Il est certain aussi
 que les troupes postées à Narva n'avaient pas de canons
 à leur disposition.
 
 Un isvochtchik déclare: « Oui, oui, on raconte dans
-les journaux qu'il y a en tout 96 morts. Mais moi,
+les journaux qu'il y a eu en tout 96 morts. Mais moi,
 j'en ai compté 160 couchés par terre, rien qu'à l'hôpital
 Alexandre. » Il a compté... On le presse: en réalité, ila
+évalué.
 
 Après les terribles décharges sur la procession de
 Narva, un étudiant s'est précipité. Il a compté les
@@ -6185,7 +6368,7 @@ comptés. C'est aussi un témoin sincère. La seule chose
 
 incompréhensible, c'est qu'un homme qui, en un pareil
 
-moment, était capable de compter, n'ait compter
+moment, était capable de compter, n'ait pu compter
 que jusqu'à
 
 En me basant sur la conformité de certains témoignages qui acquièrent pour moi de la valeur par leur
@@ -6210,7 +6393,7 @@ accusation extrêmement grave qui fut portée contre le
 
 4 gouvernement russe: en beaucoup d'endroits les soldats
 auraient tiré avec des balles genre « dum-dum ». J'ai
-moi-même entre les mains une des balles incrimi-
+eu moi-même entre les mains une des balles incrimi-
 
 « nées. Elle venait d'être extraite du genou d'un tout jeune
 ouvrier blessé au Pont de Police. L'enveloppe de cuivre
@@ -6239,6 +6422,8 @@ liste établie pour le cimetière Préobrajensky donne le total
 enquêtes menées de trois côtés différents donnent les chiffres de
 960 — 1.038 et 1.216 comme total des tués dans la journée du
 
+RANCE 7e LASER Her ASS :
+
 Je ne crois pas, du reste, que l'horreur des massacres
 se mesure précisément, ou en tout cas uniquement, au
 nombre des victimes. Un chiffre n'aurait pas pour moi
@@ -6254,7 +6439,7 @@ ne furent à aucun moment, ni en aucun endroit, justifiées.
 
 Dire que les ouvriers s'avancèrent par certaines voies
 au nombre de 30 ou 50.000, brandissant des armes ou
-lançant des bombes (comme je l'ai écrit dans certaines dépêches), c'est non seulement dire une chose
+lançant des bombes (comme je l'ai vu écrit dans certaines dépêches), c'est non seulement dire une chose
 fausse pour le plaisir d'ajouter de la couleur au récit,
 mais c'est en même temps vouloir disculper au prix
 d'un mensonge le gouvernement russe. Ce qui fait justement que son crime n'a pas d'excuse, c'est qu'il fit
@@ -6285,7 +6470,7 @@ leur a adressé les paroles suivantes:
 
 « Je vous ai mandés afin que vous puissiez entendre
 personnellement Ma volonté, et la communiquer directement à vos camarades. Les malheureux événements,
-qui se sont produits dernièrement et qui ont des
+qui se sont produits dernièrement et qui ont eu des
 
 conséquences tristes mais inévitables, ont été causés par
 le fait que vous vous étes laissé induire en erreur par
@@ -6298,6 +6483,9 @@ relative à vos besoins, ils vous incitaient à prendre part
 
 … dans un moment où tous les véritables Russes doivent
 … travailler de concert et sans tréve, afin de vaincre notre
+ennemi extérieur si opiniâtre.
+
+Des dut A
 
 le pardon du Tsar
 « Les grèves et les réunions séditieuses ne font que
@@ -6309,7 +6497,8 @@ a bien des choses à améliorer et à organiser; mais
 prenez patience. Vous comprenez vous-mémes, en toute
 conscience, qu'il faut étre également juste envers vos
 patrons et prendre en considération les intérêts de Notre
-« Mais c'est un crime que de réunir une foule séditieuse pour Me déclarer vos besoins. À
+industrie. «
+Mais c'est un crime que de réunir une foule séditieuse pour Me déclarer vos besoins. À
 « Dans Ma sollicitude pour les ouvriers, Je veillerai
 à ce que l'on fasse tout ce qu'il est possible de faire pour À
 améliorer leur condition, et à ce qu'on leur donne les À
@@ -6317,7 +6506,8 @@ moyens et la possibilité de faire connaître leurs nou- À
 veaux besoins, au fur et à mesure que ceux-ci se mani-
 « Je crois à l'honneur des ouvriers et à leur dévoue
 ment inaltérable envers Moi, et Je leur pardonne leur
-« Retournez maintenant à vos paisibles travaux;
+faute. «
+Retournez maintenant à vos paisibles travaux;
 mettez-vous à l'œuvre, vous et vos camarades, en faisant
 le signe de la croix. Que Dieu vous soit en aide. »
 
@@ -6386,8 +6576,10 @@ ceux des individus d'autres classes.
 
 D'affranchir la population rurale, dans toutes les mani-!
 festations de sa vie personnelle et communale, de la tutelle
+administrative ;
 
 De la défendre par une forme régulière d'institutions
+judiciaires ;
 
 9° Les institutions (zemstvos et municipalités) dans lesquelles se concentre de préférence la vie sociale et locale,
 doivent être mises à même de remplir la tâche qui incombe
@@ -6426,6 +6618,7 @@ concours il puisse amener notre patrie dans une nouvelle
 voie où Le développement de l'État se fera suivant le ferme
 principe de la coopération du pouvoir et du peuple.
 Déclaration des ingénieurs
+réunis en assemblée
 le dimanche 5|18 décembre, à Saint-Pétersbourg:
 fpage 38 du cahier]
 Une assemblée d'ingénieurs de toutes branches, après
@@ -6518,6 +6711,7 @@ besoins du peuple, et voulant garantir la marche régulière
 dans Notre Patrie de la vie politique et sociale, Nous atta- il
 
 chons un caractère d'urgence à ce qui suit, et croyons
+devoir :
 
 1. — Affermir par des mesures effectives le maintien des
 
@@ -6558,6 +6752,7 @@ je quelques documents à
 ; localités où ces lois sont appliquées soit restreint au possible et à ce que les restrictions apportées par ces lois au
 libre exercice de leurs droits, par les particuliers, ne soient
 à admises que dans les cas où la sécurité de l'Empire se trouve À
+véritablement en danger.
 6. — Procéder, — en vue de confirmer Notre sincère et invariable désir, exprimé dans Notre Manifeste du 26 février
 1903, et qui est de ne pas restreindre la tolérance religieuse
 garantie par les lois fondamentales de l'Empire, — à la
@@ -6582,7 +6777,7 @@ rit importantes à accomplir sur les bases précitées dans un
 avenir prochain, réformes dont une partie, conformément
 aux indications que Nous avons données antérieurement, Ni:
 forme déjà l'objet d'études préliminaires, Nous trouvons
-bon en même temps, la diversité et l'importance de ces
+bon en même temps, vu la diversité et l'importance de ces
 réformes, d'établir dès à présent la procédure à suivre pour
 élaborer le programme de leur réalisation dans le plus bref a
 délai et dans la mesure la plus absolue. Du nombre des institutions de Notre Empire c'est au comité des ministres;
@@ -6600,6 +6795,7 @@ l'exécution de ce qui précède.
 Tsarskoïé Sélo, le 12 décembre 1904
 [page 47 du cahier]!
 Le Messager officiel du 14/27 décembre publiait le
+communiqué suivant :
 Pendant les réunions de membres de divers zemstvos, qui
 se sont tenues à Saint-Pétersbourg dans le courant de lautomne dernier, il a été exprimé le vœu que l'on procède à
 des réformes dans l'administration intérieure de l'Empire.
@@ -6613,7 +6809,7 @@ produite dans la société, — surtout parmi la jeunesse facile
 À dans plusieurs des villes de l'Empire; on y a déclaré néces-
 - saire de soumettre au gouvernement plusieurs exigences,
 
-impossibles à réaliser, les bases inébranlables de l'organisation de l'État régies par les lois fondamentales de À
+impossibles à réaliser, vu les bases inébranlables de l'organisation de l'État régies par les lois fondamentales de À
 lEmpire; des attroupements, des démonstrations ont
 lieu dans les rues et on a ouvertement opposé résistance à
 
@@ -6656,6 +6852,7 @@ des lois existantes. La presse, en appréciant sainement les
 régulier s'est interrompu dans ces derniers temps. « a
 
 du prince Troubetskoï, maréchal de la noblesse et président d'office du Zemstvo du gouvernement de
+Moscou.
 [page 68 du cahier]
 Altesse, vous recevrez aujourd'hui une adresse à Sa Majesté l'empereur, rédigée par le Zemstvo du gouvernement
 de Moscou.
@@ -6668,6 +6865,7 @@ de Fadresse par le Zemstvo.
 Cette lettre n'a d'autre objet que de vous expliquer,
 prince, et de vous prier de consentir à exposer à Sa Majesté
 les motifs qui m'ont guidé lorsque le Zemstvo a résolu de
+parler.
 Je partage complètement la conviction que la Russie se
 trouve, aujourd'hui, à une époque d'anarchie et de mouvement révolutionnaire. Ce qui se passe n'est pas du tout une
 simple agitation de la jeunesse. La jeunesse ne fait que traduire la situation dans laquelle se trouve la société entière.
@@ -6678,7 +6876,7 @@ lempereur lui-même, et c'est pourquoi le devoir de tout
 
 sujet sincèrement dévoué est de prévenir, par tous les
 moyens qui sont en son pouvoir, une Calamité irréparable.
-Il y a quelque temps, j'ai le bonheur d'exposer sincèrement et véridiquement à l'empereur, du mieux que j'ai pu,
+Il y a quelque temps, j'ai eu le bonheur d'exposer sincèrement et véridiquement à l'empereur, du mieux que j'ai pu,
 la situation présente de la nation. Je m'efforçai de lui expli-
 À quer que ce qui se passe aujourd'hui « n'est pas une émeute,
 
@@ -6686,10 +6884,12 @@ mais une révolution que le peuple russe est entraînéà
 une révolution dont il ne veut pas, et que l'empereur peut
 prévenir. Mais il y a pour cela un seul, un unique moyen
 c'est que le tsar ait confiance dans les forces nationales et
+sociales.
 Je suis convaincu de toutes les forces de mon âme, que si
 l'empereur veut grouper ces forces autour de lui, la Russie
 peut échapper aux horreurs de la révolte sanglante qui la
 3: menace et peut conserver son empereur et son pouvoir
+autocratique.
 ï Alors que tout le monde pense avec angoisse et avec terLs reur à toutes ces choses, ne pas accorder à ces hommes le à
 PAU: droit de dire à leur empereur ce qui épouvante et torture
 chacun d'eux, c'est dépasser les limites des forces humaines,
@@ -6700,6 +6900,7 @@ se trouve aujourd'hui quiconque a une famille, des enfants.
 responsable, en ma qualité de président de l'assemblée: ma
 à conscience est pure devant l'empereur, et je suis tranquille.
 Recevez l'assurance de ma considération et de mon À
+Je dévouement.
 Rare Votre humble serviteur
 Pétition des ouvriers au tsar
 [page du cahier]
@@ -6721,6 +6922,13 @@ ce moment terrible, où mieux vaut la mort que la prolongation de souffrances in
 abandonné le travail et nous avons déclaré à nos patrons
 que nous ne recommencerons pas à travailler tant qu'ils
 n'auront pas satisfait nos demandes.
+Sophocle, en continuant :
+Car la cité,comme tu le vois là (et) toi-même, roule
+à présent d'un violent roulis, désormais incapable de
+
+la tête des fonds de ce roulis rouge de sang,
+par les bourgeons des fruits de la terre,
+par les enfantements stériles des femmes; !
 
 Ce que nous demandons est peu de chose. Nous ne désirions que ce sans quoi la vie n'est pas une vie, mais un
 bagne et une lorture infinie.
@@ -6729,6 +6937,7 @@ Notre première demande était que nos patrons examinent
 ensemble, avec nous, nos besoins; mais cela même, on nous
 l'a refusé, on nous a refusé le droit de parler de nos
 besoins, trouvant que la loi nous reconnaît pas ce
+droit,
 
 Illégale, aussi, a été trouvée notre demande de diminuer
 le nombre des heures de travail jusqu'à huit heures par
@@ -6744,6 +6953,11 @@ terribles courants d'air, les pluies et les neiges. Suivant nos
 patrons, tout se trouvait illégal: toute notre demande était
 un crime, et notre désir d'améliorer notre situation, — une
 insolence, outrageante pour nos patrons.
+polo, à
+et cela ne sachant rien de nous de plus, ni
+n'en ayant été enseigné, mais c'est par une assistance
+divine que l'on dit et que l'on pense que tu nous
+notre vie ;
 
 Sire! nous sommes ici plus de 300.000, et tous hommes
 seulement par les apparences, par l'aspect; en réalité, on
@@ -6755,6 +6969,7 @@ prendre des mesures pour améliorer notre situation. Qui- » conque parmi nous o
 exil. On punit chez nous, comme un crime, un cœur bon,
 une âme compatissante. Avoir pitié d'un homme opprimé,
 torturé, sans droits, — c'est commettre un crime très
+grave.
 Sire! cela est-il conforme -aux lois divines, par la grâce
 desquelles tu règnes? Et peut-on vivre sous de telles lois?
 Ne vaut-il pas mieux mourir, mieux pour nous tous, travailleurs de toute la Russie? Que les capitalistes et les
@@ -6768,7 +6983,7 @@ son propre sort; délivre-le de l'oppression intolérable des
 fonctionnaires; détruis le mur entre toi et ton peuple, — et
 ; qu'il gouverne le pays avec toi. Car tu règnes pour le
 bonheur du peuple, — et c'est ce bonheur-là que les fonc- À
-tionnaires nous arrachent des mains: il n'arrive pas jusqu'à nous; nous ne recevons que la souffrance et l'humilia-
+tionnaires nous arrachent des mains: il n'arrive pas jusqu'à nous; nous ne recevons que la souffrance et l'humiliation.
 Envisage sans colère et avec attention nos demandes
 elies tendent non pas vers le mal, mais vers le bien, Sire!
 Ce n'est pas l'arrogance qui parle en nous, c'est la conscience
@@ -6793,10 +7008,12 @@ mort prochaine. Mais cette mesure, à elle seule, ne peut
 pas guérir toutes nos plaies. D'autres nous sont nécessaires
 et nous t'en parlons, Sire, comme à notre père, franchement
 et ouvertement.
+Sont nécessaires : CE
 I. — Les mesures contre l'ignorance et l'arbitraire qui
 règnent parmi le peuple russe.
 1° La liberté et l'inviolabilité individuelles, la liberté de
 parole, de presse, de réunion, de conscience en matière de
+religion ;
 L'instruction publique universelle et obligatoire aux
 frais de l'Etat;
 La responsabilité des ministres devant le peuple et la
@@ -6809,21 +7026,28 @@ IL. — Les mesures contre la misère du peuple.
 par l'impôt direct et progressif sur le revenu;
 2° L'abolition des annuités de rachat, le crédit à bon marché et Le retour graduel de la terre au peuple.
 IL. — Les mesures contre l'oppression du Travail par le
+Capital.
 1° La protection du travail par la loi;
 2° La liberté des sociétés de consommation, de production
 et des sociétés personnelles;
 3° La journée de 8 heures et la réglementation des travaux
+supplémentaires ;
 4° La liberté de la lutte du travail contre le capital;
 
 5° La participation des représentants des classes ouvrières
 ; à l'élaboration du projet de loi sur l'assurance gouverne- -
 mentale des ouvriers;
+Le salaire normal.
 Ê Voilà, Sire, les besoins principaux que nous sommes
 venus te présenter. Ordonne et juge de les faire exécuter,
 et tu rendras la Russie glorieuse et heureuse, et tu laisseras
 gravé pour jamais ton nom dans les cœurs de nos petitsfils et de nos arrière-petits-fils. Mais si tu ne l'ordonnes
 pas, si tu ne réponds pas à nos prières, nous mourrons
 sur cette place même, devant ton palais.
+
+terre, comme tu en es le maître, il est plus beau d'en
+être le maître avec des hommes que vide;
+
 Nous n'avons plus où aller, et dans quel but? Deux LE
 routes seulement s'offrent à nous: l'une vers la liberté et à
 le bonheur, l'autre vers la tombe. Indique-nous celle à
@@ -6851,6 +7075,7 @@ les patrons de diverses usines et fabriques.
 Ensuite, au mois de décembre dernier, la Société poussa
 les ouvriers de l'usine Poutiloy à s'immiscer dans l'affaire
 de quatre ouvriers qui avaient été renvoyés de cette
+usine.
 
 Or, comme il fut établi dans la suite, la plupart de ces
 ouvriers n'avaient pas été renvoyés, mais avaient volontairement abandonné le travail à l'usine.
@@ -6878,6 +7103,7 @@ plus en plus grandes. Ces exigences, dont la plupart ont
 étaient répandues par des imprimés au milieu des ouvriers.
 
 Au début, ces réclamations ne visaient que des questions
+d'intérêt purement local, n'ayant trait qu'à certaines
 fabriques ou usines, mais ensuite elles touchèrent à des
 questions générales, à la journée de travail de huit heures,
 à la participation des institutions ouvrières dans le règlement des différends entre patrons et ouvriers, etc.
@@ -6886,6 +7112,7 @@ Les directeurs des entreprises industrielles atteintes par
 la grève s'étant réunis en conférence, décidèrent que l'on
 ne saurait faire droit à quelques réclamations des ouvriers
 sans menacer de faillite l'industrie russe, mais que certains
+à autres desiderata pouvaient être pris en considération en
 
 une certaine mesure, chaque entreprise devant prendre une
 décision en ce qui la concernait. Toutefois, en se déclarant
@@ -6895,10 +7122,12 @@ ne pourraient aboutir qu'après une discussion en détail et À
 qu'on ne saurait arriver à une entente qu'à la condition de
 les mener séparément pour chaque fabrique et usine. Les
 ouvriers refusèrent d'entamer les pourparlers sur cette
+base.
 Comme la grève n'était accompagnée d'aucun désordre,
 les autorités ne prirent aucune mesure répressive, il ne fut
 opéré ni arrestation, ni descente de police parmi les
-les menées séditieuses des cercles de propagande
+ouvriers.
+Or les menées séditieuses des cercles de propagande
 politique ne tardèrent pas à se manifester sous l'influence
 de la « Société des ouvriers des fabriques et usines et;
 cette même Société, obéissant à l'aumônier Gapone, com,
@@ -6913,6 +7142,7 @@ relative aux besoins de la classe ouvrière. En répandant ce ne
 bruit, on taisait à dessein toutes les intentions politiques et
 l'on trompait de la sorte la plupart des ouvriers sur le vrai
 but que l'on poursuivait en les convoquant sur la place du Le
+Palais.
 Le sermon fanatique prêché par le prêtre Gapone, ou- à
 blieux de la sainteté de son devoir, et l'agitation provoquée
 par des individus malintentionnés, excitèrent les ouvriers à
@@ -6948,7 +7178,7 @@ où se trouve le commissariat de police 2 de VassiliOstrov et en ont complèteme
 Le soir cinq magasins ont été pillés sur la Grande et
 la Petite Perspectives du Vieux-Pétersbourg.
 
-Le 10 janvier, les troupes n'ont pas à réprimer de troubles et les détachements militaires n'ont pas besoin de
+Le 10 janvier, les troupes n'ont pas eu à réprimer de troubles et les détachements militaires n'ont pas eu besoin de
 faire usage de leurs armes, car la foule se dispersait dès que
 les troupes apparaissaient.
 
@@ -6967,6 +7197,8 @@ On ne signale ni morts ni blessés pour la journée du
 
 (1) Page 158 du cahier.
 
+PATTES A
+
 Le nombre des personnes tuées le 9 janvier s'élève, d'après
 des informations exactes, à 96, et celui des blessés à
 (dont 53 se sont présentés dans les ambulances).
@@ -6975,11 +7207,13 @@ des informations exactes, à 96, et celui des blessés à
 Les événements qui se sont produits ces derniers jours à
 Saint-Pétersbourg ont prouvé qu'il était nécessaire de recou-;
 rir à des mesures exceptionnelles dictées par les circonstances que nous traversons, afin de protéger l'ordre et la
+sécurité publique.
 Nous avons jugé nécessaire d'instituer dans ce but les,
 fonctions de gouverneur-général de Saint-Pétersbourg, sur À
 la base des lois relatives à l'administration supérieure des À
 provinces et des règles suivantes:
 1) Les pouvoirs du gouverneur-général de Saïnt-Pétersbourg s'étendent à la ville et au gouvernement de Saint- À
+Pétersbourg;
 2) Dans le domaine des questions ayant trait à la sauve-
 : garde de l'ordre et de la sécurité publique, les pouvoirs du
 gouverneur-général s'étendent à toutes les administrations
@@ -7023,6 +7257,7 @@ l'Intérieur, passe au gouverneur-général;
 9) Le gouverneur-général a le pouvoir d'interdire le séjour
 dans la ville et le gouvernement de Saint-Pétersbourg, aux
 personnes à l'égard desquelles cette mesure sera reconnue
+nécessaire.
 Le Sénat dirigeant prendra les mesures nécessaires pour
 l'exécution des présentes.
 Tsarskoïé Sélo, le 11 janvier 1905
@@ -7042,6 +7277,7 @@ de la classe ouvrière pour masquer ainsi leurs vues criminelles, et, par des pr
 : les ouvriers dans une fausse voie. Cette propagande sédi-
 tieuse causa différents désordres qui éclatèrent dans la
 capitale et dont la répression nécessita l'intervention de la Ni
+force armée.
 Ces faits sont extrêmement regrettables. En semant le
 désordre, les gens mal intentionnés n'ont pas reculé devant
 les circonstances difficiles que traverse actuellement notre
@@ -7073,6 +7309,7 @@ avec ces intérêts. Les ouvriers sont invités à reprendre leur
 travail habituel qui est tout aussi indispensable pour le
 gouvernement que pour eux-mêmes, car demeurant sans
 travail, ils se condamnent, eux et leurs familles, à la
+misère.
 
 Que ceux de la classe ouvrière qui reprendront le travail,
 sachent bien que leurs besoins sont aussi chers au cœur de
@@ -7085,6 +7322,7 @@ par cette mesure, et que le ministère des finances entreprend immédiatement, p
 d'un projet de loi tendant à la réduction des heures de travail ainsi que d'autres réformes qui visent à fournir à la
 classe ouvrière les moyens légitimes de délibérer sur
 ses besoins et de faire parvenir ses désirs aux autorités
+compétentes.
 
 Il faut que les ouvriers des usines et fabriques, et de
 toutes les entreprises industrielles, sachent que, dès qu'ils
@@ -7165,11 +7403,11 @@ envoyé par une administration de pompes funèbres, attelé
 d'un seul cheval, attendait devant la porte de la section de
 chirurgie; au premier, une salle était éclairée a giorno;
 quelque chose de grave s'y passait. On attendait la descente de quelques corps. Des silhouettes vagues se pressaient tristement sur le trottoir dans l'ombre. Cette scène a
-se passer dans bien des endroits, ce soir-là.
+dû se passer dans bien des endroits, ce soir-là.
 
 N'insistons pas sur les détails. Les responsabilités, quand
 il s'agit de savoir si la troupe qui décime l'émeute aurait
-ou n'aurait pas retarder le feu, paraissent diffcilement pondérables. Qu'il nous soit permis cependant de ramener nos lecteurs à des préoccupations d'une portée plus à
+pu ou n'aurait pas pu retarder le feu, paraissent diffcilement pondérables. Qu'il nous soit permis cependant de ramener nos lecteurs à des préoccupations d'une portée plus à
 grave. Quand la sûreté même de la Patrie est en jeu, que À
 le succès même de l'émeute est voulu avec joie par une vo- À
 lonté intense et organisée, quand les dehors d'apparence
@@ -7197,7 +7435,7 @@ plaies sociales et ne servira pas à écarter les abus ou à confondre ceux qui 
 qu'en temps de guerre, l''émeute est sacrilège, car elle tend
 à paralyser la défense nationale sous les coups de l'ennemi.
 
-Restons-en pour aujourd'hui.
+Restons-en là pour aujourd'hui.
 
 Les trois jours qui ont suivi la sanglante journée du
 (22) janvier ont été des jours atroces, patrouilles dans les
@@ -7217,15 +7455,16 @@ passer pour du libéralisme. En bas, les racontars du popolino de la capitale, t
 maîtres: les concierges, les cuisinières et les boutiquiers
 disant volontiers: « le gouvernement, les maîtres et nous ».
 Après les fusillades, impressions de rues, les premières
-heures dans les groupes: moins de terreur que d'apaisement, curiosité pour les récits nerveux des gens ensanglantés qui racontent et ce qu'ils ont ou subi.
+heures dans les groupes: moins de terreur que d'apaisement, curiosité pour les récits nerveux des gens ensanglantés qui racontent et ce qu'ils ont vu ou subi.
 
 Somme toute, on sent qu'une grande poigne s'est abattue,
 que quelque chose de fort a parlé en trouant les rangs;
 puis et là, limpression de la peur, mais on se calme vite
 en voyant les bivouacs, les gamelles, le soldat bonasse, les
+fusils paisiblement en faisceaux.
 
 È Le lendemain de l'émeute, lexaspération sourde empoigne
-les cœurs et crescendo; on oublie déjà la face hippocratique des morts que l'on a vus, le cauchemar d'hier; une
+les cœurs et va crescendo; on oublie déjà la face hippocratique des morts que l'on a vus, le cauchemar d'hier; une
 promenade à travers les halles ou dans les faubourgs vous
 ; fait respirer une atmosphère de colère intense, rentrée, qui
 vous baigne de tous côtés, En même temps, vous apprenez
@@ -7235,20 +7474,23 @@ Telle a été l'atmosphère ambiante dans les journées de
 lundi, mardi et mercredi. Cependant, en prêtant l'oreille aux
 conversations de ces infimes, vous surprenez un courant
 : d'opinions plus récent qui combat déjà la note dominante:
-« On nous a trompés; on nous a amenés où l'on savait
+« On nous a trompés; on nous a amenés là où l'on savait
 qu'il y aurait le plomb et l'émeute; on nous a fait demander;
-ce qui n'était pas dans nos cœurs; on s'est joué de nous,
+ce qui n'était pas né dans nos cœurs; on s'est joué de nous,
 on a spéculé sur nos sentiments les plus élevés et les plus
+sacrés. »
 A Dieu ne plaise, vis-à-vis du chaos qui naît petit à petit
 dans ces âmes naïves, à Dieu ne plaise que les sentiments
 de ces pauvres gens, justes en principe, n'amènent à de
 regrettables représailles sur des innocents qui auront le
 malheur de porter sur les épaules l'uniforme des étudiants,
+dont maint agitateur a abusé en venant parmi eux prêcher
+l'émeute.
 Nos lecteurs savent déjà que nous avons réussi, grâce au LL.
 concours gracieux du grand État-major général, à jouir
 pour une fois de l'hospitalité de la typographie militaire, ce.
 qui nous a permis de donner le numéro 6-11, très écourté à
-et en deux langues, l'impossibilité de fournir en entier
+et en deux langues, vu l'impossibilité de fournir en entier
 le texte français suffisant. A
 Le jour même, notre collègue et ami, le professeur Koula-
 À kovsky, directeur du Messager officiel, rédigeait son numéro
@@ -7262,6 +7504,7 @@ pour la dernière fois. Dès aujourd'hui, nous sommes rentrés
 dans l'ordre et nous avons la satisfaction de venir causer
 directement avec nos lecteurs en leur présentant nos
 regrets de les avoir sevrés de nouvelles pendant si longtemps.
+ALEXANDRE
 
 (Journal de Saint-Pétersbourg, 13/26 janvier 1905)
 
@@ -7298,7 +7541,7 @@ de notre foi, de notre humilité.
 ; Notre armée chrétiennement inspirée a offert au monde
 des miracles de bravoure et de patience dans un pays loin- Le:
 tain et étranger. Malgré la constance de ses héroïques À
-défenseurs, nous avons tomber notre citadelle d''ExtrêmeOrient, la forteresse de Port-Arthur, et, par la volonté de à
+défenseurs, nous avons vu tomber notre citadelle d''ExtrêmeOrient, la forteresse de Port-Arthur, et, par la volonté de à
 Dieu, nous ne sommes pas encore parvenus à la fin d'une
 lutte pour laquelle doivent être mises en œuvre toutes les
 forces de la nation.
@@ -7307,6 +7550,7 @@ patrie, tous ses fils, du plus haut placé jusqu'au plus
 humble, devraient manifester leur foi profonde en Dieu,
 adresser au Seigneur de ferventes prières, se laver de leurs
 péchés par la pénitence et se lever maintenant pour la
+défense de la foi, du tsar et de la patrie, et, selon le mot du
 saint apôtre: « Prendre l'armure de Dieu pour pouvoir
 résister dans le mauvais jour, et mener tout à bien, et
 demeurer maître du champ de bataille. » (Épiître aux Éphésiens VI, 13) Cependant, voyez: Une nouvelle épreuve de Ni:
@@ -7368,6 +7612,7 @@ dans ces épreuves de Dieu la main bienfaisante pour
 nous du Très-Haut. « Dieu châtie celui qu'il aime ». Lui,
 la Toute Bonté, il nous punit pour que nous ne nous
 perdions pas à tout jamais, mais au contraire fassions
+pénitence.
 Afligé des troubles funestes qui marquent la vie actuelle
 È du peuple russe, le Saint-Synode au nom de notre sainte
 ; mère, l'Église orthodoxe, implore ainsi tous ses enfants:
@@ -7392,12 +7637,15 @@ Gardez-vous de vos faux conseillers qui, sous couleur de À
 ; des désordres qui vous font perdre votre demeure et votre
 nourriture. Ils sont les sous-aides et les agents soudoyés
 de l'ennemi mauvais qui veut l'anéantissement de la
-: Fils bien-aimés en notre Seigneur de la Sainte Église
+Russie. :
+Fils bien-aimés en notre Seigneur de la Sainte Église
 Orthodoxe de toutes les Russies, le Saint-Synode espère que
 vous imprimerez en vos cœurs la vraie doctrine qui vous
 
-est ici apportée, et il appelle sur vous la bénédiction apos-
-« Que Dieu multiplie en vous la miséricorde, la paix et la
+est ici apportée, et il appelle sur vous la bénédiction apostolique. «
+Que Dieu multiplie en vous la miséricorde, la paix et la
+charité ! »
+En humilité ANTON, métropolite de SaintPétersbourg et
 cou et Kolomna.
 En humilité FLAvIAN, métropolite de Kiev
 et Galitch.
@@ -7411,6 +7659,7 @@ Les correspondants de Londres affirment que les désordres
 survenus dans les chantiers maritimes de Pétersbourg, de
 Libau et de Sébastopol, de même que les grèves de Westphalie ont été organisés par des agents provocateurs anglo-
 : japonais pour retarder le départ des escadres de la Baltique
+et de la Mer Noire.
 Des sommes énormes ont été dépensées pour l'agitation
 Expliquez la vérité au peuple russe.
 A Paris, les Japonais se vantent ouvertement d'avoir

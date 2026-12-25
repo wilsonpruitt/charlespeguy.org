@@ -5,10 +5,11 @@ lang: fr
 title: Vraiment vrai
 author: charles-peguy
 isAvertissement: false
-wordCount: 800
+wordCount: 751
 ---
 où Mon cher Péguy,
 J'ai le plaisir de vous annoncer la naissance des Cahiers
+Nivernais.
 La politique est une belle chose. IL est noble et beau
 - d'être radical socialiste, d'organiser des réunions éleetorales, de rédiger des programmes, de fonder des comités
 pour soutenir une candidature. De bonnes polémiques
@@ -30,6 +31,8 @@ Il s'est trouvé un homme qui les a mis en rapport, qui
 _._ appelées je crois convocations, et nous a réunis.
 Cet homme, c'est le commandant de recrutement de
 Nevers, qui convoqua ses réservistes pour leur faire faire
+jours.
+Ce fut donc à la caserne, à la table de la cantinière,
 1 madame Garnier, que huit ou dix Nivernais, hommes
 d'études et de bonne volonté, firent connaissance. Ils
 s'aperçurent qu'ils avaient des idées communes, des tendances pareilles. Ils regrettèrent de ne s'être pas connus
@@ -37,6 +40,7 @@ plus tôt, mais convinrent du moins de ne pas se perdre de
 vue, et d'essayer d'agir ensemble.
 ‘(ah Pendant une marche-manœuvre dans laquelle je remplissais avec honneur et fidélité les importantes fonctions
 d'homme de communication, l'idée me vint de fonder ici
+quelque chose d'analogue aux cahiers.
 
 Deux amis qui à l'école de section se trouvaient être file
 de base réfléchirent à l'idée, l'approuvèrent, et ce fut placés
@@ -64,10 +68,13 @@ Pour nous aider à retrouver les Nivernais de Paris qui peuvent nous aider — n
 nous vous prions de les adresser à M. Dunois-Catonné,
 rue de Paris, à Nevers, secrétaire de la rédaction.
 
-È M. Emmanuel Defert, 45, boulevard des Batignolles,
+È M. Emmanuel Defert, 45, boulevard des Batignolles, va
 se mettre en relations avec le Groupe des Nivernais de
 
+Paris.
+
 Nous souhaitons que les cahiers nivernais naissent et se vivent justes, vrais, utiles, prospères, libres, qu'ils travaillent solidairement avec nous, mais qu'ils soient libres de nous aussi.
+Le Gérant : CHARLES PÉGUY
 
 À Ce cahier a élé composé et tiré au tarif des ouvriers syndiquës
 
@@ -84,5 +91,6 @@ Fat M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration et pour la librairie tous
 5 les jours de la semaine, le dimanche excepté, — de
 huit heures à onze heures et de une heure à sept À
+‘à heures.
 M. Charles Péguy, gérant des cahiers, reçoit pour
 … La rédaction le jeudi soir de deux heures à cinq heures. à

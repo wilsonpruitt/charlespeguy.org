@@ -5,9 +5,11 @@ lang: fr
 title: Librairie des cahiers
 author: charles-peguy
 isAvertissement: false
-wordCount: 4405
+wordCount: 4079
 ---
 André Bourgeois a fait les envois suivants:
+Onzième Douzième
+Départements:
 Dans ces nombres comptent beaucoup d'abonnés
 éventuels. Nous continuons en effet à recenser dans le
 Bulletin officiel de la Ligue des Droits de l'Homme les
@@ -16,8 +18,8 @@ de nouvelles sections, et nous leur envoyons éventuellement nos cahiers. Nous a
 dans la Paix par le Droit les citoyens qui agissent
 contre la guerre et nous leur envoyons éventuellement
 nos cahiers. Nous prions tous ces abonnés éventuels de
-vouloir bien nous manifester sans retard leurs inten-
-Nous avons supprimer nos abonnements gratuits
+vouloir bien nous manifester sans retard leurs intentions.
+Nous avons dû supprimer nos abonnements gratuits
 (44 (1) Jean Coste ou l'instituteur de village.
 treisième cahier de la deuxième série
 Variant de cent cinquante à deux cent cinquante à peu
@@ -25,7 +27,7 @@ près depuis la fondation de nos cahiers, ils nous coûtaient au moins de deux �
 
 Pour nous aider à supporter cette charge, Les Journaux
 pour tous nous versaient une souscription mensuelle de
-cinquante francs. Ils ont eux-mêmes supprimer cette
+cinquante francs. Ils ont dû eux-mêmes supprimer cette
 subvention. Nous avons alors, mais seulement alors,
 supprimé nos abonnements gratuits.
 
@@ -55,7 +57,7 @@ ils sont des rendez-vous de bafouillage, d'envie et
 d'autorité, autant ils sont précieux quand ils sont des
 {oyers de travail, de lecture, de liberté.
 
-Nous avons reconstituer avec nos retours quelques
+Nous avons pu reconstituer avec nos retours quelques
 premières séries complètes. Nous les vendons au prix
 d'un abonnement ordinaire. Nous ne les vendons qu'à
 nos abonnés.
@@ -70,7 +72,7 @@ mineures et des femmes dans les établissements industriels, compte rendu sténo
 plusieurs articles, allocutions et discours d'Anatole
 consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand
 dans les cahiers 5, 6, 8, ensemble 3 francs
-et dans le cahier épuisé
+et dans le cahier II épuisé
 le socialisme et les intellectuels, — conférence faite
 par M. Paul Lafargue à l'Hôtel des Sociétés Savantes le
 non reou non mis dans le commerce
@@ -81,13 +83,14 @@ le mardi 6 mars 1900, compte rendu sténographique
 treizième cahier de la deuxième série
 Les cahiers épuisés de la première série ne sont plus
 vendus que dans les quelques collections complètes que
-nous avons reconstituer.
+nous avons pu reconstituer.
 Nos collections de la deuxième série sont presque
 entièrement épuisées. Nous prions instamment ceux de
 nos abonnés qui auraient des cahiers en double de vouloir
 bien nous les renvoyer. Réciproquement ceux de nos
 abonnés quin'auraient pas reçu quelques-uns des cahiers
 déjà parus feront bien de nous les demander sans aucun
+retard.
 Beaucoup de nos amis dévoués se servent de leurs
 propres exemplaires pour chercher de nouveaux
 abonnés. Qu'ils n'oublient pas alors de nous demander
@@ -110,7 +113,7 @@ Dans leur deuxième série les Cahiers de la Quinzaine
 ont publié
 le programme de l'École des Hautes Études Sociales
 pour l'année scolaire 1900-1907 épuisé
-le discours par M. Boutroux et l'allocution prononcée par M. Duclaux le lundi 12 novembre 1900,
+le discours lu par M. Boutroux et l'allocution prononcée par M. Duclaux le lundi 12 novembre 1900,
 pour l'inauguration de l'École des Hautes Études
 René Salomé, — vers l'action 2 francs
 le théâtre social, — conférence faite par Jaurès le dimanche 22 juillet 1900 au théâtre de la République,
@@ -121,6 +124,7 @@ Lionel Landry, — courriers de Chine épuisé
 Romain Rolland, — Danton 3 francs
 les intellectuels devant le socialisme, — réponses de
 MM. Paul Mantoux et Charles Guieysse au cahier de
+franc
 cahier d'annonces: les journaux pour tous
 la société des visiteurs
 le Mouvement Socialiste
@@ -141,8 +145,11 @@ version française du cinquième congrès socialiste international, tenu à Pari
 Les Cahiers de la Quinzaine ont fait sténographier
 par les sténographes habituels du Comité général et du
 Parti socialiste français exactement toutes les paroles
+françaises officiellement prononcées au récent congrès
+socialiste international.
 Cette sténographie a une incontestable valeur historique
 parce que la plupart des orateurs ont parlé en
+français
 parce que les dévoués traducteurs officiels choisis
 parmi les délégués ont traduit valablement en français
 les discours prononcés dans les autres langages.
@@ -152,6 +159,7 @@ parce qu'elle était usurpée pour un compte rendu
 analytique établi sans la connaissance des textes
 parce que nous ne voulons soumettre à l'autorité
 de personne, individu ou comité, un texte historique
+établi scientifiquement.
 La sténographie établie par les soins des cahiersaété
 relue par celui des socialistes français qui connaît le
 mieux le mouvement socialiste international.
@@ -161,7 +169,9 @@ Mais on peut recevoir toutes les publications de
 la deuxième série en s'abonnant simplement à la a
 deuxième série des cahiers.
 Nous servons des abonnements ordinaires
+vingt francs
 et des abonnements de propagande
+huit francs.
 Il voa sans dire qu'il n'y a pas une seule différence
 de service entre ces deux abonnements. Nous voulons
 seulement que nos cahiers soient accessibles à tout le
@@ -182,11 +192,14 @@ les abonnés qui paient régulièrement leur abonnement par mensualités ou frac
 treizième cahier de la deuxième série
 
 Nous tenons gratuitement à la disposition de nos
+abonnés
 Marcel et Pierre Baudouin: Jeanne d'Arc, drame en
+trois actes;
 
 Jérôme et Jean Tharaud: la lumière;!.
 
 Pierre Baudouin: Marcel, premier dialogue de la
+cité harmonieuse.
 Envoyer un franc pour les frais d'envoi.
 
 La grosse importance industrielle et commerciale des
@@ -197,10 +210,10 @@ fin juillet ou commencement d'août. Dès à présent nous
 pouvons croire que ce bilan ne sera pas mauvais.
 
 - L'appel très sérieux que nous avons adressé naguère
-à nos amis et à nos abonnés a ce résultat singulier
+à nos amis et à nos abonnés a eu ce résultat singulier
 que nos amis et que nos abonnés ont redoublé de zèle
-efficace pour nous. Aucun ne s'est dit: Puisque devient difficile, je m'en vais. Maïs la plupart se sont dit
-Puisque devient difficile, travaillons. Par ce résultat
+efficace pour nous. Aucun ne s'est dit: Puisque ça devient difficile, je m'en vais. Maïs la plupart se sont dit
+Puisque ça devient difficile, travaillons. Par ce résultat
 nous avons connu que les froussards vulgaires n'avaient
 pas attendu ce moment pour nous abandonner.
 
@@ -210,7 +223,7 @@ nous lui donnons.
 
 Tout nous fait croire que dès la troisième série les
 Cahiers se suffiront financièrement à eux-mêmes. Ils
-vivront par les moyens du bord. J'entends par que le
+vivront par les moyens du bord. J'entends par là que le
 produit des souscriptions extraordinaires et des souscriptions mensuelles régulières, des abonnements de
 souscription, des abonnements ordinaires et des abonESS LIBRAIRIE DES CAHIERS
 - nements de propagande, renforcé des bénéfices que
@@ -218,7 +231,7 @@ nous réalisons dans le commerce de la librairie, couvrira les dépenses. Le pro
 merveilleux. Nous avions 263 abonnés fermes à la fin de
 la première série. Nous en avons aujourd'hui environ
 1.200. Nous avons ainsi gagné au moins 1.000 abonnés,
-puisque nous avons au commencement de la
+puisque nous avons eu au commencement de la
 
 Le taux des abonnements a fort honnêtement pro- à
 gressé. Nous avons cinq ou six abonnements de souscription, à peu près 600 abonnements ordinaires, à peu
@@ -229,6 +242,7 @@ régulièrement. Les anciennes souscriptions mensuelies
 se sont maintenues. De nouvelles sont venues. Une
 vingtaine au moins de nos abonnés se sont mis à nous
 envoyer régulièrement un, deux, trois, cinq francs par
+mois.
 
 Des habitudes nouvelles s'introduisent parmi nous.
 -Un de nos amis russes, l'initiateur des Journaux pour
@@ -269,7 +283,9 @@ que du travail. Dans ces conditions nous pouvons éva-
 
 - Juer à ‘un cinquième environ du prix de vente le bénéfice
 introduit. C'est dire que depuis sa fondation la librairie des cahiers a rapporté aux cahiers, qui en avaient
+besoin, environ deux cent cinquante francs, soit à peu
 près la moitié de ce que nous coûte la fabrication d'un
+cahier ordinaire.
 Nous prions tous nos abonnés de vouloir bien acheter
 tous leurs livres à la librairie des cahiers.
 
@@ -287,9 +303,11 @@ les repues. Et cette opération nous est fort avantageuse.
 Nous faisons dans nos bureaux les plus fortes réductions usuelles, c'est-à-dire que nous y vendons les livres
 exactement aux prix de l'Odéon.
 Nous envoyons franco à domicile à Paris aux mêmes
+conditions.
 
 Nous envoyons franco à domicile en province et
 l'étranger aux prix marqués pour toute commande
+inférieure à onze francs.
 Nous envoyons franco à domicile en province avec
 treizième cahier de la deuxième série
 les plus fortes réductions usuelles, c'est-à-dire exac- ES
@@ -303,13 +321,18 @@ Nos abonnés de Paris, de la province ou de l'étranger
 qui veulent recevoir leurs livres franco à domicile n'ont
 qu'à envoyer à M. André Bourgeois l'énoncé de la commande. Les livres français partiront par le courrier du
 même jour. Les livres étrangers partiront par un courrier de la même semaine.,
+On remplace avantageusement la lettre et le mandat
+par un mandat-carte.
+
 Ceux de nos abonnés qui ont l'intention de nous faire
 de fortes commandes peuvent déposer à M. André
 Bourgeois des sommes qui sont ainsi en compte courant.
 Ils n'ont plus qu'à nous envoyer leurs commandes sur
 carte postale. Nos factures portent le décompte
+chaque envoi.
 Pour nous faciliter le travail, nous demandons à nos
 abonnés de nous envoyer des feuilles ou des fiches de
+commandes exactement énoncées.
 Pour leur faciliter certain choix, nous annonçons les
 nouveautés. Nous ne pouvons pas penser à faire l'annonce des nouveautés spéciales. Mais sur les milliers
 de livres qui paraissent dans l'année il y en a une cinquantaine au plus que tout honnête homme et toute
@@ -330,6 +353,7 @@ part de leurs découvertes.
 Nous avons d'avance dans nos bureaux tous les livres
 que nous annonçons. Nous avons en deux heures les
 livres français. Nous avons dans la semaine les livres
+étrangers.
 Ceux de nos abonnés qui demeurent à Paris nous
 feront plaisir en venant acheter leurs livres dans nos
 bureaux. Notre situation est centrale, en ce sens que
@@ -338,6 +362,7 @@ Nous prions ceux de nos abonnés qui auraient l'intention de nous acheter des li
 vouloir bien nous les commander avant la fin de juillet.
 Il est indispensable que le personnel des cahiers prenne
 un mois et demi de vacances, du lundi premier juillet
+au jeudi quinze août inclus.
 Nous sommes heureux surtout de fournir aux bibliothèques. Nous ne saurions trop engager nos amis
 perdus des campagnes et des petites villes à fonder
 sans formalités des bibliothèques. Autant les groupes
@@ -348,6 +373,8 @@ ment de littérature, mais de sciences, droit, médecine,
 et ainsi de suite.
 
 Nous avons fourni ou nous fournirons à plusieurs
+bibliothèques populaires, — bibliothèques d'universités
+populaires, bibliothèques municipales, bibliothèques
 universitaires, bibliothèques scolaires. On a bien voulu
 nous demander quelquefois conseil pour la constitution même de ces bibliothèques, pour le choix des
 livres, étant donné un crédit de tant. Nous avons ainsi
@@ -357,6 +384,7 @@ dans la troisième série de nos cahiers.
 Étant donné qu'il existe une institution pernicieuse
 nommée la distribution des prix, mieux vaut y distribuer des bons livres que des mauvais. Nous sommes
 en état de vendre et au besoin d'indiquer ces bons
+livres.
 
 Je prie instamment ceux de nos abonnés qui demeurent en province et qui passeront à Paris pendant les
 vacances de vouloir bien venir me voir. Je serai aux
@@ -370,6 +398,7 @@ pour que les cahiers suivent.
 
 Vient de paraître chez Fasquelle, éditeur, en un
 volume de la Bibliothèque Charpentier.
+ALFRED DREYFUS
 Pris dans nos bureaux ou franco
 Franco à domicile en province ou à l'étranger: AS
 Seul ou dans une commande inférieure
@@ -378,6 +407,7 @@ Les anciens dreyfusards voudront avoir ce livre.
 L'auteur le présente ainsi
 Je raconte uniquement dans ces pages ma vie pendant
 les cinq années où j'ai été retranché du monde des
+“vivants.
 Les événements qui se sont déroulés autour du procès
 de 1894 et dans les années suivantes, en France, me
 sont restés inconnus jusqu'au procès de Rennes.
@@ -389,11 +419,13 @@ de la dette initiale pourra commencer peu après. Il
 n'en reste pas moins cette dette. J'en donnerai une
 idée en disant que le déficit n'existerait pas
 si nous n'avions jamais servi d'abonnements
+gratuits ;
 si nous avions fondé la librairie des cahiers en
 même temps que les cahiers;
-si nous n'avions pas à faire le lancement de la
+si nous n'avions pas eu à faire le lancement de la
 Je dirai ailleurs ou j'ai dit?
 pourquoi nous avons servi des abonnements
+gratuits;
 pourquoi nous n'avons pas fondé la librairie des
 cahiers en même temps que les cahiers;
 pourquoi nous avons fait le lancement de la
@@ -401,6 +433,7 @@ Provisoirement il suffit que l'on sache
 que nous ne servons plus d'abonnements gratuits
 que la librairie des cahiers marche bien
 que nous n'aurons plus jamais à faire un grand
+lancement.
 Il reste qu'il pour le présentun déficit, pourlequelje
 me suis engagé corps et biens. Je demande s'il est juste
 qu'on m'en laisse porter toute la responsabilité jusqu'à
@@ -430,6 +463,7 @@ Outre qu'elle produit beaucoup plus, la souscription
 mensuelle régulière a cet avantage moral incomparable
 qu'elle demande au souscripteur une attention constante, une activité maintenue, un effort soutenu. L'ouvrier, l'employé, le professeur, le répétiteur, l'institu__ teur qui pense à nous au commencement de chaque
 mois nous console plus que tout des anciens lâchages
+vulgaires.
 Des amis nous demandent parfois pourquoi nous
 composons les cahiers de telle ou telle manière. Ils
 treizième cahier de la deuxième série
@@ -444,6 +478,7 @@ Nous prions ceux de nos abonnés qui vont en vacances de vouloir bien nous cherc
 dans les régions qu'ils n'ont pas encore épuisées.
 notre connaissance et parmi les républicains il a été
 commis Cette année au moins quatre tentatives de
+boycottage
 la première contre les Cahiers de la Quinzaine;
 la deuxième contre la Coopération des idées;
 la troisième contre les Temps nouveaux;
@@ -456,6 +491,7 @@ cahiers le dossier du boycottage que nous subissons.
 Nous publierons le dossier du boycottag'e exercé contre
 le Mouvement Socialiste quand nous publierons un
 ou plusieurs comptes rendus que nous avons du congrès
+de Lyon.
 Nous publions aujourd'hui un dossier du boycottage
 exercé contre les Temps nouveaux et un dossier de la
 Coopération des idées.
@@ -482,6 +518,8 @@ Le groupe décide, en outre, de soutenir aux prochaines
 élections législatives, une candidature nettement socialiste
 et révolutionnaire.
 
+GEORGES Sorel
+
 nous à SIg
 sumé de tout
 que fut Proud
@@ -490,19 +528,24 @@ dhon de pet
 de le comprend.
 les lecteurs des
 aises de sa
+quelques années
 fargue, dit
 invité les filles
 sur son tombeau
 servateurs et
 Si Proudhon est
+Comité général;
 En jetant les yeux
 spécial pour le socialisme!
 fait bourgeois, d'aprés
 Nous avons reçu cette lettre::.
+rue Cujas
 PARIS C'est moi qui ai rendu
+— compte au Conseil d'adminis-
 Téléphone 801-04 tration de la Société Nouvelle du
 roman de M. Lavergne. Je suis obligé
 d'opposer un démenti catégorique aux propos que vous
+me prêtez.
 Veuillez insérer cette lettre dans votre prochain cahier. De
 Je prépare un mémoire pour assurer définitivement
 ma défense personnelle et celle des cahiers. à

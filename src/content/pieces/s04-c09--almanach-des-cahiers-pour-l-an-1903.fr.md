@@ -5,7 +5,7 @@ lang: fr
 title: Almanach des cahiers pour l'an 1903
 author: charles-peguy
 isAvertissement: false
-wordCount: 18659
+wordCount: 12499
 ---
 des Cahiers
 paraissant vingt fois par an
@@ -30,6 +30,7 @@ l'automne commence le jeudi 2% septembre, à
 5 heures 53 minutes du matin:;
 
 l'hiver commence le mercredi 23 décembre, à minuit
+minutes.
 
 Les jours croissent de 23 minutes SOLEIL LUNE
 
@@ -62,6 +63,8 @@ Premier quartier le 5, à 2 heures 1 minute du matin.
 Le Pleine lune le 12, à 0 heure 27 minutes du matin.
 LUXE Dernier quartier le 19, à 9 heures 40 minutes du soir.
 Nouvelle lune le 27, à 1 heure 41 minutes du soir.
+
+minutes SOLEIL LUNE
 
 8 heures 54 minutes de nuit. lever |coucher| lever coucher!
 Premier quartier le 4, à 7 heures 35 minutes du matin.
@@ -117,6 +120,8 @@ Dernier quartier le 11, à 11 heures 2 minutes du matin.
 QÈE Nouvelle lune le 18, à 9 heures 35 minutes du soir.
 Premier quartier le 27, à 2 heures 32 minutes du matin.
 
+PAPERS A
+
 Le milieu de l'année est le jeudi 2 juillet à midi.
 
 Le jour le plus long de l'année: le lundi 22 juin,
@@ -129,6 +134,7 @@ nuit civile 6 heures
 Dimanche 29 mars. — Invisible à Paris, partielle ou
 milieu à 2 heures 15, finit à 2 heures 45 du matin.
 à 2 heures 37, milieu à 5 heures 20, finit à 7 heures 1 du
+matin.
 commence le samedi 11 avril à 10 heures 44 du soir,
 milieu le dimanche 12 avril à o heure 22 minutes du
 matin, finit à 2 heures 1 du matin.
@@ -150,6 +156,18 @@ qualité de directeur-g'érant du journal Les Cahiers de
 la Quinzaine, dont les bureaux sont sis à Paris, rue de
 la Sorbonne, numéro 8, où étant et parlant à un employé à son service ainsi déclaré
 
+en août 1902, il a été inséré un article contenant des
+injures à l'adresse de « l'Œuvre des Journaux pour
+escroc »; qu'il est insinué dans ledit article des commentaires inexacts et malveillants notamment que
+des Journaux pour Tous ne serait désormais
+qu'une œuvre policière au service du Ministère de ;
+l'Intérieur, auquel elle communiquait ses fiches
+d'adresses d''expéditeurs et de destinataires.
+
+Que mon dit requérant entend user de son droit de
+
+1881 sur la presse.
+
 De, dans trois jours pour tout délai ou dans la première édition du journal Les Cahiers de la Quinzaine
 avoir — en réponse à un article paru dans le quatrième
 cahier de la quatrième série des dits Cahiers de la
@@ -160,6 +178,7 @@ couleurs près de qui le sous-lieutenant s'efface » — à
 insérer à la même place et en mêmes caractères que
 l'article incriminé, la réponse suivante en conformité
 de l'article 13 de la loi du 29 juillet 1887, sur la
+Presse.
 
 Dans l'article que vous avez bien voulu me consacrer (Cahiers de la Quinzaine, quatrième numéro de la
 quatrième série), comme dans l'article que vous consacrez à M. Émile Terquem, plusieurs erreurs relatives à
@@ -180,6 +199,7 @@ passé, à opérer, dans les campagnes, la diffusion des
 journaux et brochures qui défendent ce que l'on est
 convenu d'appeler la politique du bloc à condition toutefois que de prétendus républicains n'essayent pas de
 jeter la suspicion sur elle et ne tentent pas de la discréditer aux yeux de tous ceux dont elle a besoïn pour
+vivre.
 
 Vous m'attaquez dans un article de treize pages. La
 loi me permet de me défendre et me donne, pour le
@@ -210,6 +230,8 @@ guère que d'une succession de documents dont je possède et conserve précieuse
 
 Voici ce rapport, ou tout au moins la première partie
 de ce rapport:
+
+Messieurs,
 
 Je dois vous mettre au courant des incidents qui se
 sont produits pendant le déménagement que nous
@@ -303,7 +325,7 @@ de l'école.
 Si je n'avais pas fait plus tôt cette démarche, c'est
 que je nourrissais encore contre l'École des Hautes
 Études sociales des préventions dont vous trouverez
-l'écho dans une lettre que vous lirez tout à l'heure, préventions qui, je suis heureux de le dire, se sont entièrement dissipées lorsque j'ai l'occasion de prendre des
+l'écho dans une lettre que vous lirez tout à l'heure, préventions qui, je suis heureux de le dire, se sont entièrement dissipées lorsque j'ai eu l'occasion de prendre des
 informations plus complètes et de connaître les raisons
 très sérieuses qui avaient rendu obligatoire le départ
 de M. Péguy.
@@ -311,6 +333,7 @@ de M. Péguy.
 Nos avances ayant reçu bon accueil de la part des
 administrateurs de l'École des Hautes Études sociales,
 sûr de pouvoir désormais gratuitement et en toute indépendance installer nos bureaux dans les salles disponibles de l'immeuble occupé par la dite école, le déménagement prochain fut résolu conformément au vœu du
+Comité.
 
 Mais comme on se trouvait alors en pleine période
 électorale, il eût été maladroit de réaliser immédiatement cette décision et, de plus, il était correct de
@@ -324,12 +347,16 @@ des Hautes Études Sociales.
 Je reçus de M. Boivin, secrétaire de l'œuvre, la lettre
 suivante que je vous livre sans commentaires:
 
+Mon cher Colomb,
+
 Je ne puis convoquer nos amis — selon l'ordre que
 vous avez reçu de Mascart (1) — sans savoir exactement
 le motif de cette réunion. Ils ont tous, vous le savez, un
 temps trop précieux;..... etc.
 
 (1) Ces mots ne sont pas soulignés dans la lettre de Boivin.
+
+PARU ENT à
 
 Si l'on ne tient pas compte de ce qu'avait d'incorrect
 et même de blessant pour moi le début de cette lettre,
@@ -343,11 +370,12 @@ ordre du jour pour l'expédier aux membres du Comité
 et leur demander de venir bien exactement à la réunion
 
 Je reçus cette réponse:
+Mon cher ami, ;
 Je vous serais reconnaissant de me signer un chèque
 de trois cents francs (ci-joint le carnet) et, au paragraphe deux, je vous prie de recevoir l'annonce oflicielle
 de mon mariage, qui aura lieu samedi prochain. Je
 
-regrette d'être forcé de m'en tenir et de ne pouvoir y
+regrette d'être forcé de m'en tenir là et de ne pouvoir y
 joindre aucune invitation d'aucune sorte. Tout sera
 dans l'intimité absolue à cause de notre deuil.
 
@@ -395,6 +423,8 @@ J'avais, au début, commencé par plaisanter, mais
 quand il devint évident que M. Péguy ne plaisantait pas
 et qu'il était sous le coup d'une apoplexie imminente,
 je cessai de rire: « Mais enfin, dis-je, faites-moi au
+
+Le service.
 
 moins savoir pourquoi vous ne voulez pas que nous
 déménagions. Avez-vous des réclamations à formuler,
@@ -454,6 +484,7 @@ manifesté leur désir exprès que leurs noms ne sortent pas
 de nos bureaux.
 Veuillez croire, mon cher Péguy, à mes meilleurs sentiments.
 On ne dira pas, je pense, que cette lettre n'était pas
+conçue en termes modérés.
 La réponse m''arrivait le 9 juin. La voici:
 Je ne sais pas, monsieur, Pourquoi vous m'écrivez
 celte lettre: de relations personnelles entre nous il ne
@@ -465,6 +496,7 @@ M. Charles Péguy persistait à être furieux sans raison.
 
 M. Boivin était rentré après un mois de vacances et
 avait été mis aussitôt au courant de la situation. IL
+m'écrivit :
 
 Pour ma part je serai prêt, à partir de demain, à
 disposer d'un peu de temps pour ce qu'on voudra.
@@ -478,6 +510,8 @@ Croyez-moi votre tout dévoué.;
 Je dis à M. Boivin de déménager le plus vite possible,
 après avoir naturellement payé le terme jusqu'en
 octobre, entre les mains de M. Bourgeois, administrateur des Cahiers.
+
+Boivin me répondit :
 
 Je viens de recevoir votre lettre et me suis mis immédiatement en devoir de transporter fiches et meubles.
 Mais aussitôt Bourgeois m'a déclaré qu'il s'opposait à
@@ -496,15 +530,19 @@ régulier; le voici:
 J'ai l'honneur de vous informer que les Journaux pour
 Tous ont l'intention de quitter le local qu'ils occupent au
 8 de la rue de la Sorbonne et que le Comité a décidé que le
+déménagement se ferait immédiatement.
 
 Nous tenons done à votre disposition le prix de la
 location jusqu'en octobre. M. Boivin est chargé de vous le
+remettre.
 
 Si vous avez quelque communication à me faire, je serai
 à partir de quatre heures à l'École des Hautes Études
 Sociales, 16, rue de la Sorbonne, où nous comptons emmé-
+nager.
 
 Recevez, monsieur, l'assurance de ma considération très
+distinguée.
 
 Président des Journaux pour Tous
 
@@ -553,7 +591,7 @@ Mais laissons ces balivernes et revenons à l'histoire
 plutôt singulière, sinon comique, de notre déménagement.
 
 M. Boivin, qui voulait rester bien avec tout le monde,
-n'ayant pas me renseigner sur les causes du silence
+n'ayant pas pu me renseigner sur les causes du silence
 de M. Bourgeois, j'écrivis à ce dernier une lettre recommandée.
 
 Monsieur l'administrateur,
@@ -598,6 +636,8 @@ Et il y avait un grand mois que les négociations
 
 étaient entamées.
 
+Je répondis :
+
 Monsieur l'Administrateur
 
 Je vous ferai d'abord remarquer que mon adresse étant,
@@ -607,6 +647,7 @@ Je vous ferai d'abord remarquer que mon adresse étant,
 une imprudence en déposant votre lettre au 16 de la rue de
 la Sorbonne où je ne vais plus que par accident, l'établissement étant officiellement fermé. C'est donc un hasard si
 votre réponse ne m'est parvenue qu'avec deux jours de
+retard.
 
 Maintenant, que signifient ces paroles: « Vous vous
 prions de bien vouloir nous faire savoir quelle est, selon
@@ -616,19 +657,20 @@ mais passons.
 
 Excusez mon ignorance des termes de la chicane: je ne
 comprends pas ce que cela veut dire « situation juridique ».
-J'invoque les circonstances atténuantes, n'ayant jamais
+J'invoque les circonstances atténuantes, n'ayant jamais eu
 de démélés « juridiques » avec âme qui vive.
 
 faut donc que vous preniez en pitié ma faible intelligence et que vous vous expliquiez plus clairement.
 
 En tout cas, je vous prie d'abord de m''accuser réception
 du congé que je vous adresse, pour le mois d'octobre. C'est
-une formalité que vous avez négligée dans votre réponse.
+là une formalité que vous avez négligée dans votre réponse.
 Vous savez que les délais expirent le 30, à midi.
 
 Ensuite, vous seriez bien aimable de me dire pourquoi,
 sous quel prétexte ou de quel droit vous faites des diflicultés pour nous laisser partir du 8 de la rue de la Sorbonne, où nous ne voulons plus rester. Je veux croire que
 ces difficultés ne sont pas insurmontables et peuvent se
+régler
 
 Je fais encore une fois appel à vos bons sentiments.
 
@@ -648,7 +690,7 @@ Monsieur l'Administrateur,
 Il est temps que prenne fin cette situation ridicule que
 vous avez créée.
 
-C'est aujourd'hui le 30 juin. J'aurais vous signifier
+C'est aujourd'hui le 30 juin. J'aurais pu vous signifier
 congé par huissier. Je ne l'ai pas fait par égard pour vous
 et parce que je suis pour les moyens doux.
 
@@ -660,6 +702,7 @@ n'acceptions pas de nous y installer.
 Je viens donc vous demander quel jour vous convient le
 mieux pour que nous opérions le déménagement ou, en cas
 d'opposition de votre part, quelles sont les raisons de votre
+opposition.
 
 C'est clair, net et précis.
 
@@ -673,6 +716,7 @@ monsieur Bourgeois, ou est-ce quelque autre? car je l'ignore
 encore à l'heure qu'il est. J'avais cru que c'était monsieur
 Péguy; mais une lettre de ce dernier nva fait savoir qu'il
 n'était rien dans la boutique. Quel est le signataire du
+bail ?
 
 Enfin monsieur Bourgeois daignait utiliser les quinze
 centimes que je lui envoyais et m'écrire:
@@ -685,6 +729,7 @@ la lettre suivante:
 
 Dimanche — je ne sais pas combien — août, 1901,
 je crois.
+Mon cher Boivin,
 
 Je reçois une lettre de M. Pérez, je crois. C'est l'ère
 des expulsions qui s'ouvre. Nous voilà comme de pauv's
@@ -694,6 +739,7 @@ le moindre petit million dans notre caisse. Pauvres de
 nous!
 
 Vous comprenez bien qu'il n'y a pas à discuter. La
+nous a donné l'hospitalité ! Elle
 nous la retire, que son saint nom soit béni! Il me
 semble que nous n'avons pas à juger les motifs qui font
 prendre cette décision à la Société. Elle a besoin de
@@ -704,13 +750,15 @@ Cela ne nous empéchera pas de rester bons amis.
 
 Maintenant, la solution! Voici: Péguy cherche un
 local. Il le trouvera si les Journaux pour Tous consentent
-à payer 150 francs par an. si les Journaux pour
+à payer 150 francs par an. Or si les Journaux pour
 tous sont incapables de trouver cette somme, il faut
 mettre les dits Journaux pour Tous en liquidation. Cette
 solution aurait l'avantage de nous faire cohabiter avec
 des gens qu'on estime et (1) qu'on aime. (Je ne dis pas
 cela pour la Société Nouvelle de Librairie et d'Éditions
 avec laquelle nous ne pouvons avoir que de bons rapports). De plus Jean Pierre s'installant aussi avec nous,
+
+Même.
 
 vous avez vos deux bureaux sous la patte, si j'ose m'exprimer ainsi. Enfin Pages Libres et Guieysse suivant
 
@@ -732,6 +780,7 @@ Annoncez donc officieusement à la Société que nous
 f....ichons le camp. Je me réserve d'écrire une belle
 lettre officielle le jour où j'aurai cessé de faire le veau
 sur le sable micacé des rivages paraméens. C'est si
+pénible d'écrire!
 
 Entendez-vous avec Péguy, sur les bases que je vous
 indique plus haut et sitôt que le local sera arrété,
@@ -739,6 +788,8 @@ déménagez dare-dare. Il ne faut jamais moisir dans les
 endroits où l'on sait étre une g'éne.
 
 J'ajoute que je suis personnellement ravi d'être conjoint à de bons b....f.... comme Péguy et Guieysse.
+
+Cordialement,
 
 Villa Maurice à Saint-Malo ou hôtel DuguayTrouin à Paramé..
 
@@ -757,14 +808,16 @@ pour le faire cesser au premier octobre prochain. De
 même il faudra le dénoncer avant le premier avril 1904
 pour le faire cesser le premier octobre de la même
 année.
+ANDRÉ
 
 Le surlendemain vendredi, 4 juillet, vers quatre
 heures du soir, je me trouvais à l'École des Hautes
 Études Sociales, bureau du secrétaire, qfand M. Bourgeois entra.
 
 — Tiens! lui dis-je, bonjour! J'allais justement vous
+écrire ! —
 
-— Bonjour Monsieur! me répondit-il. Puis, prenant un
+Bonjour Monsieur! me répondit-il. Puis, prenant un
 air sévère, il manifesta si clairement par son attitude,
 son désir de ne point avoir avec moi des rapports
 oraux que je jugeai prudent de ne pas pousser plus
@@ -779,6 +832,7 @@ Je suis bien heureux de connaitre enfin, la raison de
 votre résistance jusqu'ici incompréhensible pour mon
 âme simple. Je sais maintenant que si vous vous opposez
 à notre déménagement c'est que vous étiez müû par la
+« soif de l'or
 
 Mais alors pourquoi ne point être venu tout bonnement
 à moi, sans phrasés, sans gestes de défi qui n'effrayaient
@@ -821,18 +875,21 @@ lettre que j'ai écrite à Boivin le « je ne sais pas combien »
 
 août 1901? « Péguy cherche un local. Il le trouvera si les
 Journaux pour Tous consentent à payer 150 francs par an.
-si les Journaux pour Tous sont incapables de trouver
+Or si les Journaux pour Tous sont incapables de trouver
 cette somme, il faut mettre les dits Journaux pour Tous en
+liquidation. »
 
 Je vous ferai d'abord observer que ma lettre parlant de
 150 francs, il eût été au moins poli de me demander si je
-consentais à en payer 250. je n'ai connu ce surcroît
+consentais à en payer 250. Or je n'ai connu ce surcroît
 imprévu de dépenses que par Boivin... après l'emménagement provisoire des Journaux pour Tous dans votre couloir. Cette façon d'agir et ce loyer plus élevé que le loyer
-consenti, n'ont que nous confirmer dans notre intention formellement exprimée déjà de filer le plus vite
+consenti, n'ont pu que nous confirmer dans notre intention formellement exprimée déjà de filer le plus vite
+possible.
 
 Si nous ne l'avons pas fait plus tôt, c'est que j'avais
 encore à cette époque, contre l'École des Hautes Études
 Sociales, des préventions que j'exprimais un peu énergiquement dans ma lettre à Boivin, préventions que, mieux
+renseigné, j'ai constaté être erronées.
 
 Tous les obstacles de ce côté étant levés, nous nous en
 allons donc de chez vous, mais dans un désir de conciliation, cédant à des conseils amicaux, le Comité a décidé
@@ -851,6 +908,7 @@ seul, le passage recopié dans celle-ci, vous intéresse. Je ne
 
 ferai même pas à Boivin un reproche sur le manque de
 tact dont il a fait preuve en vous communiquant une lettre
+dont plusieurs passages pouvaient, à bon droit, être
 
 regardés comme confidentiels. Cette abstention de ma part
 vous montrera je pense que je suis meilleur « patron » que
@@ -859,7 +917,7 @@ lettre en question, vous m'avez prouvé que M. Boivin s'en
 était dessaisi en votre faveur. Cela pouvait compromettre
 Boivin aux yeux du Comité et lui causer des désagréments
 dont vous auriez été seuls responsables. Un autre que moi
-n'aurait peut-être pas ma patience et voilà comment les
+n'aurait peut-être pas eu ma patience et voilà comment les
 « patrons » des Journaux pour Tous comprennent « les
 coups de force » contre « leurs ouvriers » (au pluriel). Laissez-moi rire.
 
@@ -874,6 +932,7 @@ tiendrons le public au fait de cet incident.
 
 Le « coup de force c'était le déménagement. Les
 « patrons » c'était nous et nos ouvriers (au pluriel),
+Émile Boivin.
 
 Je reprends mon historique.
 
@@ -905,7 +964,7 @@ M. Charles Péguy affirmait qu'il avait commencé contre
 nous une « lutte pied à pied
 
 Je viens d'apprendre que Bourgeois qui est absent ne
-rentrera pas de l'après-midi, mais qu'il sera de
+rentrera pas de l'après-midi, mais qu'il sera là de
 onze heures à midi. Vous m'avez si souvent dit que
 vous étiez opposé aux moyens violents que je vous
 avertis de cette absence qui, en fait, équivaut à une
@@ -938,7 +997,7 @@ Monsieur le Juge de Paix,
 M. André Bourgeois, administrateur des Cahiers, est
 parti samedi soir à Dax, établissement thermal des
 Baignots où sa mère, madame Bourgeois, malade, est
-en traitement. De il doit ramener madame Bourgeois,
+en traitement. De là il doit ramener madame Bourgeois,
 sa mère, qui ne peut voyager seule, à Pithiviers, Loiret,
 3, rue des Bœufs, où elle demeure. M. André Bourgeois
 sera sans doute de retour à Paris au commencement
@@ -976,6 +1035,7 @@ Boivin ne fit la moindre objection au déménagement.
 Ce n'est que le 25 juin qu'il nous quitta brusquement
 sans que rien eût fait prévoir cette volte-face soudaine,
 en faisant claquer les portes, ainsi qu'en témoigne la
+lettre suivante...
 
 Nous arrêterons ici la citation du rapport, car la suite
 n'a plus trait à la question du déménagement. Nous
@@ -985,7 +1045,8 @@ que l'intérêt des Journaux pour Tous, que je représente
 encore, l'exige.
 
 Quant aux attaques personnelles dont je suis l'objet
-de votre part, quant aux injures qui sortent tout naturellement de votre encrier et qui me sont aussi personnelles, vous me permettrez de n'en pas tenir compte —
+de votre part, quant aux injures qui sortent tout naturellement de votre encrier et qui me sont aussi personnelles, vous me permettrez de n'en pas tenir compte
+provisoirement. —
 
 D'ailleurs, quand je vois quels sont ceux que vous
 insultez, quand je considère que de Henry Bérenger à
@@ -1005,18 +1066,24 @@ que j'ai prise pendant l'affaire Dreyfus; vous, Monsieur,
 vous avez changé de camp.
 
 Et c'est pourquoi je vous prie d'agréer toutes mes
+condoléances.
 
 Lui déclarant que faute de satisfaire à la présente
 sommation, le requérant se pourvoira ainsi que de
 droit pour l'y contraindre. Sous toutes réserves;
+
+A ce qu'il n'en ignore.
 
 Et je lui ai étant et parlant comme dessus, laissé cette
 copie sous enveloppe fermée ne portant d'autre indication, d'un côté, que les nom et demeure de la partie et
 de l'autre, que le cachet de mon Étude apposé sur la
 
 à fermeture du pli le tout conformément à la loi.
+Coût : Soixante-treize francs soixante-cinq centimes.
 Copie: huit feuilles de papier spécial à 1 franc 20 et
 ; une à 60 centimes: Total dix francs 20 centimes.
+
+Rayé cinq mots nuls.
 
 Maître Louis Maillard, huissier, successeur de
 
@@ -1030,7 +1097,7 @@ que j'ai demandé à être entendu en témoignage par
 ces arbitres sur toutes les parties du débat.
 
 Le Bulletin de l'Office du travail de novembre 1902 contient un compte rendu de la grève générale des mineurs. Je
-vous l'envoie par ce courrier. C'est du fait tout et moins
+vous l'envoie par ce courrier. C'est du fait tout nu et moins
 amusant qu'un feuilleton de Zévaco. Peut-être jugerez-vous
 cependant que ce fait intéresserait vos lecteurs puisque —
 selon la couleur de leur journal — ils n'ont entendu parler
@@ -1089,6 +1156,7 @@ l'arbitrage survenus pendant l'année 1899, page 605 et suivantes.
 en 1900, la sentence était périmée depuis le 30 juin
 1901. La seule concession qu'ils pussent faire était de
 maintenir la prime à 3 au lieu de la supprimer
+intégralement.
 
 Dès ce moment, une vive agitation en faveur de la
 grève se manifesta dans le bassin de la Loire. Le
@@ -1122,6 +1190,7 @@ de 2 francs par jour à ans d'âge, après 50 années de
 service; minimum de salaires; modification des lois de
 1890 [sur les délégués à la sécurité des mineurs] et de
 1898 [sur les accidents du travail]; création de
+prud'hommes mineurs).
 
 Au Comité des houillères le comité national des mineurs
 
@@ -1190,7 +1259,7 @@ répondre aux invitations des préfets du Nord et du
 Pas-de-Calais, les députés des centres miniers interpellèrent le président du Conseil, le 21 octobre. La Chambre, dans sa séance du 23, vota un ordre du jour invitant le Gouvernement à user de toute son influence pour
 faire accepter l'arbitrage par les parties en présence.
 
-La grève avait des conire-coups assez graves. Les
+La grève avait eu des conire-coups assez graves. Les
 ouvriers déchargeurs de charbon des ports, qui, dès le
 11 octobre, avaient proposé aux mineurs de déclarer la
 grève par solidarité, avaient cessé le travail, le 21 octobre, à Dunkerque et à Calais; le 23, à Marseille. Ils
@@ -1233,6 +1302,7 @@ deux sentences conclurent qu'il n'y avait pas lieu, aux
 termes des conventions dites d'Arras (c'est-à-dire en
 calculant le taux des salaires d'après la hausse ou la
 baisse du prix de vente du charbon) de relever les
+primes actuellement en vigueur.
 
 Cette sentence causa une vive déception dans les
 centres miniers du Nord et du Pas-de-Calais. Un congrès, tenu à Lens le 8 novembre, décida de continuer
@@ -1247,9 +1317,10 @@ grève, la Compagnie n'a pas encore répondu (15 novembre) aux propositions du P
 
 Le travail a repris dans l'Aveyron le 25 octobre, et
 dans le Gard, le 30, les ouvriers ayant abandonné leurs
+revendications.
 
 Dans le Cantal, la grève a pris fin, sans conditions, le
-21 octobre. Dans le Puy-de-Dôme, des entrevues, provoquées par le sous-préfet d'Issoire, ont lieu le 6 novembre. L'accord s'est établi sur les revendications
+21 octobre. Dans le Puy-de-Dôme, des entrevues, provoquées par le sous-préfet d'Issoire, ont eu lieu le 6 novembre. L'accord s'est établi sur les revendications
 secondaires; la question des salaires a été réservée. Le
 15 novembre, les Compagnies r'avaient pas encore
 accepté l'arbitrage. Dans la Haute-Loire, les négociations sont sur le point d'aboutir à une entrevue.
@@ -1257,13 +1328,13 @@ accepté l'arbitrage. Dans la Haute-Loire, les négociations sont sur le point d
 Dans la Loire, on décida de recourir à un arbitrage
 pour régler la question des primes. Les ouvriers
 demandèrent et obtinrent la nomination d'un tiers
-arbitre, mais l'entente n'a s'établir sur le choix de
+arbitre, mais l'entente n'a pu s'établir sur le choix de
 cet arbitre. Les pourparlers sont suspendus.
 
-Dans le Tarn, une entrevue a lieu, le 8 novembre,
+Dans le Tarn, une entrevue a eu lieu, le 8 novembre,
 entre le directeur de la Compagnie des mines d'Albi et
 la délégation ouvrière, assistée de M. Viviani, ancien
-député. L'entente n'a s'établir; sur la proposition
+député. L'entente n'a pu s'établir; sur la proposition
 d'arbitrage, le directeur a réservé sa décision, afin de
 consulter le conseil d'administration. A Carmaux, la
 
@@ -1276,10 +1347,13 @@ publiait la suite et fin de cet article:
 
 année. — 12 Prix du numéro: 20 centimes Décembre 1902
 (Ministère du Commerce, de l'Industrie, des Postes et des Télégraphes)
+Mouvement social en France
 Revue du travail en novembre.. 41853
+Situation générale :.
 Conciliation et arbitrage en novembre......
 La grève générale des mineurs. (Suite et fin.)....
 Expériences comparatives de peintures au blanc de
+céruse et au blanc de zinc.
 Le congrès à Cologne de l'Association internationale
 pour la protection légale des travailleurs.....
 Cinquième congrès de l'Alliance coopérative internationale EURE ENTREE
@@ -1291,6 +1365,8 @@ Allemagne: Revue du travail. — Placement. — Grèves.
 — Durée du travail dans les maisons de commerce
 sans magasins de vente publics, — La Bourse du
 travail de Berlin. — L'ivresse et les accidents du
+Autriche : Placement. — Grèves.
+Canada : Revue du travail. — Grèves.
 États-Unis: Grève générale des mineurs de Pensylvanie. — L'assurance-accidents dans le Maryland..
 Grande-Bretagne: Revué du travail. — Grèves. — Le
 congrès des Trades-Unions. — Réparation des acci-
@@ -1310,8 +1386,11 @@ Etat des travaux législatifs (novembre-décembre 1902). gog
 Analyse, par département, des renseignements fournis:
 1° par les associations patronales, etc.; 2' par les
 Analyse, par département, des renseignements fournis
+par les associations ouvrières.
 Prix au détail de certaines denrées (4° trimestre 1901)
+Prix courants divers ; commerce extérieur ; transports,
 faillites; autorisations de bâtir; adjudications..,
+PARIS
 5, rue des Beaux-Arts (6° arr') 5, rue de Mézières (6° arr')
 Le Bulletin de l'Office du travail paraît tous les mois. On
 le trouve chez tous les libraires. On s'abonne également
@@ -1339,7 +1418,7 @@ ou augmenter la prime des salaires pour une période
 ne devant pas s'étendre au delà du 30 juin 1904.
 
 Le 22 novembre les arbitres commencèrent leurs
-travaux. Le 24, n'ayant aboutir à une entente, ils
+travaux. Le 24, n'ayant pu aboutir à une entente, ils
 firent appel au tiers-arbitre. Celui-ci, après avoir procédé, conformément à la sentence arbitrale du 6 janvier 1900, à une étude attentive des « conditions de
 l'industrie minière rendit, le 28 novembre, une sentence
 comportant les trois clauses suivantes:
@@ -1348,13 +1427,16 @@ comportant les trois clauses suivantes:
 salaire de chaque ouvrier, sans pouvoir être, ni inférieure
 
 à 20 centimes, ni supérieure à 35 centimes par journée de
+travail ; :
 
 Elle sera de 4 pour le deuxième semestre de 1903
 
 avec un minimum de 15 centimes et un maximum de
+centimes ;
 
 Elle sera de 3 pour le premier semestre de 1904
 avec un minimum de 10 centimes et un maximum de
+centimes.
 
 Cette sentence fut acceptée par les deux parties, Le
 travail avait été repris, dans tout le bassin, le jour
@@ -1413,13 +1495,18 @@ fonçage des puits de la Gare pour la mettre en exploitation
 et accélérer la descente et la remonte des ouvriers;
 
 , 5° Comme conséquence, les ouvriers reprendront le
+travail.
 
 A Carmaux, la Compagnie des Houïillères de Carmaux
 accepta l'arbitrage et choisit maître Ménard, avocat à la
 Cour d'appel de Paris; M. Viviani fut désigné par les
 ouvriers. La sentence fut rendue le 3 décembre, elle
+décidait :
+
+ARTICLE PREMIER. — a) Les ouvriers renoncent, en l'état,
 
 aux revendications présentées dans leurs lettres des 6 et
+octobre 1902 précitées ;
 
 La Compagnie renonce à se prévaloir du cas de rupture
 
@@ -1441,6 +1528,7 @@ ARTICLE 4. — La Compagnie confirme l'intention qu'elle
 a manifestée et prend en tant que de besoin l'engagement
 de ne prononcer aucun renvoi et de n'exercer aucune
 représaille à raison des faits de grève antérieurs au présent
+arbitrage.
 
 En conséquence, la reprise du travail a été votée le
 4 décembre et effectuée le
@@ -1452,6 +1540,7 @@ Je-prie notre correspondant de vouloir bien continuer
 
 Aux Français de bonne volonté il faut rappeler de
 temps à autre les souffrances lointaines de nos sujets
+annamites.
 
 Dans un premier Courrier d'Indo-Chine paru dans le
 septième cahier de la troisième série (janvier 1902) j'ai
@@ -1481,7 +1570,7 @@ l'air sous chaque coup de la cadouille, et le chef de la rue
 qui assistait à cette horrible scène paraissait très satisfait
 du spectacle.
 
-Quel châtiment croyez-vous que l'on infliger aux
+Quel châtiment croyez-vous que l'on va infliger aux
 brutes annamites du boulevard Henri d'Orléans? Aucun,
 soyez-en persuadé; mais alors puisque les autorités reconnaissent l'effet bienfaisant des peines corporelles sur l'indigène, pourquoi ne pas nous permettre d'en user au même
 titre que messieurs les Annamites eux-mêmes? -
@@ -1496,7 +1585,7 @@ renseignements officiels et mensongers de notre presse
 et de nos grandes revues s'étonneront qu'un civilisé,
 qu'un Français, puisse regretter de ne pouvoir légalement battre l'Annamite à la « cadouille — « faire
 voltiger en l'air à coups de rotin les lambeaux de la
-chair » de l'indigène. Mais ceux qui ont visité l'IndoChine, et qui y ont le Français maltraiter systématiquement l'Annamite, retrouveront dans l'article cité
+chair » de l'indigène. Mais ceux qui ont visité l'IndoChine, et qui y ont vu le Français maltraiter systématiquement l'Annamite, retrouveront dans l'article cité
 l'expression brutale et naïve du sentiment presque
 général des colons. On devine par quelles violences,
 par quelles cruautés se manifeste un pareil état d'esprit.
@@ -1519,6 +1608,7 @@ entre bouddhistes et catholiques. Il semble que l'on soit
 heureux du sans-gêne, de l'indiscipline des chrétiens indi-
 
 é gènes, et on fait tout pour les amener à commettre de
+nouveaux crimes!
 
 Je vous avais signalé, il y a quelque temps, les actes de
 brutalité commis par quelques catholiques sur la personne
@@ -1539,7 +1629,10 @@ rendu contre les délinquants.
 La leçon eùt porté et ces incidents ne se seraient pas
 reproduits, au moins pendant quelque temps.
 
-Je ne sais pas qui a donner de pareils ordres; mais
+Or, voilà qu'on les met en liberté, et qu'il n'y a plus de
+condamnation.
+
+Je ne sais pas qui a pu donner de pareils ordres; mais
 
 celui qui l'a fait assume une grande responsabilité et
 commet une faute énorme.
@@ -1558,7 +1651,7 @@ chassées par eux, et ne pouvant plus habiter à côté de gens
 qui les frappent, les volent et semblent soutenus par
 l'autorité.
 
-Je vous tiendrai au courant de ce qui se passer à
+Je vous tiendrai au courant de ce qui va se passer à
 Ban, car les incidents ne vont pas tarder à se produire
 plus graves que la première fois.
 

@@ -5,7 +5,7 @@ lang: fr
 title: Jean-Christophe. IV. La révolte. 2. L'enlisement
 author: romain-rolland
 isAvertissement: false
-wordCount: 31312
+wordCount: 30331
 sourceProvenance: "Wikisource (La Révolte (Jean-Christophe)/II L’Enlisement, status=validated); pulled 2026-06-19"
 ---
 
@@ -108,7 +108,7 @@ Ils entrèrent. La loge des Mannheim était une loge de face, largement ouverte�
 
 Christophe n'avait pas lu l'affiche, et il ne s'était guère soucié de savoir quel rôle jouait la grande actrice : il était de ces naïfs, qui viennent au théâtre pour voir la pièce, et non pas les acteurs. Il ne s'était pas demandé si l'illustre comédienne serait Ophélie, ou la Reine ; s'il se l'était demandé, il eût opiné pour la Reine, vu l'âge des deux matrones. Mais ce qui n'aurait jamais pu lui venir à l'idée, c'est qu'elle pût jouer Hamlet. Quand il le vit, quand il entendit ce timbre de poupée mécanique, il fut un bon moment avant d'y croire ; il se demanda s'il rêvait...
 
---- Mais qui ? Mais qui est-ce ? se disait-il à mi-voix. Ce n'est pourtant pas...
+--- Mais qui ? Mais qui est-ce ? se disait-il à mi-voix. Ce n'est pourtant pas... SU
 
 Et quand il lui fallut constater que « c'était pourtant » Hamlet, il poussa un juron, qu'heureusement sa voisine ne comprit pas, parce qu'elle était étrangère, mais que l'on comprit parfaitement dans la loge à côté ; car il lui en vint sur-le-champ l'ordre indigné de se taire. Il se retira au fond de la loge, pour pester à son aise. Il ne décolérait pas. S'il eût été juste, il eût rendu hommage à l'élégance du travesti et au tour de force de la nature et de l'art, qui permettait à cette femme sexagénaire de se montrer dans le costume d'un adolescent, et même d'y paraître belle, --- au moins à des yeux complaisants. Mais il haïssait les tours de force, et tout ce qui violente et fausse la nature. Il aimait qu'une femme fût une femme, et un homme un homme. --- (La chose n'est pas commune, aujourd'hui.) --- Le travesti enfantin et un peu ridicule de la Léonore de Beethoven ne lui était déjà pas agréable. Mais celui d'Hamlet passait tout ce qu'on pouvait rêver, en fait d'absurdité. Faire de ce robuste Danois, gras et blême, colérique, rusé, raisonneur, halluciné, une femme, --- pas même une femme ; car une femme qui joue l'homme ne sera jamais qu'un monstre, --- faire d'Hamlet un eunuque, ou un louche androgyne, --- il fallait toute la veulerie du temps, toute la niaiserie de la critique, pour que cette dégoûtante sottise eût pu être tolérée, un seul jour, sans sifflets ! --- La voix de l'actrice achevait de mettre Christophe hors de lui. Elle avait cette diction chantante et martelée, cette mélopée monotone, qui, depuis la Champmeslé et l'Hôtel de Bourgogne, semble avoir toujours été chère au peuple le moins poétique du monde. Christophe en était si exaspéré, qu'il avait envie de marcher à quatre pattes. Il avait tourné le dos à la scène, et il faisait des grimaces de colère, le nez contre le mur de la loge, comme un enfant mis au piquet. Fort heureusement, sa compagne n'osait pas regarder de son côté ; car si elle l'eût vu, elle l'eût pris pour un fou.
 
@@ -180,7 +180,9 @@ sans s'apercevoir qu'il avait l'air d'établir entre elle et sa voisine une comp
 
 Il croyait plaisanter : il avait touché juste.
 
---- Ah ! fit-elle avec un accent de sincérité qui le frappa, cela me fait tant de bien ! J'étouffe ici.
+Nas à OR ET ANR AU ---
+
+Ah ! fit-elle avec un accent de sincérité qui le frappa, cela me fait tant de bien ! J'étouffe ici.
 
 Il la regarda mieux, cette fois : elle crispait légèrement les mains, et semblait oppressée. Mais aussitôt, elle songea à ce qu'il pouvait y avoir de blessant pour lui dans cette parole :
 
@@ -468,7 +470,8 @@ Christophe s'agitait, parlait d'aller trouver les Grünebaum, de leur dire leur 
 
 Christophe, la mort dans l'âme, tâcha de retrouver la piste de la jeune Française. Il voulait lui écrire, lui demander pardon. Mais nul ne savait rien d'elle. Les Grünebaum, à qui il s'adressa, l'envoyèrent promener ; ils ignoraient eux-mêmes où elle était allée, et ils ne s'en inquiétaient pas. L'idée du mal qu'il avait fait, en voulant faire du bien, torturait Christophe : c'était un remords continuel. Il s'y joignait une mystérieuse attirance, qui, des yeux disparus, rayonnait silencieusement sur lui. Attirance et remords parurent s'effacer, recouverts par le flot des jours et des pensées nouvelles ; mais ils persistèrent obscurément au fond. Christophe n'oubliait point celle qu'il appelait sa victime. Il s'était juré de la revoir. Il savait combien il avait peu de chances de la revoir ; et il était sûr qu'il la reverrait.
 
-Quant à Corinne, jamais elle ne répondit aux lettres qu'il lui écrivit. Mais, trois mois plus tard, quand il n'attendait plus rien, il reçut d'elle un télégramme de quarante mots, où elle bêtifiait à cœur-joie, lui donnait de petits noms familiers, et demandait « si on s'aimait toujours ». Puis, après un nouveau silence de près d'une année, vint un bout de lettre griffonnée de son énorme écriture enfantine et zigzaguante, qui cherchait à paraître grande dame, --- quelques mots affectueux et drôlatiques. --- Et puis, elle en resta là. Elle ne l'oubliait pas ; mais elle n'avait pas le temps de penser à lui.
+Quant à Corinne, jamais elle ne répondit aux lettres qu'il lui écrivit. Mais, trois mois plus tard, quand il n'attendait plus rien, il reçut d'elle un télégramme de quarante mots, où elle bêtifiait à cœur-joie, lui donnait
+eu de petits noms familiers, et demandait « si on s'aimait toujours ». Puis, après un nouveau silence de près d'une année, vint un bout de lettre griffonnée de son énorme écriture enfantine et zigzaguante, qui cherchait à paraître grande dame, --- quelques mots affectueux et drôlatiques. --- Et puis, elle en resta là. Elle ne l'oubliait pas ; mais elle n'avait pas le temps de penser à lui.
 
 Encore sous le charme de Corinne, et tout plein des idées qu'ils avaient échangées sur l'art, Christophe rêva d'écrire de la musique pour une pièce où Corinne jouerait, et où elle chanterait quelques airs, --- une sorte de mélodrame poétique. Ce genre d'art, jadis si en faveur en Allemagne, admiré passionnément par Mozart, pratiqué par Beethoven, par Weber, par Mendelssohn, par Schumann, par tous les grands classiques, était tombé en discrédit depuis le triomphe du wagnérisme, qui prétendait avoir réalisé la formule définitive du théâtre et de la musique. Les braves pédants wagnériens, non contents de proscrire tout mélodrame nouveau, s'appliquaient à faire la toilette des mélodrames et des opéras anciens ; ils effaçaient avec soin toute trace des dialogues parlés, et écrivaient pour Mozart, pour Beethoven, ou pour Weber, des récitatifs de leur façon ; ils étaient convaincus de rendre ainsi service à la gloire des maîtres et de compléter leur pensée, en déposant pieusement sur les chefs-d'œuvre leurs petites ordures.
 

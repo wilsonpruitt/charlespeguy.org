@@ -5,7 +5,7 @@ lang: fr
 title: Petit index alphabétique
 author: charles-peguy
 isAvertissement: false
-wordCount: 16597
+wordCount: 11811
 ---
 _et table analytique très sommaire
 
@@ -41,6 +41,7 @@ dat de cinq francs à M. André Bourgeois, administra-:°e
 teur des cahiers, 8, rue de la Sorbonne, rez-de-chaussée,
 Paris, cinquième arrondissement; on recevra enretour ….
 le catalogue analytique sommaire, rg00-190£, de nos
+cinq premières séries.
 Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une image en bref, un raccourci, …
 une idée, abrégée, mais complète, de nos éditions anté-
@@ -100,6 +101,7 @@ compagnie de cahiers libres; ce principe est un de ceux
 qui ont fait la force de notre institution, et aujourd'hui
 
 moins que jamais je suis disposé à renoncer aux principes qui ont fait la force de notre institution pre- À
+mière.
 
 Ce cahier-ci est tout entier un cahier de répertoire;
 il ne m'appartient donc pas; il appartient à tous les
@@ -133,6 +135,7 @@ US. menaces militaires; un nouveau duc de Brunswick,
 1 sorti de la même race allemande, menaçant ce même
 1 ancien peuple de la même subversion totale; et ce
 :4 grand et vieux peuple ne se réveillant que lentement
+de sa paresse acquise, de sa lenteur acquise, de sa
 114 lâcheté moderne acquise; de sa faiblesse acquise; enfin,.
 ù complices de la brutalité allemande, ce vieux et ce preLE mier peuple trouvant en lui-même les manifestations
 nouvelles de la trahison la plus authentique.
@@ -146,6 +149,7 @@ par les misérables gens de plume; spectacle qui eût
 À fait un bon spectacle de comédie, s'il était permis de
 rire d'aussi graves événements; événement pitoyable,
 s'il était permis d'avoir quelque pitié pour tant de basse
+lâcheté commune.
 Hervé traître. Le traître Hervé. Spectacle pitoyable,
 4 si on osait, spectacle assurément grotesque, événement
 comique, si l'on voulait, que de voir l'embarras de tous
@@ -240,6 +244,7 @@ réserve et de l'armée territoriale fournis par les réservistes et par les ter
 comme par hasard, lui-même empêchant ainsi ou comMr promettant nommément cette partie de la mobilisation
 14 générale, qu'eussions-nous dit immédiatement qu'il
 était, Dreyfus?
+Un traître.
 
 Alors Hervé, qu'est-ce qu'il est?
 
@@ -254,6 +259,7 @@ cahier de toute série nouvelle sera ce méme petit index
 alphabétique où nous aurons incorporé, en outre à
 chaque fois, l'avant-précédente série, la précédente étant
 chaque fois donnée, en fin du même cahier, et en attendant son établissement définitif dans le catalogue
+analytique sommaire en préparation, en table analytique …
 très sommaire;
 Ainsi pour la sixième série, 1904-1905, se reporter
 à la table analytique très sommaire qui figure en fin
@@ -263,10 +269,11 @@ Les prix marqués ici sont les prix, simplement repor-
 , tés, du catalogue analytique sommaire; ces prix ne
 peuvent naturellement diminuer; ils augmenteront
 mesure que les cahiers non épuisés viendront en voie
+d'épuisement ;
 
 Les pages marquées ici sont fixes; ce sont les pages
 du catalogue analytique sommaire où l'on trouvera
-tous les renseignements que nous avons y mettre:
+tous les renseignements que nous avons pu y mettre:
 sur la teneur des cahiers correspondants.
 
 10 1 du catalogue analytique sommaire
@@ -277,7 +284,9 @@ larcel et Pierre Baudouin, — Jeanne d'Arc, — drame ta
 en trois pièces, — Domremy, les batailles, Rouen...
 Pierre Baudouin, — Marcel, — premier dialogue de la
 DNS — La chanson du roi Dagobert, — pre-,
+mière chansonnée.......................... un franc
 Joseph Bédier, —‘sur l'œuvre de Gaston Paris.........!.
+que dans les collections complètes de la quatrième série
 
 Henry Bérenger (non point à titre de coliaborateur,
 mais en citation dans l'affaire Dreyfus), — clôture!..
@@ -287,7 +296,9 @@ Bernard-Lazare, — l'oppression des Juifs dans l'EuFA rope orientale, — les J
 — une lettre adressée à monsieur Th. Delcassé, ministre des affaires étrangères, — de Budapest, le 23 maï 1902-....:.:.:.:...0 44. CURE
 ï — — la loi et les congrégations, — consultation-.:............1..,0..2... trois francs {Cmquante en
 Juifs de Roumanie, — une lettre à monsieur Anatole Leroy-Beaulieu............... un franc
+— — cinq brèves rectifications au courrier
 Bernard-Lazare et Trarieux, une communication de
+fran
 Edmond Bernus, — la Russie vue de La Vistule, — his-
 Berthelot, sénateur, membre de l'Académie française,
 secrétaire perpétuel de l'Académie des sciences, —
@@ -299,7 +310,7 @@ Maurice Bouchor, — une Lettre sur ce que l'on peut
 jouer dans une représentation populaire... un franc
 André Bourgeois, — quatre jours à Montceau, — un
 Émile Boutroux, président du Conseil de direction,
-14 discours pour l'inauguration des locaux et pour Dé:
+14 discours lu pour l'inauguration des locaux et pour Dé:
 l'ouverture des cours à l'École des Hautes Études
 … Sociales, — un cahier en voie d'épuisement.........
 4 — traduction et notes de L. Lévi: première partie,;
@@ -313,13 +324,14 @@ n'est plus mis en vente que dans les collections Piées della troisième série
 — — impressions sur la vie japonaise... à
 210 — — Second courrier d'Indo-Chine, un franc 205 à
 
-. Félicien Challaye, — impressions sur Java, — frag-
-— — la France vue de Laval.... deux francs
+. Félicien Challaye, — impressions sur Java, — fragments de journal.......................... un franc — —
+la France vue de Laval.... deux francs
 A Chaumié, ministre de Instruction publique et des
 ) — — Discours prononcé à l'inauguration du
 de: Georges Clemenceau, — Discours pour la liberté; —
 ses ET: dossier Clemenceau-Pressensé, Clemenceau-Jaurès.…..
 — — Avant-Propos Gabriel Trarieux, Les
+Vaincus, Joseph d'Arimathée, Hypatie, Savonarole..
 de trois francs
 Collège libre des Sciences sociales, — une annonce, un
 Pour et contre les congrégalions, — dossier...........
@@ -329,10 +341,13 @@ La préparation du congrès socialiste national, — un:
 . Compte rendu sténographique non officiel de la version
 française du cinquième congrès socialiste internatio4 nal tenu à Paris du 23 au 27 septembre 1900.........
 
+MISES
+
 La Consultation internationale ouverte à la Petite Ré- de
 publique sur l'affaire Dreyfus et le cas Millerand,
 un cahier en voie d'épuisement......... huit francs 14 1 SAR
-— — uncahier épuisé, n'est plus mis en vente CARE
+— un cahier en voie d'épuisement........ — —
+uncahier épuisé, n'est plus mis en vente CARE
 4 5 que dans les collections complètes de la première.
 . Henri Dagan, — l'Oppression des juifs dans l'Europe FOR
 À AS orientale, — les massacres de Kichinef et la situation
@@ -367,6 +382,7 @@ sans compter un très grand nombre de citations et de références peuplant tout
 méthode et l'âme de l'ancien, du premier dreyfusisme
 
 gardées ici intact, en particulier contre les corruptions
+politiques parlementaires ;
 Ligue française pour la défense des Droits de l'Homme
 et du Citoyen; — manifeste; le comité central.......
 Émile Duclaux, directeur de l'École, — allocution prononcée pour l'inauguration des locaux et pour l'ouk verture des cours à l'École des Hautes Etudes Sori ciales, — un cahier en voie d'épuisement............
@@ -377,6 +393,9 @@ LA Paul Dupuy, — La vie d''Évariste Galois... deux francs
 École des Hautes Études Sociales, — école de morale,
 école sociale, école de journalisme, 1900-1901, — un
 École socialiste, — une annonce, — un cahier en voie
+de l'Église et de l'État, — par Georges Sorel, — fragments :
+
+la tragédie d''Elektre et Oreste, — trois actes, — de Suarès à
 Travail des enfants, — discussion à la Chambre de la
 Le proposition de loi portant nouvelle réglementation
 (4 du travail des enfants, des filles mineures et des
@@ -396,10 +415,12 @@ Anatole France, — Pour et contre le socialisme; la
 à liberté par l'étude; histoire contemporaine, Clopinel,
 7 après Clopinel, spectacle consolant, — un cahier en
 se — — Prolétariat et science, — un cahier en
+voie d'épuisement..........:.............
 1 — l'Unité de l'Art, — un cahier en voie
 — Diderot, ami du peuple, un cahier épuisé,
 n'est plus mis en vente que dans les collections
-— — Cahiers de la Quinsaine; la liberté par
+où complètes de la deuxième série..................... — —
+Cahiers de la Quinsaine; la liberté par
 l'étude; histoire contemporaine: la loi est morte,
 À mais le juge est vivant; vol domestique; les juges,
 
@@ -415,7 +436,8 @@ sieurs annonces d'Anatole France; l'affaire Crainquebille, administration.......
 Gallouédec, une lettre portant témoignage dans la
 polémique Téry, — dans un cahier épuisé, n'est plus
 : 28 mis en vente que dans les collections complètes de
-… La vie d'Évariste Galois, — avec un très beau portrait et
+série. …
+La vie d'Évariste Galois, — avec un très beau portrait et
 À Louis Gillet, — la tour d'Armor, — gwerz de Cornouail- Hoi:
 les, — dans le premier Cahier de Noël...... un frane
 Urbain Gohier, — unelettre de rectification au dossier
@@ -434,7 +456,8 @@ Guillerm, maire de Tréguier, — réponse à M. Paul
 Guieysse pour l'inauguration du monument Renan..
 Daniel Halévy, — Michelet et Quinet; — et dans le
 même cahier présentation des quelques textes.....
-— — Louis Ménard, une étude préliminaire à
+— — Histoire de quatre ans, — —
+Louis Ménard, une étude préliminaire à
 la réimpression de Louis Ménard, Prologue d'une
 Abel Hermant, président de la Société des Gens de
 
@@ -459,8 +482,11 @@ pour et contre les libertés internationales...........
 — — Études Socialistes, — un cahier non mis EAUX
 dans le commerce, n'est mis en vente que dans les,
 LATE collections complètes de la troisième série.........
+— — Affaire Dreyfus, — Débats parlemen-
+taires, — Intervention Jaurès........................
 er, — — le comité catholique pour la Défense du
 À Droit, une lettre à Jaurès, à laquelle Jaurès n'a point Le
+répondu:
 À — — dossier Clemenceau-Jaurès pour et ES se
 y contre les libertés internationales...... deux francs
 5 sans compter un très grand nombre de citations et de réfé-
@@ -482,8 +508,10 @@ Paul Lafargue (en citation, et non point à titre de colla-:
 borateur), — le Socialisme et les intellectuels, — conférence, — un cahier en voie d'épuisement............
 Hubert Lagardelle, — les Intellectuels devant le socialisme; l'amnistie et les socialistes, — un cahier en voie
 Louis Lamaud, — librairie et bibliographie du Bloc, à
-: numéros et collections.................. deux francs
+relevé numérique, catalogue analytique sommaire, :
+numéros et collections.................. deux francs
 ù Adolphe Landry, — annonce d'un article, La supersti-:
+More principes Pie et ON Fan
 1] Lionel Landry, — courrier de Chine, du temps de
 14 l'expédition de Chine, — un cahier en voie d'épuisefé ARR PLAN A Et huit irancs
 — — Bacchus, — drame en trois actes, — un
@@ -491,6 +519,7 @@ Louis Lamaud, — librairie et bibliographie du Bloc, à
 À Antonin Lavergne, — Jean Coste ou l'instituteur de:
 village, — un cahier épuisé, n'est plus mis en vente
 1 que dans les collections complètes de la deuxième
+— — la médaille, — la lettre de convocation à
 À Interpellation Lavertujon, — mémoires et dossiers pour.
 les libertés du personnel enseignant en France,
 un cahier en voie d'épuisement......... huit francs
@@ -582,7 +611,8 @@ en voie d'épuisement............ huit francs... 12 et
 Millerand; — un cahier en voie d'épuisement.......
 — — dela grippe; la Consultation internationale ouverte à La Petite République sur l'affaire
 Dreyfus et le cas Millerand; — un cahier en voie:
-— Annonce au Provincial; toujours de la
+ment... RUE francs —
+Annonce au Provincial; toujours de la
 grippe; la dernière préparation et la tenue du congrès socialiste national; — un cahier en voie d'épuisement...:..4.....:,. 14024. neuf francs. OOIPRSE
 — — la Consultation internationale ouverte à
 la Petite République sur l'affaire Dreyfus et le cas
@@ -606,6 +636,7 @@ voté d'épuisement...1..2/02%, "huit francs Le
 — — oùily a des renseignements et des avis
 de l'administration; pour moi; contribution aux
 Preuves; Lionel Landry, courrier de Chine; couverture; — un cahier en voie d'épuisement.........
+— — où il y a un recensement et un appel
 de l'administration; casse-cou; librairie des cahiers,
 annonces de librairie; pour et contre Diderot;
 4 librairie des cahiers; — un cahier épuisé, n'est plus
@@ -624,7 +655,8 @@ cahiers; Collège libre des Sciences sociales; la révo-
 d'Antonin Lavergne; — un cahier épuisé, n'est plus
 mis en vente que dans les collections complètes de la
 ï — — Librairie des cahiers; compte rendu de
-— — Expulsion de Nicolas Paouli; librairie
+mandat; Jean Coste; Immense Victoire Socialiste — —
+Expulsion de Nicolas Paouli; librairie
 des cahiers; bibliothèque ouvrière socialiste; Société
 4 des Universités Populaires; Émouvant débat socialiste
 — — Mémoires et dossiers pour les libertés
@@ -634,15 +666,18 @@ l'Yonne, le Pioupiou de l'Yonne; une rectification au
 dossier Jean Grave et Urbain Gohier; sanglante
 bataille socialiste; un cahier en voie d'épuisement..
 huit francs... 36 et
+— — compte rendu sténographique non
 ciel de la version française du cinquième congrès
 socialiste international tenu à Paris du 23 au 27 sepde tembre 1900; présentation.... trois francs cinquante
 à — — Compte rendu de Congrès; bilan; attentats dans l'Yonne; Cahiers nivernais; librairie des
-— de la raison, avertissement au cahier
+— — Vraiment vrai; Pages libres; Jaurès —
+de la raison, avertissement au cahier
 Jaurès, Etudes Socialistes; — un cahier non mis dans
 le commerce, n'est mis en vente que dans les collections complètes de la troisième série................
 
 Charles Péguy, — introduction du gérant au cahier:
 Georges Delahache, Juifs; l'affaire Hervé; lettre à
+Charles Guieysse.............. un franc...
 ï — — introduction du gérant au cahier: Jean à
 Hugues, la Grève; Racine; une lettre de Maurice
 Bouchor; l'affaire Téry; une lettre à M. Gustave Téry Je
@@ -652,6 +687,7 @@ siers; une réponse de Gustave Téry; réponses particu- à
 ) que dans les collections complètes de la troisième
 ï — — un avertissement à une lettre inédite de
 à Tolstoi, adressée à Romain Rolland........ un franc
+— — Monographies, — Personnalités........
 à — — une citation du Mouvement Socialiste,
 incident Vliegen; papeterie des cahiers..............
 — — les élections; emprunt des cahiers...
@@ -662,6 +698,7 @@ et du Citoyen; élection Beauregard, dossier préparé y
 par M. Emile Terquem; élections dans l'Yonne, dosf sier préparé par M. Fradet; du Mouvement Socialiste;
 1 au Mouvement Socialiste; René Salomé, courrier de
 Belgique; éditions d'art Édouard Pelletan; reliures:
+des cahiers.............. un franc...
 
 Charles Péguy, — Annonces de librairie, deux francs
 — — Annoncedelibrairie; Le Livre pour tous;
@@ -721,6 +758,8 @@ ton; — textes et documents; — deuxième annonce
 1 trois francs cinquante... 235 et
 — — Affaire Dreyfus, — Cahiers de la Quin-
 
+zaine, — Débats parlementaires ; — dossier, demande
+
 d'enquête, lettre adressée au ministre de la guerre
 
 par M. Alfred Dreyfus; brefs commentaires; un
@@ -736,22 +775,25 @@ leurs difficultés actuelles; un mot devant: Lieutenantcolonel Picquart, l'afjai
 Charles Péguy,— Georges Clemenceau, — Discours pour
 « la liberté; — le droit des fonctionnaires, avertissement bref; une note de l'Aurore sur le rappel de
 MM. Buret et Desemblanc; Les libertés internationales;
+dossier Clemenceau-Pressensé; dossier Clemenceau- :
 Jaurès; le Bloc; complément; Cahiers de la Quinzaine,
 Georges Clemenceau; Bernard-Lazare et Trarieux..….
 — — cahiers de courriers; — Cahiers de la
 Quinzaine; nos cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions
 ; extraordinaires; la souscription ne confère aucune
 Ù autorité sur la rédaction ni sur l'administration: ces
-; des cahiers; du socialiste de l'espèce dite universitaire; du collectivisme normalien; de l'entraînement
+fonctions demeurent libres ; souscriptions mensuelles :
+régulières; souscriptions extraordinaires; emprunt ;
+des cahiers; du socialiste de l'espèce dite universitaire; du collectivisme normalien; de l'entraînement
 1 le monde sans Dieu, non mis dans le commerce, n'est
 mis en vente que dans les collections complètes de la
 — — dans le cahier petites garnisons un
 avertissement avant Félicien Challaye, La France eue
-de Laval; Orléans de Montargis, un avertissement
+de Laval; Orléans vu de Montargis, un avertissement
 et trois comptes rendus; Cahiers de la Quinzaine
 Georges Clemenceau, discours pour la liberté; Cahiers À
-de la Quinzaine, souscriptions mensuelles, souscrip-
-— — un avertissement au cahier: Gabriel
+de la Quinzaine, souscriptions mensuelles, souscriptions extraordinaires, Bernard-Lazare, conclusion... — —
+un avertissement au cahier: Gabriel
 Trarieux, — les Vaincus, — Hypatie.... trois francs
 — — un avant-propos au cahier Le congrès de
 Dresde, — textes et documents, — septembre 1903...
@@ -761,6 +803,7 @@ Ménard, Prologue d'une Révolution; vacances, distrine butions de prix.........
 4 sans compter tout ce qui concerne la fondation, l'institution,
 Le la tenue, le maintien et la présentation de tous ces
 cahiers, leur correction, leur établissement typographique,:
+industriel, commercial, social ; :
 
 Éditions d'art Édouard Pelletan, — annonces, un franc
 
@@ -775,7 +818,11 @@ D. France dans le cahier Emile Zola..... deux francs
 de après la chanson du roi Dagobert........ un franc 9233
 — — irois annonces d'éditions de Tharaud
 
-dans le cahier Les hobereaux............... un franc
+dans
+
+— — une annonce d'édition de Tharaud dans le cahier
+— — une annonce d'édition, dont une de Tharaud,
+le cahier Les hobereaux............... un franc
 
 Jean Perrin, — annonce d'un article le principe d'équivalence et la notion d'énergie, annonce du livre Les
 
@@ -787,6 +834,7 @@ Bulletin de la Société française de Philosophie,
 Lieutenant-colonel Picquart, — l'affaire Henry-Reinach
 
 François Porché, — à chaque jour, — poèmes.........
+à — — à ma grand mère, poème, dans le cahier de Noël
 
 Francis de Pressensé, — dossier Clemenceau-Pressensé
 pour et contre les libertés internationales, deux francs
@@ -818,8 +866,13 @@ le cahier d'annonces, un cahier en voie d'épuisement
 Romain Rolland, — Aërt, — trois actes, — volume
 — le Triomphe de la Raison, — trois actes,
 — un volume en voie d'épuisement..... sept francs
-— Danton, — trois actes, — un volume
-— — une introduction à une lettre inédite de
+Les Loups, —'trois actes: —
+Danton, — trois actes, — un volume
+sept francs
+— — les Loups, — trois actes, — octobre 1898
+un cahier épuisé, n'est plus mis en vente que dans les
+à lections complètes de la deuxième série............... — —
+une introduction à une lettre inédite de
 Tolstoi, adressée à Romain Rolland........ un franc
 — — Le 14 juillet, action populaire, — trois
 — — Vies des hommes illustres, — Beethoven,
@@ -840,11 +893,20 @@ René Salomé, — Vers l'action, — un cahier en voie
 1 — — courrier de Belgique......... un franc
 — — Monsieur Matou et les circonstances de
 sa vie, avec le portrait authentique de M. Matou....
+mademoiselle Mathilde Salomon, — traduit Chad Gadya!
+de l'anglais d'Israël Zangwill; — une note sur Zangwill :
+
+tre y
 Gabriel Séailles, — introduction au cahier les Universités Populaires, 1900-1907, 1. — Paris et banlieue...
+JE séparation des Églises et de l'État, — une campagne du
+— — édition du Siècle, en vente à la librairie des cahiers ;
+à une campagne du Siècle, — Raoul Allier, — la séparation
+— — édition du Siècle, en vente à la librairie des cahiers
 Le Socialisme et les intellectuels, une conférence du
 citoyen Lafargue, — un cahier en voie d'épuisement
 documents, — un cahier épuisé, n'est
 3 plus mis en vente que dans les collections complètes
+de la première série, quand il y en a................
 Société nouvelle de librairie et d'édition, une annonce
 dans le cahier d'annonces, — un cahier en voie d'é-
 
@@ -880,9 +942,12 @@ Henri Lebeau, Jérôme et Jean Tharaud, — Moines de
 Jérôme et Jean Tharaud, — Les hobereaux, — histoire
 vraie; — et trois annonces d'éditions chez Pelletan.….
 Tolstoi, — une photographie de Tolstoi et Gorki se
-— — une lettre inédite, adressée à Romain
-— — trois lettres, traduction établie pour les
+- promenant ensemble à Iasnaia Poliana, deux francs — —
+une lettre inédite, adressée à Romain
+Rolland: — —
+trois lettres, traduction établie pour les
 cahiers par les soins de Romain Rolland, dans le
+— l'Église et l'État: les événements actuels en Russie,
 Gabriel Trarieux, — Émile Zola, homme d'action...
 — — Les Vaincus, — Joseph d'Arimathée, —
 — — Les Vaincus, — Hypatie, — quatre
@@ -890,6 +955,7 @@ Gabriel Trarieux, — Émile Zola, homme d'action...
 Société des Universités Populaires, — annonce........
 Les Universités populaires 1900-1901. — I. — Dépar-
 Textes et documents, — congrès des U. P. mai 1904...
+Les Vaincus, — trilogie de Gabriel Trarieux; voir successivement Joseph d'Arimathée, Hypatie, Savonarole........
 Albert Valès, — une bibliographie pour le cahier
 Émile Vandervelde, — Socialisme et collectivisme, —
 un cahier en voie d'épuisement.......... huit francs
@@ -907,6 +973,7 @@ Attentais dans l'Yonne, — suite.............. un franc
 4: — — Hervé,l'Anniversaire de Wagram, ânos
 7 à amis de l'Yonne, — un cahier épuisé, n'est plus mis ne.
 LE en vente que dans les collections complètes de la
+mer
 Émile Zola, — textes et commentaires; discours pro- ‘es
 730 noncés aux funérailles; études; édition critique de 50)
 
@@ -939,6 +1006,9 @@ la même année civile, un abonnement ordinaire à la
 sixième série de nos cahiers;
 
 Les prix marqués ici pour les cahiers vendus séparément ne peuvent naturellement pas diminuer; ils augmenteront à mesure que ces cahiers viendront en voie:
+d'épuisement.
+
+TABLE ANALYTIQUE TRES SOMMAIRE
 
 de notre sixième série
 Premier cahier de la sixième série, un cahier jaune
@@ -947,6 +1017,8 @@ de XII +408 pages très denses, grand jésus, bon
 CHARLES PÉGuYx. — Texte sans commentaires. — Catalogue analytique sommaire, — 1900-1904, — de
 - nos cinq premières séries;
 Charles Péguy, — quelques mots; éditions des cal hiers antérieures à la fondation des cahiers; première
+série; deuxième série; troisième série; quatrième série ;
+cinquième série;
 Deuxième cahier de la sixième série, un cahier jaune
 de XXXVI 152 pages, grand jésus, bon à tirer
 ALEXIS BERTRAND.— L'égalité devant l'instruction,
@@ -956,6 +1028,7 @@ La gratuité dans l'enseignement secondaire; l'Enseid
 table analytique très sommaire:
 gnement intégralet les Humanités scientifiques; l'organisation rationnelle des Universités populaires; annexes, où inclus un tableau de la correspondance
 partielle entre l'enseignement des Lycées et celui des
+Écoles primaires supérieures;
 
 dans le même cahier:
 
@@ -971,6 +1044,8 @@ l'anglais par Mathilde Salomon, — avec une note de
 mademoiselle Mathilde Salomon sur Zangwill;
 
 dans le même cahier
+
+— Zangwill ; ;
 
 Quatrième cahier de la sixième série, un cahier
 jaune de LII 180 pages, grand jésus, bon à tirer À
@@ -988,6 +1063,9 @@ CHARLES PÉGUY, — un essai de monopole; — une
 annonce du Siècle; Journal d'Agriculture tropicale;
 Cinquième cahier de la sixième série, un cahier vert
 de XVI 216 pages, grand jésus, bon à tirer du
+
+cahier pour cette reprise ;
+
 Charles Péguy, — Testament politique de WaldeckRousseau; — avec la plaquette de Vernon;
 Le testament politique de Waldeck-Rousseau;
 Documents du Figaro et de la Revue politique et par-
@@ -1000,7 +1078,9 @@ des Églises et de l'État; l'affaire Humbert;
 Documents du Figaro; contre les délateurs;
 Documents du Journal officiel; discours du samedi
 27 juin 1903, Sénat; discours du vendredi 20 novembre
+1903, Sénat ;
 Autre document; note communiquée à la presse;
+Notes inédites ;
 
 table analytique très sommaire
 dans le même cahier: à
@@ -1009,7 +1089,8 @@ cours de notre collaborateur M. Romain Rolland à la
 Faculté des Lettres de l'Université de Paris;;
 Sixième cahier de la sixième série, un cahier jaune
 de XXXII 164 pages, grand jésus, bon à tirer du
-— le bund et le sionisme; — un voyage d'études;
+GEORGES DELAHACHE. — juifs russes; —
+le bund et le sionisme; — un voyage d'études;
 Écre ÉgeruN. — Les partis juifs en Russie;
 Introduction; la population juive de la Russie: la
 bourgeoisie, la classe ouvrière, les petits marchands et
@@ -1020,17 +1101,19 @@ dans le même cahier:;
 CuarLes PÉGuY. — Cahiers de la Quinzaine; Raoul
 Allier, l'enseignement primaire des indigènes à Mada-
 - gascar; le cours de notre collaborateur M. Romain;
+Rolland ;
 
 Septième cahier, cahier de Noël de la sixième série,
 et cahier pour le jour de lan, un cahier vert de
 188 pages, octavo grand jésus, bon à tirer du
 4 mardi 20, fini d'imprimer du jeudi 22 décembre 1904...
+PoRCHÉ. — À ma grand mère, un poème ;
 les primitifs français;
 Charles Péguy. — Les primitifs français, cahier de
 Noël de la sixième série;
 Louts GizLer. — Nos maîtres d'autrefois, — les Primitifs français; introduction; six chapitres;
 trente reproductions d'œuvres, planches: portrait du
-roi Jean dit le Bon, par Girard d'Orléans, Bibliothèque
+roi Jean II dit le Bon, par Girard d'Orléans, Bibliothèque
 Nationale, Paris; tête de femme, pierre, école française,
 treizième siècle, collection de M. Pol Neveux, Paris;
 tête de roi, pierre, école française, milieu du treizième
@@ -1081,6 +1164,7 @@ baron Guillaume de Montmorency, par Jean Clouet,
 musée de Lyon; portrait présumé de Charles de La Rochefoucauld, comte de Rendan, par François Clouet,
 collection de M. Doistau, Paris; portrait d'une jeune
 femme, par Corneille de Lyon, collection de M. Ed.
+Aynard, Lyon.
 
 contes de la Vierge;
 
@@ -1118,10 +1202,12 @@ numéro du vendredi 8 novembre 1901, Sénat, session
 extraordinaire de 1901, compte rendu extenso, quatrième séance, séance du jeudi 7 novembre, question de
 M. Lavertujon à M. le président du conseil, ministre de
 7 l'intérieur et des cultes; commentaires; textes et comie mentaires; un article de M. Gabriel Trarieux; dossier
+Bouglé ;
 Dixième cahier de la sixième série, un cahier jaune
-de 276 pages, grand jésus, bon à tirer du
+de XI 276 pages, grand jésus, bon à tirer du
 BRENN. — Yves Madec professeur de collège; À
 Charles Péguy, — un nouveau Jean Coste:
+BRENN. — Yves Madec; première partie; en route;
 installation; Hôtel des Blés; premières classes; en garni;
 répétiteurs de collège; scènes d'intérieur; chez Têtu;
 un trimestre; deuxième partie; chez Périer; maisons
@@ -1136,6 +1222,7 @@ dossier; — textes et commentairés;
 Onzième cahier de la sixième série, un cahier blanc
 de XII 232 pages, grand jésus, bon à tirer du
 SUARÈS. — La tragédie d''Elektre et Oreste,
+trois actes;
 dans le même cahier:
 Charles Péguy. — Cahiers de la Quinzaine. — La
 À Délation aux Droits de l'Homme; textes formant dossier; textes et commentaires;
@@ -1159,9 +1246,11 @@ jaune de XXIV 576 pages, grand jésus,
 bon à tirer du mardi 4 avril 1905.......... six francs
 séparation des Eglises et de l'Etat; — l'enquête du à
 Siècle; — préface de Henri Brisson; — résultats et conclusions de cette enquête, par J.-L. de Lanessan;
+annexes ;
 
 Charles Péguy, — Notre bon collaborateur. À
 la Séparation des Églises et de l'État
+Henri Brisson. — Préface :
 Raoul Allier. — Trois projets de loi; une négation
 de l'histoire; la question des synodes; un amendement
 malheureux; la précaution inutile; une correction
@@ -1176,7 +1265,8 @@ par Louis Juttet; les réponses; les Protestants; les
 Israélites; un Philosophe; chez les évêques, interviews
 prises par M. Éric Besnard; documents; les Catholiques; les protestants; les ïisraélites; les librespenseurs; la lettre des cardinaux;
 
-J.-L. de Lanessan. — résultats de cette enquête. —
+J.-L. de Lanessan. — résultats de cette enquête.
+Conclusions ; —
 
 Annexes; textes portant établissement des différentes
 Églises; tous autres textes; textes des projets;
@@ -1222,6 +1312,7 @@ le Génie asiatique, Trois ans en Asie, Traité des écritures cunéiformes, les
 ; l'Asie centrale; lttérature, Souvenirs de voyage,
 
 Nouvelles asiatiques, les Pléiades, la Renaissance;
+« Ottar Jarl, pirate norvégien. », dernières années
 dans le même cahier:
 Cahiers de la Quinzaine. — Les Libres Entretiens de
 l'Union pour l'Action morale;
@@ -1238,13 +1329,16 @@ En résumé, à la date du dimanche premier octobre
 La première série de nos cahiers, année 1900, est en- À
 tièrement épuisée; nous ne pourrons en remettre en!
 È vente que si nous réussissons, cahier par cahier, à en
-: La deuxième série, année 1900-1901, en voie d'épuisement, se vend cent francs;
+reconstituer quelques-unes ; :
+La deuxième série, année 1900-1901, en voie d'épuisement, se vend cent francs;
 La troisième série, année 1901-1902, se vend trente-
 La quatrième série, année 1902-1903, se vend trente-
+cinq francs :
 La cinquième série, année 1903-1904, se vend?
 quarante-sept francs;
 Jusqu'au 31 décembre 1905, inclus, et sauf épuisement, un abonnement à la sixième série, année 19041905, se vend vingt francs;
 Jusqu'au 31 décembre 1906, inclus, et sauf épuisement, un abonnement à la septième série, année
+se vend vingt francs.
 
 De la dérision due par les hommes supérieurs aux
 hommes inférieurs qui dressent des inventaires, fabriquent des catalogues, établissent des index, et font
@@ -1252,6 +1346,7 @@ profession de mettre en vente toutes autres sortes de
 répertoires. — Ce cahier-ci est donc uniquement et proprement un cahier index et un cahier table; petit index
 alphabétique provisoire du catalogue analytique sommaire, 1900-1904, de nos cinq premières séries; petite
 table alphabétique provisoire très sommaire de la
+sixième série,
 Nos abonnés nous demandaient depuis longtemps un;
 
 index qui permit d'amorcer toute recherche à commencer âans l'énorme catalogue analytique sommaire cidessus désigné; moi-même j'éprouvais depuis long-
@@ -1308,6 +1403,7 @@ analytique sommaire. » — Le même: « Il est gros. » Un
 temps, puis, pensant à tout autre chose: « Eh bien!
 qu'est-ce que tu as fait pendant tes vacances? » Encore
 une pause, puis: « Tu as écrit quelque chose, pour la
+rentrée ? »
 Pour la rentrée j'avais écrit, bonnes gens, le catalogue
 analytique sommaire, et cette année, avec la collaboration habituelle de M. Albert Baudouin, j'ai, pendant
 les loisirs dessus dits, écrit le présent index alphabétique; j'ai, ensuite, écrit, dans les mêmes conditions,
@@ -1332,6 +1428,7 @@ Nos Cahiers sont édités par des souscriptions men-
 ; suelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
@@ -1346,6 +1443,10 @@ valable pour la série en cours.
 Prix de l'abonnement, pour chaque série annuelle
 
 pendant le cours de cette série:
+
+Paris, départements, Alsace-Lorraine,
+
+1e Abonnement ordi- Algérie, Tunisie.... vingt francs
 
 naire.........:. Autres pays de l'Union postale uni-
 

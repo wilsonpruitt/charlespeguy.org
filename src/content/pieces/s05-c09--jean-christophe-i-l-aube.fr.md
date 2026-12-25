@@ -5,7 +5,7 @@ lang: fr
 title: Jean-Christophe. I. L'aube
 author: romain-rolland
 isAvertissement: false
-wordCount: 41690
+wordCount: 40639
 sourceProvenance: "Wikisource (L’Aube (Jean-Christophe)/I; L’Aube (Jean-Christophe)/II; L’Aube (Jean-Christophe)/III, status=validated); pulled 2026-06-19"
 ---
 
@@ -69,7 +69,7 @@ Il se tut un instant, méditant s'il ne conviendrait pas de développer cette pe
 
 --- Est-ce qu'il a... de nouveau ?...
 
---- Non, père, non, père, dit précipitamment Louisa.
+--- Non, père, non, père, dit précipitamment Louisa. VA
 
 Le vieux la regarda ; elle évita son regard :
 
@@ -838,6 +838,8 @@ Le petit resta pensif. Il ne comprenait pas très bien. Cependant, il ne demanda
 --- Des chansons !
 
 --- Des chansons ? oh ! comment est-ce que j'en ferais ? Cela ne se fait pas.
+
+PERTE
 
 L'enfant insistait avec sa logique habituelle :
 

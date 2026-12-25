@@ -5,7 +5,7 @@ lang: fr
 title: Cahier de courriers
 author: felicien-challaye
 isAvertissement: false
-wordCount: 18129
+wordCount: 17468
 ---
 paraissant vingt fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -13,13 +13,18 @@ paraissant vingt fois par an
 ! Les Cahiers de la Quinzaine ont publié
 L'affaire Liebkinecht, dossiers et documents, premier
 cahier de la première série, épuisé
+n'existe plus que dans les collections complètes.
+
 consultation internationale des militants socialistes
 sur l'affaire Dreyfus et la participation des Socialistes
 au pouvoir en régime bourgeois, enquête ouverte à la
+Petite République en août 1899, cinquième, sixième,
 huitième, onzième cahiers de la première série,
+épuisés
 Lionel Landry. — Courrier de Chine, cinquième
 cahier de la deuxième série, épuisé
 André Bourgeois. — Quatre jours à Montceau, neuvième cahier de la deuxième série, épuisé
+n'existe plus que dans les collections complètes.
 Dossier. — Expulsion de Nicolas Paouli, quatorzième
 cahier de la deuxième série, un franc
 
@@ -35,7 +40,7 @@ Tolstoi, — Une lettre inédite, adressée à Romain un franc
 
 Impressions sur la vie japonaise
 
-Je t'envoie l'article sur le Japon. Je l''intitule Impressions sur la vie japonaise. J'entends dire par que
+Je t'envoie l'article sur le Japon. Je l''intitule Impressions sur la vie japonaise. J'entends dire par là que
 certaines remarques sont des impressions personnelles
 plutôt que des vérités objectivement certaines. C'est un
 point de vue sur le Japon: beaucoup de ceux qui connaissent le Japon le voient ainsi; mais nON pas tous; —
@@ -52,7 +57,7 @@ Japon. Quand on a été là-bas, on garde toute la vie
 quelque regret de n'y plus être. Chez certains la
 nostalgie est telle qu'ils se décident à changer leur
 existence, pour y retourner. Je ne crois pas qu'on
-puisse échapper à cette séduction, quand on a le
+puisse échapper à cette séduction, quand on a vu le
 Japon comme il faut le voir.
 
 Il faut voir le Japon dans un esprit japonais, dans un
@@ -149,7 +154,7 @@ riz) chaud. — Enfin, quand c'est l'heure de dormir, on
 étend sur le sol quelques épaisses couvertures servant
 de lit; et, s'il des moustiques, on pend au plafond
 une moustiquaire de gaze bleu-vert. Au matin, la servante débarrasse la chambre de ces meubles inutiles.
-Pendant ce temps, on se laver à l'eau froide dans la
+Pendant ce temps, on va se laver à l'eau froide dans la
 cour, ou à l'eau chaude dans la salle de bain, que possèdent toutes les maisons japonaises. Le Japonais
 
 retournera à cette salle trois ou quatre fois par jour
@@ -174,8 +179,8 @@ existence insouciante, d'un idéalisme charmant. La
 nourriture est peu coûteuse; la maison se bâtit en
 quelques jours. Il n'est pas nécessaire d'accorder à la
 vie matérielle plus d'importance qu'elle ne mérite. Un
-japonisant de Tokyo me disait avoir plus d'un Japonais s'amuser beaucoup au spectacle d'un incendie
-dévorant sa propre maison: il a vite fait d'ôter de
+japonisant de Tokyo me disait avoir vu plus d'un Japonais s'amuser beaucoup au spectacle d'un incendie
+dévorant sa propre maison: il a eu vite fait d'ôter de
 chez lui les quelques objets de valeur qu'il possède; il
 perd peu à cette aventure; puis la loi accorde certaines
 faveurs aux incendiés, et l'usage veut que les parents
@@ -204,6 +209,7 @@ le préjugé commun, qui confond richesse et beauté, par
 la vanité vulgaire, qui transforme l'art en un moyen
 commode d'exprimer l'odieuse distinction des classes.
 Si nos sociétés capitalistes sont d'une laideur attristante, c'est surtout parce qu'elles manquent d'âme, de
+bonté.
 
 La même simplicité qui caractérise la maison japonaise distingue aussi le costume japonais. C'est le
 kimono, la longue robe à manches pagodes, qu'une
@@ -249,6 +255,7 @@ leur air de joie amusée, on ne le devine pas au début.
 Mais on s'intéresse aux distractions populaires par
 lesquelles surtout se manifeste cette bonne humeur
 d'un peuple entier. Distractions d'une extrême simplicité. Les Japonais ignorent la plupart de nos distractions européennes: ils ne s'alcoolisent pas: en trois
+mois de séjour, je n'ai vu qu'un Japonais ivre, et il
 sortait d'un bar anglais de la concession européenne
 de Kobé; le respect bouddhiste de toute vie leur interdit
 le plaisir cruel de la chasse; ils n'ont pas de cafésconcerts; la vie mondaïne et les jouissances de vanité
@@ -264,6 +271,7 @@ c'est faire défiler devant soi, pour en jouir, des tableaux
 
 : changeants; c'est s'attacher aux choses et aux êtres
 parmi lesquels on passe, à la foule, aux maisons, aux
+temples, aux forêts, aux animaux, aux fleurs, aux
 pierres, aux nuages; c'est goûter le charme trop bref
 d'un aspect de l'univers qu'on ne reverra jamais plus;
 c'est trouver du plaisir à la contemplation de tout le
@@ -275,7 +283,7 @@ présentent certaines rues de Tokyo, de Nagoya, de
 Kyoto. Par exemple, à Kyoto, il y a foule, le soir, dans
 la rue des théâtres et des bazars; et chacun paraît
 prendre un plaisir extrème au spectacle qu'il a sous les
-yeux. La plupart viennent en famille; on entoure de
+yeux. La plupart viennent là en famille; on entoure de
 soins les grands parents; les petits enfants, vêtus de
 couleurs claires, sont portés sur le dos du père ou de
 la mère, du frère ou de la sœur aînée, et ils s'amusent
@@ -287,7 +295,7 @@ boutiques: leurs lanternes de papier multicolores font
 d'étranges taches de lumière, comme en un tableau
 d'impressionniste. Les femmes tâtent des étoffes aux
 devantures, marchandent des objets, pour rire. Dans
-des jardins illuminés, on prendre des ice-creams
+des jardins illuminés, on va prendre des ice-creams
 japonaises, faites de glace râpée, de sucre fin et de
 
 Beaucoup de ces promeneurs reviennent des théâtres.
@@ -340,6 +348,7 @@ aiment à se promener. La nature japonaise est délicieuse; les Japonais la cont
 Ils aiment la limpidité bleue de leur mer intérieure, la
 pureté des neiges éternelles de Fouji Yama, le mystère
 des forêts sacrées de Nikko oude Yamada. Ils semblent
+particulièrement apprécier en un paysage ce qu'il y a
 de plus changeant, les nuances fuyantes des choses, la
 mobilité des nuages, les reflets des rayons de lune,
 l'éclat d'une neige récemment tombée. Ils suivent d'un
@@ -355,10 +364,10 @@ particulière dévotion. Les fêtes les plus populaires, les
 véritables fêtes nationales, se célèbrent à l'occasion de
 l'apparition de certaines fleurs: petit fait très significatif, découvrant jusqu'au fond l'âme japonaise, révélant l'exquis sentiment poétique de cette race privilégiée. On en troupes joyeuses, dès le mois de février,
 admirer les fleurs des pruniers, et en respirer l'odeur,
-célébrée par d'antiques chansons; on voir fleurir les
+célébrée par d'antiques chansons; on va voir fleurir les
 - cerisiers au début d'avril, les azalées et les glycines au
 début de mai, les lotus au mois d'août; en automne c'est
-les feuilles rougies des érables qu'on contempler; la
+les feuilles rougies des érables qu'on va contempler; la
 première semaine de novembre est celle des chrysanthèmes. A ces divers moments, les Japonais vont en
 . foule à la campagne. Dans les environs des grandes
 villes, tel ou tel village est célèbre pour certaines de ses
@@ -377,7 +386,7 @@ ou cascade, s'élève un temple. Les familles japonaises
 aiment à s'y rendre; on emmène toujours les vieux
 grands-parents et les tout petits enfants; et c'estle plus
 gai des pèlerinages.
-D'abord on saluer les dieux. Les cailloux étendus devant le temple craquent sous les pas des promepeurs, avertissant ainsi les dieux qu'on vient leur
+D'abord on va saluer les dieux. Les cailloux étendus devant le temple craquent sous les pas des promepeurs, avertissant ainsi les dieux qu'on vient leur
 
 rendre visite; les visiteurs tirent une sonnette, claquent des mains, frappant trois ou quatre coups, pour
 appeler les dieux, comme on fait dans les auberges
@@ -419,6 +428,7 @@ profondeur et de mystère, plus d'intimité. Le pèlerinage
 japonais est une promenade un peu plus méditative,
 accompagnée d'un peu plus d'émotions désintéressées
 c'est la distraction suprême d'une race sincèrement
+artiste.
 
 Si les Japonais montrent dans leur habitation, dans
 leur vêtement, un esprit d'élégance simple, s'ils savent
@@ -426,6 +436,8 @@ leur vêtement, un esprit d'élégance simple, s'ils savent
 . jouir des beautés les plus diverses de la nature et
 trouver en cette jouissance leur principal plaisir, c'est
 que la plupart d'entre eux ont atteint un haut degré de
+
+culture artistique.
 
 D'où leur vient cette culture, si générale qu'elle semble
 instinctive? D'abord, sans doute, du spectacle des
@@ -472,6 +484,7 @@ que les petites choses dans la nature ont de grâce etde
 beauté, — En tout cas, au talent de ces auteurs d'estampes peu coûteuses, au génie encyclopédique d'un
 Hokousaï, le Japon doit le privilège d'un art réaliste
 sans platitude, poétique sans niaiserie, populaire sans
+vulgarité.
 Au-dessus ou à côté de cet art populaire, il y a le
 grand art traditionnel classique, les peintures des
 Écoles de Tosa et de Kano. Plusieurs Japonais des
@@ -579,6 +592,7 @@ Par un autre côté, la politesse japonaise touche à cette
 ; qualité très haute, la domination de soi-même. On se maîtrise pour ne pas attrister les autres en leur révé- lant ses souffrances individuelles. Il y a de la résigna- tion, quelquefois de l'héroïsme sous certains sourires.
 
 Un Japonais peut sourire en annonçant la mort d'un être cher: c'est une façon à lui de reconnaître l'inévita- bilité de son malheur, d'empêcher ses amis d'éprouver un trop vif chagrin; ensuite il s'abandonnera à sa dou- leur, mais seulement dans la solitude, quand il sera bien sûr de ne pas attrister par ses larmes le spectacle de l'Univers, de ne pas diminuer la joie qu'ont les
+autres à vivre.
 
 On pourrait dire, je crois, que le peuple japonais,
 très civilisé, est civilisé autrement que nous — civilisé
@@ -593,7 +607,7 @@ les Européens se choquent, à tort. Les Japonais, par
 exemple, ignorent certaines formes de notre pudeur
 européenne aussi bien que certaines formes de notre
 impudicité: sont-ils en cela moins moraux que nous?
-Il est exact, comme on l'a dit, que le y est
+Il est exact, comme on l'a dit, que le nu y est vu
 souvent, sans y être jamais regardé. Une femme peut se
 laisser voir au bain; mais elle aurait honte de se décolleter en une robe de bal européenne, pour montrer sa
 gorge et ses épaules. L'éducation ne tend pas à corriger la nature: on ne contraint les enfants que le moins
@@ -625,6 +639,7 @@ Nishi Honganji, me résuma en quelques mots cette
 religion simplifiée: religion laïque, justifiée par son
 utilité sociale et nationale, où une morale de résignation, de pitié, d'humaine douceur remplace les subtilités
 métaphysiques et les pratiques ascétiques des autres
+sectes.
 
 Sous ces influences traditionnelles, les Japonais en
 sont venus à une attitude morale particulière. Ne pas
@@ -640,7 +655,7 @@ A ceux qui célèbrent la vie japonaise, on oppose
 souvent le fait de l'européanisation du Japon. On
 sait vaguement que les Japonais ont une armée, une
 flotte, une industrie à l'européenne, des chemins de fer -
-et des téléphones; on conclut très vite que ces Orientaux ont se rendre compte de l'infériorité de leur
+et des téléphones; on conclut très vite que ces Orientaux ont dû se rendre compte de l'infériorité de leur
 
 genre de vie, et se décider à adopter notre civilisation,
 bonne absolument, rationnellement, pour tous les
@@ -687,7 +702,7 @@ européanisé contre l'Europe, pour mieux rester japonais.
 Ainsi l'européanisation du Japon est un hommage
 rendu à l'excellence de la vie japonaise.
 
-En revenant du Japon, j'ai les Nouvelles de Nulle
+En revenant du Japon, j'ai lu les Nouvelles de Nulle
 Part, de William Morris; et j'ai été frappé de voir à
 quel pointles Japonais ressemblent — dans une société
 d'ailleurs fort différente — aux habitants de la cité
@@ -721,7 +736,7 @@ Mais tous ceux que fait souffrir l'organisation sociale
 actuelle, finiront bien par découvrir la cause du mal,
 par se décider à agir; et ils révolutionneront, progressivement, la société injuste et laide; et leluxe décroîtra,
 à mesure que diminuera la misère: au terme sera la
-vie simple, pour tous. Depuis que j'ai le Japon, j'ai
+vie simple, pour tous. Depuis que j'ai vu le Japon, j'ai
 la certitude que cette simplicité de vie, en facilitant le
 développement de la culture artistique chez tous et la
 
@@ -741,11 +756,13 @@ série, un franc
 la Russie vue de Vladivostock, journal d'un expulsé,
 
 la Russie vue de la Vistule
+histoire de 1805 ; .
 
-. Nos abonnés savent comme il est difficile d'obtenir des
-renseignements exacts de tout ce qui intéresse la barbarie moscovite. Il de soi que les deux courriers que
-l'on lire nous ont été envoyés par deux hommes sérieux.
+Nos abonnés savent comme il est difficile d'obtenir des
+renseignements exacts de tout ce qui intéresse la barbarie moscovite. Il va de soi que les deux courriers que
+l'on va lire nous ont été envoyés par deux hommes sérieux.
 J'ajoute que les deux auteurs sont Français.
+Mon cher Péguy ô
 Vous m'avez demandé de raconter les quelques jours
 que j'ai passés en Russie. Je n'ai pas ici les notes que
 j'ai écrites immédiatement après mon voyage. Mais les
@@ -764,11 +781,12 @@ la Warmie avait nommé un représentant polonais, et
 lon disait que le mouvement gagnait la Silésie. Les
 nationalistes prussiens hurlaient, disant sans rire que
 la race allemande des provinces de l'Est était en train
-de se dénationaliser. J'avais une brochure anonyme,
+de se dénationaliser. J'avais lu une brochure anonyme,
 intitulée Caveant consules, qui prêchait la croisade
 contre le polonisme. J'avais entendu Treitschke dire
 textuellement en plein cours, à propos de la Posnanie
 « Les Allemands s'enthousiasment de temps en temps
+pour ce qu'il y a de plus vulgaire; actuellement il y
 a même qui s'enthousiasment pour un Caprivi. » Seuls,
 les Preussische Jahrbücher de Delbrück cherchaient
 à prouver que la politique de persécution ne pouvait
@@ -824,7 +842,7 @@ me rappelait absolument la manière dont les Anglais
 parlent des Irlandais. Je ne pouvais m'empêcher de
 penser au personnage de Freytag—dans Doit et Avoir
 qui, lui aussi, est colon dans ces contrées et qui dit
-fièrement: « Je suis ici comme l'un des conquérants, é qui par leur libre travail et leur civilisation ont enlever à une race plus faible la domination sur ce sol. » Et
+fièrement: « Je suis ici comme l'un des conquérants, é qui par leur libre travail et leur civilisation ont su enlever à une race plus faible la domination sur ce sol. » Et
 je songeais aussi à nos conquêtes coloniales. La civilisation doit être une bien belle chose, pour que ce mot
 suflise à reléguer dans l'ombre ceux de droit et de liberté.
 
@@ -923,6 +941,7 @@ honneur. Comme nous étions debout, cela nous sembla
 plutôt long et ennuyeux. Vers le soir, on nous permit de
 nous asseoir sur une des couchettes, et c'est ainsi que
 nous passâmes toute la nuit, sans qu'on nous eût donné
+à manger.
 
 Nous eûmes le loisir de voir les sentinelles partir ou revenir; chacune emmenaït avec elle un chien
 
@@ -931,6 +950,7 @@ au cordon de sentinelles, il est extrêmement difficile de
 passer la frontière, même de nuit. Les contrebandiers, comme je l'appris plus tard, arrivent cependant à
 entrer ou sortir, en corrompant un soldat, dont ils connaissent l'heure et l'endroit de garde. Pour le reste, je
 n'ai conservé de cette nuit que le souvenir des ronflements et de l'horrible odeur qu'exhalaient tous ces
+corps étendus.
 
 Le lendemain, dès cinq heures, on nous dit que nous
 
@@ -945,7 +965,7 @@ devant une nouvelle baraque, absolument semblable à
 
 celle dont nous venions. Là, notre cortège s'augmenta
 de trois paysans et de deux femmes, qui avaient été
-_pris la nuit, au moment où ils voulaient passer la frontière sans passeport. Ces pauvres gens voulaient émigrer en Amérique et n'avaient obtenir l'autorisation
+_pris la nuit, au moment où ils voulaient passer la frontière sans passeport. Ces pauvres gens voulaient émigrer en Amérique et n'avaient pu obtenir l'autorisation
 nécessaire. Ils portaient tout leur avoir en paquets sur
 leur dos, et avaient l'air fatigué et tristement résigné.
 Nous continuâmes à marcher. Une femme s'arrêta; on
@@ -979,10 +999,10 @@ m'arrêta aux premiers mots et nous défendit sévèrement de parler. Il ne nous
 se contenta de nous faire mettre complètement nus et
 de faire fouiller nos vêtements par son ordonnance.
 J'avais heureusement déchiré, la veille, quelques notes
-de voyage qui auraient me nuire. Le capitaine examina mon portefeuille, compta mon argent, étudia assez!
+de voyage qui auraient pu me nuire. Le capitaine examina mon portefeuille, compta mon argent, étudia assez!
 longtemps ma carte et fit un paquet du tout, qu'il scella
 et remit au soldat qui nous avait arrêtés. Puis il s'assit
-et écrivit un long rapport. J'ai plus tard que nous
+et écrivit un long rapport. J'ai su plus tard que nous
 étions considérés comme espions, surtout à cause de
 ma carte, qui n'était pourtant qu'une carte allemande
 de la province de Posen, comprenant en outre un morceau de la frontière russe.
@@ -1012,7 +1032,8 @@ brusquement: « Tu es un anarchiste! » Ce « tu » me sembla de mauvais augure.
 lever les épaules. Il n'insista pas, se remit à explorer
 mon portefeuille, se fit traduire mon acte de naissance,
 et tira une coupure du Temps contenant les noms des
-— « Pourquoi avez-vous découpé cela? » — « Parce
+ministres français — «
+Pourquoi avez-vous découpé cela? » — « Parce
 que je tenais à savoir les noms de tous les ministres
 français. On ne doit pas s'occuper de ces choses
 
@@ -1034,7 +1055,7 @@ soldat comme prime, fit un paquet scellé du dossier, et
 se montra aussi doux et poli qu'il avait été brusque
 jusque-là. Il poussa l'amabilité jusqu'à m'offrir une cigarette et m'expliqua qu'il allait nous faire conduire à la
 frontière par des soldats. Je n'ai jamais compris sa
-- conduite, car j'ai plus tard connaissance de son
+- conduite, car j'ai eu plus tard connaissance de son
 rapport, où il déclarait que j'étais, non plus un espion,
 mais un anarchiste polonais, et que je feignais habilement de parler très incorrectement la langue polonaise. Mais alors je ne savais rien de cela, et j'étais.
 tout à la joie de voir nos tribulations terminées.
@@ -1093,9 +1114,11 @@ froidement que c'était trop tard, que nous étions
 condamnés et que cela ne regardait en rien le consul.
 Il nous refusa aussi la permission d'écrire à nos fa- milles. Il voulut bien cependant ne pas nous mettre dans le même cachot que tous les autres prisonniers.
 
-Nous eùmes donc notre cellule spéciale, ce qui con- stituait un immense avantage. En effet, après notre libération, j'ai visiter les autres cellules, et j'ai été indigné de ce que je vis. Elles sont faites pour vingt ou vingt-cinq détenus, et on y entasse jusqu'à quarante prisonniers, hommes et femmes ensemble.
+Nous eùmes donc notre cellule spéciale, ce qui con- stituait un immense avantage. En effet, après notre libération, j'ai pu visiter les autres cellules, et j'ai été indigné de ce que je vis. Elles sont faites pour vingt ou vingt-cinq détenus, et on y entasse jusqu'à quarante prisonniers, hommes et femmes ensemble.
 
 Les malheureux n'ont pas toujours la place de se
+
+ROUE à.
 
 coucher en long pour la nuit, et plusieurs sont forcés
 de dormir accroupis sur le plancher rempli de crachats et de saletés. L'air ne se renouvelle pas assez,
@@ -1157,7 +1180,7 @@ quand c'était possible.
 
 1 y avait quatre gardiens dans la prison; aucun
 d'entre eux n'avait d'uniforme, mais tous portaient un
-sabre en bandoulière. Nous n'avons jamais affaire
+sabre en bandoulière. Nous n'avons jamais eu affaire
 qu'à deux d'entre eux. L'un était un petit russe très
 vif, qui se montrait cassant, parfois grossier envers
 nous. L'autre était un grand gaillard sec et osseux, de
@@ -1186,6 +1209,8 @@ l'arrivée de l'inspecteur, gros monsieur en uniforme,
 qui vint une fois pendant notre séjour. Lorsqu'il fut
 parti, notre gardien fit des signes de croix et nous dit
 que ce fonctionnaire avait déjà fait envoyer un geôlier
+
+en Sibérie.
 
 Nous pouvions aussi voir de temps à autre quelques
 personnes qui n'appartenaient pas à la prison. C'était
@@ -1236,6 +1261,7 @@ nous lancer des injures, lorsqu'il passait devant notre
 fenêtre. C'était un beau type de paysan polonais; il
 s'était fait pincer pour la seconde fois, en cherchant à
 passer la frontière sans passeport pour émigrer en
+Amérique.
 
 Un de ceux qui nous intriguaient le plus était celui que
 nous appelions le « philosophe ». C'était un homme
@@ -1292,7 +1318,7 @@ qu'on lui avait donné en Allemagne. Le lendemain, le
 malheureux partait avec d'autres prisonniers dans la
 direction de Plock.
 
-Voilà ce que j'ai de plus caractéristique pendant
+Voilà ce que j'ai vu de plus caractéristique pendant
 mon séjour forcé à Nieszawa. Si une prison russe est
 telle en pleine Pologne, non loin de la frontière, que
 doivent être celles de l'intérieur?
@@ -1327,11 +1353,11 @@ des gendarmes et un inspecteur nous demandèrent trois
 fois notre passeport, que le gardien exhibaït avechumilité. S'il n'est pas facile d'entrer en Russie, il est encore
 plus difficile d'en sortir. Enfin le train partit; nous
 arrivâmes dans la nuit à Thorn, en territoire prussien.
-Mon portefeuille et ma carte, qui avaient l'honneur d'être mis jusque sous les yeux du comte Schouwaloff, alors gouverneur à Varsovie, me furent rendus
+Mon portefeuille et ma carte, qui avaient eu l'honneur d'être mis jusque sous les yeux du comte Schouwaloff, alors gouverneur à Varsovie, me furent rendus
 un mois après par un agent de police berlinois. Quant
 à l'argent, le gouvernement russe le garda « pour couvrir les frais que nous lui avions occasionnés ».
 
-Les journaux français ont tous parlé, dans les deriers jours d'avril, de troubles qui ont lieu en lande, en particulier à Helsingfors les 17 et 18 avril.
+Les journaux français ont tous parlé, dans les deriers jours d'avril, de troubles qui ont eu lieu en lande, en particulier à Helsingfors les 17 et 18 avril.
 Ces démonstrations constituent le dernier chapitre — le
 dernier jusqu'à ce jour — de la lutte soutenue par la Finlande contre le despotisme russe. J'avais pensé d'abord
 les décrire à leur place, c'est-à-dire dans l'exposé de
@@ -1350,6 +1376,7 @@ parus surtout en province, traitent de la question finlandaise en général, à 
 et on sent qu'eux aussi sont inspirés par le gouvernement russe, qui cherche sans doute à profiter du regain
 d'attention provoqué par ces manifestations pour
 tromper l'opinion en France. Il faut essayer de s'y
+opposer.
 
 J'ai été témoin oculaire d'une partie des événements
 je me suis informé pour le reste auprès de personnes
@@ -1383,6 +1410,7 @@ opérations du recrutement, qui se suivent dans un ordre
 différent du nôtre: appel des conscerits, visite médicale,
 puis tirage au sort des conscrits déclarés bons pour le
 service. De la sorte, l'ensemble des opérations dure
+plusieurs semaines — six semaines à deux mois, à partir
 du milieu d'avril.
 
 Quand le moment fut venu de commencer les opérations, il se produisit un résultat prévu de tous ceux qui
@@ -1403,7 +1431,7 @@ autre part à la curiosité des gens désœuvrés: c'est le
 cas surtout à Helsingfors, où les badauds ne le cèdent
 en rien à ceux de Paris.
 A Tammerfors, le recrutement commençait le 15 avril;
-pour une commune rurale, sur 62 conscrits, 15 seulement se présentèrent. Pour le dire en passant,
+pour une commune rurale, sur 62 conscrits, 15 seulement se présentèrent. Pour le dire en passant, là
 comme ailleurs, beaucoup de conscrits présents n'étaient
 ‘venus que parce qu'ils étaient assurés d'être refusés à
 la visite médicale ou de jouir de dispenses. Les délégués communaux se présentèrent à la commission de
@@ -1498,6 +1526,7 @@ opérette, et se moquait de Carlstedt tout à sa barbe,
 qu'il a très longue. Maïs on ne s'en allait pas. Les
 sénateurs s'esquivaient par les rues avoisinantes. Mais
 on en aperçut deux. Cris, sifflets, monômes pour les
+reconduire, au milieu d'interpellations injurieuses.
 Trois heures arrivent. La place se vide peu à peu de
 curieux; les marches de l'église se remplissent de
 gamins sortant de l'école. Le major général Kaïgorodoff, gouverneur de la province, est informé de ce
@@ -1516,14 +1545,14 @@ passer les cosaques au grand trot. Je vais aussitôt'sur
 la place. A mon arrivée, la place elle-même est vide
 seuls les escaliers de l'église, du Sénat et de l'Université sont couverts de monde. C'est l'heure où les
 
-vices publics sont fermés, où l'on diner, où beaucoup de gens se promènent. La nouvelle se répand, et
+vices publics sont fermés, où l'on va diner, où beaucoup de gens se promènent. La nouvelle se répand, et
 attire des curieux, qui se massent sur les trottoirs. Les
 cosaques sont rangés sur un des côtés, immobiles. Les
 gamins, sur les escaliers, continuent leurs cris. Le
 général Kaïigorodoff arrive, entouré de plusieurs officiers, monte à cheval, délibère. — Au fond, il n'y a
 rien à faire, qu'à retirer les cosaques. Tout au moins,
 s'il veut les employer, le plan est-il d'une simplicité
-enfantine. Il y a quelque soixante cavaliers: barrer
+enfantine. Il y a là quelque soixante cavaliers: barrer
 par des postes de dix hommes les quatre issues, laisser
 sortir, mais empêcher d'entrer, et occuper la terrasse
 de l'église, en passant par une des rues latérales, où il
@@ -1549,7 +1578,7 @@ sur les cosaques des boules de neige, des morceaux de
 
 Jean Deck glace et même des pierres. J'ai appris depuis que
 les cosaques qui opéraient près du Sénat avaient commencé à brandir leurs fouets, peut-être à s'en
-3 servir, et que cela avait excité les spectateurs. IL est possible aussi que cette jeunesse, se croyant en sûreté, ait commencé l'attaque. En tous cas, je suis sûr que ce qui a lieu ensuite se fût produit même sans cela.
+3 servir, et que cela avait excité les spectateurs. IL est possible aussi que cette jeunesse, se croyant en sûreté, ait commencé l'attaque. En tous cas, je suis sûr que ce qui a eu lieu ensuite se fût produit même sans cela.
 
 Les cosaques ainsi accueillis s'arrêtent, se garent.
 Mais un petit détachement part au galop, enfile une rue
@@ -1584,7 +1613,7 @@ la traversent, isolés ou par groupes. Quelques agents
 de police sont dispersés et là, mais on ne fait aucune
 tentative pour empêcher le public de pénétrer, ni même
 pour le prévenir du danger qu'il peut courir. À mon
-grand étonnement, j'aperçois une compagnie d'infanterie russe; vers sept heures il en arriver une seconde.
+grand étonnement, j'aperçois une compagnie d'infanterie russe; vers sept heures il en va arriver une seconde.
 Les escaliers sont vides; j'apprends bientôt que les
 cosaques les ont balayés à coups de fouet; j'en vois encore un ou deux qui ont mis pied à terre et pourchassent quelques spectateurs isolés.
 
@@ -1612,7 +1641,7 @@ train de finir. » Pour être juste, je dois reconnaître que
 la conduite des cosaques ne fut pas partout et toujours
 brutale. J'ai emporté de ces scènes l'impression très
 nette que la responsabilité de l'attitude des soldats
-retombait sur leurs chefs. J'ai plusieurs fois des
+retombait sur leurs chefs. J'ai vu plusieurs fois des
 officiers et même des sous-officiers retenir leurs hommes.
 Il n'y avait guère qu'un officier, un lieutenant, qui les
 A un seul moment, du reste, la situation devint menaçante. Il était environ six heures un quart. Je vis arriver sur la place des ouvriers, sans doute des maçons
@@ -1646,6 +1675,7 @@ leur en ait jeté assez pour casser des canons de fusil et
 blesser grièvement des hommes et des chevaux. Mais il
 fallait bien trouver une excuse à la dernière charge que
 la sotnia exécuta sur un boulevard, sans le moindre
+motif.
 Aussitôt après, le calme se rétablissait. Le lendemain res
 matin, le conseil municipal faisait afficher une proclamation invitant au calme. Le dimanche, c'était le gouverneur qui affichait un avis menaçant. Les troupes
 étaient consignées; trois compagnies étaient cachées
@@ -1668,12 +1698,13 @@ surtout des troupes russes. Le gouverneur général a
 donné son consentement. — D'autre part, le conseil
 6 municipal ouvritune enquête sur les incidents, et décida
 d'envoyer une pétition à l'empereur, pour se plaindre
+de l'attitude de la police, du maître de police et du
 gouverneur, qui n'avait pas même observé les prescriptions édictées par le Code pénal en matière de
 répression des manifestations par la force armée.
 Tels sont les faits. Mais telle n'est pas la manière
 dont on les a présentés en Europe. Le gouverneur général a fondé à Helsingfors, aux frais du budget finlandais, un journal russe, la Gazette de Finlande, rédigé
 en partie par des officiers sous ses ordres. L'agence
-télégraphique russe a l'habileté de faire passer cette
+télégraphique russe a eu l'habileté de faire passer cette
 feuille au service de Bobrikoff pour un journal officiel
 d'autre part, elle en reproduit elle-même les articles. —
 On se hâta de transformer les événements, et d'inonder
@@ -1689,7 +1720,7 @@ n'ont existé que dans la menteuse imagination du
 rédacteur russe. — Il y est question de neuf agents de
 police et huit cosaques blessés. En fait, il n'y eut que
 deux agents atteints, légèrement du reste, et sans doute
-fort peu de cosaques: je n'en ai qu'un, qui avait
+fort peu de cosaques: je n'en ai vu qu'un, qui avait dû
 recevoir un morceau de glace pointu, et s'essuyait le
 visage d'où coulait un peu de sang. En revanche, il
 n'est nullement question des civils blessés, frappés ou
@@ -1703,6 +1734,7 @@ craignant d'avoir des ennuis avec le gouverneur général. C'est ce que de Péte
 
 condamnation des troubles par les ouvriers, quiauraient
 déclaré n'avoir rien à faire avec ces manifestations de
+bourgeois.
 
 À Enfin de son côté, le gouverneur général a fait faire
 une enquête sur la conduite des cosaques par son chef
@@ -1714,21 +1746,25 @@ blessés eût été plus grand. Et Bobrikoff a publié un
 ordre du jour où il félicite les cosaques de leur sangfroid et de leur humanité. Il termine en rappelant que
 les troupes doivent se montrer toujours terribles aux
 ennemis, aussi bien ceux du dedans que ceux du
+dehors.
 
 Quant aux personnages responsables, par leur incapacité, des événements, l'empereur, à l'occasion des
 fêtes de Pâques, les a récompensés: Kaïgorodoff a reçu
 une tabatière ornée de diamants (6.000 francs), Carl- stedt a été nommé colonel, et Kaïtokangas a reçu une
 bague ornée d'un diamant (800 francs).
 
+à RAT
+
 Nous avons publié, huitième cahier de la troisième
 BerNarD Lazare. — L'Oppression des Juifs dans
 l'Europe orientale. — Les Juifs en Roumanie
+deux francs.
 Notre collaborateur nous préparait
 L'Oppression des Juifs dans l'Europe orientale. —
 Pour vérifier et pour compléter sa documentation, il
 entreprit un voyage dans l'Europe orientale. Ce voyage
 a donné lieu en Roumanie à des manifestations antisémitiques dont nous lui demanderons la narration
-détaillée. IL a écrire à M. Delcassé, ministre des
+détaillée. IL a dû écrire à M. Delcassé, ministre des
 : affaires étrangères, une lettre dont nous empruntons le
 texte à l'Aurore du mercredi 28 mai
 Budapest, le 23 mai 1902
@@ -1767,7 +1803,8 @@ un exemplaire et qui incitaient aux manifestations,
 ont été, le lundi 6/19 mai, distribués dans les rues
 de Bucarest par des agents de police en uniforme.
 La réunion du mardi 7/20 mai, à la suite de laquelle
-a lieu le tumulte, a été présidée par un fonctionnaire du ministère de l'instruction publique et des
+a eu lieu le tumulte, a été présidée par un fonctionnaire du ministère de l'instruction publique et des
+cultes — quelle ironie !
 Ma personnalité n'est pas en jeu, monsieur le
 ministre, mais il est nécessaire de vous signaler la
 À gravité de ce fait que des fonctionnaires du gouvernement roumain sont à la tête de ceux qui empéchent un citoyen français, respectueux des lois du
@@ -1775,7 +1812,7 @@ pays dans lequel il se trouve, de circuler librement
 et de librement étudier la situation d'une collectivité
 à laquelle il s'intéresse.
 La législation xénophobe de la Roumanie, législation que vous connaïssez, monsieur le ministre,
-et dont les intérêts français ont déjà à souffrir,
+et dont les intérêts français ont déjà eu à souffrir,
 ne me permettait pas de penser que les étrangers
 
 fussent vus d'un bon œil sur la terre roumaine.
@@ -1787,12 +1824,20 @@ les conséquences qu'ils comportent, rendre service
 toute liberté en France, un Français, mesemble-t-il,
 doit à son tour jouir de toute liberté en Roumanie.
 
+Veuillez agréer, etc.
+
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration: ces fonctions
+demeurent libres.
+
+Nous servons
 
 des abonnements de souscription à cent francs:
 des abonnements ordinaires à vingt francs:
 et des abonnements de propagande à huit francs.
+Il va de soi qu'il n'y a pas une seule différence de
+service entre ces différents abonnements. Nous voulons seulement que nos cahiers soient accessibles à tout
+le monde également.
 
 Le prix de nos abonnements ordinaires est à peu près
 égal au prix de revient: le prix de nos abonnements de
@@ -1803,6 +1848,7 @@ Nous ne consentons des abonnements de propagande
 que pour la France et pour la Belgique.
 
 Nos cahiers étant très pauvres, nous ne servons plus
+d'abonnements gratuits.
 
 Nous acceptons que nos abonnés paient leur abonnement par mensualités de un ou deux francs.
 

@@ -5,14 +5,15 @@ lang: fr
 title: Entre deux trains
 author: charles-peguy
 isAvertissement: false
-wordCount: 12675
+wordCount: 11130
 ---
 Le samedi saint, comme je l'avais annoncé à la troisième page de la couverture du septième cahier, j'edministrai, de une heure à quatre heures et demie, au siège
 de ces cahiers, chez mon ami Tharaud, 19, rue des
 Fossés-Saint-Jacques, solitaire. Les Parisiens étaient
 partis pour la province. Et les provinciaux n'étaient pas
 venus à Paris. Un coup de sonnette. Mon ami René
-— Bonjour. Je viens te dire bonjour entre deux trains.
+Lardenois. —
+Bonjour. Je viens te dire bonjour entre deux trains.
 Je suis arrivé à onze heures cinquante-neuf en gare
 d'Orléans, ce matin. Ou du moins je devais arriver
 onze heures cinquante-neuf. Mais les trains ont souvent
@@ -25,7 +26,7 @@ au Lycée de Bayonne. J'avais demandé
 cest.) es parents demeurent à Belval. C'est
 la dernière station avant Mézières. Une simple halt
 défaut du Nord-Est j'avais au
-Nord. À déf À moins demandé le
+Nord. À déf À pu moins demandé le
 aut du Nord, j'avais au moins demandé
 vid Nord. Je serai chez moi demain mati 7 -+-pare
 dimanche de Pâques. Mais il y an à huit heures,
@@ -38,8 +39,10 @@ la peine de commencer. Nous parlerons de tes cahiers
 quand nous aurons le temps.
 — Nous parlerons de ta province et de ta classe
 quand nous aurons le temps.
+— Aux grandes vacances, au commencement d'août,
 je passerai plusieurs jours à Paris.
-— Naturellement. Ne suis-je pas provincial? Et puis où
+— L'Exposition ? —
+Naturellement. Ne suis-je pas provincial? Et puis où
 De vous, les Parisiens, vous raillez, pour avoir l'air spivi-
 ; tuels, mais vous y allez tout de même. Seulement,
 (0 comme vous êtes lâches, vous faites semblant d'y aller
@@ -57,9 +60,10 @@ Les vacances commençaient mercredi soir. Mais
 Tu donnes des leçons?
 — Non, je les vends.
 — C'est ce que je voulais dire.
+— Parlons proprement.
 Ce mot que tu as dit — et.par mamiére de plaisanterie je faisais le dégoûté en souriant — me paraît
-peu compatible avec la dignité des professions libé-
-— Mettons que je suis fort obligeant, fort oflicieux; et
+peu compatible avec la dignité des professions libérales. » —
+Mettons que je suis fort obligeant, fort oflicieux; et
 sans que je me connaisse fort bien en lettres françaises,
 en lettres latines et en lettres grecques, je laisse les
 parents de mes élèves apporter chez moi de tous côtés
@@ -74,7 +78,10 @@ fait le voyage en plusieurs fois. Jeudi je suis allé de
 ne vendredi de Bordeaux à Tours, Îbis
 CARE Me à pleine ere J'aurai encore plus
 s. Autant pour le retour, le nostos, hélas!
+Total général : huit à
 rentrons de mardi matin: neuf jours. Nous
+en huit.
+a cela.
 classe. Il faut done
 
 es parents, comme le conscrit:
@@ -82,10 +89,10 @@ Adieu mon père, adieu ma mère,
 
 É J'ons tiré un mauvais numéro. -
 
-! J'aurai cinq jours de vacances. Le gouvernement
-encourage peu la vie de famille. As-tu quelqu'un?
+! J'aurai eu cinq jours de vacances. Le gouvernement
+encourage peu la vie de famille. As-tu vu quelqu'un?
 
-Je n'ai personne encore et, sans doute, je ne
+Je n'ai vu personne encore et, sans doute, je ne
 
 verrai personne. Aucun de nos camarades ne m'est
 
@@ -104,24 +111,31 @@ l'enseignement secondaire avait lieu à Pâques. Cette
 
 À — Ils ne sont pas innombrables: il y en avait cent
 
-de. vingt-six d'annoncés avant le commencement de l'expo-
+de. vingt-six d'annoncés avant le commencement de l'exposition. .
 
-. Ce n'est rien. De qui tiens-tu, monsieur, ces renseiJ gnements officiels?
+Ce n'est rien. De qui tiens-tu, monsieur, ces renseiJ gnements officiels?
 — Sache que le citoyen sténographe est mon ami.
 à a Aussi m'a-t-il envoyé en province un papier, une piqûre
 
+officielle.
+
 Non, cela ne se met que Sur les monuments
+
+publics.
 
 Ministère du commerce, de l'industrie, des postes
 et des télégraphes
+Exposition.
 à exposition. Mais cela n'est pas officiel.
 , Commé tu parles bien. On voit bien que tu es
-— Exposition universelle internationale de 1900
-Liste des congrès internationaux de 1900. — Vraiment j'ai passé un bon quart d'heure. Il le congrès de l'Acétylène avec le congrès des Actuaires, le
+devenu ministériel. —
+Exposition universelle internationale de 1900
+Liste des congrès internationaux de 1900. — Vraiment j'ai passé là un bon quart d'heure. Il le congrès de l'Acétylène avec le congrès des Actuaires, le
 congrès de l'Alimentation rationnelle du bétail, le
 congrès d'Aquiculture et de Péche. Tu connais l'aquik culture?
 ! — Non seulement je la connais, mais je la pratique
 j'ai dans mon bassin deux poissons rouges et un brun
+vert.
 celui des Bibliothécaires. Le papier officiel ne porte pas
 seulement les noms des congrès, la date et la durée, CE:
 mais il donne encore les noms des présidents et des à
@@ -136,11 +150,14 @@ Le Et celui de l'Éducation morale —
 — Non: et celui de? Édncation sociale, —
 
 la solidarité radicale lancements de
-ngrès d'Assistance Publique et de bienfaisance privée, —
-— celui de l'Enseignement agricole, et, vers la fin,
+ngrès d'Assistance Publique et de bienfaisance privée,
+— Utile. —
+—
+celui de l'Enseignement agricole, et, vers la fin,
 celui des Stations agronomiques. Il y a le congrès des
 méthodes d'Essai des matériaux,
-— Oui. Et le congrès pour l'étude des Fruits
+— Très utile. —
+Oui. Et le congrès pour l'étude des Fruits
 pressoir. Celui des Mathématiciens a pour secrétaire
 général un M. Laïsant, avenue Victor-Hugo, 162. Il
 le congrès du Matériel théâtral, sans date ni durée,
@@ -149,10 +166,12 @@ non plus que le congrès pour l'unification du Numé-
 ï Presse n'a ni date, ni durée, ni président, ni secrétaire
 général, ainsi que celui de la Ramie. Qu'est-ce que la
 Je sautai sur mon pétit Larousse. Le mot n'y était
-— La ramie est une espèce d'ortie, urtica utilis, qui
+pas. —
+La ramie est une espèce d'ortie, urtica utilis, qui
 à pousse en abondance à Java, et dont on fait des fils, des
 câbles et même des tissus.
 LA — La culture générale, aidée d'un vieux dictionnaire
+que j'ai à la maison. Il a l'inévitable congrès de la paix,
 ironique plus douloureusement encore joeRe année.:
 M. Boutroux, rue Saint-Jacques, 260, préside à l'organisation du congrès de Philosophie. Asa quelque idée
 de ce que c'est: un congrès de philosophie.
@@ -162,7 +181,8 @@ pour bien conduire sa raison chercher la vérité dan
 Les sciences, à la fin de la troisième partie, Un passage
 où ce philosophe réprouve non seulement le congrés,
 mais la simple fréquentation mutuelle des philosophes
-— « Mais ayant le cœur assez bon pour ne vouloir
+— Le voici — «
+Mais ayant le cœur assez bon pour ne vouloir
 point qu'on me prit pour autre chose que je n'étais, je
 pensai qu'il fallait que je tâchasse par tous moyens
 me rendre digne de la réputation qu'on me donnait; et
@@ -174,7 +194,7 @@ paix avec d'autant plus de sûreté, et où, parmi la foule
 d'un grand peuple fort actif, et plus soigneux de ses
 propres affaires que curieux de celles d'autrui, sans
 manquer d'aucune des commodités qui sont dans les
-vies les plus fréquentées, j'ai vivre aussi solitaire
+vies les plus fréquentées, j'ai pu vivre aussi solitaire
 et retiré que dans les déserts les plus écartés. » Le
 « Mais je crois être d'autant plus obligé à ménage
 le iemps qui me reste, que j'ai plus d'espé ger
@@ -233,6 +253,7 @@ formée par provision. Je lis au commencement de la nt.
 de mon pays, retenant constamment la religion en laAS la grâce d'être instruit dès mon
 lea dtiolans a de en toute autre chose suivant
 fes: modérées et les plus éloignées de
+communément reçues en pratique
 ne çant dès lors à ne Compter pour rien
 les miennes Propres, à cause que je les voulais toutes
 remettre à l'examen, j'étais assuré de ne pouvoir mieux
@@ -253,9 +274,11 @@ plusieurs opinions également reçues, je ne choisissais
 d'être mauvais, comme aussi afin de me détourner
 moins du vrai chemin, en cas que je faillisse, que si,
 4: ayant choisi l'un des extrêmes, c'eût été l'autre qu'il eût
+fallu suivre. »
 À Oril est incontestable que les lois, les contes
 religion de ce pays, c'est de faire l'exposition ANSE )
 selle, et quand on n'a pas l'honneur de JHeAre
+— On a du moins l'honneur de l'avoir
 chanter en son honneur un Te Deum laïque d'honneur.
 
 ibuent leur philosoAinsi font nos philosophes. Ils con à De
@@ -269,6 +292,8 @@ l'excès, qu'ils suivent les opinions des mieux on,
 admettons que ce ne seront pas des philosophes internationaux réunis en congrès, mais que ce seront des
 congressistes internationaux qui d'ailleurs et de leur
 métier seront des philosophes ou des professeurs de
+philosophie.
+— Comment, comment ?
 [ss — Rien, je distingue et je concilie.
 ( — Ah bien. —Il y ale congrès du Repos du dimanche,
 le congrès des Sapeurs-pompiers (des officiers et sousofficiers), celui de Sociologie coloniale, celui des Spécialités pharmaceutiques. Je pense que des sténographes sténographieront le congrès de Sténographie: )
@@ -280,10 +305,14 @@ vois an congrès antialcoolique, et c'est dommage.
 nya que le congrès Végétarien. Encore n'a-til
 — revanche il y a deux congrès Sens
 sation française. grès pour l'Alcooli-
+— Comment deux ;
 à. congrès pour l'Alcoolisation franIl
+
+— Mon ami
 
 pas décemment dns te ainsi on ne pourrait
 et la rosace violette C'ionneur aux Présidents
+a aux Secrétaires
 ï quoi servirait le Congrès? A quoi servi aux. Et alors
 ne è ervirai
 1. Exposition? Mais rassure-toi: le pre nie
@@ -308,17 +337,20 @@ celui de l'Enseignement secondaire, celui de l'Enseigne-
 « ment des sciences sociales, celui de l'Enseignement suvi 4 périeur, celui de l'Enseignement technique, commercial:
 et industriel, celui de l'Épicerie — Non, je suis allé trop
 loin sur la liste. Rends-moi mon papier, imprimé à (
-l'imprimerie nationale. Tu n'as personne, alors? Que
+l'imprimerie nationale. Tu n'as vu personne, alors? Que
 É devient notre ami Gaston Desbois?
 Il bien. Il est marié. Il est abonné aux cahiers,
 4 11 s'est abonné à vingt francs. Il était riche, quand il
 
 s'est abonné. Je viens de lai faire son changemen
+d'adresse.
 en troisième au Lycée de Vesoul. Pour Le récompens
-— Ah oui, aux petits teigneux? Il était aussi des
+d'avoir travaillé aux Universités populaires. —
+Ah oui, aux petits teigneux? Il était aussi des
+teigneux ?
 Hat ne des petits teigneux? Quels petits tei-
-Tu n'as donc pas l'interview de Guesde, que lui
-(1 — Ah! c'est tes petits teigneux! Si, je l'ai lue.
+Tu n'as donc pas lu l'interview de Guesde, que lui
+(1 — Ah! c'est ça tes petits teigneux! Si, je l'ai lue.
 Non seulement je l'ai lue dans la Petite République —
 — Malheureusement la Petite République ne donnait
 qu'un extrait, comme toujours.
@@ -327,12 +359,12 @@ mais le prochain cahier, si les nécessités de la mise en
 Pages nous le permettent, la donnera tout entière 1 ne
 d'après le Temps, avec les annexes.
 sappelle plus que {es petits teigneux: Bonjour, tei.
-4 &neux, bonjour. — Comment la leigne? — Allons,;
+4 &neux, bonjour. — Comment va la leigne? — Allons,;
 au revoir, teigneux, Ce n'est pas spirituel spirituel. C'est.
 comme toutes les plaisanteries scolaires, militaires, céli-
 Écoute, Sa me fait plaisi ces. devenu teigneux.
 il esthétisait P'aisir. Quand il était en Sorbonne,
-2 "peu. Mais devait se pass
+2 "peu. Mais ça devait se pass
 Que C'était un bon Garçon, très si Passer, parce » trés sincère. Je suis content
 Fais Rés le verras, tu Jui donneras le bonth n'auraïtpas dit, dans le temps, qu'il
 serait des premiers à trinquer.
@@ -349,6 +381,7 @@ latin, à l'école —
 peu de philosophie. Toujours la culture générale.
 44 — Cela me rappelle avantageusement un vieil ami de
 ma famille, un ancien instituteur, qui était devenu professeur de français et de gymnastique à la pension Vion,
+Duc à Gien. Mais il y a longtemps.
 ba. — Deschamps vient à Paris de loin en loin.
 "4 — Il a tout de même plus de deux heures de chemin
 à. de fer. Je connais bien Coulommiers. J'y ai fait mes
@@ -364,10 +397,13 @@ instituteurs Ain sociales que l'hy-
 ne s'impose dans les enquêtes scienti
 par ne m'étonne pas de lui. Toujours il a dit partout
 ce qu'il pensait et toujours il a pensé cela.
-— Il est abonné?
+— Toujours. —
+Il est abonné?
 — Je lui sers éventuellement les cahiers. Il ne m'a pas
 répondu encore.
-— Tout de même c'est amusant, que ce soient Desbois
+— Il s'abonnera.
+— Il s'abonnera. —
+Tout de même c'est amusant, que ce soient Desbois
 et Duchêne ensemble qui aïent payé les premiers pour
 les Universités populaires. Tu te rappelles un peule léger
 dédain que Desbois avait pour les manifestations intempeslives et un peu ridicules de Duchène? Et tu te rappelles tout lemépris que manifestait hautement Duchène 18%
@@ -399,7 +435,8 @@ sa balance hypothétique les actions non hypothétiques
 De des hommes, il se trouvera que ces deux professeurs,
 l'ancien esthète et l'ancien brutal, auront plus fait pour
 préparer ce que nous nommons indivisiblement la révolution sociale et la révolution morale que tout le Comité
-— Tais-toi, tais-toi, mon vieux, tu t'emballes, et cela
+général ensemble. —
+Tais-toi, tais-toi, mon vieux, tu t'emballes, et cela
 t'empêche de parler proprement. Tu voila dire sans
 ? doute que ces deux professeurs, anciens ades,
 auront plus fait pour préparer la ROIS sociale
@@ -415,10 +452,11 @@ ou des Jogons. Ne. sus Mon père est incaprofessionnelle. Je n'en ai pas A tpays
 pable de marcher vite, parce il ont payes ire?
 rois-tu que toi-même tu ne sois pas univers!
 — Je le sais bien. der
-— Crois-tu que tes cahiers ne soient pas universi-
-— Crois-tu qu'il n'y ait pas dans ce que tu écris aux
+— Crois-tu que tes cahiers ne soient pas universitaires ? —
+Crois-tu qu'il n'y ait pas dans ce que tu écris aux
 cahiers des insistances maladroïtes qui sentent leur
-— À la bonne heure. — Qu'est devenu notre ancien
+professeur ? —
+À la bonne heure. — Qu'est devenu notre ancien
 camarade Hubert Plantagenet, qui passa plus d'un an
 de sa vie aux dialogues de Platon?
 récemment une conférence publique et populaire sur “4:
@@ -437,6 +475,7 @@ les eaux, les couches de terrains, et la lente
 formations des couches de terrains,
 à Bible se guide pas aveuglément sur la sainte
 à IUne parla pas de la lutte des classes.
+— L'auditoire ?
 L'auditoire fut un peu étonné, mais entendit bien
 — Toujours agrégé, heureux, prospère. Syndicataire
 à cahiers. 11 m'envoie ponctuellement dix francs par
@@ -459,7 +498,8 @@ Rte plus libres.
 — Je le sais bien, mais plus,
 onnef Naturellement, tout à fait libres. — Et tes on
 ments gratuits, ce sont nos conférences
-— La preuve en est que ce sont nos salaires de classe
+populaires. —
+La preuve en est que ce sont nos salaires de classe
 et de leçons qui nourrissent tes cahiers.
 — Je le sais mieux que toi.
 — Mes cinq francs par mois représentent une demiheure de leçon. Tu ne le sais pas mieux que moi.
@@ -475,9 +515,11 @@ C'est quelqu'un de vraiment rare.
 a des sentiments rares et son cœur est muni
 de tristesse. Dans ton avant-dernier cahier tu as parlé
 finalement de notre ami Pierre Baudouin. Qu'est-il ne
+devenu ?
 Ce Marcel Baudouin est mort. Pierre Baudouin a été
 érleusement malade, Je suis allé
 allé le voir la semai
+passée. a semaine
 toujours à la campagne?
 — Qui, en Seine-et-Oi
 bourg. Je suis allé à une heure de Paris-Luxem.
@@ -522,7 +564,8 @@ fleurs utiles des arbres à fruits. Quelle fleur de parade, À
 quels catalpas, quels magnolias et quels paulownias
 sont aussi beaux que ce vieux poirier tout enneigé de
 ses flocons de fleurs? Quel enseignement pour qui sait
-Jele reconnais bien: il déteste le langage figuré,
+voir.
+Jele reconnais bien: là il déteste le langage figuré,
 mais il est passionné d'instituer des paraboles. Parfois
 ilestextraordinairement sage, et souvent je me demande
 s'il n'est pas un peu fou. Croit-il toujours que l'on ne
@@ -536,11 +579,13 @@ le taire le poèmes et des drames ainsi que pouvaient Loc
 auteurs des âges moins pressés
 — Îla toujours cette incapaci à Enr
 ridicule? capacité parfaite à sentir le
+— Toujours.
 n'est plus en ses que j'en connaisse,
 est parfois ridicule. Sapercevoir comme il
 que l'on fe. ins, jours
 drame en trois pièces Varie aletion un
 d'acten bisasres: pen un nombre incalculable
+ridicules, exigeant,
 Compte fait, six ou huit heures de représentation,
 d'une représentation qui ne viendra jamais, exigeant,
 en attendant, 552 — je dis sept cent cinquante-deux
@@ -549,6 +594,7 @@ vraiment, n'est PaS commode, pages dont la moitié sont
 restées tout à fait blanches, ou à peu près, et dont la
 seconde moitié portent de si rares et de si singulières
 ù écritures que, vraiment, ce n'était pas la peine, — un
+volume, si j'ai bonne mémoire, mesurant vingt-cinq !
 centimètres de long sur presque seize centimètres et
 demi de large et au moins quatre centimètres et demi
 Le d'épaisseur, mesurée au dos, — et pesant, tout sec,
@@ -562,15 +608,18 @@ car personne jamais ne les achètera. Ceux qui les
 jardin à labourer, seront forcés de de
 à tique en chambre, seront heureux voie à
 sition des livres aussi lourds, qui les dispensero:
+DRE toujours qu'il faille aligner à la fin
 4 3 tous les noms de tous les citoyens qui les on
 les faits, compositeurs, metteur en pages,
 ne industriellemen rote et ceux que j'ignore?
+correcteur, imprimeurs, —
 
-— Toujours. Il cherche le moyen d'y mettre sep) Le
+Toujours. Il cherche le moyen d'y mettre sep) Le
 fondeurs de caractères et les fabricants de
 finira par les chiffonniers qui ont ramassé le chi.
 Il finira par avoir l'air d'être payé pour faire de la
-— Il finira suspect: encres Lorilleux, papie
+réclame. —
+Il finira suspect: encres Lorilleux, papie
 — Que pense:t-il des cahiers?
 Je le lui ai demandé: Je suis ton ami, me réponditil. Quel dommage que tu passes tout ton temps, que tu
 dépenses tous tes soins à un travail aussi futile. Qu'importent ces quinzaines? Et qu'importent les événements
@@ -589,7 +638,8 @@ vous passez, les forces que vous dépensez à
 ques et à ces accusations est la contribution
 one a en de ces gens. Vous accroissez —.
 ant eurs combinaisons si par vous,
-- dérément — À ce moment: 1.ourcissez inconsi-
+travail honnête interrompu. -
+dérément — À ce moment: 1.ourcissez inconsi-
 a deuxième personne du singulier. - » Puisque ces cahiers
 
 duelle. — Tu alourdi abilité personnelle, indivi.
@@ -632,7 +682,7 @@ sont liées indissolublement à cette question le a
 de la mort. Comment en effet examiner utilement a
 question de limmortalité de l'âme ou de sa mortalité si
 l'on n'a pas examiné d'abord la question de savoir si
-vraiment il y a quelque miracle, et, avant tout, ce
+vraiment il y a eu quelque miracle, et, avant tout, ce
 que c'est qu'un miracle et surtout la question capitale
 de savoir si en un sens tout n'est pas miracle, ou n'est
 pas un miracle. J'admets que l'on résolve ces questions
@@ -652,13 +702,15 @@ afférentes à cette vie à AVS « rie avant d'avoir au moins essayé
 mort. Comment procéder à l'acti
 action quotidienne, et
 comment se guider aux
+dos : a voter aux élections municipales
 moins de commenc se Immencé par essayer au
 d'examiner les grands prob
 Sinon, et si vous êtes aveugle, qu'i problèmes.
 ug'e, qu'importent les specta-.
 
 accidentels; et si Vous êtes sourd, qu'i
-1} Le de l'opinion; qui sait? tu as sans doute Pas
+auditions accidentelles. Mais tu as Arr
+1} Le de l'opinion; qui sait? tu as sans doute eu Pas
 tes abonnés, de tes Souscripteurs, que sais-je? malgré
 Ce que tu dis au commencement de la deuxième ne
 de la couverture, que la souscription ne confère aucune
@@ -675,12 +727,13 @@ pouvais citer tant que tu voulais sans alourdir ce
 que tu nommes l'établissement de tes cahiers. Mais non,
 tu préfères l'attaquer au citoyen Lafargue, un homme
 qui n'existe pas, que pas un de tes lecteurs ne connait,
+à qui n'est ni un orateur, ni un savant, ni un écrivain, ni
 qui je soupçonne à présent que tu introduis arbitraire-
 +7, ment quelque apparence d'existence pour avoir ensuite
 le facile plaisir de le combattre. Vanité littéraire de ce
 facile plaisir. Comment n'as-tu pas vu, si tu SMCRrE
 que tu fais le jeu de ces gens-là quand tu imprimes
-. leurs discours et quand tu les critiques. N'as-tu pas
+. leurs discours et quand tu les critiques. N'as-tu pas vu
 que tu fais le jeu de ces joueurs-là, que tu Jeu
 une importance artificielle, et qu'ainsi que je te lai
 à le méfait le plus redoutable qu'ils pourraient commet
@@ -725,14 +778,14 @@ savant qu'il parlait en auteur. Eh quoi! me répondit cet
 homme, ne le suis-je pas? — Vous ne l'êtes que trop,
 repris-je en riant, et vous feriez beaucoup mieux de
 parler en galant homme. » A quoi M. Havet ajoute:
-l'E « C'est plutôt encore Montaigne que Méré qui a
+l'E « C'est plutôt encore Montaigne que Méré qui a dû
 inspirer à Pascal cette pensée: et à qui s'applique-t-elle
 mieux? » Après la citation latine, au mot poetice,
 M. Havet nous apprend que cette phrase est de Pétrone,
 au chapitre 90, où elle n'a pas le même sens que dans
 LL. Pascal. Maïs il pense que Pascal emprunte sans doute
 quelqu'un cette citation. Enfin, après ces mots, et même!
-, de théologie, M. Havet se demande si c'est un retour
+, de théologie, M. Havet se demande si c'est là un retour
 sur les Provinciales. Je suis d'accord avec Pascal Pure
 que l'on est tout étonné et ravi quand on s'attendait de
 voir un auteur et qu'on trouve un homme. Sole
@@ -743,9 +796,11 @@ pas toujours l'étonnement et le
 quand je crois trouver un homme et que
 qu'après toute est en use dit 10éter
 fait son métier, et que cet omme du
+honnêtement et consciencieusement, Je N'a pas à me
 trouver malheureux, mais seulement moins heureux, ce
 qui est tout à fait différent. Je suis un pee comme ce
 quelqu'un de Méré, non pas que Je fort savant.
+Mais si l'on me reprochait de parler en auteur, je
 répondrais comme ce quelqu'un: « Après tout, ne le
 suis-je pas? » Et je ne vois pas bien ce que l'on pourrait
 m'opposer. Je ne vous reproche donc pas, en méthode
@@ -753,7 +808,7 @@ générale, que l'on ne voie que vous dans vos cahiers.
 Je ne vous reproche pas non plus, dans l'espèce, que je
 ne voie que vous dans vos cahiers. J'admets très bien
 que ceux qui vous ont assez n'aillent pas vous voir
-encore dans vos cahiers. Mais moi je ne vous ai pas
+encore dans vos cahiers. Mais moi je ne vous ai pas vu
 bien souvent, surtout depuis que je suis malheureux.
 À La question ne se pose done pas pour moi.
 — Je le laissais ainsi aller, à la deuxième personne du
@@ -787,12 +842,13 @@ l'action du journaliste, et toi-même, si je te pressais,
 tu en conviendrais. Alors? Pourquoi L'es-tu fait journaliste? Car tu es journaliste. Au lieu que tu pourrais
 employer ta jeunesse finissante à lire les bons auteurs,
 US) à qui sont nombreux, que l'on connaît mal, et que tu ne
-connais pas. Puis tu emploierais ta maturité commen-
+connais pas. Puis tu emploierais ta maturité commençante à quelque travail épais, honnêtement ennuyeux.
 Les travaux épais font plus pour l'action que les fantaisies plus ou moins réussies, que vous croyez jee
 rade; Descartes et Kant ont plus fait pour préparer ce il
 y a de bon dans ce que vous nommez la Révolution
 Sociale que toutes les boutades et tous les calembours
 des journalistes. Faisons des livres. épais.
+— Très lourds.
 
 C'était mon ami René Lardenois qui se réveillait.
 — Non, mon ami, je n'interrompais pas notre ami
@@ -806,7 +862,7 @@ des dialogues, poèmes, histoires, drames, et autres
 grandiloquences, a été si longtemps privé d'écrire ce
 qu'il voulait et de parler comme il voulait, qu'il se laisse
 inattentivement aller à laisser déborder sa parole non
-écrite, sous n'importe quelle forme, et qu'il y aurait
+écrite, sous n'importe quelle forme, et qu'il y aurait eu
 quelque cruauté à vouloir endiguer ce débordement.
 — Alors il consent à parler en prose?
 — parle comme il peut.
@@ -836,7 +892,8 @@ sincère; je ne m'aperçois pas quand les mois passent.
 un nouveau calendrier pour avoir ses étrennes, je ne
 Saurais pas qu'un an s'est passé, je ne saurais pas que -
 je vieillis. Vous pouvez donc me compter parmi vos
-— Je te compterai quand tu auras versé.
+1e abonnés fermes. —
+Je te compterai quand tu auras versé.
 Hie — Tu feras comme il te plaira.
 à — S'il en est ainsi, tu trouveras aux cahiers, aussitôt
 que j'aurai le temps d'en exposer Fonfeals ins
@@ -881,25 +938,28 @@ Baudouin. Et si elle avait lieu elle ne réussirait pas.
 a Société Nouvelle de librairi
 d'édition, dont ils doivent nn.
 rieur. Un recensement de; magasin extémon ami René Lardenois prit sur ma tabl
+papier blanc
 ne quelques mots incompréhensibles
 ail;: un; sept fois
 trente-cinq et un trente-si..? lois cinq
 trois dix: Six, et je retiens trois; sept et
 fois deux douze et je retiens un; cinq fois six
+trente-et-un, et je retiens trois ; Six et trois
 Quatre; six et deux huit; un; neuf et un dix. Un
 chiffre à droite, Il mit une virgule. -
 Et s'écria brusquement: mille dix-huit kilos, quatre
 cents grammes: il n'est pas étonnant qu'il soit encomDe bré, le magasin.
 {1 J'entendis alors qu'il avait calculé le poids total de
 ces six cents ou six cent soixante-dix volumes. Je Int
-— Je ne sais ni par expérience ni par témoignage que }.
+répondis : —
+Je ne sais ni par expérience ni par témoignage que }.
 le magasin soit encombré. C'est sur le calcul aussi que
 je fondais cette supposition.
 Notre ami Pierre Baudouin me conta qu'il avait alors
-de grandes ignorances et qu'il avait soïn de signer -
+de grandes ignorances et qu'il avait eu soïn de signer -
 les exemplaires qu'il vendait et donnait à ses amis et
 camarades; et même, ayant un respect superstitieux
-de sa signature et de toute écriture sienne, il avait
+de sa signature et de toute écriture sienne, il avait eu
 soin d'éviter que les mots qu'il soussignait fussent de
 simples formules vaines ou menteuses. Mais, depuis, il “4
 A advint cette histoire incroyable.: que pendant
@@ -915,6 +975,7 @@ incroyable: que plusieurs de ceux qui avaient BCE
 les exemplaires les plus amicalement et SHARE
 signés s'imaginèrent que l'auteur, leur ami, était aflilié
 à un mystérieux syndicat formé à seule fin de livrer
+aux bourgeois étrangers, en particulier aux Anglais,
 la France entière, de Calais à Perpignan, de Brest
 à Nice, de Domremy à Orléans, passant par Jargeau, É..
 Reims et Rouen, sans compter les colonies. Ceux qui 4 À
@@ -955,6 +1016,7 @@ un dialogue —
 Hs. Naturellement, interrompit mon ami Lardenois.
 — un dialogue, assez long, et que je préfère écrire
 moi-même, aussitôt que j'en aurai le temps, ce qui ne
+An saurait tarder.
 Ne voulant pas lui faire de peine en contrariant sa
 manie habituelle, je me gardai bien de
 n'insistai pas. Je me permis alors de lui deman » qu'il pensait faire des six cents exemplaires
@@ -986,6 +1048,7 @@ VOUS n'organisez pas pour la réussite Et cela
 voit. Je vous permets donc d'organiser la
 volumes. Agissez comme il
 Cuisine, » 16 ne veux rien savoir de toute cette
+— Je veux. croi
 eux. croire, lui répondis-je très sévèrement,
 
 mon plan: oies,
@@ -1074,6 +1137,7 @@ la Tunisie, la Belgique, le Luxembourg et la Suisse. Au
 delà commencent les régions mystérieuses hérissées de
 tarifs bizarres. Mais on ne saurait quitter son pays sans
 risquer la male aventure. Enfin, je prend tout sur moi:
+cent exemplaires demandés à domicile, environ zéro
 franc; cent exemplaires envoyés dans Paris, environ
 vingt-cinq francs; moins de cinq cents exemplaires envoyés en province et ailleurs, allons, cinq cents francs
 nous sufiront largement pour le tout. Il est bien en- LE:
@@ -1106,6 +1170,7 @@ mon ami, c'est comme de fumer la pipe, une habitude
 que l'on prend quand l'âge vous gagne, où l'on croit que
 l'on devient homme, alors que c'est que l'on est devenu
 vieux. Heureux qui a gardé la jeunesse de son appétit
+métaphysique.
 Ainsi conclut provisoirement notre ami Pierre BauEs. douin. Mon pauvre ami, continua-t-il en me quittant,
 méfiez-vous du bel air. Il est toujours dangereux. Mais
 3. 4 il est plus particulièrement désagréable quand on y
@@ -1116,6 +1181,7 @@ ES naturellement simple ou gardé du faux orgueil par la.
 convenance de sa vie ordinaire, soldat ou née
 libéré, employé modestement quelque Le tre
 écrit que vous aviez traité la question de l'immorta
+a rois me
 de l'âme d'une manière qui lui plaisait, one
 dait de traiter ainsi la question de Din: admire la
 simplicité de ce. jeune homme, si s'est ne
@@ -1128,11 +1194,12 @@ tout à l'heure entendu, se serait imaginé que tu pensais
 que le prochain Congrès de l'Enseignement Secondaire
 entrait en série avec les congrès précédents.
 — Non, ami: si peu que je sois perspicace, et de si
-moyenne intelligence que je sois, quand j'ai que la
+moyenne intelligence que je sois, quand j'ai vu que la
 commission d'organisation du prochain congrès était
 présidée par l'honorable M. Croiset, rue Madame, 54, et
-quand j'ai que le secrétaire général en était l'honorable M. H. Bérenger, 8, rue Froidevaux, j'ai bien pensé À
+quand j'ai vu que le secrétaire général en était l'honorable M. H. Bérenger, 8, rue Froidevaux, j'ai bien pensé À
 qu'il y avait quelque cérémonie de changée. On n'était
+en De fin dede
 rofesseurs de l'Enseignement ISSUE
 Émile pport général par
 Es auvelon, alors Professeur au lrcée Saint-
@@ -1140,6 +1207,7 @@ Es auvelon, alors Professeur au lrcée Saint-
 avait été rapporté générale
 M. Gaston Rabaud, alors et encor.
 hasard, fait demander Mnuaire. J'avais, à tout
+quelques renseignements
 
 quelqu'un de particulièrement bien sitné Pour savoir
 l'y aure un congrès d'enseignement secondaire officiel
@@ -1161,6 +1229,7 @@ a 0 auprès du ministre. Mon impression est qu'il n'aura pas
 si lieu, que personne n'y tient, — et mon opinion que,
 dans les circonstances actuelles, il n'est guère à désirer
 qu'il ait lieu, car toute action d'ensemble me paraît
+impossible.
 hé. Tels furent les renseignements que me donne
 qu'un de particulièrement bien situé pour savoir.
 — Bien. Qui t'aurait tout à l'heure entendu
@@ -1175,13 +1244,15 @@ somptueux ou, comme On Cl, talement.
 
 chemins de fer n'accordaient pa.
 Je lis dans le Rapport général que j'ai,
+Rabaud :
 
 sentés; nous avons aujourd'hui— en 1898 —
 de cent cinquante-trois lycées ou collèges, et beaucoup
 de professeurs assisteront, à ‘titre personnel, à noS
+réunions.
 Tous, délégués ou non délégués, ont d'autant plus de
 mérite à avoir fait le voyage que, malgré nos efforts, a
-nous r'avons le leur faciliter. A notre demande de
+nous r'avons pu le leur faciliter. A notre demande de
 réduction de tarif, les Compagnies de chemins de fer,
 même celle de PÉtat, ont répondu avec ensemble par
 un refus bref, net et sec.
@@ -1196,6 +1267,7 @@ l'occasion des vacances de Pâques. La situation étant 9 ERA
 semblable cette année, une nouvelle démarche ES À
 outirait vraisemblablement à un nouvel échec; vous HA)
 econnaîtrez avec moi qu'il est préférable de ne pas s'y
+exposer,
 Pour le ministre, le conseiller d'État,
 directeur des chemins de fer,: SA
 publics n'avaient fait à nstruction publique, ni celui des

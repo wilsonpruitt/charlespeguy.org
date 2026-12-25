@@ -5,13 +5,13 @@ lang: fr
 title: Le Rhin allemand
 author: gaston-raphael
 isAvertissement: false
-wordCount: 24148
+wordCount: 18202
 ---
 paraissant vingt fois par an
 
 8, rue de la Sorbonne, au rez-de-chaussée
 
-Le cahier que l'on lire, demandé depuis longtemps
+Le cahier que l'on va lire, demandé depuis longtemps
 pour le premier mai de la quatrième série, était prêt
 pour tomber le dimanche 26 avril. Nous avons pensé,
 l'auteur et moi, que nous pouvions, et que nous devions
@@ -42,7 +42,9 @@ turque à Nézib le 24 juin 1839. De nouveau l'Europe
 
 il s'interposa. Pour sauver la Turquie, les cinq grandes
 
-; Russie, — se mettent d'accord. Le 27 juillet, le prince
+Puissances, — Angleterre, Autriche, France, Prusse, ;
+
+Russie, — se mettent d'accord. Le 27 juillet, le prince
 
 À -de Metternich remet en leur nom une note à la Sublime-
 
@@ -66,6 +68,7 @@ directement, sans l'aide européenne, un accord.
 
 Établie à Ancône, possédant l'Algérie, influente en
 Grèce, la France eût fait de la Méditerranée un lac
+français.
 Mais Thiers s'abusait. IL était impossible que l'Angleterre tolérât la formation d'un empire égyptien ami
 de la France, qui lui eût coupé la route des Indes.
 Plutôt briser l'alliance du moment avec la France,
@@ -93,8 +96,9 @@ te. avec une énergie cornélienne:
 Aux Français qu'on outrage il n'est rien d'impossible. (3)
 Dès l'abord la question devenait donc européenne.
 La querelle devait être vidée entre la France et les
+à quatre grandes Puissances.
 
-mer Et par même furent réveillés le souvenir doulouF0 reux de 1815 et le désir de la revanche. Les quatre
+mer Et par là même furent réveillés le souvenir doulouF0 reux de 1815 et le désir de la revanche. Les quatre
 
 LKR Puissances signataires du traité de Londres n'étaientA4 elles pas les alliées de 1813 et 1815? N'était-ce pas la
 Coalition qui se reformait au moment où la France
@@ -107,6 +111,7 @@ Se publia une brochure: r815-1840, dont le succès fut
 7 grand. Il démontrait que le malaise où languissait la
 (2) Numéro du premier août, dans un article sur la politique extérieure non signé et attribué à Thiers.
 TA (3) Aux cendres de Napoléon, poésie. — Moniteur du 10 dé-
+À cembre 1840.
 
 (4) Retour décidé le 12 mai 1840. Translation aux Invalides effectuée le 15 décembre 1840. 6 août 1840, tentative du prince Louis4 Napoléon sur Boulogne.!
 
@@ -167,6 +172,7 @@ jouerons avec elle Le terrible jeu des révolutions. » (3)
 Edgar Quinet. — Œuvres, tome XIV, page
 6 (2) En 1830, le ministère de Polignac avait secrètement prié la
 Russie de l'aider à rentrer en possession des provinces rhénanes.
+juillet 1840.
 
 faut, défendra seule l'indépendance de l'Europe; pour
 cette cause qui est celle de la civilisation contre la barbarie, de la liberté contre le despotisme, nous épuiserons
@@ -187,12 +193,14 @@ je mette le bonnet rouge? » Et plus tard: « Vous
 - voulez la guerre, vous l'aurez. S'il le faut je dému-
 - sellerai le tigre. » Le duc d'Orléans déclarait « qu'il
 . préférait mourir sur le Rhin que dans une rigole de la
+rue Saint-Denis
 Thiers favorisait l'agitation. Soutenu dans la Chambre
 des députés par une coalition de minorités plutôt que à
 par une majorité, ilse trouvait bien de détourner, de
 distraire l'attention publique. méconnut ses talents.
 À fréquenter Bonaparte il se crut prèt pour l'imiter.
 Jugeant la guerre inévitable il prépara des plans de
+juillet 1840.
 Debidour. — Histoire diplomatique de l'Europe, tome page
 
 a campagne. On le trouvait couché à plat ventre sur des
@@ -244,6 +252,8 @@ Guizot, Mémoires, tome page 250. de:
 (2) Thureau-Dangin. — Histoire de la monarchie de Juillet, tomeIV, LE
 Henri Heine. — Lutèce, page 127. LA
 
+me: Gaston Raphaël
+
 indirectement intéressé au conflit oriental. Ils ignoraient les négociations de Londres. Ils n'avaient pas
 0 l'intention d'humilier la France. Et voici que la France
 prétendait venger sur eux un affront fait par l'Angleterre? Et l'on venait leur enlever le Rhin parce que le
@@ -284,7 +294,7 @@ Verdun entre les fils de Louis le Débonnaire.
 Mais le sentiment général des Allemands fut différent!
 
 et plus complexe. Dans le fond ils désiraient la paix.
-Le roi de Prusse Frédéric-Guillaume ne trouvait
+Le roi de Prusse Frédéric-Guillaume IV ne trouvait
 aucun charme à faire une entrée dans Paris. Il ne
 ratifia la convention du 15 juillet 1840 qu'à la condition
 que la Prusse conservât dans le cas de guerre « sa
@@ -302,6 +312,7 @@ Cité par Treitschke dans: Geschichte Deutschlands XIX.
 2) Protocole secret du 14 août 1840. Treitschke, tome page
 
 de. rube, Mannheim, Heidelberg jusqu'à ouvrir des souscriptions en faveur des victimes des inondations du
+Rhône à Lyon.
 AR:: Mais les concessions s'arrêtaient là. Les Allemands
 4 désiraient la paix sans doute. Mais malheur à la
 à France si elle-même venait la troubler. Et puisque
@@ -376,6 +387,7 @@ celui-ci avait prise pour procurer au pauvre petit
 ju! employé une meilleure place. Edmond Oppenhoff recon-
 1 nut l'importance de cette poésie, et sans attendre le
 à consentement de l'auteur, il la fit publier aussitôt dans
+le journal de la localité. »
 Le Rheinlied parut le 18 septembre 1840 dans la
 Gazette de Trèves, sans titre:
 
@@ -385,6 +397,8 @@ Gazette de Trèves, sans titre:
 volume de leur revue: Das Rheinische Jahrbuch en lui donnant
 son titre: der deutsche Rhein.
 à (2) Louis Waeles. — N. Becker, der Dichter des Rheinlieds. Bonn,
+
+lang sich
 
 lang ein Lied noch lebet
 Des letzten Manns Gebein! (1)
@@ -432,6 +446,8 @@ La Sur les lèvres de ses chanteurs! — (1)
 lai de son cours). Strophe 6, vers 1: die Flossen (les nageoires) au lieu
 de die Flosse (la nageoïire).
 1 (1) Cette strophe a été omise,dans presque toutes les traductions
+françaises.
+RON Te
 
 Ils ne l'auront pas,
 Le libre Rhin allemand,
@@ -452,13 +468,14 @@ simple chanson ait suffi à abattre comme d'un coup les
 sympathies que rêvait un puissant peuple voisin. Que
 l'honneur en soit à Dieu! Soyons et restons Allemands! à
 Et maintenant qu'ils viennent! » (1) Pour la fête de Noël
-4 le roi de Prusse Frédéric-Guillaume lui fit choisir
+4 le roi de Prusse Frédéric-Guillaume IV lui fit choisir
 soit un présent d'honneur de mille thalers, soit une pen-;
 sion de trois cents thalers pendant cinq ans afin qu'il À
 (1) Cité par Louis Waeles, page 20. 11 semble que Becker, quoique
 nécessairement solennel dans cette fête, ait été sincère dans sa mo- —
 destie chrétienne. Il écrivait octobre 1840 à sa nièce: A
-« Tu ne m'en voudras pas, si faute de temps je ne réponds que
+« Chère Babette! «
+Tu ne m'en voudras pas, si faute de temps je ne réponds que
 brièvement à ta lettre. Que ma chanson dût avoir un tel succès, à
 jamais je ne l'aurais imaginé même dans mes rêves les plus hardis.;
 C'est Edmond qui est l'auteur de tout cela et je l'en remercie de!
@@ -482,7 +499,8 @@ sculpteur Schwanthaler l'avait ornée. Le 18 avril Arndt,
 le vieux poète des guerres d'indépendance (1813-1815)
 lui adressa une poésie. En septembre 1841 les villes
 de Mayence et Karlsruhe lui envoyèrent une seconde
-à coupe. Et ce ne fut pas le dernier cadeau qu'on
+à coupe. Et ce ne fut pas le dernier cadeau qu'on lu
+remit.
 É Sur les instances de ses amis, Becker réunit ses
 poésies. Elles parurent en un petit volume en mars
 1841. Peu poétiques, elles déçurent. Les envieux en
@@ -506,7 +524,7 @@ d'une ivresse sans excuse. Le voilà mort — il y a à
 quinze jours — d'une mort aussi obscure que sa vie,
 célèbre un instant et par hasard comme tout le monde,
 , Tyrtée de rencontre, Béranger de contrebande, pauvre
-diable qui a être bien étonné de sa gloire, et d'avoir
+diable qui a dû être bien étonné de sa gloire, et d'avoir
 écrit une Marseillaise sans le savoir. »
 En 1840 le succès du Rheinlied fut immédiat et immense. Les journaux le publièrent successivement. à
 Pour la première fois il parut sur le théâtre à
@@ -526,6 +544,8 @@ du Rhin. à
 (2) Conradin Kreutzer (1780-1849) depuis le premier octobre 1840
 directeur de l'Opéra de Cologne. Sa composition fut l'une des premières et des plus chantées.
 
+Dee : Gaston Raphaël LME
+
 "0 bornées considèrent comme une simple poésie, mais
 42 que les gens raisonnables tiennent pour une manifestaEn:. tion patriotique, est déjà devenu véritablement chant
 national. Les soldats le chantent comme chanson de
@@ -541,6 +561,8 @@ Me 4 nombre dépassa deux cents. (3) Le seul Methfessel en
 écrivit trois. Cette abondance fut nuisible. Car aucune
 de ces compositions ne réussit à effacer les autres.
 À Voici quelques noms parmi les compositeurs:
+Engels (Hubert).
+Res Klein (Joseph). Rain.
 
 Chaque ville chantaït le Rheinlied sur un air différent.
 Un inconnu se plaignait dans un distique: « A peine le:
@@ -550,6 +572,7 @@ désaccord. » (1) Faute d'une mélodie, le Rheinlied, ne
 se maïntint pas comme chant national.
 
 Le Rheinlied fut traduit en diverses langues. Les pre
+mières traductions françaises parurent en Belgique.
 L'une, en prose, fut publiée par le Journal de Belgique
 dès novembre 1840. Une autre fut faite en vers: à
 
@@ -562,6 +585,7 @@ Tant que les campagnes fécondes
 Charmeront nos heureux climats;
 Qu'un aviron battra tes ondes.
 Non, non!ils ne l'auront jamais
+Le fleuve de la Germanie,
 Tant que, délectant le palais,
 Ses vins verseront l'ambroisie; À
 Tant que les rochers sourcilleux
@@ -585,21 +609,26 @@ Le beau Rhin de la Germanie,
 . En France il parut une traduction qui en général
 De précède les réponses de Lamartine et de Musset dans
 les diverses éditions. Elle ne se compose que de six
+je strophes.
 Mens The Morning Chronicle publia dès novembre une
 traduction en vers signée par Charles White: AS
 Le Our free-born German Rhine,
 M.:.; long its winding current Ni
+long as
 Shall cleave its rippling breast.
 Ne: Our free-born German Rhine,
 ckerische Rheinlied.(Erlangen 1841). C'est un recueil d'un certain bre de poésies suscitées par le Rheinlied. L'auteur les a réunies
 “8 È sans indiquer ni la provenance ni la date.
 J'TE (2) Voir dans ce cahier page 45. À
 
+long as
+
 Forsake the marriage shrine. ni
 Il parut une traduction flamande de Theodor van
 Ryswyck. L'ami de Becker Wamich fit du Rheinlied
 une ode à la manière d'Horace, intitulée « Rhenodia.
 Beckeriana ». Il parut une traduction en distiques
+latins :
 Ne Rhenus liber Germanus cedat Istos,
 Ne Rhenus liber Germanus cedat Istos, à
 Ne Rhenus liber Germanus cedat Istos,;
@@ -638,7 +667,7 @@ Sur la table du prince de Prusse, le futur empereur A.
 Guillaume premier, on trouva une poésie manuscrite.
 Elle lui fut attribuée. semble que ce ne soit pas avec SE
 fondement. Le prince s'est sans doute contenté de copier
-de sa main des vers où il retrouvait ses propres senti-
+de sa main des vers où il retrouvait ses propres sentiments :
 Ils le possèdent là-bas — se
 Le vieux Rhin allemand, —
 C'est pourquoi toujours tirée
@@ -648,6 +677,7 @@ Louis nous a ravi le pays — tie
 Parce que l'Allemagne était en lutte — EN
 Avec le chef de l'Empire!
 O Strassbourg, citadelle des routes (1) — à
+De France et de Bourgogne !
 Tant que les Français y séviront,
 Jamais l'Allemagne ne se portera bien!...
 Le Rhin doit redevenir
@@ -663,8 +693,11 @@ Si tu ne sens pas ta servitude, — » Nous te ferons rentrer
 Dans tes devoirs d'enfant; —
 (1) Jeu de mots en allemand: O Strassburg, Burg der Strassen.
 
+RSS AS "Gaston Raphaël
+
 LLC À qu'un jour tes enfants, — tes
-{53 Et fêter les vainqueurs —
+{53 Et fêter les vainqueurs
+De leurs pères! —
 Ainsi nous voulons l'avoir —
 Ne Le vieux Rhin allemand. —
 Alors seulement sera à jamais ensevelie —
@@ -674,9 +707,9 @@ Der La honte des Allemands!
 ne tard, des vers de sa propre façon: Aux Allemands
 RO: depuis 18/0. Il insistait sur l'idée de l'unité allemande:
 Mat Le sentiment allemand paraissait évanoui, perdu, —
-« à Restant éternellement un idéal,
-Qui jamais ne fut, et ne serait jamais mis au monde! —
-Un rayon froid et inanimé. —
+« à IX Restant éternellement un idéal,
+Qui jamais ne fut, et ne serait jamais mis au monde!
+Eu — Un rayon froid et inanimé. —
 LES Pourtant à l'ouest partit le canon d'alerte, —
 Il retentit dans toutes les âmes, —
 nie Fast Tous, les moindres comme les meilleurs —
@@ -722,7 +755,9 @@ autre chant national allemand, fut écrite en 1841. Aucune des nom- À
 breuses poésies suscitées par la guerre franco-allemande ne le A
 devint. Les chants nationaux allemands datent de 1840-41 et non
 
-« Du, Rhein, bleibst deutsch wie meine Brust! »
+2150 PER Gaston Raphaël «
+
+Du, Rhein, bleibst deutsch wie meine Brust! »
 
 Wirst du doch drum ein Welscher nicht,
 
@@ -751,7 +786,7 @@ Protège la frontière sacrée de son pays. —
 
 Ferme et fidèle veille la garde au Rhin. — De.
 
-C'est en haut qu'il regarde, où le ciel bleuit, — «
+C'est en haut qu'il regarde, là où le ciel bleuit, — «
 , Où Hermann abaisse ses regards sur nous, —
 Et il fait ce serment avec une fière ardeur belliqueuse: — 2°
 « Rhin, tu resteras allemand comme mon cœur! » — Le
@@ -832,7 +867,8 @@ Me noyer dans moi-même. — "4
 ,.
 Que je ne suis pas une vierge —
 Les Français le savent bien, —
-À mes eaux ils ont assez souvent — « Mélé leurs eaux victorieuses. —
+À mes eaux ils ont assez souvent — « Mélé leurs eaux victorieuses.
+D'autres poésies s'élèvent directement contre Becker A —
 et contre l'agitation guerrière. Elles sont les œuvres de
 libéraux irréductibles. Sans doute il importait de fonder a
 et de sauver l'Allemagne. Mais l'enthousiasme national;
@@ -868,6 +904,7 @@ ras Alors il vaudra la peine de combattre jusqu'à la mort, —
 RTE Car allemand et libre, alors il restera notre (2) Rhin. —
 AR. Quelques poésies plus hardies furent même nette-
 LIVES ment internationalistes. Rudolph Gottschall dédiait ces
+strophes :
 Et toi, fils libre des montagnes libres, —
 Qu'enveleppent l'haleine et les parfums de la poésie, —
 PRCÉRES Tu n'es pas un garde-frontière, pas un sergent, —
@@ -877,9 +914,11 @@ E. Qui se tiendrait aux portes de l'Allemagne —
 ; 4 É Es-tu donc dressé comme un chien de chasse —
 ; et Qui flaire avidement le sang français 2 —
 à Veux-tu, comme on te l'a imputé, —
-KE" Engloutir toute l'engeance française? —
+KE" Engloutir toute l'engeance française?
+Non, je le jure, tu es meilleur — à —
 Qu'ils ne le croient, les mangeurs de Français. —
 1926 8 (1) De même Wilhelm Cornelius dit dans la Réponse du Rhin:.
+« Ne me nommez ni « allemand » ni « libre »
 (2) Souligné dans le texte,
 
 Sont-ils donc faits d'une toute autre matière — À ‘al
@@ -946,7 +985,7 @@ affaires commerciales et industrielles se ralentirent. Et
 pour qui ces sacrifices? « La France doit-elle faire ces
 sacrifices pour conserver la Syrie au pacha d'Égypte?
 
-Évidemment ce n'est pas un intérêt assez grand
+Évidemment ce n'est pas là un intérêt assez grand
 pour devenir un cas de guerre. La France, qui n'a pas
 fait la guerre pour affranchir la Pologne de la Russie,
 
@@ -991,6 +1030,7 @@ négociations au sujet de ces questions délicates abou- 4 de.
 tirent le 13 juillet 1841 à la Convention des Détroits,
 que la France signa avec les quatre Puissances. Mais
 dès le mois d'octobre 1840 la crise était virtuellement
+résolue.
 Lettre de M. de Rémusat à un ami, 17 octobre 1840.
 
 Aussi les polémiques prirent-elles un caractère nouveau. À la Chambre, on parlait encore de l'honneur
@@ -1002,6 +1042,7 @@ Hors la Chambre les polémiques devinrent « littéraires ».
 L'enthousiasme allemand était calmé. L'excitation
 française avait pris fin. On ne se disputait plus de
 peuple à peuple, mais de journaliste à journaliste, de:
+poète à poète.
 Aussi ne fut-on pas beaucoup ému en France par le
 Rheinlied. On l'accueillit avec moins de colère que
 d'ironie. Le National imprimait à la date du 2 avril 1841: —
@@ -1104,7 +1145,7 @@ oriental. Parmi les députés qui traitaient la question” il
 Journal de Saône-et-Loire, 29 août 1840. Ulbach, II,
 
 (2) Discours prononcé le 10 février 1840 au banquet donné par la À
-Société française d''émancipation de l'esclavage aux délégués des
+Société française d''émancipation de l'esclavage aux délégués des va
 sociétés anglaise et américaine. Ulbach, II, 312-313.
 
 était peut-être le seul à connaître la Turquie et l'Orient.
@@ -1159,7 +1200,7 @@ suivants) qui parurent en brochure avec une préface datée du 24septembre 1840.
 chise la répartition des domaines turcs. « Vous partagerez en enfants prédestinés de la Providence le vaste
 et magnifique héritage que la mort naturelle de l'empire d'Orient ouvre pour les nations européennes; vous
 asseoirez les nations rivales de l'Occident sur des
-bases plus larges, plus naturelles et par même plus
+bases plus larges, plus naturelles et par là même plus
 solides; vous rallumerez le flambeau éteint de la civilisation aux lieux-mêmes d'où elle a découlé pour vous; En
 vous sèmerez derrière vous, comme Deucalion, sur cette
 terre féconde et déserte de l'Asie, et vous préparerez à
@@ -1183,7 +1224,7 @@ avait dédié à Lamartine.
 
 La Marseillaise de la Paix
 Le poète allemand Becker vient de publier et de dédier
-(ne national qui a cet hiver un si grand retentissement sur
+(ne national qui a eu cet hiver un si grand retentissement sur
 les bords du Rhin, et qu'on a appelé la Marseillaise de
 (EL l'Allemagne. « Non! les Français ne l'auront pas le libre
 Rhin allemand! » M. de Lamartine vient d'y répondre par
@@ -1235,7 +1276,8 @@ son courant, aussi longtemps que les hautes cathédrales se Da.
 refléteront dans son miroir. »
 « Ils ne l'auront pas, le libre Rhin allemand, aussi long-.
 temps que de hardis jeunes gens feront la cour aux jeunes SAUTER
-« ne l'auront pas, le libre Rhin allemand, jusqu'à ce
+filles élancées. » «
+ne l'auront pas, le libre Rhin allemand, jusqu'à ce
 que les ossements du dernier homme soient ensevelis dans ‘La
 ses vagues. »
 
@@ -1274,7 +1316,7 @@ Où la coupe du gland pourrait te contenir,:
 Ne grossit pas ainsi ta merveilleuse goutte
 Pour diviser ses fils, mais pour les réunir!
 Pourquoi nous disputer la montagne ou la plaine?
-Notre tente est légère, un vent l'enlever;
+Notre tente est légère, un vent va l'enlever;
 La table où nous rompons le pain est encor pleine,
 Que la mort, par nos noms, nous dit de nous lever!
 Quand le sillon finit, le soc le multiplie;
@@ -1295,6 +1337,7 @@ Nations! Mot pompeux pour dire barbarie!
 L'amour s'arrête-t-il où s'arrêtent vos pas? ne
 Déchirez ces drapeaux; une autre voix vous crie
 L'égoïsme et la haïne ont seuls une patrie, à
+La fraternité n'en a pas!
 Roule libre et royal entre nous tous, Ô fleuve!
 Et ne t'informe pas, dans ton cours fécondant,, à
 Si ceux que ton flot porte, ou que ton urne abreuve,
@@ -1324,6 +1367,7 @@ Leur langue a les grands plis du manteau d'une reine,
 Où tout ce que l'on jette, amour, bienfait ou haine,
 ; Ne remonte jamais du fond.
 Roule libre et fidèle entre tes nobles arches,
+O fleuve féodal calme, maïs indompté !
 Verdis le sceptre aimé de tes rois patriarches;
 Le joug que l'on choisit est encor liberté!
 : Et vivent ces essaims de la ruche de France,
@@ -1349,8 +1393,8 @@ Là, d'empires poudreux les sillons sont couverts;
 Là, comme un stylet d'or, l'ombre des Pyramides
 Mesure l'heure morte à des sables livides ne
 
-Sur le cadran des déserts!
-Roule libre à ces mers où mourir l'Euphrate, É.;
+Sur le cadran nu des déserts!
+Roule libre à ces mers où va mourir l'Euphrate, É.;
 Des artères du globe enlace le réseau,
 Rends l'herbe et la toison à cette glèbe ingrate, à
 Que l'homme soit un peuple et Les fleuves une eau!
@@ -1390,6 +1434,7 @@ Il est concitoyen de l'empire de Dieu! A.
 1] Les murs des nations s'écroulent en poussières,
 Les langues de Babel retrouvent l'unité,
 L'Évangile refait avec toutes ses pierres
+Le temple de l'humanité!
 Cf. madame de Staël. — De l'Allemagne, 2: « cette éminente
 À faculté de penser, qui s'élève et se perd dans le vague, pénètre et À
 de disparaît dans la profondeur ».;
@@ -1406,7 +1451,8 @@ Mais dans les deux pays les railleries ou les insultes à
 dit que les journaux allemands ont abominablement,
 indignement traité la Marseillaise de la Paix? » (3) La
 (1) Paix et travail. Progrès et conservation. MM. Alphonse de
-; gratis chez M. Vimard, directeur de la Ruche Populaire, passage
+Lamartine, Victor Hugo, Michel Chevalier, Paris. Se distribue : ;
+gratis chez M. Vimard, directeur de la Ruche Populaire, passage
 Saucède, 28. 27 pages. — On lisait dans la préface: « Des À
 ouvriers parisiens qui appellent de leurs vœux et de leurs efforts
 . le règne de la paix et du travail, ont voulu faire imprimer ensemble "24
@@ -1446,6 +1492,7 @@ depuis longtemps commencée, se poursuit sous nos Pas
 veux par des outrages au bon sens et des insultes à la
 grammaire. Cela devait être: quand on méconnaît ce
 que vaut le ressort de la nationalité, on mérite de perdre
+le sentiment de la langue. »
 
 Pendant plusieurs jours le Charivari s'acharna sur A
 (1) Gitée par Waeles, page 75. )
@@ -1465,7 +1512,7 @@ Alphonse, voulant reconnaître cette politesse, lui a
 dédié à son tour un morceau qu'il a intitulé la Marseil- À
 laise de la paix, — 21 couplets, 134 vers. Cet hymne est
 une complainte… PS.
-: Aujourd'hui on appelle du style dans les bureaux
+: Aujourd'hui on appelle ça du style dans les bureaux
 à de la Revue des Deux Mondes.
 À O Gustave Planche, si vous vous oubliez encore un
 jour de plus dans les bras de la Palombicelli, Buloz
@@ -1481,11 +1528,12 @@ sphères célestes, vous aurez fait votre devoir, Elvire!
 Le nôtre est de flétrir cet art corrompu, qui se fait le
 4 complice des lâchetés du pouvoir et qui les fait excuser
 par les intelligences faibles en les couvrant d'un vernis
-; Le 5 juin Le Charivari publiait une parodie de la
+philosophique. » ;
+Le 5 juin Le Charivari publiait une parodie de la
 Marseillaise de la Paix.
 
 Le sieur Becker, poète et sujet allemand, ne
-Ayant la bonté de m'envoyer un livre
+Ayant eu la bonté de m'envoyer un livre
 Où la France est traitée assez peu décemment;
 (Becker a du talent mais on dit qu'il s'enivre)
 Le feu sacré du vers m'a pénétré le corps;
@@ -1529,7 +1577,7 @@ Soit vers les bords français, ou le sol helvétique
 Que ton flot s'émerveille au murmure exotique
 CARO De mille jargons différents!:
 “4 Roule, sans te gêner, à travers les décombres,
-Toi, dont Jules César autrefois a l'eau; à
+Toi, dont Jules César autrefois a bu l'eau; à
 Qui sur Napoléon vis s'amasser les ombres,
 : Et fus en pauvres vers célébré par Boileau.;
 Pourquoi nous épuiser en mauvaises chicanes?
@@ -1568,12 +1616,13 @@ Je veux au coq gaulois en donner une part,
 Puis jeter le surplus, par portion égale, Rex
 Au vautour de Russie, à l'aigle bicéphale,;
 Ainsi qu'au rusé léopard.?, Du:
+Continue à couler, large fleuve aux eaux vives,
 Mais sans jamais rouler de morts ni de débris,
 Fais en sorte, au plus tôt, d'arborer sur tes rives
 Le superbe drapeau de la paix à tout prix.
 J'ai dit; et maintenant voici ce que j'ajoute: 4 te,
 Becker, dont le talent est loin du mien sans doute, RER
-S'est pour sa chanson, couvert d'or et béni. {SH
+S'est vu pour sa chanson, couvert d'or et béni. {SH
 si l'on paye ainsi l'œuvre d'un pauvre hère,
 La mienne doit au moins valoir un ministère,
 Qu'on me nomme ministre et que tout soit fini.
@@ -1581,6 +1630,7 @@ La Revue des Deux Mondes avait été directement à A
 attaquée. Elle prit peur. Elle crut opportun de faire - FRE
 pardonner son audace malheureuse. Dès le numéro du MR:
 15 juin 1841 elle publiait une réponse à Lamartine
+d'Edgar Quinet :
 Au premier coup de bec du vautour germanique,
 Qui vient te disputer ta part d'onde et de ciel, Dee
 Tu prends trop tôt l'essor, roi du chant pacifique, È Pi:
@@ -1595,9 +1645,11 @@ Que l'écho de Leipsig rira de notre peur!
 748 1 Déjà l'or de ton chant transformé par l'orgie,
 Dans l'air m'est renvoyé comme une balle au cœur.
 J'écoutais l'avenir dans ta voix souveraine,
+Au joug harmonieux me soumettant d'abord ;
 Mais la douleur m'éveille au sein de la syrène;
 Ma lèvre, en pâlissant, repousse encore pleine
-: Ne livrons pas si tôt la France en sacrifice #4
+La coupe où tu verses la mort. :
+Ne livrons pas si tôt la France en sacrifice #4
 A ce nouveau Baal qu'on appelle unité.;
 ‘on Sur ce vague bûcher où tout vent est propice,
 Ne brûülons pas nos dieux devant l'humanité.
@@ -1688,7 +1740,7 @@ Quand ce peuple aura soif, où l'abreuverons-nous?
 Au pays des palmiers tu penses le conduire! À
 : Notre Dieu ne veut pas qu'on nous mène en exil.
 Pendant que tu chantais, tout près de nous séduire,
-Sur son flanc irrité j'ai son glaive luire.
+Sur son flanc irrité j'ai vu son glaive luire.
 Tu pars, dis-tu? — Marchons, au vent de tes bannières,
 È Non pas, comme Joseph, en sa captivité,
 ; Au joug du Pharaon liant ses onze frères;
@@ -1748,8 +1800,8 @@ bi. chantre populaire de la force de monsieur Casimir DelaWe vigne; vous venez d
 2 inventant quelque chose de plus niais que la Parisienne.
 Becker, vous méritez d'être décoré. Pour peu que vous teniez
 à cette distinction, écrivez à monsieur Victor Hugo, votre
-ê confrère en politique, qu'il demande pour veus la croix
-: d'honneur, car c'est son métier de la demander pour tout
+ê confrère en politique, qu'il demande pour veus la croix nu :
+d'honneur, car c'est son métier de la demander pour tout
 le monde. Monsieur Victor Hugo s'adressera à monsieur
 : Villemain, lequel se fera un plaisir de la lui refuser. Les
 petits refus entretiennent l'amitié.
@@ -1764,8 +1816,12 @@ votre Rhin, votre Rhin allemand!
 : Le comte Le Noble Aubert du Bayet, capitaine de Es
 
 l'Empire, fit paraître en une plaquette sa réponse à
+Becker.
+
+Le Rhin français LU
 
 Et cuncta terrarum subacta.
+Horace, Odes Il,
 Sur ce Rhin orgueilleux dont vous vantez la gloire, de
 Et dont les bords par nous furent vingt fois soumis, +4
 Pleurez vos pères morts et tremblez pour vos fils, 2 5 à
@@ -1835,7 +1891,7 @@ Nous t'aurons, Rhin si fier ou qui veux le paraître;
 É La France libre enfin, tu ne le seras plus!!!
 A défaut de Béranger, un poète français connu, Alfred
 ï de Musset, répondit à Becker. On n'attendait pas un
-pareil acte de lui, qui s'intéressait peu à la vie
+pareil acte de lui, qui s'intéressait peu à la vie pu
 blique. Ce fut un hasard, semble-t-il, qui provoqua sa
 
 réponse. Elle s'adressait elle aussi à Lamartine et à
@@ -1859,12 +1915,12 @@ Là, des peuples taris ont laissé leurs lits vides, à «
 Là, d'empires poudreux les sillons sont couverts, ne
 Là, comme un stylet d'or, l'ombre des Pyramides
 Mesure l'heure morte à des sables livides
-Sur le cadran des déserts!
+Sur le cadran nu des déserts!
 Chacun s'écria: c'est superbe! J'aime bien aussi les
 derniers vers, dit madame de G. et prenant la Revue des
 Deux Mondes elle lut cette fin
 
-Roule libre, à ces mers où mourir l'Euphrate,
+Roule libre, à ces mers où va mourir l'Euphrate,
 Des artères du globe enlace le réseau, «
 Rends l'herbe et la toison à cette glèbe ingrate, De.
 Que l'homme soit un peuple et les fleuves une eau! QE:
@@ -1909,7 +1965,7 @@ Après avoir lu, c'est très beau, dit madame de G.,
 
 5 choses désagréables à ce monsieur. Nous autres femmes « a nous n'entendons rien à vos beaux sentiments humani-
 4 taires; nous sommes en toutes choses orgueilleuses,
-vindicatives, passionnées, jalouses; c'est notre seul
+vindicatives, passionnées, jalouses; c'est là notre seul
 4 mérite, nous ne saurions y renoncer. Pour ma part, je A.
 professe un égoïsme national féroce, j'en conviens:
 
@@ -1951,6 +2007,7 @@ Combien, au jour de la curée,
 CEE Étiez-vous de corbeaux contre l'aigle expirant
 Qu'il coule en paix, votre Rhin allemand.
 NE Que vos cathédrales gothiques
+S'y reflètent modestement.
 Mais craignez que vos airs bachiques
 AN Ne réveillent les morts de leur repos sanglant. (1)
 : - (1) Cette chronique est reproduite, datée du 6 juin 1841, dans les à
@@ -1959,7 +2016,7 @@ se A Lettres parisiennes (Œuvres complètes de madame Emile de
 ji. lettre à Lamartine, datée du 2 juin 1841, a donné une version difrérente de l'origine de la poésie de Musset: « Je ne comprends pas que
 (18 si malade et désolé vous ayez encore des inspirations si admirabless"
 Mont ces vers qui me désolent sont bien beaux. Je les ai relus ce matin
-FRE avec Théophile Gautier. Il en était enchanté, et ce soir j'ai Alfred A
+FRE avec Théophile Gautier. Il en était enchanté, et ce soir j'ai vu Alfred A
 JE de Musset qui les savait par cœur. Il m'en a apporté de très jolis”
 sur le même sujet. Ils sont railleurs et insolents. Lui m'a priée dev
 les publier, lui me les a donnés pour la Presse. Il ne devinait pas
@@ -1986,10 +2043,10 @@ au delà du Rhin, le chant national de M. Becker, sur- #8
 nommé la Marseillaise allemande. Le retentissement se
 causé par ses couplets patriotiques a été pour l'auteur
 une occasion de réunir ses poésies en un volume qu'il a De:
-dédié à M. de Lamartine. Toutle monde a la réponse.:
+dédié à M. de Lamartine. Toutle monde a lu la réponse.:
 au poète allemand par l'auteur des Méditations et ne
 insérée dans la Revue des Deux Mondes du premier juin.
-La pièce qu'on lire offre à notre avis l'expression
+La pièce qu'on va lire offre à notre avis l'expression
 plus énergique et plus vraie du sentiment national..
 Nous faisons précéder les vers de M. de Musset de la
 traduction des strophes de M. Becker, (2) pour chacune
@@ -2008,10 +2065,10 @@ dirai-je bêtise) répondit par l'un de ces immenses applaudissements que l'engo
 ment qui ne prouve qu'une chose: c'est que patriotisme n'était
 pas plus poétique qu'il n'était politique en France en ce temps-là.
 
-Nous l'avons votre Rhin allemand, KL.
+Nous l'avons eu votre Rhin allemand, KL.
 Il a tenu dans notre verre. A
 
-Nous l'avons votre Rhin allemand, +. ENS
+Nous l'avons eu votre Rhin allemand, +. ENS
 Si vous oubliez votre histoire, SE:
 Vos jeunes filles sûrement
 Ont mieux gardé notre mémoire;:
@@ -2019,8 +2076,9 @@ Ont mieux gardé notre mémoire;:
 Elles nous ont versé votre petit vin blanc, etc...
 
 « J'avoue que ces strophes me parurent au-dessous de la dignité
+et du génie de la France. «
 
-« Les ailes de l'aigle ne seyaient pas à ce rossignol. Je combattais
+Les ailes de l'aigle ne seyaient pas à ce rossignol. Je combattais
 
 ; Et de fait la poésie de Musset fut en deçà du Rhin
 è autrement bien accueillie que la Marseillaise de la
@@ -2030,7 +2088,7 @@ réponse faite au nom de l'orgueil national ». (1) Elle
 devint populaire. Elle fut mise en musique. (2) Elle fut
 chantée dans les concerts. En 1870 les régiments qui « partaient pour la frontière chantaient ce Rhin allemand. (3) C'est depuis peu d'années qu'on oublie de le
 chanter dans les écoles primaires. “.
-Il de soi que la poésie de Musset mit les âmes
+Il va de soi que la poésie de Musset mit les âmes
 allemandes en fureur. Les journalistes l'invectivèrent à
 si fort que la Revue de Paris les pria de « vouloir bien,
 par respect pour eux-mêmes, ne pas manquer aux
@@ -2051,6 +2109,7 @@ se seillaise ne se releva qu'après la chute de la coalition parlemen-
 (1) Revue de Paris du premier juillet 1841. Chronique, tome XXX,
 4 (2) Voici les noms de quelques compositeurs: Mademoiselle
 Loïsa Puget, MM. Meccati, un anonyme pour la guitare, de Borce,
+Faure,
 (3) Georges Renard. — Les opinions politiques d'Alfred de Musset."
 Revue politique et parlementaire du 10 novembre 1902, page
 (4) Revue de Paris du 15 juillet 1841. Chronique, tome XXX, page 219,"
@@ -2060,13 +2119,16 @@ reçut d'Allemagne des provocations émanant d'officiers
 et il répondit qu'il se battrait volontiers, mais seule-: BEEN
 ment avec l'auteur du Rheïnlied. (1) Un Allemand A
 
-Réponse à sa chanson: « Nous l'avons votre Rhin
+Réponse à sa chanson: « Nous l'avons eu votre Rhin
+Een allemand. »
 LEE Imitation de Gellert. (2) FRE
-Nous l'avons — mot de misère LTÉE
+Nous l'avons eu — mot de misère LTÉE
 Nous l'aurions — grand mot des sots! ES
 Nous l'aurons — ne console guères! SE
 Nous l'avons — c'est le mot des mots!. NCR
 . Gardez modestement votre part retenue, RES
+
+à Cologne Te
 
 C'était la fin des polémiques et de la crise. L'irrita- Me
 tion causée en France par le traité de Londres avait été
@@ -2085,6 +2147,7 @@ es européennes. Son prestige en Orient déclina. Lime
 3 tation s'apaisa. Mais elle laissait le malaise plus
 4: pénible qu'auparavant. Elle le compliquait de la question
 “1; militaire. L'expression « la paix armée » date de cette
+époque.
 En Allemagne le désir de la paix l'emportait aussi. “4
 Mais l'animosité agressive des uns, l'enthousiasme
 2 défensif et belliqueux du plus grand nombre furent
@@ -2096,7 +2159,7 @@ Et le prince de Metternich écrivait dans ses Mémoires
 « M. Thiers aime à être comparé à Napoléon; eh bien, « en ce qui concerne l'Allemagne, la ressemblance est à
 7 parfaite et la palme appartient même à M. Thiers. Il
 lui a suffi d'un court espace de temps pour conduire CG.
-de - pays où dix années d'oppression l'avait conduit sous
+de - pays là où dix années d'oppression l'avait conduit sous
 
 ; De le sens et la portée des poèmes de Becker,
 
@@ -2114,9 +2177,10 @@ ne s'agissait que de défendre la patrie allemande, mais
 
 mands. Le Rheinlied devint leur symbole. Il les soutint: “5
 et les excita. Il fut un événement politique. « Il eut, dit
-un jour Bismarck, le même effet que si nous avions De
+un jour Bismarck, le même effet que si nous avions eu De
 quelques corps d'armée de plus sur le Rhin que nous (tes
-. Les réponses de Lamartine et de Musset furent faites ne
+n'en avions. » .
+Les réponses de Lamartine et de Musset furent faites ne
 huit mois après. La paix était presque signée, l'apaise-:.
 ment à peu près complet. Elles ne pouvaient plus pré- “20
 tendre à grande influence sur la politique. Elles n'agitèrent plus guère que des souvenirs de passions. Elles LPS
@@ -2127,24 +2191,33 @@ le plus de partisans. (2)
 Seul Lamartine s'éleva au-dessus du litige et dela
 crise momentanée. Il ne discuta pas les droits ni la
 valeur des adversaires. Il leur opposa les droits dela a
+paix et de la vérité.
 
 Discours fait le 18 août 1893 aux membres de chorale
 Orphéon de Barmen. Paroles prises par Louis Waeles pour
+épigraphe.
 (2) Chronique de la Revue de Paris du premier juillet 1841. LE
 
 Degrnour. — Histoire diplomatique de l'Europe. Paris,
 CnARLes SgrenoBos. — Histoire politique de l'Europe con-”
+Paris, 1897.
 Épouarp Drrauzr. — La question d'Orient depuis ses
 origines jusqu'à nos jours. Paris, 1900. à
+— Histoire de la Monarchie de Juillet.
+volumes. Gotha, 1870.
 G. Werzz. — La France sous la Monarchie constitution-
+Leipzig, 1850.
 E. Denis. — L'Allemagne de 1810 à 1852. Paris, sans « À date.
 Zmæcxzer. — Die Hauptstrômungen des 19. Jahrhunderts.
+Berlin, 1900.
 
 Documents, articles et mémoires à
 : Epcar Quiner. — Allemagne et lialie. — 1815-1840. —
 Avertissement au pays. — Correspondance.
 
 Henri Hgine. — Lutèce (articles parus de 1840 à 1843). #4
+
+SOMMAIRE BIBLIOGRAPHIQUE à a
 
 Séances de la Chambre des Députés et de la Chambre des SE
 Pairs, dans le Moniteur.
@@ -2156,7 +2229,10 @@ Constitutionnel, la Quotidienne, le National, la Presse, le ee.
 Siècle, le Charivari).
 Becker et le Rheinlied
 Louis Wazres. — N. Becker, der Dichter des Rheinlieds.
+Bonn, 1896.
 neuesten Ereignisse und sunächst durch das Becker'sche il
+Rheinlied. Erlangen, 1841.
+Leipzig, 1841.
 K. Gogpexe. — Deutschlands Dichter von 1813 bis 1843. ni
 Nombreuses brochures sur la question rhénane.
 Lamartine et Musset
@@ -2167,10 +2243,11 @@ a Correspondance de Lamartine publiée par adame Va_ lentine de Lamartine. 5 vol
 Pat Lettres à Lamartine, publiées par madame V. de Lam are
 Lamartine par lui-même. Paris, 1892. RER
 Madame DE GIRARDIN. — Lettres parisiennes. Œuvres
-Le a complètes. Tomes et V. Paris, 1860. nee
+Le a complètes. Tomes IV et V. Paris, 1860. nee
 LEE GEORGES RENARD. — Les opinions politiques d'Alfred …
 LATE de Musset. Revue politique et parlementaire du 10 no-.
-- Revue Bleue du 20 mai 1899. Fe.
+LORS vembre 1902. -
+Revue Bleue du 20 mai 1899. Fe.
 “5 Frépéric Passy.— Lamartine et la Paix. Conférence faite
 É Fra Me ent Je 15 juillet 1900 à la mairie de Passy pour l'assemblée
 INSEE annuelle du Salon Lamartine. Revue Bleue du 28 juillet 1900. …

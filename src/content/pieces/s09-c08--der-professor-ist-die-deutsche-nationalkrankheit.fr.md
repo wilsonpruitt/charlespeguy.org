@@ -5,24 +5,35 @@ lang: fr
 title: Der Professor ist die deutsche Nationalkrankheit
 author: gaston-raphael
 isAvertissement: false
-wordCount: 30096
+wordCount: 22275
 ---
 Dans les vingt cahiers de leur cinquième série, année
 scolaire 1903-1904, nos cahiers ont publié
 — HENRI DAGAN. — les massacres de Kichinef. 2 »
-V-o. — Pauz Duruy.— la vie d'Évariste Galois.. 2 »
-— DANIEL HALÉvy. — Histoire de quatre ans,
+V-o. — Pauz Duruy.— la vie d'Évariste Galois.. 2
+— le monument de Renan...................
+— Romain RozLanD. — Le Théâtre du Peuple.
+— GEORGES CLEMENCEAU. — Discours pour la »
+—
+DANIEL HALÉvy. — Histoire de quatre ans,
 ; — Henri Michel.— Notes sur la Hollande et sur
 l'intimité. — Henri Lebeau, Jérôme et Jean Tharaud.—
 Romain RoLLanp. — Jean-Christophe. — CRT
+— RomaIN RoLLAND. — Jean-Ghristophe.
 la seule édition complète. — II. — le matin.........
 — M.M.MaAnGAsARIAN. — Le monde sans Dieu 2 » Sail
-— Émrze Mosezcy. — Jean des Brebis ou le
-— Lours MéÉnaRD ». — Prologue d'une Révo- TEA
+— petites garnisonS.....
+— GABRIEL TRARIEUX. — Hypatie............. —
+Émrze Mosezcy. — Jean des Brebis ou le
+— le congrès de Dresde, — édition GASTON.
+RAPHAËL. —
+Lours MéÉnaRD ». — Prologue d'une Révo- TEA
 Voir à l'intérieur en fin de ce cahier les conditions
+et le prix de l'abonnement.
 Nous mettons le présent cahier dans le commerce;
 septième cahier de la neuvième série; un cahier vert NIK
 de 120 pages; grand jésus; nous le vendons SE
+deux francs. ROME
 
 paraissant seize fois par an
 8, rue de la Sorbonne, au rez-de-chaussée
@@ -67,16 +78,19 @@ série; nous l'envoyons contre un mandat de cinq francs à
 y le numéro d'ordre de ce cahier dans
 Hat le classement général de nos collections
 Eh complètes, le numéro d'ordre de la série
+étant naturellement composé en grandes
 capitales de romain et le numéro d'ordre
 — du cahier lui-même, dans la série ainsi
 déterminée, en chiffres arabes, de sorte
 que par exemple doit évidemment se
 lire dix-septième cahier de la cinquième
+la date du bon à tirer, ou, à son
 faut, la date du fini d'imprimer, ou, à son
 ne défaut, la date du cahier même;
 Le le prix actuel;
 é quand il y a lieu, c'est-à-dire pour nos
 éditions antérieures et pour nos cinq preEME: mières séries, la page du catalogue anaf $. ytique sommaire où ce cahier se trouve
+catalogué.
 Gaston Raphaël, — le Rhin allemand (IV-19, mardi 26 mai
 je — — édition du congrès de Dresde, — textes et docuNE.:
 
@@ -122,14 +136,16 @@ Dans les assemblées et les congrès d'éducation on étale
 les horreurs de ce régime, on montre comment les
 esprits les plus capables et Les plus originaux sont poursuivis, torturés jusqu'à leur épuisement, jusqu'à ce
 qu'on retire de l'eau les cadavres de malheureux
+élèves. »
 Dans leur haine les adversaires de l'école ne reculèrent pas devant les solutions les plus féroces. « Le
 moyen le plus simple et le plus radical serait de ras-
 Page 235. — Il est à noter que de la traduction allemande du livre
 d'Ellen Key: Le siècle de l'enfant, qui est une apologie des droits
 de l'enfant, il a été vendu pius de vingt mille exemplaires en
+quelques années.
 
 MUR sembler tous nos Altphilologen (1) sur quelque mont
-Carmel pédagogique, et de les abattre tous comme
+Carmel pédagogique, et là de les abattre tous comme
 a fit Élias des prêtres des dieux morts. » Ou bien, ren-
 ; dant l'école responsable de tous les défauts de la civili-
 $ation allemande, ils prétendaient s'en servir comme
@@ -172,11 +188,11 @@ la parole, moins pour plaider innocent, que pour apporter
 dans le débat plus de calme, réclamer moins de violence
 dans les critiques même justes, mettre en garde contre
 la chaleur des propositions utopiques, montrer l'infinie
-complexité de la question et demander par même des
+complexité de la question et demander par là même des
 circonstances atténuantes. Bref ils veulent eux aussi
 réformer cette école, mais avéc prudence et en connaissance de cause. Tous s'accordent sur un point: nécessité de modifier l'organisation de l'école allemande, ses
 programmes et son esprit. à
-Il de soi que les routes aboutissant à ce point
+Il va de soi que les routes aboutissant à ce point
 viennent des directions les plus opposées. C'est pour des
 raisons philosophiques que tel écrivain fut amené à se à
 convaincre de cette nécessité. Tel autre pour des raisons pédagogiques ou sociales; tel autre par amour de À à
@@ -185,7 +201,9 @@ d'années d'enfance pénibles suffit à expliquer la hame
 inspiratrice d'un pamphlet ou d'un roman.
 Il de soi aussi que dans la plupart des cas les critiques adressées à l'école s'accompagnent de proposi- hi.
 
-: tions positives en vue de créer une organisation meil- LE
+LACS RHONE à :
+
+tions positives en vue de créer une organisation meil- LE
 leure. Après avoir signalé le mal on indique le remède.
 Chacun arrive en apportant une solution vraie et le
 
@@ -211,12 +229,14 @@ journée, abrégées à vrai dire toutes par les récréations
 de dix à quinze minutes. Néanmoins les emplois du
 temps exigent une présence effective à l'établissement
 … de quatre ou cinq heures consécutives, les études non
+comprises.
 La répartition de ces heures est moins heureuse:
 qu'on ne l'a parfois prétendu. En principe les classes ont
 lieu de huit à une heure ou de sept heures à midi en
 été. L'après-midi est réservée aux exercices exigeant un
+effort moindre : musique, chant, gymnastique, ete.
 Souvent elle est entièrement libre. Le travail essentiel
-… est donc fait dans la matinée. Cela ne point sans in_ convénients: « Que des profanes ou même des méde_ cins affirment mille fois, que l'enseignement de l'aprèsW
+… est donc fait dans la matinée. Cela ne va point sans in_ convénients: « Que des profanes ou même des méde_ cins affirment mille fois, que l'enseignement de l'aprèsW
 midi reste sans valeur et sans résultats, il était en tout
 cas, surtout pour de jeunes élèves, beaucoup moins
 antinaturel que cette file bien trop longue des heures de
@@ -244,7 +264,8 @@ ouvrage qu'il faut quitter à peine commencé? « Tout
 travail véritable éveille de l'intérêt, ne lâche plus son
 homme, l'enchaîne. N'est-ce pas enseigner à la jeunesse
 l'amour du superficiel, et le dégoût du travail, que de
-l'empêcher par la diversité et l'abondance des travaux »
+l'empêcher par la diversité et l'abondance des travaux
+de se consacrer à fond à aucun? » »
 
 À ce travail de la classe s'ajoute celui de la maison. à
 Il n'est guère possible que tant d'heures de classe ne …
@@ -261,9 +282,10 @@ qu'ils soignent. Ils se lamentent en particulier sur la:
 myopie si fréquemment constatée à l'école, sur les
 grosses lunettes mélancoliques qui écrasent la figure
 des enfants et leur donnent un aspect de petits vieux.
-Et dire que les pédagogues n'ont être retenus sur
+Et dire que les pédagogues n'ont pu être retenus sur
 cette pente que par les avertissements des hygié-
-Ils n'ont pas le double danger que ce travail forcé,
+nistes !
+Ils n'ont pas vu le double danger que ce travail forcé,
 ce travail de coolies, comme disent les Allemands
 aujourd'hui, faisait courir aux études. Est-il possible
 qu'un enfant puisse se mettre avec joie à un labeur
@@ -283,7 +305,7 @@ réservée au travail personnel des élèves, s'ils ne veulent à
 _pas se priver de toute liberté ou mal faire la tâche im-
 1 posée? À quel moment pourraient-ils rêver ou gambader? La flânerie et la détente sont pourtant indispensables. Les efforts personnels activent plus les progrès
 que les meilleures imitations et révisions. « jamais,
-écrit un professeur, nos élèves n'ont moiïns de loisir
+écrit un professeur, nos élèves n'ont eu moiïns de loisir
 pour une activité personnelle que maintenant. Cependant cette activité personnelle est si importante pour
 leurs progrès dans les diverses matières et pour le développement d'un profond intérêt scientifique ». (x)
 
@@ -300,7 +322,8 @@ lèvres, toute la journée juge ses élèves, ou les jauge
 si l'on veut. Bienheureux lorsqu'un directeur méticuleux
 ou borné ne lui réclame pas encore plus de zensuren
 qu'il n'en voudrait donner. Dans une comédie intitulée:
-Flachsmann, comme éducateur, Otio Ernst a présenter un directeur qui exigeait que toute réponse d'un
+Flachsmann, comme éducateur, Otio Ernst a pu
+présenter un directeur qui exigeait que toute réponse d'un
 élève fût l'obiet d'une zensur dans un cahier spécial,
 même lorsque celui-ci avait répondu que quatre et trois
 font sept. Quoi qu'il en soit « perdant toute la journée,
@@ -330,7 +353,7 @@ la sensur principale et le droit de s'asseoir au premier
 banc. N'est-on pas certain, en effet, que l'élève travaille
 seul et donne toute sa mesure? Si le sujet est choisi de
 bonne façon, n'est-il pas facile de s'assurer que l'élève
-a bien appris tout ce que l'on a dans la dernière
+a bien appris tout ce que l'on a vu dans la dernière
 quinzaine? Aussi l'Extemporale est-il d'un usage fréquent et tout à fait recommandé. Malheureusement les
 abus ne font point défaut. N'a-t-on point trouvé même
 . des professeurs allemands qui remplissaient par un
@@ -344,9 +367,9 @@ tions si décriées. Et surtout comment corrige-t-on ces
 Extemporalien? Il sembie dans de nombreux cas que
 ce soit d'un point de vue négatif. On place premier
 l'élève qui a commis le moins de fautes. La reproduction intégrale des ieçons apprises, l'absence de fautes
-seraient la perfection. Des qualités personnelles et positives, souvent on n'a cure. Aussi a-t-on appeler
+seraient la perfection. Des qualités personnelles et positives, souvent on n'a cure. Aussi a-t-on pu appeler
 l'Extemporale: « Un examinateur automatique défiant
-toute concurrence. n'y a rien de plus simple, de plus
+toute concurrence. Ii n'y a rien de plus simple, de plus
 commode et de plus stupide. On compte les fautes et:
 lon peut ainsi apprécier la capacité intellectuelle d'un
 élève à une décimale près s'il le faut. » (1) Ou bien
@@ -390,7 +413,7 @@ des individus que de la nature des choses.
 D'autres reproches sont plus graves. Ils ont trait surtout à la masse de connaissances et de travail qu'on
 exige. Les jeunes gens de dix-neuf ans en moyenne qui
 subissent l'examen doivent faire montre de connaissances énormes dans toutes les branches du savoir
-humain. ces notions considérables, si vraiment elles
+humain. Or ces notions considérables, si vraiment elles
 - peuvent être acquises à force de veilles et de peines, il:
 
 est matériellement impossible qu'elles puissent être:
@@ -425,7 +448,7 @@ plaît à esquisser, ne manque pas de comique à cet
 égard. Profondément pénétré de la valeur des études,
 A der l'étendue de ses connaissances, de la sagesse qu'il
 doit aux nombreux exemples des anciens dont il s'est
-nourri, il s'en grave et pédant, dissertant et discu_ tantfà moins que caressant ses moustaches naisséntes
+nourri, il s'en va grave et pédant, dissertant et discu_ tantfà moins que caressant ses moustaches naisséntes
 il ne se faufile dans une brasserie, heureux de passer
 déjà! pour un étudiant. Malheur à qui douterait de ses
 facultés on démolirait ses idoles! à
@@ -456,6 +479,7 @@ ou bien en exagérant à la folie le travail et Le respect
 du devoir — point de scrupules, voilà le mot d'ordre.
 Pourvu qu'on tienne le succès, qu'on satisfasse les
 supérieurs, ceux d'en bas peuvent bien gémir, geindre
+et maudire. »
 la discipline
 
 Sur ce point les critiques visent également la discipline que subissent les professeurs (2) et celle que subissent les élèves.
@@ -482,11 +506,11 @@ ont été fixés avec soin. Pour s'assurer que les prescriptions sont suivies le
 nous semble plus utile de grouper ici toutes les plaintes relatives
 à la discipline.
 
-rendus bien puissants. Et cela ne pas sans inconvé-
+rendus bien puissants. Et cela ne va pas sans inconvénients.
 Dans l'enseignement primaire on regrette que cette
 . surveillance soit trop constante et gêne les classes. On
 regrette qu'elle ne soit pas toujours exercée par une ppersonne compétente. Dans les campagnes en effet
-l'inspecteur est le curé ou le pasteur du lieu. on
+l'inspecteur est le curé ou le pasteur du lieu. Or on
 conçoit aisément que ses connaissances soient parfois
 incomplètes, qu'il se laisse guider plus par des soucis
 religieux que pédagogiques, et que les maîtres placés
@@ -545,6 +569,7 @@ que dans les décades précédentes un seul homme de
 jinle chéf, maintenant les tétrarques ou les hexarques
 n'ont guère d'influence sur la vie du tout, d'autant plus À
 qu'ils perdent une grande partie de leur temps à des
+occupations administratives d'ordre purement exté-
 rieur, » (1) S'attachant surtout aux détails, les supérieurs
 surveillent et admonestent trop souvent les maîtres. Ils
 . accumulent les recommandations et restreignent l'espace
@@ -568,8 +593,9 @@ quels sont les changements qui peuvent et doivent être apportés
 à l'école allemande.
 
 plante trop délicate pour bien venir sous une semblable
+discipline.
 
-On a en dire autant de la discipline à laquelle sont
+On a pu en dire autant de la discipline à laquelle sont
 soumis les élèves. Elle part des mêmes principes et
 s'exerce avec plus de sévérité encore. Comment serait-il
 possible d'ailleurs qu'on en usât envers les élèves autrement qu'envers leurs maîtres? Et comment ceux-ci,
@@ -598,7 +624,7 @@ il est menacé, sans que personne ait besoin de les
 (1) Cf. L. Gurlitt: Der Deutsche und seine Schule. Pages 48-50.
 Schultze. Deutsche Erziehung, passim et d'autres.
 
-4 appliquer. L'épée plane au-dessus des têtes. L'at_ mosphère est pesante. Il en un peu de l'école comme
+4 appliquer. L'épée plane au-dessus des têtes. L'at_ mosphère est pesante. Il en va un peu de l'école comme
 d'une maison où la crainte suflit souvent à prévenir
 des infractions qu'on ne manquerait pas de lourde-
 Et les maîtres usent-ils bien de cette arme redoutable
@@ -752,7 +778,7 @@ encore. On continua à affirmer que l'instruction était un
 bon moyen pour conduire le peuple au succès. Mais le
 siècle avait marché. L'école devait répondre aux nou- Le
 veaux appétits réalistes de puissance commerciale et
-industrielle. on s'aperçut qu'elle restait fidèle au
+industrielle. Or on s'aperçut qu'elle restait fidèle au
 passé et que les professeurs étaient peut-être les hommes
 qui avaient le moins évolué. Le dédain du maître
 d'école, qui dans le fond est bien conforme au tempérament et aux traditions des Allemands, s'accrut dans
@@ -802,7 +828,7 @@ Ils laccomplissent machinalement. Ils ne tardent pas à
 È. devenir indifférents aux efforts et aux progrès de leurs
 
 élèves. Ils ne sont pas éloignés de voir en eux des unités
-plutôt que des personnalités, des matériaux à manipuler plutôt que des êtres à cultiver. De à sentir et à
+plutôt que des personnalités, des matériaux à manipuler plutôt que des êtres à cultiver. De là à sentir et à
 
 faire sentir sa supériorité, la distance est courte. Et
 
@@ -825,7 +851,7 @@ idées. Ils dissèquent les fausses croyances des temps
 passés et continuent à partager les erreurs de leurs
 contemporains. Ils détaillent la décadence des anciennes
 corporations et ils croient encore à la supériorité de leur
-3 propre caste. Leur esprit n'est libre qu'en deçà de cer-
+3 propre caste. Leur esprit n'est libre qu'en deçà de certaines frontières.
 Aussi en arrivent-ils à se laisser imposer des tâches
 presque indignes d'eux. Trop préoccupés des intérêts et
 des jouissances communes ils s'inclinent devant les
@@ -833,7 +859,7 @@ des jouissances communes ils s'inclinent devant les
 l'heure fait place à la plus respectueuse soumission. à
 « Triste, triste de songer combien le professeur allemand a été sur tous les domaines intellectuellement mis à
 en tutelle! Il est honteux qu'il se soit laissé mettre ces
-chaînes sans mot dire! Par nous avons totalement
+chaînes sans mot dire! Par là nous avons totalement
 
 A apprie de travailler à l'œuvre morale de notre
 époque. Cela ne nous regarde plus. Nous sommes dece venus la trompette du loyalisme, toujours prête, inébranlable et fidèle, qu'il suffit de porter aux lèvres les
@@ -897,9 +923,11 @@ cinquième qui fuyaient un de leurs camarades parce qu'il ignorait
 le génitif de mensa.;
 
 grand poète allemand Schiller était mort à quarante-six
+-ans d'âge.
 On s'est préoccupé de trouver les causes de ces phése ‘nomènes inquiétants. Elles sont évidemment multiples.
 Chaque critique peut en indiquer une autre. Il en est
 toutefois quelques-unes sur lesquelles l'opinion est
+presque unanime.
 ne Il semble certain que le travail scolaire exigé des
 a professeurs est beaucoup trop considérable. Sans
 s'arrêter à certaines localités invraisemblables où l'on
@@ -956,7 +984,7 @@ daris ces dernières conséquences, jusqu'au terme où il
 
 à puisse se dire: il n'y a maintenant personne au monde
 qui puisse m'apprendre quelque chose là-dessus! » (1)
-Foyt bien, disent d'autres. Mais tout cela ne pas
+Foyt bien, disent d'autres. Mais tout cela ne va pas
 - sans danger. Vous lâchez des jeunes gens, la bride
 absolument sur le cou, au sortir d'un lycée où ils ont:
 été soumis à la discipline la plus rigoureuse. Pensez-
@@ -1035,12 +1063,12 @@ __sence des élèves l'amour de la vérité et la conscience
 .. ment, signale le danger. Puisque par définition même:
 ces stagiaires sont à la merci des supérieurs, ne sont-ils
 . pas obligés de se soumettre aux désirs de ceux-ci? Les
-gouvernements réactionnaires ne peuvent-ils trouver
+gouvernements réactionnaires ne peuvent-ils trouver là
 le moyen d'arrêter dès le début la carrière des hommes
 … dont ils redouteraient la liberté de pensée et l'indépendance de caractère?
 ET Même dans les circonstances plus ordinaires, le stage
 peut encore nuire. Il est utile de faire gagner du temps
-‘Eea aux jeunes professeurs en leur montrant certains procédés qu'ils auraient peut-être quelque peine à découvrir. Mais la possession de tous ces moyens est encore
+‘Eea aux jeunes professeurs en leur montrant certains procédés qu'ils auraient peut-être eu quelque peine à découvrir. Mais la possession de tous ces moyens est encore
 loin de faire le bon professeur. Dans un congrès tenu en
 1905 à Erfurt, quelqu'un prétendait: « qu'on exagère
 limportance du stage. Comment procède-t-on? On démontre aux stagiaires le bien-fondé de procédés quelconques, puis on les laisse marcher. Réussissent-ils? On
@@ -1084,16 +1112,16 @@ maitres, qui fût capable de manier avec prudence et
 précaution une âme d'enfant. » (4) Ils sont liés par les
 puissances du passé et « exigent des enfants le respect
 pour eux » au lieu d'arriver en elasse « avec le respect
-à la grandeur de l'homme en devenir » (5). Leur but
+dû à la grandeur de l'homme en devenir » (5). Leur but
 semble être plutôt de contraindre au travail que de
 fortifier la volonté, d'inculquer des principes que d'ouvrir les esprits, de restreindre que de développer, d'en-
-… seigner que de former les caractères. De cette
+… seigner que de former les caractères. De là cette
 impression qui se grave dans la conscience des enfants
 « que l'école et la vie dans ses manifestations les plus
 (2) W. Münch: Æltern, Lehrer und Schulen. Page
 ter F. Holländer: Der Weg des Thomas Truck.
 
-naturelles sont deux mondes différents ». (1) De cette
+naturelles sont deux mondes différents ». (1) De là cette
 aflirmation: « Éducation et enseignement sont deux
 choses distinctes; le peuple allemand est déjà beaucoup
 trop instruit, il veut être éduqué. » (2):
@@ -1123,6 +1151,7 @@ surtout de bons sous-ordres.
 
 Cest à leur propos et sur leurs programmes que se sont
 À livrés durant ces dernières années les plus acharnés
+combats.
 Ces écoles de culture générale se subdivisent à leur
 me tour. On trouve le gymnase (gymnasium) avec une
 variante dénommée gymnase réformé (Reformgymna_ sium) (r) et dont le latin et le grec sont les matières
@@ -1195,8 +1224,9 @@ non multa! Maintenant on dit: multa, non multum!
 plus utiles à l'élève pour toute sa vie, que beaucoup
 
 . parcourues rapidement, peu approfondies et aussitôt
+oubliées ! » -
 
-- Cette succession d'innombrables impressions d'inten-
+Cette succession d'innombrables impressions d'inten-
 
 . sité presque égale ne peut manquer de produire sur les
 
@@ -1226,7 +1256,7 @@ chinoiseries grammaticales et d'apprendre par cœur
 toutes ces règles avec d'innombrables exceptions, tandis que l'activité observatrice, qui chez les enfants,
 cherche tellement à se satisfaire, a disparu sous l'amas
 des matières enseignées, qui ne peuvent avoir que peu
-d'intérêt pour la jeunesse et ne reposent pas sur l'en-
+d'intérêt pour la jeunesse et ne reposent pas sur l'enseignement
 Donc trop de choses sont enseignées au gymnase. Et
 pourtant d'autres gens surviennent qui lui adressent le
 reproche tout justement contraire. Comment, voilà des
@@ -1272,7 +1302,7 @@ les auteurs romains, surtout chez Cicéron et son bavar_ dage plutôt superficie
 _tivité purement intellectuelle, par quoi il s'opposait au
 
 matérialisme obtus des Romains embourbés dans toutes
-les jouissances et tous les vices ». (1) De la prépondérance de l'esprit sur le corps, de l'abstraït sur le concret, de la forme sur la matière, en un mot de l'idéal!
+les jouissances et tous les vices ». (1) De là la prépondérance de l'esprit sur le corps, de l'abstraït sur le concret, de la forme sur la matière, en un mot de l'idéal!
 sur la réalité.
 Dans la pratique ce principe conduit à ne développer
 qu'un des côtés de la nature humaine, celui qu'on pourrait appeler le côté intellectuel. C'est toujours à lintelligence, à l'imagination que l'on parle. On s'efforce
@@ -1320,6 +1350,7 @@ commande tout, pour développer en même temps le cœur, la
 à volonté, en un mot toute la personnalité. Pour la discussion et la
 « réfutation de cette thèse, voir: W. Münch. Zukunftspädagogik,
 Herbart. La psychologie appliquée à l'éducation. Revue Pédagogique,
+premier semestre 1891 (trois articles).
 
 et moral, sur leur signification historique, sur les renseignements ou les comparaisons qu'on en peut tirer.
 Non, c'est tout bonnement sur l'écorce extérieure, sur
@@ -1346,6 +1377,8 @@ faute tragique et l'expiation dans la Pucelle d'Orléans
 On pratique trop l'analyse. On donne trop de commentaires. Les élèves ont toutes les peines à parvenir
 jusqu'à l'œuvre elle-même, sans parler de la comprendre
 
+à et de l'aimer. « L'école et la philologie, la philologie et
+
 l'analyse se sont montrées trop étroitement apparentées,
 et après qu'à la poésie antique seule choyée jadis, on
 
@@ -1361,7 +1394,7 @@ jouir à la source même. » (2) Et au congrès d'éducation
 artistique tenu à Weimar en 1903 un délégué du mi- ENT
 nistre, plus prévoyant que maint professeur, signala
 5 ‘tous les dangers de cette façon de faire et conclut à la
--. nécessité de « sauver la poésie des mains des pé-
+-. nécessité de « sauver la poésie des mains des pédants ».
 A ces dangers s'en ajoute un autre. La plupart des
 exercices oraux et écrits — et cela non seulement au
 gymnase — dérivent du même esprit et se conforment
@@ -1371,7 +1404,7 @@ ils supposeraient des esprits déjà müris et des connais-
 É _sances étendues, il arrive que ces exercices soient trop
 difficilés pour la majorité des élèves. Ils les font cepenbe dant — au prix de quelles peines ou de quelles com_ plaïsances sans bien les comprendre. Leur tendance
 à ne considérer que l'extérieur s'aggrave. Ils répètent
-- ce qu'ils ont ou entendu. Ils tombent sous l'esclavage
+- ce qu'ils ont lu ou entendu. Ils tombent sous l'esclavage
 À du mot. On ne les habitue pas à observer, on attire sans
 
 cesse leur attention sur les textes, on les amène à se
@@ -1387,6 +1420,7 @@ que les élèves apprennent dans les exercices de traduction (2) tout cet idéal
 droiture, d'amour du réel et de besoïn d'agir. C'est un
 enseignement propre à développer ces qualités qui eût
 été nécessaire. Au lieu de cela qu'ont offert les pédagogues? Un mélange de culture antique et de mysticisme moyenâgeux où se rejoignent le penchant à la
+réclusion, à l'étude, et le culte de la forme et de la
 torique. Il se peut que cette éducation convienne aux
 Welsches, les descendants de ces peuples antiques.
 Mais sûrement elle est nuisible aux Germains. IL se
@@ -1419,6 +1453,7 @@ les suivantes. Le maître a pour tâche de faire pénétrer
 . certaines connaissances dans la tête de l'élève. Mais il
 ; ne saurait considérer celui-ci comme une substance inerte
 sur laquelle on imprime à volonté. L'élève au contraire
+Schultze, Gurlitt, Münch, ete.
 
 est susceptible d'une activité qui facilitera la besogne.
 Donc le maître devra metire en branle cette activité,
@@ -1474,7 +1509,7 @@ qu'à la valeur éducative de cette méthode.
 
 On fait observer que le maniement de ce mécanisme
 n'est pas aussi aisé que d'aucuns l'imaginent. L'ordre
-prescrit pour les explications et commentaires ne pas
+prescrit pour les explications et commentaires ne va pas
 sans difficultés. Bien distinguer les divers aspects d'une
 question, les exposer successivement exige déjà des dispositions professionnelles spéciales. D'autre part, dans
 lart de poser des questions, n'est pas un Socrate qui
@@ -1489,7 +1524,7 @@ des circonstances avoisinantes. Il est nécessaire d'être
 complet sans exagération, précis sans affectation et surtout de ne tomber ni dans le vague ni dans la platitude.
 Beaucoup n'évitent pas ces écueils. Il arrive que des
 points importants sont négligés alors que des questions
-sont posées où toute question est bien inutile. il
+sont posées là où toute question est bien inutile. il
 paraît même que certains maîtres ne s'effraient pas
 de questions ridicules. Témoin ce Flachsmann qui en- À
 tretenant ses élèves du mariage et de la famiile leur
@@ -1537,10 +1572,11 @@ comme les sciences à des exercices de grammaire et de
 langage et de constater que la fin dernière de tout l'enseignement serait d'apprendre à parler en bon allemand. (1)
 
 Considérée en elle-même, cette méthode peut sembler.
+dangereuse.
 
 Elle l'est d'abord par le souci de trop bien faire. Elle
 veut tout expliquer et ne négliger rien. Mais le chemin
-à parcourir est long et le temps limité. De la dure
+à parcourir est long et le temps limité. De là la dure
 nécessité de marcher vite, très vite. Il n'est point possible de s'arrêter à un endroit important. Tous les spec-
 
 (1) Il ne s'agit point ici de la question de la méthode directe dans
@@ -1549,12 +1585,12 @@ ce fait qu'une méthode apte à enseigner une langue est appliquée
 à toutes les disciplines. Il est à remarquer d'ailleurs que la méthode
 directe compte des adversaires nombreux, surtout dans lAlle- -
 magne du Sud, et qu'ils rejettent un procédé utile, alors qu'on
-Vadopte où il est peut-être déplacé.
+Vadopte là où il est peut-être déplacé.
 
 Une observation analogue a été faite par un professeur anglais
 au cours d'un voyage d'études en Allemagne: Il y dit-il, un
 défaut qui provient de la rigidité avec laquelle la méthode est
-appliquée. Des questions sont quelquefois posées où il n'y a pas
+appliquée. Des questions sont quelquefois posées là où il n'y a pas
 lieu d'en poser. Et les réponses sont souvent une simple transposition verbale de la question. Cela peut être un exercice de langage
 bien que pour cet objet ce ne soit pas le meilleur, maïs ce n'est
 pas un progrès en connaissances... Ce sont des exercices pour
@@ -1570,11 +1606,12 @@ d'une autre du pourquoi et du comment. On est bien
 loin de l'idéal du calme épique, et de la jouissance que
 procure un certain laisser-aller familial et on se consume
 dans le souci de faire s'écouler sans accroc le travail
+intellectuel. »
 Dangereuse elle l'est aussi par cette sorte de dissection qu'on fait subir aux élèves. Afin d'obtenir de meilleurs résultats on a pour ainsi dire pratiqué sur eux la
 division du travail. On sépare leurs diverses facultés et
 on s'adresse à chacune d'elles successivement. On les
 invite à réfléchir, puis à sentir, puis à se servir de leurs
-acquisitions pour apprendre à bien agir. Est-ce un
+acquisitions pour apprendre à bien agir. Est-ce là un
 procédé inoffensif? Sans rappeler que souvent dans la
 pratique c'est à l'intellect avant tout qu'on fait appel,
 suit-on la meilleure voie pour éveiller l'activité juvénile:
@@ -1598,13 +1635,14 @@ spirituelle que doivent déployer les élèves est si peu
 intense qu'elle se distingue avec peine de la passivité. Il
 leur suffit de se laisser conduire par la pensée du
 maître. « S'il est vrai que notre méthode d'enseignement cherche à assurer toujours le concours de lactivité personnelle de l'élève aux leçons du maître, en
-: réalité cela beaucoup moins loin qu'on ne le croit,
+: réalité cela va beaucoup moins loin qu'on ne le croit,
 Tout ce que le procédé par échelons, la forme catéchétique, l'entre-croisement d'exposé dogmatique et de
 questions aux élèves, cette collaboration apparente ou
 réellement constante des élèves, tout cela est une
 activité de degré inférieur. Il ne reste à faire que des
 pas ou des demi-pas qui sont déjà presque tous bien
-. Qu'est-ce à dire sinon que cette méthode peut décevoir et cache un défaut capital? Les élèves entraînés
+préparés. » .
+Qu'est-ce à dire sinon que cette méthode peut décevoir et cache un défaut capital? Les élèves entraînés
 selon ses principes rappellent un peu ces articles que
 : l'on vend à bas prix. À première vue ils ont la belle et
 solide apparence des objets de valeur. Mais en les
@@ -1621,6 +1659,7 @@ mais leur sens critique a été négligé sinon même
 étouffé par ces exercices si prudemment calculés. En un
 mot cette méthode est impuissante à développer en
 eux une force pourtant primordiale et essentielle: la
+personnalité.
 Aussi n'est-il point surprenant que des craintes sérieuses aient été exprimées au sujet des conséquences
 : de cette méthode d'instruction.
 On a contesté d'abord — et constaté non sans effroi
@@ -1652,6 +1691,7 @@ de jeunes Anglais. SRE
 était infime et « que le cerveau des jeunes gens de dixsept et dix-huit ans ressemblait à un chaudron récuré
 
 à neuf ». (1) À quoi avaient donc servi ces leçons si A
+parfaites ?
 
 Alors même que chez d'autres les connaissances acquises ne disparaissaient pas aussi vite on a regretté
 qu'ils aient conservé l'empreinte de l'école et fussent
@@ -1662,7 +1702,7 @@ Au point de vue de l'industrie par exemple. « On prétend que l'homme qui se ti
 besoin d'être éduqué que comme une machine. Mais sil
 n'est qu'une machine, il n'est aussi qu'une chose morte.
 
-on ne peut utiliser les progrès des machines que ”.
+Or on ne peut utiliser les progrès des machines que ”.
 grâce à un progrès parallèle dans le développement
 des hommes. Donc aussi bien pour Pindustrie que pour
 l'homme, l'école ne peut renoncer à cultiver la person-:
@@ -1689,6 +1729,7 @@ toute leur vie avec une constance rigide. Et toutes ces
 n'ont lieu que sur le papier dans les salles fermées,
 alors que dehors fermente la vie. Le genre des études
 actuelles produit une subalternité de l'activité intellectuelle qui ne peut manquer d'inspirer les plus sérieuses
+inquiétudes. »
 L'armée elle-même se plaint, non pas que l'école sape
 les fondements de la discipline, mais au contraire ne
 développe pas assez la personnalité. « Où se trouve
@@ -1708,6 +1749,7 @@ Par le fait même qu'elle est impuissante à développer
 les individualités. Son but est de donner à tous les élèves
 À IL. Muthesius: Die Bedingungen und die Anlage des modernen
 Landhauses. Cité par Gurlitt. Page
+Page o.
 
 les mêmes connaissances par les mêmes procédés. Pour
 y parvenir on a imaginé en quelque sorte un type sché-
@@ -1716,12 +1758,13 @@ y parvenir on a imaginé en quelque sorte un type sché-
 ont été dosées et ces procédés calculés. Le professeur
 est donc obligé de considérer à priori ses élèves comme
 conformes à ce type et de régler leur travail sur les
-forces présumées de cet élève schématique. il en résulte évidemment que les enfants de capacités ordipaires lui sont à peu près semblables et profitent pleinement du travail de la classe. De leur côté les plus faibles
+forces présumées de cet élève schématique. Or il en résulte évidemment que les enfants de capacités ordipaires lui sont à peu près semblables et profitent pleinement du travail de la classe. De leur côté les plus faibles
 ne pourront que gagner en s'efforçant de se rapprocher
 de ce type d'élève moyen et d'exécuter les travaux prescrits pour lui. Mais les autres qui sont doués d'aptitudes
 spéciales, intellectuelles ou artistiques? A ceux-là
 l'école n'offre point de nourriture particulière. Ils doï-?
 vent se contenter des mêmes aliments prudemment
+Ils souffrent.
 
 Leurs facultés s'anémient, meurent et sont perdues
 pour la nation. Ou s'ils ne succombent pas, ils puisent
@@ -1807,6 +1850,7 @@ portent que tous les élèves des écoles primaires où
 secondaires suivront deux ou trois heures d'enseignement religieux par semaine durant toutes leurs classes.
 Aux examens de sortie il existe des épreuves spéciales
 et obligatoires pour la religion. Les élèves sont invités
+à prendre part aux exercices religieux. Aucune fête
 (1) Instructions ministérielles prussiennes de 1901. Dans: Documents relatifs à La réforme de l'enseignement secondaire en Prusse
 
 n'est célébrée à l'école sans qu'il soit prononcé une sorte
@@ -1815,6 +1859,7 @@ n'est célébrée à l'école sans qu'il soit prononcé une sorte
 de toute nature sont autorisées à recruter des adhérents
 ou faire des quêtes dans les écoles. Au village, le prêtre
 est presque partout l'inspecteur. Aïlleurs, il a le droit de:
+contrôle.
 Il y a plus. Non seulement les élèves sont instruits de
 la Bible et des choses religieuses, mais les autres enseignements — en particulier l'histoire et la littérature —
 doivent concourir à l'affermissement du sentiment religieux. « Il faut qu'à côté du récit des.événements euxmêmes, léclaircissement des circonstances intimes
@@ -1827,15 +1872,17 @@ le présent par le passé. » (2)
 La seconde mission de l'école est de cultiver le sentiment patriotique. Les procédés employés sont les
 
 mêmes. On adresse aux élèves des avertissements
-(1) Dans la pratique l'organisation de l'enseignement et du contrôle religieux ne pas sans difficultés, surtout en raison de l'intransigeance des orthodoxes protestants ou catholiques. Il arrive
+(1) Dans la pratique l'organisation de l'enseignement et du contrôle religieux ne va pas sans difficultés, surtout en raison de l'intransigeance des orthodoxes protestants ou catholiques. Il arrive
 en effet que dans certaines localités protestants ou catholiques
-soient en nombre égal ou forment une minorité considérable.
+soient en nombre égal ou forment une minorité considérable. Or
 les orthodoxes réclament une école confessionnelle, ne relevant
 que d'une religion, où tous les élèves et tous Les professeurs appartiendraient à la même religion, au lieu de l'école simultanée, où les
 deux religions étaient parallèlement représentées. Un projet de
 loi fut déposé à ce sujet devant le Landtag prussien et souleva les
 polémiques les plus passionnées. Il fut adopté. En Bavière les
 : intransigeants ont déjà obtenu satisfaction dans la pratique,;
+
+A nue.
 
 directs, du met à profit toutes les fêtes, (1) ou bien on
 ASE Set des autres enseignements, littérature, histoire
@@ -1864,6 +1911,8 @@ les mettre vivement en garde contre les théories malsaines. « L'enseignement r
 ) (1) est à noter que les fêtes ne sont pas pour les élèves uniquement des jours de congé. Au contraire, ils sont réunis à Pécole
 pour célébrer dignement fète en commun,
 
+1e Ans
+
 aux classes de seconde, première division, et de première, seconde division) exige un tact particulièrement
 sûr et une grande circonspection dans le choix des
 sujets et dans l'exposition. Porté par un esprit moral
@@ -1890,6 +1939,7 @@ dans une école quelconque d'Allemagne, ou de feuilleter,
 
 un livre d'histoire, de littérature pour constater le zèle
 qu'apporte l'école à l'accomplissement de son « devoir
+moral
 
 Et cela suffit sans doute aussi à expliquer le mécon-
 
@@ -1929,6 +1979,7 @@ une forme concrète ». (3)
 à tendances patriotiques ou religieuses occupent dans
 les heures de classe est incroyable. A mettre en lumière
 trop vive la valeur patriotique ou religieuse d'une
+juin 1905.
 (2) L. Gurlitt: Der Deutsche und seine Schule. Pages 214-215.
 
 œuvre, on laisse trop dans l'ombre sa valeur esthétique.
@@ -1979,7 +2030,7 @@ l'employer à l'école. « Jamais nos enfants n'entendent
 . parler à l'école des libertés du citoyen. On estime qu'il à
 1 est bien plus sage de les dresser dès l'enfance à la sou
 Le: _plesse et à la docilité silencieuse. IL me souvient avoir.
-et que l'autorité scolaire fit supprimer dans un livre de
+et lu que l'autorité scolaire fit supprimer dans un livre de
 lectures le paragraphe de la Constitution prussienne où
 il est dit que chaque citoyen a le droit de manifester
 ses opinions par des paroles et par des écrits. » (x);
@@ -2015,9 +2066,9 @@ besoin d'être expliquée. L'Allemand est docte; il est souvent
 pédant, quelquefois boursouflé et nul; mais enfin il est docte. Dès
 sa sortie de l'école, il se croit en mesure de faire la leçon au monde
 entier; il enseigne en tout, philosophie, littérature, art, morale.
-Tout lui devient matière à enseignement. le cerveau des Allemands dont je parle, lourd à se mettre en train, noyé dans les
+Tout lui devient matière à enseignement. Or le cerveau des Allemands dont je parle, lourd à se mettre en train, noyé dans les
 périphrases, est heurté, choqué, froissé de la clarté, de la rapidité
-intellectuelle des Français; de naissance d'une'jalousie haineuse
+intellectuelle des Français; de là naissance d'une'jalousie haineuse
 et féroce envers tout ce qui est beau et grand chez vous. » — Le
 (2) P. de Lagarde: Deutsche Schriften. Page
 
@@ -2062,7 +2113,7 @@ même manière, c'est-à-dire comme une matière sur
 laquelle on sera interrogé à l'examen (2) aussi fastidieuse que les autres. Ne soyez pas surpris s'ils l'étudient de même manière en retenant la lettre de la Bible
 mais sans en comprendre l'esprit et si plus tard ils n'y
 voient que des histoires mensongères analogues à
-celles que leurs professeurs leur racontèrent sur d'autres points. Est-ce le but que vous poursuiviez? Ne
+celles que leurs professeurs leur racontèrent sur d'autres points. Est-ce là le but que vous poursuiviez? Ne
 sentez-vous pas que leur religion sera superficielle,
 toute dans les gestes et que votre enseignement de la
 religion détruit en eux le sentiment religieux? (Que cet
@@ -2108,7 +2159,7 @@ veau mais ne sont pas encore passées dans le sang. En temps normal elles peuven
 social-démocratie allemande. L'internationalisme n'est encore
 pour elle qu'un concept. Elle est nationale sinon nationaliste de TE
 A A De même l'ardeur avec laquelle les socialistes suivent leurs #3 ».… chefs, ne diffère pas en nature de celle qui pousse les autres Allenands à obéir à leur empereur. Ce n'est pas sans quelque raison
-que maître Hervé a parler du kaiser Bebel au récent congrès » international de Stuttgart. C'est dans le même sens que certains 2 A a
+que maître Hervé a pu parler du kaiser Bebel au récent congrès » international de Stuttgart. C'est dans le même sens que certains 2 A a
 ._ Allemands peuvent être souples et arrogants, ardents et abattus,
 
 moral qu'on leur a vanté avec le spectacle qui se
@@ -2119,7 +2170,7 @@ livres continuent à aveugler ne connaissent peut-être
 pas ce sentiment. Mais chez les autres il est très vif.
 Commerçants et industriels, les artistes aussi se rendent
 compte que la voie sur laquelle on roule ne sauraït conduire vers un avenir riant. Quant aux prolétaires
-ouvriers et paysans, lorsqu'ils ont réfléchir, ils comprennent que ces théories et pratiques pédagogiques
+ouvriers et paysans, lorsqu'ils ont pu réfléchir, ils comprennent que ces théories et pratiques pédagogiques
 dissimulent mal sous de nobles paroles des tendances
 réactionnaires. Ils s'aperçoivent « que l'école secondaire
 ou moyenne est devenue un privilège des classes
@@ -2157,7 +2208,7 @@ assez graves. Il y a conflit sur la question de l'esprit et
 du corps. Trop soucieux de cultiver l'esprit, l'école allemande oubliait que le corps faisait partie de l'homme. On
 revendique contre elle les droits du corps et des sens.
 y a conflit sur la question du but à donner aux
-études. Et l'école se trouve en présence de deux contradicteurs. Le premier lui dit: « Vous prétendez enseigner aux hommes à lever les yeux vers le ciel et à
+études. Et là l'école se trouve en présence de deux contradicteurs. Le premier lui dit: « Vous prétendez enseigner aux hommes à lever les yeux vers le ciel et à
 ne pas les baïsser toujours sur la réalité. Mais votre
 ciel n'est qu'un amas de nuages et votre élève n'aura
 4 pas fait vingt pas dans la vie qu'il donnera du nez
@@ -2203,7 +2254,7 @@ ont causé bien des malaises. Il a fallu songer à l'avenir.
 De grandes différences d'opinions se sont manifestées.
 : Les uns ont prôné la recherche toujours plus exclusive
 des avantages matériels, alors que les autres célébraient
-un retour à l'idéalisme. Les uns ont le salut dans ne
+un retour à l'idéalisme. Les uns ont vu le salut dans ne
 
 le maintien des anciennes formes de l'autorité ou dans à
 une organisation sociale toujours plus régulière et plus
@@ -2213,7 +2264,7 @@ opposaient l'individu à la société. Vieilles querelles sans
 
 doute mais plus actuelles et plus âpres que jamais. à
 _. S'ilen est ainsi on peut penser que l'école allemande re.
-. sera pas aisément modifiée. Assurément des essais
+né . sera pas aisément modifiée. Assurément des essais
 furent tentés. Partout on relève dans l'école des
 … efforts pour alléger dans la mesure du possible le fardeau de l'école, diminuer le nombre des heures, allon-
 _ger lés récréations, faciliter les examens, réduire le
@@ -2226,7 +2277,7 @@ de 1900 s'efforcent de mettre l'école mieux en harmonie
 avec l'évolution contemporaine.
 
 Mais il ne faudrait pas s'illusionner sur l'étendue de
-ces réformes. Si l'on a faire circuler un peu plus
+ces réformes. Si l'on a pu faire circuler un peu plus
 d'air à travers le vieil édifice — ce qui vaut toujours
 mieux — quel architecte oserait le jeter bas pour en
 bâtir un nouveau? On ne le lui permettrait pas et il ne
@@ -2246,11 +2297,13 @@ Comme les autres l'école allemande porte l'empreinte
 du passé. De longtemps encore elle ne sauraït servir de …
 modèle aux autres nations. Toutefois la conscience
 nette des défectuosités, le besoin de renouveau, ne
-sont-ce point des indications heureuses? Le fait
+sont-ce point là des indications heureuses? Le fait
 même que de semblables critiques se soient produites
 en Allemagne, et qu'elles aient été entendues même en
 faible partie, ne peut-il réjouir ceux qui ont foi dans le
 triomphe de la véritable éducation?
+
+SOMMAIRE BIBLIOGRAPHIQUE
 
 A. — Ouvrages généraux et documents,
 =. PAULSEN. — Geschichté" des gelehrten Unterrichts. Leip-
@@ -2259,22 +2312,47 @@ Berlin. Asher. (6 volumes formant un total de plus
 
 Eine Denkschrift herausgegeben vom sächsischen Lehrer-
 
+vereine. Dresden, 1900.
+
 H. Grorry. — Bestimmungen des Kôniglichen preussischen
-._ Fræpgz. — Documents relatifs à la Réforme de l'enseigne1e _. ment secondaire en Prusse, 1900-1902. Paris, Delagrave,
+Preussen. ._
+Fræpgz. — Documents relatifs à la Réforme de l'enseigne1e _. ment secondaire en Prusse, 1900-1902. Paris, Delagrave,
 : B.— Études oritiques (ouvrages ou brochures)
 
+à Berlin, 1890.
+
+— Die neue deutsche Schule.
+
 wirklichung vaterländischer Erziehung. Leipzig, 1890.
+— Deutsche Ersiehung. Leipzig, 1805.
+
+Zukunft ? Berlin, 1897.
+— Ersiehung und Erzieher. Berlin, 1901.
 
 L. Gurrirr. — Der Deutsche und sein Vaterland. Berlin,
+— Zukunftspädagogik. Berlin, 1904.
+
+Leipzig, 1904.
 
 L. Guruirr. — Der Deutsche und seine Schule. Berlin, 1905.
+Dresden, 1905.
+Berlin, 1905.
 A. von WaALpBErc. — Schlaglichter aus der Sphäre: des
+Dresden, 1905.
+
+SOMMAIRE BIBLIOGRAPHIQUE
 
 Conférez les articles et brochures de Johannes Müller,
+— Revues pédagogiques
+Zeitung.
 Zeitschrift für die Reform der hôheren Schulen. Organ des
+Revue pédagogique.
 Revue internationale de l'enseignement.
-. D. — Œuvres littéraires ayant trait à l'école
+Revue Bleue.
+Revue Universitaire. .
+D. — Œuvres littéraires ayant trait à l'école
 R. Musis. — Die Verwirrungen des Züglings Türless.
+Comptes rendus.
 
 F. Hozzänper. — Der Weg des Thomas Truck.
 Conférez les œuvres de T. Mann, A. Holtermann, O.Schmitz,
@@ -2290,6 +2368,11 @@ premier exemplaire de souche, exernplaire du gérant;
 deuxième exemplaire de souche, exemplaire de Vadministrateur;
 troisième exemplaire de souche, exemplaire de l'imprimeur;
 neuf exemplaires d'abonnement, numérotés de 1 à
+exemplaires d'abonnement.
+
+et huit exemplaires d'auteur numérotés a,
+exemplaires d'auteur.
+
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
 tirages d'exemplaires sur whatman sont rigoureusement limités au nombre d'abonnements à chaque instant souscrits; nous ne vendons point d'exemplaires
@@ -2331,7 +2414,9 @@ Le On peut souscrire cet abonnement à tout moment de Ne
 valable pour la série en cours. où ne.
 Prix de l'abonnement, pour chaque série annuelle nt).
 … pendant le cours de cette série: A
+Paris, départements, Alsace-Lorraine,
 (8 1 202 LE DANONE ( Autres pays de l'Union postale uni- we:
+vingt-cinq francs
 é Me. Abonnement sur whatman... cent franos pour tous pays"
 è Les exemplaires sur whatman, tirage non réimposé, À
 SAND sont numérotés à la presse et imprimés au nom du
@@ -2345,6 +2430,9 @@ naturellement aux premières inscriptions; c'est cecnmæ ne
 méro d'inscription qui devient automatiquement le
 A numéro du tirage réservé à chacun des souscripteurs:
 l'édition sur whatman est strictement limitée au
+nombre d'exemplaires à chaque instant souscrit.
+
+PARTNER ES : à
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six limbres de dix centimes.

@@ -5,13 +5,13 @@ lang: fr
 title: A nos amis, à nos abonnés
 author: charles-peguy
 isAvertissement: false
-wordCount: 12368
+wordCount: 12536
 ---
 à nos abonnés
 paraissant le dimanche
 8, rue de la Sorbonne, au rez-de-chaussée
 
-; à nos abonnés. — Comme on a déjà le voir au bas:
+; à nos abonnés. — Comme on a déjà pu le voir au bas:
 de la première page de la couverture des deux cahiers
 précédents, une modification importante venait dès lors
 de s'introduire dans notre périodicité. Nos cahiers
@@ -26,6 +26,7 @@ loi est ainsi énoncé:
 point de vue de l'application de la taxe, que les publications
 remplissant les conditions de la loi sur la presse, paraissant
 . au moins une fois par mois et dont la fin ne peut être prévue
+d'avance.
 Nos séries commenceront désormais le premier;
 . septembre de chaque année et finiront le août de
 - l'année suivante. C'est d'ailleurs à ces deux dates que
@@ -47,6 +48,7 @@ presque brusquement, le 10 septembre. Je dus garderle …
 du lit et de la maison, car il était temps, pour affronter
 cette vague redoutable de la rentrée. Je me suis provi- à
 soirement et pour cette fois rétabli et guéri en travaillant et à force de travail, mais il ne faut pas tenter la à
+fatalité.
 Je dois dire encore, nous devons ajouter que pourtant
 cette maladie n'avait rien d'imprévu, qu'elle peut me
 reprendre demain, qu'elle était toute naturelle, si je
@@ -67,7 +69,7 @@ prospérité « de nos cahiers. Quand nous rencontrons des
 gens, même des amis, qui ne nous ont pas vus depuis
 un certain temps: Eh bien! nous disent-ils, très
 
-bien, les cahiers. Ils veulent dire par confusément
+bien, les cahiers. Ils veulent dire par là confusément
 ensemble: qu'ils sont très contents des cahiers qu'ils
 
 : reçoivent, qu'ils entendent parler très favorablement
@@ -86,15 +88,19 @@ avec tant de sollicitude, comment ne croiraient-ils pas,
 en ce temps de sabotage universel, que c'est que nous
 
 en avons les moyens, et que nous sommes à notre aise
-pour travailler. N'est-ce point la conséquence? la
+pour travailler. N'est-ce point là la conséquence? la
+pente?
 
 Qu'ils se détrompent. Et qu'ils se détrompent doublement. Qu'ils se détrompent en fait. Si en fait en ce
 temps de sabotage universel nous avons maintenu la
 décence et la propreté de la fabrication, de toutes les
+de la fabrication intellectuelle et de la
 fabrication industrielle, de la plume et de l'encre, de la
 
+typographie et de la copie, du papier et de l'œuvre, ce
+
 n'est point que nous en ayons ni que nous en ayons (4
-jamais les moyens, c'est que depuis quinze ans nous
+jamais eu les moyens, c'est que depuis quinze ans nous
 travaillons très au-dessus de nos moyens. Nous
 sommes à aucun degré ni en aucun sens des amateurs.
 
@@ -118,6 +124,7 @@ récrie: Faut-il qu'ils aient du temps à perdre! Et de A
 l'argent! Nous n'avons pas de temps, nous n'avons
 plus d'argent, nous n'avons que notre vie à perdre.
 Nous avons failli la perdre; et nous sommes exposés à
+recommencer.
 
 Nous vivons en un temps si barbare que l'on confond
 le luxe avec la propreté. Quand un ouvrier essaye de
@@ -153,7 +160,7 @@ entreprise de publication littéraire et autres, périodique
 et autres, qui ait été tentée pendant ces dix ans, et nous
 l'avons faite, et nous l'avons tenue sans jamais avoir un
 sou devant nous; ce que tant de capitaux mêmes autour
-de nous n'ont faire, nous avons créé en dix ans une
+de nous n'ont pu faire, nous avons créé en dix ans une
 ; firme nouvelle, presque universellement connue, très
 généralement estimée, très bien cotée, universellement
 - respectée, nous l'avons faite et nous l'avons maintenue
@@ -185,10 +192,10 @@ toutes autres dans le marasme et dans l'effroyable:
 crise de la librairie, nous estiment à notre juste prix,
 je veux dire en connaissance de cause, en connaissance
 de difficulté, qui me traitent personnellement avec une
-amitié affectueuse, confraternelle et quelquefois,
+amitié affectueuse, confraternelle et quelquefois, vu
 leur autorité, presque paternelle, et qui, sachant, eux,
 ce qu'ils disaient, m'ont dit vingt fois: Ce que vous
-avez fait, personne n'aurait le faire, et à aucun prix.
+avez fait, personne n'aurait pu le faire, et à aucun prix.
 
 D'autre part et deuxièmement, non plus en fait, mais
 en calcul, que l'on ne se trompe pas en calcul. Que lon À
@@ -217,6 +224,7 @@ toute la mondanité, barbarie infiniment pire et plus
 dangereuse que l'obscénité même. Et de ce que sont
 devenues Les mœurs politiques, parlementaires, électo-
 ; rales, de la corruption politique il vaut mieux ne point
+parler.
 Ne nous félicitons pas. Nous sommes des vaincus. Le
 - monde est contre nous. Et on ne peut plus savoir
 aujourd'hui pour combien d'années. Tout ce que nous
@@ -232,6 +240,7 @@ travail, le bel ouvrage, tout ce que nous avons soutenu,
 tout ce que nous avons défendu recule de jour en jour:
 devant une barbarie, devant une inculture croissantes,
 devant l'envahissement de la corruption politique et
+sociale.
 
 Ne nous le dissimulons pas: nous sommes des
 vaincus. Depuis dix ans, depuis quinze ans nous
@@ -256,7 +265,7 @@ détresse qui vient, le désastre menaçant. Une débâcle.
 C'est peut-être cette situation de désarroi et de: à
 
 : détresse qui nous crée, plus impérieusement que ni.
-jamais, le devoir de ne pas capituler. ne faut jamais.
+jamais, le devoir de ne pas capituler. Ii ne faut jamais.
 capituler. Il le faut peut-être moins encore d'autant que
 la place est plus importante et plus isolée et qu'elle est
 
@@ -265,7 +274,7 @@ _plus menacée et que justement le pays est au pouvoir
 de l'ennemi. Cette place où nous tenons n'est point une
 place que nous ayons rencontrée au hasard sur le chemin d'une déroute; ce n'est point, elle n'est point une
 
-place de fortune; il n'y a jamais l'ombre d'une
+place de fortune; il n'y a jamais eu l'ombre d'une
 déroute et d'un sauve qui peut, rendons-nous cette
 justice; c'est une place que nous avons bâtie de nos
 propres mains, patiemment, que nous avons faite
@@ -310,7 +319,7 @@ demandaient, qui voulaient savoir, comme ils en avaient
 le droit, et même le devoir, à qui nommément ils
 s'adressaient, à qui allait leur travail, qui serait atteint
 par leur copie; à qui enfin ils parlaient; c'était même
-d'une très bonne économie, d'une très bonne administration: il n'y a jamais qu'un cri, et qu'une opinion sur ce point: que la liste de notre abonnement,
+d'une très bonne économie, d'une très bonne administration: il n'y a jamais eu qu'un cri, et qu'une opinion sur ce point: que la liste de notre abonnement,
 comme elle -est actuellement constituée, d'abord est
 sans contredit ce que nous avons fait de mieux; de plus
 fort; et de plus difficile; la formule qui sort généralement
@@ -381,7 +390,7 @@ incontestablement nouveau, une sorte de foyer, une
 société naturellement libre de toute liberté, une sorte
 de famille d'esprits, sans l'avoir fait exprès, justement;
 nullement un groupe, comme ils disent; cette horreur;
-mais littéralement ce qu'il y a jamais de plus beau
+mais littéralement ce qu'il y a jamais eu de plus beau
 dans le monde: une amitié; et une cité. À À
 ‘or Techniquement, expressément ce que Michelet nom- 51)
 mait une amitié. RULES
@@ -409,6 +418,8 @@ dis avec une certaine fierté, en un temps où de toutes
 . les cultures, la philosophie est certainement la discipline
 
 la plus exposée aux injures, aux ravages, aux mépris
+
+ensemble et aux (pires) flatteries, et, ce qu'il y a de
 
 pire, aux contrefaçons de toutes les démagogies.
 
@@ -489,9 +500,11 @@ proposé de mettre un peu de ce que j'ai acquis d'expérience dans la connaissan
 par l'histoire des réalités mêmes de l'action publique
 et privée; politique, sociale, religieuse; économique,
 militaire et toutes autres; notamment intellectuelle et
+morale.
 
 La vie est brève et si l'on se tue dans lexpérience
 même et pour l'expérience, qui en produira jamais les
+résultats ?
 
 Si même l'on se fatigue de trop, comment voir
 encore et comment subir utilement l'expérience et
@@ -514,6 +527,7 @@ de ton voisin. Tu ne convoiteras pas la charnelle soli-
 
 des métiers en un temps où plus que toutes les disciplines, avant toutes les disciplines, elle est exposée aux
 dérisions, aux lacérations du primaire, mon cher Halévy,
+de la démagogie du primaire, de la domination du primaire.
 Ce n'était pas seulement la tentation du travail.
 C'était aussi, c'était peut-être autant, il faut l'avouer,
 une tentation, une réalité de lassitude. Un grand épuisement de force et de santé, peut-être. Mais surtout un
@@ -549,6 +563,7 @@ d'une chère santé, d'un homme dont la santé nous donnait déjà les plus grav
 dirai pas seulement d'un ami commun, mais d'un
 homme qui était pour lui un ami plus jeune, qui était
 pour moi un ami, moins jeune, un confident, de toute
+confidence, de toute pensée, de l'un à l'autre, de l'un et
 de l'autre, et l'un des plus grands des prophètes d'Israël.
 Le plus grand que j'aie connu, avec notre Marix.
 J'étais jeune homme alors; je n'étais pas haut de
@@ -560,6 +575,9 @@ parole me frappa. Je ne l'ai certes point enregistrée
 l'oublierai jamais. Le maître, qui a beaucoup d'élèves,
 oublie. L'élève, qui n'a pas beaucoup de maîtres, n'oublie: » pas: Contrairement à ce que l'on croit, c'est le maître
 . qui oublie l'enseignement. Et c'est l'élève qui ne l'oublie
+pas.
+
+Charles Pégay
 
 Le riche, aussi, oublie; le pauvre et le misérable
 n'oublie pas. 4 à
@@ -569,6 +587,7 @@ Lazare lui donnait non point une valeur épisodique,:
 supplémentaire, mais plus qu'une valeur symbolique,
 une valeur tragique, une valeur aiguë, temporellement
 trâgique, une sanction, temporellement, corporellement,
+charnellement saisissable.
 Des témoignages mêmes de ce grand Bernard-Lazare
 j'aurais honte de les reproduire, de les introduire ici.
 Tant ils sont demeurés saisissants. Le temps de ces
@@ -593,6 +612,7 @@ les historiens. Il faudra écrire jusqu'à cette date cette
 Histoire de la décomposition du dreyfusisme en France.
 faudra que cette Histoire elle-même ne soit que le
 dernier chapitre, le plus important hélas, et un chaPitre sans fin, d'une très brève Histoire de l'affaire
+Dreyfus.
 Cette décomposition commande toute notre vie, toute
 notre fortune, tout notre événement. On peut aller jus-
 -qu'à se demander si elle ne commandera point toute
@@ -646,6 +666,7 @@ libre, le peu de place qu'il y aux efficiences concur- « rentes. Nous ne serons
 
 jamais connus; nous ne serons jamais inscrits. Nous
 ne serons jamais grands. Nous ne serons pas de l'ordre:
+même où il y a, où il peut y avoir de la grandeur, his-
 
 de. torique. L'histoire n'aura aucun moyen de nous mesurer.
 
@@ -700,12 +721,12 @@ donc en toute justice, en toute juste mesure, et j'ajou-
 ; terai même pour cette fois en toute impartialité, nous
 
 rendre ce témoignage, et c'est un témoignage posthume,
-que nous valions des hommés qui ont les plus
+que nous valions des hommés qui ont eu les plus
 grandes fortunes historiques et que nous n'aurons pas
 de fortune du tout.
 Nous pouvons le dire aujourd'hui, puisque c'est vrai,
 et qu'on ne nous croira pas. Nous valions des hommes
-qui ont les plus hautes fortunes. Nous étions des
+qui ont eu les plus hautes fortunes. Nous étions des
 jeunes gens, dont nous pouvons parler aujourd'hui
 avec un entier détachement, qui valions je ne dis pas
 seulement des hommes comme ceux de la Commune,
@@ -744,7 +765,7 @@ toute science communément admise, science des mesures de l'événement, et de m
 généralement grossières, puisqu'il faut qu'elles soient
 
 . communément admises, puisqu'il faut que s'enseigne,
-et ainsi que se transmette, elle ne peut s'occuper,
+et ainsi que ça se transmette, elle ne peut s'occuper,
 elle ne s'occupera jamais que de ce.qui est mesurable.
 Elle n'aura pas besoin de nous flétrir. Elle n'aura même
 pas à nous mépriser. Elle ne s'occupera pas de nous.
@@ -754,6 +775,7 @@ nous traiter négligemment d'imbéciles. Pour avoir tant
 mis dans un tel mécanisme. En quoi elle se tromperait,
 du tout au tout. Mais elle y est accoutumée.
 : Contre ce verdict où serait d'ailleurs l'appel tem- Les
+porel?
 Nous paraïîtrions les mains vides. Mais nous ne pa-
 
 . raîtrons même pas. Nous n'irons jamais jusqu'à l'audience, et à la présentation à cette reine des temps
@@ -762,7 +784,12 @@ Nous paraïîtrions les mains vides. Mais nous ne pa-
 
 Maîtresse de tout jugement. Étant maîtresse de toute
 
+postérité.
+
+Reine de tout le temps.
+
 Reine du temps. Même. Regina temporis acti. Et
+Reine terrienne. Reine temporelle.
 ï terrarum et rerum praetereuntium. Eh
 Où sont, dira-t-elle, où sont les marques de votre
 action, les signes, les mesures de votre dévouement, les.
@@ -804,7 +831,7 @@ plus que civiles? Où sont vos bataïlles rangées? Où
 
 _sés et ceux où vous êtes montés? Car, vous comprenez,
 
-pour nous, revient identiquement au même: c'est
+pour nous, ça revient identiquement au même: c'est
 l'échafaud, c'est la barricade, c'est la bataille, c'est
 
 . l'appareil qui fait la grandeur et la dimension, c'est le
@@ -821,14 +848,15 @@ batailles de plaines? Les chaudes batailles dans les
 
 … blés brûlés. Wagram. Ce brûlant soleil. Cette poussière. Et cette brûlante journée de juin où il y avait
 
-1. un orage la veille. Vous vous rappelez. Et alors
-… les terres étaient détrempées, comme disent nos historiens. Vous comprenez ce que veut dire. veut
+1. eu un orage la veille. Vous vous rappelez. Et alors
+… les terres étaient détrempées, comme disent nos historiens. Vous comprenez ce que ça veut dire. veut
 … dire qu'il y avait de la boue. La sale boue (noire
 4. et) liquide des plaines belges. Boueuse. Pleine de boue.
 La terre pleine de terre et d'eau. Alors on n'en sortait
 
 pas. Alors l'artillerie n'avançait pas. Vous comprenez.
 à Les canassons ne tiraient pas. Ne pouvaient pas en
+sortir.
 Voilà la vérité. Alors la bataille a commencé trop
 
 4 tard. Des fondrières, quoi. Ce que dans tous les pays
@@ -840,10 +868,12 @@ fondrières. Alors il y avait de la boue, de la boue
 
 jusqu'aux essieux. Seulement ce jour-là elle a compté,
 
+se Charles.
+
 la boue. Vous vous rappelez. Tout le monde se rappelle. a
 Hyena souvent, de la boue. Tout le temps elle embête,
 les charretiers. Seulement, ce jour-là, un jour élu, elle
-a embèêté les charretiers de canons. Où sont vos martyrs? Où sont vos héros? Où sont seulement vos victimes? Vous savez que je vous ai dit que pour moi
+a embèêté les charretiers de canons. Où sont vos martyrs? Où sont vos héros? Où sont seulement vos victimes? Vous savez que je vous ai dit que pour moi ça
 
 revient au même. Les centaines et les milliers et les
 
@@ -864,6 +894,7 @@ d'hommes penchés de la même pente, le corps tendu en:
 avant, penché de la même pente, incliné en avant de la
 même inclinaison, innombrables corps obliques parallèse mouvant et müûs, innombrables corps mortels, im-.
 périssables pour moi, innombrables corps obliques
+parallèles, parallèlement conduits, parallèlement desti- : ;
 nés vers le destin de l'assaut. Où sont vos Marseillaises? Et les clameurs innombrables dans les plaines?
 Les clameurs immenses, les montées des clameurs, les
 clameurs grandissantes, les clameurs assourdissantes;;
@@ -908,8 +939,8 @@ défense au coin d'un bois, du célèbre bois; et le mamelon, Derrière un mamel
 l'irrécusable moulin; et le général, et l'État-Major
 
 avec ses lorgnettes; le même État-Major bien entendu A
-qui devait (tant) trahir plus tard; mais quand va: à
-mal on dit qu'il trahit, on voit qu'il trahit. Quand
+qui devait (tant) trahir plus tard; mais quand ça va: à
+mal on dit qu'il trahit, on voit qu'il trahit. Quand ça va
 bien, on ne trahit jamais; et le général des généraux.
 Vous comprenez, voilà ce qu'il faut me dire, à moi.
 Alors je vous entends. Mais vous vous n'entrez ni dans
@@ -981,7 +1012,7 @@ ne sont pas mon fait. Je ne fais aucun usage des maladies, ni la prière pour le
 . mauvais usage des maladies. Je ne suis pas même
 démoniaque. Le tragique combat de la vie et de la
 mort ne m'intéresse pas, quand il se poursuit dans les
-draps du lit. Alors je ne dis pas que n'est pas inté-
+draps du lit. Alors je ne dis pas que ça n'est pas intéressant. Seulement ça regarde d'autres personnes,
 n'est-ce pas, qui s'occupent d'autrés choses, de choses
 comme du salut. De la sainteté. Je fais une très grande
 différence entre les différents liquides qui peuvent
@@ -1037,7 +1068,7 @@ mûr, des batailles querellées. Des victoires alourdies. a
 Ce n'étaient plus les jeunes, les belles batailles de
 jeunesse et d'enfance de la campagne d'Italie. Les
 souples, les sveltes batailles élancées. Quand on est #3
-jeune ils avaient des matins triomphants. L'archiduc
+jeune ils avaient eu des matins triomphants. L'archiduc
 Charles ne conçut pas moins que (l'espoir) (et le projet) de
 jeter l'armée française dans le Danube. C'était déjà une
 idée bien hardie pour un Autrichien. Mauvais signe: les
@@ -1057,7 +1088,7 @@ croisées l'une sur l'autre... lorsqu'un petit beulet de
 à trois, lancé par le canon d'Ensersdorf, arrive en
 Ce fut alors qu'il commença de sortir de mon domaine.
 Il faisait très chaud pour une amputation. Il mourut dans
-une des meilleures maisons d'Ebersdorf. 11 y avait
+une des meilleures maisons d'Ebersdorf. 11 y avait eu
 cette crue du fleuve. La situation du maréchal fut aussi
 bonne que possible pendant les quatre premiers jours
 ._ qui suivirent sa blessure... Mais les fortes chaleurs qui
@@ -1113,20 +1144,20 @@ D'ailleurs, il avait trop traîné, ce maréchal. Il avaït
 
 traîné neuf jours. C'est trop. Ce qu'il me faut, à moi,
 c'est une mort avec une date. Baudin, par exemple, en
-voilà une (belle) réussite. Il n'a rien à faire de toute
+voilà une (belle) réussite. Il n'a rien eu à faire de toute
 sa vie durant, ce garçon-là. Il a fait la mort de Baudin.
 Vous me dites que c'est souvent plus difficile. De faire
 quelque chose tout le durant de sa vie. Je le sais mieux
-que vous. C'est toujours plus difficile. Seulement
-entre ou n'entre pas dans mes mesures. Valmy a été
+que vous. C'est toujours plus difficile. Seulement ça
+entre ou ça n'entre pas dans mes mesures. Valmy a été
 une petite bataille de rien du tout. Une canonnade. Un
 moulin, comme je vous le disais. Des chapeaux sur les
-baïonnettes. Pour une bataille difficile, non, n'a pas
+baïonnettes. Pour une bataille difficile, non, ça n'a pas
 été une bataille difficile. Et pourtant le canon de Valmy
 tonnera éternellement. Ce fut bien le jour des clameurs
 envahissantes. Et descendantes. Cent autres batailles,
 plus héroïques, infiniment plus difficiles, n'auront jamais
-le méme retentissement. ne me regarde pas. Toute la
+le méme retentissement. Ça ne me regarde pas. Toute la
 question est d'être bien placé. C'est le mystère même
 de la destinée, la destination de l'événement. Cette
 prise de la Bastille, quoi de plus facile? Infiniment
@@ -1135,8 +1166,9 @@ faisait chaud; un superbe soleil de juillet; il n'y avait
 qu'à se laisser faire, pour prendre la Bastille. Il n'y
 . avait qu'à se baisser pour la prendre. C'était de ne pas
 prendre la Bastille, qui aurait été dificile. Tout vient
+du moment où on tombe. Et, ce qui est le même, de la
 place où on tombe. Toutes les petites blanchisseuses
-de Paris étaient amoureuses de tous les garde française. C'est connu. Nous avons tous appris dans
+de Paris étaient amoureuses de tous les garde française. C'est connu. Nous avons tous appris ça dans
 madame Sans-Géne. Seulement, voilà, c'était la Bastille. Il y avait dix siècles de monarchie derrière.
 Il y avait la fête nationale devant. Cinq siècles selon
 les historiens; mais au moins dix siècles en comptant
@@ -1208,7 +1240,7 @@ pour une perspective ni épuisé par une perspective. Ici
 comme là, et justement parce que le paysage lui-même
 est une réalité, un fragment de la réalité, une sorte de
 la réalité, une partie intégrante de la réalité, ici comme
-il faut au moins, au premier degré, une infinité de
+là il faut au moins, au premier degré, une infinité de
 perspectives; et il faut en outre sortir-de là, il faut au
 deuxième degré sortir de toute(s) perspective(s), sortir:
 de l'ordre même de la perspective et des perspectives,
@@ -1245,6 +1277,7 @@ Heureux celui qui mourut dans ces fêtes!
 Et les accentuations des soldats de l'an II: l'obéissance passive)
 Ils chantaient, ils allaient, l'âme sans épouvante
 Et les pieds sans souliers!
+Au levant, au couchant, partout, au sud, aux pôles,
 Avec de vieux fusils sonnant sur leurs épaules,
 
 Passant torrents et monts, ï à
@@ -1262,13 +1295,14 @@ Sur le monde ébloui!
 La tristesse et la peur leur étaient inconnues.
 Je sais bien que c'est le même sujet. Mais il y tout:
 de même des rencontres singulières entre tous ces deux
-textes, et ressemble encore à des suppliants parallèles. J'adore ces problèmes, vous le savez. Ce sont eux,
+textes, et ça ressemble encore à des suppliants parallèles. J'adore ces problèmes, vous le savez. Ce sont eux,
 qu'on nomme des problèmes d'histoire, des problèmes
 historiques, des problèmes d'histoire littéraire. Ce
 parallélisme m'est un peu suspect. C'est ce que j'aime. à
 Il faudra faire des recherches. C'est mon office, et mon
 métier et ma raison d'être. Il faudra même que je voie
 si je n'en ferai pas faire une thèse par un de mes jeunes
+acolytes.
 Au fond je suis partagée (c'est ce que j'aime). Ce
 Victor Hugo est mon plus grand ami, vous le savez. Il
 avait une telle affection secrète, une telle affinité profonde, une telle complicité avec moi pour les grandeurs
@@ -1297,7 +1331,7 @@ le règne éternel pour se résoudre en cendre. Tous les
 jours du temps dans le présent nous le voyons qui s'y
 résout. À mesure même qu'il passe. Dans tout l'immense passé, dans tout le présent, à mesure que l'événement réel passe, nous avons vu, nous connaissons, À
 tout le monde a vu, sous nos yeux nous voyons tous les
-jours que par même et automatiquement devenant
+jours que par là même et automatiquement devenant
 
 lévénement historique automatiquement aussi et en
 cela même il devient presque instantanément événement historique; d'événement réel qu'il était, qu'il
@@ -1326,6 +1360,7 @@ tout l'événement, sur un seul front, sur un immense
 front (comme un immense camp d'Israël qui tomberait
 
 constamment sur tout son immense front de bandière,
+constamment renouvelé, constamment nouveau), à
 mesure que tout l''événement campé, sur tout ce front
 universel, tombe comme une immense cascade incessante, comme une cataracte, perpétuelle, régulière,
 inépuisable, temporellement éternelle barrant pour
@@ -1335,7 +1370,7 @@ front tout l'événement tombe, descend inépuisablement
 du présent dans le passé, de ce qui se fait à qui est
 fait, du discuté à l'acquis, de ce qui est en cause à ce
 qui est acquis; à cette mesure et sur tout ce front, par.
-même et en méme temps, en cela même et par la
+là même et en méme temps, en cela même et par la
 même aventure, du même mouvement, après la même
 oscillation, de la mème tombée, de la même descente,
 par le même événement l'événement tombe en cendre.
@@ -1442,4 +1477,4 @@ des tentes.
 Sa voix n'est qu'une voix d'échos.
 
 Un regard de perspective et ainsi de circonspection.
-ce que la réalité est le moins, c'est circonspecte.
+Or ce que la réalité est le moins, c'est circonspecte.

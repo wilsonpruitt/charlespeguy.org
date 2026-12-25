@@ -5,22 +5,22 @@ lang: fr
 title: Œuvres choisies (postface)
 author: charles-peguy
 isAvertissement: false
-wordCount: 6024
+wordCount: 5797
 ocrSource: "Existing s12-c10-ocr.txt vision OCR (charlespeguy.com), pp.149-174, 2026-05-25"
 ---
 *Œuvres choisies de Charles Péguy* 1900-1910. — Sous ce titre vient de paraître chez Bernard Grasset, éditeur, en vente à la *librairie des cahiers,* un très fort volume de viii+416 pages très denses, jésus, marqué trois francs cinquante.
 
-J'étais bien incapable d'établir ce livre moi-même. L'ami et le confident de vingt ans, *amicus et frater et consilium et auctor et salutis custos rerum temporalium,* Pesloüan seul était capable d'établir ce livre. Il y pensait depuis plusieurs années. Je ne me rendais que peu à peu. A quel point il a aujourd'hui réussi, c'est-à-dire quel volume il a obtenu, c'est-à-dire quelle *construction* il a obtenue, c'est-à-dire à quel point il a été *heureux,* (et c'est tout dans les entreprises), à quel point il a réussi, sans rien sacrifier de l'*ordre* organique, de l'organisation interne, de l'organisation première, à trouver, à créer, en même temps, à instituer ensemble un ordre de composition, je dirai presque une ordonnance, à quel point il a faire un livre *ordonné,* presque plus que *composé,* j'en ai été
+J'étais bien incapable d'établir ce livre moi-même. L'ami et le confident de vingt ans, *amicus et frater et consilium et auctor et salutis custos rerum temporalium,* Pesloüan seul était capable d'établir ce livre. Il y pensait depuis plusieurs années. Je ne me rendais que peu à peu. A quel point il a aujourd'hui réussi, c'est-à-dire quel volume il a obtenu, c'est-à-dire quelle *construction* il a obtenue, c'est-à-dire à quel point il a été *heureux,* (et c'est tout dans les entreprises), à quel point il a réussi, sans rien sacrifier de l'*ordre* organique, de l'organisation interne, de l'organisation première, à trouver, à créer, en même temps, à instituer ensemble un ordre de composition, je dirai presque une ordonnance, à quel point il a pu faire un livre *ordonné,* presque plus que *composé,* j'en ai été
 
 saisi moi-même et quiconque ouvrira le livre en sera saisi.
 
-Et quiconque l'aura en demeurera saisi.
+Et quiconque l'aura lu en demeurera saisi.
 
 Il a su, il a admirablement évité le grand danger de ces sortes d'entreprises, qui est d'émietter, de vouloir donner de tout, par amitié, par amitiés particulières, de faire des éminentements, et finalement d'arriver à grand peine à constituer à grands frais une (pauvre) flotte d'échantillons. Révérence gardée, nous avons fait comme ce ministre de la marine que nous avons enfin. Nous nous sommes proposé de constituer une flotte homogène et une flotte de haut bord. Quelques puissantes unités, (je parle de celles de M. Delcassé), bien carrées, bien rangées à leur bord de la cinq, par divisions, par escadres. Bien alignées. Le convoi lui-même, en bon ensemble, non entier, la flotte coupée selon cette ordonnance quintuple qui n'a pas été constituée en cinq et investie comme la haute, comme la grande ordonnance classique, tragique (et comique) française.
 
 Aussi le simple énoncé de ces cinq actes, de ces cinq parties permettra-t-il de voir d'un regard ce qu'est le livre. Première partie, *portraits d'hommes*. Deuxième partie, *philosophie et méthode.* Troisième partie, *la chronique et l'histoire.* Quatrième partie, *les tragiques.* Cinquième partie, *la mort, la misère, le mystère de la charité de Jeanne d'Arc.* Telle est cette ordonnance classique même et ordonnamcement. C'est dans le tragique, dans le comique, et comme dans le classique et comme dans le français et comme dans le tragique et comme dans le comique, on voit tout de suite où l'on est, où l'on va, de quoi on parle.
 
-On voit ce que veut dire et notamment, (si j'ai le droit de le dire), qu'il s'agit bien ici d'un livre et que ce n'est pas seulement un volume.
+On voit ce que ça veut dire et notamment, (si j'ai le droit de le dire), qu'il s'agit bien ici d'un livre et que ce n'est pas seulement un volume.
 
 Nous avons été impitoyables, et l'on m'a rendu généralement cette justice que j'ai été plus impitoyable que les autres. Nous avons coupé tout ce qui ne tenait pas. Nulles tendresses particulières, les plus légitimes, les plus authentiques, n'ont été respectées. N'ont été sauvées, je puis me vanter qu'il n'y a pas dans tout le volume un seul plan incliné; ni une seule dégradation. Je me vante qu'il n'y a pas dans tout le volume un *morceau* qui ne commence et qui ne finisse en falaise.
 
@@ -34,17 +34,36 @@ Cela étant, voici, sous le titre, par parties et par
 chapitres, par les cinq parties et par les quarante-trois
 chapitres, le livre que nous avons obtenu:
 
+TABLE DES MATIÈRES
+
 Œuvres choisies de Charles Péguy.
 *Il a été tiré de ce volume.*
 1900-1910.
 portrait, par Pierre Laurens.
 
+— portraits d'hommes ;
+
+— Zola 1902 ;
+
+— Jaurès 1903 ;
+
+— Jaurès 1905 ;
+
+— Clemenceau 1904 ;
+
+— Renan 1906 ;
+
+— Renan et l'Église 1906 ;
+
 7. — Deux fragments du projet d'un grand portrait
+de Bernard-Lazare...................... A.
 
 8. — Un trait de M. Alfred Dreyfus; quelques traits
 de notre maître M. Gabriel Monod;
 
 II. — philosophie et méthode;
+
+— Sur la guerre. — Qu'il y a une première et
 
 une deuxième loyauté de la guerre;
 
@@ -58,17 +77,25 @@ révolutionnaire, en ce sens que le progrès de
 l'acquisition scientifique n'est point une capitalisation morte; et sur ce point le témoignage
 personnel de Duclaux;
 
+— De l'autorité de commandement et qu'il y a
+
 un langage politique parlementaire propre d'où
 viennent, pour ainsi dire, tous nos malentendus;
+
+— De la séparation de la métaphysique et de
+l'État ;
 
 15. — Que nous aurons un jour, comme les Madécasses, une métaphysique d'État;
 
 16. — Et subsidiairement que cette métaphysique
 d'État sera fondée sans aucun doute sur quelque
+métaphore d'État ;
 
 17. — Que les métaphysiques inavouées, notamment
 celles que nous font les savants modernes, sont
 des métaphysiques tout de même;
+
+— Qu'il y a un point de discernement d'où le
 
 philosophe remonte et d'où tous les autres
 ensemble, notamment l'historien, descendent;
@@ -92,6 +119,7 @@ est une méthode métaphysique qui tient avant
 tout à ne point saisir ni une œuvre ni aucune
 autre réalité dans son texte; qu'il faudrait la
 nommer proprement la méthode de la grande
+ceinture ;
 
 23. — Qu'il y a une Sorbonne qui fait trop parler
 d'elle, pour une honnête Sorbonne; et qu'une fois
@@ -111,12 +139,16 @@ est un événement, tombe une fois, et ne retombe
 jamais plus;
 
 26. — O drapeaux du passé, si beaux dans les
+histoires ;
 
 27. — Que le monde moderne avilit; qu'il avilit
 même la mort; notamment comment il enterra
+Berthelot ;
 
 28. — Qu'il y a une politique juive, mais aussi qu'il
 y a une mystique d'Israël;
+
+— Qu'il y a eu un héroïsme républicain ;
 
 30. — O soldats de l'an deux! ô guerres! épopées!
 
@@ -126,6 +158,7 @@ y a une mystique d'Israël;
 voir passer le roi d'Espagne. Des mœurs singulières de ce peuple de Paris;
 
 33. — Mais que Hugo aussi était dans tout ce
+peuple ;
 
 34. — D'un saisissement que nous eûmes dans le
 même temps;
@@ -135,6 +168,7 @@ le parti des hommes de quarante ans notre ami
 et notre frère Ernest Psichari, sous-lieutenant
 d'artillerie coloniale hors cadre, à Moudjéria,
 Mauritanie, par Saint-Louis, Afrique Occidentale
+Française ;
 
 IV. — les tragiques;
 
@@ -145,13 +179,25 @@ grecque est un crime irrévocable;
 37. — Qu'il y a dans le tragique une représentation
 des caractères;
 
+— Les suppliants parallèles ;
+
 39. — Des vers et du rite de l'intercession dans
+Polyeucte ;
 
 40. — De la triple promotion des tragédies
+
+— la mort. — la misère. — le mystère de la
 
 charité de Jeanne d'Arc;
 
 41. — De la mort, premiers propos;
+
+— De la misère ;
+
+— Le mystère de la charité de Jeanne d'Arc.
+Une prière ;
+
+Bibliographie.
 
 *Amicus et auctor,* dans le plein sens latin de ce mot.
 *Hujus libri auctor et permultorum aliorum.* —
@@ -191,12 +237,12 @@ partie, et ainsi tout le livre, s'achève en cette prière du
 
 Combien n'avons-nous pas été particulièrement
 heureux, et pour ainsi dire préliminairement, d'avoir
-mettre en tête de ce livre une reproduction du
+pu mettre en tête de ce livre une reproduction du
 profond et grave portrait que Pierre Laurens peignit de
 moi quand j'avais trente-cinq ans. C'est avant le
-plus creusé, où le peintre a mettre tout ce que nous
+plus creusé, où le peintre a su mettre tout ce que nous
 autres nous ne parvenons pas à écrire. Quelle profonde
-joie, et sérieuse, que d'avoir mettre, en tête d'un
+joie, et sérieuse, que d'avoir pu mettre, en tête d'un
 volume entièrement composé, entièrement constitué
 par un ami, une reproduction d'un portrait peint par
 un ami, pour aller à tant d'amis connus et inconnus, à
@@ -270,6 +316,7 @@ regarder en littéraires les œuvres du dessin nous n'y
 voyons que des sornettes.
 
 Et vous au moins, quand on parle de Ingres, on sait
+ce qu'on dit.
 
 Au moment où je parle pour la première fois dans
 les cahiers de ce livre, je dois, je veux remercier mes
@@ -384,15 +431,16 @@ mon vieux compatriote M. Rigolet, 68, rue Royale,
 Orléans, imprimeur de M. Grasset, pour la célérité
 avec laquelle, sans rien sacrifier du travail, il a réussi
 à établir en quelques semaines un volume typographi-
+quement considérable.
 
 Comme les découvertes vont par paquets et comme
 il paraît que les joies, quand il y en et que les bonnes
 nouvelles vont au moins par plusieurs, de même que
-par ce volume j'avais pour la première fois, j'avais
+par ce volume j'avais vu pour la première fois, j'avais
 appris, j'avais découvert ce que c'était que d'être édité
 par un autre, au lieu d'éditer les autres ou de m'éditer
 soi-même, de même et ensemble j'ai découvert, j'ai
-connu, par ce volume j'ai pour la première fois ce
+connu, par ce volume j'ai vu pour la première fois ce
 que c'est que de gagner de l'argent. J'avance que c'est
 une grande joie. Pour le premier tirage à 3.000
 M. Grasset m'a versé 1.500 francs de droits d'auteur.
@@ -490,6 +538,7 @@ eux l'espace d'un dîner ou d'un déjeuner, oubliant cette
 astreinte perpétuelle de la vie, où nous sommes
 condamnés à la vivre, et où nous devons vivre, participer
 quelques heures à une innocente et toujours jeune
+amitié provinciale.
 
 Les autres sont innocents et purs. Mais les décemvirs
 sont purs et avertis. Cette fois-ci encore ils avaient
@@ -532,7 +581,7 @@ toutes particulières. M. Grasset nous a fait comme
 libraires des conditions si intéressantes et si libérales
 qu'elles font de la vente ou plutôt de l'achat de ce
 volume à la librairie des cahiers une sorte de souscription permanente, littéralement une souscription permanente conjointe de M. Grasset, de l'acheteur et de moi
-aux *Cahiers de la Quinzaine.* de ces souscriptions
+aux *Cahiers de la Quinzaine.* Or de ces souscriptions
 permanentes aux *Cahiers* nous avons besoin aujour-
 d'hui autant et peut-être plus que jamais.
 
@@ -582,6 +631,7 @@ sur Paris une épidémie de citations qui tombent de
 travers. Je lui disais: *Laissez parler un vieux comme
 moi.* Il clignait de l'œil et me répondait: *Un vieux
 comme vous, il ne faut pas s'y fier.* Il avait peut-être
+raison.
 
 *Amicitiae et fidei sacrum* tout dans ce livre est un
 hommage de l'amitié à l'amitié. Tout le livre, et le

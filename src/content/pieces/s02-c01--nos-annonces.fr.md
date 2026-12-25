@@ -5,7 +5,7 @@ lang: fr
 title: nos annonces
 author: charles-peguy
 isAvertissement: false
-wordCount: 14233
+wordCount: 13445
 ---
 Nos anciens abonnés savent quelles annonces nous
 publions habituellement. Nous ne nous vantons pas
@@ -21,16 +21,19 @@ Peu nous importe que ces institutions, ces publications ou ces œuvres soient ou
 officiellement ou officieusement comme étant socialistes.
 Nous savons de longtemps que l'étiquette importe peu.
 Nous connaissons de jour en jour que l'étiquette socialiste, aliénée par les partis, a de moins en moins de
+sens.
 
 Nous annonçons impartialement. Nous ignorons les
 commérages de quartier. Nous voulons espérer que les
 rivalités renaissantes ne seront jamais de misérables
+concurrences bourgeoises.
 
 Nous annonçons les institutions, les publications et les
 œuvres qui nous paraissent devoir intéresser nos
 abonnés, sans demander aux auteurs, aux éditeurs, aux
 initiateurs ni leur avis ni leur finance. Nos annonces
 n'engagent donc pas la responsabilité de ceux que nous
+annonçons.
 
 Au commencement de cette année scolaire nous aurons
 beaucoup d'annonces à publier. Nous annonçons aujourd'hui l'école des hautes études sociales. Nous continuerons nos annonces dans le troisième cahier de la
@@ -45,6 +48,9 @@ toutes faites qui nous sont communiquées où que nous
 obtenons. D'ailleurs nos cahiers deviendraient inabordables s'ils' étaient un amas de documents, de programmes et d'affiches typographiquement tumultueux.
 Les personnes amies du travail bien fait remarqueront
 l'art avec lequel nos collaborateurs les ouvriers compositeurs, le metteur en pages et le prote ont résolu la
+difficulté.
+
+ÉCOLE
 
 École de Morale, École sociale, École de Journalisme
 
@@ -75,6 +81,7 @@ FouxLée, de l'Institut. — Henry Fouquier, journaliste.
 — EUGÈNE FoURNIÈRE, député. — CHARLES GIE, professeur à l'Université de Montpellier, chargé de cours à la
 Faculté de droit de Paris. — Enmonp Goupcraux, membre
 du Conseil de surveillance de l'Assistance publique
+Paris. — CHARLES GuIEYSsE, ancien officier d'artillerie,
 secrétaire général de la Société des Universités populaires. — PAUL GuIEYSSE, député. — ÉTIENNE JACQUIN,
 conseiller d'État, président de la Ligue de l'Enseignement.
 — Gusrave LANsoN, maître de conférences à l'École normale supérieure. — GusrAve LArRoUMET, de l'Institut. —
@@ -84,6 +91,7 @@ l'Institut. — MaLArErT, professeur au lycée Louis-leGrand. — ManriLrrer, ma
 Hautes-Études. — Le R. P. Maumus, dominicain. — GABRIEL
 Moxop, de l'Institut, maître de conférences à l'École normale supérieure, Gasron Mocu, ancien capitaine
 d'artillerie. — GrorGEs RENARD, professeur au Conservatoire des Arts-et-Métiers. — CHaArRLes Ricner, professeur
+à la Faculté de médecine de lUniversité de Paris.
 Rose, ancien directeur commercial des cristalleries de
 Baccarat. — PAuLz DE Rousiers, publiciste. — Mademoiselle SALOMON, directrice du collège Sévigné. — MM. ArMAND SCHILLER, secrétaire de la rédaction du Temps. —
 GABRIEL SÉAILLES, professeur à la Faculté des lettres de
@@ -98,7 +106,11 @@ France. — TramIN, recteur de l'Académie de Rennes. —
 
 ADRIEN VEBER, conseiller municipal. — Le pasteur
 
+Trésorier : À. Rose. — Secrétaire général :
+
 Secrétaire: ANTOINE VACGHER, ancien élève de l'École normale supérieure, agrégé d'histoire et de géographie (1)
+
+RICHET. — SÉAILLES. — TARDE.
 
 Série de leçons suivies de discussions ouvertes
 Introduction par M. ALFRED CROISET
@@ -110,6 +122,7 @@ membres des Conseils d'enseignement, sont nommés par le Conseil
 
 (1) Depuis le 15 novembre le secrétaire est M. Paul Mantoux,
 ancien élève de l'école normale supérieure, agrégé d'histoire et de.
+géographie.
 
 premier cahier de la deuxième série
 
@@ -126,6 +139,7 @@ sciences: M. Brocue, professeur de lycée. —f) En philosophie: M. MArAPERT, pr
 
 5. a-t-il lieu de faire des conférences spéciales de
 morale en dehors de la classe?: M. BeLor, professeur de
+lycée.
 
 Du commandement militaire; autorité répressive et autorité morale; le Règlement. Le sentiment religieux et la guerre. L'esprit
 civique et l'esprit militaire. — L'officier, le sous-officier, le dispensé
@@ -136,6 +150,7 @@ La vie militaire du soldat, la caserne, la garnison; réformes. Cercles
 - de compagnie, conférences à la troupe, etc. — Patronage dans
 l'armée, par l'armée. — La lutte antialcoolique dans l'armée et par
 l'armée.
+LA VIE DE FICHTE
 M. Xavier Léon, directeur de la Revue de métaphysique
 et de morale
 
@@ -162,6 +177,7 @@ Kant; le premier écrit philosophique: la critique de toute révélation. — Le
 
 V. Le retour en Suisse, 1793. — Mariage de Fichte et voyage de
 noces. — Les écrits sur la liberté de penser et sur la Révolution
+française.
 
 VI. La chaire d''Iéna, 1794-1795. — Appel de Fichte à la succession de Reïnhold,à Iéna; les relations de Fichte; ses premiers
 succès. — Le cours sur la théorie de la science et les conférences
@@ -185,6 +201,8 @@ X. deuxième séjour à Berlin, 1808-1814. — Le plan de l'Université idéale;
 professorat. — La guerre de 1812. Les derniers actes du penseur.
 Sa maladie et sa mort.
 
+LES DOCTRINES DE HAINE
+
 M. Axaroze Leroy-BEAULIEU, de l'Institut
 Introduction. — L'antisémitisme. — L'antiprotestantisme. — L'anticléricalisme, — Conclusion.
 M. L. MariLiier, maître de conférences à l'École des
@@ -205,6 +223,13 @@ l'Ecole des Hautes Etudes sociales
 Exposilion et critique
 M. DarLu, maître de conférences à l'École normale de
 M. Louis Vicouroux, député, professeur d'économie politique à l'École spéciale d'architecture, chargé de plusieurs
+missions en Afrique, en Amérique, en Australie.
+
+— ALFRED CROISET. — DuMAy. — ARTHUR FONTAINE.
+
+EUGÈNE FOURNIÈRE. — CHARLES GIDE. — PAUL GuIEYSSE.
+
+ERNEST LAVISSE. — GABRIEL SÉAILLES. — LÉON DE
 
 I. Préparation à l'enseignement des Universités populaires
 Conférences et exercices dirigés par les présidents de section
@@ -230,6 +255,7 @@ la Faculté des Lettres de l'Université de Paris.
 Histoire. — MM. Gasrrez Moxo de l'Institut; maître de
 conférences à l'École normale supérieure, HexRri HAUSER,
 professeur à la Faculté des Lettres de l'Université de Clezmont, et Émice BourG£ois, maître de conférences à l'École
+normale supérieure.
 
 Pédagogie.— M. CuarLes Ricugr, professeur à la Faculté
 de Médecine de l'Université de Paris.
@@ -250,6 +276,7 @@ moyen d'améliorer le taux des salaires: le syndicat. Le marché
 collectif du travail. — VI. A quelles conditions l'action des syndicats est efficace. — VII. Relations des syndiqués avec les patrons,
 avec les non-syndiqués et avec les consommateurs.
 N. B. — Ces études seront strictement conduites d'après la méthode
+d'observation.
 La maladie eonsidérée au point de vue social. — Affaiblissement
 de la race et de l'individu. — Lutte sociale contre les maladies
 évitables. — Histoire des associations animales au point de vue de
@@ -265,6 +292,7 @@ directeur du Travail
 1. Discours d'ouverture par M. ARTHUR FONTAINE.
 Coalitions: conciliation, arbitrage, grève et lock-out. — M. Keü- à
 secrétaire de la Fédération française des Travailleurs du
+livre.
 
 2. Rôle des syndicats: placement, chômage, conflits, contrat collectif, contréle de l'application des lois, enseignement technique, etc.
 — M. Coupar, secrétaire de l'Union corporative des mécaniciens.
@@ -286,6 +314,7 @@ supérieur du travail. — M. BRiAT.
 prud'hommes. — M. QuiLLenT, conseiller prud'homme ouvrier.
 
 8. Rôle des Associations ouvrières de production. — M. ViLa, secrétaire de la Chambre consultative des Associations ouvrières de
+production.
 
 9. Rôle des associations ouvrières de consommation. — M. GuicLEMIN, secrétaire de la Bourse coopérative des Sociétés de consommation.
 
@@ -297,6 +326,7 @@ populaires. — M. JACQuIOT, secrétaire de la Solidarité, université
 populaire du treizième arrondissement.
 
 12. Rôle des Associations politiques. — M. Nrcoras, ouvrier typographe, membre de la Commission administrative de la Bourse du
+travail.
 
 13. Conférences sur l'organisation des employés. — Difficultés
 rencontrées dans la création des syndicats d'employés. — Nécessité
@@ -304,6 +334,8 @@ du groupement syndical pour les employés, etc. — M. MARTINET,
 secrétaire de la Chambre syndicale des employés.
 
 14. Synthèse. — M. ARTHUR FoNTAINs, directeur du Travail.
+
+LES THÉORIES SOCIALES EN FRANCE DE 1830 À 1848
 
 SAINT-SIMON. — Sa doctrine. La propagande du père Enfantin
 (831). La communauté de Ménilmontant. Les procès. Conséquences
@@ -344,8 +376,11 @@ leur sont communs ou antagonistes. — Les causes propres à chaque
 pays, qui y ont fait prédominer telle ou telle forme. — Si la coopération peut s'adapter à l'évolution industrielle, commerciale ou agricole. — En quoi le coopératisme se rapproche ou se différencie du
 capitalisme, du collectivisme, de l'anarchisme.
 
+LA MUTUALITÉ
+
 Définition des risques divers courus par les individus; leur réparation par les groupements. — Règles générales qui doivent présider aux groupements sociaux. — Etude des questions: maladies,
 de secours mutuels, générales, professionnelles. — Unions de
+sociétés.
 
 Conférences par M. Henri HaAuUser, professeur à l'Université
 de Clermont
@@ -358,6 +393,8 @@ plus communes de la coutume et de la loi. Critique de ces dispositions. — Disp
 idées du législateur? — Réformes à proposer pour mettre la loi sur
 les successions en accord avec les tendances de notre époque, avec
 la logique et avec le principe fondamental de la responsabilité individuelle. — Concordance à établir entre la réforme du droit successoral et la réforme de l'éducation.
+DOCTRINES SOCIALES CATHOLIQUES
+ancien capitaine d'artillerie
 1. La guerre à travers les âges. Sa prétendue nécessité (point de
 vue moral et point de vue politique). — 2. Première phase de l'évolution: la pacification par extension de l'aire de sécurité (formation
 des nations actuelles). Aboutissant: la paix armée (ou anarchie internationale). — 3. Situation actuelle. — Coût de la paix armée et d'une
@@ -369,6 +406,8 @@ l'intérieur comme à l'extérieur) par la justice. — 5. Étapes à parcourir:
 internationale permanente. Aboutissant: la fédération européenne
 (état juridique international). — 6. La Conférence de la Haye. —
 7. But final: L'ère sans violence. L'éducation pacifique. Le temps
+nécessaire.
+LES SYNDICATS OUVRIERS EN ANGLETERRE ET EN AMÉRIQUE
 Les divergences théoriques et pratiques dans, le socialisme all emand.
 I. L'assistance communale. — II. Les bureaux de charité sous
 l'ancien régime. — III. Les secours publics pendant la Révolution.
@@ -383,7 +422,17 @@ Angleterre et aux Etats-Unis. — IX. La curatelle des pauvres du
 
 troisième arrondissement de Paris. — X. Ce que doit être la bien-
 
+méthodique à Paris.
+
+Visites annexées aux cours suivants : Hygiène sociale,
+Organisation ouvrière, Association coopérative, Mutualité,
+
 Assistance sociale, sous la direction de MM. Ducraux,
+FONTAINE, GIDE, GUIEYSSE et STRAUSS.
+
+AULARD. — ADOLPHE BRISSON. — JuLEs CLARETIE. — HENRY
+
+— Cours professionnel.
 
 2. — La grande actualité, le reportage et l'interview. —
 M. JEAN BERNARD, rédacteur à l'Indépendance belge.
@@ -403,9 +452,13 @@ pratique de grande actualité. — X. Leçon pratique de reportage. —
 XI. Leçon pratique d'interview. — XII. Résumé des travaux de
 l'année.
 
+teur au Temps.
+
 1. — L'évolution de la presse anglaise. — M. PrErRRE Mure,
+rédacteur au Temps.
 
 2. — La Presse sous la Restauration. — M. Lucrex Maury,
+publiciste.
 
 3. — Histoire de la Presse sous le règne de Louis-Philippe
 
@@ -428,17 +481,25 @@ libertés. — Mécontentement des journaux ultramontains. — Sadowa.
 
 5. — Histoire contemporaine traitée au point de vue du
 de conférences à la Faculté des Lettres de l'Université de
+Paris.
+Il. — LES PRESSES ÉTRANGÈRES
 
 1. — La Presse russe. —M. AxDrÉé TripoN, attaché à l'agence
+Havas.
 
 1. Caractères généraux et législation de la presse russe. — 2 et
+Ses principaux journaux.
 
 2. — La Pres$e américaine. — M. Louis Vraouroux, député.
 Leçon d'ouverture: Interview du professeur John French
 
+Johnson.
+
 premier cahier de la deuxième série
 Comment se rédige un journal américain. — L'information à outrance. — Reportage et coup de télégraphe. — Une conséquence de
 la guerre hispano-américaine.
+
+ANTONIN BERGOUGNAN, avocat à la Cour d'appel de
 
 Paris, président honoraire du Syndicat de la presse judiciaire parisienne.
 
@@ -466,7 +527,7 @@ III. De l'expression musicale. La musique n'exprime pas en ce
 sens qu'elle n'est pas un langage d'idées. Est-elle un langage d'émotions? En cas d'affirmation, la motivation des jugements critiques
 
 deviendrait possible. Il y aurait place pour une certaine « vraisemblance ». On pourrait statuer sur les limites dans lesquelles cette
-vraisemblance a été atteinte. Ce n'est pas tout: on pourrait examiner dans quelle mesure une œuvre musicale est ou n'est pas co-
+vraisemblance a été atteinte. Ce n'est pas tout: on pourrait examiner dans quelle mesure une œuvre musicale est ou n'est pas cohérente.
 
 IV. Caractère actuel de la chronique musicale: elle n'arrive pas
 à se distinguer de la chronique, malgré de louables efforts pour s'en
@@ -475,14 +536,19 @@ dégager. Comment faire aboutir les efforts? Retour sur les résultats
 des analyses précédentes.
 
 Conférences professionnelles annexées au Cours de
+rédaction.
 
 Travaux pratiques, sous le patronage du Conseil
 de lÉcole, dans les ateliers des grands journaux de
+Paris.
+
+EXTRAITS DES STATUTS
 
 ARTICLE PREMIER. — Un établissement libre d'enseignement supérieur est organisé à Paris sous ce titre
 École des Hautes Études sociales.
 
 AnRricze 2. — L'École des Hautes Études sociales comprend trois sections, dont voici les noms: École de morale, École sociale, École de journalisme. D'autres sections pourront être ouvertes au fur et à mesure des
+besoins.
 
 ARTICLE 3. — L'enseignement comprend des cours et
 des conférences. Chaque professeur garde la liberté et
@@ -491,6 +557,8 @@ dans l'association volontaire au travail de l'École.
 
 ARTICLE 10.— Sont admises aux cours de l'École
 toutes les personnes qui en font la demande, sous les
+conditions suivantes
+Inscription au secrétariat;
 
 Versement d'un droit d'inscription général de
 francs, et d'un droit d'inscription spécial de 10 francs
@@ -567,7 +635,7 @@ sauver où à sauvegarder la famille, la patrie, l''humanité, la dignité de la
 la philosophie, la morale. Toute la passion intérieure
 épuisée qu'il apportait à tant de travail nous semblaïtun
 peu douloureusement vaine et fatigante. — Aujourd'hui
-M. Boutroux a son discours beaucoup plus assuré,
+M. Boutroux a lu son discours beaucoup plus assuré,
 beaucoup plus efficace, beaucoup moins fatigué, parce
 que les mêmes enseignements avaient une application
 
@@ -591,6 +659,8 @@ sociale et son évolutionnisme non révolutionnaire. Mais
 cela même avait un autre accent, dit honnêtement par
 lui, que répété commodément par M. Millerand.
 
+Mesdames, messieurs,
+
 L'école des hautes études sociales est l'expression
 d'une idée très conforme à l'esprit général de notre
 temps: celle du groupement et de l'organisation
@@ -607,6 +677,7 @@ suppose la politique comme science. Or, toute
 science comporte et appelle, avec la multiplicité
 et la spécialité, la coordination rationnelle des
 recherches, Toute science est, par nature, œuvre
+collective.
 
 Nous avons relu nos épreuves sur le texte écrit de M. Boutroux.
 
@@ -668,7 +739,7 @@ diffusion, à travers les intelligences, des principes
 
 école des hautes éludes sociales
 et des méthodes reconnues scientifiquement comme
-les plus sûrs et les plus efficaces. C'est une
+les plus sûrs et les plus efficaces. C'est là une
 troisième tâche impliquée, comme les deux premières, dans l'objet que nous avons défini.
 
 Pour satisfaire à ce triple besoin, l'École des
@@ -720,6 +791,7 @@ fait partie.
 
 travers la différence des matières, ces trois
 écoles ont un caractère commun. Elles sont toutes
+essentiellement pratiques. Non qu'on y fasse fi de la
 théorie. C'est la théorie, certes, la théorie faite, en
 quelque sorte, de l'âme des faits, qui, visible ou
 latente, donne à la pratique la généralité, la sûreté,
@@ -771,7 +843,7 @@ sincère et la plus noble dont, personnellement, on
 peut être animé. [ei, on ne veut qu'instruire, éclairer, faire connaître, dans leur complexité et dans
 leur précision, les conditions, des problèmes, les
 expériences faites, les résultats obtenus dans telles
-et telles circonstances. les connaissances expérimentales les plus diverses peuvent se coudoyer sans
+et telles circonstances. Or les connaissances expérimentales les plus diverses peuvent se coudoyer sans
 se combattre. Deux faits sont autres, sans pour cela
 être contradictoires: seuls les concepts abstraits de
 l'Entendement comportent le rapport de contradic-?
@@ -806,6 +878,7 @@ sociales le sont, en outre, par la croyance à la nécessité et à l'eflicacit�
 Quelle est aujourd'hui l'autorité qui peut s'imposer
 
 école des hautes études sociales “100
+au nom du fait, de la tradition ou du sentiment?
 problèmes qui nous pressent seront insolubles si l'on
 ne consent à en demander la solution qu'à la force
 ou à l'autorité. Pourtant on ne peut se désintéresser
@@ -813,7 +886,7 @@ de ces questions. Il est incontestable que, par suite
 de l'ensemble des conditions matérielles et morales
 des sociétés modernes, l'égalité de droit et même
 de pouvoir de tous les individus tend de plusen
-plus à se réaliser. qui pourrait affirmer que
+plus à se réaliser. Or qui pourrait affirmer que
 Hobbes s'est trompé du tout au tout, quand il a posé
 en principe que légalité, c'est la guerre? Si l'égalité laisse subsister dans les âmes légoïsme,
 jouissance, si elle n'a pas pour complément, et en
@@ -862,6 +935,7 @@ vérité, poursuivie avec zèle et avec conscience, non
 seulement rend possible une œuvre scientifique que
 les individus, livrés à eux-mêmes, seraient incapables d'accomplir, mais encore prépare et commence, par son influence sur les âmes et les volontés, la réalisation des harmonies morales. Apprendre
 ensemble, et les uns des autres, c'est déjà s'aimer.
+(Vifs applaudissements)
 Au moment où nous mettons sous presse, nous ne pou- À
 vons qu'annoncer en bref à nos abonnés que M. Duclaux
 a fait mardi soir à l'école des hautes études sociales une
@@ -871,6 +945,8 @@ populaires, que nous avons fait sténographier cette
 leçon, et que nous la publierons dans un prochain
 
 M. Duclaux n'a pas revu la sténographie.
+
+Mesdames, messieurs,
 
 Vous reconnaîtrez qu'il y a quelque témérité à prendre
 la parole après M. Boutroux et à courir les hasards de
@@ -895,7 +971,7 @@ exemple, que M. Croiset vous fera une histoire de la morale grecque, je suis dis
 le sujet s'invitent et s'indiquent l'un l'autre. Quand je vous
 aurai dit que M. Anatole Leroy-Beaulieu vous parlera de
 ce qu'il appelle les doctrines de haine, parmi lesquelles
-nous avons fleurir dans ces derniers temps une doctrine
+nous avons vu fleurir dans ces derniers temps une doctrine
 particulière, l'antisémitisme, il est évident que vous pouvez -
 tous vous attendre à ce qu'un pareil sujet, traité par un
 pareil homme, devienne, très intéressant. Quand je vous
@@ -965,6 +1041,7 @@ son examen, à peu près aussi importantes que le théorème
 du carré de l'hypoténuse ou la règle de trois. Ce qu'il devrait
 avoir en entrant dans la vie comme élément fondamental,
 ce qui est destiné à faire l'homme que sera cet élève, est
+peu près négligé.
 
 Vous comprendrez, dans ces conditions, qu'un certain
 nombre de professeurs de l'enseignement secondaire, émus
@@ -1058,6 +1135,7 @@ travers, tant pis, les hommes seront balayés, et qui ne
 s'en préoccupent pas davantage; — il y a des écoles
 qui disent qu'il est dans la loi naturelle que les faibles
 disparaissent et que si les pauvres sont faibles, ils n'ont
+qu'à disparaître. — D'autres écoles, au contraire, disent
 si les riches font obstacle au progrès, qu'ils disparaissent
 aussi.
 Eh bien, nous sommes entre ces deux écoles rivales; nous
@@ -1142,7 +1220,7 @@ qu'elles ne le sont avec les tendances de notre temps.
 Je signale en même temps les études sur les origines du
 capitalisme moderne par M. Hauser, et je mentionne les
 doctrines sociales catholiques du R. P. Maumus, les conférences sur les syndicats ouvriers en Angleterre et en
-Amérique par M. Paul de Rousiers. Tous ceux qui ont
+Amérique par M. Paul de Rousiers. Tous ceux qui ont lu
 ses articles estiment et apprécient l'esprit à la fois singulièrement analytique et synthétique dont il s'inspire.
 
 Enfin, les idées sociales en Allemagne seront l'objet d'un
@@ -1155,7 +1233,7 @@ de professer à l'école sociale.
 
 Je dois dire tout de suite que je n'entends pas par
 hygiène sociale l'ensemble des institutions sociales qui
-permettent de lutter contre la maladie; il y aurait un
+permettent de lutter contre la maladie; il y aurait là un
 ensemble descriptif très intéressant à faire, mais ce n'est
 pas l'objet que je me propose. Je voudrais montrer qu'ici
 
@@ -1195,7 +1273,7 @@ sur lesquels je veux appeler votre attention.
 
 école des hautes études sociales
 importe de connaître ce que les associations ouvrières
-ont fait avec leurs propres ressources financières, intellectuelles et morales: il y a un immense effort qui est trop
+ont fait avec leurs propres ressources financières, intellectuelles et morales: il y a là un immense effort qui est trop
 ignoré du grand public. Pendant que les théoriciens dissertaient sur ce sujet, et sans dédaigner, du reste, les enseignements qui leur venaient de ce côté, les ouvriers, aux prises
 avec les nécessités de la vie, se sont organisés en vue de la
 lutte légitime pour la vie. Que cette organisation ait été
@@ -1292,6 +1370,8 @@ dit, et lorsque ses auditeurs, à fin de la leçon, consentent parfois à prendr
 objections assez embarrassantes, toujours curieuses, originales, parce qu'ils voient les choses d'un côté différent de
 celui du professeur.
 
+Eh bien! il y a là un auditoire peu connu à la plupart
+
 de ceux qui débutent, avec lequel ils entrent en contact
 péniblement. Quand on a à faire une leçon devant lui,
 faut arriver avec la volonté de se transformer un peu, de
@@ -1323,7 +1403,7 @@ tendu la perche — si vous me permettez cette expression
 —parce qu'un pays ne compte jamais assez de savants et que
 dans toutes les positions, dans toutes les sphères et à tous
 les étages en matière sociale, on peut faire d'intéressantes
-découvertes, l'histoire est pour le prouver, et c'est une
+découvertes, l'histoire est là pour le prouver, et c'est une
 vérité qui, du reste, n'a pas besoin de démonstration.
 
 Ces conférences pédagogiques pour l'enseignement des
@@ -1341,7 +1421,7 @@ la préparation des journalistes est quelque chose de bien
 
 école des hautes études sociales
 plus important que la préparation des professeurs aux
-Universités populaires. Il s'agit de diffuser largement des
+Universités populaires. Il s'agit là de diffuser largement des
 notions précises venues d'ailleurs. Nous avons affaire à une
 population très nombreuse, qui augmente de plus en plus.
 
@@ -1358,7 +1438,7 @@ l'année dernière, une série de leçons sur la critique dramatique, dans lesqu
 ê haute idée de leur mission, où il avait porté à un très haut
 degré le niveau moral de l'école. M. Fouquier nous reste
 encore cette année et son cours aura toujours l'intérêt qu'il
-a lui donner l'an passé. ‘1:48
+a su lui donner l'an passé. ‘1:48
 
 Les grandes divisions de l'école correspondent précisément aux notions que je viens d'indiquer: l'instruction
 professionnelle du journaliste comprend, dans notre programme, une histoire de la presse depuis la Restauration
@@ -1368,7 +1448,7 @@ journalisme actuel, de la presse contemporaine, montrera
 ce qu'est le classement des partis. Tous ceux qui connaissent
 M. Seignobos savent ceci: c'est que s'il y a quelqu'un qui
 peut jouer, dans le monde politique actuel, le rôle que Le
-Sage a donné dans le Diable boiteux à Asmodée, c'est cer-
+Sage a donné dans le Diable boiteux à Asmodée, c'est certainement
 
 L'histoire des presses étrangères sera partagée entre
 M. Pierre Mille, qui a fait ses preuves sur ce point, et qui
@@ -1380,7 +1460,7 @@ promettre son concours pour une série de conférences qui
 ne sont pas portées au programme, jouera à propos de la
 presse étrangère à peu près le même rôle que M. Seignobos
 
-jouera à propos de la presse française. nous dira quel est
+jouera à propos de la presse française. II nous dira quel est
 le classement des partis, quelle est la langue politique spéciale dans les journaux de l'étranger.
 
 La législation sur la presse fera l'objet d'un cours de
@@ -1423,6 +1503,7 @@ rale plus approfondie des hommes et des choses. Voilà un
 buttrès noble, très louable, auquel nous nous associons.
 Nous avons aussi l'appui de la Bibliothèque des sciences
 sociales; de sorte que notre action à l'extérieur est déjà un
+peu commencée.
 En somme, il n'est pas nécessaire de commencer grandement pour aboutir à de grandes conséquences; il suflit
 d'avoir du courage; il suflit aussi — et c'est peut-être le
 secret de ma présence ici — de songer que ce qu'on veut produire, c'est une fermentation. {Rires et applaudissements).
@@ -1450,6 +1531,7 @@ comme le premier devoir du semeur dans un bouillon de
 culture consiste à ne pas fatiguer son milieu, je m'arrête,
 en vous remerciant de la bienveillante attention que vous
 avez bien voulu m'accorder. Vifs applaudissements)
+Le Gérant : CHARLES PÉGUY
 Ce cahier a été composé par des ouvriers syndiqués
 
 en nous donnant les noms et adresses des personnes
@@ -1479,11 +1561,13 @@ transférées 16, rue de la Sorbonne, au second.
 M. André Bourgeois, administrateur des cahiers,
 reçoit pour l'administration tous les jours de la
 semaine, le dimanche excepté, — le matin de dix
+onze heures.
 
 M. Charles Péguy, gérant des cahiers, reçoit pour
 la rédaction
 
 le jeudi soir de deux heures à sept heures et de
+huit heures à dix heures,
 le vendredi matin de huit heures à onze heures.
 
 Adresser à M. André Bourgeois, administrateur des
@@ -1525,5 +1609,6 @@ le ferons aussitôt que notre nouvelle administration
 aura installé nos nouveaux envois.
 Nous prions nos souscripteurs et nos abonnés de vouloir bien nous envoyer des mandats de poste plutôt que
 des bons: le mandat est une pièce d'administration plus
+complète.
 Nous avons donné le bon à tirer après correction de ce
 premier cahier le jeudi 29 novembre 1900.

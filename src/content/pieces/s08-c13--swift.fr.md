@@ -5,7 +5,7 @@ lang: fr
 title: Swift
 author: henriette-cordelet
 isAvertissement: false
-wordCount: 16992
+wordCount: 12412
 ---
 ner le meilleur de lui-même à l'amié qui l'attendaità
 Dublin, tandis qu'il causait, faisait des impromptus
@@ -44,7 +44,7 @@ ne contient qu'une ou deux plaisanteries pour ses filles.
 Mais les lettres de Vanessa le suivent dans son voyage,
 de plus en plus rapprochées. Le ton est humble et passionné. Elle veut le forcer à répondre, lui dit que le
 signet est toujours à l'endroit où ils se sont arrêtés,
-dans le dernier livre qu'ils ont ensemble, s'enquiert
+dans le dernier livre qu'ils ont lu ensemble, s'enquiert
 anxieusement de sa santé, car il est parti malade: — « Si
 je suis indiscrète, je sais que vous aurez la bonté de me
 pardonner, quand vous songerez combien j'ai besoin de
@@ -53,6 +53,7 @@ savoir comment vous allez en ce moment. Mon sort est
 trop cruel; votre absence suffisait, sans ce surcroît de
 tourment. » — « Si vous trouvez que j'écris trop souvent, vous n'avez qu'à le dire, ou bien à m'écrire, pour
 ) que je sache au moins que vous ne m'oubliez pas tout
+à fait. »
 è Un mot de ces lettres montre qu'une allusion discrète
 à Stella avait peut-être été faite par Swift lui-même
 avant son départ ou que certains échos étaient venus de à
@@ -82,6 +83,7 @@ comme elle avait déjà parlé d'aller s'établir en Irlande
 pour y surveiller de plus près ses intérêts, (1) il ajoute
 qu'il ne pourra la voir souvent. Mais elle ne veut pas;
 comprendre et elle se refuse à l'oublier. Elle vient vivre
+à Dublin.
 
 Cette démarche plaçait Swift dans une situation très;
 délicate. Il crut en sortir à force de prudence. Nul doute
@@ -97,6 +99,7 @@ au début de leur intimité: « Que peut-il y avoir de mal
 à voir et à conseiller une malheureuse jeune fille? » —
 Et les sévérités de Swift s'accentuant: « Faites semblant
 (1) Une grande partie de sa fortune consistait en terres situées
+en Irlande.
 
 d'être encore cet ami indulgent que vous étiez autrefois. »
 Pas une de ses lettres ne laisse entendre que Swift
@@ -140,7 +143,7 @@ choses et de vivre. » (1714) AU
 On comprend les alternatives d'attendrissement et a
 d'impatience qui se succédaient chez Swift. Il lui deve-;
 nait de plus en plus difficile de recourir au parti radical
-que la sagesse eût lui conseiller dès le début. Il persista dans la même attitude, Vanessa S'étant établie
+que la sagesse eût dû lui conseiller dès le début. Il persista dans la même attitude, Vanessa S'étant établie
 tout à fait à Marley-Abbey (près de Celbridge), il prit l'habitude d'aller l'y visiter. — La maison était construite "ha
 : dans un site romantique; le jardin descendait jusqu'à a
 la rivière, qui coulait très rapide parmi les îlots et les
@@ -184,6 +187,7 @@ sans que rien fit prévoir un dénouement proche à cette
 . situation dont elles devaient souffrir autant l'une que
 l'autre. Le dénouement vint pourtant et fut douloureux
 autant que brusque.;
+Miss Vanhomrigh, perdant patience, écrivit à Stella
 pour lui demander la vérité sur les engagements que
 Swift pouvait avoir contractés envers elle. Stella répondit
 qu'un mariage secret l'unissait à Swift depuis 1716 et À
@@ -193,7 +197,7 @@ Vanessa le vit arriver à l'improviste à Marley-Abbey. À )
 Il jeta la lettre sur la table et partit sans proférer une
 parole. Sa physionomie était si terrible en cet instant que
 Miss Vanhomrigh en fut frappée à mort. Elle ne le revit il
-plus, languit quelques semaines et mourut en révoquant
+plus, languit quelques semaines et mourut en révoquant pu
 le testament qu'elle avait fait en sa faveur. (1) Elle se;
 vengea plus cruellement.en ordonnant la publication de
 Cadenus et Vanessa. Swift quitta Dublin après sa mort,
@@ -205,12 +209,12 @@ L'histoire de son mariage est restée très mystérieuse.
 Seuls quelques amis furent dans le secret et la nature (
 de ses relations avec Stella ne changea en rien. Elle
 vécut près de Mrs. Dingley comme par le passé. Telle
-fut la récompense de quinze ans de silencieux dévoue-
+fut la récompense de quinze ans de silencieux dévouement.
 
 Quelles raisons firent hésiter Swift si longtemps, et à
 pourquoi prit-il soin de réduire le mariage à une simple
 formalité? A Laracor, après l'arrivée de Stella en fr)
-Irlande, des projets d'avenir avaient être agités, et NU:
+Irlande, des projets d'avenir avaient dû être agités, et NU:
 les assurances réitérées de Swift prouvent qu'il ne cessait d'associer son amie à toutes ses espérances de for- à
 tune. A Londres, malgré l'éloignement, rien pendant:
 deux ans ne l'avait distrait de leur intimité. Puis sans
@@ -252,7 +256,8 @@ Clogher dans le jardin du doyenné. (1) (1716) Stella
 
 pour sauvegarder son honneur aux yeux de la posté- A
 de (à) L'histoire du mariage secret est confirmée par le témoignage
-108 d'amis intimes. Le Dr. Sheridan, Mrs. Whiteway, le Dr. Delany, y (
+108 d'amis intimes. Le Dr. Sheridan, Mrs. Whiteway, le Dr. Delany, y
+ni croyaient fermement. (
 
 Delany raconte que vers l'époque où le mariage eut
 lieu, il remarqua la tristesse et l'extrême agitation de
@@ -260,6 +265,7 @@ Swift; et s'étant un jour rendu chez l'archevêque King,
 il croisa Swift qui en sortait, l'air désespéré, violemment surexcité. L'archevêque lui dit, les larmes aux
 yeux: « Vous venez de voir l'homme le plus malheureux
 de la terre; mais vous ne devez pas demander ce qui le net
+rend si malheureux. »
 Rien n'a révélé le secret de Swift. Stella demeura )
 jusqu'au moment où elle mourut, son amie la plus chère,
 celle dont il prisait le plus l'entretien et dont il aimait
@@ -293,6 +299,8 @@ Mrs. Delany parle avec admiration de la beauté de a
 (1 noirs et le teint très blanc. A l'époque où la vit Mrs. De-
 0 lany, son expression habituelle était pensive, mais non
 
+mélancolique. En dépit du chagrin et de la maladie,
+
 E. elle devait garder jusqu'à la fin sa vaillance et aussi la (
 "1 vivacité d'esprit qui faisait son plus grand charme. Sa
 de. jalousie même n'eut rien de romantique. Elle était trop
@@ -300,8 +308,11 @@ de. jalousie même n'eut rien de romantique. Elle était trop
 4 de sa rivale (Cadenus and Vanessa), elle gut ce mot
 cruel, que l'on pardonne: « Tout le monde sait que
 le Doyen peut écrire avec talent sur un manche à "il
+balai »
 Il ne restait plus qu'elle en ce monde entre Swift et:
 à le désespoir. “4
+
+Te AMIE LE RAR Et CNRS
 
 Avant de s'abîmer définitivement dans la misanthropie, Swift devait encore accomplir une grande œuvre. À
 
@@ -350,7 +361,7 @@ Il était si bien organisé pour la lutte, qu'il n'avait
 
 ‘1# éprouvé ni découragement ni stupeur quand, après la
 
-chute du Ministère, il s'était lui-même traiter en
+chute du Ministère, il s'était vu lui-même traiter en
 
 5 vaincu. Il avait tout prévu longtemps d'avance, avec
 
@@ -400,6 +411,7 @@ Swift ne pouvait plus rentrer dans la vie publique
 comme l'homme d'un parti. Mais les rancunes qui à
 couvaient en lui avivèrent son indignation contre le syvivait alors en commun avec ses amis Worrall, par économie, donnant seulement deux réceptions par semaine au:
 Doyenné. On dit que la chère y était fort simple, mais le vin
+excellent.
 
 par les Anglais. (1) Il demanda un jour à Delany: « Les
 corruptions et les vilenies des hommes ne rongent donc
@@ -451,6 +463,7 @@ ordinaire audace et l'arbitraire de cette mesure, ni
 Swift, indigné, s'éleva. Le billon manquait réellement à
 et Wood, dit-on, exécutait le contrat loyalement. Mais Ni
 peu importait à Swift. Il protestait au nom de la À
+liberté violée.
 Il le fit avec son sens pratique ordinaire. Pour
 émouvoir le peuple, il lui parle de ses intérêts. Le
 Drapier affirme à l'Irlande qu'on la vole: « Frères,
@@ -462,6 +475,7 @@ son âme damnée, le juge Godfrey Boate, à propos du procès
 Waters. Voir aussi la satire intitulée: À Swearer's Bank. Il y pro- la
 pose d'établir une banque alimentée par des amendes imposées de
 aux gens qui jurent. Il y ridiculisait le projet d'une « Banque nationale Irlandaise » qu'on agitait alors, Swift jugeait les garanties
+insuffisantes,
 
 mêmes et pour vos enfants; votre pain, votre habille-
 
@@ -492,6 +506,7 @@ Walpole éssaya d'abord de réduire l'émission à
 il 40.000 livres. Mais Swift voulait un triomphe plus com-
 
 Se: plet. Le moment était venu de donner son véritable à
+à la résistante. Dès la quatrième lettre, il À
 dénonce l'indignité de la politique anglaise et dit aux
 
 offrira cette monnaie; si on la refuse, il sacrera, fera le diable à tA
@@ -503,6 +518,8 @@ ne tant de viande, ou toute autre marchandise, n'a pas d'autre chose
 
 ; veut le payer en monnaie de Wood,— par exemple vingt pence de
 “4 cette monnaie pour un quart d'ale, — et ainsi dans toutes les autres
+choses, et ne jamais lâcher sa marchandise qu'il ne tienne de
+l'argent. »
 
 Irlandais, après avoir montré leur pays régi par un
 Parlement dans lequel ils n'ont pas un seul représen- "Ha
@@ -510,6 +527,7 @@ tant: « Le remède est absolument entre vos mains et 4 ne
 c'est pourquoi je me suis laissé aller à quelques digressions. afin de prouver que d'après les lois de Dieu, de es
 la nature, des nations et de votre propre pays, vous à
 êtes et devriez être aussi libres que vos frères d'Angle-
+terre. »
 Trois cents livres furent offertes pour la dénonciation
 de l'auteur. Harding, l'imprimeur, fut mis en prison.
 Les preuves légales manquaient contre Swift, mais il
@@ -530,8 +548,10 @@ existe, il ne tombera pas un seul cheveu de sa tête; car il a tra-
 Ù vaillé avec Dieu en ce jour. Aussi le peuple vint au secours de: 1200
 Jonathan, pour qu'il ne mourût pas. »
 Whitshed devait mourir peu après, accablé de honte et de
+ridicule.
 
 verdict, puis en le renvoyant avant la fin de la
+session.
 Trois Lettres parurent encore. L'une d'elles, adressée
 au Lord Chancelier Middleton et signée de Swift, plaidait la cause du Drapier. Il avait gagné la victoire: le
 Ministère céda, Lord Carteret indemnisa Wood et lui
@@ -543,10 +563,10 @@ il ne pouvait oublier qu'il régnait sur des « esclaves ».
 La lutte avait prouvé qu'il n'avait rien perdu de sa
 puissance de combat; mais elle avait occupé son âme
 inquiète sans l'assouvir. Il en sortait vengé du parti
-whig, grandi aux yeux de l'Irlande et même de l'Angleterre, et comblé de gloire. S'il avait oublier le
+whig, grandi aux yeux de l'Irlande et même de l'Angleterre, et comblé de gloire. S'il avait pu oublier le
 passé, s'il avait été capable de contempler les faiblesses
 humaines sans indignation, il eût peut-être, après cette
-vie agitée, connaître une vieillesse plus sereine.
+vie agitée, pu connaître une vieillesse plus sereine.
 Mais l'oubli et l'indulgence philosophique sont égale2 (1) L'enthousiasme des Irlandais ne devait jamais se démentir.
 ! Quand il visitait une ville, il y était reçu comme un prince souverain. La tête du Drapier devint une enseigne populaire; on l'im-:
 4 prima sur des mouchoirs et des médailles. Un « club du Drapier »
@@ -565,7 +585,7 @@ ment impossibles à certaines âmes. La haïne dont
 s'était nourri son génie était devenue son génie même.;
 Il en devait être la plus douloureuse victime.
 eut encore quelques joies. Il revit cette Angleterre,
-dont il disait: « C'est que j'ai fait mes amitiés; Le
+dont il disait: « C'est là que j'ai fait mes amitiés; là Le
 que j'ai laissé mes désirs.
 Ses amis le pressaient de revenir à Londres. Il leur oh
 résistait par une sorte d'appréhension morbide. Treize
@@ -574,6 +594,7 @@ retrouver parmi eux, de revoir l'ancien théâtre de sa vie
 active et d'y constater les effets de l'âge et des événements sur eux et sur lui. Leurs instances le troublaient.
 Il répond à Gay, avec un peu d'impatience: « La mono- (1
 tonie de ma vie serait assez supportable, si vous vouliez
+me laisser tranquille. »
 Swift se décida enfin en Mars 1726. Ils se revirent, A
 dit Arbuthnot, comme des « mariniers après l'orage ».
 Swift vécut d'abord à Londres auprès de Gay, puis alla a
@@ -603,7 +624,7 @@ propres révoltes: S'il existait une douzaine buthnot, — disait-il, — je br�
 Les préoccupations littéraires ne l'absorbèrent pas
 d'une façon exclusive pendant son séjour à Londres. Il
 “ad n'avait jamais été « homme de lettres ». Il dédaignait
-les profits qui auraient lui venir de sa plume et ne à
+les profits qui auraient pu lui venir de sa plume et ne à
 voyait dans son génie qu'une arme, dans ses œuvres
 que des instruments de combat. La politique demeuraïit
 à ses yeux le véritable champ d'action.
@@ -642,12 +663,13 @@ et dans les plis profonds de la bouche, l'ironie, le à
 mépris, l'amertume se sont douloureusement accentués.
 
 On devine qu'il survivait à tous ses espoirs. Il n'avait
-recueilli que déceptions dans la lutte; son mal revenait
+recueilli que déceptions dans la lutte; son mal revenait va
 
 le torturer de plus en plus souvent; il voyait enfin
 s'approcher le moment le plus cruel de sa vie.
 
 . Stella, minée par la consomption, n'avait cessé de
+s'affaiblir depuis plusieurs années. Swift apprit à Lon- à
 
 ‘dres que l'on craignait un dénouement très proche. Il
 1 était préparé aux pires nouvelles; le choc fut quand
@@ -655,6 +677,7 @@ même épouvantable: « Pour ma part, comme j'attache
 Ï très peu de prix à la vie, les pauvres jours qui pourront (
 1 me rester à vivre après une telle perte seront un far-
 ( deau pour moi; et je dois supplier Dieu de toutes mes 1)
+forces de me donner le courage de le porter...
 écrit des lettres trompeuses; mais Mr. Worrall a la
 raison et la prudence de me dire la vérité: cette vérité;
 
@@ -682,7 +705,7 @@ monde a quitté son corps. Je suis depuis longtemps las
 À Les sources vives de sa sensibilité, si profondément
 Le enfouies dans son âme sous le cynisme et l'ironie, se
 révèlent tout à coup; son masque tombe et le montre
-à sans défense contre la souffrance. ne pouvait sup-
+à sans défense contre la souffrance. II ne pouvait sup-
 ? porter l'idée d'assister à l'agonie de Stella. Quand il
 44 prévient de son retour, il demande si elle pourra vivre
 jusque-là: « Je dois vous le dire, comme à un ami: si
@@ -742,6 +765,7 @@ santé, — disait Swift, — je ferai volontiers un troisième
 voyage; sinon, il faut nous quitter, comme c'est le desk tin de toutes les créatures humaines. »
 ! Stella mourut le 28 Janvier 1728. Swift ne parutnià
 son lit de mort, ni à son enterrement, bien qu'il l'eût paie
+visitée assidûment jusqu'aux derniers jours.
 à Le soir même du 28, il se mit à écrire le récit bioj graphique bien connu sous le titre de Caractère de
 Mrs. Johnson. Le 29, la force lui manque pour continuer: « La tête me fait mal et je ne puis plus écrire. »
 Le 30, il reprend son récit, tandis qu'on enterre Stella
@@ -750,7 +774,8 @@ Le 30, il reprend son récit, tandis qu'on enterre Stella
 des lumières dans l'église: « L'enterrement est ce soir
 et mon état ne me permet pas d'y assister. Il est main-
 4 tenant neuf heures du soir; j'ai changé de pièce pour
-ne pas voir la lumière dans l'église, qui est juste en face (
+ne pas voir la lumière dans l'église, qui est juste en face
+de la fenêtre de ma chambre à coucher. » (
 Elle reposa dans le cloître jusqu'au jour où l'on réunit
 ses restes à ceux de Swift. (1)
 mi: Il avait toujours gardé la plus grande réserve sur
@@ -836,6 +861,7 @@ commun des œuvres humoristiques. Martin Scribblerus fut le
 0 produit de ces discussions. Swift conçut aussi dès lors l'idée d'une
 satire politique de son temps. L'œuvre mûrit, s'amplifia et devint
 Gulliver. Mais il en avait déjà parlé à ses amis avant de quitter:
+Fi Londres en 1713.
 ne Le succès du livre fut prodigieux, dans toutes les classes de la
 3 société. La princesse Caroline exprima si chaudement son admi-
 4 ration que les amis de Swift conçurent pour lui les plus hautes
@@ -899,7 +925,7 @@ devait jamais goûter des joies si désintéressées et son
 horizon moral ne pouvait dépasser l'homme. Sa raison
 qui lui montrait les imperfections de notre nature, ne
 cessait de protester contre les faiblesses de la chétive
-Raison humaine. Il n'aurait se résigner au mal sans
+Raison humaine. Il n'aurait pu se résigner au mal sans
 renier sa nature. Il voulut avoir le courage désespéré
 
 À de‘crier son mépris de tout ce qui était humain. Il n'en
@@ -912,6 +938,7 @@ aimer que des individus. » Il dit ailleurs: « J'abhorre et.
 - je hais surtout' l'animal qui porte le nom d'homme;
 
 AN bien que j'aime de tout mon cœur Jean, Pierre,
+Thomas, etc... »
 
 7400 Le sens de la justice, si passionné chez lui, s'exaspéra
 
@@ -947,7 +974,8 @@ fait le champion de l'Irlande: il ne désarma point. A
 
 partir des Lettres du Drapier, il fut à chaque instant
 
-sur la brèche pour rappeler à l'Irlande qu'elle aurait:
+sur la brèche pour rappeler à l'Irlande qu'elle aurait: dû
+être libre.
 Le Lord Lieutenant Carteret admirait Swift, mais
 évitait de le laisser intervenir dans les détails de
 l'administration. Il ne voulut pas le nommer « trustee »
@@ -963,7 +991,8 @@ vous ne me permettrez pas d'agir pour le bien de cette
 malheureuse nation. Mais si j'étais un membre indigne À
 du Parlement, ou un évêque, ou si je voulais voter pour
 la Cour et trahir mon pays, alors vous m'accorderiez à
-facilement ma requête. — Ce que vous dites est littéralement vrai; c'est pourquoi il faut m'excuser dit à
+facilement ma requête. — Ce que vous dites là
+est littéralement vrai; c'est pourquoi il faut m'excuser dit à
 Carteret, qui ne manquait pas d'humour.
 Plus l'indignation de Swift devenait douloureuse, plus À
 il affectait l'impassibilité du cynisme. La rigueur logique
@@ -999,6 +1028,7 @@ qualité du Royaume. Un enfant pourra fournir deux plats à un
 dîner d'amis; et quand il n'y a pas d'invités le train de devant et
 Ai le train de derrière feront un plat raisonnable, et relevés d'un peu
 : 1) de poivre et de sel, seront très bons bouillis le quatrième jour,
+surtout en hiver... »
 te (2) Une fois encore, il devait révolutionner Dublin pour résister
 ; (7 à une mesure arbitraire. Sur la proposition du primat Boulter,
 ‘la valeur de la monnaie d'or allait être abaissée, pour augmenter
@@ -1031,7 +1061,9 @@ attachaient à son affection et fait voir aussi l'envers de
 
 son masque cynique. Venant d'Arbuthnot, elle honore Ne
 
-« Cher ami, la dernière phrase de votre lettre metue.
+Swift doublement : «
+
+Cher ami, la dernière phrase de votre lettre metue.
 Ne répétez jamais cette triste et tendre parole, « que ne
 « vous vous efforcerez de m'oublier ». Pour moi, je suis
 .. sûr de ne jamais pouvoir vous oublier, jusqu'au jour où
@@ -1052,6 +1084,7 @@ bonne et due forme et dit souvent que l'homme avait été le plus
 exact de ses débiteurs. Il était si populaire dans la ville, que les: ANT
 habitants auraient dû, disait-il, souscrire 40 shillings par an pour ane
 Pentretenir de chapeaux, tant il avait de saluts à rendre quand il à
+sortait.
 On croyait en lui avec une sorte de gravité religieuse; une
 éclipse ayant été annoncée, mais le temps n'ayant pas permis de
 la voir, il s'amusa à faire dire que « l'éclipse avait été remise par Ï de
@@ -1062,7 +1095,9 @@ ne douta que ce ne fût vrai.
 
 ï prends Dieu à témoin que j'écris ceci les larmes aux 1"
 
-! Il était maintenant en désaccord total avec son temps à
+yeux. » !
+
+Il était maintenant en désaccord total avec son temps à
 
 et surveillait de loin les progrès de la corruption dans
 
@@ -1091,6 +1126,8 @@ A trop tempérés pour que j'accepte leur invitation, et À
 à infiniment trop philosophiques. » Dans la même lettre il
 
 1 dit également: « Je suis aussi las de ce monde que je
+
+le suis de la vieillesse et de la maladie qui ne me laisse
 
 18 jamais tout à fait tranquille. Je vis parmi une nation
 
@@ -1132,6 +1169,7 @@ il dominait ceux-ci de toute la hauteur de son génie, et
 les progrès de l'âge et de la misanthropie aidant, il
 les forçait trop souvent à jouer auprès de lui le rôle de
 complaisants. (1) Sa dignité n'y gagnaït pas plus que la
+leur.
 Comme au temps où Stella vivait, les divertissements
 littéraires (impromptus, vers badins..., etc.) occupaient À
 À les loisirs du petit cercle de Swift. Son humour intarissable résistait encore à la misanthropie et se jouait de À
@@ -1160,6 +1198,7 @@ dienne. Il se plaisait dans ce milieu cultivé, très familial. Mais encore, de 
 LA séparaient tout à coup de ses amis et le confinaient.
 1 dans sa chambre pendant des jours. Le mauvais esprit RENE.
 pan conjuré, il reprenait sa place parmi les vivants.
+LEUR « (Ai
 
 Il combattait avec une angoisse toujours plus aiguë
 les progrès de son mal et prévoyait l'issue avec une
@@ -1168,6 +1207,7 @@ mais ses facultés restaient absolument intactes. Les T'Y
 vers sur « sa propre mort écrits vers 1735, sont pour
 ainsi dire son testament moral et prouvent qu'il n'avait
 rien perdu de sa vigueur intellectuelle et de sa puis- à
+sance d'ironie.
 Il était plus seul que jamais. Delany avait rompu
 avec lui. Sheridan lui-même était mort peu de temps
 après s'être éloigné de lui, rebuté par son humeur
@@ -1193,7 +1233,7 @@ La conversation avait toujours été sa distraction
 ù plaisir unique. Une lettre de Mr. Deane Swift à Lord
 ; Orrery, dit qu'en Août et Septembre 1739, il pouvait
 à encore causer avec un étranger, pourvu qu'un ami fût;
-4 pour l'aider quand sa mémoire défaillait: il deman-
+4 là pour l'aider quand sa mémoire défaillait: il deman-
 à dait alors d'un air détaché: « Qu'allais-je donc dire? »
 et « rassemblait ses idées au moindre mot ». Mais il!
 avait clairement conscience de son état, car il écrivait:
@@ -1211,6 +1251,7 @@ Swift, fils de Mrs. Whiteway, furent ses derniers amis
 lempêchait de tomber sous la tutelle de ses domes1 tiques et surveillait sa maison.
 à La surdité qui avait augmenté l'isolait d'une façon
 À cruelle et les accès de vertige revenaient maintenant
+chaque instant.
 
 Il sombre, en 1740, après une agonie dont sa dernière;
 lettre porte les traces. Il écrit à Mrs. Whiteway:
@@ -1232,7 +1273,9 @@ j'en suis sûr...ils sont comptés et ils seront misérables.
 
 « Si je ne me trompe, c'est aujourd'hui samedi, à
 
-« Si je vis jusqu'à Lundi, j'espère vous voir, peut-
+Juillet 1740. «
+
+Si je vis jusqu'à Lundi, j'espère vous voir, peut-
 
 . être pour la dernière fois. »
 Il perdit bientôt tout à fait la mémoire et ses meilleurs
@@ -1249,7 +1292,7 @@ fallut par moments cinq hommes pour l'empêcher de à
 
 s'arracher l'œil. à
 
-Puis ce fut l'apathie. Il ne souffrait plus et quittaità
+pu Puis ce fut l'apathie. Il ne souffrait plus et quittaità
 4 peine son fauteuil. Il végéta paisiblement ainsi pendant
 il trois ans; son embonpoint revint, ses rides s'effacèrent, à
 et sous ses cheveux d'un blanc de neige, son visage, dit À
@@ -1264,12 +1307,14 @@ murmura en secouant la tête: « Je suis ce que je suis! »
 4 un? Peut-être la raison vivait-elle encore en lui; peut-être
 À ce farouche esprit de résistance qui l'avait animé toute
 At. sa vie, enfin, s'avouait-il vaincu.
+PES : y
 De Il ne connut le grand repos définitif que trois ans plus
 tard. Après trente-six heures de convulsions, il s'éteignit
 244 sans souffrances le 19 Octobre 1745. Il consacrait toute
 21 sa fortune à bâtir un hôpital de fous.
 
 Épitaphe rédigée par Swift. Dans son:
+testament daté de Mai, 1740, il donne TEA
 des instructions pour que les mots
 ci-dessous soïent inscrits sur sa tombe, Aute
 ; sur une table de marbre noir « en "Abe
@@ -1308,17 +1353,22 @@ ne A Letter from the facetious Dr. Andrew Tripe, Bath, tothe.
 
 Le The History the four last Years the Queen (first prin210 ted 1758). À à à
 
-Some free Thoughts upon the present State Affairs. — 1714. à
+Some free Thoughts upon the present State Affairs. — 1714.
+
+SSSR one A Ne
+à
 
 A Proposal for the universal Use Irish Manufactures. Vie
 à An Essay on English Bubbles. Me
 , The Story the injured Lady, written herself, inaLet.
-: A on that all the Ladies and Women Ireland
+Public. — 1729. :
+A on that all the Ladies and Women Ireland
 On giving Badges the Poor... etc.
 On the Causes the wretched Condition Ireland.: Un
 Thoughts on Religion.
 Further Thoughts on Religion. à
 Tracts on the Test Act.
+the Examiner.
 
 An Essay on modern Education.
 Hints toward an Essay on Conversation.
@@ -1337,11 +1387,16 @@ Mrs. Frances Harris's Petition. “AN
 A Ballad on the Game Traffic.
 On the Death Dr. Swift (written Nov. 1731)
 Ni Verses written during Lord Carteret's administration
+Ireland.
 Verses on Stella's Birth-days.. etc. Pi.
+XIIL. — LeTTERs NA:
 Nous avons donné le bon à tirer après corrections
 pour deux mille exemplaires de ce treizième cahier
 
 À et pour treize exemplaires sur whatman le mardi
+
+février 1907.
+‘à Le gérant : CHARLES PÉGUY
 
 Ce cahier a été composé et tiré par des ouvriers syndiqués
 ni À Suresnes. — Imprimerie ERNEST PAYEN, 13, rue Pierre-Dupont. — 1605 Fat
@@ -1352,8 +1407,13 @@ Il a été tiré de ce cahier treize exemplaires sur
 whatman ainsi distribués: Le
 premier exemplaire de souche, exemplaire du gérant; nil
 É deuxième exemplaire de souche, exemplaire de l'ad- es
+ministrateur ;
 troisième exemplaire de souche, exemplaire de Pimprimeur; (13510
 dix exemplaires d'abonnement, numérotés de 1 à 10 à
+exemplaires d'abonnement.
+
+et huit exemplaires d'auteur numérotés a,
+exemplaires d'auteur.
 
 Tous nos exemplaires sur whatman sont numérotés
 à la presse et imprimés au nom du souscripteur; nos
@@ -1372,6 +1432,8 @@ Nos Cahiers sont édités par des souscriptions mensuelles régulières et par d
 
 la rédaction ni sur l'administration; ces fonctions
 
+« demeurent libres.
+
 Nos Cahiers paraissent par séries; une série paraît
 dans le temps d'une année scolaire, d'une année
 
@@ -1387,7 +1449,9 @@ Prix de l'abonnement, pour chaque série annuelle
 
 pendant le cours de cette série: A
 
-: naire.,......... Autres pays de l'Union postale uni-
+Paris, départements, Alsace-Lorraine, :
+
+naire.,......... Autres pays de l'Union postale universelle....... vingt-cinq francs
 
 Abonnement sur whatman... cent francs pour tous pays
 
@@ -1412,6 +1476,10 @@ dans l'ordre de l'arrivée, les numéros les plus bas venant
 numéro du tirage réservé à chacun des souscripteurs;
 
 Es l'édition sur whatman est strictement limitée au
+
+nombre d'exemplaires à chaque instant souscrit.
+
+RER Et DATE
 
 Pour tout changement d'adresse envoyer soixante
 centimes, six timbres de dix centimes.!

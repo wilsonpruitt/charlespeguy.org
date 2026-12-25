@@ -1819,6 +1819,8 @@ Au sommet du Nébo, la colonne de flamme
 Mit sur la bouche humaine une bouche de feu,
 Et l’âme vint au ciel dans le baiser de Dieu.
 
+MOÏSE
+
 Israël gémit, le front dans la cendre :
 « Le Juste n’est plus ! Qui nous conduira ? »
 La terre sanglota : « Les hommes vont descendre ! »

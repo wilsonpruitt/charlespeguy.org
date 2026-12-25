@@ -5,7 +5,7 @@ lang: fr
 title: Pour ma maison
 author: charles-peguy
 isAvertissement: false
-wordCount: 1967
+wordCount: 1911
 ---
 En janvier 1898 mon ami l'éminent historien Pierre
 Deloire publiait dans la Revue Socialiste, sous la rubrique ordinaire littérature et philosophie, un article que
@@ -19,6 +19,7 @@ dans le détail.
 Envisageons la presse au point de vue industriel. Sa matière première est le papier blanc, qu'elle transforme en
 feuilles imprimées. Souvent, les frais de la transformation
 dépassent le prix de vente du produit fabrique, et le bénéfice ne vient que des sous-produits, ainsi qu'il arrive pour
+beaucoup d'industries.
 En journalisme, le sous-produit, c'est la publicité.
 .… Contrairement à l'opinion courante, ce ne sont pas les
 journaux à bon marché qui ont le plus besoin des annonces
@@ -28,6 +29,7 @@ Parisien, journaux à un sou, gagnent sur leur papier. Par
 troisième cahier de la deuxième série
 contre, voici le compte d'exploitation du Figaro pour l'exercice 1896
 Total des recettes. Irma 4.543.468
+DÉPENSES
 Fabrication du journal: rédaction, papier, impression, affranchissement, ete.:.: 2.503.526
 Ainsi, Le Figaro, journal à trois sous, ne réalise même
 pas, sur la vente et l'abonnement, de quoi subvenir à la
@@ -41,6 +43,8 @@ nous passions au New-York Herald et à ses numéros du
 dimanche qui, pour cing sous, donnent soixante-qualre
 pages de grand format dont chacune contient autant de
 matières que: les quatre pages d'un journal parisien!
+
+Voilà done en France, en Angleterre, aux États-Unis,
 
 trois journaux en pleine prospérité, ne vivant que de la
 publicité. IL n'y à pas là, comme on le croit, un mal résultant du bas prix des journaux:
@@ -56,14 +60,14 @@ mal vient donc bien pour une grande part, comme
 les socialistes l'ont signalé, de ce que la presse, elle
 aussi, est soumise au régime de la concurrence
 bourgeoise: « La façon mercantile d'envisager les
-choses, arépondu M. Georges Renard, devait triompher, comme ailleurs, dans une société où tout se
+choses, arépondu M. Georges Renard, devait triompher, là comme ailleurs, dans une société où tout se
 vend et s'achète, où tout, depuis le bras jusqu'au
 cerveau de l'homme, est devenu marchandise. »
 
 Le mal vient, pour une grande part aussi, et
 l'Union pour Faction morale Y'a signalé plus vigoureusement que la plupart des autres consultés, de ce
 que la conscience publique est faussée parce que
-beaucoup de consciences individuelles sont faussées (x): « La source du mal est plus loin que où
+beaucoup de consciences individuelles sont faussées (x): « La source du mal est plus loin que là où
 la main de l'État peut atteindre; elle est dans les
 consciences. Espérons que celles-ci se reprendront
 et que le remède sortira de l'excès même du mal...
@@ -128,6 +132,7 @@ doit donner l'enseignement.
 Ce journal serait nourri par les socialistes; ceux-
 
 C'est-à-dire: tout article mercantile, et non, bien entendu, tout
+article rémunéré.
 
 (2) On pardonnera cette expression à l'inadvertance de notre ami.
 
@@ -153,6 +158,7 @@ complets et les pronostics des mêmes courses; on
 n'y verrait pas en première page des articles exacts
 contre les théâtres de passe et en quatrième page,
 fidèlement insérées, les communications de ces
+mêmes théâtres.
 
 Ce journal ne serait pas rédigé par des journalistes professionnels, mais par les hommes de chaque
 métier; les moissonneurs y parleraient du blé, les
@@ -162,6 +168,7 @@ de l'enseignement et les philosophes de la philosophie; on ne serait pas journal
 on disait, un honnête homme qui aurait un métier
 
 et qui, au besoin, écrirait de ce métier dans le
+journal.
 
 Ce journal serait exactement sincère, il n'embellirait jamais les faits, il n'embellirait jamais les
 espérances même.
@@ -227,7 +234,7 @@ l'administration sociale des choses, des biens: En
 effet, les hommes étant variés indéfiniment, ce qui
 est bon d'ailleurs, on ne peut pas organiser le gouvernement des hommes selon une exacte méthode
 scientifique; tandis que, les biens n'étant pas indéfiniment variés, on peut organiser selon une exacte
-méthode scientifique l'administration des biens.
+méthode scientifique l'administration des biens. Or
 la plupart des difficultés, des souffrances qui
 paraissent tenir au mauvais gouvernement des
 troisième cahier de la deuxième série

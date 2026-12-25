@@ -5,7 +5,7 @@ lang: fr
 title: Notre patrie
 author: charles-peguy
 isAvertissement: false
-wordCount: 19050
+wordCount: 18648
 sourceProvenance: "Wikisource (Notre_Patrie, status=proofread); pulled 2026-05-27"
 ---
 
@@ -67,7 +67,8 @@ Non pas vers qui chantent dans la mémoire, mais vers qui dans la mémoire sonne
 
 Vers qui chantent, si l’on veut, mais comme une chanson de marche, brutale et rythmée, non comme une mélodie, vers qui gueulent, vers qui déclament, vers qui hurlent, comme une chanson de route, comme une chanson de soldats ; je dirai plus : comme une chanson à soldats, ce qui est bon, pour un pacifiste en pied ; comme une chanson d’artilleurs à pied, qui au premier tiers de l’étape, font sonner le sol dur de la route, scandant de leurs lourdes bottes un refrain malencontreux.
 
-Singulier Hugo. Singulier comme ce peuple, dans ce peuple, qu’il représente éminemment. Pair de France. Vieux malin. La gloire de Notre-Dame, dans son œuvre, ce n’est pas seulement, ce n’est pas tant ce poème et ce roman, ce poème en prose en forme de roman de sa demi-jeunesse, que la persistance perpétuelle, que l’éternelle présence, dans toute cette œuvre, de ces deux tours dressées, du monument debout. Dans toute son œuvre, dans son imagination, dans sa vision perpétuelle, dans sa création même. Dans sa perpétuelle vision de Paris, de son Paris toujours présent. Dans toute son œuvre, jusqu’à la fin, jusqu’aux dernières œuvres, jusqu’à ces *Châtiments*, la plus ardente de ses œuvres, la plus grande peut-être et la plus forte, peut-être la seule sincère, absolument. Pour moi la gloire de Notre-Dame et la gloire de Hugo est beaucoup moins dans ce roman de demi-jeunesse en prose que dans la présence éternelle, apparente ou sous-entendue, réapparaissant brusquement, dans la réapparition brusque, dans l’inattendu profilement, dans la soudaine apparition des deux tours jumelles dans des poèmes comme ceux-ci, dans des œuvres où elles n’étaient point indiquées, si elles n’avaient pas été présentes éternellement ; *les Châtiments*, livre III, x, *l’Empereur s’amuse*, une *chanson* ; le refrain de cette chanson :
+Singulier Hugo. Singulier comme ce peuple, dans ce peuple, qu’il représente éminemment. Pair de France. Vieux malin. La gloire de Notre-Dame, dans son œuvre,
+là ce n’est pas seulement, ce n’est pas tant ce poème et ce roman, ce poème en prose en forme de roman de sa demi-jeunesse, que la persistance perpétuelle, que l’éternelle présence, dans toute cette œuvre, de ces deux tours dressées, du monument debout. Dans toute son œuvre, dans son imagination, dans sa vision perpétuelle, dans sa création même. Dans sa perpétuelle vision de Paris, de son Paris toujours présent. Dans toute son œuvre, jusqu’à la fin, jusqu’aux dernières œuvres, jusqu’à ces *Châtiments*, la plus ardente de ses œuvres, la plus grande peut-être et la plus forte, peut-être la seule sincère, absolument. Pour moi la gloire de Notre-Dame et la gloire de Hugo est beaucoup moins dans ce roman de demi-jeunesse en prose que dans la présence éternelle, apparente ou sous-entendue, réapparaissant brusquement, dans la réapparition brusque, dans l’inattendu profilement, dans la soudaine apparition des deux tours jumelles dans des poèmes comme ceux-ci, dans des œuvres où elles n’étaient point indiquées, si elles n’avaient pas été présentes éternellement ; *les Châtiments*, livre III, x, *l’Empereur s’amuse*, une *chanson* ; le refrain de cette chanson :
 
 Sonne aujourd’hui le glas, bourdon de Notre-Dame,  
 Et demain le tocsin !  
@@ -241,6 +242,8 @@ Sous les sombres canons crachant des jets de soufre,
 Voyait, l’un après l’autre, en cet horrible gouffre,  
 Fondre ces régiments de granit et d’acier.  
 Comme fond une cire au souffle d’un brasier.
+
+NE STATE
 
 Ils allaient, l’arme au bras, front haut, graves, stoïques,  
 Pas un ne recula. Dormez, morts héroïques !  
@@ -504,7 +507,8 @@ Par l’écho répétés, semblaient des cris de deuil.
 
 Quelle peine, hein ; quels travaux ; quel travail ; quels grincements de lime ; quelle recherche des mots, qui ne viennent pas, de tous les mots, des épithètes, qui manquent, qui ratent immanquablement. Sacristie et métaphore. Comme tout cela était moisi, pourri de littérature. *1823*, il avait vingt-et-un ans. Il a gagné, depuis. Il n’a pas volé sa gloire, celui-là.
 
-Mais débarbouillons-nous. Tout a une fin. Avant de remonter, parmi ce peuple qui se disperse, avant de remonter par les ponts boulevard Saint-Michel et jusqu’à la rue de la Sorbonne, où le travail négligé nous attend, débarbouillons-nous de tous ces essais, lavons-nous la mémoire de tous ces mauvais vers. Avant de rompre, récitons-nous de ces vers définitifs, définitivement réussis. Prenons-les parmi les poèmes réussis correspondants. Je veux dire correspondant aux poèmes d’essai que nous avons essuyés.
+Mais débarbouillons-nous. Tout a une fin. Avant de remonter, parmi ce peuple qui se disperse, avant de pu
+remonter par les ponts boulevard Saint-Michel et jusqu’à la rue de la Sorbonne, où le travail négligé nous attend, débarbouillons-nous de tous ces essais, lavons-nous la mémoire de tous ces mauvais vers. Avant de rompre, récitons-nous de ces vers définitifs, définitivement réussis. Prenons-les parmi les poèmes réussis correspondants. Je veux dire correspondant aux poèmes d’essai que nous avons essuyés.
 
 Napoléon le tenait si bien. Il était si hanté de ce nom et de cette image de Napoléon que Napoléon lui sert de calendrier. Et quel calendrier. Pour quelle date. Pour la date la plus importante de l’histoire universelle, qui est la date de la naissance de Victor Hugo : *les Feuilles d’automne*, I *Data fata secutus, devise des Saint-John*, \[qu’est-ce que c’est que les Saint-John ?\]
 
@@ -719,6 +723,7 @@ Comme tout le monde j’étais rentré à Paris le matin neuf heures ; comme to
 Si ces cahiers n’étaient pas les cahiers, c’est-à-dire s’ils étaient une revue comme toutes les revues, et si je me proposais d’écrire un article comme on en écrit pour toutes les revues, touchant à la fin de ce premier cahier que j’ai pu faire, ce serait ici le commencement de mentir ; ayant à parler d’un événement aussi capital, j’emprunterais le langage noble, le grand style, je m’exciterais ; mais nous nous sommes précisément institués pour donner, autant que nous le pourrions, des notations exactes, scrupuleuses, patientes.
 
 Nous étions donc venus à Paris débarrassés tout de même un peu des soucis antérieurs ; le roi était parti, en bon état ; c’était un gros souci de moins ; il ne restait plus qu’un monde connu, le monde exploré des soucis quotidiens, le monde ennemi et parent des soucis familiers.
+liers.
 
 Comment en l’espace d’un matin tout le monde, j’entends tout le monde ainsi dénombré, sut que la France était sous le coup d’une invasion allemande imminente, c’est ce que je veux d’abord noter.
 

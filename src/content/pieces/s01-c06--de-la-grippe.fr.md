@@ -5,7 +5,7 @@ lang: fr
 title: De la grippe
 author: charles-peguy
 isAvertissement: false
-wordCount: 11558
+wordCount: 11621
 ---
 Le lendemain dans l'après-midi—et il y a de cela déjà
 
@@ -17,9 +17,9 @@ peu mieux, Mais j'avais toujours des essoufllements qui
 m'inquiétaient. Ces essoufilements pouvaient présager
 la rechute légère que j'eus depuis.
 
-— Citoyen malade, nous avons hier oublié le prin-
+— Citoyen malade, nous avons hier oublié le principal. —
 
-— Cela n'est pas étonnant, citoyen docteur: presque
+Cela n'est pas étonnant, citoyen docteur: presque
 toujours on oublie ainsi le principal.
 
 — J'ai oublié de vous demander pourquoi vous pensiez à vous guérir?
@@ -66,8 +66,9 @@ une souflrance à beaucoup.
 — J'aurais de la peine réciproquement si je m'étais
 représenté que la mort consistait sans doute à quitter
 les survivants. Mais je n'arrivais pas à me donner cette
+représentation. —
 
-— C'est un défaut de l'imagination.
+C'est un défaut de l'imagination.
 
 — Je pensais très vivement au contraire que je
 laisserais inachevées plusieurs entreprises que jai
@@ -79,14 +80,14 @@ savez que je mets tous mes soins.
 intéressez à ce que vous faites.
 
 — Cela prouve surtout que je le travaille. Je ne vous
-le dirais pas aussi brutalement si on ne me l'avait sévè-
+le dirais pas aussi brutalement si on ne me l'avait sévèrement reproché. —
 
-— Vous auriez tort: on doit toujours dire brutalement.
+Vous auriez tort: on doit toujours dire brutalement.
 
 — Un abonné assez éventuel.
-— Qu'entendez-vous par?
+— Qu'entendez-vous par? là —
 
-— J'entendais un abonné qui sans doute s'affermira.
+J'entendais un abonné qui sans doute s'affermira.
 Cet abonné m'a fait des cahiers une critique sévère et
 dont j'ai usé. Il m'a reproché que mon style était voulu.
 
@@ -105,14 +106,17 @@ Laissons ces plaisanteries. Je ne prétends pas que le
 
 travail puisse rien tirer du néant, du moins le travail
 humain, et c'est le seul que je connaisse. Maïs je n'ai
-jamais rien de sérieux que l'auteur n'eût pas travaillé. Les romantiques encore nous ont abrutis là-
+jamais rien vu de sérieux que l'auteur n'eût pas travaillé. Les romantiques encore nous ont abrutis là-
+dessus. —
 
-— Quels romantiques? Vous avez un mot violent.
+Quels romantiques? Vous avez eu un mot violent.
 
 — Ne croyez pas, docteur, que je cherche des mots
 non grossiers pour qualifier une influence grossière.
 
-— Les prosateurs et les poèles romantiques français,
+— Quels romantiques ? —
+
+Les prosateurs et les poèles romantiques français,
 les seuls que j'ai lus. J'en ai fait mes ennemis personnels. Un jour je vous dirai pourquoi. Pour aujourd'hui
 
 je retiens seulement qu'ils ont puissamment contribué,
@@ -197,8 +201,9 @@ ne dis plus rien. Le souci que j'avais de l'immortalité
 individuelle, et qui selon les événements de ma vie a
 beaucoup varié, me reste. Mais l'attention que je donnais à ce souci a beaucoup diminué depuis que le
 souci de la mortalité, de la survivance et de l'immortalité sociale a grandi en moi. Pour l'immortalité aussi je
+suis devenu collectiviste. —
 
-— On ne peut se convertir sérieusement au socialisme sans que la philosophie et la vie et les sentiments
+On ne peut se convertir sérieusement au socialisme sans que la philosophie et la vie et les sentiments
 les plus profonds soient rafraîchis, renouvelés, et, pour
 garder le mot, convertis.
 
@@ -239,14 +244,15 @@ tissu la formule entièrement fausse et plusieurs fois
 nous y subissons la certitude entièrement vraie. Mais la
 
 certitude même y laisse place à la défiance. Écoutez. Je
+lis presque au hasard .…
 
-.… Le nombre des corps célestes où la vie peut se développer à un moment donné est, sans doute, dans une
+Le nombre des corps célestes où la vie peut se développer à un moment donné est, sans doute, dans une
 proportion infiniment petite avec le nombre des corps
 existants. La terre est peut-être à l'heure qu'ilest, dans
 des espaces presque sans bornes, le seul globe habité.
 Parlons d'elle seule. Eh bien, un but comme celui dont
 vous venez de parler est au-dessus de ses forces. Ces
-mots d'omnipotence et d'omniscience doivent être laissés à la scolastique. L'humanité a un commencement; elle aura une fin. Une planète comme la nôtre n'a
+mots d'omnipotence et d'omniscience doivent être laissés à la scolastique. L'humanité a eu un commencement; elle aura une fin. Une planète comme la nôtre n'a
 dans son histoire qu'une période de température où elle
 est habitable; dans quelques centaines de milliers d'années, on sera sorti de cette période. La Terre sera probablement alors comme la Lune, une planète épuisée,
 ayant accompli sa destinée et usé son capital planétaire,
@@ -258,9 +264,10 @@ susceptible d'en être tiré; mais elle mourra, et, croyezle, elle mourra, comme
 de Théman, « avant d'avoir atteint la sagesse ».
 
 — Je reconnais, docteur, et je ressens cette sérénité.
+Mais Renan. —
 
-— Il ne s'agit pas de Renan, mon ami. Voyez sa pré-
-.… Je me résigne d'avance à ce que l'on m'attribue
+Il ne s'agit pas de Renan, mon ami. Voyez sa préface .…
+Je me résigne d'avance à ce que l'on m'attribue
 
 directement toutes les opinions professées par mes
 interlocuteurs, même quand elles sont contradictoires.
@@ -273,8 +280,9 @@ divers de la certitude, de la probabilité, du rêve, les
 côtés successifs d'une pensée libre; aucun d'eux n'est
 un pseudonyme que j'aurais choisi, selon une pratique
 familière aux auteurs de dialogues, pour exposer mon
+propre sentiment. —
 
-— J'entends, docteur; et je n'adresserai ma réponse
+J'entends, docteur; et je n'adresserai ma réponse
 qu'à ce philosophe Euthyphron, cet homme au sens
 droit, qui, dansles premiers jours du mois de mai 1871...
 
@@ -319,7 +327,7 @@ sous la sérénité imposante et charmeuse des mots,
 sous la savante impartialité de la proposition, quelle
 présomptueuse autorité de commandement, quelle
 usurpation, conduisant à quelles tyrannies! Nous )
-n'avons jamais de plus grand ennemi que ce Théophraste, qui se promenait à Versailles, sinon le Versaillais qui se promena le troisième jour avec eux,
+n'avons jamais eu de plus grand ennemi que ce Théophraste, qui se promenait à Versailles, sinon le Versaillais qui se promena le troisième jour avec eux,
 Théoctiste, celui qui fait la fondation de Dieu. Les réactionnaires les plus dangereux n'ont jamais prononcé sur
 tout ce que nous aimons, sur tout ce que nous préparons,
 
@@ -330,15 +338,17 @@ suffit pas de sous-intituler un dialogue Probabilités ou
 
 . Réves: il convient que l'incertitude réside au cœur des
 probabilités, et que l'improbabilité réside au cœur des
-— N'oublions pas l'Avenir de la Science. Renan l'annonce lui-même en note: « Je publierai plus tard un
+rêves. —
+N'oublions pas l'Avenir de la Science. Renan l'annonce lui-même en note: « Je publierai plus tard un
 essai, intitulé l'Avenir de la Science, que je composai
 en 1848 et 1849, bien plus consolant que celui-ci, et qui
 plaira davantage aux personnes attachées à la religion
 démocratique. La réaction de 1850-51 et le coup d'État
 
 m'inspirèrent un pessimisme dont je ne suis pas encore
+guéri. » —
 
-— Je ne crains pas beaucoup que M. Jules Roche ait -
+Je ne crains pas beaucoup que M. Jules Roche ait -
 fait campagne au Figaro contre le socialisme. Je crains
 un peu plus que Macaulay intervienne au débat. Mais
 
@@ -354,8 +364,9 @@ peuple avec son superficiel jugement d'école primaire
 et ses idées de magister de village. »
 
 — Il me paraît certain que ce Théophraste ingénieux n'avait pas imaginé l'affaire Dreyfus, ni connu
+Duclaux. —
 
-— Considérons seulement comme une probabilité
+Considérons seulement comme une probabilité
 qu'il n'avait pas imaginé cette malheureuse affaire. Je
 ne lui en fais pas un reproche, mais je lui ferais
 volontiers un reproche, ayant oublié d'imaginer cette
@@ -404,7 +415,8 @@ morts collectives? Il vaut mieux faire ce que l'on fait.
 — Pas encore, citoyen, je veux dire tout ce que je
 veux dire à ce M. Théophraste. Et que ne dirai-je pas
 à son ami M. Théoctiste. Écoutez un peu, docteur, ce
-« En somme, la fin de l'humanité, c'est de produire
+qu'il me dit «
+En somme, la fin de l'humanité, c'est de produire
 
 des grands hommes; le grand œuvre s'accomplira par la
 science, non par la démocratie. Rien sans grands
@@ -442,9 +454,9 @@ j'avais eue la veille. Le docteur ne me fit pas ses compliments.
 peine essayé d'éclaircir le tout premier commencement
 de votre chute, et vous me faites une rechute. On m''a-
 vait bien dit que vous allez toujours trop vite. Vous
-n'attendez jamais les enregistrements ni les expli-
+n'attendez jamais les enregistrements ni les explications. —
 
-— Pardonnez-moi, docteur, et supposons que je ne
+Pardonnez-moi, docteur, et supposons que je ne
 suis pas retombé. Ainsi nous continuerons Ce que nous
 avons commencé, comme si de rien n'était. La Petite
 mars, nous a donné l'allocution attendue. Devonsnous la relire ici-même ou devons-nous la garder pour
@@ -458,7 +470,7 @@ vous le voulez bien, celles qui sont nées glorieuses pour
 
 — Lisons donc. Et entendons
 
-Hier, dans l'après-midi, a lieu, sous la présidence d'Anatole
+Hier, dans l'après-midi, a eu lieu, sous la présidence d'Anatole
 France, la fête inaugurale de l'Université populaire du premier et
 du deuxième arrondissement.,
 
@@ -466,6 +478,7 @@ Le préau de l'école de la rue Etienne-Marcel était trop étroit pour
 contenir tous les assistants, qui débordaient dans la cour. Les
 citoyens Allemane et Jaurès ont prononcé des discours très applaudis. Nous sommes heureux de donner le texte complet de l'allocution
 d'Anatole France, dont les principaux passages ont été acclamés
+Citoyens,
 
 En poursuivant sa marche lente, à travers les obstacles, vers la conquête des pouvoirs publics et des forces
 sociales, le prolétariat a compris la nécessité de mettre
@@ -502,6 +515,7 @@ sont pénibles et parfois malfaisantes et cruelles, à ce
 point qu'on voit, sous l'empire de l'ignorance, Les plus
 honnêtes gens devenir criminels par devoir. L'histoire
 des religions nous en fournit d'innombrables exemples
+sacrifices humains, guerres religieuses, persécutions,
 moins de la méchanceté des hommes que de leur insanité. Si l'on réfléchit sur les misères qui, depuis l'âge des
 cavernes jusqu'à nos jours encore barbares, ont accablé la malheureuse humanité, on en trouve presque
 toujours la cause dans une fausse interprétation des
@@ -551,7 +565,7 @@ Je l'ai fait avec joie et en aussi peu de mots que possible. J'aurais considér�
 vous de retarder, füt-ce d'un instant, l'heure où vous
 entendrez la grande voix de Jaurès.
 
-— Nous n'avons pas entendu la grande voix de Jaurès, mais nous avons de lui, le même jour, un article
+— Nous n'avons pas entendu la grande voix de Jaurès, mais nous avons eu de lui, le même jour, un article
 bref et significatif
 Elles se multiplient à Paris, et les prolétaires assistent
 
@@ -564,6 +578,7 @@ et de lumière; et si limités que soient ses loisirs, si
 accablé que soit son esprit de toutes les lassitudes du
 corps, il ne veut pas attendre l'entière transformation
 sociale pour commencer à penser. Il sait que ce commencement de savoir l'aidera dans son grand effort d'é-
+révolutionnaire.
 
 Ce n'est pas seulement dans l'interprétation de l'univers naturel, c'est dans l'interprétation de l'univers
 social que le prolétariat, selon le conseil excellent
@@ -616,7 +631,7 @@ commencement de Révolution.
 surtout venues de Jaurès. Mais laissons cela. Nous
 reparlerons de l'action socialiste. Nous reparlerons de
 l'unité socialiste. J'ai relu attentivement, depuis la dernière conversation que nous avons eue, les Dialogues
-philosophiques. J'ai aussi Caliban. Je m'en tiens à ce
+philosophiques. J'ai lu aussi Caliban. Je m'en tiens à ce
 que nous avons dit.
 
 — Vous avez raison. Il conviendrait de commenter
@@ -636,8 +651,9 @@ souples et moins merveilleux. Ils réconcilieraient
 presque avec les manies scolastiques. Ils réconcilient
 à avec tous les échafaudages de Kant. Ils font aimer plus
 que jamais les bonnes habitudes scolaires des honnêtes professeurs de philosophie. Et même ils feraient
-aimer les gens qui ont souci de bGralipton. Et ils
-— Vous parlez de Kant, mon ami: quelle ignorance
+aimer les gens qui ont eu souci de bGralipton. Et ils
+feraient pardonner aux jésuites leurs —
+Vous parlez de Kant, mon ami: quelle ignorance
 — voulue — ou quelle méconnaissance des frontières
 kantiennes, frontières non revisées pourtant, et frontières sans doute inrevisables. Tout comme l'auteur,
 ayant inscrit Probabilités au fronton du second dialogue et Réves au fronton du troisième, a négligé un
@@ -679,7 +695,7 @@ Je m'attache au présent. Il en vaut la peine. Je ne travaillais pas dans la pre
 
 quinzaine de mai 1871. Comment l'aurais-je fait, si je
 
-n'étais pas? Je travaille dans les misères du présent.
+n'étais pas? né Je travaille dans les misères du présent.
 
 Mais quand on se fonde sur l'immensité des rêves éternels pour démolir ma prochaine socialisation des moyens
 
@@ -762,8 +778,9 @@ humanités meurent? Une humanité réussira. » Quittons,
 docteur, je vous en prie, quittons la morale astronomique, et soyons révolutionnaires. Préparons dans le
 présent la révolution de la santé pour l'humanité présente. Cela est beaucoup plus sûr, Travaillons. En vérité, je vous le dis, ce Théophraste et ce Théoctiste sont
 parmi nos plus grands et nos plus redoutables ennemis. Tous les deux ils sont de grands détendeurs de
+courages. —
 
-— On peut et on doit relâcher les courages qui
+On peut et on doit relâcher les courages qui
 seraient tendus contre la justice et contre la vérité.
 J'admets que l'on soit détendeur de courages, que ce
 soit un métier. Mais je n'admets pas que l'on séduise
@@ -798,6 +815,7 @@ de sérénité comme un vieillard qui a parfait son
 âge. Aucun de ses camarades, aucun de ses amis,
 quels que fussent déjà nos sentiments divergents, n'omettait de l'admirer, de l'aimer. Il avait évidemment
 pour la vie et la mort des sentiments tout à fait étrangers aux sentiments que j'ai, que j'avais ces jours-ci.
+étant malade.
 à — Et que vous ne m'avez pas dit.
 — J'y viendrai. Aucun de nous qui n'admirât cette
 singulière et laïque santé des sentiments au déclin de
@@ -805,11 +823,12 @@ sa vie ordinaire et patiente.
 — Cette admirable soumission patiente, cette admirable conformation consciente ne serait pas sans doute
 aussi rare parmi nous si l'invasion des sentiments
 chrétiens ne lui avait rapidement substitué la soumission fidèle. Comparez la Prière pour demander à Dieu
-le bon usage des maladies avec la résonance de cer-
-— Je ne sais pas d'histoire, docteur. Je ne connais
+le bon usage des maladies avec la résonance de certaines —
+Je ne sais pas d'histoire, docteur. Je ne connais
 pas l'histoire de l'invasion chrétienne au cœur du monde
-— Au cœur de la Ville et du Monde. Comparez seulement ces textes authentiques, la Prière au Manuel.
-Avez-vous analyser les sentiments, étrangers
+ancien. —
+Au cœur de la Ville et du Monde. Comparez seulement ces textes authentiques, la Prière au Manuel.
+Avez-vous pu analyser les sentiments, étrangers
 vous, que votre ami avait sur la vie et la mort. Je suis
 assuré que ces sentiments étaient apparentés aux sentiments stoïciens.
 — Je pourrais les analyser, docteur, mais non pas
@@ -897,7 +916,7 @@ complaisance, quelle facilité à la mort, comme une complicité. Vous avez tell
 qui n'en ont point cette peur vous paraissent en avoir
 le désir. La position de ce chrétien géomètre était, comme
 il convient, rigoureusement exacte. Avez-vous cette
-petite édition des Pensées où vous avez le texte?
+petite édition des Pensées où vous avez lu le texte?
 Merci. Vie de Blaise Pascal, par madame Perier (Gilberte Pascal), sœur aînée de Pascal, —
 
 — Histoire un peu favorable
@@ -961,7 +980,7 @@ qu'il ne s'y trouvât du péril; mais comme il ne pouvait
 pas aussi, en conscience, refuser le secours que des personnes lui demandaient, il avait trouvé un remède
 cela. Il prenait dans les occasions une ceinture de fer
 
-pleine de pointes, il la mettait à sur sa chair, et
+pleine de pointes, il la mettait à nu sur sa chair, et
 lorsqu'il lui venait quelque pensée de vanité, ou qu'il
 prenait quelque plaisir au lieu où il était, ou quelque
 chose semblable, il se donnait des coups de coude pour
@@ -971,7 +990,7 @@ les derniers temps de sa vie, où il était dans des douleurs continuelles, parc
 il était contraint de demeurer sans rien faire et de
 s'aller promener; il était dansune continuelle crainte que
 ce manque d'occupation ne le détournât de ses vues.
-Nous n'avons toutes ces choses qu'après sa mort, et
+Nous n'avons su toutes ces choses qu'après sa mort, et
 par une personne de très grande vertu qui avait beaucoup de confiance en lui, à qui il avait été obligé de le
 dire pour des raisons qui la regardaient elle-même. » Cette rigueur qu'il exerçait sur lui-même était tirée
 de cette grande maxime de renoncer à tout plaisir, sur
@@ -993,7 +1012,7 @@ langueur. Ce n'était pas proprement une maladie qui
 fût venue nouvellement, mais un redoublement des
 grandes indispositions où il avait été sujet dès sa jeunesse. Mais il en fut alors attaqué avec tant de violence,
 qu'enfin il y a succombé; et, durant tout ce temps-là, il
-n'a en tout travailler un instant à ce grand ouvrage
+n'a pu en tout travailler un instant à ce grand ouvrage
 qu'il avait entrepris pour la religion, ni assister les personnes qui s'adressaient à lui pour avoir des avis,
 ni de bouche ni par écrit, car ses maux étaient si grands,
 qu'il ne pouvait les satisfaire, quoiqu'il en eût un grand
@@ -1058,7 +1077,8 @@ prenait une médecine volontairement, après qu'on avait
 été averti qu'elle était mauvaise, et qu'il n'y avait que
 la violence ou la surprise qui dussent produire cet effet.
 C'est en cette manière qu'il travaillait sans cesse à la
-— Je passe pour aujourd'hui le témoignage que madame Perier nous a donné de la pauvreté, de la pureté,
+mortification. » —
+Je passe pour aujourd'hui le témoignage que madame Perier nous a donné de la pauvreté, de la pureté,
 de la charité, le service du roi, la simplicité.
 « Je tâche tant que je puis d'abréger; sans cela j'aurais bien des particularités à dire sur chacune des
 choses que j'ai remarquées: mais comme je ne veux
@@ -1128,7 +1148,7 @@ Il disait encore au plus fort de ses douleurs, quand on
 
 s'afiligeait de les lui voir souffrir: Ne me plaignez
 point; la maladie est l'état naturel des chrétiens, parce
-qu'on est par comme on devrait toujours être, dans
+qu'on est par là comme on devrait toujours être, dans
 la souffrance des maux, dans la privation de tous les
 
 biens et de tous les plaisirs des sens, exempt de toutes
@@ -1244,6 +1264,7 @@ après ses convulsions le reprirent, qui ne le quittèrent
 plus, et qui ne lui laissèrent pas un instant de liberté
 d'esprit: elles durèrent jusqu'à sa mort, qui fut vingtquatre heures après, le dix-neuvième d'août mil six cent
 soixante-deux, à une heure du matin, âgé de trente-neuf
+ans deux mois. »
 
 Quand le docteur eut fini de me lire tout ce qu'il avait
 librement choisi dans l'histoire de la vie et de la mort

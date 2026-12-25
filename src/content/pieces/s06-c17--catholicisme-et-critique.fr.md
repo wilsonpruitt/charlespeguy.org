@@ -5,7 +5,7 @@ lang: fr
 title: Catholicisme et critique
 author: paul-desjardins
 isAvertissement: false
-wordCount: 34897
+wordCount: 28237
 ---
 Il est impossible de suivre honnêtement le mouvement littéraire, le mouvement d'art, le mouvement
 politique et-social si l'on n'est pas abonné aux Cahiers
@@ -16,6 +16,7 @@ il suffit d'envoyer un mandat de trois francs cinquante
 à M. André Bourgeois, administrateur des cahiers,
 6, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement. On recevra en spécimens six cahiers
+de la deuxième, de la troisième et de la quatrième
 
 Pour savoir ce qui a paru dans les cinq premières
 séries des cahiers, 1900-1904, envoyer un mandat de
@@ -58,6 +59,8 @@ cahiers, il suffit d'envoyer un mandat de cinq francs
 8, rue de la Sorbonne, rez-de-chaussée, Paris, cinquième
 arrondissement: on recevra en retour le catalogue
 analytique sommaire, 1900-1904, de nos cinq premières séries
+mières séries.
+
 Ce catalogue a été justement établi pour donner,
 autant qu'il se pouvait, une image en bref, un raccourci,
 une idée, abrégée, mais complète, de nos éditions antérieures et de nos cinq premières séries; tout y est classé
@@ -81,11 +84,11 @@ réparation et tardif honneur
 Êtes-vous curieux de savoir si une pure idée, spéculation métaphysique, notion d'astronomie, d'histoire, de
 philologie, peut à la fin produire dans une société vivante des déplacements de force?.. A quelles conditions, par quelles transformations elle le peut? Essayezvous de mesurer jusqu'où va, où échoue cette eflicacité
 dynamique de l'idée pure? Un appareil excellemment
-démonstratif pour une telle enquête est l'Église chré-
+démonstratif pour une telle enquête est l'Église chrétienne catholique.
 
 Il n'est théorie si abstraite que cette Église ne l'ait
 fait aboutir à un effet de vouloir et d'acte. L'ontologie
-d'Aristote n'avait rien dans le monde, malgré tout
+d'Aristote n'avait rien pu dans le monde, malgré tout
 ce qu'a bouleversé l'élève d'Aristote: mais, l'Église se
 l'étant plus tard assimilée, cette même ontologie a remué des foules, provoqué des groupements, des guerres,
 des chutes de domination. Voici que le concept inerte
@@ -112,13 +115,14 @@ qu'il est, comme clerc, personne privilégiée, — ne peut
 expliquer les allégories du Quatrième Évangile sans
 produire des alarmes, des scandales, des exorcismes,
 des consternations et, peut-être, une scission dans la
+catholicité.
 
 Vous voyez à quelle condition une idée pure engrène
 sur les mobiles d'un groupe d'hommes, à condition
 qu'elle devienne impure un peu: un caractère d'obligation s'y ajoutant, pour commander ou pour défendre,
 un espoir de bonheur s'y mêlant, récompense de l'adhésion. Mais, réciproquement, observez comme les mobiles du groupe, à partir du moment où la question
 spéculative est devenue sociale, réagissent sur l'idée,
-en la déviant, en détournant de pousser à bout avec
+en la déviant, en détournant de là pousser à bout avec
 l'inflexibilité permise à une logique de solitaire. Le
 
 peuple chrétien pèse sur la théologie chrétienne. Action
@@ -129,7 +133,7 @@ Cette socialisation pathétique des idées, l'Église l'a
 opérée vingt fois, cent fois, sans cesse, pendant la période d'organisation du dogme, laquelle s'est close, en
 Orient, par saint Jean Damascène, et dans notre Occident, à l'époque de Charlemagne.Maintenant, après tant
 desiècles de simple et paisible conservation de l'acquis,
-après Trente, après le Vatican, quelle idée neuve introduite dans le catholicisme ébranlerait encore la sensibilité 2... On a parler, quelque temps, de dériver
+après Trente, après le Vatican, quelle idée neuve introduite dans le catholicisme ébranlerait encore la sensibilité 2... On a pu parler, quelque temps, de dériver
 dans la philosophie catholique le criticisme de Kant,
 comme autrefois fut capté le néo-platonisme; on parle
 à présent Qutiliser » Auguste Comte ou Darwin, ou,
@@ -158,6 +162,7 @@ d'opposer la passion ancienne à la spéculation neuve.
 Son énergie éliminatoire est toujours vivace. Vous le
 voyez tout d'un coup par cette grande « affaire Loisy
 — qui n'est pas un accident impromptu, puisque c'est
+affaire Richard Simon » reprise après deux cents
 ans; mais la reprise est plus forte et plus large, parce
 que si la passion, dans la catholicité, est demeurée la
 même en faveur de ce qu'on veut qui soit, la constance
@@ -177,6 +182,7 @@ de savoir si le catholicisme, dans un avenir prochain,
 du public, qui orientent les autres, ou bien parmi l'innocent public des Croix et les miraculés de la grotte.
 L'Église en est présentement à cette bifurcation, angoissante pour les fidèles qui comprennent, extrêmement
 intéressante pour le simple témoin. Car d'observer si le
+christianisme catholique, forme probablement unique
 où nous puissions, en Occident, en France, réaliser une
 cité des esprits, glisser à la superstition populaire,
 ou bien remonter à la vie intellectuelle originale, —
@@ -217,6 +223,7 @@ psychologiquement, assez bien, mais n'est pas embarqué à son bord. Je veux dir
 faits avec la persuasion arrêtée qu'ils s'enchaïînent, et
 sans aller puérilement accuser les acteurs individuels,.
 — comme s'ils n'étaient pas tenus par des nécessités
+antérieures irrésistibles.
 
 Je revois encore le geste d'abomination de Ton XIII,
 de sa fine maïn coupante, quand ce mot « les radicaux »
@@ -360,7 +367,7 @@ pape, la compréhension que les catholiques se sont
 faite de la Bible à tout de même avancé quelque peu.
 Depuis que le pieux géologue Marcel de Serres rallia
 les catholiques instruits à l'opinion que Moïse, auteur
-certain de la Genèse, est 3562 ans avant le jour où
+certain de la Genèse, est né 3562 ans avant le jour où
 lui-même écrit (1838), et qu'il a connu par des ouï-dire
 suffisamment sûrs les origines de l'humanité, moins de
 quarante ans se passent, et le baron Frédéric de
@@ -423,11 +430,12 @@ pourra, ne rien entendre, ne rien voir de neuf. Entraînée
 sur une pente rapide par l'élan de toutes les sciences,
 
 l'Église a passé ces dernières cent années à serrer les
+freins désespérément.
 
 Il ne sert de rien de prétendre qu'on voit cependant,
 sous la soutane, plusieurs bons érudits capables d'établir un cartulaire, quelques historiens diligents, trois ou
 quatre canonistes et liturgistes compétents, un excellent
-latiniste, un phonétiste original, afin de conclure de
+latiniste, un phonétiste original, afin de conclure de là
 que l'Église favorise les sciences. Car il serait à démontrer que l'Église a formé ceux-ci, les a suscités et aidés,
 plutôt que gênés, dans ce beau labeur scientifique dont
 elle se pare. Son attitude vraie à l'égard de la science
@@ -436,7 +444,7 @@ elle a fait la police, comme elle le pouvait, des publications qui sont un outra
 les milliers de livres qu'elle a interdits, il faudrait
 examiner si, officiellement, elle en a discrédité un seul
 pour ce seul tort que l'exactitude et la probité scientifique
-y sont blessées. C'est ce qui marque le niveau.
+y sont blessées. C'est là ce qui marque le niveau.
 
 Mais les apologistes tirent avantage des institutions
 de science qui ont été, depuis un siècle, ouvertes aux
@@ -456,7 +464,7 @@ Vollot, de 1862 à 1864, montrent en quel délaissement se
 sont COnsumés les prêtres désireux de véracité sérieuse.
 On s'aflige à supputer la levée d'hommes que l'Église
 du dix-neuvième siècle, avec son admirable personnel de
-célibataires pauvres, eût fournir au ministère scientifique.. Il faut avouer que la tradition, en France,
+célibataires pauvres, eût pu fournir au ministère scientifique.. Il faut avouer que la tradition, en France,
 des Mabillon et des Richard Simon ne s'est pas soutenue.
 Quelle est donc cette entrave, plus forte au dix-neuvième siècle, par laquelle la très grande majorité des
 clercs et des laïcs pieux est arrêtée, alors qu'il leur suffirait de réfléchir honnêtement sur la tradition, à l'aide
@@ -486,7 +494,7 @@ compromettre avec des bibliothécaires qui se croient
 des géants et qui vous croient des Pygmées parce qu'ils
 sont plus forts que vous dans la science des livres et des
 manuscrits, qui est la plus facile et la plus insignifiante
-de toutes. Jai des personnages illustres qui ont fait
+de toutes. Jai vu des personnages illustres qui ont fait
 très mauvaise figure pour avoir voulu raisonner avec
 ces bibliographes.. » Cet air supérieur dont on décline
 la discussion des faits est mis à la mode dans la catholicité par les émigrés, les apologistes gentilshommes,
@@ -628,7 +636,7 @@ professeur rendu à ses études en marqua sa gratitude à
 ses supérieurs ecclésiastiques, dans la préface de son
 édition: Ils m'ont accordé pour ce travail bien des
 facilités, dit-il, et notamment le loisir relatif sans lequel
-je n'aurais le conduire au point où il est arrivé. »
+je n'aurais pu le conduire au point où il est arrivé. »
 
 A M. Loisy les « facilités » du même genre ont été
 dispensées plus prodiguement encore. Lui aussi vit son
@@ -702,6 +710,7 @@ trait; on jurerait que l'auteur défend la cause d'un
 autre, ou plutôt ne défend rien et s'égaye en simple
 spectateur. C'est Montalte épiloguant sur une controverse, où pourtant se joue son repos à lui. Pour
 mieux considérer les aspects multiples de la question,
+Loisy s'adresse à sept correspondants divers. Ailleurs,
 comme l'a fait Richard Simon, il use de pseudonymes
 successifs; tantôt il est M. Isidore Després, tantôt Firmin, docteur en théologie, ou Jean Lataix, etc. Sans
 doute cette diversité de visages est précaution; mais
@@ -715,6 +724,7 @@ Récits de la Passion furent pendant deux ans, avec
 
 catholicisme et critique
 ceux de M. Bergson au Collège de France, la plus complète satisfaction que pussent se procurer, à Paris, les
+amateurs d'intelligence pure.
 Cependant ce qu'il apportait de sa petite chambre de
 . Bellevue devant son auditoire compact de la Sorbonne,
 c'est une pensée formée et formulée dans la solitude. Et
@@ -778,6 +788,7 @@ mettre d'accord avec le théologien: dans le débat sur
 la vérité surnaturelle et a priori des Écritures, distinction du point de vue de l'historicité exacte, qui n'est ni
 défendable, ni même intelligent, pour la grande majorité des récits (par exemple pour ceux de la Création,
 du Déluge, et des actes ou paroles de Jésus dans l'évangile de Jean) — et du point de vue de la vérité doctrinale, psychologique, humaine, qu'il faut préserver
+scrupuleusement ;
 Une théorie explicative des faits que la critique!
 dégage, théorie d'un Développement religieux continu,
 
@@ -823,7 +834,7 @@ plus, et comme confiance elle est nulle, — tant qu'on
 catholicisme et critique
 n'ose point soumettre à cette observation, à cette
 preuve, les documents réputés les plus graves, et qui
-soutiennent tous les autres. ceci est justement l'entreprise de M. Loisy. Tranquillement, il a traité la
+soutiennent tous les autres. Or ceci est justement l'entreprise de M. Loisy. Tranquillement, il a traité la
 Genèse et Job en philologue; il traite en philologue les
 Évangiles. Non content d'en déblayer le texte, il en
 démêle les sources, le mode de composition, la valeur
@@ -880,7 +891,7 @@ Bazadais pour y fonder des églises. Le P. Ollivier ne
 dit pas non. Il commence, avant toute discussion, par
 conter avec vivacité l'épisode du linge appliqué au visage douloureux de Jésus; il est d'avis que la chose
 s'est passée fort rapidement, si rapidement qu'aucun
-témoin ancien ne l'a voir, car aucun ne la raconte,
+témoin ancien ne l'a dû voir, car aucun ne la raconte,
 et il faut venir jusqu'au onzième siècle pour trouver des
 personnes qui en soient informées dans le détail. Au
 demeurant, nous devons l'accepter pour vrai; car: 1° Ce
@@ -895,6 +906,7 @@ du Calvaire 3° c'est un fait « que rien ne portait à
 inventer 4° l'Église se prétend en possession du suaire
 même et le présente à la vénération « en de telles conditions qu'il est impossible de n'en être pas ému ». — Je
 crois inutile de chercher un exemple plus significatif
+d'argumentation orthodoxe.
 
 L'abbé Loisy procède de façon exactement contraire.
 
@@ -944,10 +956,11 @@ prophétisé, est tout proche; il ne se fera pas attendre
 plus d'une génération d'hommes. Et ce règne de Dieu
 sera manifesté à l'homme tout entier, esprit et chair, ou
 plutôt à la collectivité des hommes, quoiqu'un petit
+nombre seulement, se trouvant justifié, y doive obtenir
 accès. Jésus s'est senti appelé, quant à lui, à prêcher à
 tout venant, par amour, le repentir, le renoncement et
 l'amour, conditions de cette entrée dans béatitude
-définitive. C'est tout l'Évangile. Voilà mis à le premier germe tout simple de la chrétienté future. M. Loisy,
+définitive. C'est tout l'Évangile. Voilà mis à nu le premier germe tout simple de la chrétienté future. M. Loisy,
 38,
 
 contredisant Harnack sur ce point, ne craint pas de
@@ -1003,10 +1016,10 @@ langue des savants, ne parle-t-il plutôt en celle-là?
 Pourquoi met-il tant d'impiétés, tant de blasphèmes
 entre les mains du vulgaire et des femmes?.… » D'autres
 personnes pieuses sont d'avis que les volumes d'un prix!
-qui passe dix francs sont par même hors d'état de
+qui passe dix francs sont par là même hors d'état de
 nuire, car il faut pour les acheter être déjà poussé d'une
 telle démangeaison de savoir, que le diable n'a plus
-grand chose à faire. C'est ainsi que le Quatrième Évangile de M. Loisy, étant un gros livre cher, a échapper longtemps à ses plus vigilants ennemis: on ne la
+grand chose à faire. C'est ainsi que le Quatrième Évangile de M. Loisy, étant un gros livre cher, a pu échapper longtemps à ses plus vigilants ennemis: on ne la
 
 d'abord discuté nulle part. Mais ses deux petits livres à
 trois francs ont tout de suite circulé, à son grand dommage. On dit que Pie en personne les a lus. Cependant l'auteur, surpris d'une telle diffusion, suspendait
@@ -1052,7 +1065,7 @@ qu'il a publié en 1903. Voici un exemple des corrections
 qu'il s'est faites. Ayant lu, dans l'évangile de Luc
 
 (vx, 17), que Jésus descendant d'une montagne avec les
-Douze, « prit place en un lieu uni et prononcça les
+Douze, « prit place en un lieu uni et là prononcça les
 Béatitudes, M. Loisy n'a pas trouvé d'abord que cette
 mention d'une descente de Jésus en plaine contredit
 celle de son ascension sur la montagne, dans l'évangile
@@ -1074,13 +1087,14 @@ discours même vérifie cette hypothèse vraiment jolie et je
 exemple? Que la vue scientifique des faits est une lente
 
 catholicisme et critique A
-conquête, et qui doit toujours être poussée. Mais combien de gens, surtout parmi les ecclésiastiques, et précisément parce qu'ils n'ont jamais rien à chercher, ni
+conquête, et qui doit toujours être poussée. Mais combien de gens, surtout parmi les ecclésiastiques, et précisément parce qu'ils n'ont jamais rien eu à chercher, ni
 expérimenté la résistance d'un fait à une hypothèse
 agréable, n'imaginent même pas ce que c'est qu'un
 petit fait solide, et de quel poids irrésistible il pèse sur
 le jugement! Il faut avoir par son propre labeur, comme
 M. Loisy, découvert un peu de la vérité, pour sentir
 d'expérience que la vérité ne se plie pas à nos a
+priori.
 
 Cependant M. Loisy est un prêtre pieux. Ceci complique son attitude, — j'entends son attitude intime, de
 conscience, — à l'égard des témoignages sacrés qu'il
@@ -1178,11 +1192,12 @@ des hommes chrétiens, sous la sollicitation et la pression des nécessités his
 encore. Au reste, M. Loisy, pieux catholique, tient que
 la vérité religieuse n'est saisissable qu'en cette manière,
 médiatement et dans la communion avec tout le
+passé.
 
 Enfin, venons-en à l'historicité des récits miraculeux:
 Tolstoiï les néglige comme des enveloppes ou les rejette
-comme des mensonges, en bloc; ce sont des choses
-qui ne sont point arrivées; il n'y a que le fait matériellement arrivé, ou la pure fiction, point de troisième
+comme des mensonges, en bloc; ce sont là des choses
+qui ne sont point arrivées; or il n'y a que le fait matériellement arrivé, ou la pure fiction, point de troisième
 terme. Pour M. Loisy, au contraire, ces récits prodigieux
 ne sont ni menteurs, ni vains; seulement il prie qu'on y
 regarde de près, avec un sens critique un peu délié.
@@ -1205,6 +1220,7 @@ réalité réfléchie, d'ignorance de la nature (ou plutôt
 d'indifférence à la nature) et de prophétie vraie sur la
 
 seule chose qui importe, voilà l'espèce de vérité que les
+livres saints contiennent.
 
 N''en vouloir extraire qu'un noyau de vérité morale
 pratique, et faire de l'enveloppe narrative, c'est en
@@ -1242,10 +1258,12 @@ d'Eden, le Déluge et la Tour de la Confusion des
 
 ; Langues; récits très dignes qu'on les étudie comme
 solides à ce titre, qu'on en cherche l'origine et le sens
+profond.
 
 Nous supposons jusqu'ici un livre sacré qui s'offre
 lui-même comme déposition de témoin, et nous marquons en quel sens cette déposition est recevable, les
 histoires « saintes » étant toujours mêlées d'émotion, de
+rêve, d'essais d'explication, d'intentions
 Mais il arrive que tel écrivain n'a point du tout visé à
 
 rendre témoignage du passé. Sous la forme narrative, il
@@ -1267,7 +1285,7 @@ d'une vérité doctrinale non conforme à l'historicité
 exacte, insoucieuse de cette historicité, traitant mystiquement les faits comme des signes, et pourtant vraie.
 profondément dans son ordre.
 
-le Quatrième Évangile est l'objet du livre capi-
+Or le Quatrième Évangile est l'objet du livre capi-
 ; tal de M. Loisy. Je voudrais donner idée de ce chef
 É d'œuvre d'une critique à la fois analytique et constructive; mais comment détacher de ces neuf cents pages
 un ou deux échantillons fragmentés, alors que la
@@ -1347,7 +1365,7 @@ avait mis en garde de son mieux, par maints avis qu'il
 place dans la bouche divine, par l'emploi du mot « alethinos, véritable qu'il réserve aux réalités spirituelles,
 par certaines trouées de clarté qu'il ménage entre ses
 nuages, par cent énigmes manifestement énigmatiques
-qui sont pour avertir le lecteur d'appeler à lui tout
+qui sont là pour avertir le lecteur d'appeler à lui tout
 son sens de la mysticité. Les apologistes ont préféré retenir comme fait matériel toute la thaumaturgie du quatrième évangile, et en faire le garant de la puissance
 surnaturelle de Jésus. En quoi ils n'ont guère entendu le
 texte d'abord, et pas davantage les intérêts ultérieurs
@@ -1440,7 +1458,7 @@ l'auront entendu, vivront. » (V, 21, 25). En effet l'heure
 
 vient; et c'est bien la voix du Fils de Dieu, cette voix
 
-haute, solennelle, qui opérer le prodige. L'homme
+haute, solennelle, qui va opérer le prodige. L'homme
 
 ainsi réveillé par Dieu de la torpeur de ceux qui sont
 
@@ -1479,7 +1497,7 @@ des pleurs que versent les assistants, c'est qu'il est
 la mort spirituelle en présence de qui la peut vaincre,
 et lorsqu'il suffit d'avoir la foi pour rappeler la vie. Si
 enfin le mort tant aimé et pleuré, une fois que la parole
-l'a rendu à la vie, est simplement délivré de ses bandelettes et congédié, sans un geste de tendresse, et que
+l'a rendu à la vie, est simplement délivré de ses bandelettes et congédié, sans un geste de tendresse, et que là
 brusquement le récit cesse, n'en soyons point déçus: le
 miracle est consommé, l'âme revit; c'est ne point le
 comprendre que demander: qu'arriva-t-il ensuite? —
@@ -1489,7 +1507,8 @@ pas un fait, mais la perception symbolique d'une vérité
 religieuse. » Et il ajoute: « Le récit ne laisse pas d'être
 vivant à sa manière, comme peut l'être un tableau ou
 un poème, parce que l'auteur n'a pas conçu à froid son
-l'a pas autrefois comme compagnon de Jésus; il le
+allégorie; il a vu réellement ce qu'il raconte; mais il ne
+l'a pas vu autrefois comme compagnon de Jésus; il le
 voit dans son esprit, comme contemplateur mystique
 de l'Évangile. L'auteur est un grand mystique, le premier et le plus grand des mystiques chrétiens. $es
 histoires sont à double sens, comme ses discours, le sens
@@ -1498,6 +1517,7 @@ deux sont vrais, le premier comme symbole et l'autre
 
 comme vérité en soi; ce qui n'empêche pas les discours de n'avoir jamais été tenus comme on les dit,
 ? et les faits de n'être jamais arrivés comme on les
+raconte. »
 
 catholicisme et critique
 Vous concevez mieux à présent, (je l'espère), en quel
@@ -1558,7 +1578,7 @@ Contre Harnack et les théologiens protestants, il soutient que l'entreprise de 
 religion de Jésus » pour en faire la concrétion du seul
 christianisme authentique, ne varietur, définitif, qui
 contredirait et condamneraïit « l'idolâtrie romaine est
-une gageure intenable d'abord, puis une incompréhenion. Laissons la religion de Jésus: elle appartient à
+une gageure intenable d'abord, puis une incompréhenion. Laissons là la religion de Jésus: elle appartient à
 la préhistoire du christianisme, etles textes historiques,
 produits de la deuxième génération apostolique, ne
 permettent que de la supposer. Les Évangiles, en effet,
@@ -1594,7 +1614,7 @@ vivre dans le divin.
 l'Évangile de Jésus à l'Église romaine contemporaine,
 il y a continuité et constance de direction, de telle sorte!
 que l'on puisse dire que, si Jésus n'a pas conçu et prédéterminé l'Église, du moins il l'a causée, comme parlent les scolastiques, il l'a voulue, et que sa volonté
-continue de la mouvoir. c'est bien ce que professe
+continue de la mouvoir. Or c'est bien ce que professe
 M. Loiïisy, après le cardinal Newman.:
 Le livre de Newman: An Essay on the Development
 ï Christian Doctrine, avait paru en 1845. On sait
@@ -1781,8 +1801,8 @@ Serviteur de Iahvé qui clôt l'Anonyme de la Captivité
 son point d'éclosion.
 
 Cette idée maîtresse de M. Loisy, sur le Développement continu de la religion, détermine sa position à
-l'égard de l'Église. de l'intérieur de l'Église, il paraît
-s'en séparer; du dehors, il y tient. D'autre part, la
+l'égard de l'Église. Vu de l'intérieur de l'Église, il paraît
+s'en séparer; vu du dehors, il y tient. D'autre part, la
 sachant mobile, et ses formules relatives et relative son
 
 organisation, appréciant l'écart de son présent à son
@@ -1797,6 +1817,7 @@ formule du Vatican sur la conservation des dogmes
 le commun du troupeau, qui se plaît dans l'assurance
 que le travail de Dieu dans les âmes en est au septième
 jour: repos. Donc, aux yeux de l'Église, il se détache
+d'elle.
 
 Mais d'autre part, il y tient, aux yeux des détachés,
 car il croit ce mouvement de l'Église chrétienne hétérogène à tous les autres mouvements, fortuits ou du
@@ -1821,7 +1842,7 @@ ecclésiastique établi ne penserait-il pas que l'auteur est
 un agité dangereux? Imaginez ensuite M. Lavisse ou
 M. Seignobos rencontrant dans quelque thèse de Sorbonne cette proposition: « l'Église peut dire que, pour
 être, à toutes les époques, ce que Jésus a voulu que fût
-la société de ses amis, elle a être ce qu'elle a été;
+la société de ses amis, elle a dû être ce qu'elle a été;
 car elle a été ce qu'elle avait besoïin d'être pour sauver
 l'Évangile en se sauvant elle-même. » L'historien critique
 objectera: Je n'en sais rien; et vous préjugez ce qui est
@@ -1844,7 +1865,7 @@ feront bien de quitter cet espoir. Il faut désabuser les
 rationalistes zélés qui, déjà prêts à fêter un hérésiarque,
 mais ne voyant rien venir, accusent la timidité, les marchandages, le manque de cœur ou de logique de cet
 émancipé qui ne veut pas l'être jusqu'au bout. Il faut
-dire à ceux-ci qu'ils ont peu ou mal compris les
+dire à ceux-ci qu'ils ont peu lu ou mal compris les
 
 œuvres sur lesquelles ils fondaient leur attente. Le sens
 général de ces œuvres est qu'elles proposent une synthèse de la foi et du savoir. Que l'un des termes, la foi,
@@ -1866,7 +1887,7 @@ l'entend, à la mode d'aujourd'hui ou d'hier, quelques
 brouilles avec les défenseurs attitrés de cette interprélation courante, n'empêchent point qu'au principe même
 il ne se croie fidèle. Et non seulement au principe, mais
 aux développements du principe dans l'histoire, de
-sorte qu'il reconnaît justifiées, égard aux circonstances, les formules même qu'il repousse dans le passé,
+sorte qu'il reconnaît justifiées, eu égard aux circonstances, les formules même qu'il repousse dans le passé,
 les institutions même qu'il sait caduques, et jusqu'à la
 dure opposition qui lui est faite. Il y voit des archaïsmes, que, rétrospectivement, on peut approuver...
 Toutefois, j'avoue que le catholicisme selon son cœur
@@ -1898,7 +1919,8 @@ saint Paul, ou le quatrième Évangile, ni faire attention
 aux textes de sa messe quotidienne sans que sa pensée
 … retourne à son centre; songez qu'il lit afin de tirer de
 sa lecture des règles de vie, et qu'ainsi il est placé, par
-« la pratique, c'est-à-dire au nœud même de la philosophie. C'est pourquoi M. Loisy, philosophe et chrétien
+profession, au point de jonction de la spéculation et de «
+la pratique, c'est-à-dire au nœud même de la philosophie. C'est pourquoi M. Loisy, philosophe et chrétien
 spirituel, gardera toujours M. Loisy, historien de la
 religion, de résoudre cette histoire en un pur phénomécatholicisme et critique
 nisme. Au travers des phénomènes il saisit l'Esprit, qui
@@ -1957,7 +1979,7 @@ le germe déposé par le fondateur même; puis fait voir
 
 catholicisme et critique
 que toutes les paraboles tournent autour du Royaume
-des Cieux, et de conclut que la foi au Royaume
+des Cieux, et de là conclut que la foi au Royaume
 céleste, l'attente du Royaume, la préparation au Royaume,
 où se réduisait probablement le christianisme du Christ,
 aboutit à la formation d'une Société, substitut du
@@ -2017,8 +2039,9 @@ d'un terme tendre et prudent qui laisse du jeu aux variations métaphysiques et 
 profonde, authentique de la sainte personne au dedans
 des âmes.
 
-véler à ses coreligionnaires, s'ils avaient assez de
+véler à ses coreligionnaires, s'ils avaient eu assez de
 compréhension des opportunités modernes ‘pour s'en
+saisir !
 
 Observez, en effet, par quels motifs, aujourd'hui,
 l'on se sépare de la catholicité, quand on s'en sépare
@@ -2041,7 +2064,7 @@ produites en dehors de son inspiration privilégiée; les
 autres enfin s'en vont parce qu'ils trouvent bonnement
 impensable pour eux l'insertion de l'absolu dans la
 trame des faits conditionnés et l'identification de l'infini
-à quelque personne déterminée que ce soit. Ce sont
+à quelque personne déterminée que ce soit. Ce sont là
 ce que les avocats de l'Église appellent, sans exagération, des « difficultés de croire ». il n'est pas une de
 ces « difficultés » qui ne devienne un peu moins inextricable, un peu plus résoluble, dès lors qu'on se place,
 pour l'examiner, au point de vue de M. Loisy. La critique, même négative, des témoignages, ne serait plus un
@@ -2074,6 +2097,8 @@ argument plus fort en sens contraire. Vive lattache
 obscure! La bonne manière d'être catholique est de
 l'être par la grâce, sans peser ses motifs, par nécessité
 du cœur et sans idées trop claires.
+
+VII
 
 Ce n'est pas à nous, spectateurs et profanes, d'arbitrer ce débat. Il nous semblerait extrêmement curieux
 et d'infinie conséquence pour les destinées ultérieures
@@ -2128,6 +2153,8 @@ franche. Je n'ajouterai donc rien, pour apprécier, pour
 me réjouir ou déplorer, ou faire un souhait. L'exposé
 analytique de l'affaire étant achevé, il est temps de me
 
+taire.
+
 Seulement je peux, sans offense à personne, présenter
 encore quelques remarques sur cette question annexe:
 l'attitude que les gardiens de l'orthodoxie ont prise à
@@ -2156,11 +2183,11 @@ Que ceux à qui la question semble oiseuse, ou qui
 d'emblée la tranchent, prennent ici congé!
 
 Observons d'abord que le refus d'assimiler les idées
-de M. Loisy fut accompagné, dans l'Église, d'une émotion très vive. N'est-ce pas un signe que l'incompatibilité entre ces idées de M. Loisy et le fond doctrinal catholique n'est pas immédiatement évidente à tous
+de M. Loisy fut accompagné, dans l'Église, d'une émotion très vive. N'est-ce pas là un signe que l'incompatibilité entre ces idées de M. Loisy et le fond doctrinal catholique n'est pas immédiatement évidente à tous
 les esprits, puisque l'entendre proclamer donne à beaucoup de fidèles catholiques une secousse, un émoi,
 comme si l'on tranchait quelque lien, — quand ce ne
 serait qu'un souvenir où un espoir, ou une possibilité
-Mais voici une observation qui plus avant: cette
+Mais voici une observation qui va plus avant: cette
 vive émotion apparaît très diverse de nature, suivant
 que l'on considère dans l'Église (je veux dire dans le
 clergé; en France, aujourd'hui, les deux termes sont
@@ -2203,11 +2230,13 @@ De plus d'une je me suis trouvé le confident. M. Loisy
 lui-même en a connu beaucoup, et combien en est-il
 qu'il ignore! Celles-là sont mêlées de trouble. L'assiette
 des esprits est perdue: d'une part, on ne peut résister
-aux preuves de fait lorsqu'elles sont palpables et exposées avec clarté; les jeunes gens qui lisent reconnaissent bien qu'il en est de telles dans les démonstrations de M. Loisy; — d'autre part, on ne peut résister
+aux preuves de fait lorsqu'elles sont palpables et exposées avec clarté; or les jeunes gens qui lisent reconnaissent bien qu'il en est de telles dans les démonstrations de M. Loisy; — d'autre part, on ne peut résister
 aux condamnations qu'ont portées de M. Loisy les garants de la foi, de la paix, de la vérité... L'assiette des
 esprits est perdue. Quand et comment en retrouver une
 autre? Après quels tàtonnements anxieux, par quel
 acte d'intégrité, qui peut-être serait un acte d'impiété 7...
+
+VIII
 
 Examinons d'abord l'émotion des chefs de l'Église.
 
@@ -2227,7 +2256,7 @@ docteur, qui fait encore trop de part à l'initiative de
 l'esprit: « non doctor debes esse, sed custos — il suit
 
 catholicisme et critique,
-de que l'Église paraît affirmer unanimement ce
+de là que l'Église paraît affirmer unanimement ce
 qu'elle laisse affirmer à quelqu'un des siens, et qu'elle
 autorise toute démonstration, sur un point de foi, venant
 d'un prêtre, tant qu'elle ne l'a pas désavouée. Dès lors
@@ -2265,7 +2294,7 @@ la fameuse Diana Vâäughan, et les milliers de « Croisés
 de Marie » de N.-D. de la Salette, qui professent que le
 serment de ne point travailler le dimanche est un &préservatif souverain contre la maladie de la vigne, de la
 pomme de terre et contre l'indigence.. » Il faut se garder de scandaliser ceux-ci; car enfin ils sont de l'Église.
-faut les attendre, ils sont lents. Et comme l'Église ne
+Ii faut les attendre, ils sont lents. Et comme l'Église ne
 se peut mouvoir qu'en masse, et avec eux, l'obligation
 de ne point lâcher ses traînards, la condamne à retenir
 de tout son poids l'avant-garde. Songez aux paroisses
@@ -2356,7 +2385,7 @@ foi (dans son Encyclique du 8 septembre 1899, aux
 archevéques, évêques et au clergé de France). Gette fois
 non plus la question ne fut pas même posée nettement.
 Et, à vrai dire, ce n'est pas au pape de poser les
-questions; il n'est que pour les résoudre. Que ce soit
+questions; il n'est là que pour les résoudre. Que ce soit
 un pape politique ou un pape excellent curé, c'est toujours celui qui gouverne l'Église, et un gouvernement
 n'est guère capable que d'empêcher.
 
@@ -2389,7 +2418,7 @@ Ainsi l'autorité romaine s'est montrée moins eflicace
 pour l'organisation d'une critique officielle que pour la
 prohibition de la critique libre. Je dis « prohibition et
 non « règlement car c'est une illusion assez naïve de
-penser qu'on s'en régler, par voie administrative,
+penser qu'on s'en va régler, par voie administrative,
 l'usage de la critique dans le peuple catholique, de la
 même façon qu'un ministre de la guerre pourrait supprimer le mousqueton dans l'armement de la cavalerie. Hélas! la critique n'est pas un instrument de
 l'esprit, qu'il puisse déposer au commandement, mais
@@ -2447,7 +2476,7 @@ poser les questions, et d'abord son droit à les poser.
 Que peut-il sortir de discussions ainsi entamées?
 Passons vite sur cette foisonnante littérature.
 
-La presque unanimité des apologistes se borne à répéter: Vous faites quelque chose de défendu; — ou:
+La presque unanimité des apologistes se borne à répéter: Vous faites là quelque chose de défendu; — ou:
 L'orgueil de l'esprit vous perd; — ou: À quoi bon
 mettre en question ce qu'ont accepté nos devanciers,
 
@@ -2513,7 +2542,7 @@ M. Loisy autrement que par l'exorcisme. Parlant en
 qu'aurait encore, si elle s'établissait dans la catholicité,
 la théorie de Newman et de Loisy sur le Développement, combien plus sacrée en deviendrait l'Église, dont
 l'histoire tout entière est, dès lors, comme l'Évangile
-qui se continue et s'organise et s'enrichissant... Mais
+qui se continue et s'organise et va s'enrichissant... Mais
 ici nous sommes loin d'une réfutation de M. Loisy. Nous
 passons au camp de ses amis. À
 Faut-il ajouter qu'il reste à l'Église un quatrième et
@@ -2605,6 +2634,7 @@ de la nature et des sociétés, ramènera de plus en plus
 la religion à la mystique. Ce lui sera encore un beau
 champ que ce champ bien à elle. Les sondages y découvriront sans fin des trésors, ou mieux, des abîmes, par
 où les âmes songeuses, clientes nées de l'Église, seront
+longtemps
 On peut trouver en effet que les propugnateurs de la
 foi ont choisi maladroiïtement leur terrain. Ils méconnaissent la nature propre de la foi qu'ils défendent. Ce
 n'est pas dans l'ordre historique et critique, sur l'authenticité des livres; qu'il faut risquer le grand enjeu.
@@ -2639,6 +2669,7 @@ mais troublés. L'étude, ici, est délicate. Ayons soin de
 rester dans le général; considérons un jeune catholique
 du commun troupeau, en qui seulement le cœur soit
 fervent, et qui sache pourtant ce que c'est qu'une dé-
+correcte.
 
 Pour cet adolescent, s'il est pieux et nourri de la tradition, accepter, après démonstration, les vues de
 M. Loisy sur la vie et l'enseignement de Jésus est chose:
@@ -2662,10 +2693,12 @@ Le catholique s'effraie de choir dans ce précipice du
 sens propre. Et le consentement à soi-même, principe
 du courage intellectuel, il ne l'a pas, car il ne s'approuve
 pas d'oser voir clair. M. Durkheïm l'a remarqué: « les
+représentations d'ordre religieux s'opposent aux autres
 comme les opinions obligatoires aux libres opinions. »
 Cesser de croire, pour le catholique, c'est mal faire:
 non licet. Cesser de croire, c'est encore se séparer,
 s'isoler, sortir de la fraternité dont on a mangé en commun les bons fruits et goûté en commun la bonne
+paix...
 
 Le labeur est aussi grand que le péril. Il fant avoir
 été commensal d'un prêtre pour imaginer à quel point
@@ -2722,6 +2755,7 @@ lors un changement de foyer dans l'ordre de l'histoire
 et de l'exégèse amène la désagrégation d'un système à
 la fois mental, sensible et pratique. En vérité, il faut,
 au prix d'une initiative minutieuse et douloureuse, corriger tout l'instinctif de son activité, se changer à
+fond.
 Combien, après cela, il est improbable que, comme;
 le veulent les évêques, les jeunes gens soient attirés
 aux idées de M. Loisy par suggestion, par mode, par
@@ -2750,7 +2784,7 @@ Enfin le point de vue du pur symbolisme est-il franchement extra-chrétien, où 
 Les critiques profanes n'ont pas autorité pour répondre là-dessus. Tout ce qu'ils peuvent alléguer, ce sont
 les précédents que fournit l'histoire.
 
-l'histoire de la chrétienté fait voir qu'en tout
+Or l'histoire de la chrétienté fait voir qu'en tout
 temps, et particulièrement quand la vie religieuse fut
 ardente, une interprétation symbolique de l'histoire
 sainte s'est produite. Il peut nous sembler sec et sans
@@ -2843,6 +2877,7 @@ une songerie, sur l'éclipse du divin qu'il connaît bien,
 et sur « l'heure » dont lui aussi voudrait être sauvé. —
 Voilà, je pense, un exemple à proposer aux chrétiens
 qui redoutent la critique comme un dissolvant de la
+piété.
 
 Au demeurant la piété, dans les âmes nativement
 pieuses, survit à tout, s'accommode de toutes les données de fait et renaît sous des formes imprévues. Qu'on
@@ -2889,7 +2924,7 @@ où quelque mystère de la vie du Christ est figuré, timidement assis, en costu
 
 116,
 
-baïssant sa tête tonsurée sur le saint livre et méditant, le menton appuyé sur son doigt; il est présent,
+baïssant sa tête tonsurée sur le saint livre et méditant, le menton appuyé sur son doigt; il est là présent,
 comme aussi Pascal au Mystère de Jésus; c'est lui. Le
 cénobite fervent qui habita cette cellule, en écoutant
 comme M. Loisy l'interprète, le reconnaîtrait et s'y
@@ -2902,6 +2937,7 @@ de M. Loisy. Si je l'entends bien, c'est, à ses yeux, un
 échantillon des systèmes apologétiques que la libre
 critique, une fois admise, permettrait encore aux orthodoxes. On pourra en concevoir une autre; peut-être
 même le faudra-t-il. M. Marcel Hébert a fait de celui-ci
+critique assez fortement fondée en logique.
 
 En faveur de cette hypothèse du Développement, on
 peut dire toujours qu'elle a plus de vraisemblance que
@@ -2928,14 +2964,14 @@ est actuelle. Un esprit historien incline toujours, en;
 anticipant sur les preuves de fait, à l'hypothèse de la
 croissance continue. Il faut bien le savoir, en effet:
 ce que nous appelons « l'histoire » n'est pas une certaine matière d'étude, mais une certaine perspective
-d'où l'on regarde les choses. nous sommes placés,
+d'où l'on regarde les choses. Or nous sommes placés,
 en ce siècle, à ce point de vue historique: les choses
 nous apparaissent, quoi que nous tâchions, contingentes, en mouvement, entre-conditionnées, enchaînées.
 Une religion, même la nôtre dont nous continuons de
 vivre, se présente à nous sous cette catégorie, dès que;
 nous la regardons comme objet d'étude. M. Loisy la;
 regarde de cette façon, du regard d'un critique de génie,
-qui est historien. Mais tous, gens de ce temps, nous à
+qui est né historien. Mais tous, gens de ce temps, nous à
 sommes aussi, comme lui, avec la puissance du coup
 d'œil en moins, critiques et historiens.
 
@@ -2958,7 +2994,7 @@ de vertus qu'ont amassé pour lui cent générations
 Le narrateur impassionné (ou qui n'est passionné que
 de comprendre), n'est point surpris que cette crise soit
 en effet dure et âpre. Dans un post-scriptum assez violent, que l'évêque de Nancy vient de joindre à son premier avertissement, il dénonce le danger que font courir à la foi les théoriciens de l'« immanence ». Il se
-peut qu'ici le prélat conservateur ait juste. Il se peut
+peut qu'ici le prélat conservateur ait vu juste. Il se peut
 que ce soit en effet la « transcendance » qui s'en va.
 M. Loisy l'a lui-même annoncé: « L'évolution de la philosophie moderne, a-t-il dit, tend de plus en plus à l'idée
 du Dieu immanent, qui n'a pas besoin d'intermédiaire
@@ -2982,7 +3018,7 @@ naturel absolu, transcendant, s'est opiniâtrément défendu. Dans la Morale, le
 se faire; les tenants du « bien en soi » y assistent le
 cœur serré. Quoi d'étrange à ce que l'institution qui
 fut le garant de la transcendance dans tous les autres
-ordres et qui a tiré de sa prétention à la suprématie,
+ordres et qui a tiré de là sa prétention à la suprématie,
 se refuse à ce découronnement et combatte comme;
 pour la vie?..
 Cependant, que les catholiques s'y prêtent ou qu'ils
@@ -2991,12 +3027,15 @@ désormais, serait un verdict sur eux-mêmes, — la pensée achèvera sa révol
 dans une génération ou deux, l'insertion de l'absolu
 dans la trame des faits ne sera plus même intelligible.
 
+CON se ;
+
 CERN Horn Here puis ou.. à.
 
 rez-de-chaussée, Paris, cinquième arrondissement.
 
 Nos Cahiers sont édités par des souscriptions mensuelles régulières et par des souscriptions extraordinaires; la souscription ne confère aucune autorité sur
 la rédaction ni sur l'administration; ces fonctions
+demeurent libres.
 
 Nos Cahiers paraissent par séries; une série paraît
 
@@ -3016,6 +3055,7 @@ l'abonnement recommandé est de vingt-cinq francs
 pour la série; tous les cahiers de l'abonnement recommandé sont empaquetés à part et recommandés à la
 poste; la recommandation postale, comportant une
 transmission de signature, garantit le destinataire
+contre certains abus.
 
 L'abonnement ordinaire cesse de fonctionner pour
 chaque série au plus tard le 31 décembre qui suit
@@ -3029,6 +3069,7 @@ d'une série, le prix de cette série est porté au moins
 
 au total des prix marqués; ainsi depuis le premier
 janvier 190 la cinquième série complète se vend
+quarante-sept francs.
 
 M. André Bourgeois, administrateur des cahiers,
 recoit pour l'administration et pour la librairie tous

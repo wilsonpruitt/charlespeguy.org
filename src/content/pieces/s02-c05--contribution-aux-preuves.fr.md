@@ -5,7 +5,7 @@ lang: fr
 title: Contribution aux Preuves
 author: charles-peguy
 isAvertissement: false
-wordCount: 1435
+wordCount: 1436
 sourceProvenance: "Archive.org s2cahiersdelaquinz05pg leaves 426-432 (printed p.62-68), vision re-OCR (Opus 4.8) 2026-06-20 — 1-batch transcription; replaces noisy prior OCR"
 ---
 
@@ -26,8 +26,10 @@ Le capitaine Alfred Dreyfus avait écrit le mercredi 26 décembre au président 
 > Il n’est, d’après ce journaliste, que l’écho des confidences qui lui ont été portées, avec des faux impudents, par un émissaire de M. le général de Boisdeffre.
 >
 > Les photographies des fausses lettres de l’empereur d’Allemagne et du bordereau annoté ont été montrées à plusieurs reprises ; cette autre version mensongère a été racontée maintes fois ; demain, pour beaucoup d’esprits abusés, l’inepte légende serait la vérité.
+
+Alfred Dreyfus >
 >
-> Mon innocence est absolue ; cette innocence, j’en poursuivrai jusqu’à mon dernier souffle la reconnaissance juridique par la revision.
+Mon innocence est absolue ; cette innocence, j’en poursuivrai jusqu’à mon dernier souffle la reconnaissance juridique par la revision.
 >
 > Je ne suis pas plus l’auteur du bordereau annoté par l’empereur d’Allemagne, qui n’est qu’un faux, que du bordereau original, authentique, qui est d’Esterhazy.
 >

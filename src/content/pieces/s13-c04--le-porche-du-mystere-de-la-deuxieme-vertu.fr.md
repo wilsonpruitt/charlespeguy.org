@@ -5,7 +5,7 @@ lang: fr
 title: Le porche du mystère de la deuxième vertu
 author: charles-peguy
 isAvertissement: false
-wordCount: 38928
+wordCount: 36463
 sourceProvenance: "Wikisource (Le_Porche_du_mystère_de_la_deuxième_vertu, status=proofread); pulled 2026-05-27"
 ---
 
@@ -288,8 +288,8 @@ Une flamme percera des ténèbres éternelles.
   
   
 Le prêtre dit.  
-Ministre de Dieu le prêtre dit :  
-  
+Ministre de Dieu le prêtre dit
+Le Rte ; :
 *Quelles sont les trois vertus théologales ?*  
   
 L’enfant répond :  
@@ -639,7 +639,7 @@ Jusqu’à la résurrection des corps son corps ainsi reposera.
 Il pense avec tendresse à ce temps où on n’aura pas besoin de lui.  
 Et où ça ira tout de même.  
 Parce qu’il y en aura d’autres.  
-Qui porteront la même charge.  
+Qui porteront la même charge. EU
 Et qui peut-être, et qui sans doute la porteront mieux.  
   
 Il pense avec tendresse à ce temps où il ne sera plus.  
@@ -958,10 +958,8 @@ Car elle a une promesse, une secrète assurance intérieure.
 
 Comme leur jeune regard a une promesse, une secrète assurance intérieure, et leur front, et toute leur personne.
 
-Leur petite, leur auguste, leur si révérente et révérende personne.  
-  
-  
-  
+Leur petite, leur auguste, leur si révérente et révérende personne.
+- rende personne.
 Heureux enfants ; heureux père.  
 Heureuse espérance.  
 
@@ -994,7 +992,7 @@ Enfants c’est pour cela que vous êtes les maîtres et que vous commandez dans
 Nous savons bien pourquoi.  
 Un regard, un mot de vous fait plier les plus dures têtes.  
 Vous êtes les maîtres et nous le savons bien.  
-Nous savons bien pourquoi.  
+Nous savons bien pourquoi. Va
 Vous êtes tous des enfants Jésus.  
   
   
@@ -1014,10 +1012,9 @@ Votre voix le dit, votre regard le dit, et vos boucles de cheveux, et votre têt
 Et quand vous demandez quelque chose, vous le demandez comme un qui rit parce qu’il est bien sûr de l’avoir.  
 
   
-Vous savez bien que vous l’aurez.  
-  
-  
-  
+Vous savez bien que vous l’aurez.
+
+le porche
 *De l’imitation de Jésus*. Vous enfants vous imitez Jésus.  
 Vous ne l’imitez pas. Vous *êtes* des enfants Jésus.  
 Sans vous en apercevoir, sans le savoir, sans le voir.  
@@ -1292,7 +1289,9 @@ Enfin on est bête, vaut mieux le dire tout de suite.
   
   
 Et Elle, qui les avait pris, pourtant elle n’en manquait pas.  
-Elle en avait avant ces trois-là, elle en aurait, elle en avait après.  
+Elle en avait avant ces trois-là, elle en aurait, elle en avait après.
+
+À me LEA
 Elle en avait eu, elle en aurait dans les siècles des siècles.  
   
   
@@ -1983,7 +1982,9 @@ Et le péché d’Adam séduisit, corrompit dans le sang la totalité des hommes
 De sorte qu’il n’y avait plus de pur que la moitié des anges.  
 Et rien des hommes,  
 Personne des hommes,  
-Dans toute la création,  
+Dans toute la création,
+
+le porche.
 
 De la pureté native, de la jeune pureté, de la pureté première, de la pureté créée, de la pureté enfant, de la pureté de la création même.  
 
@@ -2272,7 +2273,8 @@ Ainsi le Seigneur Dieu a attelé le corps à l’âme.
 
 Et comme il faut que le cheval de labour tire pour lui-même et pour la charrue,  
 
-Ainsi il faut que l’âme tire aussi pour elle-même et pour le corps,  
+Ainsi il faut que l’âme tire aussi pour elle-même et pour
+va le corps,  
 Qu’elle fasse son salut, leur salut, pour elle-même et pour le corps.  
 Car nul des deux, ni l’un ni l’autre ne sera sauvé sans l’autre.  
 
@@ -2387,7 +2389,9 @@ De la laisser perdue dans la nuit d’une mort
   
   
 Les péchés de la chair, mais les rémissions de la chair,  
-Ils ne connaissent pas non plus les rémissions charnelles.  
+Ils ne connaissent pas non plus les rémissions charnelles.
+
+nelles.
 Cette rémission infinie, éternelle et d’un seul coup.  
 Et ensemble inséparablement temporelle et charnelle.  
 Quand tout le péché du monde ensemble et d’un seul coup
@@ -3199,9 +3203,8 @@ Il faut faire ce crédit à Dieu d’avoir espérance en lui.
 
   
   
-Il faut faire espérance à Dieu.  
-  
-  
+Il faut faire espérance à Dieu.
+ALLER
 
 Il faut espérer en Dieu, il faut avoir foi en Dieu, c’est tout un, c’est tout le même.  
 
@@ -3235,7 +3238,8 @@ Il nous a fait cette confiance de nous donner, de nous confier son fils unique.
 
 (Hélas hélas pour ce que nous en avons fait).  
 Retournement de tout c’est Dieu qui a commencé.  
-C’est Dieu qui nous a fait crédit, qui nous a fait confiance.  
+C’est Dieu qui nous a fait crédit, qui nous a fait confiance.
+fiance.
 Qui nous a fait créance, qui a eu foi en nous.  
 
 Cette confiance sera-t-elle mal placée, sera-t-il dit que cette confiance aura été mal placée.  
@@ -5132,7 +5136,8 @@ Elle nous fait aller vingt fois au même endroit.
 Qui est généralement un endroit de déception  
 (Terrestre).  
 Ça lui est bien égal. Elle est comme une enfant. Elle est une enfant.  
-Ça lui est bien égal de faire marcher les grandes personnes.  
+Ça lui est bien égal de faire marcher les grandes personnes.
+sonnes.
 La sagesse terrestre n’est point son affaire.  
 Elle ne calcule point comme nous.  
 
@@ -5443,7 +5448,9 @@ Et que le sommeil est la fin de tout.
 
 Voilà leur secret, voilà le secret d’être infatigable.  
 Infatigable comme les enfants.  
-Infatigable comme l’enfant Espérance.  
+Infatigable comme l’enfant Espérance.
+
+le porche.
 Et de recommencer toujours le lendemain.  
 
 Les enfants ne peuvent pas marcher, mais ils savent très bien courir.  

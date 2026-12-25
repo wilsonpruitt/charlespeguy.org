@@ -5,7 +5,7 @@ lang: fr
 title: Quatre jours à Montceau
 author: andre-bourgeois
 isAvertissement: false
-wordCount: 8519
+wordCount: 8203
 ---
 Montceau-les-Mines, la ville du charbon, sous la
 neige, ses hautes cheminées sans fumées, ses ateliers
@@ -41,6 +41,8 @@ damier allongé avec des rues parallèles et perpendiculaires dont les trois ali
 peu près orientés N.-E., S.-O. — sont le canal du Centre,
 la ligne de chemin de fer de Montchanin à Roanne, et
 entre les deux, la plus importante rue du pays, la rue
+Carnot.
+A Montceau, deux villes en présence. Rive gauche,
 la ville d'habitation, maisons grises de deux étages au
 plus, surmontés d'un toit pointu de tuiles rouges. Rive
 droite, derrière le canal, large et profond fossé, entourée de son mur d'enceinte haut et noir, la mine, la ville
@@ -132,6 +134,7 @@ La grève fut l'arme trouvée.
 
 C'était la seule qui püût atteindre le Capital dansses
 forces vives. La première grande grève, présentant un
+caractère économique, remonte à environ deux ans.
 Elle aboutit à la reconnaissance du Syndicat des
 mineurs et similaires de Montceau-les-Mines: c'étaient
 les premiers pas vers l'organisation ouvrière; la grève
@@ -165,6 +168,7 @@ certain nombre d'entre elles, s'étant concertées, passèrent le canal et se di
 et là, sur un rang, bordant le trottoir, le dos tourné
 vers l'hôtel, à un signal donné, relevèrent leurs jupes
 et montrèrent leur derrière au représentant de l'autorité
+gouvernementale.
 
 Un des premiers actes de la nouvelle municipalité,
 ne pouvant laïciser elle-même l'hôpital, propriété de la
@@ -175,6 +179,7 @@ Caisse de secours et demanda des explications à la
 Compagnie au sujet d'un déficit de plusieurs centaines
 de mille francs qu'elle y aurait trouvé. Les explications
 demandées n'auraient pas encore été fournies à l'heure
+qu'il est.
 Cependant la Compagnie; battue aux élections,
 blessée au vif, atteinte dans ses moyens d'influence et
 d'informations, pour combattre le Syndicat rouge favorisa la formation d'un syndicat opposé, qu'on appela
@@ -210,6 +215,7 @@ se joignirent à eux. La grève fut ainsi déclarée de fait
 le 19 janvier 1901 par la cessation du travail des travailleurs de Montmaillot, imités successivement, dès le
 par ceux de Magny, de Lucy et des autres puits.
 Dans quelles conditions allait pouvoir se faire la
+grève ?
 La paie a lieu par quinzaine; il faut de quatre à cinq
 jours pour établir les listes de paie. Les ouvriers
 avaient touché du 15 au 20 la paie de la première
@@ -227,8 +233,9 @@ lapins, une douzaine de poules, sept ou huit canards,
 quatre ou cinq oies. Les journées de huit heures qu'ils
 
 font à la mine leur rapportent de dix à douze francs.
+Ceux-là disent eux-mêmes pouvoir tenir six mois.
 Mais les autres, qui, gagnant quelques fois à peine
-trois francs par jour, n'ont jamais faire la plus petite
+trois francs par jour, n'ont jamais pu faire la plus petite
 épargne, allaient se trouver, leur quinzaine épuisée,
 
 dans la misère la plus absolue. C'est alors que l'on
@@ -259,13 +266,15 @@ coopératives. Le Syndicat ne donne de légumes qu'à
 celles des cuisines qui par la situation de leur quartier
 reçoivent fort peu de dons en nature. Le Syndicat
 délivre à ses membres des bons qu'il paie ensuite aux
+fournisseurs.
 
 Le siège social du Syndicat est installé au-dessus
 d'un café, au premier étage de la maison qui fait le coin
 la salle Pézerat, salle de bal où se tiennent généralement les réunions publiques et où se font les conférences. Sur le mur de la maison, près de l'entrée de la
 salle, sont collées des affiches dont celle-ci
+Camarades Libres-Penseurs !
 
-Les gouvernants de toutes les époques n'ont jamais
+Les gouvernants de toutes les époques n'ont jamais su
 prendre aucune mesure pour détruire le cléricalisme.
 
 Il faut, par des manifestations imposantes, montrer
@@ -274,6 +283,7 @@ nous-mêmes. Aussi le groupe de la jeunesse socialiste révolutionnaire, d'accor
 Montceau et des environs, vous convie à une
 qui aura lieu le lundi 24 décembre (veille de Noël), salle
 Pézerat, à huit heures du soir.
+PROGRAMME
 
 1° Conférence par un élu du parti;
 
@@ -281,12 +291,15 @@ Punch monstre offert à tous les possesseurs d'une carte
 (des cantiques socialistes seront chantés par plusieurs membres de la Jeunesse Socialiste pendant que brülera le punch
 dans l'obscurité);.
 
+Grand bal.
+
 N. B. — On peut mener les enfants à cette fête.
 
 Des cartes sont en vente au prix de o fr. 50, chez tous les
 collecteurs du groupe de la Jeunesse socialiste, chez les
+citoyens... !
 
-! Le groupe de la Jeunesse Socialiste
+Le groupe de la Jeunesse Socialiste
 de Montceau-les-Mines
 
 Derrière la maison occupée par le Syndicat est installée la cuisine de la première section dans la ‘cour
@@ -295,12 +308,15 @@ de planches vermoulues surmontée d'un grand drapeau
 rouge, une longue bande de toile rouge a été pendue
 la crête du mur. Sur la bande rouge, un écriteau blanc
 portant en grosses lettres l'inscription:
+CUISINE — PREMIÈRE SECTION
 
 La porte poussée, on se trouve dans une petite cour
 à peu près remplie par une baraque de planches et de
 vieilles toiles. C'est la cuisine. Un grand guichet en
 demi-cercle, avec un volet et une tablette, a été aménagé pour les distributions; à côté, une petite porte
 simplement fermée d'un vieux rideau autrefois rouge.
+
+Deux petits drapeaux tricolores, quelques
 
 gauche, écrit à la main
 Il est interdit à toute personne étrangère ‘op
@@ -317,9 +333,12 @@ Toute la famille comprise.
 
 Tous les adhérents fourniront le pain, excepté ceux qui
 pourront fournir un billet de nécessiteux signé de leur
+boulanger.
 
 Les sans-travail n'auront droit à la soupe que s'il y en'a
 de reste.
+
+Le Bureau Syndical.
 
 En dessous, à droite, écrit à la main
 Ce matin soupe maigre sans portion.
@@ -327,7 +346,7 @@ Ce matin soupe maigre sans portion.
 Ce soir rata avec portion.
 
 Soulevons la portière et entrons dans la baraque.
-Une dizaine de forts gaillards sont s'agitant dans la
+Une dizaine de forts gaillards sont là s'agitant dans la
 vapeur. « Vous venez goûter la soupe? — Bien sûr. »
 
 Et tout de suite l'on vous tend la cuiller. « Excellente,
@@ -349,7 +368,7 @@ ces gens ont malgré tout gardé une sorte d'esprit militaire; ils sont cuisinie
 lou Crassou, porte un vieux bonnet de police; en somme,
 enchantés de jouer encore au soldat.
 Cependant l'heure a passé et les femmes grévistes
-s'amassent à la porte de la rue. Un des cuisiniers
+s'amassent à la porte de la rue. Un des cuisiniers va
 l'ouvrir et la tête de la colonne arrive au guichet. Ces
 femmes, toujours proprement vêtues, sont plutôt les
 
@@ -369,6 +388,7 @@ quatre coins, et qu'elles prendront ensuite par le nœud
 comme par une anse pour ne pas se brüler. « Ditesdonc, les fumelles, faudrait voir à venir éplucher les
 truffes, ce soir commande lou Crassou, et puis
 tâächez de dire à vos hommes de venir à la corvée de
+bois, à deux heures, hein. »
 La corvée de bois, si vous saviezcomme c'est simple!
 Il y a sur le port tout le chargement d'un bateau
 destination d'un marchand de bois de Chalon. Eh bien,
@@ -458,8 +478,8 @@ subissent un chômage forcé font de même. Les deux
 cents environ qui travaillent encore, contremaîtres, surveillants, gradés de toute sorte qui sont restés à la mine,
 justement pour ne pas perdre leur grade, ceux-là ne
 sortent pas du territoire de la Compagnie et couchent
-sur les puits; certains ont faire venir leurs femmes,
-mais il en est qui n'ont pas les leurs depuis le commencement de la grève, satisfaits seulement de se faire
+sur les puits; certains ont pu faire venir leurs femmes,
+mais il en est qui n'ont pas vu les leurs depuis le commencement de la grève, satisfaits seulement de se faire
 de bonnes journées; car, surveillants à des degrés
 divers en temps habituel, ils font maintenant toutes les
 besognes, suflisant même à peine à conserver la mine
@@ -481,13 +501,13 @@ leurs chevaux, on entend parfois quelques cris isolés
 poussés par des femmes ou des gamins: « Enlevez-les…
 Tas d'assassins.. Hé! les Pandores.. Tu parles d'une
 tête. — immédiatement il se produit dans les groupes des réprobations: Et puis après... Oh! c'est malin
-ce que tu fais là... Oh! oui, vaut bien le coup... » Se
+ce que tu fais là... Oh! oui, ça vaut bien le coup... » Se
 
 semble bien que ce soit d'ailleurs la tactique gouvernementale d'abandonner les grévistes à eux-mêmes
 et de laisser au maire rouge toute la responsabilité de
 ce qui peut se passer en ville. C'est une idée.admise
 par tous les esprits que s'il y avait un « coup de chien »
-la grève serait le lendemain finie; de à admettre que
+la grève serait le lendemain finie; de là à admettre que
 certains désirent le « coup de chien » en question, il n'y
 a évidemment qu'un pas. Aussi la municipalité et le Syndicat rouges, seules forces dirigeantes à Montceau, voulant garder à la grève toute sa puissance et la maintenir
 jusqu'à la soumission de la Compagnie, comprennent
@@ -515,34 +535,37 @@ plus grandes garanties scientifiques et techniques possibles, capable de préven
 admet donc, dans la mine, par expérience personnelle,
 la discipline de sécurité: et c'est pour lui, cela, tout le
 contraire de l'anarchie. L'anarchie ne signifie donc, à
-Montceau, que violences immédiates contre les nonrouges et leurs propriétés. les grévistes de Montceau,
+Montceau, que violences immédiates contre les nonrouges et leurs propriétés. Or les grévistes de Montceau,
 sans avoir un respect religieux de la propriété d'autrui
 inutile, n'éprouvent en aucune façon le besoin de la violer pour le plaisir; quand c'est nécessaire, pourquoi ne
 prendrait-on pas ce qu'il y a sous le soleil, mais quand
+ça ne presse pas...”? Et, de fait, il n'y a pas eu une
 seule violation de domicile privé depuis le début de la
+grève.
 
 Donc, tout s'étant passé jusque-là le plus paisiblement
 du monde, les anarchistes de Montceau décidèrent de
+se montrer.
 
 Ce fut le dimanche 17 février, au lendemain de l'émeute
-de Chalon-sur-Saône, qui avait pour résultat de faire
+de Chalon-sur-Saône, qui avait eu pour résultat de faire
 coffrer cinquante ouvriers, qu'ils résolurent de tâter le
 terrain. Ils avaient été renforcés par six des principaux
-meneurs de Chalon, qui avaient le soin de ne pas se
+meneurs de Chalon, qui avaient eu le soin de ne pas se
 laisser arrêter, et qui, sentant que cela allait mal pour
 eux dans leur propre ville, étaient partis, le soir même
 des troubles, à grande allure, à bicyclette, pour venir
 chercher asile à Montceau; et enfin dans la matinée du
 dimanche, par une douzaine d'autres, aussi peu rassurés, arrivés par chemin de fer; naturellement, sous
 prétexte de goûter la soupe, tous ces braves allèrent
-immédiatement dans les sections prêcher la révolte. Seulement, ne prenait pas, les grévistes de Montceau
-trouvant fort mauvais qu'ils aient ainsi « l'air » de
+immédiatement dans les sections prêcher la révolte. Seulement, ça ne prenait pas, les grévistes de Montceau
+trouvant fort mauvais qu'ils aient ainsi eu « l'air » de
 se sauver de Chalon. Ils donnaient d'ailleurs sur « la
 journée » des détails plus complets que ceux des journaux, à peine arrivés, et l'on écoutait leurs histoires.
 L'un d'eux racontait donc que lorsque les grévistes, au
 sortir d'une usine qu'ils venaient de saccager, voulurent
 se porter en masse sur une autre, ils se heurtèrent à un
-fort barrage de police et de troupes rassemblées par
+fort barrage de police et de troupes rassemblées là par
 le sous-préfet. Celui-ci leur ordonna de s'arrêter, mais
 ils ne voulurent rien entendre. Alors un tambour sortit
 des rangs pour qae l'on fit les sommations. Au premier
@@ -551,6 +574,7 @@ d'un furieux coup de pied de bas en haut creva la caisse,
 
 mais le coup avait été si violent que le pied y resta et
 l'infortuné, pris au piège, ne fut délivré que par les
+agents.
 Dès midi, les grévistes commencent à remplir la rue
 Carnot, la grande rue, et à se diriger vers la place de
 Grève qui desceng, en pente douce, de l'hôtel de ville
@@ -569,9 +593,9 @@ deux hommes armés de fusils dont un baïonnette au
 canon, la lame claire au-dessus des têtes. Trois coups
 de feu éclatent, coups de fusil à blanc disent les uns,
 simples pétards disent les autres. La foule s'entasse
-curieuse avec l'impression qu'on peut-être faire un
+curieuse avec l'impression qu'on va peut-être faire un
 peu de « boucan ». On crie de temps en temps: Vive
-VAnarchie, vive la Révolution. Il y a bien cinq cents
+VAnarchie, vive la Révolution. Il y a bien là cinq cents
 personnes, mais pas plus. La neige d'ailleurs tombe
 serrée sur une tortue de parapluies. Toutes les portes de
 la mairie sont ouvertes, le peuple occupe sa maison.
@@ -607,6 +631,7 @@ la grève, les plus écoutés jusqu'à ce jour par les gré”
 vistes: Goujon, Chalmandrier, secrétaire du syndicat,
 et Maxence Roldes; ils combattent la violence, font
 appel à l'union, défendent le drapeau rouge. Mais l'expression deuil et misère a frappé la foule; elle reste
+favorable au drapeau noir.
 
 _Bouveri arrive au balcon. De taille moyenne, à peine
 voûté, la longue moustache blonde tombant de chaque
@@ -623,7 +648,7 @@ que s'il résiste autrement, c'est le conflit, peut-être bien
 le « coup de chien désiré ». Il sait parfaitement que
 les mineurs, depuis l'attentat de Martin (ce jaune qui
 tira, il y a une quinzaine, des coups de revolver sur un
-des adjoints), ont chacun un revolver en poche. il
+des adjoints), ont chacun un revolver en poche. Or il
 n'est pas douteux pour lui que cette journée est une
 journée d'essai. Il parle: « Bien sûr qu'il faut désirer la
 Révolution; mais si nous voulons faire la Révolution,
@@ -636,7 +661,9 @@ d'un triste accident. Suivons donc si vous le voulez le drapeau noir, celui qui 
 pas à aflirmer une doctrine, mais simplement à nous
 occuper du triomphe de nos légitimes revendications.
 Camarades, vous vous honorerez en accompagnant
-paisiblement nos morts à leur dernière demeure. »
+paisiblement nos morts à leur dernière demeure.
+
+Et comme il est quatre heures et qu'il y a plus de »
 
 trois heures que l'on piétine dans la neige, tout le 2"
 monde en a assez. On vote plus ou moins un vague
@@ -644,6 +671,7 @@ ordre du jour, beaucoup de mains restant dans les
 poches: Ah! zut, il fait trop froid pour les lever. »
 Tous les drapeaux, les noirs en tête, rentrent à l'intérieur de la mairie, les cuisiniers aussi. La foule s'écoule,
 la plupart des grévistes se rendant au domicile des
+camarades morts.
 Et ce fut un long cortège qui suivit les deux cercueils
 portés chacun, sans drap, sur les épaules de quatre
 mineurs, précédés de deux drapeaux noirs sans inscription, accompagnés de toutes les sociétés avec fan- La
@@ -717,7 +745,7 @@ récolter. Enfin, sur la demande de Chalmandrier, Bouveri, qui présidait, enton
 savait d'ailleurs pas, et qui lui fut soufflée mot par
 mot par Maxence et les autres, assis derrière lui; cela
 eut un succès énorme et la soirée s'acheva le plus
-gaiement du monde en chantant les chants révolutionnaires.
+gaiement du monde en chantant les chants révolutionnaires. va
 Il avait été bien convenu et annoncé la veille au peuple
 du haut du balcon de l'hôtel de ville que le mercredi il
 y aurait, à une-heure, manifestation pour entendre
@@ -733,7 +761,7 @@ il saurait ce que c'est. »
 
 Il y près de la mairie, un café qui s'appelle Café
 de l'Hôtel-de-Ville, mais que l'on ne désigne que sous.
-le nom de Fort-Chabrol, parce que cest que les
+le nom de Fort-Chabrol, parce que cest là que les
 jaunes se réunissent. Or, en attendant Guesde et
 Lafargue, on surveillait du coin de lœil le FortChabrol, et voilà que, tout d'un coup, on y voit entrer,
 se suivant de près et narguant la foule, deux jaunes
@@ -742,7 +770,7 @@ femmes arrivaient, voulant voir: « Fallait-il qu'ils en
 eussent un toupet, ces jaunes; qu'ils essaient donc de
 ressortir! » Mais Bouveri arrive avec deux agents qu'il
 laisse près de la porte du café, et lui-même, paternellement, engueula la foule. Jurant, sur un ton très doux
-« Allons, nom de Dieu! allons, descendez sur la place. « Et puis, quand vous les aurez vus, vous aura fait
+« Allons, nom de Dieu! allons, descendez sur la place. « Et puis, quand vous les aurez vus, ça vous aura fait
 bien du bien! Allons, bon Dieu! allez-vous-en. » Et il
 réussit ainsi, aidé d'un ou deux adjoints ou conseillers,
 à faire reculer les grévistes de quelques pas. « Allons,
@@ -753,7 +781,8 @@ Allons, descendez. Eh quoi! vous les connaissez bien
 vous savez bien qu'ils ne valent pas la peine d'être (
 regardés.… » Et il gagne encore ainsi un peu de terrain.
 Enfin, le clairon sonne l'assemblée, et tout le monde
-Alors il fallut bien annoncer qu'il y avait erreur,
+s'en va de l'autre côté de la mairie.
+Alors il fallut bien annoncer qu'il y avait eu erreur,
 et que ni Guesde ni Lafargue n'avaient l'intention de
 parler ce jour-là. Ce fut Maxence qui se chargea de
 sauver la situation. Maxence est l'orateur favori des
@@ -771,6 +800,7 @@ grande facilité sans jamais chercher les mots; les gens
 disent: il parle bien.
 Maxence est donc très populaire. On appelle Maxence
 tous les nouveau-nés. Il y dit-on, maintenant trois
+cents petits Maxence à Montceau. Maxence arrive au
 balcon, s'y appuie d'une main, et de l'autre se découvre,
 saluant la foule. Comme il neige, on lui crie: « Chapeau, Maxence, mettez votre chapeau! » Maxence sourit
 d'un vaste sourire. La foule rit enchantée. Maxence met
@@ -783,7 +813,7 @@ rien nous faire. Voyez ce qui s'est passé à Chalon. Dès
 le lendemain de la grève, on fit l''émeute. Cinquante de
 nos meilleurs camarades sont maintenant en prison.
 Dès le lendemain de l'émeute, on reprit le travail. Vous
-avez au contraire pour vous, citoyennes, citoyens,
+avez eu au contraire pour vous, citoyennes, citoyens,
 la vraie tactique; voilà plus d'un mois que vous tenez
 en échec la bande de vos exploiteurs. Nous allons faire
 un appel à la France entière, et nous aurons la victoire. »
@@ -798,12 +828,12 @@ puits Sainte-Marie les pompes qui puisaient un mètre
 cube d'eau par coup de piston sont cassées et l'on n'a
 pas encore pules réparer. On retire l'eau avec les bennes
 mais C'est tout à fait insuffisant. Les deux cents hommes
-quela Compagnie a garder ne peuvent tout faire. Elle
+quela Compagnie a pu garder ne peuvent tout faire. Elle
 ne peut même pas faire appel à ses employés de bureau,
 les commis, que lesgrévistes savent tellement incapables
 de toute besogne à la mine, qu'ils les laissent parfaitement tranquilles, en dehors du conflit; et c'est un spectacle assez curieux que de voir tous les jours à onze
 heures ces bandes d'employés sortir de la Direction —
-où ils n'ont évidemment passer leur matinée qu'à se
+où ils n'ont évidemment pu passer leur matinée qu'à se
 chauffer, — et qui s'en retournent déjeuner chez eux,
 universellement considérés comme inoffensifs.
 
@@ -828,6 +858,7 @@ n'obtiennent pas cette fois-ci la même paie que leurs
 camarades des autres puits. On sait bien que cette concession faite ne changera en rien la condition des travailleurs. Il n'est pas douteux qu'après cette grève,
 d'autres grèves viendront. Car tout ceci n'est bien qu'un
 épisode d'une longue lutte maintenant irrévocablement
+engagée.
 
 Nous prions ceux de nos abonnés qui nous envoient
 
@@ -871,12 +902,15 @@ Adresser à M. Charles Péguy, gérant des cahiers,
 16,rue de la Sorbonne, Paris, la correspondance de
 rédaction et d'institution. Toute correspondance d'administralion adressée à M. Péguy peut entrainer pour
 la réponse un retard considérable.
-à Nous avons reconstituer avec nos retours quelques
+à Nous avons pu reconstituer avec nos retours quelques
 premières séries complètes. Nous les vendons au prix
 dun abonnement ordinaire. Nous ne les vendons qu'à
 nos abonnés.
 Nous avons donné le bon à tirer après correction pour
 seize cents exemplaires de ce neuvième cahier le mardi
+Mars 1401.
+
+CAHIERS INDÉPENDANTS DE LA DEUXIÈME SÉRIE
 
 Nous tenons gratuitement à la disposition de nos
 abonnés la Jeanne Arc de Marcel et Pierre Baudouin
