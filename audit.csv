@@ -1,18 +1,18 @@
 cahier,piece,title,listed_author,fr_prose,fr_ratio,en_prose,en_ratio,flags
-s01-c01,lettre-du-provincial,Lettre du Provincial,charles-peguy,36,0.92,40,0.83,COM_MISSING
-s01-c01,reponse-au-provincial,Réponse au Provincial,charles-peguy,4,0.67,0,0.00,COM_MISSING|EMPTY_EN
+s01-c01,lettre-du-provincial,Lettre du Provincial,charles-peguy,36,0.92,36,0.90,COM_MISSING
+s01-c01,reponse-au-provincial,Réponse au Provincial,charles-peguy,4,0.67,5,0.62,COM_MISSING
 s01-c01,le-triomphe-de-la-republique,"le ""triomphe de la République""",charles-peguy,50,0.94,49,0.91,COM_MISSING
-s01-c01,l-affaire-liebknecht,L'affaire Liebknecht,charles-peguy,477,0.68,85,0.92,COM_MISSING
-s01-c02,du-second-provincial-reponse-provisoire-la-preparation-du-congres-socialiste-national,Du second Provincial. Réponse provisoire. La préparation du congrès socialiste national,charles-peguy,3484,0.92,66,0.82,COM_MISSING
-s01-c03,pour-ou-contre-le-socialisme-la-preparation-du-congres-socialiste-national,Pour ou contre le socialisme. La préparation du congrès socialiste national,charles-peguy,3459,0.93,130,0.73,COM_MISSING
+s01-c01,l-affaire-liebknecht,L'affaire Liebknecht,charles-peguy,472,0.82,85,0.92,COM_MISSING
+s01-c02,du-second-provincial-reponse-provisoire-la-preparation-du-congres-socialiste-national,Du second Provincial. Réponse provisoire. La préparation du congrès socialiste national,charles-peguy,3475,0.92,66,0.82,COM_MISSING
+s01-c03,pour-ou-contre-le-socialisme-la-preparation-du-congres-socialiste-national,Pour ou contre le socialisme. La préparation du congrès socialiste national,charles-peguy,3435,0.93,130,0.73,COM_MISSING
 s01-c04,de-la-grippe,De la grippe,charles-peguy,33,1.00,25,0.96,COM_MISSING
-s01-c05,la-consultation-internationale-ouverte-a-la-petite-republique-sur-l-affaire-dreyfus-et-le-cas-millerand,La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand,charles-peguy,428,0.77,434,0.77,COM_MISSING
-s01-c06,de-la-grippe,De la grippe,charles-peguy,1037,0.95,236,0.86,COM_MISSING
-s01-c06,la-meme-consultation-internationale,La même consultation internationale,charles-peguy,801,0.92,0,0.00,COM_MISSING|EMPTY_EN
-s01-c07,annonce-au-provincial-toujours-de-la-grippe,"Annonce au Provincial, Toujours de la grippe",charles-peguy,1293,0.92,200,0.85,COM_MISSING
-s01-c07,la-lumiere,La lumière,jerome-et-jean-tharaud,372,0.85,0,0.00,COM_MISSING|EMPTY_EN
-s01-c08,premiere-annonce-deuxieme-annonce-la-meme-consultation-internationale,"Première annonce, deuxième annonce. La même Consultation internationale",charles-peguy,1030,0.90,83,0.89,COM_MISSING
-s01-c08,la-lumiere,La lumière,jerome-et-jean-tharaud,495,0.85,208,0.81,COM_MISSING
+s01-c05,la-consultation-internationale-ouverte-a-la-petite-republique-sur-l-affaire-dreyfus-et-le-cas-millerand,La Consultation internationale ouverte à la Petite République sur l'affaire Dreyfus et le cas Millerand,charles-peguy,436,0.77,440,0.77,COM_MISSING
+s01-c06,de-la-grippe,De la grippe,charles-peguy,1036,0.96,236,0.86,COM_MISSING
+s01-c06,la-meme-consultation-internationale,La même consultation internationale,charles-peguy,785,0.91,0,0.00,COM_MISSING|EMPTY_EN
+s01-c07,annonce-au-provincial-toujours-de-la-grippe,"Annonce au Provincial, Toujours de la grippe",charles-peguy,1274,0.92,200,0.85,COM_MISSING
+s01-c07,la-lumiere,La lumière,jerome-et-jean-tharaud,366,0.86,0,0.00,COM_MISSING|EMPTY_EN
+s01-c08,premiere-annonce-deuxieme-annonce-la-meme-consultation-internationale,"Première annonce, deuxième annonce. La même Consultation internationale",charles-peguy,1014,0.87,83,0.89,COM_MISSING
+s01-c08,la-lumiere,La lumière,jerome-et-jean-tharaud,485,0.86,208,0.81,COM_MISSING
 s01-c09,entre-deux-trains,Entre deux trains,charles-peguy,1095,0.87,73,0.83,COM_MISSING
 s01-c09,le-socialisme-et-les-intellectuels,Le Socialisme et les intellectuels,paul-lafargue,1846,0.91,90,0.75,COM_MISSING
 s01-c10,communications-les-petits-teigneux,Communications. Les Petits Teigneux,charles-peguy,1160,0.90,35,0.47,COM_MISSING|LOW_PROSE_EN
@@ -21,262 +21,262 @@ s01-c11,reponse-breve-a-jaures,Réponse brève à Jaurès,charles-peguy,1585,0.9
 s01-c11,le-socialisme-et-les-intellectuels,Le Socialisme et les intellectuels,charles-peguy,865,0.89,0,0.00,COM_MISSING|EMPTY_EN
 s01-c12,deuxieme-serie-au-provincial,Deuxième série au Provincial,charles-peguy,51,0.96,39,0.93,COM_MISSING
 s01-c12,administration,Administration,charles-peguy,77,0.94,6,0.75,COM_MISSING
-s01-c12,nouvelles-communications,Nouvelles communications,charles-peguy,1469,0.91,224,0.78,COM_MISSING
-s02-c01,ajournement,Ajournement,charles-peguy,106,0.95,13,0.68,COM_MISSING
-s02-c01,nouvelles-communications,Nouvelles communications,charles-peguy,576,0.93,64,0.49,COM_MISSING|LOW_PROSE_EN
-s02-c01,nos-annonces,nos annonces,charles-peguy,1216,0.90,0,0.00,COM_MISSING|EMPTY_EN
-s02-c02,vers-l-action,Vers l'action,rene-salome,1987,0.89,252,0.74,COM_MISSING
-s02-c03,pour-ma-maison,Pour ma maison,charles-peguy,177,0.90,74,0.89,COM_MISSING
-s02-c03,administration,Administration,charles-peguy,978,0.92,57,0.79,COM_MISSING
-s02-c03,le-theatre-social,Le théâtre social,jean-jaures,492,0.94,59,0.82,COM_MISSING
-s02-c04,les-intellectuels-devant-le-socialisme,Les Intellectuels devant le socialisme,hubert-lagardelle,1121,0.92,107,0.94,COM_MISSING
-s02-c04,l-amnistie-et-les-socialistes,L'amnistie et les socialistes,hubert-lagardelle,206,0.91,23,0.85,COM_MISSING
-s02-c05,pour-moi,Pour moi,charles-peguy,228,0.77,57,0.76,COM_MISSING
+s01-c12,nouvelles-communications,Nouvelles communications,charles-peguy,1372,0.91,224,0.78,COM_MISSING
+s02-c01,ajournement,Ajournement,charles-peguy,105,0.95,13,0.68,COM_MISSING
+s02-c01,nouvelles-communications,Nouvelles communications,charles-peguy,566,0.92,64,0.49,COM_MISSING|LOW_PROSE_EN
+s02-c01,nos-annonces,nos annonces,charles-peguy,1204,0.88,0,0.00,COM_MISSING|EMPTY_EN
+s02-c02,vers-l-action,Vers l'action,rene-salome,1980,0.89,252,0.74,COM_MISSING
+s02-c03,pour-ma-maison,Pour ma maison,charles-peguy,176,0.91,74,0.89,COM_MISSING
+s02-c03,administration,Administration,charles-peguy,957,0.92,57,0.79,COM_MISSING
+s02-c03,le-theatre-social,Le théâtre social,jean-jaures,489,0.94,59,0.82,COM_MISSING
+s02-c04,les-intellectuels-devant-le-socialisme,Les Intellectuels devant le socialisme,hubert-lagardelle,1114,0.92,107,0.94,COM_MISSING
+s02-c04,l-amnistie-et-les-socialistes,L'amnistie et les socialistes,hubert-lagardelle,207,0.92,23,0.85,COM_MISSING
+s02-c05,pour-moi,Pour moi,charles-peguy,224,0.76,219,0.74,COM_MISSING
 s02-c05,contribution-aux-preuves,Contribution aux Preuves,charles-peguy,52,0.71,57,0.75,COM_MISSING
-s02-c05,courrier-de-chine,Courrier de Chine,lionel-landry,299,0.88,67,0.83,COM_MISSING
-s02-c06,danton-trois-actes,"Danton, trois actes",romain-rolland,1001,0.52,992,0.50,COM_MISSING|LOW_PROSE_EN
+s02-c05,courrier-de-chine,Courrier de Chine,lionel-landry,297,0.87,67,0.83,COM_MISSING
+s02-c06,danton-trois-actes,"Danton, trois actes",romain-rolland,1003,0.52,992,0.50,COM_MISSING|LOW_PROSE_EN
 s02-c07,administration,Administration,charles-peguy,4,1.00,1,0.33,COM_MISSING|LOW_PROSE_EN
-s02-c07,casse-cou,Casse-cou,charles-peguy,1246,0.95,131,0.94,COM_MISSING
-s02-c07,librairie-des-cahiers,librairie des cahiers,charles-peguy,334,0.89,4,0.67,COM_MISSING
-s02-c07,pour-et-contre-diderot,Pour et contre Diderot,charles-peguy,235,0.89,50,0.88,COM_MISSING
-s02-c08,bacchus-trois-actes,"Bacchus, trois actes",lionel-landry,1408,0.71,901,0.53,COM_MISSING
-s02-c09,proces-verbaux,Procès-verbaux,charles-peguy,300,0.92,39,0.80,COM_MISSING
-s02-c09,intellectuels-et-socialisme,Intellectuels et socialisme,paul-mantoux-charles-guieysse,631,0.92,96,0.92,COM_MISSING
-s02-c09,quatre-jours-a-montceau,Quatre jours à Montceau,andre-bourgeois,769,0.93,97,0.95,COM_MISSING
-s02-c10,cahier-d-annonces,Cahier d'annonces,charles-peguy,1440,0.87,129,0.81,COM_MISSING
+s02-c07,casse-cou,Casse-cou,charles-peguy,1215,0.95,131,0.94,COM_MISSING
+s02-c07,librairie-des-cahiers,librairie des cahiers,charles-peguy,327,0.88,4,0.67,COM_MISSING
+s02-c07,pour-et-contre-diderot,Pour et contre Diderot,charles-peguy,232,0.89,50,0.88,COM_MISSING
+s02-c08,bacchus-trois-actes,"Bacchus, trois actes",lionel-landry,1400,0.69,901,0.53,COM_MISSING
+s02-c09,proces-verbaux,Procès-verbaux,charles-peguy,292,0.91,39,0.80,COM_MISSING
+s02-c09,intellectuels-et-socialisme,Intellectuels et socialisme,paul-mantoux-charles-guieysse,624,0.92,96,0.92,COM_MISSING
+s02-c09,quatre-jours-a-montceau,Quatre jours à Montceau,andre-bourgeois,764,0.93,97,0.95,COM_MISSING
+s02-c10,cahier-d-annonces,Cahier d'annonces,charles-peguy,1412,0.86,129,0.81,COM_MISSING
 s02-c11,compte-rendu-de-mandat,Compte rendu de mandat,charles-peguy,246,0.90,200,0.84,COM_MISSING
-s02-c12,jean-coste-ou-l-instituteur-de-village,Jean Coste ou l'instituteur de village,antonin-lavergne,5595,0.92,1098,0.91,COM_MISSING
-s02-c13,librairie-des-cahiers,Librairie des cahiers,charles-peguy,439,0.86,90,0.80,COM_MISSING
-s02-c13,quelques-mots-sur-proudhon,Quelques mots sur Proudhon,georges-sorel,1150,0.93,37,0.76,COM_MISSING
-s02-c14,expulsion-de-nicolas-paouli,Expulsion de Nicolas Paouli,charles-peguy,236,0.91,48,0.74,COM_MISSING
-s02-c14,boecklin-chez-les-francais,Boecklin chez les Français,leon-deshairs,205,0.96,15,0.88,COM_MISSING
-s02-c14,congres-de-lyon,Congrès de Lyon,louise-levi,1257,0.92,177,0.92,COM_MISSING
-s02-c14,courrier-de-chine,Courrier de Chine,lionel-landry,222,0.87,0,0.00,COM_MISSING|EMPTY_EN
-s02-c15,memoires-et-dossiers-pour-les-libertes-du-personnel-enseignant-en-france,Mémoires et dossiers pour les libertés du personnel enseignant en France,charles-peguy,1540,0.91,441,0.81,COM_MISSING
-s02-c16,congres-socialiste-international-paris-1900,Congrès socialiste international Paris 1900,charles-peguy,5723,0.92,1005,0.92,COM_MISSING
+s02-c12,jean-coste-ou-l-instituteur-de-village,Jean Coste ou l'instituteur de village,antonin-lavergne,5502,0.92,1098,0.91,COM_MISSING
+s02-c13,librairie-des-cahiers,Librairie des cahiers,charles-peguy,431,0.86,90,0.80,COM_MISSING
+s02-c13,quelques-mots-sur-proudhon,Quelques mots sur Proudhon,georges-sorel,1136,0.93,37,0.76,COM_MISSING
+s02-c14,expulsion-de-nicolas-paouli,Expulsion de Nicolas Paouli,charles-peguy,229,0.91,48,0.74,COM_MISSING
+s02-c14,boecklin-chez-les-francais,Boecklin chez les Français,leon-deshairs,202,0.96,15,0.88,COM_MISSING
+s02-c14,congres-de-lyon,Congrès de Lyon,louise-levi,1238,0.92,177,0.92,COM_MISSING
+s02-c14,courrier-de-chine,Courrier de Chine,lionel-landry,221,0.87,0,0.00,COM_MISSING|EMPTY_EN
+s02-c15,memoires-et-dossiers-pour-les-libertes-du-personnel-enseignant-en-france,Mémoires et dossiers pour les libertés du personnel enseignant en France,charles-peguy,1498,0.91,441,0.81,COM_MISSING
+s02-c16,congres-socialiste-international-paris-1900,Congrès socialiste international Paris 1900,charles-peguy,5576,0.92,1005,0.92,COM_MISSING
 s03-c01,compte-rendu-de-congres,Compte rendu de congrès,charles-peguy,293,0.91,217,0.94,COM_MISSING
 s03-c02,vraiment-vrai,Vraiment vrai,charles-peguy,65,0.86,19,0.83,COM_MISSING
-s03-c02,les-universites-populaires,Les Universités Populaires,charles-guieysse,282,0.97,206,0.97,COM_MISSING
-s03-c03,de-l-eglise-et-de-l-etat-fragments,"De l'Église et de l'État, fragments",georges-sorel,1649,0.92,159,0.90,COM_MISSING
-s03-c04,de-la-raison,De la raison,charles-peguy,43,0.96,41,0.95,COM_MISSING
-s03-c04,etudes-socialistes,Études Socialistes,jean-jaures,5317,0.94,679,0.92,COM_MISSING
-s03-c05,juifs,Juifs,georges-delahache,1639,0.93,169,0.88,COM_MISSING
-s03-c06,la-greve-trois-actes,"La Grève, trois actes",jean-hugues,1408,0.84,508,0.69,COM_MISSING
-s03-c07,m-gustave-tery,M. Gustave Téry,charles-peguy,1778,0.90,323,0.86,COM_MISSING
-s03-c08,les-juifs-en-roumanie,Les Juifs en Roumanie,bernard-lazare,2665,0.93,214,0.95,COM_MISSING
-s03-c09,une-lettre-inedite-a-romain-rolland,Une lettre inédite à Romain Rolland,leon-tolstoi,611,0.96,90,0.89,COM_MISSING|AUTHOR_MISMATCH(leon-tolstoi→romain-rolland)
-s03-c10,les-universites-populaires-1900-1901-paris-et-banlieue,"Les Universités Populaires 1900-1901, Paris et banlieue",charles-guieysse,1263,0.92,218,0.73,COM_MISSING
-s03-c11,le-14-juillet-action-populaire-trois-actes,"Le 14 Juillet, action populaire, trois actes",romain-rolland,1606,0.52,1090,0.79,COM_MISSING
-s03-c12,monographies-personnalites,Monographies. Personnalités,charles-peguy,143,0.99,125,0.82,COM_MISSING
-s03-c13,dingley-l-illustre-ecrivain,"Dingley, l'illustre écrivain",jerome-et-jean-tharaud,1483,0.92,326,0.83,COM_MISSING
-s03-c14,socialismes-nationaux,Socialismes nationaux,georges-sorel,1693,0.94,61,0.81,COM_MISSING
-s03-c15,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,anatole-france,855,0.91,85,0.78,COM_MISSING
-s03-c16,les-elections,Les élections,charles-peguy,1715,0.92,32,0.84,COM_MISSING
+s03-c02,les-universites-populaires,Les Universités Populaires,charles-guieysse,282,0.98,206,0.97,COM_MISSING
+s03-c03,de-l-eglise-et-de-l-etat-fragments,"De l'Église et de l'État, fragments",georges-sorel,1596,0.92,159,0.90,COM_MISSING
+s03-c04,de-la-raison,De la raison,charles-peguy,44,0.94,41,0.95,COM_MISSING
+s03-c04,etudes-socialistes,Études Socialistes,jean-jaures,5307,0.94,679,0.92,COM_MISSING
+s03-c05,juifs,Juifs,georges-delahache,1613,0.93,169,0.88,COM_MISSING
+s03-c06,la-greve-trois-actes,"La Grève, trois actes",jean-hugues,1401,0.86,508,0.69,COM_MISSING
+s03-c07,m-gustave-tery,M. Gustave Téry,charles-peguy,1768,0.90,323,0.86,COM_MISSING
+s03-c08,les-juifs-en-roumanie,Les Juifs en Roumanie,bernard-lazare,2583,0.93,214,0.95,COM_MISSING
+s03-c09,une-lettre-inedite-a-romain-rolland,Une lettre inédite à Romain Rolland,leon-tolstoi,602,0.96,90,0.89,COM_MISSING|AUTHOR_MISMATCH(leon-tolstoi→romain-rolland)
+s03-c10,les-universites-populaires-1900-1901-paris-et-banlieue,"Les Universités Populaires 1900-1901, Paris et banlieue",charles-guieysse,1225,0.91,218,0.73,COM_MISSING
+s03-c11,le-14-juillet-action-populaire-trois-actes,"Le 14 Juillet, action populaire, trois actes",romain-rolland,1609,0.52,1090,0.79,COM_MISSING
+s03-c12,monographies-personnalites,Monographies. Personnalités,charles-peguy,146,0.99,125,0.82,COM_MISSING
+s03-c13,dingley-l-illustre-ecrivain,"Dingley, l'illustre écrivain",jerome-et-jean-tharaud,1477,0.91,326,0.83,COM_MISSING
+s03-c14,socialismes-nationaux,Socialismes nationaux,georges-sorel,1677,0.93,61,0.81,COM_MISSING
+s03-c15,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,anatole-france,850,0.89,85,0.78,COM_MISSING
+s03-c16,les-elections,Les élections,charles-peguy,1701,0.93,32,0.84,COM_MISSING
 s03-c16,lundi-26-mai-1902,Lundi 26 mai 1902,charles-peguy,13,0.93,0,,COM_MISSING|NO_EN
-s03-c17,cahier-de-courriers,Cahier de courriers,felicien-challaye,1567,0.94,37,0.71,COM_MISSING
-s03-c18,personnalites-monographies,Personnalités. Monographies,charles-peguy,1663,0.88,65,0.68,COM_MISSING
-s03-c19,pour-l-armenie,Pour l'Arménie,pierre-quillard,3576,0.88,184,0.91,COM_MISSING
-s03-c20,les-universites-populaires-1900-1901-departements,"Les Universités Populaires 1900-1901, Départements",charles-guieysse,3652,0.91,102,0.76,COM_MISSING
+s03-c17,cahier-de-courriers,Cahier de courriers,felicien-challaye,1560,0.94,37,0.71,COM_MISSING
+s03-c18,personnalites-monographies,Personnalités. Monographies,charles-peguy,1653,0.88,65,0.68,COM_MISSING
+s03-c19,pour-l-armenie,Pour l'Arménie,pierre-quillard,3485,0.88,184,0.91,COM_MISSING
+s03-c20,les-universites-populaires-1900-1901-departements,"Les Universités Populaires 1900-1901, Départements",charles-guieysse,3604,0.90,102,0.76,COM_MISSING
 s03-c20,rectification,Rectification,louise-levi,16,0.73,0,,COM_MISSING|NO_EN
-s03-c21,pour-la-finlande,Pour la Finlande,jean-deck,5083,0.93,148,0.88,COM_MISSING
-s04-c01,l-affaire-crainquebille-edition-complete,"L'affaire Crainquebille, édition complète",anatole-france,1183,0.89,225,0.80,COM_MISSING
-s04-c02,l-aube-fraternelle,L'aube fraternelle,emile-moselly,1994,0.92,109,0.90,COM_MISSING
+s03-c21,pour-la-finlande,Pour la Finlande,jean-deck,4929,0.93,148,0.88,COM_MISSING
+s04-c01,l-affaire-crainquebille-edition-complete,"L'affaire Crainquebille, édition complète",anatole-france,1165,0.89,225,0.80,COM_MISSING
+s04-c02,l-aube-fraternelle,L'aube fraternelle,emile-moselly,1983,0.93,109,0.90,COM_MISSING
 s04-c03,de-jean-coste,De Jean Coste,charles-peguy,132,0.99,131,0.99,COM_MISSING
-s04-c04,la-medaille,La médaille,antonin-lavergne,2493,0.92,78,0.87,COM_MISSING
-s04-c05,textes-et-commentaires-emile-zola,Textes et commentaires. Emile Zola,charles-peguy,3108,0.91,39,0.72,COM_MISSING
-s04-c06,inventaire-des-cahiers,Inventaire des Cahiers,charles-peguy,1157,0.77,92,0.65,COM_MISSING
-s04-c07,villon-tolstoi-tharaud-gillet-cahier-de-noel,"Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël",charles-peguy,1327,0.92,388,0.81,COM_MISSING|AUTHOR_MISMATCH(charles-peguy→leon-tolstoi)
-s04-c08,monsieur-matou,Monsieur Matou,rene-salome,1555,0.91,288,0.95,COM_MISSING
-s04-c09,almanach-des-cahiers-pour-l-an-1903,Almanach des cahiers pour l'an 1903,charles-peguy,1180,0.89,65,0.81,COM_MISSING
-s04-c10,vie-des-hommes-illustres-beethoven,"Vie des hommes illustres, Beethoven",romain-rolland,245,0.76,30,0.75,COM_MISSING
-s04-c11,la-politique-clericale-et-le-socialisme,La politique cléricale et le socialisme,edouard-berth,1425,0.95,24,0.71,COM_MISSING
-s04-c12,introduction-a-la-metaphysique,Introduction à la métaphysique,henri-bergson,1963,0.94,26,0.74,COM_MISSING
-s04-c13,impressions-sur-java,Impressions sur Java,felicien-challaye,1806,0.94,33,0.66,COM_MISSING
+s04-c04,la-medaille,La médaille,antonin-lavergne,2446,0.92,78,0.87,COM_MISSING
+s04-c05,textes-et-commentaires-emile-zola,Textes et commentaires. Emile Zola,charles-peguy,3092,0.90,39,0.72,COM_MISSING
+s04-c06,inventaire-des-cahiers,Inventaire des Cahiers,charles-peguy,1145,0.78,92,0.65,COM_MISSING
+s04-c07,villon-tolstoi-tharaud-gillet-cahier-de-noel,"Villon, Tolstoi, Tharaud, Gillet. Cahier de Noël",charles-peguy,1305,0.91,388,0.81,COM_MISSING|AUTHOR_MISMATCH(charles-peguy→leon-tolstoi)
+s04-c08,monsieur-matou,Monsieur Matou,rene-salome,1550,0.91,288,0.95,COM_MISSING
+s04-c09,almanach-des-cahiers-pour-l-an-1903,Almanach des cahiers pour l'an 1903,charles-peguy,1180,0.88,65,0.81,COM_MISSING
+s04-c10,vie-des-hommes-illustres-beethoven,"Vie des hommes illustres, Beethoven",romain-rolland,249,0.75,30,0.75,COM_MISSING
+s04-c11,la-politique-clericale-et-le-socialisme,La politique cléricale et le socialisme,edouard-berth,1416,0.94,24,0.71,COM_MISSING
+s04-c12,introduction-a-la-metaphysique,Introduction à la métaphysique,henri-bergson,1944,0.93,26,0.74,COM_MISSING
+s04-c13,impressions-sur-java,Impressions sur Java,felicien-challaye,1802,0.94,33,0.66,COM_MISSING
 s04-c13,lettre-a-anatole-leroy-beaulieu,Lettre à Anatole Leroy-Beaulieu,bernard-lazare,29,0.91,0,,COM_MISSING|NO_EN
-s04-c14,le-temps-viendra-trois-actes,"Le temps viendra, trois actes",romain-rolland,2264,0.69,922,0.48,COM_MISSING|LOW_PROSE_EN
-s04-c15,la-chanson-du-roi-dagobert,La chanson du roi Dagobert,pierre-baudouin,601,0.73,537,0.60,COM_MISSING
-s04-c16,les-vaincus-joseph-d-arimathee,Les Vaincus. Joseph d'Arimathée,gabriel-trarieux,1543,0.74,454,0.46,COM_MISSING|LOW_PROSE_EN
-s04-c17,affaire-dreyfus-debats-parlementaires,Affaire Dreyfus. Débats parlementaires,charles-peguy,5640,0.87,1592,0.83,COM_MISSING
-s04-c18,affaire-dreyfus-cahiers-de-la-quinzaine,Affaire Dreyfus. Cahiers de la Quinzaine,charles-peguy,211,0.88,28,0.82,COM_MISSING
-s04-c19,le-rhin-allemand,Le Rhin allemand,gaston-raphael,1772,0.91,53,0.75,COM_MISSING
-s04-c20,affaire-dreyfus-reprise-politique-parlementaire,Affaire Dreyfus. Reprise politique parlementaire,charles-peguy,3080,0.93,27,0.79,COM_MISSING
-s04-c21,edgar-quinet,Edgar Quinet,henry-michel,1973,0.93,32,0.86,COM_MISSING
-s04-c22,courriers-de-macedoine,Courriers de Macédoine,maurice-kahn,2486,0.91,53,0.80,COM_MISSING
-s05-c01,les-massacres-de-kichinef,Les massacres de Kichinef,henri-dagan,2672,0.91,57,0.69,COM_MISSING
-s05-c02,la-vie-d-evariste-galois,La vie d'Evariste Galois,paul-dupuy,2411,0.94,37,0.93,COM_MISSING
-s05-c03,le-monument-de-renan,Le monument de Renan,charles-peguy,2350,0.93,39,0.76,COM_MISSING
-s05-c04,le-theatre-du-peuple,Le Théâtre du Peuple,romain-rolland,984,0.82,48,0.81,COM_MISSING
-s05-c05,discours-pour-la-liberte,Discours pour la liberté,georges-clemenceau,3555,0.92,86,0.88,COM_MISSING
-s05-c06,histoire-de-quatre-ans-1997-2001,"Histoire de quatre ans, 1997-2001",daniel-halevy,609,0.89,390,0.86,COM_MISSING
-s05-c07,notes-sur-la-hollande,Notes sur la Hollande,henri-michel,1814,0.95,37,0.90,COM_MISSING
-s05-c07,moines-de-l-athos,Moines de l'Athos,jerome-et-jean-tharaud,1437,0.94,6,0.75,COM_MISSING
-s05-c08,maximilien-robespierre,Maximilien Robespierre,karl-brunnemann,4352,0.94,59,0.77,COM_MISSING
+s04-c14,le-temps-viendra-trois-actes,"Le temps viendra, trois actes",romain-rolland,2257,0.68,922,0.48,COM_MISSING|LOW_PROSE_EN
+s04-c15,la-chanson-du-roi-dagobert,La chanson du roi Dagobert,pierre-baudouin,590,0.72,537,0.60,COM_MISSING
+s04-c16,les-vaincus-joseph-d-arimathee,Les Vaincus. Joseph d'Arimathée,gabriel-trarieux,1532,0.72,454,0.46,COM_MISSING|LOW_PROSE_EN
+s04-c17,affaire-dreyfus-debats-parlementaires,Affaire Dreyfus. Débats parlementaires,charles-peguy,5405,0.88,1592,0.83,COM_MISSING
+s04-c18,affaire-dreyfus-cahiers-de-la-quinzaine,Affaire Dreyfus. Cahiers de la Quinzaine,charles-peguy,214,0.87,28,0.82,COM_MISSING
+s04-c19,le-rhin-allemand,Le Rhin allemand,gaston-raphael,1703,0.90,53,0.75,COM_MISSING
+s04-c20,affaire-dreyfus-reprise-politique-parlementaire,Affaire Dreyfus. Reprise politique parlementaire,charles-peguy,2831,0.93,27,0.79,COM_MISSING
+s04-c21,edgar-quinet,Edgar Quinet,henry-michel,1857,0.93,32,0.86,COM_MISSING
+s04-c22,courriers-de-macedoine,Courriers de Macédoine,maurice-kahn,2356,0.91,53,0.80,COM_MISSING
+s05-c01,les-massacres-de-kichinef,Les massacres de Kichinef,henri-dagan,2634,0.91,57,0.69,COM_MISSING
+s05-c02,la-vie-d-evariste-galois,La vie d'Evariste Galois,paul-dupuy,2401,0.93,37,0.93,COM_MISSING
+s05-c03,le-monument-de-renan,Le monument de Renan,charles-peguy,2284,0.91,39,0.76,COM_MISSING
+s05-c04,le-theatre-du-peuple,Le Théâtre du Peuple,romain-rolland,986,0.82,48,0.81,COM_MISSING
+s05-c05,discours-pour-la-liberte,Discours pour la liberté,georges-clemenceau,3518,0.91,86,0.88,COM_MISSING
+s05-c06,histoire-de-quatre-ans-1997-2001,"Histoire de quatre ans, 1997-2001",daniel-halevy,609,0.88,390,0.86,COM_MISSING
+s05-c07,notes-sur-la-hollande,Notes sur la Hollande,henri-michel,1778,0.94,37,0.90,COM_MISSING
+s05-c07,moines-de-l-athos,Moines de l'Athos,jerome-et-jean-tharaud,1391,0.93,6,0.75,COM_MISSING
+s05-c08,maximilien-robespierre,Maximilien Robespierre,karl-brunnemann,4252,0.95,59,0.77,COM_MISSING
 s05-c09,jean-christophe-i-l-aube,Jean-Christophe. I. L'aube,romain-rolland,458,0.87,430,0.82,COM_MISSING
 s05-c10,jean-christophe,Jean-Christophe. II. Le matin,romain-rolland,456,0.88,441,0.85,COM_MISSING
-s05-c11,le-monde-sans-dieu,Le monde sans Dieu,mangasarian,1421,0.93,61,0.69,COM_MISSING
-s05-c12,petites-garnisons,Petites garnisons,charles-peguy,740,0.96,33,0.70,COM_MISSING
+s05-c11,le-monde-sans-dieu,Le monde sans Dieu,mangasarian,1434,0.91,61,0.69,COM_MISSING
+s05-c12,petites-garnisons,Petites garnisons,charles-peguy,742,0.94,33,0.70,COM_MISSING
 s05-c13,les-vaincus-hypathie,Les Vaincus. Hypathie,gabriel-trarieux,617,0.46,22,0.67,COM_MISSING|LOW_PROSE_FR
 s05-c14,gaston-paris,Gaston Paris,joseph-bedier,286,0.78,20,0.74,COM_MISSING
-s05-c15,jean-des-brebis,Jean des Brebis,emile-moselly,4668,0.93,68,0.81,COM_MISSING
-s05-c16,le-congres-de-dresde-edition-gaston-raphael,"Le congrès de Dresde, édition GASTON RAPHAEL",charles-peguy,974,0.81,92,0.75,COM_MISSING
-s05-c17,a-chaque-jour,A chaque jour,francois-porche,1005,0.93,583,0.89,COM_MISSING
-s05-c18,prologue-d-une-revolution,Prologue d'une Révolution,louis-menard,6550,0.91,84,0.71,COM_MISSING
-s05-c19,les-hobereaux,Les hobereaux,jerome-et-jean-tharaud,1315,0.87,0,,COM_MISSING|NO_EN
-s05-c20,congres-des-u-p-mai-1904,Congrès des U.P. mai 1904,charles-peguy,2994,0.86,105,0.54,COM_MISSING
-s06-c01,texte-sans-commentaires-catalogue-analytique-sommaire,Texte sans commentaires. Catalogue analytique sommaire,charles-peguy,5703,0.87,43,0.80,COM_MISSING
-s06-c02,l-egalite-devant-l-instruction,L'égalité devant l'instruction,alexis-bertrand,3688,0.93,71,0.75,COM_MISSING
-s06-c03,zangwill,Zangwill,charles-peguy,163,0.87,162,0.89,COM_MISSING
-s06-c03,chad-gadya,Chad Gadya!,israel-zangwill,69,0.92,64,0.82,COM_MISSING
-s06-c04,un-essai-de-monopole,Un essai de monopole,charles-peguy,128,0.97,19,0.95,COM_MISSING
-s06-c04,l-enseignement-primaire-a-madagascar,L'enseignement primaire à Madagascar,raoul-allier,585,0.79,20,0.69,COM_MISSING
-s06-c05,le-testament-politique-de-waldeck-rousseau,Le testament politique de Waldeck-Rousseau,charles-peguy,3348,0.90,9,0.90,COM_MISSING
-s06-c06,juifs-russes,Juifs russes,georges-delahache,465,0.77,481,0.75,COM_MISSING
-s06-c07,les-primitifs-francais-contes-de-la-vierge,"Les primitifs français, contes de la Vierge",jerome-et-jean-tharaud,1590,0.93,30,0.79,COM_MISSING
+s05-c15,jean-des-brebis,Jean des Brebis,emile-moselly,4606,0.93,68,0.81,COM_MISSING
+s05-c16,le-congres-de-dresde-edition-gaston-raphael,"Le congrès de Dresde, édition GASTON RAPHAEL",charles-peguy,979,0.81,92,0.75,COM_MISSING
+s05-c17,a-chaque-jour,A chaque jour,francois-porche,1003,0.93,583,0.89,COM_MISSING
+s05-c18,prologue-d-une-revolution,Prologue d'une Révolution,louis-menard,6432,0.92,84,0.71,COM_MISSING
+s05-c19,les-hobereaux,Les hobereaux,jerome-et-jean-tharaud,1277,0.87,0,,COM_MISSING|NO_EN
+s05-c20,congres-des-u-p-mai-1904,Congrès des U.P. mai 1904,charles-peguy,2880,0.86,105,0.54,COM_MISSING
+s06-c01,texte-sans-commentaires-catalogue-analytique-sommaire,Texte sans commentaires. Catalogue analytique sommaire,charles-peguy,5563,0.87,43,0.80,COM_MISSING
+s06-c02,l-egalite-devant-l-instruction,L'égalité devant l'instruction,alexis-bertrand,3583,0.93,71,0.75,COM_MISSING
+s06-c03,zangwill,Zangwill,charles-peguy,174,0.83,162,0.89,COM_MISSING
+s06-c03,chad-gadya,Chad Gadya!,israel-zangwill,70,0.91,64,0.82,COM_MISSING
+s06-c04,un-essai-de-monopole,Un essai de monopole,charles-peguy,129,0.96,19,0.95,COM_MISSING
+s06-c04,l-enseignement-primaire-a-madagascar,L'enseignement primaire à Madagascar,raoul-allier,588,0.79,20,0.69,COM_MISSING
+s06-c05,le-testament-politique-de-waldeck-rousseau,Le testament politique de Waldeck-Rousseau,charles-peguy,3306,0.90,9,0.90,COM_MISSING
+s06-c06,juifs-russes,Juifs russes,georges-delahache,465,0.76,481,0.75,COM_MISSING
+s06-c07,les-primitifs-francais-contes-de-la-vierge,"Les primitifs français, contes de la Vierge",jerome-et-jean-tharaud,1579,0.93,30,0.79,COM_MISSING
 s06-c08,jean-christophe,Jean-Christophe. III. L'adolescent,romain-rolland,888,0.88,806,0.80,COM_MISSING
 s06-c08,librairie-des-cahiers,Librairie des cahiers,charles-peguy,75,0.82,0,,COM_MISSING|NO_EN
-s06-c09,textes-formant-dossier,Textes formant dossier,charles-peguy,78,0.89,0,,COM_MISSING|NO_EN
+s06-c09,textes-formant-dossier,Textes formant dossier,charles-peguy,80,0.87,0,,COM_MISSING|NO_EN
 s06-c09,la-delation-aux-droits-de-l-homme,La délation aux Droits de l'Homme,charles-peguy,742,0.78,7,0.70,COM_MISSING
-s06-c10,yves-madec-professeur-de-college,Yves Madec professeur de collège,brenn,6348,0.91,8,0.67,COM_MISSING
-s06-c11,la-tragedie-d-elektre-et-oreste,La tragédie d'Elektre et Oreste,andre-suares,3313,0.80,23,0.77,COM_MISSING
-s06-c12,spartacus,Spartacus,urbain-gohier,1943,0.70,12,0.80,COM_MISSING
-s06-c12,reponse-a-yves-madec,Réponse de M. Chamain à Yves Madec,anonymous,19,0.83,0,,COM_MISSING|NO_EN
+s06-c10,yves-madec-professeur-de-college,Yves Madec professeur de collège,brenn,6095,0.91,8,0.67,COM_MISSING
+s06-c11,la-tragedie-d-elektre-et-oreste,La tragédie d'Elektre et Oreste,andre-suares,3261,0.72,23,0.77,COM_MISSING
+s06-c12,spartacus,Spartacus,urbain-gohier,1921,0.67,12,0.80,COM_MISSING
+s06-c12,reponse-a-yves-madec,Réponse de M. Chamain à Yves Madec,anonymous,20,0.80,0,,COM_MISSING|NO_EN
 s06-c13,l-eglise-et-l-etat,L'Eglise et l'Etat,leon-tolstoi,50,0.94,1,0.50,COM_MISSING
 s06-c13,les-evenements-actuels-en-russie,les événements actuels en Russie,leon-tolstoi,52,0.88,7,0.70,COM_MISSING
-s06-c14,la-separation-des-eglises-et-de-l-etat,La séparation des Eglises et de l'Etat,raoul-allier,13893,0.92,5,0.45,COM_MISSING|LOW_PROSE_EN
+s06-c14,la-separation-des-eglises-et-de-l-etat,La séparation des Eglises et de l'Etat,raoul-allier,13661,0.92,5,0.45,COM_MISSING|LOW_PROSE_EN
 s06-c14,la-delation-aux-droits-de-l-homme,La délation aux Droits de l'Homme,charles-peguy,17,0.81,0,,COM_MISSING|NO_EN
-s06-c15,la-tragedie-de-tristan-et-iseut,La tragédie de Tristan et Iseut,eddy-marix,2434,0.82,1,0.33,COM_MISSING|LOW_PROSE_EN
-s06-c16,la-vie-et-les-propheties-du-comte-de-gobineau,La vie et les prophéties du comte de Gobineau,robert-dreyfus,6608,0.93,6,0.60,COM_MISSING
+s06-c15,la-tragedie-de-tristan-et-iseut,La tragédie de Tristan et Iseut,eddy-marix,2403,0.76,1,0.33,COM_MISSING|LOW_PROSE_EN
+s06-c16,la-vie-et-les-propheties-du-comte-de-gobineau,La vie et les prophéties du comte de Gobineau,robert-dreyfus,6497,0.92,6,0.60,COM_MISSING
 s06-c16,libres-entretiens,Libres entretiens,charles-peguy,21,0.88,0,,COM_MISSING|NO_EN
-s06-c17,catholicisme-et-critique,Catholicisme et critique,paul-desjardins,2568,0.95,9,0.75,COM_MISSING
+s06-c17,catholicisme-et-critique,Catholicisme et critique,paul-desjardins,2499,0.95,9,0.75,COM_MISSING
 s06-c17,bibliotheques-publiques,Bibliothèques publiques,charles-peguy,11,0.92,0,,COM_MISSING|NO_EN
-s07-c01,petit-index-alphabetique,Petit index alphabétique,charles-peguy,1145,0.87,22,0.65,COM_MISSING
-s07-c02,la-paix-et-la-guerre,La paix et la guerre,charles-richet,1645,0.93,22,0.85,COM_MISSING
+s07-c01,petit-index-alphabetique,Petit index alphabétique,charles-peguy,1127,0.83,22,0.65,COM_MISSING
+s07-c02,la-paix-et-la-guerre,La paix et la guerre,charles-richet,1609,0.93,22,0.85,COM_MISSING
 s07-c03,notre-patrie,Notre patrie,charles-peguy,485,0.92,473,0.90,COM_MISSING
-s07-c04,la-separation-au-senat,La séparation au Sénat,raoul-allier,7133,0.92,23,0.77,COM_MISSING
-s07-c04,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,42,0.91,0,,COM_MISSING|NO_EN
-s07-c05,courrier-de-russie,Courrier de Russie,charles-peguy,642,0.92,12,0.92,COM_MISSING
-s07-c05,le-22-janvier,Le 22 janvier,etienne-avenard,6126,0.94,22,0.88,COM_MISSING
+s07-c04,la-separation-au-senat,La séparation au Sénat,raoul-allier,6984,0.92,23,0.77,COM_MISSING
+s07-c04,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,42,0.89,0,,COM_MISSING|NO_EN
+s07-c05,courrier-de-russie,Courrier de Russie,charles-peguy,619,0.92,12,0.92,COM_MISSING
+s07-c05,le-22-janvier,Le 22 janvier,etienne-avenard,5832,0.93,22,0.88,COM_MISSING
 s07-c05,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,7,0.78,0,,COM_MISSING|NO_EN
-s07-c06,le-congo-leopoldien,Le Congo léopoldien,morel-et-pierre-mille,4306,0.91,29,0.97,COM_MISSING
-s07-c07,les-suppliants-paralleles,Les suppliants parallèles,charles-peguy,263,0.71,263,0.72,COM_MISSING
-s07-c07,les-suppliants,Les suppliants,francois-porche,177,0.91,0,0.00,COM_MISSING|EMPTY_EN
-s07-c08,louis-de-gonzague,Louis de Gonzague,charles-peguy,45,0.98,19,0.83,COM_MISSING
+s07-c06,le-congo-leopoldien,Le Congo léopoldien,morel-et-pierre-mille,4117,0.91,29,0.97,COM_MISSING
+s07-c07,les-suppliants-paralleles,Les suppliants parallèles,charles-peguy,263,0.70,263,0.72,COM_MISSING
+s07-c07,les-suppliants,Les suppliants,francois-porche,174,0.91,0,0.00,COM_MISSING|EMPTY_EN
+s07-c08,louis-de-gonzague,Louis de Gonzague,charles-peguy,45,0.96,19,0.83,COM_MISSING
 s07-c08,et-vous-riez,Et vous riez,andre-spire,860,0.77,1,0.50,COM_MISSING
-s07-c08,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,54,0.86,0,,COM_MISSING|NO_EN
-s07-c09,de-la-situation-faite-a-l-enseignement-superieur-i,De la situation faite à l'enseignement supérieur. I,ferdinand-lot,2263,0.89,33,0.61,COM_MISSING
-s07-c10,les-freres-ennemis,Les frères ennemis,jerome-et-jean-tharaud,1908,0.91,38,0.88,COM_MISSING
-s07-c11,de-la-situation-faite-a-l-enseignement-superieur,De la situation faite à l'enseignement supérieur,ferdinand-lot,3014,0.91,109,0.87,COM_MISSING
-s07-c12,le-congo-francais,Le Congo français,felicien-challaye,320,0.89,44,0.94,COM_MISSING
-s07-c13,de-la-situation-faite-a-la-defense-militaire,De la situation faite à la défense militaire,georges-picquart,2257,0.90,30,0.88,COM_MISSING
-s07-c14,les-vaincus-savonarole,Les Vaincus. Savonarole,gabriel-trarieux,2516,0.79,14,0.41,COM_MISSING|LOW_PROSE_EN
-s07-c15,les-cahiers-d-arnold-scherer,Les cahiers d'Arnold Scherer,charles-peguy,2816,0.91,16,0.73,COM_MISSING
-s07-c16,les-deux-congos,Les deux Congos,pierre-mille,2114,0.91,7,0.88,COM_MISSING
-s07-c17,heureux-qui-comme-ulysse,Heureux qui comme Ulysse,jean-schlumberger,1594,0.80,38,0.67,COM_MISSING
-s07-c18,la-vie-de-michel-ange-i-la-lutte,La vie de Michel-Ange. I. La lutte,romain-rolland,483,0.79,453,0.78,COM_MISSING
-s07-c19,les-retours-les-haleurs-le-soldat,"Les retours. Les haleurs, le soldat",emile-moselly,1240,0.91,48,0.87,COM_MISSING
-s08-c01,petit-index-alphabetique,Petit index alphabétique,charles-peguy,1290,0.88,36,0.80,COM_MISSING
-s08-c02,la-vie-de-michel-ange,La vie de Michel-Ange,romain-rolland,653,0.58,395,0.77,COM_MISSING
-s08-c03,de-la-situation-faite-a-l-histoire-et-a-la-sociologie,De la situation faite à l'histoire et à la sociologie,charles-peguy,1488,0.93,120,0.98,COM_MISSING
+s07-c08,cahiers-de-la-quinzaine,Cahiers de la Quinzaine,charles-peguy,54,0.84,0,,COM_MISSING|NO_EN
+s07-c09,de-la-situation-faite-a-l-enseignement-superieur-i,De la situation faite à l'enseignement supérieur. I,ferdinand-lot,2172,0.88,33,0.61,COM_MISSING
+s07-c10,les-freres-ennemis,Les frères ennemis,jerome-et-jean-tharaud,1846,0.91,38,0.88,COM_MISSING
+s07-c11,de-la-situation-faite-a-l-enseignement-superieur,De la situation faite à l'enseignement supérieur,ferdinand-lot,2845,0.91,109,0.87,COM_MISSING
+s07-c12,le-congo-francais,Le Congo français,felicien-challaye,383,0.91,44,0.94,COM_MISSING
+s07-c13,de-la-situation-faite-a-la-defense-militaire,De la situation faite à la défense militaire,georges-picquart,2178,0.90,30,0.88,COM_MISSING
+s07-c14,les-vaincus-savonarole,Les Vaincus. Savonarole,gabriel-trarieux,2465,0.76,14,0.41,COM_MISSING|LOW_PROSE_EN
+s07-c15,les-cahiers-d-arnold-scherer,Les cahiers d'Arnold Scherer,charles-peguy,2648,0.91,16,0.73,COM_MISSING
+s07-c16,les-deux-congos,Les deux Congos,pierre-mille,2015,0.91,7,0.88,COM_MISSING
+s07-c17,heureux-qui-comme-ulysse,Heureux qui comme Ulysse,jean-schlumberger,1565,0.80,38,0.67,COM_MISSING
+s07-c18,la-vie-de-michel-ange-i-la-lutte,La vie de Michel-Ange. I. La lutte,romain-rolland,483,0.78,453,0.78,COM_MISSING
+s07-c19,les-retours-les-haleurs-le-soldat,"Les retours. Les haleurs, le soldat",emile-moselly,1184,0.91,48,0.87,COM_MISSING
+s08-c01,petit-index-alphabetique,Petit index alphabétique,charles-peguy,1229,0.86,36,0.80,COM_MISSING
+s08-c02,la-vie-de-michel-ange,La vie de Michel-Ange,romain-rolland,653,0.57,395,0.77,COM_MISSING
+s08-c03,de-la-situation-faite-a-l-histoire-et-a-la-sociologie,De la situation faite à l'histoire et à la sociologie,charles-peguy,1416,0.94,120,0.98,COM_MISSING
 s08-c04,jean-christophe,Jean-Christophe. IV. La révolte. 1. Sables mouvants,romain-rolland,326,0.90,273,0.88,COM_MISSING
-s08-c05,de-la-situation-faite-au-parti-intellectuel,De la situation faite au parti intellectuel,charles-peguy,131,0.96,143,0.96,COM_MISSING
+s08-c05,de-la-situation-faite-au-parti-intellectuel,De la situation faite au parti intellectuel,charles-peguy,134,0.96,143,0.96,COM_MISSING
 s08-c06,jean-christophe,Jean-Christophe. IV. La révolte. 2. L'enlisement,romain-rolland,430,0.91,394,0.84,COM_MISSING
-s08-c07,les-sonnets-de-shakespeare-i,Les sonnets de Shakespeare. I,marie-garnier,1005,0.90,81,0.72,COM_MISSING
-s08-c08,le-livre-des-livres,Le livre des livres,jean-bonnerot,732,0.92,57,0.85,COM_MISSING
+s08-c07,les-sonnets-de-shakespeare-i,Les sonnets de Shakespeare. I,marie-garnier,980,0.91,81,0.72,COM_MISSING
+s08-c08,le-livre-des-livres,Le livre des livres,jean-bonnerot,724,0.92,57,0.85,COM_MISSING
 s08-c09,jean-christophe,Jean-Christophe. IV. La révolte. 3. La délivrance,romain-rolland,548,0.84,504,0.79,COM_MISSING
-s08-c10,polonais-et-prussiens-i,Polonais et Prussiens. I,edmond-bernus,2170,0.90,17,0.74,COM_MISSING
-s08-c11,bar-cochebas-notre-honneur,"Bar-Cochebas, notre honneur",jerome-et-jean-tharaud,1519,0.94,32,0.80,COM_MISSING
-s08-c12,polonais-et-prussiens,Polonais et Prussiens,edmond-bernus,1554,0.88,1,0.25,COM_MISSING|LOW_PROSE_EN
-s08-c13,swift,Swift,henriette-cordelet,1274,0.91,46,0.71,COM_MISSING
-s08-c14,polonais-et-prussiens,Polonais et Prussiens,edmond-bernus,2041,0.90,1,0.25,COM_MISSING|LOW_PROSE_EN
-s08-c15,les-sonnets-de-shakespeare,Les sonnets de Shakespeare,marie-garnier,1163,0.89,15,0.68,COM_MISSING
-s08-c16,les-preoccupations-metaphysiques-des-physiciens-modernes,Les préoccupations métaphysiques des physiciens modernes,georges-sorel,1850,0.93,1,0.25,COM_MISSING|LOW_PROSE_EN
-s09-c01,de-la-situation-faite-au-parti-intellectuel-devant-les-accidents-de-la-gloire-temporelle,De la situation faite au parti intellectuel devant les accidents de la gloire temporelle,charles-peguy,3281,0.93,256,0.97,COM_MISSING
-s09-c02,quarante-huit,Quarante-Huit,robert-dreyfus,3057,0.91,5,0.62,COM_MISSING
-s09-c03,the-socialist-party-and-the-trade-unions,Le parti socialiste et les syndicats,etienne-buisson,527,0.98,400,0.93,COM_MISSING
-s09-c04,le-rouet-d-ivoire,Le rouet d'ivoire,emile-moselly,3269,0.91,7,0.58,COM_MISSING
-s09-c05,la-representation-proportionnelle,La représentation proportionnelle,von-wendt,1770,0.92,6,0.67,COM_MISSING
-s09-c06,un-episode,Un épisode,daniel-halevy,1113,0.91,221,0.89,COM_MISSING
-s09-c07,par-le-chemin-des-souvenances,Par le chemin des souvenances,rene-salome,1309,0.94,480,0.92,COM_MISSING
-s09-c08,der-professor-ist-die-deutsche-nationalkrankheit,Der Professor ist die deutsche Nationalkrankheit,gaston-raphael,1996,0.90,7,0.78,COM_MISSING
-s09-c09,alexandre-weill-ou-le-prophete-du-faubourg-saint-honore,"Alexandre Weill, ou le prophète du Faubourg Saint-Honoré",robert-dreyfus,1361,0.92,237,0.85,COM_MISSING
-s09-c10,mes-cahiers-rouges-i,Mes cahiers rouges. I,maxime-vuillaume,1318,0.90,215,0.88,COM_MISSING
-s09-c11,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,1839,0.89,57,0.90,COM_MISSING
-s09-c12,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,2233,0.88,1,0.33,COM_MISSING|LOW_PROSE_EN
+s08-c10,polonais-et-prussiens-i,Polonais et Prussiens. I,edmond-bernus,2054,0.90,17,0.74,COM_MISSING
+s08-c11,bar-cochebas-notre-honneur,"Bar-Cochebas, notre honneur",jerome-et-jean-tharaud,1416,0.95,32,0.80,COM_MISSING
+s08-c12,polonais-et-prussiens,Polonais et Prussiens,edmond-bernus,1464,0.87,1,0.25,COM_MISSING|LOW_PROSE_EN
+s08-c13,swift,Swift,henriette-cordelet,1222,0.91,46,0.71,COM_MISSING
+s08-c14,polonais-et-prussiens,Polonais et Prussiens,edmond-bernus,1910,0.90,1,0.25,COM_MISSING|LOW_PROSE_EN
+s08-c15,les-sonnets-de-shakespeare,Les sonnets de Shakespeare,marie-garnier,1150,0.90,15,0.68,COM_MISSING
+s08-c16,les-preoccupations-metaphysiques-des-physiciens-modernes,Les préoccupations métaphysiques des physiciens modernes,georges-sorel,1736,0.93,1,0.25,COM_MISSING|LOW_PROSE_EN
+s09-c01,de-la-situation-faite-au-parti-intellectuel-devant-les-accidents-de-la-gloire-temporelle,De la situation faite au parti intellectuel devant les accidents de la gloire temporelle,charles-peguy,3024,0.94,256,0.97,COM_MISSING
+s09-c02,quarante-huit,Quarante-Huit,robert-dreyfus,2820,0.92,5,0.62,COM_MISSING
+s09-c03,the-socialist-party-and-the-trade-unions,Le parti socialiste et les syndicats,etienne-buisson,526,0.97,400,0.93,COM_MISSING
+s09-c04,le-rouet-d-ivoire,Le rouet d'ivoire,emile-moselly,3155,0.91,7,0.58,COM_MISSING
+s09-c05,la-representation-proportionnelle,La représentation proportionnelle,von-wendt,1690,0.90,6,0.67,COM_MISSING
+s09-c06,un-episode,Un épisode,daniel-halevy,1092,0.92,221,0.89,COM_MISSING
+s09-c07,par-le-chemin-des-souvenances,Par le chemin des souvenances,rene-salome,1297,0.94,480,0.92,COM_MISSING
+s09-c08,der-professor-ist-die-deutsche-nationalkrankheit,Der Professor ist die deutsche Nationalkrankheit,gaston-raphael,1927,0.89,7,0.78,COM_MISSING
+s09-c09,alexandre-weill-ou-le-prophete-du-faubourg-saint-honore,"Alexandre Weill, ou le prophète du Faubourg Saint-Honoré",robert-dreyfus,1352,0.91,237,0.85,COM_MISSING
+s09-c10,mes-cahiers-rouges-i,Mes cahiers rouges. I,maxime-vuillaume,1297,0.90,215,0.88,COM_MISSING
+s09-c11,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,1821,0.89,57,0.90,COM_MISSING
+s09-c12,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,2197,0.87,1,0.33,COM_MISSING|LOW_PROSE_EN
 s09-c13,jean-christophe-a-paris-i-la-foire-sur-la-place-1,Jean-Christophe à Paris. I. La foire sur la Place. 1,romain-rolland,440,0.85,385,0.86,COM_MISSING
 s09-c14,jean-christophe-in-paris-i-the-fair-on-the-square-2,Jean-Christophe in Paris. I. The Fair on the Square. 2,romain-rolland,412,0.94,387,0.88,COM_MISSING
 s09-c15,jean-christophe-a-paris-antoinette,Jean-Christophe à Paris. Antoinette,romain-rolland,306,0.90,295,0.88,COM_MISSING
-s09-c16,quand-panurge-ressuscita,Quand Panurge ressuscita,pierre-mille,3116,0.92,120,0.88,COM_MISSING
-s10-c01,l-enfant-et-la-reine-morte,L'enfant et la reine morte,pierre-mille,3707,0.89,156,0.83,COM_MISSING
-s10-c02,dix-contes-ecrits-dans-le-nord,Dix contes écrits dans le Nord,pierre-hamp,1799,0.90,34,0.74,COM_MISSING
-s10-c03,la-peine-des-hommes-i-maree-fraiche,La peine des hommes. I. Marée fraîche,pierre-hamp,1728,0.89,12,0.75,COM_MISSING
-s10-c04,vin-de-champagne,Vin de Champagne,pierre-hamp,3271,0.90,0,0.00,COM_MISSING|EMPTY_EN
-s10-c05,le-portrait-d-ibsen,Le portrait d'Ibsen,andre-suares,328,0.96,5,0.71,COM_MISSING
-s10-c06,plus-pres-des-choses,Plus près des choses,rene-salome,1888,0.94,28,0.88,COM_MISSING
-s10-c07,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,2797,0.89,9,0.75,COM_MISSING
-s10-c08,mes-cahiers-rouges-v,Mes cahiers rouges. V,maxime-vuillaume,2348,0.88,708,0.83,COM_MISSING
-s10-c09,dans-la-maison-1,Dans la maison. 1,romain-rolland,290,0.89,269,0.85,COM_MISSING
+s09-c16,quand-panurge-ressuscita,Quand Panurge ressuscita,pierre-mille,3063,0.92,120,0.88,COM_MISSING
+s10-c01,l-enfant-et-la-reine-morte,L'enfant et la reine morte,pierre-mille,3571,0.88,156,0.83,COM_MISSING
+s10-c02,dix-contes-ecrits-dans-le-nord,Dix contes écrits dans le Nord,pierre-hamp,1744,0.90,34,0.74,COM_MISSING
+s10-c03,la-peine-des-hommes-i-maree-fraiche,La peine des hommes. I. Marée fraîche,pierre-hamp,1635,0.89,12,0.75,COM_MISSING
+s10-c04,vin-de-champagne,Vin de Champagne,pierre-hamp,3062,0.89,0,0.00,COM_MISSING|EMPTY_EN
+s10-c05,le-portrait-d-ibsen,Le portrait d'Ibsen,andre-suares,327,0.96,5,0.71,COM_MISSING
+s10-c06,plus-pres-des-choses,Plus près des choses,rene-salome,1892,0.95,28,0.88,COM_MISSING
+s10-c07,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,2732,0.89,9,0.75,COM_MISSING
+s10-c08,mes-cahiers-rouges-v,Mes cahiers rouges. V,maxime-vuillaume,2288,0.88,708,0.83,COM_MISSING
+s10-c09,dans-la-maison-1,Dans la maison. 1,romain-rolland,296,0.89,269,0.85,COM_MISSING
 s10-c09,la-voce,La Voce,romain-rolland,19,0.76,0,,COM_MISSING|NO_EN
 s10-c09,theatre-de-la-revolution,Théâtre de la Révolution,romain-rolland,16,0.84,0,,COM_MISSING|NO_EN
 s10-c10,jean-christophe-a-paris,Jean-Christophe à Paris. II. Dans la maison. 2,romain-rolland,417,0.88,410,0.89,COM_MISSING
-s10-c11,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,503,0.88,0,,COM_MISSING|NO_EN
-s10-c12,le-travail-de-zarathoustra,Le travail de Zarathoustra,daniel-halevy,333,0.78,2,0.67,COM_MISSING
-s10-c13,a-nos-amis-a-nos-abonnes,"A nos amis, à nos abonnés",charles-peguy,1736,0.95,135,0.93,COM_MISSING
-s11-c01,visite-a-pascal,Visite à Pascal,andre-suares,131,0.92,130,0.96,COM_MISSING
-s11-c02,le-portique,Le portique,gabriel-trarieux,1275,0.90,2,0.67,COM_MISSING
+s10-c11,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,504,0.88,0,,COM_MISSING|NO_EN
+s10-c12,le-travail-de-zarathoustra,Le travail de Zarathoustra,daniel-halevy,334,0.78,2,0.67,COM_MISSING
+s10-c13,a-nos-amis-a-nos-abonnes,"A nos amis, à nos abonnés",charles-peguy,1688,0.95,135,0.93,COM_MISSING
+s11-c01,visite-a-pascal,Visite à Pascal,andre-suares,131,0.89,130,0.96,COM_MISSING
+s11-c02,le-portique,Le portique,gabriel-trarieux,1275,0.88,2,0.67,COM_MISSING
 s11-c03,l-homme-en-proie-aux-enfants,L'homme en proie aux enfants,albert-thierry,2307,0.90,2,0.67,COM_MISSING
-s11-c04,la-carte-au-lisere-vert,La carte au liseré vert,georges-delahache,5168,0.92,676,0.77,COM_MISSING
-s11-c05,israel-zangwill,Israël Zangwill,andre-spire,1935,0.93,313,0.59,COM_MISSING
+s11-c04,la-carte-au-lisere-vert,La carte au liseré vert,georges-delahache,4979,0.92,676,0.77,COM_MISSING
+s11-c05,israel-zangwill,Israël Zangwill,andre-spire,1889,0.92,313,0.59,COM_MISSING
 s11-c06,le-mystere-de-la-charite-de-jeanne-d-arc,Le mystère de la charité de Jeanne d'Arc,charles-peguy,2443,0.78,2241,0.72,COM_MISSING
 s11-c07,jean-christophe,Jean-Christophe. III. La fin du voyage. I. Les amies. 1,romain-rolland,506,0.89,465,0.82,COM_MISSING
 s11-c08,jean-christophe,Jean-Christophe. III. La fin du voyage. I. Les amies. 2,romain-rolland,388,0.87,354,0.81,COM_MISSING
-s11-c09,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,3075,0.87,1,0.25,COM_MISSING|LOW_PROSE_EN
-s11-c10,apologie-pour-notre-passe,Apologie pour notre passé,daniel-halevy,245,0.85,218,0.86,COM_MISSING
-s11-c11,la-maison-vers-le-lac,La maison vers le lac,joseph-melon,890,0.93,738,0.87,COM_MISSING
-s11-c12,notre-jeunesse-les-milliet,Notre jeunesse. Les Milliet,charles-peguy,5573,0.95,380,0.97,COM_MISSING|AUTHOR_MISMATCH(charles-peguy→paul-milliet)
-s11-c13,the-milliets-i-up-to-the-threshold-of-exile,Les Milliet. I — Jusqu'au seuil de l'exil,paul-milliet,963,0.89,932,0.78,COM_MISSING
-s11-c14,the-milliets-ii-farewells,Les Milliet. II — Adieux,paul-milliet,646,0.90,617,0.79,COM_MISSING
-s12-c01,victor-marie-comte-hugo,"Victor-Marie, comte Hugo",charles-peguy,831,0.87,940,0.78,COM_MISSING
-s12-c02,les-amis-des-cahiers,"""Les amis des cahiers""",paul-milliet,281,0.74,279,0.81,COM_MISSING
-s12-c03,my-first-testament,Mon premier testament,julien-benda,118,0.99,98,0.92,COM_MISSING
-s12-c04,vies-paralleles,Vies parallèles,paul-milliet,2549,0.92,529,0.78,COM_MISSING
+s11-c09,mes-cahiers-rouges,Mes cahiers rouges,maxime-vuillaume,2982,0.87,1,0.25,COM_MISSING|LOW_PROSE_EN
+s11-c10,apologie-pour-notre-passe,Apologie pour notre passé,daniel-halevy,247,0.85,218,0.86,COM_MISSING
+s11-c11,la-maison-vers-le-lac,La maison vers le lac,joseph-melon,877,0.93,738,0.87,COM_MISSING
+s11-c12,notre-jeunesse-les-milliet,Notre jeunesse. Les Milliet,charles-peguy,5327,0.95,380,0.97,COM_MISSING|AUTHOR_MISMATCH(charles-peguy→paul-milliet)
+s11-c13,the-milliets-i-up-to-the-threshold-of-exile,Les Milliet. I — Jusqu'au seuil de l'exil,paul-milliet,962,0.88,932,0.78,COM_MISSING
+s11-c14,the-milliets-ii-farewells,Les Milliet. II — Adieux,paul-milliet,651,0.88,617,0.79,COM_MISSING
+s12-c01,victor-marie-comte-hugo,"Victor-Marie, comte Hugo",charles-peguy,834,0.87,940,0.78,COM_MISSING
+s12-c02,les-amis-des-cahiers,"""Les amis des cahiers""",paul-milliet,282,0.73,279,0.81,COM_MISSING
+s12-c03,my-first-testament,Mon premier testament,julien-benda,133,0.99,98,0.92,COM_MISSING
+s12-c04,vies-paralleles,Vies parallèles,paul-milliet,2426,0.92,529,0.78,COM_MISSING
 s12-c04,lettre-de-georges-guy-grand,Lettre de Georges Guy-Grand,georges-guy-grand,9,0.75,0,,COM_MISSING|NO_EN
 s12-c05,dialogue-d-eleuthere,Dialogue d'Eleuthère,julien-benda,528,0.88,104,0.81,COM_MISSING
-s12-c06,les-milliet-v-jours-heureux,Les Milliet. V. Jours heureux,paul-milliet,3056,0.90,0,,COM_MISSING|NO_EN
+s12-c06,les-milliet-v-jours-heureux,Les Milliet. V. Jours heureux,paul-milliet,2991,0.90,0,,COM_MISSING|NO_EN
 s12-c07,tolstoi-vivant,Tolstoi vivant,andre-suares,341,0.73,354,0.84,COM_MISSING|AUTHOR_MISMATCH(andre-suares→leon-tolstoi)
-s12-c08,mes-maitres-et-mes-amis,Mes maîtres et mes amis,paul-milliet,3172,0.92,536,0.82,COM_MISSING
-s12-c09,l-ordination,L'ordination,julien-benda,324,0.93,14,0.78,COM_MISSING
-s12-c10,les-milliet,"Les Milliet (VII — Adrien de Tucé, Cinq ans au Mexique)",paul-milliet,1121,0.93,0,,COM_MISSING|NO_EN
+s12-c08,mes-maitres-et-mes-amis,Mes maîtres et mes amis,paul-milliet,3101,0.91,536,0.82,COM_MISSING
+s12-c09,l-ordination,L'ordination,julien-benda,274,0.93,14,0.78,COM_MISSING
+s12-c10,les-milliet,"Les Milliet (VII — Adrien de Tucé, Cinq ans au Mexique)",paul-milliet,1126,0.89,0,,COM_MISSING|NO_EN
 s12-c10,oeuvres-choisies-postface,Œuvres choisies (postface),charles-peguy,492,0.90,0,,COM_MISSING|NO_EN
-s13-c01,voyage-d-etudes-en-italie,Voyage d'études en Italie,paul-milliet,2838,0.92,618,0.83,COM_MISSING
-s13-c02,a-new-theologian-m-fernand-laudet,"Un nouveau théologien, M. Fernand Laudet",charles-peguy,836,0.97,770,0.95,COM_MISSING
-s13-c03,la-guerre-de-france,La guerre de France,paul-milliet,920,0.81,818,0.81,COM_MISSING
-s13-c04,le-porche-du-mystere-de-la-deuxieme-vertu,Le porche du mystère de la deuxième vertu,charles-peguy,3702,0.88,3525,0.85,COM_MISSING
+s13-c01,voyage-d-etudes-en-italie,Voyage d'études en Italie,paul-milliet,2818,0.91,618,0.83,COM_MISSING
+s13-c02,a-new-theologian-m-fernand-laudet,"Un nouveau théologien, M. Fernand Laudet",charles-peguy,839,0.96,770,0.95,COM_MISSING
+s13-c03,la-guerre-de-france,La guerre de France,paul-milliet,922,0.81,818,0.81,COM_MISSING
+s13-c04,le-porche-du-mystere-de-la-deuxieme-vertu,Le porche du mystère de la deuxième vertu,charles-peguy,3705,0.88,3525,0.85,COM_MISSING
 s13-c05,jean-christophe-le-buisson-ardent-1,Jean-Christophe. Le buisson ardent. 1,romain-rolland,288,0.86,271,0.83,COM_MISSING
 s13-c06,jean-christophe-le-buisson-ardent-2,Jean-Christophe. Le buisson ardent. 2,romain-rolland,479,0.86,444,0.80,COM_MISSING
-s13-c07,the-milliets-x-the-commune-and-the-second-siege-of-paris,Les Milliet. X — La Commune et le second siège de Paris,paul-milliet,596,0.91,598,0.82,COM_MISSING
+s13-c07,the-milliets-x-the-commune-and-the-second-siege-of-paris,Les Milliet. X — La Commune et le second siège de Paris,paul-milliet,596,0.88,598,0.82,COM_MISSING
 s13-c08,dostoievski,Dostoïevski,andre-suares,337,0.86,298,0.87,COM_MISSING
-s13-c09,un-cas-de-conscience,Un cas de conscience,paul-milliet,578,0.74,598,0.76,COM_MISSING
-s13-c10,l-ami-desabuse,L'ami désabusé,joseph-melon,1248,0.92,2,0.67,COM_MISSING
-s13-c11,deux-drames,Mes cahiers rouges. VIII. Deux drames,maxime-vuillaume,3560,0.90,792,0.58,COM_MISSING
-s13-c12,le-mystere-des-saints-innocents,Le mystère des saints Innocents,charles-peguy,2611,0.86,2812,0.84,COM_MISSING
+s13-c09,un-cas-de-conscience,Un cas de conscience,paul-milliet,581,0.74,598,0.76,COM_MISSING
+s13-c10,l-ami-desabuse,L'ami désabusé,joseph-melon,1243,0.92,2,0.67,COM_MISSING
+s13-c11,deux-drames,Mes cahiers rouges. VIII. Deux drames,maxime-vuillaume,3510,0.83,792,0.58,COM_MISSING
+s13-c12,le-mystere-des-saints-innocents,Le mystère des saints Innocents,charles-peguy,2612,0.86,2812,0.84,COM_MISSING
 s14-c01,de-napoleon,De Napoléon,andre-suares,80,0.66,80,0.70,COM_MISSING
 s14-c02,jean-christophe-la-nouvelle-journee-1,Jean-Christophe. La nouvelle journée. 1,romain-rolland,482,0.82,433,0.73,COM_MISSING
 s14-c03,jean-christophe-la-nouvelle-journee-2,Jean-Christophe. La nouvelle journée. 2,romain-rolland,334,0.90,311,0.84,COM_MISSING
-s14-c04,l-ordination,L'ordination. II — La chute,julien-benda,155,0.95,130,0.88,COM_MISSING
-s14-c05,la-tapisserie-de-sainte-genevieve-et-de-jeanne-d-arc,La tapisserie de sainte Geneviève et de Jeanne d'Arc,charles-peguy,1192,0.96,1174,0.95,COM_MISSING
+s14-c04,l-ordination,L'ordination. II — La chute,julien-benda,155,0.94,130,0.88,COM_MISSING
+s14-c05,la-tapisserie-de-sainte-genevieve-et-de-jeanne-d-arc,La tapisserie de sainte Geneviève et de Jeanne d'Arc,charles-peguy,1194,0.96,1174,0.95,COM_MISSING
 s14-c06,l-argent,L'argent,charles-peguy,208,0.95,204,0.95,COM_MISSING
-s14-c07,depuis-1880-l-enseignement-primaire,"Depuis 1880, l'enseignement primaire",naudy,2901,0.91,43,0.72,COM_MISSING
-s14-c08,les-chants-de-l-ame-reveillee,Les chants de l'âme réveillée,rene-salome,1321,0.96,0,,COM_MISSING|NO_EN
-s14-c09,l-argent-suite,L'argent suite,charles-peguy,533,0.98,520,0.99,COM_MISSING
-s14-c10,la-tapisserie-de-notre-dame,La tapisserie de Notre Dame,charles-peguy,840,0.96,749,0.86,COM_MISSING
-s14-c11,mes-cahiers-rouges,Mes cahiers rouges. IX — Lettres et témoignages,maxime-vuillaume,692,0.93,0,,COM_MISSING|NO_EN
+s14-c07,depuis-1880-l-enseignement-primaire,"Depuis 1880, l'enseignement primaire",naudy,2813,0.91,43,0.72,COM_MISSING
+s14-c08,les-chants-de-l-ame-reveillee,Les chants de l'âme réveillée,rene-salome,1321,0.95,0,,COM_MISSING|NO_EN
+s14-c09,l-argent-suite,L'argent suite,charles-peguy,533,0.97,520,0.99,COM_MISSING
+s14-c10,la-tapisserie-de-notre-dame,La tapisserie de Notre Dame,charles-peguy,839,0.96,749,0.86,COM_MISSING
+s14-c11,mes-cahiers-rouges,Mes cahiers rouges. IX — Lettres et témoignages,maxime-vuillaume,700,0.92,0,,COM_MISSING|NO_EN
 s15-c01,ecoute-israel,Ecoute Israël,edmond-fleg,1278,0.84,1281,0.83,COM_MISSING
-s15-c02,une-philosophie-pathetique,Une philosophie pathétique,julien-benda,2831,0.91,426,0.86,COM_MISSING
-s15-c03,la-loi-militaire,La loi militaire,joseph-reinach,1556,0.96,0,,COM_MISSING|NO_EN
+s15-c02,une-philosophie-pathetique,Une philosophie pathétique,julien-benda,2788,0.91,426,0.86,COM_MISSING
+s15-c03,la-loi-militaire,La loi militaire,joseph-reinach,1563,0.95,0,,COM_MISSING|NO_EN
 s15-c04,eve,Eve,charles-peguy,7535,0.99,7406,0.97,COM_MISSING
-s15-c05,francois-villon,François Villon,andre-suares,1465,0.93,201,0.57,COM_MISSING
-s15-c06,l-exode,L'Exode,georges-delahache,5016,0.91,334,0.88,COM_MISSING
-s15-c07,notre-pays,Notre pays,rene-salome,1474,0.93,1,0.33,COM_MISSING|LOW_PROSE_EN
-s15-c08,note-sur-m-bergson-et-la-philosophie-bergsonienne,Note sur M. Bergson et la philosophie bergsonienne,charles-peguy,130,0.99,124,1.00,COM_MISSING
-s15-c09,mes-cahiers-rouges-x-proscrits,Mes cahiers rouges. X. Proscrits,maxime-vuillaume,1778,0.91,1,0.33,COM_MISSING|LOW_PROSE_EN
-s15-c10,nous,Nous,francois-porche,1622,0.89,0,,COM_MISSING|NO_EN
+s15-c05,francois-villon,François Villon,andre-suares,1441,0.92,201,0.57,COM_MISSING
+s15-c06,l-exode,L'Exode,georges-delahache,5001,0.92,334,0.88,COM_MISSING
+s15-c07,notre-pays,Notre pays,rene-salome,1443,0.93,1,0.33,COM_MISSING|LOW_PROSE_EN
+s15-c08,note-sur-m-bergson-et-la-philosophie-bergsonienne,Note sur M. Bergson et la philosophie bergsonienne,charles-peguy,130,0.98,124,1.00,COM_MISSING
+s15-c09,mes-cahiers-rouges-x-proscrits,Mes cahiers rouges. X. Proscrits,maxime-vuillaume,1784,0.90,1,0.33,COM_MISSING|LOW_PROSE_EN
+s15-c10,nous,Nous,francois-porche,1614,0.89,0,,COM_MISSING|NO_EN

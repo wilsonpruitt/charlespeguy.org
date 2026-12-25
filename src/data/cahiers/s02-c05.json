@@ -10,7 +10,8 @@
       "slug": "pour-moi",
       "titleFr": "Pour moi",
       "author": "charles-peguy",
-      "isAvertissement": false
+      "isAvertissement": false,
+      "titleEn": "For Me"
     },
     {
       "slug": "contribution-aux-preuves",

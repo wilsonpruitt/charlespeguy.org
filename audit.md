@@ -5,7 +5,7 @@
 - **COM_MISSING**: 281
 - **NO_EN**: 24
 - **LOW_PROSE_EN**: 16
-- **EMPTY_EN**: 8
+- **EMPTY_EN**: 7
 - **AUTHOR_MISMATCH**: 4
 - **LOW_PROSE_FR**: 1
 
@@ -73,7 +73,6 @@
 
 ## EMPTY_EN
 
-- s01-c01--reponse-au-provincial: Réponse au Provincial  *charles-peguy*
 - s01-c06--la-meme-consultation-internationale: La même consultation internationale  *charles-peguy*
 - s01-c07--la-lumiere: La lumière  *jerome-et-jean-tharaud*
 - s01-c11--le-socialisme-et-les-intellectuels: Le Socialisme et les intellectuels  *charles-peguy*
