@@ -1,6 +1,6 @@
 # charlespeguy.org — session entry point
 
-**The plan is `COMPLETION-PLAN.md` (v2, 2026-08-24). Read it first, then
+**The plan is `COMPLETION-PLAN.md` (v3 amendment, 2026-12-24, on top of v2). Read it first, then
 `TRANSLATION-CONVENTIONS.md` (frozen) before any English work.** Nothing
 else in this repo or in memory is a plan; anything that disagrees with
 those two files is outdated.

@@ -1,4 +1,51 @@
-# charlespeguy.org — Completion plan v2 (all 229 cahiers, FR + EN online)
+# charlespeguy.org — Completion plan v3 (all 229 cahiers, FR + EN online)
+
+## v3 amendment, 2026-12-24 — READ FIRST; overrides v2 below where they differ
+
+**State, recounted from the piece bodies.** 267 pieces. FR 6.33M words, EN 3.21M.
+124 substantive pieces have full EN. **143 do not: 3.61M FR words to translate**
+(Péguy 40 / 799k, others 103 / 2.81M). v2's "3.30M" was FR minus the existing EN;
+use the 3.61M figure for cost, because most stubs and excerpts are translated whole.
+No translation has run since v2. `translate-batch.ts` is not built.
+
+**Changes to the plan**
+
+1. **Re-OCR no longer gates translation.** The noise ledger splits the 143 as 45 `old-ocr` pieces / 1.14M words, 21 `reocr` /
+   447k, 3 filter-blocked / 49k, 74 clean / 1.97M. Sampled middles of three noisy files
+   (s04-c20, s07-c11, s05-c08) are speckled but readable. Translate from them, and mark
+   what cannot be read `[illegible in source]` (conventions §1). Re-OCR only pieces whose
+   English comes back with many such marks. G4 (Gallica downloads) leaves the critical path.
+2. **Model: Opus 5.6 through the Batch API** ($2 / $10 per MTok). Estimate for all
+   143: about $90, budget $130. Sonnet 5.6 is half that. Token ratios are assumed, not
+   measured; the pilot's `usage` figures replace them before the full run.
+3. **NEW GATE, B0: fix the piece boundaries before paying for translation.** Several files
+   carry a neighbouring cahier's text. Evidence: `audit-screens/overlap-verse-2026-12-24.txt`.
+   Worst: s08-c02 L'Abdication is 95% *Vie de Michel-Ange*; s08-c10 is 44% *Jean-Christophe*;
+   s06-c02 holds about 24k words of s06-c03; s13-c10 holds 24k of s13-c11; s12-c05/c06 share
+   13k, s10-c12/c13 share 14k, s04-c11/s05-c11 share 9k; s05-c14 and s05-c13 are mostly
+   inside s05-c11. Roughly 150k words are duplicated. Not all overlap is error: Péguy reprinted
+   texts (s01-c02/s03-c12 may be that). The overlap test cannot see text misfiled only once:
+   s06-c11 *Élektre* opens with some 41k words that look like s06-c10 *Yves Madec* and ends in
+   s06-c12 *Spartacus*. So check the opening, the end and any title page inside each of the 143.
+4. **Verse is held out of the prose batch.** By line shape: s06-c15, s07-c07, s07-c08, s08-c07,
+   s08-c08, s08-c15, s10-c06, s11-c02, s14-c08, s15-c07, s15-c10, about 119k words, plus the
+   *Élektre* proper. (s05-c19 also trips the test; check it.) Needs a verse pilot, per §9.
+   **Prose pilot:** s01-c06 (missing), s02-c13 (excerpt to extend), s04-c21 (noisy FR).
+5. **Ève: Wilson's gap hunt is done** (`eve-parallel.csv` is now his version, from
+   `eve-parallel.numbers`, 2026-09-04). He supplied 4 quatrains; **31 are still blank**.
+   At several blanks the neighbouring English opens with one French stanza and closes
+   with the other (e.g. 176/177, 383/384, 1346/1347), so those neighbours need repair along
+   with the fill. The FR 240, 1200 and 1900 anchors all hold. `EVE-GAPS.md` is deleted.
+   His version also has the stray verse numbers stripped and small fixes: ingest all of it.
+6. **G5 done** (main = origin). **G6 done** (`raw/` ignored). The live site is still the
+   2026-09-25 deploy and does not have the Ève English; that deploy is its own OK.
+
+**Order:** Ève fill and splice → deploy → B0 boundaries → build + pilot → Péguy slice →
+other authors → verse → back-matter headnotes → EN checks → filter-blocked pieces → deploy.
+
+---
+
+# v2 (2026-08-24), kept for detail
 
 Re-planned 2026-08-24 (Fable session), superseding the 2026-07-16 v1 (in git
 history at `676ddcf`). Execute in cheaper sessions per the model column.

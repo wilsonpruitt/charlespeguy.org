@@ -29,3 +29,4 @@ Thumbs.db
 audit-screens/
 scripts/__pycache__/
 .playwright-mcp/
+raw/
