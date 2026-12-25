@@ -32,7 +32,7 @@ if __name__ == '__main__':
                 try: d = urllib.request.urlopen(urllib.request.Request(f"https://archive.org/download/{p['vol']}/page/n{p['n']}_w1000.jpg", headers={'User-Agent': 'Mozilla/5.0'}), timeout=20).read(); i = Image.open(io.BytesIO(d)).convert('L'); open(c, 'wb').write(d); return i
                 except Exception: time.sleep(1)
             print('NO IMAGE', p['vol'], p['n']); return Image.new('L', (700, 900), 0)
-        I = [i.resize((800, int(i.height*800/i.width))) for i in T(6).map(get, [r[0] for r in S])]
+        I = [i.resize((800, int(i.height*800/i.width))) for i in T(10).map(get, [r[0] for r in S])]
         for a in range(0, len(I), 2):
             s = Image.new('L', (1600, max(i.height for i in I[a:a+2])), 255); [s.paste(i, (800*q, 0)) for q, i in enumerate(I[a:a+2])]; s.save(f'{OUT}{k[:7]}-{f+a:03d}.jpg', quality=85)
         ns = [r[0]['n'] for r in S] + ([R[f+c][0]['n']] if f+c < len(R) else [])
