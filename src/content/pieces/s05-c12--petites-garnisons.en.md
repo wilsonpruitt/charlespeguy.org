@@ -7,7 +7,7 @@ author: charles-peguy
 isAvertissement: false
 translationDate: "2026-12-25"
 translationNotes: "Translated from the French read against the scan, printed pp. 9-182 and the closing notices. Replaces an earlier fragment that summarized the text and ended with an article not in this cahier. Printed pp. 34-35 are missing from the digitized copy."
-wordCount: 42700
+wordCount: 42732
 ---
 
 ## Small Garrisons
@@ -949,65 +949,65 @@ A pleasant surprise was in store for the numerous assembly. An invisible singer,
 
 **REPUBLICAN TRINITY**
 
-Let a song, let a hymn of Hymen  
-Welcome you, young husband and wife!  
-Both of you, well come among us,  
-Unite your destiny;  
-Exchange your vows so sweet.
+Let song, let Hymen's hymn resound  
+To greet you, bride and groom so dear!  
+You both are more than welcome here;  
+Now let your destinies be bound,  
+And swap your vows, so sweet to hear.
 
-Soaring above the walls where we are,  
-House of all the citizens,  
-She who delivers men  
-Wants to pour out on you her goods.  
-*Liberty*, good goddess,  
-Who made your bonds more light,  
-Of all her gifts makes you largess,  
-In spite of the old prejudices.
+Above the hall in which we stand,  
+The home of every citizen,  
+She hovers, with her gifts in hand,  
+Who strikes the chains from off all men.  
+Fair *Liberty*, that goddess bright,  
+Who made your bonds a lighter weight,  
+Bestows her bounty left and right:  
+Let ancient prejudices prate!
 
-What matters it if a cloud pass  
-In the azure of your fair sky;  
-Wingèd love suddenly effaces it,  
-Up there with his immortal breath.  
-Each of you as dowry brings  
-Generous heart, upright reason;  
-The happiness that knocks at the door,  
-Will remain in your house.
+What if a passing cloud should stray  
+Across the azure of your sky?  
+Winged Love will puff it clean away  
+With his immortal breath on high.  
+Each brings a dowry, rich and sound:  
+A generous heart, good sense to spare;  
+When Happiness comes knocking round,  
+He'll step inside and settle there.
 
-Leaving her ethereal dwelling,  
-One sees descend into this place,  
-Another venerated figure,  
-The *Equality* of our forefathers.  
-The noblest of their conquests,  
-Without making any choice between you,  
-Placing your heads beneath her level,  
-Says to you: "Have the same rights."
+From her ethereal domicile  
+Descends, to join us in this place,  
+Another form of reverend style,  
+*Equality*, our grandsires' grace.  
+The noblest prize they ever won,  
+She plays no favorites, shows no slights,  
+But levels both your heads as one  
+And tells you: "Have the selfsame rights."
 
-[p. 120] Yes, man, as well as his companion,  
-Of the hearth are the sovereigns;  
-The golden scepter of Charlemagne  
-Today shines in their hands.  
-They reign over a little world,  
-Without jealousy and without pride;  
-A peace amiable and fruitful  
-Smiles on them from afar on their threshold.
+[p. 120] Yes, man, and his companion too,  
+Are sovereigns of the fireside;  
+Charlemagne's gold scepter, good as new,  
+Shines in the hands of groom and bride.  
+They rule a world extremely small,  
+Without conceit or jealousy;  
+And fruitful Peace, the friend of all,  
+Smiles on their doorstep, distantly.
 
-Toward you, at last, grave and serene,  
-Advances a last sister:  
-The republican Trinity  
-Is completed in its splendor.  
-"Love and sustain your brothers,"  
-Sighs *Fraternity*;  
-"Let us calm the ills and the miseries,  
-For the love of humanity."
+Toward you, grave as grave can be,  
+Serene, one final sister glides:  
+And our Republic's Trinity,  
+Complete, in splendor now presides.  
+"Love and support your brothers, do,"  
+*Fraternity* is heard to sigh;  
+"Let's soothe all ills and sorrows too,  
+For love of all humanity."
 
-Before your steps life opens,  
-With its mysterious horizons;  
-It is not always flowery,  
-The road on which your eyes are fixed.  
-But to walk without stumbling,  
-And without ever being disunited,  
-You will have, O faithful couple.  
-Of this fair day the remembrance.
+Before your feet life opens wide,  
+With mystery on its far-off shore;  
+It is not flowers on every side,  
+The road your eyes are fixed before.  
+But that you may not trip or sway,  
+Nor ever, ever come apart,  
+You'll have, O pair, this happy day  
+To keep, O faithful ones, by heart.
 
 M. the mayor proceeds to the giving of the wedding ring to the newly married couple and delivers the following address, which we are happy to publish:
 
