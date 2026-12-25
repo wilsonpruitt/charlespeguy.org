@@ -99,7 +99,12 @@ No translation has run since v2. `translate-batch.ts` is not built.
      ✅ re-measured on 40 new pages (seed 5151, `raw/fullpage-test2`): **16 of 40** still lose or change content (4 of them other-edition pages), was 23.
      ⛔ **INVENTED WORDING FOUND.** The French of 55 pieces (5,350 pages) is a May 2026 machine "vision OCR" that in places wrote plausible words that are not on the page
      (s13-c11 p. 37 *ne se mêle pas* for *continue … de se mêler*; s09-c03 p. 44; s12-c10 p. 37: all confirmed on scans). `scripts/wrong_words.py` finds them -> `raw/ia/wrong-words.json`.
-     Worst 27 pieces, 2,810 pages: s01-c01 s01-c01 s01-c05 s02-c05 s02-c11 s03-c01 s03-c12 s05-c12 s05-c16 s06-c04 s06-c04 s06-c09 s07-c08 s07-c12 s08-c05 s09-c03 s11-c03 s11-c13 s11-c14 s12-c07 s12-c10 s12-c10 s13-c07 s13-c09 s13-c11 s15-c03 s15-c09. ⬜ Re-transcribe these from the page images before any translation; check their existing English.
+     Worst 27 pieces, 2,810 pages: s01-c01 s01-c01 s01-c05 s02-c05 s02-c11 s03-c01 s03-c12 s05-c12 s05-c16 s06-c04 s06-c04 s06-c09 s07-c08 s07-c12 s08-c05 s09-c03 s11-c03 s11-c13 s11-c14 s12-c07 s12-c10 s12-c10 s13-c07 s13-c09 s13-c11 s15-c03 s15-c09. **DECIDED (Wilson, 2026-12-25): NO API for this; go through the corpus slowly, in session, adjusting as we go.**
+     Method: `python3 scripts/proof.py show PIECE FIRST 8` (scans two to a sheet in `raw/proof/` + every place ours and archive.org differ), Read the sheets, settle each difference from the SCAN, write the decisions as JSON,
+     `proof.py apply PIECE FILE`, then `page_map.py`, `page_marks.py --apply`, build, commit locally. Read the whole scan, not only the listed spots. Pages with no scan match (`proof.py` skips them) are checked against the piece text by hand.
+     Order: s13-c11 first, then the other worst pieces (~600 pages in them carry a likely wrong word, a floor: `raw/ia/wrong-words.json`), then the rest.
+     Progress: s13-c11 pages index 0-7 (printed 15-24) done, 66 corrections; NEXT `show s13-c11 8 8`. In pp. 20-21 (HathiTrust splice, not in our scan) two lost "248e" were supplied from the sense.
+     Also found: a working [NOTE] published at the end of s12-c09 FR; three EN pages that say only "OCR source text is unreadable" (s13-c10, s15-c07, s15-c09).
      It cannot help text restored from archive.org (one reading only).
 
 **Order:** ~~Ève fill and splice~~ (site done, provisional) → ~~deploy~~ (2026-12-24) → ~~B0 boundaries~~ (done) → ~~build + pilot~~ (ran) → ~~B1 restore French~~ (done) → ~~re-run pilot~~ (done) → Wilson reads → Péguy slice →

@@ -8,10 +8,16 @@ isAvertissement: false
 ocrSource: "Archive.org vision OCR 2026-05-24; HathiTrust alt-scan splice for pp.20-21, 118-121 (see PROGRESS.md §1)"
 wordCount: 37868
 ---
+GUSTAVE CHAUDEY
+
+I
+
+SAINTE-PÉLAGIE
+
 dans la prison
 
 1898. Je veux revoir Sainte-Pélagie avant que les
-démolisseurs y n'aient porté la pioche... Sainte-Pélagie.
+démolisseurs y aient porté la pioche... Sainte-Pélagie.
 Chaudey. La matinée du mercredi 24 mai 1871, où, au
 café d'Harcourt, Raoul Rigault, tout près d'être tué, (1)
 m'apprend que, la nuit précédente, il a fait fusiller le
@@ -25,7 +31,7 @@ tenait la lanterne, en tête du cortège de mort.
 
 10 novembre. B., G., et moi. La grande porte de
 
-(1) Mes Cahiers rouges. Cahier IV, page
+(1) Mes Cahiers rouges. Cahier IV, page 23.
 
 Sainte-Pélagie, qui donne rue de la Clef, celle que nous
 avons si souvent franchie, du temps de l'Empire, est
@@ -50,14 +56,14 @@ En marge du permis, cette note, qui fixe la date de
 notre visite: « Visité le 10 novembre avec G. et B. »
 
 Un perron de neuf marches. L'antichambre du greffe.
-C'est là que j'attendrai, avant le Quatre-Septembre, tronçonné Méchin. Ce gardien-chef Méchin. Le père Méchin,
-qui ressemblait étonnamment à l'Empereur. Méchin est très
-fier de cette ressemblance voyante. Il est comme le
+C'est là qu'autrefois, avant le Quatre-Septembre, trônait Méchin. Le gardien-chef Méchin. Le père Méchin,
+qui ressemble étonnamment à l'Empereur. Méchin est très
+fier de cette ressemblance auguste. Il est comme le
 ménechme impérial. Bien sanglé dans sa tunique
-bleuâtre, rasée, râpée, luisante aux coudes par la brosse,
+bleuâtre, usée, râpée, limée par les coups de brosse,
 mais d'une propreté méticuleuse, les boutons de métal
-régulièrement cirés, Méchin a tout l'aspect d'un heureux gardien-chef. D'habitude, il est assis sur un
-tabouret de paille, muet, le buste droit, les jambes
+reluisant comme des miroirs, moustaches grises cirées et l'impériale effilée, Méchin a tout l'aspect d'un heureux gardien-chef. D'habitude, il est assis sur un
+tabouret de paille, muet, le buste droit, les deux larges
 pattes appuyées sur les cuisses. Quand un visiteur
 
 [p. 17] frappe à l'huis, Méchin se lève, va tirer le verrou,
@@ -65,23 +71,23 @@ entr'ouvre le lourd battant. On passe. Et Méchin
 n'oublie jamais d'esquisser le salut militaire, tout en
 faisant bruyamment sonner ses clefs. Gill a fait de
 Méchin une jolie charge, qu'on retrouvera en feuilletant
-l'Éclipse.
+l'Éclipse. (1)
 
 Méchin n'eut peut-être, dans sa longue carrière de
 gardien-chef de Sainte-Pélagie, qu'un jour de terreur.
 Le 4 septembre. Le pavillon de la Presse est, ce jour-là, tout en rumeur. Rochefort, Olivier Pain, Paschal
-d'autres, ont entendu les cris de triomphe. Une forte
+Grousset, J.-B. Clément, Vermorel, Charles Da Costa, d'autres, ont entendu les cris de triomphe. Une forte
 colonne de hardis gaillards occupe les abords de la
 prison. Le perron est envahi. C'est la Révolution!
 Méchin est perplexe. Doit-il céder? Doit-il résister?
-Ah! il ne lui est plus de rien, à ce brave Méchin, de
-ressembler à l'Empereur. L'Empereur, il n'y en a plus.
-Méchin ne ressemble plus qu'à Radingnet.
+Ah! il ne lui sert plus de rien, à ce brave Méchin, de
+ressembler à l'Empereur... L'Empereur, il n'y en a plus.
+Méchin ne ressemble plus qu'à Badinguet.
 
 La porte de Pélagie — nous disions Pélagie, comme
 boulevard Michel — livre passage au flot des envahisseurs... Vive la République!... Les prisonniers sont là.
 On s'interpelle. On s'embrasse... Un grand diable à la
-chevelure noire bouclée, un colosse aux yeux et au visage épandus,
+chevelure noire bouclée, un colosse aux larges épaules,
 ceinture rouge autour de la taille, débouche en trombe.
 Il empoigne Méchin par le collet — le collet de sa
 belle tunique bleue — lui fait faire demi-tour, le contraint à plier l'échine, et, d'une voix rugissante:
@@ -90,6 +96,8 @@ belle tunique bleue — lui fait faire demi-tour, le contraint à plier l'échin
 de payer tous tes crimes...
 
 Et le colosse, d'un geste de mélodrame, brandit, sur
+
+(1) L'Éclipse, n° du 29 mai 1870.
 
 [p. 18] la tête de Méchin angoissé, une hache, une vraie
 hache, dont le tranchant luit comme l'éclair.
@@ -106,39 +114,39 @@ la porte
 
 Nous causons. Nous causons. Tout en parcourant
 la prison, absolument vide. Ici, l'atelier de travail des
-détenus de droit commun. La porte est grande ouverte.
-Le sol jonché d'outils, de copeaux, de paille. Là, la
-chapelle. Sur l'autel, un vieux chandelier, oublié, poussiéreux, verdégrisé. À droite et à gauche, au sortir de
+détenus de droit commun. Les établis encore alignés.
+Le sol jonché d'outils, de courroies, de paille. Là, la
+chapelle. Sur l'autel, un vieux chandelier, oublié, poussiéreux, verdegrisé. À droite et à gauche, au sortir de
 la chapelle, deux allées, closes de fortes grilles. L'allée
-de gauche donne accès au chemin de ronde, là, au mur
+de gauche donne accès au chemin de ronde, au mur
 lugubre qui vit tomber Chaudey. L'allée de droite,
 profonde, bordée, à son extrémité, d'un pavillon bas.
-Le logement du concierge. C'est cette petite porte
-qu'après la légende, venait parfois s'isoler Madame
+Le logement du concierge. C'est dans ce pavillon que, d'après la légende, venait parfois s'isoler Madame
 Roland, dans le terrible été de 93. Accrochée au mur
 noir et ridé, une cage, où s'ébattent et gazouillent des
-oiseaux. Au fond du jardin, où l'herbe pousse à travers
+oiseaux. Au fond de l'allée, où l'herbe pousse à travers
 les gros pavés, une porte, qui donne rue du Puits-de-
 l'Hermite. C'est par cette porte que furent introduits,
 dans la nuit du mardi 23 mai, les exécuteurs.
 Je regarde B. Il comprend mon interrogation muette.
 
 [p. 19] — Oui, c'est par là qu'ils sont entrés... Des hommes
+du 248e.
 
-Le 258e... mon bataillon du Siège, commandé par
+ Le 248e... mon bataillon du Siège, commandé par
 Longuet... Quand Longuet fut envoyé à la Commune
 par les électeurs du seizième arrondissement, il fut
 remplacé à la tête du bataillon par Henri Régère, fils
-de M. Régère, membre de la Commune du cinquième,
+de Th. Régère, membre de la Commune du cinquième,
 l'arrondissement de Pélagie.
 
-Et je songe... Régère. Rigault. Le 258e. Si, vraiment,
+Et je songe... Régère. Rigault. Le 248e. Si, vraiment,
 comme l'affirme Dacosta, (1) Rigault était porteur
-d'un ordre, émanant du Comité de Salut public, enjoignant à Régère de « s'entendre avec le citoyen procureur de la Commune pour l'exécution des otages dans
-son arrondissement le choix, pour l'exécution, du
-258e, semble explicable. Régère, ayant près de lui son
+d'un ordre, émanant du Comité de Salut public, enjoignant à Régère « de s'entendre avec le citoyen procureur de la Commune pour l'exécution des otages dans
+son arrondissement », le choix, pour l'exécution, du
+248e, semble explicable. Régère, ayant près de lui son
 fils, a fait part à ce dernier de l'ordre du Comité de
-Salut public, lui a demandé l'aide de son bataillon...
+Salut Public, lui a demandé l'aide de son bataillon...
 
 Mais, pour que cette supposition fût plausible, il
 serait, tout d'abord, indispensable de savoir si l'ordre
@@ -149,18 +157,16 @@ n'ai retrouvé l'ordre nulle part. Mystère... Ce n'est pas
 le seul de cette soirée sanglante...
 
 — Alors? c'est par cette porte qu'ils sont entrés?
-— Oui. Et c'est ainsi par là qu'après la fusillade,
+— Oui. Et c'est aussi par là qu'après la fusillade,
 les cadavres — Chaudey et trois gendarmes exécutés
 après lui — ont été, sur des voitures à bras, transportés
 à la Pitié.
 
-Nous remontons vers l'entrée de la prison, au greffe
+Nous retournons vers l'entrée de la prison, au greffe
 
-(1) Costa. La Commune vécue. Tome II, page
+(1) Da Costa. La Commune vécue. Tome II, page 104.
 
-[NOTE] Real Vuillaume pp.20-21 sourced from HathiTrust alt scan and spliced 2026-05-24, replacing earlier [POLLUTION] markers. Original Archive.org bound-in Milliet content (s13-c09 "un cas de conscience" "SÉJOUR A ROME") preserved raw/s13-c11-ocr.txt.bak-pollution.
-
-où fut interrogé Chaudey. Et, tout en marchant, je songe encore au à Régère, au fils chef de bataillon, à Rigault... Non, Régère ne peut avoir été mêlé au drame. Je l'ai connu. C'était un doux. Son fils Henri, non plus, n'était pas un sanguinaire. Je le revois, en uniforme de brigadier de dragons, arriver, échappé de Sedan, à notre brasserie de la rue Saint-Séverin, au bras de son père, déjà des nôtres. Longuet le choisit, quelques jours après, comme capitaine adjudant-major... Non, encore une fois, il n'y a là qu'une coïncidence. Ni l'un ni l'autre des deux Régère n'a été complice de Rigault. Le était du quartier. Il était de garde à proximité. Une dizaine d'hommes ont été réquisitionnés. Ils sont venus. Ils ont fait la sinistre besogne.
+où fut interrogé Chaudey. Et, tout en marchant, je songe encore au 248e, à Régère, au fils chef de bataillon, à Rigault... Non, Régère ne peut avoir été mêlé au drame. Je l'ai connu. C'était un doux. Son fils Henri, non plus, n'était pas un sanguinaire. Je le revois, en uniforme de brigadier de dragons, arriver, échappé de Sedan, à notre brasserie de la rue Saint-Séverin, au bras de son père, déjà des nôtres. Longuet le choisit, quelques jours après, comme capitaine adjudant-major... Non, encore une fois, il n'y a là qu'une coïncidence. Ni l'un ni l'autre des deux Régère n'a été complice de Rigault. Le 248e était du quartier. Il était de garde à proximité. Une dizaine d'hommes ont été réquisitionnés. Ils sont venus. Ils ont fait la sinistre besogne.
 
 *le prisonnier*
 
@@ -185,12 +191,12 @@ bas. Il me suivit sans mot dire. Je l'accompagnai,
 toujours silencieux, jusqu'à la porte du greffe... Plus
 tard, après l'exécution, je retournai, avec quelques
 amis, dans sa chambre. Je trouvai, sur la table, le
-travail qu'il venait de terminer, une Ode à la République. (1) Près du Vedel, qui était là, saisit le papier
-et l'emporta.
+travail qu'il venait de terminer, une Ode à la République. (1) Préau de Vedel, qui était là, saisit le papier
+et l'emporta...
 
-Nous avons quitté la chambre où vécut Chaudey, du
-19 mai, date de son transfert à Sainte-Pélagie, où il
-avait été détenu jusqu'à là à Mazas — jusqu'à la nuit
+Nous avions quitté la chambre où vécut Chaudey, du
+19 mai, date de son transfert à Sainte-Pélagie, — il
+avait été détenu jusque là à Mazas — jusqu'à la nuit
 fatale. Nous montâmes à l'étage supérieur, où, souvent,
 nous étions venus jadis voir nos amis prisonniers.
 Vermorel était là, dans cette salle basse — la petite
@@ -198,16 +204,16 @@ Sibérie, comme on l'appelait — glaciale en hiver. En
 face, une autre salle, vaste, basse aussi, avec quatre
 fenêtres ouvrant sur un admirable horizon. Tout cela nu, vide, jonché de plâtras. Incisés dans la pierre des
 fenêtres, des noms d'occupants. Un nom, une date,
-profondément creusés, en grosses majuscules. RAOUL
+profondément creusés, en grosses majuscules. RAOUL RIGAULT, 1869.
 
 l'interrogatoire
 
 Souvent, aux premiers jours de l'exil, à Lausanne,
 où Chaudey avait de nombreux amis, (2) nous causions,
 
-(1) ne change rien à ce que nous dit B., qui fait là une
-erreur. L'Ode à la République avait pour auteur Pierre de Vedel
-et non Chaudey. Pierre avait soumis... le matin même, son travail à Chaudey.
+(1) Je ne change rien à ce que nous dit B. qui fait là une
+erreur. L'Ode à la République avait pour auteur Préau de Vedel
+et non Chaudey. Préau avait soumis, le matin même, son travail à Chaudey.
 
 (2) Chaudey avait vécu en Suisse après le coup d'État. Voir
 plus loin.
@@ -215,24 +221,24 @@ plus loin.
 [p. 23] avec Slom, (1) du 23 Mai. Slom avait assisté, au greffe
 de la prison, à l'entrée de Chaudey, à son interrogatoire par Rigault. Slom n'est plus. Il a laissé, de cette
 entrevue poignante, un récit écrit, qu'a bien voulu me
-communiquer sa fille, mademoiselle Olga Slonczynska,
+communiquer sa fille, mademoiselle Olga Slomczynska,
 artiste peintre, comme son père... Devant le personnel,
 réuni dans le greffe — le commissaire Clermont, (2)
-le greffier Benn, le sous-greffier Clément, le bibliothécaire Préau de Vedel, le surveillant Berthier, le brigadier Gentil — Rigault interpella Chaudey, le tutoyant.
-Tous deux se connaissaient. Rigault, chicanier par
-nature, comme il était policier, venait souvent au Palais,
+le greffier Benn, le sous-greffier Clément, le bibliothécaire Préau de Vedel, le surveillant Berthier, le brigadier Gentil — Rigault interpelle Chaudey, le tutoyant.
+Tous deux se connaissent. Rigault, chicanier par
+vocation, comme il était policier, venait souvent au Palais,
 où il rencontrait Chaudey. Protot, dans nos causeries
-de la Bibliothèque nationale, dont il est un habitué, me
+de la Bibliothèque nationale, dont il est un assidu, me
 contait, il n'y a pas longtemps, que la joie de Rigault,
-exubérant, éclatait, était de « coller » Chaudey sur
+exubérant, criard, était de « coller » Chaudey sur
 quelque point obscur de procédure. Protot, alors avocat
-plein d'avenir — s'il avait défendu Mégy au procès de
+plein d'avenir — il avait défendu Mégy au procès de
 Blois — a maintes fois assisté aux scènes amusantes qui
 rassemblaient, autour des deux adversaires, les avocats
 en robe. Qui eût pu prévoir, à ce moment où Chaudey
 et Rigault discutaient et riaient, la sinistre tragédie
 cependant toute proche! Je copie, mot à mot, sur le
-manuscrit de l'ami secrétaire du procureur de la
+manuscrit de l'ancien secrétaire du procureur de la
 Commune, l'interrogatoire:
 
 RIGAULT. — Est-ce toi qui, de l'Hôtel de Ville, as demandé
@@ -240,18 +246,18 @@ des troupes pour balayer la place?
 
 (1) Slom (André), artiste peintre et dessinateur, secrétaire du
 procureur de la Commune. Mort en décembre 1909. (Mes Cahiers
-rouges, IV, pages 26, 116 et suivantes.)
+rouges, IV, pages 26, 128 et suivantes)
 
-(a) Clermont (Eugène), commissaire spécial attaché au parquet du procureur de la Commune.
+(2) Clermont (Eugène), commissaire spécial attaché au parquet du procureur de la Commune.
 
 [p. 24] CHAUDEY. — J'ai fait mon devoir.
 (Trois fois même question, trois fois même réponse.)
 RIGAULT. — Alors ton devoir était de faire tuer des
 femmes, des enfants. Tu as tué mon ami Sapia. Mon devoir
 à moi est de te dire que tu as trois minutes à vivre.
-CHAUDEY. — Mais je suis républicain.
+CHAUDEY. — Mais je suis républicain...
 RIGAULT. — Comme tes amis de Versailles qui demain
-nous massacreront. Allons, marche.
+nous massacreront... Allons, marche.
 CHAUDEY. — Mais, Rigault, j'ai une femme, un enfant...
 RIGAULT. — La Commune en prendra mieux soin que toi... Allons, marche...
 
@@ -273,12 +279,11 @@ avait décidé de venger sur Chaudey la mort de son
 ami Sapia, le commandant tué le 22 janvier? Tu étais
 à la Préfecture... tu dois avoir vu souvent la veuve de
 Sapia (1) venir, avec sa mère, voir Rigault... Ne crois-tu
-pas que, ont, toutes deux, réclamé la vengeance?
+pas qu'elles ont, toutes deux, réclamé la vengeance?
 
-(1) Voir Mes Cahiers rouges, 73. Sur la foi d'un renseignement malheureusement inexact, j'avais cru pouvoir retrouver les
-traces de madame Sapia, qui, m'affirmait-on, avait dû se rendre,
-en 1880, nommée à un poste, dans l'enseignement des dames
-d'assistance, à la Ville de
+(1) Voir Mes Cahiers rouges, I, 73. Sur la foi d'un renseignement, malheureusement inexact, j'avais cru pouvoir retrouver les
+traces de madame Sapia, qui, m'affirmait-on, avait été,
+en 1880, nommée à un poste, dans l'enseignement ou dans l'assistance, à la Ville de
 
 Paris. Les recherches ont été vaines. Je regrette d'autant plus
 qu'une conversation avec la veuve du commandant tué
